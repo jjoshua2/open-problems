@@ -1,0 +1,3 @@
+# Hubbard–Holstein thermodynamic certificates (11 QMBL instances)
+
+Analytic archive SHA256 11651d01d393fc00354ae6ece92231d7487316d718ba8359e9ec3b63e483d0bf. Weighted archive SHA256 d18b2ec2e41e55d2669bfb3b57fe8246d4ba3f022fc9681f99c98a5c3a6ddbcf. Both clean extraction manifests and fresh root full exact replays passed. Independent reviewer checked all eleven current official blob identities, signs, coherent-state contraction and weighted-sector all-phonon proof. See PDFs/notes in archives and root log. The eleven uppers are variational, not exact ground energies, and the eleven lower bounds are registry-only. Existing published approximate comparison attributed in official source metadata.

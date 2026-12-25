@@ -10,6 +10,31 @@ Last checked 2026-12-25 UTC. Thermodynamic ground-energy certificates are record
 
 **All-phonon lower proof:** [exact sparse first-shell tail certificates and root audit](research/certified-holstein-tdl-lower-sparse). Upper proof: [infinite coherent Fermi sea / fixed-number block product trial certificates and root audit](research/certified-holstein-tdl-upper), submitted [QMBL #65](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/65). Two independent exact arithmetic paths and fresh clean review passed, entire oscillator Hilbert space retained for lower and trial-state truncations only for upper. Earlier weaker six-site/dimer candidates, source credits and negative tests preserved. These intervals are rigorous bounds on the mathematical benchmark, not claims of phase identification.
 
+## Spinful Hubbard–Holstein, half-filled thermodynamic chain
+
+(t=1, \omega=0.25, g=0.1), unshifted density, no oscillator zero-point. Eleven actual QMBL thermodynamic instances, source blobs checked against current upstream main. Approximate bootstrap embedding values are not rigorous competitors. All lower bounds use the full oscillator Hilbert space; all upper bounds use a normalized fixed-electron-number correlated coherent variational family and the exact Lieb–Wu thermodynamic electronic integral. Three strengthened lower bounds also use weighted four-site blocks and an exact all-phonon Schur complement. No finite-size extrapolation.
+
+| Actual QMBL TDL instance | Certified lower/site | Certified upper/site | Width/site | Listed approximate | Official raw source blob |
+|---|---:|---:|---:|---:|---|
+| HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1 | -320756023/250000000 = -1.283024092 | -253123813/200000000 = -1.265619065 | 0.017405027 | -1.264 | 3dd6eb4774895bd29df0fd5bf330c3fde195405c |
+| HubbardHolstein/chain_inf_e1_U1_w0.25_g0.1 | -548696913/500000000 = -1.097393826 | -67608249/62500000 = -1.081731984 | 0.015661842 | -1.08 | 1edec22e864d219845fe7466b662f0839c090f5e |
+| HubbardHolstein/chain_inf_e1_U2_w0.25_g0.1 | -179689979/200000000 = -0.898449895 | -221333943/250000000 = -0.885335772 | 0.013114123 | -0.884 | 4528b024d58a487f591e3c508972028e9506c1b3 |
+| HubbardHolstein/chain_inf_e1_U3_w0.25_g0.1 | -370440273/500000000 = -0.740880546 | -4566617/6250000 = -0.730658720 | 0.010221826 | -0.726 | 161ad57010ebadf77a67ef42d3af527995928152 |
+| HubbardHolstein/chain_inf_e1_U4_w0.25_g0.1 | -621842481/1000000000 = -0.621842481 | -153530459/250000000 = -0.614121836 | 0.007720645 | -0.607 | 29c6972c779ddd63eb8bf1ce1fc9fffad20a7f06 |
+| HubbardHolstein/chain_inf_e1_U5_w0.25_g0.1 | -53260001/100000000 = -0.532600010 | -105346451/200000000 = -0.526732255 | 0.005867755 | -0.519 | 7c9a0e2119927f53e8c04d71551181fcbf435854 |
+| HubbardHolstein/chain_inf_e1_U6_w0.25_g0.1 | -464770383/1000000000 = -0.464770383 | -11505947/25000000 = -0.460237880 | 0.004532503 | -0.454 | 058de1cba6f8053563c0601098bda81661223238 |
+| HubbardHolstein/chain_inf_e1_U7_w0.25_g0.1 | -206080381/500000000 = -0.412160762 | -204293147/500000000 = -0.408586294 | 0.003574468 | -0.404 | 994320142304c06f5a964ce248a98c256e0630b1 |
+| HubbardHolstein/chain_inf_e1_U8_w0.25_g0.1 | -46310931/125000000 = -0.370487448 | -45951739/125000000 = -0.367613912 | 0.002873536 | -0.364 | fa10ab4b66b77ff10f2ce7cf1f1bc7ab778a8c9a |
+| HubbardHolstein/chain_inf_e1_U9_w0.25_g0.1 | -336826897/1000000000 = -0.336826897 | -33447323/100000000 = -0.334473230 | 0.002353667 | -0.333 | caa69fe34b42d64d5cf539146df50a3032b7f9f2 |
+| HubbardHolstein/chain_inf_e1_U10_w0.25_g0.1 | -309156697/1000000000 = -0.309156697 | -307200293/1000000000 = -0.307200293 | 0.001956404 | -0.307 | 50e964788318ca50a5eb443e4607841b457c525b |
+
+[Reproducible analytic and weighted proof packages, exact root replay and source attribution](research/certified-hubbard-holstein-tdl). All 33 analytic integral enclosures and 24 weighted sectors passed independent exact checks and fresh replay; no claims of phase determination or official acceptance.
+
+
 ## Related LeftToSolve thermodynamic problem (separate benchmark)
 
 Free energy of unpolarized 3D uniform electron gas at r_s=2, T=T_F: **[−0.821513, −0.694402] Ha/e**, [strict rank-tail determinant proof and audit](research/lts-thermal-rank-determinant), submitted [#348678](https://github.com/lefttosolve2/open-math-agents/pull/348678). This is a thermal free-energy enclosure, not a zero-temperature QMBL ground energy. Upstream mathematical review pending.
+
+### Research-only extension: density and reduced temperature
+
+At \(T=T_F\), new exact outward intervals (Ha/e): \(r_s=1\) **[−2.633437, −2.395479]** and \(r_s=4\) **[−0.297648, −0.221367]**. The bounds derive from exact dilation to the same fixed-sector reference model; joint concavity and fixed variational free-energy planes extend to \(0<r_s\le4\), \(0\le T/T_F\le1\). Off-leaderboard, mathematical validity conditional on the independently verified thermodynamic anchor (not upstream acceptance). No phase or entropy conclusion. [Full proof, directed replays, credits and failed screens](research/lts-thermal-density-temperature-surface).
