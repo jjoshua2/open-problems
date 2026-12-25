@@ -1,0 +1,44 @@
+[
+  {
+    "id": "Molecule/BeH-R2.50748_q0_s1_none",
+    "source_sha": "f8bce6e328ded47ea94d310ede62649f9317c713",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "R": "1253741631931877/500000000000000",
+    "N": 5,
+    "spins": [
+      3,
+      2
+    ],
+    "Za": 4,
+    "Zb": 1,
+    "basis": "none",
+    "lower_total": "-5667835551667/250000000000",
+    "lower_per_electron": "-5667835551667/1250000000000",
+    "old_lower_total": "-1268007168756972385286338554692203976093/48423375446561040646350784000000000000",
+    "gain_total": "170184253206022152127141730360052148381/48423375446561040646350784000000000000",
+    "old_source": "https://github.com/jjoshua2/open-problems/blob/e9d79d8cdbeca19c30b4b23d731311f6d718cc2c/CERTIFIED_LOWER_BOUNDS.md#L4707",
+    "one_body_floor": "-167981/20000",
+    "one_body_rank1_threshold": "-13/5"
+  },
+  {
+    "id": "Molecule/BH-R2.3109_q0_s0_none",
+    "source_sha": "2bae9702e1f5aa4d67a0641d0c7a38be9122ba0f",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "R": "11554484724256877/5000000000000000",
+    "N": 6,
+    "spins": [
+      3,
+      3
+    ],
+    "Za": 5,
+    "Zb": 1,
+    "basis": "none",
+    "lower_total": "-38210230029089/1000000000000",
+    "lower_per_electron": "-38210230029089/6000000000000",
+    "old_lower_total": "-1258761145134822864096906737112991483033/31475194040264676420128009600000000000",
+    "gain_total": "280433703230491988854898442348399058893/157375970201323382100640048000000000000",
+    "old_source": "https://github.com/jjoshua2/open-problems/blob/e9d79d8cdbeca19c30b4b23d731311f6d718cc2c/CERTIFIED_LOWER_BOUNDS.md#L4705",
+    "one_body_floor": "-161661/12500",
+    "one_body_rank1_threshold": "-93/25"
+  }
+]
