@@ -140,7 +140,7 @@ electrons and 25 for 54.
 | 14 electrons, rs 0.5 | 3.41248(8) | 3.412439(19) | 3.412684(4) | 3.412404(13) |
 | 14 electrons, rs 5 | -0.079849(14) | -0.079932(3) | -0.079863 | -0.080025(21) |
 | 54 electrons, rs 1 | **0.529511(41)** | | 0.52973(10) | about 0.52934(17) |
-| 54 electrons, rs 5 | -0.079013(15) | | -0.079090(2) | about -0.07919(2) |
+| 54 electrons, rs 5 | -0.079013(15), with the spin rule, the law and three-electron motion (below) -0.07915(2) | | -0.079090(2) | about -0.07919(2) |
 | 114 electrons, rs 1, without lifts and three-electron terms | **0.599091(84)** | | 0.60395(25) | about 0.59877(6) |
 
 "About" marks our estimates (`../record-book/targets.csv`). At 54 electrons and rs 1 two methods that give no upper bound end above our variational energy: 0.529670(20) from auxiliary fields and
@@ -269,7 +269,7 @@ At 14 electrons and rs 5 the step gives -0.079912(13), all 176 numbers trained g
 misses there, and training every number finds 20 more. The rest needs further terms.
 
 States made this way: `states/fcc54_rs2.txt` (theory and one step, 0.002637(28)), `states/sc54_rs5.txt` (theory and one step, about -0.07910(2), at the level of the listed -0.079090(2)) and
-`states/law/` (theory and law, no sample of the cell: 54 electrons in the cube at rs 0.5, 1, 2, 5 and 10, engine ranges `59 59 30 30 7 8`; 114 electrons at rs 0.5, 1 and 2, `97 97 40 40 12 14`; 102 electrons in the
+`states/law/` (theory and law, nothing trained cell by cell; forces of 54 electrons at rs 1 and 5 are among those behind the law, the other cells it has never seen: 54 electrons in the cube at rs 0.5, 1, 2, 5 and 10, engine ranges `59 59 30 30 7 8`; 114 electrons at rs 0.5, 1 and 2, `97 97 40 40 12 14`; 102 electrons in the
 fcc cell at rs 2, `90 90 40 40 11 10`; 66 electrons at rs 1 and 2, `67 67 34 34 8 10`). The files of 54 electrons in `states/theory/` come from the older
 rule for the longest waves.
 
@@ -425,6 +425,10 @@ two in all numbers, gives **-0.0799665(43)**, 35 µHa per electron below the old
 Free training finds the same thing. At 19 electrons with all spins alike and rs 5, 49 numbers `3r` that started from zero took the shape of the formula (correlation 0.98), and two damped steps with them and with
 the lifts below gave -19.3(2.0). At 14 electrons and rs 10 all 375 numbers with the new terms, trained in two half steps, gave -14.0(0.8).
 
+**54 electrons at rs 5 from shared numbers only** (`states/sc54_rs5_motion.txt`, engine ranges `59 59 30 30 12 8`). Theory, spin rule, `law_spin.txt` and the formula give about -0.07915(2) Ha per electron in our own sampling. The listed neural
+network has -0.079090(2). No number was fitted to this cell alone. The law was learned from 17 cells, and this one is among them, but that doesn't matter: a law from the cells of other sizes only is forecast to gain -53(13) µHa per electron
+here, and the best numbers for this cell also -53. The formula took 1,280 samples of this cell for overlaps, no energies.
+
 **What is left after it.** 14 electrons at rs 5 and 10, trained again with the formula (`states/sc14_rs5_motion.txt`, `states/sc14_rs10_motion.txt`), end 35 and 24 µHa per electron below the states before. The variance of the
 local energy fell by about 40% at both densities. What further terms could still give there, in µHa per electron, read off from forces and free of the noise bias:
 
@@ -437,11 +441,24 @@ local energy fell by about 40% at both densities. What further terms could still
 | lifts of unlike spins to higher energies (`L` from 4 to 8) | 4.1 | 5.4 |
 | lifts of like spins to higher energies (`M` from 4 to 8) | 0.1 | 0.6 |
 | all of these together | 10 | 8 |
+| two pairs that move at the same time: the next term P2 of the product behind 1 + P (`theory/rest/two_pairs.py`) | not measured | 1.0(0.2) |
+| the right total spin: the spin-0 part of the finished state (`engine/spin`) | not measured | 3.2(0.5) |
+| another weight c + 1 + P between the determinants and the pair motion (`theory/rest/weight.py`) | 4.5(3.9) | 0.0(0.3) |
+| motion of four and more electrons, from the equation for all orders below (`theory/rest/four.py`) | not measured | 2.1(0.4) |
 | more training of the numbers that the state has | 31 | 2 |
 
 So at rs 5 the state isn't at its best yet, and most of what training could still give is in the lifts `L` together with the numbers of the pairs. A line through the old and the new state in the variance points to -0.080008(10) at rs 5,
-where [Luo and Alavi](https://arxiv.org/abs/1712.07524) have -0.080025(21), and to -0.055314(8) at rs 10. The new states are about 45 and 35 above that. At rs 10 these terms explain less than a third of it. The rest could be the motion
-of four and more electrons, which we have not tested.
+where [Luo and Alavi](https://arxiv.org/abs/1712.07524) have -0.080025(21), and to -0.055314(8) at rs 10. The new states are about 45 and 35 above that. At rs 10 all rows of the table together come to about 14 of these 35. The rest is not in any term we could think of.
+It may be spread over many small ones, or the estimate may be too low: a size formula for the exact energy differs from the line by 35 as well. So no single ingredient is missing any more at this size, and the formula
+has more to give in larger cells that don't have it yet.
+
+**All orders in one equation.** The pair terms and the formula are the first two orders of one theory. Write psi = exp(Phi) times plane waves. When the energies of several bonds simply add up, Phi solves
+sum_i e(-i grad_i) Phi = -V + 1/2 sum_i (grad_i Phi)^2, and the solution is classical motion in imaginary time: the electrons move in the potential V(x, tau) = 1/N sum_{i<j} sum_G v(G) cos(G.x_ij) exp(-A(G) tau), v = -A F0,
+come from rest in the far past and arrive at the given positions at tau = 0. The pair function is U = - int (V + x'^2 / 2) dtau, and the backflow coordinate is where the electron came from, X = x(infinity)
+(`theory/rest/paths.py`). First order gives the pair function and the backflow of the state, second order the three-electron formula without G.H in E3. The energies per bond that the trained state has, A = -q F0 / y, are
+11.8, 9.9, 8.6, 15.5, 12.8, 15.6 and 24.7 for the first seven stars of unlike spins at 14 electrons and rs 10, roughly q^2 plus twice the screening shift (10.5 to 23.6). With those, the change of ln psi is 1.00 from pairs, 0.23 from three electrons
+and 0.07 from four and more (spread, six stars). The terms of four and more electrons have a clear force (ten standard errors) that asks for
+0.72 to 0.79 of the strength that the theory gives them, so the equation is right about them too, but they are worth only 2.1(0.4) µHa per electron.
 
 **Lifts of two like spins** (`M`) are the second new term. In a gas with all spins alike, pairs of electrons lifted over the Fermi surface together take about as much as the three-electron motion: 25(3) and 20(3) at
 19 electrons and rs 5, forecast from forces. We have no rule for their size yet: what theory leaves for them is too small and has the wrong sign for some of the lowest pairs.
