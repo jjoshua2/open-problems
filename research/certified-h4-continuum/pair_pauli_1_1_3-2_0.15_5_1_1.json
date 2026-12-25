@@ -1,0 +1,42 @@
+{
+  "rx": "1",
+  "ry": "1",
+  "a": "3/2",
+  "coefficients": [
+    "1",
+    "367/200",
+    "0",
+    "4",
+    "4"
+  ],
+  "kind": "ball",
+  "refine": 5,
+  "threshold_gap": 0.15,
+  "boxes": 1696904,
+  "retained": 249,
+  "dummy_index": 248,
+  "Qmax": 1.5734704281313643,
+  "discrete_per_atom": -1.49525175,
+  "unretained_floor": -2.0109354124820915,
+  "lower": -1.932717,
+  "lower_rational": "-1932717/1000000",
+  "integer_min": -5981007,
+  "without_pauli_min": -6046134,
+  "pauli_gain": 0.01628175,
+  "independent_integer_min": -5981007,
+  "witness": [
+    0,
+    7,
+    248,
+    248,
+    184955
+  ],
+  "local_box": "1",
+  "gap_micro": 53114,
+  "weight_exponent_range": [
+    2.2082419241932474,
+    3.7809038296467397
+  ],
+  "inside": 248,
+  "alt_norm": "1"
+}

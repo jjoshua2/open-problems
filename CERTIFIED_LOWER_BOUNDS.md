@@ -3882,3 +3882,12 @@ Tightens 45 rows. Gaps to the best known energies: 4.7 to 17.5%, before 7 to 19%
 | Molecule/H4-g83eb24_q0_s0_none | -1248087/1000000 Ha | -1248087/250000 | HC-RECT-POLY-TRANSFER | ready, independently checked interval proof |
 | Molecule/H4-gb0bf6c_q0_s0_none | -11363/8000 Ha | -11363/2000 | HC-RECT-POLY-TRANSFER | ready, independently checked interval proof |
 | Hsheet/square_4_O_R1_none | -485279/250000 Ha | -485279/62500 | HC-RECT-PAULI | ready, independently checked interval proof |
+
+### HC-RECT-PAULI: matched tighter local exclusion proof
+
+[Pauli proof and matched integer search](research/certified-h4-continuum/PAULI_LOCALIZATION.md). Smaller interior cube improves the rigorous kinetic occupancy penalty; second row retains pair repulsion without Pauli.
+
+| Instance | Certified lower/electron | Certified lower total | Certificate | Status |
+|---|---:|---:|---|---|
+| Hsheet/square_4_O_R1_none | -1932717/1000000 Ha | -1932717/250000 | HC-RECT-PAULI | ready, independent interval and integer replay |
+| Hsheet/square_4_O_R2.4_none | -1178703/1000000 Ha | -1178703/250000 | HC-RECT-PAIR | ready, independent interval and integer replay |

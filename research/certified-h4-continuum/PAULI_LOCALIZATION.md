@@ -38,3 +38,8 @@ no-Pauli minimum by 7883 microHa/e; primary -1.870781, alternate -1.941116.
 Use the conservative latter floor. Exact integer minima and independent
 search match in both cases. Reproduce with pair_pauli_split.py and
 ALT_NORM=1 pair_pauli_split.py arguments 1 1 3/2 ball .15 5 3/2.
+
+The matched L=1 run independently certified a stronger common dense H4
+floor -1.932717. Primary gain 0.026557 Ha/e and alternate gain 0.01628175
+from the same grid and residual-pair-only model. Both integer minimizers
+agree. This is the strongest registered proof from this lane.

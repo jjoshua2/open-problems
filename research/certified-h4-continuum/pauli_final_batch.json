@@ -1,0 +1,166 @@
+[
+  {
+    "id": "Hsheet/square_4_O_R1_none",
+    "source_sha": "cd8be7e71d162fc5fa07e2af7a5a85214eaa4fef",
+    "lower_per_electron": "-1932717/1000000",
+    "lower_total": "-1932717/250000",
+    "primary": {
+      "rx": "1",
+      "ry": "1",
+      "a": "3/2",
+      "coefficients": [
+        "1",
+        "367/200",
+        "0",
+        "4",
+        "4"
+      ],
+      "kind": "ball",
+      "refine": 5,
+      "threshold_gap": 0.15,
+      "boxes": 1352160,
+      "retained": 337,
+      "dummy_index": 336,
+      "Qmax": 1.481984493000893,
+      "discrete_per_atom": -1.4146415,
+      "unretained_floor": -1.9194494773516202,
+      "lower": -1.852107,
+      "lower_rational": "-1852107/1000000",
+      "integer_min": -5658566,
+      "without_pauli_min": -5764794,
+      "pauli_gain": 0.026557,
+      "independent_integer_min": -5658566,
+      "witness": [
+        8,
+        14,
+        19,
+        21,
+        9063070
+      ],
+      "local_box": "1",
+      "gap_micro": 53114,
+      "weight_exponent_range": [
+        2.2082419241932474,
+        3.7809038296467397
+      ],
+      "inside": 336,
+      "alt_norm": "0"
+    },
+    "alternate": {
+      "rx": "1",
+      "ry": "1",
+      "a": "3/2",
+      "coefficients": [
+        "1",
+        "367/200",
+        "0",
+        "4",
+        "4"
+      ],
+      "kind": "ball",
+      "refine": 5,
+      "threshold_gap": 0.15,
+      "boxes": 1696904,
+      "retained": 249,
+      "dummy_index": 248,
+      "Qmax": 1.5734704281313643,
+      "discrete_per_atom": -1.49525175,
+      "unretained_floor": -2.0109354124820915,
+      "lower": -1.932717,
+      "lower_rational": "-1932717/1000000",
+      "integer_min": -5981007,
+      "without_pauli_min": -6046134,
+      "pauli_gain": 0.01628175,
+      "independent_integer_min": -5981007,
+      "witness": [
+        0,
+        7,
+        248,
+        248,
+        184955
+      ],
+      "local_box": "1",
+      "gap_micro": 53114,
+      "weight_exponent_range": [
+        2.2082419241932474,
+        3.7809038296467397
+      ],
+      "inside": 248,
+      "alt_norm": "1"
+    },
+    "method": "HC-RECT-PAULI"
+  },
+  {
+    "id": "Hsheet/square_4_O_R2.4_none",
+    "source_sha": "4caa3ba8b385854f1efe68219cc0111599861301",
+    "lower_per_electron": "-1178703/1000000",
+    "lower_total": "-1178703/250000",
+    "primary": {
+      "rx": "12/5",
+      "ry": "12/5",
+      "a": "2",
+      "coefficients": [
+        "1",
+        "613/400",
+        "6317/5000",
+        "379/125",
+        "4"
+      ],
+      "kind": "ball",
+      "refine": 4,
+      "threshold_gap": 0.05,
+      "boxes": 801216,
+      "retained": 817,
+      "dummy_index": 816,
+      "Qmax": 0.5516220863970674,
+      "discrete_per_atom": -0.550166,
+      "unretained_floor": -1.1289742547656192,
+      "lower": -1.127519,
+      "lower_rational": "-1127519/1000000",
+      "integer_min": -2200664,
+      "independent_integer_min": -2200664,
+      "witness": [
+        0,
+        3,
+        5,
+        6,
+        164
+      ],
+      "alt_norm": "0"
+    },
+    "alternate": {
+      "rx": "12/5",
+      "ry": "12/5",
+      "a": "2",
+      "coefficients": [
+        "1",
+        "613/400",
+        "6317/5000",
+        "379/125",
+        "4"
+      ],
+      "kind": "ball",
+      "refine": 4,
+      "threshold_gap": 0.05,
+      "boxes": 1431680,
+      "retained": 185,
+      "dummy_index": 184,
+      "Qmax": 0.6038895856756663,
+      "discrete_per_atom": -0.60135,
+      "unretained_floor": -1.181241754044218,
+      "lower": -1.178703,
+      "lower_rational": "-1178703/1000000",
+      "integer_min": -2405400,
+      "independent_integer_min": -2405400,
+      "witness": [
+        0,
+        3,
+        5,
+        6,
+        2606
+      ],
+      "alt_norm": "1"
+    },
+    "method": "HC-RECT-PAIR"
+  }
+]
