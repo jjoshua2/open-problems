@@ -80,3 +80,8 @@ Using the independently checked, credited pending dimer plateau certificate at a
 | Hubbard/square_inf_1_12 | −49138667/100000000 = −0.49138667 | −1707/5000 = −0.34140 | 0.14998667 | −0.3693 | f43e1be00d0b066f18c3bf86d8ab3f8a30fbed4d |
 
 [Two-layer orthogonal spin-exchange Cayley trial and local PSD lower, exact independent CAR audits and root full replay](research/certified-hubbard-square-tdl-layers). All 375 exact lower blocks passed. Upper endpoints are deterministic variational candidates, still above listed extrapolated centers; those centers are not rigorous bounds. No exact ground-state or phase claim. Lower registry-only.
+
+
+## Sharper Shastry–Sutherland spin-sector excitation certificate (research only)
+
+Two additional exact local PSD witnesses, η=1/8, all-spin reserve 21/128 and spin-specific reserves 89/512 and 189/1024, pass all eight blocks each. The global convex-mixed sector floor and prior normalized Bloch trial extend provable strict lowest-triplet ordering from g≤0.384018 to **g≤0.414364**. At g=.4 the triplet upper .80549515 is below competing singlet/higher-spin lower .83212537. At g=.65 the universal gap floor improves .00349443919→.00415376733 (18.9%); competing floor .00698887839→.00771086994 (10.3%). At the prior dimer endpoint a=.65227935, positive gap floor 9.62802423×10⁻¹⁰. [Proof and independent exact audit](research/lts-shastry-low-triplet-reserve). Off-leaderboard; conditional on the independently reproduced, credited pending plateau proof. NO proven excitation crossing or new phase boundary.
