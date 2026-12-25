@@ -1,0 +1,14 @@
+shape Bernstein/joins PASS 23 0 0.9654035308834259 0.15364975671320966
+shape Bernstein/joins PASS 26 3 0.9653945230723242 0.15365248223459455
+shape Bernstein/joins PASS 23 0 0.977308876950879 0.14992891879141057
+shape Bernstein/joins PASS 23 0 0.9819266871227942 0.1485228738228802
+shape Bernstein/joins PASS 23 0 0.979089798634044 0.14940010593123526
+all 201 exact direct inverse endpoints PASS
+local cap PASS local1 .141037699621
+local cap PASS local2 .732574000884
+universal upper symbolic (5sqrt2)^(1/3), display ceil 1.919384
+prior base comparator PASS 0.7411329810053867
+negative direct control PASS -8.790127730284462e-13
+negative direct control PASS -1.575981725259949e-12
+
+All 249 pin and live exact hashes match official; prior c/rs/sha all201 exact match prior compressed table; 249 prior floor source rows match prior compressed table; 249 current BEST exact comparator rows match frozen (live BEST SHA 85e41c60c2d0993d9bc3403efaeeb5c4dd2713ec). Five tiny gains and 244 nonwins exact replay, no material gain.
