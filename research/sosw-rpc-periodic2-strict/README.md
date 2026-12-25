@@ -1,0 +1,3 @@
+# Last two periodic dependent spin bounds independently strict
+
+16-site-axis range witness audit SHA256 d12ed5b615ea2f75151fbd19f4fac628f89c73a8662c595b90b55eeba9a6a9d2 and 12-site-axis older SOS audit SHA256 198ce8d6eeff8f41de665e832b103150a8e3c0033663c4be6c1e81c5762e9aca. All moment and exact coefficient reconstruction, positive-type phase and PSD checks completed. The two dependent J1J2 .52 bounds now use fully strict endpoints, closing the original 110-row re-certification scope. Root independent L10 J0 replay also exactly matched prior strict endpoint. Original Claude and credited source methodology retained; no claim older numbers wrong.

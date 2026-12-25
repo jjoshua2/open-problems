@@ -1,0 +1,3 @@
+# 45 material heteronuclear all-electron continuum lower improvements
+
+Proof SHA256 6509c0f35ac18ac9cf13e8359d3f9da685386bd34f77e03e79d68f89c04f813d; independent audit SHA256 585894f6a71f0772505fd635aa0d8bd67b91109da88926c214887fa813907b9c. All 139 exact spectral ranks, actual current/official source geometry and spin, exact previous floor comparator independently replayed by root and auditor. Gains 1.294023–115.512235 Ha total. Initial failed proposals and negative cases preserved; no new IDs or exact ground-energy claim.

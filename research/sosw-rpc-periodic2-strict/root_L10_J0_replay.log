@@ -1,0 +1,9 @@
+504077 moments reduced to 223992, 62 equalities
+witness certificates/square10_0-1.npz 927797d1f675417da20915509f1ee781373966a4
+original 10 0 -0.675021428516457 {'value': np.float64(-0.6749228400179799), 'mismatch': np.float64(9.847142471016404e-05), 'positivity': np.float64(3.3071488655521438e-09), 'rounding': np.float64(1.5276599645022382e-08)}
+strict block 0 max count 2455 gather 16 phase stars 21 sum envelope 9955.292026742016
+strict block 1 max count 722 gather 400 phase stars 21 sum envelope 435.61933656112325
+strict block 2 max count 319 gather 8 phase stars 21 sum envelope 22.957237609801318
+strict block 3 max count 246 gather 8 phase stars 21 sum envelope 65.45911672121682
+strict components -0.6749228400179793 9.847142517735357e-05 1.2249694587670158e-11 2.4112143925572138e-11 floor -0.6750213114795185
+EXACT OUTWARD FLOOR 10 0 -16875532787/25000000000 -0.67502131148

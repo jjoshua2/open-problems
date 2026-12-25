@@ -1,0 +1,3 @@
+# Convex two-center decomposition of actual multicenter molecules
+
+Proof SHA256 0292f652c364bd3597320e0c70e19d0026434296cf813fbd30974144a5e892ad; independent audit SHA256 e27380c1ee924c0024e033bf506379d47b05bf7de7d7c1b44c90710bb5425c7a. CH4, H2O and O3; every actual nuclear charge, pair repulsion and kinetic/e-e share covered exactly; positive distance rational dilation brackets and adverse negative sign checked. All18 rank certificates across four effective pair electronic witnesses independently and freshly replayed. Gains +58.628903, +23.242919 and +59.385235 Ha against prior registered floors. No exact ground energies or novel phase claims.
