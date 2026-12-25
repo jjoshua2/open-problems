@@ -93,7 +93,7 @@
  "n_steps": 512,
  "n_samples": 65536,
  "imag_max": 0.0,
- "wall_s": 236.09746185199765,
+ "wall_s": 269.53532833499776,
  "device": "TFRT_CPU_0",
  "netket": null,
  "jax": "0.8.3",

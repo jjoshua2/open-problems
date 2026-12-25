@@ -9,7 +9,7 @@
    "status": "warn",
    "qualified": true,
    "n_samples": 65536,
-   "wall_s": 236.09746185199765,
+   "wall_s": 269.53532833499776,
    "state_hash": "2c51abf681f1d41c",
    "variant": "first",
    "verifier": "op-verify 1 (qrec_verify v1.14.3)"
@@ -21,7 +21,7 @@
    "status": "warn",
    "qualified": true,
    "n_samples": 65536,
-   "wall_s": 271.7600522530047,
+   "wall_s": 283.0693474349973,
    "state_hash": "2c51abf681f1d41c",
    "variant": "first",
    "verifier": "op-verify 1 (qrec_verify v1.14.3)"
