@@ -2,7 +2,7 @@
 
 Last checked 2026-12-25 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**929 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**1097 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -3319,3 +3319,179 @@ The outside floor of key PY-EXT333166 also holds on the three cubic cells. These
 | Heisenberg/pyrochlore-2x2x2_128_P | -5303575149/10000000000 = -0.5303575149 S·S | -5303575149/19531250 = -271.5430476288 (Pauli) | PY-EXT333166 | attributed; reproduced |
 | Heisenberg/pyrochlore-3x3x3_432_P | -5303575149/10000000000 = -0.5303575149 S·S | -143196529023/156250000 = -916.4577857472 (Pauli) | PY-EXT333166 | attributed; reproduced |
 | Heisenberg/pyrochlore-4x4x4_1024_P | -5303575149/10000000000 = -0.5303575149 S·S | -21214300596/9765625 = -2172.3443810304 (Pauli) | PY-EXT333166 | attributed; reproduced |
+
+
+## Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC)
+
+[46 full-continuum geometry proofs, source metadata, independent integer replay, symbolic identities and exact transfer table](https://github.com/jjoshua2/open-problems/tree/f3c30f3c7bde883c7b901d8f86d7b8d50c389f63/research/certified-hchain-continuum-transfer). Positive shell/solid-ball Coulomb-square completion, nuclear short-range effective operator, full-continuum Barta supersolution with rational compact radial derivative, global finite geometry box cover. Exact fixed-point replay matches all 46 at six-decimal floor. All 168 benchmark IDs inherit the same 46 geometry floors, 46 bare continuum and 122 finite Gaussian subspace; one known exact comparator and one metadata-mismatched row excluded. The bound beats the elementary continuum united-atom Pauli floor, but is deliberately not claimed to be chemically accurate or better than known tight finite-basis values. H102 R1.8 −1.169328 Ha/atom continuum, H2 R15 −0.595647; H10 R1.8 −1.175278 across cc-pVDZ→cc-pV5Z. Existing stronger finite-basis records retained. No claim of exact state, thermodynamic limit or accepted record.
+
+| QMBL instance | Certified physical lower E/atom | QMBL storage total lower E | Key | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_102_O_R1.2_none | -59667/40000 Ha | -3043017/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_102_O_R1.8_none | -73083/62500 Ha | -3727233/31250 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_102_O_R1_none | -1639949/1000000 Ha | -83637399/500000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1.2_ccpv5z | -1508579/1000000 Ha | -1508579/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1.2_ccpvdz | -1508579/1000000 Ha | -1508579/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1.2_ccpvqz | -1508579/1000000 Ha | -1508579/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1.2_ccpvtz | -1508579/1000000 Ha | -1508579/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1.2_none | -1508579/1000000 Ha | -1508579/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1.4_ccpv5z | -1377043/1000000 Ha | -1377043/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1.4_ccpvdz | -1377043/1000000 Ha | -1377043/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1.4_ccpvqz | -1377043/1000000 Ha | -1377043/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1.4_ccpvtz | -1377043/1000000 Ha | -1377043/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1.4_none | -1377043/1000000 Ha | -1377043/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1.6_ccpv5z | -1261117/1000000 Ha | -1261117/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1.6_ccpvdz | -1261117/1000000 Ha | -1261117/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1.6_ccpvqz | -1261117/1000000 Ha | -1261117/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1.6_ccpvtz | -1261117/1000000 Ha | -1261117/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1.6_none | -1261117/1000000 Ha | -1261117/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1.8_ccpv5z | -587639/500000 Ha | -587639/50000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1.8_ccpvdz | -587639/500000 Ha | -587639/50000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1.8_ccpvqz | -587639/500000 Ha | -587639/50000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1.8_ccpvtz | -587639/500000 Ha | -587639/50000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1.8_none | -587639/500000 Ha | -587639/50000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R10_none | -127959/200000 Ha | -127959/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R15_none | -595647/1000000 Ha | -595647/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1_augccpvqz | -166157/100000 Ha | -166157/10000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1_augccpvtz | -166157/100000 Ha | -166157/10000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1_ccpv5z | -166157/100000 Ha | -166157/10000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1_ccpvdz | -166157/100000 Ha | -166157/10000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1_ccpvqz | -166157/100000 Ha | -166157/10000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1_ccpvtz | -166157/100000 Ha | -166157/10000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R1_none | -166157/100000 Ha | -166157/10000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R2.4_ccpv5z | -1072917/1000000 Ha | -1072917/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R2.4_ccpvdz | -1072917/1000000 Ha | -1072917/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R2.4_ccpvqz | -1072917/1000000 Ha | -1072917/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R2.4_ccpvtz | -1072917/1000000 Ha | -1072917/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R2.4_none | -1072917/1000000 Ha | -1072917/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R2.8_ccpv5z | -992899/1000000 Ha | -992899/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R2.8_ccpvdz | -992899/1000000 Ha | -992899/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R2.8_ccpvqz | -992899/1000000 Ha | -992899/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R2.8_ccpvtz | -992899/1000000 Ha | -992899/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R2.8_none | -992899/1000000 Ha | -992899/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R2_ccpv5z | -1154393/1000000 Ha | -1154393/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R2_ccpvdz | -1154393/1000000 Ha | -1154393/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R2_ccpvqz | -1154393/1000000 Ha | -1154393/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R2_ccpvtz | -1154393/1000000 Ha | -1154393/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R2_none | -1154393/1000000 Ha | -1154393/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R3.2_ccpv5z | -472563/500000 Ha | -472563/50000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R3.2_ccpvdz | -472563/500000 Ha | -472563/50000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R3.2_ccpvqz | -472563/500000 Ha | -472563/50000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R3.2_ccpvtz | -472563/500000 Ha | -472563/50000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R3.2_none | -472563/500000 Ha | -472563/50000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R3.6_ccpv5z | -114947/125000 Ha | -114947/12500 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R3.6_ccpvdz | -114947/125000 Ha | -114947/12500 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R3.6_ccpvqz | -114947/125000 Ha | -114947/12500 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R3.6_ccpvtz | -114947/125000 Ha | -114947/12500 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_10_O_R3.6_none | -114947/125000 Ha | -114947/12500 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_2_O_R1.4_none | -241291/200000 Ha | -241291/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_2_O_R10_none | -127959/200000 Ha | -127959/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_2_O_R15_none | -595647/1000000 Ha | -595647/500000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1.2_ccpv5z | -299217/200000 Ha | -897651/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1.2_ccpvdz | -299217/200000 Ha | -897651/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1.2_ccpvqz | -299217/200000 Ha | -897651/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1.2_ccpvtz | -299217/200000 Ha | -897651/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1.2_none | -299217/200000 Ha | -897651/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1.4_ccpv5z | -342847/250000 Ha | -1028541/25000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1.4_ccpvdz | -342847/250000 Ha | -1028541/25000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1.4_ccpvqz | -342847/250000 Ha | -1028541/25000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1.4_ccpvtz | -342847/250000 Ha | -1028541/25000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1.4_none | -342847/250000 Ha | -1028541/25000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1.6_ccpv5z | -1256169/1000000 Ha | -3768507/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1.6_ccpvdz | -1256169/1000000 Ha | -3768507/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1.6_ccpvqz | -1256169/1000000 Ha | -3768507/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1.6_ccpvtz | -1256169/1000000 Ha | -3768507/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1.6_none | -1256169/1000000 Ha | -3768507/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1.8_ccpv5z | -3659/3125 Ha | -21954/625 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1.8_ccpvdz | -3659/3125 Ha | -21954/625 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1.8_ccpvqz | -3659/3125 Ha | -21954/625 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1.8_ccpvtz | -3659/3125 Ha | -21954/625 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1.8_none | -3659/3125 Ha | -21954/625 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1_ccpv5z | -1646577/1000000 Ha | -4939731/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1_ccpvdz | -1646577/1000000 Ha | -4939731/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1_ccpvqz | -1646577/1000000 Ha | -4939731/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1_ccpvtz | -1646577/1000000 Ha | -4939731/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R1_none | -1646577/1000000 Ha | -4939731/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R2.4_ccpv5z | -534809/500000 Ha | -1604427/50000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R2.4_ccpvdz | -534809/500000 Ha | -1604427/50000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R2.4_ccpvqz | -534809/500000 Ha | -1604427/50000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R2.4_ccpvtz | -534809/500000 Ha | -1604427/50000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R2.4_none | -534809/500000 Ha | -1604427/50000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R2.8_ccpv5z | -992239/1000000 Ha | -2976717/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R2.8_ccpvdz | -992239/1000000 Ha | -2976717/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R2.8_ccpvqz | -992239/1000000 Ha | -2976717/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R2.8_ccpvtz | -992239/1000000 Ha | -2976717/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R2.8_none | -992239/1000000 Ha | -2976717/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R2_ccpv5z | -575217/500000 Ha | -1725651/50000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R2_ccpvdz | -575217/500000 Ha | -1725651/50000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R2_ccpvqz | -575217/500000 Ha | -1725651/50000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R2_ccpvtz | -575217/500000 Ha | -1725651/50000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R2_none | -575217/500000 Ha | -1725651/50000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R3.2_ccpv5z | -944549/1000000 Ha | -2833647/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R3.2_ccpvdz | -944549/1000000 Ha | -2833647/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R3.2_ccpvqz | -944549/1000000 Ha | -2833647/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R3.2_ccpvtz | -944549/1000000 Ha | -2833647/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R3.2_none | -944549/1000000 Ha | -2833647/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R3.6_ccpv5z | -919063/1000000 Ha | -2757189/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R3.6_ccpvdz | -919063/1000000 Ha | -2757189/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R3.6_ccpvqz | -919063/1000000 Ha | -2757189/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R3.6_ccpvtz | -919063/1000000 Ha | -2757189/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_30_O_R3.6_none | -919063/1000000 Ha | -2757189/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_4_O_R10_none | -127959/200000 Ha | -127959/50000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_4_O_R15_none | -595647/1000000 Ha | -595647/250000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1.2_ccpv5z | -746793/500000 Ha | -746793/10000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1.2_ccpvdz | -746793/500000 Ha | -746793/10000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1.2_ccpvqz | -746793/500000 Ha | -746793/10000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1.2_ccpvtz | -746793/500000 Ha | -746793/10000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1.2_none | -746793/500000 Ha | -746793/10000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1.4_ccpv5z | -1370257/1000000 Ha | -1370257/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1.4_ccpvdz | -1370257/1000000 Ha | -1370257/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1.4_ccpvqz | -1370257/1000000 Ha | -1370257/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1.4_ccpvtz | -1370257/1000000 Ha | -1370257/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1.4_none | -1370257/1000000 Ha | -1370257/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1.6_ccpv5z | -1255179/1000000 Ha | -1255179/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1.6_ccpvdz | -1255179/1000000 Ha | -1255179/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1.6_ccpvqz | -1255179/1000000 Ha | -1255179/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1.6_ccpvtz | -1255179/1000000 Ha | -1255179/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1.6_none | -1255179/1000000 Ha | -1255179/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1.8_ccpv5z | -1170001/1000000 Ha | -1170001/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1.8_ccpvdz | -1170001/1000000 Ha | -1170001/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1.8_ccpvqz | -1170001/1000000 Ha | -1170001/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1.8_ccpvtz | -1170001/1000000 Ha | -1170001/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1.8_none | -1170001/1000000 Ha | -1170001/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1_ccpv5z | -1643409/1000000 Ha | -1643409/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1_ccpvdz | -1643409/1000000 Ha | -1643409/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1_ccpvqz | -1643409/1000000 Ha | -1643409/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1_ccpvtz | -1643409/1000000 Ha | -1643409/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R1_none | -1643409/1000000 Ha | -1643409/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R2.4_ccpv5z | -534479/500000 Ha | -534479/10000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R2.4_ccpvdz | -534479/500000 Ha | -534479/10000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R2.4_ccpvqz | -534479/500000 Ha | -534479/10000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R2.4_ccpvtz | -534479/500000 Ha | -534479/10000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R2.4_none | -534479/500000 Ha | -534479/10000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R2.8_ccpv5z | -992107/1000000 Ha | -992107/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R2.8_ccpvdz | -992107/1000000 Ha | -992107/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R2.8_ccpvqz | -992107/1000000 Ha | -992107/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R2.8_ccpvtz | -992107/1000000 Ha | -992107/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R2.8_none | -992107/1000000 Ha | -992107/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R2_ccpv5z | -1149643/1000000 Ha | -1149643/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R2_ccpvdz | -1149643/1000000 Ha | -1149643/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R2_ccpvqz | -1149643/1000000 Ha | -1149643/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R2_ccpvtz | -1149643/1000000 Ha | -1149643/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R2_none | -1149643/1000000 Ha | -1149643/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R3.2_ccpv5z | -944433/1000000 Ha | -944433/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R3.2_ccpvdz | -944433/1000000 Ha | -944433/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R3.2_ccpvqz | -944433/1000000 Ha | -944433/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R3.2_ccpvtz | -944433/1000000 Ha | -944433/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R3.2_none | -944433/1000000 Ha | -944433/20000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R3.6_ccpv5z | -11487/12500 Ha | -11487/250 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R3.6_ccpvdz | -11487/12500 Ha | -11487/250 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R3.6_ccpvqz | -11487/12500 Ha | -11487/250 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R3.6_ccpvtz | -11487/12500 Ha | -11487/250 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_50_O_R3.6_none | -11487/12500 Ha | -11487/250 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_6_O_R10_none | -127959/200000 Ha | -383877/100000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_6_O_R15_none | -595647/1000000 Ha | -1786941/500000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_82_O_R1.2_none | -1492123/1000000 Ha | -61177043/500000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_82_O_R1_none | -1640761/1000000 Ha | -67271201/500000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_8_O_R10_none | -127959/200000 Ha | -127959/25000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
+| Hchain/chain_8_O_R15_none | -595647/1000000 Ha | -595647/125000 | HC-CONTINUUM-SMEAR | ready, continuum lower and subspace transfer |
