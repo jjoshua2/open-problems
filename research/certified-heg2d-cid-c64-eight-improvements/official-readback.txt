@@ -1,0 +1,1286 @@
+[
+  {
+    "id": "HEG2D/square_18_P_9_9_0.1",
+    "sha": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+    "current": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+    "file": "square_18_P_9_9_0.1.json",
+    "actual": [
+      "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+      "60f8b8d9eff649c826490a4e141d0aed9723ab55"
+    ],
+    "source": {
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 18,
+      "boundary": "P",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 0.1,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_18_P_9_9_0.1",
+      "rows": [
+        {
+          "energy": 722.52,
+          "sigma": 0.36,
+          "energy_variance": null,
+          "dof": 18,
+          "einf": null,
+          "v_score": null,
+          "method": "ph-AFQMC",
+          "ansatz": "HF",
+          "method_detail": "plane-wave basis, M up to 300",
+          "method_as_published": "phaseless AFQMC, plane-wave basis up to M=300",
+          "family": "AFQMC / GFMC",
+          "bound_type": "projected",
+          "bound_type_reason": "phaseless AFQMC from a Hartree-Fock trial determinant in a plane-wave basis of up to M = 300 (Secs. II.B, II.D, III): the phaseless and real-local-energy approximations make it no bound (assigned during source reading)",
+          "reference": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-12-09",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-12-09",
+            "method": "source text of arXiv:1509.01219 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading after a full read of the paper (2026-12-09)",
+            "reported_as": "40.14(2)",
+            "note": "Table I, row N = 18, rs = 0.1, column eps0/N (AF); Sec. III: imaginary time steps 0.003, 0.004, 0.006, 0.008 Ha^-1 at rs = 0.1, 0.5, 1, 2; 'the number of plane-waves ... has been raised up to M = 300 according to the number of particles and to the strength of the interaction. For all calculations, it was verified that decreasing the time step and increasing the number of plane-waves had a negligible effect on the ground state energy'; sources/1509.01219.txt line 429; version read: arXiv v1 text (sources/1509.01219.txt, the only arXiv version), end to end; the same table is printed as Table 7.1 of M. Motta's PhD thesis (Università degli Studi di Milano, 2015, doi:10.13130/motta-mario_phd2015-11-27, read over the ETH VPN 2026-12-08) with the same digits; the journal PDF (pubs.aip.org) was not reached | Sec. II.A: 'N particles moving inside a square region R of surface Omega = L^2, employing periodic boundary conditions (PBC) ... in conjunction with an Ewald summation procedure', 'energies are measured in Hartree units', Omega/N = pi rs^2 (Eq. 4); plane waves on k in (2pi/L) Z^2 (Eq. 2: Gamma, no twist); 'The ground-state energy per particle of the system is obtained adding, to the mean value of (1), the corrective constant term xi' (Eq. 3, the Madelung term); Sec. III: 'paramagnetic systems of N = 18, 26, 42 electrons' (N/2 + N/2, closed shells at Gamma); Table I caption: 'energies are measured in EHa', column eps0/N. QMBL's HF check (checks/heg-hf/hf.mjs 2 square, Gamma, 2026-12-09): E_HF/N = 40.2635 (N = 18, rs = 0.1), 0.6060 (18, 0.5), -0.1624 (18, 1), -0.1976 (18, 2), 45.9811 (26, 0.1), 0.8682 (26, 0.5), 42.3108 (42, 0.1), 0.7115 (42, 0.5), all closed shells; every AFQMC and FN value lies 0.07 to 0.16 below its HF energy, and without the Madelung term the rs = 0.1 values would sit about 2 to 2.6 higher",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": 722.34,
+          "sigma": 0.18,
+          "energy_variance": null,
+          "dof": 18,
+          "einf": null,
+          "v_score": null,
+          "method": "FN-DMC",
+          "ansatz": "SJB",
+          "method_detail": "optimised by the linear method",
+          "method_as_published": "fixed-node DMC with backflow nodal structure optimized by the Linear Method",
+          "family": "DMC",
+          "bound_type": "projected",
+          "bound_type_reason": "fixed-node diffusion Monte Carlo with an optimised backflow nodal structure (Sec. III): a projection on a trial state, not a strict variational bound (assigned during source reading)",
+          "reference": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-12-09",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-12-09",
+            "method": "source text of arXiv:1509.01219 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading after a full read of the paper (2026-12-09)",
+            "reported_as": "40.13(1)",
+            "note": "Table I, row N = 18, rs = 0.1, column eps0/N (FN); Sec. III: 'Diffusion Quantum Monte Carlo (DMC) calculation, with a nodal structure encompassing backflow correlations, optimized by means of the Linear Method'; sources/1509.01219.txt line 429; version read: arXiv v1 text (sources/1509.01219.txt, the only arXiv version), end to end; the same table is printed as Table 7.1 of M. Motta's PhD thesis (Università degli Studi di Milano, 2015, doi:10.13130/motta-mario_phd2015-11-27, read over the ETH VPN 2026-12-08) with the same digits; the journal PDF (pubs.aip.org) was not reached | Sec. II.A: 'N particles moving inside a square region R of surface Omega = L^2, employing periodic boundary conditions (PBC) ... in conjunction with an Ewald summation procedure', 'energies are measured in Hartree units', Omega/N = pi rs^2 (Eq. 4); plane waves on k in (2pi/L) Z^2 (Eq. 2: Gamma, no twist); 'The ground-state energy per particle of the system is obtained adding, to the mean value of (1), the corrective constant term xi' (Eq. 3, the Madelung term); Sec. III: 'paramagnetic systems of N = 18, 26, 42 electrons' (N/2 + N/2, closed shells at Gamma); Table I caption: 'energies are measured in EHa', column eps0/N. QMBL's HF check (checks/heg-hf/hf.mjs 2 square, Gamma, 2026-12-09): E_HF/N = 40.2635 (N = 18, rs = 0.1), 0.6060 (18, 0.5), -0.1624 (18, 1), -0.1976 (18, 2), 45.9811 (26, 0.1), 0.8682 (26, 0.5), 42.3108 (42, 0.1), 0.7115 (42, 0.5), all closed shells; every AFQMC and FN value lies 0.07 to 0.16 below its HF energy, and without the Madelung term the rs = 0.1 values would sit about 2 to 2.6 higher",
+            "secondary_of": null
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "HEG2D/square_18_P_9_9_0.5",
+    "sha": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9",
+    "current": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9",
+    "file": "square_18_P_9_9_0.5.json",
+    "actual": [
+      "517bdb8498e148eefd3dd7b0024e3c4aafe271b9",
+      "517bdb8498e148eefd3dd7b0024e3c4aafe271b9"
+    ],
+    "source": {
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 18,
+      "boundary": "P",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 0.5,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_18_P_9_9_0.5",
+      "rows": [
+        {
+          "energy": 9.0126,
+          "sigma": 0.0036,
+          "energy_variance": null,
+          "dof": 18,
+          "einf": null,
+          "v_score": null,
+          "method": "ph-AFQMC",
+          "ansatz": "HF",
+          "method_detail": "plane-wave basis, M up to 300",
+          "method_as_published": "phaseless AFQMC, plane-wave basis up to M=300",
+          "family": "AFQMC / GFMC",
+          "bound_type": "projected",
+          "bound_type_reason": "phaseless AFQMC from a Hartree-Fock trial determinant in a plane-wave basis of up to M = 300 (Secs. II.B, II.D, III): the phaseless and real-local-energy approximations make it no bound (assigned during source reading)",
+          "reference": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-12-09",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-12-09",
+            "method": "source text of arXiv:1509.01219 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading after a full read of the paper (2026-12-09)",
+            "reported_as": "0.5007(2)",
+            "note": "Table I, row N = 18, rs = 0.5, column eps0/N (AF); Sec. III: imaginary time steps 0.003, 0.004, 0.006, 0.008 Ha^-1 at rs = 0.1, 0.5, 1, 2; 'the number of plane-waves ... has been raised up to M = 300 according to the number of particles and to the strength of the interaction. For all calculations, it was verified that decreasing the time step and increasing the number of plane-waves had a negligible effect on the ground state energy'; sources/1509.01219.txt line 432; version read: arXiv v1 text (sources/1509.01219.txt, the only arXiv version), end to end; the same table is printed as Table 7.1 of M. Motta's PhD thesis (Università degli Studi di Milano, 2015, doi:10.13130/motta-mario_phd2015-11-27, read over the ETH VPN 2026-12-08) with the same digits; the journal PDF (pubs.aip.org) was not reached | Sec. II.A: 'N particles moving inside a square region R of surface Omega = L^2, employing periodic boundary conditions (PBC) ... in conjunction with an Ewald summation procedure', 'energies are measured in Hartree units', Omega/N = pi rs^2 (Eq. 4); plane waves on k in (2pi/L) Z^2 (Eq. 2: Gamma, no twist); 'The ground-state energy per particle of the system is obtained adding, to the mean value of (1), the corrective constant term xi' (Eq. 3, the Madelung term); Sec. III: 'paramagnetic systems of N = 18, 26, 42 electrons' (N/2 + N/2, closed shells at Gamma); Table I caption: 'energies are measured in EHa', column eps0/N. QMBL's HF check (checks/heg-hf/hf.mjs 2 square, Gamma, 2026-12-09): E_HF/N = 40.2635 (N = 18, rs = 0.1), 0.6060 (18, 0.5), -0.1624 (18, 1), -0.1976 (18, 2), 45.9811 (26, 0.1), 0.8682 (26, 0.5), 42.3108 (42, 0.1), 0.7115 (42, 0.5), all closed shells; every AFQMC and FN value lies 0.07 to 0.16 below its HF energy, and without the Madelung term the rs = 0.1 values would sit about 2 to 2.6 higher",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": 9.0216,
+          "sigma": 0.0036,
+          "energy_variance": null,
+          "dof": 18,
+          "einf": null,
+          "v_score": null,
+          "method": "FN-DMC",
+          "ansatz": "SJB",
+          "method_detail": "optimised by the linear method",
+          "method_as_published": "fixed-node DMC with backflow nodal structure optimized by the Linear Method",
+          "family": "DMC",
+          "bound_type": "projected",
+          "bound_type_reason": "fixed-node diffusion Monte Carlo with an optimised backflow nodal structure (Sec. III): a projection on a trial state, not a strict variational bound (assigned during source reading)",
+          "reference": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-12-09",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-12-09",
+            "method": "source text of arXiv:1509.01219 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading after a full read of the paper (2026-12-09)",
+            "reported_as": "0.5012(2)",
+            "note": "Table I, row N = 18, rs = 0.5, column eps0/N (FN); Sec. III: 'Diffusion Quantum Monte Carlo (DMC) calculation, with a nodal structure encompassing backflow correlations, optimized by means of the Linear Method'; sources/1509.01219.txt line 432; version read: arXiv v1 text (sources/1509.01219.txt, the only arXiv version), end to end; the same table is printed as Table 7.1 of M. Motta's PhD thesis (Università degli Studi di Milano, 2015, doi:10.13130/motta-mario_phd2015-11-27, read over the ETH VPN 2026-12-08) with the same digits; the journal PDF (pubs.aip.org) was not reached | Sec. II.A: 'N particles moving inside a square region R of surface Omega = L^2, employing periodic boundary conditions (PBC) ... in conjunction with an Ewald summation procedure', 'energies are measured in Hartree units', Omega/N = pi rs^2 (Eq. 4); plane waves on k in (2pi/L) Z^2 (Eq. 2: Gamma, no twist); 'The ground-state energy per particle of the system is obtained adding, to the mean value of (1), the corrective constant term xi' (Eq. 3, the Madelung term); Sec. III: 'paramagnetic systems of N = 18, 26, 42 electrons' (N/2 + N/2, closed shells at Gamma); Table I caption: 'energies are measured in EHa', column eps0/N. QMBL's HF check (checks/heg-hf/hf.mjs 2 square, Gamma, 2026-12-09): E_HF/N = 40.2635 (N = 18, rs = 0.1), 0.6060 (18, 0.5), -0.1624 (18, 1), -0.1976 (18, 2), 45.9811 (26, 0.1), 0.8682 (26, 0.5), 42.3108 (42, 0.1), 0.7115 (42, 0.5), all closed shells; every AFQMC and FN value lies 0.07 to 0.16 below its HF energy, and without the Madelung term the rs = 0.1 values would sit about 2 to 2.6 higher",
+            "secondary_of": null
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "HEG2D/square_18_P_9_9_1",
+    "sha": "92bb706e3759c0a8ea8c43cacee12f6b75795a92",
+    "current": "92bb706e3759c0a8ea8c43cacee12f6b75795a92",
+    "file": "square_18_P_9_9_1.json",
+    "actual": [
+      "92bb706e3759c0a8ea8c43cacee12f6b75795a92",
+      "92bb706e3759c0a8ea8c43cacee12f6b75795a92"
+    ],
+    "source": {
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 18,
+      "boundary": "P",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 1,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_18_P_9_9_1",
+      "rows": [
+        {
+          "energy": -4.6116,
+          "sigma": 0.0018,
+          "energy_variance": null,
+          "dof": 18,
+          "einf": null,
+          "v_score": null,
+          "method": "ph-AFQMC",
+          "ansatz": "HF",
+          "method_detail": "plane-wave basis, M up to 300",
+          "method_as_published": "phaseless AFQMC, plane-wave basis up to M=300",
+          "family": "AFQMC / GFMC",
+          "bound_type": "projected",
+          "bound_type_reason": "phaseless AFQMC from a Hartree-Fock trial determinant in a plane-wave basis of up to M = 300 (Secs. II.B, II.D, III): the phaseless and real-local-energy approximations make it no bound (assigned during source reading)",
+          "reference": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-12-09",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-12-09",
+            "method": "source text of arXiv:1509.01219 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading after a full read of the paper (2026-12-09)",
+            "reported_as": "-0.2562(1)",
+            "note": "Table I, row N = 18, rs = 1.0, column eps0/N (AF); Sec. III: imaginary time steps 0.003, 0.004, 0.006, 0.008 Ha^-1 at rs = 0.1, 0.5, 1, 2; 'the number of plane-waves ... has been raised up to M = 300 according to the number of particles and to the strength of the interaction. For all calculations, it was verified that decreasing the time step and increasing the number of plane-waves had a negligible effect on the ground state energy'; sources/1509.01219.txt line 435; version read: arXiv v1 text (sources/1509.01219.txt, the only arXiv version), end to end; the same table is printed as Table 7.1 of M. Motta's PhD thesis (Università degli Studi di Milano, 2015, doi:10.13130/motta-mario_phd2015-11-27, read over the ETH VPN 2026-12-08) with the same digits; the journal PDF (pubs.aip.org) was not reached | Sec. II.A: 'N particles moving inside a square region R of surface Omega = L^2, employing periodic boundary conditions (PBC) ... in conjunction with an Ewald summation procedure', 'energies are measured in Hartree units', Omega/N = pi rs^2 (Eq. 4); plane waves on k in (2pi/L) Z^2 (Eq. 2: Gamma, no twist); 'The ground-state energy per particle of the system is obtained adding, to the mean value of (1), the corrective constant term xi' (Eq. 3, the Madelung term); Sec. III: 'paramagnetic systems of N = 18, 26, 42 electrons' (N/2 + N/2, closed shells at Gamma); Table I caption: 'energies are measured in EHa', column eps0/N. QMBL's HF check (checks/heg-hf/hf.mjs 2 square, Gamma, 2026-12-09): E_HF/N = 40.2635 (N = 18, rs = 0.1), 0.6060 (18, 0.5), -0.1624 (18, 1), -0.1976 (18, 2), 45.9811 (26, 0.1), 0.8682 (26, 0.5), 42.3108 (42, 0.1), 0.7115 (42, 0.5), all closed shells; every AFQMC and FN value lies 0.07 to 0.16 below its HF energy, and without the Madelung term the rs = 0.1 values would sit about 2 to 2.6 higher",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -4.644,
+          "sigma": 0.0018,
+          "energy_variance": null,
+          "dof": 18,
+          "einf": null,
+          "v_score": null,
+          "method": "FN-DMC",
+          "ansatz": "SJB",
+          "method_detail": "optimised by the linear method",
+          "method_as_published": "fixed-node DMC with backflow nodal structure optimized by the Linear Method",
+          "family": "DMC",
+          "bound_type": "projected",
+          "bound_type_reason": "fixed-node diffusion Monte Carlo with an optimised backflow nodal structure (Sec. III): a projection on a trial state, not a strict variational bound (assigned during source reading)",
+          "reference": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-12-09",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-12-09",
+            "method": "source text of arXiv:1509.01219 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading after a full read of the paper (2026-12-09)",
+            "reported_as": "-0.2580(1)",
+            "note": "Table I, row N = 18, rs = 1.0, column eps0/N (FN); Sec. III: 'Diffusion Quantum Monte Carlo (DMC) calculation, with a nodal structure encompassing backflow correlations, optimized by means of the Linear Method'; sources/1509.01219.txt line 435; version read: arXiv v1 text (sources/1509.01219.txt, the only arXiv version), end to end; the same table is printed as Table 7.1 of M. Motta's PhD thesis (Università degli Studi di Milano, 2015, doi:10.13130/motta-mario_phd2015-11-27, read over the ETH VPN 2026-12-08) with the same digits; the journal PDF (pubs.aip.org) was not reached | Sec. II.A: 'N particles moving inside a square region R of surface Omega = L^2, employing periodic boundary conditions (PBC) ... in conjunction with an Ewald summation procedure', 'energies are measured in Hartree units', Omega/N = pi rs^2 (Eq. 4); plane waves on k in (2pi/L) Z^2 (Eq. 2: Gamma, no twist); 'The ground-state energy per particle of the system is obtained adding, to the mean value of (1), the corrective constant term xi' (Eq. 3, the Madelung term); Sec. III: 'paramagnetic systems of N = 18, 26, 42 electrons' (N/2 + N/2, closed shells at Gamma); Table I caption: 'energies are measured in EHa', column eps0/N. QMBL's HF check (checks/heg-hf/hf.mjs 2 square, Gamma, 2026-12-09): E_HF/N = 40.2635 (N = 18, rs = 0.1), 0.6060 (18, 0.5), -0.1624 (18, 1), -0.1976 (18, 2), 45.9811 (26, 0.1), 0.8682 (26, 0.5), 42.3108 (42, 0.1), 0.7115 (42, 0.5), all closed shells; every AFQMC and FN value lies 0.07 to 0.16 below its HF energy, and without the Madelung term the rs = 0.1 values would sit about 2 to 2.6 higher",
+            "secondary_of": null
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "HEG2D/square_18_P_9_9_2",
+    "sha": "4515097b80019c6b5c919581b0c463dadee2099c",
+    "current": "4515097b80019c6b5c919581b0c463dadee2099c",
+    "file": "square_18_P_9_9_2.json",
+    "actual": [
+      "4515097b80019c6b5c919581b0c463dadee2099c",
+      "4515097b80019c6b5c919581b0c463dadee2099c"
+    ],
+    "source": {
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 18,
+      "boundary": "P",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 2,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_18_P_9_9_2",
+      "rows": [
+        {
+          "energy": -4.851,
+          "sigma": 0.0018,
+          "energy_variance": null,
+          "dof": 18,
+          "einf": null,
+          "v_score": null,
+          "method": "ph-AFQMC",
+          "ansatz": "HF",
+          "method_detail": "plane-wave basis, M up to 300",
+          "method_as_published": "phaseless AFQMC, plane-wave basis up to M=300",
+          "family": "AFQMC / GFMC",
+          "bound_type": "projected",
+          "bound_type_reason": "phaseless AFQMC from a Hartree-Fock trial determinant in a plane-wave basis of up to M = 300 (Secs. II.B, II.D, III): the phaseless and real-local-energy approximations make it no bound (assigned during source reading)",
+          "reference": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-12-09",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-12-09",
+            "method": "source text of arXiv:1509.01219 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading after a full read of the paper (2026-12-09)",
+            "reported_as": "-0.2695(1)",
+            "note": "Table I, row N = 18, rs = 2.0, column eps0/N (AF); Sec. III: imaginary time steps 0.003, 0.004, 0.006, 0.008 Ha^-1 at rs = 0.1, 0.5, 1, 2; 'the number of plane-waves ... has been raised up to M = 300 according to the number of particles and to the strength of the interaction. For all calculations, it was verified that decreasing the time step and increasing the number of plane-waves had a negligible effect on the ground state energy'; sources/1509.01219.txt line 438; version read: arXiv v1 text (sources/1509.01219.txt, the only arXiv version), end to end; the same table is printed as Table 7.1 of M. Motta's PhD thesis (Università degli Studi di Milano, 2015, doi:10.13130/motta-mario_phd2015-11-27, read over the ETH VPN 2026-12-08) with the same digits; the journal PDF (pubs.aip.org) was not reached | Sec. II.A: 'N particles moving inside a square region R of surface Omega = L^2, employing periodic boundary conditions (PBC) ... in conjunction with an Ewald summation procedure', 'energies are measured in Hartree units', Omega/N = pi rs^2 (Eq. 4); plane waves on k in (2pi/L) Z^2 (Eq. 2: Gamma, no twist); 'The ground-state energy per particle of the system is obtained adding, to the mean value of (1), the corrective constant term xi' (Eq. 3, the Madelung term); Sec. III: 'paramagnetic systems of N = 18, 26, 42 electrons' (N/2 + N/2, closed shells at Gamma); Table I caption: 'energies are measured in EHa', column eps0/N. QMBL's HF check (checks/heg-hf/hf.mjs 2 square, Gamma, 2026-12-09): E_HF/N = 40.2635 (N = 18, rs = 0.1), 0.6060 (18, 0.5), -0.1624 (18, 1), -0.1976 (18, 2), 45.9811 (26, 0.1), 0.8682 (26, 0.5), 42.3108 (42, 0.1), 0.7115 (42, 0.5), all closed shells; every AFQMC and FN value lies 0.07 to 0.16 below its HF energy, and without the Madelung term the rs = 0.1 values would sit about 2 to 2.6 higher",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -4.8906,
+          "sigma": 0.0018,
+          "energy_variance": null,
+          "dof": 18,
+          "einf": null,
+          "v_score": null,
+          "method": "FN-DMC",
+          "ansatz": "SJB",
+          "method_detail": "optimised by the linear method",
+          "method_as_published": "fixed-node DMC with backflow nodal structure optimized by the Linear Method",
+          "family": "DMC",
+          "bound_type": "projected",
+          "bound_type_reason": "fixed-node diffusion Monte Carlo with an optimised backflow nodal structure (Sec. III): a projection on a trial state, not a strict variational bound (assigned during source reading)",
+          "reference": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-12-09",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-12-09",
+            "method": "source text of arXiv:1509.01219 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading after a full read of the paper (2026-12-09)",
+            "reported_as": "-0.2717(1)",
+            "note": "Table I, row N = 18, rs = 2.0, column eps0/N (FN); Sec. III: 'Diffusion Quantum Monte Carlo (DMC) calculation, with a nodal structure encompassing backflow correlations, optimized by means of the Linear Method'; sources/1509.01219.txt line 438; version read: arXiv v1 text (sources/1509.01219.txt, the only arXiv version), end to end; the same table is printed as Table 7.1 of M. Motta's PhD thesis (Università degli Studi di Milano, 2015, doi:10.13130/motta-mario_phd2015-11-27, read over the ETH VPN 2026-12-08) with the same digits; the journal PDF (pubs.aip.org) was not reached | Sec. II.A: 'N particles moving inside a square region R of surface Omega = L^2, employing periodic boundary conditions (PBC) ... in conjunction with an Ewald summation procedure', 'energies are measured in Hartree units', Omega/N = pi rs^2 (Eq. 4); plane waves on k in (2pi/L) Z^2 (Eq. 2: Gamma, no twist); 'The ground-state energy per particle of the system is obtained adding, to the mean value of (1), the corrective constant term xi' (Eq. 3, the Madelung term); Sec. III: 'paramagnetic systems of N = 18, 26, 42 electrons' (N/2 + N/2, closed shells at Gamma); Table I caption: 'energies are measured in EHa', column eps0/N. QMBL's HF check (checks/heg-hf/hf.mjs 2 square, Gamma, 2026-12-09): E_HF/N = 40.2635 (N = 18, rs = 0.1), 0.6060 (18, 0.5), -0.1624 (18, 1), -0.1976 (18, 2), 45.9811 (26, 0.1), 0.8682 (26, 0.5), 42.3108 (42, 0.1), 0.7115 (42, 0.5), all closed shells; every AFQMC and FN value lies 0.07 to 0.16 below its HF energy, and without the Madelung term the rs = 0.1 values would sit about 2 to 2.6 higher",
+            "secondary_of": null
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "HEG2D/square_26_P_13_13_0.1",
+    "sha": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+    "current": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+    "file": "square_26_P_13_13_0.1.json",
+    "actual": [
+      "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+      "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26"
+    ],
+    "source": {
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 26,
+      "boundary": "P",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 0.1,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_26_P_13_13_0.1",
+      "rows": [
+        {
+          "energy": 1191.32,
+          "sigma": 0.26,
+          "energy_variance": null,
+          "dof": 26,
+          "einf": null,
+          "v_score": null,
+          "method": "ph-AFQMC",
+          "ansatz": "HF",
+          "method_detail": "plane-wave basis, M up to 300",
+          "method_as_published": "phaseless AFQMC, plane-wave basis up to M=300",
+          "family": "AFQMC / GFMC",
+          "bound_type": "projected",
+          "bound_type_reason": "phaseless AFQMC from a Hartree-Fock trial determinant in a plane-wave basis of up to M = 300 (Secs. II.B, II.D, III): the phaseless and real-local-energy approximations make it no bound (assigned during source reading)",
+          "reference": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-12-09",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-12-09",
+            "method": "source text of arXiv:1509.01219 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading after a full read of the paper (2026-12-09)",
+            "reported_as": "45.82(1)",
+            "note": "Table I, row N = 26, rs = 0.1, column eps0/N (AF); Sec. III: imaginary time steps 0.003, 0.004, 0.006, 0.008 Ha^-1 at rs = 0.1, 0.5, 1, 2; 'the number of plane-waves ... has been raised up to M = 300 according to the number of particles and to the strength of the interaction. For all calculations, it was verified that decreasing the time step and increasing the number of plane-waves had a negligible effect on the ground state energy'; sources/1509.01219.txt line 430; version read: arXiv v1 text (sources/1509.01219.txt, the only arXiv version), end to end; the same table is printed as Table 7.1 of M. Motta's PhD thesis (Università degli Studi di Milano, 2015, doi:10.13130/motta-mario_phd2015-11-27, read over the ETH VPN 2026-12-08) with the same digits; the journal PDF (pubs.aip.org) was not reached | Sec. II.A: 'N particles moving inside a square region R of surface Omega = L^2, employing periodic boundary conditions (PBC) ... in conjunction with an Ewald summation procedure', 'energies are measured in Hartree units', Omega/N = pi rs^2 (Eq. 4); plane waves on k in (2pi/L) Z^2 (Eq. 2: Gamma, no twist); 'The ground-state energy per particle of the system is obtained adding, to the mean value of (1), the corrective constant term xi' (Eq. 3, the Madelung term); Sec. III: 'paramagnetic systems of N = 18, 26, 42 electrons' (N/2 + N/2, closed shells at Gamma); Table I caption: 'energies are measured in EHa', column eps0/N. QMBL's HF check (checks/heg-hf/hf.mjs 2 square, Gamma, 2026-12-09): E_HF/N = 40.2635 (N = 18, rs = 0.1), 0.6060 (18, 0.5), -0.1624 (18, 1), -0.1976 (18, 2), 45.9811 (26, 0.1), 0.8682 (26, 0.5), 42.3108 (42, 0.1), 0.7115 (42, 0.5), all closed shells; every AFQMC and FN value lies 0.07 to 0.16 below its HF energy, and without the Madelung term the rs = 0.1 values would sit about 2 to 2.6 higher",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": 1191.06,
+          "sigma": 0.26,
+          "energy_variance": null,
+          "dof": 26,
+          "einf": null,
+          "v_score": null,
+          "method": "FN-DMC",
+          "ansatz": "SJB",
+          "method_detail": "optimised by the linear method",
+          "method_as_published": "fixed-node DMC with backflow nodal structure optimized by the Linear Method",
+          "family": "DMC",
+          "bound_type": "projected",
+          "bound_type_reason": "fixed-node diffusion Monte Carlo with an optimised backflow nodal structure (Sec. III): a projection on a trial state, not a strict variational bound (assigned during source reading)",
+          "reference": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-12-09",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-12-09",
+            "method": "source text of arXiv:1509.01219 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading after a full read of the paper (2026-12-09)",
+            "reported_as": "45.81(1)",
+            "note": "Table I, row N = 26, rs = 0.1, column eps0/N (FN); Sec. III: 'Diffusion Quantum Monte Carlo (DMC) calculation, with a nodal structure encompassing backflow correlations, optimized by means of the Linear Method'; sources/1509.01219.txt line 430; version read: arXiv v1 text (sources/1509.01219.txt, the only arXiv version), end to end; the same table is printed as Table 7.1 of M. Motta's PhD thesis (Università degli Studi di Milano, 2015, doi:10.13130/motta-mario_phd2015-11-27, read over the ETH VPN 2026-12-08) with the same digits; the journal PDF (pubs.aip.org) was not reached | Sec. II.A: 'N particles moving inside a square region R of surface Omega = L^2, employing periodic boundary conditions (PBC) ... in conjunction with an Ewald summation procedure', 'energies are measured in Hartree units', Omega/N = pi rs^2 (Eq. 4); plane waves on k in (2pi/L) Z^2 (Eq. 2: Gamma, no twist); 'The ground-state energy per particle of the system is obtained adding, to the mean value of (1), the corrective constant term xi' (Eq. 3, the Madelung term); Sec. III: 'paramagnetic systems of N = 18, 26, 42 electrons' (N/2 + N/2, closed shells at Gamma); Table I caption: 'energies are measured in EHa', column eps0/N. QMBL's HF check (checks/heg-hf/hf.mjs 2 square, Gamma, 2026-12-09): E_HF/N = 40.2635 (N = 18, rs = 0.1), 0.6060 (18, 0.5), -0.1624 (18, 1), -0.1976 (18, 2), 45.9811 (26, 0.1), 0.8682 (26, 0.5), 42.3108 (42, 0.1), 0.7115 (42, 0.5), all closed shells; every AFQMC and FN value lies 0.07 to 0.16 below its HF energy, and without the Madelung term the rs = 0.1 values would sit about 2 to 2.6 higher",
+            "secondary_of": null
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "HEG2D/square_26_P_13_13_0.5",
+    "sha": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+    "current": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+    "file": "square_26_P_13_13_0.5.json",
+    "actual": [
+      "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+      "4ad1a6fb677b907a1aa2a83a41480c017eed3e37"
+    ],
+    "source": {
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 26,
+      "boundary": "P",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 0.5,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_26_P_13_13_0.5",
+      "rows": [
+        {
+          "energy": 19.136,
+          "sigma": 0.0052,
+          "energy_variance": null,
+          "dof": 26,
+          "einf": null,
+          "v_score": null,
+          "method": "ph-AFQMC",
+          "ansatz": "HF",
+          "method_detail": "plane-wave basis, M up to 300",
+          "method_as_published": "phaseless AFQMC, plane-wave basis up to M=300",
+          "family": "AFQMC / GFMC",
+          "bound_type": "projected",
+          "bound_type_reason": "phaseless AFQMC from a Hartree-Fock trial determinant in a plane-wave basis of up to M = 300 (Secs. II.B, II.D, III): the phaseless and real-local-energy approximations make it no bound (assigned during source reading)",
+          "reference": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-12-09",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-12-09",
+            "method": "source text of arXiv:1509.01219 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading after a full read of the paper (2026-12-09)",
+            "reported_as": "0.7360(2)",
+            "note": "Table I, row N = 26, rs = 0.5, column eps0/N (AF); Sec. III: imaginary time steps 0.003, 0.004, 0.006, 0.008 Ha^-1 at rs = 0.1, 0.5, 1, 2; 'the number of plane-waves ... has been raised up to M = 300 according to the number of particles and to the strength of the interaction. For all calculations, it was verified that decreasing the time step and increasing the number of plane-waves had a negligible effect on the ground state energy'; sources/1509.01219.txt line 433; version read: arXiv v1 text (sources/1509.01219.txt, the only arXiv version), end to end; the same table is printed as Table 7.1 of M. Motta's PhD thesis (Università degli Studi di Milano, 2015, doi:10.13130/motta-mario_phd2015-11-27, read over the ETH VPN 2026-12-08) with the same digits; the journal PDF (pubs.aip.org) was not reached | Sec. II.A: 'N particles moving inside a square region R of surface Omega = L^2, employing periodic boundary conditions (PBC) ... in conjunction with an Ewald summation procedure', 'energies are measured in Hartree units', Omega/N = pi rs^2 (Eq. 4); plane waves on k in (2pi/L) Z^2 (Eq. 2: Gamma, no twist); 'The ground-state energy per particle of the system is obtained adding, to the mean value of (1), the corrective constant term xi' (Eq. 3, the Madelung term); Sec. III: 'paramagnetic systems of N = 18, 26, 42 electrons' (N/2 + N/2, closed shells at Gamma); Table I caption: 'energies are measured in EHa', column eps0/N. QMBL's HF check (checks/heg-hf/hf.mjs 2 square, Gamma, 2026-12-09): E_HF/N = 40.2635 (N = 18, rs = 0.1), 0.6060 (18, 0.5), -0.1624 (18, 1), -0.1976 (18, 2), 45.9811 (26, 0.1), 0.8682 (26, 0.5), 42.3108 (42, 0.1), 0.7115 (42, 0.5), all closed shells; every AFQMC and FN value lies 0.07 to 0.16 below its HF energy, and without the Madelung term the rs = 0.1 values would sit about 2 to 2.6 higher",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": 19.0476,
+          "sigma": 0.0208,
+          "energy_variance": null,
+          "dof": 26,
+          "einf": null,
+          "v_score": null,
+          "method": "FN-DMC",
+          "ansatz": "SJB",
+          "method_detail": "optimised by the linear method",
+          "method_as_published": "fixed-node DMC with backflow nodal structure optimized by the Linear Method",
+          "family": "DMC",
+          "bound_type": "projected",
+          "bound_type_reason": "fixed-node diffusion Monte Carlo with an optimised backflow nodal structure (Sec. III): a projection on a trial state, not a strict variational bound (assigned during source reading)",
+          "reference": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-12-09",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-12-09",
+            "method": "source text of arXiv:1509.01219 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading after a full read of the paper (2026-12-09)",
+            "reported_as": "0.7326(8)",
+            "note": "Table I, row N = 26, rs = 0.5, column eps0/N (FN); Sec. III: 'Diffusion Quantum Monte Carlo (DMC) calculation, with a nodal structure encompassing backflow correlations, optimized by means of the Linear Method'; sources/1509.01219.txt line 433; version read: arXiv v1 text (sources/1509.01219.txt, the only arXiv version), end to end; the same table is printed as Table 7.1 of M. Motta's PhD thesis (Università degli Studi di Milano, 2015, doi:10.13130/motta-mario_phd2015-11-27, read over the ETH VPN 2026-12-08) with the same digits; the journal PDF (pubs.aip.org) was not reached | Sec. II.A: 'N particles moving inside a square region R of surface Omega = L^2, employing periodic boundary conditions (PBC) ... in conjunction with an Ewald summation procedure', 'energies are measured in Hartree units', Omega/N = pi rs^2 (Eq. 4); plane waves on k in (2pi/L) Z^2 (Eq. 2: Gamma, no twist); 'The ground-state energy per particle of the system is obtained adding, to the mean value of (1), the corrective constant term xi' (Eq. 3, the Madelung term); Sec. III: 'paramagnetic systems of N = 18, 26, 42 electrons' (N/2 + N/2, closed shells at Gamma); Table I caption: 'energies are measured in EHa', column eps0/N. QMBL's HF check (checks/heg-hf/hf.mjs 2 square, Gamma, 2026-12-09): E_HF/N = 40.2635 (N = 18, rs = 0.1), 0.6060 (18, 0.5), -0.1624 (18, 1), -0.1976 (18, 2), 45.9811 (26, 0.1), 0.8682 (26, 0.5), 42.3108 (42, 0.1), 0.7115 (42, 0.5), all closed shells; every AFQMC and FN value lies 0.07 to 0.16 below its HF energy, and without the Madelung term the rs = 0.1 values would sit about 2 to 2.6 higher",
+            "secondary_of": null
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "HEG2D/square_26_P_13_13_1",
+    "sha": "df2c31e05d4915ee3729e5b9c10d43edb33ce3a0",
+    "current": "df2c31e05d4915ee3729e5b9c10d43edb33ce3a0",
+    "file": "square_26_P_13_13_1.json",
+    "actual": [
+      "df2c31e05d4915ee3729e5b9c10d43edb33ce3a0",
+      "df2c31e05d4915ee3729e5b9c10d43edb33ce3a0"
+    ],
+    "source": {
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 26,
+      "boundary": "P",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 1,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_26_P_13_13_1",
+      "rows": [
+        {
+          "energy": -4.81,
+          "sigma": 0.013,
+          "energy_variance": null,
+          "dof": 26,
+          "einf": null,
+          "v_score": null,
+          "method": "VMC",
+          "ansatz": "SJ",
+          "method_detail": "RPA (Gaskell) pseudopotential",
+          "method_as_published": "VMC (Slater-Jastrow, RPA pseudopotential)",
+          "family": "classic VMC",
+          "bound_type": "variational",
+          "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+          "reference": "B. Tanatar & D. M. Ceperley, Ground state of the two-dimensional electron gas, Phys. Rev. B 39, 5005 (1989), doi:10.1103/PhysRevB.39.5005",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-22",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-22",
+            "method": "doi:10.1103/PhysRevB.39.5005: text layer of the publisher PDF (1989 scan), every number checked against the page image at 300 dpi; no LLM transcription of numbers; single reading + page-image check",
+            "reported_as": "−0.370(1)",
+            "note": "Table I (normal fluid), row N = 26, column rs = 1; dl/tanatar-ceperley-1989.txt line 162; printed in Ry per electron; matches the page image | Energies in Ry per electron ('Energies in this paper are in units of rydbergs/electron'), converted × 1/2. Ewald sums with each electron's own images ('an electron must also interact with all of its own images which form a square lattice'): the Madelung term is included. Square simulation cell, periodic boundary conditions, plane-wave orbitals filling closed shells (Gamma). Printed: orbitals 'the set of plane waves with wave vectors less than or equal to the Fermi wave vector' (lines 136-138), allowed momenta 'on a lattice reciprocal to that of the simulation cell' (line 154, Gamma), 'the number of electrons is chosen so that a shell is always filled' (lines 180-181), Ewald sums with periodic boundary conditions (line 139), and the own-image term with 'images which form a square lattice' (lines 199-203, square cell). Every number checked against the page image (300 dpi).",
+            "secondary_of": null
+          },
+          "corrections": [
+            {
+              "field": "verified.note",
+              "edit": [
+                "QMBL's HF check (checks/heg-hf/hf.mjs, square cell): E - E_HF per electron is -0.099 Ha at N = 26, rs = 1, -0.046 at N = 26, rs = 5, -0.0078 at N = 114, rs = 50, -0.0112 at N = 37 polarized, rs = 5 and -0.0023 at N = 113 polarized, rs = 75, close to the paper's E_c(rs) (Tables I, II); without the Madelung term the N = 26, rs = 1 energy would sit 0.216 Ha per electron higher. ",
+                "Printed: orbitals 'the set of plane waves with wave vectors less than or equal to the Fermi wave vector' (lines 136-138), allowed momenta 'on a lattice reciprocal to that of the simulation cell' (line 154, Gamma), 'the number of electrons is chosen so that a shell is always filled' (lines 180-181), Ewald sums with periodic boundary conditions (line 139), and the own-image term with 'images which form a square lattice' (lines 199-203, square cell). "
+              ],
+              "location": "dl/tanatar-ceperley-1989.txt lines 43, 136-139, 154, 180-181, 199-203",
+              "version_read": "qmbl-runs/qmbl-worklist/2026-10-22-quoted-primaries/dl/tanatar-ceperley-1989.txt (PRB 39, 5005; not in sources/)",
+              "conversion": "none (text field)",
+              "checked_on": "2026-12-01",
+              "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. Since 2026-12-01 that energy is used only to convert a printed correlation energy to a total (RULES.md 5, 12.3), never as evidence of a convention, so the printed passage that states the convention replaces it. Wording only; no number changes.",
+              "source_entry": "hf-notes-2026-12-01 B. Tanatar & D. M. Ceper 19",
+              "from": "Table I (normal fluid), row N = 26, column rs = 1; dl/tanatar-ceperley-1989.txt line 162; printed in Ry per electron; matches the page image | Energies in Ry per electron ('Energies in this paper are in units of rydbergs/electron'), converted × 1/2. Ewald sums with each electron's own images ('an electron must also interact with all of its own images which form a square lattice'): the Madelung term is included. Square simulation cell, periodic boundary conditions, plane-wave orbitals filling closed shells (Gamma). QMBL's HF check (checks/heg-hf/hf.mjs, square cell): E - E_HF per electron is -0.099 Ha at N = 26, rs = 1, -0.046 at N = 26, rs = 5, -0.0078 at N = 114, rs = 50, -0.0112 at N = 37 polarized, rs = 5 and -0.0023 at N = 113 polarized, rs = 75, close to the paper's E_c(rs) (Tables I, II); without the Madelung term the N = 26, rs = 1 energy would sit 0.216 Ha per electron higher. Every number checked against the page image (300 dpi).",
+              "to": "Table I (normal fluid), row N = 26, column rs = 1; dl/tanatar-ceperley-1989.txt line 162; printed in Ry per electron; matches the page image | Energies in Ry per electron ('Energies in this paper are in units of rydbergs/electron'), converted × 1/2. Ewald sums with each electron's own images ('an electron must also interact with all of its own images which form a square lattice'): the Madelung term is included. Square simulation cell, periodic boundary conditions, plane-wave orbitals filling closed shells (Gamma). Printed: orbitals 'the set of plane waves with wave vectors less than or equal to the Fermi wave vector' (lines 136-138), allowed momenta 'on a lattice reciprocal to that of the simulation cell' (line 154, Gamma), 'the number of electrons is chosen so that a shell is always filled' (lines 180-181), Ewald sums with periodic boundary conditions (line 139), and the own-image term with 'images which form a square lattice' (lines 199-203, square cell). Every number checked against the page image (300 dpi)."
+            }
+          ]
+        },
+        {
+          "energy": -5.0986,
+          "sigma": 0.0026,
+          "energy_variance": null,
+          "dof": 26,
+          "einf": null,
+          "v_score": null,
+          "method": "FN-DMC",
+          "ansatz": "SJB",
+          "method_detail": "optimised by the linear method",
+          "method_as_published": "fixed-node DMC with backflow nodal structure optimized by the Linear Method",
+          "family": "DMC",
+          "bound_type": "projected",
+          "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+          "reference": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-11-29",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-11-29",
+            "method": "source text of arXiv:1509.01219 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; adversarial re-read: confirmed",
+            "reported_as": "-0.1961(1)",
+            "note": "Table I, row N=26 rs=1.0, column eps0N (FN); text: 'obtained via Diffusion Quantum Monte Carlo (DMC) calculation, with a nodal structure encompassing backflow correlations, optimized by means of the Linear Method' | As for the AFQMC row; same Table I. Below catalogue best -0.185.",
+            "secondary_of": null
+          },
+          "corrections": [
+            {
+              "field": "peer_reviewed",
+              "to": true,
+              "reported_as": "-0.1961(1) per particle, E_Ha",
+              "location": "Table I, row N = 26, rs = 1.0, column eps0N (FN)",
+              "version_read": "arXiv:1509.01219v1 PDF (sha256 3d9f19a2), pypdf layout mode; J. Chem. Phys. 143, 164108 (2015) not readable (pubs.aip.org HTTP 403)",
+              "conversion": "-0.1961 * 26 = -5.0986; sigma 0.0001 * 26 = 0.0026",
+              "checked_on": "2026-12-01",
+              "reason": "Published as J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666 (Crossref: same four authors; the journal title differs from the arXiv title \"Imaginary Time Correlations for a High-Density two-dimensional Electron Gas\"). The loader marked an arXiv-only reference. Value, sigma, units (Hartree, per particle, Ewald with the Madelung constant xi added, Eq. 3), cluster (square cell, PBC, paramagnetic N/2 + N/2, closed shell at Gamma), rs and bound_type (projected) all agree. HF check with checks/heg-hf/hf.mjs (2D square, Gamma): E_HF/N = -0.08640 (N=26) and -0.12869 (N=42) at rs = 1, and 45.981 / 42.311 at rs = 0.1 against the paper's 45.81(1) / 42.17(1) FN: units, Madelung term and shell filling agree. Own computation (Moroni is an author; refs [11, 38] are methods papers). Journal version (AIP) returned HTTP 403: arXiv v1 read only.",
+              "source_entry": "RP4-heisenberg-j1j2-heg2d#0",
+              "from": false
+            },
+            {
+              "field": "reference",
+              "to": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+              "reported_as": "-0.1961(1) per particle, E_Ha",
+              "location": "Table I, row N = 26, rs = 1.0, column eps0N (FN)",
+              "version_read": "arXiv:1509.01219v1; Crossref record of doi:10.1063/1.4934666",
+              "conversion": "-0.1961 * 26 = -5.0986; sigma 0.0001 * 26 = 0.0026",
+              "checked_on": "2026-12-01",
+              "reason": "Reference names the journal version and the authors.",
+              "source_entry": "RP4-heisenberg-j1j2-heg2d#1",
+              "from": "arXiv:1509.01219"
+            }
+          ]
+        },
+        {
+          "energy": -4.9946,
+          "sigma": 0.0026,
+          "energy_variance": null,
+          "dof": 26,
+          "einf": null,
+          "v_score": null,
+          "method": "ph-AFQMC",
+          "ansatz": "HF",
+          "method_detail": "plane-wave basis, M up to 300",
+          "method_as_published": "phaseless AFQMC, plane-wave basis up to M=300",
+          "family": "AFQMC / GFMC",
+          "bound_type": "projected",
+          "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+          "reference": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-11-30",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-11-30",
+            "method": "source text of arXiv:1509.01219 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; adversarial re-read: confirmed; convention re-read 2026-11-29: implied",
+            "reported_as": "-0.1921(1)",
+            "note": "Table I, row N=26 rs=1.0, column eps0N (AF) | implied: Sec. II.A: \"we simulate a system of N particles moving inside a square region R of surface Omega = L^2, employing periodic boundary conditions (PBC) ... energies are measured in Hartree units EHa\"; basis \"phi_k,sigma(r,w) = e^{ik.r}/sqrt(Omega) ... k in (2pi/L) Z^2\"; \"The ground-state energy per par (Sec. II.A Eqs. 1-4; Sec. III (paramagnetic systems); Table I); All items are printed or directly implied: Hartree units, energy per particle (Table I 'column eps0N' = ground-state energy per particle of the N-particle cell), square periodic cell with Omega/N = pi rs^2, plane waves on k in (2pi/L)Z^2 (contains k=0, no twist = Gamma), Ewald term xi included in th",
+            "secondary_of": null
+          },
+          "corrections": [
+            {
+              "field": "peer_reviewed",
+              "to": true,
+              "reported_as": "-0.1921(1) EHa per particle (column eps0N (AF))",
+              "location": "Table I (p. 8), row N = 26, rs = 1.0, column eps0N (AF)",
+              "version_read": "arXiv:1509.01219v1 PDF (only version; pypdf layout + plain); journal PDF not reached (pubs.aip.org HTTP 403), Crossref record doi:10.1063/1.4934666 read",
+              "conversion": "-0.1921 x 26 = -4.9946; sigma 1e-4 x 26 = 0.0026",
+              "checked_on": "2026-12-01",
+              "reason": "Published: J. Chem. Phys. 143, 164108 (2015) (arXiv abs journal-ref/DOI; Crossref). The pass marked the row false. Value check: Hartree, Madelung term included (HF check in card C1), square PBC cell, Gamma, 13+13; between RPA -0.1847 and FN-DMC -0.1961 of the same row; projected (phaseless AFQMC, finite basis up to M = 300). Journal text itself not read (see version_read); the arXiv value is the one checked. The other rows of this paper already carry peer_reviewed true where they exist.",
+              "source_entry": "RP2-heisenberg-j1j2-heg2d#38",
+              "from": false
+            },
+            {
+              "field": "reference",
+              "to": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+              "reported_as": "-0.1921(1) EHa per particle (column eps0N (AF))",
+              "location": "Table I (p. 8), row N = 26, rs = 1.0, column eps0N (AF)",
+              "version_read": "arXiv:1509.01219v1 PDF (only version; pypdf layout + plain); journal PDF not reached (pubs.aip.org HTTP 403), Crossref record doi:10.1063/1.4934666 read",
+              "conversion": "-0.1921 x 26 = -4.9946; sigma 1e-4 x 26 = 0.0026",
+              "checked_on": "2026-12-01",
+              "reason": "Bare arXiv id (or publisher series name) for a published paper; the other QMBL rows of this paper cite authors, title and venue. Value check: Hartree, Madelung term included (HF check in card C1), square PBC cell, Gamma, 13+13; between RPA -0.1847 and FN-DMC -0.1961 of the same row; projected (phaseless AFQMC, finite basis up to M = 300).",
+              "source_entry": "RP2-heisenberg-j1j2-heg2d#39",
+              "from": "arXiv:1509.01219"
+            }
+          ]
+        },
+        {
+          "energy": -4.8022,
+          "sigma": 0.0052,
+          "energy_variance": null,
+          "dof": 26,
+          "einf": null,
+          "v_score": null,
+          "method": "VMC",
+          "ansatz": "SJ",
+          "method_detail": "RPA Jastrow",
+          "method_as_published": "VMC, SJ (RPA Jastrow)",
+          "family": "classic VMC",
+          "bound_type": "variational",
+          "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+          "reference": "Y. Kwon, D. M. Ceperley & R. M. Martin, Effects of three-body and backflow correlations in the two-dimensional electron gas, Phys. Rev. B 48, 12037 (1993), doi:10.1103/PhysRevB.48.12037",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-12-03",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-12-03",
+            "method": "doi:10.1103/PhysRevB.48.12037: publisher PDF (APS, 1993 scan, read through ETH access), text layer read end to end; every number checked against the page image (Table II p. 12 040, Table III p. 12 043); no LLM transcription of numbers; single reading (2026-12-03), full read of the paper + page-image check",
+            "reported_as": "-0.3694(4)",
+            "note": "Table III ('Size dependence in the Slater-Jastrow VMC method of normal electron liquid'), row E_V^SJ, N = 26, column rs = 1.0; Sec. III B: VMC with Slater-Jastrow trial functions at N = 26, 42, 58, 74, 114 | Energies in Ry per electron (Table II caption 'in Ry per electron'; Sec. I 'Using energy units of Ry/electron'), converted x 1/2. Eq. (1): H = -sum nabla^2 + sum 2/r_ij + const (uniform background); Sec. II: 'a finite number N of electrons in a square simulation cell with periodic boundary conditions', Ewald sums; spin-unpolarized normal liquid, plane-wave orbitals k < k_F occupied (closed shells, Gamma). Same Hamiltonian as Tanatar & Ceperley 1989, whose values the paper prints in the same table (TC*) and compares directly with its own; QMBL carries those TC rows on these instances",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -4.797,
+          "sigma": 0.0065,
+          "energy_variance": null,
+          "dof": 26,
+          "einf": null,
+          "v_score": null,
+          "method": "VMC",
+          "ansatz": "SJ",
+          "method_detail": "RPA Jastrow, transient-estimate Λ0(0)",
+          "method_as_published": "Transient-estimate MC, Lambda_0(0), Slater-Jastrow basis",
+          "family": "classic VMC",
+          "bound_type": "variational",
+          "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+          "reference": "Y. Kwon, D. M. Ceperley & R. M. Martin, Transient-estimate Monte Carlo in the two-dimensional electron gas, Phys. Rev. B 53, 7376 (1996), doi:10.1103/PhysRevB.53.7376",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-12-03",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-12-03",
+            "method": "doi:10.1103/PhysRevB.53.7376: publisher PDF (APS, through ETH access), text layer read end to end; Table I checked against the page image (p. 7379); no LLM transcription of numbers; single reading (2026-12-03), full read of the paper + page-image check",
+            "reported_as": "-0.3690(5)",
+            "note": "Table I ('The results of the two transient-estimate calculations for the ground-state energy ... at rs = 1, for a system of 26 electrons'), row Lambda_0(0), column Slater-Jastrow; Sec. III: 'As expected, Lambda_0(0) is equal to the Slater-Jastrow variational energy in Ref. 11 within the statistical error' (projection time 0 = the trial state's energy); 7.3 x 10^6 steps, time step 0.0005 Ry^-1. The table's VMC and FN-DMC rows are not this paper's N = 26 calculations ('obtained from the finite-size scaling and the corresponding results for 58 electrons in Ref. 11') and are not rows | Energies in Ry per electron (Table I caption 'The energies are in units of Ry per electron'), converted x 1/2. Eq. (1): H = -(1/rs^2) sum nabla^2 + (2/rs) sum 1/|r_i - r_j| + const (uniform background), Ewald sums for the long-range potential; Sec. II: ground state = filled shells of the wave vectors allowed by periodic boundary conditions; N = 26 at rs = 1, spin-unpolarized. Same Hamiltonian and cell as the authors' 1993 paper (PRB 48, 12037), whose N = 26 VMC value the table repeats",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -4.9959,
+          "sigma": 0.0065,
+          "energy_variance": null,
+          "dof": 26,
+          "einf": null,
+          "v_score": null,
+          "method": "VMC",
+          "ansatz": "SJB",
+          "method_detail": "transient-estimate Λ0(0)",
+          "method_as_published": "Transient-estimate MC, Lambda_0(0), backflow basis",
+          "family": "backflow / Pfaffian",
+          "bound_type": "variational",
+          "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+          "reference": "Y. Kwon, D. M. Ceperley & R. M. Martin, Transient-estimate Monte Carlo in the two-dimensional electron gas, Phys. Rev. B 53, 7376 (1996), doi:10.1103/PhysRevB.53.7376",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-12-03",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-12-03",
+            "method": "doi:10.1103/PhysRevB.53.7376: publisher PDF (APS, through ETH access), text layer read end to end; Table I checked against the page image (p. 7379); no LLM transcription of numbers; single reading (2026-12-03), full read of the paper + page-image check",
+            "reported_as": "-0.3843(5)",
+            "note": "Table I ('The results of the two transient-estimate calculations for the ground-state energy ... at rs = 1, for a system of 26 electrons'), row Lambda_0(0), column Backflow; Sec. III: 'Lambda_0(0) corresponds to the (backflow) variational energy'; 3 x 10^6 steps, time step 0.001 Ry^-1. The table's VMC and FN-DMC rows are not this paper's N = 26 calculations ('obtained from the finite-size scaling and the corresponding results for 58 electrons in Ref. 11') and are not rows | Energies in Ry per electron (Table I caption 'The energies are in units of Ry per electron'), converted x 1/2. Eq. (1): H = -(1/rs^2) sum nabla^2 + (2/rs) sum 1/|r_i - r_j| + const (uniform background), Ewald sums for the long-range potential; Sec. II: ground state = filled shells of the wave vectors allowed by periodic boundary conditions; N = 26 at rs = 1, spin-unpolarized. Same Hamiltonian and cell as the authors' 1993 paper (PRB 48, 12037), whose N = 26 VMC value the table repeats",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -5.044,
+          "sigma": 0.0169,
+          "energy_variance": null,
+          "dof": 26,
+          "einf": null,
+          "v_score": null,
+          "method": "VMC",
+          "ansatz": "Transient-estimate MC",
+          "method_detail": "trial state: Slater-Jastrow, imaginary time t1 = 0.18 Ry⁻¹",
+          "method_as_published": "Transient-estimate MC, Lambda_0(t1), Slater-Jastrow basis",
+          "family": "AFQMC / GFMC",
+          "bound_type": "projected",
+          "bound_type_reason": "transient-estimate (Ceperley-Bernu) projection from the trial state, without a nodal constraint; Sec. II: the estimate 'is an upper bound to the true eigenvalue E_i for all t', but Sec. II also rejects trial moves whose guiding-function local energy is more than 10 times its average ('We do not believe that this cutoff causes significant bias'), so the value is classed as projected, not as a strict bound (assigned during source reading)",
+          "reference": "Y. Kwon, D. M. Ceperley & R. M. Martin, Transient-estimate Monte Carlo in the two-dimensional electron gas, Phys. Rev. B 53, 7376 (1996), doi:10.1103/PhysRevB.53.7376",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-12-03",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-12-03",
+            "method": "doi:10.1103/PhysRevB.53.7376: publisher PDF (APS, through ETH access), text layer read end to end; Table I checked against the page image (p. 7379); no LLM transcription of numbers; single reading (2026-12-03), full read of the paper + page-image check",
+            "reported_as": "-0.3880(13)",
+            "note": "Table I ('The results of the two transient-estimate calculations for the ground-state energy ... at rs = 1, for a system of 26 electrons'), row Lambda_0(t1), column Slater-Jastrow; caption: 'Lambda_0(t1) represents the lowest energy estimate before the statistical error increases rapidly'; t1 = 9 x 0.02 Ry^-1; Sec. V: the Slater-Jastrow calculations 'do not converge to the exact energies ... before the error bars grow'. The table's VMC and FN-DMC rows are not this paper's N = 26 calculations ('obtained from the finite-size scaling and the corresponding results for 58 electrons in Ref. 11') and are not rows | Energies in Ry per electron (Table I caption 'The energies are in units of Ry per electron'), converted x 1/2. Eq. (1): H = -(1/rs^2) sum nabla^2 + (2/rs) sum 1/|r_i - r_j| + const (uniform background), Ewald sums for the long-range potential; Sec. II: ground state = filled shells of the wave vectors allowed by periodic boundary conditions; N = 26 at rs = 1, spin-unpolarized. Same Hamiltonian and cell as the authors' 1993 paper (PRB 48, 12037), whose N = 26 VMC value the table repeats",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -5.083,
+          "sigma": 0.0156,
+          "energy_variance": null,
+          "dof": 26,
+          "einf": null,
+          "v_score": null,
+          "method": "VMC",
+          "ansatz": "Transient-estimate MC",
+          "method_detail": "trial state: Slater-Jastrow-backflow, imaginary time t1 = 0.18 Ry⁻¹",
+          "method_as_published": "Transient-estimate MC, Lambda_0(t1), backflow basis",
+          "family": "AFQMC / GFMC",
+          "bound_type": "projected",
+          "bound_type_reason": "transient-estimate (Ceperley-Bernu) projection from the trial state, without a nodal constraint; Sec. II: the estimate 'is an upper bound to the true eigenvalue E_i for all t', but Sec. II also rejects trial moves whose guiding-function local energy is more than 10 times its average ('We do not believe that this cutoff causes significant bias'), so the value is classed as projected, not as a strict bound (assigned during source reading)",
+          "reference": "Y. Kwon, D. M. Ceperley & R. M. Martin, Transient-estimate Monte Carlo in the two-dimensional electron gas, Phys. Rev. B 53, 7376 (1996), doi:10.1103/PhysRevB.53.7376",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-12-03",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-12-03",
+            "method": "doi:10.1103/PhysRevB.53.7376: publisher PDF (APS, through ETH access), text layer read end to end; Table I checked against the page image (p. 7379); no LLM transcription of numbers; single reading (2026-12-03), full read of the paper + page-image check",
+            "reported_as": "-0.3910(12)",
+            "note": "Table I ('The results of the two transient-estimate calculations for the ground-state energy ... at rs = 1, for a system of 26 electrons'), row Lambda_0(t1), column Backflow; t1 = 9 x 0.02 Ry^-1; Sec. III: 'converges to -0.3910(12) Ry per electron around t = 9 ... slightly below the backflow fixed-node energy, but the difference is on the order of the statistical error'. The table's VMC and FN-DMC rows are not this paper's N = 26 calculations ('obtained from the finite-size scaling and the corresponding results for 58 electrons in Ref. 11') and are not rows | Energies in Ry per electron (Table I caption 'The energies are in units of Ry per electron'), converted x 1/2. Eq. (1): H = -(1/rs^2) sum nabla^2 + (2/rs) sum 1/|r_i - r_j| + const (uniform background), Ewald sums for the long-range potential; Sec. II: ground state = filled shells of the wave vectors allowed by periodic boundary conditions; N = 26 at rs = 1, spin-unpolarized. Same Hamiltonian and cell as the authors' 1993 paper (PRB 48, 12037), whose N = 26 VMC value the table repeats",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -5.09793492,
+          "sigma": 0.000299,
+          "energy_variance": null,
+          "dof": 26,
+          "einf": null,
+          "v_score": null,
+          "method": "VMC",
+          "ansatz": "SJB",
+          "method_detail": "plane-wave determinant",
+          "method_as_published": "Slater-Jastrow-backflow (Claude Code)",
+          "family": "backflow / Pfaffian",
+          "bound_type": "variational",
+          "bound_type_reason": "variational state, its energy measured by QMBL's verifier (RULES.md 8.3, QMBL: Open Problems)",
+          "reference": "patunz, https://github.com/patunz/qmbl-heg2d @ 43ae4d9, QMBL: Open Problems entry 2026-11-30_patunz_sjb (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/2)",
+          "peer_reviewed": false,
+          "source": "open-problems:submissions/HEG2D/square_26_P_13_13_1/2026-11-30_patunz_sjb",
+          "provenance": "unpublished",
+          "submitted_by": {
+            "account": "patunz",
+            "issue": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/2",
+            "system": "Claude Opus 5.5 (Claude Code)",
+            "human_checked": false
+          },
+          "artifacts": {
+            "code": "https://github.com/patunz/qmbl-heg2d",
+            "commit": "43ae4d9",
+            "checkpoint": "https://github.com/patunz/qmbl-heg2d/raw/43ae4d95c61bc9d8f6c197266b09b014b8c4dd42/params.npz",
+            "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/HEG2D_square_26_P_13_13_1_2026-11-30_patunz_sjb.npz",
+            "checkpoint_sha256": "6afd740e84284fce4e3449d2bd9a136ff1d9b218e877bae327f3c93791a40e6a",
+            "evaluation": "python op_verify.py score --instance-file square_26_P_13_13_1.json --state jax:state.py:build --seed <seed> (open-problems maintainer/remeasure.sh, twice)",
+            "log": "https://github.com/quantum-many-body-leaderboard/open-problems/blob/main/submissions/HEG2D/square_26_P_13_13_1/2026-11-30_patunz_sjb/log.txt",
+            "licence": "Apache-2.0"
+          },
+          "verified": {
+            "checked_on": "2026-12-22",
+            "method": "re-measured twice by QMBL with new seeds, the submitted code in a sandbox without network (RULES.md 8.3 and 8.4; QMBL: Open Problems, maintainer/remeasure.sh); the row carries the submitted value",
+            "reported_as": "-0.19607442 +/- 0.0000115 per site, as submitted (metadata.yaml)",
+            "note": "op-verify 1 (qrec_verify v1.11); measurements -0.1961590099264447 +/- 0.00008828206396003236 (seed 3627118230, 65536 samples) and -0.19597406195577452 +/- 0.00008560692520182617 (seed 1094915159, 65536 samples) per site, combined -0.19606369134227636 +/- 0.00006145721908660803, 0.172 combined error bars from the submitted value. Second measurement (op-verify 1 (qrec_verify v1.12), second sampler, 2026-12-15): -0.1960253152996638 +/- 0.00009075033348313458 (seed 4095013312, 65536 samples) per site, 0.411 combined error bars from the measurement with seed 1094915159; ready for a public claim.",
+            "secondary_of": null,
+            "reevaluated": {
+              "energy": -5.0976559749,
+              "sigma": 0.00159788769625,
+              "seed": [
+                3627118230,
+                1094915159
+              ],
+              "command": "python op_verify.py score --instance-file square_26_P_13_13_1.json --state jax:state.py:build --seed <seed> (open-problems maintainer/remeasure.sh, twice)",
+              "verifier": "op-verify 1 (qrec_verify v1.11)",
+              "gpu_hours": 0.12
+            }
+          },
+          "compute": {
+            "parameters": null,
+            "gpu_hours": 0.2,
+            "cpu_core_hours": null,
+            "device": "1x NVIDIA A100-SXM4-80GB",
+            "n_devices": null,
+            "samples": 4096000,
+            "wall_clock": null,
+            "bond_dimension": null,
+            "iterations": null,
+            "reported_as": "2000 SR iterations with 4096 chains (about 7 minutes) and two verifier scores of 75 s each",
+            "source": "submissions/HEG2D/square_26_P_13_13_1/2026-11-30_patunz_sjb/metadata.yaml (compute), QMBL: Open Problems",
+            "scope": "row",
+            "confidence": "high"
+          }
+        }
+      ],
+      "coverage": [
+        {
+          "checked_on": "2026-11-26",
+          "method": "citation screen of the seed papers of the HEG2D-square instances, restricted to citing works dated 2024 or later whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+          "screened_count": 32,
+          "found": 0,
+          "note": "88 citing works, 88 on arXiv, 88 fetched; 32 read in full, 56 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+        },
+        {
+          "checked_on": "2026-11-29",
+          "method": "citation screen of the seed papers of the HEG2D-square instances, restricted to citing works dated before 2024 whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+          "screened_count": 59,
+          "found": 1,
+          "note": "152 citing works, 152 on arXiv, 148 fetched; 59 read in full, 89 excluded by a text filter (no energy to four decimals, or no QMBL model named). Energies from: arXiv:1509.01219."
+        }
+      ]
+    }
+  },
+  {
+    "id": "HEG2D/square_42_P_21_21_0.1",
+    "sha": "b6c7e08cbbee52124dca78e393c2152e0f5cc7b4",
+    "current": "b6c7e08cbbee52124dca78e393c2152e0f5cc7b4",
+    "file": "square_42_P_21_21_0.1.json",
+    "actual": [
+      "b6c7e08cbbee52124dca78e393c2152e0f5cc7b4",
+      "b6c7e08cbbee52124dca78e393c2152e0f5cc7b4"
+    ],
+    "source": {
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 42,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 0.1,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_42_P_21_21_0.1",
+      "rows": [
+        {
+          "energy": 1771.56,
+          "sigma": 0.42,
+          "energy_variance": null,
+          "dof": 42,
+          "einf": null,
+          "v_score": null,
+          "method": "ph-AFQMC",
+          "ansatz": "HF",
+          "method_detail": "plane-wave basis, M up to 300",
+          "method_as_published": "phaseless AFQMC, plane-wave basis up to M=300",
+          "family": "AFQMC / GFMC",
+          "bound_type": "projected",
+          "bound_type_reason": "phaseless AFQMC from a Hartree-Fock trial determinant in a plane-wave basis of up to M = 300 (Secs. II.B, II.D, III): the phaseless and real-local-energy approximations make it no bound (assigned during source reading)",
+          "reference": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-12-09",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-12-09",
+            "method": "source text of arXiv:1509.01219 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading after a full read of the paper (2026-12-09)",
+            "reported_as": "42.18(1)",
+            "note": "Table I, row N = 42, rs = 0.1, column eps0/N (AF); Sec. III: imaginary time steps 0.003, 0.004, 0.006, 0.008 Ha^-1 at rs = 0.1, 0.5, 1, 2; 'the number of plane-waves ... has been raised up to M = 300 according to the number of particles and to the strength of the interaction. For all calculations, it was verified that decreasing the time step and increasing the number of plane-waves had a negligible effect on the ground state energy'; sources/1509.01219.txt line 431; version read: arXiv v1 text (sources/1509.01219.txt, the only arXiv version), end to end; the same table is printed as Table 7.1 of M. Motta's PhD thesis (Università degli Studi di Milano, 2015, doi:10.13130/motta-mario_phd2015-11-27, read over the ETH VPN 2026-12-08) with the same digits; the journal PDF (pubs.aip.org) was not reached | Sec. II.A: 'N particles moving inside a square region R of surface Omega = L^2, employing periodic boundary conditions (PBC) ... in conjunction with an Ewald summation procedure', 'energies are measured in Hartree units', Omega/N = pi rs^2 (Eq. 4); plane waves on k in (2pi/L) Z^2 (Eq. 2: Gamma, no twist); 'The ground-state energy per particle of the system is obtained adding, to the mean value of (1), the corrective constant term xi' (Eq. 3, the Madelung term); Sec. III: 'paramagnetic systems of N = 18, 26, 42 electrons' (N/2 + N/2, closed shells at Gamma); Table I caption: 'energies are measured in EHa', column eps0/N. QMBL's HF check (checks/heg-hf/hf.mjs 2 square, Gamma, 2026-12-09): E_HF/N = 40.2635 (N = 18, rs = 0.1), 0.6060 (18, 0.5), -0.1624 (18, 1), -0.1976 (18, 2), 45.9811 (26, 0.1), 0.8682 (26, 0.5), 42.3108 (42, 0.1), 0.7115 (42, 0.5), all closed shells; every AFQMC and FN value lies 0.07 to 0.16 below its HF energy, and without the Madelung term the rs = 0.1 values would sit about 2 to 2.6 higher",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": 1771.14,
+          "sigma": 0.42,
+          "energy_variance": null,
+          "dof": 42,
+          "einf": null,
+          "v_score": null,
+          "method": "FN-DMC",
+          "ansatz": "SJB",
+          "method_detail": "optimised by the linear method",
+          "method_as_published": "fixed-node DMC with backflow nodal structure optimized by the Linear Method",
+          "family": "DMC",
+          "bound_type": "projected",
+          "bound_type_reason": "fixed-node diffusion Monte Carlo with an optimised backflow nodal structure (Sec. III): a projection on a trial state, not a strict variational bound (assigned during source reading)",
+          "reference": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-12-09",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-12-09",
+            "method": "source text of arXiv:1509.01219 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading after a full read of the paper (2026-12-09)",
+            "reported_as": "42.17(1)",
+            "note": "Table I, row N = 42, rs = 0.1, column eps0/N (FN); Sec. III: 'Diffusion Quantum Monte Carlo (DMC) calculation, with a nodal structure encompassing backflow correlations, optimized by means of the Linear Method'; sources/1509.01219.txt line 431; version read: arXiv v1 text (sources/1509.01219.txt, the only arXiv version), end to end; the same table is printed as Table 7.1 of M. Motta's PhD thesis (Università degli Studi di Milano, 2015, doi:10.13130/motta-mario_phd2015-11-27, read over the ETH VPN 2026-12-08) with the same digits; the journal PDF (pubs.aip.org) was not reached | Sec. II.A: 'N particles moving inside a square region R of surface Omega = L^2, employing periodic boundary conditions (PBC) ... in conjunction with an Ewald summation procedure', 'energies are measured in Hartree units', Omega/N = pi rs^2 (Eq. 4); plane waves on k in (2pi/L) Z^2 (Eq. 2: Gamma, no twist); 'The ground-state energy per particle of the system is obtained adding, to the mean value of (1), the corrective constant term xi' (Eq. 3, the Madelung term); Sec. III: 'paramagnetic systems of N = 18, 26, 42 electrons' (N/2 + N/2, closed shells at Gamma); Table I caption: 'energies are measured in EHa', column eps0/N. QMBL's HF check (checks/heg-hf/hf.mjs 2 square, Gamma, 2026-12-09): E_HF/N = 40.2635 (N = 18, rs = 0.1), 0.6060 (18, 0.5), -0.1624 (18, 1), -0.1976 (18, 2), 45.9811 (26, 0.1), 0.8682 (26, 0.5), 42.3108 (42, 0.1), 0.7115 (42, 0.5), all closed shells; every AFQMC and FN value lies 0.07 to 0.16 below its HF energy, and without the Madelung term the rs = 0.1 values would sit about 2 to 2.6 higher",
+            "secondary_of": null
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "HEG2D/square_42_P_21_21_0.5",
+    "sha": "d9b0e18bfefd6558d8e0bc9a55dffcef4bb002dd",
+    "current": "d9b0e18bfefd6558d8e0bc9a55dffcef4bb002dd",
+    "file": "square_42_P_21_21_0.5.json",
+    "actual": [
+      "d9b0e18bfefd6558d8e0bc9a55dffcef4bb002dd",
+      "d9b0e18bfefd6558d8e0bc9a55dffcef4bb002dd"
+    ],
+    "source": {
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 42,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 0.5,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_42_P_21_21_0.5",
+      "rows": [
+        {
+          "energy": 25.2084,
+          "sigma": 0.0042,
+          "energy_variance": null,
+          "dof": 42,
+          "einf": null,
+          "v_score": null,
+          "method": "ph-AFQMC",
+          "ansatz": "HF",
+          "method_detail": "plane-wave basis, M up to 300",
+          "method_as_published": "phaseless AFQMC, plane-wave basis up to M=300",
+          "family": "AFQMC / GFMC",
+          "bound_type": "projected",
+          "bound_type_reason": "phaseless AFQMC from a Hartree-Fock trial determinant in a plane-wave basis of up to M = 300 (Secs. II.B, II.D, III): the phaseless and real-local-energy approximations make it no bound (assigned during source reading)",
+          "reference": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-12-09",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-12-09",
+            "method": "source text of arXiv:1509.01219 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading after a full read of the paper (2026-12-09)",
+            "reported_as": "0.6002(1)",
+            "note": "Table I, row N = 42, rs = 0.5, column eps0/N (AF); Sec. III: imaginary time steps 0.003, 0.004, 0.006, 0.008 Ha^-1 at rs = 0.1, 0.5, 1, 2; 'the number of plane-waves ... has been raised up to M = 300 according to the number of particles and to the strength of the interaction. For all calculations, it was verified that decreasing the time step and increasing the number of plane-waves had a negligible effect on the ground state energy'; sources/1509.01219.txt line 434; version read: arXiv v1 text (sources/1509.01219.txt, the only arXiv version), end to end; the same table is printed as Table 7.1 of M. Motta's PhD thesis (Università degli Studi di Milano, 2015, doi:10.13130/motta-mario_phd2015-11-27, read over the ETH VPN 2026-12-08) with the same digits; the journal PDF (pubs.aip.org) was not reached | Sec. II.A: 'N particles moving inside a square region R of surface Omega = L^2, employing periodic boundary conditions (PBC) ... in conjunction with an Ewald summation procedure', 'energies are measured in Hartree units', Omega/N = pi rs^2 (Eq. 4); plane waves on k in (2pi/L) Z^2 (Eq. 2: Gamma, no twist); 'The ground-state energy per particle of the system is obtained adding, to the mean value of (1), the corrective constant term xi' (Eq. 3, the Madelung term); Sec. III: 'paramagnetic systems of N = 18, 26, 42 electrons' (N/2 + N/2, closed shells at Gamma); Table I caption: 'energies are measured in EHa', column eps0/N. QMBL's HF check (checks/heg-hf/hf.mjs 2 square, Gamma, 2026-12-09): E_HF/N = 40.2635 (N = 18, rs = 0.1), 0.6060 (18, 0.5), -0.1624 (18, 1), -0.1976 (18, 2), 45.9811 (26, 0.1), 0.8682 (26, 0.5), 42.3108 (42, 0.1), 0.7115 (42, 0.5), all closed shells; every AFQMC and FN value lies 0.07 to 0.16 below its HF energy, and without the Madelung term the rs = 0.1 values would sit about 2 to 2.6 higher",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": 24.8724,
+          "sigma": 0.0378,
+          "energy_variance": null,
+          "dof": 42,
+          "einf": null,
+          "v_score": null,
+          "method": "FN-DMC",
+          "ansatz": "SJB",
+          "method_detail": "optimised by the linear method",
+          "method_as_published": "fixed-node DMC with backflow nodal structure optimized by the Linear Method",
+          "family": "DMC",
+          "bound_type": "projected",
+          "bound_type_reason": "fixed-node diffusion Monte Carlo with an optimised backflow nodal structure (Sec. III): a projection on a trial state, not a strict variational bound (assigned during source reading)",
+          "reference": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-12-09",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-12-09",
+            "method": "source text of arXiv:1509.01219 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading after a full read of the paper (2026-12-09)",
+            "reported_as": "0.5922(9)",
+            "note": "Table I, row N = 42, rs = 0.5, column eps0/N (FN); Sec. III: 'Diffusion Quantum Monte Carlo (DMC) calculation, with a nodal structure encompassing backflow correlations, optimized by means of the Linear Method'; sources/1509.01219.txt line 434; version read: arXiv v1 text (sources/1509.01219.txt, the only arXiv version), end to end; the same table is printed as Table 7.1 of M. Motta's PhD thesis (Università degli Studi di Milano, 2015, doi:10.13130/motta-mario_phd2015-11-27, read over the ETH VPN 2026-12-08) with the same digits; the journal PDF (pubs.aip.org) was not reached | Sec. II.A: 'N particles moving inside a square region R of surface Omega = L^2, employing periodic boundary conditions (PBC) ... in conjunction with an Ewald summation procedure', 'energies are measured in Hartree units', Omega/N = pi rs^2 (Eq. 4); plane waves on k in (2pi/L) Z^2 (Eq. 2: Gamma, no twist); 'The ground-state energy per particle of the system is obtained adding, to the mean value of (1), the corrective constant term xi' (Eq. 3, the Madelung term); Sec. III: 'paramagnetic systems of N = 18, 26, 42 electrons' (N/2 + N/2, closed shells at Gamma); Table I caption: 'energies are measured in EHa', column eps0/N. QMBL's HF check (checks/heg-hf/hf.mjs 2 square, Gamma, 2026-12-09): E_HF/N = 40.2635 (N = 18, rs = 0.1), 0.6060 (18, 0.5), -0.1624 (18, 1), -0.1976 (18, 2), 45.9811 (26, 0.1), 0.8682 (26, 0.5), 42.3108 (42, 0.1), 0.7115 (42, 0.5), all closed shells; every AFQMC and FN value lies 0.07 to 0.16 below its HF energy, and without the Madelung term the rs = 0.1 values would sit about 2 to 2.6 higher",
+            "secondary_of": null
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "HEG2D/square_42_P_21_21_1",
+    "sha": "8e8869f48ba7bfc80a562cbcf36b4d395190ff6a",
+    "current": "8e8869f48ba7bfc80a562cbcf36b4d395190ff6a",
+    "file": "square_42_P_21_21_1.json",
+    "actual": [
+      "8e8869f48ba7bfc80a562cbcf36b4d395190ff6a",
+      "8e8869f48ba7bfc80a562cbcf36b4d395190ff6a"
+    ],
+    "source": {
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 42,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 1,
+        "twist": "Gamma"
+      },
+      "instance_id": "HEG2D/square_42_P_21_21_1",
+      "rows": [
+        {
+          "energy": -9.3471,
+          "sigma": 0.0147,
+          "energy_variance": null,
+          "dof": 42,
+          "einf": null,
+          "v_score": null,
+          "method": "VMC",
+          "ansatz": "SJ",
+          "method_detail": "RPA (Gaskell) pseudopotential",
+          "method_as_published": "VMC (Slater-Jastrow, RPA pseudopotential)",
+          "family": "classic VMC",
+          "bound_type": "variational",
+          "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+          "reference": "B. Tanatar & D. M. Ceperley, Ground state of the two-dimensional electron gas, Phys. Rev. B 39, 5005 (1989), doi:10.1103/PhysRevB.39.5005",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-10-22",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-10-22",
+            "method": "doi:10.1103/PhysRevB.39.5005: text layer of the publisher PDF (1989 scan), every number checked against the page image at 300 dpi; no LLM transcription of numbers; single reading + page-image check",
+            "reported_as": "−0.4451(7)",
+            "note": "Table I (normal fluid), row N = 42, column rs = 1; dl/tanatar-ceperley-1989.txt line 163; printed in Ry per electron; matches the page image | Energies in Ry per electron ('Energies in this paper are in units of rydbergs/electron'), converted × 1/2. Ewald sums with each electron's own images ('an electron must also interact with all of its own images which form a square lattice'): the Madelung term is included. Square simulation cell, periodic boundary conditions, plane-wave orbitals filling closed shells (Gamma). Printed: orbitals 'the set of plane waves with wave vectors less than or equal to the Fermi wave vector' (lines 136-138), allowed momenta 'on a lattice reciprocal to that of the simulation cell' (line 154, Gamma), 'the number of electrons is chosen so that a shell is always filled' (lines 180-181), Ewald sums with periodic boundary conditions (line 139), and the own-image term with 'images which form a square lattice' (lines 199-203, square cell). Every number checked against the page image (300 dpi).",
+            "secondary_of": null
+          },
+          "corrections": [
+            {
+              "field": "verified.note",
+              "edit": [
+                "QMBL's HF check (checks/heg-hf/hf.mjs, square cell): E - E_HF per electron is -0.099 Ha at N = 26, rs = 1, -0.046 at N = 26, rs = 5, -0.0078 at N = 114, rs = 50, -0.0112 at N = 37 polarized, rs = 5 and -0.0023 at N = 113 polarized, rs = 75, close to the paper's E_c(rs) (Tables I, II); without the Madelung term the N = 26, rs = 1 energy would sit 0.216 Ha per electron higher. ",
+                "Printed: orbitals 'the set of plane waves with wave vectors less than or equal to the Fermi wave vector' (lines 136-138), allowed momenta 'on a lattice reciprocal to that of the simulation cell' (line 154, Gamma), 'the number of electrons is chosen so that a shell is always filled' (lines 180-181), Ewald sums with periodic boundary conditions (line 139), and the own-image term with 'images which form a square lattice' (lines 199-203, square cell). "
+              ],
+              "location": "dl/tanatar-ceperley-1989.txt lines 43, 136-139, 154, 180-181, 199-203",
+              "version_read": "qmbl-runs/qmbl-worklist/2026-10-22-quoted-primaries/dl/tanatar-ceperley-1989.txt (PRB 39, 5005; not in sources/)",
+              "conversion": "none (text field)",
+              "checked_on": "2026-12-01",
+              "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. Since 2026-12-01 that energy is used only to convert a printed correlation energy to a total (RULES.md 5, 12.3), never as evidence of a convention, so the printed passage that states the convention replaces it. Wording only; no number changes.",
+              "source_entry": "hf-notes-2026-12-01 B. Tanatar & D. M. Ceper 31",
+              "from": "Table I (normal fluid), row N = 42, column rs = 1; dl/tanatar-ceperley-1989.txt line 163; printed in Ry per electron; matches the page image | Energies in Ry per electron ('Energies in this paper are in units of rydbergs/electron'), converted × 1/2. Ewald sums with each electron's own images ('an electron must also interact with all of its own images which form a square lattice'): the Madelung term is included. Square simulation cell, periodic boundary conditions, plane-wave orbitals filling closed shells (Gamma). QMBL's HF check (checks/heg-hf/hf.mjs, square cell): E - E_HF per electron is -0.099 Ha at N = 26, rs = 1, -0.046 at N = 26, rs = 5, -0.0078 at N = 114, rs = 50, -0.0112 at N = 37 polarized, rs = 5 and -0.0023 at N = 113 polarized, rs = 75, close to the paper's E_c(rs) (Tables I, II); without the Madelung term the N = 26, rs = 1 energy would sit 0.216 Ha per electron higher. Every number checked against the page image (300 dpi).",
+              "to": "Table I (normal fluid), row N = 42, column rs = 1; dl/tanatar-ceperley-1989.txt line 163; printed in Ry per electron; matches the page image | Energies in Ry per electron ('Energies in this paper are in units of rydbergs/electron'), converted × 1/2. Ewald sums with each electron's own images ('an electron must also interact with all of its own images which form a square lattice'): the Madelung term is included. Square simulation cell, periodic boundary conditions, plane-wave orbitals filling closed shells (Gamma). Printed: orbitals 'the set of plane waves with wave vectors less than or equal to the Fermi wave vector' (lines 136-138), allowed momenta 'on a lattice reciprocal to that of the simulation cell' (line 154, Gamma), 'the number of electrons is chosen so that a shell is always filled' (lines 180-181), Ewald sums with periodic boundary conditions (line 139), and the own-image term with 'images which form a square lattice' (lines 199-203, square cell). Every number checked against the page image (300 dpi)."
+            }
+          ]
+        },
+        {
+          "energy": -9.5886,
+          "sigma": 0.0042,
+          "energy_variance": null,
+          "dof": 42,
+          "einf": null,
+          "v_score": null,
+          "method": "ph-AFQMC",
+          "ansatz": "HF",
+          "method_detail": "plane-wave basis, M up to 300",
+          "method_as_published": "phaseless AFQMC, plane-wave basis up to M=300",
+          "family": "AFQMC / GFMC",
+          "bound_type": "projected",
+          "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+          "reference": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-11-29",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-11-29",
+            "method": "source text of arXiv:1509.01219 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; adversarial re-read: confirmed",
+            "reported_as": "-0.2283(1)",
+            "note": "Table I, row N=42 rs=1.0, column eps0N (AF) | Hartree per particle; square PBC cell; N=42 paramagnetic = 21+21; rs=1. Below catalogue best -0.22255.",
+            "secondary_of": null
+          },
+          "corrections": [
+            {
+              "field": "peer_reviewed",
+              "to": true,
+              "reported_as": "-0.2283(1) per particle, E_Ha",
+              "location": "Table I, row N = 42, rs = 1.0, column eps0N (AF)",
+              "version_read": "arXiv:1509.01219v1 PDF (sha256 3d9f19a2), pypdf layout mode; J. Chem. Phys. 143, 164108 (2015) not readable (pubs.aip.org HTTP 403)",
+              "conversion": "-0.2283 * 42 = -9.5886; sigma 0.0001 * 42 = 0.0042",
+              "checked_on": "2026-12-01",
+              "reason": "Published as J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666 (Crossref: same four authors; the journal title differs from the arXiv title \"Imaginary Time Correlations for a High-Density two-dimensional Electron Gas\"). The loader marked an arXiv-only reference. Value, sigma, units (Hartree, per particle, Ewald with the Madelung constant xi added, Eq. 3), cluster (square cell, PBC, paramagnetic N/2 + N/2, closed shell at Gamma), rs and bound_type (projected) all agree. HF check with checks/heg-hf/hf.mjs (2D square, Gamma): E_HF/N = -0.08640 (N=26) and -0.12869 (N=42) at rs = 1, and 45.981 / 42.311 at rs = 0.1 against the paper's 45.81(1) / 42.17(1) FN: units, Madelung term and shell filling agree. Own computation (Moroni is an author; refs [11, 38] are methods papers). Journal version (AIP) returned HTTP 403: arXiv v1 read only.",
+              "source_entry": "RP4-heisenberg-j1j2-heg2d#4",
+              "from": false
+            },
+            {
+              "field": "reference",
+              "to": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+              "reported_as": "-0.2283(1) per particle, E_Ha",
+              "location": "Table I, row N = 42, rs = 1.0, column eps0N (AF)",
+              "version_read": "arXiv:1509.01219v1; Crossref record of doi:10.1063/1.4934666",
+              "conversion": "-0.2283 * 42 = -9.5886; sigma 0.0001 * 42 = 0.0042",
+              "checked_on": "2026-12-01",
+              "reason": "Reference names the journal version and the authors.",
+              "source_entry": "RP4-heisenberg-j1j2-heg2d#5",
+              "from": "arXiv:1509.01219"
+            }
+          ]
+        },
+        {
+          "energy": -9.6978,
+          "sigma": 0.0084,
+          "energy_variance": null,
+          "dof": 42,
+          "einf": null,
+          "v_score": null,
+          "method": "FN-DMC",
+          "ansatz": "SJB",
+          "method_detail": "optimised by the linear method",
+          "method_as_published": "fixed-node DMC with backflow nodal structure optimized by the Linear Method",
+          "family": "DMC",
+          "bound_type": "projected",
+          "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+          "reference": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-11-29",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-11-29",
+            "method": "source text of arXiv:1509.01219 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; adversarial re-read: confirmed",
+            "reported_as": "-0.2309(2)",
+            "note": "Table I, row N=42 rs=1.0, column eps0N (FN) | As for N=42 AFQMC row. Below catalogue best -0.22255.",
+            "secondary_of": null
+          },
+          "corrections": [
+            {
+              "field": "peer_reviewed",
+              "to": true,
+              "reported_as": "-0.2309(2) per particle, E_Ha",
+              "location": "Table I, row N = 42, rs = 1.0, column eps0N (FN)",
+              "version_read": "arXiv:1509.01219v1 PDF (sha256 3d9f19a2), pypdf layout mode; J. Chem. Phys. 143, 164108 (2015) not readable (pubs.aip.org HTTP 403)",
+              "conversion": "-0.2309 * 42 = -9.6978; sigma 0.0002 * 42 = 0.0084",
+              "checked_on": "2026-12-01",
+              "reason": "Published as J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666 (Crossref: same four authors; the journal title differs from the arXiv title \"Imaginary Time Correlations for a High-Density two-dimensional Electron Gas\"). The loader marked an arXiv-only reference. Value, sigma, units (Hartree, per particle, Ewald with the Madelung constant xi added, Eq. 3), cluster (square cell, PBC, paramagnetic N/2 + N/2, closed shell at Gamma), rs and bound_type (projected) all agree. HF check with checks/heg-hf/hf.mjs (2D square, Gamma): E_HF/N = -0.08640 (N=26) and -0.12869 (N=42) at rs = 1, and 45.981 / 42.311 at rs = 0.1 against the paper's 45.81(1) / 42.17(1) FN: units, Madelung term and shell filling agree. Own computation (Moroni is an author; refs [11, 38] are methods papers). Journal version (AIP) returned HTTP 403: arXiv v1 read only.",
+              "source_entry": "RP4-heisenberg-j1j2-heg2d#2",
+              "from": false
+            },
+            {
+              "field": "reference",
+              "to": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+              "reported_as": "-0.2309(2) per particle, E_Ha",
+              "location": "Table I, row N = 42, rs = 1.0, column eps0N (FN)",
+              "version_read": "arXiv:1509.01219v1; Crossref record of doi:10.1063/1.4934666",
+              "conversion": "-0.2309 * 42 = -9.6978; sigma 0.0002 * 42 = 0.0084",
+              "checked_on": "2026-12-01",
+              "reason": "Reference names the journal version and the authors.",
+              "source_entry": "RP4-heisenberg-j1j2-heg2d#3",
+              "from": "arXiv:1509.01219"
+            }
+          ]
+        },
+        {
+          "energy": -9.3009,
+          "sigma": 0.0063,
+          "energy_variance": null,
+          "dof": 42,
+          "einf": null,
+          "v_score": null,
+          "method": "VMC",
+          "ansatz": "SJ",
+          "method_detail": "RPA Jastrow",
+          "method_as_published": "VMC, SJ (RPA Jastrow)",
+          "family": "classic VMC",
+          "bound_type": "variational",
+          "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+          "reference": "Y. Kwon, D. M. Ceperley & R. M. Martin, Effects of three-body and backflow correlations in the two-dimensional electron gas, Phys. Rev. B 48, 12037 (1993), doi:10.1103/PhysRevB.48.12037",
+          "peer_reviewed": true,
+          "source": "sweep-allresults-2026-12-03",
+          "provenance": "primary",
+          "verified": {
+            "checked_on": "2026-12-03",
+            "method": "doi:10.1103/PhysRevB.48.12037: publisher PDF (APS, 1993 scan, read through ETH access), text layer read end to end; every number checked against the page image (Table II p. 12 040, Table III p. 12 043); no LLM transcription of numbers; single reading (2026-12-03), full read of the paper + page-image check",
+            "reported_as": "-0.4429(3)",
+            "note": "Table III ('Size dependence in the Slater-Jastrow VMC method of normal electron liquid'), row E_V^SJ, N = 42, column rs = 1.0; Sec. III B: VMC with Slater-Jastrow trial functions at N = 26, 42, 58, 74, 114 | Energies in Ry per electron (Table II caption 'in Ry per electron'; Sec. I 'Using energy units of Ry/electron'), converted x 1/2. Eq. (1): H = -sum nabla^2 + sum 2/r_ij + const (uniform background); Sec. II: 'a finite number N of electrons in a square simulation cell with periodic boundary conditions', Ewald sums; spin-unpolarized normal liquid, plane-wave orbitals k < k_F occupied (closed shells, Gamma). Same Hamiltonian as Tanatar & Ceperley 1989, whose values the paper prints in the same table (TC*) and compares directly with its own; QMBL carries those TC rows on these instances",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -9.68563764,
+          "sigma": 0.0004834158,
+          "energy_variance": null,
+          "dof": 42,
+          "einf": null,
+          "v_score": null,
+          "method": "VMC",
+          "ansatz": "SJB",
+          "method_detail": "plane-wave determinant",
+          "method_as_published": "Slater-Jastrow-backflow (Claude Code)",
+          "family": "backflow / Pfaffian",
+          "bound_type": "variational",
+          "bound_type_reason": "variational state, its energy measured by QMBL's verifier (RULES.md 8.3, QMBL: Open Problems)",
+          "reference": "patunz, https://github.com/patunz/qmbl-heg2d @ 7ea9812, QMBL: Open Problems entry 2026-12-09_patunz_sjb (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/7)",
+          "peer_reviewed": false,
+          "source": "open-problems:submissions/HEG2D/square_42_P_21_21_1/2026-12-09_patunz_sjb",
+          "provenance": "unpublished",
+          "submitted_by": {
+            "account": "patunz",
+            "issue": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/7",
+            "system": "Claude Opus 5.5, Claude Fable 5.2 (Claude Code)",
+            "human_checked": false
+          },
+          "artifacts": {
+            "code": "https://github.com/patunz/qmbl-heg2d",
+            "commit": "7ea9812",
+            "checkpoint": "https://github.com/patunz/qmbl-heg2d/raw/7ea9812f993ef36a26f9329a588ad6525f91a86e/checkpoints/square_42_P_21_21_1.npz",
+            "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/HEG2D_square_42_P_21_21_1_2026-12-09_patunz_sjb.npz",
+            "checkpoint_sha256": "fd66cca62e58e2c73ab7074ab96716300aaadce785df1e7e1f15e90895d21f56",
+            "evaluation": "python op_verify.py score --instance-file square_42_P_21_21_1.json --state jax:state.py:build --seed <seed> (open-problems maintainer/remeasure.sh, twice)",
+            "log": "https://github.com/quantum-many-body-leaderboard/open-problems/blob/main/submissions/HEG2D/square_42_P_21_21_1/2026-12-09_patunz_sjb/log.txt",
+            "licence": "Apache-2.0"
+          },
+          "verified": {
+            "checked_on": "2026-12-11",
+            "method": "re-measured twice by QMBL with new seeds, the submitted code in a sandbox without network (RULES.md 8.3 and 8.4; QMBL: Open Problems, maintainer/remeasure.sh); the row carries the submitted value",
+            "reported_as": "-0.23061042 +/- 0.0000115099 per site, as submitted (metadata.yaml)",
+            "note": "op-verify 1 (qrec_verify v1.11); measurements -0.23053496087526967 +/- 0.00005343412229611169 (seed 1598771286, 65536 samples) and -0.23066431192351497 +/- 0.00004944846211700335 (seed 4269584643, 65536 samples) per site, combined -0.23060463993579067 +/- 0.00003629267304474684, 0.152 combined error bars from the submitted value. Second measurement (op-verify 1 (qrec_verify v1.12), second sampler, 2026-12-15): -0.2306268255801593 +/- 0.000053916870986533477 (seed 3267029241, 65536 samples) per site, 1.21 combined error bars from the measurement with seed 1598771286; ready for a public claim.",
+            "secondary_of": null,
+            "reevaluated": {
+              "energy": -9.6853948773,
+              "sigma": 0.00152429226788,
+              "seed": [
+                1598771286,
+                4269584643
+              ],
+              "command": "python op_verify.py score --instance-file square_42_P_21_21_1.json --state jax:state.py:build --seed <seed> (open-problems maintainer/remeasure.sh, twice)",
+              "verifier": "op-verify 1 (qrec_verify v1.11)",
+              "gpu_hours": 0.03
+            }
+          },
+          "compute": {
+            "parameters": null,
+            "gpu_hours": 0.18,
+            "cpu_core_hours": null,
+            "device": "1x NVIDIA A100-SXM4-80GB",
+            "n_devices": null,
+            "samples": 1638400,
+            "wall_clock": null,
+            "bond_dimension": null,
+            "iterations": null,
+            "reported_as": "SR optimisation, 400 measurement blocks and two verifier scores; the GPU was shared with other runs for part of the time, so the hours are an upper estimate",
+            "source": "submissions/HEG2D/square_42_P_21_21_1/2026-12-09_patunz_sjb/metadata.yaml (compute), QMBL: Open Problems",
+            "scope": "row",
+            "confidence": "high"
+          }
+        }
+      ],
+      "coverage": [
+        {
+          "checked_on": "2026-11-26",
+          "method": "citation screen of the seed papers of the HEG2D-square instances, restricted to citing works dated 2024 or later whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+          "screened_count": 32,
+          "found": 0,
+          "note": "88 citing works, 88 on arXiv, 88 fetched; 32 read in full, 56 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+        },
+        {
+          "checked_on": "2026-11-29",
+          "method": "citation screen of the seed papers of the HEG2D-square instances, restricted to citing works dated before 2024 whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+          "screened_count": 59,
+          "found": 1,
+          "note": "152 citing works, 152 on arXiv, 148 fetched; 59 read in full, 89 excluded by a text filter (no energy to four decimals, or no QMBL model named). Energies from: arXiv:1509.01219."
+        }
+      ]
+    }
+  }
+]
