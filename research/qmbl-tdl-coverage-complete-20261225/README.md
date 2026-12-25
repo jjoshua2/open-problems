@@ -1,0 +1,56 @@
+# Complete actual QMBL thermodynamic coverage snapshot
+
+As of 25 Dec 2026, all 50 distinct official TDL instances have an independently audited lower and upper energy bound. This is not a count of accepted QMBL records or exact solved ground states; bounds may still be far apart. Actual official catalogue pin 8f93cdc52874c5da118c520485f6ce9b5d2eda16 (current main verified), exact [registry snapshot](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md). Rigor and proof links in each registry section, historical variants retained. TDL energies are per physical site in the registry conventions; Pauli-vs-spin normalization stated there. 
+
+| ID | Lower | Upper | Proof registry row |
+|---|---:|---:|---|
+| Heisenberg/checkerboard_inf | -109/200 | -101278157/200000000 | [L158](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L158) |
+| Heisenberg/checkerboard_inf_S1 | -333/200 | -1511925817/1000000000 | [L159](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L159) |
+| Heisenberg/crossedruby_inf | -541/1000 | -476170753/1000000000 | [L160](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L160) |
+| Heisenberg/crossedruby_inf_S1 | -81/50 | -1455386261/1000000000 | [L161](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L161) |
+| Heisenberg/kagome_inf | -111499/250000 | -4339677/10000000 | [L233](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L233) |
+| Heisenberg/pyrochlore_inf | -5162366279/10000000000 | -4886423/10000000 | [L266](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L266) |
+| Heisenberg/pyrochlore_inf_S1 | -5/3 | -728420501/500000000 | [L257](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L257) |
+| Heisenberg/square_inf | -673596411/1000000000 | -16712069/25000000 | [L214](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L214) |
+| Holstein/chain_inf_f0.5_w1_g0.5 | -1496887727/2000000000 | -7174376099/10000000000 | [L7](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L7) |
+| Holstein/chain_inf_f0.5_w1_g1.5 | -733/500 | -347510773/250000000 | [L8](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L8) |
+| Holstein/chain_inf_f0.5_w1_g2 | -5460143/2500000 | -267621891/125000000 | [L9](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L9) |
+| Holstein/square_inf_e0.5_w1_g1 | -5087983241/2500000000 | -1652738103/1000000000 | [L204](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L204) |
+| Holstein/square_inf_e1_w1_g0.7 | -2463543042143/1000000000000 | -2177463579/1000000000 | [L205](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L205) |
+| Hubbard/square_inf_0.3_4 | -93884351/100000000 | -86609/100000 | [L98](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L98) |
+| Hubbard/square_inf_0.3_8 | -93884351/100000000 | -81877/100000 | [L101](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L101) |
+| Hubbard/square_inf_0.5_4 | -129145767/100000000 | -2761/2500 | [L99](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L99) |
+| Hubbard/square_inf_0.5_8 | -129145767/100000000 | -97428409/100000000 | [L242](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L242) |
+| Hubbard/square_inf_0.6_4 | -138597697/100000000 | -56567/50000 | [L100](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L100) |
+| Hubbard/square_inf_0.6_8 | -130757207/100000000 | -2891337/3125000 | [L243](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L243) |
+| Hubbard/square_inf_0.75_4 | -34147421/25000000 | -5390159/5000000 | [L314](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L314) |
+| Hubbard/square_inf_0.75_8 | -29527271/25000000 | -198703/250000 | [L287](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L287) |
+| Hubbard/square_inf_0.875_12 | -41400723/50000000 | -132786909/250000000 | [L300](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L300) |
+| Hubbard/square_inf_0.875_2 | -5802753/4000000 | -62221/50000 | [L97](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L97) |
+| Hubbard/square_inf_0.875_4 | -126159793/100000000 | -75764211/80000000 | [L316](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L316) |
+| Hubbard/square_inf_0.875_6 | -109071563/100000000 | -711399319/1000000000 | [L299](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L299) |
+| Hubbard/square_inf_0.875_8 | -95859209/100000000 | -320593/500000 | [L289](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L289) |
+| Hubbard/square_inf_0.8_2 | -14820031/10000000 | -128151/100000 | [L96](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L96) |
+| Hubbard/square_inf_0.8_4 | -132743339/100000000 | -25751637/25000000 | [L315](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L315) |
+| Hubbard/square_inf_0.8_6 | -119961/100000 | -404874611/500000000 | [L298](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L298) |
+| Hubbard/square_inf_0.8_8 | -54604567/50000000 | -458351/625000 | [L288](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L288) |
+| Hubbard/square_inf_1_12 | -49138667/100000000 | -1707/5000 | [L80](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L80) |
+| Hubbard/square_inf_1_2 | -13557139/10000000 | -5741611/5000000 | [L62](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L62) |
+| Hubbard/square_inf_1_4 | -108778831/100000000 | -8086979/10000000 | [L63](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L63) |
+| Hubbard/square_inf_1_6 | -21348521/25000000 | -61343/100000 | [L78](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L78) |
+| Hubbard/square_inf_1_8 | -34457917/50000000 | -12189/25000 | [L79](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L79) |
+| HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1 | -641220001/500000000 | -253123813/200000000 | [L19](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L19) |
+| HubbardHolstein/chain_inf_e1_U10_w0.25_g0.1 | -154573543/500000000 | -307200293/1000000000 | [L29](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L29) |
+| HubbardHolstein/chain_inf_e1_U1_w0.25_g0.1 | -1096904167/1000000000 | -67608249/62500000 | [L20](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L20) |
+| HubbardHolstein/chain_inf_e1_U2_w0.25_g0.1 | -179620901/200000000 | -221333943/250000000 | [L21](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L21) |
+| HubbardHolstein/chain_inf_e1_U3_w0.25_g0.1 | -185168547/250000000 | -4566617/6250000 | [L22](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L22) |
+| HubbardHolstein/chain_inf_e1_U4_w0.25_g0.1 | -621736481/1000000000 | -153530459/250000000 | [L23](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L23) |
+| HubbardHolstein/chain_inf_e1_U5_w0.25_g0.1 | -53254153/100000000 | -105346451/200000000 | [L24](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L24) |
+| HubbardHolstein/chain_inf_e1_U6_w0.25_g0.1 | -46473537/100000000 | -11505947/25000000 | [L25](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L25) |
+| HubbardHolstein/chain_inf_e1_U7_w0.25_g0.1 | -82427533/200000000 | -204293147/500000000 | [L26](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L26) |
+| HubbardHolstein/chain_inf_e1_U8_w0.25_g0.1 | -370470869/1000000000 | -45951739/125000000 | [L27](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L27) |
+| HubbardHolstein/chain_inf_e1_U9_w0.25_g0.1 | -4210181/12500000 | -33447323/100000000 | [L28](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L28) |
+| J1J2/honeycomb_inf_0.25 | -0.45598185 | -0.423022120 | [L170](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L170) |
+| J1J2/honeycomb_inf_0.3 | -0.4523 | -0.413004791 | [L171](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L171) |
+| ShastrySutherland/square_inf_J0.8_Jd1 | -0.4584783 | -0.428216320 | [L184](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L184) |
+| TFIsing/square_inf_3.04438 | -3.25604491 | -3.22205744 | [L133](https://github.com/jjoshua2/open-problems/blob/78db029eab4853003fa6de48c0409d848b79c390/CERTIFIED_THERMODYNAMIC_BOUNDS.md#L133) |
