@@ -2572,20 +2572,22 @@ Gaps to the best known energies: 2.2 to 4.0%, before 3 to 5% where there was a r
 - **Prior art:** the condition is due to Poulin and Hastings (PRL 106, 080403, 2011) and Fawzi, Fawzi and Scalet (J. Math. Phys. 65, 032201, 2024).
 - **Replay:** `python3 run.py`, 5 to 6 minutes, 1.7 GB. It proves -0.4459746. The program finds one of its matrices again in floating point, so the last digits may differ on another machine; the registered value is 1.4e-6 lower.
 - **Checks:** replayed from a clean copy; its own two tests pass. The 10 cells, the tilted one of 576 sites included, were tested with [other geometry code](https://github.com/jjoshua2/open-problems/tree/ab0bf250f9ba1f8c6de9ea020a8c824982641e60/research/proved-bounds/entropy/kagome_cells.py) on the infinite lattice and bond by bond on each finite cell.
-- **Kind of proof:** double precision with every rounding error bounded, not exact arithmetic. Values are rounded down.
+- **Kind of proof (original claim):** double precision with rounding-error bounds, not exact arithmetic. Original numerical claims rounded down.
+**Audit correction (2026-12-25 UTC):** the ten original ENT16K numeric floors below are withdrawn from active best-bound selection while the checker is repaired. The entropy inequality and geometry are unchanged; the floating exponent error budget used a maximum where additive terms needed a sum, and elementary-function bounds require explicit validation. Earlier independently certified SOS floors remain active. Historical inputs/values are preserved.
+
 
 | QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
-| Heisenberg/kagome-2r3x2r3-4x4_576_P | -0.445976 S·S | -1027.528704 (Pauli) | ENT16K | ready |
-| Heisenberg/kagome-8x8_192_P | -0.445976 S·S | -342.509568 (Pauli) | ENT16K | ready |
-| Heisenberg/kagome-10x10_300_P | -0.445976 S·S | -535.1712 (Pauli) | ENT16K | ready |
-| Heisenberg/kagome-12x12_432_P | -0.445976 S·S | -770.646528 (Pauli) | ENT16K | ready |
-| Heisenberg/kagome-14x14_588_P | -0.445976 S·S | -1048.935552 (Pauli) | ENT16K | ready |
-| Heisenberg/kagome-16x16_768_P | -0.445976 S·S | -1370.038272 (Pauli) | ENT16K | ready |
-| Heisenberg/kagome-18x18_972_P | -0.445976 S·S | -1733.954688 (Pauli) | ENT16K | ready |
-| Heisenberg/kagome-20x20_1200_P | -0.445976 S·S | -2140.6848 (Pauli) | ENT16K | ready |
-| Heisenberg/kagome-24x24_1728_P | -0.445976 S·S | -3082.586112 (Pauli) | ENT16K | ready |
-| Heisenberg/kagome-28x28_2352_P | -0.445976 S·S | -4195.742208 (Pauli) | ENT16K | ready |
+| Heisenberg/kagome-2r3x2r3-4x4_576_P | -0.445976 S·S | -1027.528704 (Pauli) | ENT16K | WITHDRAWN: rounding budget correction pending |
+| Heisenberg/kagome-8x8_192_P | -0.445976 S·S | -342.509568 (Pauli) | ENT16K | WITHDRAWN: rounding budget correction pending |
+| Heisenberg/kagome-10x10_300_P | -0.445976 S·S | -535.1712 (Pauli) | ENT16K | WITHDRAWN: rounding budget correction pending |
+| Heisenberg/kagome-12x12_432_P | -0.445976 S·S | -770.646528 (Pauli) | ENT16K | WITHDRAWN: rounding budget correction pending |
+| Heisenberg/kagome-14x14_588_P | -0.445976 S·S | -1048.935552 (Pauli) | ENT16K | WITHDRAWN: rounding budget correction pending |
+| Heisenberg/kagome-16x16_768_P | -0.445976 S·S | -1370.038272 (Pauli) | ENT16K | WITHDRAWN: rounding budget correction pending |
+| Heisenberg/kagome-18x18_972_P | -0.445976 S·S | -1733.954688 (Pauli) | ENT16K | WITHDRAWN: rounding budget correction pending |
+| Heisenberg/kagome-20x20_1200_P | -0.445976 S·S | -2140.6848 (Pauli) | ENT16K | WITHDRAWN: rounding budget correction pending |
+| Heisenberg/kagome-24x24_1728_P | -0.445976 S·S | -3082.586112 (Pauli) | ENT16K | WITHDRAWN: rounding budget correction pending |
+| Heisenberg/kagome-28x28_2352_P | -0.445976 S·S | -4195.742208 (Pauli) | ENT16K | WITHDRAWN: rounding budget correction pending |
 
 
 ## Harmonic quantum dots: QD-HPOB (2026-12-25 UTC)

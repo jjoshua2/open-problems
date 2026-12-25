@@ -4,6 +4,7 @@
 Compare exact QMBL storage TOTAL fractions, not displayed rounded decimals, and
 refuse inconsistent normalization among rows for the same instance. All source
 rows remain in CERTIFIED_LOWER_BOUNDS.md; the CSV is a derived index only.
+Explicit WITHDRAWN rows are retained in histories but excluded from best selection.
 """
 import argparse,csv,hashlib,re
 from fractions import Fraction
@@ -35,10 +36,13 @@ def select(text):
         counts[ident]=counts.get(ident,0)+1
         # Construction ledger contains validated historical rows, including superseded.
         # A later equal-strength row is preferred, retaining its status and attribution.
+        # A proof with a demonstrated certification defect is history only.
+        if fields[4].upper().startswith("WITHDRAWN:"): continue
         if ident not in best or total>=best[ident]['total']:
             best[ident]=dict(physical=phys,total=total,method=fields[3],status=fields[4],section=section,line=line_no,physical_source=fields[1],total_source=fields[2])
     m=re.search(r'\*\*(\d+) distinct finite QMBL',text)
-    if not m or len(best)!=int(m.group(1)):raise ValueError(f'Unique-count mismatch {len(best)} vs {m.group(1) if m else None}')
+    if not m or len(counts)!=int(m.group(1)):raise ValueError(f'Unique-count mismatch {len(counts)} vs {m.group(1) if m else None}')
+    if set(counts)-set(best): print('No active certificate (withdrawn history only):', ', '.join(sorted(set(counts)-set(best))))
     return best,counts,ratios,row_count
 
 def main():
@@ -49,5 +53,5 @@ def main():
         w=csv.DictWriter(f,fieldnames=fields,lineterminator='\n');w.writeheader()
         for ident,x in sorted(best.items()):
             w.writerow(dict(instance=ident,physical_lower_exact=str(x['physical']),storage_total_lower_exact=str(x['total']),physical_lower_decimal=format(float(x['physical']),'.16g'),storage_total_lower_decimal=format(float(x['total']),'.16g'),storage_per_physical_factor=str(ratios.get(ident,'')),proof_key=x['method'],status_attribution=x['status'],source_section=x['section'],registry_line=x['line'],historical_row_count=counts[ident],registry_blob_sha=blob,source_url=f'https://github.com/jjoshua2/open-problems/blob/{a.registry_ref}/CERTIFIED_LOWER_BOUNDS.md#L{x["line"]}'))
-    print(f'{len(best)} unique instances; {n} certified ledger rows; all repeated normalization checks passed; source blob {blob}')
+    print(f'{len(best)} active unique instances, {len(counts)} historical unique instances; {n} ledger rows; all repeated normalization checks passed; source blob {blob}')
 if __name__=='__main__':main()
