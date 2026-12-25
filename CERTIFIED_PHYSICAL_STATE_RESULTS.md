@@ -69,3 +69,5 @@ Goel v4 cites Kou Misaki [Hexagon 2612.03256 v2, 17 Dec](https://hexagonmath.org
 
 - Shastry–Sutherland at J=.8,Jd=1: arbitrary 2-producible pure/mixed class floor -.410; exact upper -.430736149 yields gap .020736149/site and outside-class mixture weight≥20736149/48478300. Standalone exact g=.5 plateau secant constrains NN/site≤-.185787163 and dimer singlet mean≤.869697139; stronger dimer bound .563264168 conditional on credited g=.65227935 plateau. No phase. [Proof and independent audit](research/certified-shastry-hierarchical-8x8-upper).
 - Crossed-ruby spin½: 18-spin translated strip upper -.490401089 tightens inter-ring per-site exchange≤-.023271816. Below listed approximate linked center, not exact ground nor phase. [Exact proof and audit](research/certified-crossedruby-eighteen-spin-strip).
+
+- Crossed-ruby spin½: 24-spin exact upper -.491534221, so average inter-ring exchange≤-.024404948 per site using earlier isolated-ring floor -.467129273. Below approximate linked variational center, not NLCE central; no phase inference. [Exact compact seam response](research/certified-crossedruby-twentyfour-spin-seam).

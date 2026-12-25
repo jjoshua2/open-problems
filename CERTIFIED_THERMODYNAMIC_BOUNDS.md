@@ -157,7 +157,7 @@ Exact line graphs of square and kagome tetra-center graphs; independent verified
 |---|---:|---:|---:|---:|
 | Heisenberg/checkerboard_inf | -109/200 = -0.545 | -101278157/200000000 = -0.506390785 | [-2.18,-2.02556314] | -0.513442 |
 | Heisenberg/checkerboard_inf_S1 | -333/200 = -1.665 | -1518322247/1000000000 = -1.518322247 | [-6.66,-6.073288988] | -1.5339 |
-| Heisenberg/crossedruby_inf | -541/1000 = -0.541 | -490401089/1000000000 = -0.490401089 | [-2.164,-1.961604356] | -0.48946 |
+| Heisenberg/crossedruby_inf | -541/1000 = -0.541 | -491534221/1000000000 = -0.491534221 | [-2.164,-1.966136884] | -0.48946 |
 | Heisenberg/crossedruby_inf_S1 | -81/50 = -1.62 | -1475091149/1000000000 = -1.475091149 | [-6.48,-5.900364596] | -1.49 |
 
 [Exact proof, geometry, selected coefficients, independent audit and clean root package check](research/certified-checkerboard-crossedruby-tdl). Source attribution and failures retained; no claim of best global lower, phase, exact ground energy, or official acceptance. New checkerboard spin-half 4×4 and spin-one 2×6 exact normalized rational product-block upper proofs (official blobs f06a5a0abb417d3fa19867a9ad3346738c36f3d1, b619bb83ff09dbea46552ccc28da0336684da25c) give the table's first certified upper endpoints. Independent global tiling/geometry, integer Rayleigh and spin-flip cancellation of crossblock bonds passed. Both above the listed variational nominal energies (whose truncated linked-cluster contractions are not strict numerical enclosures). [Spin½ proof](research/certified-checkerboard-half-tdl-upper) and [spin1 proof](research/certified-checkerboard-spin1-tdl-upper). Both crossed-ruby intervals now have rigorous upper endpoints, above the linked-cluster nominal estimates; see new proof below. Checkerboard upper certificates submitted together with kagome as strict comparison endpoints in [QMBL #71](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/71).
@@ -349,3 +349,6 @@ Shastry–Sutherland g=.8 upper -.430736149, exact 8×8 hierarchical pure tile i
 
 ### 25 Dec 11:33 ET: exact neighboring-site Fermi-projector PSD refinement
 Three actual lower bounds strengthened: n=.3 U4 -.935202268, U8 -.935060323, n=.5 U8 -1.289783692. Independently verified all25 charge-block PSDs, directed p/q/I and rounding corrections, previous one-site retained. No new phase/defect claim. [Exact proof and independent checker](research/certified-hubbard-two-site-fermi-projector).
+
+### 25 Dec 11:34 ET: competitive 24-spin crossed-ruby half upper
+Independently audited compact vertical paired tile seam response, exact integer normalized Rayleigh U=-491534221/1000000000 physical per site, raw -1.966136884; strict .001133132/site gain from 18-spin and .002074221 below listed linked approximate variational center -.48946, above approximate NLCE central -.492. [Proof and independent exact replay](research/certified-crossedruby-twentyfour-spin-seam). Not exact ground state or phase classification.
