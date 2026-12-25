@@ -1,0 +1,13 @@
+Honeycomb .25 depth>=7 gap 294997/62500000 Tmax 294997/43750000 decimal_floor 0.00674278
+Honeycomb .30 depth>=7 gap 1795983/1000000000 Tmax 256569/100000000 decimal_floor 0.00256569
+Shastry .8 depth>=7 gap 5736149/1000000000 Tmax 5736149/700000000 decimal_floor 0.00819449
+Kagome depth>=7 gap 121677/10000000 Tmax 121677/7000000 decimal_floor 0.01738242
+Honeycomb .25 depth>=6 gap 319843/15625000 Tmax 319843/10937500 decimal_floor 0.02924278
+Honeycomb .30 depth>=6 gap 10045983/1000000000 Tmax 10045983/700000000 decimal_floor 0.01435140
+Honeycomb .25 depth>=4 gap 3232497/62500000 Tmax 3232497/43750000 decimal_floor 0.07388564
+Honeycomb .30 depth>=4 gap 41295983/1000000000 Tmax 41295983/700000000 decimal_floor 0.05899426
+Shastry depth>=3 gap 20736149/1000000000 Tmax 2962307/100000000 decimal_floor 0.02962307
+Kagome depth>=6 gap 239677/10000000 Tmax 239677/7000000 decimal_floor 0.03423957
+Crossed-ruby half arbitrary original ring products gap 2340241/1000000000 Tmax 2340241/700000000 decimal_floor 0.00334320
+Crossed-ruby half stronger alternate original ring products gap 67367668920765641/25769803776000000000 Tmax 67367668920765641/18038862643200000000 decimal_floor 0.00373458
+Checkerboard S1 fixed uncrossed plaquette separable gap 17822247/1000000000 Tmax 17822247/1100000000 decimal_floor 0.01620204

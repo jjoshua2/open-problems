@@ -1,0 +1,3 @@
+# Conservative positive-temperature entanglement witnesses
+
+The canonical Gibbs variational identity gives E=F+TS≤E0+NkBT ln d. Strict rational upper c>ln d yields an explicit sufficient temperature for exclusion of any convex state class with certified lower energy floor above the unrestricted TDL upper. For ln2<.7 the first four exponential terms sum to 12013/6000>2; ln3<1.1 also checked in the independent archive. See exact arithmetic and proof. No critical-temperature, magnetic ordering or phase claim. Units kBT/J1 honeycomb, kBT/Jd Shastry, kBT/J for kagome and crossed-ruby, physical spin normalization.
