@@ -6,7 +6,7 @@ R=[(json.load(open(f)),f) for f in sorted(glob.glob(f'runs/v_{c}_{rs}_s[12].json
 E=np.array([r['energy_per_site'] for r,_ in R]); s=np.array([r['sigma_per_site'] for r,_ in R]); w=1/s**2; e=(E*w).sum()/w.sum(); se=w.sum()**-.5; z=abs(E[0]-E[1])/np.hypot(*s)
 own=[l for l in open(f'runs/s_h{c}_{rs}.log') if 'samples E' in l][-1]; m=re.search(r'(\d+) samples E (\S+) \+- (\S+)',own); cr=[l for l in open(f'runs/c_h{c}_{rs}.log') if 'crowded' in l][-1]; k=re.search(r'E of the rest (\S+) \+- (\S+)',cr); assert 'trapped 0 of 128' in cr
 warn=[[g['name'] for g in r['gates']+r['physics_gates'] if g.get('status')=='warn'] for r,_ in R]; lc=open(src+'/logpsi-check.txt').read(); assert '"pass": true' in lc; dl=json.loads(lc)['max_abs_dlog_abs']
-sha=hashlib.sha256(open(src+'/params.npz','rb').read()).hexdigest(); nk=1; z0=np.load(f'runs/h{c}_{rs}.npz'); free=z0['th'].shape[0]; day='2026-12-24'
+sha=hashlib.sha256(open(src+'/params.npz','rb').read()).hexdigest(); nk=1; z0=np.load(f'runs/h{c}_{rs}.npz'); free=z0['th'].shape[0]; day=__import__('os').environ.get('DAY','2026-12-25')
 D=f'submissions/HEG3D/{iid}/{day}_jjoshua2_capped-three-body-sjb'; O='out/'+D; os.makedirs(O,exist_ok=True); path=f'research/heg3d-fcc/claude-q15/entries/{iid}'; base=f'https://github.com/jjoshua2/open-problems'
 f=lambda x:f'{x:.8f}'; pol='unpolarized' if n[0]==n[1] else 'fully polarized' if n[1]==0 else f'{n[0]} up, {n[1]} down'; ex='' if n[1] else ' Terms between opposite spins drop out here.'
 it=int(z0['k']); W=len(z0['X'])

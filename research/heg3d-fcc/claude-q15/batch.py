@@ -1,7 +1,7 @@
 # python batch.py CELL NU:ND "RS RS ..." NAME [push] : entry folders, one submission branch per entry on the fork, NAME-batch.md with the full text, finish_NAME.py for the account owner
 import sys,os,subprocess,json,re,shutil,glob
 c,u,ds,name=sys.argv[1:5]; push='push' in sys.argv; ready=next((x[6:] for x in sys.argv if x.startswith('ready=')),None); n=tuple(int(v) for v in u.split(':')); N=sum(n); py=sys.executable; Q='/home/claude/q15'; G='/home/claude/open-problems'; sh=lambda *a,cwd=Q:subprocess.run(a,cwd=cwd,check=True,capture_output=True,text=True).stdout.strip()
-C=sh('git','rev-parse','HEAD',cwd='/home/claude/q15b'); rows=[]; day='2026-12-24'
+C=sh('git','rev-parse','HEAD',cwd='/home/claude/q15b'); rows=[]; day=__import__('os').environ.get('DAY','2026-12-25')
 for d in ds.split():
     iid=f'fcc_{N}_P_{n[0]}_{n[1]}_{d}'; O=Q+'/out'
     if ready: shutil.rmtree(f'{O}/submissions/HEG3D/{iid}',ignore_errors=True); shutil.copytree(f'{ready}/submissions/HEG3D/{iid}',f'{O}/submissions/HEG3D/{iid}')
@@ -25,7 +25,7 @@ One determinant of plane waves per spin at backflow coordinates, times pair term
 - [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.
 - [x] It replaces no earlier entry of ours.
 """
-    br=f'submit-heg3d-fcc-{N}-{n[0]}-{n[1]}-rs{d}-capped-sjb-20261224'; rows.append(dict(branch=br,meta=rel+'/metadata.yaml',title=title,body=body,d=d,e=e,s=s,bar=bar[1],low=low,rd=rd,md=md))
+    br=f'submit-heg3d-fcc-{N}-{n[0]}-{n[1]}-rs{d}-capped-sjb-'+day.replace('-',''); rows.append(dict(branch=br,meta=rel+'/metadata.yaml',title=title,body=body,d=d,e=e,s=s,bar=bar[1],low=low,rd=rd,md=md))
     wt='/home/claude/sub/'+br
     if not os.path.isdir(wt): sh('git','worktree','add','-q','--force','-B',br,wt,'up-main',cwd=G)
     shutil.rmtree(wt+'/'+rel,ignore_errors=True); shutil.copytree(D,wt+'/'+rel); sh('git','add','-A',cwd=wt)
