@@ -1,0 +1,3 @@
+PASS all 348 distinct pinned full Git blob inputs; matching README composition/variant counts.
+All-electron 273 (254 previous, 19 new); excluded 75 pseudopotential Hamiltonians, exact metadata.
+Counter({'ccECP': 33, 'BFD': 14, 'Stuttgart': 14, 'eCEPP': 14})
