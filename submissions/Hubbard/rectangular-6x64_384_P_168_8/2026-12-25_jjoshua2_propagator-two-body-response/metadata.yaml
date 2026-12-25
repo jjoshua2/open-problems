@@ -5,24 +5,24 @@ ai_involvement: "ai"
 ai_model: "FILL IN"
 harness: "Claude Code"
 instance: "Hubbard/rectangular-6x64_384_P_168_8"
-energy_per_site: -0.758007
-sigma_per_site: 0.000018
+energy_per_site: -0.757965
+sigma_per_site: 0.000022
 sigma_method: "chains"
-samples: 262144
+samples: 131072
 state:
   framework: "python"
   entry_point: "research/hubbard-response/entry/6x64/host_state.py:build"
   build: null
   kernel: null
   adapter: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/f26ac48a264110f4332bf5aa4d333059711d7d58"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/f26ac48a264110f4332bf5aa4d333059711d7d58/research/hubbard-response/entry/6x64/state.npz"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/0813f44c60755405d87c90c16672f2ec9fac3d2b"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/0813f44c60755405d87c90c16672f2ec9fac3d2b/research/hubbard-response/entry/6x64/state.npz"
   checkpoint_sha256: "3a986f6dc3d2c634781aae3035d5e9ff3143b6a09228b52a5040119dd3ec38fb"
   licence: "Apache-2.0"
 compute:
   hardware: "4-core Intel Xeon virtual machine, no GPU"
   gpu_hours: 0
-  cpu_core_hours: 18
-  notes: "Rough estimate, nearly all of it the two measurements. The 6x16 and 6x32 states it comes from and discarded runs are not counted."
+  cpu_core_hours: 45
+  notes: "Rough estimate, nearly all of it the three measurements. The 6x16 and 6x32 states it comes from and discarded runs are not counted."
 paper: null
 date: "2026-12-25"

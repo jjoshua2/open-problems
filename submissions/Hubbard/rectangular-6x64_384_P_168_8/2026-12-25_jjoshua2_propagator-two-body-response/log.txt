@@ -1,3 +1,49 @@
+== op_verify.py score --seed 2650391, run through score_resume.py and continued once (verifier v1.14.3 with the burn-in fix of verifier pull request #4)
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/rectangular-6x64_384_P_168_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 16.0 h; seed 2650391
+[score] burn-in 256/256 sweeps per chain, 26.6 min
+[score] local-energy check (block 0): max |dE| 3.96e-11, pass True
+[score] 8192 samples, 51.5 min, E_total -291.062008, sigma_total 0.032
+[score] 16384 samples, 74.3 min, E_total -291.071680, sigma_total 0.0229
+[score] 24576 samples, 97.7 min, E_total -291.046962, sigma_total 0.0225
+[score] 32768 samples, 121.9 min, E_total -291.048377, sigma_total 0.0157
+[score] 40960 samples, 144.7 min, E_total -291.047482, sigma_total 0.0166
+[score] 49152 samples, 168.3 min, E_total -291.048476, sigma_total 0.0158
+[score] 57344 samples, 191.8 min, E_total -291.050073, sigma_total 0.0157
+[score] 65536 samples, 215.1 min, E_total -291.055329, sigma_total 0.0112
+[score] 73728 samples, 238.4 min, E_total -291.054367, sigma_total 0.0116
+[score] 81920 samples, 261.5 min, E_total -291.055806, sigma_total 0.0111
+[score] 90112 samples, 284.3 min, E_total -291.060933, sigma_total 0.0112
+[score] 98304 samples, 307.1 min, E_total -291.060089, sigma_total 0.0112
+[score] 106496 samples, 330.1 min, E_total -291.060633, sigma_total 0.0112
+[score] 114688 samples, 352.8 min, E_total -291.060436, sigma_total 0.0112
+Traceback (most recent call last):
+  File "/home/claude/ext/verifier/qrec_verify/hostproc.py", line 91, in main
+    write_frame(out, r.tobytes())
+  File "/home/claude/ext/verifier/qrec_verify/isolate.py", line 127, in write_frame
+    f.write(struct.pack("<q", -len(b) if err else len(b)) + b)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/claude/ext/verifier/qrec_verify/hostproc.py", line 97, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/claude/ext/verifier/qrec_verify/hostproc.py", line 93, in main
+    write_frame(out, traceback.format_exc().encode(), err=True)
+  File "/home/claude/ext/verifier/qrec_verify/isolate.py", line 128, in write_frame
+    f.flush()
+BrokenPipeError: [Errno 32] Broken pipe
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/rectangular-6x64_384_P_168_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 16.0 h; seed 2650391
+[continued at block 57, 358.5 min so far]
+[score] 122880 samples, 373.2 min, E_total -291.057992, sigma_total 0.0113
+[score] 131072 samples, 393.8 min, E_total -291.058503, sigma_total 0.00857
+[score] E/site -0.75796485 +- 2.2e-05, status pass, qualified True, 131072 samples, 6.56 h
+
 == own sampler, seed 641: 128 chains from random starts, 300 burn-in sweeps, one sweep between samples (meas.py g64.npz out 641 1024); t in seconds
 burn-in done 123
 n 2048 E -0.757741 +- 0.000178 naive 0.000153 var/L 0.0184 Rhat 1.01220 halves -0.757899 -0.757583 t 218

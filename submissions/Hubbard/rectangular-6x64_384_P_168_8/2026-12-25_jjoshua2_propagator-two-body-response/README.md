@@ -2,8 +2,8 @@
 
 Prepared by an AI system (Claude in Claude Code), not checked by a person.
 
-Energy -0.758007 ± 0.000018 per site, from our own sampling, not from the verifier (see Measurement).
-The best entry so far is our open #180, -0.754192 ± 0.000073, also from our own sampling. The listed value is -0.7482 (Marino et al. 2022).
+Energy -0.757965 ± 0.000022 per site, from one run of the official verifier (`score`) with its burn-in sweeps switched on (see Measurement).
+The best entry so far is our open #180, -0.754192 ± 0.000073, from our own sampling. The listed value is -0.7482 (Marino et al. 2022).
 
 **State.** The same as in our 6x32 entry [#287](https://github.com/quantum-many-body-leaderboard/open-problems/pull/287), on a cell twice as long: psi(x) = psi0(x) [c0 + sum_k c_k f_k(x)].
 
@@ -19,21 +19,24 @@ The orbitals and pair factors of psi0 go back to the published 6x48 stripe state
 
 ## Measurement
 
-| seed | chains | samples | energy per site | R-hat |
+| run | sampler | samples | energy per site | |
 |---|---|---|---|---|
-| 641 | 128 from random starts | 131,072 | -0.757998 ± 0.000026 | 1.0004 |
-| 642 | 128 from random starts | 131,072 | -0.758015 ± 0.000024 | 1.0002 |
+| `score`, seed 2650391 | 64 chains, hops 0.75 and site exchanges 0.25 | 131,072 | -0.757965 ± 0.000022 | qualified |
+| our own, seed 641 | 128 chains, hops 0.7 and exchanges 0.3 | 131,072 | -0.757998 ± 0.000026 | R-hat 1.0004 |
+| our own, seed 642 | 128 chains, hops 0.7 and exchanges 0.3 | 131,072 | -0.758015 ± 0.000024 | R-hat 1.0002 |
 
-Our own Metropolis sampler with hops 0.7 and exchanges 0.3, 300 burn-in sweeps, one sweep between samples, no samples removed. The errors come from the scatter of the chain means. Combined by inverse variance, the runs differ by 0.47 combined standard errors. The local energy has heavy tails (Hill index 2.8 and 2.7 on the largest 1 %).
+The entry gives the number of the verifier's run alone. Our own two runs together give -0.758007 ± 0.000018, 1.49 combined standard errors from it. They start from random configurations, with 300 burn-in sweeps, one sweep between samples and no samples removed, and their errors come from the scatter of the chain means. The run passed without a warning. The local energy has heavy tails (Hill index 3.25).
 
-We started the verifier's `score` (seed 2650391) and stopped it for lack of machine time after 114,688 of its 131,072 samples, 5.9 hours on 4 CPU cores. Up to there it gave -0.757970 ± 0.000029, 1.1 combined standard errors from the number above. It is not a finished measurement, so the entry doesn't use it. A full run takes about 6.7 hours, nearly all of it in the state's own C++ code, which uses all cores it finds. On 6x32 and 6x48 the verifier gave -0.758635 ± 0.000020 and -0.758245 ± 0.000018 for the same family of states, where our sampler gave -0.75868 ± 0.00010 and -0.75841 ± 0.00011.
+The run used verifier v1.14.3 plus the fix in [verifier pull request #4](https://github.com/quantum-many-body-leaderboard/verifier/pull/4), because with NetKet 3.22.4 the verifier skips its 256 burn-in sweeps on lattice models. It went through a small wrapper that saves the verifier's state after each block, so that an interrupted run can go on (`score_resume.py` next to the state). The wrapper also passes integer configurations on without rounding them. The verifier's arithmetic is unchanged.
+
+It took about 6.6 hours on 4 CPU cores, more than the leaderboard's limit of 4 hours. Nearly all of it is the state's own C++ code, which uses all cores it finds.
 
 ## Checks
 
 - `op_verify.py logpsi-check` passes on 48 configurations (largest difference 9e-13, output in `log.txt`).
 - The fast amplitude ratios match a from-scratch evaluation to 1e-12 on 6x16 to 6x48 and the package gives no sign error on 6x64.
 - Chains started from all pairs in one block, all holes together, up and down spins apart, or all pairs on one sublattice found no region with more weight than the random starts. After 165 sweeps the first and third were still far from it, at far lower weight.
-- Not finished: the verifier's `score`. Not run: `ed-gate`. We haven't timed the state on a GPU host: it runs on the CPU.
+- Not run: a second measurement (`score --second`) and `ed-gate`. We haven't timed the state on a GPU host: it runs on the CPU.
 
 ## AI involvement
 
