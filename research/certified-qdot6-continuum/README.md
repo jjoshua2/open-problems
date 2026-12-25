@@ -1,0 +1,3 @@
+# Six-electron continuum quantum-dot upper bounds
+
+Reassemble `cat part-aa part-ab > proof.tar.gz`; SHA256 c156335d9cd12955b69845d24184cebe5ef718a10767c77957dacede754e908e. Independent audit SHA256 e023afa5d5417a16f658c302b5a01f9f4f8f7164efc6830101343f97704f4fde. Extract in a fresh directory, `OPENBLAS_NUM_THREADS=1 python certify.py`. Both fixed exact singlet states have 14256 determinants and Lz0; total continuum Rayleigh upper bounds, not exact ground energies. The maintainers may reproduce, retain, and copy original proof code and trial states for QMBL verification, preserving applicable upstream licenses and notices.
