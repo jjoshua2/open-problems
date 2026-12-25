@@ -6965,3 +6965,12 @@ All sixteen original conditional PQGT lower proofs (original Claude source and w
 | Hchain/chain_6_O_R15_none | -1508422465699/3000000000000 Ha/e | -1508422465699/500000000000 | HCHAIN-DISJOINT-CUSP-R15 | ready, original continuum lower; independently audited and root replay |
 | Hchain/chain_8_O_R15_none | -2011224157861/4000000000000 Ha/e | -2011224157861/500000000000 | HCHAIN-DISJOINT-CUSP-R15 | ready, original continuum lower; independently audited and root replay |
 | Hchain/chain_10_O_R15_none | -1005610340009/2000000000000 Ha/e | -1005610340009/200000000000 | HCHAIN-DISJOINT-CUSP-R15 | ready, original continuum lower; independently audited and root replay |
+
+
+### H2 R15 exact Temple lower and continuous two-sided dispersion-order theorem (2026-12-25 UTC)
+
+[Exact spectral/ionic rank-one projection and residual Temple proof, independent full audit and fresh root replay](https://github.com/jjoshua2/open-problems/tree/a982c0d05be343e524c76515f73dc461b5ca4da1/research/certified-h2-temple-and-uniform-dispersion). Actual continuum neutral ground in exchange/inversion even symmetry; spectral rank and E1≥−.835 certified, full Coulomb variance enclosure and exact normalization. Previous −1.005638162751 total improved to −1.000201816426, unchanged exact explicit upper −1.000000526696717 gives neutral binding [0.526696717,201.816426] microhartree. Uniform IMS spectral threshold and factorial-tail argument together with prior explicit trial proves for EVERY R≥100: (2997570/500003)R^-6≤D_neutral(R)≤3680R^-6, demonstrating two-sided order without claiming exact dispersion coefficient or novelty relative to known theory. Independent tighter quadrature retained as supporting evidence, conservative selected endpoint only.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_2_O_R15_none | -500100908213/1000000000000 Ha/e | -500100908213/500000000000 | H2-DISPERSION-TEMPLE | ready, original continuum floor, independent spectral/variance and uniform replay |
