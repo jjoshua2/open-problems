@@ -1,0 +1,3 @@
+# Stronger planar square-root compensation
+
+Proof SHA256 6797860651c7f402d9910a571462dabea064a0a6c0f6e1a35e5b1f2bd70cb504; independent audit SHA256 a1b5a0c2d9af9aa1cb6d11c4e23e7f22d4315aaa4849712b0be6114e4cf6cf81. Exact AM–GM and concave square-root loss replaces older cost; full strict independent and root replays byte-identical, actual old sufficient condition negative at directed diagnostic. Five material finite direct floors each +117/10000000 Ha/e. Ten nonwins preserved. 3D representative screen SHA256 da54939bcd734a33b75638293789268b10f4d9231404f97becfde016ed670fd4 only improved 2.87µHa/e, below threshold, not a certificate or registry claim.
