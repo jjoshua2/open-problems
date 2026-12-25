@@ -1,0 +1,158 @@
+{
+  "phase_square_screen_code": "import numpy as np\nfrom scipy.sparse import coo_matrix,diags\nfrom scipy.sparse.linalg import eigsh\nfrom itertools import combinations,product\nfrom fractions import Fraction as F\ndef make(L,M):\n pts=list(product(range(L),range(M)));n=len(pts);ss=np.array([sum(1<<i for i in c)for c in combinations(range(n),n//2)],np.int64);I={int(s):i for i,s in enumerate(ss)}\n mats={};typ={1:[],2:[],3:[],4:[]}\n for i,j in combinations(range(n),2):\n  x,y=pts[i];u,v=pts[j];dx,dy=u-x,v-y\n  f=((ss>>i)^(ss>>j))&1;ii=np.flatnonzero(f);jj=[I[int(ss[k]^(1<<i)^(1<<j))]for k in ii]\n  mats[i,j]=coo_matrix((np.r_[.5*np.ones(len(ii)),(1-2*f)*.25],(np.r_[ii,np.arange(len(ss))],np.r_[jj,np.arange(len(ss))])),shape=(len(ss),len(ss))).tocsr()\n  if (dx,dy)==(1,0):typ[1].append((i,j))\n  if (dx,dy)==(0,1):typ[2].append((i,j))\n  if (dx,dy)==(1,1):typ[3].append((i,j))\n  if (dx,dy)==(1,-1):typ[4].append((i,j))\n def op(w):\n  return sum(a*mats[k]for k,a in w.items()if a)\n def H(J,weighted):\n  return op({k:(1 if t<=2 else J)/(len(g)if weighted else 1)for t,g in typ.items()for k in g})\n def Q(a,b):\n  s=[(-1)**(a*x+b*y)for x,y in pts]\n  return op({(i,j):2*s[i]*s[j]/n**2 for i,j in mats})+diags(np.full(len(ss),.75/n))\n return H,Q,len(ss),n\ndef eig(A):\n e=eigsh(A,k=1,which=\"SA\",return_eigenvectors=False,tol=1e-8);return float(e[0])\nH,Q,d,n=make(4,4);U={}\nfor J in [.48,.52]:\n U[J]=eig(H(J,False))/n;print(\"UPPER\",J,U[J],flush=True)\nfor L,M in [(3,3),(4,3),(4,4)]:\n H,Q,d,n=make(L,M)\n qn=Q(1,1);qs=(Q(1,0)+Q(0,1))/2\n for J in [.48,.52]:\n  h=H(J,True)\n  for name,q in [('N',qn),('STRIPE_AVG',qs),('SUM',qn+2*qs)]:\n   best=None\n   for lam in [.05,.1,.2,.4,.8,1.6,3.2]:\n    lo=eig(h-lam*q);v=(U[J]-lo)/lam\n    if best is None or v<best[0]:best=(v,lam,lo)\n   print(\"BOUND\",L,M,J,name,best,flush=True)\n",
+  "phase_square_screen_log": "UPPER 0.48 -0.47274357651373816\nUPPER 0.52 -0.4655241672979509\nBOUND 3 3 0.48 N (0.36511140554544314, 3.2, -1.6411000742591564)\nBOUND 3 3 0.48 STRIPE_AVG (0.20677224111823675, 3.2, -1.1344147480920959)\nBOUND 3 3 0.48 SUM (0.5321633297860536, 3.2, -2.17566623182911)\nBOUND 3 3 0.52 N (0.3613647186049594, 3.2, -1.621891266833821)\nBOUND 3 3 0.52 STRIPE_AVG (0.21979317233613072, 3.2, -1.1688623187735692)\nBOUND 3 3 0.52 SUM (0.532765733047361, 3.2, -2.1703745130495062)\nBOUND 4 3 0.48 N (0.3356252110288119, 3.2, -1.5467442518059362)\nBOUND 4 3 0.48 STRIPE_AVG (0.1817450398263765, 1.6, -0.7635356402359406)\nBOUND 4 3 0.48 SUM (0.4463396181804825, 3.2, -1.9010303546912823)\nBOUND 4 3 0.52 N (0.3318695190019189, 3.2, -1.5275066281040914)\nBOUND 4 3 0.52 STRIPE_AVG (0.19416119666598897, 3.2, -1.0868399966291156)\nBOUND 4 3 0.52 SUM (0.4427810770222991, 3.2, -1.882423613769308)\nBOUND 4 4 0.48 N (0.3031017375590124, 3.2, -1.442669136702578)\nBOUND 4 4 0.48 STRIPE_AVG (0.16089476231133001, 1.6, -0.7301751962118662)\nBOUND 4 4 0.48 SUM (0.36654010033023665, 3.2, -1.6456718975704956)\nBOUND 4 4 0.52 N (0.2993516948701728, 3.2, -1.423449590882504)\nBOUND 4 4 0.52 STRIPE_AVG (0.1777784326394978, 3.2, -1.0344151517443438)\nBOUND 4 4 0.52 SUM (0.36343598448329034, 3.2, -1.62851931764448)\n",
+  "phase_dimer_screen_code": "import numpy as np\nfrom scipy.sparse import coo_matrix,diags\nfrom scipy.sparse.linalg import eigsh\nfrom itertools import combinations,product\nfrom fractions import Fraction as F\ndef make(L,M):\n pts=list(product(range(L),range(M)));n=len(pts);ss=np.array([sum(1<<i for i in c)for c in combinations(range(n),n//2)],np.int64);I={int(s):i for i,s in enumerate(ss)}\n mats={};typ={1:[],2:[],3:[],4:[]}\n for i,j in combinations(range(n),2):\n  x,y=pts[i];u,v=pts[j];dx,dy=u-x,v-y\n  f=((ss>>i)^(ss>>j))&1;ii=np.flatnonzero(f);jj=[I[int(ss[k]^(1<<i)^(1<<j))]for k in ii]\n  mats[i,j]=coo_matrix((np.r_[.5*np.ones(len(ii)),(1-2*f)*.25],(np.r_[ii,np.arange(len(ss))],np.r_[jj,np.arange(len(ss))])),shape=(len(ss),len(ss))).tocsr()\n  if (dx,dy)==(1,0):typ[1].append((i,j))\n  if (dx,dy)==(0,1):typ[2].append((i,j))\n  if (dx,dy)==(1,1):typ[3].append((i,j))\n  if (dx,dy)==(1,-1):typ[4].append((i,j))\n def op(w):\n  return sum(a*mats[k]for k,a in w.items()if a)\n def H(J,weighted):\n  return op({k:(1 if t<=2 else J)/(len(g)if weighted else 1)for t,g in typ.items()for k in g})\n def Q(a,b):\n  s=[(-1)**(a*x+b*y)for x,y in pts]\n  return op({(i,j):2*s[i]*s[j]/n**2 for i,j in mats})+diags(np.full(len(ss),.75/n))\n def D(a,b,t):\n  g=typ[t];return op({(i,j):(-1)**(a*pts[i][0]+b*pts[i][1])/len(g)for i,j in g})\n return H,Q,D,len(ss),n\ndef eig(A):\n e=eigsh(A,k=1,which=\"SA\",return_eigenvectors=False,tol=1e-8);return float(e[0])\nfrom scipy.sparse.linalg import LinearOperator\nH,Q,D,d,n=make(4,4);U={}\nfor J in [.48,.52]:\n U[J]=eig(H(J,False))/n\nfor L,M in [(4,3),(4,4)]:\n H,Q,D,d,n=make(L,M);dx=D(1,0,1);dy=D(0,1,2)\n for J in [.48,.52]:\n  h=H(J,True)\n  for name,ops in [('DX',[(1.,dx)]),('DAVG',[(.5,dx),(.5,dy)]),('DSUM',[(1.,dx),(1.,dy)])]:\n   best=None\n   for lam in [.05,.1,.2,.4,.8,1.6,3.2]:\n    A=LinearOperator((d,d),matvec=lambda x:h@x-lam*sum(w*(D@(D@x))for w,D in ops))\n    lo=eig(A);v=(U[J]-lo)/lam\n    if best is None or v<best[0]:best=(v,lam,lo)\n   print(\"DIMER\",L,M,J,name,best,flush=True)\n",
+  "phase_dimer_screen_log": "DIMER 4 3 0.48 DX (0.276889510608594, 3.2, -1.358790010461239)\nDIMER 4 3 0.48 DAVG (0.1882207319933763, 3.2, -1.0750499188925422)\nDIMER 4 3 0.48 DSUM (0.3538227152292493, 3.2, -1.6049762652473358)\nDIMER 4 3 0.52 DX (0.2785549699598196, 3.2, -1.3569000711693733)\nDIMER 4 3 0.52 DAVG (0.18903566833737057, 3.2, -1.0704383059775364)\nDIMER 4 3 0.52 DSUM (0.3549129867768548, 3.2, -1.6012457249838858)\nDIMER 4 4 0.48 DX (0.275378994508971, 3.2, -1.3539563589424453)\nDIMER 4 4 0.48 DAVG (0.17999600223102658, 3.2, -1.048730783653023)\nDIMER 4 4 0.48 DSUM (0.33990028063030236, 3.2, -1.5604244745307057)\nDIMER 4 4 0.52 DX (0.2771514764578679, 3.2, -1.3524088919631279)\nDIMER 4 4 0.52 DAVG (0.1804439767746221, 3.2, -1.0429448929767413)\nDIMER 4 4 0.52 DSUM (0.3406369770720664, 3.2, -1.555562493928563)\n",
+  "phase_j1j2_rows": [
+    {
+      "L": 8,
+      "J": 0.48,
+      "path": "data/J1J2/square_64_P_0.48.json",
+      "sha": "c5ce1a44d24beac34706edaa11232abba57d4058",
+      "n": 64,
+      "params": {
+        "J2": 0.48
+      },
+      "rows": [
+        {
+          "e": -0.5034,
+          "sigma": 0.1024,
+          "method": "cluster update",
+          "type": "extrapolated"
+        },
+        {
+          "e": -0.50348481,
+          "sigma": 0.003456,
+          "method": "VMC",
+          "type": "variational"
+        }
+      ]
+    },
+    {
+      "L": 8,
+      "J": 0.52,
+      "path": "data/J1J2/square_64_P_0.52.json",
+      "sha": "635b86dd2c77a9e22370e59aac38dc31a643de5b",
+      "n": 64,
+      "params": {
+        "J2": 0.52
+      },
+      "rows": [
+        {
+          "e": -0.4941,
+          "sigma": 0.0256,
+          "method": "cluster update",
+          "type": "extrapolated"
+        },
+        {
+          "e": -0.49436991,
+          "sigma": 0.0049408,
+          "method": "VMC",
+          "type": "variational"
+        }
+      ]
+    },
+    {
+      "L": 12,
+      "J": 0.48,
+      "path": "data/J1J2/square_144_P_0.48.json",
+      "sha": "4e35099354e7621d5c070a3268498bdb3727ed3e",
+      "n": 144,
+      "params": {
+        "J2": 0.48
+      },
+      "rows": [
+        {
+          "e": -0.50159,
+          "sigma": null,
+          "method": "VMC",
+          "type": "variational"
+        },
+        {
+          "e": -0.50183,
+          "sigma": null,
+          "method": "VMC",
+          "type": "variational"
+        },
+        {
+          "e": -0.5008,
+          "sigma": 0.0576,
+          "method": "cluster update",
+          "type": "extrapolated"
+        }
+      ]
+    },
+    {
+      "L": 12,
+      "J": 0.52,
+      "path": "data/J1J2/square_144_P_0.52.json",
+      "sha": "e22b58e0f2ab583e8ae38bfaefcedf483dfe1028",
+      "n": 144,
+      "params": {
+        "J2": 0.52
+      },
+      "rows": [
+        {
+          "e": -0.492,
+          "sigma": 0.0576,
+          "method": "cluster update",
+          "type": "extrapolated"
+        },
+        {
+          "e": -0.49120333,
+          "sigma": 0.0190656,
+          "method": "VMC",
+          "type": "variational"
+        }
+      ]
+    },
+    {
+      "L": 16,
+      "J": 0.48,
+      "path": "data/J1J2/square_256_P_0.48.json",
+      "sha": "f2a17e32aa3c5436ef5afecdc5897724b3366a86",
+      "n": 256,
+      "params": {
+        "J2": 0.48
+      },
+      "rows": [
+        {
+          "e": -0.50122,
+          "sigma": null,
+          "method": "VMC",
+          "type": "variational"
+        },
+        {
+          "e": -0.50147,
+          "sigma": null,
+          "method": "VMC",
+          "type": "variational"
+        },
+        {
+          "e": -0.5008,
+          "sigma": 0.2048,
+          "method": "cluster update",
+          "type": "extrapolated"
+        }
+      ]
+    },
+    {
+      "L": 16,
+      "J": 0.52,
+      "path": "data/J1J2/square_256_P_0.52.json",
+      "sha": "3912dc4ef50c1f969a16efaff83c45daad981b3f",
+      "n": 256,
+      "params": {
+        "J2": 0.52
+      },
+      "rows": [
+        {
+          "e": -0.492,
+          "sigma": 0.1024,
+          "method": "cluster update",
+          "type": "extrapolated"
+        }
+      ]
+    }
+  ]
+}

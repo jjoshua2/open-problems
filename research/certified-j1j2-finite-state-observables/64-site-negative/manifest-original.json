@@ -1,0 +1,69 @@
+{
+  "title": "Complementary rigorous negative averaged diagonal spin correlations at J2=.9 and 1 on actual periodic 8×8 J1J2",
+  "source": {
+    "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "license": "b4ef87f2b60a214ca3eb2819f899940fb1ef0c2b"
+  },
+  "blobs": {
+    "replay": "42ac55d97acf95112f0b8b1979ba9023b483583b",
+    "proposal": "dfb4fdf07e6e5126cdd4ba1e9028666ba0c87a19",
+    "proposal_log": "1bd472d88ad0be3def94f8a0fabce76af7010633",
+    "replay_log": "1dbbb7a22d5017d847017c0ceab2fe363d38b498",
+    "data/J1J2/square_64_P_0.65.json": {
+      "sha": "b0492a37fd87907fb20e0b0439523451ea386aac",
+      "live": "b0492a37fd87907fb20e0b0439523451ea386aac",
+      "mirror": "b0492a37fd87907fb20e0b0439523451ea386aac"
+    },
+    "data/J1J2/square_64_P_0.7.json": {
+      "sha": "2376a38000596b29d4ed5fa1d7868cd804721dbb",
+      "live": "2376a38000596b29d4ed5fa1d7868cd804721dbb",
+      "mirror": "2376a38000596b29d4ed5fa1d7868cd804721dbb"
+    },
+    "data/J1J2/square_64_P_0.9.json": {
+      "sha": "2d1e536f0310716cb1f7211cb4e7f2ebb901e72e",
+      "live": "2d1e536f0310716cb1f7211cb4e7f2ebb901e72e",
+      "mirror": "2d1e536f0310716cb1f7211cb4e7f2ebb901e72e"
+    },
+    "data/J1J2/square_64_P_1.json": {
+      "sha": "46a8155fcab0f341ff12fbd30ec072e1c12517a8",
+      "live": "46a8155fcab0f341ff12fbd30ec072e1c12517a8",
+      "mirror": "46a8155fcab0f341ff12fbd30ec072e1c12517a8"
+    }
+  },
+  "lower_dependencies": [
+    "J1J2/square_64_P_0.65,-102231992549/200000000000,-102231992549/781250000,-0.511159962745,-130.85695046272,256,SOS-W-STRICT70,\"ready, fully strict direct; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6669,5,d779df020964e45899bbc16d1502553ca0c6064b,https://github.com/jjoshua2/open-problems/blob/fcb5c763f0340560aa1efe303bce43eb4db411e6/CERTIFIED_LOWER_BOUNDS.md#L6669",
+    "J1J2/square_64_P_0.7,-106772222457/200000000000,-106772222457/781250000,-0.533861112285,-136.66844474496,256,SOS-W-STRICT70,\"ready, fully strict direct; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6670,4,d779df020964e45899bbc16d1502553ca0c6064b,https://github.com/jjoshua2/open-problems/blob/fcb5c763f0340560aa1efe303bce43eb4db411e6/CERTIFIED_LOWER_BOUNDS.md#L6670"
+  ],
+  "credit": "strict SOS-W-STRICT70 Claude source witnesses (independently strict re-certified), same geometry; https://github.com/jjoshua2/open-problems/tree/4790438851231d857ab44557a8c274fa13249401/research/sosw-rpc-strict-replay19",
+  "proof": "For parity p∈{0,1}, map u=0..7,v=0..3 to ((p+u+v) mod8,(u−v) mod8). Exactly 32 distinct sites each parity independently enumerated. Split u into two four-wide ranges => four blocks, each 4×4 and internal diagonal bonds exactly square open NN stencil. All 128 J1 bonds cross parity and blocks; 96 of 128 J2 bonds internal and 32 cross blocks. Trial Φ=q^⊗4 with q integer 16-spin Mz=0 and complement invariant; direct exact all one-site X,iY,Z moments zero, so every crossing interaction vanishes exactly. Each block Rayleigh e0=-4933373387/8589859056 physical S·S/site. Energy upper at J2=j is U(j)=j e0, no extrapolation, no claim beats published VMC. Independent direct Pauli action exact integer vs sparse K1 total agrees; no-eigensolver replay passed. For any ground state at j with k<j, L(k)≤TrρH(k)/N=E0(j)/N−6(j−k)Cdiag≤U(j)−6(j−k)Cdiag, hence Cdiag≤[U(j)−L(k)]/[6(j−k)], Cdiag= (sum diag S·S)/(6N), averaged over 2N bonds and 3 axes. No symmetry or differentiability assumption needed. For isotropic translation/D4 averaged state this equals any single diagonal spin-axis component. Combined with original strict positive Cdiag at .4 (manifest bfaa6f6244114cc8e9924b83824d94115f4a74ae), establishes finite averaged correlation sign reversal at some coupling in (.4,.9) (possibly a discontinuous jump), no proof of thermodynamic phase, long-range order or exact transition coupling.",
+  "results": {
+    "rows": [
+      {
+        "J": "9/10",
+        "upper": "-4933373387/9544287840",
+        "upper_decimal": -0.5168927708072979,
+        "lower_dependency": "-102231992549/200000000000",
+        "dependency_J": "13/20",
+        "Cdiag_upper": "-68394462847554349/17895539700000000000",
+        "Cdiag_upper_decimal": -0.0038218720415319103
+      },
+      {
+        "J": "1",
+        "upper": "-4933373387/8589859056",
+        "upper_decimal": -0.5743253008969976,
+        "lower_dependency": "-106772222457/200000000000",
+        "dependency_J": "7/10",
+        "Cdiag_upper": "-4344770962405748713/193271828760000000000",
+        "Cdiag_upper_decimal": -0.022480104784443126
+      }
+    ],
+    "local_E": "-4933373387/8589859056",
+    "norm": 17179718112,
+    "local_K_num": -631471793536,
+    "q_sha": "a9ded0ba8724d9889cadab729fdee3c3efc67e2a5279b46b68fcdc82b118de9e",
+    "internal_diagonal_bonds": 96,
+    "seam_diagonal_bonds": 32,
+    "cross_NN": 128
+  }
+}
