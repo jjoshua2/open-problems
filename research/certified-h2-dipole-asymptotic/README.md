@@ -1,0 +1,3 @@
+# Certified H–H neutral dispersion limiting bracket
+
+Outward interval [6.499026704474,6.499026749533] for liminf/limsup R^6D, not exact C6, not proof of limit existence, not a finite physical separation bound. The established 1996 numerical value 6.49902670540583931313 lies inside. Exact 36-coefficient Galerkin dipole response tied to the audited actual molecular spectral threshold; independent exact and analytic audit passes. `proof.tar.gz` SHA256 3cb9ec37deb0db06e23648019574fb12eae3957f2e530b5fce25cc68995e4a21; `independent-audit.tar.gz` SHA256 c1ac8e987748c3cc81cb66e08c627372b046a03d59325e45ff70b55f8e4e394f. See nested proof README, derivation and exact replay files; prior theorem and literature credited.
