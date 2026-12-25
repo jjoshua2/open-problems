@@ -1,0 +1,127 @@
+{
+  "source": "4500aff3d2dfa85e739f27232a928a0bfcb6b78f",
+  "U": "-4339677/10000000",
+  "geometry": [
+    {
+      "L": 6,
+      "triangle_count": 72,
+      "spins": 108,
+      "bonds": 216,
+      "ordered_paths": 1728,
+      "coverage": 120
+    },
+    {
+      "L": 8,
+      "triangle_count": 128,
+      "spins": 192,
+      "bonds": 384,
+      "ordered_paths": 3072,
+      "coverage": 120
+    },
+    {
+      "L": 10,
+      "triangle_count": 200,
+      "spins": 300,
+      "bonds": 600,
+      "ordered_paths": 4800,
+      "coverage": 120
+    }
+  ],
+  "bowtie": [
+    {
+      "sign": 1,
+      "full_dimension": 32,
+      "PSD": true
+    },
+    {
+      "sign": -1,
+      "full_dimension": 32,
+      "PSD": true
+    }
+  ],
+  "PSD": [
+    {
+      "signs": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "dimension": 462,
+      "exact_min_row_residual": 140405774266216,
+      "scale": 16777216,
+      "strict": true
+    },
+    {
+      "signs": [
+        1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "dimension": 462,
+      "exact_min_row_residual": 140408435354883,
+      "scale": 16777216,
+      "strict": true
+    },
+    {
+      "signs": [
+        1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "dimension": 462,
+      "exact_min_row_residual": 140405814078376,
+      "scale": 16777216,
+      "strict": true
+    },
+    {
+      "signs": [
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "dimension": 462,
+      "exact_min_row_residual": 140395059129634,
+      "scale": 16777216,
+      "strict": true
+    }
+  ],
+  "mean_chirality_abs_upper": "24628969/80000000",
+  "TDL_chirality_second_moment_upper": "606586114002961/6400000000000000",
+  "trivial_second_moment": "3/16",
+  "relative_squared_cap_ratio": "606586114002961/1200000000000000",
+  "local_thermal": [
+    {
+      "kBT_over_J": "0",
+      "chi_squared_local_lower": "28019031/160000000",
+      "adjacent_abs_symcorr_average_upper": "11980969/160000000"
+    },
+    {
+      "kBT_over_J": "1/20",
+      "chi_squared_local_lower": "26969031/160000000",
+      "adjacent_abs_symcorr_average_upper": "13030969/160000000"
+    },
+    {
+      "kBT_over_J": "1/10",
+      "chi_squared_local_lower": "25919031/160000000",
+      "adjacent_abs_symcorr_average_upper": "14080969/160000000"
+    },
+    {
+      "kBT_over_J": "1/5",
+      "chi_squared_local_lower": "23819031/160000000",
+      "adjacent_abs_symcorr_average_upper": "16180969/160000000"
+    },
+    {
+      "kBT_over_J": "1/4",
+      "chi_squared_local_lower": "22769031/160000000",
+      "adjacent_abs_symcorr_average_upper": "17230969/160000000"
+    }
+  ]
+}
