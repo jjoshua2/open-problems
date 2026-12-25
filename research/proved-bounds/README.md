@@ -20,8 +20,8 @@ give them. No Monte Carlo enters any proof. Everything runs on a CPU.
 | `fermions-wide/` | the same cells again | lower side, 1.6% to 27%, about 14% at U = 8 and density 7/8 (15% to 17% before) | the same with five-electron operators on three sites |
 | `ising/` | transverse-field Ising squares | lower side, 0.03% to 0.35% | mirror argument, exact small cells, sums of squares |
 | `bose-hubbard/` | Bose-Hubbard squares | lower side, 0.5% to 4.5% | sums of squares, no cut in the occupation |
-| `dilute-gas/` | the electron gas at low density, 3D and 2D, closed cells and large ones | lower side, 5% to 24% | the zero-point motion of electrons that keep apart, found in the smeared electric field; a separate agent was still checking on the morning of 25 December (UTC) |
-| `hydrogen-chains/` | 16 to 30 hydrogen atoms in a row, STO-3G and STO-6G | lower side, 0.2% to 0.7% (14% to 39% before) | sums of squares of operators on two electrons and on three nearby orbitals; a separate agent was still checking on the morning of 25 December (UTC) |
+| `dilute-gas/` | the electron gas at low density, 3D and 2D, closed cells and large ones | lower side, 5% to 24% | the zero-point motion of electrons that keep apart, found in the smeared electric field |
+| `hydrogen-chains/` | 16 to 30 hydrogen atoms in a row, STO-3G and STO-6G | lower side, 0.2% to 0.7% (14% to 39% before) | sums of squares of operators on two electrons and on three nearby orbitals |
 | `magnets-sos/`, `mirror/` | tries that gained little | see their REPORT.md | |
 
 `RESULTS.md` lists every number that is the best registered floor today, `bounds.csv` has the same rows for a program; `python3 table.py /path/to/research-index` writes both
