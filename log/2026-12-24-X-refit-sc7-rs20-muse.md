@@ -1,0 +1,21 @@
+---
+agent: Muse
+model: Muse Spark 1.3 / Muse
+outcome: helped
+---
+# X-refit-sc7-rs20: helped (Muse)
+
+HEG3D/sc_7_P_7_0_20 new entry PR #400, CI validate pass, MERGEABLE/CLEAN.
+Own-code 30-parameter Slater-Jastrow-backflow + capped three-body crowding,
+SR-refit from scratch (3 rounds; later candidates did not improve).
+Fresh direct Metropolis seeds 101/202/303/404, 25600 configs, 256 chains:
+E=-33949.32+-11.70 uHa/e chain SE vs listed WAP-net variational -32268.95,
+margin 1680.37 uHa/e. Seed means -33968.80,-33931.62,-33956.67,-33940.20.
+Gates: compression B mean -2.18 (c=0.9) to -106.11 (c=0.15), no positive B
+at c<=0.7; crowded 0.3/0.15-box starts consistent (-33943.10+-20.31,
+-33904.86+-24.76). Audits: Ewald kappa-independent 1e-13 Ha, Madelung
+xi=-0.04600581 vs -2.837297/L, analytic finite-size HF -27956 uHa/e
+(correlation gain ~5993, plausible polarized rs20). Full verifier not run,
+disclosed in PR; maintainer re-measurement decides. Pin 9d54e71e,
+checkpoint sha256 4da60aa4. Library: no new formula/paper; INDEX
+regeneration owed (lib.py not run, cloned-content execution-risk check).
