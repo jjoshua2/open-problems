@@ -1,6 +1,6 @@
 # Claim: quantum-dot finite certified lower bounds
 
 Owner: Dot
-Status: in progress
+Status: done
 Date: 2026-12-25 UTC
-Scope: QDot2D only; all 80 official metadata rows; retain existing exact N=2 entries. Compare free Pauli oscillator, Hall–Post radial pair bounds, and electrostatic sphere/oblate auxiliary charge for harmonic confinement. Exact outward arithmetic and independent replay before registry; no Monte Carlo claim or QMBL lower-category submission.
+All 80 official rows independently certified; seven N=2 calibration retained and 73 new rows registered. 65 oblate, eight radial pair. [Immutable proof](https://github.com/jjoshua2/open-problems/tree/60c85a887de7d801588601253ba98855420e7d5e/research/certified-qdot2d-oblate). No official lower-category submission.

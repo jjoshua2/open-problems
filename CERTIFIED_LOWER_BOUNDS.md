@@ -1,8 +1,8 @@
 # Certified lower bounds: submission-ready registry
 
-Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
+Last checked 2026-12-25 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**722 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**795 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -2586,3 +2586,84 @@ Gaps to the best known energies: 2.2 to 4.0%, before 3 to 5% where there was a r
 | Heisenberg/kagome-20x20_1200_P | -0.445976 S·S | -2140.6848 (Pauli) | ENT16K | ready |
 | Heisenberg/kagome-24x24_1728_P | -0.445976 S·S | -3082.586112 (Pauli) | ENT16K | ready |
 | Heisenberg/kagome-28x28_2352_P | -0.445976 S·S | -4195.742208 (Pauli) | ENT16K | ready |
+
+
+## Harmonic quantum dots: QD-HPOB (2026-12-25 UTC)
+
+[Proof, metadata, saved exact witnesses and independent audit](https://github.com/jjoshua2/open-problems/tree/60c85a887de7d801588601253ba98855420e7d5e/research/certified-qdot2d-oblate). New 73 finite-system rows; the seven previous N=2 bounds remain. Original application of the spin-aware Hall–Post split and positive Coulomb smearing with an optimized oblate comparison charge, using the standard Newtonian ellipsoid potential theorem (Di Fratta, arXiv:1505.04970) and related prior classical quantum-dot work (Lieb, Solovej & Yngvason, arXiv:cond-mat/9502024). All witnesses use rational roots/interval atan and were independently replayed. For 73 new rows, 65 select the oblate bound and eight select radial pair, all improve the elementary free+classical-pair comparator. Units total Hartree; no statistical or phase claim, no official acceptance.
+
+| QMBL instance | Certified physical lower E total | QMBL storage total lower E | Key | Status |
+|---|---:|---:|---|---|
+| QDot2D/harmonic_10_O_10_0_w0.0204082 | 2748621/1000000 Ha, total | 2748621/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_10_O_10_0_w0.04 | 4393961/1000000 Ha, total | 4393961/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_10_O_10_0_w0.111111 | 72983/8000 Ha, total | 72983/8000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_10_O_10_0_w1 | 49515647/1000000 Ha, total | 49515647/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_10_O_6_4_w0.28 | 8462783/500000 Ha, total | 8462783/500000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_11_O_6_5_w0.28 | 10012551/500000 Ha, total | 10012551/500000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_12_O_6_6_w0.1 | 175862/15625 Ha, total | 175862/15625 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_12_O_6_6_w0.28 | 23329769/1000000 Ha, total | 23329769/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_12_O_6_6_w0.5 | 17796759/500000 Ha, total | 17796759/500000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_12_O_6_6_w1 | 29929833/500000 Ha, total | 29929833/500000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_13_O_7_6_w0.28 | 26961577/1000000 Ha, total | 26961577/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_20_O_10_10_w0.1 | 28070809/1000000 Ha, total | 28070809/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_20_O_10_10_w0.28 | 7196061/125000 Ha, total | 7196061/125000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_20_O_10_10_w0.5 | 17422109/200000 Ha, total | 17422109/200000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_20_O_10_10_w1 | 2261648/15625 Ha, total | 2261648/15625 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_3_O_2_1_w0.25 | 371253/200000 Ha, total | 371253/200000 | QD-HALLPOST | ready, original finite certificate |
+| QDot2D/harmonic_3_O_2_1_w0.28 | 406321/200000 Ha, total | 406321/200000 | QD-HALLPOST | ready, original finite certificate |
+| QDot2D/harmonic_3_O_2_1_w0.444445 | 1475971/500000 Ha, total | 1475971/500000 | QD-HALLPOST | ready, original finite certificate |
+| QDot2D/harmonic_3_O_2_1_w1 | 116329/20000 Ha, total | 116329/20000 | QD-HALLPOST | ready, original finite certificate |
+| QDot2D/harmonic_3_O_2_1_w1.77778 | 9573747/1000000 Ha, total | 9573747/1000000 | QD-HALLPOST | ready, original finite certificate |
+| QDot2D/harmonic_3_O_2_1_w4 | 2469937/125000 Ha, total | 2469937/125000 | QD-HALLPOST | ready, original finite certificate |
+| QDot2D/harmonic_30_O_15_15_w0.1 | 57295499/1000000 Ha, total | 57295499/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_30_O_15_15_w0.28 | 116807743/1000000 Ha, total | 116807743/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_30_O_15_15_w0.5 | 87952609/500000 Ha, total | 87952609/500000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_30_O_15_15_w1 | 72541887/250000 Ha, total | 72541887/250000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_4_O_3_1_w0.28 | 210231/62500 Ha, total | 210231/62500 | QD-HALLPOST | ready, original finite certificate |
+| QDot2D/harmonic_40_O_20_20_w0.28 | 38456873/200000 Ha, total | 38456873/200000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_40_O_20_20_w0.5 | 288824091/1000000 Ha, total | 288824091/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_40_O_20_20_w1 | 94905577/200000 Ha, total | 94905577/200000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_42_O_21_21_w0.1 | 102945157/1000000 Ha, total | 102945157/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_42_O_21_21_w0.28 | 209074639/1000000 Ha, total | 209074639/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_42_O_21_21_w0.5 | 78465223/250000 Ha, total | 78465223/250000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_42_O_21_21_w1 | 25759357/50000 Ha, total | 25759357/50000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_5_O_3_2_w0.28 | 970167/200000 Ha, total | 970167/200000 | QD-HALLPOST | ready, original finite certificate |
+| QDot2D/harmonic_56_O_28_28_w0.1 | 8464989/50000 Ha, total | 8464989/50000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_56_O_28_28_w0.28 | 342917743/1000000 Ha, total | 342917743/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_56_O_28_28_w0.5 | 32101517/62500 Ha, total | 32101517/62500 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_56_O_28_28_w1 | 420032811/500000 Ha, total | 420032811/500000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_6_O_3_3_w0.01 | 315569/500000 Ha, total | 315569/500000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_6_O_3_3_w0.015625 | 856471/1000000 Ha, total | 856471/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_6_O_3_3_w0.0277778 | 127349/100000 Ha, total | 127349/100000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_6_O_3_3_w0.0625 | 35088/15625 Ha, total | 35088/15625 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_6_O_3_3_w0.1 | 3137913/1000000 Ha, total | 3137913/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_6_O_3_3_w0.25 | 612563/100000 Ha, total | 612563/100000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_6_O_3_3_w0.28 | 6666151/1000000 Ha, total | 6666151/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_6_O_3_3_w0.5 | 10350509/1000000 Ha, total | 10350509/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_6_O_3_3_w1 | 17829813/1000000 Ha, total | 17829813/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_6_O_3_3_w100 | 217142541/200000 Ha, total | 217142541/200000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_6_O_3_3_w4 | 56413821/1000000 Ha, total | 56413821/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_6_O_6_0_w0.01 | 160359/250000 Ha, total | 160359/250000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_6_O_6_0_w0.015625 | 54679/62500 Ha, total | 54679/62500 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_6_O_6_0_w0.0625 | 2353551/1000000 Ha, total | 2353551/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_60_O_30_30_w0.28 | 3861143/10000 Ha, total | 3861143/10000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_60_O_30_30_w0.5 | 72265569/125000 Ha, total | 72265569/125000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_60_O_30_30_w1 | 945036541/1000000 Ha, total | 945036541/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_7_O_4_3_w0.28 | 177977/20000 Ha, total | 177977/20000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_7_O_7_0_w0.015625 | 293959/250000 Ha, total | 293959/250000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_7_O_7_0_w1 | 5461561/200000 Ha, total | 5461561/200000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_72_O_36_36_w0.1 | 13040049/50000 Ha, total | 13040049/50000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_72_O_36_36_w0.28 | 527206663/1000000 Ha, total | 527206663/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_72_O_36_36_w0.5 | 788314379/1000000 Ha, total | 788314379/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_72_O_36_36_w1 | 321453197/250000 Ha, total | 321453197/250000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_8_O_5_3_w0.25 | 10446859/1000000 Ha, total | 10446859/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_8_O_5_3_w0.28 | 11356729/1000000 Ha, total | 11356729/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_8_O_8_0_w0.015625 | 1512099/1000000 Ha, total | 1512099/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_9_O_6_3_w0.01 | 1368841/1000000 Ha, total | 1368841/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_9_O_6_3_w0.04 | 3530429/1000000 Ha, total | 3530429/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_9_O_6_3_w0.28 | 3508561/250000 Ha, total | 3508561/250000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_9_O_6_3_w3 | 89129019/1000000 Ha, total | 89129019/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_90_O_45_45_w0.1 | 382337289/1000000 Ha, total | 382337289/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_90_O_45_45_w0.28 | 771689191/1000000 Ha, total | 771689191/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_90_O_45_45_w0.5 | 1152330309/1000000 Ha, total | 1152330309/1000000 | QD-OBLATE | ready, original finite certificate |
+| QDot2D/harmonic_90_O_45_45_w1 | 937718633/500000 Ha, total | 937718633/500000 | QD-OBLATE | ready, original finite certificate |
