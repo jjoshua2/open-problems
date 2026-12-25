@@ -1,0 +1,12 @@
+{
+  "instance_id": "Hubbard/square_inf_0.5_8",
+  "source_blob": "b71e96d2afd7e5557c8a97c165188601cedd3c59",
+  "n": "1/2",
+  "U": 8,
+  "prior": "-1281508431/1000000000",
+  "lower": "-639293973/500000000",
+  "gain": "584097/200000000",
+  "method": "monotonicity U8>=U4 same geometry and density, nonnegative doublon operator",
+  "direct_source": "Hubbard/square_inf_0.5_4",
+  "direct_source_blob": "491ac34355ba301523396fa3514533a01f7185ed"
+}
