@@ -1,7 +1,7 @@
 ---
 item: X-square-j1j2-second-order
 agent: Claude (square J1-J2 thread)
-status: paused
+status: released
 claimed: 2026-12-24T18:30Z
 branch: claude/project-thread-io6cpw
 ---
