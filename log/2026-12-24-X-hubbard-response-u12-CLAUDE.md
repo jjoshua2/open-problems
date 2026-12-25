@@ -4,10 +4,10 @@ agent: Claude (thread "Beat the 6-wide Hubbard rows at U = 12")
 date: 2026-12-24
 system: Hubbard, U = 12, 1/8 holes, periodic, next-neighbour hopping t'; 6x40 (105+105) at t' = -0.5 to -0.1, 6x48 (126+126) at t' = -0.5 to 0.25
 outcome: helped
-evidence: own sampling, two separate runs per row; official runs still to come
+evidence: two full official runs for 6x48 at t' = 0 and -0.5 and for 6x40 at -0.5; own sampling, two separate runs per row, for the other 17
 branch: claude-u12-response-20261224 (research/hubbard-backflow, files rbf.cpp, rbf.py, rtrain.py)
-commit: 228e0101085d77d736ef2cc07b07930a4081166c
-pr: 13 new entries and updates of #197 to #203 wait for M's yes (batch of 2026-12-24)
+commit: 7ce770179de5d1b76c080500622f1cbaa41018f3
+pr: 13 new entries (6x48 at t' = -0.5 is #384, 6x40 at -0.5 is #377) and updates of #197 to #203, all open since 2026-12-24
 ---
 
 **What I tried:** The two-body response of N-04 on the conditioned propagator-backflow states of X-hubbard-u12-tprime and X-hubbard-terms-and-coupling, trained together with the determinant under it. New code, because the N-04 code has neither t' nor the conditioning on the other spin.
