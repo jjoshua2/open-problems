@@ -13,7 +13,9 @@ U = 8, no t', 176+176 electrons (1/12 holes), periodic. Energies per site, own s
 | determinant on 8x48 | -0.67864(2), trained there | -0.67812(20), carried |
 | with the response on 8x48, carried | -0.68027(12) | -0.6805(3) |
 | with the response on 8x48, 12 training steps there | -0.6807 | -0.680790(82), fresh starts |
-| 48 training steps there | -0.681030(15), #220 | 40 steps, running |
+| trained to the end | -0.681030(15), #220, 48 steps | -0.681100(86), 28 steps, fresh starts |
+
+**The two spacings end at the same energy.** Nothing here to enter.
 
 - `facm.py`: energy of a carried state for several factors on its response. The constant c0 has to be refitted on the larger cell, because the sum of the response grows with the cell. With the small cell's c0 the energy was 0.003 too high.
 - `gap.py`, `gap2.py`: levels around the Fermi level for each cell and spacing.
