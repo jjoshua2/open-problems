@@ -1,0 +1,25 @@
+certs rs10.json min (D-P)/D 1.046e-04 at r=2.506863   min (Kb-|K|)/Kb 5.997e-04 at r=0.873835
+certs rs15.json min (D-P)/D 6.671e-05 at r=2.473610   min (Kb-|K|)/Kb 1.971e-04 at r=1.896248
+certs rs20.json min (D-P)/D 2.156e-04 at r=2.317895   min (Kb-|K|)/Kb 2.328e-04 at r=3.024340
+certs rs30.json min (D-P)/D 1.445e-04 at r=2.198947   min (Kb-|K|)/Kb 5.960e-04 at r=1.252365
+certs rs40.json min (D-P)/D 7.794e-05 at r=2.166970   min (Kb-|K|)/Kb 1.980e-04 at r=1.314106
+certs rs50.json min (D-P)/D 5.593e-05 at r=2.149169   min (Kb-|K|)/Kb 2.003e-04 at r=1.364709
+certs rs60.json min (D-P)/D 1.206e-04 at r=2.129903   min (Kb-|K|)/Kb 1.119e-04 at r=1.820277
+certs rs70.json min (D-P)/D 4.703e-05 at r=2.119056   min (Kb-|K|)/Kb 2.883e-06 at r=1.422198
+certs rs80.json min (D-P)/D 7.075e-05 at r=2.105356   min (Kb-|K|)/Kb 1.980e-05 at r=1.456871
+certs rs86.6.json min (D-P)/D 1.712e-05 at r=2.097872   min (Kb-|K|)/Kb 1.784e-04 at r=1.831663
+certs rs90.json min (D-P)/D 1.483e-04 at r=2.097218   min (Kb-|K|)/Kb 1.139e-04 at r=1.833955
+certs rs100.json min (D-P)/D 5.901e-05 at r=2.090813   min (Kb-|K|)/Kb 5.664e-04 at r=1.838420
+certs rs110.json min (D-P)/D 4.394e-05 at r=2.084107   min (Kb-|K|)/Kb 1.946e-05 at r=1.841148
+certs rs125.json min (D-P)/D 8.509e-05 at r=2.081297   min (Kb-|K|)/Kb 1.336e-05 at r=1.524992
+certs rs200.json min (D-P)/D 1.581e-04 at r=1.749857   min (Kb-|K|)/Kb 6.357e-05 at r=1.901319
+certs2d rs10.json min (D-P)/D 8.534e-04 at r=1.100252   min (Kb-|K|)/Kb 6.820e-04 at r=1.145971
+certs2d rs20.json min (D-P)/D 9.564e-04 at r=1.408025   min (Kb-|K|)/Kb 6.075e-04 at r=1.610349
+certs2d rs30.json min (D-P)/D 9.444e-04 at r=1.398285   min (Kb-|K|)/Kb 5.661e-04 at r=1.685933
+certs2d rs40.json min (D-P)/D 9.854e-04 at r=1.634487   min (Kb-|K|)/Kb 7.034e-04 at r=1.420939
+certs2d rs50.json min (D-P)/D 9.912e-04 at r=1.668910   min (Kb-|K|)/Kb 6.602e-04 at r=1.733194
+certs2d rs75.json min (D-P)/D 2.978e-03 at r=1.730808   min (Kb-|K|)/Kb 3.411e-03 at r=1.794558
+
+real	0m56.951s
+user	0m57.198s
+sys	0m0.140s

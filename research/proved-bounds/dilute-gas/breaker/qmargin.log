@@ -1,0 +1,6 @@
+rs10.json smallest margins (q, margin): [(7.025, '0.001097'), (2.048, '0.001328'), (4.446, '0.001334')] E>0: True zeros of omega (sign changes): 0
+rs20.json smallest margins (q, margin): [(8.334, '0.0007822'), (4.9765, '0.001323'), (1.8305, '0.00133')] E>0: True zeros of omega (sign changes): 0
+rs30.json smallest margins (q, margin): [(6.8625, '0.001175'), (4.6415, '0.001282'), (11.057, '0.001292')] E>0: True zeros of omega (sign changes): 0
+rs40.json smallest margins (q, margin): [(6.4575, '0.001308'), (4.119, '0.001312'), (2.1175, '0.001332')] E>0: True zeros of omega (sign changes): 0
+rs50.json smallest margins (q, margin): [(6.503, '0.001128'), (9.587, '0.001284'), (4.1925, '0.001287')] E>0: True zeros of omega (sign changes): 0
+rs75.json smallest margins (q, margin): [(7.834, '0.002415'), (4.086, '0.003855'), (2.491, '0.003998')] E>0: True zeros of omega (sign changes): 0

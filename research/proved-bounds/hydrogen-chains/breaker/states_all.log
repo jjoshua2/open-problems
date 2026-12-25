@@ -1,0 +1,108 @@
+chain_22_O_R1.8_sto6g near state: 14 configurations, S_z -2.0 to 1.0, trace of the pair matrix 231.000000 (N(N-1)/2 = 231.0)
+   <H> Slater-Condon -3.5982714638; squares 0.543698 0.011857 1.572486 2.644534 1.358167 1.085203; rest -10.8142169720; H - squares - rest = 7.5e-14; floor -11.955094  (0 s)
+   changed by hand: one k' + 1e-6 -> -1.9e-06; one entry of X + 1e-3 -> -1.1e-03; B with 1/3 instead of 1/4 -> -3.6e-01
+chain_22_O_R1.8_sto6g far state: 14 configurations, S_z -3.0 to 1.0, trace of the pair matrix 231.000000 (N(N-1)/2 = 231.0)
+   <H> Slater-Condon -2.3347860696; squares 0.684795 0.012059 2.318197 2.458249 1.837003 0.908578; rest -10.5536668606; H - squares - rest = 7.5e-14; floor -11.955094  (0 s)
+   changed by hand: one k' + 1e-6 -> -2.6e-06; one entry of X + 1e-3 -> -5.2e-04; B with 1/3 instead of 1/4 -> -3.0e-01
+
+real	0m3.764s
+user	0m3.559s
+sys	0m0.168s
+chain_30_O_R3.6_sto6g near state: 14 configurations, S_z 0.0 to 2.0, trace of the pair matrix 435.000000 (N(N-1)/2 = 435.0)
+   <H> Slater-Condon -12.7092498717; squares 0.376478 0.001611 0.257569 0.004852 0.506675 0.117620; rest -13.9740549503; H - squares - rest = 3.4e-14; floor -14.508600  (0 s)
+   changed by hand: one k' + 1e-6 -> -2.1e-06; one entry of X + 1e-3 -> -1.2e-03; B with 1/3 instead of 1/4 -> -3.9e-02
+chain_30_O_R3.6_sto6g far state: 14 configurations, S_z -3.0 to 2.0, trace of the pair matrix 435.000000 (N(N-1)/2 = 435.0)
+   <H> Slater-Condon -12.4362579634; squares 0.391379 0.001574 0.297335 0.004760 0.660555 0.110992; rest -13.9028520702; H - squares - rest = 2.8e-14; floor -14.508600  (0 s)
+   changed by hand: one k' + 1e-6 -> -2.1e-06; one entry of X + 1e-3 -> -7.0e-04; B with 1/3 instead of 1/4 -> -3.7e-02
+
+real	0m4.106s
+user	0m3.898s
+sys	0m0.200s
+chain_30_O_R1_sto6g near state: 14 configurations, S_z -1.0 to 3.0, trace of the pair matrix 435.000000 (N(N-1)/2 = 435.0)
+   <H> Slater-Condon 31.6165008275; squares 1.826545 2.223875 4.616200 11.593665 13.533256 1.808825; rest -3.9858645973; H - squares - rest = -2.4e-13; floor -10.620010  (0 s)
+   changed by hand: one k' + 1e-6 -> -2.1e-06; one entry of X + 1e-3 -> -5.3e-04; B with 1/3 instead of 1/4 -> -6.0e-01
+chain_30_O_R1_sto6g far state: 14 configurations, S_z -1.0 to 2.0, trace of the pair matrix 435.000000 (N(N-1)/2 = 435.0)
+   <H> Slater-Condon 31.1148784890; squares 1.879618 2.161156 5.081281 11.157878 13.211769 1.739107; rest -4.1159298284; H - squares - rest = -2.0e-13; floor -10.620010  (0 s)
+   changed by hand: one k' + 1e-6 -> -3.0e-06; one entry of X + 1e-3 -> -3.8e-04; B with 1/3 instead of 1/4 -> -5.8e-01
+
+real	0m15.287s
+user	0m14.940s
+sys	0m0.292s
+chain_16_O_R1.51178_sto3g near state: 14 configurations, S_z -1.0 to 2.0, trace of the pair matrix 120.000000 (N(N-1)/2 = 120.0)
+   <H> Slater-Condon 0.5776879798; squares 0.559987 0.020789 1.286266 2.949801 2.084132 0.882111; rest -7.2053991825; H - squares - rest = 7.1e-15; floor -8.430915  (0 s)
+   changed by hand: one k' + 1e-6 -> -2.5e-06; one entry of X + 1e-3 -> -9.0e-04; B with 1/3 instead of 1/4 -> -2.9e-01
+chain_16_O_R1.51178_sto3g far state: 14 configurations, S_z -2.0 to 1.0, trace of the pair matrix 120.000000 (N(N-1)/2 = 120.0)
+   <H> Slater-Condon 1.4690222887; squares 0.589829 0.022120 1.744609 2.931491 2.506833 0.837655; rest -7.1635155232; H - squares - rest = 1.1e-14; floor -8.430915  (0 s)
+   changed by hand: one k' + 1e-6 -> -1.9e-06; one entry of X + 1e-3 -> -6.6e-04; B with 1/3 instead of 1/4 -> -2.8e-01
+chain_20_O_R3.6_sto6g near state: 14 configurations, S_z -1.0 to 3.0, trace of the pair matrix 190.000000 (N(N-1)/2 = 190.0)
+   <H> Slater-Condon -7.7638543990; squares 0.393441 0.000288 0.285708 0.001121 0.540356 0.077310; rest -9.0620774319; H - squares - rest = -5.3e-15; floor -9.660217  (0 s)
+   changed by hand: one k' + 1e-6 -> -2.8e-06; one entry of X + 1e-3 -> -9.3e-04; B with 1/3 instead of 1/4 -> -2.6e-02
+chain_20_O_R3.6_sto6g far state: 14 configurations, S_z -1.0 to 1.0, trace of the pair matrix 190.000000 (N(N-1)/2 = 190.0)
+   <H> Slater-Condon -8.1201696712; squares 0.279976 0.000278 0.244576 0.001066 0.524185 0.073806; rest -9.2440578229; H - squares - rest = -1.2e-14; floor -9.660217  (0 s)
+   changed by hand: one k' + 1e-6 -> -1.9e-06; one entry of X + 1e-3 -> -4.8e-04; B with 1/3 instead of 1/4 -> -2.5e-02
+chain_22_O_R1_sto6g near state: 14 configurations, S_z -1.0 to 2.0, trace of the pair matrix 231.000000 (N(N-1)/2 = 231.0)
+   <H> Slater-Condon 22.0224304325; squares 1.216891 1.394462 3.038916 8.022115 10.490145 1.524328; rest -3.6644255038; H - squares - rest = -4.6e-14; floor -7.903198  (0 s)
+   changed by hand: one k' + 1e-6 -> -2.8e-06; one entry of X + 1e-3 -> -5.4e-04; B with 1/3 instead of 1/4 -> -5.1e-01
+chain_22_O_R1_sto6g far state: 14 configurations, S_z -2.0 to 1.0, trace of the pair matrix 231.000000 (N(N-1)/2 = 231.0)
+   <H> Slater-Condon 23.9515188508; squares 1.285130 1.468190 3.874625 7.791666 11.367253 1.469716; rest -3.3050606304; H - squares - rest = -6.8e-14; floor -7.903198  (0 s)
+   changed by hand: one k' + 1e-6 -> -2.6e-06; one entry of X + 1e-3 -> -5.0e-04; B with 1/3 instead of 1/4 -> -4.9e-01
+chain_22_O_R1.4_sto6g near state: 14 configurations, S_z -1.0 to 2.0, trace of the pair matrix 231.000000 (N(N-1)/2 = 231.0)
+   <H> Slater-Condon 3.3171014999; squares 0.861887 0.126169 2.281294 5.054085 3.080104 1.258664; rest -9.3451010394; H - squares - rest = 8.7e-14; floor -11.357917  (0 s)
+   changed by hand: one k' + 1e-6 -> -2.8e-06; one entry of X + 1e-3 -> -5.4e-04; B with 1/3 instead of 1/4 -> -4.2e-01
+chain_22_O_R1.4_sto6g far state: 14 configurations, S_z -2.0 to 1.0, trace of the pair matrix 231.000000 (N(N-1)/2 = 231.0)
+   <H> Slater-Condon 4.6271908725; squares 0.896419 0.128298 3.024379 4.864811 3.593866 1.217416; rest -9.0979987717; H - squares - rest = 6.4e-14; floor -11.357917  (0 s)
+   changed by hand: one k' + 1e-6 -> -2.6e-06; one entry of X + 1e-3 -> -5.0e-04; B with 1/3 instead of 1/4 -> -4.1e-01
+chain_22_O_R2.8_sto6g near state: 14 configurations, S_z -1.0 to 2.0, trace of the pair matrix 231.000000 (N(N-1)/2 = 231.0)
+   <H> Slater-Condon -8.2693768701; squares 0.397696 0.001321 0.662692 0.144878 0.851250 0.233782; rest -10.5609956584; H - squares - rest = 2.8e-14; floor -11.180389  (0 s)
+   changed by hand: one k' + 1e-6 -> -2.8e-06; one entry of X + 1e-3 -> -5.4e-04; B with 1/3 instead of 1/4 -> -7.8e-02
+chain_22_O_R2.8_sto6g far state: 14 configurations, S_z -2.0 to 1.0, trace of the pair matrix 231.000000 (N(N-1)/2 = 231.0)
+   <H> Slater-Condon -7.5318055167; squares 0.409753 0.001298 1.174173 0.137416 0.963779 0.227403; rest -10.4456283294; H - squares - rest = 4.6e-14; floor -11.180389  (0 s)
+   changed by hand: one k' + 1e-6 -> -2.6e-06; one entry of X + 1e-3 -> -5.0e-04; B with 1/3 instead of 1/4 -> -7.6e-02
+chain_30_O_R1.2_sto6g near state: 14 configurations, S_z -1.0 to 2.0, trace of the pair matrix 435.000000 (N(N-1)/2 = 435.0)
+   <H> Slater-Condon 14.3425147367; squares 1.465676 1.029919 3.761331 8.800895 7.143833 1.681387; rest -9.5405273979; H - squares - rest = 3.4e-13; floor -13.939587  (0 s)
+   changed by hand: one k' + 1e-6 -> -2.3e-06; one entry of X + 1e-3 -> -4.5e-04; B with 1/3 instead of 1/4 -> -5.6e-01
+chain_30_O_R1.2_sto6g far state: 14 configurations, S_z -3.0 to 1.0, trace of the pair matrix 435.000000 (N(N-1)/2 = 435.0)
+   <H> Slater-Condon 15.0293659050; squares 1.476751 1.037319 4.269223 8.751673 7.327674 1.648567; rest -9.4818430507; H - squares - rest = 3.3e-13; floor -13.939587  (1 s)
+   changed by hand: one k' + 1e-6 -> -1.8e-06; one entry of X + 1e-3 -> -5.6e-04; B with 1/3 instead of 1/4 -> -5.5e-01
+chain_30_O_R1.4_sto6g near state: 14 configurations, S_z -1.0 to 2.0, trace of the pair matrix 435.000000 (N(N-1)/2 = 435.0)
+   <H> Slater-Condon 4.7157303379; squares 1.055019 0.304104 2.667884 7.052269 4.704084 1.401135; rest -12.4687639973; H - squares - rest = -1.1e-14; floor -15.486175  (0 s)
+   changed by hand: one k' + 1e-6 -> -2.3e-06; one entry of X + 1e-3 -> -4.5e-04; B with 1/3 instead of 1/4 -> -4.7e-01
+chain_30_O_R1.4_sto6g far state: 14 configurations, S_z -3.0 to 1.0, trace of the pair matrix 435.000000 (N(N-1)/2 = 435.0)
+   <H> Slater-Condon 5.3210950883; squares 1.068922 0.316402 3.078610 7.005396 4.941522 1.370034; rest -12.4597914833; H - squares - rest = -3.2e-14; floor -15.486175  (0 s)
+   changed by hand: one k' + 1e-6 -> -1.8e-06; one entry of X + 1e-3 -> -5.6e-04; B with 1/3 instead of 1/4 -> -4.6e-01
+chain_30_O_R1.6_sto6g near state: 14 configurations, S_z -1.0 to 2.0, trace of the pair matrix 435.000000 (N(N-1)/2 = 435.0)
+   <H> Slater-Condon -1.1595927531; squares 0.876626 0.065227 2.302374 5.459686 2.855793 1.278798; rest -13.9980958719; H - squares - rest = -2.8e-14; floor -16.139299  (1 s)
+   changed by hand: one k' + 1e-6 -> -2.3e-06; one entry of X + 1e-3 -> -4.5e-04; B with 1/3 instead of 1/4 -> -4.3e-01
+chain_30_O_R1.6_sto6g far state: 14 configurations, S_z -3.0 to 1.0, trace of the pair matrix 435.000000 (N(N-1)/2 = 435.0)
+   <H> Slater-Condon -0.6176285616; squares 0.888015 0.068245 2.705888 5.420765 3.056652 1.251119; rest -14.0083128073; H - squares - rest = -6.2e-14; floor -16.139299  (1 s)
+   changed by hand: one k' + 1e-6 -> -1.8e-06; one entry of X + 1e-3 -> -5.6e-04; B with 1/3 instead of 1/4 -> -4.2e-01
+chain_30_O_R1.8_sto6g near state: 14 configurations, S_z -1.0 to 2.0, trace of the pair matrix 435.000000 (N(N-1)/2 = 435.0)
+   <H> Slater-Condon -4.9206371771; squares 0.725782 0.017768 1.890331 3.928259 1.990898 1.075162; rest -14.5488364499; H - squares - rest = 8.2e-14; floor -16.325846  (0 s)
+   changed by hand: one k' + 1e-6 -> -2.3e-06; one entry of X + 1e-3 -> -4.5e-04; B with 1/3 instead of 1/4 -> -3.6e-01
+chain_30_O_R1.8_sto6g far state: 14 configurations, S_z -3.0 to 1.0, trace of the pair matrix 435.000000 (N(N-1)/2 = 435.0)
+   <H> Slater-Condon -4.4302268511; squares 0.734601 0.018009 2.278087 3.896904 2.150739 1.051629; rest -14.5601956272; H - squares - rest = 6.8e-14; floor -16.325846  (0 s)
+   changed by hand: one k' + 1e-6 -> -1.8e-06; one entry of X + 1e-3 -> -5.6e-04; B with 1/3 instead of 1/4 -> -3.5e-01
+chain_30_O_R2_sto6g near state: 14 configurations, S_z -1.0 to 2.0, trace of the pair matrix 435.000000 (N(N-1)/2 = 435.0)
+   <H> Slater-Condon -7.4124899282; squares 0.737650 0.009463 1.769376 2.485667 1.345180 0.963900; rest -14.7237254102; H - squares - rest = -1.1e-13; floor -16.266934  (0 s)
+   changed by hand: one k' + 1e-6 -> -2.3e-06; one entry of X + 1e-3 -> -4.5e-04; B with 1/3 instead of 1/4 -> -3.2e-01
+chain_30_O_R2_sto6g far state: 14 configurations, S_z -3.0 to 1.0, trace of the pair matrix 435.000000 (N(N-1)/2 = 435.0)
+   <H> Slater-Condon -6.9653532960; squares 0.744479 0.009674 2.214717 2.465526 1.375488 0.943936; rest -14.7191726368; H - squares - rest = -1.1e-13; floor -16.266934  (1 s)
+   changed by hand: one k' + 1e-6 -> -1.8e-06; one entry of X + 1e-3 -> -5.6e-04; B with 1/3 instead of 1/4 -> -3.1e-01
+chain_30_O_R2.4_sto6g near state: 14 configurations, S_z -1.0 to 2.0, trace of the pair matrix 435.000000 (N(N-1)/2 = 435.0)
+   <H> Slater-Condon -10.2784080691; squares 0.620761 0.003351 1.074274 0.969945 1.166605 0.535301; rest -14.6486430932; H - squares - rest = -2.0e-13; floor -15.797518  (1 s)
+   changed by hand: one k' + 1e-6 -> -2.3e-06; one entry of X + 1e-3 -> -4.5e-04; B with 1/3 instead of 1/4 -> -1.8e-01
+chain_30_O_R2.4_sto6g far state: 14 configurations, S_z -3.0 to 1.0, trace of the pair matrix 435.000000 (N(N-1)/2 = 435.0)
+   <H> Slater-Condon -9.9009911036; squares 0.625636 0.003392 1.465689 0.958109 1.166680 0.521589; rest -14.6420861484; H - squares - rest = -1.8e-13; floor -15.797518  (1 s)
+   changed by hand: one k' + 1e-6 -> -1.8e-06; one entry of X + 1e-3 -> -5.6e-04; B with 1/3 instead of 1/4 -> -1.7e-01
+chain_30_O_R2.8_sto6g near state: 14 configurations, S_z -1.0 to 2.0, trace of the pair matrix 435.000000 (N(N-1)/2 = 435.0)
+   <H> Slater-Condon -11.6817925196; squares 0.489827 0.002598 0.796697 0.230499 0.959024 0.292506; rest -14.4529432937; H - squares - rest = 1.8e-14; floor -15.270534  (0 s)
+   changed by hand: one k' + 1e-6 -> -2.3e-06; one entry of X + 1e-3 -> -4.5e-04; B with 1/3 instead of 1/4 -> -9.8e-02
+chain_30_O_R2.8_sto6g far state: 14 configurations, S_z -3.0 to 1.0, trace of the pair matrix 435.000000 (N(N-1)/2 = 435.0)
+   <H> Slater-Condon -11.3590068790; squares 0.491526 0.002613 1.121551 0.225815 0.960226 0.286135; rest -14.4468712298; H - squares - rest = 5.3e-15; floor -15.270534  (0 s)
+   changed by hand: one k' + 1e-6 -> -1.8e-06; one entry of X + 1e-3 -> -5.6e-04; B with 1/3 instead of 1/4 -> -9.5e-02
+chain_30_O_R3.2_sto6g near state: 14 configurations, S_z -1.0 to 2.0, trace of the pair matrix 435.000000 (N(N-1)/2 = 435.0)
+   <H> Slater-Condon -12.3867610864; squares 0.426634 0.004138 0.447356 0.018568 0.690722 0.184269; rest -14.1584486590; H - squares - rest = 1.3e-13; floor -14.831139  (0 s)
+   changed by hand: one k' + 1e-6 -> -2.3e-06; one entry of X + 1e-3 -> -4.5e-04; B with 1/3 instead of 1/4 -> -6.1e-02
+chain_30_O_R3.2_sto6g far state: 14 configurations, S_z -3.0 to 1.0, trace of the pair matrix 435.000000 (N(N-1)/2 = 435.0)
+   <H> Slater-Condon -12.1083085917; squares 0.421645 0.004164 0.682786 0.018186 0.755894 0.181179; rest -14.1721645398; H - squares - rest = 1.5e-13; floor -14.831139  (1 s)
+   changed by hand: one k' + 1e-6 -> -1.8e-06; one entry of X + 1e-3 -> -5.6e-04; B with 1/3 instead of 1/4 -> -6.0e-02

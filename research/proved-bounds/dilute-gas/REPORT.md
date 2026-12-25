@@ -254,11 +254,16 @@ For `certs/rs100.json` (eps = 0.1); excess = (local bound W(R) − N floor)/N in
 * rs 10, 15 and most cells at rs 20: the registered floors stay better (they use exchange and the full Fermi sea; here the kinetic energy has to be split).
 * Two dimensions: broader T (d down to 0.1) did not help; the optimiser there is only roughly converged (different starts differ by 0.002/rs), so a few tenths of a percent are still to be had.
 
+## The referee
+
+The proof was derived again by hand in the thread that ordered this work, and a separate agent attacked it (`breaker/REPORT.md`): own derivation, own program from the numbers of the certificates alone. All 219 floors are at or below its 60-digit values;
+all 21 certificates pass its adaptive check for all distances (and momenta in 2D); the convention of the energy equals the benchmark's (Hartree-Fock energies to 12 decimals); the local bound never fell below the floor, and with eps 20% larger the
+inequality fails, as it should. Verdict: sound. Corrections: the smallest relative margin of D - P for rs 100 is 5.9e-5 (not 6.1e-4), over all 3D certificates 1.7e-5; rect-3x3x2 at rs 10 stays with the registered floor.
+
 ## 5. Not checked
 
-* No proof assistant and no second person has read the proof. The step from the proof to the program was checked only by the tests above.
+* No proof assistant.
 * The rounding allowance (1e-12 of the sum of the absolute values) relies on scipy's erfc and numpy's exp. Measured against 30 digits on 12,000 points: relative error at most 5.7e-14 and 1.3e-16.
-* `check/replay.py` and `check/replay2d.py` were written by the same author as the proof; there is no independent second implementation of the strict check, only the 40-digit spot checks of section 3.
 * The convention of the energy (Ewald sum with the self term N xi/2) is the one of the registry; it reproduces the bcc energy −0.89593/rs.
 
 ## 6. Files

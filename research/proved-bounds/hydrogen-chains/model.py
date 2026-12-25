@@ -12,6 +12,7 @@ import numpy as np
 import scipy.sparse as sp
 from algebra import TERMS
 
+DISTANCE = {"1.51178": 1.5117808996520496}           # the name rounds the distance of the instance file (0.8 Angstrom); all other names are exact
 BASIS = {"sto3g": "STO-3G", "sto6g": "STO-6G", "631g": "6-31G", "ccpvdz": "cc-pVDZ"}
 
 
@@ -19,7 +20,7 @@ def integrals(name):
     """N, E_nuc, h and (pq|rs) of an instance such as Hchain/chain_22_O_R1.4_sto6g, as the benchmark's verifier makes them."""
     from pyscf import ao2mo, gto
     m = re.fullmatch(r"(?:Hchain/)?chain_(\d+)_O_R([\d.]+)_(\w+)", name)
-    n, R = int(m[1]), float(m[2])
+    n, R = int(m[1]), DISTANCE.get(m[2], float(m[2]))
     mol = gto.M(atom=[("H", (0.0, 0.0, i * R)) for i in range(n)], unit="Bohr", basis=BASIS[m[3]], spin=n % 2, charge=0, cart=False, verbose=0)
     w, U = np.linalg.eigh(mol.intor("int1e_ovlp"))
     X = (U / np.sqrt(w)) @ U.T

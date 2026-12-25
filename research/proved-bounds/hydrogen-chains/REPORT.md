@@ -8,22 +8,22 @@ energy of real hydrogen. The registry had weak floors (14% to 39% below the best
 
 | Cell | Floor per atom | Best energy per atom | Gap | Floor, total | Triples |
 |---|---:|---:|---:|---:|---|
-| Hchain/chain_16_O_R1.51178_sto3g | -0.5269323 | -0.5254592 | 0.28% | -8.43092 | [4, 7] |
+| Hchain/chain_16_O_R1.51178_sto3g | -0.5269329 | -0.5254592 | 0.28% | -8.43093 | [4, 7] |
 | Hchain/chain_20_O_R3.6_sto6g | -0.4830109 | -0.4819792 | 0.21% | -9.66022 | [4, 7] |
 | Hchain/chain_22_O_R1_sto6g | -0.3592364 | -0.3575080 | 0.48% | -7.90320 | [4, 7] |
 | Hchain/chain_22_O_R1.4_sto6g | -0.5162690 | -0.5144570 | 0.35% | -11.35792 | [4, 7] |
 | Hchain/chain_22_O_R1.8_sto6g | -0.5434135 | -0.5412071 | 0.41% | -11.95510 | [4, 7] |
 | Hchain/chain_22_O_R2.8_sto6g | -0.5081996 | -0.5053251 | 0.57% | -11.18039 | [4, 7] |
-| Hchain/chain_30_O_R1_sto6g | -0.3540005 | -0.3518877 | 0.60% | -10.62001 | [4, 7] |
-| Hchain/chain_30_O_R1.2_sto6g | -0.4646531 | -0.4618050 | 0.62% | -13.93959 | [4, 7] |
+| Hchain/chain_30_O_R1_sto6g | -0.3540005 | -0.3518877 | 0.60% | -10.62002 | [4, 7] |
+| Hchain/chain_30_O_R1.2_sto6g | -0.4646531 | -0.4618050 | 0.62% | -13.93960 | [4, 7] |
 | Hchain/chain_30_O_R1.4_sto6g | -0.5162060 | -0.5132063 | 0.58% | -15.48618 | [4, 7] |
-| Hchain/chain_30_O_R1.6_sto6g | -0.5379768 | -0.5349780 | 0.56% | -16.13930 | [4, 7] |
+| Hchain/chain_30_O_R1.6_sto6g | -0.5379768 | -0.5349780 | 0.56% | -16.13931 | [4, 7] |
 | Hchain/chain_30_O_R1.8_sto6g | -0.5441950 | -0.5409897 | 0.59% | -16.32585 | [4, 7] |
 | Hchain/chain_30_O_R2_sto6g | -0.5422313 | -0.5385523 | 0.68% | -16.26694 | [4, 7] |
-| Hchain/chain_30_O_R2.4_sto6g | -0.5265841 | -0.5231183 | 0.66% | -15.79752 | [4, 7] |
+| Hchain/chain_30_O_R2.4_sto6g | -0.5265841 | -0.5231183 | 0.66% | -15.79753 | [4, 7] |
 | Hchain/chain_30_O_R2.8_sto6g | -0.5090180 | -0.5054037 | 0.72% | -15.27054 | [4, 7] |
-| Hchain/chain_30_O_R3.2_sto6g | -0.4943715 | -0.4913033 | 0.62% | -14.83114 | [4, 7] |
-| Hchain/chain_30_O_R3.6_sto6g | -0.4836202 | -0.4820203 | 0.33% | -14.50860 | [4, 7] |
+| Hchain/chain_30_O_R3.2_sto6g | -0.4943715 | -0.4913033 | 0.62% | -14.83115 | [4, 7] |
+| Hchain/chain_30_O_R3.6_sto6g | -0.4836202 | -0.4820203 | 0.33% | -14.50861 | [4, 7] |
 
 "Best" is the lowest energy in our table of the benchmark (`best.csv`; published values or our own density-matrix renormalisation, both from above). The gap is (best - floor) / |best|.
 The floors hold for all states with N electrons, of any spin, not only for S_z = 0.
@@ -103,9 +103,14 @@ Other sets on 10 atoms: dressed operators alone -5.44566; triples in 3 and dress
 - Certificates with 16 binary digits: floors 0.0005 to 0.003 lower in total.
 - 50 atoms and more: about 8 s per step and 4 GB for the equalities as programmed. It needs particle-hole and hole operators limited to near orbitals. Larger bases (cc-pVDZ) were not tried: 5 orbitals per atom, and orbitals that change sign under the mirror are not done yet.
 
+## The referee
+
+A separate agent attacked the proof (`breaker/REPORT.md`): its own expansion in spin orbitals reproduces all 16 floors to 5e-9, the identity holds as an operator equation for 2 to 4 orbitals and on random states for every
+stored certificate, and the floors of 4, 6 and 8 atoms stay below full CI. Verdict: sound, after one correction that is made here: the 16-atom cell had been proved for the rounded distance in its name (1.51178),
+while the instance has 1.5117808996520496 bohr (0.8 Angstrom). Its remark for later: half of the lift of the matrices is enough, which gains 5e-5 to 6e-4 hartree in total.
+
 ## Not checked
 
-- No independent attack and no replay from a clean copy yet.
 - The literature was searched only briefly, see below.
 - `best.csv` was copied from the table of the benchmark's best energies and not recomputed.
 
