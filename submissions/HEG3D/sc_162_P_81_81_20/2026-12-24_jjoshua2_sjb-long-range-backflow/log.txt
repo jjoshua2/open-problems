@@ -1,0 +1,133 @@
+# HEG3D/sc_162_P_81_81_20: Slater-Jastrow-backflow with long-range backflow and a three-body factor
+
+**Update.** This entry first held a smaller state with -31514.1 +- 17.8 microhartree per electron. It now holds a new state, fitted from another cell of ours, with 349 microhartree per electron less.
+
+**State.** Plane-wave determinants of backflow coordinates times a Jastrow factor, for 81+81 electrons in the simple cubic cell at the Gamma point:
+
+- pair terms and backflow for same and opposite spin, polynomials cut off smoothly at half the cell, with the exact contact slopes. The like-spin backflow has zero slope at contact, so it doesn't spoil the cusp;
+- plane-wave backflow: each electron also moves by a sum over the first 8 shells of G times sin(G.r), over all other electrons, with one coefficient per shell for the charge and one for the spin. It carries the part of the backflow beyond half the cell;
+- plane-wave terms on the first 8 shells for the charge density and for the spin density;
+- a three-body term: products of eight vectors per electron, each a sum over neighbors (four radial shapes, same and opposite spin), 36 coefficients. Each electron's term is capped at 2 by a tanh.
+
+99 free numbers. The fit used stochastic reconfiguration on 400 to 600 walkers and started from the state of another cell of ours. The Slater-Jastrow-backflow form follows patunz/qmbl-heg2d (Apache-2.0). The code is an independent implementation.
+
+## Measurement
+
+**-31863.3 +- 0.4 microhartree per electron**, from two runs made after the fit:
+
+| run | moves | samples | energy | split R-hat |
+|---|---|---:|---:|---:|
+| 1 | all electrons | 65536 | -31863.3 +- 0.6 | 1.0105 |
+| 2 | one electron | 65536 | -31863.2 +- 0.7 | 1.0103 |
+
+The runs differ by 0.0 combined standard errors. The listed variational value is -31350.0 +- 5.0 (Kwon, Ceperley and Martin, 1998, Slater-Jastrow). This state is 513 microhartree per electron lower.
+
+**How it was measured.** This is not an official verifier run. We called the verifier's own evaluate() for the electron gas (v1.14.3), with its statistics and its checks of the state, and ran the inner loops in our own CPU code: the same Metropolis moves and the local energy. Our local energy matches the verifier's to 1e-9 relative on test configurations, and the packaged state.py returns the sampler's log|psi| to 1e-12. One difference: run 2 was warmed up for 300 sweeps, where the verifier uses 3240. The check of two kinetic-energy codes used 32 samples (the verifier uses 256).
+
+**Checks.** No gate failed. Warnings: run 1: rhat, modes; run 2: rhat, modes (a tail-index warning means that the local energy has rare large values next to nodes). Kinetic energy from the Laplacian against the gradient: 0.6 and 1.1 standard errors apart. Largest B in the compression check: 6.1 and 7.4.
+
+**Crowded starts.** Without a cap, a three-body term like this one can put its weight where electrons crowd together, and ordinary chains never see it. So we started 126 chains from crowded or spin-separated configurations (all electrons squeezed, a dense clump, spins in separate layers, one spin squeezed). All of them relaxed to the ordinary state: -31864.2 +- 2.0 microhartree per electron from crowded starts and -31868.2 +- 1.9 from ordinary ones, in short runs. 60 more chains started with a single dense cluster of 6 to 30 electrons, and all of those clusters dissolved.
+
+## AI involvement
+
+AI systems built, fitted and measured the state, and wrote this text. A person approved the submission.
+
+Code and weights: https://github.com/jjoshua2/open-problems/tree/f23dd92f3abda156f5fb0b0da91a2500fe4a096e/research/heg3d-cubes/claude-q14/longrange/entries/sc_162_P_81_81_20
+
+# Output of the two runs
+
+## Run 1
+
+[heg] HEG3D/sc_162_P_81_81_20: all-electron Gaussian Metropolis, 128 chains, 162 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 12.0 h; seed 1
+burn-in 3240 moves, step 0.5013, 37s
+4096 E -31863.1 +- 2.3 103s
+8192 E -31864.6 +- 1.7 171s
+12288 E -31864.7 +- 1.4 237s
+16384 E -31865.2 +- 1.3 310s
+20480 E -31863.9 +- 1.1 394s
+24576 E -31863.4 +- 1.0 529s
+28672 E -31862.8 +- 1.0 660s
+32768 E -31863.0 +- 0.9 735s
+36864 E -31863.1 +- 0.8 804s
+40960 E -31863.6 +- 0.7 879s
+45056 E -31863.7 +- 0.7 960s
+49152 E -31863.2 +- 0.7 1032s
+53248 E -31863.3 +- 0.7 1109s
+57344 E -31863.3 +- 0.7 1185s
+61440 E -31863.4 +- 0.6 1278s
+65536 E -31863.3 +- 0.6 1355s
+{'energy_per_site': -0.031863278417849986, 'sigma_per_site': 6.155413992318221e-07, 'status': 'warn', 'qualified': True, 'margin_per_site': None, 'z_vs_record': None}
+chains pass None M = 128
+rhat warn None max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0105
+ess pass None ESS bulk 37112, tail 54007, IAT 1.72
+sigma_agreement pass None sigma max/min over (IAT, blocking, chain means) = 1.01
+thermalisation pass None Geweke z -0.45, halves z +0.53, MSER cut 0.0% (z +0.00)
+tails pass None Hill tail index 3.52 (sqrt-n 4.34, 0.1% 3.52)
+acceptance pass None mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0
+modes warn None high-log|psi| chains 0.078 at +1.19, weight 0.843
+madelung True 6.938893903907228e-18 xi -0.0161438458475315 (kappa 0.0227595) vs hf.mjs formula -0.0161438458475316
+kinetic_paths True 8.149661314413522e-06 reverse-over-reverse Hessian trace vs finite differences of psi on 32 samples: each within rtol 0.001 (largest 8.15e-06); mean 0.94277723 vs 0.94277798, gap 7.49e-07 (lim
+kinetic_estimators pass 0.5713988531059706 mean -1/2 (lap + grad^2) log psi 0.93973539 vs mean 1/2 |grad log psi|^2 0.93780120 (difference +1.93e-03 +- 3.39e-03)
+continuity True 2.0532853195476264e-11 largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)
+gradient True 2.370860049004068 largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 32.24 bohr, times 32.24 bohr (max 1000)
+compression True 6.094939788034884 B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 6.09 (electr
+repeat True 3.0810701874268128e-15 log|psi| of 1024 samples asked again = the sampler's value (tol 1e-08)
+antisymmetry True 3.979039320256561e-13 log psi after swapping two electrons of the same spin = log psi + i pi (168 pairs)
+twist True 1.7053025658242404e-13 log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k
+
+## Run 2
+
+[heg] HEG3D/sc_162_P_81_81_20: one-electron Gaussian Metropolis, 128 chains, 162 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 12.0 h; seed 2
+burn-in 48600 moves, step 7.57, 320s
+4096 E -31863.9 +- 2.5 365s
+8192 E -31863.6 +- 1.7 412s
+12288 E -31863.6 +- 1.5 465s
+16384 E -31863.2 +- 1.3 510s
+20480 E -31863.2 +- 1.2 555s
+24576 E -31863.3 +- 1.1 596s
+28672 E -31863.3 +- 1.0 638s
+32768 E -31863.4 +- 0.9 676s
+36864 E -31863.5 +- 0.9 715s
+40960 E -31863.7 +- 0.8 766s
+45056 E -31863.6 +- 0.8 822s
+49152 E -31863.9 +- 0.7 876s
+53248 E -31863.6 +- 0.7 930s
+57344 E -31863.8 +- 0.7 982s
+61440 E -31863.7 +- 0.6 1025s
+65536 E -31863.2 +- 0.6 1074s
+{'energy_per_site': -0.031863246761384675, 'sigma_per_site': 6.51566858479062e-07, 'status': 'warn', 'qualified': True, 'margin_per_site': None, 'z_vs_record': None}
+chains pass None M = 128
+rhat warn None max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0103
+ess pass None ESS bulk 33072, tail 51033, IAT 1.93
+sigma_agreement pass None sigma max/min over (IAT, blocking, chain means) = 1.03
+thermalisation pass None Geweke z -0.58, halves z -0.18, MSER cut 1.0% (z -1.81)
+tails pass None Hill tail index 4.12 (sqrt-n 4.47, 0.1% 4.12)
+acceptance pass None mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0
+modes warn None high-log|psi| chains 0.047 at +1.29, weight 0.623
+madelung True 6.938893903907228e-18 xi -0.0161438458475315 (kappa 0.0227595) vs hf.mjs formula -0.0161438458475316
+kinetic_paths True 8.127281199595488e-06 finite differences of psi vs reverse-over-reverse Hessian trace on 32 samples: each within rtol 0.001 (largest 8.13e-06); mean 0.92286358 vs 0.92286359, gap 5.25e-09 (lim
+kinetic_estimators pass 1.1390940836865004 mean -1/2 (lap + grad^2) log psi 0.93851455 vs mean 1/2 |grad log psi|^2 0.93487546 (difference +3.64e-03 +- 3.19e-03)
+continuity True 1.7556733844514838e-11 largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)
+gradient True 2.020558475627285 largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 32.24 bohr, times 32.24 bohr (max 1000)
+compression True 7.40380692291348 B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 7.4 (electro
+repeat True 3.5098394802970664e-15 log|psi| of 1024 samples asked again = the sampler's value (tol 1e-08)
+antisymmetry True 3.979039320256561e-13 log psi after swapping two electrons of the same spin = log psi + i pi (168 pairs)
+twist True 1.7053025658242404e-13 log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k
+
+# op_verify.py logpsi-check
+
+{
+ "n": 16,
+ "max_abs_dlog_abs": 4.547473508864641e-13,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+# Crowded-start test
+
+T eigenvalues * Lc^2 [-3.074e+02 -1.014e+02 -3.520e+01 -5.900e+00  3.000e-01  6.200e+00
+  1.082e+02  5.121e+02]
+crowded starts: trapped 0 of 126 by kind [0, 0, 0, 0, 0, 0] | lp crowded max -420.2 median -423.1, ordinary -422.9 | E of the rest -31864.2 +- 2.0, ordinary -31868.2 +- 1.9
+crowded starts: trapped 0 of 60 by kind [0, 0, 0, 0, 0, 0] | lp crowded max -418.0 median -422.7, ordinary -422.9 | E of the rest -31861.9 +- 3.5, ordinary -31858.3 +- 4.0
