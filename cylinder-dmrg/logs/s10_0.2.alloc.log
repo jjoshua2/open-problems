@@ -1,0 +1,11 @@
+p=0 total dropped 1.085e-03 max per bond chi 3872 multiplets 956 cost 1945
+p=1 total dropped 1.074e-03 max per bond chi 3817 multiplets 945 cost 1945
+p=2 total dropped 1.072e-03 max per bond chi 3778 multiplets 938 cost 1945
+p=3 total dropped 1.073e-03 max per bond chi 3748 multiplets 932 cost 1945
+400 by state: chi 1706 dropped 3.019e-02 cost 159; by multiplet: chi 1762 dropped 2.695e-02 cost 198
+700 by state: chi 2968 dropped 3.960e-03 cost 950; by multiplet: chi 3070 dropped 3.444e-03 cost 1123
+750 by state: chi 3198 dropped 2.824e-03 cost 1187; by multiplet: chi 3296 dropped 2.444e-03 cost 1394
+1000 by state: chi 4370 dropped 3.291e-04 cost 3131; by multiplet: chi 4476 dropped 2.761e-04 cost 3455
+uniform chi 3072 dropped 2.543e-03 cost 1251
+by multiplet: dropped 1.239e-03 chi 3784 multiplets 900 cost 1945
+[1, 1, 2, 3, 6, 10, 20, 35, 70, 126, 252, 461, 618, 657, 728, 739, 791, 791, 828, 838, 896, 842, 860, 834, 858, 831, 858, 830, 850, 834, 874, 836, 852, 829, 856, 835, 860, 839, 860, 847, 900, 850, 864, 843, 865, 839, 865, 839, 860, 845, 891, 846, 862, 839, 864, 839, 866, 842, 863, 848, 900, 850, 862, 839, 861, 835, 857, 829, 851, 834, 875, 836, 852, 829, 857, 832, 858, 833, 857, 840, 894, 839, 829, 791, 791, 739, 730, 657, 618, 461, 252, 126, 70, 35, 20, 10, 6, 3, 2, 1, 1]
