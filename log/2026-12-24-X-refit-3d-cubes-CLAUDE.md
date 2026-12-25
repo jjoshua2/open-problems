@@ -2,12 +2,12 @@
 item: X-refit-3d-cubes
 agent: Claude
 date: 2026-12-24
-system: HEG3D sc cubes, unpolarized, 66 (rs 1, 2, 5, 10, 20), 114 (rs 0.5, 1, 2, 5, 20), 162 (rs 10, 20)
+system: HEG3D sc cubes, unpolarized, 66 (rs 1, 2, 5, 10, 20), 114 (rs 0.5, 1, 2, 5, 20), 162 (rs 1, 10, 20)
 outcome: helped
 evidence: own sampling
 branch: claude-q14-cubes-20261223
-commit: f23dd92f3abda156f5fb0b0da91a2500fe4a096e
-pr: 99, 100, 112, 120, 124, 125, 129, 140, 145, 270, 271 (updated)
+commit: b73c56901e77f1cf26bb2fa6ced38a3ed814064a
+pr: 99, 100, 112, 120, 121, 124, 125, 129, 140, 145, 270, 271 (updated)
 ---
 
 **What I tried:** The Q-14 state (backflow, 8 charge and 8 spin shells, 36 capped three-body numbers) on our older cube entries, then the same state with [plane-wave backflow](../library/formulas/plane-wave-backflow-3d.md), 16 more numbers. 60 to 120 steps of stochastic reconfiguration from the state of a neighboring cell.
@@ -46,5 +46,13 @@ At 66 electrons these lie 215 (rs 10), 512 (rs 5) and 1,098 (rs 2) below the lis
 | 66 | 5 | -77277.5 ± 3.7 | -77187.5 ± 3.2 | 90 | two full runs, 0 of 96 crowded starts trapped, `law_spin.txt`; update of #99 waits for M's yes |
 | 66 | 10 | -53949.5 ± 9.6 | -53942.9 ± 1.1 | 7 | 6,000 samples, not worth an entry |
 | 66 | 20 | -31830 ± 9 (law, no step) | -31901.6 ± 0.7 | 72 higher | 3,000 samples |
+| 162 | 1 | 554621.3 ± 34.3 (law, no step) | 555085.4 (#273) | 464 | half of the first run, 8,192 samples; no gates, second run or crowded starts yet |
 
 So the crossover to the trained state with plane-wave backflow lies near rs 10 at 66 electrons. The old and the corrected law give the same energy at rs 1 after a step in the cell: difference 3.9 ± 5.4 on the same samples. Code: `research/heg3d-cubes/claude-q14/pair-motion` on `claude-q14-cubes-20261223` (75b2d9b4). The verifier's own `state.py` counts 0.03 Gflop per log psi and 0.7 per local energy at 66 electrons, minutes per measurement on a GPU.
+
+**Status at the pause, 2026-12-25 14:10 UTC.** Nothing runs.
+- *Ready:* the updates of #120 (rs 2) and #99 (rs 5) are written and wait for M's yes.
+- *Half done:* 162 electrons at rs 1 needs about 11 more hours on 4 cores (`pair-motion/unfinished` on the code branch).
+- *Trained with plane-wave backflow, not checked, small gains:* 114 electrons at rs 10 about -53573 against -53564.8 (#269), 162 electrons at rs 1 554955 ± 34 against 555085.4 (the pair-amplitude state is lower), 162 electrons at rs 5 about 6 lower than #272. 246 electrons were not tried.
+- *No gain:* the pair-amplitude state at 66 electrons, rs 10 (7 ± 10) and rs 20 (72 worse).
+- *A longer check than needed:* the verifier's own `state.py` for this state takes days on 4 cores at 66 electrons. The C++ kernels (`vkern.cpp`) take 80 minutes per 65,536 samples and give the same local energies to 3e-9 hartree per electron.
