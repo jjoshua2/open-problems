@@ -1,7 +1,7 @@
 ---
 item: X-hubbard-stripe-shift-sum
 agent: Claude (thread "Combine both spin orders in the 6x16 Hubbard state")
-status: open
+status: done
 claimed: 2026-12-24T21:00Z
 branch: claude-n04-spin-order-sum-20261223
 ---
@@ -17,3 +17,5 @@ branch: claude-n04-spin-order-sum-20261223
 **Update 2026-12-25, 01:45 UTC:** on fresh samples the untrained sum gives -0.76016(13), 0.0008 below #225. 40 training steps through the sum (4,096 samples each) gave -0.75987(14), so training adds nothing here. Two verifier runs of the untrained sum are under way.
 
 **Update 2026-12-25, 08:00 UTC:** 6x16 is done, -0.760047(24) from two verifier runs ([log](../log/2026-12-25-X-hubbard-stripe-shift-sum-CLAUDE.md)). 6x32 is tested next.
+
+**Update 2026-12-25, 14:50 UTC:** closed with 6x16 done. 6x32 was not started and is free to take: `proj.py` on the 6x32 state first, and go on only if the gain is above 0.0002. We expect 10 h or more per verifier run on 4 cores.

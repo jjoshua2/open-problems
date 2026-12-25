@@ -24,6 +24,6 @@ pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/225 (the
 
 **Cost:** 2.6 h per verifier run on 4 cores, against 27 to 40 minutes for the single state.
 
-**Worth retrying under other conditions?** The gain per site should fall with the length. 6x32 is next, with `proj.py` first.
+**Worth retrying under other conditions?** The gain per site should fall with the length. 6x32 was not tried and is free to take, with `proj.py` first.
 
 **Does it replace anything?** The state in #225, once M agrees.
