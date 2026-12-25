@@ -156,7 +156,7 @@ Exact line graphs of square and kagome tetra-center graphs; independent verified
 | Actual QMBL TDL instance | Physical certified lower S·S/site | Physical certified upper S·S/site | Exact raw QMBL interval or lower | Listed variational nominal physical |
 |---|---:|---:|---:|---:|
 | Heisenberg/checkerboard_inf | -109/200 = -0.545 | -101278157/200000000 = -0.506390785 | [-2.18,-2.02556314] | -0.513442 |
-| Heisenberg/checkerboard_inf_S1 | -333/200 = -1.665 | -1518322247/1000000000 = -1.518322247 | [-6.66,-6.073288988] | -1.5339 |
+| Heisenberg/checkerboard_inf_S1 | -333/200 = -1.665 | -1525839301/1000000000 = -1.525839301 | [-6.66,-6.103357204] | -1.5339 |
 | Heisenberg/crossedruby_inf | -541/1000 = -0.541 | -493540241/1000000000 = -0.493540241 | [-2.164,-1.974160964] | -0.48946 |
 | Heisenberg/crossedruby_inf_S1 | -81/50 = -1.62 | -11641813/7812500 = -1.490152064 | [-6.48,-5.960608256] | -1.49 |
 
@@ -374,3 +374,6 @@ Metadata clarification, 25 Dec 11:56 ET: official-source column for five updated
 
 ### 25 Dec: stronger exact expanded 288-spin crossed-ruby spin1 upper
 Independent reverse contraction matched all four exact norms/H numerators, reconstructing 67 expanded local basis and 174 seam channels. U=−11641813/7812500=−1.490152064 physical/site, raw−11641813/1953125=−5.960608256. Gain .001865934/site over previous certified U. Below listed nominal linked variational central −1.490(1) and approximate NLCE −1.489(5), but not beyond quoted uncertainty. [Proof and independent audit](research/certified-crossedruby-288-spin1-expanded-mps). Lower endpoint and spin-half upper unchanged.
+
+### 25 Dec: independently exact 240-spin checkerboard spin1 expanded MPS
+U=−1525839301/10^9 physical/site, raw−6.103357204, strict .007517054 improvement over registered −1.518322247 (48.25% gap to listed nominal −1.5339, not stronger than nominal). All four integer norm/H self/flip components independently match exactly, source pin/live, 656 internal and64 crossing and64 face groups verified on compatible tori. Exact lower −1.665 unchanged. [Proof and independent reverse contraction](research/certified-checkerboard-spin1-240-spin-expanded-mps).
