@@ -2457,27 +2457,27 @@ Gaps to the best known energies: 0.5 to 4.5%, before 10 to 52%. [Pinned code, pr
 - **Open cell:** copies of the open patch tile the lattice; the product of their ground states is a trial state in which the bonds between copies have mean zero, so an open cell inherits the floor of the infinite lattice.
 - **Prior art:** the condition is due to Poulin and Hastings (PRL 106, 080403, 2011) and Fawzi, Fawzi and Scalet (J. Math. Phys. 65, 032201, 2024). It came to these lattices from the thread on the triangular magnet (key ENT16).
 - **Replay:** `cd entropy && python3 check.py certificates/NAME.npz`, seconds each.
-- **Kind of proof:** double precision with every rounding error bounded, not exact arithmetic. Values are rounded down.
+- **Kind of proof (original claim):** double precision with rounding-error bounds. The elementary-function error budget was not fully justified by IEEE arithmetic alone. These original 16 rows are historical only; the 13 active maxima have corrected replacements below; 3 dominated pyrochlore rows were not replayed because stronger independent certificates already exist.
 - **Checks:** replayed from a clean copy. A separate agent attacked the proof (`entropy/breaker/REPORT.md`): its own program in the full spin space gives slightly higher values for every certificate, 308 random certificates on exactly solved cells gave no violation, and with the condition on A deliberately broken the "floor" rose above the exact energy, as it should. Verdict: sound.
 
 | QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
-| Heisenberg/honeycomb-7x7_98_P | -0.553936 S·S | -217.142912 (Pauli) | ENT `honeycomb14b` | ready |
-| Heisenberg/pyrochlore-2x2x2_128_P | -0.5429413 S·S | -277.9859456 (Pauli) | ENT `pyrochlore13` | ready |
-| Heisenberg/pyrochlore-3x3x3_432_P | -0.5429413 S·S | -938.2025664 (Pauli) | ENT `pyrochlore13` | ready |
-| Heisenberg/pyrochlore-4x4x4_1024_P | -0.5429413 S·S | -2223.8875648 (Pauli) | ENT `pyrochlore13` | ready |
-| Heisenberg/shuriken_96_P | -0.4493778 S·S | -172.5610752 (Pauli) | ENT `shuriken14` | ready |
-| Heisenberg/shuriken_216_P | -0.4493778 S·S | -388.2624192 (Pauli) | ENT `shuriken14` | ready |
-| Heisenberg/shuriken_384_P | -0.4493778 S·S | -690.2443008 (Pauli) | ENT `shuriken14` | ready |
-| J1J2/honeycomb-7x7_98_P_0.2 | -0.4596626 S·S | -180.1877392 (Pauli) | ENT `honeycomb14_J2` | ready |
-| ShastrySutherland/square_100_P_J0.8_Jd1 | -0.4584777 S·S | -183.39108 (Pauli) | ENT `shastry8_15` | ready |
-| ShastrySutherland/square_144_P_J0.7_Jd1 | -0.3995658 S·S | -230.1499008 (Pauli) | ENT `shastry7_15` | ready |
-| ShastrySutherland/square_144_P_J0.8_Jd1 | -0.4584777 S·S | -264.0831552 (Pauli) | ENT `shastry8_15` | ready |
-| ShastrySutherland/square_196_P_J0.8_Jd1 | -0.4584777 S·S | -359.4465168 (Pauli) | ENT `shastry8_15` | ready |
-| ShastrySutherland/square_256_P_J0.7_Jd1 | -0.3995658 S·S | -409.1553792 (Pauli) | ENT `shastry7_15` | ready |
-| ShastrySutherland/square_256_P_J0.8_Jd1 | -0.4584777 S·S | -469.4811648 (Pauli) | ENT `shastry8_15` | ready |
-| ShastrySutherland/square_324_P_J0.8_Jd1 | -0.4584777 S·S | -594.1870992 (Pauli) | ENT `shastry8_15` | ready |
-| ShastrySutherland/square_400_O_J0.8_Jd1 | -0.4584777 S·S | -733.56432 (Pauli) | ENT `shastry8_15`, open cell | ready |
+| Heisenberg/honeycomb-7x7_98_P | -0.553936 S·S | -217.142912 (Pauli) | ENT `honeycomb14b` | WITHDRAWN: unproved libm error assumptions, see ENT-CORRECTED |
+| Heisenberg/pyrochlore-2x2x2_128_P | -0.5429413 S·S | -277.9859456 (Pauli) | ENT `pyrochlore13` | WITHDRAWN: unproved libm error assumptions, see ENT-CORRECTED |
+| Heisenberg/pyrochlore-3x3x3_432_P | -0.5429413 S·S | -938.2025664 (Pauli) | ENT `pyrochlore13` | WITHDRAWN: unproved libm error assumptions, see ENT-CORRECTED |
+| Heisenberg/pyrochlore-4x4x4_1024_P | -0.5429413 S·S | -2223.8875648 (Pauli) | ENT `pyrochlore13` | WITHDRAWN: unproved libm error assumptions, see ENT-CORRECTED |
+| Heisenberg/shuriken_96_P | -0.4493778 S·S | -172.5610752 (Pauli) | ENT `shuriken14` | WITHDRAWN: unproved libm error assumptions, see ENT-CORRECTED |
+| Heisenberg/shuriken_216_P | -0.4493778 S·S | -388.2624192 (Pauli) | ENT `shuriken14` | WITHDRAWN: unproved libm error assumptions, see ENT-CORRECTED |
+| Heisenberg/shuriken_384_P | -0.4493778 S·S | -690.2443008 (Pauli) | ENT `shuriken14` | WITHDRAWN: unproved libm error assumptions, see ENT-CORRECTED |
+| J1J2/honeycomb-7x7_98_P_0.2 | -0.4596626 S·S | -180.1877392 (Pauli) | ENT `honeycomb14_J2` | WITHDRAWN: unproved libm error assumptions, see ENT-CORRECTED |
+| ShastrySutherland/square_100_P_J0.8_Jd1 | -0.4584777 S·S | -183.39108 (Pauli) | ENT `shastry8_15` | WITHDRAWN: unproved libm error assumptions, see ENT-CORRECTED |
+| ShastrySutherland/square_144_P_J0.7_Jd1 | -0.3995658 S·S | -230.1499008 (Pauli) | ENT `shastry7_15` | WITHDRAWN: unproved libm error assumptions, see ENT-CORRECTED |
+| ShastrySutherland/square_144_P_J0.8_Jd1 | -0.4584777 S·S | -264.0831552 (Pauli) | ENT `shastry8_15` | WITHDRAWN: unproved libm error assumptions, see ENT-CORRECTED |
+| ShastrySutherland/square_196_P_J0.8_Jd1 | -0.4584777 S·S | -359.4465168 (Pauli) | ENT `shastry8_15` | WITHDRAWN: unproved libm error assumptions, see ENT-CORRECTED |
+| ShastrySutherland/square_256_P_J0.7_Jd1 | -0.3995658 S·S | -409.1553792 (Pauli) | ENT `shastry7_15` | WITHDRAWN: unproved libm error assumptions, see ENT-CORRECTED |
+| ShastrySutherland/square_256_P_J0.8_Jd1 | -0.4584777 S·S | -469.4811648 (Pauli) | ENT `shastry8_15` | WITHDRAWN: unproved libm error assumptions, see ENT-CORRECTED |
+| ShastrySutherland/square_324_P_J0.8_Jd1 | -0.4584777 S·S | -594.1870992 (Pauli) | ENT `shastry8_15` | WITHDRAWN: unproved libm error assumptions, see ENT-CORRECTED |
+| ShastrySutherland/square_400_O_J0.8_Jd1 | -0.4584777 S·S | -733.56432 (Pauli) | ENT `shastry8_15`, open cell | WITHDRAWN: unproved libm error assumptions, see ENT-CORRECTED |
 
 ## RPC, SOS-O, SOS-R — open, cylindrical and large square lattices, 71 cells (added 2026-12-25 by Claude, thread "Prove lower bounds for our records")
 
@@ -5769,3 +5769,24 @@ Original theorem and source witness credited to Claude, pinned 9b8345221dedc155b
 | Heisenberg/kagome-24x24_1728_P | -111499/250000 S·S/site | -48167568/15625 (Pauli) | ENT16K-CORRECTED | ready, Claude witness with independently corrected rounding and exact geometry |
 | Heisenberg/kagome-28x28_2352_P | -111499/250000 S·S/site | -65561412/15625 (Pauli) | ENT16K-CORRECTED | ready, Claude witness with independently corrected rounding and exact geometry |
 | Heisenberg/kagome-2r3x2r3-4x4_576_P | -111499/250000 S·S/site | -16055856/15625 (Pauli) | ENT16K-CORRECTED | ready, Claude witness with independently corrected rounding and exact geometry |
+
+
+### Corrected generic entropy floors for 13 active finite geometries (2026-12-25 UTC)
+
+Credited source Claude f597a26863d9c95bd7a5e8769c91d8abbd2cd48b. Verify using conservative bounded elementary functions, summed trace/error budget and tight multiplicative PSD exp enclosures, mathematically independently reviewed. The 13 corrected maxima relax the original unproved rounding assumptions by only 0.3–1.7 micro S·S/site; not new physical gains. All exact nominal geometry/source checks passed, including open Shastry patch tiling with missing corner bonds and shuriken standard geometry. Three nonwinning old pyrochlore histories remain excluded; existing stronger independent certificates unchanged. [Proof and audit](https://github.com/jjoshua2/open-problems/tree/01148fcbf0ee3d1c48fa0d1bd5dc3ce05002dabf/research/certified-entropy-corrected13).
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/honeycomb-7x7_98_P | -5539377/10000000 S·S/site | -271429473/1250000 (Pauli) | ENT-CORRECTED honeycomb14b | ready, Claude witness with independently corrected rounding |
+| Heisenberg/shuriken_216_P | -2246893/5000000 S·S/site | -60666111/156250 (Pauli) | ENT-CORRECTED shuriken14 | ready, Claude witness with independently corrected rounding |
+| Heisenberg/shuriken_384_P | -2246893/5000000 S·S/site | -53925432/78125 (Pauli) | ENT-CORRECTED shuriken14 | ready, Claude witness with independently corrected rounding |
+| Heisenberg/shuriken_96_P | -2246893/5000000 S·S/site | -13481358/78125 (Pauli) | ENT-CORRECTED shuriken14 | ready, Claude witness with independently corrected rounding |
+| J1J2/honeycomb-7x7_98_P_0.2 | -4596637/10000000 S·S/site | -225235213/1250000 (Pauli) | ENT-CORRECTED honeycomb14_J2 | ready, Claude witness with independently corrected rounding |
+| ShastrySutherland/square_100_P_J0.8_Jd1 | -4584783/10000000 S·S/site | -4584783/25000 (Pauli) | ENT-CORRECTED shastry8_15 | ready, Claude witness with independently corrected rounding |
+| ShastrySutherland/square_144_P_J0.7_Jd1 | -3995661/10000000 S·S/site | -35960949/156250 (Pauli) | ENT-CORRECTED shastry7_15 | ready, Claude witness with independently corrected rounding |
+| ShastrySutherland/square_144_P_J0.8_Jd1 | -4584783/10000000 S·S/site | -41263047/156250 (Pauli) | ENT-CORRECTED shastry8_15 | ready, Claude witness with independently corrected rounding |
+| ShastrySutherland/square_196_P_J0.8_Jd1 | -4584783/10000000 S·S/site | -224654367/625000 (Pauli) | ENT-CORRECTED shastry8_15 | ready, Claude witness with independently corrected rounding |
+| ShastrySutherland/square_256_P_J0.7_Jd1 | -3995661/10000000 S·S/site | -31965288/78125 (Pauli) | ENT-CORRECTED shastry7_15 | ready, Claude witness with independently corrected rounding |
+| ShastrySutherland/square_256_P_J0.8_Jd1 | -4584783/10000000 S·S/site | -36678264/78125 (Pauli) | ENT-CORRECTED shastry8_15 | ready, Claude witness with independently corrected rounding |
+| ShastrySutherland/square_324_P_J0.8_Jd1 | -4584783/10000000 S·S/site | -371367423/625000 (Pauli) | ENT-CORRECTED shastry8_15 | ready, Claude witness with independently corrected rounding |
+| ShastrySutherland/square_400_O_J0.8_Jd1 | -4584783/10000000 S·S/site | -4584783/6250 (Pauli) | ENT-CORRECTED shastry8_15 | ready, Claude witness with independently corrected rounding |
