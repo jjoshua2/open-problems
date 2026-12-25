@@ -1,0 +1,79 @@
+{
+  "status": "author exact candidate, independent audit pending",
+  "prior": "2fce34d15295407acb67d03c8ecf8e403b6e9f0f",
+  "prior_audit": "f12fc2f3fe228618857847fb2ded9c07472ba545",
+  "prior_data": "3081e70b65a65a25898fa72bdd840eee0894ada8",
+  "scope": "open Kitaev 5x5 control, actual 7x7/11x11; no cylinder, no phase; T=.05 new limits, .01 scalable nonwins",
+  "files": {
+    "README.md": "9fb74928467cd4dd025d5a98283102fc7ac223b2",
+    "single.py": "ac38c0005c3406415fa98806fd8cb580924e51a6",
+    "single.json": "6a34850df193e24b8bbaf559e0fe93b4c64d74e8",
+    "pair.py": "5285ed93d8893758e2a4dc85e6ae094c9670335f",
+    "pair.json": "41ff265ee05b228ee049936edf148c71f3678fdb",
+    "pair_nonwin.py": "7e6dadd1b775a7217ecf1677a5adaa52c1ebd455",
+    "direct.py": "23c7c29bac031bbfe706feccca967163b659f2c5",
+    "direct.json": "db3ab460ff5e2c343ad3968b6741f6ab67e6d53d",
+    "xor.py": "18c3568c0108519e6df433c81b84487c3dffb76b",
+    "xor.log": "babecdb11772f8899cf3ed81655666d74d798384",
+    "merge.py": "58d398ea6a70008db4396415360fac1afe3adae0",
+    "merged.json": "723678af1418582465edfa164d553a28caaaa614",
+    "merged.log": "16f9ae66ba599ef0d0a0a1bfc127c564084c8e09",
+    "screen.py": "6c52850c589f1f132cba4450eb800297603a9bfe",
+    "pair_screen.py": "3f44a07ea2b7d9de675af24b09ce13004d788a12",
+    "fit.json": "8adc3cfbc447f052be58b0ce97b61f581280c50f"
+  },
+  "summary": [
+    {
+      "N": 98,
+      "T": ".05",
+      "mean": [
+        ".2171780007",
+        ".6302294795"
+      ],
+      "old_joint95": [
+        3,
+        30
+      ],
+      "new_joint95": [
+        3,
+        28
+      ]
+    },
+    {
+      "N": 242,
+      "T": ".05",
+      "mean": [
+        ".1841579135",
+        ".6759152812"
+      ],
+      "old_joint95": [
+        9,
+        80
+      ],
+      "new_joint95": [
+        11,
+        77
+      ]
+    },
+    {
+      "N": 50,
+      "T": ".05",
+      "mean": [
+        ".2815123561",
+        ".5580471487"
+      ],
+      "direct": [
+        ".3984266064",
+        ".4032800532"
+      ],
+      "new_joint95": [
+        1,
+        13
+      ],
+      "direct_joint95": [
+        3,
+        11
+      ]
+    }
+  ]
+}
