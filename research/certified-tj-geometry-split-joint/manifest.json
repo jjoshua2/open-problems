@@ -1,0 +1,56 @@
+{
+  "archive": "qmbl_tj_geometry_split.tar.gz",
+  "bytes": 517845,
+  "sha256": "1ee64c54c7752b74c5a8aaf8a80952c8dbf818c6dff925f839f850c8819c9eed",
+  "reconstruct": "Concatenate decoded raw parts in listed order; if text-only fetch, base64-decode each armor individually first.",
+  "parts": [
+    {
+      "file": "qmbl_tj_geometry_split.tar.gz.part00",
+      "sha256": "a8de047e1a2a363c03832878fa9893afcc3e143f7c861c55e4279007ada6de99",
+      "raw": "91b52ddac44d8de4c6a3867f5fb84e4b3bd072d1",
+      "armor": "0254f39166e445c2c7678a4bbd44ca2bfe4a0d23"
+    },
+    {
+      "file": "qmbl_tj_geometry_split.tar.gz.part01",
+      "sha256": "c1ee400164d514fa106971b1f27686a601397e6d8101b3f37c58dd157f1d36b2",
+      "raw": "b0bb53ac38e3684b02bb085308c38eb812699bac",
+      "armor": "b41b90da4f558e01c976beda3adbbe0cd9471fd6"
+    },
+    {
+      "file": "qmbl_tj_geometry_split.tar.gz.part02",
+      "sha256": "1e6cf74f634b89cec6594cf68fe1a95ebe5b45b59586a4022d5e05eb48f6772c",
+      "raw": "8f9563d4f93f9a2f5d693fda392435e3ec76cf03",
+      "armor": "7cc8a5478e353c0c277b2b15adc42e53710fdf68"
+    },
+    {
+      "file": "qmbl_tj_geometry_split.tar.gz.part03",
+      "sha256": "dcef4e4ed68d4a4d588f7614e06b00c162f6b14a3b24bf0f944d0ac523e1f678",
+      "raw": "a984806558e373c97c8730494ffebfe5935134ff",
+      "armor": "af7687cab4d8e45442d55afe2212002918711eaf"
+    },
+    {
+      "file": "qmbl_tj_geometry_split.tar.gz.part04",
+      "sha256": "c49ea60155b9d359852b6a735225411ad2eea9701abbc8c950da6404a580d903",
+      "raw": "0bf652c0d40c3a14530462da81c39eab18fbf978",
+      "armor": "796c031ee4df5efa7052b37b73767ccea203ccce"
+    },
+    {
+      "file": "qmbl_tj_geometry_split.tar.gz.part05",
+      "sha256": "a25c7baff7f9291b2678a10e41ccc50d435be7ac707034b057d93b6fbd7dfcc2",
+      "raw": "75e4c5ecef47eeee3b11a6a99d994ce48dd6c9b7",
+      "armor": "39f2d20c22ac31ee3b69eb71a1fc56e8b8630264"
+    },
+    {
+      "file": "qmbl_tj_geometry_split.tar.gz.part06",
+      "sha256": "1383c7f66d481c7d24a15707439f5a8f514df205c3a11a77c5f1642ff34e9812",
+      "raw": "b81134283738c5fd6fdca32cce07ef90bcdc8fe7",
+      "armor": "fbea124b001439f6ecc55102f4e857a1de5f7388"
+    },
+    {
+      "file": "qmbl_tj_geometry_split.tar.gz.part07",
+      "sha256": "137e2d086b1e1cab4b9331c4e1954c5d42c8a0dc3c0f91c90881edada5904640",
+      "raw": "37cc25563a5308330bf2c7a40f5899a195c175e6",
+      "armor": "f264dfe659b7b71806f2cb8bd246b3602f442fb7"
+    }
+  ]
+}

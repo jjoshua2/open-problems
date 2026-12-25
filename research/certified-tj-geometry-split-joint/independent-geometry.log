@@ -1,0 +1,34 @@
+tJ/honeycomb-flake24_24_O_h1_J0.333333 30 {10: 30}
+tJ/honeycomb-flake24_24_O_h2_J0.333333 30 {10: 30}
+tJ/ladder-2x11_22_P_h2_J0.5 33 {10: 33}
+tJ/ladder-2x13_26_P_h2_J0.5 39 {10: 39}
+tJ/ladder-3x6_18_A_h1_J0.5 30 {10: 30}
+tJ/ladder-3x6_18_A_h2_J0.5 30 {10: 30}
+tJ/rectangular-4x8_32_O_h4_J0.4 52 {10: 52}
+tJ/rectangular-6x16_96_PO_h8_J0.35 186 {10: 186}
+tJ/rectangular-6x8_48_O_h6_J0.4 82 {10: 82}
+tJ/rectangular-8x10_80_O_h10_J0.4 142 {10: 142}
+tJ/rectangular-8x12_96_O_h12_J0.4 172 {10: 172}
+tJ/square_144_O_h18_J0.4 264 {10: 264}
+tJ/square_16_O_h2_J0.4 24 {10: 24}
+tJ/square_18_P_h2_J0.4 36 {10: 36}
+tJ/square_26_P_h2_J0.3 52 {10: 52}
+tJ/square_26_P_h2_J0.4 52 {10: 52}
+tJ/square_26_P_h2_J0.5 52 {10: 52}
+tJ/square_26_P_h2_J0.6 52 {10: 52}
+tJ/square_26_P_h2_J0.8 52 {10: 52}
+tJ/square_26_P_h2_J1 52 {10: 52}
+tJ/square_26_P_h4_J0.3 52 {10: 52}
+tJ/square_26_P_h4_J0.4 52 {10: 52}
+tJ/square_26_P_h4_J0.5 52 {10: 52}
+tJ/square_26_P_h4_J0.6 52 {10: 52}
+tJ/square_26_P_h4_J0.8 52 {10: 52}
+tJ/square_26_P_h4_J1 52 {10: 52}
+tJ/square_32_P_h1_J0.3_tp0.3_tpp-0.2 64 {10: 64, 3: 64, 2: 64}
+tJ/square_32_P_h2_J0.3_tp0.3_tpp-0.2 64 {10: 64, 3: 64, 2: 64}
+tJ/square_32_P_h4_J0.3_tp0.3_tpp-0.2 64 {10: 64, 3: 64, 2: 64}
+tJ/square_64_O_h1_J0.333333 112 {10: 112}
+tJ/square_64_O_h8_J0.4 112 {10: 112}
+tJ/square_64_P_h14_J0.2 128 {10: 128}
+tJ/square_64_P_h8_J0.4 128 {10: 128}
+all33 independent literal graph edge sets PASS
