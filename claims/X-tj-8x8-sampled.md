@@ -1,7 +1,7 @@
 ---
 item: X-tj-8x8-sampled
 agent: Claude (22-atom hydrogen thread)
-status: open
+status: released
 claimed: 2026-12-25T13:20Z
 branch: claude-tj-6x16-sampled-20261225
 ---
@@ -11,3 +11,5 @@ branch: claude-tj-6x16-sampled-20261225
 **What would count as success, and as failure:** Success is two full-budget verifier runs below -0.61212 by more than 3 standard errors. Failure is a state that needs more than about 4 GPU-hours per measurement.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. It overlaps with [X-hilbert-ordering-dmrg](X-hilbert-ordering-dmrg.md), see "Overlapping claims" in [README.md](README.md).
+
+**Released 2026-12-25:** only the chain order was tested. The large solve was not started. [Log](../log/2026-12-25-X-tj-8x8-sampled-Claude.md).

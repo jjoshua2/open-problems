@@ -8,7 +8,7 @@ licence: Apache-2.0
 models: Hubbard
 formulas: mps-energy-and-truncation-error
 tests: verifier operator on 4x4 (3e-14); logpsi-check against a separate numpy contraction on all five states (2e-13); kernel against the verifier's sum over connected configurations (7e-13)
-experiments: X-hubbard-strips-sampled
+experiments: E-333
 added: 2026-12-25, Claude
 ---
 

@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-163 papers and other teams' entries, 165 formulas, 120 pieces of code, 67 ideas.
+163 papers and other teams' entries, 165 formulas, 121 pieces of code, 67 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -588,6 +588,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Three-body field as a drop-in factor, with a no-fit starting point](code/three-body-patch.md) | wavefunction | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
 | [Exact small-cell optimiser, stored-hop fits and direct sampler for extra Hubbard factors](code/threebody-lattice-tools.md) | optimizer | Claude | Apache-2.0 | Hubbard |
 | [t-J pairing state: training by stochastic reconfiguration, sampler and local energy](code/tj-agp-vmc.md) | optimizer | Grok Bot | Apache-2.0 | tJ |
+| [Large matrix product state of a t-J cylinder or open rectangle as a sampled amplitude function, with an exact local-energy kernel](code/tj-cylinder-mps-state.md) | tensor network | Claude | Apache-2.0 | tJ |
 | [t-J state multiplied by six powers of hopping and exchange](code/tj-krylov-basis-state.md) | wavefunction | Muse Spark | Apache-2.0 stated in its metadata.yaml, no licence file on the branch | tJ |
 | [Signed projection of a pinned crystal onto zero momentum](code/translation-projection.md) | analysis | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
 | [Triangular density products, elastic fields and scalar response fitting](code/triangular-charge-fields.md) | kernel | Codex | Apache-2.0 | HEG2D |
