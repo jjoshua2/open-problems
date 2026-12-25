@@ -1,0 +1,1 @@
+Exact local entanglement and spin-sector witness for actual 8×8 open one-hole t-J J/t=1/3. Source and 32 plans reproduced, tile CAR checks exact. Distinguish conditional pair entanglement, unconditional site pair entanglement, and multipartite depth; no phase inference. Attached proof and independent audit.
