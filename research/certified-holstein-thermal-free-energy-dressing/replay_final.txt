@@ -1,0 +1,24 @@
+actual 1/2 g 1 T 1/2 interval -2376549/1000000 -826369/500000 decimals -2.376549 -1.652738 gain-vs-atomic+K 0.3450467564570271 Fischer-vs-Hadamard-at-same-mu 0.08095627772511059 upper-improvement-vs-atomic 0.24446126753087644
+centered local e-ph covariance upper 1/2 1/2 90591/1000000 0.090591 strict False
+actual 1/2 g 1 T 1/4 low-T ground+GT interval -2205871/1000000 -826369/500000 decimals -2.205871 -1.652738 gain 0.2565765998592939
+centered local e-ph covariance upper 1/2 1/4 -2847/50000 -0.05694 strict True
+actual 1/2 g 1 T 1 interval -90643/31250 -571827/250000 decimals -2.900576 -2.287308 gain-vs-atomic+K 0.6978982009703271 Fischer-vs-Hadamard-at-same-mu 0.010291428872380461 upper-improvement-vs-atomic 0.0021531998869871952
+centered local e-ph covariance upper 1/2 1 17517/125000 0.140136 strict False
+actual 1/2 g 1 T 2 interval -1282489/250000 -1194331/250000 decimals -5.129956 -4.777324 gain-vs-atomic+K 0.9606611810967122 Fischer-vs-Hadamard-at-same-mu 0.0005089781590547871 upper-improvement-vs-atomic 2.57483852440864e-05
+centered local e-ph covariance upper 1/2 2 -63903/1000000 -0.063903 strict True
+actual 1/2 g 1 T 4 interval -11361853/1000000 -11176681/1000000 decimals -11.361853 -11.176681 gain-vs-atomic+K 1.1281472419306573 Fischer-vs-Hadamard-at-same-mu -0.0007016746417378049 upper-improvement-vs-atomic 4.802492266596353e-09
+centered local e-ph covariance upper 1/2 4 -41737/200000 -0.208685 strict True
+actual 1/2 g 1 T 8 interval -6713961/250000 -26761649/1000000 decimals -26.855844 -26.761649 gain-vs-atomic+K 1.2191243353128365 Fischer-vs-Hadamard-at-same-mu -0.0007371000299034453 upper-improvement-vs-atomic -4.937234281175884e-24
+centered local e-ph covariance upper 1/2 8 -289857/1000000 -0.289857 strict True
+actual 1 g 7/10 T 1/2 interval -1354351/500000 -2177463/1000000 decimals -2.708702 -2.177463 gain-vs-atomic+K 0.4710573174829292 Fischer-vs-Hadamard-at-same-mu 0.039170204680314374 upper-improvement-vs-atomic 0.6188432801670315
+centered local e-ph covariance upper 1 1/2 245563/1000000 0.245563 strict False
+actual 1 g 7/10 T 1/4 low-T ground+GT interval -2586123/1000000 -2177463/1000000 decimals -2.586123 -2.177463 gain 0.22586986006280563
+centered local e-ph covariance upper 1 1/4 -3197/200000 -0.015985 strict True
+actual 1 g 7/10 T 1 interval -3401121/1000000 -659601/250000 decimals -3.401121 -2.638404 gain-vs-atomic+K 0.8297052864099492 Fischer-vs-Hadamard-at-same-mu 0.01076127792275667 upper-improvement-vs-atomic 0.02871842244787956
+centered local e-ph covariance upper 1 1 67369/100000 0.67369 strict False
+actual 1 g 7/10 T 2 interval -5853403/1000000 -215613/40000 decimals -5.853403 -5.390325 gain-vs-atomic+K 1.1557979995761274 Fischer-vs-Hadamard-at-same-mu 0.0015343699597642681 upper-improvement-vs-atomic 0.0022633401751712343
+centered local e-ph covariance upper 1 2 284249/1000000 0.284249 strict False
+actual 1 g 7/10 T 4 interval -12568639/1000000 -2464493/200000 decimals -12.568639 -12.322465 gain-vs-atomic+K 1.3749422038384747 Fischer-vs-Hadamard-at-same-mu -0.00042578587116836475 upper-improvement-vs-atomic 2.356190692270645e-05
+centered local e-ph covariance upper 1 4 -2579/250000 -0.010316 strict True
+actual 1 g 7/10 T 8 interval -2908469/100000 -2895943/100000 decimals -29.08469 -28.95943 gain-vs-atomic+K 1.495879685377969 Fischer-vs-Hadamard-at-same-mu -0.0006542090781925671 upper-improvement-vs-atomic 4.438493480974973e-09
+centered local e-ph covariance upper 1 8 -88301/500000 -0.176602 strict True
