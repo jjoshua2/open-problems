@@ -53,6 +53,7 @@ files made with left-out integrals state no energy. The listed values are Hartre
 | 50 | ccpvdz | 2 | -0.551349 | -0.537652 | 13.7 |
 | 50 | ccpvdz | 2.8 | -0.529477 | -0.517770 | 11.7 |
 | 50 | ccpvdz | 3.6 | -0.510899 | -0.504679 | 6.2 |
+| 50 | ccpvtz | 1 | -0.397404 | -0.386718 | 10.7 |
 | 50 | ccpvtz | 1.2 | -0.482874 | -0.470052 | 12.8 |
 | 50 | ccpvtz | 1.4 | -0.526965 | -0.513887 | 13.1 |
 | 50 | ccpvtz | 1.6 | -0.546532 | -0.532957 | 13.6 |
