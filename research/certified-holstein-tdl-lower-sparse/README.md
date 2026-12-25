@@ -1,0 +1,3 @@
+# Strict all-phonon thermodynamic Holstein floors
+
+Half-filled spinless 1D, t=ω=1, g=.5 −0.7484438635; g=1.5 −1.502491; g=2 −2.198783 per site. Exact overlapping cluster occupation accounting, first-shell diagonal Q-tail and positive rational M-matrix proof; largest finite witness 210210 states certifies full infinite oscillator space. Independent clean replay and algebraic review passed. Reconstruct `cat qmbl_holstein_tdl_lower_sparse.tar.gz.part-* > qmbl_holstein_tdl_lower_sparse.tar.gz`, SHA256 7746c3384af182df324eb1784224a6700883f3332536ade35aff821881d7a91e. Root audit SHA256 5689899c0ec7e2e038eb8e269e5f20d69346e97fcb5be2ec85ab09a60c0c0f1e. Not accepted QMBL lower records; see dedicated thermodynamic registry.
