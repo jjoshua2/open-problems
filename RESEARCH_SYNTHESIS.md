@@ -325,3 +325,7 @@ Triangle-center graph motifs support exact SU2 invariant Casimir/projector affin
 ## Finite Kitaev: signed Walsh XOR reserve allocation
 
 [Exact proof and independent replay](research/certified-kitaev-xor-reserve-refinement/INDEPENDENT_AUDIT.md). A negative parity coefficient S=A xor B can be paid by two positive supports through x_S≤x_A+x_B; exact cumulative reserve allocation plus remaining union bound gives strictly stronger ground sector caps (98:12/36,242:24/100,cylinder:9/30). Same Hermite majorants, exact all-source physical projection, independent BFS/moment/dual-norm trial arithmetic; negative winding allowance preserved. One cylinder unconditional lower gain .010503353 raw, no other lower/finite-T/TDL or phase claim. Higher-degree and targeted-prefix nonwins retained.
+
+## Same-geometry lower secants and weighted plaquette constraints at square J1J2 .6
+
+[Exact proof and independent audit](research/certified-square-j1j2-j060-chord-projectors/INDEPENDENT_AUDIT.md). True ground-energy lower endpoint floors imply operator lower bounds; convex Hamiltonian midpoint transfers them without ground states being common or interpolating spectra. Credited strict SOS-W .55/.65 give a material +.021221879357/site on actual 64-spin .6; direct numerical reoptimization was worse. Exact state evaluation at new coupling distinct from this lower chord; separately weighted overlapping positive plaquette projectors establish p0≥.321867933145 and pD≤.468737493125 for all true-ground densities. No phase, TDL, or dominance inference.

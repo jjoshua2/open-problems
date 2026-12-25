@@ -7144,3 +7144,11 @@ All three strict finite lower improvements, unchanged instance count. Exact sign
 | Instance | Physical lower/site | QMBL raw total lower | Method | Status |
 |---|---:|---:|---|---|
 | Kitaev/honeycomb-6x6_72_PO_K1 | -55012960243/288000000000 | -55012960243/1000000000 | KITAEV-OPEN-FLUX-XOR | ready; exact-solution calibration, strict independently verified improvement; credited prior physical projection and Hermite trace |
+
+## Actual square64 periodic J1J2 .6 strict endpoint chord and local plaquette constraints
+
+[Proof and independent audit](research/certified-square-j1j2-j060-chord-projectors/INDEPENDENT_AUDIT.md). Same exact 8×8 unrestricted periodic spin-half Hamiltonian midpoint, previously independently strict .55 and .65 endpoint floors, no cross-sector transfer. One strict new floor, gain .021221879357/site; 13 sub-pico exclusions and 30 nonwins; direct SOS proposal worse and not certified. No new distinct instance.
+
+| Instance | Physical lower/site | QMBL raw total lower | Proof key | Status |
+|---|---|---|---|---|
+| J1J2/square_64_P_0.6 | -505089120643/1000000000000 S.S/site | -505089120643/3906250000 | SOS-W-STRICT-CHORD-J060 | ready; strict independently verified, credited Claude endpoint witnesses |
