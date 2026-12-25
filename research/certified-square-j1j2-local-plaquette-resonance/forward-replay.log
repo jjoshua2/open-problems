@@ -1,0 +1,12 @@
+geometric upper diag 500001/1000000
+geometric upper triplet 132951/200000
+1/2 diag upper 0.3053382078634563 prior U 0.31036734227369706 all126 pivots positive
+1/2 triplet lower 0.2259571483808603 prior U 0.21798199613339778 all126 pivots positive
+NN local simultaneous two-singlet matching average lower 0.23087734119043016
+13/25 diag upper 0.34091728188595605 prior U 0.3470262401773121 all126 pivots positive
+13/25 triplet lower 0.1618658060556465 prior U 0.14946042144026186 all126 pivots positive
+NN local simultaneous two-singlet matching average lower 0.19485425377820786
+11/20 diag upper 0.3889956738890929 prior U 0.39694277137912853 all126 pivots positive
+11/20 triplet lower 0.07814910693301998 prior U 0.0654346848029571 all126 pivots positive
+NN local simultaneous two-singlet matching average lower 0.14404671728026
+EXACT ALL ROWS MATCH
