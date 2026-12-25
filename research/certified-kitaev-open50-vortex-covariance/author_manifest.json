@@ -1,0 +1,18 @@
+{
+  "status": "author exact candidate, independent review pending",
+  "files": {
+    "exact": "04f38288470b5cda33044961bb4ea3d5a6730ae6",
+    "guard": "9f27fa98b5c5d4eb56c03753598e1ac417d4eccb",
+    "summary": "19acd67cd7d0f2acac1329fa0777c31d18e20bd9",
+    "screen": "6e2cce4e36f3fb913598253596ca79d0e35ad7e7",
+    "screen_log": "51b0df1e43f2fa20192a9c52663e450be6bf974b",
+    "data_1/200": "ae557058bf594cdc71c4e3337f86318f099a44f8",
+    "data_1/100": "82a24ead04288d4d063a444b6c7cd31e3114e015",
+    "data_1/50": "31209a55b5a8b80663f09c2685f6b68eb6b28772",
+    "data_1/20": "5571d733f4e189b87565138f64c79a00786bae23",
+    "data_1/10": "d063482000927c673e9ef406ec354f6f0fef59ad",
+    "summary_data": "8a135f460e5131a7e406baeac3c306b74a6b3150",
+    "proof": "4838f29b30b19aaf7a8463ca3a7fad899feb72d7"
+  },
+  "source": "266432042f2d5deefaf5c91b37e44c845b7e2f21"
+}

@@ -1,0 +1,7 @@
+GROUPS 16960 maxeps 3.9946379410054965e-06 limb object controls 64
+RESULT 1/200 c54e10707f349fe9fa50fc4c73b134a55c7e705b7c27a7729e16297d83de5fbf matches frozen True
+RESULT 1/100 f252f3efc9d2c1a8002abffa260a5a36a0db308ae18d372203107961a6f4986b matches frozen True
+RESULT 1/50 c5f41bd177452ac43c6cb554085d535794a1a671dc65187244ed9c3e5308a284 matches frozen True
+RESULT 1/20 919e57b248cccb93bb82894a778a984f463905bded3aace55f1ef1d8d077f842 matches frozen True
+RESULT 1/10 a0816be5e3763fbb563828d9dcf91874d5d1ec7e0383ba96ff61bb820b9062dc matches frozen True
+PASS full five exact rows including all integer masses
