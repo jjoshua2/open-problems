@@ -1,0 +1,9 @@
+1/10 individual 0.10615020824163159 joint 0.21230041648326317 strict True
+1/5 individual 0.1115927995114325 joint 0.223185599022865 strict True
+3/10 individual 0.12122075209853468 joint 0.23327921605187066 strict True
+9/20 individual 0.16636569388842185 joint 0.27719623008957633 strict True
+12/25 individual 0.18231654099217925 joint 0.28125 strict False
+1/2 individual 0.1968452960962257 joint 0.28125 strict False
+13/25 individual 0.21637200418051353 joint 0.28125 strict False
+11/20 individual 0.2510934893834705 joint 0.28125 strict False
+PASS all eight independent rational secants and strict grid root predecessors
