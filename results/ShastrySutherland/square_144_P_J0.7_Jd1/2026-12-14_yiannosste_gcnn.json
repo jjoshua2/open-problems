@@ -1,0 +1,68 @@
+{
+ "entry": "submissions/ShastrySutherland/square_144_P_J0.7_Jd1/2026-12-14_yiannosste_gcnn",
+ "instance_id": "ShastrySutherland/square_144_P_J0.7_Jd1",
+ "system": "GCNN with sign-rule prefactor (QMBL agent)",
+ "team": "yiannosste",
+ "ai_involvement": "ai",
+ "ai_model": "Claude Fable 5.2",
+ "harness": "Claude Code",
+ "energy_per_site": -0.38359354,
+ "sigma_per_site": 0.0000182,
+ "remeasured": {
+  "energy_per_site": -0.38359365328383344,
+  "sigma_per_site": 0.000019387378776221697,
+  "agreement_sigmas": 0.004
+ },
+ "measured": "2026-12-21",
+ "verifier": "op-verify 1 (qrec_verify v1.12)",
+ "target_at_measurement": {
+  "energy_per_site": -0.37627,
+  "sigma_per_site": null,
+  "method": "VMC",
+  "reference": "Chen & Liu, Deconfined gapless phases and criticalities in the Shastry-Sutherland antiferromagnet, Phys. Rev. B 113, 224440 (2026), doi:10.1103/hvlq-d179, arXiv:2503.20122"
+ },
+ "gap_at_measurement": -0.01946352353363281,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 2995068835,
+   "energy_per_site": -0.3836042679872239,
+   "sigma_per_site": 0.00002639351374623153,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 6406.252544568968,
+   "state_hash": "85aa431e377f90ec",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.12)"
+  },
+  {
+   "seed": 1365708687,
+   "energy_per_site": -0.3835812143459548,
+   "sigma_per_site": 0.000028571624199969603,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 6115.078841669019,
+   "state_hash": "85aa431e377f90ec",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.12)"
+  }
+ ],
+ "compute": {
+  "hardware": "1x NVIDIA A100 80GB (Azure NC24ads A100 v4, low priority), shared by up to four runs",
+  "gpu_hours": 4.6,
+  "cpu_core_hours": null,
+  "notes": "300 SR steps in 1.7 h of wall time on a GPU shared with other runs, and 2 verifier scores in 3.0 h"
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/Yiannosste/qmbl-agent/tree/f25de08d17a9d770e150d8626f558724a208b896",
+  "checkpoint": "https://github.com/Yiannosste/qmbl-agent/raw/f25de08d17a9d770e150d8626f558724a208b896/checkpoints/ShastrySutherland__square_144_P_J0.7_Jd1.msgpack",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/ShastrySutherland_square_144_P_J0.7_Jd1_2026-12-14_yiannosste_gcnn.msgpack",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/13"
+ }
+}

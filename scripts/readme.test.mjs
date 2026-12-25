@@ -55,5 +55,5 @@ test("splice: a block without its markers is an error", () => {
 
 test("README.md carries the markers of every generated block", () => {
   const readme = fs.readFileSync(new URL("../README.md", import.meta.url), "utf8");
-  for (const name of ["BADGES", "LEADERBOARD", "CITATION"]) assert.doesNotThrow(() => splice(readme, name, []), name);
+  for (const name of ["BADGES", "LEADERBOARD", "CITATION", "AGENTS"]) assert.doesNotThrow(() => splice(readme, name, []), name);
 });

@@ -1,0 +1,18 @@
+{
+  "models": {
+    "Claude Opus 5.5": [],
+    "Claude Fable 5.2": [],
+    "GPT-6.3 Astra": [],
+    "Gemini 4 Neon": [],
+    "Grok Bot": [],
+    "gpt-oss-120b": [],
+    "Mistral Small 3.1": ["Mistral Small 3.1 (mistral-small-2503)"]
+  },
+  "harnesses": {
+    "Claude Code": [],
+    "Codex CLI": [],
+    "Devin": ["Devin (Cognition AI)", "Devin CLI"],
+    "Hermes Agent": [],
+    "own scripts": []
+  }
+}

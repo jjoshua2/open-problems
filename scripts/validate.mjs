@@ -14,11 +14,13 @@
 import fs from "node:fs";
 import path from "node:path";
 import { loadQmbl, isSolved } from "./targets.mjs";
+import { loadAgents, KINDS } from "./agents.mjs";
 
 const ENTRY_DIR = /^(\d{4}-\d{2}-\d{2})_[a-z0-9]+(?:-[a-z0-9]+)*_[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const MAX_FILE_BYTES = 5 * 1024 * 1024; // checkpoints and samples live elsewhere, linked from metadata
 const LOG = name => name === "log.txt" || name.endsWith(".log");
 const LICENCE_FROM = "2026-12-11"; // state.licence is required from this entry date on
+const AGENT_NAMES_FROM = "2026-12-20"; // ai_model and harness as agents.json names them, from this entry date on
 
 // ---------------------------------------------------------------- plain YAML
 function scalar(raw, where) {
@@ -121,6 +123,7 @@ export function validate(root, qmbl) {
   const at = p => path.join(root, p);
   const schema = JSON.parse(fs.readFileSync(at("schema/metadata.schema.json"), "utf8"));
   const template = fs.readFileSync(at("template/README.md"), "utf8");
+  const agents = loadAgents(root);
 
   // submissions/<model>/<instance>/<entry>/<file>
   const entries = new Map();
@@ -165,8 +168,14 @@ export function validate(root, qmbl) {
       errors.push(`${where}/metadata.yaml: sigma_per_site is given, so sigma_method must say how it was estimated`);
     // Which AI model and which harness did the work, where an AI system did (2026-11-26): the arena
     // on qmbl.org filters by them.
+    // From 2026-12-20 each name exactly as agents.json names it (scripts/agents.mjs: the Arena ranks
+    // AI agents by them, so free text would split one agent into several rows); ai_model may list
+    // several, by commas. The other spellings in agents.json are for older entries only.
     if (meta.ai_involvement !== "human") for (const k of ["ai_model", "harness"])
       if (meta[k] == null) errors.push(`${where}/metadata.yaml: ai_involvement is ${meta.ai_involvement}, so ${k} must say which`);
+      else if (meta.date >= AGENT_NAMES_FROM)
+        for (const n of (k === "ai_model" ? String(meta[k]).split(",") : [String(meta[k])]).map(x => x.trim()))
+          if (!Object.hasOwn(agents?.[KINDS[k]] ?? {}, n)) errors.push(`${where}/metadata.yaml: ${k} "${n}" is not a name in agents.json; write it as named there, or add it to agents.json in this pull request`);
     // The state formats of the verifier (its README, "The state you submit"; 2026-10-15).
     const s = meta.state, fw = s.framework;
     const form = { flax: /\.py:/, torch: /\.py:/, jax: /\.py:/, python: /\.py:/, julia: /\.jl$/, c: /\.so$/ }[fw];

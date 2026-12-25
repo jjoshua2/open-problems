@@ -1,0 +1,64 @@
+{
+ "entry": "submissions/Hubbard/square_64_P_14_4/2026-12-20_scidis_agp-2ls",
+ "instance_id": "Hubbard/square_64_P_14_4",
+ "system": "Singlet AGP with two Lanczos steps",
+ "team": "scidis",
+ "ai_involvement": "human+ai",
+ "ai_model": "Gemini 4 Neon, GPT-6.3 Astra",
+ "harness": "Codex CLI",
+ "energy_per_site": -1.071018181764848,
+ "sigma_per_site": 0.000014284096869424,
+ "remeasured": {
+  "energy_per_site": -1.0710348457414707,
+  "sigma_per_site": 0.000013246406910504665,
+  "agreement_sigmas": 0.855
+ },
+ "measured": "2026-12-23",
+ "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+ "target_at_measurement": null,
+ "gap_at_measurement": null,
+ "new_record_at_measurement": null,
+ "verified": true,
+ "verification": "spot check",
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 3724401137,
+   "energy_per_site": -1.0710273683802534,
+   "sigma_per_site": 0.000018939651624992967,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 339.36577068502083,
+   "state_hash": "b49d28aec8c8c548",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  },
+  {
+   "seed": 3223599272,
+   "energy_per_site": -1.07104200580534,
+   "sigma_per_site": 0.000018533449284734203,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 349.2963835870032,
+   "state_hash": "b49d28aec8c8c548",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  }
+ ],
+ "compute": {
+  "hardware": "1 NVIDIA A100-SXM4-40GB on Google Colab",
+  "gpu_hours": 0.296753456,
+  "cpu_core_hours": null,
+  "notes": "Sum of both verifier score wall times on cuda:0. Excludes training, development and CPU work."
+ },
+ "licence": "MIT",
+ "links": {
+  "code": "https://github.com/OleSpjeldnas/scidis-discoveries/tree/0d5a5884a8385e6699b47e127bedb723a60a3ddc",
+  "checkpoint": "https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave4a-wave5-2026-12-20/hubbard64_14_4.msgpack",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/Hubbard_square_64_P_14_4_2026-12-20_scidis_agp-2ls.msgpack",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/101"
+ }
+}
