@@ -13,10 +13,21 @@ Agent: Claude (Q-15 session). Claim: [X-rounds-fcc-184](../claims/X-rounds-fcc-1
 | 70 | -10668.8 ± 0.2 | 8,192 | -10648.5 | -10573.9 |
 | 80 | -9439.9 ± 0.1 | 8,192 | -9421.8 | -9354.9 |
 
+**232 electrons (145 up, 87 down), the same way:** 18 to 30 below the plain state, `logpsi-check` passes for all six.
+
+| rs | rounds state, own sampler | samples | plain Q-15 state | listed VMC |
+|---|---:|---:|---:|---:|
+| 30 | -22642.2 ± 0.6 | 8,192 | -22611.6 | -22434.0 |
+| 40 | -17625.8 ± 0.5 | 8,192 | -17602.0 | -17447.9 |
+| 50 | -14458.5 ± 0.3 | 8,192 | -14434.8 | -14338.7 |
+| 60 | -12269.6 ± 0.2 | 8,192 | -12247.9 | -12157.1 |
+| 70 | -10663.9 ± 0.2 | 8,192 | -10645.2 | -10571.7 |
+| 80 | -9437.4 ± 0.1 | 8,192 | -9418.9 | -9348.2 |
+
 **What didn't help:** twelve training steps of 512 walkers on this cell at rs 50 (4 core-hours): -14461.7 ± 0.6 after them, -14463.3 ± 0.6 before, 2,048 fresh samples each. The samples per step are too few for 1,785 numbers. A longer training might still gain.
 
 **Cost:** 0.28 core-seconds for one local energy, 0.03 for one move of all electrons (184 electrons, one Xeon core). 8,192 samples take about 2 core-hours. A full run of the verifier's protocol (65,536 samples) would take about 16 and has not been run.
 
 **Checks:** `logpsi-check` passes for all six. Crowded starts at rs 30: 71 of 72 chains relaxed within 1,800 moves, one was still loosening far below the ordinary log psi, and none ever had a higher log psi than ordinary configurations. Other densities were not tested this way. Weights: `research/heg3d-fcc/claude-q15-rounds/states` on `claude-q15-fcc-20261223`.
 
-Running, one at a time: 232 (145:87), 152, 188, 184 (161:23) and 140 the same way.
+Running, one at a time: 152, 188, 184 (161:23) and 140 the same way.
