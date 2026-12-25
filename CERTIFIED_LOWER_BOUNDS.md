@@ -6952,3 +6952,16 @@ All sixteen original conditional PQGT lower proofs (original Claude source and w
 | Hchain/chain_6_O_R10_none | -3102792626887/6000000000000 Ha/e | -3102792626887/1000000000000 | HCHAIN-DISJOINT-CUSP-R10 | ready, original continuum lower; independently audited and root replay |
 | Hchain/chain_8_O_R10_none | -4136989677641/8000000000000 Ha/e | -4136989677641/1000000000000 | HCHAIN-DISJOINT-CUSP-R10 | ready, original continuum lower; independently audited and root replay |
 | Hchain/chain_10_O_R10_none | -1292796682099/2500000000000 Ha/e | -1292796682099/250000000000 | HCHAIN-DISJOINT-CUSP-R10 | ready, original continuum lower; independently audited and root replay |
+
+
+### Five exact continuum stretched-hydrogen lower bounds at R=15 (2026-12-25 UTC)
+
+[Exact compact-charge disjoint cusp/convexity/Bernstein proof, independent audit and fresh root replay](https://github.com/jjoshua2/open-problems/tree/42f6b424dcc4f9c559a483bfca4248bbf85b8f0a/research/certified-hchain-disjoint-cusp-r15). Actual open neutral continuum H2/H4/H6/H8/H10, R=15 Bohr. All five improve previous floors by 0.185656–0.928418 Ha total, closing about 97% of previous gap to neutral-separated-atom reference. Fixed-R positive binding established for H4 via prior upper, for H6 via [new research-only deterministic upper](https://github.com/jjoshua2/open-problems/tree/42f6b424dcc4f9c559a483bfca4248bbf85b8f0a/research/certified-hchain-dispersion6-r15) (above pending central, not submitted), and H2 via [explicit universal trial proving positive neutral binding for every R≥10](https://github.com/jjoshua2/open-problems/tree/42f6b424dcc4f9c559a483bfca4248bbf85b8f0a/research/certified-h2-universal-dispersion): D(R)≥(2997570/500003)R^-6, with R15 upper −1.000000526696717 Ha; no claim of true C6, exact dissociation energy or equilibrium. Closer-spacing and scalar heteronuclear nonwins retained.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_2_O_R15_none | -1005638162751/2000000000000 Ha/e | -1005638162751/1000000000000 | HCHAIN-DISJOINT-CUSP-R15 | ready, original continuum lower; independently audited and root replay |
+| Hchain/chain_4_O_R15_none | -1005620773537/2000000000000 Ha/e | -1005620773537/500000000000 | HCHAIN-DISJOINT-CUSP-R15 | ready, original continuum lower; independently audited and root replay |
+| Hchain/chain_6_O_R15_none | -1508422465699/3000000000000 Ha/e | -1508422465699/500000000000 | HCHAIN-DISJOINT-CUSP-R15 | ready, original continuum lower; independently audited and root replay |
+| Hchain/chain_8_O_R15_none | -2011224157861/4000000000000 Ha/e | -2011224157861/500000000000 | HCHAIN-DISJOINT-CUSP-R15 | ready, original continuum lower; independently audited and root replay |
+| Hchain/chain_10_O_R15_none | -1005610340009/2000000000000 Ha/e | -1005610340009/200000000000 | HCHAIN-DISJOINT-CUSP-R15 | ready, original continuum lower; independently audited and root replay |
