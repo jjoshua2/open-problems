@@ -1,0 +1,14 @@
+literal opposite-sublattice star triangles 3 3 -1 27 9
+literal opposite-sublattice star triangles 3 3 1 27 9
+512 direct integer columns, swap versus triangle Gram PASS
+literal opposite-sublattice star triangles 4 5 -1 60 20
+literal opposite-sublattice star triangles 4 5 1 60 20
+literal opposite-sublattice star triangles 6 6 -1 108 36
+literal opposite-sublattice star triangles 6 6 1 108 36
+literal opposite-sublattice star triangles 12 12 -1 432 144
+literal opposite-sublattice star triangles 12 12 1 432 144
+six-spin independent integer Casimir selection all sites Z,+,- PASS
+1/4 -26669997/62500000 13950493/31250000 194616254943049/976562500000000 49524370056951/244140625000000
+3/10 -416295983/1000000000 587641717/1350000000 345322787558708089/1822500000000000000 110302212441291911/455625000000000000
+3/10 -417390351/1000000000 195515783/450000000 38226421402103089/202500000000000000 12398578597896911/50625000000000000
+PASS rational cap and negative control

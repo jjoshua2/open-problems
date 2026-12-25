@@ -1,0 +1,16 @@
+archive da6fde211b4efd806546e5a661f9310f5677d79d5415bbfffb34d8b59c0fc654
+adjacency 3 3 A+3I=B^TB, each site degree6
+adjacency 4 5 A+3I=B^TB, each site degree6
+adjacency 6 6 A+3I=B^TB, each site degree6
+adjacency 12 12 A+3I=B^TB, each site degree6
+PASS exact all ten magnetization-sector spin-defect identities on triangular 3x3
+actual honeycomb 3 3 NN degree3 same-sublattice degree6
+actual honeycomb 4 5 NN degree3 same-sublattice degree6
+actual honeycomb 6 6 NN degree3 same-sublattice degree6
+actual honeycomb 12 12 NN degree3 same-sublattice degree6
+PASS exact 4-spin selection sanity, scalar Casimir eigenvalues 0,4,12
+1/4 prior audited upper t 0.446415776 macro squared cap 0.19928704506168218 improvement 0.2028518197532713
+3/10 prior audited upper t 0.43529016074074073 macro squared cap 0.1894775240376999 improvement 0.24208990384920034
+3/10 new upper dependency t 0.43447951777777777 macro squared cap 0.1887724513684103 improvement 0.24491019452635873
+ROWS exact match
+PASS all exact geometry and spin-defect checks, source and rational caps
