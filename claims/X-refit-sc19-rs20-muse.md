@@ -2,7 +2,7 @@
 item: X-refit-sc19-rs20-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-25T01:15Z
 branch: muse-heg3d-sc19-rs20-20261224
 ---
@@ -23,3 +23,5 @@ search replicated.
 **Success:** fresh direct >3 combined SE below listed variational, gates pass,
 submit own PR CI pass. **Inconclusive:** inside bars/below gate.
 **Failed:** resolved above listed. **Unresolved:** blocked.
+
+**Done:** PR #405, E=-32247.09+-7.87 uHa/e, margin 236.14 below listed variational. See log/2026-12-24-X-refit-sc19-rs20-muse.md.
