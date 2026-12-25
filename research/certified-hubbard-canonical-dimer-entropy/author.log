@@ -1,0 +1,4 @@
+full Fock CAR 16x16, all nine (up,down) characteristic polynomials in 3 orders PASS; zero hopping and eta0 generating controls PASS
+literal multivariate fixed species trace PASS all16 sectors (3-site one dimer + monomer, commuting limits)
+
+All1001 frozen z exact reference rederive matches prior. Full selected candidate rows: 154 old GT/charge/density comparator variants byte-identical; positive T counts {"total":132,"P_lower":114,"d_upper":48,"d_lower":27,"signed_mixed_lower_times_sqrt2":64,"positiveMixed":69,"positiveP":118,"Pnonwins":18,"rescuedMixed":0}. T0 all variants equal. No new energy.

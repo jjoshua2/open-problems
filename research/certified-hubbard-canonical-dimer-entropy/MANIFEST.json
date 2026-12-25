@@ -1,0 +1,36 @@
+{
+  "format": "exact multivariate fixed-sector cluster-cover Hubbard dimer reference v1",
+  "files": {
+    "exact": "a963167bcee81efba7d3ea92a80611e064b6bca1",
+    "multivariate_car": "5cb78ea7fa761b4305098d037280630310c2b93a",
+    "reference_table": "514becbef5ed1d57918e79829ad95b517159493f",
+    "numeric_proposal": "2a4e835f8e9dd3ef3f9597f31ddb4c5b1fd6bd61",
+    "readme": "b9ceca61c01fda84b77a2a6349a3ebad7bec80e1",
+    "source": "9ca1dea706b588a8ce68a16f83257b7c12493480",
+    "log": "780303736ee143047d1d6d451c7577a075b1c18f",
+    "rows_0": "f37ba718c9c5c9887d2355f7fda6476d270454fa",
+    "rows_1-100": "cc010a506da1bb346f3fe19a45c5465f65c2eab0",
+    "rows_1-40": "68000b75c2de677c51639714b39cd957e654b1d1",
+    "rows_1-20": "3432411f3558511c9b1ce4e2dcec2bf59d3a523a",
+    "rows_1-10": "060d56c764b8f316aea154c38c4a3657d0602154",
+    "rows_1-5": "d659b4181b1b6598c63e9851fddb33e68897d475",
+    "rows_1-2": "58b8545367b9223bbe784ae23d30844281c46fd0"
+  },
+  "prior_thermal_manifest": "4dbec586027c0de0af1c5b802d0c74ebdbb1c12c",
+  "old_TDL": "2f3d4ce10fdf22b4adce46c853ddfce0f8dd0d38",
+  "fresh_TDL": "994e9fbc042dcc250382168e9d463af7bcc9067e",
+  "old_Hubbard_rows_unchanged": true,
+  "final_no_float_replay_byte_equivalent": true,
+  "counts": {
+    "total": 132,
+    "P_lower": 114,
+    "d_upper": 48,
+    "d_lower": 27,
+    "signed_mixed_lower_times_sqrt2": 64,
+    "positiveMixed": 69,
+    "positiveP": 118,
+    "Pnonwins": 18,
+    "rescuedMixed": 0
+  },
+  "scope": "actual square TDL22×6 positive T and22 T0 checks; all previous GT rows match; 114 P refinements,48 D upper,27 D lower,64 mixed, no new positive class, no phase"
+}

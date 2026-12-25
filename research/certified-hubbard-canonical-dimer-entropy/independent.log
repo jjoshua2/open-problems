@@ -1,0 +1,8 @@
+PASS alternate directed rational log/cosh/sqrt all1001 references.
+PASS all132 affine envelope exact breakpoints and interval test 3398.
+PASS literal four matching cover L=4,10,20,40,80,120.
+PASS full CAR 16x16 all9 sectors 3 mode orders and 3-site canonical fixed-species trace.
+PASS exact reference table sorted compact canonical JSON SHA256 eb9f308ce7dd88f924b70fce5aa59875ded5594c35132883529575a688b319f1.
+PASS full frozen normal Python exact.py replay all154 rows SHA256 71e04f19664a92c2be10ab9e98969a40813280a74a915b5cb0738707320123c2 (compact ordered JSON plus newline).
+PASS all154 previous GT rows byte-equivalent modulo canonical_reference added field.
+PASS counts 114 P,48 Dupper,27 Dlower,64 mixed strict; 69 positive mixed, no new positivity, 118 strict P vs own D-only, all actual P lower <0, T0 equal.
