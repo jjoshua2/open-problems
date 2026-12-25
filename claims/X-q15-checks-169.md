@@ -13,3 +13,5 @@ branch: claude-q15-checks-20261224
 **If this retries something in FAILED.md or OVERTAKEN.md:** Not a retry.
 
 **2026-12-25 13:37 UTC, paused:** rs 50 has both runs sampled (they differ by 3.1 combined errors, an extra sample is part done), rs 70 has one passed run, the other four rows are not started. The runs go on from their checkpoints around Dec 29.
+
+**2026-12-25, still paused:** rs 50 is finished and passes, see [the log](../log/2026-12-25-X-q15-checks-169-CLAUDE.md). rs 30, 40, 60, 70 and 80 go on around Dec 29.
