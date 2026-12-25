@@ -1,0 +1,15 @@
+[
+  {
+    "instance": "QDot2D/harmonic_6_O_3_3_w100",
+    "physical_lower_exact": "1100",
+    "storage_total_lower_exact": "1100",
+    "storage_per_physical_factor": "1",
+    "previous_physical_lower_exact": "1093657838667/1000000000",
+    "gain_exact": "6342161333/1000000000",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "source_blob": "0fbd021258afdc873e9f9d4df87c49328f60b9d6",
+    "conservative_omega": "999999999999/10000000000",
+    "proof": "exact closed-shell hyperangular spin beta moments, common slope variance reduction, angular Schur, 128 rational Hermite/Bernstein radial cells both parity sectors and tail",
+    "status": "ready, independent exact replay"
+  }
+]
