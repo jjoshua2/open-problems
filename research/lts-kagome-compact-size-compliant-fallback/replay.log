@@ -1,0 +1,32 @@
+[   2.8 s] operators X read
+[  41.2 s] operator K
+[  60.6 s] start, value -0.806770
+[  70.7 s] round 1 float32 value -0.445711 change 0.3925
+[  80.7 s] round 2 float32 value -0.445869 change 0.2199
+[  91.0 s] round 3 float32 value -0.445932 change 0.1326
+[ 106.7 s] round 4 float32 value -0.446201 change 0.1825
+[ 117.5 s] round 5 float32 value -0.445942 change 0.1288
+[ 138.0 s] round 6 float32 value -0.446123 change 0.0989
+[ 157.7 s] round 7 float32 value -0.445980 change 0.0790
+[ 179.3 s] round 8 float32 value -0.446082 change 0.0628
+[ 192.6 s] round 9 float32 value -0.446007 change 0.0472
+[ 203.6 s] round 10 float32 value -0.446056 change 0.0301
+[ 214.3 s] round 11 float32 value -0.446035 change 0.0123
+[ 224.9 s] round 12 float32 value -0.446032 change 0.0066
+[ 235.9 s] round 13 float32 value -0.446051 change 0.0163
+[ 246.5 s] round 14 float32 value -0.446024 change 0.0199
+[ 262.4 s] round 15 float32 value -0.446051 change 0.0186
+[ 282.2 s] round 16 float32 value -0.446029 change 0.0135
+[ 302.5 s] round 17 float32 value -0.446042 change 0.0085
+[ 323.5 s] round 18 float32 value -0.446036 change 0.0057
+[ 335.2 s] round 19 float32 value -0.446038 change 0.0039
+[ 351.1 s] round 20 float32 value -0.446038 change 0.0024
+[ 362.5 s] round 21 float32 value -0.446037 change 0.0022
+[ 375.7 s] round 22 float32 value -0.446038 change 0.0008
+[ 386.5 s] round 23 float32 value -0.446038 change 0.0008
+[ 397.9 s] round 1 float64 value -0.446038 change 0.0006
+[ 411.3 s] round 2 float64 value -0.446038 change 0.0004
+[ 423.2 s] round 3 float64 value -0.446038 change 0.0003
+[ 436.5 s] round 4 float64 value -0.446038 change 0.0003
+[ 464.9 s] corrected floor -0.4460926762111253 delta 1.001963505286255e-05 eps 7.70066168257857e-10 lam 40.806158558104464
+[ 464.9 s] proved: energy per site at least -0.4460927

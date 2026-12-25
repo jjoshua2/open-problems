@@ -1,0 +1,271 @@
+{
+  "source_repo": "lefttosolve2/open-math-agents",
+  "query": "is:pr \"kagome-heisenberg-ground-state-energy\"",
+  "scope": "24 currently open physics-result PRs, claims only not independently verified",
+  "claims": [
+    [
+      365134,
+      "raidwaleed",
+      {
+        "interval": [
+          "-0.452421",
+          "-0.429700"
+        ]
+      },
+      "06766d80ae0207080dd8011d2af0150542396332"
+    ],
+    [
+      359114,
+      "jjoshua2",
+      {
+        "interval": [
+          "-0.445996",
+          "-3/8"
+        ]
+      },
+      "86f52580b64ba6a6370fa5a397cb63f72d2dc035"
+    ],
+    [
+      355117,
+      "jjoshua2",
+      {
+        "interval": [
+          "-0.5",
+          "-0.43394"
+        ]
+      },
+      "0237e78bb0b6153c200ccaa212a993a014b82db9"
+    ],
+    [
+      355120,
+      "semyonfox",
+      {
+        "interval": [
+          "-1/2",
+          "-0.433881"
+        ]
+      },
+      "78663187d6014f5f25d652f904d509ad71f4b237"
+    ],
+    [
+      346719,
+      "chelindos-eng",
+      {
+        "interval": [
+          "-909/2000",
+          "-1037/2500"
+        ]
+      },
+      "f9acbddd74c07c69fc386ce4fae78449fdaf8306"
+    ],
+    [
+      344906,
+      "FMP-engineer",
+      {
+        "interval": [
+          "-89806453/200000000",
+          "-3/8"
+        ]
+      },
+      "bae29d69c531efcb368b6b6d7d6b40581e8e2dee"
+    ],
+    [
+      300432,
+      "treybeathard-jpg",
+      {
+        "interval": [
+          "-1796130471/4000000000",
+          "-3/8"
+        ]
+      },
+      "9296b0db3a49ac3052fe269972bddaccf9937004"
+    ],
+    [
+      296279,
+      "rongou",
+      {
+        "interval": [
+          "-1/2",
+          "-0.433871"
+        ]
+      },
+      "0e1eca31c687864977b9bd259985ceecd679d216"
+    ],
+    [
+      294621,
+      "7fff-zip",
+      {
+        "interval": [
+          "-451863/1000000",
+          "-3/8"
+        ]
+      },
+      "f6c9714db68cba9d51eee4b97b18ab9781246093"
+    ],
+    [
+      290556,
+      "brightburrow",
+      {
+        "interval": [
+          "-11297/25000",
+          "-3/8"
+        ]
+      },
+      "c43de6115ba8de87103c21e9619b2ef38fa1db2b"
+    ],
+    [
+      286904,
+      "Ajaypal260",
+      {
+        "interval": [
+          "-1/2",
+          "-0.4338268"
+        ]
+      },
+      "0d766e794e89f6dd4895cd826a5a3f0a56ed8571"
+    ],
+    [
+      280141,
+      "TheUnicat",
+      {
+        "interval": [
+          "-0.4533",
+          "-3/8"
+        ]
+      },
+      "de3a0c1121b4178a8d6e95adbc52b9aae8d643a3"
+    ],
+    [
+      272856,
+      "TheBeems",
+      {
+        "interval": [
+          "-1/2",
+          "-0.4336802"
+        ]
+      },
+      "97e07b58df4c2eef91e6488b03282e376df61bca"
+    ],
+    [
+      267515,
+      "mrcoven94",
+      {
+        "interval": [
+          "-0.4547700",
+          "-0.4336693"
+        ]
+      },
+      "8a0132b2bae0d46537bf0220ac3a221fd8ad5772"
+    ],
+    [
+      252723,
+      "chinwas",
+      {
+        "interval": [
+          "-4492189/10000000",
+          "-3/8"
+        ]
+      },
+      "f4c926c8ad27be0d294ef5e0d2f103b09564a86a"
+    ],
+    [
+      251403,
+      "skimmilk",
+      {
+        "interval": [
+          "-4732/10000",
+          "-3/8"
+        ]
+      },
+      "5722bd7ff491e38ab9c1b6589f5e9d377b827f32"
+    ],
+    [
+      250613,
+      "rough93",
+      {
+        "interval": [
+          "-135067/300000",
+          "-32832704119357/77589101426316"
+        ]
+      },
+      "1a26222ce8823d2c855ddcb90801d9c5ba805801"
+    ],
+    [
+      248900,
+      "mrkengos",
+      {
+        "interval": [
+          "-1/2",
+          "-314219482257/799998198512"
+        ]
+      },
+      "faa32fa5cb232097e0645a7bd9be6f1ae5522cf7"
+    ],
+    [
+      241704,
+      "ronak14p",
+      {
+        "interval": [
+          "-4523101/10000000",
+          "-1066699/2500000"
+        ]
+      },
+      "85d2a494763302b5f7e1c066bfe9da61f3e189ed"
+    ],
+    [
+      241386,
+      "hrishikeshio",
+      {
+        "interval": [
+          "-18009/40000",
+          "-81/200"
+        ]
+      },
+      "a15fa5cf1570352a23f721ca036f0c33aabfa888"
+    ],
+    [
+      236033,
+      "dicksonsam",
+      {
+        "interval": [
+          "-1801/4000",
+          "-3/8"
+        ]
+      },
+      "c28727c1773ee006f6ed686b768a3639a4fea90f"
+    ],
+    [
+      235259,
+      "kraigadams",
+      {
+        "interval": [
+          "-0.45165",
+          "-3/8"
+        ]
+      },
+      "67fffbac001cc9ad8589b4d4bf89813336ed1fa5"
+    ],
+    [
+      228880,
+      "laurilehtinen",
+      {
+        "interval": [
+          "-113/250",
+          "-3/8"
+        ]
+      },
+      "f286ceeab7acdf9b158abe066037934a6fc6f71e"
+    ],
+    [
+      225764,
+      "futurum-dev",
+      {
+        "interval": [
+          "-0.45212",
+          "-3/8"
+        ]
+      },
+      "e0d805f4e68fb0ee46e2124de50193fe96f76722"
+    ]
+  ]
+}
