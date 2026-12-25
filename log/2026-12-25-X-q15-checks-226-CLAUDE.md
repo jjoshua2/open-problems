@@ -6,7 +6,7 @@ system: fcc cell at the Gamma point, 226 electrons (balanced), rs 30, 40, 60, 70
 outcome: helped
 evidence: own sampling
 branch: claude-q15-checks-20261224
-commit: 329d1f7d5f86abb8ebd2e26c68542c8dc612b383
+commit: b77f6f88419f15aa206b70e81ae89740ec3b7f67
 pr:
 ---
 
