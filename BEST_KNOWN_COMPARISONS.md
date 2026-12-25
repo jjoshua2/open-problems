@@ -274,3 +274,8 @@ All 69 square and four triangular existing finite HEG2D floors strengthened, twi
 ## 3:3:2 rectangular finite HEG (Dec 25 UTC)
 
 [12 rigorous exact-witness lower bounds](https://github.com/jjoshua2/open-problems/tree/671787395bf5b31d6e9c5578bd9755f09cb58c33/research/certified-heg3d-rect36) all improve elementary finite floor, exact reciprocal geometry and swapped-axis replay agree. rs5 +0.018822 Ha/e and rs87 +0.00019365. No phase claim or stronger published matching rigorous lower identified in bounded check. Registry a2ab4a56c7b716070ce0368e6ad403166bfc8314, 929 distinct / 2285 history.
+
+
+## Open continuum Hchain and finite Gaussian subspaces (Dec 25 UTC)
+
+[46 independent geometry proofs, 168 source-specific transfers](https://github.com/jjoshua2/open-problems/tree/f3c30f3c7bde883c7b901d8f86d7b8d50c389f63/research/certified-hchain-continuum-transfer). Compact Coulomb smear and full continuum Barta floor, identical integer-fixed replay on every geometry. 46 full continuum, 122 finite basis inherited bounds; no claim of 168 independent computations. All improve elementary united-atom Pauli floor. At H102 R1.8 −1.169328 vs listed −0.565377; H2 R15 −0.595647 vs listed −0.50000021. No claim of defeating strong published small molecule or finite-basis lower bounds, nor chemically accurate or infinite-lattice result. Registry c02b29dbb4b4c06fec39c7e86719d2f4da83d0bc: 1097 distinct / 2611 proof histories.
