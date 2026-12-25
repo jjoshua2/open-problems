@@ -1,0 +1,29 @@
+# Independent exhaustive periodic Kitaev physical projection and flux audit — PASS
+
+Frozen author derivation40519b4b856dc69a4aa028e586cdce93dba7852e, core exact e37dc1e240de9227c40ddfb68dab9452cd9ed0c2, signs ce7315559abe467a7d723950911caeb0264b432a, Fig1 geometry9246792400571379214e2e8cbe4e40d054d4f523, exact high precision refinement9d225acfbc2b21624238f1cb1dfabf21540035d3/log21fb16f3e110bb6835d183924d5c3d0d5230e1f3. Complete fresh author core all three and refine (byte identical log) passed. Actual seven source files live+pin all14 exact byte/SHA readback, periodic cases only audited here. Model K=-1, J=Gamma=0, physical S=σ/2, QMBL raw Pauli TOTAL factor4 over physical total, 4N over physical/site. Three actual periodic sources: honeycomb-3x4_24_P_K-1 b42a0bb7eb48e92fc933a87725505d604d0f6776; honeycomb-4x4_32_P_K-1 3e1383217f62c78691212c2e4d79d5219d3bcb2f; honeycomb-hex24_24_P_K-1 ba50e288afd8d18e956873a3d472b2d5419b5f49. Primary Kurita et al arXiv1411.5198v2 Fig1(a,b) p5 literally reviewed color figure and Table I; hex24 all36 colored edges independently transcribed/equal to author's graph and colored BFS bijection to det12 quotient basis (2,2),(-2,4). Table ED numbers doubled to raw total but only printed decimal calibration, not proof input or contradiction of narrow enclosure. Credit Kitaev exact Majorana construction and Pedrocchi–Chesi–Loss 1105.4573 / Zschocke–Vojta 1502.03063 physical parity, finite exact audit not novelty.
+
+Independent Clifford bit-mask checker: D_i²=1, Pauli algebra on D_i=+ (σxσy=iσz D_i), all σAσB=−u i cAcB, D_i commutes actual physical bond and flips precisely incident u, all physical missing-color plaquette W D_plaquette=∏u, exact product D_all=sign ∏u∏p_i where 4n pairs i^(4n)=1. For A-first/B-second site ordering and independent bond list signs -1,+1,+1 (3x4,4x4,hex). On connected graph nontrivial proper subset D flips some edge u; fixed-u eigenstates orthogonal to its image, so P_phys norm²=2^{-2n}(1+d_all), nonzero only physical global parity (all D commute H and projector). Every extended eigenstate basis decomposed into commuting u and H; projection spans physical eigenspaces, so no missing states. At fixed u raw K=-1 H=+i cA B cB, orthogonal SVD yields s_i p'_i, unconstrained vacuum p'=-1. Product p=det(U)det(V)(-1)^n=sgn det B*(-1)^n when nonsingular; physical target sign*prod u. Minimum parity mismatch cost2s_min. For det0 choose zero mode sign freely, no cost. This uses actual source sign; independent 2×2 full spin spectrum (256 eigenvalues) agrees projected Majorana enumeration both signs to <3e-14 (numeric calibration, not proof). Distinct gauges related by signs, BFS tree fix unique up to residual all-site sign, n+1 independent chord bits.
+
+All-gauge independent alternate: separate geometry ordering and BFS tree compared to author's DSU, exact face GF2 rank n−1, each edge two plaquette incidences, every even flux assignment counted exactly four Wilson classes, total 8192/131072/8192. All nonzero flux sectors rigorous trace norm upper (unprojected, cannot understate physical minimizer) via alternative integer rank factor normalization: Dv=2^20, Ds=2^16, exact product residual scale, outward Frobenius*sqrt(n) nuclear bound, Gram row max implies ||U|| ||V||≤1+δu+δv, use singular-value sum times this operator product bound (not author's rank-one norm sum). Explicit int64 overflow guards and corrected integer sqrt; independent exact arbitrary rational charpoly roots for BBᵀ for all four flux-free classes per instance, root intervals eps10^-25 and directed sqrt scale2^48, exact determinant and parity costs. All physical zero flux energy intervals contained in author's high-precision intervals. Independent alternate exact zero flux raw total:
+3x4 [-1343464957244897/70368744177664,-2686929914489791/140737488355328],
+4x4 [-884119034485891/35184372088832,-1768238068971779/70368744177664],
+hex24 [-2682061539110821/140737488355328,-83814423097213/4398046511104].
+Independent certified vortex gaps .2694615232/.0068001698/.1335941916, positive including tiny 4x4. Original core exhaustive stronger selected vortex upper exact 2467077/131072,6585401/262144,4960717/262144 confirmed by fresh replay. Author highprecision conservative gap minima .2694815/.0068631/.1335598 verified from exact fractions. Independent gauge tree mapping zero-flux masks (author labels): 3x4 survivors mask8160 only; 4x4 31881/98953/130560 survive, 0 excluded; hex24 3857/4177/8000 survive, 0 excluded. Wilson labels linked exactly by gauge transformation. No claim exact physical topological degeneracy, spin excitation gap or thermodynamic flux gap; only finite all-vortex exclusions and possible ground Wilson classes. No open/cylindrical conclusions in this packet.
+
+Author conservative raw total intervals to register:
+3x4 [−19.091785323,−19.091785321];
+4x4 [−25.128174301,−25.128174299];
+hex24 [−19.057193435,−19.057193434].
+Each physical total /4, physical per site /(4N), same for vortex-sector gap. Prior literature exact solution printed rounded; these are strict certificates, not a new exact solution priority. All arithmetic/review artifacts below. No public issues pending category decision.
+kitaev_parity_alt e1b22d26f90cb30823c78a393b6cb4669bffccbd
+kitaev_parity_altlog 7c87f0d085960070f04bdb2e029a1f9bc33fe55d
+kitaev_alt_all e8641677aed32d1072979923e4ac6d2582dbe0fe
+kitaev_alt_alllog 15f939dd13e8698abea46a34f4d6b93d9152e970
+kitaev_wilson_fig 4edfd1cc1c52c700560ea91d604112bc0f5378ec
+kitaev_wilson_figlog 55ccd69403c359bf9db5e9b7df64217ef85a0255
+kitaev_clifford_alt cdbd8f6a6ec31fe0828b83b052473040892f62e4
+kitaev_clifford_altlog 8f8b138bf09a0565072eb2f86c5f95223c1949e8
+kitaev_replaylog 4f8c3c2ce984ceeaba62307b5a3f54bb82d6d2d0
+kitaev_refine_replaylog 21fb16f3e110bb6835d183924d5c3d0d5230e1f3
+kitaev_sign_replaylog 364bca32b5f809aac871426137a8256ef4f9d59d
+source_readback 2bc0ae38b397c673ecf0ce512eb8cb7b40aeaef3

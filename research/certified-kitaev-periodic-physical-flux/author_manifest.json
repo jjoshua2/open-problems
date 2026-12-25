@@ -1,0 +1,48 @@
+{
+  "title": "Periodic Kitaev exhaustive physical flux certificate",
+  "files": {
+    "certify.py": "e37dc1e240de9227c40ddfb68dab9452cd9ed0c2",
+    "majorana-signs.py": "ce7315559abe467a7d723950911caeb0264b432a",
+    "figure-hex24.py": "9246792400571379214e2e8cbe4e40d054d4f523",
+    "screen.py": "4e3bf4a2a109334c3420b02017ce45a1412fd2e1",
+    "source-pins.json": "3a310f376111070c61a7194848b95f943580a2f7",
+    "refine-fluxfree.py": "9d225acfbc2b21624238f1cb1dfabf21540035d3",
+    "refine.log": "21fb16f3e110bb6835d183924d5c3d0d5230e1f3",
+    "proof.md": "40519b4b856dc69a4aa028e586cdce93dba7852e"
+  },
+  "source_pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "raw_claims": [
+    {
+      "id": "Kitaev/honeycomb-3x4_24_P_K-1",
+      "lower": "-19.091785323",
+      "upper": "-19.091785321",
+      "vortex_gap": "0.2694815",
+      "surviving_masks": [
+        8160
+      ]
+    },
+    {
+      "id": "Kitaev/honeycomb-4x4_32_P_K-1",
+      "lower": "-25.128174301",
+      "upper": "-25.128174299",
+      "vortex_gap": "0.0068631",
+      "surviving_masks": [
+        31881,
+        98953,
+        130560
+      ]
+    },
+    {
+      "id": "Kitaev/honeycomb-hex24_24_P_K-1",
+      "lower": "-19.057193435",
+      "upper": "-19.057193434",
+      "vortex_gap": "0.1335598",
+      "surviving_masks": [
+        3857,
+        4177,
+        8000
+      ]
+    }
+  ],
+  "proof_scope": "finite all-gauge; physical spin total raw/4; no thermodynamic phase claim"
+}
