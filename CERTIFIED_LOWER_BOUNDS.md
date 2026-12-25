@@ -2,7 +2,7 @@
 
 Last checked 2026-12-24 UTC. Owner: jjoshua2 research collaboration. This is the shared source of truth for **proved ground-energy lower bounds**, including superseded certificates. Waiting for QMBL to support a separate lower-bound field/category ([proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43)). None is an accepted QMBL lower-bound record yet. Do not enter a lower bound as a variational upper energy or mark it an exact ground state.
 
-**671 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
+**714 distinct finite QMBL instances are currently listed** (including calibration and attributed entries; superseded rows appear below). These are not accepted records. Dec 24 second round: every one of the original 60 bounds was tightened (50 Hubbard, four t-J, six pyrochlore); a separate concurrent research lane added 20 kagome, shuriken and triangular bounds. Individual proof histories are preserved; see each linked witness and its checks. Methods range from integer arithmetic to roundoff-controlled floating-point checks, distinguished in each entry; these are not Lean formalizations. For each instance, record the largest verified applicable lower bound, distinguish original certificates from attributed external reproductions, and do not submit others' results as original. Source comparisons are not proof of a globally best known bound. The commits below are deliberately pinned rather than linking mutable branch heads. See [external frontier comparisons](BEST_KNOWN_COMPARISONS.md) for source-specific goals and verification status.
 
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
@@ -2088,3 +2088,53 @@ Tightens 12 existing rows; no new instances. The gaps to the best sampled energi
 | HEG2D/square_114_P_57_57_30 | -35693/1000000 | -2034501/500000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
 | HEG2D/square_114_P_57_57_50 | -4339/200000 | -247323/100000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
 | HEG2D/square_114_P_57_57_1 | -107181/250000 | -6109317/125000 | HEG2D-OPT-CHARGE-SQ-REMAIN | ready; exact paired norm and independent replay |
+
+### Dec 24: first certified lower-bound coverage of all Hubbard–Holstein chains
+
+[43 finite completion-square and five-site exact cluster proofs](https://github.com/jjoshua2/open-problems/tree/8f29b208d314b7bc58e2d7e1ee8e0808180c23c4/research/certified-hubbard-holstein-five-site). All official metadata SHA/parameters checked. Full oscillator space, no phonon truncation: complete local square, drop nonnegative square, effective electronic Hubbard U_eff=U−2g²/ω and appropriate constant, exact attractive particle–hole shift; weighted five-site patches and exact free kinetic residual on actual open/antiperiodic chain. 396 reduced Node integer Gram checks and independent 1080 full-sector signed-CAR Python checks, same 43 raw rational energies and rounded floors. Gains .067317–.705310 t/site over simple completion-square/free-plus-onsite floor. The 8-site lower −11.875152 total complements separately certified trial upper −10.43703214. No claim DMET is rigorous upper, no phase inference, no accepted lower record. 43 new distinct IDs.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.353553 | -1694549/1000000 | -1694549/31250 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.524404 | -2198933/1000000 | -2198933/31250 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.612372 | -2534477/1000000 | -2534477/31250 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_A_e32_U0.4_w0.5_g0.5 | -198441/100000 | -198441/3125 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_A_e32_U0.4_w0.5_g0.612372 | -2407143/1000000 | -2407143/31250 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_A_e32_U0.8_w0.5_g0.591608 | -218441/100000 | -218441/3125 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_A_e32_U1.6_w0.5_g0.353553 | -1357143/1000000 | -1357143/31250 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_A_e32_U1_w5_g2.23607 | -2622033/1000000 | -2622033/31250 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228 | -4318063/1000000 | -4318063/31250 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_A_e32_U1_w5_g4 | -6472249/1000000 | -6472249/31250 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_A_e32_U2_w5_g3.16228 | -3965891/1000000 | -3965891/31250 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_A_e32_U2_w5_g3.4641 | -1161331/250000 | -2322662/15625 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_A_e32_U4_w5_g3.87298 | -4965891/1000000 | -4965891/31250 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_A_e32_U5_w5_g2.23607 | -1818077/1000000 | -1818077/31250 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.353553 | -208901/125000 | -835604/15625 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.524404 | -2177007/1000000 | -2177007/31250 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.612372 | -2513677/1000000 | -2513677/31250 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.5 | -245179/125000 | -980716/15625 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.612372 | -298161/125000 | -1192644/15625 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_O_e32_U0.8_w0.5_g0.591608 | -270179/125000 | -1080716/15625 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_O_e32_U1.6_w0.5_g0.353553 | -166911/125000 | -667644/15625 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_O_e32_U1_w5_g2.23607 | -1300081/500000 | -1300081/15625 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_O_e32_U1_w5_g3.16228 | -1075251/250000 | -2150502/15625 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_O_e32_U1_w5_g4 | -1615037/250000 | -3230074/15625 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_O_e32_U2_w5_g3.16228 | -123323/31250 | -1973168/15625 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_O_e32_U2_w5_g3.4641 | -1156937/250000 | -2313874/15625 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_O_e32_U4_w5_g3.87298 | -154573/31250 | -2473168/15625 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_32_O_e32_U5_w5_g2.23607 | -900509/500000 | -900509/15625 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.353553 | -1693223/1000000 | -106673049/125000 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.524404 | -2198117/1000000 | -138481371/125000 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.612372 | -2533661/1000000 | -159620643/125000 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_504_A_e504_U0.4_w0.5_g0.5 | -495771/250000 | -31233573/31250 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_504_A_e504_U0.4_w0.5_g0.612372 | -2406327/1000000 | -151598601/125000 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_504_A_e504_U0.8_w0.5_g0.591608 | -545771/250000 | -34383573/31250 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_504_A_e504_U1.6_w0.5_g0.353553 | -1356327/1000000 | -85448601/125000 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g2.23607 | -2620707/1000000 | -165104541/125000 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228 | -4318063/1000000 | -272037969/125000 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | -6472249/1000000 | -407751687/125000 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_504_A_e504_U2_w5_g3.16228 | -3965483/1000000 | -249825429/125000 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_504_A_e504_U2_w5_g3.4641 | -1161331/250000 | -73163853/31250 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_504_A_e504_U4_w5_g3.87298 | -4965483/1000000 | -312825429/125000 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_504_A_e504_U5_w5_g2.23607 | -1818077/1000000 | -114538851/125000 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
+| HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | -742197/500000 | -742197/62500 | HH-COMPLETE-SQUARE-5 | ready; full oscillator space, exact independently checked |
