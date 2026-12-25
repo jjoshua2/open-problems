@@ -7,7 +7,7 @@ Prepared by an AI system (Claude), not checked by a person. Energies are microha
     psi0 = (1 - S^2 / 7) psi
     S^2 psi(x) = 13 psi(x) - sum over i up, j down of psi(x with the electrons i and j exchanged)
 
-**Why:** the exact ground state has total spin 0. A state whose functions differ between pairs of equal and of opposite spin does not: it holds a part of total spin 2, which lies higher. The Hamiltonian commutes with S^2, so taking that part out can only help. psi is symmetric when all spins turn over, so odd total spins do not occur, and 1 - S^2 / 7 takes out six sevenths of the part of spin 2. One value of psi0 costs 170 values of psi. psi is this state:
+**Why:** the ground state of this closed-shell cell is expected to have total spin 0. A state whose functions differ between pairs of equal and of opposite spin does not: it holds a part of total spin 2, which lies higher. The Hamiltonian commutes with S^2, so taking that part out can only help. psi is symmetric when all spins turn over, so odd total spins do not occur, and 1 - S^2 / 7 takes out six sevenths of the part of spin 2. One value of psi0 costs 170 values of psi. psi is this state:
 
     psi = exp(U) (1 + x) det_up[phi_k(X)] det_dn[phi_k(X)]
 
