@@ -1,0 +1,3 @@
+# Four-electron continuum quantum-dot upper bound
+
+Reassemble `cat part-aa part-ab > proof.tar.gz`; SHA256 3d308a4b0c45dc0895abe30a0b0132d28c35f47617dccafca6ea48e0486b859c. Independent audit SHA256 7a56e26c2120eaf07b3c0074e7b288f922da1ae6d600d8d7110b0a871398ea7c. Extract in a fresh directory, `OPENBLAS_NUM_THREADS=1 python certify4.py`. Fixed exact spin 1; Lz0; physical frequency .28; basis scale .42; 14453 determinants. Deterministic continuum Rayleigh upper, not ground energy. The maintainers may reproduce, retain, and copy original proof code and trial states for QMBL verification, preserving applicable upstream licenses and notices.
