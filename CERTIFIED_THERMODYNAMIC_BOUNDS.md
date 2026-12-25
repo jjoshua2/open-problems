@@ -155,7 +155,7 @@ Exact line graphs of square and kagome tetra-center graphs; independent verified
 
 | Actual QMBL TDL instance | Physical certified lower S·S/site | Physical certified upper S·S/site | Exact raw QMBL interval or lower | Listed variational nominal physical |
 |---|---:|---:|---:|---:|
-| Heisenberg/checkerboard_inf | -109/200 = -0.545 | -101278157/200000000 = -0.506390785 | [-2.18,-2.02556314] | -0.513442 |
+| Heisenberg/checkerboard_inf | -109/200 = -0.545 | -510783873/1000000000 = -0.510783873 | [-2.18,-2.043135492] | -0.513442 |
 | Heisenberg/checkerboard_inf_S1 | -3293/2000 = -1.6465 | -1525839301/1000000000 = -1.525839301 | [-3293/500,-6.103357204] | -1.5339 |
 | Heisenberg/crossedruby_inf | -541/1000 = -0.541 | -493540241/1000000000 = -0.493540241 | [-2.164,-1.974160964] | -0.48946 |
 | Heisenberg/crossedruby_inf_S1 | -4043/2500 = -1.6172 | -11641813/7812500 = -1.490152064 | [-4043/625,-5.960608256] | -1.49 |
@@ -164,6 +164,8 @@ Exact line graphs of square and kagome tetra-center graphs; independent verified
 
 New independently audited checkerboard spin-one lower **−3293/2000 = −1.6465** (raw −3293/500), gain 37/2000=.0185 over previous −1.665, interval width .120660699. Three-hourglass intermediate −413/250=−1.652 also exactly transfers (gain .013), retained in proof history. Literal checkerboard K4 clique geometry and exact declared weighted-graph isomorphism embed the already certified pyrochlore local spectral terms despite extra physical loop edges; those are omitted only locally and exactly covered elsewhere. All 13/16 sites distinct, exact translated sums72H (scaled triple) and2640H (weighted quad), independent L6/8/10/12/16 geometry. [Author transfer, exact source pin/current, independent audit and negative screens](research/certified-checkerboard-s1-cactus-transfer). No new spectrum claimed, no new upper or phase interpretation. Spin-half retuned motifs and checkerboard-specific closed loop screens lose stronger certified floors, no active change there.
 
+
+New independently audited checkerboard spin-half 144-spin upper **−510783873/1000000000 = −.510783873** (raw −2.043135492), gain .004393088 over prior 4×4 upper −.506390785. Strict interval [−.545,−.510783873], width .034216127. Explicit 3×3 tiles of 4×4 blocks, 384 internal/48 crossing allocated, 139 exact nonorthogonal raw response columns; independent literal geometry, exact charge/flip and fresh local matrix cache, alternate physical integer sample and reverse exact generic U(1) match all four giant self/flip norm/H components. Prior proof and separate generic method unchanged. Approximate nominal −.513442 remains stronger, not a strict record. [New physical proof and independent audit](research/certified-checkerboard-half-tdl-mps-144); strengthens same-class conditional entropy negative summed interplaquette exchange threshold separately, no phase/Tc or generalized separability claim. No upstream issue revision.
 
 ## Actual honeycomb J1–J2 thermodynamic ground-energy intervals
 

@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "<string>", line 25, in <module>
+  File "/workspace/scratch/11ceae138d77/qmbl_checkerboard_half_generic_frozen/exact.py", line 86, in <module>
+    Path('local_cache.json').write_text(json.dumps(cache,separators=(',',':')))
+  File "<string>", line 13, in verifywrite
+AttributeError: 'int' object has no attribute 'parent'

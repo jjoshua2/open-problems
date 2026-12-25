@@ -1,0 +1,3 @@
+literal grid sides+odd diagonals, local 32, tile 384, crossing 48, compatible torus PASS
+independent literal bit-gather and arbitrary-int projection sample 180 entries PASS
+all exact tensor charges, all local flip and magnetic covariance PASS
