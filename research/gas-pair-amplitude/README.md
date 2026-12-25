@@ -140,7 +140,7 @@ electrons and 25 for 54.
 | 14 electrons, rs 0.5 | 3.41248(8) | 3.412439(19) | 3.412684(4) | 3.412404(13) |
 | 14 electrons, rs 5 | -0.079849(14) | -0.079932(3) | -0.079863 | -0.080025(21) |
 | 54 electrons, rs 1 | **0.529511(41)** | | 0.52973(10) | about 0.52934(17) |
-| 54 electrons, rs 5 | -0.079013(15), with the spin rule, the law and three-electron motion (below) -0.07915(2) | | -0.079090(2) | about -0.07919(2) |
+| 54 electrons, rs 5 | -0.079013(15), with the spin rule, the law and three-electron motion (below) **-0.0791400(64)**, verifier | | -0.079090(2) | about -0.07919(2) |
 | 114 electrons, rs 1, without lifts and three-electron terms | **0.599091(84)** | | 0.60395(25) | about 0.59877(6) |
 
 "About" marks our estimates (`../record-book/targets.csv`). At 54 electrons and rs 1 two methods that give no upper bound end above our variational energy: 0.529670(20) from auxiliary fields and
@@ -425,8 +425,8 @@ two in all numbers, gives **-0.0799665(43)**, 35 µHa per electron below the old
 Free training finds the same thing. At 19 electrons with all spins alike and rs 5, 49 numbers `3r` that started from zero took the shape of the formula (correlation 0.98), and two damped steps with them and with
 the lifts below gave -19.3(2.0). At 14 electrons and rs 10 all 375 numbers with the new terms, trained in two half steps, gave -14.0(0.8).
 
-**54 electrons at rs 5 from shared numbers only** (`states/sc54_rs5_motion.txt`, engine ranges `59 59 30 30 12 8`). Theory, spin rule, `law_spin.txt` and the formula give about -0.07915(2) Ha per electron in our own sampling. The listed neural
-network has -0.079090(2). No number was fitted to this cell alone. The law was learned from 17 cells, and this one is among them, but that doesn't matter: a law from the cells of other sizes only is forecast to gain -53(13) µHa per electron
+**54 electrons at rs 5 from shared numbers only** (`states/sc54_rs5_motion.txt`, engine ranges `59 59 30 30 12 8`). Theory, spin rule, `law_spin.txt` and the formula give -0.0791400(64) Ha per electron in two runs of the verifier (-0.07915(2) in our own sampling). The listed neural
+network has -0.079090(2), the listed fixed-node energy is -0.079036(3). No number was fitted to this cell alone. The law was learned from 17 cells, and this one is among them, but that doesn't matter: a law from the cells of other sizes only is forecast to gain -53(13) µHa per electron
 here, and the best numbers for this cell also -53. The formula took 800 samples of this cell for overlaps, no energies.
 
 **What is left after it.** 14 electrons at rs 5 and 10, trained again with the formula (`states/sc14_rs5_motion.txt`, `states/sc14_rs10_motion.txt`), end 35 and 24 µHa per electron below the states before. The variance of the
