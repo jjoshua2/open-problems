@@ -16,17 +16,17 @@ Last checked 2026-12-25 UTC. Thermodynamic ground-energy certificates are record
 
 | Actual QMBL TDL instance | Certified lower/site | Certified upper/site | Width/site | Listed approximate | Official raw source blob |
 |---|---:|---:|---:|---:|---|
-| HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1 | -320756023/250000000 = -1.283024092 | -253123813/200000000 = -1.265619065 | 0.017405027 | -1.264 | 3dd6eb4774895bd29df0fd5bf330c3fde195405c |
-| HubbardHolstein/chain_inf_e1_U1_w0.25_g0.1 | -548696913/500000000 = -1.097393826 | -67608249/62500000 = -1.081731984 | 0.015661842 | -1.08 | 1edec22e864d219845fe7466b662f0839c090f5e |
-| HubbardHolstein/chain_inf_e1_U2_w0.25_g0.1 | -179689979/200000000 = -0.898449895 | -221333943/250000000 = -0.885335772 | 0.013114123 | -0.884 | 4528b024d58a487f591e3c508972028e9506c1b3 |
-| HubbardHolstein/chain_inf_e1_U3_w0.25_g0.1 | -370440273/500000000 = -0.740880546 | -4566617/6250000 = -0.730658720 | 0.010221826 | -0.726 | 161ad57010ebadf77a67ef42d3af527995928152 |
-| HubbardHolstein/chain_inf_e1_U4_w0.25_g0.1 | -621842481/1000000000 = -0.621842481 | -153530459/250000000 = -0.614121836 | 0.007720645 | -0.607 | 29c6972c779ddd63eb8bf1ce1fc9fffad20a7f06 |
-| HubbardHolstein/chain_inf_e1_U5_w0.25_g0.1 | -53260001/100000000 = -0.532600010 | -105346451/200000000 = -0.526732255 | 0.005867755 | -0.519 | 7c9a0e2119927f53e8c04d71551181fcbf435854 |
-| HubbardHolstein/chain_inf_e1_U6_w0.25_g0.1 | -464770383/1000000000 = -0.464770383 | -11505947/25000000 = -0.460237880 | 0.004532503 | -0.454 | 058de1cba6f8053563c0601098bda81661223238 |
-| HubbardHolstein/chain_inf_e1_U7_w0.25_g0.1 | -206080381/500000000 = -0.412160762 | -204293147/500000000 = -0.408586294 | 0.003574468 | -0.404 | 994320142304c06f5a964ce248a98c256e0630b1 |
-| HubbardHolstein/chain_inf_e1_U8_w0.25_g0.1 | -46310931/125000000 = -0.370487448 | -45951739/125000000 = -0.367613912 | 0.002873536 | -0.364 | fa10ab4b66b77ff10f2ce7cf1f1bc7ab778a8c9a |
-| HubbardHolstein/chain_inf_e1_U9_w0.25_g0.1 | -336826897/1000000000 = -0.336826897 | -33447323/100000000 = -0.334473230 | 0.002353667 | -0.333 | caa69fe34b42d64d5cf539146df50a3032b7f9f2 |
-| HubbardHolstein/chain_inf_e1_U10_w0.25_g0.1 | -309156697/1000000000 = -0.309156697 | -307200293/1000000000 = -0.307200293 | 0.001956404 | -0.307 | 50e964788318ca50a5eb443e4607841b457c525b |
+| HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1 | -641220001/500000000 = -1.282440002 | -253123813/200000000 = -1.265619065 | 0.016820937 | -1.264 | 3dd6eb4774895bd29df0fd5bf330c3fde195405c |
+| HubbardHolstein/chain_inf_e1_U1_w0.25_g0.1 | -1096904167/1000000000 = -1.096904167 | -67608249/62500000 = -1.081731984 | 0.015172183 | -1.08 | 1edec22e864d219845fe7466b662f0839c090f5e |
+| HubbardHolstein/chain_inf_e1_U2_w0.25_g0.1 | -179620901/200000000 = -0.898104505 | -221333943/250000000 = -0.885335772 | 0.012768733 | -0.884 | 4528b024d58a487f591e3c508972028e9506c1b3 |
+| HubbardHolstein/chain_inf_e1_U3_w0.25_g0.1 | -185168547/250000000 = -0.740674188 | -4566617/6250000 = -0.730658720 | 0.010015468 | -0.726 | 161ad57010ebadf77a67ef42d3af527995928152 |
+| HubbardHolstein/chain_inf_e1_U4_w0.25_g0.1 | -621736481/1000000000 = -0.621736481 | -153530459/250000000 = -0.614121836 | 0.007614645 | -0.607 | 29c6972c779ddd63eb8bf1ce1fc9fffad20a7f06 |
+| HubbardHolstein/chain_inf_e1_U5_w0.25_g0.1 | -53254153/100000000 = -0.532541530 | -105346451/200000000 = -0.526732255 | 0.005809275 | -0.519 | 7c9a0e2119927f53e8c04d71551181fcbf435854 |
+| HubbardHolstein/chain_inf_e1_U6_w0.25_g0.1 | -46473537/100000000 = -0.464735370 | -11505947/25000000 = -0.460237880 | 0.004497490 | -0.454 | 058de1cba6f8053563c0601098bda81661223238 |
+| HubbardHolstein/chain_inf_e1_U7_w0.25_g0.1 | -82427533/200000000 = -0.412137665 | -204293147/500000000 = -0.408586294 | 0.003551371 | -0.404 | 994320142304c06f5a964ce248a98c256e0630b1 |
+| HubbardHolstein/chain_inf_e1_U8_w0.25_g0.1 | -370470869/1000000000 = -0.370470869 | -45951739/125000000 = -0.367613912 | 0.002856957 | -0.364 | fa10ab4b66b77ff10f2ce7cf1f1bc7ab778a8c9a |
+| HubbardHolstein/chain_inf_e1_U9_w0.25_g0.1 | -4210181/12500000 = -0.336814480 | -33447323/100000000 = -0.334473230 | 0.002341250 | -0.333 | caa69fe34b42d64d5cf539146df50a3032b7f9f2 |
+| HubbardHolstein/chain_inf_e1_U10_w0.25_g0.1 | -154573543/500000000 = -0.309147086 | -307200293/1000000000 = -0.307200293 | 0.001946793 | -0.307 | 50e964788318ca50a5eb443e4607841b457c525b |
 
 [Reproducible analytic and weighted proof packages, exact root replay and source attribution](research/certified-hubbard-holstein-tdl). All 33 analytic integral enclosures and 24 weighted sectors passed independent exact checks and fresh replay. Upper candidates submitted in [QMBL #66](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/66), pending upstream review; lower bounds are registry-only. No claims of phase determination or official acceptance.
 
@@ -300,3 +300,8 @@ These three historical lower-only rows now have strict upper endpoints. Exact fi
 | Hubbard/square_inf_0.875_12 | -41400723/50000000 = -0.82801446 | -132786909/250000000 = -0.531147636 | -0.6531 | b51d9dba805be9eaa09153fdc9e3a598b9ecdba9 |
 
 Four exact 6×4 correlated rank49 tiled pair trials (fixed spin-balanced thermodynamic unit cells, alternate spin reversal for odd local counts) independently replayed full fermionic CAR density, norm, energy and doublon numerators bit-for-bit. New first rigorous upper coverage, nominal approximate estimates still stronger numerically, no record submission. Each U is below the fully projected D=0 class lower −4(1−n). Exact universal operator counting e≥−4(1−n)+(U−8)d−sqrt(128nd) proves strictly positive doublon-density lower limits >229641/250000000000 at U6 n=.8; >392070203/10^12 at U6 n=.875; >1715131/200000000000 at U12 n=.875. Not a stripe, pairing or phase separation result, and does not exclude dressed effective t-J physics. [Proof code, archive and independent exact audit](research/certified-hubbard-U6-U12-high-density-upper). TDL 47/50 two-sided, 3 lower-only (U4 pending). Historical lower-only table preserved.
+
+
+### All eleven actual Hubbard–Holstein half-filled chain lower bounds strengthened
+
+Odd five-site translated Schur patch with variable centered Hubbard interaction share and exact Lieb–Wu remainder; full displaced oscillator vacuum/complement and positive gap retained, no finite phonon cutoff. All 132 representative electronic sectors (132 bare + 132 Schur) verified in independent clean normal Python (140.25s), direct 10-mode CAR, 36 symmetry mappings and independent 6/8/10/12 chain edge coverage, directed thermal Bessel/logistic series and independent exact PSD on representative 100×100 blocks. Largest gain +.000584090/site at U=.2; all 11 old endpoints, exact parameter shares, source pins and gains in registry_rows.json. New physical constraints: homogeneous electron–phonon product states excluded at every U, gap .001700663 at U=.2 and .000044007 at U=10 (strict under specified uniform factorization). Doublon secants tightened, U8 D [.030799432,.044523753], single occupation ≥.910952494; no phase classification. [Proof and independent normal-Python audit](research/certified-HH-chain-full-phonon-schur-transfer). All upper endpoints unchanged. Quarter square transfer tested and lost; no unsupported improvement.
