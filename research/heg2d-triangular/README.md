@@ -11,3 +11,7 @@ A half-filled outer shell is possible for one spin: 16 electrons in the triangul
 `pocket.py` and `crowd.py` here test the averaged numbers, which are the ones exported. Earlier versions tested the last step of the training.
 
 `train91_rs30.npz`: 91 electrons at rs 30 after 15 ordinary steps and a few Newton steps, about -31939.5 +- 0.3 in training, 3.4 above the best listed value (-31942.90 +- 0.12). It is a start for other sizes at rs 30.
+
+`train91_rs40.npz`: 91 electrons at rs 40 after 15 ordinary and 20 Newton steps, about -24438.3 +- 0.3 in training, 3.7 above the best listed value (-24442.02 +- 0.08).
+
+For values alone the engine now takes the determinant by blocked elimination (`lu.hpp`) instead of the inverse: 0.25 ms instead of 0.46 for 169 electrons in double precision on 4 cores.

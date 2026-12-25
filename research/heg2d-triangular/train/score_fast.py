@@ -195,8 +195,9 @@ def collect(*a, **k):
 
 
 CT.collect = collect
+CH = 1 if c.n > 100 else 4  # configurations at a time for the generic Laplacian: 10 GB each at 169 electrons
 T0 = time.time()
-card = CT.evaluate(inst, M, p, seed=seed, second=second, min_samples=ms[0] if ms else None, max_hours=50, chunk=4, method='fwdlap')
+card = CT.evaluate(inst, M, p, seed=seed, second=second, min_samples=ms[0] if ms else None, max_hours=50, chunk=CH, method='fwdlap')
 # the generic path of the verifier on recorded samples
 cell = CT.cell_from_instance(inst)
 el = jit0(orig(type('G', (), {'apply': staticmethod(lambda v, x: f1(v, x))}), p, cell, CT.Ewald.build(cell.A), 'fwdlap'))
@@ -204,7 +205,7 @@ some = max(8, 4 * round(16 * min(1, 26 / c.n) ** 2))  # 64 at 26 electrons; the 
 k = kept[:: max(1, len(kept) // some)]
 x = np.concatenate([a for a, _ in k])
 e = np.concatenate([b for _, b in k])
-d = np.concatenate([np.asarray(el(x[i : i + 4])[0]) for i in range(0, len(x) - 3, 4)])
+d = np.concatenate([np.asarray(el(x[i : i + CH])[0]) for i in range(0, len(x) - CH + 1, CH)])
 print('local energy, ours against the verifier on', len(d), 'samples: largest difference', np.max(abs(d - e[: len(d)])))
 card['seed'] = seed
 card['variant'] = 'second' if second else 'first'

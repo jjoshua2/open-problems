@@ -6,6 +6,8 @@
 #include <cstdlib>
 #include <cstring>
 #include <vector>
+#include <type_traits>
+#include "lu.hpp"
 using std::vector;
 typedef REAL Re; // float or double
 typedef Re V __attribute__((vector_size(64)));
@@ -262,6 +264,27 @@ struct Wave {
     la = U;
   }
 
+  // log|det| of every walker's matrix
+  void only_value(int s) {
+    const int q = m[s], ld = (q + 7) / 8 * 8 + 16;
+    static thread_local vector<double> a;
+    const size_t size = q * ld;
+    a.resize(size * VL + 8);
+    double *b = (double *)(((uintptr_t)a.data() + 63) / 64 * 64);
+    const Re *in = (const Re *)M[s].data();
+    for (int i = 0; i < q; i++) { // all walkers at once, eight columns at a time
+      for (int j = 0; j < q; j += 8)
+        for (int w = 0; w < VL; w++) {
+          double *o = b + w * size + i * ld + j;
+          for (int k = 0; k < 8; k++) o[k] = j + k < q ? in[(i * q + j + k) * VL + w] : 0.;
+        }
+      for (int w = 0; w < VL; w++) std::fill(b + w * size + i * ld + q, b + w * size + (i + 1) * ld, 0.);
+    }
+    for (int w = 0; w < VL; w++) {
+      double sign = 1;
+      la[w] += log_det(b + w * size, q, ld, sign), sg[w] *= sign;
+    }
+  }
   // log|det| and inverse of every walker's matrix, in double precision
   void invert(int s) {
     int q = m[s];
@@ -384,8 +407,11 @@ struct Wave {
         Ms[i * q] = set(1);
         for (int k = 0; k < nk; k++) wave(lo + i, N.kx[s][k], N.ky[s][k], Ms[i * q + 1 + k], Ms[i * q + 1 + nk + k]);
       }
+      if (!grad && !pair) {
+        only_value(s);
+        continue;
+      }
       invert(s);
-      if (!grad && !pair) continue;
       const V *a = A[s].data(); // rows: waves, columns: electrons
       for (int i = 0; i < q; i++) {
         V fx{}, fy{}, xx{}, xy{}, yy{};

@@ -12,7 +12,7 @@ from model import _occupied, _shells, box, lift_table
 from state import LAW_B, LAW_S, OPEN, SECTOR, _open, law_table
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SRC = [os.path.join(HERE, f) for f in ('engine.cpp', 'wave.hpp', 'energy.hpp', 'bracket.hpp')]
+SRC = [os.path.join(HERE, f) for f in ('engine.cpp', 'wave.hpp', 'energy.hpp', 'bracket.hpp', 'lu.hpp')]
 ptr = lambda a: a.ctypes.data_as(C.c_void_p)
 
 
