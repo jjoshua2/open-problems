@@ -25,7 +25,7 @@ def amplitudes(lattice, up, down, rs, path, top=14):
 
 
 def samples(path, n_el, count):
-    """samples of `engine/energy ... dump`: coordinates in units of rs, local energy of the whole cell, weight"""
+    """samples written by `engine/dump`: coordinates in units of rs, local energy of the whole cell, weight"""
     d = np.fromfile(path).reshape(-1, 3 * n_el + 4); d = d[np.linspace(0, len(d) - 1, count).astype(int)]; return d[:, :3 * n_el], d[:, 3 * n_el], d[:, 3 * n_el + 1]
 
 

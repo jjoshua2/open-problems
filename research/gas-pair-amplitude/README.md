@@ -498,6 +498,9 @@ need to use constant part and motion together.
     python3 motion.py modes sc 7 7 10 state.txt 6 modes.txt                                   # smooth two-electron changes, old three-electron terms, formula
     ../engine/matrices sc 7 7 10 24 24 6 6 6 4,4 state.txt dump 4000 @modes.txt 95 4          # overlaps and forces, 20 s
     python3 motion.py build dump modes.txt state.txt new.txt                                  # new state and its forecast
+    ../engine/dump sc 7 7 10 24 24 6 6 6 4,4 state.txt 16000 1 samples.bin                    # samples for the tests of what is left; params.npz: the same state, packed
+    python3 rest/two_pairs.py 10 params.npz samples.bin; python3 rest/four.py 10 state.txt params.npz samples.bin; python3 rest/weight.py sc 7 7 10 "24 24 6 6 6 4,4" state.txt samples.bin 2000
+    cd lattice && python3 ed.py 2 4 8 && python3 energy.py 4 -19.580938 && python3 triples.py 4   # the formula in the Hubbard model, a minute each
 
 ## Training
 
