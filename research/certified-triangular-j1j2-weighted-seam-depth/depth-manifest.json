@@ -1,0 +1,26 @@
+{
+  "format": "ordered standalone ASCII base64 chunks; decode each and concatenate",
+  "archive": "qmbl_triangular_j2_depth.tar.gz",
+  "sha256": "12d1a1e7c64a7daca2f3db84b5e9359db2db53599587a36409c74174690adf8f",
+  "size": 59727,
+  "blobs": [
+    {
+      "part": 0,
+      "encoding": "base64",
+      "sha": "0e6200fb663a8d087f999295deb7be93c4c633e9",
+      "decoded_bytes": 24000
+    },
+    {
+      "part": 1,
+      "encoding": "base64",
+      "sha": "149956757b5e14d375bad2a02b71783b1bb2198b",
+      "decoded_bytes": 24000
+    },
+    {
+      "part": 2,
+      "encoding": "base64",
+      "sha": "374c64dc4659c125c536e529e8972a9ff1fb2e39",
+      "decoded_bytes": 11727
+    }
+  ]
+}

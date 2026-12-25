@@ -1,0 +1,17 @@
+# Independent weighted J1-J2 seam audit — PASS
+Author frozen manifest bca593b49d427d9dcfcddcc8e4930e3124b5346c; local tar SHA256 c76fec0093cdb2a5137ac020d9b630ef17be71c00cd052e1c3b5bc4b11496a4c. All 7 independently computed Git-armor hashes match manifest; all 19 file checksums match. Exact official source current and pin 8f93cdc52874c5da118c520485f6ce9b5d2eda16 both 783862ff87f7eb6c718546135f47cf6588de19a4. Prior lower at 36da3456c659dd497b697c19a799e0fa5e713abc/CERTIFIED_LOWER_BOUNDS.md#L5884 is −5283923/10000000, attributed corrected ENT16. Nominal VMC −.501915 (not beaten). Independent code c17c875c18b21240b7dc061aa27ce7ba9d9f667b, run from frozen directory via OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 taskset -c 8 python -B independent.py; exit 0, 136.062443126 s. All arithmetic integer or Fraction; no BLAS floating, no optimizer. Independent unordered pair modular edge census 1200+1200; 20 identical open 4x5 tiles (43 NN,29 NNN), 20 identical periodic seams (7 NN,11 NNN), cross-strip 200 NN+400 NNN. Every edge counted exactly. Descending seed basis with reversed physical bits, fixed Mz 0, even inversion; norm56067203402, weighted raw H−16975596626918. Ladder basis Z,S+,S− independent of author's antisymmetric real J, scaled Pauli dot ZZ+2(PM+MP); all local integer dots exact since Cauchy row bound hb² norm<2^63. Complete two-tile G/H exact agreement. Periodic closure direct four seam label sum using adjoints on bra/ket; four matrices independently assembled from literal ladder overlaps; closure exact same rational. All finite 5x5 Rayleigh coefficients and raw Pauli totals exactly match. Cross-strip expectations zero because entire strip fixed Mz and flip even. 400P upper is only explicit variational state, not unrestricted ground minimum or nominal record.
+Open matching basis: distinct matchings on a path have symmetric difference disjoint alternating paths, with unmatched endpoints. Zero single spin mean makes cross Gram zero. Internal H cannot cover two unmatched endpoints; a seam can cover only adjacent endpoints, hence exactly single-edge differences on open path. Diagonal unused seams factor their zero moments by disjoint matched pair blocks. Single-edge offdiag pair <P|H|VP>=G11, spectators factor; exact coherent E formula follows by counting each high-degree matched configuration |M| times and its adjoint. Closing 30 edge on finite 4-tile circle can connect two endpoints of length3 alternating path, accounted exact above; no silent wrap omission. Independent binomial census C(K-j,j) for j matchings passed every frozen K and chosen lambda, exact directed sqrt rational upper. This is compatible independent open strip tiling as an asymptotic TDL variational upper, not exact optimum or actual finite400 bound. No phase claim. Preserved author's weighted guard initial fail and prior attempted import nonwin.
+Collected output:
+independent full integer ladder G/H PASS 1245443470805628092243932 -681686877141463539180967072 secs 123.19212223700015
+finite 1 -0.4730817326375371
+finite 4 -0.47933770226363404
+finite 5 -0.47963102007183367
+closure PASS 50749344244431158046892227119795247589303/88230259082483576300638292378653906249543
+matching 2 -0.47789130066049357
+matching 4 -0.4796219328817376
+matching 8 -0.48053585187950887
+matching 16 -0.48099480767897795
+matching 32 -0.4812246560329188
+matching 64 -0.48133966405664985
+limit -0.4814546930742901 PASS 136.0624431260003
+
