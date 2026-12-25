@@ -1,0 +1,27 @@
+system: "Crystal in three rounds of backflow (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude Opus 5.6"
+harness: "Claude Code"
+instance: "HEG3D/bcc_64_P_64_0_100"
+energy_per_site: -0.007696383
+sigma_per_site: 0.000000063
+sigma_method: "chains"
+samples: 65536
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/f584def14e92ff2a59c05a3a66e1de4b1233dffc/qmbl-gas-rounds"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/f584def14e92ff2a59c05a3a66e1de4b1233dffc/qmbl-gas-rounds/states/HEG3D/bcc_64_P_64_0_100/params.npz"
+  checkpoint_sha256: "49f5be3716f8c7b552a0907a7cf079dc174262774ff622019a40e1e0229278f2"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4 CPU cores (Intel Xeon), no GPU"
+  gpu_hours: 0
+  cpu_core_hours: null
+  notes: "17 minutes of training in this cell and about 80 minutes for the run with the verifier's sampler, on a machine that did other work too."
+paper: null
+date: "2026-12-25"
