@@ -1,0 +1,31 @@
+$ op_verify.py score --state c:libfast.so --params state.bin --seed 2 --second
+[score] J1J2/square_196_P_0.45: second sampler: Metropolis exchange on the J1 and J2 bonds, 1024 chains, no tempering; budget 65536 samples; cap 8.0 h; seed 2
+[score] burn-in 256/4096 sweeps per chain, 0.2 min
+[score] burn-in 512/4096 sweeps per chain, 0.5 min
+[score] burn-in 768/4096 sweeps per chain, 0.7 min
+[score] burn-in 1024/4096 sweeps per chain, 0.9 min
+[score] burn-in 1280/4096 sweeps per chain, 1.2 min
+[score] burn-in 1536/4096 sweeps per chain, 1.4 min
+[score] burn-in 1792/4096 sweeps per chain, 1.6 min
+[score] burn-in 2048/4096 sweeps per chain, 1.8 min
+[score] burn-in 2304/4096 sweeps per chain, 2.1 min
+[score] burn-in 2560/4096 sweeps per chain, 2.3 min
+[score] burn-in 2816/4096 sweeps per chain, 2.5 min
+[score] burn-in 3072/4096 sweeps per chain, 2.8 min
+[score] burn-in 3328/4096 sweeps per chain, 3.0 min
+[score] burn-in 3584/4096 sweeps per chain, 3.2 min
+[score] burn-in 3840/4096 sweeps per chain, 3.4 min
+[score] burn-in 4096/4096 sweeps per chain, 3.7 min
+[score] local-energy check (block 0): max |dE| 4.25e-09, pass True
+[score] 65536 samples, 46.1 min, E_total -399.265964, sigma_total 0.0121
+[score] E/site -0.50926781 +- 1.5e-05, status warn, qualified True, 65536 samples, 0.77 h
+
+$ op_verify.py logpsi-check --state jax:state.py:build --params state.npz --configs configs.npz
+{
+ "n": 16,
+ "max_abs_dlog_abs": 5.400124791776761e-13,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
