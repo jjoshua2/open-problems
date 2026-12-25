@@ -259,3 +259,8 @@ All 69 square and four triangular existing finite HEG2D floors strengthened, twi
 ## Finite STO-6G hydrogen chains (Dec 25 UTC)
 
 [11 new separated-chain floors](https://github.com/jjoshua2/open-problems/tree/6f4865d78f1c36d8f3ce199ebd268f6d534e98a4/research/certified-hchain-sto6g-separated), sizes 20–102. Positive Coulomb squares and rigorous Gaussian integral arithmetic (explicit rounding bounds, not fully exact symbolic proof); alternate kernel/cuts and independent exact rational generalized spectrum check on 102. N102 R2.8 −0.5999 vs one-body floor −2.153824, DMRG estimate −0.50557. No identified matching published rigorous finite numerical comparator in bounded check, no basis-free transfer/global novelty/accepted record. Ledger d9666ab752b11b762681d27424321d292d9dba44: 817 unique, 2088 history. Dense 23 running.
+
+
+## Dense finite STO-6G hydrogen chains (Dec 25 UTC)
+
+[All 23 further finite-basis certificates](https://github.com/jjoshua2/open-problems/tree/0f753822e575f66957d122f5c4ca84b1a447d88b/research/certified-hchain-sto6g-dense) independently verified, distinct from 11 separated cases. All improve elementary repulsion-dropped floors; N102 R1 −0.4829 vs elementary −4.3548 and listed projected −0.340875 Ha/atom. No identified stronger matching explicit rigorous lower comparator in bounded source check; no general continuum or exact ground-state claim. Registry 554e90972d2ec8018a82a3986bc4d978b37d8c1c: 848 distinct, 2119 histories.
