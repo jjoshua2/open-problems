@@ -12,4 +12,4 @@ branch: research-index (results only, no code changes)
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. The state and weights are unchanged.
 
-**Outcome:** Passes at the full budget with two fresh seeds: -14610.95 ± 0.56 µHa/e against -14628.56 ± 1.25 in the entry (+12.9 sigma). Log: log/2026-12-23-Q-04-full-checks-Claude.md.
+**Outcome:** THE ENERGY DOES NOT HOLD. Both seeds pass the gates and agree, but at -14610.95 ± 0.56 µHa/e against -14628.56 ± 1.25 in the entry (+12.9 sigma). Log: log/2026-12-23-Q-04-full-checks-Claude.md.
