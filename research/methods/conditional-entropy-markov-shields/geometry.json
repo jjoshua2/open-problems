@@ -1,0 +1,110 @@
+[
+  {
+    "M": 12,
+    "N": 144,
+    "roots": {
+      "triangle": 72,
+      "K4": 72
+    },
+    "boundary_violating": 18,
+    "boundary_types": {
+      "triangle": 6,
+      "K4": 12
+    },
+    "automorphism_count": 576,
+    "coeff": {
+      "tri_side": [
+        "1/2",
+        "0"
+      ],
+      "tri_diag": [
+        "0",
+        "1/2"
+      ],
+      "tri_BB": [
+        "1/4",
+        "0"
+      ],
+      "K4_AB": [
+        "1/2",
+        "1/2"
+      ],
+      "K4_BB": [
+        "1/2",
+        "1/2"
+      ]
+    }
+  },
+  {
+    "M": 14,
+    "N": 196,
+    "roots": {
+      "triangle": 98,
+      "K4": 98
+    },
+    "boundary_violating": 21,
+    "boundary_types": {
+      "triangle": 7,
+      "K4": 14
+    },
+    "automorphism_count": 784,
+    "coeff": {
+      "tri_side": [
+        "1/2",
+        "0"
+      ],
+      "tri_diag": [
+        "0",
+        "1/2"
+      ],
+      "tri_BB": [
+        "1/4",
+        "0"
+      ],
+      "K4_AB": [
+        "1/2",
+        "1/2"
+      ],
+      "K4_BB": [
+        "1/2",
+        "1/2"
+      ]
+    }
+  },
+  {
+    "M": 20,
+    "N": 400,
+    "roots": {
+      "triangle": 200,
+      "K4": 200
+    },
+    "boundary_violating": 30,
+    "boundary_types": {
+      "triangle": 10,
+      "K4": 20
+    },
+    "automorphism_count": 1600,
+    "coeff": {
+      "tri_side": [
+        "1/2",
+        "0"
+      ],
+      "tri_diag": [
+        "0",
+        "1/2"
+      ],
+      "tri_BB": [
+        "1/4",
+        "0"
+      ],
+      "K4_AB": [
+        "1/2",
+        "1/2"
+      ],
+      "K4_BB": [
+        "1/2",
+        "1/2"
+      ]
+    }
+  }
+]
