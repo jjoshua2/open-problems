@@ -1,27 +1,27 @@
-system: "extended Slater-Jastrow-backflow, capped quadratic displacement term (Muse Q-16 capped re-measurement)"
+system: "ext49 capped three-body Slater-Jastrow-backflow refit (Muse)"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
-ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
-harness: "agent CLIs"
+ai_model: "Muse Spark 1.3"
+harness: "Muse"
 instance: "HEG2D/square_57_P_57_0_75"
-energy_per_site: -0.013471578
-sigma_per_site: 6.53e-07
+energy_per_site: -0.01367005
+sigma_per_site: 6.4e-07
 sigma_method: "chains"
-samples: 16000
+samples: 16384
 state:
   framework: "jax"
-  entry_point: "qmbl-heg2d-57p75-capped/state.py:build"
+  entry_point: "research/state.py:build"
   build: null
   kernel: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/aa79241127b9e1e73c227e244f69357749c94a9b"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/aa79241127b9e1e73c227e244f69357749c94a9b/qmbl-heg2d-57p75-capped/states/square_57_P_57_0_75/params.npz"
-  checkpoint_sha256: "48e54993d8e888b3210f1fe2aaf58f4979495cf23935bc778c3ac74861caaf7d"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/1e9f80607076cdbfa285c98a301abb5e413adae4"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/1e9f80607076cdbfa285c98a301abb5e413adae4/research/params.npz"
+  checkpoint_sha256: "2ecb6d8a454ca157907c64b7468835dbb108ff0757d926bb2a89c80ba0e83571"
   licence: "Apache-2.0"
 compute:
   hardware: "CPU virtual machine, no GPU"
   gpu_hours: 0
-  cpu_core_hours: 0.5
-  notes: "Q-16 capped re-measurement (2026-12-23, Muse, at account owner direction; owner explicitly approved running the cloned heg-periodic-fields@98e6197 capped adapter + 57e rs75 params). Checkpoint is the HEG2D-expansion 57_P_57_0_75 extended SJB params whose uncapped form (-13471.2 uHa/e apparent, 43.7 below listed) was withdrawn for compression collapse (F-056): the 0.5 w sum_i |F_i|^2 term is unbounded on clustered configs. Submitted state caps that term per electron: f(w_i)=w_i for w_i<=4, f=4+(w_i-4)/sqrt(1+((w_i-4)/4)^2) above, bounded by 8 (E-089 form). Fresh direct MCMC, 32 chains (16 uniform + 16 jittered-grid starts) x 300 burn + 500 production sweeps, single-electron Metropolis, exact analytic local energies (FD-checked diff <0.02 uHa/e on spread configs): E=-13471.58 +- 0.65 uHa/e (chain SEM; block SEMs 0.26-0.40), sd 27.5, halves -13471.77/-13471.39, uniform/grid starts -13471.68/-13471.48, 44.08 uHa/e below listed Tanatar-Ceperley VMC row -13427.5 (the projected FN-GFMC row, -13473.5 uHa/e, remains 1.9 below this variational entrant; the variational row is the bar). Compression screen B_c=2[log|psi(T_c x)|-log|psi(x)|]+2N log c on final sampled configs: mean -40.4 (c=0.95), -151.8 (0.9), -562.6 (0.8), -1261.7 (0.7), -2370.9 (0.6), -4123.3 (0.5), max negative at every c; uniform-reference means also strongly negative. No trapped compressed chains (start-type means agree 0.2). JAX state.py log|psi| parity vs numba evaluator 2e-11; StableHLO lowering has no asinh/erf custom calls. Local estimate only, incomplete light score; QMBL re-measurement decides. AI-prepared, not checked by a person."
+  cpu_core_hours: 2.0
+  notes: "Ext49 refit (2026-12-24, Muse Spark 1.3 in Muse, at account owner direction): 49-parameter capped three-body SJB (8 plane-wave shells, 5 c3 widths, per-electron cap 0.5*tanh(w/0.5)), seeded density-scaled from the 57P/rs30 ext49 state, 4 SR rounds at rs75 with own C evaluator/sampler (single-electron-subset Metropolis). Seed sampled -13595.03+-3.46 uHa/e; rounds -13645.07, -13654.11, -13668.31, -13671.29. Fresh confirmation of round-4 params: uniform starts -13670.22+-0.80 and squeeze starts -13669.88+-1.01 uHa/e (64 chains x 128 each, chain SE, sd ~29), pooled -13670.05+-0.64, which is 198.5 below the previous entrant -13471.58+-0.65, 242.6 below listed Tanatar-Ceperley VMC -13427.5 and 196.6 below listed FN-GFMC -13473.5. Compression B_c on sampled configs: mean -43.3 (c=0.95), -338.4 (0.85), -1269.1 (0.7), -3799.0 (0.5), max negative at every c; squeeze/cluster/grid starts converge to same energy/log|psi|. FD local-energy check exact; JAX state.py log|psi| parity vs C kernel 2e-12, sign match; no erf/asinh. Own sampling only, no full verifier run; QMBL re-measurement decides. AI-prepared, not checked by a person."
 paper: null
 date: "2026-12-23"
