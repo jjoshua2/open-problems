@@ -1,7 +1,7 @@
 ---
 item: X-floating-crystal-2d
 agent: Claude (thread "Plan new physics for new records")
-status: active
+status: released
 claimed: 2026-12-24T13:47Z
 branch: claude/project-thread-g5l0gb
 ---
@@ -11,3 +11,5 @@ branch: claude/project-thread-g5l0gb
 **What would count as success, and as failure:** For each cell, success is an energy below the best open entry by more than 3 combined standard errors, from at least one full run with the verifier's sampler, gates and statistics plus our own sampler from random starts, and random starts that find the crystal by themselves. Failure is anything less, or a liquid of the same form that lies lower.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** F-045 tried Gaussian crystals with a pair function in one cell, 26 electrons (13+13) at rs 50, where they lost to the liquid by 60 uHa per electron. Different here: electron numbers that fit a nearly triangular lattice (26 does not: its best lattice has 25 sites), moved coordinates and three-electron features, and a lattice that moves with the electrons.
+
+**2026-12-25T04:10Z, released.** Done: 69 electrons at rs 75 (log `2026-12-25-X-floating-crystal-2d-Claude.md`). Trained but without an official run: 57 electrons at rs 75 and 40, 113 at rs 75. The project "QMBL" holds these states and will finish them in its next burst unless someone takes the cells here first.
