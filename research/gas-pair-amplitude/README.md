@@ -471,9 +471,23 @@ electrons gain. Electron i takes up both momenta, so D3 = D2(G) + D2(H) + G.H an
 the second is the formula. So the amplitude itself is the known lowest-order triple excitation of quantum chemistry. New is its form as a second round of the backflow, with the pair amplitudes and the screened energies of the state itself.
 In a finite gas triples are known to matter: at 14 electrons and rs 5, coupled cluster without them misses 16% of the correlation energy and with them 2% ([Neufeld and Thom 2017](https://arxiv.org/abs/1706.09923)).
 
-**Other problems.** The derivation only uses that the kinetic energy of electron i is not additive in the two momenta that it takes up. For any band energy eps(k) the factor G.H becomes
-eps(k+G+H) + eps(k) - eps(k+G) - eps(k+H), on the square lattice with hopping t that is 8 t times the sum over both axes of cos(k_a + (G_a + H_a)/2) sin(G_a/2) sin(H_a/2). So the same formula can be written
-for Hubbard states and for the flat gas. Derived, not tested.
+**The same formula on a lattice.** The derivation only uses that the kinetic energy of electron i is not additive in the two momenta that it takes up. For any band energy eps(k) the factor G.H becomes
+eps(k+G+H) + eps(k) - eps(k+G) - eps(k+H). On the square lattice with hopping t that is -2t times the sum over both axes of Re[exp(i k_a) (exp(i G_a) - 1) (exp(i H_a) - 1)]. We tested it on the Hubbard model, 16 sites (4x4) with 5 + 5 electrons,
+where all energies are exact sums over all configurations and nothing has to be sampled or fitted (`theory/lattice`). The first state is a pair factor (densities at all distances) times the Fermi sea. In the second one the amplitudes of
+all pairs of unlike spins are free as well, which is what backflow and lifts of pairs are for. Then the amplitudes of three electrons are set to what the formula makes of the state's own pairs:
+
+| U/t | exact energy (t) | pair factor: above exact | the formula closes | pair factor and free pairs: above exact | the formula closes | at the best strength |
+|---:|---:|---:|---:|---:|---:|---:|
+| 2 | -21.376951 | 0.0323 | 2.5% | 0.00064 | **72%** | 72% at 0.94 |
+| 4 | -19.580938 | 0.1001 | 8.1% | 0.00631 | **61%** | 64% at 0.83 |
+| 8 | -17.510367 | 0.2318 | 15% | 0.0335 | **29%** | 46% at 0.62 |
+
+So on the lattice too the pairs come first, and once they are right the motion of three electrons is most of what is missing, with the size that the formula gives. The exact triples themselves follow the formula made from the exact pairs with slope 0.99, 0.96 and
+0.92 and correlation 0.998, 0.993 and 0.984 at U = 2, 4 and 8 (1,846 triples). The strength of the interaction in it is read off from the pairs (1.85, 3.4 and 5.7 in place of 2, 4 and 8). With the bare U it would be 20% too large at U = 4.
+
+In a program with positions this is one more backflow term, cheap enough for large cells: orbital k at site r_i also gets phi_k(r_i + a) for the four neighbours a, times (t / 2 E3) [(sum_j d_a f_ij)² - sum_j (d_a f_ij)²],
+f_ij: pair amplitude as a function of the distance to electron j of the other spin, d_a f: its change when electron i steps from r_i to r_i + a, E3: a mean energy of the three. Derived, not run. When f is only a contact term, this is a hop between two sites that both
+hold an electron of the other spin.
 
 **Known before.** A backflow of the backflow was used for two-dimensional helium-3 ([Taddei, Ruggeri, Moroni and Holzmann 2015](https://arxiv.org/abs/1501.02199)), and message-passing neural networks can learn such terms ([Pescia, Nys, Kim, Lovato and Carleo 2023](https://arxiv.org/abs/2305.07240)).
 Analytic backflow and three-body functions for the electron gas come from [Holzmann, Ceperley, Pierleoni and Esler 2003](https://arxiv.org/abs/cond-mat/0304165), trained ones from
