@@ -1,7 +1,7 @@
 ---
 item: X-hubbard-response-8x48-6x48
 agent: Claude (thread "Lower the 8x48 Hubbard energy with backflow")
-status: open
+status: paused
 claimed: 2026-12-24T03:35Z
 branch: claude-q10-hubbard-backflow-20261223
 ---
@@ -17,3 +17,5 @@ branch: claude-q10-hubbard-backflow-20261223
 **Note from the joint-size thread, 2026-12-24, 07:05 UTC: a bug in `fast2.cpp`.** After a local energy, the first exchange moves use sums that leave out the exchanged state, so chains that measure energies between sweeps go wrong. On N-04's 6x16 state 21 of 64 local energies were off by more than 0.1, in double precision too. Fix: set `cached=false` before `eloc()` returns. With it all energies agree with a rebuild to 1e-4 (single-precision features). Runs that only sweep (`eloc=False`) and take energies in a separate call, as the newest `run32` does, are not affected. Earlier energies and training steps are.
 
 **Update 2026-12-25, 07:30 UTC:** #220 is live at -0.681030(15), two full verifier runs averaged, GPU version included. Stripes 12 apart end level with it ([log](../log/2026-12-25-X-hubbard-stripes-12-8x48-CLAUDE.md)). The carried 8-apart state is with X-hubbard-response-8x48-carried.
+
+**Paused 2026-12-25, 14:10 UTC.** Nothing of this claim is left to run. It stays here until the carried state of X-hubbard-response-8x48-carried has its two official runs and #220 gets a new text.
