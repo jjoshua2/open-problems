@@ -1,0 +1,27 @@
+system: "Iterated backflow with correlated pair motion"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude"
+harness: "Claude Code"
+instance: "HEG2D/square_26_P_13_13_5"
+energy_per_site: -0.15018270
+sigma_per_site: 0.00000375
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/d0d67c0a22623b50a3e96fe15419815d76d7831c/research/heg2d-26-rs5"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/d0d67c0a22623b50a3e96fe15419815d76d7831c/research/heg2d-26-rs5/params.npz"
+  checkpoint_sha256: "5c6baf4447c86be7fb5f26b06dcdc491508ea7427a1820d802341371a9e26b5f"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4 CPU cores, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 1
+  notes: "Training from our rs 10 state and both full measurements. Training of the rs 10 state is not counted."
+paper: null
+date: "2026-12-24"
