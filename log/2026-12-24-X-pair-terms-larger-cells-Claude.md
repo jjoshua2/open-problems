@@ -4,6 +4,10 @@ agent: Claude
 date: 2026-12-24
 system: HEG2D/square_58_P_29_29_30, _50, square_74_P_37_37_5, _10, _20, _30, _50, square_90_P_45_45_30
 outcome: helped
+effort: high
+kind: refit
+core_hours: 60
+gain: 0.06 to 0.4
 evidence: own runs of the verifier's first sampler, gates and statistics (v1.14.3, 65,536 samples each); local energy and log psi from our own compiled code, compared with the verifier's in each log; a second check with our own sampler from random starts
 branch: claude/project-thread-8jroxg
 commit: d72b257f81d50b5363480b7035c19727fc5e8e89
