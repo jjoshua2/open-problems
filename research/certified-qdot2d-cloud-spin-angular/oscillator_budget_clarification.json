@@ -1,0 +1,113 @@
+{
+  "QDot2D/harmonic_3_O_2_1_w0.25": {
+    "oscillator_quanta_expectation_upper": "67333464163/25000000000",
+    "integer_angular_energy_budget": 2,
+    "minimal_shell_Lz": null
+  },
+  "QDot2D/harmonic_3_O_2_1_w0.28": {
+    "oscillator_quanta_expectation_upper": "18358599313013/7000000000000",
+    "integer_angular_energy_budget": 2,
+    "minimal_shell_Lz": null
+  },
+  "QDot2D/harmonic_3_O_2_1_w0.444445": {
+    "oscillator_quanta_expectation_upper": "13096482500883837/5555562500000000",
+    "integer_angular_energy_budget": 2,
+    "minimal_shell_Lz": null
+  },
+  "QDot2D/harmonic_3_O_2_1_w1": {
+    "oscillator_quanta_expectation_upper": "490262186283/250000000000",
+    "integer_angular_energy_budget": 1,
+    "minimal_shell_Lz": [
+      -1,
+      1
+    ]
+  },
+  "QDot2D/harmonic_3_O_2_1_w1.77778": {
+    "oscillator_quanta_expectation_upper": "38779978892235493/22222250000000000",
+    "integer_angular_energy_budget": 1,
+    "minimal_shell_Lz": [
+      -1,
+      1
+    ]
+  },
+  "QDot2D/harmonic_3_O_2_1_w4": {
+    "oscillator_quanta_expectation_upper": "1481185830228989060307/995093360064155000000",
+    "integer_angular_energy_budget": 1,
+    "minimal_shell_Lz": [
+      -1,
+      1
+    ]
+  },
+  "QDot2D/harmonic_4_O_3_1_w0.28": {
+    "oscillator_quanta_expectation_upper": "3431230334367/700000000000",
+    "integer_angular_energy_budget": 4,
+    "minimal_shell_Lz": null
+  },
+  "QDot2D/harmonic_6_O_3_3_w4": {
+    "oscillator_quanta_expectation_upper": "311729011851/50000000000",
+    "integer_angular_energy_budget": 6,
+    "minimal_shell_Lz": null
+  },
+  "QDot2D/harmonic_6_O_3_3_w100": {
+    "oscillator_quanta_expectation_upper": "10758972905813647/2469190199097000",
+    "integer_angular_energy_budget": 4,
+    "minimal_shell_Lz": [
+      0
+    ]
+  },
+  "QDot2D/harmonic_6_O_3_3_w0.01": {
+    "oscillator_quanta_expectation_upper": "15427211154071/500000000000",
+    "integer_angular_energy_budget": 30,
+    "minimal_shell_Lz": null
+  },
+  "QDot2D/harmonic_6_O_3_3_w0.1": {
+    "oscillator_quanta_expectation_upper": "15313468995611/1000000000000",
+    "integer_angular_energy_budget": 15,
+    "minimal_shell_Lz": null
+  },
+  "QDot2D/harmonic_9_O_6_3_w3": {
+    "oscillator_quanta_expectation_upper": "1160884447507/75000000000",
+    "integer_angular_energy_budget": 15,
+    "minimal_shell_Lz": null
+  },
+  "QDot2D/harmonic_8_O_5_3_w0.25": {
+    "oscillator_quanta_expectation_upper": "22292056550017/1000000000000",
+    "integer_angular_energy_budget": 22,
+    "minimal_shell_Lz": null
+  },
+  "QDot2D/harmonic_9_O_6_3_w0.04": {
+    "oscillator_quanta_expectation_upper": "625855300469/12500000000",
+    "integer_angular_energy_budget": 50,
+    "minimal_shell_Lz": null
+  },
+  "QDot2D/harmonic_40_O_20_20_w0.28": {
+    "oscillator_quanta_expectation_upper": "1505227534451173/3500000000000",
+    "integer_angular_energy_budget": 430,
+    "minimal_shell_Lz": null
+  },
+  "QDot2D/harmonic_40_O_20_20_w0.5": {
+    "oscillator_quanta_expectation_upper": "180559179560847/500000000000",
+    "integer_angular_energy_budget": 361,
+    "minimal_shell_Lz": null
+  },
+  "QDot2D/harmonic_40_O_20_20_w1": {
+    "oscillator_quanta_expectation_upper": "4532634717274851651/16276069207400000",
+    "integer_angular_energy_budget": 278,
+    "minimal_shell_Lz": null
+  },
+  "QDot2D/harmonic_60_O_30_30_w0.28": {
+    "oscillator_quanta_expectation_upper": "6102768076127987/7000000000000",
+    "integer_angular_energy_budget": 871,
+    "minimal_shell_Lz": null
+  },
+  "QDot2D/harmonic_60_O_30_30_w0.5": {
+    "oscillator_quanta_expectation_upper": "362748650451001/500000000000",
+    "integer_angular_energy_budget": 725,
+    "minimal_shell_Lz": null
+  },
+  "QDot2D/harmonic_60_O_30_30_w1": {
+    "oscillator_quanta_expectation_upper": "166886616112687043/320101127000000",
+    "integer_angular_energy_budget": 521,
+    "minimal_shell_Lz": null
+  }
+}

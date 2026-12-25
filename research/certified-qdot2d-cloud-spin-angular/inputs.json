@@ -1,0 +1,707 @@
+{
+  "targets": [
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w0.25",
+      "n": 3,
+      "a": 2,
+      "b": 1,
+      "w": "0.25",
+      "u": "2.039532484357",
+      "l": "196385279/100000000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5747"
+    },
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w0.28",
+      "n": 3,
+      "a": 2,
+      "b": 1,
+      "w": "0.28",
+      "u": "2.233511681487",
+      "l": "10748053/5000000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5748"
+    },
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w0.444445",
+      "n": 3,
+      "a": 2,
+      "b": 1,
+      "w": "0.444445",
+      "u": "3.247205406080",
+      "l": "1559755369/500000000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5749"
+    },
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w1",
+      "n": 3,
+      "a": 2,
+      "b": 1,
+      "w": "1",
+      "u": "6.361621015783",
+      "l": "61186579/10000000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5711"
+    },
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w1.77778",
+      "n": 3,
+      "a": 2,
+      "b": 1,
+      "w": "1.77778",
+      "u": "10.385866566373",
+      "l": "1005458841/100000000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5712"
+    },
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w4",
+      "n": 3,
+      "a": 2,
+      "b": 1,
+      "w": "4",
+      "u": "21.126086997300",
+      "l": "25785203/1250000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5713"
+    },
+    {
+      "id": "QDot2D/harmonic_4_O_3_1_w0.28",
+      "n": 4,
+      "a": 3,
+      "b": 1,
+      "w": "0.28",
+      "u": "3.716754860711",
+      "l": "353625649/100000000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5737"
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w4",
+      "n": 6,
+      "a": 3,
+      "b": 3,
+      "w": "4",
+      "u": "62.2131822383",
+      "l": "235/4",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5980"
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w100",
+      "n": 6,
+      "a": 3,
+      "b": 3,
+      "w": "100",
+      "u": "1119.7440272966",
+      "l": "11129/10",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5981"
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "n": 6,
+      "a": 3,
+      "b": 3,
+      "w": "0.01",
+      "u": "0.696626417026",
+      "l": "315569/500000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L2637"
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.1",
+      "n": 6,
+      "a": 3,
+      "b": 3,
+      "w": "0.1",
+      "u": "3.563194959374",
+      "l": "25809741/8000000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5740"
+    },
+    {
+      "id": "QDot2D/harmonic_9_O_6_3_w3",
+      "n": 9,
+      "a": 6,
+      "b": 3,
+      "w": "3",
+      "u": "97.343290013077",
+      "l": "4463745529/50000000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L6003"
+    },
+    {
+      "id": "QDot2D/harmonic_8_O_5_3_w0.25",
+      "n": 8,
+      "a": 5,
+      "b": 3,
+      "w": "0.25",
+      "u": "11.832461502460",
+      "l": "1048117789/100000000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L6000"
+    },
+    {
+      "id": "QDot2D/harmonic_9_O_6_3_w0.04",
+      "n": 9,
+      "a": 6,
+      "b": 3,
+      "w": "0.04",
+      "u": "3.989075501250",
+      "l": "3530429/1000000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L2665"
+    },
+    {
+      "id": "QDot2D/harmonic_40_O_20_20_w0.28",
+      "n": 40,
+      "a": 20,
+      "b": 20,
+      "w": "0.28",
+      "u": "205.917644488",
+      "l": "38456873/200000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L2625"
+    },
+    {
+      "id": "QDot2D/harmonic_40_O_20_20_w0.5",
+      "n": 40,
+      "a": 20,
+      "b": 20,
+      "w": "0.5",
+      "u": "308.602057441",
+      "l": "288824091/1000000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L2626"
+    },
+    {
+      "id": "QDot2D/harmonic_40_O_20_20_w1",
+      "n": 40,
+      "a": 20,
+      "b": 20,
+      "w": "1",
+      "u": "505.154143107",
+      "l": "94905577/200000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L2627"
+    },
+    {
+      "id": "QDot2D/harmonic_60_O_30_30_w0.28",
+      "n": 60,
+      "a": 30,
+      "b": 30,
+      "w": "0.28",
+      "u": "408.144712651",
+      "l": "3861143/10000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L2651"
+    },
+    {
+      "id": "QDot2D/harmonic_60_O_30_30_w0.5",
+      "n": 60,
+      "a": 30,
+      "b": 30,
+      "w": "0.5",
+      "u": "610.131688531",
+      "l": "72265569/125000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L2652"
+    },
+    {
+      "id": "QDot2D/harmonic_60_O_30_30_w1",
+      "n": 60,
+      "a": 30,
+      "b": 30,
+      "w": "1",
+      "u": "994.709009292",
+      "l": "945036541/1000000",
+      "lower_ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L2653"
+    }
+  ],
+  "auxiliary": [
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w0.25",
+      "l": "196385279/100000000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5747"
+    },
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w0.28",
+      "l": "10748053/5000000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5748"
+    },
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w0.444445",
+      "l": "1559755369/500000000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5749"
+    },
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w1",
+      "l": "61186579/10000000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5711"
+    },
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w1.77778",
+      "l": "1005458841/100000000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5712"
+    },
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w4",
+      "l": "25785203/1250000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5713"
+    },
+    {
+      "id": "QDot2D/harmonic_40_O_20_20_w0.28",
+      "l": "38456873/200000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L2625"
+    },
+    {
+      "id": "QDot2D/harmonic_40_O_20_20_w0.5",
+      "l": "288824091/1000000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L2626"
+    },
+    {
+      "id": "QDot2D/harmonic_40_O_20_20_w1",
+      "l": "94905577/200000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L2627"
+    },
+    {
+      "id": "QDot2D/harmonic_4_O_3_1_w0.28",
+      "l": "353625649/100000000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5737"
+    },
+    {
+      "id": "QDot2D/harmonic_60_O_30_30_w0.28",
+      "l": "3861143/10000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L2651"
+    },
+    {
+      "id": "QDot2D/harmonic_60_O_30_30_w0.5",
+      "l": "72265569/125000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L2652"
+    },
+    {
+      "id": "QDot2D/harmonic_60_O_30_30_w1",
+      "l": "945036541/1000000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L2653"
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "l": "315569/500000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L2637"
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.015625",
+      "l": "8592017/10000000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5751"
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.0277778",
+      "l": "1288208967/1000000000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5752"
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.0625",
+      "l": "2296796879/1000000000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5739"
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.1",
+      "l": "25809741/8000000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5740"
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.25",
+      "l": "1584396053/250000000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5741"
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.28",
+      "l": "862408447/125000000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5742"
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.5",
+      "l": "10716851311/1000000000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5743"
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w1",
+      "l": "4605782561/250000000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5744"
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w100",
+      "l": "11129/10",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5981"
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w4",
+      "l": "235/4",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L5980"
+    },
+    {
+      "id": "QDot2D/harmonic_8_O_5_3_w0.25",
+      "l": "1048117789/100000000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L6000"
+    },
+    {
+      "id": "QDot2D/harmonic_8_O_5_3_w0.28",
+      "l": "569699969/50000000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L6001"
+    },
+    {
+      "id": "QDot2D/harmonic_9_O_6_3_w0.01",
+      "l": "1368841/1000000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L2664"
+    },
+    {
+      "id": "QDot2D/harmonic_9_O_6_3_w0.04",
+      "l": "3530429/1000000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L2665"
+    },
+    {
+      "id": "QDot2D/harmonic_9_O_6_3_w0.28",
+      "l": "28130703/2000000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L6002"
+    },
+    {
+      "id": "QDot2D/harmonic_9_O_6_3_w3",
+      "l": "4463745529/50000000",
+      "ref": "https://github.com/jjoshua2/open-problems/blob/116d580e76973de200307867f4bc0faa7560f574/CERTIFIED_LOWER_BOUNDS.md#L6003"
+    }
+  ],
+  "sources": [
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w0.25",
+      "sha": "27544f6a7001e886a08f24083e6f207b92fa376e",
+      "live": "27544f6a7001e886a08f24083e6f207b92fa376e",
+      "error": false,
+      "params": {
+        "omega": 0.25,
+        "N_up": 2,
+        "N_dn": 1
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w0.28",
+      "sha": "168bd1f8022dfc3d24c6d3b4f17c855a33a78eac",
+      "live": "168bd1f8022dfc3d24c6d3b4f17c855a33a78eac",
+      "error": false,
+      "params": {
+        "omega": 0.28,
+        "N_up": 2,
+        "N_dn": 1
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w0.444445",
+      "sha": "26458c49d65b292ee3d36161c95946705406d585",
+      "live": "26458c49d65b292ee3d36161c95946705406d585",
+      "error": false,
+      "params": {
+        "omega": 0.444445,
+        "N_up": 2,
+        "N_dn": 1
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w1",
+      "sha": "555d05a12c9cb1cac8bb316d95cc5485481be51b",
+      "live": "555d05a12c9cb1cac8bb316d95cc5485481be51b",
+      "error": false,
+      "params": {
+        "omega": 1,
+        "N_up": 2,
+        "N_dn": 1
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w1.77778",
+      "sha": "d30fd919b330b4b3ab070ab9411db6d32c36b903",
+      "live": "d30fd919b330b4b3ab070ab9411db6d32c36b903",
+      "error": false,
+      "params": {
+        "omega": 1.77778,
+        "N_up": 2,
+        "N_dn": 1
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w4",
+      "sha": "c36a58b43fec4994acc7cd16bd095f590249dbaa",
+      "live": "c36a58b43fec4994acc7cd16bd095f590249dbaa",
+      "error": false,
+      "params": {
+        "omega": 4,
+        "N_up": 2,
+        "N_dn": 1
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_40_O_20_20_w0.28",
+      "sha": "9b46a50bfb5704c3e7c3faa452a1bb780db6ec2e",
+      "live": "9b46a50bfb5704c3e7c3faa452a1bb780db6ec2e",
+      "error": false,
+      "params": {
+        "omega": 0.28,
+        "N_up": 20,
+        "N_dn": 20
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_40_O_20_20_w0.5",
+      "sha": "f632f3400e64b909f23d75172605b22079c94bcb",
+      "live": "f632f3400e64b909f23d75172605b22079c94bcb",
+      "error": false,
+      "params": {
+        "omega": 0.5,
+        "N_up": 20,
+        "N_dn": 20
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_40_O_20_20_w1",
+      "sha": "5f59c0b541f80450f245026bf51a2f7a999d55dd",
+      "live": "5f59c0b541f80450f245026bf51a2f7a999d55dd",
+      "error": false,
+      "params": {
+        "omega": 1,
+        "N_up": 20,
+        "N_dn": 20
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_4_O_3_1_w0.28",
+      "sha": "d48f26710805c00d7bc0c21ed1c2e00cc5f6b262",
+      "live": "d48f26710805c00d7bc0c21ed1c2e00cc5f6b262",
+      "error": false,
+      "params": {
+        "omega": 0.28,
+        "N_up": 3,
+        "N_dn": 1
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_60_O_30_30_w0.28",
+      "sha": "ea7349163f31b6dc3900e4c53bfb327e6bd904b0",
+      "live": "ea7349163f31b6dc3900e4c53bfb327e6bd904b0",
+      "error": false,
+      "params": {
+        "omega": 0.28,
+        "N_up": 30,
+        "N_dn": 30
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_60_O_30_30_w0.5",
+      "sha": "b083696f547c20dd26949c65042286043a48daa4",
+      "live": "b083696f547c20dd26949c65042286043a48daa4",
+      "error": false,
+      "params": {
+        "omega": 0.5,
+        "N_up": 30,
+        "N_dn": 30
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_60_O_30_30_w1",
+      "sha": "1e67185dfddd30125169fda618bf57a4c7a14b8b",
+      "live": "1e67185dfddd30125169fda618bf57a4c7a14b8b",
+      "error": false,
+      "params": {
+        "omega": 1,
+        "N_up": 30,
+        "N_dn": 30
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "sha": "9954998280ecd54cc0e72eef634f47d3a02acca0",
+      "live": "9954998280ecd54cc0e72eef634f47d3a02acca0",
+      "error": false,
+      "params": {
+        "omega": 0.01,
+        "N_up": 3,
+        "N_dn": 3
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.015625",
+      "sha": "e7c821f99dd2625b0c8f36ddaab0180d0e5f77b2",
+      "live": "e7c821f99dd2625b0c8f36ddaab0180d0e5f77b2",
+      "error": false,
+      "params": {
+        "omega": 0.015625,
+        "N_up": 3,
+        "N_dn": 3
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.0277778",
+      "sha": "e6d29352be5a55a132d41d5173150d59775b8ab8",
+      "live": "e6d29352be5a55a132d41d5173150d59775b8ab8",
+      "error": false,
+      "params": {
+        "omega": 0.027777777777777776,
+        "N_up": 3,
+        "N_dn": 3
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.0625",
+      "sha": "71a7e7c0648b6bd13853dff77834cd0254b08373",
+      "live": "71a7e7c0648b6bd13853dff77834cd0254b08373",
+      "error": false,
+      "params": {
+        "omega": 0.0625,
+        "N_up": 3,
+        "N_dn": 3
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.1",
+      "sha": "a470b116e5534a89f15b04bcc5c1cba3dc337c51",
+      "live": "a470b116e5534a89f15b04bcc5c1cba3dc337c51",
+      "error": false,
+      "params": {
+        "omega": 0.1,
+        "N_up": 3,
+        "N_dn": 3
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.25",
+      "sha": "6f08ee6fc890a3d5202fcf8ad2bcdfe18229ede2",
+      "live": "6f08ee6fc890a3d5202fcf8ad2bcdfe18229ede2",
+      "error": false,
+      "params": {
+        "omega": 0.25,
+        "N_up": 3,
+        "N_dn": 3
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.28",
+      "sha": "62572af73543882bbddb95db649bd6b1a18c6920",
+      "live": "62572af73543882bbddb95db649bd6b1a18c6920",
+      "error": false,
+      "params": {
+        "omega": 0.28,
+        "N_up": 3,
+        "N_dn": 3
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.5",
+      "sha": "fa9aa44146d68c6850b79d3a09a83953d0bcb228",
+      "live": "fa9aa44146d68c6850b79d3a09a83953d0bcb228",
+      "error": false,
+      "params": {
+        "omega": 0.5,
+        "N_up": 3,
+        "N_dn": 3
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w1",
+      "sha": "b000b60c5d8beaeac587e07835ce9e03eaffc7b2",
+      "live": "b000b60c5d8beaeac587e07835ce9e03eaffc7b2",
+      "error": false,
+      "params": {
+        "omega": 1,
+        "N_up": 3,
+        "N_dn": 3
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w100",
+      "sha": "0fbd021258afdc873e9f9d4df87c49328f60b9d6",
+      "live": "0fbd021258afdc873e9f9d4df87c49328f60b9d6",
+      "error": false,
+      "params": {
+        "omega": 100,
+        "N_up": 3,
+        "N_dn": 3
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w4",
+      "sha": "28cd04c4f0c7f2c582601d2b94654c3904981dec",
+      "live": "28cd04c4f0c7f2c582601d2b94654c3904981dec",
+      "error": false,
+      "params": {
+        "omega": 4,
+        "N_up": 3,
+        "N_dn": 3
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_8_O_5_3_w0.25",
+      "sha": "0d3137cecd515db0e5c28b1ace47f0c562bcc824",
+      "live": "0d3137cecd515db0e5c28b1ace47f0c562bcc824",
+      "error": false,
+      "params": {
+        "omega": 0.25,
+        "N_up": 5,
+        "N_dn": 3
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_8_O_5_3_w0.28",
+      "sha": "8019f46d1d7e52391626b21e5a8b4e51828a1339",
+      "live": "8019f46d1d7e52391626b21e5a8b4e51828a1339",
+      "error": false,
+      "params": {
+        "omega": 0.28,
+        "N_up": 5,
+        "N_dn": 3
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_9_O_6_3_w0.01",
+      "sha": "a8b5d607dcf4aca0a2743fba810ab0febba100ae",
+      "live": "a8b5d607dcf4aca0a2743fba810ab0febba100ae",
+      "error": false,
+      "params": {
+        "omega": 0.01,
+        "N_up": 6,
+        "N_dn": 3
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_9_O_6_3_w0.04",
+      "sha": "3efc8b6fab78e37686680780aca8bf0216c03fe9",
+      "live": "3efc8b6fab78e37686680780aca8bf0216c03fe9",
+      "error": false,
+      "params": {
+        "omega": 0.04,
+        "N_up": 6,
+        "N_dn": 3
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_9_O_6_3_w0.28",
+      "sha": "fa85e344fe04d478e7d47e14c638d55fa28892b2",
+      "live": "fa85e344fe04d478e7d47e14c638d55fa28892b2",
+      "error": false,
+      "params": {
+        "omega": 0.28,
+        "N_up": 6,
+        "N_dn": 3
+      }
+    },
+    {
+      "id": "QDot2D/harmonic_9_O_6_3_w3",
+      "sha": "1e438ddf93f014aa886a42980becccf189d62d12",
+      "live": "1e438ddf93f014aa886a42980becccf189d62d12",
+      "error": false,
+      "params": {
+        "omega": 3,
+        "N_up": 6,
+        "N_dn": 3
+      }
+    }
+  ],
+  "provenance": {
+    "catalog": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "catalog_pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "rules_blob": "205e4f47964f390648b219da118705504f92b896",
+    "lower_register_pin": "19949d70813ed8b9c15db4cb900a443e86af8559",
+    "upper_proofs": [
+      "4a1637f829172933093fcf8f53253445fa6817c1/research/certified-qdot3-continuum",
+      "f0168607f6a935cd6e1cec98269c8aa725239ec5/research/certified-qdot4-continuum",
+      "b091fee36e8609864e734b5b17a9fb93f1485ea8/research/certified-qdot6-continuum",
+      "c2640511e3631ddcde57727b90913ffbc2bcadd4/research/certified-qdot6-low-continuum",
+      "c2640511e3631ddcde57727b90913ffbc2bcadd4/research/certified-qdot9-continuum",
+      "d0c0c583ed421d094a46cad339feced4366514ef/research/certified-qdot8-9-continuum",
+      "1c61f98ea27174a4767c3f3ce0b2011d1b19485a/research/certified-qdot-large-hf"
+    ],
+    "upper_issue_refs": [
+      "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/59",
+      "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/60"
+    ]
+  }
+}

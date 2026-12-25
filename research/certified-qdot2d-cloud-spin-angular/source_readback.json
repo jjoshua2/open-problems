@@ -1,0 +1,422 @@
+[
+  {
+    "id": "QDot2D/harmonic_3_O_2_1_w0.25",
+    "expected": "27544f6a7001e886a08f24083e6f207b92fa376e",
+    "pin": "27544f6a7001e886a08f24083e6f207b92fa376e",
+    "live": "27544f6a7001e886a08f24083e6f207b92fa376e",
+    "params": true,
+    "actual": {
+      "omega": 0.25,
+      "N_up": 2,
+      "N_dn": 1
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_3_O_2_1_w0.28",
+    "expected": "168bd1f8022dfc3d24c6d3b4f17c855a33a78eac",
+    "pin": "168bd1f8022dfc3d24c6d3b4f17c855a33a78eac",
+    "live": "168bd1f8022dfc3d24c6d3b4f17c855a33a78eac",
+    "params": true,
+    "actual": {
+      "omega": 0.28,
+      "N_up": 2,
+      "N_dn": 1
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_3_O_2_1_w0.444445",
+    "expected": "26458c49d65b292ee3d36161c95946705406d585",
+    "pin": "26458c49d65b292ee3d36161c95946705406d585",
+    "live": "26458c49d65b292ee3d36161c95946705406d585",
+    "params": true,
+    "actual": {
+      "omega": 0.444445,
+      "N_up": 2,
+      "N_dn": 1
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_3_O_2_1_w1",
+    "expected": "555d05a12c9cb1cac8bb316d95cc5485481be51b",
+    "pin": "555d05a12c9cb1cac8bb316d95cc5485481be51b",
+    "live": "555d05a12c9cb1cac8bb316d95cc5485481be51b",
+    "params": true,
+    "actual": {
+      "omega": 1,
+      "N_up": 2,
+      "N_dn": 1
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_3_O_2_1_w1.77778",
+    "expected": "d30fd919b330b4b3ab070ab9411db6d32c36b903",
+    "pin": "d30fd919b330b4b3ab070ab9411db6d32c36b903",
+    "live": "d30fd919b330b4b3ab070ab9411db6d32c36b903",
+    "params": true,
+    "actual": {
+      "omega": 1.77778,
+      "N_up": 2,
+      "N_dn": 1
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_3_O_2_1_w4",
+    "expected": "c36a58b43fec4994acc7cd16bd095f590249dbaa",
+    "pin": "c36a58b43fec4994acc7cd16bd095f590249dbaa",
+    "live": "c36a58b43fec4994acc7cd16bd095f590249dbaa",
+    "params": true,
+    "actual": {
+      "omega": 4,
+      "N_up": 2,
+      "N_dn": 1
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_40_O_20_20_w0.28",
+    "expected": "9b46a50bfb5704c3e7c3faa452a1bb780db6ec2e",
+    "pin": "9b46a50bfb5704c3e7c3faa452a1bb780db6ec2e",
+    "live": "9b46a50bfb5704c3e7c3faa452a1bb780db6ec2e",
+    "params": true,
+    "actual": {
+      "omega": 0.28,
+      "N_up": 20,
+      "N_dn": 20
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_40_O_20_20_w0.5",
+    "expected": "f632f3400e64b909f23d75172605b22079c94bcb",
+    "pin": "f632f3400e64b909f23d75172605b22079c94bcb",
+    "live": "f632f3400e64b909f23d75172605b22079c94bcb",
+    "params": true,
+    "actual": {
+      "omega": 0.5,
+      "N_up": 20,
+      "N_dn": 20
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_40_O_20_20_w1",
+    "expected": "5f59c0b541f80450f245026bf51a2f7a999d55dd",
+    "pin": "5f59c0b541f80450f245026bf51a2f7a999d55dd",
+    "live": "5f59c0b541f80450f245026bf51a2f7a999d55dd",
+    "params": true,
+    "actual": {
+      "omega": 1,
+      "N_up": 20,
+      "N_dn": 20
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_4_O_3_1_w0.28",
+    "expected": "d48f26710805c00d7bc0c21ed1c2e00cc5f6b262",
+    "pin": "d48f26710805c00d7bc0c21ed1c2e00cc5f6b262",
+    "live": "d48f26710805c00d7bc0c21ed1c2e00cc5f6b262",
+    "params": true,
+    "actual": {
+      "omega": 0.28,
+      "N_up": 3,
+      "N_dn": 1
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_60_O_30_30_w0.28",
+    "expected": "ea7349163f31b6dc3900e4c53bfb327e6bd904b0",
+    "pin": "ea7349163f31b6dc3900e4c53bfb327e6bd904b0",
+    "live": "ea7349163f31b6dc3900e4c53bfb327e6bd904b0",
+    "params": true,
+    "actual": {
+      "omega": 0.28,
+      "N_up": 30,
+      "N_dn": 30
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_60_O_30_30_w0.5",
+    "expected": "b083696f547c20dd26949c65042286043a48daa4",
+    "pin": "b083696f547c20dd26949c65042286043a48daa4",
+    "live": "b083696f547c20dd26949c65042286043a48daa4",
+    "params": true,
+    "actual": {
+      "omega": 0.5,
+      "N_up": 30,
+      "N_dn": 30
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_60_O_30_30_w1",
+    "expected": "1e67185dfddd30125169fda618bf57a4c7a14b8b",
+    "pin": "1e67185dfddd30125169fda618bf57a4c7a14b8b",
+    "live": "1e67185dfddd30125169fda618bf57a4c7a14b8b",
+    "params": true,
+    "actual": {
+      "omega": 1,
+      "N_up": 30,
+      "N_dn": 30
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+    "expected": "9954998280ecd54cc0e72eef634f47d3a02acca0",
+    "pin": "9954998280ecd54cc0e72eef634f47d3a02acca0",
+    "live": "9954998280ecd54cc0e72eef634f47d3a02acca0",
+    "params": true,
+    "actual": {
+      "omega": 0.01,
+      "N_up": 3,
+      "N_dn": 3
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w0.015625",
+    "expected": "e7c821f99dd2625b0c8f36ddaab0180d0e5f77b2",
+    "pin": "e7c821f99dd2625b0c8f36ddaab0180d0e5f77b2",
+    "live": "e7c821f99dd2625b0c8f36ddaab0180d0e5f77b2",
+    "params": true,
+    "actual": {
+      "omega": 0.015625,
+      "N_up": 3,
+      "N_dn": 3
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w0.0277778",
+    "expected": "e6d29352be5a55a132d41d5173150d59775b8ab8",
+    "pin": "e6d29352be5a55a132d41d5173150d59775b8ab8",
+    "live": "e6d29352be5a55a132d41d5173150d59775b8ab8",
+    "params": true,
+    "actual": {
+      "omega": 0.027777777777777776,
+      "N_up": 3,
+      "N_dn": 3
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w0.0625",
+    "expected": "71a7e7c0648b6bd13853dff77834cd0254b08373",
+    "pin": "71a7e7c0648b6bd13853dff77834cd0254b08373",
+    "live": "71a7e7c0648b6bd13853dff77834cd0254b08373",
+    "params": true,
+    "actual": {
+      "omega": 0.0625,
+      "N_up": 3,
+      "N_dn": 3
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w0.1",
+    "expected": "a470b116e5534a89f15b04bcc5c1cba3dc337c51",
+    "pin": "a470b116e5534a89f15b04bcc5c1cba3dc337c51",
+    "live": "a470b116e5534a89f15b04bcc5c1cba3dc337c51",
+    "params": true,
+    "actual": {
+      "omega": 0.1,
+      "N_up": 3,
+      "N_dn": 3
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w0.25",
+    "expected": "6f08ee6fc890a3d5202fcf8ad2bcdfe18229ede2",
+    "pin": "6f08ee6fc890a3d5202fcf8ad2bcdfe18229ede2",
+    "live": "6f08ee6fc890a3d5202fcf8ad2bcdfe18229ede2",
+    "params": true,
+    "actual": {
+      "omega": 0.25,
+      "N_up": 3,
+      "N_dn": 3
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w0.28",
+    "expected": "62572af73543882bbddb95db649bd6b1a18c6920",
+    "pin": "62572af73543882bbddb95db649bd6b1a18c6920",
+    "live": "62572af73543882bbddb95db649bd6b1a18c6920",
+    "params": true,
+    "actual": {
+      "omega": 0.28,
+      "N_up": 3,
+      "N_dn": 3
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w0.5",
+    "expected": "fa9aa44146d68c6850b79d3a09a83953d0bcb228",
+    "pin": "fa9aa44146d68c6850b79d3a09a83953d0bcb228",
+    "live": "fa9aa44146d68c6850b79d3a09a83953d0bcb228",
+    "params": true,
+    "actual": {
+      "omega": 0.5,
+      "N_up": 3,
+      "N_dn": 3
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w1",
+    "expected": "b000b60c5d8beaeac587e07835ce9e03eaffc7b2",
+    "pin": "b000b60c5d8beaeac587e07835ce9e03eaffc7b2",
+    "live": "b000b60c5d8beaeac587e07835ce9e03eaffc7b2",
+    "params": true,
+    "actual": {
+      "omega": 1,
+      "N_up": 3,
+      "N_dn": 3
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w100",
+    "expected": "0fbd021258afdc873e9f9d4df87c49328f60b9d6",
+    "pin": "0fbd021258afdc873e9f9d4df87c49328f60b9d6",
+    "live": "0fbd021258afdc873e9f9d4df87c49328f60b9d6",
+    "params": true,
+    "actual": {
+      "omega": 100,
+      "N_up": 3,
+      "N_dn": 3
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w4",
+    "expected": "28cd04c4f0c7f2c582601d2b94654c3904981dec",
+    "pin": "28cd04c4f0c7f2c582601d2b94654c3904981dec",
+    "live": "28cd04c4f0c7f2c582601d2b94654c3904981dec",
+    "params": true,
+    "actual": {
+      "omega": 4,
+      "N_up": 3,
+      "N_dn": 3
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_8_O_5_3_w0.25",
+    "expected": "0d3137cecd515db0e5c28b1ace47f0c562bcc824",
+    "pin": "0d3137cecd515db0e5c28b1ace47f0c562bcc824",
+    "live": "0d3137cecd515db0e5c28b1ace47f0c562bcc824",
+    "params": true,
+    "actual": {
+      "omega": 0.25,
+      "N_up": 5,
+      "N_dn": 3
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_8_O_5_3_w0.28",
+    "expected": "8019f46d1d7e52391626b21e5a8b4e51828a1339",
+    "pin": "8019f46d1d7e52391626b21e5a8b4e51828a1339",
+    "live": "8019f46d1d7e52391626b21e5a8b4e51828a1339",
+    "params": true,
+    "actual": {
+      "omega": 0.28,
+      "N_up": 5,
+      "N_dn": 3
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_9_O_6_3_w0.01",
+    "expected": "a8b5d607dcf4aca0a2743fba810ab0febba100ae",
+    "pin": "a8b5d607dcf4aca0a2743fba810ab0febba100ae",
+    "live": "a8b5d607dcf4aca0a2743fba810ab0febba100ae",
+    "params": true,
+    "actual": {
+      "omega": 0.01,
+      "N_up": 6,
+      "N_dn": 3
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_9_O_6_3_w0.04",
+    "expected": "3efc8b6fab78e37686680780aca8bf0216c03fe9",
+    "pin": "3efc8b6fab78e37686680780aca8bf0216c03fe9",
+    "live": "3efc8b6fab78e37686680780aca8bf0216c03fe9",
+    "params": true,
+    "actual": {
+      "omega": 0.04,
+      "N_up": 6,
+      "N_dn": 3
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_9_O_6_3_w0.28",
+    "expected": "fa85e344fe04d478e7d47e14c638d55fa28892b2",
+    "pin": "fa85e344fe04d478e7d47e14c638d55fa28892b2",
+    "live": "fa85e344fe04d478e7d47e14c638d55fa28892b2",
+    "params": true,
+    "actual": {
+      "omega": 0.28,
+      "N_up": 6,
+      "N_dn": 3
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  },
+  {
+    "id": "QDot2D/harmonic_9_O_6_3_w3",
+    "expected": "1e438ddf93f014aa886a42980becccf189d62d12",
+    "pin": "1e438ddf93f014aa886a42980becccf189d62d12",
+    "live": "1e438ddf93f014aa886a42980becccf189d62d12",
+    "params": true,
+    "actual": {
+      "omega": 3,
+      "N_up": 6,
+      "N_dn": 3
+    },
+    "model": "QDot2D",
+    "boundary": "O"
+  }
+]
