@@ -1,0 +1,7 @@
+# H8 R15 continuum dispersion CI: positive neutral binding certificate
+
+Actual QMBL Hchain/chain_8_O_R15_none, eight electrons N_up=N_dn=4, R=15 Bohr, open, continuum. Source current and pinned byte-identical Git blob 99ca1301bd740009c35978b5f5a372a55c6215f6 at 8f93cdc52874c5da118c520485f6ce9b5d2eda16. Fixed trial same previously audited R10 eight-electron continuum Slater determinant CI (alternating 16 Gaussian primitive s contraction per site, normalized p at all adjacent pairs), except spacing and coefficients scaled ~R^-3. No refitting radial functions, exact decimal coefficients 1 then -.000304,-.000304,+.000608 per pair, total 22 determinants. No total-spin eigenstate claim. See PARENT_DISPERSION_PROOF.md for full integral and antisymmetric minor proof. Primary and alternate kinetic/Hermite/Boys interval paths independently contracted with every exact binary64 matrix endpoint via Fraction.
+
+Exact separated neutral atoms energy -4. Prior R15 cusp lower -4.022448315722 (stored dependency), interval and upper exact in registered.json. No claim about equilibrium atomization or all possible fragment channels. Pending PR173 central -0.50000007±0.000000507 Ha/atom, total -4.00000056 ± 0.000004056; deterministic upper below its central, not proof against true competitor state. No Monte Carlo in our certificate.
+
+Run OPENBLAS_NUM_THREADS=1 python corr.py 15 8 ; OPENBLAS_NUM_THREADS=1 ALT=1 python corr.py 15 8 ; python verify.py 8 . All matrix arrays and exact rational contraction receipts included. Source license included.

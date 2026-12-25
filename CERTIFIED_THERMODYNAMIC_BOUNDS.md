@@ -131,3 +131,10 @@ Exact fixed-density local 3×3 sector spectra and free kinetic Legendre remainde
 ## Actual square TFIsing TDL benchmark at fixed h=3.04438
 
 Exact input source blob 6f0f8a5aefd1d48ae2565491f455cd3354c4127a, Pauli-normalized square ferromagnetic H=−ΣZZ−hΣX, J=1. **[−3.25604491,−3.22205744]** per site; independent exact lower −256065790471/78643200000 and explicit translational positive Jastrow upper −3.22205744396644 (direct integer transfer and GKS ferromagnetic wired-boundary hole inequality). All 65,536 exact local witness rows and independent integer transfer passed. Listed D3 −3.234260711 is a numerical variational contraction, and extrapolated −3.2342623 has no rigorous sign; our upper is about 0.38% higher, so this is a rigorous research enclosure, not a claimed record or submission. The exact decimal h is the benchmark input, not a proof that this value is precisely the transition. [Proof, independent replay and audit](research/certified-tfising-critical-tdl).
+
+
+## Research-only Majumdar–Ghosh chain, J1=1,J2=1/2 (excitation gap)
+
+At the exactly known dimer-ground-state point .5 between official QMBL .4/.6, not an actual QMBL instance, independently verified all-even TDL gap liminf **2632965/33554432=0.0784684718**, above the reproduced credited quantitative comparator 39/500=.078 in physical units (prior PSD mask in projector units). Explicit separated spinon states prove both singlet and triplet excitation limsup **1/4**. Weighted local exact PSD and coarse overlapping projector proof, mixed-even one-longer-cell defect correction; no inference of singlet/triplet ordering. [Proof, independent audit, root bounds and spinon replay](research/lts-mg-quantitative-gap). Known gap-existence theorem and external comparator credited. No leaderboard score, no new qualitative gap-existence or phase claim. Higher local weights screened separately.
+
+New Shastry occupation-gauge proposal provided no supported phase-boundary advance; [negative screen preserved](research/lts-shastry-occupation-gauge-negative/proposal-only-screen.tar.gz). No numerical infeasibility claim as theorem.
