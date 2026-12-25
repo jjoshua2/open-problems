@@ -254,3 +254,8 @@ All 69 square and four triangular existing finite HEG2D floors strengthened, twi
 ## Hubbard–Holstein full-phonon extension (Dec 25 UTC)
 
 [Five stricter floors](https://github.com/jjoshua2/open-problems/tree/0b2cfd758a914e55c3ad3498654ca6426196255f/research/certified-hubbard-holstein-infinite-phonon) on 43 screened; exact transfer of all-phonon Schur lower with onsite repulsion and local AP gauge. Gains .003710–.043449/site, including 504 site +.007694. 38 nonwinners preserved; retain former stronger Lieb–Wu/k7 floors. Source metadata and independent rational/Gram checks passed. Ledger 3c6f90165de9d0978c103e14cdc18f79f0c7fad1: 806 distinct, 2028 rows.
+
+
+## Finite STO-6G hydrogen chains (Dec 25 UTC)
+
+[11 new separated-chain floors](https://github.com/jjoshua2/open-problems/tree/6f4865d78f1c36d8f3ce199ebd268f6d534e98a4/research/certified-hchain-sto6g-separated), sizes 20–102. Positive Coulomb squares and rigorous Gaussian integral arithmetic (explicit rounding bounds, not fully exact symbolic proof); alternate kernel/cuts and independent exact rational generalized spectrum check on 102. N102 R2.8 −0.5999 vs one-body floor −2.153824, DMRG estimate −0.50557. No identified matching published rigorous finite numerical comparator in bounded check, no basis-free transfer/global novelty/accepted record. Ledger d9666ab752b11b762681d27424321d292d9dba44: 817 unique, 2088 history. Dense 23 running.
