@@ -1,0 +1,3 @@
+# Three certified thermodynamic spinless Holstein trial upper bounds
+
+At half filling t=ω=1, g=.5 **−0.7174376099**, g=1.5 **−1.3798610200**, g=2 **−2.1180609470**, per site. These are rigorous variational trial states for the infinite lattice, compared with extrapolated references separately. No claim of exact ground state or beating extrapolated central values. Reconstruct `cat qmbl_holstein_tdl_upper.tar.gz.part-* > qmbl_holstein_tdl_upper.tar.gz`, expected SHA256 4657884d96fa4acbd60c1fd26ae9cfc7e4169ae5bc00765a2a0a33463c29aee0. Root independent clean audit SHA256 967c17b01655fdff2f1059f0d23075511c96294bd6ba1d9bce974d2270a107ca. Alternate exact contraction and analytic review passed. See included proof/source/states/replay.
