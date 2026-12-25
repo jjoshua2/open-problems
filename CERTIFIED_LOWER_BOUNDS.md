@@ -6983,3 +6983,12 @@ All sixteen original conditional PQGT lower proofs (original Claude source and w
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
 | Hchain/chain_2_O_R15_none | -100005170227/200000000000 Ha/e | -100005170227/100000000000 | H2-DISPERSION-SHARP | ready, original continuum floor; independent refined spectral and variance audit |
+
+
+### H2 R15 compact molecular dipole-response Temple lower (2026-12-25 UTC)
+
+[Exact finite-distance response proof and separate independent audit](https://github.com/jjoshua2/open-problems/tree/28c4f58ebe462a8f820b13041e0ed031c49cb0cd/research/certified-h2-dipole-point). Fixed-proton continuum H2 R15, same official blob 77e250eba936ea906cee3f46def79357d632c21e; exact compact degree-one response, polynomial-weighted Coulomb residual tails covering singular regions, sign-directed exchange/normalization, physical ground spectral threshold and Temple denominator. Prior lower −1.000051702270 improves to −1.000041501515 Ha total, gain 10.200755 µHa, unchanged upper −1.000000526696717 gives D(R15) in [0.526696717,41.501515] µHa. Independent finer rational replay reaches −1.00004068249858, selected conservative bound unchanged. Sixteen candidate screens and unsuccessful higher-degree weighted tails archived. Separate from the audited limiting-coefficient theorem; no finite extrapolation or novel C6 claim.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_2_O_R15_none | -200008300303/400000000000 Ha/e | -200008300303/200000000000 | H2-DIPOLE-POINT | ready, original continuum floor; independent weighted singularity and spectral audit |
