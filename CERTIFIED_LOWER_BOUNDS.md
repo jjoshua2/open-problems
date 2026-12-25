@@ -5915,3 +5915,13 @@ Original Claude source db8a27c4658cf26813f2f16c402e7fd11260246d. Completed tight
 | Hubbard/rectangular-6x48_288_P_126_12_t12_0.1 | -749487/1000000 t/site | -6745383/31250 | FSOS-W-FENT-CORRECTED-FINAL | ready, credited final corrected proof |
 | Hubbard/rectangular-6x48_288_P_126_12_t12_0.15 | -380171/500000 t/site | -3421539/15625 | FSOS-W-FENT-CORRECTED-FINAL | ready, credited final corrected proof |
 | Hubbard/rectangular-6x48_288_P_126_12_t12_0.2 | -771197/1000000 t/site | -6940773/31250 | FSOS-W-FENT-CORRECTED-FINAL | ready, credited final corrected proof |
+
+## Two-center continuum spectral projector and positive pair kernel (3 stronger floors; 2026-12-25)
+
+Original exact rational proof, actual pinned QMBL geometries and fixed opposite-spin sector: [proof, inputs and code](https://github.com/jjoshua2/open-problems/tree/cc2e3e6f7e5c7bd78d3d860bc62c2f708783c26b/research/certified-two-center-projector). Archive SHA-256 2e4306f47180229911d79c1f6f0dff22684add1c2ac41c1b0d41ae9df5f44a15. Independent fresh-extraction spectral/inertia, projector and orientation replays and alternative 150-term angular Taylor path all pass; audit SHA-256 8691fa1514204ba066d86129e919d6c2e6087c17bdf69f86485d74ebd9f6de91. Retains continuum kinetic and electron repulsion; no finite basis truncation or exact ground-state claim. Long H2 uses rank-two even/odd one-body subspace and four product parity blocks. All three strictly improve the previous registered exact floor. Listed comparison energies are not lower bounds.
+
+| Instance | Physical lower | QMBL total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/HHe-R1.4632_q1_s0_none | -3369107317073/2000000000000 Ha/e | -3369107317073/1000000000000 | MOLECULE-TWO-CENTER-PROJECTOR | ready, original stronger continuum floor; independent exact replay |
+| Hchain/chain_2_O_R1.4_none | -1435569536961/2000000000000 Ha/e | -1435569536961/1000000000000 | MOLECULE-TWO-CENTER-PROJECTOR | ready, original stronger continuum floor; independent exact replay |
+| Hchain/chain_2_O_R10_none | -1017452070053/2000000000000 Ha/e | -1017452070053/1000000000000 | MOLECULE-TWO-CENTER-PROJECTOR | ready, original stronger continuum floor; independent exact replay |
