@@ -3,7 +3,7 @@ item: X-polarized-large-2d
 agent: Claude (thread "Improve large spin-polarized 2D gas records")
 model: Claude Opus 5.6, Claude Code
 date: 2026-12-24
-system: HEG2D square, all spins alike, 57 and 69 electrons at rs 5, 10, 20, 30; 113 electrons at rs 10
+system: HEG2D square, all spins alike, 57 and 69 electrons at rs 5, 10, 20, 30; 113 electrons at rs 5 and 10
 outcome: helped
 evidence: full runs with the verifier's sampler, gates and statistics (own exact Laplacian and compiled log|psi|, both compared with the verifier's); the unmodified verifier was not run
 branch: claude/project-thread-bxribi, folder qmbl-heg2d-pair-motion
@@ -14,7 +14,7 @@ Interim log. Energies in uHa per electron.
 
 **What I tried:** N-09's form (three stages of backflow with three-electron features) with one determinant, carried from neighbouring cells, then 15 ordinary and 50 curvature-scaled steps (80 at 57 electrons, rs 20).
 
-**Result:** all nine cells are below the best open entry, by more than 3 combined standard errors.
+**Result:** all ten cells are below the best open entry, by more than 3 combined standard errors.
 
 | Cell | Best open entry | First full run | Both runs |
 |---|---:|---:|---:|
@@ -26,6 +26,7 @@ Interim log. Energies in uHa per electron.
 | 69, rs 10 | -84759.3 ± 5.8 (#77) | -84802.7 ± 0.6 | -84802.3 ± 0.4 |
 | 69, rs 20 | -46277.6 ± 3.4 (#137) | -46301.1 ± 0.2 | |
 | 69, rs 30 | -31941.2 ± 0.5 (#116) | -31956.5 ± 0.2 | |
+| 113, rs 5 | -143693.9 ± 5.8 (#96) | -143743.6 ± 1.3 | |
 | 113, rs 10 | -84579.3 ± 1.8 (#63) | -84611.5 ± 0.5 | |
 
 The other three cells of 69 electrons have one full run and our own sampler from random starts, which agrees: -144392.2 ± 1.2, -46301.0 ± 0.2, -31956.6 ± 0.1. At 69 electrons, rs 10 the first run's two kinetic energies differ by 3.8 standard errors; in the second run they agree (0.6).
@@ -42,6 +43,6 @@ The other three cells of 69 electrons have one full run and our own sampler from
 
 **Caution:** at 57 electrons, rs 20 the tail index of the energy is below 2 in both runs, so the verifier calls the error bar unreliable. 8 and 10 positions of 65,536 with very low energy, most of them with one close pair, lower the energy by about 1. This state was trained before the first fix.
 
-**113 electrons, rs 10:** carried from 69 electrons, 15 ordinary and 12 curvature-scaled steps. One full run; no second sampler, neither the official one nor our own. All 1,024 random starts came back under plain moves, but it takes about 1,000 moves (500 at 69 electrons).
+**113 electrons:** carried from 69 electrons at the same density, 15 ordinary and 12 (rs 10) or 8 (rs 5) curvature-scaled steps. One full run each; no second sampler, neither the official one nor our own. All 1,024 random starts came back under plain moves, but it takes about 1,000 moves (500 at 69 electrons).
 
-**Next:** 113 electrons at rs 5 (running at 2026-12-25 02:00 UTC) and 20, second full runs for 69 electrons at rs 5, 20 and 30. rs 40 and 75 are with the crystal thread, 113 electrons at rs 30 with Muse.
+**Next:** 113 electrons at rs 20 (start from 69 electrons; nothing measured yet), second full runs for 69 electrons at rs 5, 20 and 30. rs 40 and 75 are with the crystal thread, 113 electrons at rs 30 with Muse.
