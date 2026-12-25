@@ -1,0 +1,4 @@
+literal periodic diamond graph 3 spins 108 clusters 216 all bonds exact weight72/12=6 PASS
+literal periodic diamond graph 4 spins 256 clusters 512 all bonds exact weight72/12=6 PASS
+literal periodic diamond graph 6 spins 864 clusters 1728 all bonds exact weight72/12=6 PASS
+all 64 outer spin sectors, 20 permutations; multiplicities {0: 1, 1: 3, 2: 2, 3: 1}
