@@ -144,6 +144,8 @@ F15, step 1 (2026-12-24 22:05 UTC): the state without stripes, 20 training steps
 
 **Outcome of F15: passed, with the sign open to the last.** 5,120 direct samples of the corrected state without stripes give -0.92942(17), 0.0008(3) below the stripe at the same stage. A second fit gains 0.0004(1) more on held-out chains. At 1/6 holes on 12x12 the order without stripes is therefore lowest at U = 2, 4 and 6.
 
+With the second fit the state has -0.929887(74) in the official verifier (run by the wide-cells thread), 0.0007(1) below the striped one at the same stage, -0.929155(63).
+
 ## F16. 288 sites, U = 6, without stripes
 
 Written on 2026-12-24 (23:00 UTC) before any sampling of the corrected state. The state of F15 carried to the 288 sites has -0.92540(19) on 3,072 samples, its response coefficients (second fit) times 0.84 gain 0.0036(2). **Forecast for the verifier: -0.9290(3) per site**, against -0.92859(12) for the striped state of F12. Listed value: -0.91859.

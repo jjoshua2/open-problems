@@ -28,6 +28,7 @@ Put these files over `research/hubbard-backflow` (branch `claude/project-thread-
 | 2 | -1.29670(5) | -1.29573(6) | -0.0010(1) |
 | 4 | -1.0777(1) | -1.0763(1) | -0.0014(1) |
 | 6, first response fit | -0.92942(17) | -0.9286(2) | -0.0008(3) |
+| 6, second fit, official verifier | -0.929887(74) | -0.929155(63) | -0.0007(1) |
 | 10, without the response | -0.7599 | -0.7620 | +0.002 |
 
 U = 2, 4 and the stripe at U = 6 are from `research/hubbard-paired-response` (branch `claude/project-thread-zi246i`). At U = 10 the training without stripes was stopped after about 50 steps and has no response fit, so that row is not an equal comparison. On the 288 sites at U = 6: -0.9290(3) expected without stripes, -0.92859(12) sampled with them.
