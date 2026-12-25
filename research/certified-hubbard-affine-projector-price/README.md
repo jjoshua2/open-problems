@@ -1,0 +1,2 @@
+# Exact affine-momentum projector lower bounds
+Four actual TDL lower bounds improved, independently replayed all 25 charge block PSD and directed signed residual integration. n=.3 U4 -.934011917, U8 -.933728410; n=.5 U4 -1.284844294, U8 -1.281508431. Previous exact constant and one-site proofs retained. Frozen packet SHA256 182e7886f150231e34ed3d87869ca98eb7363374eb0764f35eb39a935db3732c. No phase or new quantitative defect assertion.
