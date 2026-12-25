@@ -5979,3 +5979,13 @@ Original Pauli exclusion core projector with positive bounded electron pair comp
 |---|---:|---:|---|---|
 | QDot2D/harmonic_6_O_3_3_w4 | 235/4 Ha | 235/4 | QD-EXACT-PAIR-PAIR-COVARIANCE | ready, original stronger continuum floor; independent exact replay |
 | QDot2D/harmonic_6_O_3_3_w100 | 11129/10 Ha | 11129/10 | QD-EXACT-PAIR-PAIR-COVARIANCE | ready, original stronger continuum floor; independent exact replay |
+
+## Higher spectral shell ranks for heavy diatomic continuum (2026-12-25)
+
+[Proof, exact witness parts, reassembly and independent audit](https://github.com/jjoshua2/open-problems/tree/727258b9174dfb36c1815c31a5beb1f112f7a933/research/certified-heavy-shell-ranks). Reassembled archive SHA-256 17203c48240697898bcccc04e48a9e3b9508df00f9120b3b809174e44a367602; audit 5c8fe43d1f5b5a181ac72e8ef0923a173f48d69003bc7e1ccf31f6076878cd68. Exact recursive SUSY Sturm radial factorization and associated-Legendre inertia; all 10 selected rank steps and complete angular/radial tail bounds replay independently. Functional-calculus step operator and spin-dependent Pauli occupancy add rigid shell energy increments while retaining prior rank2 projector penalty and pair correction without double counting. Adds C2 7.68, N2 15.026666666666, O2 20.337777777777 Ha relative to parent above. No ground-energy equality or literature-best claim.
+
+| Instance | Physical lower | QMBL total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/C2-R2.34804_q0_s0_none | -125979968505047/12000000000000 Ha/e | -125979968505047/1000000000000 | MOLECULE-PROVEN-SHELL-RANKS | ready, original stronger continuum floor; independent exact replay |
+| Molecule/N2-R2.07927_q0_s0_none | -186769892186579/14000000000000 Ha/e | -186769892186579/1000000000000 | MOLECULE-PROVEN-SHELL-RANKS | ready, original stronger continuum floor; independent exact replay |
+| Molecule/O2-R2.28241_q0_s2_none | -3191820088241/200000000000 Ha/e | -3191820088241/12500000000 | MOLECULE-PROVEN-SHELL-RANKS | ready, original stronger continuum floor; independent exact replay |
