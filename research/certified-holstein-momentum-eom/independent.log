@@ -1,0 +1,13 @@
+1/2 1/4 all 15 numeric and 2 scope fields PASS
+1/2 1/2 all 15 numeric and 2 scope fields PASS
+1/2 1 all 15 numeric and 2 scope fields PASS
+1/2 2 all 15 numeric and 2 scope fields PASS
+1/2 4 all 15 numeric and 2 scope fields PASS
+1/2 8 all 15 numeric and 2 scope fields PASS
+1 1/4 all 15 numeric and 2 scope fields PASS
+1 1/2 all 15 numeric and 2 scope fields PASS
+1 1 all 15 numeric and 2 scope fields PASS
+1 2 all 15 numeric and 2 scope fields PASS
+1 4 all 15 numeric and 2 scope fields PASS
+1 8 all 15 numeric and 2 scope fields PASS
+all 12 rows independent rational directed PASS
