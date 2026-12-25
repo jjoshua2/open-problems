@@ -1,0 +1,15 @@
+[
+  {
+    "id": "Hchain/chain_10_O_R1.8_ccpvdz",
+    "source_sha": "3f691a8895cbf0c202602c26e8350fd3cad69f85",
+    "basis": "cc-pVDZ",
+    "N": 10,
+    "R": "9/5",
+    "primary": -0.7699563960141022,
+    "alternate": -0.7690014800930938,
+    "independent_numeric": -0.769000749545981,
+    "lower_per_atom": "-769957/1000000",
+    "lower_total": "-769957/100000",
+    "prior": "-1.175278"
+  }
+]
