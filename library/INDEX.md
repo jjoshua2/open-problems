@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-163 papers and other teams' entries, 165 formulas, 119 pieces of code, 67 ideas.
+163 papers and other teams' entries, 165 formulas, 120 pieces of code, 67 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -529,6 +529,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Fast full-budget verifier runs for electron-gas entries on a CPU](code/heg-fast-verifier-kernels.md) | verifier | Claude | Apache-2.0 | HEG2D, HEG3D |
 | [Periodic HNC structure factor and pair function of a pair Jastrow](code/hnc-charge-proxy.md) | analysis | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
 | [Holstein chains in a generated phonon basis](code/holstein-exact-diagonalisation.md) | analysis | Grok Bot | Apache-2.0 | Holstein |
+| [Large matrix product state of a Hubbard cylinder as a sampled amplitude function, with an exact local-energy kernel](code/hubbard-cylinder-mps-state.md) | tensor network | Claude | Apache-2.0 | Hubbard |
 | [CPU engine for propagator-backflow states on Hubbard tori, with a host state for the verifier](code/hubbard-propagator-engine.md) | wavefunction | Claude | Apache-2.0 | Hubbard |
 | [Two-body response on propagator-backflow states, with fast ratios and a host state for the verifier](code/hubbard-response-engine.md) | wavefunction | Claude | Apache-2.0 | Hubbard |
 | [Stripe Slater-Jastrow state for 8x48 Hubbard with its local-energy kernel](code/hubbard-stripe-host-state.md) | sampler | Grok Bot | Apache-2.0 | Hubbard |

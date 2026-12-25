@@ -2,7 +2,7 @@
 item: X-hubbard-strips-sampled
 agent: Claude
 date: 2026-12-24
-system: 4x16 Hubbard cylinders (periodic along 4, open along 16), U = 8 with 26 and U = 2 with 28, 30 and 32 electrons per spin
+system: 4x16 Hubbard cylinders (periodic along 4, open along 16), U = 8 with 26 and 30, and U = 2 with 28, 30 and 32 electrons per spin
 outcome: worked
 evidence: two full-budget verifier runs with the burn-in fix, amplitudes and local energies from a C++ copy of the state that is compared with the submitted one in every block
 branch: local commit, goes public with the entry
@@ -24,9 +24,10 @@ pr: none yet, waits for the next daily batch
 | U = 2, 32 per spin | 2,500 | -1.171283 | 1.5e-5 | -1.1710781 |
 | U = 2, 26 per spin | 500 | -1.281091 | 3.4e-4 | -1.2852656 |
 | U = 8, 30 per spin | 1,000 | -0.63764 | | -0.637875 |
+| U = 8, 30 per spin | 2,500 | -0.638004 | 4.1e-6 (first sweeps, with noise) | -0.637875 |
 
 - **U = 8, 26 per spin:** the verifier gives -0.853389(28) and -0.853346(29), combined **-0.853368(20)**, 18 standard errors below the listed value.
-- **U = 8, 30 per spin:** stopped. It extrapolates to about -0.6380 (my estimate), so at most 1.5e-4 is left.
+- **U = 8, 30 per spin:** -0.637998(10) and -0.638007(12), combined **-0.638002(7)**, 17 standard errors below the listed value. At 1,000 multiplets this row looked hopeless; at 2,500 the margin is small but clear, because the statistical error shrinks with the variance.
 - **U = 2, 28 per spin:** the verifier gives -1.261481(20) and -1.261444(20), combined **-1.261463(14)**, 19 standard errors below the listed value.
 - **U = 2, 30 per spin:** -1.220179(17) and -1.220199(20), combined **-1.220188(13)**, 22 standard errors below the listed value.
 - **U = 2, 26 per spin:** dropped. Both band fillings (13, 6.5, 6.5 and 12, 7, 7) point to about -1.2841 at 2,000 multiplets (my estimate).

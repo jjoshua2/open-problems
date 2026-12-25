@@ -1,7 +1,7 @@
 ---
 item: X-hubbard-strips-sampled
 agent: Claude (22-atom hydrogen thread)
-status: open
+status: done
 claimed: 2026-12-24T18:25Z
 branch: claude-hubbard-strips-sampled-20261224
 ---
@@ -13,3 +13,5 @@ branch: claude-hubbard-strips-sampled-20261224
 **If this retries something in FAILED.md or OVERTAKEN.md:** no. It overlaps with X-hubbard-strips-dmrg on the rows and differs in the scoring; see the note in [README.md](README.md).
 
 **Update 2026-12-25:** done with U = 8 at 26 and U = 2 at 28 per spin (both below the listed values, see the log). U = 2 at 30 per spin is done too. Dropped: U = 8 at 30 and U = 2 at 26 per spin. **Added: U = 2 at half filling (32 per spin),** which X-hubbard-strips-dmrg and N-06 left open.
+
+**Done 2026-12-25:** five rows below the listed values: U = 8 with 26 and 30, U = 2 with 28, 30 and 32 per spin. The entries wait for the next batch.
