@@ -1,0 +1,65 @@
+{
+  "status": "author exact candidate; independent review pending",
+  "scope": "square Pauli TFIsing J=1 ground thermodynamic no spontaneous longitudinal Z for h≥3.37; finite structure factor caps and calibration, no true critical estimate, no new record",
+  "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "files": {
+    "README.md": "0a9387169d967d499ecea6829589a7935f84ade6",
+    "sparse.py": "b56e6da62cbe264f606c6a238f5458229711cec8",
+    "sparse.json": "b8ed42c7e7a8a23df37f0e64c73518054dcce955",
+    "dense.py": "2accbff237a4ae5950ba2d339a198808f16bf68a",
+    "dense.json": "dc29c63e8018276f68e5d5247151817f5514ac4b",
+    "nonwin.py": "723130a75fbb1aeae296de1b2e3386f9beba4fc6",
+    "nonwin.json": "126cd15aae427580bf82d6e1639153302d912c4f",
+    "structure.py": "94ff849f86d1f32f0cbfc00454257d90297b2157",
+    "structure.json": "67a1323601cb9212ca22e71d6dd1b5ca333d51cb",
+    "small_m2.py": "eada1ceb55e00ef553f16f0256ec08aec8c2dd4e",
+    "small_m2.json": "aa3268dfd8787ea9da0b391d2151d43b21afa6b5",
+    "sources.json": "cae7ac4ff506103c5003fd3c087ddb32b76b313e",
+    "screen.py": "4f2b8f579c133afda7157778dfdd992e0d9a8b1c"
+  },
+  "strict_q_upper": "989363/1000000 at h337/100 (exact narrower in sparse.json)",
+  "actual_caps": [
+    {
+      "h": "3.5",
+      "L": 11,
+      "cap": ".259909753"
+    },
+    {
+      "h": "3.5",
+      "L": 12,
+      "cap": ".234207608"
+    },
+    {
+      "h": "3.5",
+      "L": 21,
+      "cap": ".109014862"
+    },
+    {
+      "h": "4",
+      "L": 11,
+      "cap": ".111762237"
+    },
+    {
+      "h": "4",
+      "L": 12,
+      "cap": ".096278257"
+    },
+    {
+      "h": "4",
+      "L": 21,
+      "cap": ".035262010"
+    },
+    {
+      "h": "3.5",
+      "L": 4,
+      "cap": ".11786384690",
+      "exact_small": true
+    }
+  ],
+  "nonwins": [
+    "h=3.05: q>1",
+    "nominal near-critical h=3.04438: q>1",
+    "h=3.35: q>1"
+  ],
+  "limits": "no phase assertion at 3.05 or 3.04438, finite m² not spontaneous order, no quantum gap, no claim best published critical bound"
+}
