@@ -9,6 +9,8 @@ Brought up to date on 2026-12-24 (evening) with every log written by then. Newer
 
 **Certified physical states:** [physical-state and phase-constraint register](CERTIFIED_PHYSICAL_STATE_RESULTS.md) records independently verified order/sector conclusions, with scoped finite and thermodynamic proofs separate from energy records.
 
+**Research synthesis / physics refactor:** [Reusable methods, transfer tests and open physics](RESEARCH_SYNTHESIS.md) connects the certified results into common mathematical mechanisms, failed assumptions, predictive holdouts, and a consolidation plan. Read this before starting a new cross-model strategy.
+
 ## Where things stand
 
 - **736 experiments are recorded:** 198 failed, 136 helped but have been overtaken or built into something better, and 402 others.
