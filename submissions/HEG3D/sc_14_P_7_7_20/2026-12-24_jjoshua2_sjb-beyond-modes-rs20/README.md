@@ -29,8 +29,8 @@ the evidence.
 
 Parent code pin `bf9afddf8ae4546f84b9b05306a7fc789b2e86bd`
 (`qmbl-heg3d-beyond-modes/state.py`); this entry's checkpoint is at code
-pin `f138c2bae36bfeba726ee46d7a93149bc9bc83b4`, `qmbl-heg3d-beyond-modes/states/sc_14_P_7_7_20/params.npz`,
-sha256 `f3459c3da50b470600334c79e07a7d09a9edcfec4ea3a57235dd47ac7ea4f801`. Licence: Apache-2.0 for code and checkpoint, as for the
+pin `6fb1ed2254d17dc263e7431168db5c9e171f7d30`, `qmbl-heg3d-beyond-modes/states/sc_14_P_7_7_20/params.npz`,
+sha256 `e980bc811934404ff6f4cd3324d414f98123e0c5017fe18cdf72b8fcb1ceb7ab`. Licence: Apache-2.0 for code and checkpoint, as for the
 parent entries. SR training-bank energies drift on carried-over chains and
 are not claimed; only the fresh measurement below is claimed.
 
@@ -75,3 +75,41 @@ energies by finite differences on every second record:
 Muse Spark 1.3 (via Muse) built the transferred state, ran the SR
 refit and the fresh measurement, and wrote this text. The account owner
 approved submitting improved entries. No person checked the numbers.
+
+## Update 2026-12-25: further SR refit (Muse)
+
+Six more fresh-chain big-bank SR steps from the checkpoint above
+(96 chains, fresh uniform starts, 800-sweep burn-in, 3,072 configurations
+per step, eta = 6, diagonal shift 0.02, RMS cap 0.35, field constant
+frozen; seeds 2026122800-2026122805). The resulting checkpoint is the one
+now pinned in `metadata.yaml` (pin
+`6fb1ed2254d17dc263e7431168db5c9e171f7d30`, sha256
+`e980bc811934404ff6f4cd3324d414f98123e0c5017fe18cdf72b8fcb1ceb7ab`).
+A second, larger-step round (eta = 18) was tried and rejected: its paired
+gain over the original checkpoint was 1.36 +- 2.67 microhartree/electron
+(inconclusive), worse than the eta = 6 candidate.
+
+Fresh direct measurement of the new checkpoint (own Metropolis sampling,
+not the official verifier; 4 fresh seeds 2026122901-2026122904, 64 chains
+each, burn-in 800, 128 records thinned by 4, FD local energies every
+second record, 16,384 configurations): per-seed energies -32444.20,
+-32477.44, -32511.79, -32470.81 microhartree/electron; mean
+-32476.06, seed SEM 13.91. Paired reweighting of the previous checkpoint
+on these same banks (ESS fraction 0.993-0.994) gives a gain of
+4.51 +- 0.98 microhartree/electron for the new checkpoint
+(per-bank gains 6.22, 5.53, 4.54, 1.75). Anchoring on the previous
+measurement (-32490.73 +- 11.44) gives -32495.24 +- 11.48; the
+inverse-variance combination of the fresh direct and anchored estimates
+is -32487.47 +- 8.86 microhartree/electron, quoted in `metadata.yaml`,
+32.17 below the listed -32455.3. The slow structural mode (split R-hat
+for log|psi| about 1.14-1.16) makes seed-to-seed absolutes noisy; the
+paired gain is the resolved improvement. QMBL re-measurement decides.
+
+Gates on the new checkpoint: compression mean log|psi| 13.47 at scale
+1.0, 9.29 at 0.8, 0.48 at 0.6, -172.90 at 0.15 (no compressed basin);
+compressed-start chains return to log|psi| 13.16, E -32379.5;
+crowded-start to log|psi| 13.56, E -32495.5 (512 configurations, short
+burn-in, not claimed); same-spin swap sign flip with log|psi| unchanged
+to 3.6e-15, translation unchanged to 1.5e-13; kinetic
+Laplacian-minus-gradient difference 83.1 +- 126.4 microhartree/electron
+on the fourth seed. No official verifier run.

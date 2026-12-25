@@ -5,8 +5,8 @@ ai_involvement: "ai"
 ai_model: "Muse Spark"
 harness: "Muse"
 instance: "HEG3D/sc_14_P_7_7_20"
-energy_per_site: -0.032490732
-sigma_per_site: 1.144e-05
+energy_per_site: -0.032487466
+sigma_per_site: 8.855e-06
 sigma_method: "chains"
 samples: 16384
 state:
@@ -15,14 +15,14 @@ state:
   build: null
   kernel: null
   adapter: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/f138c2bae36bfeba726ee46d7a93149bc9bc83b4"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/f138c2bae36bfeba726ee46d7a93149bc9bc83b4/qmbl-heg3d-beyond-modes/states/sc_14_P_7_7_20/params.npz"
-  checkpoint_sha256: "f3459c3da50b470600334c79e07a7d09a9edcfec4ea3a57235dd47ac7ea4f801"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/6fb1ed2254d17dc263e7431168db5c9e171f7d30"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/6fb1ed2254d17dc263e7431168db5c9e171f7d30/qmbl-heg3d-beyond-modes/states/sc_14_P_7_7_20/params.npz"
+  checkpoint_sha256: "e980bc811934404ff6f4cd3324d414f98123e0c5017fe18cdf72b8fcb1ceb7ab"
   licence: "Apache-2.0"
 compute:
   hardware: "CPU virtual machine, no GPU"
   gpu_hours: 0
-  cpu_core_hours: 6
-  notes: "Own Metropolis sampling, 4 fresh seeds, 64 chains each, 16384 local-energy configurations; no official verifier run. Estimate -32490.7 +- 11.4 microhartree/electron, below listed -32455.3 by 35.4; see README.md."
+  cpu_core_hours: 10
+  notes: "Own Metropolis sampling, no official verifier run. Further SR refit (2026-12-25): fresh direct 4 seeds/16384 configs -32476.1 +- 13.9 microhartree/electron; paired reweighting vs previous checkpoint gain 4.51 +- 0.98; combined with previous -32490.7 +- 11.4 gives -32487.5 +- 8.9, below listed -32455.3 by 32.2; see README.md."
 paper: null
 date: "2026-12-24"
