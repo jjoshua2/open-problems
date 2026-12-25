@@ -4111,3 +4111,42 @@ Exact convex transfer preserves spin-sector fermionic exclusion and full electro
 | Molecule/N2-R6.4_q0_s0_none | -42211153/1750000 Ha/e | -42211153/125000 | MOLECULE-UNITED-ATOM | ready, original molecular transfer; atomic proof attribution in package |
 | Molecule/N2-R6_q0_s0_none | -168589403666683/7000000000000 Ha/e | -168589403666683/500000000000 | MOLECULE-UNITED-ATOM | ready, original molecular transfer; atomic proof attribution in package |
 | Molecule/O2-R2.28241_q0_s2_none | -122698522596499/4500000000000 Ha/e | -122698522596499/281250000000 | MOLECULE-UNITED-ATOM | ready, original molecular transfer; atomic proof attribution in package |
+
+### Independently audited molecular continuum spin refinements (2026-12-25 UTC)
+
+The independent audit reproduced all 213 original totals, 1,149 nuclear pairs and 147 exact determinant checks. Refilling the proven orbital floors for the target spin sector rather than transferring the spin-zero energy tightens 32 lower bounds without changing the nuclear proof. [Complete audit, source hashes, witnesses and code](https://github.com/jjoshua2/open-problems/tree/a9d75653255d8bdbb4f4e42f24a2c69c2afaead6/research/certified-molecule-united-atom-audit).
+
+| QMBL instance | Certified physical lower E/electron | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/B2-R3.00504_q0_s2_none | -8465841855157/607500000000 Ha/e | -8465841855157/60750000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/BeO-R3.515_q0_s2_none | -1124041259456531/60750000000000 Ha/e | -1124041259456531/5062500000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/BeO-R4.015_q0_s2_none | -225956152101949/12150000000000 Ha/e | -225956152101949/1012500000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/BeO-R4.515_q0_s2_none | -1134249054242057/60750000000000 Ha/e | -1134249054242057/5062500000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/BeO-R5.015_q0_s2_none | -1137826362185333/60750000000000 Ha/e | -1137826362185333/5062500000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/BeO-R5.515_q0_s2_none | -1140755019549731/60750000000000 Ha/e | -1140755019549731/5062500000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/BeO-R6.015_q0_s2_none | -1143196784584109/60750000000000 Ha/e | -1143196784584109/5062500000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/BeO-R6.515_q0_s2_none | -1145263758362099/60750000000000 Ha/e | -1145263758362099/5062500000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/BeO-R7.015_q0_s2_none | -1147036081566041/60750000000000 Ha/e | -1147036081566041/5062500000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/BeO-R7.515_q0_s2_none | -229714513337131/12150000000000 Ha/e | -229714513337131/1012500000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/BeO-R8.015_q0_s2_none | -229983470121013/12150000000000 Ha/e | -229983470121013/1012500000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/BeO-R8.515_q0_s2_none | -1151104203353573/60750000000000 Ha/e | -1151104203353573/5062500000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/BeO-R9.015_q0_s2_none | -1152159402996377/60750000000000 Ha/e | -1152159402996377/5062500000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/C2-R1.88066_q0_s2_none | -53661087462271/3037500000000 Ha/e | -53661087462271/253125000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/C2-R2.11574_q0_s2_none | -4335957087500417/243000000000000 Ha/e | -4335957087500417/20250000000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/C2-R2.11725_q0_s2_none | -4336203114437207/243000000000000 Ha/e | -4336203114437207/20250000000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/C2-R2.23328_q0_s2_none | -217704593122801/12150000000000 Ha/e | -217704593122801/1012500000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/C2-R2.23422_q0_s2_none | -4354229909461559/243000000000000 Ha/e | -4354229909461559/20250000000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/C2-R2.34912_q0_s2_none | -68284197581963/3796875000000 Ha/e | -68284197581963/316406250000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/C2-R2.35082_q0_s2_none | -1092603289978961/60750000000000 Ha/e | -1092603289978961/5062500000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/C2-R2.46836_q0_s2_none | -219259002404689/12150000000000 Ha/e | -219259002404689/1012500000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/C2-R2.46874_q0_s2_none | -17540901048323/972000000000 Ha/e | -17540901048323/81000000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/C2-R2.5859_q0_s2_none | -879720898378447/48600000000000 Ha/e | -879720898378447/4050000000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/C2-R2.58609_q0_s2_none | -879725018412343/48600000000000 Ha/e | -879725018412343/4050000000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/C2-R2.82098_q0_s2_none | -221104863426931/12150000000000 Ha/e | -221104863426931/1012500000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/C2-R2.82193_q0_s2_none | -4422183795205637/243000000000000 Ha/e | -4422183795205637/20250000000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/C2-R3.05474_q0_s2_none | -2220936237481003/121500000000000 Ha/e | -2220936237481003/10125000000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/C2-R3.05607_q0_s2_none | -4441975771855577/243000000000000 Ha/e | -4441975771855577/20250000000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/C2-R3.29115_q0_s2_none | -222950724449173/12150000000000 Ha/e | -222950724449173/1012500000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/C2-R3.29379_q0_s2_none | -4459192403298971/243000000000000 Ha/e | -4459192403298971/20250000000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/C2-R3.52453_q0_s2_none | -2236840808469577/121500000000000 Ha/e | -2236840808469577/10125000000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
+| Molecule/C2-R3.52623_q0_s2_none | -1118445344290349/60750000000000 Ha/e | -1118445344290349/5062500000000 | MOLECULE-SPIN-REFILL | ready, independent audit refinement; source attribution in proof package |
