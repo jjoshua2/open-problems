@@ -1,0 +1,6 @@
+# Original square T≥9 measured no-order certificate and later transfer
+
+Original exact proof [DERIVATION.md](DERIVATION.md), [checker](checker.py), [independent audit](AUDIT.md) remain unchanged and independently verified. This is measured thermodynamic charge/distortion absence, not the separate charged pair rigidity threshold60/100.
+
+## Cross-model refinement
+[New exact source, derivation and independent audit](../certified-holstein-highT-crossmodel-no-order): balanced m=2 hop-reverse trace ≤1/4 earlier norm weight, valid onsite heat-commuting density and all uniform/staggered spin-component measured sources with common µ. Sharpened sufficient square threshold T/t≥8.5 vs9; 1D exact interval/full-cycle transfer gives spinless3.25, spinful4.5, generic cubic12 only (not an actual identified QMBL row). Exact canonical transverse measured projection via positive count-block trace, no false commuting assumption. Actual14 chain TDL and two square TDL verified, finite 24O/32AP finite GC MGF applications only with asymptotic canonical caveat. Original T9 proof and distinct charged pair rigidity theorem (60/100) remain preserved, no actual phase/Tc or conductivity claim. Known 1D all-T literature and Ueltschi credit retained; negative old norm and fixed lower-temperature controls archived.
