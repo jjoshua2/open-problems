@@ -1,0 +1,11 @@
+{
+  "scope": "auxiliary compatible shuriken repeated sequence, no official TDL; author pending independent",
+  "files": {
+    "README.md": "2b0687794f6eb48e10ed001de7a15eb5a6944ecc",
+    "verify.js": "22410f5fe85fb16439b650dac8231695c97a2ee5",
+    "inputs.json": "0f10f655f1dd562328cc1a8085c8f846cec18e26",
+    "rows.json": "f3e19e727cc70bbad1049fe4566e12b2183a06fd",
+    "old-independent-audit.md": "51d54f92c351be319a310e1955cda75ca1713ca2"
+  },
+  "priorLocal": "3c3647375f86f48151e23c6195a72aa3e3c62e7c"
+}

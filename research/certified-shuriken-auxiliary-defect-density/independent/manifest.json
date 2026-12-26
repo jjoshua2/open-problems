@@ -1,0 +1,22 @@
+{
+  "author": "562a8c1a3b030157be0f09d7d190c12ca21ddacc",
+  "status": "independent PASS auxiliary compatible repeat only",
+  "files": {
+    "audit.md": "100f2b9df0bd2bc315394469addbcec868ad1f2e",
+    "alternate.js": "d71c68e917fed19b090f53b8384adfb009008b8d",
+    "alternate-geometry.json": "1d3b1e27a26f498dfc827c5bedef851a22ebe765",
+    "alternate-rows.json": "3abfb44fca22db32665c1acef1dc752e6cd657c7",
+    "source-checks.json": "693cba7e3d501bd3999aca228572d308e22b5752",
+    "source-utils.js": "67dc6a326f12c6758a5016aa0b8da3d50674e74e"
+  },
+  "counts": {
+    "oldArchiveHashes": 55,
+    "finiteSourceReads": 6,
+    "ramps": 24,
+    "rampsStrict": 12,
+    "finite": 72,
+    "finiteStrict": 23,
+    "direct": 18,
+    "directStrict": 18
+  }
+}

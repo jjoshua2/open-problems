@@ -1,0 +1,325 @@
+{
+  "checks": [
+    [
+      "LICENSE_QMBL.txt",
+      true
+    ],
+    [
+      "README.md",
+      true
+    ],
+    [
+      "exact.log",
+      true
+    ],
+    [
+      "exact_rows.json",
+      true
+    ],
+    [
+      "geom.py",
+      true
+    ],
+    [
+      "official/Heisenberg__shuriken_216_P.json",
+      true
+    ],
+    [
+      "official/Heisenberg__shuriken_384_P.json",
+      true
+    ],
+    [
+      "official/Heisenberg__shuriken_96_P.json",
+      true
+    ],
+    [
+      "prod2.json",
+      true
+    ],
+    [
+      "prod3.json",
+      true
+    ],
+    [
+      "prod4.json",
+      true
+    ],
+    [
+      "quota.log",
+      true
+    ],
+    [
+      "quota.py",
+      true
+    ],
+    [
+      "quota_failure.log",
+      true
+    ],
+    [
+      "quota_rows.json",
+      true
+    ],
+    [
+      "seamwork/block2x2.py",
+      true
+    ],
+    [
+      "seamwork/block_double_screen.py",
+      true
+    ],
+    [
+      "seamwork/double_vertical.log",
+      true
+    ],
+    [
+      "seamwork/double_vertical_rows.json",
+      true
+    ],
+    [
+      "seamwork/general2.log",
+      true
+    ],
+    [
+      "seamwork/general2.py",
+      true
+    ],
+    [
+      "seamwork/general2_fixed.log",
+      true
+    ],
+    [
+      "seamwork/general2_rows.json",
+      true
+    ],
+    [
+      "seamwork/general2_screen.py",
+      true
+    ],
+    [
+      "seamwork/geom.py",
+      true
+    ],
+    [
+      "seamwork/periodic2.log",
+      true
+    ],
+    [
+      "seamwork/periodic2.py",
+      true
+    ],
+    [
+      "seamwork/periodic2_fixed.log",
+      true
+    ],
+    [
+      "seamwork/periodic2_rows.json",
+      true
+    ],
+    [
+      "seamwork/periodic2_screen.py",
+      true
+    ],
+    [
+      "seamwork/periodic72.log",
+      true
+    ],
+    [
+      "seamwork/periodic72.py",
+      true
+    ],
+    [
+      "seamwork/periodic72_rows.json",
+      true
+    ],
+    [
+      "seamwork/periodic72_screen.json",
+      true
+    ],
+    [
+      "seamwork/periodic72_screen.log",
+      true
+    ],
+    [
+      "seamwork/periodic72_screen.py",
+      true
+    ],
+    [
+      "seamwork/periodic72_selected.json",
+      true
+    ],
+    [
+      "seamwork/seam.py",
+      true
+    ],
+    [
+      "seamwork/seam_rows.json",
+      true
+    ],
+    [
+      "seamwork/seam_vertical_rows.json",
+      true
+    ],
+    [
+      "seamwork/tile_candidates.json",
+      true
+    ],
+    [
+      "seamwork/trial.py",
+      true
+    ],
+    [
+      "seamwork/trial12.json",
+      true
+    ],
+    [
+      "seamwork/trial_rows.json",
+      true
+    ],
+    [
+      "source_receipt.json",
+      true
+    ],
+    [
+      "threecopy.log",
+      true
+    ],
+    [
+      "threecopy_basis.py",
+      true
+    ],
+    [
+      "threecopy_rows.json",
+      true
+    ],
+    [
+      "threecopy_screen.py",
+      true
+    ],
+    [
+      "threecopy_template.py",
+      true
+    ],
+    [
+      "transfer.log",
+      true
+    ],
+    [
+      "transfer.py",
+      true
+    ],
+    [
+      "transfer_rows.json",
+      true
+    ],
+    [
+      "twocopy_basis.py",
+      true
+    ],
+    [
+      "verify.py",
+      true
+    ]
+  ],
+  "match": [
+    [
+      "labels",
+      true
+    ],
+    [
+      "coeff",
+      true
+    ],
+    [
+      "G",
+      true
+    ],
+    [
+      "H",
+      true
+    ],
+    [
+      "norm",
+      true
+    ],
+    [
+      "raw",
+      true
+    ],
+    [
+      "site",
+      true
+    ],
+    [
+      "term_counts",
+      true
+    ]
+  ],
+  "scope": {
+    "official": [
+      {
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "error": true,
+        "content": [
+          {
+            "type": "text",
+            "text": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+          }
+        ]
+      },
+      {
+        "ref": "main",
+        "error": true,
+        "content": [
+          {
+            "type": "text",
+            "text": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+          }
+        ]
+      }
+    ],
+    "registry": "c6833a9bbbe98d4ddfe08299891805bb2b671776",
+    "shurikenMentions": [],
+    "actualPrior": "7f585ceab02851c6c79255e33f376cf988b4302c"
+  },
+  "finiteSources": [
+    {
+      "N": 96,
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "28f0b949f19903344fdc6ff3cb7c8049e1c573c5",
+      "exact": true
+    },
+    {
+      "N": 96,
+      "ref": "main",
+      "sha": "28f0b949f19903344fdc6ff3cb7c8049e1c573c5",
+      "exact": true
+    },
+    {
+      "N": 216,
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "acaa18306c491e38a86790a4f3342295f9948f89",
+      "exact": true
+    },
+    {
+      "N": 216,
+      "ref": "main",
+      "sha": "acaa18306c491e38a86790a4f3342295f9948f89",
+      "exact": true
+    },
+    {
+      "N": 384,
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "cc5218ccb4fbb2dc1043ea7c8652c258e36ae48f",
+      "exact": true
+    },
+    {
+      "N": 384,
+      "ref": "main",
+      "sha": "cc5218ccb4fbb2dc1043ea7c8652c258e36ae48f",
+      "exact": true
+    }
+  ],
+  "archiveSHA": "12945d7eb18bfb04d4c72bf620c25b86c206f4566677f238a3850316465c8381",
+  "seedSHA": "a3ae0704f259a1821b786c0ad9dbc08c078aa133c34774f110728fa2a878b371"
+}
