@@ -1,0 +1,52 @@
+{
+  "author": "6d97c4087437fb349266aa57a6593c0ec8d83bd3",
+  "status": "Independent hosted PASS",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "98f84e23a847f8b9fc696526646c0efcd2e4442a",
+    "alternate.js": "df055b93290ac77fddd583a234c08b29b2a83d4e",
+    "independent-output.json": "61a8c85026227a08464bc6285c6bf4d25ccf2dd9",
+    "source-readbacks.json": "889cb900ff69a91bc5d69aeacf5b5441cddc29a8"
+  },
+  "counts": {
+    "geom": [
+      {
+        "id": "3x4",
+        "edges": 36,
+        "faces": 12,
+        "stars": 720,
+        "mixed": 144,
+        "Wtests": 432,
+        "flipCounts": {
+          "2": 144
+        }
+      },
+      {
+        "id": "4x4",
+        "edges": 48,
+        "faces": 16,
+        "stars": 960,
+        "mixed": 192,
+        "Wtests": 768,
+        "flipCounts": {
+          "2": 192
+        }
+      },
+      {
+        "id": "hex24",
+        "edges": 36,
+        "faces": 12,
+        "stars": 720,
+        "mixed": 144,
+        "Wtests": 432,
+        "flipCounts": {
+          "2": 144
+        }
+      }
+    ],
+    "checks": 27,
+    "strict": 22,
+    "positive": 23,
+    "nonwins": 5
+  },
+  "dependency": "cf4719b5f5f3f827b5911a08c183ce5360ace34e"
+}

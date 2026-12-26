@@ -1,0 +1,56 @@
+[
+  {
+    "path": "data/Kitaev/honeycomb-3x4_24_P_K-1.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "b42a0bb7eb48e92fc933a87725505d604d0f6776",
+    "prior_raw_equal": true,
+    "match": true,
+    "n_sites": 24,
+    "cluster": "3 x 4 two-site unit cells, periodic in both directions (arXiv:1411.5198, Fig. 1(b))"
+  },
+  {
+    "path": "data/Kitaev/honeycomb-3x4_24_P_K-1.json",
+    "ref": "main",
+    "sha": "b42a0bb7eb48e92fc933a87725505d604d0f6776",
+    "prior_raw_equal": true,
+    "match": true,
+    "n_sites": 24,
+    "cluster": "3 x 4 two-site unit cells, periodic in both directions (arXiv:1411.5198, Fig. 1(b))"
+  },
+  {
+    "path": "data/Kitaev/honeycomb-4x4_32_P_K-1.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "3e1383217f62c78691212c2e4d79d5219d3bcb2f",
+    "prior_raw_equal": true,
+    "match": true,
+    "n_sites": 32,
+    "cluster": "4 x 4 two-site unit cells, periodic in both directions (arXiv:1411.5198, Fig. 1(b))"
+  },
+  {
+    "path": "data/Kitaev/honeycomb-4x4_32_P_K-1.json",
+    "ref": "main",
+    "sha": "3e1383217f62c78691212c2e4d79d5219d3bcb2f",
+    "prior_raw_equal": true,
+    "match": true,
+    "n_sites": 32,
+    "cluster": "4 x 4 two-site unit cells, periodic in both directions (arXiv:1411.5198, Fig. 1(b))"
+  },
+  {
+    "path": "data/Kitaev/honeycomb-hex24_24_P_K-1.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "ba50e288afd8d18e956873a3d472b2d5419b5f49",
+    "prior_raw_equal": true,
+    "match": true,
+    "n_sites": 24,
+    "cluster": "24-site hexagonal supercell of the honeycomb lattice with periodic boundaries (arXiv:1411.5198, Fig. 1(a))"
+  },
+  {
+    "path": "data/Kitaev/honeycomb-hex24_24_P_K-1.json",
+    "ref": "main",
+    "sha": "ba50e288afd8d18e956873a3d472b2d5419b5f49",
+    "prior_raw_equal": true,
+    "match": true,
+    "n_sites": 24,
+    "cluster": "24-site hexagonal supercell of the honeycomb lattice with periodic boundaries (arXiv:1411.5198, Fig. 1(a))"
+  }
+]

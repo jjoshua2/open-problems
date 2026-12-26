@@ -1,0 +1,41 @@
+{
+  "geom": [
+    {
+      "id": "3x4",
+      "edges": 36,
+      "faces": 12,
+      "stars": 720,
+      "mixed": 144,
+      "Wtests": 432,
+      "flipCounts": {
+        "2": 144
+      }
+    },
+    {
+      "id": "4x4",
+      "edges": 48,
+      "faces": 16,
+      "stars": 960,
+      "mixed": 192,
+      "Wtests": 768,
+      "flipCounts": {
+        "2": 192
+      }
+    },
+    {
+      "id": "hex24",
+      "edges": 36,
+      "faces": 12,
+      "stars": 720,
+      "mixed": 144,
+      "Wtests": 432,
+      "flipCounts": {
+        "2": 144
+      }
+    }
+  ],
+  "checks": 27,
+  "strict": 22,
+  "positive": 23,
+  "nonwins": 5
+}

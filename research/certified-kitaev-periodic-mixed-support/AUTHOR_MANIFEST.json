@@ -1,0 +1,16 @@
+{
+  "status": "author exact pending peer",
+  "files": {
+    "README.md": "729590b6f444f55a3b9a586b16ef606407901051",
+    "verify.js": "441aba585d992f81716f2684cf901b6019d5cba0",
+    "anchors.json": "2ad6a85e111a9730bb72074e9e4f95a26f0e8236",
+    "rows.json": "d0875bce01ff92fade7e1343c46c571efb1ae648",
+    "source-readbacks.json": "186599ebe0f4f06e964318ab449324e841d23d9c"
+  },
+  "dependencies": {
+    "priorAudit": "cf4719b5f5f3f827b5911a08c183ce5360ace34e",
+    "geometry": "9246792400571379214e2e8cbe4e40d054d4f523",
+    "priorSourcePins": "3a310f376111070c61a7194848b95f943580a2f7"
+  },
+  "scope": "arbitrary finite density energy-budget support, 27 directional/imbalance gains, 23 positive, 22 mixed gains/5 nonwins vs pairwise and prior flux gap fidelity; no energy or ground mixed improvement"
+}
