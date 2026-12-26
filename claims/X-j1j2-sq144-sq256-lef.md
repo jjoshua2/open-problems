@@ -12,3 +12,5 @@ branch: hubbard-x-j1j2-sq144-sq256-lef-20261225
 **What would count as success, and as failure:** success is an energy from two independent seeds more than 3 standard errors below the listed value, then logpsi-check and a short-budget v1.14.3 op_verify (8192 samples). Failure is a resolved energy above the listed value. Anything within the error bars is inconclusive.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No failed entry for these rows. The earlier log of X-square-j1j2-second-order says J2 = 0.6 looks out of reach with this state and that J2 = 0.44, 0.46 and 0.48 should tie; those rows were not measured there, so this measures them.
+
+**Checkpoint (2026-12-25 22:29 ET):** work branch `hubbard-x-j1j2-sq144-sq256-lef-20261225`. Host local energy on `square_144_P_0.6` agrees with v1.14.3 to 9.5e-13. Trained pair state -0.473160(147) per site; two Lanczos steps, reweighted, -0.477247(77) against listed -0.47715. Direct seeds not finished. Claim stays open.
