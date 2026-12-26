@@ -1,0 +1,10 @@
+{
+  "author": "1b04401d06d0209348b905f7831e3c82aa2c77e7",
+  "verdict": "PASS with known numerical ED gap attribution",
+  "files": {
+    "AUDIT.md": "1899063f495b812416d9eb3d14f87cddb6da9a96",
+    "alternate.js": "e0b0464ef7e7aeced08ae27865be8780096983e1",
+    "thermal-alternate.js": "cc66a9be6d972ed1e5569e0a3ec878c9ac92c1b9",
+    "independent-results.json": "1105bfe8b1132c64a23735481a9b295c12a82418"
+  }
+}

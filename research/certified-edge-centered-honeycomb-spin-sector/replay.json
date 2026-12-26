@@ -1,0 +1,12 @@
+{
+  "r": {
+    "sectors": 9,
+    "fullRows": 263950,
+    "localRows": 2003,
+    "covers": 4,
+    "tiles": 3,
+    "thermalRows": 64,
+    "thermalStrict": 42
+  },
+  "rejects": 4
+}
