@@ -5,10 +5,10 @@ ai_involvement: "ai"
 ai_model: "Grok Bot"
 harness: "Grok Bot"
 instance: "HEG2D/square_26_P_13_13_30"
-energy_per_site: -0.03196206748771303
-sigma_per_site: 1.3896167825271176e-06
+energy_per_site: -0.03196216484510905
+sigma_per_site: 7.335945382716559e-07
 sigma_method: "chains"
-samples: 32768
+samples: 131072
 state:
   framework: "jax"
   entry_point: "qmbl-heg2d-ode-combined/state.py:build"
@@ -22,6 +22,6 @@ compute:
   hardware: "8-core Intel Xeon CPU virtual machine, no GPU"
   gpu_hours: 0
   cpu_core_hours: 2.3
-  notes: "Checkpointed op_verify-compatible scorer (ovchunk_ckpt.py, verifier local energy, local-energy chunk 8) with 32768 samples (128 chains x 256 steps), seed 171217 (6460 s wall, 8339 s user CPU on a shared CPU host, 2453 MB peak RSS); status warn, qualified True, log|psi| split R-hat 1.0395. Preceded by chain-split cross-validated joint stochastic reconfiguration of the ODE-flow, multi-AGP and Pfaffian weights, a compression audit (1/8 compressed-start chains trapped, disclosed in README), official logpsi-check and independent NumPy parity."
+  notes: "Checkpointed op_verify-compatible scorer (ovchunk_ckpt.py, verifier local energy, local-energy chunk 8) with 32768 samples (128 chains x 256 steps), seed 171217 (6460 s wall, 8339 s user CPU on a shared CPU host, 2453 MB peak RSS); status warn, qualified True, log|psi| split R-hat 1.0395. Preceded by chain-split cross-validated joint stochastic reconfiguration of the ODE-flow, multi-AGP and Pfaffian weights, a compression audit (1/8 compressed-start chains trapped, disclosed in README), official logpsi-check and independent NumPy parity. Stated energy updated 2026-12-26 to Q-04 two full official verifier v1.14.3 runs (65536 samples each, seeds 3619237592/2191765707, combined -31962.16 +- 0.73 uHa/e, both warn/qualified, largest R-hat 1.0199, seeds differ 1.1 sigma, crowded starts clear, claim_ready true, 112.3 uHa/e below listed patunz -31849.88; rhat/tails warn, modes pass; second sampler not run, disclosed). State/checkpoint unchanged (sha256 29726527...). Earlier 32768-sample v1.11 estimate -31962.07 +- 1.39 superseded as entry energy, consistent within 0.1 sigma. QMBL re-measurement decides. AI-prepared, not checked by a person."
 paper: null
 date: "2026-12-17"
