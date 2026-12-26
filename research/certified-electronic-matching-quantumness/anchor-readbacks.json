@@ -1,0 +1,29 @@
+{
+  "head": "2c3ff8f350995b375b6de5d25a738f0aedc67d46",
+  "paths": [
+    {
+      "path": "research/certified-hubbard-thermal-joint-pressure-observables/rows.json",
+      "sha": "d32c39a2552a20b9820c58f74f9bce57101da315"
+    },
+    {
+      "path": "research/certified-hubbard-thermal-joint-pressure-observables/INDEPENDENT_AUDIT.md",
+      "sha": "c51bc92b994fcb608c3905da0d449816baca9fca"
+    },
+    {
+      "path": "research/certified-hubbard-two-site-interacting-bath/rows.json",
+      "sha": "98c521dc92a3063243a6576a41c4ca58a79f7df3"
+    },
+    {
+      "path": "research/certified-hubbard-two-site-interacting-bath/INDEPENDENT_AUDIT.md",
+      "sha": "c65e58ce33c801facea0c87a875c9d961a99af7c"
+    },
+    {
+      "path": "research/certified-holstein-absolute-subvacuum-momentum/summary.json",
+      "sha": "c7cf6154bfe1353a716d1f0c49cef5ed682158a5"
+    },
+    {
+      "path": "CERTIFIED_PHYSICAL_STATE_RESULTS.md",
+      "sha": "4969eab16e3f825550b52dbab0ec44d34f6db778"
+    }
+  ]
+}

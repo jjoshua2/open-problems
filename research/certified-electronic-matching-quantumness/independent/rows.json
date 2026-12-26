@@ -1,0 +1,219 @@
+{
+  "arithmetic": {
+    "n": 32,
+    "oldpos": 18,
+    "rescues": 10,
+    "rows": [
+      {
+        "id": "Hubbard/square_inf_0.3_4",
+        "T": "1",
+        "strict": true,
+        "prior": true
+      },
+      {
+        "id": "Hubbard/square_inf_0.3_4",
+        "T": "2",
+        "strict": true,
+        "prior": true
+      },
+      {
+        "id": "Hubbard/square_inf_0.3_4",
+        "T": "4",
+        "strict": true,
+        "prior": true
+      },
+      {
+        "id": "Hubbard/square_inf_0.3_4",
+        "T": "8",
+        "strict": true,
+        "prior": true
+      },
+      {
+        "id": "Hubbard/square_inf_0.6_8",
+        "T": "1",
+        "strict": true,
+        "prior": true
+      },
+      {
+        "id": "Hubbard/square_inf_0.6_8",
+        "T": "2",
+        "strict": true,
+        "prior": true
+      },
+      {
+        "id": "Hubbard/square_inf_0.6_8",
+        "T": "4",
+        "strict": true,
+        "prior": true
+      },
+      {
+        "id": "Hubbard/square_inf_0.6_8",
+        "T": "8",
+        "strict": true,
+        "prior": true
+      },
+      {
+        "id": "Hubbard/square_inf_0.875_6",
+        "T": "1",
+        "strict": true,
+        "prior": true
+      },
+      {
+        "id": "Hubbard/square_inf_0.875_6",
+        "T": "2",
+        "strict": true,
+        "prior": true
+      },
+      {
+        "id": "Hubbard/square_inf_0.875_6",
+        "T": "4",
+        "strict": true,
+        "prior": false
+      },
+      {
+        "id": "Hubbard/square_inf_0.875_6",
+        "T": "8",
+        "strict": true,
+        "prior": false
+      },
+      {
+        "id": "Hubbard/square_inf_1_2",
+        "T": "1",
+        "strict": true,
+        "prior": false
+      },
+      {
+        "id": "Hubbard/square_inf_1_2",
+        "T": "2",
+        "strict": true,
+        "prior": false
+      },
+      {
+        "id": "Hubbard/square_inf_1_2",
+        "T": "4",
+        "strict": true,
+        "prior": false
+      },
+      {
+        "id": "Hubbard/square_inf_1_2",
+        "T": "8",
+        "strict": true,
+        "prior": false
+      },
+      {
+        "id": "Hubbard/square_inf_1_4",
+        "T": "1",
+        "strict": true,
+        "prior": false
+      },
+      {
+        "id": "Hubbard/square_inf_1_4",
+        "T": "2",
+        "strict": true,
+        "prior": false
+      },
+      {
+        "id": "Hubbard/square_inf_1_4",
+        "T": "4",
+        "strict": true,
+        "prior": false
+      },
+      {
+        "id": "Hubbard/square_inf_1_4",
+        "T": "8",
+        "strict": true,
+        "prior": false
+      },
+      {
+        "id": "Hubbard/square_inf_1_8",
+        "T": "1",
+        "strict": true,
+        "prior": true
+      },
+      {
+        "id": "Hubbard/square_inf_1_8",
+        "T": "2",
+        "strict": true,
+        "prior": true
+      },
+      {
+        "id": "Hubbard/square_inf_1_8",
+        "T": "4",
+        "strict": true,
+        "prior": true
+      },
+      {
+        "id": "Hubbard/square_inf_1_8",
+        "T": "8",
+        "strict": true,
+        "prior": true
+      },
+      {
+        "id": "Hubbard/square_inf_1_12",
+        "T": "1",
+        "strict": true,
+        "prior": true
+      },
+      {
+        "id": "Hubbard/square_inf_1_12",
+        "T": "2",
+        "strict": true,
+        "prior": true
+      },
+      {
+        "id": "Hubbard/square_inf_1_12",
+        "T": "4",
+        "strict": true,
+        "prior": true
+      },
+      {
+        "id": "Hubbard/square_inf_1_12",
+        "T": "8",
+        "strict": true,
+        "prior": true
+      },
+      {
+        "id": "Holstein/square_inf_e0.5_w1_g1",
+        "T": "1/25",
+        "strict": true
+      },
+      {
+        "id": "Holstein/square_inf_e1_w1_g0.7",
+        "T": "1/25",
+        "strict": true
+      },
+      {
+        "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+        "T": "1/100",
+        "strict": true
+      },
+      {
+        "id": "HubbardHolstein/chain_inf_e1_U10_w0.25_g0.1",
+        "T": "1/100",
+        "strict": true
+      }
+    ]
+  },
+  "CAR": {
+    "out": [
+      {
+        "spin": 0,
+        "allowed": 36,
+        "activeA": 4,
+        "activeB": 4
+      },
+      {
+        "spin": 1,
+        "allowed": 36,
+        "activeA": 4,
+        "activeB": 4
+      }
+    ],
+    "precedingParityNonzeroChecks": 576,
+    "productHopping": "1/2",
+    "twirlHopping": "1/2",
+    "normalProduct": true,
+    "twirlNonnormal": true,
+    "identityZero": true
+  }
+}

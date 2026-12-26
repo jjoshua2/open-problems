@@ -1,0 +1,637 @@
+{
+  "controls": {
+    "CAR": [
+      {
+        "spin": 0,
+        "allowed_matrix_units": 36,
+        "activeA": 4,
+        "activeB": 4
+      },
+      {
+        "spin": 1,
+        "allowed_matrix_units": 36,
+        "activeA": 4,
+        "activeB": 4
+      }
+    ],
+    "nonconserving_product_hopping": "1/2",
+    "nonconserving_CQ_extractor_normal": true,
+    "globally_charge_twirl_separable_hopping": "1/2",
+    "twirled_extractor_nonnormal": true,
+    "diagonal_zero": {
+      "bond_L_lower": "0",
+      "CQ_QC_distance_lower": "0",
+      "relative_entropy_bond_lower": "0",
+      "fully_classical_relative_entropy_per_site_lower": "0",
+      "total_mutual_information_per_site_lower": "0"
+    }
+  },
+  "ordinaryHubbard": [
+    {
+      "id": "Hubbard/square_inf_0.3_4",
+      "n": "3/10",
+      "U": 4,
+      "T": "1",
+      "kplus_lower": "27629/125000",
+      "D_interval": [
+        "75927/1000000000000",
+        "9/400"
+      ],
+      "marginal_min_gap": "21/200",
+      "marginal_max_spread": "7/10",
+      "marginal_commutator_comparator": "853248529/500000000000",
+      "marginal_only_strict": true,
+      "bond_L_lower": "27629/250000",
+      "CQ_QC_distance_lower": "19536653257/1000000000000",
+      "relative_entropy_bond_lower": "763361641/1000000000000",
+      "fully_classical_relative_entropy_per_site_lower": "19084041/50000000000",
+      "total_mutual_information_per_site_lower": "19084041/50000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_0.3_4",
+      "n": "3/10",
+      "U": 4,
+      "T": "2",
+      "kplus_lower": "60623/500000",
+      "D_interval": [
+        "72087381/1000000000000",
+        "9/400"
+      ],
+      "marginal_min_gap": "21/200",
+      "marginal_max_spread": "7/10",
+      "marginal_commutator_comparator": "936090441/1000000000000",
+      "marginal_only_strict": true,
+      "bond_L_lower": "60623/1000000",
+      "CQ_QC_distance_lower": "5358366799/500000000000",
+      "relative_entropy_bond_lower": "114848379/500000000000",
+      "fully_classical_relative_entropy_per_site_lower": "114848379/1000000000000",
+      "total_mutual_information_per_site_lower": "114848379/1000000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_0.3_4",
+      "n": "3/10",
+      "U": 4,
+      "T": "4",
+      "kplus_lower": "15531/250000",
+      "D_interval": [
+        "1619134067/1000000000000",
+        "9/400"
+      ],
+      "marginal_min_gap": "21/200",
+      "marginal_max_spread": "7/10",
+      "marginal_commutator_comparator": "479633823/1000000000000",
+      "marginal_only_strict": true,
+      "bond_L_lower": "15531/500000",
+      "CQ_QC_distance_lower": "5491037709/1000000000000",
+      "relative_entropy_bond_lower": "6030299/100000000000",
+      "fully_classical_relative_entropy_per_site_lower": "6030299/200000000000",
+      "total_mutual_information_per_site_lower": "6030299/200000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_0.3_4",
+      "n": "3/10",
+      "U": 4,
+      "T": "8",
+      "kplus_lower": "31637/1000000",
+      "D_interval": [
+        "6509935847/1000000000000",
+        "9/400"
+      ],
+      "marginal_min_gap": "21/200",
+      "marginal_max_spread": "7/10",
+      "marginal_commutator_comparator": "39081/160000000",
+      "marginal_only_strict": true,
+      "bond_L_lower": "31637/2000000",
+      "CQ_QC_distance_lower": "1398171077/500000000000",
+      "relative_entropy_bond_lower": "7819529/500000000000",
+      "fully_classical_relative_entropy_per_site_lower": "7819529/1000000000000",
+      "total_mutual_information_per_site_lower": "7819529/1000000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_0.6_8",
+      "n": "3/5",
+      "U": 8,
+      "T": "1",
+      "kplus_lower": "66751/250000",
+      "D_interval": [
+        "33517/1000000000000",
+        "66421/1000000"
+      ],
+      "marginal_min_gap": "50000033517/500000000000",
+      "marginal_max_spread": "2/5",
+      "marginal_commutator_comparator": "2383965883/1000000000000",
+      "marginal_only_strict": true,
+      "bond_L_lower": "66751/500000",
+      "CQ_QC_distance_lower": "188800339/8000000000",
+      "relative_entropy_bond_lower": "278481/250000000",
+      "fully_classical_relative_entropy_per_site_lower": "278481/500000000",
+      "total_mutual_information_per_site_lower": "278481/500000000"
+    },
+    {
+      "id": "Hubbard/square_inf_0.6_8",
+      "n": "3/5",
+      "U": 8,
+      "T": "2",
+      "kplus_lower": "164889/1000000",
+      "D_interval": [
+        "102239497/1000000000000",
+        "7591/125000"
+      ],
+      "marginal_min_gap": "50102239497/500000000000",
+      "marginal_max_spread": "2/5",
+      "marginal_commutator_comparator": "1475233601/1000000000000",
+      "marginal_only_strict": true,
+      "bond_L_lower": "164889/2000000",
+      "CQ_QC_distance_lower": "2914853251/200000000000",
+      "relative_entropy_bond_lower": "424818473/1000000000000",
+      "fully_classical_relative_entropy_per_site_lower": "53102309/250000000000",
+      "total_mutual_information_per_site_lower": "53102309/250000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_0.6_8",
+      "n": "3/5",
+      "U": 8,
+      "T": "4",
+      "kplus_lower": "18793/200000",
+      "D_interval": [
+        "997817811/250000000000",
+        "1671/25000"
+      ],
+      "marginal_min_gap": "13497817811/125000000000",
+      "marginal_max_spread": "2/5",
+      "marginal_commutator_comparator": "905944607/1000000000000",
+      "marginal_only_strict": true,
+      "bond_L_lower": "18793/400000",
+      "CQ_QC_distance_lower": "4152705543/500000000000",
+      "relative_entropy_bond_lower": "68979853/500000000000",
+      "fully_classical_relative_entropy_per_site_lower": "68979853/1000000000000",
+      "total_mutual_information_per_site_lower": "68979853/1000000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_0.6_8",
+      "n": "3/5",
+      "U": 8,
+      "T": "8",
+      "kplus_lower": "10151/200000",
+      "D_interval": [
+        "652039457/31250000000",
+        "38083/500000"
+      ],
+      "marginal_min_gap": "2214539457/15625000000",
+      "marginal_max_spread": "2/5",
+      "marginal_commutator_comparator": "128455943/200000000000",
+      "marginal_only_strict": true,
+      "bond_L_lower": "10151/400000",
+      "CQ_QC_distance_lower": "560768823/125000000000",
+      "relative_entropy_bond_lower": "20125547/500000000000",
+      "fully_classical_relative_entropy_per_site_lower": "20125547/1000000000000",
+      "total_mutual_information_per_site_lower": "20125547/1000000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_0.875_6",
+      "n": "7/8",
+      "U": 6,
+      "T": "1",
+      "kplus_lower": "244093/1000000",
+      "D_interval": [
+        "2152551/1000000000000",
+        "75641/500000"
+      ],
+      "marginal_min_gap": "621/62500",
+      "marginal_max_spread": "218747847449/500000000000",
+      "marginal_commutator_comparator": "210896983/1000000000000",
+      "marginal_only_strict": true,
+      "bond_L_lower": "244093/2000000",
+      "CQ_QC_distance_lower": "10787488471/500000000000",
+      "relative_entropy_bond_lower": "46547963/50000000000",
+      "fully_classical_relative_entropy_per_site_lower": "46547963/100000000000",
+      "total_mutual_information_per_site_lower": "46547963/100000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_0.875_6",
+      "n": "7/8",
+      "U": 6,
+      "T": "2",
+      "kplus_lower": "91373/500000",
+      "D_interval": [
+        "309746623/250000000000",
+        "77877/500000"
+      ],
+      "marginal_min_gap": "31/31250",
+      "marginal_max_spread": "54377753377/125000000000",
+      "marginal_commutator_comparator": "15791049/1000000000000",
+      "marginal_only_strict": true,
+      "bond_L_lower": "91373/1000000",
+      "CQ_QC_distance_lower": "16152616979/1000000000000",
+      "relative_entropy_bond_lower": "52181407/100000000000",
+      "fully_classical_relative_entropy_per_site_lower": "52181407/200000000000",
+      "total_mutual_information_per_site_lower": "52181407/200000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_0.875_6",
+      "n": "7/8",
+      "U": 6,
+      "T": "4",
+      "kplus_lower": "111827/1000000",
+      "D_interval": [
+        "11213/500000",
+        "168917/1000000"
+      ],
+      "marginal_min_gap": "0",
+      "marginal_max_spread": "49081/125000",
+      "marginal_commutator_comparator": "0",
+      "marginal_only_strict": false,
+      "bond_L_lower": "111827/2000000",
+      "CQ_QC_distance_lower": "1235525469/125000000000",
+      "relative_entropy_bond_lower": "195394967/1000000000000",
+      "fully_classical_relative_entropy_per_site_lower": "97697483/1000000000000",
+      "total_mutual_information_per_site_lower": "97697483/1000000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_0.875_6",
+      "n": "7/8",
+      "U": 6,
+      "T": "8",
+      "kplus_lower": "29973/500000",
+      "D_interval": [
+        "48223/500000",
+        "179319/1000000"
+      ],
+      "marginal_min_gap": "0",
+      "marginal_max_spread": "3822/15625",
+      "marginal_commutator_comparator": "0",
+      "marginal_only_strict": false,
+      "bond_L_lower": "29973/1000000",
+      "CQ_QC_distance_lower": "331157993/62500000000",
+      "relative_entropy_bond_lower": "11229759/200000000000",
+      "fully_classical_relative_entropy_per_site_lower": "28074397/1000000000000",
+      "total_mutual_information_per_site_lower": "28074397/1000000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_1_2",
+      "n": "1",
+      "U": 2,
+      "T": "1",
+      "kplus_lower": "43369/100000",
+      "D_interval": [
+        "12351/500000",
+        "1/4"
+      ],
+      "marginal_min_gap": "0",
+      "marginal_max_spread": "112649/250000",
+      "marginal_commutator_comparator": "0",
+      "marginal_only_strict": false,
+      "bond_L_lower": "43369/200000",
+      "CQ_QC_distance_lower": "38333142491/1000000000000",
+      "relative_entropy_bond_lower": "1469429813/500000000000",
+      "fully_classical_relative_entropy_per_site_lower": "1469429813/1000000000000",
+      "total_mutual_information_per_site_lower": "1469429813/1000000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_1_2",
+      "n": "1",
+      "U": 2,
+      "T": "2",
+      "kplus_lower": "266717/1000000",
+      "D_interval": [
+        "32943/500000",
+        "1/4"
+      ],
+      "marginal_min_gap": "0",
+      "marginal_max_spread": "92057/250000",
+      "marginal_commutator_comparator": "0",
+      "marginal_only_strict": false,
+      "bond_L_lower": "266717/2000000",
+      "CQ_QC_distance_lower": "23574674919/1000000000000",
+      "relative_entropy_bond_lower": "222306119/200000000000",
+      "fully_classical_relative_entropy_per_site_lower": "555765297/1000000000000",
+      "total_mutual_information_per_site_lower": "555765297/1000000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_1_2",
+      "n": "1",
+      "U": 2,
+      "T": "4",
+      "kplus_lower": "61233/500000",
+      "D_interval": [
+        "37989/250000",
+        "1/4"
+      ],
+      "marginal_min_gap": "0",
+      "marginal_max_spread": "24511/125000",
+      "marginal_commutator_comparator": "0",
+      "marginal_only_strict": false,
+      "bond_L_lower": "61233/1000000",
+      "CQ_QC_distance_lower": "10824567383/1000000000000",
+      "relative_entropy_bond_lower": "117171259/500000000000",
+      "fully_classical_relative_entropy_per_site_lower": "117171259/1000000000000",
+      "total_mutual_information_per_site_lower": "117171259/1000000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_1_2",
+      "n": "1",
+      "U": 2,
+      "T": "8",
+      "kplus_lower": "15543/250000",
+      "D_interval": [
+        "200603/1000000",
+        "1/4"
+      ],
+      "marginal_min_gap": "0",
+      "marginal_max_spread": "49397/500000",
+      "marginal_commutator_comparator": "0",
+      "marginal_only_strict": false,
+      "bond_L_lower": "15543/500000",
+      "CQ_QC_distance_lower": "5495280349/1000000000000",
+      "relative_entropy_bond_lower": "15099053/250000000000",
+      "fully_classical_relative_entropy_per_site_lower": "15099053/500000000000",
+      "total_mutual_information_per_site_lower": "15099053/500000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_1_4",
+      "n": "1",
+      "U": 4,
+      "T": "1",
+      "kplus_lower": "153311/500000",
+      "D_interval": [
+        "127434813/1000000000000",
+        "1/4"
+      ],
+      "marginal_min_gap": "0",
+      "marginal_max_spread": "249872565187/500000000000",
+      "marginal_commutator_comparator": "0",
+      "marginal_only_strict": false,
+      "bond_L_lower": "153311/1000000",
+      "CQ_QC_distance_lower": "6775452983/250000000000",
+      "relative_entropy_bond_lower": "73450821/50000000000",
+      "fully_classical_relative_entropy_per_site_lower": "73450821/100000000000",
+      "total_mutual_information_per_site_lower": "73450821/100000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_1_4",
+      "n": "1",
+      "U": 4,
+      "T": "2",
+      "kplus_lower": "108019/500000",
+      "D_interval": [
+        "3933/100000",
+        "1/4"
+      ],
+      "marginal_min_gap": "0",
+      "marginal_max_spread": "21067/50000",
+      "marginal_commutator_comparator": "0",
+      "marginal_only_strict": false,
+      "bond_L_lower": "108019/1000000",
+      "CQ_QC_distance_lower": "19095241849/1000000000000",
+      "relative_entropy_bond_lower": "364628261/500000000000",
+      "fully_classical_relative_entropy_per_site_lower": "364628261/1000000000000",
+      "total_mutual_information_per_site_lower": "364628261/1000000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_1_4",
+      "n": "1",
+      "U": 4,
+      "T": "4",
+      "kplus_lower": "297/2500",
+      "D_interval": [
+        "62589/500000",
+        "1/4"
+      ],
+      "marginal_min_gap": "0",
+      "marginal_max_spread": "62411/250000",
+      "marginal_commutator_comparator": "0",
+      "marginal_only_strict": false,
+      "bond_L_lower": "297/5000",
+      "CQ_QC_distance_lower": "105005357/10000000000",
+      "relative_entropy_bond_lower": "88209/400000000",
+      "fully_classical_relative_entropy_per_site_lower": "88209/800000000",
+      "total_mutual_information_per_site_lower": "88209/800000000"
+    },
+    {
+      "id": "Hubbard/square_inf_1_4",
+      "n": "1",
+      "U": 4,
+      "T": "8",
+      "kplus_lower": "3083/50000",
+      "D_interval": [
+        "93733/500000",
+        "1/4"
+      ],
+      "marginal_min_gap": "0",
+      "marginal_max_spread": "31267/250000",
+      "marginal_commutator_comparator": "0",
+      "marginal_only_strict": false,
+      "bond_L_lower": "3083/100000",
+      "CQ_QC_distance_lower": "1090005103/200000000000",
+      "relative_entropy_bond_lower": "14851389/250000000000",
+      "fully_classical_relative_entropy_per_site_lower": "14851389/500000000000",
+      "total_mutual_information_per_site_lower": "14851389/500000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_1_8",
+      "n": "1",
+      "U": 8,
+      "T": "1",
+      "kplus_lower": "2388/15625",
+      "D_interval": [
+        "468469/200000000000",
+        "79659/500000"
+      ],
+      "marginal_min_gap": "45341/250000",
+      "marginal_max_spread": "49999531531/100000000000",
+      "marginal_commutator_comparator": "2309859117/1000000000000",
+      "marginal_only_strict": true,
+      "bond_L_lower": "1194/15625",
+      "CQ_QC_distance_lower": "13508567947/1000000000000",
+      "relative_entropy_bond_lower": "356409/976562500",
+      "fully_classical_relative_entropy_per_site_lower": "356409/1953125000",
+      "total_mutual_information_per_site_lower": "356409/1953125000"
+    },
+    {
+      "id": "Hubbard/square_inf_1_8",
+      "n": "1",
+      "U": 8,
+      "T": "2",
+      "kplus_lower": "151377/1000000",
+      "D_interval": [
+        "1696159747/1000000000000",
+        "16893/100000"
+      ],
+      "marginal_min_gap": "8107/50000",
+      "marginal_max_spread": "248303840253/500000000000",
+      "marginal_commutator_comparator": "512497929/250000000000",
+      "marginal_only_strict": true,
+      "bond_L_lower": "151377/2000000",
+      "CQ_QC_distance_lower": "13379962901/1000000000000",
+      "relative_entropy_bond_lower": "179023407/500000000000",
+      "fully_classical_relative_entropy_per_site_lower": "179023407/1000000000000",
+      "total_mutual_information_per_site_lower": "179023407/1000000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_1_8",
+      "n": "1",
+      "U": 8,
+      "T": "4",
+      "kplus_lower": "13273/125000",
+      "D_interval": [
+        "2159/31250",
+        "39301/200000"
+      ],
+      "marginal_min_gap": "10699/100000",
+      "marginal_max_spread": "11307/31250",
+      "marginal_commutator_comparator": "1042776651/1000000000000",
+      "marginal_only_strict": true,
+      "bond_L_lower": "13273/250000",
+      "CQ_QC_distance_lower": "4692714153/500000000000",
+      "relative_entropy_bond_lower": "176172529/1000000000000",
+      "fully_classical_relative_entropy_per_site_lower": "11010783/125000000000",
+      "total_mutual_information_per_site_lower": "11010783/125000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_1_8",
+      "n": "1",
+      "U": 8,
+      "T": "8",
+      "kplus_lower": "59627/1000000",
+      "D_interval": [
+        "78493/500000",
+        "219989/1000000"
+      ],
+      "marginal_min_gap": "30011/500000",
+      "marginal_max_spread": "46507/250000",
+      "marginal_commutator_comparator": "94299307/250000000000",
+      "marginal_only_strict": true,
+      "bond_L_lower": "59627/2000000",
+      "CQ_QC_distance_lower": "1054066401/200000000000",
+      "relative_entropy_bond_lower": "27776399/500000000000",
+      "fully_classical_relative_entropy_per_site_lower": "27776399/1000000000000",
+      "total_mutual_information_per_site_lower": "27776399/1000000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_1_12",
+      "n": "1",
+      "U": 12,
+      "T": "1",
+      "kplus_lower": "22153/250000",
+      "D_interval": [
+        "5363/125000000000",
+        "103079/1000000"
+      ],
+      "marginal_min_gap": "146921/500000",
+      "marginal_max_spread": "31249994637/62500000000",
+      "marginal_commutator_comparator": "2169827399/1000000000000",
+      "marginal_only_strict": true,
+      "bond_L_lower": "22153/500000",
+      "CQ_QC_distance_lower": "7832268261/1000000000000",
+      "relative_entropy_bond_lower": "30672213/250000000000",
+      "fully_classical_relative_entropy_per_site_lower": "30672213/500000000000",
+      "total_mutual_information_per_site_lower": "30672213/500000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_1_12",
+      "n": "1",
+      "U": 12,
+      "T": "2",
+      "kplus_lower": "25137/250000",
+      "D_interval": [
+        "231164779/1000000000000",
+        "114887/1000000"
+      ],
+      "marginal_min_gap": "135113/500000",
+      "marginal_max_spread": "249768835221/500000000000",
+      "marginal_commutator_comparator": "2264921747/1000000000000",
+      "marginal_only_strict": true,
+      "bond_L_lower": "25137/500000",
+      "CQ_QC_distance_lower": "8887271579/1000000000000",
+      "relative_entropy_bond_lower": "19745899/125000000000",
+      "fully_classical_relative_entropy_per_site_lower": "19745899/250000000000",
+      "total_mutual_information_per_site_lower": "19745899/250000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_1_12",
+      "n": "1",
+      "U": 12,
+      "T": "4",
+      "kplus_lower": "89917/1000000",
+      "D_interval": [
+        "14541/500000",
+        "2417/15625"
+      ],
+      "marginal_min_gap": "5957/31250",
+      "marginal_max_spread": "110459/250000",
+      "marginal_commutator_comparator": "1485981953/1000000000000",
+      "marginal_only_strict": true,
+      "bond_L_lower": "89917/2000000",
+      "CQ_QC_distance_lower": "1589523011/200000000000",
+      "relative_entropy_bond_lower": "12632917/100000000000",
+      "fully_classical_relative_entropy_per_site_lower": "12632917/200000000000",
+      "total_mutual_information_per_site_lower": "12632917/200000000000"
+    },
+    {
+      "id": "Hubbard/square_inf_1_12",
+      "n": "1",
+      "U": 12,
+      "T": "8",
+      "kplus_lower": "28463/500000",
+      "D_interval": [
+        "27381/250000",
+        "23981/125000"
+      ],
+      "marginal_min_gap": "7269/62500",
+      "marginal_max_spread": "35119/125000",
+      "marginal_commutator_comparator": "161518579/250000000000",
+      "marginal_only_strict": true,
+      "bond_L_lower": "28463/1000000",
+      "CQ_QC_distance_lower": "2515797539/500000000000",
+      "relative_entropy_bond_lower": "25316949/500000000000",
+      "fully_classical_relative_entropy_per_site_lower": "25316949/1000000000000",
+      "total_mutual_information_per_site_lower": "25316949/1000000000000"
+    }
+  ],
+  "phononCold": [
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T_over_w_uniform_upper": "1/25",
+      "T_over_t_uniform_upper": "1/25",
+      "kplus_lower": "597286302999/1000000000000",
+      "bond_L_lower": "597286302999/2000000000000",
+      "CQ_QC_distance_lower": "10558629879/200000000000",
+      "relative_entropy_bond_lower": "2787116623/500000000000",
+      "fully_classical_relative_entropy_per_site_lower": "2787116623/1000000000000",
+      "total_mutual_information_per_site_lower": "2787116623/1000000000000"
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T_over_w_uniform_upper": "1/25",
+      "T_over_t_uniform_upper": "1/25",
+      "kplus_lower": "1142011778999/1000000000000",
+      "bond_L_lower": "1142011778999/2000000000000",
+      "CQ_QC_distance_lower": "5047026707/50000000000",
+      "relative_entropy_bond_lower": "4075596573/200000000000",
+      "fully_classical_relative_entropy_per_site_lower": "1273623929/125000000000",
+      "total_mutual_information_per_site_lower": "1273623929/125000000000"
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "T_over_w_uniform_upper": "1/25",
+      "T_over_t_uniform_upper": "1/100",
+      "kplus_lower": "1211756114999/1000000000000",
+      "bond_L_lower": "1211756114999/1000000000000",
+      "CQ_QC_distance_lower": "42842048303/200000000000",
+      "relative_entropy_bond_lower": "91772055139/1000000000000",
+      "fully_classical_relative_entropy_per_site_lower": "45886027569/1000000000000",
+      "total_mutual_information_per_site_lower": "45886027569/1000000000000"
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U10_w0.25_g0.1",
+      "T_over_w_uniform_upper": "1/25",
+      "T_over_t_uniform_upper": "1/100",
+      "kplus_lower": "253337342999/1000000000000",
+      "bond_L_lower": "253337342999/1000000000000",
+      "CQ_QC_distance_lower": "4478413829/100000000000",
+      "relative_entropy_bond_lower": "1002809521/250000000000",
+      "fully_classical_relative_entropy_per_site_lower": "1002809521/500000000000",
+      "total_mutual_information_per_site_lower": "1002809521/500000000000"
+    }
+  ]
+}

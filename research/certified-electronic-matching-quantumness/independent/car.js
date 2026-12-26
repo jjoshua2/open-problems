@@ -1,0 +1,16 @@
+function car(){function need(x,s){if(!x)throw Error(s)}const pc=x=>x.toString(2).replace(/0/g,"").length;
+function act(m,k,a){let b=m>>k&1;if(a===2)return b?[m,1]:null;if(a===3)return b?null:[m,1];if(a===b)return null;return[m^1<<k,pc(m&((1<<k)-1))%2?-1:1]}
+function word(m,ops){let sg=1;for(let [k,a]of ops){let x=act(m,k,a);if(!x)return null;m=x[0];sg*=x[1]}return[m,sg]}
+function matrix(n,words){let A=Array.from({length:1<<n},()=>Array(1<<n).fill(0));for(let m=0;m<1<<n;m++)for(let ops of words){let z=word(m,ops);if(z)A[z[0]][m]+=z[1]}return A}
+function tr(A,B){let z=0;for(let i=0;i<A.length;i++)for(let j=0;j<A.length;j++)z+=A[i][j]*B[j][i];return z}
+function MM(A,B){return A.map(r=>B[0].map((_,j)=>r.reduce((z,v,k)=>z+v*B[k][j],0)))}
+const trans=A=>A[0].map((_,j)=>A.map(r=>r[j])),eq=(A,B)=>JSON.stringify(A)===JSON.stringify(B),zero=n=>Array.from({length:n},()=>Array(n).fill(0));let L=zero(16),out=[];
+for(let s=0;s<2;s++){let direct=matrix(4,[[[s+2,0],[s,1]],[[s,0],[s+2,1]]]),a=matrix(2,[[[s,0]]]),b=a,C=trans(a).map(r=>r.map((v,j)=>v*(pc(j)%2?-1:1)));let tensor=zero(16);for(let i=0;i<4;i++)for(let j=0;j<4;j++)for(let k=0;k<4;k++)for(let l=0;l<4;l++)tensor[i+4*k][j+4*l]=C[i][j]*b[k][l]+C[j][i]*b[l][k];need(eq(direct,tensor),"CAR hopping");need(eq(MM(C,C),zero(4))&&eq(MM(b,b),zero(4))&&tr(C,trans(C))===2&&tr(b,trans(b))===2,"rank/nilpotent");L=L.map((r,i)=>r.map((v,j)=>v+direct[i][j]));
+let cnt=0,actA=0,actB=0;for(let i=0;i<16;i++)for(let j=0;j<16;j++){let balance=[0,1].every(k=>((i>>k&1)+(i>>(k+2)&1))===((j>>k&1)+(j>>(k+2)&1)));if(!balance)continue;cnt++;let alice=i%4,alj=j%4,bi=i>>2,bj=j>>2,MA=zero(4),MB=zero(4);MA[alice][alj]=b[bj][bi];MB[bi][bj]=C[alj][alice];if(b[bj][bi]){actA++;need(!(alice>>s&1)&&(alj>>s&1),"lower")}if(C[alj][alice]){actB++;need((bi>>s&1)&&!(bj>>s&1),"raise")}need(tr(C,MA)===tr(b,MB),"extraction");}out.push({spin:s,allowed:cnt,activeA:actA,activeB:actB})}
+let matches=0;for(let from=0;from<16;from++)for(let to=0;to<16;to++){let balance=[0,1].every(k=>((to>>k&1)+(to>>(k+2)&1))===((from>>k&1)+(from>>(k+2)&1)));if(!balance)continue;let ops=Array.from({length:4},(_,k)=>{let a=from>>k&1,b=to>>k&1;return [k,a===b?(a?2:3):b]});for(let m=0;m<256;m++){let local=word((m>>4)&15,ops),actual=word(m,ops.map(([k,a])=>[k+4,a]));if(local){need(actual&&actual[0]===((local[0]<<4)|(m&15))&&actual[1]===local[1],"preceding parity");matches++}else need(actual===null,"support")}}
+let prod=zero(16),twirl=zero(16),active=[0,1,4,5];for(let i of active)for(let j of active){prod[i][j]=1;if(pc(i)===pc(j))twirl[i][j]=1}
+function extract(R){let b=matrix(2,[[[0,0]]]);return Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>{let z=0;for(let k=0;k<4;k++)for(let l=0;l<4;l++)z+=b[k][l]*R[i+4*l][j+4*k];return z}))}
+let a=extract(prod),b=extract(twirl);need(eq(MM(a,trans(a)),MM(trans(a),a))&&!eq(MM(b,trans(b)),MM(trans(b),b))&&tr(prod,L)===2&&tr(twirl,L)===2,"product/twirl");
+let I=zero(16);for(let i=0;i<16;i++)I[i][i]=1;need(tr(I,L)===0&&eq(extract(I),zero(4)),"identity");return{out,precedingParityNonzeroChecks:matches,productHopping:"1/2",twirlHopping:"1/2",normalProduct:true,twirlNonnormal:true,identityZero:true}}
+
+console.log(JSON.stringify(car()));
