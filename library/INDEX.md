@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-164 papers and other teams' entries, 176 formulas, 126 pieces of code, 68 ideas.
+164 papers and other teams' entries, 176 formulas, 126 pieces of code, 69 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -248,6 +248,7 @@ How to add an entry: [README.md](README.md).
 | [Mean-field determinants as first entries on empty rows](ideas/mean-field-footholds.md) | works | HEG2D, HEG3D, Hchain, Hubbard | E-128, E-145, F-136, V-102 |
 | [Extra backflow, pairing and dressed orbitals for 14 and 26 electrons](ideas/moving-the-nodes-of-small-cells.md) | works | HEG3D, HEG2D | V-098, V-097, V-099, V-083, E-123, E-124 … |
 | [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) | works | J1J2 | F-191 |
+| [Compress the squared Hamiltonian MPO before contracting for the exact variance](ideas/mps-h2-mpo-compression.md) | mixed | tJ, Hubbard, J1J2, Heisenberg | E-243 |
 | [Converged-ladder variance extrapolation protocol for exact-MPS energies](ideas/mps-variance-extrapolation-protocol.md) | mixed | tJ, Hubbard, J1J2, Heisenberg | E-242 |
 | [Small neural correction on top of a physical state](ideas/neural-residual-on-physics-state.md) | overtaken | HEG2D | V-023, V-024, V-025, V-026, V-027, E-031 … |
 | [Alternate node and amplitude steps, or solve them together](ideas/node-and-amplitude-optimization-order.md) | mixed | HEG2D, HEG3D | V-105, E-152, E-153, E-154, E-150, E-151 … |
@@ -421,6 +422,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Small exact solutions as rows and as tests](ideas/exact-diagonalisation-as-reference.md) (works on Hubbard, J1J2, Heisenberg, TFIsing, Holstein; carried over: partly)
 - [Matrix product states for impurity models, scored exactly](ideas/exact-mps-for-impurity-models.md) (works on Impurity)
 - [Repair the electron contact slope behind backflow and a map](ideas/contact-cusp-after-flow.md) (mixed on HEG2D)
+- [Compress the squared Hamiltonian MPO before contracting for the exact variance](ideas/mps-h2-mpo-compression.md) (mixed on tJ, Hubbard, J1J2, Heisenberg)
 - [Converged-ladder variance extrapolation protocol for exact-MPS energies](ideas/mps-variance-extrapolation-protocol.md) (mixed on tJ, Hubbard, J1J2, Heisenberg)
 - [Screen a state for hidden clusters by the mean response to squeezing](ideas/compression-screen-by-mean.md) (open on HEG2D, HEG3D)
 
@@ -434,6 +436,16 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
 - [Compressing a converged matrix product state cost as much as converging at the smaller size (t-J 6x8)](ideas/exact-mps-compression-not-free.md) (failed on tJ)
 
+**To Impurity:**
+
+- [Carry the 36-parameter base state to cells nobody optimized](ideas/base-state-on-new-closed-shells.md) (works on HEG2D, HEG3D)
+- [Solve the 2D Ising model in the basis where parity is diagonal, then rotate back](ideas/dmrg-in-the-parity-basis.md) (works on TFIsing)
+- [Small exact solutions as rows and as tests](ideas/exact-diagonalisation-as-reference.md) (works on Hubbard, J1J2, Heisenberg, TFIsing, Holstein; carried over: partly)
+- [Exact-MPS lattice entries — production economics and the per-class record structure](ideas/exact-mps-production-economics.md) (works on TFIsing, J1J2, tJ, Hubbard, Heisenberg)
+- [Mean-field determinants as first entries on empty rows](ideas/mean-field-footholds.md) (works on HEG2D, HEG3D, Hchain, Hubbard; carried over: partly)
+- [Compress the squared Hamiltonian MPO before contracting for the exact variance](ideas/mps-h2-mpo-compression.md) (mixed on tJ, Hubbard, J1J2, Heisenberg)
+- [Converged-ladder variance extrapolation protocol for exact-MPS energies](ideas/mps-variance-extrapolation-protocol.md) (mixed on tJ, Hubbard, J1J2, Heisenberg)
+
 **To HEG2D:**
 
 - [Small exact solutions as rows and as tests](ideas/exact-diagonalisation-as-reference.md) (works on Hubbard, J1J2, Heisenberg, TFIsing, Holstein; carried over: partly)
@@ -442,15 +454,6 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Separate weights for hopping and exchange instead of plain Lanczos steps](ideas/split-hopping-and-exchange-steps.md) (works on tJ)
 - [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
 - [Stripe determinant with a full Jastrow for the 8x48 Hubbard cell](ideas/hubbard-stripe-slater-jastrow.md) (open on Hubbard; carried over: partly)
-
-**To Impurity:**
-
-- [Carry the 36-parameter base state to cells nobody optimized](ideas/base-state-on-new-closed-shells.md) (works on HEG2D, HEG3D)
-- [Solve the 2D Ising model in the basis where parity is diagonal, then rotate back](ideas/dmrg-in-the-parity-basis.md) (works on TFIsing)
-- [Small exact solutions as rows and as tests](ideas/exact-diagonalisation-as-reference.md) (works on Hubbard, J1J2, Heisenberg, TFIsing, Holstein; carried over: partly)
-- [Exact-MPS lattice entries — production economics and the per-class record structure](ideas/exact-mps-production-economics.md) (works on TFIsing, J1J2, tJ, Hubbard, Heisenberg)
-- [Mean-field determinants as first entries on empty rows](ideas/mean-field-footholds.md) (works on HEG2D, HEG3D, Hchain, Hubbard; carried over: partly)
-- [Converged-ladder variance extrapolation protocol for exact-MPS energies](ideas/mps-variance-extrapolation-protocol.md) (mixed on tJ, Hubbard, J1J2, Heisenberg)
 
 **To Molecule:**
 
@@ -461,15 +464,16 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Repair the electron contact slope behind backflow and a map](ideas/contact-cusp-after-flow.md) (mixed on HEG2D)
 - [Screen a state for hidden clusters by the mean response to squeezing](ideas/compression-screen-by-mean.md) (open on HEG2D, HEG3D)
 
+**To TFIsing:**
+
+- [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) (works on J1J2)
+- [Compress the squared Hamiltonian MPO before contracting for the exact variance](ideas/mps-h2-mpo-compression.md) (mixed on tJ, Hubbard, J1J2, Heisenberg)
+- [Converged-ladder variance extrapolation protocol for exact-MPS energies](ideas/mps-variance-extrapolation-protocol.md) (mixed on tJ, Hubbard, J1J2, Heisenberg)
+
 **To J1-J2:**
 
 - [Short-axis snake order for DMRG on narrow open rectangles](ideas/dmrg-ordering-orientation-rectangles.md) (works on tJ)
 - [Exact-MPS verification cost ceiling makes large lattice rows a catch-22; cost ~ N chi^3 d D_mpo](ideas/exact-mps-verification-ceiling.md) (mixed on tJ; carried over: partly)
-
-**To TFIsing:**
-
-- [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) (works on J1J2)
-- [Converged-ladder variance extrapolation protocol for exact-MPS energies](ideas/mps-variance-extrapolation-protocol.md) (mixed on tJ, Hubbard, J1J2, Heisenberg)
 
 **To HEG:**
 
