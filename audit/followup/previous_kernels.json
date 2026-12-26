@@ -181,6 +181,188 @@
       }
     }
   },
+  "93": {
+    "fixed": {
+      "provenance": {
+        "pr": 93,
+        "kernel": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+        "library_sha256": "6440e66bdab6213a38f54c9e761203a208da9e74f443bbc6d908afc5479db0ad",
+        "files": {
+          "par.py": "24cb83bc4cdfd461f9c93c6ae4040663f1e40415e9d39b69d0e1ffcc5d138b28",
+          "parflow.py": "3c9f7b6c48a3949606f2a7c942938e8358bb80ae66ef32eb1b964a502a372bd3",
+          "parcrowd.py": "5a43b92d8a92de772e8d528cd4cde7b6f3525e178da256d3045fe0b856a30029",
+          "sjb2d.cpp": "94509c484ca7632ed5f6b92f5448941c469dcdb5d23479f0d6bc0d005ea948d6",
+          "flow2d.cpp": "469b9376b669ed23e98840e0d1af2b7c2e0a0b8656b8391056e7c7b24d02c6f3",
+          "crowd2d.cpp": "647337ac1b196f2261722af6d5a09daa0df9311aa3e93d6479d7d3b468ff103e",
+          "drive.hpp": "e4320b58b9087199b259fe26c1c207ee7bb366c7e5ec72b11ada6c16170c9ca8",
+          "hv.hpp": "3306ef585fa2fee822aa3615b532c842b6202a16ef64c16e6fbc0fc3cc4d5d2a"
+        },
+        "diagnostic_only": true,
+        "checkpoint": "a44a899c3f51972edb2701a5216b66813bf912b5798561f749f5c372c5a68af6",
+        "state": "00a7fc399797fce6a158707eb183e38daa25c875ba3ece632f0379bd3dffe15a",
+        "instance": "f5d1d6ee2daed539b38cdcac5cfb2a31d3e648323b1d94f3da72632304a5ddd6",
+        "directional": true,
+        "kinetic": true,
+        "positions_sha256": "09c5cc84d152516f035a43900f439885b1fac1a77ab8662facfc4683880bcad4",
+        "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd"
+      },
+      "comparison": {
+        "n": 8,
+        "atol": 1e-07,
+        "rtol": 1e-07,
+        "phase_offset": 0.0,
+        "checks": {
+          "log_abs": {
+            "max_abs": 3.369393652974395e-11,
+            "index": 0,
+            "pass": true
+          },
+          "phase": {
+            "max_abs": 0.0,
+            "index": 0,
+            "pass": true
+          }
+        },
+        "pass": true,
+        "instance_id": "HEG2D/square_42_P_21_21_10",
+        "diagnostic_only": true,
+        "candidate_dtypes": {
+          "logpsi": "complex128"
+        },
+        "reference_dtypes": {
+          "logpsi": "complex128"
+        },
+        "verifier": "research-stable 2.2 (based on QMBL v1.14.3)",
+        "configs_sha256": "00366be5cb620b201f67a7f429866068550ae34f58d536dce84a1e0db491f4d6"
+      },
+      "directional": {
+        "n": 8,
+        "atol": 1e-07,
+        "rtol": 1e-07,
+        "phase_offset": 0.0,
+        "checks": {
+          "log_abs": {
+            "max_abs": 3.366551482031355e-11,
+            "index": 0,
+            "pass": true
+          },
+          "phase": {
+            "max_abs": 0.0,
+            "index": 0,
+            "pass": true
+          },
+          "kinetic": {
+            "max_abs": 5.013456316760312e-11,
+            "index": 0,
+            "pass": true
+          }
+        },
+        "pass": true,
+        "method": "inverse_flow",
+        "diagnostic_only": true,
+        "reference_kinetic": [
+          -1.333188457067989,
+          -4.0540084794679565,
+          -3.863471740502565,
+          -4.632924935123417,
+          -4.019190938889408,
+          -1.1061457003010757,
+          -2.991513386469617,
+          -6.094959145979523
+        ]
+      }
+    },
+    "old": {
+      "provenance": {
+        "pr": 93,
+        "kernel": "afc3ad7bd96d6f02bff0026a8fbc1871af5c15b8",
+        "library_sha256": "877fdf9b4b838f41b1079c01d43dd18c489361aab85ceafe68390f847f87b5b3",
+        "files": {
+          "par.py": "8e4752e82552932f2bb6d46d5a21f9c96da630b7490d4e49985f84a2888174ab",
+          "parflow.py": "6fa326e47757346d47ba1923fd89b3b996531c8f608f854442d5f01967193c72",
+          "parcrowd.py": "a02f409a18ee658348fb21cbc04710f249b603954e1679cd86f3323c52e312bc",
+          "sjb2d.cpp": "bebc877e56ed6560229584e14375b870d83e895f24f392a638da274cd1fea4c5",
+          "flow2d.cpp": "06375020e0b7c8129aa7e649f63e214116ddba90845935a611e7008208c4c88e",
+          "crowd2d.cpp": "d552fd191e01751e215ee2bef76981df5734e9d94730ab711478c5c08163c513",
+          "drive.hpp": "e4320b58b9087199b259fe26c1c207ee7bb366c7e5ec72b11ada6c16170c9ca8",
+          "hv.hpp": "3306ef585fa2fee822aa3615b532c842b6202a16ef64c16e6fbc0fc3cc4d5d2a"
+        },
+        "diagnostic_only": true,
+        "checkpoint": "a44a899c3f51972edb2701a5216b66813bf912b5798561f749f5c372c5a68af6",
+        "state": "00a7fc399797fce6a158707eb183e38daa25c875ba3ece632f0379bd3dffe15a",
+        "instance": "f5d1d6ee2daed539b38cdcac5cfb2a31d3e648323b1d94f3da72632304a5ddd6",
+        "directional": true,
+        "kinetic": true,
+        "positions_sha256": "09c5cc84d152516f035a43900f439885b1fac1a77ab8662facfc4683880bcad4",
+        "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd"
+      },
+      "comparison": {
+        "n": 8,
+        "atol": 1e-07,
+        "rtol": 1e-07,
+        "phase_offset": 0.0,
+        "checks": {
+          "log_abs": {
+            "max_abs": 1.5841828956251547,
+            "index": 2,
+            "pass": false
+          },
+          "phase": {
+            "max_abs": 0.0,
+            "index": 0,
+            "pass": true
+          }
+        },
+        "pass": false,
+        "instance_id": "HEG2D/square_42_P_21_21_10",
+        "diagnostic_only": true,
+        "candidate_dtypes": {
+          "logpsi": "complex128"
+        },
+        "reference_dtypes": {
+          "logpsi": "complex128"
+        },
+        "verifier": "research-stable 2.2 (based on QMBL v1.14.3)",
+        "configs_sha256": "6af27c0a4d859827794aa2aadb3bc2618f1f3585e88571ef8cdd87851406e1b1"
+      },
+      "directional": {
+        "n": 8,
+        "atol": 1e-07,
+        "rtol": 1e-07,
+        "phase_offset": 0.0,
+        "checks": {
+          "log_abs": {
+            "max_abs": 1.5841828956251618,
+            "index": 2,
+            "pass": false
+          },
+          "phase": {
+            "max_abs": 0.0,
+            "index": 0,
+            "pass": true
+          },
+          "kinetic": {
+            "max_abs": 0.9655710907392314,
+            "index": 2,
+            "pass": false
+          }
+        },
+        "pass": false,
+        "method": "inverse_flow",
+        "diagnostic_only": true,
+        "reference_kinetic": [
+          -1.333188457067989,
+          -4.0540084794679565,
+          -3.863471740502565,
+          -4.632924935123417,
+          -4.019190938889408,
+          -1.1061457003010757,
+          -2.991513386469617,
+          -6.094959145979523
+        ]
+      }
+    }
+  },
   "130": {
     "fixed": {
       "provenance": {
@@ -359,6 +541,188 @@
           -3.3340074461392537,
           -1.4690644593676012,
           -3.6530895992839962
+        ]
+      }
+    }
+  },
+  "139": {
+    "fixed": {
+      "provenance": {
+        "pr": 139,
+        "kernel": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+        "library_sha256": "dec78ba21abbe7ba81b46ca29a293ad92ef045ba64ee9ac2e63da8a239a2d181",
+        "files": {
+          "par.py": "24cb83bc4cdfd461f9c93c6ae4040663f1e40415e9d39b69d0e1ffcc5d138b28",
+          "parflow.py": "3c9f7b6c48a3949606f2a7c942938e8358bb80ae66ef32eb1b964a502a372bd3",
+          "parcrowd.py": "5a43b92d8a92de772e8d528cd4cde7b6f3525e178da256d3045fe0b856a30029",
+          "sjb2d.cpp": "94509c484ca7632ed5f6b92f5448941c469dcdb5d23479f0d6bc0d005ea948d6",
+          "flow2d.cpp": "469b9376b669ed23e98840e0d1af2b7c2e0a0b8656b8391056e7c7b24d02c6f3",
+          "crowd2d.cpp": "647337ac1b196f2261722af6d5a09daa0df9311aa3e93d6479d7d3b468ff103e",
+          "drive.hpp": "e4320b58b9087199b259fe26c1c207ee7bb366c7e5ec72b11ada6c16170c9ca8",
+          "hv.hpp": "3306ef585fa2fee822aa3615b532c842b6202a16ef64c16e6fbc0fc3cc4d5d2a"
+        },
+        "diagnostic_only": true,
+        "checkpoint": "ae3e83aedcb51a1305628656774545e60e70cccadda8093fdf16923a335920b2",
+        "state": "f3f816375fb4c24bfc4ed3ca7e140bbce26644dad3edd16e36aad8b0333f7ea7",
+        "instance": "302d52d8fa457597df34534d4c162e2e205fed53dc2e9f5d8e2ca04daeca4228",
+        "directional": true,
+        "kinetic": true,
+        "positions_sha256": "89015dab8eecbbe8636acff6fc624ad1c93279b83b9e973a8577824779dd1d4e",
+        "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd"
+      },
+      "comparison": {
+        "n": 8,
+        "atol": 1e-07,
+        "rtol": 1e-07,
+        "phase_offset": 0.0,
+        "checks": {
+          "log_abs": {
+            "max_abs": 3.979039320256561e-13,
+            "index": 0,
+            "pass": true
+          },
+          "phase": {
+            "max_abs": 0.0,
+            "index": 0,
+            "pass": true
+          }
+        },
+        "pass": true,
+        "instance_id": "HEG2D/square_74_P_37_37_1",
+        "diagnostic_only": true,
+        "candidate_dtypes": {
+          "logpsi": "complex128"
+        },
+        "reference_dtypes": {
+          "logpsi": "complex128"
+        },
+        "verifier": "research-stable 2.2 (based on QMBL v1.14.3)",
+        "configs_sha256": "6c8edece49fbc2f8847d8e0b6e9ca80ea162cd402b5616abe6f38e85bd8f2835"
+      },
+      "directional": {
+        "n": 8,
+        "atol": 1e-07,
+        "rtol": 1e-07,
+        "phase_offset": 0.0,
+        "checks": {
+          "log_abs": {
+            "max_abs": 3.979039320256561e-13,
+            "index": 0,
+            "pass": true
+          },
+          "phase": {
+            "max_abs": 0.0,
+            "index": 0,
+            "pass": true
+          },
+          "kinetic": {
+            "max_abs": 7.23794357782026e-11,
+            "index": 0,
+            "pass": true
+          }
+        },
+        "pass": true,
+        "method": "direct",
+        "diagnostic_only": true,
+        "reference_kinetic": [
+          16.351859484966933,
+          1.7851602239041657,
+          11.78747585150468,
+          22.58455077137254,
+          -17.320289392154052,
+          -11.35413991064436,
+          11.687394175829109,
+          -20.528925283470755
+        ]
+      }
+    },
+    "old": {
+      "provenance": {
+        "pr": 139,
+        "kernel": "afc3ad7bd96d6f02bff0026a8fbc1871af5c15b8",
+        "library_sha256": "12447009b2b1cfdfad9ca336123a3979111fd96cf4084a56af444fbbab6f5f93",
+        "files": {
+          "par.py": "8e4752e82552932f2bb6d46d5a21f9c96da630b7490d4e49985f84a2888174ab",
+          "parflow.py": "6fa326e47757346d47ba1923fd89b3b996531c8f608f854442d5f01967193c72",
+          "parcrowd.py": "a02f409a18ee658348fb21cbc04710f249b603954e1679cd86f3323c52e312bc",
+          "sjb2d.cpp": "bebc877e56ed6560229584e14375b870d83e895f24f392a638da274cd1fea4c5",
+          "flow2d.cpp": "06375020e0b7c8129aa7e649f63e214116ddba90845935a611e7008208c4c88e",
+          "crowd2d.cpp": "d552fd191e01751e215ee2bef76981df5734e9d94730ab711478c5c08163c513",
+          "drive.hpp": "e4320b58b9087199b259fe26c1c207ee7bb366c7e5ec72b11ada6c16170c9ca8",
+          "hv.hpp": "3306ef585fa2fee822aa3615b532c842b6202a16ef64c16e6fbc0fc3cc4d5d2a"
+        },
+        "diagnostic_only": true,
+        "checkpoint": "ae3e83aedcb51a1305628656774545e60e70cccadda8093fdf16923a335920b2",
+        "state": "f3f816375fb4c24bfc4ed3ca7e140bbce26644dad3edd16e36aad8b0333f7ea7",
+        "instance": "302d52d8fa457597df34534d4c162e2e205fed53dc2e9f5d8e2ca04daeca4228",
+        "directional": true,
+        "kinetic": true,
+        "positions_sha256": "89015dab8eecbbe8636acff6fc624ad1c93279b83b9e973a8577824779dd1d4e",
+        "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd"
+      },
+      "comparison": {
+        "n": 8,
+        "atol": 1e-07,
+        "rtol": 1e-07,
+        "phase_offset": 0.0,
+        "checks": {
+          "log_abs": {
+            "max_abs": 0.11133516404149901,
+            "index": 6,
+            "pass": false
+          },
+          "phase": {
+            "max_abs": 0.0,
+            "index": 0,
+            "pass": true
+          }
+        },
+        "pass": false,
+        "instance_id": "HEG2D/square_74_P_37_37_1",
+        "diagnostic_only": true,
+        "candidate_dtypes": {
+          "logpsi": "complex128"
+        },
+        "reference_dtypes": {
+          "logpsi": "complex128"
+        },
+        "verifier": "research-stable 2.2 (based on QMBL v1.14.3)",
+        "configs_sha256": "ebf2156d0fa5282fef42bf41c4e2f3f6caaed3352240cd614f2137d4a7035b81"
+      },
+      "directional": {
+        "n": 8,
+        "atol": 1e-07,
+        "rtol": 1e-07,
+        "phase_offset": 0.0,
+        "checks": {
+          "log_abs": {
+            "max_abs": 0.11133516404149901,
+            "index": 6,
+            "pass": false
+          },
+          "phase": {
+            "max_abs": 0.0,
+            "index": 0,
+            "pass": true
+          },
+          "kinetic": {
+            "max_abs": 0.912239599104339,
+            "index": 4,
+            "pass": false
+          }
+        },
+        "pass": false,
+        "method": "direct",
+        "diagnostic_only": true,
+        "reference_kinetic": [
+          16.351859484966933,
+          1.7851602239041657,
+          11.78747585150468,
+          22.58455077137254,
+          -17.320289392154052,
+          -11.35413991064436,
+          11.687394175829109,
+          -20.528925283470755
         ]
       }
     }

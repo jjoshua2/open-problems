@@ -42,7 +42,690 @@
     "mode": "research",
     "max_hours": 5.0
   },
-  "first.progress": "100352 131072 1605.5\n",
-  "first.log": "[score] tJ/square_64_P_h8_J0.4: bond exchange 0.75 + site exchange 0.25, 64 chains (t-J, no double occupancy); budget 131072 samples; cap 5.0 h; seed 98606401\n[score] streaming connected configurations through the NetKet kernel\n[score] burn-in 256/256 sweeps per chain, 0.7 min\n[score] local-energy check (block 0): max |dE| 4.26e-14, pass True\n[score] 8192 samples, 3.2 min, E_total -41.277465, sigma_total 0.0243\n[score] 16384 samples, 5.3 min, E_total -41.300607, sigma_total 0.018\n[score] 24576 samples, 7.3 min, E_total -41.298327, sigma_total 0.018\n[score] 32768 samples, 9.1 min, E_total -41.298235, sigma_total 0.0129\n[score] 40960 samples, 10.8 min, E_total -41.299928, sigma_total 0.0126\n[score] 49152 samples, 12.8 min, E_total -41.297235, sigma_total 0.0125\n[score] 57344 samples, 14.7 min, E_total -41.295494, sigma_total 0.0124\n[score] 65536 samples, 16.9 min, E_total -41.296956, sigma_total 0.00873\n[score] 73728 samples, 19.3 min, E_total -41.292491, sigma_total 0.00865\n[score] 81920 samples, 21.7 min, E_total -41.286521, sigma_total 0.00862\n[score] 90112 samples, 23.9 min, E_total -41.287534, sigma_total 0.00864\n[score] 98304 samples, 26.2 min, E_total -41.285414, sigma_total 0.00865\n",
+  "first.progress": "131072 131072 2106.6\n",
+  "second.log": "[score] tJ/square_64_P_h8_J0.4: second sampler: bond 0.50 + site exchange 0.50, 128 chains; budget 131072 samples; cap 5.0 h; seed 98606402\n[score] burn-in 256/256 sweeps per chain, 0.9 min\n[score] local-energy check (block 0): max |dE| 0.00e+00, pass True\n[score] 16384 samples, 12.4 min, E_total -41.277748, sigma_total 0.0175\n[score] 32768 samples, 24.0 min, E_total -41.284986, sigma_total 0.0125\n",
+  "first.log": "[score] tJ/square_64_P_h8_J0.4: bond exchange 0.75 + site exchange 0.25, 64 chains (t-J, no double occupancy); budget 131072 samples; cap 5.0 h; seed 98606401\n[score] streaming connected configurations through the NetKet kernel\n[score] burn-in 256/256 sweeps per chain, 0.7 min\n[score] local-energy check (block 0): max |dE| 4.26e-14, pass True\n[score] 8192 samples, 3.2 min, E_total -41.277465, sigma_total 0.0243\n[score] 16384 samples, 5.3 min, E_total -41.300607, sigma_total 0.018\n[score] 24576 samples, 7.3 min, E_total -41.298327, sigma_total 0.018\n[score] 32768 samples, 9.1 min, E_total -41.298235, sigma_total 0.0129\n[score] 40960 samples, 10.8 min, E_total -41.299928, sigma_total 0.0126\n[score] 49152 samples, 12.8 min, E_total -41.297235, sigma_total 0.0125\n[score] 57344 samples, 14.7 min, E_total -41.295494, sigma_total 0.0124\n[score] 65536 samples, 16.9 min, E_total -41.296956, sigma_total 0.00873\n[score] 73728 samples, 19.3 min, E_total -41.292491, sigma_total 0.00865\n[score] 81920 samples, 21.7 min, E_total -41.286521, sigma_total 0.00862\n[score] 90112 samples, 23.9 min, E_total -41.287534, sigma_total 0.00864\n[score] 98304 samples, 26.2 min, E_total -41.285414, sigma_total 0.00865\n[score] 106496 samples, 28.4 min, E_total -41.284752, sigma_total 0.00864\n[score] 114688 samples, 30.6 min, E_total -41.285585, sigma_total 0.00867\n[score] 122880 samples, 32.7 min, E_total -41.286352, sigma_total 0.00861\n[score] 131072 samples, 35.1 min, E_total -41.284531, sigma_total 0.00616\n[score] research E/site -0.64507080 +- 9.6e-05, status pass, qualified True, 131072 samples, 0.59 h\n",
+  "second.progress": "40960 131072 1908.3\n",
+  "first.json": {
+    "instance_id": "tJ/square_64_P_h8_J0.4",
+    "state": "$WORK/cache/64/4b5fa60363094d51b38c535d70384ae5181395180de65af071d828e1b946e0c9/params.msgpack",
+    "sampler": "bond exchange 0.75 + site exchange 0.25, 64 chains (t-J, no double occupancy)",
+    "energy_total": -41.28453113490079,
+    "sigma_total": 0.006160489638112587,
+    "energy_per_site": -0.6450707989828248,
+    "sigma_per_site": 9.625765059550917e-05,
+    "variance_total": 4.604386627637713,
+    "v_score": null,
+    "einf": null,
+    "dof": 56,
+    "status": "pass",
+    "gates": [
+      {
+        "name": "chains",
+        "status": "pass",
+        "detail": "M = 64"
+      },
+      {
+        "name": "rhat",
+        "status": "pass",
+        "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0013"
+      },
+      {
+        "name": "ess",
+        "status": "pass",
+        "detail": "ESS bulk 118811, tail 124450, IAT 1.08"
+      },
+      {
+        "name": "sigma_agreement",
+        "status": "pass",
+        "detail": "sigma max/min over (IAT, blocking, chain means) = 1.05"
+      },
+      {
+        "name": "thermalisation",
+        "status": "pass",
+        "detail": "Geweke z -1.42, halves z -2.18, MSER cut 0.0% (z +0.00)"
+      },
+      {
+        "name": "tails",
+        "status": "pass",
+        "detail": "Hill tail index 3.27 (sqrt-n 3.44, 0.1% 3.27)"
+      },
+      {
+        "name": "acceptance",
+        "status": "pass",
+        "detail": "mean 0.9995, chain min 0.9990, last/first 1.00, frozen chains 0"
+      },
+      {
+        "name": "modes",
+        "status": "pass",
+        "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+      }
+    ],
+    "values": {
+      "e_rhat": 1.0000394123068486,
+      "e_rhat_bulk": 1.0000245118081323,
+      "e_rhat_folded": 1.0000394123068486,
+      "logabs_rhat": 1.0012960628033458,
+      "logabs_rhat_bulk": 1.0012960628033458,
+      "logabs_rhat_folded": 1.0002537865121754,
+      "ess_bulk": 118811.14398583431,
+      "ess_tail": 124450.47042868864,
+      "ess_raw": 121322.4916681805,
+      "iat": 1.080360271189324,
+      "tau_netket": 0.04018013559466205,
+      "sigma": 0.006160489638112587,
+      "sigma_iat": 0.006160489638112587,
+      "sigma_blocking": 0.0061232090895067875,
+      "sigma_chain_means": 0.00586656277343312,
+      "sigma_ratio_max_min": 1.050102057376855,
+      "blocking_out_of_levels": false,
+      "geweke_z": -1.4221995527564524,
+      "halves_z": -2.1756333913471058,
+      "mser_cut_fraction": 0.0,
+      "mser_cut_steps": 0,
+      "mser_cut_z": 0.0,
+      "alpha": 3.2734127325004985,
+      "alpha_sqrt_n": 3.44277776620053,
+      "alpha_0p1pct": 3.2734127325004985,
+      "trim_1e-4_shift_iid_sigma": 0.13078961066700456,
+      "acceptance_mean": 0.9994964599609375,
+      "acceptance_chain_min": 0.9990234375,
+      "acceptance_last_over_first": 1.0019263698630136,
+      "chains_frozen_last_quarter": 0,
+      "high_chain_fraction": 0.0,
+      "high_chain_delta_logabs": 0.0,
+      "mode_weight": 0.0,
+      "logabs_chain_median_spread": 0.49275930876496365
+    },
+    "n_chains": 64,
+    "n_steps": 2048,
+    "n_samples": 131072,
+    "imag_max": 2.318843875753058e-14,
+    "wall_s": 2106.703216721001,
+    "device": "TFRT_CPU_0",
+    "netket": "3.23.0",
+    "jax": "0.8.3",
+    "seed": 98606401,
+    "n_burn": 256,
+    "record": {
+      "energy_total": -42.4554715306,
+      "sigma_total": 0.00358417666027,
+      "energy_per_site": -0.663366742665625,
+      "method": "VMC",
+      "bound_type": "variational",
+      "reference": "scidis, https://github.com/OleSpjeldnas/scidis-discoveries @ 0b708bb, QMBL: Open Problems entry 2026-12-18_scidis_tj-2ls (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/61)"
+    },
+    "margin_per_site": -0.018295943682800186,
+    "z_vs_record": -164.29020617761344,
+    "beats_qmbl_bar": false,
+    "beats_project_bar": false,
+    "qmbl_record": {
+      "energy_per_site": -0.671,
+      "bound_type": "extrapolated",
+      "method": "VMC"
+    },
+    "state_hash": "47511f6e877b2d19",
+    "stop": "budget",
+    "kernel_checks": [
+      {
+        "n": 32,
+        "max_abs_diff": 4.263256414560601e-14,
+        "max_rel": 1.0386413863378523e-15,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 0"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 7.105427357601002e-15,
+        "max_rel": 1.8405264548321248e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 1"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 3.552713678800501e-14,
+        "max_rel": 8.30350210707929e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 2"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.842170943040401e-14,
+        "max_rel": 6.93336897437569e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 3"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.1316282072803006e-14,
+        "max_rel": 5.373347709030304e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 4"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.1316282072803006e-14,
+        "max_rel": 5.236389504165032e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 5"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.842170943040401e-14,
+        "max_rel": 7.131534572516995e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 6"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 1.4210854715202004e-14,
+        "max_rel": 3.6495961690771035e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 7"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.842170943040401e-14,
+        "max_rel": 6.723293592437019e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 8"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.1316282072803006e-14,
+        "max_rel": 5.209252510453777e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 9"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.1316282072803006e-14,
+        "max_rel": 5.543351037438436e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 10"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 4.263256414560601e-14,
+        "max_rel": 1.0380305896006716e-15,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 11"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 3.552713678800501e-14,
+        "max_rel": 7.951365169164986e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 12"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.842170943040401e-14,
+        "max_rel": 6.909858666197069e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 13"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 1.4210854715202004e-14,
+        "max_rel": 3.670720829914575e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 14"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.842170943040401e-14,
+        "max_rel": 7.488570296857912e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 15"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.1316282072803006e-14,
+        "max_rel": 4.990324624701065e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 16"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.842170943040401e-14,
+        "max_rel": 7.234441704765382e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 17"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 4.973799150320701e-14,
+        "max_rel": 1.207138168541578e-15,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 18"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.842170943040401e-14,
+        "max_rel": 7.122607987341633e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 19"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.1316282072803006e-14,
+        "max_rel": 5.190342112128494e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 20"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 4.973799150320701e-14,
+        "max_rel": 1.1705897772164743e-15,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 21"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 3.552713678800501e-14,
+        "max_rel": 8.662149763208618e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 22"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.842170943040401e-14,
+        "max_rel": 6.909822535192141e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 23"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 4.263256414560601e-14,
+        "max_rel": 1.0038759736730924e-15,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 24"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.842170943040401e-14,
+        "max_rel": 6.913841823504318e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 25"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 1.4210854715202004e-14,
+        "max_rel": 3.618609052665812e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 26"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.842170943040401e-14,
+        "max_rel": 6.779828715191966e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 27"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 4.263256414560601e-14,
+        "max_rel": 1.0743877991965995e-15,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 28"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.1316282072803006e-14,
+        "max_rel": 5.377904404745933e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 29"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.1316282072803006e-14,
+        "max_rel": 5.118520032850798e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 30"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 1.4210854715202004e-14,
+        "max_rel": 3.5174000972461864e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 31"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.1316282072803006e-14,
+        "max_rel": 5.041744202356988e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 32"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.842170943040401e-14,
+        "max_rel": 6.965167497017851e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 33"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 4.263256414560601e-14,
+        "max_rel": 1.0763291373339389e-15,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 34"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.1316282072803006e-14,
+        "max_rel": 5.063660529830752e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 35"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.842170943040401e-14,
+        "max_rel": 7.048447183745772e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 36"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.1316282072803006e-14,
+        "max_rel": 5.250547891112054e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 37"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.842170943040401e-14,
+        "max_rel": 7.44446200309617e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 38"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.1316282072803006e-14,
+        "max_rel": 5.085963064429169e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 39"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 3.552713678800501e-14,
+        "max_rel": 8.08314726716307e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 40"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 7.105427357601002e-15,
+        "max_rel": 1.7654440243175153e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 41"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.1316282072803006e-14,
+        "max_rel": 4.941344551343213e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 42"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 4.263256414560601e-14,
+        "max_rel": 1.0429058856998016e-15,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 43"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.1316282072803006e-14,
+        "max_rel": 5.308295891451649e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 44"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.842170943040401e-14,
+        "max_rel": 6.601432107600769e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 45"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 5.684341886080802e-14,
+        "max_rel": 1.2860216134101548e-15,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 46"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 7.105427357601002e-15,
+        "max_rel": 1.7287633513287867e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 47"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.1316282072803006e-14,
+        "max_rel": 5.585288363156926e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 48"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 7.105427357601002e-15,
+        "max_rel": 1.8694894037996474e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 49"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 4.263256414560601e-14,
+        "max_rel": 1.0644845793106845e-15,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 50"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 1.4210854715202004e-14,
+        "max_rel": 3.3474288833140616e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 51"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 3.552713678800501e-14,
+        "max_rel": 8.749635613281096e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 52"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 4.973799150320701e-14,
+        "max_rel": 1.2002710994119978e-15,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 53"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 1.4210854715202004e-14,
+        "max_rel": 3.280321421785405e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 54"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 2.1316282072803006e-14,
+        "max_rel": 5.813551034377827e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 55"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 4.263256414560601e-14,
+        "max_rel": 1.0761844895905704e-15,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 56"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 1.4210854715202004e-14,
+        "max_rel": 3.164347825122367e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 57"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 7.105427357601002e-15,
+        "max_rel": 1.8196589598797056e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 58"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 1.4210854715202004e-14,
+        "max_rel": 3.7835415597880083e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 59"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 7.105427357601002e-15,
+        "max_rel": 1.772841444262936e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 60"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 3.552713678800501e-14,
+        "max_rel": 8.791133551285557e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 61"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 1.4210854715202004e-14,
+        "max_rel": 3.737072076727248e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 62"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 3.552713678800501e-14,
+        "max_rel": 8.424959109553838e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 63"
+      }
+    ],
+    "repeat_check": {
+      "n": 3808,
+      "max_diff": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    "local_energy": "netket generic, cross-checked",
+    "variant": "first",
+    "budget_samples": 131072,
+    "sigma_target_per_site": null,
+    "qualified": true,
+    "__METRIC__": -0.6450707989828248,
+    "scorer": "qrec_verify.score v1.12",
+    "verifier": "research-stable 2.2 (based on QMBL v1.14.3)",
+    "research": {
+      "instance_sha256": "7dc43e319b4b41ab5d8bd755e66d0c4bbece9cd4a1d52fd90e57ca33acb5cc66",
+      "verifier_sha256": "5b4c9567948585cd50097d771b58386a4c2242844010d910bfd62d0afa63c72a",
+      "verifier_commit": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "dependencies": {
+        "python": "3.13.5",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "netket": "3.23.0",
+        "jax": "0.8.3",
+        "jaxlib": "0.8.3",
+        "flax": "0.12.6",
+        "h5py": "3.16.0"
+      },
+      "framework": "flax",
+      "entry_point": "build_model",
+      "state_file_sha256": "03d5a377a05ae9b34639b7c08be52f8ef42f1db9dec47d8b55a97b94edefeb18",
+      "checkpoint_sha256": "4b5fa60363094d51b38c535d70384ae5181395180de65af071d828e1b946e0c9",
+      "kernel_sha256": null,
+      "refresh": false,
+      "spin_burn": null,
+      "spin_chains": null
+    },
+    "full_budget": true,
+    "evidence": "research",
+    "state_spec": "flax:$WORK/cache/64/4b5fa60363094d51b38c535d70384ae5181395180de65af071d828e1b946e0c9/state.py:build_model",
+    "state_framework": "flax",
+    "isolation": {
+      "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+      "transport": "jax.export (StableHLO), symbolic batch",
+      "variables_from": "the parameter file, read by the scorer"
+    }
+  },
   "status": "incomplete"
 }

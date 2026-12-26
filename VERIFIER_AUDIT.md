@@ -4,6 +4,8 @@
 
 **[Recheck queue with one command per checkpoint](audit/followup/queue.csv).** This covers the flagged states and accelerated scorecards together. Use the checksums to distinguish submissions from earlier versions.
 
+**Confirmed short warm-up on closed #64.** Both original seed estimates and uncertainties match a [one-sweep replay](audit/followup/README.md#historical-seeds) to 1e−12. The 256-sweep line in the historical log is unreliable. The [actual sweep counts](audit/followup/burn_probe.json) show how the defect depends on NetKet version.
+
 **Reproducing Q-04.** The 110 accelerated scorecards match 55 archived parameter sets. Fifteen have since been replaced on their PRs. Use `python "$INDEX/library/recheck.py" PR --q04 --dir NEW` for those measurements. The [archive](audit/followup/previous_inputs.csv) recovers four more historical capped states on #40, #93, #130 and #139. Count those separately from the current entries. See the [kernel comparisons](audit/followup/previous_kernels.csv). On [58 of the 110 runs](audit/followup/burn_lengths.csv) the newer step-dependent HEG rule would continue at the historical stopping point. This comparison is separate from the lattice bug.
 
 **Before reusing a number, match the state and checkpoint.** A pull request can replace its weights. See the [per-PR audit status](audit/status.csv) for the evidence and remaining work. Use [the archived inputs](audit/checkpoints.csv) for a reproduction, and use [the current state](VERIFICATION.md) for a new result. Only QMBL can issue an official measurement.
@@ -109,7 +111,7 @@ The 18 spin submissions explicitly describe the short warm-up. The six Hubbard e
 
 [Original block analysis](audit/warmup.csv) uses the first available sampler in each log. When an intermediate cumulative mean exists, the shift after dropping its first block is `first_count × (final_mean − first_mean) / (final_count − first_count)`. The CSV converts that shift from total energy to energy per site. Nine logs permit this comparison. The largest shift was −1.01 of the original standard errors on #429. Fifteen logs have only a final mean. These overlapping subsets cannot supply independent errors or stand in for the missing burn-in.
 
-Two further closed lattice entries, #64 and #85, mention legacy scoring but lack enough evidence to reconstruct the effective warm-up. Closed #353 explicitly switched it on. Keep the old invalid #138 trial and closed #243 separate from current entries. #138 subsequently reported corrected measurements. #286 used a working 256-sweep warm-up, shorter than the current spin protocol. #89 and multiple Hubbard and Hchain runs describe an explicit fix. Standalone samplers and exact MPS contractions do not acquire this defect from the version of NetKet installed alongside them.
+The original scan left the effective warm-up on closed lattice entries #64 and #85 unknown. See the [seed replays](audit/followup/README.md#historical-seeds) for the updated evidence. Closed #353 explicitly switched it on. Keep the old invalid #138 trial and closed #243 separate from current entries. #138 subsequently reported corrected measurements. #286 used a working 256-sweep warm-up, shorter than the current spin protocol. #89 and multiple Hubbard and Hchain runs describe an explicit fix. Standalone samplers and exact MPS contractions do not acquire this defect from the version of NetKet installed alongside them.
 
 ## New measurements
 

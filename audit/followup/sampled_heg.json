@@ -1,4 +1,96 @@
 {
+  "39": {
+    "plan": {
+      "diagnostic_only": true,
+      "claim_ready": false,
+      "pr": 39,
+      "seed": 9182039,
+      "chains": 4,
+      "keep": 64,
+      "checkpoint": "c66b5f4bf509cf570346433c9820421f4e29cfb898f08f67ae1f9022968e3a94",
+      "state": "0a550cabaf710bfa0c143a06fbcbc1ce41919ed92eb5d995a9c5d70ad4c72b83",
+      "instance": "a49281dfcfefd07dd04f2662289e10be6229e98901c7267a6e1f2e53eef38b2c",
+      "library_sha256": "92f4511b7def21b2bc28003c3eb5e3f7a56a84fc96633d7e8c9c288888a7e727",
+      "kernel": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+      "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "description": "NumPy Gaussian all-electron Metropolis, verifier warm-up rule and Ewald operator"
+    },
+    "sampling": {
+      "burn": 2000,
+      "step": 2.7244636763136434,
+      "thin": 21,
+      "acceptance": [
+        0.5111607142857143,
+        0.48735119047619047,
+        0.49776785714285715,
+        0.515625
+      ],
+      "max_repeat_error": 0.0,
+      "max_derivative_log_error": 1.7763568394002505e-14,
+      "position_sha256": "4edbe650fbc99fb8f4a0161e06023321818019d95af3cdd5bce645b0658e785a"
+    },
+    "estimator": {
+      "hamiltonian": {
+        "name": "madelung",
+        "value": 3.469446951953614e-18,
+        "pass": true,
+        "detail": "xi -0.0120046508089542 (kappa 0.0123116) vs hf.mjs formula -0.0120046508089542"
+      },
+      "mean": -0.0244957466727315,
+      "chain_means": [
+        -0.02445150980638608,
+        -0.024528201241678323,
+        -0.024504383870862192,
+        -0.024498891771999397
+      ],
+      "se_between_chains": 1.605898562212771e-05,
+      "se_blocks_16": 1.0296809194436055e-05,
+      "sensitivity_scale": 1.605898562212771e-05,
+      "split_rhat": 1.0514072541026849,
+      "early": -0.02448113340250039,
+      "late": -0.024510359942962603
+    },
+    "sampled_reference": {
+      "n": 256,
+      "atol": 1e-07,
+      "rtol": 1e-07,
+      "phase_offset": 0.0,
+      "checks": {
+        "log_abs": {
+          "max_abs": 3.552713678800501e-14,
+          "index": 3,
+          "pass": true
+        },
+        "phase": {
+          "max_abs": 0.0,
+          "index": 0,
+          "pass": true
+        }
+      },
+      "pass": true,
+      "instance_id": "HEG2D/square_21_P_21_0_40",
+      "diagnostic_only": true,
+      "candidate_dtypes": {
+        "logpsi": "complex128"
+      },
+      "reference_dtypes": {
+        "logpsi": "complex128"
+      }
+    },
+    "old_on_corrected_draws": {
+      "samples": 256,
+      "log_abs_max": 0.763644175785803,
+      "log_abs_range": 0.4932343272218773,
+      "phase_max": 0.0,
+      "kinetic_mean_per_e": 7.431069918379031e-06,
+      "kinetic_rms_per_e": 3.99853152459871e-05,
+      "kinetic_max_abs_per_e": 0.00011839630142244597,
+      "kernel": "afc3ad7bd96d6f02bff0026a8fbc1871af5c15b8",
+      "library_sha256": "d7d05c89d3107943e3697c5b7cb3cd7dfcf6914e5d21a9bc033b5a27c2ddb0a4",
+      "diagnostic_only": true,
+      "position_sha256": "4edbe650fbc99fb8f4a0161e06023321818019d95af3cdd5bce645b0658e785a"
+    }
+  },
   "40": {
     "plan": {
       "diagnostic_only": true,
@@ -89,6 +181,374 @@
       "library_sha256": "f36a0a104fcfe6c2519743b553b678cea26c17b086c0d30aaa525f7b79dff535",
       "diagnostic_only": true,
       "position_sha256": "cd1a1fb26853a0f286e82c2769f1a64776a5564511c371e32bf6d163a5236d02"
+    }
+  },
+  "48": {
+    "plan": {
+      "diagnostic_only": true,
+      "claim_ready": false,
+      "pr": 48,
+      "seed": 9182048,
+      "chains": 4,
+      "keep": 64,
+      "checkpoint": "c29a6155c75a10aef34d3f1344c3d26fd239ac0ca7ed54f25a127b1b5ad1d0a1",
+      "state": "9a939c6dd810360647ed2c2132af3f346f04637232ea13e07af1aa17faacb245",
+      "instance": "225cd26796cb4b1f6f50b1521cb3b78f240179a0c65b5ced4092ccf006695490",
+      "library_sha256": "f60e8fb25dddcd2a6e6988321800642ed92ba2ab340a6cd67849312637a73404",
+      "kernel": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+      "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "description": "NumPy Gaussian all-electron Metropolis, verifier warm-up rule and Ewald operator"
+    },
+    "sampling": {
+      "burn": 2000,
+      "step": 1.1550277990812785,
+      "thin": 42,
+      "acceptance": [
+        0.4773065476190476,
+        0.48474702380952384,
+        0.5074404761904762,
+        0.49813988095238093
+      ],
+      "max_repeat_error": 0.0,
+      "max_derivative_log_error": 7.105427357601002e-14,
+      "position_sha256": "7b6531add01f291ca227e6bb8c8d66910912f095cb055ac6f0b08aba99eefce9"
+    },
+    "estimator": {
+      "hamiltonian": {
+        "name": "madelung",
+        "value": 3.469446951953614e-18,
+        "pass": true,
+        "detail": "xi -0.0169771399855762 (kappa 0.0174113) vs hf.mjs formula -0.0169771399855762"
+      },
+      "mean": -0.04632163357126453,
+      "chain_means": [
+        -0.04628964361716327,
+        -0.04642009997721154,
+        -0.04627489163385495,
+        -0.046301899056828355
+      ],
+      "se_between_chains": 3.3283191499056636e-05,
+      "se_blocks_16": 2.170316618647248e-05,
+      "sensitivity_scale": 3.3283191499056636e-05,
+      "split_rhat": 1.0137422727536347,
+      "early": -0.0463182566723383,
+      "late": -0.04632501047019076
+    },
+    "sampled_reference": {
+      "n": 256,
+      "atol": 1e-07,
+      "rtol": 1e-07,
+      "phase_offset": 0.0,
+      "checks": {
+        "log_abs": {
+          "max_abs": 2.7000623958883807e-13,
+          "index": 92,
+          "pass": true
+        },
+        "phase": {
+          "max_abs": 0.0,
+          "index": 0,
+          "pass": true
+        }
+      },
+      "pass": true,
+      "instance_id": "HEG2D/square_42_P_21_21_20",
+      "diagnostic_only": true,
+      "candidate_dtypes": {
+        "logpsi": "complex128"
+      },
+      "reference_dtypes": {
+        "logpsi": "complex128"
+      }
+    },
+    "old_on_corrected_draws": {
+      "samples": 256,
+      "log_abs_max": 1.405196153421997,
+      "log_abs_range": 1.3456695710209914,
+      "phase_max": 0.0,
+      "kinetic_mean_per_e": -2.674973786503122e-05,
+      "kinetic_rms_per_e": 0.00020867162885375838,
+      "kinetic_max_abs_per_e": 0.0008459429512170684,
+      "kernel": "afc3ad7bd96d6f02bff0026a8fbc1871af5c15b8",
+      "library_sha256": "23b5d322faf1e806c90d057d885d5685582e54859a12526b2800e4e1f8ec8da7",
+      "diagnostic_only": true,
+      "position_sha256": "7b6531add01f291ca227e6bb8c8d66910912f095cb055ac6f0b08aba99eefce9"
+    }
+  },
+  "66": {
+    "plan": {
+      "diagnostic_only": true,
+      "claim_ready": false,
+      "pr": 66,
+      "seed": 9182066,
+      "chains": 4,
+      "keep": 64,
+      "checkpoint": "567edffb536406dc7cafe851049294ba8bb5d2eea4a5f338ca0bd53a4863a5b3",
+      "state": "b1c5d73f646c8b69e62426de46db6d6fef41510a920536f498b2e62dcc7e9062",
+      "instance": "d1ddbed52fb28bff40c733ccc3b81919b4fb6655d957d219ee90e7b8de342ccf",
+      "library_sha256": "4278ac87727c12e14db57d798c267fbe6d603cb95aa795fa835bb205b4fcf14c",
+      "kernel": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+      "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "description": "NumPy Gaussian all-electron Metropolis, verifier warm-up rule and Ewald operator"
+    },
+    "sampling": {
+      "burn": 2800,
+      "step": 0.9793407988875371,
+      "thin": 57,
+      "acceptance": [
+        0.49780701754385964,
+        0.49396929824561403,
+        0.48985745614035087,
+        0.48711622807017546
+      ],
+      "max_repeat_error": 0.0,
+      "max_derivative_log_error": 1.4210854715202004e-13,
+      "position_sha256": "ae670b7e3920fb3acedb1ee6b4e6e45ae83b86eed381c4073566c8ecc80d04a1"
+    },
+    "estimator": {
+      "hamiltonian": {
+        "name": "madelung",
+        "value": 5.204170427930421e-18,
+        "pass": true,
+        "detail": "xi -0.01457309335594 (kappa 0.0149457) vs hf.mjs formula -0.01457309335594"
+      },
+      "mean": -0.046246402578837636,
+      "chain_means": [
+        -0.04623964043376938,
+        -0.04623559161106304,
+        -0.046230911390027635,
+        -0.04627946688049052
+      ],
+      "se_between_chains": 1.1164783191981554e-05,
+      "se_blocks_16": 1.4711201395803699e-05,
+      "sensitivity_scale": 1.4711201395803699e-05,
+      "split_rhat": 1.04349965421997,
+      "early": -0.04624457194395083,
+      "late": -0.046248233213724455
+    },
+    "sampled_reference": {
+      "n": 256,
+      "atol": 1e-07,
+      "rtol": 1e-07,
+      "phase_offset": 0.0,
+      "checks": {
+        "log_abs": {
+          "max_abs": 4.263256414560601e-13,
+          "index": 96,
+          "pass": true
+        },
+        "phase": {
+          "max_abs": 0.0,
+          "index": 0,
+          "pass": true
+        }
+      },
+      "pass": true,
+      "instance_id": "HEG2D/square_57_P_57_0_20",
+      "diagnostic_only": true,
+      "candidate_dtypes": {
+        "logpsi": "complex128"
+      },
+      "reference_dtypes": {
+        "logpsi": "complex128"
+      }
+    },
+    "old_on_corrected_draws": {
+      "samples": 256,
+      "log_abs_max": 0.35643318554676284,
+      "log_abs_range": 0.1364225667745984,
+      "phase_max": 0.0,
+      "kinetic_mean_per_e": -1.6285397752223628e-06,
+      "kinetic_rms_per_e": 1.6005796727156275e-05,
+      "kinetic_max_abs_per_e": 5.310849987656466e-05,
+      "kernel": "afc3ad7bd96d6f02bff0026a8fbc1871af5c15b8",
+      "library_sha256": "1ea3bdec4cc07fbb50bc5509b0aab2375a8fa88c02b19fcf67ed932d5576982b",
+      "diagnostic_only": true,
+      "position_sha256": "ae670b7e3920fb3acedb1ee6b4e6e45ae83b86eed381c4073566c8ecc80d04a1"
+    }
+  },
+  "74": {
+    "plan": {
+      "diagnostic_only": true,
+      "claim_ready": false,
+      "pr": 74,
+      "seed": 9182074,
+      "chains": 4,
+      "keep": 64,
+      "checkpoint": "03934249421dc2f287f61b9933d05c1265e08e9d244864c57f8726231495ea58",
+      "state": "c743cfee6b3b9ed52ddc8f0f7bc947d318b06627104ff299f4bc1127a18498dd",
+      "instance": "a739ca42e0d4f9b2fc515b965911a2fa27024df7970208c1d36779da4cfcd6e3",
+      "library_sha256": "efda052f110287969cb74ddf0299dc0fa267029102faca126651d2e9b7453a70",
+      "kernel": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+      "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "description": "NumPy Gaussian all-electron Metropolis, verifier warm-up rule and Ewald operator"
+    },
+    "sampling": {
+      "burn": 2850,
+      "step": 1.4327411826131424,
+      "thin": 58,
+      "acceptance": [
+        0.46848060344827586,
+        0.47629310344827586,
+        0.47575431034482757,
+        0.4614762931034483
+      ],
+      "max_repeat_error": 0.0,
+      "max_derivative_log_error": 2.8421709430404007e-13,
+      "position_sha256": "0faf59480ed528c27424de0edc7a84d2d37e11f81e4a012cc48322bdb7de5597"
+    },
+    "estimator": {
+      "hamiltonian": {
+        "name": "madelung",
+        "value": 0.0,
+        "pass": true,
+        "detail": "xi -0.00963127800838989 (kappa 0.00987756) vs hf.mjs formula -0.00963127800838989"
+      },
+      "mean": -0.031813017113506536,
+      "chain_means": [
+        -0.03176898298955123,
+        -0.03177248017601152,
+        -0.031841428716742635,
+        -0.03186917657172076
+      ],
+      "se_between_chains": 2.5072148091968765e-05,
+      "se_blocks_16": 1.9762523442173762e-05,
+      "sensitivity_scale": 2.5072148091968765e-05,
+      "split_rhat": 1.053628907509333,
+      "early": -0.031815673638724035,
+      "late": -0.03181036058828904
+    },
+    "sampled_reference": {
+      "n": 256,
+      "atol": 1e-07,
+      "rtol": 1e-07,
+      "phase_offset": 0.0,
+      "checks": {
+        "log_abs": {
+          "max_abs": 1.5916157281026244e-12,
+          "index": 126,
+          "pass": true
+        },
+        "phase": {
+          "max_abs": 0.0,
+          "index": 0,
+          "pass": true
+        }
+      },
+      "pass": true,
+      "instance_id": "HEG2D/square_58_P_29_29_30",
+      "diagnostic_only": true,
+      "candidate_dtypes": {
+        "logpsi": "complex128"
+      },
+      "reference_dtypes": {
+        "logpsi": "complex128"
+      }
+    },
+    "old_on_corrected_draws": {
+      "samples": 256,
+      "log_abs_max": 0.05029049436991784,
+      "log_abs_range": 0.04336853913326877,
+      "phase_max": 0.0,
+      "kinetic_mean_per_e": 3.4862648580849737e-07,
+      "kinetic_rms_per_e": 2.0554160228058885e-06,
+      "kinetic_max_abs_per_e": 9.098985022893242e-06,
+      "kernel": "afc3ad7bd96d6f02bff0026a8fbc1871af5c15b8",
+      "library_sha256": "b2e5006a7953f8fbc806163a192e96e9f008f958c202e429e764d1eb3f78eafe",
+      "diagnostic_only": true,
+      "position_sha256": "0faf59480ed528c27424de0edc7a84d2d37e11f81e4a012cc48322bdb7de5597"
+    }
+  },
+  "77": {
+    "plan": {
+      "diagnostic_only": true,
+      "claim_ready": false,
+      "pr": 77,
+      "seed": 9182077,
+      "chains": 4,
+      "keep": 64,
+      "checkpoint": "b5dbb92c90fcc508d52ed3057715eaea12d1c316bf923da6951bf9ec1b17bcd1",
+      "state": "5943dbb28d6c2cd872757ba4c36967b1509621e81d8ee0e8eeed8eb3e152b83f",
+      "instance": "e0bb60fb8b2ceb58d452f44ae90e756946defb995a5b2e8d2377f8717ef3f67d",
+      "library_sha256": "ce7e25234797aa80e9504b668cab7f42873480392d9c401b92f48cdd6ae8d645",
+      "kernel": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+      "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "description": "NumPy Gaussian all-electron Metropolis, verifier warm-up rule and Ewald operator"
+    },
+    "sampling": {
+      "burn": 2450,
+      "step": 0.5173566648167146,
+      "thin": 69,
+      "acceptance": [
+        0.473731884057971,
+        0.4832427536231884,
+        0.48097826086956524,
+        0.48007246376811596
+      ],
+      "max_repeat_error": 0.0,
+      "max_derivative_log_error": 1.7053025658242404e-13,
+      "position_sha256": "b374a1af2497922dabca770be575f448f229606b4737e6f95ed876099da9aea2"
+    },
+    "estimator": {
+      "hamiltonian": {
+        "name": "madelung",
+        "value": 3.469446951953614e-18,
+        "pass": true,
+        "detail": "xi -0.0264907726322497 (kappa 0.0271682) vs hf.mjs formula -0.0264907726322497"
+      },
+      "mean": -0.08477230517027426,
+      "chain_means": [
+        -0.08469896260573584,
+        -0.08480361788604551,
+        -0.08479256817066921,
+        -0.08479407201864647
+      ],
+      "se_between_chains": 2.4569633722524924e-05,
+      "se_blocks_16": 1.9063099066876478e-05,
+      "sensitivity_scale": 2.4569633722524924e-05,
+      "split_rhat": 1.0159559978678192,
+      "early": -0.08474522662033263,
+      "late": -0.08479938372021589
+    },
+    "sampled_reference": {
+      "n": 256,
+      "atol": 1e-07,
+      "rtol": 1e-07,
+      "phase_offset": 0.0,
+      "checks": {
+        "log_abs": {
+          "max_abs": 3.979039320256561e-13,
+          "index": 65,
+          "pass": true
+        },
+        "phase": {
+          "max_abs": 0.0,
+          "index": 0,
+          "pass": true
+        }
+      },
+      "pass": true,
+      "instance_id": "HEG2D/square_69_P_69_0_10",
+      "diagnostic_only": true,
+      "candidate_dtypes": {
+        "logpsi": "complex128"
+      },
+      "reference_dtypes": {
+        "logpsi": "complex128"
+      }
+    },
+    "old_on_corrected_draws": {
+      "samples": 256,
+      "log_abs_max": 2.5092321340492845,
+      "log_abs_range": 0.9961154862465378,
+      "phase_max": 0.0,
+      "kinetic_mean_per_e": -9.580520827175184e-05,
+      "kinetic_rms_per_e": 0.00022521038319421369,
+      "kinetic_max_abs_per_e": 0.0006988116779067585,
+      "kernel": "afc3ad7bd96d6f02bff0026a8fbc1871af5c15b8",
+      "library_sha256": "f720de07c6668313b5e4c2135e1c7322c967969780bc27ed0e0950200ab2fefa",
+      "diagnostic_only": true,
+      "position_sha256": "b374a1af2497922dabca770be575f448f229606b4737e6f95ed876099da9aea2"
     }
   },
   "93": {
@@ -183,6 +643,282 @@
       "position_sha256": "9a1882ad40d27e32c9545cdf837c43928db2b712e646f8480f6521da531263a5"
     }
   },
+  "98": {
+    "plan": {
+      "diagnostic_only": true,
+      "claim_ready": false,
+      "pr": 98,
+      "seed": 9182098,
+      "chains": 4,
+      "keep": 64,
+      "checkpoint": "810b92c2024ebac2e20c244443facaf0fd9c82e328a21542a1a86af114c985c2",
+      "state": "00a7fc399797fce6a158707eb183e38daa25c875ba3ece632f0379bd3dffe15a",
+      "instance": "9f41d907e95a13070ea67ac28979d7c76eeb1b0f3078589c8acbd12368082275",
+      "library_sha256": "5ee61ef62d8630b72fec891f0f117db2013009ddd353fd0e8104f4236a44d353",
+      "kernel": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+      "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "description": "NumPy Gaussian all-electron Metropolis, verifier warm-up rule and Ewald operator"
+    },
+    "sampling": {
+      "burn": 3450,
+      "step": 0.8556656389533123,
+      "thin": 74,
+      "acceptance": [
+        0.5016891891891891,
+        0.5012668918918919,
+        0.49767736486486486,
+        0.5025337837837838
+      ],
+      "max_repeat_error": 0.0,
+      "max_derivative_log_error": 4.263256414560601e-13,
+      "position_sha256": "c551e66d2a88d6359dd66b92ecd70b60974a6936f1a079b90ce79d89fb7291f0"
+    },
+    "estimator": {
+      "hamiltonian": {
+        "name": "madelung",
+        "value": 1.734723475976807e-18,
+        "pass": true,
+        "detail": "xi -0.0127900815920806 (kappa 0.0131171) vs hf.mjs formula -0.0127900815920806"
+      },
+      "mean": -0.04630148300557535,
+      "chain_means": [
+        -0.04633138260460044,
+        -0.04629041028312253,
+        -0.04626694614212751,
+        -0.04631719299245092
+      ],
+      "se_between_chains": 1.4306728687416263e-05,
+      "se_blocks_16": 1.1873162721563757e-05,
+      "sensitivity_scale": 1.4306728687416263e-05,
+      "split_rhat": 1.0351007391343559,
+      "early": -0.046286812305826056,
+      "late": -0.046316153705324645
+    },
+    "sampled_reference": {
+      "n": 256,
+      "atol": 1e-07,
+      "rtol": 1e-07,
+      "phase_offset": 0.0,
+      "checks": {
+        "log_abs": {
+          "max_abs": 9.727330052555772e-12,
+          "index": 189,
+          "pass": true
+        },
+        "phase": {
+          "max_abs": 0.0,
+          "index": 0,
+          "pass": true
+        }
+      },
+      "pass": true,
+      "instance_id": "HEG2D/square_74_P_37_37_20",
+      "diagnostic_only": true,
+      "candidate_dtypes": {
+        "logpsi": "complex128"
+      },
+      "reference_dtypes": {
+        "logpsi": "complex128"
+      }
+    },
+    "old_on_corrected_draws": {
+      "samples": 256,
+      "log_abs_max": 0.16001044319011726,
+      "log_abs_range": 0.14634699485736746,
+      "phase_max": 0.0,
+      "kinetic_mean_per_e": 8.554034255954126e-07,
+      "kinetic_rms_per_e": 1.5400084385255228e-05,
+      "kinetic_max_abs_per_e": 7.945752090461273e-05,
+      "kernel": "afc3ad7bd96d6f02bff0026a8fbc1871af5c15b8",
+      "library_sha256": "a9761f2bb04c132b9fdaaa44d954213ed53a03863b3eb8c2b9ac618fb0f86dc7",
+      "diagnostic_only": true,
+      "position_sha256": "c551e66d2a88d6359dd66b92ecd70b60974a6936f1a079b90ce79d89fb7291f0"
+    }
+  },
+  "115": {
+    "plan": {
+      "diagnostic_only": true,
+      "claim_ready": false,
+      "pr": 115,
+      "seed": 9182115,
+      "chains": 4,
+      "keep": 64,
+      "checkpoint": "4f27b7f284611340830d8b6dc778aab413d07c8308603f64fdae56b09efb213e",
+      "state": "00a7fc399797fce6a158707eb183e38daa25c875ba3ece632f0379bd3dffe15a",
+      "instance": "decc38b5b19d71f01a6c8d1073f97ce99ff17d264159a70fe87e3bc33029d3cb",
+      "library_sha256": "eb1439372e2d6511415e15c3bf25e22cc7d8f455ffab0619eede1381f3a93652",
+      "kernel": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+      "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "description": "NumPy Gaussian all-electron Metropolis, verifier warm-up rule and Ewald operator"
+    },
+    "sampling": {
+      "burn": 3400,
+      "step": 1.7459024629500406,
+      "thin": 57,
+      "acceptance": [
+        0.47176535087719296,
+        0.46573464912280704,
+        0.4608004385964912,
+        0.4712171052631579
+      ],
+      "max_repeat_error": 0.0,
+      "max_derivative_log_error": 1.1084466677857563e-12,
+      "position_sha256": "b85e9ca38525c7a46873b7025849e6d3d6e23a7b119ad7c65db17061d320e32d"
+    },
+    "estimator": {
+      "hamiltonian": {
+        "name": "madelung",
+        "value": 1.734723475976807e-18,
+        "pass": true,
+        "detail": "xi -0.00728654667797001 (kappa 0.00747287) vs hf.mjs formula -0.00728654667797001"
+      },
+      "mean": -0.024423610238486014,
+      "chain_means": [
+        -0.024429272865678968,
+        -0.02441719693324904,
+        -0.024442938595971152,
+        -0.024405032559044894
+      ],
+      "se_between_chains": 8.123584016508607e-06,
+      "se_blocks_16": 4.635996990633942e-06,
+      "sensitivity_scale": 8.123584016508607e-06,
+      "split_rhat": 1.0300009455850945,
+      "early": -0.024420645976670208,
+      "late": -0.024426574500301817
+    },
+    "sampled_reference": {
+      "n": 256,
+      "atol": 1e-07,
+      "rtol": 1e-07,
+      "phase_offset": 0.0,
+      "checks": {
+        "log_abs": {
+          "max_abs": 9.414691248821327e-12,
+          "index": 172,
+          "pass": true
+        },
+        "phase": {
+          "max_abs": 0.0,
+          "index": 0,
+          "pass": true
+        }
+      },
+      "pass": true,
+      "instance_id": "HEG2D/square_57_P_57_0_40",
+      "diagnostic_only": true,
+      "candidate_dtypes": {
+        "logpsi": "complex128"
+      },
+      "reference_dtypes": {
+        "logpsi": "complex128"
+      }
+    },
+    "old_on_corrected_draws": {
+      "samples": 256,
+      "log_abs_max": 1.0641201453057363,
+      "log_abs_range": 1.0586701673842924,
+      "phase_max": 0.0,
+      "kinetic_mean_per_e": -1.0246804331937691e-05,
+      "kinetic_rms_per_e": 7.300756285424928e-05,
+      "kinetic_max_abs_per_e": 0.0005346924218551284,
+      "kernel": "afc3ad7bd96d6f02bff0026a8fbc1871af5c15b8",
+      "library_sha256": "64f7cbef710ef0eb292865619e5da57ade8518aaf6a786ff08e1314017493287",
+      "diagnostic_only": true,
+      "position_sha256": "b85e9ca38525c7a46873b7025849e6d3d6e23a7b119ad7c65db17061d320e32d"
+    }
+  },
+  "116": {
+    "plan": {
+      "diagnostic_only": true,
+      "claim_ready": false,
+      "pr": 116,
+      "seed": 9182116,
+      "chains": 4,
+      "keep": 64,
+      "checkpoint": "f89f6d10df81562ea909f600e8451335a0b5ebec1843bf2a9d72ccc438a9b9c1",
+      "state": "00a7fc399797fce6a158707eb183e38daa25c875ba3ece632f0379bd3dffe15a",
+      "instance": "e0e1ebd2720cc11ff2e00e6a90dbac53a8925c8ee5cd997d852ac1aaf00b34f0",
+      "library_sha256": "99e7c558d60460ec346bdec8b8c9032cdd111244f90937415374ef9dcfa32731",
+      "kernel": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+      "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "description": "NumPy Gaussian all-electron Metropolis, verifier warm-up rule and Ewald operator"
+    },
+    "sampling": {
+      "burn": 3550,
+      "step": 1.2643896558614873,
+      "thin": 69,
+      "acceptance": [
+        0.4682971014492754,
+        0.4735054347826087,
+        0.47667572463768115,
+        0.4898097826086957
+      ],
+      "max_repeat_error": 0.0,
+      "max_derivative_log_error": 1.5063505998114124e-12,
+      "position_sha256": "7c28bf333e0999443c1eafaeb99aa4f9a8f0f37d21a4f4dd0e0a01282b77aaed"
+    },
+    "estimator": {
+      "hamiltonian": {
+        "name": "madelung",
+        "value": 3.469446951953614e-18,
+        "pass": true,
+        "detail": "xi -0.00883025754408324 (kappa 0.00905606) vs hf.mjs formula -0.00883025754408324"
+      },
+      "mean": -0.03194306623576066,
+      "chain_means": [
+        -0.03194116031761751,
+        -0.03193866896423553,
+        -0.031943310976156714,
+        -0.03194912468503289
+      ],
+      "se_between_chains": 2.2310914048159687e-06,
+      "se_blocks_16": 4.71559160504158e-06,
+      "sensitivity_scale": 4.71559160504158e-06,
+      "split_rhat": 0.9978873454324844,
+      "early": -0.03194528643326864,
+      "late": -0.031940846038252674
+    },
+    "sampled_reference": {
+      "n": 256,
+      "atol": 1e-07,
+      "rtol": 1e-07,
+      "phase_offset": 0.0,
+      "checks": {
+        "log_abs": {
+          "max_abs": 8.58335624798201e-12,
+          "index": 13,
+          "pass": true
+        },
+        "phase": {
+          "max_abs": 0.0,
+          "index": 0,
+          "pass": true
+        }
+      },
+      "pass": true,
+      "instance_id": "HEG2D/square_69_P_69_0_30",
+      "diagnostic_only": true,
+      "candidate_dtypes": {
+        "logpsi": "complex128"
+      },
+      "reference_dtypes": {
+        "logpsi": "complex128"
+      }
+    },
+    "old_on_corrected_draws": {
+      "samples": 256,
+      "log_abs_max": 0.32055767282366787,
+      "log_abs_range": 0.3156726826870795,
+      "phase_max": 0.0,
+      "kinetic_mean_per_e": 1.0623991060799747e-06,
+      "kinetic_rms_per_e": 3.4503061890926566e-05,
+      "kinetic_max_abs_per_e": 0.00024616347667718414,
+      "kernel": "afc3ad7bd96d6f02bff0026a8fbc1871af5c15b8",
+      "library_sha256": "7faa31167cd0d507e33644ebfaa74d93334051c1219b047f68e16f957d8eca81",
+      "diagnostic_only": true,
+      "position_sha256": "7c28bf333e0999443c1eafaeb99aa4f9a8f0f37d21a4f4dd0e0a01282b77aaed"
+    }
+  },
   "130": {
     "plan": {
       "diagnostic_only": true,
@@ -275,6 +1011,190 @@
       "position_sha256": "13aca94b9d1dba20c016ace430e2f20731c0e0c72c38fbe6d636a76f7a2ea118"
     }
   },
+  "133": {
+    "plan": {
+      "diagnostic_only": true,
+      "claim_ready": false,
+      "pr": 133,
+      "seed": 9182133,
+      "chains": 4,
+      "keep": 64,
+      "checkpoint": "477f44fc08f4cb7737118d0dd0e04520b822592c6700dc533d0d5b57c2411eea",
+      "state": "782f23636b4d422a021411fd17e5046c2988fcd2bfbbf107bf27494247e7ad7f",
+      "instance": "ec9d4187b4e1419fd5cde74d652de2c7335d9ed9ec8dede9daecaa63b5b8162d",
+      "library_sha256": "4278ac87727c12e14db57d798c267fbe6d603cb95aa795fa835bb205b4fcf14c",
+      "kernel": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+      "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "description": "NumPy Gaussian all-electron Metropolis, verifier warm-up rule and Ewald operator"
+    },
+    "sampling": {
+      "burn": 2950,
+      "step": 1.3903972813979295,
+      "thin": 57,
+      "acceptance": [
+        0.4887609649122807,
+        0.46655701754385964,
+        0.46655701754385964,
+        0.4583333333333333
+      ],
+      "max_repeat_error": 0.0,
+      "max_derivative_log_error": 1.5631940186722204e-13,
+      "position_sha256": "60d3364873fdb7c484ef30a7002dae9140e5cbbd0a6b4c5d19105bbd726be9e2"
+    },
+    "estimator": {
+      "hamiltonian": {
+        "name": "madelung",
+        "value": 3.469446951953614e-18,
+        "pass": true,
+        "detail": "xi -0.00971539557062668 (kappa 0.00996383) vs hf.mjs formula -0.00971539557062668"
+      },
+      "mean": -0.03191376267521162,
+      "chain_means": [
+        -0.031896635430300926,
+        -0.03190268864225543,
+        -0.03193541344714709,
+        -0.03192031318114305
+      ],
+      "se_between_chains": 8.79223984311014e-06,
+      "se_blocks_16": 8.557090367426674e-06,
+      "sensitivity_scale": 8.79223984311014e-06,
+      "split_rhat": 1.024981594295249,
+      "early": -0.03192556881831168,
+      "late": -0.03190195653211157
+    },
+    "sampled_reference": {
+      "n": 256,
+      "atol": 1e-07,
+      "rtol": 1e-07,
+      "phase_offset": 0.0,
+      "checks": {
+        "log_abs": {
+          "max_abs": 3.836930773104541e-13,
+          "index": 161,
+          "pass": true
+        },
+        "phase": {
+          "max_abs": 0.0,
+          "index": 0,
+          "pass": true
+        }
+      },
+      "pass": true,
+      "instance_id": "HEG2D/square_57_P_57_0_30",
+      "diagnostic_only": true,
+      "candidate_dtypes": {
+        "logpsi": "complex128"
+      },
+      "reference_dtypes": {
+        "logpsi": "complex128"
+      }
+    },
+    "old_on_corrected_draws": {
+      "samples": 256,
+      "log_abs_max": 5.489099580790679,
+      "log_abs_range": 3.304692651081183,
+      "phase_max": 0.0,
+      "kinetic_mean_per_e": -8.822209099843166e-05,
+      "kinetic_rms_per_e": 0.00016846213506414696,
+      "kinetic_max_abs_per_e": 0.00045710601121142993,
+      "kernel": "afc3ad7bd96d6f02bff0026a8fbc1871af5c15b8",
+      "library_sha256": "1ea3bdec4cc07fbb50bc5509b0aab2375a8fa88c02b19fcf67ed932d5576982b",
+      "diagnostic_only": true,
+      "position_sha256": "60d3364873fdb7c484ef30a7002dae9140e5cbbd0a6b4c5d19105bbd726be9e2"
+    }
+  },
+  "137": {
+    "plan": {
+      "diagnostic_only": true,
+      "claim_ready": false,
+      "pr": 137,
+      "seed": 9182137,
+      "chains": 4,
+      "keep": 64,
+      "checkpoint": "1149293da161b8e96b9b3c1e51ac681c85ed3102d7ed522655c4c6f8bcea5899",
+      "state": "782f23636b4d422a021411fd17e5046c2988fcd2bfbbf107bf27494247e7ad7f",
+      "instance": "98a5250816de669e6c8d31908c2dd32510e856ac7d42e9e90d9c42af00bf79d9",
+      "library_sha256": "ce7e25234797aa80e9504b668cab7f42873480392d9c401b92f48cdd6ae8d645",
+      "kernel": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+      "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "description": "NumPy Gaussian all-electron Metropolis, verifier warm-up rule and Ewald operator"
+    },
+    "sampling": {
+      "burn": 3400,
+      "step": 0.9362473375929017,
+      "thin": 69,
+      "acceptance": [
+        0.47554347826086957,
+        0.4651268115942029,
+        0.4757699275362319,
+        0.4626358695652174
+      ],
+      "max_repeat_error": 0.0,
+      "max_derivative_log_error": 2.8421709430404007e-13,
+      "position_sha256": "857620315f2ed47679dad584133b6de1962f515bc57599a95902a6ff96a1af44"
+    },
+    "estimator": {
+      "hamiltonian": {
+        "name": "madelung",
+        "value": 6.938893903907228e-18,
+        "pass": true,
+        "detail": "xi -0.0132453863161249 (kappa 0.0135841) vs hf.mjs formula -0.0132453863161249"
+      },
+      "mean": -0.04626249980028895,
+      "chain_means": [
+        -0.04624597404701824,
+        -0.04627247697776912,
+        -0.04627577795172507,
+        -0.046255770224643354
+      ],
+      "se_between_chains": 7.037051261984911e-06,
+      "se_blocks_16": 7.480024654370358e-06,
+      "sensitivity_scale": 7.480024654370358e-06,
+      "split_rhat": 1.0029171148758107,
+      "early": -0.04626692271701405,
+      "late": -0.04625807688356384
+    },
+    "sampled_reference": {
+      "n": 256,
+      "atol": 1e-07,
+      "rtol": 1e-07,
+      "phase_offset": 0.0,
+      "checks": {
+        "log_abs": {
+          "max_abs": 6.821210263296962e-13,
+          "index": 222,
+          "pass": true
+        },
+        "phase": {
+          "max_abs": 0.0,
+          "index": 0,
+          "pass": true
+        }
+      },
+      "pass": true,
+      "instance_id": "HEG2D/square_69_P_69_0_20",
+      "diagnostic_only": true,
+      "candidate_dtypes": {
+        "logpsi": "complex128"
+      },
+      "reference_dtypes": {
+        "logpsi": "complex128"
+      }
+    },
+    "old_on_corrected_draws": {
+      "samples": 256,
+      "log_abs_max": 22.598343329163527,
+      "log_abs_range": 3.31138663077013,
+      "phase_max": 0.0,
+      "kinetic_mean_per_e": -0.0001428411644562736,
+      "kinetic_rms_per_e": 0.0002946595298121277,
+      "kinetic_max_abs_per_e": 0.0008416111772420042,
+      "kernel": "afc3ad7bd96d6f02bff0026a8fbc1871af5c15b8",
+      "library_sha256": "f720de07c6668313b5e4c2135e1c7322c967969780bc27ed0e0950200ab2fefa",
+      "diagnostic_only": true,
+      "position_sha256": "857620315f2ed47679dad584133b6de1962f515bc57599a95902a6ff96a1af44"
+    }
+  },
   "139": {
     "plan": {
       "diagnostic_only": true,
@@ -365,6 +1285,466 @@
       "library_sha256": "12447009b2b1cfdfad9ca336123a3979111fd96cf4084a56af444fbbab6f5f93",
       "diagnostic_only": true,
       "position_sha256": "dc87df90fe6684c74c857f56ca2fcd552791241d3a83c5c0ce5496732a861cbd"
+    }
+  },
+  "141": {
+    "plan": {
+      "diagnostic_only": true,
+      "claim_ready": false,
+      "pr": 141,
+      "seed": 9182141,
+      "chains": 4,
+      "keep": 64,
+      "checkpoint": "33a26b5e2973650e1c41486118fb7b71e8261d9e6ffb68b7df0642cc0231d081",
+      "state": "97c9fdfdbc310fff0831c8d60ba04795fe08ec590158a0bb20442e6afd15bf08",
+      "instance": "0b1de2ee089af2b3dfac4354d878f97174d8a06ceacbd77709a3884aaade912a",
+      "library_sha256": "cbe9b07ae7c99b13d8626a9887ff01dd6dbecda3e741b389b1babf2137f388d9",
+      "kernel": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+      "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "description": "NumPy Gaussian all-electron Metropolis, verifier warm-up rule and Ewald operator"
+    },
+    "sampling": {
+      "burn": 5800,
+      "step": 0.9896435217488591,
+      "thin": 114,
+      "acceptance": [
+        0.4603892543859649,
+        0.4647752192982456,
+        0.4725877192982456,
+        0.4746436403508772
+      ],
+      "max_repeat_error": 0.0,
+      "max_derivative_log_error": 2.2737367544323206e-13,
+      "position_sha256": "47288f635779a72c306a38913ef91018ae0cf65d91d8ea218fbb6bdb1a21619b"
+    },
+    "estimator": {
+      "hamiltonian": {
+        "name": "madelung",
+        "value": 2.6020852139652106e-18,
+        "pass": true,
+        "detail": "xi -0.00686982208989987 (kappa 0.00704549) vs hf.mjs formula -0.00686982208989987"
+      },
+      "mean": -0.03189162840088386,
+      "chain_means": [
+        -0.031917345264367826,
+        -0.0318914835959514,
+        -0.03188144677501446,
+        -0.03187623796820174
+      ],
+      "se_between_chains": 9.13741830519141e-06,
+      "se_blocks_16": 6.515335264722004e-06,
+      "sensitivity_scale": 9.13741830519141e-06,
+      "split_rhat": 1.0273939521804765,
+      "early": -0.03189581025050041,
+      "late": -0.03188744655126731
+    },
+    "sampled_reference": {
+      "n": 256,
+      "atol": 1e-07,
+      "rtol": 1e-07,
+      "phase_offset": 0.0,
+      "checks": {
+        "log_abs": {
+          "max_abs": 9.663381206337363e-13,
+          "index": 100,
+          "pass": true
+        },
+        "phase": {
+          "max_abs": 0.0,
+          "index": 0,
+          "pass": true
+        }
+      },
+      "pass": true,
+      "instance_id": "HEG2D/square_114_P_57_57_30",
+      "diagnostic_only": true,
+      "candidate_dtypes": {
+        "logpsi": "complex128"
+      },
+      "reference_dtypes": {
+        "logpsi": "complex128"
+      }
+    },
+    "old_on_corrected_draws": {
+      "samples": 256,
+      "log_abs_max": 0.7515795704797199,
+      "log_abs_range": 0.7109584876546364,
+      "phase_max": 0.0,
+      "kinetic_mean_per_e": -2.459144651453726e-06,
+      "kinetic_rms_per_e": 1.223963483556034e-05,
+      "kinetic_max_abs_per_e": 9.008755849869164e-05,
+      "kernel": "afc3ad7bd96d6f02bff0026a8fbc1871af5c15b8",
+      "library_sha256": "017693a6be75f42e891d897c548e12b87973782aac3df203dc76eedb7f904b15",
+      "diagnostic_only": true,
+      "position_sha256": "47288f635779a72c306a38913ef91018ae0cf65d91d8ea218fbb6bdb1a21619b"
+    }
+  },
+  "151": {
+    "plan": {
+      "diagnostic_only": true,
+      "claim_ready": false,
+      "pr": 151,
+      "seed": 9182151,
+      "chains": 4,
+      "keep": 64,
+      "checkpoint": "86dc0b614db188b72d787782032b1e71ac1d1f52da959669b702dda6e9f4f23d",
+      "state": "00a7fc399797fce6a158707eb183e38daa25c875ba3ece632f0379bd3dffe15a",
+      "instance": "043b6ad873faa6112e7ea0ee6edf72f252c66ebbc38a98e8ad31a687a48979bc",
+      "library_sha256": "99e7c558d60460ec346bdec8b8c9032cdd111244f90937415374ef9dcfa32731",
+      "kernel": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+      "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "description": "NumPy Gaussian all-electron Metropolis, verifier warm-up rule and Ewald operator"
+    },
+    "sampling": {
+      "burn": 4550,
+      "step": 1.4877599399436865,
+      "thin": 69,
+      "acceptance": [
+        0.4963768115942029,
+        0.499320652173913,
+        0.5074728260869565,
+        0.49592391304347827
+      ],
+      "max_repeat_error": 0.0,
+      "max_derivative_log_error": 1.7621459846850485e-12,
+      "position_sha256": "34d3084a7b8a3da1f409e2ecc0b35de4d2cff140eec2014fa173a0dea23e0116"
+    },
+    "estimator": {
+      "hamiltonian": {
+        "name": "madelung",
+        "value": 3.469446951953614e-18,
+        "pass": true,
+        "detail": "xi -0.00662269315806243 (kappa 0.00679204) vs hf.mjs formula -0.00662269315806243"
+      },
+      "mean": -0.024434998856574595,
+      "chain_means": [
+        -0.024440857464460168,
+        -0.024428944753954615,
+        -0.02443201041025398,
+        -0.02443818279762962
+      ],
+      "se_between_chains": 2.7392781431005854e-06,
+      "se_blocks_16": 4.513129819147005e-06,
+      "sensitivity_scale": 4.513129819147005e-06,
+      "split_rhat": 1.0905707579632415,
+      "early": -0.024428012140380966,
+      "late": -0.02444198557276823
+    },
+    "sampled_reference": {
+      "n": 256,
+      "atol": 1e-07,
+      "rtol": 1e-07,
+      "phase_offset": 0.0,
+      "checks": {
+        "log_abs": {
+          "max_abs": 1.1539214028744027e-11,
+          "index": 34,
+          "pass": true
+        },
+        "phase": {
+          "max_abs": 0.0,
+          "index": 0,
+          "pass": true
+        }
+      },
+      "pass": true,
+      "instance_id": "HEG2D/square_69_P_69_0_40",
+      "diagnostic_only": true,
+      "candidate_dtypes": {
+        "logpsi": "complex128"
+      },
+      "reference_dtypes": {
+        "logpsi": "complex128"
+      }
+    },
+    "old_on_corrected_draws": {
+      "samples": 256,
+      "log_abs_max": 0.4389710005646634,
+      "log_abs_range": 0.43239849853139845,
+      "phase_max": 0.0,
+      "kinetic_mean_per_e": -6.172578555278547e-07,
+      "kinetic_rms_per_e": 1.9651199256575156e-05,
+      "kinetic_max_abs_per_e": 0.00021811519236790604,
+      "kernel": "afc3ad7bd96d6f02bff0026a8fbc1871af5c15b8",
+      "library_sha256": "7faa31167cd0d507e33644ebfaa74d93334051c1219b047f68e16f957d8eca81",
+      "diagnostic_only": true,
+      "position_sha256": "34d3084a7b8a3da1f409e2ecc0b35de4d2cff140eec2014fa173a0dea23e0116"
+    }
+  },
+  "181": {
+    "plan": {
+      "diagnostic_only": true,
+      "claim_ready": false,
+      "pr": 181,
+      "seed": 9182181,
+      "chains": 4,
+      "keep": 64,
+      "checkpoint": "4cd6414c9fa871b929c5b6aa7f414b4e41eb4cec70aa3c484db487b2d65a9e4d",
+      "state": "782f23636b4d422a021411fd17e5046c2988fcd2bfbbf107bf27494247e7ad7f",
+      "instance": "07eefedab2034dadca69cdc7611a22da0cd9b0d94c0a716a4f15219785b6a521",
+      "library_sha256": "ce7e25234797aa80e9504b668cab7f42873480392d9c401b92f48cdd6ae8d645",
+      "kernel": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+      "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "description": "NumPy Gaussian all-electron Metropolis, verifier warm-up rule and Ewald operator"
+    },
+    "sampling": {
+      "burn": 5750,
+      "step": 2.524089117592461,
+      "thin": 69,
+      "acceptance": [
+        0.46467391304347827,
+        0.4807518115942029,
+        0.4535778985507246,
+        0.47644927536231885
+      ],
+      "max_repeat_error": 0.0,
+      "max_derivative_log_error": 1.1368683772161603e-12,
+      "position_sha256": "c6e1eac74ecb253dfb9b7abafcc5748428b476f73b42b79f6b8aa6d265e8cfb9"
+    },
+    "estimator": {
+      "hamiltonian": {
+        "name": "madelung",
+        "value": 1.3010426069826053e-18,
+        "pass": true,
+        "detail": "xi -0.0035321030176333 (kappa 0.00362242) vs hf.mjs formula -0.0035321030176333"
+      },
+      "mean": -0.013466763359411368,
+      "chain_means": [
+        -0.013466373435930351,
+        -0.013465861648937821,
+        -0.013461476862928024,
+        -0.01347334148984927
+      ],
+      "se_between_chains": 2.4526170924411917e-06,
+      "se_blocks_16": 2.7503222706563348e-06,
+      "sensitivity_scale": 2.7503222706563348e-06,
+      "split_rhat": 1.0260264166508577,
+      "early": -0.013466570738123223,
+      "late": -0.01346695598069951
+    },
+    "sampled_reference": {
+      "n": 256,
+      "atol": 1e-07,
+      "rtol": 1e-07,
+      "phase_offset": 0.0,
+      "checks": {
+        "log_abs": {
+          "max_abs": 2.5011104298755527e-12,
+          "index": 187,
+          "pass": true
+        },
+        "phase": {
+          "max_abs": 0.0,
+          "index": 0,
+          "pass": true
+        }
+      },
+      "pass": true,
+      "instance_id": "HEG2D/square_69_P_69_0_75",
+      "diagnostic_only": true,
+      "candidate_dtypes": {
+        "logpsi": "complex128"
+      },
+      "reference_dtypes": {
+        "logpsi": "complex128"
+      }
+    },
+    "old_on_corrected_draws": {
+      "samples": 256,
+      "log_abs_max": 119.80696255890143,
+      "log_abs_range": 12.150182385869584,
+      "phase_max": 0.0,
+      "kinetic_mean_per_e": -0.00013537616494476776,
+      "kinetic_rms_per_e": 0.00015000527446761046,
+      "kinetic_max_abs_per_e": 0.00027145195688092137,
+      "kernel": "afc3ad7bd96d6f02bff0026a8fbc1871af5c15b8",
+      "library_sha256": "f720de07c6668313b5e4c2135e1c7322c967969780bc27ed0e0950200ab2fefa",
+      "diagnostic_only": true,
+      "position_sha256": "c6e1eac74ecb253dfb9b7abafcc5748428b476f73b42b79f6b8aa6d265e8cfb9"
+    }
+  },
+  "249": {
+    "plan": {
+      "diagnostic_only": true,
+      "claim_ready": false,
+      "pr": 249,
+      "seed": 9182249,
+      "chains": 4,
+      "keep": 64,
+      "checkpoint": "f5e127b221c46a9a896616f84a44c92968ae6596ce41d3f61bb0bb276d58ec75",
+      "state": "afc3c16c385f46953663b8593f2a6f5f80bbd730555d53bb4bb1253f5e71feb7",
+      "instance": "77066e12acf8d55ef86e547332e5816e1d3e0b394596ed7a62d2d7ff4d847a61",
+      "library_sha256": "92f4511b7def21b2bc28003c3eb5e3f7a56a84fc96633d7e8c9c288888a7e727",
+      "kernel": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+      "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "description": "NumPy Gaussian all-electron Metropolis, verifier warm-up rule and Ewald operator"
+    },
+    "sampling": {
+      "burn": 2000,
+      "step": 0.928650549706726,
+      "thin": 21,
+      "acceptance": [
+        0.5022321428571429,
+        0.49181547619047616,
+        0.5059523809523809,
+        0.4895833333333333
+      ],
+      "max_repeat_error": 0.0,
+      "max_derivative_log_error": 7.105427357601002e-15,
+      "position_sha256": "f34b51f9aa5598744b2f5bc32380b5c720b519eab2e765fba2eae9083e67c355"
+    },
+    "estimator": {
+      "hamiltonian": {
+        "name": "madelung",
+        "value": 6.938893903907228e-18,
+        "pass": true,
+        "detail": "xi -0.048018603235817 (kappa 0.0492465) vs hf.mjs formula -0.0480186032358169"
+      },
+      "mean": -0.08538829893647486,
+      "chain_means": [
+        -0.08528545538054959,
+        -0.08545797849541027,
+        -0.08544204360266425,
+        -0.08536771826727535
+      ],
+      "se_between_chains": 3.952224164663114e-05,
+      "se_blocks_16": 2.827528874764959e-05,
+      "sensitivity_scale": 3.952224164663114e-05,
+      "split_rhat": 1.0032390816610783,
+      "early": -0.08537184346974527,
+      "late": -0.08540475440320446
+    },
+    "sampled_reference": {
+      "n": 256,
+      "atol": 1e-07,
+      "rtol": 1e-07,
+      "phase_offset": 0.0,
+      "checks": {
+        "log_abs": {
+          "max_abs": 1.9539925233402755e-14,
+          "index": 13,
+          "pass": true
+        },
+        "phase": {
+          "max_abs": 0.0,
+          "index": 0,
+          "pass": true
+        }
+      },
+      "pass": true,
+      "instance_id": "HEG2D/square_21_P_21_0_10",
+      "diagnostic_only": true,
+      "candidate_dtypes": {
+        "logpsi": "complex128"
+      },
+      "reference_dtypes": {
+        "logpsi": "complex128"
+      }
+    },
+    "old_on_corrected_draws": {
+      "samples": 256,
+      "log_abs_max": 0.0006298900050083489,
+      "log_abs_range": 0.000952075652728368,
+      "phase_max": 0.0,
+      "kinetic_mean_per_e": -8.383724218099795e-08,
+      "kinetic_rms_per_e": 1.3410431391996123e-06,
+      "kinetic_max_abs_per_e": 8.611230604736003e-06,
+      "kernel": "afc3ad7bd96d6f02bff0026a8fbc1871af5c15b8",
+      "library_sha256": "d7d05c89d3107943e3697c5b7cb3cd7dfcf6914e5d21a9bc033b5a27c2ddb0a4",
+      "diagnostic_only": true,
+      "position_sha256": "f34b51f9aa5598744b2f5bc32380b5c720b519eab2e765fba2eae9083e67c355"
+    }
+  },
+  "252": {
+    "plan": {
+      "diagnostic_only": true,
+      "claim_ready": false,
+      "pr": 252,
+      "seed": 9182252,
+      "chains": 4,
+      "keep": 64,
+      "checkpoint": "276263d7ddec0268817fa6b55d563c081343e2c33aeb026ad8a2ec16a0553862",
+      "state": "7a3228c46a0cf69c1ae0d5f593f2a17297dd68bfc97bfa7bb337e525d80123ac",
+      "instance": "2ecc8603b9bd654a7309fc6f10461eae1c1ec1c39c5b1745f2c3af5155ec546f",
+      "library_sha256": "92f4511b7def21b2bc28003c3eb5e3f7a56a84fc96633d7e8c9c288888a7e727",
+      "kernel": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+      "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "description": "NumPy Gaussian all-electron Metropolis, verifier warm-up rule and Ewald operator"
+    },
+    "sampling": {
+      "burn": 2000,
+      "step": 0.5055188512322808,
+      "thin": 21,
+      "acceptance": [
+        0.5148809523809523,
+        0.49181547619047616,
+        0.5208333333333334,
+        0.4836309523809524
+      ],
+      "max_repeat_error": 0.0,
+      "max_derivative_log_error": 7.105427357601002e-15,
+      "position_sha256": "21debe6f21f8ccae2f4ad976a327dcd9870e9df6b77c17be06f3cf5aa6420bea"
+    },
+    "estimator": {
+      "hamiltonian": {
+        "name": "madelung",
+        "value": 2.7755575615628914e-17,
+        "pass": true,
+        "detail": "xi -0.0960372064716339 (kappa 0.098493) vs hf.mjs formula -0.0960372064716339"
+      },
+      "mean": -0.14641336616375678,
+      "chain_means": [
+        -0.14645985155595706,
+        -0.14656185294776777,
+        -0.14622675527422824,
+        -0.14640500487707409
+      ],
+      "se_between_chains": 7.017997810366183e-05,
+      "se_blocks_16": 5.8685404368959274e-05,
+      "sensitivity_scale": 7.017997810366183e-05,
+      "split_rhat": 1.007058021602564,
+      "early": -0.14647826317053908,
+      "late": -0.14634846915697447
+    },
+    "sampled_reference": {
+      "n": 256,
+      "atol": 1e-07,
+      "rtol": 1e-07,
+      "phase_offset": 0.0,
+      "checks": {
+        "log_abs": {
+          "max_abs": 1.5987211554602254e-14,
+          "index": 125,
+          "pass": true
+        },
+        "phase": {
+          "max_abs": 0.0,
+          "index": 0,
+          "pass": true
+        }
+      },
+      "pass": true,
+      "instance_id": "HEG2D/square_21_P_21_0_5",
+      "diagnostic_only": true,
+      "candidate_dtypes": {
+        "logpsi": "complex128"
+      },
+      "reference_dtypes": {
+        "logpsi": "complex128"
+      }
+    },
+    "old_on_corrected_draws": {
+      "samples": 256,
+      "log_abs_max": 0.00010276646255391597,
+      "log_abs_range": 0.00012136593776368443,
+      "phase_max": 0.0,
+      "kinetic_mean_per_e": 1.0355242747039322e-07,
+      "kinetic_rms_per_e": 6.469194067282792e-07,
+      "kinetic_max_abs_per_e": 2.2451707151522574e-06,
+      "kernel": "afc3ad7bd96d6f02bff0026a8fbc1871af5c15b8",
+      "library_sha256": "d7d05c89d3107943e3697c5b7cb3cd7dfcf6914e5d21a9bc033b5a27c2ddb0a4",
+      "diagnostic_only": true,
+      "position_sha256": "21debe6f21f8ccae2f4ad976a327dcd9870e9df6b77c17be06f3cf5aa6420bea"
     }
   }
 }
