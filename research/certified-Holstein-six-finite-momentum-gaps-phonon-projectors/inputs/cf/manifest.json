@@ -1,0 +1,20 @@
+{
+  "title": "P30 adjacent coupling CF-tail pole refactor, moderate exact win and strong scoped precision nonwin",
+  "author": "united_atom_audit",
+  "status": "author exact; independent peer pending",
+  "refs": {
+    "README": "57d4d6f022dd320c31110fbeb1ecba7cd5c27960",
+    "strong_fold": "ca2994acf8eb469b754df8c1888ac75009d37920",
+    "moderate_fold": "81dcd9c25258eead0bb5090e6ce18f3d68082035",
+    "strong_moments": "6a0ffe8f952cfc8b85bc342a8fbf1d5cbc2a5bb5",
+    "moderate_moments": "b10025234f9f448994f56ceaaa6757985f334229",
+    "fold_rows": "ab467b025cc5793e566b1410b6af047cd430ba7b",
+    "moment_rows": "2aed6ff9d67f03aabc556e2101aeeb9257f2aecc",
+    "source": "caa5c0fb94936acb7b6e201ace51261d8ffb3a05",
+    "index": "4d37d4a6be907684008749ff3b19c290647f21ec",
+    "controls": "3d7985e150fc11aca0eff4a4d880a3aaa7c5d011"
+  },
+  "chunks": 88,
+  "integers": 516987,
+  "prior": "f5eb1b70ca11f1722f9e13889fca91c29bf36497"
+}

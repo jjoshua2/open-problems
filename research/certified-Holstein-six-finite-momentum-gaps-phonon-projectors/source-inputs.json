@@ -1,0 +1,30 @@
+[
+  {
+    "name": "p1632",
+    "manifest": "4ab7091867a84788d493690c5cb3460a6c8b0841",
+    "index": "2fb2cd1ad5d16dc6ad12a770cd21e9c5c4a85998",
+    "moments": "67bb2ae75bf9ce5d0f6bee19552d18edda04ccd0",
+    "peer": "673d6ada391dd4e7e62d11f4c7c88a246be55a70"
+  },
+  {
+    "name": "sg",
+    "manifest": "b8018a42d10302f632161662ea65678c08bf61b2",
+    "index": "18b23e76f5932852e30f17c6d0e7a1c0f2ce024f",
+    "moments": "d2d0eecb055fad40b5579b926e415372bfd3e345",
+    "peer": "cafdf164be4e7789088c64454edb92d30b966dba"
+  },
+  {
+    "name": "weak",
+    "manifest": "1705a6b7a23e68b3b1f193212eb7d8db178d257d",
+    "index": "54761275b23d13ac2873c0bdd9813ad3c949b30f",
+    "moments": "c80856b6974774c92b58b77340e81ceb3cd7f842",
+    "peer": "7b4729943ee5a763c8d3fca1cc57823025ac1ebe"
+  },
+  {
+    "name": "cf",
+    "manifest": "31b38987732cb879fdc236cddf5f83f5c5bf2f36",
+    "index": "4d37d4a6be907684008749ff3b19c290647f21ec",
+    "moments": "2aed6ff9d67f03aabc556e2101aeeb9257f2aecc",
+    "peer": "16135ef97945a83b178dd4c4bf320db98fdbe4c9"
+  }
+]

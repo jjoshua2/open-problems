@@ -1,0 +1,20 @@
+{
+  "title": "Actual weak P30 full exact precision, shared folded CF pole and sparse residual",
+  "author": "united_atom_audit",
+  "status": "author exact; independent peer pending",
+  "refs": {
+    "README": "69815bc97a3796d5722f1dedd51d93944b258332",
+    "fold": "1e8bf5d45eecbc6ff271204a6ccf93f9001eeed8",
+    "moments": "5b6d96a59502d9528b298533cf891e0aa2a3cdf5",
+    "fold_rows": "80614428f3e3f71b2b6f30cd75bbda31c17d2dc4",
+    "moment_rows": "c80856b6974774c92b58b77340e81ceb3cd7f842",
+    "source": "562957266705952e782d11d9ac9cf866072b81f2",
+    "index": "54761275b23d13ac2873c0bdd9813ad3c949b30f",
+    "controls": "6ef3621e4a96e14d5dca048b485cb734571f14a4",
+    "CPU_handoff": "27a908f2b7c409cbf4c460c794520aed96acd816"
+  },
+  "chunks": 19,
+  "integers": 104630,
+  "priorCF": "31b38987732cb879fdc236cddf5f83f5c5bf2f36",
+  "priorQuotient": "f5eb1b70ca11f1722f9e13889fca91c29bf36497"
+}

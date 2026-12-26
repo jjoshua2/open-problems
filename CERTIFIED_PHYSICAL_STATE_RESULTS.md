@@ -2250,3 +2250,40 @@ Actual finite O64 h3 8×8 open Pauli transverse Ising, 112 physical NN bonds, ex
 | TFIsing/square_64_O_3 | 1/8 | 406561171/500000000000 | 1 |
 | TFIsing/square_64_O_3 | 63/500 | 259585973/500000000000 | 1 |
 | TFIsing/square_64_O_3 | 127/1000 | 56273631/250000000000 | 1 |
+
+## Six actual finite Holstein full momentum gaps and bare cloud projectors
+
+Six actual finite spinless one-electron periodic chains, t=1; P16/P32 weak g=1 and strong literal g=1.41421356237, ω=1, P30 literal g=.574456264654/.812403840464, ω=.5; no zero point. All official pin/live6, 99 original full-coordinate q chunks391741 positive integers, independently reconstructed BFS and full H/H² including outside support, exact prior moments and k0 second poles (not just ground-energy intervals). Bare phonon event intervals use original coordinate witness not quotient/coherent-uniform auxiliary state; normalized pure trace distance from exact variance/(β−U)^2. Each union is a single projector (one error). Nonlinear modulus comparison H_k(u) vs H_0(|u|) retains positive vacuum self-loop penalty c≤2(1−cos(2π/N)); Machin alternating π lower and cosine fourth-order exact directed bound, positive rank-two trace/determinant at exact grid s, next 1e−9 fails determinant in all6 cases only for this conservative scalar proof. Unique actual global k0 ground and all-momentum finite first excitation gap in full fixed-one-electron sector. No bulk/TDL gap or effective mass, phase, finite-temperature or mean phonon count claim. P4/P6 existing ground-only intervals do not supply required second k0 pole; P6 Fourier labels also not bare coordinates; not transferred here. Strong P30 g1.14891252931 precision nonwin preserved separately, not promoted. No energy registry changes. Author364aeedf6e7024b5f8d252e9d964c99094f3dcb5, independent6df2e17eeedf4ab3d1c568b15d2a3fc31324fefb. [Exact proof, original witnesses, all 24 projector intervals and six next-shift controls](research/certified-Holstein-six-finite-momentum-gaps-phonon-projectors/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Observable | Certified interval or lower |
+|---|---|---:|
+| Holstein/chain_16_P_f1_w1_g1 | Actual finite full first excitation gap, fixed one-electron sector | ≥.060603791 t |
+| Holstein/chain_16_P_f1_w1_g1 | Bare phonon vacuum probability | [.738425,.738445] |
+| Holstein/chain_16_P_f1_w1_g1 | Exactly one phonon total at electron's relative site | [.162891,.162912] |
+| Holstein/chain_16_P_f1_w1_g1 | Exactly one phonon total at either adjacent relative site | [.043195,.043216] |
+| Holstein/chain_16_P_f1_w1_g1 | Disjoint union of above three bare phonon events | [.944532,.944552] |
+| Holstein/chain_32_P_f1_w1_g1 | Actual finite full first excitation gap, fixed one-electron sector | ≥.026046489 t |
+| Holstein/chain_32_P_f1_w1_g1 | Bare phonon vacuum probability | [.738404,.738466] |
+| Holstein/chain_32_P_f1_w1_g1 | Exactly one phonon total at electron's relative site | [.162870,.162933] |
+| Holstein/chain_32_P_f1_w1_g1 | Exactly one phonon total at either adjacent relative site | [.043174,.043237] |
+| Holstein/chain_32_P_f1_w1_g1 | Disjoint union of above three bare phonon events | [.944511,.944573] |
+| Holstein/chain_16_P_f1_w1_g1.41421 | Actual finite full first excitation gap, fixed one-electron sector | ≥.060524607 t |
+| Holstein/chain_16_P_f1_w1_g1.41421 | Bare phonon vacuum probability | [.489005,.489568] |
+| Holstein/chain_16_P_f1_w1_g1.41421 | Exactly one phonon total at electron's relative site | [.243789,.244352] |
+| Holstein/chain_16_P_f1_w1_g1.41421 | Exactly one phonon total at either adjacent relative site | [.055973,.056536] |
+| Holstein/chain_16_P_f1_w1_g1.41421 | Disjoint union of above three bare phonon events | [.789330,.789893] |
+| Holstein/chain_32_P_f1_w1_g1.41421 | Actual finite full first excitation gap, fixed one-electron sector | ≥.017870912 t |
+| Holstein/chain_32_P_f1_w1_g1.41421 | Bare phonon vacuum probability | [.489005,.489568] |
+| Holstein/chain_32_P_f1_w1_g1.41421 | Exactly one phonon total at electron's relative site | [.243789,.244352] |
+| Holstein/chain_32_P_f1_w1_g1.41421 | Exactly one phonon total at either adjacent relative site | [.055973,.056536] |
+| Holstein/chain_32_P_f1_w1_g1.41421 | Disjoint union of above three bare phonon events | [.789330,.789893] |
+| Holstein/chain_30_P_f1_w0.5_g0.574456 | Actual finite full first excitation gap, fixed one-electron sector | ≥.031659021 t |
+| Holstein/chain_30_P_f1_w0.5_g0.574456 | Bare phonon vacuum probability | [.762413,.762665] |
+| Holstein/chain_30_P_f1_w0.5_g0.574456 | Exactly one phonon total at electron's relative site | [.121548,.121800] |
+| Holstein/chain_30_P_f1_w0.5_g0.574456 | Exactly one phonon total at either adjacent relative site | [.058291,.058543] |
+| Holstein/chain_30_P_f1_w0.5_g0.574456 | Disjoint union of above three bare phonon events | [.942504,.942756] |
+| Holstein/chain_30_P_f1_w0.5_g0.812404 | Actual finite full first excitation gap, fixed one-electron sector | ≥.021452290 t |
+| Holstein/chain_30_P_f1_w0.5_g0.812404 | Bare phonon vacuum probability | [.537659,.538209] |
+| Holstein/chain_30_P_f1_w0.5_g0.812404 | Exactly one phonon total at electron's relative site | [.190130,.190681] |
+| Holstein/chain_30_P_f1_w0.5_g0.812404 | Exactly one phonon total at either adjacent relative site | [.085821,.086372] |
+| Holstein/chain_30_P_f1_w0.5_g0.812404 | Disjoint union of above three bare phonon events | [.814161,.814711] |
