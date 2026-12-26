@@ -1,0 +1,138 @@
+{
+  "253": {
+    "diagnostic_only": true,
+    "claim_ready": false,
+    "short": {
+      "evidence": "independent short diagnostic only",
+      "claim_ready": false,
+      "plan": {
+        "pr": 253,
+        "seed": 7245253,
+        "chains": 16,
+        "burn": 1,
+        "thin": 1,
+        "draws": 64,
+        "sites": 144,
+        "same_spin_particles": 60,
+        "sources": {
+          "commit": "67378e5d941d1519530a408dcd24a41a7e711dd1",
+          "sources": {
+            "research/hubbard-backflow/entry/response/cbf.cpp": "643fe5b951942e9452b61fd3de98063991752406225d515c36a8dab6189c8c41",
+            "research/hubbard-backflow/entry/response/host.cpp": "09c7518cc16ad45d61828a2429a10a030b56f071592b3f338a92fa22551a3152",
+            "research/hubbard-backflow/entry/response/prf.cpp": "a1d3997069cf5cf6bccffc9c6ade67c86bc3fd1ef531e32e9694919369647524"
+          }
+        },
+        "instance": "de5f092642a00579ea3263ef24101d66fafcd169ac39a837d265d9e8e73510cb",
+        "checkpoint": "3e0f095082ca49bff65f04caede3bc361ea595dbc3faba058d39a6dbdf5fd98b",
+        "state": "75d9a1534527128585b836ccac295150c22889fa32df338beb8788047cead329",
+        "pswap": 0.0,
+        "pany": 0.25,
+        "refresh_interval": 40,
+        "sampler": "prf.cpp wrun",
+        "diagnostic_only": true,
+        "reweight_target": false
+      },
+      "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "estimator": {
+        "per_chain": [
+          -0.761265831367236,
+          -0.7636376218584308,
+          -0.766191522391005,
+          -0.7638103710843677,
+          -0.7657635534250953,
+          -0.7606627095559699,
+          -0.7471395961765239,
+          -0.7665882445932635,
+          -0.7601268750630966,
+          -0.7411342679334089,
+          -0.7653670213554512,
+          -0.765871431561618,
+          -0.7591332579891534,
+          -0.7695456955059516,
+          -0.763287681818917,
+          -0.764047137897756
+        ],
+        "mean": -0.7614733012235778,
+        "se_jackknife": 0.0018412876069989084
+      },
+      "check": {
+        "n": 32,
+        "method": "first and last draw per chain",
+        "max_abs_total": 2.4187841063394444e-08,
+        "max_abs_log_amplitude": 1.2937206861352024e-10
+      },
+      "sampling": {
+        "library_sha256": "3ba8ad1b50a3e2202cd1929eb508dfeb21d42f4e056aef7169cf6571d659240f",
+        "acceptance": 0.17781457694631547,
+        "refresh_max_error": 1.5220606996990682e-09
+      }
+    },
+    "long": {
+      "evidence": "independent short diagnostic only",
+      "claim_ready": false,
+      "plan": {
+        "pr": 253,
+        "seed": 7245253,
+        "chains": 16,
+        "burn": 256,
+        "thin": 1,
+        "draws": 64,
+        "sites": 144,
+        "same_spin_particles": 60,
+        "sources": {
+          "commit": "67378e5d941d1519530a408dcd24a41a7e711dd1",
+          "sources": {
+            "research/hubbard-backflow/entry/response/cbf.cpp": "643fe5b951942e9452b61fd3de98063991752406225d515c36a8dab6189c8c41",
+            "research/hubbard-backflow/entry/response/host.cpp": "09c7518cc16ad45d61828a2429a10a030b56f071592b3f338a92fa22551a3152",
+            "research/hubbard-backflow/entry/response/prf.cpp": "a1d3997069cf5cf6bccffc9c6ade67c86bc3fd1ef531e32e9694919369647524"
+          }
+        },
+        "instance": "de5f092642a00579ea3263ef24101d66fafcd169ac39a837d265d9e8e73510cb",
+        "checkpoint": "3e0f095082ca49bff65f04caede3bc361ea595dbc3faba058d39a6dbdf5fd98b",
+        "state": "75d9a1534527128585b836ccac295150c22889fa32df338beb8788047cead329",
+        "pswap": 0.0,
+        "pany": 0.25,
+        "refresh_interval": 40,
+        "sampler": "prf.cpp wrun",
+        "diagnostic_only": true,
+        "reweight_target": false
+      },
+      "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "estimator": {
+        "per_chain": [
+          -0.7649373712130673,
+          -0.7660546537828075,
+          -0.7643737612089135,
+          -0.7651669890469995,
+          -0.7668560095584083,
+          -0.7679661064703702,
+          -0.7631118088812661,
+          -0.7646309235074429,
+          -0.7670567831734182,
+          -0.7642060598583127,
+          -0.7610365049432293,
+          -0.7663783957185685,
+          -0.7651385889292759,
+          -0.7641898090110244,
+          -0.7635838150652762,
+          -0.767082619550536
+        ],
+        "mean": -0.7651106374949324,
+        "se_jackknife": 0.00044146033780211236
+      },
+      "check": {
+        "n": 32,
+        "method": "first and last draw per chain",
+        "max_abs_total": 7.477751751139294e-11,
+        "max_abs_log_amplitude": 6.075140390748857e-13
+      },
+      "sampling": {
+        "library_sha256": "3ba8ad1b50a3e2202cd1929eb508dfeb21d42f4e056aef7169cf6571d659240f",
+        "acceptance": 0.18139563164188383,
+        "refresh_max_error": 1.5220606996990682e-09
+      }
+    },
+    "short_minus_long": 0.003637336271354541,
+    "paired_jackknife_se": 0.0018253449250283625
+  }
+}

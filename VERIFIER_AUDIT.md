@@ -4,7 +4,7 @@
 
 **[Recheck queue with one command per checkpoint](audit/followup/queue.csv).** This covers the flagged states and accelerated scorecards together. Use the checksums to distinguish submissions from earlier versions.
 
-**Confirmed short warm-up on closed #64.** Both original seed estimates and uncertainties match a [one-sweep replay](audit/followup/README.md#historical-seeds) to 1e−12. The 256-sweep line in the historical log is unreliable. The [actual sweep counts](audit/followup/burn_probe.json) show how the defect depends on NetKet version.
+**Confirmed short warm-up on closed #64.** Both original seed estimates and uncertainties match a [one-sweep replay](audit/followup/README.md#historical-seeds) to 1e−12. The 256-sweep line in the historical log is unreliable. For these weights, use the [full research-stable pair](audit/followup/64-pair.json) of −0.64511382 ± 0.00006839 per site. The second run warned about tails. The active #109 on the same cell used different weights and its own sampler. The [actual sweep counts](audit/followup/burn_probe.json) show how the defect depends on NetKet version.
 
 **Reproducing Q-04.** The 110 accelerated scorecards match 55 archived parameter sets. Fifteen have since been replaced on their PRs. Use `python "$INDEX/library/recheck.py" PR --q04 --dir NEW` for those measurements. The [archive](audit/followup/previous_inputs.csv) recovers four more historical capped states on #40, #93, #130 and #139. Count those separately from the current entries. See the [kernel comparisons](audit/followup/previous_kernels.csv). On [58 of the 110 runs](audit/followup/burn_lengths.csv) the newer step-dependent HEG rule would continue at the historical stopping point. This comparison is separate from the lattice bug.
 

@@ -1,4 +1,81 @@
 {
+  "entry.json": {
+    "instance_id": "tJ/square_64_P_h8_J0.4",
+    "verifier": "research-stable 2.2 (based on QMBL v1.14.3)",
+    "measurements": [
+      {
+        "seed": 98606401,
+        "energy_per_site": -0.6450707989828248,
+        "sigma_per_site": 9.625765059550917e-05,
+        "status": "pass",
+        "qualified": true,
+        "n_samples": 131072,
+        "wall_s": 2106.703216721001,
+        "state_hash": "47511f6e877b2d19",
+        "variant": "first",
+        "verifier": "research-stable 2.2 (based on QMBL v1.14.3)"
+      },
+      {
+        "seed": 98606402,
+        "energy_per_site": -0.6451576817272415,
+        "sigma_per_site": 9.719483218131442e-05,
+        "status": "warn",
+        "qualified": true,
+        "n_samples": 131072,
+        "wall_s": 6161.9242264,
+        "state_hash": "47511f6e877b2d19",
+        "variant": "second",
+        "verifier": "research-stable 2.2 (based on QMBL v1.14.3)"
+      }
+    ],
+    "variants": [
+      "first",
+      "second"
+    ],
+    "second_sampler": true,
+    "evidence": "research only",
+    "research": {
+      "instance_sha256": "7dc43e319b4b41ab5d8bd755e66d0c4bbece9cd4a1d52fd90e57ca33acb5cc66",
+      "verifier_sha256": "5b4c9567948585cd50097d771b58386a4c2242844010d910bfd62d0afa63c72a",
+      "verifier_commit": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "dependencies": {
+        "python": "3.13.5",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "netket": "3.23.0",
+        "jax": "0.8.3",
+        "jaxlib": "0.8.3",
+        "flax": "0.12.6",
+        "h5py": "3.16.0"
+      },
+      "framework": "flax",
+      "entry_point": "build_model",
+      "state_file_sha256": "03d5a377a05ae9b34639b7c08be52f8ef42f1db9dec47d8b55a97b94edefeb18",
+      "checkpoint_sha256": "4b5fa60363094d51b38c535d70384ae5181395180de65af071d828e1b946e0c9",
+      "kernel_sha256": null,
+      "refresh": false,
+      "spin_burn": null,
+      "spin_chains": null
+    },
+    "problems": [],
+    "verified": true,
+    "claim_ready": true,
+    "new_record": false,
+    "unreliable_sigma_seeds": [],
+    "agreement_sigmas": 0.6351395025324863,
+    "energy_per_site": -0.645113819460992,
+    "sigma_per_site": 6.839337344271186e-05,
+    "energy_total": -41.28728444550349,
+    "sigma_total": 0.004377175900333559,
+    "target": {
+      "energy_per_site": -0.663366742665625,
+      "sigma_per_site": 5.600276031671875e-05,
+      "method": "VMC",
+      "reference": "scidis, https://github.com/OleSpjeldnas/scidis-discoveries @ 0b708bb, QMBL: Open Problems entry 2026-12-18_scidis_tj-2ls (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/61)"
+    },
+    "gap": 0.02751558381007583,
+    "below_estimates": []
+  },
   "plan.json": {
     "seeds": [
       98606401,
@@ -42,10 +119,463 @@
     "mode": "research",
     "max_hours": 5.0
   },
+  "combine.log": "{\n \"instance_id\": \"tJ/square_64_P_h8_J0.4\",\n \"verifier\": \"research-stable 2.2 (based on QMBL v1.14.3)\",\n \"measurements\": [\n  {\n   \"seed\": 98606401,\n   \"energy_per_site\": -0.6450707989828248,\n   \"sigma_per_site\": 9.625765059550917e-05,\n   \"status\": \"pass\",\n   \"qualified\": true,\n   \"n_samples\": 131072,\n   \"wall_s\": 2106.703216721001,\n   \"state_hash\": \"47511f6e877b2d19\",\n   \"variant\": \"first\",\n   \"verifier\": \"research-stable 2.2 (based on QMBL v1.14.3)\"\n  },\n  {\n   \"seed\": 98606402,\n   \"energy_per_site\": -0.6451576817272415,\n   \"sigma_per_site\": 9.719483218131442e-05,\n   \"status\": \"warn\",\n   \"qualified\": true,\n   \"n_samples\": 131072,\n   \"wall_s\": 6161.9242264,\n   \"state_hash\": \"47511f6e877b2d19\",\n   \"variant\": \"second\",\n   \"verifier\": \"research-stable 2.2 (based on QMBL v1.14.3)\"\n  }\n ],\n \"variants\": [\n  \"first\",\n  \"second\"\n ],\n \"second_sampler\": true,\n \"evidence\": \"research only\",\n \"research\": {\n  \"instance_sha256\": \"7dc43e319b4b41ab5d8bd755e66d0c4bbece9cd4a1d52fd90e57ca33acb5cc66\",\n  \"verifier_sha256\": \"5b4c9567948585cd50097d771b58386a4c2242844010d910bfd62d0afa63c72a\",\n  \"verifier_commit\": \"93bfcc4760c29f6d48468a032815febfd22f6ccd\",\n  \"dependencies\": {\n   \"python\": \"3.13.5\",\n   \"numpy\": \"2.5.3\",\n   \"scipy\": \"1.18.1\",\n   \"netket\": \"3.23.0\",\n   \"jax\": \"0.8.3\",\n   \"jaxlib\": \"0.8.3\",\n   \"flax\": \"0.12.6\",\n   \"h5py\": \"3.16.0\"\n  },\n  \"framework\": \"flax\",\n  \"entry_point\": \"build_model\",\n  \"state_file_sha256\": \"03d5a377a05ae9b34639b7c08be52f8ef42f1db9dec47d8b55a97b94edefeb18\",\n  \"checkpoint_sha256\": \"4b5fa60363094d51b38c535d70384ae5181395180de65af071d828e1b946e0c9\",\n  \"kernel_sha256\": null,\n  \"refresh\": false,\n  \"spin_burn\": null,\n  \"spin_chains\": null\n },\n \"problems\": [],\n \"verified\": true,\n \"claim_ready\": true,\n \"new_record\": false,\n \"unreliable_sigma_seeds\": [],\n \"agreement_sigmas\": 0.6351395025324863,\n \"energy_per_site\": -0.645113819460992,\n \"sigma_per_site\": 6.839337344271186e-05,\n \"energy_total\": -41.28728444550349,\n \"sigma_total\": 0.004377175900333559,\n \"target\": {\n  \"energy_per_site\": -0.663366742665625,\n  \"sigma_per_site\": 5.600276031671875e-05,\n  \"method\": \"VMC\",\n  \"reference\": \"scidis, https://github.com/OleSpjeldnas/scidis-discoveries @ 0b708bb, QMBL: Open Problems entry 2026-12-18_scidis_tj-2ls (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/61)\"\n },\n \"gap\": 0.02751558381007583,\n \"below_estimates\": []\n}\n",
+  "second.json": {
+    "instance_id": "tJ/square_64_P_h8_J0.4",
+    "state": "$WORK/cache/64/4b5fa60363094d51b38c535d70384ae5181395180de65af071d828e1b946e0c9/params.msgpack",
+    "sampler": "second sampler: bond 0.50 + site exchange 0.50, 128 chains",
+    "energy_total": -41.29009163054346,
+    "sigma_total": 0.006220469259604123,
+    "energy_per_site": -0.6451576817272415,
+    "sigma_per_site": 9.719483218131442e-05,
+    "variance_total": 4.747175844142998,
+    "v_score": null,
+    "einf": null,
+    "dof": 56,
+    "status": "warn",
+    "gates": [
+      {
+        "name": "zero_mean",
+        "status": "pass",
+        "detail": "Hermitian sampler control -2.54e-04 per site, z -0.67"
+      },
+      {
+        "name": "chains",
+        "status": "pass",
+        "detail": "M = 128"
+      },
+      {
+        "name": "rhat",
+        "status": "pass",
+        "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0028"
+      },
+      {
+        "name": "ess",
+        "status": "pass",
+        "detail": "ESS bulk 119237, tail 125758, IAT 1.07"
+      },
+      {
+        "name": "sigma_agreement",
+        "status": "pass",
+        "detail": "sigma max/min over (IAT, blocking, chain means) = 1.02"
+      },
+      {
+        "name": "thermalisation",
+        "status": "pass",
+        "detail": "Geweke z +0.73, halves z -0.47, MSER cut 0.0% (z +0.00)"
+      },
+      {
+        "name": "tails",
+        "status": "warn",
+        "detail": "Hill tail index 2.90 (sqrt-n 3.01, 0.1% 2.90)"
+      },
+      {
+        "name": "acceptance",
+        "status": "pass",
+        "detail": "mean 0.9989, chain min 0.9980, last/first 1.00, frozen chains 0"
+      },
+      {
+        "name": "modes",
+        "status": "pass",
+        "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+      }
+    ],
+    "values": {
+      "zero_mean_z": -0.6662901669428897,
+      "zero_mean_mean": -0.016260182806541304,
+      "zero_mean_se": 0.024404056390547074,
+      "e_rhat": 1.0001083221742681,
+      "e_rhat_bulk": 1.0001083221742681,
+      "e_rhat_folded": 1.0000173203221416,
+      "logabs_rhat": 1.0028030409662783,
+      "logabs_rhat_bulk": 1.0028030409662783,
+      "logabs_rhat_folded": 1.0009807819206193,
+      "ess_bulk": 119237.12494361453,
+      "ess_tail": 125758.33576927973,
+      "ess_raw": 122684.30941816949,
+      "iat": 1.068368079191293,
+      "tau_netket": 0.03418403959564653,
+      "sigma": 0.006220469259604123,
+      "sigma_iat": 0.006220469259604123,
+      "sigma_blocking": 0.006198880430345601,
+      "sigma_chain_means": 0.0060881341681011825,
+      "sigma_ratio_max_min": 1.0217365596501324,
+      "blocking_out_of_levels": false,
+      "geweke_z": 0.7270152953817272,
+      "halves_z": -0.4685662639367956,
+      "mser_cut_fraction": 0.0,
+      "mser_cut_steps": 0,
+      "mser_cut_z": 0.0,
+      "alpha": 2.8968610618324093,
+      "alpha_sqrt_n": 3.0106278998042617,
+      "alpha_0p1pct": 2.8968610618324093,
+      "trim_1e-4_shift_iid_sigma": -0.1405405178052903,
+      "acceptance_mean": 0.998931884765625,
+      "acceptance_chain_min": 0.998046875,
+      "acceptance_last_over_first": 1.0039525691699605,
+      "chains_frozen_last_quarter": 0,
+      "high_chain_fraction": 0.0,
+      "high_chain_delta_logabs": 0.0,
+      "mode_weight": 0.0,
+      "logabs_chain_median_spread": 0.7992995088856024
+    },
+    "n_chains": 128,
+    "n_steps": 1024,
+    "n_samples": 131072,
+    "imag_max": 8.207724818020118e-15,
+    "wall_s": 6161.9242264,
+    "device": "TFRT_CPU_0",
+    "netket": "3.23.0",
+    "jax": "0.8.3",
+    "seed": 98606402,
+    "n_burn": 256,
+    "record": {
+      "energy_total": -42.4554715306,
+      "sigma_total": 0.00358417666027,
+      "energy_per_site": -0.663366742665625,
+      "method": "VMC",
+      "bound_type": "variational",
+      "reference": "scidis, https://github.com/OleSpjeldnas/scidis-discoveries @ 0b708bb, QMBL: Open Problems entry 2026-12-18_scidis_tj-2ls (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/61)"
+    },
+    "margin_per_site": -0.01820906093838348,
+    "z_vs_record": -162.3278199808534,
+    "beats_qmbl_bar": false,
+    "beats_project_bar": false,
+    "qmbl_record": {
+      "energy_per_site": -0.671,
+      "bound_type": "extrapolated",
+      "method": "VMC"
+    },
+    "state_hash": "47511f6e877b2d19",
+    "stop": "budget",
+    "kernel_checks": [
+      {
+        "n": 32,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 0"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 1"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 2"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 3"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 4"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 5"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 6"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 7"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 8"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 9"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 10"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 11"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 12"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 13"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 14"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 15"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 16"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 17"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 18"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 19"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 20"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 21"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 22"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 23"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 24"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 25"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 26"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 27"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 28"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 29"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 30"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 31"
+      }
+    ],
+    "repeat_check": {
+      "n": 1760,
+      "max_diff": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    "local_energy": "verifier's own estimator over the connected elements (compiled), cross-checked against the unchunked one",
+    "variant": "second",
+    "budget_samples": 131072,
+    "sigma_target_per_site": null,
+    "qualified": true,
+    "__METRIC__": -0.6451576817272415,
+    "scorer": "qrec_verify.score v1.12",
+    "verifier": "research-stable 2.2 (based on QMBL v1.14.3)",
+    "research": {
+      "instance_sha256": "7dc43e319b4b41ab5d8bd755e66d0c4bbece9cd4a1d52fd90e57ca33acb5cc66",
+      "verifier_sha256": "5b4c9567948585cd50097d771b58386a4c2242844010d910bfd62d0afa63c72a",
+      "verifier_commit": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "dependencies": {
+        "python": "3.13.5",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "netket": "3.23.0",
+        "jax": "0.8.3",
+        "jaxlib": "0.8.3",
+        "flax": "0.12.6",
+        "h5py": "3.16.0"
+      },
+      "framework": "flax",
+      "entry_point": "build_model",
+      "state_file_sha256": "03d5a377a05ae9b34639b7c08be52f8ef42f1db9dec47d8b55a97b94edefeb18",
+      "checkpoint_sha256": "4b5fa60363094d51b38c535d70384ae5181395180de65af071d828e1b946e0c9",
+      "kernel_sha256": null,
+      "refresh": false,
+      "spin_burn": null,
+      "spin_chains": null
+    },
+    "full_budget": true,
+    "evidence": "research",
+    "state_spec": "flax:$WORK/cache/64/4b5fa60363094d51b38c535d70384ae5181395180de65af071d828e1b946e0c9/state.py:build_model",
+    "state_framework": "flax",
+    "isolation": {
+      "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+      "transport": "jax.export (StableHLO), symbolic batch",
+      "variables_from": "the parameter file, read by the scorer"
+    }
+  },
+  "summary.json": {
+    "mode": "research",
+    "passed": true,
+    "problems": [],
+    "energy_per_site": -0.645113819460992,
+    "sigma_per_site": 6.839337344271186e-05,
+    "agreement_sigmas": 0.6351395025324863,
+    "warnings": [
+      [],
+      [
+        "tails"
+      ]
+    ],
+    "unreliable_sigma_seeds": [],
+    "nonfinite_fields_by_sampler": [
+      {},
+      {}
+    ]
+  },
   "first.progress": "131072 131072 2106.6\n",
-  "second.log": "[score] tJ/square_64_P_h8_J0.4: second sampler: bond 0.50 + site exchange 0.50, 128 chains; budget 131072 samples; cap 5.0 h; seed 98606402\n[score] burn-in 256/256 sweeps per chain, 0.9 min\n[score] local-energy check (block 0): max |dE| 0.00e+00, pass True\n[score] 16384 samples, 12.4 min, E_total -41.277748, sigma_total 0.0175\n[score] 32768 samples, 24.0 min, E_total -41.284986, sigma_total 0.0125\n",
+  "second.log": "[score] tJ/square_64_P_h8_J0.4: second sampler: bond 0.50 + site exchange 0.50, 128 chains; budget 131072 samples; cap 5.0 h; seed 98606402\n[score] burn-in 256/256 sweeps per chain, 0.9 min\n[score] local-energy check (block 0): max |dE| 0.00e+00, pass True\n[score] 16384 samples, 12.4 min, E_total -41.277748, sigma_total 0.0175\n[score] 32768 samples, 24.0 min, E_total -41.284986, sigma_total 0.0125\n[score] 49152 samples, 40.9 min, E_total -41.288274, sigma_total 0.0125\n[score] 65536 samples, 58.3 min, E_total -41.292993, sigma_total 0.00892\n[score] 81920 samples, 67.5 min, E_total -41.288813, sigma_total 0.00882\n[score] 98304 samples, 78.1 min, E_total -41.286209, sigma_total 0.0087\n[score] 114688 samples, 90.8 min, E_total -41.285774, sigma_total 0.00869\n[score] 131072 samples, 102.7 min, E_total -41.290092, sigma_total 0.00622\n[score] research E/site -0.64515768 +- 9.7e-05, status warn, qualified True, 131072 samples, 1.71 h\n",
   "first.log": "[score] tJ/square_64_P_h8_J0.4: bond exchange 0.75 + site exchange 0.25, 64 chains (t-J, no double occupancy); budget 131072 samples; cap 5.0 h; seed 98606401\n[score] streaming connected configurations through the NetKet kernel\n[score] burn-in 256/256 sweeps per chain, 0.7 min\n[score] local-energy check (block 0): max |dE| 4.26e-14, pass True\n[score] 8192 samples, 3.2 min, E_total -41.277465, sigma_total 0.0243\n[score] 16384 samples, 5.3 min, E_total -41.300607, sigma_total 0.018\n[score] 24576 samples, 7.3 min, E_total -41.298327, sigma_total 0.018\n[score] 32768 samples, 9.1 min, E_total -41.298235, sigma_total 0.0129\n[score] 40960 samples, 10.8 min, E_total -41.299928, sigma_total 0.0126\n[score] 49152 samples, 12.8 min, E_total -41.297235, sigma_total 0.0125\n[score] 57344 samples, 14.7 min, E_total -41.295494, sigma_total 0.0124\n[score] 65536 samples, 16.9 min, E_total -41.296956, sigma_total 0.00873\n[score] 73728 samples, 19.3 min, E_total -41.292491, sigma_total 0.00865\n[score] 81920 samples, 21.7 min, E_total -41.286521, sigma_total 0.00862\n[score] 90112 samples, 23.9 min, E_total -41.287534, sigma_total 0.00864\n[score] 98304 samples, 26.2 min, E_total -41.285414, sigma_total 0.00865\n[score] 106496 samples, 28.4 min, E_total -41.284752, sigma_total 0.00864\n[score] 114688 samples, 30.6 min, E_total -41.285585, sigma_total 0.00867\n[score] 122880 samples, 32.7 min, E_total -41.286352, sigma_total 0.00861\n[score] 131072 samples, 35.1 min, E_total -41.284531, sigma_total 0.00616\n[score] research E/site -0.64507080 +- 9.6e-05, status pass, qualified True, 131072 samples, 0.59 h\n",
-  "second.progress": "40960 131072 1908.3\n",
+  "second.progress": "131072 131072 6161.8\n",
   "first.json": {
     "instance_id": "tJ/square_64_P_h8_J0.4",
     "state": "$WORK/cache/64/4b5fa60363094d51b38c535d70384ae5181395180de65af071d828e1b946e0c9/params.msgpack",
@@ -727,5 +1257,6 @@
       "variables_from": "the parameter file, read by the scorer"
     }
   },
-  "status": "incomplete"
+  "exit_code": 0,
+  "status": "passed"
 }

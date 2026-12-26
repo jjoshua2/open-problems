@@ -161,7 +161,7 @@ def check(sources, plan, draws, out):
                 verifier=revision, estimator=result, check=dict(n=len(x), **cross))
 
 
-def prepare(n, cache, out):
+def prepare(n, cache, out, contrast=False):
     with recheck.TABLE.open(newline="") as f:
         row = next((r for r in csv.DictReader(f) if r["pr"] == str(n)), None)
     if not row or n not in (253, 254, 318, 449, 450, 451) or row["framework"] != "python":
@@ -183,8 +183,38 @@ def prepare(n, cache, out):
                 sources=pins, instance=row["instance_sha256"], checkpoint=row["weights_sha256"],
                 state=row["state_sha256"], pswap=0., pany=0.25, refresh_interval=40 if pf else 4,
                 sampler="prf.cpp wrun" if pf else "cbf.cpp crun", diagnostic_only=True, reweight_target=n == 254)
-    (out / "plan.json").write_text(json.dumps(plan, indent=2) + "\n")
+    if contrast:
+        plan.update(seed=7245000 + n, chains=16)
+        (out / "plan.json").write_text(json.dumps(dict(plan, burn=[1, 256]), indent=2) + "\n")
+    else:
+        (out / "plan.json").write_text(json.dumps(plan, indent=2) + "\n")
     return sources, code, plan
+
+
+def paired_change(short, long):
+    """Delete the same chain from both estimates, renormalizing each window separately."""
+    if not (short["plan"]["burn"] == 1 and long["plan"]["burn"] == 256 and
+            dict(short["plan"], burn=256) == long["plan"]):
+        raise ValueError("Mismatched sampling plans")
+
+    def estimate_without_one(result):
+        x = np.asarray(result["estimator"]["per_chain"])
+        if result["plan"]["reweight_target"]:
+            weights = np.asarray(result["check"]["weight_sum_by_chain"])
+        else:
+            weights = np.ones_like(x)
+        if (x.shape != (result["plan"]["chains"],) or weights.shape != x.shape
+                or not np.isfinite(x).all() or not np.isfinite(weights).all()
+                or np.any(weights <= 0) or np.any(weights.sum() - weights <= 0)):
+            raise ValueError("Invalid chain contributions")
+        terms = x * weights
+        np.testing.assert_allclose(terms.sum() / weights.sum(), result["estimator"]["mean"],
+                                   atol=1e-12, rtol=0)
+        return (terms.sum() - terms) / (weights.sum() - weights)
+
+    changes = estimate_without_one(short) - estimate_without_one(long)
+    return dict(short_minus_long=short["estimator"]["mean"] - long["estimator"]["mean"],
+                paired_jackknife_se=float(np.sqrt((len(changes)-1) * changes.var())))
 
 
 def main():
@@ -192,15 +222,26 @@ def main():
     ap.add_argument("pr", type=int)
     ap.add_argument("--cache", type=Path, default=Path.home() / ".cache" / "qmbl-rechecks")
     ap.add_argument("--dir", type=Path, required=True)
+    ap.add_argument("--contrast", action="store_true",
+                    help="Use 16 new chains with matched seeds for 1 and 256 warm-up sweeps")
     a = ap.parse_args()
     out = a.dir.resolve()
-    sources, code, plan = prepare(a.pr, a.cache, out)
+    sources, code, plan = prepare(a.pr, a.cache, out, contrast=a.contrast)
     os.environ["QMBL_BUILD_DIR"] = str(out / "build")
-    draws, sampling = sample(code, plan)
-    np.savez(out / "sample.npz", **draws)
-    result = check(sources, plan, draws, out)
-    result["sampling"] = sampling
-    print(json.dumps(result["estimator"]))
+    windows = []
+    for burn in ((1, 256) if a.contrast else (plan["burn"],)):
+        current = dict(plan, burn=burn)
+        draws, sampling = sample(code, current)
+        np.savez(out / (f"sample-{burn}.npz" if a.contrast else "sample.npz"), **draws)
+        result = check(sources, current, draws, out)
+        result["sampling"] = sampling
+        print(json.dumps(result["estimator"]))
+        if a.contrast:
+            (out / f"window-{burn}.json").write_text(json.dumps(result, indent=2, allow_nan=False) + "\n")
+            windows.append(result)
+    if a.contrast:
+        result = dict(diagnostic_only=True, claim_ready=False, short=windows[0], long=windows[1],
+                      **paired_change(*windows))
     (out / "diagnostic.json").write_text(json.dumps(result, indent=2, allow_nan=False) + "\n")
 
 

@@ -60,6 +60,25 @@ class Checkpoints(unittest.TestCase):
 
 @unittest.skipUnless(importlib.util.find_spec("numpy"), "requires numpy")
 class Tuning(unittest.TestCase):
+    def test_delete_matching_chains(self):
+        from hubbard_sensitivity import paired_change
+        def example(burn, values, weights):
+            mean = sum(x*w for x, w in zip(values, weights)) / sum(weights)
+            return dict(plan=dict(chains=3, reweight_target=True, burn=burn),
+                        estimator=dict(mean=mean, per_chain=values),
+                        check=dict(weight_sum_by_chain=weights))
+        short = example(1, [1, 2, 3], [1, 1, 1])
+        same_shift = example(256, [2, 3, 4], [1, 1, 1])
+        result = paired_change(short, same_shift)
+        self.assertAlmostEqual(result["short_minus_long"], -1)
+        self.assertAlmostEqual(result["paired_jackknife_se"], 0)
+        # Leave-one-out differences are -1/6, -1/3 and 0.
+        result = paired_change(short, example(256, [1, 2, 3], [1, 1, 2]))
+        self.assertAlmostEqual(result["short_minus_long"], -.25)
+        self.assertAlmostEqual(result["paired_jackknife_se"] ** 2, 1/27)
+        with self.assertRaises(ValueError):
+            paired_change(short, short)
+
     def test_same_draws_use_phase_wrap_and_per_particle_units(self):
         import numpy as np
         from heg_sensitivity import on_same_draws

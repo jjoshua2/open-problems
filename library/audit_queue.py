@@ -79,6 +79,8 @@ def checklist():
     lengths = rows(HERE / "burn_lengths.csv")
     diagnostics = {r["pr"]: r for r in rows(HERE / "sampled_heg.csv")}
     spin = {r["pr"]: r for r in rows(HERE / "netket.csv")}
+    hubbard = {r["pr"]: r for r in rows(HERE / "hubbard_windows.csv")}
+    lattice = rows(HERE / "lattice.csv")
     tuning = rows(HERE / "tuning.csv")
     for n in sorted(primary.keys() | cards.keys(), key=int):
         row = recheck.checkpoint(n, q04=n in cards)
@@ -93,7 +95,14 @@ def checklist():
             group = "other accelerated"
         warm = [r for r in lengths if r["pr"] == n]
         replay = [r for r in tuning if r["pr"] == n]
-        details = [d[n] for d in (diagnostics, spin) if n in d]
+        details = [d[n] for d in (diagnostics, spin, hubbard) if n in d]
+        seeds = [r for r in lattice if r["pr"] == n]
+        require(all(r["weights_sha256"] == target for r in seeds), f"Wrong lattice checkpoint on #{n}")
+        def matches(burn):
+            kept = [r for r in seeds if int(r["sweeps"]) == burn]
+            require(len({r["seed"] for r in kept}) == len(kept), f"Duplicate replay on #{n}")
+            return (sum(r["energy_matches"] == r["sigma_matches"] == "True" for r in kept)
+                    if kept else "")
         require(all(r["checkpoint_sha256"] == target for r in replay + details)
                 and all(r["matched_checkpoint_sha256"] == target for r in warm),
                 f"Evidence for another checkpoint on #{n}")
@@ -101,13 +110,14 @@ def checklist():
             require(len(warm) == 2 and len(replay) in (0, 2), f"Expected two seeds on #{n}")
         attempt_files = sorted(HERE.glob(n + "-*-pair.json")) + list(HERE.glob(n + "-pair.json"))
         attempts = [check_attempt(row, json.loads(p.read_text())) for p in attempt_files]
-        yield dict(pr=n, instance=row["instance"], group=group, reason=row["category"],
+        yield dict(pr=n, instance=row["instance"], group=group, initial_reason=row["category"],
                    superseded=previous, checkpoint_sha256=target, code_commit=row["code_commit"],
                    q04_combination=cards.get(n, {}).get("verified", ""),
                    q04_would_continue=sum(r["would_continue"] == "True" for r in warm) if warm else "",
                    fixed_step_matches=sum(r["corrected_match"] == "True" for r in replay) if replay else "",
                    old_step_matches=sum(r["old_match"] == "True" for r in replay) if replay else "",
-                   sampled_heg=n in diagnostics, netket_windows=n in spin,
+                   sampled_heg=n in diagnostics, netket_windows=n in spin, hubbard_windows=n in hubbard,
+                   one_sweep_matches=matches(1), full_warmup_matches=matches(256),
                    pair_attempts="|".join(p.name for p in attempt_files),
                    outcomes="|".join(attempts), research_pair_passed="passed" in attempts,
                    reproduce=f'python "$INDEX/library/recheck.py" {n}' + (" --q04" if previous else "")
