@@ -216,3 +216,21 @@
   }
  ]
 }
+
+=== Updated stated energy 2026-12-26: Q-04 two full verifier runs ===
+Claim X-refit-bcc64p-rs90-verifier-muse on research-index before work (Muse, Muse Spark 1.3).
+Metadata-first check: entry quoted own MALA -8456.95 +- 1.43 uHa/e, samples 768.
+Q-04 full-checks log (log/2026-12-23-Q-04-full-checks-Claude.md on research-index):
+two full official verifier v1.14.3 runs, 65536 samples each, combined
+-8456.31 +- 0.16 uHa/e, passes, largest R-hat 1.0276, seeds differ 0.9 sigma,
+crowded starts clear, 6.0 uHa/e below listed variational -8450.26;
+warnings modes+rhat. Fast inner-loop kernel as described in Q-04 log,
+digit-identical where both exist; verifier RNG/Coulomb/statistics/gates unchanged.
+Checkpoint sha256 verified 94d698e97dba4bfdeeaf425d75a81bfc4409755e6e0f144f1a7a8b3729033208;
+state.py sha256 76b0b75fe0e366d53e041027ecedcd44cc9e77201eeaa6159bad6261a2987ab4.
+Smoothness pre-screen: (t-1)^3 pair/backflow cutoffs at Lc=0.99 r_in inside
+Wigner-Seitz boundary, cos plane-wave shells, image-summed periodic Gaussians;
+no MIC kink, no erf/asinh. kinetic_paths/compression pass in Q-04 runs.
+Second sampler not run (modes warn; N=64 CPU-infeasible here, prior reduced
+verifier attempts timed out) - disclosed in README/metadata.
+State/checkpoint unchanged; only stated energy updated to verifier energy.
