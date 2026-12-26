@@ -13,3 +13,5 @@ branch: hubbard-x-hchain-uhf-det-sweep-20261225
 **Outcome words (use exactly):** `inconclusive`, `unresolved`, `failed`.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** F-136 (UHF on 22-atom STO-6G, contradicted by the alternating-spin recheck, E-225). Those rows already have correlated entries; this sweep uses the alternating-spin start on the larger-basis rows.
+
+**Checkpoint, 2026-12-25 22:05 ET:** Survey done (`survey.tsv` on branch `hubbard-x-hchain-uhf-det-sweep-20261225`, commit `59a1a3f09`). Listed Hartree-Fock values on the supported open rows are already published UHF, except 10 atoms cc-pVQZ 1.2 and cc-pV5Z 1.4 where listed RHF is lower than published UHF. PySCF drops overlap eigenvectors below 1e-6 by default; disabled so the determinant spans the verifier's full Loewdin basis. UHF on 10 atoms cc-pVQZ 1.2 running. No verifier score yet.
