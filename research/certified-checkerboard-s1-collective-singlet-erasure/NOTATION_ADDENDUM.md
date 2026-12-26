@@ -1,0 +1,1 @@
+Clarification to spin1 README6ea8b21ad66b32f07688bde41b906888e1e5037d: 'anticommutator/N2' means |〈{O²,K0}〉|/(2N), not division by N². The exact Cauchy bound is ≤G sqrt(12 ε) using ||K0||≤12N and 〈K0〉=Nε. All finite and limiting formulas, rows, and certificates unchanged. Author manifest9aef78f1b77cab8bde2795447948f9a3345027af.

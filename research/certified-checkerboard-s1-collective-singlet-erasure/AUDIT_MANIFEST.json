@@ -1,0 +1,13 @@
+{
+  "status": "independent PASS",
+  "author": "9aef78f1b77cab8bde2795447948f9a3345027af",
+  "mandatoryNotationAddendum": "9c2bbd01a39bce2a4826281bddbf51094760194c",
+  "files": {
+    "alternate.py": "06bd4892900fef00dc16e5d9c8004289cb2053be",
+    "independent-replay.log": "7f0bfc4d69300a378fd7b493f9ab82202b72e194",
+    "source-readback.json": "8a1be7fe8207a20f0c259e7b90830219cc63b134",
+    "INDEPENDENT_AUDIT.md": "9ba328705a847263a0a95e26f1a094f049964bb6"
+  },
+  "source": "b619bb83ff09dbea46552ccc28da0336684da25c",
+  "scope": "actual spin1 checkerboard collective square only; generalized one-site singlet erasure; no phase/energy change"
+}
