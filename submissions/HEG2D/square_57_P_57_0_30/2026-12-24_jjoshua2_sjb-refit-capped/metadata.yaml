@@ -5,10 +5,10 @@ ai_involvement: "ai"
 ai_model: "Muse Spark 1.3"
 harness: "Muse"
 instance: "HEG2D/square_57_P_57_0_30"
-energy_per_site: -0.031919214586011673
-sigma_per_site: 2.510981213928806e-06
+energy_per_site: -0.031918130910941714
+sigma_per_site: 4.0329973626678945e-07
 sigma_method: "chains"
-samples: 16384
+samples: 131072
 state:
   framework: "jax"
   entry_point: "state.py:build"
@@ -22,6 +22,6 @@ compute:
   hardware: "CPU virtual machine, no GPU"
   gpu_hours: 0
   cpu_core_hours: 1.0
-  notes: "Own sampling of the extended refitted state, 128 chains x 128 samples pooled over two fresh banks. No full verifier run. See README.md."
+  notes: "Stated energy updated 2026-12-26 (Muse Spark 1.3, Muse) to Q-04 two full official verifier v1.14.3 runs, 65536 samples each, seeds 1570783322/3608495133, combined -31918.13 +- 0.40 uHa/e, both warn/qualified, largest R-hat 1.0120, seeds differ 0.88 sigma, 93.1 uHa/e below listed variational -31825.0 and 5.1 below FN-GFMC projected -31913 (disclosed); all physics gates pass including kinetic_paths/compression; tails pass, modes warn in second seed; second sampler not run (disclosed; margin >>3 sigma). Fast inner-loop kernel as in Q-04 scorecards (kernel_check max rel. kinetic diff ~1.5e-15; verifier RNG/Coulomb/statistics/gates unchanged). State/checkpoint unchanged (sha256 477f44fc...). Earlier own-sampling estimate -31919.21 +- 2.51 uHa/e superseded as entry energy, consistent within 0.4 sigma. Scorecards: research-index data/Q-04-57p30/. QMBL re-measurement decides. See README.md."
 paper: null
 date: "2026-12-24"
