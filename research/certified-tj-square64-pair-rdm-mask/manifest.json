@@ -1,0 +1,15 @@
+{
+  "INDEPENDENT_AUDIT.md": "07e74b26430eb2fc02f62f64c743b82d01e56656",
+  "independent.py": "f8e9f9aedcd4d40e9d27ee867bb570ab59129a2e",
+  "independent_inputs.json": "82b50e21ddbfa7dd2720b874e145788db8eeb751",
+  "independent.log": "f58e87fff13b44ad6a5b7ff516e087a70138a8b6",
+  "independent_sources.json": "9b6d9c602a312f21383f92b3323b0b1afab799c1",
+  "AUTHOR_README.md": "83e791f6d5d0f29ee4635a528f9988a1174a98e0",
+  "primary.py": "ef9e82c1a822ef935295d3449ae4535aa2fd253d",
+  "alternate.py": "9b23aedb86737e86ff17d87090f531daeb123c63",
+  "tile_witness.json": "bc9ef5d71eeddd53c43d24436112cf8456168325",
+  "physical.py": "09712b8275fa130880548ec7b01b84f62c1958e2",
+  "physical_rows.json": "db3394c979c81e8ba542741bbf02b4aa5869273b",
+  "source_h8.json": "b1a8b6970b2ccd166bcbf38f6795a425a4d2c489",
+  "source_h14.json": "95378a47fb04ba2b9fdc5c0275c9a2b2f5c24c08"
+}

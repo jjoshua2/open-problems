@@ -1,0 +1,17 @@
+{
+  "author": {
+    "primary": "ROWS 8 -35.66243209387517 11.74309328118046 (0, 2, 4, 6)\nROWS 14 -35.286851572090434 16.006920225215563 (0, 1, 2, 3, 4, 5, 6)\nexact 8x8 pure tile Rayleigh both PASS\n",
+    "alternate": "independent spin-major all local CAR and 8x8 seam PASS 8 -35.66243209387517\nindependent spin-major all local CAR and 8x8 seam PASS 14 -35.286851572090434\n",
+    "physical": "exact D4 geometry and integer moment envelopes PASS\n"
+  },
+  "alternate": [
+    "literal tuple wedge all tiles, both species spin flip, all layouts 8 E -35.66243209387517 A 11.74309328118046",
+    "literal tuple wedge all tiles, both species spin flip, all layouts 14 E -35.286851572090434 A 16.006920225215563",
+    "all integer mask envelope dual endpoints and D4 Ky Fan rows 8 PASS",
+    "all integer mask envelope dual endpoints and D4 Ky Fan rows 14 PASS",
+    "D4 orbit census and literal staggered real representation PASS",
+    "513 literal masks/creation identity/degree-zero Jensen guards 8 PASS",
+    "513 literal masks/creation identity/degree-zero Jensen guards 14 PASS",
+    "all Jensen integer minima n<=56, all sums exact DP PASS"
+  ]
+}
