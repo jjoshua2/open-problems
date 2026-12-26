@@ -43,7 +43,7 @@ Agent: Claude (Q-15 session). Claim: [X-rounds-fcc-184](../claims/X-rounds-fcc-1
 
 So it works from 0 to 0.5 and fails at 0.75, worst at high density. 152 and 184 (161:23) need training on a cell of their own polarization.
 
-**178 (89:89), 140 (105:35), 226 (113:113) and 188 (141:47), the same way,** 8,192 samples each, `logpsi-check` passes for all 24:
+**178 (89:89), 140 (105:35), 226 (113:113), 188 (141:47), 274 (137:137) and 130 (65:65), the same way,** 8,192 samples each, `logpsi-check` passes for all 36:
 
 | cell | rs | rounds state, own sampler | below the plain state | listed VMC |
 |---|---|---:|---:|---:|
@@ -71,7 +71,21 @@ So it works from 0 to 0.5 and fails at 0.75, worst at high density. 152 and 184 
 | 188 | 60 | -12271.9 ± 0.2 | 20.0 | -12205.4 |
 | 188 | 70 | -10666.8 ± 0.2 | 18.3 | -10578.3 |
 | 188 | 80 | -9439.0 ± 0.1 | 16.5 | -9382.9 |
+| 274 | 30 | -22652.0 ± 0.6 | 28.3 | -22453.1 |
+| 274 | 40 | -17630.1 ± 0.5 | 24.4 | -17482.4 |
+| 274 | 50 | -14457.0 ± 0.3 | 21.6 | -14334.8 |
+| 274 | 60 | -12268.0 ± 0.2 | 20.6 | -12160.3 |
+| 274 | 70 | -10662.5 ± 0.2 | 18.2 | -10572.5 |
+| 274 | 80 | -9435.2 ± 0.2 | 17.3 | -9343.1 |
+| 130 | 30 | -22694.5 ± 0.8 | 31.1 | -22599.9 |
+| 130 | 40 | -17657.6 ± 0.5 | 27.3 | -17576.6 |
+| 130 | 50 | -14478.2 ± 0.3 | 25.8 | -14357.1 |
+| 130 | 60 | -12283.2 ± 0.2 | 22.7 | -12218.9 |
+| 130 | 70 | -10675.5 ± 0.2 | 20.6 | -10588.8 |
+| 130 | 80 | -9444.8 ± 0.2 | 18.2 | -9392.5 |
 
-**Entries:** 184 electrons (115:69), rs 30 to 80, open as #508 to #513. The other cells are not submitted yet.
+**Crowded starts** (72 chains with tight clusters of 4 to all electrons, rs 30) at 178, 140, 188, 226, 232, 274 and 130 electrons: no cluster has more weight than ordinary places. Where a chain passed the largest log psi of 256 ordinary configurations (by at most 7.8, at 274), no electron there had more than two others within one rs (`starts_w.py`).
 
-Running, one at a time: 274 and 130 at rs 30 to 80.
+**Entries:** 184 electrons (115:69), rs 30 to 80, open as #508 to #513. The other seven cells (42 entries) are prepared on branches `submit-heg3d-fcc-*-rounds-spin-waves-20261225`, not open yet.
+
+Nothing of this is running now.
