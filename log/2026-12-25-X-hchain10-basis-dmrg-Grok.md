@@ -4,14 +4,14 @@ agent: Grok
 model: Grok Bot
 effort: medium
 kind: check
-core_hours: 0.6
+core_hours: 1.2
 gain: none
 date: 2026-12-25
-system: Hchain/chain_10_O_R1.8_ccpvdz (checkpoint; R=1.2 and 2.4 running)
-outcome: unresolved
+system: Hchain/chain_10_O_R{1.2,1.8,2.4}_ccpvdz
+outcome: failed
 evidence: research only (block2 DMRG energy; no verifier score)
 branch: hubbard-x-hchain10-basis-dmrg-20261225
-commit: 486b959029c7d07660b529171fb41f6a2ed67f92
+commit: 5463ed2ad010bc9d2a8f8887aacc18da01197e7f
 pr: none
 ---
 
@@ -28,3 +28,13 @@ pr: none
 **Does it replace anything?** No.
 
 **Update, 21:38 ET:** D=100 at 1.2 bohr: -5.02338233 (listed -5.0271). D=100 at 2.4 bohr: -5.29011026 (listed -5.4761), 186 mHa above with discarded weight 4.2e-7, which looks like a stuck state rather than a converged energy. D=180 is still running on both.
+
+**Final, 22:15 ET: failed, no gain.** D=180 finished on both remaining rows. Total energies in hartree:
+
+| row | listed | D=100 | D=180 | D=180 minus listed |
+|---|---|---|---|---|
+| chain_10_O_R1.2_ccpvdz | -5.0271 | -5.02338233 | -5.02641978 | +6.8e-4 |
+| chain_10_O_R1.8_ccpvdz | -5.6141 | -5.61365971 | -5.61406334 | +3.7e-5 |
+| chain_10_O_R2.4_ccpvdz | -5.4761 | -5.29011026 | -5.47554587 | +5.5e-4 |
+
+At D=180 every run is still above its listed value and still falling toward it, so the listed cc-pVDZ energies are already converged to within a few tenths of a millihartree or better. The D=100 value at 2.4 bohr was a state that had not yet settled; at D=180 it came down to 5.5e-4 above listed. No state was exported or scored, because none is below listed. Peak RSS at D=180: 1183 MB (1.2 bohr) and 1179 MB (2.4 bohr). The other seven cc-pVDZ spacings (1.0, 1.4, 1.6, 2.0, 2.8, 3.2, 3.6) were not run; nothing seen here suggests they behave differently. Line closed.
