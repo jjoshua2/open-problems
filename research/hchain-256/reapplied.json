@@ -1,0 +1,22 @@
+{
+  "RF90": {
+    "norm2": 0.9999928830855287,
+    "fidelity": 0.9981828284722077,
+    "peak": 93,
+    "max_extra": 3,
+    "min_extra": -19,
+    "sum_squares": 798794,
+    "tensor_bytes": 2537280,
+    "sz_coefficients": 1091984
+  },
+  "RA97": {
+    "norm2": 0.9999851209043294,
+    "fidelity": 0.9987800341137383,
+    "peak": 106,
+    "max_extra": 6,
+    "min_extra": -2,
+    "sum_squares": 779948,
+    "tensor_bytes": 2498912,
+    "sz_coefficients": 1085339
+  }
+}

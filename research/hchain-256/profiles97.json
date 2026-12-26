@@ -1,0 +1,12 @@
+{
+  "A97": {
+    "norm2": 0.9995702185149029,
+    "fidelity": 0.9995702185149089,
+    "peak": 106,
+    "max_extra": 8,
+    "min_extra": -2,
+    "sum_squares": 781615,
+    "tensor_bytes": 2505368,
+    "sz_coefficients": 1087573
+  }
+}

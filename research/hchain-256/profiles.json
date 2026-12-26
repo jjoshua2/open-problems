@@ -1,0 +1,32 @@
+{
+  "F90": {
+    "norm2": 0.9994420213479247,
+    "fidelity": 0.9994420213479236,
+    "peak": 93,
+    "max_extra": 3,
+    "min_extra": -19,
+    "sum_squares": 803500,
+    "tensor_bytes": 2557960,
+    "sz_coefficients": 1099790
+  },
+  "A100": {
+    "norm2": 0.9995976724099376,
+    "fidelity": 0.9995976724099283,
+    "peak": 106,
+    "max_extra": 8,
+    "min_extra": -1,
+    "sum_squares": 804722,
+    "tensor_bytes": 2569648,
+    "sz_coefficients": 1114436
+  },
+  "A85": {
+    "norm2": 0.9994278596203966,
+    "fidelity": 0.9994278596203837,
+    "peak": 101,
+    "max_extra": 8,
+    "min_extra": 0,
+    "sum_squares": 689718,
+    "tensor_bytes": 2210960,
+    "sz_coefficients": 954016
+  }
+}
