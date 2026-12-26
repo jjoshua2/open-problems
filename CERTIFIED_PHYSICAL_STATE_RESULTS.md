@@ -2082,3 +2082,26 @@ Atomic single H nucleus with four electrons exterior reserve −5/8: prior exact
 | 4/5 | 0.474623554180 | 0.513717703935 | 0.611147701694 |
 | 9/10 | 0.544100625417 | 0.571230223634 | 0.637906549972 |
 | 19/20 | 0.568733867686 | 0.591802369467 | 0.647991779792 |
+
+## Actual continuum LiH: direct minimum-radius IMS and geometric pair repulsion reserve
+
+[Exact proof](research/certified-LiH-direct-min-IMS-pair-reserve/README.md), [independent full audit](research/certified-LiH-direct-min-IMS-pair-reserve/independent/INDEPENDENT_AUDIT.md), [30 events ×4 profiles and all exact fractions](research/certified-LiH-direct-min-IMS-pair-reserve/rows.json). Same three actual neutral all-electron continuum basis-none LiH fixed nuclei R=2.815/3.015/4.151 bohr and 2↑2↓, total nuclear +3/R Ha. Fresh six official pin/live exact and same previous audited L−10.467260610618/−10.461217157546/−10.509177429, U−7.984966048405/−7.987355425692/−7.948349049728. For any normalized same-sector finite-energy state E≤U, literal position probability p=Pr(at least one electron strictly inside Li ball r1). Original first IMS proof and mandatory equivariant-profile erratum remain valid; all21 common radius rows below improve former exact caps, retained as historical comparators. No new energy.
+
+Pair reserve on all Li radii ≥a>0, x_i=a/r_i∈[0,1]. Triangle a/r_ij≥h(x_i,x_j)=x_i x_j/(x_i+x_j), continuous h(0,0)=0. Finite increment h(x+δ,y)−h(x,y)∈[0,δ] incl axes, hence -3Σx_i+λΣh nonincreasing per coordinate for λ≤1. λ=1 retains **all** electron-pair repulsion here once, yields ≥−9/a; residual H nucleus operator strictly noninteracting hydrogenic Pauli floor −5/4 (2↑2↓), not interacting H− floor. Angular split y=177/200: if some x_i≤y, all-others1 gives far excess19113/75400>1/4 above−9. If all x_i>y, identity Σ_{i<j}|r_i−r_j|²=4Σ|r_i|²−|Σr_i|²≤16a²/y², six squared distances Jensen gives Σ1/r_ij≥(3√6/2)y/a; exact √6>2449/1000 produces near excess100419/400000>1/4. Combined floor−35/(4a), coincidences extended positive singularity; no angular physical order. Use a=m=min_i Li radius pointwise m>0. Pair repulsion not used again in atomic residual; old interacting H comparator b12 and old Pauli comparator both preserved separately.
+
+Direct min m 1-Lipschitz product Euclidean, common coordinate permutation invariant θ(m) clips 0 to π/2 between radii r0,r1; F=sinθ,G=cosθ preserve same-species antisymmetry and form domain, avoid soft-label assumption. I=1/2Σ gradients²≤C=π²/[8(r1−r0)²] on literal event m<r1 only, zero elsewhere a.e. Set A=−5/4+3/R and b=35/4, r0 smallest hundredth≥b/(A−L); exterior F support reserve nonnegative, all-outside r1 F=1. Global L on G, E≥L+(A−L−b/r1)(1−p)−Cp. Therefore p≥max(0,(A−b/r1−U)/(A−b/r1−L+C)), r1>r0, otherwise no profile. Full continuum IMS not sharp kinetic projection, no charge/spin assignment or actual electron independence.
+
+Independent exact original byte replay and alternate directed Machin-π/denominator arithmetic all30×4 fields and42 historical comparator endpoints (both atomic floors at prior seven radii). Exact angular26/30 strict vs old,7 rescues; triangle25 strict, angular26 further strict vs triangle; all21 original-grid gains with3 rescues, four ties-zero at smaller .30/.35 first two geometries. Fixed grid after analytic/exploratory selection, not blind. No ≥2 occupancy, binding, local spin/charge assignments, phase, energy or thermal result. Author9d1d7e820a38ba101ebe5ffa0c0d3bf5653a6e83 peer86f4909dfe7b770a7f08ebea9768ed90f5424732.
+
+| Li-centered radius / R | R2.815 probability lower | R3.015 probability lower | R4.151 probability lower |
+|---:|---:|---:|---:|
+| 3/10 | 0 (nonwin) | 0 (nonwin) | 0.032346552609 |
+| 7/20 | 0 (nonwin) | 0 (nonwin) | 0.181172027414 |
+| 2/5 | 0.001494626442 | 0.035982649114 | 0.319281524166 |
+| 9/20 | 0.082460412996 | 0.146534350895 | 0.417091389890 |
+| 1/2 | 0.193594793833 | 0.262517364134 | 0.483496169431 |
+| 3/5 | 0.379859829015 | 0.429644470504 | 0.562744768502 |
+| 7/10 | 0.491048457639 | 0.523626018862 | 0.606465267033 |
+| 4/5 | 0.556598696718 | 0.578880194210 | 0.633586655524 |
+| 9/10 | 0.597950497115 | 0.614075222864 | 0.651895325338 |
+| 19/20 | 0.613164357776 | 0.627137333947 | 0.658966038153 |
