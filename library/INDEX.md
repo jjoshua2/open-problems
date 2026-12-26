@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-164 papers and other teams' entries, 176 formulas, 126 pieces of code, 69 ideas.
+164 papers and other teams' entries, 177 formulas, 127 pieces of code, 70 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -96,6 +96,7 @@ How to add an entry: [README.md](README.md).
 | [Holstein model on a chain, and its checks](formulas/holstein-polaron-convention.md) | standard | checked | Holstein | E-140 |
 | [Separate powers of hopping and exchange on a trial state (contains two Lanczos steps)](formulas/hopping-exchange-krylov-basis.md) | ours | derived | tJ | E-134, F-134 |
 | [Hubbard Hamiltonian, boundary signs, filling and energy per site](formulas/hubbard-hamiltonian-convention.md) | standard | checked | Hubbard | E-129, E-130, V-102, F-133 |
+| [Exchange-resolved Hubbard shells and two-hop paths](formulas/hubbard-shell-sectors.md) | standard | derived | Hubbard | E-131 |
 | [Hydrogen chain in a Gaussian basis, in Loewdin orbitals](formulas/hydrogen-chain-gaussian-basis.md) | standard | checked | Hchain | E-145, F-136 |
 | [Structure factor S0(k) of filled shells in a finite 2D cell](formulas/ideal-shell-structure-factor.md) | standard | checked | HEG2D | E-063, E-069 |
 | [Ideal-gas spin response shape: g(zeta) grows, beta <= 0](formulas/ideal-spin-response-shape.md) | ours | derived | HEG2D | E-088, F-094, F-076, F-077, O-28 |
@@ -237,6 +238,7 @@ How to add an entry: [README.md](README.md).
 | [Add a Gaussian-hole term to the long waves of the outer amplitude](ideas/gaussian-long-wave-correction.md) | works | HEG2D | V-059, V-060, E-064, E-067, E-071, E-086 … |
 | [One Gaussian field for both the motion and a many-electron amplitude](ideas/gaussian-path-backflow.md) | overtaken | HEG2D | V-039, V-042, V-043, E-039, E-040, E-041 … |
 | [Sample a compromise density and reweight to several states](ideas/guided-sampling-for-overlap.md) | works | HEG2D | E-167, E-168 |
+| [Keep the tied Hubbard orbitals through the first correction](ideas/hubbard-shell-sectors.md) | mixed | Hubbard | E-131, E-345, O-39 |
 | [Stripe determinant with a full Jastrow for the 8x48 Hubbard cell](ideas/hubbard-stripe-slater-jastrow.md) | open | Hubbard | E-130, V-102, E-132 |
 | [The interaction of motion and amplitude follows one density law](ideas/interaction-power-law.md) | mixed | HEG2D | V-106, E-061, E-068, E-084, F-072, F-079 … |
 | [Test every sign of an intermediate phase against a dull explanation](ideas/is-there-a-phase-between-fluid-and-crystal.md) | failed | HEG2D | V-003, V-005, V-006, V-008, V-009, V-010 … |
@@ -352,6 +354,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Correlate how many close neighbors an electron has, not only their directions](ideas/crowding-and-neighbor-counting.md) (mixed on HEG2D, HEG3D; carried over: yes)
 - [Refit charge and spin wave powers, and couple three waves](ideas/density-waves-in-the-amplitude.md) (mixed on HEG2D, HEG3D)
 - [Extra amplitude terms that leave the nodes alone](ideas/fixed-node-amplitude-terms.md) (mixed on HEG2D)
+- [Keep the tied Hubbard orbitals through the first correction](ideas/hubbard-shell-sectors.md) (mixed on Hubbard)
 - [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) (mixed on TFIsing, J1J2, HEG2D; carried over: partly)
 - [Smooth local dipole and quadrupole terms in the amplitude](ideas/local-bond-angle-correlations.md) (mixed on HEG2D)
 - [Alternate node and amplitude steps, or solve them together](ideas/node-and-amplitude-optimization-order.md) (mixed on HEG2D, HEG3D)
@@ -404,6 +407,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Repair the electron contact slope behind backflow and a map](ideas/contact-cusp-after-flow.md) (mixed on HEG2D)
 - [Put the short-range Jastrow back at the output positions](ideas/contact-repair-after-motion.md) (mixed on HEG2D)
 - [Repeat the backflow field and pay for it with one imaginary time](ideas/coulomb-action-backflow.md) (mixed on HEG2D)
+- [Keep the tied Hubbard orbitals through the first correction](ideas/hubbard-shell-sectors.md) (mixed on Hubbard)
 - [The interaction of motion and amplitude follows one density law](ideas/interaction-power-law.md) (mixed on HEG2D)
 - [Quadrupole and sixfold terms around each electron](ideas/local-shape-of-the-neighborhood.md) (mixed on HEG2D, HEG3D; carried over: partly)
 - [Choose the shape and strength of the outer amplitude](ideas/outer-amplitude-shape.md) (mixed on HEG2D)
@@ -426,6 +430,16 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Converged-ladder variance extrapolation protocol for exact-MPS energies](ideas/mps-variance-extrapolation-protocol.md) (mixed on tJ, Hubbard, J1J2, Heisenberg)
 - [Screen a state for hidden clusters by the mean response to squeezing](ideas/compression-screen-by-mean.md) (open on HEG2D, HEG3D)
 
+**To HEG2D:**
+
+- [Small exact solutions as rows and as tests](ideas/exact-diagonalisation-as-reference.md) (works on Hubbard, J1J2, Heisenberg, TFIsing, Holstein; carried over: partly)
+- [Pinned bcc crystal with backflow and plane-wave terms at low density](ideas/gaussian-crystal-with-backflow.md) (works on HEG3D; carried over: partly)
+- [Get the signs right before tuning correlation factors](ideas/signs-before-correlation-on-lattices.md) (works on Hubbard, tJ; carried over: partly)
+- [Separate weights for hopping and exchange instead of plain Lanczos steps](ideas/split-hopping-and-exchange-steps.md) (works on tJ)
+- [Keep the tied Hubbard orbitals through the first correction](ideas/hubbard-shell-sectors.md) (mixed on Hubbard)
+- [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
+- [Stripe determinant with a full Jastrow for the 8x48 Hubbard cell](ideas/hubbard-stripe-slater-jastrow.md) (open on Hubbard; carried over: partly)
+
 **To Heisenberg:**
 
 - [Krylov spans, canonical exponentials, propagator backflow and local-energy factors are four parametrizations of one correction object](ideas/correction-channels-one-object.md) (works on Hubbard, tJ, HEG2D, HEG3D; carried over: partly)
@@ -445,15 +459,6 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Mean-field determinants as first entries on empty rows](ideas/mean-field-footholds.md) (works on HEG2D, HEG3D, Hchain, Hubbard; carried over: partly)
 - [Compress the squared Hamiltonian MPO before contracting for the exact variance](ideas/mps-h2-mpo-compression.md) (mixed on tJ, Hubbard, J1J2, Heisenberg)
 - [Converged-ladder variance extrapolation protocol for exact-MPS energies](ideas/mps-variance-extrapolation-protocol.md) (mixed on tJ, Hubbard, J1J2, Heisenberg)
-
-**To HEG2D:**
-
-- [Small exact solutions as rows and as tests](ideas/exact-diagonalisation-as-reference.md) (works on Hubbard, J1J2, Heisenberg, TFIsing, Holstein; carried over: partly)
-- [Pinned bcc crystal with backflow and plane-wave terms at low density](ideas/gaussian-crystal-with-backflow.md) (works on HEG3D; carried over: partly)
-- [Get the signs right before tuning correlation factors](ideas/signs-before-correlation-on-lattices.md) (works on Hubbard, tJ; carried over: partly)
-- [Separate weights for hopping and exchange instead of plain Lanczos steps](ideas/split-hopping-and-exchange-steps.md) (works on tJ)
-- [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
-- [Stripe determinant with a full Jastrow for the 8x48 Hubbard cell](ideas/hubbard-stripe-slater-jastrow.md) (open on Hubbard; carried over: partly)
 
 **To Molecule:**
 
@@ -551,6 +556,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Large matrix product state of a Hubbard cylinder as a sampled amplitude function, with an exact local-energy kernel](code/hubbard-cylinder-mps-state.md) | tensor network | Claude | Apache-2.0 | Hubbard |
 | [CPU engine for propagator-backflow states on Hubbard tori, with a host state for the verifier](code/hubbard-propagator-engine.md) | wavefunction | Claude | Apache-2.0 | Hubbard |
 | [Two-body response on propagator-backflow states, with fast ratios and a host state for the verifier](code/hubbard-response-engine.md) | wavefunction | Claude | Apache-2.0 | Hubbard |
+| [Shared QR evaluation for an active pair of orbitals or holes](code/hubbard-shell-amplitudes.md) | wavefunction | Codex | unspecified | Hubbard |
 | [Stripe Slater-Jastrow state for 8x48 Hubbard with its local-energy kernel](code/hubbard-stripe-host-state.md) | sampler | Grok Bot | Apache-2.0 | Hubbard |
 | [Matrix product state of a hydrogen chain as an amplitude function, with an exact local-energy kernel](code/hydrogen-chain-mps-state.md) | tensor network | Claude | Apache-2.0 | Hchain |
 | [CPU sampler and trainer for a filter-Jastrow state of the 2D Ising model, with a compiled state for the verifier](code/ising-filter-jastrow-vmc.md) | wavefunction | Claude | Apache-2.0 | TFIsing |

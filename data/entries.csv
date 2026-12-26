@@ -177,7 +177,7 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 222,jjoshua2,Hubbard/rectangular-6x48_288_P_120_8,-0.829878,0.000018,full x2,,,log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md,
 223,jjoshua2,HEG3D/sc_14_P_7_7_50,-0.014628558,0.00000125,own sampling,,,log/2026-12-23-X-firm-sc14-rs50-223-MUSE.md,"1.8 standard errors below the listed value, which is not enough. The entry says that no value is listed, but there is one, from Pescia and others (2024). Eight seeds give -14628.56 ± 1.25 ([log](log/2026-12-23-X-firm-sc14-rs50-223-MUSE.md))"
 224,jjoshua2,TFIsing/square_121_O_3.2,-3.3578531688272863,,exact,,,,
-225,jjoshua2,Hubbard/rectangular-6x16_96_P_42_8,-0.759349,0.000026,full x2,,,log/2026-12-23-N-04-CLAUDE.md,the two runs differ by 2.04 standard errors and used the warm-up fix; the listed record is scidis [#118](https://github.com/quantum-many-body-leaderboard/open-problems/pull/118)
+225,jjoshua2,Hubbard/rectangular-6x16_96_P_42_8,-0.760047,0.000024,full x2,,,log/2026-12-25-X-hubbard-stripe-shift-sum-CLAUDE.md,eight stripe positions. Run separation 0.98 SE. Both used the warm-up fix and warned about heavy tails (Hill 2.9). Previous single stripe -0.759349(26)
 226,jjoshua2,J1J2/square_64_O_0.5,-0.4838372814,,exact,,,log/2026-12-23-Q-19-J1J2-8x8-Claude.md,
 227,jjoshua2,TFIsing/square_121_O_4,-4.120710521099494,,exact,,,,
 228,jjoshua2,J1J2/square_64_O_0.8,-0.5054614099,,exact,,,log/2026-12-23-Q-19-J1J2-8x8-Claude.md,

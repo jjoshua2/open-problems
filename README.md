@@ -51,7 +51,7 @@ A large gain can mean an old or weak listed value as much as a good state of our
   <img src="figures/progress-ideas-light.svg" width="900" alt="Recorded experiments on the electron gas by number of electrons, split by outcome">
 </picture>
 
-736 experiments are recorded, and 555 name an electron-gas cell size. 203 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
+737 experiments are recorded, and 555 name an electron-gas cell size. 203 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
 
 <details>
 <summary><b>The same numbers as a table</b></summary>
@@ -60,7 +60,7 @@ A large gain can mean an old or weak listed value as much as a good state of our
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2D gas | 73 | 73 | 4 | 69 | 22 |  | 18 | 0.52% | 458 |
 | 3D gas | 249 | 249 | 134 | 87 | 11 |  | 27 | 0.38% | 146 |
-| Hubbard | 119 | 118 | 29 | 39 | 3 |  | 12 | 0.97% | 53 |
+| Hubbard | 119 | 118 | 29 | 39 | 3 |  | 12 | 0.97% | 54 |
 | J1-J2 | 97 | 91 | 26 | 10 | 8 |  | 18 | 0.061% | 14 |
 | Heisenberg | 45 | 44 | 6 | 6 | 6 |  | 3 | 0.8% | 13 |
 | Hubbard-Holstein | 43 |  |  |  |  |  |  |  |  |

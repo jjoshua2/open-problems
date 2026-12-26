@@ -4,13 +4,17 @@ Brought up to date on 2026-12-24 (evening) from the logs and the open entries. T
 
 Everything here is the square-lattice Hubbard model with t = 1, U = 8, no t' and periodic boundaries, unless a line says otherwise. Energies are per site. **"Our estimate"** marks inference, not a measurement.
 
+## What the starting orbitals can rule out
+
+On the 3×3 torus with 2+2 electrons the lowest spin changes at U/t ≈ 3.742697469. For U = 8, using the odd combination of two tied products cuts the eight-step error from 0.02627 to 0.0000006104 per site. More iterations from the even start cannot close the last 0.00432584. See the [proof](research/hubbard-shell-sectors/PROOF.md), [165 small cases](research/hubbard-shell-sectors/README.md) and [implementation](research/hubbard-shell-sectors/NEXT.md). The 6×16 and 6×32 trained orbitals mix all eight free-shell spin modes. The free degeneracy alone gives no spin assignment for those states.
+
 ## The short version
 
 - **Two steps won almost every cell.** First, propagator backflow: one determinant with the stripe's moments in the spin plane, whose local tables are learned on 6x16 and carried to larger cells. Second, the [two-body response](library/formulas/two-body-response-on-determinant.md) on top of it, worth 0.002 to 0.010 per site. We have 42 open entries, on 39 cells.
 - **Carry, don't retrain.** The response fitted on 6x16 moves to wider cells with one fitted number ([log](log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md)), and the tables move to a new U by a straight line: 97% of the trained gain at U = 6 and 99.7% at U = 12, but only 82% at U = 20 ([log](log/2026-12-24-X-hubbard-terms-and-u-rule-CLAUDE.md)).
 - **Match the order to the coupling.** At 1/6 holes and U = 4 or 2 the stripe is the wrong order: a state without stripes is lower ([log](log/2026-12-24-X-hubbard-12x12-sixth-holes-low-u-CLAUDE.md)). At U = 6 both are level before the response, and the state without stripes is lower with it. Always compare after the response.
 - **d-wave pairs add little:** 0.0003 on 6x16 and 0.0005 on 6x12 for the stripe ([log](log/2026-12-24-X-hubbard-pairing-term-CLAUDE.md)). They help on 8x8 and in half-filled stripes with t' = -0.2.
-- **Don't add amplitude factors, spin-order sums or Lanczos steps** to these states. Each was tried and gave nothing, or can't be scored in time. Averaging over lattice shifts gains up to 0.002 on 8x8 and fades with size ([log](log/2026-12-24-X-hubbard-lattice-averaging-CLAUDE.md)).
+- **Distinguish a lower energy from affordable scoring.** The eight-position sum in #225 gained 0.000698 per site. Older diagonal and Lanczos tests were inconclusive, unsuccessful or too costly to score. Averaging over lattice shifts gains up to 0.002 on 8x8 and fades with size ([log](log/2026-12-24-X-hubbard-lattice-averaging-CLAUDE.md)).
 - **Weakest evidence: U = 12.** Those 20 entries rest on our own sampling alone.
 
 ## Our states, cell by cell
@@ -19,8 +23,8 @@ Everything here is the square-lattice Hubbard model with t = 1, U = 8, no t' and
 
 | Cell | Electrons | To beat | Ours | Entry | Verifier runs by us | Log |
 |---|---|---:|---:|---|---|---|
-| 6x16 | 42+42 | -0.757810(28) | **-0.759349(26)** | [#225](https://github.com/quantum-many-body-leaderboard/open-problems/pull/225) | two full runs | [log](log/2026-12-23-N-04-CLAUDE.md) |
-| 6x16, summed over stripe shifts | 42+42 | -0.757810(28) | **-0.760047(24)** | update of #225, not live yet | two full runs | [log](log/2026-12-25-X-hubbard-stripe-shift-sum-CLAUDE.md) |
+| 6x16, previous single stripe | 42+42 | -0.757810(28) | -0.759349(26) | superseded in #225 | two full runs | [log](log/2026-12-23-N-04-CLAUDE.md) |
+| 6x16, summed over stripe shifts | 42+42 | -0.757810(28) | **-0.760047(24)** | [#225](https://github.com/quantum-many-body-leaderboard/open-problems/pull/225) | two full runs | [log](log/2026-12-25-X-hubbard-stripe-shift-sum-CLAUDE.md) |
 | 6x32 | 84+84 | -0.7483 | **-0.758635(20)** | [#287](https://github.com/quantum-many-body-leaderboard/open-problems/pull/287) | two full runs | [log](log/2026-12-24-X-hubbard-response-6x32-CLAUDE.md) |
 | 6x48 | 126+126 | -0.749102(38) | **-0.758245(18)** | [#399](https://github.com/quantum-many-body-leaderboard/open-problems/pull/399) | two full runs | [log](log/2026-12-24-X-hubbard-response-6x48-CLAUDE.md) |
 | 6x64 | 168+168 | -0.7482 | **-0.757965(22)** | not entered yet, our open one is [#180](https://github.com/quantum-many-body-leaderboard/open-problems/pull/180) at -0.754192(73) | one full run, and two of our own sampler | [log](log/2026-12-25-X-hubbard-response-6x64-CLAUDE.md) |

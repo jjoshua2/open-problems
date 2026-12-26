@@ -748,7 +748,7 @@ Hubbard/rectangular-4x24_96_P_40_4,Hubbard,progress,True,-1.07872,3e-05,-1.08319
 Hubbard/rectangular-4x8_32_P_14_8,Hubbard,untouched,True,-0.768337,2e-06,,,,,,,,
 Hubbard/rectangular-4x8_32_PO_14_8,Hubbard,untouched,True,-0.736390625,,,,,,,,,
 Hubbard/rectangular-6x16_96_O_42_8,Hubbard,untouched,True,-0.70307,,,,,,,,,
-Hubbard/rectangular-6x16_96_P_42_8,Hubbard,passed,True,-0.757810480178125,2.7515466018333335e-05,-0.759349,2.6e-05,0.203,True,passed,225,log/2026-12-23-N-04-CLAUDE.md,scidis
+Hubbard/rectangular-6x16_96_P_42_8,Hubbard,passed,True,-0.757810480178125,2.7515466018333335e-05,-0.760047,2.4e-05,0.2951,True,passed,225,log/2026-12-25-X-hubbard-stripe-shift-sum-CLAUDE.md,scidis
 Hubbard/rectangular-6x32_192_P_84_8,Hubbard,passed,True,-0.7483,,-0.758635,2e-05,1.381,True,passed,287,entry text of #287,
 Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1,Hubbard,entered,True,-0.6205999999999999,,-0.630167,0.000163,1.542,True,sampling,383,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md,
 Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2,Hubbard,entered,True,-0.6187,,-0.630562,0.000194,1.917,True,sampling,382,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md,

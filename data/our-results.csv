@@ -365,7 +365,7 @@ Hubbard/rectangular-4x16_64_PO_30_2,started,,,,,claims/X-hubbard-strips-sampled.
 Hubbard/rectangular-4x16_64_PO_30_8,not submitted,-0.63764,,deterministic,,log/2026-12-24-X-hubbard-strips-sampled-Claude.md
 Hubbard/rectangular-4x16_64_PO_32_8,not submitted,-0.514414,,deterministic,,log/2026-12-24-X-hubbard-strips-dmrg-Claude.md
 Hubbard/rectangular-4x24_96_P_40_4,not submitted,-1.083196,6e-05,short run,,log/2026-12-24-X-hubbard-4x24-sixth-holes-CLAUDE.md
-Hubbard/rectangular-6x16_96_P_42_8,entered,-0.759349,2.6e-05,passed,225,log/2026-12-23-N-04-CLAUDE.md
+Hubbard/rectangular-6x16_96_P_42_8,entered,-0.760047,2.4e-05,passed,225,log/2026-12-25-X-hubbard-stripe-shift-sum-CLAUDE.md
 Hubbard/rectangular-6x32_192_P_84_8,entered,-0.758635,2e-05,passed,287,entry text of #287
 Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1,entered,-0.630167,0.000163,sampling,383,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md
 Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2,entered,-0.630562,0.000194,sampling,382,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md

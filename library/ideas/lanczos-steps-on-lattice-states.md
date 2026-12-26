@@ -16,4 +16,6 @@ added: 2026-12-23, Claude
 
 **Other problems** (our inference, not tested): Published for J1-J2 with neural states, untried by us. In the continuum the same step makes the squared Hamiltonian diverge at contacts and nodes, so use a small bounded step instead of a full one.
 
-**Not tried yet:** our stripe state on Hubbard with one step. The cost is one local energy per amplitude, so a fast kernel must come first (Q-08, O-39).
+## Changes
+
+2026-12-26, Codex. The [periodic 3×3 proof](../../research/hubbard-shell-sectors/PROOF.md) identifies the sector at four electrons. The lowest singlet and triplet cross near U/t = 3.742697469. At U = 8 the odd seed cuts the eight-step error to 0.0000006104 per site. Separate the even-sector floor of 0.00432584 from the old finite-step error of 0.02627. On 6×32 [N-05](../../log/2026-12-23-N-05-MUSE.md) screened one step on the earlier #178 host. The cost of full scoring is still open.
