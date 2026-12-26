@@ -1,0 +1,92 @@
+[
+ {
+  "instance": "Heisenberg/square_64_P",
+  "energy": -172.416,
+  "method": "vmc",
+  "detail": "",
+  "exact": -172.4134528,
+  "violation_mha": 2.5472000000092976,
+  "sigma": 0,
+  "sigma_exact": 5.12e-06
+ },
+ {
+  "instance": "Heisenberg/square_36_O",
+  "energy": -86.90904,
+  "method": "vmc",
+  "detail": "dc = 20, gradient optimization after simple update",
+  "exact": -86.907192,
+  "violation_mha": 1.8480000000096197,
+  "sigma": 0.000144,
+  "sigma_exact": 2.4e-05
+ },
+ {
+  "instance": "QDot2D/harmonic_2_O_1_1_w1",
+  "energy": 2.99936,
+  "method": "vmc",
+  "detail": "pad\u00e9-jastrow factor",
+  "exact": 3,
+  "violation_mha": 0.640000000000196,
+  "sigma": 1e-05,
+  "sigma_exact": 0
+ },
+ {
+  "instance": "QDot2D/harmonic_2_O_1_1_w1",
+  "energy": 2.999587,
+  "method": "vmc",
+  "detail": "gaussian-binary rbm \u00d7 pad\u00e9-jastrow \u00d7 slater determinant, 12 ",
+  "exact": 3,
+  "violation_mha": 0.4129999999999967,
+  "sigma": 5e-06,
+  "sigma_exact": 0
+ },
+ {
+  "instance": "TFIsing/chain_10_P_1",
+  "energy": -12.785231,
+  "method": "vmc",
+  "detail": "\u03b1 = 1",
+  "exact": -12.784906442999322,
+  "violation_mha": 0.3245570006775722,
+  "sigma": 4.8e-05,
+  "sigma_exact": 0
+ },
+ {
+  "instance": "TFIsing/chain_10_O_1",
+  "energy": -12.381718,
+  "method": "vmc",
+  "detail": "\u03b1 = 1",
+  "exact": -12.381489999654734,
+  "violation_mha": 0.22800034526504476,
+  "sigma": 2.2e-05,
+  "sigma_exact": 0
+ },
+ {
+  "instance": "QDot2D/harmonic_2_O_1_1_w0.5",
+  "energy": 1.659637,
+  "method": "vmc",
+  "detail": "gaussian-binary rbm \u00d7 pad\u00e9-jastrow \u00d7 slater determinant, 6 h",
+  "exact": 1.659772,
+  "violation_mha": 0.13499999999999623,
+  "sigma": 6e-06,
+  "sigma_exact": 0
+ },
+ {
+  "instance": "TFIsing/chain_10_O_1",
+  "energy": -12.381549,
+  "method": "vmc",
+  "detail": "iterative retraining from a cold start",
+  "exact": -12.381489999654734,
+  "violation_mha": 0.0590003452654031,
+  "sigma": 7e-06,
+  "sigma_exact": 0
+ },
+ {
+  "instance": "Hubbard/square_16_P_5_2.1544",
+  "energy": -21.2122722,
+  "method": "dmrg",
+  "detail": "",
+  "exact": -21.21223577699911,
+  "violation_mha": 0.03642300089268247,
+  "sigma": 0,
+  "sigma_exact": 0
+ }
+]
