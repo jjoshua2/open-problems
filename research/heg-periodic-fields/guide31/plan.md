@@ -1,0 +1,13 @@
+# X-heg-guide31 protocol, 2026-12-26 03:29 UTC
+
+Frozen comparison, fully polarized triangular 128, rs 31, D models from 8802d3624. No parameter selection on new measurements. Generate two independent repeats (3,4), each 12 chains and 8192 retained draws per chain per final twist (10 and 11) per phase. Aim for a third (5) if the measured wall cost permits completion, independent of outcomes. Use full repeats only for the headline gap. Keep partial jobs and failed attempts. Use the c=3N kinetic guide for the fluid. Independently sample pinned crystal configurations with jittered HMC and project signed translations using the bounded joint proposal. Keep the conventional projection on the same draws as a check. Include a secondary test of the frozen Smooth density changes on both partners.
+
+Negative gaps favor fluid. Equal weights per twist and repeat. Use independent chain jackknife errors for ratios, inspect lag, block sizes through at least 1024 draws, start and time splits, and kinetic residuals. Do not declare a sign unless the new batch signs agree, both pooled twist signs agree, both chain and block tests exceed three SE and diagnostics support the inference. Show disagreement with previous estimates. Keep old direct and guided results separate. The old 128/31 guided comparison reused crystal data. These are finite variational contrasts.
+
+Other exploratory steps can use the earlier banks to develop density regularization. Name training, selection and holdout sets before applying to fresh samples. Do not fold the fresh confirmation into a force solve.
+
+### Stopping and transfer rules, before any fresh measurements returned
+
+After batches 3 and 4, launch 5 only if the time to 06:27 UTC minus 15 minutes exceeds 1.10 times the average cost of the first two batches. This leaves time for analysis. If 5 cannot fit, spend the balance on controls and amplitude tests. No adaptive signs or errors in this rule.
+
+Freeze a density-transfer candidate before the tests. Let S(r) be the existing Smooth Fourier coefficients, normalized by dividing by sqrt(r). At 31 use weights (4,2,1)/7 on 30,32,33 for a leave-31-out prediction. Compare the linear least-squares smoother (4,3,2,1)/10 on 30 through 33. Restore sqrt(31), keep all D31 non-Fourier parameters. Both rules leave a linear dependence of S on r exact. Primary amplitude comparison is the smoother against Smooth. The leave-out vector tests transfer of just the Fourier part. All rules use the same coefficient weights for both phases. Test on old U,V and on fresh batches 3 and 4 with signed integration by parts. The paired estimates can guide independent direct tests.
