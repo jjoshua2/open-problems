@@ -1,1 +1,2 @@
 RESULT Hchain/chain_10_O_R1.2_ccpvdz D=100 E=-5.02338233 E/N=-0.502338233 dw=3.88e-06 511s peakRSS_MB=726
+RESULT Hchain/chain_10_O_R1.2_ccpvdz D=180 E=-5.02641978 E/N=-0.502641978 dw=8.02e-07 439s peakRSS_MB=1183

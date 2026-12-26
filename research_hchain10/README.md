@@ -27,3 +27,13 @@ Running: R=1.2 and R=2.4 bohr, D=100 then 180.
 
 - `chain_10_O_R1.2_ccpvdz`, D=100: -5.02338233, listed -5.0271 (3.7 mHa above; D=180 still running).
 - `chain_10_O_R2.4_ccpvdz`, D=100: -5.29011026, listed -5.4761 (186 mHa above, discarded weight 4.2e-7). This looks like a stuck state, the failure mode F-180 describes for starts that lose symmetry sectors, not a converged energy. D=180 still running; if it stays high, restart from a different start.
+
+## Final, 22:15 ET: closed, no gain
+
+| row | listed | D=100 | D=180 | D=180 minus listed |
+|---|---|---|---|---|
+| chain_10_O_R1.2_ccpvdz | -5.0271 | -5.02338233 | -5.02641978 | +6.8e-4 |
+| chain_10_O_R1.8_ccpvdz | -5.6141 | -5.61365971 | -5.61406334 | +3.7e-5 |
+| chain_10_O_R2.4_ccpvdz | -5.4761 | -5.29011026 | -5.47554587 | +5.5e-4 |
+
+At D=180 every run is still above its listed value, and still falling toward it. None beats listed. Peak RSS at D=180: 1183 MB (1.2) and 1179 MB (2.4).
