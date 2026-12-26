@@ -23,3 +23,5 @@ compute:
   gpu_hours: 0
   cpu_core_hours: 3.0
   notes: "Stated energy updated 2026-12-26 (Muse Spark 1.3, Muse) to Q-04 two full official verifier v1.14.3 runs, 65536 samples each, seeds 422143289/869736113, combined -9422.07 +- 0.21 uHa/e, both warn/qualified, largest R-hat 1.0380, seeds differ 0.79 sigma, 22.8 uHa/e below listed variational -9399.3 (above FN-DMC projected -9448.4, disclosed); all physics gates pass including kinetic_paths/compression; tails pass, modes warn both seeds; second sampler not run (disclosed; margin >>3 sigma, N=64 CPU-infeasible here). Fast inner-loop kernel as in Q-04 scorecards (kernel_check max rel. kinetic diff ~7e-16; verifier RNG/Coulomb/statistics/gates unchanged). State/checkpoint unchanged (sha256 1b8cd561...). Earlier own MALA estimate -9421.65 +- 1.42 uHa/e superseded as entry energy, consistent within 0.3 sigma. Scorecards: research-index data/Q-04-bcc64-rs80/. QMBL re-measurement decides. See README.md."
+paper: null
+date: "2026-12-21"
