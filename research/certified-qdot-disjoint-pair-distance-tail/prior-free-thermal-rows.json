@@ -1,0 +1,321 @@
+[
+  {
+    "A": 3,
+    "Hardy_only_lower": "178730141233/500000000000",
+    "best_single_lower": "21659663959/50000000000",
+    "collective_event": [
+      "435908820103/1000000000000",
+      "878649160473/1000000000000"
+    ],
+    "covariance": [
+      "-369937927/4000000000",
+      "-66769579549/1000000000000"
+    ],
+    "ell_min": 1,
+    "enhanced_gap_lower": "25130783577/1000000000000",
+    "free_covariance_lower": "-10409698993/250000000000",
+    "free_event": [
+      "702359149173/1000000000000",
+      "352524129117/500000000000"
+    ],
+    "free_event_exceeded": false,
+    "free_event_lower_exceeds_actual_upper": false,
+    "free_exc_upper": "1344554529857/1000000000000000",
+    "free_ground_degeneracy": 2,
+    "id": "QDot2D/harmonic_3_O_2_1_w4",
+    "joint_tangent": "757/1000",
+    "pure_C_lower": "178497322929/1000000000000",
+    "strict_enhanced": true,
+    "z": "8"
+  },
+  {
+    "A": 3,
+    "Hardy_only_lower": "404356211769/1000000000000",
+    "best_single_lower": "28391837137/62500000000",
+    "collective_event": [
+      "46077183603/100000000000",
+      "863936171119/1000000000000"
+    ],
+    "covariance": [
+      "-82885949767/1000000000000",
+      "-2088296563/31250000000"
+    ],
+    "ell_min": 1,
+    "enhanced_gap_lower": "25158832727/1000000000000",
+    "free_covariance_lower": "-41666657289/1000000000000",
+    "free_event": [
+      "351851626781/500000000000",
+      "140740830769/200000000000"
+    ],
+    "free_event_exceeded": false,
+    "free_event_lower_exceeds_actual_upper": false,
+    "free_exc_upper": "450141003/1000000000000000",
+    "free_ground_degeneracy": 2,
+    "id": "QDot2D/harmonic_3_O_2_1_w4",
+    "joint_tangent": "393/500",
+    "pure_C_lower": "167431627433/500000000000",
+    "strict_enhanced": true,
+    "z": "16"
+  },
+  {
+    "A": 3,
+    "Hardy_only_lower": "423108938573/1000000000000",
+    "best_single_lower": "11573218677/25000000000",
+    "collective_event": [
+      "471489529573/1000000000000",
+      "214364321699/250000000000"
+    ],
+    "covariance": [
+      "-197523663/2500000000",
+      "-66825508749/1000000000000"
+    ],
+    "ell_min": 1,
+    "enhanced_gap_lower": "25158842083/1000000000000",
+    "free_covariance_lower": "-41666666667/1000000000000",
+    "free_event": [
+      "703703703703/1000000000000",
+      "87962962963/125000000000"
+    ],
+    "free_event_exceeded": false,
+    "free_event_lower_exceeds_actual_upper": false,
+    "free_exc_upper": "51/1000000000000000",
+    "free_ground_degeneracy": 2,
+    "id": "QDot2D/harmonic_3_O_2_1_w4",
+    "joint_tangent": "799/1000",
+    "pure_C_lower": "79459903507/200000000000",
+    "strict_enhanced": true,
+    "z": "32"
+  },
+  {
+    "A": 3,
+    "Hardy_only_lower": "107903010349/250000000000",
+    "best_single_lower": "9338030589/20000000000",
+    "collective_event": [
+      "476507446049/1000000000000",
+      "854425722129/1000000000000"
+    ],
+    "covariance": [
+      "-1545114703/20000000000",
+      "-66825508749/1000000000000"
+    ],
+    "ell_min": 1,
+    "enhanced_gap_lower": "25158842083/1000000000000",
+    "free_covariance_lower": "-41666666667/1000000000000",
+    "free_event": [
+      "703703703703/1000000000000",
+      "87962962963/125000000000"
+    ],
+    "free_event_exceeded": false,
+    "free_event_lower_exceeds_actual_upper": false,
+    "free_exc_upper": "1/1000000000000000",
+    "free_ground_degeneracy": 2,
+    "id": "QDot2D/harmonic_3_O_2_1_w4",
+    "joint_tangent": "161/200",
+    "pure_C_lower": "85099301117/200000000000",
+    "strict_enhanced": true,
+    "z": "64"
+  },
+  {
+    "A": 9,
+    "Hardy_only_lower": "182387737333/250000000000",
+    "best_single_lower": "182387737333/250000000000",
+    "collective_event": [
+      "182387737333/250000000000",
+      "434219090413/500000000000"
+    ],
+    "covariance": [
+      "-4287369/2500000000",
+      "-1523240259/1000000000000"
+    ],
+    "ell_min": 4,
+    "enhanced_gap_lower": "37980513/200000000000",
+    "free_covariance_lower": "-666668847/500000000000",
+    "free_event": [
+      "100269164773/125000000000",
+      "810233282881/1000000000000"
+    ],
+    "free_event_exceeded": false,
+    "free_event_lower_exceeds_actual_upper": false,
+    "free_exc_upper": "807996469587/200000000000000",
+    "free_ground_degeneracy": 1,
+    "id": "QDot2D/harmonic_6_O_3_3_w100",
+    "joint_tangent": "1",
+    "pure_C_lower": "5138750171/25000000000",
+    "strict_enhanced": true,
+    "z": "8"
+  },
+  {
+    "A": 9,
+    "Hardy_only_lower": "737195831/1000000000",
+    "best_single_lower": "737195831/1000000000",
+    "collective_event": [
+      "737195831/1000000000",
+      "215467951861/250000000000"
+    ],
+    "covariance": [
+      "-163262219/100000000000",
+      "-1524358469/1000000000000"
+    ],
+    "ell_min": 4,
+    "enhanced_gap_lower": "11939071/62500000000",
+    "free_covariance_lower": "-666666667/500000000000",
+    "free_event": [
+      "201547987527/250000000000",
+      "201548662739/250000000000"
+    ],
+    "free_event_exceeded": false,
+    "free_event_lower_exceeds_actual_upper": false,
+    "free_exc_upper": "675211859/500000000000000",
+    "free_ground_degeneracy": 1,
+    "id": "QDot2D/harmonic_6_O_3_3_w100",
+    "joint_tangent": "1",
+    "pure_C_lower": "383820028009/1000000000000",
+    "strict_enhanced": true,
+    "z": "16"
+  },
+  {
+    "A": 9,
+    "Hardy_only_lower": "29590960139/40000000000",
+    "best_single_lower": "29590960139/40000000000",
+    "collective_event": [
+      "29590960139/40000000000",
+      "859464518961/1000000000000"
+    ],
+    "covariance": [
+      "-40095637/25000000000",
+      "-1524358839/1000000000000"
+    ],
+    "ell_min": 4,
+    "enhanced_gap_lower": "95512753/500000000000",
+    "free_covariance_lower": "-666666667/500000000000",
+    "free_event": [
+      "201548325133/250000000000",
+      "806193300533/1000000000000"
+    ],
+    "free_event_exceeded": false,
+    "free_event_lower_exceeds_actual_upper": false,
+    "free_exc_upper": "19/125000000000000",
+    "free_ground_degeneracy": 1,
+    "id": "QDot2D/harmonic_6_O_3_3_w100",
+    "joint_tangent": "1",
+    "pure_C_lower": "445200658357/1000000000000",
+    "strict_enhanced": true,
+    "z": "32"
+  },
+  {
+    "A": 9,
+    "Hardy_only_lower": "92609199721/125000000000",
+    "best_single_lower": "92609199721/125000000000",
+    "collective_event": [
+      "92609199721/125000000000",
+      "429212699693/500000000000"
+    ],
+    "covariance": [
+      "-39788687/25000000000",
+      "-1524358839/1000000000000"
+    ],
+    "ell_min": 4,
+    "enhanced_gap_lower": "95512753/500000000000",
+    "free_covariance_lower": "-666666667/500000000000",
+    "free_event": [
+      "201548325133/250000000000",
+      "806193300533/1000000000000"
+    ],
+    "free_event_exceeded": false,
+    "free_event_lower_exceeds_actual_upper": false,
+    "free_exc_upper": "1/1000000000000000",
+    "free_ground_degeneracy": 1,
+    "id": "QDot2D/harmonic_6_O_3_3_w100",
+    "joint_tangent": "1",
+    "pure_C_lower": "471362864687/1000000000000",
+    "strict_enhanced": true,
+    "z": "64"
+  },
+  {
+    "A": 9,
+    "Hardy_only_lower": "2732403577/500000000000",
+    "best_single_lower": "745493119741/1000000000000",
+    "collective_event": [
+      "745493119741/1000000000000",
+      "499998674597/500000000000"
+    ],
+    "covariance": [
+      "-197344154233413/1000000000000",
+      "-31264486787433/250000000000"
+    ],
+    "ell_min": 4,
+    "enhanced_gap_lower": "55862306908197/500000000000",
+    "free_covariance_lower": "-13333333333339/1000000000000",
+    "free_event": [
+      "201547987527/250000000000",
+      "201548662739/250000000000"
+    ],
+    "free_event_exceeded": false,
+    "free_event_lower_exceeds_actual_upper": false,
+    "free_exc_upper": "675211859/500000000000000",
+    "free_ground_degeneracy": 1,
+    "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+    "joint_tangent": "single",
+    "pure_C_lower": "745493119741/1000000000000",
+    "strict_enhanced": true,
+    "z": "16"
+  },
+  {
+    "A": 9,
+    "Hardy_only_lower": "72535665221/250000000000",
+    "best_single_lower": "194535505571/250000000000",
+    "collective_event": [
+      "194535505571/250000000000",
+      "249996784307/250000000000"
+    ],
+    "covariance": [
+      "-2137744428049/12500000000",
+      "-125057950900899/1000000000000"
+    ],
+    "ell_min": 4,
+    "enhanced_gap_lower": "55862308783783/500000000000",
+    "free_covariance_lower": "-6666666666667/500000000000",
+    "free_event": [
+      "201548325133/250000000000",
+      "806193300533/1000000000000"
+    ],
+    "free_event_exceeded": false,
+    "free_event_lower_exceeds_actual_upper": false,
+    "free_exc_upper": "19/125000000000000",
+    "free_ground_degeneracy": 1,
+    "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+    "joint_tangent": "single",
+    "pure_C_lower": "194535505571/250000000000",
+    "strict_enhanced": true,
+    "z": "32"
+  },
+  {
+    "A": 9,
+    "Hardy_only_lower": "375501688977/1000000000000",
+    "best_single_lower": "787702557963/1000000000000",
+    "collective_event": [
+      "787702557963/1000000000000",
+      "999979611991/1000000000000"
+    ],
+    "covariance": [
+      "-816713632961/5000000000",
+      "-125057950900899/1000000000000"
+    ],
+    "ell_min": 4,
+    "enhanced_gap_lower": "55862308783783/500000000000",
+    "free_covariance_lower": "-6666666666667/500000000000",
+    "free_event": [
+      "201548325133/250000000000",
+      "806193300533/1000000000000"
+    ],
+    "free_event_exceeded": false,
+    "free_event_lower_exceeds_actual_upper": false,
+    "free_exc_upper": "1/1000000000000000",
+    "free_ground_degeneracy": 1,
+    "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+    "joint_tangent": "single",
+    "pure_C_lower": "787702557963/1000000000000",
+    "strict_enhanced": true,
+    "z": "64"
+  }
+]
