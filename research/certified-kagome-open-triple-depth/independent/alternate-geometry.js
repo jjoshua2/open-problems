@@ -1,0 +1,15 @@
+function geoAudit(L){
+const V=3*L*L,id=(x,y,a)=>3*(((x+L)%L)*L+(y+L)%L)+a,loc=s=>{let v=Math.floor(s/3),x=Math.floor(v/L),y=v%L;return [Math.floor(x/2),Math.floor(y/3),3*((x%2)*3+y%3)+s%3]},adj=Array.from({length:V},()=>new Set),edge=new Map,tri=new Set,inc=Array(V).fill(0);
+for(let a=0;a<L;a++)for(let b=0;b<L;b++){let T=[[id(a,b,0),id(a,b,1),id(a,b,2)],[id(a,b,0),id(a-1,b,1),id(a,b-1,2)]];for(let t of T){let key=t.slice().sort((x,y)=>x-y).join(",");if(tri.has(key))throw Error("duplicate triangle");tri.add(key);for(let i=0;i<3;i++){inc[t[i]]++;let j=t[(i+1)%3],u=t[i],k=[u,j].sort((a,b)=>a-b).join(",");if(edge.has(k))throw Error("bond double count");edge.set(k,[u,j]);adj[u].add(j);adj[j].add(u)}}}
+if(!adj.every(x=>x.size===4)||!inc.every(x=>x===2)||edge.size!==2*V)throw Error("degree/cover");
+let bases=new Map,seams=new Map,groups=new Map,counts={internal:0,selected:0,outer:0,closing:0};function add(m,k,val){if(!m.has(k))m.set(k,[]);m.get(k).push(val)}for(let v=0;v<V;v++){let [x,y,i]=loc(v);add(groups,Math.floor(x/3)+","+y,i)}
+for(let [u,v]of edge.values()){let [x,y,i]=loc(u),[z,w,j]=loc(v);if(x===z&&y===w){counts.internal++;add(bases,x+","+y,[i,j].sort((a,b)=>a-b).join(","));continue}
+if(y!==w||Math.floor(x/3)!==Math.floor(z/3)){counts.outer++;continue}
+if(x>z){[x,z]=[z,x];[i,j]=[j,i]}if(z===x+2){counts.closing++;continue}if(z!==x+1)throw Error("seam");counts.selected++;add(seams,x+","+y,[i,j].join(","))}
+let tile=[...bases.values()][0].sort(),seam=[...seams.values()][0].sort();if(![...bases.values()].every(a=>a.sort().join(";")===tile.join(";"))||![...seams.values()].every(a=>a.sort().join(";")===seam.join(";"))||![...groups.values()].every(a=>a.length===54))throw Error("local blocks");
+let perms=n=>n===0?[[]]:perms(n-1).flatMap(p=>Array.from({length:n},(_,i)=>p.slice(0,i).concat(n-1,p.slice(i)))),p=Array.from({length:6},(_,n)=>perms(n));
+function code(a){let best=Infinity;for(let v of p[a.length]){let n=0;for(let i=0;i<v.length;i++)for(let j=i+1;j<v.length;j++)n=n*2+Number(adj[a[v[i]]].has(a[v[j]]));best=Math.min(best,n)}return best}
+let sets=[new Map([[String(0),[0]]]),new Map([[String(1),[1]]]),new Map([[String(2),[2]]])],out=[];
+for(let size=1;size<=5;size++){let cnt=sets.map(x=>x.size),all=new Map;for(let s of sets)for(let [k,v]of s)all.set(k,v);let hist=new Map;for(let a of all.values()){let k=code(a);hist.set(k,(hist.get(k)||0)+1)}out.push({n:size,counts:cnt,rootedMultiplicity:cnt.reduce((a,b)=>a+b),total:all.size,classes:[...hist.entries()].sort((a,b)=>a[0]-b[0])});sets=sets.map(s=>{let t=new Map;for(let a of s.values()){let frontier=new Set;for(let u of a)for(let v of adj[u])frontier.add(v);for(let v of frontier)if(!a.includes(v)){let q=a.concat(v).sort((a,b)=>a-b);t.set(q.join(","),q)}}return t})}
+return {L,N:V,groups:groups.size,...counts,tile,seam,census:{L,N:V,out,triangles:tri.size,bonds:edge.size}}
+}

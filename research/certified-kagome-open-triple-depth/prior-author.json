@@ -1,0 +1,23 @@
+{
+  "scope": "Author exact finite L12 and fixed-rule L24 upper and depth>=6, L18 odd tile nonwin",
+  "prior": "fc9ddf0b02f0db82f61ac8ec4e066077b7f93b40",
+  "files": {
+    "README.md": "a1183b01745958a3e3a75fb0d52d332f24c09218",
+    "geometry.js": "7b2c49c6249dd6fa73c6a2845bc12a4e71127644",
+    "weighted.js": "28f999b0ff97725877f58626d0b55ad7c58e2c55",
+    "contractions.json": "5380344fa53b134d2ba1fe41c47cea9f4a0534c3",
+    "rayleigh.js": "28598a9bc01082164ac0a10a3b8e36a3cbeddb20",
+    "selected.json": "2b2103e2a1bf4d10c2c7ae85ae875d1edc59c806",
+    "equal-retune.json": "2e794f11de16bfc8baa5b1ca7b6e07c6913f99c1",
+    "bracket.js": "7e396fe3875c1e727416d98d806b3a7c64f28554",
+    "bracket.json": "e8dc0c6d346bf50640a370b15a9ec90b0b9014ac",
+    "transfer.js": "13b6861a2bf4cb72e4cc8d8a10356f1635f8d9e7",
+    "transfer-rows.json": "56a81f8ab2f554073e6bfeaadad9369e96911edd",
+    "census.js": "d9cb73fe0817ba2851397e4c424be12b89ccce94",
+    "census-rows.json": "b94cb1f9e3af8f1383940b102c03d97a80b5d72d",
+    "comparators.json": "510725836655ff9708ed2c51aa5e38f05952be10",
+    "kagome-12x12_432_P.json": "88af53288f58104e75e0fefd9e2db9c46bfe332a",
+    "kagome-18x18_972_P.json": "f4120925b69ff3a2347aa9b541c3d213e98953d0",
+    "kagome-24x24_1728_P.json": "761209e2c14a0f34e88ff80a5dcaeb7b677ddec3"
+  }
+}

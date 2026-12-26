@@ -1,0 +1,14 @@
+{
+  "scope": "Independent full PASS long seam finite weighted L12/L24 plus L18 nonwin",
+  "author": "a072ddd7396b9effb96081f5deb84e5841027c15",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "f0a826d4980bffd681e7c2ce59efed7b91ab9ada",
+    "alternate-contraction.js": "fd8f261004b9ee3e035096dca20505ae3155c874",
+    "alternate-contraction-rows.json": "b9acdf9889c7af86c578969bac2e0dee37dda8c7",
+    "alternate-matrix-bracket.js": "b1a898617f1b92e4432c6fd89b82b2c6b2cb33fb",
+    "alternate-matrix-bracket-rows.json": "3de3e5228e3efdd499c0ad58c652f78a0f054ce0",
+    "alternate-geometry.js": "9b1341e1a5c5004a071abafbcff08083702bb41f",
+    "alternate-geometry-rows.json": "1701d388f14623e50a9bf379c2738b1d3e610ed9",
+    "fresh-source-ledger.json": "50ac6b17bd2df001168128fb6c715c8648ce5226"
+  }
+}

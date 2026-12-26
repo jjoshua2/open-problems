@@ -1,0 +1,125 @@
+{
+  "head": "9ee71884bc23abf2317584783cc56c9f20c09b53",
+  "upperSHA": "00ac54e582e319d3e1d05898a3eb39bc6a97b372",
+  "upper": [
+    "| Heisenberg/kagome-6x6_108_P | −41261423021/100000000000 (outward) | −89124673725419/500000000000 raw total (outward) | Exact normalized paired 18-spin 2×3 local strip response on actual L6, 162 internal/18 selected/36 outer bonds, full seam insertion incl nonzero Q1; no restricted minimum. Improves prior finite matching reference −3/8; stronger TDL width4 strip not finite transfer. | Unflagged VMC −.436788(4)/site and DMRG estimates stronger; −.446111111 disputed flagged nonergodic not rigorous. No nominal record. | [Independent exact proof](research/certified-kagome108-paired-strip-depth/independent/INDEPENDENT_AUDIT.md) |",
+    "| Heisenberg/kagome-12x12_432_P | −410184504813/1000000000000 (outward) | −708798824317791/1000000000000 raw total (outward) | Exact six-dimensional paired 18-spin long-seam response, independently verified restricted interval [−.410184505,−.410184504813]/site (within named tensor-product subspace only), 12 pairs, full Q1. Same q scalar controls nonwin for class; better than prior short-seam U−.409005946291. | Nominal VMC/extrapolated −.43652/site stronger, no record. | [Independent exact proof](research/certified-kagome-long-seam-weighted-depth/independent/INDEPENDENT_AUDIT.md) |",
+    "| Heisenberg/kagome-24x24_1728_P | −410184504813/1000000000000 (outward) | −2835195297271166/1000000000000 raw total (outward) | Same fixed q and five response coefficients, no retuning, 48 pairs; independently verified identical long-seam restricted interval only within named product subspace. | Nominal VMC −.428725/site stronger, no record. | [Independent exact proof](research/certified-kagome-long-seam-weighted-depth/independent/INDEPENDENT_AUDIT.md) |"
+  ],
+  "physicalSHA": "85b301f1d47a5ebaad52449e78bbd37882f90e6d",
+  "physical": [
+    "[Proof](research/certified-kagome-long-seam-weighted-depth/README.md), [independent audit](research/certified-kagome-long-seam-weighted-depth/independent/INDEPENDENT_AUDIT.md). Same independently verified 18-spin seed as kagome108, longer x seam five exchange directions and exact six-dimensional pair Gram/H including nonzero offdiagonal Q1. Actual L12 and fixed identical coefficients L24 yield U≤−.410184504813 physical S·S/site; restricted subspace bracket [−.410184505,−.410184504813] not unrestricted floor. Literal triangle incidence and connected graph census on L6/L12/L18/L24 transfer already independently certified arbitrary mixed/disconnected ≤5-producible class floor−.410 to actual finite sizes. Strict gap .000184504813 excludes every finite ground density and full Gibbs for 0<T/J≤.000263578304 by E≤U+NT ln2< U+.7NT. Heldout L18 mixed24 pairs/6 singles U−.409594614472, initial and retuned equal-coefficient controls −.409950947870/−.409952501086 all class nonwins, preserved, no absence inference. Prior L6 stronger physical certificate unchanged. Nominal VMC stronger, no exact depth/phase, TDL, transition or nominal record. RDM author, independent 529."
+  ],
+  "official": [
+    {
+      "L": 6,
+      "N": 108,
+      "path": "data/Heisenberg/kagome-6x6_108_P.json",
+      "pin": "b96827b002e2b240e4c5f6b6a264b0805291d22a",
+      "live": "b96827b002e2b240e4c5f6b6a264b0805291d22a",
+      "params": {},
+      "lattice": "kagome-6x6",
+      "instance_id": "Heisenberg/kagome-6x6_108_P",
+      "match": true,
+      "nominal": [
+        {
+          "energy": -192.72,
+          "method": "VMC",
+          "sigma": null
+        },
+        {
+          "energy": -189.3456,
+          "method": "DMRG",
+          "sigma": 0.1296
+        },
+        {
+          "energy": -188.638848,
+          "method": "VMC",
+          "sigma": 0.002592
+        },
+        {
+          "energy": -188.68032,
+          "method": "VMC",
+          "sigma": 0.00216
+        }
+      ]
+    },
+    {
+      "L": 12,
+      "N": 432,
+      "path": "data/Heisenberg/kagome-12x12_432_P.json",
+      "pin": "88af53288f58104e75e0fefd9e2db9c46bfe332a",
+      "live": "88af53288f58104e75e0fefd9e2db9c46bfe332a",
+      "params": {},
+      "lattice": "kagome-12x12",
+      "instance_id": "Heisenberg/kagome-12x12_432_P",
+      "match": true,
+      "nominal": [
+        {
+          "energy": -740.717568,
+          "method": "VMC",
+          "sigma": 0.001728
+        },
+        {
+          "energy": -747.392832,
+          "method": "VMC",
+          "sigma": 0.001728
+        },
+        {
+          "energy": -754.30656,
+          "method": "VMC",
+          "sigma": 0.06912
+        },
+        {
+          "energy": -740.67264,
+          "method": "VMC",
+          "sigma": 0.03456
+        }
+      ]
+    },
+    {
+      "L": 18,
+      "N": 972,
+      "path": "data/Heisenberg/kagome-18x18_972_P.json",
+      "pin": "f4120925b69ff3a2347aa9b541c3d213e98953d0",
+      "live": "f4120925b69ff3a2347aa9b541c3d213e98953d0",
+      "params": {},
+      "lattice": "kagome-18x18",
+      "instance_id": "Heisenberg/kagome-18x18_972_P",
+      "match": true,
+      "nominal": [
+        {
+          "energy": -1666.929456,
+          "method": "VMC",
+          "sigma": 0.003888
+        }
+      ]
+    },
+    {
+      "L": 24,
+      "N": 1728,
+      "path": "data/Heisenberg/kagome-24x24_1728_P.json",
+      "pin": "761209e2c14a0f34e88ff80a5dcaeb7b677ddec3",
+      "live": "761209e2c14a0f34e88ff80a5dcaeb7b677ddec3",
+      "params": {},
+      "lattice": "kagome-24x24",
+      "instance_id": "Heisenberg/kagome-24x24_1728_P",
+      "match": true,
+      "nominal": [
+        {
+          "energy": -2963.291904,
+          "method": "VMC",
+          "sigma": 0.048384
+        },
+        {
+          "energy": -2963.3472,
+          "method": "VMC",
+          "sigma": 0.06912
+        }
+      ]
+    }
+  ],
+  "priorAuthor": "a072ddd7396b9effb96081f5deb84e5841027c15",
+  "priorPeer": "f532a1c1819bc78c46dc738e314ab5444722bb36",
+  "priorQ": "fc9ddf0b02f0db82f61ac8ec4e066077b7f93b40"
+}

@@ -1,0 +1,15 @@
+{
+  "author": "6672b710e57771778521c8a4d3aaa63d605d8c9c",
+  "status": "independent PASS",
+  "files": {
+    "audit": "ae088817435a925cca01223516387573b23ef029",
+    "altMatrix": "0f1e212fdae22c5c049ae6fb017d4280174b0412",
+    "matrixRows": "15c9163e2c9d3fbd89871175c6be6535203fc0de",
+    "altGeometry": "54201766937aa85e8283c2c3a3c6dc26d6f54f4c",
+    "geoRows": "ba94be71c725b2ce38e9c5954bdf0a699fd6f685",
+    "toy": "3b1b5db439f696377a73501c3b17b9aa095aa9cd",
+    "toyRows": "4d064f48c89bf1a49c35a7253841b8b6204f5b7e",
+    "sources": "6066d5a4c1a1202e6bb5f88afaffeb28b5be9ff8"
+  },
+  "scope": "three actual fixed-coefficient finite upper/depth6 certificates; L6 closure reject; no TDL/phase/nominal"
+}

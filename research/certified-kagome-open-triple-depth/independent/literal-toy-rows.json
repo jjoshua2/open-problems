@@ -1,0 +1,14 @@
+{
+  "norm": 8,
+  "leftRightGram": 0,
+  "cross": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -24
+  ],
+  "closureNonzero": true,
+  "absentSeamSelf": 0
+}

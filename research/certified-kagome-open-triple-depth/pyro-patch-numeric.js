@@ -1,0 +1,7 @@
+function graph(){
+let labels=[[0,0],[1,1],[3,9],[2,5],[2,11],[1,4],[3,6],[0,6]],D=[[0,1,2],[0,1,3],[0,2,3],[1,2,3]],mod=(a,m)=>(a%m+m)%m,tag=x=>6*mod(x[3],2)+mod(x[1]+3*x[2]+x[3],6),inc=new Map;
+for(let i=0;i<8;i++){let [k,l]=labels[i],a=[0,0,0,0];for(let j=0;j<6;j++){let s=mod(Math.floor(l/6)+Math.floor(tag(a)/6),2)*6+mod(l+tag(a),6);let key=s+','+(j%2);if(!inc.has(key))inc.set(key,[]);inc.get(key).push([i,j,a.slice()]);a[D[k][j%3]]+=j%2?-1:1;}}
+let adj=Array.from({length:8},()=>Array(6));for(let p of inc.values()){if(p.length!==2)throw Error('inc');for(let [u,v] of [p,p.slice().reverse()])adj[u[0]][u[1]]=[v[0],v[1],u[2].map((a,j)=>a-v[2][j])];}
+const key=(i,x)=>[i,...x].join(','),neighbors=s=>{let [i,...x]=s.split(',').map(Number);return adj[i].map(([j,l,d],p)=>[key(j,x.map((a,k)=>a+d[k])),p,l])};return {adj,neighbors,key};}
+function patches(){let {neighbors,key}=graph();let result=[];for(let max of [8,12,16,20,24]){let best=null;for(let root=0;root<8;root++)for(let t=0;t<60;t++){let s=new Set([key(root,[0,0,0,0])]);while(s.size<max){let b=new Map;for(let u of s)for(let [v]of neighbors(u))if(!s.has(v))b.set(v,(b.get(v)||0)+1);let vals=[...b],m=Math.max(...vals.map(x=>x[1]));let opt=vals.filter(x=>x[1]===m);let j=(t*7919+s.size*8731+root*27)%opt.length;s.add(opt[j][0]);}let ed=[];for(let u of s)for(let[v,p,q]of neighbors(u))if(s.has(v)&&u<v)ed.push([u,v,p,q]);if(!best||ed.length>best.ed.length)best={s:[...s],ed};}result.push(best);}return result;}
+module.exports={graph,patches};

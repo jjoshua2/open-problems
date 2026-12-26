@@ -1,0 +1,295 @@
+[
+  {
+    "L": 18,
+    "path": "data/Heisenberg/kagome-18x18_972_P.json",
+    "pin": "f4120925b69ff3a2347aa9b541c3d213e98953d0",
+    "live": "f4120925b69ff3a2347aa9b541c3d213e98953d0",
+    "match": true,
+    "model": "Heisenberg",
+    "boundary": "P",
+    "N": 972,
+    "nominal": [
+      {
+        "energy": -1666.929456,
+        "sigma": 0.003888,
+        "method": "VMC"
+      }
+    ]
+  },
+  {
+    "L": 24,
+    "path": "data/Heisenberg/kagome-24x24_1728_P.json",
+    "pin": "761209e2c14a0f34e88ff80a5dcaeb7b677ddec3",
+    "live": "761209e2c14a0f34e88ff80a5dcaeb7b677ddec3",
+    "match": true,
+    "model": "Heisenberg",
+    "boundary": "P",
+    "N": 1728,
+    "nominal": [
+      {
+        "energy": -2963.291904,
+        "sigma": 0.048384,
+        "method": "VMC"
+      },
+      {
+        "energy": -2963.3472,
+        "sigma": 0.06912,
+        "method": "VMC"
+      }
+    ]
+  },
+  {
+    "L": 6,
+    "path": "data/Heisenberg/kagome-6x6_108_P.json",
+    "pin": "b96827b002e2b240e4c5f6b6a264b0805291d22a",
+    "live": "b96827b002e2b240e4c5f6b6a264b0805291d22a",
+    "match": true,
+    "model": "Heisenberg",
+    "boundary": "P",
+    "N": 108,
+    "nominal": [
+      {
+        "energy": -192.72,
+        "sigma": null,
+        "method": "VMC"
+      },
+      {
+        "energy": -189.3456,
+        "sigma": 0.1296,
+        "method": "DMRG"
+      },
+      {
+        "energy": -188.638848,
+        "sigma": 0.002592,
+        "method": "VMC"
+      },
+      {
+        "energy": -188.68032,
+        "sigma": 0.00216,
+        "method": "VMC"
+      },
+      {
+        "energy": -185.8464,
+        "sigma": 0.0432,
+        "method": "VMC"
+      },
+      {
+        "energy": -186.3648,
+        "sigma": 0.3024,
+        "method": "VMC"
+      },
+      {
+        "energy": -183.168,
+        "sigma": 3.888,
+        "method": "VMC"
+      },
+      {
+        "energy": -185.227128,
+        "sigma": 0.0001728,
+        "method": "VMC"
+      },
+      {
+        "energy": -187.5325824,
+        "sigma": 0.000216,
+        "method": "VMC"
+      },
+      {
+        "energy": -188.259984,
+        "sigma": 0.001296,
+        "method": "VMC"
+      },
+      {
+        "energy": -186.411024,
+        "sigma": 0.000432,
+        "method": "FN-GFMC"
+      },
+      {
+        "energy": -187.843536,
+        "sigma": 0.000864,
+        "method": "FN-GFMC"
+      },
+      {
+        "energy": -188.383104,
+        "sigma": 0.000432,
+        "method": "FN-GFMC"
+      },
+      {
+        "energy": -188.860896,
+        "sigma": 0.003888,
+        "method": "VMC"
+      },
+      {
+        "energy": -188.692416,
+        "sigma": 0.001728,
+        "method": "VMC"
+      },
+      {
+        "energy": -189.85104,
+        "sigma": 0.18576,
+        "method": "VMC"
+      },
+      {
+        "energy": -185.284368,
+        "sigma": 0.000432,
+        "method": "VMC"
+      },
+      {
+        "energy": -186.23952,
+        "sigma": null,
+        "method": "DMRG"
+      },
+      {
+        "energy": -187.1424,
+        "sigma": null,
+        "method": "DMRG"
+      },
+      {
+        "energy": -184.7232,
+        "sigma": 0.1296,
+        "method": "VMC"
+      }
+    ]
+  },
+  {
+    "L": 12,
+    "path": "data/Heisenberg/kagome-12x12_432_P.json",
+    "pin": "88af53288f58104e75e0fefd9e2db9c46bfe332a",
+    "live": "88af53288f58104e75e0fefd9e2db9c46bfe332a",
+    "match": true,
+    "model": "Heisenberg",
+    "boundary": "P",
+    "N": 432,
+    "nominal": [
+      {
+        "energy": -740.717568,
+        "sigma": 0.001728,
+        "method": "VMC"
+      },
+      {
+        "energy": -747.392832,
+        "sigma": 0.001728,
+        "method": "VMC"
+      },
+      {
+        "energy": -754.30656,
+        "sigma": 0.06912,
+        "method": "VMC"
+      },
+      {
+        "energy": -740.67264,
+        "sigma": 0.03456,
+        "method": "VMC"
+      },
+      {
+        "energy": -712.21248,
+        "sigma": 0.01728,
+        "method": "VMC"
+      },
+      {
+        "energy": -740.8132992,
+        "sigma": 0.0005184,
+        "method": "VMC"
+      },
+      {
+        "energy": -740.8395648,
+        "sigma": 0.0006912,
+        "method": "VMC"
+      },
+      {
+        "energy": -692.928,
+        "sigma": 0.1728,
+        "method": "VMC"
+      },
+      {
+        "energy": -675.648,
+        "sigma": 0.1728,
+        "method": "VMC"
+      },
+      {
+        "energy": -660.4416,
+        "sigma": 0.1728,
+        "method": "VMC"
+      },
+      {
+        "energy": -712.1088,
+        "sigma": 0.1728,
+        "method": "VMC"
+      },
+      {
+        "energy": -740.34432,
+        "sigma": 0.03456,
+        "method": "VMC"
+      },
+      {
+        "energy": -740.37888,
+        "sigma": 0.03456,
+        "method": "VMC"
+      },
+      {
+        "energy": -740.49984,
+        "sigma": 0.03456,
+        "method": "VMC"
+      },
+      {
+        "energy": -740.82816,
+        "sigma": 0.01728,
+        "method": "VMC"
+      },
+      {
+        "energy": -712.41984,
+        "sigma": 0.01728,
+        "method": "VMC"
+      },
+      {
+        "energy": -712.468224,
+        "sigma": 0.001728,
+        "method": "VMC"
+      },
+      {
+        "energy": -753.084864,
+        "sigma": 0.003456,
+        "method": "VMC"
+      },
+      {
+        "energy": -712.0224,
+        "sigma": 0.03456,
+        "method": "VMC"
+      },
+      {
+        "energy": -711.98784,
+        "sigma": 0.03456,
+        "method": "VMC"
+      },
+      {
+        "energy": -740.6208,
+        "sigma": 0.05184,
+        "method": "VMC"
+      },
+      {
+        "energy": -740.72448,
+        "sigma": 0.03456,
+        "method": "VMC"
+      },
+      {
+        "energy": -740.55168,
+        "sigma": 0.05184,
+        "method": "VMC"
+      },
+      {
+        "energy": -740.29248,
+        "sigma": 0.06912,
+        "method": "VMC"
+      },
+      {
+        "energy": -712.1952,
+        "sigma": 0.03456,
+        "method": "VMC"
+      },
+      {
+        "energy": -663.06816,
+        "sigma": 0.01728,
+        "method": "VMC"
+      }
+    ]
+  }
+]
