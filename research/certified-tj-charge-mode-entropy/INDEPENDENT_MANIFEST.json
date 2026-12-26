@@ -1,0 +1,12 @@
+{
+  "files": {
+    "INDEPENDENT_AUDIT.md": "efa7b4ed6cd256320caa4a3e27699d3bc659ebb9",
+    "alternate.py": "513a05982717b1e20e0250cdaf696e7914db3be1",
+    "alternate.log": "e5ee9fba88a11883d47c5848e535ff419c21c0cd",
+    "cold.log": "c1c5e5d5de6246a943fc92ce3c773e0e1ae86d36",
+    "SHA256SUMS": "04e0f6770526b052730bad8b64b310c4e7cd92fa"
+  },
+  "author": "2222f561c0f0e35e703dd463d26abb4392743083",
+  "prior_independent": "f9dabb1a5aaff12a081dc557829d9a7402a30bb8",
+  "scope": "independent charge-mode thermal entropy audit PASS"
+}

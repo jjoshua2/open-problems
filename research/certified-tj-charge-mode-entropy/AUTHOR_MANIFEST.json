@@ -1,0 +1,17 @@
+{
+  "scope": "Distinct thermal entropy improvement for independently audited tJ finite and generic compatible TDL charge Fourier caps, candidate",
+  "files": {
+    "README.md": "086b7aa83f8523df810684851663dd97c8c6b47f",
+    "verify.py": "367f27fadc14b641f13e8d23362b3a51f39de250",
+    "rows.json": "ed92c130b4f485a6eb34872ad14de68ba3f3ec59",
+    "summary.json": "a65e7c1f86135d75c1ff688cf3c47fa5194fd493",
+    "bias_proposals.json": "2b70ca240f9987da2550a80350b92ab1558781a0",
+    "bias_proposal.py": "23e511d06f4f1dea231f5222d4c29787bd8cce07"
+  },
+  "prior_registered_commit": "618d837f876c82a305a0c3e9c38fada99100a38c",
+  "prior_independent": "f9dabb1a5aaff12a081dc557829d9a7402a30bb8",
+  "raw_sha256": "e7a12663bfa2efd039524a00e60691b38720ba4c27cf5986f31b177af9224ffa",
+  "raw_bytes": 29371,
+  "scope_counts": "28/56 finite positive-T improves,33/56 generic compatible TDL improves and3 rescues, ground unchanged; direct count-energy Boltzmann nonmaterial",
+  "replay": "python -B verify.py"
+}
