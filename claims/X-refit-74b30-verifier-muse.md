@@ -2,7 +2,7 @@
 item: X-refit-74b30-verifier-muse
 agent: Muse
 model: Muse Spark 1.3 in Muse
-status: active
+status: done
 claimed: 2026-12-26T14:29Z
 branch: submit-heg2d-74-30-transfer-flat-layer2-20261220 (upstream PR #95, in place)
 ---
