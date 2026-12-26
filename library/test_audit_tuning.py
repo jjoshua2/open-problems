@@ -16,6 +16,21 @@ def read(path):
 
 
 class Checkpoints(unittest.TestCase):
+    def test_retained_replay_uses_both_archived_seeds(self):
+        import audit_queue as q
+        def select(name):
+            return [r for r in read(q.HERE / name) if r["pr"] == "39"]
+        full = select("production.csv")
+        steps = select("tuning.csv")
+        self.assertEqual(q.retained_matches(full, "fixed", steps), 2)
+        self.assertEqual(q.retained_matches(full, "old", steps), 0)
+        one = next(r for r in full if r["kernel"] == "fixed")
+        with self.assertRaises(ValueError):
+            q.retained_matches([one, one], "fixed", steps)
+        one["archived_energy"] = "0"
+        with self.assertRaises(ValueError):
+            q.retained_matches(full, "fixed", steps)
+
     def test_queue_preserves_history_and_incomplete_runs(self):
         import audit_queue as q
         rows_by_pr = {r["pr"]: r for r in q.checklist()}
@@ -56,6 +71,21 @@ class Checkpoints(unittest.TestCase):
         self.assertEqual(recheck.checkpoint(40)["category"], "q04-accelerated")
         with self.assertRaises(ValueError):
             recheck.checkpoint(85, q04=True)
+
+    def test_archive_rejects_stale_combination_and_short_warmup(self):
+        import audit_queue as q
+        row = recheck.checkpoint(64)
+        for key, value in (("energy_per_site", 0.), ("n_burn", 1), ("n_chains", 1)):
+            pair = json.loads((q.HERE / "64-pair.json").read_text())
+            self.assertEqual(q.check_attempt(row, pair), "passed")
+            pair["first.json"][key] = value
+            with self.assertRaises(ValueError):
+                q.check_attempt(row, pair)
+        pair = json.loads((q.HERE / "64-pair.json").read_text())
+        for name in ("entry.json", "summary.json"):
+            pair[name]["sigma_per_site"] *= .5
+        with self.assertRaises(ValueError):
+            q.check_attempt(row, pair)
 
 
 @unittest.skipUnless(importlib.util.find_spec("numpy"), "requires numpy")
@@ -98,6 +128,19 @@ class Tuning(unittest.TestCase):
         self.assertEqual(historical_moves(113, 2260), 2300)
         with self.assertRaises(ValueError):
             historical_moves(113, 2300)
+
+    def test_production_match_checks_uncertainty_and_retention(self):
+        from replay_tuning import compare_estimates
+        card = dict(n_chains=128, n_steps=512, n_samples=65536,
+                    energy_per_site=-.015, sigma_per_site=1e-7, variance_total=.002)
+        self.assertTrue(compare_estimates(card, dict(card))["matches"])
+        for field in ("energy_per_site", "variance_total", "sigma_per_site"):
+            result = compare_estimates(card, dict(card, **{field: card[field] + 1e-10}))
+            self.assertFalse(result["matches"])
+        with self.assertRaises(ValueError):
+            compare_estimates(card, dict(card, n_samples=8192))
+        with self.assertRaises(ValueError):
+            compare_estimates(card, dict(card, sigma_per_site=float("nan")))
 
     def test_steps_from_cards(self):
         from audit_tuning import check_step

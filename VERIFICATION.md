@@ -55,7 +55,7 @@ certificates. Keep those experiments on their dedicated branches and cite the ex
 - The first lattice evaluation bounds the number of connected configurations presented
   to NetKet at once on large JAX operators. This can prevent a memory spike even when
   `--chunk-size` already limits wavefunction calls. The [archived runner](library/recheck.py)
-  also accepts `--chunk-size` and uses 8,192 by default for #85.
+  also accepts `--chunk-size` and uses 4,096 by default for #85.
 - If a scoring process exits unexpectedly, inspect `summary.json` for the stage, return code
   and last reported progress. If the whole job stops, keep the plan and logs. Reuse the
   original seeds and a fresh output directory for a technical retry.

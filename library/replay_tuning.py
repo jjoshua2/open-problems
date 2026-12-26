@@ -1,4 +1,4 @@
-"""Replay archived Q-04 tuning under a specific pinned kernel. No energies are measured."""
+"""Reconstruct archived Q-04 first samplers. Only --production runs the retained steps."""
 import argparse
 import hashlib
 import json
@@ -47,7 +47,76 @@ def historical_moves(n, reported):
     return 50 * ((minimum + 49) // 50)
 
 
-def replay(k, cell, card, adaptive=False):
+def compare_estimates(card, observed):
+    """Require a match of both quoted numbers and all retention counts."""
+    keys = ("n_samples", "n_chains", "n_steps")
+    if any(card[k] != observed[k] for k in keys):
+        raise ValueError("Mismatched retained sample count")
+    errors = {}
+    for key in ("energy_per_site", "sigma_per_site", "variance_total"):
+        if not all(math.isfinite(r[key]) for r in (card, observed)):
+            raise ValueError(f"Nonfinite {key}")
+        errors[key] = float(observed[key] - card[key])
+    return dict(retained={key: observed[key] for key in keys}, differences=errors,
+                matches=all(abs(x) <= 1e-12 for x in errors.values()),
+                **{key: observed[key] for key in errors})
+
+
+def production_series(k, inst, cell, card, key, x, la, step, one):
+    """Use a historical kernel for moves and kinetic energy, verifier Ewald and statistics.
+
+    This is a reproduction test. It deliberately emits no scorecard or qualifying gates.
+    """
+    import jax
+    import jax.numpy as jnp
+    from qrec_verify import continuum as ct, measure
+    nc, steps, n = card["n_chains"], card["n_steps"], cell.n
+    if (nc, steps, card["n_samples"], card["budget_samples"]) != (128, 512, 65536, 65536):
+        raise ValueError("Expected a full Q-04 first run")
+    thin = max(n, ct.HEG["thin"])
+    rnd = jax.jit(lambda sub: jax.vmap(one)(jax.random.split(sub, thin)))
+    ewald = ct.Ewald.build(cell.A)
+    check = ct.hamiltonian_gate(cell, ewald)
+    if not check["pass"]:
+        raise ValueError("Ewald check failed")
+    potential = jax.jit(jax.vmap(ewald.energy_fn(n)))
+    batch = 16 if n <= 57 else 4
+    es, logs, changed = [], [], []
+    positions = hashlib.sha256()
+    worst = 0.
+    accepted = 0
+    for i in range(steps):
+        prev = x
+        key, sub = jax.random.split(key)
+        moves, thresholds = rnd(sub)
+        x, la, acc = k.run(x, la, float(step), np.asarray(moves), np.asarray(thresholds), cell.A)
+        accepted += int(acc.sum())
+        positions.update(x.tobytes())
+        changed.append(np.any(x != prev, axis=1))
+        lp, lap, g2 = k.lap(x)
+        np.testing.assert_allclose(lp, la, rtol=0, atol=1e-8, equal_nan=False)
+        worst = max(worst, float(np.max(np.abs(la - lp))))
+        v = np.concatenate([np.asarray(potential(x[j:j + batch])) for j in range(0, nc, batch)])
+        total = v - .5 * (lap + g2)
+        if not np.isfinite(total).all() or not np.isfinite(la).all():
+            raise ValueError("Invalid energy or amplitude")
+        es.append(total)
+        logs.append(la)
+        if (i + 1) % 64 == 0:
+            print(card["seed"], (i + 1) * nc, "samples", flush=True)
+    e = np.stack(es, axis=1)
+    series = dict(e_loc=e, logabs=np.stack(logs, axis=1),
+                  acc=np.stack(changed, axis=1).reshape(nc, -1, 8).mean(2))
+    observed = measure.scorecard(inst, series)
+    result = compare_estimates(card, observed)
+    result.update(thin=thin, hamiltonian=check, positions_step_major_sha256=positions.hexdigest(),
+                  energy_chain_major_sha256=hashlib.sha256(e.tobytes()).hexdigest(),
+                  accepted_moves=accepted, proposed_moves=nc * steps * thin, max_log_difference=worst,
+                  mean_blocks_per_site=(e.reshape(nc, -1, 32).mean(axis=(0, 2)) / n).tolist())
+    return result
+
+
+def replay(k, cell, card, adaptive=False, production=None):
     import jax
     import jax.numpy as jnp
     from qrec_verify import continuum as ct, molecule as mol
@@ -83,10 +152,13 @@ def replay(k, cell, card, adaptive=False):
         hits.append(int(acc.sum()))
         step *= float(np.exp(np.mean(np.asarray(jnp.asarray(acc).mean(0))) - ct.HEG["target_acc"]))
     saved = card["step_bohr"]
-    return dict(seed=card["seed"], start_step=start_step, step_bohr=step, archived_step_bohr=saved,
-                n_burn=50 * len(hits), archived_n_burn=card["n_burn"], accepted_by_chunk=hits,
-                end_position_sha256=hashlib.sha256(x.tobytes()).hexdigest(),
-                matches=len(hits) * 50 == historical and math.isclose(step, saved, rel_tol=1e-12))
+    result = dict(seed=card["seed"], start_step=start_step, step_bohr=step, archived_step_bohr=saved,
+                  n_burn=50 * len(hits), archived_n_burn=card["n_burn"], accepted_by_chunk=hits,
+                  end_position_sha256=hashlib.sha256(x.tobytes()).hexdigest(),
+                  matches=len(hits) * 50 == historical and math.isclose(step, saved, rel_tol=1e-12))
+    if production is not None:
+        result["production"] = production_series(k, production, cell, card, key, x, la, step, one)
+    return result
 
 
 def main():
@@ -96,8 +168,11 @@ def main():
     p.add_argument("--dir", type=Path, required=True)
     p.add_argument("--cache", type=Path, default=Path.home() / ".cache" / "qmbl-rechecks")
     p.add_argument("--old", action="store_true")
-    p.add_argument("--adaptive", action="store_true",
-                   help="Use the newer step-dependent stop for a sensitivity check only")
+    group = p.add_mutually_exclusive_group()
+    group.add_argument("--adaptive", action="store_true",
+                       help="Use the newer step-dependent stop for a sensitivity check only")
+    group.add_argument("--production", action="store_true",
+                       help="Include all retained steps and compare energies, errors and variances")
     a = p.parse_args()
     if not __debug__ or os.environ.get("KDEF") or os.environ.get("KTAG"):
         p.error("Require assertions and default compiler configuration")
@@ -130,9 +205,11 @@ def main():
                   jax=jax.__version__, stopping_rule="adaptive" if a.adaptive else "v1.14.3",
                   trajectories=[])
     for path, card in pair:
-        record = replay(k, cell, card, adaptive=a.adaptive)
+        record = replay(k, cell, card, adaptive=a.adaptive, production=inst if a.production else None)
         record.update(scorecard=str(path.relative_to(recheck.ROOT)), scorecard_sha256=recheck.digest(path))
         result["trajectories"].append(record)
+        if a.production:
+            print("Difference from archive", record["production"]["differences"], flush=True)
         print(a.pr, rev[:8], record["seed"], record["step_bohr"], record["archived_step_bohr"],
               record["matches"], flush=True)
         (root / "tuning.json").write_text(json.dumps(result, indent=2, allow_nan=False) + "\n")

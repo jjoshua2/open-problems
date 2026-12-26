@@ -7,7 +7,7 @@ Use the [agent commands](../../VERIFICATION.md) and [checkpoint audit](../../VER
 Use the [recheck queue](queue.csv) for the exact command, code revision, SHA-256, archived seed matches and research pair outcomes. The 86 rows comprise the 44 originally flagged open checkpoints, four closed ones, four earlier capped states and 34 other accelerated combinations. This is an inventory of evidence. Only the first group describes the size of the original open issue. The other accelerated entries are included for provenance, even when the two bugs have no known effect.
 
 - If `superseded` is true the command selects the earlier Q-04 weights. Inspect the PR before starting a new measurement. Choose a new output directory if one already exists. Keep the exact seeds on a retry after an allocation failure.
-- A blank step comparison means the two-seed comparison is incomplete or absent. For the closed lattice tests, `one_sweep_matches` and `full_warmup_matches` count completed seeds that match both the archived energy and uncertainty at that warm-up length. A zero means neither seed matched. `q04_would_continue` counts the seeds where the newer rule would still be warming up at the archived step.
+- A blank step or estimate comparison means the two-seed comparison is incomplete or absent. For the closed lattice tests, `one_sweep_matches` and `full_warmup_matches` count completed seeds that match both the archived energy and uncertainty at that warm-up length. A zero means neither seed matched. `q04_would_continue` counts the seeds where the newer rule would still be warming up at the archived step.
 - The historical Q-04 verdict and the new `research_pair_passed` are different columns. False in the latter means no passing standard pair in this follow-up. Check the filenames and corresponding outcomes in order for failed and incomplete runs.
 
 Rebuild the checklist offline with `python "$INDEX/library/audit_queue.py" > queue.csv`. It checks input hashes, sampler identities, outcomes and the recorded build for the archived attempts. It cannot authenticate third-party artifacts or replace a run of the scorer.
@@ -87,13 +87,31 @@ python "$INDEX/library/heg_sensitivity.py" 40 --q04 --repeat --compare-old --dir
 
 ### Which kernel fits the historical runs?
 
-The [replay helper](../../library/replay_tuning.py) reruns only the all-electron warm-up with the two [pinned builds](../sources.json), archived seeds, weights, cell and JAX FP64 Gaussian random stream. It follows [the accelerated loop](https://github.com/jjoshua2/open-problems/blob/ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9/research/fast-heg/vfast.py), including adaptation every 50 moves, using the candidate kernel for the initial amplitude too. For a match we require the same burn length and final step within 1e−12 relative tolerance. A mismatch can also arise from a different build, initial value or rounding.
+By default the [replay helper](../../library/replay_tuning.py) reruns only the all-electron warm-up with the two [pinned builds](../sources.json), archived seeds, weights, cell and JAX FP64 Gaussian random stream. It follows [the accelerated loop](https://github.com/jjoshua2/open-problems/blob/ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9/research/fast-heg/vfast.py), including adaptation every 50 moves, using the candidate kernel for the initial amplitude too. For a match we require the same burn length and final step within 1e−12 relative tolerance. A mismatch can also arise from a different build, initial value or rounding.
 
 The final step is determined by accumulated acceptance counts. Two different trajectories can have the same final step. Two matching seeds provide evidence for a particular move evaluator. They cannot certify the historical binary, the local kinetic energy used in production or convergence. The [fixed-configuration tests](../kernels.csv) and the [energy checks](../measurements.csv) address different questions.
 
 ```bash
 python "$INDEX/library/replay_tuning.py" 39 --dir checks/39-fixed
 python "$INDEX/library/replay_tuning.py" 39 --old --dir checks/39-old
+```
+
+### Do the retained energies reproduce?
+
+The [retained sample comparisons](production.csv) test the entire historical first sampler, including how it moved after warm-up. The [per-seed records](production.json) include hashes of all positions and energies, per-block means, attempted and accepted moves, the Ewald check and the historical stopping point. Each replay uses 128 chains with 512 retained draws each, the historical move count and a pinned evaluator for both moves and kinetic energy. The research verifier supplies the Ewald operator and error estimator. The rerun must repeat the warm-up trajectory from the separate step test. The queue's `fixed_estimate_matches` and `old_estimate_matches` count seeds where energy per electron, uncertainty per electron and total variance all match to 1e−12 absolute tolerance in their respective units.
+
+**#39 reproduces with the corrected kernel.** Both corrected energies match the archive exactly. The largest absolute error in the uncertainty is 7.1e−21 Ha per electron. The old build would have changed both energies on these seeds. It also changed the uncertainty and the variance. The archive is consistent with the correction even though this checkpoint is susceptible to the old code.
+
+| Archived seed | Archive and corrected replay, µHa/e | Old replay, µHa/e | Old minus corrected, µHa/e |
+|---|---:|---:|---:|
+| 2945432653 | −24498.236 ± 0.572 | −24495.973 ± 0.674 | +2.263 |
+| 1163002682 | −24498.128 ± 0.549 | −24495.924 ± 0.694 | +2.204 |
+
+These are retrospective results for these streams. They do not estimate the expectation of the shift over independent reruns. The uncertainty columns describe individual runs. The old sampler can change its own distribution and its estimator at the same time. Neither replay checks every physics gate or supplies the independent second sampler. Keep the Q-04 label even on a perfect reproduction.
+
+```bash
+python "$INDEX/library/replay_tuning.py" 39 --production --dir checks/39-retained
+python "$INDEX/library/replay_tuning.py" 39 --old --production --dir checks/39-retained-old
 ```
 
 ## Testing the lattice warm-up
@@ -135,7 +153,7 @@ do
 done
 ```
 
-For #85 the one-sweep replay of seed 601 reproduced both the archived −0.19889474420955774 per site and its uncertainty of 0.000252111921710842. The initial seed 602 replay was killed after 24,576 samples during memory pressure. Only completed windows are in the table. Use PR 85 and seeds 601 and 602 for the analogous 131,072-sample Hubbard comparison. The old [#85 submission](https://github.com/quantum-many-body-leaderboard/open-problems/pull/85/files) reports two separate estimates. Keep them distinct from the fresh pair and the exact value below.
+For #85 the one-sweep replay of seed 601 reproduced both the archived −0.19889474420955774 per site and its uncertainty of 0.000252111921710842. The initial seed 602 replay was killed after 24,576 samples during memory pressure. The initial #85 windows used a local-energy batch of 8,192. The helper now defaults to 4,096 on this state. Only completed windows are in the table. Use PR 85 and seeds 601 and 602 for the analogous 131,072-sample Hubbard comparison. The old [#85 submission](https://github.com/quantum-many-body-leaderboard/open-problems/pull/85/files) reports two separate estimates. Keep them distinct from the fresh pair and the exact value below.
 
 ## Independent references
 
@@ -194,7 +212,7 @@ python "$INDEX/library/hubbard_sensitivity.py" 253 --contrast --dir checks/253-w
 
 The initial #39 and #85 pair attempts and spin screens use [research-stable 2.1](https://github.com/jjoshua2/verifier/commit/71ff5a2be62c46ebd2417a82a247acbdadc0601e). The [#64 attempt](64-pair.json) uses [2.2](https://github.com/jjoshua2/verifier/commit/93bfcc4760c29f6d48468a032815febfd22f6ccd) with seeds 98606401 and 98606402. The HEG diagnostics record the build in each run. Each uses the original submitted state and the pinned problem file. The archive removes host names and shortens working paths. These runs omit a separate `--configs` file.
 
-- [Step replays](tuning.csv) and [per-chunk acceptance counts](trajectories.json) compare archived warm-ups under both kernels. Only completed two-seed comparisons are tabulated. All 34 comparisons in the first 17 completed pairs matched the corrected step exactly, including both seeds of #98 despite that combination’s failed energy agreement. Every old step differed, including both #115 seeds.
+- [Step replays](tuning.csv) and [per-chunk acceptance counts](trajectories.json) compare archived warm-ups under both kernels. Only completed two-seed comparisons are tabulated. All 36 comparisons in the first 18 completed pairs matched the corrected step exactly, including both seeds of #98 despite that combination’s failed energy agreement. Every old step differed, including both #115 seeds.
 - [NetKet windows](netket.csv) and [raw cards](spin_cards.json) use the actual packaged JAX state and the verifier's second sampler. Each window retains 64 draws per chain. Use the same seed and chain count while changing the requested warm-up. This deliberately reproduces the short length on a working sampler. It cannot reconstruct the random stream of an earlier NetKet version. The 16-chain #183 short-minus-long result was −0.000600 per site. Its sign differed from the earlier staged-acceptance test. Both windows warned about chain count, mixing, effective sample size and tails. Four-chain windows fail the chain-count gate by design. Keep their other failures and warnings visible. There is no independent error estimate for a paired difference in these marginal scorecards.
 - The [full #39 attempt](39-pair.json) used seeds 98603901 and 98603902. It stopped during memory pressure after 36,864 samples on the first sampler. No score was issued. The [2.2 restart](39-v22-pair.json) uses the same seeds and lowers the local-energy batch from 64 to 4. The [initial #85 attempt](85-pair.json) stopped without a score after 6,144 samples during a memory exhaustion event. The [#85 restart](85-8192-pair.json) kept the seeds 98608501 and 98608502 and raised the chunk size from 128 to 8,192 so that NetKet could split the connected configurations. The first sampler passed. The second stopped after 28,672 samples during memory pressure, so that pair failed. The [2.2 restart for #85](85-v22-pair.json) keeps those seeds and uses a batch size of 4,096. Discard incomplete measurements. No diagnostic here qualifies as an ordinary verifier pair. The closed #64 result comes from the separate full run.
 

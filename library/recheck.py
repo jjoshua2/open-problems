@@ -178,7 +178,7 @@ def main(argv=None):
     cmd = [sys.executable, str(ROOT / "verify.py"), "pair", *args, "--dir", str(a.dir),
            "--max-hours", str(a.max_hours)]
     if a.chunk_size or row["framework"] == "python" or a.pr == 85:
-        cmd.extend(["--chunk-size", str(a.chunk_size or 8192)])
+        cmd.extend(["--chunk-size", str(a.chunk_size or (4096 if a.pr == 85 else 8192))])
     if row["framework"] == "python":
         cmd.extend(["--host-chunk", "65536"])
     if a.seeds is not None:

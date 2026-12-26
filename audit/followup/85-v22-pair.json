@@ -42,7 +42,7 @@
     "mode": "research",
     "max_hours": 8.0
   },
-  "first.progress": "30720 131072 655.8\n",
-  "first.log": "[score] Hubbard/rectangular-8x48_384_P_176_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 98608501\n[score] burn-in 256/256 sweeps per chain, 2.7 min\n[score] local-energy check (block 0): max |dE| 1.28e-13, pass True\n[score] 8192 samples, 5.2 min, E_total -76.870657, sigma_total 0.359\n[score] 16384 samples, 7.2 min, E_total -76.746668, sigma_total 0.252\n[score] 24576 samples, 9.2 min, E_total -76.754785, sigma_total 0.244\n",
+  "first.progress": "65536 131072 1371.3\n",
+  "first.log": "[score] Hubbard/rectangular-8x48_384_P_176_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 98608501\n[score] burn-in 256/256 sweeps per chain, 2.7 min\n[score] local-energy check (block 0): max |dE| 1.28e-13, pass True\n[score] 8192 samples, 5.2 min, E_total -76.870657, sigma_total 0.359\n[score] 16384 samples, 7.2 min, E_total -76.746668, sigma_total 0.252\n[score] 24576 samples, 9.2 min, E_total -76.754785, sigma_total 0.244\n[score] 32768 samples, 11.6 min, E_total -76.798746, sigma_total 0.181\n[score] 40960 samples, 14.1 min, E_total -76.735990, sigma_total 0.174\n[score] 49152 samples, 16.9 min, E_total -76.634283, sigma_total 0.171\n[score] 57344 samples, 19.8 min, E_total -76.590422, sigma_total 0.17\n[score] 65536 samples, 22.9 min, E_total -76.598063, sigma_total 0.123\n",
   "status": "incomplete"
 }
