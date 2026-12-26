@@ -1,0 +1,10 @@
+SUMMARY 28
+C 28 28 17 19
+mismatch 28 27 20 17
+gradient2 28 28 20 19
+DH 27 28 14 15
+DD 25 28 7 16
+SS 27 28 16 19
+singlet 28 28 16 20
+triplet 28 28 18 20
+45 exact dimer CAR characteristic polynomials, spin ladder and 3 seam controls, total-vs-individual dephasing counterexample PASS

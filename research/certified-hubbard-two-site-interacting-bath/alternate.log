@@ -1,0 +1,32 @@
+0 3/10 4 1 alternate directed local floors + exact determinant LP all16 endpoints PASS
+1 3/10 4 2 alternate directed local floors + exact determinant LP all16 endpoints PASS
+2 3/10 4 4 alternate directed local floors + exact determinant LP all16 endpoints PASS
+3 3/10 4 8 alternate directed local floors + exact determinant LP all16 endpoints PASS
+4 3/5 8 1 alternate directed local floors + exact determinant LP all16 endpoints PASS
+5 3/5 8 2 alternate directed local floors + exact determinant LP all16 endpoints PASS
+6 3/5 8 4 alternate directed local floors + exact determinant LP all16 endpoints PASS
+7 3/5 8 8 alternate directed local floors + exact determinant LP all16 endpoints PASS
+8 7/8 6 1 alternate directed local floors + exact determinant LP all16 endpoints PASS
+9 7/8 6 2 alternate directed local floors + exact determinant LP all16 endpoints PASS
+10 7/8 6 4 alternate directed local floors + exact determinant LP all16 endpoints PASS
+11 7/8 6 8 alternate directed local floors + exact determinant LP all16 endpoints PASS
+12 1 2 1 alternate directed local floors + exact determinant LP all16 endpoints PASS
+13 1 2 2 alternate directed local floors + exact determinant LP all16 endpoints PASS
+14 1 2 4 alternate directed local floors + exact determinant LP all16 endpoints PASS
+15 1 2 8 alternate directed local floors + exact determinant LP all16 endpoints PASS
+16 1 4 1 alternate directed local floors + exact determinant LP all16 endpoints PASS
+17 1 4 2 alternate directed local floors + exact determinant LP all16 endpoints PASS
+18 1 4 4 alternate directed local floors + exact determinant LP all16 endpoints PASS
+19 1 4 8 alternate directed local floors + exact determinant LP all16 endpoints PASS
+20 1 8 1 alternate directed local floors + exact determinant LP all16 endpoints PASS
+21 1 8 2 alternate directed local floors + exact determinant LP all16 endpoints PASS
+22 1 8 4 alternate directed local floors + exact determinant LP all16 endpoints PASS
+23 1 8 8 alternate directed local floors + exact determinant LP all16 endpoints PASS
+24 1 12 1 alternate directed local floors + exact determinant LP all16 endpoints PASS
+25 1 12 2 alternate directed local floors + exact determinant LP all16 endpoints PASS
+26 1 12 4 alternate directed local floors + exact determinant LP all16 endpoints PASS
+27 1 12 8 alternate directed local floors + exact determinant LP all16 endpoints PASS
+counts {'C': [28, 28, 17, 19], 'mismatch': [28, 27, 20, 17], 'gradient2': [28, 28, 20, 19], 'DH': [27, 28, 14, 15], 'DD': [25, 28, 7, 16], 'SS': [27, 28, 16, 19], 'singlet': [28, 28, 16, 20], 'triplet': [28, 28, 18, 20]} 448 endpoints all exact,442 strict273 material6 nonwins
+all45 alternate charpoly interpolation PASS
+literal disjoint stars and total-parity survives interstar cross exact PASS
+independent species-major singlet/triplet m0 pure expectations and spin ladder PASS

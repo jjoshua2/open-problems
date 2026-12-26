@@ -1,0 +1,79 @@
+{
+  "model": "Hchain",
+  "lattice": "chain",
+  "n_sites": 2,
+  "boundary": "O",
+  "params": {
+    "N_up": 1,
+    "N_dn": 1,
+    "R": 1.4,
+    "basis": "none"
+  },
+  "instance_id": "Hchain/chain_2_O_R1.4_none",
+  "rows": [
+    {
+      "energy": -1.17446,
+      "sigma": 0.00001,
+      "energy_variance": null,
+      "dof": 2,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "PauliNet",
+      "method_detail": "deep Jastrow factor on the Hartree-Fock determinant (node-less ground state)",
+      "method_as_published": "PauliNet [VMC, deep Jastrow factor on the Hartree-Fock determinant (node-less ground state)]",
+      "family": "other NQS",
+      "bound_type": "variational",
+      "bound_type_reason": "the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)",
+      "reference": "Z. Schätzle, J. Hermann & F. Noé, Convergence to the fixed-node limit in deep variational Monte Carlo, J. Chem. Phys. 154, 124108 (2021), arXiv:2010.05316, doi:10.1063/5.0032836",
+      "peer_reviewed": true,
+      "source": "track3-2026-11-12",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-12",
+        "method": "source text of arXiv:2010.05316 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+        "reported_as": "−1.17 446(1) (total, H2 at d = 1.4)",
+        "note": "J. Chem. Phys. 154, 124108 Table I, journal text line 345; same digits in the arXiv text | Hartree, total energy; d = 1.4 read as bohr (Table I gives no unit; its exact reference −1.174 474 820 is the H2 energy at R = 1.4 bohr); H2 stays on Hchain (ruling of 2026-11-11)",
+        "secondary_of": null
+      }
+    },
+    {
+      "energy": -1.17447552,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 2,
+      "einf": null,
+      "v_score": null,
+      "method": "James–Coolidge",
+      "ansatz": null,
+      "method_detail": "138 terms, ω = 6",
+      "method_as_published": "James–Coolidge [138 terms, ω = 6]",
+      "family": "other",
+      "bound_type": "variational",
+      "bound_type_reason": "the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)",
+      "reference": "Olevano & Trevisanutto, Exact natural orbitals and occupations of He, H2 and HeH+ from Hylleraas-like wave functions, arXiv:2612.17078 (2026)",
+      "peer_reviewed": false,
+      "source": "track3-2026-12-15",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-12-15",
+        "method": "source text of arXiv:2612.17078 read locally (the arXiv PDF's layout text, sources/2612.17078.txt; the generator finds every value again on its line), no LLM transcription of numbers; the qmbl-watch daily reader and the weekly review grouping (2026-12-15), then a reading of the cited passage, the Hamiltonian, boundary and cluster (or geometry, basis and charge) in the paper's text (2026-12-15)",
+        "reported_as": "−1.17447552",
+        "note": "App. A 1 b (p. 5): 'For H2 we used a JC wave function at omega = 6 with 138 terms, providing at R = 1.4 bohr proton distance a ground state energy of E0 = -1.17447552 Ha, exact up to 2.0 x 10^-7 Ha [21]'; p. 1 prints the same value with digit groups; sources/2612.17078.txt line 328; version read: arXiv v1 text (sources/2612.17078.txt), the only version; arXiv lists no journal reference (2026-12-15) | App. A 1: 'the (singlet) ground state total energy and wave function of the helium atom, the H2 hydrogen molecule and the HeH+ dimer', Hylleraas-like (James-Coolidge) wave functions in elliptic confocal coordinates with the interelectronic distance, no basis set; energies in Ha; non-relativistic, fixed nuclei ('Starting from Hylleraas-like exact solutions for the non-relativistic ground state wave function', p. 1); 'exact up to' an error stated against the literature value of each system; H2 at R = 1.4 bohr, singlet (N_up = N_dn = 1), the instance's protons and spacing",
+        "secondary_of": null
+      },
+      "sampled": false,
+      "corrections": [
+        {
+          "field": "sampled",
+          "to": false,
+          "reported_as": "−1.17447552",
+          "location": "App. A 1 b (p. 5): 'For H2 we used a JC wave function at omega = 6 with 138 terms, providing at R = 1.4 bohr proton distance a ground state energy of E0 = -1.17447552 Ha, exact up to 2.0 x 10^-7 Ha [21]'; p. 1 prints the same value with digit groups; sources/2612.17078.txt line 328; version read: arXiv v1 text (sources/2612.17078.txt), the only version; arXiv lists no journal reference (2026-12-15)",
+          "checked_on": "2026-12-15",
+          "reason": "Deterministic, not a Monte Carlo estimate, as the track-3 reader recorded it (pass row `sampled`); the method string alone reads the other way (units.mjs, isSampled).",
+          "source_entry": "passes/track3/sweep-rows-2026-12-15-hydrogen.json"
+        }
+      ]
+    }
+  ]
+}
