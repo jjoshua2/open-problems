@@ -1,0 +1,21 @@
+{
+  "status": "author exact hosted pending independent review",
+  "files": {
+    "README.md": "9fdfbadd8877568f062a6d35900f09a9f9863e4d",
+    "verify.js": "407d5daaec2789a87a6845666033bff894777be5",
+    "rows.json": "091b9b27ed4a77563843569135213074d6b8e538",
+    "source-readback.json": "ed0ad22eaaa6ac45c9f293594034f24d1e1c5b8a",
+    "prior-inputs.json": "6a973e4e2648812d8bb28c98b47fe0b29fec247b",
+    "prior-ground-rows.json": "ab17b60bdaa885e3b3446472a3774aa1227dd284",
+    "prior-thermal-rows.json": "1dd25ffae70cc327fbbfa46717e7a6552db27c56",
+    "prior-free-thermal-rows.json": "26ac9cde04a89a205cd32a5b9cd11843f70ac38b",
+    "SOURCE_LICENSE": "b4ef87f2b60a214ca3eb2819f899940fb1ef0c2b"
+  },
+  "counts": {
+    "rows": 80,
+    "strict": 13,
+    "simpleStrict": 0,
+    "rescues": 13,
+    "nonwins": 67
+  }
+}

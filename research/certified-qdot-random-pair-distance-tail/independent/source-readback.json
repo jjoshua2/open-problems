@@ -1,0 +1,38 @@
+[
+  {
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+    "sha": "9954998280ecd54cc0e72eef634f47d3a02acca0",
+    "equal": true
+  },
+  {
+    "ref": "main",
+    "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+    "sha": "9954998280ecd54cc0e72eef634f47d3a02acca0",
+    "equal": true
+  },
+  {
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "id": "QDot2D/harmonic_6_O_3_3_w0.1",
+    "sha": "a470b116e5534a89f15b04bcc5c1cba3dc337c51",
+    "equal": true
+  },
+  {
+    "ref": "main",
+    "id": "QDot2D/harmonic_6_O_3_3_w0.1",
+    "sha": "a470b116e5534a89f15b04bcc5c1cba3dc337c51",
+    "equal": true
+  },
+  {
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "id": "QDot2D/harmonic_6_O_3_3_w100",
+    "sha": "0fbd021258afdc873e9f9d4df87c49328f60b9d6",
+    "equal": true
+  },
+  {
+    "ref": "main",
+    "id": "QDot2D/harmonic_6_O_3_3_w100",
+    "sha": "0fbd021258afdc873e9f9d4df87c49328f60b9d6",
+    "equal": true
+  }
+]
