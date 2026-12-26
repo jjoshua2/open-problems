@@ -1,0 +1,15 @@
+{
+  "title": "Restricted square36 tV strong-coupling absolute-row candidate nonwin",
+  "files": {
+    "counter.js": "bdc8979bf2981aa1b946672ea1fe2ac03415f2ab",
+    "counter-input.json": "de3980378d0af9db6fb7faa087bfc658795ebcf1",
+    "counter-rows.json": "33295547025ef2ab250245e5e485202319a4f398",
+    "count-and-hist.js": "9a59197e2cbbd5c96cca90996cd8e7b390e98520",
+    "low-orbits.json": "d03b4e2fe5eac81054f931b57ade1093c9c15254",
+    "candidate-weights.json": "bee74ec2c1d600eb9fd97ae12179ee48549c7ad7",
+    "numeric-screen.js": "d96cae2799ca2c940019cdbf9b6f6f0acabbee48",
+    "screen-summary.json": "c15dbe1062d822060f628bed98d79c4f4e33bd8f",
+    "source.json": "897ec200d398acc2240bfef075e126a047320332",
+    "README.md": "7656f2ca6878c06e397e115b6a5c31c93ca2791e"
+  }
+}
