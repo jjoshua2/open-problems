@@ -26,6 +26,8 @@ On the 3×3 torus with 2+2 electrons the lowest spin changes at U/t ≈ 3.742697
 
 The largest forecasting miss revealed a second example. On a periodic 4×3 cell with six electrons and diagonal hopping t′ = −.3, [integer and rational checks](research/hubbard-response-edges/CROSSINGS.md) establish the complete ground-spin sequence **0 → 2 → 3** for repulsive U. Both crossings, near 4.805788 and 11.514947, are enclosed to a width of 10⁻¹⁴. The original closed shell cannot reach either higher-spin winner. This is a finite-cell result.
 
+The [zero-residual selection error](research/hubbard-response-edges/RIVAL.md) on the same torus at t′ = −.35 led to a [second complete sequence and a continuous saturation curve](research/hubbard-response-edges/SATURATION.md). At −.35 the two crossings are near 3.070824 and 6.064296. For every −.35 ≤ t′ ≤ −.30, a rational formula brackets saturation to width 10⁻¹⁴ in U. At U = 8 spin 3 gives way to spin 2 at t′ ≈ −.327822043593 as t′ increases. [Query the curve](research/hubbard-response-edges/sat_uniform.py) using only Python and the [coefficient table](research/hubbard-response-edges/sat_functions.csv). The occupancy is six electrons on 12 sites throughout.
+
 Across [273 small controls](research/hubbard-response-edges/SPIN_SCAN.md), trying other total spins improved the two-step single-product start on 136, cutting mean error from .03770 to .00915 per site. On the 36 earlier tied test cases the full shell still won 24 times and the full-shell two-hop basis won all 36. Eighteen matches have an analytic explanation for four electrons with both boundaries antiperiodic.
 
 ## Earlier orbit screens on the live 1/8-hole states

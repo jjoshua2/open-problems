@@ -20,6 +20,8 @@ The [three-action estimator](SUBSET.md) samples the components needed for the en
 
 The [forecast test](GAP.md) covered 108 new exact-diagonalization references. Its largest miss led to the [complete 4×3 spin sequence](CROSSINGS.md), with two certified crossings. The [spin scan](SPIN_SCAN.md) compared starting sectors on 273 cases. An [error lower bound](ERROR_FLOOR.md) shows when the original forecast is already contradicted by a competitor.
 
+The [exact competitor at −.35](RIVAL.md) led to the [complete spin sequence there and a saturation formula](SATURATION.md). On this six-electron torus, the midpoint of the two endpoint thresholds overestimates saturation at −.325 by .49859 in U. Run `python sat_uniform.py -0.325` here for a guaranteed enclosure.
+
 ## Original bounded-step test
 
 Apply one bounded step to the **entire** wavefunction, including the response and, on 6×16, all eight stripe positions. Set $L$ equal to the site count, $b=L E_{\rm ref}$ and $u=(H\psi)/\psi$ in **total** hopping units. Use

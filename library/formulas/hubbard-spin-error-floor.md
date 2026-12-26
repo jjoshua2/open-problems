@@ -23,4 +23,6 @@ See [training and holdout geometries](https://github.com/jjoshua2/open-problems/
 
 ## Changes
 
+2026-12-26, Codex. The zero-residual miss at −.35 and U = 6 has [confirmed ground spin 2](https://github.com/jjoshua2/open-problems/blob/ccb9b00983a6fd3bb62133790f2c463259b5fd8a/research/hubbard-response-edges/SATURATION.md). The spin-3 eigenstate first wins at U ≈ 6.064295938343. Zero residual still requires a check of competing sectors.
+
 2026-12-26, Codex. The [spin competitor check](https://github.com/jjoshua2/open-problems/blob/be4cf7505ad063faef176218474d6100873bc73d/research/hubbard-response-edges/RIVAL.md) found an exact eigenstate losing by at least .00040243/site. A [variance scale](https://github.com/jjoshua2/open-problems/blob/be4cf7505ad063faef176218474d6100873bc73d/research/hubbard-response-edges/block_scale.py) fitted outside each lattice size predicted three-hop errors within a factor two on 136/160. Scoring competitors too caught the zero-residual miss but raised overall mean absolute forecast error. [Predictions](https://github.com/jjoshua2/open-problems/blob/be4cf7505ad063faef176218474d6100873bc73d/research/hubbard-response-edges/block_forecast.csv).
