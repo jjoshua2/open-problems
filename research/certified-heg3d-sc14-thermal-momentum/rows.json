@@ -1,0 +1,1562 @@
+[
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.1",
+    "tau": "1/100",
+    "status": "strict_half",
+    "cap_numerator_1e12": "1",
+    "cap_numerator_1e40": "38057920086489511",
+    "split_numerator_1e12": "1",
+    "split_numerator_1e40": "70957224863166071911",
+    "best_split_rho": "1/8",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.1",
+    "tau": "1/50",
+    "status": "strict_half",
+    "cap_numerator_1e12": "24",
+    "cap_numerator_1e40": "234101270654345200682574217624",
+    "split_numerator_1e12": "111",
+    "split_numerator_1e40": "1100112653370075585781871710930",
+    "best_split_rho": "1/8",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.1",
+    "tau": "1/40",
+    "status": "strict_half",
+    "cap_numerator_1e12": "8457",
+    "cap_numerator_1e40": "84565946008675777186338509983361",
+    "split_numerator_1e12": "20531",
+    "split_numerator_1e40": "205302155167312953134538025038668",
+    "best_split_rho": "1/8",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.1",
+    "tau": "1/25",
+    "status": "strict_half",
+    "cap_numerator_1e12": "58057445",
+    "cap_numerator_1e40": "580574446866092627672941434333967567",
+    "split_numerator_1e12": "272770904",
+    "split_numerator_1e40": "2727709030263700238370712752442671635",
+    "best_split_rho": "1/4",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.1",
+    "tau": "1/20",
+    "status": "strict_half",
+    "cap_numerator_1e12": "1102300646",
+    "cap_numerator_1e40": "11023006456601109248494246829294858921",
+    "split_numerator_1e12": "2671868471",
+    "split_numerator_1e40": "26718684705652560467246862097222345017",
+    "best_split_rho": "1/4",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.1",
+    "tau": "3/40",
+    "status": "strict_half",
+    "cap_numerator_1e12": "53009614833",
+    "cap_numerator_1e40": "530096148321712209106125274531837259488",
+    "split_numerator_1e12": "119629183745",
+    "split_numerator_1e40": "1196291837440302326748190115863271786180",
+    "best_split_rho": "3/8",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.1",
+    "tau": "1/10",
+    "status": "strict_half",
+    "cap_numerator_1e12": "285483133094",
+    "cap_numerator_1e40": "2854831330937825793325166552541006290531",
+    "split_numerator_1e12": "491808566951",
+    "split_numerator_1e40": "4918085669505967985810889456871045235518",
+    "best_split_rho": "1/2",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.1",
+    "tau": "1/8",
+    "status": "finite_nonmaterial",
+    "cap_numerator_1e12": "568354233362",
+    "cap_numerator_1e40": "5683542333615280913578797546827615279808",
+    "split_numerator_1e12": "758621726060",
+    "split_numerator_1e40": "7586217260592925886810491172716101091071",
+    "best_split_rho": "5/8",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.1",
+    "tau": "3/20",
+    "status": "finite_nonmaterial",
+    "cap_numerator_1e12": "751681699744",
+    "cap_numerator_1e40": "7516816997434645744357783224010184331958",
+    "split_numerator_1e12": "873294688574",
+    "split_numerator_1e40": "8732946885735350101607401034544353185153",
+    "best_split_rho": "3/4",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.1",
+    "tau": "1/5",
+    "status": "finite_nonmaterial",
+    "cap_numerator_1e12": "913680366772",
+    "cap_numerator_1e40": "9136803667713033168930747933035158190406",
+    "split_numerator_1e12": "947876390112",
+    "split_numerator_1e40": "9478763901119801641865789088573889876065",
+    "best_split_rho": "7/8",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.1",
+    "tau": "1/4",
+    "status": "finite_nonmaterial",
+    "cap_numerator_1e12": "970508356646",
+    "cap_numerator_1e40": "9705083566450782668343403009012488120943",
+    "split_numerator_1e12": "983267056919",
+    "split_numerator_1e40": "9832670569188161541456527042205414881843",
+    "best_split_rho": "7/8",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.1",
+    "tau": "1/2",
+    "status": "finite_nonmaterial",
+    "cap_numerator_1e12": "999870431005",
+    "cap_numerator_1e40": "9998704310046825898525861939427206326971",
+    "split_numerator_1e12": "999960254441",
+    "split_numerator_1e40": "9999602544402190597548707839360237392083",
+    "best_split_rho": "7/8",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.1",
+    "tau": "1",
+    "status": "finite_nonmaterial",
+    "cap_numerator_1e12": "999999942990",
+    "cap_numerator_1e40": "9999999429897465562274348543999169017812",
+    "split_numerator_1e12": "999999989423",
+    "split_numerator_1e40": "9999999894229446872459825244508907865228",
+    "best_split_rho": "7/8",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.2",
+    "tau": "1/100",
+    "status": "strict_half",
+    "cap_numerator_1e12": "2703801",
+    "cap_numerator_1e40": "27038003734614241847395154868598887",
+    "split_numerator_1e12": "5015838419",
+    "split_numerator_1e40": "50158384184896254281416500665257102979",
+    "best_split_rho": "1/8",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.2",
+    "tau": "1/50",
+    "status": "strict_half",
+    "cap_numerator_1e12": "19350096489",
+    "cap_numerator_1e40": "193500964886946309173899459683563660118",
+    "split_numerator_1e12": "84857683466",
+    "split_numerator_1e40": "848576834657573427513117928729703730629",
+    "best_split_rho": "1/8",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.2",
+    "tau": "1/40",
+    "status": "strict_half",
+    "cap_numerator_1e12": "104663251950",
+    "cap_numerator_1e40": "1046632519497603383210405025978610337141",
+    "split_numerator_1e12": "221059864050",
+    "split_numerator_1e40": "2210598640496763175593355209061946673767",
+    "best_split_rho": "1/8",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.2",
+    "tau": "1/25",
+    "status": "finite_nonmaterial",
+    "cap_numerator_1e12": "627649808363",
+    "cap_numerator_1e40": "6276498083626747818106464526334733801371",
+    "split_numerator_1e12": "887909342174",
+    "split_numerator_1e40": "8879093421736992796596480933292966721834",
+    "best_split_rho": "1/4",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.2",
+    "tau": "1/20",
+    "status": "finite_nonmaterial",
+    "cap_numerator_1e12": "804030920699",
+    "cap_numerator_1e40": "8040309206989961034994961020923623267627",
+    "split_numerator_1e12": "908763671149",
+    "split_numerator_1e40": "9087636711486571181709240029937598898353",
+    "best_split_rho": "1/4",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.2",
+    "tau": "3/40",
+    "status": "finite_nonmaterial",
+    "cap_numerator_1e12": "930720298626",
+    "cap_numerator_1e40": "9307202986254860476780622674149517570853",
+    "split_numerator_1e12": "970248598930",
+    "split_numerator_1e40": "9702485989292453948746113144591980544465",
+    "best_split_rho": "3/8",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.2",
+    "tau": "1/10",
+    "status": "finite_nonmaterial",
+    "cap_numerator_1e12": "960571639724",
+    "cap_numerator_1e40": "9605716397238025786550277009499771304420",
+    "split_numerator_1e12": "983335967656",
+    "split_numerator_1e40": "9833359676551434700795738323003246132476",
+    "best_split_rho": "1/2",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.2",
+    "tau": "1/8",
+    "status": "finite_nonmaterial",
+    "cap_numerator_1e12": "972441880354",
+    "cap_numerator_1e40": "9724418803535931682170279888548904552450",
+    "split_numerator_1e12": "988266581766",
+    "split_numerator_1e40": "9882665817657187421812931488668528213571",
+    "best_split_rho": "5/8",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.2",
+    "tau": "3/20",
+    "status": "finite_nonmaterial",
+    "cap_numerator_1e12": "979121029615",
+    "cap_numerator_1e40": "9791210296149173712725208483040367607693",
+    "split_numerator_1e12": "990721377916",
+    "split_numerator_1e40": "9907213779153842632741453507985820959719",
+    "best_split_rho": "3/4",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.2",
+    "tau": "1/5",
+    "status": "finite_nonmaterial",
+    "cap_numerator_1e12": "988045927416",
+    "cap_numerator_1e40": "9880459274159893674941558632712939369918",
+    "split_numerator_1e12": "993007079561",
+    "split_numerator_1e40": "9930070795606311664242667060369776827004",
+    "best_split_rho": "7/8",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.2",
+    "tau": "1/4",
+    "status": "finite_nonmaterial",
+    "cap_numerator_1e12": "994164250971",
+    "cap_numerator_1e40": "9941642509709464717326434456863019223526",
+    "split_numerator_1e12": "996723468865",
+    "split_numerator_1e40": "9967234688648261237030424083496537774341",
+    "best_split_rho": "7/8",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.2",
+    "tau": "1/2",
+    "status": "finite_nonmaterial",
+    "cap_numerator_1e12": "999943048914",
+    "cap_numerator_1e40": "9999430489131176624977573573111523386057",
+    "split_numerator_1e12": "999982531015",
+    "split_numerator_1e40": "9999825310147582896626413893161300274208",
+    "best_split_rho": "7/8",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.2",
+    "tau": "1",
+    "status": "finite_nonmaterial",
+    "cap_numerator_1e12": "999999962205",
+    "cap_numerator_1e40": "9999999622047108206635793734190470735933",
+    "split_numerator_1e12": "999999992988",
+    "split_numerator_1e40": "9999999929878779025364829232176173713855",
+    "best_split_rho": "7/8",
+    "better_than_split": true
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.3",
+    "tau": "1/100",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.3",
+    "tau": "1/50",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.3",
+    "tau": "1/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.3",
+    "tau": "1/25",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.3",
+    "tau": "1/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.3",
+    "tau": "3/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.3",
+    "tau": "1/10",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.3",
+    "tau": "1/8",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.3",
+    "tau": "3/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.3",
+    "tau": "1/5",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.3",
+    "tau": "1/4",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.3",
+    "tau": "1/2",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.3",
+    "tau": "1",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.4",
+    "tau": "1/100",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.4",
+    "tau": "1/50",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.4",
+    "tau": "1/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.4",
+    "tau": "1/25",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.4",
+    "tau": "1/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.4",
+    "tau": "3/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.4",
+    "tau": "1/10",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.4",
+    "tau": "1/8",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.4",
+    "tau": "3/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.4",
+    "tau": "1/5",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.4",
+    "tau": "1/4",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.4",
+    "tau": "1/2",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.4",
+    "tau": "1",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.5",
+    "tau": "1/100",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.5",
+    "tau": "1/50",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.5",
+    "tau": "1/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.5",
+    "tau": "1/25",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.5",
+    "tau": "1/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.5",
+    "tau": "3/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.5",
+    "tau": "1/10",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.5",
+    "tau": "1/8",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.5",
+    "tau": "3/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.5",
+    "tau": "1/5",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.5",
+    "tau": "1/4",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.5",
+    "tau": "1/2",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.5",
+    "tau": "1",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.6",
+    "tau": "1/100",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.6",
+    "tau": "1/50",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.6",
+    "tau": "1/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.6",
+    "tau": "1/25",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.6",
+    "tau": "1/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.6",
+    "tau": "3/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.6",
+    "tau": "1/10",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.6",
+    "tau": "1/8",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.6",
+    "tau": "3/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.6",
+    "tau": "1/5",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.6",
+    "tau": "1/4",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.6",
+    "tau": "1/2",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.6",
+    "tau": "1",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.7",
+    "tau": "1/100",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.7",
+    "tau": "1/50",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.7",
+    "tau": "1/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.7",
+    "tau": "1/25",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.7",
+    "tau": "1/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.7",
+    "tau": "3/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.7",
+    "tau": "1/10",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.7",
+    "tau": "1/8",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.7",
+    "tau": "3/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.7",
+    "tau": "1/5",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.7",
+    "tau": "1/4",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.7",
+    "tau": "1/2",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.7",
+    "tau": "1",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.8",
+    "tau": "1/100",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.8",
+    "tau": "1/50",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.8",
+    "tau": "1/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.8",
+    "tau": "1/25",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.8",
+    "tau": "1/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.8",
+    "tau": "3/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.8",
+    "tau": "1/10",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.8",
+    "tau": "1/8",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.8",
+    "tau": "3/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.8",
+    "tau": "1/5",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.8",
+    "tau": "1/4",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.8",
+    "tau": "1/2",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.8",
+    "tau": "1",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.9",
+    "tau": "1/100",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.9",
+    "tau": "1/50",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.9",
+    "tau": "1/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.9",
+    "tau": "1/25",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.9",
+    "tau": "1/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.9",
+    "tau": "3/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.9",
+    "tau": "1/10",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.9",
+    "tau": "1/8",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.9",
+    "tau": "3/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.9",
+    "tau": "1/5",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.9",
+    "tau": "1/4",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.9",
+    "tau": "1/2",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.9",
+    "tau": "1",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_1",
+    "tau": "1/100",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_1",
+    "tau": "1/50",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_1",
+    "tau": "1/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_1",
+    "tau": "1/25",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_1",
+    "tau": "1/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_1",
+    "tau": "3/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_1",
+    "tau": "1/10",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_1",
+    "tau": "1/8",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_1",
+    "tau": "3/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_1",
+    "tau": "1/5",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_1",
+    "tau": "1/4",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_1",
+    "tau": "1/2",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_1",
+    "tau": "1",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_2",
+    "tau": "1/100",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_2",
+    "tau": "1/50",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_2",
+    "tau": "1/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_2",
+    "tau": "1/25",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_2",
+    "tau": "1/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_2",
+    "tau": "3/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_2",
+    "tau": "1/10",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_2",
+    "tau": "1/8",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_2",
+    "tau": "3/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_2",
+    "tau": "1/5",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_2",
+    "tau": "1/4",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_2",
+    "tau": "1/2",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_2",
+    "tau": "1",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_20",
+    "tau": "1/100",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_20",
+    "tau": "1/50",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_20",
+    "tau": "1/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_20",
+    "tau": "1/25",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_20",
+    "tau": "1/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_20",
+    "tau": "3/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_20",
+    "tau": "1/10",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_20",
+    "tau": "1/8",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_20",
+    "tau": "3/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_20",
+    "tau": "1/5",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_20",
+    "tau": "1/4",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_20",
+    "tau": "1/2",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_20",
+    "tau": "1",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_30",
+    "tau": "1/100",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_30",
+    "tau": "1/50",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_30",
+    "tau": "1/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_30",
+    "tau": "1/25",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_30",
+    "tau": "1/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_30",
+    "tau": "3/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_30",
+    "tau": "1/10",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_30",
+    "tau": "1/8",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_30",
+    "tau": "3/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_30",
+    "tau": "1/5",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_30",
+    "tau": "1/4",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_30",
+    "tau": "1/2",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_30",
+    "tau": "1",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_40",
+    "tau": "1/100",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_40",
+    "tau": "1/50",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_40",
+    "tau": "1/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_40",
+    "tau": "1/25",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_40",
+    "tau": "1/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_40",
+    "tau": "3/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_40",
+    "tau": "1/10",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_40",
+    "tau": "1/8",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_40",
+    "tau": "3/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_40",
+    "tau": "1/5",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_40",
+    "tau": "1/4",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_40",
+    "tau": "1/2",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_40",
+    "tau": "1",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_50",
+    "tau": "1/100",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_50",
+    "tau": "1/50",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_50",
+    "tau": "1/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_50",
+    "tau": "1/25",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_50",
+    "tau": "1/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_50",
+    "tau": "3/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_50",
+    "tau": "1/10",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_50",
+    "tau": "1/8",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_50",
+    "tau": "3/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_50",
+    "tau": "1/5",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_50",
+    "tau": "1/4",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_50",
+    "tau": "1/2",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_50",
+    "tau": "1",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_60",
+    "tau": "1/100",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_60",
+    "tau": "1/50",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_60",
+    "tau": "1/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_60",
+    "tau": "1/25",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_60",
+    "tau": "1/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_60",
+    "tau": "3/40",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_60",
+    "tau": "1/10",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_60",
+    "tau": "1/8",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_60",
+    "tau": "3/20",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_60",
+    "tau": "1/5",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_60",
+    "tau": "1/4",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_60",
+    "tau": "1/2",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_60",
+    "tau": "1",
+    "status": "analytic_nonwin",
+    "certificate_expression_lower": "144",
+    "cap": "1"
+  }
+]

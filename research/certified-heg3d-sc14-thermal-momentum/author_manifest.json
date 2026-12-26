@@ -1,0 +1,13 @@
+{
+  "files": {
+    "cubic_ewald_verify.py": "84df2f2c1dede797d30e36ab9ca57daa38a5f512",
+    "verify.py": "bdc7a78058049ab3d8f21524334b1e00b215a306",
+    "inputs.json": "e90e3037ac13351ac197b08d7bf80a7997f15ea6",
+    "rows.json": "a187012d1a8190d3ca1b0fa020745a86f8254f73",
+    "replay.log": "185385ee3bc4367153d613f72c2f2457c46f6b71",
+    "README.md": "e519868357e7b46c34c7b30e64296c27cd4fb926"
+  },
+  "priorMomentum": "bd8a87badc9cddc831693fd21e0f48a5b065b6fe",
+  "scope": "actual finite fixed7+7, total momentum Gibbs, no phase",
+  "status": "author frozen; independent audit required"
+}
