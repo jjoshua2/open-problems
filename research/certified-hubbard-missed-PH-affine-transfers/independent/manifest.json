@@ -1,0 +1,14 @@
+{
+  "author": "09600113596d3994c7b332ff769a4a24459f17c6",
+  "verdict": "PASS three actual transfers and scoped negative; search scope clarification 184 vs 186",
+  "files": {
+    "audit": "e21d87fc5a0c2e03849e9fdd75dd4cef65c4dd79",
+    "scan": "66746e6880d90b1e455e4ed97e6a1bcdb614e3b4",
+    "scanRows": "551883ec29fa37348111d766090f7fa4014cc138",
+    "ph": "456ce9a276096b0278498cba2de340e59434c5b3",
+    "phRows": "c0c05195c570b8e78eb71ea45a37be1e7d309394",
+    "patch": "4b137fb331b2397bc733d082496cea7b4ce37394",
+    "patchRows": "cf75192b57822c0b9fffa6be314e4d80fd3ed322",
+    "sources": "f58dea92508c887a6d9042bb6b4e98b4b1bc288a"
+  }
+}

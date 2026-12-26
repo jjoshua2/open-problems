@@ -1,0 +1,40 @@
+{
+  "sha": "d8acab1e4f37d6c40a8511451fcaf99ed6ae016a",
+  "rows": [
+    {
+      "id": "Hubbard/square_36_P_24_4",
+      "old": "Hubbard/square_36_P_24_4,-232067/500000,-2088603/125000,-0.464134,-16.708824,36,HUB-COUPLING-TRANSFER (weighted_2x4_half),ready,HUB-COUPLING-TRANSFER — 110 newly covered Hubbard cases from existing U=8 local certificates,1040,1,efb812f742f7e4ddc7e7e3e325e566724c40d0e4,https://github.com/jjoshua2/open-problems/blob/987b06b27dea785eebdd69ce7da59acbe7071122/CERTIFIED_LOWER_BOUNDS.md#L1040",
+      "live": "Hubbard/square_36_P_24_4,-232067/500000,-2088603/125000,-0.464134,-16.708824,36,HUB-COUPLING-TRANSFER (weighted_2x4_half),ready,HUB-COUPLING-TRANSFER — 110 newly covered Hubbard cases from existing U=8 local certificates,1040,1,783750aba42b4f8e647de290174918c925575b95,https://github.com/jjoshua2/open-problems/blob/936bf68b1a561b86eb3de4379a2d477926009bef/CERTIFIED_LOWER_BOUNDS.md#L1040"
+    },
+    {
+      "id": "Hubbard/square_36_P_12_4",
+      "old": "Hubbard/square_36_P_12_4,-865821/625000,-7792389/156250,-1.3853136,-49.8712896,36,HUB-AFFINE-FINITE-P,ready; independently audited,Finite periodic Hubbard affine-projector transfer (25 Dec 2026 UTC),7015,2,efb812f742f7e4ddc7e7e3e325e566724c40d0e4,https://github.com/jjoshua2/open-problems/blob/987b06b27dea785eebdd69ce7da59acbe7071122/CERTIFIED_LOWER_BOUNDS.md#L7015",
+      "live": "Hubbard/square_36_P_12_4,-865821/625000,-7792389/156250,-1.3853136,-49.8712896,36,HUB-AFFINE-FINITE-P,ready; independently audited,Finite periodic Hubbard affine-projector transfer (25 Dec 2026 UTC),7015,2,783750aba42b4f8e647de290174918c925575b95,https://github.com/jjoshua2/open-problems/blob/936bf68b1a561b86eb3de4379a2d477926009bef/CERTIFIED_LOWER_BOUNDS.md#L7015"
+    },
+    {
+      "id": "Hubbard/square_256_P_128_-8",
+      "old": "Hubbard/square_256_P_128_-8,-572849/125000,-18331168/15625,-4.582792,-1173.194752,256,\"FSOS-W `mid_U8_n1`, particle-hole map\",ready,\"FSOS-W — sums of squares with five-electron operators on three sites, 100 Hubbard cells (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",3300,3,efb812f742f7e4ddc7e7e3e325e566724c40d0e4,https://github.com/jjoshua2/open-problems/blob/987b06b27dea785eebdd69ce7da59acbe7071122/CERTIFIED_LOWER_BOUNDS.md#L3300",
+      "live": "Hubbard/square_256_P_128_-8,-572849/125000,-18331168/15625,-4.582792,-1173.194752,256,\"FSOS-W `mid_U8_n1`, particle-hole map\",ready,\"FSOS-W — sums of squares with five-electron operators on three sites, 100 Hubbard cells (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",3300,3,783750aba42b4f8e647de290174918c925575b95,https://github.com/jjoshua2/open-problems/blob/936bf68b1a561b86eb3de4379a2d477926009bef/CERTIFIED_LOWER_BOUNDS.md#L3300"
+    },
+    {
+      "id": "Hubbard/square_256_P_128_8",
+      "old": "Hubbard/square_256_P_128_8,-36219/62500,-2318016/15625,-0.579504,-148.353024,256,FENT-CORRECTED-FINAL,\"ready, credited final corrected proof\",Final tightened FENT and mixed chord re-certification (2026-12-25 UTC),5904,6,efb812f742f7e4ddc7e7e3e325e566724c40d0e4,https://github.com/jjoshua2/open-problems/blob/987b06b27dea785eebdd69ce7da59acbe7071122/CERTIFIED_LOWER_BOUNDS.md#L5904",
+      "live": "Hubbard/square_256_P_128_8,-36219/62500,-2318016/15625,-0.579504,-148.353024,256,FENT-CORRECTED-FINAL,\"ready, credited final corrected proof\",Final tightened FENT and mixed chord re-certification (2026-12-25 UTC),5904,6,783750aba42b4f8e647de290174918c925575b95,https://github.com/jjoshua2/open-problems/blob/936bf68b1a561b86eb3de4379a2d477926009bef/CERTIFIED_LOWER_BOUNDS.md#L5904"
+    },
+    {
+      "id": "Hubbard/square_16_P_8_4",
+      "old": "Hubbard/square_16_P_8_4,-438837/500000,-438837/31250,-0.877674,-14.042784,16,HUB-FIN-PQG-DIRECT,exact-reference calibration,\"HUB-FIN-PQG — 24 additional strictly tighter finite Hubbard floors (ten direct, fourteen derived)\",1070,2,efb812f742f7e4ddc7e7e3e325e566724c40d0e4,https://github.com/jjoshua2/open-problems/blob/987b06b27dea785eebdd69ce7da59acbe7071122/CERTIFIED_LOWER_BOUNDS.md#L1070",
+      "live": "Hubbard/square_16_P_8_4,-438837/500000,-438837/31250,-0.877674,-14.042784,16,HUB-FIN-PQG-DIRECT,exact-reference calibration,\"HUB-FIN-PQG — 24 additional strictly tighter finite Hubbard floors (ten direct, fourteen derived)\",1070,2,783750aba42b4f8e647de290174918c925575b95,https://github.com/jjoshua2/open-problems/blob/936bf68b1a561b86eb3de4379a2d477926009bef/CERTIFIED_LOWER_BOUNDS.md#L1070"
+    },
+    {
+      "id": "Hubbard/square_16_P_8_8",
+      "old": "Hubbard/square_16_P_8_8,-30081/50000,-30081/3125,-0.60162,-9.62592,16,FSOS `box4_U8_n1`,ready,\"FSOS — sums of squares of fermion operators for 131 Hubbard cells (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",2353,3,efb812f742f7e4ddc7e7e3e325e566724c40d0e4,https://github.com/jjoshua2/open-problems/blob/987b06b27dea785eebdd69ce7da59acbe7071122/CERTIFIED_LOWER_BOUNDS.md#L2353",
+      "live": "Hubbard/square_16_P_8_8,-30081/50000,-30081/3125,-0.60162,-9.62592,16,FSOS `box4_U8_n1`,ready,\"FSOS — sums of squares of fermion operators for 131 Hubbard cells (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",2353,3,783750aba42b4f8e647de290174918c925575b95,https://github.com/jjoshua2/open-problems/blob/936bf68b1a561b86eb3de4379a2d477926009bef/CERTIFIED_LOWER_BOUNDS.md#L2353"
+    },
+    {
+      "id": "Hubbard/square_16_P_8_6",
+      "old": "Hubbard/square_16_P_8_6,-165243/200000,-165243/12500,-0.826215,-13.21944,16,FSOS `box4_U8_n1` + `free`,ready,\"FSOS — sums of squares of fermion operators for 131 Hubbard cells (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",2352,3,efb812f742f7e4ddc7e7e3e325e566724c40d0e4,https://github.com/jjoshua2/open-problems/blob/987b06b27dea785eebdd69ce7da59acbe7071122/CERTIFIED_LOWER_BOUNDS.md#L2352",
+      "live": "Hubbard/square_16_P_8_6,-165243/200000,-165243/12500,-0.826215,-13.21944,16,FSOS `box4_U8_n1` + `free`,ready,\"FSOS — sums of squares of fermion operators for 131 Hubbard cells (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",2352,3,783750aba42b4f8e647de290174918c925575b95,https://github.com/jjoshua2/open-problems/blob/936bf68b1a561b86eb3de4379a2d477926009bef/CERTIFIED_LOWER_BOUNDS.md#L2352"
+    }
+  ]
+}

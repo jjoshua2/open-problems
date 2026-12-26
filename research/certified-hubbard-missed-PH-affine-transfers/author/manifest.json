@@ -1,0 +1,23 @@
+{
+  "status": "author 3 exact finite transfer candidates including ED calibration, weighted patch method negative, independent audit pending",
+  "files": {
+    "active": "d4b3799d1345f7c3bdc00d410b4b91f9ee8d407b",
+    "ph": "8dac3d9ffcb03c60cfe0bb217dc290ca7f6cb7b3",
+    "affine": "bdf018927e1df0c78b037c53e827dac906409b26",
+    "augmented": "28f112ca22f32d4d07f92c4a8a17428c5f92e5a0",
+    "augRows": "6d7d224c6d4faef07b691b8babd367ff58d20e2f",
+    "sources": "3bc23fa6cb8b4741b6dafc60dd1bf5a57be61a02",
+    "anchors": "bf2e753d2262d0fc392b838838034bf63f5c77dc",
+    "phLiteral": "b2c7d504ff1ef90d58982d1eac73d1b9c64e1bec",
+    "phLiteralRows": "fc08fd423f64e657bfc5e43ca8d720a8a2062761",
+    "patch": "8fa846e3c964f896cf46ce02c9e0090229f1ed36",
+    "patchRows": "91e22edb8d28830fa3617147b791906a9c27d1bb",
+    "patchLP": "a99f65c6bda5e2ec99bc641cd18f8f3fd115b52e",
+    "patchSteps": "744c470e219d2ef296268637895e769ef67f8518",
+    "patchDual": "f6dea62e4fb1f5364113acadafee8b002a024572",
+    "patchDualRows": "c2b548eb8abefadacb11085990caf19e11ff44be",
+    "patchLiteral": "b7e93bf81347ac5f88f3c44df4eaa36de6dfce19",
+    "patchLiteralRows": "e745ade2c04b34e348d7ddb759dc379fae2f429a",
+    "readme": "e94bafc76b1dac1a88a0817e9e56afc2c3cecd8d"
+  }
+}
