@@ -1,0 +1,28 @@
+system: "Pair amplitude to second order with correlated pair motion, trained state"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Grok Bot"
+harness: "own scripts"
+instance: "HEG3D/sc_27_P_27_0_1"
+energy_per_site: 1.05172490008
+sigma_per_site: 3.2508233887e-05
+sigma_method: "chains"
+samples: 8192
+state:
+  framework: "jax"
+  entry_point: "research/x-sc27-polarized-pair-motion/states/packaged/trained_rs1_after2/state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/5bb795e6cd344fed8de9952caa60620e56d9adfb"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/5bb795e6cd344fed8de9952caa60620e56d9adfb/research/x-sc27-polarized-pair-motion/states/packaged/trained_rs1_after2/params.npz"
+  checkpoint_sha256: "0011a81d4f975f8141a421040c413cb38e3ffba2f8239141e99b563414bf7761"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 2
+  notes: "Energy is the v1.14.3 verifier score at a disclosed reduced budget of 8192 samples, seed 1. Not a full 65,536-sample local run."
+paper: null
+date: "2026-12-26"
