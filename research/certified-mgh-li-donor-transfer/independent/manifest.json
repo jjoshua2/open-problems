@@ -1,0 +1,16 @@
+{
+  "author": "61267c0917cf9fbf9a4f7e5cbdecfdefc4a048a6",
+  "status": "independent PASS",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "e1fb9502e6c89ee4da45f5f9927fd4296dd6b351",
+    "alternate.js": "1748efb487d9eacdae1a2952fac92231406566cb",
+    "rows.json": "16bae91ab03e97534b0aa6e55482eebf80511045",
+    "source-checks.json": "b4727466190961fd8625cab485dd32893ee6fe73",
+    "ledger-checks.json": "8af6958d6f0950feab906d60ebc4a51bcf500dd9",
+    "original-replay.json": "b29f75701912398064bb8d2278a8023281e8ac12"
+  },
+  "checks": 82,
+  "strict": 3,
+  "donorGain": "187/3000",
+  "radialIndependent": "4248c196d022de0400b828d7e3791de16266bf35"
+}

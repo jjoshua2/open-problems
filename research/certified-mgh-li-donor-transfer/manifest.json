@@ -1,0 +1,21 @@
+{
+  "status": "author exact pending independent peer",
+  "scope": "three actual scalar MgH Li donor gains, one combined ccECP radial already independently audited pending registration",
+  "files": {
+    "prior-correlated-rows.json": "82878c3522c49bdaa5b1c8e76df2b672312abdf3",
+    "radial-rows.json": "0457021ff3ea0b98e84c8760e92e2a2cb82c0b48",
+    "README.md": "c5f5c9382006165702ec1351a19fcc6552545fd4",
+    "transfer.js": "3450141529730b2e6599b7f5a8e0518c7fef0dc5",
+    "transfer-three.js": "308d1b6aaba47eb9c97d52dc4823fe247f67119c",
+    "factorial-controls.json": "162e6706cf92d323703c43baf3bf9c06fa863dfd",
+    "rows.json": "ae661bc437574518712d51e3fd2b3fe479d35719",
+    "Li-source.json": "35f7e86dee9e53a292861f7381c015ed6cb422ae",
+    "MgH-sources.json": "979a55387bfa4f2b6b53c765d0431ec921b517f3"
+  },
+  "strict": 3,
+  "donorGain": "187/3000",
+  "radialAuthor": "bf6ded2f14403b683bb966058b7c153665c088b2",
+  "radialPeer": "4248c196d022de0400b828d7e3791de16266bf35",
+  "LiAuthor": "6e40a898177fde3254c58267b52eada311891200",
+  "LiPeer": "ee6203a91c20a966b9657bf31957bb911b14a011"
+}

@@ -1,0 +1,115 @@
+{
+  "out": [
+    {
+      "id": "Molecule/HMg-R3.26866_q0_s1_none_bfd",
+      "pin": "38731cf8259f05388464ee8ce4e285877cc670dc",
+      "live": "38731cf8259f05388464ee8ce4e285877cc670dc",
+      "exact": true,
+      "params": {
+        "formula": "HMg",
+        "name": "MgH",
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 1,
+        "basis": "none",
+        "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF; on Mg only, H all-electron",
+        "core_electrons": 10,
+        "geometry": [
+          {
+            "el": "Mg",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              3.2686592776601873
+            ]
+          }
+        ],
+        "geometry_source": "CCCBDB Release 22 experimental geometry for MgH (magnesium monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula MgH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Mg (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.7297)"
+      }
+    },
+    {
+      "id": "Molecule/HMg-R3.26866_q0_s1_none_ccecp",
+      "pin": "35d27a72be33f1f481a4a18df2b27cab24c01728",
+      "live": "35d27a72be33f1f481a4a18df2b27cab24c01728",
+      "exact": true,
+      "params": {
+        "formula": "HMg",
+        "name": "MgH",
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 1,
+        "basis": "none",
+        "variant": "ccECP (Annaberdiyev et al.), from PySCF; on Mg only, H all-electron",
+        "core_electrons": 10,
+        "geometry": [
+          {
+            "el": "Mg",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              3.2686592776601873
+            ]
+          }
+        ],
+        "geometry_source": "CCCBDB Release 22 experimental geometry for MgH (magnesium monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula MgH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Mg (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.7297)"
+      }
+    },
+    {
+      "id": "Molecule/HMg-R3.26866_q0_s1_none_stu",
+      "pin": "a50bb11de34059740a6a7db96c6a73e561cd4ef0",
+      "live": "a50bb11de34059740a6a7db96c6a73e561cd4ef0",
+      "exact": true,
+      "params": {
+        "formula": "HMg",
+        "name": "MgH",
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 1,
+        "basis": "none",
+        "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF; on Mg only, H all-electron",
+        "core_electrons": 10,
+        "geometry": [
+          {
+            "el": "Mg",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              3.2686592776601873
+            ]
+          }
+        ],
+        "geometry_source": "CCCBDB Release 22 experimental geometry for MgH (magnesium monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula MgH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Mg (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.7297)"
+      }
+    }
+  ],
+  "rows": [
+    "Molecule/HMg-R3.26866_q0_s1_none_bfd,-3300076295197673991127486787/2627619508287092700000000000,-3300076295197673991127486787/875873169429030900000000000,-1.255918630832874,-3.767755892498621,3,MOLECULE-ECP-CORRELATED-H-AUX,ready; independently audited full continuum fixed species; inherited exact scalar ECP radial floors,Scalar semilocal ECP hydrides: correlated Coulomb auxiliary transfer (2026-12-26 UTC),7492,3,dea37098a89e493f45e4870a8c48c59180bf102f,https://github.com/jjoshua2/open-problems/blob/91cdca1e498b674f4048ea2bc85c007de93cd600/CERTIFIED_LOWER_BOUNDS.md#L7492",
+    "Molecule/HMg-R3.26866_q0_s1_none_ccecp,-30789605293449334470842129699/14889843880293525300000000000,-30789605293449334470842129699/4963281293431175100000000000,-2.067825931620337,-6.203477794861011,3,MOLECULE-ECP-CORRELATED-H-AUX,ready; independently audited full continuum fixed species; inherited exact scalar ECP radial floors,Scalar semilocal ECP hydrides: correlated Coulomb auxiliary transfer (2026-12-26 UTC),7496,3,dea37098a89e493f45e4870a8c48c59180bf102f,https://github.com/jjoshua2/open-problems/blob/91cdca1e498b674f4048ea2bc85c007de93cd600/CERTIFIED_LOWER_BOUNDS.md#L7496",
+    "Molecule/HMg-R3.26866_q0_s1_none_stu,-6227116674315118375125298601/4963281293431175100000000000,-6227116674315118375125298601/1654427097810391700000000000,-1.254637064910387,-3.763911194731161,3,MOLECULE-ECP-CORRELATED-H-AUX,ready; independently audited full continuum fixed species; inherited exact scalar ECP radial floors,Scalar semilocal ECP hydrides: correlated Coulomb auxiliary transfer (2026-12-26 UTC),7501,3,dea37098a89e493f45e4870a8c48c59180bf102f,https://github.com/jjoshua2/open-problems/blob/91cdca1e498b674f4048ea2bc85c007de93cd600/CERTIFIED_LOWER_BOUNDS.md#L7501"
+  ],
+  "csv": "4353ad195d89d58cd38b7ec916e514637caa39f9"
+}

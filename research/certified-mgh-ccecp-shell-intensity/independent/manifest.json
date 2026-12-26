@@ -1,0 +1,14 @@
+{
+  "author": "bf6ded2f14403b683bb966058b7c153665c088b2",
+  "status": "independent PASS",
+  "files": {
+    "audit": "6c6841b9d751b080082565d33333e6e6718a8420",
+    "alternate": "e95ed61cfeac44d3a7824f5f353f7ea609cdc7ee",
+    "rows": "0457021ff3ea0b98e84c8760e92e2a2cb82c0b48",
+    "sources": "38cf72efabaac2855cf8ee2c2b62417b139e71ca"
+  },
+  "nodes": 2254,
+  "inertiaChecks": 8,
+  "strict": 1,
+  "matchedPrior": true
+}

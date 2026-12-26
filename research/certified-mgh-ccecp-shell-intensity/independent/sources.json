@@ -1,0 +1,52 @@
+{
+  "path": "data/Molecule/HMg-R3.26866_q0_s1_none_ccecp.json",
+  "pin": "35d27a72be33f1f481a4a18df2b27cab24c01728",
+  "live": "35d27a72be33f1f481a4a18df2b27cab24c01728",
+  "exact": true,
+  "params": {
+    "formula": "HMg",
+    "name": "MgH",
+    "charge": 0,
+    "N_up": 2,
+    "N_dn": 1,
+    "basis": "none",
+    "variant": "ccECP (Annaberdiyev et al.), from PySCF; on Mg only, H all-electron",
+    "core_electrons": 10,
+    "geometry": [
+      {
+        "el": "Mg",
+        "r": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "el": "H",
+        "r": [
+          0,
+          0,
+          3.2686592776601873
+        ]
+      }
+    ],
+    "geometry_source": "CCCBDB Release 22 experimental geometry for MgH (magnesium monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula MgH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Mg (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.7297)"
+  },
+  "prior": "Molecule/HMg-R3.26866_q0_s1_none_ccecp,-30789605293449334470842129699/14889843880293525300000000000,-30789605293449334470842129699/4963281293431175100000000000,-2.067825931620337,-6.203477794861011,3,MOLECULE-ECP-CORRELATED-H-AUX,ready; independently audited full continuum fixed species; inherited exact scalar ECP radial floors,Scalar semilocal ECP hydrides: correlated Coulomb auxiliary transfer (2026-12-26 UTC),7496,3,b7ce800f830ad667134cac5d58fe5480195c67e7,https://github.com/jjoshua2/open-problems/blob/f76d6927e830b441cb612f7105471833605f0197/CERTIFIED_LOWER_BOUNDS.md#L7496",
+  "priorMatch": true,
+  "csv": "5249ac0a8af0a89a210a13442ff7270d7edbcc3e",
+  "tables": [
+    {
+      "ref": "fc9995cad1318409303ba939d230d02196aa8109",
+      "sha": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+      "match": true,
+      "error": false
+    },
+    {
+      "ref": "308370083eae98fb0d3d9286a7fe8e3ecf2cc0ee",
+      "sha": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+      "match": true,
+      "error": false
+    }
+  ]
+}

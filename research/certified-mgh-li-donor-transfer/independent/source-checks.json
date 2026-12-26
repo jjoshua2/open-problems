@@ -1,0 +1,62 @@
+[
+  {
+    "path": "data/Atom/Li_q0_s1_none.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+    "ok": true,
+    "error": false,
+    "geometry": null
+  },
+  {
+    "path": "data/Atom/Li_q0_s1_none.json",
+    "sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+    "ok": true,
+    "error": false,
+    "geometry": null
+  },
+  {
+    "path": "data/Molecule/HMg-R3.26866_q0_s1_none_bfd.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "38731cf8259f05388464ee8ce4e285877cc670dc",
+    "ok": true,
+    "error": false,
+    "geometry": "3.2686592776601873"
+  },
+  {
+    "path": "data/Molecule/HMg-R3.26866_q0_s1_none_bfd.json",
+    "sha": "38731cf8259f05388464ee8ce4e285877cc670dc",
+    "ok": true,
+    "error": false,
+    "geometry": "3.2686592776601873"
+  },
+  {
+    "path": "data/Molecule/HMg-R3.26866_q0_s1_none_ccecp.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "35d27a72be33f1f481a4a18df2b27cab24c01728",
+    "ok": true,
+    "error": false,
+    "geometry": "3.2686592776601873"
+  },
+  {
+    "path": "data/Molecule/HMg-R3.26866_q0_s1_none_ccecp.json",
+    "sha": "35d27a72be33f1f481a4a18df2b27cab24c01728",
+    "ok": true,
+    "error": false,
+    "geometry": "3.2686592776601873"
+  },
+  {
+    "path": "data/Molecule/HMg-R3.26866_q0_s1_none_stu.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "a50bb11de34059740a6a7db96c6a73e561cd4ef0",
+    "ok": true,
+    "error": false,
+    "geometry": "3.2686592776601873"
+  },
+  {
+    "path": "data/Molecule/HMg-R3.26866_q0_s1_none_stu.json",
+    "sha": "a50bb11de34059740a6a7db96c6a73e561cd4ef0",
+    "ok": true,
+    "error": false,
+    "geometry": "3.2686592776601873"
+  }
+]

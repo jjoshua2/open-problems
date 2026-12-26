@@ -1,0 +1,23 @@
+{
+  "status": "author exact pending independent audit",
+  "scope": "one actual MgH direct radial reference shell intensity scaling",
+  "priorArchive": "ff4e939305e30dcb04bc42a25287a5255a8ac1cc",
+  "priorAuthor": "ec0527e915ce9963920879c0fc631cf93a99da91",
+  "priorPeer": "992e68140fed640be8fcab550850d91f1ecf5425",
+  "files": {
+    "README.md": "d588fb49079d198f534409bf08ffed0d3aaae792",
+    "exact.js": "9fac4e7c1f3edca7e2cac57b7614a581662cf418",
+    "assemble.js": "82874537a7b48a9a2d4439d6eecd4112d25ef6ac",
+    "source.json": "13262d4be91dafc325ff98f38ccc3c5c007e0ceb",
+    "old-cert.json": "02f27eb0a9cc640e41307dfe2e1a37b151a9f1d5",
+    "rows.json": "0457021ff3ea0b98e84c8760e92e2a2cb82c0b48",
+    "numeric-screen.js": "b0a97369b733e6bbb38b4486ca9a241482e98113",
+    "screen.json": "a24683957facee0ec09d5c653ea26d132f4a92d3",
+    "pyscf-v2.3.0-ccECP.dat": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+    "pyscf-v2.11.0-ccECP.dat": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+    "PYSCF_APACHE_2.0.txt": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+    "SOURCES.md": "dbbf292516e7167ef4fb7859f0e7cdf976cddc11"
+  },
+  "strict": 1,
+  "matchedPrior": true
+}

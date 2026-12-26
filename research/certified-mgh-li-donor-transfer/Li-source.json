@@ -1,0 +1,15 @@
+{
+  "path": "data/Atom/Li_q0_s1_none.json",
+  "pin": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+  "live": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+  "params": {
+    "element": "Li",
+    "Z": 3,
+    "charge": 0,
+    "N_up": 2,
+    "N_dn": 1,
+    "basis": "none"
+  },
+  "active": "Atom/Li_q0_s1_none,-7803/1000,-7803/1000,-7.803,-7.803,1,ATOM-LI-N4-CROSS-RESERVE,ready; independent exact full continuum fixed species lower; no neutral binding or global record,Exact lithium n4 cross-reserve continuum lower (2026-12-26 UTC),7518,6,dea37098a89e493f45e4870a8c48c59180bf102f,https://github.com/jjoshua2/open-problems/blob/91cdca1e498b674f4048ea2bc85c007de93cd600/CERTIFIED_LOWER_BOUNDS.md#L7518",
+  "csv": "4353ad195d89d58cd38b7ec916e514637caa39f9"
+}

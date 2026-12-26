@@ -7565,3 +7565,22 @@ Exact full continuum dilation at fixed neutral H chain length, unit geometry and
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Atom/C_q1_s1_none | -194/5 Ha | -194/5 | ATOM-CPLUS-N4-SPARSE-COMPARISON | ready; independent exact full continuum fixed species lower; no physical upper or global record |
+
+
+### Exact MgH ccECP scalar radial shell-intensity lower (2026-12-26 UTC)
+
+[Author exact proof](research/certified-mgh-ccecp-shell-intensity/README.md), [independent PASS](research/certified-mgh-ccecp-shell-intensity/independent/audit.md), [exact rows](research/certified-mgh-ccecp-shell-intensity/rows.json). Actual neutral three-valence-electron fixed2up1dn basis-none Mg-only scalar ccECP, H bare and exact nuclear R=3.2686592776601873 bohr. Matched direct radial shell intensity 5/8 versus1 with same historical Li−7.99 donor; Newton/Coulomb-square lower and exact radial inertia all2254 nodes and8 thresholds; no orbital cutoff or physical assignment. Total lower −6.203477794861012→−5.854758904240552, gain .348718890620459. This intermediate historical row is retained before subsequent independent donor enrichment below; no new coverage, binding, phase, record, upper or TDL.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---|---|---|---|
+| Molecule/HMg-R3.26866_q0_s1_none_ccecp | -116235261387866931976502793107/59559375521174101200000000000 Ha/e | -116235261387866931976502793107/19853125173724700400000000000 | MOLECULE-MGH-SHELL-INTENSITY | ready; independently audited full continuum fixed species; named scalar ECP only |
+
+### Exact MgH same-species Li Coulomb auxiliary donor enrichment (2026-12-26 UTC)
+
+[Author exact proof](research/certified-mgh-li-donor-transfer/README.md), [independent PASS](research/certified-mgh-li-donor-transfer/independent/INDEPENDENT_AUDIT.md), [factorial controls](research/certified-mgh-li-donor-transfer/factorial-controls.json), [exact rows](research/certified-mgh-li-donor-transfer/rows.json). Three existing actual neutral MgH scalar BFD/ccECP/STU variants, fixed2up1dn, core10 and H bare; STU CPP omitted. Same full continuum form split retains T and W once and effective nuclear +2/R once, no actual Li substitution. Independently audited fixed-species all-electron Li lower −7.803 replaces historical −7.99 in H-centred mathematical Coulomb auxiliary, exact concavity chord with e(0)=−9/8; weighted total gain187/3000 for each. ccECP combines independently verified shell enrichment above, retaining all four exact factorial controls and old history; no double-counted IDs. Exact per-electron normalization divides3, all three strict versus active historical floors. No new radial or atomic solve, physical charge assignment, neutral/ionic binding, phase, TDL, upper or nominal record.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---|---|---|---|
+| Molecule/HMg-R3.26866_q0_s1_none_bfd | -3245480200969931065027486787/2627619508287092700000000000 Ha/e | -3245480200969931065027486787/875873169429030900000000000 | MOLECULE-MGH-LI-DONOR-TRANSFER | ready; independently audited full continuum fixed species; named scalar ECP only |
+| Molecule/HMg-R3.26866_q0_s1_none_ccecp | -38332583306234919661634264369/19853125173724700400000000000 Ha/e | -38332583306234919661634264369/6617708391241566800000000000 | MOLECULE-MGH-LI-DONOR-TRANSFER | ready; independently audited full continuum fixed species; named scalar ECP only |
+| Molecule/HMg-R3.26866_q0_s1_none_stu | -18371972155654811877475895803/14889843880293525300000000000 Ha/e | -18371972155654811877475895803/4963281293431175100000000000 | MOLECULE-MGH-LI-DONOR-TRANSFER | ready; independently audited full continuum fixed species; named scalar ECP only |
