@@ -1,0 +1,10 @@
+{
+  "path": "tdl/Heisenberg/pyrochlore_inf.json",
+  "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "pinSha": "94098c095d1818765e1a2544a536fcebc9a6684d",
+  "liveSha": "94098c095d1818765e1a2544a536fcebc9a6684d",
+  "pinLiveEqual": true,
+  "activeLedger": "c6833a9bbbe98d4ddfe08299891805bb2b671776",
+  "entropyRows": "78db5f6d9a4ade7db3e1a91d3196bc2866eee64e",
+  "energyProof": "1165e280ca2aeabfdd49aedc8721977ea51c588c"
+}

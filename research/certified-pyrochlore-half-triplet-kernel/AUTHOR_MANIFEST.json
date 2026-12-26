@@ -1,0 +1,16 @@
+{
+  "scope": "actual spin-half pyrochlore exact triplet kernel / local multiplet and macroscopic support, author pending independent",
+  "files": {
+    "README.md": "384a14148ea64de2d4f2810b0a8b5c4aa58c7a29",
+    "verify.js": "77b5e12d7c490bda1bbe85da639c554f53193a5f",
+    "inputs.json": "ff399730c770badb3693553cc32c67f73b12954e",
+    "rows.json": "dd3de59e00b4a260275aef8650d9cd3b066ef579",
+    "official.json": "94098c095d1818765e1a2544a536fcebc9a6684d",
+    "source-receipt.json": "21bd288c7faa07da32b4e3942e8d5e7e754f51dd",
+    "active-energy-proof.md": "1165e280ca2aeabfdd49aedc8721977ea51c588c",
+    "active-registry-excerpt.txt": "cf45322f03d6d6be8bd94fdc45a13bea0efa43f7",
+    "screen.js": "f655dd7b003c7353afdfaa50d1e87c411aff3099",
+    "screen-rows.json": "78e6aec7b158e95c59402907ca337a657459fb45",
+    "refined-screen-rows.json": "68ffe2e0bd0e457cee528ec1e6bf8ce859beb60f"
+  }
+}

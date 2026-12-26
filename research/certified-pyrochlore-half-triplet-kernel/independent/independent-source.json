@@ -1,0 +1,38 @@
+{
+  "official": [
+    {
+      "sha": "94098c095d1818765e1a2544a536fcebc9a6684d",
+      "exact": true
+    },
+    {
+      "sha": "94098c095d1818765e1a2544a536fcebc9a6684d",
+      "exact": true
+    }
+  ],
+  "entropySame": true,
+  "entropyBlob": "78db5f6d9a4ade7db3e1a91d3196bc2866eee64e",
+  "entropyAudit": "459d203fb0f445cc13dbe7530a9a90bba7368cde",
+  "anchorPinned": [
+    "| Heisenberg/pyrochlore_inf | -5162366279/10000000000 = -0.5162366279 | -4886423/10000000 = -0.4886423 | [-2.0649465116,-1.9545692] | -0.489472 | 94098c095d1818765e1a2544a536fcebc9a6684d |"
+  ],
+  "anchorLive": [
+    "| Heisenberg/pyrochlore_inf | -5162366279/10000000000 = -0.5162366279 | -4886423/10000000 = -0.4886423 | [-2.0649465116,-1.9545692] | -0.489472 | 94098c095d1818765e1a2544a536fcebc9a6684d |"
+  ],
+  "liveLedger": "c6833a9bbbe98d4ddfe08299891805bb2b671776",
+  "entropySourceStructure": "rows property, all six exact identical",
+  "originalHostedReplayExact": true,
+  "originalManifest": "1b06d0d1f704148e771688899c37074386538b2b",
+  "authorFilesRead": [
+    "README.md",
+    "verify.js",
+    "inputs.json",
+    "rows.json",
+    "source-receipt.json",
+    "active-energy-proof.md",
+    "active-registry-excerpt.txt",
+    "screen-rows.json",
+    "refined-screen-rows.json",
+    "official.json",
+    "screen.js"
+  ]
+}

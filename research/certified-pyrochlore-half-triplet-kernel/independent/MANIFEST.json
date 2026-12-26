@@ -1,0 +1,42 @@
+{
+  "status": "INDEPENDENT PASS",
+  "author": "1b06d0d1f704148e771688899c37074386538b2b",
+  "scope": "Compatible spin-half pyrochlore TDL triplet kernel, p1/p2/p0 local means and separate macro B1 spectral event; no phase or energy changes.",
+  "files": [
+    {
+      "path": "INDEPENDENT_AUDIT.md",
+      "sha": "2424aff0f8525118c07cb9c170d9ca49110f5a55",
+      "length": 8717
+    },
+    {
+      "path": "independent.js",
+      "sha": "89906175cab817a781b93caf29a86ecacbd06a08",
+      "length": 10651
+    },
+    {
+      "path": "independent-rows.json",
+      "sha": "0a597feb45e7d05bdc66f823106e1c1c199d92e1",
+      "length": 41657
+    },
+    {
+      "path": "independent-source.json",
+      "sha": "cca6e6940eddaaf3b0bcad0be0e73df12c034fa9",
+      "length": 1303
+    }
+  ],
+  "checks": {
+    "full127plus1States": 128,
+    "sectorBlocks": 8,
+    "positiveForms": 3,
+    "metricTests": 2000,
+    "quotients": 4,
+    "thermalRows": 13,
+    "rampRows": 65,
+    "rampStrict": 49,
+    "rampNonwins": 16,
+    "entropyGains": 5,
+    "dimerGains": 5,
+    "strictVsGlobal": 10,
+    "originalReplayExact": true
+  }
+}
