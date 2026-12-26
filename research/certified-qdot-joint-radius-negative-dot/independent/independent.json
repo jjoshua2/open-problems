@@ -1,0 +1,644 @@
+{
+  "counts": {
+    "joint": 15,
+    "conditional": 13,
+    "reverse": 0,
+    "marginal": 14,
+    "rows": 60,
+    "strictNew": 1
+  },
+  "detail": [
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "z": "ground",
+      "x": "9",
+      "cxFloor": "9/5",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "z": "ground",
+      "x": "54/5",
+      "cxFloor": "54/25",
+      "joint": true,
+      "conditional": true,
+      "reverse": false,
+      "marginal": true
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "z": "ground",
+      "x": "63/5",
+      "cxFloor": "63/25",
+      "joint": true,
+      "conditional": true,
+      "reverse": false,
+      "marginal": true
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "z": "ground",
+      "x": "72/5",
+      "cxFloor": "72/25",
+      "joint": true,
+      "conditional": true,
+      "reverse": false,
+      "marginal": true
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "z": "ground",
+      "x": "81/5",
+      "cxFloor": "81/25",
+      "joint": true,
+      "conditional": true,
+      "reverse": false,
+      "marginal": true
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "z": "ground",
+      "x": "18",
+      "cxFloor": "18/5",
+      "joint": true,
+      "conditional": true,
+      "reverse": false,
+      "marginal": true
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.1",
+      "z": "ground",
+      "x": "9",
+      "cxFloor": "9/5",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.1",
+      "z": "ground",
+      "x": "54/5",
+      "cxFloor": "54/25",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.1",
+      "z": "ground",
+      "x": "63/5",
+      "cxFloor": "63/25",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.1",
+      "z": "ground",
+      "x": "72/5",
+      "cxFloor": "72/25",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.1",
+      "z": "ground",
+      "x": "81/5",
+      "cxFloor": "81/25",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.1",
+      "z": "ground",
+      "x": "18",
+      "cxFloor": "18/5",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w100",
+      "z": "ground",
+      "x": "9",
+      "cxFloor": "9/5",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w100",
+      "z": "ground",
+      "x": "54/5",
+      "cxFloor": "54/25",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w100",
+      "z": "ground",
+      "x": "63/5",
+      "cxFloor": "63/25",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w100",
+      "z": "ground",
+      "x": "72/5",
+      "cxFloor": "72/25",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w100",
+      "z": "ground",
+      "x": "81/5",
+      "cxFloor": "81/25",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w100",
+      "z": "ground",
+      "x": "18",
+      "cxFloor": "18/5",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w0.25",
+      "z": "ground",
+      "x": "3",
+      "cxFloor": "3/2",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w0.25",
+      "z": "ground",
+      "x": "18/5",
+      "cxFloor": "9/5",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w0.25",
+      "z": "ground",
+      "x": "21/5",
+      "cxFloor": "21/10",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w0.25",
+      "z": "ground",
+      "x": "24/5",
+      "cxFloor": "12/5",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w0.25",
+      "z": "ground",
+      "x": "27/5",
+      "cxFloor": "27/10",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w0.25",
+      "z": "ground",
+      "x": "6",
+      "cxFloor": "3",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_9_O_6_3_w0.04",
+      "z": "ground",
+      "x": "18",
+      "cxFloor": "9/4",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_9_O_6_3_w0.04",
+      "z": "ground",
+      "x": "108/5",
+      "cxFloor": "27/10",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_9_O_6_3_w0.04",
+      "z": "ground",
+      "x": "126/5",
+      "cxFloor": "63/20",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_9_O_6_3_w0.04",
+      "z": "ground",
+      "x": "144/5",
+      "cxFloor": "18/5",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_9_O_6_3_w0.04",
+      "z": "ground",
+      "x": "162/5",
+      "cxFloor": "81/20",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_9_O_6_3_w0.04",
+      "z": "ground",
+      "x": "36",
+      "cxFloor": "9/2",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "z": "16",
+      "x": "9",
+      "cxFloor": "1799999594873/1000000000000",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "z": "16",
+      "x": "54/5",
+      "cxFloor": "269999939231/125000000000",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "z": "16",
+      "x": "63/5",
+      "cxFloor": "1259999716411/500000000000",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "z": "16",
+      "x": "72/5",
+      "cxFloor": "2879999351797/1000000000000",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "z": "16",
+      "x": "81/5",
+      "cxFloor": "809999817693/250000000000",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "z": "16",
+      "x": "18",
+      "cxFloor": "1799999594873/500000000000",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "z": "32",
+      "x": "9",
+      "cxFloor": "1799999999999/1000000000000",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "z": "32",
+      "x": "54/5",
+      "cxFloor": "2159999999999/1000000000000",
+      "joint": true,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "z": "32",
+      "x": "63/5",
+      "cxFloor": "2519999999999/1000000000000",
+      "joint": true,
+      "conditional": true,
+      "reverse": false,
+      "marginal": true
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "z": "32",
+      "x": "72/5",
+      "cxFloor": "2879999999999/1000000000000",
+      "joint": true,
+      "conditional": true,
+      "reverse": false,
+      "marginal": true
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "z": "32",
+      "x": "81/5",
+      "cxFloor": "3239999999999/1000000000000",
+      "joint": true,
+      "conditional": true,
+      "reverse": false,
+      "marginal": true
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "z": "32",
+      "x": "18",
+      "cxFloor": "3599999999999/1000000000000",
+      "joint": true,
+      "conditional": true,
+      "reverse": false,
+      "marginal": true
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "z": "64",
+      "x": "9",
+      "cxFloor": "1799999999999/1000000000000",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "z": "64",
+      "x": "54/5",
+      "cxFloor": "2159999999999/1000000000000",
+      "joint": true,
+      "conditional": false,
+      "reverse": false,
+      "marginal": true
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "z": "64",
+      "x": "63/5",
+      "cxFloor": "2519999999999/1000000000000",
+      "joint": true,
+      "conditional": true,
+      "reverse": false,
+      "marginal": true
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "z": "64",
+      "x": "72/5",
+      "cxFloor": "2879999999999/1000000000000",
+      "joint": true,
+      "conditional": true,
+      "reverse": false,
+      "marginal": true
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "z": "64",
+      "x": "81/5",
+      "cxFloor": "3239999999999/1000000000000",
+      "joint": true,
+      "conditional": true,
+      "reverse": false,
+      "marginal": true
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "z": "64",
+      "x": "18",
+      "cxFloor": "3599999999999/1000000000000",
+      "joint": true,
+      "conditional": true,
+      "reverse": false,
+      "marginal": true
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w100",
+      "z": "8",
+      "x": "9",
+      "cxFloor": "179879273953/100000000000",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w100",
+      "z": "8",
+      "x": "54/5",
+      "cxFloor": "539637821859/250000000000",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w100",
+      "z": "8",
+      "x": "63/5",
+      "cxFloor": "1259154917671/500000000000",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w100",
+      "z": "8",
+      "x": "72/5",
+      "cxFloor": "179879273953/62500000000",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w100",
+      "z": "8",
+      "x": "81/5",
+      "cxFloor": "1618913465577/500000000000",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w100",
+      "z": "8",
+      "x": "18",
+      "cxFloor": "179879273953/50000000000",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w100",
+      "z": "64",
+      "x": "9",
+      "cxFloor": "1799999999999/1000000000000",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w100",
+      "z": "64",
+      "x": "54/5",
+      "cxFloor": "2159999999999/1000000000000",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w100",
+      "z": "64",
+      "x": "63/5",
+      "cxFloor": "2519999999999/1000000000000",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w100",
+      "z": "64",
+      "x": "72/5",
+      "cxFloor": "2879999999999/1000000000000",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w100",
+      "z": "64",
+      "x": "81/5",
+      "cxFloor": "3239999999999/1000000000000",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w100",
+      "z": "64",
+      "x": "18",
+      "cxFloor": "3599999999999/1000000000000",
+      "joint": false,
+      "conditional": false,
+      "reverse": false,
+      "marginal": false
+    }
+  ],
+  "excAudit": [
+    {
+      "z": "16",
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "independent": "675211858823/500000000000000000",
+      "given": "675211859/500000000000000"
+    },
+    {
+      "z": "32",
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "independent": "15197/100000000000000000",
+      "given": "19/125000000000000"
+    },
+    {
+      "z": "64",
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "independent": "1/1000000000000000000",
+      "given": "1/1000000000000000"
+    },
+    {
+      "z": "8",
+      "id": "QDot2D/harmonic_6_O_3_3_w100",
+      "independent": "252498896745883/62500000000000000",
+      "given": "807996469587/200000000000000"
+    },
+    {
+      "z": "64",
+      "id": "QDot2D/harmonic_6_O_3_3_w100",
+      "independent": "1/1000000000000000000",
+      "given": "1/1000000000000000"
+    }
+  ]
+}

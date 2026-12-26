@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+    "z": "ground",
+    "A": 9,
+    "actual_A_upper": "499985550541/500000000000",
+    "free_A_interval": [
+      "201548325133/250000000000",
+      "806193300533/1000000000000"
+    ],
+    "cases": [
+      {
+        "ratio": "1",
+        "Ycut": "9",
+        "actual_joint_lower": "358581992847/1000000000000",
+        "free_joint_upper": "50894571317/125000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "179296177889/500000000000",
+        "free_B_given_A": [
+          "252517957087/500000000000",
+          "20201436567/40000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": "417350555889/500000000000",
+        "free_A_given_B_upper": "446783982659/500000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "6/5",
+        "Ycut": "54/5",
+        "actual_joint_lower": "59472355477/200000000000",
+        "free_joint_upper": "23053788501/100000000000",
+        "joint_strict": true,
+        "joint_gain": "534591139/8000000000",
+        "marginal_tail_strict": true,
+        "actual_B_given_A_lower": "148685185533/500000000000",
+        "free_B_given_A": [
+          "7148964301/25000000000",
+          "285958572041/1000000000000"
+        ],
+        "conditional_strict": true,
+        "conditional_gain": "5705899513/500000000000",
+        "actual_A_given_B_lower": "884674878961/1000000000000",
+        "free_A_given_B_upper": "1439543837/1562500000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "7/5",
+        "Ycut": "63/5",
+        "actual_joint_lower": "241063979073/1000000000000",
+        "free_joint_upper": "28171982141/250000000000",
+        "joint_strict": true,
+        "joint_gain": "128376050509/1000000000000",
+        "marginal_tail_strict": true,
+        "actual_B_given_A_lower": "120535472881/500000000000",
+        "free_B_given_A": [
+          "5591112131/40000000000",
+          "34944450819/250000000000"
+        ],
+        "conditional_strict": true,
+        "conditional_gain": "101293142487/1000000000000",
+        "actual_A_given_B_lower": "3678161573/4000000000",
+        "free_A_given_B_upper": "471475659573/500000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "8/5",
+        "Ycut": "72/5",
+        "actual_joint_lower": "9433163303/50000000000",
+        "free_joint_upper": "48798833679/1000000000000",
+        "joint_strict": true,
+        "joint_gain": "139864432381/1000000000000",
+        "marginal_tail_strict": true,
+        "actual_B_given_A_lower": "188668718381/1000000000000",
+        "free_B_given_A": [
+          "30264970973/500000000000",
+          "60529941947/1000000000000"
+        ],
+        "conditional_strict": true,
+        "conditional_gain": "25627755287/200000000000",
+        "actual_A_given_B_lower": "188773047433/200000000000",
+        "free_A_given_B_upper": "47955949411/50000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "9/5",
+        "Ycut": "81/5",
+        "actual_joint_lower": "17430930051/125000000000",
+        "free_joint_upper": "4783264783/250000000000",
+        "joint_strict": true,
+        "joint_gain": "30078595319/250000000000",
+        "marginal_tail_strict": true,
+        "actual_B_given_A_lower": "34862867601/250000000000",
+        "free_B_given_A": [
+          "23732595047/1000000000000",
+          "2966574381/125000000000"
+        ],
+        "conditional_strict": true,
+        "conditional_gain": "28929718839/250000000000",
+        "actual_A_given_B_lower": "960836104901/1000000000000",
+        "free_A_given_B_upper": "242728971537/250000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "2",
+        "Ycut": "18",
+        "actual_joint_lower": "46448977567/500000000000",
+        "free_joint_upper": "3455350671/500000000000",
+        "joint_strict": true,
+        "joint_gain": "2687101681/31250000000",
+        "marginal_tail_strict": true,
+        "actual_B_given_A_lower": "92900639861/1000000000000",
+        "free_B_given_A": [
+          "4286007671/500000000000",
+          "8572015343/1000000000000"
+        ],
+        "conditional_strict": true,
+        "conditional_gain": "84328624519/1000000000000",
+        "actual_A_given_B_lower": "60792267347/62500000000",
+        "free_A_given_B_upper": "979406516733/1000000000000",
+        "reverse_conditional_strict": false
+      }
+    ]
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w0.1",
+    "z": "ground",
+    "A": 9,
+    "actual_A_upper": "995860992829/1000000000000",
+    "free_A_interval": [
+      "201548325133/250000000000",
+      "806193300533/1000000000000"
+    ],
+    "cases": [
+      {
+        "ratio": "1",
+        "Ycut": "9",
+        "actual_joint_lower": "5157753003/250000000000",
+        "free_joint_upper": "50894571317/125000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "828670353/40000000000",
+        "free_B_given_A": [
+          "252517957087/500000000000",
+          "20201436567/40000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": "417350555889/500000000000",
+        "free_A_given_B_upper": "446783982659/500000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "6/5",
+        "Ycut": "54/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "23053788501/100000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "7148964301/25000000000",
+          "285958572041/1000000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "1439543837/1562500000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "7/5",
+        "Ycut": "63/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "28171982141/250000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "5591112131/40000000000",
+          "34944450819/250000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "471475659573/500000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "8/5",
+        "Ycut": "72/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "48798833679/1000000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "30264970973/500000000000",
+          "60529941947/1000000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "47955949411/50000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "9/5",
+        "Ycut": "81/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "4783264783/250000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "23732595047/1000000000000",
+          "2966574381/125000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "242728971537/250000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "2",
+        "Ycut": "18",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "3455350671/500000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "4286007671/500000000000",
+          "8572015343/1000000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "979406516733/1000000000000",
+        "reverse_conditional_strict": false
+      }
+    ]
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w100",
+    "z": "ground",
+    "A": 9,
+    "actual_A_upper": "171506141773/200000000000",
+    "free_A_interval": [
+      "201548325133/250000000000",
+      "806193300533/1000000000000"
+    ],
+    "cases": [
+      {
+        "ratio": "1",
+        "Ycut": "9",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "50894571317/125000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "252517957087/500000000000",
+          "20201436567/40000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "446783982659/500000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "6/5",
+        "Ycut": "54/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "23053788501/100000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "7148964301/25000000000",
+          "285958572041/1000000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "1439543837/1562500000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "7/5",
+        "Ycut": "63/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "28171982141/250000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "5591112131/40000000000",
+          "34944450819/250000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "471475659573/500000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "8/5",
+        "Ycut": "72/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "48798833679/1000000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "30264970973/500000000000",
+          "60529941947/1000000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "47955949411/50000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "9/5",
+        "Ycut": "81/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "4783264783/250000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "23732595047/1000000000000",
+          "2966574381/125000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "242728971537/250000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "2",
+        "Ycut": "18",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "3455350671/500000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "4286007671/500000000000",
+          "8572015343/1000000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "979406516733/1000000000000",
+        "reverse_conditional_strict": false
+      }
+    ]
+  },
+  {
+    "id": "QDot2D/harmonic_3_O_2_1_w0.25",
+    "z": "ground",
+    "A": 3,
+    "actual_A_upper": "948329441409/1000000000000",
+    "free_A_interval": [
+      "703703703703/1000000000000",
+      "87962962963/125000000000"
+    ],
+    "cases": [
+      {
+        "ratio": "1",
+        "Ycut": "3",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "185879770799/500000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "264144937451/500000000000",
+          "528289874903/1000000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "219617352921/250000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "6/5",
+        "Ycut": "18/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "274670439331/1000000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "390321150627/1000000000000",
+          "97580287657/250000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "5670381957/6250000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "7/5",
+        "Ycut": "21/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "195468655713/1000000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "277771247591/1000000000000",
+          "34721405949/125000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "929749463837/1000000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "8/5",
+        "Ycut": "24/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "1687393911/12500000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "95915022309/500000000000",
+          "191830044619/1000000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "236762053861/250000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "9/5",
+        "Ycut": "27/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "90989036301/1000000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "129300209479/1000000000000",
+          "3232505237/25000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "120028339139/125000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "2",
+        "Ycut": "6",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "60122228089/1000000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "42718425221/500000000000",
+          "85436850443/1000000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "1212751897/1250000000",
+        "reverse_conditional_strict": false
+      }
+    ]
+  },
+  {
+    "id": "QDot2D/harmonic_9_O_6_3_w0.04",
+    "z": "ground",
+    "A": 18,
+    "actual_A_upper": "1",
+    "free_A_interval": [
+      "439989865481/500000000000",
+      "879979730963/1000000000000"
+    ],
+    "cases": [
+      {
+        "ratio": "1",
+        "Ycut": "18",
+        "actual_joint_lower": "62390002907/500000000000",
+        "free_joint_upper": "435234075293/1000000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "62390002907/500000000000",
+        "free_B_given_A": [
+          "494595568487/1000000000000",
+          "61824446061/125000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": "447300387719/500000000000",
+        "free_A_given_B_upper": "928702100889/1000000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "6/5",
+        "Ycut": "108/5",
+        "actual_joint_lower": "4124453281/100000000000",
+        "free_joint_upper": "45334534041/250000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "4124453281/100000000000",
+        "free_B_given_A": [
+          "824283241/4000000000",
+          "206070810251/1000000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": "46639724363/50000000000",
+        "free_A_given_B_upper": "950751026113/1000000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "7/5",
+        "Ycut": "126/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "54227744573/1000000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "15405964099/250000000000",
+          "61623856397/1000000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "241774081817/250000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "8/5",
+        "Ycut": "144/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "12317602139/1000000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "3499399391/250000000000",
+          "2799519513/200000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "978389279187/1000000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "9/5",
+        "Ycut": "162/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "558753009/250000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "317480613/125000000000",
+          "507968981/200000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "985940535631/1000000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "2",
+        "Ycut": "36",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "67452309/200000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "383260583/1000000000000",
+          "47907573/125000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "247726281827/250000000000",
+        "reverse_conditional_strict": false
+      }
+    ]
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+    "z": "16",
+    "A": 9,
+    "actual_A_upper": "499998674597/500000000000",
+    "free_A_interval": [
+      "201547987527/250000000000",
+      "201548662739/250000000000"
+    ],
+    "cases": [
+      {
+        "ratio": "1",
+        "Ycut": "9",
+        "actual_joint_lower": "101922185627/500000000000",
+        "free_joint_upper": "1272368503/3125000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "203844911607/1000000000000",
+        "free_B_given_A": [
+          "10100667863/20000000000",
+          "63129804401/125000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": "834701044811/1000000000000",
+        "free_A_given_B_upper": "893573577327/1000000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "6/5",
+        "Ycut": "54/5",
+        "actual_joint_lower": "63927602851/500000000000",
+        "free_joint_upper": "230539235433/1000000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "63927772311/500000000000",
+        "free_B_given_A": [
+          "4468069031/15625000000",
+          "57192145221/200000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": "55292176431/62500000000",
+        "free_A_given_B_upper": "460659212281/500000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "7/5",
+        "Ycut": "63/5",
+        "actual_joint_lower": "11595191223/200000000000",
+        "free_joint_upper": "28172319747/250000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "28988054899/500000000000",
+        "free_B_given_A": [
+          "436799669/3125000000",
+          "139779712477/1000000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": "183908069523/200000000000",
+        "free_A_given_B_upper": "23574331873/25000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "8/5",
+        "Ycut": "72/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "48800184103/1000000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "12105633099/200000000000",
+          "60531718403/1000000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "959170988471/1000000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "9/5",
+        "Ycut": "81/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "4783602389/250000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "4746176047/200000000000",
+          "23734309867/1000000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "971050958077/1000000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "2",
+        "Ycut": "18",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "1382410353/200000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "2142581481/250000000000",
+          "4286852383/500000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "195957084121/200000000000",
+        "reverse_conditional_strict": false
+      }
+    ]
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+    "z": "32",
+    "A": 9,
+    "actual_A_upper": "249996784307/250000000000",
+    "free_A_interval": [
+      "201548325133/250000000000",
+      "806193300533/1000000000000"
+    ],
+    "cases": [
+      {
+        "ratio": "1",
+        "Ycut": "9",
+        "actual_joint_lower": "76494378621/250000000000",
+        "free_joint_upper": "407156570537/1000000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "305981450253/1000000000000",
+        "free_B_given_A": [
+          "252517957087/500000000000",
+          "7891186159/15625000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": "417350555889/500000000000",
+        "free_A_given_B_upper": "893567965319/1000000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "6/5",
+        "Ycut": "54/5",
+        "actual_joint_lower": "119868229267/500000000000",
+        "free_joint_upper": "23053788501/100000000000",
+        "joint_strict": true,
+        "joint_gain": "2299643381/250000000000",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "239739542249/1000000000000",
+        "free_B_given_A": [
+          "7148964301/25000000000",
+          "142979286021/500000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": "884674878961/1000000000000",
+        "free_A_given_B_upper": "921308055681/1000000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "7/5",
+        "Ycut": "63/5",
+        "actual_joint_lower": "35764304177/200000000000",
+        "free_joint_upper": "28171982141/250000000000",
+        "joint_strict": true,
+        "joint_gain": "66133592321/1000000000000",
+        "marginal_tail_strict": true,
+        "actual_B_given_A_lower": "35764764211/200000000000",
+        "free_B_given_A": [
+          "5591112131/40000000000",
+          "34944450819/250000000000"
+        ],
+        "conditional_strict": true,
+        "conditional_gain": "39046017779/1000000000000",
+        "actual_A_given_B_lower": "3678161573/4000000000",
+        "free_A_given_B_upper": "235737829787/250000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "8/5",
+        "Ycut": "72/5",
+        "actual_joint_lower": "122123279359/1000000000000",
+        "free_joint_upper": "48798833679/1000000000000",
+        "joint_strict": true,
+        "joint_gain": "916555571/12500000000",
+        "marginal_tail_strict": true,
+        "actual_B_given_A_lower": "122124850223/1000000000000",
+        "free_B_given_A": [
+          "30264970973/500000000000",
+          "60529941947/1000000000000"
+        ],
+        "conditional_strict": true,
+        "conditional_gain": "15398727069/250000000000",
+        "actual_A_given_B_lower": "188773047433/200000000000",
+        "free_A_given_B_upper": "479559494113/500000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "9/5",
+        "Ycut": "81/5",
+        "actual_joint_lower": "17217781671/250000000000",
+        "free_joint_upper": "4783264783/250000000000",
+        "joint_strict": true,
+        "joint_gain": "1554314611/31250000000",
+        "marginal_tail_strict": true,
+        "actual_B_given_A_lower": "8609001571/125000000000",
+        "free_B_given_A": [
+          "23732595047/1000000000000",
+          "23732595049/1000000000000"
+        ],
+        "conditional_strict": true,
+        "conditional_gain": "564242719/12500000000",
+        "actual_A_given_B_lower": "960836104901/1000000000000",
+        "free_A_given_B_upper": "970915886163/1000000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "2",
+        "Ycut": "18",
+        "actual_joint_lower": "2312998549/125000000000",
+        "free_joint_upper": "3455350671/500000000000",
+        "joint_strict": true,
+        "joint_gain": "231865741/20000000000",
+        "marginal_tail_strict": true,
+        "actual_B_given_A_lower": "18504226407/1000000000000",
+        "free_B_given_A": [
+          "4286007671/500000000000",
+          "8572015343/1000000000000"
+        ],
+        "conditional_strict": true,
+        "conditional_gain": "1241526383/125000000000",
+        "actual_A_given_B_lower": "60792267347/62500000000",
+        "free_A_given_B_upper": "122425814597/125000000000",
+        "reverse_conditional_strict": false
+      }
+    ]
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+    "z": "64",
+    "A": 9,
+    "actual_A_upper": "999979611991/1000000000000",
+    "free_A_interval": [
+      "201548325133/250000000000",
+      "806193300533/1000000000000"
+    ],
+    "cases": [
+      {
+        "ratio": "1",
+        "Ycut": "9",
+        "actual_joint_lower": "335885056251/1000000000000",
+        "free_joint_upper": "50894571317/125000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "167945952209/500000000000",
+        "free_B_given_A": [
+          "252517957087/500000000000",
+          "20201436567/40000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": "417350555889/500000000000",
+        "free_A_given_B_upper": "446783982659/500000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "6/5",
+        "Ycut": "54/5",
+        "actual_joint_lower": "54499705813/200000000000",
+        "free_joint_upper": "23053788501/100000000000",
+        "joint_strict": true,
+        "joint_gain": "8392128811/200000000000",
+        "marginal_tail_strict": true,
+        "actual_B_given_A_lower": "3406301061/12500000000",
+        "free_B_given_A": [
+          "7148964301/25000000000",
+          "285958572041/1000000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": "884674878961/1000000000000",
+        "free_A_given_B_upper": "1439543837/1562500000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "7/5",
+        "Ycut": "63/5",
+        "actual_joint_lower": "107104300763/500000000000",
+        "free_joint_upper": "28171982141/250000000000",
+        "joint_strict": true,
+        "joint_gain": "50760336481/500000000000",
+        "marginal_tail_strict": true,
+        "actual_B_given_A_lower": "214212968901/1000000000000",
+        "free_B_given_A": [
+          "5591112131/40000000000",
+          "34944450819/250000000000"
+        ],
+        "conditional_strict": true,
+        "conditional_gain": "37217582813/500000000000",
+        "actual_A_given_B_lower": "3678161573/4000000000",
+        "free_A_given_B_upper": "471475659573/500000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "8/5",
+        "Ycut": "72/5",
+        "actual_joint_lower": "159953659839/1000000000000",
+        "free_joint_upper": "48798833679/1000000000000",
+        "joint_strict": true,
+        "joint_gain": "1389435327/12500000000",
+        "marginal_tail_strict": true,
+        "actual_B_given_A_lower": "79978460521/500000000000",
+        "free_B_given_A": [
+          "30264970973/500000000000",
+          "60529941947/1000000000000"
+        ],
+        "conditional_strict": true,
+        "conditional_gain": "19885395819/200000000000",
+        "actual_A_given_B_lower": "188773047433/200000000000",
+        "free_A_given_B_upper": "47955949411/50000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "9/5",
+        "Ycut": "81/5",
+        "actual_joint_lower": "54498152271/500000000000",
+        "free_joint_upper": "4783264783/250000000000",
+        "joint_strict": true,
+        "joint_gain": "8986324541/100000000000",
+        "marginal_tail_strict": true,
+        "actual_B_given_A_lower": "27249631701/250000000000",
+        "free_B_given_A": [
+          "23732595047/1000000000000",
+          "2966574381/125000000000"
+        ],
+        "conditional_strict": true,
+        "conditional_gain": "85265931757/1000000000000",
+        "actual_A_given_B_lower": "960836104901/1000000000000",
+        "free_A_given_B_upper": "242728971537/250000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "2",
+        "Ycut": "18",
+        "actual_joint_lower": "7599954947/125000000000",
+        "free_joint_upper": "3455350671/500000000000",
+        "joint_strict": true,
+        "joint_gain": "26944469117/500000000000",
+        "marginal_tail_strict": true,
+        "actual_B_given_A_lower": "3800054949/62500000000",
+        "free_B_given_A": [
+          "4286007671/500000000000",
+          "8572015343/1000000000000"
+        ],
+        "conditional_strict": true,
+        "conditional_gain": "26114431921/500000000000",
+        "actual_A_given_B_lower": "60792267347/62500000000",
+        "free_A_given_B_upper": "979406516733/1000000000000",
+        "reverse_conditional_strict": false
+      }
+    ]
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w100",
+    "z": "8",
+    "A": 9,
+    "actual_A_upper": "434219090413/500000000000",
+    "free_A_interval": [
+      "100269164773/125000000000",
+      "810233282881/1000000000000"
+    ],
+    "cases": [
+      {
+        "ratio": "1",
+        "Ycut": "9",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "102799138221/250000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "124382877347/250000000000",
+          "64076988707/125000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "227626804963/250000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "6/5",
+        "Ycut": "54/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "117288933679/500000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "279546529927/1000000000000",
+          "5848704033/20000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "238209224117/250000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "7/5",
+        "Ycut": "63/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "227984201/1953125000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "134094647197/1000000000000",
+          "72759102447/500000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "1",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "8/5",
+        "Ycut": "72/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "52838816027/1000000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "13810482819/250000000000",
+          "51461889/781250000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "1",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "9/5",
+        "Ycut": "81/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "579326037/25000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "18628063179/1000000000000",
+          "14444272033/500000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "1",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "2",
+        "Ycut": "18",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "1095068369/100000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "3543077103/1000000000000",
+          "13651609289/1000000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "1",
+        "reverse_conditional_strict": false
+      }
+    ]
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w100",
+    "z": "64",
+    "A": 9,
+    "actual_A_upper": "429212699693/500000000000",
+    "free_A_interval": [
+      "201548325133/250000000000",
+      "806193300533/1000000000000"
+    ],
+    "cases": [
+      {
+        "ratio": "1",
+        "Ycut": "9",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "50894571317/125000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "252517957087/500000000000",
+          "20201436567/40000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "446783982659/500000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "6/5",
+        "Ycut": "54/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "23053788501/100000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "7148964301/25000000000",
+          "285958572041/1000000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "1439543837/1562500000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "7/5",
+        "Ycut": "63/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "28171982141/250000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "5591112131/40000000000",
+          "34944450819/250000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "471475659573/500000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "8/5",
+        "Ycut": "72/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "48798833679/1000000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "30264970973/500000000000",
+          "60529941947/1000000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "47955949411/50000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "9/5",
+        "Ycut": "81/5",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "4783264783/250000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "23732595047/1000000000000",
+          "2966574381/125000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "242728971537/250000000000",
+        "reverse_conditional_strict": false
+      },
+      {
+        "ratio": "2",
+        "Ycut": "18",
+        "actual_joint_lower": "0",
+        "free_joint_upper": "3455350671/500000000000",
+        "joint_strict": false,
+        "joint_gain": "0",
+        "marginal_tail_strict": false,
+        "actual_B_given_A_lower": "0",
+        "free_B_given_A": [
+          "4286007671/500000000000",
+          "8572015343/1000000000000"
+        ],
+        "conditional_strict": false,
+        "conditional_gain": "0",
+        "actual_A_given_B_lower": null,
+        "free_A_given_B_upper": "979406516733/1000000000000",
+        "reverse_conditional_strict": false
+      }
+    ]
+  }
+]
