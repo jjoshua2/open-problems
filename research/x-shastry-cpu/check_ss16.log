@@ -1,0 +1,3 @@
+ShastrySutherland/square_256_P_J0.7_Jd1 bonds verifier 640 route 640 identical False
+host: max |4*E_route - E_verifier| = 1940.4800513539778  scale 2256.519447721617
+second-order state: max |4*E_route - E_verifier| = 6.464438229158986e-07  scale 1028.2480197761165

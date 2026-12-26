@@ -1,0 +1,175 @@
+{
+ "instance_id": "ShastrySutherland/square_256_P_J0.7_Jd1",
+ "state": "state.bin",
+ "sampler": "second sampler: Metropolis exchange on the J1 and J2 bonds, 1024 chains, no tempering",
+ "energy_total": -395.3458013837052,
+ "sigma_total": 0.03640220106853456,
+ "energy_per_site": -0.3860798841637746,
+ "sigma_per_site": 3.554902448099078e-05,
+ "variance_total": 66.32735358179315,
+ "v_score": 0.10863715233428996,
+ "einf": 0.0,
+ "dof": 256,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 1024"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0205"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 65097, tail 62743, IAT 1.12"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.08"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z -0.46, halves z +0.28, MSER cut 8.3% (z -1.03)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.48 (sqrt-n 2.48, 0.1% 3.52)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9844, chain min 0.9844, last/first 1.07, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.122 at +1.38, weight 1.94"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0054114020510512,
+  "e_rhat_bulk": 1.0014134458241724,
+  "e_rhat_folded": 1.0054114020510512,
+  "logabs_rhat": 1.0204909611367885,
+  "logabs_rhat_bulk": 1.0204909611367885,
+  "logabs_rhat_folded": 1.005389534981966,
+  "ess_bulk": 65096.86204233636,
+  "ess_tail": 62742.65509471064,
+  "ess_raw": 58435.656018358335,
+  "iat": 1.121507046646503,
+  "tau_netket": 0.06075352332325146,
+  "sigma": 0.03640220106853456,
+  "sigma_iat": 0.033690493517390945,
+  "sigma_blocking": 0.03511478979130533,
+  "sigma_chain_means": 0.03640220106853456,
+  "sigma_ratio_max_min": 1.0804888046458518,
+  "blocking_out_of_levels": false,
+  "geweke_z": -0.46035531584354966,
+  "halves_z": 0.27850782236995647,
+  "mser_cut_fraction": 0.08333333333333333,
+  "mser_cut_steps": 5,
+  "mser_cut_z": -1.0328892993381482,
+  "alpha": 2.4824069295182647,
+  "alpha_sqrt_n": 2.4824069295182647,
+  "alpha_0p1pct": 3.516984694554113,
+  "trim_1e-4_shift_iid_sigma": 0.5733082563073902,
+  "acceptance_mean": 0.984375,
+  "acceptance_chain_min": 0.984375,
+  "acceptance_last_over_first": 1.0666666666666667,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.1220703125,
+  "high_chain_delta_logabs": 1.382667024246933,
+  "mode_weight": 1.9390069880448826,
+  "logabs_chain_median_spread": 5.539396190508246
+ },
+ "n_chains": 1024,
+ "n_steps": 64,
+ "n_samples": 65536,
+ "imag_max": 1.5964942561598054e-13,
+ "wall_s": 4013.1948175690004,
+ "device": "TFRT_CPU_0",
+ "netket": "3.22.4",
+ "jax": "0.8.3",
+ "host": "vm",
+ "seed": 2,
+ "n_burn": 4096,
+ "record": {
+  "energy_total": -385.45408,
+  "sigma_total": null,
+  "energy_per_site": -0.37642,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "Chen & Liu, Deconfined gapless phases and criticalities in the Shastry-Sutherland antiferromagnet, Phys. Rev. B 113, 224440 (2026), doi:10.1103/hvlq-d179, arXiv:2503.20122"
+ },
+ "margin_per_site": 0.009659884163774612,
+ "z_vs_record": 271.734155994634,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "state_hash": "9d085dddf2d33ca8",
+ "stop": "budget",
+ "kernel_checks": [
+  {
+   "n": 32,
+   "max_abs_diff": 9.50461185311724e-08,
+   "max_rel": 2.4013522829734927e-10,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 0"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.3088765626889654e-08,
+   "max_rel": 3.063596675586208e-11,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 1"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.2126406545576174e-09,
+   "max_rel": 3.0751355545745265e-12,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 2"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 3.301920514786616e-09,
+   "max_rel": 8.331866860437178e-12,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 3"
+  }
+ ],
+ "repeat_check": {
+  "n": 48,
+  "max_diff": 0.0,
+  "tol": 1e-08,
+  "pass": true
+ },
+ "local_energy": "verifier's own estimator over the connected elements (compiled), cross-checked against the unchunked one",
+ "variant": "second",
+ "budget_samples": 65536,
+ "sigma_target_per_site": null,
+ "qualified": true,
+ "__METRIC__": -0.3860798841637746,
+ "scorer": "qrec_verify.score v1.12",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "state_spec": "c:/home/user/runs/ss/libfast.so",
+ "state_framework": "c",
+ "isolation": {
+  "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+  "transport": "log psi over a pipe"
+ },
+ "host_calls": {
+  "calls": 27391,
+  "configurations": 73776776
+ }
+}
