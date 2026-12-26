@@ -1,0 +1,22 @@
+{
+  "rows": "Prior harmonic 7 exact rows (3 official BCC finite +3 compatible TDL +dilute)",
+  "cutoffs": [
+    "1/4",
+    "1/2",
+    "3/4",
+    "1",
+    "5/4",
+    "3/2",
+    "7/4",
+    "9/5",
+    "19/10",
+    "2",
+    "11/5",
+    "5/2",
+    "3",
+    "4"
+  ],
+  "tangentGrid": "d=i/100, i=25..250 inclusive; evaluate only inside first core",
+  "geometry": "inherited radius-gauge cubic 5sqrt2 outward for these BCC finite (D<=shortest self period), compatible truncation; 8 volume control; Kepler same-distance cap where actual shortest>2a or TDL",
+  "comparators": "matched old core expected count if available; old harmonic/ordinary lower alone not a tail; exact Kepler bound; Markov cubic; simple F(a) near and hinge/cubic optimized; preserve nonwins"
+}

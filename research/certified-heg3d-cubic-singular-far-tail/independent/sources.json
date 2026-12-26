@@ -1,0 +1,96 @@
+{
+  "official": [
+    {
+      "id": "HEG3D/bcc_216_P_108_108_100",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "fe2e376548eeced5a1879f922a96e0253b9cc135",
+      "match": true
+    },
+    {
+      "id": "HEG3D/bcc_216_P_108_108_100",
+      "ref": "main",
+      "sha": "fe2e376548eeced5a1879f922a96e0253b9cc135",
+      "match": true
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_30",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "8d0cbb0b11f7832e570f19aece0c70298dc364a6",
+      "match": true
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_30",
+      "ref": "main",
+      "sha": "8d0cbb0b11f7832e570f19aece0c70298dc364a6",
+      "match": true
+    },
+    {
+      "id": "HEG3D/bcc_64_P_64_0_125",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "6a4ef2cbd6cfff8389aba4a5b0257012667b160e",
+      "match": true
+    },
+    {
+      "id": "HEG3D/bcc_64_P_64_0_125",
+      "ref": "main",
+      "sha": "6a4ef2cbd6cfff8389aba4a5b0257012667b160e",
+      "match": true
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "row1",
+      "sha": "dd69aa95c48c92e36ae7dabef0f4aa9d277712f1",
+      "expected": "dd69aa95c48c92e36ae7dabef0f4aa9d277712f1",
+      "match": true
+    },
+    {
+      "path": "row2",
+      "sha": "2af595ebf39ea33ef6e4027ae7fb7d08dd5c25e4",
+      "expected": "2af595ebf39ea33ef6e4027ae7fb7d08dd5c25e4",
+      "match": true
+    },
+    {
+      "path": "row3",
+      "sha": "1b68c9dab5642e79a1ff5419ae3e7e6d99734bbb",
+      "expected": "1b68c9dab5642e79a1ff5419ae3e7e6d99734bbb",
+      "match": true
+    },
+    {
+      "path": "row4",
+      "sha": "36b601296b99b5ac12fd5b3dabdbbc1e607e7be0",
+      "expected": "36b601296b99b5ac12fd5b3dabdbbc1e607e7be0",
+      "match": true
+    },
+    {
+      "path": "row5",
+      "sha": "da17844d7de4f19f9b6f0e26010be367105eabf7",
+      "expected": "da17844d7de4f19f9b6f0e26010be367105eabf7",
+      "match": true
+    },
+    {
+      "path": "row6",
+      "sha": "5d41f30a72c06fd270a1ca2ef927382b28844d20",
+      "expected": "5d41f30a72c06fd270a1ca2ef927382b28844d20",
+      "match": true
+    },
+    {
+      "path": "row7",
+      "sha": "23de24a48d744d09c7ad47b9a5ebfb5aadd8e704",
+      "expected": "23de24a48d744d09c7ad47b9a5ebfb5aadd8e704",
+      "match": true
+    },
+    {
+      "path": "research/certified-heg3d-nearest-geometry-moment/README.md",
+      "sha": "004b2e01f435a25f2810021fb28df24ccd06a2b6"
+    },
+    {
+      "path": "research/certified-heg3d-nearest-geometry-moment/INDEPENDENT_AUDIT.md",
+      "sha": "a24c85e239121906ca6bc01278a6c9bce2124350"
+    },
+    {
+      "path": "research/certified-heg3d-inverse-spline-harmonic/independent/audit.md",
+      "sha": "36d6d872f9a62142d9e1f4c459f5c605eb2c585e"
+    }
+  ]
+}

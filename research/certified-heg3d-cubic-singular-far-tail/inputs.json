@@ -1,0 +1,716 @@
+{
+  "rows": [
+    {
+      "id": "HEG3D/bcc_216_P_108_108_100",
+      "sha": "fe2e376548eeced5a1879f922a96e0253b9cc135",
+      "rs": "100",
+      "c": "189279179433/250000000000",
+      "mean_D_lower": "208791/250000",
+      "scale": "19/10",
+      "shape": "extended"
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_30",
+      "sha": "8d0cbb0b11f7832e570f19aece0c70298dc364a6",
+      "rs": "30",
+      "c": "649123295347/1000000000000",
+      "mean_D_lower": "171471/250000",
+      "scale": "39/20",
+      "shape": "extended"
+    },
+    {
+      "id": "HEG3D/bcc_64_P_64_0_125",
+      "sha": "6a4ef2cbd6cfff8389aba4a5b0257012667b160e",
+      "rs": "125",
+      "c": "24309936203/31250000000",
+      "mean_D_lower": "875323/1000000",
+      "scale": "37/20",
+      "shape": "extended"
+    },
+    {
+      "rs": "50",
+      "c": "696342924313/1000000000000",
+      "mean_D_lower": "742199/1000000",
+      "scale": "19/10",
+      "shape": "extended"
+    },
+    {
+      "rs": "100",
+      "c": "758454618483/1000000000000",
+      "mean_D_lower": "837563/1000000",
+      "scale": "19/10",
+      "shape": "extended"
+    },
+    {
+      "rs": "200",
+      "c": "797561044673/1000000000000",
+      "mean_D_lower": "114879/125000",
+      "scale": "37/20",
+      "shape": "extended"
+    },
+    {
+      "rs": "infty",
+      "c": "895929255149/1000000000000",
+      "mean_D_lower": "769078157/500000000",
+      "scale": "333/200",
+      "shape": "local2"
+    }
+  ],
+  "prior": {
+    "rows": [
+      {
+        "id": "HEG3D/bcc_216_P_108_108_100",
+        "sha": "fe2e376548eeced5a1879f922a96e0253b9cc135",
+        "rs": "100",
+        "c": "189279179433/250000000000",
+        "hf_c": "93934626926757/200000000000000",
+        "real": [
+          {
+            "b": "1/10",
+            "before": "16216391119/500000000000",
+            "LW": "8017930101/250000000000",
+            "AIRR": "4009325173/125000000000",
+            "cap": "8017930101/250000000000",
+            "improved": true
+          },
+          {
+            "b": "1/4",
+            "before": "12555048669/125000000000",
+            "LW": "12484606237/125000000000",
+            "AIRR": "99886719071/1000000000000",
+            "cap": "12484606237/125000000000",
+            "improved": true
+          },
+          {
+            "b": "2/5",
+            "before": "40964514459/200000000000",
+            "LW": "206793724941/1000000000000",
+            "AIRR": "103409490107/500000000000",
+            "cap": "40964514459/200000000000",
+            "improved": false
+          },
+          {
+            "b": "1/2",
+            "before": "9549115507/31250000000",
+            "LW": "157117983963/500000000000",
+            "AIRR": "78570674651/250000000000",
+            "cap": "9549115507/31250000000",
+            "improved": false
+          },
+          {
+            "b": "3/5",
+            "before": "442762967393/1000000000000",
+            "LW": "234017481971/500000000000",
+            "AIRR": "468120676767/1000000000000",
+            "cap": "442762967393/1000000000000",
+            "improved": false
+          },
+          {
+            "b": "3/4",
+            "before": "74970333323/100000000000",
+            "LW": "845597819207/1000000000000",
+            "AIRR": "422900855707/500000000000",
+            "cap": "74970333323/100000000000",
+            "improved": false
+          },
+          {
+            "b": "1",
+            "before": "865492910597/500000000000",
+            "LW": "1207913557177/500000000000",
+            "AIRR": "120829605451/50000000000",
+            "cap": "865492910597/500000000000",
+            "improved": false
+          }
+        ],
+        "reciprocal": [
+          {
+            "Q": "1",
+            "LW": "25198261089/200000000000",
+            "AIRR": "115197098909/1000000000000",
+            "cap": "115197098909/1000000000000"
+          },
+          {
+            "Q": "2",
+            "LW": "1264934980507/1000000000000",
+            "AIRR": "437334182111/500000000000",
+            "cap": "437334182111/500000000000"
+          },
+          {
+            "Q": "3",
+            "LW": "16366971788073/1000000000000",
+            "AIRR": "7045908836153/1000000000000",
+            "cap": "7045908836153/1000000000000"
+          },
+          {
+            "Q": "4",
+            "LW": "1016740146605443/1000000000000",
+            "AIRR": "230670025324183/1000000000000",
+            "cap": "230670025324183/1000000000000"
+          }
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_30",
+        "sha": "8d0cbb0b11f7832e570f19aece0c70298dc364a6",
+        "rs": "30",
+        "c": "649123295347/1000000000000",
+        "hf_c": "7656819584907/12500000000000",
+        "real": [
+          {
+            "b": "1/10",
+            "before": "28458322117/500000000000",
+            "LW": "56597862299/1000000000000",
+            "AIRR": "45280639/800000000",
+            "cap": "56597862299/1000000000000",
+            "improved": true
+          },
+          {
+            "b": "1/4",
+            "before": "274417509/1562500000",
+            "LW": "176255471361/1000000000000",
+            "AIRR": "7050647977/40000000000",
+            "cap": "274417509/1562500000",
+            "improved": false
+          },
+          {
+            "b": "2/5",
+            "before": "177476198593/500000000000",
+            "LW": "364934672071/1000000000000",
+            "AIRR": "3649653923/10000000000",
+            "cap": "177476198593/500000000000",
+            "improved": false
+          },
+          {
+            "b": "1/2",
+            "before": "262190502409/500000000000",
+            "LW": "554541004281/1000000000000",
+            "AIRR": "554602427063/1000000000000",
+            "cap": "262190502409/500000000000",
+            "improved": false
+          },
+          {
+            "b": "3/5",
+            "before": "18736064587/25000000000",
+            "LW": "206488598883/250000000000",
+            "AIRR": "165214862063/200000000000",
+            "cap": "18736064587/25000000000",
+            "improved": false
+          },
+          {
+            "b": "3/4",
+            "before": "1231013977353/1000000000000",
+            "LW": "1492250129659/1000000000000",
+            "AIRR": "37313832741/25000000000",
+            "cap": "1231013977353/1000000000000",
+            "improved": false
+          },
+          {
+            "b": "1",
+            "before": "2635319055801/1000000000000",
+            "LW": "4263277698623/1000000000000",
+            "AIRR": "4264465892767/1000000000000",
+            "cap": "2635319055801/1000000000000",
+            "improved": false
+          }
+        ],
+        "reciprocal": [
+          {
+            "Q": "1",
+            "LW": "222340381699/1000000000000",
+            "AIRR": "101641914953/500000000000",
+            "cap": "101641914953/500000000000"
+          },
+          {
+            "Q": "2",
+            "LW": "446453230081/200000000000",
+            "AIRR": "154349316659/100000000000",
+            "cap": "154349316659/100000000000"
+          },
+          {
+            "Q": "3",
+            "LW": "14441626514473/500000000000",
+            "AIRR": "12433640664129/1000000000000",
+            "cap": "12433640664129/1000000000000"
+          },
+          {
+            "Q": "4",
+            "LW": "1794269783032971/1000000000000",
+            "AIRR": "101763600465223/250000000000",
+            "cap": "101763600465223/250000000000"
+          }
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_64_P_64_0_125",
+        "sha": "6a4ef2cbd6cfff8389aba4a5b0257012667b160e",
+        "rs": "125",
+        "c": "24309936203/31250000000",
+        "hf_c": "598758671172429/1000000000000000",
+        "real": [
+          {
+            "b": "1/10",
+            "before": "27714104003/1000000000000",
+            "LW": "27347597663/1000000000000",
+            "AIRR": "13675233979/500000000000",
+            "cap": "27347597663/1000000000000",
+            "improved": true
+          },
+          {
+            "b": "1/4",
+            "before": "85898906277/1000000000000",
+            "LW": "10645639961/125000000000",
+            "AIRR": "21293705857/250000000000",
+            "cap": "10645639961/125000000000",
+            "improved": true
+          },
+          {
+            "b": "2/5",
+            "before": "175456654593/1000000000000",
+            "LW": "176333277969/1000000000000",
+            "AIRR": "35271496121/200000000000",
+            "cap": "175456654593/1000000000000",
+            "improved": false
+          },
+          {
+            "b": "1/2",
+            "before": "131174798467/500000000000",
+            "LW": "10717976727/40000000000",
+            "AIRR": "267993318921/1000000000000",
+            "cap": "131174798467/500000000000",
+            "improved": false
+          },
+          {
+            "b": "3/5",
+            "before": "381347848223/1000000000000",
+            "LW": "399094021927/1000000000000",
+            "AIRR": "79834629383/200000000000",
+            "cap": "381347848223/1000000000000",
+            "improved": false
+          },
+          {
+            "b": "3/4",
+            "before": "650144512809/1000000000000",
+            "LW": "90130294903/125000000000",
+            "AIRR": "180306781759/250000000000",
+            "cap": "650144512809/1000000000000",
+            "improved": false
+          },
+          {
+            "b": "1",
+            "before": "766120684229/500000000000",
+            "LW": "1029989459791/500000000000",
+            "AIRR": "2060662399337/1000000000000",
+            "cap": "766120684229/500000000000",
+            "improved": false
+          }
+        ],
+        "reciprocal": [
+          {
+            "Q": "1",
+            "LW": "107432949869/1000000000000",
+            "AIRR": "3929208067/40000000000",
+            "cap": "3929208067/40000000000"
+          },
+          {
+            "Q": "2",
+            "LW": "26965292539/25000000000",
+            "AIRR": "745842131701/1000000000000",
+            "cap": "745842131701/1000000000000"
+          },
+          {
+            "Q": "3",
+            "LW": "872258631953/62500000000",
+            "AIRR": "3004073247119/500000000000",
+            "cap": "3004073247119/500000000000"
+          },
+          {
+            "Q": "4",
+            "LW": "866975644182183/1000000000000",
+            "AIRR": "196695605379717/1000000000000",
+            "cap": "196695605379717/1000000000000"
+          }
+        ]
+      }
+    ],
+    "tdl": [
+      {
+        "rs": "50",
+        "c": "696342924313/1000000000000",
+        "real": [
+          {
+            "b": "1/10",
+            "before": "4621903073/100000000000",
+            "LW": "45873919167/1000000000000",
+            "AIRR": "11469207841/250000000000",
+            "cap": "45873919167/1000000000000",
+            "improved": true
+          },
+          {
+            "b": "1/4",
+            "before": "8926726407/62500000000",
+            "LW": "35714817299/250000000000",
+            "AIRR": "71434810857/500000000000",
+            "cap": "8926726407/62500000000",
+            "improved": false
+          },
+          {
+            "b": "2/5",
+            "before": "289734544717/1000000000000",
+            "LW": "147894133877/500000000000",
+            "AIRR": "36977074807/125000000000",
+            "cap": "289734544717/1000000000000",
+            "improved": false
+          },
+          {
+            "b": "1/2",
+            "before": "214882013249/500000000000",
+            "LW": "449468728537/1000000000000",
+            "AIRR": "14047616477/31250000000",
+            "cap": "214882013249/500000000000",
+            "improved": false
+          },
+          {
+            "b": "3/5",
+            "before": "617710342991/1000000000000",
+            "LW": "33472788227/50000000000",
+            "AIRR": "334780362337/500000000000",
+            "cap": "617710342991/1000000000000",
+            "improved": false
+          },
+          {
+            "b": "3/4",
+            "before": "205387722333/200000000000",
+            "LW": "1209504370749/1000000000000",
+            "AIRR": "604882068803/500000000000",
+            "cap": "205387722333/200000000000",
+            "improved": false
+          },
+          {
+            "b": "1",
+            "before": "2261487136251/1000000000000",
+            "LW": "3455488398167/1000000000000",
+            "AIRR": "3456491550279/1000000000000",
+            "cap": "2261487136251/1000000000000",
+            "improved": false
+          }
+        ],
+        "reciprocal": [
+          {
+            "Q": "1",
+            "LW": "180212189709/1000000000000",
+            "AIRR": "16476831051/100000000000",
+            "cap": "16476831051/100000000000"
+          },
+          {
+            "Q": "2",
+            "LW": "904652514993/500000000000",
+            "AIRR": "625526293607/500000000000",
+            "cap": "625526293607/500000000000"
+          },
+          {
+            "Q": "3",
+            "LW": "11705283211447/500000000000",
+            "AIRR": "1259734952027/125000000000",
+            "cap": "1259734952027/125000000000"
+          },
+          {
+            "Q": "4",
+            "LW": "363574628299213/250000000000",
+            "AIRR": "20620696353241/62500000000",
+            "cap": "20620696353241/62500000000"
+          }
+        ]
+      },
+      {
+        "rs": "100",
+        "c": "758454618483/1000000000000",
+        "real": [
+          {
+            "b": "1/10",
+            "before": "16064642403/500000000000",
+            "LW": "31767872791/1000000000000",
+            "AIRR": "31770753083/1000000000000",
+            "cap": "31767872791/1000000000000",
+            "improved": true
+          },
+          {
+            "b": "1/4",
+            "before": "49752552833/500000000000",
+            "LW": "98930616201/1000000000000",
+            "AIRR": "6183779671/62500000000",
+            "cap": "98930616201/1000000000000",
+            "improved": true
+          },
+          {
+            "b": "2/5",
+            "before": "202938995499/1000000000000",
+            "LW": "8193382413/40000000000",
+            "AIRR": "102429873947/500000000000",
+            "cap": "202938995499/1000000000000",
+            "improved": false
+          },
+          {
+            "b": "1/2",
+            "before": "302792484983/1000000000000",
+            "LW": "311258895049/1000000000000",
+            "AIRR": "311305443711/1000000000000",
+            "cap": "302792484983/1000000000000",
+            "improved": false
+          },
+          {
+            "b": "3/5",
+            "before": "54856090653/125000000000",
+            "LW": "463600798733/1000000000000",
+            "AIRR": "2898038049/6250000000",
+            "cap": "54856090653/125000000000",
+            "improved": false
+          },
+          {
+            "b": "3/4",
+            "before": "185849528137/250000000000",
+            "LW": "418793310963/500000000000",
+            "AIRR": "209447321021/250000000000",
+            "cap": "185849528137/250000000000",
+            "improved": false
+          },
+          {
+            "b": "1",
+            "before": "1718513482767/1000000000000",
+            "LW": "1196469779077/500000000000",
+            "AIRR": "1196849654959/500000000000",
+            "cap": "1718513482767/1000000000000",
+            "improved": false
+          }
+        ],
+        "reciprocal": [
+          {
+            "Q": "1",
+            "LW": "12479766329/100000000000",
+            "AIRR": "3565806771/31250000000",
+            "cap": "3565806771/31250000000"
+          },
+          {
+            "Q": "2",
+            "LW": "313237745301/250000000000",
+            "AIRR": "866382478049/1000000000000",
+            "cap": "866382478049/1000000000000"
+          },
+          {
+            "Q": "3",
+            "LW": "16211911028797/1000000000000",
+            "AIRR": "872395213899/125000000000",
+            "cap": "872395213899/125000000000"
+          },
+          {
+            "Q": "4",
+            "LW": "1007107546197683/1000000000000",
+            "AIRR": "114242423944087/500000000000",
+            "cap": "114242423944087/500000000000"
+          }
+        ]
+      },
+      {
+        "rs": "200",
+        "c": "797561044673/1000000000000",
+        "real": [
+          {
+            "b": "1/10",
+            "before": "23258148503/1000000000000",
+            "LW": "22886500791/1000000000000",
+            "AIRR": "5722340249/250000000000",
+            "cap": "22886500791/1000000000000",
+            "improved": true
+          },
+          {
+            "b": "1/4",
+            "before": "14425866929/200000000000",
+            "LW": "14254499449/200000000000",
+            "AIRR": "1782051119/25000000000",
+            "cap": "14254499449/200000000000",
+            "improved": true
+          },
+          {
+            "b": "2/5",
+            "before": "92250467/625000000",
+            "LW": "73784391511/500000000000",
+            "AIRR": "36897997907/250000000000",
+            "cap": "73784391511/500000000000",
+            "improved": true
+          },
+          {
+            "b": "1/2",
+            "before": "221181927027/1000000000000",
+            "LW": "224239973343/1000000000000",
+            "AIRR": "224281201721/1000000000000",
+            "cap": "221181927027/1000000000000",
+            "improved": false
+          },
+          {
+            "b": "3/5",
+            "before": "40306701889/125000000000",
+            "LW": "333991517683/1000000000000",
+            "AIRR": "2672515373/8000000000",
+            "cap": "40306701889/125000000000",
+            "improved": false
+          },
+          {
+            "b": "3/4",
+            "before": "138429545991/250000000000",
+            "LW": "603421796969/1000000000000",
+            "AIRR": "301794252589/500000000000",
+            "cap": "138429545991/250000000000",
+            "improved": false
+          },
+          {
+            "b": "1",
+            "before": "1333141666217/1000000000000",
+            "LW": "1723943351553/1000000000000",
+            "AIRR": "1724549854917/1000000000000",
+            "cap": "1333141666217/1000000000000",
+            "improved": false
+          }
+        ],
+        "reciprocal": [
+          {
+            "Q": "1",
+            "LW": "4495393567/50000000000",
+            "AIRR": "82207973563/1000000000000",
+            "cap": "82207973563/1000000000000"
+          },
+          {
+            "Q": "2",
+            "LW": "112832797349/125000000000",
+            "AIRR": "624188581511/1000000000000",
+            "cap": "624188581511/1000000000000"
+          },
+          {
+            "Q": "3",
+            "LW": "1167953287363/100000000000",
+            "AIRR": "1257040960263/250000000000",
+            "cap": "1257040960263/250000000000"
+          },
+          {
+            "Q": "4",
+            "LW": "181387402018847/250000000000",
+            "AIRR": "164612785592461/1000000000000",
+            "cap": "164612785592461/1000000000000"
+          }
+        ]
+      },
+      {
+        "rs": "infty",
+        "c": "895929255149/1000000000000",
+        "real": [
+          {
+            "b": "1/10",
+            "before": "924663603/1000000000000",
+            "LW": "546319003/1000000000000",
+            "AIRR": "549128679/1000000000000",
+            "cap": "546319003/1000000000000",
+            "improved": true
+          },
+          {
+            "b": "1/4",
+            "before": "2878553783/1000000000000",
+            "LW": "1701331277/1000000000000",
+            "AIRR": "342019291/200000000000",
+            "cap": "1701331277/1000000000000",
+            "improved": true
+          },
+          {
+            "b": "2/5",
+            "before": "5951102947/1000000000000",
+            "LW": "3522584387/1000000000000",
+            "AIRR": "885203779/250000000000",
+            "cap": "3522584387/1000000000000",
+            "improved": true
+          },
+          {
+            "b": "1/2",
+            "before": "9028465947/1000000000000",
+            "LW": "5352786767/1000000000000",
+            "AIRR": "1076126503/200000000000",
+            "cap": "5352786767/1000000000000",
+            "improved": true
+          },
+          {
+            "b": "3/5",
+            "before": "13420347671/1000000000000",
+            "LW": "1594528709/200000000000",
+            "AIRR": "4007196937/500000000000",
+            "cap": "1594528709/200000000000",
+            "improved": true
+          },
+          {
+            "b": "3/4",
+            "before": "24161237847/1000000000000",
+            "LW": "3601039727/250000000000",
+            "AIRR": "14480428639/1000000000000",
+            "cap": "3601039727/250000000000",
+            "improved": true
+          },
+          {
+            "b": "1",
+            "before": "6771066077/100000000000",
+            "LW": "4115190089/100000000000",
+            "AIRR": "41372923597/1000000000000",
+            "cap": "4115190089/100000000000",
+            "improved": true
+          }
+        ],
+        "reciprocal": [
+          {
+            "Q": "1",
+            "LW": "2146172499/1000000000000",
+            "AIRR": "61631739/31250000000",
+            "cap": "61631739/31250000000"
+          },
+          {
+            "Q": "2",
+            "LW": "1346704371/62500000000",
+            "AIRR": "1871829511/125000000000",
+            "cap": "1871829511/125000000000"
+          },
+          {
+            "Q": "3",
+            "LW": "278799752221/1000000000000",
+            "AIRR": "12062848623/100000000000",
+            "cap": "12062848623/100000000000"
+          },
+          {
+            "Q": "4",
+            "LW": "17319447031299/1000000000000",
+            "AIRR": "3949153561377/1000000000000",
+            "cap": "3949153561377/1000000000000"
+          }
+        ]
+      }
+    ]
+  },
+  "src": [
+    {
+      "id": "HEG3D/bcc_216_P_108_108_100",
+      "sha": "fe2e376548eeced5a1879f922a96e0253b9cc135",
+      "raw": "{\n  \"model\": \"HEG3D\",\n  \"lattice\": \"bcc\",\n  \"n_sites\": 216,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"N_up\": 108,\n    \"N_dn\": 108,\n    \"rs\": 100,\n    \"twist\": \"Gamma\"\n  },\n  \"instance_id\": \"HEG3D/bcc_216_P_108_108_100\",\n  \"rows\": [\n    {\n      \"energy\": -1.65438072,\n      \"sigma\": 0.00001944,\n      \"energy_variance\": 0.0000129,\n      \"dof\": 216,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"SJ\",\n      \"method_detail\": \"antiferromagnetic bcc crystal\",\n      \"method_as_published\": \"VMC (Slater-Jastrow, antiferromagnetic bcc crystal, Supplemental Material)\",\n      \"family\": \"classic VMC\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-10-20\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-20\",\n        \"method\": \"source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.00765917(9)\",\n        \"note\": \"SM Table X, N = 216, row E_VMC, column rs = 100; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 320; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N.\",\n        \"secondary_of\": null,\n        \"second_read\": {\n          \"checked_on\": \"2026-11-10\",\n          \"scope\": \"value\",\n          \"method\": \"PRB 105, 245135 Supplemental Material (publisher file 2201.08743-PRB105-245135-SupplMat.pdf, sha256 c18e2172..., \\\"Dated: May 25, 2022\\\"), re-extracted with pypdf layout mode (identical to the cached .txt); main text arXiv:2201.08743v3 (pypdf text, journal main text not reachable: APS Cloudflare)\",\n          \"location\": \"SM Table X, N = 216, row E_VMC, column rs = 100 (layout text line 320)\",\n          \"reported_as\": \"−0.00765917(9) Ha/el.\",\n          \"conversion\": \"-0.00765917 x 216 = -1.65438072; sigma 9E-8 x 216 = 0.00001944\",\n          \"note\": \"antiferromagnetic (N_up = N_dn) bcc Wigner crystal, SJ trial with Gaussian orbitals on bcc sites, bcc simulation cell (main text: \\\"5.086 in a bcc simulation cell (for crystal phases)\\\"; N = 64, 216, 512 = n^3), crystal energies not twist averaged (\\\"Hence we do not twist average our crystal energies\\\"); VMC: variational; printed sigma_v^2 = 0.0000129(1) Ha^2 (grows about linearly with N across the table, so it reads as Var of the total local energy; not stored, see report); own computation (CASINO), primary, peer reviewed; no duplicate on the instance (data/ read 2026-11-10)\",\n          \"source_entry\": \"RP1a-azadi-bcc-fcc-I-II#0 (qmbl-verify 2026-11-10b)\"\n        }\n      },\n      \"artifacts\": {\n        \"libraries\": [\n          {\n            \"name\": \"CASINO\",\n            \"version\": null,\n            \"url\": \"https://vallico.net/casinoqmc/\"\n          }\n        ],\n        \"libraries_read_from\": {\n          \"quote\": \"The casino package was used for all our QMC calculations [35].\",\n          \"location\": \"arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)\",\n          \"checked_on\": \"2026-10-22\",\n          \"pass\": \"passes/code/libraries-2026-10-22.json\"\n        }\n      }\n    },\n    {\n      \"energy\": -1.6594848,\n      \"sigma\": 0.0000216,\n      \"energy_variance\": null,\n      \"dof\": 216,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"FN-DMC\",\n      \"ansatz\": \"SJ\",\n      \"method_detail\": \"antiferromagnetic bcc crystal; extrapolated: Δτ → 0\",\n      \"method_as_published\": \"DMC (Slater-Jastrow, antiferromagnetic bcc crystal, Supplemental Material)\",\n      \"family\": \"DMC\",\n      \"bound_type\": \"projected\",\n      \"bound_type_reason\": \"projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)\",\n      \"reference\": \"S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-10-20\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-20\",\n        \"method\": \"source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.0076828(1)\",\n        \"note\": \"SM Table X, N = 216, row E_DMC, column rs = 100; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 322; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries.\",\n        \"secondary_of\": null,\n        \"second_read\": {\n          \"checked_on\": \"2026-11-10\",\n          \"scope\": \"value\",\n          \"method\": \"PRB 105, 245135 Supplemental Material (publisher file 2201.08743-PRB105-245135-SupplMat.pdf, sha256 c18e2172..., \\\"Dated: May 25, 2022\\\"), re-extracted with pypdf layout mode (identical to the cached .txt); main text arXiv:2201.08743v3 (pypdf text, journal main text not reachable: APS Cloudflare)\",\n          \"location\": \"SM Table X, N = 216, row E_DMC, column rs = 100 (layout text line 322)\",\n          \"reported_as\": \"−0.0076828(1) Ha/el.\",\n          \"conversion\": \"-0.0076828 x 216 = -1.6594848; sigma 1E-7 x 216 = 0.0000216\",\n          \"note\": \"record row; antiferromagnetic (N_up = N_dn) bcc Wigner crystal, SJ trial with Gaussian orbitals on bcc sites, bcc simulation cell (main text: \\\"5.086 in a bcc simulation cell (for crystal phases)\\\"; N = 64, 216, 512 = n^3), crystal energies not twist averaged (\\\"Hence we do not twist average our crystal energies\\\"); DMC: SM caption silent on time step; main text says \\\"Our DMC energies were extrapolated linearly or quadratically to zero time step\\\" and Fig. 6 caption says the crystal SJ-DMC energies were; class projected either way (RULES 12.4); own computation (CASINO), primary, peer reviewed; no duplicate on the instance (data/ read 2026-11-10)\",\n          \"source_entry\": \"RP1a-azadi-bcc-fcc-I-II#1 (qmbl-verify 2026-11-10b)\"\n        }\n      },\n      \"artifacts\": {\n        \"libraries\": [\n          {\n            \"name\": \"CASINO\",\n            \"version\": null,\n            \"url\": \"https://vallico.net/casinoqmc/\"\n          }\n        ],\n        \"libraries_read_from\": {\n          \"quote\": \"The casino package was used for all our QMC calculations [35].\",\n          \"location\": \"arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)\",\n          \"checked_on\": \"2026-10-22\",\n          \"pass\": \"passes/code/libraries-2026-10-22.json\"\n        }\n      }\n    }\n  ]\n}\n",
+      "n": 216,
+      "up": 108,
+      "dn": 108
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_30",
+      "sha": "8d0cbb0b11f7832e570f19aece0c70298dc364a6",
+      "raw": "{\n  \"model\": \"HEG3D\",\n  \"lattice\": \"bcc\",\n  \"n_sites\": 27,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"N_up\": 27,\n    \"N_dn\": 0,\n    \"rs\": 30,\n    \"twist\": \"Gamma\"\n  },\n  \"instance_id\": \"HEG3D/bcc_27_P_27_0_30\",\n  \"rows\": [\n    {\n      \"energy\": -0.608607,\n      \"sigma\": 0.000135,\n      \"energy_variance\": null,\n      \"dof\": 27,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"16 dense determinants, 4 layers 512/64\",\n      \"method_as_published\": \"FermiNet (16 dense determinants)\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"G. Cassella, H. Sutterud, S. Azadi, N. D. Drummond, D. Pfau, J. S. Spencer & W. M. C. Foulkes, Discovering Quantum Phase Transitions with Fermionic Neural Networks, Phys. Rev. Lett. 130, 036401 (2023), arXiv:2202.05183, doi:10.1103/PhysRevLett.130.036401\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-10-16\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-16\",\n        \"method\": \"source text of arXiv:2202.05183 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.022541(5)\",\n        \"note\": \"Table IV (SI), rs=30.0, column 'FermiNet'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498).\",\n        \"secondary_of\": null,\n        \"second_read\": {\n          \"checked_on\": \"2026-10-19\",\n          \"scope\": \"value\",\n          \"method\": \"arXiv:2202.05183v3 PDF (identical to qmbl/sources/2202.05183.pdf, md5 f5fdc979), pypdf layout mode, re-extracted by this reader; v1/v2 also extracted; journal PRL 130, 036401 PDF (pypdf layout) and its Supplemental Material (image-only PDF, tesseract OCR at 400 dpi plus a visual check)\",\n          \"location\": \"arXiv v3 Supplementary Table IV (layout text line 711), journal SM Table V, row rs = 30.0, column 'FermiNet'\",\n          \"reported_as\": \"−0.022541(5) Ha per electron\",\n          \"conversion\": \"-0.022541 * 27 = -0.608607; sigma 0.000005 * 27 = 0.000135\",\n          \"note\": \"Spin-polarized N = 27 (N_up 27, N_dn 0) in a bcc simulation cell, periodic (Ewald), Gamma not stated but no twist is mentioned anywhere; Madelung convention fixed by the N = 14 E_HF check (journal SM Table IV agrees with QMBL's hf.mjs to <= 5.5e-6 Ha total); QMBL's bcc HF energy (open shell) lies above this value at every rs checked (0.2, 1, 10, 90), while sc lies below it at rs = 1, which confirms the bcc cell. Own computation (FermiNet: own JAX code; SJB: own CASINO runs). bound_type variational agrees. FermiNet: 4 layers 512/64, 16 determinants (dense and block coincide for a fully polarized system), 5e4 frozen-parameter samples, reblocked SE; complex wave function for rs <= 1. arXiv v2, v3 and the journal SM print the same cell; arXiv v1 has no N = 27 table. Loader row: sweep-rows-2026-10-16-heg.json line 8867.\",\n          \"source_entry\": \"SP5-arxiv-2202-05183#30\"\n        }\n      },\n      \"corrections\": [\n        {\n          \"field\": \"verified.note\",\n          \"edit\": [\n            \"QMBL's HF check fixes the cell: at rs = 0.2 the FermiNet energy 44.18067 is 0.047 Ha below QMBL's bcc HF energy (open shell), against 5.1 and 2.6 Ha above it for sc and fcc cells.\",\n            \"Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498).\"\n          ],\n          \"reported_as\": \"−0.022541(5)\",\n          \"location\": \"see edit text (printed lines cited there)\",\n          \"version_read\": \"sources/ text of the cited papers, as stated in the edit\",\n          \"conversion\": \"none (text field)\",\n          \"checked_on\": \"2026-11-26\",\n          \"reason\": \"The sentence reported a check against QMBL's own Hartree-Fock energy. By the rulings of 2026-11-24/26 (RULES.md 5, 8) no fact, convention or label rests on a computation of QMBL's own, so the sentence goes and the printed passages that state the same conventions replace it. Wording only; no number changes.\",\n          \"source_entry\": \"retro-qmbl-evidence-2026-11-26 heg-hf-1 entry 114\",\n          \"from\": \"Table IV (SI), rs=30.0, column 'FermiNet'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). QMBL's HF check fixes the cell: at rs = 0.2 the FermiNet energy 44.18067 is 0.047 Ha below QMBL's bcc HF energy (open shell), against 5.1 and 2.6 Ha above it for sc and fcc cells.\",\n          \"to\": \"Table IV (SI), rs=30.0, column 'FermiNet'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498).\"\n        }\n      ],\n      \"artifacts\": {\n        \"libraries\": [\n          {\n            \"name\": \"FermiNet\",\n            \"version\": null,\n            \"url\": \"https://github.com/google-deepmind/ferminet\"\n          }\n        ],\n        \"libraries_read_from\": {\n          \"quote\": \"The modifications to FermiNet were implemented using the JAX Python library [61], extending a development version of the FermiNet [62]. Optimization used a JAX implementation of the Kronecker-factored approximate curvature (KFAC) gradient descent algorithm [23, 46, 63].\",\n          \"location\": \"arXiv:2202.05183 (sources/2202.05183.txt), Supplementary Material, FermiNet calculations; refs [61] JAX, [62] FermiNet JAX implementation, [63] KFAC JAX implementation\",\n          \"checked_on\": \"2026-10-22\",\n          \"pass\": \"passes/code/libraries-2026-10-22.json\"\n        }\n      }\n    },\n    {\n      \"energy\": -0.606177,\n      \"sigma\": 0.0000054,\n      \"energy_variance\": null,\n      \"dof\": 27,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"SJB\",\n      \"method_detail\": \"plane-wave determinant\",\n      \"method_as_published\": \"SJB-VMC (gas)\",\n      \"family\": \"backflow / Pfaffian\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"G. Cassella, H. Sutterud, S. Azadi, N. D. Drummond, D. Pfau, J. S. Spencer & W. M. C. Foulkes, Discovering Quantum Phase Transitions with Fermionic Neural Networks, Phys. Rev. Lett. 130, 036401 (2023), arXiv:2202.05183, doi:10.1103/PhysRevLett.130.036401\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-10-16\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-16\",\n        \"method\": \"source text of arXiv:2202.05183 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.0224510(2)\",\n        \"note\": \"Table IV (SI), rs=30.0, column 'SJB-VMC Gas'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498).\",\n        \"secondary_of\": null,\n        \"second_read\": {\n          \"checked_on\": \"2026-10-19\",\n          \"scope\": \"value\",\n          \"method\": \"arXiv:2202.05183v3 PDF (identical to qmbl/sources/2202.05183.pdf, md5 f5fdc979), pypdf layout mode, re-extracted by this reader; v1/v2 also extracted; journal PRL 130, 036401 PDF (pypdf layout) and its Supplemental Material (image-only PDF, tesseract OCR at 400 dpi plus a visual check)\",\n          \"location\": \"arXiv v3 Supplementary Table IV (layout text line 711), journal SM Table V, row rs = 30.0, column 'SJB-VMC Gas'\",\n          \"reported_as\": \"−0.0224510(2) Ha per electron\",\n          \"conversion\": \"-0.022451 * 27 = -0.606177; sigma 2e-7 * 27 = 0.0000054\",\n          \"note\": \"Spin-polarized N = 27 (N_up 27, N_dn 0) in a bcc simulation cell, periodic (Ewald), Gamma not stated but no twist is mentioned anywhere; Madelung convention fixed by the N = 14 E_HF check (journal SM Table IV agrees with QMBL's hf.mjs to <= 5.5e-6 Ha total); QMBL's bcc HF energy (open shell) lies above this value at every rs checked (0.2, 1, 10, 90), while sc lies below it at rs = 1, which confirms the bcc cell. Own computation (FermiNet: own JAX code; SJB: own CASINO runs). bound_type variational agrees. arXiv v2, v3 and the journal SM print the same cell; arXiv v1 has no N = 27 table. Loader row: sweep-rows-2026-10-16-heg.json line 8899.\",\n          \"source_entry\": \"SP5-arxiv-2202-05183#31\"\n        }\n      },\n      \"corrections\": [\n        {\n          \"field\": \"verified.note\",\n          \"edit\": [\n            \"QMBL's HF check fixes the cell: at rs = 0.2 the FermiNet energy 44.18067 is 0.047 Ha below QMBL's bcc HF energy (open shell), against 5.1 and 2.6 Ha above it for sc and fcc cells.\",\n            \"Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498).\"\n          ],\n          \"reported_as\": \"−0.0224510(2)\",\n          \"location\": \"see edit text (printed lines cited there)\",\n          \"version_read\": \"sources/ text of the cited papers, as stated in the edit\",\n          \"conversion\": \"none (text field)\",\n          \"checked_on\": \"2026-11-26\",\n          \"reason\": \"The sentence reported a check against QMBL's own Hartree-Fock energy. By the rulings of 2026-11-24/26 (RULES.md 5, 8) no fact, convention or label rests on a computation of QMBL's own, so the sentence goes and the printed passages that state the same conventions replace it. Wording only; no number changes.\",\n          \"source_entry\": \"retro-qmbl-evidence-2026-11-26 heg-hf-1 entry 115\",\n          \"from\": \"Table IV (SI), rs=30.0, column 'SJB-VMC Gas'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). QMBL's HF check fixes the cell: at rs = 0.2 the FermiNet energy 44.18067 is 0.047 Ha below QMBL's bcc HF energy (open shell), against 5.1 and 2.6 Ha above it for sc and fcc cells.\",\n          \"to\": \"Table IV (SI), rs=30.0, column 'SJB-VMC Gas'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498).\"\n        }\n      ],\n      \"artifacts\": {\n        \"libraries\": [\n          {\n            \"name\": \"CASINO\",\n            \"version\": null,\n            \"url\": \"https://vallico.net/casinoqmc/\"\n          }\n        ],\n        \"libraries_read_from\": {\n          \"quote\": \"The Slater-Jastrow-backflow (SJB) VMC and DMC results were calculated using the casino program [43, 44] ... All SJB VMC and DMC calculations were performed using the casino program [43, 44]\",\n          \"location\": \"arXiv:2202.05183 (sources/2202.05183.txt), Table I caption; Supplementary Material, Slater-Jastrow-backflow section\",\n          \"checked_on\": \"2026-10-22\",\n          \"pass\": \"passes/code/libraries-2026-10-22.json\"\n        }\n      }\n    },\n    {\n      \"energy\": -0.6074649,\n      \"sigma\": 0.00000135,\n      \"energy_variance\": null,\n      \"dof\": 27,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"FN-DMC\",\n      \"ansatz\": \"SJB\",\n      \"method_detail\": \"plane-wave determinant\",\n      \"method_as_published\": \"SJB-DMC (gas trial state)\",\n      \"family\": \"DMC\",\n      \"bound_type\": \"projected\",\n      \"bound_type_reason\": \"projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)\",\n      \"reference\": \"G. Cassella, H. Sutterud, S. Azadi, N. D. Drummond, D. Pfau, J. S. Spencer & W. M. C. Foulkes, Discovering Quantum Phase Transitions with Fermionic Neural Networks, Phys. Rev. Lett. 130, 036401 (2023), arXiv:2202.05183, doi:10.1103/PhysRevLett.130.036401\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-10-16\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-16\",\n        \"method\": \"source text of arXiv:2202.05183 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.02249870(5)\",\n        \"note\": \"Table IV (SI), rs=30.0, column 'SJB-DMC Gas'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498).\",\n        \"secondary_of\": null,\n        \"second_read\": {\n          \"checked_on\": \"2026-10-19\",\n          \"scope\": \"value\",\n          \"method\": \"arXiv:2202.05183v3 PDF (identical to qmbl/sources/2202.05183.pdf, md5 f5fdc979), pypdf layout mode, re-extracted by this reader; v1/v2 also extracted; journal PRL 130, 036401 PDF (pypdf layout) and its Supplemental Material (image-only PDF, tesseract OCR at 400 dpi plus a visual check)\",\n          \"location\": \"arXiv v3 Supplementary Table IV (layout text line 711), journal SM Table V, row rs = 30.0, column 'SJB-DMC Gas'\",\n          \"reported_as\": \"−0.02249870(5) Ha per electron\",\n          \"conversion\": \"-0.0224987 * 27 = -0.6074649; sigma 5e-8 * 27 = 0.00000135\",\n          \"note\": \"Spin-polarized N = 27 (N_up 27, N_dn 0) in a bcc simulation cell, periodic (Ewald), Gamma not stated but no twist is mentioned anywhere; Madelung convention fixed by the N = 14 E_HF check (journal SM Table IV agrees with QMBL's hf.mjs to <= 5.5e-6 Ha total); QMBL's bcc HF energy (open shell) lies above this value at every rs checked (0.2, 1, 10, 90), while sc lies below it at rs = 1, which confirms the bcc cell. Own computation (FermiNet: own JAX code; SJB: own CASINO runs). bound_type projected agrees (fixed-node DMC on an SJB trial state, extrapolated to zero time step per the SM). arXiv v2, v3 and the journal SM print the same cell; arXiv v1 has no N = 27 table. Loader row: sweep-rows-2026-10-16-heg.json line 8931.\",\n          \"source_entry\": \"SP5-arxiv-2202-05183#32\"\n        }\n      },\n      \"corrections\": [\n        {\n          \"field\": \"verified.note\",\n          \"edit\": [\n            \"QMBL's HF check fixes the cell: at rs = 0.2 the FermiNet energy 44.18067 is 0.047 Ha below QMBL's bcc HF energy (open shell), against 5.1 and 2.6 Ha above it for sc and fcc cells.\",\n            \"Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498).\"\n          ],\n          \"reported_as\": \"−0.02249870(5)\",\n          \"location\": \"see edit text (printed lines cited there)\",\n          \"version_read\": \"sources/ text of the cited papers, as stated in the edit\",\n          \"conversion\": \"none (text field)\",\n          \"checked_on\": \"2026-11-26\",\n          \"reason\": \"The sentence reported a check against QMBL's own Hartree-Fock energy. By the rulings of 2026-11-24/26 (RULES.md 5, 8) no fact, convention or label rests on a computation of QMBL's own, so the sentence goes and the printed passages that state the same conventions replace it. Wording only; no number changes.\",\n          \"source_entry\": \"retro-qmbl-evidence-2026-11-26 heg-hf-1 entry 116\",\n          \"from\": \"Table IV (SI), rs=30.0, column 'SJB-DMC Gas'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). QMBL's HF check fixes the cell: at rs = 0.2 the FermiNet energy 44.18067 is 0.047 Ha below QMBL's bcc HF energy (open shell), against 5.1 and 2.6 Ha above it for sc and fcc cells.\",\n          \"to\": \"Table IV (SI), rs=30.0, column 'SJB-DMC Gas'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498).\"\n        }\n      ],\n      \"artifacts\": {\n        \"libraries\": [\n          {\n            \"name\": \"CASINO\",\n            \"version\": null,\n            \"url\": \"https://vallico.net/casinoqmc/\"\n          }\n        ],\n        \"libraries_read_from\": {\n          \"quote\": \"The Slater-Jastrow-backflow (SJB) VMC and DMC results were calculated using the casino program [43, 44] ... All SJB VMC and DMC calculations were performed using the casino program [43, 44]\",\n          \"location\": \"arXiv:2202.05183 (sources/2202.05183.txt), Table I caption; Supplementary Material, Slater-Jastrow-backflow section\",\n          \"checked_on\": \"2026-10-22\",\n          \"pass\": \"passes/code/libraries-2026-10-22.json\"\n        }\n      }\n    },\n    {\n      \"energy\": -0.6078213,\n      \"sigma\": 0.0000081,\n      \"energy_variance\": null,\n      \"dof\": 27,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"SJB\",\n      \"method_detail\": \"Gaussian-orbital (crystal) determinant\",\n      \"method_as_published\": \"SJB-VMC (crystal)\",\n      \"family\": \"backflow / Pfaffian\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"G. Cassella, H. Sutterud, S. Azadi, N. D. Drummond, D. Pfau, J. S. Spencer & W. M. C. Foulkes, Discovering Quantum Phase Transitions with Fermionic Neural Networks, Phys. Rev. Lett. 130, 036401 (2023), arXiv:2202.05183, doi:10.1103/PhysRevLett.130.036401\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-10-16\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-16\",\n        \"method\": \"source text of arXiv:2202.05183 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.0225119(3)\",\n        \"note\": \"Table IV (SI), rs=30.0, column 'SJB-VMC Crystal'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498).\",\n        \"secondary_of\": null,\n        \"second_read\": {\n          \"checked_on\": \"2026-10-19\",\n          \"scope\": \"value\",\n          \"method\": \"arXiv:2202.05183v3 PDF (identical to qmbl/sources/2202.05183.pdf, md5 f5fdc979), pypdf layout mode, re-extracted by this reader; v1/v2 also extracted; journal PRL 130, 036401 PDF (pypdf layout) and its Supplemental Material (image-only PDF, tesseract OCR at 400 dpi plus a visual check)\",\n          \"location\": \"arXiv v3 Supplementary Table IV (layout text line 711), journal SM Table V, row rs = 30.0, column 'SJB-VMC Crystal'\",\n          \"reported_as\": \"−0.0225119(3) Ha per electron\",\n          \"conversion\": \"-0.0225119 * 27 = -0.6078213; sigma 3e-7 * 27 = 0.0000081\",\n          \"note\": \"Spin-polarized N = 27 (N_up 27, N_dn 0) in a bcc simulation cell, periodic (Ewald), Gamma not stated but no twist is mentioned anywhere; Madelung convention fixed by the N = 14 E_HF check (journal SM Table IV agrees with QMBL's hf.mjs to <= 5.5e-6 Ha total); QMBL's bcc HF energy (open shell) lies above this value at every rs checked (0.2, 1, 10, 90), while sc lies below it at rs = 1, which confirms the bcc cell. Own computation (FermiNet: own JAX code; SJB: own CASINO runs). bound_type variational agrees. arXiv v2, v3 and the journal SM print the same cell; arXiv v1 has no N = 27 table. Loader row: sweep-rows-2026-10-16-heg.json line 8963.\",\n          \"source_entry\": \"SP5-arxiv-2202-05183#33\"\n        }\n      },\n      \"corrections\": [\n        {\n          \"field\": \"verified.note\",\n          \"edit\": [\n            \"QMBL's HF check fixes the cell: at rs = 0.2 the FermiNet energy 44.18067 is 0.047 Ha below QMBL's bcc HF energy (open shell), against 5.1 and 2.6 Ha above it for sc and fcc cells.\",\n            \"Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498).\"\n          ],\n          \"reported_as\": \"−0.0225119(3)\",\n          \"location\": \"see edit text (printed lines cited there)\",\n          \"version_read\": \"sources/ text of the cited papers, as stated in the edit\",\n          \"conversion\": \"none (text field)\",\n          \"checked_on\": \"2026-11-26\",\n          \"reason\": \"The sentence reported a check against QMBL's own Hartree-Fock energy. By the rulings of 2026-11-24/26 (RULES.md 5, 8) no fact, convention or label rests on a computation of QMBL's own, so the sentence goes and the printed passages that state the same conventions replace it. Wording only; no number changes.\",\n          \"source_entry\": \"retro-qmbl-evidence-2026-11-26 heg-hf-1 entry 117\",\n          \"from\": \"Table IV (SI), rs=30.0, column 'SJB-VMC Crystal'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). QMBL's HF check fixes the cell: at rs = 0.2 the FermiNet energy 44.18067 is 0.047 Ha below QMBL's bcc HF energy (open shell), against 5.1 and 2.6 Ha above it for sc and fcc cells.\",\n          \"to\": \"Table IV (SI), rs=30.0, column 'SJB-VMC Crystal'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498).\"\n        }\n      ],\n      \"artifacts\": {\n        \"libraries\": [\n          {\n            \"name\": \"CASINO\",\n            \"version\": null,\n            \"url\": \"https://vallico.net/casinoqmc/\"\n          }\n        ],\n        \"libraries_read_from\": {\n          \"quote\": \"The Slater-Jastrow-backflow (SJB) VMC and DMC results were calculated using the casino program [43, 44] ... All SJB VMC and DMC calculations were performed using the casino program [43, 44]\",\n          \"location\": \"arXiv:2202.05183 (sources/2202.05183.txt), Table I caption; Supplementary Material, Slater-Jastrow-backflow section\",\n          \"checked_on\": \"2026-10-22\",\n          \"pass\": \"passes/code/libraries-2026-10-22.json\"\n        }\n      }\n    },\n    {\n      \"energy\": -0.609174,\n      \"sigma\": 0.0000054,\n      \"energy_variance\": null,\n      \"dof\": 27,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"FN-DMC\",\n      \"ansatz\": \"SJB\",\n      \"method_detail\": \"Gaussian-orbital (crystal) determinant\",\n      \"method_as_published\": \"SJB-DMC (crystal trial state)\",\n      \"family\": \"DMC\",\n      \"bound_type\": \"projected\",\n      \"bound_type_reason\": \"projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)\",\n      \"reference\": \"G. Cassella, H. Sutterud, S. Azadi, N. D. Drummond, D. Pfau, J. S. Spencer & W. M. C. Foulkes, Discovering Quantum Phase Transitions with Fermionic Neural Networks, Phys. Rev. Lett. 130, 036401 (2023), arXiv:2202.05183, doi:10.1103/PhysRevLett.130.036401\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-10-16\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-16\",\n        \"method\": \"source text of arXiv:2202.05183 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.0225620(2)\",\n        \"note\": \"Table IV (SI), rs=30.0, column 'SJB-DMC Crystal'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498).\",\n        \"secondary_of\": null,\n        \"second_read\": {\n          \"checked_on\": \"2026-10-19\",\n          \"scope\": \"value\",\n          \"method\": \"arXiv:2202.05183v3 PDF (identical to qmbl/sources/2202.05183.pdf, md5 f5fdc979), pypdf layout mode, re-extracted by this reader; v1/v2 also extracted; journal PRL 130, 036401 PDF (pypdf layout) and its Supplemental Material (image-only PDF, tesseract OCR at 400 dpi plus a visual check)\",\n          \"location\": \"arXiv v3 Supplementary Table IV (layout text line 711), journal SM Table V, row rs = 30.0, column 'SJB-DMC Crystal'\",\n          \"reported_as\": \"−0.0225620(2) Ha per electron\",\n          \"conversion\": \"-0.022562 * 27 = -0.609174; sigma 2e-7 * 27 = 0.0000054\",\n          \"note\": \"Spin-polarized N = 27 (N_up 27, N_dn 0) in a bcc simulation cell, periodic (Ewald), Gamma not stated but no twist is mentioned anywhere; Madelung convention fixed by the N = 14 E_HF check (journal SM Table IV agrees with QMBL's hf.mjs to <= 5.5e-6 Ha total); QMBL's bcc HF energy (open shell) lies above this value at every rs checked (0.2, 1, 10, 90), while sc lies below it at rs = 1, which confirms the bcc cell. Own computation (FermiNet: own JAX code; SJB: own CASINO runs). bound_type projected agrees (fixed-node DMC on an SJB trial state, extrapolated to zero time step per the SM). arXiv v2, v3 and the journal SM print the same cell; arXiv v1 has no N = 27 table. Loader row: sweep-rows-2026-10-16-heg.json line 8995.\",\n          \"source_entry\": \"SP5-arxiv-2202-05183#34\"\n        }\n      },\n      \"corrections\": [\n        {\n          \"field\": \"verified.note\",\n          \"edit\": [\n            \"QMBL's HF check fixes the cell: at rs = 0.2 the FermiNet energy 44.18067 is 0.047 Ha below QMBL's bcc HF energy (open shell), against 5.1 and 2.6 Ha above it for sc and fcc cells.\",\n            \"Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498).\"\n          ],\n          \"reported_as\": \"−0.0225620(2)\",\n          \"location\": \"see edit text (printed lines cited there)\",\n          \"version_read\": \"sources/ text of the cited papers, as stated in the edit\",\n          \"conversion\": \"none (text field)\",\n          \"checked_on\": \"2026-11-26\",\n          \"reason\": \"The sentence reported a check against QMBL's own Hartree-Fock energy. By the rulings of 2026-11-24/26 (RULES.md 5, 8) no fact, convention or label rests on a computation of QMBL's own, so the sentence goes and the printed passages that state the same conventions replace it. Wording only; no number changes.\",\n          \"source_entry\": \"retro-qmbl-evidence-2026-11-26 heg-hf-1 entry 118\",\n          \"from\": \"Table IV (SI), rs=30.0, column 'SJB-DMC Crystal'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). QMBL's HF check fixes the cell: at rs = 0.2 the FermiNet energy 44.18067 is 0.047 Ha below QMBL's bcc HF energy (open shell), against 5.1 and 2.6 Ha above it for sc and fcc cells.\",\n          \"to\": \"Table IV (SI), rs=30.0, column 'SJB-DMC Crystal'; sources/2202.05183.txt line 711; printed in Ha per electron; version read: arXiv text, Supplementary Table IV; APS copy not read | Hartree per electron, spin-polarized N = 27 in a body-centred cubic cell (text and caption). Printed in the source (arXiv:2202.05183, sources/2202.05183.txt): 'spin-polarized 27-electron gas in a body-centered cubic (bcc) simulation cell' (line 201); Table IV caption 'N=27 HEG in a body-centered cubic simulation cell' (line 698); column 'Total energy [Hartree per electron]' (line 702); U_Coulomb is 'the Coulomb energy per simulation cell of an infinite periodic lattice of identical copies of that cell' (lines 100-101) and the cell is 'embedded in a periodic array of images of all charges in the simulation cell' (line 498).\"\n        }\n      ],\n      \"artifacts\": {\n        \"libraries\": [\n          {\n            \"name\": \"CASINO\",\n            \"version\": null,\n            \"url\": \"https://vallico.net/casinoqmc/\"\n          }\n        ],\n        \"libraries_read_from\": {\n          \"quote\": \"The Slater-Jastrow-backflow (SJB) VMC and DMC results were calculated using the casino program [43, 44] ... All SJB VMC and DMC calculations were performed using the casino program [43, 44]\",\n          \"location\": \"arXiv:2202.05183 (sources/2202.05183.txt), Table I caption; Supplementary Material, Slater-Jastrow-backflow section\",\n          \"checked_on\": \"2026-10-22\",\n          \"pass\": \"passes/code/libraries-2026-10-22.json\"\n        }\n      }\n    }\n  ]\n}\n",
+      "n": 27,
+      "up": 27,
+      "dn": 0
+    },
+    {
+      "id": "HEG3D/bcc_64_P_64_0_125",
+      "sha": "6a4ef2cbd6cfff8389aba4a5b0257012667b160e",
+      "raw": "{\n  \"model\": \"HEG3D\",\n  \"lattice\": \"bcc\",\n  \"n_sites\": 64,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"N_up\": 64,\n    \"N_dn\": 0,\n    \"rs\": 125,\n    \"twist\": \"Gamma\"\n  },\n  \"instance_id\": \"HEG3D/bcc_64_P_64_0_125\",\n  \"rows\": [\n    {\n      \"energy\": -0.39955776,\n      \"sigma\": 0.00000192,\n      \"energy_variance\": 0.000001575,\n      \"dof\": 64,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"SJ\",\n      \"method_detail\": \"ferromagnetic bcc crystal\",\n      \"method_as_published\": \"VMC (Slater-Jastrow, ferromagnetic bcc crystal, Supplemental Material)\",\n      \"family\": \"classic VMC\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-10-20\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-20\",\n        \"method\": \"source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.00624309(3)\",\n        \"note\": \"SM Table IX, N = 64, row E_VMC, column rs = 125; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 291; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries. sigma_v^2 is printed in Ha^2 (caption); at fixed rs it grows about in proportion to N, so it is the variance of the total local energy of the cell, not of the energy per electron (inferred, the text does not say; ruled 2026-11-10); stored as Var(H), var_per_site = sigma_v^2 / N.\",\n        \"secondary_of\": null,\n        \"second_read\": {\n          \"checked_on\": \"2026-11-10\",\n          \"scope\": \"value\",\n          \"method\": \"PRB 105, 245135 Supplemental Material (publisher file 2201.08743-PRB105-245135-SupplMat.pdf, sha256 c18e2172..., \\\"Dated: May 25, 2022\\\"), re-extracted with pypdf layout mode (identical to the cached .txt); main text arXiv:2201.08743v3 (pypdf text, journal main text not reachable: APS Cloudflare)\",\n          \"location\": \"SM Table IX, N = 64, row E_VMC, column rs = 125 (layout text line 291)\",\n          \"reported_as\": \"−0.00624309(3) Ha/el.\",\n          \"conversion\": \"-0.00624309 x 64 = -0.39955776; sigma 3E-8 x 64 = 0.00000192\",\n          \"note\": \"ferromagnetic (zeta = 1) bcc Wigner crystal, SJ trial with Gaussian orbitals on bcc sites, bcc simulation cell (main text: \\\"5.086 in a bcc simulation cell (for crystal phases)\\\"; N = 64, 216, 512 = n^3), crystal energies not twist averaged (\\\"Hence we do not twist average our crystal energies\\\"); VMC: variational; printed sigma_v^2 = 0.000001575(4) Ha^2 (grows about linearly with N across the table, so it reads as Var of the total local energy; not stored, see report); own computation (CASINO), primary, peer reviewed; no duplicate on the instance (data/ read 2026-11-10)\",\n          \"source_entry\": \"RP1a-azadi-bcc-fcc-I-II#41 (qmbl-verify 2026-11-10b)\"\n        }\n      },\n      \"artifacts\": {\n        \"libraries\": [\n          {\n            \"name\": \"CASINO\",\n            \"version\": null,\n            \"url\": \"https://vallico.net/casinoqmc/\"\n          }\n        ],\n        \"libraries_read_from\": {\n          \"quote\": \"The casino package was used for all our QMC calculations [35].\",\n          \"location\": \"arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)\",\n          \"checked_on\": \"2026-10-22\",\n          \"pass\": \"passes/code/libraries-2026-10-22.json\"\n        }\n      }\n    },\n    {\n      \"energy\": -0.4005888,\n      \"sigma\": 0.0000064,\n      \"energy_variance\": null,\n      \"dof\": 64,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"FN-DMC\",\n      \"ansatz\": \"SJ\",\n      \"method_detail\": \"ferromagnetic bcc crystal; extrapolated: Δτ → 0\",\n      \"method_as_published\": \"DMC (Slater-Jastrow, ferromagnetic bcc crystal, Supplemental Material)\",\n      \"family\": \"DMC\",\n      \"bound_type\": \"projected\",\n      \"bound_type_reason\": \"projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)\",\n      \"reference\": \"S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-10-20\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-10-20\",\n        \"method\": \"source text of arXiv:2201.08743 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.0062592(1)\",\n        \"note\": \"SM Table IX, N = 64, row E_DMC, column rs = 125; SupplMat.pdf (PRB 105, 245135), pypdf layout text line 293; printed in Ha per electron | bcc simulation cell of N = n^3 electrons holding a bcc Wigner crystal; crystal energies are not twist-averaged and the twist has no observable effect (main text); the same convention as the main-text crystal rows (Tables I and II), which QMBL carries.\",\n        \"secondary_of\": null,\n        \"second_read\": {\n          \"checked_on\": \"2026-11-10\",\n          \"scope\": \"value\",\n          \"method\": \"PRB 105, 245135 Supplemental Material (publisher file 2201.08743-PRB105-245135-SupplMat.pdf, sha256 c18e2172..., \\\"Dated: May 25, 2022\\\"), re-extracted with pypdf layout mode (identical to the cached .txt); main text arXiv:2201.08743v3 (pypdf text, journal main text not reachable: APS Cloudflare)\",\n          \"location\": \"SM Table IX, N = 64, row E_DMC, column rs = 125 (layout text line 293)\",\n          \"reported_as\": \"−0.0062592(1) Ha/el.\",\n          \"conversion\": \"-0.0062592 x 64 = -0.4005888; sigma 1E-7 x 64 = 0.0000064\",\n          \"note\": \"record row; ferromagnetic (zeta = 1) bcc Wigner crystal, SJ trial with Gaussian orbitals on bcc sites, bcc simulation cell (main text: \\\"5.086 in a bcc simulation cell (for crystal phases)\\\"; N = 64, 216, 512 = n^3), crystal energies not twist averaged (\\\"Hence we do not twist average our crystal energies\\\"); DMC: SM caption silent on time step; main text says \\\"Our DMC energies were extrapolated linearly or quadratically to zero time step\\\" and Fig. 6 caption says the crystal SJ-DMC energies were; class projected either way (RULES 12.4); own computation (CASINO), primary, peer reviewed; no duplicate on the instance (data/ read 2026-11-10)\",\n          \"source_entry\": \"RP1a-azadi-bcc-fcc-I-II#42 (qmbl-verify 2026-11-10b)\"\n        }\n      },\n      \"artifacts\": {\n        \"libraries\": [\n          {\n            \"name\": \"CASINO\",\n            \"version\": null,\n            \"url\": \"https://vallico.net/casinoqmc/\"\n          }\n        ],\n        \"libraries_read_from\": {\n          \"quote\": \"The casino package was used for all our QMC calculations [35].\",\n          \"location\": \"arXiv:2201.08743 (sources/2201.08743.txt), Sec. II (methods)\",\n          \"checked_on\": \"2026-10-22\",\n          \"pass\": \"passes/code/libraries-2026-10-22.json\"\n        }\n      }\n    }\n  ]\n}\n",
+      "n": 64,
+      "up": 64,
+      "dn": 0
+    }
+  ]
+}

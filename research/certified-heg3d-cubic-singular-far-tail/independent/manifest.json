@@ -1,0 +1,16 @@
+{
+  "status": "independent PASS",
+  "author": "3ce38fb1532b881115ab2fd88153b13820a701b4",
+  "audit": "6cfbf3435ca825885486e2300bece67b97b516a3",
+  "alternate": "4cefbc382b33b4fe738e3b50f641f32dc8c42254",
+  "rows": "eb16ec03d7e19ff2ade9ce16db8e7d00fcb6b444",
+  "sources": "ce8f4b23df2843b29978b20e0be7f821341706c0",
+  "counts": {
+    "farWins": 4,
+    "farNonwins": 94,
+    "nearWins": 0,
+    "nearNonwins": 98,
+    "initialComparatorFalseWins": 3
+  },
+  "scope": "dilute-only four tagged far-tail wins; all finite/near nonwins"
+}

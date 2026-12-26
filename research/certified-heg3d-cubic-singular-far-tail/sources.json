@@ -1,0 +1,38 @@
+[
+  {
+    "id": "HEG3D/bcc_216_P_108_108_100",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "fe2e376548eeced5a1879f922a96e0253b9cc135",
+    "exact": true
+  },
+  {
+    "id": "HEG3D/bcc_216_P_108_108_100",
+    "ref": "main",
+    "sha": "fe2e376548eeced5a1879f922a96e0253b9cc135",
+    "exact": true
+  },
+  {
+    "id": "HEG3D/bcc_27_P_27_0_30",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "8d0cbb0b11f7832e570f19aece0c70298dc364a6",
+    "exact": true
+  },
+  {
+    "id": "HEG3D/bcc_27_P_27_0_30",
+    "ref": "main",
+    "sha": "8d0cbb0b11f7832e570f19aece0c70298dc364a6",
+    "exact": true
+  },
+  {
+    "id": "HEG3D/bcc_64_P_64_0_125",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "6a4ef2cbd6cfff8389aba4a5b0257012667b160e",
+    "exact": true
+  },
+  {
+    "id": "HEG3D/bcc_64_P_64_0_125",
+    "ref": "main",
+    "sha": "6a4ef2cbd6cfff8389aba4a5b0257012667b160e",
+    "exact": true
+  }
+]
