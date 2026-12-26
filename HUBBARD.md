@@ -26,6 +26,8 @@ On 40 rows per cell the [prototype](research/hubbard-response-edges/bare_candida
 
 The gain columns use paired samples. The 6×32 reference shifted .000616(267) between halves. Treat the absolute values cautiously. These corrected states have no full verification. [Independent replay](research/hubbard-response-edges/envelope_verify.py) agreed on all 288 checked values.
 
+[Paying for the correction only at strong cancellations](research/hubbard-response-edges/SPARSE.md) failed the two-cell test. On 6×32 the shortcut activated for 1.06% of hopping neighbors and gave −1 ± 9 millionths of t/site against the uncorrected triple.
+
 ## Comparing stripe positions on identical samples, 26 December 2026
 
 **Keep the 6×32 weighted triple as the first practical candidate.** On [9,600 new draws](research/hubbard-response-edges/BRIDGE.md), matched comparisons favored three positions over #287’s one by .000217(28) per site. Eight gained another .000053(39) over three, short of the three-SE test. On 6×16 all eight beat four even positions by .000055(4). The earlier direct result below uses different draws.

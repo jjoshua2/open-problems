@@ -10,6 +10,8 @@
 
 [Changing the correction near cancellation](ENVELOPE.md) produced lower central estimates than mixed, with no clear benefit from flipping signs themselves. Those samples were reused. In the [fresh test](ENVELOPE_RESULTS.md), the change added **126.4 ± 38.4 on 6×16 and 31.8 ± 11.6 on 6×32** in millionths of t/site over mixed. Only 6×16 passed the incremental three-SE test. The full matched gains over #225 and #287 were 705 ± 97 and 949 ± 75. The absolute estimates are sensitive to reference drift.
 
+[Acting only on strongly cancelling states](SPARSE.md) failed on both cells. On 6×32 the costly region had 0.04% of the trial norm but represented 1.06% of the legal hop targets on the latest sample. Count both when projecting cost.
+
 ## How many stripe positions to use
 
 [Matched comparisons and limits](BRIDGE.md) favor using the weighted 6×32 triple for the next full verification. On 6×16 the eight positions have a resolved edge over four. The fitted step helped across seeds, while a stronger response ratio failed the two-cell test. See [the arrays and checks](BRIDGE_REPLAY.md) and [timings for selective evaluation](selected_timing.log). The 6×16 first seed and the preplanned longer repeat are shown separately. The [earlier direct test](DIRECT.md) below remains the absolute comparison for the raw triple.

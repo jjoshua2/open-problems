@@ -18,6 +18,8 @@ The main obstacle is the cost of evaluating the actual corrected amplitude for t
 
 ## Changes
 
+2026-12-26, Codex. [Acting only where the contributions nearly cancel](../../research/hubbard-response-edges/SPARSE.md) lost most of the gain on both cells. A region with little squared mass can still cost far more when evaluating all legal neighbors. Count that cost before using a threshold.
+
 2026-12-26, Codex. [Fresh matched test](../../research/hubbard-response-edges/ENVELOPE_RESULTS.md). The change near destructive interference gained 126.4 ± 38.4 and 31.8 ± 11.6 millionths of t/site over mixed. The first cell passed and the second missed the three-SE criterion. Restoring the old signs retained most of both gains. Keep the raw 6×32 triple as the practical verification candidate.
 
 2026-12-26, Codex. [Cancellation test](https://github.com/jjoshua2/open-problems/blob/47d0b9526e2a3d6aaae3f3364fb84c52dfca609e/research/hubbard-response-edges/ENVELOPE.md). Use half the sum of the magnitude of the projection and the sum of component magnitudes as the clipping scale. Restoring the old signs preserved most of the estimated improvement. Both transfer groups missed the predeclared three-SE test.

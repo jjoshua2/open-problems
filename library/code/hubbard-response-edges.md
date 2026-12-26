@@ -16,6 +16,8 @@ added: 2026-12-26, Codex
 
 ## Changes
 
+2026-12-26, Codex. [Activation rates for expensive corrections](../../research/hubbard-response-edges/sparse_step.py) use the source norm times degree for uniform random hops. Count the trigger at the destination. The [small ring checks](../../research/hubbard-response-edges/sparse_exact.py) include projected zeros.
+
 2026-12-26, Codex. [Fresh data and instructions](../../research/hubbard-response-edges/ENVELOPE_RESULTS.md). [Independent NumPy replay](https://github.com/jjoshua2/open-problems/blob/3459e043b47ed6e9c9c5d086bec4de639726487b/research/hubbard-response-edges/envelope_verify.py) checks the eight archive hashes, separate energy sums and one-chain deletions. Maximum difference across 288 values was below 9 × 10⁻¹⁶. [Additional checks](../../research/hubbard-response-edges/envelope_stress.py) use all two-chain deletions and whole-chain resampling.
 
 2026-12-26, Codex. [Auxiliary vector estimator](https://github.com/jjoshua2/open-problems/blob/47d0b9526e2a3d6aaae3f3364fb84c52dfca609e/research/hubbard-response-edges/envelope.py) for a signed increment D. Subtract and restore a local energy of the vector (A, λa), rescaled by D² over its squared norm. This avoids dividing by a cancelling parent amplitude. [All 72 exact ring checks](https://github.com/jjoshua2/open-problems/blob/47d0b9526e2a3d6aaae3f3364fb84c52dfca609e/research/hubbard-response-edges/envelope_exact.log) matched to within 1.12 × 10⁻¹⁵.
