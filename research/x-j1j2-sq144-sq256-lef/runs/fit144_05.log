@@ -1,0 +1,19 @@
+sq-12x12-0.5 144 sites 296 parameters {'init': 'bcs', 'sym': '1', 'steps': '160', 'S': '2000', 'seed': '1'}
+  step 10: E/N -0.48666  var/N 0.0105  acc 0.121  11 s
+  step 20: E/N -0.48708  var/N 0.0108  acc 0.121  22 s
+  step 30: E/N -0.48726  var/N 0.0100  acc 0.121  33 s
+  step 40: E/N -0.48738  var/N 0.0115  acc 0.120  43 s
+  step 50: E/N -0.48736  var/N 0.0097  acc 0.122  54 s
+  step 60: E/N -0.48746  var/N 0.0101  acc 0.121  65 s
+  step 70: E/N -0.48741  var/N 0.0101  acc 0.121  76 s
+  step 80: E/N -0.48743  var/N 0.0106  acc 0.122  86 s
+  step 90: E/N -0.48755  var/N 0.0102  acc 0.121  97 s
+  step 100: E/N -0.48761  var/N 0.0099  acc 0.123  108 s
+  step 110: E/N -0.48778  var/N 0.0094  acc 0.122  119 s
+  step 120: E/N -0.48790  var/N 0.0098  acc 0.121  129 s
+  step 130: E/N -0.48811  var/N 0.0095  acc 0.120  140 s
+  step 140: E/N -0.48823  var/N 0.0101  acc 0.120  151 s
+  step 150: E/N -0.48891  var/N 0.0094  acc 0.120  162 s
+  step 160: E/N -0.48941  var/N 0.0088  acc 0.120  172 s
+measured E/N -0.488450(0.000194) var/N 0.0164
+exit 0 peak_rss_kb 58092

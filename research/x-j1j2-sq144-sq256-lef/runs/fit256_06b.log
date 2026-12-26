@@ -1,0 +1,7 @@
+sq-16x16-0.6 256 sites 520 parameters {'init': 'bcs', 'sym': '1', 'steps': '120', 'S': '2000', 'seed': '2', 'start': '/workspace/x_j1j2_sq144/runs/fit256_06.npz'}
+  step 10: E/N -0.46971  var/N 0.0143  acc 0.117  55 s
+  step 20: E/N -0.46997  var/N 0.0146  acc 0.116  109 s
+  step 30: E/N -0.47068  var/N 0.0141  acc 0.116  163 s
+  step 40: E/N -0.47146  var/N 0.0134  acc 0.115  217 s
+  step 50: E/N -0.47223  var/N 0.0135  acc 0.115  271 s
+  step 60: E/N -0.47260  var/N 0.0105  acc 0.115  324 s
