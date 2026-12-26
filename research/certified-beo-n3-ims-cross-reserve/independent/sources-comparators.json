@@ -1,0 +1,524 @@
+{
+  "source": [
+    {
+      "id": "BeO-R5.515_q0_s2_none",
+      "pin": "bdb73a25bdcb0fd909f39b785a5bb87cd9663f5a",
+      "live": "bdb73a25bdcb0fd909f39b785a5bb87cd9663f5a",
+      "params": {
+        "formula": "BeO",
+        "name": "Beryllium oxide",
+        "charge": 0,
+        "N_up": 7,
+        "N_dn": 5,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "Be",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "O",
+            "r": [
+              0,
+              0,
+              5.515
+            ]
+          }
+        ],
+        "geometry_source": "Nat. Commun. 15, 5214, Supplementary Data Tables (Beryllium oxide), bond length 5.515 a0 as printed"
+      },
+      "path": "data/Molecule/BeO-R5.515_q0_s2_none.json"
+    },
+    {
+      "id": "BeO-R6.015_q0_s2_none",
+      "pin": "4436e21e145e76aac644e096ea973d14beb308c9",
+      "live": "4436e21e145e76aac644e096ea973d14beb308c9",
+      "params": {
+        "formula": "BeO",
+        "name": "Beryllium oxide",
+        "charge": 0,
+        "N_up": 7,
+        "N_dn": 5,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "Be",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "O",
+            "r": [
+              0,
+              0,
+              6.015
+            ]
+          }
+        ],
+        "geometry_source": "Nat. Commun. 15, 5214, Supplementary Data Tables (Beryllium oxide), bond length 6.015 a0 as printed"
+      },
+      "path": "data/Molecule/BeO-R6.015_q0_s2_none.json"
+    },
+    {
+      "id": "BeO-R6.515_q0_s2_none",
+      "pin": "89458b98b0239aecbef64b82f30990596d91d607",
+      "live": "89458b98b0239aecbef64b82f30990596d91d607",
+      "params": {
+        "formula": "BeO",
+        "name": "Beryllium oxide",
+        "charge": 0,
+        "N_up": 7,
+        "N_dn": 5,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "Be",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "O",
+            "r": [
+              0,
+              0,
+              6.515
+            ]
+          }
+        ],
+        "geometry_source": "Nat. Commun. 15, 5214, Supplementary Data Tables (Beryllium oxide), bond length 6.515 a0 as printed"
+      },
+      "path": "data/Molecule/BeO-R6.515_q0_s2_none.json"
+    },
+    {
+      "id": "BeO-R7.015_q0_s2_none",
+      "pin": "04db5a8295d51cbf0113cbaeeb6adb3750458d4b",
+      "live": "04db5a8295d51cbf0113cbaeeb6adb3750458d4b",
+      "params": {
+        "formula": "BeO",
+        "name": "Beryllium oxide",
+        "charge": 0,
+        "N_up": 7,
+        "N_dn": 5,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "Be",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "O",
+            "r": [
+              0,
+              0,
+              7.015
+            ]
+          }
+        ],
+        "geometry_source": "Nat. Commun. 15, 5214, Supplementary Data Tables (Beryllium oxide), bond length 7.015 a0 as printed"
+      },
+      "path": "data/Molecule/BeO-R7.015_q0_s2_none.json"
+    },
+    {
+      "id": "BeO-R7.515_q0_s2_none",
+      "pin": "e124059630c468ecf86a65160492e46c9849473a",
+      "live": "e124059630c468ecf86a65160492e46c9849473a",
+      "params": {
+        "formula": "BeO",
+        "name": "Beryllium oxide",
+        "charge": 0,
+        "N_up": 7,
+        "N_dn": 5,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "Be",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "O",
+            "r": [
+              0,
+              0,
+              7.515
+            ]
+          }
+        ],
+        "geometry_source": "Nat. Commun. 15, 5214, Supplementary Data Tables (Beryllium oxide), bond length 7.515 a0 as printed"
+      },
+      "path": "data/Molecule/BeO-R7.515_q0_s2_none.json"
+    },
+    {
+      "id": "BeO-R8.015_q0_s2_none",
+      "pin": "1349908e69259651eb2f7e92b299794f14fb819b",
+      "live": "1349908e69259651eb2f7e92b299794f14fb819b",
+      "params": {
+        "formula": "BeO",
+        "name": "Beryllium oxide",
+        "charge": 0,
+        "N_up": 7,
+        "N_dn": 5,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "Be",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "O",
+            "r": [
+              0,
+              0,
+              8.015
+            ]
+          }
+        ],
+        "geometry_source": "Nat. Commun. 15, 5214, Supplementary Data Tables (Beryllium oxide), bond length 8.015 a0 as printed"
+      },
+      "path": "data/Molecule/BeO-R8.015_q0_s2_none.json"
+    },
+    {
+      "id": "BeO-R8.515_q0_s2_none",
+      "pin": "e39ded00343490c2851196adffaeee8d63fe2407",
+      "live": "e39ded00343490c2851196adffaeee8d63fe2407",
+      "params": {
+        "formula": "BeO",
+        "name": "Beryllium oxide",
+        "charge": 0,
+        "N_up": 7,
+        "N_dn": 5,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "Be",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "O",
+            "r": [
+              0,
+              0,
+              8.515
+            ]
+          }
+        ],
+        "geometry_source": "Nat. Commun. 15, 5214, Supplementary Data Tables (Beryllium oxide), bond length 8.515 a0 as printed"
+      },
+      "path": "data/Molecule/BeO-R8.515_q0_s2_none.json"
+    },
+    {
+      "id": "BeO-R9.015_q0_s2_none",
+      "pin": "e13fe233a43f03d8383e53d7fce5fa2807e8005c",
+      "live": "e13fe233a43f03d8383e53d7fce5fa2807e8005c",
+      "params": {
+        "formula": "BeO",
+        "name": "Beryllium oxide",
+        "charge": 0,
+        "N_up": 7,
+        "N_dn": 5,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "Be",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "O",
+            "r": [
+              0,
+              0,
+              9.015
+            ]
+          }
+        ],
+        "geometry_source": "Nat. Commun. 15, 5214, Supplementary Data Tables (Beryllium oxide), bond length 9.015 a0 as printed"
+      },
+      "path": "data/Molecule/BeO-R9.015_q0_s2_none.json"
+    },
+    {
+      "id": "BeO-R5.015_q0_s2_none",
+      "pin": "338d3aac1497b4d5035361d5540d5bef682e4290",
+      "live": "338d3aac1497b4d5035361d5540d5bef682e4290",
+      "params": {
+        "formula": "BeO",
+        "name": "Beryllium oxide",
+        "charge": 0,
+        "N_up": 7,
+        "N_dn": 5,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "Be",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "O",
+            "r": [
+              0,
+              0,
+              5.015
+            ]
+          }
+        ],
+        "geometry_source": "Nat. Commun. 15, 5214, Supplementary Data Tables (Beryllium oxide), bond length 5.015 a0 as printed"
+      },
+      "path": "data/Molecule/BeO-R5.015_q0_s2_none.json"
+    },
+    {
+      "id": "BeO-R4.515_q0_s2_none",
+      "pin": "cef20574b016285d111a7ca777d2fd2dd5610820",
+      "live": "cef20574b016285d111a7ca777d2fd2dd5610820",
+      "params": {
+        "formula": "BeO",
+        "name": "Beryllium oxide",
+        "charge": 0,
+        "N_up": 7,
+        "N_dn": 5,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "Be",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "O",
+            "r": [
+              0,
+              0,
+              4.515
+            ]
+          }
+        ],
+        "geometry_source": "Nat. Commun. 15, 5214, Supplementary Data Tables (Beryllium oxide), bond length 4.515 a0 as printed"
+      },
+      "path": "data/Molecule/BeO-R4.515_q0_s2_none.json"
+    },
+    {
+      "id": "BeO-R4.015_q0_s2_none",
+      "pin": "9a2496700619ce576e626afc0ece254c1d49e288",
+      "live": "9a2496700619ce576e626afc0ece254c1d49e288",
+      "params": {
+        "formula": "BeO",
+        "name": "Beryllium oxide",
+        "charge": 0,
+        "N_up": 7,
+        "N_dn": 5,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "Be",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "O",
+            "r": [
+              0,
+              0,
+              4.015
+            ]
+          }
+        ],
+        "geometry_source": "Nat. Commun. 15, 5214, Supplementary Data Tables (Beryllium oxide), bond length 4.015 a0 as printed"
+      },
+      "path": "data/Molecule/BeO-R4.015_q0_s2_none.json"
+    },
+    {
+      "id": "BeO-R3.515_q0_s2_none",
+      "pin": "641a5cdf75411460182df2a9b90e03eb9182d6ce",
+      "live": "641a5cdf75411460182df2a9b90e03eb9182d6ce",
+      "params": {
+        "formula": "BeO",
+        "name": "Beryllium oxide",
+        "charge": 0,
+        "N_up": 7,
+        "N_dn": 5,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "Be",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "O",
+            "r": [
+              0,
+              0,
+              3.515
+            ]
+          }
+        ],
+        "geometry_source": "Nat. Commun. 15, 5214, Supplementary Data Tables (Beryllium oxide), bond length 3.515 a0 as printed"
+      },
+      "path": "data/Molecule/BeO-R3.515_q0_s2_none.json"
+    }
+  ],
+  "head": "71c8c359a1b70c4e8ee780c1f10ad33f8ffae1d6",
+  "ledger": "ce1306a22273e8aa0eb3a803273b98902e0ba38c",
+  "comparisons": [
+    {
+      "id": "BeO-R9.015_q0_s2_none",
+      "active": "-5377462612728182459/45150125000000000",
+      "totalFloor": "-56935231/500000",
+      "physicalFloor": "-56935231/6000000",
+      "win": true,
+      "gain": "236197019620432459/45150125000000000",
+      "crossDown": "488451/500000",
+      "line": "Molecule/BeO-R9.015_q0_s2_none,-5377462612728182459/541801500000000000,-5377462612728182459/45150125000000000,-9.925152685491241,-119.1018322258949,12,MOLECULE-IMS-ADAPTIVE-SMALL,\"ready, original continuum lower bound; independent full-spin replay\",Adaptive continuum molecular localization transfer to smaller systems (2026-12-25 UTC),5015,6,dfacf2844e309e613e8bb2bd920f82bd3d89337d,https://github.com/jjoshua2/open-problems/blob/99d83d516b6e1bc0f3be22f65f94ac2012fc316d/CERTIFIED_LOWER_BOUNDS.md#L5015"
+    },
+    {
+      "id": "BeO-R8.515_q0_s2_none",
+      "active": "-43670484276487493369/362526125000000000",
+      "totalFloor": "-115062159/1000000",
+      "physicalFloor": "-38354053/4000000",
+      "win": true,
+      "gain": "1957445640083618369/362526125000000000",
+      "crossDown": "207909/200000",
+      "line": "Molecule/BeO-R8.515_q0_s2_none,-43670484276487493369/4350313500000000000,-43670484276487493369/362526125000000000,-10.038468325670665,-120.461619908048,12,MOLECULE-IMS-ADAPTIVE-SMALL,\"ready, original continuum lower bound; independent full-spin replay\",Adaptive continuum molecular localization transfer to smaller systems (2026-12-25 UTC),5014,6,dfacf2844e309e613e8bb2bd920f82bd3d89337d,https://github.com/jjoshua2/open-problems/blob/99d83d516b6e1bc0f3be22f65f94ac2012fc316d/CERTIFIED_LOWER_BOUNDS.md#L5014"
+    },
+    {
+      "id": "BeO-R8.015_q0_s2_none",
+      "active": "-1119753752560134827/9177175000000000",
+      "totalFloor": "-7275819/62500",
+      "physicalFloor": "-2425273/250000",
+      "win": true,
+      "gain": "51410324858934827/9177175000000000",
+      "crossDown": "206159/200000",
+      "line": "Molecule/BeO-R8.015_q0_s2_none,-1119753752560134827/110126100000000000,-1119753752560134827/9177175000000000,-10.167923431049813,-122.01508117259775,12,MOLECULE-IMS-ADAPTIVE-SMALL,\"ready, original continuum lower bound; independent full-spin replay\",Adaptive continuum molecular localization transfer to smaller systems (2026-12-25 UTC),5013,6,dfacf2844e309e613e8bb2bd920f82bd3d89337d,https://github.com/jjoshua2/open-problems/blob/99d83d516b6e1bc0f3be22f65f94ac2012fc316d/CERTIFIED_LOWER_BOUNDS.md#L5013"
+    },
+    {
+      "id": "BeO-R7.515_q0_s2_none",
+      "active": "-776885660117498227/6275025000000000",
+      "totalFloor": "-58997447/500000",
+      "physicalFloor": "-58997447/6000000",
+      "win": true,
+      "gain": "36464750395148227/6275025000000000",
+      "crossDown": "139731/125000",
+      "line": "Molecule/BeO-R7.515_q0_s2_none,-776885660117498227/75300300000000000,-776885660117498227/6275025000000000,-10.317165537421474,-123.8059864490577,12,MOLECULE-IMS-ADAPTIVE-SMALL,\"ready, original continuum lower bound; independent full-spin replay\",Adaptive continuum molecular localization transfer to smaller systems (2026-12-25 UTC),5012,6,dfacf2844e309e613e8bb2bd920f82bd3d89337d,https://github.com/jjoshua2/open-problems/blob/99d83d516b6e1bc0f3be22f65f94ac2012fc316d/CERTIFIED_LOWER_BOUNDS.md#L5012"
+    },
+    {
+      "id": "BeO-R7.015_q0_s2_none",
+      "active": "-967997011642194139/7689097656250000",
+      "totalFloor": "-2397451/20000",
+      "physicalFloor": "-2397451/240000",
+      "win": true,
+      "gain": "92570536776966403/15378195312500000",
+      "crossDown": "35473/31250",
+      "line": "Molecule/BeO-R7.015_q0_s2_none,-967997011642194139/92269171875000000,-967997011642194139/7689097656250000,-10.491012241375383,-125.8921468965046,12,MOLECULE-IMS-ADAPTIVE-SMALL,\"ready, original continuum lower bound; independent full-spin replay\",Adaptive continuum molecular localization transfer to smaller systems (2026-12-25 UTC),5011,6,dfacf2844e309e613e8bb2bd920f82bd3d89337d,https://github.com/jjoshua2/open-problems/blob/99d83d516b6e1bc0f3be22f65f94ac2012fc316d/CERTIFIED_LOWER_BOUNDS.md#L5011"
+    },
+    {
+      "id": "BeO-R6.515_q0_s2_none",
+      "active": "-27239530341470288547/212226125000000000",
+      "totalFloor": "-15266069/125000",
+      "physicalFloor": "-15266069/1500000",
+      "win": true,
+      "gain": "1320660998649288547/212226125000000000",
+      "crossDown": "1150327/1000000",
+      "line": "Molecule/BeO-R6.515_q0_s2_none,-9079843447156762849/848904500000000000,-27239530341470288547/212226125000000000,-10.695953958492106,-128.35144750190528,12,MOLECULE-IMS-ADAPTIVE-SMALL,\"ready, original continuum lower bound; independent full-spin replay\",Adaptive continuum molecular localization transfer to smaller systems (2026-12-25 UTC),5010,6,dfacf2844e309e613e8bb2bd920f82bd3d89337d,https://github.com/jjoshua2/open-problems/blob/99d83d516b6e1bc0f3be22f65f94ac2012fc316d/CERTIFIED_LOWER_BOUNDS.md#L5010"
+    },
+    {
+      "id": "BeO-R6.015_q0_s2_none",
+      "active": "-329871286284663891/2512515625000000",
+      "totalFloor": "-1560013/12500",
+      "physicalFloor": "-1560013/150000",
+      "win": true,
+      "gain": "16306723268413891/2512515625000000",
+      "crossDown": "1264613/1000000",
+      "line": "Molecule/BeO-R6.015_q0_s2_none,-109957095428221297/10050062500000000,-329871286284663891/2512515625000000,-10.940936479571276,-131.2912377548553,12,MOLECULE-IMS-ADAPTIVE-SMALL,\"ready, original continuum lower bound; independent full-spin replay\",Adaptive continuum molecular localization transfer to smaller systems (2026-12-25 UTC),5009,6,dfacf2844e309e613e8bb2bd920f82bd3d89337d,https://github.com/jjoshua2/open-problems/blob/99d83d516b6e1bc0f3be22f65f94ac2012fc316d/CERTIFIED_LOWER_BOUNDS.md#L5009"
+    },
+    {
+      "id": "BeO-R5.515_q0_s2_none",
+      "active": "-33070234080059/250000000000",
+      "totalFloor": "-63969217/500000",
+      "physicalFloor": "-63969217/6000000",
+      "win": true,
+      "gain": "1085625580059/250000000000",
+      "crossDown": "1291/1000",
+      "line": "Molecule/BeO-R5.515_q0_s2_none,-33070234080059/3000000000000,-33070234080059/250000000000,-11.023411360019667,-132.280936320236,12,MOLECULE-SQUARED-RADIUS-HETERO45,\"ready, original exact continuum proof; independently audited\",45 stronger heteronuclear continuum bounds (2026-12-25 UTC),6854,7,dfacf2844e309e613e8bb2bd920f82bd3d89337d,https://github.com/jjoshua2/open-problems/blob/99d83d516b6e1bc0f3be22f65f94ac2012fc316d/CERTIFIED_LOWER_BOUNDS.md#L6854"
+    },
+    {
+      "id": "BeO-R5.015_q0_s2_none",
+      "active": "-65949442054447/500000000000",
+      "totalFloor": "-132081473/1000000",
+      "physicalFloor": "-132081473/12000000",
+      "win": false,
+      "gain": "-91294445553/500000000000",
+      "crossDown": "363113/250000",
+      "line": "Molecule/BeO-R5.015_q0_s2_none,-65949442054447/6000000000000,-65949442054447/500000000000,-10.991573675741167,-131.898884108894,12,MOLECULE-SQUARED-RADIUS-HETERO45,\"ready, original exact continuum proof; independently audited\",45 stronger heteronuclear continuum bounds (2026-12-25 UTC),6853,7,dfacf2844e309e613e8bb2bd920f82bd3d89337d,https://github.com/jjoshua2/open-problems/blob/99d83d516b6e1bc0f3be22f65f94ac2012fc316d/CERTIFIED_LOWER_BOUNDS.md#L6853"
+    },
+    {
+      "id": "BeO-R4.515_q0_s2_none",
+      "active": "-131101723988063/1000000000000",
+      "totalFloor": "-137201017/1000000",
+      "physicalFloor": "-137201017/12000000",
+      "win": false,
+      "gain": "-6099293011937/1000000000000",
+      "crossDown": "310621/200000",
+      "line": "Molecule/BeO-R4.515_q0_s2_none,-131101723988063/12000000000000,-131101723988063/1000000000000,-10.925143665671916,-131.101723988063,12,MOLECULE-SQUARED-RADIUS-HETERO45,\"ready, original exact continuum proof; independently audited\",45 stronger heteronuclear continuum bounds (2026-12-25 UTC),6852,7,dfacf2844e309e613e8bb2bd920f82bd3d89337d,https://github.com/jjoshua2/open-problems/blob/99d83d516b6e1bc0f3be22f65f94ac2012fc316d/CERTIFIED_LOWER_BOUNDS.md#L6852"
+    },
+    {
+      "id": "BeO-R4.015_q0_s2_none",
+      "active": "-130157609914347/1000000000000",
+      "totalFloor": "-72048589/500000",
+      "physicalFloor": "-72048589/6000000",
+      "win": false,
+      "gain": "-13939568085653/1000000000000",
+      "crossDown": "1592547/1000000",
+      "line": "Molecule/BeO-R4.015_q0_s2_none,-43385869971449/4000000000000,-130157609914347/1000000000000,-10.84646749286225,-130.157609914347,12,MOLECULE-SQUARED-RADIUS-HETERO45,\"ready, original exact continuum proof; independently audited\",45 stronger heteronuclear continuum bounds (2026-12-25 UTC),6851,7,dfacf2844e309e613e8bb2bd920f82bd3d89337d,https://github.com/jjoshua2/open-problems/blob/99d83d516b6e1bc0f3be22f65f94ac2012fc316d/CERTIFIED_LOWER_BOUNDS.md#L6851"
+    },
+    {
+      "id": "BeO-R3.515_q0_s2_none",
+      "active": "-64553047483087/500000000000",
+      "totalFloor": "-30652491/200000",
+      "physicalFloor": "-10217497/800000",
+      "win": false,
+      "gain": "-12078180016913/500000000000",
+      "crossDown": "172927/100000",
+      "line": "Molecule/BeO-R3.515_q0_s2_none,-64553047483087/6000000000000,-64553047483087/500000000000,-10.758841247181167,-129.106094966174,12,MOLECULE-SQUARED-RADIUS-HETERO45,\"ready, original exact continuum proof; independently audited\",45 stronger heteronuclear continuum bounds (2026-12-25 UTC),6849,7,dfacf2844e309e613e8bb2bd920f82bd3d89337d,https://github.com/jjoshua2/open-problems/blob/99d83d516b6e1bc0f3be22f65f94ac2012fc316d/CERTIFIED_LOWER_BOUNDS.md#L6849"
+    }
+  ]
+}

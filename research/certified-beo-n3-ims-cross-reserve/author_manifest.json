@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "scope": "Eight actual BeO full continuum fixed species strict lower wins, four short selected exact nonwins; cross-pair reserve; independent audit pending",
+  "files": {
+    "verify.js": "ebaea004b4b670f82881c92d580588130607a952",
+    "core_exact.json": "6fa0af3648325a37d75df8e221f088afcfe0ef64",
+    "ims_exact.json": "f7bf06e71021f03d79a138d1e114a851f3d5e600",
+    "short_negative_exact.json": "5ee86eba3e535ff342d8b9ce5ed869b12d5dc875",
+    "official_sources.json": "05744619f43297d5db63aa3cebd6039ae65e3524",
+    "comparators.json": "0f806a5f8fca4a3333eea3bb56d571840745813a",
+    "numerical_screen.json": "7e1aba16c98f939c271253a9db001c6b5da7ca5d",
+    "README.md": "f40bcb350ba98cbdb54bfb04ccdd6a28d42347a2",
+    "LICENSE.source": "b4ef87f2b60a214ca3eb2819f899940fb1ef0c2b"
+  }
+}

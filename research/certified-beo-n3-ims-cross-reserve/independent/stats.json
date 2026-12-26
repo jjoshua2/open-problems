@@ -1,0 +1,26 @@
+{
+  "originalReplay": [
+    [
+      "core",
+      true
+    ],
+    [
+      "ims",
+      true
+    ],
+    [
+      "negative",
+      true
+    ]
+  ],
+  "localBlocks": 72,
+  "gershBlocks": 36,
+  "pivots": 1820,
+  "regionalMinima": 636,
+  "regionalCountCases": 7182,
+  "allocations": 576,
+  "corePairCountCases": 21864,
+  "source": 24,
+  "wins": 8,
+  "nonwins": 4
+}

@@ -7439,3 +7439,19 @@ Exact full continuum dilation at fixed neutral H chain length, unit geometry and
 | Atom/N_q0_s3_none | -5849/100 Ha | -5849/100 | ATOM-N3-INVERSE-PAIR-RESERVE | ready; independently audited full continuum fixed species lower; external literature comparisons reported only |
 | Atom/O_q0_s0_none | -8074/100 Ha | -8074/100 | ATOM-N3-INVERSE-PAIR-RESERVE | ready; independently audited full continuum fixed species lower; external literature comparisons reported only |
 | Atom/O_q0_s2_none | -8074/100 Ha | -8074/100 | ATOM-N3-INVERSE-PAIR-RESERVE | ready; independently audited full continuum fixed species lower; external literature comparisons reported only |
+
+
+## Exact BeO inverse-pair n3 regional IMS and cross-repulsion lower improvements
+
+[Proof](research/certified-beo-n3-ims-cross-reserve/README.md), [independent exact audit](research/certified-beo-n3-ims-cross-reserve/independent/INDEPENDENT_AUDIT.md), [exact rows](research/certified-beo-n3-ims-cross-reserve/ims_exact.json). Eight existing actual all-electron BeO fixed7↑5↓ continuum geometries R5.515–9.015 bohr, exact IMS halfspace support and loss, full n3 lower surrogate with all regional occupations, retained cross-region Coulomb via rank5 projections on distinct assigned electron factors and joint count min. Total lower gains 4.34–6.49 Ha, matched cross reserve .976902–1.291000 Ha. All72 local blocks/1820 positive integer pivots, 576 complete spin allocations, 21864 pair count cases, 24 source reads independent. Four shorter selected cuts strict nonwins retained. Source nominal upper much stronger, no chemistry/charge assignment/spin/phase or global record. Physical per electron and raw total exact. No other ledger changes.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/BeO-R9.015_q0_s2_none | -56935231/6000000 Ha/e | -56935231/500000 | MOLECULE-N3-IMS-CROSS-RESERVE | ready; independently audited full continuum fixed species lower; exact regional and cross Coulomb reserve |
+| Molecule/BeO-R8.515_q0_s2_none | -38354053/4000000 Ha/e | -115062159/1000000 | MOLECULE-N3-IMS-CROSS-RESERVE | ready; independently audited full continuum fixed species lower; exact regional and cross Coulomb reserve |
+| Molecule/BeO-R8.015_q0_s2_none | -2425273/250000 Ha/e | -7275819/62500 | MOLECULE-N3-IMS-CROSS-RESERVE | ready; independently audited full continuum fixed species lower; exact regional and cross Coulomb reserve |
+| Molecule/BeO-R7.515_q0_s2_none | -58997447/6000000 Ha/e | -58997447/500000 | MOLECULE-N3-IMS-CROSS-RESERVE | ready; independently audited full continuum fixed species lower; exact regional and cross Coulomb reserve |
+| Molecule/BeO-R7.015_q0_s2_none | -2397451/240000 Ha/e | -2397451/20000 | MOLECULE-N3-IMS-CROSS-RESERVE | ready; independently audited full continuum fixed species lower; exact regional and cross Coulomb reserve |
+| Molecule/BeO-R6.515_q0_s2_none | -15266069/1500000 Ha/e | -15266069/125000 | MOLECULE-N3-IMS-CROSS-RESERVE | ready; independently audited full continuum fixed species lower; exact regional and cross Coulomb reserve |
+| Molecule/BeO-R6.015_q0_s2_none | -1560013/150000 Ha/e | -1560013/12500 | MOLECULE-N3-IMS-CROSS-RESERVE | ready; independently audited full continuum fixed species lower; exact regional and cross Coulomb reserve |
+| Molecule/BeO-R5.515_q0_s2_none | -63969217/6000000 Ha/e | -63969217/500000 | MOLECULE-N3-IMS-CROSS-RESERVE | ready; independently audited full continuum fixed species lower; exact regional and cross Coulomb reserve |

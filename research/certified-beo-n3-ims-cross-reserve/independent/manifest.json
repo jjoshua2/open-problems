@@ -1,0 +1,53 @@
+{
+  "status": "independent PASS",
+  "author": "0d21e2bf82b7cf80b44989de471bdd14c8eed540",
+  "priorBound": "2ce413d709413b6be15bd575269182d2d37a2d00",
+  "priorPairSummary": "78b8a71a75b5b8c25762960d49d276ba46f0e39b",
+  "stats": {
+    "originalReplay": [
+      [
+        "core",
+        true
+      ],
+      [
+        "ims",
+        true
+      ],
+      [
+        "negative",
+        true
+      ]
+    ],
+    "localBlocks": 72,
+    "gershBlocks": 36,
+    "pivots": 1820,
+    "regionalMinima": 636,
+    "regionalCountCases": 7182,
+    "allocations": 576,
+    "corePairCountCases": 21864,
+    "source": 24,
+    "wins": 8,
+    "nonwins": 4
+  },
+  "files": {
+    "INDEPENDENT_AUDIT.md": "a2e0d8469e3d076af8f92408cef478cad0fa8f0b",
+    "alternate.js": "6986f8d63f71061773df164477c364ea4fb45441",
+    "stats.json": "bc5b41fa60897656e24dbee18891030892143fcb",
+    "radius-pi.json": "9c6ccaa09b9ff5229589db60ce8c63ced88d7095",
+    "sources-comparators.json": "46727b3ed7024005a66a18af89186ef06b404991",
+    "core-Z4.json": "c7661854583bc4a2ee92f77dc0dc97988d142100",
+    "core-Z8.json": "3e83b217c8626210b413c742bc2457a671440f68",
+    "geometry-00.json": "41130e4a26b133aeb6248e6d4b37a0e66de15adb",
+    "geometry-01.json": "0a2511d295de717b61e0f387d4d439897a4b96b3",
+    "geometry-02.json": "678148335ce049bf3400bd98eea9b5ef47c2e74f",
+    "geometry-03.json": "4a4a39c88a455b69481893f73b09695e755bbf70",
+    "geometry-04.json": "774f1a5b723383dad32e1955d8141484b62f75d5",
+    "geometry-05.json": "f057f5525cdc6c99f8d610234af700fbc982c336",
+    "geometry-06.json": "6d74f7a1982681b39b0ad416935a2bab17b4574c",
+    "geometry-07.json": "7786b3fd2d7a9a2157febbf7c825e4cd0b9e2615",
+    "geometry-08.json": "02e7546e938db79f7d870e673b113ada592d5da0",
+    "geometry-09.json": "2b47480f72a39e28378a7087cd1e8c2ea8818d56",
+    "geometry-10.json": "92c40e90d0e7054151be5fc51d7816809169e5d8",
+    "geometry-11.json": "94f6088edab7b8ebcb459eb2f9e1fd2ad9ab2748"
+  }
+}
