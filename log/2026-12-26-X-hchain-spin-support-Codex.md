@@ -12,7 +12,7 @@ outcome: mixed
 evidence: research only
 branch: research/hchain-spin-support
 commit: aaa7a053ae7fd2d29294c77ce70920a92644d5b4
-pr: pending
+pr: 42
 ---
 
 Alternating the spins permits twice the radius on the radial base. Only the dipole transitions need half-spacing support. [Proof and numbers](../research/hchain-spin-support/README.md) and [formula](../library/formulas/hchain-spin-support.md).

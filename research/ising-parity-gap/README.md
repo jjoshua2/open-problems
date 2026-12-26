@@ -21,8 +21,8 @@ Use the [Pauli convention](../../library/formulas/transverse-field-ising-convent
 For any increasing function f of the classical ± spins, with the coordinatewise order, the ratio
 
 $$
-\frac{[e^{-tH}(f\cdot e^{-TH}\mathbf{1})](x)}
-{[e^{-(t+T)H}\mathbf{1}](x)}
+\frac{[e^{-tH}(f\cdot e^{-TH}\mathbf{1})]\,(x)}
+{[e^{-(t+T)H}\mathbf{1}]\,(x)}
 $$
 
 is increasing in the initial spin configuration x. To see this, Trotterize the two intervals with the same product factors in numerator and denominator. The ratio is the expectation of f on the intermediate slice of a classical slab with initial slice fixed and free final boundary. A step δ gives nonnegative spatial couplings δ and positive time coupling log(coth(δh))/2 from the two entries cosh(δh), sinh(δh). Couple single-site heat-bath updates for ordered boundary configurations using identical sites and uniform draws, starting with all free spins minus. Each conditional plus probability increases with its neighbors. Order is preserved and the two finite strictly positive heat baths converge. This proves monotonicity for the slabs, hence in their finite-matrix Trotter limit.

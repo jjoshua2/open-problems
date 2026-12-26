@@ -61,7 +61,14 @@ For each pair of centers split out the neutral interaction W, comprising proton 
    v² (∂xx + ∂yy − 2∂zz)²(1/d) = 9v² ∂zzzz(1/d) = 216v²/d⁵ on the axis.
    These multipole calculations are exact since the only angular harmonics are of degrees 0, 1 and 2 and the monopoles vanish. Tangency follows by continuity from larger separations for bounded compact densities, with point charges at distinct centers.
 
-Write Sₖ as the sum of dᵢⱼ⁻ᵏ (all unordered pairs), T = Σ over i<j<k of (dᵢⱼ dᵢₖ dⱼₖ)⁻³. The squared norm is Z = 1 + 6λ²m² S₆. Subtract the base shift on the two replaced sites to get
+Sum over distinct unordered pairs and triples,
+
+$
+S_k = \sum_{i<j}d_{ij}^{-k}, \qquad
+T = \sum_{i<j<k}(d_{ij} d_{ik} d_{jk})^{-3}.
+$
+
+ The squared norm is Z = 1 + 6λ²m² S₆. Subtract the base shift on the two replaced sites to get
 
 $$
 E_0+N/2 \le N\epsilon+
