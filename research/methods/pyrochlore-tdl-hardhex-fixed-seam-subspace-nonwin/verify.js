@@ -1,0 +1,22 @@
+function screen(q,groups,target){
+const pop=x=>{let z=0;for(;x;x&=x-1)z++;return z},par=x=>pop(x)&1,check=(x,m)=>{if(!x)throw Error(m)},Z=[0,0,0,0,0],mul=(a,b)=>[a[0]^b[0],a[1]^b[1],a[2]^b[2],a[3]^b[3],(a[4]+b[4]+2*(par(a[1]&b[0])+par(a[3]&b[2])))%4],Q=q.q.map(BigInt),ix=new Int32Array(1<<q.n).fill(-1),cache=new Map;
+for(let i=0;i<q.states.length;i++){let m=q.states[i];check(pop(m)===6&&(i===0||m>q.states[i-1]),'rank order');ix[m]=i;}
+for(let i=0;i<q.states.length;i++)check(ix[((1<<q.n)-1)^q.states[i]]>=0&&Q[i]===Q[ix[((1<<q.n)-1)^q.states[i]]],'comp');
+function ex(x,z){if(par(x)||par(z)||par(x&z))return 0n;let k=x+','+z;if(cache.has(k))return cache.get(k);let v=0n;for(let i=0;i<q.states.length;i++){let m=q.states[i],j=ix[m^x];if(!x)v+=(par(m&z)?-1n:1n)*Q[i]*Q[i];else if(j>i)v+=(par(m&z)?-2n:2n)*Q[i]*Q[j]}cache.set(k,v);return v}
+function E(w){if(w[4]&1)return 0n;let a=ex(w[0],w[1]);if(!a)return 0n;let b=ex(w[2],w[3]);return a*b*(w[4]===2?-1n:1n)}
+function P(i,t,s){let a=Z.slice(),j=2*s;if(t!==2)a[j]=1<<i;if(t!==0)a[j+1]=1<<i;if(t===1)a[4]=1;return a}
+function B(i,j,s,t){return[0,1,2].map(a=>mul(P(i,a,s),P(j,a,t)))}
+let norm=ex(0,0),n0=norm*norm,raw=q.edges.flatMap(([i,j])=>B(i,j,0,0)).reduce((s,w)=>s+ex(w[0],w[1])*(w[4]===2?-1n:1n),0n);check(String(norm)===q.norm&&String(raw)===q.raw,'seed verify');
+let H0=[...q.edges.flatMap(([i,j])=>B(i,j,0,0)),...q.edges.flatMap(([i,j])=>B(i,j,1,1))],gcd=(a,b)=>{if(a<0n)a=-a;while(b)[a,b]=[b,a%b];return a},R=(a,b)=>{let g=gcd(a,b);return[a/g,b/g]},add=([a,b],[c,d])=>R(a*d+b*c,b*d),cmp=([a,b],[c,d])=>a*d-c*b,ceil=([a,b])=>{let n=a*10n**12n;return String(n>=0n?(n+b-1n)/b:n/b)+"/1000000000000"},out=[];
+for(let edges of groups.signatures){let K=edges.flatMap(([i,j])=>B(i,j,0,1)),H=[...H0,...K];
+function poly(W){let a=0n,b=0n,c=0n;for(let w of W){a+=E(w);for(let i=0;i<K.length;i++){let v=mul(K[i],w);b+=2n*E(v);for(let j=i;j<K.length;j++)c+=(i===j?1n:2n)*E(mul(v,K[j]));}}return[a,b,c]}
+let pn=poly([Z]),pe=poly(H);check(pn[0]===n0&&pn[1]===0n&&pn[2]>0n&&pe[0]===2n*raw*norm&&pe[1]===2n*pn[2],'moments');
+let [t,u]=target.split('/').map(BigInt);function psd(t,u){let a=pe[0]*u-96n*t*pn[0],c=pe[2]*u-96n*t*pn[2],b=pe[1]*u/2n;return a>=0n&&c>=0n&&a*c>=b*b}
+let pass=psd(t,u),S=10n**12n,lo=-750000000000n,hi=-400000000000n;check(psd(lo,S)&&!psd(hi,S),'bounds');while(hi-lo>1n){let m=(hi+lo)/2n;if(psd(m,S))lo=m;else hi=m}
+let W=pe[2]*n0-pe[0]*pn[2],V=pn[2]*n0,scale=10n**9n,f=d=>V*n0*d*d-W*n0*d*scale-V*pn[2]*scale*scale,aa=0n,bb=1000n*scale;check(f(aa)<0n&&f(bb)>0n,'root');while(bb-aa>1n){let m=(aa+bb)/2n;if(f(m)>=0n)bb=m;else aa=m}
+let d0=aa/scale,ds=[13n,d0,d0+1n].filter(x=>x>0n);let choices=ds.map(d=>{let n=d*d*pn[0]-d*pn[1]+pn[2],e=d*d*pe[0]-d*pe[1]+pe[2];return{d:String(d),norm:String(n),raw:String(e),site:R(e,96n*n).map(String),upper:ceil(R(e,96n*n))}}),best=choices.reduce((a,b)=>cmp(a.site.map(BigInt),b.site.map(BigInt))<=0n?a:b);
+out.push({signature:edges.map(x=>x.join()).join(';'),edges,pn:pn.map(String),pe:pe.map(String),targetPSD:pass,minBracket:[String(lo),String(hi)],optimalDen:[String(aa),String(bb)],choices,best});
+}
+let map=new Map(out.map(x=>[x.signature,x])),part=[];let seen=new Set;for(let a of groups.records){let complement=255^a.mask;if(seen.has(a.mask))continue;seen.add(a.mask);seen.add(complement);let A=groups.records.filter(x=>x.mask===a.mask),B=groups.records.filter(x=>x.mask===complement);if(!B.length)continue;let bestOf=X=>X.reduce((x,y)=>cmp(map.get(x.signature).best.site.map(BigInt),map.get(y.signature).best.site.map(BigInt))<=0n?x:y);let x=bestOf(A),y=bestOf(B),lo=A.reduce((z,x)=>z===null||BigInt(map.get(x.signature).minBracket[0])<z?BigInt(map.get(x.signature).minBracket[0]):z,null),hi=B.reduce((z,x)=>z===null||BigInt(map.get(x.signature).minBracket[0])<z?BigInt(map.get(x.signature).minBracket[0]):z,null),v=add(map.get(x.signature).best.site.map(BigInt),map.get(y.signature).best.site.map(BigInt));let site=R(v[0],v[1]*2n);part.push({masks:[a.mask,complement],groups:[x,y],lower:String((lo+hi)<0n?-((-(lo+hi)+1n)/2n):(lo+hi)/2n),site:site.map(String),upper:ceil(site),coeff:[map.get(x.signature).best.d,map.get(y.signature).best.d]})}
+let best=part.reduce((a,b)=>cmp(a.site.map(BigInt),b.site.map(BigInt))<=0n?a:b);return{seed:{norm:String(norm),raw:String(raw)},localCache:cache.size,rows:out,part,best,allPSD:out.every(x=>x.targetPSD)};
+}
