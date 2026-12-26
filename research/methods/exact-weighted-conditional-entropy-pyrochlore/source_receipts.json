@@ -1,0 +1,22 @@
+[
+  {
+    "id": "Heisenberg/pyrochlore_inf",
+    "ref": null,
+    "sha": "94098c095d1818765e1a2544a536fcebc9a6684d"
+  },
+  {
+    "id": "Heisenberg/pyrochlore_inf",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "94098c095d1818765e1a2544a536fcebc9a6684d"
+  },
+  {
+    "id": "Heisenberg/pyrochlore_inf_S1",
+    "ref": null,
+    "sha": "01d13f6993f650371be90c57fb622f8605c7de65"
+  },
+  {
+    "id": "Heisenberg/pyrochlore_inf_S1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "01d13f6993f650371be90c57fb622f8605c7de65"
+  }
+]

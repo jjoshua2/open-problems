@@ -1,0 +1,20 @@
+[
+  {
+    "id": "Heisenberg/pyrochlore_inf",
+    "sha": "94098c095d1818765e1a2544a536fcebc9a6684d",
+    "pin": "94098c095d1818765e1a2544a536fcebc9a6684d",
+    "lattice": "pyrochlore",
+    "params": {},
+    "n_sites": "inf"
+  },
+  {
+    "id": "Heisenberg/pyrochlore_inf_S1",
+    "sha": "01d13f6993f650371be90c57fb622f8605c7de65",
+    "pin": "01d13f6993f650371be90c57fb622f8605c7de65",
+    "lattice": "pyrochlore",
+    "params": {
+      "S": 1
+    },
+    "n_sites": "inf"
+  }
+]
