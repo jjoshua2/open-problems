@@ -4,6 +4,18 @@ The overview and tables reflect the evening of 2026-12-24 with subsequent cell u
 
 Everything here is the square-lattice Hubbard model with t = 1, U = 8, no t' and periodic boundaries, unless a line says otherwise. Energies are per site. **"Our estimate"** marks inference, not a measurement.
 
+## Comparing stripe positions on identical samples, 26 December 2026
+
+**Keep the 6×32 weighted triple as the first practical candidate.** On [9,600 new draws](research/hubbard-response-edges/BRIDGE.md), matched comparisons favored three positions over #287’s one by .000217(28) per site. Eight gained another .000053(39) over three, short of the three-SE test. On 6×16 all eight beat four even positions by .000055(4). The earlier direct result below uses different draws.
+
+| Research trial | Matched reference | Paired gain per site |
+|---|---|---:|
+| 6×16 mixed step, eight positions | #225 eight | .000531(68) first, .000511(88) repeat |
+| 6×32 mixed step, three positions | #287 one | .000837(76) |
+| 6×32 mixed step, eight positions | #287 one | .000858(93) |
+
+The reference means moved relative to the reported PRs. The [first 6×16 discrepancy and planned repeat](research/hubbard-response-edges/BRIDGE_REPEAT.md) are both retained. The stronger response ratio failed to transfer and the local motif fit was inconclusive. [Skipping small components inside the step](research/hubbard-response-edges/select_step.csv) saved 54% of process CPU time on 80 rows of the eight-position 6×32 trial. The full triple was still faster. [Lower-memory builds and isolated checks](research/hubbard-response-edges/BRIDGE_REPLAY.md) passed. Full verifier pairs remain pending. The measured workload projections exceeded this machine’s default score budget.
+
 ## Direct 1/8-hole tests, 26 December 2026
 
 **6×32 cleared the research threshold.** The [three-position trial](research/hubbard-response-edges/DIRECT.md) uses the #287 checkpoint with translated amplitudes weighted 1, √2, 1. Sampling the signed sum directly gave **−.759009(94)** per site, below #287's reported −.758635(20) by **.000374(96)**, or **3.90 combined SE**. Every leave-one-chain comparison exceeded 3.7 SE. Prioritize the [unfiltered build](research/hubbard-response-edges/pack_windows.py) for a full pair. The earlier incomplete two-position measurement is separate. No verified entry changed.
