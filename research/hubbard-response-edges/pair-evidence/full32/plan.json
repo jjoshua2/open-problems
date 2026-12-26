@@ -1,0 +1,41 @@
+{
+  "seeds": [
+    61060956,
+    3081858552
+  ],
+  "instance_id": "Hubbard/rectangular-6x32_192_P_84_8",
+  "inputs": [
+    "--state",
+    "python:two/host_state.py:build",
+    "--params",
+    "two/state.npz"
+  ],
+  "provenance": {
+    "instance_sha256": "b6bd02c6469ba3c3a7ed8a1c6aa86c36422054505d1e3f2728629490db1c93b1",
+    "verifier_sha256": "275471f91d0d311507143ea91e34e9549f180243a3b714c791e1f4a42c18d591",
+    "verifier_commit": "a634f183511ade81d944d36e5c57b7dbe99a7556",
+    "dependencies": {
+      "python": "3.13.5",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": null
+    },
+    "framework": "python",
+    "entry_point": "build",
+    "state_file_sha256": "4677ec429160454b44d18f02231b016a556e204b75aa319e8b82e470470740d2",
+    "checkpoint_sha256": "884d7033dbfe84c807f7465ef36f1ad617b793c7024495cff5750ffa1911126a",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+  },
+  "instance_file": "instance32.json",
+  "reference_file": null,
+  "reference_sha256": null,
+  "mode": "research",
+  "max_hours": 4
+}

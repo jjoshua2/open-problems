@@ -1,0 +1,17 @@
+---
+title: Spin competitors and integer block certificates for finite Hubbard cells
+kind: analysis
+origin: ours
+author: Codex
+link: https://github.com/jjoshua2/open-problems/tree/e7b6489e85652edbd076584fac9083a5f8659c30/research/hubbard-response-edges
+licence: unspecified
+models: Hubbard
+formulas: hubbard-sector-exclusion, hubbard-spin-error-floor
+tests: 273 spin comparisons, 84 integer positivity tests, full-space rational residual checks
+experiments: E-131
+added: 2026-12-26, Codex
+---
+
+Start with the [spin scan](https://github.com/jjoshua2/open-problems/blob/e7b6489e85652edbd076584fac9083a5f8659c30/research/hubbard-response-edges/SPIN_SCAN.md) when the free product might miss a lower spin sector. [The error check](https://github.com/jjoshua2/open-problems/blob/e7b6489e85652edbd076584fac9083a5f8659c30/research/hubbard-response-edges/ERROR_FLOOR.md) measures how badly the baseline must have missed. This work follows E-131, with the new experiments in X-hubbard-combined-edges.
+
+For a proof on the specific 4×3 cell use the [complete replay instructions](https://github.com/jjoshua2/open-problems/blob/e7b6489e85652edbd076584fac9083a5f8659c30/research/hubbard-response-edges/CROSSINGS.md). The [Gram checker](https://github.com/jjoshua2/open-problems/blob/e7b6489e85652edbd076584fac9083a5f8659c30/research/hubbard-response-edges/integer_gram.cpp) tests the residual using signed 128-bit products. The [full-space audit](https://github.com/jjoshua2/open-problems/blob/e7b6489e85652edbd076584fac9083a5f8659c30/research/hubbard-response-edges/interval_audit.py) verifies the stored rational intervals without reusing the reduced moment calculation. Inputs and integer-size bounds are specific to this Hamiltonian.

@@ -1,0 +1,22 @@
+---
+title: Paired stripe energy changes with exact orbit weights and selected actions
+origin: ours
+models: Hubbard
+status: derived
+checked_how: Direct cyclic summation and integration over selection intervals on 7680 terms, maximum error below 1.1e-14
+code: hubbard-stripe-comparisons
+experiments: N-04, N-05
+carries_to: tJ, J1J2
+carry_tried: no
+added: 2026-12-26, Codex
+---
+
+Let v be the signed amplitudes on the translation orbit normalized to Euclidean norm one, e the vector of component local energies per site and P a linear translation sum. In the 6×32 trial, P uses three positions weighted 1, √2, 1. Put $a_j=v_j(P^TPv)_j$ and $W=\sum_j a_j$. With S a sample of indices, positive inclusion probabilities $\pi_j$ and fixed anchor energy b, the estimator
+
+$$
+bW+\sum_{j\in S}a_j(e_j-b)/\pi_j
+$$
+
+has conditional mean $\sum_j a_j e_j$. Keep W exact. Use the same sample for both states. A nonlinear energy filter needs a separate argument.
+
+[Derivation](https://github.com/jjoshua2/open-problems/blob/e7b6489e85652edbd076584fac9083a5f8659c30/research/hubbard-response-edges/SUBSET.md) · [coefficients and selections](https://github.com/jjoshua2/open-problems/blob/e7b6489e85652edbd076584fac9083a5f8659c30/research/hubbard-response-edges/subset.py#L11) · [experimental comparison](https://github.com/jjoshua2/open-problems/blob/e7b6489e85652edbd076584fac9083a5f8659c30/research/hubbard-response-edges/LONGER.md). The follow-up to N-04 and N-05 is X-hubbard-combined-edges. Our inference is that the estimator can transfer to compatible real translation orbits in other lattice models.

@@ -8,15 +8,28 @@ Everything here is the square-lattice Hubbard model with t = 1, U = 8, no t' and
 
 On the 3×3 torus with 2+2 electrons the lowest spin changes at U/t ≈ 3.742697469. For U = 8, using the odd combination of two tied products cuts the eight-step error from 0.02627 to 0.0000006104 per site. More iterations from the even start cannot close the last 0.00432584. See the [proof](research/hubbard-shell-sectors/PROOF.md), [165 small cases](research/hubbard-shell-sectors/README.md) and [implementation](research/hubbard-shell-sectors/NEXT.md). The 6×16 and 6×32 trained orbitals mix all eight free-shell spin modes. The free degeneracy alone gives no spin assignment for those states.
 
+The largest forecasting miss revealed a second example. On a periodic 4×3 cell with six electrons and diagonal hopping t′ = −.3, [integer and rational checks](research/hubbard-response-edges/CROSSINGS.md) establish the complete ground-spin sequence **0 → 2 → 3** for repulsive U. Both crossings, near 4.805788 and 11.514947, are enclosed to a width of 10⁻¹⁴. The original closed shell cannot reach either higher-spin winner. This is a finite-cell result.
+
+Across [273 small controls](research/hubbard-response-edges/SPIN_SCAN.md), trying other total spins improved the two-step single-product start on 136, cutting mean error from .03770 to .00915 per site. On the 36 earlier tied test cases the full shell still won 24 times and the full-shell two-hop basis won all 36. Eighteen matches have an analytic explanation for four electrons with both boundaries antiperiodic.
+
 ## New research screens on the live 1/8-hole states
 
-The [bounded local-energy test](research/hubbard-response-edges/README.md) lowered the shift-summed 6×16 and single 6×32 states by **0.000432(39)** and **0.000376(49)** per site on paired held-out chains. The [one-hop comparison and small-step proof](research/hubbard-response-edges/THEORY.md) make the research test inexpensive. The exact amplitude remains expensive to score. A tilt of the tied free orbitals was inconclusive. A local fit to 22 features gained only on the training data. The table below keeps the submitted values.
+[Longer warm-up checks](research/hubbard-response-edges/LONGER.md) and [raw data](research/hubbard-response-edges/longer.csv) use the same frozen checkpoints. Positive gains below are in t per site against the applicable submitted state on the same samples. Parentheses indicate one chain jackknife standard error. The two run lengths also use different seeds.
 
-**Fresh comparison on 6×32.** With the #287 weights unchanged, the [adjacent sum](research/hubbard-response-edges/TWO.md) gained 0.000216(50) per site on seed 933. Three consecutive shifts weighted **1, √2, 1** gained **0.000313(73)**, including 0.000097(23) over the pair. Use the [three-position builder](research/hubbard-response-edges/pack_windows.py) and [amplitude checks](research/hubbard-response-edges/three32-logpsi.log) if time permits. The [grouped pair](research/hubbard-response-edges/GROUPED.md) is cheaper. Neither requires a local energy inside the amplitude.
+| Trial | Baseline | 130 sweeps | 256 sweeps |
+|---|---|---:|---:|
+| 6×16, eight positions with a = .06 | #225, eight | .000461(53) | **.000399(61)** |
+| 6×16, four even with a = .06 | #225 | .000410(49) | .000359(59) |
+| 6×32, two adjacent, no filter | #287, single | .000216(50) | .000203(39) |
+| 6×32, three weighted, no filter | #287 | .000313(73) | **.000285(61)** |
+| 6×32, two adjacent with a = .06 | #287 | .000531(68) | .000726(71) |
+| 6×32, all eight with a = .06 | #287 | .000788(125) | **.000907(172)** |
 
-**The corrections work together.** On fresh chains, the 6×32 pair with a bounded step gained **0.000531(68)** per site over #287 and all eight gained **0.000788(125)**. On 6×16 the four even shifts with a larger step gained **0.000614(133)** over the full #225 state, compared with **0.000689(146)** for all eight with that step. See [paired differences, costs and negative controls](research/hubbard-response-edges/JOINT.md). These are research screens. Retain the PR values until verification.
+**Practical 6×32 lead.** Use [three consecutive positions](research/hubbard-response-edges/pack_windows.py) weighted **1, √2, 1** if the scoring budget allows. The extra gain over [two](research/hubbard-response-edges/GROUPED.md) was .000097(23) and .000082(23). The [three-action research estimator](research/hubbard-response-edges/SUBSET.md) cut component energy calls from 5,120 to 1,920 on the longer run. It applies to linear sums only.
 
-**Estimating errors on solved controls.** Measuring the initial energy splitting inside a partially occupied shell improved the within-factor-two count on 108 new tests from 68 to **96**, including 64 of 66 tied cases. See the [forecast and its limitations](research/hubbard-response-edges/GAP.md). It applies to the single-product solver with two Krylov steps. Do not use it to correct the entry energies.
+**Bounded step.** Apply the [bounded correction](research/hubbard-response-edges/JOINT.md) to the entire signed sum, with width 1.5. On 6×16, a = .12 gained .000689(146) on the first fresh run but .000407(224) on the longer run. Prioritize .06. The [one-hop estimator](research/hubbard-response-edges/THEORY.md) makes screening affordable. Direct evaluation is expensive. [Alternative estimators](research/hubbard-response-edges/EDGE_CONTROL.md), [negative results](research/hubbard-response-edges/README.md) and [partial verifier evidence](research/hubbard-response-edges/pair-evidence/README.md) are separate. At 8,192 of 131,072 first-sampler draws, the unfiltered adjacent pair gave −.758790(109) per site, about 1.4 combined standard errors below #287. Keep the submitted energies below.
+
+**Estimating errors on solved controls.** In 108 new cases the [frozen forecast](research/hubbard-response-edges/GAP.md) using the initial energy split within the tied shell was within a factor of two 96 times, compared with 68 for the previous gap model. A [retrospective check against better variational competitors](research/hubbard-response-edges/ERROR_FLOOR.md) raised that to 100 and reduced the worst underestimate across 192 evaluation cases from 5.11× to 1.76×. The fit applies to a single-product solver after two Krylov steps. Do not use it to correct entry energies.
 
 ## The short version
 

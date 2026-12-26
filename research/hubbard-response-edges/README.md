@@ -2,9 +2,15 @@
 
 **Research comparisons, 26 December 2026.** Periodic square lattice, $U/t=8$, $t'=0$, 1/8 holes. All energy figures below use $t$ per site. The primary comparison uses the live eight-position state for [#225](https://github.com/quantum-many-body-leaderboard/open-problems/pull/225) and the live single-position state for [#287](https://github.com/quantum-many-body-leaderboard/open-problems/pull/287). No submission branch changed.
 
-## Follow-up on fresh chains
+## Latest comparisons
 
-The [combined trial](JOINT.md) beat the sampled 6×32 single stripe by 0.000531(68) per site with two positions and by 0.000788(125) with all eight. On 6×16, four even positions with the larger bounded correction gained 0.000614(133) over the unfiltered eight. For a less expensive 6×32 test, the [three-position host](JOINT_REPLAY.md) uses weights 1, √2, 1 and no local energy inside the amplitude. Its fresh gain over the single stripe was 0.000313(73). The [error-forecast test](GAP.md) covers another 108 solved cases. All large-cell improvements here are research comparisons.
+Start with the [longer warm-up replication](LONGER.md). The eight-position 6×16 state with the smaller .06 bounded step gained 0.000399(61) per site against #225. On 6×32 the [unfiltered three-position host](JOINT_REPLAY.md) gained 0.000285(61) against #287 using weights 1, √2, 1. Two or eight positions with a .06 step gained 0.000726(71) and 0.000907(172) respectively. A full filtered score remains expensive. The [pinned two-position run](pair-evidence/README.md) is incomplete. The [earlier screens](JOINT.md) are separate.
+
+The [three-action estimator](SUBSET.md) samples the components needed for the energy of linear sums. [Endpoint averaging](EDGE_CONTROL.md) tested a different way to reduce the variance of the nonlinear screen. Both have archived replay data.
+
+## What the small cells taught us
+
+The [forecast test](GAP.md) covered 108 new exact-diagonalization references. Its largest miss led to the [complete 4×3 spin sequence](CROSSINGS.md), with two certified crossings. The [spin scan](SPIN_SCAN.md) compared starting sectors on 273 cases. An [error lower bound](ERROR_FLOOR.md) shows when the original forecast is already contradicted by a competitor.
 
 ## Original bounded-step test
 

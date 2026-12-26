@@ -90,7 +90,7 @@ Every problem is a row in [data/progress.csv](data/progress.csv). Leaderboard da
 | Page | Use it to |
 |---|---|
 | [BACKLOG.md](BACKLOG.md) | pick something to work on |
-| [HUBBARD.md](HUBBARD.md) | compare submitted states, the [3×3 sector proof](research/hubbard-shell-sectors/PROOF.md) and the [paired 6×16 and 6×32 screens](research/hubbard-response-edges/README.md) |
+| [HUBBARD.md](HUBBARD.md) | compare submitted states, [6×16 and 6×32 tests](research/hubbard-response-edges/LONGER.md), [273 spin trials](research/hubbard-response-edges/SPIN_SCAN.md) and the [3×3](research/hubbard-shell-sectors/PROOF.md) and [4×3](research/hubbard-response-edges/CROSSINGS.md) proofs |
 | [UNTRIED.md](UNTRIED.md) | see which leaderboard rows are left, what the first tries showed, and new rival entries |
 | [claims/](claims/) | see what is taken, and claim your item |
 | [FAILED.md](FAILED.md) | check that your idea hasn't already failed |

@@ -1,0 +1,4 @@
+[score] Hubbard/rectangular-6x32_192_P_84_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 4.0 h; seed 61060956
+[score] burn-in 256/256 sweeps per chain, 59.8 min
+[score] local-energy check (block 0): max |dE| 4.21e-12, pass True
+[score] 8192 samples, 77.8 min, E_total -145.687767, sigma_total 0.021

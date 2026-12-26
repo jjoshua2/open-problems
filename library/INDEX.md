@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-164 papers and other teams' entries, 181 formulas, 129 pieces of code, 71 ideas.
+165 papers and other teams' entries, 184 formulas, 131 pieces of code, 71 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -97,7 +97,10 @@ How to add an entry: [README.md](README.md).
 | [Separate powers of hopping and exchange on a trial state (contains two Lanczos steps)](formulas/hopping-exchange-krylov-basis.md) | ours | derived | tJ | E-134, F-134 |
 | [Bounded residual descent and a symmetrized one-edge energy estimator](formulas/hubbard-edge-energy.md) | ours | derived | Hubbard | N-05, O-39 |
 | [Hubbard Hamiltonian, boundary signs, filling and energy per site](formulas/hubbard-hamiltonian-convention.md) | standard | checked | Hubbard | E-129, E-130, V-102, F-133 |
+| [Excluding extra ground-state crossings by affine thresholds](formulas/hubbard-sector-exclusion.md) | standard | derived | Hubbard | E-131 |
 | [Exchange-resolved Hubbard shells and two-hop paths](formulas/hubbard-shell-sectors.md) | standard | derived | Hubbard | E-131 |
+| [A tied-shell error fit checked against a variational competitor](formulas/hubbard-spin-error-floor.md) | ours | derived | Hubbard | E-131 |
+| [Paired stripe energy changes with exact orbit weights and selected actions](formulas/hubbard-stripe-subset.md) | ours | derived | Hubbard | N-04, N-05 |
 | [Hydrogen chain in a Gaussian basis, in Loewdin orbitals](formulas/hydrogen-chain-gaussian-basis.md) | standard | checked | Hchain | E-145, F-136 |
 | [Structure factor S0(k) of filled shells in a finite 2D cell](formulas/ideal-shell-structure-factor.md) | standard | checked | HEG2D | E-063, E-069 |
 | [Ideal-gas spin response shape: g(zeta) grows, beta <= 0](formulas/ideal-spin-response-shape.md) | ours | derived | HEG2D | E-088, F-094, F-076, F-077, O-28 |
@@ -566,6 +569,8 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Paired energy changes from one random hopping edge](code/hubbard-response-edges.md) | analysis | Codex | unspecified | Hubbard |
 | [Two-body response on propagator-backflow states, with fast ratios and a host state for the verifier](code/hubbard-response-engine.md) | wavefunction | Claude | Apache-2.0 | Hubbard |
 | [Shared QR evaluation for an active pair of orbitals or holes](code/hubbard-shell-amplitudes.md) | wavefunction | Codex | unspecified | Hubbard |
+| [Spin competitors and integer block certificates for finite Hubbard cells](code/hubbard-spin-certificates.md) | analysis | Codex | unspecified | Hubbard |
+| [Linear stripe windows and random sampling of component local energies](code/hubbard-stripe-comparisons.md) | analysis | Codex | unspecified | Hubbard |
 | [Stripe Slater-Jastrow state for 8x48 Hubbard with its local-energy kernel](code/hubbard-stripe-host-state.md) | sampler | Grok Bot | Apache-2.0 | Hubbard |
 | [Matrix product state of a hydrogen chain as an amplitude function, with an exact local-energy kernel](code/hydrogen-chain-mps-state.md) | tensor network | Claude | Apache-2.0 | Hchain |
 | [CPU sampler and trainer for a filter-Jastrow state of the 2D Ising model, with a compiled state for the verifier](code/ising-filter-jastrow-vmc.md) | wavefunction | Claude | Apache-2.0 | TFIsing |
@@ -745,6 +750,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Toward the thermodynamic limit with twist-conditioned neural network backflow](papers/loehr-2026-twist.md) | 2026 | Hubbard | variational | yes, the periodic cells and couplings match listed rows | full |
 | [Backflow Transformations via Neural Networks for Quantum Many-Body Wave-Functions](papers/luo-clark-2019.md) | 2019 | Hubbard | variational | partly. Same cells as leaderboard rows, but the boundary was not confirmed in the text we read | part |
 | [Stripes in the extended t-t' Hubbard model: a variational Monte Carlo analysis](papers/marino-becca-tocchio-2022.md) | 2022 | Hubbard | variational | yes, per site in units of t on the same periodic cells the leaderboard lists | part |
+| [Stability of Ferromagnetism in Hubbard models with degenerate single-particle ground states](papers/mielke-1999-degenerate-ground.md) | 1999 | Hubbard | exact | no, general theorem for special fillings | abstract |
 | [Superconductivity in the t-t' Hubbard Model from Symmetry-Preserving Neural-Network Quantum States](papers/rende-2026.md) | 2026 | Hubbard | variational | yes, it holds the listed values at 12x12 and 20x20 | part |
 | [Fermionic Wave Functions from Neural-Network Constrained Hidden States](papers/robledo-moreno-2022.md) | 2022 | Hubbard | variational | partly (check lattice size, boundary conditions, filling and U against QMBL Hubbard rows) | part |
 | [Superconductivity in the two-dimensional Hubbard model revealed by neural quantum states](papers/roth-hidden-pfaffian-2025.md) | 2025 | Hubbard | variational | yes, per site in units of t on the same periodic cells the leaderboard lists | part |
