@@ -1,0 +1,8 @@
+{
+  "original": "3c3647375f86f48151e23c6195a72aa3e3c62e7c",
+  "scope": "additive numerical parameter proposal controls only, no proof changes",
+  "files": {
+    "refined-screen.js": "83c942678fc20706636cec497f712c1624f7bd47",
+    "refined-screen-rows.json": "a827d47867dfe4e6a14542e8242b18cf4987f770"
+  }
+}

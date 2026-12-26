@@ -1,0 +1,14 @@
+{
+  "scope": "actual finite shuriken square total-spin occupation and entire all-square-singlet projection event; author pending independent",
+  "files": {
+    "README.md": "d6a56c5ecd9085d1b0bbe4429c2da62eb9b32cdd",
+    "verify.js": "77f96bbfbe9e7ac743a60a2a64adc46747953c8b",
+    "inputs.json": "1fcfbf6043fb0544a92726be6027283f794cde71",
+    "rows.json": "9c0f8a5df2ab672148c1d464310288deb7795b72",
+    "source.json": "98d6b62f8c6d979bdee03517f17c485a6438dc28",
+    "entropy-source.json": "1caeaad6db515955292baf018a52599d551df104",
+    "active-upper-excerpt.json": "a6a14bcbcacf625f4ad7c73241a8bc18d832775f",
+    "screen.js": "ea4e27095431dce8f47b9cb615562bdd9b3602d0",
+    "screen-rows.json": "0eefab7a3a09778dc78303bac4122249fd05338b"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "status": "independent exact PASS finite local and joint Casimir projection",
+  "author": "3c3647375f86f48151e23c6195a72aa3e3c62e7c",
+  "numericalHistory": "2cf5155bcb936b4821a8170faf41476431493a91",
+  "files": {
+    "audit.md": "8817de51159ab478ed2b1743420002ae5cc18a78",
+    "alternate.js": "774a63bcbeb7912662f453ac12761c64d8264484",
+    "alternate-PSD-geometry.json": "0bbba07f8b40fa6c713e166dd4d46e7ee5f67e93",
+    "alternate-thermal-rows.json": "913c3f0aab4973398daa4540c96905280bfb8e6a",
+    "source-readback.json": "96a57947780e2669a6cd5a03965dde455c68737c"
+  },
+  "counts": {
+    "pivots": 350,
+    "geometry": 3,
+    "local": 36,
+    "joint": 36,
+    "localStrict": 25,
+    "jointStrict": 28,
+    "sourceReads": 6
+  }
+}

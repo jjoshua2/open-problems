@@ -1,0 +1,51 @@
+{
+  "out": [
+    {
+      "id": "Heisenberg/shuriken_96_P",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "28f0b949f19903344fdc6ff3cb7c8049e1c573c5",
+      "match": true
+    },
+    {
+      "id": "Heisenberg/shuriken_96_P",
+      "ref": "main",
+      "sha": "28f0b949f19903344fdc6ff3cb7c8049e1c573c5",
+      "match": true
+    },
+    {
+      "id": "Heisenberg/shuriken_216_P",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "acaa18306c491e38a86790a4f3342295f9948f89",
+      "match": true
+    },
+    {
+      "id": "Heisenberg/shuriken_216_P",
+      "ref": "main",
+      "sha": "acaa18306c491e38a86790a4f3342295f9948f89",
+      "match": true
+    },
+    {
+      "id": "Heisenberg/shuriken_384_P",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "cc5218ccb4fbb2dc1043ea7c8652c258e36ae48f",
+      "match": true
+    },
+    {
+      "id": "Heisenberg/shuriken_384_P",
+      "ref": "main",
+      "sha": "cc5218ccb4fbb2dc1043ea7c8652c258e36ae48f",
+      "match": true
+    }
+  ],
+  "currentUpper": "8defedd08492dfd1b4aa6e71fc722c32e34cd354",
+  "lines": [
+    "| Heisenberg/shuriken_96_P historical | −104729631/250000000 (upward-rounded exact) | −314188893/1953125 = −160.864713216 | Explicit normalized product of four 24-spin vertical seam blocks on actual L4 torus; no 48-wrap. First verified deterministic research baseline, variational Rayleigh only. | Listed VMC −168.2918 total (−.438259895833 physical/site) stronger; no record. | [Independent exact witness](research/certified-shuriken-depth-square-sector/INDEPENDENT_AUDIT.md) |",
+    "| Heisenberg/shuriken_216_P historical | −420383197/1000000000 (upward-rounded exact) | −11350346319/31250000 = −363.211082208 | Explicit normalized mixed three 24/three 48-spin seam-response blocks on actual L6 torus with zero crossing means. First verified deterministic research baseline, Rayleigh only. | Listed VMC −378.086 total (−.437599537037 physical/site) stronger; no record. | [Independent exact witness](research/certified-shuriken-depth-square-sector/INDEPENDENT_AUDIT.md) |",
+    "| Heisenberg/shuriken_384_P historical | −421115533/1000000000 (upward-rounded exact) | −1263346599/1953125 = −646.833458688 | Explicit normalized product of eight 48-spin joint single/double interface-response tiles on actual L8 torus. First verified deterministic research baseline, Rayleigh only. | Listed VMC −671.43 total (−.43712890625 physical/site) stronger; no record. | [Independent exact witness](research/certified-shuriken-depth-square-sector/INDEPENDENT_AUDIT.md) |",
+    "| Heisenberg/shuriken_96_P | −424660139/1000000000 (upward-rounded exact) | −1273980417/7812500 = −163.069493376 | Explicit normalized degree-two seam polynomial in two 48-spin x-closed blocks, actual L4 periodic wraps fully retained. Improved deterministic research baseline, Rayleigh only. | Listed VMC −168.2918 total (−.438259895833 physical/site) stronger; no record. | [Independent exact witness](research/certified-shuriken-depth5-replica-quota/INDEPENDENT_AUDIT.md) |",
+    "| Heisenberg/shuriken_216_P | −211757863/500000000 (upward-rounded exact) | −5717462301/15625000 = −365.917587264 | Explicit normalized compact degree-two seam polynomial in three 72-spin x-closed blocks, actual L6 closure fully included. Improved deterministic research baseline, Rayleigh only. | Listed VMC −378.086 total (−.437599537037 physical/site) stronger; no record. | [Independent exact witness](research/certified-shuriken-depth5-replica-quota/INDEPENDENT_AUDIT.md) |",
+    "| Heisenberg/shuriken_384_P | −105509567/250000000 (upward-rounded exact) | −1266114804/1953125 = −648.250779648 | Explicit normalized full degree-two seam polynomial in eight 48-spin open blocks, actual L8 torus. Improved deterministic research baseline, Rayleigh only. | Listed VMC −671.43 total (−.43712890625 physical/site) stronger; no record. | [Independent exact witness](research/certified-shuriken-depth5-replica-quota/INDEPENDENT_AUDIT.md) |"
+  ],
+  "prior": "1fcfbf6043fb0544a92726be6027283f794cde71",
+  "entropy": "660f4d27f02b7846c32568b65c353f128edd8cd5"
+}
