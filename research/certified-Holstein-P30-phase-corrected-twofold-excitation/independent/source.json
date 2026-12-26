@@ -1,0 +1,18 @@
+{
+  "pin": "721e7e12b5b3b8f672b50be1acd572a0edd172cf",
+  "live": "721e7e12b5b3b8f672b50be1acd572a0edd172cf",
+  "params": {
+    "t": 1,
+    "w": 0.5,
+    "g": 0.994987437107,
+    "spinless": true,
+    "N": 1
+  },
+  "lower": [
+    "Holstein/chain_30_P_f1_w0.5_g0.994987,-55545411523/20000000000,-55545411523/20000000000,-2.777270576150,-2.777270576150,1,HOL-P30-M5-QUOTIENT-TEMPLE,\"ready; exact independent full-oscillator Temple proof, known ED comparison\",Exact finite Holstein norm-lumped vacuum-excluded Temple full oscillator bounds,7842,3,5e0959ed3fc6ff451f780035eae7ac70a168b280,https://github.com/jjoshua2/open-problems/blob/b7994306c20c2609c8d5c89c9e8407f19eeb4b7c/CERTIFIED_LOWER_BOUNDS.md#L7842"
+  ],
+  "upper": [
+    "| Holstein/chain_30_P_f1_w0.5_g0.994987 historical | −555454020607/200000000000 t total/electron (dof1) | −555454020607/200000000000 = −2.777270103035 total | Exact explicit 88052-state positive factorial-weighted Gen15 Rayleigh; restricted compressed interval [−2.777270103036,−2.777270103035] only, no full-space lower. Directed integer full H row checks, 15 q chunks; first dedicated exact U. | Own Grok/QMBL issue19 Gen20 2,974,902-state reevaluated numerical −2.777270263084018 (~0.160049µ lower), stronger and no quoted sigma; printed MLP−2.77663454 weaker, no new numerical record. Existing HOL-C lower double precision w/allowance unmodified, not rigorous full interval. | [Author and independent audited proof](research/certified-Holstein-P30-Gen15-accuracy-first-Rayleigh/INDEPENDENT_AUDIT.md) |",
+    "| Holstein/chain_30_P_f1_w0.5_g0.994987 | -2.777270256437 t total/electron | -2.777270256437 | Full-space exact interval [-2.777270576150,-2.777270256437] by k0-only minmax pole and full H/H² residual Temple proof plus exact physical Rayleigh; strict improved prior exact Gen15 upper. No all-k excitation gap. | Reevaluated ED −2.777270263084018 inside, stronger by .006647µ, no σ or new numerical record. | [Exact independent proof](research/certified-Holstein-P30-full-oscillator-quotient-Temple/INDEPENDENT_AUDIT.md) |"
+  ]
+}

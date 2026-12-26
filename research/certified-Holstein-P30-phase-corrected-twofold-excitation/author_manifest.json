@@ -1,0 +1,15 @@
+{
+  "title": "Actual P30 phase-only finite gap and exact twofold first excitation",
+  "status": "author exact, peer pending",
+  "commit": "c2dfa5a4343428c519a2352f4a0d7a35328277c9",
+  "tree": "08ba16a732342767fe125571c6ac5ac94cda112a",
+  "refs": {
+    "README.md": "9942184c33b55f8a75696b0b0d8c4663a8af818b",
+    "checker.js": "c1d74165916e681565c8fbbb887adc433ef6f8b6",
+    "phase.json": "70d62d39b31db01c7758c1ff3016e68b997aba01",
+    "results.json": "605bfee6b121aef4ba56126371e84d0fec670b97",
+    "controls.json": "47002bf344cbafefb02e6ac834d6f50e4fe6c6cd"
+  },
+  "sourceChunk": "0e7dec20e66adbe8147b449f4c6a528881825569",
+  "prior": "debd062338c280fc09fd8df3c22ef98445fbb8a3"
+}
