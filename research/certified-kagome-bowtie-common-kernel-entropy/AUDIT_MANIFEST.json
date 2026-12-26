@@ -1,0 +1,10 @@
+{
+  "author": "ac55f1dc3c994757455a45bea056337371e38992",
+  "verdict": "PASS actual TDL local common kernel thermal projector",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "bf698996a509d3f78fb0cbc7d93e476dfd9ad7a3",
+    "independent_checker.py": "75f19ae01f67e4fb4ca6e595500c56ea04180908",
+    "independent.log": "35896bc5f2a79d46aa9bab7cb914632aa3e17121",
+    "independent_sources.json": "3e589c371c3d3382c253b666bdf720c951522d07"
+  }
+}

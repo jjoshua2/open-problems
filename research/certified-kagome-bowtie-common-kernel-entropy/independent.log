@@ -1,0 +1,10 @@
+independent Pauli ladder matrix exact charpoly, all7 ranks, noncommutation and stacked kernel rank26, Dicke quintet rank6 PASS
+independent 5 torus incidence site5 and bond3 exact PASS
+all32 alternate directed tilt and prior comparisons; 22 wins, 3 rescues, 10 nonwins PASS
+
+Original exact cold all32 identical, 12star all7 exact spectral sectors and COMP 273/100 1314533591589, COMP249/100 1237910561529, COMP219/100 1144197837812.
+SPECTRAL PASS 5 792 eps 8.242901573751737e-06 deltaH4 0.0009594307641677852 evals 792
+SPECTRAL PASS 6 924 eps 9.122811253092777e-06 deltaH4 0.001054058623286312 evals 924
+COMP 273/100 1314533591589
+COMP 249/100 1237910561529
+COMP 219/100 1144197837812

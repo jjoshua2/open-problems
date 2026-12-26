@@ -1,0 +1,41 @@
+{
+  "source": [
+    {
+      "path": "tdl/Heisenberg/kagome_inf.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "4500aff3d2dfa85e739f27232a928a0bfcb6b78f",
+      "expected": "4500aff3d2dfa85e739f27232a928a0bfcb6b78f",
+      "metadata": {
+        "model": "Heisenberg",
+        "lattice": "kagome",
+        "n_sites": "inf",
+        "boundary": "TDL",
+        "params": {},
+        "id": "Heisenberg/kagome_inf"
+      }
+    },
+    {
+      "path": "tdl/Heisenberg/kagome_inf.json",
+      "ref": "main",
+      "sha": "4500aff3d2dfa85e739f27232a928a0bfcb6b78f",
+      "expected": "4500aff3d2dfa85e739f27232a928a0bfcb6b78f",
+      "metadata": {
+        "model": "Heisenberg",
+        "lattice": "kagome",
+        "n_sites": "inf",
+        "boundary": "TDL",
+        "params": {},
+        "id": "Heisenberg/kagome_inf"
+      }
+    }
+  ],
+  "U": [
+    "| Heisenberg/kagome_inf | -111499/250000 = -0.445996 | -4339677/10000000 = -0.4339677 | [-1.783984,-1.7358708] | -0.43752 to -0.4386 | 4500aff3d2dfa85e739f27232a928a0bfcb6b78f |",
+    "Original Claude full-size entropy lower from [LTS #359114](https://github.com/lefttosolve2/open-math-agents/pull/359114) former head d976b0..., fresh strict lower replay 303.565s; conservative −.445996 retained, stronger than compact public head. Attributed upper from [LTS #355117](https://github.com/lefttosolve2/open-math-agents/pull/355117) exact pinned source, fresh 416.9s optimizer reproduced, full exact-radical recertification of 1350 strip transfer weights and exact PSD trace residual of all five stationary pre-density blocks. Frozen state exact contraction E≈−.43396805977708053 with error ≤2.60025585×10^-7; conservative upward −.4339677, slightly tighter than original credited −.43394. Original theorem guarded contractions retained. Independent geometry confirms triangular 3-site basis, 6 bonds per cell, 24 weighted entropy bonds and B/B′ disjoint. [Proof, independent audits, frozen state in twenty lossless parts](research/certified-kagome-tdl-frontier). Exact upper above extrapolated numerical estimates; no ground-state/phase or globally best numerical claim. Mathematical upstream review pending. Upper submitted in [QMBL #71](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/71)."
+  ],
+  "prior": [
+    "9b1b3131534cc21df0242ce4def24300235f525b",
+    "0741276b5b72b36ee334dc53988340fec5a0f7bf",
+    "25aa0a5056782836890a3b22c30a271879732a1f"
+  ]
+}
