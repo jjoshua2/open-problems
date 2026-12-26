@@ -7290,3 +7290,11 @@ Arena_rewrite author; united_atom_audit independent. Four actual existing IDs at
 | tV/square_16_P_5_0.1 | -147532639/200000000 | -147532639/12500000 | TV-RANK5-ALL-MOMENTUM-GRAM | ready; strict independently verified finite ED calibration lower |
 | tV/square_16_P_5_1 | -1024065051/1600000000 | -1024065051/100000000 | TV-RANK5-ALL-MOMENTUM-GRAM | ready; strict independently verified finite ED calibration lower |
 | tV/square_16_P_5_10 | -405205529/1600000000 | -405205529/100000000 | TV-RANK5-ALL-MOMENTUM-GRAM | ready; strict independently verified finite ED calibration lower |
+
+## Exact finite fixed13 spinless tV enlarged momentum Feshbach lower
+
+529_verify author; arena_rewrite independent. Actual 6×6 periodic fixed13 spinless, unshifted t=1, V=1. All1879 low-kinetic determinants in36 momentum sectors, exact complementary kinetic-resolved sparse CAR Schur squares and 72 arbitrary-integer PSD tests. Auxiliary same-sector V10 floor enters H1=.9K+.1H10 without off-diagonal reuse; free-only ablation −49/72. Strong floor −47/72/site vs −1898387/2700000 prior, exact CI upper remains −7925642945160633319/12960000105402242736/site; nominal ED stronger calibration. No TDL, phase or accepted record. [Proof](research/certified-tv-enlarged-feshbach/README.md), [independent audit](research/certified-tv-enlarged-feshbach/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical lower/site | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| tV/square_36_P_13_1 | -47/72 | -47/2 | TV-LOW-KINETIC-FESHBACH-DONOR | ready; strict independently verified exact finite lower |

@@ -1,0 +1,21 @@
+{
+  "author": "finite fixed13 spinless tV low-kinetic Schur",
+  "status": "author exact PASS; independent peer required",
+  "actual": "tV/square_36_P_13_1",
+  "source": "17bd519728e14eca7ae6cf91fcd2ab32a85875ac",
+  "source_readback": "fcad677debfdd547a4f5cadb29cb8d896a945990",
+  "donor_source": "a61c40adac5dc49c6039f785b8e5b1d619ed6b95",
+  "donor_lower_proof": "e8b067d7fcc8f5454bf4ab30893c64f5cba97fec",
+  "prior_ledger": "947067e7eb91ea033d07c56c45166be332784248",
+  "readme": "d52a3674aadb1a23a0f89d3390e3d5166088dba6",
+  "checker": "e386088a1b11f88447a93f06c4551ec1ff411645",
+  "replay_log": "6f63a1b033705e042d4896d926a0b05efe41333c",
+  "rows": "e90e863e53bd4defba90ba6fcc69d37f825ff1f2",
+  "numeric_checkpoint": "f120a9524fa3a7765b45ea8f124d073db5b82c36",
+  "new_lower": "-47/72",
+  "free_ablation": "-49/72",
+  "old_lower": "-1898387/2700000",
+  "all_checks": 72,
+  "wall_s": 15.145759195002029,
+  "peak_KiB": 51292
+}

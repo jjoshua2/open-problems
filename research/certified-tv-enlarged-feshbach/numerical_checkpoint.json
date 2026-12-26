@@ -1,0 +1,11 @@
+{
+  "status": "numeric screening only, no certified claim",
+  "source": "actual tV/square_36_P_13_1 fixed13",
+  "cut3": "1879 P determinants, 36 momentum sectors, max65",
+  "candidate": "E=-24.5 total strict numerical min1.385207436612318 free,1.9662142759884231 donor; previous exact lower -25.3118266667",
+  "files": {
+    "screen.py": "3356ccc0641bafe4122eecb02317f52ee6d57fd7",
+    "screen-tail.log": "15636084531f1a1a1cb3547c3ca72b7e1800bcdd",
+    "low-state-count.py": "b0f4551fd89344a72c1e87a2620d3adf3f7c8be7"
+  }
+}

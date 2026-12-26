@@ -1,0 +1,13 @@
+{
+  "status": "independent PASS",
+  "author": "98e9826e49219392807d2f211c814903932589ab",
+  "files": {
+    "alternate.py": "6248ab90d8c9e7362ca4d32299e6ce1f4c077ed1",
+    "independent-replay.log": "0c71554cf6d45057ba988d32efdd4984fa4ebeec",
+    "source-readback.json": "4596ce9965cd5e7a6fbda2dcfe0c47ba00196bdf",
+    "INDEPENDENT_AUDIT.md": "b43b67b933847c6c3758a516e3ce585e1b9a0fcf"
+  },
+  "lower": "-47/72",
+  "free_only": "-49/72",
+  "scope": "finite actual 6x6 fixed13 spinless tV1; V10 prior donor"
+}
