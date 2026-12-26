@@ -1,0 +1,53 @@
+{'variance': array([-0.42726796,  1.18194034]), 'tie': array([-1.86733283,  0.93117439,  1.49027969]), 'gap': array([-2.16313443,  0.87895739,  1.10879622, -0.22711016]), 'start': array([-1.14084554,  1.09875113,  1.70531822])}
+All forecasts saved. Solving references.
+1 3x3_AA_2_-0.2
+2 3x3_AA_2_0.2
+3 3x3_AA_3_-0.2
+4 3x3_AA_3_0.2
+5 3x3_AA_4_-0.2
+6 3x3_AA_4_0.2
+7 3x3_AP_2_-0.2
+8 3x3_AP_2_0.2
+9 3x3_AP_3_-0.2
+10 3x3_AP_3_0.2
+11 3x3_AP_4_-0.2
+12 3x3_AP_4_0.2
+13 3x3_PP_2_-0.2
+14 3x3_PP_2_0.2
+15 3x3_PP_3_-0.2
+16 3x3_PP_3_0.2
+17 3x3_PP_4_-0.2
+18 3x3_PP_4_0.2
+19 4x3_AA_2_-0.3
+20 4x3_AA_2_0.3
+21 4x3_AA_3_-0.3
+22 4x3_AA_3_0.3
+23 4x3_PP_2_-0.3
+24 4x3_PP_2_0.3
+25 4x3_PP_3_-0.3
+26 4x3_PP_3_0.3
+27 4x3_OO_2_-0.3
+28 4x3_OO_2_0.3
+29 4x3_OO_3_-0.3
+30 4x3_OO_3_0.3
+31 4x4_AA_2_0
+32 4x4_PA_2_-0.19
+33 4x4_PO_2_0
+34 5x3_AA_2_0
+35 5x3_PA_2_0
+36 5x3_PO_2_0
+{'model': 'variance', 'subset': 'all', 'n': 108, 'within_factor2': 42, 'median_factor': np.float64(2.4351887986977285), 'mae': np.float64(0.037693902036977305), 'log_rmse': np.float64(1.414306921161468)}
+{'model': 'variance', 'subset': 'tied', 'n': 66, 'within_factor2': 16, 'median_factor': np.float64(3.2947285539364963), 'mae': np.float64(0.05943405426067547), 'log_rmse': np.float64(1.7078041926422198)}
+{'model': 'variance', 'subset': 'closed', 'n': 42, 'within_factor2': 26, 'median_factor': np.float64(1.7817211278751426), 'mae': np.float64(0.0035308056854515923), 'log_rmse': np.float64(0.7485420539712393)}
+{'model': 'tie', 'subset': 'all', 'n': 108, 'within_factor2': 63, 'median_factor': np.float64(1.8077004146398934), 'mae': np.float64(0.0314198431030382), 'log_rmse': np.float64(0.8951071413485477)}
+{'model': 'tie', 'subset': 'tied', 'n': 66, 'within_factor2': 35, 'median_factor': np.float64(1.8874526313638247), 'mae': np.float64(0.04983680435707859), 'log_rmse': np.float64(0.9776595855401438)}
+{'model': 'tie', 'subset': 'closed', 'n': 42, 'within_factor2': 28, 'median_factor': np.float64(1.7448746001170932), 'mae': np.float64(0.00247890398954616), 'log_rmse': np.float64(0.7471757666318508)}
+{'model': 'gap', 'subset': 'all', 'n': 108, 'within_factor2': 68, 'median_factor': np.float64(1.6963791698625958), 'mae': np.float64(0.029340062516566828), 'log_rmse': np.float64(0.8303652767833611)}
+{'model': 'gap', 'subset': 'tied', 'n': 66, 'within_factor2': 36, 'median_factor': np.float64(1.8168314964662788), 'mae': np.float64(0.046663830504542377), 'log_rmse': np.float64(0.9310840004051795)}
+{'model': 'gap', 'subset': 'closed', 'n': 42, 'within_factor2': 32, 'median_factor': np.float64(1.5870407572963574), 'mae': np.float64(0.002116998535462388), 'log_rmse': np.float64(0.6408727640669303)}
+{'model': 'start', 'subset': 'all', 'n': 108, 'within_factor2': 96, 'median_factor': np.float64(1.205182570139105), 'mae': np.float64(0.013097178255633725), 'log_rmse': np.float64(0.4355047247732015)}
+{'model': 'start', 'subset': 'tied', 'n': 66, 'within_factor2': 64, 'median_factor': np.float64(1.1335084055216578), 'mae': np.float64(0.019781043877529568), 'log_rmse': np.float64(0.26136701040743576)}
+{'model': 'start', 'subset': 'closed', 'n': 42, 'within_factor2': 32, 'median_factor': np.float64(1.480941241848683), 'mae': np.float64(0.002593960849797404), 'log_rmse': np.float64(0.6167331814805155)}
+{'model': 'hybrid', 'subset': 'all', 'n': 108, 'within_factor2': 96, 'median_factor': np.float64(1.2143452349525798), 'mae': np.float64(0.012911692911170105), 'log_rmse': np.float64(0.44885441548965255)}
+{'model': 'hybrid', 'subset': 'tied', 'n': 66, 'within_factor2': 64, 'median_factor': np.float64(1.1335084055216578), 'mae': np.float64(0.019781043877529568), 'log_rmse': np.float64(0.26136701040743576)}
+{'model': 'hybrid', 'subset': 'closed', 'n': 42, 'within_factor2': 32, 'median_factor': np.float64(1.5870407572963574), 'mae': np.float64(0.002116998535462388), 'log_rmse': np.float64(0.6408727640669303)}

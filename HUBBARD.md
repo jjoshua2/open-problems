@@ -1,6 +1,6 @@
 # Hubbard: where we stand and what to try next
 
-Brought up to date on 2026-12-24 (evening) from the logs and the open entries. The published papers were checked on 2026-12-23. Finished and open items are in [BACKLOG.md](BACKLOG.md), and live work is in [claims/](claims/).
+The overview and tables reflect the evening of 2026-12-24 with subsequent cell updates. The research screens below include 2026-12-26. The published papers were checked on 2026-12-23. Finished and open items are in [BACKLOG.md](BACKLOG.md), and live work is in [claims/](claims/).
 
 Everything here is the square-lattice Hubbard model with t = 1, U = 8, no t' and periodic boundaries, unless a line says otherwise. Energies are per site. **"Our estimate"** marks inference, not a measurement.
 
@@ -12,7 +12,11 @@ On the 3×3 torus with 2+2 electrons the lowest spin changes at U/t ≈ 3.742697
 
 The [bounded local-energy test](research/hubbard-response-edges/README.md) lowered the shift-summed 6×16 and single 6×32 states by **0.000432(39)** and **0.000376(49)** per site on paired held-out chains. The [one-hop comparison and small-step proof](research/hubbard-response-edges/THEORY.md) make the research test inexpensive. The exact amplitude remains expensive to score. A tilt of the tied free orbitals was inconclusive. A local fit to 22 features gained only on the training data. The table below keeps the submitted values.
 
-**First full verification target** — [two adjacent stripe positions on 6×32](research/hubbard-response-edges/TWO.md). With the #287 weights unchanged, the paired gain was **0.000179(31)** per site. Both seeds cleared three standard errors. The larger eight-position estimate, 0.000427(98), missed that threshold on one seed. These alternatives were measured separately from the bounded step. The [grouped builder and verification commands](research/hubbard-response-edges/GROUPED.md) avoid repeated matrix builds on shared hopping configurations.
+**Fresh comparison on 6×32.** With the #287 weights unchanged, the [adjacent sum](research/hubbard-response-edges/TWO.md) gained 0.000216(50) per site on seed 933. Three consecutive shifts weighted **1, √2, 1** gained **0.000313(73)**, including 0.000097(23) over the pair. Use the [three-position builder](research/hubbard-response-edges/pack_windows.py) and [amplitude checks](research/hubbard-response-edges/three32-logpsi.log) if time permits. The [grouped pair](research/hubbard-response-edges/GROUPED.md) is cheaper. Neither requires a local energy inside the amplitude.
+
+**The corrections work together.** On fresh chains, the 6×32 pair with a bounded step gained **0.000531(68)** per site over #287 and all eight gained **0.000788(125)**. On 6×16 the four even shifts with a larger step gained **0.000614(133)** over the full #225 state, compared with **0.000689(146)** for all eight with that step. See [paired differences, costs and negative controls](research/hubbard-response-edges/JOINT.md). These are research screens. Retain the PR values until verification.
+
+**Estimating errors on solved controls.** Measuring the initial energy splitting inside a partially occupied shell improved the within-factor-two count on 108 new tests from 68 to **96**, including 64 of 66 tied cases. See the [forecast and its limitations](research/hubbard-response-edges/GAP.md). It applies to the single-product solver with two Krylov steps. Do not use it to correct the entry energies.
 
 ## The short version
 

@@ -2,7 +2,11 @@
 
 **Research comparisons, 26 December 2026.** Periodic square lattice, $U/t=8$, $t'=0$, 1/8 holes. All energy figures below use $t$ per site. The primary comparison uses the live eight-position state for [#225](https://github.com/quantum-many-body-leaderboard/open-problems/pull/225) and the live single-position state for [#287](https://github.com/quantum-many-body-leaderboard/open-problems/pull/287). No submission branch changed.
 
-## What to take forward
+## Follow-up on fresh chains
+
+The [combined trial](JOINT.md) beat the sampled 6×32 single stripe by 0.000531(68) per site with two positions and by 0.000788(125) with all eight. On 6×16, four even positions with the larger bounded correction gained 0.000614(133) over the unfiltered eight. For a less expensive 6×32 test, the [three-position host](JOINT_REPLAY.md) uses weights 1, √2, 1 and no local energy inside the amplitude. Its fresh gain over the single stripe was 0.000313(73). The [error-forecast test](GAP.md) covers another 108 solved cases. All large-cell improvements here are research comparisons.
+
+## Original bounded-step test
 
 Apply one bounded step to the **entire** wavefunction, including the response and, on 6×16, all eight stripe positions. Set $L$ equal to the site count, $b=L E_{\rm ref}$ and $u=(H\psi)/\psi$ in **total** hopping units. Use
 
