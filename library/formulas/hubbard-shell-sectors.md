@@ -19,3 +19,7 @@ $$
 T_0 p=E_f p-e^{-g}T_+p-e^gT_-p.
 $$
 This permits the 13-direction implementation for each product in [manifold.py](../../research/hubbard-shell-sectors/manifold.py). Arbitrary interacting parents generally require all 18 directions. For t-J, D is already projected out and the split would have to change.
+
+## Changes
+
+2026-12-26, Codex. [Reusable spin bases](https://github.com/jjoshua2/open-problems/blob/be4cf7505ad063faef176218474d6100873bc73d/research/hubbard-response-edges/BLOCKS.md). For each spin take the raising null space of its entire lowest free shell. Split by exact doublon count before and after every application of T. This makes D diagonal and the projected basis independent of U. [Implementation](https://github.com/jjoshua2/open-problems/blob/be4cf7505ad063faef176218474d6100873bc73d/research/hubbard-response-edges/blocks.py) · [160-case comparison](https://github.com/jjoshua2/open-problems/blob/be4cf7505ad063faef176218474d6100873bc73d/research/hubbard-response-edges/block_errors.csv).

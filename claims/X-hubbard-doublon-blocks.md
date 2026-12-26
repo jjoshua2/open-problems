@@ -2,7 +2,7 @@
 item: X-hubbard-doublon-blocks
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-26T15:17Z
 branch: research-index (research only)
 ---

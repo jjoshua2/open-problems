@@ -2,7 +2,7 @@
 item: X-hubbard-window-ratios
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-26T15:01Z
 branch: research-index (research only)
 ---

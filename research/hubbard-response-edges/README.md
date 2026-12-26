@@ -2,9 +2,17 @@
 
 **Research comparisons, 26 December 2026.** Periodic square lattice, $U/t=8$, $t'=0$, 1/8 holes. All energy figures below use $t$ per site. The primary comparison uses the live eight-position state for [#225](https://github.com/quantum-many-body-leaderboard/open-problems/pull/225) and the live single-position state for [#287](https://github.com/quantum-many-body-leaderboard/open-problems/pull/287). No submission branch changed.
 
-## Latest comparisons
+## Direct sampling and transfer
 
-Start with the [longer warm-up replication](LONGER.md). The eight-position 6×16 state with the smaller .06 bounded step gained 0.000399(61) per site against #225. On 6×32 the [unfiltered three-position host](JOINT_REPLAY.md) gained 0.000285(61) against #287 using weights 1, √2, 1. Two or eight positions with a .06 step gained 0.000726(71) and 0.000907(172) respectively. A full filtered score remains expensive. The [pinned two-position run](pair-evidence/README.md) is incomplete. The [earlier screens](JOINT.md) are separate.
+Start with [direct sampling](DIRECT.md) and [replay instructions](DIRECT_REPLAY.md). The unfiltered weighted 6×32 triple measured **−.759009(94)** per site in 16,384 draws. It cleared the three combined SE research threshold versus #287. The fixed .06 step lowered the eight-position 6×16 parent by .000415(25) and the three-position 6×32 parent by .000431(23) on matched samples. A fitted curve improved both further. The [two-output host](pack_inverse.py) captures a smaller gain using the same determinant calls. No new verifier pair.
+
+**Rebuild orbit.so** before running research energy tests. Repeated singleton calls in the old wrapper could reuse stale data. The [audit](CACHE.md) found no change to 83,328 archived energy evaluations.
+
+For finite controls see the [160-case benchmark](BLOCKS.md) and [integer proof](RIVAL.md) that a spin-3 state with zero residual loses to a spin-2 trial. The new basis can be reused across U.
+
+## Earlier reweighted comparisons
+
+The [longer warm-up replication](LONGER.md) used a single-component sampler. The eight-position 6×16 state with the smaller .06 bounded step gained 0.000399(61) per site against #225. On 6×32 the [unfiltered three-position host](JOINT_REPLAY.md) gained 0.000285(61) against #287 using weights 1, √2, 1. Two or eight positions with a .06 step gained 0.000726(71) and 0.000907(172) respectively. A full filtered score remains expensive. The [pinned two-position run](pair-evidence/README.md) is incomplete. The [earlier screens](JOINT.md) are separate.
 
 The [three-action estimator](SUBSET.md) samples the components needed for the energy of linear sums. [Endpoint averaging](EDGE_CONTROL.md) tested a different way to reduce the variance of the nonlinear screen. Both have archived replay data.
 
