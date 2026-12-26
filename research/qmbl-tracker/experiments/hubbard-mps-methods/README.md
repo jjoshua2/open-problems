@@ -17,3 +17,9 @@ and the exact-referenced ladder validation log entry of 2026-12-26.
   fermion sign-convention mismatch between block2 QC exports and NetKet eigenvectors
   (amplitude magnitudes match exactly, signs uncorrelated — the conversion is pure-sign
   but not a simple crossing parity; unsolved).
+
+Additional archived items (evening):
+- overnight.sh + snapwatch.sh: automated production ladder pipeline (snapshot at stage
+  transitions, export, exact variance measurement, serial on cores 8-11)
+- varnative2.py: multiply-fitting variance measurement — NEGATIVE result (tail-blind, 4.6x low)
+- spin_su2c.py: spin driver patched with compressed-Hilbert ordering for non-power-of-2 lattices
