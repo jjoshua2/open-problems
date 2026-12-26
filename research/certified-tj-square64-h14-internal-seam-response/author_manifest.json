@@ -1,0 +1,40 @@
+{
+  "scope": "Finite projected tJ/square_64_P_h14_J0.2, actual exact variational upper, pending independent audit",
+  "files": {
+    "AUTHOR_PROOF.md": {
+      "sha": "633ce62f891cd26b95bb124f9d20fd228e802e35",
+      "chars": 5800
+    },
+    "verify.py": {
+      "sha": "97c76414e4f327c150489a37ad6f2ed787d30070",
+      "chars": 77833
+    },
+    "pair_matrices.json": {
+      "sha": "acbfed25fb4eeb4c3c4e743f38a0caab53406a38",
+      "chars": 30936
+    },
+    "trial_rows.json": {
+      "sha": "b0364aeceb421553512c0009691f7177c9102e7b",
+      "chars": 30455
+    },
+    "physical.json": {
+      "sha": "ba2075bc9023d5a4fe44a023f5bf9375fe2c23e7",
+      "chars": 11987
+    },
+    "proposal.py": {
+      "sha": "fbf920bfe253d7afa06f4d4333567276fa32d280",
+      "chars": 35107
+    },
+    "author_replay.log": {
+      "sha": "77523f72780bb573e33e678c2d09499821688b60",
+      "chars": 697
+    },
+    "source_readback.json": {
+      "sha": "2e20f11172ff892a9d9e5f40d01360f480ad26a8",
+      "chars": 600
+    }
+  },
+  "prior": "2844a4dabf4e0a8fa6167c35500be3b304df3d77",
+  "source": "95378a47fb04ba2b9fdc5c0275c9a2b2f5c24c08",
+  "outward_total": "-37297982786649/1000000000000"
+}

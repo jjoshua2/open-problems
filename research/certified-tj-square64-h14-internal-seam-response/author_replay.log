@@ -1,0 +1,25 @@
+pair 2 0 [39200, 39200, 72928, 161760, 197000] [281474976710656, 1886054189629440, 621284333453312, 30322158227947520, 74076296297414000]
+entry 2 0 0 0
+entry 2 0 1 0
+entry 2 0 1 1
+entry 2 0 2 0
+entry 2 0 2 1
+entry 2 0 2 2
+entry 2 0 3 0
+entry 2 0 3 1
+entry 2 0 3 2
+entry 2 0 3 3
+entry 2 0 4 0
+entry 2 0 4 1
+entry 2 0 4 2
+entry 2 0 4 3
+entry 2 0 4 4
+entry 2 0 4 3
+entry 2 0 4 4
+Exact matrix replay and both Gram LDL PASS
+old -36.730298021492395 15.247211567635581
+split -36.739849684752144 15.242184376446241
+quadratic -36.9386514409383 15.137551873190368
+relaxed -37.29798278664934 14.94843011228982
+PHYSICAL exact rational data in physical.json
+exact selected trial and all 128 bond coverage PASS
