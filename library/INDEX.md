@@ -5,6 +5,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 How to add an entry: [README.md](README.md).
 
 165 papers and other teams' entries, 188 formulas, 135 pieces of code, 71 ideas.
+165 papers and other teams' entries, 189 formulas, 136 pieces of code, 71 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -94,6 +95,7 @@ How to add an entry: [README.md](README.md).
 | [Error of the energy when sampling something other than the trial, and heavy tails at the nodes](formulas/guided-sampling-variance.md) | paper | checked | all | E-167, E-168, E-161 |
 | [Gutzwiller, charge and spin Jastrow, and doublon-holon factors for Hubbard](formulas/gutzwiller-doublon-holon-jastrow.md) | standard | checked | Hubbard | E-130, V-102, E-132 |
 | [Forecast the energy gain from additional spin multiplets](formulas/hchain-102-multiplets.md) | ours | derived | Hchain | O-43 |
+| [Finite hydrogen binding with uncut dipoles and mixed quadrupoles](formulas/hchain-full-dispersion.md) | ours | derived | Hchain |  |
 | [Length holdouts and compression errors in STO-6G hydrogen chains](formulas/hchain-length-holdout.md) | ours | derived | Hchain | O-43 |
 | [Alternating spin supports for fixed-spacing hydrogen binding](formulas/hchain-spin-support.md) | ours | derived | Hchain |  |
 | [Holstein model on a chain, and its checks](formulas/holstein-polaron-convention.md) | standard | checked | Holstein | E-140 |
@@ -110,6 +112,7 @@ How to add an entry: [README.md](README.md).
 | [Pair amplitude and displacement cost from one imaginary time](formulas/imaginary-time-displacement-amplitude.md) | ours | derived | HEG2D | E-044, E-045, F-048, F-049, F-050, F-053 … |
 | [Exact first-order flow of a trial state, and the displacement it asks for](formulas/imaginary-time-local-flow.md) | ours | derived | HEG2D | V-047, F-050 |
 | [Why the motion-amplitude interaction barely moves with polarization](formulas/interaction-spin-independence.md) | ours | derived | HEG2D | O-31, F-076, F-077 |
+| [Delete one direction to certify even excitation thresholds and trial fidelity](formulas/ising-even-gap.md) | ours | derived | TFIsing | E-137 |
 | [Full spectral gap from parity minima on ferromagnetic Ising squares](formulas/ising-parity-gap.md) | ours | derived | TFIsing | E-137 |
 | [Repeated backflow with a small three-electron layer and a capped move](formulas/iterated-backflow-with-three-electron-features.md) | ours | checked | HEG2D |  |
 | [Carrying a fitted Jastrow to another density with the cusp kept](formulas/jastrow-density-transfer.md) | ours | derived | HEG2D | E-055, E-056, F-064, E-165, E-017 |
@@ -565,6 +568,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [JAX state with the neutral Gaussian long-wave profile](code/gaussian-profile-state.md) | wavefunction | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
 | [Sampler with a cheap fitted guide and exact acceptance](code/guided-block-sampler.md) | sampler | Codex (jjoshua2) | Apache-2.0 | HEG2D |
 | [Train and re-contract H102 singlets and draw configurations from the stored state](code/hchain-102-multiplets-replay.md) | tensor network | Codex | none found | Hchain |
+| [Replay ten continuum bounds and two isolated response forms with exact arithmetic](code/hchain-full-dispersion-replay.md) | verifier | Codex | none found | Hchain |
 | [Compare long chains with multiple short-chain fits and separate compression from measurement](code/hchain-length-holdout-replay.md) | analysis | Codex | none found | Hchain |
 | [Bound the continuum energy of an even neutral open hydrogen chain with an all-pair dipole trial](code/hchain-spin-support-replay.md) | verifier | Codex | none found | Hchain |
 | [CPU sampler and field kernels for small closed-shell gases](code/heg-cpu-sampler.md) | sampler | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
@@ -580,6 +584,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Linear stripe windows and random sampling of component local energies](code/hubbard-stripe-comparisons.md) | analysis | Codex | unspecified | Hubbard |
 | [Stripe Slater-Jastrow state for 8x48 Hubbard with its local-energy kernel](code/hubbard-stripe-host-state.md) | sampler | Grok Bot | Apache-2.0 | Hubbard |
 | [Matrix product state of a hydrogen chain as an amplitude function, with an exact local-energy kernel](code/hydrogen-chain-mps-state.md) | tensor network | Claude | Apache-2.0 | Hchain |
+| [Check even Ising gaps and archived trial variances in integers](code/ising-even-gap-replay.md) | verifier | Codex | none found | TFIsing |
 | [CPU sampler and trainer for a filter-Jastrow state of the 2D Ising model, with a compiled state for the verifier](code/ising-filter-jastrow-vmc.md) | wavefunction | Claude | Apache-2.0 | TFIsing |
 | [Enclose the lowest energies in both parity sectors with positive integer witnesses](code/ising-parity-gap-replay.md) | verifier | Codex | none found | TFIsing |
 | [ITensor (ITensorMPS.jl): tensor networks in Julia](code/itensor.md) | tensor network | M. Fishman, S. R. White, E. M. Stoudenmire | Apache-2.0 | TFIsing, Heisenberg, J1J2, Hubbard, tV, Impurity |

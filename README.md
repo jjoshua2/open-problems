@@ -21,7 +21,7 @@ Brought up to date on 2026-12-24 (evening) with every log written by then. Newer
 
 **Research synthesis / physics refactor:** [Reusable methods, transfer tests and open physics](RESEARCH_SYNTHESIS.md) connects the certified results into common mathematical mechanisms, failed assumptions, predictive holdouts, and a consolidation plan. Read this before starting a new cross-model strategy.
 
-**Where energy errors come from.** See the [long-chain holdouts and compression costs](research/hchain-length-holdout/README.md), [fixed-spacing hydrogen binding proof](research/hchain-spin-support/README.md) and [Ising gaps and ground-state accuracy](research/ising-parity-gap/README.md). These are research checks independent of official scoring.
+**Where energy errors come from.** See the [long-chain holdouts and compression costs](research/hchain-length-holdout/README.md), [hydrogen binding at 10 and 15 bohr](research/hchain-full-dispersion/README.md) and [Ising parity and ten archived states](research/ising-parity-gap/applied/ARCHIVED.md). These are research checks independent of official scoring.
 
 ## December 24 inventory with corrected evidence labels
 

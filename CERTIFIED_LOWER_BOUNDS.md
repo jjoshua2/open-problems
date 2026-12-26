@@ -7697,3 +7697,14 @@ Exact full continuum dilation at fixed neutral H chain length, unit geometry and
 |---|---:|---:|---|---|
 | QDot2D/harmonic_2_O_1_1_w0.5 | 1659772149994297/1000000000000000 Ha total | 1659772149994297/1000000000000000 | QD2-RADIAL-TEMPLE | exact-reference calibration; first active coverage; independently audited continuum interval |
 | QDot2D/harmonic_2_O_1_1_w1 | 3 Ha total | 3 | QD2-EXACT-HOOKE-REFERENCE | known exact-reference calibration; first active coverage; independently audited analytic continuum proof |
+## TFIS-TEMPLE — archived trial variances and even excitation bounds (2026-12-26 UTC)
+
+[Exact archive replay and two threshold checks](https://github.com/jjoshua2/open-problems/tree/69ff30254e78645141d828371207480878bf0ba0/research/ising-parity-gap/applied). Reuse both original TFIS-FIN vectors per square. Their even parity, residuals and a certified lower threshold on the second even level improve the five TFIS-PARITY floors without changing coverage. The independent audit checks the absolute even and odd thresholds directly. Values are in Pauli units. The older vector wins at h=3 and 3.5.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| TFIsing/square_9_O_0.5 | -61886474683278045895355958289447953137456128013/44740138117733220263849297060668806455995218030 | -61886474683278045895355958289447953137456128013/4971126457525913362649921895629867383999468670 | TFIS-TEMPLE | exact-reference calibration with independent integer audit |
+| TFIsing/square_16_O_1 | -159781908057043329173272465916429811991243667/95177308215964753988916074255721587854290562 | -1278255264456346633386179727331438495929949336/47588654107982376994458037127860793927145281 | TFIS-TEMPLE | exact-reference calibration with independent integer audit |
+| TFIsing/square_16_O_2 | -66163988134199995573691051626905895250090816509/29482168238476148464661297185280726908857187382 | -529311905073599964589528413015247162000726532072/14741084119238074232330648592640363454428593691 | TFIS-TEMPLE | exact-reference calibration with independent integer audit |
+| TFIsing/square_16_O_3 | -6411655183791606607019043184572322936557662668321/2044100100861131202372195286079772602311613520040 | -12823310367583213214038086369144645873115325336642/255512512607641400296524410759971575288951690005 | TFIS-TEMPLE | exact-reference calibration with independent integer audit |
+| TFIsing/square_16_O_3.5 | -17912688906362801531645957865078752500692692853901/4956440054773564263643816310987795100153716794256 | -17912688906362801531645957865078752500692692853901/309777503423347766477738519436737193759607299641 | TFIS-TEMPLE | exact-reference calibration with independent integer audit |
