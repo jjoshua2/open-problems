@@ -17,6 +17,13 @@ from qrec_verify import instance as I
 import hfds as G
 
 
+def peak_rss_mb():
+    for line in open("/proc/self/status"):
+        if line.startswith("VmHWM"):
+            return int(line.split()[1]) / 1024
+    return -1.0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("inst")
@@ -33,6 +40,8 @@ def main():
     ap.add_argument("--minutes", type=float, default=1e9)
     ap.add_argument("--no-jastrow", action="store_true")
     ap.add_argument("--clip", type=float, default=5.0, help="local-energy clipping in MAD units")
+    ap.add_argument("--chunk", type=int, default=32, help="samples per chunk for local energy and Jacobian")
+    ap.add_argument("--rss-cap-mb", type=float, default=1300, help="stop if peak RSS exceeds this")
     a = ap.parse_args()
 
     inst = json.load(open(a.inst))
@@ -119,6 +128,13 @@ def main():
         return X, acc / a.sweeps
 
     # ---- local energy from verifier connections ----
+    def eloc_chunk(params, X):
+        xp, mels = H.get_conn_padded(X)
+        B, M, D = xp.shape
+        lp0 = fb(params, xp[:, 0])
+        lpk = fb(params, xp.reshape(B * M, D)).reshape(B, M)
+        return jnp.sum(mels * jnp.exp(lpk - lp0[:, None]), axis=1).real
+
     def eloc_batch(params, X):
         xp, mels = H.get_conn_padded(X)
         B, M, D = xp.shape
@@ -143,12 +159,13 @@ def main():
 
     @jax.jit
     def sr_step(theta, X, lr, diag):
-        E = eloc_batch(unravel(theta), X)
         C = X.shape[0]
+        E = jnp.concatenate([eloc_chunk(unravel(theta), X[i:i + a.chunk]) for i in range(0, C, a.chunk)])
         med = jnp.median(E)
         mad = jnp.median(jnp.abs(E - med)) * 1.4826 + 1e-12
         Ec = jnp.clip(E, med - a.clip * mad, med + a.clip * mad)
-        J = jax.jacrev(lambda t: logabs(t, X))(theta)       # (C, npar)
+        J = jnp.concatenate([jax.jacrev(lambda t, xx=X[i:i + a.chunk]: logabs(t, xx))(theta)
+                             for i in range(0, C, a.chunk)])       # (C, npar), chunked
         Jc = J - J.mean(0)
         Ev = Ec - jnp.sum(Ec) / C
         Tm = Jc @ Jc.T / C + diag * jnp.eye(C)
@@ -175,11 +192,19 @@ def main():
             np.savez(ckpt + ".tmp.npz", X=np.asarray(X), step=step + 1, rng=json.dumps(rng.bit_generator.state),
                      hist=np.array(hist), **{"p_" + k: np.asarray(v) for k, v in P.items()})
             os.replace(ckpt + ".tmp.npz", ckpt)
+        hwm = peak_rss_mb()
+        if hwm > a.rss_cap_mb:
+            log(f"peak RSS {hwm:.0f} MB above cap {a.rss_cap_mb}, stopping")
+            P = unravel(theta)
+            np.savez(ckpt + ".tmp.npz", X=np.asarray(X), step=step + 1, rng=json.dumps(rng.bit_generator.state),
+                     hist=np.array(hist), **{"p_" + k: np.asarray(v) for k, v in P.items()})
+            os.replace(ckpt + ".tmp.npz", ckpt)
+            break
         if not np.isfinite(float(Em)):
             log("non-finite energy, stopping"); break
         if (time.time() - t0) > a.minutes * 60:
             log("time budget reached"); break
-    log("done")
+    log(f"done peak_rss_mb {peak_rss_mb():.0f}")
 
 
 if __name__ == "__main__":

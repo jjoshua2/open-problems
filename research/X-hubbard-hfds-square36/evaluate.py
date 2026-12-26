@@ -97,11 +97,15 @@ def sweep(params, X, key):
 
 @jax.jit
 def eloc_batch(params, X):
-    xp, mels = H.get_conn_padded(X)
-    B, M, D = xp.shape
-    lp0 = fb(params, xp[:, 0])
-    lpk = fb(params, xp.reshape(B * M, D)).reshape(B, M)
-    return jnp.sum(mels * jnp.exp(lpk - lp0[:, None]), axis=1)
+    outs = []
+    for i in range(0, X.shape[0], 16):
+        Xc = X[i:i + 16]
+        xp, mels = H.get_conn_padded(Xc)
+        B, M, D = xp.shape
+        lp0 = fb(params, xp[:, 0])
+        lpk = fb(params, xp.reshape(B * M, D)).reshape(B, M)
+        outs.append(jnp.sum(mels * jnp.exp(lpk - lp0[:, None]), axis=1))
+    return jnp.concatenate(outs)
 
 
 X = jnp.asarray(rand_configs(a.chains))
