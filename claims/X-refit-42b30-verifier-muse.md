@@ -2,7 +2,7 @@
 item: X-refit-42b30-verifier-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-26T13:45Z
 branch: submit-heg2d-42-P-21-21-30-three-body-20261217 (PR #43, in place)
 ---
@@ -14,3 +14,5 @@ branch: submit-heg2d-42-P-21-21-30-three-body-20261217 (PR #43, in place)
 **Outcome words (use exactly):** `inconclusive` = measured but inside error bars / below gate; `unresolved` = not measured yet or blocked (no usable number); `failed` = resolved negative.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. Lower pair-motion PR #309 open for same cell; #43 left open, not closed.
+
+**Outcome:** helped. PR #43 updated to Q-04 verifier -31922.34 +- 0.72 uHa/e, CI validate SUCCESS, head de28cbfd. Log: log/2026-12-26-X-refit-42b30-verifier-muse.md.
