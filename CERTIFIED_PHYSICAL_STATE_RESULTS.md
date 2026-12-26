@@ -1665,3 +1665,24 @@ Parity event on **fixed aligned half-cubic grid** (a/2)Z³, one arbitrary common
 | 91 | 177/100 | 1/20 | 361178754067/500000000000 | 361178754067/450000000000 |
 | 91 | 19/10 | 1/40 | 74680518113/200000000000 | 74680518113/180000000000 |
 | 91 | 19/10 | 1/20 | 179850067227/250000000000 | 19983340803/25000000000 |
+
+
+## Actual finite U20 square100 Bose-Hubbard ordinary NN two-mode negativity
+
+[Exact author proof](research/certified-bose-hubbard-u20-bond-negativity/README.md), [independent ordinary PT, box and entropy audit](research/certified-bose-hubbard-u20-bond-negativity/independent/INDEPENDENT_AUDIT.md), [all primary and heldout attempts](research/certified-bose-hubbard-u20-bond-negativity/expected.json). Actual finite periodic square N100 unit-fill BoseHubbard/square_100_P_b100_U20, t=1, H=UD−K, D=Σn(n−1)/2; raw total, no Pauli factor. Existing independently exact U/site−154145403193/500000000000 and same-sector U16 lower/site−303589/500000 (Claude credited); all10 official source pin/live and current energy anchors, nominal stronger unused. Ordinary two-site occupation tensor partial transpose, ν=(||ρ^Γ||₁−1)/2. Twirl ground-supported density by spatial symmetries preserving e,d; bound applies to twirled bond and original spatial average by convexity, not every nonsymmetric pure state bond. Finite Gibbs automatically invariant, every equivalent NN bond. Full fixed-N boson occupations n=0..N, no truncation. Unit fill p=p0, q=〈(n−1)1_{n≥3}〉, p2=p−q, d≥p+q/2. Reflection a=p02=p20, s=|ρ02,11|²≤a. Projection/Cauchy with explicit |20〉 subtraction improves Ksame/N≤12p−2q−12a; K_hi/N≤8√(1.5q(p−q/2)), K2/N≤8√(2s). If ν≤ν0, ρ^Γ+ν0I≥0 (ordinary PT principal minor (01,12)); s≤(A−s)(B−s), A=p+ν0,B=p−q+ν0, hence s≤AB/(1+A+B−AB) on tested domain, necessary only. Energy lower e≥(U−12)p+(U/2+2)q+12s−8√(2s)−8√(1.5q(p−q/2)); decreasing s-part on exact checked s≤2/9. Nonnegative relative entropy versus product number reference exp(−5(n−1)²/2)/Z on all n≤N gives S/N≤lnZ+5d via fixed total; F/N≤u and matched donor e−δd≥l yield 30-digit directed d upper (u−l+T lnZ)/(δ−5T), denominator>0 in tested rows, then e upper. Exact recursive p,x=q/p boxes (p=0 benign), discard/clip only by feasible density, sign-directed monotone bounds, compare strict >e upper. All143 primary threshold attempts and9 heldout independently replayed, 22 entropy bounds and 210 moves/401 occupation identities exact. Ground ν>.008; T/t=.001/.002/.005 >.008, .01>.007, .02/.025>.006, .03>.005, .05>.003, .075>.001. .1/.125/.25 nonwins incl ν0=0; 10/13 total primary strict. Qualified colder endpoint envelopes, not monotonic actual ν. Heldout actual U16 N100 and U16.8/U17 N64 T=0,.05,.1 all9 nonwins, valid same-cell donors (U=0 exact −4; U8.5 prior −390527/250000); no fictitious U18. Separable exact counterexample to **prior marginal+literal m2 coherence alone**: product occupations weights (1,18,1)/20, common total-charge twirl over five roots of unity. d=.05,r=.045,p02=.0025,p11=.81,p01=p12=.045, PPT blocks rank-one, minor saturated; can embed pair in fixed total via bath rank, no homogeneous compatible energy claim (local product hopping energy fails primary u). Thus new energy allocation essential. Ordinary inseparability only, not SSR-operational entanglement, pair condensation/BEC/ODLRO, depth, phase, Tc, TDL, transport or actual energy improvement. Author dddbbba6bc0b91dd12d144d6cf625b78c863a288, peer c79a05dad4602b4a26d77cfb6bb861e980c03320.
+
+| T/t | Certified ordinary negativity lower (strict) |
+|---:|---:|
+| 0 | > 0.008 |
+| 1/1000 | > 0.008 |
+| 1/500 | > 0.008 |
+| 1/200 | > 0.008 |
+| 1/100 | > 0.007 |
+| 1/50 | > 0.006 |
+| 1/40 | > 0.006 |
+| 3/100 | > 0.005 |
+| 1/20 | > 0.003 |
+| 3/40 | > 0.001 |
+| 1/10 | nonwin |
+| 1/8 | nonwin |
+| 1/4 | nonwin |

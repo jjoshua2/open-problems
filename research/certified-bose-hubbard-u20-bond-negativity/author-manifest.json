@@ -1,0 +1,11 @@
+{
+  "title": "Actual Bose U20 reduced-bond ordinary negativity via PPT energy allocation",
+  "files": {
+    "verify.js": "bf3a19f4faf6d4acf556cf133a7d4ec54933381f",
+    "input.json": "6cc3a74382dea75e615b92caa9173a5a2ecbc236",
+    "expected.json": "e9ea3091d9a3753e1852b0cf27aea6e1564b76ba",
+    "source.json": "ddf7af79f29a9ac27583f87c445428837421ab1e",
+    "replay.json": "526ecba2770175b142270d3322ac38406eb8f4b4",
+    "README.md": "53a5cc1ccc544c0f3ee04732c4bb6387903072b0"
+  }
+}

@@ -1,0 +1,7 @@
+function altControls(){
+let m={sameA:0,sameC:0,c2:0,hi:0};let count=0;for(let total=1;total<=20;total++)for(let y=1;y<=total;y++){let x=total-y,dp=Number(x+1===0)+Number(y-1===0)-Number(x===0)-Number(y===0),amp=(x+1)*y;let kind=dp===0?(x===0?'sameA':'sameC'):total===2?'c2':'hi';if(kind==='sameC'&&!(x>=1&&y>=2&&x+1>=2&&y-1>=1))throw Error('project');if(kind==='c2'&&amp!==2)throw Error('amplit');m[kind]++;count++;}
+for(let n=0;n<=400;n++){let q=n>=3?n-1:0,p=n>=2?n-1:0,h=n>=2?1:0,t=n>=2?n:0,R=n>=2?(n-1)*(n-2)/2:0;if(2*R<q||2*h>2*p-q||2*t>4*p-q||n>=3&&2*n>3*q||p!==q+Number(n===2))throw Error('occup');}
+let geom=[];for(let L of [8,10]){let edges=new Set;let degrees=Array(L*L).fill(0);for(let i=0;i<L*L;i++){let x=i%L,y=Math.floor(i/L);for(let [dx,dy] of [[1,0],[0,1]]){let j=(x+dx)%L+L*((y+dy)%L);let k=[Math.min(i,j),Math.max(i,j)].join(',');if(edges.has(k)||i===j)throw Error('edge');edges.add(k);degrees[i]++;degrees[j]++}}if(degrees.some(x=>x!==4)||edges.size!==2*L*L)throw Error('geo');geom.push({L,edges:edges.size})}
+// Phase twirl product amplitudes sqrt(w_i w_j)/20, w=(1,18,1). PT nonzero iff i-j=k-l, exactly outer products on difference blocks.
+let w=[1,18,1],blocks=Array.from({length:5},()=>[]),trace=0;for(let i=0;i<3;i++)for(let j=0;j<3;j++){blocks[i-j+2].push(w[i]*w[j]);trace+=w[i]*w[j]}if(trace!==400||w[0]*w[2]*w[1]*w[1]!==18**2)throw Error('counterexample');let minor=w[0]*w[1]*w[1]*w[2]===18**2;if(!minor)throw Error('PPT');
+return{moves:count,...m,occupation:401,geom,ptOuterWeights:blocks,trace,minorSaturated:minor};}
