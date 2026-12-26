@@ -1,0 +1,39 @@
+{
+  "archives": [
+    {
+      "path": "research/certified-extended-ecp/direct-convex.tar.gz",
+      "blob": "ff4e939305e30dcb04bc42a25287a5255a8ac1cc",
+      "SHA256": "945c02442c19a19af1b2ff6750984babf1eda4440ac378183b142db0a4a28cc2",
+      "internalFiles": 146
+    },
+    {
+      "path": "research/certified-extended-ecp/stuttgart-direct.tar.gz",
+      "blob": "44afdd10660d43f48e43e9526075fe9ac30bcb18",
+      "SHA256": "96fe253085fc8269ea1952971cca7859dc61b43edda8aa1ce1ae86906e40adad",
+      "internalFiles": 67
+    }
+  ],
+  "params": [
+    {
+      "v": "bfd",
+      "path": "pyscf/gto/basis/bfd_pp.dat",
+      "sha": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+      "identicalBothSource": true
+    },
+    {
+      "v": "ccecp",
+      "path": "pyscf/gto/basis/ccecp-basis/ccECP/ccECP.dat",
+      "sha": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+      "identicalBothSource": true
+    },
+    {
+      "v": "stu",
+      "path": "pyscf/gto/basis/stuttgart_dz.dat",
+      "sha": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+      "identicalBothSource": true
+    }
+  ],
+  "donorLedger": "6775dbcfbf8f7bfc832b4fc57c59aeb7cecf6c77",
+  "selection": "60ccf770824b973b45c7668a8920866960f9bfda",
+  "scope": "inherited exact audited radial auxiliary; no rerun of radial inertia in this packet"
+}

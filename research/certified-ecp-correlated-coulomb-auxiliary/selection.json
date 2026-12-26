@@ -1,0 +1,103 @@
+{
+  "scope": "fixed previously audited direct convex auxiliaries; no reoptimization, all 4 monohydrides ×3 scalar variants selected",
+  "ids": [
+    {
+      "id": "Molecule/AlH-R3.11389_q0_s0_none_bfd",
+      "H_effective_Z": 3,
+      "N": 4,
+      "up": 2,
+      "weight": "1/3",
+      "prior": "-187885365755215843517368922312221742165302749339236623/28762732990316126325120486927031429912481550000000000"
+    },
+    {
+      "id": "Molecule/HMg-R3.26866_q0_s1_none_bfd",
+      "H_effective_Z": 3,
+      "N": 3,
+      "up": 2,
+      "weight": "1/3",
+      "prior": "-1539476977581224651176611684611931143377218735456221473/345152795883793515901445843124377158949778600000000000"
+    },
+    {
+      "id": "Molecule/HNa-R3.56667_q0_s0_none_bfd",
+      "H_effective_Z": 2,
+      "N": 2,
+      "up": 1,
+      "weight": "1/2",
+      "prior": "-17791218421080931113192451843/7941250069489880160000000000"
+    },
+    {
+      "id": "Molecule/HLi-R3.01392_q0_s0_none_bfd",
+      "H_effective_Z": 2,
+      "N": 2,
+      "up": 1,
+      "weight": "1/2",
+      "prior": "-10151752308098297737355936169/4136067744525979250000000000"
+    },
+    {
+      "id": "Molecule/AlH-R3.11389_q0_s0_none_ccecp",
+      "H_effective_Z": 4,
+      "N": 4,
+      "up": 2,
+      "weight": "1/4",
+      "prior": "-10899277073380096357646009298411666608179258046122068649/1442800876487208931335773614501900916690966400000000000"
+    },
+    {
+      "id": "Molecule/HMg-R3.26866_q0_s1_none_ccecp",
+      "H_effective_Z": 5,
+      "N": 3,
+      "up": 2,
+      "weight": "1/5",
+      "prior": "-44697530687846957576009647016433304303149852822819/6717784957128586864929603966287313625600000000000"
+    },
+    {
+      "id": "Molecule/HNa-R3.56667_q0_s0_none_ccecp",
+      "H_effective_Z": 2,
+      "N": 2,
+      "up": 1,
+      "weight": "1/2",
+      "prior": "-772443797530193601325672403/345271742151733920000000000"
+    },
+    {
+      "id": "Molecule/HLi-R3.01392_q0_s0_none_ccecp",
+      "H_effective_Z": 2,
+      "N": 2,
+      "up": 1,
+      "weight": "1/2",
+      "prior": "-9953850133745369390490418419/4136067744525979250000000000"
+    },
+    {
+      "id": "Molecule/AlH-R3.11389_q0_s0_none_stu",
+      "H_effective_Z": 3,
+      "N": 4,
+      "up": 2,
+      "weight": "1/3",
+      "prior": "-549860736511523593467776286900300238209502436017087969/86288198970948378975361460781094289737444650000000000"
+    },
+    {
+      "id": "Molecule/HLi-R3.01392_q0_s0_none_stu",
+      "H_effective_Z": 2,
+      "N": 2,
+      "up": 1,
+      "weight": "1/2",
+      "prior": "-20439509227606732948504815713/8272135489051958500000000000"
+    },
+    {
+      "id": "Molecule/HMg-R3.26866_q0_s1_none_stu",
+      "H_effective_Z": 3,
+      "N": 3,
+      "up": 2,
+      "weight": "1/3",
+      "prior": "-512716656465819217623681303375353756269036050390346111/115050931961264505300481947708125719649926200000000000"
+    },
+    {
+      "id": "Molecule/HNa-R3.56667_q0_s0_none_stu",
+      "H_effective_Z": 2,
+      "N": 2,
+      "up": 1,
+      "weight": "1/2",
+      "prior": "-187519786862993882329637947/79412500694898801600000000"
+    }
+  ],
+  "selection": "Only actual LiH, NaH, MgH, AlH BFD/ccECP/STU single-heavy+all-electron H, exact previously verified no CPP, fixed N≤4 and source-compatible species. Use current He/Li/Be floors with monotone/dilated chord only. Control old H floor reproduces all prior, no repulsion e0 fails to gain, forbid mismatched sectors or all-electron on ECP heavy, no reoptimization. Other larger H auxiliaries (N≥5) not tested.",
+  "currentLowerCSV": "6775dbcfbf8f7bfc832b4fc57c59aeb7cecf6c77"
+}

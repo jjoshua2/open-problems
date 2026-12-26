@@ -1,0 +1,34 @@
+[
+  {
+    "blob": "ff4e939305e30dcb04bc42a25287a5255a8ac1cc",
+    "sha": "945c02442c19a19af1b2ff6750984babf1eda4440ac378183b142db0a4a28cc2",
+    "archiveOK": true,
+    "internal": 146,
+    "bad": [],
+    "certMatches": [
+      "Molecule/AlH-R3.11389_q0_s0_none_bfd",
+      "Molecule/HMg-R3.26866_q0_s1_none_bfd",
+      "Molecule/HNa-R3.56667_q0_s0_none_bfd",
+      "Molecule/HLi-R3.01392_q0_s0_none_bfd",
+      "Molecule/AlH-R3.11389_q0_s0_none_ccecp",
+      "Molecule/HMg-R3.26866_q0_s1_none_ccecp",
+      "Molecule/HNa-R3.56667_q0_s0_none_ccecp",
+      "Molecule/HLi-R3.01392_q0_s0_none_ccecp"
+    ],
+    "readme": "# Scalar ccECP/BFD continuum lower-bound certificates with exact semilocal channels\n\n## Scope, provenance and conventions\n\nOnly official QMBL entries with explicit exact text \"ccECP (Annaberdiyev et al.), from PySCF\" or \"BFD ECP (Burkatzki, Filippi and Dolg), from PySCF\" are used. For molecules, text must additionally identify exactly one non-H ECP center and explicitly H all-electron. No eCEPP, core-polarization term, spin-orbit or ambiguous ECP variant is inferred from filename. All supported entries here are basis-free. The source commit of QMBL is 8f93cdc52874c5da118c520485f6ce9b5d2eda16, files data/Atom/*.json and data/Molecule/*.json; full Git blobs retained and original hashes recorded. There are 27 explicitly specified supported atoms (O ccECP has less explicit official variant text and is excluded), 28 explicit molecules among 75 previously excluded variants.\n\nWang, Zhou & Wang, JCP 160, 204109 (2024), arXiv:2403.08287v2 Sec III states ccECP, BFD, STU imported from PySCF, and FermiNet version committed 31 May 2023. This work checks actual pinned PySCF data v2.3.0 commit fc9995cad1318409303ba939d230d02196aa8109 and later v2.11.0 commit 308370083eae98fb0d3d9286a7fe8e3ecf2cc0ee. Both versions have byte-identical:\n- pyscf/gto/basis/ccecp-basis/ccECP/ccECP.dat, Git blob 47de56dd165149bedb1a3bd5a1eef1a93139b889.\n- pyscf/gto/basis/bfd_pp.dat, Git blob 606657eb3e5aa186e2431bdcedb6f04866d1739e.\nTheir full files are archived. The exact PySCF version in the paper is not stated; stability of both parameter blobs across these historical versions plus official variant labels binds this proof to that standard decimal parameter set, not to an unspecified fork. If a different parameterization were intended, it must be separately identified and verified. Decimal coefficients/exponents in these pinned files are the exact rational parameters in this mathematical certificate, not trust of binary64 internal numerical integration.\n\nPySCF data uses the scalar semilocal ECP convention UL local radial part plus channel differences for l>=0. NWChem's documented scalar ECP Gaussian format has radial power n-2 and angular projectors (https://nwchemgit.github.io/ECP.html#overview); PySCF's parser preserves the radial integer and calls UL -1 and l>=0 channels separately (archived historical parse_nwchem.py and newer parse_nwchem_ecp.py, PySCF Mole.format_ecp docs). Thus for effective valence charge Q=Z-core, exact one-electron potential at nucleus is\n    V_ECP = -Q/r + U_UL(r) "
+  },
+  {
+    "blob": "44afdd10660d43f48e43e9526075fe9ac30bcb18",
+    "sha": "96fe253085fc8269ea1952971cca7859dc61b43edda8aa1ce1ae86906e40adad",
+    "archiveOK": true,
+    "internal": 67,
+    "bad": [],
+    "certMatches": [
+      "Molecule/AlH-R3.11389_q0_s0_none_stu",
+      "Molecule/HLi-R3.01392_q0_s0_none_stu",
+      "Molecule/HMg-R3.26866_q0_s1_none_stu",
+      "Molecule/HNa-R3.56667_q0_s0_none_stu"
+    ],
+    "readme": "# Stuttgart scalar ECP certified bounds, first coverage\nThese are rigorous continuum lower bounds on 14 QMBL explicit Stuttgart/CPP-omitted hydride models; not improvements over accepted lower records. Actual official JSON source commit 8f93cdc52874c5da118c520485f6ce9b5d2eda16, SHA in per-row result and source manifest. Mathematical model: Wang, Zhou, Wang JCP 160 204109 (2024), arXiv:2403.08287v2 section II.2.1 equations 6â8 and section III explicitly uses PySCF STU, semiempirical Li Be Na Mg, ab initio remaining elements, omits CPP, singular ionic local potential. Source data: PySCF v2.3.0 fc9995cad1318409303ba939d230d02196aa8109 and v2.11.0 308370083eae98fb0d3d9286a7fe8e3ecf2cc0ee, both pyscf/gto/basis/stuttgart_dz.dat exact blob fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157, alias stuttgart/stuttgartdz/stuttgartrlc. The parser starts after the ECP header to avoid basis data. Actual selected scalar channels all n=2, no third spin-orbit coefficient; local Gaussian zero; all ionic core charges matched official. Nuclear repulsion uses actual effective valence charges Q on named ECP center, 1 on explicit H all-electron. No omitted negative CPP, since source expressly omits it in target.\n## Proof\nThe earlier ccECP/BFD packet provides the exact convex auxiliary Hamiltonian decomposition and angular-envelope inequality. For each ECP center choose weight w, H centers t, w+k*t=1. Each auxiliary includes all repulsion and kinetic once via convex sum. The ECP auxiliary uses eta*T+V/w >= (1/w)min_l[V_l+eta*w*l(l+1)/(2rÂ²)], remaining local kinetic kappa=1-eta. Higher l use local asymptotic channel; direct angular monotonicity. Every Gaussian projector retained through min. For Stuttgart the common singular ionic term -G/r (G=Q/w) requires modification before regular radial discretization. Let h=1/500. On first cell, u(0)=0 yields |u(r)|Â²â¤râ«_0^r |u'|Â²; hence â«_0^h |u|Â²/râ¤hâ«_0^h |u'|Â². Replacing -G/r by -G/max(r,h) costs no more than G hâ« |u'|Â²: indeed the excess attraction is G(1/r-1/h)_+ and bounded by the same integral. Reduce the *remaining* kinetic globally from kappa to kappa'=kappa-2Gh>0. This uses radial kinetic only, but reducing angular kinetic too strengthens the inequality in correct direction. Thus no singularity is silently dropped, and all subsequent finite cell potentials valid, including first cell. Tail r>=R uses unchanged Coulomb -G/r and monotone bound for all negative Gaussian terms. Angular l>=4 pointwise floor computed from l4 cor"
+  }
+]

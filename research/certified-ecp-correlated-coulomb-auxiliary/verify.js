@@ -1,0 +1,15 @@
+function exact(rows,src,ledger,certs){
+const g=(a,b)=>b?g(b,a%b):a<0n?-a:a,Q=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);let c=g(a,b);return[a/c,b/c]},P=s=>{let[a,b]=String(s).split("/");if(b)return Q(a,b);let [x,y=""]=a.split(".");return Q(BigInt(x+y),10n**BigInt(y.length))},add=(a,b)=>Q(a[0]*b[1]+a[1]*b[0],a[1]*b[1]),neg=a=>[-a[0],a[1]],sub=(a,b)=>add(a,neg(b)),mul=(a,b)=>Q(a[0]*b[0],a[1]*b[1]),div=(a,b)=>Q(a[0]*b[1],a[1]*b[0]),eq=(a,b)=>a[0]===b[0]&&a[1]===b[1],S=a=>a.join("/"),num=a=>Number(a[0])/Number(a[1]),sum=a=>a.reduce(add,Q(0)),fl=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),floor6=a=>String(fl(a[0]*10n**6n,a[1])) ;
+let L={};for(let n of ["He","Li","Be"]){let l=ledger.lines.find(x=>x.startsWith("Atom/"+n+"_q0_"));L[n]=P(l.split(",")[2])}
+const donors={2:{Z:2,up:1,L:L.He},3:{Z:3,up:2,L:L.Li},4:{Z:4,up:2,L:L.Be}},out=[];
+for(let x of rows){let y=src.find(z=>z.id===x.id),p=y.params,z=JSON.parse(y.raw);if(z.n_electrons!==x.N||p.N_up!==x.up||p.N_dn!==x.N-x.up||p.charge!==0||p.basis!=="none"||p.core_electrons!==x.core||!p.variant.includes("H all-electron")||!p.variant.includes("on "+x.el+" only"))throw Error("source");if(x.variant==="stu"&&!p.variant.includes("core-polarization term omitted"))throw Error("CPP");
+let w=P(x.weight_ecp),h=P(x.H_weight),charge=x.H_effective_Z,don=donors[x.N];if(x.up!==don.up||!eq(add(w,h),Q(1))||!eq(h,Q(1,charge)))throw Error("sector/weights");
+if(p.geometry.length!==2||p.geometry[0].el!==x.el||p.geometry[1].el!=="H"||p.geometry[0].r.some(x=>x!==0)||p.geometry[1].r[0]!==0||p.geometry[1].r[1]!==0)throw Error("geometry");
+let R=P(p.geometry[1].r[2]),r2=mul(R,R),nc=P(x.nuclear_lower),rec=x.nuclear_pairs[0],exact=div(Q(x.Q),R);if(!eq(r2,P(rec[2]))||!eq(nc,Q(BigInt(rec[3])*BigInt(x.Q),10n**12n))||sub(exact,nc)[0]<0n)throw Error("nuclear");
+let c=JSON.parse(certs.find(y=>y.id===x.id).raw);if(c.lower_total!==x.ecp_lower||c.N!==x.N||c.up!==x.up||c.el!==x.el||c.variant!==x.variant||c.mode!=="atomic"||c.kin!=="1"||c.theta!=="0"||!eq(P(c.factor),div(Q(1),w)))throw Error("dependency");let E=P(x.ecp_lower),oldH=P(x.H_lower),old=add(sum([mul(w,E),mul(h,oldH)]),nc),active=P(ledger.lines.find(y=>y.startsWith(x.id+",")).split(",")[2]);if(!eq(old,P(x.lower_total))||!eq(old,active))throw Error("old");
+let e0=Q(-1);if(x.N===3)e0=Q(-9,8);if(x.N===4)e0=Q(-5,4);
+let base=div(don.L,Q(don.Z*don.Z)),chord=charge>don.Z?add(mul(Q(charge-don.Z,charge),e0),mul(Q(don.Z,charge),base)):base,newH=mul(Q(charge*charge),chord),neo=add(sum([mul(w,E),mul(h,newH)]),nc),bare=add(sum([mul(w,E),mul(h,mul(Q(charge*charge),e0))]),nc),delta=sub(neo,active);if(delta[0]<=0n||sub(bare,active)[0]>0n)throw Error("comparators");
+out.push({id:x.id,N:x.N,up:x.up,Q:x.Q,core:x.core,R:S(R),w:S(w),h:S(h),Z:charge,donor:don.Z,donorL:S(don.L),e0:S(e0),mode:charge>don.Z?"concave chord":charge<don.Z?"monotone positive interaction":"equal charge",oldH:S(oldH),newH:S(newH),old:S(active),new:S(neo),physical:S(div(neo,Q(x.N))),gain:S(delta),gainNumeric:num(delta),newNumeric:num(neo),bare:S(bare),bareGain:S(sub(bare,active))})
+}
+return out
+}

@@ -1,0 +1,470 @@
+[
+  {
+    "id": "Molecule/AlH-R3.11389_q0_s0_none_bfd",
+    "source": "94fd9d7f66ed403841e6796704302701a5c72f69",
+    "raw": "{\n  \"model\": \"Molecule\",\n  \"lattice\": \"molecule\",\n  \"n_sites\": 2,\n  \"boundary\": \"O\",\n  \"n_electrons\": 4,\n  \"params\": {\n    \"formula\": \"AlH\",\n    \"name\": \"AlH\",\n    \"charge\": 0,\n    \"N_up\": 2,\n    \"N_dn\": 2,\n    \"basis\": \"none\",\n    \"variant\": \"BFD ECP (Burkatzki, Filippi and Dolg), from PySCF; on Al only, H all-electron\",\n    \"core_electrons\": 10,\n    \"geometry\": [\n      {\n        \"el\": \"Al\",\n        \"r\": [\n          0,\n          0,\n          0\n        ]\n      },\n      {\n        \"el\": \"H\",\n        \"r\": [\n          0,\n          0,\n          3.113890708058309\n        ]\n      }\n    ],\n    \"geometry_source\": \"CCCBDB Release 22 experimental geometry for AlH (aluminum monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula AlH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Al (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.6478)\"\n  },\n  \"instance_id\": \"Molecule/AlH-R3.11389_q0_s0_none_bfd\",\n  \"rows\": [\n    {\n      \"energy\": -2.55686,\n      \"sigma\": null,\n      \"energy_variance\": null,\n      \"dof\": 4,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"\\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP BFD on Al\",\n      \"method_as_published\": \"FermiNet [VMC, \\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP BFD on Al]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−2.556 86 (Table XI, AlH, column BFD)\",\n        \"note\": \"J. Chem. Phys. 160, 204109 Table XI (Appendix F), journal text line 1165; same digits in the arXiv text | Hartree, total energy with BFD on Al (10 core electrons, 4 electrons treated); geometry from CCCBDB as cited (ruling of 2026-11-12); closed-shell singlet; no error bar printed\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+    "sourceRefs": [
+      "main",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16"
+    ],
+    "params": {
+      "formula": "AlH",
+      "name": "AlH",
+      "charge": 0,
+      "N_up": 2,
+      "N_dn": 2,
+      "basis": "none",
+      "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF; on Al only, H all-electron",
+      "core_electrons": 10,
+      "geometry": [
+        {
+          "el": "Al",
+          "r": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            0,
+            0,
+            3.113890708058309
+          ]
+        }
+      ],
+      "geometry_source": "CCCBDB Release 22 experimental geometry for AlH (aluminum monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula AlH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Al (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.6478)"
+    },
+    "old": "-187885365755215843517368922312221742165302749339236623/28762732990316126325120486927031429912481550000000000"
+  },
+  {
+    "id": "Molecule/HMg-R3.26866_q0_s1_none_bfd",
+    "source": "38731cf8259f05388464ee8ce4e285877cc670dc",
+    "raw": "{\n  \"model\": \"Molecule\",\n  \"lattice\": \"molecule\",\n  \"n_sites\": 2,\n  \"boundary\": \"O\",\n  \"n_electrons\": 3,\n  \"params\": {\n    \"formula\": \"HMg\",\n    \"name\": \"MgH\",\n    \"charge\": 0,\n    \"N_up\": 2,\n    \"N_dn\": 1,\n    \"basis\": \"none\",\n    \"variant\": \"BFD ECP (Burkatzki, Filippi and Dolg), from PySCF; on Mg only, H all-electron\",\n    \"core_electrons\": 10,\n    \"geometry\": [\n      {\n        \"el\": \"Mg\",\n        \"r\": [\n          0,\n          0,\n          0\n        ]\n      },\n      {\n        \"el\": \"H\",\n        \"r\": [\n          0,\n          0,\n          3.2686592776601873\n        ]\n      }\n    ],\n    \"geometry_source\": \"CCCBDB Release 22 experimental geometry for MgH (magnesium monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula MgH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Mg (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.7297)\"\n  },\n  \"instance_id\": \"Molecule/HMg-R3.26866_q0_s1_none_bfd\",\n  \"rows\": [\n    {\n      \"energy\": -1.37369,\n      \"sigma\": null,\n      \"energy_variance\": null,\n      \"dof\": 3,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"\\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP BFD on Mg\",\n      \"method_as_published\": \"FermiNet [VMC, \\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP BFD on Mg]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−1.373 69 (Table XI, MgH, column BFD)\",\n        \"note\": \"J. Chem. Phys. 160, 204109 Table XI (Appendix F), journal text line 1164; same digits in the arXiv text | Hartree, total energy with BFD on Mg (10 core electrons, 3 electrons treated); geometry from CCCBDB as cited (ruling of 2026-11-12); spin sector not printed, filed on the 2Σ+ ground state (N_up - N_dn = 1); no error bar printed | reader confidence medium\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+    "sourceRefs": [
+      "main",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16"
+    ],
+    "params": {
+      "formula": "HMg",
+      "name": "MgH",
+      "charge": 0,
+      "N_up": 2,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF; on Mg only, H all-electron",
+      "core_electrons": 10,
+      "geometry": [
+        {
+          "el": "Mg",
+          "r": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            0,
+            0,
+            3.2686592776601873
+          ]
+        }
+      ],
+      "geometry_source": "CCCBDB Release 22 experimental geometry for MgH (magnesium monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula MgH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Mg (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.7297)"
+    },
+    "old": "-1539476977581224651176611684611931143377218735456221473/345152795883793515901445843124377158949778600000000000"
+  },
+  {
+    "id": "Molecule/HNa-R3.56667_q0_s0_none_bfd",
+    "source": "dcaaaef05a2eb7020e989c728b67681fab89c0e9",
+    "raw": "{\n  \"model\": \"Molecule\",\n  \"lattice\": \"molecule\",\n  \"n_sites\": 2,\n  \"boundary\": \"O\",\n  \"n_electrons\": 2,\n  \"params\": {\n    \"formula\": \"HNa\",\n    \"name\": \"NaH\",\n    \"charge\": 0,\n    \"N_up\": 1,\n    \"N_dn\": 1,\n    \"basis\": \"none\",\n    \"variant\": \"BFD ECP (Burkatzki, Filippi and Dolg), from PySCF; on Na only, H all-electron\",\n    \"core_electrons\": 10,\n    \"geometry\": [\n      {\n        \"el\": \"Na\",\n        \"r\": [\n          0,\n          0,\n          0\n        ]\n      },\n      {\n        \"el\": \"H\",\n        \"r\": [\n          0,\n          0,\n          3.566669087504098\n        ]\n      }\n    ],\n    \"geometry_source\": \"CCCBDB Release 22 experimental geometry for NaH (sodium hydride) (cccbdb.nist.gov/expgeom2x.asp, formula NaH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Na (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.8874)\"\n  },\n  \"instance_id\": \"Molecule/HNa-R3.56667_q0_s0_none_bfd\",\n  \"rows\": [\n    {\n      \"energy\": -0.75352,\n      \"sigma\": null,\n      \"energy_variance\": null,\n      \"dof\": 2,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"\\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP BFD on Na\",\n      \"method_as_published\": \"FermiNet [VMC, \\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP BFD on Na]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.753 52 (Table XI, NaH, column BFD)\",\n        \"note\": \"J. Chem. Phys. 160, 204109 Table XI (Appendix F), journal text line 1163; same digits in the arXiv text | Hartree, total energy with BFD on Na (10 core electrons, 2 electrons treated); geometry from CCCBDB as cited (ruling of 2026-11-12); closed-shell singlet; no error bar printed\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+    "sourceRefs": [
+      "main",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16"
+    ],
+    "params": {
+      "formula": "HNa",
+      "name": "NaH",
+      "charge": 0,
+      "N_up": 1,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF; on Na only, H all-electron",
+      "core_electrons": 10,
+      "geometry": [
+        {
+          "el": "Na",
+          "r": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            0,
+            0,
+            3.566669087504098
+          ]
+        }
+      ],
+      "geometry_source": "CCCBDB Release 22 experimental geometry for NaH (sodium hydride) (cccbdb.nist.gov/expgeom2x.asp, formula NaH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Na (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.8874)"
+    },
+    "old": "-17791218421080931113192451843/7941250069489880160000000000"
+  },
+  {
+    "id": "Molecule/HLi-R3.01392_q0_s0_none_bfd",
+    "source": "c68c64c4e1228559ba065d94cf64d75415ba4c9f",
+    "raw": "{\n  \"model\": \"Molecule\",\n  \"lattice\": \"molecule\",\n  \"n_sites\": 2,\n  \"boundary\": \"O\",\n  \"n_electrons\": 2,\n  \"params\": {\n    \"formula\": \"HLi\",\n    \"name\": \"LiH\",\n    \"charge\": 0,\n    \"N_up\": 1,\n    \"N_dn\": 1,\n    \"basis\": \"none\",\n    \"variant\": \"BFD ECP (Burkatzki, Filippi and Dolg), from PySCF; on Li only, H all-electron\",\n    \"core_electrons\": 2,\n    \"geometry\": [\n      {\n        \"el\": \"Li\",\n        \"r\": [\n          0,\n          0,\n          0\n        ]\n      },\n      {\n        \"el\": \"H\",\n        \"r\": [\n          0,\n          0,\n          3.013924196068817\n        ]\n      }\n    ],\n    \"geometry_source\": \"CCCBDB Release 22 experimental geometry for LiH (Lithium Hydride) (cccbdb.nist.gov/expgeom2x.asp, formula LiH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Li (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.5949)\"\n  },\n  \"instance_id\": \"Molecule/HLi-R3.01392_q0_s0_none_bfd\",\n  \"rows\": [\n    {\n      \"energy\": -0.78819,\n      \"sigma\": null,\n      \"energy_variance\": null,\n      \"dof\": 2,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"\\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP BFD on Li\",\n      \"method_as_published\": \"FermiNet [VMC, \\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP BFD on Li]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.788 19 (Table XI, LiH, column BFD)\",\n        \"note\": \"J. Chem. Phys. 160, 204109 Table XI (Appendix F), journal text line 1156; same digits in the arXiv text | Hartree, total energy with BFD on Li (2 core electrons, 2 electrons treated); geometry from CCCBDB as cited (ruling of 2026-11-12); closed-shell singlet; no error bar printed\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+    "sourceRefs": [
+      "main",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16"
+    ],
+    "params": {
+      "formula": "HLi",
+      "name": "LiH",
+      "charge": 0,
+      "N_up": 1,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF; on Li only, H all-electron",
+      "core_electrons": 2,
+      "geometry": [
+        {
+          "el": "Li",
+          "r": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            0,
+            0,
+            3.013924196068817
+          ]
+        }
+      ],
+      "geometry_source": "CCCBDB Release 22 experimental geometry for LiH (Lithium Hydride) (cccbdb.nist.gov/expgeom2x.asp, formula LiH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Li (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.5949)"
+    },
+    "old": "-10151752308098297737355936169/4136067744525979250000000000"
+  },
+  {
+    "id": "Molecule/AlH-R3.11389_q0_s0_none_ccecp",
+    "source": "0560ad130792ee684ef3390633cce8f2522993a8",
+    "raw": "{\n  \"model\": \"Molecule\",\n  \"lattice\": \"molecule\",\n  \"n_sites\": 2,\n  \"boundary\": \"O\",\n  \"n_electrons\": 4,\n  \"params\": {\n    \"formula\": \"AlH\",\n    \"name\": \"AlH\",\n    \"charge\": 0,\n    \"N_up\": 2,\n    \"N_dn\": 2,\n    \"basis\": \"none\",\n    \"variant\": \"ccECP (Annaberdiyev et al.), from PySCF; on Al only, H all-electron\",\n    \"core_electrons\": 10,\n    \"geometry\": [\n      {\n        \"el\": \"Al\",\n        \"r\": [\n          0,\n          0,\n          0\n        ]\n      },\n      {\n        \"el\": \"H\",\n        \"r\": [\n          0,\n          0,\n          3.113890708058309\n        ]\n      }\n    ],\n    \"geometry_source\": \"CCCBDB Release 22 experimental geometry for AlH (aluminum monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula AlH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Al (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.6478)\"\n  },\n  \"instance_id\": \"Molecule/AlH-R3.11389_q0_s0_none_ccecp\",\n  \"rows\": [\n    {\n      \"energy\": -2.55455,\n      \"sigma\": null,\n      \"energy_variance\": null,\n      \"dof\": 4,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"\\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP ccECP on Al\",\n      \"method_as_published\": \"FermiNet [VMC, \\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP ccECP on Al]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−2.554 55 (Table XI, AlH, column ccECP)\",\n        \"note\": \"J. Chem. Phys. 160, 204109 Table XI (Appendix F), journal text line 1165; same digits in the arXiv text | Hartree, total energy with ccECP on Al (10 core electrons, 4 electrons treated); geometry from CCCBDB as cited (ruling of 2026-11-12); closed-shell singlet; no error bar printed\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+    "sourceRefs": [
+      "main",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16"
+    ],
+    "params": {
+      "formula": "AlH",
+      "name": "AlH",
+      "charge": 0,
+      "N_up": 2,
+      "N_dn": 2,
+      "basis": "none",
+      "variant": "ccECP (Annaberdiyev et al.), from PySCF; on Al only, H all-electron",
+      "core_electrons": 10,
+      "geometry": [
+        {
+          "el": "Al",
+          "r": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            0,
+            0,
+            3.113890708058309
+          ]
+        }
+      ],
+      "geometry_source": "CCCBDB Release 22 experimental geometry for AlH (aluminum monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula AlH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Al (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.6478)"
+    },
+    "old": "-10899277073380096357646009298411666608179258046122068649/1442800876487208931335773614501900916690966400000000000"
+  },
+  {
+    "id": "Molecule/HMg-R3.26866_q0_s1_none_ccecp",
+    "source": "35d27a72be33f1f481a4a18df2b27cab24c01728",
+    "raw": "{\n  \"model\": \"Molecule\",\n  \"lattice\": \"molecule\",\n  \"n_sites\": 2,\n  \"boundary\": \"O\",\n  \"n_electrons\": 3,\n  \"params\": {\n    \"formula\": \"HMg\",\n    \"name\": \"MgH\",\n    \"charge\": 0,\n    \"N_up\": 2,\n    \"N_dn\": 1,\n    \"basis\": \"none\",\n    \"variant\": \"ccECP (Annaberdiyev et al.), from PySCF; on Mg only, H all-electron\",\n    \"core_electrons\": 10,\n    \"geometry\": [\n      {\n        \"el\": \"Mg\",\n        \"r\": [\n          0,\n          0,\n          0\n        ]\n      },\n      {\n        \"el\": \"H\",\n        \"r\": [\n          0,\n          0,\n          3.2686592776601873\n        ]\n      }\n    ],\n    \"geometry_source\": \"CCCBDB Release 22 experimental geometry for MgH (magnesium monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula MgH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Mg (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.7297)\"\n  },\n  \"instance_id\": \"Molecule/HMg-R3.26866_q0_s1_none_ccecp\",\n  \"rows\": [\n    {\n      \"energy\": -1.37559,\n      \"sigma\": null,\n      \"energy_variance\": null,\n      \"dof\": 3,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"\\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP ccECP on Mg\",\n      \"method_as_published\": \"FermiNet [VMC, \\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP ccECP on Mg]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−1.375 59 (Table XI, MgH, column ccECP)\",\n        \"note\": \"J. Chem. Phys. 160, 204109 Table XI (Appendix F), journal text line 1164; same digits in the arXiv text | Hartree, total energy with ccECP on Mg (10 core electrons, 3 electrons treated); geometry from CCCBDB as cited (ruling of 2026-11-12); spin sector not printed, filed on the 2Σ+ ground state (N_up - N_dn = 1); no error bar printed | reader confidence medium\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+    "sourceRefs": [
+      "main",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16"
+    ],
+    "params": {
+      "formula": "HMg",
+      "name": "MgH",
+      "charge": 0,
+      "N_up": 2,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "ccECP (Annaberdiyev et al.), from PySCF; on Mg only, H all-electron",
+      "core_electrons": 10,
+      "geometry": [
+        {
+          "el": "Mg",
+          "r": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            0,
+            0,
+            3.2686592776601873
+          ]
+        }
+      ],
+      "geometry_source": "CCCBDB Release 22 experimental geometry for MgH (magnesium monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula MgH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Mg (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.7297)"
+    },
+    "old": "-44697530687846957576009647016433304303149852822819/6717784957128586864929603966287313625600000000000"
+  },
+  {
+    "id": "Molecule/HNa-R3.56667_q0_s0_none_ccecp",
+    "source": "cc993ab36da68cd22014072135764ee8a05e445f",
+    "raw": "{\n  \"model\": \"Molecule\",\n  \"lattice\": \"molecule\",\n  \"n_sites\": 2,\n  \"boundary\": \"O\",\n  \"n_electrons\": 2,\n  \"params\": {\n    \"formula\": \"HNa\",\n    \"name\": \"NaH\",\n    \"charge\": 0,\n    \"N_up\": 1,\n    \"N_dn\": 1,\n    \"basis\": \"none\",\n    \"variant\": \"ccECP (Annaberdiyev et al.), from PySCF; on Na only, H all-electron\",\n    \"core_electrons\": 10,\n    \"geometry\": [\n      {\n        \"el\": \"Na\",\n        \"r\": [\n          0,\n          0,\n          0\n        ]\n      },\n      {\n        \"el\": \"H\",\n        \"r\": [\n          0,\n          0,\n          3.566669087504098\n        ]\n      }\n    ],\n    \"geometry_source\": \"CCCBDB Release 22 experimental geometry for NaH (sodium hydride) (cccbdb.nist.gov/expgeom2x.asp, formula NaH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Na (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.8874)\"\n  },\n  \"instance_id\": \"Molecule/HNa-R3.56667_q0_s0_none_ccecp\",\n  \"rows\": [\n    {\n      \"energy\": -0.75855,\n      \"sigma\": null,\n      \"energy_variance\": null,\n      \"dof\": 2,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"\\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP ccECP on Na\",\n      \"method_as_published\": \"FermiNet [VMC, \\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP ccECP on Na]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.758 55 (Table XI, NaH, column ccECP)\",\n        \"note\": \"J. Chem. Phys. 160, 204109 Table XI (Appendix F), journal text line 1163; same digits in the arXiv text | Hartree, total energy with ccECP on Na (10 core electrons, 2 electrons treated); geometry from CCCBDB as cited (ruling of 2026-11-12); closed-shell singlet; no error bar printed\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+    "sourceRefs": [
+      "main",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16"
+    ],
+    "params": {
+      "formula": "HNa",
+      "name": "NaH",
+      "charge": 0,
+      "N_up": 1,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "ccECP (Annaberdiyev et al.), from PySCF; on Na only, H all-electron",
+      "core_electrons": 10,
+      "geometry": [
+        {
+          "el": "Na",
+          "r": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            0,
+            0,
+            3.566669087504098
+          ]
+        }
+      ],
+      "geometry_source": "CCCBDB Release 22 experimental geometry for NaH (sodium hydride) (cccbdb.nist.gov/expgeom2x.asp, formula NaH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Na (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.8874)"
+    },
+    "old": "-772443797530193601325672403/345271742151733920000000000"
+  },
+  {
+    "id": "Molecule/HLi-R3.01392_q0_s0_none_ccecp",
+    "source": "13e7c16cb8a06d8a55f9213dcb2ee522bed61300",
+    "raw": "{\n  \"model\": \"Molecule\",\n  \"lattice\": \"molecule\",\n  \"n_sites\": 2,\n  \"boundary\": \"O\",\n  \"n_electrons\": 2,\n  \"params\": {\n    \"formula\": \"HLi\",\n    \"name\": \"LiH\",\n    \"charge\": 0,\n    \"N_up\": 1,\n    \"N_dn\": 1,\n    \"basis\": \"none\",\n    \"variant\": \"ccECP (Annaberdiyev et al.), from PySCF; on Li only, H all-electron\",\n    \"core_electrons\": 2,\n    \"geometry\": [\n      {\n        \"el\": \"Li\",\n        \"r\": [\n          0,\n          0,\n          0\n        ]\n      },\n      {\n        \"el\": \"H\",\n        \"r\": [\n          0,\n          0,\n          3.013924196068817\n        ]\n      }\n    ],\n    \"geometry_source\": \"CCCBDB Release 22 experimental geometry for LiH (Lithium Hydride) (cccbdb.nist.gov/expgeom2x.asp, formula LiH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Li (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.5949)\"\n  },\n  \"instance_id\": \"Molecule/HLi-R3.01392_q0_s0_none_ccecp\",\n  \"rows\": [\n    {\n      \"energy\": -0.78819,\n      \"sigma\": null,\n      \"energy_variance\": null,\n      \"dof\": 2,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"\\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP ccECP on Li\",\n      \"method_as_published\": \"FermiNet [VMC, \\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP ccECP on Li]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.788 19 (Table XI, LiH, column ccECP)\",\n        \"note\": \"J. Chem. Phys. 160, 204109 Table XI (Appendix F), journal text line 1156; same digits in the arXiv text | Hartree, total energy with ccECP on Li (2 core electrons, 2 electrons treated); geometry from CCCBDB as cited (ruling of 2026-11-12); closed-shell singlet; no error bar printed\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+    "sourceRefs": [
+      "main",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16"
+    ],
+    "params": {
+      "formula": "HLi",
+      "name": "LiH",
+      "charge": 0,
+      "N_up": 1,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "ccECP (Annaberdiyev et al.), from PySCF; on Li only, H all-electron",
+      "core_electrons": 2,
+      "geometry": [
+        {
+          "el": "Li",
+          "r": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            0,
+            0,
+            3.013924196068817
+          ]
+        }
+      ],
+      "geometry_source": "CCCBDB Release 22 experimental geometry for LiH (Lithium Hydride) (cccbdb.nist.gov/expgeom2x.asp, formula LiH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Li (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.5949)"
+    },
+    "old": "-9953850133745369390490418419/4136067744525979250000000000"
+  },
+  {
+    "id": "Molecule/AlH-R3.11389_q0_s0_none_stu",
+    "source": "96b4da4594ea12dd77b83c8cff0239cf67a0af8b",
+    "raw": "{\n  \"model\": \"Molecule\",\n  \"lattice\": \"molecule\",\n  \"n_sites\": 2,\n  \"boundary\": \"O\",\n  \"n_electrons\": 4,\n  \"params\": {\n    \"formula\": \"AlH\",\n    \"name\": \"AlH\",\n    \"charge\": 0,\n    \"N_up\": 2,\n    \"N_dn\": 2,\n    \"basis\": \"none\",\n    \"variant\": \"Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF; on Al only, H all-electron\",\n    \"core_electrons\": 10,\n    \"geometry\": [\n      {\n        \"el\": \"Al\",\n        \"r\": [\n          0,\n          0,\n          0\n        ]\n      },\n      {\n        \"el\": \"H\",\n        \"r\": [\n          0,\n          0,\n          3.113890708058309\n        ]\n      }\n    ],\n    \"geometry_source\": \"CCCBDB Release 22 experimental geometry for AlH (aluminum monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula AlH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Al (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.6478)\"\n  },\n  \"instance_id\": \"Molecule/AlH-R3.11389_q0_s0_none_stu\",\n  \"rows\": [\n    {\n      \"energy\": -2.5574,\n      \"sigma\": null,\n      \"energy_variance\": null,\n      \"dof\": 4,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"\\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP STU on Al\",\n      \"method_as_published\": \"FermiNet [VMC, \\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP STU on Al]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−2.557 40 (Table XI, AlH, column STU)\",\n        \"note\": \"J. Chem. Phys. 160, 204109 Table XI (Appendix F), journal text line 1165; same digits in the arXiv text | Hartree, total energy with STU on Al (10 core electrons, 4 electrons treated); geometry from CCCBDB as cited (ruling of 2026-11-12); closed-shell singlet; no error bar printed\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+    "sourceRefs": [
+      "main",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16"
+    ],
+    "params": {
+      "formula": "AlH",
+      "name": "AlH",
+      "charge": 0,
+      "N_up": 2,
+      "N_dn": 2,
+      "basis": "none",
+      "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF; on Al only, H all-electron",
+      "core_electrons": 10,
+      "geometry": [
+        {
+          "el": "Al",
+          "r": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            0,
+            0,
+            3.113890708058309
+          ]
+        }
+      ],
+      "geometry_source": "CCCBDB Release 22 experimental geometry for AlH (aluminum monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula AlH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Al (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.6478)"
+    },
+    "old": "-549860736511523593467776286900300238209502436017087969/86288198970948378975361460781094289737444650000000000"
+  },
+  {
+    "id": "Molecule/HLi-R3.01392_q0_s0_none_stu",
+    "source": "7466893fc003c69b2f3be97b1ad8c76c17b7d2cd",
+    "raw": "{\n  \"model\": \"Molecule\",\n  \"lattice\": \"molecule\",\n  \"n_sites\": 2,\n  \"boundary\": \"O\",\n  \"n_electrons\": 2,\n  \"params\": {\n    \"formula\": \"HLi\",\n    \"name\": \"LiH\",\n    \"charge\": 0,\n    \"N_up\": 1,\n    \"N_dn\": 1,\n    \"basis\": \"none\",\n    \"variant\": \"Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF; on Li only, H all-electron\",\n    \"core_electrons\": 2,\n    \"geometry\": [\n      {\n        \"el\": \"Li\",\n        \"r\": [\n          0,\n          0,\n          0\n        ]\n      },\n      {\n        \"el\": \"H\",\n        \"r\": [\n          0,\n          0,\n          3.013924196068817\n        ]\n      }\n    ],\n    \"geometry_source\": \"CCCBDB Release 22 experimental geometry for LiH (Lithium Hydride) (cccbdb.nist.gov/expgeom2x.asp, formula LiH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Li (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.5949)\"\n  },\n  \"instance_id\": \"Molecule/HLi-R3.01392_q0_s0_none_stu\",\n  \"rows\": [\n    {\n      \"energy\": -0.78756,\n      \"sigma\": null,\n      \"energy_variance\": null,\n      \"dof\": 2,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"\\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP STU on Li\",\n      \"method_as_published\": \"FermiNet [VMC, \\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP STU on Li]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.787 56 (Table XI, LiH, column STU)\",\n        \"note\": \"J. Chem. Phys. 160, 204109 Table XI (Appendix F), journal text line 1156; same digits in the arXiv text | Hartree, total energy with STU on Li (2 core electrons, 2 electrons treated); geometry from CCCBDB as cited (ruling of 2026-11-12); closed-shell singlet; no error bar printed\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+    "sourceRefs": [
+      "main",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16"
+    ],
+    "params": {
+      "formula": "HLi",
+      "name": "LiH",
+      "charge": 0,
+      "N_up": 1,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF; on Li only, H all-electron",
+      "core_electrons": 2,
+      "geometry": [
+        {
+          "el": "Li",
+          "r": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            0,
+            0,
+            3.013924196068817
+          ]
+        }
+      ],
+      "geometry_source": "CCCBDB Release 22 experimental geometry for LiH (Lithium Hydride) (cccbdb.nist.gov/expgeom2x.asp, formula LiH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Li (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.5949)"
+    },
+    "old": "-20439509227606732948504815713/8272135489051958500000000000"
+  },
+  {
+    "id": "Molecule/HMg-R3.26866_q0_s1_none_stu",
+    "source": "a50bb11de34059740a6a7db96c6a73e561cd4ef0",
+    "raw": "{\n  \"model\": \"Molecule\",\n  \"lattice\": \"molecule\",\n  \"n_sites\": 2,\n  \"boundary\": \"O\",\n  \"n_electrons\": 3,\n  \"params\": {\n    \"formula\": \"HMg\",\n    \"name\": \"MgH\",\n    \"charge\": 0,\n    \"N_up\": 2,\n    \"N_dn\": 1,\n    \"basis\": \"none\",\n    \"variant\": \"Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF; on Mg only, H all-electron\",\n    \"core_electrons\": 10,\n    \"geometry\": [\n      {\n        \"el\": \"Mg\",\n        \"r\": [\n          0,\n          0,\n          0\n        ]\n      },\n      {\n        \"el\": \"H\",\n        \"r\": [\n          0,\n          0,\n          3.2686592776601873\n        ]\n      }\n    ],\n    \"geometry_source\": \"CCCBDB Release 22 experimental geometry for MgH (magnesium monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula MgH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Mg (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.7297)\"\n  },\n  \"instance_id\": \"Molecule/HMg-R3.26866_q0_s1_none_stu\",\n  \"rows\": [\n    {\n      \"energy\": -1.37381,\n      \"sigma\": null,\n      \"energy_variance\": null,\n      \"dof\": 3,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"\\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP STU on Mg\",\n      \"method_as_published\": \"FermiNet [VMC, \\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP STU on Mg]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−1.373 81 (Table XI, MgH, column STU)\",\n        \"note\": \"J. Chem. Phys. 160, 204109 Table XI (Appendix F), journal text line 1164; same digits in the arXiv text | Hartree, total energy with STU on Mg (10 core electrons, 3 electrons treated); geometry from CCCBDB as cited (ruling of 2026-11-12); spin sector not printed, filed on the 2Σ+ ground state (N_up - N_dn = 1); no error bar printed | reader confidence medium\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+    "sourceRefs": [
+      "main",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16"
+    ],
+    "params": {
+      "formula": "HMg",
+      "name": "MgH",
+      "charge": 0,
+      "N_up": 2,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF; on Mg only, H all-electron",
+      "core_electrons": 10,
+      "geometry": [
+        {
+          "el": "Mg",
+          "r": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            0,
+            0,
+            3.2686592776601873
+          ]
+        }
+      ],
+      "geometry_source": "CCCBDB Release 22 experimental geometry for MgH (magnesium monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula MgH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Mg (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.7297)"
+    },
+    "old": "-512716656465819217623681303375353756269036050390346111/115050931961264505300481947708125719649926200000000000"
+  },
+  {
+    "id": "Molecule/HNa-R3.56667_q0_s0_none_stu",
+    "source": "8df3f24eed007b1dd0446bcd06e99e66b15f3c24",
+    "raw": "{\n  \"model\": \"Molecule\",\n  \"lattice\": \"molecule\",\n  \"n_sites\": 2,\n  \"boundary\": \"O\",\n  \"n_electrons\": 2,\n  \"params\": {\n    \"formula\": \"HNa\",\n    \"name\": \"NaH\",\n    \"charge\": 0,\n    \"N_up\": 1,\n    \"N_dn\": 1,\n    \"basis\": \"none\",\n    \"variant\": \"Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF; on Na only, H all-electron\",\n    \"core_electrons\": 10,\n    \"geometry\": [\n      {\n        \"el\": \"Na\",\n        \"r\": [\n          0,\n          0,\n          0\n        ]\n      },\n      {\n        \"el\": \"H\",\n        \"r\": [\n          0,\n          0,\n          3.566669087504098\n        ]\n      }\n    ],\n    \"geometry_source\": \"CCCBDB Release 22 experimental geometry for NaH (sodium hydride) (cccbdb.nist.gov/expgeom2x.asp, formula NaH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Na (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.8874)\"\n  },\n  \"instance_id\": \"Molecule/HNa-R3.56667_q0_s0_none_stu\",\n  \"rows\": [\n    {\n      \"energy\": -0.75388,\n      \"sigma\": null,\n      \"energy_variance\": null,\n      \"dof\": 2,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"\\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP STU on Na\",\n      \"method_as_published\": \"FermiNet [VMC, \\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP STU on Na]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.753 88 (Table XI, NaH, column STU)\",\n        \"note\": \"J. Chem. Phys. 160, 204109 Table XI (Appendix F), journal text line 1163; same digits in the arXiv text | Hartree, total energy with STU on Na (10 core electrons, 2 electrons treated); geometry from CCCBDB as cited (ruling of 2026-11-12); closed-shell singlet; no error bar printed\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+    "sourceRefs": [
+      "main",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16"
+    ],
+    "params": {
+      "formula": "HNa",
+      "name": "NaH",
+      "charge": 0,
+      "N_up": 1,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF; on Na only, H all-electron",
+      "core_electrons": 10,
+      "geometry": [
+        {
+          "el": "Na",
+          "r": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            0,
+            0,
+            3.566669087504098
+          ]
+        }
+      ],
+      "geometry_source": "CCCBDB Release 22 experimental geometry for NaH (sodium hydride) (cccbdb.nist.gov/expgeom2x.asp, formula NaH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Na (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.8874)"
+    },
+    "old": "-187519786862993882329637947/79412500694898801600000000"
+  }
+]

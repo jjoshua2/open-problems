@@ -1,0 +1,206 @@
+{
+  "checks": [
+    {
+      "id": "Molecule/AlH-R3.11389_q0_s0_none_bfd",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "94fd9d7f66ed403841e6796704302701a5c72f69",
+      "exact": true
+    },
+    {
+      "id": "Molecule/AlH-R3.11389_q0_s0_none_bfd",
+      "ref": "main",
+      "sha": "94fd9d7f66ed403841e6796704302701a5c72f69",
+      "exact": true
+    },
+    {
+      "id": "Molecule/HMg-R3.26866_q0_s1_none_bfd",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "38731cf8259f05388464ee8ce4e285877cc670dc",
+      "exact": true
+    },
+    {
+      "id": "Molecule/HMg-R3.26866_q0_s1_none_bfd",
+      "ref": "main",
+      "sha": "38731cf8259f05388464ee8ce4e285877cc670dc",
+      "exact": true
+    },
+    {
+      "id": "Molecule/HNa-R3.56667_q0_s0_none_bfd",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "dcaaaef05a2eb7020e989c728b67681fab89c0e9",
+      "exact": true
+    },
+    {
+      "id": "Molecule/HNa-R3.56667_q0_s0_none_bfd",
+      "ref": "main",
+      "sha": "dcaaaef05a2eb7020e989c728b67681fab89c0e9",
+      "exact": true
+    },
+    {
+      "id": "Molecule/HLi-R3.01392_q0_s0_none_bfd",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "c68c64c4e1228559ba065d94cf64d75415ba4c9f",
+      "exact": true
+    },
+    {
+      "id": "Molecule/HLi-R3.01392_q0_s0_none_bfd",
+      "ref": "main",
+      "sha": "c68c64c4e1228559ba065d94cf64d75415ba4c9f",
+      "exact": true
+    },
+    {
+      "id": "Molecule/AlH-R3.11389_q0_s0_none_ccecp",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "0560ad130792ee684ef3390633cce8f2522993a8",
+      "exact": true
+    },
+    {
+      "id": "Molecule/AlH-R3.11389_q0_s0_none_ccecp",
+      "ref": "main",
+      "sha": "0560ad130792ee684ef3390633cce8f2522993a8",
+      "exact": true
+    },
+    {
+      "id": "Molecule/HMg-R3.26866_q0_s1_none_ccecp",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "35d27a72be33f1f481a4a18df2b27cab24c01728",
+      "exact": true
+    },
+    {
+      "id": "Molecule/HMg-R3.26866_q0_s1_none_ccecp",
+      "ref": "main",
+      "sha": "35d27a72be33f1f481a4a18df2b27cab24c01728",
+      "exact": true
+    },
+    {
+      "id": "Molecule/HNa-R3.56667_q0_s0_none_ccecp",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "cc993ab36da68cd22014072135764ee8a05e445f",
+      "exact": true
+    },
+    {
+      "id": "Molecule/HNa-R3.56667_q0_s0_none_ccecp",
+      "ref": "main",
+      "sha": "cc993ab36da68cd22014072135764ee8a05e445f",
+      "exact": true
+    },
+    {
+      "id": "Molecule/HLi-R3.01392_q0_s0_none_ccecp",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "13e7c16cb8a06d8a55f9213dcb2ee522bed61300",
+      "exact": true
+    },
+    {
+      "id": "Molecule/HLi-R3.01392_q0_s0_none_ccecp",
+      "ref": "main",
+      "sha": "13e7c16cb8a06d8a55f9213dcb2ee522bed61300",
+      "exact": true
+    },
+    {
+      "id": "Molecule/AlH-R3.11389_q0_s0_none_stu",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "96b4da4594ea12dd77b83c8cff0239cf67a0af8b",
+      "exact": true
+    },
+    {
+      "id": "Molecule/AlH-R3.11389_q0_s0_none_stu",
+      "ref": "main",
+      "sha": "96b4da4594ea12dd77b83c8cff0239cf67a0af8b",
+      "exact": true
+    },
+    {
+      "id": "Molecule/HLi-R3.01392_q0_s0_none_stu",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "7466893fc003c69b2f3be97b1ad8c76c17b7d2cd",
+      "exact": true
+    },
+    {
+      "id": "Molecule/HLi-R3.01392_q0_s0_none_stu",
+      "ref": "main",
+      "sha": "7466893fc003c69b2f3be97b1ad8c76c17b7d2cd",
+      "exact": true
+    },
+    {
+      "id": "Molecule/HMg-R3.26866_q0_s1_none_stu",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "a50bb11de34059740a6a7db96c6a73e561cd4ef0",
+      "exact": true
+    },
+    {
+      "id": "Molecule/HMg-R3.26866_q0_s1_none_stu",
+      "ref": "main",
+      "sha": "a50bb11de34059740a6a7db96c6a73e561cd4ef0",
+      "exact": true
+    },
+    {
+      "id": "Molecule/HNa-R3.56667_q0_s0_none_stu",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "8df3f24eed007b1dd0446bcd06e99e66b15f3c24",
+      "exact": true
+    },
+    {
+      "id": "Molecule/HNa-R3.56667_q0_s0_none_stu",
+      "ref": "main",
+      "sha": "8df3f24eed007b1dd0446bcd06e99e66b15f3c24",
+      "exact": true
+    }
+  ],
+  "p": [
+    {
+      "path": "pyscf/gto/basis/bfd_pp.dat",
+      "ref": "fc9995cad1318409303ba939d230d02196aa8109",
+      "sha": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+      "exact": true
+    },
+    {
+      "path": "pyscf/gto/basis/bfd_pp.dat",
+      "ref": "308370083eae98fb0d3d9286a7fe8e3ecf2cc0ee",
+      "sha": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+      "exact": true
+    },
+    {
+      "path": "pyscf/gto/basis/ccecp-basis/ccECP/ccECP.dat",
+      "ref": "fc9995cad1318409303ba939d230d02196aa8109",
+      "sha": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+      "exact": true
+    },
+    {
+      "path": "pyscf/gto/basis/ccecp-basis/ccECP/ccECP.dat",
+      "ref": "308370083eae98fb0d3d9286a7fe8e3ecf2cc0ee",
+      "sha": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+      "exact": true
+    },
+    {
+      "path": "pyscf/gto/basis/stuttgart_dz.dat",
+      "ref": "fc9995cad1318409303ba939d230d02196aa8109",
+      "sha": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+      "exact": true
+    },
+    {
+      "path": "pyscf/gto/basis/stuttgart_dz.dat",
+      "ref": "308370083eae98fb0d3d9286a7fe8e3ecf2cc0ee",
+      "sha": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+      "exact": true
+    }
+  ],
+  "old": true,
+  "now": true,
+  "active": "6775dbcfbf8f7bfc832b4fc57c59aeb7cecf6c77",
+  "lines": [
+    "Atom/Be_q0_s0_none,-1553/100,-1553/100,-15.53,-15.53,1,ATOM-N3-INVERSE-PAIR-RESERVE,ready; independently audited full continuum fixed species lower; external literature comparisons reported only,Exact atomic full n3 inverse-pair continuum lower improvements,7432,3,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L7432",
+    "Atom/He_q0_s0_none,-72593116857504900905025819/25000000000000000000000000,-72593116857504900905025819/25000000000000000000000000,-2.903724674300196,-2.903724674300196,1,ATOM-HE-ANGULAR-LAPLACE-TEMPLE,\"ready, exact independent replay; historical stronger bound not reproduced\",Helium angular-tail refinement and positive Laplace spectral gap (2026-12-25 UTC),5857,5,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L5857",
+    "Atom/Li_q0_s1_none,-799/100,-799/100,-7.99,-7.99,1,ATOM-N3-INVERSE-PAIR-RESERVE,ready; independently audited full continuum fixed species lower; external literature comparisons reported only,Exact atomic full n3 inverse-pair continuum lower improvements,7437,4,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L7437",
+    "Molecule/AlH-R3.11389_q0_s0_none_bfd,-187885365755215843517368922312221742165302749339236623/115050931961264505300481947708125719649926200000000000,-187885365755215843517368922312221742165302749339236623/28762732990316126325120486927031429912481550000000000,-1.6330625276331818,-6.532250110532727,4,MOLECULE-ECP-DIRECT-CONVEX,\"ready, original stronger floor; pinned scalar semilocal ECP\",Direct full-projector scalar ECP hydride improvements (2026-12-25 UTC),5366,2,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L5366",
+    "Molecule/AlH-R3.11389_q0_s0_none_ccecp,-10899277073380096357646009298411666608179258046122068649/5771203505948835725343094458007603666763865600000000000,-10899277073380096357646009298411666608179258046122068649/1442800876487208931335773614501900916690966400000000000,-1.8885622491297265,-7.554248996518906,4,MOLECULE-ECP-DIRECT-CONVEX,\"ready, original stronger floor; pinned scalar semilocal ECP\",Direct full-projector scalar ECP hydride improvements (2026-12-25 UTC),5367,2,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L5367",
+    "Molecule/AlH-R3.11389_q0_s0_none_stu,-549860736511523593467776286900300238209502436017087969/345152795883793515901445843124377158949778600000000000,-549860736511523593467776286900300238209502436017087969/86288198970948378975361460781094289737444650000000000,-1.5930936763920969,-6.3723747055683875,4,MOLECULE-ECP-DIRECT-CONVEX,\"ready, original stronger floor; pinned scalar semilocal ECP\",Direct full-projector scalar ECP hydride improvements (2026-12-25 UTC),5368,2,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L5368",
+    "Molecule/HLi-R3.01392_q0_s0_none_bfd,-10151752308098297737355936169/8272135489051958500000000000,-10151752308098297737355936169/4136067744525979250000000000,-1.2272226828893196,-2.454445365778639,2,MOLECULE-ECP-DIRECT-CONVEX,\"ready, original stronger floor; pinned scalar semilocal ECP\",Direct full-projector scalar ECP hydride improvements (2026-12-25 UTC),5399,2,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L5399",
+    "Molecule/HLi-R3.01392_q0_s0_none_ccecp,-9953850133745369390490418419/8272135489051958500000000000,-9953850133745369390490418419/4136067744525979250000000000,-1.2032987306505234,-2.406597461301047,2,MOLECULE-ECP-DIRECT-CONVEX,\"ready, original stronger floor; pinned scalar semilocal ECP\",Direct full-projector scalar ECP hydride improvements (2026-12-25 UTC),5400,2,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L5400",
+    "Molecule/HLi-R3.01392_q0_s0_none_stu,-20439509227606732948504815713/16544270978103917000000000000,-20439509227606732948504815713/8272135489051958500000000000,-1.2354433298788505,-2.470886659757701,2,MOLECULE-ECP-DIRECT-CONVEX,\"ready, original stronger floor; pinned scalar semilocal ECP\",Direct full-projector scalar ECP hydride improvements (2026-12-25 UTC),5401,2,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L5401",
+    "Molecule/HMg-R3.26866_q0_s1_none_bfd,-1539476977581224651176611684611931143377218735456221473/1035458387651380547704337529373131476849335800000000000,-1539476977581224651176611684611931143377218735456221473/345152795883793515901445843124377158949778600000000000,-1.4867589040183984,-4.460276712055196,3,MOLECULE-ECP-DIRECT-CONVEX,\"ready, original stronger floor; pinned scalar semilocal ECP\",Direct full-projector scalar ECP hydride improvements (2026-12-25 UTC),5402,2,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L5402",
+    "Molecule/HMg-R3.26866_q0_s1_none_ccecp,-14899176895948985858669882338811101434383284274273/6717784957128586864929603966287313625600000000000,-44697530687846957576009647016433304303149852822819/6717784957128586864929603966287313625600000000000,-2.217870472340545,-6.653611417021634,3,MOLECULE-ECP-DIRECT-CONVEX,\"ready, original stronger floor; pinned scalar semilocal ECP\",Direct full-projector scalar ECP hydride improvements (2026-12-25 UTC),5403,2,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L5403",
+    "Molecule/HMg-R3.26866_q0_s1_none_stu,-512716656465819217623681303375353756269036050390346111/345152795883793515901445843124377158949778600000000000,-512716656465819217623681303375353756269036050390346111/115050931961264505300481947708125719649926200000000000,-1.485477338095912,-4.456432014287736,3,MOLECULE-ECP-DIRECT-CONVEX,\"ready, original stronger floor; pinned scalar semilocal ECP\",Direct full-projector scalar ECP hydride improvements (2026-12-25 UTC),5404,2,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L5404",
+    "Molecule/HNa-R3.56667_q0_s0_none_bfd,-17791218421080931113192451843/15882500138979760320000000000,-17791218421080931113192451843/7941250069489880160000000000,-1.1201774446969266,-2.240354889393853,2,MOLECULE-ECP-DIRECT-CONVEX,\"ready, original stronger floor; pinned scalar semilocal ECP\",Direct full-projector scalar ECP hydride improvements (2026-12-25 UTC),5405,2,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L5405",
+    "Molecule/HNa-R3.56667_q0_s0_none_ccecp,-772443797530193601325672403/690543484303467840000000000,-772443797530193601325672403/345271742151733920000000000,-1.1186026877211597,-2.2372053754423193,2,MOLECULE-ECP-DIRECT-CONVEX,\"ready, original stronger floor; pinned scalar semilocal ECP\",Direct full-projector scalar ECP hydride improvements (2026-12-25 UTC),5406,2,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L5406",
+    "Molecule/HNa-R3.56667_q0_s0_none_stu,-187519786862993882329637947/158825001389797603200000000,-187519786862993882329637947/79412500694898801600000000,-1.180669197054007,-2.361338394108014,2,MOLECULE-ECP-DIRECT-CONVEX,\"ready, original stronger floor; pinned scalar semilocal ECP\",Direct full-projector scalar ECP hydride improvements (2026-12-25 UTC),5407,2,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L5407"
+  ]
+}

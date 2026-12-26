@@ -1,0 +1,14 @@
+{
+  "status": "author exact pending independent peer",
+  "scope": "same operator 12 existing scalar ECP hydride lower improvements",
+  "selection": "60ccf770824b973b45c7668a8920866960f9bfda",
+  "files": {
+    "README.md": "b10b440066ffa3f2625ca5a1c747101cc237cf78",
+    "verify.js": "27c360fa23b1c2f0b814eff37a0cbee6cc770531",
+    "rows.json": "82878c3522c49bdaa5b1c8e76df2b672312abdf3",
+    "inputs.json": "393378f32525241105ac645af877a0da417d6785",
+    "sources.json": "5764e4337c3047183484cd14012de7d726995857",
+    "inherited-certificates.json": "ed46dbd34eb2a0b81d39fae6f802397469c21d60",
+    "dependencies.json": "01fd29ee02e38f2fbf473fd73857643a164a247f"
+  }
+}
