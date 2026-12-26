@@ -108,16 +108,9 @@
   "packed": "s10_0.2",
   "asset": "J1J2-square_100_O_0.2-sized.h5",
   "sha256": "ba4e29564cfa3b8eb37edc883249ff58c72bdb8d686c4da83b694829f368e4f0",
-  "branches": [
-   "submit-j1j2-100-O-0.2-su2-dmrg-named-20261224"
-  ],
-  "metadata": "submissions/J1J2/square_100_O_0.2/2026-12-24_jjoshua2_su2-dmrg/metadata.yaml",
-  "files": {
-   "submissions/J1J2/square_100_O_0.2/2026-12-24_jjoshua2_su2-dmrg/metadata.yaml": "updates/10_0.2/metadata.yaml",
-   "submissions/J1J2/square_100_O_0.2/2026-12-24_jjoshua2_su2-dmrg/README.md": "updates/10_0.2/README.md",
-   "submissions/J1J2/square_100_O_0.2/2026-12-24_jjoshua2_su2-dmrg/log.txt": "updates/10_0.2/log.txt"
-  },
+  "branch": "submit-j1j2-100-O-0.2-su2-dmrg-sized-20261226",
+  "metadata": "submissions/J1J2/square_100_O_0.2/2026-12-26_jjoshua2_su2-dmrg/metadata.yaml",
   "title": "J1J2/square_100_O_0.2: spin-symmetric DMRG, up to 900 multiplets",
-  "body": "**Instance:** J1J2/square_100_O_0.2\n**System:** Spin-symmetric DMRG (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nA matrix product state that keeps up to 900 spin multiplets per bond gives -0.5653784881 per site (S.S). The best listed value is -0.5651904701 (DMRG, yiannosste), so this is 1.88e-4 lower. Our own `mps-score` (v1.14.3, seed 1) contracts the file to the stated energy and qualifies it. The status is `warn` because the sampling cross-check is skipped at this size.\n\nIt replaces the state this entry opened with (-0.5653534217), 2.5e-5 higher.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] MPS file, so `logpsi-check` is not needed.\n- [x] It replaces our own earlier state for this instance, on the same pull request.\n"
+  "body": "**Instance:** J1J2/square_100_O_0.2\n**System:** Spin-symmetric DMRG (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nA matrix product state that keeps up to 900 spin multiplets per bond gives -0.5653784881 per site (S.S). The best listed value is -0.5651904701 (DMRG, yiannosste), so this is 1.88e-4 lower. Our own `mps-score` (v1.14.3, seed 1) contracts the file to the stated energy and qualifies it. The status is `warn` because the sampling cross-check is skipped at this size.\n\nIt improves on our earlier entry for this instance, #474 (-0.5653534217, the same method with 800 multiplets), by 2.5e-5 per site.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] MPS file, so `logpsi-check` is not needed.\n- [x] It improves on our own entry #474. That one is not merged, so there is no old folder to remove here.\n"
  }
 }
