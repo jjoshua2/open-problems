@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "author": "550907c0960ea9408a9e4b61327858b9badc5dea",
+  "files": {
+    "alternate.js": "43ee9d061e19e4e395dbba497a7ba5b9eb4ee8d7",
+    "alternate.json": "12f0289203e8b4a39cb59bf17107e09910650634",
+    "source-rechecked.json": "299379d51b0abecc492ee6bde73ac5a9a9e63496",
+    "author-replay.json": "2e79972b18659eeebb62e920ce14d6e4d08431e6",
+    "AUDIT.md": "30d27384531fc36d20d9edb07dd1cce3b282f07d"
+  }
+}

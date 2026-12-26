@@ -1,0 +1,11 @@
+{
+  "title": "Actual Bose finite literal m=2 bond coherence pressure",
+  "files": {
+    "verify.js": "25ea0215567032dcfdbb030a9127fff1f2f300c4",
+    "input.json": "1b3cd295922ee0ef8e3be29c9f9a980d09332902",
+    "expected.json": "dda8e953dfd87df4e9bec0539a52dad532b059eb",
+    "source.json": "4cce0e210a59b853ac629631acd9bb2894572f09",
+    "replay.json": "b81d42b2d52f5b1faee1759252d835fbccbbba3d",
+    "README.md": "842d2c076491bfbe97811958799e3380b5a6f6dc"
+  }
+}

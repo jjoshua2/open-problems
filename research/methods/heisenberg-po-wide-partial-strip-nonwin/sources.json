@@ -1,0 +1,83 @@
+{
+  "prior": "82e23c39aa8e45d40dbbc35f243675ee7ccbb8f9",
+  "official": [
+    {
+      "path": "data/Heisenberg/rectangular-8x16_128_PO.json",
+      "W": 8,
+      "M": 16,
+      "sha": "a7a9595503bb014945d1493e621daabd11c4ac6a",
+      "sourceMetadata": "{\n  \"model\": \"Heisenberg\",\n  \"lattice\": \"rectangular-8x16\",\n  \"n_sites\": 128,\n  \"boundary\": \"PO\",\n  \"params\": {},\n  \"instance_id\": \"Heisenberg/rectangular-8x16_128_PO\",\n  \"rows\": ["
+    },
+    {
+      "path": "data/Heisenberg/rectangular-10x20_200_PO.json",
+      "W": 10,
+      "M": 20,
+      "sha": "dca317115ca47729ad2d98c86965e41ede9622b7",
+      "sourceMetadata": "{\n  \"model\": \"Heisenberg\",\n  \"lattice\": \"rectangular-10x20\",\n  \"n_sites\": 200,\n  \"boundary\": \"PO\",\n  \"params\": {},\n  \"instance_id\": \"Heisenberg/rectangular-10x20_200_PO\",\n  \"rows\": ["
+    },
+    {
+      "path": "data/Heisenberg/rectangular-12x24_288_PO.json",
+      "W": 12,
+      "M": 24,
+      "sha": "935abc254c2342ddcbc2cee109d07c19b1d2f091",
+      "sourceMetadata": "{\n  \"model\": \"Heisenberg\",\n  \"lattice\": \"rectangular-12x24\",\n  \"n_sites\": 288,\n  \"boundary\": \"PO\",\n  \"params\": {},\n  \"instance_id\": \"Heisenberg/rectangular-12x24_288_PO\",\n  \"rows\": ["
+    },
+    {
+      "path": "data/Heisenberg/rectangular-14x28_392_PO.json",
+      "W": 14,
+      "M": 28,
+      "sha": "4d554a66eb1dd7cc66442e3a5b3a965c82e232be",
+      "sourceMetadata": "{\n  \"model\": \"Heisenberg\",\n  \"lattice\": \"rectangular-14x28\",\n  \"n_sites\": 392,\n  \"boundary\": \"PO\",\n  \"params\": {},\n  \"instance_id\": \"Heisenberg/rectangular-14x28_392_PO\",\n  \"rows\": ["
+    },
+    {
+      "path": "data/Heisenberg/rectangular-16x32_512_PO.json",
+      "W": 16,
+      "M": 32,
+      "sha": "2d0268b06efda453fd2910f73cfa462cc9fad69e",
+      "sourceMetadata": "{\n  \"model\": \"Heisenberg\",\n  \"lattice\": \"rectangular-16x32\",\n  \"n_sites\": 512,\n  \"boundary\": \"PO\",\n  \"params\": {},\n  \"instance_id\": \"Heisenberg/rectangular-16x32_512_PO\",\n  \"rows\": ["
+    },
+    {
+      "path": "data/Heisenberg/rectangular-18x36_648_PO.json",
+      "W": 18,
+      "M": 36,
+      "sha": "6adbce47a6c71b9ecf684b88ac01dfbf221e4c83",
+      "sourceMetadata": "{\n  \"model\": \"Heisenberg\",\n  \"lattice\": \"rectangular-18x36\",\n  \"n_sites\": 648,\n  \"boundary\": \"PO\",\n  \"params\": {},\n  \"instance_id\": \"Heisenberg/rectangular-18x36_648_PO\",\n  \"rows\": ["
+    },
+    {
+      "path": "data/Heisenberg/rectangular-20x40_800_PO.json",
+      "W": 20,
+      "M": 40,
+      "sha": "43a650ba51be77f1da2f2659385232823b5f31a6",
+      "sourceMetadata": "{\n  \"model\": \"Heisenberg\",\n  \"lattice\": \"rectangular-20x40\",\n  \"n_sites\": 800,\n  \"boundary\": \"PO\",\n  \"params\": {},\n  \"instance_id\": \"Heisenberg/rectangular-20x40_800_PO\",\n  \"rows\": ["
+    },
+    {
+      "path": "data/Heisenberg/rectangular-24x48_1152_PO.json",
+      "W": 24,
+      "M": 48,
+      "sha": "7ca146f0dcb4ff495faf4b3b2c338b614c8dac75",
+      "sourceMetadata": "{\n  \"model\": \"Heisenberg\",\n  \"lattice\": \"rectangular-24x48\",\n  \"n_sites\": 1152,\n  \"boundary\": \"PO\",\n  \"params\": {},\n  \"instance_id\": \"Heisenberg/rectangular-24x48_1152_PO\",\n  \"rows\": ["
+    },
+    {
+      "path": "data/Heisenberg/rectangular-32x64_2048_PO.json",
+      "W": 32,
+      "M": 64,
+      "sha": "7cd90c78a85b6738f7155a14992e715667b1bf0a",
+      "sourceMetadata": "{\n  \"model\": \"Heisenberg\",\n  \"lattice\": \"rectangular-32x64\",\n  \"n_sites\": 2048,\n  \"boundary\": \"PO\",\n  \"params\": {},\n  \"instance_id\": \"Heisenberg/rectangular-32x64_2048_PO\",\n  \"rows\": ["
+    },
+    {
+      "path": "data/Heisenberg/rectangular-48x96_4608_PO.json",
+      "W": 48,
+      "M": 96,
+      "sha": "2b441662f2be69ba71cb82fe5601cb6c85780c22",
+      "sourceMetadata": "{\n  \"model\": \"Heisenberg\",\n  \"lattice\": \"rectangular-48x96\",\n  \"n_sites\": 4608,\n  \"boundary\": \"PO\",\n  \"params\": {},\n  \"instance_id\": \"Heisenberg/rectangular-48x96_4608_PO\",\n  \"rows\": ["
+    },
+    {
+      "path": "data/Heisenberg/rectangular-64x128_8192_PO.json",
+      "W": 64,
+      "M": 128,
+      "sha": "7fab44ea0992021781306a0008776eebc4d7134f",
+      "sourceMetadata": "{\n  \"model\": \"Heisenberg\",\n  \"lattice\": \"rectangular-64x128\",\n  \"n_sites\": 8192,\n  \"boundary\": \"PO\",\n  \"params\": {},\n  \"instance_id\": \"Heisenberg/rectangular-64x128_8192_PO\",\n  \"rows\": ["
+    }
+  ],
+  "activeCSV": "85e928f2221697fc880514e8dc095681cbc8b9e2"
+}
