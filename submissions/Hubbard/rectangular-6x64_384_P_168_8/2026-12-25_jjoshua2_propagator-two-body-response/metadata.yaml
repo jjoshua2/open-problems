@@ -2,7 +2,7 @@ system: "Propagator backflow with two-body response (Claude Code)"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
-ai_model: "FILL IN"
+ai_model: "Claude"
 harness: "Claude Code"
 instance: "Hubbard/rectangular-6x64_384_P_168_8"
 energy_per_site: -0.757965
