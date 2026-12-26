@@ -1,0 +1,31 @@
+{
+  "official": [
+    {
+      "sha": "6f0f8a5aefd1d48ae2565491f455cd3354c4127a",
+      "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/8f93cdc52874c5da118c520485f6ce9b5d2eda16/tdl/TFIsing/square_inf_3.04438.json"
+    },
+    {
+      "sha": "6f0f8a5aefd1d48ae2565491f455cd3354c4127a",
+      "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/tdl/TFIsing/square_inf_3.04438.json"
+    }
+  ],
+  "comparator": {
+    "ref": "f6d61b222ee995640f7eb0973b51d7384b62b1c0",
+    "sha": "c6833a9bbbe98d4ddfe08299891805bb2b671776",
+    "lines": [
+      "## Actual square TFIsing TDL benchmark at fixed h=3.04438",
+      "Independently audited enlarged 4×5 local lower: **[−3.2532052407, −3.2297209552]** per site, same actual source and upper. Exact lower −390384628882103/120000000000000, gain .00283966174857/site. Weighted single-X and translated-zero oriented 2-/4-Z diagonal support groups exactly recover both physical NN orientations and h, 132096 compressed positive vector orbit coefficients expanded to all 1,048,576 exact integer Collatz rows. D2/global flip only compresses witness, rounding may break operator symmetry and no symmetry reduction of final proof. Independent alternate full-row/geometry audit passed. Uniform weighted 4×5 nonwin, numerical optimization not a certificate. Prior lower retained historically; nominal D3 −3.234260711 still stronger than upper, no phase, exact critical-field or official acceptance claim. [Proof and independent audit](research/certified-tfising-critical-tdl-lower45)."
+    ]
+  },
+  "priorAudit": "cb22417b8260d4dfd2ed1caff50069ba19ebbca2",
+  "claims": [
+    {
+      "name": "Q-19-ising.md",
+      "sha": "fc6b9429e8b442f2ca47f34b425ecf105d412738"
+    },
+    {
+      "name": "X-ising-parity-gap.md",
+      "sha": "8d5cb15dee433e3f768f21dcab65a6e8497d6774"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "affine-split-obstruction-v1",
+  "scope": "method-only actual TFIsing TDL; no energy or phase",
+  "authorFiles": {
+    "README.md": "b30a3850c39a53b684969349c1ad1cd81b5a4270",
+    "verify.js": "f99601c84cb1e20f810b14913bf1020cb5b9c660",
+    "rows.json": "54fe6cc8535b44398549f1da5d880b4e43ac1cc2",
+    "source.json": "6f0f8a5aefd1d48ae2565491f455cd3354c4127a",
+    "source_receipt.json": "4316b9ced1a3608d37fa2b558ec01dab9033767f"
+  }
+}
