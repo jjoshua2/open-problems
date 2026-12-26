@@ -1,0 +1,442 @@
+{
+  "model": "tV",
+  "lattice": "chain",
+  "n_sites": 32,
+  "boundary": "P",
+  "params": {
+    "Nf": 16,
+    "V": 2
+  },
+  "instance_id": "tV/chain_32_P_16_2",
+  "rows": [
+    {
+      "energy": -12.32869972364372,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 16,
+      "einf": 15.48387096774194,
+      "v_score": null,
+      "method": "ED",
+      "ansatz": null,
+      "method_detail": "",
+      "method_as_published": "Exact diagonalization",
+      "family": "other",
+      "bound_type": "exact",
+      "bound_type_reason": "exact diagonalization|ex",
+      "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/chain_32_P_16_2/ed_lattice_symmetries.sh) (vendor/varbench/tV/chain_32_P_16_2.md:3 prints this number with the label 'Exact diagonalization' and this script; the stored number is Dian Wu's VarBench upload of a QuSpin Lanczos run, b9c67ed, 2023-02-01)",
+      "source": "varbench@2024-10-22",
+      "provenance": "imported",
+      "baseline": true,
+      "corrections": [
+        {
+          "field": "reference",
+          "to": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/chain_32_P_16_2/ed_lattice_symmetries.sh) (vendor/varbench/tV/chain_32_P_16_2.md:3 prints this number with the label 'Exact diagonalization' and this script; the stored number is Dian Wu's VarBench upload of a QuSpin Lanczos run, b9c67ed, 2023-02-01)",
+          "reported_as": "vendor/varbench/tV/chain_32_P_16_2.md:3: the 'Exact diagonalization' row",
+          "location": "vendor/varbench/tV/chain_32_P_16_2.md:3; VarBench history b9c67ed (2023-02-01, Dian Wu, 'Add ED for 1D t-V')",
+          "version_read": "checks/exact-recompute-2026-09/results/tV__chain_32_P_16_2.json; VarBench git history (qmbl-runs/qmbl-verify-2026-09-29/varbench-history, git log -S / git show), read 2026-10-02",
+          "conversion": "none (citation)",
+          "checked_on": "2026-10-02",
+          "reason": "The linked ed_lattice_symmetries.sh fixes every lattice-symmetries sector to 0 (nk2ls.py line 214, translation and reflection in 1D), and the stored number predates the link (a QuSpin Lanczos run whose script is not in varbench/methods; VB4). No paper the reader found prints it. The row cites the VarBench dataset line (vendor/varbench/tV/chain_32_P_16_2.md:3) beside the link; the number keeps its digits. The row is the instance's only exact reference. Ruling E5 (2026-10-02, reworded 2026-11-26): an exact row cites the printing paper beside the link; the link stays and no row is flagged.",
+          "source_entry": "VB4-tfising-tv#33 (qmbl-verify 2026-09-29, ambiguous); ruling E5, 2026-10-02",
+          "from": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/chain_32_P_16_2/ed_lattice_symmetries.sh)"
+        },
+        {
+          "field": "reference",
+          "edit": [
+            "(QMBL's exact diagonalization of the full N_f = 16 space, 601080390 states, reproduces this number to 2.1e-13 relative: checks/exact-recompute-2026-09/results/tV__chain_32_P_16_2.json; the stored number is",
+            "(vendor/varbench/tV/chain_32_P_16_2.md:3 prints this number with the label 'Exact diagonalization' and this script; the stored number is"
+          ],
+          "reported_as": "none (text field)",
+          "location": "vendor/varbench/tV/chain_32_P_16_2.md:3 '| -12.32869972364372 | ... | Exact diagonalization | [code] ed_lattice_symmetries.sh'; script args '--V 2 --Nf 16 --boundary peri --L 32'",
+          "version_read": "printed evidence as cited by the retro-qmbl-evidence-2026-11-26 classifier (diag-misc-2)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The stored text cites a QMBL computation as evidence (RULES.md 5, 8). Rewritten to cite the printed number, equation or source file instead. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26/diag-misc-2 (keep-reword)",
+          "from": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/chain_32_P_16_2/ed_lattice_symmetries.sh) (QMBL's exact diagonalization of the full N_f = 16 space, 601080390 states, reproduces this number to 2.1e-13 relative: checks/exact-recompute-2026-09/results/tV__chain_32_P_16_2.json; the stored number is Dian Wu's VarBench upload of a QuSpin Lanczos run, b9c67ed, 2023-02-01)",
+          "to": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/chain_32_P_16_2/ed_lattice_symmetries.sh) (vendor/varbench/tV/chain_32_P_16_2.md:3 prints this number with the label 'Exact diagonalization' and this script; the stored number is Dian Wu's VarBench upload of a QuSpin Lanczos run, b9c67ed, 2023-02-01)"
+        },
+        {
+          "field": "corrections.0.to",
+          "edit": [
+            "(QMBL's exact diagonalization of the full N_f = 16 space, 601080390 states, reproduces this number to 2.1e-13 relative: checks/exact-recompute-2026-09/results/tV__chain_32_P_16_2.json; the stored number is",
+            "(vendor/varbench/tV/chain_32_P_16_2.md:3 prints this number with the label 'Exact diagonalization' and this script; the stored number is"
+          ],
+          "reported_as": "none (text field)",
+          "location": "vendor/varbench/tV/chain_32_P_16_2.md:3 '| -12.32869972364372 | ... | Exact diagonalization | [code] ed_lattice_symmetries.sh'; script args '--V 2 --Nf 16 --boundary peri --L 32'",
+          "version_read": "printed evidence as cited by the retro-qmbl-evidence-2026-11-26 classifier (diag-misc-2)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The stored text cites a QMBL computation as evidence (RULES.md 5, 8). Rewritten to cite the printed number, equation or source file instead. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26/diag-misc-2 (keep-reword)",
+          "from": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/chain_32_P_16_2/ed_lattice_symmetries.sh) (QMBL's exact diagonalization of the full N_f = 16 space, 601080390 states, reproduces this number to 2.1e-13 relative: checks/exact-recompute-2026-09/results/tV__chain_32_P_16_2.json; the stored number is Dian Wu's VarBench upload of a QuSpin Lanczos run, b9c67ed, 2023-02-01)",
+          "to": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/chain_32_P_16_2/ed_lattice_symmetries.sh) (vendor/varbench/tV/chain_32_P_16_2.md:3 prints this number with the label 'Exact diagonalization' and this script; the stored number is Dian Wu's VarBench upload of a QuSpin Lanczos run, b9c67ed, 2023-02-01)"
+        },
+        {
+          "field": "corrections.0.reported_as",
+          "edit": [
+            "checks/exact-recompute-2026-09/results/tV__chain_32_P_16_2.json: E -12.328699723641177, residual 1.87e-10, sector 'N_f = 16, no spatial symmetry'",
+            "vendor/varbench/tV/chain_32_P_16_2.md:3: the 'Exact diagonalization' row"
+          ],
+          "reported_as": "none (text field)",
+          "location": "vendor/varbench/tV/chain_32_P_16_2.md:3 '| -12.32869972364372 | ... | Exact diagonalization | [code] ed_lattice_symmetries.sh'; script args '--V 2 --Nf 16 --boundary peri --L 32'",
+          "version_read": "printed evidence as cited by the retro-qmbl-evidence-2026-11-26 classifier (diag-misc-2)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The stored text cites a QMBL computation as evidence (RULES.md 5, 8). Rewritten to cite the printed number, equation or source file instead. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26/diag-misc-2 (keep-reword)",
+          "from": "checks/exact-recompute-2026-09/results/tV__chain_32_P_16_2.json: E -12.328699723641177, residual 1.87e-10, sector 'N_f = 16, no spatial symmetry'",
+          "to": "vendor/varbench/tV/chain_32_P_16_2.md:3: the 'Exact diagonalization' row"
+        },
+        {
+          "field": "corrections.0.location",
+          "edit": [
+            "checks/exact-recompute-2026-09/results/tV__chain_32_P_16_2.json (ed_full.py, the qmbl-verify pass of 2026-09-17); VarBench history",
+            "vendor/varbench/tV/chain_32_P_16_2.md:3; VarBench history"
+          ],
+          "reported_as": "none (text field)",
+          "location": "vendor/varbench/tV/chain_32_P_16_2.md:3 '| -12.32869972364372 | ... | Exact diagonalization | [code] ed_lattice_symmetries.sh'; script args '--V 2 --Nf 16 --boundary peri --L 32'",
+          "version_read": "printed evidence as cited by the retro-qmbl-evidence-2026-11-26 classifier (diag-misc-2)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The stored text cites a QMBL computation as evidence (RULES.md 5, 8). Rewritten to cite the printed number, equation or source file instead. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26/diag-misc-2 (keep-reword)",
+          "from": "checks/exact-recompute-2026-09/results/tV__chain_32_P_16_2.json (ed_full.py, the qmbl-verify pass of 2026-09-17); VarBench history b9c67ed (2023-02-01, Dian Wu, 'Add ED for 1D t-V')",
+          "to": "vendor/varbench/tV/chain_32_P_16_2.md:3; VarBench history b9c67ed (2023-02-01, Dian Wu, 'Add ED for 1D t-V')"
+        },
+        {
+          "field": "corrections.0.reason",
+          "edit": [
+            "QMBL's exact diagonalization of the full space, no spatial symmetry, reproduces it (translation expectation ~0, the K = +-pi/2 doublet the reader expected); the files are copied into checks/exact-recompute-2026-09/ with this commit. The row cites that reproduction beside the link; the number keeps its digits.",
+            "The row cites the VarBench dataset line (vendor/varbench/tV/chain_32_P_16_2.md:3) beside the link; the number keeps its digits."
+          ],
+          "reported_as": "none (text field)",
+          "location": "vendor/varbench/tV/chain_32_P_16_2.md:3 '| -12.32869972364372 | ... | Exact diagonalization | [code] ed_lattice_symmetries.sh'; script args '--V 2 --Nf 16 --boundary peri --L 32'",
+          "version_read": "printed evidence as cited by the retro-qmbl-evidence-2026-11-26 classifier (diag-misc-2)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The stored text cites a QMBL computation as evidence (RULES.md 5, 8). Rewritten to cite the printed number, equation or source file instead. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26/diag-misc-2 (keep-reword)",
+          "from": "The linked ed_lattice_symmetries.sh fixes every lattice-symmetries sector to 0 (nk2ls.py line 214, translation and reflection in 1D), and the stored number predates the link (a QuSpin Lanczos run whose script is not in varbench/methods; VB4). No paper the reader found prints it. QMBL's exact diagonalization of the full space, no spatial symmetry, reproduces it (translation expectation ~0, the K = +-pi/2 doublet the reader expected); the files are copied into checks/exact-recompute-2026-09/ with this commit. The row cites that reproduction beside the link; the number keeps its digits. The row is the instance's only exact reference. Ruling E5 (2026-10-02): an exact row cites the printing paper or QMBL's reproduction beside the link; the link stays and no row is flagged.",
+          "to": "The linked ed_lattice_symmetries.sh fixes every lattice-symmetries sector to 0 (nk2ls.py line 214, translation and reflection in 1D), and the stored number predates the link (a QuSpin Lanczos run whose script is not in varbench/methods; VB4). No paper the reader found prints it. The row cites the VarBench dataset line (vendor/varbench/tV/chain_32_P_16_2.md:3) beside the link; the number keeps its digits. The row is the instance's only exact reference. Ruling E5 (2026-10-02): an exact row cites the printing paper or QMBL's reproduction beside the link; the link stays and no row is flagged."
+        },
+        {
+          "field": "corrections.0.reason",
+          "edit": [
+            "Ruling E5 (2026-10-02): an exact row cites the printing paper or QMBL's reproduction beside the link; the link stays and no row is flagged.",
+            "Ruling E5 (2026-10-02, reworded 2026-11-26): an exact row cites the printing paper beside the link; the link stays and no row is flagged."
+          ],
+          "reported_as": "none (text field)",
+          "location": "vendor/varbench/tV/chain_32_P_16_2.md:3 '| -12.32869972364372 | ... | Exact diagonalization | [code] ed_lattice_symmetries.sh'; script args '--V 2 --Nf 16 --boundary peri --L 32'",
+          "version_read": "printed evidence as cited by the retro-qmbl-evidence-2026-11-26 classifier (diag-misc-2)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The stored text cites a QMBL computation as evidence (RULES.md 5, 8). Rewritten to cite the printed number, equation or source file instead. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26/diag-misc-2 (keep-reword)",
+          "from": "The linked ed_lattice_symmetries.sh fixes every lattice-symmetries sector to 0 (nk2ls.py line 214, translation and reflection in 1D), and the stored number predates the link (a QuSpin Lanczos run whose script is not in varbench/methods; VB4). No paper the reader found prints it. The row cites the VarBench dataset line (vendor/varbench/tV/chain_32_P_16_2.md:3) beside the link; the number keeps its digits. The row is the instance's only exact reference. Ruling E5 (2026-10-02): an exact row cites the printing paper or QMBL's reproduction beside the link; the link stays and no row is flagged.",
+          "to": "The linked ed_lattice_symmetries.sh fixes every lattice-symmetries sector to 0 (nk2ls.py line 214, translation and reflection in 1D), and the stored number predates the link (a QuSpin Lanczos run whose script is not in varbench/methods; VB4). No paper the reader found prints it. The row cites the VarBench dataset line (vendor/varbench/tV/chain_32_P_16_2.md:3) beside the link; the number keeps its digits. The row is the instance's only exact reference. Ruling E5 (2026-10-02, reworded 2026-11-26): an exact row cites the printing paper beside the link; the link stays and no row is flagged."
+        },
+        {
+          "field": "verified.method",
+          "edit": [
+            "prior recomputation: E2 ed_full.py, output qmbl-runs/qmbl-verify/out/E2-exact-remote/results/tV__chain_32_P_16_2.json (evidence cited by the plan: qmbl-verify/out/E2-exact-remote (verified))",
+            "VarBench dataset line and linked script read against the stored value"
+          ],
+          "reported_as": "none (text field)",
+          "location": "vendor/varbench/tV/chain_32_P_16_2.md:3 '| -12.32869972364372 | ... | Exact diagonalization | [code] ed_lattice_symmetries.sh'; script args '--V 2 --Nf 16 --boundary peri --L 32'",
+          "version_read": "printed evidence as cited by the retro-qmbl-evidence-2026-11-26 classifier (diag-misc-2)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The stored text cites a QMBL computation as evidence (RULES.md 5, 8). Rewritten to cite the printed number, equation or source file instead. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26/diag-misc-2 (keep-reword)",
+          "from": "prior recomputation: E2 ed_full.py, output qmbl-runs/qmbl-verify/out/E2-exact-remote/results/tV__chain_32_P_16_2.json (evidence cited by the plan: qmbl-verify/out/E2-exact-remote (verified))",
+          "to": "VarBench dataset line and linked script read against the stored value"
+        },
+        {
+          "field": "verified.location",
+          "edit": [
+            "qmbl-runs/qmbl-verify/out/E2-exact-remote/results/tV__chain_32_P_16_2.json: E, residual",
+            "vendor/varbench/tV/chain_32_P_16_2.md:3"
+          ],
+          "reported_as": "none (text field)",
+          "location": "vendor/varbench/tV/chain_32_P_16_2.md:3 '| -12.32869972364372 | ... | Exact diagonalization | [code] ed_lattice_symmetries.sh'; script args '--V 2 --Nf 16 --boundary peri --L 32'",
+          "version_read": "printed evidence as cited by the retro-qmbl-evidence-2026-11-26 classifier (diag-misc-2)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The stored text cites a QMBL computation as evidence (RULES.md 5, 8). Rewritten to cite the printed number, equation or source file instead. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26/diag-misc-2 (keep-reword)",
+          "from": "qmbl-runs/qmbl-verify/out/E2-exact-remote/results/tV__chain_32_P_16_2.json: E, residual",
+          "to": "vendor/varbench/tV/chain_32_P_16_2.md:3"
+        },
+        {
+          "field": "verified.reported_as",
+          "edit": [
+            "-12.328699723641177 (true residual ||Hx-Ex||/||x|| = 1.87e-10); N_f = 16, full space",
+            "-12.32869972364372 (VarBench dataset line)"
+          ],
+          "reported_as": "none (text field)",
+          "location": "vendor/varbench/tV/chain_32_P_16_2.md:3 '| -12.32869972364372 | ... | Exact diagonalization | [code] ed_lattice_symmetries.sh'; script args '--V 2 --Nf 16 --boundary peri --L 32'",
+          "version_read": "printed evidence as cited by the retro-qmbl-evidence-2026-11-26 classifier (diag-misc-2)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The stored text cites a QMBL computation as evidence (RULES.md 5, 8). Rewritten to cite the printed number, equation or source file instead. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26/diag-misc-2 (keep-reword)",
+          "from": "-12.328699723641177 (true residual ||Hx-Ex||/||x|| = 1.87e-10); N_f = 16, full space",
+          "to": "-12.32869972364372 (VarBench dataset line)"
+        },
+        {
+          "field": "verified.conversion",
+          "edit": [
+            "none (recomputed directly as the stored Pauli / fermion total)",
+            "none (the dataset's printed total)"
+          ],
+          "reported_as": "none (text field)",
+          "location": "vendor/varbench/tV/chain_32_P_16_2.md:3 '| -12.32869972364372 | ... | Exact diagonalization | [code] ed_lattice_symmetries.sh'; script args '--V 2 --Nf 16 --boundary peri --L 32'",
+          "version_read": "printed evidence as cited by the retro-qmbl-evidence-2026-11-26 classifier (diag-misc-2)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The stored text cites a QMBL computation as evidence (RULES.md 5, 8). Rewritten to cite the printed number, equation or source file instead. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26/diag-misc-2 (keep-reword)",
+          "from": "none (recomputed directly as the stored Pauli / fermion total)",
+          "to": "none (the dataset's printed total)"
+        }
+      ],
+      "verified": {
+        "checked_on": "2026-09-29",
+        "scope": "value",
+        "method": "VarBench dataset line and linked script read against the stored value",
+        "location": "vendor/varbench/tV/chain_32_P_16_2.md:3",
+        "reported_as": "-12.32869972364372 (VarBench dataset line)",
+        "conversion": "none (the dataset's printed total)",
+        "note": "Real recomputation (code and output file). |E - stored| = 2.54e-12 (relative 2.06e-13). Second determination: the stored value is the source's own ED (VarBench), a different code. Also read by VB4-tfising-tv#32 (scope config: ed_lattice_symmetries.sh: python3 ed_ls.py --ham tv --boundary peri --ham_dim 1 --L 32 --V 2 --Nf 16; ham.py lines 49-63; vmc.py lines 58-62 (SpinOrbitalFermions(32, n_fermions=16))).",
+        "source_entry": "VB4-tfising-tv#32, VE-exact-recompute#79 (qmbl-verify 2026-09-29)",
+        "secondary_of": null
+      }
+    },
+    {
+      "energy": -12.32869928774351,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 16,
+      "einf": 15.48387096774194,
+      "v_score": null,
+      "method": "DMRG",
+      "ansatz": null,
+      "method_detail": "",
+      "method_as_published": "DMRG (maxbonddim = 200)",
+      "family": "tensor network",
+      "bound_type": "variational",
+      "bound_type_reason": "vmc|\\brbm\\b|\\brnn\\b|jast",
+      "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/chain_32_P_16_2/dmrg.sh)",
+      "source": "varbench@2024-10-22",
+      "provenance": "imported",
+      "baseline": true,
+      "compute": {
+        "parameters": null,
+        "gpu_hours": null,
+        "device": null,
+        "n_devices": null,
+        "samples": null,
+        "wall_clock": null,
+        "cpu_core_hours": null,
+        "bond_dimension": 200,
+        "iterations": 50,
+        "sweep_schedule": {
+          "code": "ITensors.jl 0.6.16",
+          "eigensolver_applications": 3,
+          "eigensolver_source": "ITensors.jl 0.6.16 dmrg(): eigsolve_krylovdim = 3, eigsolve_maxiter = 1 (defaults, not overridden)",
+          "maxdim": [
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200
+          ],
+          "start": "random MPS at bond dimension 200",
+          "cutoff": 1e-12,
+          "variance_after": [
+            50
+          ],
+          "lattice": {
+            "order": "chain",
+            "n_sites": 32,
+            "periodic": true,
+            "site_dimension": 2,
+            "operators_per_bond": 3
+          }
+        },
+        "reported_as": "method string: \"DMRG (maxbonddim = 200)\" || scripts/tV/chain_32_P_16_2/dmrg.sh: \"julia --project tv_1d.jl --peri --L 32 --V 2 --Nf 16 --max_B 200 --seed 123\" || programs/dmrg_itensors/common.jl get_sweeps: \"sweeps = Sweeps(args[\\\"max_step\\\"]); setmaxdim!(sweeps, args[\\\"max_B\\\"]); setcutoff!(sweeps, 1e-12)\" || programs/dmrg_itensors/args.jl: \"--max_step\" default = 50 || tv_1d.jl: \"H_sqr = real(inner(H, psi, H, psi))\" after dmrg",
+        "source": "run script, VarBench methods repository at ed31bb0: https://github.com/varbench/methods/blob/ed31bb0f7949cce5be9274bfa67a2d5e7d4383cc/scripts/tV/chain_32_P_16_2/dmrg.sh, with programs/dmrg_itensors/{common,args,tv_1d}.jl (compute pass 2026-09-23)",
+        "scope": "row",
+        "confidence": "medium",
+        "note": "Sweep schedule, eigensolver setting and lattice order read from the run script; 50 sweeps, maximum bond dimension 200. No time is recorded anywhere in the repository."
+      },
+      "verified": {
+        "checked_on": "2026-09-29",
+        "scope": "config",
+        "method": "varbench/methods ed31bb0 scripts/tV/chain_32_P_16_2/dmrg.sh -> programs/dmrg_itensors/tv_1d.jl, common.jl (ITensors.jl, Manifest pinned)",
+        "location": "dmrg.sh: tv_1d.jl --peri --L 32 --V 2 --Nf 16 --max_B 200 --seed 123; tv_1d.jl lines 18-32 ('Fermion' sites, conserve_qns = true; -1 Cdag C, +1 C Cdag, +V N N per bond); common.jl lines 27-44 (random MPS with Nf occupied, 50 sweeps, maxdim = max_B, cutoff 1e-12, noise to 0)",
+        "reported_as": "VarBench tV/chain_32_P_16_2.md: Energy -12.32869928774351 | Sigma (empty) | Energy Variance (empty) | DOF 16 | Einf 15.48387096774194 | Method \"DMRG (maxbonddim = 200)\"",
+        "conversion": "none (total energy, t = 1)",
+        "note": "Script builds the instance (32-site ring, fermionic PBC through ITensors' Jordan-Wigner handling of 'Fermion' OpSums, Nf = 16 fixed by the QN-conserving MPS, V = 2, V n_i n_j without shift; einf and dof correct). Variational energy of the last sweep at the stated bond dimension, no extrapolation; no output log (config). Provenance: Qi Yang's upload 75839cf (2022-12-01), before the ITensors script was linked (2024-07-19). 4.36e-7 above the ED -12.32869972364372. Record row when read (the best bound then).",
+        "source_entry": "VB4-tfising-tv#49 (qmbl-verify 2026-09-29)",
+        "secondary_of": null
+      },
+      "artifacts": {
+        "code": "https://github.com/varbench/methods/blob/main/scripts/tV/chain_32_P_16_2/dmrg.sh",
+        "script": "scripts/tV/chain_32_P_16_2/dmrg.sh",
+        "read_from": {
+          "quote": "VarBench README.md: \"`Reference`: the literature reference and the code repository to reproduce the result.\" | Reference cell: [code](https://github.com/varbench/methods/blob/main/scripts/tV/chain_32_P_16_2/dmrg.sh)",
+          "location": "VarBench table vendor/varbench/tV/chain_32_P_16_2.md, Reference column (VarBench 390a21e); README.md defines the column",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/code-links-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -12.32494350621494,
+      "sigma": 0.00505473,
+      "energy_variance": null,
+      "dof": 16,
+      "einf": 15.48387096774194,
+      "v_score": null,
+      "method": "CT-QMC",
+      "ansatz": null,
+      "method_detail": "ground-state projector, Θ = 40, free-fermion trial state; LCT-INT of PRB 91, 235151",
+      "method_as_published": "QMC (continuous-time expansion)",
+      "family": "other",
+      "bound_type": "exact",
+      "bound_type_reason": "corrected: Sign-problem-free ground-state projector QMC (RULES.md 4): the average sign is exactly 1, the projection time 40 leaves 18 on each side of every measurement, and the energy is unbiased within its error bar, so exact (stochastic) with the sigma below. The 2026-09-16 objection that the rows sit above ED and DMRG is their statistical scatter: every chain row is within 0.75 sigma of ED.",
+      "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/chain_32_P_16_2/lct_int.sh)",
+      "source": "varbench@2024-10-22",
+      "provenance": "imported",
+      "corrections": [
+        {
+          "field": "bound_type",
+          "to": "exact",
+          "reported_as": "h5 Sign/mean/value = 1, error 0, variance 0; params.in BETA = 40., WINDOWSIZE = 4.0, BCmodifier \"\"; PRB 91, 235151 Sec. IV.A: \"projection time Theta t = 40 and use ground state of the noninteracting H0 as the trial wave function\"",
+          "location": "varbench/methods scripts/tV/chain_32_P_16_2/lct_int_inputs/test.out.h5, group simulation/results; src/interaction_expansion.cpp (beta = \"total projection time\", measure() only for |tau - beta/2| < window/2)",
+          "version_read": "varbench/methods 3edb6a9: scripts/tV/chain_32_P_16_2/lct_int.sh, lct_int_inputs/params.in, test.out.h5 (h5py); programs/SpinlesstV-LCT-INT src; arXiv:1501.00986v1 (PRB 91, 235151) and arXiv:1602.02095v2 (PRB 93, 155117) PDFs, pypdf layout mode; VarBench history 75839cf, 7fe0a8a, 2620f45",
+          "conversion": "32 * (-0.8851544845692169) + 16 = -12.32494350621494, the stored total; ED -12.32869972364372 is 0.74 sigma below",
+          "checked_on": "2026-09-18",
+          "reason": "Sign-problem-free ground-state projector QMC (RULES.md 4): the average sign is exactly 1, the projection time 40 leaves 18 on each side of every measurement, and the energy is unbiased within its error bar, so exact (stochastic) with the sigma below. The 2026-09-16 objection that the rows sit above ED and DMRG is their statistical scatter: every chain row is within 0.75 sigma of ED.",
+          "source_entry": "RA1-tv-heisenberg (qmbl-verify 2026-09-18-null-kind), confirming A5 (2026-09-16); rulings 1a-3a, 2026-09-19",
+          "from": null
+        },
+        {
+          "field": "sigma",
+          "to": 0.00505473,
+          "reported_as": "h5 Energy/mean/error = 0.0001579602347377329 (per site); VarBench Energy Variance cell 5.05e-3",
+          "location": "VarBench 75839cf, Sigma column empty, Energy Variance column; h5 group simulation/results/Energy",
+          "version_read": "varbench/methods 3edb6a9: scripts/tV/chain_32_P_16_2/lct_int.sh, lct_int_inputs/params.in, test.out.h5 (h5py); programs/SpinlesstV-LCT-INT src; arXiv:1501.00986v1 (PRB 91, 235151) and arXiv:1602.02095v2 (PRB 93, 155117) PDFs, pypdf layout mode; VarBench history 75839cf, 7fe0a8a, 2620f45",
+          "conversion": "32 * 0.0001579602347377329 = 0.00505473, which rounds to the table's cell",
+          "checked_on": "2026-09-18",
+          "reason": "The value VarBench filed under Energy Variance is N times the per-site error of the mean of the Energy estimator, i.e. the standard error of the total energy, not Var(H); the code has no <H^2> estimator. An exact (stochastic) row must state its sigma (RULES.md 4, 9.4).",
+          "source_entry": "RA1-tv-heisenberg (qmbl-verify 2026-09-18-null-kind), confirming A5 (2026-09-16); rulings 1a-3a, 2026-09-19",
+          "from": null
+        },
+        {
+          "field": "energy_variance",
+          "to": null,
+          "reported_as": "VarBench Energy Variance cell 5.05e-3",
+          "location": "VarBench 75839cf, Energy Variance column",
+          "version_read": "varbench/methods 3edb6a9: scripts/tV/chain_32_P_16_2/lct_int.sh, lct_int_inputs/params.in, test.out.h5 (h5py); programs/SpinlesstV-LCT-INT src; arXiv:1501.00986v1 (PRB 91, 235151) and arXiv:1602.02095v2 (PRB 93, 155117) PDFs, pypdf layout mode; VarBench history 75839cf, 7fe0a8a, 2620f45",
+          "conversion": "the cell is the sigma, see the sigma correction; v_score is recomputed and becomes null",
+          "checked_on": "2026-09-18",
+          "reason": "The cell is the error bar filed in the wrong column; LCT-INT measures no <H^2>, so there is no energy variance to store.",
+          "source_entry": "RA1-tv-heisenberg (qmbl-verify 2026-09-18-null-kind), confirming A5 (2026-09-16); rulings 1a-3a, 2026-09-19",
+          "from": 0.00505
+        },
+        {
+          "field": "reference",
+          "to": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/chain_32_P_16_2/lct_int.sh)",
+          "reported_as": "PRB 93, 155117 abstract: \"map out the finite temperature phase diagram of the spinless t-V model on the honeycomb lattice\"; no chain, square, 32-site or 8x8 energy anywhere in its 7 pages; PRB 91, 235151's only 32-chain content is Fig. 2, a density-correlation figure",
+          "location": "arXiv:1602.02095v2 full text; arXiv:1501.00986v1 Sec. IV.A; varbench/methods README: \"code used for the paper ... Phys. Rev. B 91, 235151\"",
+          "version_read": "varbench/methods 3edb6a9: scripts/tV/chain_32_P_16_2/lct_int.sh, lct_int_inputs/params.in, test.out.h5 (h5py); programs/SpinlesstV-LCT-INT src; arXiv:1501.00986v1 (PRB 91, 235151) and arXiv:1602.02095v2 (PRB 93, 155117) PDFs, pypdf layout mode; VarBench history 75839cf, 7fe0a8a, 2620f45",
+          "conversion": "none",
+          "checked_on": "2026-09-18",
+          "reason": "The cited paper did not produce the number and its algorithm was not run; the number is VarBench's own run of the ground-state LCT-INT code, so the row cites the run script like every VarBench-computed row (RULES.md 8.2). The method paper is named in the method detail. Dian Wu attached the PRB 93 string 46 minutes after the upload (7fe0a8a) and made it the paper link in 2620f45.",
+          "source_entry": "RA1-tv-heisenberg (qmbl-verify 2026-09-18-null-kind), confirming A5 (2026-09-16); rulings 1a-3a, 2026-09-19",
+          "from": "[paper](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.93.155117) [code](https://github.com/wangleiphy/SpinlesstV-LCT-INT)"
+        },
+        {
+          "field": "baseline",
+          "to": true,
+          "reported_as": "VarBench 75839cf (Qi Yang, 2022-12-01): \"update spinless tV model benchmark\", \"V(n-1/2)(n-1/2) to Vnn data\"; h5 parameters/filename = /public3/home/sch8031/SpinlesstV-LCT-INT/input/L32V2.dat",
+          "location": "VarBench history, tV/chain_32_P_16_2.md; varbench/methods scripts/tV/chain_32_P_16_2",
+          "version_read": "varbench/methods 3edb6a9: scripts/tV/chain_32_P_16_2/lct_int.sh, lct_int_inputs/params.in, test.out.h5 (h5py); programs/SpinlesstV-LCT-INT src; arXiv:1501.00986v1 (PRB 91, 235151) and arXiv:1602.02095v2 (PRB 93, 155117) PDFs, pypdf layout mode; VarBench history 75839cf, 7fe0a8a, 2620f45",
+          "conversion": "none",
+          "checked_on": "2026-09-18",
+          "reason": "Computed by VarBench, not collected (RULES.md 8.2): the uploader converted the code's shifted output to V n_i n_j herself, the inputs and outputs are in the methods repo, and four of the six reproduce the stored totals to 1e-15. The 2026-09-16 hold on baseline changes was about rows whose number could not be located; here the cited paper's content is known and the artefact exists (ruling 1a, 2026-09-19).",
+          "source_entry": "RA1-tv-heisenberg (qmbl-verify 2026-09-18-null-kind), confirming A5 (2026-09-16); rulings 1a-3a, 2026-09-19"
+        }
+      ],
+      "baseline": true,
+      "verified": {
+        "checked_on": "2026-09-18",
+        "scope": "value",
+        "method": "varbench/methods 3edb6a9 scripts/tV/chain_32_P_16_2/lct_int_inputs/{params.in,test.out.h5}, read with h5py; the shift from programs/SpinlesstV-LCT-INT/README.md and PRB 91, 235151 Eq. 3",
+        "location": "test.out.h5 group simulation/results/Energy; params.in",
+        "reported_as": "Energy/mean/value = -0.8851544845692169, error 0.0001579602347377329 (per site)",
+        "conversion": "32 * (-0.8851544845692169) + 2 * 32 / 4 = -12.32494350621494",
+        "note": "chain periodic (BCmodifier empty), N_f = N/2, V as the instance; Sign = 1 exactly",
+        "secondary_of": null
+      },
+      "artifacts": {
+        "code": "https://github.com/varbench/methods/blob/main/scripts/tV/chain_32_P_16_2/lct_int.sh",
+        "script": "scripts/tV/chain_32_P_16_2/lct_int.sh",
+        "read_from": {
+          "quote": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/chain_32_P_16_2/lct_int.sh)",
+          "location": "the row's reference, as corrected (see the row's corrections)",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/code-links-2026-10-22.json"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scope": "Independent full numerical/theorem PASS, matching footer correction pending",
+  "author": "1e182b11b1f5f1e2ace60521c6d57182e0b8f047",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "ec923391430c550c7cc8827c7aa550d90dc26bca",
+    "alternate-contraction.js": "7c7d133733bf5ba9d8ba22be37d9f2aa9a320878",
+    "alternate-contraction-rows.json": "540ea092520eda3e91d81a90f71b30d53c86d87c",
+    "literal-cars.js": "8a90698c3a009cf28e117337c6b609fc34e85c2d",
+    "literal-cars-rows.json": "94761e1af683a5a5de303674846bc1aca3d7b252",
+    "alternate-bracket.js": "c3da5f2c38c30f20a1080a0b04df41f29f5a1822",
+    "alternate-bracket-rows.json": "8022f4b0de234b9ad1f6a6d078cf450b7fb3f49d",
+    "alternate-event.js": "6bf2d174b90333c701f5397c9d43969a1da5e9ba",
+    "alternate-event-rows.json": "601f1a2451577c4911c29c400729966a30cce157",
+    "matching-replay.json": "184b2ada076b8f17d5cff436eed582bf4b6c3494",
+    "sources-live.json": "717365328296a5868477b95875e3b2e1792741bb"
+  }
+}

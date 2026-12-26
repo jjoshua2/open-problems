@@ -1,0 +1,26 @@
+{
+  "replay": {
+    "old": true,
+    "new": true,
+    "eo": true,
+    "en": true
+  },
+  "counts": {
+    "named": {
+      "Cmin": 5,
+      "Cmax": 13,
+      "neg": 8,
+      "M2": 0,
+      "strong_prob": 0,
+      "staggered_nn_lower": 13
+    },
+    "extra": {
+      "Cmin": 3,
+      "Cmax": 8,
+      "neg": 6,
+      "M2": 0,
+      "strong_prob": 0,
+      "staggered_nn_lower": 8
+    }
+  }
+}

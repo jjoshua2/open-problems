@@ -1,0 +1,9 @@
+{
+  "scope": "Mandatory standalone matching-transfer CLI correction only, exact prior rows unchanged",
+  "original": "1e182b11b1f5f1e2ace60521c6d57182e0b8f047",
+  "files": {
+    "matching-transfer-fixed.js": "611c7138935cd5c130118026c7786e2a837da546",
+    "cli-replay.json": "cc32a1461310b468a96866614b51cd6bbba08fcc",
+    "MANDATORY_CLI_ERRATUM.md": "a154f80b3a4c32988c396c2ee8a64d47db99407f"
+  }
+}

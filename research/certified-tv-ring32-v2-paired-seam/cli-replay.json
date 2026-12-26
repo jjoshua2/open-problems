@@ -1,0 +1,78 @@
+{
+  "cases": [
+    {
+      "mode": "new",
+      "grid": "named",
+      "count": 14,
+      "exact": true
+    },
+    {
+      "mode": "old",
+      "grid": "named",
+      "count": 14,
+      "exact": true
+    },
+    {
+      "mode": "new",
+      "grid": "extra",
+      "count": 8,
+      "exact": true
+    },
+    {
+      "mode": "old",
+      "grid": "extra",
+      "count": 8,
+      "exact": true
+    }
+  ],
+  "default": {
+    "mode": "new",
+    "grid": "named",
+    "count": 14,
+    "exact": true
+  },
+  "bad": [
+    {
+      "args": [],
+      "error": "Error: usage: node matching-transfer-fixed.js ORIGINAL_INPUT.json [old|new] [named|extra]"
+    },
+    {
+      "args": [
+        "input.json",
+        "bad"
+      ],
+      "error": "Error: unknown frozen anchor mode or grid"
+    },
+    {
+      "args": [
+        "input.json",
+        "new",
+        "bad"
+      ],
+      "error": "Error: unknown frozen anchor mode or grid"
+    },
+    {
+      "args": [
+        "input.json",
+        "new",
+        "named",
+        "extra"
+      ],
+      "error": "Error: usage: node matching-transfer-fixed.js ORIGINAL_INPUT.json [old|new] [named|extra]"
+    },
+    {
+      "args": [
+        "input.json"
+      ],
+      "error": "Error: original frozen input shape/anchors mismatch"
+    },
+    {
+      "args": [
+        "input.json"
+      ],
+      "error": "Error: original frozen input shape/anchors mismatch"
+    }
+  ],
+  "prefixUnchanged": true,
+  "environment": "hosted JS actual require.main branch using injected fs/process/console; no Node process"
+}

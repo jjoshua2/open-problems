@@ -1,0 +1,8 @@
+{
+  "sha": "6775dbcfbf8f7bfc832b4fc57c59aeb7cecf6c77",
+  "lines": [
+    "tV/chain_32_P_16_1,-507143/1000000,-507143/31250,-0.507143,-16.228576,32,TV-SMOOTH-CHAIN14-16-CAR,ready; strict independently verified finite ED calibration lower,Exact finite periodic spinless tV enlarged smooth weighted CAR lower,7326,3,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L7326",
+    "tV/chain_32_P_16_2,-6172/15625,-197504/15625,-0.395008,-12.640256,32,TV-SMOOTH-CHAIN14-16-CAR,ready; strict independently verified finite ED calibration lower,Exact finite periodic spinless tV enlarged smooth weighted CAR lower,7327,3,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L7327",
+    "tV/chain_32_P_16_4,-59767/250000,-119534/15625,-0.239068,-7.650176,32,TV-SMOOTH-CHAIN14-16-CAR,ready; strict independently verified finite ED calibration lower,Exact finite periodic spinless tV enlarged smooth weighted CAR lower,7328,3,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L7328"
+  ]
+}

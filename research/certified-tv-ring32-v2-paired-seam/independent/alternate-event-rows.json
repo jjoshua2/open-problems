@@ -1,0 +1,86 @@
+[
+  {
+    "T": "0/1",
+    "tag": "old",
+    "p": "474473853601/1000000000000",
+    "majority": false,
+    "nextRejected": true
+  },
+  {
+    "T": "0/1",
+    "tag": "new",
+    "p": "256831678541/500000000000",
+    "majority": true,
+    "nextRejected": true
+  },
+  {
+    "T": "1/200",
+    "tag": "old",
+    "p": "94079988499/200000000000",
+    "majority": false,
+    "nextRejected": true
+  },
+  {
+    "T": "1/200",
+    "tag": "new",
+    "p": "508988034463/1000000000000",
+    "majority": true,
+    "nextRejected": true
+  },
+  {
+    "T": "1/100",
+    "tag": "old",
+    "p": "233206841241/500000000000",
+    "majority": false,
+    "nextRejected": true
+  },
+  {
+    "T": "1/100",
+    "tag": "new",
+    "p": "504424938141/1000000000000",
+    "majority": true,
+    "nextRejected": true
+  },
+  {
+    "T": "149/10000",
+    "tag": "old",
+    "p": "92517743779/200000000000",
+    "majority": false,
+    "nextRejected": true
+  },
+  {
+    "T": "149/10000",
+    "tag": "new",
+    "p": "31253554611/62500000000",
+    "majority": true,
+    "nextRejected": true
+  },
+  {
+    "T": "3/200",
+    "tag": "old",
+    "p": "231255738181/500000000000",
+    "majority": false,
+    "nextRejected": true
+  },
+  {
+    "T": "3/200",
+    "tag": "new",
+    "p": "124992191459/250000000000",
+    "majority": false,
+    "nextRejected": true
+  },
+  {
+    "T": "1/50",
+    "tag": "old",
+    "p": "57336244579/125000000000",
+    "majority": false,
+    "nextRejected": true
+  },
+  {
+    "T": "1/50",
+    "tag": "new",
+    "p": "495614610347/1000000000000",
+    "majority": false,
+    "nextRejected": true
+  }
+]

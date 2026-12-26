@@ -1,0 +1,51 @@
+{
+  "out": [
+    {
+      "V": 1,
+      "ref": null,
+      "sha": "d4966b37d007ee2072dc81d6bea695d86b4df2df",
+      "match": true
+    },
+    {
+      "V": 1,
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "d4966b37d007ee2072dc81d6bea695d86b4df2df",
+      "match": true
+    },
+    {
+      "V": 2,
+      "ref": null,
+      "sha": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+      "match": true
+    },
+    {
+      "V": 2,
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+      "match": true
+    },
+    {
+      "V": 4,
+      "ref": null,
+      "sha": "f37e472ec3710b7a0df4db5289dcd733d1a6eaed",
+      "match": true
+    },
+    {
+      "V": 4,
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "f37e472ec3710b7a0df4db5289dcd733d1a6eaed",
+      "match": true
+    }
+  ],
+  "upperSha": "c88adaa0b74654ef2b620a2cda051299a3eec780",
+  "upper": [
+    "| tV/chain_32_P_16_2 | −210513999426527/578387371978272 ≈ −.3639671431734427 | −210513999426527/18074605374321 ≈ −11.64694858155017 (×32) | Exact normalized fixed8 complement-symmetric product of two 16O tiles; centered seam density zero, fixed local rank makes seam hopping orthogonal. Previous own selected upper −.343733149667/site improved; V1/V4 tile nonwins retained. | Nominal ED −12.32869972364372 stronger; not a record. | [Independent exact CAR and thermal proof](research/certified-spinless-tv-finite-named-thermal-contrasts/INDEPENDENT_AUDIT.md) |",
+    "| tV/chain_32_P_16_4 | −254591035222360747473805/1142425154639220631549316 | −2036728281778885979790440/285606288659805157887329 total ≈ −7.131244523137579 | Explicit normalized 28,825-mask integer checker response, 952 exact amplitude orbits, 216,832 signed CAR support links. Improves previous independently verified physical-anchor upper −203719291371/10^12/site (−6.519017323872 total), recorded separately [prior matching anchor](research/certified-tv-chain32-matching-anchor-transfer/README.md); no restricted minimum. | Nominal ED −7.5021616707610725 and DMRG −7.50216163113578 stronger; no record. | [Independent exact proof](research/certified-tv-ring32-v4-checker-response/independent/INDEPENDENT_AUDIT.md) |"
+  ],
+  "lowerSha": "6775dbcfbf8f7bfc832b4fc57c59aeb7cecf6c77",
+  "lower": [
+    "tV/chain_32_P_16_1,-507143/1000000,-507143/31250,-0.507143,-16.228576,32,TV-SMOOTH-CHAIN14-16-CAR,ready; strict independently verified finite ED calibration lower,Exact finite periodic spinless tV enlarged smooth weighted CAR lower,7326,3,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L7326",
+    "tV/chain_32_P_16_2,-6172/15625,-197504/15625,-0.395008,-12.640256,32,TV-SMOOTH-CHAIN14-16-CAR,ready; strict independently verified finite ED calibration lower,Exact finite periodic spinless tV enlarged smooth weighted CAR lower,7327,3,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L7327",
+    "tV/chain_32_P_16_4,-59767/250000,-119534/15625,-0.239068,-7.650176,32,TV-SMOOTH-CHAIN14-16-CAR,ready; strict independently verified finite ED calibration lower,Exact finite periodic spinless tV enlarged smooth weighted CAR lower,7328,3,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L7328"
+  ]
+}

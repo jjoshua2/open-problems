@@ -1,0 +1,29 @@
+{
+  "scope": "Author exact ring32 V2 upper and finite strict nonperfect checker majority, heldout V1/V4 nonwins",
+  "files": {
+    "README.md": "9915bfccc85678cbd693fa4d1dc584ba4ea697b2",
+    "decode.js": "9fe3532ebbd65f9e114c8ba0cdf01e8267039c7a",
+    "exact.js": "183def0a4016c4e27e91821c7f09cfa0eee4eba8",
+    "split.js": "f14a1d48a999a4cdc023e314ca30b64683bf2112",
+    "rayleigh.js": "b635e0402549925208a57c102d47347aee91260e",
+    "raw2.json": "40e50f946f1e6febbb302ca3e8e8e648d5dc973c",
+    "selected.json": "c160943def4782b6be7fda329c028e9dceb57dd0",
+    "split2-calibration.json": "8dc6bf4cb4b1b6bdc5f5151bc0f317957cc9265c",
+    "heldout.json": "18b0a5b3a3633b6bbee132099e6d8dc769714fb5",
+    "toy.js": "7012aa7616c0657a3eb0c44a18034ab99d5d0b6d",
+    "toy-rows.json": "32a40e809c8cd231265f575eebbef7dc203a01d5",
+    "bracket.js": "884aad2ec7c1d561198e022ea15066f0bbd2a7a4",
+    "bracket.json": "2d5ec2f0dfc7fd801b36ab81d8ccbb3f91064390",
+    "checker.js": "ef9395957820a63c53671b798e5200380f854d97",
+    "checker-rows.json": "c93a43e7d8ea9cd07f377dc227c86debadbe77a5",
+    "event.js": "cf86e6d5cffdea11d4f2eca482b00e4e4b9fe45d",
+    "event-rows.json": "a808f30034542a175c3cd669c3b08065b4a2ab6d",
+    "matching-transfer.js": "6a3620fcc18a55df8f9872a5c5774eb634c16057",
+    "matching-rows.json": "415747999dccbe83951650a28ec7641239bd5375",
+    "lower-source.json": "9399642040ee57827430d24aa3f5da9d06b104c5",
+    "prior-q-compressed.json": "d76ebf584401e43fcd56a10b96ed3e494458b8aa",
+    "chain_32_P_16_1.json": "d4966b37d007ee2072dc81d6bea695d86b4df2df",
+    "chain_32_P_16_2.json": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+    "chain_32_P_16_4.json": "f37e472ec3710b7a0df4db5289dcd733d1a6eaed"
+  }
+}
