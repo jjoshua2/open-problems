@@ -1,0 +1,15 @@
+{
+  "status": "author exact holdout method diagnostic, independent pending",
+  "files": {
+    "README.md": "981422ab0e943659556c9d17422c0ebeea58d6aa",
+    "cid.js": "76f5375623bbf88630359b356ea6cf073fe844fc",
+    "triples.js": "ea9b32790f4e3b0197dc962e8916082edb3b977d",
+    "matrix.js": "e87df4417fd145a1ac9593e419aab31eca760be6",
+    "opt.js": "075b443ede2e9db57668aab42a402f81c068ea39",
+    "exact.js": "fce27a6ce11ba58a51cf059275f7d6dbb19397dd",
+    "rows.json": "d2d0e30d4445c77fbe31d2e8f1dd59c4d0ea0888",
+    "HF.json": "be30c23105ab81254f8977adceccc8028f41aca4",
+    "full-checks.json": "80a5b10406324d40f48d103e70488269b9f069dc",
+    "source.json": "8c4214fde3732c616f45ee35cbb6628a7a031939"
+  }
+}

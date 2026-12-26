@@ -1,0 +1,3 @@
+# Exact heldout SC19 density-rank transport diagnostic (methods only)
+
+[Corrected original author](author/README.md), [superseded author](author/superseded-README.md), [independent exact audit](independent/INDEPENDENT_AUDIT.md), manifests and exact rows archived. C6 CID + all C4 compatible triples, fixed same support and both density direction controls; full exact matrices and all12 contractions compared. Rank-order positive but minor incremental advantage, separate coefficient retune strongest, prior sampled nominal much stronger. Display correction only (exact rows unchanged), no energy ledger entry, universal law, phase or TDL claim. Credited [SC7 source method and prior Ewald](../../certified-HEG3D-SC7-CID-triple-density-transfer/README.md).
