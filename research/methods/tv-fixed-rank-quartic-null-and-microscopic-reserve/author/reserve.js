@@ -1,0 +1,8 @@
+function reserve(B,q,Q){
+let gcd=(x,y)=>{while(y){[x,y]=[y,x%y]}return x<0n?-x:x};class F{constructor(a,b=1n){a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let g=gcd(a,b);this.a=a/g;this.b=b/g}add(x){return new F(this.a*x.b+x.a*this.b,this.b*x.b)}sub(x){return new F(this.a*x.b-x.a*this.b,this.b*x.b)}mul(x){return new F(this.a*x.a,this.b*x.b)}div(x){return new F(this.a*x.b,this.b*x.a)}cmp(x){let z=this.a*x.b-x.a*this.b;return z<0n?-1:z>0n?1:0}str(){return this.a+"/"+this.b}down(d=10n**12n){let z=this.a*d;return String(z/this.b-(z<0n&&z%this.b?1n:0n))}}
+let f=(a,b)=>new F(a,b),L4=f(-849311,4800000),U2=f(-145573223,500000000),Imin=L4.sub(U2).div(f(2)),k=L4.sub(U2.mul(f(2))),gap=B.map(x=>x-B[8]),gamma=gap.slice(0,8).map((x,i)=>f(x,(8-i)**2)).reduce((a,b)=>a.cmp(b)<0?a:b),v=f(4,49).mul(k.mul(k)),scale=f(2*q*Q),gain=gamma.mul(v).div(scale),old=f(-91807,300000),L=old.add(gain);
+if(gain.cmp(f(0))<=0||gain.cmp(f(1,1000))>=0)throw Error("gap");
+let choose=[1,8,28,56,70,56,28,8,1],dimer=choose.reduce((s,x,j)=>s+x*gap[Math.min(4+j,12-j)],0),dimerCeil=f(dimer,512).div(scale);
+if(dimerCeil.cmp(f(1,1000))>=0||f(1,2).cmp(k)<0||f(3,8).cmp(Imin)<0)throw Error("control");
+return {B,gap,scale:scale.str(),gamma:gamma.str(),Imin:Imin.str(),k:k.str(),v:v.str(),gain:gain.str(),gainDown:gain.down(),L:L.str(),Ldown:L.down(),old:old.str(),dimerCount:dimer,dimerCeil:dimerCeil.str(),dimerCeilDown:dimerCeil.down(),dimerK:"-1/2",dimerI:"3/8",dimerEnergy:"1/4",scope:"ground energy tiny exact joint improvement; mean-only reserve ≥.001 obstruction, dimer not E<=U"};
+}
