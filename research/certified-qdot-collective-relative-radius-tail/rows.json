@@ -1,0 +1,682 @@
+[
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+    "z": "ground",
+    "A": 9,
+    "exc_upper": "0",
+    "cases": [
+      {
+        "ratio": "1",
+        "Y_cut": "9",
+        "actual_lower": "358581992847/1000000000000",
+        "actual_upper": "1",
+        "free_lower": "227826302161/500000000000",
+        "free_upper": "455652604323/1000000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "6/5",
+        "Y_cut": "54/5",
+        "actual_lower": "59472355477/200000000000",
+        "actual_upper": "1",
+        "free_lower": "250228882281/1000000000000",
+        "free_upper": "125114441141/500000000000",
+        "strict": true,
+        "gain_lower": "47132895103/1000000000000"
+      },
+      {
+        "ratio": "7/5",
+        "Y_cut": "63/5",
+        "actual_lower": "241063979073/1000000000000",
+        "actual_upper": "1",
+        "free_lower": "23901112661/200000000000",
+        "free_upper": "59752781653/500000000000",
+        "strict": true,
+        "gain_lower": "15194801971/125000000000"
+      },
+      {
+        "ratio": "8/5",
+        "Y_cut": "72/5",
+        "actual_lower": "9433163303/50000000000",
+        "actual_upper": "1",
+        "free_lower": "12719702737/250000000000",
+        "free_upper": "50878810949/1000000000000",
+        "strict": true,
+        "gain_lower": "17223056889/125000000000"
+      },
+      {
+        "ratio": "9/5",
+        "Y_cut": "81/5",
+        "actual_lower": "17430930051/125000000000",
+        "actual_upper": "1",
+        "free_lower": "19706196391/1000000000000",
+        "free_upper": "2463274549/125000000000",
+        "strict": true,
+        "gain_lower": "119741244017/1000000000000"
+      },
+      {
+        "ratio": "2",
+        "Y_cut": "18",
+        "actual_lower": "46448977567/500000000000",
+        "actual_upper": "1",
+        "free_lower": "7056009147/1000000000000",
+        "free_upper": "1764002287/250000000000",
+        "strict": true,
+        "gain_lower": "42920972993/500000000000"
+      }
+    ]
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w0.1",
+    "z": "ground",
+    "A": 9,
+    "exc_upper": "0",
+    "cases": [
+      {
+        "ratio": "1",
+        "Y_cut": "9",
+        "actual_lower": "5157753003/250000000000",
+        "actual_upper": "1",
+        "free_lower": "227826302161/500000000000",
+        "free_upper": "455652604323/1000000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "6/5",
+        "Y_cut": "54/5",
+        "actual_lower": "0",
+        "actual_upper": "1",
+        "free_lower": "250228882281/1000000000000",
+        "free_upper": "125114441141/500000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "7/5",
+        "Y_cut": "63/5",
+        "actual_lower": "0",
+        "actual_upper": "1",
+        "free_lower": "23901112661/200000000000",
+        "free_upper": "59752781653/500000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "8/5",
+        "Y_cut": "72/5",
+        "actual_lower": "0",
+        "actual_upper": "1",
+        "free_lower": "12719702737/250000000000",
+        "free_upper": "50878810949/1000000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "9/5",
+        "Y_cut": "81/5",
+        "actual_lower": "0",
+        "actual_upper": "1",
+        "free_lower": "19706196391/1000000000000",
+        "free_upper": "2463274549/125000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "2",
+        "Y_cut": "18",
+        "actual_lower": "0",
+        "actual_upper": "1",
+        "free_lower": "7056009147/1000000000000",
+        "free_upper": "1764002287/250000000000",
+        "strict": false,
+        "gain_lower": "0"
+      }
+    ]
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w100",
+    "z": "ground",
+    "A": 9,
+    "exc_upper": "0",
+    "cases": [
+      {
+        "ratio": "1",
+        "Y_cut": "9",
+        "actual_lower": "0",
+        "actual_upper": "1",
+        "free_lower": "227826302161/500000000000",
+        "free_upper": "455652604323/1000000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "6/5",
+        "Y_cut": "54/5",
+        "actual_lower": "0",
+        "actual_upper": "902142964493/1000000000000",
+        "free_lower": "250228882281/1000000000000",
+        "free_upper": "125114441141/500000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "7/5",
+        "Y_cut": "63/5",
+        "actual_lower": "0",
+        "actual_upper": "773265398137/1000000000000",
+        "free_lower": "23901112661/200000000000",
+        "free_upper": "59752781653/500000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "8/5",
+        "Y_cut": "72/5",
+        "actual_lower": "0",
+        "actual_upper": "67660722337/100000000000",
+        "free_lower": "12719702737/250000000000",
+        "free_upper": "50878810949/1000000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "9/5",
+        "Y_cut": "81/5",
+        "actual_lower": "0",
+        "actual_upper": "120285728599/200000000000",
+        "free_lower": "19706196391/1000000000000",
+        "free_upper": "2463274549/125000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "2",
+        "Y_cut": "18",
+        "actual_lower": "0",
+        "actual_upper": "67660722337/125000000000",
+        "free_lower": "7056009147/1000000000000",
+        "free_upper": "1764002287/250000000000",
+        "strict": false,
+        "gain_lower": "0"
+      }
+    ]
+  },
+  {
+    "id": "QDot2D/harmonic_3_O_2_1_w0.25",
+    "z": "ground",
+    "A": 3,
+    "exc_upper": "0",
+    "cases": [
+      {
+        "ratio": "1",
+        "Y_cut": "3",
+        "actual_lower": "0",
+        "actual_upper": "1",
+        "free_lower": "211595040563/500000000000",
+        "free_upper": "423190081127/1000000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "6/5",
+        "Y_cut": "18/5",
+        "actual_lower": "0",
+        "actual_upper": "1",
+        "free_lower": "75686711179/250000000000",
+        "free_upper": "302746844717/1000000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "7/5",
+        "Y_cut": "21/5",
+        "actual_lower": "0",
+        "actual_upper": "1",
+        "free_lower": "210237987023/1000000000000",
+        "free_upper": "13139874189/62500000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "8/5",
+        "Y_cut": "24/5",
+        "actual_lower": "0",
+        "actual_upper": "1",
+        "free_lower": "142539218889/1000000000000",
+        "free_upper": "14253921889/100000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "9/5",
+        "Y_cut": "27/5",
+        "actual_lower": "0",
+        "actual_upper": "1",
+        "free_lower": "5922366761/62500000000",
+        "free_upper": "94757868177/1000000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "2",
+        "Y_cut": "6",
+        "actual_lower": "0",
+        "actual_upper": "987622375329/1000000000000",
+        "free_lower": "968262569/15625000000",
+        "free_upper": "61968804417/1000000000000",
+        "strict": false,
+        "gain_lower": "0"
+      }
+    ]
+  },
+  {
+    "id": "QDot2D/harmonic_9_O_6_3_w0.04",
+    "z": "ground",
+    "A": 18,
+    "exc_upper": "0",
+    "cases": [
+      {
+        "ratio": "1",
+        "Y_cut": "18",
+        "actual_lower": "62390002907/500000000000",
+        "actual_upper": "1",
+        "free_lower": "93729533911/200000000000",
+        "free_upper": "117161917389/250000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "6/5",
+        "Y_cut": "108/5",
+        "actual_lower": "4124453281/100000000000",
+        "actual_upper": "1",
+        "free_lower": "47682866277/250000000000",
+        "free_upper": "190731465109/1000000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "7/5",
+        "Y_cut": "126/5",
+        "actual_lower": "0",
+        "actual_upper": "1",
+        "free_lower": "56072743783/1000000000000",
+        "free_upper": "7009092973/125000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "8/5",
+        "Y_cut": "144/5",
+        "actual_lower": "0",
+        "actual_upper": "1",
+        "free_lower": "1258967407/100000000000",
+        "free_upper": "12589674071/1000000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "9/5",
+        "Y_cut": "162/5",
+        "actual_lower": "0",
+        "actual_upper": "1",
+        "free_lower": "2266883199/1000000000000",
+        "free_upper": "708401/312500000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "2",
+        "Y_cut": "36",
+        "actual_lower": "0",
+        "actual_upper": "1",
+        "free_lower": "42544631/125000000000",
+        "free_upper": "340357049/1000000000000",
+        "strict": false,
+        "gain_lower": "0"
+      }
+    ]
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+    "z": "16",
+    "A": 9,
+    "exc_upper": "675211859/500000000000000",
+    "cases": [
+      {
+        "ratio": "1",
+        "Y_cut": "9",
+        "actual_lower": "101922185627/500000000000",
+        "actual_upper": "1",
+        "free_lower": "227825626949/500000000000",
+        "free_upper": "455653954747/1000000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "6/5",
+        "Y_cut": "54/5",
+        "actual_lower": "63927602851/500000000000",
+        "actual_upper": "1",
+        "free_lower": "250227531857/1000000000000",
+        "free_upper": "50046046541/200000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "7/5",
+        "Y_cut": "63/5",
+        "actual_lower": "11595191223/200000000000",
+        "actual_upper": "1",
+        "free_lower": "119504212881/1000000000000",
+        "free_upper": "119506913729/1000000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "8/5",
+        "Y_cut": "72/5",
+        "actual_lower": "0",
+        "actual_upper": "1",
+        "free_lower": "12719365131/250000000000",
+        "free_upper": "50880161373/1000000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "9/5",
+        "Y_cut": "81/5",
+        "actual_lower": "0",
+        "actual_upper": "1",
+        "free_lower": "19704845967/1000000000000",
+        "free_upper": "307930419/15625000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "2",
+        "Y_cut": "18",
+        "actual_lower": "0",
+        "actual_upper": "1",
+        "free_lower": "7054658723/1000000000000",
+        "free_upper": "1764339893/250000000000",
+        "strict": false,
+        "gain_lower": "0"
+      }
+    ]
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+    "z": "32",
+    "A": 9,
+    "exc_upper": "19/125000000000000",
+    "cases": [
+      {
+        "ratio": "1",
+        "Y_cut": "9",
+        "actual_lower": "76494378621/250000000000",
+        "actual_upper": "1",
+        "free_lower": "227826302161/500000000000",
+        "free_upper": "455652604323/1000000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "6/5",
+        "Y_cut": "54/5",
+        "actual_lower": "119868229267/500000000000",
+        "actual_upper": "1",
+        "free_lower": "6255722057/25000000000",
+        "free_upper": "125114441141/500000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "7/5",
+        "Y_cut": "63/5",
+        "actual_lower": "35764304177/200000000000",
+        "actual_upper": "1",
+        "free_lower": "14938195413/125000000000",
+        "free_upper": "59752781653/500000000000",
+        "strict": true,
+        "gain_lower": "59315957579/1000000000000"
+      },
+      {
+        "ratio": "8/5",
+        "Y_cut": "72/5",
+        "actual_lower": "122123279359/1000000000000",
+        "actual_upper": "1",
+        "free_lower": "12719702737/250000000000",
+        "free_upper": "50878810949/1000000000000",
+        "strict": true,
+        "gain_lower": "71244468411/1000000000000"
+      },
+      {
+        "ratio": "9/5",
+        "Y_cut": "81/5",
+        "actual_lower": "17217781671/250000000000",
+        "actual_upper": "1",
+        "free_lower": "19706196391/1000000000000",
+        "free_upper": "2463274549/125000000000",
+        "strict": true,
+        "gain_lower": "49164930293/1000000000000"
+      },
+      {
+        "ratio": "2",
+        "Y_cut": "18",
+        "actual_lower": "2312998549/125000000000",
+        "actual_upper": "1",
+        "free_lower": "7056009147/1000000000000",
+        "free_upper": "1764002287/250000000000",
+        "strict": true,
+        "gain_lower": "2861994811/250000000000"
+      }
+    ]
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+    "z": "64",
+    "A": 9,
+    "exc_upper": "1/1000000000000000",
+    "cases": [
+      {
+        "ratio": "1",
+        "Y_cut": "9",
+        "actual_lower": "335885056251/1000000000000",
+        "actual_upper": "1",
+        "free_lower": "227826302161/500000000000",
+        "free_upper": "455652604323/1000000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "6/5",
+        "Y_cut": "54/5",
+        "actual_lower": "54499705813/200000000000",
+        "actual_upper": "1",
+        "free_lower": "250228882281/1000000000000",
+        "free_upper": "125114441141/500000000000",
+        "strict": true,
+        "gain_lower": "347963231/15625000000"
+      },
+      {
+        "ratio": "7/5",
+        "Y_cut": "63/5",
+        "actual_lower": "107104300763/500000000000",
+        "actual_upper": "1",
+        "free_lower": "23901112661/200000000000",
+        "free_upper": "59752781653/500000000000",
+        "strict": true,
+        "gain_lower": "94703038221/1000000000000"
+      },
+      {
+        "ratio": "8/5",
+        "Y_cut": "72/5",
+        "actual_lower": "159953659839/1000000000000",
+        "actual_upper": "1",
+        "free_lower": "12719702737/250000000000",
+        "free_upper": "50878810949/1000000000000",
+        "strict": true,
+        "gain_lower": "109074848891/1000000000000"
+      },
+      {
+        "ratio": "9/5",
+        "Y_cut": "81/5",
+        "actual_lower": "54498152271/500000000000",
+        "actual_upper": "1",
+        "free_lower": "19706196391/1000000000000",
+        "free_upper": "2463274549/125000000000",
+        "strict": true,
+        "gain_lower": "89290108151/1000000000000"
+      },
+      {
+        "ratio": "2",
+        "Y_cut": "18",
+        "actual_lower": "7599954947/125000000000",
+        "actual_upper": "1",
+        "free_lower": "7056009147/1000000000000",
+        "free_upper": "1764002287/250000000000",
+        "strict": true,
+        "gain_lower": "13435907607/250000000000"
+      }
+    ]
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w100",
+    "z": "8",
+    "A": 9,
+    "exc_upper": "807996469587/200000000000000",
+    "cases": [
+      {
+        "ratio": "1",
+        "Y_cut": "9",
+        "actual_lower": "0",
+        "actual_upper": "1",
+        "free_lower": "225806310987/500000000000",
+        "free_upper": "459692586671/1000000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "6/5",
+        "Y_cut": "54/5",
+        "actual_lower": "0",
+        "actual_upper": "234912003463/250000000000",
+        "free_lower": "246188899933/1000000000000",
+        "free_upper": "25426886463/100000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "7/5",
+        "Y_cut": "63/5",
+        "actual_lower": "0",
+        "actual_upper": "402706291651/500000000000",
+        "free_lower": "115465580957/1000000000000",
+        "free_upper": "61772772827/500000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "8/5",
+        "Y_cut": "72/5",
+        "actual_lower": "0",
+        "actual_upper": "704736010389/1000000000000",
+        "free_lower": "234194143/5000000000",
+        "free_upper": "54918793297/1000000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "9/5",
+        "Y_cut": "81/5",
+        "actual_lower": "0",
+        "actual_upper": "125286401847/200000000000",
+        "free_lower": "15666214043/1000000000000",
+        "free_upper": "1187308937/50000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "2",
+        "Y_cut": "18",
+        "actual_lower": "0",
+        "actual_upper": "70473601039/125000000000",
+        "free_lower": "3016026799/1000000000000",
+        "free_upper": "1386998937/125000000000",
+        "strict": false,
+        "gain_lower": "0"
+      }
+    ]
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w100",
+    "z": "64",
+    "A": 9,
+    "exc_upper": "1/1000000000000000",
+    "cases": [
+      {
+        "ratio": "1",
+        "Y_cut": "9",
+        "actual_lower": "0",
+        "actual_upper": "1",
+        "free_lower": "227826302161/500000000000",
+        "free_upper": "455652604323/1000000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "6/5",
+        "Y_cut": "54/5",
+        "actual_lower": "0",
+        "actual_upper": "452529742593/500000000000",
+        "free_lower": "250228882281/1000000000000",
+        "free_upper": "125114441141/500000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "7/5",
+        "Y_cut": "63/5",
+        "actual_lower": "0",
+        "actual_upper": "96970659127/125000000000",
+        "free_lower": "23901112661/200000000000",
+        "free_upper": "59752781653/500000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "8/5",
+        "Y_cut": "72/5",
+        "actual_lower": "0",
+        "actual_upper": "678794613889/1000000000000",
+        "free_lower": "12719702737/250000000000",
+        "free_upper": "50878810949/1000000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "9/5",
+        "Y_cut": "81/5",
+        "actual_lower": "0",
+        "actual_upper": "150843247531/250000000000",
+        "free_lower": "19706196391/1000000000000",
+        "free_upper": "2463274549/125000000000",
+        "strict": false,
+        "gain_lower": "0"
+      },
+      {
+        "ratio": "2",
+        "Y_cut": "18",
+        "actual_lower": "0",
+        "actual_upper": "67879461389/125000000000",
+        "free_lower": "7056009147/1000000000000",
+        "free_upper": "1764002287/250000000000",
+        "strict": false,
+        "gain_lower": "0"
+      }
+    ]
+  }
+]

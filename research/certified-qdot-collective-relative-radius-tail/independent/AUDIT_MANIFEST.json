@@ -1,0 +1,11 @@
+{
+  "status": "independent PASS",
+  "author": "44776fefe4d3ac1e72028949f96ab2f4b50b9170",
+  "audit": "72cc08dfc55aed704bb346dde613b9ccca45b4fa",
+  "alternate": "62df0309a3a89da69ea202a5c3227d7e74c28378",
+  "rows": "16698ea081be796ad1142b4231dc09f8b3079471",
+  "source": "5e8b46792836b55d58513d242bc4b799407f45ca",
+  "strict": 14,
+  "nonwins": 46,
+  "author_exact_replay": true
+}

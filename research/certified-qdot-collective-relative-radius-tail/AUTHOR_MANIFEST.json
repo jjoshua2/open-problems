@@ -1,0 +1,13 @@
+{
+  "status": "author hosted exact pending independent audit",
+  "files": {
+    "prior-inputs.json": "6a973e4e2648812d8bb28c98b47fe0b29fec247b",
+    "prior-ground-rows.json": "ab17b60bdaa885e3b3446472a3774aa1227dd284",
+    "prior-thermal-rows.json": "1dd25ffae70cc327fbbfa46717e7a6552db27c56",
+    "prior-free-thermal-rows.json": "26ac9cde04a89a205cd32a5b9cd11843f70ac38b",
+    "README.md": "8fcc9cfe62940e9f4e577566ace1f79c5098eb72",
+    "verify.js": "779a6ea0f4c8353bb6fb3b6047a11a5b2185505d",
+    "rows.json": "2ccda1a7faa4dcf0f384a7a3ac9ce61db700cbef",
+    "source-readbacks.json": "9d5869d5462ab395fc6e8c3b7cea1f85f53a0d08"
+  }
+}
