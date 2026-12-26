@@ -1,0 +1,34 @@
+{
+  "primary": "P16 g1 width/proximity <=1e-6 gen12 then 14/15",
+  "heldoutStrong": "P16 literal 1.41421356237 pole E*−2.87, scalar bright n2 failure",
+  "P32": "heldout size same E*−2.3 gen14",
+  "proposals": {
+    "P16": {
+      "initialGen12": 1200,
+      "gen14": 500,
+      "gen15": 500,
+      "seed": "q=1 then prior q plus 1e-8 new support",
+      "L": -2.469684778
+    },
+    "P32": {
+      "gen14": 1200,
+      "seed": "q=1",
+      "L": -2.469684774
+    }
+  },
+  "floatControls": {
+    "gen12": {
+      "E": -2.4696847749202555,
+      "V": 1.1895675555706475e-9
+    },
+    "gen14": {
+      "E": -2.469684775111761,
+      "V": 1.1794121235197963e-11
+    },
+    "gen15": {
+      "E": -2.469684775113314,
+      "V": 4.920508445138694e-13
+    },
+    "warning": "Float cancellation in V; exact variance only qualified"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "sources": [
+    {
+      "name": "chain_16_P_f1_w1_g1",
+      "pin": "11fd82cf955f61914c65ccc7a851215e6e2353bf",
+      "live": "11fd82cf955f61914c65ccc7a851215e6e2353bf",
+      "same": true,
+      "rows": [
+        {
+          "E": -2.46968477,
+          "method": "ED"
+        }
+      ]
+    },
+    {
+      "name": "chain_16_P_f1_w1_g1.41421",
+      "pin": "ba61f7c81b89a5332b0a6ad41ded476cc966e032",
+      "live": "ba61f7c81b89a5332b0a6ad41ded476cc966e032",
+      "same": true,
+      "rows": [
+        {
+          "E": -2.99882816,
+          "method": "ED"
+        },
+        {
+          "E": -2.9988282058713973,
+          "method": "ED",
+          "reeval": -2.9988282058714013
+        }
+      ]
+    },
+    {
+      "name": "chain_32_P_f1_w1_g1",
+      "pin": "bb72ccec29c94cce9107571d2d9d605d0137133f",
+      "live": "bb72ccec29c94cce9107571d2d9d605d0137133f",
+      "same": true,
+      "rows": [
+        {
+          "E": -2.46931,
+          "method": "Global-Local variation"
+        },
+        {
+          "E": -2.46962,
+          "method": "variational state"
+        },
+        {
+          "E": -2.4696847239328266,
+          "method": "ED",
+          "reeval": -2.469684723932819
+        }
+      ]
+    },
+    {
+      "name": "chain_32_P_f1_w1_g1.41421",
+      "pin": "8bbdf9fedc1efae9c53a6d88d768ab4a0f677a2f",
+      "live": "8bbdf9fedc1efae9c53a6d88d768ab4a0f677a2f",
+      "same": true,
+      "rows": [
+        {
+          "E": -2.99802,
+          "method": "Global-Local variation"
+        },
+        {
+          "E": -2.99833,
+          "method": "variational state"
+        },
+        {
+          "E": -2.9988281868615685,
+          "method": "ED",
+          "reeval": -2.9988281868615694
+        }
+      ]
+    }
+  ],
+  "lower": {
+    "sha": "4626e18889aad31262aef43d444afa1638c912a8",
+    "rows": [
+      "Holstein/chain_16_P_f1_w1_g1,-24696847781/10000000000,-24696847781/10000000000,-2.4696847781,-2.4696847781,1,HOL,\"ready, double precision with allowance\",\"Bounds from `research/proved-bounds` (added 2026-12-24 by Claude, thread \"\"Prove lower bounds for our records\"\")\",190,1,0d55fde98832e9d62ecb61373a669d26d1c1cd22,https://github.com/jjoshua2/open-problems/blob/e70bf063c809c5d24512273da0fc00651523462f/CERTIFIED_LOWER_BOUNDS.md#L190",
+      "Holstein/chain_16_P_f1_w1_g1.41421,-234283497/78125000,-234283497/78125000,-2.9988287616,-2.9988287616,1,HOL,\"ready, double precision with allowance\",\"Bounds from `research/proved-bounds` (added 2026-12-24 by Claude, thread \"\"Prove lower bounds for our records\"\")\",192,1,0d55fde98832e9d62ecb61373a669d26d1c1cd22,https://github.com/jjoshua2/open-problems/blob/e70bf063c809c5d24512273da0fc00651523462f/CERTIFIED_LOWER_BOUNDS.md#L192",
+      "Holstein/chain_32_P_f1_w1_g1,-4939369549/2000000000,-4939369549/2000000000,-2.4696847745,-2.4696847745,1,HOL,\"ready, double precision with allowance\",\"Bounds from `research/proved-bounds` (added 2026-12-24 by Claude, thread \"\"Prove lower bounds for our records\"\")\",191,1,0d55fde98832e9d62ecb61373a669d26d1c1cd22,https://github.com/jjoshua2/open-problems/blob/e70bf063c809c5d24512273da0fc00651523462f/CERTIFIED_LOWER_BOUNDS.md#L191",
+      "Holstein/chain_32_P_f1_w1_g1.41421,-29988321803/10000000000,-29988321803/10000000000,-2.9988321803,-2.9988321803,1,HOL,\"ready, double precision with allowance\",\"Bounds from `research/proved-bounds` (added 2026-12-24 by Claude, thread \"\"Prove lower bounds for our records\"\")\",193,1,0d55fde98832e9d62ecb61373a669d26d1c1cd22,https://github.com/jjoshua2/open-problems/blob/e70bf063c809c5d24512273da0fc00651523462f/CERTIFIED_LOWER_BOUNDS.md#L193"
+    ]
+  },
+  "upper": {
+    "sha": "bba274e1463564411429e417cd5a63d89271a0f4",
+    "rows": []
+  }
+}

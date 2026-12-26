@@ -1,0 +1,10 @@
+{
+  "truncated": "support",
+  "zero_q": "positive",
+  "pole_below_mean": "Temple",
+  "omit_exterior": {
+    "changedR": "51434108212191573225109737730949239303959102699507014035968",
+    "wrongL": "-2469684774921"
+  },
+  "strongPoleFailure": "bright n=2"
+}

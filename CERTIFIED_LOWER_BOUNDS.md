@@ -7821,3 +7821,12 @@ Two actual finite six-site P spinless single-electron Holstein systems at t=ω=1
 |---|---:|---:|---|---|
 | Holstein/chain_6_P_f1_w1_g1 | -2.471477664240 t total/electron | -2.471477664240 | HOL-P6-FOURIER-ZERO-EXACT-TAIL | ready; exact independent full-oscillator precision upgrade, known ED calibration |
 | Holstein/chain_6_P_f1_w1_g1.41421 | -3.000756231017 t total/electron | -3.000756231017 | HOL-P6-FOURIER-ZERO-EXACT-TAIL | ready; exact independent full-oscillator precision upgrade, known ED calibration |
+
+## Exact finite P16/P32 Holstein full-oscillator Temple precision intervals
+
+Actual finite periodic spinless one-electron P16/P32 t=ω=g=1, no zero point, total/electron factor1 (not per site). Ground in k=0 by coordinate-relative modulus; exact uniform oscillator displaced shift −g²/N. Bright/dark Q excludes vacuum in reduced k0 only; directed scalar tails and diagonal-rank-one test establish physical second k0 eigenvalue floors −2.3625/−2.33125, not a global excitation gap. Original coordinate full H, H² and variance include all exterior residual rows, Temple lower plus physical Rayleigh upper. All76 q chunks182654 positive coefficients, P16 gen12/14/15 support10327/42708/86309 and P32 gen14 43310, all prior versions/controls exact replay. Strong literal g=1.41421356237 pole fails, no promotion there; missing exterior residual gives invalid lower above proven upper, malformed witness and low-pole controls rejected. P16 precision-limited ED display −2.46968477, no σ; P32 known numerical reevaluated ED inside interval, stronger trial by ~3.89pico, no new numerical record. Old HOL double-precision allowance lower gains 2.976e−9 and 5.0439e−8; first dedicated upper both. Author4ab7091867a84788d493690c5cb3460a6c8b0841, independent673d6ada391dd4e7e62d11f4c7c88a246be55a70. Not oscillator truncation, no global gap/phase or TDL. [Proof and controls](research/certified-Holstein-P16-P32-full-oscillator-Temple/INDEPENDENT_AUDIT.md). Same 1655 active, 5565 histories.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_16_P_f1_w1_g1 | -2.469684775124 t total/electron | -2.469684775124 | HOL-P16-P32-BRIGHT-DARK-TEMPLE | ready; exact independent full-oscillator Temple proof, known ED comparison |
+| Holstein/chain_32_P_f1_w1_g1 | -2.469684724061 t total/electron | -2.469684724061 | HOL-P16-P32-BRIGHT-DARK-TEMPLE | ready; exact independent full-oscillator Temple proof, known ED comparison |
