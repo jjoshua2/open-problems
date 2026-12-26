@@ -1,179 +1,77 @@
-# DMRG (block2, SU(2), 4 threads): one line per sweep
-sweep multiplets noise energy_per_site(S.S) max_discarded_weight wall_s
-1 400 yes -0.4328746400 5.67e-20 3
-2 400 yes -0.4540444366 2.01e-14 1
-3 400 yes -0.4641457244 3.37e-06 25
-4 400 no -0.4661775683 3.36e-05 36
-5 400 no -0.4667430772 8.90e-05 31
-6 400 no -0.4669450958 1.17e-04 24
-7 800 yes -0.4674959526 5.48e-07 64
-8 800 yes -0.4677450542 3.69e-05 154
-9 800 no -0.4678163508 6.24e-05 172
-10 800 no -0.4678419344 7.70e-05 152
-11 800 no -0.4678520577 8.48e-05 135
-12 800 no -0.4678568699 8.95e-05 161
-13 800 no -0.4678596061 9.27e-05 170
-S.S per site after the last truncation -0.46785521091329973 last sweep -0.46785960612898136
-bond dimensions, largest 3418 multiplets 800 1354.1 MB, 70 s
+# DMRG (block2, SU(2), 4 threads), continued from our first entry: sweep, multiplets, n = with noise, total energy and energy per site (S.S)
+2 1100 n E=-187.205980 E/N=-0.468014950 dw=2.36e-05 324s
+3 1100   E=-187.216754 E/N=-0.468041884 dw=5.07e-05 484s
+4 1100   E=-187.220886 E/N=-0.468052216 dw=6.04e-05 439s
 
-# op_verify.py mps-score --instance-file square_100_O_0.6.json --mps J1J2-square_100_O_0.6-D800.h5 --seed 1 --variance no
-[mps] J1J2/square_100_O_0.6: J1J2/square_100_O_0.6: 342 pair terms, 0 on-site terms, max D 35; chi_max 3418; <H> needs 1.41e+03 Tflop, 10.7 GB; file 12.8 GB
+# Final sweeps at the chosen bond sizes: total energies (S.S)
+two-site sweeps at the chosen bonds [-187.21994577289257, -187.18056177677946] 467s
+one-site sweeps [-187.1803542119824, -187.18060913511258, -187.18076010242677] 677s
+center 99
+energy -187.18076010242666 per site -0.46795190025606664
+packed 3 706s
+
+# multiplets kept at each bond
+1 1 2 3 6 10 20 35 70 126 252 452 636 709 798 807 859 835 888 859 979 889 937 894 941 900 928 881 910 876 918 873 911 888 934 905 944 898 939 901 995 899 940 903 953 912 941 897 925 888 937 883 924 895 940 911 951 903 942 903 995 895 938 897 946 904 935 888 914 878 920 873 910 881 929 900 940 895 939 893 979 853 884 833 858 807 797 709 636 452 252 126 70 35 20 10 6 3 2 1 1
+
+# build.py
+J1J2-square_100_O_0.6-sized.h5 1674.2 MB, largest bond 3841, sha256 367ef7d342b0a6f4625985e85c8571be51d32df36b31326224ce2e50c220c2df 135 s
+
+# op_verify.py mps-score --instance-file square_100_O_0.6.json --mps J1J2-square_100_O_0.6-sized.h5 --seed 1 --variance no
+[mps] J1J2/square_100_O_0.6: J1J2/square_100_O_0.6: 342 pair terms, 0 on-site terms, max D 35; chi_max 3841; <H> needs 1.95e+03 Tflop, 11.9 GB; file 15.7 GB
 [mps] contraction layers=1: site 8/100, 0.1 s
-[mps] contraction layers=1: site 16/100, 263.6 s
-[mps] contraction layers=1: site 24/100, 577.1 s
-[mps] contraction layers=1: site 32/100, 1001.0 s
-[mps] contraction layers=1: site 40/100, 1499.5 s
-[mps] contraction layers=1: site 48/100, 1967.0 s
-[mps] contraction layers=1: site 56/100, 2491.2 s
-[mps] contraction layers=1: site 64/100, 2972.0 s
-[mps] contraction layers=1: site 72/100, 3417.6 s
-[mps] contraction layers=1: site 80/100, 3859.7 s
-[mps] contraction layers=1: site 88/100, 4356.7 s
-[mps] contraction layers=1: site 96/100, 4429.7 s
-[mps] contraction layers=1: site 100/100, 4429.7 s
-[mps-score] E/site -0.467855210913 (exact contraction), status warn, qualified True; format pass; size pass; real pass; sector pass; stated energy pass; sampling warn
+[mps] contraction layers=1: site 16/100, 292.6 s
+[mps] contraction layers=1: site 24/100, 1130.5 s
+[mps] contraction layers=1: site 32/100, 1741.5 s
+[mps] contraction layers=1: site 40/100, 2389.3 s
+[mps] contraction layers=1: site 48/100, 3074.2 s
+[mps] contraction layers=1: site 56/100, 3744.3 s
+[mps] contraction layers=1: site 64/100, 4420.8 s
+[mps] contraction layers=1: site 72/100, 5102.7 s
+[mps] contraction layers=1: site 80/100, 5727.2 s
+[mps] contraction layers=1: site 88/100, 6326.1 s
+[mps] contraction layers=1: site 96/100, 6360.3 s
+[mps] contraction layers=1: site 100/100, 6360.3 s
+[mps-score] E/site -0.467951900256 (exact contraction), status warn, qualified True; format pass; size pass; real pass; sector pass; stated energy pass; sampling warn
 
-# scorecard, without the list of bond dimensions
+# scorecard, without the lists of sites and bonds
 {
  "instance_id": "J1J2/square_100_O_0.6",
  "kind": "mps",
  "deterministic": true,
  "seed": 1,
- "state": "J1J2-square_100_O_0.6-D800.h5",
- "state_hash": "aff33e2a9951127a6a5d156e8fd6d66ed12540ace85536360af995593bad3a31",
- "chi_max": 3418,
+ "state": "J1J2-square_100_O_0.6-sized.h5",
+ "state_hash": "367ef7d342b0a6f4625985e85c8571be51d32df36b31326224ce2e50c220c2df",
+ "chi_max": 3841,
  "dtype": "float64",
- "site_order": [
-  0,
-  1,
-  2,
-  3,
-  4,
-  5,
-  6,
-  7,
-  8,
-  9,
-  19,
-  18,
-  17,
-  16,
-  15,
-  14,
-  13,
-  12,
-  11,
-  10,
-  20,
-  21,
-  22,
-  23,
-  24,
-  25,
-  26,
-  27,
-  28,
-  29,
-  39,
-  38,
-  37,
-  36,
-  35,
-  34,
-  33,
-  32,
-  31,
-  30,
-  40,
-  41,
-  42,
-  43,
-  44,
-  45,
-  46,
-  47,
-  48,
-  49,
-  59,
-  58,
-  57,
-  56,
-  55,
-  54,
-  53,
-  52,
-  51,
-  50,
-  60,
-  61,
-  62,
-  63,
-  64,
-  65,
-  66,
-  67,
-  68,
-  69,
-  79,
-  78,
-  77,
-  76,
-  75,
-  74,
-  73,
-  72,
-  71,
-  70,
-  80,
-  81,
-  82,
-  83,
-  84,
-  85,
-  86,
-  87,
-  88,
-  89,
-  99,
-  98,
-  97,
-  96,
-  95,
-  94,
-  93,
-  92,
-  91,
-  90
- ],
  "local_basis": "spin-half",
  "producer": "block2 (SU(2) DMRG), expanded with Clebsch-Gordan coefficients",
  "cost": {
-  "tflop_energy": 1410.36448939808,
-  "tflop_variance": 49288.96706879045,
-  "gb_energy": 10.725312608,
-  "gb_variance": 233.034258208,
-  "gb_mps": 12.751967744,
-  "chi_max": 3418,
+  "tflop_energy": 1952.467285142912,
+  "tflop_variance": 68129.94912942516,
+  "gb_energy": 11.938881944,
+  "gb_variance": 274.363174984,
+  "gb_mps": 15.748355104,
+  "chi_max": 3841,
   "mpo_D_max": 35,
   "scaling": "flop ~ 4 N chi^3 d D (<H>), 4 N chi^3 d D^2 (<H^2>); memory ~ 2 chi^2 D (<H>), 2 chi^2 D^2 (<H^2>)"
  },
  "mpo": "J1J2/square_100_O_0.6: 342 pair terms, 0 on-site terms, max D 35",
- "contraction_wall_s": 4429.721836008,
- "log_norm": 9.769962616701378e-15,
- "sector_deviation": -5.495323605393213e-16,
- "stated_energy_total": -187.1420843653199,
+ "contraction_wall_s": 6360.303284855996,
+ "log_norm": 2.042810365310288e-14,
+ "sector_deviation": 0.0,
+ "stated_energy_total": -187.18076010242666,
  "variance_total": null,
- "variance_skipped": "<H^2> needs 233 GB, 4.93e+04 Tflop (limit 24.0 GB)",
+ "variance_skipped": "<H^2> needs 274 GB, 6.81e+04 Tflop (limit 24.0 GB)",
  "gates": [
   {
    "name": "format",
    "status": "pass",
-   "detail": "100 sites, spin-half, chi_max 3418, float64"
+   "detail": "100 sites, spin-half, chi_max 3841, float64"
   },
   {
    "name": "size",
    "status": "pass",
-   "detail": "10.7 GB, 1.41e+03 Tflop"
+   "detail": "11.9 GB, 1.95e+03 Tflop"
   },
   {
    "name": "real",
@@ -183,27 +81,27 @@ bond dimensions, largest 3418 multiplets 800 1354.1 MB, 70 s
   {
    "name": "sector",
    "status": "pass",
-   "detail": "<(S^z_total)^2> = -5.50e-16 (limit 1e-08; the instance's sector is {'Sz': 0.0})"
+   "detail": "<(S^z_total)^2> = 0.00e+00 (limit 1e-08; the instance's sector is {'Sz': 0.0})"
   },
   {
    "name": "stated energy",
    "status": "pass",
-   "detail": "verifier -187.142084365320, file -187.142084365320, relative difference 3.04e-16 (limit 1e-08); "
+   "detail": "verifier -187.180760102426, file -187.180760102427, relative difference 5.62e-15 (limit 1e-08); "
   },
   {
    "name": "sampling",
    "status": "warn",
-   "detail": "skipped: needs about 27.3 GB > 8.0 GB"
+   "detail": "skipped: needs about 33.5 GB > 8.0 GB"
   }
  ],
  "status": "warn",
  "qualified": true,
- "energy_total": -187.14208436531985,
+ "energy_total": -187.1807601024256,
  "sigma_total": 0.0,
- "energy_per_site": -0.4678552109132996,
+ "energy_per_site": -0.46795190025606404,
  "sigma_per_site": 0.0,
  "method": "exact MPS contraction",
- "wall_s": 4780.302096316001,
+ "wall_s": 7012.374700161003,
  "n_samples": null,
  "record": {
   "energy_total": -187.009638083,
@@ -211,10 +109,7 @@ bond dimensions, largest 3418 multiplets 800 1354.1 MB, 70 s
   "method": "DMRG",
   "bound_type": "variational"
  },
- "margin_per_site": 0.00033111570579961834,
+ "margin_per_site": 0.000427805048564025,
  "verifier": "op-verify 1 (qrec_verify v1.14.3)",
- "__METRIC__": -0.4678552109132996
+ "__METRIC__": -0.46795190025606404
 }
-
-# converter check on 4x4 (own test cell, not a leaderboard row), all gates
--0.4690973091379752 pass {'format': 'pass', 'size': 'pass', 'real': 'pass', 'sector': 'pass', 'stated energy': 'pass', 'sampling': 'pass', 'variance': 'pass'}
