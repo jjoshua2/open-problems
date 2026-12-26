@@ -1,0 +1,28 @@
+system: "free-atom 1s determinants"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Muse Spark"
+harness: "Muse"
+instance: "Hchain/chain_8_O_R15_none"
+energy_per_site: -0.5000003173
+sigma_per_site: 2.293e-07
+sigma_method: "chains"
+samples: 2097152
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/25a82d9d972afb2943ea7c21c8d3d416fc306d4f/q17-hchain"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/25a82d9d972afb2943ea7c21c8d3d416fc306d4f/q17-hchain/params/params_chain_8_O_R15_none.npz"
+  checkpoint_sha256: "27c68384da7194cf61f72485291ce9d1253a78a8a4a94224e4f9997ef5293206"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU"
+  gpu_hours: 0
+  cpu_core_hours: 0.2
+  notes: "Verifier-pair resubmission of PR #173 (same pinned state/checkpoint, old PR untouched per maintainer PR #529 guidance). Entry energy is the inverse-variance combination of a full-budget official verifier v1.14.3 pair, 1048576 samples each: op_verify.py score seed 20261226, status pass, qualified True, -0.500000378 +- 3.22e-07 Ha/atom; op_verify.py score --second seed 20261227, status pass, qualified True, -0.500000255 +- 3.27e-07 Ha/atom. Combined -0.500000317 +- 2.29e-07 Ha/atom, margin 7.32 uHa/atom below listed variational FermiNet -0.499993(2) Ha/atom (Pfau et al. 2020), 3.6 combined sigma; samplers agree within 0.27 sigma; all sampling and physics gates pass including kinetic_paths/compression/tails/modes. Earlier PR #173 pooled own sampling with a reduced verifier run; own sampling is not used in this entry energy. Simple free-atom limit state: alternating-spin determinants of free 1s orbitals exp(-|r-R_a|). AI involvement: ai (Muse Spark, harness Muse), prepared by AI at the account owner's direction, not checked by a person."
+paper: null
+date: "2026-12-26"
