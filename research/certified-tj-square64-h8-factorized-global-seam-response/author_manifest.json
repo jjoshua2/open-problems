@@ -1,0 +1,40 @@
+{
+  "scope": "Actual finite projected tJ/square_64_P_h8_J0.4 global seam-hop response exact conservative variational upper; pending independent review",
+  "source": "b1a8b6970b2ccd166bcbf38f6795a425a4d2c489",
+  "outward_total": "-39767945994486/1000000000000",
+  "prior": "6a445abd2197664d6b618e29f02d27aae5cf4da0",
+  "files": {
+    "AUTHOR_PROOF.md": {
+      "sha": "fc5c8e359f0834aff6c2083e3a9fdb78b2e47835",
+      "chars": 8740
+    },
+    "verify.py": {
+      "sha": "168bcefbf312d39304a9fc27e3c14623c28e431e",
+      "chars": 59293
+    },
+    "seed_inputs.json": {
+      "sha": "b2bd31f2eb10337b82cf966d48f4e540dbbd91d0",
+      "chars": 5928
+    },
+    "result.json": {
+      "sha": "bad73f04a103cf2f444716c46f42d2edccbb00c8",
+      "chars": 18374
+    },
+    "physical.json": {
+      "sha": "9b4eb87f41c7e6ad5f0788922ab11711129845fd",
+      "chars": 11219
+    },
+    "proposal.py": {
+      "sha": "98e84e65f6f16fbd647ade4c13e5b37c5fcc5321",
+      "chars": 7225
+    },
+    "source_readback.json": {
+      "sha": "d040fd8cdb383304322df7cca9a0537b4bc1eb36",
+      "chars": 2063
+    },
+    "author_replay.log": {
+      "sha": "a58304ba0bf7ac2662729b385830f3a16b72078f",
+      "chars": 522
+    }
+  }
+}

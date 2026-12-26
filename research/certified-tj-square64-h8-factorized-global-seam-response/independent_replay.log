@@ -1,0 +1,10 @@
+old exact archive pin SHA cc541388d926209fdc52e3d15f61ec792f1c16d4bb2260560029cd6c162841eb base+cheb+prior entire objects identical
+Old independent archive SHA ac520eb751941093093eab7914ddef724714c74ad1b86b5bc7ff81d80ab3d527 matched.
+spin-major seed literal exact 138574881286241946865100 -12512965215403678815669156
+charge 1 102960 all 144 G/H each 6 primes PASS, bounds 2471039991104256008006169600
+charge -1 960960 all 144 G/H each 6 primes PASS, bounds 23063039916973056074724249600
+oldU -39.53238598559237
+U -39.7679459944861
+all128 literal bonds, 8 pair sectors, conservative retained terms PASS
+all six weighted-event caps [82176874, 66604642, 120290608, 184990691, 218359067, 956787115] PASS
+all original and new pairing duals, A/singlet/spin PASS 9.4622522252855 0.1780925492211419

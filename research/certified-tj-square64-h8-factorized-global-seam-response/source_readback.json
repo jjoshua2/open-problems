@@ -1,0 +1,80 @@
+[
+  {
+    "sha": "b1a8b6970b2ccd166bcbf38f6795a425a4d2c489",
+    "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data/tJ/square_64_P_h8_J0.4.json",
+    "id": "tJ/square_64_P_h8_J0.4",
+    "params": {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 28,
+      "N_dn": 28,
+      "nn_term": true
+    },
+    "cluster": "8 x 8 torus (arXiv:cond-mat/0110460: '8 holes on the 8 x 8 lattice', PBC clusters)",
+    "rows": [
+      {
+        "energy": -42.67008,
+        "sigma": 0.00384,
+        "method": "FN-GFMC",
+        "bound_type": "projected"
+      },
+      {
+        "energy": -42.944,
+        "sigma": 0.064,
+        "method": "VMC",
+        "bound_type": "extrapolated"
+      },
+      {
+        "energy": -41.13024,
+        "sigma": 0.00512,
+        "method": "VMC",
+        "bound_type": "variational"
+      },
+      {
+        "energy": -42.4554715306,
+        "sigma": 0.00358417666027,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "sha": "b1a8b6970b2ccd166bcbf38f6795a425a4d2c489",
+    "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/tJ/square_64_P_h8_J0.4.json",
+    "id": "tJ/square_64_P_h8_J0.4",
+    "params": {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 28,
+      "N_dn": 28,
+      "nn_term": true
+    },
+    "cluster": "8 x 8 torus (arXiv:cond-mat/0110460: '8 holes on the 8 x 8 lattice', PBC clusters)",
+    "rows": [
+      {
+        "energy": -42.67008,
+        "sigma": 0.00384,
+        "method": "FN-GFMC",
+        "bound_type": "projected"
+      },
+      {
+        "energy": -42.944,
+        "sigma": 0.064,
+        "method": "VMC",
+        "bound_type": "extrapolated"
+      },
+      {
+        "energy": -41.13024,
+        "sigma": 0.00512,
+        "method": "VMC",
+        "bound_type": "variational"
+      },
+      {
+        "energy": -42.4554715306,
+        "sigma": 0.00358417666027,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  }
+]
