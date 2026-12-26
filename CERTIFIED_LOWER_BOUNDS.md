@@ -7549,3 +7549,11 @@ Exact full continuum dilation at fixed neutral H chain length, unit geometry and
 | HubbardHolstein/chain_32_A_e32_U2_w5_g3.4641 | -436749/100000 t/site | -436749/3125 | HH-DIMENSIONLESS-DECOUPLED-TRIMER-TAIL | ready; independently audited full infinite oscillator fixed species lower |
 | HubbardHolstein/chain_32_O_e32_U2_w5_g3.4641 | -1741121/400000 t/site | -1741121/12500 | HH-DIMENSIONLESS-DECOUPLED-TRIMER-TAIL | ready; independently audited full infinite oscillator fixed species lower |
 | HubbardHolstein/chain_504_A_e504_U2_w5_g3.4641 | -436749/100000 t/site | -27515187/12500 | HH-DIMENSIONLESS-DECOUPLED-TRIMER-TAIL | ready; independently audited full infinite oscillator fixed species lower |
+
+### Exact heldout boron n4 sparse continuum comparison lower (2026-12-26 UTC)
+
+[Exact author proof](research/certified-atomic-b-n4-sparse-comparison/README.md), [independent PASS](research/certified-atomic-b-n4-sparse-comparison/independent/INDEPENDENT_AUDIT.md), [exact rows](research/certified-atomic-b-n4-sparse-comparison/rows.json). One existing actual fixed3up2dn all-electron neutral B lower −26.23→−25.90 Ha (+.33). Same frozen Li n4 pair reserve and Be sparse row-weight method, no charge universal assumption. Exact complete n4 and exterior n≥5 spectral/count treatment, 64 representative parity/count blocks (48441 dimensions), 5377425 nonzero metric checks and6471833 allowed pair applications. Strict positive weighted comparison margin; selected −25.8 unsigned comparison matrix exact negative direction for both γ=.011 and .014, not physical upper/all-method obstruction. B+ exact source path absent, no invented ion row; prior Li/Be preserved, stronger reported nominal, no global record/upper/TDL/phase change. Corrected final peer cosmetic sign note, exact negative fractions unchanged.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---|---|---|---|
+| Atom/B_q0_s1_none | -259/10 Ha | -259/10 | ATOM-B-N4-SPARSE-COMPARISON | ready; independent exact full continuum fixed species lower; no physical upper or global record |

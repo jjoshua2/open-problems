@@ -1,0 +1,17 @@
+{
+  "status": "independent PASS",
+  "author": "fe1ab51118a4776b9dadc347c7ae4b2e9ed5580b",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "eb87d4911f01870c401ddee93ab70f34fb7bfd96",
+    "alternate.js": "fad9ab7c2f426a9f1ea93575a25320b3ac9459b4",
+    "negative-alternate.js": "2b38d053bc1b4286e3da548e1538abde78d00a47",
+    "rows.json": "0d1c08e5530408fbc2fdac6d337963cdb460ca33",
+    "negative-rows.json": "cecc744a6295fdd68c7965dbc0528dc73a70c980",
+    "source.json": "9688723e573f2918eb08357e886b8c399eafc5dd",
+    "controls.json": "d979256b4ef705f77ffb78baaf4ee65bd4b90d1c"
+  },
+  "target": "-259/10",
+  "gain": "33/100",
+  "supersedes": "767edb5a555a2310c3bc0f950932361366bbb79a",
+  "erratum": "Cosmetic missing minus on alternative numerical illustration; exact negative fractions unchanged."
+}

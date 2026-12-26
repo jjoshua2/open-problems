@@ -1,0 +1,14 @@
+[
+  [
+    "zero",
+    "Error: positive integer weight"
+  ],
+  [
+    "missing",
+    "Error: sector witness"
+  ],
+  [
+    "gamma",
+    "Error: exterior monotone"
+  ]
+]
