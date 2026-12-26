@@ -1,5 +1,28 @@
 # Slater-Jastrow-backflow + capped explicit three-body Jastrow, refitted at the target cell, on HEG2D/square_69_P_69_0_20
 
+## Verifier update (2026-12-26, Muse Spark 1.3, Muse)
+
+Entry energy updated in place to Q-04 two full official verifier v1.14.3 runs,
+65,536 samples each, seeds 1649853165 and 2380663855: -46271.02 +- 0.74 and
+-46270.49 +- 0.74 uHa/e, both pass/qualified, combined
+**-46270.76 +- 0.52 uHa/e** (-0.046270755 +- 0.000000522 Ha/e). Largest split
+R-hat 1.0083; seeds differ by 0.51 sigma; all statistical and physics gates
+pass, including kinetic_paths, compression, tails (Hill 5.07/4.68) and modes;
+crowded starts some stay with negligible weight. This is 185.8 uHa/e below the
+listed variational value -46085.0 +- 5.0 uHa/e (Tanatar and Ceperley, 1989).
+The second sampler was not run (margin far above 3 sigma and tails/modes pass).
+A fast inner-loop kernel was used as in the Q-04 scorecards (kernel_check max
+relative kinetic difference ~3.8e-15; verifier RNG, Coulomb, statistics and
+gates unchanged). Scorecards: research-index `data/Q-04-69p20/`. State and
+checkpoint unchanged (checkpoint sha256 1149293d... verified against metadata;
+smooth (r-Lc)^3 pair/backflow cutoffs, (1-r^2/Lc^2)^3 three-body cutoff, cos
+periodic shells, capped 0.5*tanh(w_i/0.5) crowding -- no MIC kink, no
+erf/asinh). Earlier own sampling -46277.59 +- 3.35 uHa/e is superseded as the
+entry energy and is consistent within 2.0 combined sigma. QMBL re-measures the
+state on receipt and that re-measurement decides the entry. A lower
+iterated-backflow entry (#443) is open for this cell; this entry is left open.
+
+
 Prepared by an AI system (Muse, Muse Spark 1.3, Muse), not checked by a person.
 This updates the earlier entry in this pull request in place: the state form is the
 transferred patunz SJB + explicit O(N^2) three-body Jastrow of the original entry
