@@ -1,0 +1,10 @@
+{
+  "author": "4aaeedcbac521e11136a37361a38dbe9eb208417",
+  "verdict": "PASS rank2 collective erasure and stronger matched comparator; no phase",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "5d17a7fa5c36be349c83d8be6c2e03c89da777ad",
+    "independent_checker.py": "221ea0c96f00a53f5307766a0d9fca0d1dd47030",
+    "independent.log": "0585dd1c9ffa5a1a9c67ad57832aaf776713792a",
+    "independent_sources.json": "be2b7cdba62462d69806501b44f4b97b45901002"
+  }
+}
