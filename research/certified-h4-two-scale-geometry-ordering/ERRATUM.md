@@ -1,0 +1,2 @@
+# Attribution-only mandatory erratum to 31d3375dd44e50d6917654e98ad694292106e98d
+The original README mislabeled strongest nominal -2.1307/-2.1257 Ha as VMC. Literal official source identifies these as projected LR-DMC; actual listed VMC -2.12932/-2.12477 Ha. Both remain stronger than the certified variational upper; no nominal record. Same Hamiltonian, exact trial, directed integral enclosure, finite ordering and nonwins unchanged. Original README historical; corrected README supersedes it.

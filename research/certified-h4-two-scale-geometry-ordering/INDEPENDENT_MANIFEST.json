@@ -1,0 +1,10 @@
+{
+  "author": "31d3375dd44e50d6917654e98ad694292106e98d",
+  "mandatoryCorrected": "fda9f35fa45022eef4be89e5aebd5892b597b6d4",
+  "verdict": "PASS",
+  "files": {
+    "AUDIT.md": "30a45c8551173301b8da97fb5402832489e9b36b",
+    "alternate.js": "f7db45520d865593bd9d930aea82c576749d80da",
+    "independent-results.json": "20141c48c6dc70738efd1aa7bcb9e9edd7e89749"
+  }
+}

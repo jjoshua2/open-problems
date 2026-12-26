@@ -1,0 +1,17 @@
+{
+  "original": "31d3375dd44e50d6917654e98ad694292106e98d",
+  "scope": "attribution only; all exact rows unchanged",
+  "files": {
+    "README.md": "026bc1b3885cc33ecda0f7c8d139fc0d671fdf21",
+    "verify.js": "45c23a83635940940e83d9e8379d054fbe860dea",
+    "witnesses.json": "091d468159a046174770d7a87da63e7bb608d9e2",
+    "exact-rows.json": "76c88af13f4439b99e5b0f3e2bbd39049a6babbe",
+    "comparisons.json": "8bc09fef6da432a36f8bb0310b8f383808192d18",
+    "screen-8orbital.js": "8d35badb29c124158a9ee5060debb14b4e0f8b67",
+    "screen-4orbital.js": "2619c8c00030c31d36a26e61a4d740a9060127b7",
+    "screen-results.json": "230d3734a43c36e99d7943b5cc925efab870dbb1",
+    "sources.json": "4811f4cfe306c387cafaf6ca34cb3b8ce8879e61",
+    "README.original.md": "57a4a4766d2d8c51fcd336697cd68cd7f36d26db",
+    "ERRATUM.md": "a763036993bf7f3244fe2aa09b2f9518de75b10e"
+  }
+}
