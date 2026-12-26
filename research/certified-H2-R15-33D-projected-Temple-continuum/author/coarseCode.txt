@@ -1,0 +1,30 @@
+const S=10n**60n,ceil=(x,y)=>(x+y-1n)/y,up=(a,b)=>ceil(a*b,S),down=(a,b)=>a*b/S,rat=(a,b=1n)=>ceil(BigInt(a)*S,BigInt(b)),pow=(x,n)=>{let a=S;while(n--)a=up(a,x);return a},sqrt=x=>{let a=0n,b=S*10000000000n;while(b*b<x*S)b*=2n;while(b-a>1n){let m=(a+b)>>1n;if(m*m>=x*S)b=m;else a=m}return b},F=n=>{let a=1n;for(let i=2;i<=n;i++)a*=BigInt(i);return a},B=(n,k)=>F(n)/(F(k)*F(n-k));
+function expneg(x){let t=S,s=S;for(let i=1;i<=160;i++){t=down(t,x)/BigInt(i);s+=t}return ceil(S*S,s)}
+function C(k){let sum=0n;for(let j=3;j<=2*k-1;j+=2)sum+=BigInt((2*k+3-j)*(j+1));return rat(16n*sum,BigInt((2*k+1)*2*(k+1)*(2*k+3))*BigInt((2*k+4)*(2*k+5)))}
+function near(T,step,K,P){let R=15n*S,d=0n,w=0n,weighted=0n;let coeff=Array.from({length:K+1},(_,k)=>k<2?0n:C(k));
+for(let i=0n;i<T;i+=step){let t=i+step;if(t>T)t=T;let x=ceil(t*t,225n*S),p=up(x,x),all=0n,rem=0n;for(let k=2;k<=K;k++){let term=up(coeff[k],p);all+=term;if(k>=6)rem+=term;p=up(p,x)}let tail=ceil(up(rat(8,15),p)*S,BigInt(2*K+3)*(S-x));all+=tail;rem+=tail;
+let m=up(up(pow(t,5),expneg(2n*i)),t-i);m=ceil(m,225n);d+=up(m,rem);w+=up(m,all);let q=0n;for(let j=0;j<P.length;j++)q+=up(P[j],pow(t,j));weighted+=up(up(m,all),up(q,q))}
+return {d,w,weighted}}
+function gamma(n,T){let a=0n;for(let j=0;j<=n;j++)a+=ceil(pow(T,n-j)*F(n)/F(n-j),2n**BigInt(j+1));return up(a,expneg(2n*T))}
+function mom(k){return rat(F(k+2),2n**BigInt(k+1))}
+function oldTail(P,T,b){let d=15n*S-b,p=0n,nuc=0n,pair=0n;for(let k=0;k<P.length;k++){let w=P[k];if(!w)continue;p+=up(up(w,rat(8,15)),gamma(k+5,T));for(let i=0;i<=k;i++)nuc+=up(up(up(w,pow(d,i)),mom(k-i)),B(k,i)*S); // pair polynomial expand no subtraction rounding
+let val=0n;for(let j=0;j<=k+2;j++){let f=F(k+2)/F(k+2-j),g=j<=k?F(k)/F(k-j):0n;val+=ceil(pow(d,k+2-j)*(3n*f-g),3n*2n**BigInt(j+1))}pair+=up(w,val)}
+nuc=up(up(4n*b,expneg(2n*d)),nuc);pair=up(up(2n*b,expneg(2n*d)),pair);
+return 4n*(ceil(p,225n)+3n*ceil(p*S,down(b,b))+2n*nuc+pair)}
+// For t>=T< R: conditional radii u/t beta(3,3), difference radius w/t density (15x²−5x⁴)/4.
+function tail(P,T,b){if(T>15n*S||T<10n*S)throw Error("T");
+let p=0n;for(let k=0;k<P.length;k++)if(P[k])p+=up(up(P[k],rat(8,15)),gamma(k+5,T));
+// ∫_0^t log((R+w)/|R-w|)dw <= (19/5)R when t<=2R, and +(11/10)(t−2R) otherwise.
+// For t>=T, dividing by t² yields max at T or t=2R; derivative on tail negative.
+let geom=ceil(rat(19,10)*S,down(T,T)); // bound divided by 2R
+let momentN=up(rat(40,9),geom),momentPair=up(rat(5,2),geom);
+return 2n*up(p,rat(1,225)+2n*momentN+momentPair)}
+function conv(a,b){let c=Array(a.length+b.length-1).fill(0n);for(let i=0;i<a.length;i++)for(let j=0;j<b.length;j++)c[i+j]+=up(a[i],b[j]);return c}
+function prolate(k){let d=15n*S;let v=0n;for(let j=0;j<=k+2;j++){let f=F(k+2)/F(k+2-j),g=j<=k?F(k)/F(k-j):0n;v+=ceil(pow(d,k+2-j)*(3n*f-g),6n)}return up(v,expneg(d))}
+function cross(P,p=0){let ans=0n;for(let k=0;k<P.length;k++){if(!P[k])continue;for(let i=0;i<=k;i++){let a=prolate(i),b=prolate(k-i);if(p){let b0=3n;a=ceil(a,b0**BigInt(p))+up(ceil(4n*b0**BigInt(3-p)*pow(15n*S,i),BigInt(3-p)),expneg(15n*S))}ans+=B(k,i)*up(P[k],up(a,b))}}return ans}
+function full(T,K,Qenv,Aenv,polyNorm,directMean,N){let n=near(T,rat(1,40),K,Qenv),tailW=tail([S],T,0n),lowTail=0n;for(let k=2;k<=5;k++)lowTail+=up(rat(1n,15n**BigInt(2*k+2)),up(C(k),gamma(2*k+5,T)));let delta=n.d+pow(sqrt(tailW)+sqrt(lowTail),2),weighted=n.weighted+tail(conv(Qenv,Qenv),T,0n);let directRes=pow(sqrt(polyNorm)+sqrt(delta)+sqrt(weighted),2);
+let Penv=Qenv.slice();Penv[0]+=S;let P2=conv(Penv,Penv),overlap=cross(P2),crossE=ceil(cross(P2),15n)+3n*cross(P2,1)+cross(conv(Penv,Aenv)),crossRes=8n*(ceil(cross(P2),225n)+3n*cross(P2,2))+2n*cross(conv(Aenv,Aenv));
+// N is lower norm; directMean is positive upper absolute shifted direct numerator. Sym mean lower using norm lower; mean upper safely positive crossE/norm lower.
+let normLo=N-overlap;if(normLo<=0n)throw Error("norm");let meanNeg=ceil((directMean+crossE)*S,normLo),meanHi=ceil(crossE*S,normLo),variance=ceil((directRes+(crossRes<directRes?crossRes:directRes))*S,normLo),gap=197342666666666666n*S/1000000000000000000n-meanHi;if(gap<=0n)throw Error("gap");let Lneg=meanNeg+ceil(variance*S,gap);
+return {near:n.d,tailW,lowTail,delta,weighted,directRes,overlap,crossE,crossRes,meanNeg,meanHi,variance,gap,Lneg}}
+return {S,ceil,up,down,rat,pow,sqrt,F,B,expneg,C,near,gamma,mom,tail,full};
