@@ -1,0 +1,10 @@
+function alternate(A,C,p){
+let Q=new Float64Array(1<<20),pc=x=>{let n=0;while(x){n++;x&=x-1}return n};let group=(m,g)=>{let occ=[],sign=1,u=0;for(let i=0;i<20;i++)if(m>>i&1){let x=i%4,y=i>>2;if(g&1)x=3-x;if(g&2)y=4-y;let j=x+4*y;for(let k of occ)if(k>j)sign=-sign;occ.push(j);u|=1<<j;}if(g&4){for(let i of occ)if((i>>2)%2)sign=-sign;u^=(1<<20)-1}return [u,sign]};
+let reps=new Set,support=0;for(let [m,z]of C){if(reps.has(m)||pc(m)!==10||!Number.isSafeInteger(z)||!z)throw Error("repr");reps.add(m);for(let g=0;g<8;g++){let [u,s]=group(m,g),v=z*s*(pc(g&p)%2?-1:1);if(u<m||pc(u)!==10)throw Error("canonical");if(!Q[u])support++;else if(Q[u]!==v)throw Error("sign");Q[u]=v}}
+let diagTerms=[],hopTerms=new Map;for(let [kind,h,z,c]of A.coeff){if(kind==="Z")diagTerms.push([z,c]);else{let k=h.join(',');if(!hopTerms.has(k))hopTerms.set(k,{h,t:[]});hopTerms.get(k).t.push([z,c])}}
+let dz=(m,S)=>S.reduce((v,i)=>v*((m>>i&1)?1:-1),1),D=Array(65536),hops=[...hopTerms.values()].map(x=>({...x,coef:new Int32Array(65536)}));
+for(let m=0;m<65536;m++){D[m]=diagTerms.reduce((v,[S,c])=>v+c*dz(m,S),0);for(let e of hops){let [i,j]=e.h;if((m>>i&1)!==(m>>j&1))e.coef[m]=e.t.reduce((z,[S,c])=>z+c*dz(m,S),0)}}
+let N=0n,H=[0n,0n],counts=[0,0];for(let m=0;m<Q.length;m++)if(Q[m]){let q=BigInt(Q[m]);N+=q*q;for(let g=0;g<2;g++){let offset=g*4,mask=(m>>>offset)&65535;H[g]+=q*q*BigInt(D[mask]);for(let e of hops){let c=e.coef[mask];if(!c)continue;let [i,j]=e.h.map(x=>x+offset);if(!(m>>i&1)){[i,j]=[j,i]}if(!(m>>i&1)||(m>>j&1))throw Error("occupancy");let w=m^(1<<i),sign=(-1)**(pc(m&((1<<i)-1))+pc(w&((1<<j)-1))),u=w|(1<<j);if(Q[u]){H[g]-=q*BigInt(Q[u])*BigInt(c*sign);counts[g]++;}}}}
+let total=H[0]+H[1],den=9600000n*N,num=den+total*10n**0n,scaled=num*10n**12n,ceil=scaled/den+(scaled%den>0n?1n:0n);
+return {N:String(N),H:String(total),H0:String(H[0]),H1:String(H[1]),counts,support,reps:C.length,siteUp12:String(ceil)};
+}
