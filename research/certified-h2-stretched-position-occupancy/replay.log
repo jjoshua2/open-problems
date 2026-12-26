@@ -1,0 +1,17 @@
+Hchain/chain_2_O_R10_none eps 0.002956617769 E1 lower -0.808659429468 trial energy upper -0.9999953610531488 trace distance 0.104366582478
+r 7/4 all-single 0.356880076 prior event 0.0 prior mean 0.292164474692
+r 9/4 all-single 0.578603855 prior event 0.0 prior mean 0.0
+r 3 all-single 0.775532376 prior event 0.225947551532 prior mean 0.437845058457
+r 4 all-single 0.868310713 prior event 0.0 prior mean 0.0
+r 9/2 all-single 0.883203866 prior event 0.0 prior mean 0.0
+r 5 all-single 0.890098266 prior event 0.0 prior mean 0.0
+opposite half-space 0.895356986 same-side upper 0.104643014
+Hchain/chain_2_O_R15_none eps 0.001259820404 E1 lower -0.8026193895353333 trial energy upper -0.999999999156404 trace distance 0.014499014777
+r 3 all-single 0.865403508 prior event 0.639042899824 prior mean 0.819521449912
+r 7/2 all-single 0.927106958 prior event 0.76180192193 prior mean 0.761857412927
+r 4 all-single 0.95818222 prior event 0.718618380303 prior mean 0.859309190151
+r 9/2 all-single 0.973075434 prior event 0.846127503732 prior mean 0.846128010324
+r 5 all-single 0.979969862 prior event 0.0 prior mean 0.0
+r 6 all-single 0.984456741 prior event 0.0 prior mean 0.0
+r 15/2 all-single 0.985422369 prior event 0.0 prior mean 0.0
+opposite half-space 0.985498384 same-side upper 0.014501616

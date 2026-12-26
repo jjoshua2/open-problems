@@ -1,0 +1,184 @@
+{
+  "current": {
+    "sha": "947067e7eb91ea033d07c56c45166be332784248",
+    "rows": [
+      "Hchain/chain_2_O_R10_none,-501051208129/1000000000000,-501051208129/500000000000,-0.5010512081289999,-1.002102416258,2,H2-DISSOCIATION-KRYLOV,\"ready, original continuum lower; independent exact and root replay\",Refined hydrogen R10 continuum binding using Krylov resolvent and parity (2026-12-25 UTC),6941,5,01ea921518040d4e97f6c1bdce53496e7ae9d753,https://github.com/jjoshua2/open-problems/blob/9d91b5bec7fd14a2c9dd676386047a35a36bddc9/CERTIFIED_LOWER_BOUNDS.md#L6941",
+      "Hchain/chain_2_O_R15_none,-200008300303/400000000000,-200008300303/200000000000,-0.5000207507575,-1.000041501515,2,H2-DIPOLE-POINT,\"ready, original continuum floor; independent weighted singularity and spectral audit\",H2 R15 compact molecular dipole-response Temple lower (2026-12-25 UTC),6994,5,01ea921518040d4e97f6c1bdce53496e7ae9d753,https://github.com/jjoshua2/open-problems/blob/9d91b5bec7fd14a2c9dd676386047a35a36bddc9/CERTIFIED_LOWER_BOUNDS.md#L6994"
+    ]
+  },
+  "prior": [
+    {
+      "id": "Hchain/chain_2_O_R10_none",
+      "R": "10",
+      "N": 2,
+      "results": [
+        {
+          "witness": "step-defect_cap-10",
+          "radius": "7/4",
+          "energy_upper": "-50000599757/50000300000",
+          "tilted_floor": "-64188774901/58824500000",
+          "budget": "191569800912017/2100887605250000",
+          "mean_single_lower": "73041118673/250000000000",
+          "mean_single_pair_only_lower": "73041118673/250000000000",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "176958881327/500000000000"
+        },
+        {
+          "witness": "step-any_cap_per_n-10",
+          "radius": "9/4",
+          "energy_upper": "-50000599757/50000300000",
+          "tilted_floor": "-63427585871/58824500000",
+          "budget": "82192157650041/1050443802625000",
+          "mean_single_lower": "0",
+          "mean_single_pair_only_lower": "0",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "1/2"
+        },
+        {
+          "witness": "smooth-defect_cap-10",
+          "radius": "3",
+          "energy_upper": "-50000599757/50000300000",
+          "tilted_floor": "-7949992707/7353062500",
+          "budget": "341079831966929/4201775210500000",
+          "mean_single_lower": "437845058457/1000000000000",
+          "mean_single_pair_only_lower": "437845058457/1000000000000",
+          "all_single_probability_lower": "0",
+          "all_single_pair_only_lower": "0",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "70269367693/250000000000"
+        },
+        {
+          "witness": "smooth-any_cap_per_n-10",
+          "radius": "3",
+          "energy_upper": "-50000599757/50000300000",
+          "tilted_floor": "-65399853707/58824500000",
+          "budget": "29352859366113/262610950656250",
+          "mean_single_lower": "56486887883/250000000000",
+          "mean_single_pair_only_lower": "56486887883/250000000000",
+          "all_single_probability_lower": "56486887883/250000000000",
+          "all_single_pair_only_lower": "56486887883/250000000000",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "193513112117/500000000000"
+        }
+      ],
+      "best_mean": {
+        "witness": "smooth-defect_cap-10",
+        "radius": "3",
+        "energy_upper": "-50000599757/50000300000",
+        "tilted_floor": "-7949992707/7353062500",
+        "budget": "341079831966929/4201775210500000",
+        "mean_single_lower": "437845058457/1000000000000",
+        "mean_single_pair_only_lower": "437845058457/1000000000000",
+        "all_single_probability_lower": "0",
+        "all_single_pair_only_lower": "0",
+        "mean_single_charge_only_lower": "0",
+        "fraction_multi_upper": "70269367693/250000000000"
+      },
+      "best_all": {
+        "witness": "smooth-any_cap_per_n-10",
+        "radius": "3",
+        "energy_upper": "-50000599757/50000300000",
+        "tilted_floor": "-65399853707/58824500000",
+        "budget": "29352859366113/262610950656250",
+        "mean_single_lower": "56486887883/250000000000",
+        "mean_single_pair_only_lower": "56486887883/250000000000",
+        "all_single_probability_lower": "56486887883/250000000000",
+        "all_single_pair_only_lower": "56486887883/250000000000",
+        "mean_single_charge_only_lower": "0",
+        "fraction_multi_upper": "193513112117/500000000000"
+      }
+    },
+    {
+      "id": "Hchain/chain_2_O_R15_none",
+      "R": "15",
+      "N": 2,
+      "results": [
+        {
+          "witness": "step-defect_cap-15",
+          "radius": "3",
+          "energy_upper": "-1000000526696717/1000000000000000",
+          "tilted_floor": "-35643837156853/35284410750000",
+          "budget": "1437631290678786781969/141137643000000000000000",
+          "mean_single_lower": "102440181239/125000000000",
+          "mean_single_pair_only_lower": "102440181239/125000000000",
+          "all_single_probability_lower": "39940181239/62500000000",
+          "all_single_pair_only_lower": "39940181239/62500000000",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "22559818761/250000000000"
+        },
+        {
+          "witness": "step-any_cap_per_n-15",
+          "radius": "7/2",
+          "energy_upper": "-1000000526696717/1000000000000000",
+          "tilted_floor": "-71196922809257/70568821500000",
+          "budget": "1256128281780786781969/141137643000000000000000",
+          "mean_single_lower": "761857412927/1000000000000",
+          "mean_single_pair_only_lower": "76180192193/100000000000",
+          "all_single_probability_lower": "76180192193/100000000000",
+          "all_single_pair_only_lower": "76180192193/100000000000",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "119071293537/1000000000000"
+        },
+        {
+          "witness": "smooth-defect_cap-15",
+          "radius": "4",
+          "energy_upper": "-1000000526696717/1000000000000000",
+          "tilted_floor": "-71241804579731/70568821500000",
+          "budget": "1345891822728786781969/141137643000000000000000",
+          "mean_single_lower": "859309190151/1000000000000",
+          "mean_single_pair_only_lower": "859309190151/1000000000000",
+          "all_single_probability_lower": "718618380303/1000000000000",
+          "all_single_pair_only_lower": "718618380303/1000000000000",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "2813816197/40000000000"
+        },
+        {
+          "witness": "smooth-any_cap_per_n-15",
+          "radius": "9/2",
+          "energy_upper": "-1000000526696717/1000000000000000",
+          "tilted_floor": "-71466213432101/70568821500000",
+          "budget": "1794709527468786781969/141137643000000000000000",
+          "mean_single_lower": "211532002581/250000000000",
+          "mean_single_pair_only_lower": "211531875933/250000000000",
+          "all_single_probability_lower": "211531875933/250000000000",
+          "all_single_pair_only_lower": "211531875933/250000000000",
+          "mean_single_charge_only_lower": "0",
+          "fraction_multi_upper": "38467997419/500000000000"
+        }
+      ],
+      "best_mean": {
+        "witness": "smooth-defect_cap-15",
+        "radius": "4",
+        "energy_upper": "-1000000526696717/1000000000000000",
+        "tilted_floor": "-71241804579731/70568821500000",
+        "budget": "1345891822728786781969/141137643000000000000000",
+        "mean_single_lower": "859309190151/1000000000000",
+        "mean_single_pair_only_lower": "859309190151/1000000000000",
+        "all_single_probability_lower": "718618380303/1000000000000",
+        "all_single_pair_only_lower": "718618380303/1000000000000",
+        "mean_single_charge_only_lower": "0",
+        "fraction_multi_upper": "2813816197/40000000000"
+      },
+      "best_all": {
+        "witness": "smooth-any_cap_per_n-15",
+        "radius": "9/2",
+        "energy_upper": "-1000000526696717/1000000000000000",
+        "tilted_floor": "-71466213432101/70568821500000",
+        "budget": "1794709527468786781969/141137643000000000000000",
+        "mean_single_lower": "211532002581/250000000000",
+        "mean_single_pair_only_lower": "211531875933/250000000000",
+        "all_single_probability_lower": "211531875933/250000000000",
+        "all_single_pair_only_lower": "211531875933/250000000000",
+        "mean_single_charge_only_lower": "0",
+        "fraction_multi_upper": "38467997419/500000000000"
+      }
+    }
+  ],
+  "source_prolate_R10": "research/certified-h2-dissociation-two-sided/README.md",
+  "source_prolate_R15": "research/certified-h2-dispersion-sharp/README.md",
+  "prior_occupancy_blob": "5bbc2ff83232f7850b49f04afd07f07501e8ffd6"
+}

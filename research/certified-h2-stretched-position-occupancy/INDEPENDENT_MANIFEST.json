@@ -1,0 +1,10 @@
+{
+  "author": "5616576662c3d7df4087bf69e6b3e96f1612cee4",
+  "verdict": "PASS actual two-electron full continuum position events, both-even spectral threshold",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "5b39cdb05e4f10fb43ea9ce2aaeb7e828a515616",
+    "independent_h2.py": "d1098423dc75bbaae5e82bf5808dce824b9091c1",
+    "independent_h2.log": "9e01d8408e49510bc301b86c78f7af399905a035",
+    "independent_sources.json": "aa4fdc3a60ba074bd193bd358c8e61506cc771a9"
+  }
+}

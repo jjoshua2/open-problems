@@ -1,0 +1,85 @@
+{
+  "sources": [
+    {
+      "path": "data/Hchain/chain_2_O_R10_none.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "dafe8d464b069e7c3624cac6dd84a3ca989df737",
+      "expected": "dafe8d464b069e7c3624cac6dd84a3ca989df737",
+      "pass": true,
+      "metadata": {
+        "id": "Hchain/chain_2_O_R10_none",
+        "params": {
+          "N_up": 1,
+          "N_dn": 1,
+          "R": 10,
+          "basis": "none"
+        },
+        "boundary": "O",
+        "n_sites": 2
+      }
+    },
+    {
+      "path": "data/Hchain/chain_2_O_R10_none.json",
+      "ref": "main",
+      "sha": "dafe8d464b069e7c3624cac6dd84a3ca989df737",
+      "expected": "dafe8d464b069e7c3624cac6dd84a3ca989df737",
+      "pass": true,
+      "metadata": {
+        "id": "Hchain/chain_2_O_R10_none",
+        "params": {
+          "N_up": 1,
+          "N_dn": 1,
+          "R": 10,
+          "basis": "none"
+        },
+        "boundary": "O",
+        "n_sites": 2
+      }
+    },
+    {
+      "path": "data/Hchain/chain_2_O_R15_none.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "77e250eba936ea906cee3f46def79357d632c21e",
+      "expected": "77e250eba936ea906cee3f46def79357d632c21e",
+      "pass": true,
+      "metadata": {
+        "id": "Hchain/chain_2_O_R15_none",
+        "params": {
+          "N_up": 1,
+          "N_dn": 1,
+          "R": 15,
+          "basis": "none"
+        },
+        "boundary": "O",
+        "n_sites": 2
+      }
+    },
+    {
+      "path": "data/Hchain/chain_2_O_R15_none.json",
+      "ref": "main",
+      "sha": "77e250eba936ea906cee3f46def79357d632c21e",
+      "expected": "77e250eba936ea906cee3f46def79357d632c21e",
+      "pass": true,
+      "metadata": {
+        "id": "Hchain/chain_2_O_R15_none",
+        "params": {
+          "N_up": 1,
+          "N_dn": 1,
+          "R": 15,
+          "basis": "none"
+        },
+        "boundary": "O",
+        "n_sites": 2
+      }
+    }
+  ],
+  "active_L": [
+    "Hchain/chain_2_O_R10_none,-501051208129/1000000000000,-501051208129/500000000000,-0.5010512081289999,-1.002102416258,2,H2-DISSOCIATION-KRYLOV,\"ready, original continuum lower; independent exact and root replay\",Refined hydrogen R10 continuum binding using Krylov resolvent and parity (2026-12-25 UTC),6941,5,01ea921518040d4e97f6c1bdce53496e7ae9d753,https://github.com/jjoshua2/open-problems/blob/9d91b5bec7fd14a2c9dd676386047a35a36bddc9/CERTIFIED_LOWER_BOUNDS.md#L6941",
+    "Hchain/chain_2_O_R15_none,-200008300303/400000000000,-200008300303/200000000000,-0.5000207507575,-1.000041501515,2,H2-DIPOLE-POINT,\"ready, original continuum floor; independent weighted singularity and spectral audit\",H2 R15 compact molecular dipole-response Temple lower (2026-12-25 UTC),6994,5,01ea921518040d4e97f6c1bdce53496e7ae9d753,https://github.com/jjoshua2/open-problems/blob/9d91b5bec7fd14a2c9dd676386047a35a36bddc9/CERTIFIED_LOWER_BOUNDS.md#L6994"
+  ],
+  "prior_spectral_readme": [
+    "967ee76d9737059c07e2441f50127fd745a8b894",
+    "8859884c2803bcac983f366511a6fc4891c709cc"
+  ],
+  "prior_occupancy": "5bbc2ff83232f7850b49f04afd07f07501e8ffd6"
+}
