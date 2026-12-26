@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "kind": "additive precision only",
+  "author": "04f18159d232bf499aa8eadb71e4e7888a6b2108",
+  "peerRefinement": "3e69dc8df46733937c75d12f5a1c43910ffd1dfa",
+  "files": {
+    "alternate84.js": "b0a49d7ad58f85e6ddc7166dc4a121b5a948481f",
+    "alternate84-rows.json": "1238013c15da4e9a76cb64bdeb6e34f3a86134c2",
+    "comparison.json": "09798d5cb4354e3b660cc71524c63fea52313825",
+    "AUDIT.md": "8195936436e1c7abb91ff18c63483418923e9a33"
+  }
+}
