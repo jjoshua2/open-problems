@@ -2,7 +2,7 @@ system: "DMRG matrix product state, sampled (Claude Code)"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
-ai_model: "FILL IN"
+ai_model: "Claude"
 harness: "Claude Code"
 instance: "Hubbard/rectangular-4x16_64_PO_26_8"
 energy_per_site: -0.8533682435
