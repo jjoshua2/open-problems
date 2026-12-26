@@ -1,0 +1,13 @@
+{
+  "status": "author pending independent peer",
+  "files": {
+    "README.md": "1b4fc3da77580af8feec7b270a7dffc7fbc57910",
+    "verify.js": "ddb81f4eac15e0380948cd1f3c0f21694e581c05",
+    "rows.json": "c3006d3bc6f70430fb22e614035811cdc033d169",
+    "numeric_proposals.json": "ef5d9863e43af7356570da81344dad789439b8b9"
+  },
+  "dependencies": {
+    "coupling_author": "e7d75bfc247670ea744088a1e4ea6c1b7f0de088",
+    "coupling_peer": "d330a3a652918057ca9fe1e0a9cf59d89329c2f8"
+  }
+}
