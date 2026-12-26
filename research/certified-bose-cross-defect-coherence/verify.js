@@ -1,0 +1,28 @@
+function verify(Tiles,Source,prior){
+const gcd=(a,b)=>b?gcd(b,a%b):a<0n?-a:a,Q=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(!b)throw Error("zero");if(b<0n){a=-a;b=-b}let g=gcd(a,b);return[a/g,b/g]},P=s=>{s=String(s);if(s.includes("/"))return Q(...s.split("/"));if(s.includes(".")){let z=s[0]==="-";if(z)s=s.slice(1);let [a,b]=s.split(".");return Q((z?-1n:1n)*BigInt((a||"0")+b),10n**BigInt(b.length))}return Q(s)},add=(a,b)=>Q(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),neg=a=>[-a[0],a[1]],sub=(a,b)=>add(a,neg(b)),mul=(a,b)=>Q(a[0]*b[0],a[1]*b[1]),div=(a,b)=>Q(a[0]*b[1],a[1]*b[0]),pow=(a,n)=>Q(a[0]**BigInt(n),a[1]**BigInt(n)),cmp=(a,b)=>a[0]*b[1]-b[0]*a[1],max=(a,b)=>cmp(a,b)>=0n?a:b,min=(a,b)=>cmp(a,b)<=0n?a:b,fmt=a=>a.join("/"),assert=(x,m)=>{if(!x)throw Error(m)};
+const Z=Q(0),O=Q(1),D=10n**40n,E=10n**12n;
+function fl(a,d=D){let n=a[0]*d,b=a[1];return Q(n>=0n?n/b:-((-n+b-1n)/b),d)}const ce=(a,d=D)=>neg(fl(neg(a),d));
+function isqrt(n){if(n<0n)throw Error("sqrt");if(!n)return 0n;let x=1n<<BigInt(Math.ceil(n.toString(2).length/2));while(true){let y=(x+n/x)/2n;if(y>=x)return x;x=y}}const sqrtlo=a=>Q(isqrt(a[0]*D*D/a[1]),D),sqrthi=a=>add(sqrtlo(a),Q(1,D));
+function exm(x){assert(cmp(x,Z)>=0n,"exp");let n=0;while(cmp(x,O)>0n){x=div(x,Q(2));n++}let s=O,t=O,l,u;for(let j=1;j<=42;j++){t=mul(t,div(x,Q(j)));s=j%2?sub(s,t):add(s,t);if(j===41)l=fl(s);if(j===42)u=ce(s)}for(let j=0;j<n;j++){l=fl(pow(l,2));u=ce(pow(u,2));}return[l,u]}
+function ln1(x){assert(cmp(x,O)>=0n&&cmp(x,Q(2))<=0n,"ln [1,2]");let y=ce(div(sub(x,O),add(x,O))),y2=ce(pow(y,2)),s=Z,t=y;for(let j=0;j<27;j++){s=ce(add(s,div(t,Q(2*j+1))));t=ce(mul(t,y2))}return ce(mul(Q(2),add(s,div(t,mul(Q(55),sub(O,y2))))))}
+let ln2=ln1(Q(2));function lnu(x){let n=0;assert(cmp(x,O)>=0n,"ln ≥1");while(cmp(x,Q(2))>0n){x=div(x,Q(2));n++}return ce(add(ln1(x),mul(Q(n),ln2)))}
+const LN4=P("1.386295");assert(cmp(lnu(Q(4)),LN4)<0n,"ln4");
+// Z_rel=1+2e^-a + Σ_{m≥2} exp[-(U m²-12 m)/(2T)] after shifting onsite chemical potential μ=(U+12)/2.
+function shifted(U,T){let a=div(sub(U,Q(12)),mul(Q(2),T)),z=add(O,mul(Q(2),exm(a)[1]));function x(m){return div(sub(mul(U,Q(m*m)),Q(12*m)),mul(Q(2),T))}for(let m=2;m<=12;m++)z=add(z,exm(x(m))[1]);let r=exm(sub(x(14),x(13)))[1];assert(cmp(r,O)<0n,"geometric tail");z=add(z,div(exm(x(13))[1],sub(O,r)));return{partition_upper:ce(z),log_upper:lnu(z)}}
+let targets=Tiles.rows.map(x=>({...x,generic:false}));for(let U of [8.5,16,16.8,17,20]){let r=Tiles.tiles.find(x=>x.U===U&&x.nx===3&&x.ny===3);targets.push({id:"generic_square_unit_U"+U,U,upper:r.E_per_site_upper,generic:true})}
+function witness(k,d,N){let best=Z,M=0,local=Z,coh=Z;for(let m=2;m<=128;m++){let tail=N&&m>=N?Z:div(mul(Q(16),d),mul(Q(m),sqrtlo(Q(m-1)))),p=max(Z,sub(k,tail)),norm=max(Q(2),sqrthi(Q(m))),dist=div(p,mul(Q(4),norm));if(cmp(dist,best)>0n){best=dist;M=m;local=div(p,Q(2));let sum=Z;for(let j=2;j<=m;j++)sum=add(sum,sqrthi(Q(j)));coh=div(local,mul(Q(4),sum))}}return{M,trace_distance_lower:fmt(fl(best,E)),truncated_bond_mean_lower:fmt(fl(local,E)),some_number_matrix_element_lower:fmt(fl(coh,E))}}
+let rows=[];
+for(let t of targets){let U=P(t.U),Ut=P(t.upper),N=t.generic?null:t.N;
+if(!t.generic){let s=Source.filter(x=>x.id===t.id);assert(s.length===2&&s[0].sha===s[1].sha&&s.every(x=>x.params.N_b===N&&x.params.U===t.U),"source")}
+for(let ts of ["1/20","1/10","1/4","1/2","3/4","1","11/10","6/5","13/10","7/5","3/2","8/5","7/4","2","5/2","3"]){
+let T=P(ts),baselineD=ce(div(add(add(Q(4),Ut),mul(T,LN4)),U),E),old=max(Z,sub(neg(Ut),mul(T,LN4))),r=null,free=null,k=Z;
+if(cmp(U,Q(12))>0n){r=shifted(U,T);free=neg(mul(T,r.log_upper));k=max(Z,sub(free,Ut))}
+k=max(k,old[0]>0n&&cmp(U,Q(12))>0n?old:Z);k=fl(k,E);let W=witness(k,baselineD,N),alt=prior.rows.find(x=>x.id===t.id&&cmp(P(x.T),T)>=0n),refinedD=alt?min(baselineD,P(alt.d_upper)):baselineD,Wref=witness(k,refinedD,N);
+// Use same-input baseline d for primary uniform QFI; optional narrower prior-d refinement separated.
+function M(d){return add(mul(mul(Q(56),U),add(Q(15),mul(Q(18),d))),mul(Q(536),add(Q(24),mul(Q(32),d))))}
+function QFI(d){return k[0]>0n?div(k,sqrthi(add(pow(T,2),div(M(d),mul(Q(4),k))))):Z}
+rows.push({id:t.id,generic:t.generic,N,U:t.U,T:fmt(T),auxU:t.upper,shifted_atomic_partition_upper:r?fmt(r.partition_upper):null,F_no_cross_lower:free?fmt(fl(free,E)):null,k_cross_lower:fmt(k),uniform_hole_F_lower:fmt(k),uniform_total_number_F:"0/1",entropy_only_cross_lower:cmp(U,Q(12))>0n?fmt(fl(old,E)):"0/1",strict_thermal_improvement:cmp(k,old)>0n,positive:cmp(k,Z)>0n,finite_global_distance_lower:N?fmt(fl(div(k,Q(8)),E)):null,baselineD_upper:fmt(baselineD),baseline_local:W,baseline_M3_upper:fmt(ce(M(baselineD),E)),baseline_uniform_hole_QFI_site_lower:fmt(fl(QFI(baselineD),E)),optional_priorD_upper:fmt(refinedD),optional_prior_T:alt?.T??null,optional_local:Wref,optional_M3_upper:fmt(ce(M(refinedD),E)),optional_uniform_hole_QFI_site_lower:fmt(fl(QFI(refinedD),E))})
+}}
+return{rows,counts:{finite:rows.filter(r=>!r.generic).length,generic:rows.filter(r=>r.generic).length,positive:rows.filter(r=>r.positive).length,thermal_rescue:rows.filter(r=>r.positive&&P(r.entropy_only_cross_lower)[0]===0n).length,strict_thermal_improvement:rows.filter(r=>r.strict_thermal_improvement).length,positive_baseline_local:rows.filter(r=>P(r.baseline_local.trace_distance_lower)[0]>0n).length,positive_optional_local:rows.filter(r=>P(r.optional_local.trace_distance_lower)[0]>0n).length,nonwins:rows.filter(r=>!r.positive).length}};
+}
+if(typeof require!=="undefined"&&require.main===module){let f=require("fs");console.log(JSON.stringify(verify(...process.argv.slice(2).map(x=>JSON.parse(f.readFileSync(x,"utf8")))),null,2))}

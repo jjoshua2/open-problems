@@ -1,0 +1,5 @@
+function graphAudit(){
+const results=[];for(const L of [4,6,8,10,12,16,20]){const N=L*L,adj=Array.from({length:N},(_,i)=>{let x=i%L,y=(i/L)|0;return [y*L+(x+1)%L,y*L+(x+L-1)%L,((y+1)%L)*L+x,((y+L-1)%L)*L+x]});const key=(i,j)=>Math.min(i,j)*N+Math.max(i,j);const inc=S=>new Set([...S].flatMap(i=>adj[i].map(j=>key(i,j))));let counts=new Set();for(let i=0;i<N;i++)for(let j of adj[i])if(i<j){const e=inc([i,j]);let on=2*e.size,hop=0,max=0;for(const f of e){const S=new Set([i,j,(f/N)|0,f%N]);hop+=inc(S).size;max=Math.max(max,S.size+1)}counts.add([on,hop,max].join('/'))}if(counts.size!==1||!counts.has('14/67/4'))throw Error('graph');results.push({L,edges:2*N,counts:[...counts]})}
+let checks=0;for(let a=0;a<=40;a++)for(let b=1;b<=40;b++){const D0=a*(a-1)/2+b*(b-1)/2,D1=(a+1)*a/2+(b-1)*(b-2)/2;const dh=Number(a+1===0)+Number(b-1===0)-Number(a===0)-Number(b===0);const same=(a===0&&b===1)||(a>=1&&b>=2);if(same!==(dh===0)||Math.abs(dh)>1||Math.abs(D1-D0)>a+b)throw Error('hop');checks++}return{results,checks}}
+
+console.log(JSON.stringify(graphAudit(),null,2));

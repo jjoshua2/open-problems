@@ -1,0 +1,25 @@
+{
+  "status": "author exact hosted pending independent peer",
+  "files": {
+    "README.md": "0af456d596a456a10ca354a8f1cd487f86c71558",
+    "verify.js": "207c2f92047051ade814205ed88ea61e52d37fb7",
+    "rows.json": "96cdee277698a9d5125558dd60aed0b0371a31b8",
+    "controls.js": "fafed4162962baefb8145a7d1280621adbba4444",
+    "controls.json": "e82e8b592475f44c3262e67dfe4c8fe8b09b0ccf",
+    "tile-rows.json": "cd9f25ab3ef453535694ceff6d3aa2a29df732c1",
+    "source-readbacks.json": "bb9c41d596222348466ab11190576661b778d6ac",
+    "prior-physical-rows.json": "71c3c9f01f9fe9cb633fa609de0332345480f71b"
+  },
+  "counts": {
+    "finite": 128,
+    "generic": 80,
+    "positive": 94,
+    "thermal_rescue": 71,
+    "strict_thermal_improvement": 94,
+    "positive_baseline_local": 94,
+    "positive_optional_local": 94,
+    "nonwins": 114
+  },
+  "dependency": "da38cba68cb1aaf9379543dc3a11ad3548b4dfca",
+  "scope": "actual8 finite/generic5 unit fill Bose-Hubbard; strict hole-changing cross kinetic expectation from shifted atomic free energy, bounded local and finite global hole-count-dephasing distance, exact uniform vacancy fsum and QFI per site with graph-uniform M3; optional prior d refinement distinct. No BEC, phase, gap, transport, energy record"
+}

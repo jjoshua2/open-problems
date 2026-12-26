@@ -1,0 +1,189 @@
+{
+  "dual": [
+    {
+      "N": 2,
+      "V": 2,
+      "compositions": 3
+    },
+    {
+      "N": 3,
+      "V": 3,
+      "compositions": 10
+    },
+    {
+      "N": 4,
+      "V": 4,
+      "compositions": 35
+    }
+  ],
+  "ops": [
+    {
+      "N": 1,
+      "dim": 3,
+      "transitions": 4
+    },
+    {
+      "N": 2,
+      "dim": 6,
+      "transitions": 12
+    },
+    {
+      "N": 3,
+      "dim": 10,
+      "transitions": 24
+    },
+    {
+      "N": 4,
+      "dim": 15,
+      "transitions": 40
+    },
+    {
+      "N": 5,
+      "dim": 21,
+      "transitions": 60
+    },
+    {
+      "N": 6,
+      "dim": 28,
+      "transitions": 84
+    }
+  ],
+  "norm": [
+    {
+      "m": 0,
+      "dim": 1,
+      "norm2": 0
+    },
+    {
+      "m": 1,
+      "dim": 2,
+      "norm2": 0
+    },
+    {
+      "m": 2,
+      "dim": 3,
+      "norm2": 4
+    },
+    {
+      "m": 3,
+      "dim": 4,
+      "norm2": 3
+    },
+    {
+      "m": 4,
+      "dim": 5,
+      "norm2": 4
+    },
+    {
+      "m": 5,
+      "dim": 6,
+      "norm2": 5
+    },
+    {
+      "m": 6,
+      "dim": 7,
+      "norm2": 6
+    },
+    {
+      "m": 7,
+      "dim": 8,
+      "norm2": 7
+    },
+    {
+      "m": 8,
+      "dim": 9,
+      "norm2": 8
+    },
+    {
+      "m": 9,
+      "dim": 10,
+      "norm2": 9
+    },
+    {
+      "m": 10,
+      "dim": 11,
+      "norm2": 10
+    },
+    {
+      "m": 11,
+      "dim": 12,
+      "norm2": 11
+    },
+    {
+      "m": 12,
+      "dim": 13,
+      "norm2": 12
+    },
+    {
+      "m": 13,
+      "dim": 14,
+      "norm2": 13
+    },
+    {
+      "m": 14,
+      "dim": 15,
+      "norm2": 14
+    },
+    {
+      "m": 15,
+      "dim": 16,
+      "norm2": 15
+    },
+    {
+      "m": 16,
+      "dim": 17,
+      "norm2": 16
+    },
+    {
+      "m": 17,
+      "dim": 18,
+      "norm2": 17
+    },
+    {
+      "m": 18,
+      "dim": 19,
+      "norm2": 18
+    },
+    {
+      "m": 19,
+      "dim": 20,
+      "norm2": 19
+    },
+    {
+      "m": 20,
+      "dim": 21,
+      "norm2": 20
+    }
+  ],
+  "graph": [
+    {
+      "L": 4,
+      "edges": 32,
+      "maxOn": 14,
+      "maxHop": 67,
+      "maxSOn": 3,
+      "maxSHop": 4
+    },
+    {
+      "L": 6,
+      "edges": 72,
+      "maxOn": 14,
+      "maxHop": 67,
+      "maxSOn": 3,
+      "maxSHop": 4
+    },
+    {
+      "L": 8,
+      "edges": 128,
+      "maxOn": 14,
+      "maxHop": 67,
+      "maxSOn": 3,
+      "maxSHop": 4
+    }
+  ],
+  "negative_controls": {
+    "no_cross_hole_F": 0,
+    "total_N_F": 0,
+    "free_U_below_12_no_positive_bound": true
+  }
+}
