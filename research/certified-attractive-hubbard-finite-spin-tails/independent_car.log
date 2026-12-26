@@ -1,0 +1,6 @@
+tile directed CAR exact 4 3 999999621336 -4688724091248
+tile directed CAR exact 4 4 1000000768514 -5012506999152
+tile directed CAR exact 8 3 1000000032244 -2774232397632
+tile directed CAR exact 8 4 999998854118 -3025919330944
+literal selective PH all 4096×12 mode columns and 8192 Hamiltonian columns PASS
+literal SU2 S+ commutation all 16384 columns PASS; adjoint gives S-

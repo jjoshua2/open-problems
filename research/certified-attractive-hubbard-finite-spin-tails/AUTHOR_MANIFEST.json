@@ -1,0 +1,18 @@
+{
+  "kind": "finite attractive Hubbard exact canonical spin-sector tails candidate",
+  "files": {
+    "README.md": "2be852403c3db1bcf3779de7e9cb0bec8d5596e3",
+    "verify.py": "5430b4a6ac23be627b2ee6194304d9eee4a9a502",
+    "rows.json.zlib.base64": "02426d7ee9532672fb296e0256d4410ed5e4f019",
+    "summary.json": "e2085782e3661cfb08b965a1a0d6298aa3af7ed2",
+    "official.json": "69462387cf74fe2f715e1093a38893a984f931d3",
+    "anchors.csv": "d3b313f921829b1714c0550a6a84ab0d6566a399",
+    "tile_witnesses.json": "8e8f9e356e5a6624081cc1b13f68ab456d6121b0",
+    "tile_proposal.py": "b936eeb20623fd47f46785d85fd6b183787ef4ec",
+    "ph_algebra.py": "39ccb9eabdd98ae214ebbc52dbfc96832b06909e"
+  },
+  "raw_sha256": "125b17f500af02041124d4a9d1ccfb61a3b5db915d5184d686adcb993fa2d984",
+  "raw_bytes": 355177,
+  "replay": "python -B verify.py; python -B ph_algebra.py",
+  "scope": "66 temperatures,1936 tails incl66 s0,330 named pairs;4 total S2 strict contrasts; no spin-gap/phase/nominal record"
+}
