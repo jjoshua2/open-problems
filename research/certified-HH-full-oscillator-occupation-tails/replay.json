@@ -1,0 +1,19 @@
+{
+  "r": {
+    "controls": {
+      "Fock": 64,
+      "nested": 17,
+      "gramPolynomial": 2,
+      "normalOrder": 136
+    },
+    "directTotal": 21,
+    "rows": 3,
+    "counts": {
+      "ground": 24,
+      "groundUnion": 22,
+      "thermal": 86,
+      "thermalUnion": 87
+    }
+  },
+  "reject": 3
+}

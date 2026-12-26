@@ -1,0 +1,74 @@
+{
+  "live": {
+    "sources": [
+      {
+        "id": "chain_32_A_e32_U1_w5_g4",
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "91b819803576196d7d45f3b24f6a6cb5238ca4ec",
+        "pass": true
+      },
+      {
+        "id": "chain_32_A_e32_U1_w5_g4",
+        "ref": "main",
+        "sha": "91b819803576196d7d45f3b24f6a6cb5238ca4ec",
+        "pass": true
+      },
+      {
+        "id": "chain_32_O_e32_U1_w5_g4",
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "712430641e6a15c56936cb05b802fc0ff97984e5",
+        "pass": true
+      },
+      {
+        "id": "chain_32_O_e32_U1_w5_g4",
+        "ref": "main",
+        "sha": "712430641e6a15c56936cb05b802fc0ff97984e5",
+        "pass": true
+      },
+      {
+        "id": "chain_504_A_e504_U1_w5_g4",
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "5cf4cd1aa15d7e38030db8dc5e414417ed8ba16b",
+        "pass": true
+      },
+      {
+        "id": "chain_504_A_e504_U1_w5_g4",
+        "ref": "main",
+        "sha": "5cf4cd1aa15d7e38030db8dc5e414417ed8ba16b",
+        "pass": true
+      }
+    ],
+    "ledgers": [
+      {
+        "path": "CERTIFIED_FINITE_VARIATIONAL_UPPERS.md",
+        "sha": "0a8614261c1833b4e5af2cc12a5c3758480dc70c",
+        "rows": [
+          "| HubbardHolstein/chain_32_A_e32_U1_w5_g4 historical | −6083249357623/1000000000000 | −6083249357623/31250000000 = −194.663979443936 | Full physical phonon coherent displacement integer block trial (5×6+2 sites), exact fixed species and AP seam-zero. Deterministic research Rayleigh upper only. | Approximate DMET nominal −196 total (−6.125/site) stronger, not a strict record. | [Independent exact audit](research/certified-HH-finite-full-phonon-coherent-block-upper/INDEPENDENT_AUDIT.md) |",
+          "| HubbardHolstein/chain_504_A_e504_U1_w5_g4 historical | −1217296427373/200000000000 | −76689674924499/25000000000 = −3067.58699697996 | Same full physical oscillator normalized 84×6 block tiling, actual AP seam-zero and fixed species. Deterministic research Rayleigh upper only. | Approximate DMET nominal −3087 total (−6.125/site) stronger, not a strict record. | [Independent exact audit](research/certified-HH-finite-full-phonon-coherent-block-upper/INDEPENDENT_AUDIT.md) |",
+          "| HubbardHolstein/chain_32_O_e32_U1_w5_g4 historical | −6083249357623/1000000000000 | −6083249357623/31250000000 = −194.663979443936 | Same actual open 5×6+2 block trial, distinct verified source, no assumption AP/O exact ground equality. Deterministic research Rayleigh upper only. | Nominal DMRG −194.656 total (−6.083/site) printed to three decimal places; apparent central gain not a strict record because rounding could reverse it. | [Independent exact audit](research/certified-HH-finite-full-phonon-coherent-block-upper/INDEPENDENT_AUDIT.md) |",
+          "| HubbardHolstein/chain_32_A_e32_U1_w5_g4 | −1522825787547/250000000000 (−6.091303150188) | −194.921700806017 | Exact full-phonon 8-dimensional paired-response product subspace lowest site interval [−6.091303150189,−6.091303150188]; actual AP wrap zero on entire projected space. | Approx DMET −196 total (−6.125/site) stronger central; no nominal record. | [Independent exact restricted proof](research/certified-HH-finite-seam-response/INDEPENDENT_SUBSPACE_AUDIT.md) |",
+          "| HubbardHolstein/chain_32_O_e32_U1_w5_g4 | −1522825787547/250000000000 (−6.091303150188) | −194.921700806017 | Exact full-phonon 8-dimensional paired-response product minimum raw [−194.921700806018,−194.921700806017]; open actual geometry; not full-space exact. | DMRG printed −194.656 (−6.083/site), strict improvement even versus −6.0835/site rounding edge; not yet official. | [Independent exact restricted proof](research/certified-HH-finite-seam-response/INDEPENDENT_SUBSPACE_AUDIT.md) |",
+          "| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | −304681709063/50000000000 (−6.093634181260) | −3071.191627355485 | Exact full-phonon 2^42-dimensional paired-response product minimum raw [−3071.191627355486,−3071.191627355485], exact Kronecker sum; not full-space exact. | Approx DMET −3087 (−6.125/site) stronger central; no nominal record. | [Independent exact restricted proof](research/certified-HH-finite-seam-response/INDEPENDENT_SUBSPACE_AUDIT.md) |"
+        ]
+      },
+      {
+        "path": "BEST_CERTIFIED_LOWER_BOUNDS.csv",
+        "sha": "59a4cc492af4e2906b5b112f8b67964247d9f2f5",
+        "rows": [
+          "HubbardHolstein/chain_32_A_e32_U1_w5_g4,-621/100,-4968/25,-6.21,-198.72,32,HH-DECOUPLED-ONSITE-TRIMER-TAIL,ready; independently audited full infinite oscillator fixed total species lower,Strong-coupling Hubbard–Holstein decoupled onsite and oscillator weights (2026-12-26 UTC),7527,6,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L7527",
+          "HubbardHolstein/chain_32_O_e32_U1_w5_g4,-397/64,-397/2,-6.203125,-198.5,32,HH-DECOUPLED-ONSITE-TRIMER-TAIL,ready; independently audited full infinite oscillator fixed total species lower,Strong-coupling Hubbard–Holstein decoupled onsite and oscillator weights (2026-12-26 UTC),7528,5,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L7528",
+          "HubbardHolstein/chain_504_A_e504_U1_w5_g4,-621/100,-78246/25,-6.21,-3129.84,504,HH-DECOUPLED-ONSITE-TRIMER-TAIL,ready; independently audited full infinite oscillator fixed total species lower,Strong-coupling Hubbard–Holstein decoupled onsite and oscillator weights (2026-12-26 UTC),7529,6,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L7529"
+        ]
+      }
+    ]
+  },
+  "priorGroundRowsExact": [
+    true,
+    true,
+    true
+  ],
+  "priorGroundResults": "01dd8d695738cc70ced80c0ebb7a3b8378da55c2",
+  "priorGroundProof": "b3fb2a8a910518f3ad89ef32a84f3995aa894c63",
+  "priorGroundAudit": "c7db8faee64d70cff7090665c02b5408bf231610",
+  "activeUpperAudit": "35938cc5b9ec7d65e96a76df67e15b8c3a09f866"
+}
