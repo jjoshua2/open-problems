@@ -1,0 +1,16 @@
+{
+  "status": "INDEPENDENT PASS",
+  "author": "a14d66ac48da4ddb5e08879d2a6307cf626b86dd",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "43d52082984f0e1a5f3ee6ab76c22d90ec0ca0e5",
+    "alternate-weights.js": "9088ad1f514a86da10f65dcf49e73402c4347992",
+    "alternate-rows.js": "3ed6405d7418fdd6664a2266ebbeaf3fae7fa275",
+    "alternate-weights.json": "245b98602e24762810d8885c73198dba8a1a4daa",
+    "alternate-rows.json": "cab373e3de1c9729dbc7a37f1b0647135552c116",
+    "shape-positivity.js": "d140740c5358f9c073e186bc6f3457f0b93cadb5",
+    "shape-results.json": "11fb601c2b0ec6e8603958d6ee78b1d31d22b4d7",
+    "geometry.js": "dd2c1a897ac1785326ca03ab2e125fdaf6c0a91d",
+    "geometry-results.json": "cd8875f08918b15f2e9bd7d4bd961b988ac0690a",
+    "sources.json": "74a8e69c825ea73a62f4dcabcd7501b7615e875d"
+  }
+}
