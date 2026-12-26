@@ -1,0 +1,10 @@
+largest guide correction in 1e-15 units 401.207944
+interval 0 tests 19 seconds 7.53
+interval 8 tests 19 seconds 9.54
+interval 16 tests 19 seconds 12.82
+interval 24 tests 19 seconds 16.28
+interval 32 tests 19 seconds 19.81
+interval 40 tests 19 seconds 22.52
+interval 48 tests 19 seconds 24.62
+interval 56 tests 19 seconds 29.0
+all positive, degree 12 absolute radius 1e-15 total signs 1216
