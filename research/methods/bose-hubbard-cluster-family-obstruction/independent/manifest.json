@@ -1,0 +1,12 @@
+{
+  "author": "a6edb3c871626ae23bac3852eda7caabaa7694b3",
+  "status": "independent hosted PASS",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "d99d5af446f51ae357f7c266c2435f63f49ab735",
+    "alternate.js": "9aae63cde89465f956bd03b67ce0822fd69d4bab",
+    "vectors.json": "510fb43c60ec666ba01d042e87152911ac6f1909",
+    "alternate-rows.json": "7f2d6c8efe6e1cde025f873dd50e5c61f8065606",
+    "source-readbacks.json": "1092fdd82b97f6941d399dd66a8e5c1c5bc254ba",
+    "ledger.json": "5f9d2363ed035798ba248402b4363de8acdde72b"
+  }
+}

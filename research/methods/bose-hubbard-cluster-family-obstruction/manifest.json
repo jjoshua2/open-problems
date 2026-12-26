@@ -1,0 +1,17 @@
+{
+  "status": "exact obstruction candidate; independent pending; no lower modification",
+  "readme": "74e541d9198283ccccf5fac37dab0a0dc708536f",
+  "trial": "ff926f48940f617667872a3a31505e181a519697",
+  "trial_rows": "a77fcc8c0394e2368b96fc5352e618b8dff08651",
+  "comparisons": "3c2adae624bac1969faf4459a47b1bf802859e50",
+  "analytic": "c81b3039fc25884012d117365c83aa7431833150",
+  "analytic_rows": "a9968ad621be8f3f8f465d281059a28c05a04de9",
+  "screen": "573d6d157bec2b8a779a7d1c0840daf8b421df63",
+  "screen_rows": "11fde028333cfe9d3b9180f214309794455ecf2c",
+  "sources": "540c75ec9235fa2754ed217e780756ab5a9d6c44",
+  "profile_screen": "2c8d23320a233a79ad046d12dcedf7427da286a8",
+  "profile_rows": "842b5ad6df2ae6e0ebd38509cb00e11c0cd3559e",
+  "fixed_obstructed": 31,
+  "robust_obstructed": 25,
+  "total": 32
+}

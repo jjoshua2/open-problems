@@ -1,0 +1,225 @@
+{
+  "sources": [
+    {
+      "id": "BoseHubbard/square_64_P_b64_U8.5",
+      "sha": "5157176f4ea2aa86872df97bed0848e10ca53a61",
+      "ref": "pin",
+      "params": {
+        "t": 1,
+        "U": 8.5,
+        "N_b": 64
+      },
+      "n": 64,
+      "bound": "P",
+      "lattice": "square"
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U8.5",
+      "sha": "5157176f4ea2aa86872df97bed0848e10ca53a61",
+      "ref": "live",
+      "params": {
+        "t": 1,
+        "U": 8.5,
+        "N_b": 64
+      },
+      "n": 64,
+      "bound": "P",
+      "lattice": "square"
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U16.8",
+      "sha": "1a555848b949863ac476ccf5b51b4293af9efea0",
+      "ref": "pin",
+      "params": {
+        "t": 1,
+        "U": 16.8,
+        "N_b": 64
+      },
+      "n": 64,
+      "bound": "P",
+      "lattice": "square"
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U16.8",
+      "sha": "1a555848b949863ac476ccf5b51b4293af9efea0",
+      "ref": "live",
+      "params": {
+        "t": 1,
+        "U": 16.8,
+        "N_b": 64
+      },
+      "n": 64,
+      "bound": "P",
+      "lattice": "square"
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U17",
+      "sha": "c9e3cf4ae252265143ef255b4e8018f761ac6650",
+      "ref": "pin",
+      "params": {
+        "t": 1,
+        "U": 17,
+        "N_b": 64
+      },
+      "n": 64,
+      "bound": "P",
+      "lattice": "square"
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U17",
+      "sha": "c9e3cf4ae252265143ef255b4e8018f761ac6650",
+      "ref": "live",
+      "params": {
+        "t": 1,
+        "U": 17,
+        "N_b": 64
+      },
+      "n": 64,
+      "bound": "P",
+      "lattice": "square"
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "sha": "e64367fb5fe95c57108300a50bbe3b4b2d232bad",
+      "ref": "pin",
+      "params": {
+        "t": 1,
+        "U": 16,
+        "N_b": 100
+      },
+      "n": 100,
+      "bound": "P",
+      "lattice": "square"
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "sha": "e64367fb5fe95c57108300a50bbe3b4b2d232bad",
+      "ref": "live",
+      "params": {
+        "t": 1,
+        "U": 16,
+        "N_b": 100
+      },
+      "n": 100,
+      "bound": "P",
+      "lattice": "square"
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "sha": "3b7597be54b377d2ec98ad54a7c736663f321192",
+      "ref": "pin",
+      "params": {
+        "t": 1,
+        "U": 20,
+        "N_b": 100
+      },
+      "n": 100,
+      "bound": "P",
+      "lattice": "square"
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "sha": "3b7597be54b377d2ec98ad54a7c736663f321192",
+      "ref": "live",
+      "params": {
+        "t": 1,
+        "U": 20,
+        "N_b": 100
+      },
+      "n": 100,
+      "bound": "P",
+      "lattice": "square"
+    },
+    {
+      "id": "BoseHubbard/square_144_P_b144_U16.8",
+      "sha": "37f5a1e97e0ac2d8d43adf18e16b8c0cd5aa0b89",
+      "ref": "pin",
+      "params": {
+        "t": 1,
+        "U": 16.8,
+        "N_b": 144
+      },
+      "n": 144,
+      "bound": "P",
+      "lattice": "square"
+    },
+    {
+      "id": "BoseHubbard/square_144_P_b144_U16.8",
+      "sha": "37f5a1e97e0ac2d8d43adf18e16b8c0cd5aa0b89",
+      "ref": "live",
+      "params": {
+        "t": 1,
+        "U": 16.8,
+        "N_b": 144
+      },
+      "n": 144,
+      "bound": "P",
+      "lattice": "square"
+    },
+    {
+      "id": "BoseHubbard/square_256_P_b256_U16.8",
+      "sha": "873307c72401cf42746c708c709d5e3e1aedf486",
+      "ref": "pin",
+      "params": {
+        "t": 1,
+        "U": 16.8,
+        "N_b": 256
+      },
+      "n": 256,
+      "bound": "P",
+      "lattice": "square"
+    },
+    {
+      "id": "BoseHubbard/square_256_P_b256_U16.8",
+      "sha": "873307c72401cf42746c708c709d5e3e1aedf486",
+      "ref": "live",
+      "params": {
+        "t": 1,
+        "U": 16.8,
+        "N_b": 256
+      },
+      "n": 256,
+      "bound": "P",
+      "lattice": "square"
+    },
+    {
+      "id": "BoseHubbard/square_400_P_b400_U16.8",
+      "sha": "9aa621220e0c9cf6efe1f42414ce2fccc9d5b375",
+      "ref": "pin",
+      "params": {
+        "t": 1,
+        "U": 16.8,
+        "N_b": 400
+      },
+      "n": 400,
+      "bound": "P",
+      "lattice": "square"
+    },
+    {
+      "id": "BoseHubbard/square_400_P_b400_U16.8",
+      "sha": "9aa621220e0c9cf6efe1f42414ce2fccc9d5b375",
+      "ref": "live",
+      "params": {
+        "t": 1,
+        "U": 16.8,
+        "N_b": 400
+      },
+      "n": 400,
+      "bound": "P",
+      "lattice": "square"
+    }
+  ],
+  "ledger": {
+    "sha": "4e351d1faeec3775052e0969465ac68b25366cd4",
+    "lines": [
+      "BoseHubbard/square_64_P_b64_U8.5,-390527/250000,-1562108/15625,-1.562108,-99.974912,64,BOSE-BSOS-STRICT8,\"ready, independent strict arithmetic; Claude original witness credited; same floor\",Eight finite Bose–Hubbard fully strict BSOS re-certifications (2026-12-25 UTC),6775,6,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6775",
+      "BoseHubbard/square_64_P_b64_U16.8,-559217/1000000,-559217/15625,-0.559217,-35.789888,64,BOSE-BSOS-STRICT8,\"ready, independent strict arithmetic; Claude original witness credited; same floor\",Eight finite Bose–Hubbard fully strict BSOS re-certifications (2026-12-25 UTC),6778,6,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6778",
+      "BoseHubbard/square_64_P_b64_U17,-548319/1000000,-548319/15625,-0.548319,-35.092416,64,BOSE-BSOS-STRICT8,\"ready, independent strict arithmetic; Claude original witness credited; same floor\",Eight finite Bose–Hubbard fully strict BSOS re-certifications (2026-12-25 UTC),6774,6,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6774",
+      "BoseHubbard/square_100_P_b100_U16,-303589/500000,-303589/5000,-0.607178,-60.7178,100,BOSE-BSOS-STRICT8,\"ready, independent strict arithmetic; Claude original witness credited; same floor\",Eight finite Bose–Hubbard fully strict BSOS re-certifications (2026-12-25 UTC),6777,6,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6777",
+      "BoseHubbard/square_100_P_b100_U20,-435383/1000000,-435383/10000,-0.435383,-43.5383,100,BOSE-BSOS-STRICT8,\"ready, independent strict arithmetic; Claude original witness credited; same floor\",Eight finite Bose–Hubbard fully strict BSOS re-certifications (2026-12-25 UTC),6776,6,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6776",
+      "BoseHubbard/square_144_P_b144_U16.8,-139309/250000,-1253781/15625,-0.557236,-80.241984,144,BOSE-BSOS-STRICT8,\"ready, independent strict arithmetic; Claude original witness credited; stronger floor\",Eight finite Bose–Hubbard fully strict BSOS re-certifications (2026-12-25 UTC),6779,6,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6779",
+      "BoseHubbard/square_256_P_b256_U16.8,-566017/1000000,-2264068/15625,-0.566017,-144.900352,256,BOSE-BSOS-STRICT8,\"ready, independent strict arithmetic; Claude original witness credited; stronger floor\",Eight finite Bose–Hubbard fully strict BSOS re-certifications (2026-12-25 UTC),6780,6,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6780",
+      "BoseHubbard/square_400_P_b400_U16.8,-281587/500000,-281587/1250,-0.563174,-225.2696,400,BOSE-BSOS-STRICT8,\"ready, independent strict arithmetic; Claude original witness credited; same floor\",Eight finite Bose–Hubbard fully strict BSOS re-certifications (2026-12-25 UTC),6781,6,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6781"
+    ]
+  }
+}
