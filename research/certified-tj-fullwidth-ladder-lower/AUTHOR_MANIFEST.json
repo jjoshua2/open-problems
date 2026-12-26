@@ -1,0 +1,50 @@
+{
+  "scope": "Four strict finite J=.5 projected t-J full-width ladder lower floors, periodic/antiperiodic, pending independent review",
+  "comparator": "7790ab2ba06c8f9642bb6ccedd5b834d35e2df89",
+  "files": {
+    "AUTHOR_PROOF.md": {
+      "sha": "868a4b8ee8b7badf82f3bced8a915b48a7819985",
+      "chars": 5950
+    },
+    "verify.py": {
+      "sha": "fa3fd2e278a3410d7f7b7a9f5c81db006b75d5dc",
+      "chars": 14559
+    },
+    "transfer.py": {
+      "sha": "6ec962baf69ed1d2b5c237caba74181850d8f89c",
+      "chars": 7869
+    },
+    "certified.json": {
+      "sha": "ae27ad914d95203cd0714728d396dd497fe713f2",
+      "chars": 4722
+    },
+    "rows.json": {
+      "sha": "8246629062029e13b7abf11e59315e5f302337ee",
+      "chars": 908
+    },
+    "numerical_proposals.json": {
+      "sha": "29e7e8481688fe3f911b422acb1450b73ca039f5",
+      "chars": 5324
+    },
+    "screen.py": {
+      "sha": "b9d5384482b5b244bfd98e75cf6652909cb4ec53",
+      "chars": 4929
+    },
+    "screen3.py": {
+      "sha": "dd35a3e232096fb6a1216383aa6e30c49cd98246",
+      "chars": 5032
+    },
+    "source_readback.json": {
+      "sha": "0e99cce1548dab318c07d9416207b52ae92fb8fb",
+      "chars": 4689
+    },
+    "prior_comparators.csv": {
+      "sha": "2f3fe1440ed460e001d32e94712af5559e7b094d",
+      "chars": 2082
+    },
+    "author_replay.log": {
+      "sha": "418654d8d7bcfcbd09cf2826d77e66f13ad80ed3",
+      "chars": 1309
+    }
+  }
+}

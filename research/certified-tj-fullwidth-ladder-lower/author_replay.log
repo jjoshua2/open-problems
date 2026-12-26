@@ -1,0 +1,31 @@
+k 5 L 11 dirs 20
+exact signed physical coverage 2 11 P bonds 33 gauges 20
+exact signed physical coverage 2 13 P bonds 39 gauges 20
+
+k 5 L 11 dirs 44
+exact signed physical coverage 2 11 P bonds 33 gauges 44
+exact signed physical coverage 2 13 P bonds 39 gauges 44
+
+k 3 L 6 dirs 25
+exact signed physical coverage 3 6 A bonds 30 gauges 25
+exact PSD and literal CAR if requested 0 126 2243711758
+
+k 3 L 6 dirs 25
+exact signed physical coverage 3 6 A bonds 30 gauges 25
+exact PSD and literal CAR if requested 0 126 2269268185
+exact PSD and literal CAR if requested 0 252 2155729040
+exact PSD and literal CAR if requested 1 1260 349899336161342
+exact PSD and literal CAR if requested 2 3150 349637700944747
+EXACT CASE PASS 0 {'11': '-2647159/4400000', '13': '-3033817/5200000'}
+
+exact PSD and literal CAR if requested 0 252 2159638045
+exact PSD and literal CAR if requested 1 1260 349893135155719
+exact PSD and literal CAR if requested 2 3150 349665446926246
+EXACT CASE PASS 1 {'11': '-105773/176000', '13': '-606069/1040000'}
+
+exact PSD and literal CAR if requested 1 630 348915340725751
+EXACT CASE PASS 2 {'1': '-554141/900000'}
+
+exact PSD and literal CAR if requested 1 630 348622109660669
+exact PSD and literal CAR if requested 2 1260 348240931729725
+EXACT CASE PASS 3 {'1': '-278227/450000', '2': '-788/1125'}

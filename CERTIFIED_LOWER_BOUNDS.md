@@ -7250,3 +7250,14 @@ Actual 8×8 P fixed32 V=1 spinless t–V: independently audited exact uniform op
 | HubbardHolstein/chain_32_A_e32_U0.8_w0.5_g0.591608 | -1006559849/500000000 | -1006559849/15625000 | HH-WEIGHTED-TRIMER-PH-TAIL | ready; strict independently verified full-phonon finite PH/kinetic lower |
 | HubbardHolstein/chain_32_O_e32_U0.8_w0.5_g0.591608 | -995519767/500000000 | -995519767/15625000 | HH-WEIGHTED-TRIMER-PH-TAIL | ready; strict independently verified full-phonon finite PH/kinetic lower |
 | HubbardHolstein/chain_504_A_e504_U0.8_w0.5_g0.591608 | -125768997/62500000 | -7923446811/7812500 | HH-WEIGHTED-TRIMER-PH-TAIL | ready; strict independently verified full-phonon finite PH/kinetic lower |
+
+## Exact finite full-width periodic and antiperiodic t-J ladder lower improvements
+
+Arena_rewrite author; united_atom_audit independent. Four actual existing IDs at J/t=.5, no doublons, nn_term=true; fixed global holes ≤2. Full-width open patches 2×5 and3×3 translated along physical periodic or antiperiodic legs, transverse weights (k−1)/k, longitudinal1; exact signed translated-zero spectator K/X, density and hole gauges. Every allowed local hole count and all SU2 irreps covered by minimal-|Sz| sectors. All11 exact PSD blocks and 339 literal component CAR checks independently re-run in alternate spin-major ordering and dyadic Gram scales. Actual nominal ED totals −12.99978/−14.90765/−10.40757/−11.8068 remain stronger and not used as certificate. No TDL, phase, unrestricted-hole or accepted record claim. [Author proof](research/certified-tj-fullwidth-ladder-lower/AUTHOR_PROOF.md), [independent audit](research/certified-tj-fullwidth-ladder-lower/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical lower/site | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| tJ/ladder-2x11_22_P_h2_J0.5 | -105773/176000 | -105773/8000 | TJ-FULLWIDTH-LADDER-NULL | ready; strict independently verified finite full-width ladder lower |
+| tJ/ladder-2x13_26_P_h2_J0.5 | -606069/1040000 | -606069/40000 | TJ-FULLWIDTH-LADDER-NULL | ready; strict independently verified finite full-width ladder lower |
+| tJ/ladder-3x6_18_A_h1_J0.5 | -554141/900000 | -554141/50000 | TJ-FULLWIDTH-LADDER-NULL | ready; strict independently verified finite full-width ladder lower |
+| tJ/ladder-3x6_18_A_h2_J0.5 | -788/1125 | -1576/125 | TJ-FULLWIDTH-LADDER-NULL | ready; strict independently verified finite full-width ladder lower |
