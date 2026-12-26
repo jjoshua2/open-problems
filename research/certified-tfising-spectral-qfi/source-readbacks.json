@@ -1,0 +1,548 @@
+[
+  {
+    "id": "TFIsing/square_inf_3.04438",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "tdl/TFIsing/square_inf_3.04438.json",
+    "sha": "6f0f8a5aefd1d48ae2565491f455cd3354c4127a",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": "inf",
+    "boundary": "TDL",
+    "params": {
+      "h": 3.04438
+    }
+  },
+  {
+    "id": "TFIsing/square_inf_3.04438",
+    "ref": "main",
+    "path": "tdl/TFIsing/square_inf_3.04438.json",
+    "sha": "6f0f8a5aefd1d48ae2565491f455cd3354c4127a",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": "inf",
+    "boundary": "TDL",
+    "params": {
+      "h": 3.04438
+    }
+  },
+  {
+    "id": "TFIsing/square_256_P_3.05",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_256_P_3.05.json",
+    "sha": "24b4870b4c26011178f17154943345a98150d3f7",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 256,
+    "boundary": "P",
+    "params": {
+      "h": 3.05
+    }
+  },
+  {
+    "id": "TFIsing/square_256_P_3.05",
+    "ref": "main",
+    "path": "data/TFIsing/square_256_P_3.05.json",
+    "sha": "24b4870b4c26011178f17154943345a98150d3f7",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 256,
+    "boundary": "P",
+    "params": {
+      "h": 3.05
+    }
+  },
+  {
+    "id": "TFIsing/square_64_O_3",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_64_O_3.json",
+    "sha": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 64,
+    "boundary": "O",
+    "params": {
+      "h": 3
+    }
+  },
+  {
+    "id": "TFIsing/square_64_O_3",
+    "ref": "main",
+    "path": "data/TFIsing/square_64_O_3.json",
+    "sha": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 64,
+    "boundary": "O",
+    "params": {
+      "h": 3
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_2",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_121_O_2.json",
+    "sha": "ffee9ee379f46f76381e9821100dbb0b01613df5",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 121,
+    "boundary": "O",
+    "params": {
+      "h": 2
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_2",
+    "ref": "main",
+    "path": "data/TFIsing/square_121_O_2.json",
+    "sha": "ffee9ee379f46f76381e9821100dbb0b01613df5",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 121,
+    "boundary": "O",
+    "params": {
+      "h": 2
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_2.5",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_121_O_2.5.json",
+    "sha": "cc57345c1123b813fd7ee086f53d59f216a35473",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 121,
+    "boundary": "O",
+    "params": {
+      "h": 2.5
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_2.5",
+    "ref": "main",
+    "path": "data/TFIsing/square_121_O_2.5.json",
+    "sha": "cc57345c1123b813fd7ee086f53d59f216a35473",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 121,
+    "boundary": "O",
+    "params": {
+      "h": 2.5
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_2.8",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_121_O_2.8.json",
+    "sha": "81d43ac4d970fb2b85384dc50532b203af3499fd",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 121,
+    "boundary": "O",
+    "params": {
+      "h": 2.8
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_2.8",
+    "ref": "main",
+    "path": "data/TFIsing/square_121_O_2.8.json",
+    "sha": "81d43ac4d970fb2b85384dc50532b203af3499fd",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 121,
+    "boundary": "O",
+    "params": {
+      "h": 2.8
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_2.9",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_121_O_2.9.json",
+    "sha": "ef1c66bd09e7a92490027a458498078ca1f4016b",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 121,
+    "boundary": "O",
+    "params": {
+      "h": 2.9
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_2.9",
+    "ref": "main",
+    "path": "data/TFIsing/square_121_O_2.9.json",
+    "sha": "ef1c66bd09e7a92490027a458498078ca1f4016b",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 121,
+    "boundary": "O",
+    "params": {
+      "h": 2.9
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_3",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_121_O_3.json",
+    "sha": "8471cce232999779993e1f4bb97fd83e7d2f34c9",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 121,
+    "boundary": "O",
+    "params": {
+      "h": 3
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_3",
+    "ref": "main",
+    "path": "data/TFIsing/square_121_O_3.json",
+    "sha": "8471cce232999779993e1f4bb97fd83e7d2f34c9",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 121,
+    "boundary": "O",
+    "params": {
+      "h": 3
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_3.1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_121_O_3.1.json",
+    "sha": "8418444c6a0bdaf6d293e646e1e3027793b4546d",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 121,
+    "boundary": "O",
+    "params": {
+      "h": 3.1
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_3.1",
+    "ref": "main",
+    "path": "data/TFIsing/square_121_O_3.1.json",
+    "sha": "8418444c6a0bdaf6d293e646e1e3027793b4546d",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 121,
+    "boundary": "O",
+    "params": {
+      "h": 3.1
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_3.2",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_121_O_3.2.json",
+    "sha": "5479b61691bfe4763729c7a13ec6e7b3fb045336",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 121,
+    "boundary": "O",
+    "params": {
+      "h": 3.2
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_3.2",
+    "ref": "main",
+    "path": "data/TFIsing/square_121_O_3.2.json",
+    "sha": "5479b61691bfe4763729c7a13ec6e7b3fb045336",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 121,
+    "boundary": "O",
+    "params": {
+      "h": 3.2
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_3.5",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_121_O_3.5.json",
+    "sha": "bb3dea3de1e1cd186aa0b25ae1fcc0061ee15191",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 121,
+    "boundary": "O",
+    "params": {
+      "h": 3.5
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_3.5",
+    "ref": "main",
+    "path": "data/TFIsing/square_121_O_3.5.json",
+    "sha": "bb3dea3de1e1cd186aa0b25ae1fcc0061ee15191",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 121,
+    "boundary": "O",
+    "params": {
+      "h": 3.5
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_121_O_4.json",
+    "sha": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 121,
+    "boundary": "O",
+    "params": {
+      "h": 4
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_4",
+    "ref": "main",
+    "path": "data/TFIsing/square_121_O_4.json",
+    "sha": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 121,
+    "boundary": "O",
+    "params": {
+      "h": 4
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_2",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_441_O_2.json",
+    "sha": "8da290ebdac9357f5c5eb8b83f909021a0824659",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 441,
+    "boundary": "O",
+    "params": {
+      "h": 2
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_2",
+    "ref": "main",
+    "path": "data/TFIsing/square_441_O_2.json",
+    "sha": "8da290ebdac9357f5c5eb8b83f909021a0824659",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 441,
+    "boundary": "O",
+    "params": {
+      "h": 2
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_2.5",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_441_O_2.5.json",
+    "sha": "43412a6c3bf716b7253fdfe328de12c27fb2b3bd",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 441,
+    "boundary": "O",
+    "params": {
+      "h": 2.5
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_2.5",
+    "ref": "main",
+    "path": "data/TFIsing/square_441_O_2.5.json",
+    "sha": "43412a6c3bf716b7253fdfe328de12c27fb2b3bd",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 441,
+    "boundary": "O",
+    "params": {
+      "h": 2.5
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_2.8",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_441_O_2.8.json",
+    "sha": "a89c9e60ec68997400a7756044d679f1fdfe93f1",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 441,
+    "boundary": "O",
+    "params": {
+      "h": 2.8
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_2.8",
+    "ref": "main",
+    "path": "data/TFIsing/square_441_O_2.8.json",
+    "sha": "a89c9e60ec68997400a7756044d679f1fdfe93f1",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 441,
+    "boundary": "O",
+    "params": {
+      "h": 2.8
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_2.9",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_441_O_2.9.json",
+    "sha": "e5232efbc91556f60a3131b6f3796afdfca4fee3",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 441,
+    "boundary": "O",
+    "params": {
+      "h": 2.9
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_2.9",
+    "ref": "main",
+    "path": "data/TFIsing/square_441_O_2.9.json",
+    "sha": "e5232efbc91556f60a3131b6f3796afdfca4fee3",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 441,
+    "boundary": "O",
+    "params": {
+      "h": 2.9
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_3",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_441_O_3.json",
+    "sha": "c4156737828ea0f8ccb1e24491ce34618defff03",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 441,
+    "boundary": "O",
+    "params": {
+      "h": 3
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_3",
+    "ref": "main",
+    "path": "data/TFIsing/square_441_O_3.json",
+    "sha": "c4156737828ea0f8ccb1e24491ce34618defff03",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 441,
+    "boundary": "O",
+    "params": {
+      "h": 3
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_3.1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_441_O_3.1.json",
+    "sha": "aa07a9d5a630ffeb068425177db404c9d0a4c925",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 441,
+    "boundary": "O",
+    "params": {
+      "h": 3.1
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_3.1",
+    "ref": "main",
+    "path": "data/TFIsing/square_441_O_3.1.json",
+    "sha": "aa07a9d5a630ffeb068425177db404c9d0a4c925",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 441,
+    "boundary": "O",
+    "params": {
+      "h": 3.1
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_3.2",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_441_O_3.2.json",
+    "sha": "5503902342da43fc39e4ab684792d42714d9f6c6",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 441,
+    "boundary": "O",
+    "params": {
+      "h": 3.2
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_3.2",
+    "ref": "main",
+    "path": "data/TFIsing/square_441_O_3.2.json",
+    "sha": "5503902342da43fc39e4ab684792d42714d9f6c6",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 441,
+    "boundary": "O",
+    "params": {
+      "h": 3.2
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_3.5",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_441_O_3.5.json",
+    "sha": "133f77b0751e706f4dc86f7cdc1024b54f3013b2",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 441,
+    "boundary": "O",
+    "params": {
+      "h": 3.5
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_3.5",
+    "ref": "main",
+    "path": "data/TFIsing/square_441_O_3.5.json",
+    "sha": "133f77b0751e706f4dc86f7cdc1024b54f3013b2",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 441,
+    "boundary": "O",
+    "params": {
+      "h": 3.5
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_441_O_4.json",
+    "sha": "2bdf9cc66b49ffe74f2db9f97170eb1ba0ee3373",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 441,
+    "boundary": "O",
+    "params": {
+      "h": 4
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_4",
+    "ref": "main",
+    "path": "data/TFIsing/square_441_O_4.json",
+    "sha": "2bdf9cc66b49ffe74f2db9f97170eb1ba0ee3373",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 441,
+    "boundary": "O",
+    "params": {
+      "h": 4
+    }
+  }
+]

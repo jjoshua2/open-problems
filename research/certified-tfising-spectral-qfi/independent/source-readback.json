@@ -1,0 +1,254 @@
+[
+  {
+    "id": "TFIsing/square_inf_3.04438",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "6f0f8a5aefd1d48ae2565491f455cd3354c4127a",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_inf_3.04438",
+    "ref": "main",
+    "sha": "6f0f8a5aefd1d48ae2565491f455cd3354c4127a",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_256_P_3.05",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "24b4870b4c26011178f17154943345a98150d3f7",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_256_P_3.05",
+    "ref": "main",
+    "sha": "24b4870b4c26011178f17154943345a98150d3f7",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_64_O_3",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_64_O_3",
+    "ref": "main",
+    "sha": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_121_O_2",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "ffee9ee379f46f76381e9821100dbb0b01613df5",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_121_O_2",
+    "ref": "main",
+    "sha": "ffee9ee379f46f76381e9821100dbb0b01613df5",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_121_O_2.5",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "cc57345c1123b813fd7ee086f53d59f216a35473",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_121_O_2.5",
+    "ref": "main",
+    "sha": "cc57345c1123b813fd7ee086f53d59f216a35473",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_121_O_2.8",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "81d43ac4d970fb2b85384dc50532b203af3499fd",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_121_O_2.8",
+    "ref": "main",
+    "sha": "81d43ac4d970fb2b85384dc50532b203af3499fd",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_121_O_2.9",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "ef1c66bd09e7a92490027a458498078ca1f4016b",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_121_O_2.9",
+    "ref": "main",
+    "sha": "ef1c66bd09e7a92490027a458498078ca1f4016b",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_121_O_3",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "8471cce232999779993e1f4bb97fd83e7d2f34c9",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_121_O_3",
+    "ref": "main",
+    "sha": "8471cce232999779993e1f4bb97fd83e7d2f34c9",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_121_O_3.1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "8418444c6a0bdaf6d293e646e1e3027793b4546d",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_121_O_3.1",
+    "ref": "main",
+    "sha": "8418444c6a0bdaf6d293e646e1e3027793b4546d",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_121_O_3.2",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "5479b61691bfe4763729c7a13ec6e7b3fb045336",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_121_O_3.2",
+    "ref": "main",
+    "sha": "5479b61691bfe4763729c7a13ec6e7b3fb045336",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_121_O_3.5",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "bb3dea3de1e1cd186aa0b25ae1fcc0061ee15191",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_121_O_3.5",
+    "ref": "main",
+    "sha": "bb3dea3de1e1cd186aa0b25ae1fcc0061ee15191",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_121_O_4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_121_O_4",
+    "ref": "main",
+    "sha": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_441_O_2",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "8da290ebdac9357f5c5eb8b83f909021a0824659",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_441_O_2",
+    "ref": "main",
+    "sha": "8da290ebdac9357f5c5eb8b83f909021a0824659",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_441_O_2.5",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "43412a6c3bf716b7253fdfe328de12c27fb2b3bd",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_441_O_2.5",
+    "ref": "main",
+    "sha": "43412a6c3bf716b7253fdfe328de12c27fb2b3bd",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_441_O_2.8",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "a89c9e60ec68997400a7756044d679f1fdfe93f1",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_441_O_2.8",
+    "ref": "main",
+    "sha": "a89c9e60ec68997400a7756044d679f1fdfe93f1",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_441_O_2.9",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "e5232efbc91556f60a3131b6f3796afdfca4fee3",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_441_O_2.9",
+    "ref": "main",
+    "sha": "e5232efbc91556f60a3131b6f3796afdfca4fee3",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_441_O_3",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "c4156737828ea0f8ccb1e24491ce34618defff03",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_441_O_3",
+    "ref": "main",
+    "sha": "c4156737828ea0f8ccb1e24491ce34618defff03",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_441_O_3.1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "aa07a9d5a630ffeb068425177db404c9d0a4c925",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_441_O_3.1",
+    "ref": "main",
+    "sha": "aa07a9d5a630ffeb068425177db404c9d0a4c925",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_441_O_3.2",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "5503902342da43fc39e4ab684792d42714d9f6c6",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_441_O_3.2",
+    "ref": "main",
+    "sha": "5503902342da43fc39e4ab684792d42714d9f6c6",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_441_O_3.5",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "133f77b0751e706f4dc86f7cdc1024b54f3013b2",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_441_O_3.5",
+    "ref": "main",
+    "sha": "133f77b0751e706f4dc86f7cdc1024b54f3013b2",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_441_O_4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "2bdf9cc66b49ffe74f2db9f97170eb1ba0ee3373",
+    "match": true
+  },
+  {
+    "id": "TFIsing/square_441_O_4",
+    "ref": "main",
+    "sha": "2bdf9cc66b49ffe74f2db9f97170eb1ba0ee3373",
+    "match": true
+  }
+]

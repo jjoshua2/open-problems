@@ -1,0 +1,27 @@
+{
+  "status": "author exact hosted pending independent audit",
+  "files": {
+    "README.md": "972382ec39ae223da76607064c62978ef59dec99",
+    "verify.js": "59d85b0a4ac447bfc8222c8599bee22489fc904f",
+    "rows.json": "2285f6142db3d670b297f8b6763046f18fdbb9d1",
+    "source-readbacks.json": "b864da5b96cf89f70d06a9d7bbc753004e3e3fce",
+    "anchors.json": "ba75a0ff0a9f266dd23e04a796507d731e078ea6",
+    "anchor-readbacks.json": "240c716a89309620d8883d2e060e7090515442a4",
+    "controls.js": "ea8783b8a61a5e53c47ec5dd06480c519082eed3",
+    "controls.json": "770ee034e1fc4337e7248773ca3af255f56b881c"
+  },
+  "counts": {
+    "rows": 144,
+    "commuting_pair_wins": 80,
+    "energy_reserve_wins": 144,
+    "QFI_strict": 144,
+    "depth_nonwins": 125
+  },
+  "scope": "actual nine finite/TDL TFIsing; exact positive short-slice stoquastic flip lemma, physical uniform/checker fsum second moment separation, new auxiliary exact tile Rayleigh and same-geometry concavity anchors, QFI separability exclusion at actual open121/441 h4 through positive T=.0725/.085; no energy promotion, phase/gap/transport/actual Tc",
+  "dependencies": {
+    "ClaudeIsing": "059321f8f417e0e5b71fcb0f34fca92dbfd7114c",
+    "HubbardSpectral": "fb33e84514116b0bf6ed87d5e06256f2c6e06eb8",
+    "TDL": "research/certified-tfising-critical-tdl-lower45",
+    "priorNegativity": "research/certified-tfising-chain-thermal-matching"
+  }
+}

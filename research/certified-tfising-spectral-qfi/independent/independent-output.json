@@ -1,0 +1,34 @@
+{
+  "arithmetic": {
+    "checks": 144,
+    "strict": 19,
+    "groups": {
+      "TFIsing/square_121_O_4": 8,
+      "TFIsing/square_441_O_4": 11
+    },
+    "tiles": 12
+  },
+  "pauli": {
+    "modes": 144,
+    "local": 36
+  },
+  "dependencies": {
+    "lower": {
+      "len": 795298,
+      "all": true,
+      "sha": "4e351d1faeec3775052e0969465ac68b25366cd4"
+    },
+    "TDL": {
+      "len": 91323,
+      "all": true,
+      "sha": "c6833a9bbbe98d4ddfe08299891805bb2b671776"
+    },
+    "finite": {
+      "len": 51923,
+      "all": true,
+      "sha": "374c91c5c348d10cee08cd46cffdf61c8d2536f0"
+    },
+    "source": true
+  },
+  "author_byte_equivalent": true
+}

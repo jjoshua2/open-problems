@@ -1,0 +1,11 @@
+{
+  "status": "independent hosted PASS",
+  "author": "22b3328f141210879013b12047ca55da3edb3a07",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "2fa58fe3da1079ec9cf36d2d13be0e2b7df0bb51",
+    "alternate.js": "06aff4d264d9cf81af04e9bbf5af43b72fc0a25c",
+    "source-readback.json": "11029d9d10723cf7482a2ec518a591498e448366",
+    "independent-output.json": "8a70bbfc4cd62767b932905d4a4d9de700ee4c96"
+  },
+  "scope": "144 rows, 19 strict full separability exclusions, 125 nonwins, no physical phase/gap/energy promotion"
+}
