@@ -1,0 +1,20 @@
+0 unique 4217 of 4608
+0 0 64.309
+0 1 56.375
+0 2 58.488
+part 0 elapsed 179.73 max log discrepancy 6.333777946565533e-11
+1 unique 4162 of 4608
+1 0 69.806
+1 1 74.917
+1 2 68.483
+part 1 elapsed 393.41 max log discrepancy 5.711342510039685e-11
+2 unique 4211 of 4608
+2 0 78.505
+2 1 64.755
+2 2 56.246
+part 2 elapsed 593.23 max log discrepancy 3.750244559341809e-11
+3 unique 4224 of 4608
+3 0 80.794
+3 1 69.566
+3 2 55.996
+part 3 elapsed 800.04 max log discrepancy 2.7895907805941533e-11

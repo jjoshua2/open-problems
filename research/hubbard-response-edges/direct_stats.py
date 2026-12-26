@@ -52,7 +52,7 @@ def metrics(ly,d):
     change=e[len(e)//2:]-e[:len(e)//2]
     phase=d['phase'][128:]
     p0=np.bincount(phase.ravel(),minlength=len(d['w']))/phase.size
-    print(ly,'phase fractions',p0,'expected',d['w']/sum(d['w']))
+    print(ly,'selected fractions',p0,'proposal weights (before conditioning)',d['w']/sum(d['w']))
     print('component sampler',d['warmup'],'max proposal log error',d['diag'][:,-1].max())
     print('E',e.mean(),se(e),'vs PR',ref-e.mean(),np.hypot(se(e),REF_SE[ly]))
     for a in (.06,.12):
