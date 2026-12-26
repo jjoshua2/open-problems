@@ -3,8 +3,8 @@ title: Self-similar residual spectrum hypothesis for MPS truncation error
 origin: ours
 source:
 models: tJ, Hubbard, J1J2, Heisenberg
-status: unchecked
-checked_how: ratio test designed 2026-12-26, awaits asymptotic production ladder measurements
+status: checked
+checked_how: exponent-ratio test on exact-referenced tJ 4x4 converged ladder 2026-12-26 — alpha/beta converges to 0.841 vs predicted 0.833, chi168-261 pair ratios 5.06:6.03:1 vs predicted 5:6:1; confirmation on further ladders pending
 code:
 experiments: E-242, E-243
 carries_to: all lattice MPS extrapolation
