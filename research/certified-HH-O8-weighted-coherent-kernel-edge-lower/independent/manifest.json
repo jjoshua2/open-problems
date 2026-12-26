@@ -1,0 +1,14 @@
+{
+  "status": "independent PASS weighted coherent-kernel full oscillator lower and physical event",
+  "author": "77ec2c402493b08051d751d412e74c7f3d6bfd42",
+  "refs": {
+    "checker": "af717ccf3bb1eb8111197245eaf159acb3848f13",
+    "rows": "771c40e9891a080de685d0b5cb5a49c4ced108ff",
+    "source": "297839af695ab1ba38c80db56f0395acb42a9df7",
+    "audit": "d8ec922bcdc00c7e6f60fbc12d111c6880d2a522"
+  },
+  "L": "-11.037635194564",
+  "U": "-10.436810487520",
+  "qRows": 14700,
+  "edgeFloors": 588000
+}

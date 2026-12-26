@@ -1,0 +1,64 @@
+{
+  "official": {
+    "8f93cdc52874c5da118c520485f6ce9b5d2eda16": "e42abdcb54ce5d181de605346083d15165b73c1d",
+    "main": "e42abdcb54ce5d181de605346083d15165b73c1d"
+  },
+  "priorQ6": "16b68e7b5cc652b0f19bed336b0f0efd4dceaf56",
+  "priorQ6Entries": [
+    {
+      "name": "q6",
+      "start": 0,
+      "count": 3000,
+      "sha": "7287c0d3419e1a1208a2fac9878551eec5e05f49"
+    },
+    {
+      "name": "q6",
+      "start": 3000,
+      "count": 1900,
+      "sha": "96891dccaf724b624316947673711306d0baa344"
+    }
+  ],
+  "newQEntries": [
+    {
+      "name": "q10",
+      "start": 0,
+      "count": 3000,
+      "sha": "205bd53694f3828087c7d789608262400d84bafc"
+    },
+    {
+      "name": "q10",
+      "start": 3000,
+      "count": 1900,
+      "sha": "c5d1363e075a34987db2ca7a48445ddb7e77d158"
+    },
+    {
+      "name": "q4",
+      "start": 0,
+      "count": 3000,
+      "sha": "2098f86d56b85da6fda9a3523a0412b1ebec736f"
+    },
+    {
+      "name": "q4",
+      "start": 3000,
+      "count": 1900,
+      "sha": "c1be418da89faff68a9a0eb46a6922b8e34c811f"
+    },
+    {
+      "name": "q2",
+      "start": 0,
+      "count": 3000,
+      "sha": "10fc81af56608c12b61a935fc931c447590579d6"
+    },
+    {
+      "name": "q2",
+      "start": 3000,
+      "count": 1900,
+      "sha": "435ca4bcfea9b7710d57ac7c9527ac5799ede3c0"
+    }
+  ],
+  "liveHead": "5184839d47980680caf9cc92e1e4fc2749936dfc",
+  "lower": "-11.103863037102",
+  "upper": "-10.436810487520",
+  "physical": ".00036245",
+  "author": "77ec2c402493b08051d751d412e74c7f3d6bfd42"
+}

@@ -1,0 +1,17 @@
+{
+  "title": "HH O8 exact weighted oscillator-frustration edge lower",
+  "author": "united_atom_audit",
+  "status": "author exact; independent peer pending",
+  "refs": {
+    "README": "c55f6a76b94bda53fe0d25063bc5f9e8df95b412",
+    "checker": "cd961f766e7ef2c90d80a44c75dfbe9fa2232a23",
+    "rows": "120431164af992fca29368e589580b9a1adb33b9",
+    "index": "8f7b995ae9c715ef00396109c5bb0f8543902c0d",
+    "source": "2a84e60c90b0c1528c3b098c295bbce909f169f8",
+    "controls": "95f3dc56a42bda4117560f750c818fefc8ccbc99"
+  },
+  "priorAuthor": "c251831bad2747ed36509d28fbc26ad46c97fa05",
+  "priorQ6": "16b68e7b5cc652b0f19bed336b0f0efd4dceaf56",
+  "newChunks": 6,
+  "newIntegers": 14700
+}

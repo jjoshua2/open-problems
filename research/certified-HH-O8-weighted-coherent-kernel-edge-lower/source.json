@@ -1,0 +1,38 @@
+{
+  "source": {
+    "path": "data/HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5.json",
+    "sha": "e42abdcb54ce5d181de605346083d15165b73c1d",
+    "raw": "{\n  \"model\": \"HubbardHolstein\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 8,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"t\": 1,\n    \"U\": 8,\n    \"w\": 0.25,\n    \"g\": 0.5,\n    \"spinless\": false,\n    \"N_up\": 4,\n    \"N_dn\": 4\n  },\n  \"instance_id\": \"HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5\",\n  \"rows\": [\n    {\n      \"energy\": -10.42,\n      \"sigma\": null,\n      \"energy_variance\": null,\n      \"dof\": 8,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"bootstrap embedding\",\n      \"ansatz\": null,\n      \"method_detail\": \"BE2 fragments (a site and its nearest neighbours), phonons in a coherent-state mean field\",\n      \"method_as_published\": \"fb-BE, BE2\",\n      \"family\": \"other\",\n      \"bound_type\": \"approximate\",\n      \"bound_type_reason\": \"built on a fixed approximation (RPA, MP2, channel-truncated CC, or a transcorrelated Hamiltonian with its three-body term dropped); error of unknown sign (RULES.md 4; assigned during source reading)\",\n      \"reference\": \"Islam, Bierman & Liu, Bootstrap embedding for interacting electrons in phonon coherent-state mean field, J. Chem. Phys. 164, 124111 (2026), doi:10.1063/5.0320786, arXiv:2603.11463\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-11-25\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-25\",\n        \"method\": \"source text of arXiv:2603.11463 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; first reading (2026-11-24) and a reading of the journal version and the authors' code (2026-11-25)\",\n        \"reported_as\": \"−10.4200\",\n        \"note\": \"Sec. IV A, text, E_tot^BE2 (arXiv line 240); version read: the journal's full text (pubs.aip.org, 2026-11-25), same value, and the arXiv text (sources/2603.11463.txt) | Eqs. (1)-(4), arXiv lines 62-91: H = -t sum (c+c + h.c.) + U sum n_up n_dn + ω0 sum b+b + g sum (b+_i + b_i)(n_i,up + n_i,dn), coupling to n_i, no zero-point term; t = 1, ω0 = 0.25 for every calculation (line 166); the 8-site half-filled chain (N_e = 8) at U = 8, g = 0.5 (lines 236-238); total energies. Boundary: open. The text leaves out 'the first and last fragments to avoid edge overcounting' (lines 229-230, same in the journal), so the chain has ends; the authors' code that the data-availability statement cites (ref. 50, github.com/Shariful38/fb-BE, commit 20fad1e) builds the hopping with range(n_sites - 1) and no closing bond, in the fb-BE and the DMRG scripts (2026-11-25). The phonons are a product of coherent states (mean field) and the text calls the embedding non-variational (line 349). No conversion.\",\n        \"secondary_of\": null\n      }\n    },\n    {\n      \"energy\": -10.4208,\n      \"sigma\": null,\n      \"energy_variance\": null,\n      \"dof\": 8,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"bootstrap embedding\",\n      \"ansatz\": null,\n      \"method_detail\": \"BE3 fragments, phonons in a coherent-state mean field\",\n      \"method_as_published\": \"fb-BE, BE3\",\n      \"family\": \"other\",\n      \"bound_type\": \"approximate\",\n      \"bound_type_reason\": \"built on a fixed approximation (RPA, MP2, channel-truncated CC, or a transcorrelated Hamiltonian with its three-body term dropped); error of unknown sign (RULES.md 4; assigned during source reading)\",\n      \"reference\": \"Islam, Bierman & Liu, Bootstrap embedding for interacting electrons in phonon coherent-state mean field, J. Chem. Phys. 164, 124111 (2026), doi:10.1063/5.0320786, arXiv:2603.11463\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-11-25\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-25\",\n        \"method\": \"source text of arXiv:2603.11463 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; first reading (2026-11-24) and a reading of the journal version and the authors' code (2026-11-25)\",\n        \"reported_as\": \"−10.4208\",\n        \"note\": \"Sec. IV A, text, E_tot^BE3 (arXiv line 240); version read: the journal's full text (pubs.aip.org, 2026-11-25), same value, and the arXiv text (sources/2603.11463.txt) | Eqs. (1)-(4), arXiv lines 62-91: H = -t sum (c+c + h.c.) + U sum n_up n_dn + ω0 sum b+b + g sum (b+_i + b_i)(n_i,up + n_i,dn), coupling to n_i, no zero-point term; t = 1, ω0 = 0.25 for every calculation (line 166); the 8-site half-filled chain (N_e = 8) at U = 8, g = 0.5 (lines 236-238); total energies. Boundary: open. The text leaves out 'the first and last fragments to avoid edge overcounting' (lines 229-230, same in the journal), so the chain has ends; the authors' code that the data-availability statement cites (ref. 50, github.com/Shariful38/fb-BE, commit 20fad1e) builds the hopping with range(n_sites - 1) and no closing bond, in the fb-BE and the DMRG scripts (2026-11-25). The phonons are a product of coherent states (mean field) and the text calls the embedding non-variational (line 349). No conversion.\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+    "pinLive": true
+  },
+  "ledgers": [
+    {
+      "path": "BEST_CERTIFIED_LOWER_BOUNDS.csv",
+      "sha": "d8a106609cfd94838924f424f6784e328434746a",
+      "rows": [
+        "HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5,-5551931518551/4000000000000,-5551931518551/500000000000,-1.38798287963775,-11.103863037102,8,HH-O8-COMPLETE-SQUARE-EXACT-U6,\"ready; original full oscillator lower, independently audited full electronic exact U6 floor\",HH O8 full oscillator exact electronic square completion,7884,5,f214c9f32d3c0f1e16a33cea5c930f94daa99acd,https://github.com/jjoshua2/open-problems/blob/e0f126ad96294111dfb775101df81166d2ac2f18/CERTIFIED_LOWER_BOUNDS.md#L7884"
+      ]
+    },
+    {
+      "path": "CERTIFIED_FINITE_VARIATIONAL_UPPERS.md",
+      "sha": "0b29394bc06652afdf69b44996cc52a71e14378f",
+      "rows": [
+        "## HH O8 full oscillator exact variational upper",
+        "| HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | -1.304601310940 | -10.436810487520 | Exact normalized full-space shifted oscillator trial, fixed electronic4+4 plus generated two-phonon response | First dedicated U, BE2/3 approximate unknown sign, no record | [Independent proof](research/certified-HH-O8-full-oscillator-energy-nonuniform-phonon/independent/INDEPENDENT_AUDIT.md) |"
+      ]
+    },
+    {
+      "path": "CERTIFIED_PHYSICAL_STATE_RESULTS.md",
+      "sha": "110ee7e19f6e4bd3ac0c55469ff4099ba8f9c434",
+      "rows": [
+        "## HH O8 physical nonuniform phonon population at ground",
+        "| HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | Probability at least one nonuniform bare phonon | >.00036245 |",
+        "| HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | Uniform bare phonon mean | =32 |",
+        "| HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | Total bare phonon mean | >32.00036245 |"
+      ]
+    }
+  ],
+  "priorAudit": "eb51219ab456d7e35c8a692cd1c809f995b61400",
+  "priorAuthor": "c251831bad2747ed36509d28fbc26ad46c97fa05",
+  "priorIndex": "16b68e7b5cc652b0f19bed336b0f0efd4dceaf56"
+}

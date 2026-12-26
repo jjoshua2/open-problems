@@ -1,0 +1,6 @@
+{
+  "prereg": "structural edge reserve lower vs active L; gamma 1/10,1/4,1/2 exact and gamma1/20,1 diagonal controls",
+  "proposal": "warm prior q6, numerical shift45, 1800 power iterations each, scale1e24",
+  "priorQ6index": "16b68e7b5cc652b0f19bed336b0f0efd4dceaf56",
+  "scope": "no new U, lower and slight physical p only; no phase/gap/TDL. Exact prior compare, approximate BE unknown sign."
+}
