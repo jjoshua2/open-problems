@@ -1,0 +1,10 @@
+{
+  "mode": "research",
+  "passed": false,
+  "failed_stage": "first",
+  "returncode": 1,
+  "problems": [
+    "first did not produce a usable score"
+  ],
+  "log": "first.log"
+}
