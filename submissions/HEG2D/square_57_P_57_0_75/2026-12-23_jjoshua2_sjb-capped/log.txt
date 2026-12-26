@@ -5,3 +5,10 @@ E = -13471.578 +- 0.653 uHa/e (chain SEM), sd 27.54, halves -13471.77/-13471.39
 uniform starts -13471.68, grid starts -13471.48; listed -13427.5, margin 44.08
 compression final configs mean B_c: c0.95 -40.4, 0.9 -151.8, 0.8 -562.6, 0.7 -1261.7, 0.6 -2370.9, 0.5 -4123.3 (max negative all c)
 JAX parity 2e-11, HLO no asinh/erf
+
+Verifier update 2026-12-26 (Muse Spark 1.3, tiered verifier rule): entry energy
+now Q-04 two full official-verifier v1.14.3 runs, 65536 samples each, combined
+E = -13471.52 +- 0.15 uHa/e, passes, largest R-hat 1.0202, seeds differ 1.5 sigma,
+crowded starts clear, 44.0 below listed -13427.5. C++ fast inner-loop kernel
+validated digit-identical to unmodified verifier (Q-04 log on research-index).
+State/checkpoint unchanged; own-sampler value above superseded as entry energy.
