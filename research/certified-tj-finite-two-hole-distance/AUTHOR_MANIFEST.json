@@ -1,0 +1,26 @@
+{
+  "scope": "Exact actual finite 4x4 O t-J two-hole separation/thermal support, tilted32 binding nonwin; author peer pending",
+  "files": {
+    "prior-claims.json": "3c232f0e5a070e76af134baf47be027e703c78e7",
+    "prior-calibration.md": "237e56d50ad545a3483f42184e4d2664f661c81e",
+    "prior-tilt32-audit.md": "ac7d5e7a8744ff962b2b9a69ccf18bea3d49e449",
+    "README.md": "6a0be368c3151e0f51386b2cf992cc7cc0762110",
+    "spin.js": "84c167985619f0b060e67c0aaa49d7cdc64ac0f3",
+    "spin-rows.json": "bb182dac362cfa8ce0dc109b75a99dc0c239e859",
+    "hole.js": "259692953a5b1084031a697da102b9264473d773",
+    "screen.json": "4a238b0da04a15941c39e0b2525d967e9fe06f53",
+    "exact-rows.json": "c0da6870800f8a3f664d096524e91a935be3a8d1",
+    "physical.js": "80820717b023f27f64d0c1e09e3adf2f41be35e8",
+    "physical.json": "e180534c6bc3c6a8eebfbc16e56386bfcb2ede94",
+    "binding.js": "c1cf5bc08fcf99a3aea874eeb6e2897a5c77779c",
+    "binding.json": "3019524bf1b4cdf919321dbff7c5a23b787f4fed",
+    "source-anchors.json": "d1369280291736c049917d9228a4cb28d19f4925",
+    "weights-part00.json": "6b5f0e1d3ac40b2749a442cc53265151f5544a84",
+    "weights-part01.json": "dab0addc6469019be97f2b5f047a7336294fb329",
+    "weights-part02.json": "d9fbf50936bed586c1fc2c4f9ef91b78b8a4fd26",
+    "weights-part03.json": "235a794298ae894105f8fdf11276f24b60da839d",
+    "weights-part04.json": "7c3781a79f0136aa55e351a2bb39770eec109019",
+    "weights-part05.json": "1b4771dd258a757acfd26054ece9af620e99c3dd",
+    "weights-part06.json": "97542ffd74de0f580df92022781a6a7ff1b19490"
+  }
+}

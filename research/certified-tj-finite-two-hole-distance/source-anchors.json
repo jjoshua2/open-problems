@@ -1,0 +1,65 @@
+{
+  "head": "3f3cf0c6be4d2ce987c4d2055e972196ecc056d4",
+  "lowerSHA": "43c6f02d8e5beae00fb797030bb5951ee7798b3d",
+  "lower": [
+    "tJ/square_16_O_h2_J0.4,-480609/800000,-480609/50000,-0.60076125,-9.61218,16,TJ-CLIPPED-SHAPE-KERNEL,ready; strict independently verified exact lower,Exact finite open t-J shape-specific clipped gauge lower improvements (2026-12-25 UTC),7222,4,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L7222",
+    "tJ/square_32_P_h1_J0.3_tp0.3_tpp-0.2,-1792109/3840000,-1792109/120000,-0.46669505208333334,-14.934241666666667,32,TJ-TILT32-SIGNED,\"ready; strict improved exact lower, independently verified\",Exact signed further-hop tilted32 t-J lower floors (three active improvements),7097,2,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L7097",
+    "tJ/square_32_P_h2_J0.3_tp0.3_tpp-0.2,-10840933/19200000,-10840933/600000,-0.5646319270833333,-18.068221666666666,32,TJ-TILT32-SIGNED,\"ready; strict improved exact lower, independently verified\",Exact signed further-hop tilted32 t-J lower floors (three active improvements),7098,2,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L7098"
+  ],
+  "physicalSHA": "70feaacd48cb510e4cc70302056d3368c5056e5f",
+  "physical": [
+    "- **Finite t-J local hole proximity (fixed balanced-spin sector, not pairing diagnosis):** actual open 4×4 h2 J=.4 adjacency probability ≤.716860716; actual tilted 26 periodic h2 J=.3/.4/.5 adjacency ≤.861848318/.908923912/.944918774. Actual same 26 h4 mean number of NN-hole bonds ≤2.749710603/2.923072507/3.068991844; connected four-hole probability ≤.699806376/.759905461/.810713363 (triangle-free graph, ≥3 edges iff four holes connected). Six exact projected 13+13 tile product energy upper witnesses and independent literal CAR check; hole-mask norm hopping inequality plus exact pointwise spin projector covers, positive-vector tilted spectral upper on −H+λO gives true ground-state observable upper. Independent actual geometry and all1166 local spin witnesses/all20 exact quotients passed; ten strict upper and ten lower nonwins retained. Local measurement only: no attraction/repulsion, binding, ODLRO, phase, or better energy-record claim. [Proof and independent audit](research/certified-tj-hole-proximity-tilted26).",
+    "[Exact proof and independent no-CRT full-amplitude audit](research/certified-tj-tilted32-pair-upper/README.md). Same actual h1/2/4 projected periodic signed model t2=.3,t3=−.2,J=.3. Improved explicit exact variational uppers per site **−.382323407948615/−.449520678165563/−.577491425421467** versus prior smaller product −.3590342737136/−.4113472991339/−.5123739657450 (stored exact fractions in archive); existing rigorous lower floors unchanged. New integer sector tensor and Krylov pair factors, exact 16-site CRT norm/H/moments with independent no-CRT full amplitude check including both h2 states (385728 nonzero each). Higher-precision direct band and exact actual 32-site seam/orientation comparison establish finite ground spin **S≤27/2,13,12** (h2/h4 one further high-spin sector excluded; h1 prior result strengthens margin). Trial matches actual species population, no numerical ED premise or record, no claim actual spin, ferromagnetic/other phase, binding, superconductivity or TDL. Previous lower/upper/negative controls retained."
+  ],
+  "source": [
+    {
+      "path": "data/tJ/square_16_O_h2_J0.4.json",
+      "pin": "d78b7184f03b8068222ccfb2b53df470ba17c26e",
+      "live": "d78b7184f03b8068222ccfb2b53df470ba17c26e",
+      "params": {
+        "t": 1,
+        "J": 0.4,
+        "N_up": 7,
+        "N_dn": 7,
+        "nn_term": true
+      },
+      "lattice": "square",
+      "match": true
+    },
+    {
+      "path": "data/tJ/square_32_P_h1_J0.3_tp0.3_tpp-0.2.json",
+      "pin": "7e75ec25c2648e34dfb42ecf819e078289e16b58",
+      "live": "7e75ec25c2648e34dfb42ecf819e078289e16b58",
+      "params": {
+        "t": 1,
+        "J": 0.3,
+        "t2": 0.3,
+        "t3": -0.2,
+        "N_up": 16,
+        "N_dn": 15,
+        "nn_term": true
+      },
+      "lattice": "square",
+      "match": true
+    },
+    {
+      "path": "data/tJ/square_32_P_h2_J0.3_tp0.3_tpp-0.2.json",
+      "pin": "b21695c00eb434c0501a6f218f01a42662bd12a6",
+      "live": "b21695c00eb434c0501a6f218f01a42662bd12a6",
+      "params": {
+        "t": 1,
+        "J": 0.3,
+        "t2": 0.3,
+        "t3": -0.2,
+        "N_up": 15,
+        "N_dn": 15,
+        "nn_term": true
+      },
+      "lattice": "square",
+      "match": true
+    }
+  ],
+  "priorClaims": "3c232f0e5a070e76af134baf47be027e703c78e7",
+  "priorCalibration": "237e56d50ad545a3483f42184e4d2664f661c81e",
+  "tilt32audit": "ac7d5e7a8744ff962b2b9a69ccf18bea3d49e449"
+}

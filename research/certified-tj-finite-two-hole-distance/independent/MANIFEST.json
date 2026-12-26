@@ -1,0 +1,13 @@
+{
+  "status": "independent PASS",
+  "author": "43d0440b4818c50b4b4c13ed1c8f7e0c5030fa6d",
+  "scope": "actual finite fixed-sector hole-distance constraints, binding sign nonwin, no phase",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "7ea040ee7102e5c25f6e0729f1e82ea8764fb7eb",
+    "alternate.js": "08310f308f868de913767f4838292fd130f9f9c7",
+    "alternate-rows.json": "dfb32478015a950234916f6e6ea1b9ed3df2783f",
+    "source-anchors.json": "adcc810903195c830a6e8f04ac6003d6d1a89248",
+    "prior-transfer.json": "7da10258acc0e1d4bf12ea56984c21dc963d323d",
+    "prior4-audit.md": "e2bbace3dbfca171685eedf0f66bc52cc9b74fa1"
+  }
+}
