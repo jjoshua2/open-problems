@@ -1,0 +1,15 @@
+{
+  "scope": "Exact weighted tJ hole mask Gram, one actual physical gain, 10 spectral saturation obstructions, one no-gap nonwin",
+  "files": {
+    "verify.py": "bed4634981e87bcddd65234977cb7da49440411f",
+    "rows.json": "5fbc4662280e1fdfbc9e3345615e8631e780ad4e",
+    "heldout.py": "09eb3bb7f966b8ecddd4b858ad3a4318c1242f9f",
+    "heldout.log": "d8a860eef204b9ec7d5e67ade42a4e0e90c99119",
+    "source_readback.json": "96667c24faf6e0a7c7b7f08718a68ce53e51755a",
+    "prior_rows.json": "bcf2a100dc21850fab6e7455a8861bd3335d494a",
+    "README.md": "f15833a986859b4cf78395b409f57c9f896cc98d"
+  },
+  "previousMethod": "dee62d6317eb83959083f79379f08799ed1e85a5",
+  "previousGround": "bcf2a100dc21850fab6e7455a8861bd3335d494a",
+  "strong_h8": "6a445abd2197664d6b618e29f02d27aae5cf4da0"
+}

@@ -1,0 +1,26 @@
+{
+  "author": "33cc545386cbf2439e6acd0ecd77f7f2bd67ab25",
+  "scope": "independent weighted absolute mask Gram all12 audit",
+  "files": {
+    "INDEPENDENT_AUDIT.md": {
+      "sha": "52bd20c0111ac5d984b97691d0732c52cc50efa0",
+      "chars": 4561
+    },
+    "independent_csr.py": {
+      "sha": "24f1d5cbe2b2caaaf49493448f10fd281f3400f0",
+      "chars": 37330
+    },
+    "independent_car.py": {
+      "sha": "ce0240a7e9eb2dc7a1879dfb976940fcbe93b747",
+      "chars": 2197
+    },
+    "proof_replay.log": {
+      "sha": "b561b5aeb9d36300bd7b185f7c2899b6dbc0a4c7",
+      "chars": 1194
+    },
+    "official_readback.json": {
+      "sha": "8b7c3eeb71c7173b0a92441414aa69b8abc8fea0",
+      "chars": 1879
+    }
+  }
+}
