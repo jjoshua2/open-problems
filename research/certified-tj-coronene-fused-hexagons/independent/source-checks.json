@@ -1,0 +1,242 @@
+{
+  "rows": [
+    {
+      "path": "data/tJ/honeycomb-flake24_24_O_h1_J0.333333.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "e0ab528b35edd6caf49decaf62eb3e2c5b7a6dac",
+      "match": true,
+      "params": {
+        "t": 1,
+        "J": 0.3333333333333333,
+        "N_up": 12,
+        "N_dn": 11,
+        "nn_term": true
+      },
+      "rows": [
+        {
+          "method": "VMC",
+          "energy": -6.72966666667
+        },
+        {
+          "method": "VMC",
+          "energy": -7.64466666667
+        },
+        {
+          "method": "VMC",
+          "energy": -8.08033333333
+        },
+        {
+          "method": "ED",
+          "energy": -8.26066666667
+        }
+      ]
+    },
+    {
+      "path": "data/tJ/honeycomb-flake24_24_O_h1_J0.333333.json",
+      "ref": null,
+      "sha": "e0ab528b35edd6caf49decaf62eb3e2c5b7a6dac",
+      "match": true,
+      "params": {
+        "t": 1,
+        "J": 0.3333333333333333,
+        "N_up": 12,
+        "N_dn": 11,
+        "nn_term": true
+      },
+      "rows": [
+        {
+          "method": "VMC",
+          "energy": -6.72966666667
+        },
+        {
+          "method": "VMC",
+          "energy": -7.64466666667
+        },
+        {
+          "method": "VMC",
+          "energy": -8.08033333333
+        },
+        {
+          "method": "ED",
+          "energy": -8.26066666667
+        }
+      ]
+    },
+    {
+      "path": "data/tJ/honeycomb-flake24_24_O_h2_J0.333333.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "0703203927f0f0364daa460548a6c4db992abda2",
+      "match": true,
+      "params": {
+        "t": 1,
+        "J": 0.3333333333333333,
+        "N_up": 11,
+        "N_dn": 11,
+        "nn_term": true
+      },
+      "rows": [
+        {
+          "method": "VMC",
+          "energy": -7.166
+        },
+        {
+          "method": "VMC",
+          "energy": -8.892
+        },
+        {
+          "method": "VMC",
+          "energy": -9.552
+        },
+        {
+          "method": "ED",
+          "energy": -9.94466666667
+        }
+      ]
+    },
+    {
+      "path": "data/tJ/honeycomb-flake24_24_O_h2_J0.333333.json",
+      "ref": null,
+      "sha": "0703203927f0f0364daa460548a6c4db992abda2",
+      "match": true,
+      "params": {
+        "t": 1,
+        "J": 0.3333333333333333,
+        "N_up": 11,
+        "N_dn": 11,
+        "nn_term": true
+      },
+      "rows": [
+        {
+          "method": "VMC",
+          "energy": -7.166
+        },
+        {
+          "method": "VMC",
+          "energy": -8.892
+        },
+        {
+          "method": "VMC",
+          "energy": -9.552
+        },
+        {
+          "method": "ED",
+          "energy": -9.94466666667
+        }
+      ]
+    }
+  ],
+  "stored": [
+    [
+      "README.md",
+      true
+    ],
+    [
+      "verify.js",
+      true
+    ],
+    [
+      "generator-pair.js",
+      true
+    ],
+    [
+      "generator-single.js",
+      true
+    ],
+    [
+      "results.json",
+      true
+    ],
+    [
+      "sources.json",
+      true
+    ],
+    [
+      "geometry.json",
+      true
+    ],
+    [
+      "pair-joint.json",
+      true
+    ],
+    [
+      "pair-local-00.json",
+      true
+    ],
+    [
+      "pair-local-01.json",
+      true
+    ],
+    [
+      "pair-local-02.json",
+      true
+    ],
+    [
+      "pair-local-03.json",
+      true
+    ],
+    [
+      "pair-local-04.json",
+      true
+    ],
+    [
+      "pair-local-05.json",
+      true
+    ],
+    [
+      "pair-local-06.json",
+      true
+    ],
+    [
+      "pair-local-07.json",
+      true
+    ],
+    [
+      "pair-local-08.json",
+      true
+    ],
+    [
+      "pair-local-09.json",
+      true
+    ],
+    [
+      "pair-local-10.json",
+      true
+    ],
+    [
+      "pair-local-11.json",
+      true
+    ],
+    [
+      "pair-local-12.json",
+      true
+    ],
+    [
+      "pair-local-13.json",
+      true
+    ],
+    [
+      "pair-local-14.json",
+      true
+    ],
+    [
+      "pair-local-15.json",
+      true
+    ],
+    [
+      "pair-local-16.json",
+      true
+    ],
+    [
+      "pair-local-17.json",
+      true
+    ],
+    [
+      "single-joint.json",
+      true
+    ],
+    [
+      "single-local-00.json",
+      true
+    ]
+  ]
+}

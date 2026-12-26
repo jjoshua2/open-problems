@@ -1,0 +1,151 @@
+{
+  "official": [
+    {
+      "path": "data/tJ/honeycomb-flake24_24_O_h1_J0.333333.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "e0ab528b35edd6caf49decaf62eb3e2c5b7a6dac",
+      "params": {
+        "t": 1,
+        "J": 0.3333333333333333,
+        "N_up": 12,
+        "N_dn": 11,
+        "nn_term": true
+      },
+      "cluster": "24-site open honeycomb flake of seven hexagons, a central hexagon and its six neighbours, C6 symmetric, as drawn in arXiv:2406.16865, Fig. 2 ('A 24-site honeycomb lattice'; rows of 2, 3, 3, 4, 4, 3, 3, 2 sites), for a 'honeycomb lattice with open boundary condition (OBC) and C6 rotation symmetry' (sources/2406.16865.txt lines 71-72); Fig. 8 draws the same lattice for the ED and VMC currents of the two-hole ground state (line 399). No sentence names the shape: it is read from the drawing",
+      "rows": [
+        {
+          "method": "VMC",
+          "energy": -6.72966666667,
+          "sigma": null
+        },
+        {
+          "method": "VMC",
+          "energy": -7.64466666667,
+          "sigma": null
+        },
+        {
+          "method": "VMC",
+          "energy": -8.08033333333,
+          "sigma": null
+        },
+        {
+          "method": "ED",
+          "energy": -8.26066666667,
+          "sigma": null
+        }
+      ]
+    },
+    {
+      "path": "data/tJ/honeycomb-flake24_24_O_h1_J0.333333.json",
+      "ref": null,
+      "sha": "e0ab528b35edd6caf49decaf62eb3e2c5b7a6dac",
+      "params": {
+        "t": 1,
+        "J": 0.3333333333333333,
+        "N_up": 12,
+        "N_dn": 11,
+        "nn_term": true
+      },
+      "cluster": "24-site open honeycomb flake of seven hexagons, a central hexagon and its six neighbours, C6 symmetric, as drawn in arXiv:2406.16865, Fig. 2 ('A 24-site honeycomb lattice'; rows of 2, 3, 3, 4, 4, 3, 3, 2 sites), for a 'honeycomb lattice with open boundary condition (OBC) and C6 rotation symmetry' (sources/2406.16865.txt lines 71-72); Fig. 8 draws the same lattice for the ED and VMC currents of the two-hole ground state (line 399). No sentence names the shape: it is read from the drawing",
+      "rows": [
+        {
+          "method": "VMC",
+          "energy": -6.72966666667,
+          "sigma": null
+        },
+        {
+          "method": "VMC",
+          "energy": -7.64466666667,
+          "sigma": null
+        },
+        {
+          "method": "VMC",
+          "energy": -8.08033333333,
+          "sigma": null
+        },
+        {
+          "method": "ED",
+          "energy": -8.26066666667,
+          "sigma": null
+        }
+      ]
+    },
+    {
+      "path": "data/tJ/honeycomb-flake24_24_O_h2_J0.333333.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "0703203927f0f0364daa460548a6c4db992abda2",
+      "params": {
+        "t": 1,
+        "J": 0.3333333333333333,
+        "N_up": 11,
+        "N_dn": 11,
+        "nn_term": true
+      },
+      "cluster": "24-site open honeycomb flake of seven hexagons, a central hexagon and its six neighbours, C6 symmetric, as drawn in arXiv:2406.16865, Fig. 2 ('A 24-site honeycomb lattice'; rows of 2, 3, 3, 4, 4, 3, 3, 2 sites), for a 'honeycomb lattice with open boundary condition (OBC) and C6 rotation symmetry' (sources/2406.16865.txt lines 71-72); Fig. 8 draws the same lattice for the ED and VMC currents of the two-hole ground state (line 399). No sentence names the shape: it is read from the drawing",
+      "rows": [
+        {
+          "method": "VMC",
+          "energy": -7.166,
+          "sigma": null
+        },
+        {
+          "method": "VMC",
+          "energy": -8.892,
+          "sigma": null
+        },
+        {
+          "method": "VMC",
+          "energy": -9.552,
+          "sigma": null
+        },
+        {
+          "method": "ED",
+          "energy": -9.94466666667,
+          "sigma": null
+        }
+      ]
+    },
+    {
+      "path": "data/tJ/honeycomb-flake24_24_O_h2_J0.333333.json",
+      "ref": null,
+      "sha": "0703203927f0f0364daa460548a6c4db992abda2",
+      "params": {
+        "t": 1,
+        "J": 0.3333333333333333,
+        "N_up": 11,
+        "N_dn": 11,
+        "nn_term": true
+      },
+      "cluster": "24-site open honeycomb flake of seven hexagons, a central hexagon and its six neighbours, C6 symmetric, as drawn in arXiv:2406.16865, Fig. 2 ('A 24-site honeycomb lattice'; rows of 2, 3, 3, 4, 4, 3, 3, 2 sites), for a 'honeycomb lattice with open boundary condition (OBC) and C6 rotation symmetry' (sources/2406.16865.txt lines 71-72); Fig. 8 draws the same lattice for the ED and VMC currents of the two-hole ground state (line 399). No sentence names the shape: it is read from the drawing",
+      "rows": [
+        {
+          "method": "VMC",
+          "energy": -7.166,
+          "sigma": null
+        },
+        {
+          "method": "VMC",
+          "energy": -8.892,
+          "sigma": null
+        },
+        {
+          "method": "VMC",
+          "energy": -9.552,
+          "sigma": null
+        },
+        {
+          "method": "ED",
+          "energy": -9.94466666667,
+          "sigma": null
+        }
+      ]
+    }
+  ],
+  "prior": {
+    "sha": "613c5069e0af9f03b7b3047a024b609bb3d15ddb",
+    "lines": [
+      "tJ/honeycomb-flake24_24_O_h1_J0.333333,-189819089/500000000,-569457267/62500000,-0.379638178,-9.111316272,24,TJ-GEOMETRY-SPLIT-JOINT,\"ready; first current lower coverage, independently verified\",\"Exact t-J geometry split and joint hole-fiber lower bounds (33 checked, ten active additions)\",7057,1,c60077c584bdf13c0ace024e127cc296fae98030,https://github.com/jjoshua2/open-problems/blob/dc5f711f68da7862e5cc31011e4fa58c75f35f2d/CERTIFIED_LOWER_BOUNDS.md#L7057",
+      "tJ/honeycomb-flake24_24_O_h2_J0.333333,-1103548321/2400000000,-1103548321/100000000,-0.4598118004166667,-11.03548321,24,TJ-GEOMETRY-SPLIT-JOINT,\"ready; first current lower coverage, independently verified\",\"Exact t-J geometry split and joint hole-fiber lower bounds (33 checked, ten active additions)\",7058,1,c60077c584bdf13c0ace024e127cc296fae98030,https://github.com/jjoshua2/open-problems/blob/dc5f711f68da7862e5cc31011e4fa58c75f35f2d/CERTIFIED_LOWER_BOUNDS.md#L7058"
+    ]
+  }
+}

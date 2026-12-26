@@ -1,0 +1,16 @@
+{
+  "status": "independent exact PASS, scoped negative method",
+  "author": "e9f10080ff68c17e691a9597d898658665d6a84d",
+  "refs": {
+    "audit.md": "4e1596a1ea33a496e1f27daa9982b9a0d44172e3",
+    "alternate.js": "9f6bf1f5ad858201753952b2716effc59b2dd6f0",
+    "alternate-results.json": "a8e9cf21af07495353aa0c0f482c5f424aa6de6e",
+    "source.json": "5c3a91803066eb314b973e5396921ef7716bc943"
+  },
+  "counts": {
+    "sources": 4,
+    "ceilings": 4,
+    "fixedCovers": 4,
+    "mixedSupports": 2
+  }
+}

@@ -1,0 +1,83 @@
+[
+  {
+    "kind": "pair",
+    "degree": {
+      "2": 12,
+      "3": 12
+    },
+    "cycles": 7,
+    "patches": 12,
+    "incidence": {
+      "3": 18,
+      "5": 6,
+      "8": 6
+    },
+    "localKeys": 672,
+    "canonicalKeys": 672,
+    "localStats": {
+      "nrows": 55944,
+      "minMargin": "0",
+      "transitions": 240240
+    },
+    "rows": [
+      {
+        "h": 1,
+        "masks": 24,
+        "directedLinks": 60,
+        "minMargin": "2298447744",
+        "num": "-6477364717",
+        "den": "720000000",
+        "strict": true
+      },
+      {
+        "h": 2,
+        "masks": 276,
+        "directedLinks": 1320,
+        "minMargin": "1118091824",
+        "num": "-7865435101",
+        "den": "720000000",
+        "strict": true
+      }
+    ]
+  },
+  {
+    "kind": "single",
+    "degree": {
+      "2": 12,
+      "3": 12
+    },
+    "cycles": 7,
+    "patches": 7,
+    "incidence": {
+      "1": 18,
+      "2": 12
+    },
+    "localKeys": 154,
+    "canonicalKeys": 154,
+    "localStats": {
+      "nrows": 1190,
+      "minMargin": "0",
+      "transitions": 2520
+    },
+    "rows": [
+      {
+        "h": 1,
+        "masks": 24,
+        "directedLinks": 60,
+        "minMargin": "2535235870",
+        "num": "-111237250",
+        "den": "12000000",
+        "strict": false
+      },
+      {
+        "h": 2,
+        "masks": 276,
+        "directedLinks": 1320,
+        "minMargin": "1253034460",
+        "num": "-133670847",
+        "den": "12000000",
+        "strict": false
+      }
+    ]
+  }
+]
