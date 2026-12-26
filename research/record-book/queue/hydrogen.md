@@ -17,7 +17,7 @@ Written by Claude on 24 December 2026, 19:05 to 19:45 UTC. Energies are in hartr
 
 | rank | job | cells | expected gain per atom | core-hours | chance (guess) | can start now? |
 |---|---|---|---|---|---|---|
-| 1 | Publish the finished 70- and 102-atom chains, STO-6G | 8, plus 1 | first variational values | 0 | 0.6 to 0.9 | yes |
+| 1 | Submitted chains, PRs 390–398 | 8, plus 1 | first variational values sought | 0 | pending | submitted |
 | 2 | Van der Waals factor for the stretched chains | 8 | 4 to 9 µHa at 10 bohr | 3 per full run of five cells | 0.9 for the four main cells | yes |
 | 3 | Enter 50 atoms, and 30 atoms at 1.2, 3.2, 3.6 bohr | 11 | 0.7 to 3.9 mHa, already measured | 10 to 15 | 0.85 | waits for QMBL's sampler |
 | 4 | 10 atoms in larger basis sets, matrix product states | 14 | 10 to 25 mHa | 1 to 3 per cell | 0.9 | waits for QMBL's verifier |
@@ -41,28 +41,16 @@ pip install -r /home/user/qv/requirements.txt -r /home/user/qv/requirements-chem
 cd /home/user/hc && cp /mnt/project-files/hydrogen-free-space/*.pkl .      # training checkpoints, only there
 ```
 
-### Job 1. Publish the finished 70- and 102-atom chains in STO-6G (can start now, no computing)
+### Job 1. Submitted hydrogen chains
 
-- **Cells:** `Hchain/chain_70_O_R{1,1.4,1.8,2.8}_sto6g`, `Hchain/chain_102_O_R{1,1.4,1.8,2.8}_sto6g`. Also ready: `Hchain/chain_16_O_R1.51178_sto3g`.
-- **Best now:** our matrix product states, two full runs each with our faster copy of the verifier, all checks passed, not official and not entered:
+On 26 December 2026 all nine entries were open. See [the measurement ledger](https://github.com/jjoshua2/open-problems/blob/28bac7a9206ee8ae98a204b556502f82832a206d/data/entries.csv) and [QMBL PRs 390–398](https://github.com/quantum-many-body-leaderboard/open-problems/pulls?q=is%3Apr+author%3Ajjoshua2+Hchain+DMRG). No publication step remains here. PR 390 covers the 16-atom STO-3G chain. PRs 391–398 cover the following STO-6G states, in row order.
 
 | atoms | 1.0 bohr | 1.4 | 1.8 | 2.8 |
 |---|---|---|---|---|
-| 70 | -0.343004710(16) | -0.511317336(7) | -0.540685277(6) | -0.505537020(2) |
-| 102 | -0.340906010(20) | -0.510884027(8) | -0.540618359(7) | -0.505570445(2) |
+| 70 | -0.343004710(1620) | -0.511317336(673) | -0.540685277(559) | -0.505537020(178) |
+| 102 | -0.340906010(2020) | -0.510884027(834) | -0.540618359(729) | -0.505570445(221) |
 
-- **Target and room:** qmbl.org lists no variational value for these eight, only a projected one (AFQMC), so any passing entry is the first. Our size law puts the exact energies 0 to 8 µHa lower, under 0.1% of the correlation energy. 16 atoms: ours -0.525459209(28) equals full CI; the open entry of team scidis (PR 196) states -0.5254558(13), listed is -0.5252269.
-- **What to do:** states, texts and branches exist. `hchain-mps/finish.py` unpacks the states, uploads them to a release, writes the model name into the entry and opens the pull request. It needs `gh` signed in as jjoshua2, so the account owner (M) or his publishing agent runs it. A session's part: run the practice mode, then hand the line below to the thread "Publish finished entries on QMBL".
-- **Start:** branch `claude-hchain-mps-long-20261223`, commit `46320911`, folder `hchain-mps/`:
-
-```bash
-python3 finish.py "MODEL NAME AS IN agents.json" --dry          # changes nothing
-python3 finish.py "MODEL NAME AS IN agents.json" 70_2.8 102_2.8  # then the other names in entries.json
-```
-
-- **Cost:** 0 core-hours for us. The unmodified check takes an estimated 1.8 to 5.4 hours per run on 4 cores at 70 atoms and 3.8 to 11.5 hours at 102 (log `2026-12-24-X-hchain-mps-long-Claude.md`). QMBL allows 4 GPU-hours per run; nobody has timed a GPU.
-- **Chance:** 0.9 at 2.8 bohr, 0.6 at 102 atoms and 1.0 bohr (guess; only the time limit worries us).
-- **Traps:** all metadata files still say `ai_model: "FILL IN"`, and the state files are not public yet, so the branches fail QMBL's checks until `finish.py` has run. Open the 2.8-bohr entries first and see how long QMBL's check takes. If time is the problem, `cut.py` makes a smaller state. Keeping more states instead gains at most 10 µHa (102 atoms, 1.0 bohr), so don't.
+These are our accelerated runs in Ha per atom. Parentheses give one standard error in the last displayed digits. The previous queue understated the eight errors by about 100×. The energy means and size-law targets are unchanged. Both runs per state used the warm-up fix and a faster cross-check. All had tail warnings. The [run log](https://github.com/jjoshua2/open-problems/blob/28bac7a9206ee8ae98a204b556502f82832a206d/log/2026-12-24-X-hchain-mps-long-Claude.md) gives the other diagnostics and timing caveats. Official measurements remain separate.
 
 ### Job 2. Give the stretched chains their van der Waals attraction (can start now)
 
@@ -332,7 +320,7 @@ Energies per cell are in `hydrogen.csv`.
 4. `targets.csv` sets the target of 4 atoms at 15 bohr equal to our own entry, -0.50000055(47). The van der Waals series gives about -0.50000047, so the entry lies low by noise and nothing can be gained there. The same holds within errors for 6 atoms at 15 bohr.
 5. The reading notes (fork PR 34) call PR 186 "ours". It belongs to team scidis.
 6. The memory note `hydrogen-free-space.md` calls the six 30-atom entries pending. They are open as PRs 319 to 324. `UNTRIED.md` and `EXPERIMENTS.md` still say that 4 atoms at 10 bohr was left out. It is open as PR 235.
-7. The nine finished matrix product states (job 1) are in no publishing batch and not on QMBL, and their state files give "not found". The index calls that claim done.
+7. Resolved on 26 December. All nine matrix product states in job 1 have open PRs.
 8. Two listed "HF" values at 10 atoms and 1.0 bohr (cc-pVQZ -0.41505, cc-pV5Z -0.4155) are rounded and lie below the true Hartree-Fock energies (-0.4150357 and -0.4154885). Not even the best determinant ties them.
 9. The reading notes suggest looking for lower Hartree-Fock solutions, "starting with 30 and 50 atoms at 1.0 bohr". In cc-pVTZ and larger the verifier refuses those cells even for a determinant, because the overlap of the basis functions is nearly singular (stage `unscorable` in `targets.csv`).
 
