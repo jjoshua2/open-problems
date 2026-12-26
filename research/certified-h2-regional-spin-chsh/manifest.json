@@ -1,0 +1,25 @@
+{
+  "status": "author exact hosted pending peer",
+  "files": {
+    "README.md": "b5e234cff2bbca3f8fa952a9e8a3abaac2cd4c22",
+    "verify.js": "a046f62148ef08900ee5f6b6b65abccf3b213713",
+    "rows.json": "5e379c31661ea897aecdde291737b5a8a91f8d18",
+    "source-readback.json": "b9ad6231a9aff56552551d16dd03c8d47971e083",
+    "current-ledger-readback.json": "0f1e240ebc09505c639ad10e1d57e2d625eb3cf1",
+    "physical-registry-readback.json": "5797f9769f55c260d5e092124ab6a1690c35a93e",
+    "prior-occupancy.json": "82244a01c91fa76ee31b2887dda661ecc91cd645",
+    "SOURCE_LICENSE": "b4ef87f2b60a214ca3eb2819f899940fb1ef0c2b"
+  },
+  "counts": {
+    "rows": 15,
+    "strict": 13,
+    "nonwins": 2,
+    "oldMatched": 7,
+    "rescues": 2
+  },
+  "dependencies": {
+    "author": "5616576662c3d7df4087bf69e6b3e96f1612cee4",
+    "peer": "c76f02f1e0798d631a925208cfc3c09f1c9d1a7e",
+    "audit": "5b39cdb05e4f10fb43ea9ce2aaeb7e828a515616"
+  }
+}

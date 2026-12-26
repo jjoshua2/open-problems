@@ -1,0 +1,50 @@
+{
+  "out": [
+    {
+      "id": "Hchain/chain_2_O_R10_none",
+      "pin": "dafe8d464b069e7c3624cac6dd84a3ca989df737",
+      "live": "dafe8d464b069e7c3624cac6dd84a3ca989df737",
+      "raw_match": true,
+      "params": {
+        "N_up": 1,
+        "N_dn": 1,
+        "R": 10,
+        "basis": "none"
+      },
+      "rows": [
+        {
+          "energy": -1.0000046,
+          "method": "VMC",
+          "sigma": 0.0000018
+        }
+      ]
+    },
+    {
+      "id": "Hchain/chain_2_O_R15_none",
+      "pin": "77e250eba936ea906cee3f46def79357d632c21e",
+      "live": "77e250eba936ea906cee3f46def79357d632c21e",
+      "raw_match": true,
+      "params": {
+        "N_up": 1,
+        "N_dn": 1,
+        "R": 15,
+        "basis": "none"
+      },
+      "rows": [
+        {
+          "energy": -1.00000042,
+          "method": "VMC",
+          "sigma": 1e-7
+        }
+      ]
+    }
+  ],
+  "lower": [
+    "Hchain/chain_2_O_R10_none,-501051208129/1000000000000,-501051208129/500000000000,-0.5010512081289999,-1.002102416258,2,H2-DISSOCIATION-KRYLOV,\"ready, original continuum lower; independent exact and root replay\",Refined hydrogen R10 continuum binding using Krylov resolvent and parity (2026-12-25 UTC),6941,5,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6941",
+    "Hchain/chain_2_O_R15_none,-200008300303/400000000000,-200008300303/200000000000,-0.5000207507575,-1.000041501515,2,H2-DIPOLE-POINT,\"ready, original continuum floor; independent weighted singularity and spectral audit\",H2 R15 compact molecular dipole-response Temple lower (2026-12-25 UTC),6994,5,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6994"
+  ],
+  "physical": [
+    "| Continuum Hchain/chain_2_O_R10_none and R15, fixed N_up=N_dn=1, ground | R10 radius3: probability of one electron in each disjoint nuclear ball ≥.775532376 (prior .225947551532); R15 radius4.5 ≥.973075434 (prior .846127503732); R15 radius4 mean single-occupied nuclear fraction ≥.958182220 (prior .859309190151). Opposite midpoint halfspaces ≥.895356986/.985498384, same-halfspace ≤.104643014/.014501616. | Exact prior total lower and one-body prolate rank premise, actual unique positive both-even ground, ionic rank-one Schur minmax threshold and trace fidelity. All13 radii, seven strict same-radius comparisons (other six without prior), independent prolate/Newton/Schur arithmetic. Literal symmetric position events, not orbital occupation, permanent electron assignment, general longer chain transfer, entanglement amount or phase. | [Proof and independent exact audit](research/certified-h2-stretched-position-occupancy) |"
+  ],
+  "rows": "82244a01c91fa76ee31b2887dda661ecc91cd645"
+}

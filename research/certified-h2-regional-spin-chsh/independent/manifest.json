@@ -1,0 +1,18 @@
+{
+  "author": "49e6c85616e8fb4bdd9afe3175bc15ff8ee708db",
+  "status": "independent PASS",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "1dbf5544b55dd728da4be48ca3b91c2915adfc4f",
+    "alternate.js": "34ddddd0c587305b250597cc835a1eb0ad3a2501",
+    "rows.json": "7e5c6b55eb45cc4881705c73c47f952651587333",
+    "source-readback.json": "012030f6383d9e36d8199819dda20ea74502fa1d",
+    "author-replay.json": "b59650e0721ca2320ec949535c68cf53a9880a05"
+  },
+  "counts": {
+    "rows": 15,
+    "strict": 13,
+    "nonwins": 2,
+    "oldMatched": 7,
+    "rescue": 2
+  }
+}

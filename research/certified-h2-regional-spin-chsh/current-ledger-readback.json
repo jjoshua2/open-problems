@@ -1,0 +1,7 @@
+{
+  "sha": "4e351d1faeec3775052e0969465ac68b25366cd4",
+  "lines": [
+    "Hchain/chain_2_O_R10_none,-501051208129/1000000000000,-501051208129/500000000000,-0.5010512081289999,-1.002102416258,2,H2-DISSOCIATION-KRYLOV,\"ready, original continuum lower; independent exact and root replay\",Refined hydrogen R10 continuum binding using Krylov resolvent and parity (2026-12-25 UTC),6941,5,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6941",
+    "Hchain/chain_2_O_R15_none,-200008300303/400000000000,-200008300303/200000000000,-0.5000207507575,-1.000041501515,2,H2-DIPOLE-POINT,\"ready, original continuum floor; independent weighted singularity and spectral audit\",H2 R15 compact molecular dipole-response Temple lower (2026-12-25 UTC),6994,5,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6994"
+  ]
+}

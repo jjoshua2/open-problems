@@ -1,0 +1,168 @@
+{
+  "rows": [
+    {
+      "id": "Hchain/chain_2_O_R10_none",
+      "region": "balls",
+      "radius": "7/4",
+      "strict": false,
+      "old": false,
+      "rescue": false,
+      "CHSHLower": "1009409287239/1000000000000"
+    },
+    {
+      "id": "Hchain/chain_2_O_R10_none",
+      "region": "balls",
+      "radius": "9/4",
+      "strict": false,
+      "old": false,
+      "rescue": false,
+      "CHSHLower": "409134709491/250000000000"
+    },
+    {
+      "id": "Hchain/chain_2_O_R10_none",
+      "region": "balls",
+      "radius": "3",
+      "strict": true,
+      "old": false,
+      "rescue": true,
+      "CHSHLower": "2193536808397/1000000000000"
+    },
+    {
+      "id": "Hchain/chain_2_O_R10_none",
+      "region": "balls",
+      "radius": "4",
+      "strict": true,
+      "old": null,
+      "rescue": false,
+      "CHSHLower": "613988393339/250000000000"
+    },
+    {
+      "id": "Hchain/chain_2_O_R10_none",
+      "region": "balls",
+      "radius": "9/2",
+      "strict": true,
+      "old": null,
+      "rescue": false,
+      "CHSHLower": "99923110851/40000000000"
+    },
+    {
+      "id": "Hchain/chain_2_O_R10_none",
+      "region": "balls",
+      "radius": "5",
+      "strict": true,
+      "old": null,
+      "rescue": false,
+      "CHSHLower": "2517578079243/1000000000000"
+    },
+    {
+      "id": "Hchain/chain_2_O_R10_none",
+      "region": "halfspaces",
+      "radius": null,
+      "strict": true,
+      "old": null,
+      "rescue": false,
+      "CHSHLower": "2532451985533/1000000000000"
+    },
+    {
+      "id": "Hchain/chain_2_O_R15_none",
+      "region": "balls",
+      "radius": "3",
+      "strict": true,
+      "old": false,
+      "rescue": true,
+      "CHSHLower": "2447730755877/1000000000000"
+    },
+    {
+      "id": "Hchain/chain_2_O_R15_none",
+      "region": "balls",
+      "radius": "7/2",
+      "strict": true,
+      "old": true,
+      "rescue": false,
+      "CHSHLower": "655563616887/250000000000"
+    },
+    {
+      "id": "Hchain/chain_2_O_R15_none",
+      "region": "balls",
+      "radius": "4",
+      "strict": true,
+      "old": true,
+      "rescue": false,
+      "CHSHLower": "2710148581497/1000000000000"
+    },
+    {
+      "id": "Hchain/chain_2_O_R15_none",
+      "region": "balls",
+      "radius": "9/2",
+      "strict": true,
+      "old": true,
+      "rescue": false,
+      "CHSHLower": "2752272951949/1000000000000"
+    },
+    {
+      "id": "Hchain/chain_2_O_R15_none",
+      "region": "balls",
+      "radius": "5",
+      "strict": true,
+      "old": null,
+      "rescue": false,
+      "CHSHLower": "1385886669557/500000000000"
+    },
+    {
+      "id": "Hchain/chain_2_O_R15_none",
+      "region": "balls",
+      "radius": "6",
+      "strict": true,
+      "old": null,
+      "rescue": false,
+      "CHSHLower": "2784464149383/1000000000000"
+    },
+    {
+      "id": "Hchain/chain_2_O_R15_none",
+      "region": "balls",
+      "radius": "15/2",
+      "strict": true,
+      "old": null,
+      "rescue": false,
+      "CHSHLower": "2787195357811/1000000000000"
+    },
+    {
+      "id": "Hchain/chain_2_O_R15_none",
+      "region": "halfspaces",
+      "radius": null,
+      "strict": true,
+      "old": null,
+      "rescue": false,
+      "CHSHLower": "2787410360699/1000000000000"
+    }
+  ],
+  "counts": {
+    "rows": 15,
+    "strict": 13,
+    "nonwins": 2,
+    "oldMatched": 7,
+    "rescue": 2
+  },
+  "controls": {
+    "modeOrder": [
+      "Au",
+      "Bd",
+      "Ou",
+      "Ad",
+      "Bu",
+      "Od"
+    ],
+    "fockStates": 15,
+    "evenCommutation": 9,
+    "localFailureZero": true,
+    "singletEigen": [
+      4,
+      -3
+    ],
+    "productExpectation": [
+      2,
+      -1
+    ],
+    "classicalExtremes": 16
+  }
+}
