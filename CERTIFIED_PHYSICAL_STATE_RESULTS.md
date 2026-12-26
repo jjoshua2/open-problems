@@ -1822,3 +1822,42 @@ For g=.5 full canonical Gibbs, oscillator reserve H≥K+(2/5)B−5N_e/12 and ent
 |.00407|−.717438523667804|nonwin|0|
 |.005|−.718820248888280|nonwin|0|
 
+
+## Actual strong-coupling spinless Holstein chain TDL: arbitrary electron–phonon separability rescues
+
+[Exact proof](research/certified-holstein-tdl-strong-electron-phonon-separability/README.md), [independent full audit](research/certified-holstein-tdl-strong-electron-phonon-separability/independent/AUDIT.md), [all exact comparisons and controls](research/certified-holstein-tdl-strong-electron-phonon-separability/rows.json). Actual Holstein/chain_inf_f0.5_w1_g1.5 and g2, prior g=.5 control, t=ω=1 spinless fixed canonical n→1/2, unshifted density coupling, no zero-point, full oscillator space. Six official pin/live, pinned TDL ledger c6833a9bbbe98d4ddfe08299891805bb2b671776; prior exact variational U−1.390043092/−2.140975128 and L−1.466/−2.1840572, reported extrapolated nominal stronger not proof anchors. Complement to [weak-g proof](research/certified-holstein-tdl-electron-phonon-separability/README.md): old g1.5/2 class floors−1.682042300821634/−2.557042300821634 nonwins stay historical, new row-only g=.5 floor−.769606781186548 nonwin leaves prior strict g=.5 active unchanged. Same global ordinary electronic fixed-number Fock sector vs all phonon modes separability, arbitrary inhomogeneous product factors and trace-norm closed convex mixtures, no local-cut or homogeneous assumption. Pauli 1RDM row budget Σ_{j≠i}|Γij|²≤p_i(1−p_i), δ=average component p_i(1−p_i) (not quantum variance of mixture nor spatial variance of p). Directed bond Cauchy K/L≥−|t|√(zδ), z≤2 chain. Product oscillator displacement e≥−an+aδ−|t|√(zδ), a=g²/ω, optimal clipped √δ then class ≥−an−zt²/(4a). Exact at half-filled limit for the chosen scalar relaxation C=−97/72,−17/8, δ*=8/81,1/32, strict ground gaps≥.042820869777777/.015975128. Full phonon local cutoff/form convergence only in proof of closed separability, no physical Hilbert truncation. Dimer saturation, alternating density determinant, inhomogeneous dimer product and diagonal mixed controls retained.
+
+Stronger all-state entropy reference uses full controlled displacement W preserving canonical sector, W†BW=B_g and H=K+ωB_g−aN; W may be entangling and is **not** used to transfer product/separable classes. Exact trace Tr_sector exp(−B_g)=binom(L,N)(1−e^-1)^−L, so s≤A+e asymptotically with A=ln2−ln(1−e^-1)+2/π+g²/2 and separable f≥C−T(A+C) for T<1. Compare full canonical Gibbs f≤e0 and compatible prior limsup U. For each fixed T through .0273/.00960 respectively, sufficiently large compatible finite-cut Gibbs states not wholly electron–phonon separable. Exact conservative sufficient thresholds .027340267117930/.009603657389809, vs matched previous **unshifted entropy with new same class C** .010539701442552/.002771436433995; threshold improvement ≈2.59×/3.47×, both named endpoint rescues, next .0274/.00961 nonwins. No actual critical temperature or temperature monotonicity claim. Conditional mixture nonseparable weights below use prior L0 and mean energy upper from Gibbs entropy; not standard measure, local entangled-site fraction, norm-distance or thermodynamic local-algebra nonseparability. No phase/CDW/SC/transport/spectral gap/energy claim. Original exact replay and independent directed arithmetic all8 rows and controls. Author4bddbdc9a5e84132e2b43e62694bc26deb23211c, peer62bcbe9e462d4e4604d4efb32f9d7d410787e700.
+
+| Actual g | T/t | Strict class gap to exact U lower | Conditional nonseparable weight lower |
+|---:|---:|---:|---:|
+|1.5|0|.042820869777777|.360512467726847|
+|1.5|.01|.027158671016853|.230960719592260|
+|1.5|.0273|.000063067160455|.000545869923466|
+|1.5|.0274|nonwin|0|
+|2|0|.015975128|.270502631347236|
+|2|.0025|.011816522754213|.200587533771701|
+|2|.00960|.000006083856179|.000104014875782|
+|2|.00961|nonwin|0|
+
+
+## Actual honeycomb J1–J2 TDL: center-star ordinary negativity and sublattice PPT exclusion
+
+[Exact proof](research/certified-honeycomb-j1j2-tdl-star-negativity/README.md), [independent full audit](research/certified-honeycomb-j1j2-tdl-star-negativity/independent/INDEPENDENT_AUDIT.md), [all22 exact endpoints and controls](research/certified-honeycomb-j1j2-tdl-star-negativity/rows.json). Actual spin-half J1=1 J2=.25/.30 TDL honeycomb, raw 4×physical/site, exact U−.426719952/−.417390351 and L−.45594/−.44636 from unchanged prior ledger; source pin/live a17497e9e7e3c69358e067eb583dc02eb4a092b4 / 524e3e9aba878c185524684cb2a5eb4c4ab883e7, nominal stronger unused. For each star center spin and sum J of 3 leaves, h=(1/2)S_c·J+j(J²−9/4)/2, exact star sum H: NN twice, NNN once, each site covered four times; literal L4/5/7/8 and independent heldout11. Leaf r=.5/1.5, C=S_c·J eigenvalues a=−(r+1)/2,b=r/2, ranks2/6/3/5. Ordinary center partial transpose and local spin flip maps C→−C leaving leaf projector. In any local state, d_r=max(0,−Tr P_r Cρ−b_r TrP_rρ)≤p_r/2; orthogonal projected negative-expectation tests imply ordinary ν≥d_.5+d_1.5/2, no assumed PTR block diagonal, no twirl or SU2 invariance of ρ. Exact energy inequality h≥m1−ν/2, m1=−3j/4−1/8 for j≥1/4, local sharp singlet and j=.2 counterexample; stronger than crude PTR shift coefficients1.125/1.2. Thus arbitrary compatible ground-energy-density approaching sequences liminf mean star ν≥.228439904/.134780702; ν≤1/2 so fraction of centers with NPT stars at least .456879808/.269561404 asymptotically, not every star. Global A/B sublattice PPT state would imply all star marginals PPT (partial transpose on opposite leaf species equivalent by total transpose), so entire A/B PPT class excluded for sufficiently large compatible ground-energy-density sequences, not quantified global negativity, individual bond or depth claim.
+
+Full finite canonical spin Gibbs, compatible repeated prior upper and finite-range boundary o(N), inherited entropy affine (hex and rank2/3 exact, best throughout positive negativity), f≤U+o(1), e upper from s≤a+ce+o(1), 1−Tc>0. Strict each fixed T/J1∈(0,.188053] / (0,.125494] respectively, sufficiently large compatible tori globally A/B NPT; no monotonicity, actual transition or arbitrary finite instance. 22 endpoints: 2 ground,12 strict over plain ln2 (7/5 positive temperatures), 8 nonwins, zero gains over best inherited entropy. All18 new local star Shearer reference thresholds nonwin vs previous strongest, next-grid nonwins and inherited thresholds retained; local entropy alternative may win energy alone only where negativity lower zero. No phase, TDL local-algebra entanglement, ODLRO, exact energy or nominal record claim. Author362a1b3ed8babed44b8804a6d394800f0e137ec6, peer b1f87055b8645cd225157bcdd120c8de853d214a / manifest2c43faded7e3c9c74dde1eb7ffbc03d6ebde5b71.
+
+| T/J1 | J2/J1=.25 mean ordinary star ν lower (outward) | J2/J1=.30 mean ordinary star ν lower (outward) |
+|---:|---:|---:|
+| 0 | 228439904000/1000000000000 | 134780702000/1000000000000 |
+| .025 | 209500276510/1000000000000 | 113491837032/1000000000000 |
+| .05 | 188075358535/1000000000000 | 89889991170/1000000000000 |
+| .075 | 163641614307/1000000000000 | 63576561610/1000000000000 |
+| .1 | 135517356628/1000000000000 | 34055773721/1000000000000 |
+| .125 | 102798149806/1000000000000 | 703148463/1000000000000 |
+| .15 | 64257734410/1000000000000 | 0/1000000000000 (nonwin) |
+| .175 | 19924671727/1000000000000 | 0/1000000000000 (nonwin) |
+| .2 | 0/1000000000000 (nonwin) | 0/1000000000000 (nonwin) |
+| .225 | 0/1000000000000 (nonwin) | 0/1000000000000 (nonwin) |
+| .25 | 0/1000000000000 (nonwin) | 0/1000000000000 (nonwin) |
+
