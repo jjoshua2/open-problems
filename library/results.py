@@ -76,6 +76,8 @@ def link(src):
 def main():
     listed = {r["instance_id"]: r for r in read("progress.csv")}
     entries = read("entries.csv")
+    with (ROOT / "audit" / "checkpoints.csv").open(newline="") as f:
+        archived = {(r["pr"], r["instance"]): r for r in csv.DictReader(f)}
     ours, rivals = defaultdict(list), defaultdict(list)
     for r in entries:
         (ours if r["team"] == US else rivals)[r["instance_id"]].append(r)
@@ -88,8 +90,8 @@ def main():
     out += ["", f"([#88]({UP}88) is a schema change, not an entry.)", "", "## Every system with an entry", "",
             "HEG energies are in µHa per electron, with rs the last number in the name. Other energies are per site, or "
             "per atom for chains, and Impurity energies are totals. \"To beat\" is the best variational value in the "
-            "official data saved on 2026-12-23. \"Live entry\" is what the pull request states now. A bold number under "
-            "\"Evidence\" is what our full runs give for the same state: quote that one. \"Margin\" is in combined standard "
+            "official data saved on 2026-12-23. \"Live entry\" refers to the table snapshot. Bold numbers under "
+            "\"Evidence\" come from full runs. Check the [audit](VERIFIER_AUDIT.md) before quoting them. \"Margin\" is in combined standard "
             "errors, from the full runs where there are any, and the leaderboard asks for more than 2. A large margin from "
             "weak evidence is still weak evidence. Rival numbers are the other teams' own, not checked by us.", ""]
     lower = []
@@ -116,6 +118,14 @@ def main():
                 width = math.hypot(qs or 0, ls or 0)
                 margin = f"{(le - q) / width:.1f}" if width else ("below" if q < le else "above")
             ev = CHECKS[best["checks"]] + (f": **{show(i, q, qs)}**" if best["full_energy"] else "")
+            record = archived.get((best["pr"], i))
+            if record and record["category"] != "exact-ising-rechecked":
+                # A PR can change in place. These warnings describe historical evidence only.
+                if record["category"] in ("spin-short-burn", "hubbard-possible-short-burn"):
+                    if num(best["energy"]) == num(record["submitted"]):
+                        ev = "**[Review warm-up](VERIFIER_AUDIT.md)** · " + ev
+                else:
+                    ev += " · [check kernel and weights](VERIFIER_AUDIT.md)"
             notes = [link(best["log"])] if best["log"] else []
             if best["note"]:
                 notes.append(best["note"])

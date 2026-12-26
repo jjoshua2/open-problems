@@ -1,0 +1,46 @@
+{
+ "evidence": "accelerated research",
+ "note": "Experimental CPU measurements only. verifier_commit identifies the base version. The actual scorer includes the archived patch. Do not import into a research-stable pair.",
+ "files": {
+  "plan": {
+   "seeds": [
+    19825201,
+    19825202
+   ],
+   "instance_id": "HEG2D/square_21_P_21_0_5",
+   "inputs": [
+    "--state",
+    "jax:cases/252/state.py:build",
+    "--params",
+    "cases/252/params.npz"
+   ],
+   "provenance": {
+    "instance_sha256": "bb7926f23a248e58f4fdac8824928303f09fa35771203e14b790ee84286b8a64",
+    "verifier_sha256": "cd50b14e853edb6888bb6a6b66c6e755a42f66fa6a6b55e36cedf50df90299ba",
+    "verifier_commit": "4c7e21937ea607fd7828c640d481c4cb4bdcea1c",
+    "dependencies": {
+     "python": "3.13.5",
+     "numpy": "2.5.3",
+     "scipy": "1.18.1",
+     "netket": "3.23.0",
+     "jax": "0.8.3",
+     "jaxlib": "0.8.3",
+     "flax": "0.12.6",
+     "h5py": "3.16.0"
+    },
+    "framework": "jax",
+    "entry_point": "build",
+    "state_file_sha256": "7a3228c46a0cf69c1ae0d5f593f2a17297dd68bfc97bfa7bb337e525d80123ac",
+    "checkpoint_sha256": "276263d7ddec0268817fa6b55d563c081343e2c33aeb026ad8a2ec16a0553862",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null
+   },
+   "instance_file": "cases/252/instance.json",
+   "reference_file": null,
+   "reference_sha256": null,
+   "mode": "research",
+   "max_hours": 4
+  }
+ }
+}

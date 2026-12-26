@@ -124,6 +124,9 @@ def main(argv):
         return run_pair.main(args[1:], scorer=root, upstream=upstream)
     if args[0] == "score" and "-h" not in args and "--help" not in args:
         label = "local upstream" if upstream else "research"
+        if upstream:
+            print("For sampled lattices the pinned upstream environment can skip burn-in. "
+                  "Recheck with research-stable before using that estimate.", file=sys.stderr)
         print(f"One {label} score. 'qualified' applies to the requested budget. "
               "Save the card with --out and report actual n_samples. Use pair for a full check.",
               file=sys.stderr)

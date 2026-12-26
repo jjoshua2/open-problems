@@ -1,0 +1,123 @@
+--- a/qrec_verify/continuum.py
++++ b/qrec_verify/continuum.py
+@@ -669,7 +669,8 @@
+             return (x, la), a
+         (x, la), a = jax.lax.scan(body, (x, la), jax.random.split(key, k))
+         return x, la, a.mean(0)
+-    run = jax.jit(run, static_argnums=4)
++    from . import pilot
++    run, eloc, validate = pilot.prepare(AUDIT_INSTANCE,model,variables,cell,moves,n_chains,ewald,method)
+ 
+     @jax.jit
+     def refresh(key, x, la):
+@@ -755,7 +756,7 @@
+             stop = "time"
+             break
+     e = np.concatenate(e_blocks, 1)
+-    return {"e_loc": np.real(e), "t_lap": np.concatenate(tl_blocks, 1), "t_grad": np.concatenate(tg_blocks, 1),
++    return {"accelerator":validate(), "e_loc": np.real(e), "t_lap": np.concatenate(tl_blocks, 1), "t_grad": np.concatenate(tg_blocks, 1),
+             "repeat_check": {"n": rep_n, "max_diff": rep_worst, "tol": REPEAT_CHECK["tol"],
+                              "pass": bool(rep_worst <= REPEAT_CHECK["tol"])},
+             "logabs": np.concatenate(l_blocks, 1), "acc": np.stack(m_blocks, 1),
+@@ -774,6 +775,8 @@
+     second measurement, with one-electron moves and the other Laplacian (molecule.kinetic_methods)."""
+     from . import measure as Me
+     from .molecule import kinetic_methods, _METHOD_NAMES
++    global AUDIT_INSTANCE
++    AUDIT_INSTANCE=inst
+     cell = cell_from_instance(inst)
+     cfg = dict(HEG, **overrides)
+     cfg["thin"] = max(cfg["thin"], cell.n)
+@@ -812,6 +815,7 @@
+     card["physics_gates"] = gates
+     card["stop"] = ser["stop"]
+     card["step_bohr"] = ser["step"]
++    card["accelerator"]=ser["accelerator"]
+     card["minimum_burn"] = cfg["n_burn"]
+     card["burn_cap_reached"] = ser["n_burn"] >= 10 * cfg["n_burn"]
+     card["local_energy"] = (f"verifier Ewald (kappa {ser['ewald'].kappa:.6g}) + kinetic by {method} "
+--- a/qrec_verify/research.py
++++ b/qrec_verify/research.py
+@@ -11,7 +11,7 @@
+ 
+ from . import continuum as CT, instance as I, molecule as MOL, score as SC
+ 
+-VERSION = "research-stable 1 (based on QMBL v1.14.3)"
++VERSION = "CPU pilot ea71ce1a for research-stable 1 (based on QMBL v1.14.3)"
+ ROOT = Path(__file__).resolve().parent.parent
+ 
+ 
+--- /dev/null
++++ b/qrec_verify/pilot.py
+@@ -0,0 +1,71 @@
++"""Cross-checked CPU pilot. A different implementation, restricted to replayed small SJB checkpoints."""
++from pathlib import Path
++import sys, json, os, hashlib
++import numpy as np
++import jax
++import jax.numpy as jnp
++from .molecule import _displacement
++
++root=Path(__file__).resolve().parents[2]
++kernel_dir=root.parent / 'updated/research/fast-heg/kernels'
++def digest(path): return hashlib.sha256(path.read_bytes()).hexdigest()
++
++def prepare(inst, model, variables, cell, moves, n_chains, ewald, method):
++    from . import continuum as CT
++    n = int(os.environ["AUDIT_PR"])
++    d=root/'cases'/str(n)
++    pp=json.loads((root/'probes'/str(n)/'kinetic.json').read_text())
++    if not pp['new']['pass'] or not 'kinetic' in pp['new']['checks'] or pp['new']['n'] != 8:
++        raise ValueError("failed kernel replay")
++    if pp["state"]["params"]!=digest(d/'params.npz') or pp["state"]["state256"]!=digest(d/'state.py'):
++        raise ValueError("checkpoint changed")
++    if inst != json.loads((d/'instance.json').read_text()) or n not in (39,249,252,66,133,137,77,181,48,74):
++        raise ValueError("no approved SJB implementation")
++    sys.path.insert(0,str(kernel_dir))
++    import par
++    par.SRC[0]=os.path.relpath(d/'state.py',kernel_dir.parent)
++    P=par.Par()
++    K=par.Kern(par.sjb(P,inst,dict(np.load(d/'params.npz',allow_pickle=False))),P,2*cell.n)
++    if not P.tcap>0: raise ValueError("missing exponent cap")
++    def one(kk):
++        k1,k2=jax.random.split(kk)
++        return (_displacement(k1,(n_chains,cell.n*cell.dim),cell.n,cell.dim,moves),
++                jnp.log(jax.random.uniform(k2,(n_chains,))))
++    rnd = jax.jit(lambda key,k:jax.vmap(one)(jax.random.split(key,k)),static_argnums=1)
++    def run(key,x,la,step,k):
++        delta,logu=rnd(key,k)
++        y,lb,a=K.run(x,la,float(step),delta,logu,cell.A)
++        return y,lb,jnp.asarray(a).mean(0)
++    potential=jax.jit(jax.vmap(ewald.energy_fn(cell.n)))
++    saved=[]
++    def eloc(x):
++        x=np.asarray(x)
++        lv,lap,g2=K.lap(x)
++        if method=='revrev':
++            t=-.5*(lap+g2)
++        elif method=='fdpsi':
++            s0,l0=K.logpsi(x)
++            h=CT.fd_step(cell)
++            ss=np.zeros(len(x))
++            for i in range(x.shape[1]):
++                for delta in (h,-h):
++                    z=x.copy()
++                    z[:,i]+=delta
++                    si,li=K.logpsi(z)
++                    ss+=s0*si*np.exp(li-l0)-1
++            t=-.5*ss/(h*h)
++        else:raise ValueError(method)
++        if not np.all(np.isfinite(t)):raise ValueError("nonfinite kinetic")
++        saved.append((x[0].copy(),t[0],g2[0]))
++        return (t+np.asarray(potential(x))).astype(complex),t.astype(complex),.5*g2
++    def validate():
++        items=[saved[i] for i in np.linspace(0,len(saved)-1,32,dtype=int)]
++        x=np.stack([v[0] for v in items])
++        f=jax.jit(CT.local_energy_parts_fn(model,variables,cell,ewald,method))
++        _,t,g=f(jnp.asarray(x))
++        def gap(a,b):return float(np.max(abs(np.asarray(a)-b)/np.maximum(1.,abs(np.asarray(a)))))
++        dt=gap(t,np.array([a[1] for a in items]))
++        dg=gap(g,.5*np.array([a[2] for a in items]))
++        if not (dt<1e-6 and dg<1e-7):raise ValueError(("kinetic mismatch",dt,dg))
++        return {"samples":len(items),"max_scaled_dT":dt,"max_scaled_dT_grad":dg,"kernel_commit":"ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9","library_sha256":digest(Path(K.l._name)),"source":{a:digest(kernel_dir/a) for a in ('par.py','sjb2d.cpp','drive.hpp','hv.hpp')}}
++    return run,eloc,validate

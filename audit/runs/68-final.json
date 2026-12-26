@@ -1,0 +1,523 @@
+{
+ "evidence": "standard pair",
+ "note": "standard research pair",
+ "files": {
+  "second": {
+   "instance_id": "TFIsing/chain_8_P_0.5",
+   "state": "CACHE/68/aa35d5ff6bf53b68fbb31bd455aae6f8d4bb8d7846f0b56f83ba551a88297449/params.msgpack",
+   "sampler": "second sampler: Metropolis single flips, 1024 chains, no tempering",
+   "energy_total": -8.509082235140276,
+   "sigma_total": 0.0,
+   "energy_per_site": -1.0636352793925345,
+   "sigma_per_site": 0.0,
+   "variance_total": 0.0,
+   "v_score": 0.0,
+   "einf": 0.0,
+   "dof": 8,
+   "status": "pass",
+   "gates": [
+    {
+     "name": "zero_mean",
+     "status": "pass",
+     "detail": "Hermitian sampler control -9.58e-04 per site, z -0.49"
+    },
+    {
+     "name": "eigenstate",
+     "status": "pass",
+     "detail": "local energy constant to 7.4e-13"
+    }
+   ],
+   "values": {
+    "zero_mean_z": -0.48742090253182946,
+    "zero_mean_mean": -0.0076676443199687975,
+    "zero_mean_se": 0.015731053551746452,
+    "local_energy_spread": 7.442935157087049e-13
+   },
+   "n_chains": 1024,
+   "n_steps": 64,
+   "n_samples": 65536,
+   "imag_max": 0.0,
+   "wall_s": 20.170205895000436,
+   "device": "TFRT_CPU_0",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "seed": 19396802,
+   "n_burn": 4096,
+   "record": {
+    "energy_total": -8.509082235140285,
+    "sigma_total": null,
+    "energy_per_site": -1.0636352793925357,
+    "method": "ED",
+    "bound_type": "exact",
+    "reference": "jjoshua2, https://github.com/jjoshua2/quantum-many-body-leaderboard @ bc8530a3 (exact diagonalization, folder exact-chain-2026-12-17; unpublished, QMBL pull request #30)"
+   },
+   "margin_per_site": -1.1102230246251565e-15,
+   "z_vs_record": null,
+   "beats_qmbl_bar": false,
+   "beats_project_bar": false,
+   "exact_check": {
+    "reference_total": -8.509082235140285,
+    "difference_total": 8.881784197001252e-15,
+    "allowance_total": 2.842170943040401e-14,
+    "rule": "16 ulp",
+    "below": false
+   },
+   "state_hash": "0916e561c1077b72",
+   "stop": "budget",
+   "kernel_checks": [
+    {
+     "n": 32,
+     "max_abs_diff": 0.0,
+     "max_rel": 0.0,
+     "rtol": 1e-07,
+     "pass": true,
+     "when": "block 0"
+    },
+    {
+     "n": 4,
+     "max_abs_diff": 0.0,
+     "max_rel": 0.0,
+     "rtol": 1e-07,
+     "pass": true,
+     "when": "block 1"
+    },
+    {
+     "n": 4,
+     "max_abs_diff": 0.0,
+     "max_rel": 0.0,
+     "rtol": 1e-07,
+     "pass": true,
+     "when": "block 2"
+    },
+    {
+     "n": 4,
+     "max_abs_diff": 0.0,
+     "max_rel": 0.0,
+     "rtol": 1e-07,
+     "pass": true,
+     "when": "block 3"
+    }
+   ],
+   "repeat_check": {
+    "n": 48,
+    "max_diff": 0.0,
+    "tol": 1e-08,
+    "pass": true
+   },
+   "local_energy": "verifier's own estimator over the connected elements (compiled), cross-checked against the unchunked one",
+   "variant": "second",
+   "budget_samples": 65536,
+   "sigma_target_per_site": null,
+   "qualified": true,
+   "__METRIC__": -1.0636352793925345,
+   "scorer": "qrec_verify.score v1.12",
+   "verifier": "research-stable 2 (based on QMBL v1.14.3)",
+   "research": {
+    "instance_sha256": "58d3a1aef2faf1587f318cc859d22a7e5a4a972bf61db8887b654a1b0c73a078",
+    "verifier_sha256": "275471f91d0d311507143ea91e34e9549f180243a3b714c791e1f4a42c18d591",
+    "verifier_commit": "a634f183511ade81d944d36e5c57b7dbe99a7556",
+    "dependencies": {
+     "python": "3.13.5",
+     "numpy": "2.5.3",
+     "scipy": "1.18.1",
+     "netket": "3.23.0",
+     "jax": "0.8.3",
+     "jaxlib": "0.8.3",
+     "flax": "0.12.6",
+     "h5py": "3.16.0"
+    },
+    "framework": "flax",
+    "entry_point": "build_model",
+    "state_file_sha256": "db1df44eb98f9dab8a0abb7230558d40a5a42ac7c93bac29d97cac02218a8794",
+    "checkpoint_sha256": "aa35d5ff6bf53b68fbb31bd455aae6f8d4bb8d7846f0b56f83ba551a88297449",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+   },
+   "full_budget": true,
+   "evidence": "research",
+   "state_spec": "flax:CACHE/68/aa35d5ff6bf53b68fbb31bd455aae6f8d4bb8d7846f0b56f83ba551a88297449/state.py:build_model",
+   "state_framework": "flax",
+   "isolation": {
+    "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+    "transport": "jax.export (StableHLO), symbolic batch",
+    "variables_from": "the parameter file, read by the scorer"
+   }
+  },
+  "first": {
+   "instance_id": "TFIsing/chain_8_P_0.5",
+   "state": "CACHE/68/aa35d5ff6bf53b68fbb31bd455aae6f8d4bb8d7846f0b56f83ba551a88297449/params.msgpack",
+   "sampler": "PT exchange J1+J2 bonds, 256 chains x 16 replicas",
+   "energy_total": -8.509082235140276,
+   "sigma_total": 0.0,
+   "energy_per_site": -1.0636352793925345,
+   "sigma_per_site": 0.0,
+   "variance_total": 0.0,
+   "v_score": 0.0,
+   "einf": 0.0,
+   "dof": 8,
+   "status": "pass",
+   "gates": [
+    {
+     "name": "eigenstate",
+     "status": "pass",
+     "detail": "local energy constant to 7.8e-13"
+    }
+   ],
+   "values": {
+    "local_energy_spread": 7.815970093361102e-13
+   },
+   "n_chains": 256,
+   "n_steps": 256,
+   "n_samples": 65536,
+   "imag_max": 0.0,
+   "wall_s": 117.26781283699984,
+   "device": "TFRT_CPU_0",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "seed": 19396801,
+   "n_burn": 4096,
+   "record": {
+    "energy_total": -8.509082235140285,
+    "sigma_total": null,
+    "energy_per_site": -1.0636352793925357,
+    "method": "ED",
+    "bound_type": "exact",
+    "reference": "jjoshua2, https://github.com/jjoshua2/quantum-many-body-leaderboard @ bc8530a3 (exact diagonalization, folder exact-chain-2026-12-17; unpublished, QMBL pull request #30)"
+   },
+   "margin_per_site": -1.1102230246251565e-15,
+   "z_vs_record": null,
+   "beats_qmbl_bar": false,
+   "beats_project_bar": false,
+   "exact_check": {
+    "reference_total": -8.509082235140285,
+    "difference_total": 8.881784197001252e-15,
+    "allowance_total": 2.842170943040401e-14,
+    "rule": "16 ulp",
+    "below": false
+   },
+   "state_hash": "0916e561c1077b72",
+   "stop": "budget",
+   "kernel_checks": [
+    {
+     "n": 32,
+     "max_abs_diff": 3.552713678800501e-15,
+     "max_rel": 4.1752019555396085e-16,
+     "rtol": 1e-07,
+     "pass": true,
+     "when": "block 0"
+    },
+    {
+     "n": 4,
+     "max_abs_diff": 1.7763568394002505e-15,
+     "max_rel": 2.087600977769806e-16,
+     "rtol": 1e-07,
+     "pass": true,
+     "when": "block 1"
+    },
+    {
+     "n": 4,
+     "max_abs_diff": 3.552713678800501e-15,
+     "max_rel": 4.1752019555396085e-16,
+     "rtol": 1e-07,
+     "pass": true,
+     "when": "block 2"
+    },
+    {
+     "n": 4,
+     "max_abs_diff": 3.552713678800501e-15,
+     "max_rel": 4.1752019555396085e-16,
+     "rtol": 1e-07,
+     "pass": true,
+     "when": "block 3"
+    },
+    {
+     "n": 4,
+     "max_abs_diff": 3.552713678800501e-15,
+     "max_rel": 4.1752019555396085e-16,
+     "rtol": 1e-07,
+     "pass": true,
+     "when": "block 4"
+    },
+    {
+     "n": 4,
+     "max_abs_diff": 3.552713678800501e-15,
+     "max_rel": 4.1752019555396085e-16,
+     "rtol": 1e-07,
+     "pass": true,
+     "when": "block 5"
+    },
+    {
+     "n": 4,
+     "max_abs_diff": 3.552713678800501e-15,
+     "max_rel": 4.1752019555396085e-16,
+     "rtol": 1e-07,
+     "pass": true,
+     "when": "block 6"
+    },
+    {
+     "n": 4,
+     "max_abs_diff": 3.552713678800501e-15,
+     "max_rel": 4.1752019555396085e-16,
+     "rtol": 1e-07,
+     "pass": true,
+     "when": "block 7"
+    },
+    {
+     "n": 4,
+     "max_abs_diff": 3.552713678800501e-15,
+     "max_rel": 4.1752019555396085e-16,
+     "rtol": 1e-07,
+     "pass": true,
+     "when": "block 8"
+    },
+    {
+     "n": 4,
+     "max_abs_diff": 3.552713678800501e-15,
+     "max_rel": 4.1752019555396085e-16,
+     "rtol": 1e-07,
+     "pass": true,
+     "when": "block 9"
+    },
+    {
+     "n": 4,
+     "max_abs_diff": 3.552713678800501e-15,
+     "max_rel": 4.1752019555396085e-16,
+     "rtol": 1e-07,
+     "pass": true,
+     "when": "block 10"
+    },
+    {
+     "n": 4,
+     "max_abs_diff": 3.552713678800501e-15,
+     "max_rel": 4.1752019555396085e-16,
+     "rtol": 1e-07,
+     "pass": true,
+     "when": "block 11"
+    },
+    {
+     "n": 4,
+     "max_abs_diff": 3.552713678800501e-15,
+     "max_rel": 4.1752019555396085e-16,
+     "rtol": 1e-07,
+     "pass": true,
+     "when": "block 12"
+    },
+    {
+     "n": 4,
+     "max_abs_diff": 3.552713678800501e-15,
+     "max_rel": 4.1752019555396085e-16,
+     "rtol": 1e-07,
+     "pass": true,
+     "when": "block 13"
+    },
+    {
+     "n": 4,
+     "max_abs_diff": 3.552713678800501e-15,
+     "max_rel": 4.1752019555396085e-16,
+     "rtol": 1e-07,
+     "pass": true,
+     "when": "block 14"
+    },
+    {
+     "n": 4,
+     "max_abs_diff": 3.552713678800501e-15,
+     "max_rel": 4.1752019555396085e-16,
+     "rtol": 1e-07,
+     "pass": true,
+     "when": "block 15"
+    }
+   ],
+   "repeat_check": {
+    "n": 736,
+    "max_diff": 0.0,
+    "tol": 1e-08,
+    "pass": true
+   },
+   "local_energy": "netket generic, cross-checked",
+   "variant": "first",
+   "budget_samples": 65536,
+   "sigma_target_per_site": null,
+   "qualified": true,
+   "__METRIC__": -1.0636352793925345,
+   "scorer": "qrec_verify.score v1.12",
+   "verifier": "research-stable 2 (based on QMBL v1.14.3)",
+   "research": {
+    "instance_sha256": "58d3a1aef2faf1587f318cc859d22a7e5a4a972bf61db8887b654a1b0c73a078",
+    "verifier_sha256": "275471f91d0d311507143ea91e34e9549f180243a3b714c791e1f4a42c18d591",
+    "verifier_commit": "a634f183511ade81d944d36e5c57b7dbe99a7556",
+    "dependencies": {
+     "python": "3.13.5",
+     "numpy": "2.5.3",
+     "scipy": "1.18.1",
+     "netket": "3.23.0",
+     "jax": "0.8.3",
+     "jaxlib": "0.8.3",
+     "flax": "0.12.6",
+     "h5py": "3.16.0"
+    },
+    "framework": "flax",
+    "entry_point": "build_model",
+    "state_file_sha256": "db1df44eb98f9dab8a0abb7230558d40a5a42ac7c93bac29d97cac02218a8794",
+    "checkpoint_sha256": "aa35d5ff6bf53b68fbb31bd455aae6f8d4bb8d7846f0b56f83ba551a88297449",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+   },
+   "full_budget": true,
+   "evidence": "research",
+   "state_spec": "flax:CACHE/68/aa35d5ff6bf53b68fbb31bd455aae6f8d4bb8d7846f0b56f83ba551a88297449/state.py:build_model",
+   "state_framework": "flax",
+   "isolation": {
+    "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+    "transport": "jax.export (StableHLO), symbolic batch",
+    "variables_from": "the parameter file, read by the scorer"
+   }
+  },
+  "plan": {
+   "seeds": [
+    19396801,
+    19396802
+   ],
+   "instance_id": "TFIsing/chain_8_P_0.5",
+   "inputs": [
+    "--state",
+    "flax:CACHE/68/aa35d5ff6bf53b68fbb31bd455aae6f8d4bb8d7846f0b56f83ba551a88297449/state.py:build_model",
+    "--params",
+    "CACHE/68/aa35d5ff6bf53b68fbb31bd455aae6f8d4bb8d7846f0b56f83ba551a88297449/params.msgpack"
+   ],
+   "provenance": {
+    "instance_sha256": "58d3a1aef2faf1587f318cc859d22a7e5a4a972bf61db8887b654a1b0c73a078",
+    "verifier_sha256": "275471f91d0d311507143ea91e34e9549f180243a3b714c791e1f4a42c18d591",
+    "verifier_commit": "a634f183511ade81d944d36e5c57b7dbe99a7556",
+    "dependencies": {
+     "python": "3.13.5",
+     "numpy": "2.5.3",
+     "scipy": "1.18.1",
+     "netket": "3.23.0",
+     "jax": "0.8.3",
+     "jaxlib": "0.8.3",
+     "flax": "0.12.6",
+     "h5py": "3.16.0"
+    },
+    "framework": "flax",
+    "entry_point": "build_model",
+    "state_file_sha256": "db1df44eb98f9dab8a0abb7230558d40a5a42ac7c93bac29d97cac02218a8794",
+    "checkpoint_sha256": "aa35d5ff6bf53b68fbb31bd455aae6f8d4bb8d7846f0b56f83ba551a88297449",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+   },
+   "instance_file": "CACHE/68/aa35d5ff6bf53b68fbb31bd455aae6f8d4bb8d7846f0b56f83ba551a88297449/instance.json",
+   "reference_file": null,
+   "reference_sha256": null,
+   "mode": "research",
+   "max_hours": 4.0
+  },
+  "summary": {
+   "mode": "research",
+   "passed": true,
+   "problems": [],
+   "energy_per_site": -1.0636352793925345,
+   "sigma_per_site": 0.0,
+   "agreement_sigmas": 0.0,
+   "warnings": [
+    [],
+    []
+   ],
+   "exact_check": {
+    "reference_total": -8.509082235140285,
+    "difference_total": 8.881784197001252e-15,
+    "allowance_total": 2.842170943040401e-14,
+    "rule": "16 ulp",
+    "below": false
+   }
+  },
+  "entry": {
+   "instance_id": "TFIsing/chain_8_P_0.5",
+   "verifier": "research-stable 2 (based on QMBL v1.14.3)",
+   "measurements": [
+    {
+     "seed": 19396801,
+     "energy_per_site": -1.0636352793925345,
+     "sigma_per_site": 0.0,
+     "status": "pass",
+     "qualified": true,
+     "n_samples": 65536,
+     "wall_s": 117.26781283699984,
+     "state_hash": "0916e561c1077b72",
+     "variant": "first",
+     "verifier": "research-stable 2 (based on QMBL v1.14.3)"
+    },
+    {
+     "seed": 19396802,
+     "energy_per_site": -1.0636352793925345,
+     "sigma_per_site": 0.0,
+     "status": "pass",
+     "qualified": true,
+     "n_samples": 65536,
+     "wall_s": 20.170205895000436,
+     "state_hash": "0916e561c1077b72",
+     "variant": "second",
+     "verifier": "research-stable 2 (based on QMBL v1.14.3)"
+    }
+   ],
+   "variants": [
+    "first",
+    "second"
+   ],
+   "second_sampler": true,
+   "evidence": "research only",
+   "research": {
+    "instance_sha256": "58d3a1aef2faf1587f318cc859d22a7e5a4a972bf61db8887b654a1b0c73a078",
+    "verifier_sha256": "275471f91d0d311507143ea91e34e9549f180243a3b714c791e1f4a42c18d591",
+    "verifier_commit": "a634f183511ade81d944d36e5c57b7dbe99a7556",
+    "dependencies": {
+     "python": "3.13.5",
+     "numpy": "2.5.3",
+     "scipy": "1.18.1",
+     "netket": "3.23.0",
+     "jax": "0.8.3",
+     "jaxlib": "0.8.3",
+     "flax": "0.12.6",
+     "h5py": "3.16.0"
+    },
+    "framework": "flax",
+    "entry_point": "build_model",
+    "state_file_sha256": "db1df44eb98f9dab8a0abb7230558d40a5a42ac7c93bac29d97cac02218a8794",
+    "checkpoint_sha256": "aa35d5ff6bf53b68fbb31bd455aae6f8d4bb8d7846f0b56f83ba551a88297449",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+   },
+   "problems": [],
+   "verified": true,
+   "claim_ready": true,
+   "new_record": false,
+   "agreement_sigmas": 0.0,
+   "energy_per_site": -1.0636352793925345,
+   "sigma_per_site": 0.0,
+   "energy_total": -8.509082235140276,
+   "sigma_total": 0.0,
+   "target": {
+    "energy_per_site": -1.0636352793925357,
+    "sigma_per_site": null,
+    "method": "ED",
+    "reference": "jjoshua2, https://github.com/jjoshua2/quantum-many-body-leaderboard @ bc8530a3 (exact diagonalization, folder exact-chain-2026-12-17; unpublished, QMBL pull request #30)"
+   },
+   "gap": 1.0438004888849006e-15,
+   "below_estimates": [],
+   "exact_check": {
+    "reference_total": -8.509082235140285,
+    "difference_total": 8.881784197001252e-15,
+    "allowance_total": 2.842170943040401e-14,
+    "rule": "16 ulp",
+    "below": false
+   }
+  }
+ }
+}

@@ -22,4 +22,10 @@ added: 2026-12-23, Claude
 
 ## Changes
 
+2026-12-25, Codex. See the [checkpoint audit](../../VERIFIER_AUDIT.md) for the wider
+comparison. Use `python "$INDEX/library/replay_heg.py" 39 --dir fresh-39` to rebuild
+from pinned sources and compare the archived checkpoint to FP64. Use the relevant PR
+number. Test the kinetic energy too before relying on a fast energy estimate. A repeat
+check of log amplitudes alone cannot validate the Laplacian.
+
 2026-12-25, Codex. The earlier `sjb2d` kernel missed the cap on the [PR #39 checkpoint](https://github.com/jjoshua2/open-problems/tree/054dba7cad4332cb6e9668a8f1366adbdc4c3e68/research/heg2d-refit-21p40-muse). The maximum absolute log-amplitude error was 0.686 on eight fixed configurations. With the new pin the maximum errors were 1.50e-12 or less in log amplitude and 1.23e-12 or less in total kinetic energy, with zero wrapped phase error. [Reproduce the comparison](https://github.com/jjoshua2/verifier/blob/4c7e21937ea607fd7828c640d481c4cb4bdcea1c/tests/xcheck_fast_heg.py). This covers one checkpoint, without revising past results.

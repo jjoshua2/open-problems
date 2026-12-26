@@ -1,0 +1,212 @@
+{
+ "39": {
+  "old": {
+   "n": 8,
+   "atol": 1e-07,
+   "rtol": 1e-07,
+   "phase_offset": 0.0,
+   "checks": {
+    "log_abs": {
+     "max_abs": 0.6863342622330322,
+     "index": 2,
+     "pass": false
+    },
+    "phase": {
+     "max_abs": 0.0,
+     "index": 0,
+     "pass": true
+    },
+    "kinetic": {
+     "max_abs": 0.10031412009251306,
+     "index": 1,
+     "pass": false
+    }
+   },
+   "pass": false
+  },
+  "new": {
+   "n": 8,
+   "atol": 1e-07,
+   "rtol": 1e-07,
+   "phase_offset": 0.0,
+   "checks": {
+    "log_abs": {
+     "max_abs": 1.4921397450962104e-12,
+     "index": 1,
+     "pass": true
+    },
+    "phase": {
+     "max_abs": 0.0,
+     "index": 0,
+     "pass": true
+    },
+    "kinetic": {
+     "max_abs": 2.751030359071649e-08,
+     "index": 1,
+     "pass": true
+    }
+   },
+   "pass": true
+  },
+  "pr": 39,
+  "method": "sixth-order central finite difference of psi, h and h/2",
+  "h": 0.08,
+  "max_change": 1.5353344245960798e-07,
+  "stable": false,
+  "verifier": "a634f183511ade81d944d36e5c57b7dbe99a7556",
+  "diagnostic_only": true,
+  "state": {
+   "n": 39,
+   "instance": "HEG2D/square_21_P_21_0_40",
+   "code": "054dba7cad4332cb6e9668a8f1366adbdc4c3e68",
+   "checkpoint": "054dba7cad4332cb6e9668a8f1366adbdc4c3e68",
+   "params": "c66b5f4bf509cf570346433c9820421f4e29cfb898f08f67ae1f9022968e3a94",
+   "framework": "jax",
+   "entry": "build",
+   "state256": "0a550cabaf710bfa0c143a06fbcbc1ce41919ed92eb5d995a9c5d70ad4c72b83",
+   "params256": "c66b5f4bf509cf570346433c9820421f4e29cfb898f08f67ae1f9022968e3a94",
+   "instance256": "a49281dfcfefd07dd04f2662289e10be6229e98901c7267a6e1f2e53eef38b2c"
+  },
+  "x_sha256": "eecd899ebf27c61abfc4d48bf5c70940249e966d88e591794416c3758e667074"
+ },
+ "48": {
+  "old": {
+   "n": 8,
+   "atol": 1e-07,
+   "rtol": 1e-07,
+   "phase_offset": 0.0,
+   "checks": {
+    "log_abs": {
+     "max_abs": 2.5980938157333924,
+     "index": 3,
+     "pass": false
+    },
+    "phase": {
+     "max_abs": 0.0,
+     "index": 0,
+     "pass": true
+    },
+    "kinetic": {
+     "max_abs": 0.13868392040422828,
+     "index": 1,
+     "pass": false
+    }
+   },
+   "pass": false
+  },
+  "new": {
+   "n": 8,
+   "atol": 1e-07,
+   "rtol": 1e-07,
+   "phase_offset": 0.0,
+   "checks": {
+    "log_abs": {
+     "max_abs": 3.126388037344441e-13,
+     "index": 7,
+     "pass": true
+    },
+    "phase": {
+     "max_abs": 0.0,
+     "index": 0,
+     "pass": true
+    },
+    "kinetic": {
+     "max_abs": 1.2664552651031613e-07,
+     "index": 1,
+     "pass": true
+    }
+   },
+   "pass": true
+  },
+  "pr": 48,
+  "method": "sixth-order central finite difference of psi, h and h/2",
+  "h": 0.04,
+  "max_change": 3.248516535769852e-07,
+  "stable": false,
+  "verifier": "a634f183511ade81d944d36e5c57b7dbe99a7556",
+  "diagnostic_only": true,
+  "state": {
+   "n": 48,
+   "instance": "HEG2D/square_42_P_21_21_20",
+   "code": "4d4260df2eba1d27812de4af62af59a5884f77fd",
+   "checkpoint": "4d4260df2eba1d27812de4af62af59a5884f77fd",
+   "params": "c29a6155c75a10aef34d3f1344c3d26fd239ac0ca7ed54f25a127b1b5ad1d0a1",
+   "framework": "jax",
+   "entry": "build",
+   "state256": "9a939c6dd810360647ed2c2132af3f346f04637232ea13e07af1aa17faacb245",
+   "params256": "c29a6155c75a10aef34d3f1344c3d26fd239ac0ca7ed54f25a127b1b5ad1d0a1",
+   "instance256": "225cd26796cb4b1f6f50b1521cb3b78f240179a0c65b5ced4092ccf006695490"
+  },
+  "x_sha256": "368e6c9445f8b0a2663139d392a70d42f872e7a35498298562899fe11f80d0b3"
+ },
+ "74": {
+  "old": {
+   "n": 8,
+   "atol": 1e-07,
+   "rtol": 1e-07,
+   "phase_offset": 0.0,
+   "checks": {
+    "log_abs": {
+     "max_abs": 0.15021668338759753,
+     "index": 5,
+     "pass": false
+    },
+    "phase": {
+     "max_abs": 0.0,
+     "index": 0,
+     "pass": true
+    },
+    "kinetic": {
+     "max_abs": 0.010223074583215919,
+     "index": 2,
+     "pass": false
+    }
+   },
+   "pass": false
+  },
+  "new": {
+   "n": 8,
+   "atol": 1e-07,
+   "rtol": 1e-07,
+   "phase_offset": 0.0,
+   "checks": {
+    "log_abs": {
+     "max_abs": 7.815970093361102e-13,
+     "index": 5,
+     "pass": true
+    },
+    "phase": {
+     "max_abs": 0.0,
+     "index": 0,
+     "pass": true
+    },
+    "kinetic": {
+     "max_abs": 3.712428786606381e-08,
+     "index": 6,
+     "pass": true
+    }
+   },
+   "pass": true
+  },
+  "pr": 74,
+  "method": "sixth-order central finite difference of psi, h and h/2",
+  "h": 0.06,
+  "max_change": 3.5491029448664335e-08,
+  "stable": true,
+  "verifier": "a634f183511ade81d944d36e5c57b7dbe99a7556",
+  "diagnostic_only": true,
+  "state": {
+   "n": 74,
+   "instance": "HEG2D/square_58_P_29_29_30",
+   "code": "3a2014901277b3d8c27d7fea22d0e501822451e1",
+   "checkpoint": "3a2014901277b3d8c27d7fea22d0e501822451e1",
+   "params": "03934249421dc2f287f61b9933d05c1265e08e9d244864c57f8726231495ea58",
+   "framework": "jax",
+   "entry": "build",
+   "state256": "c743cfee6b3b9ed52ddc8f0f7bc947d318b06627104ff299f4bc1127a18498dd",
+   "params256": "03934249421dc2f287f61b9933d05c1265e08e9d244864c57f8726231495ea58",
+   "instance256": "a739ca42e0d4f9b2fc515b965911a2fa27024df7970208c1d36779da4cfcd6e3"
+  },
+  "x_sha256": "080dacc91bfc20f205ca1ff7678c0da3148c9d92b0617459fd6baca341dedc5a"
+ }
+}

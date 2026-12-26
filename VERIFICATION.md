@@ -5,6 +5,10 @@
 You can work offline after installing the requirements for most states. No submodule or second
 branch needs to be kept up to date.
 
+For an old result, check [the audit and recheck commands](VERIFIER_AUDIT.md) first.
+The archived runner verifies the state, parameters and instance against recorded SHA-256
+hashes. A PR number alone can refer to several different states.
+
 | Job | Command after `python "$INDEX/verify.py"` | Evidence to record |
 | --- | --- | --- |
 | Select an idea or checkpoint | `score --seed 123 --min-samples 8192 --out screen.json …` | Screen or own sampling |
@@ -78,6 +82,8 @@ replace the state, parameters and reference arguments with `--mps state.h5`.
   electron, uncertainty, warnings and evidence class. Check the correct comparator separately.
   Even a successful pair can be worse than the existing state.
 - For spin screening, `score --spin-burn 256` is available. Paired measurements use 4,096 sweeps.
+  To test a long warm-up cheaply use `score --second --spin-chains 16` with the default
+  warm-up. This stays a screen even at 65,536 draws. A full pair requires standard chain counts.
   Report actual `n_samples` because chain blocks can exceed the requested minimum.
   A single score can be `qualified: true` for its shorter run while still marked `screen`.
   HEG burn-in adapts to the step size. If mixing is suspect, compare distinct starts and a
@@ -98,10 +104,17 @@ JAX_PLATFORMS=cpu python "$INDEX/verify.py" compare-evaluators \
 
 Inspect the reported dtypes, errors and tolerances. A pass only covers the configurations
 and observables supplied. For the [fast HEG kernels](library/code/heg-fast-verifier-kernels.md),
-the older link missed a cap used in PR #39. See the [calibration log](log/2026-12-25-X-research-stable-Codex.md).
+use [the fixed revision and replay procedure](VERIFIER_AUDIT.md). Check fresh configurations
+from the actual run too. An old shared library or a missing layer can change the distribution.
 The [verifier guide](verifier/RESEARCH.md) includes tolerances and reproduction commands.
 
 ## Submission rehearsal
+
+**Lattice caveat.** The unchanged upstream pin can silently shorten warm-up with its
+NetKet 3.22.4 pin. The pair runner writes a sampling warning on that path. A local pass
+still describes the upstream rehearsal. Check the same checkpoint with research-stable
+before relying on an equilibrium estimate. HEG, continuum hydrogen and exact MPS
+contractions use different sampling or evaluation code.
 
 The `--upstream` switch selects a separate unchanged QMBL checkout. The same local runner
 manages the two calls and checks the results. The two environments pin different NetKet
@@ -136,7 +149,7 @@ it automatically for Impurity, `ed-gate`, `lower-bind` and `lower-check`. The fi
 and the first upstream run require GitHub access. Clean detached checkouts are cached under
 `~/.cache/qmbl-verifier` or `QMBL_VERIFIER_CACHE`. Keep results elsewhere.
 
-The initial release pairs [research-stable 4c7e2193](https://github.com/jjoshua2/verifier/commit/4c7e21937ea607fd7828c640d481c4cb4bdcea1c)
+This snapshot pairs [research-stable 2](https://github.com/jjoshua2/verifier/commit/a634f183511ade81d944d36e5c57b7dbe99a7556)
 with [QMBL v1.14.3](https://github.com/quantum-many-body-leaderboard/verifier/commit/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be).
 For maintainers, test changes in [the fork](https://github.com/jjoshua2/verifier/tree/research-stable),
 then from the index worktree run the commands below. Review the diff and commit the entire

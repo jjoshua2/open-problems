@@ -9,6 +9,12 @@ Pull research-index before starting a run, then keep its revision fixed through 
 Check `--pins`, use the current instance and checkpoint, and keep each run directory.
 The bundled verifier is a tested snapshot. Make scorer changes in jjoshua2/verifier first.
 
+Before reusing a reported energy, check [the verifier audit](VERIFIER_AUDIT.md) by PR and
+checkpoint SHA-256. Treat flagged warm-up runs as provisional. For accelerated HEG results,
+record the kernel commit and compare amplitudes, phases and kinetic energies against the
+packaged state. Recheck archived inputs with `python "$INDEX/library/recheck.py" PR --dir NEW`.
+Use the live files instead if the checkpoint has changed. Keep diagnostic screens out of pairs.
+
 Label the default result **research only**. A successful local run with the unchanged
 `--upstream` scorer is **own verifier run**. Only QMBL can report an official measurement.
 Record partial runs, fast kernels, warnings and failures separately. A solver's own estimate

@@ -1,0 +1,49 @@
+{
+ "evidence": "independent long-burn sensitivity only",
+ "measurement": {
+  "pr": 412,
+  "N": 144,
+  "seed": 60901512,
+  "chains": 4,
+  "burn": 4096,
+  "kept": 256,
+  "parameters": {
+   "n": 412,
+   "instance": "J1J2/square_144_P_0.52",
+   "code": "c23ba6511df650e0bb78e2bc46ba87cf7346029b",
+   "checkpoint": "c23ba6511df650e0bb78e2bc46ba87cf7346029b",
+   "params": "b7aed78640a60305739855447356aa0b15ceac31b26c438b65224f354d21cd7a",
+   "framework": "jax",
+   "entry": "build",
+   "state256": "a3b4d3d63e9c356b67c299995c5f547f82a8813f315e11933e65a1f717c26699",
+   "params256": "b7aed78640a60305739855447356aa0b15ceac31b26c438b65224f354d21cd7a",
+   "instance256": "d195bb08749e0199e62a701c72a3ae523908d7fbeb1f21e0dac4bda037db4b3d"
+  },
+  "cpp": "aa2239189d3953357120945bfd5eff3ae807185ed1a03112618343c1c43f584b",
+  "protocol": "separate C++ sampler, 80% bond and 20% uniform exchange, 4096 sweeps, no thinning",
+  "verified": false,
+  "mean": -0.49242739231266175,
+  "se_between_chains": 8.913792766609613e-05,
+  "chain_means": [
+   -0.4923803522519338,
+   -0.49239711420143023,
+   -0.49267727197125766,
+   -0.49225483082602517
+  ],
+  "early": -0.4924273923126617,
+  "late": "NaN",
+  "elapsed": 150.03502160399967
+ },
+ "verifier_check": {
+  "n": 8,
+  "max_abs_total": 1.0686607818217917e-11,
+  "verifier": "1c91996abb5d7dcdf4a676d40e5076f6e48a9ee0",
+  "state": "a3b4d3d63e9c356b67c299995c5f547f82a8813f315e11933e65a1f717c26699",
+  "checkpoint": "b7aed78640a60305739855447356aa0b15ceac31b26c438b65224f354d21cd7a",
+  "sample_indices": [
+   0,
+   -1
+  ],
+  "diagnostic_only": true
+ }
+}

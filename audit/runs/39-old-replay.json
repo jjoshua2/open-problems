@@ -1,0 +1,60 @@
+{
+ "provenance": {
+  "pr": 39,
+  "kernel": "afc3ad7bd96d6f02bff0026a8fbc1871af5c15b8",
+  "library_sha256": "36d2d68343e25d3259701d66416cf01bc15a3ad30be22d7e1e9fa5406c7cd2d8",
+  "files": {
+   "par.py": "8e4752e82552932f2bb6d46d5a21f9c96da630b7490d4e49985f84a2888174ab",
+   "parflow.py": "6fa326e47757346d47ba1923fd89b3b996531c8f608f854442d5f01967193c72",
+   "parcrowd.py": "a02f409a18ee658348fb21cbc04710f249b603954e1679cd86f3323c52e312bc",
+   "sjb2d.cpp": "bebc877e56ed6560229584e14375b870d83e895f24f392a638da274cd1fea4c5",
+   "flow2d.cpp": "06375020e0b7c8129aa7e649f63e214116ddba90845935a611e7008208c4c88e",
+   "crowd2d.cpp": "d552fd191e01751e215ee2bef76981df5734e9d94730ab711478c5c08163c513",
+   "drive.hpp": "e4320b58b9087199b259fe26c1c207ee7bb366c7e5ec72b11ada6c16170c9ca8",
+   "hv.hpp": "3306ef585fa2fee822aa3615b532c842b6202a16ef64c16e6fbc0fc3cc4d5d2a"
+  },
+  "diagnostic_only": true,
+  "checkpoint": "c66b5f4bf509cf570346433c9820421f4e29cfb898f08f67ae1f9022968e3a94",
+  "state": "0a550cabaf710bfa0c143a06fbcbc1ce41919ed92eb5d995a9c5d70ad4c72b83",
+  "instance": "a49281dfcfefd07dd04f2662289e10be6229e98901c7267a6e1f2e53eef38b2c",
+  "kinetic": true,
+  "positions_sha256": "eecd899ebf27c61abfc4d48bf5c70940249e966d88e591794416c3758e667074",
+  "verifier": "1c91996abb5d7dcdf4a676d40e5076f6e48a9ee0"
+ },
+ "comparison": {
+  "n": 8,
+  "atol": 1e-07,
+  "rtol": 1e-07,
+  "phase_offset": 0.0,
+  "checks": {
+   "log_abs": {
+    "max_abs": 0.6863342622330322,
+    "index": 2,
+    "pass": false
+   },
+   "phase": {
+    "max_abs": 0.0,
+    "index": 0,
+    "pass": true
+   },
+   "kinetic": {
+    "max_abs": 0.10031409258340318,
+    "index": 1,
+    "pass": false
+   }
+  },
+  "pass": false,
+  "instance_id": "HEG2D/square_21_P_21_0_40",
+  "diagnostic_only": true,
+  "candidate_dtypes": {
+   "logpsi": "complex128",
+   "kinetic": "float64"
+  },
+  "reference_dtypes": {
+   "logpsi": "complex128",
+   "kinetic": "complex128"
+  },
+  "verifier": "research-stable 2 (based on QMBL v1.14.3)",
+  "configs_sha256": "f0d3f3a7cbbe5e8e80c1af483b50cdf401c6837d943725044dd56247c2ae4064"
+ }
+}

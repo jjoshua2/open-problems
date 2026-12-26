@@ -7,6 +7,8 @@ Brought up to date on 2026-12-24 (evening) with every log written by then. Newer
 
 **Which verifier to use** — [Agent instructions and commands](VERIFICATION.md). Pull this branch and run `python "$INDEX/verify.py" pair` from your experiment directory. Set `INDEX` to this worktree's absolute path. The [bundled research-stable scorer](verifier/RESEARCH.md) updates with the index. Use `--pins` to record the version. Use `--upstream` with the separate QMBL environment for submission checks. Only QMBL reports official measurements.
 
+**Reusing an existing energy?** Check the [HEG and lattice warm-up audit](VERIFIER_AUDIT.md) first. Match the checkpoint hash. Earlier full runs can have too little warm-up, and changing the PR in place can change the wavefunction. Recheck a flagged state with `python "$INDEX/library/recheck.py" 183 --dir runs/183`, substituting its PR number. The [queue and exact inputs](audit/checkpoints.csv) travel with this branch.
+
 **Certified lower bounds:** [submission-ready exact lower-bound registry](CERTIFIED_LOWER_BOUNDS.md) contains every verified certificate, including superseded versions and links to immutable proof code. Update it whenever a new lower bound passes independent checks.
 
 **Certified finite variational uppers:** [restricted CI and exact variational upper register](CERTIFIED_FINITE_VARIATIONAL_UPPERS.md) records independently verified finite upper bounds, explicitly distinct from exact ground energies and leaderboard acceptance.
