@@ -1,0 +1,74 @@
+[
+  {
+    "id": "HEG2D/square_26_P_13_13_50",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "cdaf14faa55f8b86c6c5a7c5fb27fd16d58d6b43",
+    "params": {
+      "N_up": 13,
+      "N_dn": 13,
+      "rs": 50,
+      "twist": "Gamma"
+    },
+    "N": 26
+  },
+  {
+    "id": "HEG2D/square_26_P_13_13_50",
+    "ref": "main",
+    "sha": "cdaf14faa55f8b86c6c5a7c5fb27fd16d58d6b43",
+    "params": {
+      "N_up": 13,
+      "N_dn": 13,
+      "rs": 50,
+      "twist": "Gamma"
+    },
+    "N": 26
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_40",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "f0311199b45494020328152790bd3baf67fb2fec",
+    "params": {
+      "N_up": 37,
+      "N_dn": 0,
+      "rs": 40,
+      "twist": "Gamma"
+    },
+    "N": 37
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_40",
+    "ref": "main",
+    "sha": "f0311199b45494020328152790bd3baf67fb2fec",
+    "params": {
+      "N_up": 37,
+      "N_dn": 0,
+      "rs": 40,
+      "twist": "Gamma"
+    },
+    "N": 37
+  },
+  {
+    "id": "HEG2D/square_58_P_29_29_50",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "a5f6e79b8c78685a424344d36093f058e02b7a28",
+    "params": {
+      "N_up": 29,
+      "N_dn": 29,
+      "rs": 50,
+      "twist": "Gamma"
+    },
+    "N": 58
+  },
+  {
+    "id": "HEG2D/square_58_P_29_29_50",
+    "ref": "main",
+    "sha": "a5f6e79b8c78685a424344d36093f058e02b7a28",
+    "params": {
+      "N_up": 29,
+      "N_dn": 29,
+      "rs": 50,
+      "twist": "Gamma"
+    },
+    "N": 58
+  }
+]

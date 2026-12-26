@@ -1,0 +1,23 @@
+{
+  "status": "independent exact PASS",
+  "author": "67ad0198a85f70ba8b810c99575035b1723c135c",
+  "refs": {
+    "audit.md": "6da984f80918218c5a518e5704c87a184fc129dd",
+    "alternate-weights.js": "fe241de12ee47d3b5caefad0dea615c60c92a7ba",
+    "alternate-events.js": "5a4838d04ef9e4df65b73793dc4168df922823d2",
+    "alternate-geometry.js": "34ff529e3fb87a9603da5153816bcfe374b45c63",
+    "alternate-results.json": "fcf89f7d3d332bd5323f1f6046195580bbc9447a",
+    "sources.json": "26bdaf57bbc9c5b7dc86d60ad9df1ee5788b0dd8"
+  },
+  "counts": {
+    "actual": 3,
+    "events": 36,
+    "harmonics": 144,
+    "strict": 26,
+    "rescue": 13,
+    "nonwins": 10,
+    "unionStrict": 15,
+    "unionRescue": 12,
+    "sourceReads": 6
+  }
+}

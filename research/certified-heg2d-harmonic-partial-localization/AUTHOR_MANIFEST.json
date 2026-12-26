@@ -1,0 +1,32 @@
+{
+  "status": "author exact pending independent audit",
+  "scope": "finite commensurate square localization partial events only",
+  "counts": {
+    "actual": 3,
+    "eventRows": 36,
+    "harmonicRows": 144,
+    "strict": 26,
+    "rescue": 13,
+    "nonwins": 10,
+    "geometryStrict": 18,
+    "harmonicVsGeometry": 20,
+    "jointSmallGains": 26,
+    "kineticOnlyStrict": 26,
+    "kineticOnlyRescue": 13,
+    "unionStrict": 15,
+    "unionRescue": 12,
+    "partial90Strict": 6,
+    "partial95Strict": 8
+  },
+  "files": {
+    "selection.json": "02187619dec7aee5c97a75f83ca315c513d7d5e9",
+    "shape-inputs.json": "9aae8f4b787eb26a13db599f13da220cb6819181",
+    "prior-rows.json": "34e125dcfe69e464595700851680d99509f8a2b5",
+    "README.md": "cc802514a91ba9f94a3ffaa232f5170a15aa6565",
+    "weights.js": "5d4644b23b112acafc90d328658635b6774fc376",
+    "verify.js": "e4d38d499e09cecc402268755fedca19a371f9d8",
+    "weight-rows.json": "e7e1602b79c9be1df7c801de4f89caa388d3c9e5",
+    "rows.json": "d9c7e88d6e102eb195fc36d643175fa67171e503",
+    "sources.json": "fe34ff3a283f1b7ffdee7b30861be740021507b2"
+  }
+}
