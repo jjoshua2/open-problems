@@ -7508,3 +7508,11 @@ Exact full continuum dilation at fixed neutral H chain length, unit geometry and
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---|---|---|---|
 | Atom/Li_q0_s1_none | -7863/1000 Ha | -7863/1000 | ATOM-LI-N3-FULL-COMPLETION | ready; independent exact continuum fixed species lower; reported stronger literature not reproduced |
+
+### Exact lithium n4 cross-reserve continuum lower (2026-12-26 UTC)
+
+[Exact author proof](research/certified-atomic-li-n4-cross-reserve/README.md), [independent PASS](research/certified-atomic-li-n4-cross-reserve/independent/INDEPENDENT_AUDIT.md), [exact rows](research/certified-atomic-li-n4-cross-reserve/rows.json). One existing actual fixed2up1dn all-electron continuum lower improves −7.863→−7.803 Ha (+.060). Complete n4 shell and exterior n≥5 spectral floor; orthogonal n3 full pair space plus 1s–n4 selected reserve jointly compensated in 228×228 distance form, 626 exact PSD erasures, 32 balanced γ diagonals, full weighted inverse completion, all18 species allocations/15 groups and86 exact Gram-positive core sectors. All51,984 distance,217590 metric checks and109763 factors independently replayed; prior n3 history retained. Exact same-penalty no-cross negative at −7.863, neutral LiH threshold −7.487355425692 remains short .315644574308. Earlier ionic comparison unchanged; no automatic ionic or ECP transfer, no finite basis restriction, global literature record, upper/physical/TDL change.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---|---|---|---|
+| Atom/Li_q0_s1_none | -7803/1000 Ha | -7803/1000 | ATOM-LI-N4-CROSS-RESERVE | ready; independent exact full continuum fixed species lower; no neutral binding or global record |

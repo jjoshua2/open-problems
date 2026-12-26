@@ -1,0 +1,14 @@
+{
+  "pin": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+  "live": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+  "params": {
+    "element": "Li",
+    "Z": 3,
+    "charge": 0,
+    "N_up": 2,
+    "N_dn": 1,
+    "basis": "none"
+  },
+  "active": "Atom/Li_q0_s1_none,-7863/1000,-7863/1000,-7.863,-7.863,1,ATOM-LI-N3-FULL-COMPLETION,ready; independent exact continuum fixed species lower; reported stronger literature not reproduced,Exact lithium full n3 inverse-distance pair completion (2026-12-26 UTC),7510,5,ac9522d60540e3a7fbd6850d0b90b297f3cf39f1,https://github.com/jjoshua2/open-problems/blob/61ed108b02e876830cdbb8a6e2c3e8297f18c7e6/CERTIFIED_LOWER_BOUNDS.md#L7510",
+  "activeCSV": "6eeb117c84c11090203b7e94d066af5558deab08"
+}

@@ -1,0 +1,24 @@
+{
+  "author": "6e40a898177fde3254c58267b52eada311891200",
+  "status": "independent PASS",
+  "files": {
+    "audit": "b42314702ef4f27c988cf9b1e1d5de941964e644",
+    "alternate": "41d529befeae2c90bfeba8110b45d3d2d62b8626",
+    "rows": "b0ee4bf8a1fcee893665bcabe903001bfabe0137",
+    "edgeCheck": "a78ca36e3bc43feda329865284a28e82470b39f3",
+    "edgeRows": "b788df1cbf8620b2a5b92ecc9312c55b3ab01baa",
+    "controls": "ddd9e3134c3d06dbf4802d36dfe4d426d345a1e8",
+    "sources": "e535d5e4ee98409766270ed6aec79960a6036903"
+  },
+  "target": "-7803/1000",
+  "gain": "3/50",
+  "pairEntries": 51984,
+  "erased": 626,
+  "balanced32": true,
+  "blocks": 86,
+  "dimension": 1936,
+  "metricChecks": 217590,
+  "factorEntries": 109763,
+  "negativeControls": 8,
+  "neutralBinding": false
+}

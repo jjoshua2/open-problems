@@ -1,0 +1,26 @@
+[
+  {
+    "name": "missing n4 pair",
+    "rejected": "geometry/weight"
+  },
+  {
+    "name": "too-large gamma infeasible",
+    "rejected": "B weight"
+  },
+  {
+    "name": "asymmetric X",
+    "rejected": "symmetry"
+  },
+  {
+    "name": "missing explicit n4-count factor",
+    "rejected": "factor coverage"
+  },
+  {
+    "name": "corrupted Gram",
+    "rejected": "residual DD 0,0,0,0 -999999999992735000000001000001000000000000"
+  },
+  {
+    "name": "zero no-cross vector",
+    "rejected": "noCross exact nonwin not shown"
+  }
+]

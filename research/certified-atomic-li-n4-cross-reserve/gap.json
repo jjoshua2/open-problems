@@ -1,0 +1,15 @@
+{
+  "unit": "10^-12 Ha",
+  "LiHUpper": "-7987355425692",
+  "necessaryLiFloorStrict": "-7487355425692",
+  "initial": "-7990000000000",
+  "previous": "-7863000000000",
+  "new": "-7803000000000",
+  "gain": "60000000000",
+  "totalGain": "187000000000",
+  "initialGap": "502644574308",
+  "previousGap": "375644574308",
+  "newGap": "315644574308",
+  "previousGapClosedPercentLower": "15.9725",
+  "initialGapClosedPercentLower": "37.2032"
+}

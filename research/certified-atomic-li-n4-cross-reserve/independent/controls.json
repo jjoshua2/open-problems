@@ -1,0 +1,305 @@
+{
+  "reject": [
+    [
+      "n4 omitted",
+      "Error: geometry/weight"
+    ],
+    [
+      "excess gamma",
+      "Error: B weight"
+    ],
+    [
+      "asymmetric X",
+      "Error: symmetry"
+    ],
+    [
+      "missing explicit n4 block",
+      "Error: factor coverage"
+    ],
+    [
+      "corrupt Gram",
+      "Error: residual DD 0,0,0,0 -10000000000538998701199999989997383172036000000000000"
+    ],
+    [
+      "zero witness",
+      "Error: noCross exact nonwin not shown"
+    ]
+  ],
+  "shell": {
+    "radial": [
+      {
+        "l": 0,
+        "coeff": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "l": 1,
+        "coeff": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "l": 2,
+        "coeff": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "l": 3,
+        "coeff": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "solidHarmonicChecks": 7,
+    "retainedExteriorCountGroups": 15,
+    "speciesAllocations": 18,
+    "groups": [
+      {
+        "u": 0,
+        "d": 0,
+        "n4": 0,
+        "allocations": 1,
+        "list": [
+          {
+            "u4": 0,
+            "d4": 0,
+            "u5": 2,
+            "d5": 1
+          }
+        ]
+      },
+      {
+        "u": 0,
+        "d": 0,
+        "n4": 1,
+        "allocations": 2,
+        "list": [
+          {
+            "u4": 0,
+            "d4": 1,
+            "u5": 2,
+            "d5": 0
+          },
+          {
+            "u4": 1,
+            "d4": 0,
+            "u5": 1,
+            "d5": 1
+          }
+        ]
+      },
+      {
+        "u": 0,
+        "d": 0,
+        "n4": 2,
+        "allocations": 2,
+        "list": [
+          {
+            "u4": 1,
+            "d4": 1,
+            "u5": 1,
+            "d5": 0
+          },
+          {
+            "u4": 2,
+            "d4": 0,
+            "u5": 0,
+            "d5": 1
+          }
+        ]
+      },
+      {
+        "u": 0,
+        "d": 0,
+        "n4": 3,
+        "allocations": 1,
+        "list": [
+          {
+            "u4": 2,
+            "d4": 1,
+            "u5": 0,
+            "d5": 0
+          }
+        ]
+      },
+      {
+        "u": 0,
+        "d": 1,
+        "n4": 0,
+        "allocations": 1,
+        "list": [
+          {
+            "u4": 0,
+            "d4": 0,
+            "u5": 2,
+            "d5": 0
+          }
+        ]
+      },
+      {
+        "u": 0,
+        "d": 1,
+        "n4": 1,
+        "allocations": 1,
+        "list": [
+          {
+            "u4": 1,
+            "d4": 0,
+            "u5": 1,
+            "d5": 0
+          }
+        ]
+      },
+      {
+        "u": 0,
+        "d": 1,
+        "n4": 2,
+        "allocations": 1,
+        "list": [
+          {
+            "u4": 2,
+            "d4": 0,
+            "u5": 0,
+            "d5": 0
+          }
+        ]
+      },
+      {
+        "u": 1,
+        "d": 0,
+        "n4": 0,
+        "allocations": 1,
+        "list": [
+          {
+            "u4": 0,
+            "d4": 0,
+            "u5": 1,
+            "d5": 1
+          }
+        ]
+      },
+      {
+        "u": 1,
+        "d": 0,
+        "n4": 1,
+        "allocations": 2,
+        "list": [
+          {
+            "u4": 0,
+            "d4": 1,
+            "u5": 1,
+            "d5": 0
+          },
+          {
+            "u4": 1,
+            "d4": 0,
+            "u5": 0,
+            "d5": 1
+          }
+        ]
+      },
+      {
+        "u": 1,
+        "d": 0,
+        "n4": 2,
+        "allocations": 1,
+        "list": [
+          {
+            "u4": 1,
+            "d4": 1,
+            "u5": 0,
+            "d5": 0
+          }
+        ]
+      },
+      {
+        "u": 1,
+        "d": 1,
+        "n4": 0,
+        "allocations": 1,
+        "list": [
+          {
+            "u4": 0,
+            "d4": 0,
+            "u5": 1,
+            "d5": 0
+          }
+        ]
+      },
+      {
+        "u": 1,
+        "d": 1,
+        "n4": 1,
+        "allocations": 1,
+        "list": [
+          {
+            "u4": 1,
+            "d4": 0,
+            "u5": 0,
+            "d5": 0
+          }
+        ]
+      },
+      {
+        "u": 2,
+        "d": 0,
+        "n4": 0,
+        "allocations": 1,
+        "list": [
+          {
+            "u4": 0,
+            "d4": 0,
+            "u5": 0,
+            "d5": 1
+          }
+        ]
+      },
+      {
+        "u": 2,
+        "d": 0,
+        "n4": 1,
+        "allocations": 1,
+        "list": [
+          {
+            "u4": 0,
+            "d4": 1,
+            "u5": 0,
+            "d5": 0
+          }
+        ]
+      },
+      {
+        "u": 2,
+        "d": 1,
+        "n4": 0,
+        "allocations": 1,
+        "list": [
+          {
+            "u4": 0,
+            "d4": 0,
+            "u5": 0,
+            "d5": 0
+          }
+        ]
+      }
+    ]
+  }
+}
