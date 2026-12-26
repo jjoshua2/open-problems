@@ -1,0 +1,38 @@
+{
+ "N": 30,
+ "basis": "cc-pvdz",
+ "R": 1.4,
+ "nao": 150,
+ "df": false,
+ "rhf": -15.33442882010155,
+ "rhf_conv": true,
+ "uhf_afm": -15.334428818542762,
+ "uhf_afm_conv": true,
+ "uhf_default": -15.334428818757488,
+ "uhf_default_conv": true,
+ "stability": {
+  "internal_stable_before": [
+   false
+  ],
+  "after_internal": -15.34196518434291,
+  "internal_stable_after": [
+   true
+  ]
+ },
+ "uhf_best": -15.34196518434291,
+ "uhf_best_conv": true,
+ "s2": 0.8234621494839871,
+ "s_min_eig": 2.4353321827987507e-08,
+ "phi_up_shape": [
+  150,
+  15
+ ],
+ "phi_dn_shape": [
+  150,
+  15
+ ],
+ "orth_up": 2.1760371282653068e-14,
+ "orth_dn": 1.27675647831893e-14,
+ "seconds": 167.9,
+ "peak_rss_mb": 134.3
+}

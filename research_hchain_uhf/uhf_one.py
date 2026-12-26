@@ -18,7 +18,7 @@ for a in sys.argv[5:]:
 os.makedirs(out, exist_ok=True)
 t0 = time.time()
 mol = gto.M(atom=[("H", (0, 0, i * R)) for i in range(N)], unit="Bohr", basis=basis,
-            spin=0, charge=0, cart=False, verbose=0)
+            spin=0, charge=0, cart=False, verbose=0, max_memory=600)
 n = mol.nao
 res = {"N": N, "basis": basis, "R": R, "nao": n, "df": use_df}
 

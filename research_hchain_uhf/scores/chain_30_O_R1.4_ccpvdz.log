@@ -1,0 +1,38 @@
+[score] Hchain/chain_30_O_R1.4_ccpvdz: hop 0.75 + site exchange 0.25, 64 chains; budget 4096 samples; cap 8.0 h; seed 1
+[score] burn-in 256/256 sweeps per chain, 0.0 min
+Traceback (most recent call last):
+  File "/workspace/x_dense_3d_14_38/verifier1143/op_verify.py", line 430, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/workspace/x_dense_3d_14_38/verifier1143/op_verify.py", line 409, in main
+    card = SC.evaluate(inst, model, variables, seed=a.seed, max_hours=a.max_hours, kernel=kernel,
+                       chunk_size=a.chunk_size, state_id=str(pathlib.Path(a.params or a.state)),
+                       min_samples=a.min_samples, sigma_target=a.sigma_target, second=a.second)
+  File "/workspace/x_dense_3d_14_38/verifier1143/qrec_verify/score.py", line 503, in evaluate
+    ser = collect_adaptive(system, model, variables, sampler, seed=seed, n_burn=cfg["n_burn"],
+                           block=cfg["block"], min_samples=budget,
+                           sigma_target_total=(tgt * div if tgt else None), max_seconds=max_hours * 3600,
+                           chunk_size=chunk_size, kernel=kernel, log=log, per_site=div, own=own)
+  File "/workspace/x_dense_3d_14_38/verifier1143/qrec_verify/score.py", line 403, in collect_adaptive
+    e = np.asarray(kernel(vs.variables, flat)).reshape(nc, block)
+                   ~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/x_dense_3d_14_38/verifier1143/qrec_verify/external.py", line 321, in <lambda>
+    return LoadedState("det", model, variables, files=[path], kernel=lambda variables, x: kern(x))
+                                                                                          ~~~~^^^
+  File "/workspace/x_dense_3d_14_38/verifier1143/qrec_verify/chem_large.py", line 260, in one
+    Locc = Lp[:, pidx[occ]]                                   # (K, N, n): L^g[occ, :]
+           ~~^^^^^^^^^^^^^^
+  File "/workspace/x_hchain10_dmrg/venv/lib/python3.13/site-packages/jax/_src/array.py", line 372, in __getitem__
+    return indexing.rewriting_take(self, idx)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/workspace/x_hchain10_dmrg/venv/lib/python3.13/site-packages/jax/_src/numpy/indexing.py", line 1067, in rewriting_take
+    return internal_gather(arr, dynamic_idx)
+  File "/workspace/x_hchain10_dmrg/venv/lib/python3.13/site-packages/jax/_src/numpy/indexing.py", line 1099, in _gather
+    y = slicing.gather(
+        y, indexer.gather_indices, indexer.dnums, indexer.gather_slice_shape,
+        unique_indices=unique_indices or indexer.unique_indices,
+        indices_are_sorted=indices_are_sorted or indexer.indices_are_sorted,
+        mode=mode, fill_value=fill_value)
+jax.errors.JaxRuntimeError: RESOURCE_EXHAUSTED: Out of memory allocating 47665152000 bytes.
+--------------------
+For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.

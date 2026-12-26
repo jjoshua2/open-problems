@@ -11,3 +11,18 @@ Trap found: PySCF's default SCF drops overlap eigenvectors below 1e-6 (`scf.hf.o
 Smoke test, 10 atoms STO-6G 2.8 bohr (solved row, convention check only): AFM UHF -4.91182602, default guess falls back to RHF -4.65842792.
 
 Running: 10 atoms cc-pVQZ 1.2 bohr UHF (AFM + default + stability).
+
+## Checkpoint 2026-12-25 22:12 ET
+
+`mol.max_memory=600` so PySCF uses direct SCF and stays under the RSS cap. Peak RSS of the 30-atom cc-pVDZ run: 134 MB (script) / 137 MB watched.
+
+Hchain/chain_30_O_R1.4_ccpvdz (150 orbitals, open, supported, det only):
+- RHF -15.3344288201 (published RHF -15.3344288)
+- AFM and default UHF both fell back to RHF (-15.33442882); internal stability was false
+- after following the instability: UHF -15.3419651843, S^2 0.8235, stable, converged
+- published UHF -15.341943; listed variational DMRG -16.03384
+- UHF is 0.69187 hartree above the listed DMRG value. Not a win.
+
+v1.14.3 `op_verify.py score --state det:...` failed twice (default chunk, then `--chunk-size 16`): JAX RESOURCE_EXHAUSTED allocating 47,665,152,000 bytes in the determinant kernel gather. No scorecard.
+
+The 10-atom cc-pVQZ 1.2 UHF run was lost when the box OOM killer fired (another process held about 13.6 GB).
