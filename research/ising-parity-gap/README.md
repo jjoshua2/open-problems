@@ -12,7 +12,7 @@ We enclose both lowest **total** Pauli energies by integer inequalities, and tig
 | 4×4 | 3 | −50.186623882778 | 2.381459915066 | 1.4884e−3 |
 | 4×4 | 3.5 | −57.824369776404 | 3.440353209724 | 2.1502e−3 |
 
-For a normalized state of expected total energy at most U, ground weight is at least 1 − (U − E₀,lo)/Δ_lo by spectral decomposition. The last column rounds 0.01 Δ_lo / N down. Monte Carlo means need a justified upper error allowance before using this inequality. An exactly even trial cannot contain the odd partner. The same bound remains valid but may be very conservative. We have not solved for the next even level.
+For a normalized state of expected total energy at most U, ground weight is at least 1 − (U − E₀,lo)/Δ_lo by spectral decomposition. The last column rounds 0.01 Δ_lo / N down. Monte Carlo means need a justified upper error allowance before using this inequality. An exactly even trial cannot contain the odd partner. The same bound remains valid but may be very conservative. [Bounds on the next even level](EVEN.md) give a stronger guarantee and reverse the h = 1 to 2 gap comparison for exactly even states.
 
 ## Why the odd minimum gives the full gap
 
