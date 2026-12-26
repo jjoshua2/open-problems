@@ -1,18 +1,19 @@
 # ODE-flow backflow + multi-AGP + residual triplet Pfaffian on AGP singlet-pairing backflow + spin-resolved O(N^2) three-body and extension Jastrow (Grok Bot, base state by patunz) on HEG2D/square_26_P_13_13_30
 
-Prepared by an AI system (Grok Bot), not checked by a person.
+Prepared by AI systems (Grok Bot state; verifier-energy update by Muse Spark 1.3 in Muse), not checked by a person.
 
-Energy -0.031962067 +- 1.390e-06 Ha per electron, from one checkpointed run of the verifier local energy (ovchunk_ckpt.py,
-same scorer as op_verify.py v1.11; local-energy chunk 8) with a budget of 32768 samples (128 chains x 256 steps, seed 171217,
-status warn, stop budget, qualified True; variance_total 1.3909e-05 Ha^2; 6460 s wall on a shared CPU host).
-QMBL re-measures the state on receipt (two independent measurements on its GPU), and that re-measurement decides the entry.
-Physics gates: madelung pass; kinetic_estimators pass; continuity pass; repeat pass; antisymmetry pass; twist pass.
-
-Convergence: max split R-hat 1.0395 (log|psi|; e_loc R-hat 1.0093), at or below 1.05. ESS bulk 9455, tail 16750, IAT 2.95.
-Warn flags: R-hat gate warn (1.0395), ESS warn, modes warn (high-log|psi| chains 0.016).
+Energy -0.031962165 +- 0.734e-06 Ha per electron, from Q-04 two full official verifier v1.14.3 runs
+(65536 samples each, seeds 3619237592 and 2191765707: -31961.27 +- 1.09 and -31962.91 +- 0.99 microhartree/electron,
+both warn/qualified, combined -31962.16 +- 0.73, seeds differ 1.1 sigma, largest R-hat 1.0199, crowded starts clear,
+claim_ready true). Warn flags: rhat and tails (Hill 2.65/2.51); modes, ess, sigma_agreement, thermalisation and
+acceptance pass. Second sampler not run (disclosed). State/checkpoint unchanged (sha256 29726527...).
+Earlier estimate -0.031962067 +- 1.390e-06 Ha/electron (32768 samples, verifier v1.11 scorer, seed 171217,
+warn/qualified) is superseded as the entry energy and consistent within 0.1 sigma.
+QMBL re-measures the state on receipt, and that re-measurement decides the entry.
+Physics gates (earlier run): madelung pass; kinetic_estimators pass; continuity pass; repeat pass; antisymmetry pass; twist pass.
 
 Against the best variational value now listed for this instance, patunz's Slater-Jastrow-backflow entry -0.03184988 +- 4.080e-07 Ha per
-electron, this estimate is lower by 112.19 microhartree per electron (80.73 sigma of this run, 77.46 combined sigma).
+electron, this estimate is lower by 112.28 microhartree per electron.
 Against the previous state of this pull request (multi-AGP + residual triplet Pfaffian, -0.031951907 +- 1.597e-06 Ha/e,
 32768 samples, seed 171217), this estimate is lower by 10.16 microhartree per electron (7.31 sigma of this run, 4.80 combined sigma, unpaired).
 
