@@ -1,0 +1,33 @@
+{
+  "scope": "Koma same explicit 3D full grand B=gprime=0 sufficient positive onsite pair order; two-root conditional entropy and 12/16-site exact tile upper, no actual Tc",
+  "status": "author exact pending independent peer",
+  "predeclared": "c69d6a52783124753288f3e31656990d3f8f7137",
+  "files": {
+    "trial12-metadata.json": "5ecd1529de26c332b5dd94288574e42e27654d07",
+    "trial12-q-00.json": "234ccaa2ed4899b85fe7d58068eacfe409bb5911",
+    "trial16-metadata.json": "c361163250ef0bf1f93507ffa3f72fb4a0b131e8",
+    "trial16-q-00.json": "031360e50c4c30e285964b664a2ffc20d970e7f4",
+    "trial16-q-01.json": "0ae649a79dfa5ea8e17184c2e723fee96243258d",
+    "trial16-q-02.json": "17192328e37da47e3590b8fd057e13e3e627d2d5",
+    "trial16-q-03.json": "549f9a48f21ef27bcb9e45a3e35a26b7a3af20d7",
+    "trial16-q-04.json": "7e497242c5349a9df7420c08ddead86706f680da",
+    "trial16-q-05.json": "597402a8f9d43ae65a23c41f727036e567b01612",
+    "trial16-q-06.json": "d6d2578788ecfad0f8af426d7156af494b108449",
+    "trial16-q-07.json": "96e222ea47965f285d6f78d65e7b9a2337f11a0c",
+    "trial-verify.js": "62840e1eecaf8296d182997013f8177e1f616c45",
+    "trial-proposal-12.js": "d302568519ed3bbd255a8cd8e0164deba5f7e20f",
+    "trial-proposal-16.js": "26cb6c16cddc7ac1fc1c22884a94b9d0c9199837",
+    "group-exact.js": "337627a4dd3678cbe8578f52751114fcf02a1f7f",
+    "group-proposal.js": "512555d54ee16fcf8b312f2c5c6b69766d8974cc",
+    "geometry.js": "3a5d2af27295eb49e1da3ae968b33787d673da79",
+    "geometry.json": "b4b549207eeb5ef6f4511f61c597fbd2ac989f8e",
+    "exact-rows.json": "f366075aca803c51aea00b7fcf02ca5bfab7d81a",
+    "proposal-controls.json": "8391ce5fc48ff66e8535a3b6d343d7e3b9f6025c",
+    "README.md": "612c3d245821f5fb626be9a33c9e71a7f6ac804d",
+    "sources.json": "7b74b4a3d3cff7dcb786f4ebde2b52b290b3d53d"
+  },
+  "thresholds": {
+    ".025": ".474",
+    ".05": ".371"
+  }
+}

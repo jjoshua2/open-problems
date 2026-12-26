@@ -1,0 +1,10 @@
+{
+  "priorTrial": {
+    "path": "research/certified-koma-odlro-cube-plaquette-trial/README.md",
+    "sha": "a4316a52ab173890ac17097f140b5c7e13462911"
+  },
+  "priorConditionalChecker": "15dac5448cbdad4595e0c950cb8f1dac7cd0f6eb",
+  "priorConditionalReceipt": "c3cf97da5dee963126b809a56deb4ba31c358d50",
+  "source": "https://arxiv.org/abs/2201.13135v2",
+  "predeclared": "c69d6a52783124753288f3e31656990d3f8f7137"
+}

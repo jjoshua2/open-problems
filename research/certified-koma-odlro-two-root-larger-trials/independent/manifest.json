@@ -1,0 +1,22 @@
+{
+  "author": "21fa5c86af62be8a11ab0e87b4b949cc71dedbd2",
+  "status": "independent PASS same-model exact sufficient ODLRO",
+  "files": {
+    "audit.md": "0c2d66efe8ae908b8062eb2ddeb220121c28dd06",
+    "alternate.js": "9fd186c32554af8e6b70c821b0bb41ffb8969683",
+    "alternate-trial-geometry-rows.json": "0c5344f95f61a19f85ff84936dd7efd1fdc4149b",
+    "alternate-endpoints.json": "5d9c2c05f49ad98b093b1c17524d84d94c820971",
+    "arithmetic.js": "2609a8ee260f0c38ead004c36f2336fb79f012c4"
+  },
+  "counts": {
+    "trials": 2,
+    "geometry": 5,
+    "CAR": 384,
+    "parityBounds": 128,
+    "thermalRows": 18
+  },
+  "thresholds": {
+    ".025": ".474",
+    ".05": ".371"
+  }
+}
