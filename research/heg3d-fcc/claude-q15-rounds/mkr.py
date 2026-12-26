@@ -1,7 +1,7 @@
 """mkr.py COMMIT CELL RS...: entry folders and rows file of the carried state, for batch 3 (weights at research/heg3d-fcc/claude-q15-rounds/states/NAME/params.npz in COMMIT)"""
 import sys,json,os,re,hashlib,subprocess,shutil
 sys.path.insert(0,'/home/claude/pub'); from mkb3 import branch,AI,BOX
-W='/home/claude/rounds/w/'; CODE='c964ac0d62cc8e77b5f4a3876a5a2a696ea68882'; F='https://github.com/jjoshua2/open-problems'; commit,cell=sys.argv[1:3]; C={'184a':(115,69),'232':(145,87),'152':(133,19),'188':(141,47),'184b':(161,23),'140':(105,35),'244':(183,61),'216':(189,27)}[cell]; u,d=C; n=u+d
+W='/home/claude/rounds/w/'; CODE='c964ac0d62cc8e77b5f4a3876a5a2a696ea68882'; F='https://github.com/jjoshua2/open-problems'; commit,cell=sys.argv[1:3]; C={'178':(89,89),'226':(113,113),'274':(137,137),'130':(65,65),'184a':(115,69),'232':(145,87),'152':(133,19),'188':(141,47),'184b':(161,23),'140':(105,35),'244':(183,61),'216':(189,27)}[cell]; u,d=C; n=u+d
 bars=json.load(open('/home/claude/q15/bars.json')); rows=[]
 for R in [a for a in sys.argv[3:] if a!='push']:
     I=f'fcc_{n}_P_{u}_{d}_{R}'; o=json.load(open(f'{W}o{cell}_{R}.json')); D=f'/home/claude/rounds/out/{I}'; chk=open(D+'/logpsi.log').read(); assert '"pass": true' in chk; lp=json.loads(chk[chk.index('{'):])['max_abs_dlog_abs']; assert o['samples']>=8192
