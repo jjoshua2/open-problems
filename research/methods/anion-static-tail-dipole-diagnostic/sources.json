@@ -1,0 +1,491 @@
+{
+  "actual": [
+    {
+      "id": "Molecule/CH3Cl2-bh76clch3clcomp_q-1_s0_none",
+      "pin": "d2ad2180c3e99b6c16aedfdcb2fb410f2d4d7903",
+      "live": "d2ad2180c3e99b6c16aedfdcb2fb410f2d4d7903",
+      "match": true,
+      "params": {
+        "formula": "CH3Cl2",
+        "name": "clch3clcomp",
+        "charge": -1,
+        "N_up": 22,
+        "N_dn": 22,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "Cl",
+            "r": [
+              0,
+              0,
+              -4.19154916666667
+            ]
+          },
+          {
+            "el": "C",
+            "r": [
+              0,
+              0,
+              -0.75525916666667
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              -0.968545,
+              1.6775691494168,
+              -0.10906416666665
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              -0.968545,
+              -1.6775691494168,
+              -0.10906416666665
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              1.93709,
+              0,
+              -0.10906416666665
+            ]
+          },
+          {
+            "el": "Cl",
+            "r": [
+              0,
+              0,
+              5.27400083333333
+            ]
+          }
+        ],
+        "geometry_source": "GMTKN55 BH76 system 'clch3clcomp' (www.thch.uni-bonn.de/tc.old/downloads/GMTKN/GMTKN55/BH76.tar, coord in bohr); BH76 subset of GMTKN55 (Ref. [5])",
+        "geometry_label": "bh76clch3clcomp"
+      },
+      "rawCoords": [
+        [
+          "0",
+          "0",
+          "-4.19154916666667"
+        ],
+        [
+          "0",
+          "0",
+          "-0.75525916666667"
+        ],
+        [
+          "-0.968545",
+          "1.6775691494168",
+          "-0.10906416666665"
+        ],
+        [
+          "-0.968545",
+          "-1.6775691494168",
+          "-0.10906416666665"
+        ],
+        [
+          "1.93709",
+          "0",
+          "-0.10906416666665"
+        ],
+        [
+          "0",
+          "0",
+          "5.27400083333333"
+        ]
+      ]
+    },
+    {
+      "id": "Molecule/CH3Cl2-bh76clch3clts_q-1_s0_none",
+      "pin": "64f91197d0ef4115202fa50c8c0b522168995e73",
+      "live": "64f91197d0ef4115202fa50c8c0b522168995e73",
+      "match": true,
+      "params": {
+        "formula": "CH3Cl2",
+        "name": "clch3clts",
+        "charge": -1,
+        "N_up": 22,
+        "N_dn": 22,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "Cl",
+            "r": [
+              -0.00051899416667,
+              0.03636383216667,
+              4.388959191
+            ]
+          },
+          {
+            "el": "C",
+            "r": [
+              0.00040319263333,
+              0.00038343916667,
+              -0.000098995
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              1.43804376263333,
+              -1.41921496783333,
+              0.012119991
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              -1.94783623736667,
+              -0.53480596783333,
+              0.004126431
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0.51103576263333,
+              1.95519503216667,
+              -0.016365809
+            ]
+          },
+          {
+            "el": "Cl",
+            "r": [
+              -0.00112748636667,
+              -0.03792136783333,
+              -4.388740809
+            ]
+          }
+        ],
+        "geometry_source": "GMTKN55 BH76 system 'clch3clts' (www.thch.uni-bonn.de/tc.old/downloads/GMTKN/GMTKN55/BH76.tar, coord in bohr); BH76 subset of GMTKN55 (Ref. [5])",
+        "geometry_label": "bh76clch3clts"
+      },
+      "rawCoords": [
+        [
+          "-0.00051899416667",
+          "0.03636383216667",
+          "4.388959191"
+        ],
+        [
+          "0.00040319263333",
+          "0.00038343916667",
+          "-0.000098995"
+        ],
+        [
+          "1.43804376263333",
+          "-1.41921496783333",
+          "0.012119991"
+        ],
+        [
+          "-1.94783623736667",
+          "-0.53480596783333",
+          "0.004126431"
+        ],
+        [
+          "0.51103576263333",
+          "1.95519503216667",
+          "-0.016365809"
+        ],
+        [
+          "-0.00112748636667",
+          "-0.03792136783333",
+          "-4.388740809"
+        ]
+      ]
+    },
+    {
+      "id": "Molecule/CH3F2-bh76fch3fcomp_q-1_s0_none",
+      "pin": "99d24b11fcea446487a46d9510178045695137e3",
+      "live": "99d24b11fcea446487a46d9510178045695137e3",
+      "match": true,
+      "params": {
+        "formula": "CH3F2",
+        "name": "fch3fcomp",
+        "charge": -1,
+        "N_up": 14,
+        "N_dn": 14,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "F",
+            "r": [
+              0,
+              0,
+              -3.38520099999999
+            ]
+          },
+          {
+            "el": "C",
+            "r": [
+              0,
+              0,
+              -0.69091599999999
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              -0.967145,
+              1.6751442782862,
+              -0.03323400000003
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              -0.967145,
+              -1.6751442782862,
+              -0.03323400000003
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              1.93429,
+              0,
+              -0.03323400000003
+            ]
+          },
+          {
+            "el": "F",
+            "r": [
+              0,
+              0,
+              4.17581900000001
+            ]
+          }
+        ],
+        "geometry_source": "GMTKN55 BH76 system 'fch3fcomp' (www.thch.uni-bonn.de/tc.old/downloads/GMTKN/GMTKN55/BH76.tar, coord in bohr); BH76 subset of GMTKN55 (Ref. [5])",
+        "geometry_label": "bh76fch3fcomp"
+      },
+      "rawCoords": [
+        [
+          "0",
+          "0",
+          "-3.38520099999999"
+        ],
+        [
+          "0",
+          "0",
+          "-0.69091599999999"
+        ],
+        [
+          "-0.967145",
+          "1.6751442782862",
+          "-0.03323400000003"
+        ],
+        [
+          "-0.967145",
+          "-1.6751442782862",
+          "-0.03323400000003"
+        ],
+        [
+          "1.93429",
+          "0",
+          "-0.03323400000003"
+        ],
+        [
+          "0",
+          "0",
+          "4.17581900000001"
+        ]
+      ]
+    },
+    {
+      "id": "Molecule/CH3F2-bh76fch3fts_q-1_s0_none",
+      "pin": "fe32b8697f06ecfb003024a327210334cf8bfd84",
+      "live": "fe32b8697f06ecfb003024a327210334cf8bfd84",
+      "match": true,
+      "params": {
+        "formula": "CH3F2",
+        "name": "fch3fts",
+        "charge": -1,
+        "N_up": 14,
+        "N_dn": 14,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "F",
+            "r": [
+              3.44602644836333,
+              0.00098128583333,
+              0.00020547983333
+            ]
+          },
+          {
+            "el": "C",
+            "r": [
+              0.00027242436333,
+              -0.00016955716667,
+              -0.00034443116667
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0.00012124536333,
+              -0.57615623316667,
+              1.93709997083333
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0.00054265436333,
+              1.96565176683333,
+              -0.47041402916667
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              -0.00017922081667,
+              -1.39132823316667,
+              -1.46676002916667
+            ]
+          },
+          {
+            "el": "F",
+            "r": [
+              -3.44678355163667,
+              0.00102097083333,
+              0.00021303883333
+            ]
+          }
+        ],
+        "geometry_source": "GMTKN55 BH76 system 'fch3fts' (www.thch.uni-bonn.de/tc.old/downloads/GMTKN/GMTKN55/BH76.tar, coord in bohr); BH76 subset of GMTKN55 (Ref. [5])",
+        "geometry_label": "bh76fch3fts"
+      },
+      "rawCoords": [
+        [
+          "3.44602644836333",
+          "0.00098128583333",
+          "0.00020547983333"
+        ],
+        [
+          "0.00027242436333",
+          "-0.00016955716667",
+          "-0.00034443116667"
+        ],
+        [
+          "0.00012124536333",
+          "-0.57615623316667",
+          "1.93709997083333"
+        ],
+        [
+          "0.00054265436333",
+          "1.96565176683333",
+          "-0.47041402916667"
+        ],
+        [
+          "-0.00017922081667",
+          "-1.39132823316667",
+          "-1.46676002916667"
+        ],
+        [
+          "-3.44678355163667",
+          "0.00102097083333",
+          "0.00021303883333"
+        ]
+      ]
+    }
+  ],
+  "nominal": [
+    {
+      "id": "Molecule/CH3Cl2-bh76clch3clcomp_q-1_s0_none",
+      "sha": "d2ad2180c3e99b6c16aedfdcb2fb410f2d4d7903",
+      "nominal": [
+        {
+          "energy": "-960.3632",
+          "sigma": "0.0005",
+          "method": "VMC",
+          "bound_type": "variational"
+        }
+      ]
+    },
+    {
+      "id": "Molecule/CH3Cl2-bh76clch3clts_q-1_s0_none",
+      "sha": "64f91197d0ef4115202fa50c8c0b522168995e73",
+      "nominal": [
+        {
+          "energy": "-960.3388",
+          "sigma": "0.0005",
+          "method": "VMC",
+          "bound_type": "variational"
+        }
+      ]
+    },
+    {
+      "id": "Molecule/CH3F2-bh76fch3fcomp_q-1_s0_none",
+      "sha": "99d24b11fcea446487a46d9510178045695137e3",
+      "nominal": [
+        {
+          "energy": "-239.62929",
+          "sigma": "0.00005",
+          "method": "VMC",
+          "bound_type": "variational"
+        }
+      ]
+    },
+    {
+      "id": "Molecule/CH3F2-bh76fch3fts_q-1_s0_none",
+      "sha": "fe32b8697f06ecfb003024a327210334cf8bfd84",
+      "nominal": [
+        {
+          "energy": "-239.60805",
+          "sigma": "0.00007",
+          "method": "VMC",
+          "bound_type": "variational"
+        }
+      ]
+    }
+  ],
+  "absentNeutralPaths": [
+    {
+      "id": "Molecule/CH3Cl2-bh76clch3clcomp_q0_s1_none",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "found": false
+    },
+    {
+      "id": "Molecule/CH3Cl2-bh76clch3clcomp_q0_s1_none",
+      "ref": "main",
+      "found": false
+    },
+    {
+      "id": "Molecule/CH3Cl2-bh76clch3clts_q0_s1_none",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "found": false
+    },
+    {
+      "id": "Molecule/CH3Cl2-bh76clch3clts_q0_s1_none",
+      "ref": "main",
+      "found": false
+    },
+    {
+      "id": "Molecule/CH3F2-bh76fch3fcomp_q0_s1_none",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "found": false
+    },
+    {
+      "id": "Molecule/CH3F2-bh76fch3fcomp_q0_s1_none",
+      "ref": "main",
+      "found": false
+    },
+    {
+      "id": "Molecule/CH3F2-bh76fch3fts_q0_s1_none",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "found": false
+    },
+    {
+      "id": "Molecule/CH3F2-bh76fch3fts_q0_s1_none",
+      "ref": "main",
+      "found": false
+    }
+  ],
+  "registryLower": "f22bbcbfc00790b4a56e2a2fc04da6086442e372",
+  "registryUpper": "8defedd08492dfd1b4aa6e71fc722c32e34cd354",
+  "verifiedNoDedicatedUpper": true
+}
