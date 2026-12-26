@@ -43,6 +43,9 @@ def run(d,project=True):
         assert cfg['sha']==CROSS[k[2]]
     if file.exists():
         assert record.exists() and json.loads(record.read_text())['cfg']==cfg,k
+        # An interrupted MALA write must never fall through to the HMC generator.
+        assert Path('day/data',k+'.json').is_file(),k
+        assert bool(data(k).get('mala',False))==isinstance(d['step'],list),k
     else:
         record.write_text(json.dumps(dict(cfg=cfg,status="started"),indent=1)+'\n')
         if isinstance(d['step'],list):
