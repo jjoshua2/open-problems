@@ -1,0 +1,176 @@
+{
+  "data": [
+    {
+      "id": "tV/square_36_P_13_1",
+      "sha": "17bd519728e14eca7ae6cf91fcd2ab32a85875ac",
+      "params": {
+        "Nf": 13,
+        "V": 1
+      },
+      "boundary": "P",
+      "ED": -22.07737235783086,
+      "rows": [
+        {
+          "method": "ED",
+          "energy": -22.07737235783086,
+          "bound_type": "exact"
+        },
+        {
+          "method": "VMC",
+          "energy": -22.01792828440506,
+          "bound_type": "variational"
+        },
+        {
+          "method": "VMC",
+          "energy": -22.074943902768254,
+          "bound_type": "variational"
+        },
+        {
+          "method": "DMRG",
+          "energy": -22.076147854622903,
+          "bound_type": "variational"
+        },
+        {
+          "method": "HF",
+          "energy": -21.3333329988,
+          "bound_type": "variational"
+        },
+        {
+          "method": "VMC",
+          "energy": -21.8499999984,
+          "bound_type": "variational"
+        }
+      ]
+    },
+    {
+      "id": "tV/square_36_P_13_1",
+      "sha": "17bd519728e14eca7ae6cf91fcd2ab32a85875ac",
+      "params": {
+        "Nf": 13,
+        "V": 1
+      },
+      "boundary": "P",
+      "ED": -22.07737235783086,
+      "rows": [
+        {
+          "method": "ED",
+          "energy": -22.07737235783086,
+          "bound_type": "exact"
+        },
+        {
+          "method": "VMC",
+          "energy": -22.01792828440506,
+          "bound_type": "variational"
+        },
+        {
+          "method": "VMC",
+          "energy": -22.074943902768254,
+          "bound_type": "variational"
+        },
+        {
+          "method": "DMRG",
+          "energy": -22.076147854622903,
+          "bound_type": "variational"
+        },
+        {
+          "method": "HF",
+          "energy": -21.3333329988,
+          "bound_type": "variational"
+        },
+        {
+          "method": "VMC",
+          "energy": -21.8499999984,
+          "bound_type": "variational"
+        }
+      ]
+    },
+    {
+      "id": "tV/square_36_P_13_10",
+      "sha": "a61c40adac5dc49c6039f785b8e5b1d619ed6b95",
+      "params": {
+        "Nf": 13,
+        "V": 10
+      },
+      "boundary": "P",
+      "ED": -7.928026240978371,
+      "rows": [
+        {
+          "method": "ED",
+          "energy": -7.928026240978371,
+          "bound_type": "exact"
+        },
+        {
+          "method": "VMC",
+          "energy": -6.168047091994237,
+          "bound_type": "variational"
+        },
+        {
+          "method": "VMC",
+          "energy": -7.566606087928786,
+          "bound_type": "variational"
+        },
+        {
+          "method": "DMRG",
+          "energy": -7.924461196776301,
+          "bound_type": "variational"
+        },
+        {
+          "method": "HF",
+          "energy": -6.90861492,
+          "bound_type": "variational"
+        },
+        {
+          "method": "VMC",
+          "energy": -7.22999988,
+          "bound_type": "variational"
+        }
+      ]
+    },
+    {
+      "id": "tV/square_36_P_13_10",
+      "sha": "a61c40adac5dc49c6039f785b8e5b1d619ed6b95",
+      "params": {
+        "Nf": 13,
+        "V": 10
+      },
+      "boundary": "P",
+      "ED": -7.928026240978371,
+      "rows": [
+        {
+          "method": "ED",
+          "energy": -7.928026240978371,
+          "bound_type": "exact"
+        },
+        {
+          "method": "VMC",
+          "energy": -6.168047091994237,
+          "bound_type": "variational"
+        },
+        {
+          "method": "VMC",
+          "energy": -7.566606087928786,
+          "bound_type": "variational"
+        },
+        {
+          "method": "DMRG",
+          "energy": -7.924461196776301,
+          "bound_type": "variational"
+        },
+        {
+          "method": "HF",
+          "energy": -6.90861492,
+          "bound_type": "variational"
+        },
+        {
+          "method": "VMC",
+          "energy": -7.22999988,
+          "bound_type": "variational"
+        }
+      ]
+    }
+  ],
+  "prior": [
+    "tV/square_36_P_13_1,-10811/14400,-10811/400,-0.7507638888888889,-27.0275,36,TV-CAR-CLUSTER,ED calibration,Dec 24: all 14 spinless t–V cases and L12 half-filled U6,1918,1,84c7978160519fc3b40d2a98df588f32668ef93d,https://github.com/jjoshua2/open-problems/blob/193e2ebd74a10010c7c4345ae5c1703dfde20f1e/CERTIFIED_LOWER_BOUNDS.md#L1918",
+    "tV/square_36_P_13_10,-4151/7200,-4151/200,-0.5765277777777778,-20.755,36,TV-CAR-CLUSTER,ED calibration,Dec 24: all 14 spinless t–V cases and L12 half-filled U6,1919,1,84c7978160519fc3b40d2a98df588f32668ef93d,https://github.com/jjoshua2/open-problems/blob/193e2ebd74a10010c7c4345ae5c1703dfde20f1e/CERTIFIED_LOWER_BOUNDS.md#L1919"
+  ]
+}

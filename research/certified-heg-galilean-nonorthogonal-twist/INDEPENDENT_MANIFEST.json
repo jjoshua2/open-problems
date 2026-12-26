@@ -1,0 +1,11 @@
+{
+  "author": "7e7923dd9e3f5be7d04ecc2c634f84d1120d4d4a",
+  "files": {
+    "alternate.py": "80a0cf69c93cda6fca2f49f29c904a0c507d2607",
+    "alternate_rows.json": "48c67a74b8a8d4494f4c10f392b5723ab27901b6",
+    "source_readback.json": "b25f6e02b7bec17328c7f949da96bbdc4995d51a",
+    "cold_author.log": "2447de5333bbd6d701ff2305892db50117060914",
+    "INDEPENDENT_AUDIT.md": "03b9760af941b82568838f09ab20d0e18abc25f8"
+  },
+  "verdict": "PASS"
+}

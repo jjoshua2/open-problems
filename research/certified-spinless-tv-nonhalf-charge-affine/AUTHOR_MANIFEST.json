@@ -1,0 +1,15 @@
+{
+  "scope": "actual nonhalf finite ED calibration lower proof, independent audit pending",
+  "files": {
+    "verify.py": "1d6af774d70fd0ae721d6dcaf2284f7332b19ac2",
+    "witness.json": "f1f9954a42efc8ce9a9041ecbd19f11e6c078d0a",
+    "results.json": "d0eeca326c5706c366fa49fd8bca37856206943c",
+    "cold.log": "71ed23643aaa9cb7c7e490c423dc1b90648ef2f8",
+    "source-readback.json": "88562dc51560db397804a3e786ecce34ebdc4c38",
+    "screen.py": "36ced23ed41acf757b5521a7c982967e8abf93bb",
+    "screen.log": "9302d4e3f94d4b0cc8d08d69cf9385144ddc6ab2",
+    "ablation.py": "c40083b5e1567bb90e8adbfcf7a0bb03abf22e50",
+    "ablation.log": "4b3b39ccb886600bf3fc651df6beb6abd71a91cc",
+    "README.md": "eb192bd6d43d03531faa0f8f4ccbcbe3ff7b6020"
+  }
+}

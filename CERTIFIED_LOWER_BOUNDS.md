@@ -7261,3 +7261,12 @@ Arena_rewrite author; united_atom_audit independent. Four actual existing IDs at
 | tJ/ladder-2x13_26_P_h2_J0.5 | -606069/1040000 | -606069/40000 | TJ-FULLWIDTH-LADDER-NULL | ready; strict independently verified finite full-width ladder lower |
 | tJ/ladder-3x6_18_A_h1_J0.5 | -554141/900000 | -554141/50000 | TJ-FULLWIDTH-LADDER-NULL | ready; strict independently verified finite full-width ladder lower |
 | tJ/ladder-3x6_18_A_h2_J0.5 | -788/1125 | -1576/125 | TJ-FULLWIDTH-LADDER-NULL | ready; strict independently verified finite full-width ladder lower |
+
+## Exact finite nonhalf spinless t–V charge-affine generalized Fourier lower improvements
+
+529_verify author; united_atom_audit independent. Actual fixed13 particles, periodic6×6 spinless t=1,V=1/10 unshifted density. 72 open3×3 translations/xy-swaps yield literal neutral degree≤3 density and disjoint hopping-spectator gauges, exact charge-affine correction in fixed13 sector, uniform residual longer hoppings with exact 36 Fourier bands and 13 occupied ranks. All20 complete local particle sectors independently exact arbitrary-int PSD, alternate CAR/geometry/character/charge arithmetic. Prior ED calibration floors and nominal ED totals −22.07737235783086/−7.928026240978371 (stronger; not used) preserved. Numeric ablations diagnostic only. No phase, TDL, new coverage or accepted record. [Proof](research/certified-spinless-tv-nonhalf-charge-affine/README.md), [independent audit](research/certified-spinless-tv-nonhalf-charge-affine/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical lower/site | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| tV/square_36_P_13_1 | -1898387/2700000 | -1898387/75000 | TV-NONHALF-CHARGE-AFFINE-3X3 | ready; strict independently verified exact finite lower |
+| tV/square_36_P_13_10 | -9018767/21600000 | -9018767/600000 | TV-NONHALF-CHARGE-AFFINE-3X3 | ready; strict independently verified exact finite lower |

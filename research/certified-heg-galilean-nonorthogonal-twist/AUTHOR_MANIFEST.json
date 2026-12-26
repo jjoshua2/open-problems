@@ -1,0 +1,17 @@
+{
+  "files": {
+    "prior_sc_axis.json": "c1da1922b0b9abe824c5a586d1df83cc0bde9a95",
+    "verify.py": "d5ae3af6abe9fe4e93dbc259fab33d2492b1b32e",
+    "inputs.json": "d47187b346a5c94ee35df23e13431f173b26cf96",
+    "rows.json": "1b8a8968ec2a33186db79edf4b4e2d3066fc5a11",
+    "replay.log": "f9da5a39eb33c3fc7c831fc0bc9d2821e1dff3b8",
+    "README.md": "a74ec3c7172eaed74d3889489e1952c6c6fe5cce"
+  },
+  "sourceGeometry": [
+    "02074b3766e31452449ce1c3f640d4314bcfc7c0",
+    "821e80848fecc46682bdb5cc430a809741fee5f5",
+    "b6fef943d748e1692d266f84cc5129632ff5aadc"
+  ],
+  "scope": "actual geometry finite charge-twist only, no phase",
+  "status": "author frozen; independent reviewer required"
+}
