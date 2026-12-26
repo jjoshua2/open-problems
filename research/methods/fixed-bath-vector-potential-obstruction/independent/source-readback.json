@@ -1,0 +1,109 @@
+{
+  "src": [
+    {
+      "path": "data/Impurity/TB-DMFT_9.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "f8b901bf6fcdaeb8e4757c2bdd97243d41f992c2",
+      "byteIdentical": true,
+      "contentLength": 74436,
+      "verified": true
+    },
+    {
+      "path": "vendor/varbench/Impurity/HamParams/TB-DMFT_9.h5",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "6e739253ba79cd73e4a9e7d49056d23d4fe4d83f",
+      "byteIdentical": true,
+      "contentLength": 367509,
+      "verified": true
+    },
+    {
+      "path": "data/Impurity/TB-DMFT_19.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "2a186b79dc8a9d4bf219ff6123c36dd14149c750",
+      "byteIdentical": true,
+      "contentLength": 74526,
+      "verified": true
+    },
+    {
+      "path": "vendor/varbench/Impurity/HamParams/TB-DMFT_19.h5",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "35e82a35b607e9630926dc07e8d9d70ec9b6779a",
+      "byteIdentical": true,
+      "contentLength": 723078,
+      "verified": true
+    }
+  ],
+  "parameters": [
+    [
+      5.6733961,
+      5.7045361,
+      0.352553,
+      0.0066085,
+      0.01309,
+      0.02672,
+      0.0408922,
+      0.0615764,
+      0.1274094,
+      0.0954978,
+      0.0341465,
+      0.3185858,
+      0.0056599,
+      0.0108829,
+      0.022978,
+      0.0366378,
+      0.0474166,
+      0.0578917,
+      0.0302069,
+      0.0117556
+    ],
+    [
+      5.6611663,
+      5.7053295,
+      0.2410841,
+      0.0040678,
+      0.005505,
+      0.0076077,
+      0.0122085,
+      0.0178114,
+      0.0225952,
+      0.0283255,
+      0.0331995,
+      0.042041,
+      0.056339,
+      0.0865974,
+      0.1512075,
+      0.1083776,
+      0.0553405,
+      0.0350626,
+      0.029864,
+      0.020076,
+      0.0108546,
+      0.2522234,
+      0.0031296,
+      0.0038133,
+      0.0048883,
+      0.0069429,
+      0.0099736,
+      0.0139339,
+      0.0185965,
+      0.02216,
+      0.0278343,
+      0.0349933,
+      0.0397351,
+      0.0816417,
+      0.090904,
+      0.0263971,
+      0.0179111,
+      0.0143948,
+      0.008258,
+      0.0044736
+    ]
+  ],
+  "active": [
+    "Impurity/TB-DMFT_19,-2266234754581/10000000000,-2266234754581/10000000000,-226.6234754581,-226.6234754581,1,IMPURITY-BATH-VECTOR-RETAINED,ready; strict independent robust no-SOC all-Fock and fixed total 78 lower,Actual no-SOC three-band impurity rank-one bath-vector retained interaction lower (2026-12-25 UTC),7198,4,d5276463dab84501ddf878d42dd3e75fa1e5584d,https://github.com/jjoshua2/open-problems/blob/cb7d5d2a290fb6fd7053cf5e92d3053d309e4de4/CERTIFIED_LOWER_BOUNDS.md#L7198",
+    "Impurity/TB-DMFT_9,-1150317407411/10000000000,-1150317407411/10000000000,-115.0317407411,-115.0317407411,1,IMPURITY-BATH-VECTOR-RETAINED,ready; strict independent robust no-SOC all-Fock and fixed total 38 lower,Actual no-SOC three-band impurity rank-one bath-vector retained interaction lower (2026-12-25 UTC),7196,4,d5276463dab84501ddf878d42dd3e75fa1e5584d,https://github.com/jjoshua2/open-problems/blob/cb7d5d2a290fb6fd7053cf5e92d3053d309e4de4/CERTIFIED_LOWER_BOUNDS.md#L7196"
+  ],
+  "ledger": "8216bebd5dd8a5decf218e97a295f5e8ba726d5f",
+  "priorData": "83658db9595ba500ea03caf96faad0daac37d6c2",
+  "priorAudit": "50b6a2fbdad3219f21eb41011a08d17e3793c53c"
+}

@@ -1,0 +1,19 @@
+{
+  "status": "author exact family obstruction; independent peer pending",
+  "scope": "Impurity TB9/19 noSOC fixed r,mu arbitrary real bath potential shifts",
+  "files": {
+    "README.md": "2c4b529d38e63d2aa1387ceccd23bb165c947d4f",
+    "exact.js": "7bc4c6593e0ded607842b40fa6919f251d9fb5d0",
+    "proposal.js": "c66bc0fb37194fc8ee6f8fe060dbc6d9633e5412",
+    "models.json": "4e4127db6e5f8446743260e4bc509b4307780997",
+    "trial.json": "ecf736fe94296a9c8fd78dd70229c784f0e08ba1",
+    "results.json": "ab62cb81002ddc259f7cb41d3946022922f8f731",
+    "screens.json": "62c515d61968ec7824d5675e9e1da18a6e386166",
+    "source.json": "46763c6f8e2200c224550922fbd37e6ea05bb9ca"
+  },
+  "upperOnLower": {
+    "TB9": "-115031739/1000000",
+    "TB19": "-226623474/1000000"
+  },
+  "noEnergyChange": true
+}
