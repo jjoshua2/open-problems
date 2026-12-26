@@ -12,3 +12,5 @@ branch: hubbard-x-shastry-sutherland-cpu-route-20261225
 **What would count as success, and as failure:** Success is an energy from 2 independent seeds more than 3 SE below the listed variational value, confirmed by the short-budget verifier. Failure is a resolved energy above the listed value, or a state our CPU cannot evaluate within 1.3 GB.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No entry there. X-weak-magnets (still open) covers only square_256_P_J0.7_Jd1 among the Shastry-Sutherland rows, and its log suggests the other cells, first 12x12 at J = 0.7.
+
+**Checkpoint 2026-12-26T03:47Z:** branch `hubbard-x-shastry-sutherland-cpu-route-20261225` at c7f9eb53c, notes in `research/x-shastry-cpu/STATUS.md`. The route's local energy agrees with the v1.14.3 ShastrySutherland operator to 4e-8 or better on the host and 6.5e-7 on the #244 second-order state (4 x route = verifier, Pauli). square_100_P_J0.8_Jd1: host -0.44248(20), second-order state by direct sampling -0.445764(409) and -0.443533(2052) on seeds 11 and 22, both above the listed -0.449342. square_144_P_J0.7_Jd1 host training is running. Still open.
