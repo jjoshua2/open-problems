@@ -27,7 +27,7 @@ pr: updates of 288, 289, 290, 403, 404, 406, 448 prepared, not live yet
 | 0.7 (#289) | -0.4750030883 | -0.4750915666 | 8.8e-05 | -0.4746284271 |
 | 0.8 (#290) | -0.5178370805 | -0.5179382415 | 1.0e-04 | -0.5171461910 |
 
-All seven states passed (`qualified True`). Code and packed states for 0.3 to 0.8 are at the commit above; 0.2 is on branch claude-cylinder-dmrg-20261225 at 80ff9532d3b563f9d94f4297c959e3674a504e98.
+All seven states passed (`qualified True`). Code and packed states for 0.3 to 0.8 are at the commit above; 0.2 is on branch claude-cylinder-dmrg-20261225 at 80ff9532d3b563f9d94f4297c959e3674a504e98. The 0.2 state opened as its own entry, #587, on Dec 26; the earlier entry #474 (first #403) stays open.
 
 **What it says:**
 
