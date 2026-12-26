@@ -1,0 +1,123 @@
+{
+  "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "metadata": [
+    {
+      "path": "data/Impurity/SB-IMP_9.json",
+      "sha": "dcc75664a28b5f3d1ff70a1b9cc855bd51936f9b",
+      "params": {},
+      "N": 9,
+      "rows": [
+        {
+          "dof": 10,
+          "E": -10.487128484702616,
+          "method": "DMRG"
+        },
+        {
+          "dof": 10,
+          "E": -10.487128484702636,
+          "method": "ED"
+        }
+      ]
+    },
+    {
+      "path": "data/Impurity/SB-DMFT-MT-HF_9.json",
+      "sha": "a4f2f6af2ee3578f299d039d82f1dd3875ee4e33",
+      "params": {},
+      "N": 9,
+      "rows": [
+        {
+          "dof": 10,
+          "E": -23.300947155759438,
+          "method": "DMRG"
+        },
+        {
+          "dof": 10,
+          "E": -23.300947155759474,
+          "method": "ED"
+        }
+      ]
+    },
+    {
+      "path": "data/Impurity/SB-DMFT-MT-AHF_9.json",
+      "sha": "13e898f5f2271eac830b5fb100b2805034462882",
+      "params": {},
+      "N": 9,
+      "rows": [
+        {
+          "dof": 8,
+          "E": -13.889324869492123,
+          "method": "DMRG"
+        },
+        {
+          "dof": 8,
+          "E": -13.889324869492144,
+          "method": "ED"
+        }
+      ]
+    },
+    {
+      "path": "data/Impurity/SB-DMFT-MI-HF_10.json",
+      "sha": "4606311d4a84c978d6b4f357f44afc3da46e48e2",
+      "params": {},
+      "N": 10,
+      "rows": [
+        {
+          "dof": 11,
+          "E": -34.58052046520677,
+          "method": "DMRG"
+        },
+        {
+          "dof": 11,
+          "E": -34.58052046520682,
+          "method": "ED"
+        }
+      ]
+    }
+  ],
+  "HDF": [
+    [
+      {
+        "name": "SB-DMFT-MI_9.h5",
+        "sha": "faf312225c778ba1fa077f9274d56aaa9f3dd2b2",
+        "size": 119112
+      },
+      {
+        "name": "SB-DMFT-MT-AHF_9.h5",
+        "sha": "5872399b3d63cd8bcf329699cf305317edde346b",
+        "size": 110568
+      },
+      {
+        "name": "SB-DMFT-MT-HF_9.h5",
+        "sha": "c7e2de212ea6c45cf56ed47350037bd411453982",
+        "size": 110568
+      },
+      {
+        "name": "SB-IMP_9.h5",
+        "sha": "eb7fc74c2f2517ebec02574e3d6b1d5ad278a437",
+        "size": 110568
+      }
+    ],
+    [
+      {
+        "name": "SB-DMFT-MI_9.h5",
+        "sha": "faf312225c778ba1fa077f9274d56aaa9f3dd2b2",
+        "size": 119112
+      },
+      {
+        "name": "SB-DMFT-MT-AHF_9.h5",
+        "sha": "5872399b3d63cd8bcf329699cf305317edde346b",
+        "size": 110568
+      },
+      {
+        "name": "SB-DMFT-MT-HF_9.h5",
+        "sha": "c7e2de212ea6c45cf56ed47350037bd411453982",
+        "size": 110568
+      },
+      {
+        "name": "SB-IMP_9.h5",
+        "sha": "eb7fc74c2f2517ebec02574e3d6b1d5ad278a437",
+        "size": 110568
+      }
+    ]
+  ]
+}

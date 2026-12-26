@@ -1,0 +1,14 @@
+{
+  "files": {
+    "INDEPENDENT_AUDIT.md": "2e3a88368e94f2578bc3e12509b60e055cac5a05",
+    "alternate.py": "6c0826e961e0b0773d3d14f829f4397d1097b670",
+    "alternate.log": "20c6d5eec1185755ccc6cdd911c29110943682bf",
+    "sources.json": "d8b5df4d9751ad86650a8d7acada8c150a9dce79",
+    "lower_anchor.json": "62ef28a01fa2d3be65beb94a922e08ce91f41f24",
+    "cold_pf.json": "ccaa649b574b016646a079a3bec45f6ff3b6858e",
+    "cold_first3.json": "8dfc765fea793f2ecc24500d06fc8eed02d504be",
+    "SHA256SUMS": "0d33685e2bc4cd5e3d3c37b93c34958bb2feeaf1"
+  },
+  "author": "32cd7ae20d073527336f7bda4b2f067cf0bde1d3",
+  "scope": "independent number-conditioned spin entropy and PF minority weight audit PASS"
+}

@@ -1,0 +1,6 @@
+{
+  "csv_sha": "de6740ec3d494618efe169735c9ec3e05db1450c",
+  "rows": [
+    "Impurity/SB-DMFT-MI-HF_10,-866828051/25000000,-866828051/25000000,-34.67312204,-34.67312204,1,IMPURITY-LOCAL-TETRAMER,ready; first coverage; strongest exact all-Fock tetramer; independent audit; ED calibration,Actual finite VarBench impurity exact local cluster and one-body spectral lower floors,7182,5,08a043b1b9e7516d431893e880209335974a4e5c,https://github.com/jjoshua2/open-problems/blob/f6aaae1f5f57bc12cc4226164066320704d85d5d/CERTIFIED_LOWER_BOUNDS.md#L7182"
+  ]
+}

@@ -1,0 +1,5 @@
+SB-IMP_9 exact cyclic Gram-Schmidt, connected fixed species, spin symmetry; conditional entropy >= 141019321/250000000 bits PASS
+SB-DMFT-MT-HF_9 exact cyclic Gram-Schmidt, connected fixed species, spin symmetry; conditional entropy >= 161834861/250000000 bits PASS
+SB-DMFT-MT-AHF_9 exact cyclic Gram-Schmidt, connected fixed species, spin symmetry; conditional entropy >= 5145141/10000000 bits PASS
+SB-DMFT-MI_9 exact independent Krylov, maximal diagonal, literal swaps/preimages [6, 6] [6, 6] P01 >= 7.431749880075195e-30 bits >= 2e-30 PASS
+all 10 numerical secant-screen gaps negative, best -0.0006579575931766612 proposal nonwins only
