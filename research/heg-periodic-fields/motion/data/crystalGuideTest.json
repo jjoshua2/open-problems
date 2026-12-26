@@ -1,0 +1,20 @@
+{
+ "exact": 1.1240773286467487,
+ "errors": {
+  "guideMass": 0.0,
+  "normalization": -1.1102230246251565e-16,
+  "densityError": 3.552713678800501e-15,
+  "oldError": 3.552713678800501e-15,
+  "B": -6.579099405186112e-17,
+  "pinB": -8.635067969306773e-16,
+  "E": -8.881784197001252e-16,
+  "conditionalVar": 1.1102230246251565e-15
+ },
+ "negativeControls": {
+  "noMidpointScore": 1.0953747815211763,
+  "noGuideCorrection": 12.810806311513431,
+  "unsigned": 0.511580613523754
+ },
+ "maxWeightedCross": 8.465207142528081,
+ "evidence": "research only"
+}

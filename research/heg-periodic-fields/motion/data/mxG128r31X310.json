@@ -1,0 +1,26 @@
+{
+ "cfg": {
+  "name": "mxG128r31X310",
+  "fit": "guide31GCross",
+  "n": 128,
+  "rs": 31,
+  "tw": 0,
+  "spin": "gasP",
+  "chains": 12,
+  "seed": 30031100,
+  "burn": 1920,
+  "count": 8192,
+  "step": 0.085,
+  "jitter": 0.19,
+  "leaps": 7,
+  "sha": "6a3bfc9ae782429a1fd053e47da61adc4c4cbaab0edab1279dc500975cbf10b5"
+ },
+ "maxPinnedError": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "seconds": 668.6491772780428,
+ "peakKiB": 482972,
+ "status": "complete"
+}

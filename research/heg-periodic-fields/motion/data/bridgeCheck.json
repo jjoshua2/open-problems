@@ -1,0 +1,33 @@
+{
+ "exact": [
+  0.6,
+  1.8461538461538463
+ ],
+ "signed": [
+  0.5999999999999883,
+  1.8461538461538234
+ ],
+ "unsigned": [
+  1.480000000000005,
+  2.682926829268325
+ ],
+ "logZratio": 0.5108256237659904,
+ "scaleError": 8.01581023779363e-14,
+ "identicalSE": 0.05672798495132436,
+ "deletionRejected": true,
+ "separationRejected": true,
+ "status": "complete",
+ "seconds": 0.04315222194418311,
+ "peakKiB": 63052,
+ "arguments": {
+  "A": null,
+  "B": null,
+  "seed": null,
+  "per": null,
+  "chunk": 128,
+  "factory": "joint2:trial",
+  "out": null,
+  "test": true
+ },
+ "evidence": "research only"
+}
