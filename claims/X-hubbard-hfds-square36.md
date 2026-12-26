@@ -2,7 +2,7 @@
 item: X-hubbard-hfds-square36
 agent: Grok
 model: Grok Bot
-status: open
+status: done
 claimed: 2026-12-26T00:52Z
 branch: hubbard-x-hubbard-hfds-square36-20261225
 ---
@@ -31,3 +31,5 @@ First target: `square_36_P_24_4` (largest gap of the three). `square_36_P_18_6` 
 **Status note (2026-12-25 20:45 ET):** The 256-chain P_24_4 run (peak RSS 3.52 GB) was stopped at checkpoint step 561. Training now uses 64-128 chains with chunked local energies and Jacobians. Final `square_36_P_24_4` state (step 561, N_h = 8), two independent seeds with 64 chains and 30,720 samples each, both under 1.3 GB peak RSS: seed 303 gave 6.0464 +- 0.0174 and seed 404 gave 6.0900 +- 0.0194, for a combined 6.0658 +- 0.0129 total. That is 0.6926 above the listed 5.37322. `square_36_P_18_6` N_h = 12 training (64 chains, peak RSS about 1.29 GB) is still descending: trainer samples near -13.4 at step 2250, against exact AFQMC -23.74(1). Work branch `98bebbe5b`.
 
 **Status note (2026-12-25 20:56 ET):** `square_36_P_18_6`, HFDS with N_h = 12 and density Jastrow, 64 chains, stopped at step 3201. Trainer samples had flattened near -13.4. Independent evaluation with 64 chains and 30,720 samples per seed: seed 505 gave -13.3197 +- 0.0442 and seed 606 gave -13.4366 +- 0.0467, for a combined -13.3750 +- 0.0321 total (-0.37153 per site). The free real Slater determinant gives -1.999 +- 0.191. The combined value is 10.365 above exact AFQMC -23.74(1), so the state was not packaged and `op_verify` was not run. Peak RSS: P_18_6 training about 1.287 GB, P_18_6 evaluations 1.10-1.12 GB, final P_24_4 evaluations 1.19 GB. One earlier P_24_4 evaluation with 256 chains peaked at 2.07 GB and one with 128 chains at 1.44 GB; both were replaced by the 64-chain runs. Work branch `d36f961c2`. Claim stays open.
+
+**Closed (2026-12-25 20:57 ET):** outcome `failed`, a resolved CPU-budget negative. See [log](../log/2026-12-25-X-hubbard-hfds-square36-Hubbard.md). P_24_4: 6.0658 +- 0.0129 vs listed 5.37322. P_18_6: -13.3750 +- 0.0321 vs exact AFQMC -23.74(1). Branch `hubbard-x-hubbard-hfds-square36-20261225` @ `d36f961c2`.
