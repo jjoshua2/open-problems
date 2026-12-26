@@ -1,0 +1,1161 @@
+{
+  "mainReplay": true,
+  "layerReplay": true,
+  "alternate": [
+    {
+      "N": 48,
+      "E": "-161697779/332305134",
+      "rawUpper": "-93426102673454/1000000000000",
+      "ring": "-141734051/293102600",
+      "gain": "21077616371969/6957107054910600",
+      "bonds": 144,
+      "tetra": 24,
+      "wrap": [
+        18,
+        18,
+        12
+      ],
+      "internal": 64,
+      "cross": 80,
+      "layerInternal": [
+        36,
+        36,
+        36
+      ],
+      "layerSeams": [
+        12,
+        12,
+        12
+      ],
+      "tiles": [
+        {
+          "site": [
+            0,
+            3,
+            16,
+            19,
+            32,
+            35,
+            1,
+            2,
+            13,
+            14
+          ],
+          "n": 10,
+          "edges": 14,
+          "norm": "221536756",
+          "raw": "-4288181904",
+          "local": [
+            "-21063052",
+            "-21063052",
+            "-374876156",
+            "-435866668",
+            "-408794900",
+            "-21063052",
+            "-463166044",
+            "-21063052",
+            "-463166044",
+            "-435866668",
+            "-408794900",
+            "-390996792",
+            "-431404732",
+            "-390996792"
+          ]
+        },
+        {
+          "site": [
+            5,
+            6,
+            9,
+            10,
+            4,
+            7,
+            20,
+            23,
+            36,
+            39
+          ],
+          "n": 10,
+          "edges": 14,
+          "norm": "221536756",
+          "raw": "-4288181904",
+          "local": [
+            "-21063052",
+            "-21063052",
+            "-374876156",
+            "-435866668",
+            "-408794900",
+            "-21063052",
+            "-463166044",
+            "-21063052",
+            "-463166044",
+            "-435866668",
+            "-408794900",
+            "-390996792",
+            "-431404732",
+            "-390996792"
+          ]
+        },
+        {
+          "site": [
+            8,
+            11,
+            24,
+            27,
+            40,
+            43,
+            17,
+            18,
+            29,
+            30
+          ],
+          "n": 10,
+          "edges": 14,
+          "norm": "221536756",
+          "raw": "-4288181904",
+          "local": [
+            "-435866668",
+            "-390996792",
+            "-21063052",
+            "-374876156",
+            "-21063052",
+            "-463166044",
+            "-408794900",
+            "-21063052",
+            "-408794900",
+            "-435866668",
+            "-21063052",
+            "-390996792",
+            "-463166044",
+            "-431404732"
+          ]
+        },
+        {
+          "site": [
+            12,
+            15,
+            28,
+            31,
+            44,
+            47,
+            21,
+            22,
+            25,
+            26
+          ],
+          "n": 10,
+          "edges": 14,
+          "norm": "221536756",
+          "raw": "-4288181904",
+          "local": [
+            "-435866668",
+            "-390996792",
+            "-21063052",
+            "-21063052",
+            "-374876156",
+            "-463166044",
+            "-408794900",
+            "-408794900",
+            "-21063052",
+            "-463166044",
+            "-21063052",
+            "-435866668",
+            "-390996792",
+            "-431404732"
+          ]
+        },
+        {
+          "site": [
+            33,
+            34,
+            45,
+            46
+          ],
+          "n": 4,
+          "edges": 4,
+          "norm": "50331648",
+          "raw": "-402653184",
+          "local": [
+            "-100663296",
+            "-100663296",
+            "-100663296",
+            "-100663296"
+          ]
+        },
+        {
+          "site": [
+            37,
+            38,
+            41,
+            42
+          ],
+          "n": 4,
+          "edges": 4,
+          "norm": "50331648",
+          "raw": "-402653184",
+          "local": [
+            "-100663296",
+            "-100663296",
+            "-100663296",
+            "-100663296"
+          ]
+        }
+      ]
+    },
+    {
+      "N": 64,
+      "E": "-8611779150256883/17972968635115648",
+      "rawUpper": "-122662844810087/1000000000000",
+      "ring": "-278650853/586205200",
+      "gain": "357916767990581085213/94070068511979423740800",
+      "bonds": 192,
+      "tetra": 32,
+      "wrap": [
+        24,
+        24,
+        12
+      ],
+      "internal": 88,
+      "cross": 104,
+      "layerInternal": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "layerSeams": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "tiles": [
+        {
+          "site": [
+            0,
+            3,
+            16,
+            17,
+            7,
+            5,
+            8,
+            10,
+            51,
+            48,
+            58,
+            59
+          ],
+          "n": 12,
+          "edges": 16,
+          "norm": "324514432",
+          "raw": "-7339987840",
+          "local": [
+            "-647678248",
+            "-525510128",
+            "-44249400",
+            "-44249400",
+            "-559575968",
+            "-647678248",
+            "-44249400",
+            "-44249400",
+            "-559575968",
+            "-647678248",
+            "-559575968",
+            "-525510128",
+            "-641476560",
+            "-647678248",
+            "-559575968",
+            "-641476560"
+          ]
+        },
+        {
+          "site": [
+            1,
+            2,
+            13,
+            14,
+            4,
+            6,
+            63,
+            60,
+            54,
+            55
+          ],
+          "n": 10,
+          "edges": 14,
+          "norm": "221536756",
+          "raw": "-4288181904",
+          "local": [
+            "-463166044",
+            "-21063052",
+            "-408794900",
+            "-21063052",
+            "-408794900",
+            "-435866668",
+            "-21063052",
+            "-374876156",
+            "-390996792",
+            "-463166044",
+            "-21063052",
+            "-435866668",
+            "-390996792",
+            "-431404732"
+          ]
+        },
+        {
+          "site": [
+            9,
+            11,
+            24,
+            25,
+            15,
+            12,
+            18,
+            19,
+            37,
+            38,
+            31,
+            29
+          ],
+          "n": 12,
+          "edges": 16,
+          "norm": "324514432",
+          "raw": "-7339987840",
+          "local": [
+            "-647678248",
+            "-559575968",
+            "-44249400",
+            "-525510128",
+            "-44249400",
+            "-641476560",
+            "-559575968",
+            "-647678248",
+            "-44249400",
+            "-525510128",
+            "-559575968",
+            "-647678248",
+            "-44249400",
+            "-647678248",
+            "-559575968",
+            "-641476560"
+          ]
+        },
+        {
+          "site": [
+            20,
+            22,
+            28,
+            30,
+            21,
+            23,
+            46,
+            45,
+            27,
+            26
+          ],
+          "n": 10,
+          "edges": 14,
+          "norm": "221536756",
+          "raw": "-4288181904",
+          "local": [
+            "-21063052",
+            "-408794900",
+            "-21063052",
+            "-463166044",
+            "-21063052",
+            "-374876156",
+            "-435866668",
+            "-21063052",
+            "-463166044",
+            "-435866668",
+            "-390996792",
+            "-431404732",
+            "-408794900",
+            "-390996792"
+          ]
+        },
+        {
+          "site": [
+            33,
+            35,
+            53,
+            52,
+            39,
+            36,
+            32,
+            34,
+            40,
+            42
+          ],
+          "n": 10,
+          "edges": 14,
+          "norm": "221536756",
+          "raw": "-4288181904",
+          "local": [
+            "-21063052",
+            "-408794900",
+            "-21063052",
+            "-463166044",
+            "-21063052",
+            "-374876156",
+            "-435866668",
+            "-21063052",
+            "-463166044",
+            "-435866668",
+            "-390996792",
+            "-431404732",
+            "-408794900",
+            "-390996792"
+          ]
+        },
+        {
+          "site": [
+            41,
+            43,
+            56,
+            57,
+            47,
+            44,
+            49,
+            50,
+            61,
+            62
+          ],
+          "n": 10,
+          "edges": 14,
+          "norm": "221536756",
+          "raw": "-4288181904",
+          "local": [
+            "-435866668",
+            "-390996792",
+            "-21063052",
+            "-374876156",
+            "-21063052",
+            "-431404732",
+            "-390996792",
+            "-463166044",
+            "-408794900",
+            "-21063052",
+            "-408794900",
+            "-435866668",
+            "-21063052",
+            "-463166044"
+          ]
+        }
+      ]
+    },
+    {
+      "N": 96,
+      "E": "-8611779150256883/17972968635115648",
+      "rawUpper": "-183994267215131/1000000000000",
+      "ring": "-278650853/586205200",
+      "gain": "357916767990581085213/94070068511979423740800",
+      "bonds": 288,
+      "tetra": 48,
+      "wrap": [
+        36,
+        36,
+        12
+      ],
+      "internal": 132,
+      "cross": 156,
+      "layerInternal": [
+        36,
+        36,
+        36,
+        36,
+        36,
+        36
+      ],
+      "layerSeams": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "tiles": [
+        {
+          "site": [
+            0,
+            3,
+            16,
+            17,
+            7,
+            5,
+            1,
+            2,
+            13,
+            14
+          ],
+          "n": 10,
+          "edges": 14,
+          "norm": "221536756",
+          "raw": "-4288181904",
+          "local": [
+            "-21063052",
+            "-21063052",
+            "-374876156",
+            "-435866668",
+            "-408794900",
+            "-21063052",
+            "-463166044",
+            "-21063052",
+            "-463166044",
+            "-435866668",
+            "-390996792",
+            "-431404732",
+            "-408794900",
+            "-390996792"
+          ]
+        },
+        {
+          "site": [
+            8,
+            10,
+            83,
+            80,
+            90,
+            91,
+            81,
+            82,
+            93,
+            94
+          ],
+          "n": 10,
+          "edges": 14,
+          "norm": "221536756",
+          "raw": "-4288181904",
+          "local": [
+            "-390996792",
+            "-431404732",
+            "-435866668",
+            "-21063052",
+            "-21063052",
+            "-374876156",
+            "-435866668",
+            "-408794900",
+            "-21063052",
+            "-463166044",
+            "-21063052",
+            "-463166044",
+            "-390996792",
+            "-408794900"
+          ]
+        },
+        {
+          "site": [
+            4,
+            6,
+            95,
+            92,
+            86,
+            87,
+            9,
+            11,
+            24,
+            25,
+            15,
+            12
+          ],
+          "n": 12,
+          "edges": 16,
+          "norm": "324514432",
+          "raw": "-7339987840",
+          "local": [
+            "-647678248",
+            "-559575968",
+            "-44249400",
+            "-44249400",
+            "-525510128",
+            "-647678248",
+            "-525510128",
+            "-44249400",
+            "-559575968",
+            "-647678248",
+            "-44249400",
+            "-559575968",
+            "-641476560",
+            "-641476560",
+            "-559575968",
+            "-647678248"
+          ]
+        },
+        {
+          "site": [
+            18,
+            19,
+            37,
+            38,
+            31,
+            29,
+            20,
+            22,
+            28,
+            30
+          ],
+          "n": 10,
+          "edges": 14,
+          "norm": "221536756",
+          "raw": "-4288181904",
+          "local": [
+            "-390996792",
+            "-435866668",
+            "-431404732",
+            "-408794900",
+            "-463166044",
+            "-463166044",
+            "-21063052",
+            "-408794900",
+            "-21063052",
+            "-21063052",
+            "-374876156",
+            "-21063052",
+            "-435866668",
+            "-390996792"
+          ]
+        },
+        {
+          "site": [
+            21,
+            23,
+            33,
+            34,
+            27,
+            26,
+            32,
+            35,
+            48,
+            50,
+            43,
+            42
+          ],
+          "n": 12,
+          "edges": 16,
+          "norm": "324514432",
+          "raw": "-7339987840",
+          "local": [
+            "-559575968",
+            "-641476560",
+            "-647678248",
+            "-559575968",
+            "-647678248",
+            "-44249400",
+            "-44249400",
+            "-525510128",
+            "-647678248",
+            "-525510128",
+            "-44249400",
+            "-44249400",
+            "-647678248",
+            "-559575968",
+            "-641476560",
+            "-559575968"
+          ]
+        },
+        {
+          "site": [
+            40,
+            41,
+            44,
+            45,
+            36,
+            39,
+            52,
+            54,
+            47,
+            46
+          ],
+          "n": 10,
+          "edges": 14,
+          "norm": "221536756",
+          "raw": "-4288181904",
+          "local": [
+            "-390996792",
+            "-435866668",
+            "-431404732",
+            "-408794900",
+            "-463166044",
+            "-463166044",
+            "-408794900",
+            "-21063052",
+            "-21063052",
+            "-21063052",
+            "-21063052",
+            "-374876156",
+            "-435866668",
+            "-390996792"
+          ]
+        },
+        {
+          "site": [
+            49,
+            51,
+            69,
+            70,
+            63,
+            62,
+            56,
+            57,
+            60,
+            61
+          ],
+          "n": 10,
+          "edges": 14,
+          "norm": "221536756",
+          "raw": "-4288181904",
+          "local": [
+            "-390996792",
+            "-435866668",
+            "-431404732",
+            "-408794900",
+            "-463166044",
+            "-463166044",
+            "-408794900",
+            "-21063052",
+            "-21063052",
+            "-21063052",
+            "-21063052",
+            "-374876156",
+            "-435866668",
+            "-390996792"
+          ]
+        },
+        {
+          "site": [
+            65,
+            67,
+            85,
+            84,
+            71,
+            68,
+            53,
+            55,
+            78,
+            77,
+            59,
+            58
+          ],
+          "n": 12,
+          "edges": 16,
+          "norm": "324514432",
+          "raw": "-7339987840",
+          "local": [
+            "-647678248",
+            "-559575968",
+            "-44249400",
+            "-44249400",
+            "-525510128",
+            "-641476560",
+            "-559575968",
+            "-647678248",
+            "-525510128",
+            "-44249400",
+            "-559575968",
+            "-647678248",
+            "-44249400",
+            "-559575968",
+            "-647678248",
+            "-641476560"
+          ]
+        },
+        {
+          "site": [
+            64,
+            66,
+            72,
+            74,
+            73,
+            75,
+            88,
+            89,
+            79,
+            76
+          ],
+          "n": 10,
+          "edges": 14,
+          "norm": "221536756",
+          "raw": "-4288181904",
+          "local": [
+            "-408794900",
+            "-463166044",
+            "-463166044",
+            "-21063052",
+            "-408794900",
+            "-21063052",
+            "-21063052",
+            "-374876156",
+            "-435866668",
+            "-21063052",
+            "-435866668",
+            "-390996792",
+            "-431404732",
+            "-390996792"
+          ]
+        }
+      ]
+    }
+  ],
+  "rings": [
+    {
+      "L": 3,
+      "counts": [
+        18,
+        148,
+        762
+      ]
+    },
+    {
+      "L": 4,
+      "counts": [
+        24,
+        160,
+        684
+      ]
+    },
+    {
+      "L": 6,
+      "counts": [
+        36,
+        240,
+        900
+      ]
+    }
+  ],
+  "alternateLayer": {
+    "m": 2,
+    "seams": [
+      [
+        0,
+        1
+      ]
+    ],
+    "G": [
+      [
+        "5515825564482752484",
+        "0"
+      ],
+      [
+        "0",
+        "107360698109860549408"
+      ]
+    ],
+    "H": [
+      [
+        "-322247021438020510944",
+        "107360698109860549408"
+      ],
+      [
+        "107360698109860549408",
+        "-5431927722007422623616"
+      ]
+    ],
+    "coeff": [
+      "100000000",
+      "-10192598"
+    ],
+    "num": "-4005644934126094589422651530468888064",
+    "norm": "66311857007124403572367269760354432",
+    "E": -0.47192315914931987,
+    "product": -0.45642394335228026,
+    "stats": {
+      "mom": 14287,
+      "hloc": 481
+    }
+  },
+  "layerExtra": {
+    "base": {
+      "norm": "2348579478",
+      "raw": "-68604666024",
+      "local": [
+        "-4666321442",
+        "-250216758",
+        "-411396742",
+        "-3177068474",
+        "-1038830190",
+        "-250216758",
+        "-411396742",
+        "-3177068474",
+        "-1038830190",
+        "-5906889210",
+        "-1038830190",
+        "-1038830190",
+        "-4666321442",
+        "-250216758",
+        "-411396742",
+        "-1038830190",
+        "-250216758",
+        "-411396742",
+        "-1038830190",
+        "-5906889210",
+        "-1038830190",
+        "-1038830190",
+        "-4666321442",
+        "-250216758",
+        "-411396742",
+        "-3177068474",
+        "-250216758",
+        "-411396742",
+        "-3177068474",
+        "-5906889210",
+        "-4666321442",
+        "-250216758",
+        "-411396742",
+        "-250216758",
+        "-411396742",
+        "-5906889210"
+      ]
+    },
+    "tests": [
+      {
+        "m": 2,
+        "seams": 1,
+        "dimension": 2,
+        "exact": "-104313669780827058774140996866812475229/221039522554606095893782217770643477856",
+        "selectedStrict": null
+      },
+      {
+        "m": 2,
+        "seams": 1,
+        "dimension": 3,
+        "exact": "-158333710831185929671198915366165185981/335238092429591259858604222971643861696",
+        "selectedStrict": null
+      },
+      {
+        "m": 2,
+        "seams": 1,
+        "dimension": 4,
+        "exact": "-321241444044392141888920310866009851931/679526903039386232134429350544942878752",
+        "selectedStrict": null
+      },
+      {
+        "m": 2,
+        "seams": 1,
+        "dimension": 5,
+        "exact": "-80373297771197353288271380997389108117/170009115160926184205106973000915693504",
+        "selectedStrict": null
+      },
+      {
+        "m": 3,
+        "seams": 3,
+        "dimension": 2,
+        "exact": "-171512655921713958759913391655631652596869133/356685487951398831098289772187371501212759816",
+        "selectedStrict": true
+      },
+      {
+        "m": 3,
+        "seams": 3,
+        "dimension": 3,
+        "exact": "-6378258799354903397127769239059368408981437875/13255198778206192031995940520732976223835954216",
+        "selectedStrict": true
+      },
+      {
+        "m": 3,
+        "seams": 3,
+        "dimension": 4,
+        "exact": "-3437266121155005972243201391197764146537253714/7137201783593696519051491378240388004635064843",
+        "selectedStrict": true
+      },
+      {
+        "m": 3,
+        "seams": 2,
+        "dimension": 2,
+        "exact": "-80262201969809254966266957261615212402204515/169186584643211351760430117688512913963110488",
+        "selectedStrict": true
+      },
+      {
+        "m": 4,
+        "seams": 4,
+        "dimension": 2,
+        "exact": "-24520110610898955174423155982886695490444933127/51207101698665313666803134433202654270067784384",
+        "selectedStrict": true
+      },
+      {
+        "m": 6,
+        "seams": 6,
+        "dimension": 2,
+        "exact": "-521717606339920164362848139831358620949047561/1095669348254767071006703881997065680195701536",
+        "selectedStrict": true
+      }
+    ]
+  },
+  "source": {
+    "src": [
+      {
+        "path": "data/Heisenberg/pyrochlore-2x2x3_48_P.json",
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "629779a1833c5df5bdb387e4b576d7284a508329",
+        "expected": "629779a1833c5df5bdb387e4b576d7284a508329",
+        "same": true,
+        "error": false
+      },
+      {
+        "path": "data/Heisenberg/pyrochlore-2x2x3_48_P.json",
+        "ref": "main",
+        "sha": "629779a1833c5df5bdb387e4b576d7284a508329",
+        "expected": "629779a1833c5df5bdb387e4b576d7284a508329",
+        "same": true,
+        "error": false
+      },
+      {
+        "path": "data/Heisenberg/pyrochlore-2x2x4_64_P.json",
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "85202adefc54d5cf0a29c1bcf7d47ac7782188cc",
+        "expected": "85202adefc54d5cf0a29c1bcf7d47ac7782188cc",
+        "same": true,
+        "error": false
+      },
+      {
+        "path": "data/Heisenberg/pyrochlore-2x2x4_64_P.json",
+        "ref": "main",
+        "sha": "85202adefc54d5cf0a29c1bcf7d47ac7782188cc",
+        "expected": "85202adefc54d5cf0a29c1bcf7d47ac7782188cc",
+        "same": true,
+        "error": false
+      },
+      {
+        "path": "data/Heisenberg/pyrochlore-2x2x6_96_P.json",
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "33ca5bb1cf942687201ce9afaf3201434106be37",
+        "expected": "33ca5bb1cf942687201ce9afaf3201434106be37",
+        "same": true,
+        "error": false
+      },
+      {
+        "path": "data/Heisenberg/pyrochlore-2x2x6_96_P.json",
+        "ref": "main",
+        "sha": "33ca5bb1cf942687201ce9afaf3201434106be37",
+        "expected": "33ca5bb1cf942687201ce9afaf3201434106be37",
+        "same": true,
+        "error": false
+      }
+    ],
+    "p": [
+      {
+        "url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/143",
+        "number": 143,
+        "state": "closed",
+        "merged": true,
+        "mergeable": false,
+        "draft": false,
+        "body": "Submitting Four-image Jastrow pair state with generalized Lanczos steps for `Heisenberg/pyrochlore-2x2x3_48_P` for independent QMBL remeasurement. We average four images of a Jastrow pair determinant and apply two generalized Lanczos steps with bond-dependent spin exchanges.\n\n- **Combined op-verify energy/site** `-0.5038641220384056 ± 1.5434674072041137e-05` (`verified: true`, `claim_ready: true`, `new_record: true`, `problems: []`, `0.5822σ` agreement across two independent samplers, `65,536 × 2` samples).\n- **Comparison** This is 5.305σ below the Astrakhantsev et al. mVMC value (PRX 2021, −0.502800 ± 0.000200), combining the two errors in quadrature.\n- **A100 timing** At batch 4,096 the A100 median was 10.51 µs/evaluation over five calls (ceiling 33.29 µs).\n- **Artifacts** [MIT archive](https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave7-2026-12-21/pyrochlore-2x2x3_48_P.zip) and [release](https://github.com/OleSpjeldnas/scidis-discoveries/releases/tag/qmbl-wave7-2026-12-21).\n- **Diagnostics** Both scores qualified. Both seeds flagged tails (Hill indices 2.12 and 2.34). Seed 2 also flagged split R-hat (1.0206 for log amplitude, 1.0110 for energy). The reported sampling error excludes possible bias from incomplete mixing.\n- **AI involvement** human+ai, scidis with Gemini 4 Neon and GPT-6.3 Astra, Codex CLI.\n\n- [x] One new entry with `metadata.yaml`, `README.md` and `log.txt`.\n- [x] Public code at a fixed commit and a public checkpoint matching `checkpoint_sha256`.\n- [x] The verifier loaded the state and the log includes `op_verify.py logpsi-check` output.\n- [x] No prior entry of this system on this instance is replaced.\n",
+        "title": "Heisenberg/pyrochlore-2x2x3_48_P: Four-image Jastrow pair state with generalized Lanczos steps (-0.503864 ± 1.54e-5, variational record candidate)",
+        "base": "main",
+        "base_sha": "3c6916ce70e5e4007c30c535c0dc365e7ec34483",
+        "head": "scidis/2026-12-21-pyrochlore48",
+        "head_sha": "e7dec2f3307e6e49e466379d864960616e7e2538",
+        "head_repo_id": 1502123262,
+        "head_repo_full_name": "OleSpjeldnas/open-problems",
+        "merge_commit_sha": "3fb2cdd6a9258d2204725a35a478d275f51c5128",
+        "user": {
+          "login": "OleSpjeldnas",
+          "name": "OleSpjeldnas",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/70377487?v=4",
+          "id": 70377487
+        },
+        "requested_reviewers": null,
+        "requested_team_reviewers": null,
+        "diff": null,
+        "comments": null,
+        "created_at": "2026-12-21T18:50:38Z",
+        "updated_at": "2026-12-23T16:34:10Z",
+        "closed_at": "2026-12-23T16:20:17Z",
+        "merged_at": "2026-12-23T16:20:17Z",
+        "commits": 1,
+        "changed_files": 3,
+        "additions": 637,
+        "deletions": 0,
+        "display_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/143",
+        "display_title": "Heisenberg/pyrochlore-2x2x3_48_P: Four-image Jastrow pair state with generalized Lanczos steps (-0.503864 ± 1.54e-5, variational record candidate)"
+      },
+      {
+        "url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/183",
+        "number": 183,
+        "state": "open",
+        "merged": false,
+        "mergeable": false,
+        "draft": false,
+        "body": "<!-- claude-projects-attribution: {\"github_login\":\"jjoshua2\"} -->\n_Requested by **M** · [project thread](https://claude.ai/code/project/chan_01D17CZKwGMc4xTck569aGhD)_\n\n**Instance:** Heisenberg/pyrochlore-2x2x4_64_P\n**System:** Projected pair state with local-energy factor (Claude Code)\n**AI involvement:** ai\n\n**Energy per site: -0.496527 ± 0.000037**, from two qualified runs of verifier v1.14.3 on our CPUs that agree within 0.4 sigma. The listed variational value is -0.4924(2).\n\nThe runs sampled a CPU version of the state, which matches the submitted JAX version on the check configurations. The JAX version itself has not been scored. Both runs qualified with warnings, listed in the README. The verifier currently skips most of its burn-in on lattices (its issue 2); our own sampler, with 400 sweeps of burn-in, gives the same energy.\n\n- [x] The entry has metadata.yaml, README.md and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and checkpoint_sha256 matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the logpsi-check output.\n- [x] No earlier entry of this system on this instance.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n",
+        "title": "Heisenberg/pyrochlore-2x2x4_64_P: projected pair state with a local-energy factor",
+        "base": "main",
+        "base_sha": "f021cf7c3e94a6da351464c5510c5f22e1819958",
+        "head": "submit-heisenberg-pyrochlore-64-local-energy-factor-20261223",
+        "head_sha": "4a26366cf807b42bc9b30d3258d2c4254631dec7",
+        "head_repo_id": 1496818556,
+        "head_repo_full_name": "jjoshua2/open-problems",
+        "merge_commit_sha": "364a64b1e4f288bb8f7f2b476687c51ee55c6a9b",
+        "user": {
+          "login": "jjoshua2",
+          "name": "jjoshua2",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/15632436?v=4",
+          "id": 15632436
+        },
+        "requested_reviewers": null,
+        "requested_team_reviewers": null,
+        "diff": null,
+        "comments": null,
+        "created_at": "2026-12-23T21:41:06Z",
+        "updated_at": "2026-12-23T21:41:19Z",
+        "closed_at": null,
+        "merged_at": null,
+        "commits": 2,
+        "changed_files": 4,
+        "additions": 286,
+        "deletions": 0,
+        "display_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/183",
+        "display_title": "Heisenberg/pyrochlore-2x2x4_64_P: projected pair state with a local-energy factor"
+      },
+      {
+        "url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/245",
+        "number": 245,
+        "state": "open",
+        "merged": false,
+        "mergeable": false,
+        "draft": false,
+        "body": "Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person.\n\n## The state\n\n    psi(x) = det f(up sites, down sites)                      one spin per site, total S^z = 0, f symmetric\n    Psi(x) = psi(x) exp(a G) (1 + (1 - a) (G + s' u^2)),    G = -t u + s' (W - w),    s' = s / (1 + (R / 100000 q)^2)\n    u = E_L(x) - m,    E_L = (H psi)(x) / psi(x),    W = (H^2 psi)(x) / psi(x) - E_L(x)^2\n    a = 1 / (1 + (R/q)^2 + ((W - w)/k)^2),    R = sum over bonds of (J r_b / 2)^2\n\n`r_b` is the ratio of psi after and before exchanging the two spins of bond b. The factor is a short step of imaginary time to second order, built from the state's own local energy E_L and the next term W. It is an exponential on ordinary configurations, and a two-step Lanczos form where psi is close to zero. Every term comes from one matrix inverse and a few matrix products per configuration. The exponential of the local energy is known from the electron gas, where it is used to derive new terms, and Lanczos steps are standard on lattices. We found no earlier use of this combination as a state, after a short search.\n\n- **Parameters:** 208 in f, plus six: t = 0.3849, s = 0.0296, m = -47.0484, q = 41.8019, w = 2.2624 and k = 10.6308 (total S.S units).\n- **Training:** f was fitted by stochastic reconfiguration from random starts on 4 CPU cores, first alone and then together with a first-order version of the factor. This is seed 1 of two. The six numbers of the second-order factor were tuned afterwards on samples, with f fixed.\n- **Provenance:** trained from scratch; nothing taken from other entries.\n\n## Measurement\n\nThe verifier (v1.14.3) on our own machine, both runs at full budget. **It sampled `fast.cpp`, a CPU version of the same function,** because the JAX version is too slow without a GPU. `fast.cpp` reuses matrices between neighbouring configurations. `make_entry.py` compares the two on this state, on unrelated configurations and along a walk of 60 exchanges: log psi agrees to 3e-6 or better, and the sign exactly. The JAX version passes `logpsi-check`. It has not been scored itself.\n\n| Run | Energy per site | Status |\n|---|---:|---|\n| seed 1, first sampler | -0.497191 ± 0.000035 | warn, qualified: True |\n| seed 2, second sampler | -0.497172 ± 0.000047 | warn, qualified: True |\n| **combined** | **-0.497184 ± 0.000028** | the runs differ by 0.3 sigma |\n\nThe listed variational value is -0.4917 ± 0.0004.\n\n- Gates of seed 1 that did not pass cleanly: tails (Hill tail index 1.53 (sqrt-n 1.53, 0.1% 2.10); below 2: variance infinite, sigma unreliable).\n- Gates of seed 2 that did not pass cleanly: rhat (max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0310); tails (Hill tail index 1.76 (sqrt-n 1.76, 0.1% 2.06); below 2: variance infinite, sigma unreliable); modes (high-log|psi| chains 0.044 at +1.24, weight 0.526).\n- **Burn-in:** this version of the verifier runs 16 of its 4,096 burn-in sweeps ([verifier issue 2](https://github.com/quantum-many-body-leaderboard/verifier/issues/2)), and so did these runs. Our own sampler, with 360 sweeps of burn-in, gives -0.4965(7), where one chain from a random start read too high for part of the run and causes most of the error; the chains from stored configurations give -0.49736(11). Half of its chains start from random configurations.\n\n## AI involvement\n\nClaude (Anthropic) worked out the form in several sessions of one project, starting from a local-energy correction in its electron-gas work, wrote the code, and trained and measured the state. The account owner set the goals.\n",
+        "title": "Projected pair state with a second-order local-energy factor on Heisenberg/pyrochlore-2x2x6_96_P",
+        "base": "main",
+        "base_sha": "f021cf7c3e94a6da351464c5510c5f22e1819958",
+        "head": "submit-heisenberg-pyrochlore-96-second-order-factor-20261224",
+        "head_sha": "fd42c52a649065fe3899bb79770792933f85516f",
+        "head_repo_id": 1496818556,
+        "head_repo_full_name": "jjoshua2/open-problems",
+        "merge_commit_sha": "14c874bc2e15377394832a26fddedc366c50711a",
+        "user": {
+          "login": "jjoshua2",
+          "name": "jjoshua2",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/15632436?v=4",
+          "id": 15632436
+        },
+        "requested_reviewers": null,
+        "requested_team_reviewers": null,
+        "diff": null,
+        "comments": null,
+        "created_at": "2026-12-24T04:55:28Z",
+        "updated_at": "2026-12-24T04:55:43Z",
+        "closed_at": null,
+        "merged_at": null,
+        "commits": 1,
+        "changed_files": 4,
+        "additions": 286,
+        "deletions": 0,
+        "display_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/245",
+        "display_title": "Projected pair state with a second-order local-energy factor on Heisenberg/pyrochlore-2x2x6_96_P"
+      }
+    ],
+    "lower": [
+      "Heisenberg/pyrochlore-2x2x2_128_P,-5303575149/10000000000,-5303575149/19531250,-0.5303575149,-271.5430476288,512,PY-EXT333166,attributed; reproduced,\"PY-EXT333166 on the cubic pyrochlore cells — attributed floor carried over to 128, 432 and 1024 sites (added 2026-12-25 by Claude, thread \"\"Improve Left to Solve physics bounds\"\")\",3321,2,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L3321",
+      "Heisenberg/pyrochlore-2x2x3_48_P,-5303575149/10000000000,-15910725447/156250000,-0.5303575149,-101.8286428608,192,PY-EXT333166,attributed; reproduced,Certified lower bounds: submission-ready registry,63,1,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L63",
+      "Heisenberg/pyrochlore-2x2x4_64_P,-5303575149/10000000000,-5303575149/39062500,-0.5303575149,-135.7715238144,256,PY-EXT333166,attributed; reproduced,Certified lower bounds: submission-ready registry,64,1,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L64",
+      "Heisenberg/pyrochlore-2x2x6_96_P,-5303575149/10000000000,-15910725447/78125000,-0.5303575149,-203.6572857216,384,PY-EXT333166,attributed; reproduced,Certified lower bounds: submission-ready registry,65,1,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L65"
+    ],
+    "upper": [],
+    "lowerSHA": "59a4cc492af4e2906b5b112f8b67964247d9f2f5",
+    "upperSHA": "ff98cc4e4efbf98344a1b545f3096e7ae34faa0a"
+  },
+  "lowerExact": true
+}

@@ -1,0 +1,9 @@
+{
+  "author": "5bbab24bbc3486716c802026854bb865240c07cf",
+  "verdict": "PASS",
+  "files": {
+    "AUDIT.md": "5507acde065145d47cc22ead9f7018ba843c0023",
+    "alternate.js": "94a8fd9e74322960f47c3cf274c1e4adc7dfce26",
+    "independent-results.json": "fe8fb6c03614fa8705473e27783801d7bfea1072"
+  }
+}
