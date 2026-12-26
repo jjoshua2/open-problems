@@ -1,0 +1,15 @@
+{
+  "status": "author frozen pending independent peer",
+  "files": {
+    "README.md": "cf606e481b0947d141cef9e62c68957c4b2423ac",
+    "verify.py": "fc284e77d8bdd24ded93e0b21797c8cccc15bced",
+    "rows.json": "923330becbe7e952b6c72fe3a57ee932d948c204",
+    "pre_adaptive_rows.json": "637eed2917bc4b69352bf1f370ce61321c285be2",
+    "global_ideal.py": "13c5d7635bc0729e772444b65bcc7d6c33daacd4",
+    "global_ideal_rows.json": "ecd854a8646e76b7069b95d3b52b68fe58e24430",
+    "global_ideal.log": "9c1f244506abe56015c2c630a8a9c598392e1045"
+  },
+  "previous": "4815ad953bf2bd0867448a715349956c29aeaf11",
+  "peer": "51258979a11d4ae88c31223f6bd136ae0d7424ea",
+  "scope": "thermal HEG off-leaderboard canonical response and global elementary comparator dominance"
+}
