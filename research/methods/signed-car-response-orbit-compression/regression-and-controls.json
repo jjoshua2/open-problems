@@ -1,0 +1,57 @@
+{
+  "ringCounts": [
+    {
+      "orbits": 1,
+      "states": 1,
+      "nonzero": 1
+    },
+    {
+      "orbits": 2,
+      "states": 33,
+      "nonzero": 2
+    },
+    {
+      "orbits": 24,
+      "states": 497,
+      "nonzero": 24
+    },
+    {
+      "orbits": 151,
+      "states": 4561,
+      "nonzero": 151
+    },
+    {
+      "orbits": 952,
+      "states": 28825,
+      "nonzero": 952
+    }
+  ],
+  "check": {
+    "ring": {
+      "D": "4569700618556882526197264",
+      "H": "-32587652508462175676647040"
+    },
+    "square": {
+      "D": "2102012233727857984586240",
+      "H": "-20990638892264006584256768"
+    }
+  },
+  "controls": [
+    {
+      "kind": "missing-group",
+      "error": "Error: closure"
+    },
+    {
+      "kind": "duplicate-bond",
+      "error": "Error: duplicate edge"
+    },
+    {
+      "kind": "nonautomorphism",
+      "error": "Error: automorphism"
+    },
+    {
+      "kind": "seed-moving",
+      "error": "Error: seed symmetry"
+    }
+  ]
+}

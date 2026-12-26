@@ -1,0 +1,26 @@
+{
+  "status": "author reusable exact signed response orbit method, heldout nonwin; independent pending",
+  "files": {
+    "README.md": "cce55e98042a7a04ec2f3079b339b07db9a7a3be",
+    "generic.js": "f409d7621c6a29a6c85b337c6c05a2a05352ca03",
+    "square-proposal.js": "5d37107d709936d67cfad1f4bec3e74d028f1b4f",
+    "full-alternate.js": "0b68a45b2f2663c1ff2091544899579724daef61",
+    "square-witness.json": "8a61d7f1ae42c37e656c6a04e9c5f41ca6b48296",
+    "ring-regression-witness.json": "ad12ec53f9595c954bf39c0c3aa0c0abcf045bcc",
+    "square-summary.json": "6976a939fc3d51193311b1076c75c6f5002993df",
+    "regression-and-controls.json": "3e2ee6877be3df28336c6539079437b00877e502",
+    "source-readback.json": "0914552d20636d43f8a710a82a6b78d65bb08bd3",
+    "prior-upper.json": "ad1219b37f56e3e8329fea50e37ff14f235e7d3b",
+    "preregistered-prediction.md": "385015dde74dd3b56bb44d7a8984d5c3d3fd4333"
+  },
+  "prior": [
+    "6dc25e81665abb09b8792d9d3a1ce1b299072a1b",
+    "34434d1b0b81668afa190fc7f46774d3e92da9cb"
+  ],
+  "heldout": {
+    "orbits": 1204,
+    "full": 295361,
+    "raw": "-81994683172906275719753/8210985287999445252290",
+    "prior": "-4003314469/390625000"
+  }
+}

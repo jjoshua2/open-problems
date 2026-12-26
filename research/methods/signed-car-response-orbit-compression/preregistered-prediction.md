@@ -1,0 +1,1 @@
+Parent informed before numerical result: third-shell ~2–4×10^5 masks, ~1–2k orbits, ~150–250× orbit compression under order256 symmetry; low-order response predicted nonwin vs stronger existing near-DMRG CI.

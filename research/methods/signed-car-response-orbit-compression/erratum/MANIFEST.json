@@ -1,0 +1,16 @@
+{
+  "supersedes": "ed1cd5bf1a781da0998310f504cd5db8cd41c903",
+  "status": "immutable erratum, unchanged exact witness and nonwin",
+  "files": {
+    "README-erratum.md": "7d7d70d0c6d8bdf1a478e64e822f5b5e5acee23d",
+    "certificate-v2.js": "83fed65297630f1124af225a6a210e21326c8695",
+    "alternate-v2.js": "8677abbc4936986e83d0bc99ebe18ccfc29d1589",
+    "regression-v2.js": "63ce45ba3e7adac3a7b049a9ea302d72fb21189e",
+    "exact-v2.json": "01b25593936cc1d3a60d897c191c74df0bc7587e",
+    "frozen-input-replay.json": "27d972c1048326445e05b2c2dee410d482e2d9ed"
+  },
+  "unchangedWitnesses": {
+    "square": "8a61d7f1ae42c37e656c6a04e9c5f41ca6b48296",
+    "ring": "ad12ec53f9595c954bf39c0c3aa0c0abcf045bcc"
+  }
+}

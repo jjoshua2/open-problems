@@ -1,0 +1,4 @@
+{
+  "sha": "d4036371ce887d36d104ccd5a5f3939807dc7e00",
+  "row": "| tV/square_64_P_32_4 | −4003314469/25000000000 | −4003314469/390625000 = −10.24848504064 | Explicit normalized 6554-determinant CI Rayleigh upper, own prior −.1597047107/site, no restricted minimum assertion. | Reported DMRG −10.248601642408376 stronger by .000116601768376 total; not a record. | [Independent exact witness](research/certified-spinless-tv-v2v4-ci-rayleigh/INDEPENDENT_AUDIT.md) |"
+}

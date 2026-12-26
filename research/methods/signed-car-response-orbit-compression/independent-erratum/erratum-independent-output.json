@@ -1,0 +1,181 @@
+{
+  "active": {
+    "counts": [
+      {
+        "orbits": 1,
+        "states": 1,
+        "nonzero": 1
+      },
+      {
+        "orbits": 2,
+        "states": 129,
+        "nonzero": 2
+      },
+      {
+        "orbits": 50,
+        "states": 7809,
+        "nonzero": 49
+      },
+      {
+        "orbits": 1205,
+        "states": 295425,
+        "nonzero": 1204
+      }
+    ],
+    "group": 256,
+    "nulls": [
+      {
+        "rep": "3122589201557990100",
+        "n": 64
+      }
+    ],
+    "nonnull": 295361,
+    "qedges": 6928,
+    "qactive": 6880,
+    "fullEdges": 1770752,
+    "activeEdges": 1758464,
+    "activeMasks": 293825,
+    "G": "2102012233727857984586240",
+    "H": "-20990638892264006584256768",
+    "zeroCoefficients": 6
+  },
+  "freshAuthor": {
+    "ring": {
+      "D": "4569700618556882526197264",
+      "H": "-32587652508462175676647040"
+    },
+    "square": {
+      "allowedMasks": 295361,
+      "structuralEdges": 1770752,
+      "activeMasks": 293825,
+      "activeEdges": 1758464,
+      "D": "2102012233727857984586240",
+      "H": "-20990638892264006584256768",
+      "raw": "-81994683172906275719753/8210985287999445252290"
+    },
+    "metric": {
+      "allowedOrbits": 1204,
+      "allowedMasks": 295361,
+      "activeOrbits": 1198,
+      "activeMasks": 293825,
+      "zeroCoefficientOrbits": [
+        {
+          "rep": "3050531607252675285",
+          "n": 256
+        },
+        {
+          "rep": "3050531598963682005",
+          "n": 256
+        },
+        {
+          "rep": "3050514084053494485",
+          "n": 256
+        },
+        {
+          "rep": "3050531607453215445",
+          "n": 256
+        },
+        {
+          "rep": "3050527226653420245",
+          "n": 256
+        },
+        {
+          "rep": "3050531573294541525",
+          "n": 256
+        }
+      ]
+    },
+    "unsafeControls": 4
+  },
+  "limits": {
+    "tab": [
+      {
+        "name": "ringConfig",
+        "H": true,
+        "orbits": true,
+        "sizes": true
+      },
+      {
+        "name": "squareConfig",
+        "H": true,
+        "orbits": true,
+        "sizes": true
+      }
+    ],
+    "limits": [
+      {
+        "V": 2251799813685246,
+        "r": {
+          "D": "5",
+          "H": "9007199254740976"
+        },
+        "ind": {
+          "D": "5",
+          "H": "9007199254740976",
+          "states": [
+            [
+              "5",
+              "1"
+            ],
+            [
+              "3",
+              "1"
+            ],
+            [
+              "12",
+              "-1"
+            ],
+            [
+              "9",
+              "1"
+            ],
+            [
+              "6",
+              "1"
+            ]
+          ]
+        },
+        "match": true
+      },
+      {
+        "V": -2251799813685246,
+        "r": {
+          "D": "5",
+          "H": "-9007199254740992"
+        },
+        "ind": {
+          "D": "5",
+          "H": "-9007199254740992",
+          "states": [
+            [
+              "5",
+              "1"
+            ],
+            [
+              "3",
+              "1"
+            ],
+            [
+              "12",
+              "-1"
+            ],
+            [
+              "9",
+              "1"
+            ],
+            [
+              "6",
+              "1"
+            ]
+          ]
+        },
+        "match": true
+      }
+    ],
+    "controls": [
+      "Error: unsafe coupling times edge count incl hopping reserve",
+      "Error: unsafe coupling times edge count incl hopping reserve",
+      "Error: arguments"
+    ]
+  }
+}

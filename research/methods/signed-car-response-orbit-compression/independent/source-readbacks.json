@@ -1,0 +1,30 @@
+[
+  {
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "fa442f26db8767646d0b715b2135086c819e6bff",
+    "rawSame": true,
+    "params": {
+      "Nf": 32,
+      "V": 4
+    }
+  },
+  {
+    "ref": "main",
+    "sha": "fa442f26db8767646d0b715b2135086c819e6bff",
+    "rawSame": true,
+    "params": {
+      "Nf": 32,
+      "V": 4
+    }
+  },
+  {
+    "priorSha": "d4036371ce887d36d104ccd5a5f3939807dc7e00",
+    "match": true
+  },
+  {
+    "liveSha": "d4036371ce887d36d104ccd5a5f3939807dc7e00",
+    "lines": [
+      "| tV/square_64_P_32_4 | −4003314469/25000000000 | −4003314469/390625000 = −10.24848504064 | Explicit normalized 6554-determinant CI Rayleigh upper, own prior −.1597047107/site, no restricted minimum assertion. | Reported DMRG −10.248601642408376 stronger by .000116601768376 total; not a record. | [Independent exact witness](research/certified-spinless-tv-v2v4-ci-rayleigh/INDEPENDENT_AUDIT.md) |"
+    ]
+  }
+]

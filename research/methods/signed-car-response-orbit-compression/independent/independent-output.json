@@ -1,0 +1,174 @@
+{
+  "author": {
+    "ring": {
+      "counts": [
+        {
+          "orbits": 1,
+          "states": 1,
+          "nonzero": 1
+        },
+        {
+          "orbits": 2,
+          "states": 33,
+          "nonzero": 2
+        },
+        {
+          "orbits": 24,
+          "states": 497,
+          "nonzero": 24
+        },
+        {
+          "orbits": 151,
+          "states": 4561,
+          "nonzero": 151
+        },
+        {
+          "orbits": 952,
+          "states": 28825,
+          "nonzero": 952
+        }
+      ],
+      "null": [],
+      "result": {
+        "D": "4569700618556882526197264",
+        "H": "-32587652508462175676647040"
+      },
+      "edges": 6736
+    },
+    "square": {
+      "counts": [
+        {
+          "orbits": 1,
+          "states": 1,
+          "nonzero": 1
+        },
+        {
+          "orbits": 2,
+          "states": 129,
+          "nonzero": 2
+        },
+        {
+          "orbits": 50,
+          "states": 7809,
+          "nonzero": 49
+        },
+        {
+          "orbits": 1205,
+          "states": 295425,
+          "nonzero": 1204
+        }
+      ],
+      "null": [
+        {
+          "rep": "3122589201557990100",
+          "n": 64
+        }
+      ],
+      "result": {
+        "D": "2102012233727857984586240",
+        "H": "-20990638892264006584256768"
+      },
+      "edges": 6928
+    },
+    "controls": [
+      "Error: closure",
+      "Error: duplicate edge",
+      "Error: automorphism",
+      "Error: closure"
+    ],
+    "ms": 3161
+  },
+  "independent": {
+    "ring": {
+      "counts": [
+        {
+          "orbits": 1,
+          "states": 1,
+          "nonzero": 1
+        },
+        {
+          "orbits": 2,
+          "states": 33,
+          "nonzero": 2
+        },
+        {
+          "orbits": 24,
+          "states": 497,
+          "nonzero": 24
+        },
+        {
+          "orbits": 151,
+          "states": 4561,
+          "nonzero": 151
+        },
+        {
+          "orbits": 952,
+          "states": 28825,
+          "nonzero": 952
+        }
+      ],
+      "group": 32,
+      "nulls": [],
+      "nonnull": 28825,
+      "qedges": 6736,
+      "fullEdges": 216832,
+      "G": "4569700618556882526197264",
+      "H": "-32587652508462175676647040",
+      "zeroCoefficients": 0
+    },
+    "square": {
+      "counts": [
+        {
+          "orbits": 1,
+          "states": 1,
+          "nonzero": 1
+        },
+        {
+          "orbits": 2,
+          "states": 129,
+          "nonzero": 2
+        },
+        {
+          "orbits": 50,
+          "states": 7809,
+          "nonzero": 49
+        },
+        {
+          "orbits": 1205,
+          "states": 295425,
+          "nonzero": 1204
+        }
+      ],
+      "group": 256,
+      "nulls": [
+        {
+          "rep": "3122589201557990100",
+          "n": 64
+        }
+      ],
+      "nonnull": 295361,
+      "qedges": 6928,
+      "fullEdges": 1770752,
+      "G": "2102012233727857984586240",
+      "H": "-20990638892264006584256768",
+      "zeroCoefficients": 6
+    },
+    "ms": 26878
+  },
+  "zeroWitness": {
+    "seed": [
+      "12273903644374837845",
+      1
+    ],
+    "mask": [
+      "3122589201557990100",
+      -1
+    ]
+  },
+  "ringOriginalCoefficientsCompared": 952,
+  "ringOriginalMismatches": 0,
+  "actualSquareNonzero": 293825,
+  "zeroAllowedCoefficients": 6,
+  "validSeedMovingControl": "Error: seed symmetry",
+  "difference": "84198309377779728943739675901/320741612812478330167578125000"
+}
