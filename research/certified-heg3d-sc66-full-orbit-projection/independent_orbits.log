@@ -1,0 +1,6 @@
+orbits 188 size-counts Counter({96: 85, 48: 67, 24: 31, 12: 2, 6: 2, 1: 1}) missing 156 zero stabilizer 0 new nonzero 156
+oldnorm 9999999999870948515681 projected rounded fullnorm 9998052660460250368516 truncnorm 9997050540190713333160
+round avg differs from support-normalized avg 6 closure 12157
+old SHA 034f4de9649b5ee8a0f32dc142270bdb4764051b752bf42a44cfe7819c574264 1d6500d8d54d405a0dc65d2551370df6d25c067fe83358c5ed43371c11e68263
+canonical combined 64e28ab1eb1637feb77bbf94553046f39e11d9bd3831ea34ad302640299d97bf 33fd2a162568aa3f826bcb83ec2c050435fcea394864090c52b9525766555d0b
+PASS all six full-support generator characters and missing orbit census 12 11698

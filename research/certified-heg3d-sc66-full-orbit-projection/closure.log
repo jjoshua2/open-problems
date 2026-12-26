@@ -1,0 +1,4 @@
+orbits 188 invalid 0 all 12157 added 156 invalid old count 0
+missing valid [(48, 24, 2), (48, 24, 2), (48, 30, 2), (96, 60, 2), (48, 12, 2), (24, 6, 2)]
+1 newnorm 92142053320315007406827520 oldnorm 9999999999870948515681 projection difference relative 0.01395470976593701 missing coefficient max 9911837680
+done
