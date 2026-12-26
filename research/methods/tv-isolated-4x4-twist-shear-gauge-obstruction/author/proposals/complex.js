@@ -1,0 +1,8 @@
+function screen(phi,psi,it=650){
+let edges=[],V=2;for(let y=0;y<4;y++)for(let x=0;x<4;x++){let i=x+4*y;edges.push([i,(x+1)%4+4*y,x===3?phi:0],[i,x+4*((y+1)%4),y===3?psi:0])}
+let pc=x=>{let n=0;while(x){x&=x-1;n++}return n},states=[],idx=new Int32Array(65536).fill(-1);for(let m=0;m<65536;m++)if(pc(m)===8){idx[m]=states.length;states.push(m)}
+let diag=[],adj=states.map(m=>{let a=[],d=0;for(let [i,j,ph]of edges){let u=(m>>i)&1,v=(m>>j)&1;if(u&&v)d+=V;if(u!==v){let lo=Math.min(i,j),hi=Math.max(i,j),between=((1<<hi)-1)^((1<<(lo+1))-1),sign=pc(m&between)%2?-1:1;let phase=(u?1:-1)*ph;let re=[1,0,-1,0][(phase+4)%4],im=[0,1,0,-1][(phase+4)%4];a.push([idx[m^(1<<i)^(1<<j)],sign*re,sign*im])}}diag.push(d);return a});
+let q=Float64Array.from(states,m=>Math.sin(m*1.23456789)+Math.cos(m*.1234567)),r=Float64Array.from(states,m=>Math.sin(m*.123321)),tmp=new Float64Array(q.length),tp=new Float64Array(q.length);
+for(let t=0;t<it;t++){let norm=0;for(let i=0;i<q.length;i++){let z=(64-diag[i])*q[i],w=(64-diag[i])*r[i];for(let [j,a,b]of adj[i]){z+=a*q[j]-b*r[j];w+=a*r[j]+b*q[j]}tmp[i]=z;tp[i]=w;norm+=z*z+w*w;}norm=Math.sqrt(norm);for(let i=0;i<q.length;i++){tmp[i]/=norm;tp[i]/=norm}[q,tmp]=[tmp,q];[r,tp]=[tp,r]}
+let Q=Array.from(q,v=>Math.round(v*1e9)),R=Array.from(r,v=>Math.round(v*1e9)),N=0n,H=0n,K=0n,I=0n,im=0n;for(let i=0;i<Q.length;i++){let a=BigInt(Q[i]),b=BigInt(R[i]),n=a*a+b*b;N+=n;I+=BigInt(diag[i]/V)*n;for(let [j,u,v]of adj[i]){let c=BigInt(Q[j]),d=BigInt(R[j]),x=BigInt(u)*c-BigInt(v)*d,y=BigInt(u)*d+BigInt(v)*c;K-=a*x+b*y;im-=a*y-b*x}}H=K+2n*I;if(im)throw Error("imag");return {phi,psi,Q,R,N:String(N),K:String(K),I:String(I),H:String(H),E:Number(H)/Number(N)/16}
+}

@@ -1,0 +1,10 @@
+function auditTV(s,Q,R) {
+const pmod=(v,n)=>((v%n)+n)%n, a=s.ax===-1?2:s.phi??0,b=s.ay===-1?2:s.psi??0,h=s.s??0;
+function act(i,dx,dy){let x=i%4,y=i>>2,qy=Math.floor((y+dy)/4),xx=x+dx+h*qy,qx=Math.floor(xx/4);return [pmod(xx,4)+4*pmod(y+dy,4),pmod(-a*qx-b*qy,4)]}
+let comm=0,legal=0;for(let i=0;i<16;i++){for(let dx=-3;dx<=3;dx++)for(let dy=-3;dy<=3;dy++){let x=i%4+dx,y=(i>>2)+dy;if(x>=0&&x<4&&y>=0&&y<4){let z=act(i,dx,dy);if(z[0]!==x+4*y||z[1])throw Error('no wrap');legal++}}let z=act(i,1,0),w=act(z[0],0,1),u=act(i,0,1),v=act(u[0],1,0);if(w[0]!==v[0]||pmod(z[1]+w[1]-u[1]-v[1],4))throw Error('comm');comm++}
+let group=new Set;for(let x=0;x<16;x++)for(let y=0;y<64;y++)group.add(Array.from({length:16},(_,i)=>act(i,x,y).join(':')).join('|'));if(group.size===0||new Set(Array.from({length:16},(_,k)=>act(0,k%4,k>>2)[0])).size!==16)throw Error('group');
+let ed=[];for(let i=0;i<16;i++)for(let xy of [[1,0],[0,1]]){let[j,p]=act(i,...xy);ed.push([i,j,p])}if(new Set(ed.map(([i,j])=>Math.min(i,j)*16+Math.max(i,j))).size!==32)throw Error('edge alias');
+let pop=x=>{let a=0;while(x){x&=x-1;a++}return a},mask=Array.from({length:65536},(_,i)=>i).filter(v=>pop(v)===8),index=new Int32Array(65536).fill(-1);mask.forEach((x,i)=>index[x]=i);if(Q.length!==12870||R.length!==Q.length||Q.concat(R).some(x=>!Number.isSafeInteger(x)))throw Error('q');Q=Q.map(BigInt);R=R.map(BigInt);let N=0n,I=0n,K=0n,count=0;
+for(let i=0;i<mask.length;i++){let m=mask[i],q=Q[i],r=R[i],nr=q*q+r*r;N+=nr;for(let [u,v,p] of ed){let a=(m>>u)&1,b=(m>>v)&1;if(a&&b)I+=nr;if(!a||b)continue;let j=index[m^(1<<u)^(1<<v)];if(j<0)throw Error('rank');let lo=Math.min(u,v),hi=Math.max(u,v),sg=pop((m>>>(lo+1))&((1<<(hi-lo-1))-1))%2?-1n:1n;let re=q*Q[j]+r*R[j],im=q*R[j]-r*Q[j];let val=[re,im,-re,-im][p];K-=2n*sg*val;count++}}
+let H=K+2n*I,den=16n*N,C=-1871359791545498n,S=9320000000000n,D=6400000000000000n;let up=H*1000000000000n/den,one=H*D<(C-S)*den,two=H*D<(C-2n*S)*den;return {label:s.label,N:String(N),K:String(K),I:String(I),H:String(H),Eup12:String(up),directed:count*2,geometry:legal,comm,edgeCount:ed.length,oneSigmaObstruction:one,twoSigmaObstruction:two,groupSize:group.size}
+}
