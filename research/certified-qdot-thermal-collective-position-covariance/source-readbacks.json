@@ -1,0 +1,32 @@
+[
+  {
+    "id": "QDot2D/harmonic_3_O_2_1_w4",
+    "sha": "c36a58b43fec4994acc7cd16bd095f590249dbaa",
+    "live": "c36a58b43fec4994acc7cd16bd095f590249dbaa",
+    "params": {
+      "omega": 4,
+      "N_up": 2,
+      "N_dn": 1
+    }
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+    "sha": "9954998280ecd54cc0e72eef634f47d3a02acca0",
+    "live": "9954998280ecd54cc0e72eef634f47d3a02acca0",
+    "params": {
+      "omega": 0.01,
+      "N_up": 3,
+      "N_dn": 3
+    }
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w100",
+    "sha": "0fbd021258afdc873e9f9d4df87c49328f60b9d6",
+    "live": "0fbd021258afdc873e9f9d4df87c49328f60b9d6",
+    "params": {
+      "omega": 100,
+      "N_up": 3,
+      "N_dn": 3
+    }
+  }
+]
