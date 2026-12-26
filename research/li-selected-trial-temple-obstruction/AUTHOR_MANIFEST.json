@@ -1,0 +1,12 @@
+{
+  "status": "author exact method nonwin pending peer",
+  "files": {
+    "README.md": "a63339779489321bca39f1077f93e22f3672a6c9",
+    "verify.js": "88994b1a25d0bf4094feb011d294022479e0a1ef",
+    "inputs.json": "195bc86d2c37a69d29d3acb221bdb963b99b6a1b",
+    "rows.json": "9b9a32d48596d917914f89106cf5a04a141a8735"
+  },
+  "scope": "exact radial trial Temple obstruction and same-symmetry rank hierarchy, no energy floor",
+  "supersedes": "554b421417cc62552442b516ace450bd8d934e3c",
+  "erratum": "King DOI corrected to 10.1063/1.469004 from publisher; no mathematical or numerical change."
+}

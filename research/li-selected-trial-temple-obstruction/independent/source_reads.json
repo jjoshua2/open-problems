@@ -1,0 +1,37 @@
+{
+  "res": [
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+      "match": true
+    },
+    {
+      "ref": "main",
+      "sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+      "match": true
+    }
+  ],
+  "latestCSV": "384aa7cd66f0038ea687f57914d4241c80e00345",
+  "lines": [
+    "Atom/He_q0_s0_none,-72593116857504900905025819/25000000000000000000000000,-72593116857504900905025819/25000000000000000000000000,-2.903724674300196,-2.903724674300196,1,ATOM-HE-ANGULAR-LAPLACE-TEMPLE,\"ready, exact independent replay; historical stronger bound not reproduced\",Helium angular-tail refinement and positive Laplace spectral gap (2026-12-25 UTC),5857,5,60fc68f49965ead6192aec64cabab8b10d6ed6a0,https://github.com/jjoshua2/open-problems/blob/239576ba1470fe3ef441a7bdd4c83e042449c279/CERTIFIED_LOWER_BOUNDS.md#L5857",
+    "Atom/Li_q0_s1_none,-7803/1000,-7803/1000,-7.803,-7.803,1,ATOM-LI-N4-CROSS-RESERVE,ready; independent exact full continuum fixed species lower; no neutral binding or global record,Exact lithium n4 cross-reserve continuum lower (2026-12-26 UTC),7518,6,60fc68f49965ead6192aec64cabab8b10d6ed6a0,https://github.com/jjoshua2/open-problems/blob/239576ba1470fe3ef441a7bdd4c83e042449c279/CERTIFIED_LOWER_BOUNDS.md#L7518"
+  ],
+  "lih": "{\n  \"LiPlusLower\": \"-367779350572514702715077457/50000000000000000000000000\",\n  \"LiPlusLower12\": \"-7355587011451\",\n  \"HMinusLower\": \"-5/8\",\n  \"ionicLower\": \"-399029350572514702715077457/50000000000000000000000000\",\n  \"ionicLower12\": \"-7980587011451\",\n  \"neutralLower\": \"-849/100\",\n  \"rows\": [\n    {\n      \"name\": \"actual R3.015 m6\",\n      \"R\": \"603/200\",\n      \"U\": \"-7981697916720\",\n      \"ionicGap\": \"1110905269\",\n      \"strict\": true,\n      \"neutralLowerGap\": \"-508302083280\"\n    },\n    {\n      \"name\": \"actual R3.015 m8\",\n      \"R\": \"603/200\",\n      \"U\": \"-7982912908695\",\n      \"ionicGap\": \"2325897244\",\n      \"strict\": true,\n      \"neutralLowerGap\": \"-507087091305\"\n    },\n    {\n      \"name\": \"actual R3.015 m10\",\n      \"R\": \"603/200\",\n      \"U\": \"-7987355425692\",\n      \"ionicGap\": \"6768414241\",\n      \"strict\": true,\n      \"neutralLowerGap\": \"-502644574308\"\n    },\n    {\n      \"name\": \"fixed shifted R2.815 m8\",\n      \"R\": \"563/200\",\n      \"U\": \"-7979554635672\",\n      \"ionicGap\": \"-1032375779\",\n      \"strict\": false,\n      \"neutralLowerGap\": \"-510445364328\"\n    },\n    {\n      \"name\": \"fixed shifted R4.151 m8\",\n      \"R\": \"4151/1000\",\n      \"U\": \"-7948349049728\",\n      \"ionicGap\": \"-32237961723\",\n      \"strict\": false,\n      \"neutralLowerGap\": \"-541650950272\"\n    },\n    {\n      \"name\": \"retuned R2.815 m10\",\n      \"R\": \"563/200\",\n      \"U\": \"-7984966048405\",\n      \"ionicGap\": \"4379036954\",\n      \"strict\": true,\n      \"neutralLowerGap\": \"-505033951595\"\n    }\n  ]\n}",
+  "prior": {
+    "trialAuthor": {
+      "sha": "66aa73c13773c2c9cd8699cabbd80ae83e3bbcb2",
+      "matched": true,
+      "excerpt": "OpenAI agent-assisted author calculation, frozen pending separate independent peer audit. Actual QMBL Atom/Li_q0_s1_none, neutral Coulomb Z=3, 2 up plus 1 down, continuum (basis none). Official data/Atom/Li_q0_s1_none.json pin 8f93cdc52874c5da118c520485f6ce9b5d2eda16 and current default both exact blob 4278cc8deebf82cfbdc8415c3415318c885e08eb. Source Apache license included. No energy-record claim: nominal lowest VMC −7.47807 is stronger than the deterministic trial below.\nUse spin-up orbitals u=e^(−ar), v=e^(−br)−ku with k=I2(a+b)/I2(2a), a=53/20,b=7/20, and spin-down u. Here I_n(c)=n!/c^(n+1). They are orthogonal in radial r² measure (angular constant cancels). Form a normalized Slater determinant with separate spin labels; radial functions are in H1 and all Coulomb expectations finite. One-body radial matrix h(p,q) = integral r² p' q'/2 − 3 integral r p q. Direct/exchange terms for the same radial orbitals use the angular average of 1/|x−y| equal to 1/max(r,s) by Newton's theorem. For exponential radial densities e^(−xr),e^(−ys), ordered integral with r≤s equals 2/x³ times [I1(y)−I1(x+y)−x I2(x+y)−x² I3(x+y)/2]. Swapping the densities accounts for the other triangle; linear combinations exact rational. With S_u,S_v radial norms, J(p,q)=Coulomb(p²,q²), K(u,v)=Coulomb(uv,uv), E=2h(u,u)/S_u+h(v,v)/S_v+J(u,u)/S_u²+(2J(u,v)−K(u,v))/(S_u S_v). Grid a=i/20, i45..70, b=j/20,j5..30 is exact, no optimizer certification needed. Minimum of these 676 simple states is U=−4338456506107853/586214787013600 (outward −7.400796776569 total Ha). All statements below apply to any normalized fixed-sector state with E≤U, including ground states; also to energy-minimizing sequences by continuity of the inequalities. No ground uniqueness requirement."
+    },
+    "trialRows": {
+      "sha": "204e3f810b6becf59c8997f757a5a60c0e652f62",
+      "matched": true,
+      "excerpt": "  \"U\": \"-4338456506107853/586214787013600\","
+    },
+    "pairRead": {
+      "sha": "013ecd502c2f5dea15f2f76f4db1af2ac939b8ac",
+      "matched": false,
+      "excerpt": "Official all-electron neutral Li, 3 electrons, fixed spin 2 up+1 down, no orbital basis restriction; source Atom/Li_q0_s1_none.json pinned QMBL commit 8f93cdc52874c5da118c520485f6ce9b5d2eda16 and blob 4278cc8deebf82cfbdc8415c3415318c885e08eb. Original Apache license bundled. Latest exact prior −8.301249 Ha (attributed Hofacker theorem 2.1; original immutable registry source in baseline.json). Listed approximate energy −7.47798.\nHydrogenic s-only two-electron Ritz proposal (not lower bounds) optimized pair kinetic shares and nonlocal core penalties: Li estimate ~−7.734, Be ~−16.463 vs prior −16.6250073. Be margin tiny and likely erased by angular correlation/rigorous error, so no Be proof selected; its actual official source and exact baseline bundled for comparison. Simple rational pair-separable density screen lost (Li ~−9.376, Be ~−18.929). Simple opposite-pair first-excited screen at a≈.65 failed because gap lower beneath trial; exact exp positivity kernel and more balanced a=.63 succeeded. Earlier a=.55,.58,.60,.62 trial and exact slot estimates retained with weaker combined gains, as well as λ dual numerical exploration. Ritz values never accepted as lower. Selected λ=0 intentionally; optional λ terms do not appear in final certificate. No other atom or named-basis row claimed."
+    }
+  }
+}

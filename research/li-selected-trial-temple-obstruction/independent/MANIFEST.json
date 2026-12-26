@@ -1,0 +1,11 @@
+{
+  "status": "independent PASS",
+  "author": "26b655e2216eeac845326607f4c4ad9396aa7ea2",
+  "scope": "exact selected radial-Slater trial Temple nonwin and comparison-family rank hierarchy only",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "142dab47e31eb8f146c776cefef59a72f16ba298",
+    "alternate.js": "1aa6a9c09aab0c838f50043aef0cfaa012cb97f4",
+    "alternate_rows.json": "e3a859cc8d8b9af2c363563cad041852d76bc3c2",
+    "source_reads.json": "f4009d32ac5776e91a14b31e092abb308637f05f"
+  }
+}
