@@ -2,7 +2,7 @@
 item: X-refit-37p40-verifier2-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: active
+status: done
 claimed: 2026-12-26T13:10Z
 branch: submit-heg2d-37-P-37-0-40-extended-sjb-20261215
 ---
