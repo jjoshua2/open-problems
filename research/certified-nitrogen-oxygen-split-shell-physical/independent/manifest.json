@@ -1,0 +1,74 @@
+{
+  "status": "independent PASS",
+  "author": "2fbcb366c57b1edabf96a7e183f9b4d4e2a33aad",
+  "scope": "four actual N/O fixed Mz continuum named core/saturated spin and joint opposite-spin presence. 1008 trials,512 screens,48 literal exact comparisons; no spin determination/energy/phase",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "2360f4019bc4bf2f10286d19cc5635ef2149c12b",
+    "alternate.js": "6901171601a899b5abd919d20ea744206dbc5fc2",
+    "trial-screen.json": "69583451054de30efd95efa23a36c1baee0aad78",
+    "trial-top.json": "a8a4214c9ec46f855c564681afd2c702ceafbee8",
+    "joint-rows.json": "c8cd9c6a6414b3533d7c8358c8f920d84a5eabde",
+    "spin-and-radius-controls.json": "fc9e1bba57157d01f367f83573b4b6059c74e67b",
+    "literal-control.js": "65c0b08b2422ff15abeb301765d9ae51d8ff8fc6",
+    "literal-control.json": "74ec02aa03fde61667d489644df5029bc228d398",
+    "source-readback.json": "0d46aad137f7e6faae5fe215c918119f386aea82",
+    "reserve-0.json": "118b5f5a1d88a9440e8b39eaef8a6d7b855824c2",
+    "reserve-1.json": "3bb55ab6d0fb06fb887319b4ed2f03bc97140aba",
+    "reserve-2.json": "8af5d8164969b4fbf58e33a6fd13219ce495f29a",
+    "reserve-3.json": "fe3c56df69a45d0c717635516a60147a02e702cc"
+  },
+  "readback": [
+    [
+      "INDEPENDENT_AUDIT.md",
+      true
+    ],
+    [
+      "alternate.js",
+      true
+    ],
+    [
+      "trial-screen.json",
+      true
+    ],
+    [
+      "trial-top.json",
+      true
+    ],
+    [
+      "joint-rows.json",
+      true
+    ],
+    [
+      "spin-and-radius-controls.json",
+      true
+    ],
+    [
+      "literal-control.js",
+      true
+    ],
+    [
+      "literal-control.json",
+      true
+    ],
+    [
+      "source-readback.json",
+      true
+    ],
+    [
+      "reserve-0.json",
+      true
+    ],
+    [
+      "reserve-1.json",
+      true
+    ],
+    [
+      "reserve-2.json",
+      true
+    ],
+    [
+      "reserve-3.json",
+      true
+    ]
+  ]
+}
