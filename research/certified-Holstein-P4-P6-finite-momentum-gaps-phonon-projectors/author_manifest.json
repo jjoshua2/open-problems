@@ -1,0 +1,20 @@
+{
+  "status": "author exact P4/P6 five new vacuum-excluded second k0 poles and finite all-momentum gaps; peer required",
+  "commit": "9b645df1cfcf53b424fda453744a47755b96dc35",
+  "tree": "c4dc66bdb82f9a2852588e3cdacf898be7df9190",
+  "refs": {
+    "README.md": "e25b030ac6fa785cd6f87f10a6525f336d8d9469",
+    "checker.cjs": "972fe9eb1a69185bd2acc714061209b6c5dfe1ed",
+    "proposal.js": "b7726238e0ed4ad790b258d4850f4521f2459bfa",
+    "pole-results.json": "92c44a442b0be733fb3465748bf791172e59d48c",
+    "gap-results.json": "c5eb262e62c93007daa0dc9f94bb45badbe10466",
+    "gap-specs.json": "798f5c0716966424f424691f3c4856ad01152f5a",
+    "newQ-index.json": "5610ebf66ab72866c10db0b6ea2e1f4b45751775",
+    "ground-index.json": "4d0c066515382c6bc98c2168ac091f40972c2408",
+    "M2-control.json": "06a10d1fa6521a31bad1a8cc8fb6795777dcd15b",
+    "proposal-summary.json": "289fe96cb9690aa3d77c61ebfb7df3106a446278"
+  },
+  "newChunks": 13,
+  "newIntegers": 22870,
+  "originalGroundChunks": 76
+}

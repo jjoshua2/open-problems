@@ -1,0 +1,16 @@
+{
+  "status": "independent PASS five actual P4/P6 new Q poles, all-momentum finite gaps, fourteen bare projector intervals",
+  "author": "0dd51ee5d1e8935502f8754fb61f909226ed87bc",
+  "commit": "9b645df1cfcf53b424fda453744a47755b96dc35",
+  "refs": {
+    "audit": "5f4c924672b60d0fe833d5b974fa1c08a6469649",
+    "alternate": "2cfee3235b2fb7b45153e1b69f486cab4945d138",
+    "rows": "639f28d0c094f91abe315fe63009b89d553e66d0",
+    "sources": "7f13573e479cb0a03747e0a2b332881d39e784ed"
+  },
+  "newQChunks": 13,
+  "newQInts": 22870,
+  "groundChunks": 76,
+  "groundInts": 244013,
+  "peer": "united_atom_audit"
+}

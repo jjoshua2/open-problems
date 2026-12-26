@@ -1,0 +1,15 @@
+{
+  "title": "P6 full oscillator Fourier zero-mode exact precision transfer",
+  "refs": {
+    "README": "469657dd599937c50da705325dc731142c471b2b",
+    "checker": "078790fc814c723ebe44cae86deadff29b07fde1",
+    "rows": "338db2d19f5cab0de1e3251fea5df0fc4eb4ca36",
+    "index": "1e667bfb9ba0eb5640f928a3be695e2be72277a5",
+    "source": "789c64432503a8d8dcf9cd3006a6ece094d7e0de",
+    "controls": "d72abfdc1c7405ad9f653f6d0f49637601c456ce"
+  },
+  "witnessChunks": 46,
+  "witnessRows": 67298,
+  "author": "united_atom_audit",
+  "status": "author exact; independent peer required"
+}

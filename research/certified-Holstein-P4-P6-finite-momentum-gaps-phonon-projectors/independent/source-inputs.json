@@ -1,0 +1,324 @@
+{
+  "official": [
+    {
+      "tag": "P4weak",
+      "path": "data/Holstein/chain_4_P_f1_w0.5_g0.707107.json",
+      "sha": "30382a9e17562e63e2690b9c879a99bda0dee96a",
+      "pinLiveDetached": true,
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 0.707106781187,
+        "spinless": true,
+        "N": 1
+      },
+      "N": 4
+    },
+    {
+      "tag": "P4g1",
+      "path": "data/Holstein/chain_4_P_f1_w0.5_g1.json",
+      "sha": "0c023d04bb49a9becc0aad0fce24beb39926854a",
+      "pinLiveDetached": true,
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 1,
+        "spinless": true,
+        "N": 1
+      },
+      "N": 4
+    },
+    {
+      "tag": "P4strong",
+      "path": "data/Holstein/chain_4_P_f1_w0.5_g1.09545.json",
+      "sha": "314948f1554d83d6a3cc3f5b98c69438064d42ea",
+      "pinLiveDetached": true,
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 1.09544511501,
+        "spinless": true,
+        "N": 1
+      },
+      "N": 4
+    },
+    {
+      "tag": "P6weak",
+      "path": "data/Holstein/chain_6_P_f1_w1_g1.json",
+      "sha": "2203bb05eb00f530bfc6ba2f35e94958c8e067b1",
+      "pinLiveDetached": true,
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1,
+        "spinless": true,
+        "N": 1
+      },
+      "N": 6
+    },
+    {
+      "tag": "P6strong",
+      "path": "data/Holstein/chain_6_P_f1_w1_g1.41421.json",
+      "sha": "66acfa604f05e249be83d4c342102dda6b96bf38",
+      "pinLiveDetached": true,
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1.41421356237,
+        "spinless": true,
+        "N": 1
+      },
+      "N": 6
+    }
+  ],
+  "chunks": {
+    "ground_P4g1": {
+      "chunks": 10,
+      "ints": 58905,
+      "sha": [
+        "df81d5fdebae098b6671ba0db3d2f6fec185c3d6",
+        "304c17648cdebf579a26a9b916d5cd7323c91d74",
+        "48ccb996ac829caf61bdc060371c9539a7222019",
+        "c3ce2af70138b923c172ca0b09a9d6cbc18e48fa",
+        "c2f0bc61e485314800b5f2469aec730637ce4ac8",
+        "84b780ad38cc320556db3b3811e41d85aed4a0e6",
+        "a21af9735c94a60b707bda73e9ee9b5258207664",
+        "85b8a2acb5f2dbb518cbca46dd5da167c735ec34",
+        "5568c31db3b67dafbb1bd016046bbf5c926e0370",
+        "a31f4b90d1530a61bc938e364de27d9f175d8e7e"
+      ]
+    },
+    "ground_P4weak": {
+      "chunks": 10,
+      "ints": 58905,
+      "sha": [
+        "267fe75c5b59454c072f50373b7240398e84a264",
+        "6d018c16b288f6eb623e00c32ed56422833013a6",
+        "3b0a8c279d5c6b9ebdc689d6b6b1e0702bb6cf3a",
+        "11762c0384ba70e7945553b189624d2c4eb77d10",
+        "d8a019202555a0354d8815849f49965e03a6f756",
+        "04f716886999b839df1739106efcd68f0ad9a34f",
+        "aae5a23cc5930e070385ff90e4c40b749636d55b",
+        "b5510f0101698e46340970177136e96789f83a56",
+        "a9c2c7af72b915b96a6bca6c6d10e70c881c3a57",
+        "1e09a671f9d1b3145921fd6011ee09373d7fdc52"
+      ]
+    },
+    "ground_P4strong": {
+      "chunks": 10,
+      "ints": 58905,
+      "sha": [
+        "ed192915b1cc9ffabc32e0a64246fb4dffd00f78",
+        "b6de62105e72d2e6cbf7bcdcecf125650e0015b2",
+        "ab668e5ec9e4ed9fa63d4f025ae56dda5ec2f73f",
+        "f0f241de2b476c9a35d8f9a0e7369ed109be7977",
+        "55c1cdf0bee7ad9a0c59ede7144a1ce992cf42ca",
+        "c0a72c46e515e7b00d6033c5e61026628cc3de4a",
+        "4f1b0abc11f7d15127043bc755db17e760c63daf",
+        "bfff686883eb8efe71801fbdd5830ece9fd2f9a9",
+        "e4d022c32ff85029e61596c8d396f18a505665bb",
+        "b6e442199a8b9623d6fe2ac2514f5d1d971f26b3"
+      ]
+    },
+    "ground_P6weak": {
+      "chunks": 23,
+      "ints": 33649,
+      "sha": [
+        "d4b380b126dc6560c3e8ccc5929c18bc8cf0993c",
+        "6d316034f0d9a08e7c801817ef49b83410cea966",
+        "1009b8ea4c90f555afef489249017e03a6159bfd",
+        "3d496c15c39c7f83554261aa33e56b0e8729e664",
+        "4dc8e96f617b44600b342b6aa2937ed3f4ffc8cb",
+        "e46f30a9b9bb5050a1b1526dee9d3ff135b60c4f",
+        "923d6f2e59ce7badcff4cc122e29845eb95020e7",
+        "5c7913af645136fa9cb1ab43986f98221361ca4f",
+        "290241df3dbde11df406db34eceedb4e688e9c70",
+        "8a16d07019e36b35da0337019dc34dedd1fb1294",
+        "4bc5169e008cd8b4001a74ad14f4f997f3de0def",
+        "faee5aec9d24ae3b56e305be288feefc8f56aeb1",
+        "3c05aadff62f73ec6e68877ae46922acbd42cac7",
+        "45c3357d0502e09e16c90954fbe048697a19c7c1",
+        "70661ac8ae07673a16faf79703012e2628b03ad1",
+        "2e49e9c9b7a4062d6e3cbe6667080d1dd95e49f3",
+        "b53a5da128e95e7bcf032849033c0cb30191675d",
+        "252dd554c5cc4fc2469dfb329b6695083cfdff91",
+        "08393100b21e71cb3e0d2d85e366835aaabd0dca",
+        "a8bb259685a3ef227415e62456a9f9003c9182d4",
+        "1afe5cd875cb16a64df9be62c381374cfabdbb12",
+        "3827cccc82cc3b1ee55f4471392865d6ee1d4ce7",
+        "14157868bba2922f49bd93f48e663d0aa712f3a8"
+      ]
+    },
+    "ground_P6strong": {
+      "chunks": 23,
+      "ints": 33649,
+      "sha": [
+        "efa819925755ab35704f1844b2010e8f83490cef",
+        "ec8909905bedfca783928b1915d2cd910f1164c0",
+        "f0fc47a38ca0ba887730cc123d07d1d24da68f74",
+        "d75b094085ad9ba880486e3c4ac8af7acfc09f5d",
+        "60f66906333831708a5a89530e6995bcbf34751b",
+        "b7d4e622fef8ea8e77b521de96b8367d5f381774",
+        "ad12fb1425f4e7d76c99d1977c8f2230e3959984",
+        "1b3522bbb3e254f65b650b6616b97adeb7f35699",
+        "def8c2bcbca25a3ed57481a1259f3b699ec6505f",
+        "377b45a330dda5ae25a1844ff33bdb13ce6cd5c5",
+        "f7e3c9118385c7d78275f4792d52b003b0dbdcea",
+        "9f4dd541b47a345c35aa43f71bacbc42e3364906",
+        "24ed90cc9ddd41653f43e69faeb0f74ce163a974",
+        "4476927a0272b74d4f5da8e992d8c174d0d9e8bf",
+        "9c044208288b6b4e9a7103334bc6b97b664e2f05",
+        "000802c6e414374c9c3a9ef92bdaed51019f07d6",
+        "a9dfa715c3e75ad5fe6aa5eafdac2beee358c018",
+        "96b6d30c66d6b6f4de1d5c8227a2264c03403695",
+        "398dab65c03295a2bfad11f31d60ca91b2f0023a",
+        "a52259bf4c7da4388128b38686ce3f11ade94b60",
+        "277e9cad469919af38370af19db390aac2026186",
+        "6b2b9c842cc895fb6cf76067a18b9990e20c900d",
+        "e2cf21123b1f0f2ecfc78521b7be2aad317b0879"
+      ]
+    },
+    "newQ_P4weak": {
+      "chunks": 1,
+      "ints": 324,
+      "sha": [
+        "1b9705d5dab54de8e390d2db9bc4e2d7c1189d68"
+      ]
+    },
+    "newQ_P4g1": {
+      "chunks": 4,
+      "ints": 10625,
+      "sha": [
+        "4039c92c366f20742367540a19ed9eeca633686b",
+        "7cbbd034bee68b791dae724b4af9a807d0b277bb",
+        "20deda5262a4100a75de6064f4cbde822cac1220",
+        "8052755a30930432eede1360e4152ee15ca21019"
+      ]
+    },
+    "newQ_P4strong": {
+      "chunks": 4,
+      "ints": 10625,
+      "sha": [
+        "7f621d25cb093b9386a51ee12948d718af4a3ca3",
+        "5a0eaa583b086a6b60567d9ed703e9ffd7c7af99",
+        "83357dc01accc1e4286d7639c7559bbd79a8d43b",
+        "fe4ed2389880a4821b5fd1f87848f09b457d5815"
+      ]
+    },
+    "newQ_P6weak": {
+      "chunks": 1,
+      "ints": 324,
+      "sha": [
+        "72e59c9eed511a700f236343d34abfc73a756f35"
+      ]
+    },
+    "newQ_P6strong": {
+      "chunks": 1,
+      "ints": 324,
+      "sha": [
+        "7900bb4f9f91f9915d777dde73cec2031ed5f2ef"
+      ]
+    },
+    "newQ_P4g1-M2-control": {
+      "chunks": 1,
+      "ints": 324,
+      "sha": [
+        "935cc3968730ce3aa2c63f150e1b7d997029d3c1"
+      ]
+    },
+    "newQ_P4strong-M2-control": {
+      "chunks": 1,
+      "ints": 324,
+      "sha": [
+        "350c837787b8ae4fe584924b6a0e8dee546989c9"
+      ]
+    }
+  },
+  "registeredAudits": [
+    {
+      "dir": "certified-Holstein-P4-one-electron-full-oscillator-interval",
+      "sha": "6ef11b2b8e14d2d749babc3bcd6799fe8d271e21"
+    },
+    {
+      "dir": "certified-Holstein-P4-weak-strong-full-oscillator-intervals",
+      "sha": "cad97e3b57d4ea331677419cb3b0833341373991"
+    },
+    {
+      "dir": "certified-Holstein-P6-full-oscillator-intervals",
+      "sha": "374647249be63b955ef2c458e2264c690dc71041"
+    }
+  ],
+  "registry": [
+    {
+      "sha": "51e0e02da79dc174daa322c03cc0ac83baaee9c5",
+      "rows": [
+        "| Holstein/chain_4_P_f1_w0.5_g1 | −2834349023519/1000000000000 t total/electron | −2834349023519/1000000000000 | Full-oscillator lower/upper interval [−2.834349023521,−2.834349023519], exact finite Rayleigh upper and positive weighted Schur-tail proof, all58905 rows; first dedicated U, native total/electron dof1 not per site. | Published ED−2.8343, Grok/QMBL issue19 reevaluated ED−2.834349023519828 inside; VMC−2.796±.001 ~38σ variational bias, not a sampling contradiction. No novel energy vs ED. | [Author+independent](research/certified-Holstein-P4-one-electron-full-oscillator-interval/INDEPENDENT_AUDIT.md) |",
+        "| Holstein/chain_4_P_f1_w0.5_g0.707107 | -2.392158815141 t total/electron | -2.392158815141 | Full-oscillator exact interval [-2.392158815142,-2.392158815141] using relative-frame modulus and Schur-tail weighted positive row plus exact physical Rayleigh, first dedicated U. | Known Grok/QMBL issue19 reevaluated numerical ED −2.3921588151412956 inside, earlier HF−2.3808 weaker; not a new numerical record. | [Independent exact proof](research/certified-Holstein-P4-weak-strong-full-oscillator-intervals/INDEPENDENT_AUDIT.md) |",
+        "| Holstein/chain_4_P_f1_w0.5_g1.09545 | -3.043101753316 t total/electron | -3.043101753316 | Full-oscillator exact interval [-3.043101753317,-3.043101753316] using relative-frame modulus and Schur-tail weighted positive row plus exact physical Rayleigh, first dedicated U. | Known Grok/QMBL issue19 reevaluated numerical ED −3.043101753316443 inside, earlier HF−2.9435 weaker; not a new numerical record. | [Independent exact proof](research/certified-Holstein-P4-weak-strong-full-oscillator-intervals/INDEPENDENT_AUDIT.md) |",
+        "| Holstein/chain_6_P_f1_w1_g1 | -2.471477664238 t total/electron | -2.471477664238 | Full-space exact interval [-2.471477664240,-2.471477664238] via Fourier zero oscillator displacement, relative-frame modulus and positive Schur-tail exact rows, first dedicated U. | Listed numerical ED −2.4714776642382605 inside interval; not novel numerical record. | [Exact author and independent proof](research/certified-Holstein-P6-full-oscillator-intervals/INDEPENDENT_AUDIT.md) |",
+        "| Holstein/chain_6_P_f1_w1_g1.41421 | -3.000756231014 t total/electron | -3.000756231014 | Full-space exact interval [-3.000756231017,-3.000756231014] via Fourier zero oscillator displacement, relative-frame modulus and positive Schur-tail exact rows, first dedicated U. | Listed numerical ED −3.000756231014699 (reevaluated −3.000756231014691) inside interval; not novel numerical record. | [Exact author and independent proof](research/certified-Holstein-P6-full-oscillator-intervals/INDEPENDENT_AUDIT.md) |"
+      ]
+    },
+    {
+      "sha": "5e8aef642c450074ab3a266264f9cca886f0ee6d",
+      "rows": [
+        "Holstein/chain_4_P_f1_w0.5_g0.707107,-1196079407571/500000000000,-1196079407571/500000000000,-2.392158815142,-2.392158815142,1,HOL-P4-WEAK-STRONG-EXACT-TAIL,\"ready; exact independent full-oscillator precision upgrade, known ED calibration\",Actual P4 weak/strong Holstein full oscillator precision calibration transfer,7813,2,e728755b9836ee8e3da5bfb2d3337a9df5376bef,https://github.com/jjoshua2/open-problems/blob/521a968bb58a3b5c0d7bbeb80bae3be37ca868b7/CERTIFIED_LOWER_BOUNDS.md#L7813",
+        "Holstein/chain_4_P_f1_w0.5_g1,-2834349023521/1000000000000,-2834349023521/1000000000000,-2.834349023521,-2.834349023521,1,HOL-P4-EXACT-OSCILLATOR-TAIL,\"ready; exact independent full-oscillator precision upgrade, known ED calibration\",Actual finite one-electron Holstein P4 full-oscillator precision upgrade,7795,2,e728755b9836ee8e3da5bfb2d3337a9df5376bef,https://github.com/jjoshua2/open-problems/blob/521a968bb58a3b5c0d7bbeb80bae3be37ca868b7/CERTIFIED_LOWER_BOUNDS.md#L7795",
+        "Holstein/chain_4_P_f1_w0.5_g1.09545,-3043101753317/1000000000000,-3043101753317/1000000000000,-3.043101753317,-3.043101753317,1,HOL-P4-WEAK-STRONG-EXACT-TAIL,\"ready; exact independent full-oscillator precision upgrade, known ED calibration\",Actual P4 weak/strong Holstein full oscillator precision calibration transfer,7814,2,e728755b9836ee8e3da5bfb2d3337a9df5376bef,https://github.com/jjoshua2/open-problems/blob/521a968bb58a3b5c0d7bbeb80bae3be37ca868b7/CERTIFIED_LOWER_BOUNDS.md#L7814",
+        "Holstein/chain_6_P_f1_w1_g1,-30893470803/12500000000,-30893470803/12500000000,-2.47147766424,-2.47147766424,1,HOL-P6-FOURIER-ZERO-EXACT-TAIL,\"ready; exact independent full-oscillator precision upgrade, known ED calibration\",Exact finite P6 Holstein full-oscillator precision calibration,7822,2,e728755b9836ee8e3da5bfb2d3337a9df5376bef,https://github.com/jjoshua2/open-problems/blob/521a968bb58a3b5c0d7bbeb80bae3be37ca868b7/CERTIFIED_LOWER_BOUNDS.md#L7822",
+        "Holstein/chain_6_P_f1_w1_g1.41421,-3000756231017/1000000000000,-3000756231017/1000000000000,-3.000756231017,-3.000756231017,1,HOL-P6-FOURIER-ZERO-EXACT-TAIL,\"ready; exact independent full-oscillator precision upgrade, known ED calibration\",Exact finite P6 Holstein full-oscillator precision calibration,7823,2,e728755b9836ee8e3da5bfb2d3337a9df5376bef,https://github.com/jjoshua2/open-problems/blob/521a968bb58a3b5c0d7bbeb80bae3be37ca868b7/CERTIFIED_LOWER_BOUNDS.md#L7823"
+      ]
+    },
+    {
+      "sha": "8c96a1b105123f5f3015bfbc3f95078c872a974a",
+      "rows": []
+    }
+  ],
+  "priorMatches": [
+    {
+      "tag": "P4weak",
+      "peerNormAndH": true
+    },
+    {
+      "tag": "P4g1",
+      "peerNormAndH": true
+    },
+    {
+      "tag": "P4strong",
+      "peerNormAndH": true
+    },
+    {
+      "tag": "P6weak",
+      "peerRayleighExact": true,
+      "authorNormExact": true
+    },
+    {
+      "tag": "P6strong",
+      "peerRayleighExact": true,
+      "authorNormExact": true
+    }
+  ],
+  "prior": {
+    "P4g1-manifest": "8532a4931bf02d4cbeb8ba8fd19cdf14448f8d68",
+    "P4g1index": "cecf1f1940e4cb095b8682918f96a7d143b7c9de",
+    "P4g1rows": "52bcfea31be10acf082481b806633ec69e470e3d",
+    "P4ws-manifest": "6ddf865650589a4c633d88a8fecfb703da67f4ce",
+    "P4wsindex": "58ff63315f053a7ed512380c3fab99bd966358af",
+    "P4wsrows": "ce5de8e88a9da27dc38ecd5ed65d840cd4db6114",
+    "P6-manifest": "0ad9dd5323c70da3d76b0805b9861602105cc20c",
+    "P6index": "1e667bfb9ba0eb5640f928a3be695e2be72277a5",
+    "P6rows": "338db2d19f5cab0de1e3251fea5df0fc4eb4ca36"
+  },
+  "authorRefs": {
+    "README.md": "e25b030ac6fa785cd6f87f10a6525f336d8d9469",
+    "checker.cjs": "972fe9eb1a69185bd2acc714061209b6c5dfe1ed",
+    "proposal.js": "b7726238e0ed4ad790b258d4850f4521f2459bfa",
+    "pole-results.json": "92c44a442b0be733fb3465748bf791172e59d48c",
+    "gap-results.json": "c5eb262e62c93007daa0dc9f94bb45badbe10466",
+    "gap-specs.json": "798f5c0716966424f424691f3c4856ad01152f5a",
+    "newQ-index.json": "5610ebf66ab72866c10db0b6ea2e1f4b45751775",
+    "ground-index.json": "4d0c066515382c6bc98c2168ac091f40972c2408",
+    "M2-control.json": "06a10d1fa6521a31bad1a8cc8fb6795777dcd15b",
+    "proposal-summary.json": "289fe96cb9690aa3d77c61ebfb7df3106a446278"
+  }
+}

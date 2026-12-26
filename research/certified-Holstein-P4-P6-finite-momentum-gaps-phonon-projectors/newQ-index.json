@@ -1,0 +1,80 @@
+[
+  {
+    "tag": "P4weak",
+    "start": 0,
+    "count": 324,
+    "sha": "1b9705d5dab54de8e390d2db9bc4e2d7c1189d68"
+  },
+  {
+    "tag": "P4g1",
+    "start": 0,
+    "count": 3000,
+    "sha": "4039c92c366f20742367540a19ed9eeca633686b"
+  },
+  {
+    "tag": "P4g1",
+    "start": 3000,
+    "count": 3000,
+    "sha": "7cbbd034bee68b791dae724b4af9a807d0b277bb"
+  },
+  {
+    "tag": "P4g1",
+    "start": 6000,
+    "count": 3000,
+    "sha": "20deda5262a4100a75de6064f4cbde822cac1220"
+  },
+  {
+    "tag": "P4g1",
+    "start": 9000,
+    "count": 1625,
+    "sha": "8052755a30930432eede1360e4152ee15ca21019"
+  },
+  {
+    "tag": "P4strong",
+    "start": 0,
+    "count": 3000,
+    "sha": "7f621d25cb093b9386a51ee12948d718af4a3ca3"
+  },
+  {
+    "tag": "P4strong",
+    "start": 3000,
+    "count": 3000,
+    "sha": "5a0eaa583b086a6b60567d9ed703e9ffd7c7af99"
+  },
+  {
+    "tag": "P4strong",
+    "start": 6000,
+    "count": 3000,
+    "sha": "83357dc01accc1e4286d7639c7559bbd79a8d43b"
+  },
+  {
+    "tag": "P4strong",
+    "start": 9000,
+    "count": 1625,
+    "sha": "fe4ed2389880a4821b5fd1f87848f09b457d5815"
+  },
+  {
+    "tag": "P6weak",
+    "start": 0,
+    "count": 324,
+    "sha": "72e59c9eed511a700f236343d34abfc73a756f35"
+  },
+  {
+    "tag": "P6strong",
+    "start": 0,
+    "count": 324,
+    "sha": "7900bb4f9f91f9915d777dde73cec2031ed5f2ef"
+  },
+  {
+    "tag": "P4g1-M2-control",
+    "start": 0,
+    "count": 324,
+    "sha": "935cc3968730ce3aa2c63f150e1b7d997029d3c1"
+  },
+  {
+    "tag": "P4strong-M2-control",
+    "start": 0,
+    "count": 324,
+    "sha": "350c837787b8ae4fe584924b6a0e8dee546989c9"
+  }
+]
