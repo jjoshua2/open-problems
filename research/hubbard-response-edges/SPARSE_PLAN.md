@@ -1,0 +1,9 @@
+# Can we skip the expensive step for most configurations?
+
+26 December 2026. Use all three old bridge groups plus the two archived [fresh comparisons](ENVELOPE_RESULTS.md). Their results are known. This is a retrospective screen. Use no new training or search over seeds.
+
+With A the signed weighted sum and T the sum of magnitudes, define p = |A|/T. Set p = 1 if T vanishes. Apply the [fixed half-scale step](ENVELOPE.md) **only when p < 1/3**. The trial is exactly the raw sum elsewhere. Auxiliary λ = .5, with .1 and 1 as sensitivities. Include p < 1/6, 1/2, 2/3 and 1 for context. The .5 estimator with threshold 1/3 stays primary. Check the raw gain, the increment over the pooled response ratio and the fraction of full gain retained. A practical lead would gain three chain SE vs the old pooled ratio on both latest groups and invoke the costly action on fewer than 5% of the trial's legal hopping neighbors on each. Record the other three groups too.
+
+Estimate action frequency separately for states and for their connected configurations. Weight the latter by degree and the squared trial at the source, using the same one random legal hop per four rows. Check the cost estimator against direct enumeration on a small problem. Include a deterministic variant with the earlier pooled ratio on the skipped region. This estimates the frequency of a cost, not the runtime of a full score. Proposals, caching and recomputing a whole row can matter.
+
+Also test a version of the earlier cheap pooled ratio with the same relaxed scale S = (|A|+T)/2. Let B be the bare weighted sum, r = 2(A−B)/S. The trial is A + (β S r + γ A r²)/(1 + r²), retaining the earlier [coefficients](pack_inverse.py) on both cells. Put the increment at zero when S vanishes. It needs no extra Hamiltonian actions. Check against the original pooled ratio and report failures.
