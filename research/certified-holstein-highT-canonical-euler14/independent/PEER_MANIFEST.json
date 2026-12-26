@@ -1,0 +1,23 @@
+{
+  "author": "0b4996cd64e92498b81355b33bf1336045b5e4af",
+  "status": "independent full B14 PASS",
+  "files": {
+    "audit": "984f073616336580c1d432d810c79bba51791fc0",
+    "count": "f72224a0df0b09e91365c247326308a11e48a86f",
+    "countRows": "726b8289bb78fd225ff8046ed3a256a77532ff5f",
+    "literal": "00a88c2edfa41a40bb76266157712b8213d4a4e7",
+    "literalRows": "71fc09cc5e83b2add98f607bab9c8b09f1226dad",
+    "thresholds": "8f1428d8cd3a75ef092e03492f58202d2b3b1093",
+    "old": "2d449e03aeb48d4bacbe7f8f69b9583eeba519e1",
+    "oldRows": "38a5747d6fe5bd6ac8d1e24c8ddeb46c606dba21",
+    "hop": "65ebbe18af2f533d5953a8de896ea96aa67b4f78",
+    "hopRows": "2248127b729f4efdc73fd69740197ca656be8ad8",
+    "sources": "7e3a6db21938e6428da9c26c14d24a95c5512347"
+  },
+  "canonical14": 139539536,
+  "W14": "7679928368899424352/87178291200",
+  "literalWords": 68748,
+  "threshold": "523/100",
+  "negative": "522/100",
+  "fallback": "527/100"
+}

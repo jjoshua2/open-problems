@@ -1,0 +1,13 @@
+{
+  "scope": "canonical directed multiset lex-min Euler B14, full oscillator canonical/GC charge/pair decay and separate common-charge stiffness T>=523/100",
+  "prior": {
+    "weighted": "da905533b64204e2688944dc87260bb870e01b7d",
+    "archive": "8b0c4021f627488170eae39e22a4c4f7e778af5d"
+  },
+  "files": {
+    "README.md": "e5bb0d9e1ba911e911c7a1d18c00f66c3b64a7d1",
+    "verify.js": "34373fdb276a799c5f7be8d27c730dfbd934c086",
+    "rows.json": "16de3101c60a6bcaa3c5d6b640ae2f1b33a42f5c",
+    "sources.json": "5245177e782e13be37240199f2f5593434fe1dc9"
+  }
+}
