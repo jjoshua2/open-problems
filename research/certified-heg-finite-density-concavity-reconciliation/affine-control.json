@@ -1,0 +1,175 @@
+{
+  "groups": 40,
+  "instances": 152,
+  "result": [
+    {
+      "id": "J1J2/square_100_P_0.44",
+      "old": "-103966963169/200000000000",
+      "new": "-2599174079221/5000000000000",
+      "gain": "1/1250000000000",
+      "gainFloat": 8e-13,
+      "raw": "-2599174079221/12500000000",
+      "donors": [
+        "J1J2/square_100_P_0.4",
+        "J1J2/square_100_P_0.45"
+      ],
+      "previousLine": "J1J2/square_100_P_0.44,-103966963169/200000000000,-103966963169/500000000,-0.519834815845,-207.933926338,400,SOS-W-STRICT70,\"ready, fully strict RPC/chord; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6629,5,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6629"
+    },
+    {
+      "id": "J1J2/square_100_P_0.46",
+      "old": "-2574414291/5000000000",
+      "new": "-643603572749/1250000000000",
+      "gain": "1/1250000000000",
+      "gainFloat": 8e-13,
+      "raw": "-643603572749/3125000000",
+      "donors": [
+        "J1J2/square_100_P_0.45",
+        "J1J2/square_100_P_0.5"
+      ],
+      "previousLine": "J1J2/square_100_P_0.46,-2574414291/5000000000,-2574414291/12500000,-0.5148828582,-205.95314328,400,SOS-W-STRICT70,\"ready, fully strict RPC/chord; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6631,5,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6631"
+    },
+    {
+      "id": "J1J2/square_144_P_0.46",
+      "old": "-2574414291/5000000000",
+      "new": "-643603572749/1250000000000",
+      "gain": "1/1250000000000",
+      "gainFloat": 8e-13,
+      "raw": "-5792432154741/19531250000",
+      "donors": [
+        "J1J2/square_144_P_0.45",
+        "J1J2/square_144_P_0.5"
+      ],
+      "previousLine": "J1J2/square_144_P_0.46,-2574414291/5000000000,-23169728619/78125000,-0.5148828582,-296.5725263232,576,SOS-W-STRICT70,\"ready, fully strict RPC/chord; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6639,6,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6639"
+    },
+    {
+      "id": "J1J2/square_196_P_0.44",
+      "old": "-103966963169/200000000000",
+      "new": "-2599174079221/5000000000000",
+      "gain": "1/1250000000000",
+      "gainFloat": 8e-13,
+      "raw": "-127359529881829/312500000000",
+      "donors": [
+        "J1J2/square_196_P_0.4",
+        "J1J2/square_196_P_0.45"
+      ],
+      "previousLine": "J1J2/square_196_P_0.44,-103966963169/200000000000,-5094381195281/12500000000,-0.519834815845,-407.55049562248,784,SOS-W-STRICT70,\"ready, fully strict RPC/chord; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6643,5,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6643"
+    },
+    {
+      "id": "J1J2/square_196_P_0.46",
+      "old": "-2574414291/5000000000",
+      "new": "-643603572749/1250000000000",
+      "gain": "1/1250000000000",
+      "gainFloat": 8e-13,
+      "raw": "-31536575064701/78125000000",
+      "donors": [
+        "J1J2/square_196_P_0.45",
+        "J1J2/square_196_P_0.5"
+      ],
+      "previousLine": "J1J2/square_196_P_0.46,-2574414291/5000000000,-126146300259/312500000,-0.5148828582,-403.6681608288,784,SOS-W-STRICT70,\"ready, fully strict RPC/chord; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6645,5,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6645"
+    },
+    {
+      "id": "J1J2/square_256_P_0.46",
+      "old": "-2574414291/5000000000",
+      "new": "-643603572749/1250000000000",
+      "gain": "1/1250000000000",
+      "gainFloat": 8e-13,
+      "raw": "-643603572749/1220703125",
+      "donors": [
+        "J1J2/square_256_P_0.45",
+        "J1J2/square_256_P_0.5"
+      ],
+      "previousLine": "J1J2/square_256_P_0.46,-2574414291/5000000000,-5148828582/9765625,-0.5148828582,-527.2400467968,1024,SOS-W-STRICT70,\"ready, fully strict RPC/chord; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6650,5,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6650"
+    },
+    {
+      "id": "J1J2/square_324_P_0.44",
+      "old": "-103966963169/200000000000",
+      "new": "-2599174079221/5000000000000",
+      "gain": "1/1250000000000",
+      "gainFloat": 8e-13,
+      "raw": "-210533100416901/312500000000",
+      "donors": [
+        "J1J2/square_324_P_0.4",
+        "J1J2/square_324_P_0.45"
+      ],
+      "previousLine": "J1J2/square_324_P_0.44,-103966963169/200000000000,-8421324016689/12500000000,-0.519834815845,-673.70592133512,1296,SOS-W-STRICT70,\"ready, fully strict RPC/chord; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6654,5,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6654"
+    },
+    {
+      "id": "J1J2/square_324_P_0.46",
+      "old": "-2574414291/5000000000",
+      "new": "-643603572749/1250000000000",
+      "gain": "1/1250000000000",
+      "gainFloat": 8e-13,
+      "raw": "-52131889392669/78125000000",
+      "donors": [
+        "J1J2/square_324_P_0.45",
+        "J1J2/square_324_P_0.5"
+      ],
+      "previousLine": "J1J2/square_324_P_0.46,-2574414291/5000000000,-208527557571/312500000,-0.5148828582,-667.2881842272,1296,SOS-W-STRICT70,\"ready, fully strict RPC/chord; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6656,5,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6656"
+    },
+    {
+      "id": "J1J2/square_100_P_0.48",
+      "old": "-12759842727/25000000000",
+      "new": "-1275984272699/2500000000000",
+      "gain": "1/2500000000000",
+      "gainFloat": 4e-13,
+      "raw": "-1275984272699/6250000000",
+      "donors": [
+        "J1J2/square_100_P_0.45",
+        "J1J2/square_100_P_0.5"
+      ],
+      "previousLine": "J1J2/square_100_P_0.48,-12759842727/25000000000,-12759842727/62500000,-0.51039370908,-204.157483632,400,SOS-W-STRICT70,\"ready, fully strict RPC/chord; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6632,5,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6632"
+    },
+    {
+      "id": "J1J2/square_144_P_0.48",
+      "old": "-12759842727/25000000000",
+      "new": "-1275984272699/2500000000000",
+      "gain": "1/2500000000000",
+      "gainFloat": 4e-13,
+      "raw": "-11483858454291/39062500000",
+      "donors": [
+        "J1J2/square_144_P_0.45",
+        "J1J2/square_144_P_0.5"
+      ],
+      "previousLine": "J1J2/square_144_P_0.48,-12759842727/25000000000,-114838584543/390625000,-0.51039370908,-293.98677643008,576,SOS-W-STRICT70,\"ready, fully strict RPC/chord; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6640,6,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6640"
+    },
+    {
+      "id": "J1J2/square_196_P_0.48",
+      "old": "-12759842727/25000000000",
+      "new": "-1275984272699/2500000000000",
+      "gain": "1/2500000000000",
+      "gainFloat": 4e-13,
+      "raw": "-62523229362251/156250000000",
+      "donors": [
+        "J1J2/square_196_P_0.45",
+        "J1J2/square_196_P_0.5"
+      ],
+      "previousLine": "J1J2/square_196_P_0.48,-12759842727/25000000000,-625232293623/1562500000,-0.51039370908,-400.14866791872,784,SOS-W-STRICT70,\"ready, fully strict RPC/chord; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6646,5,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6646"
+    },
+    {
+      "id": "J1J2/square_256_P_0.48",
+      "old": "-12759842727/25000000000",
+      "new": "-1275984272699/2500000000000",
+      "gain": "1/2500000000000",
+      "gainFloat": 4e-13,
+      "raw": "-1275984272699/2441406250",
+      "donors": [
+        "J1J2/square_256_P_0.45",
+        "J1J2/square_256_P_0.5"
+      ],
+      "previousLine": "J1J2/square_256_P_0.48,-12759842727/25000000000,-25519685454/48828125,-0.51039370908,-522.64315809792,1024,SOS-W-STRICT70,\"ready, fully strict RPC/chord; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6651,5,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6651"
+    },
+    {
+      "id": "J1J2/square_324_P_0.48",
+      "old": "-12759842727/25000000000",
+      "new": "-1275984272699/2500000000000",
+      "gain": "1/2500000000000",
+      "gainFloat": 4e-13,
+      "raw": "-103354726088619/156250000000",
+      "donors": [
+        "J1J2/square_324_P_0.45",
+        "J1J2/square_324_P_0.5"
+      ],
+      "previousLine": "J1J2/square_324_P_0.48,-12759842727/25000000000,-1033547260887/1562500000,-0.51039370908,-661.4702469676801,1296,SOS-W-STRICT70,\"ready, fully strict RPC/chord; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6657,5,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6657"
+    }
+  ]
+}

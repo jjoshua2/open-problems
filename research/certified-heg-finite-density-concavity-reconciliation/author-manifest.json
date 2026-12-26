@@ -1,0 +1,20 @@
+{
+  "status": "author exact finite HEG chord reconciliation, independent pending",
+  "files": {
+    "README.md": "d708c6bb04e08f7788efdea44387c0e3cc3977f4",
+    "verify.js": "49cc7331495314e1dca916700be20a33274860b8",
+    "all-screen.json": "5aa8cdbef1dec2281ee8f15a63a3140781f19c10",
+    "qualified-rows.json": "49942b2d9e77b5bc1342ee661548ddd423400b9d",
+    "source-readback.json": "db725f3f18648175d4488227a72a3df5c505241f",
+    "active-HEG-rows.csv": "1b7fd13f24330ab76c1e49c59ffcbee2f435f8f4",
+    "affine-control.json": "24dc2cd2a97fd8486a43cb91cb8069de4e4cc834"
+  },
+  "counts": {
+    "screen": 322,
+    "groups": 53,
+    "strict": 47,
+    "material": 18,
+    "subthreshold": 29,
+    "sourceMatches": 45
+  }
+}

@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "HEG3D/fcc_178_P_89_89_2",
+    "pin": "34cb8b358b1dd8b063de6ca83c1f430046cd250e",
+    "live": "34cb8b358b1dd8b063de6ca83c1f430046cd250e",
+    "match": true,
+    "model": "HEG3D",
+    "N": 178,
+    "lattice": "fcc",
+    "boundary": "P",
+    "params": {
+      "N_up": 89,
+      "N_dn": 89,
+      "rs": 2,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": 1.58776,
+        "sigma": 0.00356,
+        "method": "FN-DMC",
+        "bound_type": "projected"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/fcc_226_P_113_113_2",
+    "pin": "a6aa74717c765c4e95be447b3303d0f04fd50457",
+    "live": "a6aa74717c765c4e95be447b3303d0f04fd50457",
+    "match": true,
+    "model": "HEG3D",
+    "N": 226,
+    "lattice": "fcc",
+    "boundary": "P",
+    "params": {
+      "N_up": 113,
+      "N_dn": 113,
+      "rs": 2,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": 0.45652,
+        "sigma": 0.00452,
+        "method": "FN-DMC",
+        "bound_type": "projected"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/fcc_178_P_89_89_30",
+    "pin": "37a5647e43457f90033f198557d313978ea85b85",
+    "live": "37a5647e43457f90033f198557d313978ea85b85",
+    "match": true,
+    "model": "HEG3D",
+    "N": 178,
+    "lattice": "fcc",
+    "boundary": "P",
+    "params": {
+      "N_up": 89,
+      "N_dn": 89,
+      "rs": 30,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -4.0310058,
+        "sigma": 0.0000178,
+        "method": "FN-DMC",
+        "bound_type": "projected"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/fcc_226_P_113_113_30",
+    "pin": "03328c0f08dd9400efc3c36e73c740cff0977bc0",
+    "live": "03328c0f08dd9400efc3c36e73c740cff0977bc0",
+    "match": true,
+    "model": "HEG3D",
+    "N": 226,
+    "lattice": "fcc",
+    "boundary": "P",
+    "params": {
+      "N_up": 113,
+      "N_dn": 113,
+      "rs": 30,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -5.1156908,
+        "sigma": 0.0000226,
+        "method": "FN-DMC",
+        "bound_type": "projected"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/fcc_178_P_89_89_50",
+    "pin": "72734ff6f99e18ccab07fc188671004357b51904",
+    "live": "72734ff6f99e18ccab07fc188671004357b51904",
+    "match": true,
+    "model": "HEG3D",
+    "N": 178,
+    "lattice": "fcc",
+    "boundary": "P",
+    "params": {
+      "N_up": 89,
+      "N_dn": 89,
+      "rs": 50,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -2.5664752,
+        "sigma": 0.0000178,
+        "method": "FN-DMC",
+        "bound_type": "projected"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/fcc_226_P_113_113_50",
+    "pin": "4cfe63b888da2fd0019cf9f4c8d0f38fbe913b9d",
+    "live": "4cfe63b888da2fd0019cf9f4c8d0f38fbe913b9d",
+    "match": true,
+    "model": "HEG3D",
+    "N": 226,
+    "lattice": "fcc",
+    "boundary": "P",
+    "params": {
+      "N_up": 113,
+      "N_dn": 113,
+      "rs": 50,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -3.2578126,
+        "sigma": 0.0000452,
+        "method": "FN-DMC",
+        "bound_type": "projected"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/rect-3x3x2_36_P_18_18_50",
+    "pin": "7bbf7eb082c989bbe3faf1395779d528ce9e0bbd",
+    "live": "7bbf7eb082c989bbe3faf1395779d528ce9e0bbd",
+    "match": true,
+    "model": "HEG3D",
+    "N": 36,
+    "lattice": "rect-3x3x2",
+    "boundary": "P",
+    "params": {
+      "N_up": 18,
+      "N_dn": 18,
+      "rs": 50,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -0.521926099999,
+        "sigma": 8e-7,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_21_P_21_0_10",
+    "pin": "c0b819bab186012f41db4544407cef416c7968a5",
+    "live": "c0b819bab186012f41db4544407cef416c7968a5",
+    "match": true,
+    "model": "HEG2D",
+    "N": 21,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "N_up": 21,
+      "N_dn": 0,
+      "rs": 10,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -1.7931417,
+        "sigma": 0.0000141855,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/rect-3x3x2_36_P_18_18_30",
+    "pin": "7eeb5abb05eef6be9d2a35c31851fc9a98885247",
+    "live": "7eeb5abb05eef6be9d2a35c31851fc9a98885247",
+    "match": true,
+    "model": "HEG3D",
+    "N": 36,
+    "lattice": "rect-3x3x2",
+    "boundary": "P",
+    "params": {
+      "N_up": 18,
+      "N_dn": 18,
+      "rs": 30,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -0.818119599998,
+        "sigma": 7e-7,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/rect-3x3x2_36_P_18_18_10",
+    "pin": "949b834b26d31b0a19edad92c56fa493123f5d2b",
+    "live": "949b834b26d31b0a19edad92c56fa493123f5d2b",
+    "match": true,
+    "model": "HEG3D",
+    "N": 36,
+    "lattice": "rect-3x3x2",
+    "boundary": "P",
+    "params": {
+      "N_up": 18,
+      "N_dn": 18,
+      "rs": 10,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -1.934627,
+        "sigma": 0.000004,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_5",
+    "pin": "8a60cc9799d449f9104ab12afebfcaa05992c4a1",
+    "live": "8a60cc9799d449f9104ab12afebfcaa05992c4a1",
+    "match": true,
+    "model": "HEG2D",
+    "N": 37,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "N_up": 37,
+      "N_dn": 0,
+      "rs": 5,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -5.31801,
+        "sigma": 0.00148,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_10",
+    "pin": "846c6d7975fc1f655d0d3129c19fa4735a189137",
+    "live": "846c6d7975fc1f655d0d3129c19fa4735a189137",
+    "match": true,
+    "model": "HEG2D",
+    "N": 37,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "N_up": 37,
+      "N_dn": 0,
+      "rs": 10,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -3.13172477,
+        "sigma": 0.0000640544,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_21_P_21_0_75",
+    "pin": "2e73620774399928593a314d22090d876ea34ac2",
+    "live": "2e73620774399928593a314d22090d876ea34ac2",
+    "match": true,
+    "model": "HEG2D",
+    "N": 21,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "N_up": 21,
+      "N_dn": 0,
+      "rs": 75,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -0.282597,
+        "sigma": 0.000021,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_21_P_21_0_5",
+    "pin": "e0892e0c138568cdaad74f50bff69ce03410605a",
+    "live": "e0892e0c138568cdaad74f50bff69ce03410605a",
+    "match": true,
+    "model": "HEG2D",
+    "N": 21,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "N_up": 21,
+      "N_dn": 0,
+      "rs": 5,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -3.07356588,
+        "sigma": 0.000019677,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_75",
+    "pin": "0812406ecb020d5fc380fe3a221929808ce10027",
+    "live": "0812406ecb020d5fc380fe3a221929808ce10027",
+    "match": true,
+    "model": "HEG2D",
+    "N": 37,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "N_up": 37,
+      "N_dn": 0,
+      "rs": 75,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -0.497206,
+        "sigma": 0.0000185,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_21_P_21_0_30",
+    "pin": "e171f65ba8cbd8f3bcfd555db3f056b62b75e9cd",
+    "live": "e171f65ba8cbd8f3bcfd555db3f056b62b75e9cd",
+    "match": true,
+    "model": "HEG2D",
+    "N": 21,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "N_up": 21,
+      "N_dn": 0,
+      "rs": 30,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -0.67235973,
+        "sigma": 0.0000057036,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/sc_27_P_27_0_10",
+    "pin": "ca02be7ed0fb6a336d2f8aec53fdffbdb05e222a",
+    "live": "ca02be7ed0fb6a336d2f8aec53fdffbdb05e222a",
+    "match": true,
+    "model": "HEG3D",
+    "N": 27,
+    "lattice": "sc",
+    "boundary": "P",
+    "params": {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 10,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -1.4202405,
+        "sigma": 0.0000054,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_40",
+    "pin": "9cead4a4c9856dde010a85c0a688e1ae35d4c0a5",
+    "live": "9cead4a4c9856dde010a85c0a688e1ae35d4c0a5",
+    "match": true,
+    "model": "HEG3D",
+    "N": 14,
+    "lattice": "sc",
+    "boundary": "P",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 40,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -0.346224501032,
+        "sigma": null,
+        "method": "rxmCCD",
+        "bound_type": "approximate"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/sc_27_P_27_0_50",
+    "pin": "9ee692db78d340f947e2e51221f5361b25061c29",
+    "live": "9ee692db78d340f947e2e51221f5361b25061c29",
+    "match": true,
+    "model": "HEG3D",
+    "N": 27,
+    "lattice": "sc",
+    "boundary": "P",
+    "params": {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 50,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -0.39365352,
+        "sigma": 0.00000135,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/sc_27_P_27_0_90",
+    "pin": "598eadaef5649f882819513a1e46e38da5023363",
+    "live": "598eadaef5649f882819513a1e46e38da5023363",
+    "match": true,
+    "model": "HEG3D",
+    "N": 27,
+    "lattice": "sc",
+    "boundary": "P",
+    "params": {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 90,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -0.23035212,
+        "sigma": 5.4e-7,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/sc_19_P_19_0_50",
+    "pin": "90cdf9c1d51fe7cb230a8984a3d37d2289051c09",
+    "live": "90cdf9c1d51fe7cb230a8984a3d37d2289051c09",
+    "match": true,
+    "model": "HEG3D",
+    "N": 19,
+    "lattice": "sc",
+    "boundary": "P",
+    "params": {
+      "N_up": 19,
+      "N_dn": 0,
+      "rs": 50,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -0.276814705,
+        "sigma": 7.6e-7,
+        "method": "FN-DMC",
+        "bound_type": "projected"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/sc_19_P_19_0_10",
+    "pin": "e5cb03e5a86b0711f47a2f814f34ac69ef8e866f",
+    "live": "e5cb03e5a86b0711f47a2f814f34ac69ef8e866f",
+    "match": true,
+    "model": "HEG3D",
+    "N": 19,
+    "lattice": "sc",
+    "boundary": "P",
+    "params": {
+      "N_up": 19,
+      "N_dn": 0,
+      "rs": 10,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -1.0044388,
+        "sigma": 0.0000057,
+        "method": "FN-DMC",
+        "bound_type": "projected"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_15",
+    "pin": "d52eb28037dfaa97871c89b7ea519378614b102e",
+    "live": "d52eb28037dfaa97871c89b7ea519378614b102e",
+    "match": true,
+    "model": "HEG3D",
+    "N": 14,
+    "lattice": "sc",
+    "boundary": "P",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 15,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -0.812340946787,
+        "sigma": null,
+        "method": "rxmCCD",
+        "bound_type": "approximate"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_60",
+    "pin": "a545e9611590d6f168dd75080fc6ed093246303c",
+    "live": "a545e9611590d6f168dd75080fc6ed093246303c",
+    "match": true,
+    "model": "HEG3D",
+    "N": 14,
+    "lattice": "sc",
+    "boundary": "P",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 60,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -0.237662553486,
+        "sigma": null,
+        "method": "rxmCCD",
+        "bound_type": "approximate"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/sc_19_P_19_0_100",
+    "pin": "43947a2f64ba67e9b1e8cfd82860c302c8b2bc9a",
+    "live": "43947a2f64ba67e9b1e8cfd82860c302c8b2bc9a",
+    "match": true,
+    "model": "HEG3D",
+    "N": 19,
+    "lattice": "sc",
+    "boundary": "P",
+    "params": {
+      "N_up": 19,
+      "N_dn": 0,
+      "rs": 100,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -0.146707075,
+        "sigma": 1.9e-7,
+        "method": "FN-DMC",
+        "bound_type": "projected"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_69_P_69_0_30",
+    "pin": "438cc305a88d3a13eb5ee4880f9d8ef60183b429",
+    "live": "438cc305a88d3a13eb5ee4880f9d8ef60183b429",
+    "match": true,
+    "model": "HEG2D",
+    "N": 69,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "N_up": 69,
+      "N_dn": 0,
+      "rs": 30,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -2.1978225,
+        "sigma": 0.000276,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_57_P_57_0_5",
+    "pin": "2516d11a02f4a708310bb7fa6db8ea172d1b7b3a",
+    "live": "2516d11a02f4a708310bb7fa6db8ea172d1b7b3a",
+    "match": true,
+    "model": "HEG2D",
+    "N": 57,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "N_up": 57,
+      "N_dn": 0,
+      "rs": 5,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -8.145585,
+        "sigma": 0.002565,
+        "method": "FN-GFMC",
+        "bound_type": "projected"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_57_P_57_0_30",
+    "pin": "b5ec35b94edee82900359e027f3f07c4929e0f89",
+    "live": "b5ec35b94edee82900359e027f3f07c4929e0f89",
+    "match": true,
+    "model": "HEG2D",
+    "N": 57,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "N_up": 57,
+      "N_dn": 0,
+      "rs": 30,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -1.819041,
+        "sigma": 0.000228,
+        "method": "FN-GFMC",
+        "bound_type": "projected"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_57_P_57_0_75",
+    "pin": "7d5fe1868fdccbcaa5e6d8823417a089b5caa123",
+    "live": "7d5fe1868fdccbcaa5e6d8823417a089b5caa123",
+    "match": true,
+    "model": "HEG2D",
+    "N": 57,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "N_up": 57,
+      "N_dn": 0,
+      "rs": 75,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -0.7679895,
+        "sigma": 0.0000855,
+        "method": "FN-GFMC",
+        "bound_type": "projected"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_30",
+    "pin": "af035f609a1613291b43ca79b39ba9c48f7b160a",
+    "live": "af035f609a1613291b43ca79b39ba9c48f7b160a",
+    "match": true,
+    "model": "HEG2D",
+    "N": 37,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "N_up": 37,
+      "N_dn": 0,
+      "rs": 30,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -1.18064965,
+        "sigma": 0.0000115181,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_69_P_69_0_5",
+    "pin": "99e9ee3b600ada69b8403580706ac3f3d6270f4a",
+    "live": "99e9ee3b600ada69b8403580706ac3f3d6270f4a",
+    "match": true,
+    "model": "HEG2D",
+    "N": 69,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "N_up": 69,
+      "N_dn": 0,
+      "rs": 5,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -9.8739,
+        "sigma": 0.00345,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_113_P_113_0_75",
+    "pin": "9be9f0a297620e530b201967f73dcdaa361c55e9",
+    "live": "9be9f0a297620e530b201967f73dcdaa361c55e9",
+    "match": true,
+    "model": "HEG2D",
+    "N": 113,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "N_up": 113,
+      "N_dn": 0,
+      "rs": 75,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -1.5169685,
+        "sigma": 0.0000565,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_113_P_113_0_30",
+    "pin": "480cb38c8b3cb51d5fb96882e2de7b18bd924260",
+    "live": "480cb38c8b3cb51d5fb96882e2de7b18bd924260",
+    "match": true,
+    "model": "HEG2D",
+    "N": 113,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "N_up": 113,
+      "N_dn": 0,
+      "rs": 30,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -3.5958295,
+        "sigma": 0.000339,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_113_P_113_0_5",
+    "pin": "e652171ac5e58996c76e9c62cd25c2030bb41b1e",
+    "live": "e652171ac5e58996c76e9c62cd25c2030bb41b1e",
+    "match": true,
+    "model": "HEG2D",
+    "N": 113,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "N_up": 113,
+      "N_dn": 0,
+      "rs": 5,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -16.06295,
+        "sigma": 0.00565,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_69_P_69_0_75",
+    "pin": "3715b2a29f564f25990e04e3099c97ce6fea2b9a",
+    "live": "3715b2a29f564f25990e04e3099c97ce6fea2b9a",
+    "match": true,
+    "model": "HEG2D",
+    "N": 69,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "N_up": 69,
+      "N_dn": 0,
+      "rs": 75,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -0.9267045,
+        "sigma": 0.0000345,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/bcc_27_P_27_0_50",
+    "pin": "caae769843d94f15e6e85e8df302a01d2a56acd3",
+    "live": "caae769843d94f15e6e85e8df302a01d2a56acd3",
+    "match": true,
+    "model": "HEG3D",
+    "N": 27,
+    "lattice": "bcc",
+    "boundary": "P",
+    "params": {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 50,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -0.3912786,
+        "sigma": 0.0000027,
+        "method": "FN-DMC",
+        "bound_type": "projected"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/bcc_27_P_27_0_10",
+    "pin": "457c21bf746286b50476399e64c1625df17103aa",
+    "live": "457c21bf746286b50476399e64c1625df17103aa",
+    "match": true,
+    "model": "HEG3D",
+    "N": 27,
+    "lattice": "bcc",
+    "boundary": "P",
+    "params": {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 10,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -1.3590423,
+        "sigma": 0.0000216,
+        "method": "FN-DMC",
+        "bound_type": "projected"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/bcc_27_P_27_0_90",
+    "pin": "b9d6ee0953a61081a295520c81f186fbb6351c40",
+    "live": "b9d6ee0953a61081a295520c81f186fbb6351c40",
+    "match": true,
+    "model": "HEG3D",
+    "N": 27,
+    "lattice": "bcc",
+    "boundary": "P",
+    "params": {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 90,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -0.2298699,
+        "sigma": 0.0000054,
+        "method": "FN-DMC",
+        "bound_type": "projected"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_8",
+    "pin": "394924eb6d173f11720949183c92c907495f2e4a",
+    "live": "394924eb6d173f11720949183c92c907495f2e4a",
+    "match": true,
+    "model": "HEG3D",
+    "N": 14,
+    "lattice": "sc",
+    "boundary": "P",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 8,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -1.28896275331,
+        "sigma": null,
+        "method": "rxmCCD",
+        "bound_type": "approximate"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_10",
+    "pin": "3cd945a40fd84e3130b3f025b15f6fd1fc591a5b",
+    "live": "3cd945a40fd84e3130b3f025b15f6fd1fc591a5b",
+    "match": true,
+    "model": "HEG3D",
+    "N": 14,
+    "lattice": "sc",
+    "boundary": "P",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 10,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -1.10820215302,
+        "sigma": null,
+        "method": "rxmCCD",
+        "bound_type": "approximate"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_21_P_21_0_20",
+    "pin": "3b04de197421622938517036805d27ec952b66fe",
+    "live": "3b04de197421622938517036805d27ec952b66fe",
+    "match": true,
+    "model": "HEG2D",
+    "N": 21,
+    "lattice": "square",
+    "boundary": "P",
+    "params": {
+      "N_up": 21,
+      "N_dn": 0,
+      "rs": 20,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -0.97558419,
+        "sigma": 0.0000066759,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/sc_7_P_7_0_10",
+    "pin": "69bda748296291f7f710169c38b860875aa3b747",
+    "live": "69bda748296291f7f710169c38b860875aa3b747",
+    "match": true,
+    "model": "HEG3D",
+    "N": 7,
+    "lattice": "sc",
+    "boundary": "P",
+    "params": {
+      "N_up": 7,
+      "N_dn": 0,
+      "rs": 10,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -0.3720052,
+        "sigma": 0.00000175,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/sc_7_P_7_0_20",
+    "pin": "dc50536ff5aca59c6961b3b395c8a0a0078214eb",
+    "live": "dc50536ff5aca59c6961b3b395c8a0a0078214eb",
+    "match": true,
+    "model": "HEG3D",
+    "N": 7,
+    "lattice": "sc",
+    "boundary": "P",
+    "params": {
+      "N_up": 7,
+      "N_dn": 0,
+      "rs": 20,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -0.22588265,
+        "sigma": 0.00000105,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_50",
+    "pin": "62767b7b1bedfeebbf6ffcbe9d4ff1f901f35cb1",
+    "live": "62767b7b1bedfeebbf6ffcbe9d4ff1f901f35cb1",
+    "match": true,
+    "model": "HEG3D",
+    "N": 14,
+    "lattice": "sc",
+    "boundary": "P",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 50,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -0.281748878841,
+        "sigma": null,
+        "method": "rxmCCD",
+        "bound_type": "approximate"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/sc_7_P_7_0_100",
+    "pin": "246e4c716feebe69a5b08edef585c42cc8855f79",
+    "live": "246e4c716feebe69a5b08edef585c42cc8855f79",
+    "match": true,
+    "model": "HEG3D",
+    "N": 7,
+    "lattice": "sc",
+    "boundary": "P",
+    "params": {
+      "N_up": 7,
+      "N_dn": 0,
+      "rs": 100,
+      "twist": "Gamma"
+    },
+    "nominal": [
+      {
+        "e": -0.054225815,
+        "sigma": 7e-8,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  }
+]

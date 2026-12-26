@@ -1,0 +1,10 @@
+{
+  "author": "42de97e0f5d3b294592b322d3e3576ac78443cb3",
+  "status": "Independent exact PASS: 18 qualified, 29 screen only",
+  "files": {
+    "audit": "e1014b443fc98a1347b22c9c1385ee199373828a",
+    "alternate": "ff9a4f018210973b984b71deece2d2de3eadae72",
+    "rows": "15842c01605c1f651397e74a9d2b4a3d54a2ff64",
+    "source": "c511a42874f215f9fcf04b7a59037e188dedacef"
+  }
+}

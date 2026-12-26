@@ -1,0 +1,617 @@
+{
+  "groups": 53,
+  "instances": 322,
+  "result": [
+    {
+      "id": "HEG3D/fcc_178_P_89_89_30",
+      "old": "-2670089/100000000",
+      "new": "-14369389/540000000",
+      "gain": "122729/1350000000",
+      "gainFloat": 0.00009091037037037037,
+      "raw": "-1278875621/270000000",
+      "donors": [
+        "HEG3D/fcc_178_P_89_89_2",
+        "HEG3D/fcc_178_P_89_89_50"
+      ],
+      "previousLine": "HEG3D/fcc_178_P_89_89_30,-2670089/100000000,-237637921/50000000,-0.02670089,-4.75275842,178,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6256,3,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6256"
+    },
+    {
+      "id": "HEG3D/fcc_226_P_113_113_30",
+      "old": "-2670421/100000000",
+      "new": "-28743013/1080000000",
+      "gain": "487669/5400000000",
+      "gainFloat": 0.00009030907407407407,
+      "raw": "-3247960469/540000000",
+      "donors": [
+        "HEG3D/fcc_226_P_113_113_2",
+        "HEG3D/fcc_226_P_113_113_50"
+      ],
+      "previousLine": "HEG3D/fcc_226_P_113_113_30,-2670421/100000000,-301757573/50000000,-0.02670421,-6.03515146,226,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6286,3,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6286"
+    },
+    {
+      "id": "HEG3D/rect-3x3x2_36_P_18_18_30",
+      "old": "-2679067/100000000",
+      "new": "-4326137/162000000",
+      "gain": "697577/8100000000",
+      "gainFloat": 0.00008612061728395062,
+      "raw": "-4326137/4500000",
+      "donors": [
+        "HEG3D/rect-3x3x2_36_P_18_18_10",
+        "HEG3D/rect-3x3x2_36_P_18_18_50"
+      ],
+      "previousLine": "HEG3D/rect-3x3x2_36_P_18_18_30,-2679067/100000000,-24111603/25000000,-0.02679067,-0.96446412,36,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6311,3,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6311"
+    },
+    {
+      "id": "HEG2D/square_21_P_21_0_10",
+      "old": "-2389/25000",
+      "new": "-2673481/28000000",
+      "gain": "2199/28000000",
+      "gainFloat": 0.00007853571428571428,
+      "raw": "-8020443/4000000",
+      "donors": [
+        "HEG2D/square_21_P_21_0_5",
+        "HEG2D/square_21_P_21_0_75"
+      ],
+      "previousLine": "HEG2D/square_21_P_21_0_10,-2389/25000,-50169/25000,-0.09556000000000001,-2.00676,21,HEG2D-OPT-CHARGE-SQ-REMAIN,ready; exact paired norm and independent replay,Dec 24: completed optimized planar positive charge-mixture sweep,2055,4,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L2055"
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_10",
+      "old": "-19123/200000",
+      "new": "-267521/2800000",
+      "gain": "201/2800000",
+      "gainFloat": 0.00007178571428571428,
+      "raw": "-9898277/2800000",
+      "donors": [
+        "HEG2D/square_37_P_37_0_5",
+        "HEG2D/square_37_P_37_0_75"
+      ],
+      "previousLine": "HEG2D/square_37_P_37_0_10,-19123/200000,-707551/200000,-0.09561500000000001,-3.537755,37,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2023,4,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L2023"
+    },
+    {
+      "id": "HEG2D/square_21_P_21_0_30",
+      "old": "-345477/10000000",
+      "new": "-965357/28000000",
+      "gain": "9893/140000000",
+      "gainFloat": 0.00007066428571428571,
+      "raw": "-2896071/4000000",
+      "donors": [
+        "HEG2D/square_21_P_21_0_5",
+        "HEG2D/square_21_P_21_0_75"
+      ],
+      "previousLine": "HEG2D/square_21_P_21_0_30,-345477/10000000,-7255017/10000000,-0.0345477,-0.7255017,21,HEG2D-ZPF-SELF-REFINE15,\"ready, new compensation theorem and strict finite witness; independently verified\",HEG2D-ZPF-SELF-REFINE15: genuinely improved compensation theorem,6447,7,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6447"
+    },
+    {
+      "id": "HEG3D/sc_27_P_27_0_50",
+      "old": "-819717/50000000",
+      "new": "-20410759/1250000000",
+      "gain": "41083/625000000",
+      "gainFloat": 0.0000657328,
+      "raw": "-551090493/1250000000",
+      "donors": [
+        "HEG3D/sc_27_P_27_0_10",
+        "HEG3D/sc_27_P_27_0_90"
+      ],
+      "previousLine": "HEG3D/sc_27_P_27_0_50,-819717/50000000,-22132359/50000000,-0.01639434,-0.44264718,27,HEG3D-ZPF-STRICT-RS60,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-RS60: independently re-certified dilute electron gas,6192,8,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6192"
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_40",
+      "old": "-2042181/100000000",
+      "new": "-1323511/65000000",
+      "gain": "78133/1300000000",
+      "gainFloat": 0.00006010230769230769,
+      "raw": "-9264577/32500000",
+      "donors": [
+        "HEG3D/sc_14_P_7_7_15",
+        "HEG3D/sc_14_P_7_7_60"
+      ],
+      "previousLine": "HEG3D/sc_14_P_7_7_40,-2042181/100000000,-14295267/50000000,-0.02042181,-0.28590534,14,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6325,8,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6325"
+    },
+    {
+      "id": "HEG3D/sc_19_P_19_0_50",
+      "old": "-410513/25000000",
+      "new": "-1840567/112500000",
+      "gain": "13483/225000000",
+      "gainFloat": 0.00005992444444444445,
+      "raw": "-34970773/112500000",
+      "donors": [
+        "HEG3D/sc_19_P_19_0_10",
+        "HEG3D/sc_19_P_19_0_100"
+      ],
+      "previousLine": "HEG3D/sc_19_P_19_0_50,-410513/25000000,-7799747/25000000,-0.01642052,-0.31198988,19,HEG3D-ZPF-STRICT-RS60,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-RS60: independently re-certified dilute electron gas,6191,3,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6191"
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_30",
+      "old": "-345377/10000000",
+      "new": "-96549/2800000",
+      "gain": "1957/35000000",
+      "gainFloat": 0.00005591428571428571,
+      "raw": "-3572313/2800000",
+      "donors": [
+        "HEG2D/square_37_P_37_0_5",
+        "HEG2D/square_37_P_37_0_75"
+      ],
+      "previousLine": "HEG2D/square_37_P_37_0_30,-345377/10000000,-12778949/10000000,-0.0345377,-1.2778949,37,HEG2D-ZPF-SELF-REFINE15,\"ready, new compensation theorem and strict finite witness; independently verified\",HEG2D-ZPF-SELF-REFINE15: genuinely improved compensation theorem,6450,7,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6450"
+    },
+    {
+      "id": "HEG2D/square_57_P_57_0_30",
+      "old": "-345313/10000000",
+      "new": "-1930709/56000000",
+      "gain": "15219/280000000",
+      "gainFloat": 0.000054353571428571425,
+      "raw": "-110050413/56000000",
+      "donors": [
+        "HEG2D/square_57_P_57_0_5",
+        "HEG2D/square_57_P_57_0_75"
+      ],
+      "previousLine": "HEG2D/square_57_P_57_0_30,-345313/10000000,-19682841/10000000,-0.0345313,-1.9682841,57,HEG2D-ZPF-SELF-REFINE15,\"ready, new compensation theorem and strict finite witness; independently verified\",HEG2D-ZPF-SELF-REFINE15: genuinely improved compensation theorem,6453,7,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6453"
+    },
+    {
+      "id": "HEG2D/square_69_P_69_0_30",
+      "old": "-86343/2500000",
+      "new": "-1931073/56000000",
+      "gain": "15051/280000000",
+      "gainFloat": 0.00005375357142857143,
+      "raw": "-133244037/56000000",
+      "donors": [
+        "HEG2D/square_69_P_69_0_5",
+        "HEG2D/square_69_P_69_0_75"
+      ],
+      "previousLine": "HEG2D/square_69_P_69_0_30,-86343/2500000,-5957667/2500000,-0.0345372,-2.3830668,69,HEG2D-ZPF-SELF-REFINE15,\"ready, new compensation theorem and strict finite witness; independently verified\",HEG2D-ZPF-SELF-REFINE15: genuinely improved compensation theorem,6456,7,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6456"
+    },
+    {
+      "id": "HEG2D/square_113_P_113_0_30",
+      "old": "-34533/1000000",
+      "new": "-1930979/56000000",
+      "gain": "2869/56000000",
+      "gainFloat": 0.000051232142857142857,
+      "raw": "-218200627/56000000",
+      "donors": [
+        "HEG2D/square_113_P_113_0_5",
+        "HEG2D/square_113_P_113_0_75"
+      ],
+      "previousLine": "HEG2D/square_113_P_113_0_30,-34533/1000000,-3902229/1000000,-0.034533,-3.902229,113,HEG2D-ZPF-SELF-REFINE15,\"ready, new compensation theorem and strict finite witness; independently verified\",HEG2D-ZPF-SELF-REFINE15: genuinely improved compensation theorem,6444,7,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6444"
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_50",
+      "old": "-818771/50000000",
+      "new": "-16328871/1000000000",
+      "gain": "46549/1000000000",
+      "gainFloat": 0.000046549,
+      "raw": "-440879517/1000000000",
+      "donors": [
+        "HEG3D/bcc_27_P_27_0_10",
+        "HEG3D/bcc_27_P_27_0_90"
+      ],
+      "previousLine": "HEG3D/bcc_27_P_27_0_50,-818771/50000000,-22106817/50000000,-0.01637542,-0.44213634,27,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6209,4,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6209"
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_10",
+      "old": "-69127/1000000",
+      "new": "-2245253/32500000",
+      "gain": "2749/65000000",
+      "gainFloat": 0.00004229230769230769,
+      "raw": "-15716771/16250000",
+      "donors": [
+        "HEG3D/sc_14_P_7_7_8",
+        "HEG3D/sc_14_P_7_7_15"
+      ],
+      "previousLine": "HEG3D/sc_14_P_7_7_10,-69127/1000000,-483889/500000,-0.06912699999999999,-0.967778,14,HEG3D-SIGNED-COMPACT-CAR,\"ready, original rigorous finite lower floor; independent replay\",Signed compact Coulomb defect finite HEG transfer (2026-12-25 UTC),5590,6,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L5590"
+    },
+    {
+      "id": "HEG3D/sc_7_P_7_0_20",
+      "old": "-37521/1000000",
+      "new": "-168761/4500000",
+      "gain": "167/9000000",
+      "gainFloat": 0.000018555555555555557,
+      "raw": "-1181327/4500000",
+      "donors": [
+        "HEG3D/sc_7_P_7_0_10",
+        "HEG3D/sc_7_P_7_0_100"
+      ],
+      "previousLine": "HEG3D/sc_7_P_7_0_20,-37521/1000000,-262647/1000000,-0.037521,-0.262647,7,HEG3D-SIGNED-Q0-CAR,\"ready, stronger rigorous finite lower floor; independent replay\",Finite zero-mode Parseval refinement of signed HEG (2026-12-25 UTC),5619,7,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L5619"
+    },
+    {
+      "id": "HEG2D/square_21_P_21_0_20",
+      "old": "-3551297/70000000",
+      "new": "-5680847/112000000",
+      "gain": "6141/560000000",
+      "gainFloat": 0.000010966071428571428,
+      "raw": "-17042541/16000000",
+      "donors": [
+        "HEG2D/square_21_P_21_0_5",
+        "HEG2D/square_21_P_21_0_75"
+      ],
+      "previousLine": "HEG2D/square_21_P_21_0_20,-3551297/70000000,-10653891/10000000,-0.05073281428571429,-1.0653891,21,HEG2D-ZPF-SELF-CHORD18,\"ready, strict independently verified material improvement\",18 new exact density-concavity chord refinements (2026-12-25 UTC),6524,9,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6524"
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_50",
+      "old": "-329287/20000000",
+      "new": "-13369033/812500000",
+      "gain": "66011/6500000000",
+      "gainFloat": 0.000010155538461538461,
+      "raw": "-93583231/406250000",
+      "donors": [
+        "HEG3D/sc_14_P_7_7_15",
+        "HEG3D/sc_14_P_7_7_60"
+      ],
+      "previousLine": "HEG3D/sc_14_P_7_7_50,-329287/20000000,-2305009/10000000,-0.01646435,-0.2305009,14,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6326,3,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6326"
+    },
+    {
+      "id": "HEG3D/sc_27_P_27_0_70",
+      "old": "-592553/50000000",
+      "new": "-58037527/4900000000",
+      "gain": "32667/4900000000",
+      "gainFloat": 0.000006666734693877551,
+      "raw": "-1567013229/4900000000",
+      "donors": [
+        "HEG3D/sc_27_P_27_0_10",
+        "HEG3D/sc_27_P_27_0_90"
+      ],
+      "previousLine": "HEG3D/sc_27_P_27_0_70,-592553/50000000,-15998931/50000000,-0.01185106,-0.31997862,27,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6333,3,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6333"
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_70",
+      "old": "-592553/50000000",
+      "new": "-46430253/3920000000",
+      "gain": "129511/19600000000",
+      "gainFloat": 0.000006607704081632653,
+      "raw": "-1253616831/3920000000",
+      "donors": [
+        "HEG3D/bcc_27_P_27_0_10",
+        "HEG3D/bcc_27_P_27_0_90"
+      ],
+      "previousLine": "HEG3D/bcc_27_P_27_0_70,-592553/50000000,-15998931/50000000,-0.01185106,-0.31997862,27,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6210,4,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6210"
+    },
+    {
+      "id": "HEG3D/fcc_178_P_89_89_40",
+      "old": "-506529/25000000",
+      "new": "-38889049/1920000000",
+      "gain": "61891/9600000000",
+      "gainFloat": 0.000006446979166666667,
+      "raw": "-3461125361/960000000",
+      "donors": [
+        "HEG3D/fcc_178_P_89_89_2",
+        "HEG3D/fcc_178_P_89_89_50"
+      ],
+      "previousLine": "HEG3D/fcc_178_P_89_89_40,-506529/25000000,-45081081/12500000,-0.02026116,-3.60648648,178,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6257,3,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6257"
+    },
+    {
+      "id": "HEG2D/square_21_P_21_0_40",
+      "old": "-130563/5000000",
+      "new": "-1670797/64000000",
+      "gain": "2047/320000000",
+      "gainFloat": 0.000006396875,
+      "raw": "-35086737/64000000",
+      "donors": [
+        "HEG2D/square_21_P_21_0_5",
+        "HEG2D/square_21_P_21_0_75"
+      ],
+      "previousLine": "HEG2D/square_21_P_21_0_40,-130563/5000000,-2741823/5000000,-0.0261126,-0.5483646,21,HEG2D-ZPF-SELF-REFINE15,\"ready, new compensation theorem and strict finite witness; independently verified\",HEG2D-ZPF-SELF-REFINE15: genuinely improved compensation theorem,6448,7,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6448"
+    },
+    {
+      "id": "HEG2D/square_57_P_57_0_10",
+      "old": "-190969/2000000",
+      "new": "-5346897/56000000",
+      "gain": "47/11200000",
+      "gainFloat": 0.000004196428571428571,
+      "raw": "-304773129/56000000",
+      "donors": [
+        "HEG2D/square_57_P_57_0_5",
+        "HEG2D/square_57_P_57_0_75"
+      ],
+      "previousLine": "HEG2D/square_57_P_57_0_10,-190969/2000000,-10885233/2000000,-0.0954845,-5.4426165,57,HEG2D-ZPF-SELF-CHORD18,\"ready, strict independently verified material improvement\",18 new exact density-concavity chord refinements (2026-12-25 UTC),6532,7,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6532"
+    },
+    {
+      "id": "HEG3D/fcc_226_P_113_113_40",
+      "old": "-81033/4000000",
+      "new": "-77775913/3840000000",
+      "gain": "15767/3840000000",
+      "gainFloat": 0.000004105989583333333,
+      "raw": "-8788678169/1920000000",
+      "donors": [
+        "HEG3D/fcc_226_P_113_113_2",
+        "HEG3D/fcc_226_P_113_113_50"
+      ],
+      "previousLine": "HEG3D/fcc_226_P_113_113_40,-81033/4000000,-9156729/2000000,-0.02025825,-4.5783645,226,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6287,3,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6287"
+    },
+    {
+      "id": "HEG2D/square_57_P_57_0_20",
+      "old": "-202899/4000000",
+      "new": "-11361639/224000000",
+      "gain": "141/44800000",
+      "gainFloat": 0.0000031473214285714285,
+      "raw": "-647613423/224000000",
+      "donors": [
+        "HEG2D/square_57_P_57_0_5",
+        "HEG2D/square_57_P_57_0_75"
+      ],
+      "previousLine": "HEG2D/square_57_P_57_0_20,-202899/4000000,-11565243/4000000,-0.05072475,-2.89131075,57,HEG2D-ZPF-SELF-CHORD18,\"ready, strict independently verified material improvement\",18 new exact density-concavity chord refinements (2026-12-25 UTC),6527,9,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6527"
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_20",
+      "old": "-1775813/35000000",
+      "new": "-568231/11200000",
+      "gain": "729/280000000",
+      "gainFloat": 0.0000026035714285714284,
+      "raw": "-21024547/11200000",
+      "donors": [
+        "HEG2D/square_37_P_37_0_5",
+        "HEG2D/square_37_P_37_0_75"
+      ],
+      "previousLine": "HEG2D/square_37_P_37_0_20,-1775813/35000000,-65705081/35000000,-0.05073751428571428,-1.877288028571429,37,HEG2D-ZPF-SELF-CHORD18,\"ready, strict independently verified material improvement\",18 new exact density-concavity chord refinements (2026-12-25 UTC),6525,9,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6525"
+    },
+    {
+      "id": "HEG3D/rect-3x3x2_36_P_18_18_87.1",
+      "old": "-9585268579/1000000000000",
+      "new": "-12177165236339/1270723675000000",
+      "gain": "122499129196313/50828947000000000000",
+      "gainFloat": 0.000002410026892674227,
+      "raw": "-109594487127051/317680918750000",
+      "donors": [
+        "HEG3D/rect-3x3x2_36_P_18_18_86.6",
+        "HEG3D/rect-3x3x2_36_P_18_18_100"
+      ],
+      "previousLine": "HEG3D/rect-3x3x2_36_P_18_18_87.1,-9585268579/1000000000000,-86267417211/250000000000,-0.009585268579,-0.345069668844,36,HEG3D-LUOWEI-DIRECT-CHORD,\"ready; strict gain, original credited dual independently reconstructed\",Credited Luo–Wei direct Coulomb dual and finite rectangular density chords (five strict active gains),7138,4,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L7138"
+    },
+    {
+      "id": "HEG3D/rect-3x3x2_36_P_18_18_87",
+      "old": "-9595447737/1000000000000",
+      "new": "-41940450427/4371750000000",
+      "gain": "33792868919/17487000000000000",
+      "gainFloat": 0.0000019324566202893578,
+      "raw": "-41940450427/121437500000",
+      "donors": [
+        "HEG3D/rect-3x3x2_36_P_18_18_86.6",
+        "HEG3D/rect-3x3x2_36_P_18_18_100"
+      ],
+      "previousLine": "HEG3D/rect-3x3x2_36_P_18_18_87,-9595447737/1000000000000,-86359029633/250000000000,-0.009595447736999999,-0.345436118532,36,HEG3D-LUOWEI-DIRECT-CHORD,\"ready; strict gain, original credited dual independently reconstructed\",Credited Luo–Wei direct Coulomb dual and finite rectangular density chords (five strict active gains),7137,4,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L7137"
+    },
+    {
+      "id": "HEG2D/square_57_P_57_0_40",
+      "old": "-6527/250000",
+      "new": "-3341589/128000000",
+      "gain": "47/25600000",
+      "gainFloat": 0.0000018359375,
+      "raw": "-190470573/128000000",
+      "donors": [
+        "HEG2D/square_57_P_57_0_5",
+        "HEG2D/square_57_P_57_0_75"
+      ],
+      "previousLine": "HEG2D/square_57_P_57_0_40,-6527/250000,-372039/250000,-0.026108,-1.488156,57,HEG2D-ZPF-SELF-REFINE15,\"ready, new compensation theorem and strict finite witness; independently verified\",HEG2D-ZPF-SELF-REFINE15: genuinely improved compensation theorem,6454,7,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6454"
+    },
+    {
+      "id": "HEG2D/square_69_P_69_0_10",
+      "old": "-6689647/70000000",
+      "new": "-5351629/56000000",
+      "gain": "443/280000000",
+      "gainFloat": 0.0000015821428571428572,
+      "raw": "-369262401/56000000",
+      "donors": [
+        "HEG2D/square_69_P_69_0_5",
+        "HEG2D/square_69_P_69_0_75"
+      ],
+      "previousLine": "HEG2D/square_69_P_69_0_10,-6689647/70000000,-461585643/70000000,-0.09556638571428572,-6.594080614285715,69,HEG2D-ZPF-SELF-CHORD18,\"ready, strict independently verified material improvement\",18 new exact density-concavity chord refinements (2026-12-25 UTC),6530,7,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6530"
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_40",
+      "old": "-130549/5000000",
+      "new": "-167093/6400000",
+      "gain": "243/160000000",
+      "gainFloat": 0.00000151875,
+      "raw": "-6182441/6400000",
+      "donors": [
+        "HEG2D/square_37_P_37_0_5",
+        "HEG2D/square_37_P_37_0_75"
+      ],
+      "previousLine": "HEG2D/square_37_P_37_0_40,-130549/5000000,-4830313/5000000,-0.0261098,-0.9660626,37,HEG2D-ZPF-SELF-REFINE15,\"ready, new compensation theorem and strict finite witness; independently verified\",HEG2D-ZPF-SELF-REFINE15: genuinely improved compensation theorem,6451,7,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6451"
+    },
+    {
+      "id": "HEG3D/rect-3x3x2_36_P_18_18_86.9",
+      "old": "-960564839/100000000000",
+      "new": "-12148296011321/1264894675000000",
+      "gain": "7349948449293/5059578700000000000",
+      "gainFloat": 0.0000014526799334681759,
+      "raw": "-109334664101889/316223668750000",
+      "donors": [
+        "HEG3D/rect-3x3x2_36_P_18_18_86.6",
+        "HEG3D/rect-3x3x2_36_P_18_18_100"
+      ],
+      "previousLine": "HEG3D/rect-3x3x2_36_P_18_18_86.9,-960564839/100000000000,-8645083551/25000000000,-0.009605648390000001,-0.34580334204,36,HEG3D-LUOWEI-DIRECT-CHORD,\"ready; strict gain, original credited dual independently reconstructed\",Credited Luo–Wei direct Coulomb dual and finite rectangular density chords (five strict active gains),7136,4,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L7136"
+    },
+    {
+      "id": "HEG2D/square_69_P_69_0_20",
+      "old": "-7103693/140000000",
+      "new": "-11365643/224000000",
+      "gain": "1329/1120000000",
+      "gainFloat": 0.0000011866071428571428,
+      "raw": "-784229367/224000000",
+      "donors": [
+        "HEG2D/square_69_P_69_0_5",
+        "HEG2D/square_69_P_69_0_75"
+      ],
+      "previousLine": "HEG2D/square_69_P_69_0_20,-7103693/140000000,-490154817/140000000,-0.05074066428571428,-3.501105835714286,69,HEG2D-ZPF-SELF-CHORD18,\"ready, strict independently verified material improvement\",18 new exact density-concavity chord refinements (2026-12-25 UTC),6526,9,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6526"
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_9",
+      "old": "-74727/1000000",
+      "new": "-1311439/17550000",
+      "gain": "397/351000000",
+      "gainFloat": 0.0000011310541310541311,
+      "raw": "-9180073/8775000",
+      "donors": [
+        "HEG3D/sc_14_P_7_7_8",
+        "HEG3D/sc_14_P_7_7_15"
+      ],
+      "previousLine": "HEG3D/sc_14_P_7_7_9,-74727/1000000,-523089/500000,-0.074727,-1.046178,14,HEG3D-SIGNED-COMPACT-CAR,\"ready, original rigorous finite lower floor; independent replay\",Signed compact Coulomb defect finite HEG transfer (2026-12-25 UTC),5598,6,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L5598"
+    },
+    {
+      "id": "HEG3D/rect-3x3x2_36_P_18_18_86.8",
+      "old": "-4807935303/500000000000",
+      "new": "-3033465349703/315496300000000",
+      "gain": "1531238843789/1577481500000000000",
+      "gainFloat": 9.70685769556727e-7,
+      "raw": "-27301188147327/78874075000000",
+      "donors": [
+        "HEG3D/rect-3x3x2_36_P_18_18_86.6",
+        "HEG3D/rect-3x3x2_36_P_18_18_100"
+      ],
+      "previousLine": "HEG3D/rect-3x3x2_36_P_18_18_86.8,-4807935303/500000000000,-43271417727/125000000000,-0.009615870606000001,-0.346171341816,36,HEG3D-LUOWEI-DIRECT-CHORD,\"ready; strict gain, original credited dual independently reconstructed\",Credited Luo–Wei direct Coulomb dual and finite rectangular density chords (five strict active gains),7135,4,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L7135"
+    },
+    {
+      "id": "HEG2D/square_69_P_69_0_40",
+      "old": "-261097/10000000",
+      "new": "-3341953/128000000",
+      "gain": "443/640000000",
+      "gainFloat": 6.921875e-7,
+      "raw": "-230594757/128000000",
+      "donors": [
+        "HEG2D/square_69_P_69_0_5",
+        "HEG2D/square_69_P_69_0_75"
+      ],
+      "previousLine": "HEG2D/square_69_P_69_0_40,-261097/10000000,-18015693/10000000,-0.0261097,-1.8015693,69,HEG2D-ZPF-SELF-REFINE15,\"ready, new compensation theorem and strict finite witness; independently verified\",HEG2D-ZPF-SELF-REFINE15: genuinely improved compensation theorem,6457,7,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6457"
+    },
+    {
+      "id": "HEG2D/square_113_P_113_0_10",
+      "old": "-191087/2000000",
+      "new": "-5350407/56000000",
+      "gain": "29/56000000",
+      "gainFloat": 5.178571428571428e-7,
+      "raw": "-604595991/56000000",
+      "donors": [
+        "HEG2D/square_113_P_113_0_5",
+        "HEG2D/square_113_P_113_0_75"
+      ],
+      "previousLine": "HEG2D/square_113_P_113_0_10,-191087/2000000,-21592831/2000000,-0.0955435,-10.7964155,113,HEG2D-ZPF-SELF-CHORD18,\"ready, strict independently verified material improvement\",18 new exact density-concavity chord refinements (2026-12-25 UTC),6529,7,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6529"
+    },
+    {
+      "id": "HEG3D/rect-3x3x2_36_P_18_18_86.7",
+      "old": "-4813057227/500000000000",
+      "new": "-12119426786303/1259079075000000",
+      "gain": "12249925669001/25181581500000000000",
+      "gainFloat": 4.86463714322351e-7,
+      "raw": "-12119426786303/34974418750000",
+      "donors": [
+        "HEG3D/rect-3x3x2_36_P_18_18_86.6",
+        "HEG3D/rect-3x3x2_36_P_18_18_100"
+      ],
+      "previousLine": "HEG3D/rect-3x3x2_36_P_18_18_86.7,-4813057227/500000000000,-43317515043/125000000000,-0.009626114454000001,-0.346540120344,36,HEG3D-LUOWEI-DIRECT-CHORD,\"ready; strict gain, original credited dual independently reconstructed\",Credited Luo–Wei direct Coulomb dual and finite rectangular density chords (five strict active gains),7134,4,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L7134"
+    },
+    {
+      "id": "HEG2D/square_113_P_113_0_20",
+      "old": "-202941/4000000",
+      "new": "-11364609/224000000",
+      "gain": "87/224000000",
+      "gainFloat": 3.883928571428571e-7,
+      "raw": "-1284200817/224000000",
+      "donors": [
+        "HEG2D/square_113_P_113_0_5",
+        "HEG2D/square_113_P_113_0_75"
+      ],
+      "previousLine": "HEG2D/square_113_P_113_0_20,-202941/4000000,-22932333/4000000,-0.05073525,-5.73308325,113,HEG2D-ZPF-SELF-CHORD18,\"ready, strict independently verified material improvement\",18 new exact density-concavity chord refinements (2026-12-25 UTC),6528,9,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6528"
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_0.5",
+      "old": "3272909/1000000",
+      "new": "40911367/12500000",
+      "gain": "9/25000000",
+      "gainFloat": 3.6e-7,
+      "raw": "286379569/6250000",
+      "donors": [
+        "HEG3D/sc_14_P_7_7_0.4",
+        "HEG3D/sc_14_P_7_7_0.6"
+      ],
+      "previousLine": "HEG3D/sc_14_P_7_7_0.5,3272909/1000000,22910363/500000,3.272909,45.820726,14,HEG3D-SIGNED-Q0-CAR,\"ready, stronger rigorous finite lower floor; independent replay\",Finite zero-mode Parseval refinement of signed HEG (2026-12-25 UTC),5613,6,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L5613"
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_0.3",
+      "old": "2609171/250000",
+      "new": "11271619/1080000",
+      "gain": "7/27000000",
+      "gainFloat": 2.592592592592593e-7,
+      "raw": "78901333/540000",
+      "donors": [
+        "HEG3D/sc_14_P_7_7_0.1",
+        "HEG3D/sc_14_P_7_7_0.4"
+      ],
+      "previousLine": "HEG3D/sc_14_P_7_7_0.3,2609171/250000,18264197/125000,10.436684,146.113576,14,HEG3D-SIGNED-Q0-CAR,\"ready, stronger rigorous finite lower floor; independent replay\",Finite zero-mode Parseval refinement of signed HEG (2026-12-25 UTC),5611,6,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L5611"
+    },
+    {
+      "id": "HEG2D/square_113_P_113_0_40",
+      "old": "-52217/2000000",
+      "new": "-3341859/128000000",
+      "gain": "29/128000000",
+      "gainFloat": 2.265625e-7,
+      "raw": "-377630067/128000000",
+      "donors": [
+        "HEG2D/square_113_P_113_0_5",
+        "HEG2D/square_113_P_113_0_75"
+      ],
+      "previousLine": "HEG2D/square_113_P_113_0_40,-52217/2000000,-5900521/2000000,-0.0261085,-2.9502605,113,HEG2D-ZPF-SELF-REFINE15,\"ready, new compensation theorem and strict finite witness; independently verified\",HEG2D-ZPF-SELF-REFINE15: genuinely improved compensation theorem,6445,7,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6445"
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_0.2",
+      "old": "24995967/1000000",
+      "new": "149975803/6000000",
+      "gain": "1/6000000",
+      "gainFloat": 1.6666666666666668e-7,
+      "raw": "1049830621/3000000",
+      "donors": [
+        "HEG3D/sc_14_P_7_7_0.1",
+        "HEG3D/sc_14_P_7_7_0.4"
+      ],
+      "previousLine": "HEG3D/sc_14_P_7_7_0.2,24995967/1000000,174971769/500000,24.995967,349.943538,14,HEG3D-SIGNED-Q0-CAR,\"ready, stronger rigorous finite lower floor; independent replay\",Finite zero-mode Parseval refinement of signed HEG (2026-12-25 UTC),5610,6,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L5610"
+    },
+    {
+      "id": "HEG3D/fcc_216_P_189_27_40",
+      "old": "-1012373/50000000",
+      "new": "-64791849/3200000000",
+      "gain": "23/3200000000",
+      "gainFloat": 7.1875e-9,
+      "raw": "-1749379923/400000000",
+      "donors": [
+        "HEG3D/fcc_216_P_189_27_30",
+        "HEG3D/fcc_216_P_189_27_50"
+      ],
+      "previousLine": "HEG3D/fcc_216_P_189_27_40,-1012373/50000000,-27334071/6250000,-0.02024746,-4.37345136,216,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6281,3,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6281"
+    },
+    {
+      "id": "HEG3D/fcc_181_P_181_0_50",
+      "old": "-1633787/100000000",
+      "new": "-20422329/1250000000",
+      "gain": "17/2500000000",
+      "gainFloat": 6.8e-9,
+      "raw": "-3696441549/1250000000",
+      "donors": [
+        "HEG3D/fcc_181_P_181_0_40",
+        "HEG3D/fcc_181_P_181_0_60"
+      ],
+      "previousLine": "HEG3D/fcc_181_P_181_0_50,-1633787/100000000,-295715447/100000000,-0.01633787,-2.95715447,181,HEG3D-ZPF-STRICT-RS60,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-RS60: independently re-certified dilute electron gas,6176,3,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6176"
+    },
+    {
+      "id": "HEG3D/fcc_169_P_169_0_40",
+      "old": "-505177/25000000",
+      "new": "-64662649/3200000000",
+      "gain": "7/3200000000",
+      "gainFloat": 2.1875e-9,
+      "raw": "-10927987681/3200000000",
+      "donors": [
+        "HEG3D/fcc_169_P_169_0_30",
+        "HEG3D/fcc_169_P_169_0_50"
+      ],
+      "previousLine": "HEG3D/fcc_169_P_169_0_40,-505177/25000000,-85374913/25000000,-0.02020708,-3.41499652,169,HEG3D-ZPF-STRICT-RS60,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-RS60: independently re-certified dilute electron gas,6170,3,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6170"
+    },
+    {
+      "id": "HEG3D/fcc_137_P_137_0_50",
+      "old": "-1634083/100000000",
+      "new": "-4085207/250000000",
+      "gain": "1/500000000",
+      "gainFloat": 2e-9,
+      "raw": "-559673359/250000000",
+      "donors": [
+        "HEG3D/fcc_137_P_137_0_40",
+        "HEG3D/fcc_137_P_137_0_60"
+      ],
+      "previousLine": "HEG3D/fcc_137_P_137_0_50,-1634083/100000000,-223869371/100000000,-0.01634083,-2.23869371,137,HEG3D-ZPF-STRICT-RS60,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-RS60: independently re-certified dilute electron gas,6165,3,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6165"
+    }
+  ]
+}
