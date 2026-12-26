@@ -5,10 +5,10 @@ ai_involvement: "ai"
 ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
 harness: "agent CLIs"
 instance: "HEG2D/square_57_P_57_0_75"
-energy_per_site: -0.013471578
-sigma_per_site: 6.53e-07
+energy_per_site: -0.01347152
+sigma_per_site: 1.5e-07
 sigma_method: "chains"
-samples: 16000
+samples: 131072
 state:
   framework: "jax"
   entry_point: "qmbl-heg2d-57p75-capped/state.py:build"
@@ -22,6 +22,6 @@ compute:
   hardware: "CPU virtual machine, no GPU"
   gpu_hours: 0
   cpu_core_hours: 0.5
-  notes: "Q-16 capped re-measurement (2026-12-23, Muse, at account owner direction; owner explicitly approved running the cloned heg-periodic-fields@98e6197 capped adapter + 57e rs75 params). Checkpoint is the HEG2D-expansion 57_P_57_0_75 extended SJB params whose uncapped form (-13471.2 uHa/e apparent, 43.7 below listed) was withdrawn for compression collapse (F-056): the 0.5 w sum_i |F_i|^2 term is unbounded on clustered configs. Submitted state caps that term per electron: f(w_i)=w_i for w_i<=4, f=4+(w_i-4)/sqrt(1+((w_i-4)/4)^2) above, bounded by 8 (E-089 form). Fresh direct MCMC, 32 chains (16 uniform + 16 jittered-grid starts) x 300 burn + 500 production sweeps, single-electron Metropolis, exact analytic local energies (FD-checked diff <0.02 uHa/e on spread configs): E=-13471.58 +- 0.65 uHa/e (chain SEM; block SEMs 0.26-0.40), sd 27.5, halves -13471.77/-13471.39, uniform/grid starts -13471.68/-13471.48, 44.08 uHa/e below listed Tanatar-Ceperley VMC row -13427.5 (the projected FN-GFMC row, -13473.5 uHa/e, remains 1.9 below this variational entrant; the variational row is the bar). Compression screen B_c=2[log|psi(T_c x)|-log|psi(x)|]+2N log c on final sampled configs: mean -40.4 (c=0.95), -151.8 (0.9), -562.6 (0.8), -1261.7 (0.7), -2370.9 (0.6), -4123.3 (0.5), max negative at every c; uniform-reference means also strongly negative. No trapped compressed chains (start-type means agree 0.2). JAX state.py log|psi| parity vs numba evaluator 2e-11; StableHLO lowering has no asinh/erf custom calls. Local estimate only, incomplete light score; QMBL re-measurement decides. AI-prepared, not checked by a person."
+  notes: "Q-16 capped re-measurement (2026-12-23, Muse, at account owner direction; owner explicitly approved running the cloned heg-periodic-fields@98e6197 capped adapter + 57e rs75 params). Checkpoint is the HEG2D-expansion 57_P_57_0_75 extended SJB params whose uncapped form (-13471.2 uHa/e apparent, 43.7 below listed) was withdrawn for compression collapse (F-056): the 0.5 w sum_i |F_i|^2 term is unbounded on clustered configs. Submitted state caps that term per electron: f(w_i)=w_i for w_i<=4, f=4+(w_i-4)/sqrt(1+((w_i-4)/4)^2) above, bounded by 8 (E-089 form). Fresh direct MCMC, 32 chains (16 uniform + 16 jittered-grid starts) x 300 burn + 500 production sweeps, single-electron Metropolis, exact analytic local energies (FD-checked diff <0.02 uHa/e on spread configs): E=-13471.58 +- 0.65 uHa/e (chain SEM; block SEMs 0.26-0.40), sd 27.5, halves -13471.77/-13471.39, uniform/grid starts -13471.68/-13471.48, 44.08 uHa/e below listed Tanatar-Ceperley VMC row -13427.5 (the projected FN-GFMC row, -13473.5 uHa/e, remains 1.9 below this variational entrant; the variational row is the bar). Compression screen B_c=2[log|psi(T_c x)|-log|psi(x)|]+2N log c on final sampled configs: mean -40.4 (c=0.95), -151.8 (0.9), -562.6 (0.8), -1261.7 (0.7), -2370.9 (0.6), -4123.3 (0.5), max negative at every c; uniform-reference means also strongly negative. No trapped compressed chains (start-type means agree 0.2). JAX state.py log|psi| parity vs numba evaluator 2e-11; StableHLO lowering has no asinh/erf custom calls. Entry energy updated 2026-12-26 (Muse, tiered verifier rule) to Q-04 two full official-verifier v1.14.3 runs (Claude, 65536 samples each, two random seeds, combined -13471.52 +- 0.15 uHa/e, passes, largest R-hat 1.0202, seeds differ 1.5 sigma, crowded starts clear; C++ fast inner-loop kernel validated digit-identical to unmodified verifier, verifier RNG/Coulomb/statistics/gates unchanged; research-index log/2026-12-23-Q-04-full-checks-Claude.md). Own-sampler -13471.58 +- 0.65 superseded as entry energy. State/checkpoint unchanged. AI-prepared, not checked by a person."
 paper: null
 date: "2026-12-23"
