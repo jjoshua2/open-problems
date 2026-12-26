@@ -1,0 +1,18 @@
+{
+  "scope": "square J1J2 finite signed energy/plaquette hull fsum,133 strict 108 material 19 rescues,10 T2",
+  "prior": "b447d8a175f65741860207f63d90d1f1279d6c42",
+  "files": {
+    "README.md": "9cbd58400a87d5fa1f19fdf3d6ff480d8ac2321b",
+    "energy_verify.py": "8040d4682ec729b5a7481872746a8e51b0dbab30",
+    "energy_rows.json": "9fb74c0e336b9416d084a7d4ff4cd755daef4751",
+    "hull_verify.py": "c7a9785744a8c42f67eba7d05688892e21b49961",
+    "hull_rows.json": "c456b26ab5066f004bbfaea699d5ee727ca9911b",
+    "compare.py": "8ec40034bbe9d45ae95fc33eb7e746a491deef2e",
+    "comparison.json": "049065a1fc7248674f70190849c513892df54a48",
+    "energy_ledger.json": "b64e673097b8778bdd3e98e5f834b888c8f7d55b"
+  },
+  "dependencies": {
+    "prior_rows.json": "16e89134f49a701fc9f3a38850315476c3ad1bf4"
+  },
+  "active_csv": "638f5998753858b76ab471000c4abc1d99d3a704"
+}

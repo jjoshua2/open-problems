@@ -1,0 +1,4 @@
+literal 16x16 joint spectral projectors PASS {(-8, 2): 1, (-4, 2): 3, (0, -6): 1, (0, -2): 6, (4, 2): 5}
+energy 336 all endpoints exact checked and counts 123 98 9
+hull 336 all endpoints exact checked and counts 133 108 19
+all336 matched comparisons 133 strict108 material19 rescues,14/10 hull-over-energy,10 T2, independent exact exclusions 335 PASS

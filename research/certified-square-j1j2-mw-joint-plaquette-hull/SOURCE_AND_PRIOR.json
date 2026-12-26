@@ -1,0 +1,238 @@
+{
+  "fresh": [
+    {
+      "instance": "J1J2/square_64_P_0.45",
+      "sha": "21dd0b7bdb4697ace0457db65df659882dd3b61a",
+      "N": 64,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "J2": 0.45
+      }
+    },
+    {
+      "instance": "J1J2/square_64_P_0.5",
+      "sha": "5b7b197b183c13bec5e7132cfeeaf6150ae38b5e",
+      "N": 64,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "J2": 0.5
+      }
+    },
+    {
+      "instance": "J1J2/square_64_P_0.55",
+      "sha": "4c42793916f3643352178eb4e6bbca2c595fa1b7",
+      "N": 64,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "J2": 0.55
+      }
+    },
+    {
+      "instance": "J1J2/square_100_P_0.45",
+      "sha": "893b8e45be62d275c2904e646a8d97231279c3b3",
+      "N": 100,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "J2": 0.45
+      }
+    },
+    {
+      "instance": "J1J2/square_100_P_0.5",
+      "sha": "3f98a855ed9e038c93f507a624d00182eb9dfff3",
+      "N": 100,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "J2": 0.5
+      }
+    },
+    {
+      "instance": "J1J2/square_100_P_0.55",
+      "sha": "deb6926927db3936beddf5542f0eb8b0082da0e8",
+      "N": 100,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "J2": 0.55
+      }
+    },
+    {
+      "instance": "J1J2/square_144_P_0.45",
+      "sha": "59f2b58370e0ab5148004dc1f01be653e13b7891",
+      "N": 144,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "J2": 0.45
+      }
+    },
+    {
+      "instance": "J1J2/square_144_P_0.5",
+      "sha": "af1192bfa8cf484e55b0601ad010098989220ae7",
+      "N": 144,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "J2": 0.5
+      }
+    },
+    {
+      "instance": "J1J2/square_144_P_0.55",
+      "sha": "1493270e70a30fd18aa1ea2f05f2df674dc3b0c9",
+      "N": 144,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "J2": 0.55
+      }
+    },
+    {
+      "instance": "J1J2/square_196_P_0.45",
+      "sha": "a59713073b55e5a2e18a0267cd36a8cbfe84fced",
+      "N": 196,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "J2": 0.45
+      }
+    },
+    {
+      "instance": "J1J2/square_196_P_0.5",
+      "sha": "31df1ddb786f133bb2feb37e003752226dcf0570",
+      "N": 196,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "J2": 0.5
+      }
+    },
+    {
+      "instance": "J1J2/square_196_P_0.55",
+      "sha": "838cbd2b9a6d2ce8121bc45907dead129f67a8cc",
+      "N": 196,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "J2": 0.55
+      }
+    },
+    {
+      "instance": "J1J2/square_256_P_0.45",
+      "sha": "16a81ce49058274110feec955a0afd20302142db",
+      "N": 256,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "J2": 0.45
+      }
+    },
+    {
+      "instance": "J1J2/square_256_P_0.5",
+      "sha": "e6c37da905283d6d7a250e1a7ce0f30b62c491de",
+      "N": 256,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "J2": 0.5
+      }
+    },
+    {
+      "instance": "J1J2/square_256_P_0.55",
+      "sha": "4e6c5e0eeef68e5214454ddcfb55beff6d238b50",
+      "N": 256,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "J2": 0.55
+      }
+    },
+    {
+      "instance": "J1J2/square_324_P_0.45",
+      "sha": "382960d6e763f961e4741189c2f4d6829fcabba6",
+      "N": 324,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "J2": 0.45
+      }
+    },
+    {
+      "instance": "J1J2/square_324_P_0.5",
+      "sha": "601f66bd572f991e3d541b5680e09fb21558d829",
+      "N": 324,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "J2": 0.5
+      }
+    },
+    {
+      "instance": "J1J2/square_324_P_0.55",
+      "sha": "a4ff3f114c14dedfbb9e6f5fc0b054ddd8007dae",
+      "N": 324,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "J2": 0.55
+      }
+    },
+    {
+      "instance": "J1J2/square_16_P_0.5",
+      "sha": "1ff73f41356f5c219b2a0cd36ac0d89149e4df12",
+      "N": 16,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "J2": 0.5
+      }
+    },
+    {
+      "instance": "J1J2/square_36_P_0.5",
+      "sha": "873700c8db997fdd65b1a5758b1bc6a1a10b9fd5",
+      "N": 36,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "J2": 0.5
+      }
+    },
+    {
+      "instance": "J1J2/square_400_P_0.5",
+      "sha": "a68bff306c22a6424f9b7de230779b065594872d",
+      "N": 400,
+      "lattice": "square",
+      "boundary": "P",
+      "params": {
+        "J2": 0.5
+      }
+    }
+  ],
+  "current": {
+    "sha": "5c94f86336703d01941265d67bf790251a1e59b9",
+    "rows": [
+      "J1J2/square_100_P_0.45,-517127432759/1000000000000,-517127432759/2500000000,-0.517127432759,-206.8509731036,400,SOS-W-STRICT70,\"ready, fully strict direct; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6630,5,73210e7142ecaa29a808550e871fd410080a791f,https://github.com/jjoshua2/open-problems/blob/a03039713707883b1a63730b47561e9725e66a53/CERTIFIED_LOWER_BOUNDS.md#L6630",
+      "J1J2/square_100_P_0.5,-12647613999/25000000000,-12647613999/62500000,-0.5059045599600001,-202.361823984,400,SOS-W-STRICT70,\"ready, fully strict direct; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6633,4,73210e7142ecaa29a808550e871fd410080a791f,https://github.com/jjoshua2/open-problems/blob/a03039713707883b1a63730b47561e9725e66a53/CERTIFIED_LOWER_BOUNDS.md#L6633",
+      "J1J2/square_100_P_0.55,-249233650659/500000000000,-249233650659/1250000000,-0.498467301318,-199.3869205272,400,SOS-W-STRICT70,\"ready, fully strict direct; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6634,4,73210e7142ecaa29a808550e871fd410080a791f,https://github.com/jjoshua2/open-problems/blob/a03039713707883b1a63730b47561e9725e66a53/CERTIFIED_LOWER_BOUNDS.md#L6634",
+      "J1J2/square_144_P_0.45,-517127432759/1000000000000,-4654146894831/15625000000,-0.517127432759,-297.865401269184,576,SOS-W-STRICT70,\"ready, fully strict RPC/chord; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6638,6,73210e7142ecaa29a808550e871fd410080a791f,https://github.com/jjoshua2/open-problems/blob/a03039713707883b1a63730b47561e9725e66a53/CERTIFIED_LOWER_BOUNDS.md#L6638",
+      "J1J2/square_144_P_0.5,-12647613999/25000000000,-113828525991/390625000,-0.5059045599600001,-291.40102653696,576,SOS-W-STRICT70,\"ready, fully strict RPC/chord; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6641,4,73210e7142ecaa29a808550e871fd410080a791f,https://github.com/jjoshua2/open-problems/blob/a03039713707883b1a63730b47561e9725e66a53/CERTIFIED_LOWER_BOUNDS.md#L6641",
+      "J1J2/square_144_P_0.55,-50000907/100000000,-450008163/1562500,-0.5000090700000001,-288.00522432,576,SOS `square12_11-20`,ready,\"SOS-SQ — sums of squares in momentum space for 41 square J1–J2 cells (added 2026-12-24 by Claude, thread \"\"Prove lower bounds for our records\"\")\",1384,2,73210e7142ecaa29a808550e871fd410080a791f,https://github.com/jjoshua2/open-problems/blob/a03039713707883b1a63730b47561e9725e66a53/CERTIFIED_LOWER_BOUNDS.md#L1384",
+      "J1J2/square_196_P_0.45,-517127432759/1000000000000,-25339244205191/62500000000,-0.517127432759,-405.427907283056,784,SOS-W-STRICT70,\"ready, fully strict RPC/chord; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6644,5,73210e7142ecaa29a808550e871fd410080a791f,https://github.com/jjoshua2/open-problems/blob/a03039713707883b1a63730b47561e9725e66a53/CERTIFIED_LOWER_BOUNDS.md#L6644",
+      "J1J2/square_196_P_0.5,-12647613999/25000000000,-619733085951/1562500000,-0.5059045599600001,-396.62917500864,784,SOS-W-STRICT70,\"ready, fully strict RPC/chord; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6647,5,73210e7142ecaa29a808550e871fd410080a791f,https://github.com/jjoshua2/open-problems/blob/a03039713707883b1a63730b47561e9725e66a53/CERTIFIED_LOWER_BOUNDS.md#L6647",
+      "J1J2/square_196_P_0.55,-314969/625000,-30866962/78125,-0.5039504,-395.0971136,784,SOS-R `J2_11-20`,ready,\"RPC, SOS-O, SOS-R — open, cylindrical and large square lattices, 71 cells (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",2548,2,73210e7142ecaa29a808550e871fd410080a791f,https://github.com/jjoshua2/open-problems/blob/a03039713707883b1a63730b47561e9725e66a53/CERTIFIED_LOWER_BOUNDS.md#L2548",
+      "J1J2/square_256_P_0.45,-517127432759/1000000000000,-517127432759/976562500,-0.517127432759,-529.538491145216,1024,SOS-W-STRICT70,\"ready, fully strict RPC/chord; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6649,5,73210e7142ecaa29a808550e871fd410080a791f,https://github.com/jjoshua2/open-problems/blob/a03039713707883b1a63730b47561e9725e66a53/CERTIFIED_LOWER_BOUNDS.md#L6649",
+      "J1J2/square_256_P_0.5,-12647613999/25000000000,-25295227998/48828125,-0.5059045599600001,-518.0462693990401,1024,SOS-W-STRICT70,\"ready, fully strict RPC/chord; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6652,4,73210e7142ecaa29a808550e871fd410080a791f,https://github.com/jjoshua2/open-problems/blob/a03039713707883b1a63730b47561e9725e66a53/CERTIFIED_LOWER_BOUNDS.md#L6652",
+      "J1J2/square_256_P_0.55,-314969/625000,-40316032/78125,-0.5039504,-516.0452096,1024,SOS-R `J2_11-20`,ready,\"RPC, SOS-O, SOS-R — open, cylindrical and large square lattices, 71 cells (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",2556,2,73210e7142ecaa29a808550e871fd410080a791f,https://github.com/jjoshua2/open-problems/blob/a03039713707883b1a63730b47561e9725e66a53/CERTIFIED_LOWER_BOUNDS.md#L2556",
+      "J1J2/square_324_P_0.45,-517127432759/1000000000000,-41887322053479/62500000000,-0.517127432759,-670.1971528556639,1296,SOS-W-STRICT70,\"ready, fully strict RPC/chord; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6655,5,73210e7142ecaa29a808550e871fd410080a791f,https://github.com/jjoshua2/open-problems/blob/a03039713707883b1a63730b47561e9725e66a53/CERTIFIED_LOWER_BOUNDS.md#L6655",
+      "J1J2/square_324_P_0.5,-12647613999/25000000000,-1024456733919/1562500000,-0.5059045599600001,-655.65230970816,1296,SOS-W-STRICT70,\"ready, fully strict RPC/chord; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6658,4,73210e7142ecaa29a808550e871fd410080a791f,https://github.com/jjoshua2/open-problems/blob/a03039713707883b1a63730b47561e9725e66a53/CERTIFIED_LOWER_BOUNDS.md#L6658",
+      "J1J2/square_324_P_0.55,-314969/625000,-51024978/78125,-0.5039504,-653.1197184,1296,SOS-R `J2_11-20`,ready,\"RPC, SOS-O, SOS-R — open, cylindrical and large square lattices, 71 cells (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",2564,2,73210e7142ecaa29a808550e871fd410080a791f,https://github.com/jjoshua2/open-problems/blob/a03039713707883b1a63730b47561e9725e66a53/CERTIFIED_LOWER_BOUNDS.md#L2564",
+      "J1J2/square_400_P_0.5,-12647613999/25000000000,-12647613999/15625000,-0.5059045599600001,-809.447295936,1600,SOS-W-STRICT70,\"ready, fully strict RPC/chord; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6659,4,73210e7142ecaa29a808550e871fd410080a791f,https://github.com/jjoshua2/open-problems/blob/a03039713707883b1a63730b47561e9725e66a53/CERTIFIED_LOWER_BOUNDS.md#L6659",
+      "J1J2/square_64_P_0.45,-258726360319/500000000000,-258726360319/1953125000,-0.517452720638,-132.467896483328,256,SOS-W-STRICT70,\"ready, fully strict direct; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6664,5,73210e7142ecaa29a808550e871fd410080a791f,https://github.com/jjoshua2/open-problems/blob/a03039713707883b1a63730b47561e9725e66a53/CERTIFIED_LOWER_BOUNDS.md#L6664",
+      "J1J2/square_64_P_0.5,-506367385731/1000000000000,-506367385731/3906250000,-0.506367385731,-129.630050747136,256,SOS-W-STRICT70,\"ready, fully strict direct; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6666,5,73210e7142ecaa29a808550e871fd410080a791f,https://github.com/jjoshua2/open-problems/blob/a03039713707883b1a63730b47561e9725e66a53/CERTIFIED_LOWER_BOUNDS.md#L6666",
+      "J1J2/square_64_P_0.55,-499018278541/1000000000000,-499018278541/3906250000,-0.499018278541,-127.748679306496,256,SOS-W-STRICT70,\"ready, fully strict direct; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6668,4,73210e7142ecaa29a808550e871fd410080a791f,https://github.com/jjoshua2/open-problems/blob/a03039713707883b1a63730b47561e9725e66a53/CERTIFIED_LOWER_BOUNDS.md#L6668"
+    ]
+  }
+}
