@@ -1,0 +1,12 @@
+{
+  "scope": "Exact lattice-resolved finite MW denominator refinement, 79 material gains, 15 new T4 rescues",
+  "files": {
+    "verify.py": "1ca56b92075b1c6035dda391a016b843c7c78360",
+    "rows.json": "16e89134f49a701fc9f3a38850315476c3ad1bf4",
+    "replay.log": "ad4a76d31532dbd1585a97d08cb2b811ae5b1bce",
+    "prior_rows.json": "6eb2a2d8a28eec905f562fff0f280f26b03adbd1",
+    "source_readback.json": "8daabd7994341688b81ee66c2dd73dac8a05267e",
+    "README.md": "3be0c61a0c6bd67c4f9986e7c65f012bf170247f"
+  },
+  "prior": "e3c88069232a641187358b49e86bc412f0d8bbc9"
+}

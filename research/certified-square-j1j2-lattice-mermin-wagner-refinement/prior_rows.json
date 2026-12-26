@@ -1,0 +1,3935 @@
+{
+  "Ss": {
+    "4": {
+      "S": "297/40",
+      "groups": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          8,
+          1
+        ]
+      ]
+    },
+    "6": {
+      "S": "1180/117",
+      "groups": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          13,
+          4
+        ],
+        [
+          18,
+          1
+        ]
+      ]
+    },
+    "8": {
+      "S": "6329579/530400",
+      "groups": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          17,
+          4
+        ],
+        [
+          18,
+          4
+        ],
+        [
+          20,
+          4
+        ],
+        [
+          25,
+          4
+        ],
+        [
+          32,
+          1
+        ]
+      ]
+    },
+    "10": {
+      "S": "2105508833/157661400",
+      "groups": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          16,
+          4
+        ],
+        [
+          17,
+          8
+        ],
+        [
+          18,
+          4
+        ],
+        [
+          20,
+          8
+        ],
+        [
+          25,
+          10
+        ],
+        [
+          26,
+          4
+        ],
+        [
+          29,
+          4
+        ],
+        [
+          32,
+          4
+        ],
+        [
+          34,
+          4
+        ],
+        [
+          41,
+          4
+        ],
+        [
+          50,
+          1
+        ]
+      ]
+    },
+    "12": {
+      "S": "16549549089/1140518525",
+      "groups": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          16,
+          4
+        ],
+        [
+          17,
+          8
+        ],
+        [
+          18,
+          4
+        ],
+        [
+          20,
+          8
+        ],
+        [
+          25,
+          12
+        ],
+        [
+          26,
+          8
+        ],
+        [
+          29,
+          8
+        ],
+        [
+          32,
+          4
+        ],
+        [
+          34,
+          8
+        ],
+        [
+          36,
+          2
+        ],
+        [
+          37,
+          4
+        ],
+        [
+          40,
+          4
+        ],
+        [
+          41,
+          8
+        ],
+        [
+          45,
+          4
+        ],
+        [
+          50,
+          4
+        ],
+        [
+          52,
+          4
+        ],
+        [
+          61,
+          4
+        ],
+        [
+          72,
+          1
+        ]
+      ]
+    },
+    "14": {
+      "S": "42931080670488947/2772363306421800",
+      "groups": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          16,
+          4
+        ],
+        [
+          17,
+          8
+        ],
+        [
+          18,
+          4
+        ],
+        [
+          20,
+          8
+        ],
+        [
+          25,
+          12
+        ],
+        [
+          26,
+          8
+        ],
+        [
+          29,
+          8
+        ],
+        [
+          32,
+          4
+        ],
+        [
+          34,
+          8
+        ],
+        [
+          36,
+          4
+        ],
+        [
+          37,
+          8
+        ],
+        [
+          40,
+          8
+        ],
+        [
+          41,
+          8
+        ],
+        [
+          45,
+          8
+        ],
+        [
+          49,
+          2
+        ],
+        [
+          50,
+          8
+        ],
+        [
+          52,
+          8
+        ],
+        [
+          53,
+          4
+        ],
+        [
+          58,
+          4
+        ],
+        [
+          61,
+          8
+        ],
+        [
+          65,
+          4
+        ],
+        [
+          72,
+          4
+        ],
+        [
+          74,
+          4
+        ],
+        [
+          85,
+          4
+        ],
+        [
+          98,
+          1
+        ]
+      ]
+    },
+    "16": {
+      "S": "531748697504482971896633/32565776278494961756800",
+      "groups": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          16,
+          4
+        ],
+        [
+          17,
+          8
+        ],
+        [
+          18,
+          4
+        ],
+        [
+          20,
+          8
+        ],
+        [
+          25,
+          12
+        ],
+        [
+          26,
+          8
+        ],
+        [
+          29,
+          8
+        ],
+        [
+          32,
+          4
+        ],
+        [
+          34,
+          8
+        ],
+        [
+          36,
+          4
+        ],
+        [
+          37,
+          8
+        ],
+        [
+          40,
+          8
+        ],
+        [
+          41,
+          8
+        ],
+        [
+          45,
+          8
+        ],
+        [
+          49,
+          4
+        ],
+        [
+          50,
+          12
+        ],
+        [
+          52,
+          8
+        ],
+        [
+          53,
+          8
+        ],
+        [
+          58,
+          8
+        ],
+        [
+          61,
+          8
+        ],
+        [
+          64,
+          2
+        ],
+        [
+          65,
+          12
+        ],
+        [
+          68,
+          4
+        ],
+        [
+          72,
+          4
+        ],
+        [
+          73,
+          4
+        ],
+        [
+          74,
+          8
+        ],
+        [
+          80,
+          4
+        ],
+        [
+          85,
+          8
+        ],
+        [
+          89,
+          4
+        ],
+        [
+          98,
+          4
+        ],
+        [
+          100,
+          4
+        ],
+        [
+          113,
+          4
+        ],
+        [
+          128,
+          1
+        ]
+      ]
+    },
+    "18": {
+      "S": "4853357937698753776020107/284299226911261016136864",
+      "groups": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          16,
+          4
+        ],
+        [
+          17,
+          8
+        ],
+        [
+          18,
+          4
+        ],
+        [
+          20,
+          8
+        ],
+        [
+          25,
+          12
+        ],
+        [
+          26,
+          8
+        ],
+        [
+          29,
+          8
+        ],
+        [
+          32,
+          4
+        ],
+        [
+          34,
+          8
+        ],
+        [
+          36,
+          4
+        ],
+        [
+          37,
+          8
+        ],
+        [
+          40,
+          8
+        ],
+        [
+          41,
+          8
+        ],
+        [
+          45,
+          8
+        ],
+        [
+          49,
+          4
+        ],
+        [
+          50,
+          12
+        ],
+        [
+          52,
+          8
+        ],
+        [
+          53,
+          8
+        ],
+        [
+          58,
+          8
+        ],
+        [
+          61,
+          8
+        ],
+        [
+          64,
+          4
+        ],
+        [
+          65,
+          16
+        ],
+        [
+          68,
+          8
+        ],
+        [
+          72,
+          4
+        ],
+        [
+          73,
+          8
+        ],
+        [
+          74,
+          8
+        ],
+        [
+          80,
+          8
+        ],
+        [
+          81,
+          2
+        ],
+        [
+          82,
+          4
+        ],
+        [
+          85,
+          12
+        ],
+        [
+          89,
+          8
+        ],
+        [
+          90,
+          4
+        ],
+        [
+          97,
+          4
+        ],
+        [
+          98,
+          4
+        ],
+        [
+          100,
+          8
+        ],
+        [
+          106,
+          4
+        ],
+        [
+          113,
+          8
+        ],
+        [
+          117,
+          4
+        ],
+        [
+          128,
+          4
+        ],
+        [
+          130,
+          4
+        ],
+        [
+          145,
+          4
+        ],
+        [
+          162,
+          1
+        ]
+      ]
+    },
+    "20": {
+      "S": "62375753278299169629314906895690617/3517038739538454582135153880956000",
+      "groups": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          16,
+          4
+        ],
+        [
+          17,
+          8
+        ],
+        [
+          18,
+          4
+        ],
+        [
+          20,
+          8
+        ],
+        [
+          25,
+          12
+        ],
+        [
+          26,
+          8
+        ],
+        [
+          29,
+          8
+        ],
+        [
+          32,
+          4
+        ],
+        [
+          34,
+          8
+        ],
+        [
+          36,
+          4
+        ],
+        [
+          37,
+          8
+        ],
+        [
+          40,
+          8
+        ],
+        [
+          41,
+          8
+        ],
+        [
+          45,
+          8
+        ],
+        [
+          49,
+          4
+        ],
+        [
+          50,
+          12
+        ],
+        [
+          52,
+          8
+        ],
+        [
+          53,
+          8
+        ],
+        [
+          58,
+          8
+        ],
+        [
+          61,
+          8
+        ],
+        [
+          64,
+          4
+        ],
+        [
+          65,
+          16
+        ],
+        [
+          68,
+          8
+        ],
+        [
+          72,
+          4
+        ],
+        [
+          73,
+          8
+        ],
+        [
+          74,
+          8
+        ],
+        [
+          80,
+          8
+        ],
+        [
+          81,
+          4
+        ],
+        [
+          82,
+          8
+        ],
+        [
+          85,
+          16
+        ],
+        [
+          89,
+          8
+        ],
+        [
+          90,
+          8
+        ],
+        [
+          97,
+          8
+        ],
+        [
+          98,
+          4
+        ],
+        [
+          100,
+          10
+        ],
+        [
+          101,
+          4
+        ],
+        [
+          104,
+          4
+        ],
+        [
+          106,
+          8
+        ],
+        [
+          109,
+          4
+        ],
+        [
+          113,
+          8
+        ],
+        [
+          116,
+          4
+        ],
+        [
+          117,
+          8
+        ],
+        [
+          125,
+          4
+        ],
+        [
+          128,
+          4
+        ],
+        [
+          130,
+          8
+        ],
+        [
+          136,
+          4
+        ],
+        [
+          145,
+          8
+        ],
+        [
+          149,
+          4
+        ],
+        [
+          162,
+          4
+        ],
+        [
+          164,
+          4
+        ],
+        [
+          181,
+          4
+        ],
+        [
+          200,
+          1
+        ]
+      ]
+    }
+  },
+  "out": [
+    {
+      "L": 8,
+      "J": "9/20",
+      "T": "1/10",
+      "component": "17/192",
+      "vector": "17/64",
+      "harmonic_vector": "17/64",
+      "universal": "17/64",
+      "simple_pair": "17/64",
+      "selected": "17/64",
+      "c": "9196/245",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "265625000000"
+    },
+    {
+      "L": 8,
+      "J": "9/20",
+      "T": "1/2",
+      "component": "17/192",
+      "vector": "17/64",
+      "harmonic_vector": "17/64",
+      "universal": "17/64",
+      "simple_pair": "17/64",
+      "selected": "17/64",
+      "c": "9196/245",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "265625000000"
+    },
+    {
+      "L": 8,
+      "J": "9/20",
+      "T": "1",
+      "component": "17/192",
+      "vector": "17/64",
+      "harmonic_vector": "17/64",
+      "universal": "17/64",
+      "simple_pair": "17/64",
+      "selected": "17/64",
+      "c": "9196/245",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "265625000000"
+    },
+    {
+      "L": 8,
+      "J": "9/20",
+      "T": "2",
+      "component": "17/192",
+      "vector": "17/64",
+      "harmonic_vector": "17/64",
+      "universal": "17/64",
+      "simple_pair": "17/64",
+      "selected": "17/64",
+      "c": "133342/3675",
+      "factor": "29/30",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "265625000000"
+    },
+    {
+      "L": 8,
+      "J": "9/20",
+      "T": "4",
+      "component": "17/192",
+      "vector": "17/64",
+      "harmonic_vector": "17/64",
+      "universal": "17/64",
+      "simple_pair": "17/64",
+      "selected": "17/64",
+      "c": "66671/3675",
+      "factor": "29/60",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "265625000000"
+    },
+    {
+      "L": 8,
+      "J": "9/20",
+      "T": "8",
+      "component": "22190666011/500000000000",
+      "vector": "66571998033/500000000000",
+      "harmonic_vector": "3202992207974898053734227/18106428550000000000000000",
+      "universal": "17/64",
+      "simple_pair": "1947/10240",
+      "selected": "66571998033/500000000000",
+      "c": "66671/7350",
+      "factor": "29/120",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "133143996066"
+    },
+    {
+      "L": 8,
+      "J": "9/20",
+      "T": "16",
+      "component": "9425524051/500000000000",
+      "vector": "28276572153/500000000000",
+      "harmonic_vector": "11388817964587619757413199/90532142750000000000000000",
+      "universal": "17/64",
+      "simple_pair": "2067/20480",
+      "selected": "28276572153/500000000000",
+      "c": "66671/14700",
+      "factor": "29/240",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "56553144306"
+    },
+    {
+      "L": 8,
+      "J": "9/20",
+      "T": "32",
+      "component": "607413849/62500000000",
+      "vector": "1822241547/62500000000",
+      "harmonic_vector": "10164649192395756845344077/90532142750000000000000000",
+      "universal": "17/64",
+      "simple_pair": "2307/40960",
+      "selected": "1822241547/62500000000",
+      "c": "66671/29400",
+      "factor": "29/480",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "29155864752"
+    },
+    {
+      "L": 8,
+      "J": "1/2",
+      "T": "1/10",
+      "component": "17/192",
+      "vector": "17/64",
+      "harmonic_vector": "17/64",
+      "universal": "17/64",
+      "simple_pair": "17/64",
+      "selected": "17/64",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "265625000000"
+    },
+    {
+      "L": 8,
+      "J": "1/2",
+      "T": "1/2",
+      "component": "17/192",
+      "vector": "17/64",
+      "harmonic_vector": "17/64",
+      "universal": "17/64",
+      "simple_pair": "17/64",
+      "selected": "17/64",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "265625000000"
+    },
+    {
+      "L": 8,
+      "J": "1/2",
+      "T": "1",
+      "component": "17/192",
+      "vector": "17/64",
+      "harmonic_vector": "17/64",
+      "universal": "17/64",
+      "simple_pair": "17/64",
+      "selected": "17/64",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "265625000000"
+    },
+    {
+      "L": 8,
+      "J": "1/2",
+      "T": "2",
+      "component": "17/192",
+      "vector": "17/64",
+      "harmonic_vector": "17/64",
+      "universal": "17/64",
+      "simple_pair": "17/64",
+      "selected": "17/64",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "265625000000"
+    },
+    {
+      "L": 8,
+      "J": "1/2",
+      "T": "4",
+      "component": "17/192",
+      "vector": "17/64",
+      "harmonic_vector": "17/64",
+      "universal": "17/64",
+      "simple_pair": "17/64",
+      "selected": "17/64",
+      "c": "968/49",
+      "factor": "1/2",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "265625000000"
+    },
+    {
+      "L": 8,
+      "J": "1/2",
+      "T": "8",
+      "component": "23489484787/500000000000",
+      "vector": "70468454361/500000000000",
+      "harmonic_vector": "16546440551056491503666277/90532142750000000000000000",
+      "universal": "17/64",
+      "simple_pair": "201/1024",
+      "selected": "70468454361/500000000000",
+      "c": "484/49",
+      "factor": "1/4",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "140936908722"
+    },
+    {
+      "L": 8,
+      "J": "1/2",
+      "T": "16",
+      "component": "19773111699/1000000000000",
+      "vector": "59319335097/1000000000000",
+      "harmonic_vector": "1441423087607541773300553/11316517843750000000000000",
+      "universal": "17/64",
+      "simple_pair": "213/2048",
+      "selected": "59319335097/1000000000000",
+      "c": "242/49",
+      "factor": "1/8",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "59319335097"
+    },
+    {
+      "L": 8,
+      "J": "1/2",
+      "T": "32",
+      "component": "10055000637/1000000000000",
+      "vector": "30165001911/1000000000000",
+      "harmonic_vector": "2040316363560280560956487/18106428550000000000000000",
+      "universal": "17/64",
+      "simple_pair": "237/4096",
+      "selected": "30165001911/1000000000000",
+      "c": "121/49",
+      "factor": "1/16",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "30165001911"
+    },
+    {
+      "L": 8,
+      "J": "11/20",
+      "T": "1/10",
+      "component": "17/192",
+      "vector": "17/64",
+      "harmonic_vector": "17/64",
+      "universal": "17/64",
+      "simple_pair": "17/64",
+      "selected": "17/64",
+      "c": "1452/35",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "265625000000"
+    },
+    {
+      "L": 8,
+      "J": "11/20",
+      "T": "1/2",
+      "component": "17/192",
+      "vector": "17/64",
+      "harmonic_vector": "17/64",
+      "universal": "17/64",
+      "simple_pair": "17/64",
+      "selected": "17/64",
+      "c": "1452/35",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "265625000000"
+    },
+    {
+      "L": 8,
+      "J": "11/20",
+      "T": "1",
+      "component": "17/192",
+      "vector": "17/64",
+      "harmonic_vector": "17/64",
+      "universal": "17/64",
+      "simple_pair": "17/64",
+      "selected": "17/64",
+      "c": "1452/35",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "265625000000"
+    },
+    {
+      "L": 8,
+      "J": "11/20",
+      "T": "2",
+      "component": "17/192",
+      "vector": "17/64",
+      "harmonic_vector": "17/64",
+      "universal": "17/64",
+      "simple_pair": "17/64",
+      "selected": "17/64",
+      "c": "1452/35",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "265625000000"
+    },
+    {
+      "L": 8,
+      "J": "11/20",
+      "T": "4",
+      "component": "17/192",
+      "vector": "17/64",
+      "harmonic_vector": "17/64",
+      "universal": "17/64",
+      "simple_pair": "17/64",
+      "selected": "17/64",
+      "c": "3751/175",
+      "factor": "31/60",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "265625000000"
+    },
+    {
+      "L": 8,
+      "J": "11/20",
+      "T": "8",
+      "component": "49610968377/1000000000000",
+      "vector": "148832905131/1000000000000",
+      "harmonic_vector": "2442440910259832071658211/12933163250000000000000000",
+      "universal": "17/64",
+      "simple_pair": "2073/10240",
+      "selected": "148832905131/1000000000000",
+      "c": "3751/350",
+      "factor": "31/120",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "148832905131"
+    },
+    {
+      "L": 8,
+      "J": "11/20",
+      "T": "16",
+      "component": "20709256431/1000000000000",
+      "vector": "62127769293/1000000000000",
+      "harmonic_vector": "333693483250529722143681/2586632650000000000000000",
+      "universal": "17/64",
+      "simple_pair": "2193/20480",
+      "selected": "62127769293/1000000000000",
+      "c": "3751/700",
+      "factor": "31/240",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "62127769293"
+    },
+    {
+      "L": 8,
+      "J": "11/20",
+      "T": "32",
+      "component": "2599008073/250000000000",
+      "vector": "7797024219/250000000000",
+      "harmonic_vector": "1462853517825066702704577/12933163250000000000000000",
+      "universal": "17/64",
+      "simple_pair": "2433/40960",
+      "selected": "7797024219/250000000000",
+      "c": "3751/1400",
+      "factor": "31/480",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "31188096876"
+    },
+    {
+      "L": 10,
+      "J": "9/20",
+      "T": "1/10",
+      "component": "13/150",
+      "vector": "13/50",
+      "harmonic_vector": "13/50",
+      "universal": "13/50",
+      "simple_pair": "13/50",
+      "selected": "13/50",
+      "c": "9196/245",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "260000000000"
+    },
+    {
+      "L": 10,
+      "J": "9/20",
+      "T": "1/2",
+      "component": "13/150",
+      "vector": "13/50",
+      "harmonic_vector": "13/50",
+      "universal": "13/50",
+      "simple_pair": "13/50",
+      "selected": "13/50",
+      "c": "9196/245",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "260000000000"
+    },
+    {
+      "L": 10,
+      "J": "9/20",
+      "T": "1",
+      "component": "13/150",
+      "vector": "13/50",
+      "harmonic_vector": "13/50",
+      "universal": "13/50",
+      "simple_pair": "13/50",
+      "selected": "13/50",
+      "c": "9196/245",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "260000000000"
+    },
+    {
+      "L": 10,
+      "J": "9/20",
+      "T": "2",
+      "component": "13/150",
+      "vector": "13/50",
+      "harmonic_vector": "13/50",
+      "universal": "13/50",
+      "simple_pair": "13/50",
+      "selected": "13/50",
+      "c": "133342/3675",
+      "factor": "29/30",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "260000000000"
+    },
+    {
+      "L": 10,
+      "J": "9/20",
+      "T": "4",
+      "component": "13/150",
+      "vector": "13/50",
+      "harmonic_vector": "13/50",
+      "universal": "13/50",
+      "simple_pair": "13/50",
+      "selected": "13/50",
+      "c": "66671/3675",
+      "factor": "29/60",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "260000000000"
+    },
+    {
+      "L": 10,
+      "J": "9/20",
+      "T": "8",
+      "component": "38085886409/1000000000000",
+      "vector": "114257659227/1000000000000",
+      "harmonic_vector": "4696555701718544824405565697/29655187504250000000000000000",
+      "universal": "13/50",
+      "simple_pair": "2991/16000",
+      "selected": "114257659227/1000000000000",
+      "c": "66671/7350",
+      "factor": "29/120",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "114257659227"
+    },
+    {
+      "L": 10,
+      "J": "9/20",
+      "T": "16",
+      "component": "15364520359/1000000000000",
+      "vector": "46093561077/1000000000000",
+      "harmonic_vector": "2689995038883097708022588367/23724150003400000000000000000",
+      "universal": "13/50",
+      "simple_pair": "3111/32000",
+      "selected": "46093561077/1000000000000",
+      "c": "66671/14700",
+      "factor": "29/240",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "46093561077"
+    },
+    {
+      "L": 10,
+      "J": "9/20",
+      "T": "32",
+      "component": "7384575517/1000000000000",
+      "vector": "22153726551/1000000000000",
+      "harmonic_vector": "2411980425357887977475999649/23724150003400000000000000000",
+      "universal": "13/50",
+      "simple_pair": "3351/64000",
+      "selected": "22153726551/1000000000000",
+      "c": "66671/29400",
+      "factor": "29/480",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "22153726551"
+    },
+    {
+      "L": 10,
+      "J": "1/2",
+      "T": "1/10",
+      "component": "13/150",
+      "vector": "13/50",
+      "harmonic_vector": "13/50",
+      "universal": "13/50",
+      "simple_pair": "13/50",
+      "selected": "13/50",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "260000000000"
+    },
+    {
+      "L": 10,
+      "J": "1/2",
+      "T": "1/2",
+      "component": "13/150",
+      "vector": "13/50",
+      "harmonic_vector": "13/50",
+      "universal": "13/50",
+      "simple_pair": "13/50",
+      "selected": "13/50",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "260000000000"
+    },
+    {
+      "L": 10,
+      "J": "1/2",
+      "T": "1",
+      "component": "13/150",
+      "vector": "13/50",
+      "harmonic_vector": "13/50",
+      "universal": "13/50",
+      "simple_pair": "13/50",
+      "selected": "13/50",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "260000000000"
+    },
+    {
+      "L": 10,
+      "J": "1/2",
+      "T": "2",
+      "component": "13/150",
+      "vector": "13/50",
+      "harmonic_vector": "13/50",
+      "universal": "13/50",
+      "simple_pair": "13/50",
+      "selected": "13/50",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "260000000000"
+    },
+    {
+      "L": 10,
+      "J": "1/2",
+      "T": "4",
+      "component": "13/150",
+      "vector": "13/50",
+      "harmonic_vector": "13/50",
+      "universal": "13/50",
+      "simple_pair": "13/50",
+      "selected": "13/50",
+      "c": "968/49",
+      "factor": "1/2",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "260000000000"
+    },
+    {
+      "L": 10,
+      "J": "1/2",
+      "T": "8",
+      "component": "40465453951/1000000000000",
+      "vector": "121396361853/1000000000000",
+      "harmonic_vector": "606391836059850658116484653/3706898438031250000000000000",
+      "universal": "13/50",
+      "simple_pair": "309/1600",
+      "selected": "121396361853/1000000000000",
+      "c": "484/49",
+      "factor": "1/4",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "121396361853"
+    },
+    {
+      "L": 10,
+      "J": "1/2",
+      "T": "16",
+      "component": "16178269733/1000000000000",
+      "vector": "48534809199/1000000000000",
+      "harmonic_vector": "3403173180412189851201038439/29655187504250000000000000000",
+      "universal": "13/50",
+      "simple_pair": "321/3200",
+      "selected": "48534809199/1000000000000",
+      "c": "242/49",
+      "factor": "1/8",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "48534809199"
+    },
+    {
+      "L": 10,
+      "J": "1/2",
+      "T": "32",
+      "component": "7675546709/1000000000000",
+      "vector": "23026640127/1000000000000",
+      "harmonic_vector": "3025407061397879668720100943/29655187504250000000000000000",
+      "universal": "13/50",
+      "simple_pair": "69/1280",
+      "selected": "23026640127/1000000000000",
+      "c": "121/49",
+      "factor": "1/16",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "23026640127"
+    },
+    {
+      "L": 10,
+      "J": "11/20",
+      "T": "1/10",
+      "component": "13/150",
+      "vector": "13/50",
+      "harmonic_vector": "13/50",
+      "universal": "13/50",
+      "simple_pair": "13/50",
+      "selected": "13/50",
+      "c": "1452/35",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "260000000000"
+    },
+    {
+      "L": 10,
+      "J": "11/20",
+      "T": "1/2",
+      "component": "13/150",
+      "vector": "13/50",
+      "harmonic_vector": "13/50",
+      "universal": "13/50",
+      "simple_pair": "13/50",
+      "selected": "13/50",
+      "c": "1452/35",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "260000000000"
+    },
+    {
+      "L": 10,
+      "J": "11/20",
+      "T": "1",
+      "component": "13/150",
+      "vector": "13/50",
+      "harmonic_vector": "13/50",
+      "universal": "13/50",
+      "simple_pair": "13/50",
+      "selected": "13/50",
+      "c": "1452/35",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "260000000000"
+    },
+    {
+      "L": 10,
+      "J": "11/20",
+      "T": "2",
+      "component": "13/150",
+      "vector": "13/50",
+      "harmonic_vector": "13/50",
+      "universal": "13/50",
+      "simple_pair": "13/50",
+      "selected": "13/50",
+      "c": "1452/35",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "260000000000"
+    },
+    {
+      "L": 10,
+      "J": "11/20",
+      "T": "4",
+      "component": "13/150",
+      "vector": "13/50",
+      "harmonic_vector": "13/50",
+      "universal": "13/50",
+      "simple_pair": "13/50",
+      "selected": "13/50",
+      "c": "3751/175",
+      "factor": "31/60",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "260000000000"
+    },
+    {
+      "L": 10,
+      "J": "11/20",
+      "T": "8",
+      "component": "10724475291/250000000000",
+      "vector": "32173425873/250000000000",
+      "harmonic_vector": "260336808274006254438369891/1540529221000000000000000000",
+      "universal": "13/50",
+      "simple_pair": "3189/16000",
+      "selected": "32173425873/250000000000",
+      "c": "3751/350",
+      "factor": "31/120",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "128693703492"
+    },
+    {
+      "L": 10,
+      "J": "11/20",
+      "T": "16",
+      "component": "4252389241/250000000000",
+      "vector": "12757167723/250000000000",
+      "harmonic_vector": "11186397347751382887293787/96283076312500000000000000",
+      "universal": "13/50",
+      "simple_pair": "3309/32000",
+      "selected": "12757167723/250000000000",
+      "c": "3751/700",
+      "factor": "31/240",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "51028670892"
+    },
+    {
+      "L": 10,
+      "J": "11/20",
+      "T": "32",
+      "component": "7972269501/1000000000000",
+      "vector": "23916808503/1000000000000",
+      "harmonic_vector": "54218837780392832387293401/529556919718750000000000000",
+      "universal": "13/50",
+      "simple_pair": "3549/64000",
+      "selected": "23916808503/1000000000000",
+      "c": "3751/1400",
+      "factor": "31/480",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "23916808503"
+    },
+    {
+      "L": 12,
+      "J": "9/20",
+      "T": "1/10",
+      "component": "37/432",
+      "vector": "37/144",
+      "harmonic_vector": "37/144",
+      "universal": "37/144",
+      "simple_pair": "37/144",
+      "selected": "37/144",
+      "c": "9196/245",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "256944444445"
+    },
+    {
+      "L": 12,
+      "J": "9/20",
+      "T": "1/2",
+      "component": "37/432",
+      "vector": "37/144",
+      "harmonic_vector": "37/144",
+      "universal": "37/144",
+      "simple_pair": "37/144",
+      "selected": "37/144",
+      "c": "9196/245",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "256944444445"
+    },
+    {
+      "L": 12,
+      "J": "9/20",
+      "T": "1",
+      "component": "37/432",
+      "vector": "37/144",
+      "harmonic_vector": "37/144",
+      "universal": "37/144",
+      "simple_pair": "37/144",
+      "selected": "37/144",
+      "c": "9196/245",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "256944444445"
+    },
+    {
+      "L": 12,
+      "J": "9/20",
+      "T": "2",
+      "component": "37/432",
+      "vector": "37/144",
+      "harmonic_vector": "37/144",
+      "universal": "37/144",
+      "simple_pair": "37/144",
+      "selected": "37/144",
+      "c": "133342/3675",
+      "factor": "29/30",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "256944444445"
+    },
+    {
+      "L": 12,
+      "J": "9/20",
+      "T": "4",
+      "component": "37/432",
+      "vector": "37/144",
+      "harmonic_vector": "37/144",
+      "universal": "37/144",
+      "simple_pair": "37/144",
+      "selected": "37/144",
+      "c": "66671/3675",
+      "factor": "29/60",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "256944444445"
+    },
+    {
+      "L": 12,
+      "J": "9/20",
+      "T": "8",
+      "component": "34022120909/1000000000000",
+      "vector": "102066362727/1000000000000",
+      "harmonic_vector": "13476578673430325422240639829/92269872081100000000000000000",
+      "universal": "37/144",
+      "simple_pair": "4267/23040",
+      "selected": "102066362727/1000000000000",
+      "c": "66671/7350",
+      "factor": "29/120",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "102066362727"
+    },
+    {
+      "L": 12,
+      "J": "9/20",
+      "T": "16",
+      "component": "3309784487/250000000000",
+      "vector": "9929353461/250000000000",
+      "harmonic_vector": "387584013992730298069557273389/3690794883244000000000000000000",
+      "universal": "37/144",
+      "simple_pair": "4387/46080",
+      "selected": "9929353461/250000000000",
+      "c": "66671/14700",
+      "factor": "29/240",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "39717413844"
+    },
+    {
+      "L": 12,
+      "J": "9/20",
+      "T": "32",
+      "component": "3014355447/500000000000",
+      "vector": "9043066341/500000000000",
+      "harmonic_vector": "697026754359168320157624394423/7381589766488000000000000000000",
+      "universal": "37/144",
+      "simple_pair": "4627/92160",
+      "selected": "9043066341/500000000000",
+      "c": "66671/29400",
+      "factor": "29/480",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "18086132682"
+    },
+    {
+      "L": 12,
+      "J": "1/2",
+      "T": "1/10",
+      "component": "37/432",
+      "vector": "37/144",
+      "harmonic_vector": "37/144",
+      "universal": "37/144",
+      "simple_pair": "37/144",
+      "selected": "37/144",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "256944444445"
+    },
+    {
+      "L": 12,
+      "J": "1/2",
+      "T": "1/2",
+      "component": "37/432",
+      "vector": "37/144",
+      "harmonic_vector": "37/144",
+      "universal": "37/144",
+      "simple_pair": "37/144",
+      "selected": "37/144",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "256944444445"
+    },
+    {
+      "L": 12,
+      "J": "1/2",
+      "T": "1",
+      "component": "37/432",
+      "vector": "37/144",
+      "harmonic_vector": "37/144",
+      "universal": "37/144",
+      "simple_pair": "37/144",
+      "selected": "37/144",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "256944444445"
+    },
+    {
+      "L": 12,
+      "J": "1/2",
+      "T": "2",
+      "component": "37/432",
+      "vector": "37/144",
+      "harmonic_vector": "37/144",
+      "universal": "37/144",
+      "simple_pair": "37/144",
+      "selected": "37/144",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "256944444445"
+    },
+    {
+      "L": 12,
+      "J": "1/2",
+      "T": "4",
+      "component": "37/432",
+      "vector": "37/144",
+      "harmonic_vector": "37/144",
+      "universal": "37/144",
+      "simple_pair": "37/144",
+      "selected": "37/144",
+      "c": "968/49",
+      "factor": "1/2",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "256944444445"
+    },
+    {
+      "L": 12,
+      "J": "1/2",
+      "T": "8",
+      "component": "18110501991/500000000000",
+      "vector": "54331505973/500000000000",
+      "harmonic_vector": "556711276005734044853436761397/3690794883244000000000000000000",
+      "universal": "37/144",
+      "simple_pair": "49/256",
+      "selected": "54331505973/500000000000",
+      "c": "484/49",
+      "factor": "1/4",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "108663011946"
+    },
+    {
+      "L": 12,
+      "J": "1/2",
+      "T": "16",
+      "component": "13973208159/1000000000000",
+      "vector": "41919624477/1000000000000",
+      "harmonic_vector": "392172011768581624860853965879/3690794883244000000000000000000",
+      "universal": "37/144",
+      "simple_pair": "151/1536",
+      "selected": "41919624477/1000000000000",
+      "c": "242/49",
+      "factor": "1/8",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "41919624477"
+    },
+    {
+      "L": 12,
+      "J": "1/2",
+      "T": "32",
+      "component": "314581663/50000000000",
+      "vector": "943744989/50000000000",
+      "harmonic_vector": "4371031508999428043133433047/46134936040550000000000000000",
+      "universal": "37/144",
+      "simple_pair": "53/1024",
+      "selected": "943744989/50000000000",
+      "c": "121/49",
+      "factor": "1/16",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "18874899780"
+    },
+    {
+      "L": 12,
+      "J": "11/20",
+      "T": "1/10",
+      "component": "37/432",
+      "vector": "37/144",
+      "harmonic_vector": "37/144",
+      "universal": "37/144",
+      "simple_pair": "37/144",
+      "selected": "37/144",
+      "c": "1452/35",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "256944444445"
+    },
+    {
+      "L": 12,
+      "J": "11/20",
+      "T": "1/2",
+      "component": "37/432",
+      "vector": "37/144",
+      "harmonic_vector": "37/144",
+      "universal": "37/144",
+      "simple_pair": "37/144",
+      "selected": "37/144",
+      "c": "1452/35",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "256944444445"
+    },
+    {
+      "L": 12,
+      "J": "11/20",
+      "T": "1",
+      "component": "37/432",
+      "vector": "37/144",
+      "harmonic_vector": "37/144",
+      "universal": "37/144",
+      "simple_pair": "37/144",
+      "selected": "37/144",
+      "c": "1452/35",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "256944444445"
+    },
+    {
+      "L": 12,
+      "J": "11/20",
+      "T": "2",
+      "component": "37/432",
+      "vector": "37/144",
+      "harmonic_vector": "37/144",
+      "universal": "37/144",
+      "simple_pair": "37/144",
+      "selected": "37/144",
+      "c": "1452/35",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "256944444445"
+    },
+    {
+      "L": 12,
+      "J": "11/20",
+      "T": "4",
+      "component": "37/432",
+      "vector": "37/144",
+      "harmonic_vector": "37/144",
+      "universal": "37/144",
+      "simple_pair": "37/144",
+      "selected": "37/144",
+      "c": "3751/175",
+      "factor": "31/60",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "256944444445"
+    },
+    {
+      "L": 12,
+      "J": "11/20",
+      "T": "8",
+      "component": "2404240023/62500000000",
+      "vector": "7212720069/62500000000",
+      "harmonic_vector": "32859003329350348482102609771/210902564756800000000000000000",
+      "universal": "37/144",
+      "simple_pair": "4553/23040",
+      "selected": "7212720069/62500000000",
+      "c": "3751/350",
+      "factor": "31/120",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "115403521104"
+    },
+    {
+      "L": 12,
+      "J": "11/20",
+      "T": "16",
+      "component": "920190407/62500000000",
+      "vector": "2760571221/62500000000",
+      "harmonic_vector": "113411004684659094016339707747/1054512823784000000000000000000",
+      "universal": "37/144",
+      "simple_pair": "4673/46080",
+      "selected": "2760571221/62500000000",
+      "c": "3751/700",
+      "factor": "31/240",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "44169139536"
+    },
+    {
+      "L": 12,
+      "J": "11/20",
+      "T": "32",
+      "component": "6559371621/1000000000000",
+      "vector": "19678114863/1000000000000",
+      "harmonic_vector": "3133023136535274038372326713/32953525743250000000000000000",
+      "universal": "37/144",
+      "simple_pair": "4913/92160",
+      "selected": "19678114863/1000000000000",
+      "c": "3751/1400",
+      "factor": "31/480",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "19678114863"
+    },
+    {
+      "L": 14,
+      "J": "9/20",
+      "T": "1/10",
+      "component": "25/294",
+      "vector": "25/98",
+      "harmonic_vector": "25/98",
+      "universal": "25/98",
+      "simple_pair": "25/98",
+      "selected": "25/98",
+      "c": "9196/245",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "255102040817"
+    },
+    {
+      "L": 14,
+      "J": "9/20",
+      "T": "1/2",
+      "component": "25/294",
+      "vector": "25/98",
+      "harmonic_vector": "25/98",
+      "universal": "25/98",
+      "simple_pair": "25/98",
+      "selected": "25/98",
+      "c": "9196/245",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "255102040817"
+    },
+    {
+      "L": 14,
+      "J": "9/20",
+      "T": "1",
+      "component": "25/294",
+      "vector": "25/98",
+      "harmonic_vector": "25/98",
+      "universal": "25/98",
+      "simple_pair": "25/98",
+      "selected": "25/98",
+      "c": "9196/245",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "255102040817"
+    },
+    {
+      "L": 14,
+      "J": "9/20",
+      "T": "2",
+      "component": "25/294",
+      "vector": "25/98",
+      "harmonic_vector": "25/98",
+      "universal": "25/98",
+      "simple_pair": "25/98",
+      "selected": "25/98",
+      "c": "133342/3675",
+      "factor": "29/30",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "255102040817"
+    },
+    {
+      "L": 14,
+      "J": "9/20",
+      "T": "4",
+      "component": "25/294",
+      "vector": "25/98",
+      "harmonic_vector": "25/98",
+      "universal": "25/98",
+      "simple_pair": "25/98",
+      "selected": "25/98",
+      "c": "66671/3675",
+      "factor": "29/60",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "255102040817"
+    },
+    {
+      "L": 14,
+      "J": "9/20",
+      "T": "8",
+      "component": "15582453433/500000000000",
+      "vector": "46747360299/500000000000",
+      "harmonic_vector": "6648378674629043625903670788359937/48475807283332547000000000000000000",
+      "universal": "25/98",
+      "simple_pair": "165/896",
+      "selected": "46747360299/500000000000",
+      "c": "66671/7350",
+      "factor": "29/120",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "93494720598"
+    },
+    {
+      "L": 14,
+      "J": "9/20",
+      "T": "16",
+      "component": "5897926699/500000000000",
+      "vector": "17693780097/500000000000",
+      "harmonic_vector": "4793792299051326000185872275196869/48475807283332547000000000000000000",
+      "universal": "25/98",
+      "simple_pair": "1179/12544",
+      "selected": "17693780097/500000000000",
+      "c": "66671/14700",
+      "factor": "29/240",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "35387560194"
+    },
+    {
+      "L": 14,
+      "J": "9/20",
+      "T": "32",
+      "component": "2575171611/500000000000",
+      "vector": "7725514833/500000000000",
+      "harmonic_vector": "431861789732135049504433482372873/4847580728333254700000000000000000",
+      "universal": "25/98",
+      "simple_pair": "1227/25088",
+      "selected": "7725514833/500000000000",
+      "c": "66671/29400",
+      "factor": "29/480",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "15451029666"
+    },
+    {
+      "L": 14,
+      "J": "1/2",
+      "T": "1/10",
+      "component": "25/294",
+      "vector": "25/98",
+      "harmonic_vector": "25/98",
+      "universal": "25/98",
+      "simple_pair": "25/98",
+      "selected": "25/98",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "255102040817"
+    },
+    {
+      "L": 14,
+      "J": "1/2",
+      "T": "1/2",
+      "component": "25/294",
+      "vector": "25/98",
+      "harmonic_vector": "25/98",
+      "universal": "25/98",
+      "simple_pair": "25/98",
+      "selected": "25/98",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "255102040817"
+    },
+    {
+      "L": 14,
+      "J": "1/2",
+      "T": "1",
+      "component": "25/294",
+      "vector": "25/98",
+      "harmonic_vector": "25/98",
+      "universal": "25/98",
+      "simple_pair": "25/98",
+      "selected": "25/98",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "255102040817"
+    },
+    {
+      "L": 14,
+      "J": "1/2",
+      "T": "2",
+      "component": "25/294",
+      "vector": "25/98",
+      "harmonic_vector": "25/98",
+      "universal": "25/98",
+      "simple_pair": "25/98",
+      "selected": "25/98",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "255102040817"
+    },
+    {
+      "L": 14,
+      "J": "1/2",
+      "T": "4",
+      "component": "25/294",
+      "vector": "25/98",
+      "harmonic_vector": "25/98",
+      "universal": "25/98",
+      "simple_pair": "25/98",
+      "selected": "25/98",
+      "c": "968/49",
+      "factor": "1/2",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "255102040817"
+    },
+    {
+      "L": 14,
+      "J": "1/2",
+      "T": "8",
+      "component": "3322044121/100000000000",
+      "vector": "9966132363/100000000000",
+      "harmonic_vector": "3432624565439980089888285343725621/24237903641666273500000000000000000",
+      "universal": "25/98",
+      "simple_pair": "597/3136",
+      "selected": "9966132363/100000000000",
+      "c": "484/49",
+      "factor": "1/4",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "99661323630"
+    },
+    {
+      "L": 14,
+      "J": "1/2",
+      "T": "16",
+      "component": "12477901949/1000000000000",
+      "vector": "37433705847/1000000000000",
+      "harmonic_vector": "2424854371294859635950258601473273/24237903641666273500000000000000000",
+      "universal": "25/98",
+      "simple_pair": "87/896",
+      "selected": "37433705847/1000000000000",
+      "c": "242/49",
+      "factor": "1/8",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "37433705847"
+    },
+    {
+      "L": 14,
+      "J": "1/2",
+      "T": "32",
+      "component": "1078025887/200000000000",
+      "vector": "3234077661/200000000000",
+      "harmonic_vector": "4332807687275715935793765106925649/48475807283332547000000000000000000",
+      "universal": "25/98",
+      "simple_pair": "633/12544",
+      "selected": "3234077661/200000000000",
+      "c": "121/49",
+      "factor": "1/16",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "16170388305"
+    },
+    {
+      "L": 14,
+      "J": "11/20",
+      "T": "1/10",
+      "component": "25/294",
+      "vector": "25/98",
+      "harmonic_vector": "25/98",
+      "universal": "25/98",
+      "simple_pair": "25/98",
+      "selected": "25/98",
+      "c": "1452/35",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "255102040817"
+    },
+    {
+      "L": 14,
+      "J": "11/20",
+      "T": "1/2",
+      "component": "25/294",
+      "vector": "25/98",
+      "harmonic_vector": "25/98",
+      "universal": "25/98",
+      "simple_pair": "25/98",
+      "selected": "25/98",
+      "c": "1452/35",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "255102040817"
+    },
+    {
+      "L": 14,
+      "J": "11/20",
+      "T": "1",
+      "component": "25/294",
+      "vector": "25/98",
+      "harmonic_vector": "25/98",
+      "universal": "25/98",
+      "simple_pair": "25/98",
+      "selected": "25/98",
+      "c": "1452/35",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "255102040817"
+    },
+    {
+      "L": 14,
+      "J": "11/20",
+      "T": "2",
+      "component": "25/294",
+      "vector": "25/98",
+      "harmonic_vector": "25/98",
+      "universal": "25/98",
+      "simple_pair": "25/98",
+      "selected": "25/98",
+      "c": "1452/35",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "255102040817"
+    },
+    {
+      "L": 14,
+      "J": "11/20",
+      "T": "4",
+      "component": "25/294",
+      "vector": "25/98",
+      "harmonic_vector": "25/98",
+      "universal": "25/98",
+      "simple_pair": "25/98",
+      "selected": "25/98",
+      "c": "3751/175",
+      "factor": "31/60",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "255102040817"
+    },
+    {
+      "L": 14,
+      "J": "11/20",
+      "T": "8",
+      "component": "35334499943/1000000000000",
+      "vector": "106003499829/1000000000000",
+      "harmonic_vector": "3545256250830371293480086086075721/24237903641666273500000000000000000",
+      "universal": "25/98",
+      "simple_pair": "1233/6272",
+      "selected": "106003499829/1000000000000",
+      "c": "3751/350",
+      "factor": "31/120",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "106003499829"
+    },
+    {
+      "L": 14,
+      "J": "11/20",
+      "T": "16",
+      "component": "13173355217/1000000000000",
+      "vector": "39520065651/1000000000000",
+      "harmonic_vector": "4907823657453595414029600452339721/48475807283332547000000000000000000",
+      "universal": "25/98",
+      "simple_pair": "1257/12544",
+      "selected": "39520065651/1000000000000",
+      "c": "3751/700",
+      "factor": "31/240",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "39520065651"
+    },
+    {
+      "L": 14,
+      "J": "11/20",
+      "T": "32",
+      "component": "5634611211/1000000000000",
+      "vector": "16903833633/1000000000000",
+      "harmonic_vector": "869513829765126643396783807020243/9695161456666509400000000000000000",
+      "universal": "25/98",
+      "simple_pair": "1305/25088",
+      "selected": "16903833633/1000000000000",
+      "c": "3751/1400",
+      "factor": "31/480",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "16903833633"
+    },
+    {
+      "L": 16,
+      "J": "9/20",
+      "T": "1/10",
+      "component": "65/768",
+      "vector": "65/256",
+      "harmonic_vector": "65/256",
+      "universal": "65/256",
+      "simple_pair": "65/256",
+      "selected": "65/256",
+      "c": "9196/245",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253906250000"
+    },
+    {
+      "L": 16,
+      "J": "9/20",
+      "T": "1/2",
+      "component": "65/768",
+      "vector": "65/256",
+      "harmonic_vector": "65/256",
+      "universal": "65/256",
+      "simple_pair": "65/256",
+      "selected": "65/256",
+      "c": "9196/245",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253906250000"
+    },
+    {
+      "L": 16,
+      "J": "9/20",
+      "T": "1",
+      "component": "65/768",
+      "vector": "65/256",
+      "harmonic_vector": "65/256",
+      "universal": "65/256",
+      "simple_pair": "65/256",
+      "selected": "65/256",
+      "c": "9196/245",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253906250000"
+    },
+    {
+      "L": 16,
+      "J": "9/20",
+      "T": "2",
+      "component": "65/768",
+      "vector": "65/256",
+      "harmonic_vector": "65/256",
+      "universal": "65/256",
+      "simple_pair": "65/256",
+      "selected": "65/256",
+      "c": "133342/3675",
+      "factor": "29/30",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253906250000"
+    },
+    {
+      "L": 16,
+      "J": "9/20",
+      "T": "4",
+      "component": "65/768",
+      "vector": "65/256",
+      "harmonic_vector": "65/256",
+      "universal": "65/256",
+      "simple_pair": "65/256",
+      "selected": "65/256",
+      "c": "66671/3675",
+      "factor": "29/60",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253906250000"
+    },
+    {
+      "L": 16,
+      "J": "9/20",
+      "T": "8",
+      "component": "5808481479/200000000000",
+      "vector": "17425444437/200000000000",
+      "harmonic_vector": "4862022264518788648379425255921760675139/37305015628842055963139562500000000000000",
+      "universal": "65/256",
+      "simple_pair": "1503/8192",
+      "selected": "17425444437/200000000000",
+      "c": "66671/7350",
+      "factor": "29/120",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "87127222185"
+    },
+    {
+      "L": 16,
+      "J": "9/20",
+      "T": "16",
+      "component": "10749047117/1000000000000",
+      "vector": "32247141351/1000000000000",
+      "harmonic_vector": "3512787941879366627698277660326698378507/37305015628842055963139562500000000000000",
+      "universal": "65/256",
+      "simple_pair": "1527/16384",
+      "selected": "32247141351/1000000000000",
+      "c": "66671/14700",
+      "factor": "29/240",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "32247141351"
+    },
+    {
+      "L": 16,
+      "J": "9/20",
+      "T": "32",
+      "component": "4537360563/1000000000000",
+      "vector": "13612081689/1000000000000",
+      "harmonic_vector": "3168711923393586329300948882901347577591/37305015628842055963139562500000000000000",
+      "universal": "65/256",
+      "simple_pair": "1575/32768",
+      "selected": "13612081689/1000000000000",
+      "c": "66671/29400",
+      "factor": "29/480",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "13612081689"
+    },
+    {
+      "L": 16,
+      "J": "1/2",
+      "T": "1/10",
+      "component": "65/768",
+      "vector": "65/256",
+      "harmonic_vector": "65/256",
+      "universal": "65/256",
+      "simple_pair": "65/256",
+      "selected": "65/256",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253906250000"
+    },
+    {
+      "L": 16,
+      "J": "1/2",
+      "T": "1/2",
+      "component": "65/768",
+      "vector": "65/256",
+      "harmonic_vector": "65/256",
+      "universal": "65/256",
+      "simple_pair": "65/256",
+      "selected": "65/256",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253906250000"
+    },
+    {
+      "L": 16,
+      "J": "1/2",
+      "T": "1",
+      "component": "65/768",
+      "vector": "65/256",
+      "harmonic_vector": "65/256",
+      "universal": "65/256",
+      "simple_pair": "65/256",
+      "selected": "65/256",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253906250000"
+    },
+    {
+      "L": 16,
+      "J": "1/2",
+      "T": "2",
+      "component": "65/768",
+      "vector": "65/256",
+      "harmonic_vector": "65/256",
+      "universal": "65/256",
+      "simple_pair": "65/256",
+      "selected": "65/256",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253906250000"
+    },
+    {
+      "L": 16,
+      "J": "1/2",
+      "T": "4",
+      "component": "65/768",
+      "vector": "65/256",
+      "harmonic_vector": "65/256",
+      "universal": "65/256",
+      "simple_pair": "65/256",
+      "selected": "65/256",
+      "c": "968/49",
+      "factor": "1/2",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253906250000"
+    },
+    {
+      "L": 16,
+      "J": "1/2",
+      "T": "8",
+      "component": "968129109/31250000000",
+      "vector": "2904387327/31250000000",
+      "harmonic_vector": "12010078972971566556744814212213415431/89246448872827885079281250000000000000",
+      "universal": "65/256",
+      "simple_pair": "777/4096",
+      "selected": "2904387327/31250000000",
+      "c": "484/49",
+      "factor": "1/4",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "92940394464"
+    },
+    {
+      "L": 16,
+      "J": "1/2",
+      "T": "16",
+      "component": "5694193781/500000000000",
+      "vector": "17082581343/500000000000",
+      "harmonic_vector": "444167116921064560237460908949563252353/4663126953605256995392445312500000000000",
+      "universal": "65/256",
+      "simple_pair": "789/8192",
+      "selected": "17082581343/500000000000",
+      "c": "242/49",
+      "factor": "1/8",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "34165162686"
+    },
+    {
+      "L": 16,
+      "J": "1/2",
+      "T": "32",
+      "component": "4760581127/1000000000000",
+      "vector": "14281743381/1000000000000",
+      "harmonic_vector": "7605196345312542851314923935517853593/89246448872827885079281250000000000000",
+      "universal": "65/256",
+      "simple_pair": "813/16384",
+      "selected": "14281743381/1000000000000",
+      "c": "121/49",
+      "factor": "1/16",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "14281743381"
+    },
+    {
+      "L": 16,
+      "J": "11/20",
+      "T": "1/10",
+      "component": "65/768",
+      "vector": "65/256",
+      "harmonic_vector": "65/256",
+      "universal": "65/256",
+      "simple_pair": "65/256",
+      "selected": "65/256",
+      "c": "1452/35",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253906250000"
+    },
+    {
+      "L": 16,
+      "J": "11/20",
+      "T": "1/2",
+      "component": "65/768",
+      "vector": "65/256",
+      "harmonic_vector": "65/256",
+      "universal": "65/256",
+      "simple_pair": "65/256",
+      "selected": "65/256",
+      "c": "1452/35",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253906250000"
+    },
+    {
+      "L": 16,
+      "J": "11/20",
+      "T": "1",
+      "component": "65/768",
+      "vector": "65/256",
+      "harmonic_vector": "65/256",
+      "universal": "65/256",
+      "simple_pair": "65/256",
+      "selected": "65/256",
+      "c": "1452/35",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253906250000"
+    },
+    {
+      "L": 16,
+      "J": "11/20",
+      "T": "2",
+      "component": "65/768",
+      "vector": "65/256",
+      "harmonic_vector": "65/256",
+      "universal": "65/256",
+      "simple_pair": "65/256",
+      "selected": "65/256",
+      "c": "1452/35",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253906250000"
+    },
+    {
+      "L": 16,
+      "J": "11/20",
+      "T": "4",
+      "component": "65/768",
+      "vector": "65/256",
+      "harmonic_vector": "65/256",
+      "universal": "65/256",
+      "simple_pair": "65/256",
+      "selected": "65/256",
+      "c": "3751/175",
+      "factor": "31/60",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253906250000"
+    },
+    {
+      "L": 16,
+      "J": "11/20",
+      "T": "8",
+      "component": "32977442217/1000000000000",
+      "vector": "98932326651/1000000000000",
+      "harmonic_vector": "1296147139623625349363987242505739021957/9326253907210513990784890625000000000000",
+      "universal": "65/256",
+      "simple_pair": "1605/8192",
+      "selected": "98932326651/1000000000000",
+      "c": "3751/350",
+      "factor": "31/120",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "98932326651"
+    },
+    {
+      "L": 16,
+      "J": "11/20",
+      "T": "16",
+      "component": "6021102827/500000000000",
+      "vector": "18063308481/500000000000",
+      "harmonic_vector": "3595491878546014983024962008778754780177/37305015628842055963139562500000000000000",
+      "universal": "65/256",
+      "simple_pair": "1629/16384",
+      "selected": "18063308481/500000000000",
+      "c": "3751/700",
+      "factor": "31/240",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "36126616962"
+    },
+    {
+      "L": 16,
+      "J": "11/20",
+      "T": "32",
+      "component": "498782179/100000000000",
+      "vector": "1496346537/100000000000",
+      "harmonic_vector": "41969034773339049071826421977332495667/490855468800553367936046875000000000000",
+      "universal": "65/256",
+      "simple_pair": "1677/32768",
+      "selected": "1496346537/100000000000",
+      "c": "3751/1400",
+      "factor": "31/480",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "14963465370"
+    },
+    {
+      "L": 18,
+      "J": "9/20",
+      "T": "1/10",
+      "component": "41/486",
+      "vector": "41/162",
+      "harmonic_vector": "41/162",
+      "universal": "41/162",
+      "simple_pair": "41/162",
+      "selected": "41/162",
+      "c": "9196/245",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253086419754"
+    },
+    {
+      "L": 18,
+      "J": "9/20",
+      "T": "1/2",
+      "component": "41/486",
+      "vector": "41/162",
+      "harmonic_vector": "41/162",
+      "universal": "41/162",
+      "simple_pair": "41/162",
+      "selected": "41/162",
+      "c": "9196/245",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253086419754"
+    },
+    {
+      "L": 18,
+      "J": "9/20",
+      "T": "1",
+      "component": "41/486",
+      "vector": "41/162",
+      "harmonic_vector": "41/162",
+      "universal": "41/162",
+      "simple_pair": "41/162",
+      "selected": "41/162",
+      "c": "9196/245",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253086419754"
+    },
+    {
+      "L": 18,
+      "J": "9/20",
+      "T": "2",
+      "component": "41/486",
+      "vector": "41/162",
+      "harmonic_vector": "41/162",
+      "universal": "41/162",
+      "simple_pair": "41/162",
+      "selected": "41/162",
+      "c": "133342/3675",
+      "factor": "29/30",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253086419754"
+    },
+    {
+      "L": 18,
+      "J": "9/20",
+      "T": "4",
+      "component": "81782969781/1000000000000",
+      "vector": "245348909343/1000000000000",
+      "harmonic_vector": "41/162",
+      "universal": "41/162",
+      "simple_pair": "41/162",
+      "selected": "245348909343/1000000000000",
+      "c": "66671/3675",
+      "factor": "29/60",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "245348909343"
+    },
+    {
+      "L": 18,
+      "J": "9/20",
+      "T": "8",
+      "component": "13694809287/500000000000",
+      "vector": "41084427861/500000000000",
+      "harmonic_vector": "1058132372724160741287526067051153719913091/8471806861751993450459117187500000000000000",
+      "universal": "41/162",
+      "simple_pair": "9487/51840",
+      "selected": "41084427861/500000000000",
+      "c": "66671/7350",
+      "factor": "29/120",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "82168855722"
+    },
+    {
+      "L": 18,
+      "J": "9/20",
+      "T": "16",
+      "component": "2487549911/250000000000",
+      "vector": "7462649733/250000000000",
+      "harmonic_vector": "1531238772227635039156459934484574466720757/16943613723503986900918234375000000000000000",
+      "universal": "41/162",
+      "simple_pair": "9607/103680",
+      "selected": "7462649733/250000000000",
+      "c": "66671/14700",
+      "factor": "29/240",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "29850598932"
+    },
+    {
+      "L": 18,
+      "J": "9/20",
+      "T": "32",
+      "component": "510657463/125000000000",
+      "vector": "1531972389/125000000000",
+      "harmonic_vector": "553024040667733414531380771085753418967657/6777445489401594760367293750000000000000000",
+      "universal": "41/162",
+      "simple_pair": "9847/207360",
+      "selected": "1531972389/125000000000",
+      "c": "66671/29400",
+      "factor": "29/480",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "12255779112"
+    },
+    {
+      "L": 18,
+      "J": "1/2",
+      "T": "1/10",
+      "component": "41/486",
+      "vector": "41/162",
+      "harmonic_vector": "41/162",
+      "universal": "41/162",
+      "simple_pair": "41/162",
+      "selected": "41/162",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253086419754"
+    },
+    {
+      "L": 18,
+      "J": "1/2",
+      "T": "1/2",
+      "component": "41/486",
+      "vector": "41/162",
+      "harmonic_vector": "41/162",
+      "universal": "41/162",
+      "simple_pair": "41/162",
+      "selected": "41/162",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253086419754"
+    },
+    {
+      "L": 18,
+      "J": "1/2",
+      "T": "1",
+      "component": "41/486",
+      "vector": "41/162",
+      "harmonic_vector": "41/162",
+      "universal": "41/162",
+      "simple_pair": "41/162",
+      "selected": "41/162",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253086419754"
+    },
+    {
+      "L": 18,
+      "J": "1/2",
+      "T": "2",
+      "component": "41/486",
+      "vector": "41/162",
+      "harmonic_vector": "41/162",
+      "universal": "41/162",
+      "simple_pair": "41/162",
+      "selected": "41/162",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253086419754"
+    },
+    {
+      "L": 18,
+      "J": "1/2",
+      "T": "4",
+      "component": "41/486",
+      "vector": "41/162",
+      "harmonic_vector": "41/162",
+      "universal": "41/162",
+      "simple_pair": "41/162",
+      "selected": "41/162",
+      "c": "968/49",
+      "factor": "1/2",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253086419754"
+    },
+    {
+      "L": 18,
+      "J": "1/2",
+      "T": "8",
+      "component": "233887087/8000000000",
+      "vector": "701661261/8000000000",
+      "harmonic_vector": "4369977295821523593180924743225348999680311/33887227447007973801836468750000000000000000",
+      "universal": "41/162",
+      "simple_pair": "109/576",
+      "selected": "701661261/8000000000",
+      "c": "484/49",
+      "factor": "1/4",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "87707657625"
+    },
+    {
+      "L": 18,
+      "J": "1/2",
+      "T": "16",
+      "component": "10557754383/1000000000000",
+      "vector": "31673263149/1000000000000",
+      "harmonic_vector": "1548779185931513350763757967953988629356271/16943613723503986900918234375000000000000000",
+      "universal": "41/162",
+      "simple_pair": "331/3456",
+      "selected": "31673263149/1000000000000",
+      "c": "242/49",
+      "factor": "1/8",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "31673263149"
+    },
+    {
+      "L": 18,
+      "J": "1/2",
+      "T": "32",
+      "component": "1073749233/250000000000",
+      "vector": "3221247699/250000000000",
+      "harmonic_vector": "2773977980102001252651129284156398795936557/33887227447007973801836468750000000000000000",
+      "universal": "41/162",
+      "simple_pair": "113/2304",
+      "selected": "3221247699/250000000000",
+      "c": "121/49",
+      "factor": "1/16",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "12884990796"
+    },
+    {
+      "L": 18,
+      "J": "11/20",
+      "T": "1/10",
+      "component": "41/486",
+      "vector": "41/162",
+      "harmonic_vector": "41/162",
+      "universal": "41/162",
+      "simple_pair": "41/162",
+      "selected": "41/162",
+      "c": "1452/35",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253086419754"
+    },
+    {
+      "L": 18,
+      "J": "11/20",
+      "T": "1/2",
+      "component": "41/486",
+      "vector": "41/162",
+      "harmonic_vector": "41/162",
+      "universal": "41/162",
+      "simple_pair": "41/162",
+      "selected": "41/162",
+      "c": "1452/35",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253086419754"
+    },
+    {
+      "L": 18,
+      "J": "11/20",
+      "T": "1",
+      "component": "41/486",
+      "vector": "41/162",
+      "harmonic_vector": "41/162",
+      "universal": "41/162",
+      "simple_pair": "41/162",
+      "selected": "41/162",
+      "c": "1452/35",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253086419754"
+    },
+    {
+      "L": 18,
+      "J": "11/20",
+      "T": "2",
+      "component": "41/486",
+      "vector": "41/162",
+      "harmonic_vector": "41/162",
+      "universal": "41/162",
+      "simple_pair": "41/162",
+      "selected": "41/162",
+      "c": "1452/35",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253086419754"
+    },
+    {
+      "L": 18,
+      "J": "11/20",
+      "T": "4",
+      "component": "41/486",
+      "vector": "41/162",
+      "harmonic_vector": "41/162",
+      "universal": "41/162",
+      "simple_pair": "41/162",
+      "selected": "41/162",
+      "c": "3751/175",
+      "factor": "31/60",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "253086419754"
+    },
+    {
+      "L": 18,
+      "J": "11/20",
+      "T": "8",
+      "component": "31137682443/1000000000000",
+      "vector": "93413047329/1000000000000",
+      "harmonic_vector": "141026224600655208115183118973010335734673/1058975857718999181307389648437500000000000",
+      "universal": "41/162",
+      "simple_pair": "10133/51840",
+      "selected": "93413047329/1000000000000",
+      "c": "3751/350",
+      "factor": "31/120",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "93413047329"
+    },
+    {
+      "L": 18,
+      "J": "11/20",
+      "T": "16",
+      "component": "2235551261/200000000000",
+      "vector": "6706653783/200000000000",
+      "harmonic_vector": "3134035968800816454689720469341254303394613/33887227447007973801836468750000000000000000",
+      "universal": "41/162",
+      "simple_pair": "10253/103680",
+      "selected": "6706653783/200000000000",
+      "c": "3751/700",
+      "factor": "31/240",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "33533268915"
+    },
+    {
+      "L": 18,
+      "J": "11/20",
+      "T": "32",
+      "component": "2254436081/500000000000",
+      "vector": "6763308243/500000000000",
+      "harmonic_vector": "2783194200917478320239527368291886205952631/33887227447007973801836468750000000000000000",
+      "universal": "41/162",
+      "simple_pair": "10493/207360",
+      "selected": "6763308243/500000000000",
+      "c": "3751/1400",
+      "factor": "31/480",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "13526616486"
+    },
+    {
+      "L": 4,
+      "J": "1/2",
+      "T": "1/10",
+      "component": "5/48",
+      "vector": "5/16",
+      "harmonic_vector": "5/16",
+      "universal": "5/16",
+      "simple_pair": "5/16",
+      "selected": "5/16",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "312500000000"
+    },
+    {
+      "L": 4,
+      "J": "1/2",
+      "T": "1/2",
+      "component": "5/48",
+      "vector": "5/16",
+      "harmonic_vector": "5/16",
+      "universal": "5/16",
+      "simple_pair": "5/16",
+      "selected": "5/16",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "312500000000"
+    },
+    {
+      "L": 4,
+      "J": "1/2",
+      "T": "1",
+      "component": "5/48",
+      "vector": "5/16",
+      "harmonic_vector": "5/16",
+      "universal": "5/16",
+      "simple_pair": "5/16",
+      "selected": "5/16",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "312500000000"
+    },
+    {
+      "L": 4,
+      "J": "1/2",
+      "T": "2",
+      "component": "5/48",
+      "vector": "5/16",
+      "harmonic_vector": "5/16",
+      "universal": "5/16",
+      "simple_pair": "5/16",
+      "selected": "5/16",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "312500000000"
+    },
+    {
+      "L": 4,
+      "J": "1/2",
+      "T": "4",
+      "component": "5/48",
+      "vector": "5/16",
+      "harmonic_vector": "5/16",
+      "universal": "5/16",
+      "simple_pair": "5/16",
+      "selected": "5/16",
+      "c": "968/49",
+      "factor": "1/2",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "312500000000"
+    },
+    {
+      "L": 4,
+      "J": "1/2",
+      "T": "8",
+      "component": "42546259541/500000000000",
+      "vector": "127638778623/500000000000",
+      "harmonic_vector": "3360130939193475871947/11545625000000000000000",
+      "universal": "5/16",
+      "simple_pair": "57/256",
+      "selected": "57/256",
+      "c": "484/49",
+      "factor": "1/4",
+      "strict": true,
+      "strict_pair": false,
+      "water_gain": true,
+      "selected_outward_1e12": "222656250000"
+    },
+    {
+      "L": 4,
+      "J": "1/2",
+      "T": "16",
+      "component": "5511054249/125000000000",
+      "vector": "16533162747/125000000000",
+      "harmonic_vector": "18120664318943205445863/92365000000000000000000",
+      "universal": "5/16",
+      "simple_pair": "69/512",
+      "selected": "16533162747/125000000000",
+      "c": "242/49",
+      "factor": "1/8",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "132265301976"
+    },
+    {
+      "L": 4,
+      "J": "1/2",
+      "T": "32",
+      "component": "27626479353/1000000000000",
+      "vector": "82879438059/1000000000000",
+      "harmonic_vector": "7800831159317767359603/46182500000000000000000",
+      "universal": "5/16",
+      "simple_pair": "93/1024",
+      "selected": "82879438059/1000000000000",
+      "c": "121/49",
+      "factor": "1/16",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "82879438059"
+    },
+    {
+      "L": 6,
+      "J": "1/2",
+      "T": "1/10",
+      "component": "5/54",
+      "vector": "5/18",
+      "harmonic_vector": "5/18",
+      "universal": "5/18",
+      "simple_pair": "5/18",
+      "selected": "5/18",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "277777777778"
+    },
+    {
+      "L": 6,
+      "J": "1/2",
+      "T": "1/2",
+      "component": "5/54",
+      "vector": "5/18",
+      "harmonic_vector": "5/18",
+      "universal": "5/18",
+      "simple_pair": "5/18",
+      "selected": "5/18",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "277777777778"
+    },
+    {
+      "L": 6,
+      "J": "1/2",
+      "T": "1",
+      "component": "5/54",
+      "vector": "5/18",
+      "harmonic_vector": "5/18",
+      "universal": "5/18",
+      "simple_pair": "5/18",
+      "selected": "5/18",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "277777777778"
+    },
+    {
+      "L": 6,
+      "J": "1/2",
+      "T": "2",
+      "component": "5/54",
+      "vector": "5/18",
+      "harmonic_vector": "5/18",
+      "universal": "5/18",
+      "simple_pair": "5/18",
+      "selected": "5/18",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "277777777778"
+    },
+    {
+      "L": 6,
+      "J": "1/2",
+      "T": "4",
+      "component": "5/54",
+      "vector": "5/18",
+      "harmonic_vector": "5/18",
+      "universal": "5/18",
+      "simple_pair": "5/18",
+      "selected": "5/18",
+      "c": "968/49",
+      "factor": "1/2",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "277777777778"
+    },
+    {
+      "L": 6,
+      "J": "1/2",
+      "T": "8",
+      "component": "466551343/8000000000",
+      "vector": "1399654029/8000000000",
+      "harmonic_vector": "1496123024349111677083539/6928600000000000000000000",
+      "universal": "5/18",
+      "simple_pair": "13/64",
+      "selected": "1399654029/8000000000",
+      "c": "484/49",
+      "factor": "1/4",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "174956753625"
+    },
+    {
+      "L": 6,
+      "J": "1/2",
+      "T": "16",
+      "component": "26494603119/1000000000000",
+      "vector": "79483809357/1000000000000",
+      "harmonic_vector": "51543627361018523416647/346430000000000000000000",
+      "universal": "5/18",
+      "simple_pair": "43/384",
+      "selected": "79483809357/1000000000000",
+      "c": "242/49",
+      "factor": "1/8",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "79483809357"
+    },
+    {
+      "L": 6,
+      "J": "1/2",
+      "T": "32",
+      "component": "7418625279/500000000000",
+      "vector": "22255875837/500000000000",
+      "harmonic_vector": "1808041425339185501151843/13857200000000000000000000",
+      "universal": "5/18",
+      "simple_pair": "17/256",
+      "selected": "22255875837/500000000000",
+      "c": "121/49",
+      "factor": "1/16",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "44511751674"
+    },
+    {
+      "L": 20,
+      "J": "1/2",
+      "T": "1/10",
+      "component": "101/1200",
+      "vector": "101/400",
+      "harmonic_vector": "101/400",
+      "universal": "101/400",
+      "simple_pair": "101/400",
+      "selected": "101/400",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "252500000000"
+    },
+    {
+      "L": 20,
+      "J": "1/2",
+      "T": "1/2",
+      "component": "101/1200",
+      "vector": "101/400",
+      "harmonic_vector": "101/400",
+      "universal": "101/400",
+      "simple_pair": "101/400",
+      "selected": "101/400",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "252500000000"
+    },
+    {
+      "L": 20,
+      "J": "1/2",
+      "T": "1",
+      "component": "101/1200",
+      "vector": "101/400",
+      "harmonic_vector": "101/400",
+      "universal": "101/400",
+      "simple_pair": "101/400",
+      "selected": "101/400",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "252500000000"
+    },
+    {
+      "L": 20,
+      "J": "1/2",
+      "T": "2",
+      "component": "101/1200",
+      "vector": "101/400",
+      "harmonic_vector": "101/400",
+      "universal": "101/400",
+      "simple_pair": "101/400",
+      "selected": "101/400",
+      "c": "1936/49",
+      "factor": "1/1",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "252500000000"
+    },
+    {
+      "L": 20,
+      "J": "1/2",
+      "T": "4",
+      "component": "101/1200",
+      "vector": "101/400",
+      "harmonic_vector": "101/400",
+      "universal": "101/400",
+      "simple_pair": "101/400",
+      "selected": "101/400",
+      "c": "968/49",
+      "factor": "1/2",
+      "strict": false,
+      "strict_pair": false,
+      "water_gain": false,
+      "selected_outward_1e12": "252500000000"
+    },
+    {
+      "L": 20,
+      "J": "1/2",
+      "T": "8",
+      "component": "27829878951/1000000000000",
+      "vector": "83489636853/1000000000000",
+      "harmonic_vector": "215771806324571402812298181237066219280695472115529/1735245768934401969839630366440065425000000000000000",
+      "universal": "101/400",
+      "simple_pair": "1209/6400",
+      "selected": "83489636853/1000000000000",
+      "c": "484/49",
+      "factor": "1/4",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "83489636853"
+    },
+    {
+      "L": 20,
+      "J": "1/2",
+      "T": "16",
+      "component": "9899135517/1000000000000",
+      "vector": "29697406551/1000000000000",
+      "harmonic_vector": "61244606974236633064785641521880308037878095342687/694098307573760787935852146576026170000000000000000",
+      "universal": "101/400",
+      "simple_pair": "1221/12800",
+      "selected": "29697406551/1000000000000",
+      "c": "242/49",
+      "factor": "1/8",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "29697406551"
+    },
+    {
+      "L": 20,
+      "J": "1/2",
+      "T": "32",
+      "component": "3937050741/1000000000000",
+      "vector": "11811152223/1000000000000",
+      "harmonic_vector": "54887881489222699169435581679845092568253250839049/694098307573760787935852146576026170000000000000000",
+      "universal": "101/400",
+      "simple_pair": "249/5120",
+      "selected": "11811152223/1000000000000",
+      "c": "121/49",
+      "factor": "1/16",
+      "strict": true,
+      "strict_pair": true,
+      "water_gain": true,
+      "selected_outward_1e12": "11811152223"
+    }
+  ]
+}
