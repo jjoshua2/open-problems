@@ -1,0 +1,16 @@
+{
+  "format": "Mode-resolved Holstein fsum-third-moment microscopic response",
+  "files": {
+    "README.md": "a8631c96cc55546d07be7f5b6746f71572390b88",
+    "verify.py": "6d3ae8513c1008a23f85e5ef791d4850cdb74f7f",
+    "rows.json": "3e068ff771abb143436edc01978d5fd45bf4e82c",
+    "prior_square.json": "07f50c06107e9970444a618451405b721b90bafd",
+    "official.json": "361de3e0b2c836d91b86ec7970f95d52e528da2c",
+    "source_readback.json": "aef117fdf93ac7ee3b4f2bc3a0ef560c22a76ddc",
+    "QMBL-LICENSE": "b4ef87f2b60a214ca3eb2819f899940fb1ef0c2b",
+    "SHA256SUMS": "a5469a99921433575a88f0bd5a9f570ff0ba0295"
+  },
+  "armor": "b832a77b6098e667e85998b8d7462deff120492a",
+  "raw_sha256": "b765e394fbdac98cbc35a18301566c59b5a3a615db35144a85e3d4fbe3fbaffe",
+  "scope": "24 actual mode/temperature rows,18 strict microscopic lower and6 nonwins, q0 exactly free. No macroscopic order, phase or energy claim. Independent review pending."
+}
