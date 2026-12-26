@@ -1,0 +1,35 @@
+{
+  "id": "J1J2/triangular_400_P_0.125",
+  "pin": "783862ff87f7eb6c718546135f47cf6588de19a4",
+  "live": "783862ff87f7eb6c718546135f47cf6588de19a4",
+  "source_ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "official_repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+  "meta": {
+    "N": 400,
+    "L": 20,
+    "J2": "1/8",
+    "boundary": "P",
+    "physical_unit": "S.S/site",
+    "raw_factor": 1600
+  },
+  "nominal": [
+    {
+      "energy": -803.064,
+      "sigma": 0.0016,
+      "method": "DSL, 0 Lanczos steps",
+      "type": "variational"
+    },
+    {
+      "energy": -811.2896,
+      "sigma": 0.0048,
+      "method": "DSL, 1 Lanczos step",
+      "type": "variational"
+    },
+    {
+      "energy": -819.424,
+      "sigma": 0.24,
+      "method": "DSL, zero-variance extrapolation (p = 0, 1)",
+      "type": "extrapolated"
+    }
+  ]
+}
