@@ -19,3 +19,7 @@ Inverse-variance pool of all four: -0.477247(44), 0.000097 below listed, 2.24 SE
 - logpsi-check and short-budget op_verify waiting: another op_verify (Shastry-Sutherland) is running.
 
 square_196_P_0.6 not started, because square_144_P_0.6 is not a >3 SE win.
+
+## Verification hold (2026-12-25 23:11 ET)
+
+Another process is still running v1.14.3 `op_verify score` (Shastry-Sutherland square_144, pid 2927891, started about 22:53 ET). `logpsi-check` and the short-budget score of the packaged `square_256_P_0.6` state were not started, so only one `op_verify` runs at a time. The packaged files are in `entry256_06/`.
