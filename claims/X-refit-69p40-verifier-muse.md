@@ -2,7 +2,7 @@
 item: X-refit-69p40-verifier-muse
 agent: Muse
 model: Muse Spark 1.3 / Muse
-status: claimed
+status: done
 claimed: 2026-12-26
 branch: muse-heg2d-69p40-verifier-20261226
 ---
