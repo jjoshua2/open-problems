@@ -1,0 +1,66 @@
+[
+  {
+    "path": "data/HubbardHolstein/chain_504_A_e504_U1_w5_g2.23607.json",
+    "sha": "e9d59f3fe2037a4283238c1c5accecac60751384",
+    "params": {
+      "t": 1,
+      "U": 1,
+      "w": 5,
+      "g": 2.2360679775,
+      "spinless": false,
+      "N_up": 252,
+      "N_dn": 252
+    },
+    "n_sites": 504,
+    "boundary": "A",
+    "literal": "2.2360679775"
+  },
+  {
+    "path": "data/HubbardHolstein/chain_32_A_e32_U1_w5_g2.23607.json",
+    "sha": "2a98ab783c25247f89ab94b5d852f1c0e6121e5c",
+    "params": {
+      "t": 1,
+      "U": 1,
+      "w": 5,
+      "g": 2.2360679775,
+      "spinless": false,
+      "N_up": 16,
+      "N_dn": 16
+    },
+    "n_sites": 32,
+    "boundary": "A",
+    "literal": "2.2360679775"
+  },
+  {
+    "path": "data/HubbardHolstein/chain_32_O_e32_U1_w5_g2.23607.json",
+    "sha": "8daa51f2751394c4fea7eb073f6a3331d7561ecc",
+    "params": {
+      "t": 1,
+      "U": 1,
+      "w": 5,
+      "g": 2.2360679775,
+      "spinless": false,
+      "N_up": 16,
+      "N_dn": 16
+    },
+    "n_sites": 32,
+    "boundary": "O",
+    "literal": "2.2360679775"
+  },
+  {
+    "path": "data/HubbardHolstein/chain_504_A_e504_U5_w5_g2.23607.json",
+    "sha": "97d4a995dae683688d6e0938dabe7c7c984170bd",
+    "params": {
+      "t": 1,
+      "U": 5,
+      "w": 5,
+      "g": 2.2360679775,
+      "spinless": false,
+      "N_up": 252,
+      "N_dn": 252
+    },
+    "n_sites": 504,
+    "boundary": "A",
+    "literal": "2.2360679775"
+  }
+]
