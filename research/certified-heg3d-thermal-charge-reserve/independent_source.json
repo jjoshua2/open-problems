@@ -1,0 +1,106 @@
+[
+  [
+    "HEG3D/bcc_27_P_27_0_50",
+    "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    true,
+    "caae769843d94f15e6e85e8df302a01d2a56acd3",
+    {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 50,
+      "twist": "Gamma"
+    },
+    null
+  ],
+  [
+    "HEG3D/bcc_27_P_27_0_50",
+    "main",
+    true,
+    "caae769843d94f15e6e85e8df302a01d2a56acd3",
+    {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 50,
+      "twist": "Gamma"
+    },
+    null
+  ],
+  [
+    "HEG3D/bcc_27_P_27_0_90",
+    "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    true,
+    "b9d6ee0953a61081a295520c81f186fbb6351c40",
+    {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 90,
+      "twist": "Gamma"
+    },
+    null
+  ],
+  [
+    "HEG3D/bcc_27_P_27_0_90",
+    "main",
+    true,
+    "b9d6ee0953a61081a295520c81f186fbb6351c40",
+    {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 90,
+      "twist": "Gamma"
+    },
+    null
+  ],
+  [
+    "HEG3D/sc_54_P_27_27_100",
+    "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    true,
+    "bfcd4dd28e72a2fe29e33f0c2c7dd3d43d309464",
+    {
+      "N_up": 27,
+      "N_dn": 27,
+      "rs": 100,
+      "twist": "Gamma"
+    },
+    null
+  ],
+  [
+    "HEG3D/sc_54_P_27_27_100",
+    "main",
+    true,
+    "bfcd4dd28e72a2fe29e33f0c2c7dd3d43d309464",
+    {
+      "N_up": 27,
+      "N_dn": 27,
+      "rs": 100,
+      "twist": "Gamma"
+    },
+    null
+  ],
+  [
+    "HEG3D/sc_54_P_27_27_50",
+    "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    true,
+    "797495d4dcf365c0dd389dd0117c96f339b5d15e",
+    {
+      "N_up": 27,
+      "N_dn": 27,
+      "rs": 50,
+      "twist": "Gamma"
+    },
+    null
+  ],
+  [
+    "HEG3D/sc_54_P_27_27_50",
+    "main",
+    true,
+    "797495d4dcf365c0dd389dd0117c96f339b5d15e",
+    {
+      "N_up": 27,
+      "N_dn": 27,
+      "rs": 50,
+      "twist": "Gamma"
+    },
+    null
+  ]
+]

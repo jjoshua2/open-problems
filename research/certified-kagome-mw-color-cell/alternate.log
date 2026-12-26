@@ -1,0 +1,9 @@
+L 6 literal edges 216 symmetry orbits 16 swap retained chars9 only K same orbit PASS
+L 6 all36 endpoint and baseline comparisons PASS
+L 12 literal edges 864 symmetry orbits 49 swap retained chars9 only K same orbit PASS
+L 12 all36 endpoint and baseline comparisons PASS
+L 18 literal edges 1944 symmetry orbits 100 swap retained chars9 only K same orbit PASS
+L 18 all36 endpoint and baseline comparisons PASS
+L 24 literal edges 3456 symmetry orbits 169 swap retained chars9 only K same orbit PASS
+L 24 all36 endpoint and baseline comparisons PASS
+all144,81 material/69 unique,65 grouping gains/12 counterpart,63 nonwins and 145 independent dual exclusions PASS

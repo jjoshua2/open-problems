@@ -1,0 +1,702 @@
+[
+  {
+    "L": 12,
+    "Q": "K",
+    "T": "1/2",
+    "simple": "25/192",
+    "direct": "25/192",
+    "orbit": "25/192",
+    "strict": false,
+    "orb_gain": false
+  },
+  {
+    "L": 12,
+    "Q": "K",
+    "T": "1",
+    "simple": "25/192",
+    "direct": "25/192",
+    "orbit": "25/192",
+    "strict": false,
+    "orb_gain": false
+  },
+  {
+    "L": 12,
+    "Q": "K",
+    "T": "2",
+    "simple": "25/192",
+    "direct": "25/192",
+    "orbit": "25/192",
+    "strict": false,
+    "orb_gain": false
+  },
+  {
+    "L": 12,
+    "Q": "K",
+    "T": "4",
+    "simple": "25/192",
+    "direct": "3206807559/25000000000",
+    "orbit": "28477565103/250000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 12,
+    "Q": "K",
+    "T": "8",
+    "simple": "25/192",
+    "direct": "74556702981/1000000000000",
+    "orbit": "65960299617/1000000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 12,
+    "Q": "K",
+    "T": "16",
+    "simple": "151/1536",
+    "direct": "3508335507/125000000000",
+    "orbit": "12533886987/500000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 12,
+    "Q": "K",
+    "T": "32",
+    "simple": "53/1024",
+    "direct": "529865361/40000000000",
+    "orbit": "12380173587/1000000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 12,
+    "Q": "M",
+    "T": "1/2",
+    "simple": "1/4",
+    "direct": "1/4",
+    "orbit": "1/4",
+    "strict": false,
+    "orb_gain": false
+  },
+  {
+    "L": 12,
+    "Q": "M",
+    "T": "1",
+    "simple": "1/4",
+    "direct": "1/4",
+    "orbit": "1/4",
+    "strict": false,
+    "orb_gain": false
+  },
+  {
+    "L": 12,
+    "Q": "M",
+    "T": "2",
+    "simple": "1/4",
+    "direct": "222869533047/1000000000000",
+    "orbit": "37979760483/200000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 12,
+    "Q": "M",
+    "T": "4",
+    "simple": "1/4",
+    "direct": "3206807559/25000000000",
+    "orbit": "106678904769/1000000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 12,
+    "Q": "M",
+    "T": "8",
+    "simple": "49/256",
+    "direct": "74556702981/1000000000000",
+    "orbit": "6191430387/100000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 12,
+    "Q": "M",
+    "T": "16",
+    "simple": "151/1536",
+    "direct": "3508335507/125000000000",
+    "orbit": "5905713387/250000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 12,
+    "Q": "M",
+    "T": "32",
+    "simple": "53/1024",
+    "direct": "529865361/40000000000",
+    "orbit": "11907965703/1000000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 18,
+    "Q": "K",
+    "T": "1/2",
+    "simple": "55/432",
+    "direct": "55/432",
+    "orbit": "55/432",
+    "strict": false,
+    "orb_gain": false
+  },
+  {
+    "L": 18,
+    "Q": "K",
+    "T": "1",
+    "simple": "55/432",
+    "direct": "55/432",
+    "orbit": "55/432",
+    "strict": false,
+    "orb_gain": false
+  },
+  {
+    "L": 18,
+    "Q": "K",
+    "T": "2",
+    "simple": "55/432",
+    "direct": "55/432",
+    "orbit": "55/432",
+    "strict": false,
+    "orb_gain": false
+  },
+  {
+    "L": 18,
+    "Q": "K",
+    "T": "4",
+    "simple": "55/432",
+    "direct": "4340398131/40000000000",
+    "orbit": "19491095709/200000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 18,
+    "Q": "K",
+    "T": "8",
+    "simple": "55/432",
+    "direct": "15380959893/250000000000",
+    "orbit": "6841821441/125000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 18,
+    "Q": "K",
+    "T": "16",
+    "simple": "331/3456",
+    "direct": "535113087/25000000000",
+    "orbit": "18907888251/1000000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 18,
+    "Q": "K",
+    "T": "32",
+    "simple": "113/2304",
+    "direct": "1082647731/125000000000",
+    "orbit": "1577614221/200000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 18,
+    "Q": "M",
+    "T": "1/2",
+    "simple": "1/4",
+    "direct": "1/4",
+    "orbit": "1/4",
+    "strict": false,
+    "orb_gain": false
+  },
+  {
+    "L": 18,
+    "Q": "M",
+    "T": "1",
+    "simple": "1/4",
+    "direct": "1/4",
+    "orbit": "1/4",
+    "strict": false,
+    "orb_gain": false
+  },
+  {
+    "L": 18,
+    "Q": "M",
+    "T": "2",
+    "simple": "1/4",
+    "direct": "192916791879/1000000000000",
+    "orbit": "165193103703/1000000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 18,
+    "Q": "M",
+    "T": "4",
+    "simple": "1/4",
+    "direct": "4340398131/40000000000",
+    "orbit": "91446428973/1000000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 18,
+    "Q": "M",
+    "T": "8",
+    "simple": "109/576",
+    "direct": "15380959893/250000000000",
+    "orbit": "5152466529/100000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 18,
+    "Q": "M",
+    "T": "16",
+    "simple": "331/3456",
+    "direct": "535113087/25000000000",
+    "orbit": "17714672259/1000000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 18,
+    "Q": "M",
+    "T": "32",
+    "simple": "113/2304",
+    "direct": "1082647731/125000000000",
+    "orbit": "234149229/31250000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 24,
+    "Q": "K",
+    "T": "1/2",
+    "simple": "97/768",
+    "direct": "97/768",
+    "orbit": "97/768",
+    "strict": false,
+    "orb_gain": false
+  },
+  {
+    "L": 24,
+    "Q": "K",
+    "T": "1",
+    "simple": "97/768",
+    "direct": "97/768",
+    "orbit": "97/768",
+    "strict": false,
+    "orb_gain": false
+  },
+  {
+    "L": 24,
+    "Q": "K",
+    "T": "2",
+    "simple": "97/768",
+    "direct": "97/768",
+    "orbit": "97/768",
+    "strict": false,
+    "orb_gain": false
+  },
+  {
+    "L": 24,
+    "Q": "K",
+    "T": "4",
+    "simple": "97/768",
+    "direct": "97961076111/1000000000000",
+    "orbit": "44322264441/500000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 24,
+    "Q": "K",
+    "T": "8",
+    "simple": "97/768",
+    "direct": "54796441749/1000000000000",
+    "orbit": "49053314907/1000000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 24,
+    "Q": "K",
+    "T": "16",
+    "simple": "583/6144",
+    "direct": "9160996359/500000000000",
+    "orbit": "8097663093/500000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 24,
+    "Q": "K",
+    "T": "32",
+    "simple": "197/4096",
+    "direct": "856915719/125000000000",
+    "orbit": "3060506409/500000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 24,
+    "Q": "M",
+    "T": "1/2",
+    "simple": "1/4",
+    "direct": "1/4",
+    "orbit": "1/4",
+    "strict": false,
+    "orb_gain": false
+  },
+  {
+    "L": 24,
+    "Q": "M",
+    "T": "1",
+    "simple": "1/4",
+    "direct": "1/4",
+    "orbit": "1/4",
+    "strict": false,
+    "orb_gain": false
+  },
+  {
+    "L": 24,
+    "Q": "M",
+    "T": "2",
+    "simple": "1/4",
+    "direct": "88118493477/500000000000",
+    "orbit": "151747754763/1000000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 24,
+    "Q": "M",
+    "T": "4",
+    "simple": "1/4",
+    "direct": "97961076111/1000000000000",
+    "orbit": "83428408833/1000000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 24,
+    "Q": "M",
+    "T": "8",
+    "simple": "193/1024",
+    "direct": "54796441749/1000000000000",
+    "orbit": "11569979031/250000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 24,
+    "Q": "M",
+    "T": "16",
+    "simple": "583/6144",
+    "direct": "9160996359/500000000000",
+    "orbit": "1517332077/100000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 24,
+    "Q": "M",
+    "T": "32",
+    "simple": "197/4096",
+    "direct": "856915719/125000000000",
+    "orbit": "1153403991/200000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 30,
+    "Q": "K",
+    "T": "1/2",
+    "simple": "151/1200",
+    "direct": "151/1200",
+    "orbit": "151/1200",
+    "strict": false,
+    "orb_gain": false
+  },
+  {
+    "L": 30,
+    "Q": "K",
+    "T": "1",
+    "simple": "151/1200",
+    "direct": "151/1200",
+    "orbit": "151/1200",
+    "strict": false,
+    "orb_gain": false
+  },
+  {
+    "L": 30,
+    "Q": "K",
+    "T": "2",
+    "simple": "151/1200",
+    "direct": "151/1200",
+    "orbit": "151/1200",
+    "strict": false,
+    "orb_gain": false
+  },
+  {
+    "L": 30,
+    "Q": "K",
+    "T": "4",
+    "simple": "151/1200",
+    "direct": "4557463641/50000000000",
+    "orbit": "1036106277/12500000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 30,
+    "Q": "K",
+    "T": "8",
+    "simple": "151/1200",
+    "direct": "50545647273/1000000000000",
+    "orbit": "56847777/1250000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 30,
+    "Q": "K",
+    "T": "16",
+    "simple": "907/9600",
+    "direct": "16489587129/1000000000000",
+    "orbit": "1827652917/125000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 30,
+    "Q": "K",
+    "T": "32",
+    "simple": "61/1280",
+    "direct": "5889769767/1000000000000",
+    "orbit": "5212208871/1000000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 30,
+    "Q": "M",
+    "T": "1/2",
+    "simple": "1/4",
+    "direct": "1/4",
+    "orbit": "1/4",
+    "strict": false,
+    "orb_gain": false
+  },
+  {
+    "L": 30,
+    "Q": "M",
+    "T": "1",
+    "simple": "1/4",
+    "direct": "1/4",
+    "orbit": "1/4",
+    "strict": false,
+    "orb_gain": false
+  },
+  {
+    "L": 30,
+    "Q": "M",
+    "T": "2",
+    "simple": "1/4",
+    "direct": "165134494581/1000000000000",
+    "orbit": "28582335237/200000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 30,
+    "Q": "M",
+    "T": "4",
+    "simple": "1/4",
+    "direct": "4557463641/50000000000",
+    "orbit": "3912064059/50000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 30,
+    "Q": "M",
+    "T": "8",
+    "simple": "301/1600",
+    "direct": "50545647273/1000000000000",
+    "orbit": "42986892039/1000000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 30,
+    "Q": "M",
+    "T": "16",
+    "simple": "907/9600",
+    "direct": "16489587129/1000000000000",
+    "orbit": "1714448283/125000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 30,
+    "Q": "M",
+    "T": "32",
+    "simple": "61/1280",
+    "direct": "5889769767/1000000000000",
+    "orbit": "2444642313/500000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 42,
+    "Q": "K",
+    "T": "1/2",
+    "simple": "295/2352",
+    "direct": "295/2352",
+    "orbit": "295/2352",
+    "strict": false,
+    "orb_gain": false
+  },
+  {
+    "L": 42,
+    "Q": "K",
+    "T": "1",
+    "simple": "295/2352",
+    "direct": "295/2352",
+    "orbit": "295/2352",
+    "strict": false,
+    "orb_gain": false
+  },
+  {
+    "L": 42,
+    "Q": "K",
+    "T": "2",
+    "simple": "295/2352",
+    "direct": "295/2352",
+    "orbit": "295/2352",
+    "strict": false,
+    "orb_gain": false
+  },
+  {
+    "L": 42,
+    "Q": "K",
+    "T": "4",
+    "simple": "295/2352",
+    "direct": "41265653427/500000000000",
+    "orbit": "75498990123/1000000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 42,
+    "Q": "K",
+    "T": "8",
+    "simple": "295/2352",
+    "direct": "2829213393/62500000000",
+    "orbit": "256512393/6250000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 42,
+    "Q": "K",
+    "T": "16",
+    "simple": "253/2688",
+    "direct": "3583754469/250000000000",
+    "orbit": "6399195147/500000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 42,
+    "Q": "K",
+    "T": "32",
+    "simple": "593/12544",
+    "direct": "4857263439/1000000000000",
+    "orbit": "214336809/50000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 42,
+    "Q": "M",
+    "T": "1/2",
+    "simple": "1/4",
+    "direct": "1/4",
+    "orbit": "1/4",
+    "strict": false,
+    "orb_gain": false
+  },
+  {
+    "L": 42,
+    "Q": "M",
+    "T": "1",
+    "simple": "1/4",
+    "direct": "1/4",
+    "orbit": "31037394747/125000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 42,
+    "Q": "M",
+    "T": "2",
+    "simple": "1/4",
+    "direct": "30138249897/200000000000",
+    "orbit": "65767751427/500000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 42,
+    "Q": "M",
+    "T": "4",
+    "simple": "1/4",
+    "direct": "41265653427/500000000000",
+    "orbit": "17908879629/250000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 42,
+    "Q": "M",
+    "T": "8",
+    "simple": "589/3136",
+    "direct": "2829213393/62500000000",
+    "orbit": "38904241287/1000000000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 42,
+    "Q": "M",
+    "T": "16",
+    "simple": "253/2688",
+    "direct": "3583754469/250000000000",
+    "orbit": "3852939/320000000",
+    "strict": true,
+    "orb_gain": true
+  },
+  {
+    "L": 42,
+    "Q": "M",
+    "T": "32",
+    "simple": "593/12544",
+    "direct": "4857263439/1000000000000",
+    "orbit": "802663269/200000000000",
+    "strict": true,
+    "orb_gain": true
+  }
+]

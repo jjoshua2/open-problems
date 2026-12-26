@@ -1,0 +1,31 @@
+{
+  "core": "6304f6d5b89d88caed3cc048bccd4effc7f66a82",
+  "addendum": "f8429596bfc1da6e5c39d3a8b578534c29d85216",
+  "scope": "independent all140 triangular finite thermal complex-Q MW exact audit",
+  "files": {
+    "INDEPENDENT_AUDIT.md": {
+      "sha": "27547b7d65ed0ef1b94af4193fd6e62bbbda1505",
+      "chars": 5102
+    },
+    "independent_dual.py": {
+      "sha": "98166f9e3208a91cb6367bbf7cd14b4852132d6a",
+      "chars": 35261
+    },
+    "independent.log": {
+      "sha": "3671e2c40813b08d38f443d37376d0ce7bf485b6",
+      "chars": 788
+    },
+    "author_replay.log": {
+      "sha": "d04d2c00ebff4dd03a88a4c305c2e19489ec1b98",
+      "chars": 1660
+    },
+    "source_readback.json": {
+      "sha": "7229734a11e09b829fffc196787d1d9e941855d0",
+      "chars": 6037
+    },
+    "active_lower_rows.csv": {
+      "sha": "241e592ac15b5a496102c4d4019e6a490a7d9977",
+      "chars": 1982
+    }
+  }
+}

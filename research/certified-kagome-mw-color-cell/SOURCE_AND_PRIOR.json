@@ -1,0 +1,53 @@
+{
+  "fresh": [
+    {
+      "instance": "Heisenberg/kagome-6x6_108_P",
+      "sha": "b96827b002e2b240e4c5f6b6a264b0805291d22a",
+      "L": 6,
+      "N": 108,
+      "lattice": "kagome-6x6",
+      "boundary": "P",
+      "cluster": "rhombic torus of 6 x 6 three-site unit cells, edge vectors 6 a1 and 6 a2 (a1, a2 the triangular Bravais vectors, 60 degrees apart). Defined by arXiv:2401.02866 ('6 x 6 x 3 cluster, periodic boundary conditions'). For arXiv:1205.4858 inferred, not printed: Table I labels the cluster 'Torus 6' and Fig. 8 draws the DMRG path, but no edge vectors are given; its tori have N = 3 L^2 sites, and its 'Torus 3' energy equals the 27-site exact energy it is compared with (2026-10-27)",
+      "params": {}
+    },
+    {
+      "instance": "Heisenberg/kagome-12x12_432_P",
+      "sha": "88af53288f58104e75e0fefd9e2db9c46bfe332a",
+      "L": 12,
+      "N": 432,
+      "lattice": "kagome-12x12",
+      "boundary": "P",
+      "cluster": "rhombic torus of 12 x 12 three-site unit cells, edge vectors 12 a1 and 12 a2 (a1, a2 the triangular Bravais vectors, 60 degrees apart), the pattern of kagome-8x8_192_P and kagome-10x10_300_P. Defined by arXiv:1311.5038: 'square (i.e., 3×L×L) clusters with periodic boundaries' (Model section; Table I sizes 48, 108, 192, 432), and by arXiv:1203.3421 (same authors): 'clusters with 432 (i.e. 3× 12× 12)'. The spin Hamiltonian is periodic; the 'mixed periodic-antiperiodic boundary conditions' these papers state are those of the fermionic mean-field state before projection",
+      "params": {}
+    },
+    {
+      "instance": "Heisenberg/kagome-18x18_972_P",
+      "sha": "f4120925b69ff3a2347aa9b541c3d213e98953d0",
+      "L": 18,
+      "N": 972,
+      "lattice": "kagome-18x18",
+      "boundary": "P",
+      "cluster": "rhombic torus of 18 x 18 three-site unit cells, edge vectors 18 a1 and 18 a2 (a1, a2 the triangular Bravais vectors, 60 degrees apart), the pattern of kagome-8x8_192_P and kagome-10x10_300_P. Defined by arXiv:2008.07829: 'The calculation is done on a L x L x 3 cluster' (Sec. III A; L = 18 is its largest converged cluster), with N = 3L^2 in arXiv:2611.05174 Table II. The spin Hamiltonian is periodic; 'periodic - anti-periodic boundary condition' is that of the fermionic state before projection",
+      "params": {}
+    },
+    {
+      "instance": "Heisenberg/kagome-24x24_1728_P",
+      "sha": "761209e2c14a0f34e88ff80a5dcaeb7b677ddec3",
+      "L": 24,
+      "N": 1728,
+      "lattice": "kagome-24x24",
+      "boundary": "P",
+      "cluster": "rhombic torus of 24 x 24 three-site unit cells, edge vectors 24 a1 and 24 a2 (a1 = (2, 0), a2 = (1, sqrt3)), the pattern of kagome-8x8_192_P and kagome-12x12_432_P. Defined by arXiv:1712.04579: 'we consider toric clusters that are defined by T1 = La1 and T2 = La2, and thus consist of N = 3L2 sites' (Sec. I), 'All the clusters are of the type 3xLxL' (Tables S1, S2). The spin Hamiltonian is periodic; the 'mixed boundary conditions, i.e., anti-periodic along a1 and periodic along a2' of the table captions are those of the fermionic state before projection. Created for the table column printed '1768', which is the 24 x 24 cluster of 1728 sites (see convention_check)",
+      "params": {}
+    }
+  ],
+  "current": {
+    "sha": "7b177597d800fb261401858ee6eded1827d2ba20",
+    "rows": [
+      "Heisenberg/kagome-12x12_432_P,-111499/250000,-12041892/15625,-0.445996,-770.681088,1728,ENT16K-CORRECTED,\"ready, Claude witness with independently corrected rounding and exact geometry\",\"Corrected Kagome entropy floor, 11 finite geometries (2026-12-25 UTC)\",5764,4,c8bdda3d118d9c00335b7b0e4ee9cd826d4348e8,https://github.com/jjoshua2/open-problems/blob/7fe2bd7287991ab29756c1e7289f42bfa8112a09/CERTIFIED_LOWER_BOUNDS.md#L5764",
+      "Heisenberg/kagome-18x18_972_P,-111499/250000,-27094257/15625,-0.445996,-1734.032448,3888,ENT16K-CORRECTED,\"ready, Claude witness with independently corrected rounding and exact geometry\",\"Corrected Kagome entropy floor, 11 finite geometries (2026-12-25 UTC)\",5767,4,c8bdda3d118d9c00335b7b0e4ee9cd826d4348e8,https://github.com/jjoshua2/open-problems/blob/7fe2bd7287991ab29756c1e7289f42bfa8112a09/CERTIFIED_LOWER_BOUNDS.md#L5767",
+      "Heisenberg/kagome-24x24_1728_P,-111499/250000,-48167568/15625,-0.445996,-3082.724352,6912,ENT16K-CORRECTED,\"ready, Claude witness with independently corrected rounding and exact geometry\",\"Corrected Kagome entropy floor, 11 finite geometries (2026-12-25 UTC)\",5769,4,c8bdda3d118d9c00335b7b0e4ee9cd826d4348e8,https://github.com/jjoshua2/open-problems/blob/7fe2bd7287991ab29756c1e7289f42bfa8112a09/CERTIFIED_LOWER_BOUNDS.md#L5769",
+      "Heisenberg/kagome-6x6_108_P,-111499/250000,-3010473/15625,-0.445996,-192.670272,432,ENT16K-CORRECTED,\"ready, Claude witness with independently corrected rounding and exact geometry\",\"Corrected Kagome entropy floor, 11 finite geometries (2026-12-25 UTC)\",5761,3,c8bdda3d118d9c00335b7b0e4ee9cd826d4348e8,https://github.com/jjoshua2/open-problems/blob/7fe2bd7287991ab29756c1e7289f42bfa8112a09/CERTIFIED_LOWER_BOUNDS.md#L5761"
+    ]
+  }
+}

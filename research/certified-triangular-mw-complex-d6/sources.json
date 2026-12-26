@@ -1,0 +1,132 @@
+[
+  {
+    "L": 12,
+    "id": "Heisenberg/triangular_144_P",
+    "row": [
+      {
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "d2b3cea0ab1fb3048df30a0b47d17cf92d66f167",
+        "model": "Heisenberg",
+        "lattice": "triangular",
+        "n": 144,
+        "boundary": "P",
+        "params": {},
+        "geometry": "vmc_gutzwiller inputs: 2-site supercell x '12 0 0 6' = 12x12 triangular torus (basis at 120 degrees), nelup = neldo = 72 (Sz = 0), jperp = 1, uvv = 0.25 (H = sum S.S), Dirac spin liquid fluxes + 120-degree field at K (pitch 2/3, 1/sqrt(3) in datprep.in) + spin Jastrow (iesspin=17); binned error (ratio 2.02). Conversion is on record: first upload -2.18494 | 9e-05 | 2e-03 (5276be9, 2021-08-31; per site, already x4) -> -314.632 | 0.013 | 43.3 (5ee34f3, 2021-09-21): -2.18494 x 144 = -314.63136, 9e-05 x 144 = 0.01296, and 43.3/144^2 = 0.00209 (the per-site variance had been printed to one digit). 1.781 above the 2D-RNN record of Moss et al. Linked d186176 (2024-07-30)."
+      },
+      {
+        "ref": "main",
+        "sha": "d2b3cea0ab1fb3048df30a0b47d17cf92d66f167",
+        "model": "Heisenberg",
+        "lattice": "triangular",
+        "n": 144,
+        "boundary": "P",
+        "params": {},
+        "geometry": "vmc_gutzwiller inputs: 2-site supercell x '12 0 0 6' = 12x12 triangular torus (basis at 120 degrees), nelup = neldo = 72 (Sz = 0), jperp = 1, uvv = 0.25 (H = sum S.S), Dirac spin liquid fluxes + 120-degree field at K (pitch 2/3, 1/sqrt(3) in datprep.in) + spin Jastrow (iesspin=17); binned error (ratio 2.02). Conversion is on record: first upload -2.18494 | 9e-05 | 2e-03 (5276be9, 2021-08-31; per site, already x4) -> -314.632 | 0.013 | 43.3 (5ee34f3, 2021-09-21): -2.18494 x 144 = -314.63136, 9e-05 x 144 = 0.01296, and 43.3/144^2 = 0.00209 (the per-site variance had been printed to one digit). 1.781 above the 2D-RNN record of Moss et al. Linked d186176 (2024-07-30)."
+      }
+    ]
+  },
+  {
+    "L": 18,
+    "id": "Heisenberg/triangular_324_P",
+    "row": [
+      {
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "2a60ee08c9645ccff773e71b3ced999ddd3e7609",
+        "model": "Heisenberg",
+        "lattice": "triangular",
+        "n": 324,
+        "boundary": "P",
+        "params": {},
+        "geometry": "Table 1, 18 × 18 block, row 'ViT', printed '-0.551703(1)', 'This work'; caption: 'The results of this work are obtained by enforcing translational and C6v point-group symmetries (refer to Section V.2)'. | Table 1 prints ground-state energies per site of the spin-1/2 triangular Heisenberg model on periodic L x L clusters (Sec. III: 'All calculations are performed on periodic L x L clusters with L chosen as a multiple of 3', H = J sum S_i.S_j), S.S units. Magnitude check: the values lie between -0.5517 and -0.5520, next to the 12 x 12 value -0.55315 (GCNN, per site, S.S) on Heisenberg/triangular_144_P, not four times it (Pauli) or a total."
+      },
+      {
+        "ref": "main",
+        "sha": "2a60ee08c9645ccff773e71b3ced999ddd3e7609",
+        "model": "Heisenberg",
+        "lattice": "triangular",
+        "n": 324,
+        "boundary": "P",
+        "params": {},
+        "geometry": "Table 1, 18 × 18 block, row 'ViT', printed '-0.551703(1)', 'This work'; caption: 'The results of this work are obtained by enforcing translational and C6v point-group symmetries (refer to Section V.2)'. | Table 1 prints ground-state energies per site of the spin-1/2 triangular Heisenberg model on periodic L x L clusters (Sec. III: 'All calculations are performed on periodic L x L clusters with L chosen as a multiple of 3', H = J sum S_i.S_j), S.S units. Magnitude check: the values lie between -0.5517 and -0.5520, next to the 12 x 12 value -0.55315 (GCNN, per site, S.S) on Heisenberg/triangular_144_P, not four times it (Pauli) or a total."
+      }
+    ]
+  },
+  {
+    "L": 24,
+    "id": "Heisenberg/triangular_576_P",
+    "row": [
+      {
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "16f30fa2cb843615feaf759724320b19b00b05a1",
+        "model": "Heisenberg",
+        "lattice": "triangular",
+        "n": 576,
+        "boundary": "P",
+        "params": {},
+        "geometry": "Table 1, 24 × 24 block, row 'ViT', printed '-0.551602(1)', 'This work'; caption: 'The results of this work are obtained by enforcing translational and C6v point-group symmetries (refer to Section V.2)'. | Table 1 prints ground-state energies per site of the spin-1/2 triangular Heisenberg model on periodic L x L clusters (Sec. III: 'All calculations are performed on periodic L x L clusters with L chosen as a multiple of 3', H = J sum S_i.S_j), S.S units. Magnitude check: the values lie between -0.5517 and -0.5520, next to the 12 x 12 value -0.55315 (GCNN, per site, S.S) on Heisenberg/triangular_144_P, not four times it (Pauli) or a total."
+      },
+      {
+        "ref": "main",
+        "sha": "16f30fa2cb843615feaf759724320b19b00b05a1",
+        "model": "Heisenberg",
+        "lattice": "triangular",
+        "n": 576,
+        "boundary": "P",
+        "params": {},
+        "geometry": "Table 1, 24 × 24 block, row 'ViT', printed '-0.551602(1)', 'This work'; caption: 'The results of this work are obtained by enforcing translational and C6v point-group symmetries (refer to Section V.2)'. | Table 1 prints ground-state energies per site of the spin-1/2 triangular Heisenberg model on periodic L x L clusters (Sec. III: 'All calculations are performed on periodic L x L clusters with L chosen as a multiple of 3', H = J sum S_i.S_j), S.S units. Magnitude check: the values lie between -0.5517 and -0.5520, next to the 12 x 12 value -0.55315 (GCNN, per site, S.S) on Heisenberg/triangular_144_P, not four times it (Pauli) or a total."
+      }
+    ]
+  },
+  {
+    "L": 30,
+    "id": "Heisenberg/triangular_900_P",
+    "row": [
+      {
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "e06d89869624cd9761240692589d5d1d0b4b6c8a",
+        "model": "Heisenberg",
+        "lattice": "triangular",
+        "n": 900,
+        "boundary": "P",
+        "params": {},
+        "geometry": "Table 1, 30 × 30 block, row 'ViT', printed '-0.551528(1)', 'This work'; caption: 'The results of this work are obtained by enforcing translational and C6v point-group symmetries (refer to Section V.2)'. | Table 1 prints ground-state energies per site of the spin-1/2 triangular Heisenberg model on periodic L x L clusters (Sec. III: 'All calculations are performed on periodic L x L clusters with L chosen as a multiple of 3', H = J sum S_i.S_j), S.S units. Magnitude check: the values lie between -0.5517 and -0.5520, next to the 12 x 12 value -0.55315 (GCNN, per site, S.S) on Heisenberg/triangular_144_P, not four times it (Pauli) or a total."
+      },
+      {
+        "ref": "main",
+        "sha": "e06d89869624cd9761240692589d5d1d0b4b6c8a",
+        "model": "Heisenberg",
+        "lattice": "triangular",
+        "n": 900,
+        "boundary": "P",
+        "params": {},
+        "geometry": "Table 1, 30 × 30 block, row 'ViT', printed '-0.551528(1)', 'This work'; caption: 'The results of this work are obtained by enforcing translational and C6v point-group symmetries (refer to Section V.2)'. | Table 1 prints ground-state energies per site of the spin-1/2 triangular Heisenberg model on periodic L x L clusters (Sec. III: 'All calculations are performed on periodic L x L clusters with L chosen as a multiple of 3', H = J sum S_i.S_j), S.S units. Magnitude check: the values lie between -0.5517 and -0.5520, next to the 12 x 12 value -0.55315 (GCNN, per site, S.S) on Heisenberg/triangular_144_P, not four times it (Pauli) or a total."
+      }
+    ]
+  },
+  {
+    "L": 42,
+    "id": "Heisenberg/triangular_1764_P",
+    "row": [
+      {
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "e22ea83524e92b3c4544b91a2e49131ad5c7e70c",
+        "model": "Heisenberg",
+        "lattice": "triangular",
+        "n": 1764,
+        "boundary": "P",
+        "params": {},
+        "geometry": "Table 1, 42 × 42 block, row 'ViT', printed '-0.551429(1)', 'This work'; caption: 'The results of this work are obtained by enforcing translational and C6v point-group symmetries (refer to Section V.2)'. | Table 1 prints ground-state energies per site of the spin-1/2 triangular Heisenberg model on periodic L x L clusters (Sec. III: 'All calculations are performed on periodic L x L clusters with L chosen as a multiple of 3', H = J sum S_i.S_j), S.S units. Magnitude check: the values lie between -0.5517 and -0.5520, next to the 12 x 12 value -0.55315 (GCNN, per site, S.S) on Heisenberg/triangular_144_P, not four times it (Pauli) or a total."
+      },
+      {
+        "ref": "main",
+        "sha": "e22ea83524e92b3c4544b91a2e49131ad5c7e70c",
+        "model": "Heisenberg",
+        "lattice": "triangular",
+        "n": 1764,
+        "boundary": "P",
+        "params": {},
+        "geometry": "Table 1, 42 × 42 block, row 'ViT', printed '-0.551429(1)', 'This work'; caption: 'The results of this work are obtained by enforcing translational and C6v point-group symmetries (refer to Section V.2)'. | Table 1 prints ground-state energies per site of the spin-1/2 triangular Heisenberg model on periodic L x L clusters (Sec. III: 'All calculations are performed on periodic L x L clusters with L chosen as a multiple of 3', H = J sum S_i.S_j), S.S units. Magnitude check: the values lie between -0.5517 and -0.5520, next to the 12 x 12 value -0.55315 (GCNN, per site, S.S) on Heisenberg/triangular_144_P, not four times it (Pauli) or a total."
+      }
+    ]
+  }
+]

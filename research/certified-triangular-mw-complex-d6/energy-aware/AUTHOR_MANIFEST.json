@@ -1,0 +1,12 @@
+{
+  "scope": "triangular MW energy-aware exact fsum;16 material/11 new strict vs previous70",
+  "prior_author": "6304f6d5b89d88caed3cc048bccd4effc7f66a82",
+  "files": {
+    "README.md": "e1cab0a0c4bd11e7f1d937100271ca604ed9c4c4",
+    "verify.py": "30ce1e58f79a7225a71eea49d4d25107d5d960f1",
+    "rows.json": "d291c42525b1f85df4103f31e12e8ecf1d6df5fa",
+    "compare.py": "832a1fd60f5bc8354c6a4d9764d29dacf063b5e9",
+    "comparison.json": "77c6056b3f6206c46fb4323fada43080cc75d679"
+  },
+  "ledger": "638f5998753858b76ab471000c4abc1d99d3a704"
+}

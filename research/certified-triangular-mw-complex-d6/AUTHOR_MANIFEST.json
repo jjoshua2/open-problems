@@ -1,0 +1,10 @@
+{
+  "scope": "actual triangular K/M finite Gibbs complex momentum and point-group MW,35 material gains and35 orbit gains",
+  "files": {
+    "README.md": "a6c7cd025b337fce48a0ea89185c93a80c5347d0",
+    "verify.py": "88cb4a11a0739ce9b5412c8fda481efa5d43788f",
+    "rows.json": "c462f8c27fcc21cde2a7592a2610bea576a5051a",
+    "sources.json": "4d96785896c7c4418fb753c9dad37f863c9a8739"
+  },
+  "prior": "b410cdeb64b6a5afb0cc9bd98b17b721d322fcb0"
+}

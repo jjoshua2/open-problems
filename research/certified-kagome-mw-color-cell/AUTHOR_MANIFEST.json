@@ -1,0 +1,11 @@
+{
+  "scope": "actual non-Bravais Kagome color-cell Bogoliubov:81 material named rows/69 unique orbit rows,65 exact orbit gains",
+  "files": {
+    "README.md": "e979325ef9c9442b52720d9be03873360dce0d9f",
+    "verify.py": "fbe03885daffa27aa32c6f52a7af3389f6519a54",
+    "rows.json": "bd1cfb7d361d6c468cd6b1dd8fa7460bd7d6404e",
+    "sources.json": "0ee22adc36277e5988c944b87dcacfacb7d0d0cd"
+  },
+  "prior_lower_registry": "638f5998753858b76ab471000c4abc1d99d3a704",
+  "prior_triangular_energy": "f8429596bfc1da6e5c39d3a8b578534c29d85216"
+}

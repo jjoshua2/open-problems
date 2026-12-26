@@ -1,0 +1,20 @@
+{
+  "scope": "Finite canonical thermal HEG charge reserve and spin-label entropy, pending independent review",
+  "rows_sha256": "207a44011065fecb2cf515205b1151c26793e3045075707ed6030c2d1e602027",
+  "files": {
+    "verify.py": "2e0063f6c8e307118dbd32b1ef068e2c20183d74",
+    "inputs.json": "c24db8bab2f6bdb4f3533e9e8ffaa2f5c7053f45",
+    "rows.json": "eab635191164b0b15257819233b76cc417b8f986",
+    "scope_summary.json": "6c9409a5db581fd54f67eb01462e7ae23774d417",
+    "sources.json": "06754e152d2943b24976aa169b2687aac68aa2c6",
+    "README.md": "3be47227632aa25f803f8d2cc6bf8dc1f32c9d72",
+    "cold.log": "3f84161e4637c6279e04ffd87a2db8e522b2e58e"
+  },
+  "prior": {
+    "cluster": "bc60597e35a827c299c6431dd8e26c6a6e8d3740",
+    "cluster_rows": "4a498f95c383021c9ab4e531f50aa91883f46b64",
+    "dual": "6c467c6265255456bd892796a6854872b248692a",
+    "dual_audit": "cf99c9f501f8d1634229452c3a908639ef7de058",
+    "dual_rows": "1c21ae4ac70b0e1da9ae5384ae75b2e8b2da681e"
+  }
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "L": 6,
+    "id": "Heisenberg/kagome-6x6_108_P",
+    "reads": [
+      {
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "b96827b002e2b240e4c5f6b6a264b0805291d22a",
+        "n": 108,
+        "model": "Heisenberg",
+        "lattice": "kagome-6x6",
+        "boundary": "P",
+        "params": {},
+        "cluster": "rhombic torus of 6 x 6 three-site unit cells, edge vectors 6 a1 and 6 a2 (a1, a2 the triangular Bravais vectors, 60 degrees apart). Defined by arXiv:2401.02866 ('6 x 6 x 3 cluster, periodic boundary conditions'). For arXiv:1205.4858 inferred, not printed: Table I labels the cluster 'Torus 6' and Fig. 8 draws the DMRG path, but no edge vectors are given; its tori have N = 3 L^2 sites, and its 'Torus 3' energy equals the 27-site exact energy it is compared with (2026-10-27)",
+        "geometry": "Sec. III (end of the 108-site paragraph) and Fig. 5 caption: \"The obtained ground state energy E0 = -48.18(0) is ~1.78% lower than the ground state energy obtained with DMRG calculations (E_DMRG = -47.33964)\"; same value in arXiv v1 (Fig. 12 caption, \"E_chi0 = -48.18(0)\"). Total in S.S units; E/N = -0.4461111. The only error statement is the parenthesised (0): a statistical error that rounds to zero at the 0.01 level, while the other five 108-site states in the same figure carry (3)-(8). No variance, acceptance rate or autocorrelation time is printed in either version. A near-zero error bar from 2^13 samples of a non-eigenstate is itself a symptom of frozen Markov chains, so no sigma is recorded. Sampler stated by the paper: single spin flips over the whole Hilbert space, no S^z_tot = 0 sector (Sec. III end). DISPUTED - see the defect flag."
+      },
+      {
+        "ref": "main",
+        "sha": "b96827b002e2b240e4c5f6b6a264b0805291d22a",
+        "n": 108,
+        "model": "Heisenberg",
+        "lattice": "kagome-6x6",
+        "boundary": "P",
+        "params": {},
+        "cluster": "rhombic torus of 6 x 6 three-site unit cells, edge vectors 6 a1 and 6 a2 (a1, a2 the triangular Bravais vectors, 60 degrees apart). Defined by arXiv:2401.02866 ('6 x 6 x 3 cluster, periodic boundary conditions'). For arXiv:1205.4858 inferred, not printed: Table I labels the cluster 'Torus 6' and Fig. 8 draws the DMRG path, but no edge vectors are given; its tori have N = 3 L^2 sites, and its 'Torus 3' energy equals the 27-site exact energy it is compared with (2026-10-27)",
+        "geometry": "Sec. III (end of the 108-site paragraph) and Fig. 5 caption: \"The obtained ground state energy E0 = -48.18(0) is ~1.78% lower than the ground state energy obtained with DMRG calculations (E_DMRG = -47.33964)\"; same value in arXiv v1 (Fig. 12 caption, \"E_chi0 = -48.18(0)\"). Total in S.S units; E/N = -0.4461111. The only error statement is the parenthesised (0): a statistical error that rounds to zero at the 0.01 level, while the other five 108-site states in the same figure carry (3)-(8). No variance, acceptance rate or autocorrelation time is printed in either version. A near-zero error bar from 2^13 samples of a non-eigenstate is itself a symptom of frozen Markov chains, so no sigma is recorded. Sampler stated by the paper: single spin flips over the whole Hilbert space, no S^z_tot = 0 sector (Sec. III end). DISPUTED - see the defect flag."
+      }
+    ]
+  },
+  {
+    "L": 12,
+    "id": "Heisenberg/kagome-12x12_432_P",
+    "reads": [
+      {
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "88af53288f58104e75e0fefd9e2db9c46bfe332a",
+        "n": 432,
+        "model": "Heisenberg",
+        "lattice": "kagome-12x12",
+        "boundary": "P",
+        "params": {},
+        "cluster": "rhombic torus of 12 x 12 three-site unit cells, edge vectors 12 a1 and 12 a2 (a1, a2 the triangular Bravais vectors, 60 degrees apart), the pattern of kagome-8x8_192_P and kagome-10x10_300_P. Defined by arXiv:1311.5038: 'square (i.e., 3×L×L) clusters with periodic boundaries' (Model section; Table I sizes 48, 108, 192, 432), and by arXiv:1203.3421 (same authors): 'clusters with 432 (i.e. 3× 12× 12)'. The spin Hamiltonian is periodic; the 'mixed periodic-antiperiodic boundary conditions' these papers state are those of the fermionic mean-field state before projection",
+        "geometry": "Table I, row 432, column 0-LS (Gutzwiller-projected U(1) Dirac spin liquid); sources/1311.5038.txt line 70; version read: arXiv text (sources/1311.5038.txt, pypdf layout mode); journal version not read in this reading (it was read in the second reading of 2026-11-16) | H = J sum_<ij> S_i.S_j with spin-1/2 operators, nearest neighbours only; energies printed as E/J per site, the S.S convention per site (RULES.md 5). Plausibility: every value lies above the 192-site variational records (about -0.4359) and, for the Dirac state, within 1e-4 of its 192-site value (-0.4286749), as a gapless state's energy should."
+      },
+      {
+        "ref": "main",
+        "sha": "88af53288f58104e75e0fefd9e2db9c46bfe332a",
+        "n": 432,
+        "model": "Heisenberg",
+        "lattice": "kagome-12x12",
+        "boundary": "P",
+        "params": {},
+        "cluster": "rhombic torus of 12 x 12 three-site unit cells, edge vectors 12 a1 and 12 a2 (a1, a2 the triangular Bravais vectors, 60 degrees apart), the pattern of kagome-8x8_192_P and kagome-10x10_300_P. Defined by arXiv:1311.5038: 'square (i.e., 3×L×L) clusters with periodic boundaries' (Model section; Table I sizes 48, 108, 192, 432), and by arXiv:1203.3421 (same authors): 'clusters with 432 (i.e. 3× 12× 12)'. The spin Hamiltonian is periodic; the 'mixed periodic-antiperiodic boundary conditions' these papers state are those of the fermionic mean-field state before projection",
+        "geometry": "Table I, row 432, column 0-LS (Gutzwiller-projected U(1) Dirac spin liquid); sources/1311.5038.txt line 70; version read: arXiv text (sources/1311.5038.txt, pypdf layout mode); journal version not read in this reading (it was read in the second reading of 2026-11-16) | H = J sum_<ij> S_i.S_j with spin-1/2 operators, nearest neighbours only; energies printed as E/J per site, the S.S convention per site (RULES.md 5). Plausibility: every value lies above the 192-site variational records (about -0.4359) and, for the Dirac state, within 1e-4 of its 192-site value (-0.4286749), as a gapless state's energy should."
+      }
+    ]
+  },
+  {
+    "L": 18,
+    "id": "Heisenberg/kagome-18x18_972_P",
+    "reads": [
+      {
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "f4120925b69ff3a2347aa9b541c3d213e98953d0",
+        "n": 972,
+        "model": "Heisenberg",
+        "lattice": "kagome-18x18",
+        "boundary": "P",
+        "params": {},
+        "cluster": "rhombic torus of 18 x 18 three-site unit cells, edge vectors 18 a1 and 18 a2 (a1, a2 the triangular Bravais vectors, 60 degrees apart), the pattern of kagome-8x8_192_P and kagome-10x10_300_P. Defined by arXiv:2008.07829: 'The calculation is done on a L x L x 3 cluster' (Sec. III A; L = 18 is its largest converged cluster), with N = 3L^2 in arXiv:2611.05174 Table II. The spin Hamiltonian is periodic; 'periodic - anti-periodic boundary condition' is that of the fermionic state before projection",
+        "geometry": "Table II of arXiv:2611.05174 (Supplemental Material, 'Variational energy density of the optimized Z2* reference state reported in Ref. [6]'), row L = 18, N = 3L^2 = 972, column E_Z2*/N; the main text prints -0.428783(1) for L = 8 as the Z2 projected mean-field VMC value of the same reference; Ref. [6] there is Zhang & Li (PRB 102, 195106). The local arXiv text of 2008.07829 (Sept 2020) prints no table, only Fig. 5 (U(1) and Z2 energy against L, error bar smaller than the symbol), whose points agree with the Table II values to the figure's resolution; version read: arXiv text of 2611.05174 (sources/2611.05174.txt lines 1161-1167), arXiv text of 2008.07829 | Zhang & Li Eq. (1): H_J = J sum_<ij> S_i.S_j over nearest-neighbour kagome bonds, spin-1/2; the calculation 'is done on a L x L x 3 cluster with periodic - anti-periodic boundary condition' (Sec. III A), the spinon (mean-field) boundary condition of the Gutzwiller state, so the spin torus is the rhombic L x L x 3 one of the instance. 2611 Table II lists N = 3L^2 and E/N in units of J, S.S per site; no conversion. The number exists as a table entry only in 2611.05174; the producing paper prints it as a plotted point, which is not read (RULES.md 8). Row is secondary of Zhang & Li; the Z2 state of Table II is the optimized Z2[0,pi]beta RVB ansatz with up to third-neighbour bonds."
+      },
+      {
+        "ref": "main",
+        "sha": "f4120925b69ff3a2347aa9b541c3d213e98953d0",
+        "n": 972,
+        "model": "Heisenberg",
+        "lattice": "kagome-18x18",
+        "boundary": "P",
+        "params": {},
+        "cluster": "rhombic torus of 18 x 18 three-site unit cells, edge vectors 18 a1 and 18 a2 (a1, a2 the triangular Bravais vectors, 60 degrees apart), the pattern of kagome-8x8_192_P and kagome-10x10_300_P. Defined by arXiv:2008.07829: 'The calculation is done on a L x L x 3 cluster' (Sec. III A; L = 18 is its largest converged cluster), with N = 3L^2 in arXiv:2611.05174 Table II. The spin Hamiltonian is periodic; 'periodic - anti-periodic boundary condition' is that of the fermionic state before projection",
+        "geometry": "Table II of arXiv:2611.05174 (Supplemental Material, 'Variational energy density of the optimized Z2* reference state reported in Ref. [6]'), row L = 18, N = 3L^2 = 972, column E_Z2*/N; the main text prints -0.428783(1) for L = 8 as the Z2 projected mean-field VMC value of the same reference; Ref. [6] there is Zhang & Li (PRB 102, 195106). The local arXiv text of 2008.07829 (Sept 2020) prints no table, only Fig. 5 (U(1) and Z2 energy against L, error bar smaller than the symbol), whose points agree with the Table II values to the figure's resolution; version read: arXiv text of 2611.05174 (sources/2611.05174.txt lines 1161-1167), arXiv text of 2008.07829 | Zhang & Li Eq. (1): H_J = J sum_<ij> S_i.S_j over nearest-neighbour kagome bonds, spin-1/2; the calculation 'is done on a L x L x 3 cluster with periodic - anti-periodic boundary condition' (Sec. III A), the spinon (mean-field) boundary condition of the Gutzwiller state, so the spin torus is the rhombic L x L x 3 one of the instance. 2611 Table II lists N = 3L^2 and E/N in units of J, S.S per site; no conversion. The number exists as a table entry only in 2611.05174; the producing paper prints it as a plotted point, which is not read (RULES.md 8). Row is secondary of Zhang & Li; the Z2 state of Table II is the optimized Z2[0,pi]beta RVB ansatz with up to third-neighbour bonds."
+      }
+    ]
+  },
+  {
+    "L": 24,
+    "id": "Heisenberg/kagome-24x24_1728_P",
+    "reads": [
+      {
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "761209e2c14a0f34e88ff80a5dcaeb7b677ddec3",
+        "n": 1728,
+        "model": "Heisenberg",
+        "lattice": "kagome-24x24",
+        "boundary": "P",
+        "params": {},
+        "cluster": "rhombic torus of 24 x 24 three-site unit cells, edge vectors 24 a1 and 24 a2 (a1 = (2, 0), a2 = (1, sqrt3)), the pattern of kagome-8x8_192_P and kagome-12x12_432_P. Defined by arXiv:1712.04579: 'we consider toric clusters that are defined by T1 = La1 and T2 = La2, and thus consist of N = 3L2 sites' (Sec. I), 'All the clusters are of the type 3xLxL' (Tables S1, S2). The spin Hamiltonian is periodic; the 'mixed boundary conditions, i.e., anti-periodic along a1 and periodic along a2' of the table captions are those of the fermionic state before projection. Created for the table column printed '1768', which is the 24 x 24 cluster of 1728 sites (see convention_check)",
+        "geometry": "Supplemental Material Table S1, row J_down/J_up = 1.0, column '1768' (sources/1712.04579.txt line 509); version read: arXiv text (sources/1712.04579.txt, v of 2018-03-16); journal version not read | Eq. (1): H = J_up sum S_i.S_j + J_down sum S_i.S_j with spin-1/2 operators; at J_down/J_up = 1.0 the nearest-neighbour kagome Heisenberg model; energies printed as E/J per site, S.S convention (RULES.md 5). Implied, not stated (RULES.md 8): the column headed 1768 is the 1728-site cluster. The paper states N = 3L^2 and 'All the clusters are of the type 3 x L x L' (Tables S1, S2), and 'L = 4n with n ranging from 1 to 7' (Sec. III). The seven printed columns 48, 192, 432, 768, 1200, 1768, 2352 are n = 1, 2, 3, 4, 5, (6), 7; 3(4n)^2 gives 1728 for n = 6, and 1768 is 3L^2 for no integer L (L = 24.28). Only n = 6 is missing from the printed sequence, so the printed 1768 is a misprint of 1728. Plausibility: the value lies between the printed 1200- and 2352-site values of the same row."
+      },
+      {
+        "ref": "main",
+        "sha": "761209e2c14a0f34e88ff80a5dcaeb7b677ddec3",
+        "n": 1728,
+        "model": "Heisenberg",
+        "lattice": "kagome-24x24",
+        "boundary": "P",
+        "params": {},
+        "cluster": "rhombic torus of 24 x 24 three-site unit cells, edge vectors 24 a1 and 24 a2 (a1 = (2, 0), a2 = (1, sqrt3)), the pattern of kagome-8x8_192_P and kagome-12x12_432_P. Defined by arXiv:1712.04579: 'we consider toric clusters that are defined by T1 = La1 and T2 = La2, and thus consist of N = 3L2 sites' (Sec. I), 'All the clusters are of the type 3xLxL' (Tables S1, S2). The spin Hamiltonian is periodic; the 'mixed boundary conditions, i.e., anti-periodic along a1 and periodic along a2' of the table captions are those of the fermionic state before projection. Created for the table column printed '1768', which is the 24 x 24 cluster of 1728 sites (see convention_check)",
+        "geometry": "Supplemental Material Table S1, row J_down/J_up = 1.0, column '1768' (sources/1712.04579.txt line 509); version read: arXiv text (sources/1712.04579.txt, v of 2018-03-16); journal version not read | Eq. (1): H = J_up sum S_i.S_j + J_down sum S_i.S_j with spin-1/2 operators; at J_down/J_up = 1.0 the nearest-neighbour kagome Heisenberg model; energies printed as E/J per site, S.S convention (RULES.md 5). Implied, not stated (RULES.md 8): the column headed 1768 is the 1728-site cluster. The paper states N = 3L^2 and 'All the clusters are of the type 3 x L x L' (Tables S1, S2), and 'L = 4n with n ranging from 1 to 7' (Sec. III). The seven printed columns 48, 192, 432, 768, 1200, 1768, 2352 are n = 1, 2, 3, 4, 5, (6), 7; 3(4n)^2 gives 1728 for n = 6, and 1768 is 3L^2 for no integer L (L = 24.28). Only n = 6 is missing from the printed sequence, so the printed 1768 is a misprint of 1728. Plausibility: the value lies between the printed 1200- and 2352-site values of the same row."
+      }
+    ]
+  }
+]
