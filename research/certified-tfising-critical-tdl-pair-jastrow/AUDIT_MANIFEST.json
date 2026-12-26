@@ -1,0 +1,35 @@
+{
+  "author_manifest": "463a8236be955d303205ef85fca65a9efe95d2eb",
+  "independent_checker": "883a43027b1f02296c41d0ce7885f36402f54695",
+  "independent_receipt": "f434afcba28d46f86b8e00e033ba8faf1e5db8d3",
+  "independent_replay": [
+    {
+      "name": "baseline11.log",
+      "z": 0.19290257718,
+      "x": 0.931635436313,
+      "upper": "-80551436099/25000000000",
+      "rawDisplay": -3.222057443966
+    },
+    {
+      "name": "exact9.log",
+      "z": 0.209685722406,
+      "x": 0.922608614165,
+      "upper": "-2017589161/625000000",
+      "rawDisplay": -3.228142657607
+    },
+    {
+      "name": "exact11.log",
+      "z": 0.209687486472,
+      "x": 0.922692995235,
+      "upper": "-161420153689/50000000000",
+      "rawDisplay": -3.22840307378
+    },
+    {
+      "name": "axial2_exact9.log",
+      "z": 0.208271714556,
+      "x": 0.924055973988,
+      "upper": "-2018575597/625000000",
+      "rawDisplay": -3.229720955203
+    }
+  ]
+}

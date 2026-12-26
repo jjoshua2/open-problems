@@ -1,0 +1,28 @@
+{
+  "files": {
+    "README.md": "c25fe45d95d5892d0c49331af96e7dc7123f0c0c",
+    "official.json": "6f0f8a5aefd1d48ae2565491f455cd3354c4127a",
+    "QMBL-LICENSE": "b4ef87f2b60a214ca3eb2819f899940fb1ef0c2b",
+    "transfer.cpp": "2008ee841dc0d809c62bd92c7ed8e17e95209416",
+    "transfer_axial2.cpp": "dd944f81f3b5694e294cf87fd2b797fb1f8567fe",
+    "check.py": "eb74f5fc7f944241edcd3e4b4c27b561ac3d596c",
+    "rows.json": "16cffa590f480cd2b1923216172176e1dbc9d84b",
+    "exact9.log": "4ae5b3b3b5ca9d3ead4b4b69a59d46395328f6ee",
+    "exact11.log": "5e030d9a70db5dca5dc1fb4d80ab111dc5af2a51",
+    "exact3.log": "7126a53d2139ec2c62d6d39d6545bdd85dbc07a9",
+    "baseline11.log": "cd5cba295d3631ff21b18e1307719f5fd4e45d11",
+    "axial2_exact9.log": "a86452799d77b7b57120c5d0ba113754cdc6521c",
+    "axial2_exact5.log": "9c2c93fc29a7c2891b5933e1b60f8399672c67d9",
+    "axial2_base9.log": "8a616d6fd6495bd0cb9ea6a10019a503a08f0138",
+    "check.log": "e5ba6eff762cfffd6b98d36c76fc87cfafe70f0d",
+    "screen.py": "7342b65611deea70259a44c007e8b1f883da0642",
+    "screen.log": "b09c77fd916c5c161662eb183d34fd38bf869c61",
+    "screen_plaquette.py": "4551a07da6ff214f401e6f511437d9b1289fc9b2",
+    "plaquette.log": "20e0a3ed47d44401a87f38a15c9aaffc402d4169",
+    "screen_axial2.py": "47e2ce82dc91497f20921a311fef7f741cbafeed",
+    "axial2.log": "72d456fec0b09ab27fd97c1b70498e3b6de60fc6",
+    "SHA256SUMS": "a4b7588b9c5951fa12685cf06e5fbb8828da4658"
+  },
+  "scope": "rigorous actual square TFIsing TDL variational upper positive extended pair Jastrow",
+  "prior_audit": "b9a1c9f68f08dd3b7466b2afb7b8fcd11f510235"
+}
