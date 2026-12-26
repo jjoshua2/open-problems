@@ -1,0 +1,5 @@
+sq-12x12-0.6 144 sites 296 parameters {'init': 'bcs', 'sym': '1', 'steps': '20', 'S': '1000', 'seed': '1'}
+  step 10: E/N -0.46197  var/N 0.0148  acc 0.121  6 s
+  step 20: E/N -0.46335  var/N 0.0152  acc 0.121  11 s
+measured E/N -0.463750(0.000178) var/N 0.0162
+exit 0 peak_rss_kb 49736
