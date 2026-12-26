@@ -1,0 +1,4 @@
+init 0
+sq-16x16-0.6 JAX against C++: 1.7337242752546445e-11 0.0
+chain of 200 exchanges: median, largest difference 3.629452294262592e-11 1.0245835824207461e-07 sign differences 0
+exit 0 peak_rss_kb 924012

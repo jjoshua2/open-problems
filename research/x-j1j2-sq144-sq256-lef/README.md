@@ -1,26 +1,21 @@
-# X-j1j2-sq144-sq256-lef (checkpoint 2026-12-25 22:41 ET)
+# X-j1j2-sq144-sq256-lef (checkpoint 2026-12-25 23:04 ET)
 
-Research only. Projected d-wave pair state times two exact Lanczos steps, code copied from `research/square-j1j2`. Energies per site, S.S. units.
-
-Rows claimed: J1J2/square_144_P_0.6, square_256_P_0.6, square_196_P_0.6, square_144_P_0.5, square_256_P_0.5, square_144_P_0.48.
-
-## Checks
-- All six rows: not solved, verifier supported (`scripts/targets.mjs`, upstream main f021cf7c3).
-- square_144_P_0.6: J1 and J2 bond lists equal the v1.14.3 `spin_lattice` lists.
-- Host local energy vs v1.14.3 (NetKet connected elements, JAX entry state): max |dE| 9.5e-13 (S.S. total) on 48 configurations. That parity process peaked at 1.73 GB RSS because it loads NetKet. Sampling jobs peaked at 41-146 MB.
+Energies per site, S.S. units. Research sampling with the projected pair state and two exact Lanczos steps.
 
 ## J1J2/square_144_P_0.6 (listed -0.47715)
-- Trained pair state, measured host -0.473160(147).
-- Two Lanczos steps, reweighted: -0.477247(77), held-out -0.477094, t 0.5602, s 0.0633.
-- Direct seed 11: -0.477167(76). Direct seed 22: -0.477310(59).
-- Combined inverse-variance: -0.477256(47), 0.000106 below listed, 2.28 SE. Not more than 3 SE below, so not packaged and op_verify was not run.
-
-## J1J2/square_144_P_0.5 (listed -0.496989)
-- Trained pair state, measured host -0.488450(194). Training was still dropping at step 160.
-- Two Lanczos steps, reweighted: -0.493292(351), held-out -0.493169. About 0.0037 above listed. Direct seeds not run.
+Direct measurements of the two-Lanczos state:
+- seed 11: -0.477167(76)
+- seed 22: -0.477310(59)
+- seed 33: -0.476802(361). One chain (index 21) has rare high local energies; the mean is kept.
+- seed 44: -0.477237(131)
+Inverse-variance pool of all four: -0.477247(44), 0.000097 below listed, 2.24 SE. Not more than 3 SE below, so not packaged.
 
 ## J1J2/square_256_P_0.6 (listed -0.47656)
-- First 160 training steps: measured host -0.469588(156).
-- Continuation still running; step 60 of the continuation is -0.47260.
+- Continuation training measured host -0.473059(133).
+- Two Lanczos steps, reweighted: -0.477146(97), held-out -0.477106, t 0.5580, s 0.0593.
+- Direct seed 11: -0.477018(196). Direct seed 22: -0.476999(99).
+- Inverse-variance pool: -0.477003(88), 0.000443 below listed, 5.01 SE.
+- Packaged in entry256_06/. JAX vs C++ max log|psi| difference 1.7e-11; chain of 200 exchanges max 1.0e-7, no sign differences.
+- logpsi-check and short-budget op_verify waiting: another op_verify (Shastry-Sutherland) is running.
 
-No row is more than 3 SE below its listed value. No PR opened.
+square_196_P_0.6 not started, because square_144_P_0.6 is not a >3 SE win.
