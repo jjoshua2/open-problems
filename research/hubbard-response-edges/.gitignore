@@ -4,3 +4,5 @@ __pycache__/
 32/
 16_*.npz
 32_*.npz
+two-shift/
+32_*_t*.npy
