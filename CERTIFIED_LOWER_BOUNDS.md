@@ -7516,3 +7516,14 @@ Exact full continuum dilation at fixed neutral H chain length, unit geometry and
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---|---|---|---|
 | Atom/Li_q0_s1_none | -7803/1000 Ha | -7803/1000 | ATOM-LI-N4-CROSS-RESERVE | ready; independent exact full continuum fixed species lower; no neutral binding or global record |
+
+
+## Strong-coupling Hubbard–Holstein decoupled onsite and oscillator weights (2026-12-26 UTC)
+
+[Exact author](research/certified-hubbard-holstein-decoupled-onsite-weights/README.md), [independent audit](research/certified-hubbard-holstein-decoupled-onsite-weights/independent/INDEPENDENT_AUDIT.md). Actual spinful half-filled U=1, ω=5, g=4, t=1 finite32 AP/O and504 AP, unshifted n and no oscillator zero point. Exact translated weights W=(.4,.2,.4) for ω,g and separate bounded onsite U_i=(2.29,−3.58,2.29) summing U=1. PH shifts sum−5.9, local nonnegative single-charge penalty independently redistributed; negative local U is a bounded translated-zero gauge, not physical Hamiltonian change. All phonons retained by exact simultaneous affine tail in positive-vector witness, all six nontrivial local sectors and analytic PH/spin/singles, 12672 exact representative rows, ℓ3−.31/ℓ2−.2. Literal AP/O clipped path cover. Per site AP −6.21, O32 −6.203125, strict gain .150377–.187704/site; same W tied M8 local trial−.3695350986 below new ℓ3 proves obstruction only for this fixed tied-cover uniform local floor, not actual global lower or all tied choices. M6 control nonwin and numeric 8 dimer/9+9 trimer proposals preserved; prior exact finite/TDL and nominal DMET/DMRG comparisons retained (not rigorous U). No TDL/phase/upper/TC/record/new coverage. Full oscillator proof not finite truncation.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HubbardHolstein/chain_32_A_e32_U1_w5_g4 | -621/100 t/site | -4968/25 | HH-DECOUPLED-ONSITE-TRIMER-TAIL | ready; independently audited full infinite oscillator fixed total species lower |
+| HubbardHolstein/chain_32_O_e32_U1_w5_g4 | -397/64 t/site | -397/2 | HH-DECOUPLED-ONSITE-TRIMER-TAIL | ready; independently audited full infinite oscillator fixed total species lower |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | -621/100 t/site | -78246/25 | HH-DECOUPLED-ONSITE-TRIMER-TAIL | ready; independently audited full infinite oscillator fixed total species lower |

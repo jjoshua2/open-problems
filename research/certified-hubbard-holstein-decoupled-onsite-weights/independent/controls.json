@@ -1,0 +1,22 @@
+[
+  [
+    "zero",
+    "Error: witness shape"
+  ],
+  [
+    "duplicate",
+    "Error: sector census"
+  ],
+  [
+    "wrongR",
+    "Error: witness shape"
+  ],
+  [
+    "short",
+    "Error: witness shape"
+  ],
+  [
+    "corrupt",
+    "Error: row positivity"
+  ]
+]

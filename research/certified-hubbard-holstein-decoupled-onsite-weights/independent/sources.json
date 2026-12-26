@@ -1,0 +1,80 @@
+{
+  "checks": [
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U1_w5_g4",
+      "ref": "main",
+      "sha": "91b819803576196d7d45f3b24f6a6cb5238ca4ec",
+      "ok": true
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U1_w5_g4",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "91b819803576196d7d45f3b24f6a6cb5238ca4ec",
+      "ok": true
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U1_w5_g4",
+      "ref": "main",
+      "sha": "712430641e6a15c56936cb05b802fc0ff97984e5",
+      "ok": true
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U1_w5_g4",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "712430641e6a15c56936cb05b802fc0ff97984e5",
+      "ok": true
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U1_w5_g4",
+      "ref": "main",
+      "sha": "5cf4cd1aa15d7e38030db8dc5e414417ed8ba16b",
+      "ok": true
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U1_w5_g4",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "5cf4cd1aa15d7e38030db8dc5e414417ed8ba16b",
+      "ok": true
+    }
+  ],
+  "old": true,
+  "live": [
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U1_w5_g4",
+      "old": [
+        "-799713/125000",
+        "-3198852/15625"
+      ],
+      "current": [
+        "-799713/125000",
+        "-3198852/15625"
+      ],
+      "same": true
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U1_w5_g4",
+      "old": [
+        "-6357851/1000000",
+        "-6357851/31250"
+      ],
+      "current": [
+        "-6357851/1000000",
+        "-6357851/31250"
+      ],
+      "same": true
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U1_w5_g4",
+      "old": [
+        "-6360377/1000000",
+        "-400703751/125000"
+      ],
+      "current": [
+        "-6360377/1000000",
+        "-400703751/125000"
+      ],
+      "same": true
+    }
+  ],
+  "now": "384aa7cd66f0038ea687f57914d4241c80e00345"
+}

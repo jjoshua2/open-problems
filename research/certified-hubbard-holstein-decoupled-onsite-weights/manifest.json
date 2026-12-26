@@ -1,0 +1,19 @@
+{
+  "status": "author exact pending independent peer",
+  "scope": "3 strict actual full oscillator HH lower gains, decoupled Hubbard weights and fixed tied-control obstruction",
+  "files": {
+    "README.md": "490e3557287fc61988b9980be3680ab48aa395b5",
+    "verify-local.js": "4f171597bd7a2037264f943e36888c1ec0ede7bb",
+    "assemble.js": "bf428449d70bb0c2c0030037c61effdd44104f1c",
+    "witnesses.json": "73dfd0506a2574aa9678c2af9c382e6df23cb576",
+    "sources.json": "271a35f7b18bd5afb135de8e923580d49002bc64",
+    "rows.json": "cb7e47e1917f2013a366935a56fe1fbe5e2a9272",
+    "tied-rayleigh.js": "8c7ac752b67de52eeaf60ecb2033a6cccaf15df9",
+    "tied-trials.json": "e83f17e3c86ffb196e87acf53dd79f634c46dc52",
+    "numeric-proposal.js": "ac64db674038f67f69d506a48b88234cfb106d96",
+    "screens.json": "257e15f75911e5bcaeb9b4c680f5782c1b1f7e78",
+    "dimer-screen.js": "d896a9703f650e16bcd82003b2845fc3f9aee6a5",
+    "dimer-screen.json": "04bfac58bf53912f8f1fe18ad7941bc1c1114158"
+  },
+  "supersedes": "346ac105571c8a66c0fdea7361f6b66e81900625"
+}
