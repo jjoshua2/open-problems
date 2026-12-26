@@ -1,0 +1,93 @@
+[
+  {
+    "rs": "1",
+    "original_basic": "-8625401/125000000",
+    "stronger_direct_log": "-2139957/31250000",
+    "new_vs_basic": false,
+    "corrected_strongest": "-2139957/31250000",
+    "winner": [
+      "direct_log"
+    ]
+  },
+  {
+    "rs": "6/5",
+    "original_basic": "-361500473/1000000000",
+    "stronger_direct_log": "-361033327/1000000000",
+    "new_vs_basic": false,
+    "corrected_strongest": "-361033327/1000000000",
+    "winner": [
+      "direct_log"
+    ]
+  },
+  {
+    "rs": "8/5",
+    "original_basic": "-728372787/1000000000",
+    "stronger_direct_log": "-363980637/500000000",
+    "new_vs_basic": true,
+    "corrected_strongest": "-571878920162333161206705773259403/868920760960000000000000000000000",
+    "winner": [
+      "new"
+    ]
+  },
+  {
+    "rs": "9/5",
+    "original_basic": "-863411387/1000000000",
+    "stronger_direct_log": "-53938353/62500000",
+    "new_vs_basic": true,
+    "corrected_strongest": "-18952549171389603888925457264655871/26393468114160000000000000000000000",
+    "winner": [
+      "new"
+    ]
+  },
+  {
+    "rs": "2",
+    "original_basic": "-981381387/1000000000",
+    "stronger_direct_log": "-980992857/1000000000",
+    "new_vs_basic": true,
+    "corrected_strongest": "-81741107/100000000",
+    "winner": [
+      "new",
+      "updated_surface"
+    ]
+  },
+  {
+    "rs": "11/5",
+    "original_basic": "-1087206201/1000000000",
+    "stronger_direct_log": "-135853003/125000000",
+    "new_vs_basic": true,
+    "corrected_strongest": "-17663752216980163097234213/18552249980000000000000000",
+    "winner": [
+      "credit"
+    ]
+  },
+  {
+    "rs": "12/5",
+    "original_basic": "-591905147/500000000",
+    "stronger_direct_log": "-9467461/8000000",
+    "new_vs_basic": true,
+    "corrected_strongest": "-140729708067194557675241/125447220000000000000000",
+    "winner": [
+      "credit"
+    ]
+  },
+  {
+    "rs": "3",
+    "original_basic": "-358576779/250000000",
+    "stronger_direct_log": "-1433937003/1000000000",
+    "new_vs_basic": false,
+    "corrected_strongest": "-1433937003/1000000000",
+    "winner": [
+      "direct_log"
+    ]
+  },
+  {
+    "rs": "4",
+    "original_basic": "-1767226731/1000000000",
+    "stronger_direct_log": "-883430659/500000000",
+    "new_vs_basic": false,
+    "corrected_strongest": "-883430659/500000000",
+    "winner": [
+      "direct_log"
+    ]
+  }
+]

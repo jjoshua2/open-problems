@@ -1,0 +1,20 @@
+{
+  "scope": "off-leaderboard isothermal witness family, independent audit pending",
+  "files": {
+    "verify.py": "64ea2dfdd43869791afe84c12ec791a2de75c802",
+    "rows.json": "eeda48aaee0f48b7216c0d8944730c67b42e2940",
+    "crossover.json": "08e1f9b6a36110eea92817ddacbac4d37068286c",
+    "replay.log": "ffa60ed04d5cfbfe0d12b29256ac89b786487868",
+    "ideal_mu_proposals.py": "e2959056a5dcea9d0ec673037612597f64683ccd",
+    "ideal_mu_proposals.log": "96f6cddaf25eb61fdbae8c53e3f3db97c6ed032b",
+    "prior_surface_excerpt.py": "d7b6c2acde558a751e329f78f702bb3d265aec1b",
+    "README.md": "2dda5daf8407b3ab4d9e22c0ed92b82642c8ca19"
+  },
+  "dependencies": {
+    "density_surface": "65eb03eab3898e387168d131793ca746b2fd08d2",
+    "new": "3fbfc271aa651c5a292c3d87387e95f1db34d216",
+    "new_audit": "24fa8bdb26e4fd204f2b5b27024fe2c9aae17da7",
+    "credited": "9d84c8392d9a993515360de06ea2cbdeda33c5fb",
+    "credited_audit": "a75628ef10cb3953d24e8883917fa3446736ae44"
+  }
+}
