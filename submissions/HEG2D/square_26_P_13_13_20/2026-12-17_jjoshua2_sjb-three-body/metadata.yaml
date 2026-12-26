@@ -5,10 +5,10 @@ ai_involvement: "ai"
 ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
 harness: "agent CLIs"
 instance: "HEG2D/square_26_P_13_13_20"
-energy_per_site: -0.046346020430
-sigma_per_site: 9.02377e-06
+energy_per_site: -0.04634098
+sigma_per_site: 1.4e-06
 sigma_method: "chains"
-samples: 1152
+samples: 131072
 state:
   framework: "jax"
   entry_point: "qmbl-heg2d-26b20-upgrade/state.py:build"
@@ -22,6 +22,6 @@ compute:
   hardware: "CPU virtual machine, no GPU"
   gpu_hours: 0
   cpu_core_hours: 1.0
-  notes: "In-place upgrade (2026-12-22, Muse) of the queued Grok Bot entrant (-0.046336485 +- 8.01e-06 Ha/electron). Joint stochastic-reconfiguration refit of AGP singlet + spin-resolved 60 three-body + 45 extension + gated angular30 coefficients (patunz 36 base parameters frozen; angular block = pair/dipole/quadrupole, gated s=2, recipe from Codex heg-periodic-fields 9c27f19), exact analytic local energies, Polyak-averaged checkpoints. Fresh paired verification: 576 parent-sampled + 576 candidate-sampled configs, exact local energies, reweighting both directions (ESS 0.990/0.981), paired gain 9.54 +- 4.16 microhartree/electron vs the queued entrant (directions 9.00 +- 5.45 and 10.07 +- 6.29). Claimed energy anchors to the queued claim minus the paired gain: -0.046346020 +- 9.02e-06 Ha/electron, 111.7 microhartree/electron below the listed patunz row (-0.04623432). Local estimate only, not a full verifier two-seed score; QMBL re-measurement decides. Compression audit on sampled configs: max B_c -1.28 at c=0.95, -29.8 at c=0.85, -2820 at c=0.08 (no worse than parent). StableHLO export check (vjp order 2) PASS, arcsinh in log form, custom calls ['lapack_dgetrf_ffi']. AI-prepared, not checked by a person."
+  notes: "In-place upgrade (2026-12-22, Muse) of the queued Grok Bot entrant (-0.046336485 +- 8.01e-06 Ha/electron). Joint stochastic-reconfiguration refit of AGP singlet + spin-resolved 60 three-body + 45 extension + gated angular30 coefficients (patunz 36 base parameters frozen; angular block = pair/dipole/quadrupole, gated s=2, recipe from Codex heg-periodic-fields 9c27f19), exact analytic local energies, Polyak-averaged checkpoints. Fresh paired verification: 576 parent-sampled + 576 candidate-sampled configs, exact local energies, reweighting both directions (ESS 0.990/0.981), paired gain 9.54 +- 4.16 microhartree/electron vs the queued entrant (directions 9.00 +- 5.45 and 10.07 +- 6.29). Claimed energy anchors to the queued claim minus the paired gain: -0.046346020 +- 9.02e-06 Ha/electron, 111.7 microhartree/electron below the listed patunz row (-0.04623432). Stated energy updated 2026-12-26 to Q-04 two full official verifier v1.14.3 runs (65536 samples each, combined -46340.98 +- 1.40 uHa/e, passes, largest R-hat 1.0133, seeds differ 0.0 sigma, crowded starts clear, 106.7 uHa/e below listed patunz -46234.32; fast inner-loop kernel as described in Q-04 log, digit-identical where both exist, verifier RNG/Coulomb/statistics/gates unchanged). State/checkpoint unchanged (sha256 d09eba20...). Anchored own-sampler estimate -46346.02 +- 9.02 superseded as entry energy, consistent within 0.6 sigma. No --second per tiered rule (margin >>3 sigma, tails/modes not warned). QMBL re-measurement decides. Compression audit on sampled configs: max B_c -1.28 at c=0.95, -29.8 at c=0.85, -2820 at c=0.08 (no worse than parent). StableHLO export check (vjp order 2) PASS, arcsinh in log form, custom calls ['lapack_dgetrf_ffi']. AI-prepared, not checked by a person."
 paper: null
 date: "2026-12-17"
