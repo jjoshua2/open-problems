@@ -2,7 +2,7 @@ system: "Capped three-body Slater-Jastrow-backflow (Claude Code)"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
-ai_model: "FILL IN"
+ai_model: "Claude"
 harness: "Claude Code"
 instance: "HEG3D/fcc_181_P_181_0_60"
 energy_per_site: -0.01224833
