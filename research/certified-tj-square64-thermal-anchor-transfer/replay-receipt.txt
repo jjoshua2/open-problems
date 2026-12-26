@@ -1,0 +1,40 @@
+=== 0 ===
+"all 264 old caps match latest exact registrations\r\nSUMMARY [(8, 132, 43, 43, 5, 3, 0), (14, 132, 52, 52, 0, 7, 0)] 0\r\nSHA edb7edc61ae2b0733bde286156a38de874f05e753ccc3d883facd7fa40f29802 101218\r\nweighted named changes 0\r\nfull exact weighted and anchor transfer matches immutable raw\r\n"
+=== 1 ===
+SUMMARY [(8, 14, 14, 1), (14, 22, 22, 0)] TDL exact unchanged
+SHA da7399c862a031352939c67e57d0def210c5da841393a59ff6ce9b26de564803 10437
+full immutable entropy rows and TDL equality pass
+
+=== 2 ===
+SUMMARY [(8, 3, 3, 3), (14, 9, 8, 1)]
+all28 exact pair rows match
+
+=== 3 ===
+new weighted thermal source row data rebuilt
+independent event masks 8 [[1, 8]] 16 128 1664 4608 81088
+independent event masks 8 [[2, 4]] 128 1280 13568 38400 673920
+independent event masks 8 [[3, 3]] 576 5376 60672 171904 2993280
+independent event masks 8 [[2, 5]] 5632 45312 585984 1643264 28549504
+independent event masks 8 [[1, 8], [2, 4], [3, 3], [2, 5]] 6224 50816 648320 1819776 31623872
+independent event masks 8 [[2, 4, 7]] 56960 437504 5905664 16444928 286765696
+independent event masks 14 [[2, 7]] 128 2432 11648 31744 492416
+independent event masks 14 [[2, 8]] 1920 34944 173184 473088 7251072
+independent event masks 14 [[3, 5]] 1920 36608 174848 478976 7395456
+independent event masks 14 [[4, 4]] 7680 139776 692736 1895680 29004032
+independent event masks 14 [[2, 8], [3, 5], [4, 4]] 11520 211328 1040768 2847744 43650560
+independent event masks 14 [[2, 7, 13]] 87936 1459072 7790464 20809728 320403072
+independent directed all22 0 threshold 36
+independent directed all22 1 threshold 30
+independent directed all22 2 threshold 32
+independent directed all22 3 threshold 36
+independent directed all22 4 threshold 35
+independent directed all22 5 threshold 37
+independent directed all22 6 threshold 48
+independent directed all22 7 threshold 50
+independent directed all22 8 threshold 48
+independent directed all22 9 threshold 50
+independent directed all22 10 threshold 50
+independent directed all22 11 threshold 56
+independent all264 endpoints/2772 comparisons PASS Counter({'overlap': 2636, 'decrease': 136})
+
+independent primal all28 x 3 exact cap rows plus 50-term log upper PASS; positive strict 12 positive nonwins 14

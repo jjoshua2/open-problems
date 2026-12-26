@@ -1,0 +1,1 @@
+Erratum to exact anchor transfer README b4685b12838f74471f27fd1341f884779022fd38: Of 26 positive-T pair-RDM rows, 12 strict improvements (3 h8,9 h14), leaving 14 nonwins (10 h8+4 h14), not 16. Both T=0 comparison rows are also strict. Exact rows f3e62bf14fd62adb32878fcc6b802170ca686389 and checker unchanged. Historical README preserved.

@@ -1,0 +1,29 @@
+{
+  "scope": "exact finite tJ actual h8/h14 anchor transfer; 95 concentration, 10 extra weighted,36 charge-mode,12 positive-T pair gains",
+  "files": {
+    "README.md": "b4685b12838f74471f27fd1341f884779022fd38",
+    "concentration.py": "db7ecc86f7c4b8e27508d92dfc8f239b0ea691e2",
+    "concentration_rows.zlib.base64": "4e43a95b0a45852fc2347d334cffeab17ccf575f",
+    "entropy.py": "f3a0fdd24f291c4dd16d88b2fa489b18e2056833",
+    "entropy_rows.zlib.base64": "6f78de4a6c7f5781c091837914f13fbbd96ff91f",
+    "thermal_pair.py": "0d6895b480daf8672c6e9a825999a8008ffc8f44",
+    "thermal_pair_rows.json": "f3e62bf14fd62adb32878fcc6b802170ca686389"
+  },
+  "dependencies": {
+    "h8_result.json": "bad73f04a103cf2f444716c46f42d2edccbb00c8",
+    "h14_rows.json": "b0364aeceb421553512c0009691f7177c9102e7b",
+    "frozen_thermal_verify.py": "0ea3b3eb93979924e3e9083b6543df54d95256f6",
+    "weighted_rows.json": "5fbc4662280e1fdfbc9e3345615e8631e780ad4e",
+    "registered_h8_refine_rows.json": "2e8a549b46aab13cad289ca43b221ae6114584c7",
+    "original_thermal_joined_armor_parts": [
+      "a598be100fc0638633619d0fe3ca295b45d92fe9",
+      "effc5a51988c87d2e5a878cc34437281dbc152a5"
+    ],
+    "prior_entropy_verify.py": "367f27fadc14b641f13e8d23362b3a51f39de250",
+    "prior_entropy_rows.json": "ed92c130b4f485a6eb34872ad14de68ba3f3ec59"
+  },
+  "rawsha": {
+    "concentration": "edb7edc61ae2b0733bde286156a38de874f05e753ccc3d883facd7fa40f29802",
+    "entropy": "da7399c862a031352939c67e57d0def210c5da841393a59ff6ce9b26de564803"
+  }
+}
