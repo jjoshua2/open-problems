@@ -2,8 +2,6 @@
 import numpy as np
 from pathlib import Path
 import sys,time
-from sampler import State,load
-from direct_draw import rotate,get_o,propagate
 
 def bridge(o):
     v=np.exp(o[...,0]-o[...,0].max(-1,keepdims=True))*o[...,1]
@@ -11,6 +9,8 @@ def bridge(o):
     return p/V[...,None],1+v.sum(-1)**2/(3*V)
 
 def draw(ly,repeat=False):
+    from sampler import State,load
+    from direct_draw import rotate,get_o,propagate
     assert not repeat or ly==16
     tag="rep" if repeat else "bridge"
     if not __debug__:raise RuntimeError('Assertions required')

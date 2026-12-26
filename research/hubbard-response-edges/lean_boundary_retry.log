@@ -1,0 +1,9 @@
+lean_three32 batch 1 max complex log error 2.842170943040401e-14
+lean_three32 batch 8 max complex log error 1.1226575225009583e-12
+lean_three32 batch 129 max complex log error 4.3939962779404595e-11
+lean_three32 batch 8 max complex log error 4.3939962779404595e-11
+lean_three32 batch 1 max complex log error 4.3939962779404595e-11
+lean_three32 batch 128 max complex log error 5.576339390245266e-11
+lean_three32 batch 129 max complex log error 5.576339390245266e-11
+lean_three32 batch 128 max complex log error 5.576339390245266e-11
+lean_three32 connected energies 8 max error 1.67643723611709e-14

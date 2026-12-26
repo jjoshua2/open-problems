@@ -1,0 +1,9 @@
+16 eight k8 rows 80 actions 640 max_error 0.0 wall_seconds 4.556 cpu_seconds 8.905
+16 eight r0.1 rows 80 actions 400 max_error 3.126388037344441e-13 wall_seconds 3.342 cpu_seconds 5.716
+16 eight k2 rows 80 actions 160 max_error 3.126388037344441e-13 wall_seconds 2.225 cpu_seconds 2.601
+32 three k8 rows 80 actions 240 max_error 0.0 wall_seconds 6.425 cpu_seconds 12.689
+32 three r0.1 rows 80 actions 147 max_error 1.0942358130705543e-12 wall_seconds 5.596 cpu_seconds 10.413
+32 three k2 rows 80 actions 160 max_error 1.0942358130705543e-12 wall_seconds 4.841 cpu_seconds 8.401
+32 eight k8 rows 80 actions 640 max_error 0.0 wall_seconds 17.055 cpu_seconds 31.943
+32 eight r0.1 rows 80 actions 249 max_error 9.947598300641403e-14 wall_seconds 12.35 cpu_seconds 14.845
+32 eight k2 rows 80 actions 160 max_error 9.947598300641403e-14 wall_seconds 11.908 cpu_seconds 11.395
