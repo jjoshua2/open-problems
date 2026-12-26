@@ -1,0 +1,11 @@
+function screen(){
+ // R exp(2K) rational below latest trial frontier, exact log relation from positive exp Taylor
+ const p=1549299n,q=1000000n,kgNum=2189014165258233n,kgDen=10000000000000000n;let a=1n,b=1n,sn=1n,sd=1n; // direct common denominator exp partial 16
+ let X=2n*kgNum,Y=kgDen,n=16,fac=Array.from({length:n+1},()=>1n);for(let i=1;i<=n;i++)fac[i]=fac[i-1]*BigInt(i);let numer=0n,den=fac[n]*Y**BigInt(n);for(let j=0;j<=n;j++)numer+=fac[n]/fac[j]*X**BigInt(j)*Y**BigInt(n-j);if(numer*q<=p*den)throw Error("R lower");
+ let out=[];for(let [shape,width,include] of [["star",1,(x,y,z)=>Math.abs(x)+Math.abs(y)+Math.abs(z)<=1],["diamond2",2,(x,y,z)=>Math.abs(x)+Math.abs(y)+Math.abs(z)<=2],["cube3",1,()=>true],["box3x3x5",2,(x,y,z)=>Math.abs(x)<=1&&Math.abs(y)<=1&&Math.abs(z)<=2]].slice(0,3)){
+ let sites=[];for(let x=-width;x<=width;x++)for(let y=-width;y<=width;y++)for(let z=-width;z<=width;z++)if(include(x,y,z))sites.push([x,y,z]);let odd=sites.filter(v=>(v.reduce((a,b)=>a+b)&1)!==0),even=sites.filter(v=>(v.reduce((a,b)=>a+b)&1)===0),ci=even.findIndex(v=>v.every(x=>!x)),isAdj=(a,b)=>a.reduce((s,x,i)=>s+Math.abs(x-b[i]),0)===1,ea=even.map(x=>odd.flatMap((y,j)=>isAdj(x,y)?[j]:[])),oa=odd.map(x=>even.flatMap((y,j)=>isAdj(x,y)?[j]:[])),boundaryE=ea.map(x=>6-x.length),boundaryO=oa.map(x=>6-x.length);
+ let power=Array.from({length:7},(_,i)=>[p**BigInt(i),q**BigInt(i)]),F=ea.map(e=>Array.from({length:e.length+1},(_,a)=>{let b=e.length-a,v=power[a][0]*power[b][1],w=power[b][0]*power[a][1];return [v+w,v-w]}));
+ let Z=0n,H=0n;for(let m=0;m<1<<odd.length;m++){let fs=ea.map((e,i)=>F[i][e.reduce((s,j)=>s+(m>>j&1),0)]),W=fs.reduce((s,[a])=>s*a,1n),W0=W/fs[ci][0],N0=fs[ci][1];Z+=W;let oddS=boundaryO.reduce((s,c,j)=>s+c*((m>>j&1)?1:-1),0);H+=W0*N0*BigInt(oddS);for(let j=0;j<even.length;j++)if(j!==ci&&boundaryE[j])H+=W0/fs[j][0]*N0*fs[j][1]*BigInt(boundaryE[j]);}
+ let num=(p-q)*H,dem=(p+q)*Z;out.push({shape,sites:sites.length,odd:odd.length,even:even.length,boundary:boundaryE.reduce((s,x)=>s+x,0)+boundaryO.reduce((s,x)=>s+x,0),partition:String(Z),weightedCorrelation:String(H),criterionNum:String(num),criterionDen:String(dem),nonwin:num>dem,display:Number(num*1000000n/dem)/1000000});
+ }return {R:[String(p),String(q)],frontier:[String(kgNum),String(kgDen)],expPartialOrder:16,expPartialStrict:true,out};
+}
