@@ -1,0 +1,10 @@
+{
+  "author": "97e468fed2141419897d7d54f1a98a6637c65eae",
+  "verdict": "PASS exact all-tilt polynomial family, compression, thermal rows and geometry",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "d9112a92694567c82c0c9e5dfa6eff3b597e6031",
+    "independent_checker.py": "3809efcb3701c9ceb0efa0f32cfba61c1476047c",
+    "independent.log": "e95bd8c489c828f5aef9714d68efb272e1a8dcc6",
+    "independent_sources.json": "be2b7cdba62462d69806501b44f4b97b45901002"
+  }
+}
