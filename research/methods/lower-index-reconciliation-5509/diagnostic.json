@@ -1,0 +1,261 @@
+{
+  "head": "f7871f2d1418b8d7b15ae0a93c364eda925d3843",
+  "ledger": "5a7cf80d289c111da8e25cde06b9a4fa18812aa0",
+  "oldCSV": "15964f61c0db06821c7ef2c243631415983d3275",
+  "oldMD": "03579c74dd78d0ff0354d2683777272adc1ed765",
+  "active": 1647,
+  "hist": 5509,
+  "withdrawn": 165,
+  "conditional": 263,
+  "changedExactWinners": [
+    {
+      "id": "TFIsing/square_16_O_1",
+      "old": "-176033005591/6553600000",
+      "new": "-671512615988196207/25000000000000000",
+      "proof": "TFIS-PARITY",
+      "line": 7645
+    },
+    {
+      "id": "TFIsing/square_16_O_2",
+      "old": "-58830450889/1638400000",
+      "new": "-35907257620408900389/1000000000000000000",
+      "proof": "TFIS-PARITY",
+      "line": 7646
+    },
+    {
+      "id": "TFIsing/square_16_O_3",
+      "old": "-328903058279/6553600000",
+      "new": "-25093311941388887449/500000000000000000",
+      "proof": "TFIS-PARITY",
+      "line": 7647
+    },
+    {
+      "id": "TFIsing/square_16_O_3.5",
+      "old": "-378957789767/6553600000",
+      "new": "-11564873955280725301/200000000000000000",
+      "proof": "TFIS-PARITY",
+      "line": 7648
+    },
+    {
+      "id": "TFIsing/square_9_O_0.5",
+      "old": "-4079349057/327680000",
+      "new": "-12449185353067523659/1000000000000000000",
+      "proof": "TFIS-PARITY",
+      "line": 7644
+    }
+  ],
+  "counts": [
+    0,
+    0,
+    0,
+    16,
+    16,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    1647,
+    1647
+  ],
+  "invalidDisplays": [
+    [
+      "Molecule/C10H8-g5c0a57_q0_s0_none",
+      3,
+      "NaN",
+      "-25.26705137219574"
+    ],
+    [
+      "Molecule/C10H8-g5c0a57_q0_s0_none",
+      4,
+      "NaN",
+      "-1718.15949330931"
+    ],
+    [
+      "Molecule/C12H12O2-s22n22_q0_s0_none",
+      3,
+      "NaN",
+      "-42.60256866136485"
+    ],
+    [
+      "Molecule/C12H12O2-s22n22_q0_s0_none",
+      4,
+      "NaN",
+      "-4260.256866136485"
+    ],
+    [
+      "Molecule/C2H6N2O2-s22n4_q0_s0_none",
+      3,
+      "NaN",
+      "-24.16068993114297"
+    ],
+    [
+      "Molecule/C2H6N2O2-s22n4_q0_s0_none",
+      4,
+      "NaN",
+      "-1159.713116694862"
+    ],
+    [
+      "Molecule/C4H6-quest_q0_s0_none",
+      3,
+      "NaN",
+      "-21.25494305560192"
+    ],
+    [
+      "Molecule/C4H6-quest_q0_s0_none",
+      4,
+      "NaN",
+      "-637.6482916680577"
+    ],
+    [
+      "Molecule/C5H4O-quest_q0_s0_none",
+      3,
+      "NaN",
+      "-21.04482186690844"
+    ],
+    [
+      "Molecule/C5H4O-quest_q0_s0_none",
+      4,
+      "NaN",
+      "-883.8825184101545"
+    ],
+    [
+      "Molecule/C5H8-bh76rkt22_q0_s0_none",
+      3,
+      "NaN",
+      "-21.34051836567265"
+    ],
+    [
+      "Molecule/C5H8-bh76rkt22_q0_s0_none",
+      4,
+      "NaN",
+      "-810.9396978955607"
+    ],
+    [
+      "Molecule/C6H8O-s22n17_q0_s0_none",
+      3,
+      "NaN",
+      "-22.52520822512326"
+    ],
+    [
+      "Molecule/C6H8O-s22n17_q0_s0_none",
+      4,
+      "NaN",
+      "-1171.310827706409"
+    ],
+    [
+      "Molecule/C7H8-gd2029b_q0_s0_none",
+      3,
+      "NaN",
+      "-22.62401040069439"
+    ],
+    [
+      "Molecule/C7H8-gd2029b_q0_s0_none",
+      4,
+      "NaN",
+      "-1131.20052003472"
+    ],
+    [
+      "Molecule/C8H8N4O4-s22n13_q0_s0_none",
+      3,
+      "NaN",
+      "-38.16371436252808"
+    ],
+    [
+      "Molecule/C8H8N4O4-s22n13_q0_s0_none",
+      4,
+      "NaN",
+      "-4426.990866053258"
+    ],
+    [
+      "Molecule/C8H8N4O4-s22n5_q0_s0_none",
+      3,
+      "NaN",
+      "-40.74141241587213"
+    ],
+    [
+      "Molecule/C8H8N4O4-s22n5_q0_s0_none",
+      4,
+      "NaN",
+      "-4726.003840241166"
+    ],
+    [
+      "Solid/H-bcc-2x2x2_16_P_rs1.31_none",
+      3,
+      "NaN",
+      "-1.45527708908786"
+    ],
+    [
+      "Solid/H-bcc-2x2x2_16_P_rs1.31_none",
+      4,
+      "NaN",
+      "-23.28443342540576"
+    ],
+    [
+      "Solid/H-bcc-3x3x3_54_P_rs1.31_none",
+      3,
+      "NaN",
+      "-1.500156050772506"
+    ],
+    [
+      "Solid/H-bcc-3x3x3_54_P_rs1.31_none",
+      4,
+      "NaN",
+      "-81.00842674171534"
+    ],
+    [
+      "Solid/H-bcc-3x3x3_54_P_rs1.4_none",
+      3,
+      "NaN",
+      "-1.435796043638185"
+    ],
+    [
+      "Solid/H-bcc-3x3x3_54_P_rs1.4_none",
+      4,
+      "NaN",
+      "-77.53298635646199"
+    ],
+    [
+      "Solid/H-bcc-3x3x3_54_P_rs1_none",
+      3,
+      "NaN",
+      "-1.714609502288231"
+    ],
+    [
+      "Solid/H-bcc-3x3x3_54_P_rs1_none",
+      4,
+      "NaN",
+      "-92.58891312356448"
+    ],
+    [
+      "Solid/H-bcc-4x4x4_128_P_rs1.31_none",
+      3,
+      "NaN",
+      "-1.480604875273181"
+    ],
+    [
+      "Solid/H-bcc-4x4x4_128_P_rs1.31_none",
+      4,
+      "NaN",
+      "-189.5174240349671"
+    ],
+    [
+      "Solid/H-diamond-1x1x1_8_P_rs1_none",
+      3,
+      "NaN",
+      "-1.897033533991106"
+    ],
+    [
+      "Solid/H-diamond-1x1x1_8_P_rs1_none",
+      4,
+      "NaN",
+      "-15.17626827192884"
+    ]
+  ],
+  "finiteRelativeCheck": "All valid finite existing decimal text exact relative error <=2e-15, preserved",
+  "canonicalFormattingDifferences": 596,
+  "staleDuplicateHeader": true,
+  "metadataStaleAll1647": true,
+  "actualScientificMismatch": 0
+}

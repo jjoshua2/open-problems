@@ -1,0 +1,15 @@
+{
+  "canonicalCSV": "ed56b333c68c12d50d78e0588265c9d63fff1bc1",
+  "minimalProvenanceCSV": "f51318764979dbb4d416cef0ec5fa95c5c6ee66c",
+  "correctedMD": "970ec3d93f1a939b5781ae0fde95eb13f4c1b94f",
+  "selector": "e80a31f167eca8b9207af0f99c45bb8ad5b2aa15",
+  "diagnostics": "3fc5a1266b88fe909c5992223969847e6ef517a4",
+  "originalProvenanceCandidateSuperseded": "49d7f9588dbd71fbdcab58a875c5363b11119ec7",
+  "reconcile": "fe9027f0729eb9043f191d589c2d8b3728a897cd",
+  "finalDiagnostic": "088ef6f802b45028df6e8db6f1c7b63ac957b3d7",
+  "README": "d2dc9b78cdcb1eab48e347142fabdaddbd969cfc",
+  "base": "f7871f2d1418b8d7b15ae0a93c364eda925d3843",
+  "ledger": "5a7cf80d289c111da8e25cde06b9a4fa18812aa0",
+  "originalCSV": "15964f61c0db06821c7ef2c243631415983d3275",
+  "originalMD": "03579c74dd78d0ff0354d2683777272adc1ed765"
+}
