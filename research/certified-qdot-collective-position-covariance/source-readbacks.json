@@ -1,0 +1,72 @@
+[
+  {
+    "id": "QDot2D/harmonic_3_O_2_1_w0.25",
+    "sha": "27544f6a7001e886a08f24083e6f207b92fa376e",
+    "live": "27544f6a7001e886a08f24083e6f207b92fa376e",
+    "params": {
+      "omega": 0.25,
+      "N_up": 2,
+      "N_dn": 1
+    }
+  },
+  {
+    "id": "QDot2D/harmonic_3_O_2_1_w1.77778",
+    "sha": "d30fd919b330b4b3ab070ab9411db6d32c36b903",
+    "live": "d30fd919b330b4b3ab070ab9411db6d32c36b903",
+    "params": {
+      "omega": 1.77778,
+      "N_up": 2,
+      "N_dn": 1
+    }
+  },
+  {
+    "id": "QDot2D/harmonic_3_O_2_1_w4",
+    "sha": "c36a58b43fec4994acc7cd16bd095f590249dbaa",
+    "live": "c36a58b43fec4994acc7cd16bd095f590249dbaa",
+    "params": {
+      "omega": 4,
+      "N_up": 2,
+      "N_dn": 1
+    }
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+    "sha": "9954998280ecd54cc0e72eef634f47d3a02acca0",
+    "live": "9954998280ecd54cc0e72eef634f47d3a02acca0",
+    "params": {
+      "omega": 0.01,
+      "N_up": 3,
+      "N_dn": 3
+    }
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w0.1",
+    "sha": "a470b116e5534a89f15b04bcc5c1cba3dc337c51",
+    "live": "a470b116e5534a89f15b04bcc5c1cba3dc337c51",
+    "params": {
+      "omega": 0.1,
+      "N_up": 3,
+      "N_dn": 3
+    }
+  },
+  {
+    "id": "QDot2D/harmonic_6_O_3_3_w100",
+    "sha": "0fbd021258afdc873e9f9d4df87c49328f60b9d6",
+    "live": "0fbd021258afdc873e9f9d4df87c49328f60b9d6",
+    "params": {
+      "omega": 100,
+      "N_up": 3,
+      "N_dn": 3
+    }
+  },
+  {
+    "id": "QDot2D/harmonic_9_O_6_3_w3",
+    "sha": "1e438ddf93f014aa886a42980becccf189d62d12",
+    "live": "1e438ddf93f014aa886a42980becccf189d62d12",
+    "params": {
+      "omega": 3,
+      "N_up": 6,
+      "N_dn": 3
+    }
+  }
+]

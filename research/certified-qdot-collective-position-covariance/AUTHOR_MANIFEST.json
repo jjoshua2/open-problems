@@ -1,0 +1,13 @@
+{
+  "status": "author exact pending independent audit",
+  "prior_author": "685eb0b5d5e7fb14ef5bebaeffe52b317b802658",
+  "prior_audit": "c137a0d118a25287aee14f6a5ea0b0fe5175cb67",
+  "files": {
+    "prior-inputs.json": "6a973e4e2648812d8bb28c98b47fe0b29fec247b",
+    "prior-rows.json": "ab17b60bdaa885e3b3446472a3774aa1227dd284",
+    "README.md": "dba93b8238b6745ccaaa8b3cf3d39b901bab6152",
+    "verify.py": "9d46cc2de66565aa52aceb9cc225044bcd13c6c9",
+    "rows.json": "009a5e8249ad61c31f0667ae3dd0497dd2738696",
+    "source-readbacks.json": "1378b4e44201ef50aa6659e65fb28f98fca7d4bf"
+  }
+}

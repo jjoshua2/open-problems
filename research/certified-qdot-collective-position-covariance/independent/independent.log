@@ -1,0 +1,10 @@
+AUTHOR exact all seven rows match
+
+QDot2D/harmonic_3_O_2_1_w0.25 A 3 ell 1 gain 0 free-negative 729939148553/500000000000
+QDot2D/harmonic_3_O_2_1_w1.77778 A 3 ell 1 gain 1319354551/250000000000 free-negative 10283128379/125000000000
+QDot2D/harmonic_3_O_2_1_w4 A 3 ell 1 gain 10433543691/1000000000000 free-negative 2515884211/100000000000
+QDot2D/harmonic_6_O_3_3_w0.01 A 9 ell 4 gain 0 free-negative 111514658350139/1000000000000
+QDot2D/harmonic_6_O_3_3_w0.1 A 9 ell 4 gain 16678197/1000000000000 free-negative 2200526527483/500000000000
+QDot2D/harmonic_6_O_3_3_w100 A 9 ell 4 gain 0 free-negative 47756381/250000000000
+QDot2D/harmonic_9_O_6_3_w3 A 18 ell 10 gain 0 free-negative 26502153451/1000000000000
+PASS all7 independent directed arithmetic: 7 negative-dot strict, 0 event/free wins, 2 material +1 tiny joint, 4 no gain
