@@ -1,0 +1,70 @@
+{
+  "cat": [
+    16,
+    16,
+    4
+  ],
+  "signed": 12,
+  "rows": [
+    {
+      "T": 6,
+      "old": {
+        "sep": null,
+        "elementary": null,
+        "cond": null
+      },
+      "new": {
+        "sep": 730,
+        "elementary": 757,
+        "cond": 615
+      },
+      "direct": 58,
+      "d100": "exact"
+    },
+    {
+      "T": 8,
+      "old": {
+        "sep": 95,
+        "elementary": 101,
+        "cond": 89
+      },
+      "new": {
+        "sep": 89,
+        "elementary": 94,
+        "cond": 83
+      },
+      "direct": 8,
+      "d100": "exact"
+    },
+    {
+      "T": 10,
+      "old": {
+        "sep": 48,
+        "elementary": 51,
+        "cond": 45
+      },
+      "new": {
+        "sep": 48,
+        "elementary": 51,
+        "cond": 45
+      },
+      "direct": 4,
+      "d100": "exact"
+    },
+    {
+      "T": 12,
+      "old": {
+        "sep": 34,
+        "elementary": 36,
+        "cond": 32
+      },
+      "new": {
+        "sep": 34,
+        "elementary": 36,
+        "cond": 32
+      },
+      "direct": 3,
+      "d100": "exact"
+    }
+  ]
+}

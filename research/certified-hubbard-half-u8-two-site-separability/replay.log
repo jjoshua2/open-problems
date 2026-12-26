@@ -1,0 +1,66 @@
+{
+  "result": "hosted exact JS pass",
+  "categories": [
+    16,
+    16,
+    4
+  ],
+  "cutoffs": [
+    {
+      "T": 6,
+      "old": {
+        "sep": null,
+        "elementary": null,
+        "cond": null
+      },
+      "new": {
+        "sep": 730,
+        "elementary": 757,
+        "cond": 615
+      },
+      "directConditional": 58
+    },
+    {
+      "T": 8,
+      "old": {
+        "sep": 95,
+        "elementary": 101,
+        "cond": 89
+      },
+      "new": {
+        "sep": 89,
+        "elementary": 94,
+        "cond": 83
+      },
+      "directConditional": 8
+    },
+    {
+      "T": 10,
+      "old": {
+        "sep": 48,
+        "elementary": 51,
+        "cond": 45
+      },
+      "new": {
+        "sep": 48,
+        "elementary": 51,
+        "cond": 45
+      },
+      "directConditional": 4
+    },
+    {
+      "T": 12,
+      "old": {
+        "sep": 34,
+        "elementary": 36,
+        "cond": 32
+      },
+      "new": {
+        "sep": 34,
+        "elementary": 36,
+        "cond": 32
+      },
+      "directConditional": 3
+    }
+  ]
+}

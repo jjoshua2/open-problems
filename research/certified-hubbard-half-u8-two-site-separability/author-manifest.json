@@ -1,0 +1,18 @@
+{
+  "status": "author exact PASS; independent review pending",
+  "files": {
+    "verify.js": "4e9ffe1fa85bdc0733b27932b192cb2ba3ba5a89",
+    "rows.json": "d65e21e8b03c7e17f970323d55491cba02264655",
+    "source-readback.json": "d5113e3598200acc253428957029e42978c26531",
+    "replay.log": "499ff5ea6d8a07c90a21dfebf2a8c15f8aedc3ac",
+    "README.md": "fba327c63e27a48ce93a0b19e26474e1bb77d075"
+  },
+  "dependencies": {
+    "marked": "f093d6d13938e7e2984a6e100ae2943cd7cdc2af",
+    "markedAudit": "447fea6f268d8c502f4d653f7083b17b9396368b",
+    "old": "a9abcd5d6c6bcd9f6095884cd30a50acd9f5e1a1",
+    "newrows": "e41b61ac72856f0a312b0d04bfec5d65fb627e0e",
+    "charged": "d0e90d34901012303bbf10cbfaf171f59d0e8509"
+  },
+  "scope": "actual half U8 GC two-site occupation-mode matrix and conditional physical spin; no fermionic superselection separability/phase"
+}
