@@ -1,0 +1,4 @@
+burn done seed 1 t 0.22 14.2s rssMB 613
+  chain 1/2 mean -208.4894 38.2s
+  chain 2/2 mean -208.3330 58.7s
+RESULT seed 1 t 0.22: Pauli -208.411178 +- 0.078211 per-site-SS -0.53166117 acc 0.342 chains 2 nsamp 1 rssMB 738 time 58.7s

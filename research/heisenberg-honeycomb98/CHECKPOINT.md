@@ -26,3 +26,12 @@ With that convention, pair.cpp and the JAX entry agree with v1.14.3 connected-el
 No state is more than 3 SE below -214.01909144, so no package and no op_verify. No pull request.
 
 One earlier RBM dressing attempt evaluated too many configurations at once and was killed by the OOM killer at about 13.6 GB RSS. Later RBM runs stayed near 0.65-0.75 GB.
+
+## 2026-12-25 22:28 ET
+Direct dressed Marshall RBM at t = 0.22, two seeds, started from stored host samples, 6 chains.
+Both runs stopped after burn sweep 2 of 3, with no measured dressed energy. Peak RSS printed by the runs: 797 MB.
+Logs: rbm_direct_s1_t022.log, rbm_direct_s2_t022.log.
+A reweighted cross-check started but produced no energy.
+The one-sweep smoke from random starts was not thermalized (-208.41) and is not used.
+t = 0.15 was not run.
+No op_verify. No pull request.
