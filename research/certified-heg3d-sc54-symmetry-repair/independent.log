@@ -1,0 +1,21 @@
+independent group closure 192 12123 [(24, 12, 2), (48, 10, 2), (48, 24, 2), (96, 48, 2)]
+all six exact vectors match frozen author; character every generator on full base/projected
+full diagonal done
+full pair independent exact transitions 439079 seconds 8.93046721599967
+1base full Z/T/V PASS 0.548883583674222 0.548883583756284
+1truncated full Z/T/V PASS 0.5489036607315392 0.5489036608136012
+1original full Z/T/V PASS 0.5488965682192619 0.5488965683013239
+1projected full Z/T/V PASS 0.5486689334488659 0.548668933530928
+1priorbest full Z/T/V PASS 0.5486819140468581 0.5486819141289201
+05base full Z/T/V PASS 3.2383561712875384 3.2383561714516627
+05truncated full Z/T/V PASS 3.238385414149619 3.238385414313743
+05original full Z/T/V PASS 3.2383750917037513 3.2383750918678755
+05projected full Z/T/V PASS 3.238067902886407 3.238067903050531
+05priorbest full Z/T/V PASS 3.2380868205863904 3.2380868207505147
+1 base gain 1.2984462977883388e-05 truncated loss 7.092430215160462e-06 repair combined gain 1.2980515930041317e-05
+05 base gain 1.8920252088889787e-05 truncated loss 1.0322281743368802e-05 repair combined gain 1.891753585957245e-05
+
+independent group closure 192 12123 [(24, 12, 2), (48, 10, 2), (48, 24, 2), (96, 48, 2)]
+1 nonzero projected base 12123 nonzero original 12001 missing nonzero 122
+05 nonzero projected base 12123 nonzero original 12001 missing nonzero 122
+

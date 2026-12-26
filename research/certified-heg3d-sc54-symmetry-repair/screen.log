@@ -1,0 +1,4 @@
+orbits 192 invalid 0 all 12123 added 122 invalid old count 0
+missing valid [(24, 12, 2), (48, 24, 2), (96, 48, 2), (48, 10, 2)]
+1 old 0.5488965682618849 average truncated 0.5489036607741632 full projected 0.5488835837168462
+05 old 3.238375091788997 average truncated 3.2383854142348794 full projected 3.2383561713727995
