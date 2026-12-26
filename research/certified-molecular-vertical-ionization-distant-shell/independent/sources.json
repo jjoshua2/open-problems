@@ -1,0 +1,100 @@
+[
+  {
+    "id": "Molecule/CH-R2.13713_q1_s0_none",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "d0e5e2d46b64f43a9f0e835b9392848f413ecea4",
+    "match": true,
+    "n": 2
+  },
+  {
+    "id": "Molecule/CH-R2.13713_q1_s0_none",
+    "ref": "main",
+    "sha": "d0e5e2d46b64f43a9f0e835b9392848f413ecea4",
+    "match": true,
+    "n": 2
+  },
+  {
+    "id": "Molecule/BH-R2.3109_q0_s0_none",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "2bae9702e1f5aa4d67a0641d0c7a38be9122ba0f",
+    "match": true,
+    "n": 2
+  },
+  {
+    "id": "Molecule/BH-R2.3109_q0_s0_none",
+    "ref": "main",
+    "sha": "2bae9702e1f5aa4d67a0641d0c7a38be9122ba0f",
+    "match": true,
+    "n": 2
+  },
+  {
+    "id": "Molecule/H4-g1cc6f1_q0_s0_none",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "c745f613755e328b3916d42210b9e6f9544f85dd",
+    "match": true,
+    "n": 4
+  },
+  {
+    "id": "Molecule/H4-g1cc6f1_q0_s0_none",
+    "ref": "main",
+    "sha": "c745f613755e328b3916d42210b9e6f9544f85dd",
+    "match": true,
+    "n": 4
+  },
+  {
+    "id": "Molecule/H4-g4d1d07_q0_s0_none",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "8db9951b7c80480965467fbb7b4dec67731aafd5",
+    "match": true,
+    "n": 4
+  },
+  {
+    "id": "Molecule/H4-g4d1d07_q0_s0_none",
+    "ref": "main",
+    "sha": "8db9951b7c80480965467fbb7b4dec67731aafd5",
+    "match": true,
+    "n": 4
+  },
+  {
+    "id": "Molecule/H4-g83eb24_q0_s0_none",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "4637731f85cd0c8b4bcbb5369fe0d3826f809a53",
+    "match": true,
+    "n": 4
+  },
+  {
+    "id": "Molecule/H4-g83eb24_q0_s0_none",
+    "ref": "main",
+    "sha": "4637731f85cd0c8b4bcbb5369fe0d3826f809a53",
+    "match": true,
+    "n": 4
+  },
+  {
+    "id": "Molecule/H4-gb0bf6c_q0_s0_none",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "de2e32e1895372b87ce543c16e5b51de562ce6a7",
+    "match": true,
+    "n": 4
+  },
+  {
+    "id": "Molecule/H4-gb0bf6c_q0_s0_none",
+    "ref": "main",
+    "sha": "de2e32e1895372b87ce543c16e5b51de562ce6a7",
+    "match": true,
+    "n": 4
+  },
+  {
+    "id": "Molecule/HHe-R1.4632_q1_s0_none",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "d2593f7b84f0c871428bff46ee9bc7200e605201",
+    "match": true,
+    "n": 2
+  },
+  {
+    "id": "Molecule/HHe-R1.4632_q1_s0_none",
+    "ref": "main",
+    "sha": "d2593f7b84f0c871428bff46ee9bc7200e605201",
+    "match": true,
+    "n": 2
+  }
+]

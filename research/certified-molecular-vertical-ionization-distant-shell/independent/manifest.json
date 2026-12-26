@@ -1,0 +1,11 @@
+{
+  "status": "independent PASS",
+  "author": "d0bd5dd66fe2aff63717c24f875b23065f45129e",
+  "audit": "890e3d89174d531bc6c52bf1c43c5bfe2e14c25a",
+  "alternate": "68f09e89c3550370bccb6234175d25b5a45a6178",
+  "rows": "e8663e67882b783d714615cdc90ddc4a556accdc",
+  "sources": "a96679292ce72ee6e002d6dd210b68465a29d86a",
+  "checked": 802,
+  "positive": 654,
+  "scope": "six actual vertical ionization quantitative lower, full continuum fixed nuclei; known qualitative theorem; controls only"
+}
