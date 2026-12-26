@@ -1,0 +1,4 @@
+SUMMARY 72 396 15 22
+strict star vs eta 30 star vs edge 30
+uniform two-bump shell exact L8/12/18/24 and cosh quadratic PASS
+literal CAR star weights3/4/12 polynomial B³=169B; local-pair fixed-D row degree exact all3 ranks and2 phase controls PASS

@@ -1,0 +1,28 @@
+import numpy as np
+from itertools import product
+L=8;V=L*L;verts=list(product(range(L),repeat=2));idx={v:i for i,v in enumerate(verts)}
+E=[(idx[x,y],idx[(x+1)%L,y])for x,y in verts]+[(idx[x,y],idx[x,(y+1)%L])for x,y in verts]
+A=np.zeros((V,V));groups=[[]for _ in range(V)]
+for k,(i,j) in enumerate(E):
+ A[i,i]+=1;A[j,j]+=1;A[i,j]-=1;A[j,i]-=1;groups[i].append(k);groups[j].append(k)
+G=np.linalg.inv(A+np.ones_like(A)/V)
+idxP=[np.array([groups[i]for i in range(V)if sum(verts[i])%2==p])for p in [0,1]]
+orbits=[]
+for x,y in verts:
+ a,b=sorted([min(x,L-x),min(y,L-y)])
+ if (a,b)==(0,0) or (a,b) in [x[0]for x in orbits]:continue
+ j=idx[a,b];z=G[:,0]-G[:,j];R=z[0]-z[j];dd=np.array([z[i]-z[j]for i,j in E]);mult=sum(sorted([min(x,L-x),min(y,L-y)])==[a,b]for x,y in verts)
+ orbits.append(((a,b),mult,R,dd))
+q=np.arange(0,35.001,.025);all=[]
+for T in [.5,1,2,4,8,16,32]:
+ caps=[];edge=[];r=[]
+ for xy,m,R,dd in orbits:
+  w=np.cosh(q[:,None]*dd[None,:])-1
+  norm=np.minimum(*[(w[:,g]**2).sum(axis=2)**.5 for g in []]) if False else np.min(np.stack([(w[:,g]**2).sum(axis=2)**.5 for g in idxP],axis=1).sum(axis=2),axis=1)
+  B=-2*q*R+2*norm/T;C=-2*q*R+2*w.sum(axis=1)/T
+  i=B.argmin();j=C.argmin();caps += [min(1,np.exp(B[i]))]*m;edge += [min(1,np.exp(C[j]))]*m
+  r.append([xy,m,float(q[i]),float(q[j]),float(np.exp(B[i])),float(np.exp(C[j]))])
+ print(T,'star1', (1+sum(caps))/64,'edge',(1+sum(edge))/64,'d=.3',(0.3+sum(min(.3,a)for a in caps))/64, 'nearest',caps[0])
+ all.append([T,r])
+import json
+print("ROWS "+json.dumps(all))
