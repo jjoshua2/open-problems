@@ -1,0 +1,10 @@
+{
+  "status": "independent PASS",
+  "author": "e782237b21a7483d7556e2a25cffb3cace76d1e8",
+  "files": {
+    "alternate-projectors.py": "1526a01364b110bbdbdce11d9ec2039e16255575",
+    "alternate-geometry.py": "1831a4f290705532e06310339144d01f9b3bb549",
+    "alternate-thermal.py": "417b6947054cdee1371706ad30ca20c0c005c183",
+    "INDEPENDENT_AUDIT.md": "a630039606482a3af8425056fef7f02f89b0967b"
+  }
+}
