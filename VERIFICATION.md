@@ -39,6 +39,22 @@ one assembled from several pull requests, belongs under research even if the bas
 This release does not add QDot2D, the proposed Impurity MPS route or molecular lower-bound
 certificates. Keep those experiments on their dedicated branches and cite the exact revisions.
 
+## What changed in 2.2
+
+- Sampled research runs need a first and second sampler, including when using `combine` manually.
+  Two runs of one variant are useful diagnostics. The combiner rejects them and recognizes
+  the historical accelerated HEG markers. Deterministic MPS checks are separate.
+- The first lattice evaluation bounds the number of connected configurations presented
+  to NetKet at once on large JAX operators. This can prevent a memory spike even when
+  `--chunk-size` already limits wavefunction calls. The [archived runner](library/recheck.py)
+  also accepts `--chunk-size` and uses 8,192 by default for #85.
+- If a scoring process exits unexpectedly, inspect `summary.json` for the stage, return code
+  and last reported progress. If the whole job stops, keep the plan and logs. Reuse the
+  original seeds and a fresh output directory for a technical retry.
+- Complete a running pair at its original pin. The [earlier audit runs](audit/followup/README.md)
+  use 2.1. Reproduce them at [the old index revision](https://github.com/jjoshua2/open-problems/tree/08836dd27ce1baea26a7fb7423fb62af8a6fa1ab).
+  Never combine cards from two releases.
+
 ## Setup
 
 Use Linux or WSL with working user, mount, network and PID namespaces for the isolated state
@@ -161,7 +177,7 @@ it automatically for Impurity, `ed-gate`, `lower-bind` and `lower-check`. The fi
 and the first upstream run require GitHub access. Clean detached checkouts are cached under
 `~/.cache/qmbl-verifier` or `QMBL_VERIFIER_CACHE`. Keep results elsewhere.
 
-This snapshot pairs [research-stable 2.1](https://github.com/jjoshua2/verifier/commit/71ff5a2be62c46ebd2417a82a247acbdadc0601e)
+This snapshot pairs [research-stable 2.2](https://github.com/jjoshua2/verifier/commit/93bfcc4760c29f6d48468a032815febfd22f6ccd)
 with [QMBL v1.14.3](https://github.com/quantum-many-body-leaderboard/verifier/commit/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be).
 For maintainers, test changes in [the fork](https://github.com/jjoshua2/verifier/tree/research-stable),
 then from the index worktree run the commands below. Review the diff and commit the entire
