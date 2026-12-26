@@ -2,7 +2,7 @@
 item: X-refit-21p40-verifier-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-25T23:10Z
 branch: submit-heg2d-21-P-21-0-40-three-body-20261217
 ---
