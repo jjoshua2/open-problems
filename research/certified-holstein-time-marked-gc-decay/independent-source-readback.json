@@ -1,0 +1,14 @@
+[
+  {
+    "id": "Holstein/square_inf_e0.5_w1_g1",
+    "pin": "d2d9137ecdf9e813839c8e07e1b8183c47cb1217",
+    "live": "d2d9137ecdf9e813839c8e07e1b8183c47cb1217",
+    "equal": true
+  },
+  {
+    "id": "Holstein/square_inf_e1_w1_g0.7",
+    "pin": "923e294327d820f3c95c7bc5436d0ca5ef5432bf",
+    "live": "923e294327d820f3c95c7bc5436d0ca5ef5432bf",
+    "equal": true
+  }
+]

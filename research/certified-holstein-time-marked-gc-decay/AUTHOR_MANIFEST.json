@@ -1,0 +1,18 @@
+{
+  "status": "author exact PASS; independent math audit pending",
+  "files": {
+    "verify.js": "f277b94074bfce2fd8086d0829e7c414cafe7109",
+    "rows.json": "5cb6b7998978c3a001942bb20ef2287096dd6407",
+    "source-readback.json": "78f7aa3cde6025cc3f0b4e953750d0ea95226131",
+    "replay.log": "4e30b6b12773692c91379af289699aec4cc6cb15",
+    "README.md": "99ef334ebe1a64ea6f28121e01d3350f382bef87"
+  },
+  "dependencies": {
+    "old": "a9abcd5d6c6bcd9f6095884cd30a50acd9f5e1a1",
+    "newrows": "e41b61ac72856f0a312b0d04bfec5d65fb627e0e",
+    "weighted": "35eca9ea7001d899cc256d1005980d03d9efa6e6",
+    "weightedAudit": "9feebb88c00114a193d94a55e9c6dc9de2964c1a",
+    "EOM": "9a85ee458e338e53477fa86202e3628e305ecee2"
+  },
+  "scope": "GC time-marked connected density/spin and Xn/XX offsite exponential, full oscillator; no canonical pointwise/Tc"
+}

@@ -1,0 +1,17 @@
+Hosted exact JS fresh replay exit0, no shell/computer.
+{
+  "Holstein/square_inf_e0.5_w1_g1": {
+    "count": 48,
+    "strictC": 35,
+    "strictS": 35,
+    "localStrictC": 37,
+    "localStrictS": 37
+  },
+  "Holstein/square_inf_e1_w1_g0.7": {
+    "count": 48,
+    "strictC": 35,
+    "strictS": 35,
+    "localStrictC": 37,
+    "localStrictS": 37
+  }
+}

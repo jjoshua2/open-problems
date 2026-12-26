@@ -1,0 +1,885 @@
+{
+  "sums": {
+    "Holstein/square_inf_e0.5_w1_g1": {
+      "count": 48,
+      "strictC": 35,
+      "strictS": 35,
+      "localStrictC": 37,
+      "localStrictS": 37
+    },
+    "Holstein/square_inf_e1_w1_g0.7": {
+      "count": 48,
+      "strictC": 35,
+      "strictS": 35,
+      "localStrictC": 37,
+      "localStrictS": 37
+    }
+  },
+  "checks": 768,
+  "result": [
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 8,
+      "d": 1,
+      "strictC": false,
+      "strictS": false,
+      "localC": false,
+      "localS": false
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 8,
+      "d": 10,
+      "strictC": false,
+      "strictS": false,
+      "localC": false,
+      "localS": false
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 8,
+      "d": 25,
+      "strictC": false,
+      "strictS": false,
+      "localC": false,
+      "localS": false
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 8,
+      "d": 50,
+      "strictC": false,
+      "strictS": false,
+      "localC": false,
+      "localS": false
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 8,
+      "d": 60,
+      "strictC": false,
+      "strictS": false,
+      "localC": false,
+      "localS": false
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 8,
+      "d": 75,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 8,
+      "d": 100,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 8,
+      "d": 150,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 8,
+      "d": 200,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 8,
+      "d": 300,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 8,
+      "d": 400,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 8,
+      "d": 500,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 8,
+      "d": 568,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 8,
+      "d": 569,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 8,
+      "d": 600,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 8,
+      "d": 700,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 10,
+      "d": 1,
+      "strictC": false,
+      "strictS": false,
+      "localC": false,
+      "localS": false
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 10,
+      "d": 10,
+      "strictC": false,
+      "strictS": false,
+      "localC": false,
+      "localS": false
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 10,
+      "d": 25,
+      "strictC": false,
+      "strictS": false,
+      "localC": false,
+      "localS": false
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 10,
+      "d": 50,
+      "strictC": false,
+      "strictS": false,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 10,
+      "d": 60,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 10,
+      "d": 75,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 10,
+      "d": 100,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 10,
+      "d": 150,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 10,
+      "d": 200,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 10,
+      "d": 300,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 10,
+      "d": 400,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 10,
+      "d": 500,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 10,
+      "d": 568,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 10,
+      "d": 569,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 10,
+      "d": 600,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 10,
+      "d": 700,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 12,
+      "d": 1,
+      "strictC": false,
+      "strictS": false,
+      "localC": false,
+      "localS": false
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 12,
+      "d": 10,
+      "strictC": false,
+      "strictS": false,
+      "localC": false,
+      "localS": false
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 12,
+      "d": 25,
+      "strictC": false,
+      "strictS": false,
+      "localC": false,
+      "localS": false
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 12,
+      "d": 50,
+      "strictC": false,
+      "strictS": false,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 12,
+      "d": 60,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 12,
+      "d": 75,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 12,
+      "d": 100,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 12,
+      "d": 150,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 12,
+      "d": 200,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 12,
+      "d": 300,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 12,
+      "d": 400,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 12,
+      "d": 500,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 12,
+      "d": 568,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 12,
+      "d": 569,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 12,
+      "d": 600,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "T": 12,
+      "d": 700,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 8,
+      "d": 1,
+      "strictC": false,
+      "strictS": false,
+      "localC": false,
+      "localS": false
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 8,
+      "d": 10,
+      "strictC": false,
+      "strictS": false,
+      "localC": false,
+      "localS": false
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 8,
+      "d": 25,
+      "strictC": false,
+      "strictS": false,
+      "localC": false,
+      "localS": false
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 8,
+      "d": 50,
+      "strictC": false,
+      "strictS": false,
+      "localC": false,
+      "localS": false
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 8,
+      "d": 60,
+      "strictC": false,
+      "strictS": false,
+      "localC": false,
+      "localS": false
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 8,
+      "d": 75,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 8,
+      "d": 100,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 8,
+      "d": 150,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 8,
+      "d": 200,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 8,
+      "d": 300,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 8,
+      "d": 400,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 8,
+      "d": 500,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 8,
+      "d": 568,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 8,
+      "d": 569,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 8,
+      "d": 600,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 8,
+      "d": 700,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 10,
+      "d": 1,
+      "strictC": false,
+      "strictS": false,
+      "localC": false,
+      "localS": false
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 10,
+      "d": 10,
+      "strictC": false,
+      "strictS": false,
+      "localC": false,
+      "localS": false
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 10,
+      "d": 25,
+      "strictC": false,
+      "strictS": false,
+      "localC": false,
+      "localS": false
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 10,
+      "d": 50,
+      "strictC": false,
+      "strictS": false,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 10,
+      "d": 60,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 10,
+      "d": 75,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 10,
+      "d": 100,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 10,
+      "d": 150,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 10,
+      "d": 200,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 10,
+      "d": 300,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 10,
+      "d": 400,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 10,
+      "d": 500,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 10,
+      "d": 568,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 10,
+      "d": 569,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 10,
+      "d": 600,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 10,
+      "d": 700,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 12,
+      "d": 1,
+      "strictC": false,
+      "strictS": false,
+      "localC": false,
+      "localS": false
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 12,
+      "d": 10,
+      "strictC": false,
+      "strictS": false,
+      "localC": false,
+      "localS": false
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 12,
+      "d": 25,
+      "strictC": false,
+      "strictS": false,
+      "localC": false,
+      "localS": false
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 12,
+      "d": 50,
+      "strictC": false,
+      "strictS": false,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 12,
+      "d": 60,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 12,
+      "d": 75,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 12,
+      "d": 100,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 12,
+      "d": 150,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 12,
+      "d": 200,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 12,
+      "d": 300,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 12,
+      "d": 400,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 12,
+      "d": 500,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 12,
+      "d": 568,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 12,
+      "d": 569,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 12,
+      "d": 600,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "T": 12,
+      "d": 700,
+      "strictC": true,
+      "strictS": true,
+      "localC": true,
+      "localS": true
+    }
+  ]
+}
