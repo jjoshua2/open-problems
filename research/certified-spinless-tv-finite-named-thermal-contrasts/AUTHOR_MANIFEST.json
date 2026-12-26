@@ -1,0 +1,22 @@
+{
+  "readme": "05f3be8f92ade16e4edc567ab2f1869959f54cd9",
+  "joint_checker": "5d1befef707c9f11642ea0e2eacbfc91131f656c",
+  "joint_payload": "cb5927dff1246648edf07788d496b64383dacd96",
+  "off_probe_checker": "7c36e49fd27a7820bb283410b3a2abbb236c3f53",
+  "off_probe_rows": "046833e95d503de7e0457e164462eee576b49b0e",
+  "run_probe_checker": "70edff096dff5d1148cc83c0e250d2311e45cd4d",
+  "run_probe_rows": "43b950c78651264c6d600716a6719f38f22ced11",
+  "ring_proposal": "b88a32cefe8105023a1c70218d36a9dea7055680",
+  "ring_exact": "1c17cb11024fc5774d50a4cf77c1299674b89c49",
+  "source_readback": "8c3cb93358817b01b598ce0a00265e1168f0d930",
+  "interval_rows": "02d06ef663dea4d2800210d7087ba9b06c1dd465",
+  "ring_trial_V1": "4b0373787d6b0480cdd5ae9231695ad575b7cb71",
+  "ring_trial_V2": "d76ebf584401e43fcd56a10b96ed3e494458b8aa",
+  "ring_trial_V4": "5985809d256743dbad3a7d5a14e65ae614a95ab3",
+  "pairs_1_1": "5b3e0f1742b83688db3977a847006f2779300aab",
+  "pairs_1_2": "dbee3fb7fe7b014d6de5bebe44633991f018432a",
+  "pairs_1_4": "cc0f4c60264136b0e014371c1f25474e22ae2424",
+  "pairs_2_1": "9a334e2b876ed7f1343baac8fd4565f5166f1a2c",
+  "pairs_2_2": "c9c43bbbe6aea8766de99260145d4b9e90e2ecdb",
+  "pairs_2_4": "6a259153f6fd81b39a2571bf451d32607f6dcbbd"
+}

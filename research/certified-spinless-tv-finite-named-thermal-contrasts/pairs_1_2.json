@@ -1,0 +1,1850 @@
+[
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "0",
+    "hot": "1/20",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "0",
+    "hot": "1/10",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "0",
+    "hot": "1/5",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "0",
+    "hot": "3/10",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "0",
+    "hot": "2/5",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "0",
+    "hot": "1/2",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "0",
+    "hot": "3/5",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "0",
+    "hot": "3/4",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "0",
+    "hot": "1",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "0",
+    "hot": "2",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "22100813/250000000"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "decrease",
+        "margin": "353613/8000000"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "0",
+    "hot": "4",
+    "result": {
+      "C": {
+        "status": "increase",
+        "margin": "1544497/500000000"
+      },
+      "K": {
+        "status": "decrease",
+        "margin": "15786181/500000000"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "156397061/500000000"
+      },
+      "staggered_nn": {
+        "status": "decrease",
+        "margin": "12355981/1000000000"
+      },
+      "neg": {
+        "status": "decrease",
+        "margin": "7819853/50000000"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/20",
+    "hot": "1/10",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/20",
+    "hot": "1/5",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/20",
+    "hot": "3/10",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/20",
+    "hot": "2/5",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/20",
+    "hot": "1/2",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/20",
+    "hot": "3/5",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/20",
+    "hot": "3/4",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/20",
+    "hot": "1",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/20",
+    "hot": "2",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "7667761/100000000"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "decrease",
+        "margin": "9584701/250000000"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/20",
+    "hot": "4",
+    "result": {
+      "C": {
+        "status": "increase",
+        "margin": "509367/200000000"
+      },
+      "K": {
+        "status": "decrease",
+        "margin": "24037821/1000000000"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "940839/3125000"
+      },
+      "staggered_nn": {
+        "status": "decrease",
+        "margin": "5093671/500000000"
+      },
+      "neg": {
+        "status": "decrease",
+        "margin": "150534239/1000000000"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/10",
+    "hot": "1/5",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/10",
+    "hot": "3/10",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/10",
+    "hot": "2/5",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/10",
+    "hot": "1/2",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/10",
+    "hot": "3/5",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/10",
+    "hot": "3/4",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/10",
+    "hot": "1",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/10",
+    "hot": "2",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "31824559/500000000"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "decrease",
+        "margin": "15912279/500000000"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/10",
+    "hot": "4",
+    "result": {
+      "C": {
+        "status": "increase",
+        "margin": "387997/200000000"
+      },
+      "K": {
+        "status": "decrease",
+        "margin": "1097281/62500000"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "72009997/250000000"
+      },
+      "staggered_nn": {
+        "status": "decrease",
+        "margin": "7759943/1000000000"
+      },
+      "neg": {
+        "status": "decrease",
+        "margin": "144019993/1000000000"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/5",
+    "hot": "3/10",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/5",
+    "hot": "2/5",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/5",
+    "hot": "1/2",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/5",
+    "hot": "3/5",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/5",
+    "hot": "3/4",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/5",
+    "hot": "1",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/5",
+    "hot": "2",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "32706451/1000000000"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "decrease",
+        "margin": "654129/40000000"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/5",
+    "hot": "4",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "decrease",
+        "margin": "1785467/250000000"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "257097321/1000000000"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "decrease",
+        "margin": "6427433/50000000"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "3/10",
+    "hot": "2/5",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "3/10",
+    "hot": "1/2",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "3/10",
+    "hot": "3/5",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "3/10",
+    "hot": "3/4",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "3/10",
+    "hot": "1",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "3/10",
+    "hot": "2",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "3/10",
+    "hot": "4",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "217313893/1000000000"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "decrease",
+        "margin": "54328473/500000000"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "2/5",
+    "hot": "1/2",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "2/5",
+    "hot": "3/5",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "2/5",
+    "hot": "3/4",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "2/5",
+    "hot": "1",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "2/5",
+    "hot": "2",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "2/5",
+    "hot": "4",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "164269321/1000000000"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "decrease",
+        "margin": "4106733/50000000"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/2",
+    "hot": "3/5",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/2",
+    "hot": "3/4",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/2",
+    "hot": "1",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/2",
+    "hot": "2",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1/2",
+    "hot": "4",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "185311/1953125"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "decrease",
+        "margin": "9487923/200000000"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "3/5",
+    "hot": "3/4",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "3/5",
+    "hot": "1",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "3/5",
+    "hot": "2",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "3/5",
+    "hot": "4",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "increase",
+        "margin": "322741/10000000"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "decrease",
+        "margin": "16137049/1000000000"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "3/4",
+    "hot": "1",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "3/4",
+    "hot": "2",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "3/4",
+    "hot": "4",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1",
+    "hot": "2",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "1",
+    "hot": "4",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "cold": "2",
+    "hot": "4",
+    "result": {
+      "C": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "K": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "E": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "staggered_nn": {
+        "status": "overlap",
+        "margin": "0"
+      },
+      "neg": {
+        "status": "overlap",
+        "margin": "0"
+      }
+    }
+  }
+]
