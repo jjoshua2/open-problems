@@ -1,0 +1,14 @@
+[
+  {
+    "path": "tdl/J1J2/honeycomb_inf_0.25.json",
+    "pin": "a17497e9e7e3c69358e067eb583dc02eb4a092b4",
+    "live": "a17497e9e7e3c69358e067eb583dc02eb4a092b4",
+    "match": true
+  },
+  {
+    "path": "tdl/J1J2/honeycomb_inf_0.3.json",
+    "pin": "524e3e9aba878c185524684cb2a5eb4c4ab883e7",
+    "live": "524e3e9aba878c185524684cb2a5eb4c4ab883e7",
+    "match": true
+  }
+]
