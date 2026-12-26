@@ -1,0 +1,12 @@
+{
+  "title": "Chain100 paired seam and specific dimer span caps",
+  "files": {
+    "verify.js": "309f43baa88117234e9e6c6ef264196b312101c9",
+    "input.json": "fd61e3bde87167cac628fe99c283c7d226a239da",
+    "expected.json": "0d16b6664e5a58caff64868d81e84f4b8eede2dd",
+    "sources.json": "a22a68969c6470c3fb259052a68e1a5a49171f47",
+    "proposal.js": "7abbf6d1fca82d8780210dacf3c4cfaf60704694",
+    "replay.json": "55b3f0f046b0cd24c3d0b9070ec478c9a3d7efc8",
+    "README.md": "2b11a124b5c01639230cdae187c192a29abb4292"
+  }
+}

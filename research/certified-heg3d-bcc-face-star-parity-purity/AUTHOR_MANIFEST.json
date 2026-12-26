@@ -1,0 +1,28 @@
+{
+  "status": "author exact pending independent audit",
+  "scope": "finite aligned BCC-specific star and half-grid parity purity, no phase",
+  "counts": {
+    "actual": 4,
+    "officialReads": 8,
+    "starRows": 16,
+    "starStrict": 16,
+    "purityRows": 72,
+    "purityWin": 11,
+    "purityRescue": 5,
+    "purityStarNonwin": 61,
+    "bothTrivial": 43
+  },
+  "files": {
+    "selection.json": "a99e311627ceea149379f9ba6c7e9df7c8e92b7d",
+    "shape.json": "f6790ad168c5b0873a5b99eba9b9ac3bf9e235a5",
+    "axis-weight-rows.json": "20680f9a2a8e295db856bebfbdd0d1601c38d4b6",
+    "README.md": "30e3196d69c27ee45b3c1624dee160eca141a899",
+    "weights.js": "03fb5b1119b4bc321d27b1bffc25239a4b92ad60",
+    "verify.js": "309cb70a666cdb0e4e8890de96d4abd485eb19a7",
+    "controls.js": "dfae4b5fb301a78c0fbcd2f1d136e1e13dcf98d5",
+    "controls.json": "cdbe50027ae3f7caf5b328e2681e38c5f415648d",
+    "star-weight-rows.json": "ab1f7ed4f9ff2221fed5a720ec82cbe7af17de57",
+    "rows.json": "f353f5d950b0c96958d4ab57f8a406ff8fb44c49",
+    "sources.json": "50f42fefa1df511815b3544b815024a2e72b78f2"
+  }
+}

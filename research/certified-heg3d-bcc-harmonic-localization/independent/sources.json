@@ -1,0 +1,106 @@
+[
+  {
+    "id": "HEG3D/sc_54_P_27_27_20",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "2e9c903caa665f7f4bb619f631d2c4269fb56cb4",
+    "params": {
+      "N_up": 27,
+      "N_dn": 27,
+      "rs": 20,
+      "twist": "Gamma"
+    },
+    "N": 54,
+    "lattice": "sc"
+  },
+  {
+    "id": "HEG3D/sc_54_P_27_27_20",
+    "ref": "main",
+    "sha": "2e9c903caa665f7f4bb619f631d2c4269fb56cb4",
+    "params": {
+      "N_up": 27,
+      "N_dn": 27,
+      "rs": 20,
+      "twist": "Gamma"
+    },
+    "N": 54,
+    "lattice": "sc"
+  },
+  {
+    "id": "HEG3D/sc_54_P_27_27_100",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "bfcd4dd28e72a2fe29e33f0c2c7dd3d43d309464",
+    "params": {
+      "N_up": 27,
+      "N_dn": 27,
+      "rs": 100,
+      "twist": "Gamma"
+    },
+    "N": 54,
+    "lattice": "sc"
+  },
+  {
+    "id": "HEG3D/sc_54_P_27_27_100",
+    "ref": "main",
+    "sha": "bfcd4dd28e72a2fe29e33f0c2c7dd3d43d309464",
+    "params": {
+      "N_up": 27,
+      "N_dn": 27,
+      "rs": 100,
+      "twist": "Gamma"
+    },
+    "N": 54,
+    "lattice": "sc"
+  },
+  {
+    "id": "HEG3D/bcc_27_P_27_0_30",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "8d0cbb0b11f7832e570f19aece0c70298dc364a6",
+    "params": {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 30,
+      "twist": "Gamma"
+    },
+    "N": 27,
+    "lattice": "bcc"
+  },
+  {
+    "id": "HEG3D/bcc_27_P_27_0_30",
+    "ref": "main",
+    "sha": "8d0cbb0b11f7832e570f19aece0c70298dc364a6",
+    "params": {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 30,
+      "twist": "Gamma"
+    },
+    "N": 27,
+    "lattice": "bcc"
+  },
+  {
+    "id": "HEG3D/bcc_27_P_27_0_90",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "b9d6ee0953a61081a295520c81f186fbb6351c40",
+    "params": {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 90,
+      "twist": "Gamma"
+    },
+    "N": 27,
+    "lattice": "bcc"
+  },
+  {
+    "id": "HEG3D/bcc_27_P_27_0_90",
+    "ref": "main",
+    "sha": "b9d6ee0953a61081a295520c81f186fbb6351c40",
+    "params": {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 90,
+      "twist": "Gamma"
+    },
+    "N": 27,
+    "lattice": "bcc"
+  }
+]

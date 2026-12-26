@@ -1,0 +1,18 @@
+{
+  "README.md": "52e252433bb7f6bc82a3aee4946734c7c768be88",
+  "verify.js": "fbb36cc0e17afd544ee98ffffa861c739deda630",
+  "generator-transfer.js": "132e3351a0bb0a56575da0db8833573926cb6cb3",
+  "generator-obstruction.js": "16ebd141a5e59cc676ff2e95ec0781e8535c7815",
+  "results.json": "a4592a03a8861a8c33e6c23fb3184c236747fe11",
+  "sources.json": "1320ae8b8175c041bf3bb55b53753c21971c866d",
+  "transfer-L11-k3.json": "2c37a99624dc2e77aca0b71f6a043da07b5fde74",
+  "transfer-L13-k3.json": "5b341bcd894b9a64b9829cd91c829947d793d4fd",
+  "transfer-L11-k4.json": "854f91ab27161ff8cd9d0b3ddfce42d050d618dc",
+  "transfer-L13-k4.json": "e4e5a10566161554867e2e34a21dc05a0edb2665",
+  "transfer-L11-k5.json": "9e7cce05039eb2c4f89071c5d5bc3df0bdf8347c",
+  "transfer-L13-k5.json": "21bcf3b3679629c844f52483ab8744e037ad90f4",
+  "obstruction-0.json": "dec4ca94ad3bc6501cf666ea57f53c96a93fed4f",
+  "obstruction-1.json": "3db41977bca164cc3d034bdcde797729d33ffba0",
+  "obstruction-2.json": "92294d0974a74ae060adf9b78a40369b7ce678ac",
+  "obstruction-3.json": "48c618486da6f5fd0450cbe501507c50531c27ae"
+}

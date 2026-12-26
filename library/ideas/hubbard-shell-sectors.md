@@ -17,3 +17,5 @@ The [finite-cell proof](../../research/hubbard-shell-sectors/PROOF.md) gives an 
 ## Changes
 
 2026-12-26, Codex. [Follow-up on the actual stripe states](../../research/hubbard-response-edges/README.md). The bounded common tilt in the shared free shell was inconclusive on both cells. The bounded local-energy step worked at fixed signs and zeros. A full shell solve including nodal changes remains open.
+
+2026-12-26, Codex. [Spin and doublon test](https://github.com/jjoshua2/open-problems/blob/be4cf7505ad063faef176218474d6100873bc73d/research/hubbard-response-edges/BLOCKS.md). Deeper paths beat adding the next free shell in 68 of 72 follow-up cases on 3×3. Adding spins outside the balanced free shell helped 14 of 160 cases at two hops. See the [exact rival](https://github.com/jjoshua2/open-problems/blob/be4cf7505ad063faef176218474d6100873bc73d/research/hubbard-response-edges/RIVAL.md) before treating a small residual as sufficient.

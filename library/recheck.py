@@ -13,6 +13,18 @@ import urllib.request
 
 ROOT = Path(__file__).resolve().parents[1]
 TABLE = ROOT / "audit" / "checkpoints.csv"
+CLOSED = TABLE.parent / "followup" / "closed_inputs.csv"
+ARTIFACTS = "jjoshua2/qmbl-artifacts/68555adfa58204176e6b44fda5df8758708e7ae8/"
+
+
+def checkpoint(pr):
+    matches = []
+    for path in (TABLE, CLOSED):
+        with path.open(newline="") as f:
+            matches.extend(r for r in csv.DictReader(f) if r["pr"] == str(pr))
+    if len(matches) != 1:
+        raise ValueError("Expected one archived checkpoint for this PR. See VERIFIER_AUDIT.md.")
+    return matches[0]
 
 
 def digest(p):
@@ -32,7 +44,7 @@ def materialize(cache, name, source, sha):
     p = cache / name
     if not p.exists():
         prefix = "https://raw.githubusercontent.com/"
-        if not source.startswith((prefix + "jjoshua2/open-problems/",
+        if not source.startswith((prefix + "jjoshua2/open-problems/", prefix + ARTIFACTS,
                                   prefix + "quantum-many-body-leaderboard/quantum-many-body-leaderboard/")):
             raise ValueError(f"Unexpected repository for {name}")
         cache.mkdir(parents=True, exist_ok=True)
@@ -100,15 +112,17 @@ def main(argv=None):
     ap.add_argument("--dir", type=Path, help="new pair directory")
     ap.add_argument("--prepare", action="store_true", help="check inputs and print the cache directory, then stop")
     ap.add_argument("--seeds", type=int, nargs=2)
+    ap.add_argument("--chunk-size", type=int, help="Local-energy batch size. Keep the original seeds if retrying after an allocation failure.")
     ap.add_argument("--max-hours", type=float, default=4)
     a = ap.parse_args(argv)
-    with TABLE.open(newline="") as f:
-        candidates = [r for r in csv.DictReader(f) if r["pr"] == str(a.pr)]
-    if len(candidates) != 1:
-        ap.error("Expected one archived checkpoint for this PR. See audit/checkpoints.csv.")
+    if a.chunk_size is not None and a.chunk_size < 1:
+        ap.error("Chunk size must be positive")
+    try:
+        row = checkpoint(a.pr)
+    except ValueError as e:
+        ap.error(str(e))
     if not a.prepare and not a.dir:
         ap.error("Supply a new --dir or use --prepare")
-    row = candidates[0]
     cache = a.cache / str(a.pr) / row["weights_sha256"]
     print(f"Archived PR #{a.pr}, {row['instance']}, checkpoint {row['weights_sha256']}", file=sys.stderr)
     try:
@@ -120,8 +134,10 @@ def main(argv=None):
         return 0
     cmd = [sys.executable, str(ROOT / "verify.py"), "pair", *args, "--dir", str(a.dir),
            "--max-hours", str(a.max_hours)]
+    if a.chunk_size or row["framework"] == "python" or a.pr == 85:
+        cmd.extend(["--chunk-size", str(a.chunk_size or 8192)])
     if row["framework"] == "python":
-        cmd.extend(["--chunk-size", "8192", "--host-chunk", "65536"])
+        cmd.extend(["--host-chunk", "65536"])
     if a.seeds is not None:
         cmd.extend(["--seeds", *map(str, a.seeds)])
     if row["framework"] == "python":

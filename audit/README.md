@@ -1,5 +1,7 @@
 # Reading the verification archive
 
+Read the [follow-up](followup/README.md) for current PR changes, accelerated card matches, independent references, replayed warm-ups and new runs. Original evidence below retains the earlier snapshot.
+
 Start with the [findings and commands](../VERIFIER_AUDIT.md). This directory is a snapshot. Check `pr_head`, the code commit and the SHA-256 of the actual parameters before carrying evidence forward.
 
 | File | Contents |

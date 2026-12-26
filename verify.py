@@ -130,7 +130,7 @@ def main(argv):
         print(f"One {label} score. 'qualified' applies to the requested budget. "
               "Save the card with --out and report actual n_samples. Use pair for a full check.",
               file=sys.stderr)
-    os.execv(sys.executable, [sys.executable, str(root / "op_verify.py"), *args])
+    os.execv(sys.executable, [sys.executable, "-u", str(root / "op_verify.py"), *args])
 
 
 if __name__ == "__main__":

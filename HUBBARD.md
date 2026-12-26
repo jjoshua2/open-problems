@@ -4,6 +4,22 @@ The overview and tables reflect the evening of 2026-12-24 with subsequent cell u
 
 Everything here is the square-lattice Hubbard model with t = 1, U = 8, no t' and periodic boundaries, unless a line says otherwise. Energies are per site. **"Our estimate"** marks inference, not a measurement.
 
+## Direct 1/8-hole tests, 26 December 2026
+
+**6×32 cleared the research threshold.** The [three-position trial](research/hubbard-response-edges/DIRECT.md) uses the #287 checkpoint with translated amplitudes weighted 1, √2, 1. Sampling the signed sum directly gave **−.759009(94)** per site, below #287's reported −.758635(20) by **.000374(96)**, or **3.90 combined SE**. Every leave-one-chain comparison exceeded 3.7 SE. Prioritize the [unfiltered build](research/hubbard-response-edges/pack_windows.py) for a full pair. The earlier incomplete two-position measurement is separate. No verified entry changed.
+
+**6×16 and 6×32 share a useful correction.** Positive numbers below are paired gains in t/site, with one delete-a-chain SE in parentheses. The first row was specified before the draws. Subsequent fits used older samples. On 6×32 these gains are relative to the triple.
+
+| Multiplier | 6×16 on #225 | 6×32 on triple |
+|---|---:|---:|
+| .06 bounded step | .000415(25) | .000431(23) |
+| [Shared fitted step](research/hubbard-response-edges/step_test.csv) | **.000570(51)** | **.000561(48)** |
+| [Response ratio](research/hubbard-response-edges/inverse_check.csv) | .0000127(35) | .0000138(15) |
+
+The fitted step is expensive and the 6×16 absolute result is only 1.85 combined SE below #225. The [response-ratio hosts](research/hubbard-response-edges/pack_inverse.py) use quantities already computed per determinant. On a separate #287 single-position transfer the ratio gained .0000115(42), short of three SE. [Replay and checks](research/hubbard-response-edges/DIRECT_REPLAY.md) include isolated verifier amplitude checks. Rebuild any older study library because of a [one-row energy bug](research/hubbard-response-edges/CACHE.md). All 83,328 archived components audited here matched after the fix.
+
+**Small controls.** Across [160 new cases](research/hubbard-response-edges/BLOCKS.md) the earlier two-step spin scan averaged .005888 error/site. Keeping all tied starts at each spin and splitting by doublon count reduced that to .002486 at two hops and .000864 at three. The [integer counterexample](research/hubbard-response-edges/RIVAL.md) explains why a zero-residual winner can still lose. On a periodic 4×3 cell at U = 6 and t′ = −.35, deepen the spin-2 challenger even though spin 3 already has zero residual.
+
 ## What the starting orbitals can rule out
 
 On the 3×3 torus with 2+2 electrons the lowest spin changes at U/t ≈ 3.742697469. For U = 8, using the odd combination of two tied products cuts the eight-step error from 0.02627 to 0.0000006104 per site. More iterations from the even start cannot close the last 0.00432584. See the [proof](research/hubbard-shell-sectors/PROOF.md), [165 small cases](research/hubbard-shell-sectors/README.md) and [implementation](research/hubbard-shell-sectors/NEXT.md). The 6×16 and 6×32 trained orbitals mix all eight free-shell spin modes. The free degeneracy alone gives no spin assignment for those states.
@@ -12,7 +28,7 @@ The largest forecasting miss revealed a second example. On a periodic 4×3 cell 
 
 Across [273 small controls](research/hubbard-response-edges/SPIN_SCAN.md), trying other total spins improved the two-step single-product start on 136, cutting mean error from .03770 to .00915 per site. On the 36 earlier tied test cases the full shell still won 24 times and the full-shell two-hop basis won all 36. Eighteen matches have an analytic explanation for four electrons with both boundaries antiperiodic.
 
-## New research screens on the live 1/8-hole states
+## Earlier orbit screens on the live 1/8-hole states
 
 [Longer warm-up checks](research/hubbard-response-edges/LONGER.md) and [raw data](research/hubbard-response-edges/longer.csv) use the same frozen checkpoints. Positive gains below are in t per site against the applicable submitted state on the same samples. Parentheses indicate one chain jackknife standard error. The two run lengths also use different seeds.
 

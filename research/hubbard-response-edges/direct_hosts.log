@@ -1,0 +1,3 @@
+16 parents 256 max complex log error 2.2737367544323206e-13 max singleton vs batch 7.105427357601002e-15 connected parents 16 rows 3724 max energy error 4.683031740343571e-12
+32 parents 256 max complex log error 2.8421709430404007e-13 max singleton vs batch 0.0 connected parents 16 rows 7406 max energy error 3.674840650551283e-14
+three32 parents 256 max complex log error 1.0089706847793423e-12 max singleton vs batch 0.0 connected parents 16 rows 7406 max energy error 1.187941985393092e-14

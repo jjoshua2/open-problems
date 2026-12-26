@@ -1,0 +1,25 @@
+{
+  "status": "independent exact PASS",
+  "author": "7f0fb973a8b7ad72ea332e0b8ba1bb46d37061e0",
+  "authorCommit": "577e3b8b3b3830d2485c3cf441ef8797d8a25e9c",
+  "refs": {
+    "INDEPENDENT_AUDIT.md": "2a4e0063da0507701663d65d7d2e60c18eaca2bc",
+    "alternate-shape.js": "f9af71d25bad9a94d81149212d89de6cf3543598",
+    "alternate-weights.js": "303f28c74987819e3d1f0d20f0de599bcaab47a9",
+    "alternate-events.js": "245bc3737313e083df210678793ee90349572a55",
+    "alternate-geometry.js": "ccaa5a757b026c027e2855ce277ce1e0ef89c6ec",
+    "alternate-results.json": "9fffc9dc4605bd59330316dcf1b99f7198398ad8",
+    "sources.json": "8e133fdcacf191e433d8ed8a32de5dff02239f0c"
+  },
+  "counts": {
+    "sources": 8,
+    "events": 60,
+    "harmonics": 240,
+    "strict": 40,
+    "nonwins": 20,
+    "conditional": 40,
+    "harmonicGain": 24,
+    "jointGain": 40,
+    "rescues": 0
+  }
+}

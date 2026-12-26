@@ -1,0 +1,283 @@
+{
+  "hashes": [
+    [
+      "verify.js",
+      true
+    ],
+    [
+      "input.json",
+      true
+    ],
+    [
+      "expected.json",
+      true
+    ],
+    [
+      "sources.json",
+      true
+    ],
+    [
+      "proposal.js",
+      true
+    ],
+    [
+      "replay.json",
+      true
+    ],
+    [
+      "README.md",
+      true
+    ]
+  ],
+  "source": [
+    {
+      "path": "data/J1J2/chain_100_P_0.1.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "b075baaff13b24aad1456d74a33a9a876ad8e820",
+      "match": true,
+      "params": {
+        "J2": 0.1
+      },
+      "rows": [
+        [
+          -170.166958,
+          "DMRG"
+        ],
+        [
+          -170.16696,
+          "VMC"
+        ],
+        [
+          -170.0872,
+          "VMC"
+        ]
+      ]
+    },
+    {
+      "path": "data/J1J2/chain_100_P_0.1.json",
+      "ref": "main",
+      "sha": "b075baaff13b24aad1456d74a33a9a876ad8e820",
+      "match": true,
+      "params": {
+        "J2": 0.1
+      },
+      "rows": [
+        [
+          -170.166958,
+          "DMRG"
+        ],
+        [
+          -170.16696,
+          "VMC"
+        ],
+        [
+          -170.0872,
+          "VMC"
+        ]
+      ]
+    },
+    {
+      "path": "data/J1J2/chain_100_P_0.2.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "35a03eb53ae078dea4fb9fb6c74d966cf413bd37",
+      "match": true,
+      "params": {
+        "J2": 0.2
+      },
+      "rows": [
+        [
+          -163.4291868,
+          "DMRG"
+        ],
+        [
+          -163.42912,
+          "VMC"
+        ],
+        [
+          -163.3812,
+          "VMC"
+        ]
+      ]
+    },
+    {
+      "path": "data/J1J2/chain_100_P_0.2.json",
+      "ref": "main",
+      "sha": "35a03eb53ae078dea4fb9fb6c74d966cf413bd37",
+      "match": true,
+      "params": {
+        "J2": 0.2
+      },
+      "rows": [
+        [
+          -163.4291868,
+          "DMRG"
+        ],
+        [
+          -163.42912,
+          "VMC"
+        ],
+        [
+          -163.3812,
+          "VMC"
+        ]
+      ]
+    },
+    {
+      "path": "data/J1J2/chain_100_P_0.3.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "99919c80a74505d97eec6d3b2ce6eb8eda3a7e0d",
+      "match": true,
+      "params": {
+        "J2": 0.3
+      },
+      "rows": [
+        [
+          -157.250698,
+          "DMRG"
+        ],
+        [
+          -157.24816,
+          "VMC"
+        ],
+        [
+          -157.2236,
+          "VMC"
+        ]
+      ]
+    },
+    {
+      "path": "data/J1J2/chain_100_P_0.3.json",
+      "ref": "main",
+      "sha": "99919c80a74505d97eec6d3b2ce6eb8eda3a7e0d",
+      "match": true,
+      "params": {
+        "J2": 0.3
+      },
+      "rows": [
+        [
+          -157.250698,
+          "DMRG"
+        ],
+        [
+          -157.24816,
+          "VMC"
+        ],
+        [
+          -157.2236,
+          "VMC"
+        ]
+      ]
+    },
+    {
+      "path": "data/J1J2/chain_100_P_0.4.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "3b7c913d82ce76082241b6a05d523b24a62e1f73",
+      "match": true,
+      "params": {
+        "J2": 0.4
+      },
+      "rows": [
+        [
+          -152.154948,
+          "DMRG"
+        ],
+        [
+          -152.14904,
+          "VMC"
+        ],
+        [
+          -152.148,
+          "VMC"
+        ],
+        [
+          -152.15528,
+          "DMRG"
+        ]
+      ]
+    },
+    {
+      "path": "data/J1J2/chain_100_P_0.4.json",
+      "ref": "main",
+      "sha": "3b7c913d82ce76082241b6a05d523b24a62e1f73",
+      "match": true,
+      "params": {
+        "J2": 0.4
+      },
+      "rows": [
+        [
+          -152.154948,
+          "DMRG"
+        ],
+        [
+          -152.14904,
+          "VMC"
+        ],
+        [
+          -152.148,
+          "VMC"
+        ],
+        [
+          -152.15528,
+          "DMRG"
+        ]
+      ]
+    },
+    {
+      "path": "data/J1J2/chain_100_P_0.6.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "821752e72fc149eda852aa722fe718e42ed56eaa",
+      "match": true,
+      "params": {
+        "J2": 0.6
+      },
+      "rows": [
+        [
+          -152.3216552,
+          "DMRG"
+        ],
+        [
+          -152.31652,
+          "VMC"
+        ],
+        [
+          -151.9608,
+          "VMC"
+        ]
+      ]
+    },
+    {
+      "path": "data/J1J2/chain_100_P_0.6.json",
+      "ref": "main",
+      "sha": "821752e72fc149eda852aa722fe718e42ed56eaa",
+      "match": true,
+      "params": {
+        "J2": 0.6
+      },
+      "rows": [
+        [
+          -152.3216552,
+          "DMRG"
+        ],
+        [
+          -152.31652,
+          "VMC"
+        ],
+        [
+          -151.9608,
+          "VMC"
+        ]
+      ]
+    }
+  ],
+  "prior": {
+    "hash": "85e928f2221697fc880514e8dc095681cbc8b9e2",
+    "rows": [
+      "J1J2/chain_100_P_0.1,-213086447/500000000,-213086447/1250000,-0.426172894,-170.4691576,400,CG,\"ready, double precision with allowance\",\"Tighter floors for 13 chain instances (2026-12-24, later the same day)\",355,2,7101430a105cf62757c690e532b249bf6e24c3f3,https://github.com/jjoshua2/open-problems/blob/d51dde9151151b0249b4c36bb7a1474f799196e1/CERTIFIED_LOWER_BOUNDS.md#L355",
+      "J1J2/chain_100_P_0.2,-409128623/1000000000,-409128623/2500000,-0.409128623,-163.6514492,400,CG,\"ready, double precision with allowance\",\"Tighter floors for 13 chain instances (2026-12-24, later the same day)\",356,2,7101430a105cf62757c690e532b249bf6e24c3f3,https://github.com/jjoshua2/open-problems/blob/d51dde9151151b0249b4c36bb7a1474f799196e1/CERTIFIED_LOWER_BOUNDS.md#L356",
+      "J1J2/chain_100_P_0.3,-98410779/250000000,-98410779/625000,-0.393643116,-157.4572464,400,CG,\"ready, double precision with allowance\",\"Tighter floors for 13 chain instances (2026-12-24, later the same day)\",357,2,7101430a105cf62757c690e532b249bf6e24c3f3,https://github.com/jjoshua2/open-problems/blob/d51dde9151151b0249b4c36bb7a1474f799196e1/CERTIFIED_LOWER_BOUNDS.md#L357",
+      "J1J2/chain_100_P_0.4,-190449157/500000000,-190449157/1250000,-0.380898314,-152.3593256,400,CG,\"ready, double precision with allowance\",\"Tighter floors for 13 chain instances (2026-12-24, later the same day)\",358,2,7101430a105cf62757c690e532b249bf6e24c3f3,https://github.com/jjoshua2/open-problems/blob/d51dde9151151b0249b4c36bb7a1474f799196e1/CERTIFIED_LOWER_BOUNDS.md#L358",
+      "J1J2/chain_100_P_0.6,-190461339/500000000,-190461339/1250000,-0.380922678,-152.3690712,400,CG,\"ready, double precision with allowance\",\"Tighter floors for 13 chain instances (2026-12-24, later the same day)\",359,2,7101430a105cf62757c690e532b249bf6e24c3f3,https://github.com/jjoshua2/open-problems/blob/d51dde9151151b0249b4c36bb7a1474f799196e1/CERTIFIED_LOWER_BOUNDS.md#L359"
+    ]
+  },
+  "upperRows": []
+}

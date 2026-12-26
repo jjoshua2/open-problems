@@ -1,0 +1,14 @@
+single warmup 32 64 [1.27430916e-01 9.24350729e-09] log discrepancy 2.4158453015843406e-13 wall 64.346087291
+block 32 accepted 0.8999 peak sampled drift 1.8616219676914625e-12 elapsed 88.7
+block 64 accepted 0.90771 peak sampled drift 1.8616219676914625e-12 elapsed 117.9
+block 96 accepted 0.90869 peak sampled drift 2.3305801732931286e-12 elapsed 147.0
+block 128 accepted 0.91504 peak sampled drift 4.035882739117369e-12 elapsed 175.8
+block 160 accepted 0.91309 peak sampled drift 4.035882739117369e-12 elapsed 207.6
+block 192 accepted 0.89404 peak sampled drift 7.815970093361102e-12 elapsed 240.6
+block 224 accepted 0.896 peak sampled drift 7.815970093361102e-12 elapsed 281.4
+block 256 accepted 0.88477 peak sampled drift 8.498091119690798e-12 elapsed 327.1
+block 288 accepted 0.89746 peak sampled drift 8.498091119690798e-12 elapsed 378.0
+block 320 accepted 0.90527 peak sampled drift 8.498091119690798e-12 elapsed 430.1
+block 352 accepted 0.90186 peak sampled drift 8.498091119690798e-12 elapsed 480.8
+block 384 accepted 0.9082 peak sampled drift 8.895995051716454e-12 elapsed 542.4
+saved 32 16384

@@ -20,3 +20,7 @@ $$
 has conditional mean $\sum_j a_j e_j$. Keep W exact. Use the same sample for both states. A nonlinear energy filter needs a separate argument.
 
 [Derivation](https://github.com/jjoshua2/open-problems/blob/e7b6489e85652edbd076584fac9083a5f8659c30/research/hubbard-response-edges/SUBSET.md) · [coefficients and selections](https://github.com/jjoshua2/open-problems/blob/e7b6489e85652edbd076584fac9083a5f8659c30/research/hubbard-response-edges/subset.py#L11) · [experimental comparison](https://github.com/jjoshua2/open-problems/blob/e7b6489e85652edbd076584fac9083a5f8659c30/research/hubbard-response-edges/LONGER.md). The follow-up to N-04 and N-05 is X-hubbard-combined-edges. Our inference is that the estimator can transfer to compatible real translation orbits in other lattice models.
+
+## Changes
+
+2026-12-26, Codex. For direct sampling of a weighted signed sum A = Σ wᵢψᵢ use M = Σ wᵢψᵢ² with positive weights. Draw i with probability wᵢψᵢ²/M, propose a reversible block in component i, and accept the endpoint using the ratio of A²/M at new and old configurations. The intermediate kernel balances M by summing the component fluxes. [Derivation and tests](https://github.com/jjoshua2/open-problems/blob/7528a84a596384e768e1f0a83850c3195300d188/research/hubbard-response-edges/DIRECT_REPLAY.md) include two exhaustive finite controls and checks of the actual amplitudes.

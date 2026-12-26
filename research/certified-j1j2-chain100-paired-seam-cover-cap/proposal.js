@@ -1,0 +1,6 @@
+function chainSeed(n,j,iter=500){
+ let pop=x=>{let z=0;for(;x;x&=x-1)z++;return z},m=[],ix=new Int32Array(1<<n).fill(-1);for(let b=0;b<1<<n;b++)if(pop(b)===n/2){ix[b]=m.length;m.push(b)}let E=[];for(let d of [1,2])for(let i=0;i<n-d;i++)E.push([i,i+d,d===1?10:j]);let N=m.length,diag=new Float64Array(N),adj=new Int32Array(N*E.length).fill(-1),weights=E.map(e=>e[2]);for(let i=0;i<N;i++){let x=m[i];for(let e=0;e<E.length;e++){let[a,b,c]=E[e];if(((x>>a)^(x>>b))&1){diag[i]-=c;adj[i*E.length+e]=ix[x^(1<<a)^(1<<b)]}else diag[i]+=c}}
+ // product dimer initial all antiparallel, signs from down on even.
+ let v=Float64Array.from(m,x=>{let s=1;for(let i=0;i<n;i+=2){if(((x>>i)^(x>>(i+1)))&1)s*=x>>i&1?-1:1;else return 0}return s}),W=new Float64Array(N),shift=E.reduce((s,e)=>s+e[2],0)*1.2;for(let it=0;it<iter;it++){let max=0;for(let i=0;i<N;i++){let z=(shift-diag[i])*v[i];for(let e=0;e<E.length;e++){let k=adj[i*E.length+e];if(k>=0)z-=2*weights[e]*v[k]}W[i]=z;max=Math.max(max,Math.abs(z))}for(let i=0;i<N;i++)W[i]/=max;[v,W]=[W,v]}
+ let norm=0,H=0;for(let i=0;i<N;i++){norm+=v[i]*v[i];let z=diag[i]*v[i];for(let e=0;e<E.length;e++){let k=adj[i*E.length+e];if(k>=0)z+=2*weights[e]*v[k]}H+=v[i]*z}return {n,j,q:Array.from(v,x=>Math.round(x*1e10)),site:H/norm/(40*n)}
+}

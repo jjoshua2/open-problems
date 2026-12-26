@@ -1,0 +1,3198 @@
+[
+  {
+    "id": "HEG3D/sc_54_P_27_27_20",
+    "geom": {
+      "fineCells": 27,
+      "sites": 54,
+      "periods": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ],
+      "primitiveUnits": "a/2"
+    },
+    "caps": [
+      {
+        "h": 1,
+        "qcap18": "78711555893703281/200000000000000000",
+        "kinetic18": "393684871388224393/1000000000000000000"
+      },
+      {
+        "h": 2,
+        "qcap18": "158872933698744847/1000000000000000000",
+        "kinetic18": "79436467624257459/500000000000000000"
+      },
+      {
+        "h": 3,
+        "qcap18": "92779718262285921/1000000000000000000",
+        "kinetic18": "181210387255769/1953125000000000"
+      },
+      {
+        "h": 4,
+        "qcap18": "66273737863290883/1000000000000000000",
+        "kinetic18": "33136868960329663/500000000000000000"
+      }
+    ],
+    "events": [
+      {
+        "delta": ".05",
+        "epsilon": "0",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "60527201175814961/62500000000000000",
+            "clipped": false,
+            "mark": "101596310167/250000000000",
+            "kineticOnly": "157718948273/1000000000000",
+            "bound": "157692463901/1000000000000"
+          },
+          {
+            "h": 2,
+            "q0": "2742894427805251/3125000000000000",
+            "clipped": false,
+            "mark": "90502556857/500000000000",
+            "kineticOnly": "4423879179/62500000000",
+            "bound": "17695516653/250000000000"
+          },
+          {
+            "h": 3,
+            "q0": "369662916721253217/500000000000000000",
+            "clipped": false,
+            "mark": "25098465133/200000000000",
+            "kineticOnly": "31907235853/500000000000",
+            "bound": "31907235851/500000000000"
+          },
+          {
+            "h": 4,
+            "q0": "71338547465916719/125000000000000000",
+            "clipped": false,
+            "mark": "5806269911/50000000000",
+            "kineticOnly": "79349128631/1000000000000",
+            "bound": "39674564297/500000000000"
+          }
+        ],
+        "firstMark": "101596310167/250000000000",
+        "firstConditional": "157692463901/1000000000000",
+        "bestSeparate": "31907235851/500000000000",
+        "kineticOnly": "31907235853/500000000000",
+        "joint": "63811830941/1000000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": true,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".05",
+        "epsilon": ".05",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "156604826812880949/200000000000000000",
+            "clipped": false,
+            "mark": "100522515807/200000000000",
+            "kineticOnly": "50960433407/200000000000",
+            "bound": "127371298679/500000000000"
+          },
+          {
+            "h": 2,
+            "q0": "705645219175679007/1000000000000000000",
+            "clipped": false,
+            "mark": "56286406179/250000000000",
+            "kineticOnly": "110822535103/1000000000000",
+            "bound": "22164506919/200000000000"
+          },
+          {
+            "h": 3,
+            "q0": "294028354502901429/500000000000000000",
+            "clipped": false,
+            "mark": "157773420219/1000000000000",
+            "kineticOnly": "98845565721/1000000000000",
+            "bound": "49422782857/500000000000"
+          },
+          {
+            "h": 4,
+            "q0": "445796331493359451/1000000000000000000",
+            "clipped": false,
+            "mark": "148663712959/1000000000000",
+            "kineticOnly": "56861241729/500000000000",
+            "bound": "56861241697/500000000000"
+          }
+        ],
+        "firstMark": "100522515807/200000000000",
+        "firstConditional": "127371298679/500000000000",
+        "bestSeparate": "49422782857/500000000000",
+        "kineticOnly": "98845565721/1000000000000",
+        "joint": "19767979583/200000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": true,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".05",
+        "epsilon": ".1",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "154324034008099967/250000000000000000",
+            "clipped": false,
+            "mark": "127510203449/200000000000",
+            "kineticOnly": "10757559019/25000000000",
+            "bound": "430159991393/1000000000000"
+          },
+          {
+            "h": 2,
+            "q0": "138080389228606721/250000000000000000",
+            "clipped": false,
+            "mark": "287645723239/1000000000000",
+            "kineticOnly": "45076933967/250000000000",
+            "bound": "11269233423/62500000000"
+          },
+          {
+            "h": 3,
+            "q0": "227041309798474813/500000000000000000",
+            "clipped": false,
+            "mark": "204323429831/1000000000000",
+            "kineticOnly": "37295998017/250000000000",
+            "bound": "74591996027/500000000000"
+          },
+          {
+            "h": 4,
+            "q0": "656820995109327/1953125000000000",
+            "clipped": false,
+            "mark": "197071797687/1000000000000",
+            "kineticOnly": "164425950421/1000000000000",
+            "bound": "20553243789/125000000000"
+          }
+        ],
+        "firstMark": "127510203449/200000000000",
+        "firstConditional": "430159991393/1000000000000",
+        "bestSeparate": "74591996027/500000000000",
+        "kineticOnly": "37295998017/250000000000",
+        "joint": "14917275341/100000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": true,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".1",
+        "epsilon": "0",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "2742894427805251/3125000000000000",
+            "clipped": false,
+            "mark": "28023956381/62500000000",
+            "kineticOnly": "197003591221/1000000000000",
+            "bound": "196965011511/1000000000000"
+          },
+          {
+            "h": 2,
+            "q0": "71338547465916719/125000000000000000",
+            "clipped": false,
+            "mark": "278378484253/1000000000000",
+            "kineticOnly": "169574098591/1000000000000",
+            "bound": "169574097597/1000000000000"
+          },
+          {
+            "h": 3,
+            "q0": "57276854552950331/250000000000000000",
+            "clipped": false,
+            "mark": "404961650681/1000000000000",
+            "kineticOnly": "72833796313/200000000000",
+            "bound": "364168981519/1000000000000"
+          },
+          {
+            "h": 4,
+            "q0": "19998699854659291/1000000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "28023956381/62500000000",
+        "firstConditional": "196965011511/1000000000000",
+        "bestSeparate": "169574097597/1000000000000",
+        "kineticOnly": "169574098591/1000000000000",
+        "joint": "84774770853/500000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": true,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".1",
+        "epsilon": ".05",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "705645219175679007/1000000000000000000",
+            "clipped": false,
+            "mark": "69715943787/125000000000",
+            "kineticOnly": "160687550711/500000000000",
+            "bound": "321287169411/1000000000000"
+          },
+          {
+            "h": 2,
+            "q0": "445796331493359451/1000000000000000000",
+            "clipped": false,
+            "mark": "17819004159/50000000000",
+            "kineticOnly": "129849239327/500000000000",
+            "bound": "32462309589/125000000000"
+          },
+          {
+            "h": 3,
+            "q0": "20474692072759309/125000000000000000",
+            "clipped": false,
+            "mark": "113285853009/200000000000",
+            "kineticOnly": "536776135281/1000000000000",
+            "bound": "536776135209/1000000000000"
+          },
+          {
+            "h": 4,
+            "q0": "7114234470636597/1000000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "69715943787/125000000000",
+        "firstConditional": "321287169411/1000000000000",
+        "bestSeparate": "32462309589/125000000000",
+        "kineticOnly": "129849239327/500000000000",
+        "joint": "259649077081/1000000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": true,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".1",
+        "epsilon": ".1",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "138080389228606721/250000000000000000",
+            "clipped": false,
+            "mark": "712551908471/1000000000000",
+            "kineticOnly": "67923756851/125000000000",
+            "bound": "271591619623/500000000000"
+          },
+          {
+            "h": 2,
+            "q0": "656820995109327/1953125000000000",
+            "clipped": false,
+            "mark": "118106265231/250000000000",
+            "kineticOnly": "393362695507/1000000000000",
+            "bound": "78672538401/200000000000"
+          },
+          {
+            "h": 3,
+            "q0": "27354927178064189/250000000000000000",
+            "clipped": false,
+            "mark": "52995319213/62500000000",
+            "kineticOnly": "209385693797/250000000000",
+            "bound": "209385693767/250000000000"
+          },
+          {
+            "h": 4,
+            "q0": "371965090216937/500000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "712551908471/1000000000000",
+        "firstConditional": "271591619623/500000000000",
+        "bestSeparate": "78672538401/200000000000",
+        "kineticOnly": "393362695507/1000000000000",
+        "joint": "393270286183/1000000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": true,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".15",
+        "epsilon": "0",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "369662916721253217/500000000000000000",
+            "clipped": false,
+            "mark": "266159899781/500000000000",
+            "kineticOnly": "72435079977/250000000000",
+            "bound": "18104149119/62500000000"
+          },
+          {
+            "h": 2,
+            "q0": "57276854552950331/250000000000000000",
+            "clipped": false,
+            "mark": "21670093517/31250000000",
+            "kineticOnly": "647584826131/1000000000000",
+            "bound": "647584819463/1000000000000"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "266159899781/500000000000",
+        "firstConditional": "18104149119/62500000000",
+        "bestSeparate": "18104149119/62500000000",
+        "kineticOnly": "72435079977/250000000000",
+        "joint": "289666384479/1000000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": false,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".15",
+        "epsilon": ".05",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "294028354502901429/500000000000000000",
+            "clipped": false,
+            "mark": "66925140627/100000000000",
+            "kineticOnly": "5962977437/12500000000",
+            "bound": "95373999071/200000000000"
+          },
+          {
+            "h": 2,
+            "q0": "20474692072759309/125000000000000000",
+            "clipped": false,
+            "mark": "969934817177/1000000000000",
+            "kineticOnly": "241360361377/250000000000",
+            "bound": "193088286949/200000000000"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "66925140627/100000000000",
+        "firstConditional": "95373999071/200000000000",
+        "bestSeparate": "95373999071/200000000000",
+        "kineticOnly": "5962977437/12500000000",
+        "joint": "476869992441/1000000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": false,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".15",
+        "epsilon": ".1",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "227041309798474813/500000000000000000",
+            "clipped": false,
+            "mark": "866709630547/1000000000000",
+            "kineticOnly": "78836743079/100000000000",
+            "bound": "2462508791/3125000000"
+          },
+          {
+            "h": 2,
+            "q0": "27354927178064189/250000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "866709630547/1000000000000",
+        "firstConditional": "2462508791/3125000000",
+        "bestSeparate": "2462508791/3125000000",
+        "kineticOnly": "78836743079/100000000000",
+        "joint": "98500350957/125000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": false,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".2",
+        "epsilon": "0",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "71338547465916719/125000000000000000",
+            "clipped": false,
+            "mark": "68959523541/100000000000",
+            "kineticOnly": "126971835379/250000000000",
+            "bound": "507701440401/1000000000000"
+          },
+          {
+            "h": 2,
+            "q0": "19998699854659291/1000000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "68959523541/100000000000",
+        "firstConditional": "507701440401/1000000000000",
+        "bestSeparate": "507701440401/1000000000000",
+        "kineticOnly": "126971835379/250000000000",
+        "joint": "126925359999/250000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": false,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".2",
+        "epsilon": ".05",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "445796331493359451/1000000000000000000",
+            "clipped": false,
+            "mark": "176563938133/200000000000",
+            "kineticOnly": "814010650789/1000000000000",
+            "bound": "406814244479/500000000000"
+          },
+          {
+            "h": 2,
+            "q0": "7114234470636597/1000000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "176563938133/200000000000",
+        "firstConditional": "406814244479/500000000000",
+        "bestSeparate": "406814244479/500000000000",
+        "kineticOnly": "814010650789/1000000000000",
+        "joint": "813628488579/1000000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": false,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".2",
+        "epsilon": ".1",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "656820995109327/1953125000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 2,
+            "q0": "371965090216937/500000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "1/1",
+        "firstConditional": "1/1",
+        "bestSeparate": "1/1",
+        "kineticOnly": "1/1",
+        "joint": "1/1",
+        "strict": false,
+        "firstStrict": false,
+        "firstMarkStrict": false,
+        "conditionalGain": false,
+        "harmonicGain": false,
+        "jointGain": false,
+        "rescue": false
+      },
+      {
+        "delta": ".3",
+        "epsilon": "0",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "57276854552950331/250000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 2,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": true,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": true,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "1/1",
+        "firstConditional": "1/1",
+        "bestSeparate": "1/1",
+        "kineticOnly": "1/1",
+        "joint": "1/1",
+        "strict": false,
+        "firstStrict": false,
+        "firstMarkStrict": false,
+        "conditionalGain": false,
+        "harmonicGain": false,
+        "jointGain": false,
+        "rescue": false
+      },
+      {
+        "delta": ".3",
+        "epsilon": ".05",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "20474692072759309/125000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 2,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": true,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": true,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "1/1",
+        "firstConditional": "1/1",
+        "bestSeparate": "1/1",
+        "kineticOnly": "1/1",
+        "joint": "1/1",
+        "strict": false,
+        "firstStrict": false,
+        "firstMarkStrict": false,
+        "conditionalGain": false,
+        "harmonicGain": false,
+        "jointGain": false,
+        "rescue": false
+      },
+      {
+        "delta": ".3",
+        "epsilon": ".1",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "27354927178064189/250000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 2,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": true,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": true,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "1/1",
+        "firstConditional": "1/1",
+        "bestSeparate": "1/1",
+        "kineticOnly": "1/1",
+        "joint": "1/1",
+        "strict": false,
+        "firstStrict": false,
+        "firstMarkStrict": false,
+        "conditionalGain": false,
+        "harmonicGain": false,
+        "jointGain": false,
+        "rescue": false
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/sc_54_P_27_27_100",
+    "geom": {
+      "fineCells": 27,
+      "sites": 54,
+      "periods": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ],
+      "primitiveUnits": "a/2"
+    },
+    "caps": [
+      {
+        "h": 1,
+        "qcap18": "132707078846282527/250000000000000000",
+        "kinetic18": "531340572877148977/1000000000000000000"
+      },
+      {
+        "h": 2,
+        "qcap18": "118515975227370627/500000000000000000",
+        "kinetic18": "118515979953473213/500000000000000000"
+      },
+      {
+        "h": 3,
+        "qcap18": "67954762669101577/500000000000000000",
+        "kinetic18": "33977381355173993/250000000000000000"
+      },
+      {
+        "h": 4,
+        "qcap18": "745690900065783/8000000000000000",
+        "kinetic18": "23302840718538641/250000000000000000"
+      }
+    ],
+    "events": [
+      {
+        "delta": ".05",
+        "epsilon": "0",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "60527201175814961/62500000000000000",
+            "clipped": false,
+            "mark": "274064958127/500000000000",
+            "kineticOnly": "244909899861/1000000000000",
+            "bound": "244739242207/1000000000000"
+          },
+          {
+            "h": 2,
+            "q0": "2742894427805251/3125000000000000",
+            "clipped": false,
+            "mark": "67513065547/250000000000",
+            "kineticOnly": "106010916759/1000000000000",
+            "bound": "106010914949/1000000000000"
+          },
+          {
+            "h": 3,
+            "q0": "369662916721253217/500000000000000000",
+            "clipped": false,
+            "mark": "9191449777/50000000000",
+            "kineticOnly": "10907957419/125000000000",
+            "bound": "8726365933/100000000000"
+          },
+          {
+            "h": 4,
+            "q0": "71338547465916719/125000000000000000",
+            "clipped": false,
+            "mark": "163325729601/1000000000000",
+            "kineticOnly": "52234122287/500000000000",
+            "bound": "52234122177/500000000000"
+          }
+        ],
+        "firstMark": "274064958127/500000000000",
+        "firstConditional": "244739242207/1000000000000",
+        "bestSeparate": "8726365933/100000000000",
+        "kineticOnly": "10907957419/125000000000",
+        "joint": "21811450717/250000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": true,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".05",
+        "epsilon": ".05",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "156604826812880949/200000000000000000",
+            "clipped": false,
+            "mark": "338960379567/500000000000",
+            "kineticOnly": "205313418289/500000000000",
+            "bound": "410197900503/1000000000000"
+          },
+          {
+            "h": 2,
+            "q0": "705645219175679007/1000000000000000000",
+            "clipped": false,
+            "mark": "335908107947/1000000000000",
+            "kineticOnly": "83932378709/500000000000",
+            "bound": "83932376823/500000000000"
+          },
+          {
+            "h": 3,
+            "q0": "294028354502901429/500000000000000000",
+            "clipped": false,
+            "mark": "9244654351/40000000000",
+            "kineticOnly": "137997120959/1000000000000",
+            "bound": "137997120913/1000000000000"
+          },
+          {
+            "h": 4,
+            "q0": "445796331493359451/1000000000000000000",
+            "clipped": false,
+            "mark": "41817913663/200000000000",
+            "kineticOnly": "9620450629/62500000000",
+            "bound": "30785441931/200000000000"
+          }
+        ],
+        "firstMark": "338960379567/500000000000",
+        "firstConditional": "410197900503/1000000000000",
+        "bestSeparate": "137997120913/1000000000000",
+        "kineticOnly": "137997120959/1000000000000",
+        "joint": "137959627677/1000000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": true,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".05",
+        "epsilon": ".1",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "154324034008099967/250000000000000000",
+            "clipped": false,
+            "mark": "859924895687/1000000000000",
+            "kineticOnly": "360647042677/500000000000",
+            "bound": "360070536503/500000000000"
+          },
+          {
+            "h": 2,
+            "q0": "138080389228606721/250000000000000000",
+            "clipped": false,
+            "mark": "214577855497/500000000000",
+            "kineticOnly": "17312524639/62500000000",
+            "bound": "5540007719/20000000000"
+          },
+          {
+            "h": 3,
+            "q0": "227041309798474813/500000000000000000",
+            "clipped": false,
+            "mark": "299305719869/1000000000000",
+            "kineticOnly": "214901007533/1000000000000",
+            "bound": "214901007439/1000000000000"
+          },
+          {
+            "h": 4,
+            "q0": "656820995109327/1953125000000000",
+            "clipped": false,
+            "mark": "277173604003/1000000000000",
+            "kineticOnly": "56761861351/250000000000",
+            "bound": "227047444693/1000000000000"
+          }
+        ],
+        "firstMark": "859924895687/1000000000000",
+        "firstConditional": "360070536503/500000000000",
+        "bestSeparate": "214901007439/1000000000000",
+        "kineticOnly": "214901007533/1000000000000",
+        "joint": "21482333331/100000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": true,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".1",
+        "epsilon": "0",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "2742894427805251/3125000000000000",
+            "clipped": false,
+            "mark": "604776643521/1000000000000",
+            "kineticOnly": "38887832961/125000000000",
+            "bound": "310841229121/1000000000000"
+          },
+          {
+            "h": 2,
+            "q0": "71338547465916719/125000000000000000",
+            "clipped": false,
+            "mark": "415329367633/1000000000000",
+            "kineticOnly": "129745881189/500000000000",
+            "bound": "129745877457/500000000000"
+          },
+          {
+            "h": 3,
+            "q0": "57276854552950331/250000000000000000",
+            "clipped": false,
+            "mark": "296606557743/500000000000",
+            "kineticOnly": "108898741679/200000000000",
+            "bound": "17015428377/31250000000"
+          },
+          {
+            "h": 4,
+            "q0": "19998699854659291/1000000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "604776643521/1000000000000",
+        "firstConditional": "310841229121/1000000000000",
+        "bestSeparate": "129745877457/500000000000",
+        "kineticOnly": "129745881189/500000000000",
+        "joint": "259307384257/1000000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": true,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".1",
+        "epsilon": ".05",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "705645219175679007/1000000000000000000",
+            "clipped": false,
+            "mark": "47016218363/62500000000",
+            "kineticOnly": "52749429079/100000000000",
+            "bound": "526825475919/1000000000000"
+          },
+          {
+            "h": 2,
+            "q0": "445796331493359451/1000000000000000000",
+            "clipped": false,
+            "mark": "132926144581/250000000000",
+            "kineticOnly": "101767452383/250000000000",
+            "bound": "407069794543/1000000000000"
+          },
+          {
+            "h": 3,
+            "q0": "20474692072759309/125000000000000000",
+            "clipped": false,
+            "mark": "25929405017/31250000000",
+            "kineticOnly": "404687233093/500000000000",
+            "bound": "809374465653/1000000000000"
+          },
+          {
+            "h": 4,
+            "q0": "7114234470636597/1000000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "47016218363/62500000000",
+        "firstConditional": "526825475919/1000000000000",
+        "bestSeparate": "407069794543/1000000000000",
+        "kineticOnly": "101767452383/250000000000",
+        "joint": "203344425271/500000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": true,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".1",
+        "epsilon": ".1",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "138080389228606721/250000000000000000",
+            "clipped": false,
+            "mark": "961085637053/1000000000000",
+            "kineticOnly": "115272859567/125000000000",
+            "bound": "920445154901/1000000000000"
+          },
+          {
+            "h": 2,
+            "q0": "656820995109327/1953125000000000",
+            "clipped": false,
+            "mark": "28193558469/40000000000",
+            "kineticOnly": "626370506403/1000000000000",
+            "bound": "313185239429/500000000000"
+          },
+          {
+            "h": 3,
+            "q0": "27354927178064189/250000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "371965090216937/500000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "961085637053/1000000000000",
+        "firstConditional": "920445154901/1000000000000",
+        "bestSeparate": "313185239429/500000000000",
+        "kineticOnly": "626370506403/1000000000000",
+        "joint": "625644236209/1000000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": true,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".15",
+        "epsilon": "0",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "369662916721253217/500000000000000000",
+            "clipped": false,
+            "mark": "358994837847/500000000000",
+            "kineticOnly": "117931248703/250000000000",
+            "bound": "471176124179/1000000000000"
+          },
+          {
+            "h": 2,
+            "q0": "57276854552950331/250000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "358994837847/500000000000",
+        "firstConditional": "471176124179/1000000000000",
+        "bestSeparate": "471176124179/1000000000000",
+        "kineticOnly": "117931248703/250000000000",
+        "joint": "235588056803/500000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": false,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".15",
+        "epsilon": ".05",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "294028354502901429/500000000000000000",
+            "clipped": false,
+            "mark": "451341092837/500000000000",
+            "kineticOnly": "80458675249/100000000000",
+            "bound": "401599627939/500000000000"
+          },
+          {
+            "h": 2,
+            "q0": "20474692072759309/125000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "451341092837/500000000000",
+        "firstConditional": "401599627939/500000000000",
+        "bestSeparate": "401599627939/500000000000",
+        "kineticOnly": "80458675249/100000000000",
+        "joint": "803199231871/1000000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": false,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".15",
+        "epsilon": ".1",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "227041309798474813/500000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 2,
+            "q0": "27354927178064189/250000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "1/1",
+        "firstConditional": "1/1",
+        "bestSeparate": "1/1",
+        "kineticOnly": "1/1",
+        "joint": "1/1",
+        "strict": false,
+        "firstStrict": false,
+        "firstMarkStrict": false,
+        "conditionalGain": false,
+        "harmonicGain": false,
+        "jointGain": false,
+        "rescue": false
+      },
+      {
+        "delta": ".2",
+        "epsilon": "0",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "71338547465916719/125000000000000000",
+            "clipped": false,
+            "mark": "930121817449/1000000000000",
+            "kineticOnly": "429698090287/500000000000",
+            "bound": "857847808603/1000000000000"
+          },
+          {
+            "h": 2,
+            "q0": "19998699854659291/1000000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "930121817449/1000000000000",
+        "firstConditional": "857847808603/1000000000000",
+        "bestSeparate": "857847808603/1000000000000",
+        "kineticOnly": "429698090287/500000000000",
+        "joint": "857847805233/1000000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": false,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".2",
+        "epsilon": ".05",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "445796331493359451/1000000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 2,
+            "q0": "7114234470636597/1000000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "1/1",
+        "firstConditional": "1/1",
+        "bestSeparate": "1/1",
+        "kineticOnly": "1/1",
+        "joint": "1/1",
+        "strict": false,
+        "firstStrict": false,
+        "firstMarkStrict": false,
+        "conditionalGain": false,
+        "harmonicGain": false,
+        "jointGain": false,
+        "rescue": false
+      },
+      {
+        "delta": ".2",
+        "epsilon": ".1",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "656820995109327/1953125000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 2,
+            "q0": "371965090216937/500000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "1/1",
+        "firstConditional": "1/1",
+        "bestSeparate": "1/1",
+        "kineticOnly": "1/1",
+        "joint": "1/1",
+        "strict": false,
+        "firstStrict": false,
+        "firstMarkStrict": false,
+        "conditionalGain": false,
+        "harmonicGain": false,
+        "jointGain": false,
+        "rescue": false
+      },
+      {
+        "delta": ".3",
+        "epsilon": "0",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "57276854552950331/250000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 2,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": true,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": true,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "1/1",
+        "firstConditional": "1/1",
+        "bestSeparate": "1/1",
+        "kineticOnly": "1/1",
+        "joint": "1/1",
+        "strict": false,
+        "firstStrict": false,
+        "firstMarkStrict": false,
+        "conditionalGain": false,
+        "harmonicGain": false,
+        "jointGain": false,
+        "rescue": false
+      },
+      {
+        "delta": ".3",
+        "epsilon": ".05",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "20474692072759309/125000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 2,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": true,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": true,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "1/1",
+        "firstConditional": "1/1",
+        "bestSeparate": "1/1",
+        "kineticOnly": "1/1",
+        "joint": "1/1",
+        "strict": false,
+        "firstStrict": false,
+        "firstMarkStrict": false,
+        "conditionalGain": false,
+        "harmonicGain": false,
+        "jointGain": false,
+        "rescue": false
+      },
+      {
+        "delta": ".3",
+        "epsilon": ".1",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "27354927178064189/250000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 2,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": true,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": true,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "1/1",
+        "firstConditional": "1/1",
+        "bestSeparate": "1/1",
+        "kineticOnly": "1/1",
+        "joint": "1/1",
+        "strict": false,
+        "firstStrict": false,
+        "firstMarkStrict": false,
+        "conditionalGain": false,
+        "harmonicGain": false,
+        "jointGain": false,
+        "rescue": false
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/bcc_27_P_27_0_30",
+    "geom": {
+      "fineCells": 27,
+      "sites": 27,
+      "periods": [
+        [
+          -3,
+          3,
+          3
+        ],
+        [
+          3,
+          -3,
+          3
+        ],
+        [
+          3,
+          3,
+          -3
+        ]
+      ],
+      "primitiveUnits": "a/2"
+    },
+    "caps": [
+      {
+        "h": 1,
+        "qcap18": "218791513528934119/500000000000000000",
+        "kinetic18": "437772690417382053/1000000000000000000"
+      },
+      {
+        "h": 2,
+        "qcap18": "197968756785156321/1000000000000000000",
+        "kinetic18": "4949218989030413/25000000000000000"
+      },
+      {
+        "h": 3,
+        "qcap18": "31639021239473457/250000000000000000",
+        "kinetic18": "63278042491914981/500000000000000000"
+      },
+      {
+        "h": 4,
+        "qcap18": "48363476670382163/500000000000000000",
+        "kinetic18": "1934539069420837/20000000000000000"
+      }
+    ],
+    "events": [
+      {
+        "delta": ".05",
+        "epsilon": "0",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "60527201175814961/62500000000000000",
+            "clipped": false,
+            "mark": "11296135729/25000000000",
+            "kineticOnly": "189977542121/1000000000000",
+            "bound": "94965553751/500000000000"
+          },
+          {
+            "h": 2,
+            "q0": "2742894427805251/3125000000000000",
+            "clipped": false,
+            "mark": "11277363771/50000000000",
+            "kineticOnly": "49918073683/500000000000",
+            "bound": "49918073417/500000000000"
+          },
+          {
+            "h": 3,
+            "q0": "369662916721253217/500000000000000000",
+            "clipped": false,
+            "mark": "34235537089/200000000000",
+            "kineticOnly": "100873820863/1000000000000",
+            "bound": "20174764171/200000000000"
+          },
+          {
+            "h": 4,
+            "q0": "71338547465916719/125000000000000000",
+            "clipped": false,
+            "mark": "33897155457/200000000000",
+            "kineticOnly": "25482589503/200000000000",
+            "bound": "15926618427/125000000000"
+          }
+        ],
+        "firstMark": "11296135729/25000000000",
+        "firstConditional": "94965553751/500000000000",
+        "bestSeparate": "49918073417/500000000000",
+        "kineticOnly": "49918073683/500000000000",
+        "joint": "49913355501/500000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": true,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".05",
+        "epsilon": ".05",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "156604826812880949/200000000000000000",
+            "clipped": false,
+            "mark": "279418607947/500000000000",
+            "kineticOnly": "77115466687/250000000000",
+            "bound": "154177416101/500000000000"
+          },
+          {
+            "h": 2,
+            "q0": "705645219175679007/1000000000000000000",
+            "clipped": false,
+            "mark": "140274993301/500000000000",
+            "kineticOnly": "156135884739/1000000000000",
+            "bound": "156135883659/1000000000000"
+          },
+          {
+            "h": 3,
+            "q0": "294028354502901429/500000000000000000",
+            "clipped": false,
+            "mark": "215210681249/1000000000000",
+            "kineticOnly": "75184256461/500000000000",
+            "bound": "18796064113/125000000000"
+          },
+          {
+            "h": 4,
+            "q0": "445796331493359451/1000000000000000000",
+            "clipped": false,
+            "mark": "216975660201/1000000000000",
+            "kineticOnly": "44525292837/250000000000",
+            "bound": "8905058559/50000000000"
+          }
+        ],
+        "firstMark": "279418607947/500000000000",
+        "firstConditional": "154177416101/500000000000",
+        "bestSeparate": "18796064113/125000000000",
+        "kineticOnly": "75184256461/500000000000",
+        "joint": "75177210167/500000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": true,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".05",
+        "epsilon": ".1",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "154324034008099967/250000000000000000",
+            "clipped": false,
+            "mark": "354435255233/500000000000",
+            "kineticOnly": "521265585537/1000000000000",
+            "bound": "65125738357/125000000000"
+          },
+          {
+            "h": 2,
+            "q0": "138080389228606721/250000000000000000",
+            "clipped": false,
+            "mark": "358430255541/1000000000000",
+            "kineticOnly": "124104649383/500000000000",
+            "bound": "248209296401/1000000000000"
+          },
+          {
+            "h": 3,
+            "q0": "227041309798474813/500000000000000000",
+            "clipped": false,
+            "mark": "69676794209/250000000000",
+            "kineticOnly": "55013539503/250000000000",
+            "bound": "11002707899/50000000000"
+          },
+          {
+            "h": 4,
+            "q0": "656820995109327/1953125000000000",
+            "clipped": false,
+            "mark": "287627576083/1000000000000",
+            "kineticOnly": "31595080539/125000000000",
+            "bound": "63190161009/250000000000"
+          }
+        ],
+        "firstMark": "354435255233/500000000000",
+        "firstConditional": "65125738357/125000000000",
+        "bestSeparate": "11002707899/50000000000",
+        "kineticOnly": "55013539503/250000000000",
+        "joint": "220027486307/1000000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": true,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".1",
+        "epsilon": "0",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "2742894427805251/3125000000000000",
+            "clipped": false,
+            "mark": "498541593761/1000000000000",
+            "kineticOnly": "59478539177/250000000000",
+            "bound": "237845703423/1000000000000"
+          },
+          {
+            "h": 2,
+            "q0": "71338547465916719/125000000000000000",
+            "clipped": false,
+            "mark": "43360314089/125000000000",
+            "kineticOnly": "46906565171/200000000000",
+            "bound": "46906564741/200000000000"
+          },
+          {
+            "h": 3,
+            "q0": "57276854552950331/250000000000000000",
+            "clipped": false,
+            "mark": "552387547927/1000000000000",
+            "kineticOnly": "516666663987/1000000000000",
+            "bound": "103333332777/200000000000"
+          },
+          {
+            "h": 4,
+            "q0": "19998699854659291/1000000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "498541593761/1000000000000",
+        "firstConditional": "237845703423/1000000000000",
+        "bestSeparate": "46906564741/200000000000",
+        "kineticOnly": "46906565171/200000000000",
+        "joint": "23447967959/100000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": true,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".1",
+        "epsilon": ".05",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "705645219175679007/1000000000000000000",
+            "clipped": false,
+            "mark": "620117610333/1000000000000",
+            "kineticOnly": "77908240481/200000000000",
+            "bound": "4867272021/12500000000"
+          },
+          {
+            "h": 2,
+            "q0": "445796331493359451/1000000000000000000",
+            "clipped": false,
+            "mark": "55509865941/125000000000",
+            "kineticOnly": "349175013013/1000000000000",
+            "bound": "43646876121/125000000000"
+          },
+          {
+            "h": 3,
+            "q0": "20474692072759309/125000000000000000",
+            "clipped": false,
+            "mark": "772637291127/1000000000000",
+            "kineticOnly": "754570011323/1000000000000",
+            "bound": "754570011163/1000000000000"
+          },
+          {
+            "h": 4,
+            "q0": "7114234470636597/1000000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "620117610333/1000000000000",
+        "firstConditional": "4867272021/12500000000",
+        "bestSeparate": "43646876121/125000000000",
+        "kineticOnly": "349175013013/1000000000000",
+        "joint": "349072112057/1000000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": true,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".1",
+        "epsilon": ".1",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "138080389228606721/250000000000000000",
+            "clipped": false,
+            "mark": "792261358587/1000000000000",
+            "kineticOnly": "328054140453/500000000000",
+            "bound": "40983253921/62500000000"
+          },
+          {
+            "h": 2,
+            "q0": "656820995109327/1953125000000000",
+            "clipped": false,
+            "mark": "588680524793/1000000000000",
+            "kineticOnly": "518813192511/1000000000000",
+            "bound": "259406592699/500000000000"
+          },
+          {
+            "h": 3,
+            "q0": "27354927178064189/250000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "371965090216937/500000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "792261358587/1000000000000",
+        "firstConditional": "40983253921/62500000000",
+        "bestSeparate": "259406592699/500000000000",
+        "kineticOnly": "518813192511/1000000000000",
+        "joint": "103725103637/200000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": true,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".15",
+        "epsilon": "0",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "369662916721253217/500000000000000000",
+            "clipped": false,
+            "mark": "295933813797/500000000000",
+            "kineticOnly": "175525219527/500000000000",
+            "bound": "87729219087/250000000000"
+          },
+          {
+            "h": 2,
+            "q0": "57276854552950331/250000000000000000",
+            "clipped": false,
+            "mark": "864087065929/1000000000000",
+            "kineticOnly": "210272666203/250000000000",
+            "bound": "841090651533/1000000000000"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "295933813797/500000000000",
+        "firstConditional": "87729219087/250000000000",
+        "bestSeparate": "87729219087/250000000000",
+        "kineticOnly": "175525219527/500000000000",
+        "joint": "350916873773/1000000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": false,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".15",
+        "epsilon": ".05",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "294028354502901429/500000000000000000",
+            "clipped": false,
+            "mark": "372058527993/500000000000",
+            "kineticOnly": "28863436901/50000000000",
+            "bound": "288480996383/500000000000"
+          },
+          {
+            "h": 2,
+            "q0": "20474692072759309/125000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "372058527993/500000000000",
+        "firstConditional": "288480996383/500000000000",
+        "bestSeparate": "288480996383/500000000000",
+        "kineticOnly": "28863436901/50000000000",
+        "joint": "144240496863/250000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": false,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".15",
+        "epsilon": ".1",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "227041309798474813/500000000000000000",
+            "clipped": false,
+            "mark": "192732779531/200000000000",
+            "kineticOnly": "940472945951/1000000000000",
+            "bound": "469908731291/500000000000"
+          },
+          {
+            "h": 2,
+            "q0": "27354927178064189/250000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "192732779531/200000000000",
+        "firstConditional": "469908731291/500000000000",
+        "bestSeparate": "469908731291/500000000000",
+        "kineticOnly": "940472945951/1000000000000",
+        "joint": "939817452761/1000000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": false,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".2",
+        "epsilon": "0",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "71338547465916719/125000000000000000",
+            "clipped": false,
+            "mark": "95842080343/125000000000",
+            "kineticOnly": "307014047599/500000000000",
+            "bound": "306844678763/500000000000"
+          },
+          {
+            "h": 2,
+            "q0": "19998699854659291/1000000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "95842080343/125000000000",
+        "firstConditional": "306844678763/500000000000",
+        "bestSeparate": "306844678763/500000000000",
+        "kineticOnly": "307014047599/500000000000",
+        "joint": "613689356787/1000000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": false,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".2",
+        "epsilon": ".05",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "445796331493359451/1000000000000000000",
+            "clipped": false,
+            "mark": "30674253307/31250000000",
+            "kineticOnly": "121271568429/125000000000",
+            "bound": "484743119059/500000000000"
+          },
+          {
+            "h": 2,
+            "q0": "7114234470636597/1000000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "30674253307/31250000000",
+        "firstConditional": "484743119059/500000000000",
+        "bestSeparate": "484743119059/500000000000",
+        "kineticOnly": "121271568429/125000000000",
+        "joint": "969486237437/1000000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": false,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".2",
+        "epsilon": ".1",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "656820995109327/1953125000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 2,
+            "q0": "371965090216937/500000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "1/1",
+        "firstConditional": "1/1",
+        "bestSeparate": "1/1",
+        "kineticOnly": "1/1",
+        "joint": "1/1",
+        "strict": false,
+        "firstStrict": false,
+        "firstMarkStrict": false,
+        "conditionalGain": false,
+        "harmonicGain": false,
+        "jointGain": false,
+        "rescue": false
+      },
+      {
+        "delta": ".3",
+        "epsilon": "0",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "57276854552950331/250000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 2,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": true,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": true,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "1/1",
+        "firstConditional": "1/1",
+        "bestSeparate": "1/1",
+        "kineticOnly": "1/1",
+        "joint": "1/1",
+        "strict": false,
+        "firstStrict": false,
+        "firstMarkStrict": false,
+        "conditionalGain": false,
+        "harmonicGain": false,
+        "jointGain": false,
+        "rescue": false
+      },
+      {
+        "delta": ".3",
+        "epsilon": ".05",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "20474692072759309/125000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 2,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": true,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": true,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "1/1",
+        "firstConditional": "1/1",
+        "bestSeparate": "1/1",
+        "kineticOnly": "1/1",
+        "joint": "1/1",
+        "strict": false,
+        "firstStrict": false,
+        "firstMarkStrict": false,
+        "conditionalGain": false,
+        "harmonicGain": false,
+        "jointGain": false,
+        "rescue": false
+      },
+      {
+        "delta": ".3",
+        "epsilon": ".1",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "27354927178064189/250000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 2,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": true,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": true,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "1/1",
+        "firstConditional": "1/1",
+        "bestSeparate": "1/1",
+        "kineticOnly": "1/1",
+        "joint": "1/1",
+        "strict": false,
+        "firstStrict": false,
+        "firstMarkStrict": false,
+        "conditionalGain": false,
+        "harmonicGain": false,
+        "jointGain": false,
+        "rescue": false
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/bcc_27_P_27_0_90",
+    "geom": {
+      "fineCells": 27,
+      "sites": 27,
+      "periods": [
+        [
+          -3,
+          3,
+          3
+        ],
+        [
+          3,
+          -3,
+          3
+        ],
+        [
+          3,
+          3,
+          -3
+        ]
+      ],
+      "primitiveUnits": "a/2"
+    },
+    "caps": [
+      {
+        "h": 1,
+        "qcap18": "33351624187511183/62500000000000000",
+        "kinetic18": "13352553983658729/25000000000000000"
+      },
+      {
+        "h": 2,
+        "qcap18": "253879318172837583/1000000000000000000",
+        "kinetic18": "63469831827052831/250000000000000000"
+      },
+      {
+        "h": 3,
+        "qcap18": "39567449864334549/250000000000000000",
+        "kinetic18": "158269799545007329/1000000000000000000"
+      },
+      {
+        "h": 4,
+        "qcap18": "14643998964216441/125000000000000000",
+        "kinetic18": "7321999508982243/62500000000000000"
+      }
+    ],
+    "events": [
+      {
+        "delta": ".05",
+        "epsilon": "0",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "60527201175814961/62500000000000000",
+            "clipped": false,
+            "mark": "551018774033/1000000000000",
+            "kineticOnly": "126620196643/500000000000",
+            "bound": "253078667431/1000000000000"
+          },
+          {
+            "h": 2,
+            "q0": "2742894427805251/3125000000000000",
+            "clipped": false,
+            "mark": "289246593397/1000000000000",
+            "kineticOnly": "31408257027/250000000000",
+            "bound": "125633026161/1000000000000"
+          },
+          {
+            "h": 3,
+            "q0": "369662916721253217/500000000000000000",
+            "clipped": false,
+            "mark": "42814627137/200000000000",
+            "kineticOnly": "23634888367/200000000000",
+            "bound": "7385902613/62500000000"
+          },
+          {
+            "h": 4,
+            "q0": "71338547465916719/125000000000000000",
+            "clipped": false,
+            "mark": "205274700487/1000000000000",
+            "kineticOnly": "148020478723/1000000000000",
+            "bound": "18502559801/125000000000"
+          }
+        ],
+        "firstMark": "551018774033/1000000000000",
+        "firstConditional": "253078667431/1000000000000",
+        "bestSeparate": "7385902613/62500000000",
+        "kineticOnly": "23634888367/200000000000",
+        "joint": "23630492221/200000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": true,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".05",
+        "epsilon": ".05",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "156604826812880949/200000000000000000",
+            "clipped": false,
+            "mark": "681493665119/1000000000000",
+            "kineticOnly": "105662863097/250000000000",
+            "bound": "422246682197/1000000000000"
+          },
+          {
+            "h": 2,
+            "q0": "705645219175679007/1000000000000000000",
+            "clipped": false,
+            "mark": "89945808203/250000000000",
+            "kineticOnly": "198139607109/1000000000000",
+            "bound": "12383725191/62500000000"
+          },
+          {
+            "h": 3,
+            "q0": "294028354502901429/500000000000000000",
+            "clipped": false,
+            "mark": "53828073733/200000000000",
+            "kineticOnly": "18137768253/100000000000",
+            "bound": "181377682471/1000000000000"
+          },
+          {
+            "h": 4,
+            "q0": "445796331493359451/1000000000000000000",
+            "clipped": false,
+            "mark": "262792632953/1000000000000",
+            "kineticOnly": "105261110639/500000000000",
+            "bound": "8420888829/40000000000"
+          }
+        ],
+        "firstMark": "681493665119/1000000000000",
+        "firstConditional": "422246682197/1000000000000",
+        "bestSeparate": "181377682471/1000000000000",
+        "kineticOnly": "18137768253/100000000000",
+        "joint": "90664937369/500000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": true,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".05",
+        "epsilon": ".1",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "154324034008099967/250000000000000000",
+            "clipped": false,
+            "mark": "864457034237/1000000000000",
+            "kineticOnly": "22982029903/31250000000",
+            "bound": "146870669591/200000000000"
+          },
+          {
+            "h": 2,
+            "q0": "138080389228606721/250000000000000000",
+            "clipped": false,
+            "mark": "28728658491/62500000000",
+            "kineticOnly": "321318661499/1000000000000",
+            "bound": "1606593263/5000000000"
+          },
+          {
+            "h": 3,
+            "q0": "227041309798474813/500000000000000000",
+            "clipped": false,
+            "mark": "348548463709/1000000000000",
+            "kineticOnly": "271237480717/1000000000000",
+            "bound": "67809370151/250000000000"
+          },
+          {
+            "h": 4,
+            "q0": "656820995109327/1953125000000000",
+            "clipped": false,
+            "mark": "348363535149/1000000000000",
+            "kineticOnly": "302668184557/1000000000000",
+            "bound": "30266818363/100000000000"
+          }
+        ],
+        "firstMark": "864457034237/1000000000000",
+        "firstConditional": "146870669591/200000000000",
+        "bestSeparate": "67809370151/250000000000",
+        "kineticOnly": "271237480717/1000000000000",
+        "joint": "67785991453/250000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": true,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".1",
+        "epsilon": "0",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "2742894427805251/3125000000000000",
+            "clipped": false,
+            "mark": "607964051577/1000000000000",
+            "kineticOnly": "160557103651/500000000000",
+            "bound": "32086674087/100000000000"
+          },
+          {
+            "h": 2,
+            "q0": "71338547465916719/125000000000000000",
+            "clipped": false,
+            "mark": "444849466367/1000000000000",
+            "kineticOnly": "302594538003/1000000000000",
+            "bound": "151297264973/500000000000"
+          },
+          {
+            "h": 3,
+            "q0": "57276854552950331/250000000000000000",
+            "clipped": false,
+            "mark": "690810453423/1000000000000",
+            "kineticOnly": "13092146277/20000000000",
+            "bound": "654607313477/1000000000000"
+          },
+          {
+            "h": 4,
+            "q0": "19998699854659291/1000000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "607964051577/1000000000000",
+        "firstConditional": "32086674087/100000000000",
+        "bestSeparate": "151297264973/500000000000",
+        "kineticOnly": "302594538003/1000000000000",
+        "joint": "75598876211/250000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": true,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".1",
+        "epsilon": ".05",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "705645219175679007/1000000000000000000",
+            "clipped": false,
+            "mark": "756224193829/1000000000000",
+            "kineticOnly": "541066928151/1000000000000",
+            "bound": "108087784841/200000000000"
+          },
+          {
+            "h": 2,
+            "q0": "445796331493359451/1000000000000000000",
+            "clipped": false,
+            "mark": "569496203171/1000000000000",
+            "kineticOnly": "229869702359/500000000000",
+            "bound": "114934847283/250000000000"
+          },
+          {
+            "h": 3,
+            "q0": "20474692072759309/125000000000000000",
+            "clipped": false,
+            "mark": "483126311787/500000000000",
+            "kineticOnly": "192462571077/200000000000",
+            "bound": "962312854793/1000000000000"
+          },
+          {
+            "h": 4,
+            "q0": "7114234470636597/1000000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "756224193829/1000000000000",
+        "firstConditional": "108087784841/200000000000",
+        "bestSeparate": "114934847283/250000000000",
+        "kineticOnly": "229869702359/500000000000",
+        "joint": "459343238563/1000000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": true,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".1",
+        "epsilon": ".1",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "138080389228606721/250000000000000000",
+            "clipped": false,
+            "mark": "966150932043/1000000000000",
+            "kineticOnly": "467081725997/500000000000",
+            "bound": "23314202809/25000000000"
+          },
+          {
+            "h": 2,
+            "q0": "656820995109327/1953125000000000",
+            "clipped": false,
+            "mark": "754936347953/1000000000000",
+            "kineticOnly": "346330033281/500000000000",
+            "bound": "346330019327/500000000000"
+          },
+          {
+            "h": 3,
+            "q0": "27354927178064189/250000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "371965090216937/500000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "966150932043/1000000000000",
+        "firstConditional": "23314202809/25000000000",
+        "bestSeparate": "346330019327/500000000000",
+        "kineticOnly": "346330033281/500000000000",
+        "joint": "172981036537/250000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": true,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".15",
+        "epsilon": "0",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "369662916721253217/500000000000000000",
+            "clipped": false,
+            "mark": "721773760449/1000000000000",
+            "kineticOnly": "121167635077/250000000000",
+            "bound": "242076930771/500000000000"
+          },
+          {
+            "h": 2,
+            "q0": "57276854552950331/250000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "721773760449/1000000000000",
+        "firstConditional": "242076930771/500000000000",
+        "bestSeparate": "242076930771/500000000000",
+        "kineticOnly": "121167635077/250000000000",
+        "joint": "484153851589/1000000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": false,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".15",
+        "epsilon": ".05",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "294028354502901429/500000000000000000",
+            "clipped": false,
+            "mark": "907439671767/1000000000000",
+            "kineticOnly": "204542056027/250000000000",
+            "bound": "102110628539/125000000000"
+          },
+          {
+            "h": 2,
+            "q0": "20474692072759309/125000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "907439671767/1000000000000",
+        "firstConditional": "102110628539/125000000000",
+        "bestSeparate": "102110628539/125000000000",
+        "kineticOnly": "204542056027/250000000000",
+        "joint": "816885006107/1000000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": false,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".15",
+        "epsilon": ".1",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "227041309798474813/500000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 2,
+            "q0": "27354927178064189/250000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "1/1",
+        "firstConditional": "1/1",
+        "bestSeparate": "1/1",
+        "kineticOnly": "1/1",
+        "joint": "1/1",
+        "strict": false,
+        "firstStrict": false,
+        "firstMarkStrict": false,
+        "conditionalGain": false,
+        "harmonicGain": false,
+        "jointGain": false,
+        "rescue": false
+      },
+      {
+        "delta": ".2",
+        "epsilon": "0",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "71338547465916719/125000000000000000",
+            "clipped": false,
+            "mark": "935023921071/1000000000000",
+            "kineticOnly": "872352569001/1000000000000",
+            "bound": "435462705943/500000000000"
+          },
+          {
+            "h": 2,
+            "q0": "19998699854659291/1000000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "935023921071/1000000000000",
+        "firstConditional": "435462705943/500000000000",
+        "bestSeparate": "435462705943/500000000000",
+        "kineticOnly": "872352569001/1000000000000",
+        "joint": "870925408779/1000000000000",
+        "strict": true,
+        "firstStrict": true,
+        "firstMarkStrict": true,
+        "conditionalGain": true,
+        "harmonicGain": false,
+        "jointGain": true,
+        "rescue": false
+      },
+      {
+        "delta": ".2",
+        "epsilon": ".05",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "445796331493359451/1000000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 2,
+            "q0": "7114234470636597/1000000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "1/1",
+        "firstConditional": "1/1",
+        "bestSeparate": "1/1",
+        "kineticOnly": "1/1",
+        "joint": "1/1",
+        "strict": false,
+        "firstStrict": false,
+        "firstMarkStrict": false,
+        "conditionalGain": false,
+        "harmonicGain": false,
+        "jointGain": false,
+        "rescue": false
+      },
+      {
+        "delta": ".2",
+        "epsilon": ".1",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "656820995109327/1953125000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 2,
+            "q0": "371965090216937/500000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "1/1",
+        "firstConditional": "1/1",
+        "bestSeparate": "1/1",
+        "kineticOnly": "1/1",
+        "joint": "1/1",
+        "strict": false,
+        "firstStrict": false,
+        "firstMarkStrict": false,
+        "conditionalGain": false,
+        "harmonicGain": false,
+        "jointGain": false,
+        "rescue": false
+      },
+      {
+        "delta": ".3",
+        "epsilon": "0",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "57276854552950331/250000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 2,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": true,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": true,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "1/1",
+        "firstConditional": "1/1",
+        "bestSeparate": "1/1",
+        "kineticOnly": "1/1",
+        "joint": "1/1",
+        "strict": false,
+        "firstStrict": false,
+        "firstMarkStrict": false,
+        "conditionalGain": false,
+        "harmonicGain": false,
+        "jointGain": false,
+        "rescue": false
+      },
+      {
+        "delta": ".3",
+        "epsilon": ".05",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "20474692072759309/125000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 2,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": true,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": true,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "1/1",
+        "firstConditional": "1/1",
+        "bestSeparate": "1/1",
+        "kineticOnly": "1/1",
+        "joint": "1/1",
+        "strict": false,
+        "firstStrict": false,
+        "firstMarkStrict": false,
+        "conditionalGain": false,
+        "harmonicGain": false,
+        "jointGain": false,
+        "rescue": false
+      },
+      {
+        "delta": ".3",
+        "epsilon": ".1",
+        "sep": [
+          {
+            "h": 1,
+            "q0": "27354927178064189/250000000000000000",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 2,
+            "q0": "0/1",
+            "clipped": false,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 3,
+            "q0": "0/1",
+            "clipped": true,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          },
+          {
+            "h": 4,
+            "q0": "0/1",
+            "clipped": true,
+            "mark": "1/1",
+            "kineticOnly": "1/1",
+            "bound": "1/1"
+          }
+        ],
+        "firstMark": "1/1",
+        "firstConditional": "1/1",
+        "bestSeparate": "1/1",
+        "kineticOnly": "1/1",
+        "joint": "1/1",
+        "strict": false,
+        "firstStrict": false,
+        "firstMarkStrict": false,
+        "conditionalGain": false,
+        "harmonicGain": false,
+        "jointGain": false,
+        "rescue": false
+      }
+    ]
+  }
+]

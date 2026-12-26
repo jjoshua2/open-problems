@@ -1,0 +1,185 @@
+{
+  "proof": {
+    "hashes": [
+      [
+        "verify.js",
+        true
+      ],
+      [
+        "depth.json",
+        true
+      ],
+      [
+        "rows.json",
+        true
+      ],
+      [
+        "controls.json",
+        true
+      ],
+      [
+        "source.json",
+        true
+      ],
+      [
+        "README.md",
+        true
+      ]
+    ],
+    "chunks": [
+      {
+        "offset": 0,
+        "n": 10000,
+        "sha": "479afa91d3e2271b276ac2059eaaf3a45e7f25e9",
+        "match": true
+      },
+      {
+        "offset": 10000,
+        "n": 10000,
+        "sha": "e0ba292364bd2d9d02101b4e351054f2c74e01e5",
+        "match": true
+      },
+      {
+        "offset": 20000,
+        "n": 10000,
+        "sha": "3bbdd73e80a82d55ef64fad3a07392548ee64f2d",
+        "match": true
+      },
+      {
+        "offset": 30000,
+        "n": 10000,
+        "sha": "b4b19765b77f4b5e647adb70568212e23b573084",
+        "match": true
+      },
+      {
+        "offset": 40000,
+        "n": 10000,
+        "sha": "fd68ce929f1265186acec67c586d0d87e425fb9e",
+        "match": true
+      },
+      {
+        "offset": 50000,
+        "n": 10000,
+        "sha": "17efb20827183ad7d7e9798b99d6b29c5107a589",
+        "match": true
+      },
+      {
+        "offset": 60000,
+        "n": 10000,
+        "sha": "e25f901fc2fbeb1ba657d1c7528b205a638742ad",
+        "match": true
+      },
+      {
+        "offset": 70000,
+        "n": 10000,
+        "sha": "be814e00c8ae844232745ec151d62d529fa86a61",
+        "match": true
+      },
+      {
+        "offset": 80000,
+        "n": 10000,
+        "sha": "24c888bc015353a881d82080a79664a8e8543f3d",
+        "match": true
+      },
+      {
+        "offset": 90000,
+        "n": 10000,
+        "sha": "81d80ba71b6fa0128b2359bee610ad2544635441",
+        "match": true
+      },
+      {
+        "offset": 100000,
+        "n": 10000,
+        "sha": "8378501ca5069b3f6152bad4be07b02f3aaee6cb",
+        "match": true
+      },
+      {
+        "offset": 110000,
+        "n": 10000,
+        "sha": "7c039af8b05cc2b6d2503956ac6d33e76775a206",
+        "match": true
+      },
+      {
+        "offset": 120000,
+        "n": 5970,
+        "sha": "ab2796234145bc12ab93eb1b039bc4a45ec659e4",
+        "match": true
+      }
+    ],
+    "source": [
+      {
+        "path": "data/Heisenberg/edge-centered-honeycomb-2x2_20_P.json",
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "28392b9b6f21a16f6f405d88c76b4da23dcb4e5e",
+        "match": true
+      },
+      {
+        "path": "data/Heisenberg/edge-centered-honeycomb-2x2_20_P.json",
+        "ref": "main",
+        "sha": "28392b9b6f21a16f6f405d88c76b4da23dcb4e5e",
+        "match": true
+      },
+      {
+        "path": "data/Heisenberg/edge-centered-honeycomb-4x4_80_P.json",
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "fd8eecd5fc6cb8130ea349bfce3172316e6e1223",
+        "match": true
+      },
+      {
+        "path": "data/Heisenberg/edge-centered-honeycomb-4x4_80_P.json",
+        "ref": "main",
+        "sha": "fd8eecd5fc6cb8130ea349bfce3172316e6e1223",
+        "match": true
+      },
+      {
+        "path": "data/Heisenberg/edge-centered-honeycomb-6x6_180_P.json",
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "22c781ab0ef64923bcc665586669fa66e63b7109",
+        "match": true
+      },
+      {
+        "path": "data/Heisenberg/edge-centered-honeycomb-6x6_180_P.json",
+        "ref": "main",
+        "sha": "22c781ab0ef64923bcc665586669fa66e63b7109",
+        "match": true
+      },
+      {
+        "path": "data/Heisenberg/edge-centered-honeycomb-8x8_320_P.json",
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "fa4caacebe65fc3dd3536555eaefab9d02b82e50",
+        "match": true
+      },
+      {
+        "path": "data/Heisenberg/edge-centered-honeycomb-8x8_320_P.json",
+        "ref": "main",
+        "sha": "fa4caacebe65fc3dd3536555eaefab9d02b82e50",
+        "match": true
+      }
+    ],
+    "priorHashes": [
+      [
+        "checker",
+        true
+      ],
+      [
+        "inputs",
+        true
+      ],
+      [
+        "rows",
+        true
+      ],
+      [
+        "README",
+        true
+      ]
+    ]
+  },
+  "livePrior": [
+    "## Independently verified finite edge-centered honeycomb N20/80/180/320",
+    "| Heisenberg/edge-centered-honeycomb-2x2_20_P | -13492866890761325286201674868/28920040830320115132230045705 | -215885870252181204579226797888/5784008166064023026446009141 | Exact normalized positive signed rank Mz=2 Rayleigh, full-space ground bracket via credited Lieb–Mattis S0=2 and all 125970 literal rank rows. Not unrestricted exact eigenvalue; outward raw bracket [−37.324613884677,−37.324613668222]. | He et al. ED −37.3246 raw (rounded, compatible), no nominal record. | [Exact proof and independent audit](research/certified-edge-centered-honeycomb-spin-sector/independent/INDEPENDENT_AUDIT.md) |",
+    "| Heisenberg/edge-centered-honeycomb-4x4_80_P | -814222180884562088733941987115977399959058218937635936423/2007285027905718178293336036433475831871593129151333472860 | -13027554894152993419743071793855638399344931503002174982768/100364251395285908914666801821673791593579656457566673643 | Explicit normalized 2×2-cell product trial using same audited N20 local q, exact 80/16 internal/outer physical edges incl nonzero longitudinal seam product. Not exact ground minimum. | Reported SSE QMC -148.5792 raw ±0.0672 (physical/site -0.46431), nominal stronger; no record. | [Exact proof and independent audit](research/certified-edge-centered-honeycomb-spin-sector/independent/INDEPENDENT_AUDIT.md) |",
+    "| Heisenberg/edge-centered-honeycomb-6x6_180_P | -814222180884562088733941987115977399959058218937635936423/2007285027905718178293336036433475831871593129151333472860 | -9770666170614745064807303845391728799508698627251631237076/33454750465095302971555600607224597197859885485855557881 | Explicit normalized 2×2-cell product trial using same audited N20 local q, exact 180/36 internal/outer physical edges incl nonzero longitudinal seam product. Not exact ground minimum. | Reported SSE QMC -334.5624 raw ±0.0648 (physical/site -0.46467), nominal stronger; no record. | [Exact proof and independent audit](research/certified-edge-centered-honeycomb-spin-sector/independent/INDEPENDENT_AUDIT.md) |",
+    "| Heisenberg/edge-centered-honeycomb-8x8_320_P | -814222180884562088733941987115977399959058218937635936423/2007285027905718178293336036433475831871593129151333472860 | -52110219576611973678972287175422553597379726012008699931072/100364251395285908914666801821673791593579656457566673643 | Explicit normalized 2×2-cell product trial using same audited N20 local q, exact 320/64 internal/outer physical edges incl nonzero longitudinal seam product. Not exact ground minimum. | Reported SSE QMC -594.7776 raw ±0.0896 (physical/site -0.46467), nominal stronger; no record. | [Exact proof and independent audit](research/certified-edge-centered-honeycomb-spin-sector/independent/INDEPENDENT_AUDIT.md) |"
+  ]
+}

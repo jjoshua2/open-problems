@@ -4,8 +4,8 @@
   "LICENSE": "feb39d08315eb3838fc3a12ddc6a085692d4253a30dae51f72a99bd68162205a",
   "LOWER_BOUNDS.md": "00b27c3b46c48d2c549ae9d4683c82a1fb95a86771add0dc3eb3eb83b66684ca",
   "MPS_FORMAT.md": "cb319a22ee0e108c8e4a373d038025081245765f814506be0ae7fd551af77d76",
-  "RESEARCH.md": "dcabebf87bf7294cda1d86d913aa57623a809d794caee253352887d3e3252c0a",
-  "REVISION": "c1d8ae8531f1bc8ebbfc0153e8d8528231001137cea343858bb58fe5ab47ddf1",
+  "RESEARCH.md": "dc56fa5ec3cbbd89916feff925fd3cf56509b44be60d9e9bbebd39cb5e1c4c75",
+  "REVISION": "cbd2e268bb940efa74f13d22d71a0b055ea4dc9538fb2670bd29fc9923158487",
   "adapters/README.md": "06d5077ef25d11f052a5db213ce64e27cb5d48fe2a60ac378eddf6dfc1eecc3e",
   "adapters/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "adapters/examples/rbm.cpp": "dfeb29bec633af925a07ee8282d2e3b4c30d34742c287bb0ef2887dfc234b15d",
@@ -25,7 +25,7 @@
   "adapters/mps_numpy.py": "379b35fbfd53c0b98cae6aafdcff655c844aabbedd487ae15e104a359361453c",
   "adapters/mps_tenpy.py": "7378282b47c0273aa24ad35692631feb64ef11e3a252577157e7f39608cb6687",
   "adapters/qmbl_state.h": "15b5a34dfc5bfd46587f8940b04c058a9d634df574656eb4285c72a7f6951d99",
-  "op_verify.py": "53bdd290953d7d043200b1e65b572574a586ea96792c4002847267d483fe4a60",
+  "op_verify.py": "2f6a06d1dfa989f931e6da4d23a16b3c55f1576d7ebeaacf6e39a81a5db7a408",
   "qrec_verify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "qrec_verify/_vendor/LICENSE-fwdlap": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
   "qrec_verify/_vendor/__init__.py": "4ad90900e1ef4a130a6e2c6eea4ac1cdb1214e0d509d30989c5483976840f6bc",
@@ -51,8 +51,8 @@
   "qrec_verify/mps.py": "0776fef7a63d430d8e4c2bc569cea0dac3190fc9c125818503b9e1f50dab8ee8",
   "qrec_verify/mps_blocks.py": "0126c93a39ea629208296ebda3a21be5e7bcf54ad5d7f511c47f7e72159a1eda",
   "qrec_verify/progress.py": "af608ca666257237fcfb14678e229ea4e6a29d35a72da3ad3cca9f0edeba9c44",
-  "qrec_verify/research.py": "183b9689ecc5b981cd1e158700ad48e21a064fe8ef08259ced392ae6ed8b74d1",
-  "qrec_verify/score.py": "e02c5f596804cd4c3a8020b02a0f1d8778330bbd37dc58b69d54d51747dfbe93",
+  "qrec_verify/research.py": "fb139e93f1153c67616e802964f5c0d2880e2ee1fc9781e5b6ebb9504718a7d9",
+  "qrec_verify/score.py": "f868551ea979733f60da01fbff9a5c7240ac8afd32336b1218609149d384b3f9",
   "qrec_verify/stats.py": "9d2f8f50764a9c4b8dd08a8e1f810fd792d3e8f386929dda331ae5cf2e47de2f",
   "qrec_verify/tj.py": "15ed7b0d7654a6686d1c33d75332d0b99b5aba43ca2ec446d91038ddc1a75d26",
   "requirements-chem.txt": "c61dc62f0df9eb8d38fab32836d37c8d54ad4472661dc53ba2370a713d94514c",
@@ -61,5 +61,5 @@
   "requirements-test.txt": "6cf6552048db9da8ac36770bd49276d59d9801852f0bf52f8034d9ebcfafe17a",
   "requirements-torch.txt": "8485e54915a8f985b9f04754127274747af61a31003d3a7249103de692671d4c",
   "requirements.txt": "2046bdcfb0c526060c9d1527ed84b947fd821afb86bf4f9a19590d1e280d026c",
-  "run_pair.py": "f03652146ec355baae01742bff4292eea39d56c0c95da71dd7f7deb8c8f66549"
+  "run_pair.py": "27de3cf622fa15a2fb33a598b00a557369d8fe367df9edab5e81299f198db306"
 }

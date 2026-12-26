@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "pair",
+    "patches": 12,
+    "localWitnesses": 672,
+    "checks": 55944,
+    "rows": [
+      {
+        "h": 1,
+        "masks": 24,
+        "num": "-6477364717",
+        "den": "720000000",
+        "strict": true
+      },
+      {
+        "h": 2,
+        "masks": 276,
+        "num": "-7865435101",
+        "den": "720000000",
+        "strict": true
+      }
+    ]
+  },
+  {
+    "kind": "single",
+    "patches": 7,
+    "localWitnesses": 154,
+    "checks": 1190,
+    "rows": [
+      {
+        "h": 1,
+        "masks": 24,
+        "num": "-111237250",
+        "den": "12000000",
+        "strict": false
+      },
+      {
+        "h": 2,
+        "masks": 276,
+        "num": "-133670847",
+        "den": "12000000",
+        "strict": false
+      }
+    ]
+  }
+]

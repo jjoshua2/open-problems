@@ -1,0 +1,9 @@
+{
+  "tag": "L200",
+  "su2_dim": 200,
+  "draws": 4096,
+  "seed": 1947,
+  "unique": 4096,
+  "norm_squared": 1.0000000000000047,
+  "max_relative_probability_error": 9.947598300641897e-14
+}

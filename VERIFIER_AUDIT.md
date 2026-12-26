@@ -1,5 +1,7 @@
 # Historical verifier audit
 
+**December 26 follow-up.** [Changes through #534, evidence corrections and new checks](audit/followup/README.md) supersede the dated inventory below. The 44 flagged open checkpoints still require standard pairs. We found 36 successful entries labeled as ordinary verifier pairs whose values match two accelerated first-sampler cards. Six other full spin pairs used a shortened warm-up. The [map](README.md) now counts 49 cells in its passed category, down from 81, without changing the energies. See [accelerated evidence](audit/followup/accelerated.csv) and [new PR numbers](audit/followup/updates.csv) before quoting a result.
+
 **Before reusing a number, match the state and checkpoint.** A pull request can replace its weights. See the [per-PR audit status](audit/status.csv) for the evidence and remaining work. Use [the archived inputs](audit/checkpoints.csv) for a reproduction, and use [the current state](VERIFICATION.md) for a new result. Only QMBL can issue an official measurement.
 
 | What the audit found | What to do |

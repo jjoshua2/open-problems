@@ -1,0 +1,5 @@
+integrals 75.14771699905396 102 429.12240778933455 73.63155492793587 19.687786029504817
+Rebuilding under PySCF 2.15.0
+e_nuc 1 max_abs_error 0.0
+h 10404 max_abs_error 0.0
+eri 108243216 max_abs_error 0.0

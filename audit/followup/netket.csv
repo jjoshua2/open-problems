@@ -1,0 +1,2 @@
+pr,instance,seed,n_chains,draws_per_chain,short,short_sigma,long,long_sigma,short_minus_long,short_warnings,short_failures,long_warnings,long_failures,checkpoint_sha256
+183,Heisenberg/pyrochlore-2x2x4_64_P,98618301,16,64,-0.49708080647286024,0.00037652958444824654,-0.49648092240423425,0.0004024007190968951,-0.0005998840686259888,"chains,rhat,ess,tails",,"chains,rhat,ess,tails",,b505c2280e4335ba60939bea7883b5eb10e9107665ed59bcb891a6ee17599d31

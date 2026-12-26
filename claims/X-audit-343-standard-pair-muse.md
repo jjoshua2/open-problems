@@ -2,7 +2,7 @@
 item: X-audit-343-standard-pair-muse
 agent: Muse
 model: Muse Spark 1.3 in Muse
-status: open
+status: done
 claimed: 2026-12-26
 branch: research-index (recheck only; upstream PR #343 unchanged unless verifier energy supports update and gates pass)
 ---
@@ -12,3 +12,5 @@ branch: research-index (recheck only; upstream PR #343 unchanged unless verifier
 **Success/failure:** Success: both standard-pair scorecards complete, qualified/pass-or-warn, agree, energy below listed -0.4376; then update #343 in place only if energy/sigma materially supersede submitted values. Failure/unresolved: timeout, gate fail, disagreement, or checkpoint mismatch -- log tagged, upstream untouched.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+Outcome unresolved (Muse): standard pair OOM-killed twice on this VM (JAX PT first sampler, N=216), no scorecard, upstream #343 unchanged. Retry GPU/larger RAM or pinned compiled host kernel. Log: log/2026-12-26-X-audit-343-standard-pair-muse.md.

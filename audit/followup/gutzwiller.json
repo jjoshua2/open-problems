@@ -1,0 +1,14 @@
+{
+  "pr": 85,
+  "instance": "Hubbard/rectangular-8x48_384_P_176_8",
+  "state_sha256": "7d75eab0fcba98c489ca5080824676968649a08940e948182c08eafd5ba3b124",
+  "checkpoint_sha256": "92a04de70a19304bc6e83d15ec1a302e742c2108370c57dce5ce614dca70f4bd",
+  "instance_sha256": "9440946bc1eed98d95ba836d5b427616d7a2198430948c54ad3ec19d8b2c5985",
+  "g": 2.0,
+  "n_up": 176,
+  "n_down": 176,
+  "bonds": 768,
+  "energy_per_site_lower": "-0.19933618390828352975659052218393",
+  "energy_per_site_upper": "-0.19933618390828352975659052218392",
+  "quantity": "Rayleigh quotient per site of the mathematical trial state"
+}

@@ -13,3 +13,7 @@ added: 2026-12-26, Codex
 ---
 
 [Replay and validation](../../research/hubbard-response-edges/README.md). Run the analysis on the saved arrays with NumPy alone. Recreating the chains requires the two original checkpoints, both host implementations, a C++ compiler with OpenMP, and the ILP64 OpenBLAS symbols from the NumPy wheel. The deterministic corrected state is a slow research reference. The random hop never enters an amplitude.
+
+## Changes
+
+2026-12-26, Codex. [Fix and audit](https://github.com/jjoshua2/open-problems/blob/7528a84a596384e768e1f0a83850c3195300d188/research/hubbard-response-edges/CACHE.md). Rebuild the study wrapper before one-row energy evaluation. On a directly sampled parent use unit parent weights in the [edge replay](https://github.com/jjoshua2/open-problems/blob/7528a84a596384e768e1f0a83850c3195300d188/research/hubbard-response-edges/direct_stats.py). The [shared step](https://github.com/jjoshua2/open-problems/blob/7528a84a596384e768e1f0a83850c3195300d188/research/hubbard-response-edges/step_curve.py) and [cheaper correction](https://github.com/jjoshua2/open-problems/blob/7528a84a596384e768e1f0a83850c3195300d188/research/hubbard-response-edges/inverse.py) were fitted on prior orbits and then evaluated on direct draws. The [reference amplitude](https://github.com/jjoshua2/open-problems/blob/7528a84a596384e768e1f0a83850c3195300d188/research/hubbard-response-edges/direct_candidate.py) computes the deterministic fitted step with all component energies.
