@@ -1,0 +1,13 @@
+{
+  "status": "corrected author exact family Temple negative, peer pending",
+  "supersedes": "d44532160d1553d7c4ea68ab0ed021ceed1cf943",
+  "files": {
+    "README.md": "e1983239222fafb679e8c3b1ac77e0f97631aa29",
+    "verify.js": "d59eb265a5c63443679882cb4a25b5bd5cc54281",
+    "rows.json": "4238638ac72ba287136057af5c1af8c3a428b023",
+    "source.json": "f6ceead3724fab5f3164d0887c03fed9862fe649",
+    "ERRATUM.md": "5e854d7a4d14e84dd3380779699a735008cee37b"
+  },
+  "scope": "actual three-electron correlated scalar p-response two-dimensional family, uniform projected variance >3/20, no energy or binding floor",
+  "erratum": "removed misattributed unused basis energies/budgets, exact selected/uniform theorem unchanged"
+}

@@ -1,0 +1,14 @@
+{
+  "author": "d44532160d1553d7c4ea68ab0ed021ceed1cf943",
+  "status": "independent mathematical PASS; mandatory ancillary metadata erratum",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "3b649621b9e93f646cda78d85cda74c18361a18f",
+    "alternate.js": "8c3c16b1696cc13059b38f5d719e8c42efbabc98",
+    "rows.json": "f4fb0b092359f99ce255769eec8b370529f2235f",
+    "sources.json": "9b84e48c6662cc61c1fc84845e4da4805de0fbed",
+    "original-replay.json": "d6a225c2987128d7e1777e64270d1c2938ef3de7"
+  },
+  "checks": 726,
+  "uniformFloor": "3/20",
+  "metadataIssue": "basis ±1 m,budgets not their actual means; uniform and selected unaffected"
+}

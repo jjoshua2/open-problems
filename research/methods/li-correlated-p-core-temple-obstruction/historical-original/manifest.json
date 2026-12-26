@@ -1,0 +1,10 @@
+{
+  "status": "author exact family Temple negative, peer pending",
+  "files": {
+    "README.md": "9fc68731afdc2a9cd380c4f0f8c5c94dbb0fc3cd",
+    "verify.js": "a695e88500d329fa4295ba8c099b36e25c6e8b6d",
+    "rows.json": "99b3959845658c4678548467275c6de058f563f7",
+    "source.json": "f6ceead3724fab5f3164d0887c03fed9862fe649"
+  },
+  "scope": "actual three-electron correlated scalar p-response two-dimensional family, uniform projected variance >3/20, no energy or binding floor"
+}

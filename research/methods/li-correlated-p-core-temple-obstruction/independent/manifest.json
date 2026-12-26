@@ -1,0 +1,14 @@
+{
+  "status": "independent final PASS",
+  "author": "419d6b8553a62c22a7ff990105a4856e1457e6cd",
+  "originalAuthor": "d44532160d1553d7c4ea68ab0ed021ceed1cf943",
+  "originalPeer": "82242a15b27121ea98cbca82017c08918e1a26e6",
+  "files": {
+    "CORRECTED_AUDIT.md": "505b52778eeee4a6f72e66d617df19bd4ddbaa08",
+    "alternate-corrected.js": "cc002ca8d7e1e5e1b4cae9bc8f1b68aa5e428d92",
+    "corrected-rows.json": "d03280aed8cea6bc3a36c9067fe397f0194b3d57"
+  },
+  "checks": 726,
+  "correctedReplay": true,
+  "onlySixFieldsRemoved": true
+}
