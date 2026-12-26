@@ -1,0 +1,59 @@
+{
+  "scope": "Six strict actual finite open projected tJ shape-specific clipped scalar gauge lower floors; one dominated 144 nonwin, author pending independent review",
+  "prior": "08b4f7f9c0b8174ff50b9621db53821f438b343e",
+  "comparator": "638f5998753858b76ab471000c4abc1d99d3a704",
+  "files": {
+    "AUTHOR_PROOF.md": {
+      "sha": "6937ac431ba2266c1de563d06d3cd99161ea3551",
+      "chars": 6444
+    },
+    "verify.py": {
+      "sha": "b2b97a55c8b229831e53781f041a79d8558951f6",
+      "chars": 40001
+    },
+    "transfer.py": {
+      "sha": "4a3f11c288f5c606ae806c464b285fa1275e1413",
+      "chars": 30472
+    },
+    "certified.json": {
+      "sha": "49c8a2aeabd36d6abbbaecd8b375b4b015d1d610",
+      "chars": 24992
+    },
+    "transfer_rows.json": {
+      "sha": "eaadd5b0173a58ca69ed80c44fb940b48e750920",
+      "chars": 1659
+    },
+    "numerical_proposals.json": {
+      "sha": "f07138873f53747599106287d3996f7748d184cd",
+      "chars": 18385
+    },
+    "negative_double_spectator.json": {
+      "sha": "adb78420effd5a0f56d79435eff6efd1c5baf5b4",
+      "chars": 4743
+    },
+    "geometry_compatibility.json": {
+      "sha": "c31c3fd013d3f7a274a403053a4053cb61a3429d",
+      "chars": 393
+    },
+    "source_readback.json": {
+      "sha": "289a2dc82f8e8870d64db2bf1eb423e1706c8a9b",
+      "chars": 8027
+    },
+    "prior_comparators.csv": {
+      "sha": "b3881b632b4ac94e9475f1c6fc38c19f49df3a2e",
+      "chars": 3403
+    },
+    "shape_kernel_screen.py": {
+      "sha": "2d371a56985f65f8094229fff697449a8eb3c312",
+      "chars": 4813
+    },
+    "double_spectator_screen.py": {
+      "sha": "8e21a4de375a29e8cad2fa574fa974f7cc1d3439",
+      "chars": 3938
+    },
+    "author_replay.log": {
+      "sha": "0b5dc280b8c4913cce88f08f3680d9c8df919d98",
+      "chars": 3362
+    }
+  }
+}

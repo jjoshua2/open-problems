@@ -1,0 +1,156 @@
+geometry 0 4 4 True
+geometry 1 4 4 True
+geometry 2 4 4 True
+geometry 0 4 8 True
+geometry 1 4 8 True
+geometry 2 4 8 False
+geometry 0 6 8 False
+geometry 1 6 8 True
+geometry 2 6 8 False
+geometry 0 8 8 False
+geometry 1 8 8 True
+geometry 2 8 8 False
+geometry 0 8 10 False
+geometry 1 8 10 True
+geometry 2 8 10 False
+geometry 0 8 12 False
+geometry 1 8 12 True
+geometry 2 8 12 False
+geometry 0 12 12 False
+geometry 1 12 12 True
+geometry 2 12 12 False
+all21 geometry target compatibility and seven transfer exact PASS
+independent sector 0 1 1 0 1 100 1
+independent sector 0 1 1 1 1 16740 1
+independent sector 0 1 2 0 2 100 1
+independent sector 0 1 2 1 2 2682054326 2
+independent sector 0 1 2 2 1 54966 1
+independent sector 0 1 3 0 3 27 1
+independent sector 0 1 3 1 6 2677255988 2
+independent sector 0 1 3 2 3 2683116530 2
+independent sector 0 1 3 3 1 839 1
+independent sector 0 2 2 0 6 2674995634 2
+independent sector 0 2 2 1 12 2648560063 2
+independent sector 0 2 2 2 12 2642594783 2
+independent sector 0 2 2 3 4 2657437103 2
+independent sector 0 2 2 4 1 1055331 1
+independent sector 0 2 3 0 20 2648694348 2
+independent sector 0 2 3 1 60 2510763164 2
+independent sector 0 2 3 2 90 2384961610 2
+independent sector 0 2 3 3 60 2432736446 2
+independent sector 0 2 3 4 30 2520941118 2
+independent sector 0 2 3 5 6 2648356777 2
+independent sector 0 2 3 6 1 1256704 1
+independent sector 0 3 3 0 126 2436240112 2
+independent sector 0 3 3 1 630 1094022128 2
+independent sector 0 3 3 2 1260 349524849009489 3
+independent sector 0 3 3 3 1680 349141026121922 3
+independent sector 0 3 3 4 1260 349027566952575 3
+independent sector 0 3 3 5 756 349142368762514 3
+independent sector 0 3 3 6 252 1443000547 2
+independent sector 0 3 3 7 72 2339574077 2
+independent sector 0 3 3 8 9 2641960698 2
+independent sector 0 3 3 9 1 1328283 1
+ALL31 independent exact PSD PASS 0 27
+independent sector 1 1 1 0 1 100 1
+independent sector 1 1 1 1 1 26122 1
+independent sector 1 1 2 0 2 100 1
+independent sector 1 1 2 1 2 2681736895 2
+independent sector 1 1 2 2 1 53844 1
+independent sector 1 1 3 0 3 102 1
+independent sector 1 1 3 1 6 2677444481 2
+independent sector 1 1 3 2 3 15955 1
+independent sector 1 1 3 3 1 99 1
+independent sector 1 2 2 0 6 2675386327 2
+independent sector 1 2 2 1 12 2654171549 2
+independent sector 1 2 2 2 12 9615 1
+independent sector 1 2 2 3 4 2665087751 2
+independent sector 1 2 2 4 1 1067098 1
+independent sector 1 2 3 0 20 2653332644 2
+independent sector 1 2 3 1 60 2525196998 2
+independent sector 1 2 3 2 90 2391837473 2
+independent sector 1 2 3 3 60 2420006407 2
+independent sector 1 2 3 4 30 2528218809 2
+independent sector 1 2 3 5 6 2648723554 2
+independent sector 1 2 3 6 1 1261310 1
+independent sector 1 3 3 0 126 2446603860 2
+independent sector 1 3 3 1 630 1117706131 2
+independent sector 1 3 3 2 1260 349496441566629 3
+independent sector 1 3 3 3 1680 348779481393369 3
+independent sector 1 3 3 4 1260 349119320752349 3
+independent sector 1 3 3 5 756 348821522928388 3
+independent sector 1 3 3 6 252 1452321475 2
+independent sector 1 3 3 7 72 2314772239 2
+independent sector 1 3 3 8 9 2635857190 2
+independent sector 1 3 3 9 1 1344194 1
+ALL31 independent exact PSD PASS 1 99
+independent sector 2 1 1 0 1 101 1
+independent sector 2 1 1 1 1 101 1
+independent sector 2 1 2 0 2 97 1
+independent sector 2 1 2 1 2 2683217056 2
+independent sector 2 1 2 2 1 107 1
+independent sector 2 1 3 0 3 135 1
+independent sector 2 1 3 1 6 2679314232 2
+independent sector 2 1 3 2 3 2680361796 2
+independent sector 2 1 3 3 1 22789 1
+independent sector 2 2 2 0 6 2670591018 2
+independent sector 2 2 2 1 12 2645190478 2
+independent sector 2 2 2 2 12 2634487396 2
+independent sector 2 2 2 3 4 2664714433 2
+independent sector 2 2 2 4 1 821184 1
+independent sector 2 2 3 0 20 2647571775 2
+independent sector 2 2 3 1 60 2545178327 2
+independent sector 2 2 3 2 90 2411718042 2
+independent sector 2 2 3 3 60 2460568515 2
+independent sector 2 2 3 4 30 57954 1
+independent sector 2 2 3 5 6 219779 1
+independent sector 2 2 3 6 1 1082154 1
+independent sector 2 3 3 0 126 2437399554 2
+independent sector 2 3 3 1 630 987247324 2
+independent sector 2 3 3 2 1260 349407353495273 3
+independent sector 2 3 3 3 1680 348908353325052 3
+independent sector 2 3 3 4 1260 349203191215337 3
+independent sector 2 3 3 5 756 348845471551881 3
+independent sector 2 3 3 6 252 933 1
+independent sector 2 3 3 7 72 412467 1
+independent sector 2 3 3 8 9 688509 1
+independent sector 2 3 3 9 1 1581988 1
+ALL31 independent exact PSD PASS 2 97
+
+rank and kernel span 0 H 10 5
+rank and kernel span 0 K 8 6
+rank and kernel span 1 H 10 6
+rank and kernel span 1 K 8 6
+rank and kernel span 2 H 10 3
+rank and kernel span 2 K 8 4
+PSD 3 3 2 1260 349564676599113
+PSD 3 3 3 1680 348985770497801
+PSD 3 3 4 1260 348617072328598
+PSD 3 3 5 756 349129988081679
+PSD 3 3 6 252 1554966271
+PSD 3 3 7 72 2357336381
+PSD 3 3 8 9 2641960698
+PSD 3 3 9 1 1328283
+EXACT PSD PASS -261143/400000 -261143/12500 min integer margin 27
+
+PSD 3 3 1 630 1015756454
+PSD 3 3 2 1260 349267908942749
+PSD 3 3 3 1680 349301304522342
+PSD 3 3 4 1260 348917401720636
+PSD 3 3 5 756 348598749422879
+PSD 3 3 6 252 1503706882
+PSD 3 3 7 72 2269372390
+PSD 3 3 8 9 2635857190
+PSD 3 3 9 1 1344194
+EXACT PSD PASS -3238571/4800000 -3238571/100000 min integer margin 99
+
+PSD 3 3 1 630 864474467
+PSD 3 3 2 1260 349143267057564
+PSD 3 3 3 1680 348786215838075
+PSD 3 3 4 1260 348910091085522
+PSD 3 3 5 756 348900556319917
+PSD 3 3 6 252 933
+PSD 3 3 7 72 412467
+PSD 3 3 8 9 688509
+PSD 3 3 9 1 1581988
+EXACT PSD PASS -480609/800000 -480609/50000 min integer margin 97

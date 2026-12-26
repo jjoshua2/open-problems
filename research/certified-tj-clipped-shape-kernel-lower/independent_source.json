@@ -1,0 +1,233 @@
+[
+  {
+    "id": "tJ/square_16_O_h2_J0.4",
+    "reads": [
+      {
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "d78b7184f03b8068222ccfb2b53df470ba17c26e",
+        "n": 16,
+        "params": {
+          "t": 1,
+          "J": 0.4,
+          "N_up": 7,
+          "N_dn": 7,
+          "nn_term": true
+        },
+        "boundary": "O",
+        "cluster": "4 x 4 square lattice, open boundaries (arXiv:1908.10000, lines 79-80)"
+      },
+      {
+        "ref": "main",
+        "sha": "d78b7184f03b8068222ccfb2b53df470ba17c26e",
+        "n": 16,
+        "params": {
+          "t": 1,
+          "J": 0.4,
+          "N_up": 7,
+          "N_dn": 7,
+          "nn_term": true
+        },
+        "boundary": "O",
+        "cluster": "4 x 4 square lattice, open boundaries (arXiv:1908.10000, lines 79-80)"
+      }
+    ]
+  },
+  {
+    "id": "tJ/rectangular-4x8_32_O_h4_J0.4",
+    "reads": [
+      {
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "ae94aef35cea5ea6073dae0d6f97be22cacf374f",
+        "n": 32,
+        "params": {
+          "t": 1,
+          "J": 0.4,
+          "N_up": 14,
+          "N_dn": 14,
+          "nn_term": true
+        },
+        "boundary": "O",
+        "cluster": "4 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)"
+      },
+      {
+        "ref": "main",
+        "sha": "ae94aef35cea5ea6073dae0d6f97be22cacf374f",
+        "n": 32,
+        "params": {
+          "t": 1,
+          "J": 0.4,
+          "N_up": 14,
+          "N_dn": 14,
+          "nn_term": true
+        },
+        "boundary": "O",
+        "cluster": "4 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)"
+      }
+    ]
+  },
+  {
+    "id": "tJ/rectangular-6x8_48_O_h6_J0.4",
+    "reads": [
+      {
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "a73d11c8d86cf7678191040996d612aa8b7ee6ea",
+        "n": 48,
+        "params": {
+          "t": 1,
+          "J": 0.4,
+          "N_up": 21,
+          "N_dn": 21,
+          "nn_term": true
+        },
+        "boundary": "O",
+        "cluster": "6 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)"
+      },
+      {
+        "ref": "main",
+        "sha": "a73d11c8d86cf7678191040996d612aa8b7ee6ea",
+        "n": 48,
+        "params": {
+          "t": 1,
+          "J": 0.4,
+          "N_up": 21,
+          "N_dn": 21,
+          "nn_term": true
+        },
+        "boundary": "O",
+        "cluster": "6 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)"
+      }
+    ]
+  },
+  {
+    "id": "tJ/square_64_O_h8_J0.4",
+    "reads": [
+      {
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "68083b9c382eaa679dbfda36b6e85197f5d3f1a1",
+        "n": 64,
+        "params": {
+          "t": 1,
+          "J": 0.4,
+          "N_up": 28,
+          "N_dn": 28,
+          "nn_term": true
+        },
+        "boundary": "O",
+        "cluster": "8 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)"
+      },
+      {
+        "ref": "main",
+        "sha": "68083b9c382eaa679dbfda36b6e85197f5d3f1a1",
+        "n": 64,
+        "params": {
+          "t": 1,
+          "J": 0.4,
+          "N_up": 28,
+          "N_dn": 28,
+          "nn_term": true
+        },
+        "boundary": "O",
+        "cluster": "8 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)"
+      }
+    ]
+  },
+  {
+    "id": "tJ/rectangular-8x10_80_O_h10_J0.4",
+    "reads": [
+      {
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "628583b90193c331c95b0d82ce64fd29a915c2c5",
+        "n": 80,
+        "params": {
+          "t": 1,
+          "J": 0.4,
+          "N_up": 35,
+          "N_dn": 35,
+          "nn_term": true
+        },
+        "boundary": "O",
+        "cluster": "8 x 10 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)"
+      },
+      {
+        "ref": "main",
+        "sha": "628583b90193c331c95b0d82ce64fd29a915c2c5",
+        "n": 80,
+        "params": {
+          "t": 1,
+          "J": 0.4,
+          "N_up": 35,
+          "N_dn": 35,
+          "nn_term": true
+        },
+        "boundary": "O",
+        "cluster": "8 x 10 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)"
+      }
+    ]
+  },
+  {
+    "id": "tJ/rectangular-8x12_96_O_h12_J0.4",
+    "reads": [
+      {
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "7d30a1ccfef4b232ffa972316b95568eda5012ef",
+        "n": 96,
+        "params": {
+          "t": 1,
+          "J": 0.4,
+          "N_up": 42,
+          "N_dn": 42,
+          "nn_term": true
+        },
+        "boundary": "O",
+        "cluster": "8 x 12 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)"
+      },
+      {
+        "ref": "main",
+        "sha": "7d30a1ccfef4b232ffa972316b95568eda5012ef",
+        "n": 96,
+        "params": {
+          "t": 1,
+          "J": 0.4,
+          "N_up": 42,
+          "N_dn": 42,
+          "nn_term": true
+        },
+        "boundary": "O",
+        "cluster": "8 x 12 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)"
+      }
+    ]
+  },
+  {
+    "id": "tJ/square_144_O_h18_J0.4",
+    "reads": [
+      {
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "012850d35edc20d10a1d48986894589abfe70a51",
+        "n": 144,
+        "params": {
+          "t": 1,
+          "J": 0.4,
+          "N_up": 63,
+          "N_dn": 63,
+          "nn_term": true
+        },
+        "boundary": "O",
+        "cluster": "12 x 12 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)"
+      },
+      {
+        "ref": "main",
+        "sha": "012850d35edc20d10a1d48986894589abfe70a51",
+        "n": 144,
+        "params": {
+          "t": 1,
+          "J": 0.4,
+          "N_up": 63,
+          "N_dn": 63,
+          "nn_term": true
+        },
+        "boundary": "O",
+        "cluster": "12 x 12 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)"
+      }
+    ]
+  }
+]

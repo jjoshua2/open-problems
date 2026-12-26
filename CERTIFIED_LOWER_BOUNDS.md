@@ -7211,3 +7211,17 @@ All three strict finite lower improvements, unchanged instance count. Exact sign
 | Holstein/chain_24_O_e4_w1_g1 | -12 | -12 | HOL-WEIGHTED-TRIMER-TAIL | ready; strict independently verified full-phonon weighted local lower |
 | Holstein/chain_24_P_e4_w1_g1 | -12 | -12 | HOL-WEIGHTED-TRIMER-TAIL | ready; strict independently verified full-phonon weighted local lower |
 | Holstein/chain_60_O_e4_w1_g1 | -12 | -12 | HOL-WEIGHTED-TRIMER-TAIL | ready; strict independently verified full-phonon weighted local lower |
+
+
+### Exact finite open t-J shape-specific clipped gauge lower improvements (2026-12-25 UTC)
+
+Six existing actual projected t-J open lower floors (t=1, J=2/5, balanced species, nn_term=true) strengthened via exact clipped shape-specific H/K/X/HH support kernel on top of prior 25 common gauges. All93 local sector independent exact PSD, literal alternate spin-major CAR, all21 compatibility checks and exact active comparator passed. The 144-site exact candidate −3394237/4800000/site is weaker than credited FENT-CORRECTED −175799/250000/site and is retained only in proof archive/nonwins; no active update. Incompatible shape transfer is fail-closed, no TDL/phase/upper claim. [Author proof](research/certified-tj-clipped-shape-kernel-lower/AUTHOR_PROOF.md), [independent audit](research/certified-tj-clipped-shape-kernel-lower/INDEPENDENT_AUDIT.md), [all exact rows](research/certified-tj-clipped-shape-kernel-lower/transfer_rows.json).
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| tJ/square_16_O_h2_J0.4 | -480609/800000 | -480609/50000 | TJ-CLIPPED-SHAPE-KERNEL | ready; strict independently verified exact lower |
+| tJ/rectangular-4x8_32_O_h4_J0.4 | -261143/400000 | -261143/12500 | TJ-CLIPPED-SHAPE-KERNEL | ready; strict independently verified exact lower |
+| tJ/rectangular-6x8_48_O_h6_J0.4 | -3238571/4800000 | -3238571/100000 | TJ-CLIPPED-SHAPE-KERNEL | ready; strict independently verified exact lower |
+| tJ/square_64_O_h8_J0.4 | -3290047/4800000 | -3290047/75000 | TJ-CLIPPED-SHAPE-KERNEL | ready; strict independently verified exact lower |
+| tJ/rectangular-8x10_80_O_h10_J0.4 | -16604663/24000000 | -16604663/300000 | TJ-CLIPPED-SHAPE-KERNEL | ready; strict independently verified exact lower |
+| tJ/rectangular-8x12_96_O_h12_J0.4 | -1113841/1600000 | -3341523/50000 | TJ-CLIPPED-SHAPE-KERNEL | ready; strict independently verified exact lower |

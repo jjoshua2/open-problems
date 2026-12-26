@@ -1,0 +1,86 @@
+[
+  {
+    "id": "tJ/square_16_O_h2_J0.4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "d78b7184f03b8068222ccfb2b53df470ba17c26e",
+    "content": "{\n  \"model\": \"tJ\",\n  \"lattice\": \"square\",\n  \"n_sites\": 16,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"t\": 1,\n    \"J\": 0.4,\n    \"N_up\": 7,\n    \"N_dn\": 7,\n    \"nn_term\": true\n  },\n  \"cluster\": \"4 x 4 square lattice, open boundaries (arXiv:1908.10000, lines 79-80)\",\n  \"instance_id\": \"tJ/square_16_O_h2_J0.4\",\n  \"rows\": [\n    {"
+  },
+  {
+    "id": "tJ/square_16_O_h2_J0.4",
+    "ref": "main",
+    "sha": "d78b7184f03b8068222ccfb2b53df470ba17c26e",
+    "content": "{\n  \"model\": \"tJ\",\n  \"lattice\": \"square\",\n  \"n_sites\": 16,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"t\": 1,\n    \"J\": 0.4,\n    \"N_up\": 7,\n    \"N_dn\": 7,\n    \"nn_term\": true\n  },\n  \"cluster\": \"4 x 4 square lattice, open boundaries (arXiv:1908.10000, lines 79-80)\",\n  \"instance_id\": \"tJ/square_16_O_h2_J0.4\",\n  \"rows\": [\n    {"
+  },
+  {
+    "id": "tJ/rectangular-4x8_32_O_h4_J0.4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "ae94aef35cea5ea6073dae0d6f97be22cacf374f",
+    "content": "{\n  \"model\": \"tJ\",\n  \"lattice\": \"rectangular-4x8\",\n  \"n_sites\": 32,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"t\": 1,\n    \"J\": 0.4,\n    \"N_up\": 14,\n    \"N_dn\": 14,\n    \"nn_term\": true\n  },\n  \"cluster\": \"4 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)\",\n  \"instance_id\": \"tJ/rectangular-4x8_32_O_h4_J0.4\",\n  \"rows\": [\n    {"
+  },
+  {
+    "id": "tJ/rectangular-4x8_32_O_h4_J0.4",
+    "ref": "main",
+    "sha": "ae94aef35cea5ea6073dae0d6f97be22cacf374f",
+    "content": "{\n  \"model\": \"tJ\",\n  \"lattice\": \"rectangular-4x8\",\n  \"n_sites\": 32,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"t\": 1,\n    \"J\": 0.4,\n    \"N_up\": 14,\n    \"N_dn\": 14,\n    \"nn_term\": true\n  },\n  \"cluster\": \"4 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)\",\n  \"instance_id\": \"tJ/rectangular-4x8_32_O_h4_J0.4\",\n  \"rows\": [\n    {"
+  },
+  {
+    "id": "tJ/rectangular-6x8_48_O_h6_J0.4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "a73d11c8d86cf7678191040996d612aa8b7ee6ea",
+    "content": "{\n  \"model\": \"tJ\",\n  \"lattice\": \"rectangular-6x8\",\n  \"n_sites\": 48,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"t\": 1,\n    \"J\": 0.4,\n    \"N_up\": 21,\n    \"N_dn\": 21,\n    \"nn_term\": true\n  },\n  \"cluster\": \"6 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)\",\n  \"instance_id\": \"tJ/rectangular-6x8_48_O_h6_J0.4\",\n  \"rows\": [\n    {"
+  },
+  {
+    "id": "tJ/rectangular-6x8_48_O_h6_J0.4",
+    "ref": "main",
+    "sha": "a73d11c8d86cf7678191040996d612aa8b7ee6ea",
+    "content": "{\n  \"model\": \"tJ\",\n  \"lattice\": \"rectangular-6x8\",\n  \"n_sites\": 48,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"t\": 1,\n    \"J\": 0.4,\n    \"N_up\": 21,\n    \"N_dn\": 21,\n    \"nn_term\": true\n  },\n  \"cluster\": \"6 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)\",\n  \"instance_id\": \"tJ/rectangular-6x8_48_O_h6_J0.4\",\n  \"rows\": [\n    {"
+  },
+  {
+    "id": "tJ/square_64_O_h8_J0.4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "68083b9c382eaa679dbfda36b6e85197f5d3f1a1",
+    "content": "{\n  \"model\": \"tJ\",\n  \"lattice\": \"square\",\n  \"n_sites\": 64,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"t\": 1,\n    \"J\": 0.4,\n    \"N_up\": 28,\n    \"N_dn\": 28,\n    \"nn_term\": true\n  },\n  \"cluster\": \"8 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)\",\n  \"instance_id\": \"tJ/square_64_O_h8_J0.4\",\n  \"rows\": [\n    {"
+  },
+  {
+    "id": "tJ/square_64_O_h8_J0.4",
+    "ref": "main",
+    "sha": "68083b9c382eaa679dbfda36b6e85197f5d3f1a1",
+    "content": "{\n  \"model\": \"tJ\",\n  \"lattice\": \"square\",\n  \"n_sites\": 64,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"t\": 1,\n    \"J\": 0.4,\n    \"N_up\": 28,\n    \"N_dn\": 28,\n    \"nn_term\": true\n  },\n  \"cluster\": \"8 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)\",\n  \"instance_id\": \"tJ/square_64_O_h8_J0.4\",\n  \"rows\": [\n    {"
+  },
+  {
+    "id": "tJ/rectangular-8x10_80_O_h10_J0.4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "628583b90193c331c95b0d82ce64fd29a915c2c5",
+    "content": "{\n  \"model\": \"tJ\",\n  \"lattice\": \"rectangular-8x10\",\n  \"n_sites\": 80,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"t\": 1,\n    \"J\": 0.4,\n    \"N_up\": 35,\n    \"N_dn\": 35,\n    \"nn_term\": true\n  },\n  \"cluster\": \"8 x 10 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)\",\n  \"instance_id\": \"tJ/rectangular-8x10_80_O_h10_J0.4\",\n  \"rows\": [\n    {"
+  },
+  {
+    "id": "tJ/rectangular-8x10_80_O_h10_J0.4",
+    "ref": "main",
+    "sha": "628583b90193c331c95b0d82ce64fd29a915c2c5",
+    "content": "{\n  \"model\": \"tJ\",\n  \"lattice\": \"rectangular-8x10\",\n  \"n_sites\": 80,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"t\": 1,\n    \"J\": 0.4,\n    \"N_up\": 35,\n    \"N_dn\": 35,\n    \"nn_term\": true\n  },\n  \"cluster\": \"8 x 10 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)\",\n  \"instance_id\": \"tJ/rectangular-8x10_80_O_h10_J0.4\",\n  \"rows\": [\n    {"
+  },
+  {
+    "id": "tJ/rectangular-8x12_96_O_h12_J0.4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "7d30a1ccfef4b232ffa972316b95568eda5012ef",
+    "content": "{\n  \"model\": \"tJ\",\n  \"lattice\": \"rectangular-8x12\",\n  \"n_sites\": 96,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"t\": 1,\n    \"J\": 0.4,\n    \"N_up\": 42,\n    \"N_dn\": 42,\n    \"nn_term\": true\n  },\n  \"cluster\": \"8 x 12 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)\",\n  \"instance_id\": \"tJ/rectangular-8x12_96_O_h12_J0.4\",\n  \"rows\": [\n    {"
+  },
+  {
+    "id": "tJ/rectangular-8x12_96_O_h12_J0.4",
+    "ref": "main",
+    "sha": "7d30a1ccfef4b232ffa972316b95568eda5012ef",
+    "content": "{\n  \"model\": \"tJ\",\n  \"lattice\": \"rectangular-8x12\",\n  \"n_sites\": 96,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"t\": 1,\n    \"J\": 0.4,\n    \"N_up\": 42,\n    \"N_dn\": 42,\n    \"nn_term\": true\n  },\n  \"cluster\": \"8 x 12 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)\",\n  \"instance_id\": \"tJ/rectangular-8x12_96_O_h12_J0.4\",\n  \"rows\": [\n    {"
+  },
+  {
+    "id": "tJ/square_144_O_h18_J0.4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "012850d35edc20d10a1d48986894589abfe70a51",
+    "content": "{\n  \"model\": \"tJ\",\n  \"lattice\": \"square\",\n  \"n_sites\": 144,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"t\": 1,\n    \"J\": 0.4,\n    \"N_up\": 63,\n    \"N_dn\": 63,\n    \"nn_term\": true\n  },\n  \"cluster\": \"12 x 12 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)\",\n  \"instance_id\": \"tJ/square_144_O_h18_J0.4\",\n  \"rows\": [\n    {"
+  },
+  {
+    "id": "tJ/square_144_O_h18_J0.4",
+    "ref": "main",
+    "sha": "012850d35edc20d10a1d48986894589abfe70a51",
+    "content": "{\n  \"model\": \"tJ\",\n  \"lattice\": \"square\",\n  \"n_sites\": 144,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"t\": 1,\n    \"J\": 0.4,\n    \"N_up\": 63,\n    \"N_dn\": 63,\n    \"nn_term\": true\n  },\n  \"cluster\": \"12 x 12 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)\",\n  \"instance_id\": \"tJ/square_144_O_h18_J0.4\",\n  \"rows\": [\n    {"
+  }
+]
