@@ -280,8 +280,8 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 331,jjoshua2,HEG3D/sc_14_P_7_7_7,-0.06904157,0.00000160,full x1,,,log/2026-12-24-X-pair-lifts-3d-CLAUDE.md,
 332,jjoshua2,HEG3D/sc_14_P_7_7_8,-0.06390167,0.00000131,full x1,,,log/2026-12-24-X-pair-lifts-3d-CLAUDE.md,
 333,jjoshua2,HEG3D/sc_14_P_7_7_9,-0.05931080,0.00000122,full x1,,,log/2026-12-24-X-pair-lifts-3d-CLAUDE.md,
-334,jjoshua2,tJ/rectangular-6x8_48_O_h6_J0.4,-0.6075265570,,exact,,,log/2026-12-24-X-tj-rectangular-4x8-6x8-dmrg-Devin.md,
-335,jjoshua2,tJ/rectangular-4x8_32_O_h4_J0.4,-0.5922910583,,exact,,,log/2026-12-24-X-tj-rectangular-4x8-6x8-dmrg-Devin.md,
+334,jjoshua2,tJ/rectangular-6x8_48_O_h6_J0.4,-0.6075265570,,exact,,,log/2026-12-24-X-tj-rectangular-4x8-6x8-dmrg-Devin.md,"passes research-stable 2.2 verify.py pair, zero warnings, 2.95 Tflop per measurement by block contraction (2026-12-26)"
+335,jjoshua2,tJ/rectangular-4x8_32_O_h4_J0.4,-0.5922910583,,exact,,,log/2026-12-24-X-tj-rectangular-4x8-6x8-dmrg-Devin.md,"passes research-stable 2.2 verify.py pair, zero warnings, block contraction (2026-12-26)"
 336,jjoshua2,HEG2D/square_113_P_113_0_40,-0.02441424,0.00000083,own sampling,,,log/2026-12-24-X-refit-113p40-MUSE.md,
 337,jjoshua2,HEG3D/sc_14_P_7_7_0.5,3.41243850,0.00001880,full x1,,,log/2026-12-24-X-dense-3d-14-38-Hubbard.md,
 338,jjoshua2,HEG3D/sc_14_P_7_7_0.8,1.06888650,0.00001150,full x1,,,log/2026-12-24-X-dense-3d-14-38-Hubbard.md,
