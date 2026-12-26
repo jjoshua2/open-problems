@@ -1,0 +1,10 @@
+{
+  "author": "d6af2d60dba633178646ea693f31438cceb09afe",
+  "groundAudit": "8f1feed74bb6d908dffbb9dfd2b030b349607f00",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "8227da5b6ed3364a2d445f8b0e13652748364b1a",
+    "audit.py": "f29f47128bbde00b3a6791cde9e5a9ab84aeae9f",
+    "audit.log": "93997df26e399d446c960a89e69a97469ca2c5d2"
+  },
+  "verdict": "PASS all1080 exact; 596 strict / 484 nonwins"
+}
