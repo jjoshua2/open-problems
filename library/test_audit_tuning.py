@@ -16,6 +16,23 @@ def read(path):
 
 
 class Checkpoints(unittest.TestCase):
+    def test_queue_preserves_history_and_incomplete_runs(self):
+        import audit_queue as q
+        rows_by_pr = {r["pr"]: r for r in q.checklist()}
+        self.assertEqual(sum(r["group"] == "original open" for r in rows_by_pr.values()), 44)
+        self.assertEqual({n for n, r in rows_by_pr.items() if r["group"] == "earlier capped"},
+                         {"40", "93", "130", "139"})
+        self.assertIn("--q04", rows_by_pr["40"]["reproduce"])
+        self.assertNotIn("--q04", rows_by_pr["85"]["reproduce"])
+        self.assertNotEqual(rows_by_pr["40"]["checkpoint_sha256"], recheck.checkpoint(40)["weights_sha256"])
+        row = recheck.checkpoint(85)
+        failed = json.loads((q.HERE / "85-pair.json").read_text())
+        self.assertEqual(q.check_attempt(row, failed), "failed")
+        with self.assertRaises(ValueError):
+            q.check_attempt(row, dict(failed, status="passed"))
+        with self.assertRaises(ValueError):
+            q.check_attempt(recheck.checkpoint(64), failed)
+
     def test_q04_pins_are_unambiguous(self):
         cards = read(recheck.Q04.parent / "accelerated.csv")
         older = {r["pr"]: r for r in read(recheck.PREVIOUS)}

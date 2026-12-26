@@ -2,6 +2,16 @@
 
 Use the [agent commands](../../VERIFICATION.md) and [checkpoint audit](../../VERIFIER_AUDIT.md). A change in how a measurement is labeled does not change the energy. Keep old and new runs separate. Only QMBL can publish an official measurement.
 
+## Find a checkpoint
+
+Use the [recheck queue](queue.csv) for the exact command, code revision, SHA-256, archived seed matches and research pair outcomes. The 86 rows comprise the 44 originally flagged open checkpoints, four closed ones, four earlier capped states and 34 other accelerated combinations. This is an inventory of evidence. Only the first group describes the size of the original open issue. The other accelerated entries are included for provenance, even when the two bugs have no known effect.
+
+- If `superseded` is true the command selects the earlier Q-04 weights. Inspect the PR before starting a new measurement. Choose a new output directory if one already exists. Keep the exact seeds on a retry after an allocation failure.
+- A blank step comparison means neither build has a complete two-seed comparison in the table. A zero means neither seed matched. `q04_would_continue` counts the seeds where the newer rule would still be warming up at the archived step.
+- The historical Q-04 verdict and the new `research_pair_passed` are different columns. False in the latter means no passing standard pair in this follow-up. Check the filenames and corresponding outcomes in order for failed and incomplete runs.
+
+Rebuild the checklist offline with `python "$INDEX/library/audit_queue.py" > queue.csv`. It checks input hashes, sampler identities, outcomes and the recorded build for the archived attempts. It cannot authenticate third-party artifacts or replace a run of the scorer.
+
 ## Which numbers changed
 
 [PR changes](updates.csv) and [scope changes](scope_delta.csv) extend the [original scope](../scope.csv) through upstream PR #534. Replace on the key `pr,instance` and retain rows absent from the delta. This covers 435 PRs from jjoshua2, including the schema PR #88 and 444 energy entries. At the scan, 389 entries were open and 55 were closed, including merges. The historical [RESULTS table](../../RESULTS.md) still refers to the December 24 inventory. Its labels have been corrected separately.
