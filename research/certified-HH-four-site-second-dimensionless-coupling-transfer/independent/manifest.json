@@ -1,0 +1,14 @@
+{
+  "author": "3dfbcc32817dab2bca175de00aa337ea9e2732fa",
+  "verdict": "PASS",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "2b4d21897809482179a72c6cc5ac70b5274497a2",
+    "alternate-row.js": "b232d8f13dbb67326a07464b53311a02146f7bb4",
+    "row-results.json": "3e35570cfafecf4057a59059f4c00ac6d2dc876b",
+    "old-fixed-q-controls.json": "f976e173b2316324d9d7fcae0befcecbd91b86fd",
+    "initial-clipped-controls.json": "8c5ff977dc12cb6c85c1cded2526fa8e19934367",
+    "alternate-endpoints.js": "9545c5b4f4f5d8eeb351367d6afa08e0f886cfe1",
+    "endpoint-results.json": "e55b6804ffe58b002d4357213de77fecfccdbb58",
+    "source-readback.json": "04972305ec4e5a876861d8a3b1d737eacc8a2eba"
+  }
+}
