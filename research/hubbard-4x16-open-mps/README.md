@@ -21,6 +21,13 @@ Our converged ladder (ysnake ordering, properly converged per stage): chi150 ≈
 4. **Plateau diagnosis needs care**: on 3x4 a chi64 run plateaued 1.469 mHa above exact and noise-restart did not escape it — but chi128 converged to 0.107 mHa, proving the plateau was the true chi64 floor, not a local minimum. Do not read every plateau as optimizer failure.
 5. Exact-referenced small-system ladder (converged, variances measured exactly): gaps 1.3313/0.3451/0.1200/0.00197 at SU2 chi 8/16/32/128 with pairwise power-law exponent converging 2.22 → 1.41 → 1.148 onto the committed universal p ≈ 1.15-1.25, and omega = var/gap monotone increasing 3.0 → 14.8 — the high-energy-residual mechanism quantified.
 
+## Updates, afternoon of 2026-12-26
+
+- **Ordering on width-4 strips is a marginal lever.** Converged chi300 comparison on Hubbard 4x6 n20: ysnake -0.7191519 vs compressed-Hilbert -0.7164842 — snake-type wins by 2.7 mHa/site, worth only ~1.15x effective bond dimension at the observed chi-scaling gains. Heisenberg 6x6 square saturates at chi120-200 for both orderings (within 0.6 mHa of exact) and cannot discriminate; a frustrated square testbed is needed for the square-geometry question, which remains open.
+- **Exact variance measurement at production chi is expensive.** Exact H2 contraction of the dense-chi3287 tJ 6x8 state exceeded 43 minutes and 54 GB RSS without finishing (killed to protect the box). Scaling data point at small size: 12-site dense-chi325 H2 cost 42 s. Feasibility of the chi500-1000 ladder measurements is being calibrated directly; if cubic scaling holds, compression of the squared MPO (validated exact, 324 -> 155 bond, 1.3e-12 agreement, sparsity-aware implementation pending) becomes the critical path for variance work at chi above ~1500 dense.
+- **Converged production ladder so far:** chi500 = -0.667254302/site, chi750 converging through -0.6773 at sweep 39. With the paper's extrapolated exact (-0.685544/site) gaps read 18.3 mHa at chi500; the chi-scaling exponent beta is rising (0.53 -> 0.94) as the asymptotic regime approaches, consistent with the alpha diagnostic of E-243.
+- **Stripe warning from the paper:** the 4x16 ground state at this doping is a vertical stripe and the paper needed pinning fields to select it. Metastable wrong-stripe convergence is a real risk for any plain-DMRG assault; check hole densities before trusting any converged energy.
+
 ## What would change the verdict
 
 - Ordering optimization delivering ~3x effective-chi multiplication (test in progress, see ordering-comparison experiment)
