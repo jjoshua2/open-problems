@@ -1,0 +1,6 @@
+independent maximum-rep row intertwiner all [[[0, 0], 576, 544], [[0, 1], 512, 544], [[1, 0], 480, 480], [[1, 1], 480, 480]] trace weight 2048
+alternate ceil reversed block (0, 0) 576 544
+alternate ceil reversed block (0, 1) 512 544
+alternate ceil reversed block (1, 0) 480 480
+alternate ceil reversed block (1, 1) 480 480
+all137 alternate ceiling/reversed parity directed trace intervals overlap exactly

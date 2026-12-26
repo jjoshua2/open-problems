@@ -1,0 +1,7 @@
+exact Pauli prefix 0 words 1 0 interval PASS
+exact Pauli prefix 1 words 29 10 interval PASS
+exact Pauli prefix 2 words 355 260 interval PASS
+exact Pauli prefix 3 words 2441 2770 interval PASS
+exact Pauli prefix 4 words 10695 16578 interval PASS
+exact Pauli prefix 5 words 32762 65394 interval PASS
+exact Pauli prefix 6 words 77040 190718 interval PASS

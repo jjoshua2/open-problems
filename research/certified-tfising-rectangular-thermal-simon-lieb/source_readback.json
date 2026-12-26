@@ -1,0 +1,29 @@
+[
+  [
+    "data/TFIsing/square_256_P_3.05.json",
+    "24b4870b4c26011178f17154943345a98150d3f7",
+    [
+      "24b4870b4c26011178f17154943345a98150d3f7",
+      "24b4870b4c26011178f17154943345a98150d3f7"
+    ],
+    true
+  ],
+  [
+    "data/TFIsing/square_64_P_3.05.json",
+    "3d97ed6fc6965e1c848bbc50162b41b2182e5404",
+    [
+      "3d97ed6fc6965e1c848bbc50162b41b2182e5404",
+      "3d97ed6fc6965e1c848bbc50162b41b2182e5404"
+    ],
+    true
+  ],
+  [
+    "tdl/TFIsing/square_inf_3.04438.json",
+    "6f0f8a5aefd1d48ae2565491f455cd3354c4127a",
+    [
+      "6f0f8a5aefd1d48ae2565491f455cd3354c4127a",
+      "6f0f8a5aefd1d48ae2565491f455cd3354c4127a"
+    ],
+    true
+  ]
+]

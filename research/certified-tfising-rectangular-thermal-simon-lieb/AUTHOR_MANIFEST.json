@@ -1,0 +1,19 @@
+{
+  "files": {
+    "README.md": "8da07a9072dde4955284dc210ca087711ac21794",
+    "exact.py": "deeb2f34af9a0a5495b7037f15ba8ade19d29dad",
+    "tighten.py": "fefc931837d64ddc84d51482087d57b683e200c4",
+    "literal.py": "7310984dfce47b9d0b94df53b3b78707be2ab146",
+    "screen.py": "b148534b2f1ab4671d5290e60fadb31976717306",
+    "sources.json": "e2433a65bfd4cf983a5054cbbc6e8063ac70c89d",
+    "rows.json": "b29d76caeabf356127301dfed521088a709af5cf",
+    "tight.json": "467c3b13b2d479f2cf9a0cd32caf6353c1f9d647",
+    "replay.log": "ce17e5a57b14b8146c16b0826c21f55f3b6e8edd",
+    "tight.log": "a1c1e774956e3bf9759382569a398123ec9bcb67",
+    "literal.log": "a1625b2f40966f156defc8f7d35a05b9403cabad",
+    "screen.log": "e7352433eff274e511e9984d95699dee2f69493f",
+    "SHA256SUMS": "440f326e0997acae2fb9fffc689257ebe0167e6d"
+  },
+  "scope": "continuous finite-T rectangular directed orbit trace thermal Simon-Lieb",
+  "previous": "0ce0cc6340253a44549433838278db47a6e190b6"
+}
