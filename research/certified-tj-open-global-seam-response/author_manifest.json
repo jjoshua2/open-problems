@@ -1,0 +1,59 @@
+{
+  "scope": "six actual finite open tJ J=.4 global seam-hop response transfers; author candidate",
+  "prior": "9aa3272024db5635825c2b1fcc934779837f29eb",
+  "source_tile": "cc541388d926209fdc52e3d15f61ec792f1c16d4bb2260560029cd6c162841eb",
+  "files": {
+    "AUTHOR_PROOF.md": {
+      "sha": "85b3775cc9db6d14876da8b4c44ab6c22d85e86a",
+      "chars": 7914
+    },
+    "small_car.py": {
+      "sha": "d5fabaaff6aada1c3a9de22d769100a252cabf16",
+      "chars": 10564
+    },
+    "verify.py": {
+      "sha": "d834263c168740a05cd8581eb0d485b7d74efdb1",
+      "chars": 62053
+    },
+    "matching_controls.py": {
+      "sha": "01669e8d08733a9dadd3fd39668ba5d55944f86e",
+      "chars": 32509
+    },
+    "boundary_moments.py": {
+      "sha": "63fd2822bbf7c9290635be695c0bb15c032363db",
+      "chars": 67294
+    },
+    "small_matrices.json": {
+      "sha": "100122375fe33a9596da5de329636d421c219644",
+      "chars": 27682
+    },
+    "rows.json": {
+      "sha": "89a0b839dc900aabcdc1087000157495360a37b7",
+      "chars": 59208
+    },
+    "matching_rows.json": {
+      "sha": "5891d23a3d989680e783a59c76a9f412d9b87a25",
+      "chars": 26013
+    },
+    "boundary_rows.json": {
+      "sha": "8997243dc6502133a54c7edf3f3dc2ac7f4d8b2b",
+      "chars": 4254
+    },
+    "prior_rows.json": {
+      "sha": "8c90db133f4bef0cf10c003c72921b680200a206",
+      "chars": 6397
+    },
+    "tile4.json": {
+      "sha": "b3a0ebbe73128a0436d5e7bf291d7851cb54b038",
+      "chars": 1025
+    },
+    "source_readback.json": {
+      "sha": "46e579b4e352f9b7c19c8b38c5ce4ff1bc5acf38",
+      "chars": 8369
+    },
+    "author_replay.log": {
+      "sha": "70dbebec8268d878ba5cc8a821ada2e30afb766c",
+      "chars": 2265
+    }
+  }
+}

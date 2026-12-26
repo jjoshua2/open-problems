@@ -1,0 +1,278 @@
+[
+  {
+    "sha": "ae94aef35cea5ea6073dae0d6f97be22cacf374f",
+    "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data/tJ/rectangular-4x8_32_O_h4_J0.4.json",
+    "id": "tJ/rectangular-4x8_32_O_h4_J0.4",
+    "params": {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 14,
+      "N_dn": 14,
+      "nn_term": true
+    },
+    "cluster": "4 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+    "rows": [
+      {
+        "energy": -18.896,
+        "sigma": 0.00032,
+        "method": "VMC",
+        "bound_type": "variational"
+      },
+      {
+        "energy": -18.9486033312,
+        "sigma": null,
+        "method": "DMRG",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "sha": "ae94aef35cea5ea6073dae0d6f97be22cacf374f",
+    "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/tJ/rectangular-4x8_32_O_h4_J0.4.json",
+    "id": "tJ/rectangular-4x8_32_O_h4_J0.4",
+    "params": {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 14,
+      "N_dn": 14,
+      "nn_term": true
+    },
+    "cluster": "4 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+    "rows": [
+      {
+        "energy": -18.896,
+        "sigma": 0.00032,
+        "method": "VMC",
+        "bound_type": "variational"
+      },
+      {
+        "energy": -18.9486033312,
+        "sigma": null,
+        "method": "DMRG",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "sha": "7d30a1ccfef4b232ffa972316b95568eda5012ef",
+    "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data/tJ/rectangular-8x12_96_O_h12_J0.4.json",
+    "id": "tJ/rectangular-8x12_96_O_h12_J0.4",
+    "params": {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 42,
+      "N_dn": 42,
+      "nn_term": true
+    },
+    "cluster": "8 x 12 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+    "rows": [
+      {
+        "energy": -59.70048,
+        "sigma": 0.00096,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "sha": "7d30a1ccfef4b232ffa972316b95568eda5012ef",
+    "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/tJ/rectangular-8x12_96_O_h12_J0.4.json",
+    "id": "tJ/rectangular-8x12_96_O_h12_J0.4",
+    "params": {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 42,
+      "N_dn": 42,
+      "nn_term": true
+    },
+    "cluster": "8 x 12 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+    "rows": [
+      {
+        "energy": -59.70048,
+        "sigma": 0.00096,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "sha": "012850d35edc20d10a1d48986894589abfe70a51",
+    "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data/tJ/square_144_O_h18_J0.4.json",
+    "id": "tJ/square_144_O_h18_J0.4",
+    "params": {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 63,
+      "N_dn": 63,
+      "nn_term": true
+    },
+    "cluster": "12 x 12 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+    "rows": [
+      {
+        "energy": -90.76608,
+        "sigma": 0.00144,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "sha": "012850d35edc20d10a1d48986894589abfe70a51",
+    "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/tJ/square_144_O_h18_J0.4.json",
+    "id": "tJ/square_144_O_h18_J0.4",
+    "params": {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 63,
+      "N_dn": 63,
+      "nn_term": true
+    },
+    "cluster": "12 x 12 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+    "rows": [
+      {
+        "energy": -90.76608,
+        "sigma": 0.00144,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "sha": "68083b9c382eaa679dbfda36b6e85197f5d3f1a1",
+    "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data/tJ/square_64_O_h8_J0.4.json",
+    "id": "tJ/square_64_O_h8_J0.4",
+    "params": {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 28,
+      "N_dn": 28,
+      "nn_term": true
+    },
+    "cluster": "8 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+    "rows": [
+      {
+        "energy": -39.17568,
+        "sigma": 0.00128,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "sha": "68083b9c382eaa679dbfda36b6e85197f5d3f1a1",
+    "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/tJ/square_64_O_h8_J0.4.json",
+    "id": "tJ/square_64_O_h8_J0.4",
+    "params": {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 28,
+      "N_dn": 28,
+      "nn_term": true
+    },
+    "cluster": "8 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+    "rows": [
+      {
+        "energy": -39.17568,
+        "sigma": 0.00128,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "sha": "a73d11c8d86cf7678191040996d612aa8b7ee6ea",
+    "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data/tJ/rectangular-6x8_48_O_h6_J0.4.json",
+    "id": "tJ/rectangular-6x8_48_O_h6_J0.4",
+    "params": {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 21,
+      "N_dn": 21,
+      "nn_term": true
+    },
+    "cluster": "6 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+    "rows": [
+      {
+        "energy": -28.99104,
+        "sigma": 0.00096,
+        "method": "VMC",
+        "bound_type": "variational"
+      },
+      {
+        "energy": -29.1013324608,
+        "sigma": null,
+        "method": "DMRG",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "sha": "a73d11c8d86cf7678191040996d612aa8b7ee6ea",
+    "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/tJ/rectangular-6x8_48_O_h6_J0.4.json",
+    "id": "tJ/rectangular-6x8_48_O_h6_J0.4",
+    "params": {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 21,
+      "N_dn": 21,
+      "nn_term": true
+    },
+    "cluster": "6 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+    "rows": [
+      {
+        "energy": -28.99104,
+        "sigma": 0.00096,
+        "method": "VMC",
+        "bound_type": "variational"
+      },
+      {
+        "energy": -29.1013324608,
+        "sigma": null,
+        "method": "DMRG",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "sha": "628583b90193c331c95b0d82ce64fd29a915c2c5",
+    "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data/tJ/rectangular-8x10_80_O_h10_J0.4.json",
+    "id": "tJ/rectangular-8x10_80_O_h10_J0.4",
+    "params": {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 35,
+      "N_dn": 35,
+      "nn_term": true
+    },
+    "cluster": "8 x 10 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+    "rows": [
+      {
+        "energy": -49.424,
+        "sigma": 0.0008,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "sha": "628583b90193c331c95b0d82ce64fd29a915c2c5",
+    "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/tJ/rectangular-8x10_80_O_h10_J0.4.json",
+    "id": "tJ/rectangular-8x10_80_O_h10_J0.4",
+    "params": {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 35,
+      "N_dn": 35,
+      "nn_term": true
+    },
+    "cluster": "8 x 10 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+    "rows": [
+      {
+        "energy": -49.424,
+        "sigma": 0.0008,
+        "method": "VMC",
+        "bound_type": "variational"
+      }
+    ]
+  }
+]

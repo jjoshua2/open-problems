@@ -1,0 +1,206 @@
+[
+  [
+    "tJ/rectangular-4x8_32_O_h4_J0.4",
+    "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    true,
+    "ae94aef35cea5ea6073dae0d6f97be22cacf374f",
+    32,
+    "O",
+    {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 14,
+      "N_dn": 14,
+      "nn_term": true
+    },
+    "4 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+    -18.9486033312
+  ],
+  [
+    "tJ/rectangular-4x8_32_O_h4_J0.4",
+    "main",
+    true,
+    "ae94aef35cea5ea6073dae0d6f97be22cacf374f",
+    32,
+    "O",
+    {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 14,
+      "N_dn": 14,
+      "nn_term": true
+    },
+    "4 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+    -18.9486033312
+  ],
+  [
+    "tJ/rectangular-6x8_48_O_h6_J0.4",
+    "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    true,
+    "a73d11c8d86cf7678191040996d612aa8b7ee6ea",
+    48,
+    "O",
+    {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 21,
+      "N_dn": 21,
+      "nn_term": true
+    },
+    "6 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+    -29.1013324608
+  ],
+  [
+    "tJ/rectangular-6x8_48_O_h6_J0.4",
+    "main",
+    true,
+    "a73d11c8d86cf7678191040996d612aa8b7ee6ea",
+    48,
+    "O",
+    {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 21,
+      "N_dn": 21,
+      "nn_term": true
+    },
+    "6 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+    -29.1013324608
+  ],
+  [
+    "tJ/rectangular-8x10_80_O_h10_J0.4",
+    "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    true,
+    "628583b90193c331c95b0d82ce64fd29a915c2c5",
+    80,
+    "O",
+    {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 35,
+      "N_dn": 35,
+      "nn_term": true
+    },
+    "8 x 10 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+    -49.424
+  ],
+  [
+    "tJ/rectangular-8x10_80_O_h10_J0.4",
+    "main",
+    true,
+    "628583b90193c331c95b0d82ce64fd29a915c2c5",
+    80,
+    "O",
+    {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 35,
+      "N_dn": 35,
+      "nn_term": true
+    },
+    "8 x 10 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+    -49.424
+  ],
+  [
+    "tJ/rectangular-8x12_96_O_h12_J0.4",
+    "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    true,
+    "7d30a1ccfef4b232ffa972316b95568eda5012ef",
+    96,
+    "O",
+    {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 42,
+      "N_dn": 42,
+      "nn_term": true
+    },
+    "8 x 12 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+    -59.70048
+  ],
+  [
+    "tJ/rectangular-8x12_96_O_h12_J0.4",
+    "main",
+    true,
+    "7d30a1ccfef4b232ffa972316b95568eda5012ef",
+    96,
+    "O",
+    {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 42,
+      "N_dn": 42,
+      "nn_term": true
+    },
+    "8 x 12 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+    -59.70048
+  ],
+  [
+    "tJ/square_144_O_h18_J0.4",
+    "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    true,
+    "012850d35edc20d10a1d48986894589abfe70a51",
+    144,
+    "O",
+    {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 63,
+      "N_dn": 63,
+      "nn_term": true
+    },
+    "12 x 12 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+    -90.76608
+  ],
+  [
+    "tJ/square_144_O_h18_J0.4",
+    "main",
+    true,
+    "012850d35edc20d10a1d48986894589abfe70a51",
+    144,
+    "O",
+    {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 63,
+      "N_dn": 63,
+      "nn_term": true
+    },
+    "12 x 12 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+    -90.76608
+  ],
+  [
+    "tJ/square_64_O_h8_J0.4",
+    "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    true,
+    "68083b9c382eaa679dbfda36b6e85197f5d3f1a1",
+    64,
+    "O",
+    {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 28,
+      "N_dn": 28,
+      "nn_term": true
+    },
+    "8 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+    -39.17568
+  ],
+  [
+    "tJ/square_64_O_h8_J0.4",
+    "main",
+    true,
+    "68083b9c382eaa679dbfda36b6e85197f5d3f1a1",
+    64,
+    "O",
+    {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 28,
+      "N_dn": 28,
+      "nn_term": true
+    },
+    "8 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+    -39.17568
+  ]
+]
