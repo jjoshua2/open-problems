@@ -12,6 +12,8 @@ experiments: E-176, E-175
 added: 2026-12-23, Claude
 ---
 
+**December 26, 2026.** [Research-stable 2.4](../../VERIFICATION.md#what-changed-in-24) checks the measured HEG kinetic energies as well as both fresh evaluations. [Benchmarks](../../log/2026-12-26-X-heg-verifier-efficiency-Codex.md) cover 2D and 3D. The upstream proposals on [constant energies](https://github.com/quantum-many-body-leaderboard/verifier/pull/16) and [nonfinite values](https://github.com/quantum-many-body-leaderboard/verifier/pull/17) are independent of the performance changes.
+
 **For new runs, follow [VERIFICATION.md](../../VERIFICATION.md).** The [bundled research scorer](../../verifier/RESEARCH.md) and the [unchanged upstream pin](https://github.com/quantum-many-body-leaderboard/verifier/tree/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be) are separate. The earlier version described below is retained for historical results.
 
 **What it does:** re-measures every entry. It builds the Hamiltonian from the instance file, runs its own Markov chains, and computes the local energy, error bars and convergence checks itself. Matrix product states are contracted exactly. Python with JAX and NetKet. Version 1.14.2 at this commit.

@@ -51,6 +51,28 @@ one assembled from several pull requests, belongs under research even if the bas
 This release does not add QDot2D, the proposed Impurity MPS route or molecular lower-bound
 certificates. Keep those experiments on their dedicated branches and cite the exact revisions.
 
+## What changed in 2.4
+
+HEG runs keep both samplers and FP64 estimators, including the independent finite
+differences, adaptive burn-in, full Ewald sums and all compression maps. The scorer
+checks the kinetic energies that contributed to the score against the independent
+calculation on the same positions, in addition to comparing two fresh evaluations.
+If `kinetic_paths` fails, inspect `recorded_max_diff` and `recorded_mean_gap`.
+In particular, check whether the wavefunction or its derivatives depend on which
+other configurations are in a batch.
+
+Exported HEG states reuse a compiled function within one run. The verifier keeps
+fewer positions in memory and processes the compression maps one at a time.
+[Reproduction instructions](verifier/RESEARCH.md#reproduce-the-cpu-comparisons)
+and the [benchmark log](log/2026-12-26-X-heg-verifier-efficiency-Codex.md) give
+the tested cases and limitations. Finish ongoing pairs on their starting pin.
+For a replay of 2.3 use [the previous verifier](https://github.com/jjoshua2/verifier/commit/4aeb6566713637aa94bbdd84e79a1c10ddc7d096).
+
+Upstream PRs [#16](https://github.com/quantum-many-body-leaderboard/verifier/pull/16)
+and [#17](https://github.com/quantum-many-body-leaderboard/verifier/pull/17) propose
+the earlier constant-energy sampler and finite-value checks separately. The
+`--upstream` pin remains unchanged.
+
 ## What changed in 2.3
 
 For a new state implementation the optional `probe` command can reveal a broken symmetry,
@@ -214,7 +236,7 @@ it automatically for Impurity, `ed-gate`, `lower-bind` and `lower-check`. The fi
 and the first upstream run require GitHub access. Clean detached checkouts are cached under
 `~/.cache/qmbl-verifier` or `QMBL_VERIFIER_CACHE`. Keep results elsewhere.
 
-This snapshot pairs [research-stable 2.3](https://github.com/jjoshua2/verifier/commit/4aeb6566713637aa94bbdd84e79a1c10ddc7d096)
+This snapshot pairs [research-stable 2.4](https://github.com/jjoshua2/verifier/commit/4f7505e76178f79dcd06a3a032a24abcd2b79f96)
 with [QMBL v1.14.3](https://github.com/quantum-many-body-leaderboard/verifier/commit/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be).
 For maintainers, test changes in [the fork](https://github.com/jjoshua2/verifier/tree/research-stable),
 then from the index worktree run the commands below. Review the diff and commit the entire
