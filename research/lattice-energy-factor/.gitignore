@@ -1,0 +1,3 @@
+libpair.so
+__pycache__/
+entry/*.so
