@@ -2,6 +2,8 @@
 
 This is a finite 4×3 torus at six electrons, hopping t = 1 and diagonal hopping t′ = −0.3 in both diagonal directions. Use the 3 up, 3 down sector and on-site repulsion U ≥ 0. The ordinary kinetic gap at the filling edge is .4. The [error forecast](GAP.md) assigns zero initial tied-shell gain. It predicts a two-step error of .00986 per site at U = 13. The measured error is .05034. A different initial spin state solves this example.
 
+The [all-U proof](CROSSINGS.md) establishes the complete ground-spin sequence 0 → 2 → 3 and narrows both crossings to intervals of width $10^{-14}$. The first certificates below are inputs to that proof.
+
 ## The exact competing state
 
 Set x = 0,…,3 and y = 0,…,2. Take the following six real orbital columns with their one-electron eigenvalues.
@@ -33,7 +35,7 @@ The [block calculation](blocks.csv) uses the 16 sign combinations. Each basis co
 | 7 | −11.255391 | −11.425624 | −11.200000 | −11.425624 |
 | 13 | −10.715168 | −11.155381 | −11.200000 | −11.200000 |
 
-These are numerical **total** energies. At U = 7 the missed symmetry accounts for about .01419 of the .02021 error per site. At U = 13 it accounts for .04040 of .05034. [Tracking two block minima](ferro_locate.py) places the ++++ versus +--+ crossing near U = 4.80578755 and the +--+ crossing with the saturated state near U = 11.51494703. The first crossing is a numerical comparison of two blocks only.
+These are numerical **total** energies. At U = 7 the missed symmetry accounts for about .01419 of the .02021 error per site. At U = 13 it accounts for .04040 of .05034. [Tracking two block minima](ferro_locate.py) places the ++++ versus +--+ crossing near U = 4.80578755 and the +--+ crossing with the saturated state near U = 11.51494703. That numerical calculation compares two blocks for the early crossing. The [subsequent proof](CROSSINGS.md) checks all 16.
 
 This is a finite-size example with a particular diagonal hopping and filling. It supports testing competing spin sectors even at a nonzero free gap. It does not imply the same order on the two large stripe cells or a thermodynamic phase transition.
 

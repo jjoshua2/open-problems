@@ -36,7 +36,9 @@ def verify(lib,M,W,d,z,num,bits,c,power):
     n=len(d);den=2**bits
     assert abs(z).max()<=32 and M.data.max()<2**25 and M.data.min()>-2**25
     A=den*M.toarray()
-    A.flat[::n+1]+=W*(c*den+10*num*d)
+    cden=int(c*den)
+    assert cden==c*den and abs(cden)<=130*den and abs(num)<=14*den
+    A.flat[::n+1]+=W*(cden+10*num*d)
     if z.any():A+=den*np.outer(z,z)
     h=A.astype(float)/den
     h.flat[::n+1]-=2.**-20 if power==39 else .375
