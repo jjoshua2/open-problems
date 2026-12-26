@@ -1,0 +1,44 @@
+{
+  "status": "independent PASS",
+  "author": "4248ac2c722955859cec4260ad5432374f6fccdc",
+  "priorPair": "3a0bc54acc4309c0b834e75e063bce474f1ec8f6",
+  "stats": {
+    "positiveRows": 10,
+    "blocks": 157,
+    "gersh": 118,
+    "pivots": 3025,
+    "negativeRows": 4,
+    "negativeBlocks": 67,
+    "negativeDiagBlocks": 11,
+    "erasedPairs": [
+      2178,
+      2178,
+      2178
+    ],
+    "pairEntries": 38416,
+    "nonzero": 4636,
+    "sourceMatches": 20
+  },
+  "files": {
+    "INDEPENDENT_AUDIT.md": "f8bdf9a113930778d61bb2bd7472949539d9b0b9",
+    "alternate.js": "ae8e6ec0f117abb31150e4dc356fd8e9c7d34aac",
+    "pair_summary.json": "78b8a71a75b5b8c25762960d49d276ba46f0e39b",
+    "exact_stats.json": "928d4ccb437741110a73e12e2fa333bf21a7f7c7",
+    "source_readback.json": "2d965f1793adb14dbca11c9f63c8d378fbb525f0",
+    "bound_results.json": "2ce413d709413b6be15bd575269182d2d37a2d00",
+    "row-00.json": "044d0cdec1597857edc5cd2daa7a1540df210240",
+    "row-01.json": "65704fa1001a6d3e2c3063a69163f6bcc8105a3f",
+    "row-02.json": "d74f586653f69d8f7a7422cff2c32be99c61f1fc",
+    "row-03.json": "7ead8492b11e8bc1c8c3fa71593fffead80b17ea",
+    "row-04.json": "a02a77161f0b7fab5faa7575b340f617a83c8d17",
+    "row-05.json": "390ac4c13746d2f557044690303b77fcf010ca1c",
+    "row-06.json": "392b776a8e2328dcd05d30eac6f93d8af0755b0f",
+    "row-07.json": "b7ee87889a5ca8eed69f0d7df8007c9583ee89a7",
+    "row-08.json": "ba91f918c934034fb1a1b68f80ae6bff34b3e7fd",
+    "row-09.json": "29303c5bf3cc67e10422bc52e79eb5ea792262a4",
+    "row-10.json": "13673847275fa6b0101dc533cee460d2a95c65e0",
+    "row-11.json": "8b47c24d307d33c5be82b4aeb1a5fb8fff3ad928",
+    "row-12.json": "54ff174e00468077a31ba3ee4842edb23ca0e69e",
+    "row-13.json": "940b2a02dfe88474b35f6140c1ce209dd83f4290"
+  }
+}

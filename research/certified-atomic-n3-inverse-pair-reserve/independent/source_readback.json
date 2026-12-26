@@ -1,0 +1,238 @@
+{
+  "source": [
+    {
+      "id": "Be_q0_s0_none",
+      "sourcePin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "pin_sha": "4bdab68a8d3378cd5ef9a2879a1d1b88a42c529b",
+      "live_sha": "4bdab68a8d3378cd5ef9a2879a1d1b88a42c529b",
+      "n": 4,
+      "params": {
+        "element": "Be",
+        "Z": 4,
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 2,
+        "basis": "none"
+      },
+      "path": "data/Atom/Be_q0_s0_none.json"
+    },
+    {
+      "id": "B_q0_s1_none",
+      "sourcePin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "pin_sha": "3f13f499f3d10f9e66395ea714a5172eaa5b1bbc",
+      "live_sha": "3f13f499f3d10f9e66395ea714a5172eaa5b1bbc",
+      "n": 5,
+      "params": {
+        "element": "B",
+        "Z": 5,
+        "charge": 0,
+        "N_up": 3,
+        "N_dn": 2,
+        "basis": "none"
+      },
+      "path": "data/Atom/B_q0_s1_none.json"
+    },
+    {
+      "id": "C_q0_s0_none",
+      "sourcePin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "pin_sha": "bc028efd7fa619def6b9ab50753871f9b0e30a92",
+      "live_sha": "bc028efd7fa619def6b9ab50753871f9b0e30a92",
+      "n": 6,
+      "params": {
+        "element": "C",
+        "Z": 6,
+        "charge": 0,
+        "N_up": 3,
+        "N_dn": 3,
+        "basis": "none"
+      },
+      "path": "data/Atom/C_q0_s0_none.json"
+    },
+    {
+      "id": "C_q0_s2_none",
+      "sourcePin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "pin_sha": "036532dba6774a629054bb2096428c24d860a43b",
+      "live_sha": "036532dba6774a629054bb2096428c24d860a43b",
+      "n": 6,
+      "params": {
+        "element": "C",
+        "Z": 6,
+        "charge": 0,
+        "N_up": 4,
+        "N_dn": 2,
+        "basis": "none"
+      },
+      "path": "data/Atom/C_q0_s2_none.json"
+    },
+    {
+      "id": "C_q1_s1_none",
+      "sourcePin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "pin_sha": "28c10c5d6d084388924d4f57ce2af97e70a03149",
+      "live_sha": "28c10c5d6d084388924d4f57ce2af97e70a03149",
+      "n": 5,
+      "params": {
+        "element": "C",
+        "Z": 6,
+        "charge": 1,
+        "N_up": 3,
+        "N_dn": 2,
+        "basis": "none"
+      },
+      "path": "data/Atom/C_q1_s1_none.json"
+    },
+    {
+      "id": "Li_q0_s1_none",
+      "sourcePin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "pin_sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+      "live_sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+      "n": 3,
+      "params": {
+        "element": "Li",
+        "Z": 3,
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 1,
+        "basis": "none"
+      },
+      "path": "data/Atom/Li_q0_s1_none.json"
+    },
+    {
+      "id": "N_q0_s1_none",
+      "sourcePin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "pin_sha": "9cdd0baf363188c8ccfa90eade78df95155d9c5d",
+      "live_sha": "9cdd0baf363188c8ccfa90eade78df95155d9c5d",
+      "n": 7,
+      "params": {
+        "element": "N",
+        "Z": 7,
+        "charge": 0,
+        "N_up": 4,
+        "N_dn": 3,
+        "basis": "none"
+      },
+      "path": "data/Atom/N_q0_s1_none.json"
+    },
+    {
+      "id": "N_q0_s3_none",
+      "sourcePin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "pin_sha": "a101ca287b8f545f29e0f286d471831bdaa185bd",
+      "live_sha": "a101ca287b8f545f29e0f286d471831bdaa185bd",
+      "n": 7,
+      "params": {
+        "element": "N",
+        "Z": 7,
+        "charge": 0,
+        "N_up": 5,
+        "N_dn": 2,
+        "basis": "none"
+      },
+      "path": "data/Atom/N_q0_s3_none.json"
+    },
+    {
+      "id": "O_q0_s0_none",
+      "sourcePin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "pin_sha": "0b692c6889a04953649e52570b34149bb7dd80f2",
+      "live_sha": "0b692c6889a04953649e52570b34149bb7dd80f2",
+      "n": 8,
+      "params": {
+        "element": "O",
+        "Z": 8,
+        "charge": 0,
+        "N_up": 4,
+        "N_dn": 4,
+        "basis": "none"
+      },
+      "path": "data/Atom/O_q0_s0_none.json"
+    },
+    {
+      "id": "O_q0_s2_none",
+      "sourcePin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "pin_sha": "ce5dd9744d545b9dda543c4dd56d6a19c6ff9966",
+      "live_sha": "ce5dd9744d545b9dda543c4dd56d6a19c6ff9966",
+      "n": 8,
+      "params": {
+        "element": "O",
+        "Z": 8,
+        "charge": 0,
+        "N_up": 5,
+        "N_dn": 3,
+        "basis": "none"
+      },
+      "path": "data/Atom/O_q0_s2_none.json"
+    }
+  ],
+  "head": "3192476726d69baf2476f9417c4ec173ee02a49c",
+  "ledger": "876bed3661149bfa96d8a0e488c34d87f58e7d2f",
+  "strict": [
+    {
+      "id": "Be_q0_s0_none",
+      "active": "-159/10",
+      "target": "-1553/100",
+      "gain": "37/100",
+      "line": "Atom/Be_q0_s0_none,-159/10,-159/10,-15.9,-15.9,1,ATOM-INVERSE-PAIR-DISTANCE,ready; independently audited full continuum fixed species lower; stronger reported literature retained where applicable,Exact atomic inverse pair-distance continuum lower improvements,7420,2,cf8ace9c6fb4986146c6ca77e702c4d96a105ac8,https://github.com/jjoshua2/open-problems/blob/7c70be477b5cb310658e67429ca30c77ac8e2e67/CERTIFIED_LOWER_BOUNDS.md#L7420"
+    },
+    {
+      "id": "B_q0_s1_none",
+      "active": "-2693/100",
+      "target": "-2623/100",
+      "gain": "7/10",
+      "line": "Atom/B_q0_s1_none,-2693/100,-2693/100,-26.93,-26.93,1,ATOM-INVERSE-PAIR-DISTANCE,ready; independently audited full continuum fixed species lower; stronger reported literature retained where applicable,Exact atomic inverse pair-distance continuum lower improvements,7421,3,cf8ace9c6fb4986146c6ca77e702c4d96a105ac8,https://github.com/jjoshua2/open-problems/blob/7c70be477b5cb310658e67429ca30c77ac8e2e67/CERTIFIED_LOWER_BOUNDS.md#L7421"
+    },
+    {
+      "id": "C_q0_s0_none",
+      "active": "-4173/100",
+      "target": "-4048/100",
+      "gain": "5/4",
+      "line": "Atom/C_q0_s0_none,-4173/100,-4173/100,-41.73,-41.73,1,ATOM-INVERSE-PAIR-DISTANCE,ready; independently audited full continuum fixed species lower; stronger reported literature retained where applicable,Exact atomic inverse pair-distance continuum lower improvements,7422,3,cf8ace9c6fb4986146c6ca77e702c4d96a105ac8,https://github.com/jjoshua2/open-problems/blob/7c70be477b5cb310658e67429ca30c77ac8e2e67/CERTIFIED_LOWER_BOUNDS.md#L7422"
+    },
+    {
+      "id": "C_q0_s2_none",
+      "active": "-4173/100",
+      "target": "-4048/100",
+      "gain": "5/4",
+      "line": "Atom/C_q0_s2_none,-4173/100,-4173/100,-41.73,-41.73,1,ATOM-INVERSE-PAIR-DISTANCE,ready; independently audited full continuum fixed species lower; stronger reported literature retained where applicable,Exact atomic inverse pair-distance continuum lower improvements,7423,3,cf8ace9c6fb4986146c6ca77e702c4d96a105ac8,https://github.com/jjoshua2/open-problems/blob/7c70be477b5cb310658e67429ca30c77ac8e2e67/CERTIFIED_LOWER_BOUNDS.md#L7423"
+    },
+    {
+      "id": "C_q1_s1_none",
+      "active": "-3973/100",
+      "target": "-393/10",
+      "gain": "43/100",
+      "line": "Atom/C_q1_s1_none,-3973/100,-3973/100,-39.73,-39.73,1,ATOM-INVERSE-PAIR-DISTANCE,ready; independently audited full continuum fixed species lower; stronger reported literature retained where applicable,Exact atomic inverse pair-distance continuum lower improvements,7424,3,cf8ace9c6fb4986146c6ca77e702c4d96a105ac8,https://github.com/jjoshua2/open-problems/blob/7c70be477b5cb310658e67429ca30c77ac8e2e67/CERTIFIED_LOWER_BOUNDS.md#L7424"
+    },
+    {
+      "id": "Li_q0_s1_none",
+      "active": "-2003099422961/250000000000",
+      "target": "-799/100",
+      "gain": "5599422961/250000000000",
+      "line": "Atom/Li_q0_s1_none,-2003099422961/250000000000,-2003099422961/250000000000,-8.012397691844001,-8.012397691844001,1,ATOM-SPIN-PAIR-TEMPLE,\"ready, original stronger continuum floor; independent exact replay\",Spin-resolved continuum lithium pair-Temple certificate (2026-12-25),6055,3,cf8ace9c6fb4986146c6ca77e702c4d96a105ac8,https://github.com/jjoshua2/open-problems/blob/7c70be477b5cb310658e67429ca30c77ac8e2e67/CERTIFIED_LOWER_BOUNDS.md#L6055"
+    },
+    {
+      "id": "N_q0_s1_none",
+      "active": "-14945427750620862948913445115883626397/247673658021754830846908928000000000",
+      "target": "-5849/100",
+      "gain": "458995492928422892677741917163626397/247673658021754830846908928000000000",
+      "line": "Atom/N_q0_s1_none,-14945427750620862948913445115883626397/247673658021754830846908928000000000,-14945427750620862948913445115883626397/247673658021754830846908928000000000,-60.34322693012474,-60.34322693012474,1,ATOM-SHELL-CAPPED,\"ready, original rigorous continuum floor\",Capped-radius atomic continuum radial shell bounds (2026-12-25 UTC),4681,2,cf8ace9c6fb4986146c6ca77e702c4d96a105ac8,https://github.com/jjoshua2/open-problems/blob/7c70be477b5cb310658e67429ca30c77ac8e2e67/CERTIFIED_LOWER_BOUNDS.md#L4681"
+    },
+    {
+      "id": "N_q0_s3_none",
+      "active": "-14945427750620862948913445115883626397/247673658021754830846908928000000000",
+      "target": "-5849/100",
+      "gain": "458995492928422892677741917163626397/247673658021754830846908928000000000",
+      "line": "Atom/N_q0_s3_none,-14945427750620862948913445115883626397/247673658021754830846908928000000000,-14945427750620862948913445115883626397/247673658021754830846908928000000000,-60.34322693012474,-60.34322693012474,1,ATOM-SHELL-CAPPED,\"ready, original rigorous continuum floor\",Capped-radius atomic continuum radial shell bounds (2026-12-25 UTC),4682,2,cf8ace9c6fb4986146c6ca77e702c4d96a105ac8,https://github.com/jjoshua2/open-problems/blob/7c70be477b5cb310658e67429ca30c77ac8e2e67/CERTIFIED_LOWER_BOUNDS.md#L4682"
+    },
+    {
+      "id": "O_q0_s0_none",
+      "active": "-15155807118065299215057816923233213/183228344422133826713497600000000",
+      "target": "-8074/100",
+      "gain": "361950589422214046210020699233213/183228344422133826713497600000000",
+      "line": "Atom/O_q0_s0_none,-15155807118065299215057816923233213/183228344422133826713497600000000,-15155807118065299215057816923233213/183228344422133826713497600000000,-82.71540719239556,-82.71540719239556,1,ATOM-SHELL-CAPPED,\"ready, original rigorous continuum floor\",Capped-radius atomic continuum radial shell bounds (2026-12-25 UTC),4687,2,cf8ace9c6fb4986146c6ca77e702c4d96a105ac8,https://github.com/jjoshua2/open-problems/blob/7c70be477b5cb310658e67429ca30c77ac8e2e67/CERTIFIED_LOWER_BOUNDS.md#L4687"
+    },
+    {
+      "id": "O_q0_s2_none",
+      "active": "-15155807118065299215057816923233213/183228344422133826713497600000000",
+      "target": "-8074/100",
+      "gain": "361950589422214046210020699233213/183228344422133826713497600000000",
+      "line": "Atom/O_q0_s2_none,-15155807118065299215057816923233213/183228344422133826713497600000000,-15155807118065299215057816923233213/183228344422133826713497600000000,-82.71540719239556,-82.71540719239556,1,ATOM-SHELL-CAPPED,\"ready, original rigorous continuum floor\",Capped-radius atomic continuum radial shell bounds (2026-12-25 UTC),4688,2,cf8ace9c6fb4986146c6ca77e702c4d96a105ac8,https://github.com/jjoshua2/open-problems/blob/7c70be477b5cb310658e67429ca30c77ac8e2e67/CERTIFIED_LOWER_BOUNDS.md#L4688"
+    }
+  ]
+}

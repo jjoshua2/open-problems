@@ -1,0 +1,44 @@
+# Full hydrogenic n=3 pair-distance reserve without n3 many-electron ED
+
+OpenAI agent-assisted exact continuum lower transfer, pending independent audit. Same actual ten all-electron nonrelativistic fixed-species atoms/ion as previous inverse-pair proof, freshly matching official pin and main bytes. No Gaussian basis/truncation claim, no spin/phase/upper claim. Total Ha.
+
+| Actual atomic source suffix | prior active lower | new exact lower | gain |
+|---|---:|---:|---:|
+| Be_q0_s0_none | −15.90 | −15.53 | .37 |
+| B_q0_s1_none | −26.93 | −26.23 | .70 |
+| C_q0_s0_none | −41.73 | −40.48 | 1.25 |
+| C_q0_s2_none | −41.73 | −40.48 | 1.25 |
+| C_q1_s1_none | −39.73 | −39.30 | .43 |
+| Li_q0_s1_none | −8.012397691844 | −7.99 | .022397691844 |
+| N_q0_s1_none | −60.34322693012474 | −58.49 | 1.853226930124746 |
+| N_q0_s3_none | −60.34322693012474 | −58.49 | 1.853226930124746 |
+| O_q0_s0_none | −82.71540719239556 | −80.74 | 1.97540719239556 |
+| O_q0_s2_none | −82.71540719239556 | −80.74 | 1.97540719239556 |
+
+Comparators exact rational in comparators.json. All current registry gains strictly proved, not official records. Seco 1989 neutral atom lower values as *reported* in Hofacker arXiv:2610.34480v1 Table1 (https://arxiv.org/html/2610.34480v1) Be −16.06, B −26.76, C −40.86, N −58.73, O −80.75: the respective new bounds beat these tabulated numbers, but not independently replayed Seco witnesses or global records. O difference only .01 Ha versus displayed reported floor. Hofacker second column is explicitly conditional on unproved assumptions; do not label it rigorous. Li reported Ireland et al 2022 −7.478090346 (https://pmc.ncbi.nlm.nih.gov/articles/PMC8796283/) remains MUCH stronger, exact target nonwin here. C+ no global literature claim. All nominal upper values of source are separate. Prior exact n≤2 author+peer archived at d5f5050670a7f198bf71f82353c828a9b8bb5449 and credited.
+
+## Full compressed distance
+
+Extend spatial projectors P (n≤2, rank5) by Q (entire n=3, rank9); T=P+Q. At unit nuclear charge use common integration measure d³x/(4π) as before. Unnormalized hydrogenic 3s radial (27−18r+2r²)e^(−r/3), 3p radial r(6−r)e^(−r/3) with direction n_i, 3d radial r²e^(−r/3) with polynomials n_x n_y,n_x n_z,n_y n_z,n_x²−n_y²,2n_z²−n_x²−n_y². All 14 mutually orthogonal exact by radial factorial moments and sphere monomials. Exact norms in pair.json (all positive). Complete n=3, no missing 3d degenerate states. One-body exact spectral lower h≥e1 P1+e2(P−P1)+e3 Q+e4(1−T), e_j=−Z²/(2j²). Exterior includes all n≥4 and continuum.
+
+Ordered spatial pair span T⊗T dimension196, unnormalized metric diagonal G_ij=norm_i norm_j. Dmat_ab=⟨basis_a,|x−y|basis_b⟩ exact symmetric positive definite (strict positivity of multiplication distance). Compute using prior distance expansion for r<s derived by multiplying Coulomb Legendre series:
+a_l(r,s)=−r^l s^(1−l)/(2l−1)+r^(l+2)s^(−l−1)/(2l+3).
+Now orbital products at most degree4 on unit sphere (including d-d), hence only l≤4 exact. P_l polynomials through4, dot powers multinomial sphere integrals, radial s=r+t factorial expansion, both orders. No floating quadrature. All196×196 metric entries, D symmetric and pair swap symmetric;4636 nonzero entries,123 cached radial integrals. All625 n≤2 submatrix entries reproduce previous independent-ready full pair matrix exactly. Inverse inequality from prior proof still applies, d⁻¹≥T⊗T (compression D)^−1 T⊗T by optimizing 2Re⟨ψ,φ⟩−⟨φ,dφ⟩ in T⊗T. All remaining pair interaction residual PSD. Scaling by Z positive.
+
+## Block upper for D and row-specific inverse reserve
+
+Categorize each ordered orbital pair by c=number of n3 orbitals ∈{0,1,2}. Keep every offdiagonal Dmat entry only if both row and column c=0 (25-dimensional old core block). Erase all other offdiagonal entries and add to **each diagonal** S_i=Σ_{j erased}|Dmat_ij|w_j/w_i, w_i positive rational with w_i=t_c * floor(sqrt(10^24/G_i)). t0=1, t1,t2 fixed among (3/20,1/40),(1/5,1/40),(3/20,1/20). These were selected by preliminary numerical screen; no optimality proof. Exact integer sqrt; no square-root uncertainty. Difference Dhatmat−Dmat symmetric, weighted diagonally dominant nonnegative diagonal, hence PSD exactly by positive similarity and Gershgorin; no floating assumption. Equivalently sum per erased pair of rank-one PSD 2×2 matrices with diagonal entries |Dij|w_j/w_i and |Dij|w_i/w_j and offdiag −Dij. Each erased pair spent once; block0 entries untouched except diagonal shift, full upper bound valid. Pair swap symmetry preserved by weights (same G/category), and symmetrized two-body operation respects exchange. Dhat⊒D≻0 in exact metric, so inverse order D⁻¹⊒Dhat⁻¹. Coordinate core block inverse B=Dhatmat_core⁻¹ G_core (not unnormalized inverse mistaken for coordinate matrix); all625 residuals exact, 25 positive pivots each of three choices. Q-category entries are diagonal inverse G_i/Dhat_ii (positive rational). For c=1 retain Q1[a]=min over all n3 orbital partners of fixed core orbital a, both orders. For c=2 retain global min Q2. These lower coefficients preserve each pair exactly once, no double spending with core matrix; c0, c1, c2 are disjoint mutually orthogonal pair classes. Uniform comparator Q1_min across core all orbitals has weaker scope. Shell-specific Q1 improves slightly without changing full distance or core block inverse.
+
+## Exact continuum reduction without n3 ED
+
+For each species, wedge decomposition into P,Q,(1−T), summing all local counts u,d (0..5 each capped by global species), u3,d3 (0..9 capped by remaining), exterior arbitrary. Surrogate c0 acts only on P and conserves P counts, with signed unordered wedge coefficient B_ij,kl−B_ij,lk including spin delta and CAR insertion/removal signs. c1 bound is **diagonal** by core orbital occupation and total n3 number m3, c2 bound by m3(m3−1)/2; units Z. For each core mask, compute exterior scalar
+V_out=−Z² m3/18 −Z²(N−u−d−m3)/32 + Z m3 Σ_{occupied core a} Q1[a] + Z Q2 m3(m3−1)/2.
+Take min over all feasible u3,d3 separately for each diagonal mask. This is a valid lower relaxation for every block since offdiagonal c0 matrix independent of n3 count, replacing each diagonal by smaller value gives Loewner lower. No assertion actual occupation commuting with true H or local n3 counts fixed. It discards only nonnegative residual and relaxes diagonal terms. The exterior factor is full continuum Hilbert, no basis cutoff. No need to diagonalize n3 many-body space or retain its spin/angular eigenvectors; all spin populations allowed by fixed global species. Max core Fock dimension100 for tested counts. Metric G_F product of exact single orbital norms, H coordinate matrix checked metric symmetry. All core one-body energies exact bare hydrogenic.
+
+## Outward integer proof
+
+For each block check exact weighted Gersh lower first (positive weights rational inverse metric sqrt scale). Failing that, to certify target t form symmetric A=G_F(H−t I) exactly rational. With S=10^12 compute K_ij=floor(S A_ij) (true floor, including negatives), symmetric. Difference SA−K entries in [0,1), hence operator norm ≤dimension d by absolute row sum. Thus SA⊒K−dI; prove integer K−dI≻0 via fraction-free Bareiss all exact divisions and positive leading pivots. Rounding is a mathematically conservative lower, not precision-based acceptance. All157 blocks/3025 positive Bareiss pivots in final ten rows, others Gersh. All ten actual fixed-sector endpoints pass. Max Fock100 and no n3 ED. Inverse pair rational denominator size made outward integer rounding useful instead of huge common denominators; this is a controlled exact conversion.
+
+Negative targets: uniform Q1 at reported O Seco−80.75 fails both actual O Mz sectors (exact diagonal below target in u,d=2,3 and3,2), whereas shell-resolved version now certifies stronger −80.74. Li stronger reported target −7.478090346 fails exact diagonal. C+ aggressive −38.48 fails exact diagonal, reduced to −39.30 (different selected weight). Negative rounded pivots alone would only disqualify that particular sufficient certificate; here separate exact diagonal below target establishes failure of corresponding fixed surrogate (NOT actual energy). All numerical grid and eigen proposals retained, not used as proof; same nuclear charge and geometry, no benchmark positions. Source raw pin/live and stronger credited literature preserved. No arbitrary extension to n≥4 beyond valid exterior lower.
+
+Replay node verify.js or hosted main(). Returns complete pair matrix, block bounds, exact positives and negative uniform controls; compare pair.json,pair_block_bounds.json,exact_rows.json,negative_rows.json. Author executed all pieces exact in hosted JS; no shell/VM. Numerical screen files are diagnostic; exact proof standalone. No branch/registry edits before independent audit.

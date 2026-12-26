@@ -1,0 +1,17 @@
+{
+  "positiveRows": 10,
+  "blocks": 157,
+  "gersh": 118,
+  "pivots": 3025,
+  "negativeRows": 4,
+  "negativeBlocks": 67,
+  "negativeDiagBlocks": 11,
+  "erasedPairs": [
+    2178,
+    2178,
+    2178
+  ],
+  "pairEntries": 38416,
+  "nonzero": 4636,
+  "sourceMatches": 20
+}

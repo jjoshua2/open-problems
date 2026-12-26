@@ -7422,3 +7422,20 @@ Exact full continuum dilation at fixed neutral H chain length, unit geometry and
 | Atom/C_q0_s0_none | -4173/100 Ha | -4173/100 | ATOM-INVERSE-PAIR-DISTANCE | ready; independently audited full continuum fixed species lower; stronger reported literature retained where applicable |
 | Atom/C_q0_s2_none | -4173/100 Ha | -4173/100 | ATOM-INVERSE-PAIR-DISTANCE | ready; independently audited full continuum fixed species lower; stronger reported literature retained where applicable |
 | Atom/C_q1_s1_none | -3973/100 Ha | -3973/100 | ATOM-INVERSE-PAIR-DISTANCE | ready; independently audited full continuum fixed species lower; stronger reported literature retained where applicable |
+
+## Exact atomic full n3 inverse-pair continuum lower improvements
+
+[Exact full n3 pair-distance and count-relaxed continuum proof](research/certified-atomic-n3-inverse-pair-reserve/README.md), [independent PASS](research/certified-atomic-n3-inverse-pair-reserve/independent/INDEPENDENT_AUDIT.md), [all exact rows and controls](research/certified-atomic-n3-inverse-pair-reserve/exact_rows.json). Ten strict existing finite lower gains, no new ID. Full 196-dimensional hydrogenic n≤3 pair metric, weighted rank-one erasure gives a Loewner upper on positive distance, metric inverse gives lower Coulomb reserve, shell-specific c1 and c2 plus full exterior n≥4 and exact spinful wedge sectors. No truncated many-body basis. Independent all38,416 pair entries, three 25-pivot inverses,157 Fock blocks/3025 positive rounded integer pivots, four uniform-reserve target nonwins (67 blocks/11 exact negative diagonals). Be/B/C/N/O neutral floors now exceed Seco 1989 values as reported by Hofacker (arXiv:2610.34480v1 Table1; O only .01 Ha relative to displayed number); no Seco proof replay or global record, no unconditional Hofacker conjectural column; stronger Li −7.478090346 reported conditional on estimated spectral anchor, not independently certified unconditional. C+ exact own comparison only. Prior floors, source and all controls preserved. No upper/physical/TDL changes.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Be_q0_s0_none | -1553/100 Ha | -1553/100 | ATOM-N3-INVERSE-PAIR-RESERVE | ready; independently audited full continuum fixed species lower; external literature comparisons reported only |
+| Atom/B_q0_s1_none | -2623/100 Ha | -2623/100 | ATOM-N3-INVERSE-PAIR-RESERVE | ready; independently audited full continuum fixed species lower; external literature comparisons reported only |
+| Atom/C_q0_s0_none | -4048/100 Ha | -4048/100 | ATOM-N3-INVERSE-PAIR-RESERVE | ready; independently audited full continuum fixed species lower; external literature comparisons reported only |
+| Atom/C_q0_s2_none | -4048/100 Ha | -4048/100 | ATOM-N3-INVERSE-PAIR-RESERVE | ready; independently audited full continuum fixed species lower; external literature comparisons reported only |
+| Atom/C_q1_s1_none | -393/10 Ha | -393/10 | ATOM-N3-INVERSE-PAIR-RESERVE | ready; independently audited full continuum fixed species lower; external literature comparisons reported only |
+| Atom/Li_q0_s1_none | -799/100 Ha | -799/100 | ATOM-N3-INVERSE-PAIR-RESERVE | ready; independently audited full continuum fixed species lower; external literature comparisons reported only |
+| Atom/N_q0_s1_none | -5849/100 Ha | -5849/100 | ATOM-N3-INVERSE-PAIR-RESERVE | ready; independently audited full continuum fixed species lower; external literature comparisons reported only |
+| Atom/N_q0_s3_none | -5849/100 Ha | -5849/100 | ATOM-N3-INVERSE-PAIR-RESERVE | ready; independently audited full continuum fixed species lower; external literature comparisons reported only |
+| Atom/O_q0_s0_none | -8074/100 Ha | -8074/100 | ATOM-N3-INVERSE-PAIR-RESERVE | ready; independently audited full continuum fixed species lower; external literature comparisons reported only |
+| Atom/O_q0_s2_none | -8074/100 Ha | -8074/100 | ATOM-N3-INVERSE-PAIR-RESERVE | ready; independently audited full continuum fixed species lower; external literature comparisons reported only |
