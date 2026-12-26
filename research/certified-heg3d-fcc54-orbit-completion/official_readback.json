@@ -1,0 +1,16 @@
+[
+  {
+    "repository": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "path": "data/HEG3D/fcc_54_P_27_27_2.json",
+    "ref": "main",
+    "sha": "98567112622db36ff0b060b0643a9cfdfc09b2df",
+    "identical": true
+  },
+  {
+    "repository": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "path": "data/HEG3D/fcc_54_P_27_27_2.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "98567112622db36ff0b060b0643a9cfdfc09b2df",
+    "identical": true
+  }
+]

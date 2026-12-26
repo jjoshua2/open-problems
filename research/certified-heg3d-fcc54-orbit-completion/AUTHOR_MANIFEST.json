@@ -1,0 +1,19 @@
+{
+  "description": "FCC54 exact signed orbit completion and representative row verification, candidate pending independent audit",
+  "sourceCommit": "2824e56612905143e5cd97cbb6ad385b446f28ae",
+  "sourcePath": "research/deterministic-fcc54-cid",
+  "basis": "6a31e30759c68fa6a60d85451d4af744c23838b1",
+  "coefficients": "c2f29ae8ffc4e9763f217f670233340a5d73a61b",
+  "priorContraction": "f6358f277e80fa12c87505060ac4b941a7b149cf",
+  "files": {
+    "README.md": "814c392e020835b475f569d2d5b1a60d3a408eaa",
+    "orbit_fcc.py": "1ddc6df6bc43fb856958e556d8568581da3cbb57",
+    "cert_math_fcc.py": "6a9fe8373e0fc10d9ca2525a77b732c9e89ef543",
+    "old.log": "dc30b1898db61141b0e6d35fe62013207a6eddf5",
+    "truncated.log": "a5447737fd11f8a06e3ebf006a73a0fc415c6d3a",
+    "full.log": "e249416ebff4a6f3ecd9866011d4954b44250f19",
+    "intervals.log": "344c7bb01d73fd7fb36f0adb474704717103a782",
+    "official.json": "98567112622db36ff0b060b0643a9cfdfc09b2df",
+    "complete.log": "9adce6f52d6252927d1160b98192d8414d40ead6"
+  }
+}

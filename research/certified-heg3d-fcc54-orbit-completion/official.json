@@ -1,0 +1,56 @@
+{
+  "model": "HEG3D",
+  "lattice": "fcc",
+  "n_sites": 54,
+  "boundary": "P",
+  "params": {
+    "N_up": 27,
+    "N_dn": 27,
+    "rs": 2,
+    "twist": "Gamma"
+  },
+  "instance_id": "HEG3D/fcc_54_P_27_27_2",
+  "rows": [
+    {
+      "energy": 0.23004,
+      "sigma": 0.00108,
+      "energy_variance": null,
+      "dof": 54,
+      "einf": null,
+      "v_score": null,
+      "method": "FN-DMC",
+      "ansatz": null,
+      "method_detail": "Slater-Jastrow wave function, Ewald interaction; DMC time step 0.003 a.u., target population 800, expansion orders Nu=Neta=8",
+      "method_as_published": "SJ-DMC [Slater-Jastrow wave function, Ewald interaction; DMC time step 0.003 a.u., target population 800, expansion orders Nu=Neta=8] (arXiv:1001.5002)",
+      "family": "DMC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "I. G. Gurtubay, R. Gaudoin & J. M. Pitarke, Benchmark quantum Monte Carlo calculations of the ground-state kinetic, interaction and total energy of the three-dimensional electron gas, J. Phys.: Condens. Matter 22, 065501 (2010), arXiv:1001.5002, doi:10.1088/0953-8984/22/6/065501",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:1001.5002 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "0.00426(2)",
+        "note": "Table 1, N=54, column 'SJ DMC Ewald'; sources/1001.5002.txt line 273; printed in Ha per electron; version read: arXiv text in sources/; journal copy not read; qmbl-verify 2026-10-19 SP7-heg3d-tfising#198: reference \"I G Gurtubay, R Gaudoin and J M Pitarke, Benchmark Quantum Monte Carlo calculations of the ground-state kinetic, interaction, and total energy of the three-dimensional electron gas, J. Phys.: Condens. Matter 22, arXiv:1001.5002, doi:10.1088/0953-8984/22/6/065501\" -> \"I. G. Gurtubay, R. Gaudoin & J. M. Pitarke, Benchmark quantum Monte Carlo calculations of the ground-state kinetic, interaction and total energy of the three-dimensional electron gas, J. Phys.: Condens. Matter 22, 065501 (2010), arXiv:1001.5002, doi:10.1088/0953-8984/22/6/065501\" (Value, sigma, cell and bound type verified; the citation lacks the article number and year (J. Phys.: Condens. Matter 22, 065501 (2010), from the DOI 10.1088/0953-8984/22/6/065501 and the arXiv journa) | No Hartree-Fock energy is printed. The text states the interaction used: 'Coulomb finite-size effects were reduced by using the MPC scheme, where the Hartree energy is calculated with the Ewald interaction while the xc energy is calculated using 1/r within the minimum image convention' (txt lines 234-238). The MPC columns are therefore NOT the Ewald Hamiltonian of RULES 12.2. The 'Ewald' column of Table 1 (SJ-DMC) is the usual Ewald interaction (txt line 264 and text lines 'using the usual 1/r Ewald interaction'). The Madelung term is not mentioned. Indirect check with QMBL hf.mjs (3 fcc N/2 N",
+        "secondary_of": null
+      },
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "CASINO",
+            "version": "2.1.400",
+            "url": "https://vallico.net/casinoqmc/"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "All the calculations presented in this work have been performed by using the casino code [21]. ... [21] R. J. Needs, M. D. Towler, N .D Drummond, and P. López Ríos. casino version 2.1.400 User Manual. University of Cambridge, Cambridge, 2007.",
+          "location": "arXiv:1001.5002 (sources/1001.5002.txt), Sec. 1 and reference [21]",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/libraries-2026-10-22.json"
+        }
+      }
+    }
+  ]
+}
