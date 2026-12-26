@@ -1,0 +1,13 @@
+{
+  "n": 70,
+  "tag": "FINAL",
+  "su2_dim": 200,
+  "norm_squared": 1.0000000000000029,
+  "spin_squared": 7.424235504089712e-16,
+  "max_sz_dim": 475,
+  "max_block": 65,
+  "max_charge_offset": 3,
+  "max_twosz": 5,
+  "pack_covers_all": true,
+  "balanced_path_fraction": 0.07633602427983077
+}

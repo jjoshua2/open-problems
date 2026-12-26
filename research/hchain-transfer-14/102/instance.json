@@ -1,0 +1,13 @@
+{
+  "model": "Hchain",
+  "lattice": "chain",
+  "n_sites": 102,
+  "boundary": "O",
+  "params": {
+    "N_up": 51,
+    "N_dn": 51,
+    "R": 1.4,
+    "basis": "STO-6G"
+  },
+  "instance_id": "Hchain/chain_102_O_R1.4_sto6g"
+}
