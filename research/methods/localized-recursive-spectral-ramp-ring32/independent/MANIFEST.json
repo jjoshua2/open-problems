@@ -1,0 +1,41 @@
+{
+  "status": "INDEPENDENT PASS",
+  "author": "7c04aee696afb3e71807c9bfe1ea35c3c976881a",
+  "scope": "Typed localized spectral ramp over certified source premises; actual finite fixed16 periodic spinless tV ring32 V4, no phase or broad TDL transfer.",
+  "files": [
+    {
+      "path": "INDEPENDENT_AUDIT.md",
+      "sha": "8dd0ecf88a33c8d07761b500e64e823b56346cf4",
+      "length": 8458
+    },
+    {
+      "path": "independent.js",
+      "sha": "8fe169b3600381aa46d96636e4077789a4c9b6b6",
+      "length": 9021
+    },
+    {
+      "path": "independent-rows.json",
+      "sha": "3cf14f27f639e07c36d286384d742ed3bf939eb3",
+      "length": 146867
+    },
+    {
+      "path": "independent-source.json",
+      "sha": "335e9b177e94c49ac3b93f8f89f2bc2103656bbe",
+      "length": 3901
+    }
+  ],
+  "checks": {
+    "classes": 461,
+    "CARsmallStates": [
+      70,
+      84
+    ],
+    "sameExactAuthorReplay": true,
+    "thermalRows": 40,
+    "strict": 32,
+    "nonwins": 8,
+    "recursiveGains": 24,
+    "allPathDecisionsExact": true,
+    "negativeControls": true
+  }
+}

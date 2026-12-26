@@ -1,0 +1,86 @@
+{
+  "official": [
+    {
+      "path": "data/tV/chain_32_P_16_2.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+      "exact": true,
+      "error": false
+    },
+    {
+      "path": "data/tV/chain_32_P_16_2.json",
+      "ref": "main",
+      "sha": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+      "exact": true,
+      "error": false
+    },
+    {
+      "path": "data/tV/chain_32_P_16_4.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "f37e472ec3710b7a0df4db5289dcd733d1a6eaed",
+      "exact": true,
+      "error": false
+    },
+    {
+      "path": "data/tV/chain_32_P_16_4.json",
+      "ref": "main",
+      "sha": "f37e472ec3710b7a0df4db5289dcd733d1a6eaed",
+      "exact": true,
+      "error": false
+    }
+  ],
+  "lower": [
+    "tV/chain_32_P_16_2,-6172/15625,-197504/15625,-0.395008,-12.640256,32,TV-SMOOTH-CHAIN14-16-CAR,ready; strict independently verified finite ED calibration lower,Exact finite periodic spinless tV enlarged smooth weighted CAR lower,7327,3,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L7327",
+    "tV/chain_32_P_16_4,-59767/250000,-119534/15625,-0.239068,-7.650176,32,TV-SMOOTH-CHAIN14-16-CAR,ready; strict independently verified finite ED calibration lower,Exact finite periodic spinless tV enlarged smooth weighted CAR lower,7328,3,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L7328"
+  ],
+  "lowerCurrent": "59a4cc492af4e2906b5b112f8b67964247d9f2f5",
+  "upper": [
+    "| tV/chain_32_P_16_4 | −254591035222360747473805/1142425154639220631549316 | −2036728281778885979790440/285606288659805157887329 total ≈ −7.131244523137579 | Explicit normalized 28,825-mask integer checker response, 952 exact amplitude orbits, 216,832 signed CAR support links. Improves previous independently verified physical-anchor upper −203719291371/10^12/site (−6.519017323872 total), recorded separately [prior matching anchor](research/certified-tv-chain32-matching-anchor-transfer/README.md); no restricted minimum. | Nominal ED −7.5021616707610725 and DMRG −7.50216163113578 stronger; no record. | [Independent exact proof](research/certified-tv-ring32-v4-checker-response/independent/INDEPENDENT_AUDIT.md) |"
+  ],
+  "upperCurrent": "8defedd08492dfd1b4aa6e71fc722c32e34cd354",
+  "priorMatchingExact": true,
+  "priorPhysicalExact": true,
+  "dependencies": [
+    {
+      "path": "research/certified-shuriken-auxiliary-defect-density/README.md",
+      "sha": "2b0687794f6eb48e10ed001de7a15eb5a6944ecc",
+      "exact": true
+    },
+    {
+      "path": "research/certified-shuriken-auxiliary-defect-density/independent/audit.md",
+      "sha": "100f2b9df0bd2bc315394469addbcec868ad1f2e",
+      "exact": true
+    },
+    {
+      "path": "research/certified-tv-ring32-v4-checker-response/independent/INDEPENDENT_AUDIT.md",
+      "sha": "d281b462b22463194b2a6cad011e87179f8f38e5",
+      "exact": true
+    },
+    {
+      "path": "research/certified-tv-ring32-v4-checker-response/README.md",
+      "sha": "e60700d4f5d04b83c3b760a0324e0a7e16d0023b",
+      "exact": true
+    },
+    {
+      "path": "research/certified-checkerboard-s1-coherent-tetra-chirality/README.md",
+      "sha": "f286086c9ec0fbd1eb1f82e2dc981dc50a5f23ae",
+      "exact": true
+    },
+    {
+      "path": "BEST_CERTIFIED_LOWER_BOUNDS.csv",
+      "sha": "1977b896900d91df9c3c22edb0129c59696ec4ac",
+      "exact": true
+    },
+    {
+      "path": "CERTIFIED_FINITE_VARIATIONAL_UPPERS.md",
+      "sha": "8defedd08492dfd1b4aa6e71fc722c32e34cd354",
+      "exact": true
+    }
+  ],
+  "authorReplay": {
+    "hist": true,
+    "controls": true,
+    "solve": true
+  },
+  "authorManifest": "7c04aee696afb3e71807c9bfe1ea35c3c976881a"
+}
