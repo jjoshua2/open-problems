@@ -424,3 +424,7 @@ More general arbitrary correlated S and trial counting T_r contained in **common
 ### HH4 uniform same-g U2 primary material nonwin
 
 [All controls and independent exact proof](research/certified-HH4-uniform-profile-same-g-coupling-transfer/INDEPENDENT_AUDIT.md). Fixed isolated uniform profile on actual AP32/AP504 U2 g3.16227766017, local physical M6 Rayleigh−.729964681863561 below material gate−.725; max strict potential gain≤.000035318136439; tiny gain remains possible, no O32 or broader profile impossibility. 52 donor q controls1,999,936 exact rows, uniform threshold tests not clipped proposed floors. U1 heldout succeeded separately and is registered. No actual energy upper or phase.
+
+### HH certified positive-q sliding-window MC transfer: actual AP32 heldout nonwin
+
+[Full author+independent replay](research/methods/HH4-dual-q-variational-MC-negative-holdout/INDEPENDENT_AUDIT.md), local four-mode q held fixed after AP4 tuning. AP4 exact off-list win vs tuned coherent scalar, AP8 inconclusive; actual AP32 q−coherent +.0065315071±.0020922004/site, all4 paired means worse and observed q ESS/sec262 vs1053. Descriptive error and host/JIT caveats, not rigorous infinite-sample or speed conclusion. Plain baseline improvement insufficient. All27 raw chains55296 samples, 44 calibration candidates, five exact H²/Rayleigh controls and original q retained. No actual active energy/phase claim or generic q transfer impossibility.
