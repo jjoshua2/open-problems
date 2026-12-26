@@ -2,7 +2,7 @@
 item: X-refit-bcc64b-rs90-verifier2-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-26T13:20Z
 branch: submit-heg3d-bcc64-32-32-90-sjb-crystal-20261221
 ---
