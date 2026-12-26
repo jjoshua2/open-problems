@@ -25,6 +25,7 @@ Energy -22642.2 ± 0.6, from our own sampling, not from the verifier. The listed
 
 - `op_verify.py logpsi-check` passes on 32 configurations against the compiled engine (largest difference 7e-11).
 - Derivatives, gradient and Laplacian of the engine match automatic differentiation of the JAX version in small cells (`train/test_engine.py`).
+- Crowded starts: 72 chains began with a tight cluster of 4 to 232 electrons, squeezed to between 0.6 and 0.12 of its distances. After 1800 moves 68 were back among ordinary configurations, and the other 4 were still loosening at a far lower log psi. No chain ever had a log psi above the largest of 256 ordinary configurations.
 
 ## AI involvement
 
