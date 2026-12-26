@@ -15,9 +15,10 @@ INSTANCES = {
     "64": "7dc43e319b4b41ab5d8bd755e66d0c4bbece9cd4a1d52fd90e57ca33acb5cc66",
     "85": "713b88d1ce27b649a7360b66a9d7c6159be11a41f8f5207bb1118f223adff8ee",
 }
+CURRENT = "93bfcc4760c29f6d48468a032815febfd22f6ccd"
 RELEASES = {
     "71ff5a2be62c46ebd2417a82a247acbdadc0601e": "13434c3e47a47ce415d9933d37781e3e5d14bba1034919fb7c2db4df95ef5e39",
-    "93bfcc4760c29f6d48468a032815febfd22f6ccd": "5b4c9567948585cd50097d771b58386a4c2242844010d910bfd62d0afa63c72a",
+    CURRENT: "5b4c9567948585cd50097d771b58386a4c2242844010d910bfd62d0afa63c72a",
 }
 
 
@@ -92,7 +93,58 @@ def check_attempt(row, run):
         require(summary[k] == entry[k] and math.isclose(summary[k], value, rel_tol=1e-13),
                 f"Bad combination for #{n}")
     require(expected["agreement_sigmas"] <= 2.5, f"Excessive disagreement for #{n}")
+    warnings, unreliable = [], []
+    for card in cards:
+        gates = card["gates"] + card.get("physics_gates", [])
+        require(gates and not any(g["status"] == "fail" for g in gates), f"Failed gate for #{n}")
+        warnings.append([g["name"] for g in gates if g["status"] == "warn"])
+        alpha = (card.get("values") or {}).get("alpha")
+        if ((isinstance(alpha, (int, float)) and math.isfinite(alpha) and alpha < 2)
+                or any(g["name"] == "tails" and "sigma unreliable" in g.get("detail", "")
+                       for g in card["gates"])):
+            unreliable.append(card["seed"])
+    require(summary["warnings"] == warnings and summary["unreliable_sigma_seeds"] == unreliable,
+            f"Missing or incorrect warnings for #{n}")
     return outcome
+
+
+def research_result(row, files):
+    """Expose a single 2.2 attempt with the original seeds even after a technical failure."""
+    n = row["pr"]
+    base = f'python "$INDEX/library/recheck.py" {n}' + (" --q04" if row.get("superseded") else "")
+    output = f' --dir runs/{n}-{row["weights_sha256"][:8]}'
+    standard = []
+    attempts = []
+    for p in files:
+        run = json.loads(p.read_text())
+        outcome = check_attempt(row, run)
+        attempts.append(outcome)
+        plan = run["plan.json"]
+        if plan["provenance"]["verifier_commit"] == CURRENT:
+            standard.append((p.name, plan, run["summary.json"] if outcome == "passed" else None))
+    require(len(standard) <= 1, f"Keep multiple 2.2 attempts separate on #{n}")
+    require(attempts.count("passed") == int(bool(standard and standard[0][2])),
+            f"Unexpected earlier passing pair for #{n}")
+    flags = replay = name = ""
+    result = {}
+    if standard:
+        name, plan, result = standard[0]
+        inputs = plan["inputs"]
+        chunk, hours = int(inputs[inputs.index("--chunk-size")+1]), float(plan["max_hours"])
+        a, b = plan["seeds"]
+        require(chunk > 0 and 0 < hours < math.inf and
+                all(type(x) is int and 0 <= x < 2**32 for x in (a, b)), f"Invalid settings for #{n}")
+        flags = f" --chunk-size {chunk} --max-hours {hours:g}"
+        replay = base + flags + f" --seeds {a} {b}" + output + "-replay"
+        result = result or {}
+    return dict(pair_attempts="|".join(p.name for p in files), outcomes="|".join(attempts),
+                research_pair_passed=bool(result), research_pair_file=name,
+                research_energy=result.get("energy_per_site", ""), research_sigma=result.get("sigma_per_site", ""),
+                research_warnings="|".join(f"{variant}/{gate}" for variant, warnings in
+                                           zip(("first", "second"), result.get("warnings", []))
+                                           for gate in warnings),
+                unreliable_sigma_seeds="|".join(map(str, result.get("unreliable_sigma_seeds", []))),
+                replay_research_pair=replay, reproduce=base + flags + output)
 
 
 def retained_matches(replays, kernel, tuning):
@@ -189,7 +241,6 @@ def checklist():
         if n in cards:
             require(len(warm) == 2 and len(replay) in (0, 2), f"Expected two seeds on #{n}")
         attempt_files = sorted(HERE.glob(n + "-*-pair.json")) + list(HERE.glob(n + "-pair.json"))
-        attempts = [check_attempt(row, json.loads(p.read_text())) for p in attempt_files]
         yield dict(pr=n, also_reported_by="|".join(p for p, source in aliases.items() if source == n),
                    instance=row["instance"], group=group, initial_reason=row["category"],
                    superseded=previous, checkpoint_sha256=target, code_commit=row["code_commit"],
@@ -202,10 +253,7 @@ def checklist():
                    sampled_heg=n in diagnostics, netket_windows=n in spin, spin_repeat=n in repeats,
                    hubbard_windows=n in hubbard,
                    one_sweep_matches=lattice.get((n, 1), ""), full_warmup_matches=lattice.get((n, 256), ""),
-                   pair_attempts="|".join(p.name for p in attempt_files),
-                   outcomes="|".join(attempts), research_pair_passed="passed" in attempts,
-                   reproduce=f'python "$INDEX/library/recheck.py" {n}' + (" --q04" if previous else "")
-                             + f' --dir runs/{n}-{target[:8]}')
+                   **research_result(dict(row, superseded=previous), attempt_files))
 
 
 if __name__ == "__main__":

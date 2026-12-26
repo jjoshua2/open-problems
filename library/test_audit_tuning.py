@@ -59,6 +59,14 @@ class Checkpoints(unittest.TestCase):
                          {"40", "93", "130", "139"})
         self.assertIn("--q04", rows_by_pr["40"]["reproduce"])
         self.assertNotIn("--q04", rows_by_pr["85"]["reproduce"])
+        self.assertIn("--chunk-size 4 --max-hours 8", rows_by_pr["39"]["reproduce"])
+        self.assertNotIn("--seeds", rows_by_pr["39"]["reproduce"])
+        self.assertIn("--seeds 98603901 98603902", rows_by_pr["39"]["replay_research_pair"])
+        self.assertEqual(rows_by_pr["64"]["research_warnings"], "second/tails")
+        self.assertAlmostEqual(rows_by_pr["85"]["research_energy"], -0.1995151630483128)
+        self.assertIn("--chunk-size 4096", rows_by_pr["85"]["replay_research_pair"])
+        self.assertEqual(rows_by_pr["40"]["research_sigma"], "")
+        self.assertEqual(rows_by_pr["40"]["replay_research_pair"], "")
         self.assertNotEqual(rows_by_pr["40"]["checkpoint_sha256"], recheck.checkpoint(40)["weights_sha256"])
         row = recheck.checkpoint(85)
         failed = json.loads((q.HERE / "85-pair.json").read_text())
@@ -104,6 +112,10 @@ class Checkpoints(unittest.TestCase):
         pair = json.loads((q.HERE / "64-pair.json").read_text())
         for name in ("entry.json", "summary.json"):
             pair[name]["sigma_per_site"] *= .5
+        with self.assertRaises(ValueError):
+            q.check_attempt(row, pair)
+        pair = json.loads((q.HERE / "64-pair.json").read_text())
+        pair["summary.json"]["warnings"] = [[], []]
         with self.assertRaises(ValueError):
             q.check_attempt(row, pair)
 

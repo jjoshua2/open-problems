@@ -13,6 +13,9 @@ misclassified archived cards before updating the results table. Keep entries fix
 measurement starts. See [QMBL's proposed guidance](https://github.com/quantum-many-body-leaderboard/open-problems/pull/529).
 The archived runner verifies the state, parameters and instance against recorded SHA-256
 hashes. A PR number alone can refer to several different states.
+For a same-seed replay of an archived 2.2 pair, copy `replay_research_pair` from the
+[queue](audit/followup/queue.csv) at the original pin. Use `reproduce` for a new pair with
+fresh seeds. The queue records the smaller batch and longer time limit used on #39.
 For the archived accelerated Q-04 scorecards use `python "$INDEX/library/recheck.py" PR --q04 --dir NEW`.
 For the later submission snapshot omit `--q04`. The [resubmissions](audit/followup/resubmissions.csv)
 #535, #537 and #538 quote accelerated runs from #151, #114 and #141 respectively.
