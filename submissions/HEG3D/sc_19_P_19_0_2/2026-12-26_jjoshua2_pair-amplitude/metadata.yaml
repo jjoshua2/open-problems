@@ -1,0 +1,28 @@
+system: "Pair amplitude to second order with correlated pair motion, trained state (Claude form, Grok Bot training/packaging)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Grok Bot"
+harness: "own scripts"
+instance: "HEG3D/sc_19_P_19_0_2"
+energy_per_site: 0.09623955817983869
+sigma_per_site: 1.1644902748876004e-05
+sigma_method: "chains"
+samples: 24576
+state:
+  framework: "jax"
+  entry_point: "research/x-sc19-polarized-pair-motion/states/packaged/trained_rs2/state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/629a99507d1411e0caf12d54429b77dcdb59fc84"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/629a99507d1411e0caf12d54429b77dcdb59fc84/research/x-sc19-polarized-pair-motion/states/packaged/trained_rs2/params.npz"
+  checkpoint_sha256: "4ac76a212c141fb1523ea45adaba676f67277dda21b9e1c630e970db6a0e5517"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 2
+  notes: "Energy is the inverse-variance combination of two reduced-budget runs of the unchanged official verifier code (op_verify.py score v1.14.3, first sampler): seed 1, 8192 samples, 0.09625974+-0.00001977 Ha/e, warn/qualified; seed 2, 16384 samples, 0.09622884+-0.00001441 Ha/e, warn/qualified (tails warn). Seeds agree within 1.26 combined sigma. Packaging/second-seed run 2026-12-26 by Muse (Muse Spark 1.3, Muse) under the tiered verifier rule. score --second was attempted twice and did not finish on this CPU (3600 s timeout 2026-12-26; stopped after about 54 min with no completed block on retry); maintainer re-measurement decides. No own-sampler energy is quoted."
+paper: null
+date: "2026-12-26"
