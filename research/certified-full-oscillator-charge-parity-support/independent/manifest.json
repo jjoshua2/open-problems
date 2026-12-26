@@ -1,0 +1,10 @@
+{
+  "author": "59fff45ee6b0990bc4c152f051bc6048c39e199f",
+  "status": "Independent exact PASS; joint parity scope only",
+  "files": {
+    "audit": "be0a679f0ff10dd0a216437e5c74dbab909188b5",
+    "alternate": "aeb4bd94f40c887acb72e94f37576cafb9236677",
+    "rows": "deeb863064a69ffb1a36874f853dd94bda07afd5",
+    "source": "80ade487462dd525097fd7616bf57e649ed2a3ab"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "status": "author exact pending independent review",
+  "files": {
+    "README.md": "d762306e7606e89be13413098ccc99b8d5563c9c",
+    "verify.js": "31a2a01875304d3c781c772f1d4131824aa1f859",
+    "rows.json": "40c3d9aae45c21465f207fd5d0824901080b3f66",
+    "source-readbacks.json": "644bf72159d2453d5ffd318767965ded3698b4f1"
+  },
+  "inputs": {
+    "warm.json": "5febaf80ce76549546d7719f3d52bc6db2a5cf3c",
+    "cold.json": "90bcd89f6155b7162efb728c15cf05883d1852cf"
+  },
+  "dependencies": {
+    "warmAudit": "33a8fa49e1ac0c690eb54abc48441c357d18a021",
+    "coldAudit": "64770e392a03060444c1e759e5c0b4d7632d9f65",
+    "M3Audit": "211464f28f852e1c7d918d4ce5fbe781d57b3415"
+  },
+  "scope": "27 named+4 uniform cold weighted odd event, 21+3 half joint charge event,10 spectral C and10 conditional gains with scoped comparators; no energy/phase",
+  "supersedes": "ba23a165b5f220db112f75415072917e8e6acbd8 (conservative illustrative decimal only, exact rows unchanged)"
+}
