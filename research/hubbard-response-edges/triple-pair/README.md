@@ -1,6 +1,6 @@
 # Full research pair for the three-position 6×32 state
 
-Started 26 December 2026. **In progress.** The [plan](pair-01/plan.json) fixes both independently drawn seeds before scoring. The initial [256-point comparison](pair-01/logpsi.log) passed. This is the unfiltered signed sum with weights 1, √2, 1 using [the reduced-memory build](../BRIDGE_REPLAY.md). The 6×32 #287 parameters are unchanged. The two full samplers are separate from the [matched energy screens](../BRIDGE.md). No score is credited by this plan.
+Started 26 December 2026. **Third attempt in progress.** The [plan](pair-01/plan.json) fixes both independently drawn seeds before scoring. The initial [256-point comparison](pair-01/logpsi.log) passed. This is the unfiltered signed sum with weights 1, √2, 1 using [the reduced-memory build](../BRIDGE_REPLAY.md). The 6×32 #287 parameters are unchanged. The two full samplers are separate from the [matched energy screens](../BRIDGE.md). No score is credited by this plan.
 
 [Index revision](https://github.com/jjoshua2/open-problems/tree/aae307abb903936f78f6f6c3c0880273dc2b9d73) · [Verifier pins](pins.txt) · [Files and SHA-256](inputs.sha256). The instance fingerprint in the plan uses the verifier's canonical JSON encoding. The input list hashes the original bytes. The plan fingerprints the Python entry point. The file manifest also covers the C++ source it compiles.
 
@@ -21,6 +21,20 @@ The per-score time limit was raised to 48 hours for a CPU workload that projecte
 
 [Attempt 1](pair-01/first.log) stopped during warm-up on 26 December. The isolated state process disconnected and the scorer reported a broken pipe. [No usable score](pair-01/summary.json). The cause is unresolved. Memory headroom was low with a separate calculation running, so the retry keeps those jobs apart and uses seven OpenMP workers. The failed attempt had no reported draws or energy. We retained its directory and verified all five input hashes before restarting.
 
-The new [plan](pair-02/plan.json) is byte-identical to the first. The [independent amplitude comparison](pair-02/logpsi.log) passed again. The live pair keeps the full score and gate settings. The only changes to the command above are `OMP_NUM_THREADS=7 MALLOC_ARENA_MAX=2`, `--dir pair-02` and explicit `--seeds 2130453138 255995715`.
+The new [plan](pair-02/plan.json) is byte-identical to the first. The [independent amplitude comparison](pair-02/logpsi.log) passed again. The second attempt kept the full score and gate settings. The only changes to the command above are `OMP_NUM_THREADS=7 MALLOC_ARENA_MAX=2`, `--dir pair-02` and explicit `--seeds 2130453138 255995715`.
 
 [A separate response study](../ACTION_DESIGN.md) uses other draws. None of its fitted factors enter either verification attempt.
+
+## Third attempt
+
+[Attempt 2](pair-02/first.log) reported that the isolated state process exited with signal 9 during warm-up. [No usable score](pair-02/summary.json). System-wide available memory was near 1.1 GiB when the failure was observed. This is consistent with memory pressure. The signal alone cannot establish its cause.
+
+We finished the separate matrix checks before starting [attempt 3](pair-03/plan.json) at 17:52 UTC on 26 December. Available memory at launch was about 5.2 GiB. The plan is again byte-identical, all input hashes matched and the [256-point check](pair-03/logpsi.log) passed with maximum log-magnitude discrepancy 1.251 × 10⁻¹² and zero phase discrepancy. We recorded system memory every 30 seconds locally. The command in the same environment and directory was
+
+```bash
+sha256sum -c inputs.sha256
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=6 OMP_WAIT_POLICY=PASSIVE MKL_NUM_THREADS=1 JAX_PLATFORMS=cpu MALLOC_ARENA_MAX=2 MALLOC_TRIM_THRESHOLD_=262144 XLA_PYTHON_CLIENT_PREALLOCATE=false
+python -u "$INDEX"/verify.py pair --instance-file instance32.json --state python:lean_three32/host_state.py:build --params lean_three32/state.npz --configs refs32.npz --seeds 2130453138 255995715 --max-hours 48 --dir pair-03 2>&1 | tee third.log
+```
+
+Both seeds and both complete scorecards must pass the pinned verifier's gates. An isolated amplitude check alone supplies no energy. If this run stops, carry the exact manifest and original seeds to a quiet machine, preserve all attempted directories and use a fresh output directory. Do not pool partial results.
