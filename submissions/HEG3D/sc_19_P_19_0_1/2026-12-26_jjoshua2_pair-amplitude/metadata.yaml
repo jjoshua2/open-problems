@@ -1,0 +1,28 @@
+system: "Pair amplitude to second order with correlated pair motion, theory state (Claude form, Grok Bot packaging)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Grok Bot"
+harness: "own scripts"
+instance: "HEG3D/sc_19_P_19_0_1"
+energy_per_site: 1.0461433580292183
+sigma_per_site: 1.8797928392349657e-05
+sigma_method: "chains"
+samples: 65536
+state:
+  framework: "jax"
+  entry_point: "research/x-sc19-polarized-pair-motion/states/packaged/theory_rs1/state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/629a99507d1411e0caf12d54429b77dcdb59fc84"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/629a99507d1411e0caf12d54429b77dcdb59fc84/research/x-sc19-polarized-pair-motion/states/packaged/theory_rs1/params.npz"
+  checkpoint_sha256: "d79241352125ca09ce545c218a5a78b5af9e333c51da5f2dbbc2a6f986a6acc2"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 1
+  notes: "Theory state, no training. Verifier confirmation/packaging 2026-12-26 by Muse (Muse Spark 1.3, Muse) under tiered verifier rule; energy from official verifier code run recorded in log.txt. A reduced 16384-sample rerun by Muse on 2026-12-26 timed out at 2400 s under CPU contention with no result and is not quoted."
+paper: null
+date: "2026-12-26"
