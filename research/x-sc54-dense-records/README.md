@@ -123,3 +123,18 @@ Crowded-start checks (0.3, 0.15) from the previous checkpoint remain clean for a
 rs 0.5 damped refit with Claude's trainer (2 steps, 4,000 samples, damp 0.5, 620 parameters): step 0 E 3220431(149), step 1 E 3220487(174), forecast gains 5 and 3 uHa/e per step, step scale 0.10. No improvement visible; the final evaluation step had not finished at 10:16. Saved state after step 0: theory/eval/refit/sc54_rs0.5_refit_after_step0.txt (the running job writes refit/sc54_rs.txt). The filename bug in refit_theory.sh is fixed.
 
 Verifier: another agent's v1.14.3 score (sc_19 polarized rs 1) ran throughout, at 12,288 of 65,536 samples at 10:08, about 7.5 min per 1,024 samples. theory/verify/queue.sh waits until no op_verify score runs, then scores rs 0.5, 1, 2 one at a time with theory/verify/score.sh (seed 1); log theory/verify/queue.log.
+
+
+## Final 2026-12-25 19:45 EST (Hubbard): short-budget v1.14.3 scores, claim done
+
+Short-budget policy (approved 2026-12-24): verifier v1.14.3 `op_verify` score, seed 1, `--min-samples 8192`, all 9 physics gates. `theory/verify/score.sh` now defaults to `MIN_SAMPLES=8192` and quotes the rs tag (the old `$rs_seed1` expansion was empty); set `MIN_SAMPLES=65536` to revert to the full budget. Research only, no upstream PR.
+
+Energies in Ha/e. All three: `qualified: True`, status `warn` only from short-budget sampling diagnostics, zero failed physics gates (madelung, kinetic_paths, kinetic_estimators, continuity, gradient, compression, repeat, antisymmetry, twist all pass).
+
+| row | verifier energy | listed | below listed | z | sampling warnings | file |
+|---|---:|---:|---:|---:|---|---|
+| HEG3D/sc_54_P_27_27_0.5 | 3.22028013(1185) | 3.221226(2) | 945.9 uHa/e | 7.98 | rhat 1.0434, ess, modes | theory/verify/score_sc54_rs0.5_seed1_s8192.json |
+| HEG3D/sc_54_P_27_27_1 | 0.52950791(663) | 0.52973(10) | 222.1 uHa/e | 3.31 | rhat 1.0492, ess, thermalisation, modes | theory/verify/score_sc54_rs1_seed1_s8192.json |
+| HEG3D/sc_54_P_27_27_2 | -0.01409322(487) | -0.014046(8) | 47.2 uHa/e | 0.96 | rhat 1.0478, ess, tails, modes | theory/verify/score_sc54_rs2_seed1_s8192.json |
+
+rs 2 is below listed, but the short-budget z is 0.96 (`beats_qmbl_bar: false`). Our own combined engine sampling was -14130(18) uHa/e, 84 uHa/e below listed (4.8 SE). Own verifier run, short budget. No upstream PR.

@@ -1,0 +1,230 @@
+{
+ "instance_id": "HEG3D/sc_54_P_27_27_0.5",
+ "state": "/workspace/x_sc54_dense/repo/research/x-sc54-dense-records/theory/states/sc_54_P_27_27_0.5/params.npz",
+ "sampler": "all-electron Gaussian Metropolis, 128 chains, 54 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": 173.89512696885166,
+ "sigma_total": 0.006396874951208315,
+ "energy_per_site": 3.2202801290528082,
+ "sigma_per_site": 0.00011846064724459843,
+ "variance_total": 0.29714778565512584,
+ "v_score": null,
+ "einf": null,
+ "dof": 54,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0434"
+  },
+  {
+   "name": "ess",
+   "status": "warn",
+   "detail": "ESS bulk 7510, tail 8018, IAT 1.07"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.03"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z -0.87, halves z -0.16, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "pass",
+   "detail": "Hill tail index 3.49 (sqrt-n 3.49, 0.1% nan)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.039 at +1.09, weight 0.348"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0029599437155183,
+  "e_rhat_bulk": 1.0029599437155183,
+  "e_rhat_folded": 1.001740945752276,
+  "logabs_rhat": 1.0433546074169961,
+  "logabs_rhat_bulk": 1.0433546074169961,
+  "logabs_rhat_folded": 1.01112098575226,
+  "ess_bulk": 7509.53245415223,
+  "ess_tail": 8018.3062285155465,
+  "ess_raw": 7669.997591815984,
+  "iat": 1.0680577017052784,
+  "tau_netket": 0.03402885085263918,
+  "sigma": 0.006396874951208315,
+  "sigma_iat": 0.006224273036328414,
+  "sigma_blocking": 0.006396874951208315,
+  "sigma_chain_means": 0.006180750529815609,
+  "sigma_ratio_max_min": 1.0349673426148058,
+  "blocking_out_of_levels": false,
+  "geweke_z": -0.8707469665529265,
+  "halves_z": -0.15591771973658805,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "alpha": 3.4927631737938767,
+  "alpha_sqrt_n": 3.4927631737938767,
+  "alpha_0p1pct": NaN,
+  "trim_1e-4_shift_iid_sigma": 0.13925836123214108,
+  "acceptance_mean": 1.0,
+  "acceptance_chain_min": 1.0,
+  "acceptance_last_over_first": 1.0,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0390625,
+  "high_chain_delta_logabs": 1.0937132551189492,
+  "mode_weight": 0.3481346874276009,
+  "logabs_chain_median_spread": 2.765291573341038
+ },
+ "n_chains": 128,
+ "n_steps": 64,
+ "n_samples": 8192,
+ "imag_max": 0.0,
+ "wall_s": 1556.6768381670117,
+ "device": "TFRT_CPU_0",
+ "netket": null,
+ "jax": "0.8.3",
+ "host": "grok-bot-vm-421486664",
+ "seed": 1,
+ "n_burn": 2000,
+ "record": {
+  "energy_total": 173.946204,
+  "sigma_total": 0.000108,
+  "energy_per_site": 3.2212259999999997,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "X. Li, Z. Li & J. Chen, Ab initio calculation of real solids via neural network ansatz, Nat. Commun. 13, 7895 (2022), arXiv:2203.15472, doi:10.1038/s41467-022-35627-1"
+ },
+ "margin_per_site": 0.0009458709471914517,
+ "z_vs_record": 7.983547200007202,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "qmbl_record": {
+  "energy_per_site": 3.2202,
+  "bound_type": "extrapolated",
+  "method": "FCIQMC"
+ },
+ "below_references": [
+  {
+   "energy_per_site": 3.22079,
+   "bound_type": "extrapolated",
+   "method": "CCD"
+  },
+  {
+   "energy_per_site": 3.2208699999999997,
+   "bound_type": "projected",
+   "method": "ph-AFQMC"
+  },
+  {
+   "energy_per_site": 3.22112,
+   "bound_type": "projected",
+   "method": "FN-DMC"
+  },
+  {
+   "energy_per_site": 3.2211702573703707,
+   "bound_type": "projected",
+   "method": "CCD"
+  },
+  {
+   "energy_per_site": 3.2214035330185187,
+   "bound_type": "extrapolated",
+   "method": "CCD"
+  },
+  {
+   "energy_per_site": 3.2224500000000003,
+   "bound_type": "projected",
+   "method": "FN-DMC"
+  }
+ ],
+ "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+ "state_hash": "d9092769b955784f",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 1.1102230246251565e-16,
+   "pass": true,
+   "detail": "xi -0.931338189468457 (kappa 1.31299) vs hf.mjs formula -0.931338189468457"
+  },
+  {
+   "name": "kinetic_paths",
+   "value": 2.967777545553501e-06,
+   "pass": true,
+   "mean_gap": 5.712755182685214e-06,
+   "mean_limit": 0.0008709216046832118,
+   "detail": "reverse-over-reverse Hessian trace vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 2.97e-06); mean 231.23410385 vs 231.23410956, gap 5.71e-06 (limit 8.71e-04: 0.1 of the error bar 6.40e-03)"
+  },
+  {
+   "name": "kinetic_estimators",
+   "value": 0.19645209119705093,
+   "pass": true,
+   "status": "pass",
+   "detail": "mean -1/2 (lap + grad^2) log psi 231.78426652 vs mean 1/2 |grad log psi|^2 230.43566497 (difference +1.35e+00 +- 6.86e+00)"
+  },
+  {
+   "name": "continuity",
+   "value": 1.0162037877847752e-11,
+   "pass": true,
+   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+  },
+  {
+   "name": "gradient",
+   "value": 1.7031466727079336,
+   "pass": true,
+   "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 0.806 bohr, times 0.806 bohr (max 1000)"
+  },
+  {
+   "name": "compression",
+   "value": 3.3651643451642372,
+   "pass": true,
+   "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 8 samples of each of 128 chains; largest B 3.37 (electron 51 to 23 x 0.5)"
+  },
+  {
+   "name": "repeat",
+   "value": 0.0,
+   "pass": true,
+   "detail": "log|psi| of 24 samples asked again = the sampler's value (tol 1e-08)"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 1.4210854715202004e-14,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (60 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 1.4210854715202004e-14,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 0.03476373362756736,
+ "local_energy": "verifier Ewald (kappa 1.31299) + kinetic by revrev (reverse-over-reverse Hessian trace)",
+ "variant": "first",
+ "moves": "all",
+ "budget_samples": 8192,
+ "qualified": true,
+ "__METRIC__": 3.2202801290528082,
+ "scorer": "qrec_verify.continuum v1.14.3",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "state_spec": "jax:state.py:build",
+ "state_framework": "jax",
+ "isolation": {
+  "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+  "transport": "jax.export (StableHLO), symbolic batch, derivatives to second order (reverse mode)",
+  "variables_from": "the parameter file, read by the scorer"
+ }
+}
