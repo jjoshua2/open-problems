@@ -1,6 +1,8 @@
 # Coulomb backflow (ChatGPT Codex): learnable backflow projection and angular Jastrow on HEG2D/square_26_P_13_13_50
 
-Prepared by an AI system (Grok Bot), not checked by a person.
+Prepared by an AI system (Grok Bot), not checked by a person. Stated-energy update 2026-12-26 prepared by Muse Spark 1.3 (Muse) at the account owner's direction; not checked by a person.
+
+Stated energy (updated 2026-12-26): Q-04 two full official verifier v1.14.3 runs, 65536 samples each, seeds 3750560232/4266853915, combined **-19824.78 +- 0.27 uHa/e** (`energy_per_site: -0.019824779336670692`, `sigma_per_site: 2.6662254706417436e-07`), both warn/qualified, largest R-hat 1.0389, seeds differ 0.55 sigma, crowded starts clear, claim_ready true, **165.8 uHa/e below listed variational -19659** (Tanatar & Ceperley 1989). Physics gates pass including kinetic_paths/compression; rhat warn both seeds, modes warn one seed. Second sampler not run (disclosed; margin >>3 sigma). State/checkpoint unchanged (sha256 a1d19b40...). The short estimate below is superseded as the entry energy, consistent within 0.2 sigma.
 
 This entry replaces the earlier neural Jastrow and fixed-feature backflow entry of this pull request
 (`2026-12-14_jjoshua2_neural-backflow`) with a lower-energy state on the same instance. The instance is the

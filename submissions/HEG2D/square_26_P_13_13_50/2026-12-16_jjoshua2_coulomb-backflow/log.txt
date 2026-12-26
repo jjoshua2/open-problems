@@ -1,3 +1,5 @@
+Q-04 two full official verifier v1.14.3 runs, 65536 samples each, seeds 3750560232 (-19824.64 +- 0.37 uHa/e, warn/qualified) and 4266853915 (-19824.93 +- 0.39 uHa/e, warn/qualified), combined -19824.78 +- 0.27 uHa/e, largest R-hat 1.0389, seeds differ 0.55 sigma, crowded starts clear, claim_ready true, 165.8 uHa/e below listed variational -19659. Physics gates pass including kinetic_paths/compression; rhat warn both seeds, modes warn one seed. Second sampler not run (disclosed; margin >>3 sigma). Scorecards: research-index data/Q-04-26b50/. Earlier short estimate superseded:
+
 [heg] HEG2D/square_26_P_13_13_50: all-electron Gaussian Metropolis, 128 chains, 26 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 4096 samples; cap 4.0 h; seed 161401
 [heg] burn-in 2000 moves, step 2.871 bohr, 3386.4 s
 [score] E/electron -0.01982506 +- 1.4e-06 Ha, status fail, qualified False
