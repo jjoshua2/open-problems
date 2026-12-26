@@ -1,0 +1,31 @@
+{'ly': 16, 'n': 4096, 'corr_k_z': np.float64(-0.6420334542840322), 'raw_R2': np.float64(0.13910684331212936), 'residual_R2': np.float64(0.17919028046099839), 'linear_R2': np.float64(0.17524682795948843), 'expanded_R2': np.float64(0.19166810012438473)}
+16 full pooled gain se worst vs_pooled se [13.03  3.54 11.82 -0.    0.  ] sign flips 0
+16 full strong gain se worst vs_pooled se [14.73  6.1  12.7   1.7   2.62] sign flips 0
+16 full release gain se worst vs_pooled se [  1.62   8.3   -0.86 -11.42   8.55] sign flips 0
+16 uncontrolled pooled gain se worst vs_pooled se [-10.62  30.86 -20.47  -0.     0.  ] sign flips 0
+16 uncontrolled strong gain se worst vs_pooled se [-27.17  53.47 -43.14 -16.55  22.93] sign flips 0
+16 uncontrolled release gain se worst vs_pooled se [-48.25  93.52 -78.73 -37.63  63.47] sign flips 0
+16 direct_edge pooled gain se worst vs_pooled se [12.74  3.47 11.72 -0.    0.  ] sign flips None
+16 direct_edge strong gain se worst vs_pooled se [13.55  6.08 11.62  0.81  2.81] sign flips None
+16 direct_edge release gain se worst vs_pooled se [ -67.17   89.09 -107.37  -79.9    88.37] sign flips None
+16 direct_damped pooled gain se worst vs_pooled se [13.18  3.5  12.12 -0.    0.  ] sign flips None
+16 direct_damped strong gain se worst vs_pooled se [14.45  6.22 12.39  1.28  2.93] sign flips None
+16 direct_damped release gain se worst vs_pooled se [19.52 17.01  8.28  6.34 17.31] sign flips None
+16 accept 0.8953125 max drift 5.981348749628523e-11
+16 accept 0.9015625 max drift 5.4498627832799684e-12
+16 accept 0.8953125 max drift 5.981348749628523e-11
+16 accept 0.9015625 max drift 5.4498627832799684e-12
+{'ly': 32, 'n': 2048, 'corr_k_z': np.float64(-0.6857536521681592), 'raw_R2': np.float64(0.11765779892611344), 'residual_R2': np.float64(0.1366913480922461), 'linear_R2': np.float64(0.07629536946769322), 'expanded_R2': np.float64(0.1727811683713285)}
+32 full pooled gain se worst vs_pooled se [17.37  3.48 16.26 -0.    0.  ] sign flips 0
+32 full strong gain se worst vs_pooled se [25.21  6.08 23.2   7.84  2.63] sign flips 0
+32 full release gain se worst vs_pooled se [27.64 23.58 17.15 10.26 23.64] sign flips 0
+32 uncontrolled pooled gain se worst vs_pooled se [45.89 25.26 36.32 -0.    0.  ] sign flips 0
+32 uncontrolled strong gain se worst vs_pooled se [76.48 46.4  57.47 30.59 21.47] sign flips 0
+32 uncontrolled release gain se worst vs_pooled se [106.12  70.43  84.9   60.22  46.9 ] sign flips 0
+32 direct_edge pooled gain se worst vs_pooled se [13.82  1.51 13.41 -0.    0.  ] sign flips None
+32 direct_edge strong gain se worst vs_pooled se [18.6   3.19 17.76  4.79  1.79] sign flips None
+32 direct_edge release gain se worst vs_pooled se [ 15.12  74.62 -33.14   1.31  74.85] sign flips None
+32 direct_damped pooled gain se worst vs_pooled se [14.05  1.48 13.7  -0.    0.  ] sign flips None
+32 direct_damped strong gain se worst vs_pooled se [18.89  3.12 18.16  4.84  1.77] sign flips None
+32 direct_damped release gain se worst vs_pooled se [119.11  77.38  60.64 105.05  77.3 ] sign flips None
+32 accept 0.9465625 max drift 5.229594535194337e-12

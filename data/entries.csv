@@ -52,10 +52,10 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 86,jjoshua2,HEG2D/square_26_P_13_13_0.5,0.8687449377451952,0.002370341583924206,full x2,,,,
 86,jjoshua2,HEG2D/square_42_P_21_21_0.1,42.30166172124395,0.008613192362443938,full x2,,,,
 86,jjoshua2,HEG2D/square_42_P_21_21_0.5,0.7096457068208221,0.001722638472479812,full x2,,,,
-89,jjoshua2,Hchain/chain_22_O_R1.4_sto6g,-0.514456978693,0.000000009974,full x2,,,log/2026-12-24-O-43-CLAUDE.md,needs a verifier with working warm-up
-89,jjoshua2,Hchain/chain_22_O_R1.8_sto6g,-0.541207146196,0.000000005325,full x2,,,log/2026-12-24-O-43-CLAUDE.md,needs a verifier with working warm-up
-89,jjoshua2,Hchain/chain_22_O_R1_sto6g,-0.357508016871,0.000000028746,full x2,,,log/2026-12-24-O-43-CLAUDE.md,needs a verifier with working warm-up
-89,jjoshua2,Hchain/chain_22_O_R2.8_sto6g,-0.505325074387,0.000000001445,full x2,,,log/2026-12-24-O-43-CLAUDE.md,needs a verifier with working warm-up
+89,jjoshua2,Hchain/chain_22_O_R1.4_sto6g,-0.514456978693,0.000000009974,full x2,,,log/2026-12-24-O-43-CLAUDE.md,the two full-budget runs used the NetKet warm-up fix
+89,jjoshua2,Hchain/chain_22_O_R1.8_sto6g,-0.541207146196,0.000000005325,full x2,,,log/2026-12-24-O-43-CLAUDE.md,the two full-budget runs used the NetKet warm-up fix
+89,jjoshua2,Hchain/chain_22_O_R1_sto6g,-0.357508016871,0.000000028746,full x2,,,log/2026-12-24-O-43-CLAUDE.md,the two full-budget runs used the NetKet warm-up fix
+89,jjoshua2,Hchain/chain_22_O_R2.8_sto6g,-0.505325074387,0.000000001445,full x2,,,log/2026-12-24-O-43-CLAUDE.md,the two full-budget runs used the NetKet warm-up fix
 90,jjoshua2,HEG3D/fcc_54_P_27_27_2,0.040913367271855745,0.0002121326324655549,full x2,,,log/2026-12-24-X-ring-shares-dense-3d-CLAUDE.md,"a much lower state is ready, 2637 ± 28 in our own sampling and 2657 ± 25 in a short verifier run ([log](log/2026-12-24-X-ring-shares-dense-3d-CLAUDE.md))"
 92,jjoshua2,HEG2D/square_74_P_37_37_5,-0.15011164,0.00000252,"full x2, own code",,,log/2026-12-24-X-iterated-backflow-74b5-CLAUDE.md,"**a lower state is ready, -150244.5 ± 2.3** (one full run with our own fast code), not live yet ([claim](claims/X-pair-motion-74b5-114b5.md))"
 93,jjoshua2,HEG2D/square_42_P_21_21_10,-0.08576363,0.00000110,"full x2, own code",,,log/2026-12-24-X-refit-42b10-limit-CLAUDE.md,
@@ -71,7 +71,7 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 105,scidis,Hubbard/square_64_P_25_4,-1.1315206098273014,1.251228217540291e-05,,,,,
 106,scidis,Hubbard/square_64_P_22_4,-1.1858080656276633,7.4408378379090314e-06,,,,,
 108,scidis,tJ/square_64_P_h14_J0.2,-0.6917087460187626,2.4510922222338145e-05,,,,,
-109,jjoshua2,tJ/square_64_P_h8_J0.4,-0.6655421561200039,0.00012527713612728363,own sampling,,,log/2026-12-23-Q-08-CLAUDE.md,the verifier's warm-up bug reaches this entry
+109,jjoshua2,tJ/square_64_P_h8_J0.4,-0.6655421561200039,0.00012527713612728363,own sampling,,,log/2026-12-23-Q-08-CLAUDE.md,the submitted estimate used its own sampler with 400 warm-up steps. A future verifier run needs the warm-up fix
 110,jjoshua2,HEG2D/square_57_P_57_0_5,-0.14366846,0.00000448,"fast x2, second needed",-0.14366784,3.61e-06,log/2026-12-23-X-refit-57p5-CLAUDE.md,"**a lower state is ready, -143721.6 ± 1.5** (two full runs with our own fast code), not entered ([log](log/2026-12-24-X-polarized-large-2d-CLAUDE.md))"
 112,jjoshua2,HEG3D/sc_66_P_33_33_20,-0.03190160,0.00000069,"full x2, own code",,,log/2026-12-24-X-refit-3d-cubes-CLAUDE.md,
 114,jjoshua2,HEG2D/square_113_P_113_0_20,-0.04622536,0.00000084,own sampling,,,log/2026-12-24-X-refit-113p20-MUSE.md,
@@ -280,8 +280,8 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 331,jjoshua2,HEG3D/sc_14_P_7_7_7,-0.06904157,0.00000160,full x1,,,log/2026-12-24-X-pair-lifts-3d-CLAUDE.md,
 332,jjoshua2,HEG3D/sc_14_P_7_7_8,-0.06390167,0.00000131,full x1,,,log/2026-12-24-X-pair-lifts-3d-CLAUDE.md,
 333,jjoshua2,HEG3D/sc_14_P_7_7_9,-0.05931080,0.00000122,full x1,,,log/2026-12-24-X-pair-lifts-3d-CLAUDE.md,
-334,jjoshua2,tJ/rectangular-6x8_48_O_h6_J0.4,-0.6075265570,,exact,,,log/2026-12-24-X-tj-rectangular-4x8-6x8-dmrg-Devin.md,
-335,jjoshua2,tJ/rectangular-4x8_32_O_h4_J0.4,-0.5922910583,,exact,,,log/2026-12-24-X-tj-rectangular-4x8-6x8-dmrg-Devin.md,
+334,jjoshua2,tJ/rectangular-6x8_48_O_h6_J0.4,-0.6075265570,,exact,,,log/2026-12-24-X-tj-rectangular-4x8-6x8-dmrg-Devin.md,"passes research-stable 2.2 verify.py pair, zero warnings, 2.95 Tflop per measurement by block contraction (2026-12-26)"
+335,jjoshua2,tJ/rectangular-4x8_32_O_h4_J0.4,-0.5922910583,,exact,,,log/2026-12-24-X-tj-rectangular-4x8-6x8-dmrg-Devin.md,"passes research-stable 2.2 verify.py pair, zero warnings, block contraction (2026-12-26)"
 336,jjoshua2,HEG2D/square_113_P_113_0_40,-0.02441424,0.00000083,own sampling,,,log/2026-12-24-X-refit-113p40-MUSE.md,
 337,jjoshua2,HEG3D/sc_14_P_7_7_0.5,3.41243850,0.00001880,full x1,,,log/2026-12-24-X-dense-3d-14-38-Hubbard.md,
 338,jjoshua2,HEG3D/sc_14_P_7_7_0.8,1.06888650,0.00001150,full x1,,,log/2026-12-24-X-dense-3d-14-38-Hubbard.md,

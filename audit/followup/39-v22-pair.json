@@ -1,0 +1,48 @@
+{
+  "plan.json": {
+    "seeds": [
+      98603901,
+      98603902
+    ],
+    "instance_id": "HEG2D/square_21_P_21_0_40",
+    "inputs": [
+      "--state",
+      "jax:$WORK/cache/39/c66b5f4bf509cf570346433c9820421f4e29cfb898f08f67ae1f9022968e3a94/state.py:build",
+      "--params",
+      "$WORK/cache/39/c66b5f4bf509cf570346433c9820421f4e29cfb898f08f67ae1f9022968e3a94/params.npz",
+      "--chunk-size",
+      "4"
+    ],
+    "provenance": {
+      "instance_sha256": "8e5f9fc01eaec4b0760b7f0742b928f085d646b45e29ef5d66a8b9035125d472",
+      "verifier_sha256": "5b4c9567948585cd50097d771b58386a4c2242844010d910bfd62d0afa63c72a",
+      "verifier_commit": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "dependencies": {
+        "python": "3.13.5",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "netket": "3.23.0",
+        "jax": "0.8.3",
+        "jaxlib": "0.8.3",
+        "flax": "0.12.6",
+        "h5py": "3.16.0"
+      },
+      "framework": "jax",
+      "entry_point": "build",
+      "state_file_sha256": "0a550cabaf710bfa0c143a06fbcbc1ce41919ed92eb5d995a9c5d70ad4c72b83",
+      "checkpoint_sha256": "c66b5f4bf509cf570346433c9820421f4e29cfb898f08f67ae1f9022968e3a94",
+      "kernel_sha256": null,
+      "refresh": false,
+      "spin_burn": null,
+      "spin_chains": null
+    },
+    "instance_file": "$WORK/cache/39/c66b5f4bf509cf570346433c9820421f4e29cfb898f08f67ae1f9022968e3a94/instance.json",
+    "reference_file": null,
+    "reference_sha256": null,
+    "mode": "research",
+    "max_hours": 8.0
+  },
+  "first.progress": "24576 65536 5238.6\n",
+  "first.log": "[heg] HEG2D/square_21_P_21_0_40: all-electron Gaussian Metropolis, 128 chains, 21 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 8.0 h; seed 98603901\n[heg] burn-in 2000 moves, step 2.748 bohr, 62.1 s\n",
+  "status": "incomplete"
+}

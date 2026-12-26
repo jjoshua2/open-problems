@@ -1,0 +1,21 @@
+{
+  "status": "symbolic spin1 row/rank prediction and exact compression complete; independent audit pending",
+  "files": {
+    "prereg": "c4b178b8669030a4d2fb74eaa8927676fd9c7965",
+    "symbolic": "d2507bc3c14ae09b21794d0ffae4cc07511651f4",
+    "symbolicRows": "360269dc883966e758c7b6c2875e7db6d028d8ce",
+    "build": "fc183413fd8ece940b93ee91f82d267c1ed5dd0a",
+    "compressor": "ffb41b634ec5731dedbeaf4a7abcfdea761673fb",
+    "generic": "d4dc312c8a47793aaaf73696ccdc83cb82034f9c",
+    "exact": "60f18449af826e4678f2dfd94f929fee591fcf12",
+    "rank": "788fa6463ad72cefd1028f53d2e0e027604a10a7",
+    "rankRows": "3021acf516fe956db48c9b960a0ebb455fa3435c",
+    "literal": "cca92bb063196430d8756d51baacb1bfa10cccbd",
+    "literalRows": "ab5bbb7384303973ddd6144433fde585a7c60d7f",
+    "sectorAlternate": "ad06678c7b8979eba3d8d356a71f4b067bc99850",
+    "sectorRows": "772e820d5b9c274bbe76f3e121588599d3d3878e",
+    "fault": "c0fbc00294c84ba652834162f59e3b058115071b",
+    "sources": "c8a4d585bec297c9f5d51c4aa260f1a6dc1680b3",
+    "readme": "1c7c3a2298e56f793eac753b1ceba33511903035"
+  }
+}

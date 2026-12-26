@@ -59,27 +59,81 @@ def check_attempt(row, run):
         return outcome
     entry = run["entry.json"]
     require(len(cards) == 2 and cards[0]["state_hash"] == cards[1]["state_hash"]
+            and entry["instance_id"] == row["instance"] and entry["research"] == info
+            and entry["evidence"] == "research only" and summary["mode"] == "research"
+            and entry["variants"] == ["first", "second"] and entry["second_sampler"] is True
+            and len(entry["measurements"]) == 2
             and entry["verified"] is True and not entry["problems"] and not summary["problems"],
             f"Missing or inconsistent combination for #{n}")
-    for card in cards:
+    heg = row["instance"].startswith("HEG2D/")
+    for i, (card, recorded) in enumerate(zip(cards, entry["measurements"])):
+        fields = ("seed", "energy_per_site", "sigma_per_site", "status", "qualified", "n_samples",
+                  "wall_s", "state_hash", "variant", "verifier")
+        require(all(card[key] == recorded[key] for key in fields),
+                f"Combined measurement disagrees with scorecard for #{n}")
         require(card["full_budget"] is True and card["qualified"] is True
                 and card["evidence"] == "research" and card["status"] in ("pass", "warn")
-                and card["n_samples"] >= card["budget_samples"]
+                and card["n_samples"] >= card["budget_samples"] == (65536 if heg else 131072)
+                and card["n_chains"] * card["n_steps"] == card["n_samples"]
+                and card["n_chains"] == (128 if heg else (64, 128)[i])
+                and card["n_burn"] >= ((2000, 42000)[i] if heg else 256)
+                and math.isfinite(card["energy_per_site"]) and 0 < card["sigma_per_site"] < math.inf
                 and not any(k in card for k in ("evaluator", "kernel_check", "compression_kernel")),
                 f"Unexpected evidence on #{n}")
-    for k in ("energy_per_site", "sigma_per_site"):
-        require(summary[k] == entry[k] and math.isfinite(summary[k]), f"Bad estimate for #{n}")
+    ea, eb = (c["energy_per_site"] for c in cards)
+    sa, sb = (c["sigma_per_site"] for c in cards)
+    scale = min(sa, sb)
+    wa, wb = (scale / sa) ** 2, (scale / sb) ** 2
+    expected = dict(energy_per_site=(wa * ea + wb * eb) / (wa + wb),
+                    sigma_per_site=scale / math.sqrt(wa + wb),
+                    agreement_sigmas=abs(ea - eb) / math.hypot(sa, sb))
+    for k, value in expected.items():
+        require(summary[k] == entry[k] and math.isclose(summary[k], value, rel_tol=1e-13),
+                f"Bad combination for #{n}")
+    require(expected["agreement_sigmas"] <= 2.5, f"Excessive disagreement for #{n}")
     return outcome
 
 
+def retained_matches(replays, kernel, tuning):
+    """Separate the ability to reproduce archived estimates from research pair verdicts."""
+    data = [r for r in replays if r["kernel"] == kernel]
+    if not data:
+        return ""
+    expected = {r["seed"]: r for r in tuning}
+    require(len(data) == len(expected) == 2 and {r["seed"] for r in data} == expected.keys(),
+            "Unexpected production seeds")
+    matches = 0
+    for r in data:
+        t = expected[r["seed"]]
+        step = t["old_match" if kernel == "old" else "corrected_match"]
+        require(t["scorecard"] == r["scorecard"] and step == r["step_matches"],
+                "Inconsistent warm-up and production replay")
+        card = json.loads((recheck.ROOT / t["scorecard"]).read_text())
+        fields = {"energy": "energy_per_site", "sigma": "sigma_per_site", "variance_total": "variance_total"}
+        require(int(r["retained"]) == card["n_samples"] == 65536 and
+                all(card[key] == float(r["archived_" + col]) for col, key in fields.items()),
+                "Wrong archived estimate")
+        same = all(abs(float(r["replay_" + col]) - card[key]) <= 1e-12 for col, key in fields.items())
+        require(str(same) == r["estimates_match"], "Incorrect production comparison")
+        matches += int(same)
+    return matches
+
+
 def checklist():
+    aliases = recheck.resubmissions()
     primary = {r["pr"]: r for p in (recheck.TABLE, recheck.CLOSED)
                for r in rows(p) if r["category"] != "exact-ising-rechecked"}
     cards = {r["pr"]: r for r in rows(HERE / "accelerated.csv")}
     lengths = rows(HERE / "burn_lengths.csv")
     diagnostics = {r["pr"]: r for r in rows(HERE / "sampled_heg.csv")}
     spin = {r["pr"]: r for r in rows(HERE / "netket.csv")}
+    repeats = {r["pr"]: r for r in rows(HERE / "spin_repeats.csv")}
+    hubbard = {r["pr"]: r for r in rows(HERE / "hubbard_windows.csv")}
+    lattice = rows(HERE / "lattice.csv")
     tuning = rows(HERE / "tuning.csv")
+    production = rows(HERE / "production.csv")
+    require(all(r["pr"] in cards and r["kernel"] in ("old", "fixed") for r in production),
+            "Unexpected production replay")
     for n in sorted(primary.keys() | cards.keys(), key=int):
         row = recheck.checkpoint(n, q04=n in cards)
         target = row["weights_sha256"]
@@ -93,21 +147,34 @@ def checklist():
             group = "other accelerated"
         warm = [r for r in lengths if r["pr"] == n]
         replay = [r for r in tuning if r["pr"] == n]
-        details = [d[n] for d in (diagnostics, spin) if n in d]
-        require(all(r["checkpoint_sha256"] == target for r in replay + details)
+        full = [r for r in production if r["pr"] == n]
+        details = [d[n] for d in (diagnostics, spin, repeats, hubbard) if n in d]
+        seeds = [r for r in lattice if r["pr"] == n]
+        require(all(r["weights_sha256"] == target for r in seeds), f"Wrong lattice checkpoint on #{n}")
+        def matches(burn):
+            kept = [r for r in seeds if int(r["sweeps"]) == burn]
+            require(len({r["seed"] for r in kept}) == len(kept), f"Duplicate replay on #{n}")
+            return (sum(r["energy_matches"] == r["sigma_matches"] == "True" for r in kept)
+                    if kept else "")
+        require(all(r["checkpoint_sha256"] == target for r in replay + details + full)
                 and all(r["matched_checkpoint_sha256"] == target for r in warm),
                 f"Evidence for another checkpoint on #{n}")
         if n in cards:
             require(len(warm) == 2 and len(replay) in (0, 2), f"Expected two seeds on #{n}")
         attempt_files = sorted(HERE.glob(n + "-*-pair.json")) + list(HERE.glob(n + "-pair.json"))
         attempts = [check_attempt(row, json.loads(p.read_text())) for p in attempt_files]
-        yield dict(pr=n, instance=row["instance"], group=group, reason=row["category"],
+        yield dict(pr=n, also_reported_by="|".join(p for p, source in aliases.items() if source == n),
+                   instance=row["instance"], group=group, initial_reason=row["category"],
                    superseded=previous, checkpoint_sha256=target, code_commit=row["code_commit"],
                    q04_combination=cards.get(n, {}).get("verified", ""),
                    q04_would_continue=sum(r["would_continue"] == "True" for r in warm) if warm else "",
                    fixed_step_matches=sum(r["corrected_match"] == "True" for r in replay) if replay else "",
                    old_step_matches=sum(r["old_match"] == "True" for r in replay) if replay else "",
-                   sampled_heg=n in diagnostics, netket_windows=n in spin,
+                   fixed_estimate_matches=retained_matches(full, "fixed", replay),
+                   old_estimate_matches=retained_matches(full, "old", replay),
+                   sampled_heg=n in diagnostics, netket_windows=n in spin, spin_repeat=n in repeats,
+                   hubbard_windows=n in hubbard,
+                   one_sweep_matches=matches(1), full_warmup_matches=matches(256),
                    pair_attempts="|".join(p.name for p in attempt_files),
                    outcomes="|".join(attempts), research_pair_passed="passed" in attempts,
                    reproduce=f'python "$INDEX/library/recheck.py" {n}' + (" --q04" if previous else "")

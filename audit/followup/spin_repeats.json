@@ -1,0 +1,142 @@
+{
+  "343": {
+    "diagnostic_only": true,
+    "pr": 343,
+    "first_seed": 82400343,
+    "second_seed": 82400344,
+    "chains": 4,
+    "sweeps": 4096,
+    "keep": 512,
+    "state": "a3b4d3d63e9c356b67c299995c5f547f82a8813f315e11933e65a1f717c26699",
+    "checkpoint": "c57779efbb14b86f9498645f958300f2987c993e8c39e113d34d65ac149c0212",
+    "instance": "73d2143ea5e71ab531e13da082d744a9433606b41ec690f7c0ac31e2dd9f9171",
+    "sampler": "60ea2a5484b5bca83538671f8f8b84acee0207a2",
+    "library_sha256": "e641b52d2cf1e08221a44c3a076279e6b0ddfc7ae92f4b1195e00fc781dcdba0",
+    "energy_per_site": -0.4393814404509402,
+    "chain_means": [
+      -0.4389280570276697,
+      -0.4394452336604294,
+      -0.4396221964951659,
+      -0.43953027462049554
+    ],
+    "se_between_chains": 0.0001553869323473535,
+    "se_by_block_size": {
+      "1": 8.635837339413743e-05,
+      "4": 0.00010559670749954206,
+      "8": 0.00010479509100663035,
+      "16": 0.00010617943574341577,
+      "32": 0.00010203218891701148,
+      "64": 0.00011338345219570312,
+      "128": 0.00014512361464256117,
+      "256": 0.00014897957574557915
+    },
+    "sensitivity_scale": 0.0001553869323473535,
+    "local_energy_check": {
+      "n": 8,
+      "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "max_abs_total": 6.838264207469519e-11
+    },
+    "warmup_contrast": {
+      "draws_per_chain": 64,
+      "chains": 4,
+      "short_mean": -0.4396688609929264,
+      "long_mean": -0.43924550318079425,
+      "short_minus_long": -0.00042335781213219035,
+      "chain_differences": [
+        -0.00023579091093874332,
+        -0.00252156823892214,
+        0.00028391918188432237,
+        0.0007800087194477995
+      ],
+      "short_initial_run": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "long_initial_run": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "paired_se": 0.0007294975492936482
+    },
+    "short_local_energy_check": {
+      "n": 8,
+      "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "max_abs_total": 1.3341150902109744e-10
+    }
+  },
+  "344": {
+    "diagnostic_only": true,
+    "pr": 344,
+    "first_seed": 82400344,
+    "second_seed": 82400345,
+    "chains": 4,
+    "sweeps": 4096,
+    "keep": 512,
+    "state": "dba9a10648ba8fe9c4829864a17282fe3c751476875b2ff28fa06054598a619e",
+    "checkpoint": "cf0f89bca8786df6df084fa4257e6a072e6b39a39c5f95b2ea081140960e8329",
+    "instance": "00fa4352e50c7e6c99e49cf029b9a45d1f698cf31cdce3a8d3257ec613b894f5",
+    "sampler": "60ea2a5484b5bca83538671f8f8b84acee0207a2",
+    "library_sha256": "e641b52d2cf1e08221a44c3a076279e6b0ddfc7ae92f4b1195e00fc781dcdba0",
+    "sum_revision": "e46d1547afedae61b74869bd8df9ef3cedc75210",
+    "sum_sha256": "636b31097a088798949b205f73fe666f231eff8daeab6080249f52e3da75b706",
+    "energy_per_site": -0.49292508281765274,
+    "chain_means": [
+      -0.4928846220867123,
+      -0.49294569332200666,
+      -0.49302815040009984,
+      -0.4928418654617921
+    ],
+    "se_between_chains": 4.042474335713727e-05,
+    "se_by_block_size": {
+      "1": 8.584493345384544e-05,
+      "4": 9.878099402384182e-05,
+      "8": 0.00010659703813486638,
+      "16": 0.00010909504307380209,
+      "32": 0.0001054072359266997,
+      "64": 0.00010675931363978953,
+      "128": 0.00010283689738970763,
+      "256": 5.7304065201122976e-05
+    },
+    "sensitivity_scale": 0.00010909504307380209,
+    "local_energy_check": {
+      "n": 8,
+      "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "max_abs_total": 1.0546446560511235e-07
+    },
+    "warmup_contrast": {
+      "draws_per_chain": 64,
+      "chains": 4,
+      "short_mean": -0.44310767450389266,
+      "long_mean": -0.4929229131642822,
+      "short_minus_long": 0.04981523866038949,
+      "chain_differences": [
+        0.18428134823230183,
+        0.017538206834229284,
+        -0.0005651323871926732,
+        -0.0019934680377804827
+      ],
+      "short_initial_run": [
+        11,
+        1,
+        1,
+        1
+      ],
+      "long_initial_run": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "paired_se": 0.045041892799501625
+    },
+    "short_local_energy_check": {
+      "n": 8,
+      "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "max_abs_total": 1.4229677987032119e-05
+    }
+  }
+}

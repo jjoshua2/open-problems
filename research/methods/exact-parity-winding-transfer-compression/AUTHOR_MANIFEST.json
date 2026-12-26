@@ -1,0 +1,19 @@
+{
+  "status": "exact parity winding compression candidate awaiting independent review",
+  "files": {
+    "prereg": "08ac887275b3df45385c778c693ff161d22ccc0b",
+    "calibration": "54e8cfed7005272365deccad714a18b0266c947d",
+    "compressor": "40d1485f7751f90bc84e86117cc84a465105cb2c",
+    "targetCode": "ded9ee4c0e0bd272b8c1a61f21be309043c4496d",
+    "targetRows": "4cdec04d09b4f0fe5073dc65914a973a34594eed",
+    "sectorAlternate": "d0e8ccc03b014a1ab0743716938d921c6f64f888",
+    "sectorRows": "e72af4cd54450be7c78f7e7df841b36430980e8f",
+    "literal": "f9471242f31fd33420ce08dce622f15028c16114",
+    "literalRows": "1cdcb9628f82dd09957005c317f5b9667e702dd4",
+    "sources": "341eee513a322549349d65268567d08e0d9cfd7e",
+    "prior": "461ad65e940f86551847eba73f2d304d1080a6e6",
+    "readme": "dab5e87892dc077d2529245c44b3f3ea1afcd885",
+    "erratum": "4f7b82b8f441cdbcb9ca3a811167e5f5c2d80b6e"
+  },
+  "historical": "d6726acabea00e9e3638436d79bdc11494166200"
+}

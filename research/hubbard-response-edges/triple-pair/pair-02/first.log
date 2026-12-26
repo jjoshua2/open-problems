@@ -1,0 +1,75 @@
+[score] Hubbard/rectangular-6x32_192_P_84_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 48.0 h; seed 2130453138
+[score] streaming connected configurations through the NetKet kernel
+ERROR:2026-12-26 12:51:32,628:jax._src.callback:94: jax.pure_callback failed
+Traceback (most recent call last):
+  File "/workspace/scratch/eaf4bc31f74f/checkenv/lib/python3.13/site-packages/jax/_src/callback.py", line 92, in pure_callback_impl
+    return tree_util.tree_map(np.asarray, callback(*args))
+                                          ~~~~~~~~^^^^^^^
+  File "/workspace/scratch/eaf4bc31f74f/checkenv/lib/python3.13/site-packages/jax/_src/callback.py", line 70, in __call__
+    return tree_util.tree_leaves(self.callback_func(*args, **kwargs))
+                                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/eaf4bc31f74f/index-93/verifier/qrec_verify/external.py", line 138, in __call__
+    r = np.asarray(self.fn(part))
+                   ~~~~~~~^^^^^^
+  File "/workspace/scratch/eaf4bc31f74f/index-93/verifier/qrec_verify/isolate.py", line 199, in __call__
+    r = np.frombuffer(self.child.frame(), dtype=np.complex128).copy()
+                      ~~~~~~~~~~~~~~~~^^
+  File "/workspace/scratch/eaf4bc31f74f/index-93/verifier/qrec_verify/isolate.py", line 172, in frame
+    return read_frame(self.r, self.proc)
+  File "/workspace/scratch/eaf4bc31f74f/index-93/verifier/qrec_verify/isolate.py", line 143, in read_frame
+    (n,) = struct.unpack("<q", read_exact(f, 8, proc))
+                               ~~~~~~~~~~^^^^^^^^^^^^
+  File "/workspace/scratch/eaf4bc31f74f/index-93/verifier/qrec_verify/isolate.py", line 137, in read_exact
+    raise RuntimeError(f"state child ended (exit {rc})")
+RuntimeError: state child ended (exit -9)
+Traceback (most recent call last):
+  File "/workspace/scratch/eaf4bc31f74f/index-93/verifier/op_verify.py", line 533, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/workspace/scratch/eaf4bc31f74f/index-93/verifier/op_verify.py", line 511, in main
+    card = SC.evaluate(inst, model, variables, seed=a.seed, max_hours=a.max_hours, kernel=kernel,
+                       chunk_size=a.chunk_size, state_id=str(pathlib.Path(a.params or a.state)),
+                       min_samples=a.min_samples, sigma_target=a.sigma_target, second=a.second,
+                       spin_burn=a.spin_burn, spin_chains=a.spin_chains)
+  File "/workspace/scratch/eaf4bc31f74f/index-93/verifier/qrec_verify/score.py", line 575, in evaluate
+    ser = collect_adaptive(system, model, variables, sampler, seed=seed, n_burn=cfg["n_burn"],
+                           block=cfg["block"], min_samples=budget,
+                           sigma_target_total=(tgt * div if tgt else None), max_seconds=max_hours * 3600,
+                           chunk_size=chunk_size, kernel=kernel, log=log, per_site=div, own=own)
+  File "/workspace/scratch/eaf4bc31f74f/index-93/verifier/qrec_verify/score.py", line 440, in collect_adaptive
+    discarded = vs.sample(chain_length=step, n_discard_per_chain=0)
+  File "/workspace/scratch/eaf4bc31f74f/checkenv/lib/python3.13/site-packages/netket/utils/timing.py", line 292, in timed_function
+    result = fun(*args, **kwargs)  # type: ignore[misc]
+  File "/workspace/scratch/eaf4bc31f74f/checkenv/lib/python3.13/site-packages/netket/vqs/mc/mc_state/state.py", line 588, in sample
+    self._samples, self.sampler_state = self.sampler.sample(
+                                        ~~~~~~~~~~~~~~~~~~~^
+        self._sampler_model,
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        chain_length=chain_length,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/workspace/scratch/eaf4bc31f74f/checkenv/lib/python3.13/site-packages/netket/sampler/base.py", line 377, in sample
+    return self._sample_chain(
+           ~~~~~~~~~~~~~~~~~~^
+        wrap_afun(machine),
+        ^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        return_log_probabilities=return_log_probabilities,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+jax.errors.JaxRuntimeError: INTERNAL: CpuCallback error calling callback: Traceback (most recent call last):
+  File "/workspace/scratch/eaf4bc31f74f/checkenv/lib/python3.13/site-packages/jax/_src/callback.py", line 805, in _wrapped_callback
+  File "/workspace/scratch/eaf4bc31f74f/checkenv/lib/python3.13/site-packages/jax/_src/callback.py", line 223, in _callback
+  File "/workspace/scratch/eaf4bc31f74f/checkenv/lib/python3.13/site-packages/jax/_src/callback.py", line 95, in pure_callback_impl
+  File "/workspace/scratch/eaf4bc31f74f/checkenv/lib/python3.13/site-packages/jax/_src/callback.py", line 70, in __call__
+  File "/workspace/scratch/eaf4bc31f74f/index-93/verifier/qrec_verify/external.py", line 138, in __call__
+  File "/workspace/scratch/eaf4bc31f74f/index-93/verifier/qrec_verify/isolate.py", line 199, in __call__
+  File "/workspace/scratch/eaf4bc31f74f/index-93/verifier/qrec_verify/isolate.py", line 172, in frame
+  File "/workspace/scratch/eaf4bc31f74f/index-93/verifier/qrec_verify/isolate.py", line 143, in read_frame
+  File "/workspace/scratch/eaf4bc31f74f/index-93/verifier/qrec_verify/isolate.py", line 137, in read_exact
+RuntimeError: state child ended (exit -9)
+--------------------
+For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.

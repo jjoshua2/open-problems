@@ -1,0 +1,6 @@
+function pressureControls(){const gcd=(a,b)=>{while(b){[a,b]=[b,a%b]}return a<0n?-a:a},F=(a,b=1n)=>{let d=gcd(a,b);return[a/d,b/d]},add=(a,b)=>F(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),mul=(a,b)=>F(a[0]*b[0],a[1]*b[1]),div=(a,b)=>F(a[0]*b[1],a[1]*b[0]),sub=(a,b)=>add(a,[-b[0],b[1]]),cmp=(a,b)=>a[0]*b[1]-a[1]*b[0],one=F(1n),zero=F(0n),pL=F(314159n,100000n);
+function atan(q,k){let a=zero;for(let j=0n;j<=k;j++)a=add(a,F(j%2n?-1n:1n,(2n*j+1n)*q**(2n*j+1n)));return a}
+if(cmp(mul(F(4n),add(atan(2n,15n),atan(3n,15n))),pL)<=0n)throw Error("pi");
+const sinL=x=>sub(x,div(mul(mul(x,x),x),F(6n))),rs=[];for(const [N,o,k] of [[32n,false,1276n],[32n,true,1252n],[504n,false,1274n]]){let s=sinL(div(pL,F(o?2n*(N+1n):N))),v=o?div(sub(div(F(2n),s),F(2n)),F(N)):div(F(4n),mul(F(N),s));if(cmp(v,F(k,1000n))>=0n)throw Error("free bound");rs.push([String(N),o,v.map(String)])}
+let ls=[];for(let [x,b] of [[1n,459n],[2n,146n],[3n,52n]]){let s=one,t=one;for(let i=1n;i<=30n;i++){t=div(mul(t,F(x)),F(i));s=add(s,t)}let r=div(one,s),v=zero,p=one;for(let i=1n;i<=20n;i++){p=mul(p,r);v=add(v,div(p,F(i)))}v=add(v,div(mul(p,r),mul(F(21n),sub(one,r))));if(cmp(v,F(b,1000n))>=0n)throw Error("log");ls.push([String(x),v.map(String)])}
+let s=one,t=one;for(let i=1n;i<=30n;i++){t=div(mul(t,F(1387n,1000n)),F(i));s=add(s,t)}if(cmp(s,F(4n))<=0n)throw Error("ln4");return{free:rs,logs:ls,ln4:"<1.387"}}

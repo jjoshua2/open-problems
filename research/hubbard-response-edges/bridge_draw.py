@@ -8,14 +8,16 @@ def bridge(o):
     p=v*v;V=p.sum(-1)
     return p/V[...,None],1+v.sum(-1)**2/(3*V)
 
-def draw(ly,repeat=False):
+def draw(ly,repeat=False,envelope=False):
     from sampler import State,load
     from direct_draw import rotate,get_o,propagate
     assert not repeat or ly==16
-    tag="rep" if repeat else "bridge"
+    if repeat and envelope:raise ValueError('choose one protocol')
+    tag="newenv" if envelope else ("rep" if repeat else "bridge")
     if not __debug__:raise RuntimeError('Assertions required')
     seed=68777 if repeat else {16:68261,32:68267}[ly]
-    burn=192 if repeat else 96
+    if envelope:seed={16:84061,32:84067}[ly]
+    burn=192 if repeat or envelope else 96
     target=Path(f'{tag}{ly}_draws.npz')
     if target.exists():raise FileExistsError(target)
     start=time.perf_counter()
@@ -56,4 +58,4 @@ def draw(ly,repeat=False):
                         diag=np.array(diag),warmup=info,initial_err=error)
     print('saved',ly,len(X)*n,flush=True)
 
-if __name__=='__main__':draw(int(sys.argv[1]),"--repeat" in sys.argv)
+if __name__=='__main__':draw(int(sys.argv[1]),"--repeat" in sys.argv,"--envelope" in sys.argv)

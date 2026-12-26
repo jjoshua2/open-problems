@@ -1,0 +1,5 @@
+16 bridge max projection discrepancy 8.466814206454366e-13 values 56 worst absolute discrepancy 4.3298697960381105e-15
+32 bridge max projection discrepancy 2.633937130895461e-13 values 56 worst absolute discrepancy 3.219646771412954e-15
+16 rep max projection discrepancy 2.4185906232056623e-12 values 56 worst absolute discrepancy 4.773959005888173e-15
+16 newenv max projection discrepancy 3.3373388435818295e-13 values 56 worst absolute discrepancy 6.5503158452884236e-15
+32 newenv max projection discrepancy 7.273138176660051e-13 values 56 worst absolute discrepancy 3.219646771412954e-15

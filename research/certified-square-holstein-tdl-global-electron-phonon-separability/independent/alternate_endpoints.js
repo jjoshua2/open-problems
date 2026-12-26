@@ -1,0 +1,13 @@
+function endpoints(alt,author){
+const S=BigInt(alt.scale),gcd=(a,b)=>{a=a<0n?-a:a;while(b)[a,b]=[b,a%b];return a},r=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);let g=gcd(a,b);return[a/g,b/g]},p=x=>r(...x.split('/')),add=(a,b)=>r(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),neg=a=>[-a[0],a[1]],sub=(a,b)=>add(a,neg(b)),mul=(a,b)=>r(a[0]*b[0],a[1]*b[1]),div=(a,b)=>r(a[0]*b[1],a[1]*b[0]),cmp=(a,b)=>a[0]*b[1]-a[1]*b[0],str=a=>a.join('/'),up=(a,b)=>a>=0n?(a+b-1n)/b:a/b,dn=(a,b)=>-up(-a,b),lo15=x=>r(dn(x[0]*10n**15n,x[1]),10n**15n),hi15=x=>r(up(x[0]*10n**15n,x[1]),10n**15n),assert=(b,m)=>{if(!b)throw Error(m)};
+const [il,ih]=alt.half.I.map(x=>r(x,S)),[jl,jh]=alt.half.J.map(x=>r(x,S)),a=r(49,50),s=r(13,100),smax=mul(a,a),C=r(-2131554537124009n,10n**15n),Cu=p(author.half.classUpper),U=p(author.half.U),L=p(author.half.L),q=(x)=>r(x,S);
+let center=sub(add(neg(div(a,r(2))),div(s,mul(r(2),a))),ih),sl=sub(div(r(1),mul(r(2),a)),div(jh,r(2))),sh=sub(div(r(1),mul(r(2),a)),div(jl,r(2))),lc=[center,sub(center,mul(s,sh)),add(center,mul(sub(smax,s),sl))].reduce((a,b)=>cmp(a,b)<0n?a:b),uc=add(center,sub(ih,il));assert(cmp(lc,C)>=0n&&cmp(uc,Cu)<=0n,'class');
+let qlow=q(alt.quarter.I[0]),sqrtlo=r(866025403784438n,10n**15n),qc=neg(mul(sqrtlo,qlow));assert(cmp(qc,p(author.quarter.relaxationCeiling))<=0n,'quarter');
+let pl=q(alt.pi[0]),k=neg(div(r(16),mul(pl,pl)));assert(cmp(k,p(author.half.kineticFreeLower))>=0n,'k');
+let E=S,t=S;for(let j=1n;j<=100n;j++){t=t/j;E+=t}let u=up(S*S,E); // exp(−1) upper from exp(1) lower
+function logUp(n,d){let z=up((n-d)*S,n+d),zz=up(z*z,S),t=z,v=0n;for(let j=0n;j<100n;j++){v+=up(t,2n*j+1n);t=up(t*zz,S)}return 2n*(v+up(t*S,201n*(S-zz)))}
+let ec=q(2n*logUp(2n,1n)+logUp(S,S-u));assert(cmp(ec,p(author.half.entropyConstantUpper))<=0n,'entropy');
+let A=add(ec,add(neg(k),r(49,50))),A0=add(ec,mul(r(5,2),add(neg(k),r(49,30)))),Sc=add(A,C),Sc0=add(A0,mul(r(5,2),C)),th=div(sub(C,U),Sc),th0=div(sub(C,U),Sc0);
+let rows=author.half.thermal.map(x=>{let T=p(x.T),f=sub(C,mul(T,Sc)),f0=sub(C,mul(T,Sc0)),e=div(add(U,mul(T,A)),sub(r(1),T)),w=div(sub(C,e),sub(C,L));if(w[0]<0n)w=r(0);assert(cmp(f,p(x.classFreeLower))>=0n&&cmp(f0,p(x.oldMatchedFreeLower))>=0n&&cmp(e,p(x.Eupper))<=0n&&cmp(w,p(x.conditionalNonsepWeightLower))>=0n,'row');assert((cmp(f,U)>0n)===x.strict&&(cmp(f0,U)>0n)===x.oldStrict,'sign');return{T:x.T,f:str(lo15(f)),E:str(hi15(e)),w:str(lo15(w)),strict:x.strict,old:x.oldStrict}});
+return{classLower:str(lo15(lc)),classUpper:str(hi15(uc)),quarterCeiling:str(hi15(qc)),threshold:str(lo15(th)),oldThreshold:str(lo15(th0)),rows}
+}

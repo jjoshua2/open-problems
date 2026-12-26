@@ -1,0 +1,6 @@
+gap lower 0.048 D-gap lower 0.0885 Taylor tail bound 2.283887364943179e-17
+f derivative errors 8.223183016351214e-09 0.003727842948582533 U slope and curvature errors 9.291732221865778e-08 0.04605969393647143
+U1 slope in (1.48,2.03), curvature in (.37,.74) for x=20p+7
+all 320 gap and double occupancy signs positive
+saturation endpoint 0 trial slope 3.7728238303003536 threshold numerator -0.004209235850561801
+saturation endpoint 1 trial slope 7.907606356900026 threshold numerator 0.001598394304961875

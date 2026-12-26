@@ -1,0 +1,11 @@
+{
+  "status": "exact scoped method obstruction; independent audit pending",
+  "files": {
+    "README.md": "f176e0b14b0d7792c7fe8cfb507290a179f82072",
+    "count.js": "f27272fc80dee0bc973b4aab7c3cbf48f6b49513",
+    "kinetic.js": "f77ded5615230c44841d4b32cb2c29dac4e6164e",
+    "literal.js": "896b75c311678263e620775f4b9615f9b5aa78b9",
+    "rows.json": "48c8114833bf5a0e201909bdfdd2ee5049e70672",
+    "source.json": "a5e10a8a946edfe0305d0e76ce15a88fc4bdd28d"
+  }
+}

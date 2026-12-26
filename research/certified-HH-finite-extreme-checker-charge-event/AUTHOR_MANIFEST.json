@@ -1,0 +1,14 @@
+{
+  "status": "author exact ground/thermal finite extreme charge event; independent audit pending",
+  "files": {
+    "prereg": "b0fd773610061ffff1f214d5886d03f5b9d9a934",
+    "ground": "213758938d786052e874824dc443a8fbd59ff969",
+    "groundRows": "2036904684467c70de09cab6b1dd8a4344cb2e0b",
+    "thermal": "92ff95ec1992da02db04987e29b3540aaaa33a35",
+    "thermalRows": "29a398d2ea2a2e263a9955d2caf951b1e9018a36",
+    "literal": "be1b0e9556379dbb9debe27e4041e4378361241d",
+    "literalRows": "f902caff0a5cfb4a7ad9a32b521ff65b840fe62c",
+    "sources": "20d0fc478c754477c139c45b50366be24bfb29dc",
+    "readme": "df4e0c17723a44cd2462d8c81bec81803aa4f532"
+  }
+}

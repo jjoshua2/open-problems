@@ -1,0 +1,17 @@
+{
+  "status": "method prediction test complete, independent audit pending, all quantitative tolerance nonwins",
+  "files": {
+    "prereg": "94ff12d4887a6b05d6e0854bf24a8591416f0b8c",
+    "calibration": "a5f359c9103473a35d2575354032a3793e228b58",
+    "generic": "4e018724567e087075c95bf33703e67bedc5ed26",
+    "weighted": "8e687f1bde12f8d4ef6c0c2e15aecb43bdf7bb69",
+    "target": "0ec9ce68460c0df0cbab7fca87918fea8d2739e7",
+    "source": "51bebba869bc9f8ae1d85ada8c0b9e211f4a1231",
+    "physicalComparator": "425a90d2ecb078954ec86615b83c4e304eb05f3f",
+    "parity": "d0e8ccc03b014a1ab0743716938d921c6f64f888",
+    "parityRows": "c13630934af92c1fbc957700da6d018fe6283290",
+    "literal": "264491034c362b1107f12f1bb4fc89fcb79a8de9",
+    "literalRows": "59fc5aabd994f838ec4b0fd509a24af8a3e7df18",
+    "readme": "695034551b819605a69dbac3b828ed539b15d891"
+  }
+}

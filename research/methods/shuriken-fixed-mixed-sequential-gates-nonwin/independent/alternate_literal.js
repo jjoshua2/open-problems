@@ -1,0 +1,5 @@
+function toy(seed,L,mode,order){
+let s=new Map([[0n,1n]]);for(let j=0;j<4;j++){let t=new Map;for(let [m,q]of s)for(let x of [63n,4032n])t.set(m|(x<<BigInt(12*j)),q);s=t}
+let V=[[1,4],[2,4],[7,10],[8,10]],H=[[11,0],[11,1]],g=[{a:0,b:2,d:9,links:V},{a:1,b:3,d:9,links:V},{a:0,b:1,d:8,links:H},{a:2,b:3,d:8,links:H}];if(mode==='mixed')g.pop();if(order==='HV')g.reverse();let sw=(m,a,b)=>((m>>BigInt(a))^(m>>BigInt(b)))&1n?m^(1n<<BigInt(a))^(1n<<BigInt(b)):m,add=(map,k,v)=>map.set(k,(map.get(k)||0n)+v);
+for(let e of g){let t=new Map;for(let [m,q]of s){add(t,m,BigInt(e.d+e.links.length)*q);for(let[a,b]of e.links)add(t,sw(m,12*e.a+a,12*e.b+b),-2n*q)}s=new Map([...t].filter(([m,q])=>q))}
+let N=[...s.values()].reduce((a,b)=>a+b*b,0n),E=0n,edges=[];for(let v=0;v<4;v++)for(let[a,b]of seed.edges)edges.push([12*v+a,12*v+b]);for(let[a,b]of [[0,2],[1,3]])for(let[x,y]of V)edges.push([12*a+x,12*b+y]);for(let[a,b]of [[0,1],[2,3]])for(let[x,y]of H){edges.push([12*a+x,12*b+y]);if(L===4)edges.push([12*b+x,12*a+y])}for(let[a,b]of edges){E-=N;for(let[m,q]of s)E+=2n*q*(s.get(sw(m,a,b))||0n)}return{L,mode,order,N:String(N),E:String(E),support:s.size}}

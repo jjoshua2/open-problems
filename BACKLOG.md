@@ -366,3 +366,7 @@ Not from the repository's notes.
 | Derive the size-dependent spin-response coefficients g0(N) and beta(N) from ideal-shell structure factors and exchange-hole scaling. | Same as the spin-response item from the size tests. |
 | Run DMRG on the remaining Impurity rows (TB-DMFT-SOC_19 and the 119- and 309-bath-size rows); estimated chi400-800 class runs of a few days at ~930 sites. | Now Q-07. |
 | Write a rank-1-update determinant kernel for the 8x48 row and re-measure sign-bearing states (Slater-Gutzwiller, stripe) at full budget. | Now Q-08. |
+
+### Pending strict cold qualification (LeftToSolve, not a certified endpoint)
+
+- [ ] **p0130 subcell curvature candidate** — [status and exact frozen source](research/methods/lts-p0130-subcell-curvature-partial-candidate/STATUS.md), [independent partial audit](research/methods/lts-p0130-subcell-curvature-partial-candidate/independent/INDEPENDENT_AUDIT.md). Proposed −.81737356 vs existing audited lower−.81741107; independent **partial** 42-decimal reconstruction through z6.5 predicts conservative ≥45.168842 µHa/e, combined credit min of independent reserves, not full mpmath run. After Astra X3 and common grading release compute, perform strict one-core/2GiB/590s full source replay and independent review, actual microcredit and terminal guard, refresh competitor comparisons. Latest pinned #376180 claimed upper−.6959071 stronger than own prior upper, not proof-qualified. Keep candidate provisional and no upstream submission or certified lower/physical/energy register until qualified.

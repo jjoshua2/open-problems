@@ -1,0 +1,14 @@
+function spectralControls(){let n=0,reflection=0,refMap=new Map;
+const pc=x=>x.toString(2).split("1").length-1;
+function step(s,i,create){if(Boolean(s&(1<<i))===create)return null;return[s^(1<<i),pc(s&((1<<i)-1))%2?-1:1]}
+function pm(a,b){let r=Array(a.length+b.length-1).fill(0n);for(let i=0;i<a.length;i++)for(let j=0;j<b.length;j++)r[i+j]+=a[i]*b[j];return r}
+function mul(a,b){return a.map((row,i)=>row.map((_,j)=>row.reduce((s,x,k)=>s+x*b[k][j],0n)))}
+for(let U of [-2n,0n,3n])for(let tau of [1n,2n])for(let p=0;p<=2;p++)for(let q=0;q<=2;q++){
+let S=Array.from({length:16},(_,i)=>i).filter(x=>pc(x&3)===p&&pc(x&12)===q),D=S.length,I=new Map(S.map((x,i)=>[x,i])),H=S.map(()=>Array(D).fill(0n));for(let [i,x]of S.entries()){H[i][i]=U*BigInt((!!(x&1)&&!!(x&4)?1:0)+(!!(x&2)&&!!(x&8)?1:0));for(let [a,b] of [[0,1],[1,0],[2,3],[3,2]]){let u=step(x,b,false);if(!u)continue;let v=step(u[0],a,true);if(!v)continue;H[I.get(v[0])][i]-=tau*BigInt(u[1]*v[1]);}}
+let traces=[],P=H;for(let j=1;j<=D;j++){traces.push(P.reduce((s,r,i)=>s+r[i],0n));P=mul(P,H)}
+let c=[1n];for(let j=1;j<=D;j++){let s=0n;for(let k=1;k<=j;k++)s+=c[j-k]*traces[k-1];if(s%BigInt(j))throw Error("Newton");c.push(-s/BigInt(j))}
+let e;if(p===1&&q===1)e=pm(pm([0n,1n],[-U,1n]),[-4n*tau*tau,-U,1n]);else if(p===1||q===1){let a=p===2||q===2?U:0n;e=[a*a-tau*tau,-2n*a,1n]}else e=[p===2&&q===2?-2n*U:0n,1n];if(String(c.slice().reverse())!==String(e))throw Error("spectrum");n++;
+// PH shifted eigenvalues: same trace powers under shift, verified by reflected sector spectrum structure.
+let h=H.map((r,i)=>r.map((v,j)=>2n*v-(i===j?U*BigInt(p+q):0n)));let reflS=Array.from({length:16},(_,i)=>i).filter(x=>pc(x&3)===2-p&&pc(x&12)===2-q);if(reflS.length!==S.length)throw Error("reflection rank");let tr=[],J=h;for(let a=1;a<=D;a++){tr.push(J.reduce((s,r,i)=>s+r[i],0n));J=mul(J,h)}let ch=[1n];for(let a=1;a<=D;a++){let s=0n;for(let b=1;b<=a;b++)s+=ch[a-b]*tr[b-1];if(s%BigInt(a))throw Error("shift Newton");ch.push(-s/BigInt(a))}let ky=[U,tau,p,q].join(","),rv=refMap.get([U,tau,2-p,2-q].join(","));if(rv!==undefined&&rv!==String(ch))throw Error("PH spectra");refMap.set(ky,String(ch));reflection++}
+let coefficientControls=[];for(let M of [2,4,6,8]){let w=[[1n,2n,3n],[4n,7n,4n],[3n,2n,1n]],q=new Map([["0,0",1n]]);for(let j=0;j<M;j++){let r=new Map;for(let [k,x] of q){let [p,q]=k.split(",").map(Number);for(let a=0;a<3;a++)for(let b=0;b<3;b++){let k2=(p+a)+","+(q+b);r.set(k2,(r.get(k2)||0n)+x*w[a][b])}}q=r}let s=[...q.values()].reduce((a,b)=>a+b,0n),c=q.get(M+","+M);if(c*BigInt((M+1)**2)<s)throw Error("central");coefficientControls.push([M,String(c),String(s)])}
+return{spectra:n,reflectionRanks:reflection,coefficientControls}}

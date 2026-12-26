@@ -1,0 +1,9 @@
+function reverseAudit(C=15,steps=420){
+let out=[],gcd=(a,b)=>{while(b)[a,b]=[b,a%b];return a};
+for(let c=5;c<=C;c+=2){let lim=1<<c,odd=0,pop=new Uint8Array(lim);for(let m=1;m<lim;m++)pop[m]=pop[m>>1]+(m&1);for(let i=1;i<c;i+=2)odd|=1<<(c-1-i);let masks=[],id=new Int32Array(lim).fill(-1);for(let m=lim-1;m>=0;m--)if(Math.abs(2*pop[m^odd]-c)===1){id[m]=masks.length;masks.push(m)}let n=masks.length,choose=1;for(let i=1;i<=(c-1)/2;i++)choose=choose*(c-i+1)/i;if(n!==2*choose)throw Error('count');
+for(let a=1;a<c;a+=2)for(let b=a+2;b<c;b+=2){if(gcd(gcd(a,b),c)!==1)continue;let E=new Int32Array(n*3).fill(-1),k=0,checks=0;for(let m of masks){let x=(m<<1)&(lim-1),dst=[];if(m&(1<<(c-1)))dst.push(x);else for(let d of [a,b,c])if(d===c||!(m&(1<<(c-1-d))))dst.push(x|(1<<(c-d)));for(let j=0;j<dst.length;j++){let u=dst[j];if(id[u]<0||pop[u^odd]+pop[m^odd]!==c)throw Error('Q flip');E[3*k+j]=id[u];checks++}k++}
+let v=new Float64Array(n+1).fill(1e7),tmp=new Float64Array(n+1),w=new Float64Array(n+1);v[n]=0;for(let i=0;i<E.length;i++)if(E[i]<0)E[i]=n;
+for(let it=0;it<steps;it++){for(let i=0,k=0;i<n;i++,k+=3)tmp[i]=v[E[k]]+v[E[k+1]]+v[E[k+2]];let mx=0;for(let i=0,k=0;i<n;i++,k+=3){let t=v[i]+tmp[E[k]]+tmp[E[k+1]]+tmp[E[k+2]];w[i]=t;if(t>mx)mx=t}for(let i=0;i<n;i++)v[i]=Math.max(1,Math.floor(w[i]*1e7/mx))}
+let mn=null,md=1n,maxn=0n,maxd=1n;for(let i=0,k=0;i<n;i++,k+=3){let s=0n;for(let j=0;j<3;j++){let t=E[k+j];if(t===n)continue;for(let l=0;l<3;l++)s+=BigInt(v[E[3*t+l]])}let d=BigInt(v[i]);if(d<=0n||d>10000000n||1000n*s<=2489n*d)throw Error('threshold '+[a,b,c,i,s,d]);if(mn===null||s*md<mn*d){mn=s;md=d}if(s*maxd>maxn*d){maxn=s;maxd=d}}
+out.push({a,b,c,dim:n,transitions:checks,lower:[String(mn),String(md)],upper:[String(maxn),String(maxd)]})}}
+if(out.length!==55)throw Error('census');return out}

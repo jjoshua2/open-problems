@@ -1,0 +1,6 @@
+function verify(w){
+const N=7,P=Array.from({length:N},(_,i)=>5**i),idx=new Int32Array(5**N).fill(-1),states=[],digits=[];for(let m=0;m<5**N;m++){let a=P.map(p=>Math.floor(m/p)%5);if(a.reduce((s,x)=>s+x,0)===2*N){idx[m]=states.length;states.push(m);digits.push(a)}}let q=w.values.map(BigInt);if(q.length!==8135||q.some(x=>x<=0n))throw Error('sector');let lo=null,hi=null,minIdx,checks=0;for(let n=0;n<q.length;n++){let a=digits[n],num=0n;for(let d of [1,2])for(let i=0;i<N-d;i++){let j=i+d,k=d===1?10n:-12n;num+=k*BigInt((a[i]-2)*(a[j]-2))*q[n];let b=k<0n?-k:k;for(let [x,y,sg] of [[i,j,1],[j,i,-1]])if(a[x]>0&&a[y]<4){let m=states[n]-P[x]+P[y],ii=idx[m];if(ii<0)throw Error('transition');num-=b*BigInt(a[x]*(4-a[y]))/2n*q[ii]}}
+let den=60n*q[n];if(num*25n< -217n*den)throw Error('target');if(lo===null||num*lo[1]<lo[0]*den){lo=[num,den];minIdx=n}if(hi===null||num*hi[1]>hi[0]*den)hi=[num,den];checks++}
+let gcd=(a,b)=>{if(a<0n)a=-a;while(b)[a,b]=[b,a%b];return a},rat=([a,b])=>{let g=gcd(a,b);return [String(a/g),String(b/g)]};
+return{N,dimension:q.length,checks,lower:rat(lo),upper:rat(hi),minimumRowState:states[minIdx],certifiedFloor:"-217/25",conditionalC2:"3918751782/1000000000"};
+}

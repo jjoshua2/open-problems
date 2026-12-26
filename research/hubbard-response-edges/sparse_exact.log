@@ -1,0 +1,4 @@
+4 2 36 mixture DB, target DB, stationarity, row, E, filtered E 1.73e-18 1.73e-18 1.39e-17 2.22e-16 0 4.44e-16 uncorrected stationarity error 0.04876
+ring 4 directed hops 192 checks 24 max errors energy, state, neighbor [5.99520433e-15 1.66533454e-16 1.38777878e-16]
+8 1 64 mixture DB, target DB, stationarity, row, E, filtered E 1.08e-18 1.3e-18 2.08e-17 3.33e-16 0 0 uncorrected stationarity error 0.023648
+ring 8 directed hops 256 checks 24 max errors energy, state, neighbor [5.55111512e-16 1.11022302e-16 3.88578059e-16]

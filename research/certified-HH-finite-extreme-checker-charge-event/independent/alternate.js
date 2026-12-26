@@ -1,0 +1,21 @@
+function alternate(cases){
+const assert=(x)=>{if(!x)throw Error("assert")},S=1000000n,Q=S*S,F=(a,b=1n)=>{if(b<0n){a=-a;b=-b}let x=a<0n?-a:a,y=b;while(y){[x,y]=[y,x%y]}return[a/x,b/x]},add=(a,b)=>F(a[0]*b[1]+a[1]*b[0],a[1]*b[1]),neg=a=>[-a[0],a[1]],sub=(a,b)=>add(a,neg(b)),mul=(a,b)=>F(a[0]*b[0],a[1]*b[1]),div=(a,b)=>F(a[0]*b[1],a[1]*b[0]),cmp=(a,b)=>a[0]*b[1]-b[0]*a[1],ceil=(a,b)=>(a+b-1n)/b,sq=x=>mul(x,x),str=x=>x.map(String),xv=x=>F(...x.map(BigInt)),std=x=>String(x),jstr=x=>JSON.stringify(x),root=n=>{let x=0n,h=n+1n;while(h-x>1n){let m=(h+x)/2n;if(m*m<=n)x=m;else h=m}return x*x===n?x:x+1n};
+function pd(A){let a=A.map(r=>r.map(x=>F(x)));for(let i=0;i<a.length;i++){if(cmp(a[i][i],F(0n))<=0n)return false;for(let j=i+1;j<a.length;j++)for(let k=j;k<a.length;k++){let v=sub(a[j][k],div(mul(a[j][i],a[k][i]),a[i][i]));a[j][k]=a[k][j]=v}}return true}
+let rows=[],stats={ground:0,strictG:0,thermal:0,strictT:0,positiveBlocks:0};
+for(const c of cases){const N=BigInt(c.N),E=Number(N)-(c.open?1:0);
+function types(k){let out=[];for(let r=0;r<=k;r++)for(let a=0;a<=r/2;a++)for(let b=0;b<=r/2;b++)out.push([r,a,b]);return out}
+function populations([r,a,b]){let A=[a,r-2*a,Number(N)/2-r+a],B=[Number(N)/2-r+b,r-2*b,b];return[A,B]}
+function edge(x,y){return Math.min(2*x,2*y,x*y,E)}
+function trans(t){let [r,a,b]=t,[A,B]=populations(t),out=[];for(const x of [2,1])for(const y of [0,1]){let u=[r+1,a+(x===1?1:0),b+(y===1?1:0)],[AA,BB]=populations(u);if([...AA,...BB].some(x=>x<0))continue;const f=edge(A[x],B[y])*Math.min(x,2-y),rr=edge(AA[x-1],BB[y+1])*Math.min(y+1,3-x);if(f&&rr)out.push({u,f,rr,w:root(BigInt(f*rr)*Q)})}return out}
+for(let k=0;k<=4;k++){let o=c.rows[k],ts=types(k),idx=new Map(ts.map((t,i)=>[String(t),i])),M=ts.map(()=>ts.map(()=>0n));assert(jstr(ts)===jstr(o.T));for(const [i,t] of ts.entries()){M[i][i]=5400000n*BigInt(t[0]-t[1]-t[2]);for(const z of trans(t))if(z.u[0]<=k){let j=idx.get(String(z.u));M[i][j]=M[j][i]=-z.w}}
+assert(jstr(M.map(r=>r.map(String)))===jstr(o.M));let delta=BigInt(o.deltaType),L=-(5900000n*N)+delta;assert(String(L)===o.Lscaled);if(k){assert(pd(M.map((r,i)=>r.map((x,j)=>x-(i===j?delta:0n)))));assert(!pd(M.map((r,i)=>r.map((x,j)=>x-(i===j?delta+1n:0n)))));stats.positiveBlocks++}else assert(delta===0n);
+let X=ts.filter(t=>t[0]===k),Y=types(k+1).filter(t=>t[0]===k+1),ix=new Map(Y.map((t,i)=>[String(t),i])),C=X.map(()=>Y.map(()=>0n)),edges=[];for(let [i,t] of X.entries())for(let z of trans(t)){C[i][ix.get(String(z.u))]=z.w;edges.push([t,z.u,z.f,z.rr,String(z.w)])}
+assert(jstr(edges)===jstr(o.boundary));const CC=C.map(r=>C.map(s=>r.reduce((a,x,j)=>a+x*s[j],0n)));assert(jstr(CC.map(r=>r.map(String)))===jstr(o.CC));let B=BigInt(o.Bscaled);if(k){assert(pd(CC.map((r,i)=>r.map((x,j)=>(i===j?B:0n)-x))));assert(!pd(CC.map((r,i)=>r.map((x,j)=>(i===j?B-1n:0n)-x))));stats.positiveBlocks++}else assert(B===2n*BigInt(E)*Q);
+let U=F(c.N===504?-6093634181260n:-6091303150188n,10n**12n),Lsite=F(L,S*N),gap=sub(Lsite,U),ground=cmp(gap,F(0n))>0n?div(F(B,Q),add(F(B,Q),sq(mul(F(N),gap)))):F(1n);assert(cmp(ground,xv(o.cap))===0n);assert(String(ceil(ground[0]*10n**12n,ground[1]))===o.capUp);stats.ground++;if(cmp(ground,F(1n))<0n)stats.strictG++;
+const lg=c.open?F(-397n,64n):F(-621n,100n),ku=F(c.open?1252n:c.N===504?1274n:1276n,1000n),a=add(add(lg,F(59n,10n)),ku),ss=[459n,146n,52n].map((v,i)=>({x:BigInt(i+1),s:add(F(1387n+v,1000n),mul(F(BigInt(i+1),5n),a))}));let bestS=ss.reduce((a,b)=>cmp(a.s,b.s)<0n?a:b);
+for(let t of [5n,10n,20n,30n,40n,50n,60n,80n,100n]){let T=F(t,1000n),cap=F(1n),w=null;
+if(cmp(gap,F(0n))>0n)for(let j=1n;j<=3n;j++){let cut=add(U,mul(gap,F(j,4n))),G=mul(F(N),sub(Lsite,cut)),P=div(F(B,Q),add(F(B,Q),sq(G))),ell=mul(F(N),add(div(sub(U,cut),T),add(sub(cut,lg),bestS.s))),tail=F(1n);if(cmp(ell,F(0n))<0n){let a=neg(ell),poly=F(1n),fa=F(1n);for(let k=1n;k<=4n;k++){fa=div(mul(fa,a),F(k));poly=add(poly,fa)}tail=div(F(1n),poly)}
+let val=add(P,mul(sub(F(1n),P),tail));if(cmp(val,cap)<0n){cap=val;w={cut:j+"/4",P:str(P),tail:str(tail),logtail:str(ell)}}}
+rows.push({N:c.N,open:c.open,k,T:t+"/1000",x:String(bestS.x),S:str(bestS.s),cap:str(cap),capUp:String(ceil(cap[0]*10n**12n,cap[1])),w});stats.thermal++;if(cmp(cap,F(1n))<0n)stats.strictT++}
+}}
+return{rows,stats}}

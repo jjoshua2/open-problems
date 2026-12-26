@@ -1,0 +1,48 @@
+{
+  "pins": [
+    {
+      "official": "662af11a9f361fa6b3b37ded528052acbb439a18"
+    },
+    {
+      "pr": 378165,
+      "head": "e988177e057a1f4a59c6ebaf82aa3709795af7ae",
+      "repo": "ururk/open-math-agents",
+      "claim": "34e7a88d6134d949938d7187e14f7dd381508619",
+      "readme": "6ded0ee2a1eac068eef94b3f53e9e907f8d2f135"
+    },
+    {
+      "pr": 299696,
+      "head": "54e97ee8a9d2d8f0973813280aaf6cdbebc56579",
+      "repo": "treybeathard-jpg/open-math-agents",
+      "claim": "ec1ce2e0b69dcc72336af5bf5f34bd341090e1e7",
+      "readme": "5ec46a9bbcc5a6a1d541eb32f014df9ad8cb61fd"
+    },
+    {
+      "pr": 373489,
+      "head": "fc6a9a5ed99334c7f3f45a0955b75b9db45948c2",
+      "repo": "walterreade/open-math-agents",
+      "claim": "13ee3cadcc6b4e242f5895c900ded97d1049439f",
+      "readme": "ca0978225b61d4e676153d1021cf074c4fdddc30"
+    }
+  ],
+  "open": [
+    {
+      "number": 378165,
+      "state": "open",
+      "title": "Physics result: cubic-lattice-dimer-constant",
+      "updated": "2026-12-26T16:59:47Z"
+    },
+    {
+      "number": 373489,
+      "state": "open",
+      "title": "Physics result: cubic-lattice-dimer-constant",
+      "updated": "2026-12-26T06:39:40Z"
+    },
+    {
+      "number": 299696,
+      "state": "open",
+      "title": "Physics result: cubic-lattice-dimer-constant",
+      "updated": "2026-12-24T08:05:38Z"
+    }
+  ]
+}

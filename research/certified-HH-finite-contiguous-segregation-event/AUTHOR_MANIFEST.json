@@ -1,0 +1,17 @@
+{
+  "status": "author new finite contiguous charge event with exact geometry refinement; independent audit pending",
+  "files": {
+    "prereg": "164e5e46d693dfbe844d441238e551032a3252ec",
+    "base": "a567f5f5d2ca186c89dc8444df78ed5f30a25d0f",
+    "baseRows": "0ed497004c13e58f80c770f3041797874d859855",
+    "refined": "aa0333e2b89b7e7f387c6a8897c6d89bb38ebd55",
+    "refinedRows": "a6328b00dabcf9b123bcf8efb7131816d908e7a7",
+    "literal": "99941c9861063de39b2ad005fb0ff46497d1df8f",
+    "literalRows": "75fb60e6631b730fc2c8bbaf24d1977d1233f3e0",
+    "thermal": "92ff95ec1992da02db04987e29b3540aaaa33a35",
+    "thermalBase": "ea735a8753c791ec5329b40ac8bc217e853cfad0",
+    "thermalRefined": "89539efbde0750d4618fbf19bdddbb95f8912c53",
+    "sources": "89a496a27c4c10931124ec2e63e1176ce102118e",
+    "readme": "298b6ec7d7540820c39c328ddf88f16c73df9ca4"
+  }
+}

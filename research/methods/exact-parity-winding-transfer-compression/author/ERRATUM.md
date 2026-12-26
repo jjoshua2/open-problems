@@ -1,0 +1,1 @@
+Correction to d6726acabea00e9e3638436d79bdc11494166200 README: two-size amortized arithmetic ratio 736384/(59208+185+467)=12.3011 excluding UV verification, 736384/(59208+1744+185+467)=11.9535 including UV verification. All exact rows unchanged; corrected README supersedes only this display statement. Historical README f9479a2bb4407d1cadf50c7aedb9f99f2d745c31.

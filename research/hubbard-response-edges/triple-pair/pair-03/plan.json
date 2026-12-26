@@ -1,0 +1,41 @@
+{
+  "seeds": [
+    2130453138,
+    255995715
+  ],
+  "instance_id": "Hubbard/rectangular-6x32_192_P_84_8",
+  "inputs": [
+    "--state",
+    "python:lean_three32/host_state.py:build",
+    "--params",
+    "lean_three32/state.npz"
+  ],
+  "provenance": {
+    "instance_sha256": "b6bd02c6469ba3c3a7ed8a1c6aa86c36422054505d1e3f2728629490db1c93b1",
+    "verifier_sha256": "5b4c9567948585cd50097d771b58386a4c2242844010d910bfd62d0afa63c72a",
+    "verifier_commit": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+    "dependencies": {
+      "python": "3.13.5",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": null
+    },
+    "framework": "python",
+    "entry_point": "build",
+    "state_file_sha256": "6c3202abb85fac61231eacf8d187d8d4365a45ba6b5350d5d67e572b0ca285c9",
+    "checkpoint_sha256": "884d7033dbfe84c807f7465ef36f1ad617b793c7024495cff5750ffa1911126a",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+  },
+  "instance_file": "instance32.json",
+  "reference_file": "refs32.npz",
+  "reference_sha256": "47cb30c32e604f912d60ecb6280223d2b026fbe5bdc08191e0e9ebaed308b053",
+  "mode": "research",
+  "max_hours": 48.0
+}
