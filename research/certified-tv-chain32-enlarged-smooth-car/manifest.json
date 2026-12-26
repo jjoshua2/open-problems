@@ -1,0 +1,17 @@
+{
+  "status": "author exact heldout PASS pending independent",
+  "readme": "225b8feaa007d397bd8f975b44a1d94a90fda6a3",
+  "checker": "de260b99a017bd03106d827ded5724a26759ca6b",
+  "rows": "b29f4aed751afaa4bf99b7260fc24d4047d31af4",
+  "sources": "a8ccd995edb30c571bae52bd7621943a557ace89",
+  "new_floors": [
+    "-507143/1000000",
+    "-395008/1000000",
+    "-239068/1000000"
+  ],
+  "old_floors": [
+    "-509753/1000000",
+    "-398149/1000000",
+    "-244374/1000000"
+  ]
+}

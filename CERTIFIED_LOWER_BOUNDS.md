@@ -7316,3 +7316,13 @@ Arena_rewrite author; united_atom_audit independent. Four actual existing IDs at
 | Instance | Physical lower/site | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | tV/square_36_P_13_10 | -103/250 | -1854/125 | TV-WEIGHTED-RECTANGLE-CAR | ready; strict independently verified exact finite lower |
+
+## Exact finite periodic spinless tV enlarged smooth weighted CAR lower
+
+529_verify author; molecular_localization independent. Actual periodic32 fixed16 V=1/2/4 t=1 unshifted. Larger smooth-weight open14/16 CAR cluster, exact centered translated cover and particle-hole complement local charge symmetry, all positive-vector BigInt row certificates. Three strict gains over prior12, matched q dynamic-range failure/restoration and all smaller controls retained; nominal ED/DMRG stronger calibration, no accepted record, phase or TDL. [Proof](research/certified-tv-chain32-enlarged-smooth-car/README.md), [independent audit](research/certified-tv-chain32-enlarged-smooth-car/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical lower/site | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| tV/chain_32_P_16_1 | -507143/1000000 | -507143/31250 | TV-SMOOTH-CHAIN14-16-CAR | ready; strict independently verified finite ED calibration lower |
+| tV/chain_32_P_16_2 | -6172/15625 | -197504/15625 | TV-SMOOTH-CHAIN14-16-CAR | ready; strict independently verified finite ED calibration lower |
+| tV/chain_32_P_16_4 | -59767/250000 | -119534/15625 | TV-SMOOTH-CHAIN14-16-CAR | ready; strict independently verified finite ED calibration lower |

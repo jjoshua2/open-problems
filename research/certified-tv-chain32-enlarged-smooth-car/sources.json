@@ -1,0 +1,26 @@
+[
+  {
+    "path": "data/tV/chain_32_P_16_1.json",
+    "pin": "d4966b37d007ee2072dc81d6bea695d86b4df2df",
+    "live": "d4966b37d007ee2072dc81d6bea695d86b4df2df",
+    "match": true,
+    "ED": -15.946847944277561,
+    "DMRG": -15.94684764968563
+  },
+  {
+    "path": "data/tV/chain_32_P_16_2.json",
+    "pin": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+    "live": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+    "match": true,
+    "ED": -12.32869972364372,
+    "DMRG": -12.32869928774351
+  },
+  {
+    "path": "data/tV/chain_32_P_16_4.json",
+    "pin": "f37e472ec3710b7a0df4db5289dcd733d1a6eaed",
+    "live": "f37e472ec3710b7a0df4db5289dcd733d1a6eaed",
+    "match": true,
+    "ED": -7.5021616707610725,
+    "DMRG": -7.50216163113578
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "sha": "95ee90bcae6cd5039af892947d9798dde4c45d74",
+  "lines": [
+    "tV/chain_32_P_16_1,-509753/1000000,-509753/31250,-0.509753,-16.312096,32,TV-CENTERED-WEIGHTED-CAR-CHAIN,ready; strict independently verified finite ED calibration lower,Exact finite periodic spinless tV weighted open CAR cluster lower,7308,2,ef3148d72d6a1efd601f6a7cee295b798ea1510e,https://github.com/jjoshua2/open-problems/blob/50f46bb3103141f87803ae88f85446e9d09d31e4/CERTIFIED_LOWER_BOUNDS.md#L7308",
+    "tV/chain_32_P_16_2,-398149/1000000,-398149/31250,-0.398149,-12.740768,32,TV-CENTERED-WEIGHTED-CAR-CHAIN,ready; strict independently verified finite ED calibration lower,Exact finite periodic spinless tV weighted open CAR cluster lower,7309,2,ef3148d72d6a1efd601f6a7cee295b798ea1510e,https://github.com/jjoshua2/open-problems/blob/50f46bb3103141f87803ae88f85446e9d09d31e4/CERTIFIED_LOWER_BOUNDS.md#L7309",
+    "tV/chain_32_P_16_4,-122187/500000,-122187/15625,-0.244374,-7.819968,32,TV-CENTERED-WEIGHTED-CAR-CHAIN,ready; strict independently verified finite ED calibration lower,Exact finite periodic spinless tV weighted open CAR cluster lower,7310,2,ef3148d72d6a1efd601f6a7cee295b798ea1510e,https://github.com/jjoshua2/open-problems/blob/50f46bb3103141f87803ae88f85446e9d09d31e4/CERTIFIED_LOWER_BOUNDS.md#L7310"
+  ],
+  "header": "instance,physical_lower_exact,storage_total_lower_exact,physical_lower_decimal,storage_total_lower_decimal,storage_per_physical_factor,proof_key,status_attribution,source_section,registry_line,historical_row_count,registry_blob_sha,source_url"
+}
