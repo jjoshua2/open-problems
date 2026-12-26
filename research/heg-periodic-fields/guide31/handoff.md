@@ -55,7 +55,7 @@ The fast kernel is compiled locally by cross.sh. It requires no new packages. Th
 
 ### Direct tests on new streams
 
-For Grok or Muse, test the best supported amplitudes against both parent trials with an independent seed range and the signed bounded shift as a second crystal estimator. Do this in a clean worktree after building. Change the job suffix and seed range for every rerun. At 128 the occupations, vector ordering, density cutoff, second gate, cell and boundary phases must agree. The following example uses the two Pool parameters and four disjoint direct HMC banks. This is a proposed experiment.
+For Grok or Muse, test the best supported amplitudes against both parent trials with an independent seed range and the signed bounded shift as a second crystal estimator. Do this in a clean worktree after building. Change the job suffix and seed range for every rerun. At 128 the occupations, vector ordering, density cutoff, second gate, cell and boundary phases must agree. The following example uses the two Cross parameters and four disjoint direct HMC banks. This is a proposed experiment.
 
 ```bash
 source grid/env.sh
@@ -67,12 +67,42 @@ from verify import save
 for p in "GC":
     for t in range(2):
         c=config(p,128,31,t,"U")
-        c.update(name=f"grid{p}128r31Probe1{t}",fit=f"guide31{p}Pool",seed=c["seed"]+4200000)
+        c.update(name=f"grid{p}128r31Probe1{t}",fit=f"guide31{p}Cross",seed=c["seed"]+4200000)
         key=generate(c)
         if p=="C":
             remeasure(key)
-save("nextPool128r31",readout(128,31,["Probe"]))
+save("nextCross128r31",readout(128,31,["Probe"]))
 PY
 ```
 
 The direct summary uses conventional crystal shifts. Check the paired shift change in each shiftgridC128r31Probe JSON before reporting a preference. The earlier U schedule costs roughly half an hour per four jobs. This size of run can test for large discrepancies. Resolving a tenth of a µHa/e by independent absolute energies will require many more draws.
+
+### Additional checks
+
+After sampling the three batches and evaluating the trial changes, run
+
+```bash
+source grid/env.sh
+nice -n 16 python3 guide31/report31.py pool 3 4
+nice -n 16 python3 guide31/transfer.py pool 3 4
+nice -n 16 python3 guide31/split.py
+nice -n 16 python3 guide31/digest.py
+nice -n 16 python3 guide31/check_models.py
+```
+
+The last command needs only the built native code, archived models and small fixture file. It compares changes in log magnitude, sign, score, Laplacian and kinetic energy with a NumPy product rule using explicit complex exponentials. The parent model and Fourier term definitions are shared. This diagnoses implementation errors in the changes. It cannot assess mixing.
+
+### Observed diagnostics and cost
+
+The [digest](data/digest.json) records 9,190 seconds of measured sampling and projection runtime. The two force fits took an additional 113 s and 36 s. The maximum recorded peak among sampling jobs was 483,448 KiB. Allow extra memory for analysis and system libraries. These figures are per process. The sampling was done on four threads at nice 16, with BLAS on one thread and GPU access disabled.
+
+| Quantity across fresh jobs | Fluid | Crystal |
+|---|---:|---:|
+| Integrated energy autocorrelation in saved draws | 2.26–2.39 | 1.28–1.43 |
+| Effective energy samples per sampling second | 68–78 | 71–85 |
+| Variance of ratio influence in (µHa/e)² | 2096–2154 | 2446–2563 |
+| Weight fraction | .988–.989 | .633–.663 |
+| Largest absolute weight divided by mean | 1.28–1.35 | 20–55 |
+| Smallest charge motion rate | .716 | .843 |
+
+Energy ESS uses a within-chain lag estimate. The separate weight fraction ignores time dependence. For every job four positions in every chain were checked with the frozen evaluator and hash, including potential, kinetic balance and full Fourier terms. Maximum discrepancy in these saved pinned quantities was below $4\times10^{-12}$ µHa/e. The original shifts and the bounded proposal on the same coordinates are correlated. Neither remeasurement nor changing the amplitude on a fixed bank adds independent draws.
