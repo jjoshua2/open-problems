@@ -1,0 +1,12 @@
+{
+  "prior_manifest.json": "b13cb056a08a82aa3a46968378f0572547aacce1",
+  "AUTHOR_TRIMER_README.md": "a4ac77bfb8a46a59b66ff51c1c58bc6b5e44c316",
+  "SB_trimer.py": "779d0576517f60eca1f6c89cdaa625ec7dc6cdfb",
+  "author_trimer.log": "19a85cf14cf919e1a8025509cfb65961f7fbdc86",
+  "trimer_screen.py": "2f72d1fd871db09067d1df07a546f53cc67f71ac",
+  "trimer_screen.log": "df0fa4d95a8a92e298ed985f5b8eaf911156ecbc",
+  "INDEPENDENT_TRIMER_AUDIT.md": "ecdb8f017622f31dad2f7e0cd743f2c462426cb9",
+  "independent_trimer.py": "7138e70024f50bd82d6547b1d25ee485cdfa67fd",
+  "independent_trimer.log": "01476719e6ee75dcc3adf5160fe28c8fa145f194",
+  "author_trimer_replay.log": "19a85cf14cf919e1a8025509cfb65961f7fbdc86"
+}

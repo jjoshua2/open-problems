@@ -1,0 +1,13 @@
+{
+  "prior_manifest.json": "b13cb056a08a82aa3a46968378f0572547aacce1",
+  "trimer_manifest.json": "e6e3db3813015d49e91737c70d03febc12f24fc7",
+  "AUTHOR_TETRAMER_README.md": "ac29fc2522df2987c922978377cc3b00e3e2be6c",
+  "SB_tetramer.py": "e2b9261db42bd945a15174071fb4b19ef7b63adc",
+  "author_tetramer.log": "987ee5296b1df95834f975efc2ee718fc8cc2f05",
+  "tetramer_screen.py": "4cdee79cfeecd9e696f775054ac7c764becbe7f0",
+  "tetramer_screen.log": "4872f43a964a88089b41ac1a8ac7e66638273ef3",
+  "INDEPENDENT_TETRAMER_AUDIT.md": "409b8aed46b854b6200f0847b281a4de9453e6c6",
+  "independent_tetramer.py": "3ce071b6725a7ff4dd095777fba3e4538fa054b4",
+  "independent_tetramer.log": "c4c97ecf2d60d8f64a9dcf8def451bd394e1ec7a",
+  "author_tetramer_replay.log": "987ee5296b1df95834f975efc2ee718fc8cc2f05"
+}
