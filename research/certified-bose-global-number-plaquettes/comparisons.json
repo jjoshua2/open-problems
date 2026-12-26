@@ -1,0 +1,74 @@
+[
+  {
+    "id": "BoseHubbard/square_64_P_b64_U8.5",
+    "U": "17/2",
+    "L": 8,
+    "siteUpper": "-148045728537/100000000000",
+    "prior": "-142875303989/200000000000",
+    "strict": true,
+    "nominal": -1.544668
+  },
+  {
+    "id": "BoseHubbard/square_64_P_b64_U16.8",
+    "U": "84/5",
+    "L": 8,
+    "siteUpper": "-198706178541/500000000000",
+    "prior": "-321956430499/1000000000000",
+    "strict": true,
+    "nominal": -0.54783
+  },
+  {
+    "id": "BoseHubbard/square_144_P_b144_U16.8",
+    "U": "84/5",
+    "L": 12,
+    "siteUpper": "-95549124789/250000000000",
+    "prior": "-33680733799/100000000000",
+    "strict": true,
+    "nominal": -0.5432
+  },
+  {
+    "id": "BoseHubbard/square_256_P_b256_U16.8",
+    "U": "84/5",
+    "L": 16,
+    "siteUpper": "-188469963729/500000000000",
+    "prior": "-16306870249/50000000000",
+    "strict": true,
+    "nominal": -0.54191
+  },
+  {
+    "id": "BoseHubbard/square_400_P_b400_U16.8",
+    "U": "84/5",
+    "L": 20,
+    "siteUpper": "-374516769937/1000000000000",
+    "prior": "-165752291297/500000000000",
+    "strict": true,
+    "nominal": -0.54182
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U16",
+    "U": "16/1",
+    "L": 10,
+    "siteUpper": "-445388596381/1000000000000",
+    "prior": "-169522178201/500000000000",
+    "strict": true,
+    "nominal": -0.58972
+  },
+  {
+    "id": "BoseHubbard/square_64_P_b64_U17",
+    "U": "17/1",
+    "L": 8,
+    "siteUpper": "-95796495419/250000000000",
+    "prior": "-79442564309/250000000000",
+    "strict": true,
+    "nominal": -0.53804
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U20",
+    "U": "20/1",
+    "L": 10,
+    "siteUpper": "-156024966299/1000000000000",
+    "prior": "-518936507/1953125000",
+    "strict": false,
+    "nominal": -0.43329
+  }
+]

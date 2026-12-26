@@ -1,0 +1,23 @@
+{
+  "status": "Author exact candidate; independent audit pending",
+  "scope": "8 actual finite BoseHubbard fixed N P squares; seven internal-anchor improvements, one nonwin, no nominal",
+  "files": {
+    "README.md": "a33797141758f217f63e0fefd90dc939ac243fc5",
+    "proposal.js": "838053a84ed9efa32f996ff43a19a7150305d052",
+    "proposal-grid.json": "806b401f07e672ecdb9972dc845fdb7e7e65111f",
+    "witness.json": "5791092267b23404bb7a95461a582016b184f549",
+    "verify.js": "a699ff04d47f579ca0488487de3a34c85a7bc6c5",
+    "brute-control.js": "4836fc9cf3d4118f5606ed9687c2c096898e23cf",
+    "brute-rows.json": "03b234a32c309e9aa2636307fe357d2c855ecc4f",
+    "comparisons.json": "aecc8c6add1a1427b7c5d99cfcda87f3526bba51",
+    "source-prior.json": "0ff8092287cbc1cc17e7920fe24495f79c715f9e",
+    "row-0.json": "aebab50305eaebf2417548bcc05bf13a72085b55",
+    "row-1.json": "07c403c35b53c0ee6fddc3dd13a04a8982ce766c",
+    "row-2.json": "3b5871dddaf76bc31a20df24c74ae0c826583b23",
+    "row-3.json": "97833e71164b55541d5281c32ded9d01846554d0",
+    "row-4.json": "7d4a18bf60579777a9321a90e43891145cb6ccc9",
+    "row-5.json": "0f2ea3bc57ce59e2d87d6dbc774b1d1ee4dde812",
+    "row-6.json": "e8e9aaf70d498e38d7aace81199a6a9200140448",
+    "row-7.json": "658a1cb29e274afeee4531d5387851c583d93569"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "status": "independent PASS",
+  "author": "33b9eb7890b318e16e0e0848393c8979fe44a255",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "21a5e1667fc91228fd80f1b684d51d7bbdf9d602",
+    "alternate.js": "39a6b5bfa66b3e94ddbd9d7a139d84152dccc838",
+    "brute-alternate.js": "3d0b72404d7d83ac934d453f44a247dd0508d6b0",
+    "brute-results.json": "2052b856d80550ca2bc234f4e04d0fcae4551dc3",
+    "comparisons.json": "32a0fc96738a462c144bf9b8fa0d4f001a20eefd",
+    "sources.json": "ad0eb2b5c8c3b4c1fe4c535b15ede1076206b3a1",
+    "alternate-row-0.json": "1c0885bc65b8a6aa37b7e0ffcc4e15e233044338",
+    "alternate-row-1.json": "eec1d1101c467cfa990c20f69677d5aae7315ec7",
+    "alternate-row-2.json": "b74ae0aa60e2f51c8fdf6b94a343dcb00259570c",
+    "alternate-row-3.json": "6c31942f15eb93cf28a46d63864381514f9d4b02",
+    "alternate-row-4.json": "5c2d44eea24d362b09927a4ceb82549f6838e1e9",
+    "alternate-row-5.json": "96d369e530e836e4d19d35fed0f94108f9cb9528",
+    "alternate-row-6.json": "80da51c4f08ec3f878de040822e9d5157825c13a",
+    "alternate-row-7.json": "8a39198a501e8369d617c7361e00ea4bfea6278e"
+  },
+  "strict": 7,
+  "nonwin": 1
+}

@@ -1,0 +1,1551 @@
+{
+  "src": [
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "e64367fb5fe95c57108300a50bbe3b4b2d232bad",
+      "raw": "{\n  \"model\": \"BoseHubbard\",\n  \"lattice\": \"square\",\n  \"n_sites\": 100,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"t\": 1,\n    \"U\": 16,\n    \"N_b\": 100\n  },\n  \"instance_id\": \"BoseHubbard/square_100_P_b100_U16\",\n  \"rows\": [\n    {\n      \"energy\": -58.972,\n      \"sigma\": 0.003,\n      \"energy_variance\": null,\n      \"dof\": 100,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"NBFJ\",\n      \"method_detail\": \"ResNet backflow of depth 6\",\n      \"method_as_published\": \"NBFJ, D = 6\",\n      \"family\": \"backflow / Pfaffian\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"Denis & Carleo, Accurate neural quantum states for interacting lattice bosons, Quantum 9, 1772 (2025), doi:10.22331/q-2025-06-17-1772, arXiv:2404.07869\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-11-27\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-27\",\n        \"method\": \"source text of arXiv:2404.07869 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-27)\",\n        \"reported_as\": \"-0.58972(3)\",\n        \"note\": \"Table 1, 10x10, U/J = 16.0, NBFJ (6683 parameters); sources/2404.07869.txt line 360; boundary periodic: stated for 16 x 16 and 20 x 20 (text, Sec. 4.1); for every size implied by the cited code, cqsl/lattice-bosons v1.0.0 vmc.py 'g = nk.graph.Hypercube(N, n_dim=n_dim)' (NetKet default pbc=True; RULES.md 8, 2026-11-26); version read: the version accepted in Quantum (sources/2404.07869.txt, 'Accepted in Quantum 2025-06-04'), which Quantum publishes as Quantum 9, 1772 (2025) | Eq. (1): H = -J sum_<i,j> (a†_i a_j + a†_j a_i) + (U/2) sum_i a†_i a†_i a_i a_i, which is the instance's Hamiltonian with t = J (a†a†aa = n(n-1)); 'L x L two-dimensional square lattices at fixed number of particles N and unit density n = N/L^2 = 1'; tables print E_θ/JL^2, the energy per site in units of J, so no conversion.\",\n        \"secondary_of\": null\n      },\n      \"artifacts\": {\n        \"code\": \"https://doi.org/10.5281/zenodo.15632176\",\n        \"commit\": \"528a17e\",\n        \"script\": \"vmc.py\",\n        \"read_from\": {\n          \"quote\": \"All simulations were carried out with NetKet 3 [99]; the code used for this article can be found at Ref. [106]. ... [106] Zakari Denis. cqsl/lattice-bosons: v1.0.0, June 2025. URL https://doi.org/10.5281/zenodo.15632176.\",\n          \"location\": \"Quantum 9, 1772 (2025), arXiv:2404.07869 (sources/2404.07869.txt lines 504-506 and 847-849), Acknowledgements; reference [106]\",\n          \"checked_on\": \"2026-11-27\",\n          \"pass\": \"passes/code/code-links-2026-11-27.json\"\n        }\n      }\n    }\n  ]\n}\n",
+      "prior": {
+        "id": "BoseHubbard/square_100_P_b100_U16",
+        "U": 16,
+        "L": 10,
+        "N": 100,
+        "upper": "-169522178201/500000000000",
+        "exact_total": "-161273033821715026601693614268994202904409120/4756694242989091104067242943570493139161357",
+        "internal_bonds": 128,
+        "seam_bonds": 72,
+        "cover": [
+          {
+            "x": 0,
+            "y": 0,
+            "nx": 4,
+            "ny": 2,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 2,
+            "y": 6,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 7,
+            "y": 0,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 4,
+            "y": 3,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 7,
+            "y": 3,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 4,
+            "y": 6,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 6,
+            "y": 6,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 8,
+            "y": 6,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "3b7597be54b377d2ec98ad54a7c736663f321192",
+      "raw": "{\n  \"model\": \"BoseHubbard\",\n  \"lattice\": \"square\",\n  \"n_sites\": 100,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"t\": 1,\n    \"U\": 20,\n    \"N_b\": 100\n  },\n  \"instance_id\": \"BoseHubbard/square_100_P_b100_U20\",\n  \"rows\": [\n    {\n      \"energy\": -43.329,\n      \"sigma\": 0.003,\n      \"energy_variance\": null,\n      \"dof\": 100,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"NBFJ\",\n      \"method_detail\": \"ResNet backflow of depth 6\",\n      \"method_as_published\": \"NBFJ, D = 6\",\n      \"family\": \"backflow / Pfaffian\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"Denis & Carleo, Accurate neural quantum states for interacting lattice bosons, Quantum 9, 1772 (2025), doi:10.22331/q-2025-06-17-1772, arXiv:2404.07869\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-11-27\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-27\",\n        \"method\": \"source text of arXiv:2404.07869 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-27)\",\n        \"reported_as\": \"-0.43329(3)\",\n        \"note\": \"Table 1, 10x10, U/J = 20.0, NBFJ (6683 parameters); sources/2404.07869.txt line 362; boundary periodic: stated for 16 x 16 and 20 x 20 (text, Sec. 4.1); for every size implied by the cited code, cqsl/lattice-bosons v1.0.0 vmc.py 'g = nk.graph.Hypercube(N, n_dim=n_dim)' (NetKet default pbc=True; RULES.md 8, 2026-11-26); version read: the version accepted in Quantum (sources/2404.07869.txt, 'Accepted in Quantum 2025-06-04'), which Quantum publishes as Quantum 9, 1772 (2025) | Eq. (1): H = -J sum_<i,j> (a†_i a_j + a†_j a_i) + (U/2) sum_i a†_i a†_i a_i a_i, which is the instance's Hamiltonian with t = J (a†a†aa = n(n-1)); 'L x L two-dimensional square lattices at fixed number of particles N and unit density n = N/L^2 = 1'; tables print E_θ/JL^2, the energy per site in units of J, so no conversion.\",\n        \"secondary_of\": null\n      },\n      \"artifacts\": {\n        \"code\": \"https://doi.org/10.5281/zenodo.15632176\",\n        \"commit\": \"528a17e\",\n        \"script\": \"vmc.py\",\n        \"read_from\": {\n          \"quote\": \"All simulations were carried out with NetKet 3 [99]; the code used for this article can be found at Ref. [106]. ... [106] Zakari Denis. cqsl/lattice-bosons: v1.0.0, June 2025. URL https://doi.org/10.5281/zenodo.15632176.\",\n          \"location\": \"Quantum 9, 1772 (2025), arXiv:2404.07869 (sources/2404.07869.txt lines 504-506 and 847-849), Acknowledgements; reference [106]\",\n          \"checked_on\": \"2026-11-27\",\n          \"pass\": \"passes/code/code-links-2026-11-27.json\"\n        }\n      }\n    }\n  ]\n}\n",
+      "prior": {
+        "id": "BoseHubbard/square_100_P_b100_U20",
+        "U": 20,
+        "L": 10,
+        "N": 100,
+        "upper": "-518936507/1953125000",
+        "exact_total": "-3808571203699353976515809975118535552341772/143343463639159481820346875523945128819685",
+        "internal_bonds": 128,
+        "seam_bonds": 72,
+        "cover": [
+          {
+            "x": 0,
+            "y": 0,
+            "nx": 4,
+            "ny": 2,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 2,
+            "y": 6,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 7,
+            "y": 0,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 4,
+            "y": 3,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 7,
+            "y": 3,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 4,
+            "y": 6,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 6,
+            "y": 6,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 8,
+            "y": 6,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BoseHubbard/square_144_P_b144_U16.8",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "37f5a1e97e0ac2d8d43adf18e16b8c0cd5aa0b89",
+      "raw": "{\n  \"model\": \"BoseHubbard\",\n  \"lattice\": \"square\",\n  \"n_sites\": 144,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"t\": 1,\n    \"U\": 16.8,\n    \"N_b\": 144\n  },\n  \"instance_id\": \"BoseHubbard/square_144_P_b144_U16.8\",\n  \"rows\": [\n    {\n      \"energy\": -63.936,\n      \"sigma\": 0.144,\n      \"energy_variance\": null,\n      \"dof\": 144,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"NBFJ\",\n      \"method_detail\": \"bare two-body Jastrow (backflow depth 0)\",\n      \"method_as_published\": \"NBFJ, D = 0\",\n      \"family\": \"backflow / Pfaffian\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"Denis & Carleo, Accurate neural quantum states for interacting lattice bosons, Quantum 9, 1772 (2025), doi:10.22331/q-2025-06-17-1772, arXiv:2404.07869\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-11-27\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-27\",\n        \"method\": \"source text of arXiv:2404.07869 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-27)\",\n        \"reported_as\": \"-0.444(1)\",\n        \"note\": \"Table 2, 12x12, depth 0; sources/2404.07869.txt line 1016; boundary periodic: stated for 16 x 16 and 20 x 20 (text, Sec. 4.1); for every size implied by the cited code, cqsl/lattice-bosons v1.0.0 vmc.py 'g = nk.graph.Hypercube(N, n_dim=n_dim)' (NetKet default pbc=True; RULES.md 8, 2026-11-26); version read: the version accepted in Quantum (sources/2404.07869.txt, 'Accepted in Quantum 2025-06-04'), which Quantum publishes as Quantum 9, 1772 (2025) | Eq. (1): H = -J sum_<i,j> (a†_i a_j + a†_j a_i) + (U/2) sum_i a†_i a†_i a_i a_i, which is the instance's Hamiltonian with t = J (a†a†aa = n(n-1)); 'L x L two-dimensional square lattices at fixed number of particles N and unit density n = N/L^2 = 1'; tables print E_θ/JL^2, the energy per site in units of J, so no conversion.\",\n        \"secondary_of\": null\n      },\n      \"artifacts\": {\n        \"code\": \"https://doi.org/10.5281/zenodo.15632176\",\n        \"commit\": \"528a17e\",\n        \"script\": \"vmc.py\",\n        \"read_from\": {\n          \"quote\": \"All simulations were carried out with NetKet 3 [99]; the code used for this article can be found at Ref. [106]. ... [106] Zakari Denis. cqsl/lattice-bosons: v1.0.0, June 2025. URL https://doi.org/10.5281/zenodo.15632176.\",\n          \"location\": \"Quantum 9, 1772 (2025), arXiv:2404.07869 (sources/2404.07869.txt lines 504-506 and 847-849), Acknowledgements; reference [106]\",\n          \"checked_on\": \"2026-11-27\",\n          \"pass\": \"passes/code/code-links-2026-11-27.json\"\n        }\n      }\n    },\n    {\n      \"energy\": -78.2208,\n      \"sigma\": 0.01008,\n      \"energy_variance\": null,\n      \"dof\": 144,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"NBFJ\",\n      \"method_detail\": \"ResNet backflow of depth 6\",\n      \"method_as_published\": \"NBFJ, D = 6\",\n      \"family\": \"backflow / Pfaffian\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"Denis & Carleo, Accurate neural quantum states for interacting lattice bosons, Quantum 9, 1772 (2025), doi:10.22331/q-2025-06-17-1772, arXiv:2404.07869\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-11-27\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-27\",\n        \"method\": \"source text of arXiv:2404.07869 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-27)\",\n        \"reported_as\": \"-0.54320(7)\",\n        \"note\": \"Table 2, 12x12, depth 6; sources/2404.07869.txt line 1016; boundary periodic: stated for 16 x 16 and 20 x 20 (text, Sec. 4.1); for every size implied by the cited code, cqsl/lattice-bosons v1.0.0 vmc.py 'g = nk.graph.Hypercube(N, n_dim=n_dim)' (NetKet default pbc=True; RULES.md 8, 2026-11-26); version read: the version accepted in Quantum (sources/2404.07869.txt, 'Accepted in Quantum 2025-06-04'), which Quantum publishes as Quantum 9, 1772 (2025) | Eq. (1): H = -J sum_<i,j> (a†_i a_j + a†_j a_i) + (U/2) sum_i a†_i a†_i a_i a_i, which is the instance's Hamiltonian with t = J (a†a†aa = n(n-1)); 'L x L two-dimensional square lattices at fixed number of particles N and unit density n = N/L^2 = 1'; tables print E_θ/JL^2, the energy per site in units of J, so no conversion.\",\n        \"secondary_of\": null\n      },\n      \"artifacts\": {\n        \"code\": \"https://doi.org/10.5281/zenodo.15632176\",\n        \"commit\": \"528a17e\",\n        \"script\": \"vmc.py\",\n        \"read_from\": {\n          \"quote\": \"All simulations were carried out with NetKet 3 [99]; the code used for this article can be found at Ref. [106]. ... [106] Zakari Denis. cqsl/lattice-bosons: v1.0.0, June 2025. URL https://doi.org/10.5281/zenodo.15632176.\",\n          \"location\": \"Quantum 9, 1772 (2025), arXiv:2404.07869 (sources/2404.07869.txt lines 504-506 and 847-849), Acknowledgements; reference [106]\",\n          \"checked_on\": \"2026-11-27\",\n          \"pass\": \"passes/code/code-links-2026-11-27.json\"\n        }\n      }\n    }\n  ]\n}\n",
+      "prior": {
+        "id": "BoseHubbard/square_144_P_b144_U16.8",
+        "U": 16.8,
+        "L": 12,
+        "N": 144,
+        "upper": "-33680733799/100000000000",
+        "exact_total": "-74609122360709872408768/1538324278722142991471",
+        "internal_bonds": 192,
+        "seam_bonds": 96,
+        "cover": [
+          {
+            "x": 0,
+            "y": 0,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 0,
+            "y": 9,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 3,
+            "y": 3,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 3,
+            "y": 6,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 3,
+            "y": 9,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 6,
+            "y": 0,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 6,
+            "y": 3,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 6,
+            "y": 6,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 6,
+            "y": 9,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 9,
+            "y": 0,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 9,
+            "y": 3,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 9,
+            "y": 6,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 9,
+            "y": 9,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BoseHubbard/square_256_P_b256_U16.8",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "873307c72401cf42746c708c709d5e3e1aedf486",
+      "raw": "{\n  \"model\": \"BoseHubbard\",\n  \"lattice\": \"square\",\n  \"n_sites\": 256,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"t\": 1,\n    \"U\": 16.8,\n    \"N_b\": 256\n  },\n  \"instance_id\": \"BoseHubbard/square_256_P_b256_U16.8\",\n  \"rows\": [\n    {\n      \"energy\": -114.176,\n      \"sigma\": 0.256,\n      \"energy_variance\": null,\n      \"dof\": 256,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"NBFJ\",\n      \"method_detail\": \"bare two-body Jastrow (backflow depth 0)\",\n      \"method_as_published\": \"NBFJ, D = 0\",\n      \"family\": \"backflow / Pfaffian\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"Denis & Carleo, Accurate neural quantum states for interacting lattice bosons, Quantum 9, 1772 (2025), doi:10.22331/q-2025-06-17-1772, arXiv:2404.07869\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-11-27\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-27\",\n        \"method\": \"source text of arXiv:2404.07869 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-27)\",\n        \"reported_as\": \"-0.446(1)\",\n        \"note\": \"Table 2, 16x16, depth 0; sources/2404.07869.txt line 1017; boundary periodic: stated for 16 x 16 and 20 x 20 (text, Sec. 4.1); for every size implied by the cited code, cqsl/lattice-bosons v1.0.0 vmc.py 'g = nk.graph.Hypercube(N, n_dim=n_dim)' (NetKet default pbc=True; RULES.md 8, 2026-11-26); version read: the version accepted in Quantum (sources/2404.07869.txt, 'Accepted in Quantum 2025-06-04'), which Quantum publishes as Quantum 9, 1772 (2025) | Eq. (1): H = -J sum_<i,j> (a†_i a_j + a†_j a_i) + (U/2) sum_i a†_i a†_i a_i a_i, which is the instance's Hamiltonian with t = J (a†a†aa = n(n-1)); 'L x L two-dimensional square lattices at fixed number of particles N and unit density n = N/L^2 = 1'; tables print E_θ/JL^2, the energy per site in units of J, so no conversion.\",\n        \"secondary_of\": null\n      },\n      \"artifacts\": {\n        \"code\": \"https://doi.org/10.5281/zenodo.15632176\",\n        \"commit\": \"528a17e\",\n        \"script\": \"vmc.py\",\n        \"read_from\": {\n          \"quote\": \"All simulations were carried out with NetKet 3 [99]; the code used for this article can be found at Ref. [106]. ... [106] Zakari Denis. cqsl/lattice-bosons: v1.0.0, June 2025. URL https://doi.org/10.5281/zenodo.15632176.\",\n          \"location\": \"Quantum 9, 1772 (2025), arXiv:2404.07869 (sources/2404.07869.txt lines 504-506 and 847-849), Acknowledgements; reference [106]\",\n          \"checked_on\": \"2026-11-27\",\n          \"pass\": \"passes/code/code-links-2026-11-27.json\"\n        }\n      }\n    },\n    {\n      \"energy\": -137.6,\n      \"sigma\": 0.0512,\n      \"energy_variance\": null,\n      \"dof\": 256,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"NBFJ\",\n      \"method_detail\": \"ResNet backflow of depth 2\",\n      \"method_as_published\": \"NBFJ, D = 2\",\n      \"family\": \"backflow / Pfaffian\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"Denis & Carleo, Accurate neural quantum states for interacting lattice bosons, Quantum 9, 1772 (2025), doi:10.22331/q-2025-06-17-1772, arXiv:2404.07869\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-11-27\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-27\",\n        \"method\": \"source text of arXiv:2404.07869 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-27)\",\n        \"reported_as\": \"-0.5375(2)\",\n        \"note\": \"Table 2, 16x16, depth 2; sources/2404.07869.txt line 1018; boundary periodic: stated for 16 x 16 and 20 x 20 (text, Sec. 4.1); for every size implied by the cited code, cqsl/lattice-bosons v1.0.0 vmc.py 'g = nk.graph.Hypercube(N, n_dim=n_dim)' (NetKet default pbc=True; RULES.md 8, 2026-11-26); version read: the version accepted in Quantum (sources/2404.07869.txt, 'Accepted in Quantum 2025-06-04'), which Quantum publishes as Quantum 9, 1772 (2025) | Eq. (1): H = -J sum_<i,j> (a†_i a_j + a†_j a_i) + (U/2) sum_i a†_i a†_i a_i a_i, which is the instance's Hamiltonian with t = J (a†a†aa = n(n-1)); 'L x L two-dimensional square lattices at fixed number of particles N and unit density n = N/L^2 = 1'; tables print E_θ/JL^2, the energy per site in units of J, so no conversion.\",\n        \"secondary_of\": null\n      },\n      \"artifacts\": {\n        \"code\": \"https://doi.org/10.5281/zenodo.15632176\",\n        \"commit\": \"528a17e\",\n        \"script\": \"vmc.py\",\n        \"read_from\": {\n          \"quote\": \"All simulations were carried out with NetKet 3 [99]; the code used for this article can be found at Ref. [106]. ... [106] Zakari Denis. cqsl/lattice-bosons: v1.0.0, June 2025. URL https://doi.org/10.5281/zenodo.15632176.\",\n          \"location\": \"Quantum 9, 1772 (2025), arXiv:2404.07869 (sources/2404.07869.txt lines 504-506 and 847-849), Acknowledgements; reference [106]\",\n          \"checked_on\": \"2026-11-27\",\n          \"pass\": \"passes/code/code-links-2026-11-27.json\"\n        }\n      }\n    },\n    {\n      \"energy\": -138.5216,\n      \"sigma\": 0.0256,\n      \"energy_variance\": null,\n      \"dof\": 256,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"NBFJ\",\n      \"method_detail\": \"ResNet backflow of depth 4\",\n      \"method_as_published\": \"NBFJ, D = 4\",\n      \"family\": \"backflow / Pfaffian\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"Denis & Carleo, Accurate neural quantum states for interacting lattice bosons, Quantum 9, 1772 (2025), doi:10.22331/q-2025-06-17-1772, arXiv:2404.07869\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-11-27\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-27\",\n        \"method\": \"source text of arXiv:2404.07869 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-27)\",\n        \"reported_as\": \"-0.5411(1)\",\n        \"note\": \"Table 2, 16x16, depth 4; sources/2404.07869.txt line 1019; boundary periodic: stated for 16 x 16 and 20 x 20 (text, Sec. 4.1); for every size implied by the cited code, cqsl/lattice-bosons v1.0.0 vmc.py 'g = nk.graph.Hypercube(N, n_dim=n_dim)' (NetKet default pbc=True; RULES.md 8, 2026-11-26); version read: the version accepted in Quantum (sources/2404.07869.txt, 'Accepted in Quantum 2025-06-04'), which Quantum publishes as Quantum 9, 1772 (2025) | Eq. (1): H = -J sum_<i,j> (a†_i a_j + a†_j a_i) + (U/2) sum_i a†_i a†_i a_i a_i, which is the instance's Hamiltonian with t = J (a†a†aa = n(n-1)); 'L x L two-dimensional square lattices at fixed number of particles N and unit density n = N/L^2 = 1'; tables print E_θ/JL^2, the energy per site in units of J, so no conversion.\",\n        \"secondary_of\": null\n      },\n      \"artifacts\": {\n        \"code\": \"https://doi.org/10.5281/zenodo.15632176\",\n        \"commit\": \"528a17e\",\n        \"script\": \"vmc.py\",\n        \"read_from\": {\n          \"quote\": \"All simulations were carried out with NetKet 3 [99]; the code used for this article can be found at Ref. [106]. ... [106] Zakari Denis. cqsl/lattice-bosons: v1.0.0, June 2025. URL https://doi.org/10.5281/zenodo.15632176.\",\n          \"location\": \"Quantum 9, 1772 (2025), arXiv:2404.07869 (sources/2404.07869.txt lines 504-506 and 847-849), Acknowledgements; reference [106]\",\n          \"checked_on\": \"2026-11-27\",\n          \"pass\": \"passes/code/code-links-2026-11-27.json\"\n        }\n      }\n    },\n    {\n      \"energy\": -138.72896,\n      \"sigma\": 0.01792,\n      \"energy_variance\": null,\n      \"dof\": 256,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"NBFJ\",\n      \"method_detail\": \"ResNet backflow of depth 6\",\n      \"method_as_published\": \"NBFJ, D = 6\",\n      \"family\": \"backflow / Pfaffian\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"Denis & Carleo, Accurate neural quantum states for interacting lattice bosons, Quantum 9, 1772 (2025), doi:10.22331/q-2025-06-17-1772, arXiv:2404.07869\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-11-27\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-27\",\n        \"method\": \"source text of arXiv:2404.07869 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-27)\",\n        \"reported_as\": \"-0.54191(7)\",\n        \"note\": \"Table 2, 16x16, depth 6; sources/2404.07869.txt line 1020; boundary periodic: stated for 16 x 16 and 20 x 20 (text, Sec. 4.1); for every size implied by the cited code, cqsl/lattice-bosons v1.0.0 vmc.py 'g = nk.graph.Hypercube(N, n_dim=n_dim)' (NetKet default pbc=True; RULES.md 8, 2026-11-26); version read: the version accepted in Quantum (sources/2404.07869.txt, 'Accepted in Quantum 2025-06-04'), which Quantum publishes as Quantum 9, 1772 (2025) | Eq. (1): H = -J sum_<i,j> (a†_i a_j + a†_j a_i) + (U/2) sum_i a†_i a†_i a_i a_i, which is the instance's Hamiltonian with t = J (a†a†aa = n(n-1)); 'L x L two-dimensional square lattices at fixed number of particles N and unit density n = N/L^2 = 1'; tables print E_θ/JL^2, the energy per site in units of J, so no conversion.\",\n        \"secondary_of\": null\n      },\n      \"artifacts\": {\n        \"code\": \"https://doi.org/10.5281/zenodo.15632176\",\n        \"commit\": \"528a17e\",\n        \"script\": \"vmc.py\",\n        \"read_from\": {\n          \"quote\": \"All simulations were carried out with NetKet 3 [99]; the code used for this article can be found at Ref. [106]. ... [106] Zakari Denis. cqsl/lattice-bosons: v1.0.0, June 2025. URL https://doi.org/10.5281/zenodo.15632176.\",\n          \"location\": \"Quantum 9, 1772 (2025), arXiv:2404.07869 (sources/2404.07869.txt lines 504-506 and 847-849), Acknowledgements; reference [106]\",\n          \"checked_on\": \"2026-11-27\",\n          \"pass\": \"passes/code/code-links-2026-11-27.json\"\n        }\n      }\n    }\n  ]\n}\n",
+      "prior": {
+        "id": "BoseHubbard/square_256_P_b256_U16.8",
+        "U": 16.8,
+        "L": 16,
+        "N": 256,
+        "upper": "-16306870249/50000000000",
+        "exact_total": "-237061459476777811745851472440655024793551939/2839359459967005599904650489819628196988405",
+        "internal_bonds": 332,
+        "seam_bonds": 180,
+        "cover": [
+          {
+            "x": 0,
+            "y": 0,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 0,
+            "y": 8,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 0,
+            "y": 12,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 2,
+            "y": 4,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 2,
+            "y": 8,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 2,
+            "y": 12,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 7,
+            "y": 0,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 4,
+            "y": 3,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 7,
+            "y": 3,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 4,
+            "y": 6,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 7,
+            "y": 6,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 4,
+            "y": 9,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 7,
+            "y": 9,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 4,
+            "y": 12,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 6,
+            "y": 12,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 8,
+            "y": 12,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 10,
+            "y": 0,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 13,
+            "y": 0,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 10,
+            "y": 3,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 13,
+            "y": 3,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 10,
+            "y": 6,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 13,
+            "y": 6,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 10,
+            "y": 9,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 13,
+            "y": 9,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 10,
+            "y": 12,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 12,
+            "y": 12,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 14,
+            "y": 12,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BoseHubbard/square_400_P_b400_U16.8",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "9aa621220e0c9cf6efe1f42414ce2fccc9d5b375",
+      "raw": "{\n  \"model\": \"BoseHubbard\",\n  \"lattice\": \"square\",\n  \"n_sites\": 400,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"t\": 1,\n    \"U\": 16.8,\n    \"N_b\": 400\n  },\n  \"instance_id\": \"BoseHubbard/square_400_P_b400_U16.8\",\n  \"rows\": [\n    {\n      \"energy\": -176.56,\n      \"sigma\": 0.36,\n      \"energy_variance\": null,\n      \"dof\": 400,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"NBFJ\",\n      \"method_detail\": \"bare two-body Jastrow (backflow depth 0)\",\n      \"method_as_published\": \"NBFJ, D = 0\",\n      \"family\": \"backflow / Pfaffian\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"Denis & Carleo, Accurate neural quantum states for interacting lattice bosons, Quantum 9, 1772 (2025), doi:10.22331/q-2025-06-17-1772, arXiv:2404.07869\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-11-27\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-27\",\n        \"method\": \"source text of arXiv:2404.07869 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-27)\",\n        \"reported_as\": \"-0.4414(9)\",\n        \"note\": \"Table 2, 20x20, depth 0; sources/2404.07869.txt line 1021; boundary periodic: stated for 16 x 16 and 20 x 20 (text, Sec. 4.1); for every size implied by the cited code, cqsl/lattice-bosons v1.0.0 vmc.py 'g = nk.graph.Hypercube(N, n_dim=n_dim)' (NetKet default pbc=True; RULES.md 8, 2026-11-26); version read: the version accepted in Quantum (sources/2404.07869.txt, 'Accepted in Quantum 2025-06-04'), which Quantum publishes as Quantum 9, 1772 (2025) | Eq. (1): H = -J sum_<i,j> (a†_i a_j + a†_j a_i) + (U/2) sum_i a†_i a†_i a_i a_i, which is the instance's Hamiltonian with t = J (a†a†aa = n(n-1)); 'L x L two-dimensional square lattices at fixed number of particles N and unit density n = N/L^2 = 1'; tables print E_θ/JL^2, the energy per site in units of J, so no conversion.\",\n        \"secondary_of\": null\n      },\n      \"artifacts\": {\n        \"code\": \"https://doi.org/10.5281/zenodo.15632176\",\n        \"commit\": \"528a17e\",\n        \"script\": \"vmc.py\",\n        \"read_from\": {\n          \"quote\": \"All simulations were carried out with NetKet 3 [99]; the code used for this article can be found at Ref. [106]. ... [106] Zakari Denis. cqsl/lattice-bosons: v1.0.0, June 2025. URL https://doi.org/10.5281/zenodo.15632176.\",\n          \"location\": \"Quantum 9, 1772 (2025), arXiv:2404.07869 (sources/2404.07869.txt lines 504-506 and 847-849), Acknowledgements; reference [106]\",\n          \"checked_on\": \"2026-11-27\",\n          \"pass\": \"passes/code/code-links-2026-11-27.json\"\n        }\n      }\n    },\n    {\n      \"energy\": -214.92,\n      \"sigma\": 0.04,\n      \"energy_variance\": null,\n      \"dof\": 400,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"NBFJ\",\n      \"method_detail\": \"ResNet backflow of depth 2\",\n      \"method_as_published\": \"NBFJ, D = 2\",\n      \"family\": \"backflow / Pfaffian\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"Denis & Carleo, Accurate neural quantum states for interacting lattice bosons, Quantum 9, 1772 (2025), doi:10.22331/q-2025-06-17-1772, arXiv:2404.07869\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-11-27\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-27\",\n        \"method\": \"source text of arXiv:2404.07869 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-27)\",\n        \"reported_as\": \"-0.5373(1)\",\n        \"note\": \"Table 2, 20x20, depth 2; sources/2404.07869.txt line 1022; boundary periodic: stated for 16 x 16 and 20 x 20 (text, Sec. 4.1); for every size implied by the cited code, cqsl/lattice-bosons v1.0.0 vmc.py 'g = nk.graph.Hypercube(N, n_dim=n_dim)' (NetKet default pbc=True; RULES.md 8, 2026-11-26); version read: the version accepted in Quantum (sources/2404.07869.txt, 'Accepted in Quantum 2025-06-04'), which Quantum publishes as Quantum 9, 1772 (2025) | Eq. (1): H = -J sum_<i,j> (a†_i a_j + a†_j a_i) + (U/2) sum_i a†_i a†_i a_i a_i, which is the instance's Hamiltonian with t = J (a†a†aa = n(n-1)); 'L x L two-dimensional square lattices at fixed number of particles N and unit density n = N/L^2 = 1'; tables print E_θ/JL^2, the energy per site in units of J, so no conversion.\",\n        \"secondary_of\": null\n      },\n      \"artifacts\": {\n        \"code\": \"https://doi.org/10.5281/zenodo.15632176\",\n        \"commit\": \"528a17e\",\n        \"script\": \"vmc.py\",\n        \"read_from\": {\n          \"quote\": \"All simulations were carried out with NetKet 3 [99]; the code used for this article can be found at Ref. [106]. ... [106] Zakari Denis. cqsl/lattice-bosons: v1.0.0, June 2025. URL https://doi.org/10.5281/zenodo.15632176.\",\n          \"location\": \"Quantum 9, 1772 (2025), arXiv:2404.07869 (sources/2404.07869.txt lines 504-506 and 847-849), Acknowledgements; reference [106]\",\n          \"checked_on\": \"2026-11-27\",\n          \"pass\": \"passes/code/code-links-2026-11-27.json\"\n        }\n      }\n    },\n    {\n      \"energy\": -216.476,\n      \"sigma\": 0.02,\n      \"energy_variance\": null,\n      \"dof\": 400,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"NBFJ\",\n      \"method_detail\": \"ResNet backflow of depth 4\",\n      \"method_as_published\": \"NBFJ, D = 4\",\n      \"family\": \"backflow / Pfaffian\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"Denis & Carleo, Accurate neural quantum states for interacting lattice bosons, Quantum 9, 1772 (2025), doi:10.22331/q-2025-06-17-1772, arXiv:2404.07869\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-11-27\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-27\",\n        \"method\": \"source text of arXiv:2404.07869 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-27)\",\n        \"reported_as\": \"-0.54119(5)\",\n        \"note\": \"Table 2, 20x20, depth 4; sources/2404.07869.txt line 1023; boundary periodic: stated for 16 x 16 and 20 x 20 (text, Sec. 4.1); for every size implied by the cited code, cqsl/lattice-bosons v1.0.0 vmc.py 'g = nk.graph.Hypercube(N, n_dim=n_dim)' (NetKet default pbc=True; RULES.md 8, 2026-11-26); version read: the version accepted in Quantum (sources/2404.07869.txt, 'Accepted in Quantum 2025-06-04'), which Quantum publishes as Quantum 9, 1772 (2025) | Eq. (1): H = -J sum_<i,j> (a†_i a_j + a†_j a_i) + (U/2) sum_i a†_i a†_i a_i a_i, which is the instance's Hamiltonian with t = J (a†a†aa = n(n-1)); 'L x L two-dimensional square lattices at fixed number of particles N and unit density n = N/L^2 = 1'; tables print E_θ/JL^2, the energy per site in units of J, so no conversion.\",\n        \"secondary_of\": null\n      },\n      \"artifacts\": {\n        \"code\": \"https://doi.org/10.5281/zenodo.15632176\",\n        \"commit\": \"528a17e\",\n        \"script\": \"vmc.py\",\n        \"read_from\": {\n          \"quote\": \"All simulations were carried out with NetKet 3 [99]; the code used for this article can be found at Ref. [106]. ... [106] Zakari Denis. cqsl/lattice-bosons: v1.0.0, June 2025. URL https://doi.org/10.5281/zenodo.15632176.\",\n          \"location\": \"Quantum 9, 1772 (2025), arXiv:2404.07869 (sources/2404.07869.txt lines 504-506 and 847-849), Acknowledgements; reference [106]\",\n          \"checked_on\": \"2026-11-27\",\n          \"pass\": \"passes/code/code-links-2026-11-27.json\"\n        }\n      }\n    },\n    {\n      \"energy\": -216.648,\n      \"sigma\": 0.02,\n      \"energy_variance\": null,\n      \"dof\": 400,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"NBFJ\",\n      \"method_detail\": \"ResNet backflow of depth 6\",\n      \"method_as_published\": \"NBFJ, D = 6\",\n      \"family\": \"backflow / Pfaffian\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"Denis & Carleo, Accurate neural quantum states for interacting lattice bosons, Quantum 9, 1772 (2025), doi:10.22331/q-2025-06-17-1772, arXiv:2404.07869\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-11-27\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-27\",\n        \"method\": \"source text of arXiv:2404.07869 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-27)\",\n        \"reported_as\": \"-0.54162(5)\",\n        \"note\": \"Table 2, 20x20, depth 6; sources/2404.07869.txt line 1024; boundary periodic: stated for 16 x 16 and 20 x 20 (text, Sec. 4.1); for every size implied by the cited code, cqsl/lattice-bosons v1.0.0 vmc.py 'g = nk.graph.Hypercube(N, n_dim=n_dim)' (NetKet default pbc=True; RULES.md 8, 2026-11-26); version read: the version accepted in Quantum (sources/2404.07869.txt, 'Accepted in Quantum 2025-06-04'), which Quantum publishes as Quantum 9, 1772 (2025) | Eq. (1): H = -J sum_<i,j> (a†_i a_j + a†_j a_i) + (U/2) sum_i a†_i a†_i a_i a_i, which is the instance's Hamiltonian with t = J (a†a†aa = n(n-1)); 'L x L two-dimensional square lattices at fixed number of particles N and unit density n = N/L^2 = 1'; tables print E_θ/JL^2, the energy per site in units of J, so no conversion.\",\n        \"secondary_of\": null\n      },\n      \"artifacts\": {\n        \"code\": \"https://doi.org/10.5281/zenodo.15632176\",\n        \"commit\": \"528a17e\",\n        \"script\": \"vmc.py\",\n        \"read_from\": {\n          \"quote\": \"All simulations were carried out with NetKet 3 [99]; the code used for this article can be found at Ref. [106]. ... [106] Zakari Denis. cqsl/lattice-bosons: v1.0.0, June 2025. URL https://doi.org/10.5281/zenodo.15632176.\",\n          \"location\": \"Quantum 9, 1772 (2025), arXiv:2404.07869 (sources/2404.07869.txt lines 504-506 and 847-849), Acknowledgements; reference [106]\",\n          \"checked_on\": \"2026-11-27\",\n          \"pass\": \"passes/code/code-links-2026-11-27.json\"\n        }\n      }\n    },\n    {\n      \"energy\": -216.728,\n      \"sigma\": 0.016,\n      \"energy_variance\": null,\n      \"dof\": 400,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"NBFJ\",\n      \"method_detail\": \"ResNet backflow of depth 8\",\n      \"method_as_published\": \"NBFJ, D = 8\",\n      \"family\": \"backflow / Pfaffian\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"Denis & Carleo, Accurate neural quantum states for interacting lattice bosons, Quantum 9, 1772 (2025), doi:10.22331/q-2025-06-17-1772, arXiv:2404.07869\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-11-27\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-27\",\n        \"method\": \"source text of arXiv:2404.07869 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-27)\",\n        \"reported_as\": \"-0.54182(4)\",\n        \"note\": \"Table 2, 20x20, depth 8; sources/2404.07869.txt line 1025; boundary periodic: stated for 16 x 16 and 20 x 20 (text, Sec. 4.1); for every size implied by the cited code, cqsl/lattice-bosons v1.0.0 vmc.py 'g = nk.graph.Hypercube(N, n_dim=n_dim)' (NetKet default pbc=True; RULES.md 8, 2026-11-26); version read: the version accepted in Quantum (sources/2404.07869.txt, 'Accepted in Quantum 2025-06-04'), which Quantum publishes as Quantum 9, 1772 (2025) | Eq. (1): H = -J sum_<i,j> (a†_i a_j + a†_j a_i) + (U/2) sum_i a†_i a†_i a_i a_i, which is the instance's Hamiltonian with t = J (a†a†aa = n(n-1)); 'L x L two-dimensional square lattices at fixed number of particles N and unit density n = N/L^2 = 1'; tables print E_θ/JL^2, the energy per site in units of J, so no conversion.\",\n        \"secondary_of\": null\n      },\n      \"artifacts\": {\n        \"code\": \"https://doi.org/10.5281/zenodo.15632176\",\n        \"commit\": \"528a17e\",\n        \"script\": \"vmc.py\",\n        \"read_from\": {\n          \"quote\": \"All simulations were carried out with NetKet 3 [99]; the code used for this article can be found at Ref. [106]. ... [106] Zakari Denis. cqsl/lattice-bosons: v1.0.0, June 2025. URL https://doi.org/10.5281/zenodo.15632176.\",\n          \"location\": \"Quantum 9, 1772 (2025), arXiv:2404.07869 (sources/2404.07869.txt lines 504-506 and 847-849), Acknowledgements; reference [106]\",\n          \"checked_on\": \"2026-11-27\",\n          \"pass\": \"passes/code/code-links-2026-11-27.json\"\n        }\n      }\n    }\n  ]\n}\n",
+      "prior": {
+        "id": "BoseHubbard/square_400_P_b400_U16.8",
+        "U": 16.8,
+        "L": 20,
+        "N": 400,
+        "upper": "-165752291297/500000000000",
+        "exact_total": "-334007533645242140223085256467525445409908056336480065977592072219/2518875689671428858517325924714061182220715245320185685708964710",
+        "internal_bonds": 526,
+        "seam_bonds": 274,
+        "cover": [
+          {
+            "x": 0,
+            "y": 0,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 0,
+            "y": 8,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 0,
+            "y": 12,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 0,
+            "y": 16,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "nx": 2,
+            "ny": 2,
+            "tile": [
+              2,
+              2
+            ]
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "nx": 4,
+            "ny": 2,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 2,
+            "y": 5,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 2,
+            "y": 8,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 2,
+            "y": 11,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 2,
+            "y": 14,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 2,
+            "y": 17,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 5,
+            "y": 2,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 5,
+            "y": 5,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 5,
+            "y": 8,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 5,
+            "y": 11,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 5,
+            "y": 14,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 5,
+            "y": 17,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 8,
+            "y": 0,
+            "nx": 4,
+            "ny": 2,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 12,
+            "y": 0,
+            "nx": 4,
+            "ny": 2,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 16,
+            "y": 0,
+            "nx": 4,
+            "ny": 2,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 8,
+            "y": 2,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 8,
+            "y": 5,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 8,
+            "y": 8,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 8,
+            "y": 11,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 8,
+            "y": 14,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 8,
+            "y": 17,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 11,
+            "y": 2,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 11,
+            "y": 5,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 11,
+            "y": 8,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 11,
+            "y": 11,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 11,
+            "y": 14,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 11,
+            "y": 17,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 14,
+            "y": 2,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 14,
+            "y": 5,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 14,
+            "y": 8,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 14,
+            "y": 11,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 14,
+            "y": 14,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 14,
+            "y": 17,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 17,
+            "y": 2,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 17,
+            "y": 5,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 17,
+            "y": 8,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 17,
+            "y": 11,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 17,
+            "y": 14,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 17,
+            "y": 17,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U16.8",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "1a555848b949863ac476ccf5b51b4293af9efea0",
+      "raw": "{\n  \"model\": \"BoseHubbard\",\n  \"lattice\": \"square\",\n  \"n_sites\": 64,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"t\": 1,\n    \"U\": 16.8,\n    \"N_b\": 64\n  },\n  \"instance_id\": \"BoseHubbard/square_64_P_b64_U16.8\",\n  \"rows\": [\n    {\n      \"energy\": -28.928,\n      \"sigma\": 0.128,\n      \"energy_variance\": null,\n      \"dof\": 64,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"NBFJ\",\n      \"method_detail\": \"bare two-body Jastrow (backflow depth 0)\",\n      \"method_as_published\": \"NBFJ, D = 0\",\n      \"family\": \"backflow / Pfaffian\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"Denis & Carleo, Accurate neural quantum states for interacting lattice bosons, Quantum 9, 1772 (2025), doi:10.22331/q-2025-06-17-1772, arXiv:2404.07869\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-11-27\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-27\",\n        \"method\": \"source text of arXiv:2404.07869 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-27)\",\n        \"reported_as\": \"-0.452(2)\",\n        \"note\": \"Table 2, 8x8, depth 0; sources/2404.07869.txt line 1014; boundary periodic: stated for 16 x 16 and 20 x 20 (text, Sec. 4.1); for every size implied by the cited code, cqsl/lattice-bosons v1.0.0 vmc.py 'g = nk.graph.Hypercube(N, n_dim=n_dim)' (NetKet default pbc=True; RULES.md 8, 2026-11-26); version read: the version accepted in Quantum (sources/2404.07869.txt, 'Accepted in Quantum 2025-06-04'), which Quantum publishes as Quantum 9, 1772 (2025) | Eq. (1): H = -J sum_<i,j> (a†_i a_j + a†_j a_i) + (U/2) sum_i a†_i a†_i a_i a_i, which is the instance's Hamiltonian with t = J (a†a†aa = n(n-1)); 'L x L two-dimensional square lattices at fixed number of particles N and unit density n = N/L^2 = 1'; tables print E_θ/JL^2, the energy per site in units of J, so no conversion.\",\n        \"secondary_of\": null\n      },\n      \"artifacts\": {\n        \"code\": \"https://doi.org/10.5281/zenodo.15632176\",\n        \"commit\": \"528a17e\",\n        \"script\": \"vmc.py\",\n        \"read_from\": {\n          \"quote\": \"All simulations were carried out with NetKet 3 [99]; the code used for this article can be found at Ref. [106]. ... [106] Zakari Denis. cqsl/lattice-bosons: v1.0.0, June 2025. URL https://doi.org/10.5281/zenodo.15632176.\",\n          \"location\": \"Quantum 9, 1772 (2025), arXiv:2404.07869 (sources/2404.07869.txt lines 504-506 and 847-849), Acknowledgements; reference [106]\",\n          \"checked_on\": \"2026-11-27\",\n          \"pass\": \"passes/code/code-links-2026-11-27.json\"\n        }\n      }\n    },\n    {\n      \"energy\": -35.06112,\n      \"sigma\": 0.00384,\n      \"energy_variance\": null,\n      \"dof\": 64,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"NBFJ\",\n      \"method_detail\": \"ResNet backflow of depth 6\",\n      \"method_as_published\": \"NBFJ, D = 6\",\n      \"family\": \"backflow / Pfaffian\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"Denis & Carleo, Accurate neural quantum states for interacting lattice bosons, Quantum 9, 1772 (2025), doi:10.22331/q-2025-06-17-1772, arXiv:2404.07869\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-11-27\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-27\",\n        \"method\": \"source text of arXiv:2404.07869 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-27)\",\n        \"reported_as\": \"-0.54783(6)\",\n        \"note\": \"Table 2, 8x8, depth 6; sources/2404.07869.txt line 1014; boundary periodic: stated for 16 x 16 and 20 x 20 (text, Sec. 4.1); for every size implied by the cited code, cqsl/lattice-bosons v1.0.0 vmc.py 'g = nk.graph.Hypercube(N, n_dim=n_dim)' (NetKet default pbc=True; RULES.md 8, 2026-11-26); version read: the version accepted in Quantum (sources/2404.07869.txt, 'Accepted in Quantum 2025-06-04'), which Quantum publishes as Quantum 9, 1772 (2025) | Eq. (1): H = -J sum_<i,j> (a†_i a_j + a†_j a_i) + (U/2) sum_i a†_i a†_i a_i a_i, which is the instance's Hamiltonian with t = J (a†a†aa = n(n-1)); 'L x L two-dimensional square lattices at fixed number of particles N and unit density n = N/L^2 = 1'; tables print E_θ/JL^2, the energy per site in units of J, so no conversion.\",\n        \"secondary_of\": null\n      },\n      \"artifacts\": {\n        \"code\": \"https://doi.org/10.5281/zenodo.15632176\",\n        \"commit\": \"528a17e\",\n        \"script\": \"vmc.py\",\n        \"read_from\": {\n          \"quote\": \"All simulations were carried out with NetKet 3 [99]; the code used for this article can be found at Ref. [106]. ... [106] Zakari Denis. cqsl/lattice-bosons: v1.0.0, June 2025. URL https://doi.org/10.5281/zenodo.15632176.\",\n          \"location\": \"Quantum 9, 1772 (2025), arXiv:2404.07869 (sources/2404.07869.txt lines 504-506 and 847-849), Acknowledgements; reference [106]\",\n          \"checked_on\": \"2026-11-27\",\n          \"pass\": \"passes/code/code-links-2026-11-27.json\"\n        }\n      }\n    }\n  ]\n}\n",
+      "prior": {
+        "id": "BoseHubbard/square_64_P_b64_U16.8",
+        "U": 16.8,
+        "L": 8,
+        "N": 64,
+        "upper": "-321956430499/1000000000000",
+        "exact_total": "-51901966458711093156353160946635119374215468649379508795871875337/2518875689671428858517325924714061182220715245320185685708964710",
+        "internal_bonds": 82,
+        "seam_bonds": 46,
+        "cover": [
+          {
+            "x": 0,
+            "y": 0,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "nx": 2,
+            "ny": 2,
+            "tile": [
+              2,
+              2
+            ]
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "nx": 4,
+            "ny": 2,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 2,
+            "y": 5,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 5,
+            "y": 2,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 5,
+            "y": 5,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U17",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "c9e3cf4ae252265143ef255b4e8018f761ac6650",
+      "raw": "{\n  \"model\": \"BoseHubbard\",\n  \"lattice\": \"square\",\n  \"n_sites\": 64,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"t\": 1,\n    \"U\": 17,\n    \"N_b\": 64\n  },\n  \"instance_id\": \"BoseHubbard/square_64_P_b64_U17\",\n  \"rows\": [\n    {\n      \"energy\": -34.43456,\n      \"sigma\": 0.00128,\n      \"energy_variance\": null,\n      \"dof\": 64,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"NBFJ\",\n      \"method_detail\": \"ResNet backflow of depth 6\",\n      \"method_as_published\": \"NBFJ, D = 6\",\n      \"family\": \"backflow / Pfaffian\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"Denis & Carleo, Accurate neural quantum states for interacting lattice bosons, Quantum 9, 1772 (2025), doi:10.22331/q-2025-06-17-1772, arXiv:2404.07869\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-11-27\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-27\",\n        \"method\": \"source text of arXiv:2404.07869 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-27)\",\n        \"reported_as\": \"-0.53804(2)\",\n        \"note\": \"Table 1, 8x8, U/J = 17.0, NBFJ (6681 parameters); sources/2404.07869.txt line 358; boundary periodic: stated for 16 x 16 and 20 x 20 (text, Sec. 4.1); for every size implied by the cited code, cqsl/lattice-bosons v1.0.0 vmc.py 'g = nk.graph.Hypercube(N, n_dim=n_dim)' (NetKet default pbc=True; RULES.md 8, 2026-11-26); version read: the version accepted in Quantum (sources/2404.07869.txt, 'Accepted in Quantum 2025-06-04'), which Quantum publishes as Quantum 9, 1772 (2025) | Eq. (1): H = -J sum_<i,j> (a†_i a_j + a†_j a_i) + (U/2) sum_i a†_i a†_i a_i a_i, which is the instance's Hamiltonian with t = J (a†a†aa = n(n-1)); 'L x L two-dimensional square lattices at fixed number of particles N and unit density n = N/L^2 = 1'; tables print E_θ/JL^2, the energy per site in units of J, so no conversion.\",\n        \"secondary_of\": null\n      },\n      \"artifacts\": {\n        \"code\": \"https://doi.org/10.5281/zenodo.15632176\",\n        \"commit\": \"528a17e\",\n        \"script\": \"vmc.py\",\n        \"read_from\": {\n          \"quote\": \"All simulations were carried out with NetKet 3 [99]; the code used for this article can be found at Ref. [106]. ... [106] Zakari Denis. cqsl/lattice-bosons: v1.0.0, June 2025. URL https://doi.org/10.5281/zenodo.15632176.\",\n          \"location\": \"Quantum 9, 1772 (2025), arXiv:2404.07869 (sources/2404.07869.txt lines 504-506 and 847-849), Acknowledgements; reference [106]\",\n          \"checked_on\": \"2026-11-27\",\n          \"pass\": \"passes/code/code-links-2026-11-27.json\"\n        }\n      }\n    }\n  ]\n}\n",
+      "prior": {
+        "id": "BoseHubbard/square_64_P_b64_U17",
+        "U": 17,
+        "L": 8,
+        "N": 64,
+        "upper": "-79442564309/250000000000",
+        "exact_total": "-6972875950875683662098702488259158940533095675281505727322525/342861498995589497441055569701316288204932937598909860168759",
+        "internal_bonds": 82,
+        "seam_bonds": 46,
+        "cover": [
+          {
+            "x": 0,
+            "y": 0,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "nx": 2,
+            "ny": 2,
+            "tile": [
+              2,
+              2
+            ]
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "nx": 4,
+            "ny": 2,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 2,
+            "y": 5,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 5,
+            "y": 2,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 5,
+            "y": 5,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U8.5",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "5157176f4ea2aa86872df97bed0848e10ca53a61",
+      "raw": "{\n  \"model\": \"BoseHubbard\",\n  \"lattice\": \"square\",\n  \"n_sites\": 64,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"t\": 1,\n    \"U\": 8.5,\n    \"N_b\": 64\n  },\n  \"instance_id\": \"BoseHubbard/square_64_P_b64_U8.5\",\n  \"rows\": [\n    {\n      \"energy\": -98.858752,\n      \"sigma\": 0.000192,\n      \"energy_variance\": null,\n      \"dof\": 64,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"NBFJ\",\n      \"method_detail\": \"ResNet backflow of depth 6\",\n      \"method_as_published\": \"NBFJ, D = 6\",\n      \"family\": \"backflow / Pfaffian\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"Denis & Carleo, Accurate neural quantum states for interacting lattice bosons, Quantum 9, 1772 (2025), doi:10.22331/q-2025-06-17-1772, arXiv:2404.07869\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-11-27\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-27\",\n        \"method\": \"source text of arXiv:2404.07869 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-27)\",\n        \"reported_as\": \"-1.544668(3)\",\n        \"note\": \"Table 1, 8x8, U/J = 8.5, NBFJ (6681 parameters); sources/2404.07869.txt line 356; boundary periodic: stated for 16 x 16 and 20 x 20 (text, Sec. 4.1); for every size implied by the cited code, cqsl/lattice-bosons v1.0.0 vmc.py 'g = nk.graph.Hypercube(N, n_dim=n_dim)' (NetKet default pbc=True; RULES.md 8, 2026-11-26); version read: the version accepted in Quantum (sources/2404.07869.txt, 'Accepted in Quantum 2025-06-04'), which Quantum publishes as Quantum 9, 1772 (2025) | Eq. (1): H = -J sum_<i,j> (a†_i a_j + a†_j a_i) + (U/2) sum_i a†_i a†_i a_i a_i, which is the instance's Hamiltonian with t = J (a†a†aa = n(n-1)); 'L x L two-dimensional square lattices at fixed number of particles N and unit density n = N/L^2 = 1'; tables print E_θ/JL^2, the energy per site in units of J, so no conversion.\",\n        \"secondary_of\": null\n      },\n      \"artifacts\": {\n        \"code\": \"https://doi.org/10.5281/zenodo.15632176\",\n        \"commit\": \"528a17e\",\n        \"script\": \"vmc.py\",\n        \"read_from\": {\n          \"quote\": \"All simulations were carried out with NetKet 3 [99]; the code used for this article can be found at Ref. [106]. ... [106] Zakari Denis. cqsl/lattice-bosons: v1.0.0, June 2025. URL https://doi.org/10.5281/zenodo.15632176.\",\n          \"location\": \"Quantum 9, 1772 (2025), arXiv:2404.07869 (sources/2404.07869.txt lines 504-506 and 847-849), Acknowledgements; reference [106]\",\n          \"checked_on\": \"2026-11-27\",\n          \"pass\": \"passes/code/code-links-2026-11-27.json\"\n        }\n      }\n    }\n  ]\n}\n",
+      "prior": {
+        "id": "BoseHubbard/square_64_P_b64_U8.5",
+        "U": 8.5,
+        "L": 8,
+        "N": 64,
+        "upper": "-142875303989/200000000000",
+        "exact_total": "-56925508396061665590283251644250126530320293389520854771071896131/1245087210812732421508384031565040361899757568906870481342881606",
+        "internal_bonds": 82,
+        "seam_bonds": 46,
+        "cover": [
+          {
+            "x": 0,
+            "y": 0,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "nx": 2,
+            "ny": 2,
+            "tile": [
+              2,
+              2
+            ]
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "nx": 4,
+            "ny": 2,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 2,
+            "y": 5,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 5,
+            "y": 2,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 5,
+            "y": 5,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "prior": "cd9f25ab3ef453535694ceff6d3aa2a29df732c1",
+  "priorAudit": "research/certified-bose-full-number-thermal-witnesses/independent/INDEPENDENT_AUDIT.md",
+  "upperLedger": "bc8030125683d9435fe997a66698eefbcf5123ee"
+}
