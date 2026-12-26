@@ -1,0 +1,14 @@
+{
+  "C14": {
+    "tested": 3330625,
+    "connected": 184338
+  },
+  "C14tr64": {
+    "tested": 20259001,
+    "connected": 300066
+  },
+  "C14tr24": {
+    "tested": 7623121,
+    "connected": 214986
+  }
+}

@@ -1,0 +1,8 @@
+function build(C){
+let k=[];for(let x=-Math.floor(Math.sqrt(C));x<=Math.floor(Math.sqrt(C));x++)for(let y=-Math.floor(Math.sqrt(C));y<=Math.floor(Math.sqrt(C));y++)for(let z=-Math.floor(Math.sqrt(C));z<=Math.floor(Math.sqrt(C));z++)if(x*x+y*y+z*z<=C)k.push([x,y,z]);let norm=v=>v.reduce((s,x)=>s+x*x,0);k.sort((a,b)=>norm(a)-norm(b)||a[0]-b[0]||a[1]-b[1]||a[2]-b[2]);let N=7,F=Array.from({length:N},(_,i)=>i),idx=new Map(k.map((q,i)=>[String(q),i])),dets=[F],key=a=>a.join(',');
+for(let i=0;i<N;i++)for(let j=i+1;j<N;j++)for(let a=N;a<k.length;a++){let b=idx.get(k[i].map((x,t)=>x+k[j][t]-k[a][t]).join(','));if(b===undefined||b<=a)continue;dets.push([...F.filter(x=>x!==i&&x!==j),a,b]);}
+let perms=[[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]],G=[];for(let p of perms)for(let x of [-1,1])for(let y of [-1,1])for(let z of [-1,1])G.push(k.map(q=>idx.get([x*q[p[0]],y*q[p[1]],z*q[p[2]]].join(','))));
+let act=(a,p)=>{let x=a.map(i=>p[i]),sg=1;for(let i=0;i<x.length;i++)for(let j=i+1;j<x.length;j++)if(x[i]>x[j])sg=-sg;return {a:x.sort((a,b)=>a-b),sg}};let ch=G.map(p=>act(F,p).sg),all=new Map(dets.map(a=>[key(a),a])),seen=new Set,orbits=[],nulls=0;
+for(let a of dets){if(seen.has(key(a)))continue;let o=new Map,bad=false;for(let [g,p]of G.entries()){let z=act(a,p),s=z.sg*ch[g],m=key(z.a);if(!all.has(m))throw Error('not closed');if(o.has(m)&&o.get(m).sg!==s)bad=true;o.set(m,{a:z.a,sg:s});}for(let x of o.keys())seen.add(x);if(bad)nulls+=o.size;else orbits.push([...o.values()]);}
+return {C,k,F,orbits,nulls,total:dets.length};
+}

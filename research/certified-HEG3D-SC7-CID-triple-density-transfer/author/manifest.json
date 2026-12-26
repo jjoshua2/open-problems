@@ -1,0 +1,17 @@
+{
+  "status": "author exact candidate, independent audit pending",
+  "files": {
+    "README.md": "a954029d22f736557de512d987cb6f36b4e539dc",
+    "build-cid.js": "1826a005ade32a5bdefe9db1c6835d48e69060b2",
+    "build-triples.js": "dfee1604e28621154f5aa8deb52002f07cd11f54",
+    "matrix.js": "e87df4417fd145a1ac9593e419aab31eca760be6",
+    "selection.js": "4ce846b3545ca5bd4038c9288bdf4263552fa676",
+    "selection.json": "a59e98eb9049d3d16c4d19902cd3990c89caffa8",
+    "optimize.js": "730bb0b303713e183371e8656834bc9e97ae98ef",
+    "exact.js": "d13fb5658165670ba8cf2fa2b65863ec24d53a29",
+    "exactrows.json": "e3b8ee23ff0f556fe8209bd34c31bf46a82067df",
+    "scaling.json": "ef1d349419ec28fb20b7e41d21708d1c5125d875",
+    "full-checks.json": "10c93695226b24e775542dafe3ba440c68b0d320",
+    "source.json": "3d2e59f05d51b9ebddb6feeeb06fe41c784a154e"
+  }
+}
