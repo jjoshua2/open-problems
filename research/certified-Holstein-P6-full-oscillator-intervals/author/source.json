@@ -1,0 +1,58 @@
+{
+  "s": [
+    {
+      "path": "data/Holstein/chain_6_P_f1_w1_g1.json",
+      "pin": "2203bb05eb00f530bfc6ba2f35e94958c8e067b1",
+      "live": "2203bb05eb00f530bfc6ba2f35e94958c8e067b1",
+      "same": true,
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1,
+        "spinless": true,
+        "N": 1
+      },
+      "nominal": [
+        {
+          "energy": -2.47142,
+          "method": "variational state"
+        },
+        {
+          "energy": -2.4714776642382605,
+          "method": "ED",
+          "reevaluated": -2.4714776642382605
+        }
+      ]
+    },
+    {
+      "path": "data/Holstein/chain_6_P_f1_w1_g1.41421.json",
+      "pin": "66acfa604f05e249be83d4c342102dda6b96bf38",
+      "live": "66acfa604f05e249be83d4c342102dda6b96bf38",
+      "same": true,
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1.41421356237,
+        "spinless": true,
+        "N": 1
+      },
+      "nominal": [
+        {
+          "energy": -3.00027,
+          "method": "variational state"
+        },
+        {
+          "energy": -3.000756231014699,
+          "method": "ED",
+          "reevaluated": -3.000756231014691
+        }
+      ]
+    }
+  ],
+  "U": "96cd4dc294aa3fa543b9d9309b45d8d32cebb006",
+  "L": "eff8621c44982dac7009113df38930eac25ff2ea",
+  "lower": [
+    "Holstein/chain_6_P_f1_w1_g1,-24714776643/10000000000,-24714776643/10000000000,-2.4714776643,-2.4714776643,1,HOL,\"ready, double precision with allowance\",\"Bounds from `research/proved-bounds` (added 2026-12-24 by Claude, thread \"\"Prove lower bounds for our records\"\")\",188,1,feb143b9e62611203c74a4a2343acb309e6621c5,https://github.com/jjoshua2/open-problems/blob/8ab52e67fb7b1202a8895a66490e953442e81571/CERTIFIED_LOWER_BOUNDS.md#L188",
+    "Holstein/chain_6_P_f1_w1_g1.41421,-30007562311/10000000000,-30007562311/10000000000,-3.0007562311,-3.0007562311,1,HOL,\"ready, double precision with allowance\",\"Bounds from `research/proved-bounds` (added 2026-12-24 by Claude, thread \"\"Prove lower bounds for our records\"\")\",189,1,feb143b9e62611203c74a4a2343acb309e6621c5,https://github.com/jjoshua2/open-problems/blob/8ab52e67fb7b1202a8895a66490e953442e81571/CERTIFIED_LOWER_BOUNDS.md#L189"
+  ]
+}

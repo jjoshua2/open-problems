@@ -1,0 +1,52 @@
+{
+  "preregister": "P6 g1/heldout literal strong, full width/proximity <=1e-6, initial real M16",
+  "realM16": {
+    "n": 74613,
+    "weak": {
+      "tau": 6.7,
+      "L0": -2.4714781,
+      "initial1800": {
+        "min": 3.851997751880276e-7,
+        "bad": 0
+      },
+      "lazy500": {
+        "L": -2.471477665,
+        "min": 6.733555935056756e-10,
+        "bad": 0
+      },
+      "lazy600": {
+        "L": -2.47147766424,
+        "min": 1.539657290550167e-12,
+        "bad": 0
+      }
+    },
+    "strong": {
+      "tau": 3.3,
+      "L0": -3.0007566,
+      "lazy1100": {
+        "min": 2.90379116307804e-7,
+        "bad": 0
+      },
+      "lazy600": {
+        "L": -3.00075623102,
+        "min": -8.472866852571315e-11,
+        "bad": 74613
+      }
+    }
+  },
+  "fourierM18": {
+    "n": 33649,
+    "fullM18": 134596,
+    "initial": "q=1",
+    "lazyIterations": 2000,
+    "weak": {
+      "min": 8.059108935754011e-13,
+      "bad": 0
+    },
+    "strong": {
+      "min": 9.530154443382344e-13,
+      "bad": 0
+    },
+    "integerScale": "1e40 nearest BigInt(Math.round(q*1e40))"
+  }
+}

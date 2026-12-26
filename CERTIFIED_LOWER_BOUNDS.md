@@ -7812,3 +7812,12 @@ Exact full continuum dilation at fixed neutral H chain length, unit geometry and
 |---|---:|---:|---|---|
 | Holstein/chain_4_P_f1_w0.5_g0.707107 | -2.392158815142 t total/electron | -2.392158815142 | HOL-P4-WEAK-STRONG-EXACT-TAIL | ready; exact independent full-oscillator precision upgrade, known ED calibration |
 | Holstein/chain_4_P_f1_w0.5_g1.09545 | -3.043101753317 t total/electron | -3.043101753317 | HOL-P4-WEAK-STRONG-EXACT-TAIL | ready; exact independent full-oscillator precision upgrade, known ED calibration |
+
+## Exact finite P6 Holstein full-oscillator precision calibration
+
+Two actual finite six-site P spinless single-electron Holstein systems at t=ω=1, g=1 and literal 1.41421356237 (not sqrt(2)), native total/electron factor 1. Exact zero-mode coherent shift −g²/6, relative-frame modulus comparison across all momenta, all infinite Q≥19 bounded by monotone number expectation, finite positive-vector Schur core and independent physical Rayleigh. Both 33649 exact positive rows and 156275 ordered Schur paths per case, 46 witness chunks67298 rows, swapped endpoint rejects one each; original strong real-space proposal fails74613 rows, not an impossibility. Same cutoff fourfold basis reduction (not measured speed). Known listed numerical ED inside both intervals; no new numerical record. Old double-precision allowance upgrades 60/83 pico. Author 0ad9dd5323c70da3d76b0805b9861602105cc20c and independent 3b18eb091823b1a794979024db7a367c31af8e10. Full oscillator, not a finite-restricted eigenvalue, no TDL or phase. [Proof and controls](research/certified-Holstein-P6-full-oscillator-intervals/INDEPENDENT_AUDIT.md). Same 1655 active, 5563 histories.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_6_P_f1_w1_g1 | -2.471477664240 t total/electron | -2.471477664240 | HOL-P6-FOURIER-ZERO-EXACT-TAIL | ready; exact independent full-oscillator precision upgrade, known ED calibration |
+| Holstein/chain_6_P_f1_w1_g1.41421 | -3.000756231017 t total/electron | -3.000756231017 | HOL-P6-FOURIER-ZERO-EXACT-TAIL | ready; exact independent full-oscillator precision upgrade, known ED calibration |
