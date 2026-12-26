@@ -2343,3 +2343,12 @@ Actual O8 fixed4+4 spinful Hubbard–Holstein, t1,U8,ω=1/4,g=1/2 unshifted dens
 |---|---|---:|
 | HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | Probability at least one nonuniform bare phonon | >.00036353 |
 | HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | Total bare phonon mean | >32.00036353 |
+
+## P30 Holstein finite first excitation upper and momentum exclusion
+
+Actual periodic P30 spinless one-electron, t1,ω=.5,literal g=.994987437107, no zero point; source pin/live721e7e12b5b3b8f672b50be1acd572a0edd172cf. Inherited full-space E0 interval [−2.777270576150,−2.777270256437], width319713/10^12, unique k0 ground and finite gap≥.01161t from registered proof (unchanged). Reuse same normalized real positive Gen17 k0 relative trial in orthogonal k=2π/30 sector; only hopping difference c1 T, T=<ψ,Rψ>=1−||ψ−Rψ||²/2. Independent first6000 original coefficients, exact packed BFS, 4008 directed retained terms each shift (3992 nonzero), same exact numerator and full Z inherited; use ONE direction not both, drop other nonnegative squares. Exact T≤.765059186125, rational Machin angle and alternating cosine c1<.043704799, hence finite first excitation gap <.033437077665696713875 rounded outward comparison <.0334371t. Not eigenvalue equality. Rank-two vacuum reserve from prior Δ=.15727,p≥.32 and c≥.38 for folded |m|≥3, shift s=.03344 gives trace .47039, determinant≥.0022759568, complement Δ>s, excludes those sectors; k0 other excitations≥.15727. Only ±1,±2 can contain first excitation (m labels momentum2πm/30); complex conjugation spinless real H pairs opposite momenta, at least double degeneracy, no selected pair or exact multiplicity. No bulk/TDL gap, effective mass, phase, thermal or new E0 claim. Independent exact derivative detached debd062338c280fc09fd8df3c22ef98445fbb8a3, inherits existing full norm/residual and all-k proof, no fresh full ground replay. [Proof, exact arithmetic and pinned inputs](research/certified-Holstein-P30-finite-gap-upper-momentum-exclusion/README.md). Existing first gap lower and all four bare event bounds preserved.
+
+| Instance | Observable | Certified result |
+|---|---|---|
+| Holstein/chain_30_P_f1_w0.5_g0.994987 | Actual finite full first excitation gap, fixed one-electron sector | [.01161,.0334371) t |
+| Holstein/chain_30_P_f1_w0.5_g0.994987 | Allowed first-excitation folded momentum labels | m∈{−2,−1,1,2}; at least a time-reversed pair, exact multiplicity unknown |
