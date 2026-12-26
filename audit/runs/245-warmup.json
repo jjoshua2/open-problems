@@ -1,0 +1,82 @@
+{
+ "evidence": "Independent matched starts only. Two windows from shared seeds.",
+ "claim_ready": false,
+ "short": {
+  "diagnostic_only": true,
+  "pr": 245,
+  "first_seed": 60901345,
+  "second_seed": 60901346,
+  "chains": 8,
+  "sweeps": 16,
+  "keep": 64,
+  "state": "a3b4d3d63e9c356b67c299995c5f547f82a8813f315e11933e65a1f717c26699",
+  "checkpoint": "c64aa34c89e91156937f3ee63843727e15149aadad0f718a6c213dc97207bded",
+  "instance": "06160f5b108438cc58f4afb722f9e63ef6a967306f540843592579322696b4b4",
+  "sampler": "60ea2a5484b5bca83538671f8f8b84acee0207a2",
+  "library_sha256": "0650f6650582f60981646bc78bbc4d2a43e4ca9ce52f674ca6cf2be1f522d5c0",
+  "energy_per_site": -0.4948913855828916,
+  "chain_means": [
+   -0.49746287061357375,
+   -0.49670954425559866,
+   -0.49788967452629157,
+   -0.5129951824523991,
+   -0.49764709839161114,
+   -0.4965034871929186,
+   -0.4967194077715589,
+   -0.46320381945918065
+  ],
+  "se_between_chains": 0.004935823441495768,
+  "se_by_block_size": {
+   "1": 0.002857711650153049,
+   "4": 0.005402791984268819,
+   "8": 0.006254155435520803,
+   "16": 0.00527393634800729,
+   "32": 0.005189500295716205
+  },
+  "sensitivity_scale": 0.006254155435520803
+ },
+ "short_verifier_check": {
+  "n": 16,
+  "verifier": "71ff5a2be62c46ebd2417a82a247acbdadc0601e",
+  "max_abs_total": 3.4646774373704537e-10
+ },
+ "long_run": "245-long.json",
+ "contrast": {
+  "draws_per_chain": 64,
+  "chains": 8,
+  "short_mean": -0.4948913855828916,
+  "long_mean": -0.4977214206549041,
+  "short_minus_long": 0.0028300350720125897,
+  "chain_differences": [
+   0.00036664204171400414,
+   0.00028710628829210685,
+   -0.0009664612267712607,
+   -0.016032797227230704,
+   0.0012788821864521639,
+   0.0015628970788236713,
+   0.00013313599415739046,
+   0.036010875440663344
+  ],
+  "short_initial_run": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   4
+  ],
+  "long_initial_run": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "paired_se": 0.005166872093116462
+ }
+}

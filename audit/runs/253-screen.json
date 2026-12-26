@@ -1,0 +1,40 @@
+{
+ "evidence": "Incomplete diagnostic. Strict serialization failed on a non-finite statistic. No final gates available.",
+ "claim_ready": false,
+ "plan": {
+  "evidence": "reduced chains and samples, single sampler, warm-up sensitivity only",
+  "pr": 253,
+  "claim_ready": false,
+  "full_budget": false,
+  "verifier": "a634f183511ade81d944d36e5c57b7dbe99a7556",
+  "seed": 7300723,
+  "chains": 4,
+  "minimum_samples": 512,
+  "burn": 256,
+  "chunk": 8192,
+  "host_chunk": 65536,
+  "parameters": {
+   "n": 253,
+   "instance": "Hubbard/square_144_P_60_10",
+   "code": "67378e5d941d1519530a408dcd24a41a7e711dd1",
+   "checkpoint": "67378e5d941d1519530a408dcd24a41a7e711dd1",
+   "params": "3e0f095082ca49bff65f04caede3bc361ea595dbc3faba058d39a6dbdf5fd98b",
+   "framework": "python",
+   "entry": "build",
+   "state256": "75d9a1534527128585b836ccac295150c22889fa32df338beb8788047cead329",
+   "params256": "3e0f095082ca49bff65f04caede3bc361ea595dbc3faba058d39a6dbdf5fd98b",
+   "instance256": "de5f092642a00579ea3263ef24101d66fafcd169ac39a837d265d9e8e73510cb"
+  },
+  "sources": {
+   "cbf.cpp": "643fe5b951942e9452b61fd3de98063991752406225d515c36a8dab6189c8c41",
+   "host.cpp": "09c7518cc16ad45d61828a2429a10a030b56f071592b3f338a92fa22551a3152",
+   "prf.cpp": "a1d3997069cf5cf6bccffc9c6ade67c86bc3fd1ef531e32e9694919369647524"
+  }
+ },
+ "progress": [
+  "[score] Hubbard/square_144_P_60_10: hop 0.75 + site exchange 0.25, 4 chains; budget 512 samples; cap 1 h; seed 7300723",
+  "[score] burn-in 256/256 sweeps per chain, 22.0 min",
+  "[score] local-energy check (block 0): max |dE| 2.98e-13, pass True",
+  "[score] 512 samples, 41.6 min, E_total -110.454975, sigma_total 0.125"
+ ]
+}

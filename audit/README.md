@@ -11,6 +11,8 @@ Start with the [findings and commands](../VERIFIER_AUDIT.md). This directory is 
 | [sources.json](sources.json) | SHA-256 of each compiled or imported file used by the HEG replay helper, keyed by kernel commit. |
 | [reported_warnings.csv](reported_warnings.csv) | Distinct Hill estimates and split R-hat values printed in the archived PR materials. Blank fields mean the value was unavailable in that format. These are historical warnings, independent of the new checks. |
 | [warmup.csv](warmup.csv) | First and final cumulative blocks in the first available log per flagged lattice state. Empty shifts indicate no intermediate block. |
+| [warmup_contrast.csv](warmup_contrast.csv) | Paired 64-draw windows, with identical seeds and starts. The initial run counts identical consecutive sampled configurations, including the first. |
+| [heg_sensitivity.csv](heg_sensitivity.csv) | Corrected all-electron screens. Inspect R-hat, chain and block errors. Each JSON contains the FP64 amplitude and phase check on all 128 retained positions. |
 | [measurements.csv](measurements.csv) | One row per completed sampler. Combined values appear on both rows for convenience. Never pool rows across versions or count repetitions as fresh seeds. |
 | [spin_blocks.csv](spin_blocks.csv) | Standard errors at several block widths in retained draws, the between-chain error and the shift computed both ways. The largest error is a sensitivity scale only. |
 | [spin.csv](spin.csv) | Independent sampling checks with real warm-up. Standard errors are from between-chain variation. |
@@ -36,6 +38,10 @@ For the capped flows the packaged function inverts an eight-step map. Write the 
 ## Independent Hubbard implementation
 
 The C++ inputs are listed by commit and SHA-256 in [host_sources.json](host_sources.json). The native sampler uses `wrun` for the paired state and `crun` for the determinant. The retained CPython-host checks use the submitted occupation convention, down first. The research verifier constructs its own operator and sums the complex amplitude ratios on the connected states. A run is kept only if every checked total local energy agrees within 1e−5 and log amplitudes agree within 1e−6. On #254 the proposal and target differ by construction, so we instead use the verifier for every target energy and the squared amplitude ratio. Its reported effective weight count ignores Markov-chain dependence.
+
+## Reduced HEG checks
+
+Use [heg_sensitivity.py](../library/heg_sensitivity.py) on a pinned checkpoint after checking the kernel. The archive used the same compiled builds as the fixed-position probes. Before sampling, the kernel had to reproduce all eight saved amplitudes, phases and kinetic energies to 1e−12 absolute plus relative tolerance. The helper uses a fresh build. Both retain the binary hash and the digest of sampled positions. Floating-point differences across CPUs may change the later Markov trajectory. The sampled reference comparison covers the log amplitude and wrapped phase. The independent kinetic reference is on the fixed positions. Reduced runs have no qualification or record status.
 
 ## Experimental HEG implementation
 

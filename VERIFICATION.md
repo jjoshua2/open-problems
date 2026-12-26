@@ -76,6 +76,9 @@ replace the state, parameters and reference arguments with `--mps state.h5`.
   records two seeds before scoring. The runner uses a standard and alternate sampler for sampled
   states. For an MPS, the seeds drive separate checks of the same exact contraction.
 - Read `summary.json`, `entry.json` and both cards. Require exit zero and `passed: true`.
+  Check `unreliable_sigma_seeds` and `nonfinite_fields_by_sampler`. The latter lists undefined
+  values by JSON Pointer in first and second sampler order. A null diagnostic can occur
+  on a small sample. Missing or non-finite energy and uncertainty fail the pair.
   Investigate any warnings. A crash, missing summary or failed gate leaves the result unresolved
   or failed. Retain the logs and avoid rerolling until a favorable pair appears.
 - Check the tail gate in **each** scorecard. When it reports unreliable sigma, preserve the
@@ -153,7 +156,7 @@ it automatically for Impurity, `ed-gate`, `lower-bind` and `lower-check`. The fi
 and the first upstream run require GitHub access. Clean detached checkouts are cached under
 `~/.cache/qmbl-verifier` or `QMBL_VERIFIER_CACHE`. Keep results elsewhere.
 
-This snapshot pairs [research-stable 2](https://github.com/jjoshua2/verifier/commit/a634f183511ade81d944d36e5c57b7dbe99a7556)
+This snapshot pairs [research-stable 2.1](https://github.com/jjoshua2/verifier/commit/71ff5a2be62c46ebd2417a82a247acbdadc0601e)
 with [QMBL v1.14.3](https://github.com/quantum-many-body-leaderboard/verifier/commit/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be).
 For maintainers, test changes in [the fork](https://github.com/jjoshua2/verifier/tree/research-stable),
 then from the index worktree run the commands below. Review the diff and commit the entire

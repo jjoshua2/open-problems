@@ -8,6 +8,8 @@
 | The old HEG evaluator disagreed with 20 open and two closed PRs on the fixed configurations. The corrected evaluator matched all 22 on log amplitude and phase. | Use the [corrected kernel](https://github.com/jjoshua2/open-problems/tree/ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9/research/fast-heg) for research. Validate the actual run against the packaged state, including total kinetic energy. |
 | Two exact Ising controls were rerun with the full warm-up. | Use these to test a new environment. They cannot establish mixing on larger lattices. |
 
+**What has been remeasured?** 32 of the 44 flagged open checkpoints have fresh energy estimates here. Three have accelerated pairs with 65,536 configurations per sampler. The others use smaller diagnostics with the current operator or independent checks against it. **All 44 still need a standard pair** before using their reported precision. The two standard pairs below are exact controls. No submitted result changed.
+
 ## Run one archived state
 
 Use the [research environment](VERIFICATION.md) with `INDEX` set to an absolute path. Work outside the index. Each output directory must be new. The runner fetches just the pinned inputs for each supported state and verifies SHA-256 hashes. Use `--prepare` to cache them without scoring. Use `--cache` to choose a different cache. By default two fresh seeds are recorded before scoring.
@@ -44,7 +46,7 @@ The [old kernel](https://github.com/jjoshua2/open-problems/tree/afc3ad7bd96d6f02
 
 [Kernel comparisons](audit/kernels.csv) use eight reproducible uniform positions per cell, generated in FP64 with NumPy seed 913. Both kernels saw identical positions. The reference used the submitted state loaded in isolation by research-stable. We compared absolute log amplitudes and wrapped phases with tolerance 1e−7. The maximum corrected log error across the 22 open and closed entries was 7.08e−9 or less. All wrapped phase errors were zero. Nine controls also gave identical old and new values on these positions. Blank fields mean the comparison was not run.
 
-For #39, #66, #77, #133, #137, #181, #249 and #252 we also compared total kinetic energy against the verifier's FP64 Hessian trace. Every old implementation failed and the largest corrected error was below 3.7e−12 Ha. Compiling the full matrix of second derivatives for #48 and the linearized gradient on #98 exceeded available memory. The separate [step-size checks](audit/finite-difference.json) agreed at two steps on #74. #48 and the #39 control were sensitive to step size. Keep those finite differences diagnostic only. A lower-memory cross-check used forward derivatives one coordinate at a time for #48, #74, #141, #358. The largest absolute corrected error for this group was 4.29e-13 Ha. Inverse flow checks used implicit derivatives for #98, #96. The largest corrected total kinetic discrepancy on those states was 2.21e-07 Ha. Kinetic comparisons use absolute plus relative tolerance, 1e−7 Ha plus 1e−7 times the reference magnitude.
+For #39, #66, #77, #133, #137, #181, #249 and #252 we also compared total kinetic energy against the verifier's FP64 Hessian trace. Every old implementation failed and the largest corrected error was below 3.7e−12 Ha. Compiling the full matrix of second derivatives for #48 and the linearized gradient on #98 exceeded available memory. The separate [step-size checks](audit/finite-difference.json) agreed at two steps on #74. #48 and the #39 control were sensitive to step size. Keep those finite differences diagnostic only. A lower-memory cross-check used forward derivatives one coordinate at a time for #48, #74, #141, #358. The largest absolute corrected error for this group was 4.29e-13 Ha. Inverse flow checks used implicit derivatives for #115, #98, #116, #151, #152, #63, #96, #114, #336, #158. The largest corrected total kinetic discrepancy on those states was 2.21e-07 Ha. Kinetic comparisons use absolute plus relative tolerance, 1e−7 Ha plus 1e−7 times the reference magnitude.
 
 **Which historical numbers used the bad kernel?** The test establishes susceptibility. It does not show that an entry was measured with that binary. The 20 open PRs describe their own samplers or other verifier builds. Sixteen have matching Q-04 rows. Closed #181 also has a matching row. The latest matching rows appeared after the relevant cap and backflow fixes were published. The table does not pin each binary. In particular #181's later loader change ignored unused duplicate parameters. Keep the original evidence labels and require a fresh pair before promoting a fast run.
 
@@ -102,12 +104,14 @@ Two further closed lattice entries, #64 and #85, mention legacy scoring but lack
 
 ### Standard research pairs
 
+[Control #67](audit/runs/67-strict.json) and [control #68](audit/runs/68-strict.json) passed again on [research-stable 2.1](https://github.com/jjoshua2/verifier/commit/71ff5a2be62c46ebd2417a82a247acbdadc0601e). The same seeds reproduced both energies. Count each control once. The new output includes `unreliable_sigma_seeds`, replaces non-finite diagnostics with null and records the affected fields. Invalid estimates disqualify the result.
+
 | PR | Energy per site | Samples per sampler | Warm-up per chain | Result |
 |---|---:|---:|---:|---|
 | #67 | −2.127270558785069 | 65,536 | 4,096 | Passed |
 | #68 | −1.0636352793925345 | 65,536 | 4,096 | Passed |
 
-The two eight-site Ising controls have zero reported uncertainty. Independent diagonalization of all 256 basis states gave matching energies. #67 was five floating-point steps below the exact reference in total energy. The old pair rejected it. The first revision corrected the combination but still marked the single scores as records. [The current pin](https://github.com/jjoshua2/verifier/commit/a634f183511ade81d944d36e5c57b7dbe99a7556) applies one check throughout, never sets a record against an exact solution and writes JSON null for undefined significance. It allows 16 floating-point steps only when both uncertainties vanish. With any positive combined uncertainty, the original three-sigma rule applies.
+The two eight-site Ising controls have zero reported uncertainty. Independent diagonalization of all 256 basis states gave matching energies. #67 was five floating-point steps below the exact reference in total energy. The old pair rejected it. The first revision corrected the combination but still marked the single scores as records. [Version 2](https://github.com/jjoshua2/verifier/commit/a634f183511ade81d944d36e5c57b7dbe99a7556) applies one check throughout, never sets a record against an exact solution and writes JSON null for undefined significance. It allows 16 floating-point steps only when both uncertainties vanish. With any positive combined uncertainty, the original three-sigma rule applies.
 
 ### Accelerated HEG research runs
 
@@ -123,10 +127,21 @@ The PRs below switched from their earlier estimates to 16,384-sample runs. The [
 |---|---:|---:|---:|---|
 | [#39](audit/runs/39-cpu.json) | -0.024498822 ± 0.000001084 | -0.024498343 ± 0.000000422 | 0.81 | both rhat |
 | [#249](audit/runs/249-cpu.json) | -0.085413062 ± 0.000004951 | -0.085409412 ± 0.000001776 | 0.51 | none |
+| [#252](audit/runs/252-cpu.json) | -0.146392452 ± 0.000008965 | -0.146378271 ± 0.000003294 | 0.20 | none |
 
 These are estimates for the same submitted weights. The #39 pair differs from the submission by 0.41 combined standard errors. Both seeds raised an R-hat warning. Retain that caveat even though the pair passed.
 
 These used the [first research release](https://github.com/jjoshua2/verifier/tree/4c7e21937ea607fd7828c640d481c4cb4bdcea1c) with an [experimental change](audit/accelerated.patch) to the move and kinetic loops and the corrected C++ kernel. The second measurement used single-electron moves and finite differences. The original Ewald, repeat, statistics and physics checks remained active. Each completed sampler also compared 32 sampled positions against the packaged JAX kinetic and gradient calculations. Both seeds were recorded before scoring. These results are separate from an unmodified pair. Do not feed the accelerated cards into a new combination.
+
+### Reduced electron-gas checks
+
+The [small-run results](audit/heg_sensitivity.csv) cover 7 additional checkpoints, with PR status shown separately. We used four all-electron Gaussian chains with the corrected kernel, the verifier's step tuning, warm-up length, thinning and Ewald operator. We retained 32 draws per chain. The verifier independently replayed every retained amplitude and phase from the packaged state in FP64. The kinetic checks used the separate eight fixed positions described above. This screen skips the alternate sampler and the full physics gates.
+
+4 of these 7 screens had split R-hat above 1.05. Such a short run can easily miss slow modes. Keep every result visible, including high R-hat and poor agreement. Compare the chain error with the error from blocks of 16. Neither gives a reliable confidence interval with so few draws. The CSV reports the larger as a sensitivity scale. Use the historical weights to repeat the check and open the individual JSON file for the chain means and early and late halves.
+
+```bash
+python "$INDEX/library/heg_sensitivity.py" 48 --dir checks/heg48
+```
 
 ### Independent spin sensitivity checks
 
@@ -147,6 +162,8 @@ These used the [first research release](https://github.com/jjoshua2/verifier/tre
 | [#417](audit/runs/417-long.json) | -0.52316803 | -0.5230865 ± 0.0001638 | 4 × 256 | +0.50 |
 | [#418](audit/runs/418-long.json) | -0.48593833 | -0.4861139 ± 0.0001268 | 4 × 256 | -1.36 |
 | [#429](audit/runs/429-long.json) | -0.49665709 | -0.4962037 ± 0.0003896 | 4 × 256 | +1.16 |
+| [#460](audit/runs/460-long.json) | -0.48578597 | -0.4859034 ± 0.0001098 | 4 × 256 | -0.94 |
+| [#461](audit/runs/461-long.json) | -0.50912092 | -0.5091285 ± 0.0000320 | 4 × 256 | -0.22 |
 
 The sampler used 4,096 actual sweeps per chain, 80% bond proposals and 20% unrestricted exchanges. It used [the independent C++ sampler](https://github.com/jjoshua2/open-problems/tree/60ea2a5484b5bca83538671f8f8b84acee0207a2/research/lattice-energy-factor/second). The error shown is the sample standard deviation of the chain means divided by the square root of their count. The research verifier evaluated the packaged JAX state and its own local-energy operator on the first and last retained configuration of every chain. Only results with that comparison complete are in the table. The maximum absolute discrepancy was 5.73e-09 in Pauli total energy.
 
@@ -160,23 +177,50 @@ These few-chain estimates can miss sectors. Compare the individual chain means a
 python "$INDEX/library/spin_sensitivity.py" 245 --dir checks/spin245
 ```
 
+### What changes when only the warm-up changes?
+
+For the [matched comparison](audit/warmup_contrast.csv) we used the same initial configurations and seeds in the independent sampler. We compared 64 retained draws per chain after 16 sweeps with the first 64 after 4,096. The short window gave a higher energy on 7 of 7 initial comparisons. A higher variational energy is worse. The few chains in each run limit the precision of these comparisons. These are sensitivity tests of this sampler. The archived NetKet runs used other moves and many more chains, so the differences cannot be applied as corrections to submitted numbers.
+
+For [#183](audit/runs/183-warmup.json), a chain repeated its first configuration for 44 consecutive draws after the short warm-up. After the long warm-up, all 16 chains changed configuration by their second retained draw. The archive keeps every chain, including the slow one. The paired standard error uses variation between chain differences. Four chains can give an unrealistically small value. Check the shifts directly before interpreting their size.
+
+```bash
+python "$INDEX/library/spin_sensitivity.py" 417 --compare-short --dir checks/burn417
+python "$INDEX/library/spin_sensitivity.py" 417 --first-seed 74000417 --keep 64 --compare-short --dir checks/repeat417
+```
+
 ### Independent Hubbard sensitivity checks
 
 | PR | Submitted per site | Diagnostic per site | Chains × kept | Shift in SE |
 |---|---:|---:|---:|---:|
 | [#254](audit/runs/254-hubbard.json) | -0.668632 | -0.6672116 ± 0.0008061 | 4 × 16 | +1.74 |
+| [#318](audit/runs/318-hubbard.json) | -0.739288 | -0.7389655 ± 0.0011674 | 4 × 64 | +0.28 |
+| [#449](audit/runs/449-hubbard.json) | -1.077835 | -1.0775573 ± 0.0001980 | 4 × 64 | +1.32 |
+| [#450](audit/runs/450-hubbard.json) | -1.297741 | -1.2979371 ± 0.0002168 | 4 × 64 | -0.90 |
+| [#451](audit/runs/451-hubbard.json) | -0.928890 | -0.9291090 ± 0.0005018 | 4 × 64 | -0.43 |
 
 These [small diagnostics](audit/hubbard.csv) used four independent chains with 256 actual sweeps each. Each sweep attempted one move per site on average. The original C++ sampler used nearest-neighbor hops and unrestricted site exchanges with probabilities 0.75 and 0.25. Errors use a delete-one-chain jackknife. With only four chains they are especially uncertain. Shifts combine that estimated error with the submitted error in quadrature.
 
 For #254 the checkpoint multiplies a base state by a factor depending on its local energy. We sampled the base state at four-sweep intervals and used the target-to-base squared amplitude ratio as a weight. The new verifier evaluated the target log amplitudes and local energies on all 64 draws. The weight-only effective sample size was 58.8 before accounting for autocorrelation. The ratio estimator can have finite-sample bias. Treat this result as an indication of scale only.
 
+For the other rows we sampled the actual state. The new verifier evaluated the first and last configuration of each chain independently, using the submitted host and its own Hamiltonian. The largest absolute discrepancy in total local energy was 8.49e-07.
+
+Reproduce any of these six checks with the helper below. It downloads the pinned inputs and compiles reviewed C++ sources locally. The #254 reproducibility run gave the same four chain means, weighted estimate and jackknife error.
+
+```bash
+python "$INDEX/library/hubbard_sensitivity.py" 254 --dir checks/h254
+```
+
+A [separate #253 run](audit/runs/253-screen.json) used the updated sampler with four chains, 256 warm-up sweeps and only 512 retained samples in total. Its final progress line corresponds to about −0.76705 ± 0.00087 per site. A non-finite statistic broke the experimental script's strict JSON export. Only the plan and progress lines survive, so the final gates are unknown. This partial run is excluded from the table.
+
+A [separate #183 experiment](audit/runs/183-screen.json) used the second sampler and the compiled host with 16 chains. It kept 13,568 draws after 4,096 warm-up sweeps per chain and stopped with `time_cap`. It yielded -0.4966638 ± 0.0001350 per site. The warnings concern the number of chains, disagreement between error estimators and the tail estimate. Its chain count and budget exclude it from a standard pair.
+
 ## Remaining work
 
 Use [the queue](audit/checkpoints.csv) for **standard, same-checkpoint research pairs** on the 20 flagged open HEG and 24 flagged open lattice entries. The two exact controls and the closed #181 and #358 are separate. Prioritize #413 for the spin discrepancy, #418 for its tail warning, #98 for the earlier seed disagreement, #158 for mixing, #429 for chain spread and #318 and #449–451 for short Hubbard runs. Check live weights before making a statement about a current PR. Look for the latest dated log alongside this snapshot. The CPU checks here establish neither an official energy nor a leaderboard improvement.
 
-The standard #39 CPU run completed only part of the first sampler in the time available. The first 8,192 draws took about 48 minutes. That pace would exceed the four-hour sampler budget. No partial standard result was used. The separate 16-chain sampler screen on #183 also has no completed pair. All six Hubbard entries still need standard pairs. The recovered #318 weights matched both the Git object ID and the submission SHA-256.
+The standard #39 CPU run completed only part of the first sampler in the time available. The first 8,192 draws took about 48 minutes. That pace would exceed the four-hour sampler budget. No partial standard result was used. All six Hubbard entries still need standard pairs. The recovered #318 weights matched both the Git object ID and the submission SHA-256.
 
-The spin diagnostics above cover 15 of the 18 flagged states. No completed, cross-checked spin diagnostic is claimed for #326, #460, #461.
+The spin diagnostics above cover 17 of the 18 flagged states. No completed, cross-checked spin diagnostic is claimed for #326.
 
 ## Reproducibility
 

@@ -14,6 +14,22 @@ import recheck
 
 class Archive(unittest.TestCase):
     @unittest.skipUnless(importlib.util.find_spec("numpy"), "requires numpy")
+    def test_ratio_jackknife_preserves_chain_weights(self):
+        import numpy as np
+        from hubbard_sensitivity import estimate
+        energy = np.array([[2., 4., 8.], [6., 8., 12.]])
+        weights = np.array([[1., 1., 4.], [1., 1., 4.]])
+        r = estimate(energy, weights, 2)
+        self.assertEqual(r["per_chain"], [2., 3., 5.])
+        self.assertAlmostEqual(r["mean"], 25 / 6)
+        omitted = np.array([23 / 5, 22 / 5, 5 / 2])
+        self.assertAlmostEqual(r["se_jackknife"], np.sqrt(2 * omitted.var()))
+        equal = estimate(energy, np.ones_like(weights), 2)
+        self.assertAlmostEqual(equal["se_jackknife"], np.std([2., 3., 5.], ddof=1) / np.sqrt(3))
+        with self.assertRaises(ValueError):
+            estimate(energy, np.zeros_like(weights), 2)
+
+    @unittest.skipUnless(importlib.util.find_spec("numpy"), "requires numpy")
     def test_blocks_can_expose_a_small_between_chain_error(self):
         import numpy as np
         from spin_sensitivity import error_estimates
@@ -25,6 +41,62 @@ class Archive(unittest.TestCase):
         self.assertEqual(r["sensitivity_scale"], r["se_by_block_size"]["4"])
         with self.assertRaises(ValueError):
             error_estimates([[1., np.nan], [2., 2.]])
+
+    @unittest.skipUnless(importlib.util.find_spec("numpy"), "requires numpy")
+    def test_equal_length_warmup_windows(self):
+        import numpy as np
+        from spin_sensitivity import contrast
+        with tempfile.TemporaryDirectory() as tmp:
+            a, b = Path(tmp)/"short", Path(tmp)/"long"
+            for folder, count in ((a, 4), (b, 8)):
+                folder.mkdir()
+                x = np.ones((1, count, 2), dtype=int)
+                x[:, 2:] *= -1
+                for k in range(2):
+                    # Pauli totals. The extra four long draws must not enter the contrast.
+                    e = np.full((1, count), 8.0 * k if folder == a else 0.)
+                    e[:, 4:] = 1e6
+                    np.savez(folder / f"b{k}.npz", eloc=e, x=x)
+            r = contrast(a, b, draws=4)
+            self.assertEqual(r["short_initial_run"], [2, 2])
+            self.assertEqual(r["chain_differences"], [0., 1.])
+            self.assertEqual(r["short_minus_long"], .5)
+            self.assertAlmostEqual(r["paired_se"], .5)
+            with self.assertRaises(ValueError):
+                contrast(a, b, draws=5)
+
+    @unittest.skipUnless(importlib.util.find_spec("numpy"), "requires numpy")
+    def test_heg_sampling_discards_warmup_and_detects_bad_values(self):
+        import numpy as np
+        from types import SimpleNamespace
+        from heg_sensitivity import sample
+
+        class Engine:
+            count = 0
+            def run(self, x, lp, step, moves, uniforms, A):
+                self.count += len(moves)
+                return x + len(moves), lp, np.ones(uniforms.shape, bool)
+
+            def logpsi(self, x):
+                return np.ones(len(x)), np.zeros(len(x))
+
+            def lap(self, x):
+                return (np.zeros(len(x)),)*3
+
+        cell = SimpleNamespace(n=3, A=np.eye(2))
+        cfg = SimpleNamespace(HEG=dict(thin=2, n_burn=100, burn_paths=4, target_acc=.5),
+                              spacing=lambda cell: 1., burn_moves=lambda cell, step, minimum, paths: minimum)
+        plan = dict(chains=4, keep=32, seed=198)
+        k = Engine()
+        x, lp, t, meta = sample(k, cell, plan, cfg)
+        self.assertEqual(meta["burn"], 100)
+        self.assertEqual(meta["thin"], 3)
+        self.assertEqual(k.count, 196)
+        self.assertEqual(x.shape, (128, 6))
+        self.assertTrue((np.floor(x[::32]) == 103).all())
+        k.lap = lambda x: (np.zeros(len(x)), np.zeros(len(x)), np.full(len(x), np.inf))
+        with self.assertRaises(ValueError):
+            sample(k, cell, plan, cfg)
 
     def test_archived_pins(self):
         with recheck.TABLE.open(newline="") as f:

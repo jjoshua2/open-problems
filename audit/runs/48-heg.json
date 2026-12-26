@@ -1,0 +1,79 @@
+{
+ "plan": {
+  "diagnostic_only": true,
+  "claim_ready": false,
+  "pr": 48,
+  "seed": 8272048,
+  "chains": 4,
+  "keep": 32,
+  "checkpoint": "c29a6155c75a10aef34d3f1344c3d26fd239ac0ca7ed54f25a127b1b5ad1d0a1",
+  "state": "9a939c6dd810360647ed2c2132af3f346f04637232ea13e07af1aa17faacb245",
+  "instance": "225cd26796cb4b1f6f50b1521cb3b78f240179a0c65b5ced4092ccf006695490",
+  "library_sha256": "671d0356d9305c2f2bd5a6edf0b4a78405177d811bcbcb35374ef62e6fff3599",
+  "kernel": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+  "verifier": "71ff5a2be62c46ebd2417a82a247acbdadc0601e",
+  "description": "NumPy Gaussian all-electron Metropolis, verifier warm-up rule and Ewald operator"
+ },
+ "sampling": {
+  "burn": 2100,
+  "step": 1.1550277990812785,
+  "thin": 42,
+  "acceptance": [
+   0.5007440476190477,
+   0.47023809523809523,
+   0.49330357142857145,
+   0.4947916666666667
+  ],
+  "max_repeat_error": 0.0,
+  "max_derivative_log_error": 6.394884621840902e-14,
+  "position_sha256": "fdf335bbd0ac4a92dc78eb7b88a478e133c5c4e71b85fcfcfb15ea34648ac9e8"
+ },
+ "estimator": {
+  "hamiltonian": {
+   "name": "madelung",
+   "value": 3.469446951953614e-18,
+   "pass": true,
+   "detail": "xi -0.0169771399855762 (kappa 0.0174113) vs hf.mjs formula -0.0169771399855762"
+  },
+  "mean": -0.046306584089035596,
+  "chain_means": [
+   -0.04632013981978955,
+   -0.046371614594921194,
+   -0.04629678130993725,
+   -0.04623780063149438
+  ],
+  "se_between_chains": 2.774884838659337e-05,
+  "se_blocks_16": 2.795791985455231e-05,
+  "sensitivity_scale": 2.795791985455231e-05,
+  "split_rhat": 1.0403702621017101,
+  "early": -0.04631690098912083,
+  "late": -0.04629626718895036
+ },
+ "sampled_reference": {
+  "n": 128,
+  "atol": 1e-07,
+  "rtol": 1e-07,
+  "phase_offset": 0.0,
+  "checks": {
+   "log_abs": {
+    "max_abs": 2.7000623958883807e-13,
+    "index": 22,
+    "pass": true
+   },
+   "phase": {
+    "max_abs": 0.0,
+    "index": 0,
+    "pass": true
+   }
+  },
+  "pass": true,
+  "instance_id": "HEG2D/square_42_P_21_21_20",
+  "diagnostic_only": true,
+  "candidate_dtypes": {
+   "logpsi": "complex128"
+  },
+  "reference_dtypes": {
+   "logpsi": "complex128"
+  }
+ }
+}

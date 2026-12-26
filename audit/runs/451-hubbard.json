@@ -1,0 +1,53 @@
+{
+  "evidence": "independent short diagnostic only",
+  "claim_ready": false,
+  "plan": {
+    "pr": 451,
+    "seed": 5538851,
+    "chains": 4,
+    "burn": 256,
+    "thin": 1,
+    "draws": 64,
+    "sites": 288,
+    "same_spin_particles": 120,
+    "sources": {
+      "commit": "3992faf33827d97b3adc7b1c814ad15e5f9aa1e2",
+      "sources": {
+        "research/hubbard-tilted/entry/cbf.cpp": "643fe5b951942e9452b61fd3de98063991752406225d515c36a8dab6189c8c41",
+        "research/hubbard-tilted/entry/host.cpp": "09c7518cc16ad45d61828a2429a10a030b56f071592b3f338a92fa22551a3152",
+        "research/hubbard-tilted/entry/prf.cpp": "a1d3997069cf5cf6bccffc9c6ade67c86bc3fd1ef531e32e9694919369647524"
+      }
+    },
+    "instance": "32412b4dc28766696927c2bc481f2d36fdf104f23c855ca8e07dc2e5a76dfaac",
+    "checkpoint": "29d0e8507db104c66a3245ab4ec66dd008aa5588dceb126b06a1d91d79cfc375",
+    "state": "75d9a1534527128585b836ccac295150c22889fa32df338beb8788047cead329",
+    "pswap": 0.0,
+    "pany": 0.25,
+    "refresh_interval": 40,
+    "sampler": "prf.cpp wrun",
+    "diagnostic_only": true,
+    "reweight_target": false
+  },
+  "verifier": "a634f183511ade81d944d36e5c57b7dbe99a7556",
+  "sampling": {
+    "library_sha256": "8b243c533f70d4b50fa5e659003f13ee02aff9697cc238d52e81d0cfc5cc3d12",
+    "acceptance": 0.21881665358538088,
+    "refresh_max_error": 3.0070239631641016e-09
+  },
+  "estimator": {
+    "per_chain": [
+      -0.92810913602542,
+      -0.9304517605330034,
+      -0.9292201946455552,
+      -0.9286548575951241
+    ],
+    "mean": -0.9291089871997756,
+    "se_jackknife": 0.0005017754634882467
+  },
+  "check": {
+    "n": 8,
+    "method": "first and last retained states per chain checked with the verifier operator and submitted host",
+    "max_abs_total": 8.487562581649399e-07,
+    "max_abs_log_amplitude": 4.75086636697597e-12
+  }
+}

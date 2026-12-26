@@ -1,0 +1,82 @@
+{
+ "evidence": "Independent matched starts only. Two windows from shared seeds.",
+ "claim_ready": false,
+ "short": {
+  "diagnostic_only": true,
+  "pr": 246,
+  "first_seed": 60901346,
+  "second_seed": 60901347,
+  "chains": 8,
+  "sweeps": 16,
+  "keep": 64,
+  "state": "a3b4d3d63e9c356b67c299995c5f547f82a8813f315e11933e65a1f717c26699",
+  "checkpoint": "b33da954c386e4abb7b8ebb9bc72ef5f4e64da40b6e00302c2cfcbb7dd79fb31",
+  "instance": "1a37f2a16066c0ce8abda8deed64420d8b484890c6585d72a4ba978e5ccc1f29",
+  "sampler": "60ea2a5484b5bca83538671f8f8b84acee0207a2",
+  "library_sha256": "0650f6650582f60981646bc78bbc4d2a43e4ca9ce52f674ca6cf2be1f522d5c0",
+  "energy_per_site": -0.43319131276843387,
+  "chain_means": [
+   -0.439801566148041,
+   -0.42126626655270566,
+   -0.4402945391364623,
+   -0.4396074840508416,
+   -0.44078210335233636,
+   -0.4398694886522298,
+   -0.40402661918710203,
+   -0.4398824350677525
+  ],
+  "se_between_chains": 0.004771743204778341,
+  "se_by_block_size": {
+   "1": 0.0013021375499169294,
+   "4": 0.002511060653909301,
+   "8": 0.0033275315259369345,
+   "16": 0.004004782263873988,
+   "32": 0.004871961745759541
+  },
+  "sensitivity_scale": 0.004871961745759541
+ },
+ "short_verifier_check": {
+  "n": 16,
+  "verifier": "71ff5a2be62c46ebd2417a82a247acbdadc0601e",
+  "max_abs_total": 1.7922828874361585e-06
+ },
+ "long_run": "246-long.json",
+ "contrast": {
+  "draws_per_chain": 64,
+  "chains": 8,
+  "short_mean": -0.4331913127684339,
+  "long_mean": -0.43892482970044155,
+  "short_minus_long": 0.00573351693200767,
+  "chain_differences": [
+   0.0004981192527863205,
+   0.018641616007377324,
+   -0.0005235164903795147,
+   -0.00033881901010182104,
+   -0.00024381714014018278,
+   0.00011313585919954603,
+   0.03565492870692502,
+   -0.007933511729605339
+  ],
+  "short_initial_run": [
+   1,
+   5,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "long_initial_run": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2
+  ],
+  "paired_se": 0.005034608622001554
+ }
+}

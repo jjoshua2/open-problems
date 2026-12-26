@@ -17,7 +17,7 @@ FIXED = "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9"
 SOURCE = "https://raw.githubusercontent.com/jjoshua2/open-problems/{}/research/fast-heg/kernels/{}"
 
 
-def candidate(top, cache, row, amplitudes_only):
+def load_kernel(top, cache, row):
     # parflow and parcrowd import state.py. Only use archived, reviewed code at the recorded hash.
     sys.path.insert(0, str(top / "kernels"))
     import par
@@ -39,6 +39,12 @@ def candidate(top, cache, row, amplitudes_only):
         lib = par.sjb(block, inst, p)
     n = int(inst["n_sites"])
     k = par.Kern(lib, block, 2 * n)
+    return k, inst, recheck.digest(Path(lib._name))
+
+
+def candidate(top, cache, row, amplitudes_only):
+    k, inst, library_sha = load_kernel(top, cache, row)
+    n = int(inst["n_sites"])
     length = np.sqrt(np.pi * n) * float(inst["params"]["rs"])
     x = np.random.default_rng(913).random((8, 2 * n)) * length
     sign, logabs = k.logpsi(x)
@@ -49,7 +55,7 @@ def candidate(top, cache, row, amplitudes_only):
         lp, lap, grad2 = k.lap(x)
         np.testing.assert_allclose(lp, logabs, atol=1e-8, rtol=0)
         report["kinetic"] = -0.5 * (lap + grad2)
-    return report, recheck.digest(Path(lib._name))
+    return report, library_sha
 
 
 def main():

@@ -37,12 +37,12 @@ def summed_sampler(code, cell, params):
     factor = np.array([float(params[k]) for k in "tmqswk"])
     lib.setup(cell.N, len(cell.bi), cell.bi, cell.bj, cell.J, cell.f, factor, len(transforms), transforms)
 
-    def sample_sum(x, seed, keep):
+    def sample_sum(x, seed, keep, burn):
         x = np.array(x, np.int32)
         data = np.empty((len(x), keep, 5))
         retained = np.empty((len(x), keep, cell.N), np.int32)
         acc = np.empty(len(x))
-        lib.sample(1, .2, 0., len(x), seed, 4096, keep, 1, 1, x, data, retained, acc, None)
+        lib.sample(1, .2, 0., len(x), seed, burn, keep, 1, 1, x, data, retained, acc, None)
         return data, acc, retained
     return sample_sum
 
@@ -66,7 +66,9 @@ def error_estimates(energies):
                 sensitivity_scale=max(between, *errors.values()))
 
 
-def sample(row, inputs, code, out, first_seed=None, per_chain=None):
+def sample(row, inputs, code, out, first_seed=None, per_chain=None, *, burn=4096):
+    if burn not in (16, 4096):
+        raise ValueError("Unexpected number of sweeps")
     sys.path.insert(0, str(code.resolve()))
     import pair
     import second
@@ -95,7 +97,7 @@ def sample(row, inputs, code, out, first_seed=None, per_chain=None):
     if per_chain is not None:
         keep = per_chain
     plan = dict(diagnostic_only=True, pr=n, first_seed=base, second_seed=base+1, chains=chains,
-                sweeps=4096, keep=keep, state=row["state_sha256"], checkpoint=row["weights_sha256"],
+                sweeps=burn, keep=keep, state=row["state_sha256"], checkpoint=row["weights_sha256"],
                 instance=row["instance_sha256"], sampler=REV, library_sha256=recheck.digest(code / "libpair.so"))
     if n == 344:
         run_sum = summed_sampler(code, cell, params)
@@ -106,18 +108,47 @@ def sample(row, inputs, code, out, first_seed=None, per_chain=None):
         seed = base + block
         x = cell.start(chains // 2, seed)
         if n == 183:
-            _, data, acceptance, x = cell.run(x, t, seed, 4096, keep, 1)
+            _, data, acceptance, x = cell.run(x, t, seed, burn, keep, 1)
         elif n == 344:
-            data, acceptance, x = run_sum(x, seed, keep)
+            data, acceptance, x = run_sum(x, seed, keep, burn)
         else:
-            _, data, acceptance, x = second.run2(cell, near, x, t, seed, 4096, keep, 1)
+            _, data, acceptance, x = second.run2(cell, near, x, t, seed, burn, keep, 1)
         e = data[..., -1] / size
-        if not np.isfinite(e).all() or not (acceptance > 0).all() or x.sum(-1).any():
+        # Retain and report stuck chains even if the short diagnostic accepts no moves.
+        if (not np.isfinite(e).all() or not np.isfinite(acceptance).all() or x.sum(-1).any()
+                or (acceptance < 0).any() or (acceptance > 1).any()
+                or (burn == 4096 and (acceptance == 0).any())):
             raise ValueError("Invalid chain or local energy")
         # NetKet and the verifier use Pauli totals, four times the spin-dot-spin total.
         np.savez_compressed(out / f"b{block}.npz", x=x, eloc=e*size*4, acc=acceptance)
         parts.append(e)
     return dict(plan, **error_estimates(np.concatenate(parts)))
+
+
+def contrast(short, long, draws=64):
+    """Same starts and seeds. Compare equal-length windows using the chains as units."""
+    def window(folder):
+        parts, runs = [], []
+        for block in range(2):
+            with np.load(folder / f"b{block}.npz", allow_pickle=False) as z:
+                parts.append(z["eloc"][:, :draws] / (4 * z["x"].shape[-1]))
+                x = z["x"][:, :draws]
+                if x.shape[:2] != parts[-1].shape:
+                    raise ValueError("Missing configurations for warm-up contrast")
+                # Consecutive sampled configurations, not attempted Metropolis moves.
+                changed = np.any(x[:, 1:] != x[:, :1], axis=2)
+                runs.extend(np.where(changed.any(axis=1), changed.argmax(axis=1) + 1, draws).tolist())
+        return np.concatenate(parts), runs
+    (a, first), (b, last) = window(short), window(long)
+    if (a.shape != b.shape or a.shape[0] < 2 or a.shape[1] != draws
+            or not np.isfinite(a).all() or not np.isfinite(b).all()):
+        raise ValueError("Expected equal finite spin windows")
+    differences = (a - b).mean(axis=1)
+    return dict(draws_per_chain=draws, chains=len(a), short_mean=float(a.mean()),
+                long_mean=float(b.mean()), short_minus_long=float(differences.mean()),
+                chain_differences=differences.tolist(),
+                short_initial_run=first, long_initial_run=last,
+                paired_se=float(differences.std(ddof=1) / np.sqrt(len(a))))
 
 
 def compare(out, sources):
@@ -152,7 +183,11 @@ def main():
     p.add_argument("--cache", type=Path, default=Path.home() / ".cache" / "qmbl-rechecks")
     p.add_argument("--first-seed", type=int, help="use this seed and the next integer for an independent repeat")
     p.add_argument("--keep", type=int, help="retained draws per chain after the fixed 4096 sweeps")
+    p.add_argument("--compare-short", action="store_true",
+                   help="also compare the first 64 draws after 16 and 4096 sweeps, using matched seeds")
     a = p.parse_args()
+    if a.compare_short and a.keep is not None and a.keep < 64:
+        p.error("--compare-short requires at least 64 retained draws")
     if a.first_seed is not None and not 0 <= a.first_seed < 2**31 - 1:
         p.error("Choose a nonnegative starting seed with both seeds in signed 32-bit range")
     if a.keep is not None and not 2 <= a.keep < 2**31:
@@ -179,8 +214,14 @@ def main():
                         "-o", "libsum.so", "sum.cpp"], cwd=code, check=True)
     result = sample(row, inputs, code, out, a.first_seed, a.keep)
     result["local_energy_check"] = compare(out, sources)
-    print(json.dumps(result, indent=2))
-    (out / "diagnostic.json").write_text(json.dumps(result, indent=2) + "\n")
+    if a.compare_short:
+        short = out / "short"
+        short.mkdir()
+        sample(row, inputs, code, short, a.first_seed, 64, burn=16)
+        result["warmup_contrast"] = contrast(short, out)
+        result["short_local_energy_check"] = compare(short, sources)
+    print(json.dumps(result, indent=2, allow_nan=False))
+    (out / "diagnostic.json").write_text(json.dumps(result, indent=2, allow_nan=False) + "\n")
 
 
 if __name__ == "__main__":

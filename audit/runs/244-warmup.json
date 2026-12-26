@@ -1,0 +1,66 @@
+{
+ "evidence": "Independent matched starts only. Two windows from shared seeds.",
+ "claim_ready": false,
+ "short": {
+  "diagnostic_only": true,
+  "pr": 244,
+  "first_seed": 60901344,
+  "second_seed": 60901345,
+  "chains": 4,
+  "sweeps": 16,
+  "keep": 64,
+  "state": "a3b4d3d63e9c356b67c299995c5f547f82a8813f315e11933e65a1f717c26699",
+  "checkpoint": "a61dcdc7f3eaceabd92a9abef0b4269ff9b37950a99f5692dd565c5f3e6b62ff",
+  "instance": "0149977388a60245d96c6ca35ea92def85fd318c51a091724c1573395ae797b8",
+  "sampler": "60ea2a5484b5bca83538671f8f8b84acee0207a2",
+  "library_sha256": "0650f6650582f60981646bc78bbc4d2a43e4ca9ce52f674ca6cf2be1f522d5c0",
+  "energy_per_site": -0.3782743946219095,
+  "chain_means": [
+   -0.36497622922390294,
+   -0.380265479983654,
+   -0.3860487084046633,
+   -0.3818071608754176
+  ],
+  "se_between_chains": 0.004598242563425129,
+  "se_by_block_size": {
+   "1": 0.0017898833845210911,
+   "4": 0.00342057469807229,
+   "8": 0.004131188263755755,
+   "16": 0.005397662897407265,
+   "32": 0.0052532146276086196
+  },
+  "sensitivity_scale": 0.005397662897407265
+ },
+ "short_verifier_check": {
+  "n": 8,
+  "verifier": "71ff5a2be62c46ebd2417a82a247acbdadc0601e",
+  "max_abs_total": 1.1644908681774212e-07
+ },
+ "long_run": "244-long.json",
+ "contrast": {
+  "draws_per_chain": 64,
+  "chains": 4,
+  "short_mean": -0.3782743946219094,
+  "long_mean": -0.3860651085985577,
+  "short_minus_long": 0.007790713976648251,
+  "chain_differences": [
+   0.02377433964071958,
+   0.005652222345867493,
+   -0.0018396945345506965,
+   0.0035759884545566323
+  ],
+  "short_initial_run": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "long_initial_run": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "paired_se": 0.005556963462953654
+ }
+}
