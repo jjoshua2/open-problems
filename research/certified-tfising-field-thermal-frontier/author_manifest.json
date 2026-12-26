@@ -1,0 +1,32 @@
+{
+  "files": {
+    "README.md": "b4d96fea80835acdbf89990b38392095f6ba5444",
+    "exact.py": "41d889c7f6e67c67b9aba874ed950193a8f092ef",
+    "extend.py": "51f86f6052ba9353e70181daad72a49b154a9c54",
+    "literal.py": "346d584cdf418d8f2dd1ebbf36a8259400885423",
+    "screen.py": "b13960064c06f69886ad9d22804e78d84758cc2d",
+    "fresh_sources.json": "d801c79b0ab891905ecfa567a39d61b830867596",
+    "official_metadata.json": "3228fbdd360a3f95ea1846ed7c48e92d391ab4c3",
+    "raw_receipt.txt": "1239be98dadd7680f82e7afd01f0d9470d83c0cb",
+    "witness_2.json": "85f0c1fd1062fe2b5c86ead62eedbb0aa43edc78",
+    "witness_3.json": "9a6c9e494cc940f4e1a60e18bfef4a75db9b7707",
+    "witness_7_2.json": "86fad73da52b4128f366ea73b8d4ef169d4a986c",
+    "witness_4.json": "3fe9b810b9cf5f31468e24d1b11ac54db8488c6d",
+    "rows_2.json.zlib.base64": "c3d6c899ff05fa57ce15f3c931b480fbf51527bb",
+    "rows_3.json.zlib.base64": "2db8956929ef729f119995ae3ddabb57941a317a",
+    "rows_7_2.json.zlib.base64": "323dd384a5386cf4b71cb06d752edd014dc65141",
+    "rows_4.json.zlib.base64": "4580c79ad458a872dab67a5beeb20e3b4304ecdf",
+    "extensions.json.zlib.base64": "c2d949938b6beaf8bc50d7e501a5e61c40a36a14",
+    "h2.log": "cae4be9e7c2bcdee7763e298bd99d244056370d3",
+    "h3.log": "0827f957629f0366758342f364479073ccad8eb9",
+    "h35.log": "812bd63b66562058aba7a3e5ce8677d4af3f598e",
+    "h4.log": "7b1646bdc74c0ae78d9aff437eff07349946e406",
+    "extensions.log": "0b9f88e51ffa557090935682f3afd481380682da",
+    "extensions_variable.log": "2cbaf6a126cdac89b2b0982df7f6a99579219f3b",
+    "literal.log": "3f8429eb59ff637d6c10b27c7fcf4dea3238f360",
+    "screen.log": "fa5124c4786f66dd8ff8a8f63e065e37d506a0a9",
+    "SHA256SUMS": "b66a52b29043c27a4d12b3d390eb0316708d7621"
+  },
+  "scope": "actual-field continuous positive-temperature disorder with shifted spectral orbit trace exact arithmetic",
+  "previous": "7bcc786770af950a94af1853fe53ae62eb8fa754"
+}

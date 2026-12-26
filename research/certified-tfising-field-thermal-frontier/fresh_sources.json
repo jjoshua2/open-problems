@@ -1,0 +1,77 @@
+{
+  "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "files": [
+    {
+      "path": "data/TFIsing/square_121_O_2.json",
+      "sha": "ffee9ee379f46f76381e9821100dbb0b01613df5",
+      "params": {
+        "h": 2
+      },
+      "N": 121,
+      "boundary": "O"
+    },
+    {
+      "path": "data/TFIsing/square_121_O_3.json",
+      "sha": "8471cce232999779993e1f4bb97fd83e7d2f34c9",
+      "params": {
+        "h": 3
+      },
+      "N": 121,
+      "boundary": "O"
+    },
+    {
+      "path": "data/TFIsing/square_121_O_3.5.json",
+      "sha": "bb3dea3de1e1cd186aa0b25ae1fcc0061ee15191",
+      "params": {
+        "h": 3.5
+      },
+      "N": 121,
+      "boundary": "O"
+    },
+    {
+      "path": "data/TFIsing/square_121_O_4.json",
+      "sha": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+      "params": {
+        "h": 4
+      },
+      "N": 121,
+      "boundary": "O"
+    },
+    {
+      "path": "data/TFIsing/square_441_O_2.json",
+      "sha": "8da290ebdac9357f5c5eb8b83f909021a0824659",
+      "params": {
+        "h": 2
+      },
+      "N": 441,
+      "boundary": "O"
+    },
+    {
+      "path": "data/TFIsing/square_441_O_3.json",
+      "sha": "c4156737828ea0f8ccb1e24491ce34618defff03",
+      "params": {
+        "h": 3
+      },
+      "N": 441,
+      "boundary": "O"
+    },
+    {
+      "path": "data/TFIsing/square_441_O_3.5.json",
+      "sha": "133f77b0751e706f4dc86f7cdc1024b54f3013b2",
+      "params": {
+        "h": 3.5
+      },
+      "N": 441,
+      "boundary": "O"
+    },
+    {
+      "path": "data/TFIsing/square_441_O_4.json",
+      "sha": "2bdf9cc66b49ffe74f2db9f97170eb1ba0ee3373",
+      "params": {
+        "h": 4
+      },
+      "N": 441,
+      "boundary": "O"
+    }
+  ]
+}

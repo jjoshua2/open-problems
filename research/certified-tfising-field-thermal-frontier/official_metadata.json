@@ -1,0 +1,194 @@
+[
+  {
+    "id": "TFIsing/square_121_O_2",
+    "ref": null,
+    "sha": "ffee9ee379f46f76381e9821100dbb0b01613df5",
+    "model": "TFIsing",
+    "lattice": "square",
+    "N": 121,
+    "boundary": "O",
+    "params": {
+      "h": 2
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_2",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "ffee9ee379f46f76381e9821100dbb0b01613df5",
+    "model": "TFIsing",
+    "lattice": "square",
+    "N": 121,
+    "boundary": "O",
+    "params": {
+      "h": 2
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_3",
+    "ref": null,
+    "sha": "8471cce232999779993e1f4bb97fd83e7d2f34c9",
+    "model": "TFIsing",
+    "lattice": "square",
+    "N": 121,
+    "boundary": "O",
+    "params": {
+      "h": 3
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_3",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "8471cce232999779993e1f4bb97fd83e7d2f34c9",
+    "model": "TFIsing",
+    "lattice": "square",
+    "N": 121,
+    "boundary": "O",
+    "params": {
+      "h": 3
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_3.5",
+    "ref": null,
+    "sha": "bb3dea3de1e1cd186aa0b25ae1fcc0061ee15191",
+    "model": "TFIsing",
+    "lattice": "square",
+    "N": 121,
+    "boundary": "O",
+    "params": {
+      "h": 3.5
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_3.5",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "bb3dea3de1e1cd186aa0b25ae1fcc0061ee15191",
+    "model": "TFIsing",
+    "lattice": "square",
+    "N": 121,
+    "boundary": "O",
+    "params": {
+      "h": 3.5
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_4",
+    "ref": null,
+    "sha": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+    "model": "TFIsing",
+    "lattice": "square",
+    "N": 121,
+    "boundary": "O",
+    "params": {
+      "h": 4
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+    "model": "TFIsing",
+    "lattice": "square",
+    "N": 121,
+    "boundary": "O",
+    "params": {
+      "h": 4
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_2",
+    "ref": null,
+    "sha": "8da290ebdac9357f5c5eb8b83f909021a0824659",
+    "model": "TFIsing",
+    "lattice": "square",
+    "N": 441,
+    "boundary": "O",
+    "params": {
+      "h": 2
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_2",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "8da290ebdac9357f5c5eb8b83f909021a0824659",
+    "model": "TFIsing",
+    "lattice": "square",
+    "N": 441,
+    "boundary": "O",
+    "params": {
+      "h": 2
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_3",
+    "ref": null,
+    "sha": "c4156737828ea0f8ccb1e24491ce34618defff03",
+    "model": "TFIsing",
+    "lattice": "square",
+    "N": 441,
+    "boundary": "O",
+    "params": {
+      "h": 3
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_3",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "c4156737828ea0f8ccb1e24491ce34618defff03",
+    "model": "TFIsing",
+    "lattice": "square",
+    "N": 441,
+    "boundary": "O",
+    "params": {
+      "h": 3
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_3.5",
+    "ref": null,
+    "sha": "133f77b0751e706f4dc86f7cdc1024b54f3013b2",
+    "model": "TFIsing",
+    "lattice": "square",
+    "N": 441,
+    "boundary": "O",
+    "params": {
+      "h": 3.5
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_3.5",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "133f77b0751e706f4dc86f7cdc1024b54f3013b2",
+    "model": "TFIsing",
+    "lattice": "square",
+    "N": 441,
+    "boundary": "O",
+    "params": {
+      "h": 3.5
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_4",
+    "ref": null,
+    "sha": "2bdf9cc66b49ffe74f2db9f97170eb1ba0ee3373",
+    "model": "TFIsing",
+    "lattice": "square",
+    "N": 441,
+    "boundary": "O",
+    "params": {
+      "h": 4
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "2bdf9cc66b49ffe74f2db9f97170eb1ba0ee3373",
+    "model": "TFIsing",
+    "lattice": "square",
+    "N": 441,
+    "boundary": "O",
+    "params": {
+      "h": 4
+    }
+  }
+]

@@ -1,0 +1,28 @@
+literal all4096 Collatz PASS 2 44 58
+independent maximum-rep row intertwiner all [[[0, 0], 576, 544], [[0, 1], 512, 544], [[1, 0], 480, 480], [[1, 1], 480, 480]] trace weight 2048
+alternate ceil reversed block (0, 0) 576 544
+alternate ceil reversed block (0, 1) 512 544
+alternate ceil reversed block (1, 0) 480 480
+alternate ceil reversed block (1, 1) 480 480
+all 97 alternate ceiling/reversed parity directed trace intervals overlap exactly 2
+literal all4096 Collatz PASS 3 55 70
+independent maximum-rep row intertwiner all [[[0, 0], 576, 544], [[0, 1], 512, 544], [[1, 0], 480, 480], [[1, 1], 480, 480]] trace weight 2048
+alternate ceil reversed block (0, 0) 576 544
+alternate ceil reversed block (0, 1) 512 544
+alternate ceil reversed block (1, 0) 480 480
+alternate ceil reversed block (1, 1) 480 480
+all 136 alternate ceiling/reversed parity directed trace intervals overlap exactly 3
+literal all4096 Collatz PASS 7/2 121 152
+independent maximum-rep row intertwiner all [[[0, 0], 576, 544], [[0, 1], 512, 544], [[1, 0], 480, 480], [[1, 1], 480, 480]] trace weight 2048
+alternate ceil reversed block (0, 0) 576 544
+alternate ceil reversed block (0, 1) 512 544
+alternate ceil reversed block (1, 0) 480 480
+alternate ceil reversed block (1, 1) 480 480
+all 472 alternate ceiling/reversed parity directed trace intervals overlap exactly 7/2
+literal all4096 Collatz PASS 4 67 82
+independent maximum-rep row intertwiner all [[[0, 0], 576, 544], [[0, 1], 512, 544], [[1, 0], 480, 480], [[1, 1], 480, 480]] trace weight 2048
+alternate ceil reversed block (0, 0) 576 544
+alternate ceil reversed block (0, 1) 512 544
+alternate ceil reversed block (1, 0) 480 480
+alternate ceil reversed block (1, 1) 480 480
+all 849 alternate ceiling/reversed parity directed trace intervals overlap exactly 4

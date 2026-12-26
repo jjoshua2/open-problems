@@ -1,0 +1,8 @@
+2 literal all4096 Collatz rows PASS
+2 full uncompressed exact Pauli prefix 0..6 PASS
+3 literal all4096 Collatz rows PASS
+3 full uncompressed exact Pauli prefix 0..6 PASS
+4 literal all4096 Collatz rows PASS
+4 full uncompressed exact Pauli prefix 0..6 PASS
+7/2 literal all4096 Collatz rows PASS
+7/2 full uncompressed exact Pauli prefix 0..6 PASS

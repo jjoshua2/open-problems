@@ -1,0 +1,8 @@
+2 exact initial and variable remainder Bernstein/point rows PASS
+3 factor-five independent trace mapped radius continuous target PASS
+3 exact initial and variable remainder Bernstein/point rows PASS
+4 factor-five independent trace mapped radius continuous target PASS
+4 exact initial and variable remainder Bernstein/point rows PASS
+7/2 factor-five independent trace mapped radius continuous target PASS
+7/2 exact initial and variable remainder Bernstein/point rows PASS
+all 30 initial points 26 covers 12 extension points 8 extension covers 3 precision nonwins 4 failed exact points PASS

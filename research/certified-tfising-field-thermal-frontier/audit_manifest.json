@@ -1,0 +1,12 @@
+{
+  "author": "ff9b260630fe36481da007a250179ada5516e7f4",
+  "files": {
+    "independent_reverse.py": "0c40657309385024f1aa8e2aa69bd54614ac8f91",
+    "independent_reverse.log": "c6730e790c5adfc90184d121954745495648d73e",
+    "independent_bernstein.py": "5f4d04c0eec9dece6e107afa042ae0c209ba3ddf",
+    "independent_bernstein.log": "44e6197a97bba65ed38e2a8f266879a24f639164",
+    "source_readback.json": "069960581b093c2539fd4dd854413f8b097bcd97",
+    "INDEPENDENT_AUDIT.md": "517af0111cf6d05f6b91f570e4a7b8f32ae83f5a"
+  },
+  "verdict": "PASS all four spectral/trace and all exact continuous rows; h2 negative, h3/h3.5/h4 positive sufficient"
+}
