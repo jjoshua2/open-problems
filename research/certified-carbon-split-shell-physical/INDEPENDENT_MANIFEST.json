@@ -1,0 +1,44 @@
+{
+  "status": "independent PASS",
+  "author": "98ff2f5c37f92f5cc359f4ac3ccdb00b8e54d868",
+  "scope": "C and C+ fixed species full continuum spin-shell certificate; all source/128×2 screens/504×2 trial alternate; no energy or phase",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "87e1570257d41096d18dd5237887e5ad0ee12833",
+    "alternate.js": "81b8ffb0ed9eed8ecfb8a73a8edd97616ae6bb0a",
+    "trial-screen.json": "50d30a2a51ea5aedb52feb5c2da8e40c7fb9fc6e",
+    "C-alternate.json": "4a264c23849593b895629234bb59035f0fe4841f",
+    "Cplus-alternate.json": "049ade1d65ca0243a448ae9d3290da6a64c2bcc0",
+    "controls.json": "8190aad0b2086c4133e587ddc1c5a6aa3d1b4d74",
+    "source-readback.json": "d595397b22fc0150d185c52ef60c382e6a50755f"
+  },
+  "readback": [
+    [
+      "INDEPENDENT_AUDIT.md",
+      true
+    ],
+    [
+      "alternate.js",
+      true
+    ],
+    [
+      "trial-screen.json",
+      true
+    ],
+    [
+      "C-alternate.json",
+      true
+    ],
+    [
+      "Cplus-alternate.json",
+      true
+    ],
+    [
+      "controls.json",
+      true
+    ],
+    [
+      "source-readback.json",
+      true
+    ]
+  ]
+}
