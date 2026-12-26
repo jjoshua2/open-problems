@@ -1,0 +1,10 @@
+{
+  "author": "3a7187595770d71dc6c175c64728ca9ec8ba63d9",
+  "status": "Independent PASS; all50 uniformly dominated method",
+  "files": {
+    "audit": "c53b2232ecb1e0d95f643a06d0b741c79db70ea6",
+    "alternate": "b0a7f02b596d5e451fa7a19a30d367ac53b6be4e",
+    "rows": "9945fe345797950858765922019b449baac7e4fb",
+    "source": "5def8582ca71ab6fbf776cb168a1c94d6cc443e2"
+  }
+}

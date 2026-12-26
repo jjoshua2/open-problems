@@ -1,0 +1,15 @@
+{
+  "status": "author exact obstruction, independent pending",
+  "files": {
+    "README.md": "66d8c8dcf3cc0dd78eee038d4c0edcf4ed4fa9ff",
+    "verify.js": "ed980fa2c27c84fea6a9f67950f9ab1469a83fda",
+    "rows.json": "f0c4d81e7974865784943726a24540ffebd2356f",
+    "source-readback.json": "04427c4c1e2665152edc613cc7dc22032c14c069",
+    "active-rows.csv": "e554a4ece0a048fadead847d612ae26b05ceb0cc",
+    "proposal-only.json": "d29267e12980163a9326e3338c4f06e413488f2f"
+  },
+  "counts": {
+    "total": 50,
+    "dominated": 50
+  }
+}

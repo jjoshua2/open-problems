@@ -1,0 +1,414 @@
+{
+  "rows": [
+    {
+      "id": "QDot2D/harmonic_10_O_10_0_w0.0204082",
+      "old": "2748621/1000000",
+      "omegaUpper": "20408201/1000000000",
+      "meshUpper": "536216183821921/200000000000000",
+      "cell": 8962,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_10_O_10_0_w0.04",
+      "old": "4393961/1000000",
+      "omegaUpper": "40000001/1000000000",
+      "meshUpper": "4290041198248039/1000000000000000",
+      "cell": 8488,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_10_O_10_0_w0.111111",
+      "old": "72983/8000",
+      "omegaUpper": "1111111121111111/10000000000000000",
+      "meshUpper": "4462951876516533/500000000000000",
+      "cell": 7477,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_10_O_10_0_w1",
+      "old": "49515647/1000000",
+      "omegaUpper": "1000000001/1000000000",
+      "meshUpper": "6099536005366647/125000000000000",
+      "cell": 4482,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_10_O_6_4_w0.28",
+      "old": "8462783/500000",
+      "omegaUpper": "280000001/1000000000",
+      "meshUpper": "517499805180757/31250000000000",
+      "cell": 7528,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_11_O_6_5_w0.28",
+      "old": "10012551/500000",
+      "omegaUpper": "280000001/1000000000",
+      "meshUpper": "19598340803828143/1000000000000000",
+      "cell": 7681,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_12_O_6_6_w0.1",
+      "old": "175862/15625",
+      "omegaUpper": "100000001/1000000000",
+      "meshUpper": "5499501920962743/500000000000000",
+      "cell": 8733,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_12_O_6_6_w0.28",
+      "old": "23329769/1000000",
+      "omegaUpper": "280000001/1000000000",
+      "meshUpper": "22838897289874877/1000000000000000",
+      "cell": 7826,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_12_O_6_6_w0.5",
+      "old": "17796759/500000",
+      "omegaUpper": "500000001/1000000000",
+      "meshUpper": "8722982375789817/250000000000000",
+      "cell": 7158,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_12_O_6_6_w1",
+      "old": "29929833/500000",
+      "omegaUpper": "1000000001/1000000000",
+      "meshUpper": "58795270015844909/1000000000000000",
+      "cell": 6242,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_13_O_7_6_w0.28",
+      "old": "26961577/1000000",
+      "omegaUpper": "280000001/1000000000",
+      "meshUpper": "26405935064174881/1000000000000000",
+      "cell": 7858,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_20_O_10_10_w0.1",
+      "old": "28070809/1000000",
+      "omegaUpper": "100000001/1000000000",
+      "meshUpper": "27523626648404623/1000000000000000",
+      "cell": 9025,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_20_O_10_10_w0.28",
+      "old": "7196061/125000",
+      "omegaUpper": "280000001/1000000000",
+      "meshUpper": "14128029281605483/250000000000000",
+      "cell": 8275,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_20_O_10_10_w0.5",
+      "old": "17422109/200000",
+      "omegaUpper": "500000001/1000000000",
+      "meshUpper": "21398136735480203/250000000000000",
+      "cell": 7695,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_20_O_10_10_w1",
+      "old": "2261648/15625",
+      "omegaUpper": "1000000001/1000000000",
+      "meshUpper": "17803210980710409/125000000000000",
+      "cell": 6860,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_30_O_15_15_w0.1",
+      "old": "57295499/1000000",
+      "omegaUpper": "100000001/1000000000",
+      "meshUpper": "56334042282625127/1000000000000000",
+      "cell": 9199,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_30_O_15_15_w0.28",
+      "old": "116807743/1000000",
+      "omegaUpper": "280000001/1000000000",
+      "meshUpper": "28735741577349739/250000000000000",
+      "cell": 8555,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_30_O_15_15_w0.5",
+      "old": "87952609/500000",
+      "omegaUpper": "500000001/1000000000",
+      "meshUpper": "34643225609366611/200000000000000",
+      "cell": 8042,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_30_O_15_15_w1",
+      "old": "72541887/250000",
+      "omegaUpper": "1000000001/1000000000",
+      "meshUpper": "286037772579947453/1000000000000000",
+      "cell": 7279,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_40_O_20_20_w0.28",
+      "old": "38456873/200000",
+      "omegaUpper": "280000001/1000000000",
+      "meshUpper": "189524592158056073/1000000000000000",
+      "cell": 8711,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_40_O_20_20_w0.5",
+      "old": "288824091/1000000",
+      "omegaUpper": "500000001/1000000000",
+      "meshUpper": "56967284938488079/200000000000000",
+      "cell": 8239,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_40_O_20_20_w1",
+      "old": "94905577/200000",
+      "omegaUpper": "1000000001/1000000000",
+      "meshUpper": "234193049252037113/500000000000000",
+      "cell": 7523,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_42_O_21_21_w0.1",
+      "old": "102945157/1000000",
+      "omegaUpper": "100000001/1000000000",
+      "meshUpper": "50716892232042517/500000000000000",
+      "cell": 9314,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_42_O_21_21_w0.28",
+      "old": "209074639/1000000",
+      "omegaUpper": "280000001/1000000000",
+      "meshUpper": "20613399792809503/100000000000000",
+      "cell": 8747,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_42_O_21_21_w0.5",
+      "old": "78465223/250000",
+      "omegaUpper": "500000001/1000000000",
+      "meshUpper": "154804937898474711/500000000000000",
+      "cell": 8285,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_42_O_21_21_w1",
+      "old": "25759357/50000",
+      "omegaUpper": "1000000001/1000000000",
+      "meshUpper": "508635199352980889/1000000000000000",
+      "cell": 7582,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_56_O_28_28_w0.1",
+      "old": "8464989/50000",
+      "omegaUpper": "100000001/1000000000",
+      "meshUpper": "167088676869017463/1000000000000000",
+      "cell": 9397,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_56_O_28_28_w0.28",
+      "old": "342917743/1000000",
+      "omegaUpper": "280000001/1000000000",
+      "meshUpper": "338605725980110981/1000000000000000",
+      "cell": 8887,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_56_O_28_28_w0.5",
+      "old": "32101517/62500",
+      "omegaUpper": "500000001/1000000000",
+      "meshUpper": "126844827209449969/250000000000000",
+      "cell": 8465,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_56_O_28_28_w1",
+      "old": "420032811/500000",
+      "omegaUpper": "1000000001/1000000000",
+      "meshUpper": "10380177047034777/12500000000000",
+      "cell": 7811,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_60_O_30_30_w0.28",
+      "old": "3861143/10000",
+      "omegaUpper": "280000001/1000000000",
+      "meshUpper": "381402386788156063/1000000000000000",
+      "cell": 8909,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_60_O_30_30_w0.5",
+      "old": "72265569/125000",
+      "omegaUpper": "500000001/1000000000",
+      "meshUpper": "285649249560300433/500000000000000",
+      "cell": 8493,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_60_O_30_30_w1",
+      "old": "945036541/1000000",
+      "omegaUpper": "1000000001/1000000000",
+      "meshUpper": "467241271526801139/500000000000000",
+      "cell": 7848,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_3_3_w0.01",
+      "old": "315569/500000",
+      "omegaUpper": "10000001/1000000000",
+      "meshUpper": "76647143044807/125000000000000",
+      "cell": 9515,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_6_0_w0.01",
+      "old": "160359/250000",
+      "omegaUpper": "10000001/1000000000",
+      "meshUpper": "155941104679/250000000000",
+      "cell": 9053,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_6_0_w0.015625",
+      "old": "54679/62500",
+      "omegaUpper": "15625001/1000000000",
+      "meshUpper": "851308143223513/1000000000000000",
+      "cell": 8777,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_6_O_6_0_w0.0625",
+      "old": "2353551/1000000",
+      "omegaUpper": "62500001/1000000000",
+      "meshUpper": "1148584561149937/500000000000000",
+      "cell": 7500,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_72_O_36_36_w0.1",
+      "old": "13040049/50000",
+      "omegaUpper": "100000001/1000000000",
+      "meshUpper": "257797936587083003/1000000000000000",
+      "cell": 9459,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_72_O_36_36_w0.28",
+      "old": "527206663/1000000",
+      "omegaUpper": "280000001/1000000000",
+      "meshUpper": "521339954847810521/1000000000000000",
+      "cell": 8994,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_72_O_36_36_w0.5",
+      "old": "788314379/1000000",
+      "omegaUpper": "500000001/1000000000",
+      "meshUpper": "389902855500526069/500000000000000",
+      "cell": 8605,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_72_O_36_36_w1",
+      "old": "321453197/250000",
+      "omegaUpper": "1000000001/1000000000",
+      "meshUpper": "318158633207333449/250000000000000",
+      "cell": 7993,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_7_O_7_0_w0.015625",
+      "old": "293959/250000",
+      "omegaUpper": "15625001/1000000000",
+      "meshUpper": "572338828225893/500000000000000",
+      "cell": 8848,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_7_O_7_0_w1",
+      "old": "5461561/200000",
+      "omegaUpper": "1000000001/1000000000",
+      "meshUpper": "21037786335377/781250000000",
+      "cell": 3873,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_8_O_8_0_w0.015625",
+      "old": "1512099/1000000",
+      "omegaUpper": "15625001/1000000000",
+      "meshUpper": "368221176613147/250000000000000",
+      "cell": 8938,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_90_O_45_45_w0.1",
+      "old": "382337289/1000000",
+      "omegaUpper": "100000001/1000000000",
+      "meshUpper": "75654419386202799/200000000000000",
+      "cell": 9507,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_90_O_45_45_w0.28",
+      "old": "771689191/1000000",
+      "omegaUpper": "280000001/1000000000",
+      "meshUpper": "95467046437621507/125000000000000",
+      "cell": 9079,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_90_O_45_45_w0.5",
+      "old": "1152330309/1000000",
+      "omegaUpper": "500000001/1000000000",
+      "meshUpper": "1140782812740848073/1000000000000000",
+      "cell": 8716,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_90_O_45_45_w1",
+      "old": "937718633/500000",
+      "omegaUpper": "1000000001/1000000000",
+      "meshUpper": "928760445551348379/500000000000000",
+      "cell": 8140,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_9_O_6_3_w0.01",
+      "old": "1368841/1000000",
+      "omegaUpper": "10000001/1000000000",
+      "meshUpper": "1332617951979587/1000000000000000",
+      "cell": 9594,
+      "strictDominated": true
+    },
+    {
+      "id": "QDot2D/harmonic_9_O_6_3_w0.04",
+      "old": "3530429/1000000",
+      "omegaUpper": "40000001/1000000000",
+      "meshUpper": "3440861651867911/1000000000000000",
+      "cell": 9054,
+      "strictDominated": true
+    }
+  ],
+  "counts": {
+    "total": 50,
+    "dominated": 50
+  },
+  "pi": {
+    "lo": "1549720982780685757685860164701015675319826043427590881295064109462816409988478332492008856561497739305105733945406823774064177683899282972/493291509645552306652241074139291769345966087717473907968589007476041603023305487181510569382194353006876119046864914707839488983154296875",
+    "hi": "678262365321285410657140178176698973727030205663188545881047031667552909179202627157285662960330494908827470241389699234203872740863872/215897616308167008040931126091670212945311745118902815063019295651354844550736807470768443034170599694891598119284026324748992919921875"
+  },
+  "mesh": "10000",
+  "rootScale": "1000000000000000"
+}
