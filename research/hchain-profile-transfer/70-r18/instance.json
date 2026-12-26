@@ -1,0 +1,29 @@
+{
+  "model": "Hchain",
+  "lattice": "chain",
+  "n_sites": 70,
+  "boundary": "O",
+  "params": {
+    "N_up": 35,
+    "N_dn": 35,
+    "R": 1.8,
+    "basis": "STO-6G"
+  },
+  "instance_id": "Hchain/chain_70_O_R1.8_sto6g",
+  "coverage": [
+    {
+      "checked_on": "2026-11-26",
+      "method": "citation screen of the seed papers of the Hchain-chain instances, restricted to citing works dated 2024 or later whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened_count": 48,
+      "found": 0,
+      "note": "109 citing works, 109 on arXiv, 109 fetched; 48 read in full, 61 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+    },
+    {
+      "checked_on": "2026-11-29",
+      "method": "citation screen of the seed papers of the Hchain-chain instances, restricted to citing works dated before 2024 whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened_count": 71,
+      "found": 0,
+      "note": "151 citing works, 151 on arXiv, 149 fetched; 71 read in full, 78 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+    }
+  ]
+}
