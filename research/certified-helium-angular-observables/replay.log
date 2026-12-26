@@ -1,0 +1,6 @@
+independent exact norm and Rayleigh numerator from rational derivative PASS
+independent isotropic exponential product angular cos=0 and obtuse=1/2 exact control PASS
+norm exact 3451777965382951200969212793211/3125000000000000000000000000000000
+trial cos -0.06420259822384375 trial obtuse 0.5473509097018731 0.5473509097018731
+energy overlap deficit <= 8.140983928588025e-07 trace distance <= 0.000902274013
+ground cos interval -0.06600714624984375 -0.06239805019784375 ground obtuse probability interval 0.546448635688873 0.5482531837148731

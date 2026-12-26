@@ -1,0 +1,8 @@
+positive pair trace DP all small controls PASS
+tJ/rectangular-4x8_32_O_h4_J0.4 literal parity cover [16, 8, 16, 12] geom 4 all thermal endpoints PASS
+tJ/rectangular-6x8_48_O_h6_J0.4 literal parity cover [24, 16, 24, 18] geom 7 all thermal endpoints PASS
+tJ/rectangular-8x10_80_O_h10_J0.4 literal parity cover [40, 30, 40, 32] geom 13 all thermal endpoints PASS
+tJ/rectangular-8x12_96_O_h12_J0.4 literal parity cover [48, 36, 48, 40] geom 17 all thermal endpoints PASS
+tJ/square_144_O_h18_J0.4 literal parity cover [72, 60, 72, 60] geom 27 all thermal endpoints PASS
+tJ/square_64_O_h8_J0.4 literal parity cover [32, 24, 32, 24] geom 10 all thermal endpoints PASS
+independent exact all72 mean/joint, 2436 spin tails, gains35/22/2/12/47/27 PASS

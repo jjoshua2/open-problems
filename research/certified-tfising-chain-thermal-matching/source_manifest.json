@@ -1,0 +1,342 @@
+[
+  {
+    "id": "TFIsing/chain_10_O_1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/chain_10_O_1.json",
+    "sha": "8fcaee5631b01b641812728017de234ddbdebbdc",
+    "expected": "8fcaee5631b01b641812728017de234ddbdebbdc",
+    "metadata": {
+      "model": "TFIsing",
+      "lattice": "chain",
+      "n_sites": 10,
+      "boundary": "O",
+      "params": {
+        "h": 1
+      },
+      "instance_id": "TFIsing/chain_10_O_1"
+    }
+  },
+  {
+    "id": "TFIsing/chain_10_O_1",
+    "ref": "main",
+    "path": "data/TFIsing/chain_10_O_1.json",
+    "sha": "8fcaee5631b01b641812728017de234ddbdebbdc",
+    "expected": "8fcaee5631b01b641812728017de234ddbdebbdc",
+    "metadata": {
+      "model": "TFIsing",
+      "lattice": "chain",
+      "n_sites": 10,
+      "boundary": "O",
+      "params": {
+        "h": 1
+      },
+      "instance_id": "TFIsing/chain_10_O_1"
+    }
+  },
+  {
+    "id": "TFIsing/chain_10_P_1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/chain_10_P_1.json",
+    "sha": "517f3246dedb5f7fe1c5571d24c9477d768a1d38",
+    "expected": "517f3246dedb5f7fe1c5571d24c9477d768a1d38",
+    "metadata": {
+      "model": "TFIsing",
+      "lattice": "chain",
+      "n_sites": 10,
+      "boundary": "P",
+      "params": {
+        "h": 1
+      },
+      "instance_id": "TFIsing/chain_10_P_1"
+    }
+  },
+  {
+    "id": "TFIsing/chain_10_P_1",
+    "ref": "main",
+    "path": "data/TFIsing/chain_10_P_1.json",
+    "sha": "517f3246dedb5f7fe1c5571d24c9477d768a1d38",
+    "expected": "517f3246dedb5f7fe1c5571d24c9477d768a1d38",
+    "metadata": {
+      "model": "TFIsing",
+      "lattice": "chain",
+      "n_sites": 10,
+      "boundary": "P",
+      "params": {
+        "h": 1
+      },
+      "instance_id": "TFIsing/chain_10_P_1"
+    }
+  },
+  {
+    "id": "TFIsing/chain_200_O_1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/chain_200_O_1.json",
+    "sha": "4a0c0a12901060c587057188c433f87afd9c832f",
+    "expected": "4a0c0a12901060c587057188c433f87afd9c832f",
+    "metadata": {
+      "model": "TFIsing",
+      "lattice": "chain",
+      "n_sites": 200,
+      "boundary": "O",
+      "params": {
+        "h": 1
+      },
+      "instance_id": "TFIsing/chain_200_O_1"
+    }
+  },
+  {
+    "id": "TFIsing/chain_200_O_1",
+    "ref": "main",
+    "path": "data/TFIsing/chain_200_O_1.json",
+    "sha": "4a0c0a12901060c587057188c433f87afd9c832f",
+    "expected": "4a0c0a12901060c587057188c433f87afd9c832f",
+    "metadata": {
+      "model": "TFIsing",
+      "lattice": "chain",
+      "n_sites": 200,
+      "boundary": "O",
+      "params": {
+        "h": 1
+      },
+      "instance_id": "TFIsing/chain_200_O_1"
+    }
+  },
+  {
+    "id": "TFIsing/chain_32_P_0.5",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/chain_32_P_0.5.json",
+    "sha": "e87d09dcc0b0b6561f41242c122cd73c4b34ef39",
+    "expected": "e87d09dcc0b0b6561f41242c122cd73c4b34ef39",
+    "metadata": {
+      "model": "TFIsing",
+      "lattice": "chain",
+      "n_sites": 32,
+      "boundary": "P",
+      "params": {
+        "h": 0.5
+      },
+      "instance_id": "TFIsing/chain_32_P_0.5"
+    }
+  },
+  {
+    "id": "TFIsing/chain_32_P_0.5",
+    "ref": "main",
+    "path": "data/TFIsing/chain_32_P_0.5.json",
+    "sha": "e87d09dcc0b0b6561f41242c122cd73c4b34ef39",
+    "expected": "e87d09dcc0b0b6561f41242c122cd73c4b34ef39",
+    "metadata": {
+      "model": "TFIsing",
+      "lattice": "chain",
+      "n_sites": 32,
+      "boundary": "P",
+      "params": {
+        "h": 0.5
+      },
+      "instance_id": "TFIsing/chain_32_P_0.5"
+    }
+  },
+  {
+    "id": "TFIsing/chain_32_P_1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/chain_32_P_1.json",
+    "sha": "3129ebbadc679638c90d35173fd3b16c396e03f8",
+    "expected": "3129ebbadc679638c90d35173fd3b16c396e03f8",
+    "metadata": {
+      "model": "TFIsing",
+      "lattice": "chain",
+      "n_sites": 32,
+      "boundary": "P",
+      "params": {
+        "h": 1
+      },
+      "instance_id": "TFIsing/chain_32_P_1"
+    }
+  },
+  {
+    "id": "TFIsing/chain_32_P_1",
+    "ref": "main",
+    "path": "data/TFIsing/chain_32_P_1.json",
+    "sha": "3129ebbadc679638c90d35173fd3b16c396e03f8",
+    "expected": "3129ebbadc679638c90d35173fd3b16c396e03f8",
+    "metadata": {
+      "model": "TFIsing",
+      "lattice": "chain",
+      "n_sites": 32,
+      "boundary": "P",
+      "params": {
+        "h": 1
+      },
+      "instance_id": "TFIsing/chain_32_P_1"
+    }
+  },
+  {
+    "id": "TFIsing/chain_8_P_0.5",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/chain_8_P_0.5.json",
+    "sha": "ff052fdf24c6206db80b10e0d409d2cc6c977ff5",
+    "expected": "ff052fdf24c6206db80b10e0d409d2cc6c977ff5",
+    "metadata": {
+      "model": "TFIsing",
+      "lattice": "chain",
+      "n_sites": 8,
+      "boundary": "P",
+      "params": {
+        "h": 0.5
+      },
+      "instance_id": "TFIsing/chain_8_P_0.5"
+    }
+  },
+  {
+    "id": "TFIsing/chain_8_P_0.5",
+    "ref": "main",
+    "path": "data/TFIsing/chain_8_P_0.5.json",
+    "sha": "ff052fdf24c6206db80b10e0d409d2cc6c977ff5",
+    "expected": "ff052fdf24c6206db80b10e0d409d2cc6c977ff5",
+    "metadata": {
+      "model": "TFIsing",
+      "lattice": "chain",
+      "n_sites": 8,
+      "boundary": "P",
+      "params": {
+        "h": 0.5
+      },
+      "instance_id": "TFIsing/chain_8_P_0.5"
+    }
+  },
+  {
+    "id": "TFIsing/chain_8_P_2",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/chain_8_P_2.json",
+    "sha": "7c840e3e3037e1aaa10371ccca0a49b051cac4ac",
+    "expected": "7c840e3e3037e1aaa10371ccca0a49b051cac4ac",
+    "metadata": {
+      "model": "TFIsing",
+      "lattice": "chain",
+      "n_sites": 8,
+      "boundary": "P",
+      "params": {
+        "h": 2
+      },
+      "instance_id": "TFIsing/chain_8_P_2"
+    }
+  },
+  {
+    "id": "TFIsing/chain_8_P_2",
+    "ref": "main",
+    "path": "data/TFIsing/chain_8_P_2.json",
+    "sha": "7c840e3e3037e1aaa10371ccca0a49b051cac4ac",
+    "expected": "7c840e3e3037e1aaa10371ccca0a49b051cac4ac",
+    "metadata": {
+      "model": "TFIsing",
+      "lattice": "chain",
+      "n_sites": 8,
+      "boundary": "P",
+      "params": {
+        "h": 2
+      },
+      "instance_id": "TFIsing/chain_8_P_2"
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_121_O_4.json",
+    "sha": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+    "expected": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+    "metadata": {
+      "model": "TFIsing",
+      "lattice": "square",
+      "n_sites": 121,
+      "boundary": "O",
+      "params": {
+        "h": 4
+      },
+      "instance_id": "TFIsing/square_121_O_4"
+    }
+  },
+  {
+    "id": "TFIsing/square_121_O_4",
+    "ref": "main",
+    "path": "data/TFIsing/square_121_O_4.json",
+    "sha": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+    "expected": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+    "metadata": {
+      "model": "TFIsing",
+      "lattice": "square",
+      "n_sites": 121,
+      "boundary": "O",
+      "params": {
+        "h": 4
+      },
+      "instance_id": "TFIsing/square_121_O_4"
+    }
+  },
+  {
+    "id": "TFIsing/square_144_O_4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_144_O_4.json",
+    "sha": "d89bed65ba94c10ec92ac820be2d2ab533ff59b3",
+    "expected": "d89bed65ba94c10ec92ac820be2d2ab533ff59b3",
+    "metadata": {
+      "model": "TFIsing",
+      "lattice": "square",
+      "n_sites": 144,
+      "boundary": "O",
+      "params": {
+        "h": 4
+      },
+      "instance_id": "TFIsing/square_144_O_4"
+    }
+  },
+  {
+    "id": "TFIsing/square_144_O_4",
+    "ref": "main",
+    "path": "data/TFIsing/square_144_O_4.json",
+    "sha": "d89bed65ba94c10ec92ac820be2d2ab533ff59b3",
+    "expected": "d89bed65ba94c10ec92ac820be2d2ab533ff59b3",
+    "metadata": {
+      "model": "TFIsing",
+      "lattice": "square",
+      "n_sites": 144,
+      "boundary": "O",
+      "params": {
+        "h": 4
+      },
+      "instance_id": "TFIsing/square_144_O_4"
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_441_O_4.json",
+    "sha": "2bdf9cc66b49ffe74f2db9f97170eb1ba0ee3373",
+    "expected": "2bdf9cc66b49ffe74f2db9f97170eb1ba0ee3373",
+    "metadata": {
+      "model": "TFIsing",
+      "lattice": "square",
+      "n_sites": 441,
+      "boundary": "O",
+      "params": {
+        "h": 4
+      },
+      "instance_id": "TFIsing/square_441_O_4"
+    }
+  },
+  {
+    "id": "TFIsing/square_441_O_4",
+    "ref": "main",
+    "path": "data/TFIsing/square_441_O_4.json",
+    "sha": "2bdf9cc66b49ffe74f2db9f97170eb1ba0ee3373",
+    "expected": "2bdf9cc66b49ffe74f2db9f97170eb1ba0ee3373",
+    "metadata": {
+      "model": "TFIsing",
+      "lattice": "square",
+      "n_sites": 441,
+      "boundary": "O",
+      "params": {
+        "h": 4
+      },
+      "instance_id": "TFIsing/square_441_O_4"
+    }
+  }
+]

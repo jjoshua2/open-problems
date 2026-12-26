@@ -1,0 +1,25 @@
+{
+  "scope": "actual square TFIsing pair negativity witness, finite and compatible TDL, 8 positive/1 nonwin",
+  "anchors": [
+    "1bbb93434e196dd0f9c7f2d1a5d3b99b769cff4a",
+    "b20579d2792d4f352ce8920e0db64c8b45d9deb4"
+  ],
+  "files": {
+    "AUTHOR_PROOF.md": {
+      "sha": "5cf0a021e8e775ba579f004dd43eb1fa8f822013",
+      "chars": 4661
+    },
+    "verify.py": {
+      "sha": "08f8c7a5de51d414f10fcf24742ccafcebdf65b5",
+      "chars": 3154
+    },
+    "rows.json": {
+      "sha": "177df1899fbcff506354592bd602a8008d860c07",
+      "chars": 3119
+    },
+    "source_readback.json": {
+      "sha": "76d45833f36612f7fcf9039798334235fa8b9ccc",
+      "chars": 4419
+    }
+  }
+}

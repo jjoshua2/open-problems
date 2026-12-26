@@ -1,0 +1,17 @@
+{
+  "author": "2842511ba7e0cb53ce6140ca31c5a227570d7e7d",
+  "files": {
+    "anchors.json": "89a0b839dc900aabcdc1087000157495360a37b7",
+    "boundary_rows.json": "8997243dc6502133a54c7edf3f3dc2ac7f4d8b2b",
+    "rows.json.zlib.base64": "c080286bf2c0e30118870f1510e66f833760101e",
+    "ERRATUM.md": "faa9399cca375b5512c0563235ec6dc8a1e3094b",
+    "independent.py": "1c83975d8b0c428c4833b928bf4e34f70cc9350d",
+    "independent.log": "0199638de47e3379c73b77fadf060869e86a4784",
+    "independent_hcb.py": "6ccb2d80612f43fa0390796d5b6cd3b466e54344",
+    "independent_hcb.log": "24c65539aff933d2a93fbf56a06836237902d341",
+    "source_readback.json": "eb28ddd02fca2cfd46e26c92bd07df60e7afc52c",
+    "cold_author.log": "af4f572c88af404709ee66509d82fe33f8a8743b",
+    "INDEPENDENT_AUDIT.md": "7454096e94fafe6b33c5233fa7f41e5c0ab02734"
+  },
+  "verdict": "PASS all72+2436 exact; 4x4 HCB erratum required"
+}

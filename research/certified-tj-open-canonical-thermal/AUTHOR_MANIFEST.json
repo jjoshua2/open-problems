@@ -1,0 +1,11 @@
+{
+  "scope": "finite open thermal transfer only, independent audit pending",
+  "files": {
+    "verify.py": "f8db51dc0d472b331f670ed9c4c23b9ddb9d4be4",
+    "rows.json.zlib.base64": "c080286bf2c0e30118870f1510e66f833760101e",
+    "source-readback.json": "2b7f8e8dc56135614c45380bfb1a25303f3222c9",
+    "replay.log": "6125ee7c7186a338418c3965af6cdeb6c9a00bc0",
+    "README.md": "8f5806a5fa9fe421a789c63517f591794de583d2"
+  },
+  "rawSHA256": "a8e5d19dd409e6c3abcf054121d255ae2018ad1bfdf699b5c2bd525b4459a876"
+}

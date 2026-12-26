@@ -1,0 +1,9 @@
+{
+  "author": "3c7367cdd66e6d375ff5d3b259871f2fe567d8a6",
+  "verdict": "PASS independent exact kinetic-form and angular recurrence",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "d06991e9d56fab38cac8f525fddea75b09c602b3",
+    "independent_angular.py": "bcb3f73829417499fe4f9b94ce3435482488e3b0",
+    "independent_angular.log": "40f632e59836d5995fa81892bf05f2aae06f3422"
+  }
+}

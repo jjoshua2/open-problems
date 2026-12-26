@@ -1,0 +1,13 @@
+{
+  "status": "author candidate pending independent audit",
+  "files": {
+    "README.md": "57fb79ed6b20983405314cdc0b41f159b4f6c0ce",
+    "verify.py": "24cf7e2fe6befc3b5b5bae96df05623173d2237c",
+    "rows.json": "7e6b580344329b5252550de1a2dd4784b347751e",
+    "source_manifest.json": "036a41fdc42cd66cfd42547d9bca37fa77704259",
+    "source_check.log": "f13f91bf6c082eef7c9edeb516c8538dc9768bd8"
+  },
+  "anchor": "6764a7015d850066a5efb7e215ef5a5ba8bbd3c7",
+  "older_witness": "64e75cbb9c651287e2dc1eaad221d81e1398e26c",
+  "older_audit": "fe1dac429744a9660ff052c5e21602d1e0715309"
+}

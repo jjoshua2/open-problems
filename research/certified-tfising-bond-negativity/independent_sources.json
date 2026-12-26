@@ -1,0 +1,55 @@
+{
+  "a": [
+    [
+      "tdl/TFIsing/square_inf_3.04438.json",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "6f0f8a5aefd1d48ae2565491f455cd3354c4127a",
+      true
+    ],
+    [
+      "tdl/TFIsing/square_inf_3.04438.json",
+      "main",
+      "6f0f8a5aefd1d48ae2565491f455cd3354c4127a",
+      true
+    ],
+    [
+      "data/TFIsing/square_256_P_3.05.json",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "24b4870b4c26011178f17154943345a98150d3f7",
+      true
+    ],
+    [
+      "data/TFIsing/square_256_P_3.05.json",
+      "main",
+      "24b4870b4c26011178f17154943345a98150d3f7",
+      true
+    ],
+    [
+      "data/TFIsing/square_64_O_3.json",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+      true
+    ],
+    [
+      "data/TFIsing/square_64_O_3.json",
+      "main",
+      "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+      true
+    ]
+  ],
+  "q": [
+    [
+      "CERTIFIED_THERMODYNAMIC_BOUNDS.md",
+      "c6833a9bbbe98d4ddfe08299891805bb2b671776",
+      []
+    ],
+    [
+      "CERTIFIED_FINITE_VARIATIONAL_UPPERS.md",
+      "f9a371f2d16a2fb98b580660465e8de54d5f2ad8",
+      [
+        "| TFIsing/square_64_O_3 | −316260338897/100000000000 = −3.16260338897/site | −316260338897/1562500000 = −202.40661689408 total | Explicit positive NN+diagonal+axial2 Jastrow trial on literal full 8×8 open finite graph, exact 4+4 half-seam independent integer norm, physical NN and all10 hole-orbit X. Weights13/11,34/33,50/49, gain .00653232192/site vs matched NN-only 6/5 reference −3.15607106705; seven exact control trials, not global optimum/no finite-to-TDL transfer. | Nominal DMRG −202.5077 total (−3.1641828125/site) stronger; not a record. | [Independent exact finite Rayleigh audit](research/certified-tfising-finite-pair-jastrow/INDEPENDENT_AUDIT.md) |",
+        "| TFIsing/square_256_P_3.05 | −323491414977/100000000000 = −3.23491414977/site | −323491414977/390625000 = −828.13802234112 total | Rigorous conservative finite periodic positive Jastrow upper (not exact full-torus Rayleigh), literal 9×9 no-alias induced patch, free NN deletion and wired-hole GKS X transfer. Gain .00762091466/site vs matched NN-only11 patch −3.22729323511. Actual P64 5-patch extension −3.20277649855 loses baseline −3.22331425209; archived nonwin, no promotion. | Nominal VMC −829.329408±.000512 total (−3.239568±.000002/site) stronger; not a record. | [Independent finite geometry/transfer and source audit](research/certified-tfising-finite-pair-jastrow/INDEPENDENT_AUDIT.md) |"
+      ]
+    ]
+  ]
+}

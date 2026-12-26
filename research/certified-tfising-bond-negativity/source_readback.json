@@ -1,0 +1,44 @@
+[
+  {
+    "path": "tdl/TFIsing/square_inf_3.04438.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "6f0f8a5aefd1d48ae2565491f455cd3354c4127a",
+    "expected": "6f0f8a5aefd1d48ae2565491f455cd3354c4127a",
+    "excerpt": "{\n  \"model\": \"TFIsing\",\n  \"lattice\": \"square\",\n  \"n_sites\": \"inf\",\n  \"boundary\": \"TDL\",\n  \"params\": {\n    \"h\": 3.04438\n  },\n  \"instance_id\": \"TFIsing/square_inf_3.04438\",\n  \"rows\": [\n    {\n      \"energy\": -3.2342623,\n      \"sigma\": null,\n      \"method\": \"iPEPS\",\n      \"method_detail\": \"fit to D = 2, 3\",\n      \"method_as_published\": \"iPEPS, finite correlation length extrapolation e(xi) = e(∞) - alpha*v*xi^3 (Eq. 17) fitted to the best D = 2 and D = 3 critical energies, using literature v = 3.323(33)\",\n      \"bound_type\": \"extrapolated\",\n      \"bound_type_reason\": \"extrapolation to an infinite ansatz or to infinite size; not an upper bound (RULES.md 14.4)\","
+  },
+  {
+    "path": "tdl/TFIsing/square_inf_3.04438.json",
+    "ref": "main",
+    "sha": "6f0f8a5aefd1d48ae2565491f455cd3354c4127a",
+    "expected": "6f0f8a5aefd1d48ae2565491f455cd3354c4127a",
+    "excerpt": "{\n  \"model\": \"TFIsing\",\n  \"lattice\": \"square\",\n  \"n_sites\": \"inf\",\n  \"boundary\": \"TDL\",\n  \"params\": {\n    \"h\": 3.04438\n  },\n  \"instance_id\": \"TFIsing/square_inf_3.04438\",\n  \"rows\": [\n    {\n      \"energy\": -3.2342623,\n      \"sigma\": null,\n      \"method\": \"iPEPS\",\n      \"method_detail\": \"fit to D = 2, 3\",\n      \"method_as_published\": \"iPEPS, finite correlation length extrapolation e(xi) = e(∞) - alpha*v*xi^3 (Eq. 17) fitted to the best D = 2 and D = 3 critical energies, using literature v = 3.323(33)\",\n      \"bound_type\": \"extrapolated\",\n      \"bound_type_reason\": \"extrapolation to an infinite ansatz or to infinite size; not an upper bound (RULES.md 14.4)\","
+  },
+  {
+    "path": "data/TFIsing/square_256_P_3.05.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "24b4870b4c26011178f17154943345a98150d3f7",
+    "expected": "24b4870b4c26011178f17154943345a98150d3f7",
+    "excerpt": "{\n  \"model\": \"TFIsing\",\n  \"lattice\": \"square\",\n  \"n_sites\": 256,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"h\": 3.05\n  },\n  \"instance_id\": \"TFIsing/square_256_P_3.05\",\n  \"rows\": [\n    {\n      \"energy\": -829.329408,\n      \"sigma\": 0.000512,\n      \"energy_variance\": null,\n      \"dof\": 256,\n      \"einf\": 0,\n      \"v_score\": null,\n      \"method\": \"VMC\","
+  },
+  {
+    "path": "data/TFIsing/square_256_P_3.05.json",
+    "ref": "main",
+    "sha": "24b4870b4c26011178f17154943345a98150d3f7",
+    "expected": "24b4870b4c26011178f17154943345a98150d3f7",
+    "excerpt": "{\n  \"model\": \"TFIsing\",\n  \"lattice\": \"square\",\n  \"n_sites\": 256,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"h\": 3.05\n  },\n  \"instance_id\": \"TFIsing/square_256_P_3.05\",\n  \"rows\": [\n    {\n      \"energy\": -829.329408,\n      \"sigma\": 0.000512,\n      \"energy_variance\": null,\n      \"dof\": 256,\n      \"einf\": 0,\n      \"v_score\": null,\n      \"method\": \"VMC\","
+  },
+  {
+    "path": "data/TFIsing/square_64_O_3.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+    "expected": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+    "excerpt": "{\n  \"model\": \"TFIsing\",\n  \"lattice\": \"square\",\n  \"n_sites\": 64,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"h\": 3\n  },\n  \"instance_id\": \"TFIsing/square_64_O_3\",\n  \"rows\": [\n    {\n      \"energy\": -202.423,\n      \"sigma\": 0.0099,\n      \"energy_variance\": null,\n      \"dof\": 64,\n      \"einf\": 0,\n      \"v_score\": null,\n      \"method\": \"VMC\","
+  },
+  {
+    "path": "data/TFIsing/square_64_O_3.json",
+    "ref": "main",
+    "sha": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+    "expected": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+    "excerpt": "{\n  \"model\": \"TFIsing\",\n  \"lattice\": \"square\",\n  \"n_sites\": 64,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"h\": 3\n  },\n  \"instance_id\": \"TFIsing/square_64_O_3\",\n  \"rows\": [\n    {\n      \"energy\": -202.423,\n      \"sigma\": 0.0099,\n      \"energy_variance\": null,\n      \"dof\": 64,\n      \"einf\": 0,\n      \"v_score\": null,\n      \"method\": \"VMC\","
+  }
+]

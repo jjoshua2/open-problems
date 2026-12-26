@@ -1,0 +1,25 @@
+TFIsing/chain_10_O_1 chain 10 O {'h': 1}
+
+TFIsing/chain_10_P_1 chain 10 P {'h': 1}
+
+TFIsing/chain_200_O_1 chain 200 O {'h': 1}
+
+TFIsing/chain_32_P_0.5 chain 32 P {'h': Fraction(1, 2)}
+
+TFIsing/chain_32_P_1 chain 32 P {'h': 1}
+
+TFIsing/chain_8_P_0.5 chain 8 P {'h': Fraction(1, 2)}
+
+TFIsing/chain_8_P_2 chain 8 P {'h': 2}
+
+TFIsing/square_121_O_4 square 121 O {'h': 4}
+
+TFIsing/square_144_O_4 square 144 O {'h': 4}
+
+TFIsing/square_441_O_4 square 441 O {'h': 4}
+ 
+All pin/live raw bytes equal: True.
+Literal ED calibration 4 .5 P;4 1 P;4 2 P;4 1 O;8 .5 P;8 2 P each five T PASS (diagnostic).
+Cold final runtime: real	0m8.049s
+user	0m7.988s
+sys	0m0.040s
