@@ -1,0 +1,26 @@
+[
+  {
+    "path": "data/tV/square_16_P_5_0.01.json",
+    "pin": "f57f286262fed9dfb36ef9d8e45a1d994591843e",
+    "live": "f57f286262fed9dfb36ef9d8e45a1d994591843e",
+    "equal": true
+  },
+  {
+    "path": "data/tV/square_16_P_5_0.1.json",
+    "pin": "a590330525aed5c1cca765c02d805bb005775fc2",
+    "live": "a590330525aed5c1cca765c02d805bb005775fc2",
+    "equal": true
+  },
+  {
+    "path": "data/tV/square_16_P_5_1.json",
+    "pin": "04e27fa90f45681a6c855fc8d03786eca392955c",
+    "live": "04e27fa90f45681a6c855fc8d03786eca392955c",
+    "equal": true
+  },
+  {
+    "path": "data/tV/square_16_P_5_10.json",
+    "pin": "d5ff2ebe8f4a3e9a245d8536eb05fc0325fc3f7c",
+    "live": "d5ff2ebe8f4a3e9a245d8536eb05fc0325fc3f7c",
+    "equal": true
+  }
+]

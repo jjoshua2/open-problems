@@ -1,0 +1,46 @@
+[
+  {
+    "path": "data/tV/square_16_P_5_0.01.json",
+    "live": "f57f286262fed9dfb36ef9d8e45a1d994591843e",
+    "pin": "f57f286262fed9dfb36ef9d8e45a1d994591843e",
+    "expected": "f57f286262fed9dfb36ef9d8e45a1d994591843e",
+    "params": {
+      "Nf": 5,
+      "V": 0.01
+    },
+    "same": true
+  },
+  {
+    "path": "data/tV/square_16_P_5_0.1.json",
+    "live": "a590330525aed5c1cca765c02d805bb005775fc2",
+    "pin": "a590330525aed5c1cca765c02d805bb005775fc2",
+    "expected": "a590330525aed5c1cca765c02d805bb005775fc2",
+    "params": {
+      "Nf": 5,
+      "V": 0.1
+    },
+    "same": true
+  },
+  {
+    "path": "data/tV/square_16_P_5_1.json",
+    "live": "04e27fa90f45681a6c855fc8d03786eca392955c",
+    "pin": "04e27fa90f45681a6c855fc8d03786eca392955c",
+    "expected": "04e27fa90f45681a6c855fc8d03786eca392955c",
+    "params": {
+      "Nf": 5,
+      "V": 1
+    },
+    "same": true
+  },
+  {
+    "path": "data/tV/square_16_P_5_10.json",
+    "live": "d5ff2ebe8f4a3e9a245d8536eb05fc0325fc3f7c",
+    "pin": "d5ff2ebe8f4a3e9a245d8536eb05fc0325fc3f7c",
+    "expected": "d5ff2ebe8f4a3e9a245d8536eb05fc0325fc3f7c",
+    "params": {
+      "Nf": 5,
+      "V": 10
+    },
+    "same": true
+  }
+]
