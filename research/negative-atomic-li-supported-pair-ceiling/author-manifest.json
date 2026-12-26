@@ -1,0 +1,13 @@
+{
+  "status": "author exact negative diagnostic, peer pending",
+  "files": {
+    "README.md": "f6919a9973c017e332bd5ce9976f6617768607af",
+    "scalar.js": "b524fbb9a744a1e52965bfe1c28a8f1064c62c51",
+    "scalar-rows.json": "df85a763e2afe466c391e1b38b4bb647f8328024",
+    "cartesian.js": "a5896a5844bda8cdceaf360ce2059a8da0e8020d",
+    "cartesian-row.json": "c3ed6d56bb046bcc6d98ece5b611c90fcad5d3c2",
+    "summary.json": "dc9ed4e5406edc5a5869288587b5a2b23288a0ee",
+    "source.json": "89072bc660b45a0990c49a5b193d125550467e90"
+  },
+  "scope": "maximal supported pair lower family with unchanged one-body and discarded exterior pair interactions; no physical upper or binding claim"
+}

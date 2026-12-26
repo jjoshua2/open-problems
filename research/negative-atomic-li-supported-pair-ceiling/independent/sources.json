@@ -1,0 +1,61 @@
+{
+  "out": [
+    {
+      "path": "data/Atom/Li_q0_s1_none.json",
+      "pin": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+      "live": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+      "exact": true,
+      "params": {
+        "element": "Li",
+        "Z": 3,
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 1,
+        "basis": "none"
+      }
+    },
+    {
+      "path": "data/Molecule/HLi-R3.015_q0_s0_none.json",
+      "pin": "bb6aa18f8d057249c35cd2ca1334be6996c28f61",
+      "live": "bb6aa18f8d057249c35cd2ca1334be6996c28f61",
+      "exact": true,
+      "params": {
+        "formula": "HLi",
+        "name": "LiH",
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 2,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "Li",
+            "r": [
+              0,
+              0,
+              3.015
+            ]
+          }
+        ],
+        "geometry_source": "arXiv:1909.02487 (PRR 2, 033429): bond length 3.015 a0 (Table II)"
+      }
+    }
+  ],
+  "li": "Atom/Li_q0_s1_none,-7803/1000,-7803/1000,-7.803,-7.803,1,ATOM-LI-N4-CROSS-RESERVE,ready; independent exact full continuum fixed species lower; no neutral binding or global record,Exact lithium n4 cross-reserve continuum lower (2026-12-26 UTC),7518,6,b4d3c7b0ae78d62572e2634185a880d268b6b48d,https://github.com/jjoshua2/open-problems/blob/6895d05885fc56e77a29cec70cc1ef44e11fa938/CERTIFIED_LOWER_BOUNDS.md#L7518",
+  "csv": "246997975ffa445303d1f20a6c3a5d53bdea7c17",
+  "LiHrow": {
+    "name": "actual R3.015 m10",
+    "R": "603/200",
+    "U": "-7987355425692",
+    "ionicGap": "6768414241",
+    "strict": true,
+    "neutralLowerGap": "-502644574308"
+  }
+}

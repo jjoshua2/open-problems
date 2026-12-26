@@ -1,0 +1,23 @@
+{
+  "author": "c10e54438f31964f4365f036583491957c949697",
+  "status": "independent PASS",
+  "files": {
+    "audit": "e03aab98463398e6966eecccfe099673daebf36c",
+    "alternate": "3c3ff66774ce32698b2e5fc80b2a751c1b48c5d9",
+    "rows": "d44a57e72d273f41e8297ec33538091ef452ac92",
+    "cartesian": "45045e829a17f53808c705afee157fe4a86b3be5",
+    "cartesianRows": "1c6d06267b4bb9f537bb04c3263013202a32e236",
+    "summaryCode": "54ec0d16a61b53faee86ccac2865acb45792f448",
+    "summaryRows": "a31fc84a369d436863c6ae153e6d1cc4553c019d",
+    "sources": "607c63a72b626803a6ab73da81f329cde204ed2e"
+  },
+  "dimensions": [
+    14,
+    16,
+    30,
+    55
+  ],
+  "cartesian": 46,
+  "neutralBinding": false,
+  "scope": "specific supported pair lower family ceiling"
+}
