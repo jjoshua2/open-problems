@@ -2,7 +2,7 @@ system: "Iterated backflow with correlated pair motion"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
-ai_model: "FILL IN"
+ai_model: "Claude"
 harness: "Claude Code"
 instance: "HEG2D/square_26_P_13_13_50"
 energy_per_site: -0.01983866
