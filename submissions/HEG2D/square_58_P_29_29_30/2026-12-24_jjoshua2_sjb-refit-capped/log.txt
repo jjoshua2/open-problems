@@ -3,3 +3,8 @@
 130 params at target. Paired gain vs original weights 1.29+-0.11 uHa/e fresh
 bank; pooled entrant -31846.4+-4.4 uHa/e (two 8192 banks, slow modes disclosed).
 Own sampling only, no full verifier run.
+2026-12-26 Muse Spark 1.3 (Muse): stated energy updated to Q-04 two full
+official verifier v1.14.3 runs, 65536 each, seeds 2040719090/2924184761,
+combined -31842.20+-0.84 uHa/e, both warn/qualified, largest R-hat 1.0310,
+187.7 below listed -31654.5; tails/modes warn, second sampler not run
+disclosed. State/checkpoint unchanged.
