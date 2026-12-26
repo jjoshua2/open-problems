@@ -1,0 +1,31 @@
+REFINEMENT_SHA256 094e70198611317e69aac585f6e439dcbfa9f3f7bcf79cf5968999c77f14b262 40718
+three rescues [(0, '3/10', '199512854883/200000000000'), (3, '1/10', '415289843527/500000000000'), (4, '1/10', '53683924791/62500000000')]
+SUMMARY {"ground_strict": 5, "named_changes": 0, "new_nonwin": 28, "old_nonwin": 31, "rescued": 3, "thermal_strict": 38}
+AUTHOR REPLAY PASS
+new row data validated
+independent event masks 8 [[1, 8]] 16 128 1664 4608 81088
+independent event masks 8 [[2, 4]] 128 1280 13568 38400 673920
+independent event masks 8 [[3, 3]] 576 5376 60672 171904 2993280
+independent event masks 8 [[2, 5]] 5632 45312 585984 1643264 28549504
+independent event masks 8 [[1, 8], [2, 4], [3, 3], [2, 5]] 6224 50816 648320 1819776 31623872
+independent event masks 8 [[2, 4, 7]] 56960 437504 5905664 16444928 286765696
+independent event masks 14 [[2, 7]] 128 2432 11648 31744 492416
+independent event masks 14 [[2, 8]] 1920 34944 173184 473088 7251072
+independent event masks 14 [[3, 5]] 1920 36608 174848 478976 7395456
+independent event masks 14 [[4, 4]] 7680 139776 692736 1895680 29004032
+independent event masks 14 [[2, 8], [3, 5], [4, 4]] 11520 211328 1040768 2847744 43650560
+independent event masks 14 [[2, 7, 13]] 87936 1459072 7790464 20809728 320403072
+independent directed all22 0 threshold 36
+independent directed all22 1 threshold 30
+independent directed all22 2 threshold 32
+independent directed all22 3 threshold 36
+independent directed all22 4 threshold 35
+independent directed all22 5 threshold 37
+
+independent directed all22 6 threshold 48
+independent directed all22 7 threshold 50
+independent directed all22 8 threshold 48
+independent directed all22 9 threshold 50
+independent directed all22 10 threshold 50
+independent directed all22 11 threshold 56
+independent all264 endpoints/2772 comparisons PASS Counter({'overlap': 2636, 'decrease': 136})

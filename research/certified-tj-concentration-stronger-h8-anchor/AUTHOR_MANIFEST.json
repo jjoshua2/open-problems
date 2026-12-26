@@ -1,0 +1,16 @@
+{
+  "scope": "Compact stronger previously audited h8 actual U refinement, no new theorem or energy record",
+  "files": {
+    "README.md": "716113baeb083715c1d79b7c0dab26b12e038cfc",
+    "refine.py": "78d9eecf34e6d828817f4cba124ddada9b15ac3c",
+    "rows.json": "2e8a549b46aab13cad289ca43b221ae6114584c7",
+    "summary.json": "ce54a0cc299e83f29bf9b0a375c35255459094c5",
+    "source_h8_readback.txt": "d393fb042246cbec6cebde81258de7884dd14ffc"
+  },
+  "prior_thermal_verify": "0ea3b3eb93979924e3e9083b6543df54d95256f6",
+  "prior_thermal_audit": "25bc237c92eb06895a457c9548daf3871d5d25db",
+  "raw_comparison_sha": "094e70198611317e69aac585f6e439dcbfa9f3f7bcf79cf5968999c77f14b262",
+  "raw_comparison_bytes": 40718,
+  "replay": "python -B refine.py path/to/old_thermal_verify.py",
+  "counts": "5/6 ground gains,38/132 thermal gains,3 rescued; h14 and all highT unchanged"
+}
