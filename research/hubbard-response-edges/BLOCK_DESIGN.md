@@ -1,0 +1,9 @@
+# Test plan for reusable Hubbard bases
+
+26 December 2026. Research on small controls, separate from the two competition cells.
+
+Use the [existing graph convention](../hubbard-shell-sectors/models.py). Use 3×3 with AO, PO and OO and 2, 3 or 4 particles per spin, 4×3 with PP, AO, PO and OO and 2 or 3 per spin, and 4×4 with AP, AO and PO and 2 per spin. Diagonal hoppings are −.17 and .17 except on 4×3 where they are −.35 and .17. Use U = 2, 6, 11 and 20. Total 40 geometries and 160 labels. Check for overlap with earlier 273 cases before solving. Hopping degeneracies and Hilbert dimensions can inform computational sizing.
+
+* Primary test. Start each admissible spin in its own free shell. Split vectors by the exact number of doubly occupied sites, multiply by kinetic hopping, split again, and repeat. Orthogonalize within each block. Make the small projected matrices just once per geometry and spin. Reuse for all four U. Compare the two-hop error per site with the earlier spin scan using one nested determinant per spin and two Hamiltonian steps. Also compare two-hop errors against the **full balanced free shell** with the same doublon splitting. That shell includes every spin tied at the lowest free energy. Report mean error, case wins and largest misses. Do not infer exact ground spin from the variational minimum.
+* Secondary test. Take a third hop and measure the additional gain, cost and residuals. Use independent random-start sparse diagonalization in the balanced sector for reference values, with residual checks. Keep the trial table frozen before using these references. Use the same geometries at all U to check when free-shell competitors can matter. An upper bound in a competing spin sector is evidence against a restricted trial, never a lower bound on the exact energy.
+* These controls are small enough to use full Fock-space vectors. Success on these controls alone gives no energy bound on either larger cell.
