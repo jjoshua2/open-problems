@@ -1,0 +1,6 @@
+actual108 literal spin column exact Gamma_color 0x800000000000000000000000001 40
+actual108 literal spin column exact Gamma_color 0x4000000000020000 40
+actual108 literal spin column exact K_color 0x800000000000000000000000001 36
+actual108 literal spin column exact K_color 0x4000000000020000 36
+actual108 literal spin column exact K_uniform 0x800000000000000000000000001 39
+actual108 literal spin column exact K_uniform 0x4000000000020000 40

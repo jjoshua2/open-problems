@@ -1,0 +1,13 @@
+alternate all global words 8 2/5 Q 988/5
+alternate all global words 8 2/5 stripe 18806/125
+alternate all global words 8 1 Q 236
+alternate all global words 8 1 stripe 706
+alternate all global words 12 1 K 1989/8
+alternate all global words 12 1 M 204
+alternate kagome literal graph+all words Gamma_color 129/2
+alternate kagome literal graph+all words K_color 129/2
+alternate kagome literal graph+all words K_uniform 147/8
+heldout signed rational multi-component exact dense operator and relabel PASS 15142259227663/6779515050000
+independent Arb root+exact integer grid 205 tV regressions, 34 static loosenings and 128 norm gains PASS
+all actual108 heldout 24 mode, 24 contrasts exact and dimer pressure Arb PASS
+synthetic positive spectral weights incl contact, directed χ/G calibration PASS

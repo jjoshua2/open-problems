@@ -1,0 +1,8 @@
+RESULT_GIT 7cbbeec2d2c123b46bc0a7a5a964c91c7cb55f9a
+all regression & calibration PASS
+[('Gamma_color', '129/2', '198'), ('K_color', '129/2', '198'), ('K_uniform', '147/8', '45')]
+heldout 24 24 16 static wins 0
+{'dimer_analytical': ['F=M3=chi=1/5', 'S=3/10', 'G(nu2=1)=1/10', 'exact norm cap 1'], 'degenerate_contact': {'S': ['1/8', '1/8'], 'chi': ['1/8', '1/8'], 'G_L': ['0', '0', '0', '0', '0', '0', '0', '0'], 'G_U': ['0', '0', '0', '0', '0', '0', '0', '0'], 'band_cutoff_sq': None, 'band_weight_L': '0'}, 'loose_F_U_contact': {'S': ['1/2', '1/2'], 'chi': ['1/4', '1/4'], 'G_L': ['0', '0', '0', '0', '0', '0', '0', '0'], 'G_U': ['0', '0', '0', '0', '0', '0', '0', '0'], 'band_cutoff_sq': None, 'band_weight_L': '0'}, 'failure_controls': 'duplicate, negative scale, zero contrast rejected/none'}
+RESULT_GIT fcd27156180883400d66ff43bf859aeef5ade229
+tV common exact frequency regression 205 rounded S inputs make static interval looser 34 tighter norm cap via rational sqrt 128
+all6 literal source rank2 column controls passed

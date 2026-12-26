@@ -1,0 +1,3692 @@
+[
+  {
+    "d": 1,
+    "V": 1,
+    "T": "1/20",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "37161455599/500000000000",
+      "9931345351649/62500000000"
+    ],
+    "recomputed_rounded_chi": [
+      "37161455599/500000000000",
+      "9931345351649/62500000000"
+    ],
+    "prior_M3_U": "62",
+    "tighter_M3_U": "768884648653/12500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 1,
+    "T": "1/10",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "72735096711/1000000000000",
+      "9887160143259/125000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "72735096711/1000000000000",
+      "9887160143259/125000000000"
+    ],
+    "prior_M3_U": "62",
+    "tighter_M3_U": "768884648653/12500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 1,
+    "T": "1/5",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "69610900813/1000000000000",
+      "9851246087239/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "69610900813/1000000000000",
+      "9851246087239/250000000000"
+    ],
+    "prior_M3_U": "62",
+    "tighter_M3_U": "768884648653/12500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 1,
+    "T": "3/10",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "31658276703/500000000000",
+      "5253184695289/200000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "31658276703/500000000000",
+      "5253184695289/200000000000"
+    ],
+    "prior_M3_U": "62",
+    "tighter_M3_U": "768884648653/12500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 1,
+    "T": "2/5",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "26659327241/500000000000",
+      "4932568313721/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "26659327241/500000000000",
+      "4932568313721/250000000000"
+    ],
+    "prior_M3_U": "62",
+    "tighter_M3_U": "768884648653/12500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 1,
+    "T": "1/2",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "20788752761/500000000000",
+      "395521196177/25000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "20788752761/500000000000",
+      "395521196177/25000000000"
+    ],
+    "prior_M3_U": "62",
+    "tighter_M3_U": "768884648653/12500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 1,
+    "T": "3/5",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "3673645231/125000000000",
+      "3304696775213/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "3673645231/125000000000",
+      "3304696775213/250000000000"
+    ],
+    "prior_M3_U": "62",
+    "tighter_M3_U": "768884648653/12500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 1,
+    "T": "3/4",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "304725887/20000000000",
+      "10610950544459/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "304725887/20000000000",
+      "10610950544459/1000000000000"
+    ],
+    "prior_M3_U": "62",
+    "tighter_M3_U": "768884648653/12500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 1,
+    "T": "1",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "350261423/25000000000",
+      "3981183343627/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "350261423/25000000000",
+      "3981183343627/500000000000"
+    ],
+    "prior_M3_U": "62",
+    "tighter_M3_U": "768884648653/12500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 1,
+    "T": "2",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "31093657/125000000000",
+      "381375405041/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "31093657/125000000000",
+      "381375405041/500000000000"
+    ],
+    "prior_M3_U": "62",
+    "tighter_M3_U": "768884648653/12500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 1,
+    "T": "4",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "6043276823/500000000000",
+      "8992278771/50000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "6043276823/500000000000",
+      "8992278771/50000000000"
+    ],
+    "prior_M3_U": "62",
+    "tighter_M3_U": "768884648653/12500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 1,
+    "T": "6",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "3460796889/250000000000",
+      "22145214207/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "3460796889/250000000000",
+      "22145214207/250000000000"
+    ],
+    "prior_M3_U": "62",
+    "tighter_M3_U": "768884648653/12500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 1,
+    "T": "7",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "14593018481/1000000000000",
+      "269268437/3906250000"
+    ],
+    "recomputed_rounded_chi": [
+      "14593018481/1000000000000",
+      "269268437/3906250000"
+    ],
+    "prior_M3_U": "62",
+    "tighter_M3_U": "768884648653/12500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 1,
+    "T": "8",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "7223259449/500000000000",
+      "14050711673/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "7223259449/500000000000",
+      "14050711673/250000000000"
+    ],
+    "prior_M3_U": "62",
+    "tighter_M3_U": "768884648653/12500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 1,
+    "T": "12",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "13237869981/1000000000000",
+      "31493685557/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "13237869981/1000000000000",
+      "31493685557/1000000000000"
+    ],
+    "prior_M3_U": "62",
+    "tighter_M3_U": "768884648653/12500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 1,
+    "T": "16",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "345737503/31250000000",
+      "10788526299/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "345737503/31250000000",
+      "10788526299/500000000000"
+    ],
+    "prior_M3_U": "62",
+    "tighter_M3_U": "768884648653/12500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 1,
+    "T": "24",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "8584539723/1000000000000",
+      "104661077/8000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "8584539723/1000000000000",
+      "104661077/8000000000"
+    ],
+    "prior_M3_U": "62",
+    "tighter_M3_U": "768884648653/12500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "T": "1/20",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "27038714979/1000000000000",
+      "39896116338399/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "27038714979/1000000000000",
+      "39896116338399/250000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "T": "1/10",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "26175532041/1000000000000",
+      "19909028477213/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "26175532041/1000000000000",
+      "19909028477213/250000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "T": "1/5",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "992713571/40000000000",
+      "19866784658087/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "992713571/40000000000",
+      "19866784658087/500000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "T": "3/10",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "2379822061/100000000000",
+      "26467232656147/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "2379822061/100000000000",
+      "26467232656147/1000000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "T": "2/5",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "2846124069/125000000000",
+      "9923046361099/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "2846124069/125000000000",
+      "9923046361099/500000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "T": "1/2",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "10121501827/500000000000",
+      "7942244806383/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "10121501827/500000000000",
+      "7942244806383/500000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "T": "3/5",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "3251580199/200000000000",
+      "6625513835089/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "3251580199/200000000000",
+      "6625513835089/500000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "T": "3/4",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "5032506553/500000000000",
+      "10620639526497/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "5032506553/500000000000",
+      "10620639526497/1000000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "T": "1",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "4781096967/500000000000",
+      "398367663301/50000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "4781096967/500000000000",
+      "398367663301/50000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "T": "2",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "11887683/125000000000",
+      "609039829491/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "11887683/125000000000",
+      "609039829491/500000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "T": "4",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "7217399211/1000000000000",
+      "3057183959/12500000000"
+    ],
+    "recomputed_rounded_chi": [
+      "7217399211/1000000000000",
+      "3057183959/12500000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "T": "6",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "5332160927/500000000000",
+      "55291065339/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "5332160927/500000000000",
+      "55291065339/500000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "T": "7",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "11999229907/1000000000000",
+      "16884366633/200000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "11999229907/1000000000000",
+      "16884366633/200000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "T": "8",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "12778798477/1000000000000",
+      "67071016023/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "12778798477/1000000000000",
+      "67071016023/1000000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "T": "12",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "12194186389/1000000000000",
+      "17840436479/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "12194186389/1000000000000",
+      "17840436479/500000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "T": "16",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "5349848663/500000000000",
+      "1483091901/62500000000"
+    ],
+    "recomputed_rounded_chi": [
+      "5349848663/500000000000",
+      "1483091901/62500000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 2,
+    "T": "24",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "128808731/15625000000",
+      "13974975699/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "128808731/15625000000",
+      "13974975699/1000000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 4,
+    "T": "1/20",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "4041236559/1000000000000",
+      "79968066022423/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "4041236559/1000000000000",
+      "79968066022423/500000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 4,
+    "T": "1/10",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "4033351717/1000000000000",
+      "39969221787531/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "4033351717/1000000000000",
+      "39969221787531/500000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 4,
+    "T": "1/5",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "4016984249/1000000000000",
+      "4993180189103/125000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "4016984249/1000000000000",
+      "4993180189103/125000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 4,
+    "T": "3/10",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "124992751/31250000000",
+      "26619651784079/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "124992751/31250000000",
+      "26619651784079/1000000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 4,
+    "T": "2/5",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "796327103/200000000000",
+      "1247476174489/62500000000"
+    ],
+    "recomputed_rounded_chi": [
+      "796327103/200000000000",
+      "1247476174489/62500000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 4,
+    "T": "1/2",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "792502329/200000000000",
+      "2494545603/156250000"
+    ],
+    "recomputed_rounded_chi": [
+      "792502329/200000000000",
+      "2494545603/156250000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 4,
+    "T": "3/5",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "1853154839/500000000000",
+      "1663045416079/125000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "1853154839/500000000000",
+      "1663045416079/125000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 4,
+    "T": "3/4",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "2831824717/1000000000000",
+      "10647101195383/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "2831824717/1000000000000",
+      "10647101195383/1000000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 4,
+    "T": "1",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "1274592919/500000000000",
+      "798599650673/100000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "1274592919/500000000000",
+      "798599650673/100000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 4,
+    "T": "2",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "2633623/200000000000",
+      "1150833467723/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "2633623/200000000000",
+      "1150833467723/500000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 4,
+    "T": "4",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "1204489993/500000000000",
+      "49927885059/125000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "1204489993/500000000000",
+      "49927885059/125000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 4,
+    "T": "6",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "7711913979/1000000000000",
+      "156914188731/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "7711913979/1000000000000",
+      "156914188731/1000000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 4,
+    "T": "7",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "2397303403/250000000000",
+      "114554128807/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "2397303403/250000000000",
+      "114554128807/1000000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 4,
+    "T": "8",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "10283932341/1000000000000",
+      "88164159377/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "10283932341/1000000000000",
+      "88164159377/1000000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 4,
+    "T": "12",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "2229366839/200000000000",
+      "4289258801/100000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "2229366839/200000000000",
+      "4289258801/100000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 4,
+    "T": "16",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "514798763/50000000000",
+      "1092169499/40000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "514798763/50000000000",
+      "1092169499/40000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 1,
+    "V": 4,
+    "T": "24",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "3954220093/500000000000",
+      "15391906103/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "3954220093/500000000000",
+      "15391906103/1000000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "1/20",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "11470784179/500000000000",
+      "159820808224281/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "11470784179/500000000000",
+      "159820808224281/500000000000"
+    ],
+    "prior_M3_U": "240",
+    "tighter_M3_U": "240",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "1/20",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "14338480223/1000000000000",
+      "3197773008973/10000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "14338480223/1000000000000",
+      "3197773008973/10000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "1/10",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "21005153549/1000000000000",
+      "638765395719/4000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "21005153549/1000000000000",
+      "638765395719/4000000000"
+    ],
+    "prior_M3_U": "240",
+    "tighter_M3_U": "240",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "1/10",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "1641027621/125000000000",
+      "79905351940901/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "1641027621/125000000000",
+      "79905351940901/500000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "1/5",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "18049744021/1000000000000",
+      "39888268124119/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "18049744021/1000000000000",
+      "39888268124119/500000000000"
+    ],
+    "prior_M3_U": "240",
+    "tighter_M3_U": "240",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "1/5",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "11281090013/1000000000000",
+      "39933333493077/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "11281090013/1000000000000",
+      "39933333493077/500000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "3/10",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "793252587/50000000000",
+      "26584476436459/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "793252587/50000000000",
+      "26584476436459/500000000000"
+    ],
+    "prior_M3_U": "240",
+    "tighter_M3_U": "240",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "3/10",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "9915657337/1000000000000",
+      "13309289245719/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "9915657337/1000000000000",
+      "13309289245719/250000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "2/5",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "3548430387/250000000000",
+      "996875354341/25000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "3548430387/250000000000",
+      "996875354341/25000000000"
+    ],
+    "prior_M3_U": "240",
+    "tighter_M3_U": "240",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "2/5",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "8871075967/1000000000000",
+      "19963919334161/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "8871075967/1000000000000",
+      "19963919334161/500000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "1/2",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "12879358417/1000000000000",
+      "15950954104489/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "12879358417/1000000000000",
+      "15950954104489/500000000000"
+    ],
+    "prior_M3_U": "240",
+    "tighter_M3_U": "240",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "1/2",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "804959901/100000000000",
+      "7985976553441/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "804959901/100000000000",
+      "7985976553441/250000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "3/5",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "10895748451/1000000000000",
+      "26592532403411/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "10895748451/1000000000000",
+      "26592532403411/1000000000000"
+    ],
+    "prior_M3_U": "240",
+    "tighter_M3_U": "240",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "3/5",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "6809842781/1000000000000",
+      "26624546509997/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "6809842781/1000000000000",
+      "26624546509997/1000000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "3/4",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "7523201619/1000000000000",
+      "5321893099619/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "7523201619/1000000000000",
+      "5321893099619/250000000000"
+    ],
+    "prior_M3_U": "240",
+    "tighter_M3_U": "240",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "3/4",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "1175500253/250000000000",
+      "10653742874413/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "1175500253/250000000000",
+      "10653742874413/500000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "1",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "364571/195312500",
+      "1998503456439/125000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "364571/195312500",
+      "1998503456439/125000000000"
+    ],
+    "prior_M3_U": "240",
+    "tighter_M3_U": "240",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "1",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "364571/312500000",
+      "3998304786881/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "364571/312500000",
+      "3998304786881/250000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "2",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "222100017763/62500000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "222100017763/62500000000"
+    ],
+    "prior_M3_U": "240",
+    "tighter_M3_U": "240",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "2",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "246764985317/125000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "246764985317/125000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "4",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "133456631503/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "133456631503/250000000000"
+    ],
+    "prior_M3_U": "240",
+    "tighter_M3_U": "240",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "4",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "12458281383/31250000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "12458281383/31250000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "6",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "622264949/1000000000000",
+      "201722717883/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "622264949/1000000000000",
+      "201722717883/1000000000000"
+    ],
+    "prior_M3_U": "240",
+    "tighter_M3_U": "240",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "6",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "86064383/125000000000",
+      "166208946819/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "86064383/125000000000",
+      "166208946819/1000000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "7",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "362588463/250000000000",
+      "71724519037/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "362588463/250000000000",
+      "71724519037/500000000000"
+    ],
+    "prior_M3_U": "240",
+    "tighter_M3_U": "240",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "7",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "1929163749/1000000000000",
+      "123381855573/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "1929163749/1000000000000",
+      "123381855573/1000000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "8",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "32377867/12500000000",
+      "6787205127/62500000000"
+    ],
+    "recomputed_rounded_chi": [
+      "32377867/12500000000",
+      "6787205127/62500000000"
+    ],
+    "prior_M3_U": "240",
+    "tighter_M3_U": "240",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "8",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "122581267/40000000000",
+      "48229557937/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "122581267/40000000000",
+      "48229557937/500000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "12",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "5555111349/1000000000000",
+      "5058110049/100000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "5555111349/1000000000000",
+      "5058110049/100000000000"
+    ],
+    "prior_M3_U": "240",
+    "tighter_M3_U": "240",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "12",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "2971683109/500000000000",
+      "46451859703/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "2971683109/500000000000",
+      "46451859703/1000000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "16",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "1281429523/200000000000",
+      "31252229407/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "1281429523/200000000000",
+      "31252229407/1000000000000"
+    ],
+    "prior_M3_U": "240",
+    "tighter_M3_U": "240",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "16",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "6530139223/1000000000000",
+      "14625926083/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "6530139223/1000000000000",
+      "14625926083/500000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "24",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "6026549897/1000000000000",
+      "2107235193/125000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "6026549897/1000000000000",
+      "2107235193/125000000000"
+    ],
+    "prior_M3_U": "240",
+    "tighter_M3_U": "240",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 1,
+    "T": "24",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "1206050711/200000000000",
+      "129068537/8000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "1206050711/200000000000",
+      "129068537/8000000000"
+    ],
+    "prior_M3_U": "96",
+    "tighter_M3_U": "5956795678961/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "1/20",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "1264499233/200000000000",
+      "79974964123603/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "1264499233/200000000000",
+      "79974964123603/250000000000"
+    ],
+    "prior_M3_U": "384",
+    "tighter_M3_U": "384",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "1/20",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "740194673/200000000000",
+      "39992684874821/125000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "740194673/200000000000",
+      "39992684874821/125000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "1/10",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "5853951661/1000000000000",
+      "15990979456559/100000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "5853951661/1000000000000",
+      "15990979456559/100000000000"
+    ],
+    "prior_M3_U": "384",
+    "tighter_M3_U": "384",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "1/10",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "3426703411/1000000000000",
+      "9996719879697/62500000000"
+    ],
+    "recomputed_rounded_chi": [
+      "3426703411/1000000000000",
+      "9996719879697/62500000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "1/5",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "2527082951/500000000000",
+      "9991086293059/125000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "2527082951/500000000000",
+      "9991086293059/125000000000"
+    ],
+    "prior_M3_U": "384",
+    "tighter_M3_U": "384",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "1/5",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "2958536137/1000000000000",
+      "9994876629089/125000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "2958536137/1000000000000",
+      "9994876629089/125000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "3/10",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "4400687559/1000000000000",
+      "26638752757293/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "4400687559/1000000000000",
+      "26638752757293/500000000000"
+    ],
+    "prior_M3_U": "384",
+    "tighter_M3_U": "384",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "3/10",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "2576012229/1000000000000",
+      "13325403904047/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "2576012229/1000000000000",
+      "13325403904047/250000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "2/5",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "1930152389/500000000000",
+      "3995599177979/100000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "1930152389/500000000000",
+      "3995599177979/100000000000"
+    ],
+    "prior_M3_U": "384",
+    "tighter_M3_U": "384",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "2/5",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "2259690601/1000000000000",
+      "19987614320051/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "2259690601/1000000000000",
+      "19987614320051/500000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "1/2",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "3408679269/1000000000000",
+      "7991214875633/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "3408679269/1000000000000",
+      "7991214875633/250000000000"
+    ],
+    "prior_M3_U": "384",
+    "tighter_M3_U": "384",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "1/2",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "39906489/20000000000",
+      "15990180739359/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "39906489/20000000000",
+      "15990180739359/500000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "3/5",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "756913119/250000000000",
+      "26638209628203/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "756913119/250000000000",
+      "26638209628203/1000000000000"
+    ],
+    "prior_M3_U": "384",
+    "tighter_M3_U": "384",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "3/5",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "221535547/125000000000",
+      "26650851975479/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "221535547/125000000000",
+      "26650851975479/1000000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "3/4",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "1285861663/500000000000",
+      "10655994835533/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "1285861663/500000000000",
+      "10655994835533/500000000000"
+    ],
+    "prior_M3_U": "384",
+    "tighter_M3_U": "384",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "3/4",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "75269951/50000000000",
+      "5330386943367/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "75269951/50000000000",
+      "5330386943367/250000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "1",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "1445852953/1000000000000",
+      "7994616705701/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "1445852953/1000000000000",
+      "7994616705701/500000000000"
+    ],
+    "prior_M3_U": "384",
+    "tighter_M3_U": "384",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "1",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "211588237/250000000000",
+      "7997041790273/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "211588237/250000000000",
+      "7997041790273/500000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "2",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "904941471101/125000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "904941471101/125000000000"
+    ],
+    "prior_M3_U": "384",
+    "tighter_M3_U": "384",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "2",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "157998298773/62500000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "157998298773/62500000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "4",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "232625570839/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "232625570839/250000000000"
+    ],
+    "prior_M3_U": "384",
+    "tighter_M3_U": "384",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "4",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "65390345057/125000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "65390345057/125000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "6",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "19662938931/62500000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "19662938931/62500000000"
+    ],
+    "prior_M3_U": "384",
+    "tighter_M3_U": "384",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "6",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "5473844141/25000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "5473844141/25000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "7",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "260719743/1000000000000",
+      "53859374751/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "260719743/1000000000000",
+      "53859374751/250000000000"
+    ],
+    "prior_M3_U": "384",
+    "tighter_M3_U": "384",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "7",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "27756863/500000000000",
+      "156782658979/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "27756863/500000000000",
+      "156782658979/1000000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "8",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "460926643/500000000000",
+      "9853716953/62500000000"
+    ],
+    "recomputed_rounded_chi": [
+      "460926643/500000000000",
+      "9853716953/62500000000"
+    ],
+    "prior_M3_U": "384",
+    "tighter_M3_U": "384",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "8",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "427434543/500000000000",
+      "59776966883/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "427434543/500000000000",
+      "59776966883/500000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "12",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "3457518617/1000000000000",
+      "33500132493/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "3457518617/1000000000000",
+      "33500132493/500000000000"
+    ],
+    "prior_M3_U": "384",
+    "tighter_M3_U": "384",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "12",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "3581476299/1000000000000",
+      "55886436639/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "3581476299/1000000000000",
+      "55886436639/1000000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "16",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "985646763/200000000000",
+      "7768808293/200000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "985646763/200000000000",
+      "7768808293/200000000000"
+    ],
+    "prior_M3_U": "384",
+    "tighter_M3_U": "384",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "16",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "2414260767/500000000000",
+      "34122231177/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "2414260767/500000000000",
+      "34122231177/1000000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "24",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "211496461/40000000000",
+      "9847626089/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "211496461/40000000000",
+      "9847626089/500000000000"
+    ],
+    "prior_M3_U": "384",
+    "tighter_M3_U": "384",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 2,
+    "T": "24",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "5120634849/1000000000000",
+      "722059283/40000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "5120634849/1000000000000",
+      "722059283/40000000000"
+    ],
+    "prior_M3_U": "164",
+    "tighter_M3_U": "10181540550353/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "1/40",
+    "mode": "Q",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "66358947000401/1000000000000",
+      "31999612701217/50000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "33179473500197/500000000000",
+      "31999612701217/50000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "1/40",
+    "mode": "stripe",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "271254033/1000000000000",
+      "3141873165113/62500000000"
+    ],
+    "recomputed_rounded_chi": [
+      "271254033/1000000000000",
+      "25134985320907/500000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "1/20",
+    "mode": "Q",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "11726288649137/250000000000",
+      "79996192421961/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "5863144324567/125000000000",
+      "79996192421961/250000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "1/20",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "33416127/62500000000",
+      "1554139989649/62500000000"
+    ],
+    "recomputed_rounded_chi": [
+      "33416127/62500000000",
+      "1554139989649/62500000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "9/100",
+    "mode": "Q",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "21905320801469/1000000000000",
+      "17777420041689/100000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "21905320801461/1000000000000",
+      "17777420041689/100000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "9/100",
+    "mode": "stripe",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "15724563/125000000000",
+      "133346562819/8000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "15724563/125000000000",
+      "16668320352377/1000000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "1/10",
+    "mode": "Q",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "2017790956663/100000000000",
+      "79993324297063/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "20177909566629/1000000000000",
+      "79993324297063/500000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "1/10",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "236267359/500000000000",
+      "265163128331/20000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "236267359/500000000000",
+      "265163128331/20000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "11/100",
+    "mode": "Q",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "1886041730143/125000000000",
+      "72725964202707/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "15088333841137/1000000000000",
+      "72725964202707/500000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "11/100",
+    "mode": "stripe",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "1439797/15625000000",
+      "14347238624739/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "1439797/15625000000",
+      "2869447724949/200000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "3/25",
+    "mode": "Q",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "12312417576827/1000000000000",
+      "33332784906789/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "6156208788411/500000000000",
+      "33332784906789/250000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "3/25",
+    "mode": "stripe",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "3864113/50000000000",
+      "13481661623147/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "3864113/50000000000",
+      "3370415405787/250000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "3/20",
+    "mode": "Q",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "2929804649119/500000000000",
+      "106665517231129/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "1464902324559/250000000000",
+      "106665517231129/1000000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "3/20",
+    "mode": "stripe",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "2533001/62500000000",
+      "11593252883131/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "2533001/62500000000",
+      "181144576299/15625000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "79/500",
+    "mode": "Q",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "4537430421033/1000000000000",
+      "101264894972783/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "4537430421031/1000000000000",
+      "101264894972783/1000000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "79/500",
+    "mode": "stripe",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "16356509/500000000000",
+      "11214686750913/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "16356509/500000000000",
+      "5607343375457/500000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "159/1000",
+    "mode": "Q",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "4382972384039/1000000000000",
+      "100628029033569/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "1095743096009/250000000000",
+      "100628029033569/1000000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "159/1000",
+    "mode": "stripe",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "31794943/1000000000000",
+      "2792540289307/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "31794943/1000000000000",
+      "11170161157233/1000000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "4/25",
+    "mode": "Q",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "211545055143/50000000000",
+      "24999780968039/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "528862637857/125000000000",
+      "24999780968039/250000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "4/25",
+    "mode": "stripe",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "6177987/200000000000",
+      "2781554501911/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "6177987/200000000000",
+      "222524360153/20000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "17/100",
+    "mode": "Q",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "715851497421/250000000000",
+      "47058503535007/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "2863405989683/1000000000000",
+      "47058503535007/500000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "17/100",
+    "mode": "stripe",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "563963/25000000000",
+      "5356133447063/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "563963/25000000000",
+      "10712266894129/1000000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "9/50",
+    "mode": "Q",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "1742321851899/1000000000000",
+      "17777689595567/200000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "217790231487/125000000000",
+      "17777689595567/200000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "9/50",
+    "mode": "stripe",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "3883443/250000000000",
+      "1293067808967/125000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "3883443/250000000000",
+      "5172271235869/500000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "1/5",
+    "mode": "Q",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "95600432767/250000000000",
+      "39994670346707/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "382401731067/1000000000000",
+      "39994670346707/500000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "1/5",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "19396811/50000000000",
+      "756472956261/100000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "19396811/50000000000",
+      "756472956261/100000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "11/50",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "895441/1000000000000",
+      "72727258425649/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "895441/1000000000000",
+      "72727258425649/1000000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "11/50",
+    "mode": "stripe",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "250723/500000000000",
+      "9221149893717/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "250723/500000000000",
+      "9221149893721/1000000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "6/25",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "66666666666667/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "66666666666667/1000000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "6/25",
+    "mode": "stripe",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "0",
+      "4403652331739/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "220182616587/25000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "243/1000",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "65843621399177/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "65843621399177/1000000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "243/1000",
+    "mode": "stripe",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "0",
+      "2187884619261/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "4375769238523/500000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "61/250",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "16393442622951/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "16393442622951/250000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "61/250",
+    "mode": "stripe",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "0",
+      "1091659984691/125000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "8733279877529/1000000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "1/4",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "64"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "64"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "1/4",
+    "mode": "stripe",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "0",
+      "8627056925519/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "107838211569/12500000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "13/50",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "30769230769231/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "30769230769231/500000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "13/50",
+    "mode": "stripe",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "0",
+      "8461876019157/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "4230938009579/500000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "7/25",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "28571428571429/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "28571428571429/500000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "7/25",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "65362451779/8000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "65362451779/8000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "3/10",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "564730937/1000000000000",
+      "5332495828019/100000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "564730937/1000000000000",
+      "5332495828019/100000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "3/10",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "12649973/40000000000",
+      "2894359020883/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "12649973/40000000000",
+      "2894359020883/500000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "7/20",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "22857142857143/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "22857142857143/500000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "7/20",
+    "mode": "stripe",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "0",
+      "3710557726801/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "7421115453603/1000000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "2/5",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "115566753/250000000000",
+      "3999341596613/100000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "115566753/250000000000",
+      "3999341596613/100000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "2/5",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "129434763/500000000000",
+      "1255252248459/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "129434763/500000000000",
+      "1255252248459/250000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "21/50",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "38095238095239/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "38095238095239/1000000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "21/50",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "69435365193/10000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "69435365193/10000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "11/25",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "36363636363637/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "36363636363637/1000000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "11/25",
+    "mode": "stripe",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "0",
+      "3420059194131/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "855014798533/125000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "9/20",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "8888888888889/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "8888888888889/250000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "9/20",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "1698178596429/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "1698178596429/250000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "23/50",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "34782608695653/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "34782608695653/1000000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "23/50",
+    "mode": "stripe",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "0",
+      "6747937040931/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "6747937040933/1000000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "12/25",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "16666666666667/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "16666666666667/500000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "12/25",
+    "mode": "stripe",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "0",
+      "6665463429333/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "3332731714667/500000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "1/2",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "377051611/1000000000000",
+      "3999355075881/125000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "377051611/1000000000000",
+      "3999355075881/125000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "1/2",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "105574451/500000000000",
+      "91944147061/20000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "105574451/500000000000",
+      "91944147061/20000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "11/20",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "2909090909091/100000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "2909090909091/100000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "11/20",
+    "mode": "stripe",
+    "rounded_S_static_looser": true,
+    "prior_chi": [
+      "0",
+      "3145357309503/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "49146207961/7812500000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "3/5",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "311377589/1000000000000",
+      "26662568230881/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "311377589/1000000000000",
+      "26662568230881/1000000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "3/5",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "174371449/1000000000000",
+      "1092650015483/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "174371449/1000000000000",
+      "1092650015483/250000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "3/4",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "237183341/1000000000000",
+      "10665187827983/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "237183341/1000000000000",
+      "10665187827983/500000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "3/4",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "132822671/1000000000000",
+      "397977637573/100000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "132822671/1000000000000",
+      "397977637573/100000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "1",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "30733173/250000000000",
+      "7999271326389/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "30733173/250000000000",
+      "7999271326389/500000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "1",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "68842307/1000000000000",
+      "1694728099629/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "68842307/1000000000000",
+      "1694728099629/500000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "2",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "8"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "8"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "2",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "62758028929/31250000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "62758028929/31250000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "4",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "353415867969/125000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "353415867969/125000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "4",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "235561080701/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "235561080701/250000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "5",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "16/5"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "16/5"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "5",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "2594354206037/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "2594354206037/1000000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "6",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "815514632619/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "815514632619/1000000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "6",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "47368275101/125000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "47368275101/125000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "7",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "129137104187/250000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "129137104187/250000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "7",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "265213049509/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "265213049509/1000000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "8",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "35388187143/100000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "35388187143/100000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "8",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "12391303383/62500000000"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "12391303383/62500000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "10",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "8/5"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "8/5"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "10",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "0",
+      "8/5"
+    ],
+    "recomputed_rounded_chi": [
+      "0",
+      "8/5"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "12",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "577416317/1000000000000",
+      "3884089991/31250000000"
+    ],
+    "recomputed_rounded_chi": [
+      "577416317/1000000000000",
+      "3884089991/31250000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "12",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "13772269/50000000000",
+      "42677367237/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "13772269/50000000000",
+      "42677367237/500000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "16",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "123741807/62500000000",
+      "64803339311/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "123741807/62500000000",
+      "64803339311/1000000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "16",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "808738943/500000000000",
+      "49459472217/1000000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "808738943/500000000000",
+      "49459472217/1000000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "24",
+    "mode": "Q",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "3376694437/1000000000000",
+      "14242590563/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "3376694437/1000000000000",
+      "14242590563/500000000000"
+    ],
+    "prior_M3_U": "672",
+    "tighter_M3_U": "672",
+    "tighter_norm_only": false
+  },
+  {
+    "d": 2,
+    "V": 4,
+    "T": "24",
+    "mode": "stripe",
+    "rounded_S_static_looser": false,
+    "prior_chi": [
+      "3008613473/1000000000000",
+      "11900569931/500000000000"
+    ],
+    "recomputed_rounded_chi": [
+      "3008613473/1000000000000",
+      "11900569931/500000000000"
+    ],
+    "prior_M3_U": "300",
+    "tighter_M3_U": "18631030293137/62500000000",
+    "tighter_norm_only": true
+  }
+]
