@@ -1,0 +1,13 @@
+{
+  "scope": "Independent full PASS corrected domain and exact full oscillator collective response",
+  "author": "2742465c35dc00fcac5b05f0f12482bf85bbcbdb",
+  "superseded": "155d2ab9dc5a6c76456e2b1019cb3246d39d2063",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "8f1b3da958e0df590289b0a9d7ad2f36284ce9ba",
+    "alternate-matrix.js": "8b9977ee5f79ba2109ffb1fe235f00f09177b1c4",
+    "alternate-matrix-rows.json": "c0a96a01f66577855696af31c6b3acc942fefc0c",
+    "alternate-intervals.js": "d85605201b779274064915b6d4453560e6680290",
+    "alternate-intervals-rows.json": "a46f24fc9b23d443d19d07c5c6b711c38682047a",
+    "fresh-source.json": "373d8083bd2cc81ff39f804b49e986ea8726e45f"
+  }
+}

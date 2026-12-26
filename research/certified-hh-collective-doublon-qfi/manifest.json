@@ -1,0 +1,36 @@
+{
+  "status": "author exact pending independent peer",
+  "scope": "actual 11 HH TDL compatible finite-volume sequence and actual AP32, full oscillator D collective QFI/WY/energy-weighted spectral cutoff",
+  "files": {
+    "tdl-input.json": "20c8fb4df62b04943cd0a6dee5df8fd02f06e20f",
+    "finite-input.json": "a4e25c90a680aebf8e4fcfba0da8eba0a7fcfae4",
+    "prior-thermal.json": "6d95a07f636c8097b9670f96a917bc805a5b1e55",
+    "README.md": "6834956f072740d6751e1fe9c41f3de5fef162d1",
+    "commutators.js": "b0ac3a46b85a8d69f979d486cbebd67ea2cd3b42",
+    "commutator-rows.json": "6dc2d45ef68279edf770233933a43444e93bf1a3",
+    "intervals.js": "a0f6d4d9d4a5b7fd25750d140e3bae8297787e13",
+    "rows.json": "5d22e74d5643db95a34c32b30cbb92d7658aef8a",
+    "source-readback.json": "efa2f156958813bff2461d9f93fd3c5010cf7832"
+  },
+  "counts": {
+    "rows": 302,
+    "positive": 237,
+    "QFIstrict": 237,
+    "WYstrict": 237,
+    "depthNonwin": 302,
+    "QFIContrasts": 0,
+    "WYContrasts": 18,
+    "oldWYContrasts": 8,
+    "oldQFIContrasts": 0,
+    "comparisons": 3871
+  },
+  "prior": [
+    "0379fe047c8994d2996e00ae3b30ebcc96d79295",
+    "4d6d1d27fe5379d365b0ffd83434fe28632538fd",
+    "a28d43fbea47455c3ce2211820597ee1687c7d91",
+    "3053aff9bbcf16a8f7da0624127cb45d73f2e6ae",
+    "ac3c54ab2584985c4b9f1d640e46a5da780b0b80"
+  ],
+  "supersedes": "155d2ab9dc5a6c76456e2b1019cb3246d39d2063",
+  "note": "Domain wording limited to required P²; no arithmetic or proof scope changes."
+}

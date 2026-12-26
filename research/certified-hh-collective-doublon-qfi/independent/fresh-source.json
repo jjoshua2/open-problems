@@ -1,0 +1,296 @@
+[
+  {
+    "path": "tdl/HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "3dd6eb4774895bd29df0fd5bf330c3fde195405c",
+    "match": true,
+    "params": {
+      "n": 1,
+      "U": 0.2,
+      "w": 0.25,
+      "g": 0.1
+    }
+  },
+  {
+    "path": "tdl/HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1.json",
+    "ref": "main",
+    "sha": "3dd6eb4774895bd29df0fd5bf330c3fde195405c",
+    "match": true,
+    "params": {
+      "n": 1,
+      "U": 0.2,
+      "w": 0.25,
+      "g": 0.1
+    }
+  },
+  {
+    "path": "tdl/HubbardHolstein/chain_inf_e1_U1_w0.25_g0.1.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "1edec22e864d219845fe7466b662f0839c090f5e",
+    "match": true,
+    "params": {
+      "n": 1,
+      "U": 1,
+      "w": 0.25,
+      "g": 0.1
+    }
+  },
+  {
+    "path": "tdl/HubbardHolstein/chain_inf_e1_U2_w0.25_g0.1.json",
+    "ref": "main",
+    "sha": "4528b024d58a487f591e3c508972028e9506c1b3",
+    "match": true,
+    "params": {
+      "n": 1,
+      "U": 2,
+      "w": 0.25,
+      "g": 0.1
+    }
+  },
+  {
+    "path": "tdl/HubbardHolstein/chain_inf_e1_U3_w0.25_g0.1.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "161ad57010ebadf77a67ef42d3af527995928152",
+    "match": true,
+    "params": {
+      "n": 1,
+      "U": 3,
+      "w": 0.25,
+      "g": 0.1
+    }
+  },
+  {
+    "path": "tdl/HubbardHolstein/chain_inf_e1_U1_w0.25_g0.1.json",
+    "ref": "main",
+    "sha": "1edec22e864d219845fe7466b662f0839c090f5e",
+    "match": true,
+    "params": {
+      "n": 1,
+      "U": 1,
+      "w": 0.25,
+      "g": 0.1
+    }
+  },
+  {
+    "path": "tdl/HubbardHolstein/chain_inf_e1_U4_w0.25_g0.1.json",
+    "ref": "main",
+    "sha": "29c6972c779ddd63eb8bf1ce1fc9fffad20a7f06",
+    "match": true,
+    "params": {
+      "n": 1,
+      "U": 4,
+      "w": 0.25,
+      "g": 0.1
+    }
+  },
+  {
+    "path": "tdl/HubbardHolstein/chain_inf_e1_U5_w0.25_g0.1.json",
+    "ref": "main",
+    "sha": "7c9a0e2119927f53e8c04d71551181fcbf435854",
+    "match": true,
+    "params": {
+      "n": 1,
+      "U": 5,
+      "w": 0.25,
+      "g": 0.1
+    }
+  },
+  {
+    "path": "tdl/HubbardHolstein/chain_inf_e1_U2_w0.25_g0.1.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "4528b024d58a487f591e3c508972028e9506c1b3",
+    "match": true,
+    "params": {
+      "n": 1,
+      "U": 2,
+      "w": 0.25,
+      "g": 0.1
+    }
+  },
+  {
+    "path": "tdl/HubbardHolstein/chain_inf_e1_U3_w0.25_g0.1.json",
+    "ref": "main",
+    "sha": "161ad57010ebadf77a67ef42d3af527995928152",
+    "match": true,
+    "params": {
+      "n": 1,
+      "U": 3,
+      "w": 0.25,
+      "g": 0.1
+    }
+  },
+  {
+    "path": "tdl/HubbardHolstein/chain_inf_e1_U5_w0.25_g0.1.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "7c9a0e2119927f53e8c04d71551181fcbf435854",
+    "match": true,
+    "params": {
+      "n": 1,
+      "U": 5,
+      "w": 0.25,
+      "g": 0.1
+    }
+  },
+  {
+    "path": "tdl/HubbardHolstein/chain_inf_e1_U4_w0.25_g0.1.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "29c6972c779ddd63eb8bf1ce1fc9fffad20a7f06",
+    "match": true,
+    "params": {
+      "n": 1,
+      "U": 4,
+      "w": 0.25,
+      "g": 0.1
+    }
+  },
+  {
+    "path": "tdl/HubbardHolstein/chain_inf_e1_U9_w0.25_g0.1.json",
+    "ref": "main",
+    "sha": "caa69fe34b42d64d5cf539146df50a3032b7f9f2",
+    "match": true,
+    "params": {
+      "n": 1,
+      "U": 9,
+      "w": 0.25,
+      "g": 0.1
+    }
+  },
+  {
+    "path": "tdl/HubbardHolstein/chain_inf_e1_U8_w0.25_g0.1.json",
+    "ref": "main",
+    "sha": "fa10ab4b66b77ff10f2ce7cf1f1bc7ab778a8c9a",
+    "match": true,
+    "params": {
+      "n": 1,
+      "U": 8,
+      "w": 0.25,
+      "g": 0.1
+    }
+  },
+  {
+    "path": "tdl/HubbardHolstein/chain_inf_e1_U6_w0.25_g0.1.json",
+    "ref": "main",
+    "sha": "058de1cba6f8053563c0601098bda81661223238",
+    "match": true,
+    "params": {
+      "n": 1,
+      "U": 6,
+      "w": 0.25,
+      "g": 0.1
+    }
+  },
+  {
+    "path": "tdl/HubbardHolstein/chain_inf_e1_U7_w0.25_g0.1.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "994320142304c06f5a964ce248a98c256e0630b1",
+    "match": true,
+    "params": {
+      "n": 1,
+      "U": 7,
+      "w": 0.25,
+      "g": 0.1
+    }
+  },
+  {
+    "path": "tdl/HubbardHolstein/chain_inf_e1_U6_w0.25_g0.1.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "058de1cba6f8053563c0601098bda81661223238",
+    "match": true,
+    "params": {
+      "n": 1,
+      "U": 6,
+      "w": 0.25,
+      "g": 0.1
+    }
+  },
+  {
+    "path": "tdl/HubbardHolstein/chain_inf_e1_U7_w0.25_g0.1.json",
+    "ref": "main",
+    "sha": "994320142304c06f5a964ce248a98c256e0630b1",
+    "match": true,
+    "params": {
+      "n": 1,
+      "U": 7,
+      "w": 0.25,
+      "g": 0.1
+    }
+  },
+  {
+    "path": "tdl/HubbardHolstein/chain_inf_e1_U9_w0.25_g0.1.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "caa69fe34b42d64d5cf539146df50a3032b7f9f2",
+    "match": true,
+    "params": {
+      "n": 1,
+      "U": 9,
+      "w": 0.25,
+      "g": 0.1
+    }
+  },
+  {
+    "path": "tdl/HubbardHolstein/chain_inf_e1_U10_w0.25_g0.1.json",
+    "ref": "main",
+    "sha": "50e964788318ca50a5eb443e4607841b457c525b",
+    "match": true,
+    "params": {
+      "n": 1,
+      "U": 10,
+      "w": 0.25,
+      "g": 0.1
+    }
+  },
+  {
+    "path": "tdl/HubbardHolstein/chain_inf_e1_U8_w0.25_g0.1.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "fa10ab4b66b77ff10f2ce7cf1f1bc7ab778a8c9a",
+    "match": true,
+    "params": {
+      "n": 1,
+      "U": 8,
+      "w": 0.25,
+      "g": 0.1
+    }
+  },
+  {
+    "path": "tdl/HubbardHolstein/chain_inf_e1_U10_w0.25_g0.1.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "50e964788318ca50a5eb443e4607841b457c525b",
+    "match": true,
+    "params": {
+      "n": 1,
+      "U": 10,
+      "w": 0.25,
+      "g": 0.1
+    }
+  },
+  {
+    "path": "data/HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.353553.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "f4969297cf9fc5524e0f0d0e4294e9bb8e71930e",
+    "match": true,
+    "params": {
+      "t": 1,
+      "U": 0.025,
+      "w": 0.5,
+      "g": 0.353553390593,
+      "spinless": false,
+      "N_up": 16,
+      "N_dn": 16
+    }
+  },
+  {
+    "path": "data/HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.353553.json",
+    "ref": "main",
+    "sha": "f4969297cf9fc5524e0f0d0e4294e9bb8e71930e",
+    "match": true,
+    "params": {
+      "t": 1,
+      "U": 0.025,
+      "w": 0.5,
+      "g": 0.353553390593,
+      "spinless": false,
+      "N_up": 16,
+      "N_dn": 16
+    }
+  }
+]

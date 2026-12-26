@@ -1,0 +1,11 @@
+{
+  "rows": 302,
+  "positive": 237,
+  "finiteBandChecks": 2,
+  "comparisons": 3871,
+  "QFIContrasts": 0,
+  "WYContrasts": 18,
+  "oldQFIContrasts": 0,
+  "oldWYContrasts": 8,
+  "nonwins": 65
+}
