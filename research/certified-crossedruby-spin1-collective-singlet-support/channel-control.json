@@ -1,0 +1,25 @@
+{
+  "G": [
+    [
+      9,
+      3,
+      3
+    ],
+    [
+      3,
+      9,
+      3
+    ],
+    [
+      3,
+      3,
+      9
+    ]
+  ],
+  "norms": [
+    12,
+    120
+  ],
+  "energy": -4,
+  "allPositiveTiltObstruction": true
+}

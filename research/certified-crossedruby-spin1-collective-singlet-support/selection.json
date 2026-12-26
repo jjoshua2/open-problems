@@ -1,0 +1,10 @@
+{
+  "target": "Heisenberg/crossedruby_inf_S1",
+  "source": "4b4cfb33df5f4ef9412ed21ffb994160689e5162",
+  "upper": "-11641813/7812500",
+  "lower": "-32251/20000",
+  "prior": "inter-ring exchange bound only; tetra multiplet and depth already certified; no registered bond spin0 channel lower located",
+  "observable": "average spin1 bond singlet probability per physical bond, then ring and interface channel separately; tetra sum SWAP≥−2 comparator; paired triangle/pair patch tilt screen",
+  "geometry": "literal triangular ring centers and K4 tetra cover, same U compatible 8×6 repeated tile; no phase or bond entanglement claim",
+  "controls": "single-tetra, shared-site pair and triangle swap-only screens, positive tilt, retain nonwins"
+}

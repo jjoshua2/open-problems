@@ -1,0 +1,17 @@
+{
+  "author": "729d2bbb19659200799d9d1d7723a81c3bb29dde",
+  "status": "independent PASS",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "62183e9b72d3a5ada6300ed89cffe058987ad444",
+    "alternate-triangle.js": "f0b349f36a2f1fe1444ecd54068ff9c3c91163c7",
+    "alternate-geometry.js": "c11cd794090823303878024488b0e69f0621ac63",
+    "alternate-tetra.js": "fabe45ad584fef606a7a4a49e3ee18527bd98fc3",
+    "alternate-results.json": "d38a7a409be3614b6b21135da30d4c60bb33b9f0",
+    "sources.json": "e0410d42d15f3a4780b2ebb4ea6e8bd7c8f37db2"
+  },
+  "triDim": 3139,
+  "blocks": 6,
+  "minDD": 75604359,
+  "thermalRows": 15,
+  "scope": "finite affine and compatible limiting spectral support, no phase or per-bond claim"
+}

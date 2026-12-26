@@ -1,0 +1,62 @@
+[
+  {
+    "X": 4,
+    "Y": 4,
+    "N": 96,
+    "tetra": 48,
+    "tri": 32,
+    "ring": 96,
+    "interface": 192,
+    "tiles": null
+  },
+  {
+    "X": 6,
+    "Y": 8,
+    "N": 288,
+    "tetra": 144,
+    "tri": 96,
+    "ring": 288,
+    "interface": 576,
+    "tiles": null
+  },
+  {
+    "X": 10,
+    "Y": 6,
+    "N": 360,
+    "tetra": 180,
+    "tri": 120,
+    "ring": 360,
+    "interface": 720,
+    "tiles": null
+  },
+  {
+    "X": 16,
+    "Y": 12,
+    "N": 1152,
+    "tetra": 576,
+    "tri": 384,
+    "ring": 1152,
+    "interface": 2304,
+    "tiles": {
+      "count": 4,
+      "site": 288,
+      "internal": 808,
+      "cross": 112
+    }
+  },
+  {
+    "X": 24,
+    "Y": 18,
+    "N": 2592,
+    "tetra": 1296,
+    "tri": 864,
+    "ring": 2592,
+    "interface": 5184,
+    "tiles": {
+      "count": 9,
+      "site": 288,
+      "internal": 808,
+      "cross": 112
+    }
+  }
+]

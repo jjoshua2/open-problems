@@ -1,0 +1,77 @@
+{
+  "n": 3139,
+  "orbits": 288,
+  "complete": 3139,
+  "lambda": 4,
+  "num": 81,
+  "den": 10,
+  "mode": "c",
+  "results": [
+    {
+      "parity": 1,
+      "type": "A",
+      "d": 288,
+      "minimumPivot": 680.9950115576686,
+      "maxRow": 115358284324,
+      "maxB": 6876,
+      "scale": 4096,
+      "minDD": -18467248,
+      "pass": false
+    },
+    {
+      "parity": 1,
+      "type": "B",
+      "d": 238,
+      "minimumPivot": 1091.9,
+      "maxRow": 115358264359,
+      "maxB": 6876,
+      "scale": 4096,
+      "minDD": -15816589,
+      "pass": false
+    },
+    {
+      "parity": 1,
+      "type": "E",
+      "d": 522,
+      "minimumPivot": 1365.2705726434633,
+      "maxRow": 230718808469,
+      "maxB": 13752,
+      "scale": 4096,
+      "minDD": -45574193,
+      "pass": false
+    },
+    {
+      "parity": -1,
+      "type": "A",
+      "d": 247,
+      "minimumPivot": 1091.9,
+      "maxRow": 113344985669,
+      "maxB": 6756,
+      "scale": 4096,
+      "minDD": -16378154,
+      "pass": false
+    },
+    {
+      "parity": -1,
+      "type": "B",
+      "d": 278,
+      "minimumPivot": 645.3268343592275,
+      "maxRow": 113344997234,
+      "maxB": 6756,
+      "scale": 4096,
+      "minDD": -17976948,
+      "pass": false
+    },
+    {
+      "parity": -1,
+      "type": "E",
+      "d": 522,
+      "minimumPivot": 498.60617396346635,
+      "maxRow": 226692151202,
+      "maxB": 13512,
+      "scale": 4096,
+      "minDD": -46102833,
+      "pass": false
+    }
+  ]
+}

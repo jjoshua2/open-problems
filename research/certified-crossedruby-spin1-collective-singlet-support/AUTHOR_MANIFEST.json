@@ -1,0 +1,33 @@
+{
+  "status": "exact author candidate pending independent audit",
+  "scope": "actual crossed-ruby spin1 interface/all bond singlet ground and finite thermal mean and limiting support",
+  "files": {
+    "selection.json": "43bfc686f30ae65574dd39d1363d864eb664fc00",
+    "prior-entropy.json": "bf022838d23fbe18f394e4c3688f66893616c41f",
+    "official.json": "4b4cfb33df5f4ef9412ed21ffb994160689e5162",
+    "prior-entropy-README.md": "7bbce23d1fecb0939cda0a08a0941ff5da236c3b",
+    "README.md": "6103aab71cb2e743effbb79ec36511e06650be03",
+    "verify-triangle.js": "4e7866b8ee48fc5275706a540c7fea1a29ce33dd",
+    "triangle-results.json": "80c743ad5f83b49c1f491590449bd615d92b945a",
+    "failed-dd.json": "2b7199cb9ff2d8e72971d761b02485e069b7a904",
+    "geometry.js": "f81c2bc493825cd1f007bc9d17fdca33279dbae7",
+    "geometry.json": "e6afaa96a67d54426ea6488a1d65fc9baecbf1db",
+    "tetra.js": "a62cbfe194b2f785eb4150e299b219844868fc02",
+    "tetra-results.json": "3a633a5cd734c6724035cd1639664fc6c103f616",
+    "channel-control.js": "a5f30a176fed3834fdbcf4860cb72bcbb0e06aee",
+    "channel-control.json": "c227567077abf0f29ba083158b87bb88a1b2547c",
+    "screen.js": "d79e25d8367e90d18b31df6a2387844983d8e73b",
+    "screen-small.json": "ae2da3616d8c17e5a0b8cacf9965ba27fe48464e",
+    "screen-triangle.json": "81ad41c695f24fb612160d09150a0bdeac3d49e3",
+    "swap-screen.js": "30118bf025c1002f5e3342172179357816b74cd8",
+    "thermal.js": "4461b8f8a199625bef0b1a2b7b8713a5479194a5",
+    "thermal-results.json": "565472dcd693da79cf92a525d0fa1420245ac58f"
+  },
+  "triDim": 3139,
+  "blocks": 6,
+  "minDD": 75604359,
+  "interfaceGround": "547469/31250000",
+  "thermal": "82469/500000",
+  "classFloor": "-27/20",
+  "allBondClassFloor": "1"
+}
