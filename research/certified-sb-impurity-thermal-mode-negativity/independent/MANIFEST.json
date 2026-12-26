@@ -1,0 +1,12 @@
+{
+  "status": "independent PASS with author scope erratum",
+  "author": "b51e30851746467e64f3851a793087830c826079",
+  "original_author": "234ed1172929d8b47d1d53a29daf1a0c607a265b",
+  "erratum": "d6ff4bf8de18f952d7410e215870a617fb2e6fbb",
+  "files": {
+    "alternate.js": "41ec140fa95602e29ba60c5ab23b54b8dcc0758c",
+    "alternate-rows.json": "29f48bd57c03de17e7852622350885cae0756732",
+    "source-readbacks.json": "5d751201ad231e1a018be7951a376c3fbe6e0cc8",
+    "INDEPENDENT_AUDIT.md": "cacb3b02f8a5bd48e2d477e8ba8cf7f92fc7d351"
+  }
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "path": "data/Impurity/SB-IMP_9.json",
+    "shas": [
+      "dcc75664a28b5f3d1ff70a1b9cc855bd51936f9b",
+      "dcc75664a28b5f3d1ff70a1b9cc855bd51936f9b"
+    ],
+    "expected": [
+      "dcc75664a28b5f3d1ff70a1b9cc855bd51936f9b",
+      "dcc75664a28b5f3d1ff70a1b9cc855bd51936f9b"
+    ],
+    "exactPinLive": true,
+    "storedPrefix": true
+  },
+  {
+    "path": "vendor/varbench/Impurity/HamParams/SB-IMP_9.h5",
+    "shas": [
+      "eb7fc74c2f2517ebec02574e3d6b1d5ad278a437",
+      "eb7fc74c2f2517ebec02574e3d6b1d5ad278a437"
+    ],
+    "expected": [
+      "eb7fc74c2f2517ebec02574e3d6b1d5ad278a437",
+      "eb7fc74c2f2517ebec02574e3d6b1d5ad278a437"
+    ],
+    "exactPinLive": true,
+    "storedPrefix": null
+  },
+  {
+    "path": "data/Impurity/SB-DMFT-MT-HF_9.json",
+    "shas": [
+      "a4f2f6af2ee3578f299d039d82f1dd3875ee4e33",
+      "a4f2f6af2ee3578f299d039d82f1dd3875ee4e33"
+    ],
+    "expected": [
+      "a4f2f6af2ee3578f299d039d82f1dd3875ee4e33",
+      "a4f2f6af2ee3578f299d039d82f1dd3875ee4e33"
+    ],
+    "exactPinLive": true,
+    "storedPrefix": true
+  },
+  {
+    "path": "vendor/varbench/Impurity/HamParams/SB-DMFT-MT-HF_9.h5",
+    "shas": [
+      "c7e2de212ea6c45cf56ed47350037bd411453982",
+      "c7e2de212ea6c45cf56ed47350037bd411453982"
+    ],
+    "expected": [
+      "c7e2de212ea6c45cf56ed47350037bd411453982",
+      "c7e2de212ea6c45cf56ed47350037bd411453982"
+    ],
+    "exactPinLive": true,
+    "storedPrefix": null
+  },
+  {
+    "path": "data/Impurity/SB-DMFT-MT-AHF_9.json",
+    "shas": [
+      "13e898f5f2271eac830b5fb100b2805034462882",
+      "13e898f5f2271eac830b5fb100b2805034462882"
+    ],
+    "expected": [
+      "13e898f5f2271eac830b5fb100b2805034462882",
+      "13e898f5f2271eac830b5fb100b2805034462882"
+    ],
+    "exactPinLive": true,
+    "storedPrefix": true
+  },
+  {
+    "path": "vendor/varbench/Impurity/HamParams/SB-DMFT-MT-AHF_9.h5",
+    "shas": [
+      "5872399b3d63cd8bcf329699cf305317edde346b",
+      "5872399b3d63cd8bcf329699cf305317edde346b"
+    ],
+    "expected": [
+      "5872399b3d63cd8bcf329699cf305317edde346b",
+      "5872399b3d63cd8bcf329699cf305317edde346b"
+    ],
+    "exactPinLive": true,
+    "storedPrefix": null
+  },
+  {
+    "path": "data/Impurity/SB-DMFT-MI-HF_10.json",
+    "shas": [
+      "4606311d4a84c978d6b4f357f44afc3da46e48e2",
+      "4606311d4a84c978d6b4f357f44afc3da46e48e2"
+    ],
+    "expected": [
+      "4606311d4a84c978d6b4f357f44afc3da46e48e2",
+      "4606311d4a84c978d6b4f357f44afc3da46e48e2"
+    ],
+    "exactPinLive": true,
+    "storedPrefix": true
+  },
+  {
+    "path": "vendor/varbench/Impurity/HamParams/SB-DMFT-MI_9.h5",
+    "shas": [
+      "faf312225c778ba1fa077f9274d56aaa9f3dd2b2",
+      "faf312225c778ba1fa077f9274d56aaa9f3dd2b2"
+    ],
+    "expected": [
+      "faf312225c778ba1fa077f9274d56aaa9f3dd2b2",
+      "faf312225c778ba1fa077f9274d56aaa9f3dd2b2"
+    ],
+    "exactPinLive": true,
+    "storedPrefix": null
+  }
+]

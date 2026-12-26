@@ -1,0 +1,7 @@
+# Independently verified finite SB impurity thermal ordinary mode negativity
+
+PASS on exact corrected author manifest `b51e30851746467e64f3851a793087830c826079`, with [conditioning erratum](ERRATUM.md), independently verified by United Atom manifest `73b4cbe717868e8edfa7e43f7956e662ad93a72f`. [Corrected author proof](AUTHOR_README.md), [independent audit](independent/INDEPENDENT_AUDIT.md), [exact76 rows](rows.json), [684 named comparisons](contrasts.json). Historical original author manifest/readme retained under original/.
+
+Ordinary impurity-first Fock tensor negativity only, fixed global species; no fermionic partial time reversal, operational entanglement under local charge/species SSR, Kondo screening, continuous thermal monotonicity or phase. Positive at76 named finite model/T combinations,69 strict lower improvements,40 strict upper improvements,239 disjoint named-T decreases (137 new). Odd-odd cap for single-occupation conditioning is probability-weighted; normalized conditional bound min(1/2,N_both/p_single) for p_single>0, undefined at zero, no normalized conditional lower. Full source hashes and exact canonical roots/pressure and negative controls preserved. No energy ledger update or nominal record.
+
+Original exact `node verify.js` and independent `node independent/alternate.js` replay documented in the audit. Historical author README includes original candidate status; independent PASS and erratum now govern registered scope.

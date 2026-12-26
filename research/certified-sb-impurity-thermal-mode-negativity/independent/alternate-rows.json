@@ -1,0 +1,6092 @@
+{
+  "nroot": 1066,
+  "rows": [
+    {
+      "name": "SB-IMP_9",
+      "T": ".01",
+      "Nlower": "584757387732",
+      "Nupper": "1500000000000",
+      "Nprior": "471369504281",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-IMP_9",
+      "T": ".025",
+      "Nlower": "574310188048",
+      "Nupper": "1500000000000",
+      "Nprior": "466145904804",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-IMP_9",
+      "T": ".05",
+      "Nlower": "556875219725",
+      "Nupper": "1500000000000",
+      "Nprior": "457430018094",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-IMP_9",
+      "T": ".1",
+      "Nlower": "518973256874",
+      "Nupper": "1500000000000",
+      "Nprior": "438586002581",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-IMP_9",
+      "T": ".2",
+      "Nlower": "392818751514",
+      "Nupper": "1500000000000",
+      "Nprior": "375982824997",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-IMP_9",
+      "T": ".3",
+      "Nlower": "344295971239",
+      "Nupper": "1500000000000",
+      "Nprior": "258635602088",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-IMP_9",
+      "T": ".5",
+      "Nlower": "287970020762",
+      "Nupper": "1500000000000",
+      "Nprior": "0",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-IMP_9",
+      "T": ".75",
+      "Nlower": "229659545002",
+      "Nupper": "1500000000000",
+      "Nprior": "0",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-IMP_9",
+      "T": "1",
+      "Nlower": "187080102210",
+      "Nupper": "1500000000000",
+      "Nprior": "0",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-IMP_9",
+      "T": "1.5",
+      "Nlower": "133650520432",
+      "Nupper": "946711461785",
+      "Nprior": "0",
+      "Npin": "1360381144581"
+    },
+    {
+      "name": "SB-IMP_9",
+      "T": "2",
+      "Nlower": "102959785135",
+      "Nupper": "648329007170",
+      "Nprior": "0",
+      "Npin": "1034939806861"
+    },
+    {
+      "name": "SB-IMP_9",
+      "T": "3",
+      "Nlower": "70034325813",
+      "Nupper": "394908935890",
+      "Nprior": "0",
+      "Npin": "697424661779"
+    },
+    {
+      "name": "SB-IMP_9",
+      "T": "4",
+      "Nlower": "52907794640",
+      "Nupper": "283239155552",
+      "Nprior": "0",
+      "Npin": "525107093545"
+    },
+    {
+      "name": "SB-IMP_9",
+      "T": "6",
+      "Nlower": "35457383650",
+      "Nupper": "180673465360",
+      "Nprior": "0",
+      "Npin": "351059893386"
+    },
+    {
+      "name": "SB-IMP_9",
+      "T": "8",
+      "Nlower": "26642281170",
+      "Nupper": "132585466098",
+      "Nprior": "0",
+      "Npin": "263557087456"
+    },
+    {
+      "name": "SB-IMP_9",
+      "T": "12",
+      "Nlower": "17785086996",
+      "Nupper": "86506795221",
+      "Nprior": "0",
+      "Npin": "175830143834"
+    },
+    {
+      "name": "SB-IMP_9",
+      "T": "16",
+      "Nlower": "13345018763",
+      "Nupper": "64191818422",
+      "Nprior": "0",
+      "Npin": "131905616115"
+    },
+    {
+      "name": "SB-IMP_9",
+      "T": "32",
+      "Nlower": "6675504648",
+      "Nupper": "31591184108",
+      "Nprior": "0",
+      "Npin": "65968743893"
+    },
+    {
+      "name": "SB-IMP_9",
+      "T": "64",
+      "Nlower": "3338127061",
+      "Nupper": "15672029640",
+      "Nprior": "0",
+      "Npin": "32986365551"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "T": ".01",
+      "Nlower": "370927438653",
+      "Nupper": "1500000000000",
+      "Nprior": "289967607458",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "T": ".025",
+      "Nlower": "360471292036",
+      "Nupper": "1500000000000",
+      "Nprior": "284739534149",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "T": ".05",
+      "Nlower": "343044380938",
+      "Nupper": "1500000000000",
+      "Nprior": "276026078582",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "T": ".1",
+      "Nlower": "308185487195",
+      "Nupper": "1500000000000",
+      "Nprior": "258595910364",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "T": ".2",
+      "Nlower": "236450896136",
+      "Nupper": "1500000000000",
+      "Nprior": "222586329466",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "T": ".3",
+      "Nlower": "178609509976",
+      "Nupper": "1500000000000",
+      "Nprior": "178609509976",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "T": ".5",
+      "Nlower": "100590608972",
+      "Nupper": "1500000000000",
+      "Nprior": "37360821752",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "T": ".75",
+      "Nlower": "94183264938",
+      "Nupper": "1500000000000",
+      "Nprior": "0",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "T": "1",
+      "Nlower": "86371887363",
+      "Nupper": "1500000000000",
+      "Nprior": "0",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "T": "1.5",
+      "Nlower": "71149919327",
+      "Nupper": "1027163814476",
+      "Nprior": "0",
+      "Npin": "1359290270683"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "T": "2",
+      "Nlower": "58920029445",
+      "Nupper": "676558769615",
+      "Nprior": "0",
+      "Npin": "1034087461881"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "T": "3",
+      "Nlower": "42681210040",
+      "Nupper": "401713616377",
+      "Nprior": "0",
+      "Npin": "696838234648"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "T": "4",
+      "Nlower": "33051806167",
+      "Nupper": "285765384727",
+      "Nprior": "0",
+      "Npin": "524662173202"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "T": "6",
+      "Nlower": "22567276345",
+      "Nupper": "181276343408",
+      "Nprior": "0",
+      "Npin": "350760777094"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "T": "8",
+      "Nlower": "17071185631",
+      "Nupper": "132779411079",
+      "Nprior": "0",
+      "Npin": "263332081922"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "T": "12",
+      "Nlower": "11451483508",
+      "Nupper": "86520136349",
+      "Nprior": "0",
+      "Npin": "175679819446"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "T": "16",
+      "Nlower": "8607364800",
+      "Nupper": "64172812587",
+      "Nprior": "0",
+      "Npin": "131792788276"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "T": "32",
+      "Nlower": "4312772094",
+      "Nupper": "31568342857",
+      "Nprior": "0",
+      "Npin": "65912289119"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "T": "64",
+      "Nlower": "2157525995",
+      "Nupper": "15659083812",
+      "Nprior": "0",
+      "Npin": "32958133050"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "T": ".01",
+      "Nlower": "369189882545",
+      "Nupper": "1500000000000",
+      "Nprior": "369189882545",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "T": ".025",
+      "Nlower": "363961725432",
+      "Nupper": "1500000000000",
+      "Nprior": "363961725432",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "T": ".05",
+      "Nlower": "355248129186",
+      "Nupper": "1500000000000",
+      "Nprior": "355248129186",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "T": ".1",
+      "Nlower": "337811136290",
+      "Nupper": "1500000000000",
+      "Nprior": "337811136290",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "T": ".2",
+      "Nlower": "301089101102",
+      "Nupper": "1500000000000",
+      "Nprior": "301089101102",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "T": ".3",
+      "Nlower": "253909888630",
+      "Nupper": "1500000000000",
+      "Nprior": "253909888630",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "T": ".5",
+      "Nlower": "129048621885",
+      "Nupper": "1500000000000",
+      "Nprior": "101796807193",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "T": ".75",
+      "Nlower": "109509707489",
+      "Nupper": "1500000000000",
+      "Nprior": "0",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "T": "1",
+      "Nlower": "94238127547",
+      "Nupper": "1500000000000",
+      "Nprior": "0",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "T": "1.5",
+      "Nlower": "72913857356",
+      "Nupper": "1024738139405",
+      "Nprior": "0",
+      "Npin": "1359269856920"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "T": "2",
+      "Nlower": "58898420743",
+      "Nupper": "676558009763",
+      "Nprior": "0",
+      "Npin": "1034071512246"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "T": "3",
+      "Nlower": "41919951604",
+      "Nupper": "401908383324",
+      "Nprior": "0",
+      "Npin": "696827261317"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "T": "4",
+      "Nlower": "32256839766",
+      "Nupper": "285872995647",
+      "Nprior": "0",
+      "Npin": "524653847852"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "T": "6",
+      "Nlower": "21906195126",
+      "Nupper": "181312861213",
+      "Nprior": "0",
+      "Npin": "350755180070"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "T": "8",
+      "Nlower": "16528550101",
+      "Nupper": "132795037188",
+      "Nprior": "0",
+      "Npin": "263327871659"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "T": "12",
+      "Nlower": "11058312138",
+      "Nupper": "86524322216",
+      "Nprior": "0",
+      "Npin": "175677006609"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "T": "16",
+      "Nlower": "8300418724",
+      "Nupper": "64174197145",
+      "Nprior": "0",
+      "Npin": "131790677067"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "T": "32",
+      "Nlower": "4149938988",
+      "Nupper": "31568148037",
+      "Nprior": "0",
+      "Npin": "65911232751"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "T": "64",
+      "Nlower": "2073679205",
+      "Nupper": "15658871605",
+      "Nprior": "0",
+      "Npin": "32957604771"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "T": ".01",
+      "Nlower": "64884331473",
+      "Nupper": "1500000000000",
+      "Nprior": "64311300701",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "T": ".025",
+      "Nlower": "64884331473",
+      "Nupper": "1500000000000",
+      "Nprior": "64311300701",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "T": ".05",
+      "Nlower": "64884331469",
+      "Nupper": "1500000000000",
+      "Nprior": "64311300699",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "T": ".1",
+      "Nlower": "64882778913",
+      "Nupper": "1500000000000",
+      "Nprior": "64310526238",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "T": ".2",
+      "Nlower": "63828321335",
+      "Nupper": "1500000000000",
+      "Nprior": "63626621927",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "T": ".3",
+      "Nlower": "61439794102",
+      "Nupper": "1500000000000",
+      "Nprior": "56392938914",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "T": ".5",
+      "Nlower": "43165637861",
+      "Nupper": "1500000000000",
+      "Nprior": "0",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "T": ".75",
+      "Nlower": "33381474099",
+      "Nupper": "1500000000000",
+      "Nprior": "0",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "T": "1",
+      "Nlower": "35454351796",
+      "Nupper": "1500000000000",
+      "Nprior": "0",
+      "Npin": "1500000000000"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "T": "1.5",
+      "Nlower": "38449566144",
+      "Nupper": "1073794133743",
+      "Nprior": "0",
+      "Npin": "1360096434720"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "T": "2",
+      "Nlower": "38358992690",
+      "Nupper": "691159183656",
+      "Nprior": "0",
+      "Npin": "1034717346360"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "T": "3",
+      "Nlower": "33718213212",
+      "Nupper": "404426954275",
+      "Nprior": "0",
+      "Npin": "697271602558"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "T": "4",
+      "Nlower": "28456964588",
+      "Nupper": "286631330760",
+      "Nprior": "0",
+      "Npin": "524990967204"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "T": "6",
+      "Nlower": "20827105623",
+      "Nupper": "181507702723",
+      "Nprior": "0",
+      "Npin": "350981822194"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "T": "8",
+      "Nlower": "16173427592",
+      "Nupper": "132899360247",
+      "Nprior": "0",
+      "Npin": "263498359519"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "T": "12",
+      "Nlower": "11063049383",
+      "Nupper": "86583048489",
+      "Nprior": "0",
+      "Npin": "175790908118"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "T": "16",
+      "Nlower": "8374239215",
+      "Nupper": "64216685849",
+      "Nprior": "0",
+      "Npin": "131876167247"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "T": "32",
+      "Nlower": "4225606210",
+      "Nupper": "31588824757",
+      "Nprior": "0",
+      "Npin": "65954008789"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "T": "64",
+      "Nlower": "2117934007",
+      "Nupper": "15669095205",
+      "Nprior": "0",
+      "Npin": "32978996664"
+    }
+  ],
+  "pairs": [
+    {
+      "name": "SB-IMP_9",
+      "low": ".01",
+      "high": ".025",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-915242612268"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".01",
+      "high": ".05",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-915242612268"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".01",
+      "high": ".1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-915242612268"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".01",
+      "high": ".2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-915242612268"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".01",
+      "high": ".3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-915242612268"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".01",
+      "high": ".5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-915242612268"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".01",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-915242612268"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".01",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-915242612268"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".01",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-361954074053"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".01",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-63571619438"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".01",
+      "high": "3",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "189848451842"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".01",
+      "high": "4",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "301518232180"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".01",
+      "high": "6",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "404083922372"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".01",
+      "high": "8",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "452171921634"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".01",
+      "high": "12",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "498250592511"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".01",
+      "high": "16",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "520565569310"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".01",
+      "high": "32",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "553166203624"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".01",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "569085358092"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".025",
+      "high": ".05",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-925689811952"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".025",
+      "high": ".1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-925689811952"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".025",
+      "high": ".2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-925689811952"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".025",
+      "high": ".3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-925689811952"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".025",
+      "high": ".5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-925689811952"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".025",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-925689811952"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".025",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-925689811952"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".025",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-372401273737"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".025",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-74018819122"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".025",
+      "high": "3",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "179401252158"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".025",
+      "high": "4",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "291071032496"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".025",
+      "high": "6",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "393636722688"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".025",
+      "high": "8",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "441724721950"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".025",
+      "high": "12",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "487803392827"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".025",
+      "high": "16",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "510118369626"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".025",
+      "high": "32",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "542719003940"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".025",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "558638158408"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".05",
+      "high": ".1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-943124780275"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".05",
+      "high": ".2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-943124780275"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".05",
+      "high": ".3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-943124780275"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".05",
+      "high": ".5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-943124780275"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".05",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-943124780275"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".05",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-943124780275"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".05",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-389836242060"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".05",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-91453787445"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".05",
+      "high": "3",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "161966283835"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".05",
+      "high": "4",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "273636064173"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".05",
+      "high": "6",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "376201754365"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".05",
+      "high": "8",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "424289753627"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".05",
+      "high": "12",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "470368424504"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".05",
+      "high": "16",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "492683401303"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".05",
+      "high": "32",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "525284035617"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".05",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "541203190085"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".1",
+      "high": ".2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-981026743126"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".1",
+      "high": ".3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-981026743126"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".1",
+      "high": ".5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-981026743126"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".1",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-981026743126"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".1",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-981026743126"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".1",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-427738204911"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".1",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-129355750296"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".1",
+      "high": "3",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "124064320984"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".1",
+      "high": "4",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "235734101322"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".1",
+      "high": "6",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "338299791514"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".1",
+      "high": "8",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "386387790776"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".1",
+      "high": "12",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "432466461653"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".1",
+      "high": "16",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "454781438452"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".1",
+      "high": "32",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "487382072766"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".1",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "503301227234"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".2",
+      "high": ".3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1107181248486"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".2",
+      "high": ".5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1107181248486"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".2",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1107181248486"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".2",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1107181248486"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".2",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-553892710271"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".2",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-255510255656"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".2",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-2090184376"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".2",
+      "high": "4",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "109579595962"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".2",
+      "high": "6",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "212145286154"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".2",
+      "high": "8",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "260233285416"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".2",
+      "high": "12",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "306311956293"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".2",
+      "high": "16",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "328626933092"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".2",
+      "high": "32",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "361227567406"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".2",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "377146721874"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".3",
+      "high": ".5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1155704028761"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".3",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1155704028761"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".3",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1155704028761"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".3",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-602415490546"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".3",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-304033035931"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".3",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-50612964651"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".3",
+      "high": "4",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "61056815687"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".3",
+      "high": "6",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "163622505879"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".3",
+      "high": "8",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "211710505141"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".3",
+      "high": "12",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "257789176018"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".3",
+      "high": "16",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "280104152817"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".3",
+      "high": "32",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "312704787131"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".3",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "328623941599"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".5",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1212029979238"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".5",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1212029979238"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".5",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-658741441023"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".5",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-360358986408"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".5",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-106938915128"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".5",
+      "high": "4",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "4730865210"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".5",
+      "high": "6",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "107296555402"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".5",
+      "high": "8",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "155384554664"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".5",
+      "high": "12",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "201463225541"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".5",
+      "high": "16",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "223778202340"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".5",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "256378836654"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".5",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "272297991122"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".75",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1270340454998"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".75",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-717051916783"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".75",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-418669462168"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".75",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-165249390888"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".75",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-53579610550"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".75",
+      "high": "6",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "48986079642"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".75",
+      "high": "8",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "97074078904"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".75",
+      "high": "12",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "143152749781"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".75",
+      "high": "16",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "165467726580"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".75",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "198068360894"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": ".75",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "213987515362"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "1",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-759631359575"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "1",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-461248904960"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "1",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-207828833680"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "1",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-96159053342"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "1",
+      "high": "6",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "6406636850"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "1",
+      "high": "8",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "54494636112"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "1",
+      "high": "12",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "100573306989"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "1",
+      "high": "16",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "122888283788"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "1",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "155488918102"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "1",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "171408072570"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "1.5",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-514678486738"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "1.5",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-261258415458"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "1.5",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-149588635120"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "1.5",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-47022944928"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "1.5",
+      "high": "8",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "1065054334"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "1.5",
+      "high": "12",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "47143725211"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "1.5",
+      "high": "16",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "69458702010"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "1.5",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "102059336324"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "1.5",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "117978490792"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "2",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-291949150755"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "2",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-180279370417"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "2",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-77713680225"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "2",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-29625680963"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "2",
+      "high": "12",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "16452989914"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "2",
+      "high": "16",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "38767966713"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "2",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "71368601027"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "2",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "87287755495"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "3",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-213204829739"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "3",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-110639139547"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "3",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-62551140285"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "3",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-16472469408"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "3",
+      "high": "16",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "5842507391"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "3",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "38443141705"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "3",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "54362296173"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "4",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-127765670720"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "4",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-79677671458"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "4",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-33599000581"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "4",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-11284023782"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "4",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "21316610532"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "4",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "37235765000"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "6",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-97128082448"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "6",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-51049411571"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "6",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-28734434772"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "6",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "3866199542"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "6",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "19785354010"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "8",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-59864514051"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "8",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-37549537252"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "8",
+      "high": "32",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-4948902938"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "8",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "10970251530"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "12",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-46406731426"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "12",
+      "high": "32",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-13806097112"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "12",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "2113057356"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "16",
+      "high": "32",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-18246165345"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "16",
+      "high": "64",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-2327010877"
+    },
+    {
+      "name": "SB-IMP_9",
+      "low": "32",
+      "high": "64",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-8996524992"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".01",
+      "high": ".025",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1129072561347"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".01",
+      "high": ".05",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1129072561347"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".01",
+      "high": ".1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1129072561347"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".01",
+      "high": ".2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1129072561347"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".01",
+      "high": ".3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1129072561347"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".01",
+      "high": ".5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1129072561347"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".01",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1129072561347"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".01",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1129072561347"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".01",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-656236375823"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".01",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-305631330962"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".01",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-30786177724"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".01",
+      "high": "4",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "85162053926"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".01",
+      "high": "6",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "189651095245"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".01",
+      "high": "8",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "238148027574"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".01",
+      "high": "12",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "284407302304"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".01",
+      "high": "16",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "306754626066"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".01",
+      "high": "32",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "339359095796"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".01",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "355268354841"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".025",
+      "high": ".05",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1139528707964"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".025",
+      "high": ".1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1139528707964"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".025",
+      "high": ".2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1139528707964"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".025",
+      "high": ".3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1139528707964"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".025",
+      "high": ".5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1139528707964"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".025",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1139528707964"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".025",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1139528707964"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".025",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-666692522440"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".025",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-316087477579"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".025",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-41242324341"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".025",
+      "high": "4",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "74705907309"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".025",
+      "high": "6",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "179194948628"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".025",
+      "high": "8",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "227691880957"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".025",
+      "high": "12",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "273951155687"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".025",
+      "high": "16",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "296298479449"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".025",
+      "high": "32",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "328902949179"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".025",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "344812208224"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".05",
+      "high": ".1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1156955619062"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".05",
+      "high": ".2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1156955619062"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".05",
+      "high": ".3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1156955619062"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".05",
+      "high": ".5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1156955619062"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".05",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1156955619062"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".05",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1156955619062"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".05",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-684119433538"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".05",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-333514388677"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".05",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-58669235439"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".05",
+      "high": "4",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "57278996211"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".05",
+      "high": "6",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "161768037530"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".05",
+      "high": "8",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "210264969859"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".05",
+      "high": "12",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "256524244589"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".05",
+      "high": "16",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "278871568351"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".05",
+      "high": "32",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "311476038081"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".05",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "327385297126"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".1",
+      "high": ".2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1191814512805"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".1",
+      "high": ".3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1191814512805"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".1",
+      "high": ".5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1191814512805"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".1",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1191814512805"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".1",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1191814512805"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".1",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-718978327281"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".1",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-368373282420"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".1",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-93528129182"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".1",
+      "high": "4",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "22420102468"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".1",
+      "high": "6",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "126909143787"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".1",
+      "high": "8",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "175406076116"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".1",
+      "high": "12",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "221665350846"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".1",
+      "high": "16",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "244012674608"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".1",
+      "high": "32",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "276617144338"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".1",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "292526403383"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".2",
+      "high": ".3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1263549103864"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".2",
+      "high": ".5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1263549103864"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".2",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1263549103864"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".2",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1263549103864"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".2",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-790712918340"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".2",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-440107873479"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".2",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-165262720241"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".2",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-49314488591"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".2",
+      "high": "6",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "55174552728"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".2",
+      "high": "8",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "103671485057"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".2",
+      "high": "12",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "149930759787"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".2",
+      "high": "16",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "172278083549"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".2",
+      "high": "32",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "204882553279"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".2",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "220791812324"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".3",
+      "high": ".5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1321390490024"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".3",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1321390490024"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".3",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1321390490024"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".3",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-848554304500"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".3",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-497949259639"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".3",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-223104106401"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".3",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-107155874751"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".3",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-2666833432"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".3",
+      "high": "8",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "45830098897"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".3",
+      "high": "12",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "92089373627"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".3",
+      "high": "16",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "114436697389"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".3",
+      "high": "32",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "147041167119"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".3",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "162950426164"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".5",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1399409391028"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".5",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1399409391028"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".5",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-926573205504"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".5",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-575968160643"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".5",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-301123007405"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".5",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-185174775755"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".5",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-80685734436"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".5",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-32188802107"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".5",
+      "high": "12",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "14070472623"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".5",
+      "high": "16",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "36417796385"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".5",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "69022266115"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".5",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "84931525160"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".75",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1405816735062"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".75",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-932980549538"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".75",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-582375504677"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".75",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-307530351439"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".75",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-191582119789"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".75",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-87093078470"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".75",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-38596146141"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".75",
+      "high": "12",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "7663128589"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".75",
+      "high": "16",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "30010452351"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".75",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "62614922081"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": ".75",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "78524181126"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "1",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-940791927113"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "1",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-590186882252"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "1",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-315341729014"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "1",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-199393497364"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "1",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-94904456045"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "1",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-46407523716"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "1",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-148248986"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "1",
+      "high": "16",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "22199074776"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "1",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "54803544506"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "1",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "70712803551"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "1.5",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-605408850288"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "1.5",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-330563697050"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "1.5",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-214615465400"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "1.5",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-110126424081"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "1.5",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-61629491752"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "1.5",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-15370217022"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "1.5",
+      "high": "16",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "6977106740"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "1.5",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "39581576470"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "1.5",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "55490835515"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "2",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-342793586932"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "2",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-226845355282"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "2",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-122356313963"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "2",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-73859381634"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "2",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-27600106904"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "2",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-5252783142"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "2",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "27351686588"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "2",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "43260945633"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "3",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-243084174687"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "3",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-138595133368"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "3",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-90098201039"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "3",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-43838926309"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "3",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-21491602547"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "3",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "11112867183"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "3",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "27022126228"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "4",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-148224537241"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "4",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-99727604912"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "4",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-53468330182"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "4",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-31121006420"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "4",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "1483463310"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "4",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "17392722355"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "6",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-110212134734"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "6",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-63952860004"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "6",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-41605536242"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "6",
+      "high": "32",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-9001066512"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "6",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "6908192533"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "8",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-69448950718"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "8",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-47101626956"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "8",
+      "high": "32",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-14497157226"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "8",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "1412101819"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "12",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-52721329079"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "12",
+      "high": "32",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-20116859349"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "12",
+      "high": "64",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-4207600304"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "16",
+      "high": "32",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-22960978057"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "16",
+      "high": "64",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-7051719012"
+    },
+    {
+      "name": "SB-DMFT-MT-HF_9",
+      "low": "32",
+      "high": "64",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-11346311718"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".01",
+      "high": ".025",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1130810117455"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".01",
+      "high": ".05",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1130810117455"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".01",
+      "high": ".1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1130810117455"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".01",
+      "high": ".2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1130810117455"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".01",
+      "high": ".3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1130810117455"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".01",
+      "high": ".5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1130810117455"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".01",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1130810117455"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".01",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1130810117455"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".01",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-655548256860"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".01",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-307368127218"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".01",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-32718500779"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".01",
+      "high": "4",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "83316886898"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".01",
+      "high": "6",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "187877021332"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".01",
+      "high": "8",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "236394845357"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".01",
+      "high": "12",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "282665560329"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".01",
+      "high": "16",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "305015685400"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".01",
+      "high": "32",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "337621734508"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".01",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "353531010940"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".025",
+      "high": ".05",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1136038274568"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".025",
+      "high": ".1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1136038274568"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".025",
+      "high": ".2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1136038274568"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".025",
+      "high": ".3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1136038274568"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".025",
+      "high": ".5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1136038274568"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".025",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1136038274568"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".025",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1136038274568"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".025",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-660776413973"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".025",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-312596284331"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".025",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-37946657892"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".025",
+      "high": "4",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "78088729785"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".025",
+      "high": "6",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "182648864219"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".025",
+      "high": "8",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "231166688244"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".025",
+      "high": "12",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "277437403216"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".025",
+      "high": "16",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "299787528287"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".025",
+      "high": "32",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "332393577395"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".025",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "348302853827"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".05",
+      "high": ".1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1144751870814"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".05",
+      "high": ".2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1144751870814"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".05",
+      "high": ".3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1144751870814"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".05",
+      "high": ".5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1144751870814"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".05",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1144751870814"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".05",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1144751870814"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".05",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-669490010219"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".05",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-321309880577"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".05",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-46660254138"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".05",
+      "high": "4",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "69375133539"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".05",
+      "high": "6",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "173935267973"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".05",
+      "high": "8",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "222453091998"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".05",
+      "high": "12",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "268723806970"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".05",
+      "high": "16",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "291073932041"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".05",
+      "high": "32",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "323679981149"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".05",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "339589257581"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".1",
+      "high": ".2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1162188863710"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".1",
+      "high": ".3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1162188863710"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".1",
+      "high": ".5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1162188863710"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".1",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1162188863710"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".1",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1162188863710"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".1",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-686927003115"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".1",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-338746873473"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".1",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-64097247034"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".1",
+      "high": "4",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "51938140643"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".1",
+      "high": "6",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "156498275077"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".1",
+      "high": "8",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "205016099102"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".1",
+      "high": "12",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "251286814074"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".1",
+      "high": "16",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "273636939145"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".1",
+      "high": "32",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "306242988253"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".1",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "322152264685"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".2",
+      "high": ".3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1198910898898"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".2",
+      "high": ".5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1198910898898"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".2",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1198910898898"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".2",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1198910898898"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".2",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-723649038303"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".2",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-375468908661"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".2",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-100819282222"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".2",
+      "high": "4",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "15216105455"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".2",
+      "high": "6",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "119776239889"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".2",
+      "high": "8",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "168294063914"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".2",
+      "high": "12",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "214564778886"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".2",
+      "high": "16",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "236914903957"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".2",
+      "high": "32",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "269520953065"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".2",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "285430229497"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".3",
+      "high": ".5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1246090111370"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".3",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1246090111370"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".3",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1246090111370"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".3",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-770828250775"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".3",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-422648121133"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".3",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-147998494694"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".3",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-31963107017"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".3",
+      "high": "6",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "72597027417"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".3",
+      "high": "8",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "121114851442"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".3",
+      "high": "12",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "167385566414"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".3",
+      "high": "16",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "189735691485"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".3",
+      "high": "32",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "222341740593"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".3",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "238251017025"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".5",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1370951378115"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".5",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1370951378115"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".5",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-895689517520"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".5",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-547509387878"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".5",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-272859761439"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".5",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-156824373762"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".5",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-52264239328"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".5",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-3746415303"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".5",
+      "high": "12",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "42524299669"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".5",
+      "high": "16",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "64874424740"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".5",
+      "high": "32",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "97480473848"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".5",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "113389750280"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".75",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1390490292511"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".75",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-915228431916"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".75",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-567048302274"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".75",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-292398675835"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".75",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-176363288158"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".75",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-71803153724"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".75",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-23285329699"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".75",
+      "high": "12",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "22985385273"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".75",
+      "high": "16",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "45335510344"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".75",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "77941559452"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": ".75",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "93850835884"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "1",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-930500011858"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "1",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-582319882216"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "1",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-307670255777"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "1",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-191634868100"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "1",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-87074733666"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "1",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-38556909641"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "1",
+      "high": "12",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "7713805331"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "1",
+      "high": "16",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "30063930402"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "1",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "62669979510"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "1",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "78579255942"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "1.5",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-603644152407"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "1.5",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-328994525968"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "1.5",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-212959138291"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "1.5",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-108399003857"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "1.5",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-59881179832"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "1.5",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-13610464860"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "1.5",
+      "high": "16",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "8739660211"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "1.5",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "41345709319"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "1.5",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "57254985751"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "2",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-343009962581"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "2",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-226974574904"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "2",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-122414440470"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "2",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-73896616445"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "2",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-27625901473"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "2",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-5275776402"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "2",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "27330272706"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "2",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "43239549138"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "3",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-243953044043"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "3",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-139392909609"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "3",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-90875085584"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "3",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-44604370612"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "3",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-22254245541"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "3",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "10351803567"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "3",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "26261079999"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "4",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-149056021447"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "4",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-100538197422"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "4",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-54267482450"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "4",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-31917357379"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "4",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "688691729"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "4",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "16597968161"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "6",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-110888842062"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "6",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-64618127090"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "6",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-42268002019"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "6",
+      "high": "32",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-9661952911"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "6",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "6247323521"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "8",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-69995772115"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "8",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-47645647044"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "8",
+      "high": "32",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-15039597936"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "8",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "869678496"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "12",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-53115885007"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "12",
+      "high": "32",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-20509835899"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "12",
+      "high": "64",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-4600559467"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "16",
+      "high": "32",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-23267729313"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "16",
+      "high": "64",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-7358452881"
+    },
+    {
+      "name": "SB-DMFT-MT-AHF_9",
+      "low": "32",
+      "high": "64",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-11508932617"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".01",
+      "high": ".025",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435115668527"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".01",
+      "high": ".05",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435115668527"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".01",
+      "high": ".1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435115668527"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".01",
+      "high": ".2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435115668527"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".01",
+      "high": ".3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435115668527"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".01",
+      "high": ".5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435115668527"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".01",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435115668527"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".01",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435115668527"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".01",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1008909802270"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".01",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-626274852183"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".01",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-339542622802"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".01",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-221746999287"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".01",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-116623371250"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".01",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-68015028774"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".01",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-21698717016"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".01",
+      "high": "16",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "667645624"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".01",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "33295506716"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".01",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "49215236268"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".025",
+      "high": ".05",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435115668527"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".025",
+      "high": ".1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435115668527"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".025",
+      "high": ".2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435115668527"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".025",
+      "high": ".3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435115668527"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".025",
+      "high": ".5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435115668527"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".025",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435115668527"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".025",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435115668527"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".025",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1008909802270"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".025",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-626274852183"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".025",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-339542622802"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".025",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-221746999287"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".025",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-116623371250"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".025",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-68015028774"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".025",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-21698717016"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".025",
+      "high": "16",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "667645624"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".025",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "33295506716"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".025",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "49215236268"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".05",
+      "high": ".1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435115668531"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".05",
+      "high": ".2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435115668531"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".05",
+      "high": ".3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435115668531"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".05",
+      "high": ".5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435115668531"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".05",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435115668531"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".05",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435115668531"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".05",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1008909802274"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".05",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-626274852187"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".05",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-339542622806"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".05",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-221746999291"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".05",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-116623371254"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".05",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-68015028778"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".05",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-21698717020"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".05",
+      "high": "16",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "667645620"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".05",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "33295506712"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".05",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "49215236264"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".1",
+      "high": ".2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435117221087"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".1",
+      "high": ".3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435117221087"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".1",
+      "high": ".5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435117221087"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".1",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435117221087"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".1",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1435117221087"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".1",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1008911354830"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".1",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-626276404743"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".1",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-339544175362"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".1",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-221748551847"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".1",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-116624923810"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".1",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-68016581334"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".1",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-21700269576"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".1",
+      "high": "16",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "666093064"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".1",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "33293954156"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".1",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "49213683708"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".2",
+      "high": ".3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1436171678665"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".2",
+      "high": ".5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1436171678665"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".2",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1436171678665"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".2",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1436171678665"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".2",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1009965812408"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".2",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-627330862321"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".2",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-340598632940"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".2",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-222803009425"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".2",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-117679381388"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".2",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-69071038912"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".2",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-22754727154"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".2",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-388364514"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".2",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "32239496578"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".2",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "48159226130"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".3",
+      "high": ".5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1438560205898"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".3",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1438560205898"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".3",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1438560205898"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".3",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1012354339641"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".3",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-629719389554"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".3",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-342987160173"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".3",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-225191536658"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".3",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-120067908621"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".3",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-71459566145"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".3",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-25143254387"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".3",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-2776891747"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".3",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "29850969345"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".3",
+      "high": "64",
+      "strict": true,
+      "oldStrict": true,
+      "alternateGap": "45770698897"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".5",
+      "high": ".75",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1456834362139"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".5",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1456834362139"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".5",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1030628495882"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".5",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-647993545795"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".5",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-361261316414"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".5",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-243465692899"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".5",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-138342064862"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".5",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-89733722386"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".5",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-43417410628"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".5",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-21051047988"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".5",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "11576813104"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".5",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "27496542656"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".75",
+      "high": "1",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1466618525901"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".75",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1040412659644"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".75",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-657777709557"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".75",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-371045480176"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".75",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-253249856661"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".75",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-148126228624"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".75",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-99517886148"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".75",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-53201574390"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".75",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-30835211750"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".75",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "1792649342"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": ".75",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "17712378894"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "1",
+      "high": "1.5",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-1038339781947"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "1",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-655704831860"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "1",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-368972602479"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "1",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-251176978964"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "1",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-146053350927"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "1",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-97445008451"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "1",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-51128696693"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "1",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-28762334053"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "1",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "3865527039"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "1",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "19785256591"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "1.5",
+      "high": "2",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-652709617512"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "1.5",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-365977388131"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "1.5",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-248181764616"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "1.5",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-143058136579"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "1.5",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-94449794103"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "1.5",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-48133482345"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "1.5",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-25767119705"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "1.5",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "6860741387"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "1.5",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "22780470939"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "2",
+      "high": "3",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-366067961585"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "2",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-248272338070"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "2",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-143148710033"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "2",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-94540367557"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "2",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-48224055799"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "2",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-25857693159"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "2",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "6770167933"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "2",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "22689897485"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "3",
+      "high": "4",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-252913117548"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "3",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-147789489511"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "3",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-99181147035"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "3",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-52864835277"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "3",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-30498472637"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "3",
+      "high": "32",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "2129388455"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "3",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "18049118007"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "4",
+      "high": "6",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-153050738135"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "4",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-104442395659"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "4",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-58126083901"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "4",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-35759721261"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "4",
+      "high": "32",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-3131860169"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "4",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "12787869383"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "6",
+      "high": "8",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-112072254624"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "6",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-65755942866"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "6",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-43389580226"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "6",
+      "high": "32",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-10761719134"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "6",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "5158010418"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "8",
+      "high": "12",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-70409620897"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "8",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-48043258257"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "8",
+      "high": "32",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-15415397165"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "8",
+      "high": "64",
+      "strict": true,
+      "oldStrict": false,
+      "alternateGap": "504332387"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "12",
+      "high": "16",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-53153636466"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "12",
+      "high": "32",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-20525775374"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "12",
+      "high": "64",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-4606045822"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "16",
+      "high": "32",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-23214585542"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "16",
+      "high": "64",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-7294855990"
+    },
+    {
+      "name": "SB-DMFT-MI_9",
+      "low": "32",
+      "high": "64",
+      "strict": false,
+      "oldStrict": false,
+      "alternateGap": "-11443488995"
+    }
+  ],
+  "counts": {
+    "strict": 239,
+    "old": 102,
+    "new": 137
+  }
+}

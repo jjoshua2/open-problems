@@ -1,0 +1,79 @@
+{
+  "status": "author candidate with conditioning normalization erratum; independent audit separate",
+  "scope": "four actual finite SB impurity canonical fixed species ordinary mode impurity-first negativity; 76 positive,69 strict lower,40 strict upper,239 named contrasts/137 new; no SSR/Kondo/phase",
+  "files": {
+    "README.md": "b118389c28dd17db457edbcc87e9cdade04fbb10",
+    "verify.js": "589d8f8a2893aa927c266ef270dac9760daf6237",
+    "rows.json": "8a16ee09b81aaeb7056d1d97238b435057a1169f",
+    "contrasts.json": "b1954bace5ad8008fd915f6b582165d446160d79",
+    "car.js": "53b90e692ae68d847635d7621f81516e54b606c2",
+    "controls.json": "b39d59445157b0b4ef288ef35237234db9b12764",
+    "source.json": "b1029689692f05827e9b045a6ceac146bf86902b",
+    "prior.json": "c803b0dcd0ec103f29f4f263aec622eb57cf5631",
+    "roots0.json": "bab3aad316aeaa00eae10e032e166e142e51c9a2",
+    "roots1.json": "754cac37860e5383b5b617500ae1d9273c6469f3",
+    "roots2.json": "668bde619fd3f5eb1a8f1ee0163c41ba366dd10b",
+    "roots3.json": "858e4e438dfff59e72be06c889338e09318dd952",
+    "ERRATUM.md": "d6ff4bf8de18f952d7410e215870a617fb2e6fbb"
+  },
+  "readback": [
+    [
+      "README.md",
+      true
+    ],
+    [
+      "verify.js",
+      true
+    ],
+    [
+      "rows.json",
+      true
+    ],
+    [
+      "contrasts.json",
+      true
+    ],
+    [
+      "car.js",
+      true
+    ],
+    [
+      "controls.json",
+      true
+    ],
+    [
+      "source.json",
+      true
+    ],
+    [
+      "prior.json",
+      true
+    ],
+    [
+      "roots0.json",
+      true
+    ],
+    [
+      "roots1.json",
+      true
+    ],
+    [
+      "roots2.json",
+      true
+    ],
+    [
+      "roots3.json",
+      true
+    ],
+    [
+      "corrected README.md",
+      true
+    ],
+    [
+      "ERRATUM.md",
+      true
+    ]
+  ],
+  "previous_manifest": "234ed1172929d8b47d1d53a29daf1a0c607a265b",
+  "original_README": "c8bcc4f257279316a7aaeb91b6360b1862a4a6ff"
+}
