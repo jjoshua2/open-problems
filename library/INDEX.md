@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-165 papers and other teams' entries, 198 formulas, 145 pieces of code, 72 ideas.
+165 papers and other teams' entries, 199 formulas, 146 pieces of code, 72 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -102,6 +102,7 @@ How to add an entry: [README.md](README.md).
 | [Carry a smaller multiplet allocation into a larger training sweep](formulas/hchain-high-allocation.md) | ours | derived | Hchain | O-43 |
 | [Length holdouts and compression errors in STO-6G hydrogen chains](formulas/hchain-length-holdout.md) | ours | derived | Hchain | O-43 |
 | [Full support for a real spin singlet with many exact zeros](formulas/hchain-p200-support.md) | ours | derived | Hchain | O-43 |
+| [Allocate spin multiplets by position on an open hydrogen chain](formulas/hchain-profile-transfer.md) | ours | derived | Hchain | O-43 |
 | [Price a spin multiplet by its neighbors and plan all cut ranks together](formulas/hchain-sector-dp.md) | ours | derived | Hchain | O-43 |
 | [Alternating spin supports for fixed-spacing hydrogen binding](formulas/hchain-spin-support.md) | ours | derived | Hchain |  |
 | [Test spin-multiplet energy forecasts across chain lengths and spacings](formulas/hchain-transfer-14.md) | ours | derived | Hchain | O-43 |
@@ -588,6 +589,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Replay · Carry a smaller multiplet allocation into a larger training sweep](code/hchain-high-allocation-replay.md) | tensor network | Codex | none found | Hchain |
 | [Compare long chains with multiple short-chain fits and separate compression from measurement](code/hchain-length-holdout-replay.md) | analysis | Codex | none found | Hchain |
 | [Replay · Full support for a real spin singlet with many exact zeros](code/hchain-p200-support-replay.md) | tensor network | Codex | none found | Hchain |
+| [Replay · Allocate spin multiplets by position on an open hydrogen chain](code/hchain-profile-transfer-replay.md) | tensor network | Codex | none found | Hchain |
 | [Replay · Price a spin multiplet by its neighbors and plan all cut ranks together](code/hchain-sector-dp-replay.md) | tensor network | Codex | none found | Hchain |
 | [Bound the continuum energy of an even neutral open hydrogen chain with an all-pair dipole trial](code/hchain-spin-support-replay.md) | verifier | Codex | none found | Hchain |
 | [Replay · Test spin-multiplet energy forecasts across chain lengths and spacings](code/hchain-transfer-14-replay.md) | tensor network | Codex | none found | Hchain |
