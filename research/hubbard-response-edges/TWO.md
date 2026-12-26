@@ -29,6 +29,12 @@ All eight terms had the larger estimated gain on the pooled sets. Seed 735 clear
 
 [Results](translations.csv) and [all extra translated evaluations](translations.npz). For 6×16 the live baseline already uses all eight terms. A two-term comparison with its old single copy cannot be counted as a new gain. Do not add these estimates to the gains of the bounded step. The combined state has not been tested.
 
+## Isolated verifier diagnostic
+
+The packed two-position host [passed the reference check](logpsi.json) on **128 configurations** using the bundled research verifier at [index 50cf5e0](https://github.com/jjoshua2/open-problems/tree/50cf5e00af58e0b854b73fd7415880846e62e6e9/verifier). Research revision `a634f183511ade81d944d36e5c57b7dbe99a7556`, upstream pin `83528b6fd8fe40032b6ff8f5d33c30b8a3db42be`. Python 3.13.5 with the pinned research packages. The verifier used its isolated child process. Maximum absolute log-magnitude discrepancy 4.11e-12, phase discrepancy zero. The comparison checks the wrapper and translation signs against the precomputed orbit of the same evaluator family. It is a fixed-input check, not a measurement of energy or of the full sampler.
+
+The tested instance SHA-256 was `673849f45f1ae0468401cf99afb5808c2e46b4f1bb5d98568115482f53ce06d0`. Reference fixture SHA-256 `94134c796a93027b4f87f3519e38e5978469e15d24a692d82438e68b7055681f`. The fixture can be regenerated with [reference.py](reference.py) and the numeric archives. The translated archive has SHA-256 `31d19590a37189efb35168eb2e14b163300eccb5bb6c813b10111680dc05f7fb`.
+
 ## Reproduce the state
 
 From this study's folder on Linux with g++ and the compatible NumPy wheel, run
