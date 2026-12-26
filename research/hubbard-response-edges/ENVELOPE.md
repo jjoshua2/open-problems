@@ -71,4 +71,4 @@ bash build.sh
 python envelope_candidate.py
 ```
 
-The next useful test is a new matched bridge sample comparing the fixed half scale with mixed and the sign-restored control. Retain the same primary λ and report the other two. Avoid tuning the scale on that sample.
+[Fresh results](ENVELOPE_RESULTS.md) now cover both cells with the fixed half scale. The extra gain over mixed reached 3.30 SE on 6×16 and 2.75 SE on 6×32. The joint criterion remains unmet.

@@ -17,7 +17,14 @@ Everything here is the square-lattice Hubbard model with t = 1, U = 8, no t' and
 
 On 40 rows per cell the [prototype](research/hubbard-response-edges/bare_candidate.log) took about half the process CPU time of the mixed-step amplitude. It still visits every legal hop. Adding the two corrections showed no clear extra gain. The sign-changing direction, smooth cutoff and control variates also missed their tests.
 
-**A more promising step near cancellation.** In [three archived comparisons](research/hubbard-response-edges/ENVELOPE.md), using half the sum of the absolute parent and the sum of absolute components to limit the step added 98 ± 35, 109 ± 59 and 19 ± 9 millionths per site over mixed. Restoring the old signs preserved most of the gain. Both transfer groups missed the three-SE target. [A fresh comparison](research/hubbard-response-edges/ENVELOPE_REPEAT.md) is separate from the full raw triple run.
+**A more promising step near cancellation.** In [three archived comparisons](research/hubbard-response-edges/ENVELOPE.md), using half the sum of the absolute parent and the sum of absolute components to limit the step added 98 ± 35, 109 ± 59 and 19 ± 9 millionths per site over mixed. Restoring the old signs preserved most of the gain. Both transfer groups missed the three-SE target. The [fresh comparison](research/hubbard-response-edges/ENVELOPE_RESULTS.md) uses 40 independent chains per cell and keeps the same rule and estimator. Only 6×16 passed the incremental three-SE test. Both cells had to pass.
+
+| New step, fresh samples | Gain over sampled PR parent | Extra gain over mixed | Energy per site |
+|---|---:|---:|---:|
+| 6×16 eight | .000705(97) | .000126(38) | −.760483(241) |
+| 6×32 weighted triple | .000949(75) | .000032(12) | −.759428(189) |
+
+The gain columns use paired samples. The 6×32 reference shifted .000616(267) between halves. Treat the absolute values cautiously. These corrected states have no full verification. [Independent replay](research/hubbard-response-edges/envelope_verify.py) agreed on all 288 checked values.
 
 ## Comparing stripe positions on identical samples, 26 December 2026
 

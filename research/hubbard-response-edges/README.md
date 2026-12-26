@@ -8,7 +8,7 @@
 
 [The bare-action correction](ACTIONS.md) costs about half as much as the mixed step in a small standalone timing test. It gained 117 ± 16 on repeat 6×16 and 112 ± 11 on 6×32 in millionths of t/site. These reuse the archived bridge draws. The full mixed step gives the larger matched gain. See the same report for the unsuccessful sign-changing and smooth-cutoff trials.
 
-[Changing the correction near cancellation](ENVELOPE.md) produced lower central estimates than mixed, with no clear benefit from flipping signs themselves. These are reused samples. See [the new draw plan](ENVELOPE_REPEAT.md).
+[Changing the correction near cancellation](ENVELOPE.md) produced lower central estimates than mixed, with no clear benefit from flipping signs themselves. Those samples were reused. In the [fresh test](ENVELOPE_RESULTS.md), the change added **126.4 ± 38.4 on 6×16 and 31.8 ± 11.6 on 6×32** in millionths of t/site over mixed. Only 6×16 passed the incremental three-SE test. The full matched gains over #225 and #287 were 705 ± 97 and 949 ± 75. The absolute estimates are sensitive to reference drift.
 
 ## How many stripe positions to use
 
