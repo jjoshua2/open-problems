@@ -1821,3 +1821,21 @@ For g=.5 full canonical Gibbs, oscillator reserve H≥K+(2/5)B−5N_e/12 and ent
 |.00407|−.717438523667804|nonwin|0|
 |.005|−.718820248888280|nonwin|0|
 
+
+## Actual strong-coupling spinless Holstein chain TDL: arbitrary electron–phonon separability rescues
+
+[Exact proof](research/certified-holstein-tdl-strong-electron-phonon-separability/README.md), [independent full audit](research/certified-holstein-tdl-strong-electron-phonon-separability/independent/AUDIT.md), [all exact comparisons and controls](research/certified-holstein-tdl-strong-electron-phonon-separability/rows.json). Actual Holstein/chain_inf_f0.5_w1_g1.5 and g2, prior g=.5 control, t=ω=1 spinless fixed canonical n→1/2, unshifted density coupling, no zero-point, full oscillator space. Six official pin/live, pinned TDL ledger c6833a9bbbe98d4ddfe08299891805bb2b671776; prior exact variational U−1.390043092/−2.140975128 and L−1.466/−2.1840572, reported extrapolated nominal stronger not proof anchors. Complement to [weak-g proof](research/certified-holstein-tdl-electron-phonon-separability/README.md): old g1.5/2 class floors−1.682042300821634/−2.557042300821634 nonwins stay historical, new row-only g=.5 floor−.769606781186548 nonwin leaves prior strict g=.5 active unchanged. Same global ordinary electronic fixed-number Fock sector vs all phonon modes separability, arbitrary inhomogeneous product factors and trace-norm closed convex mixtures, no local-cut or homogeneous assumption. Pauli 1RDM row budget Σ_{j≠i}|Γij|²≤p_i(1−p_i), δ=average component p_i(1−p_i) (not quantum variance of mixture nor spatial variance of p). Directed bond Cauchy K/L≥−|t|√(zδ), z≤2 chain. Product oscillator displacement e≥−an+aδ−|t|√(zδ), a=g²/ω, optimal clipped √δ then class ≥−an−zt²/(4a). Exact at half-filled limit for the chosen scalar relaxation C=−97/72,−17/8, δ*=8/81,1/32, strict ground gaps≥.042820869777777/.015975128. Full phonon local cutoff/form convergence only in proof of closed separability, no physical Hilbert truncation. Dimer saturation, alternating density determinant, inhomogeneous dimer product and diagonal mixed controls retained.
+
+Stronger all-state entropy reference uses full controlled displacement W preserving canonical sector, W†BW=B_g and H=K+ωB_g−aN; W may be entangling and is **not** used to transfer product/separable classes. Exact trace Tr_sector exp(−B_g)=binom(L,N)(1−e^-1)^−L, so s≤A+e asymptotically with A=ln2−ln(1−e^-1)+2/π+g²/2 and separable f≥C−T(A+C) for T<1. Compare full canonical Gibbs f≤e0 and compatible prior limsup U. For each fixed T through .0273/.00960 respectively, sufficiently large compatible finite-cut Gibbs states not wholly electron–phonon separable. Exact conservative sufficient thresholds .027340267117930/.009603657389809, vs matched previous **unshifted entropy with new same class C** .010539701442552/.002771436433995; threshold improvement ≈2.59×/3.47×, both named endpoint rescues, next .0274/.00961 nonwins. No actual critical temperature or temperature monotonicity claim. Conditional mixture nonseparable weights below use prior L0 and mean energy upper from Gibbs entropy; not standard measure, local entangled-site fraction, norm-distance or thermodynamic local-algebra nonseparability. No phase/CDW/SC/transport/spectral gap/energy claim. Original exact replay and independent directed arithmetic all8 rows and controls. Author4bddbdc9a5e84132e2b43e62694bc26deb23211c, peer62bcbe9e462d4e4604d4efb32f9d7d410787e700.
+
+| Actual g | T/t | Strict class gap to exact U lower | Conditional nonseparable weight lower |
+|---:|---:|---:|---:|
+|1.5|0|.042820869777777|.360512467726847|
+|1.5|.01|.027158671016853|.230960719592260|
+|1.5|.0273|.000063067160455|.000545869923466|
+|1.5|.0274|nonwin|0|
+|2|0|.015975128|.270502631347236|
+|2|.0025|.011816522754213|.200587533771701|
+|2|.00960|.000006083856179|.000104014875782|
+|2|.00961|nonwin|0|
+
