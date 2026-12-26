@@ -1,0 +1,2 @@
+# Editorial scope clarification
+The original frozen author README is preserved byte-for-byte. Its compressed notation “Smear radius a=6/17/2” denotes **a=6 at R=10 and a=17/2 at R=15**, as independently checked in the exact parent inputs. The named L2 orbital is F truncated sharply at its chosen radius b, normalized on that ball. It is a bounded measurement projector, not an H1 variational orbital; different b means different named orbital and the different event bounds are not simultaneous. No natural orbital, literal permanent assignment, energy, phase or binding result.

@@ -1,0 +1,10 @@
+{
+  "inputs": "b584fdcab811bfdafdf6b700f5912f02315bc838",
+  "retainedRows": "7745edf7df1e44d7a2ae7c4a8ef98454a5404571",
+  "literalRows": "5bbc2ff83232f7850b49f04afd07f07501e8ffd6",
+  "audits": {
+    "research/certified-hchain-retained-localization-kinetic/AUDIT.md": "184549bcf68cc8d98880beca359c484c7cc41a99",
+    "research/certified-hchain-literal-ball-occupancy/AUDIT.md": "5b3fbec484a090ad73479a4bc104d85fd6fd28f0"
+  },
+  "physicalRegistry": "8fe92a4bae27e5bc68729ac501dbf92ec2240729"
+}

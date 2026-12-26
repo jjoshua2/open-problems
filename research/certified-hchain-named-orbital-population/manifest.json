@@ -1,0 +1,16 @@
+{
+  "status": "author exact hosted pending independent",
+  "files": {
+    "README.md": "c04da48f3233dc16a9ddf25e6931553f9274eefb",
+    "verify.js": "faccaddd8f8e3ecb3d9b94f657637b6ce44310cc",
+    "rows.json": "5572c1c058fc3fb9b99e258c9d7d33c196e362a7",
+    "source-readbacks.json": "46552131fb8f9871585806e0779629b646e4c837",
+    "dependencies.json": "1f80c7b8bdf96e7eb3991ecc812284e6d94edbb9"
+  },
+  "scope": "Eight actual H4/6/8/10 R10/R15 continuum named orbital population and spin moment, all-single nonwins, no phase/energy",
+  "dependencies": {
+    "inputs": "b584fdcab811bfdafdf6b700f5912f02315bc838",
+    "retainedRows": "7745edf7df1e44d7a2ae7c4a8ef98454a5404571",
+    "literalRows": "5bbc2ff83232f7850b49f04afd07f07501e8ffd6"
+  }
+}
