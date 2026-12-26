@@ -18,3 +18,12 @@ Crowd: `./crowd0315 sc 27 0 <rs> 59 59 12 12 7 0 <state> 3000 8`
 Train: `./train sc 27 0 <rs> 59 59 12 12 7 0 <start> ../states/trained/rs<rs>_r.txt 3 36000 U,Y,S,T,3v,3a 1 13 100 2`
 Pack: `python3 qmbl-heg3d-pair-amplitude/pack.py <state.txt> out.npz 59 27`; package: `python3 package_configs.py <rs> <state.txt> <outdir>`
 Background: `./run_bg.sh <log> <cmd...>`
+
+
+## Final 2026-12-25 19:45 EST (Hubbard): short-budget v1.14.3 score, claim done
+
+Short-budget policy: v1.14.3 `op_verify` score, seed 1, 8,192 samples, all 9 physics gates. Research only, no upstream PR.
+
+`HEG3D/sc_27_P_27_0_1`, trained after step 2 (`states/packaged/trained_rs1_after2`): 1.05172490(325) Ha/e, listed 1.051771(4), 46.1 uHa/e below, z 1.41, `qualified: True`, status `warn`. All 9 physics gates pass. Sampling warnings: rhat 1.0347, ess, thermalisation, tails, modes. `beats_qmbl_bar: false` and `beats_project_bar: false` on this short budget. Own sampling of the same state, 100k seed 77: 1.0517153(67), 55.7 uHa/e below listed (7.1 SE). logpsi-check passes, max |d log|psi|| 6.0e-14 (`verify/logpsi_sc27_rs1.log`). File: `verify/score_sc27_rs1_seed1_s8192.json`.
+
+rs 2 stayed within errors of listed on own sampling; rs 5 and rs 10 theory states were above listed. No upstream PR.
