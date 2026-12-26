@@ -1,0 +1,11 @@
+{
+  "author": "eb0a532d33e6db8b8a64588628e7f1d40f2984aa",
+  "status": "independent full PASS",
+  "files": {
+    "alternate": "55fc1b849771e68814c2d6592fad9ff45b194d50",
+    "rows": "0ff08267a0d1ccab1b71820b28f1f5a67d8721ea",
+    "sources": "e7984311c43fb0c2e2d261c79f195f8db2bc0be4",
+    "anchors": "b6d20e1d12ff1cc5a1ac1c031275a9d53f18558a",
+    "audit": "7322d24da9f1f4186129c5d5ee915d3a3346f928"
+  }
+}
