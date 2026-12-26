@@ -1,0 +1,16 @@
+{
+  "author": "597ddc8892486a1dfbfa0102fd01fcd375b8a933",
+  "rows": "bcf2a100dc21850fab6e7455a8861bd3335d494a",
+  "prior_h8": "db3394c979c81e8ba542741bbf02b4aa5869273b",
+  "prior_h14": "8de4716c6625e21e8f0fcac5a581de2f1da3a20f",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "0c0d2b6a71de6de0137faa0fbce2d1ede5cdcd17",
+    "audit.py": "fdb81b4e8e9edc66dc6228bd76654413f0cc6dbb",
+    "audit.log": "e2178d2f4cebc9448c82fc3f5eaea939f6650d18",
+    "direct_car.py": "bbce434fd45225afa84fa5451e6343edf1debe14",
+    "direct_car.log": "d4e49dc599a309c0de60bb6a302fbe943b393480",
+    "official_h8.json": "b1a8b6970b2ccd166bcbf38f6795a425a4d2c489",
+    "official_h14.json": "95378a47fb04ba2b9fdc5c0275c9a2b2f5c24c08"
+  },
+  "verdict": "PASS all12 exact, ground only"
+}

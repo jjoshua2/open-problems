@@ -1,0 +1,193 @@
+{
+  "model": "tJ",
+  "lattice": "square",
+  "n_sites": 64,
+  "boundary": "P",
+  "params": {
+    "t": 1,
+    "J": 0.4,
+    "N_up": 28,
+    "N_dn": 28,
+    "nn_term": true
+  },
+  "cluster": "8 x 8 torus (arXiv:cond-mat/0110460: '8 holes on the 8 x 8 lattice', PBC clusters)",
+  "instance_id": "tJ/square_64_P_h8_J0.4",
+  "rows": [
+    {
+      "energy": -42.67008,
+      "sigma": 0.00384,
+      "energy_variance": null,
+      "dof": 56,
+      "einf": null,
+      "v_score": null,
+      "method": "FN-GFMC",
+      "ansatz": "Gutzwiller",
+      "method_detail": "lattice fixed node; projected BCS + Jastrow, 2 Lanczos steps",
+      "method_as_published": "FN+2LS",
+      "family": "AFQMC / GFMC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "Sorella, Martins, Becca, Gazza, Capriotti, Parola & Dagotto, Superconductivity in the two-dimensional t-J model, Phys. Rev. Lett. 88, 117002 (2002), doi:10.1103/PhysRevLett.88.117002, arXiv:cond-mat/0110460",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-22",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-22",
+        "method": "source text of arXiv:cond-mat/0110460 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; first reading and an adversarial second reading (2026-10-22)",
+        "reported_as": "−0.66672(6)",
+        "note": "text: 8 holes on the 8 x 8 lattice, J/t = 0.4, energy per site (best variational energy per site (FN+2LS)) (line 154); version read: arXiv text (sources/cond-mat-0110460.txt); the journal version was not reached from this session (the publisher returned 403), to be read on the verification pass (RULES.md 8) | Eq. (1): H = J sum (S_i.S_j - n_i n_j / 4) - t sum c~+c~ + h.c.; energies per site in units of t ('best variational energy per site', 'E = ... t'), 8 holes on the 8 x 8 PBC cluster, J/t = 0.4.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-24",
+          "scope": "value",
+          "method": "arXiv:cond-mat/0110460v1 PDF text (sources/cond-mat-0110460.txt, pypdf layout), read 2026-10-24; journal PDF not reachable (APS 401)",
+          "location": "p. 3, right column",
+          "reported_as": "our best variational energy per site (FN+2LS) is E=−0.66672(6)t",
+          "conversion": "-0.66672 x 64 = -42.67008; sigma 0.00006 x 64 = 0.00384",
+          "note": "Fixed node with the 2-Lanczos-step state as guiding function (ten Haaf lattice FN, Ref. 14): projected, correct. Same cluster/sector/couplings as the record row. No duplicate.",
+          "source_entry": "tjP7-tj#1 (qmbl-verify 2026-10-23)"
+        }
+      }
+    },
+    {
+      "energy": -42.944,
+      "sigma": 0.064,
+      "energy_variance": null,
+      "dof": 56,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "Gutzwiller",
+      "method_detail": "projected BCS + Jastrow with Lanczos steps; extrapolated: variance → 0",
+      "method_as_published": "zero variance extrapolation",
+      "family": "classic VMC",
+      "bound_type": "extrapolated",
+      "bound_type_reason": "zero-variance or bond-dimension extrapolation; not an upper bound (assigned during source reading)",
+      "reference": "Sorella, Martins, Becca, Gazza, Capriotti, Parola & Dagotto, Superconductivity in the two-dimensional t-J model, Phys. Rev. Lett. 88, 117002 (2002), doi:10.1103/PhysRevLett.88.117002, arXiv:cond-mat/0110460",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-22",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-22",
+        "method": "source text of arXiv:cond-mat/0110460 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; first reading and an adversarial second reading (2026-10-22)",
+        "reported_as": "−0.671(1)",
+        "note": "text: 8 holes on the 8 x 8 lattice, J/t = 0.4, energy per site (the zero variance extrapolation) (line 156); version read: arXiv text (sources/cond-mat-0110460.txt); the journal version was not reached from this session (the publisher returned 403), to be read on the verification pass (RULES.md 8) | Eq. (1): H = J sum (S_i.S_j - n_i n_j / 4) - t sum c~+c~ + h.c.; energies per site in units of t ('best variational energy per site', 'E = ... t'), 8 holes on the 8 x 8 PBC cluster, J/t = 0.4.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-24",
+          "scope": "value",
+          "method": "arXiv:cond-mat/0110460v1 PDF text (sources/cond-mat-0110460.txt, pypdf layout), read 2026-10-24; journal PDF not reachable (APS 401)",
+          "location": "p. 3, right column, paragraph 'For 8 holes on the 8×8 lattice and J/t=0.4'",
+          "reported_as": "close to the zero variance extrapolation E=−0.671(1)t",
+          "conversion": "-0.671 x 64 = -42.944; sigma 0.001 x 64 = 0.064",
+          "note": "Record row. Own computation; PBC 8x8, 8 holes (N_up = N_dn = 28), J/t = 0.4, Eq. (1) is the QMBL form incl. -n n/4; variance extrapolation (Ref. 6) -> extrapolated, correct. Lies 4.3 sigma below the FN+2LS bound; holds the record as an extrapolation under RULES 6. No duplicate on the instance.",
+          "source_entry": "tjP7-tj#0 (qmbl-verify 2026-10-23)"
+        }
+      }
+    },
+    {
+      "energy": -41.13024,
+      "sigma": 0.00512,
+      "energy_variance": null,
+      "dof": 56,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "Gutzwiller",
+      "method_detail": "",
+      "method_as_published": "VMC",
+      "family": "classic VMC",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Sorella, Martins, Becca, Gazza, Capriotti, Parola & Dagotto, Superconductivity in the two-dimensional t-J model, Phys. Rev. Lett. 88, 117002 (2002), doi:10.1103/PhysRevLett.88.117002, arXiv:cond-mat/0110460",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-22",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-22",
+        "method": "source text of arXiv:cond-mat/0110460 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; first reading and an adversarial second reading (2026-10-22)",
+        "reported_as": "−0.64266(8)",
+        "note": "text: 8 holes on the 8 x 8 lattice, J/t = 0.4, energy per site (the pure variational calculation) (line 157); version read: arXiv text (sources/cond-mat-0110460.txt); the journal version was not reached from this session (the publisher returned 403), to be read on the verification pass (RULES.md 8) | Eq. (1): H = J sum (S_i.S_j - n_i n_j / 4) - t sum c~+c~ + h.c.; energies per site in units of t ('best variational energy per site', 'E = ... t'), 8 holes on the 8 x 8 PBC cluster, J/t = 0.4.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-24",
+          "scope": "value",
+          "method": "arXiv:cond-mat/0110460v1 PDF text (sources/cond-mat-0110460.txt, pypdf layout), read 2026-10-24; journal PDF not reachable (APS 401)",
+          "location": "p. 3, right column",
+          "reported_as": "much better than the pure variational calculation, E=−0.64266(8)t",
+          "conversion": "-0.64266 x 64 = -41.13024; sigma 0.00008 x 64 = 0.00512",
+          "note": "Pure VMC of the projected BCS + Jastrow state (Eq. 2): variational, correct. No duplicate.",
+          "source_entry": "tjP7-tj#2 (qmbl-verify 2026-10-23)"
+        }
+      }
+    },
+    {
+      "energy": -42.4554715306,
+      "sigma": 0.00358417666027,
+      "energy_variance": null,
+      "dof": 56,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "Pair state",
+      "method_detail": "projected; 2 Lanczos steps",
+      "method_as_published": "Projected pair state with two Lanczos steps",
+      "family": "classic VMC",
+      "bound_type": "variational",
+      "bound_type_reason": "variational state, its energy measured by QMBL's verifier (RULES.md 8.3, QMBL: Open Problems)",
+      "reference": "scidis, https://github.com/OleSpjeldnas/scidis-discoveries @ 0b708bb, QMBL: Open Problems entry 2026-12-18_scidis_tj-2ls (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/61)",
+      "peer_reviewed": false,
+      "source": "open-problems:submissions/tJ/square_64_P_h8_J0.4/2026-12-18_scidis_tj-2ls",
+      "provenance": "unpublished",
+      "submitted_by": {
+        "account": "OleSpjeldnas",
+        "issue": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/61",
+        "system": "Gemini 4 Neon, Claude Opus 5.5, GPT-6.3 Astra (scidis (Antigravity + Claude Code + Codex CLI) + Google Colab Pro)",
+        "human_checked": true
+      },
+      "artifacts": {
+        "code": "https://github.com/OleSpjeldnas/scidis-discoveries",
+        "commit": "0b708bb",
+        "checkpoint": "https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-pilot-2026-12-18/ls2.msgpack",
+        "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/tJ_square_64_P_h8_J0.4_2026-12-18_scidis_tj-2ls.msgpack",
+        "checkpoint_sha256": "5df880a25e2e9eff3e1ae177f184d92d518d56eb10286531d6c1bd27949a5f4b",
+        "evaluation": "python op_verify.py score --instance-file square_64_P_h8_J0.4.json --state qmbl/code/fermion_nqs/models_tj_lanczos_v2.py:build_two_ls --seed <seed> (open-problems maintainer/remeasure.sh, twice)",
+        "log": "https://github.com/quantum-many-body-leaderboard/open-problems/blob/main/submissions/tJ/square_64_P_h8_J0.4/2026-12-18_scidis_tj-2ls/log.txt",
+        "licence": "MIT"
+      },
+      "verified": {
+        "checked_on": "2026-12-23",
+        "method": "re-measured twice by QMBL with new seeds, the submitted code in a sandbox without network (RULES.md 8.3 and 8.4; QMBL: Open Problems, maintainer/remeasure.sh); the row carries the submitted value",
+        "reported_as": "-0.6633667426662222 +/- 0.000056002760316643924 per site, as submitted (metadata.yaml)",
+        "note": "op-verify 1 (qrec_verify v1.14.1); measurements -0.6632880028750221 +/- 0.00008562939331567434 (seed 1122692746, 131072 samples) and -0.6633650857282472 +/- 0.00007833723166688822 (seed 3023450099, 131072 samples) per site, combined -0.6633299656750313 +/- 0.00005779916426173273, 0.457 combined error bars from the submitted value.",
+        "secondary_of": null,
+        "reevaluated": {
+          "energy": -42.4531178032,
+          "sigma": 0.00369914651275,
+          "seed": [
+            1122692746,
+            3023450099
+          ],
+          "command": "python op_verify.py score --instance-file square_64_P_h8_J0.4.json --state qmbl/code/fermion_nqs/models_tj_lanczos_v2.py:build_two_ls --seed <seed> (open-problems maintainer/remeasure.sh, twice)",
+          "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+          "gpu_hours": 0.71
+        }
+      },
+      "compute": {
+        "parameters": null,
+        "gpu_hours": 0.75153078,
+        "cpu_core_hours": null,
+        "device": "1 CUDA GPU on Google Colab",
+        "n_devices": null,
+        "samples": 262144,
+        "wall_clock": null,
+        "bond_dimension": null,
+        "iterations": null,
+        "reported_as": "Sum of both score wall times on cuda:0. Excludes training, development and CPU work.",
+        "source": "submissions/tJ/square_64_P_h8_J0.4/2026-12-18_scidis_tj-2ls/metadata.yaml (compute), QMBL: Open Problems",
+        "scope": "row",
+        "confidence": "high"
+      }
+    }
+  ]
+}
