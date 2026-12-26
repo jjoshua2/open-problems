@@ -1,0 +1,105 @@
+{
+  "sources": [
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w0.01",
+      "sha": "e113c7317bbe54744b2072b4420424aa37d5a7c8",
+      "ref": "pin",
+      "params": {
+        "omega": 0.01,
+        "N_up": 1,
+        "N_dn": 1
+      },
+      "omegaLexical": "0.01",
+      "boundary": "O",
+      "n": 2
+    },
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w0.01",
+      "sha": "e113c7317bbe54744b2072b4420424aa37d5a7c8",
+      "ref": "live",
+      "params": {
+        "omega": 0.01,
+        "N_up": 1,
+        "N_dn": 1
+      },
+      "omegaLexical": "0.01",
+      "boundary": "O",
+      "n": 2
+    },
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w0.1",
+      "sha": "bb4dbb602299340aaaabd928f282e507b51bad74",
+      "ref": "pin",
+      "params": {
+        "omega": 0.1,
+        "N_up": 1,
+        "N_dn": 1
+      },
+      "omegaLexical": "0.1",
+      "boundary": "O",
+      "n": 2
+    },
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w0.1",
+      "sha": "bb4dbb602299340aaaabd928f282e507b51bad74",
+      "ref": "live",
+      "params": {
+        "omega": 0.1,
+        "N_up": 1,
+        "N_dn": 1
+      },
+      "omegaLexical": "0.1",
+      "boundary": "O",
+      "n": 2
+    },
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w0.28",
+      "sha": "fd595227c84392fd11e815d22a3b1c53adf329d2",
+      "ref": "pin",
+      "params": {
+        "omega": 0.28,
+        "N_up": 1,
+        "N_dn": 1
+      },
+      "omegaLexical": "0.28",
+      "boundary": "O",
+      "n": 2
+    },
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w0.28",
+      "sha": "fd595227c84392fd11e815d22a3b1c53adf329d2",
+      "ref": "live",
+      "params": {
+        "omega": 0.28,
+        "N_up": 1,
+        "N_dn": 1
+      },
+      "omegaLexical": "0.28",
+      "boundary": "O",
+      "n": 2
+    }
+  ],
+  "ledger": {
+    "sha": "4e351d1faeec3775052e0969465ac68b25366cd4",
+    "src": [
+      {
+        "id": "QDot2D/harmonic_2_O_1_1_w0.01",
+        "sha": "e113c7317bbe54744b2072b4420424aa37d5a7c8",
+        "L": "9229380097046018801735584029169253376585679/125000000000000000000000000000000000000000000",
+        "line": "QDot2D/harmonic_2_O_1_1_w0.01,9229380097046018801735584029169253376585679/125000000000000000000000000000000000000000000,9229380097046018801735584029169253376585679/125000000000000000000000000000000000000000000,0.07383504077636815,0.07383504077636815,1,QD2-RADIAL-TEMPLE,\"ready, exact independent replay\",Two-electron quantum-dot rigorous radial Temple intervals (2026-12-25 UTC),5722,2,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L5722"
+      },
+      {
+        "id": "QDot2D/harmonic_2_O_1_1_w0.1",
+        "sha": "bb4dbb602299340aaaabd928f282e507b51bad74",
+        "L": "440791888014071998306837384094753973018403879/1000000000000000000000000000000000000000000000",
+        "line": "QDot2D/harmonic_2_O_1_1_w0.1,440791888014071998306837384094753973018403879/1000000000000000000000000000000000000000000000,440791888014071998306837384094753973018403879/1000000000000000000000000000000000000000000000,0.440791888014072,0.440791888014072,1,QD2-RADIAL-TEMPLE,\"ready, exact independent replay\",Two-electron quantum-dot rigorous radial Temple intervals (2026-12-25 UTC),5725,2,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L5725"
+      },
+      {
+        "id": "QDot2D/harmonic_2_O_1_1_w0.28",
+        "sha": "fd595227c84392fd11e815d22a3b1c53adf329d2",
+        "L": "127705501700064646673274205743428938333061629/125000000000000000000000000000000000000000000",
+        "line": "QDot2D/harmonic_2_O_1_1_w0.28,127705501700064646673274205743428938333061629/125000000000000000000000000000000000000000000,127705501700064646673274205743428938333061629/125000000000000000000000000000000000000000000,1.021644013600517,1.021644013600517,1,QD2-RADIAL-TEMPLE,\"ready, exact independent replay\",Two-electron quantum-dot rigorous radial Temple intervals (2026-12-25 UTC),5728,2,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L5728"
+      }
+    ]
+  }
+}
