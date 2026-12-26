@@ -1,0 +1,35 @@
+{
+  "status": "author exact pending independent review",
+  "scope": "actual30 finite and10 compatible triangular fixed-density TDL tagged nearest far tails, no dilute or phase",
+  "files": {
+    "selection.json": "9a52773d4cc744096a60119582937fc438a77c6b",
+    "density-preselection.json": "1beb3e65406a8a5e1590e3e4d82e784846cf7161",
+    "prior-momentum-rows.json": "67e6e131b4a6ceb279aefd9fbd59af1c5301fac2",
+    "prior-hinge-cert.json": "eecfa88e58b65163f68f071f68aa6bd6172d772d",
+    "prior-voronoi-rows.json": "808b947f6c81a814eebfac9f395dc723a94d9787",
+    "official-source-reads.json": "906aceed2c7705a8032e4eac0a7f9696a39ac079",
+    "active-lower-rows.json": "0e09f6bb49e28a9f559481421911d4a83243082c",
+    "current-upper-audit.json": "f52c08133297d5131dee6ca83c9612b7b2127624",
+    "README.md": "61594d27256dcdc2138fa4ae03cc8e03c95bdfd8",
+    "verify.js": "ca67310797d0241e23e74d3e1080a259e2322454",
+    "rows.json": "f96d2deb1a73619814e5b918b995bd940e61ed6f",
+    "ablation-verify.js": "e15b0e74117cdd5cd39dc31879030c0d0ab90aff",
+    "ablation-rows.json": "7481bc2fc015cb4a8e7f9ea71bf19a07255028bb",
+    "ablation-comparison.json": "a283d427e4cbfcf4b8fe4da331130a7e46193e04",
+    "replay-selection.json": "2a636503c5d22f685013032a9e61673cc2b035f5"
+  },
+  "counts": {
+    "total": 320,
+    "empty": 5,
+    "strict": 315,
+    "material": 32,
+    "finiteStrict": 235,
+    "TDLStrict": 80
+  },
+  "ablation": {
+    "enhancedStrict": 253,
+    "equal": 62,
+    "worse": 0,
+    "empty": 5
+  }
+}

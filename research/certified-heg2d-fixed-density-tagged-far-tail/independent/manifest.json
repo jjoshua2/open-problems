@@ -1,0 +1,23 @@
+{
+  "status": "independent PASS",
+  "author": "1c665a1cd1ce4730974e40d95771f34e8e1550ce",
+  "audit": "ba41ff1a5166ce9f67c24267d648e4bb07840ba4",
+  "alternate": "e2b4469ecfc5bf3e25918444e39ffbff6be51a53",
+  "rows": "cf6cdb2a28425051279904a6130fdae9e9c41263",
+  "sources": "94dc5e170af7b759ede2b3753637129f16bb8ad4",
+  "counts": {
+    "total": 320,
+    "empty": 5,
+    "strict": 315,
+    "material": 32,
+    "finiteStrict": 235,
+    "TDLStrict": 80
+  },
+  "ablation": {
+    "strict": 253,
+    "equal": 62,
+    "worse": 0,
+    "empty": 5
+  },
+  "scope": "fixed density planar actual finite and compatible triangular TDL tagged far-tail, no dilute/phase"
+}

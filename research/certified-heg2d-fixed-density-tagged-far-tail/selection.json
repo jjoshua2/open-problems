@@ -1,0 +1,19 @@
+{
+  "priorDensityScreen": "0e208bc149064cdc3cb3739e6cae1a94629439d7",
+  "priorHinge": "eecfa88e58b65163f68f071f68aa6bd6172d772d",
+  "priorVoronoi": "808b947f6c81a814eebfac9f395dc723a94d9787",
+  "scope": "same predeclared 30 actual finite+10 compatible triangular TDL fixed r_s30..100; all40 prior hinge curves",
+  "R": [
+    "2/1",
+    "21/10",
+    "9/4",
+    "5/2",
+    "3/1",
+    "4/1",
+    "5/1",
+    "6/1"
+  ],
+  "observable": "expected uniformly tagged nearest distinct-label distance D≥R in r_s units, upper far-tail (equiv near CDF); exact conditional Jensen with mean and second moment, geometry and matched harmonic comparator; no finite dilute use",
+  "geometryBaseline": "new deterministic mean≤a; squared≤4; tangent F(k) degree conditional geometry at k0=6,7,8,10,12,16; finite exact covering radius",
+  "material": "absolute ≥.01 cap gain vs strongest matched geometric/harmonic comparator; retain all lesser gains and nonwins"
+}
