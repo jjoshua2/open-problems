@@ -1,0 +1,82 @@
+{
+  "archiveSHA": "c76fec0093cdb2a5137ac020d9b630ef17be71c00cd052e1c3b5bc4b11496a4c",
+  "expected": "c76fec0093cdb2a5137ac020d9b630ef17be71c00cd052e1c3b5bc4b11496a4c",
+  "files": [
+    {
+      "path": "J1J2__triangular_400_P_0.125.json",
+      "match": true
+    },
+    {
+      "path": "LICENSE_QMBL.txt",
+      "match": true
+    },
+    {
+      "path": "README.md",
+      "match": true
+    },
+    {
+      "path": "chain.log",
+      "match": true
+    },
+    {
+      "path": "chain.py",
+      "match": true
+    },
+    {
+      "path": "chain_fixed.log",
+      "match": true
+    },
+    {
+      "path": "chain_rows.json",
+      "match": true
+    },
+    {
+      "path": "matching_limit.json",
+      "match": true
+    },
+    {
+      "path": "matching_rows.json",
+      "match": true
+    },
+    {
+      "path": "pre_guard_failure.log",
+      "match": true
+    },
+    {
+      "path": "recurrence_import_nonwin.log",
+      "match": true
+    },
+    {
+      "path": "seam.log",
+      "match": true
+    },
+    {
+      "path": "seam.py",
+      "match": true
+    },
+    {
+      "path": "seam_rows.json",
+      "match": true
+    },
+    {
+      "path": "source_receipt.json",
+      "match": true
+    },
+    {
+      "path": "trial.log",
+      "match": true
+    },
+    {
+      "path": "trial.py",
+      "match": true
+    },
+    {
+      "path": "trial20.json",
+      "match": true
+    },
+    {
+      "path": "trial_rows.json",
+      "match": true
+    }
+  ]
+}

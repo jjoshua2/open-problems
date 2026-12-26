@@ -1,0 +1,18 @@
+{
+  "scope": "Author exact finite weighted triangular400 cyclic seam support completion; peer pending",
+  "prior": "bca593b49d427d9dcfcddcc8e4930e3124b5346c",
+  "files": {
+    "README.md": "cbddb4fb5416343ae2950fecf8e6531f1469eb69",
+    "archive-decoder.js": "e51a8bac6f61ddcdabd1ddc4e89f865913e11826",
+    "archive-verification.json": "594653812d746f972d185da2ff33c8de670ad524",
+    "geometry-seed.js": "a27b5267850ccc363eaf4c89c5994408ed72853a",
+    "geometry-seed-rows.json": "a17a216353b1b06394556e2326c2217dd6b21589",
+    "prior-chain-rows.json": "ca173dab2858444a483d42c4bd0f9a9bef5cdc65",
+    "prior-seam-rows.json": "0eee32ffb9b83844297ca759e90859097f3e2663",
+    "augmented.js": "265635c9129786e0eb3fb1eebabb6a17ca2245c1",
+    "augmented-rows.json": "e212c60180a25bb4922d512c8f1ef1e8b2e68143",
+    "restricted-bracket.js": "03dc3c695bcd6f593b6e6365bf9324b9eadb640b",
+    "restricted-bracket-rows.json": "f4fc87d8920b96a9309dfc5ac1750143eda658b7",
+    "source-ledger.json": "d53703c5c8494486767bd5b47983bd2fed84ca8e"
+  }
+}

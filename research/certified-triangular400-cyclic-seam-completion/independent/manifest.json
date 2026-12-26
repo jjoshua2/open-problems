@@ -1,0 +1,12 @@
+{
+  "status": "independent PASS",
+  "author": "67b93ef3d515771ed3b0c386621694daa9179ab6",
+  "scope": "finite exact U and restricted-only lower; raw archive exact prior preserved; no nominal record/TDL",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "52c8347c8009c138c90e5e4938962b5afa5b27b8",
+    "alternate.js": "70eb0feb90f4ef970445d7ef8c2fa59c2e44b65c",
+    "alternate-rows.json": "d98476b7115119f2419354e85b6d08baeecc0e2b",
+    "prior-seam-exact-raw.json": "1762dd4c09d74222129fb4efcd8772ce470e7f6d",
+    "source-ledger.json": "db35f4b8b060e00ecdc7e7617adb517aa089c084"
+  }
+}

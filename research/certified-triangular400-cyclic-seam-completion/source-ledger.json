@@ -1,0 +1,16 @@
+[
+  {
+    "ref": null,
+    "sha": "783862ff87f7eb6c718546135f47cf6588de19a4",
+    "match": true
+  },
+  {
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "783862ff87f7eb6c718546135f47cf6588de19a4",
+    "match": true
+  },
+  {
+    "ledger": "c88adaa0b74654ef2b620a2cda051299a3eec780",
+    "line": "| J1J2/triangular_400_P_0.125 | −479631020/1000000000 (upward-rounded from exact rational) | −23981551/31250 = −767.409632 | Explicit normalized periodic 5×5 seam-matching Rayleigh trial on actual 20×20 primitive torus; first verified deterministic research baseline here, not restricted-subspace minimum. | Stronger nominal Gutzwiller VMC −803.064 total (−.501915 physical/site), not beaten. No record claim. | [Independent exact finite witness](research/certified-triangular-j1j2-weighted-seam-depth/INDEPENDENT_SEAM_AUDIT.md) |"
+  }
+]
