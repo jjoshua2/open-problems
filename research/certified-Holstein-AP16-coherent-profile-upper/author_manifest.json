@@ -1,0 +1,19 @@
+{
+  "title": "Actual AP16 coherent profile variational upper and nonuniform event",
+  "status": "author exact, independent peer pending",
+  "commit": "5a34e1bab0d89d0a7d6e40709c61bff511d43c71",
+  "tree": "63b67bd8f26a15375f6e5df38d64099e9d47b587",
+  "refs": {
+    "README.md": "482ef4569968d2eb67fe0dfbb66ba12861ce9edb",
+    "checker.js": "65e81a61e85f53b86f86089f6532b9b8a1fc6bfa",
+    "basis.json": "e3cb4b6fcfe7e81974ea75d2637f06aae1411e55",
+    "results.json": "2a1c31d97ca7c1abf8393debee04849752c511d9",
+    "controls.json": "b7158bd9cfd65890f3c38b3f59d32740feb73c68",
+    "optimized-index.json": "2acec71ce952002c2053b0452e8dfda0c49789d7",
+    "optimized-q-0.json": "ad7e485dd80b53d9653822cffdf7fb443c513630",
+    "optimized-q-5000.json": "11fbb06875977a2c3c8f92db550694e30613cea4",
+    "optimized-q-10000.json": "7cc1f309335af1a70194bb2d0d68a3bb34ab7ba1"
+  },
+  "lowerAuthor": "b0682464227af89aeb29809a1f982b203ed46cd1",
+  "lowerPeer": "4506cc724cd5cd9e446a67a765dd1ee6ea658058"
+}

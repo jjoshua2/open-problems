@@ -1,0 +1,15 @@
+{
+  "title": "Actual P6 AP8 coherent-profile heldout upper and nonuniform event",
+  "status": "author exact, independent peer pending",
+  "commit": "59ad2075b07e752fd16483afc18662069c868267",
+  "tree": "ffb5df5f4b72c0e43c0cf830230b1618b28a4051",
+  "refs": {
+    "README.md": "da3186444cf39295d5dad0b38f1e6f7bdb97a341",
+    "checker.js": "e6c68ba38aebbb409468d49a44169ef6e3c27d59",
+    "fitted.json": "587d22c928210a3c714792d42f4da386a7b2400a",
+    "results.json": "36b6429ab7284a3258545b15c08187d6cd7e2751",
+    "source.json": "b9e9489dcee6727318d3616976c74bf6e61ce3a5"
+  },
+  "AP16basis": "e3cb4b6fcfe7e81974ea75d2637f06aae1411e55",
+  "donorInputs": "15862bf3cc5b0e115199963444cadf6532f845c3"
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "name": "optimized-q-0.json",
+    "offset": 0,
+    "count": 5000,
+    "sha": "ad7e485dd80b53d9653822cffdf7fb443c513630"
+  },
+  {
+    "name": "optimized-q-5000.json",
+    "offset": 5000,
+    "count": 5000,
+    "sha": "11fbb06875977a2c3c8f92db550694e30613cea4"
+  },
+  {
+    "name": "optimized-q-10000.json",
+    "offset": 10000,
+    "count": 2870,
+    "sha": "7cc1f309335af1a70194bb2d0d68a3bb34ab7ba1"
+  }
+]
