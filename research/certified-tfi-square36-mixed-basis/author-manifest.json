@@ -1,0 +1,22 @@
+{
+  "status": "author frozen; peer pending",
+  "files": {
+    "README.md": "b90cdb123f7ae9517ce34e26c7a8d5c7a3586fa6",
+    "pair-response.js": "62ee9a31a37ab7abec07aa67f7711c3f659a2520",
+    "jastrow-transfer.js": "7425cb8d5c82e3696676b6f232af59d4c42a94b5",
+    "fourier.js": "69ebaac519a1a845f59d64e4cb2069a6bb4808a3",
+    "mixed.js": "b71598a804044b01aa8fbf182e2e8e4686b6aefe",
+    "brute-control.js": "e285fa1919d6e3cf3e00222f42d0a9ed7934a194",
+    "controls.json": "48e82e855960c5ce63279b1ab02594f32fabff29",
+    "fourier235.json": "dc2b0a9a3e733d3d0fb79c7ceb1ee3e27e609c54",
+    "witness.json": "f2bd2b035941525e42a3c3a1ea8dd508941e80dc",
+    "pair-depth4-witness.json": "5eb2ff6511f045c8a987be837006f5a80966328a",
+    "first-mixed.json": "64980f4fd72e97b1219a41d832b5ad161c0e051f",
+    "source.json": "ae2f7a50a7129a1b2e1b4304bbae77c684724d65",
+    "check-mixed.js": "86780cb6b70bedc997a6f658aba3b7c3688dc024",
+    "check-replay.json": "31df8cd85ecaf3acd956da3588d52c44617b782a"
+  },
+  "scope": "TFIsing/square_36_P_3",
+  "upperRaw": "-114858654892/1000000000",
+  "upperSite": "-3190518191/1000000000"
+}

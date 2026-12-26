@@ -1,0 +1,13 @@
+{
+  "status": "Independent exact PASS",
+  "author": "21522c1f18fbb782130e7f832d6ac761fc10bb59",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "efb9d7600c06cbc635c2744ae39dac3c0223a66d",
+    "alternate-fourier.js": "b8a17e5b1d950634ce2b240a72dd68120c11bedb",
+    "alternate-geometry.js": "ad5125e194e4920fe8631f63eae1890dcf9a9fe0",
+    "alternate-jastrow.js": "c703c89bc324bbd3fc735d22756b1ff8f787e936",
+    "alternate-mixed.js": "bc05815f2c16832215611a6158397df2924bb47a",
+    "alternate-results.json": "857f4b754bc87aed54777904dfb8460a53c1fe35",
+    "source-readback.json": "508ea986300a4a0fc7d806ed27345e123a42f040"
+  }
+}
