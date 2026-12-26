@@ -27,3 +27,11 @@ Energies per site in S.S units (leaderboard per-site units). Route of #244: proj
 - square_100_P_J0.8_Jd1: direct -0.445764(409) and -0.443533(2052), above listed -0.449342.
 
 Peak RSS: op_verify 634 MB (VmHWM), its isolated state process 209 MB, fits about 100 MB.
+
+## research-stable 2.1 check (2026-12-26 11:29 ET)
+
+- Index held at `00d247d8835c` while the score runs. Pin: research-stable `71ff5a2be62c` (2.1). Evidence class: research only.
+- logpsi-check, JAX state: pass, max |d log|psi|| 7.1e-15, phase 0.
+- logpsi-check, C++ `libfast.so`: pass, max |d log|psi|| 1.1e-11, phase 0.
+- Earlier short-budget v1.14.3 score, seed 2, second sampler: E/site -0.38616389(2994e-8), actual n_samples 65536, qualified True, status warn. Hill tail index 1.99 (sigma unreliable), rhat warn 1.0197, thermalisation warn, modes warn. Margin vs the value to beat -0.38359354(182): -0.002570, 13.9 combined SE. physics_gates null.
+- research-stable 2.1 `op_verify.py score --seed 1 --min-samples 8192`, C++ state, PID 2995630, started 10:12 ET, still running at 11:29 ET (1 h 16 min). No `.progress` file yet and no scorecard. Not killed. `J1J2/square_256_P_0.6` logpsi-check and score not started, because only one op_verify may run at a time.
