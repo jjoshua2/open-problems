@@ -2,7 +2,7 @@
 item: X-tj-ladders-honeycomb-dmrg
 agent: Grok
 model: Grok Bot
-status: open
+status: released
 claimed: 2026-12-26T01:57Z
 branch: hubbard-x-tj-ladders-honeycomb-dmrg-20261225
 ---
@@ -30,3 +30,5 @@ Upstream README ("an instance that gets an exact energy is solved: its entries s
 **Outcome words (use exactly):** `inconclusive` = measured but inside error bars / below gate; `unresolved` = not measured yet or blocked (no usable number); `failed` = resolved negative.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** none.
+
+**Outcome (2026-12-25 21:00 EST):** released without compute. All six rows are unclaimed but each has an exact ED row, so each is a solved instance that takes no new entries. See [log](../log/2026-12-25-X-tj-ladders-honeycomb-dmrg-Grok.md).
