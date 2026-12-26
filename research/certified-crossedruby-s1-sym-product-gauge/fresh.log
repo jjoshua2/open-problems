@@ -1,0 +1,4 @@
+exact matrix 3139 D 12000000 Hsha 9bd31d843396a7af02bcc66313579699ca7e460f3d23e8b5947e2c9d8c8b9559 terms 60 bound 226204080
+proposal done 2.020442157998332 maxnorm 32919429808156789
+Gersh margin 134840315326 reserve 240 R 32768 seconds 30.94127586400282
+PASS exact all Mz0 and typed noncommuting sym gauge; physical floor -32251/20000 raw -32251/5000

@@ -1,0 +1,8 @@
+literal exact periodic crossed-ruby cover 4 288 PASS
+literal exact periodic crossed-ruby cover 6 648 PASS
+literal exact periodic crossed-ruby cover 8 1152 PASS
+exact matrix 3139 D 12000000 Hsha 9bd31d843396a7af02bcc66313579699ca7e460f3d23e8b5947e2c9d8c8b9559 terms 60 bound 226204080
+proposal done 1.8434994100025506 maxnorm 32919429808156789
+
+Gersh margin 134840315326 reserve 240 R 32768 seconds 28.47275654599798
+PASS exact all Mz0 and typed noncommuting sym gauge; physical floor -32251/20000 raw -32251/5000
