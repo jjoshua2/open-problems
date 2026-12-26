@@ -1,0 +1,41 @@
+{
+  "author": "all6 byte identical",
+  "alternate": [
+    {
+      "key": "1best",
+      "exit": 0,
+      "result": "",
+      "log": "old asymmetry generator violations 46303\nliteral xy old missing/mismatch 4 11726\norbit sizes [96, 96, 96, 96, 96, 96, 96, 96] directions 9 support 768\nall64 proposal orbit support/stabilizer and exact frozen ranking comparison PASS (numeric proposal scores only)\nnew minus exact reconstructed old gain lower 0.00021465409034175195\nexact literal wedge CAR and directed energy PASS 3 1 10019667441357531776467 1092329639058467315134924 19968 2880 new 0.5486819140468581 0.5486819141289201 gain vs prior lower 0.0002146540710798586\n"
+    },
+    {
+      "key": "1control",
+      "exit": 0,
+      "result": "",
+      "log": "old asymmetry generator violations 46303\nliteral xy old missing/mismatch 4 11726\norbit sizes [96, 48, 96, 96, 96, 96, 96, 96] directions 9 support 720\nnew minus exact reconstructed old gain lower 0.00019841603042770683\nexact literal wedge CAR and directed energy PASS 3 1 10018046425006335944755 1092143145376436618816332 20544 2568 new 0.5486981521067721 0.5486981521888342 gain vs prior lower 0.0001984160111658135\n"
+    },
+    {
+      "key": "1equal",
+      "exit": 0,
+      "result": "",
+      "log": "old asymmetry generator violations 46303\nliteral xy old missing/mismatch 4 11726\norbit sizes [96, 96, 96, 96, 96, 96, 96, 96] directions 9 support 768\nnew minus exact reconstructed old gain lower 0.00021446322133285688\nexact literal wedge CAR and directed energy PASS 3 1 10019670864942117179539 1092330036194279221891276 20256 3072 new 0.548682104915867 0.548682104997929 gain vs prior lower 0.00021446320207096353\n"
+    },
+    {
+      "key": "05best",
+      "exit": 0,
+      "result": "",
+      "log": "old asymmetry generator violations 44403\nliteral xy old missing/mismatch 4 11448\norbit sizes [96, 96, 96, 96, 96, 96, 96, 96] directions 9 support 768\nnew minus exact reconstructed old gain lower 0.0002882709532366453\nexact literal wedge CAR and directed energy PASS 3 05 10007963484447239243026 1085705138866590025527826 19968 2880 new 3.2380868205863904 3.2380868207505147 gain vs prior lower 0.00028827094948527125\n"
+    },
+    {
+      "key": "05control",
+      "exit": 0,
+      "result": "",
+      "log": "old asymmetry generator violations 44403\nliteral xy old missing/mismatch 4 11448\norbit sizes [96, 48, 96, 96, 96, 96, 96, 96] directions 9 support 720\nnew minus exact reconstructed old gain lower 0.00026790884781108406\nexact literal wedge CAR and directed energy PASS 3 05 10007328363209298091474 1085632142348633776266898 20544 2568 new 3.238107182691816 3.2381071828559405 gain vs prior lower 0.00026790884405971\n"
+    },
+    {
+      "key": "05equal",
+      "exit": 0,
+      "result": "",
+      "log": "old asymmetry generator violations 44403\nliteral xy old missing/mismatch 4 11448\norbit sizes [96, 96, 96, 96, 96, 96, 96, 96] directions 9 support 768\nnew minus exact reconstructed old gain lower 0.0002881186676067059\nexact literal wedge CAR and directed energy PASS 3 05 10007964381942508024306 1085705242976041204156306 20256 3072 new 3.2380869728720203 3.2380869730361446 gain vs prior lower 0.0002881186638553319\n"
+    }
+  ]
+}

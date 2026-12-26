@@ -1,0 +1,2 @@
+[{"tag":"1","best_upper":"548681914129/1000000000000","old_gain":"21465409/100000000000","control_gap":"16237977/1000000000000","matched_support_gap":"95393/500000000000"},{"tag":"05","best_upper":"3238086820751/1000000000000","old_gain":"288270953/1000000000000","control_gap":"1018097/50000000000","matched_support_gap":"152121/1000000000000"}]
+PASS both material deterministic improvements, matched support scoring submicro calibration only
