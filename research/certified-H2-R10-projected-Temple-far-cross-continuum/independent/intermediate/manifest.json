@@ -1,0 +1,13 @@
+{
+  "status": "independent PASS intermediate+additive exact upper/lower",
+  "author": "fa370fa65054413c0243afea0a60e86ed289f21a",
+  "additive": "522c1169829b408b70cc270af03eab9111896197",
+  "audit": "a2f1d8b69b12217bf1ec5c831f3d2c8dc0298dac",
+  "potential": "b09fe8b076a87d5fbcd6e7601b3c7ad5d62b92d7",
+  "normProlate": "9757a0a7cd8317b8540560a3e9e21c0e1b3eaa45",
+  "arithmetic": "9259457ccb762f1184bb898a9b32718d5724b0ac",
+  "rows": "a4ee56888d9b73eb12c1eb275458f52621ac4a00",
+  "source": "dafe8d464b069e7c3624cac6dd84a3ca989df737",
+  "U": "-1.000008108208777",
+  "L": "-1.000100409977"
+}
