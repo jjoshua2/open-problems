@@ -1649,3 +1649,19 @@ Parity event on **fixed aligned half-cubic grid** (a/2)Z³, one arbitrary common
 | 20 | 3/4 | 0.270477441321 | 0.270478865447 | 0.023907054114 / 0.023907179990 | 0.000571547236 / 0.000571553255 |
 | 20 | 1 | 0.178558199468 | 0.178558200514 | 0.015782464210 / 0.015782464302 | 0.000249086176 / 0.000249086179 |
 | 20 | 5/4 | 0.038768982347 | 0.038768982348 | 0.003426726289 / 0.003426726289 | 0.000011742453 / 0.000011742453 |
+
+
+## Actual finite triangular HEG2D orientation-independent tagged nearest-shell broadening
+
+[Exact author proof](research/certified-heg2d-tagged-nearest-shell-broadening/README.md), [independent full H1, geometry and interval audit](research/certified-heg2d-tagged-nearest-shell-broadening/independent/INDEPENDENT_AUDIT.md), [all20 rows and controls](research/certified-heg2d-tagged-nearest-shell-broadening/rows.json). Actual fully polarized Γ periodic triangular HEG2D N16/N91 r_s30, same audited E≤U and Pauli K (U=r_s E/N already scaled, K=r_s² kinetic/site lower); neutral periodic Ewald and official Madelung-convention caveat preserved. No fixed pattern/orientation or translation premise. D_i nearest distinct-particle torus distance in r_s units, p mean fraction D_i<a, q mean fraction a≤D_i≤b, 0<a<b<half shortest period (all20 injectivity exact). Use radial h′=g≤0, g=−mr/2 inside a, g=(r²−b²)/(2r) inside shell, g=0 beyond b with m=(b²−a²)/a², G=(b²−a²)/(2a). h(D_i)=max over center branches; continuous gradient on radial breaks, nonnegative distributional singular contribution of max (logsumexp variance), ∆_i h(D_i)≥1_shell−m1_inner. Fubini, smooth periodic H¹ approximation, mixture Cauchy give q−mp≤G√(8T*(p+q)), T*=Σ||∇ψ||²/(2N). Positive-side only; no orientation/ground eigenstate assumption. Positive AIRR split K10 or tail3 separately: nearest ordered term once per tag, pc p+qc q+T*/r_s≤B=U+C, T*≥K on same budget, no second c subtraction or added duplicate reserves. Exact convex quadratic feasibility in p under fraction/Pauli budget, minimum by clamped vertex and endpoint; scaling preserves downward feasibility. Outward rational bisection. Markov gives unconditional probability of ≥η tagged fraction in shell ≤min(1,q_upper/η), no independence. 8/20 strict vs matched electro-only all trivial and all8 joint stronger than kinetic-only;12 broader widths≥.075 nonwins. At narrow halfwidths .025/.05, N16 oblique center1.72 q≤.375883090063/.721833545743; N91 oblique center1.77 ≤.375817900245/.722357508134. At triangular reference center1.90, N16 ≤.372647450050/.717947982225 and N91 ≤.373402590565/.719400268908. Thus quantum narrow spacing broadening without any preferred orientation or triangular over oblique preference; broader oblique patterns not excluded. Prior fixed-aligned reciprocal caps and far-distance ≥2 different observable, singular classical diagnostic separate, not kinetic-admissible premise or proof of these quantum caps. Independent alternate all80 ablation/endpoint checks, 240 scaled pairs and 80 positive weight guards, four source pin/live. Arbitrary finite-kinetic same-sector state with mean E≤U, no energy/phase/TDL or arbitrary pattern classification. Author 505865b770f374742813d81b0e0dadae4d8e6362, peer e58ada343c0bbc4dbfe6cda5e0bf7e2a7d000681.
+
+| N | Center (r_s) | Halfwidth (r_s) | Exact q upper | Exact ≥90% event upper |
+|---:|---:|---:|---:|---:|
+| 16 | 172/100 | 1/40 | 375883090063/1000000000000 | 375883090063/900000000000 |
+| 16 | 172/100 | 1/20 | 721833545743/1000000000000 | 721833545743/900000000000 |
+| 16 | 19/10 | 1/40 | 7452949001/20000000000 | 7452949001/18000000000 |
+| 16 | 19/10 | 1/20 | 28717919289/40000000000 | 3190879921/4000000000 |
+| 91 | 177/100 | 1/40 | 75163580049/200000000000 | 25054526683/60000000000 |
+| 91 | 177/100 | 1/20 | 361178754067/500000000000 | 361178754067/450000000000 |
+| 91 | 19/10 | 1/40 | 74680518113/200000000000 | 74680518113/180000000000 |
+| 91 | 19/10 | 1/20 | 179850067227/250000000000 | 19983340803/25000000000 |
