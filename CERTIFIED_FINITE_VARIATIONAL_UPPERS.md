@@ -378,3 +378,9 @@ Do not use a certified upper as an exact floor or infer an actual physical phase
 | Actual instance | Independent rigorous physical upper (native units) | QMBL raw total upper | Method / scope | Reported comparator | Proof |
 |---|---:|---:|---|---|---|
 | Holstein/chain_4_P_f1_w0.5_g1 | −2834349023519/1000000000000 t total/electron | −2834349023519/1000000000000 | Full-oscillator lower/upper interval [−2.834349023521,−2.834349023519], exact finite Rayleigh upper and positive weighted Schur-tail proof, all58905 rows; first dedicated U, native total/electron dof1 not per site. | Published ED−2.8343, Grok/QMBL issue19 reevaluated ED−2.834349023519828 inside; VMC−2.796±.001 ~38σ variational bias, not a sampling contradiction. No novel energy vs ED. | [Author+independent](research/certified-Holstein-P4-one-electron-full-oscillator-interval/INDEPENDENT_AUDIT.md) |
+
+## Actual P30 one-electron Holstein accuracy-first explicit Gen15 upper
+
+| Actual instance | Independent rigorous physical upper (native units) | QMBL raw storage upper (total) | Method / scope | Reported comparator | Proof |
+|---|---:|---:|---|---|---|
+| Holstein/chain_30_P_f1_w0.5_g0.994987 | −555454020607/200000000000 t total/electron (dof1) | −555454020607/200000000000 = −2.777270103035 total | Exact explicit 88052-state positive factorial-weighted Gen15 Rayleigh; restricted compressed interval [−2.777270103036,−2.777270103035] only, no full-space lower. Directed integer full H row checks, 15 q chunks; first dedicated exact U. | Own Grok/QMBL issue19 Gen20 2,974,902-state reevaluated numerical −2.777270263084018 (~0.160049µ lower), stronger and no quoted sigma; printed MLP−2.77663454 weaker, no new numerical record. Existing HOL-C lower double precision w/allowance unmodified, not rigorous full interval. | [Author and independent audited proof](research/certified-Holstein-P30-Gen15-accuracy-first-Rayleigh/INDEPENDENT_AUDIT.md) |
