@@ -1,0 +1,102 @@
+{
+  "CAR": [
+    {
+      "N": 4,
+      "rank": 2,
+      "states": 6,
+      "moves": 16,
+      "seamNeg": 4,
+      "degSum": 16,
+      "starCubic": true
+    },
+    {
+      "N": 6,
+      "rank": 3,
+      "states": 20,
+      "moves": 72,
+      "seamNeg": 0,
+      "degSum": 72,
+      "starCubic": true
+    },
+    {
+      "N": 8,
+      "rank": 4,
+      "states": 70,
+      "moves": 320,
+      "seamNeg": 40,
+      "degSum": 320,
+      "starCubic": true
+    }
+  ],
+  "filters": [
+    {
+      "p": 0,
+      "c": 0,
+      "D": 4,
+      "successNumerator": 0,
+      "weightedNegativityNumerator": 0,
+      "denominator": 16,
+      "normalizedDefined": false
+    },
+    {
+      "p": 4,
+      "c": 0,
+      "D": 4,
+      "successNumerator": 0,
+      "weightedNegativityNumerator": 0,
+      "denominator": 16,
+      "normalizedDefined": false
+    },
+    {
+      "p": 2,
+      "c": 0,
+      "D": 4,
+      "successNumerator": 8,
+      "weightedNegativityNumerator": 0,
+      "denominator": 16,
+      "normalizedDefined": true
+    },
+    {
+      "p": 2,
+      "c": 1,
+      "D": 4,
+      "successNumerator": 8,
+      "weightedNegativityNumerator": 1,
+      "denominator": 16,
+      "normalizedDefined": true
+    },
+    {
+      "p": 2,
+      "c": 2,
+      "D": 4,
+      "successNumerator": 8,
+      "weightedNegativityNumerator": 4,
+      "denominator": 16,
+      "normalizedDefined": true
+    },
+    {
+      "p": 1,
+      "c": 1,
+      "D": 4,
+      "successNumerator": 6,
+      "weightedNegativityNumerator": 1,
+      "denominator": 16,
+      "normalizedDefined": true
+    },
+    {
+      "p": 3,
+      "c": 1,
+      "D": 4,
+      "successNumerator": 6,
+      "weightedNegativityNumerator": 1,
+      "denominator": 16,
+      "normalizedDefined": true
+    }
+  ],
+  "correlatedCounterexample": {
+    "marginalP": "1/2",
+    "marginalNegativity": "1/4",
+    "filteredWeightedNegativity": "0",
+    "independentExpectedLower": "1/16"
+  }
+}

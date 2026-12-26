@@ -1,0 +1,26 @@
+{
+  "status": "author hosted exact pending independent peer",
+  "files": {
+    "input-rows.json": "02d06ef663dea4d2800210d7087ba9b06c1dd465",
+    "README.md": "a5aa08f410829072a21d4911051e3bb4ddff38f8",
+    "verify.js": "6ac96f10ec9a327b5835e4b5c653e3c8ce7c8e21",
+    "controls.js": "0dae84294858c063b36b9fc64554dd0c16400d63",
+    "controls.json": "c0a7aa8c89702de0be131fc8b52d8c5823128677",
+    "rows.json": "691776bc18d434787620a4630e92fe167b180a55",
+    "source-readbacks.json": "942153fd628403d346ca9b97a36c61963ff56e4d"
+  },
+  "priorAudit": "b6310bd142296ddaf7698a4d3ac9ba7cb0bba1b1",
+  "counts": {
+    "positive": 66,
+    "site_vs_bond_lower": 66,
+    "site_vs_bond_upper": 35,
+    "kinetic_rescue": 9,
+    "fallback_improvement": 9,
+    "upper_strict": 58,
+    "root_strict": 43,
+    "contrasts": 25,
+    "old": 21,
+    "new": 4
+  },
+  "scope": "six actual finite canonical spinless tV 66 positive-T+6 ground controls, site-rest ordinary negativity, number-preserving two-copy filtered logical, sharp parity entropy comparison, atomic spectral variance fallback, no phase/energy/TDL"
+}
