@@ -1,0 +1,14 @@
+{
+  "status": "independent PASS with mandatory historical metadata erratum",
+  "author": "7c1c3e40825c94fa12ee82845bd5c99d6f1fe3f2",
+  "erratum": "d3f8f456de0573a5fccc1163f97cb893bbe36a4d",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "cfc1df363123720fa747b2e0d8db94500b08f8ce",
+    "alternate-direct.js": "429f3526df4b6aebbfb1c93968907b7dee6b71c5",
+    "direct-check.json": "9d241863cba2e14be585f386b6e7573a306574a7",
+    "comparison-counts.json": "f09e221669810cf73f98ec974d9ba2796dcd10d0",
+    "anchor-sources.json": "e22202699a6b4c6f9e07ef93f7531b79f3a4c1b5",
+    "replay.json": "86d5d80ed52d0fad4fe60a21b5b5d516fc33c691"
+  },
+  "finiteOnly": true
+}

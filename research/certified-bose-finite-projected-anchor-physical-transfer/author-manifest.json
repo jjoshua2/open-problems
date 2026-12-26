@@ -1,0 +1,14 @@
+{
+  "status": "author exact candidate; independent audit pending",
+  "scope": "Bose finite only; same anchor improvements+U8.5 direct cross method",
+  "files": {
+    "README.md": "18a6bef76a54ed7c0f73b7ba6e1cf8752b6bfc27",
+    "updated-tiles.json": "9d9126ea3f8fbc783c92c577de9b10f3c64e5d89",
+    "direct-cross.js": "b6766ad3f6df34a1372d68f8a22a53ef76da3d5f",
+    "full-number-finite-rows.json": "10ef9b33f75386e782cbe2d7e60e5504e1a3e1dd",
+    "cross-shifted-finite-rows.json": "0e7b1a32aa912b704e673eaf8f08d38bcc1a5ab8",
+    "direct-cross-rows.json": "a2cddc81a3a093100571f7da89481e1e943948f0",
+    "comparisons.json": "737b391b37152579932d1c535782b91168b251bb",
+    "source-live.json": "2592224444128edc6c60a8bfb49ecce2e7727a1e"
+  }
+}
