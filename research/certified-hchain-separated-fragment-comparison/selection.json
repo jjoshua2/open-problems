@@ -1,0 +1,31 @@
+{
+  "status": "preselection after inspecting prior exact floors, before new arithmetic",
+  "target": "strict energetic instability of fixed actual extended chain vs separated neutral H2 dimers, not total dissociation threshold or local phase",
+  "selection": [
+    "Hchain/chain_10_O_R10_none",
+    "Hchain/chain_10_O_R15_none",
+    "Hchain/chain_4_O_R10_none",
+    "Hchain/chain_4_O_R15_none",
+    "Hchain/chain_6_O_R10_none",
+    "Hchain/chain_6_O_R15_none",
+    "Hchain/chain_8_O_R10_none",
+    "Hchain/chain_8_O_R15_none"
+  ],
+  "controls": [
+    "Molecule/H4-g1cc6f1_q0_s0_none",
+    "Molecule/H4-g4d1d07_q0_s0_none",
+    "Molecule/H4-g83eb24_q0_s0_none",
+    "Molecule/H4-gb0bf6c_q0_s0_none",
+    "Hchain/chain_10_O_R1.2_none",
+    "Hchain/chain_10_O_R1.4_none",
+    "Hchain/chain_10_O_R1.6_none",
+    "Hchain/chain_10_O_R1.8_none",
+    "Hchain/chain_10_O_R1_none",
+    "Hchain/chain_10_O_R2.4_none",
+    "Hchain/chain_10_O_R2.8_none",
+    "Hchain/chain_10_O_R2_none",
+    "Hchain/chain_10_O_R3.2_none",
+    "Hchain/chain_10_O_R3.6_none"
+  ],
+  "fragment": "Hchain/chain_2_O_R1.4_none; prior compact correlated exact U -1.155101648566 total, source and independent proof to recheck"
+}

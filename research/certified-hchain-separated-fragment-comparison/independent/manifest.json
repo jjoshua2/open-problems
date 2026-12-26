@@ -1,0 +1,12 @@
+{
+  "status": "independent PASS",
+  "author": "28fee14e7530fbac49983eaf6cc1e04a19b2765a",
+  "scope": "fixed nuclear geometry BO global non-minimality, not local/dynamic/full binding",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "63cbf21ff7179a2c95eee92a733120f155c02092",
+    "alternate.js": "3aa3dd589ef1ac8bdcc9cb9f2129821756c98ec7",
+    "alternate-rows.json": "832cc0d63aa1628d6c791cd809752f4724ad32a6",
+    "source-ledger.json": "e3c2d60939b068f85d1010a082a063348c38b15a",
+    "dependencies.json": "9f070072c732499da9afcc4b7833a2f6d18b1159"
+  }
+}

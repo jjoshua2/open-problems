@@ -1,0 +1,28 @@
+{
+  "status": "author pending independent peer",
+  "selection": "f131faca5d85e08c4f959dada5927ce071382db7",
+  "selection2": "03c019b2be62065e1ee78aac9e1c8e231dfcd314",
+  "files": {
+    "README.md": "86346855b8d0701b85bc667c6a3bdffc62c85494",
+    "verify.js": "0bd0c8d13b57c62d4e6d70552ac8b084dc70aa2c",
+    "inputs.json": "77487df7665b6de1f3e4502b372bde19027c527b",
+    "rows.json": "9f7b1b6db34570ff4b931f245e934db80188e1fc"
+  },
+  "counts": {
+    "selected": 8,
+    "fullStrict": 8,
+    "oneDimerRetainedChainStrict": 7,
+    "oneDimerAtomsStrict": 7,
+    "posthocRescue": 1,
+    "controlsNonwin": 14,
+    "calibration": 3,
+    "officialPinLive": 50
+  },
+  "prior": {
+    "fragmentRows": "66b5ea0ef55d63c9f3b30d025d97b889868ec949",
+    "fragmentAudit": "c8e04522a4113b01a1e7be8a5dabd979242385c6",
+    "chainRows": "7745edf7df1e44d7a2ae7c4a8ef98454a5404571",
+    "chainAudit": "184549bcf68cc8d98880beca359c484c7cc41a99",
+    "ledger": "6eeb117c84c11090203b7e94d066af5558deab08"
+  }
+}

@@ -1,0 +1,16 @@
+function alternate(p,expected){
+const g=(a,b)=>b?g(b,a%b):a<0n?-a:a,Q=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);let v=g(a,b);return[a/v,b/v]},P=x=>{let a=String(x).split("/");if(a.length===2)return Q(...a);let[b,c=""]=a[0].split(".");return Q(BigInt(b+c),10n**BigInt(c.length))},sub=(a,b)=>Q(a[0]*b[1]-b[0]*a[1],a[1]*b[1]),add=(a,b)=>Q(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),scale=(a,n,d=1)=>Q(a[0]*BigInt(n),a[1]*BigInt(d)),S=a=>a.join("/"),eq=(a,b)=>a[0]===b[0]&&a[1]===b[1],ck=(x,m)=>{if(!x)throw Error(m)},U=P(p.fragment.U),rows=[];
+for(let [scope,ls] of [["selected",p.selected],["control",p.control],["calibration",p.calib]])for(let l of ls){
+let [id,phys,tot,,,N0]=l.split(","),N=Number(N0),J=JSON.parse(p.src.find(z=>z.id===id&&z.ref==="main").raw),z=J.params,L=P(tot),old=expected.rows.find(x=>x.id===id);
+ck(Number.isSafeInteger(N)&&N%2===0&&z.N_up===N/2&&z.N_dn===N/2&&J.boundary==="O"&&z.basis==="none"&&eq(scale(P(phys),N),L),"source "+id);
+if(id.startsWith("Hchain/")){let m=/^Hchain\/chain_(\d+)_O_R(\d+(?:\.\d+)?)_none$/.exec(id);ck(m&&Number(m[1])===N&&J.n_sites===N&&eq(P(m[2]),P(z.R)),"chain geometry")}else{let r=z.geometry,xx=P(r[1].r[0]),yy=P(r[2].r[1]);ck(N===4&&J.n_electrons===4&&z.charge===0&&r.every(x=>x.el==="H")&&[["0","0","0"],[S(xx),"0","0"],["0",S(yy),"0"],[S(xx),S(yy),"0"]].every((a,i)=>a.every((v,j)=>eq(P(v),P(r[i].r[j]))))&&eq(yy,Q(12,5))&&["9/5","547/250","1323/500","3/1"].includes(S(xx)),"rectangle")}
+let full=scale(U,N,2),fg=sub(L,full),one=add(U,Q(-(N-2),2)),og=sub(L,one),min=null;let dimers=[];
+for(let k=1;k<=N/2;k++){let V=add(scale(U,k),Q(-(N-2*k),2)),gap=sub(L,V);dimers.push({k,U:S(V),gap:S(gap)});if(min===null&&gap[0]>0n)min=k}
+let split=null;if(scope==="selected"){let rem=p.retained.find(r=>r.N===N-2&&eq(P(r.R),P(z.R))),orig=p.retained.find(r=>r.id===id);ck(orig&&rem&&eq(P(orig.active_energy_floor),L),"prior");let V=add(U,P(rem.upper)),gap=sub(L,V);split={remainder:rem.id,upper:S(V),gap:S(gap),strict:gap[0]>0n};ck(old.split.remainder===rem.id&&eq(P(old.split.remainderU),P(rem.upper))&&old.split.splitU===S(V)&&old.split.gap===S(gap)&&old.split.strict===(gap[0]>0n),"split")}
+ck(old.scope===scope&&old.N===N&&old.L===S(L)&&old.fullDimerU===S(full)&&old.fullGap===S(fg)&&old.fullStrict===(fg[0]>0n)&&old.perAtomGap===S(scale(fg,1,N))&&old.oneDimerPlusAtomsU===S(one)&&old.oneGap===S(og)&&old.oneStrict===(og[0]>0n)&&old.minDimersToWin===min,"rows "+id);
+rows.push({id,N,scope,L:S(L),full:S(full),gap:S(fg),strict:fg[0]>0n,one:S(one),oneGap:S(og),oneStrict:og[0]>0n,min,split,dimers})
+}
+let t=rows.find(x=>x.id==="Hchain/chain_10_O_R10_none"),rem=p.retained.find(x=>x.id==="Hchain/chain_6_O_R10_none"),V=add(scale(U,2),P(rem.upper)),gap=sub(P(t.L),V);
+ck(expected.posthoc.remainder===rem.id&&expected.posthoc.upper===S(V)&&expected.posthoc.gap===S(gap)&&gap[0]>0n,"rescue");
+let counts={full:rows.filter(x=>x.scope==="selected"&&x.strict).length,one:rows.filter(x=>x.scope==="selected"&&x.oneStrict).length,split:rows.filter(x=>x.scope==="selected"&&x.split.strict).length,controls:rows.filter(x=>x.scope==="control"&&!x.strict).length,calibration:rows.filter(x=>x.scope==="calibration").length};ck(counts.full===8&&counts.one===7&&counts.split===7&&counts.controls===14&&counts.calibration===3,"counts");return {counts,rows,rescue:{upper:S(V),gap:S(gap)}}
+}

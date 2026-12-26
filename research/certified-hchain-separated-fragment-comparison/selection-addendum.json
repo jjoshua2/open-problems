@@ -1,0 +1,4 @@
+{
+  "parent": "f131faca5d85e08c4f959dada5927ce071382db7",
+  "additional": "For each of eight selected long-chain geometries, also test split into a single actual H2(R1.4) and the actual neutral N−2 chain at original R, using retained-localization exact prior upper. Also single dimer plus N−2 separated atoms, and smallest k dimers with other atoms. Controls N2 long spacings only calibration, dense N10 through R3.6 and four H4 rectangles."
+}
