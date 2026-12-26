@@ -1,0 +1,17 @@
+{"tag": "P256", "sites_checked": 102, "peak": 256, "sz_coefficients": 8324179, "su2_coefficients": 2201281, "tensor_bytes": 17647228}
+{"tag": "F200", "sites_checked": 102, "peak": 203, "sz_coefficients": 5287187, "su2_coefficients": 1398977, "tensor_bytes": 11228796}
+{"tag": "A200", "sites_checked": 102, "peak": 235, "sz_coefficients": 5144394, "su2_coefficients": 1363865, "tensor_bytes": 10947900}
+{"tag": "HA200", "sites_checked": 102, "peak": 235, "sz_coefficients": 5098999, "su2_coefficients": 1361383, "tensor_bytes": 10924884}
+{"tag": "HF200", "sites_checked": 102, "peak": 200, "sz_coefficients": 5218337, "su2_coefficients": 1395360, "tensor_bytes": 11196920}
+{"tag": "C200", "sites_checked": 102, "peak": 235, "sz_coefficients": 5146140, "su2_coefficients": 1371940, "tensor_bytes": 11012500}
+{"tag": "P320", "sites_checked": 102, "peak": 320, "sz_coefficients": 13117154, "su2_coefficients": 3391846, "tensor_bytes": 27174588}
+{"tag": "F256", "sites_checked": 102, "peak": 260, "sz_coefficients": 8341861, "su2_coefficients": 2201667, "tensor_bytes": 17653156}
+{"tag": "A256", "sites_checked": 102, "peak": 304, "sz_coefficients": 8244474, "su2_coefficients": 2146089, "tensor_bytes": 17208532}
+{"tag": "C256", "sites_checked": 102, "peak": 304, "sz_coefficients": 8246710, "su2_coefficients": 2154203, "tensor_bytes": 17273444}
+{"tag": "F320", "sites_checked": 102, "peak": 305, "sz_coefficients": 11716696, "su2_coefficients": 3042369, "tensor_bytes": 24378772}
+{"tag": "A320", "sites_checked": 102, "peak": 320, "sz_coefficients": 11936863, "su2_coefficients": 3078937, "tensor_bytes": 24671316}
+{"tag": "C320", "sites_checked": 102, "peak": 320, "sz_coefficients": 11621527, "su2_coefficients": 2999922, "tensor_bytes": 24039196}
+{"tag": "HA256", "sites_checked": 102, "peak": 302, "sz_coefficients": 8140402, "su2_coefficients": 2141024, "tensor_bytes": 17164752}
+{"tag": "HF256", "sites_checked": 102, "peak": 256, "sz_coefficients": 8258021, "su2_coefficients": 2196120, "tensor_bytes": 17606280}
+{"tag": "G320", "sites_checked": 102, "peak": 375, "sz_coefficients": 12921979, "su2_coefficients": 3276819, "tensor_bytes": 26253772}
+{"tag": "U320", "sites_checked": 102, "peak": 320, "sz_coefficients": 13108637, "su2_coefficients": 3388380, "tensor_bytes": 27146860}

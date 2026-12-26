@@ -1,0 +1,5 @@
+{"lower": 1.4822210268022027e-06, "loss": 1.4858388132547112e-06, "cost": 8156775, "limit": 8160526, "cap": 302, "lambda_lo": 9.644858577323148e-13, "lambda_hi": 9.644858577760257e-13, "source": "P320", "source_coefficients": 13117154, "greedy_loss": 1.532032051754956e-06, "greedy_cost": 8160526}
+COMPRESSED C256 0
+STATS {'tag': 'C256', 'norm2': 0.999998591234458, 'fidelity': 0.9999985912344689, 'peak': 304, 'sum_squares': 6073666, 'tensor_bytes': 17273444, 'sz_coefficients': 8246710}
+LOADED 102 429.12240778933455
+STORED C256 0.9999985912344549 -34.7740668981722 -0.3409222244918843

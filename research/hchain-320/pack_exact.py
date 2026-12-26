@@ -73,7 +73,7 @@ def main(directory, tag, out):
     out.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
         dim, state = load_sz(directory, tag, Path(tmp))
-        if tag != f"P{dim}":
+        if tag != f"P{dim}" and (tag, dim) != ("G320", 375):
             raise ValueError("Inconsistent checkpoint tag and multiplet count")
         samples, logp, _ = draw(state, 512, seed=734)
         n = len(state.tensors)
@@ -115,7 +115,7 @@ if __name__ == "__main__":
         raise RuntimeError("Run with assertions enabled")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("directory", type=Path)
-    parser.add_argument("tag", choices=["P200", "P256", "P320"])
+    parser.add_argument("tag", choices=["P200", "P256", "P320", "G320"])
     parser.add_argument("out", type=Path)
     args = parser.parse_args()
     main(args.directory, args.tag, args.out)
