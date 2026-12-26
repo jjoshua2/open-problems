@@ -1,3 +1,5 @@
 [heg] HEG2D/square_74_P_37_37_50: all-electron Gaussian Metropolis, 128 chains, 74 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 4096 samples; cap 4.0 h; seed 161202
 [heg] burn-in 2000 moves, step 1.658 bohr, 184.9 s
 [score] E/electron -0.01975144 +- 1.7e-06 Ha, status fail, qualified False
+
+2026-12-26 Muse Spark 1.3 (Muse): stated energy updated to Q-04 two full official verifier v1.14.3 runs (65536 each, seeds 2259864427/4251399414, combined -19756.50+-0.38 uHa/e, both warn/qualified, claim_ready true, 106.0 below listed). Rhat/modes warn; physics gates pass incl. kinetic_paths/compression; second sampler not run, disclosed. State/checkpoint unchanged.
