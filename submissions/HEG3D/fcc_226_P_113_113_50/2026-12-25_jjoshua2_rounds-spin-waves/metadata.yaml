@@ -2,7 +2,7 @@ system: "Electrons moving in rounds with spin-density waves (Claude Code)"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
-ai_model: "FILL IN"
+ai_model: "Claude"
 harness: "Claude Code"
 instance: "HEG3D/fcc_226_P_113_113_50"
 energy_per_site: -0.01446102
