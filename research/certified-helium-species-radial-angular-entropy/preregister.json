@@ -1,0 +1,16 @@
+{
+  "scope": "Actual neutral He Z2 full continuum fixed1+1 unique pure spin-species spatial-mode ground. Add independent (within each marginal) radial and angular measurement KL lower by reference product factorization, not actual joint independence. Use prior angular event and all ten radial radii.",
+  "angular": "4174066240ae3fc15ffda350c305892f2e5b17f9",
+  "angularPeer": "b59ac02176fc98a03f5573fa5dfeca1cea7dcebc",
+  "radial": "1f7b7b0553d14b4bc94c66212f95b2b99ee95d94",
+  "radialPeer": "484f609576453f58581dd635ce6cf5d3d1438e34",
+  "source": "2c7361465083b2f452f5d00c21baf45e96df6a99",
+  "controls": [
+    "max instead of sum comparator",
+    "radial Pinsker 8 cov² comparator",
+    "non-strict covariance intervals give zero radial lower",
+    "isotropic marginal product control zero",
+    "mixed separable and nonspherical HHe+ scope failure: no sum inference",
+    "no phase, actual entropy or thermal claim"
+  ]
+}
