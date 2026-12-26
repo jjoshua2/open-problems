@@ -1839,3 +1839,24 @@ Stronger all-state entropy reference uses full controlled displacement W preserv
 |2|.00960|.000006083856179|.000104014875782|
 |2|.00961|nonwin|0|
 
+
+## Actual honeycomb J1–J2 TDL: center-star ordinary negativity and sublattice PPT exclusion
+
+[Exact proof](research/certified-honeycomb-j1j2-tdl-star-negativity/README.md), [independent full audit](research/certified-honeycomb-j1j2-tdl-star-negativity/independent/INDEPENDENT_AUDIT.md), [all22 exact endpoints and controls](research/certified-honeycomb-j1j2-tdl-star-negativity/rows.json). Actual spin-half J1=1 J2=.25/.30 TDL honeycomb, raw 4×physical/site, exact U−.426719952/−.417390351 and L−.45594/−.44636 from unchanged prior ledger; source pin/live a17497e9e7e3c69358e067eb583dc02eb4a092b4 / 524e3e9aba878c185524684cb2a5eb4c4ab883e7, nominal stronger unused. For each star center spin and sum J of 3 leaves, h=(1/2)S_c·J+j(J²−9/4)/2, exact star sum H: NN twice, NNN once, each site covered four times; literal L4/5/7/8 and independent heldout11. Leaf r=.5/1.5, C=S_c·J eigenvalues a=−(r+1)/2,b=r/2, ranks2/6/3/5. Ordinary center partial transpose and local spin flip maps C→−C leaving leaf projector. In any local state, d_r=max(0,−Tr P_r Cρ−b_r TrP_rρ)≤p_r/2; orthogonal projected negative-expectation tests imply ordinary ν≥d_.5+d_1.5/2, no assumed PTR block diagonal, no twirl or SU2 invariance of ρ. Exact energy inequality h≥m1−ν/2, m1=−3j/4−1/8 for j≥1/4, local sharp singlet and j=.2 counterexample; stronger than crude PTR shift coefficients1.125/1.2. Thus arbitrary compatible ground-energy-density approaching sequences liminf mean star ν≥.228439904/.134780702; ν≤1/2 so fraction of centers with NPT stars at least .456879808/.269561404 asymptotically, not every star. Global A/B sublattice PPT state would imply all star marginals PPT (partial transpose on opposite leaf species equivalent by total transpose), so entire A/B PPT class excluded for sufficiently large compatible ground-energy-density sequences, not quantified global negativity, individual bond or depth claim.
+
+Full finite canonical spin Gibbs, compatible repeated prior upper and finite-range boundary o(N), inherited entropy affine (hex and rank2/3 exact, best throughout positive negativity), f≤U+o(1), e upper from s≤a+ce+o(1), 1−Tc>0. Strict each fixed T/J1∈(0,.188053] / (0,.125494] respectively, sufficiently large compatible tori globally A/B NPT; no monotonicity, actual transition or arbitrary finite instance. 22 endpoints: 2 ground,12 strict over plain ln2 (7/5 positive temperatures), 8 nonwins, zero gains over best inherited entropy. All18 new local star Shearer reference thresholds nonwin vs previous strongest, next-grid nonwins and inherited thresholds retained; local entropy alternative may win energy alone only where negativity lower zero. No phase, TDL local-algebra entanglement, ODLRO, exact energy or nominal record claim. Author362a1b3ed8babed44b8804a6d394800f0e137ec6, peer b1f87055b8645cd225157bcdd120c8de853d214a / manifest2c43faded7e3c9c74dde1eb7ffbc03d6ebde5b71.
+
+| T/J1 | J2/J1=.25 mean ordinary star ν lower (outward) | J2/J1=.30 mean ordinary star ν lower (outward) |
+|---:|---:|---:|
+| 0 | 228439904000/1000000000000 | 134780702000/1000000000000 |
+| .025 | 209500276510/1000000000000 | 113491837032/1000000000000 |
+| .05 | 188075358535/1000000000000 | 89889991170/1000000000000 |
+| .075 | 163641614307/1000000000000 | 63576561610/1000000000000 |
+| .1 | 135517356628/1000000000000 | 34055773721/1000000000000 |
+| .125 | 102798149806/1000000000000 | 703148463/1000000000000 |
+| .15 | 64257734410/1000000000000 | 0/1000000000000 (nonwin) |
+| .175 | 19924671727/1000000000000 | 0/1000000000000 (nonwin) |
+| .2 | 0/1000000000000 (nonwin) | 0/1000000000000 (nonwin) |
+| .225 | 0/1000000000000 (nonwin) | 0/1000000000000 (nonwin) |
+| .25 | 0/1000000000000 (nonwin) | 0/1000000000000 (nonwin) |
+
