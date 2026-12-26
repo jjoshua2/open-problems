@@ -1,0 +1,20 @@
+{
+  "status": "independent PASS hosted",
+  "author": "bc64c2fba9db86d46edb91337212a855dc408e69",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "53490c1756adf87d251e3fbd4e5094f7d6496844",
+    "alternate.js": "1c24a1c5e3903763c01d0c26f88fae486271f97f",
+    "alternate-rows.json": "30b223766e76a9e04b4d87673c8fff04bf9796a5",
+    "source-readback.json": "552c9c0541f0d2b4ad35adff2a298facb68d1953",
+    "prior-thermal-results.json": "ee42740aee6e56295f7defc3f6457090a7b2d2dd",
+    "author-rows.json": "5924aacac7d989eb32ae71dd8524ae20e35e9b44"
+  },
+  "counts": {
+    "strict": 9,
+    "nonwins": 6,
+    "thermalGain": 8,
+    "rescues": 1,
+    "psds": 12,
+    "rows": 15
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "status": "author exact PASS independent pending",
+  "files": {
+    "README.md": "7d141265710482b70ff2639c3ab405b46c5dc3b1",
+    "triangle.js": "aae74b6f2c5038e9944c250bf458cd4d952817c4",
+    "triangle-rows.json": "7a29ec4bf8a7645c0994ec30feefca4b46a8d6a1",
+    "local.js": "f6d51a4bed487d142af53a22e9612ac0846dccbc",
+    "transfer.js": "f88787bb1014415304cd6f52f1dfe05024b9c5bb",
+    "rows.json": "5924aacac7d989eb32ae71dd8524ae20e35e9b44",
+    "singlet-screen.js": "3c323180678e0391125657bb552cb01f645b8f60",
+    "triplet-screen.js": "bdf2d8b74920696e1b911018012f562e19868b72",
+    "source-readback.json": "abde8fa2067db1d355d38b37758a808307af22cb",
+    "prior-thermal-results.json": "ee42740aee6e56295f7defc3f6457090a7b2d2dd"
+  },
+  "priorAudit": "d4a831225170d665d93c204818886450dea38570",
+  "strict": 9,
+  "nonwins": 6
+}
