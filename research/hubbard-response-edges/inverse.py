@@ -9,6 +9,7 @@ def basis(o,v,ly,orbit):
     # v is the component ratio bare / corrected. Form the two signed sums first.
     a,_=vectors(o)
     w=[1.]*8 if ly==16 else [1.,np.sqrt(2.),1.]
+    if not orbit and o.shape[-2]==1:w=[1.]
     def window(t):
         if orbit:return sum(c*np.roll(t,-b,axis=-1) for b,c in enumerate(w))
         return t@w

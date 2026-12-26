@@ -1,4 +1,4 @@
-"""Build two standalone wavefunctions. No local-energy calls or additional determinants."""
+"""Build standalone wavefunctions. No local-energy calls or additional determinants."""
 from fetch import ROOT
 from pack_windows import make
 from pack_grouped import grouped
@@ -28,9 +28,9 @@ def extend(c):
     return c
 
 def pack(ly,w):
-    src=ROOT/f'window{ly}'
+    src=ROOT/(f'window{ly}' if len(w)>1 else 'window_single32')
     make(ly,tuple(range(len(w))),w,src.name)
-    d=ROOT/f'ratio{ly}';d.mkdir(exist_ok=True)
+    d=ROOT/(f'ratio{ly}' if len(w)>1 else 'ratio_single32');d.mkdir(exist_ok=True)
     code=(src/'host_state.py').read_text()
     code='"""Signed stripe window with a bounded correction from the bare and corrected sums.\n'+code[code.index('    python op_verify'):]
     code=code[:code.index('    def one(')]+f'''    def one(h,x,_keep=keep):
@@ -71,3 +71,4 @@ if __name__=='__main__':
     grouped()
     pack(16,(1,)*8)
     pack(32,(1,2**.5,1))
+    pack(32,(1,))

@@ -9,9 +9,10 @@ from direct_draw import weights
 from direct_stats import combine
 from edges import hop
 
-def test(ly):
-    host=build(f'ratio{ly}')
-    w=weights(ly)
+def test(ly,single=False):
+    label='ratio_single32' if single else f'ratio{ly}'
+    host=build(label)
+    w=np.ones(1) if single else weights(ly)
     st=State(load(ly));bare=base(ly)
     with np.load(f'direct{ly}_part0.npz') as z:
         p=z['X'][::8,:4].reshape(-1,6*ly)
@@ -31,8 +32,9 @@ def test(ly):
     single=np.concatenate([host(parse(x[None])) for x in p[:8]])
     errors=abs(test-z)
     err=[max(errors[:len(p)]),max(errors[len(p):len(p)+len(joint)]),max(errors[-64:]),max(abs(single-z[:8]))]
-    print(ly,'rows',len(test),'batch, connected, chain, singleton errors',*map(float,err),flush=True)
+    print(label,'rows',len(test),'batch, connected, chain, singleton errors',*map(float,err),flush=True)
     assert max(err)<1.e-7
-    np.savez(f'ratio{ly}_ref.npz',x=parse(allx),logpsi=z)
+    np.savez(label+'_ref.npz',x=parse(allx),logpsi=z)
 if __name__=='__main__':
     for n in (16,32):test(n)
+    test(32,True)
