@@ -1,0 +1,74 @@
+[
+  {
+    "j": "0.65",
+    "ref": "main",
+    "sha": "b0492a37fd87907fb20e0b0439523451ea386aac",
+    "N": 64,
+    "boundary": "P",
+    "J2": 0.65,
+    "raw": -127.567872
+  },
+  {
+    "j": "0.65",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "b0492a37fd87907fb20e0b0439523451ea386aac",
+    "N": 64,
+    "boundary": "P",
+    "J2": 0.65,
+    "raw": -127.567872
+  },
+  {
+    "j": "0.8",
+    "ref": "main",
+    "sha": "4a450bef43be63c4a98e860d5a682a235f0a42cb",
+    "N": 64,
+    "boundary": "P",
+    "J2": 0.8,
+    "raw": -147.79136
+  },
+  {
+    "j": "0.8",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "4a450bef43be63c4a98e860d5a682a235f0a42cb",
+    "N": 64,
+    "boundary": "P",
+    "J2": 0.8,
+    "raw": -147.79136
+  },
+  {
+    "j": "0.9",
+    "ref": "main",
+    "sha": "2d1e536f0310716cb1f7211cb4e7f2ebb901e72e",
+    "N": 64,
+    "boundary": "P",
+    "J2": 0.9,
+    "raw": -163.204608
+  },
+  {
+    "j": "0.9",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "2d1e536f0310716cb1f7211cb4e7f2ebb901e72e",
+    "N": 64,
+    "boundary": "P",
+    "J2": 0.9,
+    "raw": -163.204608
+  },
+  {
+    "j": "1",
+    "ref": "main",
+    "sha": "46a8155fcab0f341ff12fbd30ec072e1c12517a8",
+    "N": 64,
+    "boundary": "P",
+    "J2": 1,
+    "raw": -179.330048
+  },
+  {
+    "j": "1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "46a8155fcab0f341ff12fbd30ec072e1c12517a8",
+    "N": 64,
+    "boundary": "P",
+    "J2": 1,
+    "raw": -179.330048
+  }
+]

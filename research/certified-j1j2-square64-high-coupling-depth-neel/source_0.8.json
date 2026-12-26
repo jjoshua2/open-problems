@@ -1,0 +1,133 @@
+{
+  "model": "J1J2",
+  "lattice": "square",
+  "n_sites": 64,
+  "boundary": "P",
+  "params": {
+    "J2": 0.8
+  },
+  "instance_id": "J1J2/square_64_P_0.8",
+  "rows": [
+    {
+      "energy": -147.79136,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 64,
+      "einf": 0,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "ViT",
+      "method_detail": "",
+      "method_as_published": "ViT",
+      "family": "transformer / ViT",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Extremely slow scaling of minimal Hamming distance in quantum sampling data, arXiv:2606.04558",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-09-28",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-09-28",
+        "method": "source text of arXiv:2606.04558 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-0.577310",
+        "note": "Table I, row J2=0.80, column '8×8, ViT (this work)' | Table I prints energy per site in S.S units: its J2 = 0 QMC column equals Sandvik's exact values on Heisenberg/square_64_P and square_100_P.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-09-29",
+          "scope": "value",
+          "method": "arXiv:2606.04558v2 (15 Sep 2026) PDF, pypdf layout and plain mode, and v2 arXiv HTML (LaTeXML table parsed with node); v1 (3 Jun 2026) PDF and HTML read the same way; Table I agrees cell by cell in all four extractions (only citation numbers change between v1 and v2)",
+          "location": "Table I, row J2 = 0.80, column '8x8, ViT (this work)'",
+          "reported_as": "-0.577310 (energy per site, S.S units, J1 = 1; no error bar printed)",
+          "conversion": "-0.577310 x 4 x 64 = -147.79136 (stored -147.79136, exact match)",
+          "note": "Independent second read of a QMBL-added row. Hamiltonian H = J1 sum_<i,j> S_i S_j + J2 sum_<<i,j>> S_i S_j with spin-1/2 operators (v1 Eq. 4, v2 Eq. 6), 'square lattice with periodic boundary conditions and N = 36, 64 and 100 spins 1/2'; Table I is per site in S.S units with J1 = 1 (the paper's own 6x6 ED column and its quoted Sandvik QMC cells fix it). Size, boundary and J2 agree with the instance; 'ViT' is a variational NQS, so bound_type variational is right; method_as_published 'ViT' is the column header; peer_reviewed false is right (no journal reference on the abs page, 2026-09-29); primary (column '(this work)'). Kind of number: the authors' extended data (2026-09-28) states that Table I lists the best of ten checkpoints (every 150 of 1500 epochs), each a 4096-sample estimate; no error bar is printed, so sigma stays null (RULES.md 6).",
+          "source_entry": "VP5-arxiv-2606-04558#66 (qmbl-verify 2026-09-29; reader verification, not in a skeptic's scope; applied by ruling A2, 2026-10-02)"
+        }
+      },
+      "compute": {
+        "parameters": null,
+        "gpu_hours": null,
+        "device": null,
+        "n_devices": null,
+        "samples": 4096,
+        "wall_clock": null,
+        "reported_as": "\"The corresponding number of samples is\" ... \"4096.\"",
+        "source": "arXiv:2606.04558, located by string match in the committed source text"
+      },
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "NetKet",
+            "version": null,
+            "url": "https://www.netket.org/"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "In turn, for larger systems one needs to employ an approximate scheme, such as variational neural quantum state (NQS) approach. We use the NetKet package realization [27, 28] of an attention-based vision transformer wave function [25, 26]",
+          "location": "arXiv:2606.04558 (sources/2606.04558.txt), Appendix A (Calculation details); also main text: \"wave function representation [25, 26] as realized in the NetKet package [27, 28]\"",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/libraries-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -149.8112,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 64,
+      "einf": 0,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "HQT",
+      "method_detail": "coarse phase scan",
+      "method_as_published": "HQT, coarse phase scan",
+      "family": "transformer / ViT",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Holographic Quantum Transformer: A Generalist Neuro-Symbolic Architecture for Solving Frustrated Systems via Generative Attention, ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), arXiv:2607.00398",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-12-02",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-12-02",
+        "method": "source text of arXiv:2607.00398 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-29), convention resolved by a second reading of the source text (2026-12-02)",
+        "reported_as": "-0.5852",
+        "note": "T2 8x8 J2=0.80 | Table 2 (8x8 phase scan): S.S, J1 = 1, E/N printed; periodic as Table 1; per site, no conversion. Landed with a defect flag: the paper calls the scan coarse, with fewer samples per point than Table 1",
+        "secondary_of": null
+      },
+      "compute": {
+        "parameters": null,
+        "gpu_hours": null,
+        "device": "NVIDIA RTX 5070 Ti",
+        "n_devices": null,
+        "samples": null,
+        "wall_clock": null,
+        "reported_as": "\"...a workstation equipped with a the learned PEs as samples from a continuous underlying geometric single NVIDIA RTX 5070 Ti GPU. The framework is implemented manifoldM 𝑝𝑜𝑠. using JAX and NetKet. We focus on the square lattice Heisenberg We...\"",
+        "source": "arXiv:2607.00398, located by string match in the committed source text"
+      },
+      "defect": {
+        "flag": "energy-variance-inconsistent",
+        "finding": "E/N = -0.5852 is the paper's own number: arXiv:2607.00398 Table 2 (8x8 phase scan), row J2/J1 = 0.8. It lies 0.0079 per site below the lowest unflagged variational energy on this instance, -0.577310 (ViT, arXiv:2606.04558). The second reading of this paper's J2 = 0.5 row (VP13-hubbard-j1j2-heisenberg#67, the J1J2/square_64_P_0.5 entry above) found every Table 2 value with J2 > 0 below the lowest stored variational energy of its instance, several below the exact 6x6 energy, and concluded they are not variational energies of the stated Hamiltonian on the 8x8 torus. The Table 2 caption calls the scan coarse, with fewer samples per point than the high-precision benchmark (Table 1), and says that 'only the relative variance spike at J2 = 0.5 is physically meaningful'; no error bar is printed. Landed 2026-12-02 with this flag so that it does not count as a best value.",
+        "diagnosis": "The reported energy is inconsistent with the paper's OWN reported variance. At 8x8 the claimed E/N = -0.5001 beats RBM+PP's -0.4989635 while the reported variance (sigma^2 = 1.4e-3 per site, S.S units) gives a V-score of 5.6e-3 against RBM+PP's 9.81e-4 - 5.7x worse. Energy and variance move together - a state further from an eigenstate cannot be lower in energy - so by the V-score calibration this energy should be ~1.2e-3 higher than claimed.",
+        "ruled_out": "NOT 'below the exact ground state'. There is no exact reference at 8x8 or 10x10: ED for this model reaches about 6x6, and the paper correctly uses 6x6 ED (-0.5038) as its only exact anchor. Chen & Heyl's -0.497715(9) is a zero-variance extrapolation, not a bound, so a lower variational energy would only mean the extrapolation carries systematic error. The sigma^2 is per site, so the V-score is 5.6e-3 and not a range. Separately, the paper is internally inconsistent about it: Table 1 gives sigma^2 = 1.4e-3 for the 8x8 run while the J2 scan lists 0.0034 at J2 = 0.50, which would make the V-score 1.4e-2 and the contradiction larger.",
+        "evidence": "arXiv:2607.00398 Tables 1-3; V-scores recomputed from this instance's own rows.",
+        "source_entry": "qmbl-worklist/2026-12-02-lowconf (held-low.json of 2026-11-29-qrec)"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "checked_on": "2026-11-26",
+      "method": "citation screen of the seed papers of the J1J2-square instances, restricted to citing works dated 2024 or later whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened_count": 77,
+      "found": 2,
+      "note": "140 citing works, 140 on arXiv, 139 fetched; 77 read in full, 62 excluded by a text filter (no energy to four decimals, or no QMBL model named). Energies from: arXiv:2606.04558, arXiv:2607.00398."
+    },
+    {
+      "checked_on": "2026-11-29",
+      "method": "citation screen of the seed papers of the J1J2-square instances, restricted to citing works dated before 2024 whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened_count": 101,
+      "found": 0,
+      "note": "210 citing works, 210 on arXiv, 209 fetched; 101 read in full, 108 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+    }
+  ]
+}
