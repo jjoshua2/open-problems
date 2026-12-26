@@ -13,6 +13,11 @@ misclassified archived cards before updating the results table. Keep entries fix
 measurement starts. See [QMBL's proposed guidance](https://github.com/quantum-many-body-leaderboard/open-problems/pull/529).
 The archived runner verifies the state, parameters and instance against recorded SHA-256
 hashes. A PR number alone can refer to several different states.
+For the archived accelerated Q-04 scorecards use `python "$INDEX/library/recheck.py" PR --q04 --dir NEW`.
+For the later submission snapshot omit `--q04`. Compare both source and weight hashes against
+the live entry. [Fifteen earlier states](audit/followup/previous_inputs.csv) were replaced.
+Use [the historical burn lengths](audit/followup/burn_lengths.csv) to check which runs would
+have continued under step-dependent HEG warm-up. This is separate from the lattice discard bug.
 
 | Job | Command after `python "$INDEX/verify.py"` | Evidence to record |
 | --- | --- | --- |

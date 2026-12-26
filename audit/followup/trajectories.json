@@ -118,7 +118,8 @@
         "scorecard": "data/Q-04-21p10/score_1258374884.json",
         "scorecard_sha256": "d3c8c54ec299c97e21a47de465bf605f49f9696f5b8fa82142be5c416d369367"
       }
-    ]
+    ],
+    "stopping_rule": "adaptive"
   },
   {
     "diagnostic_only": true,
@@ -239,7 +240,8 @@
         "scorecard": "data/Q-04-21p10/score_1258374884.json",
         "scorecard_sha256": "d3c8c54ec299c97e21a47de465bf605f49f9696f5b8fa82142be5c416d369367"
       }
-    ]
+    ],
+    "stopping_rule": "adaptive"
   },
   {
     "diagnostic_only": true,
@@ -360,7 +362,8 @@
         "scorecard": "data/Q-04-21p40/score_1163002682.json",
         "scorecard_sha256": "9c8c75b919b2173d789bf41c1326dafc37ebafb6f12b400470020fc6c2a63c33"
       }
-    ]
+    ],
+    "stopping_rule": "adaptive"
   },
   {
     "diagnostic_only": true,
@@ -481,7 +484,8 @@
         "scorecard": "data/Q-04-21p40/score_1163002682.json",
         "scorecard_sha256": "9c8c75b919b2173d789bf41c1326dafc37ebafb6f12b400470020fc6c2a63c33"
       }
-    ]
+    ],
+    "stopping_rule": "adaptive"
   },
   {
     "diagnostic_only": true,
@@ -602,7 +606,8 @@
         "scorecard": "data/Q-04-42b20/score_3800821837.json",
         "scorecard_sha256": "1245a33462cc050478ad65a1f5788fb0017692106efc57fa06bcc496123c5179"
       }
-    ]
+    ],
+    "stopping_rule": "adaptive"
   },
   {
     "diagnostic_only": true,
@@ -723,6 +728,7 @@
         "scorecard": "data/Q-04-42b20/score_3800821837.json",
         "scorecard_sha256": "1245a33462cc050478ad65a1f5788fb0017692106efc57fa06bcc496123c5179"
       }
-    ]
+    ],
+    "stopping_rule": "adaptive"
   }
 ]

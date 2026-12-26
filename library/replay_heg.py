@@ -1,6 +1,5 @@
 """Compare an archived fast HEG evaluator with the pinned wavefunction in FP64."""
 import argparse
-import csv
 import hashlib
 import json
 import os
@@ -61,6 +60,7 @@ def candidate(top, cache, row, amplitudes_only):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("pr", type=int)
+    p.add_argument("--q04", action="store_true", help="Use the earlier Q-04 weights if replaced")
     p.add_argument("--dir", required=True, type=Path, help="new directory for the build and diagnostic")
     p.add_argument("--cache", type=Path, default=Path.home() / ".cache" / "qmbl-rechecks")
     p.add_argument("--old", action="store_true", help="reproduce the historical failure")
@@ -71,10 +71,12 @@ def main():
     a = p.parse_args()
     if not __debug__ or os.environ.get("KDEF") or os.environ.get("KTAG"):
         p.error("Require assertions and a default compiler configuration")
-    with recheck.TABLE.open(newline="") as f:
-        row = next((r for r in csv.DictReader(f) if int(r["pr"]) == a.pr), None)
+    try:
+        row = recheck.checkpoint(a.pr, q04=a.q04)
+    except ValueError as e:
+        p.error(str(e))
     if not row or row["category"] not in {"capped-sjb", "capped-flow", "crowding-backflow"}:
-        p.error("Use one of the archived HEG entries in audit/checkpoints.csv")
+        p.error("Use a flagged square HEG2D entry. Include --q04 for a replaced checkpoint.")
     if a.low_memory:
         import kinetic_trace
         if kinetic_trace.PINS.get(a.pr) != row["state_sha256"]:
@@ -106,13 +108,13 @@ def main():
     cmd = [sys.executable, str(recheck.ROOT / "verify.py"), "compare-evaluators", *args,
            "--configs", str(configs), "--chunk-size", "2", "--out", str(root / "comparison.json")]
     outcome = subprocess.call(cmd)
-    if outcome or not a.low_memory:
+    if not a.low_memory or not (root / "comparison.json").is_file():
         return outcome
     # Keep the isolated amplitude report intact. Never replace a failed comparison.
     report = kinetic_trace.check(a.pr, cache, arrays, recheck.ROOT)
     (root / "directional.json").write_text(json.dumps(report, indent=2, allow_nan=False) + "\n")
     print(json.dumps(report["checks"]["kinetic"]))
-    return 0 if report["pass"] else 1
+    return outcome or (0 if report["pass"] else 1)
 
 
 if __name__ == "__main__":

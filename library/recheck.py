@@ -14,17 +14,31 @@ import urllib.request
 ROOT = Path(__file__).resolve().parents[1]
 TABLE = ROOT / "audit" / "checkpoints.csv"
 CLOSED = TABLE.parent / "followup" / "closed_inputs.csv"
+Q04 = TABLE.parent / "followup" / "q04_inputs.csv"
+PREVIOUS = TABLE.parent / "followup" / "previous_inputs.csv"
 ARTIFACTS = "jjoshua2/qmbl-artifacts/68555adfa58204176e6b44fda5df8758708e7ae8/"
 
 
-def checkpoint(pr):
+def checkpoint(pr, q04=False):
     matches = []
-    for path in (TABLE, CLOSED):
+    for path in (TABLE, CLOSED, Q04):
         with path.open(newline="") as f:
             matches.extend(r for r in csv.DictReader(f) if r["pr"] == str(pr))
     if len(matches) != 1:
         raise ValueError("Expected one archived checkpoint for this PR. See VERIFIER_AUDIT.md.")
-    return matches[0]
+    current = matches[0]
+    if not q04:
+        return current
+    with (Q04.parent / "accelerated.csv").open(newline="") as f:
+        cards = [r for r in csv.DictReader(f) if r["pr"] == str(pr)]
+    with PREVIOUS.open(newline="") as f:
+        prior = [r for r in csv.DictReader(f) if r["pr"] == str(pr)]
+    if len(cards) != 1 or len(prior) > 1:
+        raise ValueError("Expected one archived Q-04 pair for this PR")
+    row = (prior or matches)[0]
+    if row["instance"] != current["instance"] or row["instance"] != cards[0]["instance"]:
+        raise ValueError("Archived Q-04 instance mismatch")
+    return row
 
 
 def digest(p):
@@ -89,6 +103,11 @@ def inputs(row, cache, checkout=None):
         state = check(checkout / row["code_path"], row["state_sha256"])
     else:
         state = materialize(cache, "state.py", row["code_url"], row["state_sha256"])
+        base = row["code_url"].rsplit("/", 1)[0]
+        for name, sha in json.loads(row.get("adjacent_files", "{}")).items():
+            if not name.endswith(".py") or not name[:-3].isidentifier() or name == "state.py":
+                raise ValueError(f"Unexpected adjacent source file {name}")
+            materialize(cache, name, base + "/" + name, sha)
     if host:
         host_sources(row, cache, prefix, checkout)
     url = row["weights_url"]
@@ -107,6 +126,8 @@ def inputs(row, cache, checkout=None):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("pr", type=int)
+    ap.add_argument("--q04", action="store_true",
+                    help="Use the checkpoint matching the accelerated Q-04 scorecards, even if superseded")
     ap.add_argument("--cache", type=Path, default=Path.home() / ".cache" / "qmbl-rechecks")
     ap.add_argument("--checkout", type=Path, help="optional pinned worktree for compiled Python host states")
     ap.add_argument("--dir", type=Path, help="new pair directory")
@@ -118,7 +139,7 @@ def main(argv=None):
     if a.chunk_size is not None and a.chunk_size < 1:
         ap.error("Chunk size must be positive")
     try:
-        row = checkpoint(a.pr)
+        row = checkpoint(a.pr, q04=a.q04)
     except ValueError as e:
         ap.error(str(e))
     if not a.prepare and not a.dir:

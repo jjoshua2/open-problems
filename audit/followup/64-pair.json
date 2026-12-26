@@ -1,0 +1,48 @@
+{
+  "plan.json": {
+    "seeds": [
+      98606401,
+      98606402
+    ],
+    "instance_id": "tJ/square_64_P_h8_J0.4",
+    "inputs": [
+      "--state",
+      "flax:$WORK/cache/64/4b5fa60363094d51b38c535d70384ae5181395180de65af071d828e1b946e0c9/state.py:build_model",
+      "--params",
+      "$WORK/cache/64/4b5fa60363094d51b38c535d70384ae5181395180de65af071d828e1b946e0c9/params.msgpack",
+      "--chunk-size",
+      "512"
+    ],
+    "provenance": {
+      "instance_sha256": "7dc43e319b4b41ab5d8bd755e66d0c4bbece9cd4a1d52fd90e57ca33acb5cc66",
+      "verifier_sha256": "5b4c9567948585cd50097d771b58386a4c2242844010d910bfd62d0afa63c72a",
+      "verifier_commit": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "dependencies": {
+        "python": "3.13.5",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "netket": "3.23.0",
+        "jax": "0.8.3",
+        "jaxlib": "0.8.3",
+        "flax": "0.12.6",
+        "h5py": "3.16.0"
+      },
+      "framework": "flax",
+      "entry_point": "build_model",
+      "state_file_sha256": "03d5a377a05ae9b34639b7c08be52f8ef42f1db9dec47d8b55a97b94edefeb18",
+      "checkpoint_sha256": "4b5fa60363094d51b38c535d70384ae5181395180de65af071d828e1b946e0c9",
+      "kernel_sha256": null,
+      "refresh": false,
+      "spin_burn": null,
+      "spin_chains": null
+    },
+    "instance_file": "$WORK/cache/64/4b5fa60363094d51b38c535d70384ae5181395180de65af071d828e1b946e0c9/instance.json",
+    "reference_file": null,
+    "reference_sha256": null,
+    "mode": "research",
+    "max_hours": 5.0
+  },
+  "first.progress": "77824 131072 1229.5\n",
+  "first.log": "[score] tJ/square_64_P_h8_J0.4: bond exchange 0.75 + site exchange 0.25, 64 chains (t-J, no double occupancy); budget 131072 samples; cap 5.0 h; seed 98606401\n[score] streaming connected configurations through the NetKet kernel\n[score] burn-in 256/256 sweeps per chain, 0.7 min\n[score] local-energy check (block 0): max |dE| 4.26e-14, pass True\n[score] 8192 samples, 3.2 min, E_total -41.277465, sigma_total 0.0243\n[score] 16384 samples, 5.3 min, E_total -41.300607, sigma_total 0.018\n[score] 24576 samples, 7.3 min, E_total -41.298327, sigma_total 0.018\n[score] 32768 samples, 9.1 min, E_total -41.298235, sigma_total 0.0129\n[score] 40960 samples, 10.8 min, E_total -41.299928, sigma_total 0.0126\n[score] 49152 samples, 12.8 min, E_total -41.297235, sigma_total 0.0125\n[score] 57344 samples, 14.7 min, E_total -41.295494, sigma_total 0.0124\n[score] 65536 samples, 16.9 min, E_total -41.296956, sigma_total 0.00873\n[score] 73728 samples, 19.3 min, E_total -41.292491, sigma_total 0.00865\n",
+  "status": "incomplete"
+}

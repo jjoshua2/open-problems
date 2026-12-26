@@ -6,7 +6,7 @@ Use the [agent commands](../../VERIFICATION.md) and [checkpoint audit](../../VER
 
 [PR changes](updates.csv) and [scope changes](scope_delta.csv) extend the [original scope](../scope.csv) through upstream PR #534. Replace on the key `pr,instance` and retain rows absent from the delta. This covers 435 PRs from jjoshua2, including the schema PR #88 and 444 energy entries. At the scan, 389 entries were open and 55 were closed, including merges. The historical [RESULTS table](../../RESULTS.md) still refers to the December 24 inventory. Its labels have been corrected separately.
 
-- 23 PRs changed their reported numbers without changing anything under `state`, including the entry point, source URL and weight hash. Seven are in the flagged set. They are #48, #66, #74, #77, #115, #116 and #133. All seven now quote both seeds and the combined energy of the accelerated first-sampler runs. Retain the old estimates when analyzing why numbers changed. The largest of the seven shifts was +1.99 combined reported errors for #115. The comparison uses quadrature for scale and assumes no covariance.
+- 25 PRs changed their reported numbers without changing anything under `state`, including the entry point, source URL and weight hash. Nineteen use both seeds and the exact energy and error of a Q-04 combination. Another five match the rounded values. The remaining PR, #22, cites a reduced 32,768-sample score. Eight of the 19 exact matches are in the original flagged set. They are #48, #66, #74, #77, #115, #116, #133 and #137. Retain the old estimates when analyzing why numbers changed. The two largest shifts among those eight were +2.01 combined reported errors for #137 and +1.99 for #115. The comparison uses quadrature for scale and assumes no covariance.
 - #16, #68 and the eight #86 entries were merged. #85 was closed without a merge. #527 and #530–534 added six HEG3D states, outside the two defects. The original 44 open checkpoints remain in scope.
 - [QMBL PR #528](https://github.com/quantum-many-body-leaderboard/open-problems/pull/528) proposed results for 11 entries, including #85. The [measurement comparison](qmbl_528.csv) records the files at [b27040f](https://github.com/quantum-many-body-leaderboard/open-problems/tree/b27040f56418b01ebed576565530a0c29e447d1c), with each result's Git blob ID. All 11 match the PR code and checkpoint URLs and reported numbers. The proposal uses two `first` measurements of each state with v1.14.1. The [upstream scorer](https://github.com/quantum-many-body-leaderboard/verifier/blob/9e6849c0638d764c1d3d62969756640047bfc997/qrec_verify/score.py) had the susceptible discard call and its requirements pinned NetKet 3.22.4. The result JSON does not establish the effective warm-up at the runtime site. This caveat concerns the two lattice entries. #68 has an independent exact check and #85 has the sampling-free reference below.
 - Publication was pending at this snapshot. Follow [the maintainer proposal](https://github.com/quantum-many-body-leaderboard/open-problems/pull/529) to keep PRs fixed once measurement begins. Record follow-up checks in the index. Use a new PR for an improved state.
@@ -23,6 +23,41 @@ Run the offline check before refreshing the index. It exits nonzero if either ta
 
 ```bash
 python "$INDEX/library/audit_evidence.py"
+```
+
+### Which parameters were measured?
+
+For **40 of the 55 combinations** the reported parameter fingerprint matches the PR checkpoint in the December 26 scan. For the other **15**, the matching file was on an earlier revision. These are #40, #47, #53, #55, #93, #99, #112, #120, #130, #131, #134, #139, #140, #142 and #145. Five of the earlier energies appeared in the December 24 full columns on #40, #53, #130, #131 and #139. A result on these weights cannot confirm or invalidate the replacement on the same PR.
+
+The runner uses the [original pins](../checkpoints.csv), [additional pins](q04_inputs.csv) and [previous pins](previous_inputs.csv). For each pair we checked the submission metadata at a specific commit, downloaded the NPZ and verified its full SHA-256, then checked the verifier's 16-hex-digit fingerprint of its parameter leaves against both cards. The fingerprint omits source code and parameter names. It is evidence of a match, not proof of how the binary was built. The tables include code and instance hashes. Branch references were resolved to immutable commits, and adjacent Python imports have separate pins. For #42 the entry point already contains the directory in the code URL, so it is used only once.
+
+```bash
+# Inspect the archived Q-04 checkpoint and then the later PR snapshot.
+python "$INDEX/library/recheck.py" 40 --q04 --prepare
+python "$INDEX/library/recheck.py" 40 --prepare
+# Rebuild the fingerprint and warm-up inventory. This fetches pinned inputs.
+python "$INDEX/library/audit_tuning.py" > burn_lengths.csv
+```
+
+### HEG warm-up and lattice warm-up are separate questions
+
+[Recorded stopping points](burn_lengths.csv) compare all 110 first-sampler scorecards with the current HEG warm-up rule. The [historical loop](https://github.com/quantum-many-body-leaderboard/verifier/blob/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be/qrec_verify/continuum.py) records the minimum of `max(2000, 20*N)` but completes whole 50-move chunks. For example a reported 2,260 corresponds to 2,300 actual moves. At the archived final step, the newer [step-dependent rule](../../verifier/qrec_verify/continuum.py) would have kept going in **58 of 110 runs**. These were both seeds on 23 two-dimensional and six three-dimensional entries. The threshold is recomputed as the step changes. It does not predict the final number of moves or establish a bias.
+
+On [#115](115-stops.json) both corrected-kernel replays matched the historical final step at 2,000 moves. The first 40 acceptance counts for each seed also match the corresponding prefix of the longer replay. With step-dependent warm-up the same seeds ran for 3,800 and 3,850 moves. Comparing just those later steps against the archive would incorrectly flag two mismatches. Use `--adaptive` only for this separate sensitivity test. The lattice discard defect concerns whether requested sweeps were actually used.
+
+### Additional historical kernel checks
+
+The earlier checkpoints on #40, #93, #130 and #139 contain a cap on the three-electron term. See the [fixed-input results](previous_kernels.csv) and [reference calculations](previous_kernels.json). Both builds see the same eight uniform configurations. Each test compares log amplitude and wrapped phase to the isolated submitted state. A separate FP64 directional derivative check compares total kinetic energy, including when the amplitude check fails. Only completed comparisons appear.
+
+The [sampled checks](sampled_heg.csv) and [raw diagnostics](sampled_heg.json) use a fresh seed of `9182000 + PR` and four chains with 64 retained draws each. They use the corrected kernel, step-dependent warm-up and verifier Ewald energy. We check every retained log amplitude and phase against the packaged JAX state, then evaluate the old kernel on those identical positions. The log-amplitude range removes a constant normalization shift. The signed mean, RMS and maximum absolute kinetic differences are in microhartrees per electron. These are **fixed-position differences**, not the bias of a complete run. An old sampler could draw from a different distribution. Use the larger of the between-chain and 16-draw block errors as a rough sensitivity scale. The estimates are too short to establish precision or rank states.
+
+For the archived #40 weights, the old maximum log-amplitude error was 8.51 on the uniform positions. The maximum total kinetic error was 0.183 Ha, versus 5.64e−14 Ha with the corrected kernel. On the 256 sampled positions the old kinetic energy differed by 158 µHa/e RMS, and all corrected log amplitudes agreed with the packaged state to within 1.6e−13.
+
+```bash
+python "$INDEX/library/replay_heg.py" 40 --q04 --low-memory --dir checks/40-new
+# A nonzero exit is expected here.
+python "$INDEX/library/replay_heg.py" 40 --q04 --low-memory --old --dir checks/40-old
+python "$INDEX/library/heg_sensitivity.py" 40 --q04 --repeat --compare-old --dir checks/40-draws
 ```
 
 ### Which kernel fits the historical runs?
@@ -69,7 +104,7 @@ The [checked state](https://github.com/jjoshua2/qmbl-artifacts/blob/68555adfa582
 
 ### Reproduce
 
-Use the [index environment](../../VERIFICATION.md) and a new working directory outside this branch. The runner now accepts the [closed historical inputs](closed_inputs.csv) for #64 and #85 as well as the original queue. The historical #64 t-J state remains provisional.
+Use the [index environment](../../VERIFICATION.md) and a new working directory outside this branch. The runner now accepts the [closed historical inputs](closed_inputs.csv) for #64 and #85 as well as the original queue. See the pair results below for the historical #64 t-J state.
 
 ```bash
 python "$INDEX/library/gutzwiller_reference.py" "$(python "$INDEX/library/recheck.py" 85 --prepare)"
@@ -79,7 +114,7 @@ python "$INDEX/library/test_gutzwiller_reference.py"
 
 ## New runs
 
-These attempts started on the [pinned research-stable 2.1 build](https://github.com/jjoshua2/verifier/commit/71ff5a2be62c46ebd2417a82a247acbdadc0601e). Each uses the original submitted state and the pinned problem file. The archive removes host names and shortens working paths. These runs omit a separate `--configs` file.
+The #39 and #85 pair attempts and spin screens use [research-stable 2.1](https://github.com/jjoshua2/verifier/commit/71ff5a2be62c46ebd2417a82a247acbdadc0601e). The [#64 attempt](64-pair.json) uses [2.2](https://github.com/jjoshua2/verifier/commit/93bfcc4760c29f6d48468a032815febfd22f6ccd) with seeds 98606401 and 98606402. The HEG diagnostics record the build in each run. Each uses the original submitted state and the pinned problem file. The archive removes host names and shortens working paths. These runs omit a separate `--configs` file.
 
 - [Step replays](tuning.csv) and [per-chunk acceptance counts](trajectories.json) compare archived warm-ups under both kernels. Only completed two-seed comparisons are tabulated. Both seeds for each of #39, #48 and #249 reproduced the corrected step exactly. Every old step differed.
 - [NetKet windows](netket.csv) and [raw cards](spin_cards.json) use the actual packaged JAX state and the verifier's second sampler. Each window retains 64 draws per chain. Use the same seed and chain count while changing the requested warm-up. This deliberately reproduces the short length on a working sampler. It cannot reconstruct the random stream of an earlier NetKet version. The 16-chain #183 short-minus-long result was −0.000600 per site. Its sign differed from the earlier staged-acceptance test. Both windows warned about chain count, mixing, effective sample size and tails. Four-chain windows fail the chain-count gate by design. Keep their other failures and warnings visible. There is no independent error estimate for a paired difference in these marginal scorecards.

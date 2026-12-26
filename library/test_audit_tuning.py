@@ -1,0 +1,89 @@
+"""Check warm-up boundaries, accelerator history and the pin selected by --q04."""
+import csv
+import importlib.util
+import json
+from pathlib import Path
+import sys
+import unittest
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import recheck
+
+
+def read(path):
+    with path.open(newline="") as f:
+        return list(csv.DictReader(f))
+
+
+class Checkpoints(unittest.TestCase):
+    def test_q04_pins_are_unambiguous(self):
+        cards = read(recheck.Q04.parent / "accelerated.csv")
+        older = {r["pr"]: r for r in read(recheck.PREVIOUS)}
+        self.assertEqual(len({x["pr"] for x in cards}), len(cards))
+        self.assertTrue(older.keys() <= {x["pr"] for x in cards})
+        for card in cards:
+            n = card["pr"]
+            current = recheck.checkpoint(n)
+            run = recheck.checkpoint(n, q04=True)
+            self.assertEqual(run["instance"], card["instance"])
+            self.assertEqual(current["weights_sha256"] != run["weights_sha256"], n in older)
+            for row in (current, run):
+                self.assertIn(row["code_commit"], row["code_url"])
+                self.assertRegex(row["code_commit"], "^[0-9a-f]{40}$")
+                for name in ("state_sha256", "weights_sha256", "instance_sha256"):
+                    self.assertRegex(row[name], "^[0-9a-f]{64}$")
+                for name, sha in json.loads(row.get("adjacent_files", "{}")).items():
+                    self.assertTrue(name.endswith(".py") and name[:-3].isidentifier())
+                    self.assertRegex(sha, "^[0-9a-f]{64}$")
+        self.assertEqual(recheck.checkpoint(40, q04=True)["category"], "capped-sjb")
+        self.assertEqual(recheck.checkpoint(40)["category"], "q04-accelerated")
+        with self.assertRaises(ValueError):
+            recheck.checkpoint(85, q04=True)
+
+
+@unittest.skipUnless(importlib.util.find_spec("numpy"), "requires numpy")
+class Tuning(unittest.TestCase):
+    def test_same_draws_use_phase_wrap_and_per_particle_units(self):
+        import numpy as np
+        from heg_sensitivity import on_same_draws
+        new = {"logpsi": np.array([1 + 1j*np.pi, 2]), "kinetic": np.array([-1., 3.])}
+        result = on_same_draws(new, np.array([3 - 1j*np.pi, 4]), np.array([3., 1.]), 2)
+        self.assertEqual(result["log_abs_range"], 0.)
+        self.assertAlmostEqual(result["phase_max"], 0.)
+        self.assertEqual(result["kinetic_mean_per_e"], .5)
+        self.assertAlmostEqual(result["kinetic_rms_per_e"], np.sqrt(2.5))
+        with self.assertRaises(ValueError):
+            on_same_draws(new, new["logpsi"], np.array([0., np.nan]), 2)
+
+    def test_history_takes_full_chunks(self):
+        from replay_tuning import historical_moves
+        self.assertEqual(historical_moves(57, 2000), 2000)
+        self.assertEqual(historical_moves(102, 2040), 2050)
+        self.assertEqual(historical_moves(113, 2260), 2300)
+        with self.assertRaises(ValueError):
+            historical_moves(113, 2300)
+
+    def test_steps_from_cards(self):
+        from audit_tuning import check_step
+        rows = read(recheck.Q04.parent / "burn_lengths.csv")
+        self.assertEqual(len(rows), 2 * len(read(recheck.Q04.parent / "accelerated.csv")))
+        self.assertEqual(len({(r["pr"], r["seed"]) for r in rows}), len(rows))
+        for row in rows:
+            card = recheck.check(recheck.ROOT / row["scorecard"], row["scorecard_sha256"])
+            record = json.loads(card.read_text())
+            for k, v in check_step(record).items():
+                self.assertEqual(str(v), row[k])
+            self.assertEqual(row["state_hash"], record["state_hash"])
+            ck = recheck.checkpoint(row["pr"], q04=True)
+            self.assertEqual(row["matched_checkpoint_sha256"], ck["weights_sha256"])
+            self.assertEqual(row["matched_code_commit"], ck["code_commit"])
+            if row["pr"] in ("39", "115"):
+                self.assertEqual(row["would_continue"] == "True", row["pr"] == "115")
+        with self.assertRaises(ValueError):
+            check_step(dict(record, step_bohr=float("nan")))
+        with self.assertRaises(ValueError):
+            check_step(dict(record, variant="second"))
+
+
+if __name__ == "__main__":
+    unittest.main()

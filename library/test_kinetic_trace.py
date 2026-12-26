@@ -16,6 +16,8 @@ class TraceTests(unittest.TestCase):
         import kinetic_trace as trace
         with recheck.TABLE.open(newline="") as f:
             rows = {int(r["pr"]): r["state_sha256"] for r in csv.DictReader(f)}
+        with recheck.PREVIOUS.open(newline="") as f:
+            rows.update({int(r["pr"]): r["state_sha256"] for r in csv.DictReader(f)})
         for n, sha in trace.PINS.items():
             self.assertEqual(sha, rows[n])
         with tempfile.TemporaryDirectory() as d:

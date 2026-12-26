@@ -17,7 +17,8 @@ before crediting historical passes. Preserve entry branches under measurement.
 A version label on a scorecard cannot establish which evaluator ran. For accelerated HEG results,
 record the kernel commit and compare amplitudes, phases and kinetic energies against the
 packaged state. Recheck archived inputs with `python "$INDEX/library/recheck.py" PR --dir NEW`.
-Use the live files instead if the checkpoint has changed. Keep diagnostic screens out of pairs.
+For a Q-04 reproduction add `--q04`. This selects earlier weights on 15 PRs. Match both the
+checkpoint and source before applying a result to a live entry. Keep screens out of pairs.
 
 Label the default result **research only**. A successful local run with the unchanged
 `--upstream` scorer is **own verifier run**. Only QMBL can report an official measurement.

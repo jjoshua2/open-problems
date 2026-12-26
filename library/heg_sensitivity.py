@@ -1,8 +1,8 @@
 """Run a reduced HEG diagnostic after checking the archived fast evaluator. Never combine as a pair."""
 import argparse
-import csv
 import hashlib
 import json
+import multiprocessing
 import os
 from pathlib import Path
 import shutil
@@ -88,11 +88,12 @@ def score(cell, samples, kinetic, plan, ct):
                 early=float(e[:, :half].mean()), late=float(e[:, half:].mean()))
 
 
-def run(row, inputs, top, out, ct, revision):
+def run(row, inputs, top, out, ct, revision, repeat=False):
     k, inst, lib = replay.load_kernel(top, inputs, row)
     cell = ct.cell_from_instance(inst)
     n = int(row["pr"])
-    plan = dict(diagnostic_only=True, claim_ready=False, pr=n, seed=8272000+n, chains=4, keep=32,
+    plan = dict(diagnostic_only=True, claim_ready=False, pr=n, seed=(9182000 if repeat else 8272000)+n,
+                chains=4, keep=64 if repeat else 32,
                 checkpoint=row["weights_sha256"], state=row["state_sha256"], instance=row["instance_sha256"],
                 library_sha256=lib, kernel=replay.FIXED, verifier=revision,
                 description="NumPy Gaussian all-electron Metropolis, verifier warm-up rule and Ewald operator")
@@ -124,16 +125,60 @@ def check_samples(out, args):
     return result
 
 
+def on_same_draws(new, old, old_kinetic, n):
+    """Describe a change of evaluator at fixed points, never a change of sampled mean."""
+    delta = old - new["logpsi"]
+    kinetic = (old_kinetic - new["kinetic"]) / n
+    if not np.isfinite(delta).all() or not np.isfinite(kinetic).all():
+        raise ValueError("Non-finite cross-check")
+    # An additive constant in log|psi| has no effect on a Metropolis ratio.
+    return dict(samples=len(delta), log_abs_max=float(np.max(abs(delta.real))),
+                log_abs_range=float(np.ptp(delta.real)),
+                phase_max=float(np.max(abs(np.angle(np.exp(1j * delta.imag))))),
+                kinetic_mean_per_e=float(kinetic.mean()),
+                kinetic_rms_per_e=float(np.sqrt(np.mean(kinetic**2))),
+                kinetic_max_abs_per_e=float(np.max(abs(kinetic))))
+
+
+def evaluate_old(row, cache, out):
+    """A clean process keeps the two Python loaders and binaries separate."""
+    k, inst, lib = replay.load_kernel(out / "old", cache, row)
+    with np.load(out / "samples.npz", allow_pickle=False) as z:
+        x = z["x"]
+        sign, la = k.logpsi(x)
+        if not (np.abs(sign) == 1).all():
+            raise ValueError("Invalid old sign")
+        logabs, lap, grad2 = k.lap(x)
+        np.testing.assert_allclose(logabs, la, rtol=0, atol=1e-8, equal_nan=False)
+        report = on_same_draws(z, la + 1j * np.angle(sign + 0j), -0.5 * (lap + grad2), inst["n_sites"])
+        report.update(kernel=replay.OLD, library_sha256=lib, diagnostic_only=True,
+                      position_sha256=hashlib.sha256(x.tobytes()).hexdigest())
+    (out / "old.json").write_text(json.dumps(report, indent=2, allow_nan=False) + "\n")
+
+
+def sources(cache, root, revision):
+    (root / "kernels").mkdir(parents=True, exist_ok=False)
+    pins = json.loads((recheck.TABLE.parent / "sources.json").read_text())[revision]
+    for f, sha in pins.items():
+        src = recheck.materialize(cache / "sources" / revision, f, replay.SOURCE.format(revision, f), sha)
+        shutil.copyfile(src, root / "kernels" / f)
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("pr", type=int)
+    p.add_argument("--q04", action="store_true", help="Use the archived Q-04 weights if replaced")
+    p.add_argument("--repeat", action="store_true", help="Separate preassigned seed and 64 draws per chain")
+    p.add_argument("--compare-old", action="store_true", help="Evaluate the old kernel on these same draws")
     p.add_argument("--dir", type=Path, required=True)
     p.add_argument("--cache", type=Path, default=Path.home() / ".cache" / "qmbl-rechecks")
     a = p.parse_args()
     if not __debug__ or os.environ.get("KDEF") or os.environ.get("KTAG"):
         p.error("Require assertions and default compiler settings")
-    with recheck.TABLE.open(newline="") as f:
-        row = next((r for r in csv.DictReader(f) if int(r["pr"]) == a.pr), None)
+    try:
+        row = recheck.checkpoint(a.pr, q04=a.q04)
+    except ValueError as e:
+        p.error(str(e))
     if not row or row["category"] not in {"capped-sjb", "capped-flow", "crowding-backflow"}:
         p.error("Only archived HEG states are supported")
     os.environ["JAX_ENABLE_X64"] = "1"
@@ -145,13 +190,19 @@ def main():
     cache = (a.cache / str(a.pr) / row["weights_sha256"]).resolve()
     args = recheck.inputs(row, cache)
     out = a.dir.resolve()
-    (out / "kernels").mkdir(parents=True, exist_ok=False)
-    pins = json.loads((recheck.TABLE.parent / "sources.json").read_text())[replay.FIXED]
-    for f, sha in pins.items():
-        src = recheck.materialize(a.cache / "sources" / replay.FIXED, f, replay.SOURCE.format(replay.FIXED, f), sha)
-        shutil.copyfile(src, out / "kernels" / f)
-    result = run(row, cache, out, out, ct, revision)
+    sources(a.cache, out, replay.FIXED)
+    result = run(row, cache, out, out, ct, revision, repeat=a.repeat)
     result["sampled_reference"] = check_samples(out, args)
+    if a.compare_old:
+        sources(a.cache, out / "old", replay.OLD)
+        child = multiprocessing.get_context("spawn").Process(target=evaluate_old, args=(row, cache, out))
+        child.start()
+        child.join()
+        if child.exitcode != 0:
+            raise RuntimeError(f"Old evaluator exited {child.exitcode}")
+        result["old_on_corrected_draws"] = json.loads((out / "old.json").read_text())
+        if result["sampling"]["position_sha256"] != result["old_on_corrected_draws"]["position_sha256"]:
+            raise ValueError("Cross-check did not use the same configurations")
     print(json.dumps(result, indent=2, allow_nan=False))
 
 

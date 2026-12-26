@@ -1,6 +1,5 @@
 """Replay archived Q-04 tuning under a specific pinned kernel. No energies are measured."""
 import argparse
-import csv
 import hashlib
 import json
 import math
@@ -40,7 +39,15 @@ def archive(pr, inst):
     return pairs[0]
 
 
-def replay(k, cell, card):
+def historical_moves(n, reported):
+    """v1.14.3 records the minimum, then runs whole 50-move chunks."""
+    minimum = max(2000, 20 * n)
+    if reported != minimum:
+        raise ValueError(f"Expected {minimum} moves, found {reported}")
+    return 50 * ((minimum + 49) // 50)
+
+
+def replay(k, cell, card, adaptive=False):
     import jax
     import jax.numpy as jnp
     from qrec_verify import continuum as ct, molecule as mol
@@ -63,9 +70,11 @@ def replay(k, cell, card):
         raise ValueError("Invalid initial amplitude")
     step = 0.3 * float(np.mean(np.linalg.norm(cell.A, axis=1))) / n ** (1.0 / dim)
     start_step = step
-    minimum = max(ct.HEG["n_burn"], 20 * n)
+    minimum = card["n_burn"]
+    historical = historical_moves(n, minimum)
     hits = []
-    while len(hits) * 50 < ct.burn_moves(cell, step, minimum, ct.HEG["burn_paths"]):
+    while len(hits) * 50 < (ct.burn_moves(cell, step, minimum, ct.HEG["burn_paths"])
+                            if adaptive else historical):
         key, sub = jax.random.split(key)
         moves, thresholds = rnd(sub)
         x, la, acc = k.run(x, la, float(step), np.asarray(moves), np.asarray(thresholds), cell.A)
@@ -77,22 +86,27 @@ def replay(k, cell, card):
     return dict(seed=card["seed"], start_step=start_step, step_bohr=step, archived_step_bohr=saved,
                 n_burn=50 * len(hits), archived_n_burn=card["n_burn"], accepted_by_chunk=hits,
                 end_position_sha256=hashlib.sha256(x.tobytes()).hexdigest(),
-                matches=len(hits) * 50 == card["n_burn"] and math.isclose(step, saved, rel_tol=1e-12))
+                matches=len(hits) * 50 == historical and math.isclose(step, saved, rel_tol=1e-12))
 
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("pr", type=int)
+    p.add_argument("--q04", action="store_true", help="Use the earlier Q-04 weights if replaced")
     p.add_argument("--dir", type=Path, required=True)
     p.add_argument("--cache", type=Path, default=Path.home() / ".cache" / "qmbl-rechecks")
     p.add_argument("--old", action="store_true")
+    p.add_argument("--adaptive", action="store_true",
+                   help="Use the newer step-dependent stop for a sensitivity check only")
     a = p.parse_args()
     if not __debug__ or os.environ.get("KDEF") or os.environ.get("KTAG"):
         p.error("Require assertions and default compiler configuration")
-    with recheck.TABLE.open(newline="") as f:
-        row = next((r for r in csv.DictReader(f) if int(r["pr"]) == a.pr), None)
+    try:
+        row = recheck.checkpoint(a.pr, q04=a.q04)
+    except ValueError as e:
+        p.error(str(e))
     if not row or row["category"] not in {"capped-sjb", "capped-flow", "crowding-backflow"}:
-        p.error("Use an archived square HEG2D checkpoint")
+        p.error("Use a flagged square HEG2D entry. Include --q04 for a replaced checkpoint.")
     pair = archive(a.pr, row["instance"])
     sys.path.insert(0, str(recheck.ROOT / "verifier"))
     import jax
@@ -113,9 +127,10 @@ def main():
     result = dict(diagnostic_only=True, pr=a.pr, instance=row["instance"], kernel=rev, library_sha256=lib,
                   state_sha256=row["state_sha256"], checkpoint_sha256=row["weights_sha256"],
                   verifier=(recheck.ROOT / "verifier" / "REVISION").read_text().strip(),
-                  jax=jax.__version__, trajectories=[])
+                  jax=jax.__version__, stopping_rule="adaptive" if a.adaptive else "v1.14.3",
+                  trajectories=[])
     for path, card in pair:
-        record = replay(k, cell, card)
+        record = replay(k, cell, card, adaptive=a.adaptive)
         record.update(scorecard=str(path.relative_to(recheck.ROOT)), scorecard_sha256=recheck.digest(path))
         result["trajectories"].append(record)
         print(a.pr, rev[:8], record["seed"], record["step_bohr"], record["archived_step_bohr"],

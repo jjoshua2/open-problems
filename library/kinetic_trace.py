@@ -14,12 +14,15 @@ import numpy as np
 # Direct access to the JAX function is needed for forward differentiation.
 # Restrict that access to the exact source text reviewed for this audit.
 SIMPLE = {
+    40: "2c6861fbdba797b4205c5ad9f99cd47a7262aeba0402746113247c0dfc08ebac",
+    130: "df7b877f6787e29c86532e3ef37ddf3ce714df1e2b68bcd2a3e05a96d12e5f84",
+    139: "f3f816375fb4c24bfc4ed3ca7e140bbce26644dad3edd16e36aad8b0333f7ea7",
     48: "9a939c6dd810360647ed2c2132af3f346f04637232ea13e07af1aa17faacb245",
     74: "c743cfee6b3b9ed52ddc8f0f7bc947d318b06627104ff299f4bc1127a18498dd",
     141: "97c9fdfdbc310fff0831c8d60ba04795fe08ec590158a0bb20442e6afd15bf08",
     358: "782f23636b4d422a021411fd17e5046c2988fcd2bfbbf107bf27494247e7ad7f",
 }
-FLOW = dict.fromkeys((63, 96, 98, 114, 115, 116, 151, 152, 158, 336),
+FLOW = dict.fromkeys((63, 93, 96, 98, 114, 115, 116, 151, 152, 158, 336),
                      "00a7fc399797fce6a158707eb183e38daa25c875ba3ece632f0379bd3dffe15a")
 PINS = {**SIMPLE, **FLOW}
 
