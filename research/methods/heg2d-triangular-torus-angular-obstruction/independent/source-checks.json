@@ -1,0 +1,118 @@
+{
+  "sources": {
+    "hashes": [
+      [
+        "README.md",
+        true
+      ],
+      [
+        "verify.js",
+        true
+      ],
+      [
+        "selection.json",
+        true
+      ],
+      [
+        "rows.json",
+        true
+      ],
+      [
+        "sources.json",
+        true
+      ]
+    ],
+    "source": [
+      {
+        "id": "HEG2D/triangular_16_P_16_0_30",
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "788c400bcce90b5f69fbc236d712d143ca0f8eb8",
+        "match": true,
+        "params": {
+          "N_up": 16,
+          "N_dn": 0,
+          "rs": 30,
+          "twist": "Gamma"
+        }
+      },
+      {
+        "id": "HEG2D/triangular_16_P_16_0_30",
+        "ref": "main",
+        "sha": "788c400bcce90b5f69fbc236d712d143ca0f8eb8",
+        "match": true,
+        "params": {
+          "N_up": 16,
+          "N_dn": 0,
+          "rs": 30,
+          "twist": "Gamma"
+        }
+      },
+      {
+        "id": "HEG2D/triangular_91_P_91_0_30",
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "fcce5884a6e345a7bbf7501f558d629e776ecb11",
+        "match": true,
+        "params": {
+          "N_up": 91,
+          "N_dn": 0,
+          "rs": 30,
+          "twist": "Gamma"
+        }
+      },
+      {
+        "id": "HEG2D/triangular_91_P_91_0_30",
+        "ref": "main",
+        "sha": "fcce5884a6e345a7bbf7501f558d629e776ecb11",
+        "match": true,
+        "params": {
+          "N_up": 91,
+          "N_dn": 0,
+          "rs": 30,
+          "twist": "Gamma"
+        }
+      }
+    ],
+    "anchors": [
+      {
+        "id": "HEG2D/triangular_16_P_16_0_30",
+        "match": true,
+        "priorByte": true
+      },
+      {
+        "id": "HEG2D/triangular_91_P_91_0_30",
+        "match": true,
+        "priorByte": true
+      }
+    ],
+    "refs": {
+      "4c0d3af0fdd2bcbc2cc8f689e3e86d13ee0ad1f6": {
+        "hash": "4c0d3af0fdd2bcbc2cc8f689e3e86d13ee0ad1f6",
+        "raw": "{\"scope\":\"Final exact screen after exploratory HNF geometry selection; primary N16 rs30, heldout geometry N91 rs30, no energy optimizer. Local orientation-independent tagged count g_i: unordered distinct neighbor pairs within physical 2 r_s with cosine in closed [2/5,3/5]. Strict competitors and commensurate triangular references plus a fixed distorted control. Require same frozen c=−rs U+K/rs and one real/reciprocal reserve; classical only, not kinetic feasible.\",\"rows\":[{\"id\":\"HEG2D/triangular_16_P_16_0_30\",\"rs\":\"30/1\",\"U\":\"-718633569/781250000\",\"K\":\"1020262142381230694972241267/1000000000000000000000000000\",\"c\":\"1449923138907322139214303234919146213733454231175364769537491800185053111752065629786412011191860021503211/1520059112627059523004536130141041216605055874266525251806311743488000000000000000000000000000000000000000\",\"source\":\"788c400bcce90b5f69fbc236d712d143ca0f8eb8\",\"N\":16,\"oblique\":[[4,-1],[0,4]],\"triangle\":[[4,0],[0,4]],\"control\":[[4,-2],[0,4]]},{\"id\":\"HEG2D/triangular_91_P_91_0_30\",\"rs\":\"30/1\",\"U\":\"-91897470237/100000000000\",\"K\":\"497050787313932902678784207/497656250000000000000000000\",\"c\":\"2173029710335252760471723120104022422773721107835411409856463986346924542377469871075781661833639033202592067078009924937420551/2281953077944958269217242348786909365620654753946909339455039099407456841683669578940416000000000000000000000000000000000000000\",\"source\":\"fcce5884a6e345a7bbf7501f558d629e776ecb11\",\"N\":91,\"oblique\":[[7,-7],[3,10]],\"triangle\":[[10,1],[-1,9]],\"control\":[[13,0],[0,7]]}],\"thresholds\":{\"R\":\"2\",\"cos\":[\"2/5\",\"3/5\"],\"geometry\":\"minimum torus period>4; pair images unique; exact integer Gram; all q outside [-3,3]^2 excluded by certified lower quadratic when available; elongated control geometry separately.\"}}"
+      },
+      "43c84c80a983021b7bdcf461b02f909bd56544d8": {
+        "hash": "43c84c80a983021b7bdcf461b02f909bd56544d8",
+        "raw": "{\n  \"original\": \"6dcb9a248f833408aa40c65734cd2dd7a76ea71b\",\n  \"scope\": \"notation only; exact C versus outward upper, no numerical changes\",\n  \"files\": {\n    \"selection.json\": \"408411375ef88902e057cbfd0264191c193797db\",\n    \"README.md\": \"921f27255b3d7bae16ddf0f88ec285e39529e1e4\",\n    \"verify.js\": \"6f0601dee7cd52b902c8dc0d529933f2bf9179a3\",\n    \"rows.json\": \"c36c18d5b3d640f085730c90366393aa7c4614d6\",\n    \"source.json\": \"77be1c8c9a687a1933c169c2984a9ba7382f47b4\",\n    \"prior-count.json\": \"cbad15f5e88f84cce19e3176bbdf388cbd7ab585\",\n    \"prior-cross.json\": \"b9962cdd7c8e6662b5b55bc15c0eb699da5051f8\",\n    \"README.original.md\": \"da475e2fd6d368824a36788f885afd449077aa3a\",\n    \"ERRATUM.md\": \"5dc1b3ebec02a25fcab21707225a6d4dc2d0e14c\"\n  }\n}"
+      },
+      "4816f993e8dd78ed6a46094d156a253502c2d99a": {
+        "hash": "4816f993e8dd78ed6a46094d156a253502c2d99a",
+        "raw": "{\n  \"status\": \"author exact pending independent audit\",\n  \"scope\": \"general weighted frame/alias theorem with finite heldout triangular parity events\",\n  \"counts\": {\n    \"actual\": 4,\n    \"officialReads\": 8,\n    \"aliasRows\": 8,\n    \"aliasStrict\": 8,\n    \"purityRows\": 72,\n    \"purityWin\": 12,\n    \"purityRescue\": 4,\n    \"purityNonwin\": 60,\n    \"bothTrivial\": 46\n  },\n  \"files\": {\n    \"selection.json\": \"63f94d637c43a9187d69a9393294732ba695c0c2\",\n    \"shape-inputs.json\": \"9aae8f4b787eb26a13db599f13da220cb6819181\",\n    \"README.md\": \"d1356b199322ae265a54b845e9e934d84cd49011\",\n    \"weights.js\": \"6f84e48a7cb74ad108834b46bc9027ee8628b75e\",\n    \"verify.js\": \"5dadf6b771ae0f27fde4dda9a83c579aa20b6648\",\n    \"controls.js\": \"e20948aafad2a7100501bbc12f9109d425721374\",\n    \"controls.json\": \"3f43f0dca8cc3de9858a52bc61cdc11a404dc32a\",\n    \"weight-rows.json\": \"ff88852b9e636345091511d71b0c401019b0afa6\",\n    \"rows.json\": \"dbd0435f42902d53937aa4ff13a1f476f591caf5\",\n    \"sources.json\": \"0eb71cb9ed809abbb54f7977a6c42403a3f0ebd8\"\n  }\n}"
+      },
+      "a8b193fcd840fa70f709f0a0d2ae82ef4d9758ef": {
+        "hash": "a8b193fcd840fa70f709f0a0d2ae82ef4d9758ef",
+        "raw": "{\n  \"scope\": \"Independent full PASS planar momentum diagonal/Wick finite and compatible triangular TDL-first dilute mixture\",\n  \"author\": \"bb1a88a7260f4cb20711133e6d2b11c9c4ddf170\",\n  \"files\": {\n    \"credited-SHA-decoder.js\": \"e51a8bac6f61ddcdabd1ddc4e89f865913e11826\",\n    \"INDEPENDENT_AUDIT.md\": \"3e4efe8d053e068fe98daa264ce56b4a46bfbaa4\",\n    \"alternate.js\": \"66988079a3dac4cc16bf716bbf4fc1f0b4a3b5c2\",\n    \"independent-gzip.js\": \"fb0aa1af88dc9270a1cb5496b43faa4035d8c76b\",\n    \"alternate-results.json\": \"6b4fda08af245a480e5b15ddf226892f1980c51a\",\n    \"sources-live.json\": \"94691d3f56f79bde15e6e9d0aa3c24252403cb4a\",\n    \"anchors-live.json\": \"65a00a84faca399dabedc8c949f66f2148d97df9\"\n  }\n}"
+      }
+    }
+  },
+  "cDifference": [
+    {
+      "id": "HEG2D/triangular_16_P_16_0_30",
+      "strict": true,
+      "diff": 1.7881952606259363e-11
+    },
+    {
+      "id": "HEG2D/triangular_91_P_91_0_30",
+      "strict": true,
+      "diff": 2.9842319578513155e-11
+    }
+  ]
+}

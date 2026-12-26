@@ -1,0 +1,52 @@
+{
+  "pass": true,
+  "controls": {
+    "stress": [
+      {
+        "id": "HEG2D/triangular_16_P_16_0_30",
+        "typ": "oblique",
+        "hypothetical_c": "221/200",
+        "pass": false,
+        "fail": true
+      },
+      {
+        "id": "HEG2D/triangular_16_P_16_0_30",
+        "typ": "triangle",
+        "hypothetical_c": "221/200",
+        "pass": true,
+        "fail": false
+      },
+      {
+        "id": "HEG2D/triangular_16_P_16_0_30",
+        "typ": "control",
+        "hypothetical_c": "221/200",
+        "pass": false,
+        "fail": true
+      },
+      {
+        "id": "HEG2D/triangular_91_P_91_0_30",
+        "typ": "oblique",
+        "hypothetical_c": "221/200",
+        "pass": false,
+        "fail": true
+      },
+      {
+        "id": "HEG2D/triangular_91_P_91_0_30",
+        "typ": "triangle",
+        "hypothetical_c": "221/200",
+        "pass": true,
+        "fail": false
+      },
+      {
+        "id": "HEG2D/triangular_91_P_91_0_30",
+        "typ": "control",
+        "hypothetical_c": "221/200",
+        "pass": false,
+        "fail": true
+      }
+    ],
+    "rejected": true
+  },
+  "geometry": 6,
+  "shell": 6
+}
