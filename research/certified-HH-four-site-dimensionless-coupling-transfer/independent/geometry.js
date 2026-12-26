@@ -1,0 +1,11 @@
+function reconstruct(rows){const gcd=(a,b)=>b?gcd(b,a%b):a<0n?-a:a,F=(a,b)=>{let g=gcd(a,b);return [String(a/g),String(b/g)]};
+let sector=[];for(let k of [1,2,3,4]){let reps=new Map;for(let u=0;u<=k;u++)for(let d=0;d<=k;d++){let orbit=[[u,d],[d,u],[k-u,k-d],[k-d,k-u]],v=orbit.filter(([a,b])=>a<=b&&a+b<=k);if(!v.length)throw Error("sector");let key=v[0].join(":");if(v.some(x=>x.join(":")!==key))throw Error("ambig");reps.set(key,(reps.get(key)||0)+1)}sector.push({k,reps:Object.fromEntries(reps)});}
+let out=[];for(let t of rows){let j=JSON.parse(t.res[0].content),N=j.n_sites,U=j.params.U,bc=j.boundary,B=100000000000n,G=BigInt(t.res[0].content.match(/"g":\s*(\d+\.\d+)/)[1].replace(".","")),wn=[2,3,3,2],dn=[1,26,26,1],siteW=Array(N).fill(0),siteD=Array(N).fill(0),edge=Array(bc==="A"?N:N-1).fill(0),cnt=[0,0,0,0,0],wrap=0;
+for(let a=bc==="A"?0:-3;a<N;a++){let path=[];for(let s=0;s<4;s++){let x=a+s;if(bc==="A")x=(x+N)%N;if(x<0||x>=N)continue;path.push([x,s]);siteW[x]+=wn[s];siteD[x]+=dn[s]}if(!path.length||new Set(path.map(z=>z[0])).size!==path.length)throw Error("path");cnt[path.length]++;
+let phase=1;for(let z=0;z<path.length-1;z++){let x=path[z][0],y=path[z+1][0];if(y!==(x+1)%N)throw Error("path edge");edge[x]++;let sign=bc==="A"&&x===N-1?-1:1;if(sign===-1)wrap++;let next=phase*sign;if(phase*sign*next!==1)throw Error("gauge");phase=next;}
+if(bc==="O"&&path.map(x=>x[1]).join(",")!==Array.from({length:path.length},(_,i)=>i).join(",")&&path.map(x=>x[1]).join(",")!==Array.from({length:path.length},(_,i)=>3-i).reverse().join(","))throw Error("clip");}
+if(siteW.some(x=>x!==10)||siteD.some(x=>x!==54)||edge.some(x=>x!==3)||wrap!==(bc==="A"?3:0))throw Error("cover");
+let ell=U===2?[0,0,-427,-510,-565]:[0,0,-446,-543,-603],local=cnt.reduce((a,c,i)=>a+BigInt(c*ell[i]),0n),n=BigInt(N),shift=5n*BigInt(U)*B*B-4n*G*G,den=10000n*B*B,total=shift*n*1000n+local*10n*B*B,siteDen=den*n;let id=j.instance_id,[oldP,oldQ]=t.line.split(",")[1].split("/").map(BigInt),gain=total*oldQ-oldP*siteDen;
+out.push({U,N,bc,id,total:F(total,den),site:F(total,siteDen),prior:[String(oldP),String(oldQ)],gain:F(gain,siteDen*oldQ),strict:gain>0n,cnt,wrap,siteW:[...new Set(siteW)],siteD:[...new Set(siteD)],edge:[...new Set(edge)]})}
+return {sector,out};}
+if(typeof module!=="undefined")module.exports={reconstruct};

@@ -1,0 +1,13 @@
+function decode48(s){let chars="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/", lut=Object.fromEntries([...chars].map((c,i)=>[c,i]));if(s.length%8)throw Error("bad length");let out=[];for(let i=0;i<s.length;i+=8){let bytes=[];for(let j=0;j<8;j+=4){let a=[0,1,2,3].map(k=>lut[s[i+j+k]]);if(a.some(x=>x===undefined))throw Error("bad char");bytes.push(a[0]*4+(a[1]>>4),(a[1]&15)*16+(a[2]>>2),(a[2]&3)*64+a[3]);}let v=bytes.reduceRight((v,b)=>256n*v+BigInt(b),0n);if(v<=0n||v>=2n**48n)throw Error("uint48");out.push(v)}return out;}
+function alternate(t,Q,ell=t.ell){const pc=x=>{let n=0;for(;x;x&=x-1)n++;return n};const k=t.k,M=t.M,B=100000000000n,S=2700n*B*B,g=BigInt(t.G),U=BigInt(t.U);
+const ws=[2n,3n,3n,2n].slice(0,k),ds=[1n,26n,26n,1n].slice(0,k),N=1<<k,P=M+1,nph=P**k,lim=M+2,pow=Array.from({length:k},(_,i)=>P**i);let masks=[],index=new Map;for(let u=0;u<N;u++)if(pc(u)===t.u)for(let d=0;d<N;d++)if(pc(d)===t.d){let m=u|(d<<k);index.set(m,masks.length);masks.push(m)}
+if(Q.length!==masks.length*nph||Q.some(x=>typeof x!=="bigint"||x<=0n))throw Error("length/positive");let coords=[];for(let i=0;i<lim**k;i++){let a=[],j=0,b=i,ph=0n;for(let z=0;z<k;z++){let x=b%lim;b=Math.floor(b/lim);a.push(x);j+=Math.min(x,M)*pow[z];ph+=1350n*B*B*ws[z]*BigInt(x)}coords.push({a,j,ph})}
+let minimum=null,minMargin=null,bad=0,where=null,car=0;for(let [e,mask]of masks.entries()){let n=Array.from({length:k},(_,i)=>((mask>>i)&1)+((mask>>(k+i))&1)),diag=0n,c=[],neighbors=[];
+for(let i=0;i<k;i++){diag+=54n*ws[i]*g*g*BigInt(n[i]*n[i]);if(n[i]===1)diag+=ds[i]*(10n*g*g-25n*U*B*B);c.push(270n*B*g*ws[i]*BigInt(n[i]));if(ws[i]*(10n*B-g*BigInt(n[i]))<=0n)throw Error("tail");}
+for(let spin=0;spin<2;spin++)for(let i=0;i<k-1;i++)for(let rev=0;rev<2;rev++){let a=spin*k+i+rev,b=spin*k+i+1-rev;if(!(mask&(1<<a))||(mask&(1<<b)))continue;let sgn=pc(mask&((1<<a)-1))%2?-1:1,m=mask^(1<<a);sgn*=pc(m&((1<<b)-1))%2?-1:1;m|=1<<b;if(sgn!==1||!index.has(m))throw Error("CAR");neighbors.push(index.get(m));car++}
+let off=e*nph;for(let {a,j,ph}of coords){let v=Q[off+j],den=2n*S*v,rr=2n*(diag+ph)*v;
+for(let h of neighbors)rr-=1800n*B*B*Q[h*nph+j];
+for(let i=0;i<k;i++){let x=a[i];if(!n[i])continue;let up=x<M?2n*Q[off+j+pow[i]]:4n*v,down=x===0?0n:x<=M?2n*BigInt(x)*Q[off+j-pow[i]]:BigInt(x)*v;rr-=c[i]*(up+down);}
+let margin=1000n*rr-BigInt(ell)*den;if(margin<0n)bad++;if(minMargin===null||margin<minMargin)minMargin=margin;if(minimum===null||rr*minimum[1]<minimum[0]*den){minimum=[rr,den];where={e,a}}}}
+return {U:t.U,G:t.G,ell,u:t.u,d:t.d,k,M,count:coords.length*masks.length,bad,minimum:minimum.map(String),where,minMargin:String(minMargin),car};}
+if(typeof module!=="undefined")module.exports={decode48,alternate};
