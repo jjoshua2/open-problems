@@ -1,0 +1,55 @@
+{
+  "replay": true,
+  "weights": true,
+  "controls": {
+    "frameTwice": [
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "quarticControls": 1089,
+    "aliases": [
+      {
+        "n": 16,
+        "counts": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "evenQ": "1/1",
+        "balancedOddQ": "0/768",
+        "singleOddQ": "1/1"
+      },
+      {
+        "n": 91,
+        "counts": [
+          23,
+          23,
+          23,
+          22
+        ],
+        "evenQ": "1/1",
+        "balancedOddQ": "3/24843",
+        "singleOddQ": "1/1"
+      },
+      {
+        "n": 169,
+        "counts": [
+          43,
+          42,
+          42,
+          42
+        ],
+        "evenQ": "1/1",
+        "balancedOddQ": "3/85683",
+        "singleOddQ": "1/1"
+      }
+    ]
+  }
+}
