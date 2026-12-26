@@ -1,0 +1,68 @@
+[
+  {
+    "id": "HMg-R3.26866_q0_s1_none",
+    "pin": "5f59fd1c40beb79fad857f1dbb86a1dfe18be4f5",
+    "live": "5f59fd1c40beb79fad857f1dbb86a1dfe18be4f5",
+    "raw": "{\n  \"model\": \"Molecule\",\n  \"lattice\": \"molecule\",\n  \"n_sites\": 2,\n  \"boundary\": \"O\",\n  \"n_electrons\": 13,\n  \"params\": {\n    \"formula\": \"HMg\",\n    \"name\": \"MgH\",\n    \"charge\": 0,\n    \"N_up\": 7,\n    \"N_dn\": 6,\n    \"basis\": \"none\",\n    \"geometry\": [\n      {\n        \"el\": \"Mg\",\n        \"r\": [\n          0,\n          0,\n          0\n        ]\n      },\n      {\n        \"el\": \"H\",\n        \"r\": [\n          0,\n          0,\n          3.2686592776601873\n        ]\n      }\n    ],\n    \"geometry_source\": \"CCCBDB Release 22 experimental geometry for MgH (magnesium monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula MgH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Mg (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.7297)\"\n  },\n  \"instance_id\": \"Molecule/HMg-R3.26866_q0_s1_none\",\n  \"rows\": [\n    {\n      \"energy\": -200.60296,\n      \"sigma\": null,\n      \"energy_variance\": null,\n      \"dof\": 13,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"\\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, all-electron\",\n      \"method_as_published\": \"FermiNet [VMC, \\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, all-electron]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−200.602 96 (Table XI, MgH, column AE)\",\n        \"note\": \"J. Chem. Phys. 160, 204109 Table XI (Appendix F), journal text line 1164; same digits in the arXiv text | Hartree, total energy, all electrons; geometry from CCCBDB as cited (ruling of 2026-11-12); spin sector not printed, filed on the 2Σ+ ground state (N_up - N_dn = 1); no error bar printed | reader confidence medium\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+    "params": {
+      "formula": "HMg",
+      "name": "MgH",
+      "charge": 0,
+      "N_up": 7,
+      "N_dn": 6,
+      "basis": "none",
+      "geometry": [
+        {
+          "el": "Mg",
+          "r": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            0,
+            0,
+            3.2686592776601873
+          ]
+        }
+      ],
+      "geometry_source": "CCCBDB Release 22 experimental geometry for MgH (magnesium monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula MgH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Mg (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.7297)"
+    }
+  },
+  {
+    "id": "AlH-R3.11389_q0_s0_none",
+    "pin": "7bb60c0e03d109e7c1083bbf8930e34645fa8d2d",
+    "live": "7bb60c0e03d109e7c1083bbf8930e34645fa8d2d",
+    "raw": "{\n  \"model\": \"Molecule\",\n  \"lattice\": \"molecule\",\n  \"n_sites\": 2,\n  \"boundary\": \"O\",\n  \"n_electrons\": 14,\n  \"params\": {\n    \"formula\": \"AlH\",\n    \"name\": \"AlH\",\n    \"charge\": 0,\n    \"N_up\": 7,\n    \"N_dn\": 7,\n    \"basis\": \"none\",\n    \"geometry\": [\n      {\n        \"el\": \"Al\",\n        \"r\": [\n          0,\n          0,\n          0\n        ]\n      },\n      {\n        \"el\": \"H\",\n        \"r\": [\n          0,\n          0,\n          3.113890708058309\n        ]\n      }\n    ],\n    \"geometry_source\": \"CCCBDB Release 22 experimental geometry for AlH (aluminum monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula AlH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Al (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.6478)\"\n  },\n  \"instance_id\": \"Molecule/AlH-R3.11389_q0_s0_none\",\n  \"rows\": [\n    {\n      \"energy\": -242.96184,\n      \"sigma\": null,\n      \"energy_variance\": null,\n      \"dof\": 14,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"\\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, all-electron\",\n      \"method_as_published\": \"FermiNet [VMC, \\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, all-electron]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−242.961 84 (Table XI, AlH, column AE)\",\n        \"note\": \"J. Chem. Phys. 160, 204109 Table XI (Appendix F), journal text line 1165; same digits in the arXiv text | Hartree, total energy, all electrons; geometry from CCCBDB as cited (ruling of 2026-11-12); closed-shell singlet; no error bar printed\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+    "params": {
+      "formula": "AlH",
+      "name": "AlH",
+      "charge": 0,
+      "N_up": 7,
+      "N_dn": 7,
+      "basis": "none",
+      "geometry": [
+        {
+          "el": "Al",
+          "r": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            0,
+            0,
+            3.113890708058309
+          ]
+        }
+      ],
+      "geometry_source": "CCCBDB Release 22 experimental geometry for AlH (aluminum monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula AlH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Al (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.6478)"
+    }
+  }
+]

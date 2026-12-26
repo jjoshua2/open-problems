@@ -1,0 +1,18 @@
+{
+  "scope": "short-separation localization refactor; two predeclared actual previous selected-cut nonwins, no outcomes examined",
+  "ids": [
+    "HMg-R3.26866_q0_s1_none",
+    "AlH-R3.11389_q0_s0_none"
+  ],
+  "cuts": [
+    {
+      "c": "17/8",
+      "w": "4/8"
+    },
+    {
+      "c": "16/8",
+      "w": "4/8"
+    }
+  ],
+  "rule": "keep prior n3 weights3/20,1/40 and selected cuts. Replace uniform worst external potential by radial positive shifted envelope from exact halfspace geometry plus eta; project inverse multiplication on complete n≤3 hydrogenic shell (angular blocks, interval factorial exp, diagonal upper by weighted sums). eta in rational {1/100,1/50,1/20,1/10,1/5,2/5} Ha each region, fixed x=Zr step1/4 to40 and monotone interval lower distance. Numerical selection max complete count lower; exact replay only selected candidate, all eta screen nonwins. Matched prior uniform envelope, eta-paid but no reserve, no cross controls. Material >=0.1 total Ha. No new geometry tuning or charge assignment."
+}

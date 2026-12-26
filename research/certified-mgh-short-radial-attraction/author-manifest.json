@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "scope": "predeclared short-cut radial external-attraction envelope, exact MgH full continuum lower gain and selected AlH surrogate ceiling nonwin; all seven author replay components byte-identical; pending peer",
+  "files": {
+    "verify.js": "a7122ec9d10404cc671b5dfd9c4021a08ee8d7a5",
+    "radial-MgH.json": "76af00c49ed1de3b8aa66baae52a2e45c3e5d2b7",
+    "radial-AlH.json": "2bab41f8270ed5d0bfee73bca35ac768c045ce8f",
+    "core_shifted.json": "34dd2d52a6ff1210318698268a930e88368d6ad4",
+    "core_uniform_controls.json": "a80d9a2070790a81814bb28e18df4c0c55ea3ad2",
+    "mgh_exact.json": "673f350d4fbefc8662e8c43705c2c86bed1d7d58",
+    "matched_controls.json": "04cb95272dc5ad2d55d9be44f79a5b91e4c3902d",
+    "alh_negative.json": "c106a88371895d7c52c5d881e1a3e84f92b98732",
+    "official_sources.json": "bdde0895baa3032c23eb45dff36bb06062eea287",
+    "comparators.json": "b9adc47587927aa4b83b4e72a82a1c7e0a7f87ca",
+    "numeric_screen.js": "a87f82b8e19cb28a21729386470087626006917c",
+    "numeric_screen.json": "edfacff7e61cba8a2102fc17a5378a1715e8a77e",
+    "preregistered_selection.json": "2c89d09e631c708d3c2e37d054eeea117134cc57",
+    "LICENSE.source": "b4ef87f2b60a214ca3eb2819f899940fb1ef0c2b",
+    "README.md": "020d0bf507ae02c29a9614d2380a4b70e212edc3"
+  }
+}

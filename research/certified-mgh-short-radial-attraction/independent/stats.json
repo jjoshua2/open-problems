@@ -1,0 +1,19 @@
+{
+  "authorOriginalReplayAll7": true,
+  "alternateReplayRepeated": true,
+  "radialCases": 4,
+  "VInv": 644,
+  "intervals": 144,
+  "gamma": 24,
+  "shiftedBlocks": 72,
+  "shiftedPivots": 1890,
+  "uniformBlocks": 72,
+  "uniformPivots": 1870,
+  "regionalMinima": 2346,
+  "regionalCountCandidates": 29880,
+  "allocations": 168,
+  "corePairCases": 7152,
+  "sourceMatches": 4,
+  "strictMg": 1,
+  "selectedAlNonwin": 1
+}

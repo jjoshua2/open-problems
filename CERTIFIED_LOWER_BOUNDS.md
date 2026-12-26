@@ -7464,3 +7464,11 @@ Exact full continuum dilation at fixed neutral H chain length, unit geometry and
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Molecule/HNa-R3.56667_q0_s0_none | -14090081/800000 Ha/e | -42270243/200000 | MOLECULE-N3-IMS-CROSS-RESERVE | ready; independently audited full continuum fixed species heldout lower |
+
+## Exact short-cut radial external-attraction continuum lower gain (2026-12-26 UTC)
+
+[Author proof and exact negative/matched controls](research/certified-mgh-short-radial-attraction/README.md); [independent exact replay](research/certified-mgh-short-radial-attraction/independent/INDEPENDENT_AUDIT.md). One existing MgH ID strictly improved by +3.4178973378697 Ha total; radial inverse compression retains the exterior attraction reserve at the predeclared same cut and exact source geometry, paid eta for each assigned electron. All seven original output components reproduced and alternate radial intervals, 72 shifted and 72 unshifted core blocks, and all feasible regional allocations checked. AlH is a selected surrogate ceiling nonwin, not a molecular energy upper or general obstruction. Prior histories preserved; no phase, chemical charge, global novelty or new instance claim.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/HMg-R3.26866_q0_s1_none | -127250151/6500000 Ha/e | -127250151/500000 | MOLECULE-SHORT-RADIAL-IMS | ready; independently audited full continuum fixed-species lower |

@@ -1,0 +1,36 @@
+{
+  "status": "independent PASS",
+  "author": "4b06bd245551b63afd8a8b7f6015b7555d9eb289",
+  "priorBound": "2ce413d709413b6be15bd575269182d2d37a2d00",
+  "priorMetric": "78b8a71a75b5b8c25762960d49d276ba46f0e39b",
+  "stats": {
+    "authorOriginalReplayAll7": true,
+    "alternateReplayRepeated": true,
+    "radialCases": 4,
+    "VInv": 644,
+    "intervals": 144,
+    "gamma": 24,
+    "shiftedBlocks": 72,
+    "shiftedPivots": 1890,
+    "uniformBlocks": 72,
+    "uniformPivots": 1870,
+    "regionalMinima": 2346,
+    "regionalCountCandidates": 29880,
+    "allocations": 168,
+    "corePairCases": 7152,
+    "sourceMatches": 4,
+    "strictMg": 1,
+    "selectedAlNonwin": 1
+  },
+  "files": {
+    "INDEPENDENT_AUDIT.md": "7170ebbcef944e13bc8a6b018554ddec08109c4e",
+    "alternate.js": "492917cd2a7e41c367b84e04f666bfcd2abddf15",
+    "stats.json": "b1ba58e697734f18896f69914c8a054e40e33ad1",
+    "radial-alternate.json": "72cb0a5e6a8eb946d16968159a1d9d37c5185ed9",
+    "ims-alternate.json": "31ba7d89568016e580fe890ff52cebe4634d004a",
+    "core-0.json": "69602f2238be1855ca54081110ad3149079962a2",
+    "core-1.json": "63a9a914e5711f6a792e3c49c6bebd5feb89676c",
+    "core-2.json": "efdf0916711bc7a75d27796e13c4de8f76817f65",
+    "core-3.json": "0d28351a44b2dff174e1e5ba4c6247008e2121de"
+  }
+}
