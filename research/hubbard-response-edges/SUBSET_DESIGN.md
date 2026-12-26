@@ -1,0 +1,8 @@
+# A new sample for the three-position 6×32 sum
+
+Frozen before generating 1613. This is a research screen of a less expensive state with the #287 checkpoint. The separate pinned pair targets two positions. No full pair is implied here.
+
+* Primary comparison is the single stripe against consecutive weights 1, √2, 1. Positive gain means a lower variational energy. Secondary comparisons are adjacent 1,1 against the original and three against two. Report all with whole-chain jackknife standard errors. Flag a primary gain over three standard errors for follow-up. Do not pool this run into the 933 screen.
+* Generate 20 independent chains, seed 1613, 256 burn sweeps then 32 draws per chain spaced by three sweeps. Use the existing research sampler. Retain every draw. Report drift and acceptance.
+* Compute all eight signed amplitudes. Compute only three of the eight local energies per orbit. Use the [subset sampler](subset.py) with primary single-to-three weights, m = 3, beta = 1/2 and anchor coefficient 1/2 for all comparisons. Seed the random comb separately with 2613. The anchor is the largest absolute amplitude. Use the fixed published center −0.758635. Keep norms exact on the sampled configurations, and correct the selected residuals by their inverse inclusion probabilities. Preserve full data for replay.
+* We selected this design by minimizing estimated action cost times variance on 735 and 791. The [retrospective tests](subset.csv) include the previously inspected 933. Compare the implementation to archived eight-action values before interpreting the new sample. This sampling shortcut is only for linear sums. Applying a nonlinear filter to a noisy energy would change the state.
