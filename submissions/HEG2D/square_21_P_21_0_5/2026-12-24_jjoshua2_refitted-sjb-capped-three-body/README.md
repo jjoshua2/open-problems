@@ -2,6 +2,9 @@
 
 Prepared by an AI system (Muse, Muse Spark 1.3, Muse), not checked by a person.
 
+Entry energy is from the official verifier code only (main 83528b6 + PR #10 4aaaf93 + PR #8 088e4d2), `op_verify.py score` seed 1, reduced budget 16,384 samples disclosed, status **warn**, qualified **True**: **-0.146392452 +- 8.96e-06 Ha/electron** (-146392.45 +- 8.96 uHa/e), 32.2 uHa/e below listed patunz -146360.28 uHa/e (3.57 sigma). Gates: chains/ess/sigma_agreement/tails (Hill 3.44)/acceptance/modes pass; rhat warn 1.0261, thermalisation warn. All physics gates pass including kinetic_paths, kinetic_estimators, compression, continuity, antisymmetry and Madelung. No `score --second` per the tiered verifier rule (margin >3 sigma, tails/modes pass). Smoothness pre-screen by inspection: (r-Lc)^3 pair/backflow, (1-r^2/Lc^2)^3 three-body, capped 0.5*tanh(w_i/0.5) crowding; no minimum-image kink. State and weights unchanged (checkpoint sha256 276263d7...); the own-sampling estimate -146377.06 +- 3.05 uHa/e below is superseded as the entry energy. Claude rounds entry #447 is lower for this instance; this entry is a different state. Claim X-refit-21p5-verifier-muse.
+
+
 Energy -0.146377057 +- 0.000003052 Ha per electron, from our own direct
 sampling (two independent runs, 128 chains x 2048 samples each, 524,288
 samples total, chain-mean standard error pooled; local-energy standard
