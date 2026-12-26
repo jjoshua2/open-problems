@@ -1,0 +1,16 @@
+{
+  "status": "author exact candidate pending independent audit",
+  "files": {
+    "README.md": "a40eaa8160ad34977a92cdaa73f5263fd947e0e5",
+    "count.js": "8c13a609907a5b09db840a66c09970a88000442e",
+    "counts.json": "5bd728be609aa31085de489ab63195d994f10fe3",
+    "verify.js": "879ae158d09b17e4243d7d25f55ab9bb0ead247c",
+    "rows.json": "a9abcd5d6c6bcd9f6095884cd30a50acd9f5e1a1",
+    "replay.log": "5add707eca1b73c45d6f1aa14bd5041e4427c5b8",
+    "source_manifest.json": "ed71b6ae801eb92d8fc53ae1089fbc3c544f34f1"
+  },
+  "prior": "research/certified-holstein-real-field-neutral-T6p4",
+  "prior_weighted": "research/certified-holstein-highT-weighted-hop-bridges",
+  "countsSHA256": "376a65c6ae7105cf69510117aaf272a51b0c4ca64ccab6d8b098cf8678e6269a",
+  "rowsSHA256": "f16fbf361a110f78952f01402936a4a62bd40ffdb4ca402091805275b47f2692"
+}

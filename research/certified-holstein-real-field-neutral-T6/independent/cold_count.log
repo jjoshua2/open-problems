@@ -1,0 +1,18 @@
+rooted 2 4 4
+rooted 4 36 30
+rooted 6 400 264
+rooted 8 4900 2513
+rooted 10 63504 25096
+rooted 12 853776 259122
+rooted 14 11778624 2741448
+kernel 2 9
+kernel 4 43
+kernel 6 117
+kernel 8 247
+kernel 10 449
+kernel 12 739
+
+
+real	0m14.248s
+user	0m14.124s
+sys	0m0.205s

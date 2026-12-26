@@ -1,0 +1,5 @@
+V8 exact low census matches naive key sets through m12. m14 exact canonical accepted 2741448 of 11778624 closed words.
+Kernel endpoint/support buckets 2:9 4:43 6:117 8:247 10:449 12:739.
+Node v24.24.0 cold count: expected and actual SHA256 376a65c6ae7105cf69510117aaf272a51b0c4ca64ccab6d8b098cf8678e6269a; exit0.
+Node v24.24.0 exact contraction: expected and actual SHA256 f16fbf361a110f78952f01402936a4a62bd40ffdb4ca402091805275b47f2692; exit0.
+Exact A outward: T5.99 1.012478848409 (nonwin), T6 .988586151726, T6.01 .965670961201, T6.4 .485305536067. All exact rational rows retained.

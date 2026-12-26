@@ -1,0 +1,18 @@
+alternate multiset 2 4 4 4
+alternate multiset 4 36 30 30
+alternate multiset 6 400 264 264
+alternate multiset 8 4900 2513 2513
+alternate multiset 10 63504 25096 reverse-direction canonical
+alternate multiset 12 853776 259122 reverse-direction canonical
+alternate multiset 14 11778624 2741448 reverse-direction canonical
+alternate endpoint/d weighted kernel 2 16 9
+alternate endpoint/d weighted kernel 4 256 43
+alternate endpoint/d weighted kernel 6 4096 117
+alternate endpoint/d weighted kernel 8 65536 247
+alternate endpoint/d weighted kernel 10 1048576 449
+alternate endpoint/d weighted kernel 12 16777216 739
+ALL INDEPENDENT ROOTED MULTISET AND KERNEL CENSUSES PASS
+
+real	0m10.779s
+user	0m10.754s
+sys	0m0.046s

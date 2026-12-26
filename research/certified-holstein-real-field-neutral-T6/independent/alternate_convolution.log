@@ -1,0 +1,5 @@
+PASS all independent scalar-convolution, derivative multiplicity, zero/nonzero closure, tail and exact row digest f16fbf361a110f78952f01402936a4a62bd40ffdb4ca402091805275b47f2692 return orders 64
+
+real	0m9.119s
+user	0m8.544s
+sys	0m0.621s
