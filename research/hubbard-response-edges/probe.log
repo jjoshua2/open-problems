@@ -1,0 +1,2 @@
+grouped-two 5 batches 24 rows 1536 moved 273 counts [[0, 260, 1276], [0, 260, 1276]] wall 1.026 CPU 2.1328 one burn equivalent min 35.02
+grouped-two 5 batches 384 rows 24576 moved 4609 counts [[0, 4587, 19989], [0, 4587, 19989]] wall 10.7087 CPU 25.7618 one burn equivalent min 22.85

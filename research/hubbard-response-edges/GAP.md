@@ -38,6 +38,10 @@ Before generating any new reference labels we [fixed the designs and metrics](GA
 
 This is a diagnostic for a particular solver. It is neither an energy bound nor a correction to apply to a reported variational energy. The 6×16 and 6×32 response determinants mix spins and do not have this single free-product structure. We did not use the fitted formula to adjust either large-cell estimate. The opportunity there is to build competing sectors and measure the actual energy splitting.
 
+## Checking the forecast against a competitor
+
+The [spin competitors](SPIN_SCAN.md) provide a [lower bound on the original error](ERROR_FLOOR.md). In a retrospective check the worst underestimate fell from 5.11× to 1.76× across 192 evaluation cases. The new test raises the 108-case count from 96 to 100. Only the first 96 were counted under the frozen forecast. The [full spin sequence](CROSSINGS.md) is now established on the worst miss.
+
 ## Reproduce
 
 Use the sibling [small-cell code and data](../hubbard-shell-sectors/) in the same checkout, with NumPy and SciPy. Run in this directory in a clean copy.

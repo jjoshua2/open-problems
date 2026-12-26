@@ -62,6 +62,10 @@ The third term adds 82(18) on reused chains and 97(23) on fresh chains over the 
 
 The [window search](windows.py) forms the eight-by-eight overlap and Hamiltonian matrices from signed translates on the same orbit, then solves on each support containing shift zero. It keeps nonnegative lowest eigenvectors. Some support sizes have no qualifying interior optimum. These fitted weights use only 701. The analytic windows and the four-term product are additional research comparisons.
 
+## Estimator follow-up
+
+The [two-endpoint analysis and timing probe](EDGE_CONTROL.md) reuse the same samples. Conditioning on the unordered hop slightly reduced some standard errors. The simple cross-term substitution raised all four headline standard errors. Keep the original comparisons above.
+
 ## What failed
 
 **Matching the teacher more closely raised the energy.** We regressed the eight-position amplitude on simple invariant features of two, three or four available amplitudes. Training used 701 only. On 933 every model increased the normalized squared overlap with the eight-position target. Every model also raised the estimated energy relative to the corresponding partial sum. For example, the four-position 6×32 fit reduced the squared-overlap deficit from .03862 to .03241 and **lost 136(33)**. The three-position fit **lost 382(61)**. The [same features fitted to the energy](energy_fit.csv) limited the observed fresh changes to about two millionths or less in magnitude. That is too small to recover the missing gain. [Overlap comparisons](distill.csv).
