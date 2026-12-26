@@ -1,0 +1,258 @@
+{
+  "hashes": [
+    [
+      "README.md",
+      true
+    ],
+    [
+      "verify.js",
+      true
+    ],
+    [
+      "generator-clip.js",
+      true
+    ],
+    [
+      "generator-full.js",
+      true
+    ],
+    [
+      "generator-balanced.js",
+      true
+    ],
+    [
+      "results.json",
+      true
+    ],
+    [
+      "sources.json",
+      true
+    ],
+    [
+      "census.json",
+      true
+    ],
+    [
+      "clip-4.json",
+      true
+    ],
+    [
+      "clip-6.json",
+      true
+    ],
+    [
+      "full-4.json",
+      true
+    ],
+    [
+      "full-6.json",
+      true
+    ],
+    [
+      "balanced-4.json",
+      true
+    ],
+    [
+      "balanced-6.json",
+      true
+    ]
+  ],
+  "source": [
+    {
+      "id": "Heisenberg/rectangular-4x8_32_PO",
+      "path": "data/Heisenberg/rectangular-4x8_32_PO.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "9121f4e8c480aa590aab9a65404be2328bdfc4d3",
+      "match": true,
+      "boundary": "PO",
+      "N": 32,
+      "energy": -84.776712
+    },
+    {
+      "id": "Heisenberg/rectangular-4x8_32_PO",
+      "path": "data/Heisenberg/rectangular-4x8_32_PO.json",
+      "ref": null,
+      "sha": "9121f4e8c480aa590aab9a65404be2328bdfc4d3",
+      "match": true,
+      "boundary": "PO",
+      "N": 32,
+      "energy": -84.776712
+    },
+    {
+      "id": "Heisenberg/rectangular-6x12_72_PO",
+      "path": "data/Heisenberg/rectangular-6x12_72_PO.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "64c1c53b811f7385b093c0657d41e54f90da1ce0",
+      "match": true,
+      "boundary": "PO",
+      "N": 72,
+      "energy": -189.2189208
+    },
+    {
+      "id": "Heisenberg/rectangular-6x12_72_PO",
+      "path": "data/Heisenberg/rectangular-6x12_72_PO.json",
+      "ref": null,
+      "sha": "64c1c53b811f7385b093c0657d41e54f90da1ce0",
+      "match": true,
+      "boundary": "PO",
+      "N": 72,
+      "energy": -189.2189208
+    },
+    {
+      "id": "Heisenberg/rectangular-4x8_32_PO",
+      "path": "data/Heisenberg/rectangular-4x8_32_PO.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "9121f4e8c480aa590aab9a65404be2328bdfc4d3",
+      "match": true,
+      "boundary": "PO",
+      "N": 32,
+      "energy": -84.776712
+    },
+    {
+      "id": "Heisenberg/rectangular-6x12_72_PO",
+      "path": "data/Heisenberg/rectangular-6x12_72_PO.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "64c1c53b811f7385b093c0657d41e54f90da1ce0",
+      "match": true,
+      "boundary": "PO",
+      "N": 72,
+      "energy": -189.2189208
+    },
+    {
+      "id": "Heisenberg/rectangular-8x16_128_PO",
+      "path": "data/Heisenberg/rectangular-8x16_128_PO.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "a7a9595503bb014945d1493e621daabd11c4ac6a",
+      "match": true,
+      "boundary": "PO",
+      "N": 128,
+      "energy": -337.0799136
+    },
+    {
+      "id": "Heisenberg/rectangular-10x20_200_PO",
+      "path": "data/Heisenberg/rectangular-10x20_200_PO.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "dca317115ca47729ad2d98c86965e41ede9622b7",
+      "match": true,
+      "boundary": "PO",
+      "N": 200,
+      "energy": -527.96172
+    },
+    {
+      "id": "Heisenberg/rectangular-12x24_288_PO",
+      "path": "data/Heisenberg/rectangular-12x24_288_PO.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "935abc254c2342ddcbc2cee109d07c19b1d2f091",
+      "match": true,
+      "boundary": "PO",
+      "N": 288,
+      "energy": -761.7656976
+    },
+    {
+      "id": "Heisenberg/rectangular-14x28_392_PO",
+      "path": "data/Heisenberg/rectangular-14x28_392_PO.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "4d554a66eb1dd7cc66442e3a5b3a965c82e232be",
+      "match": true,
+      "boundary": "PO",
+      "N": 392,
+      "energy": -1038.456496
+    },
+    {
+      "id": "Heisenberg/rectangular-16x32_512_PO",
+      "path": "data/Heisenberg/rectangular-16x32_512_PO.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "2d0268b06efda453fd2910f73cfa462cc9fad69e",
+      "match": true,
+      "boundary": "PO",
+      "N": 512,
+      "energy": -1358.0163072
+    },
+    {
+      "id": "Heisenberg/rectangular-18x36_648_PO",
+      "path": "data/Heisenberg/rectangular-18x36_648_PO.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "6adbce47a6c71b9ecf684b88ac01dfbf221e4c83",
+      "match": true,
+      "boundary": "PO",
+      "N": 648,
+      "energy": -1720.4389992
+    },
+    {
+      "id": "Heisenberg/rectangular-20x40_800_PO",
+      "path": "data/Heisenberg/rectangular-20x40_800_PO.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "43a650ba51be77f1da2f2659385232823b5f31a6",
+      "match": true,
+      "boundary": "PO",
+      "N": 800,
+      "energy": -2125.716832
+    },
+    {
+      "id": "Heisenberg/rectangular-24x48_1152_PO",
+      "path": "data/Heisenberg/rectangular-24x48_1152_PO.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "7ca146f0dcb4ff495faf4b3b2c338b614c8dac75",
+      "match": true,
+      "boundary": "PO",
+      "N": 1152,
+      "energy": -3064.82616
+    },
+    {
+      "id": "Heisenberg/rectangular-32x64_2048_PO",
+      "path": "data/Heisenberg/rectangular-32x64_2048_PO.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "7cd90c78a85b6738f7155a14992e715667b1bf0a",
+      "match": true,
+      "boundary": "PO",
+      "N": 2048,
+      "energy": -5457.2383616
+    },
+    {
+      "id": "Heisenberg/rectangular-48x96_4608_PO",
+      "path": "data/Heisenberg/rectangular-48x96_4608_PO.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "2b441662f2be69ba71cb82fe5601cb6c85780c22",
+      "match": true,
+      "boundary": "PO",
+      "N": 4608,
+      "energy": -12298.6813056
+    },
+    {
+      "id": "Heisenberg/rectangular-64x128_8192_PO",
+      "path": "data/Heisenberg/rectangular-64x128_8192_PO.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "7fab44ea0992021781306a0008776eebc4d7134f",
+      "match": true,
+      "boundary": "PO",
+      "N": 8192,
+      "energy": -21882.201984
+    }
+  ],
+  "live": {
+    "hash": "85e928f2221697fc880514e8dc095681cbc8b9e2",
+    "matches": [],
+    "counts": {
+      "Atom": 112,
+      "BoseHubbard": 8,
+      "HEG2D": 73,
+      "HEG3D": 249,
+      "Hchain": 203,
+      "Heisenberg": 93,
+      "Holstein": 33,
+      "Hsheet": 3,
+      "Hubbard": 188,
+      "HubbardHolstein": 43,
+      "Impurity": 6,
+      "J1J2": 97,
+      "Kitaev": 7,
+      "Molecule": 348,
+      "QDot2D": 80,
+      "ShastrySutherland": 9,
+      "Solid": 11,
+      "TFIsing": 41,
+      "tJ": 33,
+      "tV": 14
+    }
+  }
+}

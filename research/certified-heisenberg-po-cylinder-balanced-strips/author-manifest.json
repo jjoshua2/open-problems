@@ -1,0 +1,16 @@
+{
+  "README.md": "0e53ce16f783cbe6e72ad70cf539666b14859609",
+  "verify.js": "b242edd2a09b8a87a445387c682b1ba58ad79d06",
+  "generator-clip.js": "ebc1b195708f4bfb7441a9a6f0dd113e7332441c",
+  "generator-full.js": "389580b8afbec3dfadde9eb5244e914374862092",
+  "generator-balanced.js": "011d0f1ed1bdb5c9aaa488afdeb5f839c221bb1e",
+  "results.json": "715577d6c53c8a8a0fe7eb17721d863601a1e841",
+  "sources.json": "81ba4b008d3ebf1a362a2a6d7ee5119b596d8c2e",
+  "census.json": "9ef196e402a78059cb6406e1bf8d05d2155e6090",
+  "clip-4.json": "fd8e2d71e8fd49924a587a2bd6efcd15c3335c02",
+  "clip-6.json": "e2703d116ce425a9c3868ea31c59299088baa06b",
+  "full-4.json": "cfef4894f6fe8c67051436a16da3ea7ada1b2441",
+  "full-6.json": "baa98fbeb39fde6423bec3a3832c56412a43ed90",
+  "balanced-4.json": "31ba03e3d00094054202d3b2770ee59d1deb773b",
+  "balanced-6.json": "7ac47257eb0b47d8d58be935864019079300193e"
+}
