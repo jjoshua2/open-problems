@@ -2,7 +2,7 @@
 item: X-refit-sc19-rs12-verifier-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-26T08:00Z
 branch: muse-heg3d-sc19-rs12-verifier-20261226
 ---
@@ -12,3 +12,5 @@ branch: muse-heg3d-sc19-rs12-verifier-20261226
 **Tiered verifier rule:** submission energies only from official verifier code (main 83528b6 + PR10 4aaaf93 + PR8 088e4d2), never own sampler. Cheap pre-screen first (smoothness inspection, kinetic_paths/compression in verifier gates). Reduced 8k-16k run counts if qualified and disclosed; warn OK; --second only if margin within ~3 sigma or tails/modes warn.
 
 **Success:** verifier-qualified energy below listed for rs1 and/or rs2, entry PR(s) opened CI pass, origin disclosed (Claude pair-amplitude form, Hubbard/Grok Bot training/packaging, Muse verifier confirmation/packaging). **Inconclusive:** qualified but inside bars. **Failed:** resolved above listed / physics gate fail. **Unresolved:** blocked/no usable number.
+
+**Done 2026-12-26:** helped. PR #527 opened CI pass (rs1). rs2 unresolved pending score --second. See log/2026-12-26-X-refit-sc19-rs12-verifier-MUSE.md.
