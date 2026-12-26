@@ -1,0 +1,70 @@
+69 rows
+Hchain/chain_10_O_R1.2_ccpv5z              solved=False supported=True  Slater-determinant states (det:) only ab listed=-4.8840913626 method=HF
+Hchain/chain_10_O_R1.2_ccpvdz              solved=False supported=True                                           listed=-5.0271 method=DMRG
+Hchain/chain_10_O_R1.2_ccpvqz              solved=False supported=True  Slater-determinant states (det:) only ab listed=-4.88271313171 method=HF
+Hchain/chain_10_O_R1.2_ccpvtz              solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.1302 method=DMRG
+Hchain/chain_10_O_R1.2_none                solved=False supported=True                                           listed=-5.14359807968 method=VMC
+Hchain/chain_10_O_R1.2_sto6g               solved=True  supported=True                                           listed=-4.766378 method=DMRG
+Hchain/chain_10_O_R1.41729_sto6g           solved=True  supported=True                                           listed=None method=None
+Hchain/chain_10_O_R1.4_ccpv5z              solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.22871572983 method=HF
+Hchain/chain_10_O_R1.4_ccpvdz              solved=False supported=True                                           listed=-5.4087 method=DMRG
+Hchain/chain_10_O_R1.4_ccpvqz              solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.47831979 method=MRCI
+Hchain/chain_10_O_R1.4_ccpvtz              solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.4769 method=DMRG
+Hchain/chain_10_O_R1.4_none                solved=False supported=True                                           listed=-5.48658895493 method=VMC
+Hchain/chain_10_O_R1.4_sto6g               solved=True  supported=True                                           listed=-5.20509413 method=MRCI
+Hchain/chain_10_O_R1.51178_sto3g           solved=True  supported=True                                           listed=-5.28221 method=VQE
+Hchain/chain_10_O_R1.6_ccpv5z              solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.36835889336 method=HF
+Hchain/chain_10_O_R1.6_ccpvdz              solved=False supported=True                                           listed=-5.5702 method=DMRG
+Hchain/chain_10_O_R1.6_ccpvqz              solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.62025213 method=MRCI
+Hchain/chain_10_O_R1.6_ccpvtz              solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.6191 method=DMRG
+Hchain/chain_10_O_R1.6_none                solved=False supported=True                                           listed=-5.62810468674 method=VMC
+Hchain/chain_10_O_R1.6_sto6g               solved=True  supported=True                                           listed=-5.38436106 method=MRCI
+Hchain/chain_10_O_R1.88973_sto6g           solved=True  supported=True                                           listed=None method=None
+Hchain/chain_10_O_R1.8_ccpv5z              solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.40155598146 method=HF
+Hchain/chain_10_O_R1.8_ccpvdz              solved=False supported=True                                           listed=-5.6141 method=DMRG
+Hchain/chain_10_O_R1.8_ccpvqz              solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.65417121 method=MRCI
+Hchain/chain_10_O_R1.8_ccpvtz              solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.6523 method=DMRG
+Hchain/chain_10_O_R1.8_none                solved=False supported=True                                           listed=-5.66111469269 method=VMC
+Hchain/chain_10_O_R1.8_sto6g               solved=True  supported=True                                           listed=-5.42438538 method=MRCI
+Hchain/chain_10_O_R10_none                 solved=False supported=True                                           listed=-4.9998 method=VMC
+Hchain/chain_10_O_R15_none                 solved=False supported=True                                           listed=-4.99989 method=VMC
+Hchain/chain_10_O_R1_augccpvqz             solved=False supported=False nearly linearly dependent basis (overlap listed=-4.1566 method=HF
+Hchain/chain_10_O_R1_augccpvtz             solved=False supported=False nearly linearly dependent basis (overlap listed=-4.1495 method=HF
+Hchain/chain_10_O_R1_ccpv5z                solved=False supported=False nearly linearly dependent basis (overlap listed=-4.155 method=HF
+Hchain/chain_10_O_R1_ccpvdz                solved=False supported=True                                           listed=-4.2186 method=DMRG
+Hchain/chain_10_O_R1_ccpvqz                solved=False supported=True  Slater-determinant states (det:) only ab listed=-4.1505 method=HF
+Hchain/chain_10_O_R1_ccpvtz                solved=False supported=True  Slater-determinant states (det:) only ab listed=-4.395 method=DMRG
+Hchain/chain_10_O_R1_none                  solved=False supported=True                                           listed=-4.41499 method=VMC
+Hchain/chain_10_O_R1_sto6g                 solved=True  supported=True                                           listed=-3.82438855 method=MRCI
+Hchain/chain_10_O_R2.4_ccpv5z              solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.28115611522 method=HF
+Hchain/chain_10_O_R2.4_ccpvdz              solved=False supported=True                                           listed=-5.4761 method=DMRG
+Hchain/chain_10_O_R2.4_ccpvqz              solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.50911803 method=MRCI
+Hchain/chain_10_O_R2.4_ccpvtz              solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.5059 method=DMRG
+Hchain/chain_10_O_R2.4_none                solved=False supported=True                                           listed=-5.51409101486 method=VMC
+Hchain/chain_10_O_R2.4_sto6g               solved=True  supported=True                                           listed=-5.22793649 method=MRCI
+Hchain/chain_10_O_R2.83459_sto6g           solved=True  supported=True                                           listed=None method=None
+Hchain/chain_10_O_R2.8_ccpv5z              solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.17412924667 method=HF
+Hchain/chain_10_O_R2.8_ccpvdz              solved=False supported=True                                           listed=-5.3344 method=DMRG
+Hchain/chain_10_O_R2.8_ccpvqz              solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.36713102 method=MRCI
+Hchain/chain_10_O_R2.8_ccpvtz              solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.3626 method=DMRG
+Hchain/chain_10_O_R2.8_none                solved=False supported=True                                           listed=-5.37056064606 method=VMC
+Hchain/chain_10_O_R2.8_sto6g               solved=True  supported=True                                           listed=-5.05024496 method=MRCI
+Hchain/chain_10_O_R2_ccpv5z                solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.38216950822 method=HF
+Hchain/chain_10_O_R2_ccpvdz                solved=False supported=True                                           listed=-5.5949 method=DMRG
+Hchain/chain_10_O_R2_ccpvqz                solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.6303301 method=MRCI
+Hchain/chain_10_O_R2_ccpvtz                solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.6282 method=DMRG
+Hchain/chain_10_O_R2_none                  solved=False supported=True                                           listed=-5.63651132584 method=VMC
+Hchain/chain_10_O_R2_sto6g                 solved=True  supported=True                                           listed=-5.389626 method=DMRG
+Hchain/chain_10_O_R3.2_ccpv5z              solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.09660492587 method=HF
+Hchain/chain_10_O_R3.2_ccpvdz              solved=False supported=True                                           listed=-5.2125 method=DMRG
+Hchain/chain_10_O_R3.2_ccpvqz              solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.2434126 method=MRCI
+Hchain/chain_10_O_R3.2_ccpvtz              solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.2382 method=DMRG
+Hchain/chain_10_O_R3.2_none                solved=False supported=True                                           listed=-5.24468278885 method=VMC
+Hchain/chain_10_O_R3.2_sto6g               solved=True  supported=True                                           listed=-4.91038288 method=MRCI
+Hchain/chain_10_O_R3.6_ccpv5z              solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.05029145258 method=HF
+Hchain/chain_10_O_R3.6_ccpvdz              solved=False supported=True                                           listed=-5.1238 method=DMRG
+Hchain/chain_10_O_R3.6_ccpvqz              solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.15022544 method=MRCI
+Hchain/chain_10_O_R3.6_ccpvtz              solved=False supported=True  Slater-determinant states (det:) only ab listed=-5.1448 method=DMRG
+Hchain/chain_10_O_R3.6_none                solved=False supported=True                                           listed=-5.14968 method=VMC
+Hchain/chain_10_O_R3.6_sto6g               solved=True  supported=True                                           listed=-4.81870081 method=MRCI
+Hchain/chain_10_O_R3.77945_sto6g           solved=True  supported=True                                           listed=None method=None
