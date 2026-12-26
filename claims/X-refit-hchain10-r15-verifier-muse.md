@@ -2,7 +2,7 @@
 item: X-refit-hchain10-r15-verifier-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: active
+status: done
 claimed: 2026-12-26T18:00Z
 branch: muse-hchain10-r15-verifier-20261226
 ---
