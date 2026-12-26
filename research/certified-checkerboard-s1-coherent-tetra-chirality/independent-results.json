@@ -1,0 +1,286 @@
+{
+  "matrix": {
+    "geos": [
+      {
+        "shape": "single",
+        "L": 4,
+        "N": 16,
+        "tetra": 8,
+        "bonds": 48,
+        "patches": 8,
+        "coverage": 1
+      },
+      {
+        "shape": "pair",
+        "L": 4,
+        "N": 16,
+        "tetra": 8,
+        "bonds": 48,
+        "patches": 32,
+        "coverage": 8
+      },
+      {
+        "shape": "single",
+        "L": 6,
+        "N": 36,
+        "tetra": 18,
+        "bonds": 108,
+        "patches": 18,
+        "coverage": 1
+      },
+      {
+        "shape": "pair",
+        "L": 6,
+        "N": 36,
+        "tetra": 18,
+        "bonds": 108,
+        "patches": 72,
+        "coverage": 8
+      },
+      {
+        "shape": "single",
+        "L": 8,
+        "N": 64,
+        "tetra": 32,
+        "bonds": 192,
+        "patches": 32,
+        "coverage": 1
+      },
+      {
+        "shape": "pair",
+        "L": 8,
+        "N": 64,
+        "tetra": 32,
+        "bonds": 192,
+        "patches": 128,
+        "coverage": 8
+      },
+      {
+        "shape": "single",
+        "L": 12,
+        "N": 144,
+        "tetra": 72,
+        "bonds": 432,
+        "patches": 72,
+        "coverage": 1
+      },
+      {
+        "shape": "pair",
+        "L": 12,
+        "N": 144,
+        "tetra": 72,
+        "bonds": 432,
+        "patches": 288,
+        "coverage": 8
+      },
+      {
+        "shape": "single",
+        "L": 16,
+        "N": 256,
+        "tetra": 128,
+        "bonds": 768,
+        "patches": 128,
+        "coverage": 1
+      },
+      {
+        "shape": "pair",
+        "L": 16,
+        "N": 256,
+        "tetra": 128,
+        "bonds": 768,
+        "patches": 512,
+        "coverage": 8
+      }
+    ],
+    "moments": [
+      [
+        "3",
+        "0",
+        "0"
+      ],
+      [
+        "18",
+        "72",
+        "672"
+      ],
+      [
+        "30",
+        "280",
+        "5920"
+      ],
+      [
+        "21",
+        "224",
+        "3584"
+      ],
+      [
+        "9",
+        "0",
+        "0"
+      ]
+    ],
+    "rank": 46,
+    "checks": [
+      {
+        "name": "single",
+        "mode": "geo",
+        "a": 0,
+        "l": 1500001,
+        "dimensions": [
+          10,
+          9
+        ],
+        "detDigits": [
+          68,
+          71
+        ]
+      },
+      {
+        "name": "single",
+        "mode": "macro",
+        "a": 1,
+        "l": -2154509,
+        "dimensions": [
+          10,
+          9
+        ],
+        "detDigits": [
+          76,
+          58
+        ]
+      },
+      {
+        "name": "pair",
+        "mode": "geo",
+        "a": 0,
+        "l": 1248117,
+        "dimensions": [
+          107,
+          93,
+          90,
+          103
+        ],
+        "detDigits": [
+          945,
+          836,
+          812,
+          921
+        ]
+      },
+      {
+        "name": "pair",
+        "mode": "macro",
+        "a": 1,
+        "l": -2019113,
+        "dimensions": [
+          107,
+          93,
+          90,
+          103
+        ],
+        "detDigits": [
+          958,
+          843,
+          818,
+          929
+        ]
+      },
+      {
+        "name": "pair",
+        "mode": "geo",
+        "a": 0,
+        "l": 1248117,
+        "dimensions": [
+          107,
+          93,
+          90,
+          103
+        ],
+        "detDigits": [
+          953,
+          834,
+          804,
+          922
+        ]
+      },
+      {
+        "name": "pair",
+        "mode": "macro",
+        "a": 1,
+        "l": -2019113,
+        "dimensions": [
+          107,
+          93,
+          90,
+          103
+        ],
+        "detDigits": [
+          961,
+          841,
+          816,
+          931
+        ]
+      },
+      {
+        "name": "pair",
+        "mode": "square",
+        "a": 300,
+        "l": -1514040,
+        "dimensions": [
+          107,
+          93,
+          90,
+          103
+        ],
+        "detDigits": [
+          1141,
+          1008,
+          977,
+          1110
+        ]
+      },
+      {
+        "name": "pair",
+        "mode": "support",
+        "a": 44,
+        "l": -1513730,
+        "dimensions": [
+          107,
+          93,
+          90,
+          103
+        ],
+        "detDigits": [
+          1397,
+          1228,
+          1188,
+          1356
+        ]
+      }
+    ],
+    "blockCount": 28,
+    "rejected": true
+  },
+  "thermal": {
+    "a6": [
+      "1425388",
+      "1271245",
+      "1240594",
+      "1236142",
+      "1235533"
+    ],
+    "checks": 645,
+    "endpoint": [
+      [
+        194,
+        "193362",
+        "17402"
+      ],
+      [
+        195,
+        "0",
+        "0"
+      ]
+    ]
+  }
+}

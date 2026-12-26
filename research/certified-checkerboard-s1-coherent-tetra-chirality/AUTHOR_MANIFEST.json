@@ -1,0 +1,58 @@
+{
+  "status": "AUTHOR EXACT HOSTED JS PASS; independent audit pending; no registry/public/energy",
+  "scope": "Actual checkerboard spin1 TDL compatible torus sequences, coherent local tetra chirality square/rank46 projector and uniform/staggered macro second moment",
+  "files": [
+    {
+      "path": "README.md",
+      "sha": "f286086c9ec0fbd1eb1f82e2dc981dc50a5f23ae",
+      "length": 9672
+    },
+    {
+      "path": "verify.js",
+      "sha": "9d52554aeca76d389a8e2fb9ce84c0d75237c7b0",
+      "length": 16518
+    },
+    {
+      "path": "rows.json",
+      "sha": "9ad028a1d64aa1332e00e434e152b55b1b126d8e",
+      "length": 84257
+    },
+    {
+      "path": "sources.json",
+      "sha": "0edb9ed894319f2e61e5d18761e031e8db5f4cef",
+      "length": 13647
+    },
+    {
+      "path": "screen.js",
+      "sha": "27babdd53fbcc4d8aeff1ae04b7fb2f5327b6cb9",
+      "length": 4124
+    },
+    {
+      "path": "screen_rows.json",
+      "sha": "9be993dc84f9da2196a85045bf5505cd54b7cc88",
+      "length": 15203
+    }
+  ],
+  "checks": {
+    "positiveBlocks": 28,
+    "localFull81JointSpectrum": true,
+    "literalSpin1Entries": 729,
+    "geometryRows": 10,
+    "negativeControls": 4,
+    "pairMinimalMzDim": 393,
+    "pairSectorDims": [
+      107,
+      93,
+      90,
+      103
+    ]
+  },
+  "keyResults": {
+    "macroCap": ".492417592",
+    "localSquareFloor": ".000042184693",
+    "localRank46Floor": ".000294668363",
+    "rank46T0194Floor": ".000000193362",
+    "T0195": "nonwin"
+  },
+  "sourceRegistryHead": "f9a6ecc54266a33cec8421eaa720a6eadbca8fcf"
+}
