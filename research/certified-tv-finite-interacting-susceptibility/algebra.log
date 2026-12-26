@@ -1,0 +1,10 @@
+geometry 32 1 Q z,zp,w4 2 2 6
+literal CAR full integer identities PASS 4960 32
+geometry 8 8 Q z,zp,w4 4 4 36
+geometry 8 8 stripe z,zp,w4 4 2 6
+geometry 6 1 Q z,zp,w4 2 2 6
+literal CAR full integer identities PASS 20 6
+geometry 6 6 Q z,zp,w4 4 4 36
+literal CAR full integer identities PASS 630 72
+geometry 6 6 stripe z,zp,w4 4 2 6
+literal CAR full integer identities PASS 630 72
