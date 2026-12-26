@@ -1,0 +1,10 @@
+{
+  "author": "637f68210bee0aa4f5d2089f8c19c1db3333ffbf",
+  "verdict": "PASS collective squared moment bound; no phase",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "acb247ae91db3ceadac72f50060d4075595f211d",
+    "independent_checker.py": "7ca1d41fed742feb1ff00d53d753dc334539d924",
+    "independent.log": "7329a5741f2672ea691bbc96227ab8e78eade0a7",
+    "independent_sources.json": "0bc58601552dbc6cdfc0b258a05d661c1d57cf91"
+  }
+}

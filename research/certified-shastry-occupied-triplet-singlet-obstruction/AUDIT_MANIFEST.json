@@ -1,0 +1,10 @@
+{
+  "author": "1ad4b3db2d5409e23f1ce032a23d8702cb1dc102",
+  "verdict": "PASS exact local occupation positive-tilt family",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "2df4a97dc590f88d171c866b4c5632ccd35e9767",
+    "independent_checker.py": "2ae0c5997cd3426eb27c8069092f6de800e40130",
+    "independent.log": "2fae84e354d221d3e21ab2f16bb8b2d9cf99743f",
+    "independent_sources.json": "0bc58601552dbc6cdfc0b258a05d661c1d57cf91"
+  }
+}

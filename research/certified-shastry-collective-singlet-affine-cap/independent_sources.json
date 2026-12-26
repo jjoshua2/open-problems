@@ -1,0 +1,40 @@
+{
+  "source": [
+    {
+      "path": "tdl/ShastrySutherland/square_inf_J0.8_Jd1.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "6dc875bb3d279a01321a5e9286b4d948d1b23cf8",
+      "expected": "6dc875bb3d279a01321a5e9286b4d948d1b23cf8",
+      "metadata": {
+        "id": "ShastrySutherland/square_inf_J0.8_Jd1",
+        "lattice": "square",
+        "n_sites": "inf",
+        "boundary": "TDL",
+        "params": {
+          "J": 0.8,
+          "Jd": 1
+        }
+      }
+    },
+    {
+      "path": "tdl/ShastrySutherland/square_inf_J0.8_Jd1.json",
+      "ref": "main",
+      "sha": "6dc875bb3d279a01321a5e9286b4d948d1b23cf8",
+      "expected": "6dc875bb3d279a01321a5e9286b4d948d1b23cf8",
+      "metadata": {
+        "id": "ShastrySutherland/square_inf_J0.8_Jd1",
+        "lattice": "square",
+        "n_sites": "inf",
+        "boundary": "TDL",
+        "params": {
+          "J": 0.8,
+          "Jd": 1
+        }
+      }
+    }
+  ],
+  "U": [
+    "| ShastrySutherland/square_inf_J0.8_Jd1 | -0.4584783 | -0.432631487 | [-1.8339132,-1.730525948] | -0.44844 | 6dc875bb3d279a01321a5e9286b4d948d1b23cf8 |",
+    "Actual physical exact Rayleigh upper rounded U=−432631487/10^9=−.432631487/site, raw ×4=−432631487/250000000=−1.730525948; strict gain116409/10^9 over prior−.432515078, lower−.4584783 unchanged. Same prior 144-spin integer state, no reoptimization; commute exact global flip and tile inversion. Rebuild literal rotated local ket columns (integer seed not exactly inversion invariant), independently reverse chain exact charge blocks and mixed Gram/H/P matrices; all four new overlap integers equal author. Positive projected norm, 324 internal/36 allocated zero-mean seams, compatible repeated12×12 tile. Exact odd spatial nonwin−.4075973 and expensive quarter-turn control retained. Prior nominal−.44844 still stronger, not nominal record or full ground. [Exact proof and independent audit](research/certified-shastry-144-spin-inversion-projected/INDEPENDENT_AUDIT.md). No phase or finite-size extrapolation."
+  ]
+}
