@@ -1,0 +1,10 @@
+{
+  "status": "author exact nonwin, independent not yet",
+  "files": {
+    "README.md": "f9958f125fa6243abd74e2e08ec7c357a784c60c",
+    "verify.js": "35fbb29de1eceb62b500bbfa7ee45c53a0970750",
+    "rows.json": "1ca456411f40d2b118dd375feb4c134e89d16a7f",
+    "source-readback.json": "030d1a8cbc33e6dcc3013559af3fef294f80c955"
+  },
+  "scope": "three actual square open lower-transfer candidates, no new active row"
+}

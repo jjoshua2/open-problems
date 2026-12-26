@@ -1,0 +1,71 @@
+{
+  "official": [
+    [
+      "square_64_O",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "fab0af0b9b81fdd9ba2748b2c6e30ad1c300e275",
+      "{\n  \"model\": \"Heisenberg\",\n  \"lattice\": \"square\",\n  \"n_sites\": 64,\n  \"boundary\": \"O\",\n  \"params\": {},\n  \"instance_id\": \"Heisenberg/square_64_O\",\n  \"rows\": [\n    {\n      \"energy\": -158.473504,\n      \"sigma\": 0.0000448,\n      \"energy_variance\": null,\n      \"dof\": 64,\n      \"einf\": 0,\n      \"v_score\": "
+    ],
+    [
+      "square_64_O",
+      null,
+      "fab0af0b9b81fdd9ba2748b2c6e30ad1c300e275",
+      "{\n  \"model\": \"Heisenberg\",\n  \"lattice\": \"square\",\n  \"n_sites\": 64,\n  \"boundary\": \"O\",\n  \"params\": {},\n  \"instance_id\": \"Heisenberg/square_64_O\",\n  \"rows\": [\n    {\n      \"energy\": -158.473504,\n      \"sigma\": 0.0000448,\n      \"energy_variance\": null,\n      \"dof\": 64,\n      \"einf\": 0,\n      \"v_score\": "
+    ],
+    [
+      "square_144_O",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "e7cb8e6695db70100e248afeeb9282002386e47c",
+      "{\n  \"model\": \"Heisenberg\",\n  \"lattice\": \"square\",\n  \"n_sites\": 144,\n  \"boundary\": \"O\",\n  \"params\": {},\n  \"instance_id\": \"Heisenberg/square_144_O\",\n  \"rows\": [\n    {\n      \"energy\": -365.8755936,\n      \"sigma\": 0.000106,\n      \"energy_variance\": null,\n      \"dof\": 144,\n      \"einf\": 0,\n      \"v_score"
+    ],
+    [
+      "square_144_O",
+      null,
+      "e7cb8e6695db70100e248afeeb9282002386e47c",
+      "{\n  \"model\": \"Heisenberg\",\n  \"lattice\": \"square\",\n  \"n_sites\": 144,\n  \"boundary\": \"O\",\n  \"params\": {},\n  \"instance_id\": \"Heisenberg/square_144_O\",\n  \"rows\": [\n    {\n      \"energy\": -365.8755936,\n      \"sigma\": 0.000106,\n      \"energy_variance\": null,\n      \"dof\": 144,\n      \"einf\": 0,\n      \"v_score"
+    ],
+    [
+      "square_256_O",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "1b964aeb3f94cec57a25cef19787ad9bf952feea",
+      "{\n  \"model\": \"Heisenberg\",\n  \"lattice\": \"square\",\n  \"n_sites\": 256,\n  \"boundary\": \"O\",\n  \"params\": {},\n  \"instance_id\": \"Heisenberg/square_256_O\",\n  \"rows\": [\n    {\n      \"energy\": -658.976448,\n      \"sigma\": 0.000192,\n      \"energy_variance\": null,\n      \"dof\": 256,\n      \"einf\": 0,\n      \"v_score\""
+    ],
+    [
+      "square_256_O",
+      null,
+      "1b964aeb3f94cec57a25cef19787ad9bf952feea",
+      "{\n  \"model\": \"Heisenberg\",\n  \"lattice\": \"square\",\n  \"n_sites\": 256,\n  \"boundary\": \"O\",\n  \"params\": {},\n  \"instance_id\": \"Heisenberg/square_256_O\",\n  \"rows\": [\n    {\n      \"energy\": -658.976448,\n      \"sigma\": 0.000192,\n      \"energy_variance\": null,\n      \"dof\": 256,\n      \"einf\": 0,\n      \"v_score\""
+    ],
+    [
+      "square_1024_P",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "7c5dd75846303b8e13765e09785b7dfb2613e1cc",
+      "{\n  \"model\": \"Heisenberg\",\n  \"lattice\": \"square\",\n  \"n_sites\": 1024,\n  \"boundary\": \"P\",\n  \"params\": {},\n  \"instance_id\": \"Heisenberg/square_1024_P\",\n  \"rows\": [\n    {\n      \"energy\": -2742.31840768,\n      \"sigma\": 0.000123,\n      \"energy_variance\": null,\n      \"dof\": 1024,\n      \"einf\": 0,\n      \"v_"
+    ],
+    [
+      "square_1024_P",
+      null,
+      "7c5dd75846303b8e13765e09785b7dfb2613e1cc",
+      "{\n  \"model\": \"Heisenberg\",\n  \"lattice\": \"square\",\n  \"n_sites\": 1024,\n  \"boundary\": \"P\",\n  \"params\": {},\n  \"instance_id\": \"Heisenberg/square_1024_P\",\n  \"rows\": [\n    {\n      \"energy\": -2742.31840768,\n      \"sigma\": 0.000123,\n      \"energy_variance\": null,\n      \"dof\": 1024,\n      \"einf\": 0,\n      \"v_"
+    ],
+    [
+      "square_576_P",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "cc2fab1cde799754cb1cc6cc1cd23118832e2b4c",
+      "{\n  \"model\": \"Heisenberg\",\n  \"lattice\": \"square\",\n  \"n_sites\": 576,\n  \"boundary\": \"P\",\n  \"params\": {},\n  \"instance_id\": \"Heisenberg/square_576_P\",\n  \"rows\": [\n    {\n      \"energy\": -1542.76839936,\n      \"sigma\": 0.0000461,\n      \"energy_variance\": null,\n      \"dof\": 576,\n      \"einf\": 0,\n      \"v_sc"
+    ],
+    [
+      "square_576_P",
+      null,
+      "cc2fab1cde799754cb1cc6cc1cd23118832e2b4c",
+      "{\n  \"model\": \"Heisenberg\",\n  \"lattice\": \"square\",\n  \"n_sites\": 576,\n  \"boundary\": \"P\",\n  \"params\": {},\n  \"instance_id\": \"Heisenberg/square_576_P\",\n  \"rows\": [\n    {\n      \"energy\": -1542.76839936,\n      \"sigma\": 0.0000461,\n      \"energy_variance\": null,\n      \"dof\": 576,\n      \"einf\": 0,\n      \"v_sc"
+    ]
+  ],
+  "canonical": [
+    "Heisenberg/square_1024_P,-16875532787/25000000000,-135004262296/48828125,-0.67502131148,-2764.88729182208,4096,SOS-W-STRICT70,\"ready, fully strict RPC/chord; Claude source witness credited, independently re-certified\",70 fully strict SOS-W direct and RPC/chord re-certifications (2026-12-25 UTC),6602,5,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6602",
+    "Heisenberg/square_144_O,-642182010487/1000000000000,-5779638094383/15625000000,-0.642182010487,-369.896838040512,576,SOS-W-OPEN-STRICT38,\"ready, all required independently strict inputs; Claude source credited\",38 open spin-lattice RPC bounds with fully strict source premises (2026-12-25 UTC),6792,6,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6792",
+    "Heisenberg/square_256_O,-162614973977/250000000000,-162614973977/244140625,-0.650459895908,-666.070933409792,1024,SOS-W-OPEN-STRICT38,\"ready, all required independently strict inputs; Claude source credited\",38 open spin-lattice RPC bounds with fully strict source premises (2026-12-25 UTC),6800,6,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6800",
+    "Heisenberg/square_576_P,-673614403/1000000000,-6062529627/3906250,-0.673614403,-1552.007584512,2304,HEIS-FINITE-PATH4,\"ready, credited external SOS witness, original finite adaptation; independent finite audit\",Four exact finite periodic square Heisenberg lower transfers of credited SOS/path proof (2026-12-25 UTC),7003,6,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L7003",
+    "Heisenberg/square_64_O,-312745059651/500000000000,-312745059651/1953125000,-0.625490119302,-160.125470541312,256,SOS-W-OPEN-STRICT38,\"ready, all required independently strict inputs; Claude source credited\",38 open spin-lattice RPC bounds with fully strict source premises (2026-12-25 UTC),6808,5,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6808"
+  ]
+}

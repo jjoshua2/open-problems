@@ -1,0 +1,10 @@
+{
+  "author": "ccff165cc6c848c5da419cb95a650d0e6a4a8806",
+  "status": "Independent PASS; all three dominated",
+  "files": {
+    "audit": "8b394fd5ad2331e4f63e9799b66b5a7e0b18f96a",
+    "alternate": "5bede5a64f0d3e259fa52dc99fa5460771a3388e",
+    "rows": "8ce590fb72a21e9fa4f1bcf805d6571fc0c65714",
+    "source": "8f075cdd1236e6967d3582fd310af7562c76ba12"
+  }
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "id": "square_64_O",
+    "sha": "fab0af0b9b81fdd9ba2748b2c6e30ad1c300e275",
+    "live": "fab0af0b9b81fdd9ba2748b2c6e30ad1c300e275",
+    "match": true,
+    "model": "Heisenberg",
+    "lattice": "square",
+    "N": 64,
+    "boundary": "O",
+    "params": {},
+    "nominal": [
+      {
+        "energy": -158.47424,
+        "method": "SSE QMC",
+        "sigma": 0.000256,
+        "bound_type": "exact"
+      }
+    ]
+  },
+  {
+    "id": "square_144_O",
+    "sha": "e7cb8e6695db70100e248afeeb9282002386e47c",
+    "live": "e7cb8e6695db70100e248afeeb9282002386e47c",
+    "match": true,
+    "model": "Heisenberg",
+    "lattice": "square",
+    "N": 144,
+    "boundary": "O",
+    "params": {},
+    "nominal": [
+      {
+        "energy": -365.876928,
+        "method": "SSE QMC",
+        "sigma": 0.000576,
+        "bound_type": "exact"
+      }
+    ]
+  },
+  {
+    "id": "square_256_O",
+    "sha": "1b964aeb3f94cec57a25cef19787ad9bf952feea",
+    "live": "1b964aeb3f94cec57a25cef19787ad9bf952feea",
+    "match": true,
+    "model": "Heisenberg",
+    "lattice": "square",
+    "N": 256,
+    "boundary": "O",
+    "params": {},
+    "nominal": [
+      {
+        "energy": -658.976448,
+        "method": "SSE QMC",
+        "sigma": 0.000192,
+        "bound_type": "exact"
+      }
+    ]
+  },
+  {
+    "id": "square_1024_P",
+    "sha": "7c5dd75846303b8e13765e09785b7dfb2613e1cc",
+    "live": "7c5dd75846303b8e13765e09785b7dfb2613e1cc",
+    "match": true,
+    "model": "Heisenberg",
+    "lattice": "square",
+    "N": 1024,
+    "boundary": "P",
+    "params": {},
+    "nominal": [
+      {
+        "energy": -2742.31840768,
+        "method": "SSE QMC",
+        "sigma": 0.000123,
+        "bound_type": "exact"
+      }
+    ]
+  },
+  {
+    "id": "square_576_P",
+    "sha": "cc2fab1cde799754cb1cc6cc1cd23118832e2b4c",
+    "live": "cc2fab1cde799754cb1cc6cc1cd23118832e2b4c",
+    "match": true,
+    "model": "Heisenberg",
+    "lattice": "square",
+    "N": 576,
+    "boundary": "P",
+    "params": {},
+    "nominal": [
+      {
+        "energy": -1542.7876608,
+        "method": "VMC",
+        "sigma": 0.001152,
+        "bound_type": "extrapolated"
+      }
+    ]
+  }
+]
