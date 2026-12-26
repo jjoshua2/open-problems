@@ -1,0 +1,25 @@
+pr,head,archive,archived_hill_estimates,archived_split_rhat,tail_below_two,explicit_sigma_warning
+183,4a26366cf807b42bc9b30d3258d2c4254631dec7,https://github.com/quantum-many-body-leaderboard/open-problems/pull/183,2.34 2.26,1.0104 1.0241,False,False
+244,20e5541a32be43ec58f991d6a37efe3627a5440c,https://github.com/quantum-many-body-leaderboard/open-problems/pull/244,2.48,1.0205,False,False
+245,fd42c52a649065fe3899bb79770792933f85516f,https://github.com/quantum-many-body-leaderboard/open-problems/pull/245,1.53 1.76,1.0310 1.0093,True,True
+246,3d3f2a96820e52db6b273a37a8813906365d7b69,https://github.com/quantum-many-body-leaderboard/open-problems/pull/246,1.82 1.64,1.0207 1.0041,True,True
+253,f5e9ca745c5c385544f7059d510d8848e47478d5,https://github.com/quantum-many-body-leaderboard/open-problems/pull/253,,,,False
+254,f717106b5c5973256e1decbb7800c1d888884bb4,https://github.com/quantum-many-body-leaderboard/open-problems/pull/254,,,,False
+318,24b53c1138d4bb6fb549a4f120516a2d055e2c35,https://github.com/quantum-many-body-leaderboard/open-problems/pull/318,,,,False
+325,4f4037ef6eb02937504616c91e02869be3a8f59f,https://github.com/quantum-many-body-leaderboard/open-problems/pull/325,1.81 2.06,1.0125 1.0322,True,True
+326,c1409e1231cb906435dfcf526074f7c1d810ac30,https://github.com/quantum-many-body-leaderboard/open-problems/pull/326,1.74,1.0213,True,True
+343,230df3523f8e55de034051acec94928875fca993,https://github.com/quantum-many-body-leaderboard/open-problems/pull/343,1.82 1.85,1.0176 1.0040,True,True
+344,f99f157e6fda316333c60659c1af8fb65834c767,https://github.com/quantum-many-body-leaderboard/open-problems/pull/344,1.43 1.49,1.0148 1.0310,True,True
+412,30a90743863d25e5c2653334eb9383c4ea9a4508,https://github.com/quantum-many-body-leaderboard/open-problems/pull/412,1.87,1.0248,True,True
+413,b16ad87ee8dbef85672b8491f5a15622e295c8d6,https://github.com/quantum-many-body-leaderboard/open-problems/pull/413,1.49,1.0261,True,True
+414,5531fd982156a4d22e947c887a70a0be049b14b5,https://github.com/quantum-many-body-leaderboard/open-problems/pull/414,1.53,1.0209,True,True
+415,a3fa2e270d7683b30821b0638ccc3a54f2752c93,https://github.com/quantum-many-body-leaderboard/open-problems/pull/415,1.66,1.0331,True,True
+416,4aae6f6724693fe6793ab61035b0191fb95aab17,https://github.com/quantum-many-body-leaderboard/open-problems/pull/416,1.40,1.0352,True,True
+417,28ff7ef3ff7cc646855b8e3d2e35a989e0f46e38,https://github.com/quantum-many-body-leaderboard/open-problems/pull/417,1.52,1.0388,True,True
+418,ca38722b853afc76109cb0abefc862f86183865d,https://github.com/quantum-many-body-leaderboard/open-problems/pull/418,0.97,1.0217,True,True
+429,f7109f679df08ee84afcc2b5e9c996283e57afd3,https://github.com/quantum-many-body-leaderboard/open-problems/pull/429,1.79 1.89,1.0108 1.0263,True,True
+449,29bfd6a61ebd132aa93a5f37f7addc9c0ccf280e,https://github.com/quantum-many-body-leaderboard/open-problems/pull/449,,1.0192,,False
+450,762fa5e2b55f24960bac94013a0175494bf73857,https://github.com/quantum-many-body-leaderboard/open-problems/pull/450,,1.0118,,False
+451,670504c5dc3f551f83ff2fe10682d43bac74273a,https://github.com/quantum-many-body-leaderboard/open-problems/pull/451,,1.0182,,False
+460,a70fda413fc70ed2f08d21079f7228096fa90669,https://github.com/quantum-many-body-leaderboard/open-problems/pull/460,1.60,1.0220,True,True
+461,fac33f2cb395718f403bb7485d5eabb608441240,https://github.com/quantum-many-body-leaderboard/open-problems/pull/461,1.54,1.0348,True,True

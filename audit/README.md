@@ -9,8 +9,10 @@ Start with the [findings and commands](../VERIFIER_AUDIT.md). This directory is 
 | [checkpoints.csv](checkpoints.csv) | Reproduction inputs for 20 open HEG states, two closed HEG states, 24 flagged open lattice states and two exact controls. [Host sources](host_sources.json) pin all C++ inputs for the six Hubbard reruns. |
 | [kernels.csv](kernels.csv) | Eight identical positions per checkpoint. Absolute differences are maxima, phase is wrapped in radians, kinetic energies are totals in hartree. Empty fields indicate missing comparisons. |
 | [sources.json](sources.json) | SHA-256 of each compiled or imported file used by the HEG replay helper, keyed by kernel commit. |
+| [reported_warnings.csv](reported_warnings.csv) | Distinct Hill estimates and split R-hat values printed in the archived PR materials. Blank fields mean the value was unavailable in that format. These are historical warnings, independent of the new checks. |
 | [warmup.csv](warmup.csv) | First and final cumulative blocks in the first available log per flagged lattice state. Empty shifts indicate no intermediate block. |
 | [measurements.csv](measurements.csv) | One row per completed sampler. Combined values appear on both rows for convenience. Never pool rows across versions or count repetitions as fresh seeds. |
+| [spin_blocks.csv](spin_blocks.csv) | Standard errors at several block widths in retained draws, the between-chain error and the shift computed both ways. The largest error is a sensitivity scale only. |
 | [spin.csv](spin.csv) | Independent sampling checks with real warm-up. Standard errors are from between-chain variation. |
 | [hubbard.csv](hubbard.csv) | Independent checks with 256 warm-up sweeps. The ratio estimate on #254 uses all target log amplitudes and local energies from the bundled verifier. |
 | [runs/](runs/) | Pair plans and outputs, including the initial #67 refusal, single-card flags before the fix, and separate independent diagnostics. |
@@ -23,7 +25,7 @@ The HEG probes used NumPy's default random generator with seed 913, uniform frac
 
 The Q-04 columns connect a published table update with the latest commit on that PR at or before the update whose metadata was inspected. The checkpoint hash is compared to the submitted one. An author may have started measuring earlier. This reconstruction cannot recover the binary used. A missing match does not imply that the state was never measured.
 
-The spin checks use the seeds `60901100 + PR` and the next integer for two equal groups of independent chains. Each chain begins with a random zero-magnetization state. [The diagnostic](../library/spin_sensitivity.py) rebuilds the sampling code and computes the local-energy comparison in the pinned verifier. Report every chain. Its defaults are chosen to reproduce the sampling checks here. A four-chain result can have a particularly uncertain error estimate.
+The spin checks use the seeds `60901100 + PR` and the next integer for two equal groups of independent chains. Each chain begins with a random zero-magnetization state. [The diagnostic](../library/spin_sensitivity.py) rebuilds the sampling code and computes the local-energy comparison in the pinned verifier. Report every chain. Its defaults are chosen to reproduce the sampling checks here. A four-chain result can have a particularly uncertain error estimate. The archive recomputes both halves of every spin chain from the saved draws. This fixes an empty last segment in the optional early/late summaries for #412, #414 and #415. The means, samples and original between-chain errors are unchanged.
 
 ## Lower-memory kinetic checks
 

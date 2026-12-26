@@ -1,5 +1,6 @@
 """Offline checks for archived inputs, cache validation and evidence scope."""
 import csv
+import importlib.util
 import json
 from pathlib import Path
 import sys
@@ -12,6 +13,19 @@ import recheck
 
 
 class Archive(unittest.TestCase):
+    @unittest.skipUnless(importlib.util.find_spec("numpy"), "requires numpy")
+    def test_blocks_can_expose_a_small_between_chain_error(self):
+        import numpy as np
+        from spin_sensitivity import error_estimates
+        # Equal chain means can hide large differences between time blocks.
+        data = np.array([[1.]*4 + [-1.]*4, [-1.]*4 + [1.]*4])
+        r = error_estimates(data)
+        self.assertEqual(r["se_between_chains"], 0)
+        self.assertAlmostEqual(r["se_by_block_size"]["4"], 1 / np.sqrt(3))
+        self.assertEqual(r["sensitivity_scale"], r["se_by_block_size"]["4"])
+        with self.assertRaises(ValueError):
+            error_estimates([[1., np.nan], [2., 2.]])
+
     def test_archived_pins(self):
         with recheck.TABLE.open(newline="") as f:
             rows = list(csv.DictReader(f))

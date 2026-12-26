@@ -32,7 +32,10 @@
   "sampler": "60ea2a5484b5bca83538671f8f8b84acee0207a2",
   "sum_revision": "e46d1547afedae61b74869bd8df9ef3cedc75210",
   "sum_sha256": "2b4796c9cee7b64470e84e84551cdb79fa15be18031c31a86cc061a4f028d0a3",
-  "library_sha256": "0650f6650582f60981646bc78bbc4d2a43e4ca9ce52f674ca6cf2be1f522d5c0"
+  "library_sha256": "0650f6650582f60981646bc78bbc4d2a43e4ca9ce52f674ca6cf2be1f522d5c0",
+  "early": -0.49264042232226085,
+  "late": -0.49342569017331084,
+  "halves_source": "Recomputed from all retained local energies, split halfway along each chain."
  },
  "verifier_check": {
   "n": 8,
@@ -45,5 +48,25 @@
    0,
    -1
   ]
+ },
+ "blocking": {
+  "energy_per_site": -0.4930330562477859,
+  "chain_means": [
+   -0.49276255520836243,
+   -0.49392221389904767,
+   -0.4925313560928969,
+   -0.49291609979083645
+  ],
+  "se_between_chains": 0.00030675098469882026,
+  "se_by_block_size": {
+   "1": 0.000145659289020238,
+   "4": 0.00020003423415515634,
+   "8": 0.0001888140659832087,
+   "16": 0.00017632048790565906,
+   "32": 0.00019703319659689856,
+   "64": 0.00023342725447451798,
+   "128": 0.0002847185936461024
+  },
+  "sensitivity_scale": 0.00030675098469882026
  }
 }

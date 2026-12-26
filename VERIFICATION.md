@@ -78,6 +78,10 @@ replace the state, parameters and reference arguments with `--mps state.h5`.
 - Read `summary.json`, `entry.json` and both cards. Require exit zero and `passed: true`.
   Investigate any warnings. A crash, missing summary or failed gate leaves the result unresolved
   or failed. Retain the logs and avoid rerolling until a favorable pair appears.
+- Check the tail gate in **each** scorecard. When it reports unreliable sigma, preserve the
+  estimate and warning. Avoid using a sigma margin alone to rank states. Compare chain means,
+  within-chain block errors, independent starts and the largest local energies. Increasing
+  the warm-up alone cannot settle a heavy-tail warning. See [the audit](VERIFIER_AUDIT.md).
 - Record the verifier pin, entry commit, checkpoint hash, instance, seeds, energy per site or
   electron, uncertainty, warnings and evidence class. Check the correct comparator separately.
   Even a successful pair can be worse than the existing state.

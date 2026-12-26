@@ -47,7 +47,26 @@ def summed_sampler(code, cell, params):
     return sample_sum
 
 
-def sample(row, inputs, code, out):
+def error_estimates(energies):
+    """Compare chain-level and nonoverlapping block errors without mixing chains."""
+    x = np.asarray(energies, dtype=float)
+    if x.ndim != 2 or x.shape[0] < 2 or x.shape[1] < 2 or not np.isfinite(x).all():
+        raise ValueError("Expected finite energies for at least two chains and two draws")
+    m, draws = x.shape
+    means = x.mean(axis=1)
+    between = float(means.std(ddof=1) / np.sqrt(m))
+    errors = {}
+    for width in (1, 4, 8, 16, 32, 64, 128, 256, 512, 1024):
+        if draws % width or draws < 2 * width:
+            continue
+        batches = x.reshape(m, draws // width, width).mean(axis=-1)
+        errors[str(width)] = float(batches.std(ddof=1) / np.sqrt(batches.size))
+    return dict(energy_per_site=float(means.mean()), chain_means=means.tolist(),
+                se_between_chains=between, se_by_block_size=errors,
+                sensitivity_scale=max(between, *errors.values()))
+
+
+def sample(row, inputs, code, out, first_seed=None, per_chain=None):
     sys.path.insert(0, str(code.resolve()))
     import pair
     import second
@@ -72,7 +91,9 @@ def sample(row, inputs, code, out):
     i, j = np.nonzero(np.triu(matrix, 1))
     cell = pair.Cell(size, list(zip(i, j)), matrix[i, j], params["f"])
     near = second.near(cell, -1)
-    base = 60901100 + n
+    base = 60901100 + n if first_seed is None else first_seed
+    if per_chain is not None:
+        keep = per_chain
     plan = dict(diagnostic_only=True, pr=n, first_seed=base, second_seed=base+1, chains=chains,
                 sweeps=4096, keep=keep, state=row["state_sha256"], checkpoint=row["weights_sha256"],
                 instance=row["instance_sha256"], sampler=REV, library_sha256=recheck.digest(code / "libpair.so"))
@@ -96,9 +117,7 @@ def sample(row, inputs, code, out):
         # NetKet and the verifier use Pauli totals, four times the spin-dot-spin total.
         np.savez_compressed(out / f"b{block}.npz", x=x, eloc=e*size*4, acc=acceptance)
         parts.append(e)
-    means = np.concatenate(parts).mean(axis=1)
-    return dict(plan, energy_per_site=float(means.mean()), chain_means=means.tolist(),
-                se_between_chains=float(means.std(ddof=1) / np.sqrt(chains)))
+    return dict(plan, **error_estimates(np.concatenate(parts)))
 
 
 def compare(out, sources):
@@ -131,7 +150,13 @@ def main():
     p.add_argument("pr", type=int)
     p.add_argument("--dir", type=Path, required=True)
     p.add_argument("--cache", type=Path, default=Path.home() / ".cache" / "qmbl-rechecks")
+    p.add_argument("--first-seed", type=int, help="use this seed and the next integer for an independent repeat")
+    p.add_argument("--keep", type=int, help="retained draws per chain after the fixed 4096 sweeps")
     a = p.parse_args()
+    if a.first_seed is not None and not 0 <= a.first_seed < 2**31 - 1:
+        p.error("Choose a nonnegative starting seed with both seeds in signed 32-bit range")
+    if a.keep is not None and not 2 <= a.keep < 2**31:
+        p.error("At least two retained draws per chain are required")
     with recheck.TABLE.open(newline="") as f:
         rows = {int(r["pr"]): r for r in csv.DictReader(f)}
     if a.pr not in rows or rows[a.pr]["category"] != "spin-short-burn":
@@ -152,7 +177,7 @@ def main():
             shutil.copyfile(recheck.materialize(a.cache / "sources" / SUM_REV, f, SUM_BASE + f, sha), code / f)
         subprocess.run(["g++", "-std=c++17", "-O3", "-march=native", "-fPIC", "-shared",
                         "-o", "libsum.so", "sum.cpp"], cwd=code, check=True)
-    result = sample(row, inputs, code, out)
+    result = sample(row, inputs, code, out, a.first_seed, a.keep)
     result["local_energy_check"] = compare(out, sources)
     print(json.dumps(result, indent=2))
     (out / "diagnostic.json").write_text(json.dumps(result, indent=2) + "\n")
