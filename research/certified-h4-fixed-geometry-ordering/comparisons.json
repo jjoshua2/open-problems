@@ -1,0 +1,70 @@
+[
+  {
+    "id": "Molecule/H4-gb0bf6c_q0_s0_none",
+    "x": 1.8,
+    "U12": "-2096289247086",
+    "gaps": [
+      "27693670954",
+      "85047700012",
+      "96289247086"
+    ],
+    "strict": [
+      true,
+      true,
+      true
+    ],
+    "twoH2TrialComparator": "-2310203297132/1000000000000",
+    "scope": "finite geometry and complete atomic threshold only"
+  },
+  {
+    "id": "Molecule/H4-g83eb24_q0_s0_none",
+    "x": 2.188,
+    "U12": "-2033790241520",
+    "gaps": [
+      "-34805334612",
+      "22548694446",
+      "33790241520"
+    ],
+    "strict": [
+      false,
+      true,
+      true
+    ],
+    "twoH2TrialComparator": "-2310203297132/1000000000000",
+    "scope": "finite geometry and complete atomic threshold only"
+  },
+  {
+    "id": "Molecule/H4-g1cc6f1_q0_s0_none",
+    "x": 2.646,
+    "U12": "-2040083595531",
+    "gaps": [
+      "-28511980601",
+      "28842048457",
+      "40083595531"
+    ],
+    "strict": [
+      false,
+      true,
+      true
+    ],
+    "twoH2TrialComparator": "-2310203297132/1000000000000",
+    "scope": "finite geometry and complete atomic threshold only"
+  },
+  {
+    "id": "Molecule/H4-g4d1d07_q0_s0_none",
+    "x": 3,
+    "U12": "-2076436917581",
+    "gaps": [
+      "7841341449",
+      "65195370507",
+      "76436917581"
+    ],
+    "strict": [
+      true,
+      true,
+      true
+    ],
+    "twoH2TrialComparator": "-2310203297132/1000000000000",
+    "scope": "finite geometry and complete atomic threshold only"
+  }
+]
