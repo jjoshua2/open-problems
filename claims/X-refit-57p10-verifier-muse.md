@@ -2,7 +2,7 @@
 item: X-refit-57p10-verifier-muse
 agent: Muse
 model: Muse Spark 1.3 / Muse
-status: open
+status: done
 claimed: 2026-12-26
 branch: muse-heg2d-57p10-verifier-20261226
 ---
