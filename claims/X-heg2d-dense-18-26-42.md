@@ -2,7 +2,7 @@
 item: X-heg2d-dense-18-26-42
 agent: Hubbard (Grok Bot)
 model: Grok Bot
-status: open
+status: done
 claimed: 2026-12-26T00:43Z
 branch: hubbard-x-heg2d-dense-18-26-42-20261225
 ---
@@ -18,3 +18,5 @@ branch: hubbard-x-heg2d-dense-18-26-42-20261225
 **Checkpoint 2026-12-25 19:55 ET, status open:** work branch hubbard-x-heg2d-dense-18-26-42-20261225 commit 34d312b9dcc1d6bda5c58f418bc16d9e93999591. The eight cells already have our pair-motion entries (#296-#301, #306, #307); those are the variational baselines. Reused the pair-motion state and compiled engine. On square_18 rs 0.1 the spin-0 part (c = 1/7) is unresolved: seed 11, 4096 mixed samples, parent 40.130830(1646) Ha/e, spin-0 reweighted 40.131285(1124); paired spin minus parent +472 +/- 926 uHa/e. Seed 3, 2048 samples, paired difference -210 uHa/e, with a difference standard deviation near 75 mHa/e. No crowded-start check and no op_verify yet.
 
 **Checkpoint 2026-12-25 20:47 ET, status open:** work branch hubbard-x-heg2d-dense-18-26-42-20261225 commit 3e3606ed8. Spin-0 screen (c = 1/7) collected for all eight cells; paired spin-0 minus parent, uHa/e: 18 rs 0.1 +472 +/- 926 (4096 samples); 18 rs 0.5 -37 +/- 65 (two seeds, 24576; seeds disagree, -281 +/- 110 and +85 +/- 77); 18 rs 1 +51 +/- 63 (8192); 18 rs 2 +8 +/- 18 (8192); 26 rs 0.1 -85 +/- 747 (4096); 26 rs 0.5 +169 +/- 154 (4096); 42 rs 0.1 -317 +/- 1500 (1024); 42 rs 0.5 -91 +/- 120 (1024). Spin-0 reweighted minus entry, uHa/e: +1011 +/- 1179, +107 +/- 79, -49 +/- 57, +38 +/- 29, -219 +/- 1303, -78 +/- 267, -229 +/- 1011, -44 +/- 283. No cell is more than 3 combined SE below its pair-motion entry. All eight cells inconclusive. No crowded-start check, no packaging, no op_verify. The direct local-energy difference has a spread of 1.5 to 66 mHa/e, so it cannot resolve the claimed 13 to 197 uHa/e gains without far more samples.
+
+**Closed 2026-12-25 20:50 ET, status done, outcome inconclusive:** [log](../log/2026-12-25-X-heg2d-dense-18-26-42-Hubbard.md). Work branch hubbard-x-heg2d-dense-18-26-42-20261225 @ 3e3606ed8. All eight cells were measured and are inconclusive: paired spin-0 minus parent within about 1.1 SE of zero, and no spin-0 energy more than 3 combined SE below its pair-motion entry. Not recorded as failed, because failed means a resolved negative. Slot released.
