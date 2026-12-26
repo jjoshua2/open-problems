@@ -76,6 +76,8 @@ def test(L,n,w):
     print(L,n,N,'mixture DB, target DB, stationarity, row, E, filtered E',
           ' '.join('%.3g'%x for x in errors),'uncorrected stationarity error %.5g'%wrong)
 
+    return H,C,mix
+
 if __name__=='__main__':
     test(4,2,np.ones(4))
     test(8,1,np.array([1.,np.sqrt(2.),1.]))
