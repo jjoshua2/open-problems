@@ -1,0 +1,191 @@
+{
+  "scope": "Frozen intermediate-density same potential anchors selected by three literal cell/population families; no retuning or dilute",
+  "rows": [
+    {
+      "id": "HEG3D/bcc_27_P_27_0_30",
+      "sha": "8d0cbb0b11f7832e570f19aece0c70298dc364a6",
+      "rs": "30",
+      "c": "649123295347/1000000000000",
+      "mean_D_lower": "171471/250000",
+      "scale": "39/20",
+      "shape": "extended"
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_50",
+      "sha": "caae769843d94f15e6e85e8df302a01d2a56acd3",
+      "rs": "50",
+      "c": "142702599773/200000000000",
+      "mean_D_lower": "765711/1000000",
+      "scale": "19/10",
+      "shape": "extended"
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_70",
+      "sha": "dd00308b207bedf4269d9734fb3444d3ad6b46ff",
+      "rs": "70",
+      "c": "371577349901/500000000000",
+      "mean_D_lower": "811171/1000000",
+      "scale": "19/10",
+      "shape": "extended"
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_90",
+      "sha": "b9d6ee0953a61081a295520c81f186fbb6351c40",
+      "rs": "90",
+      "c": "760957594989/1000000000000",
+      "mean_D_lower": "421051/500000",
+      "scale": "19/10",
+      "shape": "extended"
+    },
+    {
+      "id": "HEG3D/fcc_229_P_229_0_100",
+      "sha": "545e9800a98feee16d2d4c97b750c61def8eaeb5",
+      "rs": "100",
+      "c": "582107116913/1000000000000",
+      "mean_D_lower": "621701/1000000",
+      "scale": "39/20",
+      "shape": "base"
+    },
+    {
+      "id": "HEG3D/fcc_229_P_229_0_30",
+      "sha": "b4a346aaa5e197567bd90cbeca1e8f30c28991e9",
+      "rs": "30",
+      "c": "582107116913/1000000000000",
+      "mean_D_lower": "621701/1000000",
+      "scale": "39/20",
+      "shape": "base"
+    },
+    {
+      "id": "HEG3D/fcc_229_P_229_0_40",
+      "sha": "756b2ec13c876e421f33b69596b6b48f50000e15",
+      "rs": "40",
+      "c": "582107116913/1000000000000",
+      "mean_D_lower": "621701/1000000",
+      "scale": "39/20",
+      "shape": "base"
+    },
+    {
+      "id": "HEG3D/fcc_229_P_229_0_50",
+      "sha": "c78ac6bf498cf206567a3a5c624cf653db7a5401",
+      "rs": "50",
+      "c": "582107116913/1000000000000",
+      "mean_D_lower": "621701/1000000",
+      "scale": "39/20",
+      "shape": "base"
+    },
+    {
+      "id": "HEG3D/fcc_229_P_229_0_60",
+      "sha": "a974a3927ac1e01678951abdd688290eb9692652",
+      "rs": "60",
+      "c": "582107116913/1000000000000",
+      "mean_D_lower": "621701/1000000",
+      "scale": "39/20",
+      "shape": "base"
+    },
+    {
+      "id": "HEG3D/fcc_229_P_229_0_70",
+      "sha": "ca3f41d14f0e5527858fa8785d78b2e496ffed13",
+      "rs": "70",
+      "c": "582107116913/1000000000000",
+      "mean_D_lower": "621701/1000000",
+      "scale": "39/20",
+      "shape": "base"
+    },
+    {
+      "id": "HEG3D/fcc_229_P_229_0_80",
+      "sha": "11d378d36acc1f6f8e9541276b7a801ebca6009f",
+      "rs": "80",
+      "c": "582107116913/1000000000000",
+      "mean_D_lower": "621701/1000000",
+      "scale": "39/20",
+      "shape": "base"
+    },
+    {
+      "id": "HEG3D/sc_54_P_27_27_100",
+      "sha": "bfcd4dd28e72a2fe29e33f0c2c7dd3d43d309464",
+      "rs": "100",
+      "c": "23721944261/31250000000",
+      "mean_D_lower": "838731/1000000",
+      "scale": "19/10",
+      "shape": "extended"
+    },
+    {
+      "id": "HEG3D/sc_54_P_27_27_20",
+      "sha": "2e9c903caa665f7f4bb619f631d2c4269fb56cb4",
+      "rs": "20",
+      "c": "264121738917/500000000000",
+      "mean_D_lower": "579197/1000000",
+      "scale": "39/20",
+      "shape": "extended"
+    },
+    {
+      "id": "HEG3D/sc_54_P_27_27_50",
+      "sha": "797495d4dcf365c0dd389dd0117c96f339b5d15e",
+      "rs": "50",
+      "c": "348319277127/500000000000",
+      "mean_D_lower": "742589/1000000",
+      "scale": "19/10",
+      "shape": "extended"
+    },
+    {
+      "rs": "20",
+      "c": "132157662393/250000000000",
+      "mean_D_lower": "14487/25000",
+      "scale": "39/20",
+      "shape": "base"
+    },
+    {
+      "rs": "30",
+      "c": "123939037951/200000000000",
+      "mean_D_lower": "655881/1000000",
+      "scale": "39/20",
+      "shape": "extended"
+    },
+    {
+      "rs": "40",
+      "c": "333578115481/500000000000",
+      "mean_D_lower": "70607/100000",
+      "scale": "19/10",
+      "shape": "extended"
+    },
+    {
+      "rs": "50",
+      "c": "696342924313/1000000000000",
+      "mean_D_lower": "742199/1000000",
+      "scale": "19/10",
+      "shape": "extended"
+    },
+    {
+      "rs": "75",
+      "c": "736365867039/1000000000000",
+      "mean_D_lower": "400073/500000",
+      "scale": "19/10",
+      "shape": "extended"
+    },
+    {
+      "rs": "100",
+      "c": "758454618483/1000000000000",
+      "mean_D_lower": "837563/1000000",
+      "scale": "19/10",
+      "shape": "extended"
+    }
+  ],
+  "radii": [
+    "1/4",
+    "3/8",
+    "1/2",
+    "5/8",
+    "3/4",
+    "1",
+    "5/4"
+  ],
+  "thresholds": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "ratio": "upper max pointwise n*overlap/U via rational Bernstein of 2λH(r/(ρh))−r*lens(r), geometric grid subdivisions, numeric only proposal",
+  "comparators": "actual sharp-count Markov; old same-cutoff ordered-count caps and integrated monotone lens upper (layer cake) using all prior .1..1 windows and same witness if endpoint absent; prior smooth count only genuinely same R, no matched smaller R if unavailable",
+  "negative": "first contact in overlap support reject ratio; no dilute or phase"
+}

@@ -1,0 +1,3 @@
+function subAndDisplay(rows){
+function up(x){if(x===null)return null;let v=P(x),s=10n**12n,n=v[0]*s/v[1];if(v[0]>0n&&v[0]*s%v[1])n++;return str(q(n,s))}
+let s=rows.map(x=>{let mu=P(x.mu),v=x.best.variance===null?null:P(x.best.variance),old=x.old.variance===null?null:P(x.old.variance),bin=x.N?M(mu,S(q(1),D(mu,q(x.N)))):mu;return{id:x.id,rs:x.rs,R:x.R,poisson:v!==null&&cmp(v,mu)<0n,oldPoisson:old!==null&&cmp(old,mu)<0n,binomial:x.N&&v!==null?cmp(v,bin)<0n:null,oldBinomial:x.N&&old!==null?cmp(old,bin)<0n:null,binomialReference:x.N?str(bin):null,fano:v!==null?str(D(v,mu)):null,varianceUpper12:up(x.best.variance),factorialUpper12:up(x.best.F),multiUpper12:up(x.best.conditionalMultiCap),tail2Upper12:up(x.best.tails[0].cap)}});return s}

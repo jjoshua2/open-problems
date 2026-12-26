@@ -1,0 +1,25 @@
+{
+  "status": "independent exact PASS",
+  "author": "fcf04c313ba60425e65b292859e41ac6368ddbc5",
+  "files": {
+    "audit.md": "a0bfbde72090e143d7d644c80ce3cae63f851047",
+    "alternate-ratios.js": "8e23ff66c4844d9f506f02ef7bd6a845ea654b2f",
+    "alternate-counts.js": "514134cd689b12f1ab14c6203106a08a3abaff00",
+    "alternate-results.json": "3c84acb118a5d74631ab0ebe6e23cd24f6075898",
+    "sources.json": "0b2ab0ab720f626135281b3d7c851d9979aa49d4"
+  },
+  "counts": {
+    "windows": 140,
+    "ratioWins": 120,
+    "ratioNonwins": 20,
+    "tailWins": 450,
+    "tailNonwins": 110,
+    "nonemptyWins": 120,
+    "conditionalWins": 100,
+    "subPoisson": 24,
+    "subPoissonFinite": 14,
+    "subPoissonTDL": 10,
+    "subBinomial": 13
+  },
+  "ratioCells": 306
+}

@@ -1,0 +1,2639 @@
+{
+  "ratio": {
+    "out": [
+      {
+        "shape": "extended",
+        "scale": "39/20",
+        "R": "1/4",
+        "cert": [
+          {
+            "ok": true,
+            "cells": 15,
+            "depth": 7
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "shape": "extended",
+        "scale": "39/20",
+        "R": "3/8",
+        "cert": [
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 13,
+            "depth": 6
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "shape": "extended",
+        "scale": "39/20",
+        "R": "1/2",
+        "cert": [
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 11,
+            "depth": 5
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "shape": "extended",
+        "scale": "39/20",
+        "R": "5/8",
+        "cert": [
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 11,
+            "depth": 5
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "shape": "extended",
+        "scale": "39/20",
+        "R": "3/4",
+        "cert": [
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 11,
+            "depth": 5
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "shape": "extended",
+        "scale": "39/20",
+        "R": "1",
+        "cert": [
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 13,
+            "depth": 6
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "shape": "extended",
+        "scale": "39/20",
+        "R": "5/4",
+        "nonwin": true
+      },
+      {
+        "shape": "extended",
+        "scale": "19/10",
+        "R": "1/4",
+        "cert": [
+          {
+            "ok": true,
+            "cells": 13,
+            "depth": 6
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "shape": "extended",
+        "scale": "19/10",
+        "R": "3/8",
+        "cert": [
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 13,
+            "depth": 6
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "shape": "extended",
+        "scale": "19/10",
+        "R": "1/2",
+        "cert": [
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 13,
+            "depth": 6
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "shape": "extended",
+        "scale": "19/10",
+        "R": "5/8",
+        "cert": [
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 11,
+            "depth": 5
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "shape": "extended",
+        "scale": "19/10",
+        "R": "3/4",
+        "cert": [
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 11,
+            "depth": 5
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "shape": "extended",
+        "scale": "19/10",
+        "R": "1",
+        "cert": [
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 13,
+            "depth": 6
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "shape": "extended",
+        "scale": "19/10",
+        "R": "5/4",
+        "nonwin": true
+      },
+      {
+        "shape": "base",
+        "scale": "39/20",
+        "R": "1/4",
+        "cert": [
+          {
+            "ok": true,
+            "cells": 15,
+            "depth": 7
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "shape": "base",
+        "scale": "39/20",
+        "R": "3/8",
+        "cert": [
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 13,
+            "depth": 6
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "shape": "base",
+        "scale": "39/20",
+        "R": "1/2",
+        "cert": [
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 11,
+            "depth": 5
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "shape": "base",
+        "scale": "39/20",
+        "R": "5/8",
+        "cert": [
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 11,
+            "depth": 5
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "shape": "base",
+        "scale": "39/20",
+        "R": "3/4",
+        "cert": [
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 11,
+            "depth": 5
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "shape": "base",
+        "scale": "39/20",
+        "R": "1",
+        "cert": [
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 13,
+            "depth": 6
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          },
+          {
+            "ok": true,
+            "cells": 1,
+            "depth": 0
+          }
+        ]
+      },
+      {
+        "shape": "base",
+        "scale": "39/20",
+        "R": "5/4",
+        "nonwin": true
+      }
+    ],
+    "cells": 306
+  },
+  "counts": {
+    "counts": {
+      "windows": 140,
+      "ratioWins": 120,
+      "ratioNonwins": 20,
+      "tailWins": 450,
+      "tailNonwins": 110,
+      "nonemptyWins": 120,
+      "conditionalWins": 100,
+      "subPoisson": 24,
+      "subPoissonFinite": 14,
+      "subPoissonTDL": 10,
+      "subBinomial": 13
+    },
+    "out": [
+      {
+        "id": "HEG3D/bcc_27_P_27_0_30",
+        "rs": "30",
+        "R": "1/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_30",
+        "rs": "30",
+        "R": "3/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_30",
+        "rs": "30",
+        "R": "1/2",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_30",
+        "rs": "30",
+        "R": "5/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_30",
+        "rs": "30",
+        "R": "3/4",
+        "ratioWin": true,
+        "poisson": true,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_30",
+        "rs": "30",
+        "R": "1",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_30",
+        "rs": "30",
+        "R": "5/4",
+        "ratioWin": false,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_50",
+        "rs": "50",
+        "R": "1/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_50",
+        "rs": "50",
+        "R": "3/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_50",
+        "rs": "50",
+        "R": "1/2",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_50",
+        "rs": "50",
+        "R": "5/8",
+        "ratioWin": true,
+        "poisson": true,
+        "binomial": true,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_50",
+        "rs": "50",
+        "R": "3/4",
+        "ratioWin": true,
+        "poisson": true,
+        "binomial": true,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_50",
+        "rs": "50",
+        "R": "1",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_50",
+        "rs": "50",
+        "R": "5/4",
+        "ratioWin": false,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_70",
+        "rs": "70",
+        "R": "1/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_70",
+        "rs": "70",
+        "R": "3/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_70",
+        "rs": "70",
+        "R": "1/2",
+        "ratioWin": true,
+        "poisson": true,
+        "binomial": true,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_70",
+        "rs": "70",
+        "R": "5/8",
+        "ratioWin": true,
+        "poisson": true,
+        "binomial": true,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_70",
+        "rs": "70",
+        "R": "3/4",
+        "ratioWin": true,
+        "poisson": true,
+        "binomial": true,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_70",
+        "rs": "70",
+        "R": "1",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_70",
+        "rs": "70",
+        "R": "5/4",
+        "ratioWin": false,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_90",
+        "rs": "90",
+        "R": "1/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_90",
+        "rs": "90",
+        "R": "3/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_90",
+        "rs": "90",
+        "R": "1/2",
+        "ratioWin": true,
+        "poisson": true,
+        "binomial": true,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_90",
+        "rs": "90",
+        "R": "5/8",
+        "ratioWin": true,
+        "poisson": true,
+        "binomial": true,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_90",
+        "rs": "90",
+        "R": "3/4",
+        "ratioWin": true,
+        "poisson": true,
+        "binomial": true,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_90",
+        "rs": "90",
+        "R": "1",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/bcc_27_P_27_0_90",
+        "rs": "90",
+        "R": "5/4",
+        "ratioWin": false,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_100",
+        "rs": "100",
+        "R": "1/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_100",
+        "rs": "100",
+        "R": "3/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_100",
+        "rs": "100",
+        "R": "1/2",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_100",
+        "rs": "100",
+        "R": "5/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_100",
+        "rs": "100",
+        "R": "3/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_100",
+        "rs": "100",
+        "R": "1",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_100",
+        "rs": "100",
+        "R": "5/4",
+        "ratioWin": false,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_30",
+        "rs": "30",
+        "R": "1/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_30",
+        "rs": "30",
+        "R": "3/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_30",
+        "rs": "30",
+        "R": "1/2",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_30",
+        "rs": "30",
+        "R": "5/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_30",
+        "rs": "30",
+        "R": "3/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_30",
+        "rs": "30",
+        "R": "1",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_30",
+        "rs": "30",
+        "R": "5/4",
+        "ratioWin": false,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_40",
+        "rs": "40",
+        "R": "1/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_40",
+        "rs": "40",
+        "R": "3/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_40",
+        "rs": "40",
+        "R": "1/2",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_40",
+        "rs": "40",
+        "R": "5/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_40",
+        "rs": "40",
+        "R": "3/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_40",
+        "rs": "40",
+        "R": "1",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_40",
+        "rs": "40",
+        "R": "5/4",
+        "ratioWin": false,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_50",
+        "rs": "50",
+        "R": "1/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_50",
+        "rs": "50",
+        "R": "3/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_50",
+        "rs": "50",
+        "R": "1/2",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_50",
+        "rs": "50",
+        "R": "5/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_50",
+        "rs": "50",
+        "R": "3/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_50",
+        "rs": "50",
+        "R": "1",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_50",
+        "rs": "50",
+        "R": "5/4",
+        "ratioWin": false,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_60",
+        "rs": "60",
+        "R": "1/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_60",
+        "rs": "60",
+        "R": "3/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_60",
+        "rs": "60",
+        "R": "1/2",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_60",
+        "rs": "60",
+        "R": "5/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_60",
+        "rs": "60",
+        "R": "3/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_60",
+        "rs": "60",
+        "R": "1",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_60",
+        "rs": "60",
+        "R": "5/4",
+        "ratioWin": false,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_70",
+        "rs": "70",
+        "R": "1/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_70",
+        "rs": "70",
+        "R": "3/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_70",
+        "rs": "70",
+        "R": "1/2",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_70",
+        "rs": "70",
+        "R": "5/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_70",
+        "rs": "70",
+        "R": "3/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_70",
+        "rs": "70",
+        "R": "1",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_70",
+        "rs": "70",
+        "R": "5/4",
+        "ratioWin": false,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_80",
+        "rs": "80",
+        "R": "1/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_80",
+        "rs": "80",
+        "R": "3/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_80",
+        "rs": "80",
+        "R": "1/2",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_80",
+        "rs": "80",
+        "R": "5/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_80",
+        "rs": "80",
+        "R": "3/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_80",
+        "rs": "80",
+        "R": "1",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/fcc_229_P_229_0_80",
+        "rs": "80",
+        "R": "5/4",
+        "ratioWin": false,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "id": "HEG3D/sc_54_P_27_27_100",
+        "rs": "100",
+        "R": "1/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/sc_54_P_27_27_100",
+        "rs": "100",
+        "R": "3/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/sc_54_P_27_27_100",
+        "rs": "100",
+        "R": "1/2",
+        "ratioWin": true,
+        "poisson": true,
+        "binomial": true,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/sc_54_P_27_27_100",
+        "rs": "100",
+        "R": "5/8",
+        "ratioWin": true,
+        "poisson": true,
+        "binomial": true,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/sc_54_P_27_27_100",
+        "rs": "100",
+        "R": "3/4",
+        "ratioWin": true,
+        "poisson": true,
+        "binomial": true,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/sc_54_P_27_27_100",
+        "rs": "100",
+        "R": "1",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/sc_54_P_27_27_100",
+        "rs": "100",
+        "R": "5/4",
+        "ratioWin": false,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "id": "HEG3D/sc_54_P_27_27_20",
+        "rs": "20",
+        "R": "1/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/sc_54_P_27_27_20",
+        "rs": "20",
+        "R": "3/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/sc_54_P_27_27_20",
+        "rs": "20",
+        "R": "1/2",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/sc_54_P_27_27_20",
+        "rs": "20",
+        "R": "5/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/sc_54_P_27_27_20",
+        "rs": "20",
+        "R": "3/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/sc_54_P_27_27_20",
+        "rs": "20",
+        "R": "1",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/sc_54_P_27_27_20",
+        "rs": "20",
+        "R": "5/4",
+        "ratioWin": false,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "id": "HEG3D/sc_54_P_27_27_50",
+        "rs": "50",
+        "R": "1/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/sc_54_P_27_27_50",
+        "rs": "50",
+        "R": "3/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/sc_54_P_27_27_50",
+        "rs": "50",
+        "R": "1/2",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/sc_54_P_27_27_50",
+        "rs": "50",
+        "R": "5/8",
+        "ratioWin": true,
+        "poisson": true,
+        "binomial": true,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/sc_54_P_27_27_50",
+        "rs": "50",
+        "R": "3/4",
+        "ratioWin": true,
+        "poisson": true,
+        "binomial": true,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/sc_54_P_27_27_50",
+        "rs": "50",
+        "R": "1",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HEG3D/sc_54_P_27_27_50",
+        "rs": "50",
+        "R": "5/4",
+        "ratioWin": false,
+        "poisson": false,
+        "binomial": false,
+        "tailWins": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "id": null,
+        "rs": "20",
+        "R": "1/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "20",
+        "R": "3/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "20",
+        "R": "1/2",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "20",
+        "R": "5/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "20",
+        "R": "3/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "20",
+        "R": "1",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          false,
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "20",
+        "R": "5/4",
+        "ratioWin": false,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "id": null,
+        "rs": "30",
+        "R": "1/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "30",
+        "R": "3/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "30",
+        "R": "1/2",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "30",
+        "R": "5/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "30",
+        "R": "3/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "30",
+        "R": "1",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          false,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "30",
+        "R": "5/4",
+        "ratioWin": false,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "id": null,
+        "rs": "40",
+        "R": "1/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "40",
+        "R": "3/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "40",
+        "R": "1/2",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "40",
+        "R": "5/8",
+        "ratioWin": true,
+        "poisson": true,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "40",
+        "R": "3/4",
+        "ratioWin": true,
+        "poisson": true,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "40",
+        "R": "1",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          false,
+          false,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "40",
+        "R": "5/4",
+        "ratioWin": false,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "id": null,
+        "rs": "50",
+        "R": "1/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "50",
+        "R": "3/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "50",
+        "R": "1/2",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "50",
+        "R": "5/8",
+        "ratioWin": true,
+        "poisson": true,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "50",
+        "R": "3/4",
+        "ratioWin": true,
+        "poisson": true,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "50",
+        "R": "1",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          false,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "50",
+        "R": "5/4",
+        "ratioWin": false,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "id": null,
+        "rs": "75",
+        "R": "1/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "75",
+        "R": "3/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "75",
+        "R": "1/2",
+        "ratioWin": true,
+        "poisson": true,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "75",
+        "R": "5/8",
+        "ratioWin": true,
+        "poisson": true,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "75",
+        "R": "3/4",
+        "ratioWin": true,
+        "poisson": true,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "75",
+        "R": "1",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          false,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "75",
+        "R": "5/4",
+        "ratioWin": false,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "id": null,
+        "rs": "100",
+        "R": "1/4",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "100",
+        "R": "3/8",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "100",
+        "R": "1/2",
+        "ratioWin": true,
+        "poisson": true,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "100",
+        "R": "5/8",
+        "ratioWin": true,
+        "poisson": true,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "100",
+        "R": "3/4",
+        "ratioWin": true,
+        "poisson": true,
+        "binomial": null,
+        "tailWins": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "100",
+        "R": "1",
+        "ratioWin": true,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          false,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": null,
+        "rs": "100",
+        "R": "5/4",
+        "ratioWin": false,
+        "poisson": false,
+        "binomial": null,
+        "tailWins": [
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    ]
+  },
+  "authorReplay": true
+}
