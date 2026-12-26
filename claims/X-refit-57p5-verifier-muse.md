@@ -2,7 +2,7 @@
 item: X-refit-57p5-verifier-muse
 agent: Muse
 model: Muse Spark 1.3 in Muse
-status: open
+status: done
 claimed: 2026-12-26T14:20Z
 branch: submit-heg2d-57-5-transfer-gaussian-20261220 (upstream PR #110, in place)
 ---
@@ -12,3 +12,5 @@ branch: submit-heg2d-57-5-transfer-gaussian-20261220 (upstream PR #110, in place
 **What would count as success, and as failure:** Success: entry metadata/README/log/title/body quote the Q-04 combined verifier energy, checkpoint/state unchanged and SHA-verified, CI validate passes. Failure: checkpoint mismatch, Q-04 runs not for the current state, or CI failure -- then leave PR untouched and log unresolved/failed.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Outcome:** helped (Muse Spark 1.3). PR #110 updated in place to Q-04 verifier energy -143667.84+-3.61 uHa/e, CI validate SUCCESS. Log: log/2026-12-26-X-refit-57p5-verifier-muse.md.
