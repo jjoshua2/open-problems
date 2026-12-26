@@ -1,0 +1,130 @@
+{
+  "scope": "Predeclared existing same-operator scalar hydride donor updates; no radial retuning",
+  "priorAuthor": "ec0527e915ce9963920879c0fc631cf93a99da91",
+  "priorPeer": "992e68140fed640be8fcab550850d91f1ecf5425",
+  "parent": "7e372f6d785258b3089e5567851e4b00ed701156",
+  "activeCsv": "246997975ffa445303d1f20a6c3a5d53bdea7c17",
+  "selected": [
+    {
+      "id": "Molecule/AlH-R3.11389_q0_s0_none_bfd",
+      "N": 4,
+      "up": 2,
+      "donor": 4,
+      "old": "-1553/100",
+      "Z": 3,
+      "h": "1/3",
+      "w": "2/3"
+    },
+    {
+      "id": "Molecule/HMg-R3.26866_q0_s1_none_bfd",
+      "N": 3,
+      "up": 2,
+      "donor": 3,
+      "old": "-799/100",
+      "Z": 3,
+      "h": "1/3",
+      "w": "2/3"
+    },
+    {
+      "id": "Molecule/HNa-R3.56667_q0_s0_none_bfd",
+      "N": 2,
+      "up": 1,
+      "donor": 2,
+      "old": "-72593116857504900905025819/25000000000000000000000000",
+      "Z": 2,
+      "h": "1/2",
+      "w": "1/2"
+    },
+    {
+      "id": "Molecule/HLi-R3.01392_q0_s0_none_bfd",
+      "N": 2,
+      "up": 1,
+      "donor": 2,
+      "old": "-72593116857504900905025819/25000000000000000000000000",
+      "Z": 2,
+      "h": "1/2",
+      "w": "1/2"
+    },
+    {
+      "id": "Molecule/AlH-R3.11389_q0_s0_none_ccecp",
+      "N": 4,
+      "up": 2,
+      "donor": 4,
+      "old": "-1553/100",
+      "Z": 4,
+      "h": "1/4",
+      "w": "3/4"
+    },
+    {
+      "id": "Molecule/HMg-R3.26866_q0_s1_none_ccecp",
+      "N": 3,
+      "up": 2,
+      "donor": 3,
+      "old": "-799/100",
+      "Z": 5,
+      "h": "1/5",
+      "w": "4/5"
+    },
+    {
+      "id": "Molecule/HNa-R3.56667_q0_s0_none_ccecp",
+      "N": 2,
+      "up": 1,
+      "donor": 2,
+      "old": "-72593116857504900905025819/25000000000000000000000000",
+      "Z": 2,
+      "h": "1/2",
+      "w": "1/2"
+    },
+    {
+      "id": "Molecule/HLi-R3.01392_q0_s0_none_ccecp",
+      "N": 2,
+      "up": 1,
+      "donor": 2,
+      "old": "-72593116857504900905025819/25000000000000000000000000",
+      "Z": 2,
+      "h": "1/2",
+      "w": "1/2"
+    },
+    {
+      "id": "Molecule/AlH-R3.11389_q0_s0_none_stu",
+      "N": 4,
+      "up": 2,
+      "donor": 4,
+      "old": "-1553/100",
+      "Z": 3,
+      "h": "1/3",
+      "w": "2/3"
+    },
+    {
+      "id": "Molecule/HLi-R3.01392_q0_s0_none_stu",
+      "N": 2,
+      "up": 1,
+      "donor": 2,
+      "old": "-72593116857504900905025819/25000000000000000000000000",
+      "Z": 2,
+      "h": "1/2",
+      "w": "1/2"
+    },
+    {
+      "id": "Molecule/HMg-R3.26866_q0_s1_none_stu",
+      "N": 3,
+      "up": 2,
+      "donor": 3,
+      "old": "-799/100",
+      "Z": 3,
+      "h": "1/3",
+      "w": "2/3"
+    },
+    {
+      "id": "Molecule/HNa-R3.56667_q0_s0_none_stu",
+      "N": 2,
+      "up": 1,
+      "donor": 2,
+      "old": "-72593116857504900905025819/25000000000000000000000000",
+      "Z": 2,
+      "h": "1/2",
+      "w": "1/2"
+    }
+  ],
+  "policy": "Only strict versus current exact active, fixed N/up/dn basis-none all-electron donors. AlH Be new; MgH Li already registered, no duplicate; He unchanged; B/C+ N5 inadmissible for these N2/3/4. Keep historical old controls and bare. No new target selection after numeric."
+}

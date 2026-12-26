@@ -1,0 +1,531 @@
+{
+  "out": [
+    {
+      "id": "Molecule/AlH-R3.11389_q0_s0_none_bfd",
+      "pin": "94fd9d7f66ed403841e6796704302701a5c72f69",
+      "live": "94fd9d7f66ed403841e6796704302701a5c72f69",
+      "params": {
+        "formula": "AlH",
+        "name": "AlH",
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 2,
+        "basis": "none",
+        "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF; on Al only, H all-electron",
+        "core_electrons": 10,
+        "geometry": [
+          {
+            "el": "Al",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              3.113890708058309
+            ]
+          }
+        ],
+        "geometry_source": "CCCBDB Release 22 experimental geometry for AlH (aluminum monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula AlH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Al (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.6478)"
+      },
+      "N": 4,
+      "geometryLiteral": "3.113890708058309"
+    },
+    {
+      "id": "Molecule/HMg-R3.26866_q0_s1_none_bfd",
+      "pin": "38731cf8259f05388464ee8ce4e285877cc670dc",
+      "live": "38731cf8259f05388464ee8ce4e285877cc670dc",
+      "params": {
+        "formula": "HMg",
+        "name": "MgH",
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 1,
+        "basis": "none",
+        "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF; on Mg only, H all-electron",
+        "core_electrons": 10,
+        "geometry": [
+          {
+            "el": "Mg",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              3.2686592776601873
+            ]
+          }
+        ],
+        "geometry_source": "CCCBDB Release 22 experimental geometry for MgH (magnesium monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula MgH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Mg (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.7297)"
+      },
+      "N": 3,
+      "geometryLiteral": "3.2686592776601873"
+    },
+    {
+      "id": "Molecule/HNa-R3.56667_q0_s0_none_bfd",
+      "pin": "dcaaaef05a2eb7020e989c728b67681fab89c0e9",
+      "live": "dcaaaef05a2eb7020e989c728b67681fab89c0e9",
+      "params": {
+        "formula": "HNa",
+        "name": "NaH",
+        "charge": 0,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none",
+        "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF; on Na only, H all-electron",
+        "core_electrons": 10,
+        "geometry": [
+          {
+            "el": "Na",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              3.566669087504098
+            ]
+          }
+        ],
+        "geometry_source": "CCCBDB Release 22 experimental geometry for NaH (sodium hydride) (cccbdb.nist.gov/expgeom2x.asp, formula NaH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Na (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.8874)"
+      },
+      "N": 2,
+      "geometryLiteral": "3.566669087504098"
+    },
+    {
+      "id": "Molecule/HLi-R3.01392_q0_s0_none_bfd",
+      "pin": "c68c64c4e1228559ba065d94cf64d75415ba4c9f",
+      "live": "c68c64c4e1228559ba065d94cf64d75415ba4c9f",
+      "params": {
+        "formula": "HLi",
+        "name": "LiH",
+        "charge": 0,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none",
+        "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF; on Li only, H all-electron",
+        "core_electrons": 2,
+        "geometry": [
+          {
+            "el": "Li",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              3.013924196068817
+            ]
+          }
+        ],
+        "geometry_source": "CCCBDB Release 22 experimental geometry for LiH (Lithium Hydride) (cccbdb.nist.gov/expgeom2x.asp, formula LiH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Li (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.5949)"
+      },
+      "N": 2,
+      "geometryLiteral": "3.013924196068817"
+    },
+    {
+      "id": "Molecule/AlH-R3.11389_q0_s0_none_ccecp",
+      "pin": "0560ad130792ee684ef3390633cce8f2522993a8",
+      "live": "0560ad130792ee684ef3390633cce8f2522993a8",
+      "params": {
+        "formula": "AlH",
+        "name": "AlH",
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 2,
+        "basis": "none",
+        "variant": "ccECP (Annaberdiyev et al.), from PySCF; on Al only, H all-electron",
+        "core_electrons": 10,
+        "geometry": [
+          {
+            "el": "Al",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              3.113890708058309
+            ]
+          }
+        ],
+        "geometry_source": "CCCBDB Release 22 experimental geometry for AlH (aluminum monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula AlH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Al (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.6478)"
+      },
+      "N": 4,
+      "geometryLiteral": "3.113890708058309"
+    },
+    {
+      "id": "Molecule/HMg-R3.26866_q0_s1_none_ccecp",
+      "pin": "35d27a72be33f1f481a4a18df2b27cab24c01728",
+      "live": "35d27a72be33f1f481a4a18df2b27cab24c01728",
+      "params": {
+        "formula": "HMg",
+        "name": "MgH",
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 1,
+        "basis": "none",
+        "variant": "ccECP (Annaberdiyev et al.), from PySCF; on Mg only, H all-electron",
+        "core_electrons": 10,
+        "geometry": [
+          {
+            "el": "Mg",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              3.2686592776601873
+            ]
+          }
+        ],
+        "geometry_source": "CCCBDB Release 22 experimental geometry for MgH (magnesium monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula MgH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Mg (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.7297)"
+      },
+      "N": 3,
+      "geometryLiteral": "3.2686592776601873"
+    },
+    {
+      "id": "Molecule/HNa-R3.56667_q0_s0_none_ccecp",
+      "pin": "cc993ab36da68cd22014072135764ee8a05e445f",
+      "live": "cc993ab36da68cd22014072135764ee8a05e445f",
+      "params": {
+        "formula": "HNa",
+        "name": "NaH",
+        "charge": 0,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none",
+        "variant": "ccECP (Annaberdiyev et al.), from PySCF; on Na only, H all-electron",
+        "core_electrons": 10,
+        "geometry": [
+          {
+            "el": "Na",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              3.566669087504098
+            ]
+          }
+        ],
+        "geometry_source": "CCCBDB Release 22 experimental geometry for NaH (sodium hydride) (cccbdb.nist.gov/expgeom2x.asp, formula NaH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Na (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.8874)"
+      },
+      "N": 2,
+      "geometryLiteral": "3.566669087504098"
+    },
+    {
+      "id": "Molecule/HLi-R3.01392_q0_s0_none_ccecp",
+      "pin": "13e7c16cb8a06d8a55f9213dcb2ee522bed61300",
+      "live": "13e7c16cb8a06d8a55f9213dcb2ee522bed61300",
+      "params": {
+        "formula": "HLi",
+        "name": "LiH",
+        "charge": 0,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none",
+        "variant": "ccECP (Annaberdiyev et al.), from PySCF; on Li only, H all-electron",
+        "core_electrons": 2,
+        "geometry": [
+          {
+            "el": "Li",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              3.013924196068817
+            ]
+          }
+        ],
+        "geometry_source": "CCCBDB Release 22 experimental geometry for LiH (Lithium Hydride) (cccbdb.nist.gov/expgeom2x.asp, formula LiH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Li (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.5949)"
+      },
+      "N": 2,
+      "geometryLiteral": "3.013924196068817"
+    },
+    {
+      "id": "Molecule/AlH-R3.11389_q0_s0_none_stu",
+      "pin": "96b4da4594ea12dd77b83c8cff0239cf67a0af8b",
+      "live": "96b4da4594ea12dd77b83c8cff0239cf67a0af8b",
+      "params": {
+        "formula": "AlH",
+        "name": "AlH",
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 2,
+        "basis": "none",
+        "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF; on Al only, H all-electron",
+        "core_electrons": 10,
+        "geometry": [
+          {
+            "el": "Al",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              3.113890708058309
+            ]
+          }
+        ],
+        "geometry_source": "CCCBDB Release 22 experimental geometry for AlH (aluminum monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula AlH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Al (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.6478)"
+      },
+      "N": 4,
+      "geometryLiteral": "3.113890708058309"
+    },
+    {
+      "id": "Molecule/HLi-R3.01392_q0_s0_none_stu",
+      "pin": "7466893fc003c69b2f3be97b1ad8c76c17b7d2cd",
+      "live": "7466893fc003c69b2f3be97b1ad8c76c17b7d2cd",
+      "params": {
+        "formula": "HLi",
+        "name": "LiH",
+        "charge": 0,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none",
+        "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF; on Li only, H all-electron",
+        "core_electrons": 2,
+        "geometry": [
+          {
+            "el": "Li",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              3.013924196068817
+            ]
+          }
+        ],
+        "geometry_source": "CCCBDB Release 22 experimental geometry for LiH (Lithium Hydride) (cccbdb.nist.gov/expgeom2x.asp, formula LiH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Li (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.5949)"
+      },
+      "N": 2,
+      "geometryLiteral": "3.013924196068817"
+    },
+    {
+      "id": "Molecule/HMg-R3.26866_q0_s1_none_stu",
+      "pin": "a50bb11de34059740a6a7db96c6a73e561cd4ef0",
+      "live": "a50bb11de34059740a6a7db96c6a73e561cd4ef0",
+      "params": {
+        "formula": "HMg",
+        "name": "MgH",
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 1,
+        "basis": "none",
+        "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF; on Mg only, H all-electron",
+        "core_electrons": 10,
+        "geometry": [
+          {
+            "el": "Mg",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              3.2686592776601873
+            ]
+          }
+        ],
+        "geometry_source": "CCCBDB Release 22 experimental geometry for MgH (magnesium monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula MgH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Mg (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.7297)"
+      },
+      "N": 3,
+      "geometryLiteral": "3.2686592776601873"
+    },
+    {
+      "id": "Molecule/HNa-R3.56667_q0_s0_none_stu",
+      "pin": "8df3f24eed007b1dd0446bcd06e99e66b15f3c24",
+      "live": "8df3f24eed007b1dd0446bcd06e99e66b15f3c24",
+      "params": {
+        "formula": "HNa",
+        "name": "NaH",
+        "charge": 0,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none",
+        "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF; on Na only, H all-electron",
+        "core_electrons": 10,
+        "geometry": [
+          {
+            "el": "Na",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              3.566669087504098
+            ]
+          }
+        ],
+        "geometry_source": "CCCBDB Release 22 experimental geometry for NaH (sodium hydride) (cccbdb.nist.gov/expgeom2x.asp, formula NaH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Na (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.8874)"
+      },
+      "N": 2,
+      "geometryLiteral": "3.566669087504098"
+    },
+    {
+      "id": "Atom/Be_q0_s0_none",
+      "pin": "4bdab68a8d3378cd5ef9a2879a1d1b88a42c529b",
+      "live": "4bdab68a8d3378cd5ef9a2879a1d1b88a42c529b",
+      "params": {
+        "element": "Be",
+        "Z": 4,
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 2,
+        "basis": "none"
+      },
+      "N": 4,
+      "geometryLiteral": null
+    },
+    {
+      "id": "Atom/Li_q0_s1_none",
+      "pin": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+      "live": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+      "params": {
+        "element": "Li",
+        "Z": 3,
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 1,
+        "basis": "none"
+      },
+      "N": 3,
+      "geometryLiteral": null
+    },
+    {
+      "id": "Atom/He_q0_s0_none",
+      "pin": "2c7361465083b2f452f5d00c21baf45e96df6a99",
+      "live": "2c7361465083b2f452f5d00c21baf45e96df6a99",
+      "params": {
+        "element": "He",
+        "Z": 2,
+        "charge": 0,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none"
+      },
+      "N": 2,
+      "geometryLiteral": null
+    },
+    {
+      "id": "Atom/B_q0_s1_none",
+      "pin": "3f13f499f3d10f9e66395ea714a5172eaa5b1bbc",
+      "live": "3f13f499f3d10f9e66395ea714a5172eaa5b1bbc",
+      "params": {
+        "element": "B",
+        "Z": 5,
+        "charge": 0,
+        "N_up": 3,
+        "N_dn": 2,
+        "basis": "none"
+      },
+      "N": 5,
+      "geometryLiteral": null
+    },
+    {
+      "id": "Atom/C_q1_s1_none",
+      "pin": "28c10c5d6d084388924d4f57ce2af97e70a03149",
+      "live": "28c10c5d6d084388924d4f57ce2af97e70a03149",
+      "params": {
+        "element": "C",
+        "Z": 6,
+        "charge": 1,
+        "N_up": 3,
+        "N_dn": 2,
+        "basis": "none"
+      },
+      "N": 5,
+      "geometryLiteral": null
+    }
+  ],
+  "rows": [
+    "Atom/B_q0_s1_none,-259/10,-259/10,-25.9,-25.9,1,ATOM-B-N4-SPARSE-COMPARISON,ready; independent exact full continuum fixed species lower; no physical upper or global record,Exact heldout boron n4 sparse continuum comparison lower (2026-12-26 UTC),7559,5,b4d3c7b0ae78d62572e2634185a880d268b6b48d,https://github.com/jjoshua2/open-problems/blob/6895d05885fc56e77a29cec70cc1ef44e11fa938/CERTIFIED_LOWER_BOUNDS.md#L7559",
+    "Atom/Be_q0_s0_none,-153/10,-153/10,-15.3,-15.3,1,ATOM-BE-N4-CROSS-RESERVE,ready; independently audited full continuum fixed species lower; no energy record or binding inference,Exact beryllium n4 cross-reserve continuum lower (2026-12-26 UTC),7537,4,b4d3c7b0ae78d62572e2634185a880d268b6b48d,https://github.com/jjoshua2/open-problems/blob/6895d05885fc56e77a29cec70cc1ef44e11fa938/CERTIFIED_LOWER_BOUNDS.md#L7537",
+    "Atom/C_q1_s1_none,-194/5,-194/5,-38.8,-38.8,1,ATOM-CPLUS-N4-SPARSE-COMPARISON,ready; independent exact full continuum fixed species lower; no physical upper or global record,Exact heldout carbon cation n4 sparse continuum comparison lower (2026-12-26 UTC),7567,5,b4d3c7b0ae78d62572e2634185a880d268b6b48d,https://github.com/jjoshua2/open-problems/blob/6895d05885fc56e77a29cec70cc1ef44e11fa938/CERTIFIED_LOWER_BOUNDS.md#L7567",
+    "Atom/He_q0_s0_none,-72593116857504900905025819/25000000000000000000000000,-72593116857504900905025819/25000000000000000000000000,-2.903724674300196,-2.903724674300196,1,ATOM-HE-ANGULAR-LAPLACE-TEMPLE,\"ready, exact independent replay; historical stronger bound not reproduced\",Helium angular-tail refinement and positive Laplace spectral gap (2026-12-25 UTC),5857,5,b4d3c7b0ae78d62572e2634185a880d268b6b48d,https://github.com/jjoshua2/open-problems/blob/6895d05885fc56e77a29cec70cc1ef44e11fa938/CERTIFIED_LOWER_BOUNDS.md#L5857",
+    "Atom/Li_q0_s1_none,-7803/1000,-7803/1000,-7.803,-7.803,1,ATOM-LI-N4-CROSS-RESERVE,ready; independent exact full continuum fixed species lower; no neutral binding or global record,Exact lithium n4 cross-reserve continuum lower (2026-12-26 UTC),7518,6,b4d3c7b0ae78d62572e2634185a880d268b6b48d,https://github.com/jjoshua2/open-problems/blob/6895d05885fc56e77a29cec70cc1ef44e11fa938/CERTIFIED_LOWER_BOUNDS.md#L7518",
+    "Molecule/AlH-R3.11389_q0_s0_none_bfd,-9949479866704716329828624747/6617708391241566800000000000,-9949479866704716329828624747/1654427097810391700000000000,-1.503463023525288,-6.013852094101153,4,MOLECULE-ECP-CORRELATED-H-AUX,ready; independently audited full continuum fixed species; inherited exact scalar ECP radial floors,Scalar semilocal ECP hydrides: correlated Coulomb auxiliary transfer (2026-12-26 UTC),7491,3,b4d3c7b0ae78d62572e2634185a880d268b6b48d,https://github.com/jjoshua2/open-problems/blob/6895d05885fc56e77a29cec70cc1ef44e11fa938/CERTIFIED_LOWER_BOUNDS.md#L7491",
+    "Molecule/AlH-R3.11389_q0_s0_none_ccecp,-5643615380060555541553949111/3308854195620783400000000000,-5643615380060555541553949111/827213548905195850000000000,-1.705610173917543,-6.822440695670172,4,MOLECULE-ECP-CORRELATED-H-AUX,ready; independently audited full continuum fixed species; inherited exact scalar ECP radial floors,Scalar semilocal ECP hydrides: correlated Coulomb auxiliary transfer (2026-12-26 UTC),7495,3,b4d3c7b0ae78d62572e2634185a880d268b6b48d,https://github.com/jjoshua2/open-problems/blob/6895d05885fc56e77a29cec70cc1ef44e11fa938/CERTIFIED_LOWER_BOUNDS.md#L7495",
+    "Molecule/AlH-R3.11389_q0_s0_none_stu,-87164798980124716657280402923/59559375521174101200000000000,-87164798980124716657280402923/14889843880293525300000000000,-1.463494172284203,-5.853976689136812,4,MOLECULE-ECP-CORRELATED-H-AUX,ready; independently audited full continuum fixed species; inherited exact scalar ECP radial floors,Scalar semilocal ECP hydrides: correlated Coulomb auxiliary transfer (2026-12-26 UTC),7499,3,b4d3c7b0ae78d62572e2634185a880d268b6b48d,https://github.com/jjoshua2/open-problems/blob/6895d05885fc56e77a29cec70cc1ef44e11fa938/CERTIFIED_LOWER_BOUNDS.md#L7499",
+    "Molecule/HLi-R3.01392_q0_s0_none_bfd,-1576923560244992399931453162209728550033023/1654427097810391700000000000000000000000000,-1576923560244992399931453162209728550033023/827213548905195850000000000000000000000000,-0.9531538514643685,-1.906307702928737,2,MOLECULE-ECP-CORRELATED-H-AUX,ready; independently audited full continuum fixed species; inherited exact scalar ECP radial floors,Scalar semilocal ECP hydrides: correlated Coulomb auxiliary transfer (2026-12-26 UTC),7494,3,b4d3c7b0ae78d62572e2634185a880d268b6b48d,https://github.com/jjoshua2/open-problems/blob/6895d05885fc56e77a29cec70cc1ef44e11fa938/CERTIFIED_LOWER_BOUNDS.md#L7494",
+    "Molecule/HLi-R3.01392_q0_s0_none_ccecp,-1537343125374406730558349612209728550033023/1654427097810391700000000000000000000000000,-1537343125374406730558349612209728550033023/827213548905195850000000000000000000000000,-0.9292298992255725,-1.858459798451145,2,MOLECULE-ECP-CORRELATED-H-AUX,ready; independently audited full continuum fixed species; inherited exact scalar ECP radial floors,Scalar semilocal ECP hydrides: correlated Coulomb auxiliary transfer (2026-12-26 UTC),7498,3,b4d3c7b0ae78d62572e2634185a880d268b6b48d,https://github.com/jjoshua2/open-problems/blob/6895d05885fc56e77a29cec70cc1ef44e11fa938/CERTIFIED_LOWER_BOUNDS.md#L7498",
+    "Molecule/HLi-R3.01392_q0_s0_none_stu,-1590524021386006147310747499709728550033023/1654427097810391700000000000000000000000000,-1590524021386006147310747499709728550033023/827213548905195850000000000000000000000000,-0.9613744984538997,-1.922748996907799,2,MOLECULE-ECP-CORRELATED-H-AUX,ready; independently audited full continuum fixed species; inherited exact scalar ECP radial floors,Scalar semilocal ECP hydrides: correlated Coulomb auxiliary transfer (2026-12-26 UTC),7500,3,b4d3c7b0ae78d62572e2634185a880d268b6b48d,https://github.com/jjoshua2/open-problems/blob/6895d05885fc56e77a29cec70cc1ef44e11fa938/CERTIFIED_LOWER_BOUNDS.md#L7500",
+    "Molecule/HMg-R3.26866_q0_s1_none_bfd,-3245480200969931065027486787/2627619508287092700000000000,-3245480200969931065027486787/875873169429030900000000000,-1.2351408530550958,-3.7054225591652874,3,MOLECULE-MGH-LI-DONOR-TRANSFER,ready; independently audited full continuum fixed species; named scalar ECP only,Exact MgH same-species Li Coulomb auxiliary donor enrichment (2026-12-26 UTC),7584,4,b4d3c7b0ae78d62572e2634185a880d268b6b48d,https://github.com/jjoshua2/open-problems/blob/6895d05885fc56e77a29cec70cc1ef44e11fa938/CERTIFIED_LOWER_BOUNDS.md#L7584",
+    "Molecule/HMg-R3.26866_q0_s1_none_ccecp,-38332583306234919661634264369/19853125173724700400000000000,-38332583306234919661634264369/6617708391241566800000000000,-1.9308085236357393,-5.792425570907217,3,MOLECULE-MGH-LI-DONOR-TRANSFER,ready; independently audited full continuum fixed species; named scalar ECP only,Exact MgH same-species Li Coulomb auxiliary donor enrichment (2026-12-26 UTC),7585,5,b4d3c7b0ae78d62572e2634185a880d268b6b48d,https://github.com/jjoshua2/open-problems/blob/6895d05885fc56e77a29cec70cc1ef44e11fa938/CERTIFIED_LOWER_BOUNDS.md#L7585",
+    "Molecule/HMg-R3.26866_q0_s1_none_stu,-18371972155654811877475895803/14889843880293525300000000000,-18371972155654811877475895803/4963281293431175100000000000,-1.233859287132609,-3.701577861397827,3,MOLECULE-MGH-LI-DONOR-TRANSFER,ready; independently audited full continuum fixed species; named scalar ECP only,Exact MgH same-species Li Coulomb auxiliary donor enrichment (2026-12-26 UTC),7586,4,b4d3c7b0ae78d62572e2634185a880d268b6b48d,https://github.com/jjoshua2/open-problems/blob/6895d05885fc56e77a29cec70cc1ef44e11fa938/CERTIFIED_LOWER_BOUNDS.md#L7586",
+    "Molecule/HNa-R3.56667_q0_s0_none_bfd,-4199475052463789530253438986166685650099069/4963281293431175100000000000000000000000000,-4199475052463789530253438986166685650099069/2481640646715587550000000000000000000000000,-0.8461086132719757,-1.692217226543951,2,MOLECULE-ECP-CORRELATED-H-AUX,ready; independently audited full continuum fixed species; inherited exact scalar ECP radial floors,Scalar semilocal ECP hydrides: correlated Coulomb auxiliary transfer (2026-12-26 UTC),7493,3,b4d3c7b0ae78d62572e2634185a880d268b6b48d,https://github.com/jjoshua2/open-problems/blob/6895d05885fc56e77a29cec70cc1ef44e11fa938/CERTIFIED_LOWER_BOUNDS.md#L7493",
+    "Molecule/HNa-R3.56667_q0_s0_none_ccecp,-182246047418446307256916007903986332613003/215794838844833700000000000000000000000000,-182246047418446307256916007903986332613003/107897419422416850000000000000000000000000,-0.8445338562962087,-1.689067712592417,2,MOLECULE-ECP-CORRELATED-H-AUX,ready; independently audited full continuum fixed species; inherited exact scalar ECP radial floors,Scalar semilocal ECP hydrides: correlated Coulomb auxiliary transfer (2026-12-26 UTC),7497,3,b4d3c7b0ae78d62572e2634185a880d268b6b48d,https://github.com/jjoshua2/open-problems/blob/6895d05885fc56e77a29cec70cc1ef44e11fa938/CERTIFIED_LOWER_BOUNDS.md#L7497",
+    "Molecule/HNa-R3.56667_q0_s0_none_stu,-4499712635344557380181983628979185650099069/4963281293431175100000000000000000000000000,-4499712635344557380181983628979185650099069/2481640646715587550000000000000000000000000,-0.906600365629056,-1.813200731258112,2,MOLECULE-ECP-CORRELATED-H-AUX,ready; independently audited full continuum fixed species; inherited exact scalar ECP radial floors,Scalar semilocal ECP hydrides: correlated Coulomb auxiliary transfer (2026-12-26 UTC),7502,3,b4d3c7b0ae78d62572e2634185a880d268b6b48d,https://github.com/jjoshua2/open-problems/blob/6895d05885fc56e77a29cec70cc1ef44e11fa938/CERTIFIED_LOWER_BOUNDS.md#L7502"
+  ],
+  "csv": "246997975ffa445303d1f20a6c3a5d53bdea7c17"
+}

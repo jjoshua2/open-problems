@@ -1,0 +1,23 @@
+{
+  "status": "author exact pending independent review",
+  "scope": "three strict existing AlH scalar ECP donor lower transfers; all12 cohort and 24 donor mismatch controls",
+  "files": {
+    "selection.json": "1729b9dcba828d9d386f7c3568195532014265bb",
+    "prior-rows.json": "82878c3522c49bdaa5b1c8e76df2b672312abdf3",
+    "registered-mgh-rows.json": "ae661bc437574518712d51e3fd2b3fe479d35719",
+    "README.md": "5ad13f8b554aa3ab705262ea8a59d0ff096b082b",
+    "verify.js": "b0662f2b4138cbe1f6ae7eb94b044a5d51edbe1d",
+    "rows.json": "0663dbafe0fcb20bce45c2eb356b90aa01de72c0",
+    "sources.json": "5b9dca89f8079ad48c52ab8f568e535e65520f41",
+    "negative-controls.json": "040aee81753118fa3cae028fbe03e33a1401d638"
+  },
+  "strict": 3,
+  "nonwins": 9,
+  "donorMismatch": 24,
+  "malformed": 5,
+  "beAuthor": "d5d65fbbfa4cad582f57bc6d94834c40239fd0a2",
+  "bePeer": "a969b082a944b78d0a4b311dec911f627a473178",
+  "priorAuthor": "ec0527e915ce9963920879c0fc631cf93a99da91",
+  "priorPeer": "992e68140fed640be8fcab550850d91f1ecf5425",
+  "mgRegistered": "7e372f6d785258b3089e5567851e4b00ed701156"
+}
