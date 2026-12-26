@@ -1,0 +1,11 @@
+PASS 4 2 256 columns
+PASS 4 4 256 columns
+PASS 4 6 256 columns
+PASS 4 8 256 columns
+PASS 6 2 4096 columns
+PASS 6 4 4096 columns
+PASS 6 6 4096 columns
+PASS 6 8 4096 columns
+negative geometry/staggering fails 3 28
+negative geometry/staggering fails 4 207
+actual P8x8 exact128 NN valid bipartition; AP real signs also preserve algebra but no AP transfer claimed

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "Hubbard/square_64_P_32_2",
+    "ref": null,
+    "sha": "2ad7e12065d22726406f60c03421f5bb001bdfa7",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 32,
+      "U": 2
+    },
+    "lattice": "square"
+  },
+  {
+    "id": "Hubbard/square_64_P_32_2",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "2ad7e12065d22726406f60c03421f5bb001bdfa7",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 32,
+      "U": 2
+    },
+    "lattice": "square"
+  },
+  {
+    "id": "Hubbard/square_64_P_14_4",
+    "ref": null,
+    "sha": "4512ecefd51fee542afbf75b38f0626e2cccf98a",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 14,
+      "U": 4
+    },
+    "lattice": "square"
+  },
+  {
+    "id": "Hubbard/square_64_P_14_4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "4512ecefd51fee542afbf75b38f0626e2cccf98a",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 14,
+      "U": 4
+    },
+    "lattice": "square"
+  },
+  {
+    "id": "Hubbard/square_64_P_22_4",
+    "ref": null,
+    "sha": "07c8e1678b8ebab9b7dbe6143902639cd0177128",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 22,
+      "U": 4
+    },
+    "lattice": "square"
+  },
+  {
+    "id": "Hubbard/square_64_P_22_4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "07c8e1678b8ebab9b7dbe6143902639cd0177128",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 22,
+      "U": 4
+    },
+    "lattice": "square"
+  },
+  {
+    "id": "Hubbard/square_64_P_25_4",
+    "ref": null,
+    "sha": "cf90b81b8b723d9339592424d06d1fe2b934b3b1",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 25,
+      "U": 4
+    },
+    "lattice": "square"
+  },
+  {
+    "id": "Hubbard/square_64_P_25_4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "cf90b81b8b723d9339592424d06d1fe2b934b3b1",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 25,
+      "U": 4
+    },
+    "lattice": "square"
+  },
+  {
+    "id": "Hubbard/square_64_P_28_4",
+    "ref": null,
+    "sha": "3082e006da1ffc27d050700f1a90b8b963d58e73",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 28,
+      "U": 4
+    },
+    "lattice": "square"
+  },
+  {
+    "id": "Hubbard/square_64_P_28_4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "3082e006da1ffc27d050700f1a90b8b963d58e73",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 28,
+      "U": 4
+    },
+    "lattice": "square"
+  },
+  {
+    "id": "Hubbard/square_64_P_32_4",
+    "ref": null,
+    "sha": "ba732030c11466e4fdac93b7e656d7187cdde228",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 32,
+      "U": 4
+    },
+    "lattice": "square"
+  },
+  {
+    "id": "Hubbard/square_64_P_32_4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "ba732030c11466e4fdac93b7e656d7187cdde228",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 32,
+      "U": 4
+    },
+    "lattice": "square"
+  },
+  {
+    "id": "Hubbard/square_64_P_32_6",
+    "ref": null,
+    "sha": "aeb7435c369deeaeb013d1c3b23d14f4bc40de6d",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 32,
+      "U": 6
+    },
+    "lattice": "square"
+  },
+  {
+    "id": "Hubbard/square_64_P_32_6",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "aeb7435c369deeaeb013d1c3b23d14f4bc40de6d",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 32,
+      "U": 6
+    },
+    "lattice": "square"
+  },
+  {
+    "id": "Hubbard/square_64_P_25_8",
+    "ref": null,
+    "sha": "a543f5cc34e59af418706b5d1d0db68876834000",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 25,
+      "U": 8
+    },
+    "lattice": "square"
+  },
+  {
+    "id": "Hubbard/square_64_P_25_8",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "a543f5cc34e59af418706b5d1d0db68876834000",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 25,
+      "U": 8
+    },
+    "lattice": "square"
+  },
+  {
+    "id": "Hubbard/square_64_P_28_8",
+    "ref": null,
+    "sha": "d89ea4d6063f459e5d64b66eaa7623a83a7a942a",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 28,
+      "U": 8
+    },
+    "lattice": "square"
+  },
+  {
+    "id": "Hubbard/square_64_P_28_8",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "d89ea4d6063f459e5d64b66eaa7623a83a7a942a",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 28,
+      "U": 8
+    },
+    "lattice": "square"
+  },
+  {
+    "id": "Hubbard/square_64_P_32_8",
+    "ref": null,
+    "sha": "425c403f9a7c1cfe184165b65de4efe920916ccd",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 32,
+      "U": 8
+    },
+    "lattice": "square"
+  },
+  {
+    "id": "Hubbard/square_64_P_32_8",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "425c403f9a7c1cfe184165b65de4efe920916ccd",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 32,
+      "U": 8
+    },
+    "lattice": "square"
+  }
+]

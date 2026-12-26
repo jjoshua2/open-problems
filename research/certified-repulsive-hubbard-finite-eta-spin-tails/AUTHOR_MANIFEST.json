@@ -1,0 +1,26 @@
+{
+  "description": "Repulsive Hubbard finite canonical eta-pseudospin charge-sector and staggered spectral-weight thermal bounds, candidate pending independent audit",
+  "files": {
+    "README.md": "3982267c45caf2716035755af77c3f4a37a9c4ae",
+    "verify.py": "763357c462877fbb3375188e7b69639e62195c67",
+    "rows.json.zlib.base64.part00": "19651a5d8b598e11b7babc17d76cf64b4de353a7",
+    "rows.json.zlib.base64.part01": "4bf17cf359f8cbe889d6006556cfa76a59478a3a",
+    "summary.json": "5cc4e4e73c1b8224d601b7efda19c3382f60f350",
+    "model_counts.log": "c034bd24afe7eca50ceabefbf88e4a1f1de22fb1",
+    "official.json": "c12706a22f762167a8378b4fdd1b148ea9a465ad",
+    "anchors.csv": "a13dd9f53167a571d58a4ca7da91b4f2c5d5ba77",
+    "tile_proposal.py": "9e28027df791cd68bbbe35118f33d4d2c28de8f0",
+    "eta_car.py": "1c5ff3ff433d488d4e2f84d57fad9e8a3f017577",
+    "eta_car.log": "b71b098e178ec4cf28068e3632748e105ada018f",
+    "prior_screens.json": "fa5d08308b2041232fa76a019057fc3ff9af1c65",
+    "prior_tile_only_verify.py": "bd5e07eec8b78a9c72c401e929d50dd93c6ee26e",
+    "prior_tile_plus_MPS_verify.py": "ddd84e77cf2afe55ff1c3457bd2aa5942363ffff"
+  },
+  "raw_sha256": "109d6672f8f784bfaca0948a85d42f7614fb7ff32d233b4e8a08ac966aadeb49",
+  "raw_bytes": 1518180,
+  "source_anchor_csv": "85e41c60c2d0993d9bc3403efaeeb5c4dd2713ec",
+  "prior_MPS_commit": "9602b3dc6dbb7b002f0a5a327ff9fe90eadc800c",
+  "prior_MPS_README": "97c9955241cbf0417df66c17f7b7782996bbc09c",
+  "scope": "110 rows,3080 tails,550 named T pairs,15400 comparisons;1590 increases incl4 R,13810 overlaps,0 reverses; finite, no phase/energy record",
+  "replay": "python -B verify.py; python -B eta_car.py"
+}

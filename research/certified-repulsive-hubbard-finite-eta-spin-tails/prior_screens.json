@@ -1,0 +1,74 @@
+[
+  {
+    "model": "tile_only",
+    "raw": "RESULT_SHA256 6063b96c7e6a05a2a8e0fe8ad7ec08b70c5f4315c59044a372e3d2d22774fd20 913910",
+    "summary": {
+      "eta_excess_ge1": {
+        "overlap": 550
+      },
+      "eta_excess_ge10": {
+        "increase": 99,
+        "overlap": 451
+      },
+      "eta_excess_ge2": {
+        "overlap": 550
+      },
+      "eta_excess_ge3": {
+        "increase": 2,
+        "overlap": 548
+      },
+      "eta_excess_ge4": {
+        "increase": 23,
+        "overlap": 527
+      },
+      "eta_excess_ge5": {
+        "increase": 33,
+        "overlap": 517
+      },
+      "eta_excess_ge7": {
+        "increase": 68,
+        "overlap": 482
+      },
+      "pair": {
+        "increase": 2,
+        "overlap": 548
+      }
+    }
+  },
+  {
+    "model": "tile_plus_MPS",
+    "raw": "RESULT_SHA256 63af8348f255fcfdea140b79870b3c6cb9c76e8a2ee5d407fdb30918e7da82b3 914438",
+    "summary": {
+      "eta_excess_ge1": {
+        "overlap": 550
+      },
+      "eta_excess_ge10": {
+        "increase": 99,
+        "overlap": 451
+      },
+      "eta_excess_ge2": {
+        "overlap": 550
+      },
+      "eta_excess_ge3": {
+        "increase": 10,
+        "overlap": 540
+      },
+      "eta_excess_ge4": {
+        "increase": 31,
+        "overlap": 519
+      },
+      "eta_excess_ge5": {
+        "increase": 41,
+        "overlap": 509
+      },
+      "eta_excess_ge7": {
+        "increase": 76,
+        "overlap": 474
+      },
+      "pair": {
+        "increase": 2,
+        "overlap": 548
+      }
+    }
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "INDEPENDENT_AUDIT.md": "a687675f20b2913b381663ffcc4d353842abe1d8",
+  "independent_car.py": "53419773b41cc968a54e0240d499653d5f192e26",
+  "independent_car.log": "ce029cabe279122a0a2f91ddf54013e3f2772571",
+  "independent_decimal.py": "c1a03f11d10a8c063da09e609344c9c0f8d6c10e",
+  "independent_decimal.log": "d6c23ba2d9deea905a8e2a676aeefec99b90096e",
+  "independent_sources.json": "5d422977f735b622b897a9c2907ef101f2b74495",
+  "original_car.log": "b71b098e178ec4cf28068e3632748e105ada018f",
+  "AUDIT_SHA256SUMS": "16783baf58413d899ef784ef04558a99dc56a581"
+}
