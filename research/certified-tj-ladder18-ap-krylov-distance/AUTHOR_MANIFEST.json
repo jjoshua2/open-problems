@@ -1,0 +1,31 @@
+{
+  "scope": "Actual AP ladder18 exact integer full-sector Krylov restricted upper improvement / finite D>=3 rescue, peer pending",
+  "files": {
+    "prior-local-seed.json": "fb8a56a203a49f0ca38fe347dcdc27cd56632fda",
+    "prior-coefficients.json": "c764e54726adb27b4ae5897b8310781bb601f8ad",
+    "prior-strong-rows.json": "06f37b91f80e1f88055b8d3a98cd7c9065b8e305",
+    "prior-certified.json": "ffaf7de380dd8050ddd9572ffb5d123e04125f88",
+    "prior-obstruction.json": "0d1c0e5e1b06fbeb70c9a78e5182eb2a42ffb0b0",
+    "certify.js": "7e3322450e5a58acc2d813d9dffc684fda0c379c",
+    "prior-author.json": "176693533d30e84512d9510949f4d347a7e32b80",
+    "prior-peer.json": "bb8ed9ab0df4df856d9877218193f92dc369270c",
+    "prior-audit.md": "108e46a5263550cba7ab564015d7479a63f23f0e",
+    "README.md": "bc4b67785e114c6c0863ca6a0c37d858cfebe4c8",
+    "engine.js": "6b051d49251ea50b85d82750c139eacfe88312f4",
+    "trial.js": "24e5353c1892fb55d45a95b203561e416b0c7490",
+    "literal.js": "537ab992095e2b9bbc7e51a3251185bdf6250812",
+    "literal-rows.json": "4bad917407bd9bb5f8d3b0cf95170a366900ee68",
+    "matrices.json": "a6560a26c43452533b8a443068f8b8f732c7e701",
+    "optimizer-proposal.js": "a3dd7a5560d641d43dd91c2ec5dad3ee092e143c",
+    "proposals.json": "91b1e5b13d63084560007ffaf1e1736ff8427f0a",
+    "exact.js": "6d353a16a0422c75f97524127d506933b210f346",
+    "exact-rows.json": "6ce8fb54ec8b5eda7968adb884eff4334e463867",
+    "screen-new.json": "23f58d03bef54ea171a4325b0ea855907e96fe41",
+    "cert-new.json": "963fb2943a6a7eb58b9c3a899dc9d9c20f98c20d",
+    "extended-rows.json": "d4b2ff5cf2dd96e6bfa07261c4f22ea9461948a3",
+    "high-weight.json": "77ca670ffa1fdaf475e4606f1ae7d394c3fbe0e0",
+    "physical.js": "eecdc7d1ff179fdc4932fda1b8b9701b97166fcc",
+    "physical.json": "55d77fca984f6898bbac4e806b74ed5509411deb",
+    "source-anchors.json": "27c3d77e46b218b7a3921690ff828ea5285063e0"
+  }
+}

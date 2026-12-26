@@ -1,0 +1,27 @@
+{
+  "officialPin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "officialPath": "data/tJ/ladder-3x6_18_A_h2_J0.5.json",
+  "pinSHA": "f4577febed74d0841b9dcf6b06b3437c5a661393",
+  "liveSHA": "f4577febed74d0841b9dcf6b06b3437c5a661393",
+  "params": {
+    "t": 1,
+    "J": 0.5,
+    "N_up": 8,
+    "N_dn": 8,
+    "nn_term": true
+  },
+  "priorCommit": "ad84dbb5572ec839dd6314dc0bc2d7757fd123fa",
+  "priorPaths": {
+    "strong-rows.json": "06f37b91f80e1f88055b8d3a98cd7c9065b8e305",
+    "obstruction.json": "0d1c0e5e1b06fbeb70c9a78e5182eb2a42ffb0b0",
+    "certified.json": "ffaf7de380dd8050ddd9572ffb5d123e04125f88",
+    "local-seed.json": "fb8a56a203a49f0ca38fe347dcdc27cd56632fda",
+    "coefficients.json": "c764e54726adb27b4ae5897b8310781bb601f8ad",
+    "independent/INDEPENDENT_AUDIT.md": "108e46a5263550cba7ab564015d7479a63f23f0e"
+  },
+  "liveUpperLedger": "e1447217c787c0b8e611eed6f354cf7edabb714e",
+  "liveLowerIndex": "4353ad195d89d58cd38b7ec916e514637caa39f9",
+  "oldU12": "-11338774754340",
+  "oldLower": "-1576/125",
+  "nominal": "-11.8068"
+}
