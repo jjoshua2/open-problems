@@ -1,0 +1,15 @@
+{
+  "status": "author exact PASS, independent pending",
+  "scope": "actual square spinful Holstein checkerboard charge/distortion macro no-order T≥5.64; no phase/Tc",
+  "files": {
+    "count.js": "5712befb39cc540f1355c493c889c159801b5633",
+    "verify.js": "6026901aed8c8dc3ec266827853d8b080fb11364",
+    "counts.json": "ec29261ef68236c55af66ec4ec0cb591e53dc5df",
+    "rows.json": "e41b61ac72856f0a312b0d04bfec5d65fb627e0e",
+    "replay.log": "a64d2fbc4c69a284dde56888802b383077ad88df",
+    "source.json": "c22527ab89e5c52371816dcfdab399b3bff12d87",
+    "README.md": "73ad897b0a5d871c54d26874b5a801826fe45854"
+  },
+  "prior": "ad91c9ce5a5f7d6a4a843109b3f303ac3a2ed6ec",
+  "analytic_prior": "05dc0e262872ee0353c4313655c0ff6461804068"
+}

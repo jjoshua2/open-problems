@@ -1,0 +1,8 @@
+rooted 14 11778624 2741448
+alternate complete words 2 16 [ 32, 24, 24 ]
+alternate complete words 4 256 [ 5784, 3570, 3786 ]
+alternate complete words 6 3904 [ 2448800, 1393440, 1490460 ]
+alternate complete words 8 57744 [ 1870485400, 1015662130, 1087198210 ]
+alternate complete words 10 837280 [ 2247060746448, 1182706205436, 1265183493336 ]
+alternate complete words 12 11978640 [ 3902393059277328, 2008073194065708, 2146519743014724 ]
+All seven low histograms and all six complete-word kernel histograms exact
