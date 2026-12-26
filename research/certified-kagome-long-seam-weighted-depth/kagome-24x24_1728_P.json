@@ -1,0 +1,72 @@
+{
+  "model": "Heisenberg",
+  "lattice": "kagome-24x24",
+  "n_sites": 1728,
+  "boundary": "P",
+  "params": {},
+  "cluster": "rhombic torus of 24 x 24 three-site unit cells, edge vectors 24 a1 and 24 a2 (a1 = (2, 0), a2 = (1, sqrt3)), the pattern of kagome-8x8_192_P and kagome-12x12_432_P. Defined by arXiv:1712.04579: 'we consider toric clusters that are defined by T1 = La1 and T2 = La2, and thus consist of N = 3L2 sites' (Sec. I), 'All the clusters are of the type 3xLxL' (Tables S1, S2). The spin Hamiltonian is periodic; the 'mixed boundary conditions, i.e., anti-periodic along a1 and periodic along a2' of the table captions are those of the fermionic state before projection. Created for the table column printed '1768', which is the 24 x 24 cluster of 1728 sites (see convention_check)",
+  "instance_id": "Heisenberg/kagome-24x24_1728_P",
+  "rows": [
+    {
+      "energy": -2963.291904,
+      "sigma": 0.048384,
+      "energy_variance": null,
+      "dof": 1728,
+      "einf": 0,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "Gutzwiller",
+      "method_detail": "U(1) Dirac spin liquid, n.n.n. hopping",
+      "method_as_published": "U(1) Dirac spin liquid with n.n.n. hopping (VMC)",
+      "family": "classic VMC",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Iqbal, Poilblanc, Thomale & Becca, Persistence of the gapless spin liquid in the breathing kagome Heisenberg antiferromagnet, Phys. Rev. B 97, 115127 (2018), doi:10.1103/PhysRevB.97.115127, arXiv:1712.04579",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-11-26",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-26",
+        "method": "source text of arXiv:1712.04579 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; re-read 2026-11-26 and a filing check 2026-11-26",
+        "reported_as": "-0.428717(7)",
+        "note": "Supplemental Material Table S1, row J_down/J_up = 1.0, column '1768' (sources/1712.04579.txt line 509); version read: arXiv text (sources/1712.04579.txt, v of 2018-03-16); journal version not read | Eq. (1): H = J_up sum S_i.S_j + J_down sum S_i.S_j with spin-1/2 operators; at J_down/J_up = 1.0 the nearest-neighbour kagome Heisenberg model; energies printed as E/J per site, S.S convention (RULES.md 5). Implied, not stated (RULES.md 8): the column headed 1768 is the 1728-site cluster. The paper states N = 3L^2 and 'All the clusters are of the type 3 x L x L' (Tables S1, S2), and 'L = 4n with n ranging from 1 to 7' (Sec. III). The seven printed columns 48, 192, 432, 768, 1200, 1768, 2352 are n = 1, 2, 3, 4, 5, (6), 7; 3(4n)^2 gives 1728 for n = 6, and 1768 is 3L^2 for no integer L (L = 24.28). Only n = 6 is missing from the printed sequence, so the printed 1768 is a misprint of 1728. Plausibility: the value lies between the printed 1200- and 2352-site values of the same row.",
+        "secondary_of": null
+      }
+    },
+    {
+      "energy": -2963.3472,
+      "sigma": 0.06912,
+      "energy_variance": null,
+      "dof": 1728,
+      "einf": 0,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "Gutzwiller",
+      "method_detail": "gapped Z2[0,π]β* spin liquid",
+      "method_as_published": "gapped Z2[0,pi]beta* spin liquid (VMC)",
+      "family": "classic VMC",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Iqbal, Poilblanc, Thomale & Becca, Persistence of the gapless spin liquid in the breathing kagome Heisenberg antiferromagnet, Phys. Rev. B 97, 115127 (2018), doi:10.1103/PhysRevB.97.115127, arXiv:1712.04579",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-11-26",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-26",
+        "method": "source text of arXiv:1712.04579 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; re-read 2026-11-26 and a filing check 2026-11-26",
+        "reported_as": "-0.428725(10)",
+        "note": "Supplemental Material Table S2, row J_down/J_up = 1.0, column '1768' (sources/1712.04579.txt line 530); version read: arXiv text (sources/1712.04579.txt, v of 2018-03-16); journal version not read | Eq. (1): H = J_up sum S_i.S_j + J_down sum S_i.S_j with spin-1/2 operators; at J_down/J_up = 1.0 the nearest-neighbour kagome Heisenberg model; energies printed as E/J per site, S.S convention (RULES.md 5). Implied, not stated (RULES.md 8): the column headed 1768 is the 1728-site cluster. The paper states N = 3L^2 and 'All the clusters are of the type 3 x L x L' (Tables S1, S2), and 'L = 4n with n ranging from 1 to 7' (Sec. III). The seven printed columns 48, 192, 432, 768, 1200, 1768, 2352 are n = 1, 2, 3, 4, 5, (6), 7; 3(4n)^2 gives 1728 for n = 6, and 1768 is 3L^2 for no integer L (L = 24.28). Only n = 6 is missing from the printed sequence, so the printed 1768 is a misprint of 1728. Plausibility: the value lies between the printed 1200- and 2352-site values of the same row.",
+        "secondary_of": null
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "checked_on": "2026-11-29",
+      "method": "citation screen of the seed papers of the Heisenberg-kagome instances, restricted to citing works dated before 2024 whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened_count": 152,
+      "found": 1,
+      "note": "412 citing works, 412 on arXiv, 412 fetched; 152 read in full, 260 excluded by a text filter (no energy to four decimals, or no QMBL model named). Energies from: arXiv:1712.04579."
+    }
+  ]
+}

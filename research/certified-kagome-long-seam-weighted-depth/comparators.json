@@ -1,0 +1,12 @@
+{
+  "lowerSha": "767c4c1b8b883281413ea4dde6f8dca57e3fb7ae",
+  "lower": [
+    "Heisenberg/kagome-12x12_432_P,-111499/250000,-12041892/15625,-0.445996,-770.681088,1728,ENT16K-CORRECTED,\"ready, Claude witness with independently corrected rounding and exact geometry\",\"Corrected Kagome entropy floor, 11 finite geometries (2026-12-25 UTC)\",5764,4,afac819995eadbe2fd1921ac75a41ad3f7d1f3f3,https://github.com/jjoshua2/open-problems/blob/80b0700f255e7079ede9bd948461ba55bb1c40db/CERTIFIED_LOWER_BOUNDS.md#L5764",
+    "Heisenberg/kagome-18x18_972_P,-111499/250000,-27094257/15625,-0.445996,-1734.032448,3888,ENT16K-CORRECTED,\"ready, Claude witness with independently corrected rounding and exact geometry\",\"Corrected Kagome entropy floor, 11 finite geometries (2026-12-25 UTC)\",5767,4,afac819995eadbe2fd1921ac75a41ad3f7d1f3f3,https://github.com/jjoshua2/open-problems/blob/80b0700f255e7079ede9bd948461ba55bb1c40db/CERTIFIED_LOWER_BOUNDS.md#L5767",
+    "Heisenberg/kagome-24x24_1728_P,-111499/250000,-48167568/15625,-0.445996,-3082.724352,6912,ENT16K-CORRECTED,\"ready, Claude witness with independently corrected rounding and exact geometry\",\"Corrected Kagome entropy floor, 11 finite geometries (2026-12-25 UTC)\",5769,4,afac819995eadbe2fd1921ac75a41ad3f7d1f3f3,https://github.com/jjoshua2/open-problems/blob/80b0700f255e7079ede9bd948461ba55bb1c40db/CERTIFIED_LOWER_BOUNDS.md#L5769"
+  ],
+  "upperSha": "26a3b286e78e167130e61b3a4e6eaf3a227f5315",
+  "upper": [
+    "| Heisenberg/kagome-6x6_108_P | −41261423021/100000000000 (outward) | −89124673725419/500000000000 raw total (outward) | Exact normalized paired 18-spin 2×3 local strip response on actual L6, 162 internal/18 selected/36 outer bonds, full seam insertion incl nonzero Q1; no restricted minimum. Improves prior finite matching reference −3/8; stronger TDL width4 strip not finite transfer. | Unflagged VMC −.436788(4)/site and DMRG estimates stronger; −.446111111 disputed flagged nonergodic not rigorous. No nominal record. | [Independent exact proof](research/certified-kagome108-paired-strip-depth/independent/INDEPENDENT_AUDIT.md) |"
+  ]
+}

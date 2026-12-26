@@ -1,0 +1,466 @@
+{
+  "geo": [
+    {
+      "L": 12,
+      "n": 18,
+      "N": 432,
+      "internal": 648,
+      "selected": 60,
+      "outer": 156,
+      "triangles": 288
+    },
+    {
+      "L": 18,
+      "n": 18,
+      "N": 972,
+      "internal": 1458,
+      "selected": 120,
+      "outer": 366,
+      "triangles": 648
+    },
+    {
+      "L": 24,
+      "n": 18,
+      "N": 1728,
+      "internal": 2592,
+      "selected": 240,
+      "outer": 624,
+      "triangles": 1152
+    }
+  ],
+  "census": [
+    {
+      "L": 6,
+      "N": 108,
+      "out": [
+        {
+          "n": 1,
+          "counts": [
+            1,
+            1,
+            1
+          ],
+          "rootedMultiplicity": 3,
+          "total": 3,
+          "classes": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "n": 2,
+          "counts": [
+            4,
+            4,
+            4
+          ],
+          "rootedMultiplicity": 12,
+          "total": 9,
+          "classes": [
+            [
+              1,
+              9
+            ]
+          ]
+        },
+        {
+          "n": 3,
+          "counts": [
+            14,
+            14,
+            14
+          ],
+          "rootedMultiplicity": 42,
+          "total": 28,
+          "classes": [
+            [
+              3,
+              24
+            ],
+            [
+              7,
+              4
+            ]
+          ]
+        },
+        {
+          "n": 4,
+          "counts": [
+            48,
+            48,
+            48
+          ],
+          "rootedMultiplicity": 144,
+          "total": 90,
+          "classes": [
+            [
+              13,
+              60
+            ],
+            [
+              15,
+              30
+            ]
+          ]
+        },
+        {
+          "n": 5,
+          "counts": [
+            165,
+            165,
+            165
+          ],
+          "rootedMultiplicity": 495,
+          "total": 297,
+          "classes": [
+            [
+              86,
+              144
+            ],
+            [
+              87,
+              72
+            ],
+            [
+              117,
+              72
+            ],
+            [
+              235,
+              9
+            ]
+          ]
+        }
+      ],
+      "triangles": 72,
+      "bonds": 216
+    },
+    {
+      "L": 12,
+      "N": 432,
+      "out": [
+        {
+          "n": 1,
+          "counts": [
+            1,
+            1,
+            1
+          ],
+          "rootedMultiplicity": 3,
+          "total": 3,
+          "classes": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "n": 2,
+          "counts": [
+            4,
+            4,
+            4
+          ],
+          "rootedMultiplicity": 12,
+          "total": 9,
+          "classes": [
+            [
+              1,
+              9
+            ]
+          ]
+        },
+        {
+          "n": 3,
+          "counts": [
+            14,
+            14,
+            14
+          ],
+          "rootedMultiplicity": 42,
+          "total": 28,
+          "classes": [
+            [
+              3,
+              24
+            ],
+            [
+              7,
+              4
+            ]
+          ]
+        },
+        {
+          "n": 4,
+          "counts": [
+            48,
+            48,
+            48
+          ],
+          "rootedMultiplicity": 144,
+          "total": 90,
+          "classes": [
+            [
+              13,
+              60
+            ],
+            [
+              15,
+              30
+            ]
+          ]
+        },
+        {
+          "n": 5,
+          "counts": [
+            165,
+            165,
+            165
+          ],
+          "rootedMultiplicity": 495,
+          "total": 297,
+          "classes": [
+            [
+              86,
+              144
+            ],
+            [
+              87,
+              72
+            ],
+            [
+              117,
+              72
+            ],
+            [
+              235,
+              9
+            ]
+          ]
+        }
+      ],
+      "triangles": 288,
+      "bonds": 864
+    },
+    {
+      "L": 18,
+      "N": 972,
+      "out": [
+        {
+          "n": 1,
+          "counts": [
+            1,
+            1,
+            1
+          ],
+          "rootedMultiplicity": 3,
+          "total": 3,
+          "classes": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "n": 2,
+          "counts": [
+            4,
+            4,
+            4
+          ],
+          "rootedMultiplicity": 12,
+          "total": 9,
+          "classes": [
+            [
+              1,
+              9
+            ]
+          ]
+        },
+        {
+          "n": 3,
+          "counts": [
+            14,
+            14,
+            14
+          ],
+          "rootedMultiplicity": 42,
+          "total": 28,
+          "classes": [
+            [
+              3,
+              24
+            ],
+            [
+              7,
+              4
+            ]
+          ]
+        },
+        {
+          "n": 4,
+          "counts": [
+            48,
+            48,
+            48
+          ],
+          "rootedMultiplicity": 144,
+          "total": 90,
+          "classes": [
+            [
+              13,
+              60
+            ],
+            [
+              15,
+              30
+            ]
+          ]
+        },
+        {
+          "n": 5,
+          "counts": [
+            165,
+            165,
+            165
+          ],
+          "rootedMultiplicity": 495,
+          "total": 297,
+          "classes": [
+            [
+              86,
+              144
+            ],
+            [
+              87,
+              72
+            ],
+            [
+              117,
+              72
+            ],
+            [
+              235,
+              9
+            ]
+          ]
+        }
+      ],
+      "triangles": 648,
+      "bonds": 1944
+    },
+    {
+      "L": 24,
+      "N": 1728,
+      "out": [
+        {
+          "n": 1,
+          "counts": [
+            1,
+            1,
+            1
+          ],
+          "rootedMultiplicity": 3,
+          "total": 3,
+          "classes": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "n": 2,
+          "counts": [
+            4,
+            4,
+            4
+          ],
+          "rootedMultiplicity": 12,
+          "total": 9,
+          "classes": [
+            [
+              1,
+              9
+            ]
+          ]
+        },
+        {
+          "n": 3,
+          "counts": [
+            14,
+            14,
+            14
+          ],
+          "rootedMultiplicity": 42,
+          "total": 28,
+          "classes": [
+            [
+              3,
+              24
+            ],
+            [
+              7,
+              4
+            ]
+          ]
+        },
+        {
+          "n": 4,
+          "counts": [
+            48,
+            48,
+            48
+          ],
+          "rootedMultiplicity": 144,
+          "total": 90,
+          "classes": [
+            [
+              13,
+              60
+            ],
+            [
+              15,
+              30
+            ]
+          ]
+        },
+        {
+          "n": 5,
+          "counts": [
+            165,
+            165,
+            165
+          ],
+          "rootedMultiplicity": 495,
+          "total": 297,
+          "classes": [
+            [
+              86,
+              144
+            ],
+            [
+              87,
+              72
+            ],
+            [
+              117,
+              72
+            ],
+            [
+              235,
+              9
+            ]
+          ]
+        }
+      ],
+      "triangles": 1152,
+      "bonds": 3456
+    }
+  ],
+  "censusMatch": true
+}
