@@ -1,0 +1,14 @@
+{
+  "author": "c8f60c116e7c1471f68dabfbeffa6c2c43f86ed7",
+  "status": "Independent PASS; local spectral and uniform checkerboard scope only",
+  "files": {
+    "audit": "62c6f6f85922342493558b9de51a5e50be1439a8",
+    "star": "498b100d5c4dde0c15dab00ea89ef9098dee5628",
+    "tetra": "e87ab717839547e93b377617f9b1bbccbecc68b5",
+    "geometry": "ddd357f78f3869ac347d6b29893e5b61a4b3d291",
+    "numerical": "3215b21cd0f8ab4a0603dd4b7027c3c1f34c25aa",
+    "threshold": "385bb7836c66a59eef9f29458b2f7872a8e9438c",
+    "rows": "0a24da02d010eccb439e4ed2398d08240fea4e02",
+    "source": "6c022be08a39c986c3b5f3cd1fe77c7b0a64f960"
+  }
+}

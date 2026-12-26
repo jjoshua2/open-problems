@@ -1,0 +1,12 @@
+function tetraAlt(){
+const mat=(n,f)=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>BigInt(f(i,j))));
+const mm=(A,B)=>mat(A.length,(i,j)=>A[i].reduce((s,x,k)=>s+x*B[k][j],0n)),add=(A,B)=>mat(A.length,(i,j)=>A[i][j]+B[i][j]),sc=(A,k)=>mat(A.length,(i,j)=>A[i][j]*BigInt(k)),comm=(A,B)=>add(mm(A,B),sc(mm(B,A),-1)),tr=A=>A.reduce((s,r,i)=>s+r[i],0n),eq=(A,B)=>A.every((r,i)=>r.every((x,j)=>x===B[i][j])),must=(v,s)=>{if(!v)throw Error(s)};
+function build(n,filter){let states=Array.from({length:3**n},(_,r)=>Array.from({length:n},(_,j)=>Math.floor(r/3**(n-j-1))%3-1)).filter(filter),N=states.length,key=p=>p.join(','),lookup=new Map(states.map((p,i)=>[key(p),i])),I=mat(N,(i,j)=>Number(i===j));function bond(i,j){let H=mat(N,()=>0),P=mat(N,()=>0);for(let [c,p] of states.entries()){H[c][c]=BigInt(p[i]*p[j]);for(let d of [-1,1]){let x=p.slice();x[i]+=d;x[j]-=d;if(x.every(v=>v>=-1&&v<=1))H[lookup.get(key(x))][c]=1n;}let x=p.slice();[x[i],x[j]]=[x[j],x[i]];P[lookup.get(key(x))][c]=1n;}return {H,P}}return{states,I,bond}}
+let{states,I,bond}=build(4,p=>p.reduce((a,b)=>a+b,0)===0),H=mat(19,()=>0),C=mat(19,()=>0);for(let i=0;i<4;i++)for(let j=i+1;j<4;j++){let b=bond(i,j);H=add(H,b.H);C=add(C,b.P);}let A2=add(add(sc(C,3),sc(H,-4)),sc(I,-6));must(eq(comm(H,A2),mat(19,()=>0)),'commute');let ES=[-4,-3,-1,2,6],AA=[[5,14],[0,6],[-1,2,8],[-4],[-6]],out=[],total=0;
+function numProj(X,vals,x){let P=I,den=1n;for(let y of vals)if(y!==x){P=mm(P,add(X,sc(I,-y)));den*=BigInt(x-y);}return{P,den}}
+for(let [s,h] of ES.entries()){let {P,den}=numProj(H,ES,h);must(eq(mm(H,P),sc(P,h))&&eq(mm(P,P),sc(P,den)),'energy polynomial');let rank=tr(P)/den,sub=0n;for(let aa of AA[s]){let {P:Q,den:delta}=numProj(A2,AA[s].map(x=>2*x),2*aa);Q=mm(Q,P);let norm=delta*den;must(eq(mm(A2,Q),sc(Q,2*aa))&&eq(mm(Q,Q),sc(Q,norm))&&tr(Q)%norm===0n,'joint polynomial');let z=tr(Q)/norm;sub+=z;let deg=Number(z)*(2*s+1);total+=deg;out.push({S:s,H:h,A:aa,mz0:Number(z),deg})}must(sub===rank,'complete per energy')}
+must(total===81,'full');
+let b=build(2,()=>true),X=b.bond(0,1).H,II=b.I,diag=f=>mat(9,(i,j)=>i===j?f(b.states[i]):0),D=diag(p=>p[0]),Q=diag(p=>p[0]**2),Qsum=diag(p=>p[0]**2+p[1]**2),J=comm(X,Qsum),M=comm(Qsum,J);must(eq(comm(D,comm(X,D)),comm(Q,comm(X,Q))),'local f');must(eq(mm(mm(J,J),J),sc(J,-8)),'bond current');
+let tw=[];for(let e of [-2,-1,1]){let P=II,den=1n;for(let f of [-2,-1,1])if(f!==e){P=mm(P,add(X,sc(II,-f)));den*=BigInt(e-f)}tw.push([String(tr(mm(P,M))),String(tr(P))])}
+return {spectrum:out,tw,localF:true,Jnorm2:8};
+}

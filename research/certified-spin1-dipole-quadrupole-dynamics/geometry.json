@@ -1,0 +1,97 @@
+{
+  "out": [
+    {
+      "tag": "pyrochlore",
+      "L": 4,
+      "N": 256,
+      "tetra": 128,
+      "edges": 768,
+      "matching": 128,
+      "tetra_partition": 64,
+      "outer_count_max": 18
+    },
+    {
+      "tag": "checkerboard",
+      "L": 4,
+      "N": 16,
+      "tetra": 8,
+      "edges": 48,
+      "matching": 8,
+      "tetra_partition": 4,
+      "outer_count_max": 18
+    },
+    {
+      "tag": "crossedruby",
+      "L": 4,
+      "N": 96,
+      "tetra": 48,
+      "edges": 288,
+      "matching": 48,
+      "tetra_partition": null,
+      "outer_count_max": 18
+    },
+    {
+      "tag": "pyrochlore",
+      "L": 6,
+      "N": 864,
+      "tetra": 432,
+      "edges": 2592,
+      "matching": 432,
+      "tetra_partition": 216,
+      "outer_count_max": 18
+    },
+    {
+      "tag": "checkerboard",
+      "L": 6,
+      "N": 36,
+      "tetra": 18,
+      "edges": 108,
+      "matching": 18,
+      "tetra_partition": 9,
+      "outer_count_max": 18
+    },
+    {
+      "tag": "crossedruby",
+      "L": 6,
+      "N": 216,
+      "tetra": 108,
+      "edges": 648,
+      "matching": 108,
+      "tetra_partition": null,
+      "outer_count_max": 18
+    },
+    {
+      "tag": "pyrochlore",
+      "L": 8,
+      "N": 2048,
+      "tetra": 1024,
+      "edges": 6144,
+      "matching": 1024,
+      "tetra_partition": 512,
+      "outer_count_max": 18
+    },
+    {
+      "tag": "checkerboard",
+      "L": 8,
+      "N": 64,
+      "tetra": 32,
+      "edges": 192,
+      "matching": 32,
+      "tetra_partition": 16,
+      "outer_count_max": 18
+    },
+    {
+      "tag": "crossedruby",
+      "L": 8,
+      "N": 384,
+      "tetra": 192,
+      "edges": 1152,
+      "matching": 192,
+      "tetra_partition": null,
+      "outer_count_max": 18
+    }
+  ],
+  "saturator_checks": 243,
+  "single_tetra_all_lambda_obstruction": "H=-3,A=0",
+  "paired_tetra_all_lambda_obstruction": "common central spin times two antisymmetric triples, H=-6,A=0"
+}

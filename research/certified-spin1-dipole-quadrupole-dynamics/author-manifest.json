@@ -1,0 +1,28 @@
+{
+  "status": "author exact hosted pending independent review",
+  "files": {
+    "README.md": "89157ae0d8d0a47eaf8e3990449f9694eed95982",
+    "verify.js": "808d25462409e5d8284cc6dad3ca912b34a57711",
+    "tetra.js": "4ceb497664fa144c720187a362542f67c20c1d9a",
+    "bounds.js": "95f5b95c5fcf5d945a506c26f412f0883cab9fe4",
+    "geometry.js": "4043f8a1e5612db13480c7c37680bad7c6b20429",
+    "source-readbacks.json": "9ee394e9603c1ef71ef03642e26d6d322c2cc6a8",
+    "anchors.json": "f959d58b8c6e920b407e1f2699ccc9d72f3265fe",
+    "anchor-readbacks.json": "24e6dc834be607819ae399a0f19b615460e23846",
+    "tetra.json": "fb0f44f99439531eb25d62664c56a490793a34a6",
+    "bounds.json": "bda865a02ea9c41bdf9650dd5554d2abfa2f3461",
+    "geometry.json": "ca81776a9e5b85ca74293cf54fc7cfb352dc94ed",
+    "rows.json": "d4ad8160299bb4bdb0e3f7ca262653ec2a3fbda1"
+  },
+  "counts": {
+    "local": 39,
+    "cutoff_strict": 39,
+    "QFI_order": 3,
+    "WY_order": 11,
+    "chi_order": 6,
+    "uniform_positive": 9,
+    "uniform_nonwins": 27
+  },
+  "scope": "3 actual spin1 TDL, equal normalized dipole/quadrupole local variance with exact 3fold fsum and positive finite-band difference, high-T local QFI/WY vs static χ strict signs, exact tetra tilt checkerboard low-T uniform quadrupole fsum/QFI vs conserved dipole, single and paired tilt obstruction pyro/cross. No energy/phase/gap/transport",
+  "geometry": "L4,6,8 literal pyrochlore/ checkerboard/ crossedruby K4 incidence exact, full pair and tetra SU2 joint spectrum, 63 spin-star blocks per observable"
+}

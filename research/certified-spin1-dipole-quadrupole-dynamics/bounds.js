@@ -1,0 +1,13 @@
+function bounds(){
+const gcd=(a,b)=>b?gcd(b,a%b):a<0n?-a:a,Q=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let g=gcd(a,b);return[a/g,b/g]},add=(a,b)=>Q(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),neg=a=>[-a[0],a[1]],sub=(a,b)=>add(a,neg(b)),mul=(a,b)=>Q(a[0]*b[0],a[1]*b[1]),cmp=(a,b)=>a[0]*b[1]-b[0]*a[1],max=(a,b)=>cmp(a,b)>=0n?a:b,min=(a,b)=>cmp(a,b)<=0n?a:b,abs=a=>a[0]<0n?neg(a):a,fmt=a=>a.join("/"),S=10n**24n,Z=Q(0),O=Q(1),sum=a=>a.reduce(add,Z),assert=(x,m)=>{if(!x)throw Error(m)};
+function isqrt(n){if(!n)return 0n;let a=1n<<BigInt(Math.ceil(n.toString(2).length/2));while(true){let b=(a+n/a)/2n;if(b>=a)return a;a=b}}const sqrtlo=x=>Q(isqrt(x[0]*S*S/x[1]),S),sqrthi=x=>add(sqrtlo(x),Q(1,S));
+const F=x=>[Q(x),Q(x)],interval=x=>[x,x],iadd=(a,b)=>[add(a[0],b[0]),add(a[1],b[1])],ineg=a=>[neg(a[1]),neg(a[0])],isub=(a,b)=>iadd(a,ineg(b)),im=(a,b)=>{let x=[mul(a[0],b[0]),mul(a[0],b[1]),mul(a[1],b[0]),mul(a[1],b[1])];return[x.reduce(min),x.reduce(max)]},norm=A=>A.map(r=>sum(r.map(x=>max(abs(x[0]),abs(x[1]))))).reduce(max),matrix=(n,f)=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>f(i,j))),mm=(A,B)=>matrix(A.length,(i,j)=>A[i].map((x,k)=>im(x,B[k][j])).reduce(iadd,F(0))),mc=(A,B)=>{let x=mm(A,B),y=mm(B,A);return matrix(A.length,(i,j)=>isub(x[i][j],y[i][j]))},mneg=A=>A.map(r=>r.map(ineg));
+let out={};for(let obs of ["dipole","quadrupole"]){let largestB=Z,largestM=Z,star=[];for(let k=0;k<=6;k++)for(let M=-k-1;M<=k+1;M++){let basis=[-1,0,1].filter(m=>Math.abs(M-m)<=k),n=basis.length;if(!n)continue;
+let H=matrix(n,(i,j)=>{let a=basis[i],b=basis[j];if(i===j)return F(a*(M-a));if(Math.abs(a-b)!==1)return F(0);let m=Math.min(a,b),nm=M-m,r=Q((k+nm)*(k-nm+1),2);return[sqrtlo(r),sqrthi(r)]}),A=matrix(n,(i,j)=>F(i===j?(obs==="dipole"?basis[i]:basis[i]**2):0)),R=mc(H,A),B=mc(H,R),C=mneg(mc(R,B)),bn=norm(B),mn=norm(C);largestB=max(largestB,bn);largestM=max(largestM,mn);star.push({k,M,dimension:n,B_upper:fmt(bn),M3_upper:fmt(mn)})}
+// outer triple exact physical spin1 H_ij,H_jk and A_i
+const tr=27,digits=i=>[i%3-1,Math.floor(i/3)%3-1,Math.floor(i/9)%3-1],ind=a=>a.reduce((s,m,i)=>s+(m+1)*3**i,0),bond=(i,j)=>matrix(tr,(r,c)=>{let a=digits(c),b=digits(r);if(r===c)return F(a[i]*a[j]);for(let d of [-1,1]){let u=a.slice();u[i]+=d;u[j]-=d;if(u.every(m=>m>=-1&&m<=1)&&ind(u)===r)return F(1)}return F(0)}),X=bond(0,1),Y=bond(1,2),A=matrix(tr,(i,j)=>F(i===j?(obs==="dipole"?digits(i)[0]:digits(i)[0]**2):0)),R=mc(X,A),outer=mc(Y,R),outerNorm=norm(outer);
+out[obs]={starB:fmt(largestB),starM3:fmt(largestM),outerB:fmt(outerNorm),star};
+}
+return out
+}
+if(typeof require!=="undefined"&&require.main===module)console.log(JSON.stringify(bounds(),null,2))

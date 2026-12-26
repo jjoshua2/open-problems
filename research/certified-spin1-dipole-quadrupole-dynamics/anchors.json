@@ -1,0 +1,22 @@
+{
+  "models": {
+    "Heisenberg/pyrochlore_inf_S1": {
+      "sha": "01d13f6993f650371be90c57fb622f8605c7de65",
+      "L": "-1637/1000",
+      "U": "-1462948907/1000000000",
+      "tetra_partition": true
+    },
+    "Heisenberg/checkerboard_inf_S1": {
+      "sha": "b619bb83ff09dbea46552ccc28da0336684da25c",
+      "L": "-4089/2500",
+      "U": "-95418463/62500000",
+      "tetra_partition": true
+    },
+    "Heisenberg/crossedruby_inf_S1": {
+      "sha": "4b4cfb33df5f4ef9412ed21ffb994160689e5162",
+      "L": "-32251/20000",
+      "U": "-11641813/7812500",
+      "tetra_partition": false
+    }
+  }
+}

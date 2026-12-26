@@ -1,0 +1,76 @@
+{
+  "spectrum": [
+    {
+      "S": 0,
+      "H": -4,
+      "A": 5,
+      "mz0": 2,
+      "deg": 2
+    },
+    {
+      "S": 0,
+      "H": -4,
+      "A": 14,
+      "mz0": 1,
+      "deg": 1
+    },
+    {
+      "S": 1,
+      "H": -3,
+      "A": 0,
+      "mz0": 3,
+      "deg": 9
+    },
+    {
+      "S": 1,
+      "H": -3,
+      "A": 6,
+      "mz0": 3,
+      "deg": 9
+    },
+    {
+      "S": 2,
+      "H": -1,
+      "A": -1,
+      "mz0": 2,
+      "deg": 10
+    },
+    {
+      "S": 2,
+      "H": -1,
+      "A": 2,
+      "mz0": 3,
+      "deg": 15
+    },
+    {
+      "S": 2,
+      "H": -1,
+      "A": 8,
+      "mz0": 1,
+      "deg": 5
+    },
+    {
+      "S": 3,
+      "H": 2,
+      "A": -4,
+      "mz0": 3,
+      "deg": 21
+    },
+    {
+      "S": 4,
+      "H": 6,
+      "A": -6,
+      "mz0": 1,
+      "deg": 9
+    }
+  ],
+  "dimension": 19,
+  "full": 81,
+  "bond_twirl_unnormalized": [
+    "16/3",
+    "0/1",
+    "-16/15"
+  ],
+  "local_double_comm_identical": true,
+  "collective_current_norm_squared_unnormalized": 8
+}
