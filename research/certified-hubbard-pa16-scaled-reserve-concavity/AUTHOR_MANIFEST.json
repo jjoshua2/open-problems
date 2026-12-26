@@ -1,0 +1,19 @@
+{
+  "scope": "heldout actual PA16 U2 strict lower and U4/U6 same-geometry credited U8 concavity transfers; U8 scaled nonwins, peer pending",
+  "prior": "4bb325c37aa75bdd12f47c301937bd631fc11c51",
+  "files": {
+    "README.md": "96d8bb1024fe2c5e2f7060385ac1f061a49a505c",
+    "momentum.js": "1ab53d1cd80098ab71d8702dafe5022d25b4f2b9",
+    "strip-psd.json": "24fc9e051160d2cbdc3f9e74227ca9afcee55a45",
+    "ring-psd.json": "cad1b8baa207d345dbf503cbf79e915077a712e6",
+    "assembly-chords.json": "0097927235d061ca26ee6af5b85c1abb37b5ba83",
+    "scaled-screen.js": "beb11971779db7295a6adbab9ed3fe9b062d44ac",
+    "scaled-screen.json": "c1a648b3b428a9dd7cf0644aa1aeefd0c3dfa47e",
+    "residual-screen.js": "1642986c5455ad71346272f5fe488768e61c6b66",
+    "residual-screen.json": "7377dd26d33290920cd66ff6a2436c0292f9a8a4",
+    "combined-screen.json": "8e6beee0745bb002c440178e2d02281f5d12c5f2",
+    "source-readback.json": "bbe1d2b2724943132ee43f3d82c85ebfeca4a8e0"
+  },
+  "supersedes": "d0c589493628ea9a283eb5c7da2138175c18e3db",
+  "note": "Inventory wording limited to checked active registry; exact numerical/theorem files unchanged."
+}

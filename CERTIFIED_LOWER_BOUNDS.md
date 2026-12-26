@@ -7603,3 +7603,21 @@ Exact full continuum dilation at fixed neutral H chain length, unit geometry and
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | tJ/ladder-3x6_18_A_h1_J0.5 | -5487111608653/9000000000000 | -5487111608653/500000000000 | TJ-AP-LADDER18-H1-OVERLAP-MOMENTUM | ready; strict independently audited finite lower |
+
+## Exact Hubbard PA16 direct U4 full-length strip and interacting ring reserve
+
+[Author proof](research/certified-hubbard-pa16-strip-ring-momentum/README.md), [independent PASS](research/certified-hubbard-pa16-strip-ring-momentum/independent/INDEPENDENT_AUDIT.md). Actual 4×4 PA fixed8+8, t=1 unshifted onsite. Exact signed all-sector reduction by down PH and attractive spin-reflection rectangular SVD, all4900 strip and36 ring states via signed momentum orbits, positive dyadic Gram residual. Direct U4 total−18.294057283392, raises credited previous −18.469808. Retained history: superseded by stronger chord below. U6 and fixed V1/V10 tV parameter-control nonwins, no whole-family obstruction or global upper. Nominal AFQMC stronger, no phase/TDL.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_16_PA_8_4 | -285844645053/250000000000 t/site | -285844645053/15625000000 | HUBBARD-PA16-STRIP-RING-MOMENTUM | ready; strict independently audited finite lower |
+
+## Exact Hubbard PA16 heldout U2 scaled reserve and credited U8 concavity chords
+
+[Author proof](research/certified-hubbard-pa16-scaled-reserve-concavity/README.md), [independent PASS](research/certified-hubbard-pa16-scaled-reserve-concavity/independent/INDEPENDENT_AUDIT.md). Same actual PA4×4 fixed8+8, strip Uloc7/4 rung3/2 and physical transverse P4 ring Ures1/4 t1/4. All4900+36 signed sector states independently reconstructed, six exact positive residual margins, physical shift +U/4 per site. U2 total−22.386488183696, +.505271816304. Fixed-sector E(U) concave, same actual geometry/kinetic operator, credited registered Claude FSOS U8 floor−.60162/site (unchanged; not freshly replayed internally here). Exact outward chords U4 total−18.132965455808 and U6−13.879442727904. U4 direct history above survives. Three stronger existing finite lower IDs only; U8 scaled three profile ceilings fail, all controls retained, no global upper or beyond-profile obstruction. Nominal AFQMC stronger; wider geometry transfer conditional on true residual local floors. No TDL, phase, SC or official acceptance claimed.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_16_PA_8_2 | -1399155511481/1000000000000 t/site | -1399155511481/62500000000 | HUBBARD-PA16-SCALED-RESERVE-MOMENTUM | ready; strict independently audited finite lower |
+| Hubbard/square_16_PA_8_4 | -283327585247/250000000000 t/site | -283327585247/15625000000 | HUBBARD-PA16-SAME-GEOMETRY-U-CHORD | ready; strict independently audited finite lower |
+| Hubbard/square_16_PA_8_6 | -433732585247/500000000000 t/site | -433732585247/31250000000 | HUBBARD-PA16-SAME-GEOMETRY-U-CHORD | ready; strict independently audited finite lower |

@@ -1,0 +1,21 @@
+{
+  "scope": "actual Hubbard PA16 U4 strict finite lower; all-sector proof, exact momentum PSD and U6/tV/parameter nonwins; peer pending",
+  "files": {
+    "README.md": "73dfac836a0c152c6e189236e4980a24fc459f76",
+    "momentum.js": "4de340a4ef29785fc80ba1a22c641143c668d6de",
+    "strip-psd.json": "24ac43765fe24b75b5898c00c72bfa7c7e7a9240",
+    "ring-psd.json": "ad575a498738d2f978f073cafae0aa51969ef584",
+    "assembly.json": "bb98c5396442faa34b09dae0fbb3f4f400abd7d4",
+    "strip-screen.js": "e4830e1d004598f8af06bb4a58dca93c548add64",
+    "strip-screen.json": "95a5dc71f58b46df69286cd7744c85ee1d0255c4",
+    "reserve-screen.js": "067fe0706d7d33d2e2e6af92712533ddc953f75d",
+    "reserve-screen.json": "dec163064ee94c9be0556d5eb69b22bd749c1440",
+    "residual-screen.js": "cc46bedad01b76d2c2ee189f3745508c420940ec",
+    "residual-screen.json": "7d0082a5b630c7f7ec83caf93b2de458935d5855",
+    "reserve-combined.json": "e9704c4dedce195d19af11b6ef9a5f6c41b2584b",
+    "tv-screen.js": "dad34ce26607a930f1db88405bf000866ed3bc0f",
+    "tv-screen.json": "55c9a0b04724035251e4d3a7f66c74d1082cc57e",
+    "source-readback.json": "3ba34ec8af5aa11877eabd824fd51825f085ccfb",
+    "prior-active.json": "7f9b6490a10fc4cbbfebca8e38ef6572e69dc031"
+  }
+}

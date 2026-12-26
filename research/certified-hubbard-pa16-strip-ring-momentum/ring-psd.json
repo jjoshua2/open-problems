@@ -1,0 +1,79 @@
+{
+  "seconds": 0.002,
+  "status": "PASS",
+  "L": 4,
+  "N": 36,
+  "Q": 6,
+  "edges": [
+    [
+      0,
+      1,
+      2,
+      1
+    ],
+    [
+      1,
+      2,
+      2,
+      1
+    ],
+    [
+      2,
+      3,
+      2,
+      1
+    ],
+    [
+      3,
+      0,
+      2,
+      1
+    ]
+  ],
+  "transOK": 36,
+  "orbitSizes": {
+    "1": 0,
+    "2": 2,
+    "4": 8
+  },
+  "sum": 36,
+  "blocks": [
+    {
+      "kk": 0,
+      "M": 10,
+      "nnz": 52,
+      "minProposalPivot": 1.5578002861589084,
+      "maxFactor": 485890,
+      "margin": 133225203,
+      "row": 8,
+      "gramD": 4294967296,
+      "gmax": 4,
+      "shift16": 156
+    },
+    {
+      "kk": 1,
+      "M": 8,
+      "nnz": 34,
+      "minProposalPivot": 19.47531492117682,
+      "maxFactor": 485890,
+      "margin": 133524730,
+      "row": 3,
+      "gramD": 4294967296,
+      "gmax": 4,
+      "shift16": 156
+    },
+    {
+      "kk": 2,
+      "M": 10,
+      "nnz": 52,
+      "minProposalPivot": 0.41806282931364747,
+      "maxFactor": 485890,
+      "margin": 133258523,
+      "row": 6,
+      "gramD": 4294967296,
+      "gmax": 4,
+      "shift16": 156
+    }
+  ],
+  "nscale": 8
+}

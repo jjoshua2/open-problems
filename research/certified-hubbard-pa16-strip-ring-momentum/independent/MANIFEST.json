@@ -1,0 +1,15 @@
+{
+  "author": "4bb325c37aa75bdd12f47c301937bd631fc11c51",
+  "status": "independent PASS",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "bb74b1a1fe6e9ea0f96b45d2ecb61c5bce4e0eab",
+    "alternate-momentum.js": "1931cd99b4c68de99670cb86bb8acfcdda4bc46b",
+    "alternate-geometry.js": "56deecc80388499672f389b59f4e48ce561afce3",
+    "alternate-results.json": "e656385b6bf20021e00e903243129c969a368d25",
+    "sources.json": "aba1226c2fae907df993d78fe74b57b9da5f9bc7"
+  },
+  "strict": 1,
+  "scope": "actual finite Hubbard PA16 U4 lower all local sectors; matched nonwins",
+  "stripDim": 4900,
+  "ringDim": 36
+}

@@ -1,0 +1,46 @@
+{
+  "data/Hubbard/square_16_PA_8_4.json": {
+    "sha": "0b027f71a78ab2518f57c9f288c2ea819d4d8966",
+    "params": {
+      "Nf": 8,
+      "U": 4
+    },
+    "boundary": "PA",
+    "n_sites": 16,
+    "nominal": -14.594,
+    "method": "AFQMC"
+  },
+  "data/Hubbard/square_16_PA_8_6.json": {
+    "sha": "9c3cb1326fc70080446580905d404eafbed6637b",
+    "params": {
+      "Nf": 8,
+      "U": 6
+    },
+    "boundary": "PA",
+    "n_sites": 16,
+    "nominal": -10.902,
+    "method": "AFQMC"
+  },
+  "data/tV/square_36_P_13_1.json": {
+    "sha": "17bd519728e14eca7ae6cf91fcd2ab32a85875ac",
+    "params": {
+      "Nf": 13,
+      "V": 1
+    },
+    "boundary": "P",
+    "n_sites": 36,
+    "nominal": -22.07737235783086,
+    "method": "ED"
+  },
+  "data/tV/square_36_P_13_10.json": {
+    "sha": "a61c40adac5dc49c6039f785b8e5b1d619ed6b95",
+    "params": {
+      "Nf": 13,
+      "V": 10
+    },
+    "boundary": "P",
+    "n_sites": 36,
+    "nominal": -7.928026240978371,
+    "method": "ED"
+  }
+}

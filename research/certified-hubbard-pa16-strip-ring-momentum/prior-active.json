@@ -1,0 +1,9 @@
+{
+  "sha": "f22bbcbfc00790b4a56e2a2fc04da6086442e372",
+  "rows": [
+    "Hubbard/square_16_PA_8_4,-1154363/1000000,-1154363/62500,-1.154363,-18.469808,16,FSOS `box4_U8_n1` + `free`,ready,\"FSOS — sums of squares of fermion operators for 131 Hubbard cells (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",2348,2,0fef470b2554d475104fb8e1a9349e56f9e198e3,https://github.com/jjoshua2/open-problems/blob/cb6d36b8771e0b74c3e26dd52ff3865b00cc2d0e/CERTIFIED_LOWER_BOUNDS.md#L2348",
+    "Hubbard/square_16_PA_8_6,-109749/125000,-219498/15625,-0.877992,-14.047872,16,FSOS `box4_U8_n1` + `free`,ready,\"FSOS — sums of squares of fermion operators for 131 Hubbard cells (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",2349,2,0fef470b2554d475104fb8e1a9349e56f9e198e3,https://github.com/jjoshua2/open-problems/blob/cb6d36b8771e0b74c3e26dd52ff3865b00cc2d0e/CERTIFIED_LOWER_BOUNDS.md#L2349",
+    "tV/square_36_P_13_1,-47/72,-47/2,-0.6527777777777778,-23.5,36,TV-LOW-KINETIC-FESHBACH-DONOR,ready; strict independently verified exact finite lower,Exact finite fixed13 spinless tV enlarged momentum Feshbach lower,7300,3,0fef470b2554d475104fb8e1a9349e56f9e198e3,https://github.com/jjoshua2/open-problems/blob/cb6d36b8771e0b74c3e26dd52ff3865b00cc2d0e/CERTIFIED_LOWER_BOUNDS.md#L7300",
+    "tV/square_36_P_13_10,-103/250,-1854/125,-0.412,-14.832,36,TV-WEIGHTED-RECTANGLE-CAR,ready; strict independently verified exact finite lower,Exact finite nonhalf spinless tV weighted rectangular CAR V10 lower,7318,3,0fef470b2554d475104fb8e1a9349e56f9e198e3,https://github.com/jjoshua2/open-problems/blob/cb6d36b8771e0b74c3e26dd52ff3865b00cc2d0e/CERTIFIED_LOWER_BOUNDS.md#L7318"
+  ]
+}
