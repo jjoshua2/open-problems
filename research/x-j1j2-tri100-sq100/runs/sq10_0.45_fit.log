@@ -1,0 +1,17 @@
+sq-10x10-0.45 100 sites 202 parameters {'init': 'bcs', 'sym': '1', 'steps': '150', 'S': '2000', 'seed': '1'}
+  step 10: E/N -0.50753  var/N 0.0052  acc 0.125  4 s
+  step 20: E/N -0.50805  var/N 0.0045  acc 0.125  7 s
+  step 30: E/N -0.50816  var/N 0.0040  acc 0.122  11 s
+  step 40: E/N -0.50811  var/N 0.0048  acc 0.125  14 s
+  step 50: E/N -0.50816  var/N 0.0042  acc 0.124  18 s
+  step 60: E/N -0.50825  var/N 0.0049  acc 0.124  21 s
+  step 70: E/N -0.50814  var/N 0.0045  acc 0.125  25 s
+  step 80: E/N -0.50817  var/N 0.0051  acc 0.124  28 s
+  step 90: E/N -0.50814  var/N 0.0047  acc 0.125  32 s
+  step 100: E/N -0.50822  var/N 0.0042  acc 0.126  35 s
+  step 110: E/N -0.50822  var/N 0.0049  acc 0.125  39 s
+  step 120: E/N -0.50814  var/N 0.0050  acc 0.123  42 s
+  step 130: E/N -0.50820  var/N 0.0045  acc 0.123  46 s
+  step 140: E/N -0.50824  var/N 0.0045  acc 0.124  49 s
+  step 150: E/N -0.50815  var/N 0.0045  acc 0.125  52 s
+measured E/N -0.508033(0.000139) var/N 0.0052

@@ -1,0 +1,22 @@
+tri-10x10-0.125 100 sites 202 parameters {'start': '/workspace/x_j1j2_100/runs/tri10_host.npz', 'bc': '1,1', 'sym': '1', 'steps': '200', 'S': '2000', 'seed': '1'}
+  step 10: E/N -0.50177  var/N 0.0229  acc 0.103  7 s
+  step 20: E/N -0.50204  var/N 0.0223  acc 0.103  13 s
+  step 30: E/N -0.50235  var/N 0.0218  acc 0.104  20 s
+  step 40: E/N -0.50232  var/N 0.0238  acc 0.104  26 s
+  step 50: E/N -0.50261  var/N 0.0237  acc 0.104  33 s
+  step 60: E/N -0.50259  var/N 0.0205  acc 0.103  39 s
+  step 70: E/N -0.50274  var/N 0.0220  acc 0.104  46 s
+  step 80: E/N -0.50261  var/N 0.0240  acc 0.104  52 s
+  step 90: E/N -0.50261  var/N 0.0213  acc 0.104  58 s
+  step 100: E/N -0.50270  var/N 0.0230  acc 0.103  65 s
+  step 110: E/N -0.50264  var/N 0.0223  acc 0.104  71 s
+  step 120: E/N -0.50265  var/N 0.0210  acc 0.104  78 s
+  step 130: E/N -0.50266  var/N 0.0227  acc 0.103  84 s
+  step 140: E/N -0.50269  var/N 0.0225  acc 0.103  91 s
+  step 150: E/N -0.50250  var/N 0.0230  acc 0.103  97 s
+  step 160: E/N -0.50259  var/N 0.0230  acc 0.103  104 s
+  step 170: E/N -0.50268  var/N 0.0226  acc 0.103  111 s
+  step 180: E/N -0.50271  var/N 0.0222  acc 0.103  118 s
+  step 190: E/N -0.50249  var/N 0.0223  acc 0.103  124 s
+  step 200: E/N -0.50260  var/N 0.0240  acc 0.104  131 s
+measured E/N -0.502595(0.000327) var/N 0.0249
