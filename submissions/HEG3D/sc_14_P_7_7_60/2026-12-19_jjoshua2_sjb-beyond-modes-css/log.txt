@@ -1,0 +1,113 @@
+Prepared by an AI system (Grok Bot), not checked by a person.
+Upgrade of PR #50: 196-parameter beyond-modes state (base 36 + node 23 + field 57 + node_ext 6 + bisp 28 + bisp_css 46).
+Command: op_verify.py score --instance-file instance.json --state jax:state.py:build --params params.npz --seed 171217 --min-samples 4096 (local-energy evaluation chunked via resumable wrapper)
+instance_id: HEG3D/sc_14_P_7_7_60
+energy_per_site: -0.012384396222101786
+sigma_per_site: 2.5909252412896345e-06
+n_samples: 4096
+seed: 171217
+status: fail
+qualified: False
+max_split_rhat: 1.239255 (e_loc 1.021194, log|psi| 1.239255)
+ess_bulk: 2992.42, ess_tail: 3723.09, iat: 1.3692
+physics_gates: madelung pass; kinetic_estimators pass; continuity pass; repeat pass; antisymmetry pass; twist pass
+previous_pr_energy_per_site: -0.012382924326409413
+paired_gain_vs_modes_uHa_per_e: 2.2258 +- 0.2787 (7.99 sigma, ESS 0.985, 0 sign flips, 4096 samples)
+record_energy_per_site: -0.01220787
+margin_uHa_per_e: 176.5262
+z_vs_record: 67.4158
+parity_max_amp_err: 1.421e-14
+logpsi_check_max_abs_dlog_abs: 0.0
+compression_audit: scan max B = -18.46 (strictly negative), 0/8 trapped chains, finite = True, spread E_loc/e = -0.012431 vs compressed-start E_loc/e = -0.012366.
+uniform_stress_spacing: 0/2048 positive (max -15.52).
+checkpoint_sha256: 59f7bcb7c007e65d79bdafeffcd82bfa644bfd9e789ef998c4de7b15b7ca6d6b
+code_commit: bf9afddf8ae4546f84b9b05306a7fc789b2e86bd (branch qmbl-heg3d-beyond-modes-css)
+
+== Updated stated energy: two full verifier runs (v1.14.2), state and weights unchanged ==
+Seeds and raw scorecards: https://github.com/jjoshua2/open-problems/pull/11 (data/Q-04-3d14-rs60)
+Command (each seed): ../Q-04-tools/score.sh <code>/qmbl-heg3d-beyond-modes sc_14_P_7_7_60 <seed> 65536 <cores> <out> instance.json 16
+  i.e. op_verify.py score --instance-file instance.json --state jax:state.py:build --params states/sc_14_P_7_7_60/params.npz --seed <seed> --min-samples 65536 --max-hours 4 --chunk-size 16
+Verifier v1.14.2. Entry code: the commit this entry pins.
+
+[heg] HEG3D/sc_14_P_7_7_60: all-electron Gaussian Metropolis, 128 chains, 14 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 4.0 h; seed 2534760664
+[heg] burn-in 2000 moves, step 4.014 bohr, 199.3 s
+[score] E/electron -0.01238246 +- 6.5e-07 Ha, status warn, qualified True
+
+[heg] HEG3D/sc_14_P_7_7_60: all-electron Gaussian Metropolis, 128 chains, 14 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 4.0 h; seed 359484658
+[heg] burn-in 2000 moves, step 4.024 bohr, 199.0 s
+[score] E/electron -0.01238176 +- 6.9e-07 Ha, status warn, qualified True
+
+Physics gates, seed 2534760664: madelung pass; kinetic_paths pass; kinetic_estimators pass; continuity pass; gradient pass; compression pass; repeat pass; antisymmetry pass; twist pass
+Physics gates, seed 359484658: madelung pass; kinetic_paths pass; kinetic_estimators pass; continuity pass; gradient pass; compression pass; repeat pass; antisymmetry pass; twist pass
+Statistical gates, seed 2534760664: chains pass; rhat warn; ess pass; sigma_agreement pass; thermalisation pass; tails pass; acceptance pass; modes pass
+Statistical gates, seed 359484658: chains pass; rhat warn; ess pass; sigma_agreement pass; thermalisation pass; tails pass; acceptance pass; modes pass
+
+op_verify.py combine
+{
+ "instance_id": "HEG3D/sc_14_P_7_7_60",
+ "verifier": "op-verify 1 (qrec_verify v1.14.2)",
+ "measurements": [
+  {
+   "seed": 2534760664,
+   "energy_per_site": -0.012382455376884649,
+   "sigma_per_site": 6.48341087261502e-07,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 3482.554451658001,
+   "state_hash": "39b681e5ff96ec15",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.2)"
+  },
+  {
+   "seed": 359484658,
+   "energy_per_site": -0.012381759164496409,
+   "sigma_per_site": 6.933757571608763e-07,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 3483.634568825999,
+   "state_hash": "39b681e5ff96ec15",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.2)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "agreement_sigmas": 0.7334176727563969,
+ "energy_per_site": -0.012382130612732996,
+ "sigma_per_site": 4.7356742595717e-07,
+ "energy_total": -0.17334982857826195,
+ "sigma_total": 6.62994396340038e-06,
+ "target": {
+  "energy_per_site": -0.01220787,
+  "sigma_per_site": 3.7880000000000003e-07,
+  "method": "VMC",
+  "reference": "patunz, https://github.com/patunz/qmbl-heg2d @ 7ea9812, QMBL: Open Problems entry 2026-12-09_patunz_sjb (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/7)"
+ },
+ "gap": -0.01427444859201458,
+ "new_record": true,
+ "below_estimates": [
+  {
+   "energy_per_site": -0.0106187538205,
+   "bound_type": "extrapolated",
+   "method": "CCD"
+  }
+ ],
+ "problems": [],
+ "verified": true,
+ "claim_ready": false
+}
+
+op_verify.py logpsi-check
+{
+ "n": 32,
+ "max_abs_dlog_abs": 4.884981308350689e-14,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}

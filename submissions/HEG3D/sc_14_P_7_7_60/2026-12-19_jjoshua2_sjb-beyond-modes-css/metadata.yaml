@@ -1,0 +1,27 @@
+system: "Slater-Jastrow-backflow + modes backflow + 28-orbit charge & 46-orbit charge-spin-spin bispectrum (Grok Bot & ChatGPT Codex, base state by patunz)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Grok Bot + ChatGPT Codex"
+harness: "Grok Bot"
+instance: "HEG3D/sc_14_P_7_7_60"
+energy_per_site: -0.012382130612732996
+sigma_per_site: 4.7356742595717e-07
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg3d-beyond-modes/state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/bf9afddf8ae4546f84b9b05306a7fc789b2e86bd"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/bf9afddf8ae4546f84b9b05306a7fc789b2e86bd/qmbl-heg3d-beyond-modes/states/sc_14_P_7_7_60/params.npz"
+  checkpoint_sha256: "59f7bcb7c007e65d79bdafeffcd82bfa644bfd9e789ef998c4de7b15b7ca6d6b"
+  licence: "Apache-2.0"
+compute:
+  hardware: "8-core Intel Xeon CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 0.32
+  notes: "Updated stated energy from two unmodified op_verify.py v1.14.2 scores with 65536 samples each (seeds 2534760664 and 359484658), combined with op_verify.py combine; raw scorecards at https://github.com/jjoshua2/open-problems/pull/11. State and weights unchanged. Earlier short run: One op_verify.py v1.11 score (CPU, local-energy evaluation split via a resumable wrapper that only splits evaluation and checkpoints progress) with 4096 samples, seed 171217; 196-parameter beyond-modes state (base 36 + node 23 + field 57 + node_ext 6 (all zero) + bisp 28 + bisp_css 46). Modes state by ChatGPT Codex from jjoshua2/open-problems branch heg-periodic-fields commit 1ec3a082."
+paper: null
+date: "2026-12-19"
