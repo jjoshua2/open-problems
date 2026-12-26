@@ -1,0 +1,3 @@
+# P30 Holstein full-space lower proof handoff — failed bounded witness only
+
+[Original exact theory, controls, failed witness and CPU plan](author/README.md). **[Source clarification](SOURCE_CLARIFICATION.md)**: c407fde98e3c5f17d58a2ddedad80b487debd758 is a commit, not Git blob; three exact original source file blobs preserved. [Final independent PASS](INDEPENDENT_AUDIT.md) confirms the complete selected smaller witness failed target, not a successful lower. The proposed full Q40 34,482,957-row stream is NOT executed. Existing exact Gen15 physical upper and HOL-C allowance lower retained unchanged. No claim fixed-profile impossibility, no actual new lower or energy record.

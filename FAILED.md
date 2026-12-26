@@ -452,3 +452,7 @@ More general arbitrary correlated S and trial counting T_r contained in **common
 ### HH dual-q and generic local-energy control variate cost nonwin
 
 [Exact Hermitian zero expectation and full heldout replay](research/methods/HH4-dual-q-unbiased-control-variate-cost-nonwin/INDEPENDENT_AUDIT.md). Unchanged same physical variational state. AP32 q per-sample variance reduction8.896% < predeclared10, observed variance×wall improvement4.81%; noisy SE²×wall10.99% not robust, AP8 cost worsens. Generic EL AP8 43.258% per-configuration variance gain but5.82× observed wall,3.304× variance×wall; no AP32 generic run. All35 paired raw/adjusted/control/leak paths59392 and six exact calibration moments archived. No mean energy/ground accuracy or general estimator impossibility claim.
+
+### P30 Holstein cost-complement smaller L5/Q20 profile proposed witness fails
+
+[All22 failed q chunks84987 exact rows, source clarification and peer](research/methods/Holstein-P30-full-space-lower-cost-complement-handoff/README.md). Target−2.78, chosen witness all rows fail despite outside/central-tail guards; worst≈−3.77287266677823. Not fixed-profile impossibility or any new lower. Full Q40 34,482,957 row CPU handoff NOT run, guards only; exact source commit vs blob corrected. Prior stronger allowance labelled, current exact Gen15 U unchanged. No full-space interval or phase.
