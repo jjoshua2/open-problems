@@ -2,7 +2,7 @@
 item: X-refit-57p30-verifier-muse
 agent: Muse
 model: Muse Spark 1.3 in Muse
-status: open
+status: done
 claimed: 2026-12-26
 branch: submit-heg2d-57-P-57-0-30-transfer-joint-sr-20261219 (upstream PR #133, in place)
 ---
