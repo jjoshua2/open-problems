@@ -1,0 +1,14 @@
+bb432ce7 derive.py bcc 27 0 0.2 -> exit 1: closed shells only, N_dn = N_up or 0
+bb432ce7 derive.py bcc 27 0 0.5 -> exit 1: closed shells only, N_dn = N_up or 0
+bb432ce7 derive.py bcc 27 0 1 -> exit 1: closed shells only, N_dn = N_up or 0
+bb432ce7 derive.py bcc 27 0 3 -> exit 1: closed shells only, N_dn = N_up or 0
+bb432ce7 derive.py bcc 27 0 10 -> exit 1: closed shells only, N_dn = N_up or 0
+c4527716 derive.py bcc 27 0 0.2 -> exit 1: closed shells only, N_dn = N_up or 0
+c4527716 derive.py bcc 27 0 0.5 -> exit 1: closed shells only, N_dn = N_up or 0
+c4527716 derive.py bcc 27 0 1 -> exit 1: closed shells only, N_dn = N_up or 0
+c4527716 derive.py bcc 27 0 3 -> exit 1: closed shells only, N_dn = N_up or 0
+c4527716 derive.py bcc 27 0 10 -> exit 1: closed shells only, N_dn = N_up or 0
+bb432ce7 engine energy bcc 27 0 1 ... -> open shell
+bb432ce7 engine energy sc 27 0 1 ... -> /tmp/sc27.txt E 1.0515823 +- 0.0013644 var/N 0.00480 spread 0.048
+bcc: wave 27 |n|^2 = 6, wave 28 |n|^2 = 6 -> open
+sc:  wave 27 |n|^2 = 3, wave 28 |n|^2 = 4 -> closed
