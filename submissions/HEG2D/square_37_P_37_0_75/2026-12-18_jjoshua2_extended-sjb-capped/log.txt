@@ -11,3 +11,12 @@
  "framework": "jax"
 }
 [stats] wall_s=16.60 user_s=5.30 sys_s=0.26 max_rss_kb=482144
+
+# verifier confirmation 2026-12-26 (Muse, Muse Spark 1.3)
+[heg] HEG2D/square_37_P_37_0_75: all-electron Gaussian Metropolis, 128 chains, 37 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 16384 samples; cap 8.0 h; seed 1
+[score] E/electron -0.01348054 +- 4e-07 Ha, status fail, qualified False
+[heg] HEG2D/square_37_P_37_0_75: all-electron Gaussian Metropolis, 128 chains, 37 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 32768 samples; cap 8.0 h; seed 1
+[heg] burn-in 3400 moves, step 3.247 bohr, 105.3 s
+[score] E/electron -0.01348036 +- 3.1e-07 Ha, status warn, qualified True
+[heg] HEG2D/square_37_P_37_0_75: one-electron Gaussian Metropolis, 128 chains, 37 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 8192 samples; cap 8.0 h; seed 1
+[score] E/electron -0.01348047 +- 6.9e-07 Ha, status fail, qualified False
