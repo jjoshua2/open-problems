@@ -1,0 +1,22 @@
+function independent(L,nodes,alloc,trial){
+const n=L*L,F=(L-1)**2,idx=(x,y)=>x*L+y,assert=(x,m)=>{if(!x)throw Error(m)},adj=Array.from({length:n},()=>new Map()),byB=Array.from({length:n},()=>[]);
+for(let x=0;x<L;x++)for(let y=0;y<L;y++){let i=idx(x,y);byB[i].push([i,0n]);if(x)byB[idx(x-1,y)].push([i,0n]);if(y){let w=0n;for(let t=1;t<=x;t++)w^=1n<<BigInt((t-1)*(L-1)+y-1);byB[idx(x,y-1)].push([i,w])}}
+let edges=byB.reduce((s,x)=>s+x.length,0);assert(edges-2*n+1===F,'Euler');for(let x=1;x<L;x++)for(let y=0;y<L-1;y++){let w=0n;for(let t=1;t<=x;t++)w^=1n<<BigInt((t-1)*(L-1)+y);for(let t=1;t<x;t++)w^=1n<<BigInt((t-1)*(L-1)+y);assert(w===1n<<BigInt((x-1)*(L-1)+y),'face')}
+for(let es of byB)for(let [i,a]of es)for(let[j,b]of es){let key=j+','+(a^b);adj[i].set(key,(adj[i].get(key)||0)+1)}
+const A=adj.map(m=>[...m].map(([k,c])=>{let [j,w]=k.split(',');return[+j,BigInt(w),c]}));
+const Q=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let x=a<0n?-a:a,y=b;while(y){let t=x%y;x=y;y=t}return[a/x,b/x]},add=(a,b)=>Q(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),neg=a=>Q(-a[0],a[1]),sub=(a,b)=>add(a,neg(b)),mul=(a,b)=>Q(a[0]*b[0],a[1]*b[1]),div=(a,b)=>Q(a[0]*b[1],a[1]*b[0]),z=Q(0),o=Q(1),scale=10n**15n,ce=x=>x[0]>=0n?(x[0]*scale+x[1]-1n)/x[1]:x[0]*scale/x[1],pa=(a,b)=>Array.from({length:Math.max(a.length,b.length)},(_,i)=>add(a[i]||z,b[i]||z)),pm=(a,b)=>{let r=Array(a.length+b.length-1).fill(z);for(let i=0;i<a.length;i++)for(let j=0;j<b.length;j++)r[i+j]=add(r[i+j],mul(a[i],b[j]));return r};
+function hermite(ns){let ss=ns.map(x=>Q(x,10000)),xs=ss.map(x=>mul(x,x)),p=Array(10).fill(z);for(let i=0;i<xs.length;i++){let l=[o],d=z;for(let j=0;j<xs.length;j++)if(i!==j){let inv=div(o,sub(xs[i],xs[j]));l=pm(l,[mul(neg(xs[j]),inv),inv]);d=add(d,inv)}let slope=sub(div(o,mul(Q(2),ss[i])),mul(Q(2),mul(d,ss[i]))),linear=[sub(ss[i],mul(slope,xs[i])),slope];p=pa(p,pm(pm(l,l),linear))}return p.map(ce)}
+let pc=new Map(),poly=new Map(),unif=new Map(),union=Array.from({length:10},()=>new Set()),coeffChecks=0;
+const uc=hermite([6507,13044,20294,25892,29204]);
+for(let rt=0;rt<n;rt++){let nr=nodes[rt],key=nr.nodes.join(',');if(!pc.has(key))pc.set(key,hermite(nr.nodes));let co=pc.get(key);assert(co.every((x,i)=>String(x)===nr.rounded[i]),'coeff');coeffChecks+=co.length;
+let v=new Map([[rt,new Map([[0n,1]])]]),layers=[v];for(let k=1;k<=5;k++){let w=new Map;for(let [i,m]of v)for(let[j,a,c]of A[i]){if(!w.has(j))w.set(j,new Map);let t=w.get(j);for(let[f,b]of m)t.set(f^a,(t.get(f^a)||0)+b*c)}layers.push(w);v=w}
+for(let k=0;k<=9;k++){let a=layers[k>>1],b=layers[(k+1)>>1],p=new Map();for(let [i,m]of a){let t=b.get(i);if(t)for(let[f,c]of m)for(let[g,d]of t)p.set(f^g,(p.get(f^g)||0)+c*d)}
+for(let [w,c]of p){assert(Number.isSafeInteger(c),'integer');union[k].add(w);poly.set(w,(poly.get(w)||0n)+co[k]*BigInt(c));unif.set(w,(unif.get(w)||0n)+uc[k]*BigInt(c))}}
+}
+const mask=[...poly.keys()].sort((a,b)=>a<b?-1:a>b?1:0),use=new Map(),rep=new Map(),res=new Map(poly);
+for(let [s,a,b,q]of alloc){let S=mask[s],A=mask[a],B=mask[b],v=BigInt(q);assert(S&&A&&B&&A!==B&&(A^B)===S&&v>0n&&poly.get(A)>0n&&poly.get(B)>0n&&poly.get(S)<0n,'alloc');use.set(A,(use.get(A)||0n)+v);use.set(B,(use.get(B)||0n)+v);rep.set(S,(rep.get(S)||0n)+v)}
+for(let [a,v]of use){assert(v<=poly.get(a),'overspend');res.set(a,poly.get(a)-v)}for(let [a,v]of rep){assert(v<=-poly.get(a),'overpaid');res.set(a,poly.get(a)+v)}
+let d=Array(F).fill(0n),plus=[...poly.values()].reduce((s,x)=>s+x,0n);for(let [w,c]of res)if(w&&((w&(w-1n))===0n||c<0n)){for(let j=0;j<F;j++)if((w>>BigInt(j))&1n)d[j]+=2n*c}
+assert(d.every(x=>x>0n),'positive');let sorted=d.slice().sort((a,b)=>a<b?-1:a>b?1:0),prefix=[0n];for(let x of sorted)prefix.push(prefix.at(-1)+x);let [U,D]=trial.split('/').map(BigInt),cap=prefix.findIndex(x=>(plus-x)*D<-U*scale)-1;assert(cap>=0&&cap<F,'cap');let g=-U*scale-(plus-prefix[cap+1])*D;return{L,edges,faces:F,coeffChecks,momentCounts:union.map(x=>x.size),plus:String(plus),delta:d.map(String),prefix:prefix.map(String),cap,gap:{num:String(g),den:String(scale*D),rawFloor12:String(g*10n**12n/(scale*D))},reserveUsed:use.size,demandsPaid:rep.size,allocations:alloc.length,poly:[...poly].map(([w,v])=>[String(w),String(v)]),uniform:[...unif].map(([w,v])=>[String(w),String(v)])}}
+
+if(typeof require!=='undefined'&&require.main===module){const fs=require('fs'),x=JSON.parse(fs.readFileSync(process.argv[2],'utf8'));console.log(JSON.stringify(independent(x.L,x.nodes,x.alloc,x.trial),null,2))}

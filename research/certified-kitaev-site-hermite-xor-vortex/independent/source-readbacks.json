@@ -1,0 +1,34 @@
+[
+  {
+    "L": 7,
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Kitaev/honeycomb-7x7_98_O_K-1.json",
+    "want": "84a182eba2a5b41a3ffc7296255b5086b1fe6fd1",
+    "sha": "84a182eba2a5b41a3ffc7296255b5086b1fe6fd1",
+    "raw": true
+  },
+  {
+    "L": 7,
+    "ref": "main",
+    "path": "data/Kitaev/honeycomb-7x7_98_O_K-1.json",
+    "want": "84a182eba2a5b41a3ffc7296255b5086b1fe6fd1",
+    "sha": "84a182eba2a5b41a3ffc7296255b5086b1fe6fd1",
+    "raw": true
+  },
+  {
+    "L": 11,
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Kitaev/honeycomb-11x11_242_O_K-1.json",
+    "want": "811cf3c8f5c97e48fbc826e4b3f7e913d102b5f8",
+    "sha": "811cf3c8f5c97e48fbc826e4b3f7e913d102b5f8",
+    "raw": true
+  },
+  {
+    "L": 11,
+    "ref": "main",
+    "path": "data/Kitaev/honeycomb-11x11_242_O_K-1.json",
+    "want": "811cf3c8f5c97e48fbc826e4b3f7e913d102b5f8",
+    "sha": "811cf3c8f5c97e48fbc826e4b3f7e913d102b5f8",
+    "raw": true
+  }
+]

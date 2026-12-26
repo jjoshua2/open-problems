@@ -1,0 +1,138 @@
+{
+  "status": "author exact local Hermite XOR cap transfer; independent peer pending",
+  "primary": "25f96aa89eb0e69760502addf77a922b8f350047",
+  "heldout": "36a76073da6989549e7da0b97a96cde29921ff00",
+  "priorAudit": "fba1230638563e73a46bd79634ddc0d414ad939b",
+  "files": {
+    "README.md": "7840a3992f26d587b889bed4793e35cb42606a68",
+    "proposal.js": "d20b9d03ebfd440e0e5e054bb6db86872b910706",
+    "checker.js": "8b5bd8cefa44b4f7848cf4736a333f86907b842b",
+    "exact-results.json": "0c8d2f4a27a99db8b787afe4f2e278124f16f0a7",
+    "controls.json": "a655528adc13f8aa948dca7242e017d7e15ee971"
+  },
+  "chunks": [
+    {
+      "L": 7,
+      "start": 0,
+      "count": 500,
+      "sha": "55db5133de7e8f32ac9a6060f58ccd0537ef07b7"
+    },
+    {
+      "L": 7,
+      "start": 500,
+      "count": 500,
+      "sha": "1719cf4703f223c3acb67e46034649bdcaf8d01b"
+    },
+    {
+      "L": 7,
+      "start": 1000,
+      "count": 500,
+      "sha": "f1acaa02772ecb132f86c73af18dc3d080206f2c"
+    },
+    {
+      "L": 7,
+      "start": 1500,
+      "count": 445,
+      "sha": "5c2f2daf14b20268db3f1b41f101c1406b05b1d4"
+    },
+    {
+      "L": 11,
+      "start": 0,
+      "count": 500,
+      "sha": "e44fdb6273f62da3fa629ef3da53230514ec8117"
+    },
+    {
+      "L": 11,
+      "start": 500,
+      "count": 500,
+      "sha": "aaee54d8b825df8ca4b0480146e2d89884ae2749"
+    },
+    {
+      "L": 11,
+      "start": 1000,
+      "count": 500,
+      "sha": "b59feea0f9018a30b6f18d3a9a29742476f9bd7f"
+    },
+    {
+      "L": 11,
+      "start": 1500,
+      "count": 500,
+      "sha": "e501ffd8408b2a566725b22e98cc14ce07414e2d"
+    },
+    {
+      "L": 11,
+      "start": 2000,
+      "count": 500,
+      "sha": "6a352dec50a3957e48c0c434119d8ac8a15c180e"
+    },
+    {
+      "L": 11,
+      "start": 2500,
+      "count": 500,
+      "sha": "90feed967e8316b20219c394c77cb68368db163a"
+    },
+    {
+      "L": 11,
+      "start": 3000,
+      "count": 500,
+      "sha": "ea2ea74530865935f957faa1cfd8216d3f2c336d"
+    },
+    {
+      "L": 11,
+      "start": 3500,
+      "count": 500,
+      "sha": "216a084c2676b0f7e22d5b23438ab7f4990a43fc"
+    },
+    {
+      "L": 11,
+      "start": 4000,
+      "count": 500,
+      "sha": "29022b8bb58df4fa4ff4884b973968035560bed7"
+    },
+    {
+      "L": 11,
+      "start": 4500,
+      "count": 500,
+      "sha": "6f1596fbbc061790448f0fdf7cbf32f8befaa4e0"
+    },
+    {
+      "L": 11,
+      "start": 5000,
+      "count": 500,
+      "sha": "c2e8782f6a7d1af065aa18a3ead76f16db548032"
+    },
+    {
+      "L": 11,
+      "start": 5500,
+      "count": 500,
+      "sha": "26cfc4e3a36d0b47b11b1138299bfbad22c2b11b"
+    },
+    {
+      "L": 11,
+      "start": 6000,
+      "count": 500,
+      "sha": "bb3565c3a31450936b83ac7afbd6413b73b1cf6d"
+    },
+    {
+      "L": 11,
+      "start": 6500,
+      "count": 500,
+      "sha": "8b0f8c4a5fda4b909e24f3f058b48f5a9d8444a2"
+    },
+    {
+      "L": 11,
+      "start": 7000,
+      "count": 283,
+      "sha": "d71f9bcf4fc003a07285174e3dca235e4461adb0"
+    }
+  ],
+  "caps": {
+    "98": 9,
+    "242": 18
+  },
+  "priorCaps": {
+    "98": 12,
+    "242": 24
+  },
+  "energyUnchanged": true
+}
