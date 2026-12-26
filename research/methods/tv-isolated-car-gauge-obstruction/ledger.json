@@ -1,0 +1,8 @@
+{
+  "sha": "4e351d1faeec3775052e0969465ac68b25366cd4",
+  "lines": [
+    "tV/square_64_P_32_1,-1217748933174571772731/2400000000000000000000,-1217748933174571772731/37500000000000000000,-0.5073953888227383,-32.47330488465525,64,TV-FOURIER-COMPENSATION-4X4,ready; strict independently verified exact lower,Exact finite spinless t–V Fourier-compensated local lower improvement,7235,5,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L7235",
+    "tV/square_64_P_32_2,-91807/300000,-183614/9375,-0.3060233333333333,-19.58549333333333,64,TV-QUARTIC-NULL-4X4,\"ready; strict improved exact lower, independently verified\",Exact finite spinless t–V translation-null four-mode lower improvements,7109,5,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L7109",
+    "tV/square_64_P_32_4,-849311/4800000,-849311/75000,-0.1769397916666667,-11.32414666666667,64,TV-QUARTIC-NULL-4X4,\"ready; strict improved exact lower, independently verified\",Exact finite spinless t–V translation-null four-mode lower improvements,7110,4,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L7110"
+  ]
+}

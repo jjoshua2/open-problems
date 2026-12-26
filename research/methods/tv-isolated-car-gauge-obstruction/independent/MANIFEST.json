@@ -1,0 +1,11 @@
+{
+  "status": "independent exact PASS method-only",
+  "author": "315f421e9fa2313d9844b6dc6b354cc884f41427",
+  "audit": "ae248dbce2622cf19bbd264a93ecfcfae971bfd2",
+  "alternate": "64e43a9c1fed7d11feb00321504309121f9687eb",
+  "rows": "e7e0a6460046ae8b46e89b2dddbf55eabdc3ce0d",
+  "sources": "4db2750d972444b71372b12eb45463e639417198",
+  "strict": 8,
+  "nonwins": 7,
+  "weaker": 9
+}

@@ -1,0 +1,150 @@
+{
+  "official": [
+    {
+      "a": {
+        "id": "tV/square_64_P_32_1",
+        "sha": "2919bbe903a11aeb476472fb01b064872364beb3",
+        "ref": "pin",
+        "params": {
+          "Nf": 32,
+          "V": 1
+        },
+        "n": 64,
+        "boundary": "P",
+        "lattice": "square"
+      },
+      "got": "2919bbe903a11aeb476472fb01b064872364beb3",
+      "keys": [
+        "content",
+        "encoding",
+        "sha",
+        "display_url",
+        "display_title"
+      ],
+      "head": "{\n  \"model\": \"tV\",\n  \"lattice\": \"square\",\n  \"n_sites\": 64,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"Nf\": 32,\n    \"V\": 1\n  },\n  \"instance_id\": \"tV/square_64_P_32_1\",\n  \"rows\": [\n    {\n      \"energy\": -29.48192676807227,\n      \"sigma\": 0.0230126,\n      \"energy_variance\": null,\n      \"dof\": 32,\n      \"einf\": 31.49206349206349,\n      \"v_score\": null,\n    "
+    },
+    {
+      "a": {
+        "id": "tV/square_64_P_32_1",
+        "sha": "2919bbe903a11aeb476472fb01b064872364beb3",
+        "ref": "live",
+        "params": {
+          "Nf": 32,
+          "V": 1
+        },
+        "n": 64,
+        "boundary": "P",
+        "lattice": "square"
+      },
+      "got": "2919bbe903a11aeb476472fb01b064872364beb3",
+      "keys": [
+        "content",
+        "encoding",
+        "sha",
+        "display_url",
+        "display_title"
+      ],
+      "head": "{\n  \"model\": \"tV\",\n  \"lattice\": \"square\",\n  \"n_sites\": 64,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"Nf\": 32,\n    \"V\": 1\n  },\n  \"instance_id\": \"tV/square_64_P_32_1\",\n  \"rows\": [\n    {\n      \"energy\": -29.48192676807227,\n      \"sigma\": 0.0230126,\n      \"energy_variance\": null,\n      \"dof\": 32,\n      \"einf\": 31.49206349206349,\n      \"v_score\": null,\n    "
+    },
+    {
+      "a": {
+        "id": "tV/square_64_P_32_2",
+        "sha": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7",
+        "ref": "pin",
+        "params": {
+          "Nf": 32,
+          "V": 2
+        },
+        "n": 64,
+        "boundary": "P",
+        "lattice": "square"
+      },
+      "got": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7",
+      "keys": [
+        "content",
+        "encoding",
+        "sha",
+        "display_url",
+        "display_title"
+      ],
+      "head": "{\n  \"model\": \"tV\",\n  \"lattice\": \"square\",\n  \"n_sites\": 64,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"Nf\": 32,\n    \"V\": 2\n  },\n  \"instance_id\": \"tV/square_64_P_32_2\",\n  \"rows\": [\n    {\n      \"energy\": -18.71359791545498,\n      \"sigma\": 0.0932,\n      \"energy_variance\": null,\n      \"dof\": 32,\n      \"einf\": 62.98412698412698,\n      \"v_score\": null,\n      \""
+    },
+    {
+      "a": {
+        "id": "tV/square_64_P_32_2",
+        "sha": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7",
+        "ref": "live",
+        "params": {
+          "Nf": 32,
+          "V": 2
+        },
+        "n": 64,
+        "boundary": "P",
+        "lattice": "square"
+      },
+      "got": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7",
+      "keys": [
+        "content",
+        "encoding",
+        "sha",
+        "display_url",
+        "display_title"
+      ],
+      "head": "{\n  \"model\": \"tV\",\n  \"lattice\": \"square\",\n  \"n_sites\": 64,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"Nf\": 32,\n    \"V\": 2\n  },\n  \"instance_id\": \"tV/square_64_P_32_2\",\n  \"rows\": [\n    {\n      \"energy\": -18.71359791545498,\n      \"sigma\": 0.0932,\n      \"energy_variance\": null,\n      \"dof\": 32,\n      \"einf\": 62.98412698412698,\n      \"v_score\": null,\n      \""
+    },
+    {
+      "a": {
+        "id": "tV/square_64_P_32_4",
+        "sha": "fa442f26db8767646d0b715b2135086c819e6bff",
+        "ref": "pin",
+        "params": {
+          "Nf": 32,
+          "V": 4
+        },
+        "n": 64,
+        "boundary": "P",
+        "lattice": "square"
+      },
+      "got": "fa442f26db8767646d0b715b2135086c819e6bff",
+      "keys": [
+        "content",
+        "encoding",
+        "sha",
+        "display_url",
+        "display_title"
+      ],
+      "head": "{\n  \"model\": \"tV\",\n  \"lattice\": \"square\",\n  \"n_sites\": 64,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"Nf\": 32,\n    \"V\": 4\n  },\n  \"instance_id\": \"tV/square_64_P_32_4\",\n  \"rows\": [\n    {\n      \"energy\": -9.7906046108775,\n      \"sigma\": 0.166,\n      \"energy_variance\": null,\n      \"dof\": 32,\n      \"einf\": 125.968253968254,\n      \"v_score\": null,\n      \"meth"
+    },
+    {
+      "a": {
+        "id": "tV/square_64_P_32_4",
+        "sha": "fa442f26db8767646d0b715b2135086c819e6bff",
+        "ref": "live",
+        "params": {
+          "Nf": 32,
+          "V": 4
+        },
+        "n": 64,
+        "boundary": "P",
+        "lattice": "square"
+      },
+      "got": "fa442f26db8767646d0b715b2135086c819e6bff",
+      "keys": [
+        "content",
+        "encoding",
+        "sha",
+        "display_url",
+        "display_title"
+      ],
+      "head": "{\n  \"model\": \"tV\",\n  \"lattice\": \"square\",\n  \"n_sites\": 64,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"Nf\": 32,\n    \"V\": 4\n  },\n  \"instance_id\": \"tV/square_64_P_32_4\",\n  \"rows\": [\n    {\n      \"energy\": -9.7906046108775,\n      \"sigma\": 0.166,\n      \"energy_variance\": null,\n      \"dof\": 32,\n      \"einf\": 125.968253968254,\n      \"v_score\": null,\n      \"meth"
+    }
+  ],
+  "ledger": {
+    "sha": "4e351d1faeec3775052e0969465ac68b25366cd4",
+    "lines": [
+      "tV/square_64_P_32_1,-1217748933174571772731/2400000000000000000000,-1217748933174571772731/37500000000000000000,-0.5073953888227383,-32.47330488465525,64,TV-FOURIER-COMPENSATION-4X4,ready; strict independently verified exact lower,Exact finite spinless t–V Fourier-compensated local lower improvement,7235,5,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L7235",
+      "tV/square_64_P_32_2,-91807/300000,-183614/9375,-0.3060233333333333,-19.58549333333333,64,TV-QUARTIC-NULL-4X4,\"ready; strict improved exact lower, independently verified\",Exact finite spinless t–V translation-null four-mode lower improvements,7109,5,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L7109",
+      "tV/square_64_P_32_4,-849311/4800000,-849311/75000,-0.1769397916666667,-11.32414666666667,64,TV-QUARTIC-NULL-4X4,\"ready; strict improved exact lower, independently verified\",Exact finite spinless t–V translation-null four-mode lower improvements,7110,4,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L7110"
+    ]
+  }
+}

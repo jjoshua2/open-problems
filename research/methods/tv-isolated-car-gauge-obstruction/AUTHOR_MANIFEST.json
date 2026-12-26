@@ -1,0 +1,19 @@
+{
+  "status": "author exact hosted candidate pending peer",
+  "files": {
+    "README.md": "d7208f2053ad5f0e280cf9f4aa45abbdfcbf044a",
+    "verify.js": "c4a7247084f34c24ce2e46ec74a74bc6f8494911",
+    "propose.js": "7f90d03a15bd4a88c60de57d4c3991ce413470ec",
+    "open-vectors.json": "8ef216c2a01b552763a608d8c14d9e6f5293725f",
+    "fictitious-vectors.json": "5e4cdddc0e4c96fa41f42cb5b5f1847393ee316f",
+    "rows.json": "74e5fd5e94a7af9abe33248938de182ac09f6c61",
+    "ledger.json": "789b0b2b046244fd64eacd768df469ecd71da926",
+    "source-readbacks.json": "1ba41737f31590420f7f0e3e977001470838879d"
+  },
+  "counts": {
+    "openPH": 9,
+    "gaugeStrict": 8,
+    "gaugeNonwins": 7
+  },
+  "dependency": "a6edb3c871626ae23bac3852eda7caabaa7694b3"
+}
