@@ -1,0 +1,7 @@
+dimensions and alternate directed ln all3 exact
+exact 240 rows, all rational fields Counter({True: 158, False: 82}) ground nonpositive 4
+nonpositive gap rejects 0
+nonpositive gap rejects -1/5
+nonpositive gap rejects -100
+all-real polynomial checks actual30 + synthetic 58 including zero/equality
+nonconcave c(E) Jensen counterexample exact PASS

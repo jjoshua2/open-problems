@@ -1,0 +1,182 @@
+[
+  {
+    "id": "square_64_P_32_2",
+    "sha": "2ad7e12065d22726406f60c03421f5bb001bdfa7",
+    "live": "2ad7e12065d22726406f60c03421f5bb001bdfa7",
+    "pin": "2ad7e12065d22726406f60c03421f5bb001bdfa7",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 32,
+      "U": 2
+    }
+  },
+  {
+    "id": "square_64_P_32_4",
+    "sha": "ba732030c11466e4fdac93b7e656d7187cdde228",
+    "live": "ba732030c11466e4fdac93b7e656d7187cdde228",
+    "pin": "ba732030c11466e4fdac93b7e656d7187cdde228",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 32,
+      "U": 4
+    }
+  },
+  {
+    "id": "square_64_P_32_6",
+    "sha": "aeb7435c369deeaeb013d1c3b23d14f4bc40de6d",
+    "live": "aeb7435c369deeaeb013d1c3b23d14f4bc40de6d",
+    "pin": "aeb7435c369deeaeb013d1c3b23d14f4bc40de6d",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 32,
+      "U": 6
+    }
+  },
+  {
+    "id": "square_64_P_32_8",
+    "sha": "425c403f9a7c1cfe184165b65de4efe920916ccd",
+    "live": "425c403f9a7c1cfe184165b65de4efe920916ccd",
+    "pin": "425c403f9a7c1cfe184165b65de4efe920916ccd",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 32,
+      "U": 8
+    }
+  },
+  {
+    "id": "square_64_P_32_-4",
+    "sha": "f06b920af7fd6f99087502700dbfcbd097a8046a",
+    "live": "f06b920af7fd6f99087502700dbfcbd097a8046a",
+    "pin": "f06b920af7fd6f99087502700dbfcbd097a8046a",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 32,
+      "U": -4
+    }
+  },
+  {
+    "id": "square_64_P_32_-8",
+    "sha": "6373f60247ba9d89e2102ab52d508764a6a68042",
+    "live": "6373f60247ba9d89e2102ab52d508764a6a68042",
+    "pin": "6373f60247ba9d89e2102ab52d508764a6a68042",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 32,
+      "U": -8
+    }
+  },
+  {
+    "id": "square_64_P_28_4",
+    "sha": "3082e006da1ffc27d050700f1a90b8b963d58e73",
+    "live": "3082e006da1ffc27d050700f1a90b8b963d58e73",
+    "pin": "3082e006da1ffc27d050700f1a90b8b963d58e73",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 28,
+      "U": 4
+    }
+  },
+  {
+    "id": "square_64_P_28_8",
+    "sha": "d89ea4d6063f459e5d64b66eaa7623a83a7a942a",
+    "live": "d89ea4d6063f459e5d64b66eaa7623a83a7a942a",
+    "pin": "d89ea4d6063f459e5d64b66eaa7623a83a7a942a",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 28,
+      "U": 8
+    }
+  },
+  {
+    "id": "square_64_P_28_-2",
+    "sha": "9a65c082bae301980ddea3d82f3dd2dd13145433",
+    "live": "9a65c082bae301980ddea3d82f3dd2dd13145433",
+    "pin": "9a65c082bae301980ddea3d82f3dd2dd13145433",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 28,
+      "U": -2
+    }
+  },
+  {
+    "id": "square_64_P_28_-4",
+    "sha": "55324539303fad6558a3a29b5b66f5a07d8ea423",
+    "live": "55324539303fad6558a3a29b5b66f5a07d8ea423",
+    "pin": "55324539303fad6558a3a29b5b66f5a07d8ea423",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 28,
+      "U": -4
+    }
+  },
+  {
+    "id": "square_64_P_28_-8",
+    "sha": "d298981440f570fdb7c679d54e5ecb699363a3aa",
+    "live": "d298981440f570fdb7c679d54e5ecb699363a3aa",
+    "pin": "d298981440f570fdb7c679d54e5ecb699363a3aa",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 28,
+      "U": -8
+    }
+  },
+  {
+    "id": "square_64_P_25_4",
+    "sha": "cf90b81b8b723d9339592424d06d1fe2b934b3b1",
+    "live": "cf90b81b8b723d9339592424d06d1fe2b934b3b1",
+    "pin": "cf90b81b8b723d9339592424d06d1fe2b934b3b1",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 25,
+      "U": 4
+    }
+  },
+  {
+    "id": "square_64_P_25_8",
+    "sha": "a543f5cc34e59af418706b5d1d0db68876834000",
+    "live": "a543f5cc34e59af418706b5d1d0db68876834000",
+    "pin": "a543f5cc34e59af418706b5d1d0db68876834000",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 25,
+      "U": 8
+    }
+  },
+  {
+    "id": "square_64_P_25_-4",
+    "sha": "481695d54cfb5c3c52ad4a5c9d0770d15c993fe0",
+    "live": "481695d54cfb5c3c52ad4a5c9d0770d15c993fe0",
+    "pin": "481695d54cfb5c3c52ad4a5c9d0770d15c993fe0",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 25,
+      "U": -4
+    }
+  },
+  {
+    "id": "square_64_P_25_-8",
+    "sha": "fa9a5a4b1e846a9d66954109083d3e4a4bdb54b6",
+    "live": "fa9a5a4b1e846a9d66954109083d3e4a4bdb54b6",
+    "pin": "fa9a5a4b1e846a9d66954109083d3e4a4bdb54b6",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 25,
+      "U": -8
+    }
+  }
+]
