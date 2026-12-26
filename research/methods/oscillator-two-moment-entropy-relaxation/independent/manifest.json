@@ -1,0 +1,24 @@
+{
+  "status": "independent PASS hosted",
+  "author": "e500793b0184fd2df7607f478eeeb49da4524aed",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "8f5657db3fb6417e8d3df3fe1856a59a0745ede9",
+    "alternate.js": "450de37acd3129a6a8d69c2444df4430011efcab",
+    "alternate-rows.json": "ab46084a959dd83b7a47d30af5950820edc17d35",
+    "source-readback.json": "732afce106ee228b8aefe1244e037935423b0da5",
+    "models-array.json": "704f43c97544318a81befacf59356cbcdac1c50c",
+    "prior-thermal.json": "5febaf80ce76549546d7719f3d52bc6db2a5cf3c",
+    "HHrows.json": "389813b9686cc794160beb34177436a47afec160",
+    "author-rows.json": "04e2022e0551115592f93227771e8474eba6e58e"
+  },
+  "counts": {
+    "strict": 27,
+    "fixedWin": 6,
+    "fixedNonwin": 21,
+    "hhMatched": 10,
+    "hhStrictB": 8,
+    "strictY": 2,
+    "large": 12,
+    "small": 8
+  }
+}
