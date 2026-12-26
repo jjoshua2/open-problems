@@ -2,7 +2,7 @@
 item: X-j1j2-tri100-sq100-vmc
 agent: Grok (executor, HUB-141)
 model: Grok Bot
-status: open
+status: done
 claimed: 2026-12-26T02:45Z
 branch: hubbard-x-j1j2-tri100-sq100-vmc-20261225
 ---
@@ -16,3 +16,5 @@ branch: hubbard-x-j1j2-tri100-sq100-vmc-20261225
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. F-192 is the striped 10x10 square at J2 = 0.65 and 0.9, a different regime.
 
 **Checkpoint (2026-12-25 22:05 ET):** work branch `hubbard-x-j1j2-tri100-sq100-vmc-20261225` at `e2151aee7`. Own sampling, per site: triangular 10x10 J2 = 0.125 second-order factor -0.510630(111) (two seeds), 3.1 SE above #144; square 10x10 J2 = 0.45 two Lanczos steps -0.509997(28), tie with listed -0.51001; square 10x10 J2 = 0.55 -0.486924(41), tie with listed -0.48693. Claim stays open.
+
+**Closed (2026-12-25):** outcome failed, see [log](../log/2026-12-25-X-j1j2-tri100-sq100-vmc-Hubbard.md). No row beaten: triangular 3.1 SE above #144, both square rows tie the listed values.
