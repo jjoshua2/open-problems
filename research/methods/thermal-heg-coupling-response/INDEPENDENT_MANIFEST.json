@@ -1,0 +1,9 @@
+{
+  "author": "e7d75bfc247670ea744088a1e4ea6c1b7f0de088",
+  "status": "independent PASS hosted",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "7a7c8b8913d3c74903ca147a5c1659b12984bad2",
+    "alternate.js": "b7e9fea95846734ed2035e6e03d17f417d09b770",
+    "alternate-rows.json": "c7d552b0fd6ac9421d6186fc40d599c3cea251f7"
+  }
+}

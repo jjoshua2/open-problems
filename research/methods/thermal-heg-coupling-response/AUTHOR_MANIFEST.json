@@ -1,0 +1,16 @@
+{
+  "status": "author pending independent peer",
+  "scope": "balanced canonical thermal TDL HEG reference coupling response, off-leaderboard",
+  "files": {
+    "README.md": "c0484d4c4614530f4607a50a6ad7e4cd71f339a4",
+    "verify.js": "96094307a14ccc13426c48df618aa4a231084dc2",
+    "rows.json": "97fec960b880af6b44f63c7c1d846a64dfdc1071"
+  },
+  "dependencies": {
+    "thermal_pressure": "d2e593b3f7d4a4d97a5591ad69ecc7991bf5a956",
+    "heldout": "4815ad953bf2bd0867448a715349956c29aeaf11",
+    "heldout_peer": "51258979a11d4ae88c31223f6bd136ae0d7424ea",
+    "response": "0e52a0a6d59d82a38fac3037c303022b25652dd1",
+    "response_peer": "341e3f2139853c8af1a3c660fd221ce39a97bd0a"
+  }
+}
