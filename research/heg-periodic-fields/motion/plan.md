@@ -1,0 +1,5 @@
+# X-heg-cross-motion preregistration, 2026-12-26
+
+Direct sampling of guide31 Cross at polarized triangular 128/31. Equal twists 10 and 11. Parent 988dbc1d6. Research cell, no QMBL checkpoint. Primary six independent batches X0–X5, 12 chains × 8192 draws per state and twist. X0–2 and X3–5 form disjoint halves. X2 and X5 use crowded-start Langevin, others jittered HMC. For the crystal use conventional projection as primary given prior weight efficiency at 128/31. Also run paired bounded shifts. Equal weights over batches, chain jackknife, blocks to at least 1024, charge motion, time and start splits. Require both half signs and both pooled twist signs to agree, primary and bounded gaps over three chain and block errors with satisfactory diagnostics to resolve a preference. Check fluid kinetic balance with independent gradient-weighted sampling. No thermodynamic inference from this alone.
+
+Test separate amplitude and spatial motion updates with fresh tests, signed two-sided comparisons where needed and transfer as time permits. X0–2 may train updates, keep X3–5 outside that solve. Earlier training unequal. Record negative results. No PRs.
