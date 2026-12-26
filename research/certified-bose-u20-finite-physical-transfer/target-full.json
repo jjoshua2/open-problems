@@ -1,0 +1,889 @@
+[
+  {
+    "id": "BoseHubbard/square_100_P_b100_U20",
+    "generic": false,
+    "N": 100,
+    "U": 20,
+    "T": "1/20",
+    "aux_U": "-154145403193/500000000000",
+    "d_upper": "43528170761/500000000000",
+    "entropy_baseline_d_upper": "188051197181/1000000000000",
+    "atomic_entropy_or_secant_choice": {
+      "secant": "BoseHubbard/square_100_P_b100_U16"
+    },
+    "secant": {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "L": "-303589/500000",
+      "F_lower": "-82064521559/125000000000",
+      "ref": {
+        "r": "3",
+        "s": "1/8"
+      }
+    },
+    "secant_baseline": "5753155369/62500000000",
+    "secant_upper": "43528170761/500000000000",
+    "number_variance_upper": "43528170761/250000000000",
+    "p_single_lower": "206471829239/250000000000",
+    "positive_coherent_mixture_trace_distance_lower": "57250984473/125000000000",
+    "bounded_nonclassical_witness": true,
+    "subPoisson": true,
+    "baseline_subPoisson": true,
+    "k_atomic_lower": "4366760549/1000000000000",
+    "k_thermal_energy_lower": "27194862717/100000000000",
+    "k_lower": "27194862717/100000000000",
+    "p0_lower": "550073632968841/1000000000000000000",
+    "pHigh_lower": "217919201257/125000000000000000",
+    "mode_fraction_upper": "525025746667/1000000000000",
+    "mode_strict": true,
+    "F_density_lower": "27194862717/50000000000",
+    "F_total_number": "0/1",
+    "M2_upper": "449778170761/1953125000",
+    "density_band": [
+      "390477911223/1000000000000",
+      "423400599271413/250000000000"
+    ],
+    "half_fsum": true,
+    "QFI_local_lower": "64214461/25000000000"
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U20",
+    "generic": false,
+    "N": 100,
+    "U": 20,
+    "T": "1/10",
+    "aux_U": "-154145403193/500000000000",
+    "d_upper": "621193029/6250000000",
+    "entropy_baseline_d_upper": "191516934681/1000000000000",
+    "atomic_entropy_or_secant_choice": {
+      "secant": "BoseHubbard/square_100_P_b100_U16"
+    },
+    "secant": {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "L": "-303589/500000",
+      "F_lower": "-705854344943/1000000000000",
+      "ref": {
+        "r": "3",
+        "s": "1/8"
+      }
+    },
+    "secant_baseline": "27344793351/250000000000",
+    "secant_upper": "621193029/6250000000",
+    "number_variance_upper": "621193029/3125000000",
+    "p_single_lower": "2503806971/3125000000",
+    "positive_coherent_mixture_trace_distance_lower": "108334697387/250000000000",
+    "bounded_nonclassical_witness": true,
+    "subPoisson": true,
+    "baseline_subPoisson": true,
+    "k_atomic_lower": "4366760549/1000000000000",
+    "k_thermal_energy_lower": "233041551819/1000000000000",
+    "k_lower": "233041551819/1000000000000",
+    "p0_lower": "406699334706499/1000000000000000000",
+    "pHigh_lower": "416898022761/500000000000000000",
+    "mode_fraction_upper": "29803342543/50000000000",
+    "mode_strict": true,
+    "F_density_lower": "233041551819/500000000000",
+    "F_total_number": "0/1",
+    "M2_upper": "11398636058/48828125",
+    "density_band": [
+      "293087178797/1000000000000",
+      "2003454445318427/1000000000000"
+    ],
+    "half_fsum": true,
+    "QFI_local_lower": "930187491/500000000000"
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U20",
+    "generic": false,
+    "N": 100,
+    "U": 20,
+    "T": "1/4",
+    "aux_U": "-154145403193/500000000000",
+    "d_upper": "136394513993/1000000000000",
+    "entropy_baseline_d_upper": "201914147181/1000000000000",
+    "atomic_entropy_or_secant_choice": {
+      "secant": "BoseHubbard/square_100_P_b100_U16"
+    },
+    "secant": {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "L": "-303589/500000",
+      "F_lower": "-426934431179/500000000000",
+      "ref": {
+        "r": "3",
+        "s": "1/8"
+      }
+    },
+    "secant_baseline": "2521331811/15625000000",
+    "secant_upper": "136394513993/1000000000000",
+    "number_variance_upper": "136394513993/500000000000",
+    "p_single_lower": "363605486007/500000000000",
+    "positive_coherent_mixture_trace_distance_lower": "179665765421/500000000000",
+    "bounded_nonclassical_witness": true,
+    "subPoisson": true,
+    "baseline_subPoisson": true,
+    "k_atomic_lower": "4366760549/1000000000000",
+    "k_thermal_energy_lower": "100930948951/1000000000000",
+    "k_lower": "100930948951/1000000000000",
+    "p0_lower": "78114952695943/1000000000000000000",
+    "pHigh_lower": "22375143579/1000000000000000000",
+    "mode_fraction_upper": "809140482057/1000000000000",
+    "mode_strict": true,
+    "F_density_lower": "100930948951/500000000000",
+    "F_total_number": "0/1",
+    "M2_upper": "948894513993/3906250000",
+    "density_band": [
+      "215057075469/1000000000000",
+      "4813528419318429/1000000000000"
+    ],
+    "half_fsum": true,
+    "QFI_local_lower": "83837901/250000000000"
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U20",
+    "generic": false,
+    "N": 100,
+    "U": 20,
+    "T": "3/10",
+    "aux_U": "-154145403193/500000000000",
+    "d_upper": "148729057111/1000000000000",
+    "entropy_baseline_d_upper": "205379884681/1000000000000",
+    "atomic_entropy_or_secant_choice": {
+      "secant": "BoseHubbard/square_100_P_b100_U16"
+    },
+    "secant": {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "L": "-303589/500000",
+      "F_lower": "-903207034829/1000000000000",
+      "ref": {
+        "r": "3",
+        "s": "1/8"
+      }
+    },
+    "secant_baseline": "44673480851/250000000000",
+    "secant_upper": "148729057111/1000000000000",
+    "number_variance_upper": "148729057111/500000000000",
+    "p_single_lower": "351270942889/500000000000",
+    "positive_coherent_mixture_trace_distance_lower": "167331222303/500000000000",
+    "bounded_nonclassical_witness": true,
+    "subPoisson": true,
+    "baseline_subPoisson": true,
+    "k_atomic_lower": "4366760549/1000000000000",
+    "k_thermal_energy_lower": "51764289057/1000000000000",
+    "k_lower": "51764289057/1000000000000",
+    "p0_lower": "2073317042343/100000000000000000",
+    "pHigh_lower": "1445226401/1000000000000000000",
+    "mode_fraction_upper": "880155112097/1000000000000",
+    "mode_strict": true,
+    "F_density_lower": "51764289057/500000000000",
+    "F_total_number": "0/1",
+    "M2_upper": "961229057111/3906250000",
+    "density_band": [
+      "40391302199/250000000000",
+      "4753752888394779/500000000000"
+    ],
+    "half_fsum": true,
+    "QFI_local_lower": "87091149/1000000000000"
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U20",
+    "generic": false,
+    "N": 100,
+    "U": 20,
+    "T": "7/20",
+    "aux_U": "-154145403193/500000000000",
+    "d_upper": "161063600229/1000000000000",
+    "entropy_baseline_d_upper": "208845622181/1000000000000",
+    "atomic_entropy_or_secant_choice": {
+      "secant": "BoseHubbard/square_100_P_b100_U16"
+    },
+    "secant": {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "L": "-303589/500000",
+      "F_lower": "-952545207301/1000000000000",
+      "ref": {
+        "r": "3",
+        "s": "1/8"
+      }
+    },
+    "secant_baseline": "24502826363/125000000000",
+    "secant_upper": "161063600229/1000000000000",
+    "number_variance_upper": "161063600229/500000000000",
+    "p_single_lower": "338936399771/500000000000",
+    "positive_coherent_mixture_trace_distance_lower": "30999335837/100000000000",
+    "bounded_nonclassical_witness": true,
+    "subPoisson": true,
+    "baseline_subPoisson": true,
+    "k_atomic_lower": "4366760549/1000000000000",
+    "k_thermal_energy_lower": "32733027/1000000000000",
+    "k_lower": "4366760549/1000000000000",
+    "p0_lower": "74425784777/500000000000000000",
+    "pHigh_lower": "34391/500000000000000000",
+    "mode_fraction_upper": "237791656649/250000000000",
+    "mode_strict": true,
+    "F_density_lower": "4366760549/500000000000",
+    "F_total_number": "0/1",
+    "M2_upper": "973563600229/3906250000",
+    "density_band": [
+      "48706285963/1000000000000",
+      "57074867939735983/500000000000"
+    ],
+    "half_fsum": true,
+    "QFI_local_lower": "612059/1000000000000"
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U20",
+    "generic": false,
+    "N": 100,
+    "U": 20,
+    "T": "1/2",
+    "aux_U": "-154145403193/500000000000",
+    "d_upper": "198067229583/1000000000000",
+    "entropy_baseline_d_upper": "219242834681/1000000000000",
+    "atomic_entropy_or_secant_choice": {
+      "secant": "BoseHubbard/square_100_P_b100_U16"
+    },
+    "secant": {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "L": "-303589/500000",
+      "F_lower": "-220111944943/200000000000",
+      "ref": {
+        "r": "3",
+        "s": "1/8"
+      }
+    },
+    "secant_baseline": "62002168351/250000000000",
+    "secant_upper": "198067229583/1000000000000",
+    "number_variance_upper": "198067229583/500000000000",
+    "p_single_lower": "301932770417/500000000000",
+    "positive_coherent_mixture_trace_distance_lower": "117993049831/500000000000",
+    "bounded_nonclassical_witness": true,
+    "subPoisson": true,
+    "baseline_subPoisson": true,
+    "k_atomic_lower": "4366760549/1000000000000",
+    "k_thermal_energy_lower": "0/1",
+    "k_lower": "4366760549/1000000000000",
+    "p0_lower": "74425784777/500000000000000000",
+    "pHigh_lower": "13983/250000000000000000",
+    "mode_fraction_upper": "1/1",
+    "mode_strict": false,
+    "F_density_lower": "4366760549/500000000000",
+    "F_total_number": "0/1",
+    "M2_upper": "1010567229583/3906250000",
+    "density_band": [
+      "52496262179/1000000000000",
+      "118488388758798417/1000000000000"
+    ],
+    "half_fsum": true,
+    "QFI_local_lower": "294821/500000000000"
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U20",
+    "generic": false,
+    "N": 100,
+    "U": 20,
+    "T": "3/4",
+    "aux_U": "-154145403193/500000000000",
+    "d_upper": "55598933067/250000000000",
+    "entropy_baseline_d_upper": "236571522181/1000000000000",
+    "atomic_entropy_or_secant_choice": {
+      "r": "3",
+      "s": "1/8"
+    },
+    "secant": {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "L": "-303589/500000",
+      "F_lower": "-21050790423/15625000000",
+      "ref": {
+        "r": "3",
+        "s": "1/8"
+      }
+    },
+    "secant_baseline": "41831513863/125000000000",
+    "secant_upper": "64934986293/250000000000",
+    "number_variance_upper": "55598933067/125000000000",
+    "p_single_lower": "69401066933/125000000000",
+    "positive_coherent_mixture_trace_distance_lower": "46832273573/250000000000",
+    "bounded_nonclassical_witness": true,
+    "subPoisson": true,
+    "baseline_subPoisson": true,
+    "k_atomic_lower": "4366760549/1000000000000",
+    "k_thermal_energy_lower": "0/1",
+    "k_lower": "4366760549/1000000000000",
+    "p0_lower": "74425784777/500000000000000000",
+    "pHigh_lower": "49813/1000000000000000000",
+    "mode_fraction_upper": "1/1",
+    "mode_strict": false,
+    "F_density_lower": "4366760549/500000000000",
+    "F_total_number": "0/1",
+    "M2_upper": "258723933067/976562500",
+    "density_band": [
+      "60676022063/1000000000000",
+      "121340890798914287/1000000000000"
+    ],
+    "half_fsum": true,
+    "QFI_local_lower": "143943/250000000000"
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U20",
+    "generic": false,
+    "N": 100,
+    "U": 20,
+    "T": "1/1",
+    "aux_U": "-154145403193/500000000000",
+    "d_upper": "118230807783/500000000000",
+    "entropy_baseline_d_upper": "253900209681/1000000000000",
+    "atomic_entropy_or_secant_choice": {
+      "r": "3",
+      "s": "1/8"
+    },
+    "secant": {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "L": "-303589/500000",
+      "F_lower": "-159394144943/100000000000",
+      "ref": {
+        "r": "3",
+        "s": "1/8"
+      }
+    },
+    "secant_baseline": "105323887101/250000000000",
+    "secant_upper": "321412660761/1000000000000",
+    "number_variance_upper": "118230807783/250000000000",
+    "p_single_lower": "131769192217/250000000000",
+    "positive_coherent_mixture_trace_distance_lower": "9949832981/62500000000",
+    "bounded_nonclassical_witness": true,
+    "subPoisson": true,
+    "baseline_subPoisson": true,
+    "k_atomic_lower": "218338027/50000000000",
+    "k_thermal_energy_lower": "0/1",
+    "k_lower": "218338027/50000000000",
+    "p0_lower": "148851568941/1000000000000000000",
+    "pHigh_lower": "937/20000000000000000",
+    "mode_fraction_upper": "1/1",
+    "mode_strict": false,
+    "F_density_lower": "218338027/25000000000",
+    "F_total_number": "0/1",
+    "M2_upper": "524480807783/1953125000",
+    "density_band": [
+      "16986714023/250000000000",
+      "122990107254608471/1000000000000"
+    ],
+    "half_fsum": true,
+    "QFI_local_lower": "284021/500000000000"
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U20",
+    "generic": false,
+    "N": 100,
+    "U": 20,
+    "T": "3/2",
+    "aux_U": "-154145403193/500000000000",
+    "d_upper": "133338990367/500000000000",
+    "entropy_baseline_d_upper": "288557584681/1000000000000",
+    "atomic_entropy_or_secant_choice": {
+      "r": "2",
+      "s": "1/4"
+    },
+    "secant": {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "L": "-303589/500000",
+      "F_lower": "-8153606149/3906250000",
+      "ref": {
+        "r": "3",
+        "s": "1/8"
+      }
+    },
+    "secant_baseline": "148645605851/250000000000",
+    "secant_upper": "22237904597/50000000000",
+    "number_variance_upper": "133338990367/250000000000",
+    "p_single_lower": "116661009633/250000000000",
+    "positive_coherent_mixture_trace_distance_lower": "1234557467/12500000000",
+    "bounded_nonclassical_witness": true,
+    "subPoisson": true,
+    "baseline_subPoisson": true,
+    "k_atomic_lower": "4366753477/1000000000000",
+    "k_thermal_energy_lower": "0/1",
+    "k_lower": "4366753477/1000000000000",
+    "p0_lower": "148851087619/1000000000000000000",
+    "pHigh_lower": "41541/1000000000000000000",
+    "mode_fraction_upper": "1/1",
+    "mode_strict": false,
+    "F_density_lower": "4366753477/500000000000",
+    "F_total_number": "0/1",
+    "M2_upper": "539588990367/1953125000",
+    "density_band": [
+      "78361256689/1000000000000",
+      "63266581116391243/500000000000"
+    ],
+    "half_fsum": true,
+    "QFI_local_lower": "552119/1000000000000"
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U20",
+    "generic": false,
+    "N": 100,
+    "U": 20,
+    "T": "2/1",
+    "aux_U": "-154145403193/500000000000",
+    "d_upper": "298446159067/1000000000000",
+    "entropy_baseline_d_upper": "323214959681/1000000000000",
+    "atomic_entropy_or_secant_choice": {
+      "r": "2",
+      "s": "1/4"
+    },
+    "secant": {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "L": "-303589/500000",
+      "F_lower": "-2580704898859/1000000000000",
+      "ref": {
+        "r": "3",
+        "s": "1/8"
+      }
+    },
+    "secant_baseline": "191967324601/250000000000",
+    "secant_upper": "568103523119/1000000000000",
+    "number_variance_upper": "298446159067/500000000000",
+    "p_single_lower": "201553840933/500000000000",
+    "positive_coherent_mixture_trace_distance_lower": "17614120347/500000000000",
+    "bounded_nonclassical_witness": true,
+    "subPoisson": true,
+    "baseline_subPoisson": true,
+    "k_atomic_lower": "2183281149/500000000000",
+    "k_thermal_energy_lower": "0/1",
+    "k_lower": "2183281149/500000000000",
+    "p0_lower": "148838059659/1000000000000000000",
+    "pHigh_lower": "37113/1000000000000000000",
+    "mode_fraction_upper": "1/1",
+    "mode_strict": false,
+    "F_density_lower": "2183281149/250000000000",
+    "F_total_number": "0/1",
+    "M2_upper": "1110946159067/3906250000",
+    "density_band": [
+      "85530662403/1000000000000",
+      "130263670737694809/1000000000000"
+    ],
+    "half_fsum": true,
+    "QFI_local_lower": "536269/1000000000000"
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U20",
+    "generic": false,
+    "N": 100,
+    "U": 20,
+    "T": "5/2",
+    "aux_U": "-154145403193/500000000000",
+    "d_upper": "332877899941/1000000000000",
+    "entropy_baseline_d_upper": "357872334681/1000000000000",
+    "atomic_entropy_or_secant_choice": {
+      "r": "2",
+      "s": "1/4"
+    },
+    "secant": {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "L": "-303589/500000",
+      "F_lower": "-3074086623573/1000000000000",
+      "ref": {
+        "r": "3",
+        "s": "1/8"
+      }
+    },
+    "secant_baseline": "235289043351/250000000000",
+    "secant_upper": "691448954297/1000000000000",
+    "number_variance_upper": "332877899941/500000000000",
+    "p_single_lower": "167122100059/500000000000",
+    "positive_coherent_mixture_trace_distance_lower": "0/1",
+    "bounded_nonclassical_witness": false,
+    "subPoisson": true,
+    "baseline_subPoisson": true,
+    "k_atomic_lower": "272830979/62500000000",
+    "k_thermal_energy_lower": "0/1",
+    "k_lower": "272830979/62500000000",
+    "p0_lower": "148751758833/1000000000000000000",
+    "pHigh_lower": "8309/250000000000000000",
+    "mode_fraction_upper": "1/1",
+    "mode_strict": false,
+    "F_density_lower": "272830979/31250000000",
+    "F_total_number": "0/1",
+    "M2_upper": "1145377899941/3906250000",
+    "density_band": [
+      "90532467881/1000000000000",
+      "67169961659874409/500000000000"
+    ],
+    "half_fsum": true,
+    "QFI_local_lower": "519833/1000000000000"
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U20",
+    "generic": false,
+    "N": 100,
+    "U": 20,
+    "T": "3/1",
+    "aux_U": "-154145403193/500000000000",
+    "d_upper": "184310677863/500000000000",
+    "entropy_baseline_d_upper": "392529709681/1000000000000",
+    "atomic_entropy_or_secant_choice": {
+      "r": "1",
+      "s": "1/2"
+    },
+    "secant": {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "L": "-303589/500000",
+      "F_lower": "-27870846471/7812500000",
+      "ref": {
+        "r": "3",
+        "s": "1/8"
+      }
+    },
+    "secant_baseline": "278610762101/250000000000",
+    "secant_upper": "203698596369/250000000000",
+    "number_variance_upper": "184310677863/250000000000",
+    "p_single_lower": "65689322137/250000000000",
+    "positive_coherent_mixture_trace_distance_lower": "0/1",
+    "bounded_nonclassical_witness": false,
+    "subPoisson": true,
+    "baseline_subPoisson": true,
+    "k_atomic_lower": "2180601631/500000000000",
+    "k_thermal_energy_lower": "0/1",
+    "k_lower": "2180601631/500000000000",
+    "p0_lower": "148473098079/1000000000000000000",
+    "pHigh_lower": "299/10000000000000000",
+    "mode_fraction_upper": "1/1",
+    "mode_strict": false,
+    "F_density_lower": "2180601631/250000000000",
+    "F_total_number": "0/1",
+    "M2_upper": "590560677863/1953125000",
+    "density_band": [
+      "47099202561/500000000000",
+      "34665555455811727/250000000000"
+    ],
+    "half_fsum": true,
+    "QFI_local_lower": "62893/125000000000"
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U20",
+    "generic": false,
+    "N": 100,
+    "U": 20,
+    "T": "7/2",
+    "aux_U": "-154145403193/500000000000",
+    "d_upper": "201764118031/500000000000",
+    "entropy_baseline_d_upper": "427187084681/1000000000000",
+    "atomic_entropy_or_secant_choice": {
+      "r": "1",
+      "s": "1/2"
+    },
+    "secant": {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "L": "-303589/500000",
+      "F_lower": "-2030425036501/500000000000",
+      "ref": {
+        "r": "3",
+        "s": "1/8"
+      }
+    },
+    "secant_baseline": "321932480851/250000000000",
+    "secant_upper": "469069908327/500000000000",
+    "number_variance_upper": "201764118031/250000000000",
+    "p_single_lower": "48235881969/250000000000",
+    "positive_coherent_mixture_trace_distance_lower": "0/1",
+    "bounded_nonclassical_witness": false,
+    "subPoisson": true,
+    "baseline_subPoisson": true,
+    "k_atomic_lower": "1088089191/250000000000",
+    "k_thermal_energy_lower": "0/1",
+    "k_lower": "1088089191/250000000000",
+    "p0_lower": "73935806209/500000000000000000",
+    "pHigh_lower": "27093/1000000000000000000",
+    "mode_fraction_upper": "1/1",
+    "mode_strict": false,
+    "F_density_lower": "1088089191/125000000000",
+    "F_total_number": "0/1",
+    "M2_upper": "608014118031/1953125000",
+    "density_band": [
+      "97146980323/1000000000000",
+      "28610083714348009/200000000000"
+    ],
+    "half_fsum": true,
+    "QFI_local_lower": "48671/100000000000"
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U20",
+    "generic": false,
+    "N": 100,
+    "U": 20,
+    "T": "4/1",
+    "aux_U": "-154145403193/500000000000",
+    "d_upper": "87967919873/200000000000",
+    "entropy_baseline_d_upper": "461844459681/1000000000000",
+    "atomic_entropy_or_secant_choice": {
+      "r": "1",
+      "s": "1/2"
+    },
+    "secant": {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "L": "-303589/500000",
+      "F_lower": "-4554231797717/1000000000000",
+      "ref": {
+        "r": "3",
+        "s": "1/8"
+      }
+    },
+    "secant_baseline": "365254199601/250000000000",
+    "secant_upper": "1061485247833/1000000000000",
+    "number_variance_upper": "87967919873/100000000000",
+    "p_single_lower": "12032080127/100000000000",
+    "positive_coherent_mixture_trace_distance_lower": "0/1",
+    "bounded_nonclassical_witness": false,
+    "subPoisson": true,
+    "baseline_subPoisson": true,
+    "k_atomic_lower": "1084334387/250000000000",
+    "k_thermal_energy_lower": "0/1",
+    "k_lower": "1084334387/250000000000",
+    "p0_lower": "146853228611/1000000000000000000",
+    "pHigh_lower": "4903/200000000000000000",
+    "mode_fraction_upper": "1/1",
+    "mode_strict": false,
+    "F_density_lower": "1084334387/125000000000",
+    "F_total_number": "0/1",
+    "M2_upper": "250467919873/781250000",
+    "density_band": [
+      "99303475261/1000000000000",
+      "147832136138572907/1000000000000"
+    ],
+    "half_fsum": true,
+    "QFI_local_lower": "117333/250000000000"
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U20",
+    "generic": false,
+    "N": 100,
+    "U": 20,
+    "T": "9/2",
+    "aux_U": "-154145403193/500000000000",
+    "d_upper": "477641950233/1000000000000",
+    "entropy_baseline_d_upper": "496501834681/1000000000000",
+    "atomic_entropy_or_secant_choice": {
+      "r": "1",
+      "s": "1/2"
+    },
+    "secant": {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "L": "-303589/500000",
+      "F_lower": "-5047613522431/1000000000000",
+      "ref": {
+        "r": "3",
+        "s": "1/8"
+      }
+    },
+    "secant_baseline": "408575918351/250000000000",
+    "secant_upper": "296207669753/250000000000",
+    "number_variance_upper": "477641950233/500000000000",
+    "p_single_lower": "22358049767/500000000000",
+    "positive_coherent_mixture_trace_distance_lower": "0/1",
+    "bounded_nonclassical_witness": false,
+    "subPoisson": true,
+    "baseline_subPoisson": true,
+    "k_atomic_lower": "863095787/200000000000",
+    "k_thermal_energy_lower": "0/1",
+    "k_lower": "863095787/200000000000",
+    "p0_lower": "29075475827/200000000000000000",
+    "pHigh_lower": "22123/1000000000000000000",
+    "mode_fraction_upper": "1/1",
+    "mode_strict": false,
+    "F_density_lower": "863095787/100000000000",
+    "F_total_number": "0/1",
+    "M2_upper": "1290141950233/3906250000",
+    "density_band": [
+      "10081833719/100000000000",
+      "153065902642228053/1000000000000"
+    ],
+    "half_fsum": true,
+    "QFI_local_lower": "450991/1000000000000"
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U20",
+    "generic": false,
+    "N": 100,
+    "U": 20,
+    "T": "5/1",
+    "aux_U": "-154145403193/500000000000",
+    "d_upper": "128674673211/250000000000",
+    "entropy_baseline_d_upper": "531159209681/1000000000000",
+    "atomic_entropy_or_secant_choice": {
+      "r": "3/4",
+      "s": "3/4"
+    },
+    "secant": {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "L": "-303589/500000",
+      "F_lower": "-2770497623573/500000000000",
+      "ref": {
+        "r": "3",
+        "s": "1/8"
+      }
+    },
+    "secant_baseline": "451897637101/250000000000",
+    "secant_upper": "130817611019/100000000000",
+    "number_variance_upper": "128674673211/125000000000",
+    "p_single_lower": "0/1",
+    "positive_coherent_mixture_trace_distance_lower": "0/1",
+    "bounded_nonclassical_witness": false,
+    "subPoisson": false,
+    "baseline_subPoisson": false,
+    "k_atomic_lower": "214339027/50000000000",
+    "k_thermal_energy_lower": "0/1",
+    "k_lower": "214339027/50000000000",
+    "p0_lower": "224142233/1562500000000000",
+    "pHigh_lower": "1999/100000000000000000",
+    "mode_fraction_upper": "1/1",
+    "mode_strict": false,
+    "F_density_lower": "214339027/25000000000",
+    "F_total_number": "0/1",
+    "M2_upper": "331799673211/976562500",
+    "density_band": [
+      "102033808913/1000000000000",
+      "158516566079244169/1000000000000"
+    ],
+    "half_fsum": true,
+    "QFI_local_lower": "21629/50000000000"
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U20",
+    "generic": false,
+    "N": 100,
+    "U": 20,
+    "T": "6/1",
+    "aux_U": "-154145403193/500000000000",
+    "d_upper": "73369702343/125000000000",
+    "entropy_baseline_d_upper": "600473959681/1000000000000",
+    "atomic_entropy_or_secant_choice": {
+      "r": "3/4",
+      "s": "3/4"
+    },
+    "secant": {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "L": "-303589/500000",
+      "F_lower": "-261110347863/40000000000",
+      "ref": {
+        "r": "3",
+        "s": "1/8"
+      }
+    },
+    "secant_baseline": "538541074601/250000000000",
+    "secant_upper": "388716743137/250000000000",
+    "number_variance_upper": "73369702343/62500000000",
+    "p_single_lower": "0/1",
+    "positive_coherent_mixture_trace_distance_lower": "0/1",
+    "bounded_nonclassical_witness": false,
+    "subPoisson": false,
+    "baseline_subPoisson": false,
+    "k_atomic_lower": "2105490381/500000000000",
+    "k_thermal_energy_lower": "0/1",
+    "k_lower": "2105490381/500000000000",
+    "p0_lower": "69212390777/500000000000000000",
+    "pHigh_lower": "8161/500000000000000000",
+    "mode_fraction_upper": "1/1",
+    "mode_strict": false,
+    "F_density_lower": "2105490381/250000000000",
+    "F_total_number": "0/1",
+    "M2_upper": "174932202343/488281250",
+    "density_band": [
+      "103737048193/1000000000000",
+      "85077840685339137/500000000000"
+    ],
+    "half_fsum": true,
+    "QFI_local_lower": "395853/1000000000000"
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U20",
+    "generic": false,
+    "N": 100,
+    "U": 20,
+    "T": "8/1",
+    "aux_U": "-154145403193/500000000000",
+    "d_upper": "184630673429/250000000000",
+    "entropy_baseline_d_upper": "739103459681/1000000000000",
+    "atomic_entropy_or_secant_choice": {
+      "r": "3/4",
+      "s": "3/4"
+    },
+    "secant": {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "L": "-303589/500000",
+      "F_lower": "-350315405401/40000000000",
+      "ref": {
+        "r": "2",
+        "s": "1/4"
+      }
+    },
+    "secant_baseline": "711827949601/250000000000",
+    "secant_upper": "26404982277/12500000000",
+    "number_variance_upper": "184630673429/125000000000",
+    "p_single_lower": "0/1",
+    "positive_coherent_mixture_trace_distance_lower": "0/1",
+    "bounded_nonclassical_witness": false,
+    "subPoisson": false,
+    "baseline_subPoisson": false,
+    "k_atomic_lower": "801663003/200000000000",
+    "k_thermal_energy_lower": "0/1",
+    "k_lower": "801663003/200000000000",
+    "p0_lower": "62712990627/500000000000000000",
+    "pHigh_lower": "213/20000000000000000",
+    "mode_fraction_upper": "1/1",
+    "mode_strict": false,
+    "F_density_lower": "801663003/100000000000",
+    "F_total_number": "0/1",
+    "M2_upper": "387755673429/976562500",
+    "density_band": [
+      "52093555789/500000000000",
+      "49529766012077771/250000000000"
+    ],
+    "half_fsum": true,
+    "QFI_local_lower": "64721/200000000000"
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U20",
+    "generic": false,
+    "N": 100,
+    "U": 20,
+    "T": "12/1",
+    "aux_U": "-154145403193/500000000000",
+    "d_upper": "1016362459681/1000000000000",
+    "entropy_baseline_d_upper": "1016362459681/1000000000000",
+    "atomic_entropy_or_secant_choice": {
+      "r": "1/2",
+      "s": "1"
+    },
+    "secant": {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "L": "-303589/500000",
+      "F_lower": "-1753467149401/125000000000",
+      "ref": {
+        "r": "1",
+        "s": "1/2"
+      }
+    },
+    "secant_baseline": "1058401699601/250000000000",
+    "secant_upper": "1714930798603/500000000000",
+    "number_variance_upper": "1016362459681/500000000000",
+    "p_single_lower": "0/1",
+    "positive_coherent_mixture_trace_distance_lower": "0/1",
+    "bounded_nonclassical_witness": false,
+    "subPoisson": false,
+    "baseline_subPoisson": false,
+    "k_atomic_lower": "1770993009/500000000000",
+    "k_thermal_energy_lower": "0/1",
+    "k_lower": "1770993009/500000000000",
+    "p0_lower": "9794796879/100000000000000000",
+    "pHigh_lower": "4719/1000000000000000000",
+    "mode_fraction_upper": "1/1",
+    "mode_strict": false,
+    "F_density_lower": "1770993009/250000000000",
+    "F_total_number": "0/1",
+    "M2_upper": "1828862459681/3906250000",
+    "density_band": [
+      "102249158101/1000000000000",
+      "264365125835646933/1000000000000"
+    ],
+    "half_fsum": true,
+    "QFI_local_lower": "214291/1000000000000"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "scope": "Mandatory runnable pressureU20 CLI correction only; arithmetic untouched",
+  "original": "e52c8221d11dd52c8a1d7e38ecef9f52af281bb4",
+  "files": {
+    "pressureU20-fixed.js": "6b221264361a7ba8f080524192bfbed502e69930",
+    "pressure-cli-input-new.json": "26c672bdaf7369580260d78cec1853b4580d33a3",
+    "pressure-cli-input-old.json": "afe79649081cddc5a04ed3de2f987fcd9808f8ce",
+    "cli-replay.json": "34a428d7facc23efbaf07f598491930c68d9d0c2",
+    "MANDATORY_CLI_ERRATUM.md": "b701c81026ce0bd501c25bfc7dabedf1f1b12cbe"
+  }
+}

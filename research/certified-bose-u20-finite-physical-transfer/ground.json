@@ -1,0 +1,20 @@
+{
+  "n": {
+    "dUpper": "74721798404",
+    "numberVarianceUpper": "149443596807",
+    "pSingleLower": "850556403193",
+    "p0Lower": "702474135",
+    "kCrossLower": "313910599470",
+    "modeUpper": "453969947729",
+    "globalDephasedDistanceLower": "39238824933"
+  },
+  "o": {
+    "dUpper": "85370627104",
+    "numberVarianceUpper": "170741254208",
+    "pSingleLower": "829258745792",
+    "p0Lower": "525640870",
+    "kCrossLower": "269900618545",
+    "modeUpper": "515315826382",
+    "globalDephasedDistanceLower": "33737577318"
+  }
+}

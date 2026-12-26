@@ -1,0 +1,11 @@
+{
+  "execution": "Hosted JS evaluator executed actual require.main===module branch using injected fs/process/console, no Node/VM process available or used",
+  "newRows": 22,
+  "oldRows": 22,
+  "preFooterByteIdentical": true,
+  "exactAllFieldsNew": true,
+  "exactAllFieldsOld": true,
+  "badAnchorRejected": true,
+  "newOutput": "06c2feafae4aacfd7147d10728f9e7f1e623ccb3",
+  "oldOutput": "3e0b155eca765f6cb53f3ffb73a3b2040757e844"
+}

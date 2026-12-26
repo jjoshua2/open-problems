@@ -1,0 +1,55 @@
+{
+  "full": {
+    "old": true,
+    "new": true,
+    "unchanged": true,
+    "generic": true
+  },
+  "direct": {
+    "new": {
+      "count": 22,
+      "ground": 1,
+      "cold": [],
+      "sqrtChecks": 146
+    },
+    "old": {
+      "count": 22,
+      "ground": 1,
+      "cold": [],
+      "sqrtChecks": 142
+    }
+  },
+  "filter": [
+    {
+      "tag": "new",
+      "count": 217,
+      "match": true
+    },
+    {
+      "tag": "old",
+      "count": 217,
+      "match": true
+    }
+  ],
+  "counts": {
+    "d": 19,
+    "var": 19,
+    "mode": [
+      "7/20"
+    ],
+    "strict": 18,
+    "rescues": [
+      "7/4",
+      "43/25",
+      "89/50",
+      "179/100"
+    ],
+    "nonwins": [
+      "2/1",
+      "5/2",
+      "3/1",
+      "9/5"
+    ],
+    "nu": 18
+  }
+}

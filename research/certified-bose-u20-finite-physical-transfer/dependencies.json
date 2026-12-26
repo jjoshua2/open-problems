@@ -1,0 +1,19 @@
+{
+  "fullVerifier": "2dd639fc9f14d135e9d8dd55ef08a794f8a552cd",
+  "source": "bb9c41d596222348466ab11190576661b778d6ac",
+  "lower": "40fda782af115154b76fb25dd86bfdbc98e02501",
+  "oldAnchors": "9d9126ea3f8fbc783c92c577de9b10f3c64e5d89",
+  "oldFiniteFull": "10ef9b33f75386e782cbe2d7e60e5504e1a3e1dd",
+  "oldDirect": "a2cddc81a3a093100571f7da89481e1e943948f0",
+  "oldShifted": "0e7b1a32aa912b704e673eaf8f08d38bcc1a5ab8",
+  "oldGenericFull": "71c3c9f01f9fe9cb633fa609de0332345480f71b",
+  "oldGenericCross": "96cdee277698a9d5125558dd60aed0b0371a31b8",
+  "filter": "369aeb22e9fc59c80afc927f8a6d045c5ed6109d",
+  "oldFilter": "60e8a9ced0119e9e2082d426bd76de7ff7bda2",
+  "U85pressure": "9d9a6ff746f76799a962cb3b8ab0c96afed536b9",
+  "U85extra": "8afd42b780d85c056c8a0b1f1e79161c3282639a",
+  "originalShiftVerifier": "207c2f92047051ade814205ed88ea61e52d37fb7",
+  "originalDirect": "b6766ad3f6df34a1372d68f8a22a53ef76da3d5f",
+  "originalPressure": "cadb199b5c18cadb80733b89c548c46ad43c8cec",
+  "newUpper": "417c0ab00a7ac9bbc9b6122d6a46e653940ea38a"
+}

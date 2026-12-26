@@ -1,0 +1,3 @@
+function groundAlt(s){const B=10n**60n,O=10n**12n,F=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),C=(a,b)=>-F(-a,b),[a,b]=s.split('/').map(BigInt),u=C(a*B,b),l=-303589n*B/500000n,d=C(u-l,4n),k=-u;
+function sq(x){let l=0n,h=1n<<BigInt(Math.ceil((x*B).toString(2).length/2)+1);while(h-l>1n){let m=(l+h)/2n;if(m*m<=x*B)l=m;else h=m}return[l,h]}
+let p=F((sq(8n*B+3n*k)[0]-2n*sq(2n*B)[1]),6n);p=F(p*p,B);let K=k+8n*p,M=sq(C(97n*d,100n)+B/100n)[1]+sq(2n*d)[1];let lo=x=>String(F(x*O,B)),hi=x=>String(C(x*O,B));return{dUpper:hi(d),numberVarianceUpper:hi(2n*d),pSingleLower:lo(B-2n*d),p0Lower:lo(p),kCrossLower:lo(K),modeUpper:hi(C(M*M,B)),globalDephasedDistanceLower:lo(F(K,8n))}}

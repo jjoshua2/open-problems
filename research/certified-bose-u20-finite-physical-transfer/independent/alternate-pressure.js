@@ -1,0 +1,5 @@
+function altPressure(Tstr,upper){const D=10n**60n,O=10n**12n,C=(a,b)=>(a+b-1n)/b,F=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),[tn,td]=Tstr.split('/').map(BigInt),[un,ud]=upper.split('/').map(BigInt);
+function eneg(n,d){if(n===0n)return D;let k=0;while(n>d){d*=2n;k++}let t=D,s=D;for(let j=1n;j<=80n;j++){t=F(t*n,d*j);s+=t}let x=C(D*D,s);while(k--)x=C(x*x,D);return x}
+function logup(x){let k=0n;while(x>2n*D){x=C(x,2n);k++}function l(a){let y=C((a-D)*D,a+D),y2=C(y*y,D),t=y,s=0n;for(let j=1n;j<=161n;j+=2n){s+=C(t,j);t=C(t*y2,D)}return 2n*(s+C(t*D,163n*(D-y2)))}return l(x)+k*l(2n*D)}
+let w=Array.from({length:100},(_,m)=>eneg(BigInt(10*m*(m-1))*td,tn)),v=Array(100).fill(0n);v[0]=D;let bin=1n,choose=[bin];for(let p=1;p<100;p++)choose.push(bin=bin*BigInt(101-p)/BigInt(p));let Z=0n;for(let o=1;o<=100;o++){let next=Array(100).fill(0n);for(let j=0;j<100;j++)for(let m=0;m<=j;m++)if(v[j-m])next[j]+=C(v[j-m]*w[m],D);let p=100-o,energy=20*p-Math.min(12*p,400);Z+=choose[p]*C(next[p]*eneg(BigInt(energy)*td,tn),D);v=next}
+let f=-C(tn*logup(Z),td*100n),u=-F(-un*D,ud),k=f-u;if(k<0n)k=0n;return {F:String(F(f*O,D)),K:String(F(k*O,D))}}

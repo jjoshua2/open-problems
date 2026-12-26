@@ -1,0 +1,15 @@
+{
+  "scope": "Independent numerical/theorem PASS, standalone CLI erratum required for archival",
+  "author": "e52c8221d11dd52c8a1d7e38ecef9f52af281bb4",
+  "priorAlternateFilter": "45fce91ca2654ebb8f21faa8cedd3f58ff3c06f3",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "7bf7c370c908694e648ea568776628472979a935",
+    "alternate-pressure.js": "aec72a0308bc317195c57d3414eff4297f0dcef5",
+    "alternate-pressure-rows.json": "6e636883cbbae0eb6f35e8a9218b43104c7eb753",
+    "alternate-ground.js": "581e9b5e47001ff6a15d8a0836049ccc7cc91bbe",
+    "alternate-ground-rows.json": "477cd421431729534241394de4fbe12b2c86502e",
+    "alternate-direct.js": "d1137843f8d8fc7633bf4a7aaad3be06ed385314",
+    "source-ledger-check.json": "c1553486a87a059773896d27457fac810aa1ef89",
+    "replay.json": "4ddfdc836efa57c76d4aa555d43523559245bde0"
+  }
+}

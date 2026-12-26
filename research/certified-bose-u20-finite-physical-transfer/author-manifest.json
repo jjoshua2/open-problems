@@ -1,0 +1,21 @@
+{
+  "scope": "U20 energy to finite physical constraints, peer pending; 19 variance improvements, 22 cross rows 18 strict/4 nonwins",
+  "files": {
+    "README.md": "c9f5993f9c399a4cffba82d01700da9cf0789752",
+    "dependencies.json": "4570b868d3ec1fef7b87febcaeb2987fc22cef52",
+    "source-live.json": "831b794742ae3ccee7d4c2da4dd2623ddab1166d",
+    "target-full.json": "d48ac523e1b1101ef5e3fda6cf336a869e60a474",
+    "extended-cross.js": "87b925bf95132b632487c19dc65d1ac2cc3641a1",
+    "pressureU20.js": "91ce50ae2822e1c3f8b572ed63c25841c4b172e4",
+    "pressure-new.json": "06c2feafae4aacfd7147d10728f9e7f1e623ccb3",
+    "pressure-matched-old.json": "3e0b155eca765f6cb53f3ffb73a3b2040757e844",
+    "final-direct.js": "0d2969bcafb854b47faebbeb1cb7d9de872ad439",
+    "direct-new.json": "4cecd9b9462264fcaac16dba2f3d5ee41b6734b6",
+    "direct-matched-old.json": "fecb0d83509d8c46599a9a283f3156eaec311b97",
+    "filter-new.json": "a49fd6d05c165b1a98fdacf0d5fc5b76a08bc673",
+    "filter-matched-old.json": "d959dcc2ce18747eff77b82602a7ce4f1de2caab",
+    "ground.js": "e32daf3abeb071c3b0aba43c2d3405ec5c922915",
+    "ground.json": "477cd421431729534241394de4fbe12b2c86502e",
+    "comparisons.json": "81fc1a3a462c56b1e2847c688546cb198a5df735"
+  }
+}

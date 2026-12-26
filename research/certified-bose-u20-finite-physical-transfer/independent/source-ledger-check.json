@@ -1,0 +1,39 @@
+{
+  "fresh": [
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "e64367fb5fe95c57108300a50bbe3b4b2d232bad",
+      "match": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "ref": null,
+      "sha": "e64367fb5fe95c57108300a50bbe3b4b2d232bad",
+      "match": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "3b7597be54b377d2ec98ad54a7c736663f321192",
+      "match": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "ref": null,
+      "sha": "3b7597be54b377d2ec98ad54a7c736663f321192",
+      "match": true
+    }
+  ],
+  "live": {
+    "upperSha": "158b909e1ce4e4da38532bc3a24c2d3d9f2b1445",
+    "lines": [
+      "| BoseHubbard/square_100_P_b100_U16 | -445388596381/1000000000000 (outward) | -22269429819083/500000000000 total (outward) | Exact global fixed-number projected 2×2 plaquette product with full seam hopping, cap4 trial only; same frozen U16.8 local q without retuning. Improves prior fixed-local-number physical anchor -169522178201/500000000000/site [prior proof](research/certified-bose-full-number-thermal-witnesses/README.md); no restricted minimum. | Nominal VMC -0.58972/site stronger; no record. | [Independent exact proof](research/certified-bose-global-number-plaquettes/independent/INDEPENDENT_AUDIT.md) |",
+      "| BoseHubbard/square_100_P_b100_U20 | -154145403193/500000000000 (outward) | -15414540319347/500000000000 total (outward) | Exact fixed-number paired 2×5 strip seam response, seed cap2/response cap3 trial only; 130 internal,20 selected and50 zero outer bonds, 100 particles. Improves prior fixed-local-number physical auxiliary -518936507/1953125000/site [prior proof](research/certified-bose-full-number-thermal-witnesses/README.md); not restricted minimum. | Nominal VMC -0.43329/site stronger; no record. | [Independent exact proof](research/certified-bose-u20-paired-strip-response/independent/INDEPENDENT_AUDIT.md) |"
+    ],
+    "lowerSha": "ce1306a22273e8aa0eb3a803273b98902e0ba38c",
+    "lr": [
+      "BoseHubbard/square_100_P_b100_U16,-303589/500000,-303589/5000,-0.607178,-60.7178,100,BOSE-BSOS-STRICT8,\"ready, independent strict arithmetic; Claude original witness credited; same floor\",Eight finite Bose–Hubbard fully strict BSOS re-certifications (2026-12-25 UTC),6777,6,dfacf2844e309e613e8bb2bd920f82bd3d89337d,https://github.com/jjoshua2/open-problems/blob/99d83d516b6e1bc0f3be22f65f94ac2012fc316d/CERTIFIED_LOWER_BOUNDS.md#L6777"
+    ]
+  }
+}
