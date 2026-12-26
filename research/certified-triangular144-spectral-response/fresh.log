@@ -1,0 +1,8 @@
+RESULT_GIT 140752c6ebfc6067d84b1d9ec561a05e1401dc5e
+20 mode rows 20 positive F chi G. 10 strict K:M fsum 9:8, finite-band and high-frequency contrasts; static wins 0
+dimer rescues at T≥1 8
+exact moment [('K', '1989/8', '3105/4'), ('M', '204', '654')]
+exact actual144 rank2 column K 0x800000000000000000000000000000000001 72
+exact actual144 rank2 column K 0x1000000000000000002000 48
+exact actual144 rank2 column M 0x800000000000000000000000000000000001 47
+exact actual144 rank2 column M 0x1000000000000000002000 32

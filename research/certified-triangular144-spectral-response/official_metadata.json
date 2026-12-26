@@ -1,0 +1,46 @@
+[
+  {
+    "id": "Heisenberg/triangular_144_P",
+    "ref": null,
+    "sha": "d2b3cea0ab1fb3048df30a0b47d17cf92d66f167",
+    "model": "Heisenberg",
+    "lattice": "triangular",
+    "N": 144,
+    "boundary": "P",
+    "params": {}
+  },
+  {
+    "id": "Heisenberg/triangular_144_P",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "d2b3cea0ab1fb3048df30a0b47d17cf92d66f167",
+    "model": "Heisenberg",
+    "lattice": "triangular",
+    "N": 144,
+    "boundary": "P",
+    "params": {}
+  },
+  {
+    "id": "J1J2/triangular_400_P_0.125",
+    "ref": null,
+    "sha": "783862ff87f7eb6c718546135f47cf6588de19a4",
+    "model": "J1J2",
+    "lattice": "triangular",
+    "N": 400,
+    "boundary": "P",
+    "params": {
+      "J2": 0.125
+    }
+  },
+  {
+    "id": "J1J2/triangular_400_P_0.125",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "783862ff87f7eb6c718546135f47cf6588de19a4",
+    "model": "J1J2",
+    "lattice": "triangular",
+    "N": 400,
+    "boundary": "P",
+    "params": {
+      "J2": 0.125
+    }
+  }
+]
