@@ -1,0 +1,32 @@
+[
+  {
+    "id": "Heisenberg/triangular_144_P",
+    "pin": "d2b3cea0ab1fb3048df30a0b47d17cf92d66f167",
+    "live": "d2b3cea0ab1fb3048df30a0b47d17cf92d66f167",
+    "match": true
+  },
+  {
+    "id": "Heisenberg/triangular_576_P",
+    "pin": "16f30fa2cb843615feaf759724320b19b00b05a1",
+    "live": "16f30fa2cb843615feaf759724320b19b00b05a1",
+    "match": true
+  },
+  {
+    "id": "Heisenberg/triangular_768_P",
+    "pin": "81d4efc3839ff0370522498bfe10d3e6a2135264",
+    "live": "81d4efc3839ff0370522498bfe10d3e6a2135264",
+    "match": true
+  },
+  {
+    "id": "Heisenberg/triangular_1200_P",
+    "pin": "1047858b4c3b9a4ba81b175fe6f0e3e09793b386",
+    "live": "1047858b4c3b9a4ba81b175fe6f0e3e09793b386",
+    "match": true
+  },
+  {
+    "id": "Heisenberg/triangular_1728_P",
+    "pin": "383f697df803c583f4c2f5206c4da80bfa7aa041",
+    "live": "383f697df803c583f4c2f5206c4da80bfa7aa041",
+    "match": true
+  }
+]

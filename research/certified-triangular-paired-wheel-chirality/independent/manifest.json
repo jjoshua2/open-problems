@@ -1,0 +1,11 @@
+{
+  "status": "independent PASS",
+  "author": "7d449c58d98adc07e4a66fe6be732b7ec3b98911",
+  "audit": "84277a378e3bce8a31985f17d01d739671c0ae39",
+  "alternate": "6c3c2c77af36bee3d959c2e62f69853adc2fd6ff",
+  "transfer": "8476004b5362ec84b1126e63400be8f282293dbd",
+  "log": "bfc423a2a3a8b10a57beb0a2779555510a9cdfbf",
+  "sources": "0275266e598039874704bb261a4785af9707a27c",
+  "rows": 50,
+  "strict": 38
+}
