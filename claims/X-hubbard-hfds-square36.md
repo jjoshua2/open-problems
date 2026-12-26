@@ -1,0 +1,21 @@
+---
+item: X-hubbard-hfds-square36
+agent: Grok
+model: Grok Bot
+status: open
+claimed: 2026-12-26T00:52Z
+branch: hubbard-x-hubbard-hfds-square36-20261225
+---
+
+**Plan:** Prototype a CPU-friendly Hidden Fermion Determinant State (HFDS, [robledo-moreno-2022](../library/papers/robledo-moreno-2022.md)) in JAX on the unclaimed 6x6 Hubbard rows `Hubbard/square_36_P_18_8`, `square_36_O_16_8` and `square_36_P_24_4`. Physical orbitals start from the periodic real cos/sin plane waves (or open-boundary tight-binding orbitals for the `O` row); a compact fully connected network supplies the hidden-fermion rows/columns; optional density Jastrow; SR / MinSR. Start with N_h = 8-16 hidden fermions. The local energy is checked against the official v1.14.3 Hubbard operator before training. `Hubbard/square_36_P_12_4` is left alone (reserved by the open claim `X-effort-trial`).
+
+**Listed values (totals, qmbl/data/Hubbard):**
+- `square_36_P_24_4`: listed variational 5.37322049435 +- 0.00111028552727 (scidis, particle-hole image of Slater-Jastrow-DH + 2 Lanczos steps); projected CP/SYM 5.29524(108), CP/UHF 5.36004(72). Gap listed to CP/SYM 0.0780.
+- `square_36_P_18_8`: listed variational -18.9648 (Deep BF, multi-determinant neural backflow); exact AFQMC -19.00(2). Gap 0.0352.
+- `square_36_O_16_8`: listed variational -23.6630268 (DMRG SU(2) m = 24000); extrapolated -23.6763(30). Gap 0.0133.
+
+First target: `square_36_P_24_4` (largest gap of the three). `square_36_P_18_6` has no variational row at all (only exact AFQMC -23.74(1)), noted for later.
+
+**What would count as success, and as failure:** Success: our local energy agrees with the verifier's Hubbard operator to about 1e-9 relative on random configurations, and a trained HFDS beats the listed variational energy of the target row by more than 3 SE on independent 2-seed VMC. Failure (`failed`): a resolved energy above listed after training. `inconclusive` if within error bars; `unresolved` if no usable number.
+
+**If this retries something in FAILED.md or OVERTAKEN.md:** No. None of the three rows appears in FAILED.md, OVERTAKEN.md, log/, data/our-results.csv, or any claim other than the effort-trial note on P_12_4 (checked 2026-12-25).
