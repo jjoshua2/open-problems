@@ -1,0 +1,3 @@
+# Independent check of the 6×16 reference
+
+The first [bridge](BRIDGE_DESIGN.md) gave −.7593943 ± .0001986 on the #225 reference, about 3.26 combined SE above the reported −.760047(24). Keep the run, including its unfavorable cheap-ratio result. Check the reference on another 40 chains × 80 rows with seed 68777. Keep 256 initial sweeps, double the discarded two-sweep updates from 96 to 192. Repeat all the same paired contrasts, show both seeds separately and the equal-size pooled comparison. The repeat is a diagnostic prompted by the original discrepancy. It cannot replace the designated test. The original 6×32 samples and plan are unchanged.
