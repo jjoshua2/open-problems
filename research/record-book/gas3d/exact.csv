@@ -1,0 +1,45 @@
+instance_id,energy,sigma,source
+HEG3D/sc_7_P_7_0_1,1.12034609,5.0e-07,"full diagonalization, basis error from coupled cluster"
+HEG3D/sc_7_P_7_0_2,0.11083322,5.3e-07,"full diagonalization, basis error from coupled cluster"
+HEG3D/sc_7_P_7_0_5,-0.06644177,3.7e-06,"full diagonalization, basis error from coupled cluster"
+HEG3D/sc_7_P_7_0_10,-0.05317264,1.1e-05,"full diagonalization, basis error from coupled cluster"
+HEG3D/sc_7_P_7_0_50,-0.01466179,2.3e-06,simulation without fixed nodes
+HEG3D/sc_7_P_7_0_100,-0.00774557,1.1e-06,simulation without fixed nodes
+HEG3D/sc_14_P_7_7_0.1,106.90006366,3.5e-06,"coupled cluster, triples scaled"
+HEG3D/sc_14_P_7_7_0.2,25.40487424,5.0e-06,"coupled cluster, triples scaled"
+HEG3D/sc_14_P_7_7_0.3,10.69521435,7.2e-06,"coupled cluster, triples scaled"
+HEG3D/sc_14_P_7_7_0.4,5.67616479,1.0e-05,"coupled cluster, triples scaled"
+HEG3D/sc_14_P_7_7_0.5,3.41240405,1.3e-05,"coupled cluster, triples scaled"
+HEG3D/sc_14_P_7_7_0.6,2.21488509,1.7e-05,"coupled cluster, triples scaled"
+HEG3D/sc_14_P_7_7_0.7,1.51225026,2.0e-05,"coupled cluster, triples scaled"
+HEG3D/sc_14_P_7_7_0.8,1.06885810,2.4e-05,"coupled cluster, triples scaled"
+HEG3D/sc_14_P_7_7_0.9,0.77356981,2.8e-05,"coupled cluster, triples scaled"
+HEG3D/sc_14_P_7_7_1,0.56860020,1.5e-05,"coupled cluster, triples scaled"
+HEG3D/sc_14_P_7_7_2,-0.00867671,3.0e-05,"coupled cluster, triples scaled"
+HEG3D/sc_14_P_7_7_3,-0.07443024,4.2e-05,"coupled cluster, triples scaled"
+HEG3D/sc_14_P_7_7_4,-0.08294938,5.2e-05,"coupled cluster, triples scaled"
+HEG3D/sc_14_P_7_7_5,-0.08003010,5.9e-05,"coupled cluster, triples scaled"
+HEG3D/sc_14_P_7_7_50,-0.01462850,2.9e-06,simulation without fixed nodes
+HEG3D/sc_14_P_7_7_100,-0.00773357,1.3e-06,simulation without fixed nodes
+HEG3D/sc_19_P_19_0_1,1.04610985,3.1e-05,"coupled cluster, triples scaled"
+HEG3D/sc_19_P_19_0_2,0.09619682,6.5e-05,"coupled cluster, triples scaled"
+HEG3D/sc_19_P_19_0_50,-0.01456766,3.6e-06,simulation without fixed nodes
+HEG3D/sc_19_P_19_0_100,-0.00771927,1.4e-06,simulation without fixed nodes
+HEG3D/sc_27_P_27_0_1,1.05166887,2.5e-05,"coupled cluster, triples scaled"
+HEG3D/sc_27_P_27_0_2,0.09839000,5.0e-05,"coupled cluster, triples scaled"
+HEG3D/sc_27_P_27_0_50,-0.01458615,7.4e-06,rough: simulation without fixed nodes
+HEG3D/sc_27_P_27_0_100,-0.00773657,1.3e-06,simulation without fixed nodes
+HEG3D/rect-3x3x2_36_P_18_18_87,-0.00875901,7.3e-07,neural states and their variance (arXiv:2612.26837)
+HEG3D/sc_38_P_19_19_0.5,3.20713244,1.0e-04,"coupled cluster, triples scaled"
+HEG3D/sc_38_P_19_19_1,0.52447834,2.1e-04,"coupled cluster, triples scaled"
+HEG3D/sc_38_P_19_19_2,-0.01632095,3.8e-04,"coupled cluster, triples scaled"
+HEG3D/sc_54_P_27_27_0.5,3.22035446,8.3e-05,"coupled cluster, triples scaled"
+HEG3D/sc_54_P_27_27_1,0.52934038,1.7e-04,"coupled cluster, triples scaled"
+HEG3D/sc_54_P_27_27_2,-0.01425814,3.3e-04,"coupled cluster, triples scaled"
+HEG3D/sc_54_P_27_27_5,-0.07913600,5.0e-05,rough: two guide states
+HEG3D/sc_54_P_27_27_10,-0.05450700,2.5e-05,rough: two guide states
+HEG3D/sc_54_P_27_27_20,-0.03210100,1.5e-05,rough: two guide states
+HEG3D/sc_54_P_27_27_100,-0.00770013,4.5e-07,neural states and their variance (arXiv:2612.26837)
+HEG3D/fcc_130_P_65_65_30,-0.02271439,3.7e-06,neural states and their variance (arXiv:2612.26837)
+HEG3D/fcc_130_P_65_65_100,-0.00768971,7.9e-07,neural states and their variance (arXiv:2612.26837)
+HEG3D/fcc_226_P_113_113_100,-0.00768545,9.4e-07,neural states and their variance (arXiv:2612.26837)

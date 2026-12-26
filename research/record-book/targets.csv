@@ -1,0 +1,821 @@
+instance_id,stage,best_energy,held_by,target,target_sigma,room,room_percent,room_percent_of_correlation,rule,note,other_rules
+HEG3D/fcc_102_P_51_51_2,passed,0.00081912,ours,-0.000798350356,,0.0016,197.464,3.61,size law,"electron-gas size formula, best sibling cell",
+HEG3D/fcc_226_P_113_113_2,entered,0.00189417,ours,0.000546896267,,0.0013,71.127,3.01,size law,"electron-gas size formula, best sibling cell",
+HEG3D/sc_66_P_33_33_2,passed,-0.00263311,ours,-0.0034,4.0e-04,0.00077,29.125,2.05,corrected,work queue of 24 December: rs 1 of the same cell is in the running queue,method shares -0.00282069; size law -0.00358191
+HEG3D/fcc_178_P_89_89_2,entered,0.00875874,ours,0.00719910956,,0.0016,17.807,3.48,size law,"electron-gas size formula, best sibling cell",
+Hchain/chain_30_O_R1_ccpvtz,unscorable,-0.389838833,listed,-0.4176,2.0e-04,0.028,7.121,,near-exact reference,published AFQMC,
+Hchain/chain_50_O_R1_ccpvtz,unscorable,-0.38671824,listed,-0.41352,2.0e-04,0.027,6.931,,near-exact reference,published AFQMC,
+Hchain/chain_50_O_R1_ccpvqz,unscorable,-0.39092638,listed,-0.417756667,4.0e-04,0.027,6.863,,size law,basis gain carried over from 30 atoms,
+Hchain/chain_30_O_R1_ccpvqz,unscorable,-0.3948131,listed,-0.421836667,2.0e-04,0.027,6.845,,near-exact reference,published AFQMC,
+Hchain/chain_50_O_R1_ccpv5z,unscorable,-0.3930718,listed,-0.418516667,3.0e-03,0.025,6.473,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_30_O_R1_ccpv5z,unscorable,-0.3969058,listed,-0.422596667,3.0e-03,0.026,6.473,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_10_O_R1_ccpv5z,unscorable,-0.4155,listed,-0.44217,3.0e-04,0.027,6.419,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_10_O_R1_ccpvqz,untouched,-0.41505,listed,-0.44141,1.5e-04,0.026,6.351,,near-exact reference,published MRCI and AFQMC,
+Hchain/chain_30_O_R1.2_ccpv5z,unscorable,-0.473948167,listed,-0.50175,3.0e-03,0.028,5.866,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_30_O_R1.2_ccpvqz,unscorable,-0.473682767,listed,-0.50143,2.0e-04,0.028,5.858,,near-exact reference,published AFQMC,
+Hchain/chain_50_O_R1.2_ccpvtz,unscorable,-0.47005154,listed,-0.497458,2.0e-04,0.027,5.831,,near-exact reference,published AFQMC,
+Hchain/chain_50_O_R1.2_ccpvqz,unscorable,-0.47114396,listed,-0.498588,4.0e-04,0.027,5.825,,size law,basis gain carried over from 30 atoms,
+Hchain/chain_30_O_R1.2_ccpvtz,unscorable,-0.473144067,listed,-0.5003,2.0e-04,0.027,5.739,,near-exact reference,published AFQMC,
+Hchain/chain_50_O_R1.2_ccpv5z,unscorable,-0.47245462,listed,-0.498908,3.0e-03,0.026,5.599,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_10_O_R1.2_ccpv5z,untouched,-0.488409136,listed,-0.51438,3.0e-04,0.026,5.317,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_50_O_R1.4_ccpv5z,unscorable,-0.51426326,listed,-0.541464,3.0e-03,0.027,5.289,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_10_O_R1.2_ccpvqz,untouched,-0.488271313,listed,-0.51406,1.5e-04,0.026,5.282,,near-exact reference,published MRCI and AFQMC,
+Hchain/chain_50_O_R1.4_ccpvqz,unscorable,-0.5141705,listed,-0.541304,4.0e-04,0.027,5.277,,size law,basis gain carried over from 30 atoms,
+Hchain/chain_30_O_R1.4_ccpv5z,unscorable,-0.5155844,listed,-0.542686667,3.0e-03,0.027,5.257,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_30_O_R1.4_ccpvqz,unscorable,-0.5154895,listed,-0.542526667,2.0e-04,0.027,5.245,,near-exact reference,published AFQMC,
+Hchain/chain_50_O_R1.4_ccpvtz,unscorable,-0.51388684,listed,-0.540634,2.0e-04,0.027,5.205,,near-exact reference,published AFQMC,
+Hchain/chain_30_O_R1.4_ccpvtz,untouched,-0.515204067,listed,-0.541856667,2.0e-04,0.027,5.173,,near-exact reference,published AFQMC,
+Hchain/chain_50_O_R1.6_ccpv5z,unscorable,-0.53324964,listed,-0.559750786,3.0e-04,0.027,4.970,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_50_O_R1.6_ccpvqz,unscorable,-0.53317826,listed,-0.559529014,2.5e-04,0.026,4.942,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_30_O_R1.6_ccpv5z,unscorable,-0.533748567,listed,-0.560095119,3.0e-04,0.026,4.936,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_10_O_R1.4_ccpv5z,untouched,-0.522871573,listed,-0.548642384,3.0e-04,0.026,4.929,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_30_O_R1.6_ccpvqz,unscorable,-0.533676467,listed,-0.559873347,2.5e-04,0.026,4.909,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_50_O_R1.6_ccpvtz,untouched,-0.5329572,listed,-0.558804,2.0e-04,0.026,4.850,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_10_O_R1.6_ccpv5z,untouched,-0.536835889,listed,-0.562856786,3.0e-04,0.026,4.847,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_10_O_R1.8_ccpv5z,untouched,-0.540155598,listed,-0.566176774,3.0e-04,0.026,4.817,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_30_O_R1.6_ccpvtz,untouched,-0.533455333,listed,-0.559148333,2.0e-04,0.026,4.816,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_50_O_R1.8_ccpv5z,unscorable,-0.53937992,listed,-0.565184774,3.0e-04,0.026,4.784,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_30_O_R1.8_ccpv5z,unscorable,-0.5394784,listed,-0.565287774,3.0e-04,0.026,4.784,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_30_O_R1.8_ccpvqz,unscorable,-0.5394138,listed,-0.565078819,2.5e-04,0.026,4.758,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_50_O_R1.8_ccpvqz,unscorable,-0.53931552,listed,-0.564975819,2.5e-04,0.026,4.758,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_10_O_R2_ccpv5z,untouched,-0.538216951,listed,-0.563780054,3.0e-04,0.026,4.750,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_50_O_R2_ccpv5z,unscorable,-0.5387831,listed,-0.564008054,3.0e-04,0.025,4.682,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_30_O_R2_ccpv5z,unscorable,-0.5386818,listed,-0.563836721,3.0e-04,0.025,4.670,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_50_O_R1.8_ccpvtz,untouched,-0.53912084,listed,-0.564238,2.0e-04,0.025,4.659,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_30_O_R1.8_ccpvtz,untouched,-0.539219367,listed,-0.564341,2.0e-04,0.025,4.659,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_50_O_R2_ccpvqz,unscorable,-0.53872474,listed,-0.563801084,2.5e-04,0.025,4.655,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_30_O_R2_ccpvqz,unscorable,-0.538623467,listed,-0.563629751,2.5e-04,0.025,4.643,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_50_O_R2_ccpvtz,untouched,-0.5385504,listed,-0.563048,2.0e-04,0.024,4.549,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_30_O_R2_ccpvtz,untouched,-0.5384493,listed,-0.562876667,2.0e-04,0.024,4.537,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_10_O_R2.4_ccpv5z,untouched,-0.528115612,listed,-0.551578349,3.0e-04,0.023,4.443,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_50_O_R1.6_ccpvdz,untouched,-0.53074094,listed,-0.553914,1.5e-04,0.023,4.366,,near-exact reference,published AFQMC,
+Hchain/chain_30_O_R2.4_ccpv5z,unscorable,-0.5292216,listed,-0.552261549,3.0e-04,0.023,4.354,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_50_O_R2.4_ccpv5z,unscorable,-0.52944288,listed,-0.552425949,3.0e-04,0.023,4.341,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_30_O_R2.4_ccpvqz,unscorable,-0.529174867,listed,-0.552036902,2.5e-04,0.023,4.320,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_50_O_R2.4_ccpvqz,unscorable,-0.52939622,listed,-0.552201302,2.5e-04,0.023,4.308,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_30_O_R2.4_ccpvtz,untouched,-0.529024,listed,-0.5512732,2.0e-04,0.022,4.206,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_50_O_R2.4_ccpvtz,untouched,-0.5292454,listed,-0.5514376,2.0e-04,0.022,4.193,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_50_O_R2_ccpvdz,untouched,-0.5376519,listed,-0.559718,1.5e-04,0.022,4.104,,near-exact reference,published AFQMC,
+Hchain/chain_10_O_R2.8_ccpv5z,untouched,-0.517412925,listed,-0.537301796,3.0e-04,0.02,3.844,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_50_O_R2.8_ccpv5z,unscorable,-0.51854404,listed,-0.538323796,3.0e-04,0.02,3.814,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_30_O_R2.8_ccpv5z,unscorable,-0.518355567,listed,-0.537938029,3.0e-04,0.02,3.778,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_50_O_R2.8_ccpvqz,unscorable,-0.51850022,listed,-0.538073438,2.5e-04,0.02,3.775,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_30_O_R2.8_ccpvqz,unscorable,-0.5183116,listed,-0.537687671,2.5e-04,0.019,3.738,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_50_O_R2.8_ccpvtz,untouched,-0.51835294,listed,-0.537282,2.0e-04,0.019,3.652,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_30_O_R2.8_ccpvtz,untouched,-0.518164267,listed,-0.536896233,2.0e-04,0.019,3.615,,size law,basis gain carried over from 10 atoms,
+HEG3D/fcc_54_P_27_27_2,passed,0.0026369,ours,0.00254163639,,9.5e-05,3.613,0.21,size law,"electron-gas size formula, best sibling cell",
+Hchain/chain_50_O_R2.8_ccpvdz,untouched,-0.51777,listed,-0.534462,1.5e-04,0.017,3.224,,near-exact reference,published AFQMC,
+Hchain/chain_10_O_R3.2_ccpv5z,untouched,-0.509660493,listed,-0.524860174,3.0e-04,0.015,2.982,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_30_O_R3.2_ccpv5z,unscorable,-0.510273533,listed,-0.525305007,3.0e-04,0.015,2.946,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_50_O_R3.2_ccpv5z,unscorable,-0.51039614,listed,-0.525401574,3.0e-04,0.015,2.940,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_30_O_R3.2_ccpvqz,unscorable,-0.510228733,listed,-0.525033348,2.5e-04,0.015,2.902,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_50_O_R3.2_ccpvqz,unscorable,-0.51035146,listed,-0.525129915,2.5e-04,0.015,2.896,,size law,basis gain carried over from 10 atoms,
+Heisenberg/triangular_196_O,untouched,-0.513780612,listed,-0.5285,2.0e-03,0.015,2.865,,corrected,work queue of 24 December: target is my estimate from exact small clusters; code to add is in the appendix of magnets.md,size law -0.515821
+Hchain/chain_30_O_R3.2_ccpvtz,untouched,-0.5100848,listed,-0.524264833,2.0e-04,0.014,2.780,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_50_O_R3.2_ccpvtz,untouched,-0.51020748,listed,-0.5243614,2.0e-04,0.014,2.774,,size law,basis gain carried over from 10 atoms,
+Heisenberg/triangular_256_O,untouched,-0.5166797,listed recurrent network,-0.531,2.0e-03,0.014,2.772,,corrected,work queue of 24 December: target is my estimate from exact small clusters; code to add is in the appendix of magnets.md,
+HEG3D/bcc_27_P_27_0_3,untouched,-0.006961,listed,-0.0071484,6.0e-05,0.00019,2.692,1.46,method shares,joint fit of what 3 published states miss,
+HEG3D/sc_114_P_57_57_2,entered,0.0049769,ours,0.00487,6.0e-05,0.00011,2.148,0.26,near-exact reference,ph-AFQMC ,size law 0.0042219
+Hchain/chain_50_O_R3.6_ccpv5z,unscorable,-0.50544456,listed,-0.5159882,3.0e-04,0.011,2.086,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_10_O_R3.6_ccpv5z,untouched,-0.505029145,listed,-0.5154422,3.0e-04,0.01,2.062,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_30_O_R3.6_ccpv5z,unscorable,-0.505375333,listed,-0.515713167,3.0e-04,0.01,2.046,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_50_O_R3.6_ccpvqz,unscorable,-0.50539806,listed,-0.515713162,2.5e-04,0.01,2.041,,size law,basis gain carried over from 10 atoms,
+Heisenberg/triangular_144_O,untouched,-0.5150648,listed DMRG,-0.5255,2.0e-03,0.01,2.026,,corrected,work queue of 24 December: target is my estimate from exact small clusters; code to add is in the appendix of magnets.md,
+Hchain/chain_30_O_R3.6_ccpvqz,unscorable,-0.505328733,listed,-0.515438129,2.5e-04,0.01,2.001,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_50_O_R3.6_ccpvtz,untouched,-0.50525712,listed,-0.515026,2.0e-04,0.0098,1.933,,size law,basis gain carried over from 10 atoms,
+Hchain/chain_30_O_R3.6_ccpvtz,untouched,-0.5051879,listed,-0.514750967,2.0e-04,0.0096,1.893,,size law,basis gain carried over from 10 atoms,
+Hubbard/square_288_P_120_6,progress,-0.91859,listed,-0.934317,1.9e-03,0.016,1.712,8.75,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+Heisenberg/kagome-2r3x2r3-4x4_576_P,unscorable,-0.42872,listed,-0.43575,,0.007,1.640,,size law,neighbouring lattice sizes,
+Hchain/chain_50_O_R3.6_ccpvdz,untouched,-0.50467942,listed,-0.512926,1.5e-04,0.0082,1.634,,near-exact reference,published AFQMC,
+Heisenberg/kagome-20x20_1200_P,untouched,-0.4287177,listed,-0.435678,,0.007,1.624,,size law,neighbouring lattice sizes,
+Heisenberg/kagome-28x28_2352_P,untouched,-0.428711,listed,-0.435651,,0.0069,1.619,,size law,neighbouring lattice sizes,
+Heisenberg/kagome-24x24_1728_P,untouched,-0.428725,listed,-0.435655,,0.0069,1.616,,size law,neighbouring lattice sizes,
+HEG3D/sc_14_P_7_7_2,entered,-0.0085426,ours,-0.00867671,3.0e-05,0.00013,1.570,0.42,near-exact reference,"coupled cluster, triples scaled",
+Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2,entered,-0.739288,ours,-0.749637,6.0e-04,0.01,1.400,6.64,method shares,joint fit of what 3 published states miss,size law -0.7478
+J1J2/square_256_P_0.52,untouched,-0.485817094,scidis,-0.4925,4.0e-04,0.0067,1.376,2.87,corrected,work queue of 24 December: missing from targets.csv; own estimate of the exact energy from neighbours in J2; even the plain pair state should reach -0.4894,
+HEG3D/sc_162_P_81_81_20,entered,-0.03151414,ours,-0.03194513,2.2e-05,0.00043,1.368,3.98,method shares,joint fit of what 2 published states miss,size law -0.0318946
+Hubbard/square_256_P_112_8_t12_-0.3,entered,-0.743157,ours,-0.752717,2.9e-03,0.0096,1.286,6.28,method shares,joint fit of what 2 published states miss,
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2,entered,-0.62463,ours,-0.632192,2.3e-03,0.0076,1.211,5.39,method shares,joint fit of what 2 published states miss,
+Hubbard/square_256_O_112_8_t12_-0.2,untouched,-0.7097,listed,-0.718206,2.1e-03,0.0085,1.199,5.55,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG3D/sc_114_P_57_57_20,entered,-0.03152582,ours,-0.03189964,1.4e-05,0.00037,1.186,3.34,method shares,joint fit of what 2 published states miss,size law -0.0317973
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3,progress,-0.627044,ours,-0.633891,2.3e-03,0.0068,1.092,5.23,method shares,joint fit of what 2 published states miss,
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1,entered,-0.62332,ours,-0.630119,1.9e-03,0.0068,1.091,4.62,method shares,joint fit of what 2 published states miss,
+HEG3D/sc_38_P_19_19_2,entered,-0.0161493,ours,-0.01632095,3.8e-04,0.00017,1.063,0.50,near-exact reference,"coupled cluster, triples scaled",
+Hubbard/rectangular-8x18_144_P_63_8_t12_-0.2,progress,-0.7421,listed,-0.749877,1.2e-03,0.0078,1.048,4.93,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",size law -0.74886
+HEG3D/sc_162_P_81_81_10,entered,-0.0535057,ours,-0.05406255,3.2e-05,0.00056,1.041,3.23,method shares,joint fit of what 2 published states miss,size law -0.053965
+Hchain/chain_82_O_R1_none,untouched,-0.416493576,listed,-0.420737264,2.0e-04,0.0042,1.019,,size law,fixed-node value minus its error per atom at 10 atoms,
+Heisenberg/triangular_100_O,untouched,-0.5147668,listed DMRG,-0.52,1.5e-03,0.0052,1.017,,corrected,work queue of 24 December: target is my estimate from exact small clusters; code to add is in the appendix of magnets.md; score it only if the tuning forecast is below -0.5152,
+Hchain/chain_102_O_R1_none,untouched,-0.416159083,listed,-0.420229409,2.0e-04,0.0041,0.978,,size law,fixed-node value minus its error per atom at 10 atoms,
+Hubbard/rectangular-10x16_160_P_70_8_t12_-0.2,progress,-0.7434,listed,-0.750637,9.9e-04,0.0072,0.974,4.69,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",size law -0.74832
+Hchain/chain_30_O_R1_none,progress,-0.421573159,listed,-0.425661351,2.0e-04,0.0041,0.970,,size law,fixed-node value minus its error per atom at 10 atoms,
+Hubbard/square_256_P_112_8_t12_-0.1,entered,-0.744006,ours,-0.751154,1.5e-03,0.0071,0.961,4.46,method shares,joint fit of what 2 published states miss,
+Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2,progress,-0.7427,listed,-0.749817,1.3e-03,0.0071,0.958,4.37,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35,progress,-0.62865,ours,-0.634668,2.2e-03,0.006,0.957,4.85,method shares,joint fit of what 2 published states miss,
+Hubbard/rectangular-8x32_256_P_112_8_t12_-0.2,untouched,-0.742,listed,-0.7491,2.1e-03,0.0071,0.957,4.50,near-exact reference,VMC ,size law -0.74835
+Hchain/chain_50_O_R1_none,untouched,-0.418557948,listed,-0.422536052,2.0e-04,0.004,0.950,,size law,fixed-node value minus its error per atom at 10 atoms,
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2,progress,-0.626802,ours,-0.632758,2.1e-03,0.006,0.950,4.28,method shares,joint fit of what 2 published states miss,
+Hubbard/rectangular-8x20_160_P_70_8_t12_-0.2,progress,-0.7433,listed,-0.750292,1.1e-03,0.007,0.941,4.41,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",size law -0.74754
+ShastrySutherland/square_144_P_J0.7_Jd1,untouched,-0.38359354,yiannosste,-0.3872,5.0e-04,0.0036,0.940,,corrected,work queue of 24 December: expected value between 6x6 (-0.3876) and 16x16 (-0.38608),
+HEG3D/fcc_244_P_183_61_70,progress,-0.0105734,listed,-0.0106713,3.0e-06,9.8e-05,0.926,2.46,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",curvature -0.0106428
+Hubbard/rectangular-6x64_384_P_168_8,entered,-0.754192,ours,-0.761098,9.7e-04,0.0069,0.916,4.15,method shares,joint fit of what 2 published states miss,size law -0.760112
+Hubbard/square_36_P_24_4,untouched,0.149256125,listed,0.147901,8.6e-04,0.0014,0.908,1.11,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG3D/sc_54_P_27_27_2,progress,-0.01413,ours,-0.01425814,3.3e-04,0.00013,0.907,0.39,near-exact reference,"coupled cluster, triples scaled",
+HEG3D/fcc_244_P_183_61_50,progress,-0.0143394,listed,-0.0144689,4.3e-06,0.00013,0.903,2.48,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",curvature -0.014445
+Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2,progress,-0.7456,listed,-0.752279,1.2e-03,0.0067,0.896,4.29,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",size law -0.74666
+Hubbard/square_256_PA_107_8_t12,progress,-0.799375,listed,-0.8065,1.5e-03,0.0071,0.891,4.08,corrected,"cost of the diagonal hop at 1/8 holes times 1.3, a guess",method shares -0.821862
+Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2,entered,-0.74322,ours,-0.749781,1.0e-03,0.0066,0.883,4.19,method shares,joint fit of what 3 published states miss,size law -0.74878
+Hubbard/rectangular-6x48_288_P_126_8,entered,-0.754349,ours,-0.761008,8.8e-04,0.0067,0.883,4.01,method shares,joint fit of what 7 published states miss,size law -0.760049
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3,progress,-0.62865,ours,-0.634192,2.1e-03,0.0055,0.882,4.27,method shares,joint fit of what 2 published states miss,
+Hubbard/square_144_P_63_8_t12_-0.2,untouched,-0.74425,listed,-0.75068,,0.0064,0.864,4.14,size law,neighbouring lattice sizes,method shares -0.749152
+Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2,entered,-0.743581,ours,-0.749983,1.1e-03,0.0064,0.861,4.03,method shares,joint fit of what 3 published states miss,size law -0.74763
+Hubbard/rectangular-12x16_192_P_84_8_t12_-0.2,progress,-0.744,listed,-0.750297,8.5e-04,0.0063,0.846,4.04,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",size law -0.74607
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4,progress,-0.63029,ours,-0.635587,2.1e-03,0.0053,0.840,4.45,method shares,joint fit of what 2 published states miss,
+Heisenberg/pyrochlore-4x4x4_1024_P,untouched,-0.488002197,listed,-0.4921,2.0e-03,0.0041,0.840,,near-exact reference,VMC ,
+Hubbard/rectangular-6x48_288_P_126_12,entered,-0.63156,ours,-0.63681,1.3e-03,0.0052,0.831,3.34,method shares,joint fit of what 7 published states miss,
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1,progress,-0.62623,ours,-0.631396,1.7e-03,0.0052,0.825,3.57,method shares,joint fit of what 2 published states miss,
+tJ/square_64_P_h8_J0.4,entered,-0.665542156,ours,-0.671,8.5e-03,0.0055,0.820,,near-exact reference,VMC ,
+Heisenberg/kagome-18x18_972_P,progress,-0.43218,ours,-0.43569,,0.0035,0.812,,size law,neighbouring lattice sizes,
+Hchain/chain_82_O_R1.2_none,untouched,-0.49543983,listed,-0.499387816,2.0e-04,0.0039,0.797,,size law,fixed-node value minus its error per atom at 10 atoms,
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35,progress,-0.629803,ours,-0.634763,2.0e-03,0.005,0.788,4.00,method shares,joint fit of what 2 published states miss,
+Heisenberg/pyrochlore-3x3x3_432_P,progress,-0.48851,listed,-0.4923,1.1e-03,0.0038,0.776,,near-exact reference,VMC ,
+Hubbard/rectangular-6x48_288_P_120_8,entered,-0.82606,ours,-0.832452,1.5e-03,0.0064,0.774,3.23,method shares,joint fit of what 6 published states miss,
+HEG3D/fcc_216_P_189_27_70,progress,-0.010586,listed,-0.0106678,2.7e-06,8.2e-05,0.773,2.33,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+Hubbard/square_400_P_175_8_t12_-0.2,untouched,-0.74382,listed,-0.749522,6.3e-04,0.0057,0.767,3.66,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",size law -0.74708
+HEG3D/fcc_184_P_161_23_80,progress,-0.0093734,listed,-0.0094447,2.4e-06,7.1e-05,0.761,2.26,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+Heisenberg/kagome-14x14_588_P,untouched,-0.435749,listed,-0.43903,9.8e-04,0.0033,0.753,,near-exact reference,VMC ,
+Hubbard/rectangular-10x16_160_O_70_8,untouched,-0.71626,listed,-0.721649,1.2e-03,0.0054,0.752,3.30,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+Hubbard/rectangular-8x16_128_O_56_8,untouched,-0.71309,listed,-0.718453,3.0e-03,0.0054,0.752,3.25,near-exact reference,DMRG ,
+HEG3D/fcc_184_P_161_23_70,progress,-0.0105942,listed,-0.0106733,2.7e-06,7.9e-05,0.747,2.25,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_216_P_189_27_80,progress,-0.0093712,listed,-0.0094408,2.4e-06,7e-05,0.743,2.21,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_152_P_133_19_70,progress,-0.010596,listed,-0.0106738,2.7e-06,7.8e-05,0.734,2.21,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_216_P_189_27_40,progress,-0.0174868,listed,-0.0176151,5.0e-06,0.00013,0.734,2.34,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_184_P_161_23_60,progress,-0.0121877,listed,-0.012277,3.2e-06,8.9e-05,0.733,2.24,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_152_P_133_19_80,progress,-0.0093769,listed,-0.0094454,2.4e-06,6.9e-05,0.731,2.17,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_184_P_161_23_50,progress,-0.0143616,listed,-0.0144665,3.9e-06,0.0001,0.730,2.28,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_152_P_133_19_50,progress,-0.0143617,listed,-0.0144665,3.8e-06,0.0001,0.730,2.27,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.05,entered,-0.636951,ours,-0.64159,1.4e-03,0.0046,0.728,2.87,method shares,joint fit of what 2 published states miss,
+HEG3D/fcc_216_P_189_27_50,progress,-0.0143535,listed,-0.0144579,3.9e-06,0.0001,0.727,2.27,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_216_P_189_27_30,progress,-0.0224319,listed,-0.022595,6.8e-06,0.00016,0.727,2.39,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_152_P_133_19_60,progress,-0.0121888,listed,-0.0122774,3.2e-06,8.9e-05,0.727,2.22,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_152_P_133_19_40,progress,-0.0175016,listed,-0.0176276,4.8e-06,0.00013,0.720,2.30,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_152_P_133_19_30,progress,-0.0224543,listed,-0.0226156,6.5e-06,0.00016,0.718,2.37,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_216_P_189_27_60,progress,-0.0121833,listed,-0.0122708,3.2e-06,8.7e-05,0.718,2.20,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_184_P_161_23_40,progress,-0.0175027,listed,-0.0176284,4.9e-06,0.00013,0.718,2.29,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45,progress,-0.63345,ours,-0.637984,1.9e-03,0.0045,0.716,3.98,method shares,joint fit of what 2 published states miss,
+Hubbard/square_64_O_28_8,untouched,-0.69952,listed,-0.70448653,3.0e-03,0.005,0.710,2.97,near-exact reference,DMRG ,
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.1,entered,-0.643207,ours,-0.647733,1.6e-03,0.0045,0.704,2.68,method shares,joint fit of what 2 published states miss,
+HEG3D/fcc_184_P_161_23_30,progress,-0.0224608,listed,-0.0226181,6.6e-06,0.00016,0.700,2.31,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4,progress,-0.63166,ours,-0.63597,1.8e-03,0.0043,0.682,3.60,method shares,joint fit of what 2 published states miss,
+Heisenberg/pyrochlore-2x2x4_64_P,passed,-0.49652747,ours,-0.4998,8.0e-04,0.0033,0.659,,corrected,"work queue of 24 December: expected -0.4987(5) for the sum, a guess",
+HEG3D/fcc_244_P_183_61_80,progress,-0.0093813,listed,-0.0094424,2.6e-06,6.1e-05,0.651,1.72,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.15,entered,-0.649999,ours,-0.654072,1.7e-03,0.0041,0.627,2.34,method shares,joint fit of what 2 published states miss,
+Hchain/chain_102_O_R1.2_none,untouched,-0.49575547,listed,-0.498859407,2.0e-04,0.0031,0.626,,size law,fixed-node value minus its error per atom at 10 atoms,
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.2,entered,-0.65936,ours,-0.663457,1.9e-03,0.0041,0.621,2.19,method shares,joint fit of what 2 published states miss,
+Hubbard/square_288_P_120_4,progress,-1.07256,listed,-1.079207,1.5e-03,0.0066,0.620,5.08,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45,progress,-0.63429,ours,-0.638202,1.8e-03,0.0039,0.617,3.48,method shares,joint fit of what 2 published states miss,
+HEG3D/fcc_244_P_183_61_60,progress,-0.012202,listed,-0.0122768,3.6e-06,7.5e-05,0.613,1.66,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+Hubbard/rectangular-6x48_288_P_132_8,entered,-0.680006,ours,-0.684153,1.1e-03,0.0041,0.610,3.17,method shares,joint fit of what 6 published states miss,
+HEG3D/bcc_216_P_108_108_80,progress,-0.0093763,listed,-0.00943258,1.3e-06,5.6e-05,0.600,1.46,lattice vibrations,phonons and anharmonic term,
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.25,progress,-0.669985,ours,-0.673989,2.1e-03,0.004,0.598,2.12,method shares,joint fit of what 2 published states miss,
+HEG3D/fcc_229_P_229_0_70,progress,-0.0105951,listed,-0.0106574,2.3e-06,6.2e-05,0.588,2.27,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0106713
+HEG3D/fcc_244_P_183_61_100,progress,-0.00764,listed,-0.0076848,2.1e-06,4.5e-05,0.586,1.52,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+J1J2/square_144_O_0.8,passed,-0.523732736,ours,-0.5268,5.0e-04,0.0031,0.586,1.61,corrected,work queue of 24 December: second way for the cells of job 5; needs new code for scoring,method shares -0.525966; size law -0.524563
+HEG3D/fcc_244_P_183_61_40,progress,-0.0175366,listed,-0.0176389,5.5e-06,0.0001,0.583,1.64,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_229_P_229_0_50,progress,-0.0143463,listed,-0.0144295,3.4e-06,8.3e-05,0.580,2.35,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",curvature -0.014417; size law -0.0144442
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5,progress,-0.63574,ours,-0.639403,1.7e-03,0.0037,0.576,3.24,method shares,joint fit of what 2 published states miss,
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5,progress,-0.635823,ours,-0.639397,1.7e-03,0.0036,0.562,3.28,method shares,joint fit of what 2 published states miss,
+Heisenberg/kagome-10x10_300_P,untouched,-0.435947,listed,-0.43837,7.3e-04,0.0024,0.556,,near-exact reference,VMC ,
+Hubbard/rectangular-12x16_192_O_84_8,untouched,-0.72212,listed,-0.726032,8.3e-04,0.0039,0.542,2.38,method shares,joint fit of what 2 published states miss,
+HEG3D/fcc_169_P_169_0_80,progress,-0.0093933,listed,-0.0094441,2.0e-06,5.1e-05,0.541,2.05,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.00942988
+Hubbard/rectangular-6x16_96_O_42_8,untouched,-0.70307,listed,-0.70684,8.0e-04,0.0038,0.536,2.30,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG3D/fcc_169_P_169_0_50,progress,-0.0143793,listed,-0.0144556,3.3e-06,7.6e-05,0.531,2.15,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0144733
+HEG3D/fcc_169_P_169_0_60,progress,-0.012208,listed,-0.0122724,2.7e-06,6.4e-05,0.528,2.08,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0122553
+Hubbard/square_144_P_60_6,entered,-0.929155,ours,-0.934005,1.6e-03,0.0049,0.522,2.68,method shares,joint fit of what 2 published states miss,
+HEG3D/sc_128_P_64_64_200,untouched,-0.0040023,listed,-0.00402318,2.0e-07,2.1e-05,0.522,1.20,lattice vibrations,phonons and anharmonic term; the listed energy is lower than any state can reach,
+HEG3D/fcc_169_P_169_0_70,progress,-0.0106158,listed,-0.0106711,2.3e-06,5.5e-05,0.521,2.01,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0106873
+HEG3D/fcc_244_P_183_61_30,progress,-0.0225369,listed,-0.0226503,7.5e-06,0.00011,0.503,1.45,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+Hubbard/square_576_P_252_8_t12_-0.2,untouched,-0.74585,listed,-0.749567,5.7e-04,0.0037,0.498,2.39,method shares,joint fit of what 2 published states miss,size law -0.74811
+Hubbard/rectangular-4x12_48_P_21_8,untouched,-0.7662,listed,-0.77,7.2e-03,0.0038,0.496,2.15,near-exact reference,VMC ,
+HEG3D/fcc_169_P_169_0_40,progress,-0.0175196,listed,-0.0176058,4.3e-06,8.6e-05,0.492,2.06,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0175828
+HEG3D/fcc_169_P_169_0_30,progress,-0.0224527,listed,-0.022563,6.3e-06,0.00011,0.491,2.15,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0225795
+HEG3D/bcc_512_P_256_256_80,progress,-0.0093843,listed,-0.00942927,1.3e-06,4.5e-05,0.479,1.17,lattice vibrations,phonons and anharmonic term,
+HEG3D/fcc_229_P_229_0_80,progress,-0.0093899,listed,-0.0094334,2.0e-06,4.4e-05,0.463,1.76,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.00941724
+Hubbard/square_64_P_28_8_t12_-0.2,progress,-0.75058,listed,-0.754,1.0e-03,0.0034,0.456,2.16,near-exact reference,VMC ,
+HEG3D/bcc_216_P_216_0_80,progress,-0.00939055,listed,-0.00943258,1.3e-06,4.2e-05,0.448,1.70,lattice vibrations,phonons and anharmonic term,
+Hubbard/square_256_O_112_8,untouched,-0.728,listed,-0.731206,7.0e-04,0.0032,0.440,1.95,method shares,joint fit of what 7 published states miss,
+HEG3D/fcc_229_P_229_0_60,progress,-0.012201,listed,-0.0122538,2.7e-06,5.3e-05,0.433,1.71,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0122342
+HEG3D/bcc_512_P_512_0_80,progress,-0.00938865,listed,-0.00942927,1.3e-06,4.1e-05,0.433,1.64,lattice vibrations,phonons and anharmonic term,
+Heisenberg/pyrochlore-4x4x4_256_P,progress,-0.490393,ours,-0.4925,5.0e-04,0.0021,0.430,,size law,"published extrapolated values at 128, 432 and 1024 sites, -0.4928 to -0.4921",
+J1J2/triangular_400_P_0.125,entered,-0.50999,ours,-0.51214,1.5e-03,0.0021,0.422,0.93,near-exact reference,VMC ,size law -0.511456
+Hchain/chain_50_O_R1.2_none,untouched,-0.497480992,listed,-0.499554667,2.0e-04,0.0021,0.417,,size law,fixed-node value minus its error per atom at 10 atoms,
+Hchain/chain_102_O_R1.8_none,untouched,-0.563315612,listed,-0.565628872,2.0e-04,0.0023,0.411,,size law,fixed-node value minus its error per atom at 10 atoms,
+Hubbard/square_144_P_60_10,entered,-0.76525,ours,-0.768358,1.6e-03,0.0031,0.406,1.58,method shares,joint fit of what 3 published states miss,
+HEG3D/sc_246_P_123_123_20,entered,-0.03175185,ours,-0.03188068,2.1e-05,0.00013,0.406,1.14,method shares,joint fit of what 2 published states miss,size law -0.031778
+HEG3D/bcc_512_P_256_256_90,progress,-0.00843112,listed,-0.00846505,9.9e-07,3.4e-05,0.402,0.97,lattice vibrations,phonons and anharmonic term,
+Hubbard/square_64_P_28_8,progress,-0.7556,ours,-0.758613,7.2e-04,0.003,0.399,1.86,method shares,joint fit of what 8 published states miss,
+Hubbard/rectangular-8x16_128_O_60_8,untouched,-0.60188,listed,-0.60426355,1.4e-03,0.0024,0.396,2.09,near-exact reference,DMRG ,
+Hubbard/square_144_P_63_8,progress,-0.7574718,listed,-0.760459,6.5e-04,0.003,0.394,1.80,method shares,joint fit of what 2 published states miss,size law -0.758612
+HEG3D/bcc_216_P_216_0_90,progress,-0.00843484,listed,-0.00846793,9.9e-07,3.3e-05,0.392,1.47,lattice vibrations,phonons and anharmonic term,
+Hubbard/square_64_P_25_8,progress,-0.9164,ours,-0.919966,1.1e-03,0.0036,0.389,1.52,method shares,joint fit of what 5 published states miss,
+HEG3D/bcc_216_P_108_108_90,progress,-0.00843572,listed,-0.00846793,9.9e-07,3.2e-05,0.382,0.92,lattice vibrations,phonons and anharmonic term,
+tJ/square_64_P_h14_J0.2,untouched,-0.6855,listed,-0.6881,3.5e-03,0.0026,0.379,,near-exact reference,Power-Lanczos ,
+HEG3D/bcc_512_P_512_0_90,progress,-0.00843318,listed,-0.00846505,9.9e-07,3.2e-05,0.378,1.41,lattice vibrations,phonons and anharmonic term,
+Hubbard/square_144_P_60_15,entered,-0.66886,ours,-0.671378,1.5e-03,0.0025,0.376,1.35,method shares,joint fit of what 3 published states miss,
+HEG3D/fcc_229_P_229_0_40,progress,-0.0175008,listed,-0.0175665,4.4e-06,6.6e-05,0.375,1.57,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0175396
+HEG3D/sc_66_P_33_33_20,passed,-0.0318767,ours,-0.03199528,2.0e-05,0.00012,0.372,1.11,method shares,joint fit of what 2 published states miss,size law -0.0319216
+J1J2/square_144_O_0.5,untouched,-0.486715,listed,-0.4885,4.0e-04,0.0018,0.367,0.74,corrected,work queue of 24 December: second way for the cells of job 5; needs new code for scoring,method shares -0.488155; size law -0.487325
+Atom/Be_q0_s0_sto3g,unscorable,-14.35188,listed Hartree-Fock,-14.4036551,2.0e-12,0.052,0.361,,corrected,"work queue of 24 December: deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue 46",
+HEG3D/bcc_64_P_32_32_125,progress,-0.0062378,listed,-0.00626019,5.1e-07,2.2e-05,0.359,0.85,lattice vibrations,phonons and anharmonic term,
+HEG3D/sc_246_P_123_123_10,entered,-0.05351683,ours,-0.05370795,2.9e-05,0.00019,0.357,1.05,method shares,joint fit of what 2 published states miss,size law -0.0535328
+HEG3D/bcc_512_P_256_256_100,progress,-0.00765566,listed,-0.00768295,8.0e-07,2.7e-05,0.356,0.86,lattice vibrations,phonons and anharmonic term,
+J1J2/square_144_O_0.7,passed,-0.479892994,ours,-0.4816,4.0e-04,0.0017,0.356,0.91,corrected,work queue of 24 December: lowers our own open entries only; target: own size law,method shares -0.480708
+HEG3D/bcc_216_P_216_0_100,progress,-0.0076584,listed,-0.00768549,8.0e-07,2.7e-05,0.354,1.31,lattice vibrations,phonons and anharmonic term,
+HEG3D/bcc_64_P_64_0_80,passed,-0.00941676,ours,-0.00944969,1.3e-06,3.3e-05,0.350,1.33,lattice vibrations,phonons and anharmonic term,
+J1J2/square_64_P_0.6,untouched,-0.481606,listed,-0.483286,4.9e-04,0.0017,0.349,0.92,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG3D/sc_14_P_7_7_15,progress,-0.0408619286,listed,-0.04100427,1.1e-05,0.00014,0.348,1.22,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+Atom/C_q0_s2_sto3g,unscorable,-37.08959,listed Hartree-Fock,-37.2187336,2.0e-12,0.13,0.348,,corrected,"work queue of 24 December: listed value is for the low-spin state; real correlation energy 0.0203; deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; ",
+Heisenberg/shuriken_384_P,progress,-0.43858,ours,-0.4401,4.0e-04,0.0015,0.347,,corrected,work queue of 24 December: forecast -0.43939(13),size law -0.43871
+Heisenberg/kagome-6x6_108_P,untouched,-0.436788,listed,-0.4383,3.0e-04,0.0015,0.346,,near-exact reference,DMRG ,size law -0.437098
+HEG3D/bcc_216_P_108_108_100,progress,-0.00765917,listed,-0.00768549,8.0e-07,2.6e-05,0.344,0.82,lattice vibrations,phonons and anharmonic term,
+HEG3D/bcc_64_P_32_32_80,entered,-0.00941744,ours,-0.00944969,1.3e-06,3.2e-05,0.342,0.84,lattice vibrations,phonons and anharmonic term,
+HEG3D/fcc_229_P_229_0_30,progress,-0.0224174,listed,-0.0224941,6.4e-06,7.7e-05,0.342,1.49,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0225078
+Heisenberg/pyrochlore-2x2x2_128_P,passed,-0.4926432,ours,-0.4943,1.0e-04,0.0017,0.336,,corrected,work queue of 24 December: already the sum of 8 copies,near-exact reference -0.4928
+Hubbard/rectangular-16x32_512_P_224_8,entered,-0.75754,ours,-0.760066,3.8e-04,0.0025,0.333,1.53,method shares,joint fit of what 4 published states miss,size law -0.75996
+HEG3D/bcc_512_P_512_0_100,progress,-0.0076578,listed,-0.00768295,8.0e-07,2.5e-05,0.328,1.21,lattice vibrations,phonons and anharmonic term,
+HEG3D/sc_114_P_57_57_10,entered,-0.0535648,ours,-0.05373951,2.4e-05,0.00017,0.326,0.97,method shares,joint fit of what 2 published states miss,
+HEG2D/square_114_P_57_57_1,entered,-0.20861027,ours,-0.209289,3.6e-04,0.00068,0.325,0.61,fixed-node level,"size formula through states with better zeros, less what a trained state misses",
+HEG3D/bcc_64_P_32_32_90,passed,-0.00845562,ours,-0.00848273,9.9e-07,2.7e-05,0.321,0.78,lattice vibrations,phonons and anharmonic term,
+HEG3D/sc_66_P_33_33_10,entered,-0.0539338,ours,-0.05410578,2.2e-05,0.00017,0.319,1.02,method shares,joint fit of what 3 published states miss,size law -0.0539755
+J1J2/triangular_196_P_0.125,entered,-0.510427,ours,-0.51203,5.4e-04,0.0016,0.314,0.69,near-exact reference,VMC ,size law -0.511835
+Hubbard/rectangular-8x32_256_P_112_8,entered,-0.75797,ours,-0.760334,4.8e-04,0.0024,0.312,1.42,method shares,joint fit of what 3 published states miss,size law -0.75946
+Hubbard/rectangular-8x24_192_P_84_8,entered,-0.757417,ours,-0.759775,5.0e-04,0.0024,0.311,1.43,method shares,joint fit of what 3 published states miss,size law -0.75969
+Hubbard/rectangular-6x32_192_P_84_8,passed,-0.75868,ours,-0.761026,5.0e-04,0.0023,0.309,1.42,method shares,joint fit of what 3 published states miss,size law -0.76009
+Heisenberg/pyrochlore-3x3x3_108_P,passed,-0.49098467,ours,-0.4925,5.0e-04,0.0015,0.309,,size law,"published extrapolated values at 128, 432 and 1024 sites, -0.4928 to -0.4921",
+Atom/N_q0_s3_sto3g,unscorable,-53.5545,listed Hartree-Fock,-53.7190102,2.0e-12,0.16,0.307,,corrected,"work queue of 24 December: listed value is for the low-spin state; no correlation energy; deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for",
+HEG3D/bcc_64_P_64_0_90,entered,-0.00845694893,ours,-0.00848273,9.9e-07,2.6e-05,0.305,1.14,lattice vibrations,phonons and anharmonic term,
+QDot2D/harmonic_2_O_1_1_w0.01,unscorable,0.03703,listed,0.0369175204,,0.00011,0.304,,exact,"two electrons, solved exactly by two methods",
+HEG3D/sc_14_P_7_7_30,passed,-0.02297627,ours,-0.0230443,4.3e-06,6.8e-05,0.296,0.95,method shares,joint fit of what 2 published states miss,
+J1J2/square_324_P_0.55,progress,-0.48557,listed,-0.48698,6.7e-04,0.0014,0.290,0.67,near-exact reference,VMC ,
+HEG3D/bcc_27_P_27_0_90,progress,-0.008496,listed,-0.00852064,3.3e-06,2.5e-05,0.290,1.27,method shares,joint fit of what 5 published states miss,
+Hubbard/rectangular-12x16_192_P_84_8,progress,-0.75767,ours,-0.759855,4.5e-04,0.0022,0.288,1.32,method shares,joint fit of what 3 published states miss,size law -0.7593
+Hubbard/square_256_P_117_8,untouched,-0.68678,listed,-0.688746,4.1e-04,0.002,0.286,1.48,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+Heisenberg/pyrochlore-2x2x6_96_P,passed,-0.49718378,ours,-0.4986,6.0e-04,0.0014,0.285,,corrected,"work queue of 24 December: its two copies are nearly the same, so a sum gains little",
+HEG2D/square_74_P_37_37_50,passed,-0.0197565,ours,-0.0198121814,,5.6e-05,0.282,0.70,size law,"electron-gas size formula, best sibling cell",
+Hubbard/square_256_P_114_8,untouched,-0.730384,listed,-0.732431,3.8e-04,0.002,0.280,1.34,method shares,joint fit of what 2 published states miss,
+HEG3D/sc_128_P_64_64_110,untouched,-0.0070203,listed,-0.00703961,6.6e-07,1.9e-05,0.275,0.66,lattice vibrations,phonons and anharmonic term; the listed energy is lower than any state can reach,
+HEG2D/square_74_P_37_37_1,entered,-0.2170072,ours,-0.217603686,3.5e-04,0.0006,0.275,0.54,fixed-node level,"size formula through states with better zeros, less what a trained state misses",
+Hubbard/square_256_P_112_8,untouched,-0.760115,listed,-0.7622,7.0e-04,0.0021,0.274,1.25,near-exact reference,VMC ,size law -0.760305
+HEG3D/bcc_64_P_64_0_125,progress,-0.00624309,listed,-0.00626019,5.1e-07,1.7e-05,0.274,0.99,lattice vibrations,phonons and anharmonic term,
+Heisenberg/pyrochlore-2x4x6_192_P,progress,-0.49664,ours,-0.498,6.0e-04,0.0014,0.274,,corrected,work queue of 24 December: first run ends about midnight UTC,
+Hubbard/square_256_P_118_8,untouched,-0.672148,listed,-0.673981,4.0e-04,0.0018,0.273,1.46,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+J1J2/square_144_P_0.52,untouched,-0.49146086,yiannosste,-0.4928,4.0e-04,0.0013,0.272,0.58,corrected,"work queue of 24 December: target is our own estimate; the table has -0.491998, which is too high",curvature -0.491998; method shares -0.492641
+Hubbard/square_256_P_111_8,untouched,-0.771957,listed,-0.774039,3.9e-04,0.0021,0.270,1.21,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+Hubbard/square_144_P_60_4,progress,-1.0763,ours,-1.079192,1.1e-03,0.0029,0.269,2.21,method shares,joint fit of what 2 published states miss,
+Hubbard/square_256_P_113_8,untouched,-0.744552,listed,-0.746551,3.7e-04,0.002,0.268,1.26,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG3D/bcc_512_P_256_256_125,progress,-0.00623185,listed,-0.00624853,5.1e-07,1.7e-05,0.268,0.63,lattice vibrations,phonons and anharmonic term,
+Hubbard/rectangular-4x24_96_P_40_4,progress,-1.07872,listed,-1.081602,1.1e-03,0.0029,0.267,2.16,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+Hchain/chain_30_O_R1.2_none,progress,-0.500854,ours,-0.502189549,2.0e-04,0.0013,0.267,,size law,fixed-node value minus its error per atom at 10 atoms,
+HEG3D/sc_114_P_57_57_5,entered,-0.07580284,ours,-0.07600392,3.8e-05,0.0002,0.265,0.75,method shares,joint fit of what 2 published states miss,size law -0.0759203
+Hubbard/square_256_P_116_8,untouched,-0.701353,listed,-0.70321,3.6e-04,0.0019,0.265,1.34,method shares,joint fit of what 2 published states miss,
+ShastrySutherland/square_256_P_J0.7_Jd1,entered,-0.38608,ours,-0.3871,4.0e-04,0.001,0.264,,corrected,work queue of 24 December: first verifier run missing (about 33 core-hours); rival PR 154: -0.380453(21),
+J1J2/triangular_64_P_0.125,untouched,-0.51195,listed,-0.5133,5.0e-04,0.0013,0.264,0.58,near-exact reference,DMRG ,
+HEG3D/fcc_178_P_89_89_80,progress,-0.0094195,ours,-0.0094438,2.9e-06,2.4e-05,0.258,0.63,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/sc_246_P_123_123_5,entered,-0.0758399,ours,-0.07603422,3.9e-05,0.00019,0.256,0.72,method shares,joint fit of what 2 published states miss,size law -0.075955
+HEG3D/bcc_512_P_512_0_125,progress,-0.00623263,listed,-0.00624853,5.1e-07,1.6e-05,0.255,0.92,lattice vibrations,phonons and anharmonic term,
+HEG3D/fcc_178_P_89_89_100,progress,-0.00766595,ours,-0.0076854,2.3e-06,1.9e-05,0.254,0.61,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.00767344
+HEG3D/fcc_226_P_113_113_80,progress,-0.00942,ours,-0.0094438,2.8e-06,2.4e-05,0.253,0.62,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.00942275
+HEG3D/fcc_178_P_89_89_60,progress,-0.0122477,ours,-0.0122785,4.1e-06,3.1e-05,0.251,0.63,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+QDot2D/harmonic_3_O_2_1_w0.28,unscorable,2.2395,listed VMC,2.2339,1.0e-04,0.0056,0.250,,corrected,"work queue of 24 December: 2.236033 at S=7 today; deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue 46",
+Hubbard/square_256_P_120_8,untouched,-0.640529,listed,-0.642126,3.7e-04,0.0016,0.249,1.45,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG2D/square_114_P_57_57_5,entered,-0.14945355,ours,-0.149825074,4.3e-05,0.00037,0.249,0.75,fixed-node level,size formula through a projection with better zeros,size law -0.149808
+HEG3D/fcc_130_P_65_65_80,entered,-0.00942668,ours,-0.0094501,2.9e-06,2.3e-05,0.248,0.61,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0094302
+HEG3D/fcc_136_P_85_51_70,progress,-0.01064784,ours,-0.0106742,3.3e-06,2.6e-05,0.248,0.62,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+tJ/rectangular-6x16_96_PO_h8_J0.35,progress,-0.547083333,listed,-0.5484375,6.8e-04,0.0014,0.248,,near-exact reference,DMRG ,
+HEG3D/bcc_216_P_108_108_125,progress,-0.00623503,listed,-0.00625046,5.1e-07,1.5e-05,0.247,0.59,lattice vibrations,phonons and anharmonic term,
+HEG3D/bcc_216_P_216_0_125,progress,-0.00623504,listed,-0.00625046,5.1e-07,1.5e-05,0.247,0.89,lattice vibrations,phonons and anharmonic term,
+HEG3D/fcc_140_P_105_35_100,progress,-0.00766795,ours,-0.0076868,2.1e-06,1.9e-05,0.246,0.64,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/bcc_27_P_27_0_70,progress,-0.010693,listed,-0.01071924,3.6e-06,2.6e-05,0.245,1.12,method shares,joint fit of what 4 published states miss,
+Hubbard/square_288_P_120_2,progress,-1.29563,listed,-1.298801,1.3e-03,0.0032,0.245,7.02,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG3D/sc_14_P_7_7_10,untouched,-0.0552126,listed,-0.05534762,1.4e-05,0.00014,0.245,0.89,method shares,joint fit of what 5 published states miss,
+Hubbard/square_256_P_115_8,untouched,-0.715837,listed,-0.717586,3.6e-04,0.0017,0.244,1.20,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG3D/fcc_136_P_85_51_50,progress,-0.01443721,ours,-0.0144723,4.9e-06,3.5e-05,0.243,0.63,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_136_P_85_51_80,progress,-0.00942185,ours,-0.0094447,2.8e-06,2.3e-05,0.243,0.60,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_178_P_89_89_40,progress,-0.0176,ours,-0.0176424,6.8e-06,4.2e-05,0.241,0.62,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_226_P_113_113_60,progress,-0.0122499,ours,-0.0122794,3.8e-06,3e-05,0.241,0.60,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0122538
+HEG3D/fcc_130_P_65_65_50,entered,-0.0144528,ours,-0.0144876,5.0e-06,3.5e-05,0.241,0.61,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0144663
+Hubbard/square_1024_P_448_8_t12_-0.2,untouched,-0.7476,listed,-0.7494,3.5e-03,0.0018,0.241,1.16,near-exact reference,VMC ,size law -0.74777
+HEG2D/square_26_P_13_13_5,passed,-0.14967768,ours,-0.150037789,8.1e-05,0.00036,0.241,0.73,fixed-node level,size formula through a projection with better zeros,size law -0.149839
+Hubbard/rectangular-8x16_128_P_56_8,entered,-0.759058,ours,-0.760883,4.6e-04,0.0018,0.240,1.10,method shares,joint fit of what 6 published states miss,size law -0.76032
+HEG3D/fcc_130_P_65_65_60,entered,-0.01226054,ours,-0.01229,4.0e-06,2.9e-05,0.240,0.60,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0122661
+HEG3D/fcc_130_P_65_65_70,entered,-0.01065486,ours,-0.0106804,3.3e-06,2.6e-05,0.240,0.59,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0106593
+HEG3D/fcc_226_P_113_113_40,progress,-0.0176084,ours,-0.0176506,6.0e-06,4.2e-05,0.240,0.62,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_274_P_137_137_70,progress,-0.0106443,ours,-0.0106698,3.2e-06,2.5e-05,0.240,0.59,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0106494
+HEG3D/fcc_140_P_105_35_70,progress,-0.01064759,ours,-0.0106729,3.2e-06,2.5e-05,0.238,0.64,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",curvature -0.0106488
+HEG3D/fcc_188_P_141_47_100,progress,-0.0076677,ours,-0.0076859,2.1e-06,1.8e-05,0.237,0.62,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+Hubbard/rectangular-14x16_224_P_98_8,untouched,-0.758299,listed,-0.760098,3.2e-04,0.0018,0.237,1.09,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",size law -0.759659
+J1J2/square_196_P_0.55,progress,-0.48581,listed,-0.48696,5.3e-04,0.0011,0.237,0.54,near-exact reference,VMC ,size law -0.48592
+Hubbard/square_256_P_108_8,untouched,-0.811984,listed,-0.813903,3.9e-04,0.0019,0.236,1.02,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG3D/bcc_64_P_64_0_100,progress,-0.0076803,listed,-0.00769845,8.0e-07,1.8e-05,0.236,0.88,lattice vibrations,phonons and anharmonic term,
+HEG3D/fcc_136_P_85_51_60,progress,-0.0122504,ours,-0.0122793,3.9e-06,2.9e-05,0.236,0.60,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/sc_162_P_81_81_5,entered,-0.07745514,ours,-0.07763786,3.5e-05,0.00018,0.236,0.72,method shares,joint fit of what 2 published states miss,size law -0.0775665
+HEG3D/fcc_226_P_113_113_70,progress,-0.0106462,ours,-0.0106713,3.2e-06,2.5e-05,0.236,0.58,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0106499
+QDot2D/harmonic_2_O_1_1_w0.25,unscorable,0.466165375,listed,0.46507029,,0.0011,0.235,,exact,"two electrons, solved exactly by two methods",
+HEG3D/fcc_274_P_137_137_50,progress,-0.0144354,ours,-0.0144693,4.7e-06,3.4e-05,0.235,0.60,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0144488
+Hubbard/square_64_O_31_8,untouched,-0.53226028,listed,-0.53350933,6.2e-04,0.0012,0.235,1.28,near-exact reference,DMRG ,
+HEG3D/fcc_140_P_105_35_80,progress,-0.00942224,ours,-0.0094443,2.7e-06,2.2e-05,0.234,0.62,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+Hubbard/square_256_P_106_8,untouched,-0.837877,listed,-0.839831,4.5e-04,0.002,0.233,0.98,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG2D/square_113_P_113_0_30,progress,-0.03185196,PR 155 of another team,-0.0319261547,3.2e-06,7.4e-05,0.233,1.57,fixed-node level,size formula through fixed-node energies,size law -0.0319341
+HEG3D/fcc_178_P_89_89_50,progress,-0.0144335,ours,-0.0144671,5.1e-06,3.4e-05,0.233,0.59,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",curvature -0.0144532; size law -0.0144403
+HEG3D/fcc_226_P_113_113_50,progress,-0.0144379,ours,-0.0144715,4.7e-06,3.4e-05,0.233,0.59,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",curvature -0.0144481; size law -0.0144493
+HEG3D/fcc_184_P_115_69_80,progress,-0.0094214,ours,-0.0094432,2.7e-06,2.2e-05,0.231,0.58,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_184_P_115_69_50,progress,-0.0144396,ours,-0.014473,4.6e-06,3.3e-05,0.231,0.60,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_184_P_115_69_70,progress,-0.0106487,ours,-0.0106733,3.2e-06,2.5e-05,0.231,0.58,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_178_P_89_89_70,progress,-0.01064553,ours,-0.0106701,3.4e-06,2.5e-05,0.231,0.57,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",curvature -0.0106479
+HEG3D/fcc_140_P_105_35_50,progress,-0.01443397,ours,-0.0144671,4.7e-06,3.3e-05,0.230,0.63,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",curvature -0.0144527
+Hubbard/square_256_PA_107_8,untouched,-0.823329,listed,-0.825218,4.0e-04,0.0019,0.229,0.98,method shares,joint fit of what 2 published states miss,
+HEG3D/fcc_178_P_89_89_30,progress,-0.0226098,ours,-0.0226614,9.9e-06,5.2e-05,0.228,0.61,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+Hubbard/square_50_P_21_8,untouched,-0.823276,listed,-0.825154,5.0e-04,0.0019,0.228,0.96,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG3D/fcc_232_P_145_87_70,progress,-0.0106452,ours,-0.0106694,3.2e-06,2.4e-05,0.227,0.57,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_232_P_145_87_50,progress,-0.0144348,ours,-0.0144676,4.6e-06,3.3e-05,0.227,0.59,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_274_P_137_137_60,progress,-0.0122473,ours,-0.012275,3.8e-06,2.8e-05,0.226,0.56,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0122533
+HEG3D/fcc_188_P_141_47_50,progress,-0.014437,ours,-0.0144695,4.3e-06,3.2e-05,0.225,0.62,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",curvature -0.0144504
+HEG3D/fcc_274_P_137_137_80,progress,-0.0094179,ours,-0.0094391,2.8e-06,2.1e-05,0.225,0.55,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.00942234
+HEG3D/fcc_188_P_141_47_70,progress,-0.0106485,ours,-0.0106724,3.0e-06,2.4e-05,0.224,0.60,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_140_P_105_35_60,progress,-0.01224931,ours,-0.0122767,3.8e-06,2.7e-05,0.224,0.61,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+J1J2/square_144_O_0.6,passed,-0.467957736,ours,-0.469,5.0e-04,0.001,0.223,0.48,corrected,work queue of 24 December: lowers our own open entries only; target: own size law,method shares -0.468802
+Hubbard/rectangular-6x16_96_P_42_8,passed,-0.759349,ours,-0.761031,5.4e-04,0.0017,0.222,1.02,method shares,joint fit of what 5 published states miss,
+HEG3D/fcc_130_P_65_65_40,entered,-0.0176303,ours,-0.0176692,6.5e-06,3.9e-05,0.221,0.57,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_232_P_145_87_80,progress,-0.0094191,ours,-0.0094398,2.8e-06,2.1e-05,0.220,0.55,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_188_P_141_47_80,progress,-0.0094225,ours,-0.0094431,2.6e-06,2.1e-05,0.219,0.58,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_226_P_113_113_30,progress,-0.0226271,ours,-0.0226765,8.1e-06,4.9e-05,0.218,0.58,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+Molecule/H2O-ge8915f_q0_s0_6311g,unscorable,-76.009,listed Hartree-Fock,-76.17448,5.0e-04,0.17,0.218,,corrected,"work queue of 24 December: target is CCSD(T); singles and doubles CI -76.165484 today; becomes an exact row; deterministic: a row in the QMBL table (RULES.md 8.3), not a verifie [sigma: 0.0005 (guess)]",
+Hubbard/square_64_P_28_4,progress,-1.0152,ours,-1.017398,6.0e-04,0.0022,0.217,1.75,method shares,joint fit of what 4 published states miss,
+HEG3D/fcc_136_P_85_51_40,progress,-0.0176044,ours,-0.0176424,6.4e-06,3.8e-05,0.216,0.57,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+Hubbard/square_256_P_109_8,untouched,-0.798962,listed,-0.800681,3.4e-04,0.0017,0.215,0.95,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG2D/square_74_P_37_37_10,passed,-0.08542996,ours,-0.0856137485,2.4e-05,0.00018,0.215,0.61,fixed-node level,"size formula through fixed-node energies, less what better zeros add",size law -0.085494
+HEG3D/fcc_184_P_115_69_60,progress,-0.0122519,ours,-0.0122782,3.8e-06,2.6e-05,0.215,0.55,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+Hubbard/square_256_P_112_8_t12_-0.2,untouched,-0.7466,listed,-0.7482,1.9e-03,0.0016,0.214,1.02,near-exact reference,VMC ,
+HEG3D/fcc_188_P_141_47_60,progress,-0.0122519,ours,-0.0122779,3.6e-06,2.6e-05,0.212,0.58,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_232_P_145_87_60,progress,-0.0122479,ours,-0.0122738,3.8e-06,2.6e-05,0.211,0.54,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+Hubbard/square_256_P_110_8,untouched,-0.785301,listed,-0.786959,3.0e-04,0.0017,0.211,0.94,method shares,joint fit of what 2 published states miss,
+HEG3D/fcc_184_P_115_69_40,progress,-0.0176088,ours,-0.0176454,5.9e-06,3.7e-05,0.208,0.55,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_188_P_141_47_40,progress,-0.0176028,ours,-0.0176392,5.5e-06,3.6e-05,0.207,0.58,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_274_P_137_137_40,progress,-0.0176057,ours,-0.0176421,6.0e-06,3.6e-05,0.207,0.53,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/bcc_27_P_27_0_2,untouched,0.152086,listed,0.1517717,7.5e-05,0.00031,0.207,2.20,method shares,joint fit of what 3 published states miss,
+Hubbard/rectangular-8x48_384_P_176_8,entered,-0.681048,ours,-0.682433,1.1e-03,0.0014,0.203,1.07,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG2D/square_114_P_57_57_10,entered,-0.08535792,ours,-0.0855313715,2.3e-05,0.00017,0.203,0.57,fixed-node level,"size formula through fixed-node energies, less what better zeros add",size law -0.0853848
+HEG3D/fcc_140_P_105_35_40,progress,-0.01759562,ours,-0.0176313,6.3e-06,3.6e-05,0.203,0.57,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_136_P_85_51_30,progress,-0.02261335,ours,-0.022659,9.1e-06,4.6e-05,0.202,0.55,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_184_P_115_69_30,progress,-0.0226226,ours,-0.0226681,7.9e-06,4.5e-05,0.201,0.55,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG2D/square_114_P_57_57_20,entered,-0.04624734,ours,-0.0463398157,4.8e-06,9.2e-05,0.200,0.53,fixed-node level,size formula through fixed-node energies,size law -0.0462901
+HEG3D/sc_54_P_27_27_10,progress,-0.054448,listed,-0.05455661,1.2e-05,0.00011,0.199,0.69,method shares,joint fit of what 12 published states miss,
+QDot2D/harmonic_5_O_3_2_w0.28,unscorable,5.5448,listed VMC,5.5338,1.0e-04,0.011,0.198,,corrected,work queue of 24 December: not a ranked job; CI gives 5.577656 at S=4; S=8 costs 2.9 core-hours and may just miss,
+Heisenberg/triangular_144_P,untouched,-0.5514765,listed,-0.552567,,0.0011,0.198,,size law,neighbouring lattice sizes,
+HEG3D/fcc_188_P_141_47_30,progress,-0.0226038,ours,-0.0226475,7.4e-06,4.4e-05,0.193,0.56,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+Atom/O_q0_s2_sto3g,unscorable,-73.6618,listed Hartree-Fock,-73.8041502,2.0e-12,0.14,0.193,,corrected,"work queue of 24 December: listed value is for the low-spin state; no correlation energy; deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for",
+HEG3D/fcc_229_P_229_0_100,progress,-0.007665,ours,-0.0076798,1.7e-06,1.5e-05,0.193,0.71,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.00766693
+HEG3D/fcc_140_P_105_35_30,progress,-0.0225887,ours,-0.0226323,9.2e-06,4.4e-05,0.193,0.56,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/bcc_27_P_27_0_5,untouched,-0.057691,listed,-0.05780231,4.1e-05,0.00011,0.193,1.03,method shares,joint fit of what 3 published states miss,
+HEG3D/sc_66_P_33_33_5,passed,-0.0771165,ours,-0.07726396,3.6e-05,0.00015,0.191,0.59,method shares,joint fit of what 3 published states miss,size law -0.0773436
+HEG3D/fcc_274_P_137_137_30,progress,-0.0226237,ours,-0.0226669,8.1e-06,4.3e-05,0.191,0.51,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+J1J2/triangular_100_P_0.125,untouched,-0.510976167,scidis,-0.51195,3.7e-04,0.00097,0.191,0.42,near-exact reference,VMC ,size law -0.512851
+HEG2D/square_113_P_113_0_75,entered,-0.013444,ours,-0.0134693406,,2.5e-05,0.188,1.10,size law,"electron-gas size formula, best sibling cell",
+HEG3D/sc_54_P_27_27_15,entered,-0.04036462,ours,-0.04044054,9.0e-06,7.6e-05,0.188,0.62,method shares,joint fit of what 2 published states miss,
+HEG3D/bcc_27_P_27_0_30,progress,-0.022541,listed,-0.02258312,8.6e-06,4.2e-05,0.187,0.99,method shares,joint fit of what 4 published states miss,
+Heisenberg/shuriken_96_P,passed,-0.43998185,ours,-0.4408,3.0e-04,0.00082,0.186,,corrected,work queue of 24 December: rival PR 247: -0.439222(43),
+HEG3D/fcc_232_P_145_87_30,progress,-0.0226117,ours,-0.0226536,8.1e-06,4.2e-05,0.185,0.50,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/fcc_232_P_145_87_40,progress,-0.0176018,ours,-0.0176341,5.9e-06,3.2e-05,0.184,0.48,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/sc_14_P_7_7_3,entered,-0.07429423,ours,-0.07443024,4.2e-05,0.00014,0.183,0.49,near-exact reference,"coupled cluster, triples scaled",
+HEG3D/sc_246_P_123_123_1,entered,0.59325739,ours,0.5922,4.0e-04,0.0011,0.178,1.95,corrected,"work queue of 24 December: target of targets.csv is about 0.0004 to 0.0008 too high, see Corrections",method shares 0.593045
+HEG3D/sc_54_P_27_27_5,progress,-0.07909,listed,-0.0792306,1.8e-05,0.00014,0.178,0.61,method shares,joint fit of what 12 published states miss,
+J1J2/square_100_P_0.6,untouched,-0.47839,listed,-0.479228,2.2e-04,0.00084,0.175,0.47,method shares,joint fit of what 12 published states miss,size law -0.47889
+J1J2/square_144_O_0.2,untouched,-0.568615,listed,-0.5696,2.0e-04,0.00099,0.173,0.50,corrected,work queue of 24 December: second way for the cells of job 5; needs new code for scoring,method shares -0.568961
+HEG3D/bcc_27_P_27_0_50,progress,-0.014478,listed,-0.01450286,4.8e-06,2.5e-05,0.172,0.83,method shares,joint fit of what 4 published states miss,
+HEG3D/sc_114_P_57_57_1,entered,0.59979823,ours,0.59877,6.0e-05,0.001,0.171,1.92,near-exact reference,ph-AFQMC ,method shares 0.599572; size law 0.599345
+HEG2D/square_114_P_57_57_50,entered,-0.01977236,ours,-0.0198059637,,3.4e-05,0.170,0.42,size law,"electron-gas size formula, best sibling cell",
+HEG3D/rect-3x3x2_36_P_18_18_5,untouched,-0.0756266667,listed,-0.07575509,9.0e-05,0.00013,0.170,0.50,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG3D/fcc_181_P_181_0_100,progress,-0.0076722,ours,-0.0076851,1.6e-06,1.3e-05,0.168,0.62,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.00767267
+HEG2D/square_114_P_57_57_30,entered,-0.03189357,ours,-0.0319471036,3.3e-06,5.4e-05,0.168,0.43,fixed-node level,size formula through fixed-node energies,size law -0.0319466
+Atom/B_q0_s1_sto3g,unscorable,-24.14899,listed Hartree-Fock,-24.1892649,2.0e-12,0.04,0.167,,corrected,"work queue of 24 December: deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue 46",
+HEG3D/sc_14_P_7_7_80,passed,-0.00950232655,ours,-0.00951814,1.2e-06,1.6e-05,0.166,0.48,method shares,joint fit of what 2 published states miss,
+HEG3D/sc_14_P_7_7_70,passed,-0.0107486505,ours,-0.01076645,1.4e-06,1.8e-05,0.166,0.49,method shares,joint fit of what 2 published states miss,
+J1J2/square_144_P_0.6,untouched,-0.47715,listed,-0.477934,2.3e-04,0.00078,0.164,0.44,method shares,"joint fit of what 2 published states miss, only one kind of state tried, so the room may be larger",size law -0.47768
+HEG3D/sc_14_P_7_7_9,entered,-0.0593108,ours,-0.05940776,1.5e-05,9.7e-05,0.163,0.60,method shares,joint fit of what 2 published states miss,
+HEG3D/sc_54_P_27_27_20,progress,-0.0320524,listed,-0.03210469,7.1e-06,5.2e-05,0.163,0.52,method shares,joint fit of what 12 published states miss,
+Hchain/chain_50_O_R2_none,untouched,-0.56342,ours,-0.564336757,2.0e-04,0.00092,0.163,,size law,fixed-node value minus its error per atom at 10 atoms,
+Heisenberg/kagome-12x12_432_P,untouched,-0.435813,listed,-0.43652,1.2e-03,0.00071,0.162,,near-exact reference,VMC ,
+HEG3D/fcc_137_P_137_0_100,entered,-0.0076742,ours,-0.0076866,1.6e-06,1.2e-05,0.162,0.60,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/sc_54_P_27_27_7.5,entered,-0.06548776,ours,-0.06559339,1.4e-05,0.00011,0.161,0.57,method shares,joint fit of what 2 published states miss,
+HEG3D/fcc_181_P_181_0_80,progress,-0.0094256,ours,-0.0094406,2.0e-06,1.5e-05,0.159,0.61,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.00942576
+HEG3D/fcc_181_P_181_0_70,progress,-0.0106496,ours,-0.0106664,2.2e-06,1.7e-05,0.158,0.61,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0106821
+HEG3D/sc_14_P_7_7_60,passed,-0.01238213,ours,-0.01240151,1.6e-06,1.9e-05,0.157,0.47,method shares,joint fit of what 2 published states miss,
+HEG3D/sc_54_P_27_27_4,entered,-0.08236357,ours,-0.08249217,2.1e-05,0.00013,0.156,0.51,method shares,joint fit of what 2 published states miss,
+HEG3D/sc_14_P_7_7_8,entered,-0.06390167,ours,-0.06400124,1.6e-05,0.0001,0.156,0.58,method shares,joint fit of what 2 published states miss,
+HEG3D/sc_54_P_27_27_3,entered,-0.07508084,ours,-0.07519768,2.5e-05,0.00012,0.156,0.41,method shares,joint fit of what 2 published states miss,
+HEG3D/fcc_137_P_137_0_70,entered,-0.0106529,ours,-0.0106693,2.2e-06,1.6e-05,0.154,0.60,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0106847
+HEG3D/fcc_137_P_137_0_80,entered,-0.00942819,ours,-0.0094427,2.0e-06,1.5e-05,0.154,0.59,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+J1J2/square_64_P_0.52,untouched,-0.49436991,listed,-0.495127,5.4e-04,0.00076,0.153,0.32,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+Hubbard/square_1024_P_448_8,untouched,-0.758727,listed,-0.759876,2.7e-04,0.0011,0.151,0.70,method shares,joint fit of what 6 published states miss,size law -0.759847
+HEG3D/fcc_137_P_137_0_60,entered,-0.0122517,ours,-0.0122702,2.6e-06,1.8e-05,0.151,0.60,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+J1J2/square_64_P_0.9,untouched,-0.637518,listed,-0.638475,4.1e-04,0.00096,0.150,0.51,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+J1J2/square_100_P_0.55,untouched,-0.48693,listed,-0.48766,6.0e-05,0.00073,0.150,0.34,corrected,extrapolation of Hu and others,near-exact reference -0.488; size law -0.48708
+HEG3D/fcc_137_P_137_0_50,entered,-0.0144297,ours,-0.0144513,3.1e-06,2.2e-05,0.150,0.61,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0144681
+HEG2D/square_90_P_45_45_30,entered,-0.031905,ours,-0.0319527516,3.6e-06,4.8e-05,0.150,0.38,fixed-node level,size formula through fixed-node energies,size law -0.0319572
+J1J2/honeycomb-7x7_98_P_0.2,untouched,-0.453940583,scidis,-0.454611,7.1e-04,0.00067,0.148,0.29,method shares,joint fit of what 3 published states miss,
+HEG3D/fcc_181_P_181_0_50,progress,-0.0144255,ours,-0.0144467,3.0e-06,2.1e-05,0.147,0.60,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0144637
+Hubbard/square_256_P_114_6,untouched,-0.840579,listed,-0.841808,2.5e-04,0.0012,0.146,0.84,method shares,joint fit of what 2 published states miss,
+HEG3D/sc_14_P_7_7_7,entered,-0.06904157,ours,-0.0691423,1.7e-05,0.0001,0.146,0.54,method shares,joint fit of what 2 published states miss,
+HEG3D/fcc_181_P_181_0_60,progress,-0.0122481,ours,-0.0122659,2.6e-06,1.8e-05,0.145,0.58,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0122484
+HEG3D/bcc_27_P_27_0_10,progress,-0.05032,listed,-0.05039246,2.5e-05,7.2e-05,0.144,0.91,method shares,joint fit of what 3 published states miss,
+J1J2/square_324_P_0.4,progress,-0.52259,listed,-0.52333,2.2e-04,0.00074,0.142,0.33,near-exact reference,VMC ,
+HEG3D/sc_14_P_7_7_4,entered,-0.08283437,ours,-0.08294938,5.2e-05,0.00012,0.139,0.47,near-exact reference,"coupled cluster, triples scaled",
+Heisenberg/shuriken_216_P,passed,-0.43949113,ours,-0.4401,3.0e-04,0.00061,0.139,,corrected,work queue of 24 December: ,
+HEG3D/sc_14_P_7_7_40,passed,-0.01783063,ours,-0.0178551,,2.4e-05,0.137,0.43,curvature,"energy is concave in the coupling: smallest corrections that restore it (their weighted sum is proven, the split between cells is not)",method shares -0.0178859
+HEG3D/rect-3x3x2_36_P_18_18_10,untouched,-0.0537396389,listed,-0.05381283,4.9e-05,7.3e-05,0.136,0.43,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG3D/sc_14_P_7_7_6,entered,-0.07459483,ours,-0.07469635,1.7e-05,0.0001,0.136,0.50,method shares,joint fit of what 2 published states miss,
+HEG3D/fcc_181_P_181_0_40,progress,-0.0175688,ours,-0.0175927,3.8e-06,2.4e-05,0.136,0.57,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG2D/square_74_P_37_37_20,entered,-0.04629552,ours,-0.0463583,2.9e-06,6.3e-05,0.136,0.36,fixed-node level,fixed-node energy of this cell,size law -0.0463214
+J1J2/square_144_P_0.55,untouched,-0.486068,listed,-0.486726,1.2e-04,0.00066,0.135,0.31,method shares,joint fit of what 4 published states miss,size law -0.486308
+HEG3D/sc_14_P_7_7_90,passed,-0.00852192,ours,-0.00853339,9.3e-07,1.1e-05,0.135,0.39,method shares,joint fit of what 2 published states miss,
+J1J2/square_196_P_0.6,untouched,-0.47678,listed,-0.477415,2.1e-04,0.00063,0.133,0.36,method shares,"joint fit of what 2 published states miss, only one kind of state tried, so the room may be larger",size law -0.47707
+J1J2/square_324_P_0.5,progress,-0.496513,listed,-0.49717,3.2e-04,0.00066,0.132,0.27,near-exact reference,VMC ,size law -0.496853
+Hchain/chain_10_O_R1_none,progress,-0.442072,team scidis,-0.442654807,2.5e-04,0.00058,0.132,,near-exact reference,published extrapolated references,
+QDot2D/harmonic_4_O_3_1_w0.28,unscorable,3.7194,listed VMC,3.7145,1.0e-04,0.0049,0.132,,corrected,"work queue of 24 December: 3.724765 at S=5 today; deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue 46",
+Hchain/chain_50_O_R1.4_none,untouched,-0.541139,ours,-0.541849239,2.0e-04,0.00071,0.131,,size law,fixed-node value minus its error per atom at 10 atoms,
+Hubbard/square_144_P_58_4,progress,-1.10764815,listed,-1.109095,6.1e-04,0.0014,0.131,1.02,method shares,joint fit of what 2 published states miss,
+Hubbard/square_256_P_112_6,untouched,-0.865923,listed,-0.867051,2.3e-04,0.0011,0.130,0.73,method shares,joint fit of what 2 published states miss,
+J1J2/square_324_P_0.45,progress,-0.50874,listed,-0.5094,2.0e-04,0.00066,0.130,0.28,near-exact reference,VMC ,curvature -0.50909
+HEG3D/fcc_181_P_181_0_30,progress,-0.0225101,ours,-0.0225393,5.1e-06,2.9e-05,0.130,0.57,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0225559
+Hchain/chain_30_O_R1.4_none,entered,-0.5423799,ours,-0.543079553,2.0e-04,0.0007,0.129,,size law,fixed-node value minus its error per atom at 10 atoms,
+HEG3D/fcc_137_P_137_0_40,entered,-0.01757504,ours,-0.0175973,3.8e-06,2.2e-05,0.127,0.53,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",
+HEG3D/sc_54_P_27_27_50,progress,-0.0145015,listed,-0.01451982,2.1e-06,1.8e-05,0.126,0.36,method shares,joint fit of what 3 published states miss,
+HEG3D/fcc_137_P_137_0_30,entered,-0.0225194,ours,-0.0225477,5.1e-06,2.8e-05,0.126,0.55,moved to Gamma,"listed fixed-node value with the shell shift put back, less what its zeros cost",size law -0.0225651
+HEG3D/sc_66_P_33_33_1,passed,0.5709571,entry 206 by scidis,0.570242545,,0.00071,0.125,1.51,size law,"electron-gas size formula, best sibling cell",
+HEG3D/sc_14_P_7_7_5,entered,-0.079932,ours,-0.0800301,5.9e-05,9.8e-05,0.123,0.45,near-exact reference,"coupled cluster, triples scaled",
+J1J2/square_196_P_0.4,untouched,-0.52287,listed,-0.52351,1.9e-04,0.00064,0.122,0.29,near-exact reference,VMC ,size law -0.523
+Hchain/chain_10_O_R1.4_ccpvqz,untouched,-0.547831979,listed,-0.548482384,1.5e-04,0.00065,0.119,,near-exact reference,published MRCI and AFQMC,
+HEG2D/square_69_P_69_0_75,passed,-0.01345929,ours,-0.0134749453,,1.6e-05,0.116,0.68,size law,"electron-gas size formula, best sibling cell",
+J1J2/square_100_P_0.9,untouched,-0.63417,listed,-0.6349,2.5e-04,0.00073,0.115,0.39,method shares,joint fit of what 5 published states miss,
+Heisenberg/kagome-16x16_768_P,untouched,-0.43521,listed,-0.43571,,0.0005,0.115,,size law,neighbouring lattice sizes,
+Hubbard/square_64_P_25_4,progress,-1.1311,ours,-1.132385,3.7e-04,0.0013,0.114,0.92,method shares,joint fit of what 5 published states miss,
+J1J2/square_100_P_0.65,untouched,-0.494672,listed,-0.495232,1.5e-04,0.00056,0.113,0.33,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+Hchain/chain_30_O_R2_none,entered,-0.5636354,ours,-0.564272827,2.0e-04,0.00064,0.113,,size law,fixed-node value minus its error per atom at 10 atoms,
+HEG3D/sc_162_P_81_81_1,entered,0.55508541,ours,0.55446,,0.00063,0.113,1.29,corrected,"work queue of 24 December: target of targets.csv is about 0.0004 to 0.0008 too high, see Corrections",method shares 0.554891; size law 0.55446
+HEG2D/square_42_P_21_21_5,entered,-0.15071061,ours,-0.15088016,,0.00017,0.113,0.34,size law,"electron-gas size formula, best sibling cell",
+J1J2/square_256_P_0.6,untouched,-0.47656,listed,-0.477096,2.0e-04,0.00054,0.112,0.30,method shares,"joint fit of what 2 published states miss, only one kind of state tried, so the room may be larger",size law -0.47673
+Atom/C_q1_s1_sto3g,unscorable,-36.87037,listed Hartree-Fock,-36.9116539,2.0e-12,0.041,0.112,,corrected,"work queue of 24 December: deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue 46",
+Heisenberg/kagome-8x8_192_P,untouched,-0.436252,listed,-0.43674,4.5e-04,0.00049,0.112,,near-exact reference,VMC ,
+HEG3D/rect-3x3x2_36_P_18_18_30,untouched,-0.0227255444,listed,-0.02275047,1.1e-05,2.5e-05,0.110,0.31,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG3D/sc_19_P_19_0_5,progress,-0.0672682,ours,-0.06734128,1.4e-05,7.3e-05,0.109,0.72,method shares,joint fit of what 5 published states miss,
+Hubbard/square_144_P_60_2,progress,-1.29573,ours,-1.297136,7.5e-04,0.0014,0.109,3.14,method shares,joint fit of what 2 published states miss,
+Hchain/chain_10_O_R1.6_ccpvqz,untouched,-0.562025213,listed,-0.562635014,1.5e-04,0.00061,0.109,,near-exact reference,published MRCI and AFQMC,
+J1J2/square_256_P_0.55,progress,-0.48565,listed,-0.486172,1.2e-04,0.00052,0.107,0.25,method shares,joint fit of what 4 published states miss,
+J1J2/square_196_P_0.45,untouched,-0.50899,listed,-0.50953,1.6e-04,0.00054,0.106,0.23,near-exact reference,VMC ,curvature -0.50933
+J1J2/square_64_P_0.65,untouched,-0.498312,listed,-0.498838,1.9e-04,0.00053,0.106,0.30,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+J1J2/square_64_P_0.4,untouched,-0.525653,listed,-0.5262,5.0e-04,0.00055,0.104,0.24,near-exact reference,DMRG ,
+HEG3D/sc_19_P_19_0_10,progress,-0.0528624,listed,-0.05291697,1.0e-05,5.5e-05,0.103,0.73,method shares,joint fit of what 5 published states miss,
+Hubbard/square_100_P_40_4,progress,-1.11260535,listed,-1.113741,4.4e-04,0.0011,0.102,0.83,method shares,joint fit of what 3 published states miss,
+HEG3D/sc_27_P_27_0_5,progress,-0.0665523,listed,-0.0666191,1.5e-05,6.7e-05,0.100,0.69,method shares,joint fit of what 3 published states miss,
+Hubbard/rectangular-4x16_64_P_28_8,untouched,-0.766455,listed,-0.76722,2.3e-04,0.00077,0.100,0.42,near-exact reference,VMC ,
+Hchain/chain_10_O_R1.8_ccpvqz,untouched,-0.565417121,listed,-0.565967819,1.5e-04,0.00055,0.097,,near-exact reference,published MRCI and AFQMC,
+J1J2/square_196_P_0.5,untouched,-0.49674,listed,-0.49722,2.5e-04,0.00048,0.097,0.19,near-exact reference,VMC ,size law -0.49708
+Hchain/chain_10_O_R2_ccpvqz,untouched,-0.56303301,listed,-0.563573084,1.5e-04,0.00054,0.096,,near-exact reference,published MRCI and AFQMC,
+J1J2/square_100_P_0.44,untouched,-0.51273,listed,-0.513221,1.6e-04,0.00049,0.096,0.21,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+J1J2/square_64_P_1,untouched,-0.700508,listed,-0.70116,2.7e-04,0.00065,0.093,0.32,method shares,joint fit of what 2 published states miss,
+J1J2/square_144_P_0.45,untouched,-0.50934775,jquesnelle,-0.509811,,0.00046,0.091,0.20,corrected,work queue of 24 December: target rule: method shares (the curvature rule gives the weaker -0.509465),curvature -0.509465; method shares -0.509811
+HEG3D/rect-3x3x2_36_P_18_18_50,untouched,-0.0144979472,listed,-0.01451107,3.7e-06,1.3e-05,0.091,0.25,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG3D/sc_14_P_7_7_20,entered,-0.032490732,ours,-0.03251999,7.8e-06,2.9e-05,0.090,0.30,method shares,joint fit of what 6 published states miss,
+Hchain/chain_50_O_R1.8_none,untouched,-0.565177,ours,-0.565681739,2.0e-04,0.0005,0.089,,size law,fixed-node value minus its error per atom at 10 atoms,
+HEG2D/square_21_P_21_0_40,passed,-0.02449818,ours,-0.024520021,3.1e-06,2.2e-05,0.089,0.57,fixed-node level,size formula through fixed-node energies,size law -0.0245206
+J1J2/square_256_P_0.45,untouched,-0.50893578,jquesnelle,-0.509385,,0.00045,0.088,0.19,corrected,work queue of 24 December: target rule: method shares (the curvature rule gives the weaker -0.509195),curvature -0.509195; method shares -0.509385
+Hchain/chain_30_O_R1.8_none,entered,-0.5652541,ours,-0.565749449,2.0e-04,0.0005,0.088,,size law,fixed-node value minus its error per atom at 10 atoms,
+J1J2/square_144_P_0.44,untouched,-0.51225,listed,-0.512688,1.3e-04,0.00044,0.086,0.19,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG2D/square_113_P_113_0_40,entered,-0.02441424,ours,-0.0244349599,2.4e-06,2.1e-05,0.085,0.54,fixed-node level,size formula through fixed-node energies,size law -0.0244367
+J1J2/square_324_P_0.6,progress,-0.47652,listed,-0.476924,1.8e-04,0.0004,0.085,0.23,method shares,"joint fit of what 2 published states miss, only one kind of state tried, so the room may be larger",
+HEG2D/square_69_P_69_0_20,passed,-0.04625997,ours,-0.0462990446,5.0e-06,3.9e-05,0.084,0.62,fixed-node level,size formula through fixed-node energies,size law -0.0462845
+Hchain/chain_30_O_R1.6_none,entered,-0.5602327,ours,-0.56068678,2.0e-04,0.00045,0.081,,size law,fixed-node value minus its error per atom at 10 atoms,
+J1J2/square_196_P_0.44,untouched,-0.512,listed,-0.512414,1.1e-04,0.00041,0.081,0.18,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+J1J2/square_144_P_0.5,untouched,-0.496989,listed,-0.49739,6.1e-05,0.0004,0.081,0.16,method shares,joint fit of what 4 published states miss,size law -0.497339
+HEG3D/sc_19_P_19_0_20,untouched,-0.03201095,listed,-0.03203675,5.7e-06,2.6e-05,0.081,0.51,method shares,joint fit of what 4 published states miss,
+Hchain/chain_10_O_R2.4_ccpvqz,untouched,-0.550911803,listed,-0.551353702,1.5e-04,0.00044,0.080,,near-exact reference,published MRCI and AFQMC,
+J1J2/square_100_P_0.48,untouched,-0.50231,listed,-0.50271,1.1e-04,0.0004,0.080,0.16,method shares,"joint fit of what 2 published states miss, only one kind of state tried, so the room may be larger",
+HEG3D/sc_27_P_27_0_10,progress,-0.0526015,listed,-0.05264286,1.1e-05,4.1e-05,0.079,0.57,method shares,joint fit of what 3 published states miss,
+HEG2D/square_69_P_69_0_40,entered,-0.0244325,ours,-0.0244515299,2.5e-06,1.9e-05,0.078,0.50,fixed-node level,size formula through fixed-node energies,size law -0.0244529
+J1J2/square_256_P_0.44,untouched,-0.51188,listed,-0.512264,1.1e-04,0.00038,0.075,0.17,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+Hubbard/square_36_P_12_4,untouched,-1.18409919,listed,-1.184979,4.2e-04,0.00088,0.074,0.72,method shares,joint fit of what 2 published states miss,
+J1J2/square_324_P_0.44,untouched,-0.51179,listed,-0.512167,1.1e-04,0.00038,0.074,0.16,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+Hubbard/rectangular-4x16_64_PO_26_8,progress,-0.853,listed,-0.853625,2.2e-04,0.00062,0.073,0.29,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG3D/rect-3x3x2_36_P_18_18_80,untouched,-0.00945619722,listed,-0.0094631,7.7e-07,6.9e-06,0.073,0.19,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG2D/square_57_P_57_0_30,passed,-0.03190969,ours,-0.03193267,3.3e-06,2.3e-05,0.072,0.49,fixed-node level,size formula through fixed-node energies,size law -0.0319409
+HEG3D/rect-3x3x2_36_P_18_18_100,untouched,-0.007697,arXiv:2612.26837,-0.0077025,1.0e-06,5.5e-06,0.071,0.18,lattice vibrations,phonons and anharmonic term; the listed states are liquids,
+HEG2D/square_57_P_57_0_20,passed,-0.04622311,ours,-0.0462557667,4.8e-06,3.3e-05,0.071,0.52,fixed-node level,size formula through fixed-node energies,size law -0.0462412
+J1J2/square_100_O_0.6,passed,-0.467855211,ours,-0.468185,2.0e-04,0.00033,0.070,0.15,method shares,joint fit of what 6 published states miss,
+Hchain/chain_30_O_R2.4_none,entered,-0.5522465,ours,-0.55263432,2.0e-04,0.00039,0.070,,size law,fixed-node value minus its error per atom at 10 atoms,
+HEG3D/rect-3x3x2_36_P_18_18_86.6,untouched,-0.00879025833,listed,-0.00879629,5.6e-07,6e-06,0.069,0.18,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+J1J2/square_64_P_0.8,untouched,-0.57731,listed,-0.577705,1.7e-04,0.0004,0.068,0.22,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+J1J2/square_100_P_0.46,untouched,-0.50744,listed,-0.507787,1.2e-04,0.00035,0.068,0.15,method shares,"joint fit of what 2 published states miss, only one kind of state tried, so the room may be larger",
+HEG3D/rect-3x3x2_36_P_18_18_86.9,untouched,-0.00876228333,listed,-0.00876826,5.6e-07,6e-06,0.068,0.18,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+Hchain/chain_50_O_R1.6_none,untouched,-0.559848,ours,-0.560224727,2.0e-04,0.00038,0.067,,size law,fixed-node value minus its error per atom at 10 atoms,
+HEG3D/rect-3x3x2_36_P_18_18_87.1,untouched,-0.00874382222,listed,-0.00874969,5.5e-07,5.9e-06,0.067,0.17,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+J1J2/square_144_O_0.4,untouched,-0.5110925,listed,-0.511427,1.6e-04,0.00033,0.065,0.15,method shares,joint fit of what 3 published states miss,
+QDot2D/harmonic_2_O_1_1_w0.166667,unscorable,0.33355,listed,0.333333333,,0.00022,0.065,,exact,"two electrons, solved exactly by two methods",
+Hchain/chain_10_O_R2.8_ccpvqz,untouched,-0.536713102,listed,-0.537051438,1.5e-04,0.00034,0.063,,near-exact reference,published MRCI and AFQMC,
+HEG3D/sc_114_P_57_57_0.5,entered,3.48668227,ours,3.48453,8.0e-05,0.0022,0.062,3.33,near-exact reference,ph-AFQMC ,size law 3.48423
+Hchain/chain_50_O_R3.6_none,untouched,-0.51583,ours,-0.51614333,2.0e-04,0.00031,0.061,,size law,fixed-node value minus its error per atom at 10 atoms,
+HEG3D/fcc_130_P_65_65_30,entered,-0.02270067,arXiv:2612.26837,-0.02271439,3.7e-06,1.4e-05,0.060,0.16,near-exact reference,neural states and their variance (arXiv:2612.26837),
+ShastrySutherland/square_196_P_J0.8_Jd1,untouched,-0.448929,listed,-0.4492,8.1e-05,0.00027,0.060,,near-exact reference,VMC ,
+HEG2D/square_37_P_37_0_40,passed,-0.02445297,ours,-0.0244677176,2.5e-06,1.5e-05,0.060,0.39,fixed-node level,size formula through fixed-node energies,size law -0.0244691
+J1J2/triangular_144_P_0.125,untouched,-0.51218,listed,-0.512488,1.8e-04,0.00031,0.060,0.13,method shares,joint fit of what 2 published states miss,
+J1J2/square_100_P_0.7,untouched,-0.519035,listed,-0.519347,9.4e-05,0.00031,0.060,0.18,method shares,joint fit of what 6 published states miss,
+Hchain/chain_50_O_R2.8_none,untouched,-0.538133,ours,-0.538456247,2.0e-04,0.00032,0.060,,size law,fixed-node value minus its error per atom at 10 atoms,
+J1J2/square_196_P_0.48,untouched,-0.50159,listed,-0.50189,5.9e-05,0.0003,0.060,0.12,method shares,"joint fit of what 2 published states miss, only one kind of state tried, so the room may be larger",
+HEG3D/sc_27_P_27_0_30,untouched,-0.0228184,listed,-0.02283187,3.4e-06,1.3e-05,0.059,0.34,method shares,joint fit of what 2 published states miss,
+J1J2/square_100_P_1.2,untouched,-0.82565,listed,-0.826135,5.1e-04,0.00048,0.059,0.21,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+Hubbard/square_256_P_114_4,untouched,-1.008494,listed,-1.009086,1.4e-04,0.00059,0.059,0.52,method shares,joint fit of what 2 published states miss,
+HEG3D/sc_27_P_27_0_90,untouched,-0.00853156,listed,-0.00853649,1.1e-06,4.9e-06,0.058,0.27,method shares,joint fit of what 2 published states miss,
+J1J2/square_64_P_0.55,untouched,-0.48882,listed,-0.4891,4.7e-04,0.00028,0.057,0.13,near-exact reference,DMRG ,
+J1J2/square_144_P_0.46,untouched,-0.50697,listed,-0.507257,8.5e-05,0.00029,0.057,0.12,method shares,"joint fit of what 2 published states miss, only one kind of state tried, so the room may be larger",
+Heisenberg/square_2704_O,untouched,-0.660967,listed,-0.661339696,1.9e-07,0.00037,0.056,,exact,"size law through 14 exact simulation energies, open edges",size law -0.661337
+Hubbard/square_36_O_16_8,progress,-0.6573063,listed,-0.657675,1.8e-04,0.00037,0.056,0.24,near-exact reference,DMRG ,
+Heisenberg/square_2500_O,untouched,-0.660649,listed,-0.661017708,1.9e-07,0.00037,0.056,,exact,"size law through 14 exact simulation energies, open edges",size law -0.661019
+HEG2D/square_37_P_37_0_5,passed,-0.14464905,ours,-0.144729686,3.7e-05,8.1e-05,0.056,0.58,fixed-node level,size formula through fixed-node energies,size law -0.144681
+HEG2D/square_37_P_37_0_30,entered,-0.0319603,ours,-0.0319780893,3.3e-06,1.8e-05,0.056,0.38,fixed-node level,size formula through fixed-node energies,size law -0.0319855
+J1J2/square_100_O_0.5,progress,-0.486177511,ours,-0.486447,1.3e-04,0.00027,0.055,0.11,method shares,joint fit of what 6 published states miss,
+HEG2D/square_57_P_57_0_40,passed,-0.0244262,ours,-0.0244396708,2.5e-06,1.3e-05,0.055,0.35,fixed-node level,size formula through fixed-node energies,size law -0.0244415
+HEG3D/sc_7_P_7_0_10,progress,-0.0531436,listed,-0.05317264,1.1e-05,2.9e-05,0.055,0.47,exact,"full diagonalization, basis error from coupled cluster",
+J1J2/square_256_P_0.48,untouched,-0.50147,listed,-0.501742,5.5e-05,0.00027,0.054,0.11,method shares,"joint fit of what 2 published states miss, only one kind of state tried, so the room may be larger",
+Heisenberg/triangular_324_P,untouched,-0.551703,listed,-0.552,8.9e-05,0.0003,0.054,,near-exact reference,VMC ,size law -0.551813
+J1J2/square_100_P_0.8,untouched,-0.57413,listed,-0.574439,9.5e-05,0.00031,0.054,0.18,method shares,joint fit of what 10 published states miss,
+ShastrySutherland/square_324_P_J0.8_Jd1,untouched,-0.448859,listed VMC Transformer,-0.4491,1.0e-04,0.00024,0.054,,corrected,"work queue of 24 December: needs a GPU, not for 4 cores",
+J1J2/square_100_P_1,untouched,-0.6967,listed,-0.697073,1.3e-04,0.00037,0.054,0.19,method shares,joint fit of what 10 published states miss,
+Hchain/chain_30_O_R2.8_none,entered,-0.538039,ours,-0.538325395,2.0e-04,0.00029,0.053,,size law,fixed-node value minus its error per atom at 10 atoms,
+Hchain/chain_50_O_R2.4_none,untouched,-0.552478,ours,-0.552770514,2.0e-04,0.00029,0.053,,size law,fixed-node value minus its error per atom at 10 atoms,
+Heisenberg/square_2116_O,untouched,-0.659941,listed,-0.660290387,1.9e-07,0.00035,0.053,,exact,"size law through 14 exact simulation energies, open edges",size law -0.660291
+J1J2/square_64_P_0.45,untouched,-0.511331,listed,-0.5116,4.3e-04,0.00027,0.053,0.11,near-exact reference,DMRG ,
+Heisenberg/triangular_576_P,untouched,-0.551602,listed,-0.55189,8.6e-05,0.00029,0.052,,near-exact reference,VMC ,
+ShastrySutherland/square_144_P_J0.8_Jd1,untouched,-0.449078,listed,-0.44931,7.0e-05,0.00023,0.052,,near-exact reference,VMC ,
+J1J2/square_324_P_0.48,untouched,-0.50139,listed,-0.501647,5.5e-05,0.00026,0.051,0.11,method shares,"joint fit of what 2 published states miss, only one kind of state tried, so the room may be larger",
+Heisenberg/triangular_1764_P,untouched,-0.551429,listed,-0.55171,8.4e-05,0.00028,0.051,,near-exact reference,VMC ,
+Hubbard/square_64_P_22_4,untouched,-1.18513552,listed,-1.185725,3.3e-04,0.00059,0.050,0.46,method shares,joint fit of what 3 published states miss,
+J1J2/square_196_P_0.46,untouched,-0.50675,listed,-0.507001,7.3e-05,0.00025,0.050,0.11,method shares,"joint fit of what 2 published states miss, only one kind of state tried, so the room may be larger",
+HEG3D/sc_54_P_27_27_1,progress,0.529602,ours,0.52934038,1.7e-04,0.00026,0.049,0.66,near-exact reference,"coupled cluster, triples scaled",
+Heisenberg/triangular_900_P,untouched,-0.551528,listed,-0.5518,8.2e-05,0.00027,0.049,,near-exact reference,VMC ,
+J1J2/square_100_P_1.5,untouched,-1.02371,listed,-1.024211,5.3e-04,0.0005,0.049,0.18,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG3D/sc_27_P_27_0_70,untouched,-0.01074986,listed,-0.01075511,1.1e-06,5.3e-06,0.049,0.24,method shares,joint fit of what 2 published states miss,
+ShastrySutherland/square_256_P_J0.8_Jd1,untouched,-0.448881,listed VMC Transformer,-0.4491,1.0e-04,0.00022,0.049,,corrected,"work queue of 24 December: needs a GPU, not for 4 cores",
+Hubbard/square_256_P_112_4,untouched,-1.029162,listed,-1.029662,1.2e-04,0.0005,0.049,0.42,method shares,joint fit of what 2 published states miss,
+HEG2D/square_58_P_29_29_1,entered,-0.20562147,ours,-0.205721361,3.7e-04,0.0001,0.049,0.09,fixed-node level,"size formula through states with better zeros, less what a trained state misses",
+HEG2D/square_18_P_9_9_2,entered,-0.2721684,ours,-0.2723,2.0e-04,0.00013,0.048,0.16,corrected,the same state misses 0.08% of the correlation energy at rs 1; two independent states agree within 0.24 mHa,dense limit -0.27382
+Hchain/chain_10_O_R1.2_none,progress,-0.5145961,team scidis,-0.514841093,2.8e-04,0.00024,0.048,,near-exact reference,published extrapolated references,
+HEG2D/square_37_P_37_0_20,entered,-0.0463229,ours,-0.0463449426,5.1e-06,2.2e-05,0.048,0.35,fixed-node level,size formula through fixed-node energies,size law -0.0463304
+J1J2/square_64_P_0.5,untouched,-0.498963477,listed,-0.4992,5.1e-04,0.00024,0.047,0.09,near-exact reference,DMRG ,
+Heisenberg/square_1936_O,untouched,-0.659565,listed,-0.659877544,2.0e-07,0.00031,0.047,,exact,"size law through 14 exact simulation energies, open edges",size law -0.659875
+J1J2/square_324_P_0.46,untouched,-0.50651,listed,-0.50675,7.0e-05,0.00024,0.047,0.10,method shares,"joint fit of what 2 published states miss, only one kind of state tried, so the room may be larger",
+HEG2D/square_58_P_29_29_5,entered,-0.1497836,ours,-0.1498545,6.0e-06,7.1e-05,0.047,0.14,fixed-node level,fixed-node energy of this cell,
+Hchain/chain_10_O_R3.2_ccpvqz,untouched,-0.52434126,listed,-0.524588515,1.5e-04,0.00025,0.047,,near-exact reference,published MRCI and AFQMC,
+J1J2/square_256_P_0.46,untouched,-0.50662,listed,-0.506851,6.9e-05,0.00023,0.046,0.10,method shares,"joint fit of what 2 published states miss, only one kind of state tried, so the room may be larger",
+Heisenberg/triangular_108_P,untouched,-0.55315,listed VMC GCNN,-0.5534,3.0e-04,0.00025,0.045,,corrected,work queue of 24 December: listed graph network misses about 0.05 percent,
+Heisenberg/triangular_768_P,untouched,-0.5515531,listed VMC ViT,-0.5518,1.0e-04,0.00025,0.045,,corrected,work queue of 24 December: listed transformer misses 0.04 percent of the energy,
+J1J2/triangular_108_P_0.125,untouched,-0.51268,listed,-0.512909,1.5e-04,0.00023,0.045,0.10,method shares,joint fit of what 4 published states miss,
+HEG3D/fcc_226_P_113_113_100,progress,-0.00768202,arXiv:2612.26837,-0.00768545,9.4e-07,3.4e-06,0.045,0.11,near-exact reference,neural states and their variance (arXiv:2612.26837),
+HEG2D/square_113_P_113_0_20,entered,-0.04622536,ours,-0.0462457909,4.6e-06,2e-05,0.044,0.33,fixed-node level,size formula through fixed-node energies,size law -0.0462312
+J1J2/square_144_O_0.3,untouched,-0.5388425,listed,-0.539075,1.2e-04,0.00023,0.043,0.11,method shares,joint fit of what 3 published states miss,
+J1J2/square_64_P_0.7,untouched,-0.522091,listed,-0.522316,9.4e-05,0.00023,0.043,0.13,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG3D/sc_14_P_7_7_100,progress,-0.00773024,listed,-0.00773357,1.3e-06,3.3e-06,0.043,0.12,exact,simulation without fixed nodes,
+HEG2D/square_69_P_69_0_5,passed,-0.14430234,ours,-0.14436433,3.4e-05,6.2e-05,0.043,0.44,fixed-node level,size formula through fixed-node energies,size law -0.144315
+HEG3D/sc_27_P_27_0_50,untouched,-0.01457976,listed,-0.01458588,1.6e-06,6.1e-06,0.042,0.22,method shares,joint fit of what 2 published states miss,
+QDot2D/harmonic_2_O_1_1_w0.1,unscorable,0.2204875,listed,0.220395944,,9.2e-05,0.042,,exact,"two electrons, solved exactly by two methods",
+Heisenberg/square_1600_O,untouched,-0.658657,listed,-0.658929141,1.9e-07,0.00027,0.041,,exact,"size law through 14 exact simulation energies, open edges",size law -0.658927
+Hubbard/rectangular-4x16_64_PO_28_8,progress,-0.750832813,listed,-0.751140625,1.5e-04,0.00031,0.041,0.18,near-exact reference,DMRG ,
+Heisenberg/triangular_1200_P,untouched,-0.5515283,listed VMC ViT,-0.55175,1.0e-04,0.00022,0.040,,corrected,work queue of 24 December: listed transformer misses 0.04 percent of the energy,
+HEG3D/sc_19_P_19_0_2,progress,0.0962353,ours,0.09619682,6.5e-05,3.8e-05,0.040,0.29,near-exact reference,"coupled cluster, triples scaled",
+Hchain/chain_10_O_R1.6_none,progress,-0.5629791,team scidis,-0.563202846,4.6e-05,0.00022,0.040,,near-exact reference,published extrapolated references,
+HEG2D/square_58_P_29_29_10,entered,-0.0855195,ours,-0.0855534,2.1e-05,3.4e-05,0.040,0.11,fixed-node level,"fixed-node energy of this cell, less what better zeros add",
+Hubbard/square_64_P_14_4,untouched,-1.07147806,listed,-1.071901,2.8e-04,0.00042,0.039,0.69,method shares,joint fit of what 2 published states miss,
+ShastrySutherland/square_400_O_J0.8_Jd1,untouched,-0.442928,listed VMC PEPS,-0.4431,1.0e-04,0.00017,0.039,,corrected,"work queue of 24 December: needs a GPU, not for 4 cores",
+HEG2D/square_21_P_21_0_5,entered,-0.146377057,ours,-0.146433331,1.3e-04,5.6e-05,0.038,0.40,fixed-node level,size formula through fixed-node energies,size law -0.146384
+HEG2D/square_57_P_57_0_5,passed,-0.14366784,ours,-0.143722674,2.7e-05,5.5e-05,0.038,0.39,fixed-node level,size formula through fixed-node energies,size law -0.143674
+Heisenberg/square_1296_O,untouched,-0.657523,listed,-0.65777217,1.9e-07,0.00025,0.038,,exact,"size law through 14 exact simulation energies, open edges",size law -0.657773
+HEG3D/fcc_130_P_65_65_100,entered,-0.0076868,arXiv:2612.26837,-0.00768971,7.9e-07,2.9e-06,0.038,0.09,near-exact reference,neural states and their variance (arXiv:2612.26837),
+Hchain/chain_10_O_R2_none,progress,-0.5638859,team scidis,-0.564095484,6.7e-05,0.00021,0.037,,near-exact reference,published extrapolated references,
+Hubbard/rectangular-4x16_64_PO_30_8,progress,-0.637875,listed,-0.638111,8.3e-05,0.00024,0.037,0.19,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG3D/sc_27_P_27_0_2,progress,0.0984247,ours,0.09839,5.0e-05,3.5e-05,0.035,0.28,near-exact reference,"coupled cluster, triples scaled",
+Hchain/chain_10_O_R1.4_none,progress,-0.5488783,team scidis,-0.549070999,1.5e-04,0.00019,0.035,,near-exact reference,published extrapolated references,
+Hchain/chain_10_O_R1.8_none,progress,-0.5663081,team scidis,-0.566506751,4.5e-05,0.0002,0.035,,near-exact reference,published extrapolated references,
+HEG2D/square_69_P_69_0_30,passed,-0.03194192,ours,-0.0319531136,3.3e-06,1.1e-05,0.035,0.24,fixed-node level,size formula through fixed-node energies,size law -0.0319606
+HEG3D/bcc_27_P_27_0_1,untouched,1.261547,listed,1.26111168,9.7e-05,0.00044,0.035,2.68,method shares,joint fit of what 3 published states miss,
+Heisenberg/square_900_O,untouched,-0.655241,listed,-0.655465653,1.6e-07,0.00022,0.034,,exact,"size law through 14 exact simulation energies, open edges",size law -0.655461
+HEG2D/square_113_P_113_0_5,entered,-0.1436939,ours,-0.143742959,1.6e-05,4.9e-05,0.034,0.35,fixed-node level,size formula through fixed-node energies,
+HEG2D/square_18_P_9_9_1,entered,-0.25867766,ours,-0.258765675,3.8e-04,8.8e-05,0.034,0.08,dense limit,"exact dense limit through third order, joined to the best energy at rs 1",size law -0.258756
+J1J2/square_100_O_0.4,progress,-0.509450464,ours,-0.50962,1.1e-04,0.00017,0.033,0.08,method shares,joint fit of what 4 published states miss,
+HEG3D/sc_38_P_19_19_1,entered,0.5246528,ours,0.52447834,2.1e-04,0.00017,0.033,0.41,near-exact reference,"coupled cluster, triples scaled",
+HEG2D/square_113_P_113_0_10,entered,-0.0845793,ours,-0.084607326,8.7e-06,2.8e-05,0.033,0.29,fixed-node level,size formula through fixed-node energies,size law -0.0845906
+HEG3D/sc_14_P_7_7_0.7,progress,1.5127511,ours,1.51225026,2.0e-05,0.0005,0.033,1.24,near-exact reference,"coupled cluster, triples scaled",
+Hchain/chain_50_O_R3.2_none,untouched,-0.52556,ours,-0.525732137,2.0e-04,0.00017,0.033,,size law,fixed-node value minus its error per atom at 10 atoms,
+HEG3D/sc_14_P_7_7_0.6,progress,2.2156089,ours,2.21488509,1.7e-05,0.00072,0.033,1.75,near-exact reference,"coupled cluster, triples scaled",
+Hchain/chain_10_O_R2.4_none,progress,-0.5516784,team scidis,-0.551854364,7.1e-05,0.00018,0.032,,near-exact reference,published extrapolated references,
+Heisenberg/triangular_1728_P,untouched,-0.551525,listed VMC ViT,-0.5517,1.0e-04,0.00017,0.032,,corrected,work queue of 24 December: listed transformer misses 0.03 percent of the energy,
+J1J2/square_100_P_0.45,untouched,-0.51001,listed,-0.51017,2.0e-05,0.00016,0.031,0.07,corrected,extrapolation of Hu and others,near-exact reference -0.511
+HEG2D/triangular_169_P_169_0_30,untouched,-0.03192077,listed,-0.0319306711,,9.9e-06,0.031,0.21,size law,"electron-gas size formula, best sibling cell",
+HEG3D/rect-3x3x2_36_P_18_18_87,untouched,-0.00875635,arXiv:2612.26837,-0.00875901,7.3e-07,2.7e-06,0.030,0.08,near-exact reference,neural states and their variance (arXiv:2612.26837),
+J1J2/square_144_P_0.48,untouched,-0.50183,listed,-0.50198,,0.00015,0.030,0.06,curvature,"energy is concave in the coupling: smallest corrections that restore it (their weighted sum is proven, the split between cells is not)",method shares -0.502162
+Hubbard/rectangular-4x16_64_PO_28_2,progress,-1.2611875,listed,-1.261562,1.5e-04,0.00037,0.030,0.80,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+Hubbard/rectangular-4x16_64_PO_30_2,progress,-1.21990625,listed,-1.220262,1.4e-04,0.00036,0.029,0.75,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+Heisenberg/triangular_300_P,untouched,-0.5516909,listed,-0.551851,,0.00016,0.029,,size law,neighbouring lattice sizes,
+HEG3D/sc_7_P_7_0_5,progress,-0.0664225,listed,-0.06644177,3.7e-06,1.9e-05,0.029,0.24,exact,"full diagonalization, basis error from coupled cluster",
+J1J2/square_100_O_0.8,passed,-0.51783708,ours,-0.517986,1.3e-04,0.00015,0.029,0.08,method shares,joint fit of what 6 published states miss,
+HEG2D/square_69_P_69_0_10,passed,-0.08475996,ours,-0.0847842383,1.1e-05,2.4e-05,0.029,0.25,fixed-node level,size formula through fixed-node energies,size law -0.0847675
+ShastrySutherland/square_100_P_J0.8_Jd1,untouched,-0.449342,listed,-0.44947,4.2e-05,0.00013,0.028,,near-exact reference,VMC ,
+Hchain/chain_10_O_R3.6_ccpvqz,untouched,-0.515022544,listed,-0.515167162,1.5e-04,0.00014,0.028,,near-exact reference,published MRCI and AFQMC,
+Hchain/chain_30_O_R3.6_none,progress,-0.515847,ours,-0.515989754,2.0e-04,0.00014,0.028,,size law,fixed-node value minus its error per atom at 10 atoms,
+HEG2D/square_57_P_57_0_10,entered,-0.08459854,ours,-0.0846217671,1.0e-05,2.3e-05,0.027,0.24,fixed-node level,size formula through fixed-node energies,size law -0.084605
+ShastrySutherland/square_64_P_J0.8_Jd1,untouched,-0.449829,listed,-0.44995,3.6e-05,0.00012,0.027,,near-exact reference,VMC ,
+J1J2/square_100_O_0.7,passed,-0.475003088,ours,-0.47513,9.7e-05,0.00013,0.027,0.07,method shares,joint fit of what 6 published states miss,
+Hubbard/rectangular-4x16_64_PO_26_2,progress,-1.28526563,listed,-1.285601,1.4e-04,0.00034,0.026,0.77,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+Hubbard/rectangular-4x16_64_O_28_8,progress,-0.6853698,listed,-0.685544,8.7e-05,0.00017,0.025,0.11,near-exact reference,DMRG ,
+J1J2/square_100_P_0.3,untouched,-0.556912,listed,-0.557047,4.5e-05,0.00013,0.024,0.07,method shares,joint fit of what 6 published states miss,
+Atom/Na_q0_s1_none_bfd,unscorable,-0.1821,listed FermiNet,-0.18214394,1.0e-08,4.4e-05,0.024,,corrected,"work queue of 24 December: deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue 46",
+J1J2/square_100_O_0.3,progress,-0.536188413,ours,-0.536317,8.7e-05,0.00013,0.024,0.06,method shares,joint fit of what 4 published states miss,
+HEG2D/square_21_P_21_0_75,passed,-0.01349676,ours,-0.013499771,,3e-06,0.022,0.13,size law,"electron-gas size formula, best sibling cell",
+J1J2/square_64_O_0.8,passed,-0.50546141,ours,-0.505572,1.2e-04,0.00011,0.022,0.06,method shares,joint fit of what 6 published states miss,
+HEG3D/sc_54_P_27_27_100,progress,-0.00769847,arXiv:2612.26837,-0.00770013,4.5e-07,1.7e-06,0.022,0.06,near-exact reference,neural states and their variance (arXiv:2612.26837),
+HEG2D/square_74_P_37_37_5,entered,-0.15011164,ours,-0.150142469,8.0e-05,3.1e-05,0.021,0.06,fixed-node level,size formula through a projection with better zeros,size law -0.150198
+HEG2D/square_37_P_37_0_10,passed,-0.08489712,ours,-0.0849138606,1.2e-05,1.7e-05,0.020,0.17,fixed-node level,size formula through fixed-node energies,
+J1J2/square_64_O_0.5,passed,-0.483837281,ours,-0.483929,7.7e-05,9.2e-05,0.019,0.04,method shares,joint fit of what 8 published states miss,
+Hubbard/rectangular-4x16_64_PO_32_2,progress,-1.17107812,listed,-1.171293,8.1e-05,0.00021,0.018,0.48,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG3D/sc_7_P_7_0_20,untouched,-0.03226895,listed,-0.03227421,2.2e-06,5.3e-06,0.016,0.12,method shares,joint fit of what 3 published states miss,
+Hchain/chain_10_O_R2.8_none,progress,-0.5374536,team scidis,-0.537541145,2.8e-05,8.8e-05,0.016,,near-exact reference,published extrapolated references,
+HEG3D/sc_7_P_7_0_2,progress,0.11085,listed,0.11083322,5.3e-07,1.7e-05,0.015,0.17,exact,"full diagonalization, basis error from coupled cluster",
+Atom/Na_q0_s1_none_stu,unscorable,-0.1821,listed FermiNet,-0.18212704,1.0e-08,2.7e-05,0.015,,corrected,"work queue of 24 December: deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue 46",
+J1J2/square_64_P_0.48,untouched,-0.50348481,listed,-0.5035572,,7.2e-05,0.014,0.03,curvature,"energy is concave in the coupling: smallest corrections that restore it (their weighted sum is proven, the split between cells is not)",method shares -0.504045
+Atom/Na_q0_s1_none_ccecp,unscorable,-0.18618,listed FermiNet,-0.18620613,1.0e-08,2.6e-05,0.014,,corrected,"work queue of 24 December: deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue 46",
+HEG3D/sc_14_P_7_7_0.4,progress,5.6769332,ours,5.67616479,1.0e-05,0.00077,0.014,1.76,near-exact reference,"coupled cluster, triples scaled",
+J1J2/square_64_P_0.3,untouched,-0.558295,listed,-0.55837,3.3e-05,7.5e-05,0.013,0.04,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+Hchain/chain_30_O_R3.2_none,progress,-0.525515,ours,-0.525582688,2.0e-04,6.8e-05,0.013,,size law,fixed-node value minus its error per atom at 10 atoms,
+Hubbard/square_36_O_17_8,progress,-0.5599001,listed,-0.559969,3.4e-05,6.9e-05,0.012,0.06,near-exact reference,DMRG ,
+Hsheet/square_4_O_R1_none,progress,-0.359707274,team scidis,-0.35975,,4.3e-05,0.012,,near-exact reference,FCI ,
+J1J2/rectangular-8x16_128_PO_0.5,progress,-0.495535828,listed,-0.49559375,2.9e-05,5.8e-05,0.012,,near-exact reference,DMRG ,
+J1J2/square_100_P_0.2,untouched,-0.592982,listed,-0.593051,2.3e-05,6.9e-05,0.012,0.04,method shares,joint fit of what 7 published states miss,
+HEG2D/square_21_P_21_0_10,entered,-0.0854135825,ours,-0.0854230969,3.2e-05,9.5e-06,0.011,0.10,fixed-node level,size formula through fixed-node energies,
+HEG2D/square_21_P_21_0_30,passed,-0.0320581,ours,-0.0320615576,4.7e-06,3.5e-06,0.011,0.07,fixed-node level,size formula through fixed-node energies,size law -0.0320677
+Hubbard/rectangular-4x8_32_P_14_8,untouched,-0.768337,listed,-0.768416,2.4e-05,7.9e-05,0.010,0.04,near-exact reference,VMC ,
+J1J2/square_100_P_0.1,untouched,-0.631365,listed,-0.631428,2.3e-05,6.3e-05,0.010,0.03,method shares,joint fit of what 2 published states miss,
+J1J2/square_100_O_0.2,progress,-0.565353422,ours,-0.565409,4.4e-05,5.6e-05,0.010,0.03,method shares,joint fit of what 5 published states miss,
+J1J2/square_64_O_0.2,progress,-0.559387313,ours,-0.559441,3.9e-05,5.4e-05,0.010,0.03,method shares,joint fit of what 6 published states miss,
+HEG3D/sc_54_P_27_27_0.5,progress,3.22065,ours,3.22035446,8.3e-05,0.0003,0.009,0.66,near-exact reference,"coupled cluster, triples scaled",
+J1J2/square_256_P_0.5,untouched,-0.496914,listed,-0.496959,1.9e-05,4.5e-05,0.009,0.02,method shares,joint fit of what 10 published states miss,
+Atom/Li_q0_s1_none_stu,unscorable,-0.19602,listed FermiNet,-0.19603668,1.0e-08,1.7e-05,0.009,,corrected,"work queue of 24 December: deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue 46",
+HEG3D/sc_14_P_7_7_1,entered,0.5686485,ours,0.5686002,1.5e-05,4.8e-05,0.008,0.13,near-exact reference,"coupled cluster, triples scaled",
+J1J2/square_400_P_0.5,untouched,-0.4967987,listed,-0.49684,3.2e-05,4.1e-05,0.008,0.02,near-exact reference,VMC ,
+Atom/Li_q0_s1_none_bfd,unscorable,-0.19631,listed FermiNet,-0.19632592,1.0e-08,1.6e-05,0.008,,corrected,"work queue of 24 December: deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue 46",
+J1J2/square_64_P_0.1,untouched,-0.633093,listed,-0.633139,2.3e-05,4.6e-05,0.007,0.03,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+QDot2D/harmonic_2_O_1_1_w0.0277778,unscorable,0.080342375,listed,0.0803365417,,5.8e-06,0.007,,exact,"two electrons, solved exactly by two methods",
+HEG2D/square_37_P_37_0_75,passed,-0.01348023,ours,-0.0134811874,,9.6e-07,0.007,0.04,size law,"electron-gas size formula, best sibling cell",
+J1J2/square_64_P_0.2,untouched,-0.594508,listed,-0.594549,2.0e-05,4.1e-05,0.007,0.02,method shares,"joint fit of what 1 published states miss, only one kind of state tried, so the room may be larger",
+HEG3D/sc_14_P_7_7_0.9,entered,0.7736191,ours,0.77356981,2.8e-05,4.9e-05,0.006,0.13,near-exact reference,"coupled cluster, triples scaled",
+HEG3D/sc_7_P_7_0_50,untouched,-0.01466089,listed,-0.01466179,2.3e-06,9e-07,0.006,0.04,exact,simulation without fixed nodes,
+HEG3D/sc_19_P_19_0_50,untouched,-0.01456685,listed,-0.01456766,3.6e-06,8.1e-07,0.006,0.03,exact,simulation without fixed nodes,
+Hubbard/rectangular-4x8_32_PO_14_8,progress,-0.736390625,listed,-0.73643125,2.0e-05,4.1e-05,0.006,0.02,near-exact reference,DMRG ,
+HEG3D/rect-3x3x2_36_P_18_18_86.8,untouched,-0.00877159167,listed,-0.0087720743,,4.8e-07,0.006,0.01,curvature,"energy is concave in the coupling: smallest corrections that restore it (their weighted sum is proven, the split between cells is not)",method shares -0.00877758
+Atom/Li_q0_s1_none_ccecp,unscorable,-0.196844,listed FermiNet,-0.19685284,1.0e-08,8.8e-06,0.004,,corrected,"work queue of 24 December: deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue 46",
+HEG3D/sc_27_P_27_0_1,progress,1.0517153,ours,1.05166887,2.5e-05,4.6e-05,0.004,0.34,near-exact reference,"coupled cluster, triples scaled",
+J1J2/square_100_P_0.5,untouched,-0.4976939,listed,-0.497715,9.0e-06,2.1e-05,0.004,0.01,corrected,extrapolation of a published network at -0.4976960(3),near-exact reference -0.4988; size law -0.497834
+HEG3D/bcc_27_P_27_0_0.5,untouched,6.318704,listed,6.31844511,1.3e-04,0.00026,0.004,1.49,method shares,joint fit of what 3 published states miss,
+HEG3D/bcc_64_P_32_32_100,entered,-0.00769816,arXiv:2612.26837,-0.00769845,8.0e-07,2.9e-07,0.004,0.01,lattice vibrations,phonons and anharmonic term,
+HEG3D/sc_19_P_19_0_100,untouched,-0.00771899,listed,-0.00771927,1.4e-06,2.8e-07,0.004,0.02,exact,simulation without fixed nodes,
+J1J2/square_100_P_0.4,untouched,-0.524361,listed,-0.52438,3.0e-05,1.9e-05,0.004,0.01,corrected,"best listed network -0.524361 less the 0.00002 that the same kind of network misses at 0.5; the extrapolation of Hu and others, -0.52429(2), lies above it, and the older target came from DMRG and lay lower",near-exact reference -0.5253
+J1J2/triangular-XC6x24_144_PO_0.12,unscorable,-0.508191986,listed,-0.508208333,8.2e-06,1.6e-05,0.003,,near-exact reference,DMRG ,
+HEG3D/sc_19_P_19_0_1,progress,1.04614336,ours,1.04610985,3.1e-05,3.4e-05,0.003,0.22,near-exact reference,"coupled cluster, triples scaled",
+HEG3D/sc_14_P_7_7_0.8,entered,1.0688865,ours,1.0688581,2.4e-05,2.8e-05,0.003,0.07,near-exact reference,"coupled cluster, triples scaled",
+HEG3D/sc_38_P_19_19_0.5,entered,3.2072094,ours,3.20713244,1.0e-04,7.7e-05,0.002,0.16,near-exact reference,"coupled cluster, triples scaled",
+Hchain/chain_102_O_R1_sto6g,progress,-0.34090601,ours,-0.340913833,5.0e-06,7.8e-06,0.002,,size law,"size law through 10, 30 and 50 atoms",
+Hchain/chain_70_O_R1_sto6g,progress,-0.34300471,ours,-0.343011773,5.0e-06,7.1e-06,0.002,,size law,"size law through 10, 30 and 50 atoms",
+Hchain/chain_10_O_R10_none,entered,-0.499997794,ours,-0.500007921,1.0e-07,1e-05,0.002,,size law,van der Waals pull and spin exchange between free atoms,
+HEG2D/square_26_P_13_13_0.1,entered,45.8102128,ours,45.8093255,2.0e-04,0.00089,0.002,0.52,dense limit,"exact dense limit through third order, joined to the best energy at rs 0.5",
+Hchain/chain_6_O_R10_none,entered,-0.499998594,ours,-0.500007347,1.0e-07,8.8e-06,0.002,,size law,van der Waals pull and spin exchange between free atoms,
+HEG3D/sc_14_P_7_7_0.3,progress,10.695398,ours,10.6952144,7.2e-06,0.00018,0.002,0.41,near-exact reference,"coupled cluster, triples scaled",
+HEG3D/rect-3x3x2_36_P_18_18_86.7,untouched,-0.00878091944,listed,-0.0087810669,,1.5e-07,0.002,0.00,curvature,"energy is concave in the coupling: smallest corrections that restore it (their weighted sum is proven, the split between cells is not)",method shares -0.00878693
+TFIsing/square_441_O_2,entered,-2.45219423,ours,-2.4522338,3.9e-05,4e-05,0.002,,exact,our own simulation without a sign problem,
+Hchain/chain_10_O_R3.2_none,progress,-0.5249958,team scidis,-0.52500409,3.3e-05,8.3e-06,0.002,,near-exact reference,published extrapolated references,
+Hchain/chain_8_O_R10_none,entered,-0.500000132,ours,-0.500007706,1.0e-07,7.6e-06,0.002,,size law,van der Waals pull and spin exchange between free atoms,
+HEG3D/sc_14_P_7_7_0.2,progress,25.405202,ours,25.4048742,5.0e-06,0.00033,0.001,0.71,near-exact reference,"coupled cluster, triples scaled",
+TFIsing/square_256_P_3.05,passed,-3.23961292,ours,-3.2396502,3.5e-05,3.7e-05,0.001,,exact,our own simulation without a sign problem,
+HEG3D/sc_14_P_7_7_0.5,entered,3.4124385,ours,3.41240405,1.3e-05,3.4e-05,0.001,0.08,near-exact reference,"coupled cluster, triples scaled",
+Hchain/chain_102_O_R1.8_sto6g,progress,-0.540618359,ours,-0.540623777,5.0e-06,5.4e-06,0.001,,size law,"size law through 10, 30 and 50 atoms",
+Hchain/chain_4_O_R10_none,entered,-0.500002031,ours,-0.500006631,1.0e-07,4.6e-06,0.001,,size law,van der Waals pull and spin exchange between free atoms,
+QDot2D/harmonic_2_O_1_1_w0.015625,unscorable,0.0517038203,listed,0.0517033497,,4.7e-07,0.001,,exact,"two electrons, solved exactly by two methods",
+TFIsing/square_64_P_3.05,untouched,-3.241642,listed,-3.241667,3.8e-05,2.5e-05,0.001,,exact,our own simulation without a sign problem,
+HEG3D/bcc_27_P_27_0_0.2,untouched,44.18067,listed,44.1803669,2.1e-04,0.0003,0.001,1.79,method shares,joint fit of what 3 published states miss,
+Hchain/chain_102_O_R1.4_sto6g,progress,-0.510884027,ours,-0.510887193,5.0e-06,3.2e-06,0.001,,size law,"size law through 10, 30 and 50 atoms",
+QDot2D/harmonic_2_O_1_1_w0.28,unscorable,0.510825,listed,0.510822007,,3e-06,0.001,,exact,"two electrons, solved exactly by two methods",
+TFIsing/square_441_O_3.2,entered,-3.3667289,ours,-3.366745,3.0e-05,1.6e-05,0.000,,exact,our own simulation without a sign problem,
+TFIsing/square_441_O_4,progress,-4.12694,listed,-4.1269589,2.4e-05,1.9e-05,0.000,,exact,our own simulation without a sign problem,
+Hchain/chain_2_O_R10_none,untouched,-0.5000023,listed,-0.500004496,1.0e-07,2.2e-06,0.000,,size law,van der Waals pull and spin exchange between free atoms,
+Hchain/chain_70_O_R1.8_sto6g,progress,-0.540685277,ours,-0.540687612,5.0e-06,2.3e-06,0.000,,size law,"size law through 10, 30 and 50 atoms",
+Heisenberg/honeycomb-7x7_98_P,untouched,-0.5460126,scidis,-0.5460146,8.4e-06,2e-06,0.000,,exact,our own simulation without a sign problem,
+HEG3D/sc_7_P_7_0_1,progress,1.1203491,ours,1.12034609,5.0e-07,3e-06,0.000,0.03,exact,"full diagonalization, basis error from coupled cluster",
+Hchain/chain_70_O_R1.4_sto6g,progress,-0.511317336,ours,-0.511318539,5.0e-06,1.2e-06,0.000,,size law,"size law through 10, 30 and 50 atoms",
+TFIsing/square_441_O_3.1,entered,-3.27407902,ours,-3.2740866,2.8e-05,7.6e-06,0.000,,exact,our own simulation without a sign problem,
+HEG3D/sc_14_P_7_7_0.1,progress,106.9003,ours,106.900064,3.5e-06,0.00024,0.000,0.50,near-exact reference,"coupled cluster, triples scaled",
+Atom/He_q0_s0_none,unscorable,-2.90372,listed VMC,-2.90372438,,4.4e-06,0.000,,corrected,work queue of 24 December: not a ranked job; 50 correlated functions gave -2.9037230 today; inside the listed error,
+Hchain/chain_22_O_R1.8_sto6g,passed,-0.541207146,ours,-0.54120781,5.0e-06,6.6e-07,0.000,,size law,"size law through 10, 30 and 50 atoms",
+Hchain/chain_10_O_R15_none,entered,-0.500000011,ours,-0.500000571,1.0e-07,5.6e-07,0.000,,size law,van der Waals pull and spin exchange between free atoms,
+Hchain/chain_8_O_R15_none,entered,-0.500000069,ours,-0.500000555,1.0e-07,4.9e-07,0.000,,size law,van der Waals pull and spin exchange between free atoms,
+Hchain/chain_70_O_R2.8_sto6g,progress,-0.50553702,ours,-0.505537255,5.0e-06,2.4e-07,0.000,,size law,"size law through 10, 30 and 50 atoms",
+Hchain/chain_2_O_R15_none,untouched,-0.50000021,listed,-0.500000313,1.0e-07,1e-07,0.000,,size law,van der Waals pull and spin exchange between free atoms,
+Atom/Ne_q0_s0_sto3g,unscorable,-126.6045,listed Hartree-Fock,-126.604525,2.0e-12,2.5e-05,0.000,,corrected,"work queue of 24 December: listed value is exact up to rounding; deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue ",
+Hchain/chain_2_O_R1.4_none,untouched,-0.58723776,listed,-0.587237857,1.0e-12,9.7e-08,0.000,,near-exact reference,exact two-electron molecule from the literature,
+Hchain/chain_6_O_R15_none,entered,-0.500000479,ours,-0.500000528,1.0e-07,4.9e-08,0.000,,size law,van der Waals pull and spin exchange between free atoms,
+Atom/F_q0_s1_sto3g,unscorable,-97.9865,listed Hartree-Fock,-97.986505,2.0e-12,5e-06,0.000,,corrected,"work queue of 24 December: listed value is exact up to rounding; deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue ",
+TFIsing/square_144_O_2,untouched,-2.40960263,listed,-2.40960263,4.0e-05,0,0.000,,exact,our own simulation without a sign problem,
+TFIsing/square_400_O_3,progress,-3.1819124,ours,-3.1819124,2.7e-05,0,0.000,,exact,our own simulation without a sign problem,
+TFIsing/square_441_O_2.5,entered,-2.77346462,ours,-2.77346462,3.9e-05,0,0.000,,exact,our own simulation without a sign problem,
+TFIsing/square_441_O_2.8,entered,-3.0073765,ours,-3.0073765,4.1e-05,0,0.000,,exact,our own simulation without a sign problem,
+TFIsing/square_441_O_2.9,entered,-3.0929371,ours,-3.0929371,3.4e-05,0,0.000,,exact,our own simulation without a sign problem,
+TFIsing/square_441_O_3,entered,-3.1824942,ours,-3.1824942,3.2e-05,0,0.000,,exact,our own simulation without a sign problem,
+TFIsing/square_441_O_3.5,entered,-3.64873324,ours,-3.64873324,2.5e-05,0,0.000,,exact,our own simulation without a sign problem,
+TFIsing/square_121_O_2,passed,-2.4007601,ours,-2.4007601,1.0e-06,0,0.000,,converged tensor network,DMRG run until it stops moving,
+TFIsing/square_121_O_2.5,passed,-2.74243635,ours,-2.74243635,1.0e-06,0,0.000,,converged tensor network,DMRG run until it stops moving,
+TFIsing/square_121_O_2.8,passed,-2.991064,ours,-2.991064,1.0e-06,0,0.000,,converged tensor network,DMRG run until it stops moving,
+TFIsing/square_121_O_2.9,passed,-3.0807566,ours,-3.0807566,1.0e-06,0,0.000,,converged tensor network,DMRG run until it stops moving,
+TFIsing/square_121_O_3,passed,-3.1721107,ours,-3.1721107,1.0e-06,0,0.000,,converged tensor network,DMRG run until it stops moving,
+TFIsing/square_121_O_3.1,passed,-3.26457424,ours,-3.26457424,1.0e-06,0,0.000,,converged tensor network,DMRG run until it stops moving,
+TFIsing/square_121_O_3.2,passed,-3.35785354,ours,-3.35785354,1.0e-06,0,0.000,,converged tensor network,DMRG run until it stops moving,
+TFIsing/square_121_O_3.5,passed,-3.64116134,ours,-3.64116134,1.0e-06,0,0.000,,converged tensor network,DMRG run until it stops moving,
+TFIsing/square_121_O_4,passed,-4.12071136,ours,-4.12071136,1.0e-06,0,0.000,,converged tensor network,DMRG run until it stops moving,
+TFIsing/square_100_O_3,passed,-3.1699812,ours,-3.1699812,1.0e-06,0,0.000,,converged tensor network,DMRG run until it stops moving,
+TFIsing/square_64_O_3,passed,-3.164199,ours,-3.164199,1.0e-06,0,0.000,,converged tensor network,DMRG run until it stops moving,
+Impurity/TB-DMFT_119,untouched,-1307.56454,listed,-1307.56454,2.6e-06,0,0.000,,converged tensor network,"published DMRG, last steps move it by 2 parts in a billion or less",
+Impurity/TB-DMFT_19,passed,-224.336071,ours,-224.336071,4.5e-07,0,0.000,,converged tensor network,"published DMRG, last steps move it by 2 parts in a billion or less",
+Impurity/TB-DMFT_309,untouched,-3378.67624,listed,-3378.67624,6.8e-06,0,0.000,,converged tensor network,"published DMRG, last steps move it by 2 parts in a billion or less",
+Impurity/TB-DMFT_9,passed,-112.904285,ours,-112.904285,2.3e-07,0,0.000,,converged tensor network,"published DMRG, last steps move it by 2 parts in a billion or less",
+Impurity/TB-DMFT-SOC_119,untouched,-1305.39023,listed,-1305.39023,2.6e-06,0,0.000,,converged tensor network,"published DMRG, last steps move it by 2 parts in a billion or less",
+Impurity/TB-DMFT-SOC_19,untouched,-219.766911,listed,-219.766911,4.4e-07,0,0.000,,converged tensor network,"published DMRG, last steps move it by 2 parts in a billion or less",
+Impurity/TB-DMFT-SOC_309,untouched,-3351.75736,listed,-3351.75736,6.7e-06,0,0.000,,converged tensor network,"published DMRG, last steps move it by 2 parts in a billion or less",
+Impurity/TB-DMFT-SOC_9,passed,-112.87177,ours,-112.87177,2.3e-07,0,0.000,,converged tensor network,"published DMRG, last steps move it by 2 parts in a billion or less",
+Hchain/chain_10_O_R1_ccpvdz,untouched,-0.42186,listed,-0.42186,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_10_O_R1_ccpvtz,untouched,-0.4395,listed,-0.4395,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_10_O_R1.2_ccpvdz,untouched,-0.50271,listed,-0.50271,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_10_O_R1.2_ccpvtz,untouched,-0.51302,listed,-0.51302,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_10_O_R1.4_ccpvdz,untouched,-0.54087,listed,-0.54087,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_10_O_R1.4_ccpvtz,untouched,-0.54769,listed,-0.54769,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_10_O_R1.6_ccpvdz,untouched,-0.55702,listed,-0.55702,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_10_O_R1.6_ccpvtz,untouched,-0.56191,listed,-0.56191,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_10_O_R1.8_ccpvdz,untouched,-0.56141,listed,-0.56141,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_10_O_R1.8_ccpvtz,untouched,-0.56523,listed,-0.56523,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_10_O_R2_ccpvdz,untouched,-0.55949,listed,-0.55949,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_10_O_R2_ccpvtz,untouched,-0.56282,listed,-0.56282,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_10_O_R2.4_ccpvdz,untouched,-0.54761,listed,-0.54761,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_10_O_R2.4_ccpvtz,untouched,-0.55059,listed,-0.55059,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_10_O_R2.8_ccpvdz,untouched,-0.53344,listed,-0.53344,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_10_O_R2.8_ccpvtz,untouched,-0.53626,listed,-0.53626,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_10_O_R3.2_ccpvdz,untouched,-0.52125,listed,-0.52125,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_10_O_R3.2_ccpvtz,untouched,-0.52382,listed,-0.52382,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_10_O_R3.6_ccpvdz,untouched,-0.51238,listed,-0.51238,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_10_O_R3.6_ccpvtz,untouched,-0.51448,listed,-0.51448,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_102_O_R2.8_sto6g,progress,-0.505570445,ours,-0.505570445,5.0e-06,0,0.000,,size law,"size law through 10, 30 and 50 atoms",
+Hchain/chain_20_O_R3.6_sto6g,progress,-0.481979166,ours,-0.481979166,5.0e-06,0,0.000,,size law,"size law through 10, 30 and 50 atoms",
+Hchain/chain_22_O_R1_sto6g,passed,-0.357508017,ours,-0.357508017,5.0e-06,0,0.000,,size law,"size law through 10, 30 and 50 atoms",
+Hchain/chain_22_O_R1.4_sto6g,passed,-0.514456979,ours,-0.514456979,5.0e-06,0,0.000,,size law,"size law through 10, 30 and 50 atoms",
+Hchain/chain_22_O_R2.8_sto6g,passed,-0.505325074,ours,-0.505325074,5.0e-06,0,0.000,,size law,"size law through 10, 30 and 50 atoms",
+Hchain/chain_30_O_R1_ccpvdz,unscorable,-0.393763333,listed,-0.393763333,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_30_O_R1_sto6g,untouched,-0.351887667,listed,-0.351887667,2.0e-06,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_30_O_R1.2_ccpvdz,unscorable,-0.489108333,listed,-0.489108333,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_30_O_R1.2_sto6g,untouched,-0.461805,listed,-0.461805,2.0e-06,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_30_O_R1.4_ccpvdz,untouched,-0.534461333,listed,-0.534461333,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_30_O_R1.4_sto6g,untouched,-0.513206333,listed,-0.513206333,2.0e-06,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_30_O_R1.6_ccpvdz,untouched,-0.554258333,listed,-0.554258333,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_30_O_R1.6_sto6g,untouched,-0.534978,listed,-0.534978,2.0e-06,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_30_O_R1.8_ccpvdz,untouched,-0.560521,listed,-0.560521,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_30_O_R1.8_sto6g,untouched,-0.540989667,listed,-0.540989667,2.0e-06,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_30_O_R2_ccpvdz,untouched,-0.559546667,listed,-0.559546667,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_30_O_R2_sto6g,untouched,-0.538552333,listed,-0.538552333,2.0e-06,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_30_O_R2.4_ccpvdz,untouched,-0.5482932,listed,-0.5482932,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_30_O_R2.4_sto6g,untouched,-0.523118333,listed,-0.523118333,2.0e-06,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_30_O_R2.8_ccpvdz,untouched,-0.534076233,listed,-0.534076233,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_30_O_R2.8_sto6g,untouched,-0.505403667,listed,-0.505403667,2.0e-06,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_30_O_R3.2_ccpvdz,untouched,-0.521694833,listed,-0.521694833,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_30_O_R3.2_sto6g,untouched,-0.491303333,listed,-0.491303333,2.0e-06,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_30_O_R3.6_ccpvdz,untouched,-0.512650967,listed,-0.512650967,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_30_O_R3.6_sto6g,untouched,-0.482020333,listed,-0.482020333,2.0e-06,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_4_O_R15_none,entered,-0.500000547,ours,-0.500000547,1.0e-07,0,0.000,,size law,van der Waals pull and spin exchange between free atoms,
+Hchain/chain_50_O_R1_ccpvdz,unscorable,-0.388254,listed,-0.388254,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_50_O_R1_sto6g,untouched,-0.3456814,listed,-0.3456814,2.0e-06,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_50_O_R1.2_ccpvdz,unscorable,-0.486182,listed,-0.486182,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_50_O_R1.2_sto6g,untouched,-0.458953,listed,-0.458953,2.0e-06,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_50_O_R1.4_ccpvdz,untouched,-0.5331854,listed,-0.5331854,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_50_O_R1.4_sto6g,untouched,-0.5118756,listed,-0.5118756,2.0e-06,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_50_O_R1.6_sto6g,untouched,-0.5343888,listed,-0.5343888,2.0e-06,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_50_O_R1.8_ccpvdz,untouched,-0.560418,listed,-0.560418,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_50_O_R1.8_sto6g,untouched,-0.540773,listed,-0.540773,2.0e-06,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_50_O_R2_sto6g,untouched,-0.5385218,listed,-0.5385218,2.0e-06,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_50_O_R2.4_ccpvdz,untouched,-0.5484576,listed,-0.5484576,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_50_O_R2.4_sto6g,untouched,-0.5232114,listed,-0.5232114,2.0e-06,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_50_O_R2.8_sto6g,untouched,-0.505496,listed,-0.505496,2.0e-06,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_50_O_R3.2_ccpvdz,untouched,-0.5217914,listed,-0.5217914,3.0e-05,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_50_O_R3.2_sto6g,untouched,-0.4913656,listed,-0.4913656,2.0e-06,0,0.000,,near-exact reference,published DMRG,
+Hchain/chain_50_O_R3.6_sto6g,untouched,-0.4820554,listed,-0.4820554,2.0e-06,0,0.000,,near-exact reference,published DMRG,
+HEG3D/sc_7_P_7_0_100,untouched,-0.007746545,listed,-0.007746545,1.1e-06,0,0.000,0.00,exact,simulation without fixed nodes,
+HEG3D/sc_14_P_7_7_50,entered,-0.014628558,ours,-0.014628558,2.9e-06,0,0.000,0.00,exact,simulation without fixed nodes,
+Hubbard/rectangular-4x16_64_PO_32_8,progress,-0.514421875,listed,-0.514421875,1.0e-06,0,0.000,0.00,corrected,our DMRG converges to the listed value: solved,method shares -0.514511
+Hchain/chain_10_O_R3.6_none,progress,-0.5155746,team scidis,-0.515561083,5.0e-05,-1.4e-05,-0.003,,near-exact reference,published extrapolated references,

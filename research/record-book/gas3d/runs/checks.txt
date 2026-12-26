@@ -1,0 +1,11 @@
+7 electrons, 19 plane waves, 714 states, rs 1: enumeration 1.125119746, fci.cpp 1.125119745
+7 electrons, 19 plane waves, 714 states, rs 10: enumeration -0.050137194, fci.cpp -0.050137194
+3 electrons, shifted, 47 plane waves, 166 states, rs 0.1: exact -0.003565313, doubles -0.003565279, (exact - doubles) / triples 0.991
+3 electrons, shifted, 47 plane waves, 166 states, rs 0.5: exact -0.003506217, doubles -0.003505401, (exact - doubles) / triples 0.984
+3 electrons, shifted, 47 plane waves, 166 states, rs 2: exact -0.003302017, doubles -0.003291113, (exact - doubles) / triples 0.937
+4 electrons, shifted, 49 plane waves, 1562 states, rs 0.1: exact -0.004754345, doubles -0.004754266, (exact - doubles) / triples 0.995
+4 electrons, shifted, 49 plane waves, 1562 states, rs 0.5: exact -0.004654587, doubles -0.004652723, (exact - doubles) / triples 0.989
+4 electrons, shifted, 49 plane waves, 1562 states, rs 2: exact -0.004317572, doubles -0.004293612, (exact - doubles) / triples 0.959
+
+15 electrons, rs 0.5, mean over boundaries: doubles -13.4855, triples -0.0472, exact by calibrated triples -13.5307; published -13.5203 mHa
+15 electrons, rs 1, mean over boundaries: doubles -12.5545, triples -0.1566, exact by calibrated triples -12.6995; published -12.6926 mHa

@@ -1,0 +1,37 @@
+instance_id,recipe,energy,source
+Hubbard/rectangular-6x16_96_P_42_8,conditioned backflow,-0.7551,"log/2026-12-23-N-04-CLAUDE.md, state before the response"
+Hubbard/rectangular-6x32_192_P_84_8,conditioned backflow,-0.754454,entry #178
+Hubbard/square_256_P_112_8,conditioned backflow,-0.7545,"log/2026-12-24-X-hubbard-wide-cells-16x32-CLAUDE.md, training average"
+Hubbard/rectangular-6x16_96_P_42_8,"conditioned backflow, response",-0.759349,log/2026-12-23-N-04-CLAUDE.md
+Hubbard/rectangular-6x32_192_P_84_8,"conditioned backflow, response",-0.75868,"claims/X-hubbard-response-6x32.md, own sampling"
+Hubbard/rectangular-16x32_512_P_224_8,conditioned backflow,-0.754273,"log/2026-12-24-X-hubbard-wide-cells-16x32-CLAUDE.md, reduced verifier run"
+Hubbard/rectangular-8x16_128_P_56_8,conditioned backflow,-0.7549,log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md
+Hubbard/rectangular-8x16_128_P_56_8,"conditioned backflow, response",-0.759058,log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md
+Hubbard/rectangular-8x24_192_P_84_8,conditioned backflow,-0.7532,log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md
+Hubbard/rectangular-8x24_192_P_84_8,"conditioned backflow, response",-0.75741,log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md
+Hubbard/rectangular-12x16_192_P_84_8,conditioned backflow,-0.7541,log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md
+Hubbard/rectangular-12x16_192_P_84_8,"conditioned backflow, response",-0.75767,log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md
+Hubbard/rectangular-8x32_256_P_112_8,conditioned backflow,-0.7545,log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md
+Hubbard/rectangular-8x32_256_P_112_8,"conditioned backflow, response",-0.75797,log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md
+Hubbard/rectangular-16x32_512_P_224_8,"conditioned backflow, response",-0.75754,log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md
+Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2,conditioned backflow,-0.7392,log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md
+Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2,"conditioned backflow, response",-0.7427,log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md
+Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2,conditioned backflow,-0.739288,log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md
+Hubbard/square_144_P_60_10,conditioned backflow,-0.7620,log/2026-12-24-X-hubbard-pairing-tprime-12x12-CLAUDE.md
+Hubbard/square_144_P_60_10,"conditioned backflow, energy factor",-0.76525,log/2026-12-24-X-hubbard-pairing-tprime-12x12-CLAUDE.md
+Hubbard/square_144_P_60_15,conditioned backflow,-0.6662,log/2026-12-24-X-hubbard-pairing-tprime-12x12-CLAUDE.md
+Hubbard/square_144_P_60_15,"conditioned backflow, energy factor",-0.66886,log/2026-12-24-X-hubbard-pairing-tprime-12x12-CLAUDE.md
+HEG3D/sc_14_P_7_7_3,energy factor,-0.0740410,"thread Try energy correction on 3D electron gas, own sampling, 2026-12-24"
+HEG3D/sc_14_P_7_7_4,energy factor,-0.0826030,"thread Try energy correction on 3D electron gas, own sampling, 2026-12-24"
+HEG3D/sc_14_P_7_7_6,energy factor,-0.0744360,"thread Try energy correction on 3D electron gas, own sampling, 2026-12-24"
+HEG3D/sc_14_P_7_7_7,energy factor,-0.0689030,"thread Try energy correction on 3D electron gas, own sampling, 2026-12-24"
+HEG3D/sc_14_P_7_7_8,energy factor,-0.0637830,"thread Try energy correction on 3D electron gas, own sampling, 2026-12-24"
+HEG3D/sc_14_P_7_7_9,energy factor,-0.0592040,"thread Try energy correction on 3D electron gas, own sampling, 2026-12-24"
+HEG3D/sc_54_P_27_27_15,energy factor,-0.0403511,"thread Try energy correction on 3D electron gas, own sampling, 2026-12-24"
+HEG3D/sc_54_P_27_27_7.5,energy factor,-0.0654457,"thread Try energy correction on 3D electron gas, own sampling, 2026-12-24"
+HEG3D/sc_14_P_7_7_0.1,configuration interaction,106.90146664,log/2026-12-24-X-certified-HEG-cid-Dot.md
+HEG3D/sc_14_P_7_7_0.2,configuration interaction,25.40643458,log/2026-12-24-X-certified-HEG-cid-Dot.md
+HEG3D/sc_14_P_7_7_0.3,configuration interaction,10.69703232,log/2026-12-24-X-certified-HEG-cid-Dot.md
+HEG3D/sc_14_P_7_7_0.4,configuration interaction,5.67830552,log/2026-12-24-X-certified-HEG-cid-Dot.md
+HEG3D/sc_14_P_7_7_0.6,configuration interaction,2.2177668,log/2026-12-24-X-certified-HEG-cid-Dot.md
+HEG3D/sc_14_P_7_7_0.7,configuration interaction,1.514455908,log/2026-12-24-X-certified-heg-c25-Dot.md

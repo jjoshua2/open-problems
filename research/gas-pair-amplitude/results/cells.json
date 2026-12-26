@@ -1,0 +1,302 @@
+{
+ "sc_14_P_7_7_1": {
+  "listed": [
+   0.568850714,
+   1.429e-06
+  ],
+  "exact": [
+   0.5686,
+   1.5e-05,
+   "Coupled cluster with triple excitations gives"
+  ],
+  "hf": 0.606534,
+  "training": "Started from the numbers of random-phase theory and trained at this cell in stages: pair functions and backflow, then the second-order terms, the lifts and the three-electron terms.",
+  "paired": "4.1e-09"
+ },
+ "sc_14_P_7_7_0.9": {
+  "listed": [
+   0.77542578,
+   5.653e-05
+  ],
+  "exact": [
+   0.77357,
+   2.8e-05,
+   "Coupled cluster with triple excitations gives"
+  ],
+  "hf": 0.812311,
+  "training": "Started from our trained state of the same 14 electrons at rs 1, scaled to this density, then trained at this cell.",
+  "paired": "8.2e-09"
+ },
+ "sc_14_P_7_7_0.8": {
+  "listed": [
+   1.07090813,
+   7.526e-05
+  ],
+  "exact": [
+   1.068858,
+   2.4e-05,
+   "Coupled cluster with triple excitations gives"
+  ],
+  "hf": 1.108453,
+  "training": "Started from our trained state of the same 14 electrons at rs 0.9, scaled to this density, then trained at this cell.",
+  "paired": "5.1e-09"
+ },
+ "sc_14_P_7_7_2": {
+  "listed": [
+   -0.0084275,
+   7e-07
+  ],
+  "exact": [
+   -0.008677,
+   3e-05,
+   "Coupled cluster with triple excitations gives"
+  ],
+  "hf": 0.023039,
+  "training": "Started from our trained state of the same 14 electrons at rs 1, scaled to this density, then trained at this cell.",
+  "paired": "6.6e-08",
+  "note": " Our energies against their variances point to about -0.00860, so the coupled-cluster value may be too low here."
+ },
+ "sc_38_P_19_19_1": {
+  "listed": [
+   0.52593058,
+   3.98e-05
+  ],
+  "exact": [
+   0.52448,
+   0.00021,
+   "Coupled cluster with triple excitations gives"
+  ],
+  "hf": 0.566622,
+  "training": "Started from random-phase theory times ratios that our trained 14-electron state gave, then trained at this cell with short ranges of the second-order terms. Then the waves and lifts beyond the trained ranges were added with the values of theory (`theory/derive.py`), without more training.",
+  "paired": "2.9e-09"
+ },
+ "sc_38_P_19_19_2": {
+  "listed": [
+   -0.01537508,
+   1.94e-05
+  ],
+  "exact": [
+   -0.01632,
+   0.00038,
+   "Coupled cluster with triple excitations gives"
+  ],
+  "hf": 0.01802,
+  "training": "Started from our trained state of the same 38 electrons at rs 1, scaled to this density, then trained at this cell with short ranges of the second-order terms. Then the waves and lifts beyond the trained ranges were added with the values of theory (`theory/derive.py`), without more training.",
+  "paired": "1.5e-09"
+ },
+ "sc_7_P_7_0_1": {
+  "listed": [
+   1.1203575,
+   3.5e-06
+  ],
+  "exact": [
+   1.1203461,
+   5e-07,
+   "Full diagonalization with a coupled-cluster basis correction gives"
+  ],
+  "hf": 1.1312619,
+  "training": "Started from the numbers of random-phase theory for like spins, then trained at this cell.",
+  "paired": "5.1e-09"
+ },
+ "sc_14_P_7_7_0.5": {
+  "listed": [
+   3.412684,
+   4e-06
+  ],
+  "exact": [
+   3.412404,
+   1.3e-05,
+   "Coupled cluster with triple excitations gives"
+  ],
+  "hf": 3.454894,
+  "training": "Started from the state that theory alone gives for this cell (`theory/derive.py`), then trained at this cell with three steps.",
+  "paired": "8.1e-09"
+ },
+ "sc_14_P_7_7_5": {
+  "listed": [
+   -0.079863,
+   2e-07
+  ],
+  "exact": [
+   -0.08003,
+   5.9e-05,
+   "Coupled cluster with triple excitations gives"
+  ],
+  "hf": -0.058039,
+  "training": "Started from random-phase theory for this cell and density with the spin rule and the law for what it misses (`collective/cell.sh`), plus the three-electron terms from the formula in `theory/motion.py`, with no fitted number. Then one step in 79 smooth changes and two in all numbers together, about 40,000 samples each.",
+  "paired": "8.1e-10",
+  "motion": "`theory/motion.py`; its numbers started from that formula and were trained on.",
+  "date": "2026-12-25",
+  "note": " Our earlier entry for this cell, -0.079932 ± 0.000003 (pull request 342), was trained without the motion of three electrons."
+ },
+ "sc_38_P_19_19_0.5": {
+  "listed": [
+   3.20942588,
+   0.00014
+  ],
+  "exact": [
+   3.20713,
+   0.0001,
+   "Coupled cluster with triple excitations gives"
+  ],
+  "hf": 3.255572,
+  "training": "none",
+  "paired": "3.6e-08",
+  "command": "sc 19 19 0.5 state.txt 36 18 8 4 like=18"
+ },
+ "fcc_54_P_27_27_2": {
+  "listed": [
+   0.00426,
+   2e-05
+  ],
+  "exact": null,
+  "hf": 0.0406196,
+  "training": "theory, then one step in 40 collective numbers",
+  "collective": 2000,
+  "command": "fcc 27 27 2 state.txt 59 30 8 7 like=30",
+  "paired": "9.6e-10",
+  "note": " That value is a published fixed-node diffusion Monte Carlo energy ([arXiv:1001.5002](https://arxiv.org/abs/1001.5002)). No exact energy is known for this cell. A size formula fitted to other cells had put it at about 0.00254 before this run.",
+  "step": " at commit 5e4478cc"
+ },
+ "sc_114_P_57_57_0.5": {
+  "listed": [
+   3.48453,
+   8e-05
+  ],
+  "hf": 3.549204,
+  "command": "sc 57 57 0.5 state.txt 97 40 14 12 like=40",
+  "note": " That value is a phaseless auxiliary-field energy with a Hartree-Fock trial state ([arXiv:1905.04361](https://arxiv.org/abs/1905.04361)), which is not an upper bound.",
+  "exact": null,
+  "training": "theory and a law from other cells",
+  "law": "other cells with 14 to 54 electrons at rs 0.5 to 20",
+  "paired": "3.9e-9"
+ },
+ "sc_114_P_57_57_1": {
+  "listed": [
+   0.59877,
+   6e-05
+  ],
+  "hf": 0.652262,
+  "command": "sc 57 57 1 state.txt 97 40 14 12 like=40",
+  "note": " That value is a phaseless auxiliary-field energy with a Hartree-Fock trial state ([arXiv:1905.04361](https://arxiv.org/abs/1905.04361)), which is not an upper bound. The best listed variational energy is 0.60395(25) ([Kwon, Ceperley and Martin, 1998](https://doi.org/10.1103/PhysRevB.58.6800)). Another entry of our team, pull request 271, has 0.599798(22) from a trained state with backflow and a three-body factor.",
+  "exact": null,
+  "training": "theory and a law from other cells",
+  "law": "other cells with 14 to 54 electrons at rs 0.5 to 20",
+  "paired": "2.0e-9"
+ },
+ "sc_114_P_57_57_2": {
+  "listed": [
+   0.00487,
+   6e-05
+  ],
+  "hf": 0.045546,
+  "command": "sc 57 57 2 state.txt 97 40 14 12 like=40",
+  "note": " That value is a phaseless auxiliary-field energy with a Hartree-Fock trial state ([arXiv:1905.04361](https://arxiv.org/abs/1905.04361)), which is not an upper bound.",
+  "exact": null,
+  "training": "theory and a law from other cells",
+  "law": "other cells with 14 to 54 electrons at rs 0.5 to 20",
+  "paired": "9.8e-10"
+ },
+ "fcc_102_P_51_51_2": {
+  "listed": [
+   0.00081,
+   2e-05
+  ],
+  "hf": 0.0387078,
+  "command": "fcc 51 51 2 state.txt 90 40 10 11 like=40",
+  "note": " That value is a published fixed-node diffusion Monte Carlo energy ([arXiv:1001.5002](https://arxiv.org/abs/1001.5002)). No exact energy is known for this cell. A size formula fitted to other cells had put it near -0.0008 before this run.",
+  "exact": null,
+  "training": "theory and a law from other cells",
+  "law": "other cells with 14 to 54 electrons at rs 0.5 to 20",
+  "paired": "7.4e-10"
+ },
+ "sc_66_P_33_33_1": {
+  "listed": [
+   0.572895,
+   3.5e-05
+  ],
+  "hf": 0.617622,
+  "command": "sc 33 33 1 state.txt 67 34 10 8 like=34",
+  "note": " That value is a published fixed-node diffusion Monte Carlo energy ([Fantoni, 2013](https://arxiv.org/abs/1304.7298)). The open entry of another team, pull request 206, has 0.570957(18).",
+  "exact": null,
+  "training": "theory and a law from other cells",
+  "law": "other cells with 14 to 54 electrons at rs 0.5 to 20"
+ },
+ "sc_66_P_33_33_2": {
+  "listed": [
+   -0.00208,
+   4e-05
+  ],
+  "hf": 0.033961,
+  "command": "sc 33 33 2 state.txt 67 34 10 8 like=34",
+  "note": " That value is a published fixed-node diffusion Monte Carlo energy ([Fantoni, 2013](https://arxiv.org/abs/1304.7298)).",
+  "exact": null,
+  "training": "theory and a law from other cells",
+  "law": "other cells with 14 to 54 electrons at rs 0.5 to 20"
+ },
+ "sc_14_P_7_7_10": {
+  "listed": [
+   -0.0552126,
+   6e-07
+  ],
+  "hf": -0.040229,
+  "note": " The lowest listed projected value is a fixed-node diffusion energy with iterative backflow, -0.0552180 ± 0.0000005 ([arXiv:2202.04622](https://arxiv.org/abs/2202.04622)); this energy is below it as well. Our earlier entry, -0.0552549 ± 0.0000018, was trained without the motion of three electrons.",
+  "exact": null,
+  "training": "Started from the state of our earlier entry for this cell (branch submit-heg3d-sc14-10-pair-amplitude-20261224) plus the three-electron terms from the formula in `theory/motion.py`, with no fitted number. Then one step in 79 smooth changes (32,000 samples) and two in all numbers together (40,000 samples each).",
+  "paired": "3.8e-10",
+  "motion": "`theory/motion.py`; its numbers started from that formula and were trained on.",
+  "date": "2026-12-25"
+ },
+ "sc_14_P_7_7_15": {
+  "listed": [
+   -0.0408619,
+   1e-07
+  ],
+  "hf": -0.02931,
+  "exact": null,
+  "training": "Started from our trained state of the same cell at rs 10, every number times 1.5^0.7, then trained at this density with six steps.",
+  "paired": "2.8e-10"
+ },
+ "sc_19_P_19_0_5": {
+  "listed": [
+   -0.06725105,
+   2.5e-07
+  ],
+  "hf": null,
+  "note": " The lowest listed projected value is a fixed-node diffusion energy, -0.0672540 ± 0.0000005 ([arXiv:2202.04622](https://arxiv.org/abs/2202.04622)); this energy is below it as well.",
+  "exact": null,
+  "training": "Started from random-phase theory for this cell and density (`theory/derive.py`). Two steps with 16,000 samples each in the numbers of the pair terms and the three-electron terms of the pair function, then two damped steps in all numbers together with the two new terms, the motion of three electrons and the lifts of equal spins, which started from zero.",
+  "motion": "`theory/motion.py`. Here its 49 numbers were trained from zero, and they take the shape that the formula asks for (correlation 0.98).",
+  "paired": "7.0e-10",
+  "date": "2026-12-25"
+ },
+ "sc_19_P_19_0_10": {
+  "listed": [
+   -0.0528624,
+   2e-07
+  ],
+  "hf": null,
+  "note": " The lowest listed projected value is a fixed-node diffusion energy, -0.0528652 ± 0.0000003 ([arXiv:2202.04622](https://arxiv.org/abs/2202.04622)); this energy is below it as well.",
+  "exact": null,
+  "training": "Started from random-phase theory for this cell and density (`theory/derive.py`), plus what training had changed at rs 5, scaled with a power of rs, plus the three-electron terms from the formula in `theory/motion.py` with no fitted number. Two steps in all numbers together, then one in 68 smooth changes with 24,000 samples each.",
+  "motion": "`theory/motion.py`; its numbers started from that formula and were trained on.",
+  "paired": "3.6e-10",
+  "date": "2026-12-25"
+ },
+ "sc_54_P_27_27_5": {
+  "listed": [
+   -0.07909,
+   2e-06
+  ],
+  "hf": -0.0562982,
+  "exact": null,
+  "note": " The listed fixed-node diffusion energy is -0.079036 ± 0.000003. A size formula fitted to other cells puts the exact energy at about -0.0792.",
+  "training": "theory, spin rule, law and formula",
+  "law": "17 cells with 14 to 54 electrons at rs 0.5 to 20",
+  "command": "sc 27 27 5 state.txt 59 30 8 3 spin=0,0 cut=1.5,2.2",
+  "made": "**Theory, a law learned from 17 cells, and a formula for three electrons. No number was fitted to this cell alone.** Random-phase theory for this cell and density gives the numbers of the pair terms (`collective/cell.sh sc 27 5 \"59 30 8 3\"`, minutes on one CPU core), with a rule for electrons of equal spin that has no fitted number. What this theory misses is the same in cells of every size: all terms of one kind are multiplied by a smooth function of the wave number that is close to 1 and moves away from it like the square root of rs (`collective/law_spin.txt`, about 80 numbers in all). They were learned from forces in 17 cells with 14 to 54 electrons at rs 0.5 to 20. This cell is one of the 17, but a law from the cells of other sizes only is forecast to lower the energy here by as much as the best numbers for this cell do, 53e-6 per electron. The numbers for the motion of three electrons come from the formula in `theory/motion.py`: the amplitude is minus the product of two pair amplitudes of the state itself, times G.H, over the energy that the three electrons gain. 800 samples of this cell were used for overlaps between the terms, no energies.",
+  "paired": "5.2e-10",
+  "motion": "`theory/motion.py`, and that formula sets all its numbers here.",
+  "date": "2026-12-25"
+ }
+}

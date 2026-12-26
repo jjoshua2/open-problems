@@ -1,0 +1,28 @@
+instance_id,energy,sigma,note
+HEG3D/bcc_216_P_108_108_100,-0.00768549,8.0e-07,phonons and anharmonic term
+HEG3D/bcc_216_P_108_108_125,-0.00625046,5.1e-07,phonons and anharmonic term
+HEG3D/bcc_216_P_108_108_80,-0.00943258,1.3e-06,phonons and anharmonic term
+HEG3D/bcc_216_P_108_108_90,-0.00846793,9.9e-07,phonons and anharmonic term
+HEG3D/bcc_216_P_216_0_100,-0.00768549,8.0e-07,phonons and anharmonic term
+HEG3D/bcc_216_P_216_0_125,-0.00625046,5.1e-07,phonons and anharmonic term
+HEG3D/bcc_216_P_216_0_80,-0.00943258,1.3e-06,phonons and anharmonic term
+HEG3D/bcc_216_P_216_0_90,-0.00846793,9.9e-07,phonons and anharmonic term
+HEG3D/bcc_512_P_256_256_100,-0.00768295,8.0e-07,phonons and anharmonic term
+HEG3D/bcc_512_P_256_256_125,-0.00624853,5.1e-07,phonons and anharmonic term
+HEG3D/bcc_512_P_256_256_80,-0.00942927,1.3e-06,phonons and anharmonic term
+HEG3D/bcc_512_P_256_256_90,-0.00846505,9.9e-07,phonons and anharmonic term
+HEG3D/bcc_512_P_512_0_100,-0.00768295,8.0e-07,phonons and anharmonic term
+HEG3D/bcc_512_P_512_0_125,-0.00624853,5.1e-07,phonons and anharmonic term
+HEG3D/bcc_512_P_512_0_80,-0.00942927,1.3e-06,phonons and anharmonic term
+HEG3D/bcc_512_P_512_0_90,-0.00846505,9.9e-07,phonons and anharmonic term
+HEG3D/bcc_64_P_32_32_100,-0.00769845,8.0e-07,phonons and anharmonic term
+HEG3D/bcc_64_P_32_32_125,-0.00626019,5.1e-07,phonons and anharmonic term
+HEG3D/bcc_64_P_32_32_80,-0.00944969,1.3e-06,phonons and anharmonic term
+HEG3D/bcc_64_P_32_32_90,-0.00848273,9.9e-07,phonons and anharmonic term
+HEG3D/bcc_64_P_64_0_100,-0.00769845,8.0e-07,phonons and anharmonic term
+HEG3D/bcc_64_P_64_0_125,-0.00626019,5.1e-07,phonons and anharmonic term
+HEG3D/bcc_64_P_64_0_80,-0.00944969,1.3e-06,phonons and anharmonic term
+HEG3D/bcc_64_P_64_0_90,-0.00848273,9.9e-07,phonons and anharmonic term
+HEG3D/sc_128_P_64_64_110,-0.00703961,6.6e-07,phonons and anharmonic term; the listed energy is lower than any state can reach
+HEG3D/sc_128_P_64_64_200,-0.00402318,2.0e-07,phonons and anharmonic term; the listed energy is lower than any state can reach
+HEG3D/rect-3x3x2_36_P_18_18_100,-0.00770250,1.0e-06,phonons and anharmonic term; the listed states are liquids

@@ -1,0 +1,96 @@
+instance_id,best_energy,held_by,target,target_sigma,note
+Atom/B_q0_s1_sto3g,-24.14899,listed Hartree-Fock,-24.1892649171,2e-12,"work queue of 24 December: deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue 46"
+Atom/Be_q0_s0_sto3g,-14.35188,listed Hartree-Fock,-14.40365510807,2e-12,"work queue of 24 December: deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue 46"
+Atom/C_q0_s2_sto3g,-37.08959,listed Hartree-Fock,-37.21873355064,2e-12,"work queue of 24 December: listed value is for the low-spin state; real correlation energy 0.0203; deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; "
+Atom/C_q1_s1_sto3g,-36.87037,listed Hartree-Fock,-36.91165385874,2e-12,"work queue of 24 December: deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue 46"
+Atom/F_q0_s1_sto3g,-97.9865,listed Hartree-Fock,-97.98650495874,2e-12,"work queue of 24 December: listed value is exact up to rounding; deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue "
+Atom/He_q0_s0_none,-2.90372,listed VMC,-2.903724377,,work queue of 24 December: not a ranked job; 50 correlated functions gave -2.9037230 today; inside the listed error
+Atom/Li_q0_s1_none_bfd,-0.19631,listed FermiNet,-0.19632592,1e-8,"work queue of 24 December: deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue 46"
+Atom/Li_q0_s1_none_ccecp,-0.196844,listed FermiNet,-0.19685284,1e-8,"work queue of 24 December: deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue 46"
+Atom/Li_q0_s1_none_stu,-0.19602,listed FermiNet,-0.19603668,1e-8,"work queue of 24 December: deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue 46"
+Atom/N_q0_s3_sto3g,-53.5545,listed Hartree-Fock,-53.7190101626,2e-12,"work queue of 24 December: listed value is for the low-spin state; no correlation energy; deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for"
+Atom/Na_q0_s1_none_bfd,-0.1821,listed FermiNet,-0.18214394,1e-8,"work queue of 24 December: deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue 46"
+Atom/Na_q0_s1_none_ccecp,-0.18618,listed FermiNet,-0.18620613,1e-8,"work queue of 24 December: deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue 46"
+Atom/Na_q0_s1_none_stu,-0.1821,listed FermiNet,-0.18212704,1e-8,"work queue of 24 December: deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue 46"
+Atom/Ne_q0_s0_sto3g,-126.6045,listed Hartree-Fock,-126.60452499681,2e-12,"work queue of 24 December: listed value is exact up to rounding; deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue "
+Atom/O_q0_s2_sto3g,-73.6618,listed Hartree-Fock,-73.80415023326,2e-12,"work queue of 24 December: listed value is for the low-spin state; no correlation energy; deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for"
+HEG2D/square_113_P_113_0_30,-0.03185196,"PR 155 of another team (yiannosste), its own verifier scores",,,
+HEG2D/square_18_P_9_9_2,,,-0.2723,2.0e-04,the same state misses 0.08% of the correlation energy at rs 1; two independent states agree within 0.24 mHa
+HEG3D/fcc_54_P_27_27_2,0.0026369,"ours, own sampling, verifier running (PR 90 has 0.0409134)",,,
+HEG3D/sc_14_P_7_7_0.1,106.9003,"ours (Grok agent), one full verifier run, not submitted",,,
+HEG3D/sc_14_P_7_7_0.2,25.405202,"ours (Grok agent), one full verifier run, not submitted",,,
+HEG3D/sc_14_P_7_7_0.3,10.695398,"ours (Grok agent), one full verifier run, not submitted",,,
+HEG3D/sc_14_P_7_7_0.4,5.6769332,"ours (Grok agent), one full verifier run, not submitted",,,
+HEG3D/sc_14_P_7_7_0.6,2.2156089,"ours (Grok agent), one full verifier run, not submitted",,,
+HEG3D/sc_14_P_7_7_0.7,1.5127511,"ours (Grok agent), one full verifier run, not submitted",,,
+HEG3D/sc_162_P_81_81_1,,,0.55446,,"work queue of 24 December: target of targets.csv is about 0.0004 to 0.0008 too high, see Corrections"
+HEG3D/sc_246_P_123_123_1,,,0.5922,0.0004,"work queue of 24 December: target of targets.csv is about 0.0004 to 0.0008 too high, see Corrections"
+HEG3D/sc_66_P_33_33_2,,,-0.0034,0.0004,work queue of 24 December: rs 1 of the same cell is in the running queue
+HEG3D/sc_66_P_33_33_20,-0.0318767,"ours, shared state without refit, own sampling (384 samples), not submitted (PR 112 has -0.03162767)",,,
+HEG3D/sc_66_P_33_33_5,-0.0771165,"ours, shared state without refit, own sampling, not submitted (PR 99 has -0.07647697)",,,
+Hchain/chain_10_O_R1.2_none,-0.5145961,"team scidis, open PR 187",,,
+Hchain/chain_10_O_R1.4_none,-0.5488783,"team scidis, open PR 188",,,
+Hchain/chain_10_O_R1.6_none,-0.5629791,"team scidis, open PR 189",,,
+Hchain/chain_10_O_R1.8_none,-0.5663081,"team scidis, open PR 190",,,
+Hchain/chain_10_O_R1_none,-0.442072,"team scidis, open PR 186",,,
+Hchain/chain_10_O_R2.4_none,-0.5516784,"team scidis, open PR 192",,,
+Hchain/chain_10_O_R2.8_none,-0.5374536,"team scidis, open PR 193",,,
+Hchain/chain_10_O_R2_none,-0.5638859,"team scidis, open PR 191",,,
+Hchain/chain_10_O_R3.2_none,-0.5249958,"team scidis, open PR 194",,,
+Hchain/chain_10_O_R3.6_none,-0.5155746,"team scidis, open PR 195",,,
+Hchain/chain_30_O_R1.2_none,-0.500854,"ours, own sampling, not entered",,,
+Hchain/chain_30_O_R3.2_none,-0.525515,"ours, own sampling, not entered",,,
+Hchain/chain_30_O_R3.6_none,-0.515847,"ours, own sampling, not entered",,,
+Hchain/chain_50_O_R1.4_none,-0.541139,"ours, own sampling, not entered",,,
+Hchain/chain_50_O_R1.6_none,-0.559848,"ours, own sampling, not entered",,,
+Hchain/chain_50_O_R1.8_none,-0.565177,"ours, own sampling, not entered",,,
+Hchain/chain_50_O_R2.4_none,-0.552478,"ours, own sampling, not entered",,,
+Hchain/chain_50_O_R2.8_none,-0.538133,"ours, own sampling, not entered",,,
+Hchain/chain_50_O_R2_none,-0.56342,"ours, own sampling, not entered",,,
+Hchain/chain_50_O_R3.2_none,-0.52556,"ours, own sampling, not entered",,,
+Hchain/chain_50_O_R3.6_none,-0.51583,"ours, own sampling, not entered",,,
+Heisenberg/honeycomb-7x7_98_P,-0.5460126,"scidis, PR 59, official",,,
+Heisenberg/pyrochlore-2x2x2_128_P,,,-0.4943,0.0001,work queue of 24 December: already the sum of 8 copies
+Heisenberg/pyrochlore-2x2x4_64_P,-0.49652747,"ours, PR 183 (first order), both official runs; listed -0.4924(2)",-0.4998,0.0008,"work queue of 24 December: expected -0.4987(5) for the sum, a guess"
+Heisenberg/pyrochlore-2x2x6_96_P,-0.49718378,"ours, PR 245, both official runs",-0.4986,0.0006,"work queue of 24 December: its two copies are nearly the same, so a sum gains little"
+Heisenberg/pyrochlore-2x4x6_192_P,-0.49664,"ours, one official run; listed -0.4915(2)",-0.498,0.0006,work queue of 24 December: first run ends about midnight UTC
+Heisenberg/shuriken_216_P,-0.43949113,"ours, PR 343, both official runs",-0.4401,0.0003,work queue of 24 December: 
+Heisenberg/shuriken_384_P,,,-0.4401,0.0004,work queue of 24 December: forecast -0.43939(13)
+Heisenberg/shuriken_96_P,-0.43998185,"ours, PR 246, both official runs",-0.4408,0.0003,work queue of 24 December: rival PR 247: -0.439222(43)
+Heisenberg/triangular_100_O,-0.5147668,"listed DMRG (VarBench 2024), not official",-0.52,0.0015,work queue of 24 December: target is my estimate from exact small clusters; code to add is in the appendix of magnets.md; score it only if the tuning forecast is below -0.5152
+Heisenberg/triangular_108_P,-0.55315,listed VMC GCNN,-0.5534,0.0003,work queue of 24 December: listed graph network misses about 0.05 percent
+Heisenberg/triangular_1200_P,-0.5515283,listed VMC ViT,-0.55175,0.0001,work queue of 24 December: listed transformer misses 0.04 percent of the energy
+Heisenberg/triangular_144_O,-0.5150648,"listed DMRG (VarBench 2024), not official",-0.5255,0.002,work queue of 24 December: target is my estimate from exact small clusters; code to add is in the appendix of magnets.md
+Heisenberg/triangular_1728_P,-0.551525,listed VMC ViT,-0.5517,0.0001,work queue of 24 December: listed transformer misses 0.03 percent of the energy
+Heisenberg/triangular_196_O,,,-0.5285,0.002,work queue of 24 December: target is my estimate from exact small clusters; code to add is in the appendix of magnets.md
+Heisenberg/triangular_256_O,-0.5166797,"listed recurrent network (VarBench 2024), not official",-0.531,0.002,work queue of 24 December: target is my estimate from exact small clusters; code to add is in the appendix of magnets.md
+Heisenberg/triangular_768_P,-0.5515531,listed VMC ViT,-0.5518,0.0001,work queue of 24 December: listed transformer misses 0.04 percent of the energy
+Hsheet/square_4_O_R1_none,-0.3597072744,"team scidis, open PR 185",,,
+Hubbard/rectangular-4x16_64_PO_32_8,,,-0.514421875,1.0e-06,our DMRG converges to the listed value: solved
+Hubbard/rectangular-8x48_384_P_176_8,-0.681048,"ours, official, for PR 220",,,
+Hubbard/square_256_PA_107_8_t12,,,-0.8065,1.5e-03,"cost of the diagonal hop at 1/8 holes times 1.3, a guess"
+J1J2/honeycomb-7x7_98_P_0.2,-0.4539405832,"scidis, official",,,
+J1J2/square_100_P_0.4,,,-0.52438,3.0e-05,"best listed network -0.524361 less the 0.00002 that the same kind of network misses at 0.5; the extrapolation of Hu and others, -0.52429(2), lies above it, and the older target came from DMRG and lay lower"
+J1J2/square_100_P_0.45,,,-0.51017,2.0e-05,extrapolation of Hu and others
+J1J2/square_100_P_0.5,,,-0.497715,9.0e-06,extrapolation of a published network at -0.4976960(3)
+J1J2/square_100_P_0.55,,,-0.48766,6.0e-05,extrapolation of Hu and others
+J1J2/square_144_O_0.2,,,-0.5696,0.0002,work queue of 24 December: second way for the cells of job 5; needs new code for scoring
+J1J2/square_144_O_0.5,,,-0.4885,0.0004,work queue of 24 December: second way for the cells of job 5; needs new code for scoring
+J1J2/square_144_O_0.6,,,-0.469,0.0005,work queue of 24 December: lowers our own open entries only; target: own size law
+J1J2/square_144_O_0.7,,,-0.4816,0.0004,work queue of 24 December: lowers our own open entries only; target: own size law
+J1J2/square_144_O_0.8,,,-0.5268,0.0005,work queue of 24 December: second way for the cells of job 5; needs new code for scoring
+J1J2/square_144_P_0.45,-0.50934775,"jquesnelle, network with attention, official (as re-measured; claimed -0.5093189)",-0.509811,,work queue of 24 December: target rule: method shares (the curvature rule gives the weaker -0.509465)
+J1J2/square_144_P_0.52,-0.49146086,"yiannosste, open pull request 154; official: patunz -0.491216(18)",-0.4928,0.0004,"work queue of 24 December: target is our own estimate; the table has -0.491998, which is too high"
+J1J2/square_256_P_0.45,-0.50893578,"jquesnelle, network with attention, official (as re-measured; claimed -0.5088627)",-0.509385,,work queue of 24 December: target rule: method shares (the curvature rule gives the weaker -0.509195)
+J1J2/square_256_P_0.52,-0.4858170942,"scidis, small symmetric network, official (pull request 73)",-0.4925,0.0004,work queue of 24 December: missing from targets.csv; own estimate of the exact energy from neighbours in J2; even the plain pair state should reach -0.4894
+J1J2/triangular_100_P_0.125,-0.5109761672,"scidis, 43 terms on two rotated pair states, official (pull request 144)",,,
+J1J2/triangular_400_P_0.125,-0.509561,"ours, open pull request 327",,,
+Molecule/H2O-ge8915f_q0_s0_6311g,-76.009,listed Hartree-Fock,-76.17448,0.0005,"work queue of 24 December: target is CCSD(T); singles and doubles CI -76.165484 today; becomes an exact row; deterministic: a row in the QMBL table (RULES.md 8.3), not a verifie [sigma: 0.0005 (guess)]"
+QDot2D/harmonic_3_O_2_1_w0.28,2.2395,listed VMC,2.2339,0.0001,"work queue of 24 December: 2.236033 at S=7 today; deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue 46"
+QDot2D/harmonic_4_O_3_1_w0.28,3.7194,listed VMC,3.7145,0.0001,"work queue of 24 December: 3.724765 at S=5 today; deterministic: a row in the QMBL table (RULES.md 8.3), not a verified record; waits for an answer to QMBL issue 46"
+QDot2D/harmonic_5_O_3_2_w0.28,5.5448,listed VMC,5.5338,0.0001,work queue of 24 December: not a ranked job; CI gives 5.577656 at S=4; S=8 costs 2.9 core-hours and may just miss
+ShastrySutherland/square_144_P_J0.7_Jd1,-0.38359354,"yiannosste (graph network), official",-0.3872,0.0005,work queue of 24 December: expected value between 6x6 (-0.3876) and 16x16 (-0.38608)
+ShastrySutherland/square_256_P_J0.7_Jd1,-0.38607988,"ours, PR 244, one of two official runs; listed -0.37642",-0.3871,0.0004,work queue of 24 December: first verifier run missing (about 33 core-hours); rival PR 154: -0.380453(21)
+ShastrySutherland/square_256_P_J0.8_Jd1,-0.448881,listed VMC Transformer,-0.4491,0.0001,"work queue of 24 December: needs a GPU, not for 4 cores"
+ShastrySutherland/square_324_P_J0.8_Jd1,-0.448859,listed VMC Transformer,-0.4491,0.0001,"work queue of 24 December: needs a GPU, not for 4 cores"
+ShastrySutherland/square_400_O_J0.8_Jd1,-0.442928,listed VMC PEPS,-0.4431,0.0001,"work queue of 24 December: needs a GPU, not for 4 cores"
