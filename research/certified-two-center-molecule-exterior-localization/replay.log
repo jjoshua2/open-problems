@@ -1,0 +1,24 @@
+coarse rank separation fails for simple trial; no fidelity inference
+H2 trial exponent 21/20 trial upper -1.006235891748 exterior ionization lower -0.5699835857142858 gap 0.4362523060337143 coarse rank-essential comparison False
+radius 3 one outside <= 1.0 both inside >= 0.0 path ['3']
+radius 4 one outside <= 1.0 both inside >= 0.0 path ['4']
+radius 5 one outside <= 1.0 both inside >= 0.0 path ['5']
+radius 6 one outside <= 0.990302149616599 both inside >= 0.0 path ['11/2', '6']
+radius 8 one outside <= 0.667579449142272 both inside >= 0.0 path ['11/2', '23/4', '25/4', '8']
+radius 10 one outside <= 0.280662618456791 both inside >= 0.438674763086418 path ['11/2', '6', '29/4', '10']
+radius 12 one outside <= 0.097976980064241 both inside >= 0.804046039871518 path ['11/2', '23/4', '27/4', '37/4', '12']
+radius 15 one outside <= 0.017151701522226 both inside >= 0.965696596955548 path ['11/2', '23/4', '27/4', '19/2', '49/4', '15']
+radius 20 one outside <= 0.000734230200414 both inside >= 0.998531539599172 path ['11/2', '23/4', '27/4', '19/2', '49/4', '15', '35/2', '20']
+inverse distance expectation <= 0.8480169939662857 pair caps [('1/4', 0.212004248492), ('1/2', 0.424008496984), ('1', 0.848016993967)]
+coarse overlap deficit noninformative 0.8839094060747293
+HHe trial exponent 7/4 trial upper -2.81470037102 exterior ionization lower -1.346885859486058 gap 1.467814511533942 coarse rank-essential comparison True
+radius 3 one outside <= 1.0 both inside >= 0.0 path ['3']
+radius 4 one outside <= 0.738352841222712 both inside >= 0.0 path ['3', '13/4', '4']
+radius 5 one outside <= 0.329288958442892 both inside >= 0.341422083114216 path ['3', '7/2', '5']
+radius 6 one outside <= 0.123559840087605 both inside >= 0.75288031982479 path ['3', '7/2', '19/4', '6']
+radius 8 one outside <= 0.013636877175069 both inside >= 0.972726245649862 path ['3', '7/2', '5', '13/2', '8']
+radius 10 one outside <= 0.001276134489292 both inside >= 0.997447731021416 path ['3', '7/2', '19/4', '25/4', '15/2', '35/4', '10']
+radius 12 one outside <= 0.000110833335477 both inside >= 0.999778333329046 path ['3', '13/4', '17/4', '23/4', '7', '33/4', '19/2', '43/4', '12']
+radius 15 one outside <= 2.514730168e-06 both inside >= 0.999994970539664 path ['3', '7/2', '19/4', '25/4', '15/2', '35/4', '10', '45/4', '25/2', '55/4', '15']
+radius 20 one outside <= 3.993848e-09 both inside >= 0.999999992012304 path ['3', '7/2', '19/4', '25/4', '15/2', '35/4', '10', '45/4', '25/2', '55/4', '15', '65/4', '35/2', '75/4', '20']
+inverse distance expectation <= 1.245938488466058 pair caps [('1/4', 0.311484622117), ('1/2', 0.622969244234), ('1', 1.0)]

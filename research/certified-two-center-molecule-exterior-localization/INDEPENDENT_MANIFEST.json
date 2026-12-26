@@ -1,0 +1,10 @@
+{
+  "author": "cfe0fd8acb15682dc7f69e4a52dd1a0bf4b8d584",
+  "verdict": "PASS actual intermediate two-electron continuum exterior position and pair caps",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "b5aaeccdb26648caf8deee14be458d642c427865",
+    "independent_exterior.py": "81a421c1502ade6a0133a24f77a60bf9473e9078",
+    "independent_exterior.log": "90008a6bdb62dac54a796399cf4400ca7d72f632",
+    "independent_sources.json": "1d1e019a3402256a6270b24f809437717bf4df7a"
+  }
+}

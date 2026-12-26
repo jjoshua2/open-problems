@@ -1,0 +1,124 @@
+{
+  "source": [
+    {
+      "path": "data/Hchain/chain_2_O_R1.4_none.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "e9c58cb7f331dda7cbec8119559f5a449a1b4a91",
+      "expected": "e9c58cb7f331dda7cbec8119559f5a449a1b4a91",
+      "pass": true,
+      "metadata": {
+        "id": "Hchain/chain_2_O_R1.4_none",
+        "n_sites": 2,
+        "boundary": "O",
+        "params": {
+          "N_up": 1,
+          "N_dn": 1,
+          "R": 1.4,
+          "basis": "none"
+        }
+      }
+    },
+    {
+      "path": "data/Hchain/chain_2_O_R1.4_none.json",
+      "ref": "main",
+      "sha": "e9c58cb7f331dda7cbec8119559f5a449a1b4a91",
+      "expected": "e9c58cb7f331dda7cbec8119559f5a449a1b4a91",
+      "pass": true,
+      "metadata": {
+        "id": "Hchain/chain_2_O_R1.4_none",
+        "n_sites": 2,
+        "boundary": "O",
+        "params": {
+          "N_up": 1,
+          "N_dn": 1,
+          "R": 1.4,
+          "basis": "none"
+        }
+      }
+    },
+    {
+      "path": "data/Molecule/HHe-R1.4632_q1_s0_none.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "d2593f7b84f0c871428bff46ee9bc7200e605201",
+      "expected": "d2593f7b84f0c871428bff46ee9bc7200e605201",
+      "pass": true,
+      "metadata": {
+        "id": "Molecule/HHe-R1.4632_q1_s0_none",
+        "n_sites": 2,
+        "boundary": "O",
+        "params": {
+          "formula": "HHe",
+          "name": "helium hydride cation",
+          "charge": 1,
+          "N_up": 1,
+          "N_dn": 1,
+          "basis": "none",
+          "geometry": [
+            {
+              "el": "He",
+              "r": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "el": "H",
+              "r": [
+                0,
+                0,
+                1.4632
+              ]
+            }
+          ],
+          "geometry_source": "arXiv:2612.17078 App. A 1 b: 'at nuclei distance R = 1.4632 bohr' (Fig. 3: He at z = -R/2, H at z = +R/2)"
+        }
+      }
+    },
+    {
+      "path": "data/Molecule/HHe-R1.4632_q1_s0_none.json",
+      "ref": "main",
+      "sha": "d2593f7b84f0c871428bff46ee9bc7200e605201",
+      "expected": "d2593f7b84f0c871428bff46ee9bc7200e605201",
+      "pass": true,
+      "metadata": {
+        "id": "Molecule/HHe-R1.4632_q1_s0_none",
+        "n_sites": 2,
+        "boundary": "O",
+        "params": {
+          "formula": "HHe",
+          "name": "helium hydride cation",
+          "charge": 1,
+          "N_up": 1,
+          "N_dn": 1,
+          "basis": "none",
+          "geometry": [
+            {
+              "el": "He",
+              "r": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "el": "H",
+              "r": [
+                0,
+                0,
+                1.4632
+              ]
+            }
+          ],
+          "geometry_source": "arXiv:2612.17078 App. A 1 b: 'at nuclei distance R = 1.4632 bohr' (Fig. 3: He at z = -R/2, H at z = +R/2)"
+        }
+      }
+    }
+  ],
+  "active_rows": [
+    "Hchain/chain_2_O_R1.4_none,-1435569536961/2000000000000,-1435569536961/1000000000000,-0.7177847684805,-1.435569536961,2,MOLECULE-TWO-CENTER-PROJECTOR,\"ready, original stronger continuum floor; independent exact replay\",Two-center continuum spectral projector and positive pair kernel (3 stronger floors; 2026-12-25),5926,3,01ea921518040d4e97f6c1bdce53496e7ae9d753,https://github.com/jjoshua2/open-problems/blob/9d91b5bec7fd14a2c9dd676386047a35a36bddc9/CERTIFIED_LOWER_BOUNDS.md#L5926",
+    "Molecule/HHe-R1.4632_q1_s0_none,-3369107317073/2000000000000,-3369107317073/1000000000000,-1.6845536585365,-3.369107317073,2,MOLECULE-TWO-CENTER-PROJECTOR,\"ready, original stronger continuum floor; independent exact replay\",Two-center continuum spectral projector and positive pair kernel (3 stronger floors; 2026-12-25),5925,3,01ea921518040d4e97f6c1bdce53496e7ae9d753,https://github.com/jjoshua2/open-problems/blob/9d91b5bec7fd14a2c9dd676386047a35a36bddc9/CERTIFIED_LOWER_BOUNDS.md#L5925"
+  ],
+  "prior_readme": "07330de7738286cd1cd90fee720b8772e909bd56",
+  "prior_audit": "746adb563493308bb06dd5837a29d4287ffac7b1"
+}

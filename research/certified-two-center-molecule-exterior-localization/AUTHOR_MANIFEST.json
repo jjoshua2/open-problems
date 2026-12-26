@@ -1,0 +1,52 @@
+{
+  "files": [
+    {
+      "file": "README.md",
+      "sha256": "7861266403fb99dd83e96edd3a57631fb26fb419ca2dc4c139705050efea16a5",
+      "git": "d393bbaa6632d8df3e513205fdc54da020c5252a"
+    },
+    {
+      "file": "verify.py",
+      "sha256": "2f4379eaad4b883fc9e40e688ec57737b6521809299f3a22290e1d5c11ab48ad",
+      "git": "98c471cedd68f9e354cbf0a78ffe59a961d2ebd6"
+    },
+    {
+      "file": "replay.log",
+      "sha256": "8a4932001a1380da04bb0a154437e9d95b1481624f6b05ccde187824cafa3a4d",
+      "git": "ac8eaa0132b63eeb5bf206e1398cefc3a15a51e6"
+    },
+    {
+      "file": "rows.json",
+      "sha256": "1e1b433694a17860d93e007dcd4e538b79430a50ca0b8290c409057a00592297",
+      "git": "7568d5bc922ecfb361cdbc55407863a28a3ce693"
+    },
+    {
+      "file": "current_anchors.json",
+      "sha256": "33b22312f4f36d8ffd8af73afdd10e3d7eccb6e4b0d22e5cf0d4ac05a5abcfa5",
+      "git": "2c7a6887b6745a27f0400abf6c8a4ecdc95f49b6"
+    },
+    {
+      "file": "chain_2_O_R1.4_none.json",
+      "sha256": "bf7736bd6ffc2fec69fc9950b2bd3c29cc8ae3614017737a2f99b19dd14b2871",
+      "git": "e9c58cb7f331dda7cbec8119559f5a449a1b4a91"
+    },
+    {
+      "file": "HHe-R1.4632_q1_s0_none.json",
+      "sha256": "8413d45bcf9009c119367461731238e2573116aacff59ef2975869db1b0c3447",
+      "git": "d2593f7b84f0c871428bff46ee9bc7200e605201"
+    },
+    {
+      "file": "QMBL_LICENSE",
+      "sha256": "feb39d08315eb3838fc3a12ddc6a085692d4253a30dae51f72a99bd68162205a",
+      "git": "b4ef87f2b60a214ca3eb2819f899940fb1ef0c2b"
+    },
+    {
+      "file": "SHA256SUMS",
+      "sha256": "6ba92f1404ea33c7230625fb3f471c60d1b47371431d7e874fe522003643ac80",
+      "git": "2a37a6b679235b0f0dba23e3f23fc80967015a3a"
+    }
+  ],
+  "status": "author exact frozen pending independent audit",
+  "prior_one_body": "3275bafeb48f376f93153630224e946ea82d510b",
+  "prior_audit": "746adb563493308bb06dd5837a29d4287ffac7b1"
+}

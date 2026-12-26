@@ -1,0 +1,276 @@
+[
+  {
+    "id": "Hchain/chain_2_O_R1.4_none",
+    "center": "nuclear midpoint",
+    "h0": "-12842693/10000000",
+    "trial_z": "21/20",
+    "trial_upper": "-251558972937/250000000000",
+    "essential_lower": "-39898851/70000000",
+    "ionization_margin": "763441535559/1750000000000",
+    "coarse_rank_essential_lower": "-82948851/70000000",
+    "coarse_rank_condition": false,
+    "coarse_overlap_defect_nonwin": null,
+    "radii": [
+      {
+        "radius": "3",
+        "one_e_outside_upper": "1",
+        "both_inside_lower": "0",
+        "cutoff_path": [
+          "3"
+        ]
+      },
+      {
+        "radius": "4",
+        "one_e_outside_upper": "1",
+        "both_inside_lower": "0",
+        "cutoff_path": [
+          "4"
+        ]
+      },
+      {
+        "radius": "5",
+        "one_e_outside_upper": "1",
+        "both_inside_lower": "0",
+        "cutoff_path": [
+          "5"
+        ]
+      },
+      {
+        "radius": "6",
+        "one_e_outside_upper": "990302149617/1000000000000",
+        "both_inside_lower": "0",
+        "cutoff_path": [
+          "11/2",
+          "6"
+        ]
+      },
+      {
+        "radius": "8",
+        "one_e_outside_upper": "667579449143/1000000000000",
+        "both_inside_lower": "0",
+        "cutoff_path": [
+          "11/2",
+          "23/4",
+          "25/4",
+          "8"
+        ]
+      },
+      {
+        "radius": "10",
+        "one_e_outside_upper": "280662618457/1000000000000",
+        "both_inside_lower": "219337381543/500000000000",
+        "cutoff_path": [
+          "11/2",
+          "6",
+          "29/4",
+          "10"
+        ]
+      },
+      {
+        "radius": "12",
+        "one_e_outside_upper": "19595396013/200000000000",
+        "both_inside_lower": "804046039871/1000000000000",
+        "cutoff_path": [
+          "11/2",
+          "23/4",
+          "27/4",
+          "37/4",
+          "12"
+        ]
+      },
+      {
+        "radius": "15",
+        "one_e_outside_upper": "17151701523/1000000000000",
+        "both_inside_lower": "193139319391/200000000000",
+        "cutoff_path": [
+          "11/2",
+          "23/4",
+          "27/4",
+          "19/2",
+          "49/4",
+          "15"
+        ]
+      },
+      {
+        "radius": "20",
+        "one_e_outside_upper": "734230201/1000000000000",
+        "both_inside_lower": "998531539599/1000000000000",
+        "cutoff_path": [
+          "11/2",
+          "23/4",
+          "27/4",
+          "19/2",
+          "49/4",
+          "15",
+          "35/2",
+          "20"
+        ]
+      }
+    ],
+    "inverse_pair_mean_upper": "1484029739441/1750000000000",
+    "close_pair": [
+      {
+        "distance": "1/4",
+        "ground_close_pair_probability_upper": "53001062123/250000000000"
+      },
+      {
+        "distance": "1/2",
+        "ground_close_pair_probability_upper": "53001062123/125000000000"
+      },
+      {
+        "distance": "1",
+        "ground_close_pair_probability_upper": "848016993967/1000000000000"
+      }
+    ]
+  },
+  {
+    "id": "Molecule/HHe-R1.4632_q1_s0_none",
+    "center": "helium nucleus",
+    "h0": "-2713753/1000000",
+    "trial_z": "7/4",
+    "trial_upper": "-140735018551/50000000000",
+    "essential_lower": "-2463454237/1829000000",
+    "ionization_margin": "134231637079779/91450000000000",
+    "coarse_rank_essential_lower": "-5014909237/1829000000",
+    "coarse_rank_condition": true,
+    "coarse_overlap_defect_nonwin": "338003434776979/382396015308839",
+    "radii": [
+      {
+        "radius": "3",
+        "one_e_outside_upper": "1",
+        "both_inside_lower": "0",
+        "cutoff_path": [
+          "3"
+        ]
+      },
+      {
+        "radius": "4",
+        "one_e_outside_upper": "738352841223/1000000000000",
+        "both_inside_lower": "0",
+        "cutoff_path": [
+          "3",
+          "13/4",
+          "4"
+        ]
+      },
+      {
+        "radius": "5",
+        "one_e_outside_upper": "329288958443/1000000000000",
+        "both_inside_lower": "170711041557/500000000000",
+        "cutoff_path": [
+          "3",
+          "7/2",
+          "5"
+        ]
+      },
+      {
+        "radius": "6",
+        "one_e_outside_upper": "15444980011/125000000000",
+        "both_inside_lower": "47055019989/62500000000",
+        "cutoff_path": [
+          "3",
+          "7/2",
+          "19/4",
+          "6"
+        ]
+      },
+      {
+        "radius": "8",
+        "one_e_outside_upper": "1704609647/125000000000",
+        "both_inside_lower": "972726245649/1000000000000",
+        "cutoff_path": [
+          "3",
+          "7/2",
+          "5",
+          "13/2",
+          "8"
+        ]
+      },
+      {
+        "radius": "10",
+        "one_e_outside_upper": "127613449/100000000000",
+        "both_inside_lower": "997447731021/1000000000000",
+        "cutoff_path": [
+          "3",
+          "7/2",
+          "19/4",
+          "25/4",
+          "15/2",
+          "35/4",
+          "10"
+        ]
+      },
+      {
+        "radius": "12",
+        "one_e_outside_upper": "13854167/125000000000",
+        "both_inside_lower": "999778333329/1000000000000",
+        "cutoff_path": [
+          "3",
+          "13/4",
+          "17/4",
+          "23/4",
+          "7",
+          "33/4",
+          "19/2",
+          "43/4",
+          "12"
+        ]
+      },
+      {
+        "radius": "15",
+        "one_e_outside_upper": "2514731/1000000000000",
+        "both_inside_lower": "999994970539/1000000000000",
+        "cutoff_path": [
+          "3",
+          "7/2",
+          "19/4",
+          "25/4",
+          "15/2",
+          "35/4",
+          "10",
+          "45/4",
+          "25/2",
+          "55/4",
+          "15"
+        ]
+      },
+      {
+        "radius": "20",
+        "one_e_outside_upper": "1997/500000000000",
+        "both_inside_lower": "249999998003/250000000000",
+        "cutoff_path": [
+          "3",
+          "7/2",
+          "19/4",
+          "25/4",
+          "15/2",
+          "35/4",
+          "10",
+          "45/4",
+          "25/2",
+          "55/4",
+          "15",
+          "65/4",
+          "35/2",
+          "75/4",
+          "20"
+        ]
+      }
+    ],
+    "inverse_pair_mean_upper": "113941074770221/91450000000000",
+    "close_pair": [
+      {
+        "distance": "1/4",
+        "ground_close_pair_probability_upper": "311484622117/1000000000000"
+      },
+      {
+        "distance": "1/2",
+        "ground_close_pair_probability_upper": "311484622117/500000000000"
+      },
+      {
+        "distance": "1",
+        "ground_close_pair_probability_upper": "1"
+      }
+    ]
+  }
+]
