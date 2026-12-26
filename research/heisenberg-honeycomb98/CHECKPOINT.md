@@ -1,16 +1,28 @@
-# X-heisenberg-honeycomb98-vmc checkpoint
+# X-heisenberg-honeycomb98-vmc checkpoint, 2026-12-25 22:12 ET
 
-Claim: research-index 37ed7dd08.
+Claim research-index 37ed7dd08. Status: open, no record.
 
-Target Heisenberg/honeycomb-7x7_98_P: !isSolved, verifier supported.
-QMBL listed variational -214.01909144 Pauli (-0.54596707 / site S.S).
-Merged PR #59 LatticeViT -0.5460126295575988 / site = -214.03695079 Pauli is lower, so the record bar is -214.03695079.
+## Target
+Heisenberg/honeycomb-7x7_98_P: isSolved false, verifierSupport true.
+QMBL listed variational -214.01909144 Pauli (-0.54596707 per site, S.S).
+Merged upstream PR #59 LatticeViT with Marshall sign: -0.5460126295575988(8.8e-7) per site = -214.03695079 Pauli. That is the lower bar.
 
-Local energy: entry/state.py multiplies det f(up, down) by (-1)^{sum of up-site indices}, which is the Marshall sign because odd site indices are sublattice B. With that convention, pair.cpp and the JAX entry agree with the v1.14.3 connected-element local energy to 2.4e-7 Pauli on random configurations. The bare determinant does not carry the Marshall sign.
+## Local energy and Marshall sign
+entry/state.py of research/lattice-energy-factor multiplies det f(up, down) by (-1)^{sum of up-site indices}. Odd indices are sublattice B, so this is the Marshall sign.
+With that convention, pair.cpp and the JAX entry agree with v1.14.3 connected-element local energies to 2.4e-7 Pauli. The bare determinant does not carry the Marshall sign, and its off-diagonal local energy has the opposite sign.
 
-Projected Fermi sea host: -0.52627(42) and -0.52651(55) per site.
-Translation-symmetric pair SR from that start did not improve it (stayed -0.5263).
-Switched local-energy factor on the Fermi sea: direct -0.536772(254) per site.
-Spin Jastrow on the Fermi sea, 190 SR steps: independent eval -0.53681(67) and -0.53604(74) per site.
-Dressed local energies on host samples at t=0.38: -0.54917(100) and -0.54949(119) per site, but those are not samples of the dressed state.
-Direct dressed sampling at t=0.34 is running (seeds 1 and 2).
+## Energies, own sampling, per site S.S unless noted
+- Projected Fermi sea host: -0.52627(42), -0.52651(55).
+- Translation-symmetric pair SR from that start: stayed at -0.5263.
+- Switched local-energy factor on the Fermi sea, direct: -0.536772(254).
+- Spin Jastrow on the Fermi sea: -0.53681(67) and -0.53604(74).
+- Jastrow host times the factor, sampled from the dressed state:
+  - t=0.22 seed 1: -0.54274(102), Pauli -212.752(398)
+  - t=0.34 seeds 1 and 2: -0.54091(89) and -0.54152(99), Pauli -212.037(347) and -212.276(387)
+  - t=0.45 seed 1: -0.53558(231), Pauli -209.949(905)
+- Saved Marshall RBM (alpha 4, /workspace/hubbard/honeycomb/hc_heis.msgpack): -0.544775(26) and -0.544866(21) per site, Pauli -213.552(103) and -213.588(84). Above listed by about 0.45 Pauli.
+- RBM times the factor, evaluated on host samples only (not the dressed distribution): best t=0.22, Pauli -213.949 +- 1.201, still above listed. A 4-configuration check was noisier and higher.
+
+No state is more than 3 SE below -214.01909144, so no package and no op_verify. No pull request.
+
+One earlier RBM dressing attempt evaluated too many configurations at once and was killed by the OOM killer at about 13.6 GB RSS. Later RBM runs stayed near 0.65-0.75 GB.

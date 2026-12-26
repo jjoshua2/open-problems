@@ -1,0 +1,6 @@
+samples (256, 98)
+host Pauli -213.551685 +- 0.102950 per site SS -0.54477471  R median 406.2296  12.7s
+host-sample dressed t=0.08: Pauli -213.82887 +- 0.22996 per site -0.5454818
+host-sample dressed t=0.12: Pauli -213.70529 +- 0.49067 per site -0.5451666
+host-sample dressed t=0.16: Pauli -213.70921 +- 0.77604 per site -0.5451766
+host-sample dressed t=0.22: Pauli -213.94868 +- 1.20075 per site -0.5457874

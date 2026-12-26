@@ -1,0 +1,4 @@
+host n=512 Pauli -213.58756 +- 0.08416 per site SS -0.5448662 Rmed 408.340 45.6s rssMB 649
+host-sample dressed t=0.06 n=4 Pauli -212.7833 +- 1.3723
+host-sample dressed t=0.10 n=4 Pauli -212.1083 +- 3.1056
+host-sample dressed t=0.15 n=4 Pauli -211.8118 +- 4.9239
