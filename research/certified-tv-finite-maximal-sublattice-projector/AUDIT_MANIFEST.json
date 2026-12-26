@@ -1,0 +1,11 @@
+{
+  "author": "e379a19e7273445bc41b11f0a09066fc89a01568",
+  "status": "independent PASS",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "3ed86d4bd65aabb8d81269ba3a6733a973aedd62",
+    "alternate.py": "08d5af3706cea455079238e844eb1953738abe50",
+    "alternate.log": "c3befa9feae9b403fa427619a44ac6dda3b9dd03",
+    "density-dp-replay.log": "ea3cd42a332f003396cd8f29bb5358ab67d5ec6f",
+    "source-readbacks.json": "17e6a73c9bc68531807edac4a2ac48b99157e186"
+  }
+}

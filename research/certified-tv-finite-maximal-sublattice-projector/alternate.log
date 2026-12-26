@@ -1,0 +1,3 @@
+geometry/eigen/paired occupancy parity direct PASS 88 patterns 57 alpha
+compression/rank exact all60,48 strict PASS; dimension 2310789600 rank 17136
+all36 spectral integer-grid binary exact,10 strict/26 nonwins PASS

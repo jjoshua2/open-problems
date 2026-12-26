@@ -1,0 +1,7 @@
+QDot2D/harmonic_2_O_1_1_w0.01 prior hash, coefficients and three rounded energy anchors PASS
+QDot2D/harmonic_2_O_1_1_w0.1 prior hash, coefficients and three rounded energy anchors PASS
+QDot2D/harmonic_2_O_1_1_w0.28 prior hash, coefficients and three rounded energy anchors PASS
+QDot2D/harmonic_2_O_1_1_w0.01 11 independent exact interval checks PASS
+QDot2D/harmonic_2_O_1_1_w0.1 11 independent exact interval checks PASS
+QDot2D/harmonic_2_O_1_1_w0.28 11 independent exact interval checks PASS
+Author exact work replay and all3 literal raw Git hashes PASS

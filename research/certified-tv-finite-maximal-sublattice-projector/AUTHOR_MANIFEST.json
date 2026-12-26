@@ -1,0 +1,15 @@
+{
+  "status": "final author pending independent audit",
+  "dependencies": {
+    "parent": "2ba297e80c70ff6808598f05f12e033541c29079",
+    "parent_author": "4cd308e807fecfba7cbc11fb331b5582f7e9e520",
+    "baseline": "56d3c7dd4e8e87f05be58f1b187b3ffbc9b0b5d4"
+  },
+  "files": {
+    "spectral.py": "43502ce9776f2245194ed544255606acd4b53fc4",
+    "spectral-rows.json": "21d85cfd757ed0dde216f5cfc47d1511fbf216ae",
+    "spectral-census.py": "a08b9bb0f6829c18c21b09fbd26c57b8336c790b",
+    "alpha.json": "ed4a79f3d337c1e5eff980b22b2b7d8f1c310535",
+    "README.md": "71ccf65147e86c8f25da2c6e56ddaaa6d9bcc5cc"
+  }
+}
