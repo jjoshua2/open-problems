@@ -1,0 +1,17 @@
+{
+  "scope": "Reusable exact weighted boundary Gram with simple regular Hubbard graph quotient, 21 finite event refinements; independent review pending",
+  "files": {
+    "gram_bound.py": "0f601c8fd2de92166c0c7975f06fd9e8e3b36fa1",
+    "gram_bound.log": "11f8b1a28986f4dab55cd2509f61cd3b464183c1",
+    "actual.py": "c172181dd745265c421e76617ad47e205ddf0deb",
+    "rows.json": "3e61a14943f522f9f7cd0e04b2115c9dd3edba09",
+    "heldout.py": "185677eea920a9a98d2bf300d47c883d2895570b",
+    "heldout.log": "50f3fc46a70cb8ff0268266eb5993d9b70d11071",
+    "doped_nontransfer.py": "bfcebd3c0101a66fd7f06664d9ece802cb8b5429",
+    "doped_nontransfer.log": "6a7ae5d9a2ef966491f5cd1d465d5866e4f115fd",
+    "source_readback.json": "4494a46921650443abc6e3c4d03cfe89d0c5fc6e",
+    "README.md": "e711d637de615cbe23a682c785dd4b265b5d568a"
+  },
+  "priorRows": "e7929d4a087c2e1fb3807008bb82ebe49eedb8c7",
+  "priorSource": "a3d46dc44d12be34fb5b78c5363c6405d5905ddf"
+}

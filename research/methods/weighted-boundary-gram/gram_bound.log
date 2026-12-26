@@ -1,0 +1,5 @@
+25 Df {'weighted': Fraction(170390885908579, 465216750000), 'cut': 100, 'uniform': 400, 'B': Fraction(170390885908579, 465216750000), 'strict': True}
+28 Df {'weighted': Fraction(2456380287, 6400000), 'cut': 108, 'uniform': 448, 'B': Fraction(2456380287, 6400000), 'strict': True}
+32 Df {'weighted': Fraction(1500329017672, 3906984375), 'cut': 96, 'uniform': 512, 'B': Fraction(1500329017672, 3906984375), 'strict': True}
+32 D0 {'weighted': Fraction(1500329017672, 3906984375), 'cut': 96, 'uniform': 512, 'B': Fraction(1500329017672, 3906984375), 'strict': True}
+5 fail-closed controls PASS
