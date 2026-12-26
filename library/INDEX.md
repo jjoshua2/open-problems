@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-164 papers and other teams' entries, 178 formulas, 128 pieces of code, 71 ideas.
+164 papers and other teams' entries, 181 formulas, 129 pieces of code, 71 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -109,6 +109,7 @@ How to add an entry: [README.md](README.md).
 | [Sampling more near the nodes: the kinetic guide](formulas/kinetic-guide-distribution.md) | ours | derived | HEG2D, HEG3D | E-173, E-171, F-031, V-002 |
 | [Lanczos step amplitude is the host amplitude times one plus alpha times the local energy, and its cost](formulas/lanczos-step-amplitude-and-cost.md) | standard | derived | Hubbard | O-39 |
 | [Three-site amplitude factors on a lattice: direction, count and axis difference](formulas/lattice-three-site-factors.md) | ours | derived | Hubbard | N-10 |
+| [Sharing fixed-node density amplitudes across the HEG density grid](formulas/linear-density-smoothing.md) | ours | derived | HEG2D |  |
 | [Linear method, and our joint step for orbitals and amplitude](formulas/linear-method-joint-step.md) | paper | checked | HEG2D, HEG3D | E-152, E-153, E-150, E-151, F-139 |
 | [Local energy and the two kinetic estimators (Laplacian and gradient)](formulas/local-energy-kinetic-estimators.md) | standard | checked | HEG2D, HEG3D, Hchain |  |
 | [Uniform exchange count and global spin recoloring for a localized singlet](formulas/localized-spin-recoloring.md) | ours | derived | HEG2D, HEG3D | Q-06 |
@@ -127,6 +128,7 @@ How to add an entry: [README.md](README.md).
 | [Why a backflow gain cannot be split into frozen nodal and amplitude corners, and the path-derivative replacement](formulas/node-amplitude-separation.md) | ours | derived | HEG2D, HEG3D | O-15 |
 | [Apparent gain from noisy forces in a damped kinetic step](formulas/noisy-kinetic-metric-step.md) | ours | derived | HEG2D |  |
 | [Pointwise normalization of a projected singlet winding and its boundary twist](formulas/normalized-spin-winding.md) | ours | derived | HEG2D, HEG3D | Q-06 |
+| [Estimating the useful force signal from off-diagonal batch products](formulas/off-diagonal-force-products.md) | ours | derived | HEG2D |  |
 | [One-number Gaussian charge correction fitted on 13 electrons](formulas/one-coefficient-gaussian-charge.md) | ours | derived | HEG2D | V-064, E-078, F-082, F-083, F-084, V-066 |
 | [Open-shell triangular 16 Gamma nodal prescription](formulas/open-shell-triangular16-nodal.md) | ours | derived | HEG2D | O-26 |
 | [The fixed motion and amplitude layer in our size-transfer entries, with its number p](formulas/packaged-motion-amplitude-layers.md) | ours | mismatch | HEG2D | V-046, V-050, V-059, E-044, E-045, E-067 … |
@@ -134,6 +136,7 @@ How to add an entry: [README.md](README.md).
 | [Interaction of a short-range change with a charge change through the pair hole](formulas/pair-hole-interaction-estimate.md) | ours | mismatch | HEG2D | E-064, F-076 |
 | [Pairing discrete spin domains for zero-momentum projection](formulas/paired-domain-translations.md) | ours | derived | HEG2D | Q-06 |
 | [Paired energy differences and their error bars: jackknife over chains, forward and reverse, two-bank bridge](formulas/paired-energy-differences.md) | standard | checked | HEG2D, HEG3D, all VMC | E-005, V-089, V-002, E-153, V-105, E-116 |
+| [Checking relative normalization of two signed translation samplers](formulas/paired-projection-normalization.md) | ours | derived | HEG2D |  |
 | [Splitting squares and triple products by the number of distinct electrons](formulas/particle-label-splits.md) | ours | derived | HEG2D | E-046, E-047, F-039, F-054 |
 | [Per-mode SNR constraint for a noisy quadratic step, with adaptive global blend](formulas/per-mode-snr-step-constraint.md) | ours | derived | HEG2D, HEG3D | O-45, E-150, E-151, E-152 |
 | [Smooth periodic pair vector, and the angular background of a uniform gas](formulas/periodic-angular-moments.md) | ours | derived | HEG2D | F-080, F-081, F-092, V-062, F-078 |
@@ -598,6 +601,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [patunz train.py: train and measure the base electron-gas state on one GPU](code/patunz-sr-trainer.md) | optimizer | patunz (GitHub account) | Apache-2.0 | HEG2D, HEG3D |
 | [Square and triangular cell kernels for 26 (and odd polarized) electrons](code/periodic-cell26-geometry.md) | sampler | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
 | [Periodic antisymmetric crystal state for 54 electrons in 3D and 64 in 2D](code/periodic-crystal-state.md) | wavefunction | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
+| [Projected HEG density optimization and guided confirmation at 128/31](code/projected-density-response.md) | optimizer | Codex | Apache-2.0 | HEG2D |
 | [Collinear singlet Slater kernel and full spin-space verifier](code/projected-slater-kernel.md) | kernel | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
 | [QMBL verifier (the official scorer)](code/qmbl-verifier.md) | verifier | quantum-many-body-leaderboard | Apache-2.0 | HEG2D, HEG3D, Hubbard, tJ, J1J2, Heisenberg, TFIsing, Impurity, Hchain |
 | [Quantax: neural quantum states in JAX](code/quantax.md) | wavefunction | A. Chen, C. Roth | MIT | Hubbard, J1J2, Heisenberg |
