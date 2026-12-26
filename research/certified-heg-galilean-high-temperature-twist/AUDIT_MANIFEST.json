@@ -1,0 +1,31 @@
+{
+  "files": [
+    {
+      "file": "INDEPENDENT_AUDIT.md",
+      "sha256": "72413d0e6c885f114ed636bbc00782e589aa22dfcf4782e3e403ba45fc251779",
+      "git": "cc8965c77c56715328fe539169365de3315c9f46"
+    },
+    {
+      "file": "alternate.py",
+      "sha256": "f653cc598e727063bba258581b395da1a6a44dac8efa320755e351ee75f65d7d",
+      "git": "5a53190430f3b04e7083e59622aa7299101f77b7"
+    },
+    {
+      "file": "alternate.log",
+      "sha256": "739ef1c83fb0bb51ca474885b4c058ffc6b0530dae81ee4b8e53c834e2cb5977",
+      "git": "3e605adc8587c10e25dbd9a58553e1a97a6d5703"
+    },
+    {
+      "file": "source_audit.json",
+      "sha256": "ad81ab47662c888d4bdcd7466fdbd05f0e88a8aab687555bb59fa734bc187299",
+      "git": "770a2d7cef20fd4b4917731069ee627a3f69ebdd"
+    },
+    {
+      "file": "AUDIT_SHA256SUMS",
+      "sha256": "8440c4c8ae73d29ed1a278f35323e426761228c80a61463e4739a34bbfb7e482",
+      "git": "8d8e8e8506e8912b4574f7703b502fa6d4ca9a05"
+    }
+  ],
+  "author": "96b03290b97b2f7d92a60ffeb667aac5acef2452",
+  "status": "independent PASS"
+}

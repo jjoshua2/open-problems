@@ -1,0 +1,13 @@
+{
+  "files": {
+    "inputs.json": "e90e3037ac13351ac197b08d7bf80a7997f15ea6",
+    "verify.py": "a782b4c871b279cb1c9ee14f5ce97ab8500fed1a",
+    "rows.json": "c1da1922b0b9abe824c5a586d1df83cc0bde9a95",
+    "replay.log": "f6dede57dc6acf99e14bcb5ce0937774bf328909",
+    "negative_controls.md": "2ee8e9e77550235a7b942041f1b2d8b351c88e27",
+    "README.md": "f3b1b73c2805d87bbe03acc386c6828277132c43"
+  },
+  "priorSource": "ca56a4949b494d5d96c6a68642b7eb8ac3bce195",
+  "priorThermal": "a3fb3686b798d073ffec5ca94c02113d9a0aa4ab",
+  "status": "author exact frozen; independent review required"
+}
