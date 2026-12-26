@@ -7326,3 +7326,13 @@ Arena_rewrite author; united_atom_audit independent. Four actual existing IDs at
 | tV/chain_32_P_16_1 | -507143/1000000 | -507143/31250 | TV-SMOOTH-CHAIN14-16-CAR | ready; strict independently verified finite ED calibration lower |
 | tV/chain_32_P_16_2 | -6172/15625 | -197504/15625 | TV-SMOOTH-CHAIN14-16-CAR | ready; strict independently verified finite ED calibration lower |
 | tV/chain_32_P_16_4 | -59767/250000 | -119534/15625 | TV-SMOOTH-CHAIN14-16-CAR | ready; strict independently verified finite ED calibration lower |
+
+## Exact finite open triangular corner-cycle boundary lower correction
+
+529_verify author; United independent. Actual open triangular rhombi100/144/196, spin½ J=1 physical S.S/site and raw×4N. Credited ENT16-CORRECTED donor lower on actual periodic900/576/1764, literal tile corner cycles, SU2-twirled ground product and exact nonunitary seam filter energy gain. Three modest strict improvements over uniform donor floor, no nominal record/phase; 256O unqualified, weaker single-pair controls retained. [Proof](research/certified-triangular-open-corner-cycle/README.md), [independent audit](research/certified-triangular-open-corner-cycle/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical lower/site | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/triangular_100_O | -36928639/65000000 | -36928639/162500 | TRIANGULAR-OPEN-CORNER-CYCLE | ready; strict independently verified exact finite lower |
+| Heisenberg/triangular_144_O | -208815983/367500000 | -1252895898/3828125 | TRIANGULAR-OPEN-CORNER-CYCLE | ready; strict independently verified exact finite lower |
+| Heisenberg/triangular_196_O | -1809983311/3185000000 | -1809983311/4062500 | TRIANGULAR-OPEN-CORNER-CYCLE | ready; strict independently verified exact finite lower |

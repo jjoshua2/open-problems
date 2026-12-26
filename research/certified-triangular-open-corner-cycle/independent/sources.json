@@ -1,0 +1,142 @@
+[
+  {
+    "sha": "d11376139712032be2f688446cd4f5bd9e2a9e51",
+    "id": "Heisenberg/triangular_100_O",
+    "ref": "pin",
+    "params": {},
+    "n": 100,
+    "boundary": "O",
+    "lattice": "triangular",
+    "nominal": -200.276
+  },
+  {
+    "sha": "d11376139712032be2f688446cd4f5bd9e2a9e51",
+    "id": "Heisenberg/triangular_100_O",
+    "ref": "live",
+    "params": {},
+    "n": 100,
+    "boundary": "O",
+    "lattice": "triangular",
+    "nominal": -200.276
+  },
+  {
+    "sha": "e1b13f2ddba5c9e61f6c14d65369d786d9db8182",
+    "id": "Heisenberg/triangular_144_O",
+    "ref": "pin",
+    "params": {},
+    "n": 144,
+    "boundary": "O",
+    "lattice": "triangular",
+    "nominal": -294.896
+  },
+  {
+    "sha": "e1b13f2ddba5c9e61f6c14d65369d786d9db8182",
+    "id": "Heisenberg/triangular_144_O",
+    "ref": "live",
+    "params": {},
+    "n": 144,
+    "boundary": "O",
+    "lattice": "triangular",
+    "nominal": -294.896
+  },
+  {
+    "sha": "80746fdc3694f05e3474e492f53928ad6f8017b4",
+    "id": "Heisenberg/triangular_196_O",
+    "ref": "pin",
+    "params": {},
+    "n": 196,
+    "boundary": "O",
+    "lattice": "triangular",
+    "nominal": -402.804
+  },
+  {
+    "sha": "80746fdc3694f05e3474e492f53928ad6f8017b4",
+    "id": "Heisenberg/triangular_196_O",
+    "ref": "live",
+    "params": {},
+    "n": 196,
+    "boundary": "O",
+    "lattice": "triangular",
+    "nominal": -402.804
+  },
+  {
+    "sha": "e54c9b8a429d25246e25245e21c494a034c3df1a",
+    "id": "Heisenberg/triangular_256_O",
+    "ref": "pin",
+    "params": {},
+    "n": 256,
+    "boundary": "O",
+    "lattice": "triangular",
+    "nominal": -529.08
+  },
+  {
+    "sha": "e54c9b8a429d25246e25245e21c494a034c3df1a",
+    "id": "Heisenberg/triangular_256_O",
+    "ref": "live",
+    "params": {},
+    "n": 256,
+    "boundary": "O",
+    "lattice": "triangular",
+    "nominal": -529.08
+  },
+  {
+    "sha": "e06d89869624cd9761240692589d5d1d0b4b6c8a",
+    "id": "Heisenberg/triangular_900_P",
+    "ref": "pin",
+    "params": {},
+    "n": 900,
+    "boundary": "P",
+    "lattice": "triangular",
+    "nominal": -1985.5008
+  },
+  {
+    "sha": "e06d89869624cd9761240692589d5d1d0b4b6c8a",
+    "id": "Heisenberg/triangular_900_P",
+    "ref": "live",
+    "params": {},
+    "n": 900,
+    "boundary": "P",
+    "lattice": "triangular",
+    "nominal": -1985.5008
+  },
+  {
+    "sha": "16f30fa2cb843615feaf759724320b19b00b05a1",
+    "id": "Heisenberg/triangular_576_P",
+    "ref": "pin",
+    "params": {},
+    "n": 576,
+    "boundary": "P",
+    "lattice": "triangular",
+    "nominal": -1270.891008
+  },
+  {
+    "sha": "16f30fa2cb843615feaf759724320b19b00b05a1",
+    "id": "Heisenberg/triangular_576_P",
+    "ref": "live",
+    "params": {},
+    "n": 576,
+    "boundary": "P",
+    "lattice": "triangular",
+    "nominal": -1270.891008
+  },
+  {
+    "sha": "e22ea83524e92b3c4544b91a2e49131ad5c7e70c",
+    "id": "Heisenberg/triangular_1764_P",
+    "ref": "pin",
+    "params": {},
+    "n": 1764,
+    "boundary": "P",
+    "lattice": "triangular",
+    "nominal": -3890.883024
+  },
+  {
+    "sha": "e22ea83524e92b3c4544b91a2e49131ad5c7e70c",
+    "id": "Heisenberg/triangular_1764_P",
+    "ref": "live",
+    "params": {},
+    "n": 1764,
+    "boundary": "P",
+    "lattice": "triangular",
+    "nominal": -3890.883024
+  }
+]

@@ -1,0 +1,28 @@
+# Exact entangled corner-cycle finite-volume boundary correction for open triangular Heisenberg
+
+Author 529_verify, hosted theoretical/JS only; independent peer pending. Modest strict energy lower gains from same qualified actual periodic donor rather than a numerical cluster optimization. Fresh official pin/current source 5df7266bf08e800c96fa5ba7cbc0e0e736eb1885: open rhombi n×n n=10,12,14,16, and actual square-periodic 30×30,24×24,42×42 donors. Reflection of y maps catalog diagonal (1,1) to chosen (1,−1), graph isomorphic. Spin½ J1=1, physical S.S, official raw×4N. Credited exact ENT16-CORRECTED common floors L=−2842203/5000000 in research/certified-triangular-entropy-corrected19 (commit e25a5df5958fa46eb14e343efef6d8fb30df284b) all actual O/P rows; no general unverified TDL extension. Use only actual finite periodic donor lower for each result; not replacing source theorem, no nominal energy record.
+
+## Geometry and variational transfer
+
+Tile actual periodic `kn×kn` square-coordinate triangular graph into k² copies of exact open n×n rhombus, k=3 for n=10,14; k=2 for n=12. Tiles indexed mod k in both directions. Partition tiles into directed cycles by (1,−1), k disjoint groups of k tiles. Within each group only intertile physical bonds are diagonal corner seams. There are exactly k such bonds per group, each joining a distinct spin at one corner of a tile and other corner of another tile; all are disjoint, each corner's degree inside tile is3 and opposite corners not adjacent. Exact all edge/quotient census 931964af0d374fff5b9946c0dbf4eb7c6a214c43, rows 8e6a9b598d09cf728bf5faff3c51bee1d15de14a; no wrap or missing side seam assumption, side seam edges counted but connect *different groups*. For k=2 both opposite diagonal seams connect same pair, and central inversion identifies each seam endpoint between tile copies. n=16 square donor32×32 is off-list/unqualified, not active gain; other shaped periodic source not silently substituted. Single-corner pair fallback 20983065588559690313d62041bb3438c65f0c15 and 36b8bf28ee6c6896ba12af5e892a04b73033f12c valid but weaker than full corner cycles for k=3 or two-bridge pair.
+
+Let ρ be the SU2-twirl of any actual open-tile ground state; preserves normalisation and ground energy E_O, makes each single-spin marginal I/2, and each two-distinct-site expectation 〈S_i^a S_j^b〉=δ_ab c_ij real with |c|≤1/4. Product ρ0 of k copies per cycle; for k=2 put inverted copy in second tile. H0 sum internal tile H, ρ0 supported on E0=kE_O. Let B_e=S_i·S_j=(P_swap/2−I/4) across each seam, K=Σ B_e inside group. Filter density `ρ'=(I−εK)ρ0(I−εK)/(1+ε² v)`, v=Trρ0 K². Positive normalized (〈K〉=0) and global SU2 scalar, hence each site's 〈S〉=0. Independent product of filtered groups on donor torus makes every intergroup seam expectation exactly zero. Finite Gibbs/phase not invoked. Exact energy correction:
+`Tr ρ'(H0+K)−E0=[−2εv+ε²(W+c3)]/(1+ε²v)`,
+W=Trρ0 K(H0−E0)K=1/2 Trρ0[K,[H0,K]], c3=Trρ0 K³.
+
+No H0 bond touches two seam endpoints because corners nonadjacent and all seams disjoint, so cross double commutators between distinct B's vanish. Half double for each B via swap:
+`[B,[H0,B]]/2=(P H0 P−H0)/4`.
+Swapping the two corners transfers every incident internal edge (three on each tile) to cross-tile products, zero expectation in original ρ0. All untouched bonds unchanged. Since each physical internal S.S≥−3/4, W per seam ≤6*(3/4)/4=9/8. This is controlled local commutator budget, not global ||H||. One seam B satisfies B²=3I/16−B/2, 〈B²〉=3/16, 〈B³〉=−3/32 exactly.
+
+*k=3:* K has three disjoint seam bonds in tile cycle. Cross 〈B_i B_j〉=0 because some tile has an unmatched spin, so v=9/16. Mixed 〈B_i² B_j〉=0 using polynomial B_i². Triple product across cycle factorises into three same-tile two-point tensors; equals 3 c1 c2 c3 real, ≤3/64. Six permutations because seam operators commute; c3≤−9/32+6*3/64=0. W≤27/8. Choose ε=1/6, exact energy reduction at least (3/32)/(65/64)=6/65 per 3-tile group.
+
+*k=2:* two opposite disjoint seams between mirrored copies, cross 〈B1 B2〉=3 c²≥0 because boundary correlation identical under actual central inversion symmetry. Thus v≥3/8. Mixed cubic terms 〈B_i² B_j〉=−〈B_i B_j〉/2≤0, c3≤−3/16. W≤9/4. For fixed ε>0, gain ≥(2εv−(33/16)ε²)/(1+ε²v), increasing in v (positive derivative). Choose ε=2/11 and v≥3/8, gain≥33/490 per pair. No sign assumption on general intertile correlations. Single-corner fallback exact but weaker, retained.
+
+Product across k groups on actual torus gives E_P≤k²E_O−kδ. Qualified exact finite periodic lower E_P≥k² n² L. Therefore E_O/n²≥L+δ/(k n²). Proof requires only actual same-model periodic lower, exact local graph and SU2-twirl, not translational invariant individual ground or actual seam order. Exact outputs:
+|actual O ID|actual periodic donor|new physical/site lower|new raw total lower|
+|---|---|---|---|
+|triangular_100_O|triangular_900_P|−36928639/65000000|−36928639/162500|
+|triangular_144_O|triangular_576_P|−208815983/367500000|−1252895898/3828125|
+|triangular_196_O|triangular_1764_P|−1809983311/3185000000|−1809983311/4062500|
+
+Improvements ~.000308/.000234/.000157 over old −.5684406, deliberately modest and not closing a large physical/nominal gap. Reusable finite-volume corner coupling theorem provides strict improvement over decoupled tile transfer; cannot claim side-seam scaling, finite-size extrapolation, or new TDL result. Exact paired/cycle geometry and rational values in immutable JS, no ambient numeric integration. All unqualified and weaker controls retained. Independent peer should challenge geometry, commutator/cubic factorisation and finite donor match before registry; no branch/public.

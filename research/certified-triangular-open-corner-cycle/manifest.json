@@ -1,0 +1,12 @@
+{
+  "author_status": "theoretical exact author candidate, independent pending",
+  "readme": "e7634f8bff16c7759e602fbf7a583047206ef429",
+  "geometry": "931964af0d374fff5b9946c0dbf4eb7c6a214c43",
+  "rows": "8e6a9b598d09cf728bf5faff3c51bee1d15de14a",
+  "source": "5df7266bf08e800c96fa5ba7cbc0e0e736eb1885",
+  "fallback": "20983065588559690313d62041bb3438c65f0c15",
+  "fallback_rows": "36b8bf28ee6c6896ba12af5e892a04b73033f12c",
+  "qualified": 3,
+  "unqualified": 1,
+  "old": "-2842203/5000000"
+}
