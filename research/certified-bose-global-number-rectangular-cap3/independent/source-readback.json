@@ -1,0 +1,118 @@
+[
+  {
+    "p": "data/BoseHubbard/square_64_P_b64_U16.8.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "1a555848b949863ac476ccf5b51b4293af9efea0",
+    "params": {
+      "t": 1,
+      "U": 16.8,
+      "N_b": 64
+    },
+    "nom": [
+      {
+        "e": -28.928,
+        "sigma": 0.128,
+        "method": "VMC"
+      },
+      {
+        "e": -35.06112,
+        "sigma": 0.00384,
+        "method": "VMC"
+      }
+    ]
+  },
+  {
+    "p": "data/BoseHubbard/square_64_P_b64_U16.8.json",
+    "ref": "main",
+    "sha": "1a555848b949863ac476ccf5b51b4293af9efea0",
+    "params": {
+      "t": 1,
+      "U": 16.8,
+      "N_b": 64
+    },
+    "nom": [
+      {
+        "e": -28.928,
+        "sigma": 0.128,
+        "method": "VMC"
+      },
+      {
+        "e": -35.06112,
+        "sigma": 0.00384,
+        "method": "VMC"
+      }
+    ]
+  },
+  {
+    "p": "data/BoseHubbard/square_256_P_b256_U16.8.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "873307c72401cf42746c708c709d5e3e1aedf486",
+    "params": {
+      "t": 1,
+      "U": 16.8,
+      "N_b": 256
+    },
+    "nom": [
+      {
+        "e": -114.176,
+        "sigma": 0.256,
+        "method": "VMC"
+      },
+      {
+        "e": -137.6,
+        "sigma": 0.0512,
+        "method": "VMC"
+      },
+      {
+        "e": -138.5216,
+        "sigma": 0.0256,
+        "method": "VMC"
+      },
+      {
+        "e": -138.72896,
+        "sigma": 0.01792,
+        "method": "VMC"
+      }
+    ]
+  },
+  {
+    "p": "data/BoseHubbard/square_256_P_b256_U16.8.json",
+    "ref": "main",
+    "sha": "873307c72401cf42746c708c709d5e3e1aedf486",
+    "params": {
+      "t": 1,
+      "U": 16.8,
+      "N_b": 256
+    },
+    "nom": [
+      {
+        "e": -114.176,
+        "sigma": 0.256,
+        "method": "VMC"
+      },
+      {
+        "e": -137.6,
+        "sigma": 0.0512,
+        "method": "VMC"
+      },
+      {
+        "e": -138.5216,
+        "sigma": 0.0256,
+        "method": "VMC"
+      },
+      {
+        "e": -138.72896,
+        "sigma": 0.01792,
+        "method": "VMC"
+      }
+    ]
+  },
+  {
+    "path": "CERTIFIED_FINITE_VARIATIONAL_UPPERS.md",
+    "sha": "db0ce4019f11eaaf39db94340d0a4b59b8fcab56",
+    "active": [
+      "| BoseHubbard/square_64_P_b64_U16.8 | -198706178541/500000000000 (outward) | -12717195426637/500000000000 total (outward) | Exact global fixed-number projected 2×2 plaquette product with full seam hopping, cap4 trial only; actual L8 integer proposal. Improves prior fixed-local-number physical anchor -321956430499/1000000000000/site [prior proof](research/certified-bose-full-number-thermal-witnesses/README.md); no restricted minimum. | Nominal VMC -0.54783/site stronger; no record. | [Independent exact proof](research/certified-bose-global-number-plaquettes/independent/INDEPENDENT_AUDIT.md) |",
+      "| BoseHubbard/square_256_P_b256_U16.8 | -188469963729/500000000000 (outward) | -24124155357369/250000000000 total (outward) | Exact global fixed-number projected 2×2 plaquette product with full seam hopping, cap4 trial only; same frozen U16.8 local q without retuning. Improves prior fixed-local-number physical anchor -16306870249/50000000000/site [prior proof](research/certified-bose-full-number-thermal-witnesses/README.md); no restricted minimum. | Nominal VMC -0.54191/site stronger; no record. | [Independent exact proof](research/certified-bose-global-number-plaquettes/independent/INDEPENDENT_AUDIT.md) |"
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+function control(exact){
+let s={id:"literal4x4",w:2,h:2,cap:2,q:[[40,7],[39,3],[41,5],[13,2],[67,4]]},r=exact(s,4),G=new Map,fac=[1n,1n,2n],weight=2n**16n;
+function rec(a,amp,t){if(t===4){if(a.reduce((s,x)=>s+x,0)!==16)return;let key=a.join(',');G.set(key,{a:a.slice(),amp});return}for(let [m,v]of s.q){let x0=(t%2)*2,y0=Math.floor(t/2)*2;for(let i=0;i<4;i++)a[x0+i%2+4*(y0+Math.floor(i/2))]=Math.floor(m/3**i)%3;rec(a,amp*BigInt(v),t+1)}}
+rec(Array(16).fill(0),1n,0);let norm=0n,H=0n,edges=0;
+for(let {a,amp}of G.values()){let w=weight/a.reduce((p,x)=>p*fac[x],1n),z=w*amp*amp;norm+=z;H+=84n*BigInt(a.filter(x=>x===2).length)*z;for(let y=0;y<4;y++)for(let x=0;x<4;x++)for(let [dx,dy]of [[1,0],[0,1]]){let i=x+4*y,j=(x+dx)%4+4*((y+dy)%4);for(let [f,t]of [[i,j],[j,i]])if(a[f]>0&&a[t]<2){let b=a.slice();b[f]--;b[t]++;let v=G.get(b.join(','));if(v){H-=5n*amp*v.amp*w*BigInt(a[f]);edges++}}}}
+if(String(norm)!==r.Norm||String(H)!==r.Hraw)throw Error("literal mismatch");
+return {s,support:G.size,edges,norm:String(norm),H:String(H),seam:r.Seam,siteUpper12:r.siteUpper12}
+}

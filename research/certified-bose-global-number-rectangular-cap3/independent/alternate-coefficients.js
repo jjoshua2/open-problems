@@ -1,0 +1,18 @@
+function audit(s,L){
+let {w,h,cap}=s,n=w*h,b=cap+1,K=L*L,M=K/n,F=[1n,1n,2n,6n],A=F[cap]**BigInt(n),stride=Array.from({length:n},(_,i)=>b**i),data=new Map;
+if(L%w||L%h||M<2||![2,3].includes(cap)||s.q.length!==s.nnz)throw Error('geometry');
+let rankMin=Infinity,rankMax=-1,triples=0,triplesOcc=0,maxPair=0;
+for(let [m,a]of s.q){if(!Number.isSafeInteger(m)||m<0||m>=b**n||!Number.isSafeInteger(a)||a<=0||data.has(m))throw Error('q');let occ=stride.map(d=>Math.floor(m/d)%b),r=occ.reduce((v,x)=>v+x,0),fac=occ.reduce((v,x)=>v*F[x],1n),pairs=occ.reduce((v,x)=>v+x*(x-1)/2,0);if(A%fac)throw Error('factor');data.set(m,{a:BigInt(a),occ,r,fac,wt:A/fac,pairs});rankMin=Math.min(rankMin,r);rankMax=Math.max(rankMax,r);maxPair=Math.max(maxPair,pairs);let t=occ.filter(x=>x===3).length;if(t){triples++;triplesOcc+=t;}}
+let N=Array(cap*n+1).fill(0n),H=N.slice(),B=Array.from({length:n},()=>N.slice()),edges=[];
+for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){let dx=Math.abs(i%w-j%w),dy=Math.abs(Math.floor(i/w)-Math.floor(j/w));if(dx+dy===1)edges.push([i,j]);}
+let transitions=0,localB=0;for(let [m,z]of data){let {a,occ,r,wt,pairs}=z;N[r]+=a*a*wt;H[r]+=84n*BigInt(pairs)*a*a*wt;
+// count undirected configuration moves by restricting to donor lower local i, multiply by two; reverse identity uses factorial.
+for(let [i,j]of edges)if(occ[i]&&occ[j]<cap){let t=data.get(m-stride[i]+stride[j]);if(t){if(t.r!==r||BigInt(occ[i])*wt!==BigInt(t.occ[j])*t.wt)throw Error('hopping balance');H[r]-=10n*BigInt(occ[i])*wt*a*t.a;transitions+=2;}}
+for(let i=0;i<n;i++)if(occ[i]>0){let t=data.get(m-stride[i]);if(t){if(t.r!==r-1||BigInt(occ[i])*wt!==t.wt)throw Error('lowering balance');B[i][r-1]+=BigInt(occ[i])*wt*a*t.a;localB++;}}
+}
+function power(e){if(e===0){let a=Array(K+1).fill(0n);a[0]=1n;return a;}let m0=N.findIndex(x=>x>0n);if(m0<0||m0*e>K)return Array(K+1).fill(0n);let C=N.slice(m0),rmax=K-m0*e,R=[C[0]**BigInt(e)];for(let r=1;r<=rmax;r++){let v=0n;for(let j=1;j<C.length&&j<=r;j++)v+=(BigInt((e+1)*j-r))*C[j]*R[r-j];let den=BigInt(r)*C[0];if(v%den)throw Error('power divisibility');let q=v/den;if(q<0n)throw Error('negative power');R.push(q);}return [...Array(m0*e).fill(0n),...R];}
+let P=power(M),Q=power(M-1),R=power(M-2),Norm=P[K];if(Norm<=0n)throw Error('norm');let local=0n;for(let i=0;i<H.length;i++)if(i<=K)local+=H[i]*(Q[K-i]||0n);local*=BigInt(M);
+// alternative all-four-neighbor literal edge enumeration, each unordered actual bond once
+let inr=0,out=0,types=new Map,slot=i=>{let x=i%L,y=Math.floor(i/L);return [Math.floor(x/w)+L/w*Math.floor(y/h),(x%w)+w*(y%h)];};for(let i=0;i<K;i++){let x=i%L,y=Math.floor(i/L);for(let [dx,dy]of [[1,0],[-1,0],[0,1],[0,-1]]){let j=(x+dx+L)%L+L*((y+dy+L)%L);if(i>=j)continue;let [t,a]=slot(i),[v,c]=slot(j);if(t===v){if(!edges.some(([g,h])=>g===Math.min(a,c)&&h===Math.max(a,c)))throw Error('internal');inr++;}else{out++;let ch=[Math.min(a,c),Math.max(a,c)].join(',');types.set(ch,(types.get(ch)||0)+1);}}}
+if(inr+out!==2*K||inr!==M*edges.length)throw Error('coverage');let seam=0n;for(let [k,c]of types){let [i,j]=k.split(',').map(Number),v=0n;for(let a=0;a<B[i].length;a++)if(B[i][a])for(let b=0;b<B[j].length&&a+b<=K-1;b++)if(B[j][b])v+=B[i][a]*B[j][b]*(R[K-1-a-b]||0n);seam-=10n*BigInt(c)*v;}
+let raw=local+seam,den=5n*BigInt(K)*Norm,u=raw*10n**12n/den+(raw*10n**12n%den>0n?1n:0n);return {id:s.id,L,M,K,nnz:data.size,transitions,localB,inside:inr,outside:out,seamTypes:[...types],N:N.map(String),H:H.map(String),B:B.map(x=>x.map(String)),Norm:String(Norm),Local:String(local),Seam:String(seam),Hraw:String(raw),siteUpper12:String(u),rankMin,rankMax,maxPair,triples,triplesOcc};}

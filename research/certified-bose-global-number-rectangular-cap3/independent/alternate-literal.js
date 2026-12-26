@@ -1,0 +1,6 @@
+function literal(s){
+let p=Array.from({length:16},(_,i)=>3**i),S=new Map,tiles=[[0,1,4,5],[2,3,6,7],[8,9,12,13],[10,11,14,15]];
+let local=s.q.map(([m,a])=>{let o=Array.from({length:4},(_,i)=>Math.floor(m/3**i)%3);return {o,a:BigInt(a),r:o.reduce((x,y)=>x+y,0),d:o.filter(x=>x===2).length}});
+for(let a of local)for(let b of local)for(let c of local)for(let d of local){let z=[a,b,c,d];if(z.reduce((x,y)=>x+y.r,0)!==16)continue;let m=0,v=1n,D=0;for(let i=0;i<4;i++){v*=z[i].a;D+=z[i].d;for(let j=0;j<4;j++)m+=p[tiles[i][j]]*z[i].o[j];}if(S.has(m))throw Error('dup');S.set(m,{v,D,wt:1n<<BigInt(16-D)});}
+let bonds=[];for(let i=0;i<16;i++)for(let j=i+1;j<16;j++){let dx=Math.abs(i%4-j%4),dy=Math.abs(Math.floor(i/4)-Math.floor(j/4));if(Math.min(dx,4-dx)+Math.min(dy,4-dy)===1)bonds.push([i,j,tiles.findIndex(x=>x.includes(i))!==tiles.findIndex(x=>x.includes(j))]);}if(bonds.length!==32)throw Error('geometry');let norm=0n,H=0n,seam=0n,edges=0;for(let [m,z]of S){let {v,D,wt}=z;norm+=v*v*wt;H+=84n*BigInt(D)*v*v*wt;for(let [i,j,out]of bonds){let a=Math.floor(m/p[i])%3,b=Math.floor(m/p[j])%3;if(a===0||b===2)continue;let t=S.get(m-p[i]+p[j]);if(t){let hop=-10n*BigInt(a)*v*t.v*wt;H+=hop;if(out)seam+=hop;edges+=2;}}}let den=5n*16n*norm,num=H*10n**12n;return {s,support:S.size,edges,norm:String(norm),H:String(H),seam:String(seam),siteUpper12:String(num/den+(num%den>0n?1n:0n))};
+}
