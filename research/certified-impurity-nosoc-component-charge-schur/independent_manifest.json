@@ -1,0 +1,13 @@
+{
+  "files": {
+    "INDEPENDENT_AUDIT.md": "72c6ebf8b4021fa296c5b8c3550926d3a58b0e27",
+    "alternate.py": "353cae2ee2ba3cd174b588507d2a0532cf300abe",
+    "alternate.log": "4fca75eca7319ecbade6a243157d1b1df80f122a",
+    "sources.json": "57fa241a9db86ab1cd68d47f419ee4b0b00f46cf",
+    "cold.json": "437d48bdfe853eda9088a45d1cfb9af959a6f341",
+    "prior_replay.log": "04e2dcb28c5eed13a0acd69780ca11d4e49f312d",
+    "SHA256SUMS": "1ec5d551d77b5e347073cba6062f17ff8009ea9c"
+  },
+  "author": "8a4527b8ddb1c6c62d592aecc7123b81986ff9f8",
+  "scope": "independent no-SOC component charge dual audit PASS"
+}

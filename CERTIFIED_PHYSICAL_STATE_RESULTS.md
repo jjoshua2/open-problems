@@ -844,3 +844,21 @@ Actual periodic 8×8/16×16 h3.05 at T4 exact static Duhamel χ≤.742763223010 
 ## Actual fixed-species impurity simultaneous local component Schur constraints
 
 [Exact proof](research/certified-impurity-component-schur-spin-charge/README.md), [independent full replay and audit](research/certified-impurity-component-schur-spin-charge/INDEPENDENT_AUDIT.md), [rational polytope rows](research/certified-impurity-component-schur-spin-charge/result.json). All four actual SB fixed source sectors; exact local diagonal compression and CAR hybridization norm, each positive gap δ_a=L_a−U0 gives δ_a² p_a≤(Σσ∥Vσ∥²)(p_{a xor1}+p_{a xor2}) for ground eigenstates and mixtures in the ground subspace. Exact four-dimensional simplex refinement and independent alternate full vertex enumeration (18/14/12/14 vertices), no spin symmetry, uniqueness or arbitrary low-mean energy assumption. All four P1 upper endpoints improved **.816003906/.920713107/.878050319/.991868894**, even charge lower **.183996094/.079286893/.121949681/.008131106**. MI prior always-single class nonwin now strictly excluded. Several additional charge/n bounds tightened first3; all unchanged endpoints retained. Actual MI-HF_10 fixed sector (6,5): minority-only p01≤.057078273, majority-only p10≥.890704625, local **S_z in [.416813176,.495897988]**, bath net S_z in [.004102012,.083186824]. Thus ≥83.3626352% of **specified fixed total projection S_z=.5** on impurity, not spontaneous magnetization, total spin, Kondo screening, phase or full-Fock order. Actual ED calibration and variational source upper unchanged. All positive-gap/mean-energy controls, no finite-T or energy-count change. Author rigorous_screening, independent 529_verify.
+
+
+## No-SOC three-band impurity component Schur charge bounds (independently audited)
+
+[Exact proof](research/certified-impurity-nosoc-component-charge-schur/README.md), [independent exact audit](research/certified-impurity-nosoc-component-charge-schur/INDEPENDENT_AUDIT.md), [exact selected bounds and all controls](research/certified-impurity-nosoc-component-charge-schur/result.json). Two actual TB-DMFT_9/TB-DMFT_19, known real diagonal no-SOC source Hloc and six independent one-body stars, robust optional SF/PH source guard unchanged. Valid for full-Fock ground density **and independently total-charge38/78 fixed-sector ground density**, using already audited Gutzwiller total energy uppers −112.778720546/−224.203133211; not asserted source grand ground or fixed species. Project by local species numbers (16 blocks), robust local diagonal + bare bath free floor, 9 positive-gap Schur rows each, weighted three-orbital subset boundary norm via exact outward rational square-root and Gram majorant. Independent exact local matrix/dual/geometry replay passes. 18 strict endpoint improvements, 50 ties/nonwins across 17 objectives ×2 endpoints ×2 actual models. Results (outward display):
+
+| Observable | TB9 | TB19 |
+|---|---:|---:|
+| P(3≤Nloc≤5) lower | .535721959375 | .498752097158 |
+| P0 upper | .000251050 | .000292097 |
+| P1 upper | .029822052 | .033752332 |
+| P2 upper | .434313975 | .467339984 |
+| P5 upper | .883883 | .923879 |
+| P6 upper | .169212159 | .187116563 |
+| Mean Nloc interval | [2.505397809212,5.169212158298] | [2.464415572350,5.187116562830] |
+| Mean (Nloc−4)^2 upper | 2.544956972 | 2.676010526 |
+
+P3..5 prior lower .191562415640/.194261175846; P0 prior cap .224683278251/.223897496266; about-four fluctuation prior upper 4.370249146618/4.358462417245. Pure local N5 support now also excluded versus prior trivial bound1. N3/N4 and all spin-selective objectives remain trivial (no Hund/spin/Kondo selection), prior source and exact energy anchors unchanged, SOC/large unsupported cases excluded. Not centered variance about unknown mean, phase, actual valence4, finite-T or energy record. Author rigorous_screening, independent molecular_localization.
