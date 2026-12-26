@@ -1,0 +1,18 @@
+{
+  "head": "11280519a6bf327f06feb4bc54c4927071d0c34e",
+  "source": {
+    "content": "{\n  \"model\": \"Hchain\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 2,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"N_up\": 1,\n    \"N_dn\": 1,\n    \"R\": 15,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Hchain/chain_2_O_R15_none\",\n  \"rows\": [\n    {\n      \"energy\": -1.00000042,\n      \"sigma\": 1e-7,\n      \"energy_variance\": null,\n      \"dof\": 2,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"16 determinants, KFAC\",\n      \"method_as_published\": \"FermiNet [VMC, 16 determinants, KFAC]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:1909.02487 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.50000021(5) (energy per atom, N = 2)\",\n        \"note\": \"PRR 2, 033429 Table VI, journal text line 1145 | Hartree per atom (\\\"Energy / N\\\"), equally spaced chain, separation 15 a0; neutral, N_up = N_dn (RULES.md 13.1 default)\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+    "encoding": "utf-8",
+    "sha": "77e250eba936ea906cee3f46def79357d632c21e",
+    "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data/Hchain/chain_2_O_R15_none.json",
+    "display_title": "chain_2_O_R15_none.json"
+  },
+  "U": [
+    "| Hchain/chain_2_O_R15_none | -1000000614854931/2000000000000000 | -1000000614854931/1000000000000000 | Uncut atomic tails with dipole and quadrupole response. Fixed neutral binding ≥ 0.614854931 µHa total. | Previous deterministic guarantee 0.563962074 µHa total. | [Proof and independent replay](https://github.com/jjoshua2/open-problems/tree/69ff30254e78645141d828371207480878bf0ba0/research/hchain-full-dispersion) |"
+  ],
+  "L": [
+    "Hchain/chain_2_O_R15_none,-500000574511/1000000000000,-500000574511/500000000000,-0.500000574511,-1.000001149022,2,H2-ANGULAR-SQUARE-TEMPLE,\"ready; original continuum lower, independent angular-square and singular-tail Temple audit\",H2 R15 continuum angular-square full singular-tail Temple refinement,7868,6,e728755b9836ee8e3da5bfb2d3337a9df5376bef,https://github.com/jjoshua2/open-problems/blob/521a968bb58a3b5c0d7bbeb80bae3be37ca868b7/CERTIFIED_LOWER_BOUNDS.md#L7868"
+  ],
+  "upper": "e96c26e557093750f82af0de4373792d57f28bd3",
+  "lower": "5e8aef642c450074ab3a266264f9cca886f0ee6d"
+}

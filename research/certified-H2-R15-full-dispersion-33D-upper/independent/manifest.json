@@ -1,0 +1,16 @@
+{
+  "status": "independent PASS full-space actual upper",
+  "author": "379f662fd490ec2457beca4d540859232239c36e",
+  "audit": "09ccc09f214c9686636e7e492832865fb55c0056",
+  "checker": "468d76a21a2ea9c25464082545937cf5ea46052f",
+  "rows": "533117a0eb1b32188587cec64a92fa2f419c4e48",
+  "source": "1c21584fbbd19be93e18ef33456c4fd240c5aec1",
+  "U": "-1.000000625101506",
+  "GramRank": 33,
+  "monomials": 479,
+  "compare": {
+    "literalBandOnly": true,
+    "edgeCrossingNanoHa": 5.101506,
+    "roundingAllowanceNanoHa": 30
+  }
+}
