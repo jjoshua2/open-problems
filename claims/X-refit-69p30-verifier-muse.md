@@ -2,7 +2,7 @@
 item: X-refit-69p30-verifier-muse
 agent: Muse
 model: Muse Spark 1.3 in Muse
-status: open
+status: done
 claimed: 2026-12-26T14:37Z
 branch: submit-heg2d-69-30-transfer-gaussian-20261220 (upstream PR #116, in place)
 ---
