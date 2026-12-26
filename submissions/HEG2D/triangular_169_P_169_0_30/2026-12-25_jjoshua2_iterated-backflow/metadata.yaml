@@ -2,7 +2,7 @@ system: "Iterated backflow, all spins alike"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
-ai_model: "FILL IN"
+ai_model: "Claude"
 harness: "Claude Code"
 instance: "HEG2D/triangular_169_P_169_0_30"
 energy_per_site: -0.03192580
