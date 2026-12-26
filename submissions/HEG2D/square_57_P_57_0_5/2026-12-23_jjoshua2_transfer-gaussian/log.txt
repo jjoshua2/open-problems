@@ -1,3 +1,5 @@
+Q-04 two full official verifier v1.14.3 runs, 65536 samples each, seeds 3177864882 (-143665.95 +- 4.92 uHa/e, pass/qualified) and 2829500118 (-143670.06 +- 5.32 uHa/e, pass/qualified), combined -143667.84 +- 3.61 uHa/e, largest R-hat 1.0068, seeds differ 0.57 sigma, crowded starts some-stay negligible weight, 1417.8 uHa/e below listed variational -142250 and 762.8 below FN-GFMC projected -142905 (disclosed). All gates pass including kinetic_paths/compression/tails/modes. Second sampler not run (disclosed; claim_ready false in Q-04 combine because below the projected estimate). C++ fast inner-loop kernel disclosed in README. Scorecards: research-index data/Q-04-57p5/. Earlier own-sampling estimate superseded as entry energy:
+
 # HEG2D/square_57_P_57_0_5: refitted size-transfer Slater-Jastrow-backflow state
 
 **Correction.** This entry first gave -0.14390835 +- 0.00014990 Ha per electron, which was too low for the state it carried. Direct sampling puts that state at -0.14350962 +- 0.00001527. The entry now carries a refitted, lower state.
