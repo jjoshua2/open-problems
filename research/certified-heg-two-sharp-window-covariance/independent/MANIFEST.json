@@ -1,0 +1,38 @@
+{
+  "status": "independent exact PASS",
+  "author": "c59e316dac66c24e373864c33ffa347afb0b285f",
+  "refs": {
+    "audit.md": "6b943bc2e99781941ea9cd32239822467e002e4b",
+    "alternate-planar.js": "b2db76f0c90acca80ac27b53147abb1fab29b62e",
+    "alternate-spatial.js": "fda5ca9685bc5358bf522da7642287d096e96ddd",
+    "alternate-rows.js": "330253edb2ef5a7dfd37a039225c8caa7c7f8f8f",
+    "alternate-results.json": "61c1e0593b53a7fddf921f128e244e191aa3d54e",
+    "sources.json": "46f81b05c6e0e8a25ff8615af87cb6493c417390"
+  },
+  "counts": {
+    "n": 120,
+    "eligible": 114,
+    "nontrans": 6,
+    "strict": 65,
+    "negCount": 12,
+    "iidCount": 12,
+    "oldNeg": 0,
+    "oldIID": 0,
+    "twod": 10,
+    "threed": 2,
+    "negRows": [
+      "HEG2D/square_26_P_13_13_50:1/4:2",
+      "HEG2D/square_26_P_13_13_50:1/4:5/2",
+      "HEG2D/square_37_P_37_0_30:1/4:2",
+      "HEG2D/square_37_P_37_0_75:1/4:2",
+      "HEG2D/square_37_P_37_0_75:1/4:5/2",
+      "HEG2D/square_37_P_37_0_75:1/4:3",
+      "HEG2D/square_37_P_37_0_75:3/8:2",
+      "HEG2D/triangular_91_P_91_0_30:1/4:2",
+      "HEG2D/triangular_91_P_91_0_40:1/4:2",
+      "HEG2D/triangular_91_P_91_0_40:1/4:5/2",
+      "HEG3D/bcc_27_P_27_0_90:3/8:2",
+      "HEG3D/sc_54_P_27_27_100:3/8:2"
+    ]
+  }
+}

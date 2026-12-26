@@ -1,0 +1,109 @@
+{
+  "scope": "two disjoint equal spatial windows, uniform independent center and orientation, no fixed-direction sign",
+  "cases": [
+    {
+      "id": "HEG2D/square_26_P_13_13_50",
+      "rs": "50/1",
+      "lattice": "square",
+      "sha": "cdaf14faa55f8b86c6c5a7c5fb27fd16d58d6b43",
+      "c": "5343470069607311998894978749145697316051467266017564801862164175416919297510613491404396637925674269140617411/5505907149689987090463913098839234071200940317154496082812547683715820312500000000000000000000000000000000000",
+      "dim": 2
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_30",
+      "rs": "30/1",
+      "lattice": "square",
+      "sha": "af035f609a1613291b43ca79b39ba9c48f7b160a",
+      "c": "11388169864396305592528927092581350410956633505987192717096018882275318746788255224938118447658836390967762200308987/12184892288944452571760007658904874467562945186746252931132361292839050292968750000000000000000000000000000000000000",
+      "dim": 2
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_75",
+      "rs": "75/1",
+      "lattice": "square",
+      "sha": "0812406ecb020d5fc380fe3a221929808ce10027",
+      "c": "12195553134012313164313647561208753330342882687489011101164866275515729848665944586510384072658836390967762200308987/12184892288944452571760007658904874467562945186746252931132361292839050292968750000000000000000000000000000000000000",
+      "dim": 2
+    },
+    {
+      "id": "HEG2D/triangular_91_P_91_0_30",
+      "rs": "30/1",
+      "lattice": "triangular",
+      "sha": "fcce5884a6e345a7bbf7501f558d629e776ecb11",
+      "c": "2173029710335252760471723120104022422773721107835411409856463986346924542377469871075781661833639033202592067078009924937420551/2281953077944958269217242348786909365620654753946909339455039099407456841683669578940416000000000000000000000000000000000000000",
+      "dim": 2
+    },
+    {
+      "id": "HEG2D/triangular_91_P_91_0_40",
+      "rs": "40/1",
+      "lattice": "triangular",
+      "sha": "dc0f5f3fb0c870d4a85e34166b5c7e122248304d",
+      "c": "741424040741336818245600071319721575470702834702420728534880049102558815459999753276465538324994566267530689026003308312473517/760651025981652756405747449595636455206884917982303113151679699802485613894556526313472000000000000000000000000000000000000000",
+      "dim": 2
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_30",
+      "sha": "8d0cbb0b11f7832e570f19aece0c70298dc364a6",
+      "rs": "30",
+      "c": "649123295347/1000000000000",
+      "mean_D_lower": "171471/250000",
+      "scale": "39/20",
+      "shape": "extended",
+      "dim": 3
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_90",
+      "sha": "b9d6ee0953a61081a295520c81f186fbb6351c40",
+      "rs": "90",
+      "c": "760957594989/1000000000000",
+      "mean_D_lower": "421051/500000",
+      "scale": "19/10",
+      "shape": "extended",
+      "dim": 3
+    },
+    {
+      "id": "HEG3D/fcc_229_P_229_0_50",
+      "sha": "c78ac6bf498cf206567a3a5c624cf653db7a5401",
+      "rs": "50",
+      "c": "582107116913/1000000000000",
+      "mean_D_lower": "621701/1000000",
+      "scale": "39/20",
+      "shape": "base",
+      "dim": 3
+    },
+    {
+      "id": "HEG3D/sc_54_P_27_27_100",
+      "sha": "bfcd4dd28e72a2fe29e33f0c2c7dd3d43d309464",
+      "rs": "100",
+      "c": "23721944261/31250000000",
+      "mean_D_lower": "838731/1000000",
+      "scale": "19/10",
+      "shape": "extended",
+      "dim": 3
+    },
+    {
+      "id": "HEG3D/sc_54_P_27_27_20",
+      "sha": "2e9c903caa665f7f4bb619f631d2c4269fb56cb4",
+      "rs": "20",
+      "c": "264121738917/500000000000",
+      "mean_D_lower": "579197/1000000",
+      "scale": "39/20",
+      "shape": "extended",
+      "dim": 3
+    }
+  ],
+  "R": [
+    "1/4",
+    "3/8",
+    "1/2",
+    "5/8"
+  ],
+  "aOverR": [
+    "2",
+    "5/2",
+    "3"
+  ],
+  "comparators": "fixed-N iid uniform disjoint E XY=μ²(1−1/N), zero covariance threshold μ², prior ordered minimum-image near-count bound layercake if unique support, crude unaveraged lens ablation; no claim actual iid Fermi gas",
+  "geometry": "p>2(a+2R) for unique pair images and old-count comparators; distinct same-label overlap vanishes, tangency allowed",
+  "proof": "3D polynomial angular integral, 2D exact monotone angle upper w interval using prior positive w/G and direction-average only. Preserve contact outside monotone and geometry nontransfers."
+}
