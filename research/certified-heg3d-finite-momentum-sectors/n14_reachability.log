@@ -1,0 +1,25 @@
+holes 1 particle pairs 116 reachable one spin momenta 257
+holes 2 particle pairs 736 reachable one spin momenta 751
+holes 3 particle pairs 1299 reachable one spin momenta 1317
+holes 4 particle pairs 1585 reachable one spin momenta 1593
+holes 5 particle pairs 1500 reachable one spin momenta 1671
+holes 6 particle pairs 1138 reachable one spin momenta 1671
+holes 7 particle pairs 171 reachable one spin momenta 1671
+0 1 0
+1 39 5
+2 239 20
+3 667 35
+4 1329 56
+5 2111 77
+6 2707 108
+7 3067 121
+8 3295 134
+exact N14 low-energy kinetic reachability equals tangent parity at d 0 shapes 1
+exact N14 low-energy kinetic reachability equals tangent parity at d 1 shapes 4
+exact N14 low-energy kinetic reachability equals tangent parity at d 2 shapes 15
+exact N14 low-energy kinetic reachability equals tangent parity at d 3 shapes 32
+exact N14 low-energy kinetic reachability equals tangent parity at d 4 shapes 55
+exact N14 low-energy kinetic reachability equals tangent parity at d 5 shapes 80
+exact N14 low-energy kinetic reachability equals tangent parity at d 6 shapes 98
+exact N14 low-energy kinetic reachability equals tangent parity at d 7 shapes 109
+exact N14 low-energy kinetic reachability equals tangent parity at d 8 shapes 116

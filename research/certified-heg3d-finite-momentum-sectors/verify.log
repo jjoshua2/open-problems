@@ -1,0 +1,24 @@
+HEG3D/sc_38_P_19_19_1 T0 60 budget 81 old/new 59319 47011 max P2 1083 685 P0 only False
+HEG3D/sc_38_P_19_19_0.5 T0 60 budget 70 old/new 59319 18977 max P2 1083 332 P0 only False
+HEG3D/sc_66_P_33_33_1 T0 156 budget 212 old/new 300763 300763 max P2 3267 3267 P0 only False
+HEG3D/sc_54_P_27_27_1 T0 108 budget 146 old/new 166375 164087 max P2 2187 1714 P0 only False
+HEG3D/sc_54_P_27_27_0.5 T0 108 budget 127 old/new 166375 81547 max P2 2187 793 P0 only False
+HEG3D/sc_114_P_57_57_1 T0 396 budget 541 old/new 1520875 1520875 max P2 9747 9747 P0 only False
+HEG3D/sc_114_P_57_57_0.5 T0 396 budget 469 old/new 1520875 1520843 max P2 9747 9523 P0 only False
+HEG3D/sc_14_P_7_7_0.1 T0 12 budget 12 old/new 1 1 max P2 0 0 P0 only True
+HEG3D/sc_14_P_7_7_0.2 T0 12 budget 12 old/new 1 1 max P2 0 0 P0 only True
+HEG3D/sc_14_P_7_7_0.3 T0 12 budget 13 old/new 1689 39 max P2 147 5 P0 only False
+HEG3D/sc_14_P_7_7_0.4 T0 12 budget 13 old/new 1689 39 max P2 147 5 P0 only False
+HEG3D/sc_14_P_7_7_0.5 T0 12 budget 14 old/new 3375 239 max P2 147 20 P0 only False
+HEG3D/sc_14_P_7_7_0.6 T0 12 budget 14 old/new 3375 239 max P2 147 20 P0 only False
+HEG3D/sc_14_P_7_7_0.7 T0 12 budget 14 old/new 3375 239 max P2 147 20 P0 only False
+HEG3D/sc_14_P_7_7_0.8 T0 12 budget 15 old/new 3375 667 max P2 147 35 P0 only False
+HEG3D/sc_14_P_7_7_0.9 T0 12 budget 15 old/new 3375 667 max P2 147 35 P0 only False
+HEG3D/sc_14_P_7_7_1 T0 12 budget 16 old/new 3375 1329 max P2 147 56 P0 only False
+HEG3D/sc_14_P_7_7_2 T0 12 budget 20 old/new 3375 3295 max P2 147 134 P0 only False
+HEG3D/sc_14_P_7_7_20 T0 12 budget 94 old/new 3375 3375 max P2 147 147 P0 only False
+HEG3D/sc_14_P_7_7_30 T0 12 budget 135 old/new 3375 3375 max P2 147 147 P0 only False
+HEG3D/sc_14_P_7_7_40 T0 12 budget 176 old/new 3375 3375 max P2 147 147 P0 only False
+HEG3D/sc_14_P_7_7_50 T0 12 budget 217 old/new 3375 3375 max P2 147 147 P0 only False
+HEG3D/sc_14_P_7_7_60 T0 12 budget 258 old/new 3375 3375 max P2 147 147 P0 only False
+all23 exact endpoint rows PASS,14 tangent gains,2 P0,7 nonwins

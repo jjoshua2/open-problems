@@ -1,0 +1,20 @@
+{
+  "README.md": "f3cf9c38eb26dd30d4053b7e4c12511795d7deb9",
+  "verify.py": "6581e8bc700cba2599c9633219d1bb80b4df782b",
+  "verify.log": "b85cd2498411a8a7aaa83f3b0d2db21571e7ef29",
+  "inputs.json": "e90e3037ac13351ac197b08d7bf80a7997f15ea6",
+  "rows.json": "947be14b69eb55b219ad40ccda792556926f4060",
+  "n14_reachability.py": "c0259dbe14fa1ebcd0bbd60989a45c6cad9326d9",
+  "n14_reachability.log": "f5800d9e7e2399476e1ee8b8edf717a7b4ab836e",
+  "cubic_ewald_verify.py": "84df2f2c1dede797d30e36ab9ca57daa38a5f512",
+  "cubic_ewald_verify.log": "6c69037dd10f7f162f42de50a5634f13c5acf4d0",
+  "conservative_screen.py": "8459cd70705740fbf7a3a93e040195c39eeae1d4",
+  "conservative_screen.log": "12d1ee309d520e73d0cc7d832afe3c9ef73fad32",
+  "author_manifest.json": "bd8a87badc9cddc831693fd21e0f48a5b065b6fe",
+  "INDEPENDENT_AUDIT.md": "3efa123c52b26189618e791254d73e7f132fa341",
+  "independent.py": "4cffdc4870dc7081a331cc4306a099afe6e14587",
+  "independent.log": "8daf7ad7c9f3062ead0cf2dfd114b1ff8c4fadf8",
+  "independent_ewald.py": "0e6f3009860e7747b466846be70805626af527c8",
+  "independent_ewald.log": "89432524f3140c16077ac199b80e046d3088046f",
+  "independent_sources.json": "d3c005b00f1d8b0eb6ced5053f2bbe37ec01c44b"
+}
