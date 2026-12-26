@@ -86,6 +86,6 @@ So it works from 0 to 0.5 and fails at 0.75, worst at high density. 152 and 184 
 
 **Crowded starts** (72 chains with tight clusters of 4 to all electrons, rs 30) at 178, 140, 188, 226, 232, 274 and 130 electrons: no cluster has more weight than ordinary places. Where a chain passed the largest log psi of 256 ordinary configurations (by at most 7.8, at 274), no electron there had more than two others within one rs (`starts_w.py`).
 
-**Entries:** 184 electrons (115:69), rs 30 to 80, open as #508 to #513. The other seven cells (42 entries) are prepared on branches `submit-heg3d-fcc-*-rounds-spin-waves-20261225`, not open yet.
+**Entries:** 184 electrons (115:69), rs 30 to 80, open as #508 to #513. The other seven cells (42 entries) are prepared on branches `submit-heg3d-fcc-*-rounds-spin-waves-20261225`, not open yet: M said yes on Dec 26, and `publish_batch4.py` at fd4ebb7e opens them.
 
 Nothing of this is running now.
