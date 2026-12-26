@@ -1,0 +1,15 @@
+{
+  "status": "independent exact PASS",
+  "author": "a1d07b104a02dc9f6dc20bbbda9bb95544d9598e",
+  "files": {
+    "audit.md": "85faea5a322e72083752e040474bf26138a0fc70",
+    "alternate-pauli.js": "217a0396e2570b2998356e2e0fecd0ce1933fe6e",
+    "alternate-geometry.js": "94a57ce4f1ed250d39a2816ec6d924f053f22843",
+    "alternate-rows.json": "f1ef48e3a13724889c8cee630404404a849d9169",
+    "sources.json": "6cdecb42f3e53ade9a81ab10eaab24c95102922a"
+  },
+  "SPD": 42,
+  "groundStrict": 12,
+  "geometryOnlyNonwins": 4,
+  "thermalStrictIncludingGround": 66
+}

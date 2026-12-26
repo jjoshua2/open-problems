@@ -1,0 +1,8 @@
+function verifyGeometry(L){
+let V=[];for(let x=0;x<L;x++)for(let y=0;y<L;y++)for(let a of [0,1])V.push([x,y,a]);let id=(x,y,a)=>(((x%L+L)%L)*L+(y%L+L)%L)*2+a,N=V.length,nn=new Set,nnn=new Set,star=[],orient=[];
+const key=(a,b)=>a<b?a+':'+b:b+':'+a,add=(m,k)=>m.set(k,(m.get(k)||0)+1);
+for(let i=0;i<N;i++){let[x,y,a]=V[i],raw=a?[[0,0],[1,0],[0,1]]:[[0,0],[-1,0],[0,-1]],v=raw.map(([u,w])=>[3*u+(a?-1:1),3*w+(a?-1:1)]);for(let j=0;j<3;j++)if(v[j][0]*v[(j+1)%3][1]-v[j][1]*v[(j+1)%3][0]<=0)throw Error('orientation');let ns=raw.map(([u,w])=>id(x+u,y+w,1-a));if(new Set(ns).size!==3)throw Error('star alias');star.push(ns);for(let j of ns)nn.add(key(i,j));for(let[u,w]of [[1,0],[0,1],[1,-1],[-1,0],[0,-1],[-1,1]])nnn.add(key(i,id(x+u,y+w,a)))}
+let nCount=new Map,qCount=new Map,center=Array(N).fill(0),leaf=Array(N).fill(0);
+for(let i=0;i<N;i++)for(let j=0;j<3;j++){let a=star[i][j],b=star[i][(j+1)%3],c=star[i][(j+2)%3],iA=star[a].indexOf(i),iB=star[b].indexOf(i),verts=[i,a,b,c,star[a][(iA+1)%3],star[a][(iA+2)%3],star[b][(iB+2)%3],star[b][(iB+1)%3]];if(new Set(verts).size!==8)throw Error('patch alias');center[i]++;leaf[a]++;leaf[b]++;for(let [r,...u]of [[i,a,b,c],[a,i,verts[4],verts[5]],[b,verts[6],i,verts[7]]]){if(!u.some((_,p)=>u.every((x,k)=>x===star[r][(k+p)%3])))throw Error('orientation');for(let k=0;k<3;k++){add(nCount,key(r,u[k]));add(qCount,key(u[k],u[(k+1)%3]))}}}
+if(nn.size!==3*N/2||nnn.size!==3*N||center.some(x=>x!==3)||leaf.some(x=>x!==6)||[...nn].some(k=>nCount.get(k)!==18)||[...nnn].some(k=>qCount.get(k)!==9)||nCount.size!==nn.size||qCount.size!==nnn.size)throw Error('count');return{L,N,NN:nn.size,NNN:nnn.size,center:3,leaf:6,paths:3*N,CCW:true}
+}

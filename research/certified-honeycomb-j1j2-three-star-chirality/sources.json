@@ -1,0 +1,70 @@
+{
+  "official": [
+    {
+      "path": "tdl/J1J2/honeycomb_inf_0.25.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "content": "{\n  \"model\": \"J1J2\",\n  \"lattice\": \"honeycomb\",\n  \"n_sites\": \"inf\",\n  \"boundary\": \"TDL\",\n  \"params\": {\n    \"J2\": 0.25\n  },\n  \"instance_id\": \"J1J2/honeycomb_inf_0.25\",\n  \"rows\": [\n    {\n      \"energy\": -1.7512,\n      \"sigma\": null,\n      \"method\": \"DMRG\",\n      \"method_detail\": \"SU(2)-symmetric DMRG on tori and on AC, tZC and ZC cylinders (bulk energy from two cylinder lengths), energy per site against circumference extrapolated to infinite width (Fig. 3, dashed lines)\",\n      \"method_as_published\": \"DMRG; 'By extrapolating the energies in Fig. 3, we estimate -0.4378 and -0.4255 as the thermodynamic limit ground-state energies for J2 = 0.25 and 0.3'\",\n      \"bound_type\": \"extrapolated\",\n      \"bound_type_reason\": \"extrapolation to an infinite ansatz or to infinite size; not an upper bound (RULES.md 14.4)\",\n      \"how_tdl\": \"finite-size extrapolation\",\n      \"reference\": \"Gong, Sheng, Motrunich & Fisher, Phase diagram of spin-1/2 J1-J2 Heisenberg model on honeycomb lattice, arXiv:1306.6067\",\n      \"peer_reviewed\": false,\n      \"source\": \"tdl-2026-11-26\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-26\",\n        \"method\": \"arXiv:1306.6067: undefined; re-read 2026-11-26 and a filing check 2026-11-26\",\n        \"reported_as\": \"-0.4378\",\n        \"note\": \"Introduction, lines 126-129 and Fig. 3 caption (lines 176-) of sources/1306.6067.txt; version read: arXiv text, journal version not looked up (arXiv-only, RULES.md 8) | Eq. (1): H = J1 sum_<ij> S_i.S_j + J2 sum_<<ij>> S_i.S_j, NN and NNN bonds of the honeycomb lattice, spin 1/2; 'We set J1 as energy scale' (line 90), so J1 = 1; Fig. 3 caption: 'ground-state energy per site'. Fixed couplings J2 = 0.25 and 0.3, no J3. The printed number is a per-site thermodynamic-limit estimate with no error bar; which geometries enter the fit is in Fig. 3. No conversion; stored per site x 4 by the loader.\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+      "encoding": "utf-8",
+      "sha": "a17497e9e7e3c69358e067eb583dc02eb4a092b4",
+      "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/8f93cdc52874c5da118c520485f6ce9b5d2eda16/tdl/J1J2/honeycomb_inf_0.25.json",
+      "display_title": "honeycomb_inf_0.25.json"
+    },
+    {
+      "path": "tdl/J1J2/honeycomb_inf_0.25.json",
+      "ref": "main",
+      "content": "{\n  \"model\": \"J1J2\",\n  \"lattice\": \"honeycomb\",\n  \"n_sites\": \"inf\",\n  \"boundary\": \"TDL\",\n  \"params\": {\n    \"J2\": 0.25\n  },\n  \"instance_id\": \"J1J2/honeycomb_inf_0.25\",\n  \"rows\": [\n    {\n      \"energy\": -1.7512,\n      \"sigma\": null,\n      \"method\": \"DMRG\",\n      \"method_detail\": \"SU(2)-symmetric DMRG on tori and on AC, tZC and ZC cylinders (bulk energy from two cylinder lengths), energy per site against circumference extrapolated to infinite width (Fig. 3, dashed lines)\",\n      \"method_as_published\": \"DMRG; 'By extrapolating the energies in Fig. 3, we estimate -0.4378 and -0.4255 as the thermodynamic limit ground-state energies for J2 = 0.25 and 0.3'\",\n      \"bound_type\": \"extrapolated\",\n      \"bound_type_reason\": \"extrapolation to an infinite ansatz or to infinite size; not an upper bound (RULES.md 14.4)\",\n      \"how_tdl\": \"finite-size extrapolation\",\n      \"reference\": \"Gong, Sheng, Motrunich & Fisher, Phase diagram of spin-1/2 J1-J2 Heisenberg model on honeycomb lattice, arXiv:1306.6067\",\n      \"peer_reviewed\": false,\n      \"source\": \"tdl-2026-11-26\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-26\",\n        \"method\": \"arXiv:1306.6067: undefined; re-read 2026-11-26 and a filing check 2026-11-26\",\n        \"reported_as\": \"-0.4378\",\n        \"note\": \"Introduction, lines 126-129 and Fig. 3 caption (lines 176-) of sources/1306.6067.txt; version read: arXiv text, journal version not looked up (arXiv-only, RULES.md 8) | Eq. (1): H = J1 sum_<ij> S_i.S_j + J2 sum_<<ij>> S_i.S_j, NN and NNN bonds of the honeycomb lattice, spin 1/2; 'We set J1 as energy scale' (line 90), so J1 = 1; Fig. 3 caption: 'ground-state energy per site'. Fixed couplings J2 = 0.25 and 0.3, no J3. The printed number is a per-site thermodynamic-limit estimate with no error bar; which geometries enter the fit is in Fig. 3. No conversion; stored per site x 4 by the loader.\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+      "encoding": "utf-8",
+      "sha": "a17497e9e7e3c69358e067eb583dc02eb4a092b4",
+      "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/tdl/J1J2/honeycomb_inf_0.25.json",
+      "display_title": "honeycomb_inf_0.25.json"
+    },
+    {
+      "path": "tdl/J1J2/honeycomb_inf_0.3.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "content": "{\n  \"model\": \"J1J2\",\n  \"lattice\": \"honeycomb\",\n  \"n_sites\": \"inf\",\n  \"boundary\": \"TDL\",\n  \"params\": {\n    \"J2\": 0.3\n  },\n  \"instance_id\": \"J1J2/honeycomb_inf_0.3\",\n  \"rows\": [\n    {\n      \"energy\": -1.702,\n      \"sigma\": null,\n      \"method\": \"DMRG\",\n      \"method_detail\": \"SU(2)-symmetric DMRG on tori and on AC, tZC and ZC cylinders (bulk energy from two cylinder lengths), energy per site against circumference extrapolated to infinite width (Fig. 3, dashed lines)\",\n      \"method_as_published\": \"DMRG; 'By extrapolating the energies in Fig. 3, we estimate -0.4378 and -0.4255 as the thermodynamic limit ground-state energies for J2 = 0.25 and 0.3'\",\n      \"bound_type\": \"extrapolated\",\n      \"bound_type_reason\": \"extrapolation to an infinite ansatz or to infinite size; not an upper bound (RULES.md 14.4)\",\n      \"how_tdl\": \"finite-size extrapolation\",\n      \"reference\": \"Gong, Sheng, Motrunich & Fisher, Phase diagram of spin-1/2 J1-J2 Heisenberg model on honeycomb lattice, arXiv:1306.6067\",\n      \"peer_reviewed\": false,\n      \"source\": \"tdl-2026-11-26\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-26\",\n        \"method\": \"arXiv:1306.6067: undefined; re-read 2026-11-26 and a filing check 2026-11-26\",\n        \"reported_as\": \"-0.4255\",\n        \"note\": \"Introduction, lines 126-129 and Fig. 3 caption (lines 176-) of sources/1306.6067.txt; version read: arXiv text, journal version not looked up (arXiv-only, RULES.md 8) | Eq. (1): H = J1 sum_<ij> S_i.S_j + J2 sum_<<ij>> S_i.S_j, NN and NNN bonds of the honeycomb lattice, spin 1/2; 'We set J1 as energy scale' (line 90), so J1 = 1; Fig. 3 caption: 'ground-state energy per site'. Fixed couplings J2 = 0.25 and 0.3, no J3. The printed number is a per-site thermodynamic-limit estimate with no error bar; which geometries enter the fit is in Fig. 3. No conversion; stored per site x 4 by the loader.\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+      "encoding": "utf-8",
+      "sha": "524e3e9aba878c185524684cb2a5eb4c4ab883e7",
+      "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/8f93cdc52874c5da118c520485f6ce9b5d2eda16/tdl/J1J2/honeycomb_inf_0.3.json",
+      "display_title": "honeycomb_inf_0.3.json"
+    },
+    {
+      "path": "tdl/J1J2/honeycomb_inf_0.3.json",
+      "ref": "main",
+      "content": "{\n  \"model\": \"J1J2\",\n  \"lattice\": \"honeycomb\",\n  \"n_sites\": \"inf\",\n  \"boundary\": \"TDL\",\n  \"params\": {\n    \"J2\": 0.3\n  },\n  \"instance_id\": \"J1J2/honeycomb_inf_0.3\",\n  \"rows\": [\n    {\n      \"energy\": -1.702,\n      \"sigma\": null,\n      \"method\": \"DMRG\",\n      \"method_detail\": \"SU(2)-symmetric DMRG on tori and on AC, tZC and ZC cylinders (bulk energy from two cylinder lengths), energy per site against circumference extrapolated to infinite width (Fig. 3, dashed lines)\",\n      \"method_as_published\": \"DMRG; 'By extrapolating the energies in Fig. 3, we estimate -0.4378 and -0.4255 as the thermodynamic limit ground-state energies for J2 = 0.25 and 0.3'\",\n      \"bound_type\": \"extrapolated\",\n      \"bound_type_reason\": \"extrapolation to an infinite ansatz or to infinite size; not an upper bound (RULES.md 14.4)\",\n      \"how_tdl\": \"finite-size extrapolation\",\n      \"reference\": \"Gong, Sheng, Motrunich & Fisher, Phase diagram of spin-1/2 J1-J2 Heisenberg model on honeycomb lattice, arXiv:1306.6067\",\n      \"peer_reviewed\": false,\n      \"source\": \"tdl-2026-11-26\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-26\",\n        \"method\": \"arXiv:1306.6067: undefined; re-read 2026-11-26 and a filing check 2026-11-26\",\n        \"reported_as\": \"-0.4255\",\n        \"note\": \"Introduction, lines 126-129 and Fig. 3 caption (lines 176-) of sources/1306.6067.txt; version read: arXiv text, journal version not looked up (arXiv-only, RULES.md 8) | Eq. (1): H = J1 sum_<ij> S_i.S_j + J2 sum_<<ij>> S_i.S_j, NN and NNN bonds of the honeycomb lattice, spin 1/2; 'We set J1 as energy scale' (line 90), so J1 = 1; Fig. 3 caption: 'ground-state energy per site'. Fixed couplings J2 = 0.25 and 0.3, no J3. The printed number is a per-site thermodynamic-limit estimate with no error bar; which geometries enter the fit is in Fig. 3. No conversion; stored per site x 4 by the loader.\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+      "encoding": "utf-8",
+      "sha": "524e3e9aba878c185524684cb2a5eb4c4ab883e7",
+      "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/tdl/J1J2/honeycomb_inf_0.3.json",
+      "display_title": "honeycomb_inf_0.3.json"
+    }
+  ],
+  "registry": {
+    "h": "4d24b2106e281c6d0da3542e79fa3b728c77fdb6",
+    "sha": "c6833a9bbbe98d4ddfe08299891805bb2b671776",
+    "lines": [
+      "| J1J2/honeycomb_inf_0.25 | -0.45594 | -0.426719952 | [-1.82376,-1.706879808] | -0.4378 | a17497e9e7e3c69358e067eb583dc02eb4a092b4 |",
+      "| J1J2/honeycomb_inf_0.3 | -0.44636 | -0.417390351 | [-1.78544,-1.669561404] | -0.4255 | 524e3e9aba878c185524684cb2a5eb4c4ab883e7 |"
+    ]
+  },
+  "prior": [
+    {
+      "path": "research/certified-honeycomb-j1j2-72spin-and-trimer-exclusion/README.md",
+      "sha": "55baf47fb7e5cb8c7ccd98a7d15dcecd59597256",
+      "error": false
+    },
+    {
+      "path": "research/certified-honeycomb-j1j2-108spin-even-mps/README.md",
+      "sha": "3d26da77d3dfcd329f2de525e0a435ccdf9735d7",
+      "error": false
+    },
+    {
+      "path": "research/certified-honeycomb-j1j2-108spin-even-mps/INDEPENDENT_AUDIT.md",
+      "sha": "f4d5549acffd59362764b7783fe1b3b87ed2197d",
+      "error": false
+    }
+  ],
+  "previousLocalStar": {
+    "blob": "6e9b615995efea4af0867a77c9879ed9c757463a",
+    "path": "research/certified-honeycomb-j1j2-local-star-casimir-entropy/README.md"
+  },
+  "priorPhysicalLedgerBlob": "0eb08d35f6cbe79a7e3de40b8d5b42264681b995"
+}

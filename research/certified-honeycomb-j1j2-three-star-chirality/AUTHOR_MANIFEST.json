@@ -1,0 +1,50 @@
+{
+  "status": "AUTHOR EXACT PASS HOSTED JS; independent audit pending; no registry/public/energy claim",
+  "scope": "Actual honeycomb J1J2 TDL .25/.30 compatible periodic sequence only; macro chirality second moment",
+  "files": [
+    {
+      "path": "README.md",
+      "sha": "fa6fdfb9236d2586eab71b3df4eabe10f13fc233",
+      "bytes": 7598
+    },
+    {
+      "path": "verify.js",
+      "sha": "91d636fb20edf7e64bdefd5ee14146f714af3478",
+      "bytes": 7664
+    },
+    {
+      "path": "rows.json",
+      "sha": "32ad10b37d476c96e85793bae2a4ae2a0cae3efe",
+      "bytes": 60519
+    },
+    {
+      "path": "sources.json",
+      "sha": "fff894b064dd91b7c9a01a64dccd7d470a1ae8e3",
+      "bytes": 11201
+    },
+    {
+      "path": "screen.js",
+      "sha": "b2e0eaf0e9bddba7032997e4fd54b6c7626492c0",
+      "bytes": 1881
+    },
+    {
+      "path": "screen_rows.json",
+      "sha": "397c48ca51c34a87c2070256c2f326527c04ae63",
+      "bytes": 7662
+    }
+  ],
+  "checks": {
+    "exactPositiveMatrices": 42,
+    "literalPauliEntries": 64,
+    "geometryL": [
+      3,
+      4,
+      5,
+      8
+    ],
+    "negativeControls": 4,
+    "selectedGroundStrict": 12,
+    "geometryOnlyNonwins": 4
+  },
+  "sourceRegistryHead": "4d24b2106e281c6d0da3542e79fa3b728c77fdb6"
+}
