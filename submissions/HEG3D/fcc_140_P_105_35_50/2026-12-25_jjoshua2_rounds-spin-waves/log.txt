@@ -1,0 +1,32 @@
+Prepared by an AI system (Claude in Claude Code), not checked by a person.
+
+== own measurement, microhartree per electron ==
+{"energy": -14457.642686717061, "error": 0.28538612531191276, "spread": 25.247345665630718, "samples": 8192, "walkers": 512, "burn": 100, "moves": 10, "seed": 41, "first_half": -14457.06242315659, "second_half": -14458.222950277534, "lowest": -14910.646323300794, "highest": -14158.04186953877, "seconds": 732.5107266902924}
+512 samples -14458.66 +- 1.41, spread 31.9, acceptance 0.60, t 173
+1024 samples -14457.92 +- 0.98, spread 30.3, acceptance 0.60, t 213
+1536 samples -14457.49 +- 0.76, spread 28.2, acceptance 0.61, t 254
+2048 samples -14457.30 +- 0.64, spread 26.9, acceptance 0.60, t 293
+E -14457.30 +- 0.64 uHa per electron, 2048 samples; halves -14457.92 and -14456.67; lowest and highest -14911 -14158
+2560 samples -14457.02 +- 0.55, spread 26.2, acceptance 0.61, t 328
+3072 samples -14457.29 +- 0.50, spread 26.0, acceptance 0.59, t 364
+3584 samples -14457.20 +- 0.45, spread 25.8, acceptance 0.58, t 402
+4096 samples -14457.06 +- 0.41, spread 25.3, acceptance 0.60, t 441
+4608 samples -14457.20 +- 0.38, spread 25.2, acceptance 0.59, t 479
+5120 samples -14457.31 +- 0.37, spread 25.1, acceptance 0.60, t 515
+5632 samples -14457.30 +- 0.35, spread 25.1, acceptance 0.60, t 551
+6144 samples -14457.42 +- 0.33, spread 25.0, acceptance 0.61, t 587
+6656 samples -14457.57 +- 0.31, spread 24.8, acceptance 0.60, t 623
+7168 samples -14457.61 +- 0.30, spread 24.7, acceptance 0.60, t 657
+7680 samples -14457.59 +- 0.30, spread 25.3, acceptance 0.61, t 693
+8192 samples -14457.64 +- 0.29, spread 25.2, acceptance 0.59, t 733
+E -14457.64 +- 0.29 uHa per electron, 8192 samples; halves -14457.06 and -14458.22; lowest and highest -14911 -14158
+
+== op_verify.py logpsi-check ==
+{
+ "n": 32,
+ "max_abs_dlog_abs": 1.1159784207848134e-10,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
