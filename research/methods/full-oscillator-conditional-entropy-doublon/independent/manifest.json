@@ -1,0 +1,10 @@
+{
+  "status": "independent PASS",
+  "author": "51ebaebd01d4e53ea0408af5e65c47f0faa50f5c",
+  "audit": "1e7bc317d14501b0a8798e94d7805e7e8321ecbe",
+  "alternate": "51d502743081dd3877518857c29a7b23aefca0d4",
+  "dual_rows": "ded08c6282e3ead7f9da3111c4c7a3418c75cb18",
+  "sources": "54a8230673834383dbdb331653503421db19846c",
+  "rows": 10,
+  "dual_vertices": 60
+}

@@ -1,0 +1,17 @@
+{
+  "status": "author hosted exact candidate pending peer",
+  "files": {
+    "README.md": "c71a1c482462f155ae6c007e214ed1bc2d041823",
+    "verify.js": "4cdc9192cf2248eb5cdd7198ce6a53ee1c5dbec0",
+    "ground.json": "262fa361d58b607094b7bd06a2fcf408e197e312",
+    "proposals.json": "0596c6ef29bb1d03036343ebac8617aa8bc5ec3d",
+    "rows.json": "389813b9686cc794160beb34177436a47afec160",
+    "source-readbacks.json": "09deadb86187a24ae9b69ff813cac208e93f7c70"
+  },
+  "dependencies": {
+    "HH": "6d95a07f636c8097b9670f96a917bc805a5b1e55",
+    "HHpeer": "0ef5aead79ca20a8f1d4d45eb44c55164113530c",
+    "EOMpeer": "33a8fa49e1ac0c690eb54abc48441c357d18a021",
+    "ground": "c6833a9bbbe98d4ddfe08299891805bb2b671776"
+  }
+}
