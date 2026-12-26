@@ -1,0 +1,16 @@
+{
+  "status": "AUTHOR EXACT HOSTED PASS; peer pending",
+  "README": "da51ae58a816948670d26bb9dbb791c02587bc60",
+  "checker": "32f3924c47ce3047c24953ec2247e355cedddeed",
+  "rows": "34e125dcfe69e464595700851680d99509f8a2b5",
+  "controls": "2106be961f094cace0d51d5f255bacd5e67ac509",
+  "sources": "bdc94f742876267b3a5cbeb16fd4cbf7210a82b9",
+  "counts": {
+    "finite": 3,
+    "eventRows": 36,
+    "strict": 13,
+    "nonwins": 23,
+    "conditionalGains": 13,
+    "orientationUnionStrict": 3
+  }
+}

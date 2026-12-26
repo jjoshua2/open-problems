@@ -1,0 +1,887 @@
+{
+  "sources": {
+    "reads": [
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "ref": "main",
+        "sha": "cdaf14faa55f8b86c6c5a7c5fb27fd16d58d6b43",
+        "expected": "cdaf14faa55f8b86c6c5a7c5fb27fd16d58d6b43",
+        "same": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "cdaf14faa55f8b86c6c5a7c5fb27fd16d58d6b43",
+        "expected": "cdaf14faa55f8b86c6c5a7c5fb27fd16d58d6b43",
+        "same": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "ref": "main",
+        "sha": "f0311199b45494020328152790bd3baf67fb2fec",
+        "expected": "f0311199b45494020328152790bd3baf67fb2fec",
+        "same": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "f0311199b45494020328152790bd3baf67fb2fec",
+        "expected": "f0311199b45494020328152790bd3baf67fb2fec",
+        "same": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "ref": "main",
+        "sha": "a5f6e79b8c78685a424344d36093f058e02b7a28",
+        "expected": "a5f6e79b8c78685a424344d36093f058e02b7a28",
+        "same": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "a5f6e79b8c78685a424344d36093f058e02b7a28",
+        "expected": "a5f6e79b8c78685a424344d36093f058e02b7a28",
+        "same": true
+      }
+    ],
+    "deps": [
+      {
+        "path": "research/methods/planar-heg-classical-square-reserve-obstruction/README.md",
+        "sha": "921f27255b3d7bae16ddf0f88ec285e39529e1e4",
+        "expected": "921f27255b3d7bae16ddf0f88ec285e39529e1e4",
+        "same": true
+      },
+      {
+        "path": "research/methods/planar-heg-classical-square-reserve-obstruction/ERRATUM.md",
+        "sha": "5dc1b3ebec02a25fcab21707225a6d4dc2d0e14c",
+        "expected": "5dc1b3ebec02a25fcab21707225a6d4dc2d0e14c",
+        "same": true
+      },
+      {
+        "path": "research/methods/planar-heg-classical-square-reserve-obstruction/independent/INDEPENDENT_AUDIT.md",
+        "sha": "223d6d10fa53b1919ac62008f14e1fa9d1371b8a",
+        "expected": "223d6d10fa53b1919ac62008f14e1fa9d1371b8a",
+        "same": true
+      },
+      {
+        "path": "research/certified-heg2d-reciprocal-disk-momentum-class/independent/INDEPENDENT_AUDIT.md",
+        "sha": "3e4efe8d053e068fe98daa264ce56b4a46bfbaa4",
+        "expected": "3e4efe8d053e068fe98daa264ce56b4a46bfbaa4",
+        "same": true
+      },
+      {
+        "path": "research/certified-heg2d-tail-safe-dual-coordination/INDEPENDENT_AUDIT.md",
+        "sha": "9def9be5bbf7774163ad03e2e9b5a82854eec06e",
+        "expected": "9def9be5bbf7774163ad03e2e9b5a82854eec06e",
+        "same": true
+      }
+    ],
+    "exact": [
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "match": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "match": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "match": true
+      }
+    ]
+  },
+  "weights": {
+    "pi": [
+      "3141592653589793238462643383279502884197169399375105820974944592307816406286208998628033488",
+      "3141592653589793238462643383279502884197169399375105820974944592307816406286208998628036260"
+    ],
+    "weights": [
+      {
+        "name": "K10",
+        "w": [
+          "617388003386914024919866808453425455787692230636746087257196718118454379391581768583995",
+          "617388003386914024919866808453425455787692230636746087257196718118454379391581792631965"
+        ]
+      },
+      {
+        "name": "tail3",
+        "w": [
+          "617349289688632420973946234112769414224187111463376290108591670276143521338928126156287",
+          "617349289688632420973946234112769414224187111463376290108591670276143521338928150204257"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "HEG2D/square_26_P_13_13_50",
+      "cap": "180442933091/250000000000",
+      "qcapMatch": true,
+      "ks": [
+        "721771900251/1000000000000",
+        "180442933091/250000000000"
+      ],
+      "events": [
+        {
+          "d": ".05",
+          "e": "0",
+          "q0": "968911685261224421/1000000000000000000",
+          "mark": "372465180957/500000000000",
+          "classical": "1/1",
+          "simple": "155690170811/250000000000",
+          "conditional": "437884282839/1000000000000",
+          "union": "875768565677/1000000000000"
+        },
+        {
+          "d": ".05",
+          "e": ".05",
+          "q0": "391715574915703689/500000000000000000",
+          "mark": "460647839009/500000000000",
+          "classical": "1/1",
+          "simple": "879484921233/1000000000000",
+          "conditional": "158874683781/200000000000",
+          "union": "1/1"
+        },
+        {
+          "d": ".05",
+          "e": ".1",
+          "q0": "154409625999522737/250000000000000000",
+          "mark": "1/1",
+          "classical": "1/1",
+          "simple": "1/1",
+          "conditional": "1/1",
+          "union": "1/1"
+        },
+        {
+          "d": ".1",
+          "e": "0",
+          "q0": "439756331446150437/500000000000000000",
+          "mark": "410324809873/500000000000",
+          "classical": "1/1",
+          "simple": "365203895287/500000000000",
+          "conditional": "57352391587/100000000000",
+          "union": "1/1"
+        },
+        {
+          "d": ".1",
+          "e": ".05",
+          "q0": "707166958638362769/1000000000000000000",
+          "mark": "1/1",
+          "classical": "1/1",
+          "simple": "1/1",
+          "conditional": "1/1",
+          "union": "1/1"
+        },
+        {
+          "d": ".1",
+          "e": ".1",
+          "q0": "69199631417912597/125000000000000000",
+          "mark": "1/1",
+          "classical": "1/1",
+          "simple": "1/1",
+          "conditional": "1/1",
+          "union": "1/1"
+        },
+        {
+          "d": ".15",
+          "e": "0",
+          "q0": "742919753443360047/1000000000000000000",
+          "mark": "971533909307/1000000000000",
+          "classical": "1/1",
+          "simple": "119506928199/125000000000",
+          "conditional": "461177131861/500000000000",
+          "union": "1/1"
+        },
+        {
+          "d": ".15",
+          "e": ".05",
+          "q0": "147775481075464267/250000000000000000",
+          "mark": "1/1",
+          "classical": "1/1",
+          "simple": "1/1",
+          "conditional": "1/1",
+          "union": "1/1"
+        },
+        {
+          "d": ".15",
+          "e": ".1",
+          "q0": "45661797320975777/100000000000000000",
+          "mark": "1/1",
+          "classical": "1/1",
+          "simple": "1/1",
+          "conditional": "1/1",
+          "union": "1/1"
+        },
+        {
+          "d": ".2",
+          "e": "0",
+          "q0": "576117090222454569/1000000000000000000",
+          "mark": "1/1",
+          "classical": "1/1",
+          "simple": "1/1",
+          "conditional": "1/1",
+          "union": "1/1"
+        },
+        {
+          "d": ".2",
+          "e": ".05",
+          "q0": "450338415350378731/1000000000000000000",
+          "mark": "1/1",
+          "classical": "1/1",
+          "simple": "1/1",
+          "conditional": "1/1",
+          "union": "1/1"
+        },
+        {
+          "d": ".2",
+          "e": ".1",
+          "q0": "170015281837096347/500000000000000000",
+          "mark": "1/1",
+          "classical": "1/1",
+          "simple": "1/1",
+          "conditional": "1/1",
+          "union": "1/1"
+        }
+      ],
+      "checks": [
+        {
+          "d": ".05",
+          "e": "0",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".05",
+          "e": ".05",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".05",
+          "e": ".1",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".1",
+          "e": "0",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".1",
+          "e": ".05",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".1",
+          "e": ".1",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".15",
+          "e": "0",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".15",
+          "e": ".05",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".15",
+          "e": ".1",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".2",
+          "e": "0",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".2",
+          "e": ".05",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".2",
+          "e": ".1",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        }
+      ]
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_40",
+      "cap": "174519028433/250000000000",
+      "qcapMatch": true,
+      "ks": [
+        "13961525409/20000000000",
+        "174519028433/250000000000"
+      ],
+      "events": [
+        {
+          "d": ".05",
+          "e": "0",
+          "q0": "968911685261224421/1000000000000000000",
+          "mark": "720474450201/1000000000000",
+          "classical": "1/1",
+          "simple": "296911169667/500000000000",
+          "conditional": "40571969371/100000000000",
+          "union": "40571969371/50000000000"
+        },
+        {
+          "d": ".05",
+          "e": ".05",
+          "q0": "391715574915703689/500000000000000000",
+          "mark": "44552486449/50000000000",
+          "classical": "1/1",
+          "simple": "167289770841/200000000000",
+          "conditional": "145650784529/200000000000",
+          "union": "1/1"
+        },
+        {
+          "d": ".05",
+          "e": ".1",
+          "q0": "154409625999522737/250000000000000000",
+          "mark": "1/1",
+          "classical": "1/1",
+          "simple": "1/1",
+          "conditional": "1/1",
+          "union": "1/1"
+        },
+        {
+          "d": ".1",
+          "e": "0",
+          "q0": "439756331446150437/500000000000000000",
+          "mark": "24803370633/31250000000",
+          "classical": "1/1",
+          "simple": "695642687033/1000000000000",
+          "conditional": "52893098431/100000000000",
+          "union": "1/1"
+        },
+        {
+          "d": ".1",
+          "e": ".05",
+          "q0": "707166958638362769/1000000000000000000",
+          "mark": "493572348937/500000000000",
+          "classical": "1/1",
+          "simple": "490210397629/500000000000",
+          "conditional": "965372827041/1000000000000",
+          "union": "1/1"
+        },
+        {
+          "d": ".1",
+          "e": ".1",
+          "q0": "69199631417912597/125000000000000000",
+          "mark": "1/1",
+          "classical": "1/1",
+          "simple": "1/1",
+          "conditional": "1/1",
+          "union": "1/1"
+        },
+        {
+          "d": ".15",
+          "e": "0",
+          "q0": "742919753443360047/1000000000000000000",
+          "mark": "58727415587/62500000000",
+          "classical": "1/1",
+          "simple": "113587009089/125000000000",
+          "conditional": "843246206113/1000000000000",
+          "union": "1/1"
+        },
+        {
+          "d": ".15",
+          "e": ".05",
+          "q0": "147775481075464267/250000000000000000",
+          "mark": "1/1",
+          "classical": "1/1",
+          "simple": "1/1",
+          "conditional": "1/1",
+          "union": "1/1"
+        },
+        {
+          "d": ".15",
+          "e": ".1",
+          "q0": "45661797320975777/100000000000000000",
+          "mark": "1/1",
+          "classical": "1/1",
+          "simple": "1/1",
+          "conditional": "1/1",
+          "union": "1/1"
+        },
+        {
+          "d": ".2",
+          "e": "0",
+          "q0": "576117090222454569/1000000000000000000",
+          "mark": "1/1",
+          "classical": "1/1",
+          "simple": "1/1",
+          "conditional": "1/1",
+          "union": "1/1"
+        },
+        {
+          "d": ".2",
+          "e": ".05",
+          "q0": "450338415350378731/1000000000000000000",
+          "mark": "1/1",
+          "classical": "1/1",
+          "simple": "1/1",
+          "conditional": "1/1",
+          "union": "1/1"
+        },
+        {
+          "d": ".2",
+          "e": ".1",
+          "q0": "170015281837096347/500000000000000000",
+          "mark": "1/1",
+          "classical": "1/1",
+          "simple": "1/1",
+          "conditional": "1/1",
+          "union": "1/1"
+        }
+      ],
+      "checks": [
+        {
+          "d": ".05",
+          "e": "0",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".05",
+          "e": ".05",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".05",
+          "e": ".1",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".1",
+          "e": "0",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".1",
+          "e": ".05",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".1",
+          "e": ".1",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".15",
+          "e": "0",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".15",
+          "e": ".05",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".15",
+          "e": ".1",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".2",
+          "e": "0",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".2",
+          "e": ".05",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".2",
+          "e": ".1",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        }
+      ]
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_50",
+      "cap": "354952186993/500000000000",
+      "qcapMatch": true,
+      "ks": [
+        "709904549931/1000000000000",
+        "354952186993/500000000000"
+      ],
+      "events": [
+        {
+          "d": ".05",
+          "e": "0",
+          "q0": "968911685261224421/1000000000000000000",
+          "mark": "183170557437/250000000000",
+          "classical": "1/1",
+          "simple": "3795113379/6250000000",
+          "conditional": "209188604697/500000000000",
+          "union": "209188604697/250000000000"
+        },
+        {
+          "d": ".05",
+          "e": ".05",
+          "q0": "391715574915703689/500000000000000000",
+          "mark": "181229550073/200000000000",
+          "classical": "1/1",
+          "simple": "857272174839/1000000000000",
+          "conditional": "379073578069/500000000000",
+          "union": "1/1"
+        },
+        {
+          "d": ".05",
+          "e": ".1",
+          "q0": "154409625999522737/250000000000000000",
+          "mark": "1/1",
+          "classical": "1/1",
+          "simple": "1/1",
+          "conditional": "1/1",
+          "union": "1/1"
+        },
+        {
+          "d": ".1",
+          "e": "0",
+          "q0": "439756331446150437/500000000000000000",
+          "mark": "50447282053/62500000000",
+          "classical": "1/1",
+          "simple": "356029735951/500000000000",
+          "conditional": "547571499159/1000000000000",
+          "union": "1/1"
+        },
+        {
+          "d": ".1",
+          "e": ".05",
+          "q0": "707166958638362769/1000000000000000000",
+          "mark": "1/1",
+          "classical": "1/1",
+          "simple": "1/1",
+          "conditional": "1/1",
+          "union": "1/1"
+        },
+        {
+          "d": ".1",
+          "e": ".1",
+          "q0": "69199631417912597/125000000000000000",
+          "mark": "1/1",
+          "classical": "1/1",
+          "simple": "1/1",
+          "conditional": "1/1",
+          "union": "1/1"
+        },
+        {
+          "d": ".15",
+          "e": "0",
+          "q0": "742919753443360047/1000000000000000000",
+          "mark": "955559965521/1000000000000",
+          "classical": "1/1",
+          "simple": "931868882831/1000000000000",
+          "conditional": "880417202173/1000000000000",
+          "union": "1/1"
+        },
+        {
+          "d": ".15",
+          "e": ".05",
+          "q0": "147775481075464267/250000000000000000",
+          "mark": "1/1",
+          "classical": "1/1",
+          "simple": "1/1",
+          "conditional": "1/1",
+          "union": "1/1"
+        },
+        {
+          "d": ".15",
+          "e": ".1",
+          "q0": "45661797320975777/100000000000000000",
+          "mark": "1/1",
+          "classical": "1/1",
+          "simple": "1/1",
+          "conditional": "1/1",
+          "union": "1/1"
+        },
+        {
+          "d": ".2",
+          "e": "0",
+          "q0": "576117090222454569/1000000000000000000",
+          "mark": "1/1",
+          "classical": "1/1",
+          "simple": "1/1",
+          "conditional": "1/1",
+          "union": "1/1"
+        },
+        {
+          "d": ".2",
+          "e": ".05",
+          "q0": "450338415350378731/1000000000000000000",
+          "mark": "1/1",
+          "classical": "1/1",
+          "simple": "1/1",
+          "conditional": "1/1",
+          "union": "1/1"
+        },
+        {
+          "d": ".2",
+          "e": ".1",
+          "q0": "170015281837096347/500000000000000000",
+          "mark": "1/1",
+          "classical": "1/1",
+          "simple": "1/1",
+          "conditional": "1/1",
+          "union": "1/1"
+        }
+      ],
+      "checks": [
+        {
+          "d": ".05",
+          "e": "0",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".05",
+          "e": ".05",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".05",
+          "e": ".1",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".1",
+          "e": "0",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".1",
+          "e": ".05",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".1",
+          "e": ".1",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".15",
+          "e": "0",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".15",
+          "e": ".05",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".15",
+          "e": ".1",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".2",
+          "e": "0",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".2",
+          "e": ".05",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        },
+        {
+          "d": ".2",
+          "e": ".1",
+          "q0": true,
+          "mark": true,
+          "classical": true,
+          "simple": true,
+          "conditional": true,
+          "union": true
+        }
+      ]
+    }
+  ],
+  "controls": {
+    "phaseWordControls": 5456,
+    "conditionalGridChecks": 17877,
+    "interior": 136,
+    "left": 14,
+    "right": 27,
+    "N1": "Q=1 identically and divergence zero; no inference",
+    "zeroMode": "k=0 excluded"
+  },
+  "byteMatch": true
+}

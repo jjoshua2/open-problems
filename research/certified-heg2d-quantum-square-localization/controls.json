@@ -1,0 +1,9 @@
+{
+  "phaseWordControls": 5456,
+  "conditionalGridChecks": 17877,
+  "interior": 136,
+  "left": 14,
+  "right": 27,
+  "N1": "Q=1 identically and divergence zero; no inference",
+  "zeroMode": "k=0 excluded"
+}
