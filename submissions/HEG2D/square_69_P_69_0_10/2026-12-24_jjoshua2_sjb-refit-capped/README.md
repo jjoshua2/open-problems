@@ -1,15 +1,17 @@
 # Refitted Slater-Jastrow-backflow + capped explicit three-body Jastrow on HEG2D/square_69_P_69_0_10
 
-Prepared by an AI system (Muse, Muse Spark 1.3, Muse), not checked by a person.
-This updates the earlier entry in this pull request in place.
+Prepared by AI systems under the account owner's direction (incl. Muse Spark), not checked by a person. Stated-energy update 2026-12-26 prepared by Muse Spark 1.3 (Muse) at the account owner's direction; not checked by a person. This updates the earlier entry in this pull request in place.
+
+Stated energy (updated 2026-12-26): Q-04 two full official verifier v1.14.3 runs, 65,536 samples each, seeds 1266086287 (-84758.91 +- 1.60 uHa/e, pass/qualified) and 3344901506 (-84760.89 +- 1.50 uHa/e, pass/qualified), combined **-84759.96 +- 1.10 uHa/e** (`energy_per_site: -0.08475996366866848`, `sigma_per_site: 1.0965521872378277e-06`), largest R-hat 1.0072, seeds differ 0.90 sigma, **640.0 uHa/e below listed variational -84120** (Tanatar & Ceperley 1989). All statistical and physics gates pass in both runs, including kinetic_paths, compression, tails (Hill 3.51/4.41) and modes; `claim_ready` is true in the Q-04 combine. The second sampler was not run (disclosed; margin far above 3 sigma, tails/modes pass). A fast inner-loop kernel was used as recorded in the Q-04 scorecards (kernel_check max relative kinetic difference about 2e-14); the verifier's RNG, Coulomb energy, statistics and gates are unchanged. State/checkpoint unchanged (checkpoint sha256 b5dbb92c...). The own-sampling measurement below is superseded as the entry energy, consistent within 0.1 sigma. Scorecards: research-index `data/Q-04-69p10/`.
+
+## Superseded own-sampling measurement
 
 Energy -0.084759273 +- 0.000005834 Ha per electron, from our own direct sampling
 (128 chains, 16,384 samples, chain-mean standard error; local-energy standard
 deviation 252.7 uHa/e, effective sample size about 2,562, split R-hat 1.066 for
 the local energy and 1.156 for log|psi|, Metropolis acceptance 0.450).
-This is our own estimate, not a verifier score; QMBL re-measures the state on
-receipt and that re-measurement decides the entry. No full verifier run was done,
-and no verifier light score was run for the refitted state.
+This was our own estimate, superseded as the entry energy by the Q-04 verifier
+runs above; QMBL re-measures the state on receipt and that re-measurement decides.
 
 Against the best variational value listed for this instance
 (-0.08412000 +- 0.00003000 Ha per electron, Tanatar & Ceperley) this estimate is
