@@ -29,3 +29,14 @@ ss-12x12-0.7 144 sites 576 parameters {'init': 'neel', 'steps': '400', 'S': '200
   step 280: E/N -0.38042  var/N 0.0155  acc 0.130  281 s
   step 290: E/N -0.38039  var/N 0.0154  acc 0.130  292 s
   step 300: E/N -0.38052  var/N 0.0156  acc 0.130  302 s
+  step 310: E/N -0.38052  var/N 0.0137  acc 0.130  312 s
+  step 320: E/N -0.38066  var/N 0.0146  acc 0.130  322 s
+  step 330: E/N -0.38062  var/N 0.0134  acc 0.131  332 s
+  step 340: E/N -0.38078  var/N 0.0119  acc 0.130  342 s
+  step 350: E/N -0.38097  var/N 0.0137  acc 0.132  353 s
+  step 360: E/N -0.38110  var/N 0.0125  acc 0.130  363 s
+  step 370: E/N -0.38107  var/N 0.0130  acc 0.131  373 s
+  step 380: E/N -0.38123  var/N 0.0112  acc 0.131  383 s
+  step 390: E/N -0.38127  var/N 0.0140  acc 0.131  393 s
+  step 400: E/N -0.38124  var/N 0.0122  acc 0.132  403 s
+measured E/N -0.381148(0.000120) var/N 0.0137

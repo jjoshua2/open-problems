@@ -1,30 +1,29 @@
-# X-shastry-sutherland-cpu-route checkpoint (2026-12-25 22:46 ET)
+# X-shastry-sutherland-cpu-route checkpoint 2 (2026-12-25 23:17 ET)
 
-Route of #244 (research/weak-magnets at 467d8503): projected pair state, SR on CPU from a pi-flux sea in a staggered field (init=neel), then the second-order local-energy factor. Energies below are per site in S.S units, the units of the leaderboard per-site values (the verifier stores Pauli totals: E_verifier = 4 E_route).
+Energies per site in S.S units (leaderboard per-site units). Route of #244: projected pair state trained by SR from a pi-flux sea in a staggered field (init=neel, 400 steps, S=2000, seed 1), then the second-order local-energy factor tuned by scan.py.
 
-## Local energy against the v1.14.3 ShastrySutherland operator (check_eloc.py, 24 random Sz=0 configurations)
+## ShastrySutherland/square_144_P_J0.7_Jd1 (to beat -0.38359354(182), the open entry of yiannosste)
 
-| instance | bonds | max |4 E_route - E_verifier| (host, random f) |
-|---|---|---|
-| square_100_P_J0.8_Jd1 | 250 = 250 | 2.5e-11 |
-| square_144_P_J0.7_Jd1 | 360 = 360 | 9.0e-12 |
-| square_144_P_J0.8_Jd1 | 360 = 360 | 1.0e-11 |
-| square_196_P_J0.8_Jd1 | 490 = 490 | 3.8e-10 |
-| square_256_P_J0.7_Jd1 | 640 = 640 | 4.5e-8 |
-| square_256_P_J0.7_Jd1, #244 second-order state | | 6.5e-7 |
+- Host: -0.381148(120).
+- Second-order factor, reweighted on 1,280 samples: -0.386414(177). tw = [0.55419, -54.9717, 64.8997, 0.04716, 0.19379, 0.25, 0.5, 3.2790].
+- Direct sampling (measure2.py, 32 chains x 200): seed 11 -0.385956(106); seed 22 -0.386076(131). Inverse-variance combination -0.386003(82).
+- Margin against -0.38359354: seed 11 -0.002362 (z 22.0), seed 22 -0.002482 (z 18.8), combined -0.002410 (z 28.6). Evidence: our own sampling.
+- Packaged in entry_ss12_07/ (state.npz JAX, state.bin C++, configs.npz). JAX against C++: 1.1e-11 on 20 configurations, 1.1e-8 max along a chain of 200 exchanges, no sign differences.
+- logpsi-check (v1.14.3, JAX state): pass, max |d log|psi|| 7.1e-15, phase 0.
+- Short-budget v1.14.3 op_verify, seed 2, second sampler, --min-samples 8192, C++ state: started 22:53 ET, still running at this checkpoint with no output yet (log buffered). Result to be added.
 
-The bond lists and couplings agree exactly with the verifier's (the "identical False" printed by check_eloc.py came from comparing integer and float tuples; fixed to allclose, and the exact tuple comparison is True).
+## ShastrySutherland/square_144_P_J0.8_Jd1 (listed -0.449078)
 
-## square_100_P_J0.8_Jd1 (listed -0.449342(4))
+- Host -0.442418(172). Second-order factor reweighted -0.446844(192).
+- Direct seed 11: -0.435266(9950), spoiled by rare high local energies (random-start half -0.424812(19847); stored half -0.445721(833)). A separate diagnostic sample: median -0.44641, mean -0.44521, largest -0.181.
+- Above listed. Not a winner.
 
-- Host, 400 SR steps, seed 1: -0.442479(204) (fit measurement), -0.442324(155) (scan).
-- Second-order factor, tuned on 1,280 samples: reweighted -0.446979(364).
-- Direct sampling of that state, 32 chains x 150 samples: seed 11 -0.445764(409); seed 22 -0.443533(2052) (large error, heavy tails).
-- Both seeds are above the listed value. Not a winner; no verifier run.
+## ShastrySutherland/square_196_P_J0.8_Jd1 (listed -0.448929)
 
-## square_144_P_J0.7_Jd1 (to beat -0.38359354(182))
+- Host -0.442276(112). Second-order factor reweighted -0.446851(207). Above listed by about 0.0021 on the reweighted estimate. Direct seeds not yet run.
 
-- Host training, seed 1, 400 steps: still running at this checkpoint (about -0.3804 at step 280).
+## Earlier
 
-Not started: square_144_P_J0.8_Jd1, square_196_P_J0.8_Jd1, and the larger J=0.8 cells. square_64_P_J0.8_Jd1 is left alone while X-effort-trial is open.
-Peak RSS of these runs: under 0.1 GB for the fits (VmHWM 65-80 MB); the checks with NetKet about 0.45 GB.
+- square_100_P_J0.8_Jd1: direct -0.445764(409) and -0.443533(2052), above listed -0.449342.
+
+Peak RSS: op_verify 634 MB (VmHWM), its isolated state process 209 MB, fits about 100 MB.
