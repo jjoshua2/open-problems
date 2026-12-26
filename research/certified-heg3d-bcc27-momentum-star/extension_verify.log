@@ -1,0 +1,5 @@
+K 87 candidates 2652 nonzero 2460 top [('9/98', 98), ('9/98', 98), ('81/1600', 100), ('81/1600', 100)]
+exact 32 10 1584 full signed momentum star, representative contraction PASS
+exact 32 30 1584 full signed momentum star, representative contraction PASS
+exact 64 10 3120 full signed momentum star, representative contraction PASS
+exact 64 30 3120 full signed momentum star, representative contraction PASS

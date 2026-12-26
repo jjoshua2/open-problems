@@ -1,0 +1,259 @@
+[
+  {
+    "id": "HEG3D/bcc_27_P_27_0_10",
+    "sha": "457c21bf746286b50476399e64c1625df17103aa",
+    "params": {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 10,
+      "twist": "Gamma"
+    },
+    "n": 27,
+    "nominal": [
+      {
+        "method": "VMC",
+        "energy": "-1.35864",
+        "sigma": "0.000135",
+        "bound_type": "variational"
+      },
+      {
+        "method": "VMC",
+        "energy": "-1.3540527",
+        "sigma": "0.0000162",
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-DMC",
+        "energy": "-1.3555026",
+        "sigma": "0.0000027",
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": "-1.3575114",
+        "sigma": "0.0000189",
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-DMC",
+        "energy": "-1.3590423",
+        "sigma": "0.0000216",
+        "bound_type": "projected"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/bcc_27_P_27_0_30",
+    "sha": "8d0cbb0b11f7832e570f19aece0c70298dc364a6",
+    "params": {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 30,
+      "twist": "Gamma"
+    },
+    "n": 27,
+    "nominal": [
+      {
+        "method": "VMC",
+        "energy": "-0.608607",
+        "sigma": "0.000135",
+        "bound_type": "variational"
+      },
+      {
+        "method": "VMC",
+        "energy": "-0.606177",
+        "sigma": "0.0000054",
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-DMC",
+        "energy": "-0.6074649",
+        "sigma": "0.00000135",
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": "-0.6078213",
+        "sigma": "0.0000081",
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-DMC",
+        "energy": "-0.609174",
+        "sigma": "0.0000054",
+        "bound_type": "projected"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/bcc_27_P_27_0_50",
+    "sha": "caae769843d94f15e6e85e8df302a01d2a56acd3",
+    "params": {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 50,
+      "twist": "Gamma"
+    },
+    "n": 27,
+    "nominal": [
+      {
+        "method": "VMC",
+        "energy": "-0.390906",
+        "sigma": "0.000108",
+        "bound_type": "variational"
+      },
+      {
+        "method": "VMC",
+        "energy": "-0.3888891",
+        "sigma": "0.0000027",
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-DMC",
+        "energy": "-0.38999043",
+        "sigma": "0.00000135",
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": "-0.3902256",
+        "sigma": "0.0000027",
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-DMC",
+        "energy": "-0.3912786",
+        "sigma": "0.0000027",
+        "bound_type": "projected"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/bcc_27_P_27_0_70",
+    "sha": "dd00308b207bedf4269d9734fb3444d3ad6b46ff",
+    "params": {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 70,
+      "twist": "Gamma"
+    },
+    "n": 27,
+    "nominal": [
+      {
+        "method": "VMC",
+        "energy": "-0.288711",
+        "sigma": "0.000081",
+        "bound_type": "variational"
+      },
+      {
+        "method": "VMC",
+        "energy": "-0.2871585",
+        "sigma": "0.0000027",
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-DMC",
+        "energy": "-0.2881845",
+        "sigma": "0.0000027",
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": "-0.2884248",
+        "sigma": "0.0000027",
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-DMC",
+        "energy": "-0.2892186",
+        "sigma": "0.0000027",
+        "bound_type": "projected"
+      }
+    ]
+  },
+  {
+    "id": "HEG3D/bcc_27_P_27_0_90",
+    "sha": "b9d6ee0953a61081a295520c81f186fbb6351c40",
+    "params": {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 90,
+      "twist": "Gamma"
+    },
+    "n": 27,
+    "nominal": [
+      {
+        "method": "VMC",
+        "energy": "-0.229392",
+        "sigma": "0.000027",
+        "bound_type": "variational"
+      },
+      {
+        "method": "VMC",
+        "energy": "-0.2275479",
+        "sigma": "0.0000027",
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-DMC",
+        "energy": "-0.2291274",
+        "sigma": "0.0000027",
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": "-0.22930398",
+        "sigma": "0.00000189",
+        "bound_type": "variational"
+      },
+      {
+        "method": "FN-DMC",
+        "energy": "-0.2298699",
+        "sigma": "0.0000054",
+        "bound_type": "projected"
+      },
+      {
+        "method": "VMC",
+        "energy": "-0.2274048",
+        "sigma": "0.0000081",
+        "bound_type": "variational"
+      },
+      {
+        "method": "VMC",
+        "energy": "-0.22932747",
+        "sigma": "0.00000189",
+        "bound_type": "variational"
+      },
+      {
+        "method": "VMC",
+        "energy": "-0.22930236",
+        "sigma": "0.00000189",
+        "bound_type": "variational"
+      },
+      {
+        "method": "VMC",
+        "energy": "-0.22930101",
+        "sigma": "0.00000189",
+        "bound_type": "variational"
+      },
+      {
+        "method": "VMC",
+        "energy": "-0.22929831",
+        "sigma": "0.00000189",
+        "bound_type": "variational"
+      },
+      {
+        "method": "VMC",
+        "energy": "-0.22929858",
+        "sigma": "0.00000189",
+        "bound_type": "variational"
+      },
+      {
+        "method": "VMC",
+        "energy": "-0.22929831",
+        "sigma": "0.00000162",
+        "bound_type": "variational"
+      }
+    ]
+  }
+]

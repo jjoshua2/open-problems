@@ -1,0 +1,22 @@
+{
+  "scope": "BCC27 nonzero momentum star, one actual strict deterministic candidate and four actual nonwins, independent review pending",
+  "priorCluster": "4a498f95c383021c9ab4e531f50aa91883f46b64",
+  "files": {
+    "README.md": "8f9f10030954b4295b87896969f2e8c387f729a9",
+    "shell_negative_verify.py": "e4ad538a75e81bd99f4cfd481a27a51aa70bfa96",
+    "shell_negative_verify.log": "aabb3bc99e0eb9c342bd468804d653e006fe0c15",
+    "p0_controls.json": "199169fd1bc4fe4999ff280ddfd0ff5e557b38cc",
+    "momentum_controls.json": "0c62d09cb1fbd751c4742092d3e11a39d63b916c",
+    "shell_proposal.py": "eeae125a344d2084999689d0270602e9007257ce",
+    "momentum_proposal.py": "82c984ad1761aacb9c0fc864040f16b08f2054c3",
+    "extension_proposal.py": "4895388b34462f0d5e2f7d76dc6fdbcc21220324",
+    "extension_verify.py": "efaed47d3bc16189ecf51ef589f700af63048b79",
+    "extension_verify.log": "6fec94b8176d93a19e89cbf0439dc4283267652a",
+    "extension_rows.json": "4469668d3aa77bfa8e4596b38e97ddfba2ce7348",
+    "absolute.py": "a03f646c6fd33181d570661647411ab3d82d24ba",
+    "absolute.log": "7e86271c459232f634cdde018d300981c8fd8f72",
+    "rows.json": "f115cbcff65891d9f2711ed743777c88ccde49ef",
+    "anchors.json": "87f560fa7c01d46ddce08306335bd7e6d6a589f2",
+    "sources.json": "3bc4059de86c63c7377687feb4810fcfeb8adac8"
+  }
+}
