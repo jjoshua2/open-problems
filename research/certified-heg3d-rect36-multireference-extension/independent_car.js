@@ -1,0 +1,29 @@
+const source=JSON.parse(require('fs').readFileSync('witness_rows.json','utf8'));
+function need(x,m){if(!x)throw Error(m)} 
+let k=[];for(let x=-3;x<=3;x++)for(let y=-3;y<=3;y++)for(let z=-3;z<=3;z++)if(4*x*x+4*y*y+9*z*z<=20)k.push([2*x,2*y,3*z]);const K=k.length;need(K===39,"K");const idx=new Map(k.map((v,i)=>[v.join(','),i]));let shells=k.map(v=>v.reduce((s,x)=>s+x*x,0)),low=k.map((v,i)=>shells[i]<=13?i:-1).filter(i=>i>=0),shell=low.filter(i=>shells[i]===13);need(low.length===19&&shell.length===8,"shell");
+const bits=Array.from({length:2*K},(_,i)=>1n<<BigInt(i));let ref=low.filter(i=>i!==shell[0]).reduce((m,i)=>m|bits[i],0n)|low.filter(i=>i!==idx.get(k[shell[0]].map(x=>-x).join(','))).reduce((m,i)=>m|bits[i+K],0n);
+const pc=m=>{let n=0;while(m){m&=m-1n;n++}return n},occ=m=>bits.map((b,i)=>m&b?i:-1).filter(i=>i>=0),T=m=>occ(m).reduce((a,i)=>a+shells[i%K],0);
+function car(m,i,create){if(Boolean(m&bits[i])===create)return null;return[m^bits[i],pc(m&(bits[i]-1n))%2?-1n:1n]}
+const gs=[];for(let swap=0;swap<2;swap++)for(let flip=0;flip<2;flip++)for(let s=0;s<8;s++){let z=[0,1,2].map(i=>(s>>i)&1?1:-1),g=bits.map((_,i)=>{let p=k[i%K];return idx.get([z[0]*p[flip],z[1]*p[1-flip],z[2]*p[2]].join(','))+K*((Math.floor(i/K))^swap)});gs.push({g,c:[flip,z[0]*z[1]<0?1:0,z[2]<0?1:0,swap]})}
+function act(m,g){let n=0n,a=1n;for(let i of occ(m)){a*=pc(n>>BigInt(g[i]))%2?-1n:1n;n|=bits[g[i]]}return[n,a]}
+function chi(c,ch){return c.reduce((a,x,i)=>a+x*ch[i],0)%2?-1n:1n}
+function orbit(m,ch){let B=new Map;for(let{g,c}of gs){let [n,a]=act(m,g);a*=chi(c,ch);if(B.has(n)&&B.get(n)!==a)return null;B.set(n,a)}return B}
+const chs=[[1,0,1,1],[0,0,0,0]],base=orbit(ref,chs[0]);need(base.size===8&&T(ref)===314,'base');
+const trans={};for(let i=0;i<2*K;i++)for(let j=0;j<2*K;j++)if(i!==j){let row=[],p=k[i%K],q=k[j%K];for(let a=Math.floor(i/K)*K;a<(Math.floor(i/K)+1)*K;a++){let v=k[a%K],d=p.map((x,l)=>x-v[l]),m=d.reduce((s,x)=>s+x*x,0);if(!m)continue;let b0=idx.get(q.map((x,l)=>x+d[l]).join(','));if(b0===undefined)continue;let b=b0+Math.floor(j/K)*K;if(a!==b)row.push([a,b,m])}trans[i+','+j]=row}
+function direct(d,accept,onlyNew=false){let R=new Map,O=occ(d);for(let i of O){let [d1,s1]=car(d,i,false);for(let j of O)if(i!==j){let[d2,s2]=car(d1,j,false);for(let[a,b,m]of trans[i+','+j]){if(onlyNew&&(d&(bits[a]|bits[b])))continue;let cb=car(d2,b,true);if(!cb)continue;let ca=car(cb[0],a,true);if(!ca||!accept(ca[0]))continue;let n=ca[0],S=R.get(n);if(!S){S=new Map;R.set(n,S)}S.set(m,(S.get(m)||0n)+s1*s2*cb[1]*ca[1])}}}for(let S of R.values())for(let[m,v]of S){need(v%2n===0n,"ordered half");S.set(m,v/2n)}return R}
+let cand=new Set,baseR=new Map;for(let d of base.keys()){let M=direct(d,n=>!base.has(n),true);for(let n of M.keys())cand.add(n);baseR.set(d,M)}need(cand.size===14771&&[...cand].every(d=>T(d)>314),"candidate count");
+const gcd=(a,b)=>{while(b)[a,b]=[b,a%b];return a<0n?-a:a};let den=1n;for(let m=1n;m<=80n;m++)den=den*m/gcd(den,m);function scalar(S){let v=0n;if(S)for(let[m,c]of S){need(den%BigInt(m)===0n,"shell denominator");v+=c*den/BigInt(m)}return v}
+function ranked(ch){let b=orbit(ref,ch),seen=new Set,out=[];for(let d of [...cand].sort((a,b)=>a<b?-1:a>b?1:0)){if(seen.has(d))continue;let images=new Set(gs.map(({g})=>act(d,g)[0]));for(let e of images){need(cand.has(e)&&!seen.has(e),"orbit census");seen.add(e)}let O=orbit(d,ch);if(!O)continue;let a=0n;for(let[e,v]of b)a+=v*scalar(baseR.get(e).get(d));if(a===0n)continue;let num=BigInt(O.size)*a*a,den=BigInt(T(d)-314);out.push({d,O,num,den})}need(seen.size===cand.size,"census");return out.sort((a,b)=>{let c=a.num*b.den-b.num*a.den;return c>0n?-1:c<0n?1:a.d<b.d?-1:1})}
+const ranks=chs.map(ranked);need(ranks[0].length===545&&ranks[1].length===557,"rank count");let states=[],all=new Set;for(let r of source){let j=JSON.stringify(r.ch)===JSON.stringify(chs[0])?0:1;let selected=ranks[j].slice(0,r.count);need(r.reps.every((m,i)=>m===String(selected[i].d)),"rank");let Os=[orbit(ref,r.ch),...selected.map(x=>new Map(x.O))];if(r.mode==='incomplete')for(let O of Os.slice(1))O.delete([...O.keys()].reduce((a,b)=>a>b?a:b));let B=new Map;for(let i=0;i<Os.length;i++)for(let[d,v]of Os[i]){need(!B.has(d),"duplicate");let o=occ(d);need(o.length===36&&o.filter(i=>i<K).length===18&&[0,1,2].every(j=>o.reduce((a,i)=>a+k[i%K][j],0)===0),"sector");B.set(d,v*BigInt(r.q[i]));all.add(d)}
+function check(B){for(let [d,v]of B)for(let{g,c}of gs){let[n,a]=act(d,g);if(B.get(n)!==v*a*chi(c,r.ch))return false}return true}
+need(check(B)===(r.mode==='complete'),"character");
+if(r.mode==='complete'){let C=new Map(B);C.set(ref,C.get(ref)+1n);need(!check(C),"perturb");C.delete(ref);need(!check(C),"drop")}
+states.push({r,B,Os})}
+let matrix=new Map;for(let d of all)matrix.set(d,direct(d,n=>all.has(n)));
+let out=[];for(let{r,B,Os}of states){let Z=0n,TT=0n,V=new Map;function accum(V,S,a){if(S)for(let[m,v]of S)V.set(m,(V.get(m)||0n)+v*a)}
+for(let[d,a]of B){Z+=a*a;TT+=a*a*BigInt(T(d));for(let[e,S]of matrix.get(d)){if(!B.has(e))continue;accum(V,S,a*B.get(e))}}
+function vs(V){return Object.fromEntries([...V.entries()].filter(([m,v])=>v!==0n).sort((a,b)=>a[0]-b[0]).map(([m,v])=>[m,String(v)]))}
+need(String(Z)===r.Z&&String(TT)===r.T&&JSON.stringify(vs(V))===JSON.stringify(r.V)&&B.size===r.size,"CAR integral stream");
+if(r.mode==='complete'){let R=new Map,Z2=0n,T2=0n;for(let O of Os){let[d]=O.keys(),a=B.get(d),q=BigInt(O.size);Z2+=q*a*a;T2+=q*a*a*BigInt(T(d));for(let[e,S]of matrix.get(d))if(B.has(e))accum(R,S,q*a*B.get(e))}need(Z===Z2&&TT===T2&&JSON.stringify(vs(R))===JSON.stringify(vs(V)),"representative")}
+out.push({ch:r.ch,mode:r.mode,count:r.count,rs:r.rs,size:B.size,Z:String(Z),T:String(TT),V:vs(V)})}
+console.log(JSON.stringify({candidate:cand.size,ranked:ranks.map(x=>x.length),union:all.size,out},null,2));

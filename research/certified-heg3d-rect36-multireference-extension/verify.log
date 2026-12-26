@@ -1,0 +1,14 @@
+candidate determinants 14771
+exact (1, 0, 1, 1) 8 complete 10 support 248 orbits 9 PASS
+exact (1, 0, 1, 1) 8 complete 100 support 248 orbits 9 PASS
+exact (1, 0, 1, 1) 8 incomplete 10 support 240 orbits 9 PASS
+exact (1, 0, 1, 1) 8 incomplete 100 support 240 orbits 9 PASS
+exact (1, 0, 1, 1) 16 complete 10 support 504 orbits 17 PASS
+exact (1, 0, 1, 1) 16 complete 100 support 504 orbits 17 PASS
+exact (1, 0, 1, 1) 16 incomplete 10 support 488 orbits 17 PASS
+exact (1, 0, 1, 1) 16 incomplete 100 support 488 orbits 17 PASS
+exact (0, 0, 0, 0) 8 complete 10 support 234 orbits 9 PASS
+exact (0, 0, 0, 0) 8 complete 100 support 234 orbits 9 PASS
+exact (0, 0, 0, 0) 16 complete 10 support 466 orbits 17 PASS
+exact (0, 0, 0, 0) 16 complete 100 support 466 orbits 17 PASS
+all12 frozen CAR streams exact, all completed representative streams equal ordered full

@@ -1,0 +1,18 @@
+{
+  "scope": "actual rectangle36 16-orbit extended CID exact upper, independent review pending",
+  "prior": "4c72002725210540acd87586dc574e8dabd11105",
+  "files": {
+    "README.md": "dc97fb0239fc1f2766e26a69b3948a5bbf15f6ed",
+    "propose.py": "d9645ef19924851e10d1415692619618c58ece61",
+    "proposal.log": "e74d366edcad1c636e68439ffa15dcd7419e6326",
+    "verify.py": "8338f1ab815bc5c0530cd18a09fd7fa8a5acb884",
+    "verify.log": "a118d68da375dc1a73a9a25e4ca5bd8516d2e9b3",
+    "witness_rows.json": "c1126fcf3529789d67041bee881a0693f9561020",
+    "absolute.py": "4c316da292694cc8b867986bf8de831fdfea7cee",
+    "absolute.log": "fb50ed0393b2544127883f3ff01eed5d5a880cb9",
+    "controls.json": "3b43954832ef171a3bd461dd10dfe1e4ec31c656",
+    "transfer.json": "92e4f6d477b4adcb1163cfacb02b2b1312f5e670",
+    "prior_rows.json": "09d54d174f7e5f76ff4de42662464c6570811d4c",
+    "sources.json": "8b919d8ee5757c0086eaa3e6b4d8302282939c63"
+  }
+}
