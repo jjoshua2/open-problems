@@ -18,3 +18,5 @@ branch: hubbard-x-j1j2-sq144-sq256-lef-20261225
 **Checkpoint (2026-12-25 22:41 ET):** `square_144_P_0.6` direct seeds -0.477167(76) and -0.477310(59), combined -0.477256(47) per site, 2.28 SE below listed -0.47715, so not a >3 SE win. `square_144_P_0.5` two Lanczos steps, reweighted, -0.493292(351) against listed -0.496989. `square_256_P_0.6` host still training. Claim stays open.
 
 **Checkpoint (2026-12-25 23:04 ET):** `square_144_P_0.6` four direct seeds pooled -0.477247(44) per site, 2.24 SE below listed -0.47715, not a >3 SE win. `square_256_P_0.6` two direct seeds pooled -0.477003(88), 5.01 SE below listed -0.47656. Packaged; verifier checks waiting because another `op_verify` is running. `square_196_P_0.6` not started. Claim stays open.
+
+**Hold (2026-12-25 23:11 ET):** packaged `square_256_P_0.6` is waiting for the verifier slot. Another `op_verify` (Shastry-Sutherland) is still running, so `logpsi-check` and the short-budget score have not started. Claim stays open.
