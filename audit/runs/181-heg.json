@@ -1,0 +1,79 @@
+{
+ "plan": {
+  "diagnostic_only": true,
+  "claim_ready": false,
+  "pr": 181,
+  "seed": 8272181,
+  "chains": 4,
+  "keep": 32,
+  "checkpoint": "4cd6414c9fa871b929c5b6aa7f414b4e41eb4cec70aa3c484db487b2d65a9e4d",
+  "state": "782f23636b4d422a021411fd17e5046c2988fcd2bfbbf107bf27494247e7ad7f",
+  "instance": "07eefedab2034dadca69cdc7611a22da0cd9b0d94c0a716a4f15219785b6a521",
+  "library_sha256": "0043748e548e47e7c62f97ea9b50ddadec84c9179187424b4b760c8024738204",
+  "kernel": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+  "verifier": "71ff5a2be62c46ebd2417a82a247acbdadc0601e",
+  "description": "NumPy Gaussian all-electron Metropolis, verifier warm-up rule and Ewald operator"
+ },
+ "sampling": {
+  "burn": 5550,
+  "step": 2.575079100114782,
+  "thin": 69,
+  "acceptance": [
+   0.43976449275362317,
+   0.45516304347826086,
+   0.46648550724637683,
+   0.4642210144927536
+  ],
+  "max_repeat_error": 0.0,
+  "max_derivative_log_error": 1.3642420526593924e-12,
+  "position_sha256": "60501ab9d370912102a1064878b32eee39532ecb07895b4332f3667bebc1199e"
+ },
+ "estimator": {
+  "hamiltonian": {
+   "name": "madelung",
+   "value": 1.3010426069826053e-18,
+   "pass": true,
+   "detail": "xi -0.0035321030176333 (kappa 0.00362242) vs hf.mjs formula -0.0035321030176333"
+  },
+  "mean": -0.013472750297810502,
+  "chain_means": [
+   -0.013483023905089484,
+   -0.013465695862541129,
+   -0.01347120482780207,
+   -0.013471076595809324
+  ],
+  "se_between_chains": 3.6572054384489947e-06,
+  "se_blocks_16": 3.4296310447611588e-06,
+  "sensitivity_scale": 3.6572054384489947e-06,
+  "split_rhat": 1.0415261838985461,
+  "early": -0.013472078470036154,
+  "late": -0.01347342212558485
+ },
+ "sampled_reference": {
+  "n": 128,
+  "atol": 1e-07,
+  "rtol": 1e-07,
+  "phase_offset": 0.0,
+  "checks": {
+   "log_abs": {
+    "max_abs": 3.183231456205249e-12,
+    "index": 72,
+    "pass": true
+   },
+   "phase": {
+    "max_abs": 0.0,
+    "index": 0,
+    "pass": true
+   }
+  },
+  "pass": true,
+  "instance_id": "HEG2D/square_69_P_69_0_75",
+  "diagnostic_only": true,
+  "candidate_dtypes": {
+   "logpsi": "complex128"
+  },
+  "reference_dtypes": {
+   "logpsi": "complex128"
+  }
+ }
+}

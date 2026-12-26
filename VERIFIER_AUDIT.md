@@ -5,10 +5,17 @@
 | What the audit found | What to do |
 |---|---|
 | 18 sampled spin entries reported a shortened warm-up. Six Hubbard submissions used a potentially affected scorer. | Keep those energies provisional until the same checkpoint has a corrected standard pair. |
-| The old HEG evaluator disagreed with 20 open and two closed PRs on the fixed configurations. The corrected evaluator matched all 22 on log amplitude and phase. | Use the [corrected kernel](https://github.com/jjoshua2/open-problems/tree/ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9/research/fast-heg) for research. Validate the actual run against the packaged state, including total kinetic energy. |
+| The old HEG evaluator disagreed with 20 open and two closed PRs on the fixed configurations. The corrected evaluator matched all 22 on log amplitude, phase and total kinetic energy. | Use the [corrected kernel](https://github.com/jjoshua2/open-problems/tree/ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9/research/fast-heg) for research. Validate the actual run against the packaged state, including total kinetic energy. |
 | Two exact Ising controls were rerun with the full warm-up. | Use these to test a new environment. They cannot establish mixing on larger lattices. |
 
-**What has been remeasured?** 32 of the 44 flagged open checkpoints have fresh energy estimates here. Three have accelerated pairs with 65,536 configurations per sampler. The others use smaller diagnostics with the current operator or independent checks against it. **All 44 still need a standard pair** before using their reported precision. The two standard pairs below are exact controls. No submitted result changed.
+**All 44 flagged open checkpoints now have fresh energy estimates.** Three have accelerated pairs with 65,536 configurations per sampler. The others use smaller diagnostics with the current operator or independent checks against it. **All 44 still need a standard pair** before using their reported precision. The two standard pairs below are exact controls. No submitted result changed.
+
+**Where to spend the next full runs**
+
+- Start with #343 and #344 for warm-up sensitivity. Use #183 to test for a chain that initially stays put. All seven Heisenberg screens moved in the same direction when the warm-up was lengthened.
+- Keep #413 and #417 in view. The unusual initial differences shrank or reversed on independent repeats. The archived uncertainty warnings on #418 and #429 still matter.
+- For the electron gas, start with #98, #158 and #336. Use independent starts and inspect mixing. #39 raised R-hat warnings in both accelerated runs.
+- For Hubbard, start with #253 and #254. None of the six four-chain diagnostics was more than 1.75 combined error estimates from the submission. Four chains cannot confirm the reported precision.
 
 ## Run one archived state
 
@@ -131,17 +138,19 @@ The PRs below switched from their earlier estimates to 16,384-sample runs. The [
 
 These are estimates for the same submitted weights. The #39 pair differs from the submission by 0.41 combined standard errors. Both seeds raised an R-hat warning. Retain that caveat even though the pair passed.
 
-These used the [first research release](https://github.com/jjoshua2/verifier/tree/4c7e21937ea607fd7828c640d481c4cb4bdcea1c) with an [experimental change](audit/accelerated.patch) to the move and kinetic loops and the corrected C++ kernel. The second measurement used single-electron moves and finite differences. The original Ewald, repeat, statistics and physics checks remained active. Each completed sampler also compared 32 sampled positions against the packaged JAX kinetic and gradient calculations. Both seeds were recorded before scoring. These results are separate from an unmodified pair. Do not feed the accelerated cards into a new combination.
+These three accelerated pairs used the [first research release](https://github.com/jjoshua2/verifier/tree/4c7e21937ea607fd7828c640d481c4cb4bdcea1c) with an [experimental change](audit/accelerated.patch) to the move and kinetic loops and the corrected C++ kernel. The second measurement used single-electron moves and finite differences. The original Ewald, repeat, statistics and physics checks remained active. Each completed sampler also compared 32 sampled positions against the packaged JAX kinetic and gradient calculations. Both seeds were recorded before scoring. These results are separate from an unmodified pair. Do not feed the accelerated cards into a new combination.
 
 ### Reduced electron-gas checks
 
-The [small-run results](audit/heg_sensitivity.csv) cover 7 additional checkpoints, with PR status shown separately. We used four all-electron Gaussian chains with the corrected kernel, the verifier's step tuning, warm-up length, thinning and Ewald operator. We retained 32 draws per chain. The verifier independently replayed every retained amplitude and phase from the packaged state in FP64. The kinetic checks used the separate eight fixed positions described above. This screen skips the alternate sampler and the full physics gates.
+The [small-run results](audit/heg_sensitivity.csv) cover 19 additional checkpoints, with PR status shown separately. We used four all-electron Gaussian chains with the corrected kernel, the verifier's step tuning, warm-up length, thinning and Ewald operator. We retained 32 draws per chain. The verifier independently replayed every retained amplitude and phase from the packaged state in FP64. The kinetic checks used the separate eight fixed positions described above. This screen skips the alternate sampler and the full physics gates.
 
-4 of these 7 screens had split R-hat above 1.05. Such a short run can easily miss slow modes. Keep every result visible, including high R-hat and poor agreement. Compare the chain error with the error from blocks of 16. Neither gives a reliable confidence interval with so few draws. The CSV reports the larger as a sensitivity scale. Use the historical weights to repeat the check and open the individual JSON file for the chain means and early and late halves.
+13 of these 19 screens had split R-hat above 1.05. Such a short run can easily miss slow modes. Keep every result visible, including high R-hat and poor agreement. Compare the chain error with the error from blocks of 16. Neither gives a reliable confidence interval with so few draws. The CSV reports the larger as a sensitivity scale. Use the historical weights to repeat the check and open the individual JSON file for the chain means and early and late halves.
 
 ```bash
 python "$INDEX/library/heg_sensitivity.py" 48 --dir checks/heg48
 ```
+
+Among the 17 open small-run states, 12 had split R-hat above 1.05. The largest change in units of the combined sensitivity scale was #336 (+1.90). The worst absolute log-amplitude discrepancy over all 2,432 retained configurations was 2.52e-11. Correct wavefunction evaluation and convergence of the Markov chains are separate checks.
 
 ### Independent spin sensitivity checks
 
@@ -152,6 +161,7 @@ python "$INDEX/library/heg_sensitivity.py" 48 --dir checks/heg48
 | [#245](audit/runs/245-long.json) | -0.49718378 | -0.4973653 ± 0.0001563 | 8 × 512 | -1.14 |
 | [#246](audit/runs/246-long.json) | -0.43998185 | -0.4399284 ± 0.0001398 | 8 × 512 | +0.38 |
 | [#325](audit/runs/325-long.json) | -0.49098467 | -0.4910602 ± 0.0002174 | 8 × 512 | -0.34 |
+| [#326](audit/runs/326-long.json) | -0.51042676 | -0.5104126 ± 0.0003595 | 4 × 256 | +0.04 |
 | [#343](audit/runs/343-long.json) | -0.43949113 | -0.4396870 ± 0.0001864 | 4 × 256 | -1.05 |
 | [#344](audit/runs/344-long.json) | -0.4926432 | -0.4930331 ± 0.0003068 | 4 × 256 | -1.27 |
 | [#412](audit/runs/412-long.json) | -0.49239760 | -0.4924274 ± 0.0000891 | 4 × 256 | -0.33 |
@@ -169,7 +179,13 @@ The sampler used 4,096 actual sweeps per chain, 80% bond proposals and 20% unres
 
 [Block errors](audit/spin_blocks.csv) are reported for every completed spin diagnostic. Nonoverlapping blocks never cross chain boundaries. As a sensitivity check, compare the original result to the new estimate using the largest of the between-chain error and the block errors. This is an exploratory scale, with no guaranteed confidence level. A small sample of chains can underestimate the error.
 
-**Why #413 deserves a follow-up.** Its initial four chains were unusually close together. Their standard error was 0.00004157 per site. Splitting each chain into four blocks of 64 draws gave a larger standard error of 0.00006971. The difference from the submission is -4.11 combined standard errors using chain means and -2.55 using the largest of the checked error estimates. A single outlier among many screens warrants a repeat. It cannot by itself establish a burn-in bias. A separate repeat with fresh seeds and 512 retained draws in each of four new chains is pending.
+**Why #413 deserves a follow-up.** Its initial four chains were unusually close together. Their standard error was 0.00004157 per site. Splitting each chain into four blocks of 64 draws gave a larger standard error of 0.00006971. The difference from the submission is -4.11 combined standard errors using chain means and -2.55 using the largest of the checked error estimates. A single outlier among many screens warrants a repeat. It cannot by itself establish a burn-in bias.
+
+The [independent repeat](audit/runs/413-followup.json) used fresh seeds 74000413 and 74000414, 4,096 warm-up sweeps and 512 retained draws in each of four new chains. It gave -0.49222344 ± 0.00004861 per site by chain means. The largest block or chain error was 0.00006873, putting it -0.96 combined errors from the archived entry. The initial diagnostic motivated this repeat. Keep both results visible and use a standard pair for an energy claim.
+
+```bash
+python "$INDEX/library/spin_sensitivity.py" 413 --first-seed 74000413 --keep 512 --dir checks/413-repeat
+```
 
 These few-chain estimates can miss sectors. Compare the individual chain means as well as the pooled mean. The independent errors are often much larger than the original errors. A small difference cannot certify the published precision. For #344 the sampler also uses [the projected sum](https://github.com/jjoshua2/open-problems/tree/e46d1547afedae61b74869bd8df9ef3cedc75210/research/spin-phase-map/sum2). For any of the 18 pair states, reproduce the diagnostic with the command below. It checks the state hash and builds the pinned C++ sources in a fresh directory.
 
@@ -179,9 +195,15 @@ python "$INDEX/library/spin_sensitivity.py" 245 --dir checks/spin245
 
 ### What changes when only the warm-up changes?
 
-For the [matched comparison](audit/warmup_contrast.csv) we used the same initial configurations and seeds in the independent sampler. We compared 64 retained draws per chain after 16 sweeps with the first 64 after 4,096. The short window gave a higher energy on 7 of 7 initial comparisons. A higher variational energy is worse. The few chains in each run limit the precision of these comparisons. These are sensitivity tests of this sampler. The archived NetKet runs used other moves and many more chains, so the differences cannot be applied as corrections to submitted numbers.
+For the [matched comparison](audit/warmup_contrast.csv) we used the same initial configurations and seeds in the independent sampler. We compared 64 retained draws per chain after 16 sweeps with the first 64 after 4,096. The short window gave a higher energy on 14 of 18 initial comparisons. For this comparison a higher energy is worse. The few chains in each run limit the precision of these comparisons. These are sensitivity tests of this sampler. The archived NetKet runs used other moves and many more chains, so the differences cannot be applied as corrections to submitted numbers.
+
+The largest pattern by model was in the seven Heisenberg entries. **All seven had higher energy after just 16 sweeps.** Their median difference was 0.005734 per site. The ten J1–J2 states moved in both directions, with differences from -0.000648 to +0.000536. This grouping was exploratory. The independent sampler uses staged acceptance, which can have a different equilibration time from the original parallel tempering and exchange samplers. The comparison tells us where to prioritize long runs. It does not estimate what fraction of each published result came from burn-in.
 
 For [#183](audit/runs/183-warmup.json), a chain repeated its first configuration for 44 consecutive draws after the short warm-up. After the long warm-up, all 16 chains changed configuration by their second retained draw. The archive keeps every chain, including the slow one. The paired standard error uses variation between chain differences. Four chains can give an unrealistically small value. Check the shifts directly before interpreting their size.
+
+For [#417](audit/runs/417-warmup.json), short minus long was -0.0006478 ± 0.0001002 per site. A [fresh repeat](audit/runs/417-contrast.json) gave +0.0001310 ± 0.0001064. We selected this repeat after looking at the original windows. Keep the two experiments separate.
+
+On the same #183 checkpoint, short minus long was +0.0143483 ± 0.0153650 per site. A [fresh repeat](audit/runs/183-contrast.json) gave +0.0042623 ± 0.0046036. We selected this repeat after looking at the original windows. Keep the two experiments separate.
 
 ```bash
 python "$INDEX/library/spin_sensitivity.py" 417 --compare-short --dir checks/burn417
@@ -192,6 +214,7 @@ python "$INDEX/library/spin_sensitivity.py" 417 --first-seed 74000417 --keep 64 
 
 | PR | Submitted per site | Diagnostic per site | Chains × kept | Shift in SE |
 |---|---:|---:|---:|---:|
+| [#253](audit/runs/253-hubbard.json) | -0.765174 | -0.7635807 ± 0.0009351 | 4 × 64 | +1.70 |
 | [#254](audit/runs/254-hubbard.json) | -0.668632 | -0.6672116 ± 0.0008061 | 4 × 16 | +1.74 |
 | [#318](audit/runs/318-hubbard.json) | -0.739288 | -0.7389655 ± 0.0011674 | 4 × 64 | +0.28 |
 | [#449](audit/runs/449-hubbard.json) | -1.077835 | -1.0775573 ± 0.0001980 | 4 × 64 | +1.32 |
@@ -216,11 +239,15 @@ A [separate #183 experiment](audit/runs/183-screen.json) used the second sampler
 
 ## Remaining work
 
-Use [the queue](audit/checkpoints.csv) for **standard, same-checkpoint research pairs** on the 20 flagged open HEG and 24 flagged open lattice entries. The two exact controls and the closed #181 and #358 are separate. Prioritize #413 for the spin discrepancy, #418 for its tail warning, #98 for the earlier seed disagreement, #158 for mixing, #429 for chain spread and #318 and #449–451 for short Hubbard runs. Check live weights before making a statement about a current PR. Look for the latest dated log alongside this snapshot. The CPU checks here establish neither an official energy nor a leaderboard improvement.
+Use [the queue](audit/checkpoints.csv) for **standard, same-checkpoint research pairs** on the 20 flagged open HEG and 24 flagged open lattice entries. The two exact controls and the closed #181 and #358 are separate. Check live weights before making a statement about a current PR. Look for the latest dated log alongside this snapshot. The CPU checks here establish neither an official energy nor a leaderboard improvement.
 
 The standard #39 CPU run completed only part of the first sampler in the time available. The first 8,192 draws took about 48 minutes. That pace would exceed the four-hour sampler budget. No partial standard result was used. All six Hubbard entries still need standard pairs. The recovered #318 weights matched both the Git object ID and the submission SHA-256.
 
-The spin diagnostics above cover 17 of the 18 flagged states. No completed, cross-checked spin diagnostic is claimed for #326.
+All 18 spin states have independent diagnostics. All still need standard pairs.
+
+## Verifier regression tests
+
+We tested research-stable 2.1 with Python 3.13, JAX 0.8.3, FP64 and NetKet 3.23.0 on Linux CPU. The selected verifier suite passed 74 tests. The separately enabled Hubbard pair and two targeted sampler tests also passed. The Hubbard fixture used 131,072 samples per sampler and agreed with its analytically enumerated wavefunction. The burn-in regression counted 626 and 585 host calls on the two code paths, exceeding the 576 proposal calls needed for 40 warm-up and eight retained sweeps. The index passed 16 tests, including the helper that compares identical-length warm-up windows. The rest of the upstream suite was outside this test run.
 
 ## Reproducibility
 

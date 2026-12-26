@@ -1,0 +1,70 @@
+{
+ "evidence": "independent long-burn sensitivity only",
+ "measurement": {
+  "pr": 326,
+  "N": 196,
+  "seed": 60901426,
+  "chains": 4,
+  "burn": 4096,
+  "kept": 256,
+  "parameters": {
+   "n": 326,
+   "instance": "J1J2/triangular_196_P_0.125",
+   "code": "467d8503085c1c22a32933505e441af33ba991be",
+   "checkpoint": "467d8503085c1c22a32933505e441af33ba991be",
+   "params": "0dfdf4b03628f67cc22bef7d90b7dbaf2af3115a30a32e9f92c57a80e0d40264",
+   "framework": "jax",
+   "entry": "build",
+   "state256": "a3b4d3d63e9c356b67c299995c5f547f82a8813f315e11933e65a1f717c26699",
+   "params256": "0dfdf4b03628f67cc22bef7d90b7dbaf2af3115a30a32e9f92c57a80e0d40264",
+   "instance256": "576548404f0cc256c841907991f8a8a3ac08357fb74a87a7b568380397a7f6c9"
+  },
+  "cpp": "aa2239189d3953357120945bfd5eff3ae807185ed1a03112618343c1c43f584b",
+  "protocol": "separate C++ sampler, 80% bond and 20% uniform exchange, 4096 sweeps, no thinning",
+  "verified": false,
+  "mean": -0.5104126312175334,
+  "se_between_chains": 0.0003595432897169202,
+  "chain_means": [
+   -0.5093630044129185,
+   -0.510996119752106,
+   -0.5106308884684294,
+   -0.5106605122366799
+  ],
+  "early": -0.5103546509576569,
+  "late": -0.51047061147741,
+  "elapsed": 4797.777946006,
+  "halves_source": "Recomputed from all retained local energies, split halfway along each chain."
+ },
+ "verifier_check": {
+  "n": 8,
+  "max_abs_total": 5.904325932393636e-10,
+  "verifier": "a634f183511ade81d944d36e5c57b7dbe99a7556",
+  "state": "a3b4d3d63e9c356b67c299995c5f547f82a8813f315e11933e65a1f717c26699",
+  "checkpoint": "0dfdf4b03628f67cc22bef7d90b7dbaf2af3115a30a32e9f92c57a80e0d40264",
+  "sample_indices": [
+   0,
+   -1
+  ],
+  "diagnostic_only": true
+ },
+ "blocking": {
+  "energy_per_site": -0.5104126312175334,
+  "chain_means": [
+   -0.5093630044129185,
+   -0.510996119752106,
+   -0.5106308884684294,
+   -0.5106605122366799
+  ],
+  "se_between_chains": 0.0003595432897169202,
+  "se_by_block_size": {
+   "1": 0.0001989287415275786,
+   "4": 0.0001858424238482791,
+   "8": 0.0001871835667775809,
+   "16": 0.0001868181005537534,
+   "32": 0.00017874907355772138,
+   "64": 0.00020507880267153412,
+   "128": 0.0002445262091825884
+  },
+  "sensitivity_scale": 0.0003595432897169202
+ }
+}

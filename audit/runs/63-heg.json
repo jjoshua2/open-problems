@@ -1,0 +1,79 @@
+{
+ "plan": {
+  "diagnostic_only": true,
+  "claim_ready": false,
+  "pr": 63,
+  "seed": 8272063,
+  "chains": 4,
+  "keep": 32,
+  "checkpoint": "a11af984597287c9b12b243fcd287a4c328eabb66c4acf6cf3f375b10585a049",
+  "state": "00a7fc399797fce6a158707eb183e38daa25c875ba3ece632f0379bd3dffe15a",
+  "instance": "3e61713806fee1fefa85cdeaa94ed69798f1c7c6a0b1328b27539adf62ddb1c3",
+  "library_sha256": "5553f8a44c006c9852fea2aa4417743670afb9de8f2ac59373819560abda2c9a",
+  "kernel": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+  "verifier": "71ff5a2be62c46ebd2417a82a247acbdadc0601e",
+  "description": "NumPy Gaussian all-electron Metropolis, verifier warm-up rule and Ewald operator"
+ },
+ "sampling": {
+  "burn": 3850,
+  "step": 0.4090070980652384,
+  "thin": 113,
+  "acceptance": [
+   0.46432522123893805,
+   0.48396017699115046,
+   0.4717920353982301,
+   0.46211283185840707
+  ],
+  "max_repeat_error": 0.0,
+  "max_derivative_log_error": 1.5631940186722204e-12,
+  "position_sha256": "bdb502f3ff23cb8fdd390ebde97bafb1a64ff9dbe69ff38c425234339a243ff1"
+ },
+ "estimator": {
+  "hamiltonian": {
+   "name": "madelung",
+   "value": 0.0,
+   "pass": true,
+   "detail": "xi -0.0207004577331921 (kappa 0.0212298) vs hf.mjs formula -0.0207004577331921"
+  },
+  "mean": -0.08456376425525618,
+  "chain_means": [
+   -0.08456556069662133,
+   -0.08460014612657146,
+   -0.08450858236982438,
+   -0.08458076782800755
+  ],
+  "se_between_chains": 1.9708352138327725e-05,
+  "se_blocks_16": 3.787190208114919e-05,
+  "sensitivity_scale": 3.787190208114919e-05,
+  "split_rhat": 1.050123991878468,
+  "early": -0.08461232439182689,
+  "late": -0.08451520411868549
+ },
+ "sampled_reference": {
+  "n": 128,
+  "atol": 1e-07,
+  "rtol": 1e-07,
+  "phase_offset": 0.0,
+  "checks": {
+   "log_abs": {
+    "max_abs": 5.8193450058752205e-12,
+    "index": 115,
+    "pass": true
+   },
+   "phase": {
+    "max_abs": 0.0,
+    "index": 0,
+    "pass": true
+   }
+  },
+  "pass": true,
+  "instance_id": "HEG2D/square_113_P_113_0_10",
+  "diagnostic_only": true,
+  "candidate_dtypes": {
+   "logpsi": "complex128"
+  },
+  "reference_dtypes": {
+   "logpsi": "complex128"
+  }
+ }
+}

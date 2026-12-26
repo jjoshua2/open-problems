@@ -1,0 +1,66 @@
+{
+ "evidence": "Independent matched starts only. Two windows from shared seeds.",
+ "claim_ready": false,
+ "short": {
+  "diagnostic_only": true,
+  "pr": 416,
+  "first_seed": 60901516,
+  "second_seed": 60901517,
+  "chains": 4,
+  "sweeps": 16,
+  "keep": 64,
+  "state": "a3b4d3d63e9c356b67c299995c5f547f82a8813f315e11933e65a1f717c26699",
+  "checkpoint": "1b5f59e37647a5c9f240ceeaefb8ab9d1c4ba5e0228e903638c1bf61e64dee34",
+  "instance": "61570a236ab6e01620169d151c547cea2e4aaeec08edd8626609cfdfc0410d74",
+  "sampler": "60ea2a5484b5bca83538671f8f8b84acee0207a2",
+  "library_sha256": "0650f6650582f60981646bc78bbc4d2a43e4ca9ce52f674ca6cf2be1f522d5c0",
+  "energy_per_site": -0.5093059139707583,
+  "chain_means": [
+   -0.5093532120610991,
+   -0.5091312025955163,
+   -0.5089695776854983,
+   -0.5097696635409199
+  ],
+  "se_between_chains": 0.0001734327282157741,
+  "se_by_block_size": {
+   "1": 0.0001042399444552052,
+   "4": 0.0001174324366114262,
+   "8": 0.00012395972628232775,
+   "16": 0.00015168830748190555,
+   "32": 0.0001674335153189414
+  },
+  "sensitivity_scale": 0.0001734327282157741
+ },
+ "short_verifier_check": {
+  "n": 8,
+  "verifier": "71ff5a2be62c46ebd2417a82a247acbdadc0601e",
+  "max_abs_total": 1.1482442686466435e-11
+ },
+ "long_run": "416-long.json",
+ "contrast": {
+  "draws_per_chain": 64,
+  "chains": 4,
+  "short_mean": -0.5093059139707585,
+  "long_mean": -0.509369085083149,
+  "short_minus_long": 6.317111239055422e-05,
+  "chain_differences": [
+   0.00017535729230839028,
+   -0.00036604749410256397,
+   0.00038336546160964297,
+   6.0009189746747585e-05
+  ],
+  "short_initial_run": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "long_initial_run": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "paired_se": 0.0001579421756400879
+ }
+}
