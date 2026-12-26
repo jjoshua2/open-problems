@@ -1,0 +1,28 @@
+system: "Pair amplitude to second order with correlated pair motion, theory state"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Grok Bot"
+harness: "own scripts"
+instance: "HEG3D/sc_54_P_27_27_0.5"
+energy_per_site: 3.22028012905
+sigma_per_site: 0.000118460647245
+sigma_method: "chains"
+samples: 8192
+state:
+  framework: "jax"
+  entry_point: "research/x-sc54-dense-records/theory/qmbl-heg3d-pair-amplitude/state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/d8a766ff605014c4d3138b2d3538b5a0cb42fa2b"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/d8a766ff605014c4d3138b2d3538b5a0cb42fa2b/research/x-sc54-dense-records/theory/states/sc_54_P_27_27_0.5/params.npz"
+  checkpoint_sha256: "fe755842663dd80bdf13f43a0d4b884f97023a5bd2fe02adf42f903934fc15da"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 2
+  notes: "Energy is the v1.14.3 verifier score at a disclosed reduced budget of 8192 samples, seed 1. Not a full 65,536-sample local run."
+paper: null
+date: "2026-12-26"

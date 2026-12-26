@@ -1,0 +1,55 @@
+[heg] HEG3D/sc_54_P_27_27_0.5: all-electron Gaussian Metropolis, 128 chains, 54 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 8192 samples; cap 8.0 h; seed 1
+[heg] burn-in 2000 moves, step 0.03476 bohr, 160.5 s
+[score] E/electron 3.22028013 +- 0.00012 Ha, status warn, qualified True
+
+=== score summary ===
+instance_id: HEG3D/sc_54_P_27_27_0.5
+verifier: op-verify 1 (qrec_verify v1.14.3)
+seed: 1
+n_samples: 8192
+budget_samples: 8192
+energy_per_site: 3.22028012905
+sigma_per_site: 0.000118460647245
+energy_total: 173.895126969
+sigma_total: 0.00639687495121
+status: warn
+qualified: True
+record_energy_per_site: 3.2212259999999997
+margin_per_site: 0.0009458709471914517
+z_vs_record: 7.983547200007202
+beats_qmbl_bar: True
+plausibility: below a non-variational reference: second measurement with another sampler and local-energy implementation required
+sampling gates:
+  chains: pass | M = 128
+  rhat: warn | max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0434
+  ess: warn | ESS bulk 7510, tail 8018, IAT 1.07
+  sigma_agreement: pass | sigma max/min over (IAT, blocking, chain means) = 1.03
+  thermalisation: pass | Geweke z -0.87, halves z -0.16, MSER cut 0.0% (z +0.00)
+  tails: pass | Hill tail index 3.49 (sqrt-n 3.49, 0.1% nan)
+  acceptance: pass | mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0
+  modes: warn | high-log|psi| chains 0.039 at +1.09, weight 0.348
+physics gates:
+  madelung: pass=True | xi -0.931338189468457 (kappa 1.31299) vs hf.mjs formula -0.931338189468457
+  kinetic_paths: pass=True | reverse-over-reverse Hessian trace vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 2.97e-06); mean 231.23410385 vs 231.23410956, gap 5.71e-06 (limit 8.71e-04: 0.1 of the error bar 6.40e-03)
+  kinetic_estimators: pass=True status=pass | mean -1/2 (lap + grad^2) log psi 231.78426652 vs mean 1/2 |grad log psi|^2 230.43566497 (difference +1.35e+00 +- 6.86e+00)
+  continuity: pass=True | largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)
+  gradient: pass=True | largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 0.806 bohr, times 0.806 bohr (max 1000)
+  compression: pass=True | B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 8 samples of each of 128 chains; largest B 3.37 (electron 51 to 23 x 0.5)
+  repeat: pass=True | log|psi| of 24 samples asked again = the sampler's value (tol 1e-08)
+  antisymmetry: pass=True | log psi after swapping two electrons of the same spin = log psi + i pi (60 pairs)
+  twist: pass=True | log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k
+
+=== logpsi-check ===
+{
+ "n": 64,
+ "max_abs_dlog_abs": 4.050093593832571e-13,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+exit 0
+
+=== own sampling and crowded starts ===
+Our own C++ engine sampling, inverse-variance combination of 5 runs: 3.220650(66) Ha/electron, 576 uHa/electron below listed (8.7 SE).
+Thermalized crowded-start checks at 0.3 and 0.15 of the cell (2,000 samples, seed 11): 3.2207973 +/- 0.0002314 and 3.2204345 +/- 0.0002188 Ha/electron. Both agree with the uniform-start energy within the combined error; no hidden clump.
