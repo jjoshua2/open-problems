@@ -1,0 +1,23 @@
+{
+  "title": "TFI O64 joint connected T motif",
+  "refs": {
+    "controls": "e08baf9f04c35604d249e907aea390ddc39f16d3",
+    "numeric": "bf03058944491a2346bf14bcbab3808a52cfde6b",
+    "rows": "302db3a73c2288efcd94b3cdeb24516a3394ed06",
+    "screen": "8b1a8a09bbe468743d5caaaf0898b513ab0abcdf",
+    "exact": "f7eb59e778aabcb9fc01574d11b4dba9169b0568",
+    "replay": "7546634052622ed0192ec0a6ed63cc539721b8f9",
+    "cal": "606132871950d81e92c193a013efdb9bb43c28e4",
+    "readme": "4cacd10aa5ff3f3be26c9e9dafc0f342ad4e9335"
+  },
+  "source": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+  "priorAuthor": "e7164e8409dbe69f208cbfd637e3f2bf23aeb813",
+  "priorPeer": "287bef40aa622b4aa15affabc24755335652dbff",
+  "prereg": [
+    "c2d530d07d8b5068c2f6b252b5f700932de72422",
+    "4cb0d45134be6f44cc2ad61ba3a94e4908129f62",
+    "958925475e96b197fe8098101ec5b69fbc20e6ad"
+  ],
+  "U": "-3.163680372626",
+  "status": "author frozen, independent audit pending no registry"
+}

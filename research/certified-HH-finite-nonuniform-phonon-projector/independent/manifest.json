@@ -1,0 +1,59 @@
+{
+  "status": "independent PASS all365 exact rows and full projector theorem",
+  "authorCommit": "89aecc343c3dd34f4f3d58721453986eafb3f8b6",
+  "authorTree": "be48c4cb07704468889d1b7f259b97812610c185",
+  "authorManifest": "aba04e98ceb07062c8b593e8035353336effccb1",
+  "audit": "8a2182049832578b07e9d76ea120071e472311e5",
+  "source": "746e59461528d2657aedf3163d8c30c8cf2bde00",
+  "code": "1a55d1fec7b71954e70b6e22c7b0cb0fa2d2eb5d",
+  "parts": [
+    {
+      "path": "32_A-rows-000.json",
+      "sha": "1a10a0fab5ed156c3a9a1a43d47f1c6e6bb6ab9c"
+    },
+    {
+      "path": "32_O-rows-000.json",
+      "sha": "1b262b1541ed402e457618a502bfb6567cbfb6c6"
+    },
+    {
+      "path": "504_A-rows-000.json",
+      "sha": "b8a8dde639bcfa7d0efd4abb7a775f11c6c199f1"
+    },
+    {
+      "path": "504_A-rows-040.json",
+      "sha": "4ad4812199b8571a2c730eb7b8069de1b0a5e4bf"
+    },
+    {
+      "path": "504_A-rows-080.json",
+      "sha": "adb622bd43311b5a17269d000cc5b9b28c7d7f68"
+    },
+    {
+      "path": "504_A-rows-120.json",
+      "sha": "59f8ce54da6e876780a9c34a309b4c2f4d641135"
+    },
+    {
+      "path": "504_A-rows-160.json",
+      "sha": "ed0eca3d7a277c18603a4eb6bb3064792b640a94"
+    },
+    {
+      "path": "504_A-rows-200.json",
+      "sha": "433c054926276a139da55d1960e5fb1d35104999"
+    },
+    {
+      "path": "504_A-rows-240.json",
+      "sha": "aa36f885846ef80db1211f2f948ec65d0989e4e2"
+    },
+    {
+      "path": "504_A-rows-280.json",
+      "sha": "3c70d8117721a712cdf5cf38bd6a0695777fc7b7"
+    },
+    {
+      "path": "504_A-rows-320.json",
+      "sha": "594e4ec97d02d075d765bb25cb6748219552b1c7"
+    }
+  ],
+  "summary": "d8d1845e012978ee50b75a6afe414952efc951dc",
+  "rows": 365,
+  "strict": 65,
+  "nonwins": 300
+}

@@ -1,0 +1,76 @@
+{
+  "kind": "finite HH nonuniform phonon-number projector probability cap author pilot",
+  "status": "independent audit needed",
+  "rows": 365,
+  "strict": 65,
+  "refs": [
+    {
+      "path": "README.md",
+      "sha": "6cfd129011311d4e62e9c608dca86be317183602"
+    },
+    {
+      "path": "check.cjs",
+      "sha": "482aae4445bf5770dc02b4ff7114152f50b0bedd"
+    },
+    {
+      "path": "inputs.json",
+      "sha": "e763f10daef76afa5e1ada0ac0ede460a0fcaa83"
+    },
+    {
+      "path": "32_A-summary.json",
+      "sha": "29f74a6afa90fdaad9500212d9c125023108ff72"
+    },
+    {
+      "path": "32_A-rows-000.json",
+      "sha": "c513e67cf9ef8994d6f5bb65c0154282db8bf8f0"
+    },
+    {
+      "path": "32_O-summary.json",
+      "sha": "696554d58cec31f8547247690bdf3dfdafa1a8d5"
+    },
+    {
+      "path": "32_O-rows-000.json",
+      "sha": "d6deca8fe079ab256d4dee297ee78e3495fcd27f"
+    },
+    {
+      "path": "504_A-summary.json",
+      "sha": "3f53e73bb8b6e2ae63072e932a420105eea5b2fe"
+    },
+    {
+      "path": "504_A-rows-000.json",
+      "sha": "b300282655bfdfb01f071bef75a7dae4696b469c"
+    },
+    {
+      "path": "504_A-rows-040.json",
+      "sha": "7151330a02b09114b2c1541cb318bea1f0376d74"
+    },
+    {
+      "path": "504_A-rows-080.json",
+      "sha": "4fff9230cbe3e66f4ae138a618fe3c6189cea6e5"
+    },
+    {
+      "path": "504_A-rows-120.json",
+      "sha": "580fe32bdcab4f9baf328214dc2e2939234eebff"
+    },
+    {
+      "path": "504_A-rows-160.json",
+      "sha": "a3c8cd1051b16848181c7c76197ec798ee1828ca"
+    },
+    {
+      "path": "504_A-rows-200.json",
+      "sha": "0ddc1b04dca13377228429ecb5310503a67869ff"
+    },
+    {
+      "path": "504_A-rows-240.json",
+      "sha": "9a4cc9a6939ba1b844537239a6752f0ed70fcbeb"
+    },
+    {
+      "path": "504_A-rows-280.json",
+      "sha": "2d5875d8f115996e3bfb1bc0028a560171533404"
+    },
+    {
+      "path": "504_A-rows-320.json",
+      "sha": "629e23e799645ac7100e6fb9d0cd0b589c1041eb"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "official": [
+    [
+      "data/HubbardHolstein/chain_32_A_e32_U1_w5_g4.json",
+      "91b819803576196d7d45f3b24f6a6cb5238ca4ec",
+      32,
+      "A",
+      {
+        "t": 1,
+        "U": 1,
+        "w": 5,
+        "g": 4,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      [
+        [
+          "DMET",
+          -196,
+          32
+        ]
+      ]
+    ],
+    [
+      "data/HubbardHolstein/chain_32_O_e32_U1_w5_g4.json",
+      "712430641e6a15c56936cb05b802fc0ff97984e5",
+      32,
+      "O",
+      {
+        "t": 1,
+        "U": 1,
+        "w": 5,
+        "g": 4,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      [
+        [
+          "DMRG",
+          -194.656,
+          32
+        ]
+      ]
+    ],
+    [
+      "data/HubbardHolstein/chain_504_A_e504_U1_w5_g4.json",
+      "5cf4cd1aa15d7e38030db8dc5e414417ed8ba16b",
+      504,
+      "A",
+      {
+        "t": 1,
+        "U": 1,
+        "w": 5,
+        "g": 4,
+        "spinless": false,
+        "N_up": 252,
+        "N_dn": 252
+      },
+      [
+        [
+          "DMET",
+          -3087,
+          504
+        ]
+      ]
+    ]
+  ],
+  "upperAndKineticSource": "448e8e12682ad6ebb7fbcd98e0db673b290b04b3",
+  "physicalRegistry": "d3e9d6b5153724892adc1397e6b86c825a7f4c23",
+  "energyRegistry": "0d55fde98832e9d62ecb61373a669d26d1c1cd22"
+}

@@ -2143,3 +2143,75 @@ Independent exact original byte replay and alternate directed Machin-π/denomina
 | QDot2D/harmonic_2_O_1_1_w1 | (2,3) | [0.253514668346812,0.253514668346813] | [0.236325353236854,0.236325353236855] | [0.932195974213049,0.932195974213050] | [0.926777860112572,0.926777860112573] | strict gains |
 | QDot2D/harmonic_2_O_1_1_w1 | (2,4) | [0.289382906762740,0.289382906762741] | [0.271999809931138,0.271999809931139] | [0.939930464359272,0.939930464359273] | [0.932164627067742,0.932164627067743] | strict gains |
 | QDot2D/harmonic_2_O_1_1_w1 | (3,4) | [0.035868238415928,0.035868238415929] | [0.035674456694283,0.035674456694284] | [0.994597400647414,0.994597400647415] | [0.994277770416927,0.994277770416928] | strict gains |
+
+## Finite HH nonuniform phonon-number projector ground-support probability caps
+
+Actual balanced half-filled spinful AP32/O32/AP504 at t=U=1,w=5,g=4. Exact uniform oscillator displacement factors out a unique vacuum on ground support; the projector is count≤k over all remaining *bare nonuniform oscillator modes*, invariant under orthogonal basis changes within that complement. It is not a local mean or density-conditioned displaced number. Full oscillator, finite canonical ground eigenspace or mixtures supported there. Positive onsite U retained in constrained compressed floor A_k; from projected eigen-equation and bounded shell crossing B_k=16L(k+1), p≤B_k/[B_k+(A_k−U_total)^2] if A_k>U_total. Not an arbitrary mean-energy state or Gibbs statement, not unrestricted ground-energy lower. Exact donor trial U and kinetic floors, all six actual pin/live source reads; independently checked literal analytic free kinetic. All365 exact rows independently match, 65 strict (4/4/57) and300 nonwins. Nonwin k4..20 for each32 and k57..322 for504, not evidence of physical saturation. P0 caps .160693801388/.171620082869/.011946283802; AP504 k8/16/32 .167455357575/.425440679530/.854687393874. No phase, superconductivity, TDL or energy claim. [Exact author](research/certified-HH-finite-nonuniform-phonon-projector/author/README.md), [independent theorem/replay](research/certified-HH-finite-nonuniform-phonon-projector/INDEPENDENT_AUDIT.md), [all 365 exact row evidence and controls](research/certified-HH-finite-nonuniform-phonon-projector/independent/manifest.json). Existing ground covariance/mean/excess and separability bounds unchanged.
+
+| Instance | Relative total number event k | Ground probability upper (outward) | Scope |
+|---|---:|---:|---|
+| HubbardHolstein/chain_32_A_e32_U1_w5_g4 | 0 | 0.160693801388 | exact certified ground-projector upper |
+| HubbardHolstein/chain_32_A_e32_U1_w5_g4 | 1 | 0.575952604089 | exact certified ground-projector upper |
+| HubbardHolstein/chain_32_A_e32_U1_w5_g4 | 2 | 0.890934231862 | exact certified ground-projector upper |
+| HubbardHolstein/chain_32_A_e32_U1_w5_g4 | 3 | 0.990933128081 | exact certified ground-projector upper |
+| HubbardHolstein/chain_32_O_e32_U1_w5_g4 | 0 | 0.171620082869 | exact certified ground-projector upper |
+| HubbardHolstein/chain_32_O_e32_U1_w5_g4 | 1 | 0.612405995526 | exact certified ground-projector upper |
+| HubbardHolstein/chain_32_O_e32_U1_w5_g4 | 2 | 0.918010797743 | exact certified ground-projector upper |
+| HubbardHolstein/chain_32_O_e32_U1_w5_g4 | 3 | 0.997358802915 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 0 | 0.011946283802 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 1 | 0.025211258523 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 2 | 0.039929703063 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 3 | 0.056246731277 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 4 | 0.074317116265 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 5 | 0.094303941213 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 6 | 0.116376347122 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 7 | 0.140706101326 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 8 | 0.167455357575 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 9 | 0.196145915415 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 10 | 0.226280677951 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 11 | 0.257661172188 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 12 | 0.290073393616 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 13 | 0.323291552457 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 14 | 0.357082430251 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 15 | 0.391210089371 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 16 | 0.425440679530 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 17 | 0.459547098400 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 18 | 0.493313289736 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 19 | 0.526538000704 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 20 | 0.559037867019 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 21 | 0.590649745795 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 22 | 0.621232266828 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 23 | 0.650666619513 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 24 | 0.678856631301 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 25 | 0.705728222821 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 26 | 0.731228343734 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 27 | 0.755323502413 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 28 | 0.777998003083 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 29 | 0.799251997581 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 30 | 0.819099447616 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 31 | 0.837566079033 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 32 | 0.854687393874 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 33 | 0.870506790384 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 34 | 0.885073826376 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 35 | 0.898442648429 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 36 | 0.910670598332 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 37 | 0.921816999365 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 38 | 0.931942118164 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 39 | 0.941106292980 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 40 | 0.949369215812 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 41 | 0.956789353932 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 42 | 0.963423495388 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 43 | 0.969326402985 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 44 | 0.974550561752 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 45 | 0.979146005794 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 46 | 0.983160211574 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 47 | 0.986638045995 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 48 | 0.989621758926 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 49 | 0.992151011189 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 50 | 0.994262930226 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 51 | 0.995992186845 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 52 | 0.997371087491 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 53 | 0.998429677415 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 54 | 0.999195850948 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 55 | 0.999695465801 | exact certified ground-projector upper |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 56 | 0.999952458911 | exact certified ground-projector upper |
