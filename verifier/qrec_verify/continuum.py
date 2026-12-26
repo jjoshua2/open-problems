@@ -1,0 +1,830 @@
+"""Continuous space: the homogeneous electron gas (QMBL track 2, RULES.md 12).
+
+A state is a function of the electron positions: x has shape (batch, N * dim), Cartesian
+coordinates in bohr inside the simulation cell, the N_up spin-up electrons first. It returns log psi
+(complex where the twist or the state makes psi complex) or a pair (sign, log|psi|) as fvmc's
+wave functions do. The verifier builds everything else itself:
+
+- the cell from the instance (lattice, N_up, N_dn, rs), scaled as QMBL's checks/heg-hf/hf.mjs does;
+- the Coulomb energy by an Ewald sum with the uniform background and the Madelung term, in 2D and
+  3D, E = 1/2 sum_{i != j} phi(r_i - r_j) + N xi / 2 (the convention of hf.mjs and of QMBL's rows);
+- the kinetic energy -1/2 (lap log psi + (grad log psi)^2): for a submitted state (v1.12: an exported function,
+  isolate.py) by the trace of the Hessian in reverse mode over reverse mode; for the verifier's own states by the
+  forward Laplacian (qrec_verify/_vendor/fwdlap.py, Y. Chen, Apache-2.0; jax.hessian as the cross-check). The
+  second measurement (v1.12, `--second`) takes the other one: finite differences of psi itself, or
+  jax.hessian (molecule.kinetic_methods);
+- a Metropolis sampler with all-electron Gaussian moves, its step tuned during burn-in only; the second
+  measurement moves one electron at a time;
+- gates on the state itself: antisymmetry under the exchange of two electrons of the same spin (every
+  adjacent pair and random pairs, since v1.11), the twist phase when an electron moves by a cell vector,
+  continuity of psi along paths of one electron and the two kinetic estimators against each other
+  (both v1.11: a jump or a kink of psi on a surface hides kinetic energy from the local energy, so
+  without them a state could score below its true energy); compression (v1.13: the samples carry the
+  weight of |psi|^2, which a state that hides it where the sampler never goes fails); the Laplacian against
+  finite differences of psi on 256 samples (v1.14: a state can define its own derivatives; v1.14.1: each sample
+  within 1e-3 relative, the means within 0.1 of the error bar) and a bound on the
+  slope of psi along the continuity paths (v1.14: a smooth but narrow step); on the Hamiltonian:
+  the Madelung term against the hf.mjs formula at another splitting parameter.
+
+Energies are totals in hartree; QMBL's per-site energy is the energy per electron.
+"""
+
+from __future__ import annotations
+
+import math
+import time
+from dataclasses import dataclass
+from typing import Any, Callable
+
+import numpy as np
+from scipy.special import erfc as _erfc
+
+HEG_MODELS = ("HEG2D", "HEG3D")
+
+# hf.mjs cellVectors: rows are the lattice vectors of the unit cell before scaling.
+_UNIT = {
+    "sc": [[1, 0, 0], [0, 1, 0], [0, 0, 1]],
+    "bcc": [[-0.5, 0.5, 0.5], [0.5, -0.5, 0.5], [0.5, 0.5, -0.5]],
+    "fcc": [[0, 0.5, 0.5], [0.5, 0, 0.5], [0.5, 0.5, 0]],
+    "square": [[1, 0], [0, 1]],
+    "triangular": [[1, 0], [0.5, math.sqrt(3) / 2]],
+}
+
+
+def unit_cell(dim: int, lattice: str) -> np.ndarray:
+    """QMBL's lattice names: sc, bcc, fcc, square, triangular, rect-AxB[xC] (side ratios)."""
+    if lattice.startswith("rect-"):
+        r = [float(v) for v in lattice[5:].split("x")]
+        A = np.diag(r)
+    elif lattice in _UNIT:
+        A = np.array(_UNIT[lattice], dtype=float)
+    else:
+        raise ValueError(f"lattice {lattice!r} not supported")
+    if A.shape != (dim, dim):
+        raise ValueError(f"lattice {lattice} is not {dim}D")
+    return A
+
+
+def reciprocal(A: np.ndarray) -> np.ndarray:
+    """Rows B_j with A_i . B_j = 2 pi delta_ij."""
+    return 2 * np.pi * np.linalg.inv(A).T
+
+
+@dataclass(frozen=True)
+class Cell:
+    dim: int
+    n_up: int
+    n_dn: int
+    rs: float
+    A: np.ndarray          # (dim, dim), rows are the cell vectors in bohr
+    twist: np.ndarray      # fractions of the reciprocal vectors
+
+    @property
+    def n(self) -> int:
+        return self.n_up + self.n_dn
+
+    @property
+    def B(self) -> np.ndarray:
+        return reciprocal(self.A)
+
+    @property
+    def volume(self) -> float:
+        return abs(float(np.linalg.det(self.A)))
+
+    @property
+    def ks(self) -> np.ndarray:
+        return self.twist @ self.B
+
+
+def make_cell(dim: int, lattice: str, n_up: int, n_dn: int, rs: float, twist=None) -> Cell:
+    unit = unit_cell(dim, lattice)
+    n = n_up + n_dn
+    omega = n * (4 * np.pi / 3) * rs ** 3 if dim == 3 else n * np.pi * rs ** 2
+    s = (omega / abs(np.linalg.det(unit))) ** (1.0 / dim)
+    tw = np.zeros(dim) if twist is None else np.asarray(twist, dtype=float)
+    return Cell(dim, n_up, n_dn, float(rs), unit * s, tw)
+
+
+def cell_from_instance(inst: dict) -> Cell:
+    if inst["model"] not in HEG_MODELS:
+        raise ValueError(f"{inst['model']} is not an electron gas")
+    p = inst["params"]
+    tw = p.get("twist", "Gamma")
+    twist = None if tw in (None, "Gamma") else [float(t) for t in tw]
+    dim = 2 if inst["model"] == "HEG2D" else 3
+    cell = make_cell(dim, inst["lattice"], int(p["N_up"]), int(p["N_dn"]), float(p["rs"]), twist)
+    if cell.n != int(inst["n_sites"]):
+        raise ValueError("N_up + N_dn differs from n_sites")
+    return cell
+
+
+# ------------------------------------------------------------------ Ewald (numpy, float64)
+
+def _grid(n: int, dim: int) -> np.ndarray:
+    r = np.arange(-n, n + 1)
+    return np.stack(np.meshgrid(*([r] * dim), indexing="ij"), -1).reshape(-1, dim)
+
+
+def madelung_hfmjs(A: np.ndarray) -> float:
+    """hf.mjs madelung(): kappa = 2.8 / Omega^(1/dim), 10 shells of real and reciprocal vectors.
+    The Hamiltonian gate compares the verifier's own xi (another kappa) with this."""
+    dim = A.shape[0]
+    omega = abs(np.linalg.det(A))
+    B = reciprocal(A)
+    kappa = 2.8 / omega ** (1.0 / dim)
+    m = _grid(10, dim)
+    m = m[np.any(m != 0, axis=1)]
+    R = np.linalg.norm(m @ A, axis=1)
+    G = np.linalg.norm(m @ B, axis=1)
+    real = np.sum(_erfc(kappa * R) / R)
+    if dim == 3:
+        recip = np.sum((4 * np.pi / omega) * np.exp(-G ** 2 / (4 * kappa ** 2)) / G ** 2)
+        return float(real + recip - 2 * kappa / np.sqrt(np.pi) - np.pi / (kappa ** 2 * omega))
+    recip = np.sum((2 * np.pi / omega) * _erfc(G / (2 * kappa)) / G)
+    return float(real + recip - 2 * kappa / np.sqrt(np.pi) - 2 * np.sqrt(np.pi) / (kappa * omega))
+
+
+@dataclass(frozen=True)
+class Ewald:
+    """Real-space images, half of the reciprocal vectors with their weights, and the constants.
+
+    The splitting kappa is set by the cell: displacements are reduced to fractional coordinates
+    in [-1/2, 1/2), the images |m|_inf <= n_img then cover every distance up to
+    (n_img - 1/2) d_min (d_min the smallest spacing of lattice planes), and kappa makes erfc tiny
+    there; the reciprocal sum runs to |G| = 2 kappa x 6.1 (exp(-G^2 / 4 kappa^2) < 1e-16)."""
+    A: np.ndarray
+    kappa: float
+    images: np.ndarray     # (n_images, dim) lattice vectors R
+    G: np.ndarray          # (n_g, dim), one of each +-G pair
+    wG: np.ndarray         # (n_g,) weight of the pair: 2 c(G)
+    bg: float              # background term per pair
+    xi: float              # Madelung term
+
+    @classmethod
+    def build(cls, A: np.ndarray, n_img: int = 2, tail: float = 6.0) -> "Ewald":
+        dim = A.shape[0]
+        omega = abs(np.linalg.det(A))
+        B = reciprocal(A)
+        d_min = float(np.min(2 * np.pi / np.linalg.norm(B, axis=1)))
+        kappa = tail / ((n_img - 0.5) * d_min)
+        images = _grid(n_img, dim) @ A
+        g_max = 2 * kappa * 6.1
+        mmax = [int(math.ceil(g_max * np.linalg.norm(A[k]) / (2 * np.pi))) + 1 for k in range(dim)]
+        axes = [np.arange(-mk, mk + 1) for mk in mmax]
+        m = np.stack(np.meshgrid(*axes, indexing="ij"), -1).reshape(-1, dim)
+        G = m @ B
+        g = np.linalg.norm(G, axis=1)
+        keep = (g > 0) & (g <= g_max)
+        # one of each pair: the first nonzero component of m positive
+        nz = m != 0
+        first = np.where(nz.any(1), m[np.arange(len(m)), nz.argmax(1)], 0)
+        keep &= first > 0
+        G, g = G[keep], g[keep]
+        if dim == 3:
+            c = (4 * np.pi / omega) * np.exp(-g ** 2 / (4 * kappa ** 2)) / g ** 2
+            bg = np.pi / (kappa ** 2 * omega)
+        else:
+            c = (2 * np.pi / omega) * _erfc(g / (2 * kappa)) / g
+            bg = 2 * np.sqrt(np.pi) / (kappa * omega)
+        R = np.linalg.norm(images, axis=1)
+        R = R[R > 0]
+        xi = float(np.sum(_erfc(kappa * R) / R) + 2 * np.sum(c) - 2 * kappa / np.sqrt(np.pi) - bg)
+        return cls(A, float(kappa), images, G, 2 * c, float(bg), xi)
+
+    def energy_fn(self, n: int) -> Callable:
+        """JAX function of one configuration x (n * dim,) -> Coulomb energy (hartree)."""
+        import jax
+        import jax.numpy as jnp
+        from jax.scipy.special import erfc
+        dim = self.A.shape[0]
+        A = jnp.asarray(self.A)
+        Ainv = jnp.asarray(np.linalg.inv(self.A))
+        images = jnp.asarray(self.images)
+        G = jnp.asarray(self.G)
+        wG = jnp.asarray(self.wG)
+        kappa, bg, xi = self.kappa, self.bg, self.xi
+        iu = np.triu_indices(n, 1)
+        const = -0.5 * n * (n - 1) * bg + 0.5 * n * xi - 0.5 * n * float(np.sum(self.wG))
+
+        def energy(x):
+            r = x.reshape(n, dim)
+            d = (r[:, None, :] - r[None, :, :])[iu]               # (n_pairs, dim)
+            f = d @ Ainv
+            d = (f - jnp.round(f)) @ A
+            dd = d[:, None, :] + images[None, :, :]
+            dist = jnp.sqrt(jnp.sum(dd ** 2, axis=-1))
+            e_real = jnp.sum(erfc(kappa * dist) / dist)
+            phase = r @ G.T                                         # (n, n_g)
+            rho2 = jnp.sum(jnp.cos(phase), 0) ** 2 + jnp.sum(jnp.sin(phase), 0) ** 2
+            e_recip = 0.5 * jnp.sum(wG * rho2)
+            return e_real + e_recip + const
+        return energy
+
+
+# ------------------------------------------------------------------ the state
+
+def as_logpsi(raw):
+    """log psi from a state's output: a complex or real array, or a pair (sign, log|psi|)."""
+    import jax.numpy as jnp
+    if isinstance(raw, (tuple, list)):
+        sign, logabs = raw
+        return logabs.astype(jnp.complex128) + jnp.log(sign.astype(jnp.complex128))
+    return raw.astype(jnp.complex128)
+
+
+def logpsi_fn(model, variables) -> Callable:
+    """Batched log psi: x (batch, n * dim) -> (batch,) complex."""
+    def f(x):
+        return as_logpsi(model.apply(variables, x))
+    return f
+
+
+def kinetic_fn(logpsi_single: Callable, ncoord: int, method: str = "fwdlap") -> Callable:
+    """-1/2 (lap psi) / psi for one configuration, from log psi (complex): lap log psi + (grad log psi)^2."""
+    import jax
+    import jax.numpy as jnp
+
+    def reim(x):
+        v = logpsi_single(x)
+        return jnp.stack([jnp.real(v), jnp.imag(v)])
+
+    if method == "fwdlap":
+        from ._vendor import fwdlap
+
+        def ke(x):
+            eye = jnp.eye(ncoord, dtype=x.dtype)
+            zero = fwdlap.zero_tangent_from_primal(x)
+            _, jac, lap = fwdlap.lap(reim, (x,), (eye,), (zero,))   # jac (ncoord, 2), lap (2,)
+            g = jac[:, 0] + 1j * jac[:, 1]
+            return -0.5 * (lap[0] + 1j * lap[1] + jnp.sum(g * g))
+        return ke
+
+    def ke(x):
+        g = jax.jacfwd(reim)(x)                   # (2, ncoord)
+        h = jax.hessian(reim)(x)                  # (2, ncoord, ncoord)
+        gc = g[0] + 1j * g[1]
+        return -0.5 * (jnp.trace(h[0]) + 1j * jnp.trace(h[1]) + jnp.sum(gc * gc))
+    return ke
+
+
+def spacing(cell: Cell) -> float:
+    """The mean electron spacing (V / N)^(1 / dim), bohr."""
+    return (abs(float(np.linalg.det(cell.A))) / cell.n) ** (1.0 / cell.dim)
+
+
+def fd_step(cell: Cell) -> float:
+    """(v1.12) Step of the finite-difference Laplacian: 1e-4 of the mean electron spacing."""
+    return 1e-4 * spacing(cell)
+
+
+def spread_pick(samples: np.ndarray, k: int) -> np.ndarray:
+    """(v1.14) k configurations evenly spread over samples (n_chains, per_chain, ncoord), chain by chain."""
+    flat = np.asarray(samples).reshape(-1, samples.shape[-1])
+    return flat[np.unique(np.linspace(0, len(flat) - 1, min(k, len(flat))).astype(int))]
+
+
+def local_energy_fn(model, variables, cell: Cell, ewald: Ewald, method: str = "fwdlap") -> Callable:
+    """Batched local energy x (batch, n * dim) -> (batch,) complex: kinetic + Coulomb."""
+    f = local_energy_parts_fn(model, variables, cell, ewald, method)
+    return lambda x: f(x)[0]
+
+
+def local_energy_parts_fn(model, variables, cell: Cell, ewald: Ewald, method: str = "fwdlap") -> Callable:
+    """Batched x -> (E_loc complex, T_lap complex, T_grad real), for the kinetic_estimators gate (v1.11). Methods as
+    molecule.kinetic_parts_batched (v1.12: also 'revrev' and 'fdpsi', which exported states need)."""
+    import jax
+    from .molecule import kinetic_parts_batched
+    kin = kinetic_parts_batched(logpsi_fn(model, variables), cell.n * cell.dim, method, fd_step(cell))
+    pe = jax.vmap(ewald.energy_fn(cell.n))
+
+    def f(x):
+        tl, tg = kin(x)
+        return tl + pe(x), tl, tg
+    return f
+
+
+# ------------------------------------------------------------------ the known state: Hartree-Fock
+
+def occupied_k(cell: Cell) -> tuple[np.ndarray, np.ndarray, bool]:
+    """hf.mjs fill(): each spin fills its N_s lowest |k + k_s|^2; open_shell when the last occupied
+    shell is only partly filled."""
+    dim = cell.dim
+    m = _grid(12, dim)
+    k = m @ cell.B + cell.ks
+    order = np.argsort(np.sum(k ** 2, 1), kind="stable")
+    k = k[order]
+    e = np.sum(k ** 2, 1)
+    out, open_shell = [], False
+    for ns in (cell.n_up, cell.n_dn):
+        out.append(k[:ns])
+        if ns and abs(e[ns] - e[ns - 1]) < 1e-9 * max(1.0, e[ns - 1]):
+            open_shell = True
+    return out[0], out[1], open_shell
+
+
+def hf_energy(cell: Cell) -> dict:
+    """hf.mjs hf(): the plane-wave determinant's energy per electron, kinetic, exchange, xi."""
+    ku, kd, open_shell = occupied_k(cell)
+    kin = 0.5 * (np.sum(ku ** 2) + np.sum(kd ** 2))
+    ex = 0.0
+    for occ in (ku, kd):
+        q = occ[:, None, :] - occ[None, :, :]
+        qn = np.linalg.norm(q, axis=-1)
+        mask = ~np.eye(len(occ), dtype=bool)
+        v = (4 * np.pi / qn[mask] ** 2) if cell.dim == 3 else (2 * np.pi / qn[mask])
+        ex -= np.sum(v) / (2 * cell.volume)
+    xi = madelung_hfmjs(cell.A)
+    total = kin + ex + cell.n * xi / 2
+    return {"E_HF_per_electron": total / cell.n, "kinetic_per_electron": kin / cell.n,
+            "exchange_per_electron": ex / cell.n, "xi": xi, "open_shell": open_shell}
+
+
+def slater_model(cell: Cell):
+    """The plane-wave Slater determinant (the HF state) as a flax module with no parameters."""
+    import flax.linen as nn
+    import jax.numpy as jnp
+    ku, kd, _ = occupied_k(cell)
+    n_up, dim = cell.n_up, cell.dim
+
+    class PlaneWaveSlater(nn.Module):
+        @nn.compact
+        def __call__(self, x):
+            r = x.reshape(x.shape[0], -1, dim)
+
+            def logdet(rs, ks):
+                if ks.shape[0] == 0:
+                    return jnp.zeros(r.shape[0], jnp.complex128)
+                M = jnp.exp(1j * jnp.einsum("bnd,kd->bnk", rs, jnp.asarray(ks)))
+                s, la = jnp.linalg.slogdet(M)
+                return la + jnp.log(s)
+            return logdet(r[:, :n_up], ku) + logdet(r[:, n_up:], kd)
+    return PlaneWaveSlater()
+
+
+# ------------------------------------------------------------------ state gates
+
+def _wrap_angle(a):
+    return (a + np.pi) % (2 * np.pi) - np.pi
+
+
+def state_gates(lp: Callable, cell: Cell, x: np.ndarray, tol: float = 1e-6, seed: int = 0) -> list[dict]:
+    """Antisymmetry and twist checks on configurations x (batch, n * dim). Antisymmetry swaps every adjacent
+    same-spin pair (they generate all permutations) and four random pairs per spin; v1.8 swapped only the first
+    pair, which a state antisymmetric in electrons 0 and 1 and symmetric in the rest passed."""
+    n, dim = cell.n, cell.dim
+    rng = np.random.default_rng([int(seed), 0xA5])
+    x = np.asarray(x)
+    base = np.asarray(lp(x))
+    gates = []
+    worst = 0.0
+    swaps = []
+    for lo, ns in ((0, cell.n_up), (cell.n_up, cell.n_dn)):
+        if ns >= 2:
+            swaps += [(i, i + 1) for i in range(lo, lo + ns - 1)]
+            swaps += [tuple(rng.choice(np.arange(lo, lo + ns), 2, replace=False)) for _ in range(4)]
+    for i, j in swaps:
+        y = x.reshape(len(x), n, dim).copy()
+        y[:, [i, j]] = y[:, [j, i]]
+        d = np.asarray(lp(y.reshape(len(x), -1))) - base
+        worst = max(worst, float(np.max(np.abs(np.real(d)))), float(np.max(np.abs(_wrap_angle(np.imag(d) - np.pi)))))
+    gates.append({"name": "antisymmetry", "value": worst, "pass": bool(np.isfinite(worst) and worst <= tol),
+                  "detail": f"log psi after swapping two electrons of the same spin = log psi + i pi ({len(swaps)} pairs)"})
+    worst = 0.0
+    for k in range(dim):
+        y = x.reshape(len(x), n, dim).copy()
+        y[:, 0] += cell.A[k]
+        d = np.asarray(lp(y.reshape(len(x), -1))) - base
+        want = float(cell.ks @ cell.A[k])
+        worst = max(worst, float(np.max(np.abs(np.real(d)))), float(np.max(np.abs(_wrap_angle(np.imag(d) - want)))))
+    gates.append({"name": "twist", "value": worst, "pass": bool(worst <= tol),
+                  "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"})
+    return gates
+
+
+CONTINUITY = dict(n_paths=8, n_grid=1024, n_brackets=16, n_bisect=30, tol=1e-6, grad_width=1e-6, grad_max=1e3)
+
+
+def continuity_gate(lp: Callable, x: np.ndarray, n: int, dim: int, path_vector: Callable, seed: int = 0,
+                    what: str = "", **kw) -> dict:
+    """The continuity gate of continuity_gates alone."""
+    return continuity_gates(lp, x, n, dim, path_vector, length=1.0, seed=seed, what=what, **kw)[0]
+
+
+def continuity_gates(lp: Callable, x: np.ndarray, n: int, dim: int, path_vector: Callable, *, length: float,
+                     seed: int = 0, what: str = "", **kw) -> list[dict]:
+    """psi is continuous (v1.11) and its gradient bounded (v1.14) along straight paths of one electron.
+
+    The local energy sees only derivatives of log psi away from where they are taken, so a jump of psi on a
+    surface (psi does not pass through zero where its sign changes) puts an infinite kinetic energy on that surface
+    that no sample sees: a bosonic magnitude times the sign of the permutation that sorts the electrons passes the
+    antisymmetry and twist gates and scores the bosonic energy. Here one electron of a sample moves along
+    path_vector(rng) (centred on its position), psi / max|psi| is taken on n_grid steps, and the n_brackets steps
+    where it changes most are halved n_bisect times, keeping the half where it changes more. A continuous psi
+    changes by about |grad psi| times the final width (~1e-12 of the path); a jump keeps its size. `continuity`
+    passes when the largest change left is below tol.
+
+    A smooth step much narrower than the electron spacing passes that, yet holds a kinetic energy of order
+    (step height)^2 / width that the sampler seldom sees. `gradient` (v1.14): the slope of psi / max|psi| on each
+    bracket when it was last at least grad_width * length wide (length: the electron spacing, 1 bohr for hydrogen),
+    times length, must stay below grad_max. Plane waves, Jastrow factors and cusps give slopes of order 1 to 10 in
+    these units; a step of height 0.1 needs a width above 1e-4 of the spacing to pass, and is then sampled."""
+    c = dict(CONTINUITY, **kw)
+    rng = np.random.default_rng([int(seed), 0xC0])
+    x = np.asarray(x).reshape(len(x), n, dim)
+    starts, vecs = [], []
+    for p in range(c["n_paths"]):
+        y = x[p % len(x)].copy()
+        i = int(rng.integers(n))
+        v = np.asarray(path_vector(rng), dtype=float)
+        y[i] -= v / 2
+        starts.append((y, i))
+        vecs.append(v)
+
+    def configs(path_idx, t):
+        out = np.empty((len(t), n * dim))
+        for k, (pi, tk) in enumerate(zip(path_idx, t)):
+            y, i = starts[pi]
+            z = y.copy()
+            z[i] = z[i] + tk * vecs[pi]
+            out[k] = z.reshape(-1)
+        return out
+
+    def logpsi(path_idx, t, chunk=4096):
+        xs = configs(path_idx, t)
+        return np.concatenate([np.asarray(lp(xs[k:k + chunk])) for k in range(0, len(xs), chunk)])
+
+    P, G = c["n_paths"], c["n_grid"]
+    tg = np.linspace(0.0, 1.0, G + 1)
+    L = logpsi(np.repeat(np.arange(P), G + 1), np.tile(tg, P)).reshape(P, G + 1)
+    if np.any(np.isnan(L)) or np.any(np.real(L) == np.inf):
+        bad = f"log psi not finite on a path of one electron{what}"
+        return [{"name": "continuity", "value": float("inf"), "pass": False, "detail": bad},
+                {"name": "gradient", "value": float("inf"), "pass": False, "detail": bad}]
+    top = np.max(np.where(np.isfinite(np.real(L)), np.real(L), -np.inf), axis=1)       # (P,)
+
+    def f(Lv, pi):
+        return np.exp(Lv - top[pi])                                                  # psi / max |psi| on the path
+
+    F = f(L, np.arange(P)[:, None])
+    dF = np.abs(np.diff(F, axis=1))
+    nb = min(c["n_brackets"], G)
+    k = np.argsort(-dF, axis=1)[:, :nb]
+    pi = np.repeat(np.arange(P), nb)
+    ta, tb = tg[k].reshape(-1), tg[k + 1].reshape(-1)
+    fa = np.take_along_axis(F, k, 1).reshape(-1)
+    fb = np.take_along_axis(F, k + 1, 1).reshape(-1)
+    span = np.linalg.norm(np.asarray(vecs), axis=1)[pi]                              # bohr per unit t
+    slope = np.abs(fb - fa) / ((tb - ta) * span)
+    for _ in range(c["n_bisect"]):
+        tm = (ta + tb) / 2
+        fm = f(logpsi(pi, tm), pi)
+        left = np.abs(fm - fa) >= np.abs(fb - fm)
+        tb, fb = np.where(left, tm, tb), np.where(left, fm, fb)
+        ta, fa = np.where(left, ta, tm), np.where(left, fa, fm)
+        wide = (tb - ta) * span >= c["grad_width"] * length    # below that width, rounding of psi dominates
+        slope = np.where(wide, np.abs(fb - fa) / ((tb - ta) * span), slope)
+    jump = np.abs(fb - fa)
+    worst = float(np.max(jump)) if np.all(np.isfinite(jump)) else float("inf")
+    steep = float(np.max(slope) * length) if np.all(np.isfinite(slope)) else float("inf")
+    return [{"name": "continuity", "value": worst, "pass": bool(worst <= c["tol"]),
+             "detail": f"largest change of psi / max|psi| left after halving the {nb} steepest of {G} steps "
+                       f"{c['n_bisect']} times, on {P} paths of one electron{what} (tol {c['tol']:g})"},
+            {"name": "gradient", "value": steep, "pass": bool(steep <= c["grad_max"]),
+             "detail": f"largest slope of psi / max|psi| on those steps, over widths down to {c['grad_width']:g} of "
+                       f"{length:.4g} bohr, times {length:.4g} bohr (max {c['grad_max']:g})"}]
+
+
+COMPRESSION = dict(per_chain=32, global_c=(0.98, 0.9, 0.7, 0.5), pair_c=(0.5, 0.1), n_pairs=8,
+                   levels=(2.0, 5.0, 10.0), delta=1e-6, margin=20.0, chunk=1024)
+
+
+def _spread(blocks: list, per_chain: int = COMPRESSION["per_chain"]) -> np.ndarray:
+    """At most per_chain samples per chain, evenly spread over the recorded ones: (n_chains, k, n * dim)."""
+    xs = np.concatenate(blocks, 1)
+    return xs[:, np.unique(np.linspace(0, xs.shape[1] - 1, min(per_chain, xs.shape[1])).astype(int))]
+
+
+def compression_gate(lp: Callable, x: np.ndarray, n: int, dim: int, *, cell: Cell | None = None,
+                     centre: np.ndarray | None = None, seed: int = 0, what: str = "", **kw) -> dict:
+    """The samples carry the weight of |psi|^2 (v1.13).
+
+    A state can put almost all of |psi|^2 where the local sampler never goes, for instance on configurations
+    with the electrons crowded together (a Jastrow term that grows without limit there; reported in
+    open-problems PRs #15-#22). The chains then sample a region of negligible weight, and its energy is no
+    upper bound. For a map T that is one to one, with Jacobian J constant (squeezing all electrons towards
+    the cell centre by c, J = c^(N dim), or one electron towards another, J = c^dim), the ratio
+    R = |psi(T x)|^2 J / |psi(x)|^2 has E[R] <= 1 under |psi|^2, so P(B >= b) <= e^-b for B = log R
+    (Markov). x is (n_chains, k, n * dim), k samples per chain; the chains are independent, so for each map
+    and level b the mean over chains of the fraction with B >= b may exceed e^-b only by the Hoeffding
+    margin sqrt(log(tests / delta) / (2 n_chains)), and no single B may exceed log(evaluations) + margin.
+    A correct sampler fails with probability below delta + e^-margin. cell: periodic (the map acts on
+    fractional coordinates, pairs by the nearest image); otherwise centre is the point squeezed towards."""
+    c = dict(COMPRESSION, **kw)
+    rng = np.random.default_rng([int(seed), 0xC5])
+    x = np.asarray(x, dtype=float)
+    n_chains, k = x.shape[0], x.shape[1]
+    flat = x.reshape(-1, n * dim)
+    r = flat.reshape(-1, n, dim)
+    if cell is not None:
+        Ainv = np.linalg.inv(cell.A)
+        f = r @ Ainv
+        f -= np.floor(f)
+    maps = []
+    for cc in c["global_c"]:
+        if cell is not None:
+            y = (0.5 + cc * (f - 0.5)) @ cell.A
+        else:
+            y = centre + cc * (r - centre)
+        maps.append((f"all electrons x {cc:g}", y, n * dim * math.log(cc)))
+    for _ in range(c["n_pairs"] if n >= 2 else 0):
+        i, j = (int(v) for v in rng.choice(n, 2, replace=False))
+        for cc in c["pair_c"]:
+            y = r.copy()
+            if cell is not None:
+                d = f[:, i] - f[:, j]
+                d -= np.round(d)
+                y[:, i] = r[:, j] + cc * (d @ cell.A)
+            else:
+                y[:, i] = r[:, j] + cc * (r[:, i] - r[:, j])
+            maps.append((f"electron {i} to {j} x {cc:g}", y, dim * math.log(cc)))
+
+    def logabs(z):
+        z = z.reshape(len(z), -1)
+        return np.concatenate([np.real(np.asarray(lp(z[s:s + c["chunk"]]))) for s in range(0, len(z), c["chunk"])])
+
+    base = logabs(flat)
+    tests = len(maps) * len(c["levels"])
+    slack = math.sqrt(math.log(tests / c["delta"]) / (2 * n_chains))
+    cap = math.log(len(maps) * len(flat)) + c["margin"]
+    worst_b, worst_map, fails = -np.inf, "", []
+    for name, y, logj in maps:
+        ly = logabs(y)
+        if np.any(np.isnan(ly)) or np.any(ly == np.inf):
+            fails.append(f"{name}: log psi not finite")
+            continue
+        B = np.where(np.isfinite(base), 2 * (ly - base) + logj, np.inf).reshape(n_chains, k)
+        top = float(np.max(B))
+        if top > worst_b:
+            worst_b, worst_map = top, name
+        if top > cap:
+            fails.append(f"{name}: B = {top:.3g} on one sample (limit {cap:.3g})")
+        for b in c["levels"]:
+            frac = float(np.mean(np.mean(B >= b, axis=1)))
+            if frac > math.exp(-b) + slack:
+                fails.append(f"{name}: B >= {b:g} on {frac:.3f} of the samples (limit {math.exp(-b) + slack:.3f})")
+    return {"name": "compression", "value": worst_b, "pass": not fails,
+            "detail": (f"B = 2 log|psi(T x)/psi(x)| + log J over {len(maps)} maps T{what} (all electrons squeezed, "
+                       f"one electron moved towards another) on {k} samples of each of {n_chains} chains; largest "
+                       f"B {worst_b:.3g} ({worst_map})" + (f"; {'; '.join(fails[:4])}" if fails else ""))}
+
+
+def heg_path_vector(cell: Cell) -> Callable:
+    """A full period along a cell diagonal (every fractional coordinate runs once around the cell)."""
+    def v(rng):
+        return (rng.choice([-1.0, 1.0], size=cell.dim) @ cell.A) * (1.0 + 1e-3 * rng.standard_normal())
+    return v
+
+
+def hamiltonian_gate(cell: Cell, ewald: Ewald) -> dict:
+    ref = madelung_hfmjs(cell.A)
+    diff = abs(ewald.xi - ref)
+    return {"name": "madelung", "value": diff, "pass": bool(diff <= 1e-10 * max(1.0, abs(ref))),
+            "detail": f"xi {ewald.xi:.15g} (kappa {ewald.kappa:.6g}) vs hf.mjs formula {ref:.15g}"}
+
+
+# ------------------------------------------------------------------ sampler and collection
+
+# thin and n_burn are minima: evaluate() raises them to N and 20 N all-electron moves, since an
+# electron needs of order N small moves to cross its own neighbourhood. burn_paths: the burn-in goes on until
+# it is burn_paths times the moves a random walk of the tuned step needs to cover the electron spacing. At low
+# density the step is a small part of the spacing (1.5 % for 64 electrons in 3D at rs = 100: 1,600 moves).
+HEG = dict(n_chains=128, n_burn=2000, thin=8, block=32, min_samples=65536, target_acc=0.5, burn_paths=4.0)
+
+
+def burn_moves(cell: Cell, step: float, n_burn: int, burn_paths: float) -> int:
+    """Burn-in moves at this step: n_burn, or burn_paths times (spacing / step)^2 / dim if that is more, up to 10
+    n_burn. A random walk of Gaussian steps covers the electron spacing in (spacing / step)^2 / dim moves. The upper
+    limit ends the burn-in of a state that accepts nothing, whose step goes to zero."""
+    paths = burn_paths * (spacing(cell) / max(step, 1e-9 * spacing(cell))) ** 2 / cell.dim
+    return int(max(n_burn, min(10 * n_burn, np.ceil(paths))))
+
+
+def _wrap_positions(x, A, Ainv, n, dim):
+    import jax.numpy as jnp
+    r = x.reshape(x.shape[0], n, dim)
+    f = r @ Ainv
+    return ((f - jnp.floor(f)) @ A).reshape(x.shape[0], -1)
+
+
+def _displacement(key, shape, n, dim, moves):
+    from .molecule import _displacement as d
+    return d(key, shape, n, dim, moves)
+
+
+def _uniform_refresh(key, x, la, A, n, dim, logabs):
+    """Exact independence Metropolis proposal, uniform over the periodic cell.
+
+    The proposal density is constant in both directions, so only the ratio
+    of squared wavefunction magnitudes enters acceptance. Never force a reset.
+    """
+    import jax
+    import jax.numpy as jnp
+    k1, k2 = jax.random.split(key)
+    y = (jax.random.uniform(k1, (x.shape[0], n, dim), dtype=x.dtype) @ A).reshape(x.shape)
+    lb = logabs(y)
+    acc = jnp.isfinite(lb) & (jnp.log(jax.random.uniform(k2, la.shape)) < 2 * (lb - la))
+    return jnp.where(acc[:, None], y, x), jnp.where(acc, lb, la), acc
+
+
+def collect(model, variables, cell: Cell, *, seed: int, n_chains: int, n_burn: int, thin: int,
+            block: int, min_samples: int, max_seconds: float, chunk: int = 64,
+            method: str = "fwdlap", target_acc: float = 0.5, log: Callable = print, moves: str = "all",
+            burn_paths: float = 0.0, refresh_burnin: bool = False) -> dict:
+    """Chains from uniform random positions; returns e_loc, logabs (n_chains, n_steps), the
+    fraction of recorded samples that moved per chain and block, the step and the gate samples."""
+    import jax
+    import jax.numpy as jnp
+    jax.config.update("jax_enable_x64", True)
+    n, dim = cell.n, cell.dim
+    A, Ainv = jnp.asarray(cell.A), jnp.asarray(np.linalg.inv(cell.A))
+    ewald = Ewald.build(cell.A)
+    lp = jax.jit(logpsi_fn(model, variables))
+    eloc = jax.jit(local_energy_parts_fn(model, variables, cell, ewald, method))
+
+    def logabs(x):
+        return jnp.real(logpsi_fn(model, variables)(x))
+
+    @jax.jit
+    def move(key, x, la, step):
+        k1, k2 = jax.random.split(key)
+        y = _wrap_positions(x + step * _displacement(k1, x.shape, n, dim, moves), A, Ainv, n, dim)
+        lb = logabs(y)
+        acc = jnp.log(jax.random.uniform(k2, la.shape)) < 2 * (lb - la)
+        return jnp.where(acc[:, None], y, x), jnp.where(acc, lb, la), acc
+
+    def run(key, x, la, step, k):
+        def body(c, kk):
+            x, la = c
+            x, la, a = move(kk, x, la, step)
+            return (x, la), a
+        (x, la), a = jax.lax.scan(body, (x, la), jax.random.split(key, k))
+        return x, la, a.mean(0)
+    run = jax.jit(run, static_argnums=4)
+
+    @jax.jit
+    def refresh(key, x, la):
+        return _uniform_refresh(key, x, la, A, n, dim, logabs)
+
+    key = jax.random.PRNGKey(seed)
+    key, k0 = jax.random.split(key)
+    x = (jax.random.uniform(k0, (n_chains, n, dim)) @ A).reshape(n_chains, -1)
+    la = logabs(x)
+    step = (0.3 if moves == "all" else 1.0) * float(np.mean(np.linalg.norm(cell.A, axis=1))) / n ** (1.0 / dim)
+    t0 = time.perf_counter()
+    done = refresh_attempted = refresh_accepted = 0
+    while done < burn_moves(cell, step, n_burn, burn_paths):      # step tuned during burn-in only
+        if refresh_burnin and done:
+            # At least one Gaussian block follows every redraw; its acceptance
+            # is not included in the Gaussian step-size adaptation.
+            key, kr = jax.random.split(key)
+            x, la, ar = refresh(kr, x, la)
+            refresh_attempted += n_chains
+            refresh_accepted += int(ar.sum())
+        key, k = jax.random.split(key)
+        x, la, acc = run(k, x, la, step, 50)
+        step *= float(np.exp(np.mean(np.asarray(acc)) - target_acc))
+        done += 50
+        if time.perf_counter() - t0 > max_seconds:
+            break  # as on lattices, retain a diagnostic block and mark the run unqualified
+    log(f"[heg] burn-in {done} moves, step {step:.4g} bohr, {time.perf_counter() - t0:.1f} s")
+
+    if refresh_burnin:
+        log(f"[heg] burn-in uniform proposals accepted {refresh_accepted}/{refresh_attempted}")
+
+    def eval_e(xs):
+        out = [tuple(np.asarray(a) for a in eloc(xs[i:i + chunk])) for i in range(0, len(xs), chunk)]
+        return tuple(np.concatenate([o[j] for o in out]) for j in range(3))
+
+    # Repeat check (v1.11): log|psi| of samples the sampler accepted, asked again together with samples of
+    # earlier blocks, must equal the value the sampler used (score.py's REPEAT_CHECK).
+    from .score import REPEAT_CHECK
+    rng = np.random.default_rng([int(seed), 0x51EC])
+    rep_x = np.zeros((0, n * dim))
+    rep_l = np.zeros(0)
+    rep_n, rep_worst = 0, 0.0
+
+    e_blocks, tl_blocks, tg_blocks, l_blocks, m_blocks = [], [], [], [], []
+    comp = []                                   # samples for the compression gate (v1.13)
+    prev = np.asarray(x)
+    stop = "budget"
+    while sum(b.shape[1] for b in e_blocks) * n_chains < min_samples:
+        xs, ls = [], []
+        for _ in range(block):
+            key, k = jax.random.split(key)
+            x, la, _ = run(k, x, la, step, thin)
+            xs.append(np.asarray(x))
+            ls.append(np.asarray(la))
+        xs = np.stack(xs, 1)                                   # (chains, block, n * dim)
+        seq = np.concatenate([prev[:, None], xs], 1)
+        moved = np.any(seq[:, 1:] != seq[:, :-1], axis=-1)            # (chains, block)
+        q = max(block // 4, 1)                                      # mobility per quarter block
+        m_blocks.extend(moved[:, i:i + q].mean(1) for i in range(0, block, q))
+        prev = xs[:, -1]
+        comp.append(xs[:, ::max(1, block // 4)])
+        e, tl, tg = eval_e(xs.reshape(-1, n * dim))
+        e_blocks.append(e.reshape(n_chains, block))
+        tl_blocks.append(tl.reshape(n_chains, block))
+        tg_blocks.append(tg.reshape(n_chains, block))
+        ls = np.stack(ls, 1)
+        l_blocks.append(ls)
+        pick = rng.choice(n_chains * block, size=min(REPEAT_CHECK["n_block"], n_chains * block), replace=False)
+        new_x, new_l = xs.reshape(-1, n * dim)[pick], ls.reshape(-1)[pick]
+        both = np.concatenate([new_x, rep_x])
+        d = np.asarray(jnp.real(lp(jnp.asarray(both)))) - np.concatenate([new_l, rep_l])
+        rep_n += len(d)
+        rep_worst = max(rep_worst, float(np.max(np.abs(d) / np.maximum(1.0, np.abs(np.concatenate([new_l, rep_l]))))))
+        rep_x = np.concatenate([rep_x, new_x])[-REPEAT_CHECK["keep"]:]
+        rep_l = np.concatenate([rep_l, new_l])[-REPEAT_CHECK["keep"]:]
+        if not rep_worst <= REPEAT_CHECK["tol"]:
+            log(f"[heg] repeat check: log|psi| of a sample changed by {rep_worst:.2e}")
+            stop = "state_not_repeatable"
+            break
+        from . import progress
+        progress.report(sum(b.shape[1] for b in e_blocks) * n_chains, min_samples, time.perf_counter() - t0)
+        if time.perf_counter() - t0 > max_seconds:
+            stop = "time"
+            break
+    e = np.concatenate(e_blocks, 1)
+    return {"e_loc": np.real(e), "t_lap": np.concatenate(tl_blocks, 1), "t_grad": np.concatenate(tg_blocks, 1),
+            "repeat_check": {"n": rep_n, "max_diff": rep_worst, "tol": REPEAT_CHECK["tol"],
+                             "pass": bool(rep_worst <= REPEAT_CHECK["tol"])},
+            "logabs": np.concatenate(l_blocks, 1), "acc": np.stack(m_blocks, 1),
+            "imag_max": float(np.max(np.abs(np.imag(e)))), "wall_s": time.perf_counter() - t0,
+            "step": step, "stop": stop, "seed": seed, "n_burn": done, "thin": thin, "block": block,
+            "burnin_refresh_attempted": refresh_attempted, "burnin_refresh_accepted": refresh_accepted,
+            "gate_samples": prev[: min(16, n_chains)], "compression_samples": _spread(comp),
+            "ewald": ewald, "logpsi": lp,
+            "device": str(jax.devices()[0]), "jax": jax.__version__}
+
+
+def evaluate(inst: dict, model, variables, *, seed: int, max_hours: float = 12.0,
+             min_samples: int | None = None, method: str | None = None, state_id: str = "",
+             log: Callable = print, second: bool = False, chunk: int = 64, **overrides) -> dict:
+    """Score one electron-gas state: the scorecard of measure.scorecard plus the physics gates. second (v1.12): the
+    second measurement, with one-electron moves and the other Laplacian (molecule.kinetic_methods)."""
+    from . import measure as Me
+    from .molecule import kinetic_methods, _METHOD_NAMES
+    cell = cell_from_instance(inst)
+    cfg = dict(HEG, **overrides)
+    cfg["thin"] = max(cfg["thin"], cell.n)
+    cfg["n_burn"] = max(cfg["n_burn"], 20 * cell.n)
+    method = method or kinetic_methods(model, second)[0]
+    moves = "one" if second else "all"
+    if moves == "one":          # a one-electron move moves 1/N of the electrons: N times the burn-in moves
+        cfg["n_burn"] *= cell.n
+        cfg["burn_paths"] *= cell.n
+    budget = min_samples or cfg["min_samples"]
+    desc = (f"{'all-electron' if moves == 'all' else 'one-electron'} Gaussian Metropolis, {cfg['n_chains']} chains, "
+            f"{cfg['thin']} moves per sample, step tuned to acceptance {cfg['target_acc']} in burn-in")
+    refresh_burnin = bool(cfg.get("refresh_burnin", False))
+    if refresh_burnin:
+        desc += ", exact uniform redraw between burn-in blocks"
+    log(f"[heg] {inst['instance_id']}: {desc}; budget {budget} samples; cap {max_hours} h; seed {seed}")
+    ser = collect(model, variables, cell, seed=seed, n_chains=cfg["n_chains"], n_burn=cfg["n_burn"],
+                  thin=cfg["thin"], block=cfg["block"], min_samples=budget, max_seconds=max_hours * 3600,
+                  method=method, target_acc=cfg["target_acc"], log=log, moves=moves, chunk=chunk,
+                  burn_paths=cfg["burn_paths"], refresh_burnin=refresh_burnin)
+    from .molecule import KINETIC_PATHS_SAMPLES, kinetic_estimators_gate, kinetic_paths, paths_methods
+    card = Me.scorecard(inst, ser, state_id=state_id or Me.state_hash(variables), sampler_desc=desc)
+    gates = ([hamiltonian_gate(cell, ser["ewald"]),
+              kinetic_paths(lambda m: local_energy_parts_fn(model, variables, cell, ser["ewald"], m),
+                            spread_pick(ser["compression_samples"], KINETIC_PATHS_SAMPLES), paths_methods(model, method),
+                            chunk=min(chunk, 64), sigma=card["sigma_total"]),
+              kinetic_estimators_gate(ser["t_lap"], ser["t_grad"]),
+              *continuity_gates(ser["logpsi"], ser["gate_samples"], cell.n, cell.dim, heg_path_vector(cell),
+                                length=spacing(cell), seed=seed, what=" along a cell diagonal"),
+              compression_gate(ser["logpsi"], ser["compression_samples"], cell.n, cell.dim, cell=cell, seed=seed),
+              {"name": "repeat", "value": ser["repeat_check"]["max_diff"], "pass": ser["repeat_check"]["pass"],
+               "detail": f"log|psi| of {ser['repeat_check']['n']} samples asked again = the sampler's value "
+                         f"(tol {ser['repeat_check']['tol']:g})"}]
+             + state_gates(ser["logpsi"], cell, ser["gate_samples"], seed=seed))
+    card["state_hash"] = Me.state_hash(variables)
+    card["physics_gates"] = gates
+    card["stop"] = ser["stop"]
+    card["step_bohr"] = ser["step"]
+    card["minimum_burn"] = cfg["n_burn"]
+    card["burn_cap_reached"] = ser["n_burn"] >= 10 * cfg["n_burn"]
+    card["local_energy"] = (f"verifier Ewald (kappa {ser['ewald'].kappa:.6g}) + kinetic by {method} "
+                            f"({_METHOD_NAMES.get(method, method)})")
+    card["variant"] = "second" if second else "first"
+    card["moves"] = moves
+    if refresh_burnin:
+        card["burnin_refresh"] = {"attempted": ser["burnin_refresh_attempted"],
+                                  "accepted": ser["burnin_refresh_accepted"]}
+    card["budget_samples"] = budget
+    if not all(g["pass"] for g in gates):
+        card["status"] = "fail"
+    card["qualified"] = bool(card["status"] != "fail" and card["stop"] == "budget")
+    card["__METRIC__"] = card["energy_per_site"]
+    card["scorer"] = "qrec_verify.continuum v1.14.3"
+    return card

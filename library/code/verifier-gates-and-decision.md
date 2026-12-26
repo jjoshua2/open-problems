@@ -12,6 +12,8 @@ experiments: E-174, E-130, F-144
 added: 2026-12-23, Claude
 ---
 
+**For new runs, follow [VERIFICATION.md](../../VERIFICATION.md).** The [bundled research scorer](../../verifier/RESEARCH.md) and the [unchanged upstream pin](https://github.com/quantum-many-body-leaderboard/verifier/tree/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be) are separate. The earlier version described below is retained for historical results.
+
 **What it does:** turns per-chain series of local energy and $\ln|\psi|$ into pass, warn or fail, and two runs into one entry. Version read: v1.14.2, commit `514417e`. A run **qualifies** when nothing fails and the sample budget was reached. Warnings are allowed.
 
 **Statistics (all models)**
@@ -61,3 +63,7 @@ python op_verify.py combine --instance-file F s1.json s2.json
 **Limits:** a short budget (`--min-samples`) can still qualify if no gate fails, but R-hat usually fails for lack of draws per chain, not because of the state. See [R-hat](../formulas/split-rhat-rank-normalised.md).
 
 **Where:** [limits](https://github.com/quantum-many-body-leaderboard/verifier/blob/514417e5565deaa93fc34f7a2aaab73da1eeb9c8/qrec_verify/stats.py#L306-L322), [all gates](https://github.com/quantum-many-body-leaderboard/verifier/blob/514417e5565deaa93fc34f7a2aaab73da1eeb9c8/qrec_verify/stats.py#L363-L465), [command line](https://github.com/quantum-many-body-leaderboard/verifier/blob/514417e5565deaa93fc34f7a2aaab73da1eeb9c8/op_verify.py#L109-L178), [design notes](https://github.com/quantum-many-body-leaderboard/verifier/blob/514417e5565deaa93fc34f7a2aaab73da1eeb9c8/DESIGN.md).
+
+## Changes
+
+2026-12-25, Codex. Added the current launcher and pin guidance. [Research-stable](https://github.com/jjoshua2/verifier/tree/4c7e21937ea607fd7828c640d481c4cb4bdcea1c) includes paired scoring, protocol and provenance checks, and fixed-configuration replay. [CPU calibration](../../log/2026-12-25-X-research-stable-Codex.md).

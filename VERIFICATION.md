@@ -1,0 +1,151 @@
+# Which verifier to use
+
+**For research, pull `research-index` and run `verify.py pair`.** This branch contains the
+[research-stable runtime](verifier/RESEARCH.md). The launcher checks its files before each run.
+You can work offline after installing the requirements for most states. No submodule or second
+branch needs to be kept up to date.
+
+| Job | Command after `python "$INDEX/verify.py"` | Evidence to record |
+| --- | --- | --- |
+| Select an idea or checkpoint | `score --seed 123 --min-samples 8192 --out screen.json …` | Screen or own sampling |
+| Check a GPU or fast CPU evaluator | `compare-evaluators --configs candidate.npz …` | Fixed-configuration diagnostic |
+| Measure a frozen sampled state | `pair …` | Research only, with both scorecards |
+| Contract an MPS | `pair --mps state.h5 …` | Research contraction, with sampling checks and any warnings |
+| Check an exact lower bound | `lower-check --instance-file "$INSTANCE" --certificate proof.json` | Separate certificate result, subject to the [registry rules](CERTIFIED_LOWER_BOUNDS.md) |
+| Rehearse submission using the unchanged QMBL scorer | `--upstream pair …` in its own environment | Own verifier run if both full measurements pass |
+
+Only QMBL can mark a result officially measured. Keep the existing [results](RESULTS.md)
+categories intact. A successful research pair does not qualify for the unmodified-scorer column.
+For already submitted states, inspect the current PR head and avoid pushing a change just to
+repeat a measurement.
+
+The [tiered Muse workflow](log/2026-12-25-X-tiered-verifier-rule-muse.md) still applies where
+assigned. For a reduced submission estimate use `--upstream score` with a disclosed 8,192 to
+16,384 samples, check `qualified`, and use a different seed and `--second` for close margins
+(about three standard errors) or tail or mode warnings. Check smoothness, compression and kinetic
+consistency before investing in longer runs. Preserve the reduced-budget label. This is a
+single local estimate, outside the two-full-run evidence column. A patched scorer, including
+one assembled from several pull requests, belongs under research even if the base is QMBL.
+
+This release does not add QDot2D, the proposed Impurity MPS route or molecular lower-bound
+certificates. Keep those experiments on their dedicated branches and cite the exact revisions.
+
+## Setup
+
+Use Linux or WSL with working user, mount, network and PID namespaces for the isolated state
+loader. Keep the index in its [own worktree](README.md#working-on-something) and use an environment
+outside it. The commands below assume the index is a sibling of the current repository.
+
+```bash
+export INDEX="$(cd ../research-index && pwd)"
+git -C "$INDEX" pull --ff-only origin research-index
+python3 "$INDEX/verify.py" --pins
+python3.13 -m venv "$HOME/.venvs/qmbl-research"
+source "$HOME/.venvs/qmbl-research/bin/activate"
+python -m pip install -r "$INDEX/verifier/requirements.txt"
+python "$INDEX/verify.py" --version
+```
+
+Repeat the install after a requirements change. Install `requirements-mps.txt` as well for MPS,
+`requirements-chem.txt` for Gaussian bases, or the matching adapter requirements in the same
+directory. For a CPU reference set `JAX_PLATFORMS=cpu` for the command. FP32 training or screening
+on a GPU is fine. Freeze the checkpoint and ensure the packaged implementation actually computes
+in double precision for the reference.
+
+## Run from the experiment directory
+
+Set `INSTANCE` to the current QMBL instance JSON with the correct reference rows. Match the
+state specification and parameter file to the entry. Run `pair -h` for all options.
+
+```bash
+python "$INDEX/verify.py" info --instance-file "$INSTANCE"
+python "$INDEX/verify.py" pair --instance-file "$INSTANCE" \
+  --state jax:state.py:build --params params.npz --configs reference.npz \
+  --dir measurements/candidate-001
+```
+
+Use the independent FP64 reference table (`x`, `logpsi`) for `--configs` if available. If it is
+missing, omit that flag and disclose that the log-amplitude check was skipped. For an MPS,
+replace the state, parameters and reference arguments with `--mps state.h5`.
+
+- Keep the worktree fixed until both runs finish. Use a new directory for every attempt. The plan
+  records two seeds before scoring. The runner uses a standard and alternate sampler for sampled
+  states. For an MPS, the seeds drive separate checks of the same exact contraction.
+- Read `summary.json`, `entry.json` and both cards. Require exit zero and `passed: true`.
+  Investigate any warnings. A crash, missing summary or failed gate leaves the result unresolved
+  or failed. Retain the logs and avoid rerolling until a favorable pair appears.
+- Record the verifier pin, entry commit, checkpoint hash, instance, seeds, energy per site or
+  electron, uncertainty, warnings and evidence class. Check the correct comparator separately.
+  Even a successful pair can be worse than the existing state.
+- For spin screening, `score --spin-burn 256` is available. Paired measurements use 4,096 sweeps.
+  Report actual `n_samples` because chain blocks can exceed the requested minimum.
+  A single score can be `qualified: true` for its shorter run while still marked `screen`.
+  HEG burn-in adapts to the step size. If mixing is suspect, compare distinct starts and a
+  predeclared `--heg-burnin-refresh` pair. Report both outcomes and any burn cap or diagnostic warning.
+
+## Compare FP32 or accelerated outputs
+
+Save actual outputs on identical representative configurations to `candidate.npz`. Include
+`x`, complex `logpsi` (phase in the imaginary part) and, when available, total `eloc` for a
+lattice or total `kinetic` for continuous space. Keep all observables one-dimensional.
+Check both general configurations and cases that stress new features such as amplitude caps.
+
+```bash
+JAX_PLATFORMS=cpu python "$INDEX/verify.py" compare-evaluators \
+  --instance-file "$INSTANCE" --state jax:state.py:build --params params.npz \
+  --configs candidate.npz --out replay.json
+```
+
+Inspect the reported dtypes, errors and tolerances. A pass only covers the configurations
+and observables supplied. For the [fast HEG kernels](library/code/heg-fast-verifier-kernels.md),
+the older link missed a cap used in PR #39. See the [calibration log](log/2026-12-25-X-research-stable-Codex.md).
+The [verifier guide](verifier/RESEARCH.md) includes tolerances and reproduction commands.
+
+## Submission rehearsal
+
+The `--upstream` switch selects a separate unchanged QMBL checkout. The same local runner
+manages the two calls and checks the results. The two environments pin different NetKet
+versions. Use fresh seeds and a separate output directory.
+
+```bash
+python3.13 -m venv "$HOME/.venvs/qmbl-upstream"
+UP="$HOME/.venvs/qmbl-upstream/bin/python"
+ROOT="$("$UP" "$INDEX/verify.py" --upstream --path)"
+"$UP" -m pip install -r "$ROOT/requirements.txt"
+"$UP" "$INDEX/verify.py" --upstream pair --instance-file "$INSTANCE" \
+  --state jax:state.py:build --params params.npz --configs reference.npz \
+  --dir measurements/upstream-001
+```
+
+For a task explicitly using the reduced workflow, one upstream measurement looks like this.
+
+```bash
+"$UP" "$INDEX/verify.py" --upstream score --instance-file "$INSTANCE" \
+  --state jax:state.py:build --params params.npz --seed "$SEED" \
+  --min-samples 16384 --out reduced.json
+```
+
+Install the upstream optional requirements too where needed. Check for changes to the organizer's
+scorer and submission policy before submitting. The upstream pin is a reproducible baseline.
+
+## Pins and maintenance
+
+`--pins` reports both exact commits. `--path` prints the selected installation directory.
+`--full` fetches the full research checkout, including tests and instances. The launcher uses
+it automatically for Impurity, `ed-gate`, `lower-bind` and `lower-check`. The first such run
+and the first upstream run require GitHub access. Clean detached checkouts are cached under
+`~/.cache/qmbl-verifier` or `QMBL_VERIFIER_CACHE`. Keep results elsewhere.
+
+The initial release pairs [research-stable 4c7e2193](https://github.com/jjoshua2/verifier/commit/4c7e21937ea607fd7828c640d481c4cb4bdcea1c)
+with [QMBL v1.14.3](https://github.com/quantum-many-body-leaderboard/verifier/commit/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be).
+For maintainers, test changes in [the fork](https://github.com/jjoshua2/verifier/tree/research-stable),
+then from the index worktree run the commands below. Review the diff and commit the entire
+snapshot including its revision and checksums. The upstream pin in `verify.py` changes only
+after a separate compatibility test.
+
+```bash
+python3 library/sync_verifier.py /path/to/verifier TESTED_COMMIT_SHA
+python3 library/test_verify_launcher.py
+python3 verify.py --pins
+git diff --stat
+```
