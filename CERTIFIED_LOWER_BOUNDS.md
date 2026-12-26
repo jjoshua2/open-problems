@@ -7527,3 +7527,11 @@ Exact full continuum dilation at fixed neutral H chain length, unit geometry and
 | HubbardHolstein/chain_32_A_e32_U1_w5_g4 | -621/100 t/site | -4968/25 | HH-DECOUPLED-ONSITE-TRIMER-TAIL | ready; independently audited full infinite oscillator fixed total species lower |
 | HubbardHolstein/chain_32_O_e32_U1_w5_g4 | -397/64 t/site | -397/2 | HH-DECOUPLED-ONSITE-TRIMER-TAIL | ready; independently audited full infinite oscillator fixed total species lower |
 | HubbardHolstein/chain_504_A_e504_U1_w5_g4 | -621/100 t/site | -78246/25 | HH-DECOUPLED-ONSITE-TRIMER-TAIL | ready; independently audited full infinite oscillator fixed total species lower |
+
+### Exact beryllium n4 cross-reserve continuum lower (2026-12-26 UTC)
+
+[Exact author proof](research/certified-atomic-be-n4-cross-reserve/README.md), [independent PASS](research/certified-atomic-be-n4-cross-reserve/independent/INDEPENDENT_AUDIT.md), [exact rows](research/certified-atomic-be-n4-cross-reserve/rows.json). One existing actual neutral all-electron fixed2up2down Be continuum lower improves −15.53 to **−15.30 Ha total** (+.23). Frozen independently audited Li n4 pair basis, rational inverse completion X and γ=.011 unchanged, explicitly scale to Z4 and reprove all36 exterior assignments with monotone replacement (slope −23/250), spin/parity sectors and fixed particle number. Independent exact sparse weighted diagonal dominance in positive metric all40 blocks,9857 dimensions,808949 nonzero selfadjointness checks, with direct ordered CAR and identical exact minima. Full 51984 distance-integral replay; no finite orbital restriction. Hall–Post selected triple surrogate diagonal scaled−18.0219983 strictly loses to prior (not a global Be upper nor all triple methods); alternative γ=.014 and Lanczos exploratory only, no optimized γ or universal transfer claim. Nominal VMC/CC/FN-DMC numbers retained separately; no whole-molecule/ionic donor application without a fresh exact same-operator proof, no binding, phase, upper or TDL change.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---|---|---|---|
+| Atom/Be_q0_s0_none | -153/10 Ha | -153/10 | ATOM-BE-N4-CROSS-RESERVE | ready; independently audited full continuum fixed species lower; no energy record or binding inference |

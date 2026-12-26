@@ -1,0 +1,17 @@
+{
+  "ledger": "43c6f02d8e5beae00fb797030bb5951ee7798b3d",
+  "line": "Atom/Be_q0_s0_none,-1553/100,-1553/100,-15.53,-15.53,1,ATOM-N3-INVERSE-PAIR-RESERVE,ready; independently audited full continuum fixed species lower; external literature comparisons reported only,Exact atomic full n3 inverse-pair continuum lower improvements,7432,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L7432",
+  "ss": [
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "4bdab68a8d3378cd5ef9a2879a1d1b88a42c529b",
+      "ok": true
+    },
+    {
+      "ref": "main",
+      "sha": "4bdab68a8d3378cd5ef9a2879a1d1b88a42c529b",
+      "ok": true
+    }
+  ],
+  "priorSame": true
+}

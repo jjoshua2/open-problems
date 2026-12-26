@@ -1,0 +1,11 @@
+{
+  "files": [
+    "weights-0.json",
+    "weights-1.json",
+    "weights-2.json",
+    "weights-3.json",
+    "weights-4.json"
+  ],
+  "count": 40,
+  "dimensions": 9857
+}
