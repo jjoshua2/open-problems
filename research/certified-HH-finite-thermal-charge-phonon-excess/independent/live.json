@@ -1,0 +1,19 @@
+[
+  {
+    "path": "CERTIFIED_PHYSICAL_STATE_RESULTS.md",
+    "sha": "f1bd3697dadaf01d032e087201480455a089e176",
+    "hits": [
+      "[Independent exact proof](research/certified-HH-finite-seam-response/INDEPENDENT_AUDIT.md), [restricted minimum proof](research/certified-HH-finite-seam-response/INDEPENDENT_SUBSPACE_AUDIT.md). Same finite AP32/O32/AP504 t1 U1 ω5 g4 ground scope and exact source as prior section. New explicit rational full oscillator paired-response U/site −6.091303149476/−6.091303149476/−6.093634180680. Reuse independently audited exact 4096-bin envelope with unchanged nine electronic anchors. D lower .299262038184/.307030261244/.306985722881; C centered upper −.791461760939/−.836948986110/−.836715017541; (historical C caps; stronger matched C below, other observables unchanged); density-conditioned coherent vacuum lower .938719829895/.946690429895/.946651436136; bare oscillator lower .86170542845/.877672738389/.877592058863. All other exact joint and probability endpoints in updated_diagnostics_results.json. Same conditional PH-twirl connected scope; homogeneous product excluded, arbitrary product only necessary static variance; no separability, phase, thermal or TDL claim. Diagnostics use the conservative rational upper rather than marginally stronger restricted minimum. O32 new actual deterministic upper stronger than printed DMRG even after rounding; AP approximate DMET nominal stronger. No new finite lower count.",
+      "| HubbardHolstein/chain_32_A_e32_U1_w5_g4 | -.791461760939 | -35235357509502500044289/41886116991500000000000 | -0.841218046462 | 0.799 | -0.000468870896 | 0.800: 0.000460794295 |"
+    ]
+  },
+  {
+    "path": "CERTIFIED_FINITE_VARIATIONAL_UPPERS.md",
+    "sha": "57c263c4c59f5bcdbac06bfd6348968378ba0758",
+    "hits": [
+      "| HubbardHolstein/chain_32_A_e32_U1_w5_g4 | −1522825787547/250000000000 (−6.091303150188) | −194.921700806017 | Exact full-phonon 8-dimensional paired-response product subspace lowest site interval [−6.091303150189,−6.091303150188]; actual AP wrap zero on entire projected space. | Approx DMET −196 total (−6.125/site) stronger central; no nominal record. | [Independent exact restricted proof](research/certified-HH-finite-seam-response/INDEPENDENT_SUBSPACE_AUDIT.md) |",
+      "| HubbardHolstein/chain_32_O_e32_U1_w5_g4 | −1522825787547/250000000000 (−6.091303150188) | −194.921700806017 | Exact full-phonon 8-dimensional paired-response product minimum raw [−194.921700806018,−194.921700806017]; open actual geometry; not full-space exact. | DMRG printed −194.656 (−6.083/site), strict improvement even versus −6.0835/site rounding edge; not yet official. | [Independent exact restricted proof](research/certified-HH-finite-seam-response/INDEPENDENT_SUBSPACE_AUDIT.md) |",
+      "| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | −304681709063/50000000000 (−6.093634181260) | −3071.191627355485 | Exact full-phonon 2^42-dimensional paired-response product minimum raw [−3071.191627355486,−3071.191627355485], exact Kronecker sum; not full-space exact. | Approx DMET −3087 (−6.125/site) stronger central; no nominal record. | [Independent exact restricted proof](research/certified-HH-finite-seam-response/INDEPENDENT_SUBSPACE_AUDIT.md) |"
+    ]
+  }
+]
