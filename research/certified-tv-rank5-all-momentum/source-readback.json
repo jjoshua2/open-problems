@@ -1,0 +1,98 @@
+[
+  {
+    "id": "tV/square_16_P_5_0.01",
+    "ref": null,
+    "sha": "f57f286262fed9dfb36ef9d8e45a1d994591843e",
+    "N": 16,
+    "boundary": "P",
+    "params": {
+      "Nf": 5,
+      "V": 0.01
+    },
+    "ED": -11.980026283471341
+  },
+  {
+    "id": "tV/square_16_P_5_0.01",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "f57f286262fed9dfb36ef9d8e45a1d994591843e",
+    "N": 16,
+    "boundary": "P",
+    "params": {
+      "Nf": 5,
+      "V": 0.01
+    },
+    "ED": -11.980026283471341
+  },
+  {
+    "id": "tV/square_16_P_5_0.1",
+    "ref": null,
+    "sha": "a590330525aed5c1cca765c02d805bb005775fc2",
+    "N": 16,
+    "boundary": "P",
+    "params": {
+      "Nf": 5,
+      "V": 0.1
+    },
+    "ED": -11.802611098111115
+  },
+  {
+    "id": "tV/square_16_P_5_0.1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "a590330525aed5c1cca765c02d805bb005775fc2",
+    "N": 16,
+    "boundary": "P",
+    "params": {
+      "Nf": 5,
+      "V": 0.1
+    },
+    "ED": -11.802611098111115
+  },
+  {
+    "id": "tV/square_16_P_5_1",
+    "ref": null,
+    "sha": "04e27fa90f45681a6c855fc8d03786eca392955c",
+    "N": 16,
+    "boundary": "P",
+    "params": {
+      "Nf": 5,
+      "V": 1
+    },
+    "ED": -10.240650492312078
+  },
+  {
+    "id": "tV/square_16_P_5_1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "04e27fa90f45681a6c855fc8d03786eca392955c",
+    "N": 16,
+    "boundary": "P",
+    "params": {
+      "Nf": 5,
+      "V": 1
+    },
+    "ED": -10.240650492312078
+  },
+  {
+    "id": "tV/square_16_P_5_10",
+    "ref": null,
+    "sha": "d5ff2ebe8f4a3e9a245d8536eb05fc0325fc3f7c",
+    "N": 16,
+    "boundary": "P",
+    "params": {
+      "Nf": 5,
+      "V": 10
+    },
+    "ED": -4.052055274410362
+  },
+  {
+    "id": "tV/square_16_P_5_10",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "d5ff2ebe8f4a3e9a245d8536eb05fc0325fc3f7c",
+    "N": 16,
+    "boundary": "P",
+    "params": {
+      "Nf": 5,
+      "V": 10
+    },
+    "ED": -4.052055274410362
+  }
+]

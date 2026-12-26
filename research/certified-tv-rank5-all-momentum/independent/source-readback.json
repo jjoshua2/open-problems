@@ -1,0 +1,58 @@
+[
+  {
+    "p": "data/tV/square_16_P_5_0.01.json",
+    "ref": "main",
+    "actual": "f57f286262fed9dfb36ef9d8e45a1d994591843e",
+    "expected": "f57f286262fed9dfb36ef9d8e45a1d994591843e",
+    "ok": true
+  },
+  {
+    "p": "data/tV/square_16_P_5_0.01.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "actual": "f57f286262fed9dfb36ef9d8e45a1d994591843e",
+    "expected": "f57f286262fed9dfb36ef9d8e45a1d994591843e",
+    "ok": true
+  },
+  {
+    "p": "data/tV/square_16_P_5_0.1.json",
+    "ref": "main",
+    "actual": "a590330525aed5c1cca765c02d805bb005775fc2",
+    "expected": "a590330525aed5c1cca765c02d805bb005775fc2",
+    "ok": true
+  },
+  {
+    "p": "data/tV/square_16_P_5_0.1.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "actual": "a590330525aed5c1cca765c02d805bb005775fc2",
+    "expected": "a590330525aed5c1cca765c02d805bb005775fc2",
+    "ok": true
+  },
+  {
+    "p": "data/tV/square_16_P_5_1.json",
+    "ref": "main",
+    "actual": "04e27fa90f45681a6c855fc8d03786eca392955c",
+    "expected": "04e27fa90f45681a6c855fc8d03786eca392955c",
+    "ok": true
+  },
+  {
+    "p": "data/tV/square_16_P_5_1.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "actual": "04e27fa90f45681a6c855fc8d03786eca392955c",
+    "expected": "04e27fa90f45681a6c855fc8d03786eca392955c",
+    "ok": true
+  },
+  {
+    "p": "data/tV/square_16_P_5_10.json",
+    "ref": "main",
+    "actual": "d5ff2ebe8f4a3e9a245d8536eb05fc0325fc3f7c",
+    "expected": "d5ff2ebe8f4a3e9a245d8536eb05fc0325fc3f7c",
+    "ok": true
+  },
+  {
+    "p": "data/tV/square_16_P_5_10.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "actual": "d5ff2ebe8f4a3e9a245d8536eb05fc0325fc3f7c",
+    "expected": "d5ff2ebe8f4a3e9a245d8536eb05fc0325fc3f7c",
+    "ok": true
+  }
+]

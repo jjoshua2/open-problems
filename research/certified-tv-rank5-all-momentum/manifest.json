@@ -1,0 +1,18 @@
+{
+  "status": "author exact frozen pending independent audit",
+  "dependencies": {
+    "weightedTransfer": "f0271c57841425443e25161b1137c6724fc06557",
+    "currentLowerLedger": "947067e7eb91ea033d07c56c45166be332784248"
+  },
+  "files": {
+    "verify.py": "1b9ee64ea9ff2431f78aa072a9afca29c30b9397",
+    "rows.json": "c779c30c5b12c477ee15d9386982abcc4aeebc03",
+    "cold.log": "6f4717e3f06996be481cdea95187cca60c2c464e",
+    "source-readback.json": "4c39d38eabf03d4972baa1d8b092c60b9ea0da8b",
+    "thermal.py": "5d4ab0049dfebd97c11f9491ce39067a95f4c955",
+    "thermal-rows.json": "0db5e06b0524d7ec0428590878c31774153357e1",
+    "screen.py": "e63a77e5a7965aae2b0c8c21969a9ffd13331651",
+    "full-sector-screen.py": "84b34d1b326737487fabca7919c0092b3ac66c14",
+    "README.md": "adb945d5ef06e1643203ef189eb7b3dc0ab075eb"
+  }
+}

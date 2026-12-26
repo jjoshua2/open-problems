@@ -7279,3 +7279,14 @@ Arena_rewrite author; united_atom_audit independent. Four actual existing IDs at
 |---|---:|---:|---|---|
 | tV/square_36_P_13_0.01 | -387963980773/500000000000 | -3491675826957/125000000000 | TV-WEAK-FESHBACH-RESOLVENT | ready; strict independently verified finite ED calibration lower |
 | tV/square_36_P_13_0.1 | -75950503443/100000000000 | -683554530987/25000000000 | TV-WEAK-FESHBACH-RESOLVENT | ready; strict independently verified finite ED calibration lower |
+
+## Exact finite periodic rank5 spinless tV all-momentum spectral lower calibrations
+
+529_verify author; rigorous_screening independent. Actual 4×4 periodic fixed5 spinless, unshifted t=1, V=.01/.1/1/10; 4368 signed CAR columns exactly divided into 16 momentum sectors each273. All68 exact strict PSD Gram residuals independently verified using different split/scale, rank-one lift in momentum0 and every other momentum lower, exact ground energy interval and global excitation gap. All four existing lower floors improved; nominal ED calibration values kept separate, no exact eigenvalue equality or official record. Same exact upper witness registered separately. [Proof](research/certified-tv-rank5-all-momentum/README.md), [independent audit](research/certified-tv-rank5-all-momentum/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical lower/site | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| tV/square_16_P_5_0.01 | -119800263/160000000 | -119800263/10000000 | TV-RANK5-ALL-MOMENTUM-GRAM | ready; strict independently verified finite ED calibration lower |
+| tV/square_16_P_5_0.1 | -147532639/200000000 | -147532639/12500000 | TV-RANK5-ALL-MOMENTUM-GRAM | ready; strict independently verified finite ED calibration lower |
+| tV/square_16_P_5_1 | -1024065051/1600000000 | -1024065051/100000000 | TV-RANK5-ALL-MOMENTUM-GRAM | ready; strict independently verified finite ED calibration lower |
+| tV/square_16_P_5_10 | -405205529/1600000000 | -405205529/100000000 | TV-RANK5-ALL-MOMENTUM-GRAM | ready; strict independently verified finite ED calibration lower |

@@ -1,0 +1,13 @@
+{
+  "author": "16abd0fdfc6a9a2829f5c2827de4d020b26918f5",
+  "status": "independent PASS",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "e09c754badf55c9263442569af82bf398dea12a7",
+    "alternate.py": "96feedf2d8447c076eff91ad2ac7db685952289d",
+    "alternate-thermal.py": "cd30927d60b12b80782f2677ebbdaff8022511c5",
+    "alternate-margins.json": "b72d3ae9899297fa54000eff608ff816a4e7db7a",
+    "author-replay.json": "71cc6d84c8297968eadb3c242b2e2260509120f9",
+    "source-readback.json": "7d56de7a80f1f3664d39e1141fb0fc68ddc7f755",
+    "alternate-summary.log": "c465287dce5421520e4ce0dfc4d88958367d390b"
+  }
+}
