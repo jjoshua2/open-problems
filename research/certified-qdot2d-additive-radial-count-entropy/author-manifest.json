@@ -1,0 +1,15 @@
+{
+  "status": "author exact pending independent review",
+  "preregister": "3aa9f6e31b65d872c8d2dab2176c937d2721d7f3",
+  "followonPreregister": "b9695b43fb66ed04f2c2c5f0d12311dd7fe61982",
+  "files": {
+    "README.md": "f6227328be620e6b75250f7def4f69241145bbe1",
+    "multilevel.js": "69024c4aaf22c6005dcd13ac1052c0912ddeece4",
+    "binary.js": "9103ebb49a30210f6bc996aed47c78c8a4a6c110",
+    "witnesses.json": "b58045a20d433783d1bcdc2b63826774a04cf029",
+    "prior-angular.json": "cd9d647facb291c77f1a9654ee7fdde43b97d99c",
+    "binary-rows.json": "bea97b87ce0b4ff3eeb14cf34561f8774ea9647e",
+    "multilevel-rows.json": "99d4d54cc85928691910fea65eb77050b72715fe",
+    "sources.json": "c27b9a8a90f84fb4cabdcc142c5203bb83e5ee80"
+  }
+}
