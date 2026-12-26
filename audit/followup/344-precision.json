@@ -1,0 +1,84 @@
+{
+  "diagnostic_only": true,
+  "claim_ready": false,
+  "pr": 344,
+  "checkpoint": "cf0f89bca8786df6df084fa4257e6a072e6b39a39c5f95b2ea081140960e8329",
+  "results": [
+    {
+      "chain": 5,
+      "draw": 0,
+      "values": [
+        {
+          "mantissa_bits": 53,
+          "reverse": false,
+          "n_neighbors": 228,
+          "total": -186.95220376681894,
+          "worst_condition_inf": 1031147096.4605771,
+          "largest_projection_ratio": 337.6047277471162
+        },
+        {
+          "mantissa_bits": 53,
+          "reverse": true,
+          "n_neighbors": 228,
+          "total": -186.95227864452235,
+          "worst_condition_inf": 1031147094.6585132,
+          "largest_projection_ratio": 337.6047277441733
+        },
+        {
+          "mantissa_bits": 64,
+          "reverse": false,
+          "n_neighbors": 228,
+          "total": -186.95232819741753,
+          "worst_condition_inf": 1031147102.5300453,
+          "largest_projection_ratio": 337.60472774620604
+        },
+        {
+          "mantissa_bits": 64,
+          "reverse": true,
+          "n_neighbors": 228,
+          "total": -186.95232820686965,
+          "worst_condition_inf": 1031147102.5329978,
+          "largest_projection_ratio": 337.6047277462054
+        }
+      ]
+    },
+    {
+      "chain": 13,
+      "draw": 0,
+      "values": [
+        {
+          "mantissa_bits": 53,
+          "reverse": false,
+          "n_neighbors": 214,
+          "total": -165.86843515978228,
+          "worst_condition_inf": 752519955.4313604,
+          "largest_projection_ratio": 416.14846414314223
+        },
+        {
+          "mantissa_bits": 53,
+          "reverse": true,
+          "n_neighbors": 214,
+          "total": -165.86843996774462,
+          "worst_condition_inf": 752519954.5106208,
+          "largest_projection_ratio": 416.1484641460902
+        },
+        {
+          "mantissa_bits": 64,
+          "reverse": false,
+          "n_neighbors": 214,
+          "total": -165.86843949947374,
+          "worst_condition_inf": 752519956.1095626,
+          "largest_projection_ratio": 416.1484641436226
+        },
+        {
+          "mantissa_bits": 64,
+          "reverse": true,
+          "n_neighbors": 214,
+          "total": -165.86843949843757,
+          "worst_condition_inf": 752519956.1089528,
+          "largest_projection_ratio": 416.14846414362194
+        }
+      ]
+    }
+  ]
+}

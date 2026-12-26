@@ -1,6 +1,6 @@
 # Reading the verification archive
 
-Read the [follow-up](followup/README.md) for current PR changes, accelerated card matches, independent references, replayed warm-ups and new runs. Original evidence below retains the earlier snapshot.
+Read the [follow-up](followup/README.md) for current PR changes, accelerated card matches, independent references, replayed warm-ups and new runs. The [follow-up queue](followup/queue.csv) supersedes the status snapshot for new work. Open #39 and closed #64 and #85 now have passing research-stable 2.2 pairs. Original evidence below retains the earlier snapshot.
 
 Start with the [findings and commands](../VERIFIER_AUDIT.md). This directory is a snapshot. Check `pr_head`, the code commit and the SHA-256 of the actual parameters before carrying evidence forward.
 

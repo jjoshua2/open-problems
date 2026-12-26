@@ -16,6 +16,17 @@ def read(path):
 
 
 class Checkpoints(unittest.TestCase):
+    def test_proposal_and_submission_use_distinct_streams(self):
+        import audit_queue as q
+        from replay_lattice import reference
+        self.assertEqual(set(reference(85, True)), {1612415308, 2096447360})
+        self.assertEqual(set(reference(85)), {601, 602})
+        with self.assertRaises(ValueError):
+            reference(64, True)
+        with self.assertRaises(ValueError):
+            q.check_lattice(read(q.HERE / "lattice.csv"),
+                            json.loads((q.HERE / "lattice.json").read_text()), proposal=True)
+
     def test_lattice_replay_needs_both_pinned_seeds_and_correct_lengths(self):
         import audit_queue as q
         table = read(q.HERE / "lattice.csv")
@@ -62,6 +73,9 @@ class Checkpoints(unittest.TestCase):
         self.assertIn("--chunk-size 4 --max-hours 8", rows_by_pr["39"]["reproduce"])
         self.assertNotIn("--seeds", rows_by_pr["39"]["reproduce"])
         self.assertIn("--seeds 98603901 98603902", rows_by_pr["39"]["replay_research_pair"])
+        self.assertEqual(rows_by_pr["39"]["research_warnings"], "second/rhat")
+        self.assertAlmostEqual(rows_by_pr["39"]["research_energy"], -0.024498108936231496, places=13)
+        self.assertTrue(all(rows_by_pr[n]["research_pair_passed"] for n in ("39", "64", "85")))
         self.assertEqual(rows_by_pr["64"]["research_warnings"], "second/tails")
         self.assertAlmostEqual(rows_by_pr["85"]["research_energy"], -0.1995151630483128)
         self.assertIn("--chunk-size 4096", rows_by_pr["85"]["replay_research_pair"])
@@ -115,6 +129,14 @@ class Checkpoints(unittest.TestCase):
         with self.assertRaises(ValueError):
             q.check_attempt(row, pair)
         pair = json.loads((q.HERE / "64-pair.json").read_text())
+        # HEG physics gates often store only a boolean, unlike the statistical gates.
+        gate = {"name": "kinetic_paths", "pass": True}
+        pair["first.json"]["physics_gates"] = [gate]
+        self.assertEqual(q.check_attempt(row, pair), "passed")
+        gate["pass"] = False
+        with self.assertRaises(ValueError):
+            q.check_attempt(row, pair)
+        gate["pass"] = True
         pair["summary.json"]["warnings"] = [[], []]
         with self.assertRaises(ValueError):
             q.check_attempt(row, pair)

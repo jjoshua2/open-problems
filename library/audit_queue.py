@@ -5,7 +5,7 @@ import math
 import sys
 
 import recheck
-from replay_lattice import ARCHIVED
+from replay_lattice import ARCHIVED, PROPOSAL, RESULT_BLOB, reference
 
 HERE = recheck.Q04.parent
 # Instance JSON fingerprint in the scorer includes the reference rows.
@@ -96,8 +96,11 @@ def check_attempt(row, run):
     warnings, unreliable = [], []
     for card in cards:
         gates = card["gates"] + card.get("physics_gates", [])
-        require(gates and not any(g["status"] == "fail" for g in gates), f"Failed gate for #{n}")
-        warnings.append([g["name"] for g in gates if g["status"] == "warn"])
+        require(gates and all((g.get("status") in ("pass", "warn") or
+                               ("status" not in g and g.get("pass") is True))
+                              and g.get("pass") is not False for g in gates),
+                f"Missing or failed gate for #{n}")
+        warnings.append([g["name"] for g in gates if g.get("status") == "warn"])
         alpha = (card.get("values") or {}).get("alpha")
         if ((isinstance(alpha, (int, float)) and math.isfinite(alpha) and alpha < 2)
                 or any(g["name"] == "tails" and "sigma unreliable" in g.get("detail", "")
@@ -172,16 +175,19 @@ def retained_matches(replays, kernel, tuning):
     return matches
 
 
-def check_lattice(table, evidence):
+def check_lattice(table, evidence, *, proposal=False):
     """Validate both replay tables and return counts only for complete seed pairs."""
     counts, seen = {}, set()
     for r in table:
         n, seed, burn = (int(r[k]) for k in ("pr", "seed", "sweeps"))
         key = f"{n}-{seed}-{burn}"
-        require(n in ARCHIVED and seed in ARCHIVED[n] and burn in (1, 256)
+        require(n in ARCHIVED and seed in reference(n, proposal) and burn in (1, 256)
                 and key in evidence and key not in seen, f"Unexpected lattice replay {key}")
         seen.add(key)
         doc, pin = evidence[key], recheck.checkpoint(n)
+        require(doc.get("proposal_commit") == (PROPOSAL if proposal else None)
+                and doc.get("result_blob") == (RESULT_BLOB if proposal else None),
+                f"Wrong source for replay {key}")
         require(all(str(doc[k]) == v for k, v in r.items()), f"Replay disagrees with CSV {key}")
         require(doc["diagnostic_only"] is True and doc["claim_ready"] is False
                 and doc["variant"] == "first" and doc["requested_sweeps"] == burn
@@ -196,7 +202,7 @@ def check_lattice(table, evidence):
         require(len(blocks)*32*64 == doc["samples"] and math.isfinite(doc["energy"])
                 and math.isclose(math.fsum(blocks)/len(blocks), doc["energy"], rel_tol=0, abs_tol=1e-12)
                 and 0 < doc["sigma"] < math.inf, f"Invalid lattice estimate {key}")
-        for field, archived in zip(("energy", "sigma"), ARCHIVED[n][seed]):
+        for field, archived in zip(("energy", "sigma"), reference(n, proposal)[seed]):
             require(doc["archived_"+field] == archived
                     and doc[field+"_matches"] is (abs(doc[field]-archived) <= 1e-12),
                     f"Incorrect archived match {key}")
@@ -216,6 +222,8 @@ def checklist():
     repeats = {r["pr"]: r for r in rows(HERE / "spin_repeats.csv")}
     hubbard = {r["pr"]: r for r in rows(HERE / "hubbard_windows.csv")}
     lattice = check_lattice(rows(HERE / "lattice.csv"), json.loads((HERE / "lattice.json").read_text()))
+    proposed = check_lattice(rows(HERE / "proposal_lattice.csv"),
+                             json.loads((HERE / "proposal_lattice.json").read_text()), proposal=True)
     tuning = rows(HERE / "tuning.csv")
     production = rows(HERE / "production.csv")
     require(all(r["pr"] in cards and r["kernel"] in ("old", "fixed") for r in production),
@@ -253,6 +261,8 @@ def checklist():
                    sampled_heg=n in diagnostics, netket_windows=n in spin, spin_repeat=n in repeats,
                    hubbard_windows=n in hubbard,
                    one_sweep_matches=lattice.get((n, 1), ""), full_warmup_matches=lattice.get((n, 256), ""),
+                   proposal_one_sweep_matches=proposed.get((n, 1), ""),
+                   proposal_full_warmup_matches=proposed.get((n, 256), ""),
                    **research_result(dict(row, superseded=previous), attempt_files))
 
 

@@ -1,0 +1,63 @@
+{
+ "entry": "submissions/Hubbard/rectangular-8x48_384_P_176_8/2026-12-19_jjoshua2_gutzwiller",
+ "instance_id": "Hubbard/rectangular-8x48_384_P_176_8",
+ "system": "Scalar Gutzwiller constant state (Devin)",
+ "team": "jjoshua2",
+ "ai_involvement": "ai",
+ "ai_model": "SWE-2.1 Max",
+ "harness": "Devin CLI",
+ "energy_per_site": -0.1989187767444492,
+ "sigma_per_site": 0.0001708197159406085,
+ "remeasured": {
+  "energy_per_site": -0.19903940425563463,
+  "sigma_per_site": 0.0001781020327329107,
+  "agreement_sigmas": 0.489
+ },
+ "measured": "2026-12-26",
+ "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+ "target_at_measurement": null,
+ "gap_at_measurement": null,
+ "new_record_at_measurement": null,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 1612415308,
+   "energy_per_site": -0.1991035095495265,
+   "sigma_per_site": 0.00023228821208142724,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 1009.909772948,
+   "state_hash": "ecfd1bf158bc4733",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  },
+  {
+   "seed": 2096447360,
+   "energy_per_site": -0.19894796217714403,
+   "sigma_per_site": 0.0002774299016987248,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 1027.9403007149995,
+   "state_hash": "ecfd1bf158bc4733",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  }
+ ],
+ "compute": {
+  "hardware": "CPU-only, 2 cores x86-64",
+  "gpu_hours": null,
+  "cpu_core_hours": 2,
+  "notes": "two independent 131072-sample verifier measurements of about half an hour each on a loaded core"
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/jjoshua2/qmbl-artifacts/tree/68555adfa58204176e6b44fda5df8758708e7ae8/hubbard-rect384",
+  "checkpoint": "https://github.com/jjoshua2/qmbl-artifacts/raw/68555adfa58204176e6b44fda5df8758708e7ae8/hubbard-rect384/g2p0.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/Hubbard_rectangular-8x48_384_P_176_8_2026-12-19_jjoshua2_gutzwiller.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/85"
+ }
+}

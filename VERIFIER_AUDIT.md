@@ -1,12 +1,14 @@
 # Historical verifier audit
 
-**December 26 follow-up.** [Changes through #542, evidence corrections and new checks](audit/followup/README.md) supersede the dated inventory below. The 44 flagged open checkpoints still require standard pairs. We found 36 successful entries labeled as ordinary verifier pairs whose values match two accelerated first-sampler cards. Six other full spin pairs used a shortened warm-up. The [map](README.md) now counts 49 cells in its passed category, down from 81, without changing the energies. See [accelerated evidence](audit/followup/accelerated.csv) and [changed measurements](audit/followup/updates.csv) and [resubmissions](audit/followup/resubmissions.csv) before quoting a result.
+**December 26 follow-up.** [Changes through #542, evidence corrections and new checks](audit/followup/README.md) supersede the dated inventory below. The [full #39 pair](audit/followup/39-v22-pair.json) passed. **43 of the 44 originally flagged open checkpoints still need standard pairs.** We found 36 successful entries labeled as ordinary verifier pairs whose values match two accelerated first-sampler cards. Six other full spin pairs used a shortened warm-up. The [map](README.md) now counts 49 cells in its passed category, down from 81, without changing the energies. See [accelerated evidence](audit/followup/accelerated.csv) and [changed measurements](audit/followup/updates.csv) and [resubmissions](audit/followup/resubmissions.csv) before quoting a result.
 
 **[Recheck queue with one command per checkpoint](audit/followup/queue.csv).** This covers the flagged states and accelerated scorecards together. Use the checksums to distinguish submissions from earlier versions.
 
+**Use −0.024498109 ± 0.000000408 Ha/e for research on the audited #39 state.** Both independent samplers passed with 65,536 samples each in [research-stable 2.2](audit/followup/README.md#full-research-pairs). The second warned on R-hat. This result agrees with the archived accelerated estimate and the current submission. It supersedes the smaller diagnostics for these weights.
+
 **Confirmed short warm-up on closed #64.** Both original seed estimates and uncertainties match a [one-sweep replay](audit/followup/README.md#historical-seeds) to 1e−12. The 256-sweep line in the historical log is unreliable. For these weights, use the [full research-stable pair](audit/followup/64-pair.json) of −0.64511382 ± 0.00006839 per site. The second run warned about tails. The active #109 on the same cell used different weights and its own sampler. The [actual sweep counts](audit/followup/burn_probe.json) show how the defect depends on NetKet version.
 
-**Closed #85 passed both full samplers.** The [new Hubbard pair](audit/followup/85-v22-pair.json) gave −0.19951516 ± 0.00015954 per site without warnings. This is 1.12 standard errors below the [exact expectation](audit/followup/README.md#pr-85-384-site-hubbard) of −0.199336183908284 for those weights. The submission was 2.44 errors above it. Use the exact value when evaluating this state. The six flagged open Hubbard submissions use different states.
+**Confirmed short warm-up on closed #85.** Both original energies and both uncertainties matched the [one-sweep replays](audit/followup/lattice.csv) exactly. Both one-sweep screens passed without warnings, even with the wrong number of sweeps. The [new Hubbard pair](audit/followup/85-v22-pair.json) gave −0.19951516 ± 0.00015954 per site without warnings. This is 1.12 standard errors below the [exact expectation](audit/followup/README.md#pr-85-384-site-hubbard) of −0.199336183908284 for those weights. The submission was 2.44 errors above it. Use the exact value when evaluating this state. The six flagged open Hubbard submissions use different states.
 
 **Which HEG results actually used the correction?** The [42 archived final steps](audit/followup/tuning.csv) all match the corrected build. None match the old build. Matching steps alone cannot confirm the kinetic energy. On #39 the [retained-sample replays](audit/followup/README.md#do-the-retained-energies-reproduce) with the corrected kernel reproduced both archived energies exactly. On the same seeds, the older build gave energies higher by 2.26 and 2.20 µHa per electron. For #249 both corrected energies also match exactly, while the older build gave energies lower by 0.87 and 2.09 µHa per electron. This supports retaining the archived numbers as accelerated evidence. It does not confirm the other sampler.
 
@@ -14,7 +16,7 @@ On all [6,656 fresh samples across 26 HEG checkpoints](audit/followup/sampled_he
 
 **Reproducing Q-04.** The 110 accelerated scorecards match 55 archived parameter sets. Fifteen have since been replaced on their PRs. Use `python "$INDEX/library/recheck.py" PR --q04 --dir NEW` for those measurements. The [archive](audit/followup/previous_inputs.csv) recovers four more historical capped states on #40, #93, #130 and #139. Count those separately from the current entries. See the [kernel comparisons](audit/followup/previous_kernels.csv). On [58 of the 110 runs](audit/followup/burn_lengths.csv) the newer step-dependent HEG rule would continue at the historical stopping point. This comparison is separate from the lattice bug.
 
-**Before reusing a number, match the state and checkpoint.** A pull request can replace its weights. See the [per-PR audit status](audit/status.csv) for the evidence and remaining work. Use [the archived inputs](audit/checkpoints.csv) for a reproduction, and use [the current state](VERIFICATION.md) for a new result. Only QMBL can issue an official measurement.
+**Before reusing a number, match the state and checkpoint.** A pull request can replace its weights. See the [original per-PR audit status](audit/status.csv) for the earlier evidence and the [updated queue](audit/followup/queue.csv) for remaining work. Use [the archived inputs](audit/checkpoints.csv) for a reproduction, and use [the current state](VERIFICATION.md) for a new result. Only QMBL can issue an official measurement.
 
 | What the audit found | What to do |
 |---|---|
@@ -22,7 +24,7 @@ On all [6,656 fresh samples across 26 HEG checkpoints](audit/followup/sampled_he
 | The old HEG evaluator disagreed with 20 open and two closed PRs on the fixed configurations. The corrected evaluator matched all 22 on log amplitude, phase and total kinetic energy. | Use the [corrected kernel](https://github.com/jjoshua2/open-problems/tree/ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9/research/fast-heg) for research. Validate the actual run against the packaged state, including total kinetic energy. |
 | Two exact Ising controls were rerun with the full warm-up. | Use these to test a new environment. They cannot establish mixing on larger lattices. |
 
-**All 44 flagged open checkpoints now have fresh energy estimates.** Three have accelerated pairs with 65,536 configurations per sampler. The others use smaller diagnostics with the current operator or independent checks against it. **All 44 still need a standard pair** before using their reported precision. The two standard pairs below are exact controls. No submitted result changed.
+**All 44 flagged open checkpoints now have fresh energy estimates.** Three have accelerated pairs with 65,536 configurations per sampler. The others use smaller diagnostics with the current operator or independent checks against it. The new #39 pair supersedes its diagnostic. **19 HEG and 24 lattice checkpoints still need a standard pair.** The two exact controls and the closed #64 and #85 pairs are separate. No submission changed.
 
 **Where to spend the next full runs**
 
@@ -124,6 +126,8 @@ The original scan left the effective warm-up on closed lattice entries #64 and #
 [Full cards, diagnostics and plans](audit/runs/) · [Sampler results](audit/measurements.csv) · [Spin checks](audit/spin.csv)
 
 ### Standard research pairs
+
+[The three full follow-up pairs](audit/followup/README.md#full-research-pairs) used research-stable 2.2. The earlier controls below used 2.1.
 
 [Control #67](audit/runs/67-strict.json) and [control #68](audit/runs/68-strict.json) passed again on [research-stable 2.1](https://github.com/jjoshua2/verifier/commit/71ff5a2be62c46ebd2417a82a247acbdadc0601e). The same seeds reproduced both energies. Count each control once. The new output includes `unreliable_sigma_seeds`, replaces non-finite diagnostics with null and records the affected fields. Invalid estimates disqualify the result.
 
@@ -253,15 +257,15 @@ A [separate #183 experiment](audit/runs/183-screen.json) used the second sampler
 
 ## Remaining work
 
-Use [the queue](audit/checkpoints.csv) for **standard, same-checkpoint research pairs** on the 20 flagged open HEG and 24 flagged open lattice entries. The two exact controls and the closed #181 and #358 are separate. Check live weights before making a statement about a current PR. Look for the latest dated log alongside this snapshot. The CPU checks here establish neither an official energy nor a leaderboard improvement.
+Use [the recheck queue](audit/followup/queue.csv) for **standard, same-checkpoint research pairs** on the remaining 19 HEG and 24 lattice entries from the original open set. The two exact controls and the closed #181 and #358 are separate. Check live weights before making a statement about a current PR. Look for the latest dated log alongside this snapshot. The CPU checks here establish neither an official energy nor a leaderboard improvement.
 
-The standard #39 CPU run completed only part of the first sampler in the time available. The first 8,192 draws took about 48 minutes. That pace would exceed the four-hour sampler budget. No partial standard result was used. All six Hubbard entries still need standard pairs. The recovered #318 weights matched both the Git object ID and the submission SHA-256.
+The initial #39 CPU screen reached 8,192 draws in about 48 minutes. A separate attempt under memory pressure stopped at 36,864 draws. We restarted both measurements with smaller batches and a longer time limit. Only the complete [2.2 pair](audit/followup/39-v22-pair.json) contributes to the research estimate. All six Hubbard entries still need standard pairs. The recovered #318 weights matched both the Git object ID and the submission SHA-256.
 
 All 18 spin states have independent diagnostics. All still need standard pairs.
 
 ## Verifier regression tests
 
-The [2.2 follow-up](audit/followup/README.md) passed 83 selected verifier tests, including the full small Hubbard pair, and 41 index tests. The index checks include rejection of incomplete or inconsistent replay evidence, endpoint failures, and direct enumeration of a six-spin Hamiltonian for the independent #344 arithmetic check. The production measurements above are separate from the tests.
+The [2.2 follow-up](audit/followup/README.md) passed 83 selected verifier tests, including the full small Hubbard pair, and 42 index tests. The index checks include rejection of incomplete or inconsistent replay evidence, endpoint failures, and direct enumeration of a six-spin Hamiltonian for the independent #344 arithmetic check. The production measurements above are separate from the tests.
 
 We tested research-stable 2.1 with Python 3.13, JAX 0.8.3, FP64 and NetKet 3.23.0 on Linux CPU. The selected verifier suite passed 74 tests. The separately enabled Hubbard pair and two targeted sampler tests also passed. The Hubbard fixture used 131,072 samples per sampler and agreed with its analytically enumerated wavefunction. The burn-in regression counted 626 and 585 host calls on the two code paths, exceeding the 576 proposal calls needed for 40 warm-up and eight retained sweeps. The index passed 16 tests, including the helper that compares identical-length warm-up windows. The rest of the upstream suite was outside this test run.
 
