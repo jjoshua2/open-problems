@@ -19,12 +19,14 @@ class Bridge(State):
         if not np.isfinite(o).all():raise ArithmeticError('invalid component')
         return o
 
-def measure(ly,repeat=False):
+def measure(ly,repeat=False,envelope=False):
     assert not repeat or ly==16
-    tag="rep" if repeat else "bridge"
+    if repeat and envelope:raise ValueError('choose one protocol')
+    tag="newenv" if envelope else ("rep" if repeat else "bridge")
     if not __debug__:raise RuntimeError('Assertions required')
     f=np.load(f'{tag}{ly}_draws.npz')
     st=Bridge(load(ly));seed=int(f['seed'])
+    if envelope:assert seed=={16:84061,32:84067}[ly] and len(f['accept'])==272
     X=f['X'];stride=4
     assert X.shape==(80,40,ly*6)
     rows=np.arange(0,len(X),stride)[:,None]+np.random.default_rng(seed+20000).integers(stride,size=(len(X)//stride,X.shape[1]))
@@ -57,4 +59,4 @@ def measure(ly,repeat=False):
         np.savez_compressed(tmp,X=u,x=x,y=z[20:],rows=rows[b],m=m[b],seed=seed,stride=stride,err=err,**meta)
         tmp.replace(fn)
         print('saved',fn,'max_log',err,flush=True)
-if __name__=='__main__':measure(int(sys.argv[1]),"--repeat" in sys.argv)
+if __name__=='__main__':measure(int(sys.argv[1]),"--repeat" in sys.argv,"--envelope" in sys.argv)
