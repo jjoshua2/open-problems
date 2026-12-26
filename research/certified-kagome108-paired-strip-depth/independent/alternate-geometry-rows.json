@@ -1,0 +1,376 @@
+{
+  "geoms": [
+    {
+      "L": 4,
+      "n": 12,
+      "N": 48,
+      "internal": 68,
+      "selected": 12,
+      "outer": 16,
+      "triangles": 32
+    },
+    {
+      "L": 6,
+      "n": 12,
+      "N": 108,
+      "internal": 153,
+      "selected": 9,
+      "outer": 54,
+      "triangles": 72
+    },
+    {
+      "L": 8,
+      "n": 12,
+      "N": 192,
+      "internal": 272,
+      "selected": 24,
+      "outer": 88,
+      "triangles": 128
+    },
+    {
+      "L": 6,
+      "n": 18,
+      "N": 108,
+      "internal": 162,
+      "selected": 18,
+      "outer": 36,
+      "triangles": 72
+    },
+    {
+      "L": 12,
+      "n": 18,
+      "N": 432,
+      "internal": 648,
+      "selected": 36,
+      "outer": 180,
+      "triangles": 288
+    }
+  ],
+  "root": [
+    {
+      "L": 6,
+      "N": 108,
+      "out": [
+        {
+          "n": 1,
+          "counts": [
+            1,
+            1,
+            1
+          ],
+          "rootedMultiplicity": 3,
+          "total": 3,
+          "classes": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "n": 2,
+          "counts": [
+            4,
+            4,
+            4
+          ],
+          "rootedMultiplicity": 12,
+          "total": 9,
+          "classes": [
+            [
+              1,
+              9
+            ]
+          ]
+        },
+        {
+          "n": 3,
+          "counts": [
+            14,
+            14,
+            14
+          ],
+          "rootedMultiplicity": 42,
+          "total": 28,
+          "classes": [
+            [
+              3,
+              24
+            ],
+            [
+              7,
+              4
+            ]
+          ]
+        },
+        {
+          "n": 4,
+          "counts": [
+            48,
+            48,
+            48
+          ],
+          "rootedMultiplicity": 144,
+          "total": 90,
+          "classes": [
+            [
+              13,
+              60
+            ],
+            [
+              15,
+              30
+            ]
+          ]
+        },
+        {
+          "n": 5,
+          "counts": [
+            165,
+            165,
+            165
+          ],
+          "rootedMultiplicity": 495,
+          "total": 297,
+          "classes": [
+            [
+              86,
+              144
+            ],
+            [
+              87,
+              72
+            ],
+            [
+              117,
+              72
+            ],
+            [
+              235,
+              9
+            ]
+          ]
+        }
+      ],
+      "triangles": 72,
+      "bonds": 216
+    },
+    {
+      "L": 12,
+      "N": 432,
+      "out": [
+        {
+          "n": 1,
+          "counts": [
+            1,
+            1,
+            1
+          ],
+          "rootedMultiplicity": 3,
+          "total": 3,
+          "classes": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "n": 2,
+          "counts": [
+            4,
+            4,
+            4
+          ],
+          "rootedMultiplicity": 12,
+          "total": 9,
+          "classes": [
+            [
+              1,
+              9
+            ]
+          ]
+        },
+        {
+          "n": 3,
+          "counts": [
+            14,
+            14,
+            14
+          ],
+          "rootedMultiplicity": 42,
+          "total": 28,
+          "classes": [
+            [
+              3,
+              24
+            ],
+            [
+              7,
+              4
+            ]
+          ]
+        },
+        {
+          "n": 4,
+          "counts": [
+            48,
+            48,
+            48
+          ],
+          "rootedMultiplicity": 144,
+          "total": 90,
+          "classes": [
+            [
+              13,
+              60
+            ],
+            [
+              15,
+              30
+            ]
+          ]
+        },
+        {
+          "n": 5,
+          "counts": [
+            165,
+            165,
+            165
+          ],
+          "rootedMultiplicity": 495,
+          "total": 297,
+          "classes": [
+            [
+              86,
+              144
+            ],
+            [
+              87,
+              72
+            ],
+            [
+              117,
+              72
+            ],
+            [
+              235,
+              9
+            ]
+          ]
+        }
+      ],
+      "triangles": 288,
+      "bonds": 864
+    },
+    {
+      "L": 14,
+      "N": 588,
+      "out": [
+        {
+          "n": 1,
+          "counts": [
+            1,
+            1,
+            1
+          ],
+          "rootedMultiplicity": 3,
+          "total": 3,
+          "classes": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "n": 2,
+          "counts": [
+            4,
+            4,
+            4
+          ],
+          "rootedMultiplicity": 12,
+          "total": 9,
+          "classes": [
+            [
+              1,
+              9
+            ]
+          ]
+        },
+        {
+          "n": 3,
+          "counts": [
+            14,
+            14,
+            14
+          ],
+          "rootedMultiplicity": 42,
+          "total": 28,
+          "classes": [
+            [
+              3,
+              24
+            ],
+            [
+              7,
+              4
+            ]
+          ]
+        },
+        {
+          "n": 4,
+          "counts": [
+            48,
+            48,
+            48
+          ],
+          "rootedMultiplicity": 144,
+          "total": 90,
+          "classes": [
+            [
+              13,
+              60
+            ],
+            [
+              15,
+              30
+            ]
+          ]
+        },
+        {
+          "n": 5,
+          "counts": [
+            165,
+            165,
+            165
+          ],
+          "rootedMultiplicity": 495,
+          "total": 297,
+          "classes": [
+            [
+              86,
+              144
+            ],
+            [
+              87,
+              72
+            ],
+            [
+              117,
+              72
+            ],
+            [
+              235,
+              9
+            ]
+          ]
+        }
+      ],
+      "triangles": 392,
+      "bonds": 1176
+    }
+  ],
+  "match": true
+}

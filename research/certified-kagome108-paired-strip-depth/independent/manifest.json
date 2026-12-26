@@ -1,0 +1,13 @@
+{
+  "scope": "Independent full PASS finite108 18-spin seam upper/depth and controls",
+  "author": "fc9ddf0b02f0db82f61ac8ec4e066077b7f93b40",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "87b57e532b1713489ac67bfc4e058c7e30076027",
+    "alternate-contraction.js": "8990b9232b2a6485c51b6c3f9ccd7dcdf73ed338",
+    "alternate-contractions.json": "b07ec57f85ac136c9bcfed7583d7b9e2b965c511",
+    "alternate-bounds-replay.json": "7c67a7a9badf327936c5cc6c9bcfcba5c5f6dba3",
+    "alternate-geometry.js": "9c090495ea1e2a89b9b11ab8edaf2a8f28efc2a1",
+    "alternate-geometry-rows.json": "b984a446d41b2b7ffaa60c039d54f56da4ae11fd",
+    "fresh-source-ledger.json": "f93ff247808322ed78d1c1a5c9a04c6086a56cec"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "lowerSha": "767c4c1b8b883281413ea4dde6f8dca57e3fb7ae",
+  "lower": [
+    "Heisenberg/kagome-12x12_432_P,-111499/250000,-12041892/15625,-0.445996,-770.681088,1728,ENT16K-CORRECTED,\"ready, Claude witness with independently corrected rounding and exact geometry\",\"Corrected Kagome entropy floor, 11 finite geometries (2026-12-25 UTC)\",5764,4,afac819995eadbe2fd1921ac75a41ad3f7d1f3f3,https://github.com/jjoshua2/open-problems/blob/80b0700f255e7079ede9bd948461ba55bb1c40db/CERTIFIED_LOWER_BOUNDS.md#L5764",
+    "Heisenberg/kagome-6x6_108_P,-111499/250000,-3010473/15625,-0.445996,-192.670272,432,ENT16K-CORRECTED,\"ready, Claude witness with independently corrected rounding and exact geometry\",\"Corrected Kagome entropy floor, 11 finite geometries (2026-12-25 UTC)\",5761,3,afac819995eadbe2fd1921ac75a41ad3f7d1f3f3,https://github.com/jjoshua2/open-problems/blob/80b0700f255e7079ede9bd948461ba55bb1c40db/CERTIFIED_LOWER_BOUNDS.md#L5761",
+    "Heisenberg/kagome-8x8_192_P,-111499/250000,-5351952/15625,-0.445996,-342.524928,768,ENT16K-CORRECTED,\"ready, Claude witness with independently corrected rounding and exact geometry\",\"Corrected Kagome entropy floor, 11 finite geometries (2026-12-25 UTC)\",5762,4,afac819995eadbe2fd1921ac75a41ad3f7d1f3f3,https://github.com/jjoshua2/open-problems/blob/80b0700f255e7079ede9bd948461ba55bb1c40db/CERTIFIED_LOWER_BOUNDS.md#L5762"
+  ],
+  "upperSha": "158b909e1ce4e4da38532bc3a24c2d3d9f2b1445",
+  "upper": [],
+  "physicalSha": "413d71c9988b24e4996237b6aa28bfd07ed96f63",
+  "physical": [
+    "### Actual finite kagome108 spin spectral contrasts and reusable exact kernel",
+    "[Proof, source, controls and independent audit](research/methods/exact-finite-spectral-kernel-kagome108/README.md) · [Exact rows](research/methods/exact-finite-spectral-kernel-kagome108/results.json) · [Independent audit](research/methods/exact-finite-spectral-kernel-kagome108/INDEPENDENT_AUDIT.md). On actual periodic 108-site kagome (216 edges, independently checked literal geometry and source b96827b002e2b240e4c5f6b6a264b0805291d22a), full-spin Gibbs SU(2), matching/free-energy anchor e<0 and "
+  ]
+}

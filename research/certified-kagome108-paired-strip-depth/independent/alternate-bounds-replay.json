@@ -1,0 +1,50 @@
+{
+  "vector": [
+    {
+      "n": 12,
+      "len": 924,
+      "max": 180994274,
+      "vectorHabsBound": "9230707974",
+      "int64": true
+    },
+    {
+      "n": 18,
+      "len": 48620,
+      "max": 63470783,
+      "vectorHabsBound": "5141133423",
+      "int64": true
+    }
+  ],
+  "replay": [
+    {
+      "n": 12,
+      "L": 4,
+      "ok": true,
+      "cache": 215
+    },
+    {
+      "n": 12,
+      "L": 6,
+      "ok": true,
+      "cache": 70
+    },
+    {
+      "n": 12,
+      "L": 8,
+      "ok": true,
+      "cache": 70
+    },
+    {
+      "n": 18,
+      "L": 6,
+      "ok": true,
+      "cache": 215
+    },
+    {
+      "n": 18,
+      "L": 12,
+      "ok": true,
+      "cache": 70
+    }
+  ]
+}

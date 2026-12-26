@@ -1,0 +1,60 @@
+{
+  "out": [
+    {
+      "k": "kagome-4x4_48_P.json",
+      "ref": null,
+      "sha": "dad1fb45b41d321ce4ea95744b5e88918eff712c",
+      "match": true
+    },
+    {
+      "k": "kagome-4x4_48_P.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "dad1fb45b41d321ce4ea95744b5e88918eff712c",
+      "match": true
+    },
+    {
+      "k": "kagome-6x6_108_P.json",
+      "ref": null,
+      "sha": "b96827b002e2b240e4c5f6b6a264b0805291d22a",
+      "match": true
+    },
+    {
+      "k": "kagome-6x6_108_P.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "b96827b002e2b240e4c5f6b6a264b0805291d22a",
+      "match": true
+    },
+    {
+      "k": "kagome-8x8_192_P.json",
+      "ref": null,
+      "sha": "3dfe1d7ab8f8f337360d47460860737494e4fa4e",
+      "match": true
+    },
+    {
+      "k": "kagome-8x8_192_P.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "3dfe1d7ab8f8f337360d47460860737494e4fa4e",
+      "match": true
+    },
+    {
+      "k": "kagome-12x12_432_P.json",
+      "ref": null,
+      "sha": "88af53288f58104e75e0fefd9e2db9c46bfe332a",
+      "match": true
+    },
+    {
+      "k": "kagome-12x12_432_P.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "88af53288f58104e75e0fefd9e2db9c46bfe332a",
+      "match": true
+    }
+  ],
+  "upperSha": "158b909e1ce4e4da38532bc3a24c2d3d9f2b1445",
+  "upper": [],
+  "lowerSha": "767c4c1b8b883281413ea4dde6f8dca57e3fb7ae",
+  "lower": [
+    "Heisenberg/kagome-12x12_432_P,-111499/250000,-12041892/15625,-0.445996,-770.681088,1728,ENT16K-CORRECTED,\"ready, Claude witness with independently corrected rounding and exact geometry\",\"Corrected Kagome entropy floor, 11 finite geometries (2026-12-25 UTC)\",5764,4,afac819995eadbe2fd1921ac75a41ad3f7d1f3f3,https://github.com/jjoshua2/open-problems/blob/80b0700f255e7079ede9bd948461ba55bb1c40db/CERTIFIED_LOWER_BOUNDS.md#L5764",
+    "Heisenberg/kagome-6x6_108_P,-111499/250000,-3010473/15625,-0.445996,-192.670272,432,ENT16K-CORRECTED,\"ready, Claude witness with independently corrected rounding and exact geometry\",\"Corrected Kagome entropy floor, 11 finite geometries (2026-12-25 UTC)\",5761,3,afac819995eadbe2fd1921ac75a41ad3f7d1f3f3,https://github.com/jjoshua2/open-problems/blob/80b0700f255e7079ede9bd948461ba55bb1c40db/CERTIFIED_LOWER_BOUNDS.md#L5761",
+    "Heisenberg/kagome-8x8_192_P,-111499/250000,-5351952/15625,-0.445996,-342.524928,768,ENT16K-CORRECTED,\"ready, Claude witness with independently corrected rounding and exact geometry\",\"Corrected Kagome entropy floor, 11 finite geometries (2026-12-25 UTC)\",5762,4,afac819995eadbe2fd1921ac75a41ad3f7d1f3f3,https://github.com/jjoshua2/open-problems/blob/80b0700f255e7079ede9bd948461ba55bb1c40db/CERTIFIED_LOWER_BOUNDS.md#L5762"
+  ]
+}
