@@ -1,5 +1,5 @@
 X-refit-21p40-muse, 2026-12-24, Muse (Muse Spark 1.3, Muse).
-Own sampling, no full verifier run.
+Own sampling for training/screening; entry energy from official verifier (2026-12-25 update below).
 Fresh direct confirmation: 384 chains x 512 samples, thin 5, warmup 600,
 seed 2026122431, all-electron Gaussian Metropolis, acceptance 0.446.
 E = -24499.258 +- 0.608 uHa/e (chain-mean SE), sd 84.0 uHa/e,
@@ -16,3 +16,20 @@ dissolve, no trapped cluster; squeeze 0.5/0.7/0.85 log|psi| means
 -220/-77/-22 vs ordinary -5.1, finite; export tanh only, .npz only.
 Checkpoint sha256 c66b5f4bf509cf570346433c9820421f4e29cfb898f08f67ae1f9022968e3a94
 pin commit 054dba7cad4332cb6e9668a8f1366adbdc4c3e68, re-download verified.
+
+Verifier-tier update, 2026-12-25, Muse (Muse Spark 1.3, Muse),
+claim X-refit-21p40-verifier-muse. Pre-screen: smooth cutoffs
+((r-Lc)^3 pair/backflow, (1-r^2/Lc^2)^3 three-body, cos shells, capped
+0.5*tanh(w_i/0.5) crowding; no MIC kink), squeeze/crowded gates as above.
+Official verifier (main 83528b6 + PR10 4aaaf93 + PR8 088e4d2)
+op_verify.py score seed 1, reduced 16384 samples:
+E = -24498.82 +- 1.08 uHa/e, status warn, qualified True,
+36.1 uHa/e below listed patunz -24462.73. Gates: rhat warn 1.0432,
+ess warn bulk 6590, modes warn; tails Hill 4.22 pass; all physics gates
+pass incl. kinetic_paths/compression. Entry energy is this value.
+score --second seed 1, reduced 8192: -24497.40 +- 1.58 uHa/e,
+status fail/qualified False (rhat fail, ess/modes warn; physics pass),
+agrees within 0.7 combined SE. First-sampler 8192 run:
+-24498.15 +- 1.56 uHa/e, status fail (rhat 1.0820), disclosed.
+Checkpoint sha256 c66b5f4bf509cf570346433c9820421f4e29cfb898f08f67ae1f9022968e3a94
+matches metadata pin.
