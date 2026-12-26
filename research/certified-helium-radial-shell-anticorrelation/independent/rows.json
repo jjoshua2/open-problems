@@ -1,0 +1,58 @@
+{
+  "Pterms": 455,
+  "sq": 2925,
+  "ordered": 349,
+  "rows": [
+    {
+      "R": "1/4",
+      "negative": false,
+      "positive": false
+    },
+    {
+      "R": "1/2",
+      "negative": true,
+      "positive": false
+    },
+    {
+      "R": "3/4",
+      "negative": true,
+      "positive": false
+    },
+    {
+      "R": "1",
+      "negative": true,
+      "positive": false
+    },
+    {
+      "R": "5/4",
+      "negative": true,
+      "positive": false
+    },
+    {
+      "R": "3/2",
+      "negative": true,
+      "positive": false
+    },
+    {
+      "R": "2",
+      "negative": false,
+      "positive": false
+    },
+    {
+      "R": "5/2",
+      "negative": false,
+      "positive": false
+    },
+    {
+      "R": "3",
+      "negative": false,
+      "positive": false
+    },
+    {
+      "R": "4",
+      "negative": false,
+      "positive": false
+    }
+  ],
+  "strictNegative": 5
+}

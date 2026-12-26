@@ -1,0 +1,24 @@
+{
+  "status": "author exact hosted pending peer",
+  "files": {
+    "README.md": "1a4b49cc0974f6078dc8a1171686118baa0a8fcf",
+    "verify.js": "7fdced5f887d134d1e6b09d1ad3d4b1d094970b4",
+    "rows.json": "1f7b7b0553d14b4bc94c66212f95b2b99ee95d94",
+    "source-readback.json": "1de9ae8d3a5f5e92e885aab252018f008a37306c",
+    "current-ledger-readback.json": "fdc0a8c6fa38ba8b7bde12a4493d5ec366c53b3c",
+    "old_analytic_cert.json": "8e17f0e9ba348a35d2c4e26be090d4d97d98d7cb",
+    "anchor.json": "2569df4318ee9f54c41fdfd8336e9020a1197505",
+    "prior-angular-rows.json": "4174066240ae3fc15ffda350c305892f2e5b17f9",
+    "SOURCE_LICENSE": "b4ef87f2b60a214ca3eb2819f899940fb1ef0c2b"
+  },
+  "counts": {
+    "rows": 10,
+    "strictNegative": 5,
+    "strictPositive": 0,
+    "nonwins": 5
+  },
+  "dependency": {
+    "author": "3c7367cdd66e6d375ff5d3b259871f2fe567d8a6",
+    "peer": "b59ac02176fc98a03f5573fa5dfeca1cea7dcebc"
+  }
+}
