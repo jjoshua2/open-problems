@@ -2215,3 +2215,38 @@ Actual balanced half-filled spinful AP32/O32/AP504 at t=U=1,w=5,g=4. Exact unifo
 | HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 54 | 0.999195850948 | exact certified ground-projector upper |
 | HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 55 | 0.999695465801 | exact certified ground-projector upper |
 | HubbardHolstein/chain_504_A_e504_U1_w5_g4 | 56 | 0.999952458911 | exact certified ground-projector upper |
+
+## Actual finite P30 Holstein full momentum excitation gap and phonon-cloud projectors
+
+Actual finite P30 periodic Holstein chain fixed one spinless electron t=1,ω=.5,literal g=.994987437107, no zero point. From already-audited full-oscillator E interval [−2.777270576150,−2.777270256437] and k0 pole−2.62, independent full Gen17 norm361639 and all61 q chunks exactly match, variance/(pole−U)^2 yields trace distance <.001426. Physical bare total count and relative electron-phonon location projectors; union uses single error. Nonlinear modulus comparison of k-sector retains vacuum hopping self-loop, c≥.04370 for every k≠0 by rational π/cosine; rank-two Δ=.15727,c=.04370,p≥.3200 yields shifted trace711/4000 and determinant4963/6250000000>0 for s=.01161. All30 momenta covered, unique global ground in k0, actual full finite fixed-one-electron first excitation gap≥.01161t. Conservative scalar .01162 fails det−24583/25000000000, not upper on actual gap. No bulk gap, effective mass, phase, or change to prior actual energy bounds. [Independent proof and exact replay](research/certified-Holstein-P30-finite-momentum-gap-phonon-projectors/INDEPENDENT_AUDIT.md).
+
+| Instance | Observable | Certified interval or lower |
+|---|---|---:|
+| Holstein/chain_30_P_f1_w0.5_g0.994987 | Actual finite full first excitation gap, fixed one-electron sector | ≥.01161 t |
+| Holstein/chain_30_P_f1_w0.5_g0.994987 | Bare phonon vacuum probability | [.320013,.322866] |
+| Holstein/chain_30_P_f1_w0.5_g0.994987 | Exactly one phonon total at electron's relative site | [.194732,.197585] |
+| Holstein/chain_30_P_f1_w0.5_g0.994987 | Exactly one phonon total at either adjacent relative site | [.078765,.081618] |
+| Holstein/chain_30_P_f1_w0.5_g0.994987 | Disjoint union of above three bare phonon events | [.596364,.599217] |
+
+## Actual finite O64 transverse Ising boundary-local field and ordinary bond negativity
+
+Actual finite O64 h3 8×8 open Pauli transverse Ising, 112 physical NN bonds, exact independently certified active U−3.163800866238/site, no change to energy ledger. GKS/Trotter comparison upon ferromagnetic bond deletion bounds corner/edge local X via exact 2×3 cluster field secants and auxiliary gap≥3. That gap is ONLY auxiliary cluster, not actual O64 gap. Entropy via subadditivity and anticommuting X_i, Z_iZ_j tangent tightened iteratively with exact rational bounds. Sum decomposable ordinary two-qubit negativity witness; at ground mean≥.036211153347 and count≥9 vs old7 (at least 2 inequivalent D4 edge orbits, not specified individual bonds or disjoint pairs). T=.05 count≥6 versus old3 (same-U entropy/no boundary cap gives4; boundary cap+ln2 alone5); T=.10 count≥2 vs old0 (same-U entropy/no cap0; boundary cap+ln2 1); continuous 0≤T≤.127 positive via fixed Tmax bounds, not monotonicity, .128/.129/.130 and through .22 nonwins retained. 23 grid×4 and6 fine×2 rational iterations, all exact, prior/ln2/no-cap controls and finite category grid 7627 feasible positive weights no gain; no general optimality claim. No TDL/phase/critical temperature/physical gap. [Exact author+peer and all boundary/thermal/negative controls](research/certified-TFI-O64-local-field-negativity/INDEPENDENT_AUDIT.md).
+
+| Instance | Tmax/J (ground at0, sufficient all T≤Tmax) | Mean NN negativity lower (exact) | Entangled physical NN count lower |
+|---|---:|---:|---:|
+| TFIsing/square_64_O_3 | 0/1 | 36211153347/1000000000000 | 9 |
+| TFIsing/square_64_O_3 | 1/100 | 33477935681/1000000000000 | 8 |
+| TFIsing/square_64_O_3 | 1/50 | 30727505347/1000000000000 | 7 |
+| TFIsing/square_64_O_3 | 3/100 | 6989968931/250000000000 | 7 |
+| TFIsing/square_64_O_3 | 1/25 | 25175051231/1000000000000 | 6 |
+| TFIsing/square_64_O_3 | 1/20 | 5593264451/250000000000 | 6 |
+| TFIsing/square_64_O_3 | 3/50 | 488847511/25000000000 | 5 |
+| TFIsing/square_64_O_3 | 7/100 | 16717617453/1000000000000 | 4 |
+| TFIsing/square_64_O_3 | 2/25 | 13864214711/1000000000000 | 4 |
+| TFIsing/square_64_O_3 | 9/100 | 2198748539/200000000000 | 3 |
+| TFIsing/square_64_O_3 | 1/10 | 8106208229/1000000000000 | 2 |
+| TFIsing/square_64_O_3 | 11/100 | 1300426409/250000000000 | 2 |
+| TFIsing/square_64_O_3 | 3/25 | 228021641/100000000000 | 1 |
+| TFIsing/square_64_O_3 | 1/8 | 406561171/500000000000 | 1 |
+| TFIsing/square_64_O_3 | 63/500 | 259585973/500000000000 | 1 |
+| TFIsing/square_64_O_3 | 127/1000 | 56273631/250000000000 | 1 |

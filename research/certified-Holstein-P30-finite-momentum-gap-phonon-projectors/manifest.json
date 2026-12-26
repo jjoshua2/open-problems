@@ -1,0 +1,14 @@
+{
+  "status": "independent PASS actual full finite momentum gap and projector intervals",
+  "priorCommit": "a79e2a1a9cce55bb951e2f559e6a6d6c6ae358a2",
+  "priorArchive": "research/certified-Holstein-P30-full-oscillator-quotient-Temple",
+  "audit": "75be39a764eee514c449ebad64e6789958935ea4",
+  "checker": "b8e67b6655ea3f662529df840a52b20b4a6ac760",
+  "results": "e72ad142e247a5935e2a3caced763a9c479972b0",
+  "source": "78d20e629ae9a792c19e3083b54c39a39240dd1c",
+  "gap": "0.01161",
+  "controls": {
+    "negativeShift": "0.01162",
+    "det": "-24583/25000000000"
+  }
+}

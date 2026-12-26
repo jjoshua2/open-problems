@@ -1,0 +1,23 @@
+{
+  "status": "independent PASS material strict upper and all literal/numeric controls",
+  "author": "64f4baeb370dbb5860d500e4afa72066d732d072",
+  "audit": "759934dea10f99b4293bdaefec30045590f948ab",
+  "checker": "1df08d07e3ac306b27a34c2e7648178a7e0b45c0",
+  "rows": "370e2ed38473c32b53cd0f61b764e63bf260c177",
+  "numeric": "1d935ada060df65369749a293bcfe75bd8a5a114",
+  "source": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+  "upper": "-3.163800866238",
+  "partitionRefs": {
+    "0": "d537b83d3b778a9d17ec53e7c4500d88ebe22f0b",
+    "1": "10087a0a0033de7e6ec715d43238c4ed250f00fd",
+    "2": "b07c46837cb4d118c84dae35dd707a094c141ad8",
+    "3": "bf290d2aa5c32a7f1d583c07a45f36b4cf751cc4",
+    "9": "f8a6ae43616a8554df64543518999f7b59ebdb56",
+    "10": "7c30a0167474c1f4656ff82eba96d40afc3323f6",
+    "11": "a5f2081274684e09d949585f736a3e9d30fb3bf0",
+    "18": "379c243af57f3adc29212fab0347cd937e3d6969",
+    "19": "eab5a8495e8a842f4c8eb9fca2b8bc44e68192a0",
+    "27": "9231328a43dc871148950e10f5daa66ddb0f8c0d",
+    "-1": "ee1b5d0850eb900a896dfc5ac82a0e4d73245477"
+  }
+}
