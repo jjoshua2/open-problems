@@ -1,0 +1,29 @@
+{
+  "out": [
+    {
+      "path": "research/certified-heg2d-singular-pair-harmonic-nearest/certificates.json",
+      "sha": "eecfa88e58b65163f68f071f68aa6bd6172d772d",
+      "live": true
+    },
+    {
+      "path": "research/certified-heg2d-singular-pair-harmonic-nearest/independent/INDEPENDENT_AUDIT.md",
+      "sha": "75b8af27ddb33ff55394259f53749a0c23dacfe1",
+      "live": true
+    },
+    {
+      "path": "research/certified-heg2d-tail-safe-dual-coordination/INDEPENDENT_AUDIT.md",
+      "sha": "9def9be5bbf7774163ad03e2e9b5a82854eec06e",
+      "live": true
+    },
+    {
+      "path": "research/certified-heg2d-airr-positive-neighbor-shell/README.md",
+      "sha": "92caceda64bcc1897cf4c44ef003a9a5ab92bfba",
+      "live": true
+    }
+  ],
+  "liveRegistry": "297d1982993315b901a8eff7d2acd5e15a6f0938",
+  "lines": [
+    "Four improved exact signed Schwinger–Laguerre witnesses in Lluis Eriksson's AIRR class (MIT companion c0417407...), all40 stationary-root brackets and24 full radial interval bounds checked by independent recurrence/Sturm/Mills/Bernstein; 20 prior invalid vectors preserved with exact counterexamples. Best C≤1.106103066708 vs 1.106103248757836, slack above certified triangular trial c*=1.106102586708 shrinks to 4.8e−7. Shared ordered core/inter-shell and both-sign reciprocal defect reserve. With a=sqrt(2π/√3)rs, TDL first then dilution, scaled near-ground error vanishing: fraction of points with no neighbor≤αa, no neighbor in closed [1.15a,1.55a], and at least 1/2/3/4/5 neighbors in (αa,1.15a) ≥.942059113570/.925029133491/.893765516260/.805298741885/.326691165034 (α=.97/.97/.976/.976/.98 independently). Prior .935641131775/.917706014574/.883134734688/.782343411766/.256695088209. At α=.97, all-retained angular-separated >45° 4–7/5–7 near-neighbor fraction ≥.682435575930/.150484613161; mean ordered near neighbors at α=.976 ≥4.347902800623 vs4.236393975605. 112 fractions and2464 mean rows replay exactly by two angle methods; all use one witness's common slack, different α conclusions not joint. All73 finite energy nonwins, ledger unchanged. No Wigner phase, long-range order, fixed-density tiny bounds or priority claim. [Proof, source attribution, independent audit and archive](research/certified-heg2d-tail-safe-dual-coordination/INDEPENDENT_AUDIT.md).",
+    "Compatible triangular TDL first, then dilute with vanishing scaled near-ground excess; earlier rigorous point trial, no actual ground lattice presumed. At shared slack .00000048, selected b=1.902, λ=.00114861, inverse-plus-reciprocal-hinge upper19173932/36410937; harmonic mean ≥36410937/19173932≈1.8989812313927 r_s (arithmetic also ≥). This is >.997 of the hypothetical triangular nearest length—not concentration, all-pair uniformity, actual crystalline structure, phase or Wigner transition. At b=.5 shared singular I+J≤48000000000000000/24245085263521220673257; small-b bound alone does not force zero contact/uniform integrability. Finite and TDL scopes separate, no energy change."
+  ]
+}

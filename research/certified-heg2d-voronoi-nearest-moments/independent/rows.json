@@ -1,0 +1,13 @@
+{
+  "checks": 19557,
+  "rowCounts": {
+    "strict": 10,
+    "disk": 22,
+    "closeNonwins": 14
+  },
+  "degree6": "8552593214096749/20000000000000000",
+  "spread": "23960864259104731/1000000000000000000",
+  "piIdentity": "atan(1/2)+atan(1/3)=pi/4",
+  "all80F": true,
+  "tail": true
+}

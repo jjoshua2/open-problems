@@ -1,0 +1,10 @@
+{
+  "status": "author exact pending independent peer",
+  "files": {
+    "README.md": "3b959ef432a9f800a22830a11dfa70a09f7899f6",
+    "verify.js": "76394a7a11a05088bfaeed34f9d81f38b388cbab",
+    "rows.json": "808b947f6c81a814eebfac9f395dc723a94d9787",
+    "sources.json": "bb96580e413a225610c9110ebec8ef264f670fa7"
+  },
+  "scope": "planar compatible TDL-first dilute nearest spread, Voronoi degree and far-tail distribution; 10 matched far wins, 14 close nonwins, no energy/phase"
+}

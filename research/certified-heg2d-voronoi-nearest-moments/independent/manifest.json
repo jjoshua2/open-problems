@@ -1,0 +1,16 @@
+{
+  "author": "e4a8451b857c351b5b3a2962044aec4736d9171a",
+  "status": "independent PASS",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "3cdffa66020830ef8f2f268c08c00f0b31d45f1c",
+    "alternate.js": "e4bbbe152c891fdaea7f94d236c9f7961e7514e8",
+    "rows.json": "8b236992ff6aee857834842a59c05e1c92ba864d",
+    "source-checks.json": "7389e345e57b7d7ce6ca0ff73423c0408b8a9da9",
+    "original-replay.json": "483441216427a8b3fb60ee4e9e05ab7aad96ef13"
+  },
+  "checks": 19557,
+  "strictFar": 10,
+  "closeNonwins": 14,
+  "diskWins": 22,
+  "scope": "compatible triangular repeated TDL first, dilute second, tagged expected fractions; no actual lattice or phase"
+}
