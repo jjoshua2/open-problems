@@ -28,3 +28,5 @@ branch: hubbard-x-heisenberg-honeycomb98-vmc-20261225
 - Direct dressed Jastrow-pair samples: best t = 0.22, -0.54274(102) per site, Pauli -212.752(398). t = 0.34: Pauli -212.037(347) and -212.276(387). All above listed -214.01909144 and merged LatticeViT -214.03695079.
 - Saved Marshall RBM: Pauli -213.552(103) and -213.588(84), about 0.45 above listed. Factor on host samples, best t = 0.22: Pauli -213.949 +- 1.201, still above listed; this is not a dressed-state sample.
 - No op_verify and no pull request.
+
+**Checkpoint 2026-12-25 22:28 ET:** still open. The direct dressed Marshall RBM sample at t = 0.22, two seeds, stopped after burn sweep 2 of 3 and produced no dressed-state energy. t = 0.15 was not run. Peak RSS printed: 797 MB. No op_verify and no pull request. Outcome remains unresolved, so the claim is not closed as failed.
