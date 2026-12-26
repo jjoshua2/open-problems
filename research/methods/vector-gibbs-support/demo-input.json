@@ -1,0 +1,530 @@
+{
+  "target": {
+    "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted",
+    "parameters": [
+      "1",
+      "4",
+      "-2"
+    ],
+    "upper": "-444390499/200000000"
+  },
+  "anchors": [
+    {
+      "id": "2:1",
+      "parameters": [
+        "1",
+        "2",
+        "-1"
+      ],
+      "L": "-14221817/7812500",
+      "shift": "0",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "-2:1",
+      "parameters": [
+        "1",
+        "-2",
+        "-1"
+      ],
+      "L": "-14221817/7812500",
+      "shift": "-2/2",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "4:1",
+      "parameters": [
+        "1",
+        "4",
+        "-1"
+      ],
+      "L": "-174054411/100000000",
+      "shift": "0",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "-4:1",
+      "parameters": [
+        "1",
+        "-4",
+        "-1"
+      ],
+      "L": "-174054411/100000000",
+      "shift": "-4/2",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "8:1",
+      "parameters": [
+        "1",
+        "8",
+        "-1"
+      ],
+      "L": "-280247487/200000000",
+      "shift": "0",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "-8:1",
+      "parameters": [
+        "1",
+        "-8",
+        "-1"
+      ],
+      "L": "-280247487/200000000",
+      "shift": "-8/2",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "12:1",
+      "parameters": [
+        "1",
+        "12",
+        "-1"
+      ],
+      "L": "-575009847/500000000",
+      "shift": "0",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "-12:1",
+      "parameters": [
+        "1",
+        "-12",
+        "-1"
+      ],
+      "L": "-575009847/500000000",
+      "shift": "-12/2",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "2:2",
+      "parameters": [
+        "1",
+        "2",
+        "-2"
+      ],
+      "L": "-175162927/62500000",
+      "shift": "0",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "-2:2",
+      "parameters": [
+        "1",
+        "-2",
+        "-2"
+      ],
+      "L": "-175162927/62500000",
+      "shift": "-2/2",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "4:2",
+      "parameters": [
+        "1",
+        "4",
+        "-2"
+      ],
+      "L": "-2503097561/1000000000",
+      "shift": "0",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "-4:2",
+      "parameters": [
+        "1",
+        "-4",
+        "-2"
+      ],
+      "L": "-2503097561/1000000000",
+      "shift": "-4/2",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "8:2",
+      "parameters": [
+        "1",
+        "8",
+        "-2"
+      ],
+      "L": "-438850463/200000000",
+      "shift": "0",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "-8:2",
+      "parameters": [
+        "1",
+        "-8",
+        "-2"
+      ],
+      "L": "-438850463/200000000",
+      "shift": "-8/2",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "12:2",
+      "parameters": [
+        "1",
+        "12",
+        "-2"
+      ],
+      "L": "-1907307267/1000000000",
+      "shift": "0",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "-12:2",
+      "parameters": [
+        "1",
+        "-12",
+        "-2"
+      ],
+      "L": "-1907307267/1000000000",
+      "shift": "-12/2",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "2:4",
+      "parameters": [
+        "1",
+        "2",
+        "-4"
+      ],
+      "L": "-1330486303/250000000",
+      "shift": "0",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "-2:4",
+      "parameters": [
+        "1",
+        "-2",
+        "-4"
+      ],
+      "L": "-1330486303/250000000",
+      "shift": "-2/2",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "4:4",
+      "parameters": [
+        "1",
+        "4",
+        "-4"
+      ],
+      "L": "-1229497391/250000000",
+      "shift": "0",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "-4:4",
+      "parameters": [
+        "1",
+        "-4",
+        "-4"
+      ],
+      "L": "-1229497391/250000000",
+      "shift": "-4/2",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "8:4",
+      "parameters": [
+        "1",
+        "8",
+        "-4"
+      ],
+      "L": "-857419103/200000000",
+      "shift": "0",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "-8:4",
+      "parameters": [
+        "1",
+        "-8",
+        "-4"
+      ],
+      "L": "-857419103/200000000",
+      "shift": "-8/2",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "12:4",
+      "parameters": [
+        "1",
+        "12",
+        "-4"
+      ],
+      "L": "-3855619069/1000000000",
+      "shift": "0",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "-12:4",
+      "parameters": [
+        "1",
+        "-12",
+        "-4"
+      ],
+      "L": "-3855619069/1000000000",
+      "shift": "-12/2",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "2:8",
+      "parameters": [
+        "1",
+        "2",
+        "-8"
+      ],
+      "L": "-2146081001/200000000",
+      "shift": "0",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "-2:8",
+      "parameters": [
+        "1",
+        "-2",
+        "-8"
+      ],
+      "L": "-2146081001/200000000",
+      "shift": "-2/2",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "4:8",
+      "parameters": [
+        "1",
+        "4",
+        "-8"
+      ],
+      "L": "-1027760157/100000000",
+      "shift": "0",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "-4:8",
+      "parameters": [
+        "1",
+        "-4",
+        "-8"
+      ],
+      "L": "-1027760157/100000000",
+      "shift": "-4/2",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "8:8",
+      "parameters": [
+        "1",
+        "8",
+        "-8"
+      ],
+      "L": "-9464528899/1000000000",
+      "shift": "0",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "-8:8",
+      "parameters": [
+        "1",
+        "-8",
+        "-8"
+      ],
+      "L": "-9464528899/1000000000",
+      "shift": "-8/2",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "12:8",
+      "parameters": [
+        "1",
+        "12",
+        "-8"
+      ],
+      "L": "-68513291/7812500",
+      "shift": "0",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    },
+    {
+      "id": "-12:8",
+      "parameters": [
+        "1",
+        "-12",
+        "-8"
+      ],
+      "L": "-68513291/7812500",
+      "shift": "-12/2",
+      "sector": "square Hubbard half-filled balanced compatible even tori, t=1, unshifted"
+    }
+  ],
+  "marginals": [
+    {
+      "coordinate": 1,
+      "lo": "3933/100000",
+      "hi": "1/4"
+    },
+    {
+      "coordinate": 2,
+      "lo": "589857/1000000",
+      "hi": "1342609/1000000"
+    }
+  ],
+  "marginalExactError": "1/1000000",
+  "objectives": [
+    {
+      "c": [
+        "0",
+        "-3",
+        "1"
+      ],
+      "weights": [
+        [
+          "2:1",
+          "1"
+        ],
+        [
+          "coord1:max",
+          "1"
+        ]
+      ],
+      "x": [
+        "-1418832657/1000000000",
+        "1/4",
+        "901559919/1000000000"
+      ]
+    },
+    {
+      "c": [
+        "0",
+        "-2",
+        "1"
+      ],
+      "weights": [
+        [
+          "2:1",
+          "1"
+        ]
+      ],
+      "x": [
+        "-1418832657/1000000000",
+        "1/4",
+        "901559919/1000000000"
+      ]
+    },
+    {
+      "c": [
+        "0",
+        "-1",
+        "1"
+      ],
+      "weights": [
+        [
+          "2:1",
+          "1/2"
+        ],
+        [
+          "coord2:min",
+          "1/2"
+        ]
+      ],
+      "x": [
+        "-1418832657/1000000000",
+        "188297081/2000000000",
+        "589857/1000000"
+      ]
+    },
+    {
+      "c": [
+        "0",
+        "1",
+        "-1"
+      ],
+      "weights": [
+        [
+          "8:8",
+          "1/12"
+        ],
+        [
+          "12:8",
+          "1/12"
+        ]
+      ],
+      "x": [
+        "-812936383/3000000000",
+        "694827651/4000000000",
+        "1587480811/1200000000"
+      ]
+    },
+    {
+      "c": [
+        "0",
+        "2",
+        "-1"
+      ],
+      "weights": [
+        [
+          "12:4",
+          "1/8"
+        ],
+        [
+          "12:8",
+          "1/8"
+        ]
+      ],
+      "x": [
+        "-706394653/4000000000",
+        "1646749031/16000000000",
+        "4914082179/4000000000"
+      ]
+    },
+    {
+      "c": [
+        "0",
+        "3",
+        "-1"
+      ],
+      "weights": [
+        [
+          "12:4",
+          "5/16"
+        ],
+        [
+          "12:8",
+          "1/16"
+        ]
+      ],
+      "x": [
+        "-706394653/4000000000",
+        "1646749031/16000000000",
+        "4914082179/4000000000"
+      ]
+    },
+    {
+      "c": [
+        "0",
+        "-5",
+        "1"
+      ],
+      "weights": [
+        [
+          "2:1",
+          "1"
+        ],
+        [
+          "coord1:max",
+          "3"
+        ]
+      ],
+      "x": [
+        "-1418832657/1000000000",
+        "1/4",
+        "901559919/1000000000"
+      ]
+    }
+  ]
+}

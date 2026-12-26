@@ -1,0 +1,18 @@
+{
+  "status": "independent PASS",
+  "author": "94d7133e0ed88f9833a7bb35da7b5cc3e42489fa",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "97cf248fcafa3179fc26d7806301f51fbff40ddc",
+    "alternate.js": "9e561c7a0dd42542cf3d8991d4347bb87aa20bba",
+    "rows.json": "b465218715455cdbcddfd1158027611a2fbdc277",
+    "sources.json": "3b1d4b6b78a4e87937b201c40dc0d93062c8b636"
+  },
+  "exact": {
+    "signedAnchors": 32,
+    "feasibleProjectedVertices": 10,
+    "heldoutDirections": 7,
+    "priorRegressions": 8,
+    "negativeControls": 4,
+    "pureMarginalNonwin": 1
+  }
+}
