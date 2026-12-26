@@ -19,7 +19,7 @@ Brought up to date on 2026-12-24 (evening) with every log written by then. Newer
 
 ## Where things stand
 
-- **736 experiments are recorded:** 198 failed, 136 helped but have been overtaken or built into something better, and 402 others.
+- **762 experiments are recorded:** 210 failed, 136 helped but have been overtaken or built into something better, and 416 others.
 - **301 pull requests with entries went upstream:** 284 are open, 17 are closed. The open ones hold 294 entries on 267 leaderboard problems. ([#88](https://github.com/quantum-many-body-leaderboard/open-problems/pull/88), a schema change, is open too.) None has been officially measured yet.
 - **104 of the 294 open entries passed our own full checks:** 76 with two full verifier runs, and 28 tensor-network or exact states that have no sampling error. Another 76 have two full-budget runs with our own fast code, where the unmodified verifier was not run. 58 rest on our own sampling alone. [RESULTS.md](RESULTS.md) has the evidence for each.
 - **606 branches on this fork,** 349 of them for entries. The sorting in [BRANCHES.md](BRANCHES.md) covers the 162 that existed on the morning of 2026-12-23. Another 36 were deleted that day, and [CLEANUP.md](CLEANUP.md) says where their commits are.
