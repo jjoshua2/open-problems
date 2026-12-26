@@ -1,0 +1,38 @@
+[
+  {
+    "j": "0.9",
+    "ref": "main",
+    "sha": "2d1e536f0310716cb1f7211cb4e7f2ebb901e72e",
+    "N": 64,
+    "boundary": "P",
+    "J2": 0.9,
+    "raw": -163.204608
+  },
+  {
+    "j": "0.9",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "2d1e536f0310716cb1f7211cb4e7f2ebb901e72e",
+    "N": 64,
+    "boundary": "P",
+    "J2": 0.9,
+    "raw": -163.204608
+  },
+  {
+    "j": "1",
+    "ref": "main",
+    "sha": "46a8155fcab0f341ff12fbd30ec072e1c12517a8",
+    "N": 64,
+    "boundary": "P",
+    "J2": 1,
+    "raw": -179.330048
+  },
+  {
+    "j": "1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "46a8155fcab0f341ff12fbd30ec072e1c12517a8",
+    "N": 64,
+    "boundary": "P",
+    "J2": 1,
+    "raw": -179.330048
+  }
+]
