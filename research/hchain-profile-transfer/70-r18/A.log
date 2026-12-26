@@ -1,0 +1,6 @@
+
+Sweep =    0 | Direction = backward | Bond dimension =  230 | Noise =  0.00e+00 | Dav threshold =  1.00e-10
+Time elapsed =     45.570 | E =     -37.8479955822 | DW = 5.23743e-09
+
+SWEEP_MINIMUM A -37.84799558217637
+SAVED A 51.79

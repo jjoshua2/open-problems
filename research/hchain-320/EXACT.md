@@ -10,6 +10,7 @@ The [JAX state](state_exact.py) derives the charge and twice-spin-projection ran
 | [P256](audit256.json) | 4 | 5 | 78 | 10,160 | 8,324,179 | 2.15664% | 9.38 × 10⁻¹³ |
 | [P320](audit320.json) | 4 | 5 | 99 | 11,080 | 13,117,154 | 3.11801% | 3.41 × 10⁻¹³ |
 | [G320](auditG.json) | 4 | 5 | 111 | 10,868 | 12,921,979 | 3.01505% | 4.69 × 10⁻¹³ |
+| [HG320](../hchain-profile-transfer/one/audit-HG320.json) | 4 | 5 | 111 | 10,868 | 12,921,979 | 3.01505% | 3.82 × 10⁻¹² |
 
 The [audit](audit_exact.py) exercises the verifier's in-process JAX loader, Flax wrapper and serialized symbolic-batch export. Each test uses 512 direct Born draws (seed 734), one same-spin hop from each, 2,048 balanced uniform rows (seed 735, generated before hops) and five deterministic rows. The hop indices are selected before updating occupations, with exactly two changed bits per row. The extra rows exercise the maximum and minimum charge and spin offsets and a widest block. Dynamic programming selects complete paths minimizing total squared prefix imbalances subject to each extreme.
 
@@ -29,6 +30,6 @@ python pack_exact.py "$H/run/restore$B" "P$B" "out$B"
 python audit_exact.py "out$B" "$H/instance.json" > "audit$B.json"
 ```
 
-For the transferred G320 state, substitute `python pack_exact.py "$H/run/restoreG" G320 outG` and `python audit_exact.py outG "$H/instance.json" > auditG.json`. The exporter requires 375 multiplets for this tag.
+For the transferred G320 state, substitute `python pack_exact.py "$H/run/restoreG" G320 outG` and `python audit_exact.py outG "$H/instance.json" > auditG.json`. For [HG320](../hchain-profile-transfer/REPLAY.md), use the same commands with its archive, tag and output directory. The exporter requires 375 multiplets for both tags.
 
 The matching inputs are `--state jax:state_exact.py:build --params "out$B/amplitudes.npz"`. The finite-only configurations for a log-amplitude comparison are in `finite_check.npz`. The full audit uses `support_check.npz` and compares masks separately to avoid subtracting infinities. No generated NPZ is needed in the repository.

@@ -101,14 +101,19 @@ def polish(tag):
     op = load()
     if abs(op.const_e - 429.12240778933455) > 1e-9:
         raise ValueError("wrong Hamiltonian")
-    bounds = limits(here.parent / "hchain-320/transfer/transfer.csv", tag, 102)
+    path = (
+        here / "one/caps.csv"
+        if tag == "S320"
+        else here.parent / "hchain-320/transfer/transfer.csv"
+    )
+    bounds = limits(path, tag, 102)
     sweep(b, d, op, from_tag(tag, dot=1), bounds, True, "H" + tag)
     contract("H" + tag, op)
 
 
 if __name__ == "__main__":
     name = sys.argv[1]
-    if name in ("G320", "U320"):
+    if name in ("G320", "U320", "S320"):
         polish(name)
     else:
         transfer(name)
