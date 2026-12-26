@@ -1,0 +1,5 @@
+Reversed ordered wedge CAR all coefficients and signed Slater-Condon PASS 543 {2: 360, 3: 576, 4: 378, 5: 328, 6: 1288, 7: 320, 8: 512, 9: 360, 10: 276, 11: 32, 12: 66, 14: 4}
+Literal 13 single /78 double checker terms and rank polynomial all57 energies PASS
+Direct resolvent all residual denominators PASS 1/100 -0.7759279615454554 0.9999620982083384
+Direct resolvent all residual denominators PASS 1/10 -0.7595050344294584 0.9934429897939321
+All20 thermal mass/free fidelity and M² exact alternate rational outward exp PASS; 11/18 collective strict, V1/V10 nonwins

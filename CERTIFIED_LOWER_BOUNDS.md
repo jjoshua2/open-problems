@@ -7270,3 +7270,12 @@ Arena_rewrite author; united_atom_audit independent. Four actual existing IDs at
 |---|---:|---:|---|---|
 | tV/square_36_P_13_1 | -1898387/2700000 | -1898387/75000 | TV-NONHALF-CHARGE-AFFINE-3X3 | ready; strict independently verified exact finite lower |
 | tV/square_36_P_13_10 | -9018767/21600000 | -9018767/600000 | TV-NONHALF-CHARGE-AFFINE-3X3 | ready; strict independently verified exact finite lower |
+
+## Exact finite weak spinless t–V positive-resolvent Feshbach lower improvements
+
+529_verify author; rigorous_screening independent. Actual 6×6 P fixed13 V=.01/.1, unshifted t=1. Full-sector H≥K isolates unique ground below −27 by previously certified exact variational U; then exact momentum0 sector excludes single substitutions and complement K≥−26. Exact 543-state Fourier CAR column, 542 residual determinants with all signed Slater–Condon checks, weighted positive resolvent bound and independent direct fractions. Lower rows rounded outward at 10^-12/site; full exact fractions in proof. Nominal ED totals −27.933405318364226 and −27.340544159534836 separate calibration, not proof. V1/V10 isolation nonwins preserved, same sector only; no TDL, phase, or accepted record. [Proof](research/certified-tv-weak-feshbach-fidelity/README.md), [independent audit](research/certified-tv-weak-feshbach-fidelity/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical lower/site | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| tV/square_36_P_13_0.01 | -387963980773/500000000000 | -3491675826957/125000000000 | TV-WEAK-FESHBACH-RESOLVENT | ready; strict independently verified finite ED calibration lower |
+| tV/square_36_P_13_0.1 | -75950503443/100000000000 | -683554530987/25000000000 | TV-WEAK-FESHBACH-RESOLVENT | ready; strict independently verified finite ED calibration lower |

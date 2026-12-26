@@ -1,0 +1,1 @@
+{"exit":0,"checks":[["HIST",true],["ENERGY",true],["THERMAL",true],["NONWINS",true],["DP",true]],"summary":["V 1/100 lower/site -0.7759279615454554 upper/site -0.7759279254795433 fidelity 0.9999620982083384","V 1/10 lower/site -0.7595050344294584 upper/site -0.7594592574297826 fidelity 0.9934429897939321"]}

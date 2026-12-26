@@ -1,0 +1,21 @@
+{
+  "status": "author exact frozen pending independent audit",
+  "dependencies": {
+    "nonhalf": "2ba297e80c70ff6808598f05f12e033541c29079",
+    "collective_comparator": "de9518e837899543a126eaf208985da1554ecf08",
+    "currentLowerLedger": "947067e7eb91ea033d07c56c45166be332784248"
+  },
+  "files": {
+    "verify.py": "e590f54954d05d717aab7218a1a6bdce61bc75a3",
+    "histogram.json": "766eba2dec5382042bc1bd8f512f2b12aea3dfac",
+    "energy-rows.json": "814c570e3ea96d38736cb5449cd584f8b9d549c2",
+    "thermal-rows.json": "7fcf2647400d90380002dd097027ebd06e905881",
+    "nonwins.json": "84c8225a8d9085f6c49f0118bb1c3c094bcbbd02",
+    "kinetic-rank-dp.json": "de5ad68256d36d4466ec59f6327fa700a77e6400",
+    "prior-energy-budget.json": "21d85cfd757ed0dde216f5cfc47d1511fbf216ae",
+    "prior-collective-rows.json": "ae6c71efa401a39ac9e8c2f1e143dd822b12a58d",
+    "alternate-histogram.py": "d06794668d15469dbd261cea3640fc100493d78c",
+    "source-readback.json": "fcad677debfdd547a4f5cadb29cb8d896a945990",
+    "README.md": "342521b3762ba2b9d53efcdfe1735f3576345621"
+  }
+}
