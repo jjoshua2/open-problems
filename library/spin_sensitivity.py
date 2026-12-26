@@ -66,7 +66,7 @@ def error_estimates(energies):
                 sensitivity_scale=max(between, *errors.values()))
 
 
-def sample(row, inputs, code, out, first_seed=None, per_chain=None, *, burn=4096):
+def sample(row, inputs, code, out, first_seed=None, per_chain=None, *, burn=4096, profile=False):
     if burn not in (16, 4096):
         raise ValueError("Unexpected number of sweeps")
     sys.path.insert(0, str(code.resolve()))
@@ -96,6 +96,8 @@ def sample(row, inputs, code, out, first_seed=None, per_chain=None, *, burn=4096
     base = 60901100 + n if first_seed is None else first_seed
     if per_chain is not None:
         keep = per_chain
+    if profile:
+        chains, keep = 16, 512
     plan = dict(diagnostic_only=True, pr=n, first_seed=base, second_seed=base+1, chains=chains,
                 sweeps=burn, keep=keep, state=row["state_sha256"], checkpoint=row["weights_sha256"],
                 instance=row["instance_sha256"], sampler=REV, library_sha256=recheck.digest(code / "libpair.so"))
@@ -125,21 +127,23 @@ def sample(row, inputs, code, out, first_seed=None, per_chain=None, *, burn=4096
     return dict(plan, **error_estimates(np.concatenate(parts)))
 
 
-def contrast(short, long, draws=64):
+def contrast(short, long, draws=64, offset=0):
     """Same starts and seeds. Compare equal-length windows using the chains as units."""
-    def window(folder):
+    if offset < 0 or draws < 2:
+        raise ValueError("Invalid spin window")
+    def window(folder, start):
         parts, runs = [], []
         for block in range(2):
             with np.load(folder / f"b{block}.npz", allow_pickle=False) as z:
-                parts.append(z["eloc"][:, :draws] / (4 * z["x"].shape[-1]))
-                x = z["x"][:, :draws]
+                parts.append(z["eloc"][:, start:start+draws] / (4 * z["x"].shape[-1]))
+                x = z["x"][:, start:start+draws]
                 if x.shape[:2] != parts[-1].shape:
                     raise ValueError("Missing configurations for warm-up contrast")
                 # Consecutive sampled configurations, not attempted Metropolis moves.
                 changed = np.any(x[:, 1:] != x[:, :1], axis=2)
                 runs.extend(np.where(changed.any(axis=1), changed.argmax(axis=1) + 1, draws).tolist())
         return np.concatenate(parts), runs
-    (a, first), (b, last) = window(short), window(long)
+    (a, first), (b, last) = window(short, offset), window(long, 0)
     if (a.shape != b.shape or a.shape[0] < 2 or a.shape[1] != draws
             or not np.isfinite(a).all() or not np.isfinite(b).all()):
         raise ValueError("Expected equal finite spin windows")
@@ -151,7 +155,7 @@ def contrast(short, long, draws=64):
                 paired_se=float(differences.std(ddof=1) / np.sqrt(len(a))))
 
 
-def compare(out, sources):
+def compare(out, sources, profile=False):
     # Evaluate the first and last retained state of every chain using the independent operator.
     sys.path.insert(0, str(recheck.ROOT))
     import verify
@@ -164,12 +168,25 @@ def compare(out, sources):
     x, energies = [], []
     for b in range(2):
         with np.load(out / f"b{b}.npz", allow_pickle=False) as z:
-            x.extend(z["x"][:, [0, -1]].reshape(-1, z["x"].shape[-1]))
-            energies.extend(z["eloc"][:, [0, -1]].ravel())
+            samples, e = z["x"], z["eloc"]
+            for states, values in zip(samples, e):
+                indices = [0, len(values) - 1]
+                if profile:
+                    # Include the first and last of each early window and
+                    # the most extreme draw of each chain in either series.
+                    if out.name == "short":
+                        indices += [i for i in range(len(values)) if i % 64 in (0, 63)]
+                    indices.append(int(np.argmax(abs(values - values.mean()))))
+                pick = sorted(set(indices))
+                x.extend(states[pick])
+                energies.extend(values[pick])
     inst = json.loads(Path(sources[1]).read_text())
     state = EX.load_state(sources[3], sources[5], inst, read_only=[str(out)])
     try:
-        ref = SC.generic_local_energy(Hm.build(inst), state.model, state.variables, np.array(x, np.int8), 64)
+        system = Hm.build(inst)
+        ref = np.concatenate([SC.generic_local_energy(system, state.model, state.variables,
+                                                     np.array(x[i:i+8], np.int8), 64)
+                              for i in range(0, len(x), 8)])
     finally:
         state.close()
     np.testing.assert_allclose(energies, ref, rtol=1e-7, atol=1e-7, equal_nan=False)
@@ -185,7 +202,13 @@ def main():
     p.add_argument("--keep", type=int, help="retained draws per chain after the fixed 4096 sweeps")
     p.add_argument("--compare-short", action="store_true",
                    help="also compare the first 64 draws after 16 and 4096 sweeps, using matched seeds")
+    p.add_argument("--profile", action="store_true",
+                   help="16 chains, 512 draws each. Compare eight early windows against one late window.")
     a = p.parse_args()
+    if a.profile:
+        if a.keep is not None:
+            p.error("--profile fixes retention at 512 per chain")
+        a.compare_short = True
     if a.compare_short and a.keep is not None and a.keep < 64:
         p.error("--compare-short requires at least 64 retained draws")
     if a.first_seed is not None and not 0 <= a.first_seed < 2**31 - 1:
@@ -212,14 +235,17 @@ def main():
             shutil.copyfile(recheck.materialize(a.cache / "sources" / SUM_REV, f, SUM_BASE + f, sha), code / f)
         subprocess.run(["g++", "-std=c++17", "-O3", "-march=native", "-fPIC", "-shared",
                         "-o", "libsum.so", "sum.cpp"], cwd=code, check=True)
-    result = sample(row, inputs, code, out, a.first_seed, a.keep)
-    result["local_energy_check"] = compare(out, sources)
+    result = sample(row, inputs, code, out, a.first_seed, a.keep, profile=a.profile)
+    result["local_energy_check"] = compare(out, sources, a.profile)
     if a.compare_short:
         short = out / "short"
         short.mkdir()
-        sample(row, inputs, code, short, a.first_seed, 64, burn=16)
+        sample(row, inputs, code, short, a.first_seed, 64, burn=16, profile=a.profile)
         result["warmup_contrast"] = contrast(short, out)
-        result["short_local_energy_check"] = compare(short, sources)
+        result["short_local_energy_check"] = compare(short, sources, a.profile)
+        if a.profile:
+            result["profile"] = [dict(discard=16+i, reference_discard=4096,
+                                      **contrast(short, out, offset=i)) for i in range(0, 512, 64)]
     print(json.dumps(result, indent=2, allow_nan=False))
     (out / "diagnostic.json").write_text(json.dumps(result, indent=2, allow_nan=False) + "\n")
 

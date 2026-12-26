@@ -78,6 +78,10 @@ The earlier checkpoints on #40, #93, #130 and #139 contain a cap on the three-el
 
 The [sampled checks](sampled_heg.csv) and [raw diagnostics](sampled_heg.json) use a fresh seed of `9182000 + PR` and four chains with 64 retained draws each. They use the corrected kernel, step-dependent warm-up and verifier Ewald energy. We check every retained log amplitude and phase against the packaged JAX state, then evaluate the old kernel on those identical positions. The log-amplitude range removes a constant normalization shift. The signed mean, RMS and maximum absolute kinetic differences are in microhartrees per electron. These are **fixed-position differences**, not the bias of a complete run. An old sampler could draw from a different distribution. Use the larger of the between-chain and 16-draw block errors as a rough sensitivity scale. The estimates are too short to establish precision or rank states.
 
+**All 26 checkpoints completed this test.** They comprise 20 open, two closed and four superseded states. On all 6,656 retained configurations the corrected log amplitudes agreed with the submitted states within 3.85e−11. There was no wrapped phase difference. On those same draws the old build had nonconstant log-amplitude errors on every checkpoint. Its RMS kinetic difference ranged from 0.65 µHa/e on #252 to 2,514 µHa/e on the earlier #139, with a median of 29.25 across checkpoints. The largest recorded kinetic difference was 7,276 µHa/e on that earlier #139. These comparisons measure local errors even when the signed average cancels. They are unsuitable as corrections to an energy table.
+
+The four short estimates with split R-hat above 1.05 were #39, #74, #151 and #336. The largest was 1.142 on #336. A passing amplitude check does not establish equilibration.
+
 For the archived #40 weights, the old maximum log-amplitude error was 8.51 on the uniform positions. The maximum total kinetic error was 0.183 Ha, versus 5.64e−14 Ha with the corrected kernel. On the 256 sampled positions the old kinetic energy differed by 158 µHa/e RMS, and all corrected log amplitudes agreed with the packaged state to within 1.6e−13.
 
 ```bash
@@ -109,7 +113,7 @@ The [retained sample comparisons](production.csv) test the entire historical fir
 | 2945432653 | −24498.236 ± 0.572 | −24495.973 ± 0.674 | +2.263 |
 | 1163002682 | −24498.128 ± 0.549 | −24495.924 ± 0.694 | +2.204 |
 
-**The shift has no universal sign.** On #249 both corrected energies again exactly match the archive, and the two old energies are lower by 0.875 and 2.089 µHa/e. On the earlier #130 checkpoint the corrected build also reproduces both archived energies exactly, with uncertainties and variances matching to better than 1e−12. The #130 comparison applies only to the earlier Q-04 weights.
+**The shift has no universal sign.** On #249 both corrected energies again exactly match the archive, and the two old energies are lower by 0.875 and 2.089 µHa/e. On the earlier #40 and #130 checkpoints the corrected build also reproduces both archived energies exactly, with uncertainties and variances matching to better than 1e−12. Both comparisons apply only to the earlier Q-04 weights.
 
 These are retrospective results for these streams. They do not estimate the expectation of the shift over independent reruns. The uncertainty columns describe individual runs. The old sampler can change its own distribution and its estimator at the same time. Neither replay checks every physics gate or supplies the independent second sampler. Keep the Q-04 label even on a perfect reproduction.
 
@@ -210,6 +214,30 @@ On #253 increasing warm-up from 1 to 256 sweeps lowered the estimate by 0.00364 
 
 ```bash
 python "$INDEX/library/hubbard_sensitivity.py" 253 --contrast --dir checks/253-windows
+```
+
+## Repeating the spin comparison
+
+The [repeat table](spin_repeats.csv) and [per-chain results](spin_repeats.json) use two new seeds per checkpoint, `82400000 + PR` and the next integer. Each repeat uses the chain count from its [initial comparison](../warmup_contrast.csv), 512 retained draws after 4,096 sweeps and 64 draws after 16 sweeps from the same starts. We compare just the first 64 draws in each window. The longer energy uses all 512 per chain. The independent samplers use staged acceptance. The verifier checks the packaged local energy on the first and last configuration of each chain in each series. Keep these separate from the NetKet screens below.
+
+For each long run the table reports the standard error across chain means and the maximum of that and the nonoverlapping block errors. Neither establishes the precision of the submission. To show how sensitive an estimate is to one draw, the table includes the largest fraction of the centered sum of squares attributable to one observation and the largest change in the mean if a single draw were omitted. No draws are removed.
+
+- **#343 changed direction.** The initial short-minus-long estimate was +0.003340 ± 0.001325 per site. This repeat gave −0.000423 ± 0.000729. Keep the short-warm-up warning. The initial seven positive Heisenberg results do not imply a shift of known sign on every run.
+- **#344 had one slow start.** The four differences were +0.18428, +0.01754, −0.00057 and −0.00199 per site. The first chain stayed at its initial retained configuration for 11 draws. Its first 64 averaged −0.30896 compared with −0.49324 after 4,096 sweeps. All four differences together gave +0.04982 ± 0.04504. The long series gave −0.4929251 with an error scale of 0.0001091. Using chain means alone would have given 0.0000404. One draw accounts for 11.4% of the long series' centered sum of squares.
+
+To reproduce a row and rebuild the table from completed directories, run the following from a scratch directory at the 2.2 pin.
+
+```bash
+N=344
+python "$INDEX/library/spin_sensitivity.py" "$N" --compare-short --keep 512 \
+  --first-seed "$((82400000+N))" --dir "repeats/$N"
+python "$INDEX/library/audit_spin_repeats.py" repeats > spin_repeats.csv
+```
+
+For a separate follow-up on #344 we fixed 16 new chains, seeds 82410344 and 82410345, and 512 draws per chain in each series. The eight windows after 16, 80, 144, 208, 272, 336, 400 and 464 sweeps all use the same late reference of 64 draws after 4,096 sweeps. They are correlated. The helper compares each early window's endpoints and each chain's most extreme local energy against the verifier as well as the late endpoints. This experiment was selected after observing the slow chain.
+
+```bash
+python "$INDEX/library/spin_sensitivity.py" 344 --profile --first-seed 82410344 --dir profile/344
 ```
 
 ## New runs

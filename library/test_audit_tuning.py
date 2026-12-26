@@ -90,6 +90,36 @@ class Checkpoints(unittest.TestCase):
 
 @unittest.skipUnless(importlib.util.find_spec("numpy"), "requires numpy")
 class Tuning(unittest.TestCase):
+    def test_early_windows_use_one_fixed_late_reference(self):
+        from spin_sensitivity import contrast
+        import numpy as np
+        import tempfile
+        with tempfile.TemporaryDirectory() as root:
+            a, b = Path(root) / "short", Path(root) / "long"
+            x = np.ones((1, 8, 2), dtype=int)
+            for folder, scale in ((a, 1), (b, 2)):
+                folder.mkdir()
+                for block in range(2):
+                    np.savez(folder / f"b{block}.npz", x=x,
+                             eloc=8. * scale * np.arange(8).reshape(1, 8))
+            r = contrast(a, b, draws=4, offset=4)
+            self.assertEqual(r["short_mean"], 5.5)
+            self.assertEqual(r["long_mean"], 3.)
+            self.assertEqual(r["chain_differences"], [2.5, 2.5])
+            with self.assertRaises(ValueError):
+                contrast(a, b, draws=4, offset=5)
+            with self.assertRaises(ValueError):
+                contrast(a, b, draws=4, offset=-1)
+
+    def test_spin_influence_and_leave_one_out(self):
+        from audit_spin_repeats import concentration
+        stats = concentration([[1, 1], [1, 5]])
+        self.assertEqual(stats["largest_squared_share"], .75)
+        self.assertEqual(stats["max_leave_one_draw_change"], 1.)
+        self.assertIsNone(concentration([[7, 7]])["largest_squared_share"])
+        with self.assertRaises(ValueError):
+            concentration([[1, float("nan")]])
+
     def test_delete_matching_chains(self):
         from hubbard_sensitivity import paired_change
         def example(burn, values, weights):

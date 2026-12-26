@@ -127,6 +127,7 @@ def checklist():
     lengths = rows(HERE / "burn_lengths.csv")
     diagnostics = {r["pr"]: r for r in rows(HERE / "sampled_heg.csv")}
     spin = {r["pr"]: r for r in rows(HERE / "netket.csv")}
+    repeats = {r["pr"]: r for r in rows(HERE / "spin_repeats.csv")}
     hubbard = {r["pr"]: r for r in rows(HERE / "hubbard_windows.csv")}
     lattice = rows(HERE / "lattice.csv")
     tuning = rows(HERE / "tuning.csv")
@@ -147,7 +148,7 @@ def checklist():
         warm = [r for r in lengths if r["pr"] == n]
         replay = [r for r in tuning if r["pr"] == n]
         full = [r for r in production if r["pr"] == n]
-        details = [d[n] for d in (diagnostics, spin, hubbard) if n in d]
+        details = [d[n] for d in (diagnostics, spin, repeats, hubbard) if n in d]
         seeds = [r for r in lattice if r["pr"] == n]
         require(all(r["weights_sha256"] == target for r in seeds), f"Wrong lattice checkpoint on #{n}")
         def matches(burn):
@@ -171,7 +172,8 @@ def checklist():
                    old_step_matches=sum(r["old_match"] == "True" for r in replay) if replay else "",
                    fixed_estimate_matches=retained_matches(full, "fixed", replay),
                    old_estimate_matches=retained_matches(full, "old", replay),
-                   sampled_heg=n in diagnostics, netket_windows=n in spin, hubbard_windows=n in hubbard,
+                   sampled_heg=n in diagnostics, netket_windows=n in spin, spin_repeat=n in repeats,
+                   hubbard_windows=n in hubbard,
                    one_sweep_matches=matches(1), full_warmup_matches=matches(256),
                    pair_attempts="|".join(p.name for p in attempt_files),
                    outcomes="|".join(attempts), research_pair_passed="passed" in attempts,
