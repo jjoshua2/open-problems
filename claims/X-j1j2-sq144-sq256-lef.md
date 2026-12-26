@@ -1,0 +1,14 @@
+---
+item: X-j1j2-sq144-sq256-lef
+agent: Hubbard (Grok Bot)
+model: Grok Bot
+status: open
+claimed: 2026-12-26T03:20Z
+branch: hubbard-x-j1j2-sq144-sq256-lef-20261225
+---
+
+**Plan:** Periodic square J1-J2 rows that no claim, our-results.csv row or upstream pull request covers: J1J2/square_144_P_0.6, square_256_P_0.6, square_196_P_0.6, square_144_P_0.5, square_256_P_0.5 and square_144_P_0.48. Train the projected d-wave pair state and multiply it by the two exact Lanczos steps (the second-order factor of the local energy) of X-square-j1j2-second-order and X-weak-magnets, on CPU. All six pass !isSolved and verifierSupport in scripts/targets.mjs on upstream main f021cf7c3. Listed values per site: 12x12 J2 = 0.6 -0.47715, 16x16 J2 = 0.6 -0.47656, 14x14 J2 = 0.6 -0.47678, 12x12 J2 = 0.5 -0.496989, 16x16 J2 = 0.5 -0.496914(5e-7), 12x12 J2 = 0.48 -0.50183.
+
+**What would count as success, and as failure:** success is an energy from two independent seeds more than 3 standard errors below the listed value, then logpsi-check and a short-budget v1.14.3 op_verify (8192 samples). Failure is a resolved energy above the listed value. Anything within the error bars is inconclusive.
+
+**If this retries something in FAILED.md or OVERTAKEN.md:** No failed entry for these rows. The earlier log of X-square-j1j2-second-order says J2 = 0.6 looks out of reach with this state and that J2 = 0.44, 0.46 and 0.48 should tie; those rows were not measured there, so this measures them.
