@@ -128,3 +128,7 @@ python3 audit.py bounds.csv
 The tests check atomic entries, transition-charge normalization, the direct neutral 1s formula, dipole and mixed far-field coefficients including orientation, exchange limits, archived source hashes and the exact ten-row replay. Omitting the inputs argument skips the source check.
 
 [Independent replay](AUDIT.md) derives the direct kernels by axial residues, integrates the exchange envelopes in different coordinates and checks every displayed bound without importing the primary implementation.
+
+## Growing chains
+
+[Two-term binding estimate](asymptotic/ASYMPTOTIC.md) uses the isolated-pair response in disjoint blocks to keep a remainder uniform in chain length. This is a large-spacing result. The ten finite comparisons above use only the explicit trial at the specified spacing.

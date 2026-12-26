@@ -52,3 +52,7 @@ python audit_even.py
 [Integer outputs](even_gap.csv) use units of 10⁻⁶ except for side and field. [Primary code](even_gap.py) uses D4 orbits to propose vectors. It lifts them to the full even sector and performs 262,646 retained-row comparisons and ten two-dimensional Ritz tests over both bases. [Separate replay](audit_even.py) checks the combined lower and upper endpoints without D4 reduction, using an independent matrix construction. For the two weak-field points it checks all Z configurations except the two aligned ones in the lower test. This enlarges the subspace and still gives the needed lower bound. Upper vectors in Z are symmetrized and checked for parity. In X both tests use every even word except for the vacuum deletion in the lower test. Only the witness proposals use floating point. Final inequalities use Python integers.
 
 Both calculations depend on the previously checked ground intervals. The even bounds are enclosures, not exact excited eigenvalues. This is a finite-state diagnostic, with no change to ground energy records, verifier outputs or leaderboard entries.
+
+## Application to original states
+
+[Ten archived integer trials](applied/ARCHIVED.md) retain the expectation of H² as well as H. Their variances and these even-sector thresholds tighten all five ground intervals. Both older and final witnesses matter.
