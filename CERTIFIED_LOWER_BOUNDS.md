@@ -7400,3 +7400,15 @@ Exact full continuum dilation at fixed neutral H chain length, unit geometry and
 | Hchain/chain_30_O_R1.4_ccpvqz | -33563469/24500000 Ha/atom | -100690407/2450000 | HC-CONTINUUM-SPACING-CHORD24 | ready, independently audited same-R all-electron restricted subspace transfer only; credited HC-CONTINUUM-SMEAR endpoint proofs |
 | Hchain/chain_30_O_R1.4_ccpvtz | -33563469/24500000 Ha/atom | -100690407/2450000 | HC-CONTINUUM-SPACING-CHORD24 | ready, independently audited same-R all-electron restricted subspace transfer only; credited HC-CONTINUUM-SMEAR endpoint proofs |
 | Hchain/chain_30_O_R1.4_none | -33563469/24500000 Ha/atom | -100690407/2450000 | HC-CONTINUUM-SPACING-CHORD24 | ready, independently audited full continuum lower chord; credited HC-CONTINUUM-SMEAR endpoint proofs |
+
+## TFIS-PARITY — five open-square calibrations and first gaps (2026-12-26 UTC)
+
+[Positive witnesses and independent all-configuration replay](https://github.com/jjoshua2/open-problems/tree/7bc14c5b40eaefe8fa91f98414383dc4f9041b1e/research/ising-parity-gap). Pauli units. Two parity minima enclose the ground and first excited energies. The ground-state transform preserves increasing functions, which identifies the full gap via the odd sector. All 262,656 integer row checks passed. These improve the corresponding TFIS-FIN lower endpoints on five already solved instances.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| TFIsing/square_9_O_0.5 | -12449185353067523659/9000000000000000000 | -12449185353067523659/1000000000000000000 | TFIS-PARITY | exact-reference calibration with independent full-row audit |
+| TFIsing/square_16_O_1 | -26860504639527848280/16000000000000000000 | -26860504639527848280/1000000000000000000 | TFIS-PARITY | exact-reference calibration with independent full-row audit |
+| TFIsing/square_16_O_2 | -35907257620408900389/16000000000000000000 | -35907257620408900389/1000000000000000000 | TFIS-PARITY | exact-reference calibration with independent full-row audit |
+| TFIsing/square_16_O_3 | -50186623882777774898/16000000000000000000 | -50186623882777774898/1000000000000000000 | TFIS-PARITY | exact-reference calibration with independent full-row audit |
+| TFIsing/square_16_O_3.5 | -57824369776403626505/16000000000000000000 | -57824369776403626505/1000000000000000000 | TFIS-PARITY | exact-reference calibration with independent full-row audit |
