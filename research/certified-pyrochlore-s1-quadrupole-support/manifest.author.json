@@ -1,0 +1,25 @@
+{
+  "status": "author exact PASS pending independent",
+  "files": {
+    "README.md": "5aca782b926558a4071fb29c0c4ebe6ba6451141",
+    "local-psd.js": "6b41c39ec8d7f96df7f322059dd4b81f711f865b",
+    "local-rows.json": "a5f9fff1cba90c828b46972279ea2f96a317f140",
+    "geometry.js": "21de5ab823628e61d0c725b700bf939ebbb275d3",
+    "transfer.js": "0631dc9688f642c72e6f797299d8ead8fd3da0cf",
+    "rows.json": "f051be3be6a661dd6fac1eb4969b3001235792ca",
+    "scalar-square-screen.js": "9467ecba7030754fc31b55d6d42e89e503d2bf69",
+    "single-axial-screen.js": "7da5d817dce488ba21d44b16c061380f120a102b",
+    "pair-axial-screen.js": "8780a1ec022eb878ffbdfe273d4c7917c5f5a1b5",
+    "thermal-proposal.json": "29bfebdd2e8023f6ed8c3ed831de56c76b8d6235",
+    "source-readback.json": "f84434b1e982204f442f709db323b122a139d8c6",
+    "prior-conditional-entropy-rows.json": "78db5f6d9a4ade7db3e1a91d3196bc2866eee64e"
+  },
+  "priorEntropyAudit": "459d203fb0f445cc13dbe7530a9a90bba7368cde",
+  "counts": {
+    "rows": 31,
+    "strict": 23,
+    "nonwins": 8,
+    "dimensionRescues": 12,
+    "tetraRescues": 6
+  }
+}

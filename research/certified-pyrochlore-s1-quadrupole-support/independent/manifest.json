@@ -1,0 +1,13 @@
+{
+  "status": "independent PASS",
+  "author": "700b39f20a198e6b1308685a0017a7a492dd1122",
+  "audit": "83a4107db918872999797f4c15e6d366b6bad58a",
+  "alternate": "8b81e0aacd05d48a4ac3fcb31cdbc3511730928f",
+  "transfer": "1954faa64e501d7463b78849739d7640fb1d7c02",
+  "local_rows": "fed22042858f2afee0e097d932a0fa6c0d2e6058",
+  "thermal_rows": "e4a83cc0cc672eb7ec83d447638739cf8c577cb3",
+  "source": "bd34e2d46b6b6bbae4e713e970d8cb2e20d30b07",
+  "PSD": 13,
+  "rows": 31,
+  "strict": 23
+}
