@@ -1,0 +1,24 @@
+{
+  "scope": "Actual two canonical finite square64 tJ thermal hole concentration probabilities and high-temperature relative enhancement; candidate pending independent review",
+  "files": {
+    "README.md": "42563b81e36305d68b2b8255e5a6784377dd5945",
+    "verify.py": "0ea3b3eb93979924e3e9083b6543df54d95256f6",
+    "mask_moments.py": "79888afb5e42e4c70f7b0b7c21fd9c388fa2e751",
+    "mask_moments.json": "116c18c1c91dd684e642088c36c0fd7923c18296",
+    "literal_H2_car.py": "a1a810d80472eef0f71f90b37528d1664c26d217",
+    "literal_H2_car.log": "89410381ee6148196478459fd83cb880022b8103",
+    "rows.json.zlib.base64.part00": "a598be100fc0638633619d0fe3ca295b45d92fe9",
+    "rows.json.zlib.base64.part01": "effc5a51988c87d2e5a878cc34437281dbc152a5",
+    "summary.json": "6d1c3d84ea550f83607843951d91f5922a2a1d75",
+    "summary_replay.log": "af363ad30b4384d1df590dd5c0b5c1c7a13bd519",
+    "official.json": "2444a3d75745631849bc87ff17aaae7a5749fe1c",
+    "lower_anchors.csv": "6fbb3c480ff12ce38c31295ac74e80bbe86026a1"
+  },
+  "raw_sha256": "b1239fbcb953b2dc30a53068734ab1bffdbdeff296d13f8cc636a1e3a26f6a90",
+  "raw_bytes": 494474,
+  "prior_ground_rows": "bcf2a100dc21850fab6e7455a8861bd3335d494a",
+  "prior_ground_independent": "0c0d2b6a71de6de0137faa0fbce2d1ede5cdcd17",
+  "active_lower_csv": "de6740ec3d494618efe169735c9ec3e05db1450c",
+  "replay": "python -B mask_moments.py; python -B literal_H2_car.py; python -B verify.py",
+  "counts": "264 rows,229 strict cap,100 rank gains,35 nonwins,all12 finite T>=56 relative above uniform,136 strict named decreases,2636 overlaps, no phase"
+}

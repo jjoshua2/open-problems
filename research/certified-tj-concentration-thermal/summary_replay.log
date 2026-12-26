@@ -1,0 +1,10 @@
+denom Counter({'uniform_Jensen': 144, 'pure_anchor': 108, 'canonical_dimer_Peierls': 12})
+global {'14': ['-250/63', '338030150/7505379', '6049468053297033970867621632', '126410606437752', '292757111/6300000'], '8': ['-448/45', '24044032/765855', '33854369447632973992441920', '7648690600760440', '995813/28125']}
+all high64→4096 12
+1/100 strict cap 11 rank improvements 11 above uniform 0
+1/10 strict cap 9 rank improvements 9 above uniform 0
+1/2 strict cap 5 rank improvements 5 above uniform 0
+1 strict cap 6 rank improvements 6 above uniform 0
+2 strict cap 11 rank improvements 2 above uniform 0
+64 strict cap 12 rank improvements 0 above uniform 12
+high compare by event {0: 12, 1: 17, 2: 16, 3: 12, 4: 12, 5: 12, 6: 10, 7: 9, 8: 10, 9: 9, 10: 9, 11: 8}

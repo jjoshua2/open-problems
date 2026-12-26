@@ -1,0 +1,192 @@
+[
+  {
+    "h": 8,
+    "fams": [
+      [
+        1,
+        8
+      ]
+    ],
+    "count": 16,
+    "sumA": 128,
+    "sumE": 1664,
+    "sumAdjacent": 4608,
+    "sumDisjoint": 81088
+  },
+  {
+    "h": 8,
+    "fams": [
+      [
+        2,
+        4
+      ]
+    ],
+    "count": 128,
+    "sumA": 1280,
+    "sumE": 13568,
+    "sumAdjacent": 38400,
+    "sumDisjoint": 673920
+  },
+  {
+    "h": 8,
+    "fams": [
+      [
+        3,
+        3
+      ]
+    ],
+    "count": 576,
+    "sumA": 5376,
+    "sumE": 60672,
+    "sumAdjacent": 171904,
+    "sumDisjoint": 2993280
+  },
+  {
+    "h": 8,
+    "fams": [
+      [
+        2,
+        5
+      ]
+    ],
+    "count": 5632,
+    "sumA": 45312,
+    "sumE": 585984,
+    "sumAdjacent": 1643264,
+    "sumDisjoint": 28549504
+  },
+  {
+    "h": 8,
+    "fams": [
+      [
+        1,
+        8
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "count": 6224,
+    "sumA": 50816,
+    "sumE": 648320,
+    "sumAdjacent": 1819776,
+    "sumDisjoint": 31623872
+  },
+  {
+    "h": 8,
+    "fams": [
+      [
+        2,
+        4,
+        7
+      ]
+    ],
+    "count": 56960,
+    "sumA": 437504,
+    "sumE": 5905664,
+    "sumAdjacent": 16444928,
+    "sumDisjoint": 286765696
+  },
+  {
+    "h": 14,
+    "fams": [
+      [
+        2,
+        7
+      ]
+    ],
+    "count": 128,
+    "sumA": 2432,
+    "sumE": 11648,
+    "sumAdjacent": 31744,
+    "sumDisjoint": 492416
+  },
+  {
+    "h": 14,
+    "fams": [
+      [
+        2,
+        8
+      ]
+    ],
+    "count": 1920,
+    "sumA": 34944,
+    "sumE": 173184,
+    "sumAdjacent": 473088,
+    "sumDisjoint": 7251072
+  },
+  {
+    "h": 14,
+    "fams": [
+      [
+        3,
+        5
+      ]
+    ],
+    "count": 1920,
+    "sumA": 36608,
+    "sumE": 174848,
+    "sumAdjacent": 478976,
+    "sumDisjoint": 7395456
+  },
+  {
+    "h": 14,
+    "fams": [
+      [
+        4,
+        4
+      ]
+    ],
+    "count": 7680,
+    "sumA": 139776,
+    "sumE": 692736,
+    "sumAdjacent": 1895680,
+    "sumDisjoint": 29004032
+  },
+  {
+    "h": 14,
+    "fams": [
+      [
+        2,
+        8
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "count": 11520,
+    "sumA": 211328,
+    "sumE": 1040768,
+    "sumAdjacent": 2847744,
+    "sumDisjoint": 43650560
+  },
+  {
+    "h": 14,
+    "fams": [
+      [
+        2,
+        7,
+        13
+      ]
+    ],
+    "count": 87936,
+    "sumA": 1459072,
+    "sumE": 7790464,
+    "sumAdjacent": 20809728,
+    "sumDisjoint": 320403072
+  }
+]
