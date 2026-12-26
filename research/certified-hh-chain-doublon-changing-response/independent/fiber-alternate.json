@@ -1,0 +1,89 @@
+[
+  {
+    "N": 4,
+    "sectorLabels": 36,
+    "preservingDirectedMoves": 64,
+    "fiberSizes": [
+      [
+        0,
+        1,
+        6
+      ],
+      [
+        1,
+        6,
+        4
+      ],
+      [
+        2,
+        1,
+        6
+      ]
+    ],
+    "jw": 16,
+    "wrongPeriodic": 4
+  },
+  {
+    "N": 6,
+    "sectorLabels": 400,
+    "preservingDirectedMoves": 1152,
+    "fiberSizes": [
+      [
+        0,
+        1,
+        20
+      ],
+      [
+        1,
+        15,
+        12
+      ],
+      [
+        2,
+        15,
+        12
+      ],
+      [
+        3,
+        1,
+        20
+      ]
+    ],
+    "jw": 96,
+    "wrongPeriodic": 16
+  },
+  {
+    "N": 8,
+    "sectorLabels": 4900,
+    "preservingDirectedMoves": 19200,
+    "fiberSizes": [
+      [
+        0,
+        1,
+        70
+      ],
+      [
+        1,
+        28,
+        40
+      ],
+      [
+        2,
+        70,
+        36
+      ],
+      [
+        3,
+        28,
+        40
+      ],
+      [
+        4,
+        1,
+        70
+      ]
+    ],
+    "jw": 512,
+    "wrongPeriodic": 64
+  }
+]

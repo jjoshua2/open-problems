@@ -1,0 +1,24 @@
+function review(author,anchors){
+const B=10n**60n,O=10n**12n,A=(x,m)=>{if(!x)throw Error(m)},floor=(n,d)=>{A(d>0n,'d');return n>=0n?n/d:-((-n+d-1n)/d)},ceil=(n,d)=>-floor(-n,d),lo=(a,b)=>floor(a*b,B),hi=(a,b)=>ceil(a*b,B),ql=(a,b)=>floor(a*B,b),qu=(a,b)=>ceil(a*B,b),min=(a,b)=>a<b?a:b,max=(a,b)=>a>b?a:b;
+function fx(x){x=String(x);let [n,d]=x.split('/');if(d!==undefined)return floor(BigInt(n)*B,BigInt(d));let [w,f='']=n.split('.');return BigInt(w+f)*B/10n**BigInt(f.length)}
+function ex(x){if(x<0n){const [l,u]=ex(-x);return [ql(B,u),qu(B,l)]}let n=0,xl=x,xu=x;while(xu>B){xl=floor(xl,2n);xu=ceil(xu,2n);n++}let l=B,u=B,tl=B,tu=B;for(let j=1n;j<=65n;j++){tl=floor(tl*xl,B*j);tu=ceil(tu*xu,B*j);l+=tl;u+=tu}u+=2n*ceil(tu*xu,B*66n);while(n--){l=lo(l,l);u=hi(u,u)}return [l,u]}
+function log1(x){A(x>=B&&x<=2n*B,'log domain');let a=ql(x-B,x+B),b=qu(x-B,x+B),aa=lo(a,a),bb=hi(b,b),l=0n,u=0n,tl=a,tu=b;for(let j=1n;j<=151n;j+=2n){l+=floor(tl,j);u+=ceil(tu,j);tl=lo(tl,aa);tu=hi(tu,bb)}return [2n*l,2n*(u+qu(tu,153n*(B-bb)))]}
+let L2=log1(2n*B);function log(x){A(x>0n,'log positive');let k=0n,yl=x,yu=x;while(yu>2n*B){yl=floor(yl,2n);yu=ceil(yu,2n);k++}while(yl<B){yl*=2n;yu*=2n;k--}A(yu<=2n*B,'log rounded scaling');return [log1(yl)[0]+k*(k>=0n?L2[0]:L2[1]),log1(yu)[1]+k*(k>=0n?L2[1]:L2[0])]}
+function soft(x){let y=x<0n?-x:x,[a,b]=ex(-y);return [max(0n,x)+log(B+a)[0],max(0n,x)+log(B+b)[1]]}
+function atan(q){let l=0n,u=0n;for(let k=0n;k<91n;k++){let d=(2n*k+1n)*q**(2n*k+1n),a=floor(B,d),b=ceil(B,d);if(k%2n){l-=b;u-=a}else{l+=a;u+=b}}l-=ceil(B,183n*q**183n);return[l,u]}
+let a=atan(5n),b=atan(239n),pi=[16n*a[0]-4n*b[1],16n*a[1]-4n*b[0]];
+function cos(x){let xx=[lo(x,x),hi(x,x)],l=B,u=B,tl=B,tu=B;for(let j=1n;j<=40n;j++){let d=B*(2n*j)*(2n*j-1n);tl=floor(tl*xx[0],d);tu=ceil(tu*xx[1],d);if(j%2n){l-=tu;u-=tl}else{l+=tl;u+=tu}}l-=ceil(tu*xx[1],B*81n*82n);return[l,u]}
+let cs=Array.from({length:128},(_,i)=>{let j=BigInt(2*i+1),l=floor(pi[0]*j,256n),u=ceil(pi[1]*j,256n);return[cos(u)[0],cos(l)[1]]});
+const cache=new Map();function press(T,t,h){let key=[T,t,h].join('/');if(cache.has(key))return cache.get(key);let l=0n,u=0n;for(const c of cs){let x=ql(2n*lo(t,c[0])-h,T),y=qu(2n*hi(t,c[1])-h,T);l+=lo(T,soft(x)[0]);u+=hi(T,soft(y)[1])}let err=ceil(hi(hi(pi[1],pi[1]),2n*B+qu(B,T)),24n*128n*128n);let v=[floor(l,128n)-err,ceil(u,128n)+err];cache.set(key,v);return v}
+function sqrt(x){let n=x*B,l=0n,h=1n<<BigInt(Math.ceil(n.toString(2).length/2)+1);while(h-l>1n){let m=(h+l)>>1n;if(m*m<=n)l=m;else h=m}return l}
+function dimer(T,t,v){let V=qu(v,T),X=ql(t,T),Y=ql(sqrt(lo(v,v)+16n*lo(t,t)),2n*T),c=x=>floor(ex(x)[0]+ex(-x)[0],2n),Z=3n*B+3n*ex(-V)[0]+8n*lo(ex(-qu(v,2n*T))[0],c(X))+2n*lo(ex(-qu(v,2n*T))[0],c(Y));return floor(lo(T,log(Z)[0]),2n)}
+const alphas=['0','.01','.02','.03','.04','.05','.06','.07','.08','.09','.1','.12','.16','.2','.25','.3','.4'];const ts=[...new Set(author.map(x=>x.T))],trials=new Map();for(const st of ts){let T=fx(st),w=fx('.25'),q=[ex(-qu(w,T))[0],ex(-ql(w,T))[1]],ph=[lo(T,log(B-q[1])[0]),hi(T,log(B-q[0])[1])],ct=qu(B+q[1],B-q[1]);trials.set(st,{T,ph,aa:alphas.map(a=>{let x=fx(a),ep=lo(fx('.2'),x)-lo(fx('.25'),lo(x,x)),tau=ex(-hi(hi(x,x),ct))[0];return{a,ep,tau,p:press(T,tau,0n)[0]}})})}
+let out=[];for(const r of author){let {T,ph,aa}=trials.get(r.T),re=anchors.records.find(x=>x.id===r.id),U=fx(re.U),u=U-fx('.08'),E=fx(re.upper),pres=ph[0]-fx('.04')-hi(T,L2[1])-press(T,B,u/2n)[1],row=ph[0]-fx('.04')-hi(T,L2[1])-hi(T,soft(qu(2n*B-u/2n,T))[1]);let df=E,ff=E,full=E,prev=E,upper=E;for(const x of aa){let v=U-2n*x.ep,d=ph[1]-x.ep-dimer(T,x.tau,v),f=ph[1]-x.ep+v/4n-2n*x.p;df=min(df,d);ff=min(ff,f);upper=min(upper,min(d,f));if(x.a==='.4')full=min(E,d)}for(const p of anchors.thermal)if(fx(p.U)===U&&fx(p.T)===T){prev=min(prev,fx(p.upper));upper=min(upper,prev)}
+let g=max(0n,pres-upper),old=max(0n,row-upper),base=max(0n,pres-min(E,min(full,prev))),L=x=>floor(x*O,B),H=x=>ceil(x*O,B);
+for(const [name,x]of [['presL',pres],['coarseL',row],['crossL',g],['oldRowL',old],['oldFullTrialL',base],['bondTD',floor(g,4n)]])A(L(x)>=BigInt(r[name]),name+' '+r.id+' '+r.T);
+for(const [name,x]of [['upper',upper],['ground',E],['dimer',df],['free',ff],['fullLF',full],['prior',prev]])A(H(x)<=BigInt(r[name]),name+' '+r.id+' '+r.T);
+out.push({id:r.id,T:r.T,presL:String(L(pres)),coarseL:String(L(row)),upper:String(H(upper)),crossL:String(L(g)),oldRowL:String(L(old)),oldFullTrialL:String(L(base)),bondTD:String(L(floor(g,4n)))})}
+return{rows:out,counts:{positive:out.filter(r=>BigInt(r.crossL)>0n).length,strict:out.filter(r=>BigInt(r.crossL)>BigInt(r.oldRowL)).length,rescue:out.filter(r=>BigInt(r.crossL)>0n&&BigInt(r.oldRowL)===0n).length,trialGain:out.filter(r=>BigInt(r.crossL)>BigInt(r.oldFullTrialL)).length}}
+}
+
+if(typeof require!=='undefined'&&require.main===module){const fs=require('fs');console.log(JSON.stringify(review(...process.argv.slice(2).map(x=>JSON.parse(fs.readFileSync(x,'utf8')))),null,2))}

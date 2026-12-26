@@ -1,0 +1,43 @@
+{
+  "status": "author candidate; independent audit required",
+  "scope": "eleven actual half-filled HH chain TDL; full oscillators; 297 named T,235 positive D-changing coherence,198 strict,135 row-norm zero rescues,169 trial gains; no phase/energy/transport",
+  "files": {
+    "README.md": "e83353e6a0d6e08960298e095a31d91725e71ee6",
+    "verify.js": "ceefeba66f33d06405f9126c29540ba84e097b38",
+    "car.js": "8c5cabf4f1f7370e2bb225dfd1a6dd91a51769ae",
+    "rows.json": "20c8fb4df62b04943cd0a6dee5df8fd02f06e20f",
+    "car_rows.json": "ce0b90f0c3cc67f95514677af0ae9f6ce0c20ef8",
+    "source.json": "ce6a383aee36033790b574cf5a64ce0972113902",
+    "anchors.json": "844ce1b5b3b7d0f5812274fe4e2996912bc334d8"
+  },
+  "readback": [
+    [
+      "README.md",
+      true
+    ],
+    [
+      "verify.js",
+      true
+    ],
+    [
+      "car.js",
+      true
+    ],
+    [
+      "rows.json",
+      true
+    ],
+    [
+      "car_rows.json",
+      true
+    ],
+    [
+      "source.json",
+      true
+    ],
+    [
+      "anchors.json",
+      true
+    ]
+  ]
+}
