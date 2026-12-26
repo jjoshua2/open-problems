@@ -1,0 +1,9 @@
+function torus(a,b,L=8){const n=a*b,E=[];for(let y=0;y<b;y++)for(let x=0;x<a;x++){let i=x+a*y;E.push([i,(x+1)%a+a*y],[i,x+a*((y+1)%b)])}let N=1<<n,d=new Float64Array(N),q=new Float64Array(N).fill(1),u=new Float64Array(N),h=3*L/(L-1);
+for(let m=0;m<N;m++)for(let [i,j] of E)d[m]+=(((m>>i)^(m>>j))&1?-1:1);
+for(let it=0;it<150;it++){let mx=0;for(let m=0;m<N;m++){let z=(E.length+d[m])*q[m];for(let t=0;t<n;t++)z+=h*q[m^(1<<t)];u[m]=z;mx=Math.max(mx,z)}for(let m=0;m<N;m++)u[m]/=mx;[q,u]=[u,q]}
+let arr=Array.from(q,v=>Math.round(v*1000000));return arr}
+function witness(a,b,arr,L){let n=a*b,E=[];for(let y=0;y<b;y++)for(let x=0;x<a;x++){let i=x+a*y;E.push([i,(x+1)%a+a*y],[i,x+a*((y+1)%b)])}let q=arr.map(BigInt),norm=0n,x=0n,z=[0n,0n];for(let m=0;m<1<<n;m++){norm+=q[m]**2n;for(let t=0;t<n;t++)x+=q[m]*q[m^(1<<t)];for(let t=0;t<E.length;t++){let [i,j]=E[t];z[t%2]+=(((m>>i)^(m>>j))&1?-1n:1n)*q[m]**2n}}let num=-3n*BigInt(L*L)*x-BigInt(L*(L-1))*(z[0]+z[1]),den=norm*BigInt(n);return {a,b,L,num:String(num),den:String(den),per:Number(num)/Number(den)/L**2,x:String(x),z:z.map(String),norm:String(norm)}}
+function verify(w){
+const rows=[...([8,10].map(L=>witness(3,3,w["3x3"],L))),...([8,10].map(L=>witness(4,3,w["4x3"],L)))];let [a,b]=[witness(4,3,w["4x3"],8),witness(4,3,w["4x3-aniso"],8)];let d1=BigInt(a.z[0])-BigInt(a.z[1]),d2=BigInt(b.z[0])-BigInt(b.z[1]);if(!(d1<0n&&d2>0n))throw Error("mixture sign");let den=d2*BigInt(a.den)-d1*BigInt(b.den),x=d2*BigInt(a.x)-d1*BigInt(b.x),z=d2*BigInt(a.z[0])-d1*BigInt(b.z[0]);if(z!==d2*BigInt(a.z[1])-d1*BigInt(b.z[1]))throw Error("isotropy");
+const p={8:-31668742n,10:-31735987n};let result=[];for(let L of [8,10]){let r=rows.find(r=>r.a===3&&r.L===L);if(BigInt(r.num)*10000000n>=p[L]*BigInt(L*L)*BigInt(r.den))throw Error("3x3 not strict");let num=-3n*BigInt(L*L)*x-2n*BigInt(L*(L-1))*z;result.push({L,num:String(num),den:String(den),materialPossible:num*10000000n>=(p[L]+50000n)*BigInt(L*L)*den})}return {rows,result};
+}

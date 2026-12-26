@@ -1,0 +1,14 @@
+{
+  "author": "e2b9b9e9688f34404dad9d08c8d5ce3cda475203",
+  "status": "independent exact PASS",
+  "supersedes": "432f7ddc03ca98348167e36133f4610931d92222",
+  "erratum": "site-count arithmetic display corrected 15448→15456; exact rows/other scope unchanged",
+  "refs": {
+    "INDEPENDENT_AUDIT.md": "161dca20beb389a887c23e6d0101600025c2944e",
+    "alternate-torus.js": "701c88b36d5bc8758ecb7c59ce77923d6212c88f",
+    "alternate-cover.js": "ef3143e8088a8c8989e06c35159b366c754cd41d",
+    "embedding.js": "784edc25bf32b764be78585fc3c5d30a53806bc1",
+    "rows.json": "b622d40c6dfe8453e3f44682269d4341238a3a7f",
+    "sources.json": "9f87dec74b06eda7d7b1df4d935a562780af04ce"
+  }
+}

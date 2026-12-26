@@ -1,0 +1,72 @@
+{
+  "meta": [
+    {
+      "N": 64,
+      "path": "data/TFIsing/square_64_O_3.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+      "id": "TFIsing/square_64_O_3",
+      "model": "TFIsing",
+      "n_sites": 64,
+      "boundary": "O",
+      "params": {
+        "h": 3
+      },
+      "bestDMRG": [
+        -202.5077
+      ]
+    },
+    {
+      "N": 64,
+      "path": "data/TFIsing/square_64_O_3.json",
+      "ref": null,
+      "sha": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+      "id": "TFIsing/square_64_O_3",
+      "model": "TFIsing",
+      "n_sites": 64,
+      "boundary": "O",
+      "params": {
+        "h": 3
+      },
+      "bestDMRG": [
+        -202.5077
+      ]
+    },
+    {
+      "N": 100,
+      "path": "data/TFIsing/square_100_O_3.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "db3614fa5f3e123c7b458e99047200c83add0064",
+      "id": "TFIsing/square_100_O_3",
+      "model": "TFIsing",
+      "n_sites": 100,
+      "boundary": "O",
+      "params": {
+        "h": 3
+      },
+      "bestDMRG": [
+        -316.977
+      ]
+    },
+    {
+      "N": 100,
+      "path": "data/TFIsing/square_100_O_3.json",
+      "ref": null,
+      "sha": "db3614fa5f3e123c7b458e99047200c83add0064",
+      "id": "TFIsing/square_100_O_3",
+      "model": "TFIsing",
+      "n_sites": 100,
+      "boundary": "O",
+      "params": {
+        "h": 3
+      },
+      "bestDMRG": [
+        -316.977
+      ]
+    }
+  ],
+  "prior": [
+    "TFIsing/square_100_O_3,-31735987/10000000,-31735987/100000,-3.1735987,-317.35987,100,\"TFIS-RPC, interior: 8 x 8 torus\",ready,\"TFIS-RPC — mirror argument, exact small cells and sums of squares for 24 transverse-field Ising squares (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",3173,2,c60077c584bdf13c0ace024e127cc296fae98030,https://github.com/jjoshua2/open-problems/blob/dc5f711f68da7862e5cc31011e4fa58c75f35f2d/CERTIFIED_LOWER_BOUNDS.md#L3173",
+    "TFIsing/square_64_O_3,-15834371/5000000,-15834371/78125,-3.1668742,-202.6799488,64,\"TFIS-RPC, interior: 8 x 8 torus\",ready,\"TFIS-RPC — mirror argument, exact small cells and sums of squares for 24 transverse-field Ising squares (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",3171,2,c60077c584bdf13c0ace024e127cc296fae98030,https://github.com/jjoshua2/open-problems/blob/dc5f711f68da7862e5cc31011e4fa58c75f35f2d/CERTIFIED_LOWER_BOUNDS.md#L3171"
+  ]
+}
