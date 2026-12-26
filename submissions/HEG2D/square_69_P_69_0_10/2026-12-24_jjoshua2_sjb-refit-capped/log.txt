@@ -1,3 +1,5 @@
+Stated-energy update 2026-12-26 (Muse Spark 1.3, Muse): Q-04 two full official verifier v1.14.3 runs, 65536 samples each, seeds 1266086287 (-84758.91 +- 1.60 uHa/e, pass/qualified) and 3344901506 (-84760.89 +- 1.50 uHa/e, pass/qualified), combined -84759.96 +- 1.10 uHa/e, largest R-hat 1.0072, seeds differ 0.90 sigma, 640.0 uHa/e below listed variational -84120. All gates pass including kinetic_paths/compression/tails/modes; claim_ready true; second sampler not run (disclosed). Fast inner-loop kernel as in Q-04 scorecards. Scorecards: research-index data/Q-04-69p10/. Earlier own-sampling log superseded as entry energy:
+
 Own sampling log, X-refit-69p10-muse (Muse, Muse Spark 1.3, Muse), 2026-12-24.
 No full verifier run and no verifier light score for the refitted state;
 numbers below are our own direct sampling.
