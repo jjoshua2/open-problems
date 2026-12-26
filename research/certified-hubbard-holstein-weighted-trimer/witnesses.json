@@ -1,0 +1,92 @@
+[
+  {
+    "key": "u04g05_2_0_1_10",
+    "blob": "58715ba942a008e39959c44b7cf2f6fc7ee76fe4",
+    "armorLength": 2336
+  },
+  {
+    "key": "u04g05_2_1_1_10",
+    "blob": "a32d688d527e0750d68a67cfe90899aa5aec4f79",
+    "armorLength": 3512
+  },
+  {
+    "key": "u04g05_3_0_1_10",
+    "blob": "2c9acdfe6b56031947b05046fcf1bb98fd52ec7b",
+    "armorLength": 23844
+  },
+  {
+    "key": "u04g05_3_0_2_10",
+    "blob": "26dffb8d3a6149d23eb4c4df8c2439df419d5e44",
+    "armorLength": 24072
+  },
+  {
+    "key": "u04g05_3_1_1_10",
+    "blob": "0df1e8cade633e776c5b9196813ef8ca45103946",
+    "armorLength": 62824
+  },
+  {
+    "key": "u04g05_3_1_2_10",
+    "blob": "a6cebe753ba20903e4cb524a45674ef7f7545c90",
+    "armorLength": 93020
+  },
+  {
+    "key": "u04g061_2_0_1_10",
+    "blob": "a640128f366df34700216af1ae965d297e441a67",
+    "armorLength": 2148
+  },
+  {
+    "key": "u04g061_2_1_1_10",
+    "blob": "9d738b2cfd8ccbf9d2e8fbe4bae9b09a3fe25467",
+    "armorLength": 3228
+  },
+  {
+    "key": "u04g061_3_0_1_10",
+    "blob": "340953dd6d19436ef487e33f3db9221520ee191d",
+    "armorLength": 20548
+  },
+  {
+    "key": "u04g061_3_0_2_10",
+    "blob": "ac6ebab263a2d3799abf74d28ba77b5a7369b779",
+    "armorLength": 20940
+  },
+  {
+    "key": "u04g061_3_1_1_10",
+    "blob": "d8702c8776763dc97eebb7c38ce1f79ccdd7a561",
+    "armorLength": 54292
+  },
+  {
+    "key": "u04g061_3_1_2_10",
+    "blob": "3780650d6e46046040b1f2e0d85ad2f5c8682c98",
+    "armorLength": 79844
+  },
+  {
+    "key": "u08g059_2_0_1_10",
+    "blob": "c24fc3fa41f4046580c0f27c9e1e0938fba9da3e",
+    "armorLength": 2140
+  },
+  {
+    "key": "u08g059_2_1_1_10",
+    "blob": "93b8d62e177da399bb1d447d52a36939aae326a6",
+    "armorLength": 3224
+  },
+  {
+    "key": "u08g059_3_0_1_10",
+    "blob": "73dd0cf50fccc6ff7a31970222a202145a7ffd3d",
+    "armorLength": 20808
+  },
+  {
+    "key": "u08g059_3_0_2_10",
+    "blob": "b5b9d3328ff2c453e9021b4cfe826f540fcda1e9",
+    "armorLength": 21176
+  },
+  {
+    "key": "u08g059_3_1_1_10",
+    "blob": "4fb49ae71ac0b093edfd92848db7ef1e97694d82",
+    "armorLength": 54632
+  },
+  {
+    "key": "u08g059_3_1_2_10",
+    "blob": "092de9570f436562c1dec83ea4f44732e2c8a975",
+    "armorLength": 80060
+  }
+]

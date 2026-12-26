@@ -7233,3 +7233,20 @@ Actual 8×8 P fixed32 V=1 spinless t–V: independently audited exact uniform op
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
 | tV/square_64_P_32_1 | -1217748933174571772731/2400000000000000000000 | -1217748933174571772731/37500000000000000000 | TV-FOURIER-COMPENSATION-4X4 | ready; strict independently verified exact lower |
+
+
+## Nine finite Hubbard–Holstein weighted trimer lower transfers with full phonon tails
+
+[Full proof and independent audit](research/certified-hubbard-holstein-weighted-trimer/INDEPENDENT_AUDIT.md). Actual half-filled spinful 32A/32O/504A at three U,w,g families; unshifted density, explicit on-site U, no phonon zero-point. Weighted consecutive triples and clipped edges, exact oscillator affine PH plus local chemical shift, residual full fixed-species free AP or O kinetic. Rational g conservative upward by even concavity; all18 local sector representatives, 127,008 exact rows and alternate28,998 simultaneous high-tail controls, full infinite oscillator form (no truncation). Strict nine existing ID gains .070270105–.165098804/site. Physical/site lower and exact raw total L×same; nominal AP DMET approximate and O DMRG comparators remain stronger, not a ground solution or accepted record. Prior dimer and Lieb–Wu histories retained. Author rigorous_screening; independent molecular_localization.
+
+| Instance | Physical lower/site | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HubbardHolstein/chain_32_A_e32_U0.4_w0.5_g0.5 | -931321789/500000000 | -931321789/15625000 | HH-WEIGHTED-TRIMER-PH-TAIL | ready; strict independently verified full-phonon finite PH/kinetic lower |
+| HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.5 | -920099811/500000000 | -920099811/15625000 | HH-WEIGHTED-TRIMER-PH-TAIL | ready; strict independently verified full-phonon finite PH/kinetic lower |
+| HubbardHolstein/chain_504_A_e504_U0.4_w0.5_g0.5 | -372324779/200000000 | -23456461077/25000000 | HH-WEIGHTED-TRIMER-PH-TAIL | ready; strict independently verified full-phonon finite PH/kinetic lower |
+| HubbardHolstein/chain_32_A_e32_U0.4_w0.5_g0.612372 | -547515049/250000000 | -547515049/7812500 | HH-WEIGHTED-TRIMER-PH-TAIL | ready; strict independently verified full-phonon finite PH/kinetic lower |
+| HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.612372 | -1084166307/500000000 | -1084166307/15625000 | HH-WEIGHTED-TRIMER-PH-TAIL | ready; strict independently verified full-phonon finite PH/kinetic lower |
+| HubbardHolstein/chain_504_A_e504_U0.4_w0.5_g0.612372 | -2189652323/1000000000 | -137948096349/125000000 | HH-WEIGHTED-TRIMER-PH-TAIL | ready; strict independently verified full-phonon finite PH/kinetic lower |
+| HubbardHolstein/chain_32_A_e32_U0.8_w0.5_g0.591608 | -1006559849/500000000 | -1006559849/15625000 | HH-WEIGHTED-TRIMER-PH-TAIL | ready; strict independently verified full-phonon finite PH/kinetic lower |
+| HubbardHolstein/chain_32_O_e32_U0.8_w0.5_g0.591608 | -995519767/500000000 | -995519767/15625000 | HH-WEIGHTED-TRIMER-PH-TAIL | ready; strict independently verified full-phonon finite PH/kinetic lower |
+| HubbardHolstein/chain_504_A_e504_U0.8_w0.5_g0.591608 | -125768997/62500000 | -7923446811/7812500 | HH-WEIGHTED-TRIMER-PH-TAIL | ready; strict independently verified full-phonon finite PH/kinetic lower |

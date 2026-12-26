@@ -1,0 +1,31 @@
+u04g05 2 0 1 rows 288 high-tail controls 46 margin 369444022313/4479271394550
+u04g05 2 1 1 rows 576 high-tail controls 92 margin 1106570166941/1079932886951600
+u04g05 3 0 1 rows 5184 high-tail controls 1191 margin 1107967537/7819091480
+u04g05 3 0 2 rows 5184 high-tail controls 1191 margin 103240499/969105716
+u04g05 3 1 1 rows 15552 high-tail controls 3573 margin 82011349/95255078280
+u04g05 3 1 2 rows 15552 high-tail controls 3573 margin 5110736/2856702635
+u04g061 2 0 1 rows 288 high-tail controls 46 margin 2398623413323839663/30651490000000000000
+u04g061 2 1 1 rows 576 high-tail controls 92 margin 3079470411433531497/30040497655000000000000
+u04g061 3 0 1 rows 5184 high-tail controls 1191 margin 347100559402183/2155000000000000
+u04g061 3 0 2 rows 5184 high-tail controls 1191 margin 86745217231033/795000000000000
+u04g061 3 1 1 rows 15552 high-tail controls 3573 margin 90996007317233/651295000000000000
+u04g061 3 1 2 rows 15552 high-tail controls 3573 margin 158759644827127/1260070000000000000
+u08g059 2 0 1 rows 288 high-tail controls 46 margin 27710589850629887657/586766950000000000000
+u08g059 2 1 1 rows 576 high-tail controls 92 margin 9436886080812250123/58512905525000000000000
+u08g059 3 0 1 rows 5184 high-tail controls 1191 margin 295903211670147/3275000000000000
+u08g059 3 0 2 rows 5184 high-tail controls 1191 margin 1116735073792119/22825000000000000
+u08g059 3 1 1 rows 15552 high-tail controls 3573 margin 2674948520285053/16613450000000000000
+u08g059 3 1 2 rows 15552 high-tail controls 3573 margin 181440380359/1947250000000000
+u04g05 literal PH affine coefficient/singleton/full species orbit PASS
+u04g061 literal PH affine coefficient/singleton/full species orbit PASS
+u08g059 literal PH affine coefficient/singleton/full species orbit PASS
+HubbardHolstein/chain_32_A_e32_U0.4_w0.5_g0.5 cover/rank/alternate exact floor PASS -931321789/500000000 gain 49101211/500000000
+HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.5 cover/rank/alternate exact floor PASS -920099811/500000000 gain 44583689/500000000
+HubbardHolstein/chain_504_A_e504_U0.4_w0.5_g0.5 cover/rank/alternate exact floor PASS -372324779/200000000 gain 14054021/200000000
+HubbardHolstein/chain_32_A_e32_U0.4_w0.5_g0.612372 cover/rank/alternate exact floor PASS -547515049/250000000 gain 41274701/250000000
+HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.612372 cover/rank/alternate exact floor PASS -1084166307/500000000 gain 75341693/500000000
+HubbardHolstein/chain_504_A_e504_U0.4_w0.5_g0.612372 cover/rank/alternate exact floor PASS -2189652323/1000000000 gain 131889677/1000000000
+HubbardHolstein/chain_32_A_e32_U0.8_w0.5_g0.591608 cover/rank/alternate exact floor PASS -1006559849/500000000 gain 56325651/500000000
+HubbardHolstein/chain_32_O_e32_U0.8_w0.5_g0.591608 cover/rank/alternate exact floor PASS -995519767/500000000 gain 55777733/500000000
+HubbardHolstein/chain_504_A_e504_U0.8_w0.5_g0.591608 cover/rank/alternate exact floor PASS -125768997/62500000 gain 6993503/62500000
+independent all 127008 rows and 28998 high-tail controls, all18 representative blocks, 9 source/geometry/kinetic/strict gains PASS

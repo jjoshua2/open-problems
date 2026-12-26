@@ -1,0 +1,4 @@
+zero REJECT positive weights
+wrong tail R REJECT tail slope
+corrupt q REJECT ('negative row', 'u04g05', 2, 1, 1, 0, (1, 0), -1999999999999999999999999999999999999890236199037714
+wrong g REJECT tail slope
