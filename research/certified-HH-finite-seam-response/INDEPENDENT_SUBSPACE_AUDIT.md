@@ -1,0 +1,10 @@
+# Independent restricted HH response-space spectrum audit — PASS
+Independent exact checker d1af86b9ef2ae518d5bf1cc6d3c4540a71aea749, author README 9a798085e09fbddec09cc05493d229b6f2be2bf7, input c563f9da0b444280be6831cc533c01a51ee9a3ae, result adc962b0bd7cbc0043ffca951d4cd797a1665ced. All input fields exact match corrected original block and independently audited charged results. For S=span{Ψ,−KΨ}, G diag(1,A), A=<K²>>0; H=[[E0,−A],[-A,Q]], since H0 fixed individual block species, K changes A total parity, and K³ odd. Lower and upper diagonal enclosures order quadratic forms; congruence by positive G^-1/2 preserves order. Independent direct determinant/diagonal checks (no sqrt) prove author's exact lambda bounds bracket minimum by PSD at lower and nonpositive eigenvalue at upper. Independent exact rounding and sums match all rows; trial rational upper is slightly weaker as expected. Full projected exterior hopping matrix zero for all cross-basis elements: each pair span fixed TOTAL Nup,Ndn, an outer directed hop changes pairs' species sectors. Orthogonal basis choice allows Kronecker sum; tensor-product dimension 8 for32 and2^42 for504, minimum sum, full physical oscillator support. This is restricted-subspace minimum, no full-Hilbert lower or exact ground inference. Actual O32 source 712430641e6a15c56936cb05b802fc0ff97984e5 current/pin, DMRG -6.083 printed, conservative rounding edge -6.0835, new upper per site -6.091303150188. AP DMET approximate -6.125 lower nominal. AP/O32 raw interval [-194.921700806018,-194.921700806017], AP504 [-3071.191627355486,-3071.191627355485].
+
+Independent stdout (exit0):
+independent exact determinant and immutable input PASS 12
+independent exact determinant and immutable input PASS 8
+AP32 8 ['-97460850403009/500000000000', '-194921700806017/1000000000000'] PASS
+O32 8 ['-97460850403009/500000000000', '-194921700806017/1000000000000'] PASS
+AP504 4398046511104 ['-1535595813677743/500000000000', '-614238325471097/200000000000'] PASS
+PASS exact smallest generalized roots via inertia, all 3 product sums
