@@ -1,0 +1,10 @@
+{
+  "status": "independent PASS",
+  "author": "fb33e84514116b0bf6ed87d5e06256f2c6e06eb8",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "9996991035570bcb6c0ea1e3be4365108075f515",
+    "alternate.js": "cc202ab31ca977d1c3ac9a80c59aef430c006fad",
+    "source-readback.json": "e54055dd307a88f29d40ca95687d59de9481b51a",
+    "alternate-rows.json": "023af47c5ed746743438b8ad3aa013b1e95ddcb3"
+  }
+}

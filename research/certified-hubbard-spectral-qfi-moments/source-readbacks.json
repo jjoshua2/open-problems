@@ -1,0 +1,170 @@
+[
+  {
+    "id": "Hubbard/square_inf_0.3_4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "cfd832d89c66ba7d3f77b66a27d2bd8922009f1d",
+    "params": {
+      "U": 4,
+      "n": 0.3
+    },
+    "lattice": "square",
+    "boundary": "TDL",
+    "model": "Hubbard"
+  },
+  {
+    "id": "Hubbard/square_inf_0.3_4",
+    "ref": "main",
+    "sha": "cfd832d89c66ba7d3f77b66a27d2bd8922009f1d",
+    "params": {
+      "U": 4,
+      "n": 0.3
+    },
+    "lattice": "square",
+    "boundary": "TDL",
+    "model": "Hubbard"
+  },
+  {
+    "id": "Hubbard/square_inf_0.6_8",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "7104933c10ffc818b6db6c10143ea8e032b4e491",
+    "params": {
+      "U": 8,
+      "n": 0.6
+    },
+    "lattice": "square",
+    "boundary": "TDL",
+    "model": "Hubbard"
+  },
+  {
+    "id": "Hubbard/square_inf_0.6_8",
+    "ref": "main",
+    "sha": "7104933c10ffc818b6db6c10143ea8e032b4e491",
+    "params": {
+      "U": 8,
+      "n": 0.6
+    },
+    "lattice": "square",
+    "boundary": "TDL",
+    "model": "Hubbard"
+  },
+  {
+    "id": "Hubbard/square_inf_0.875_6",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "4520b4df9ded87f89567c4f0548aca5e21b92f45",
+    "params": {
+      "U": 6,
+      "n": 0.875
+    },
+    "lattice": "square",
+    "boundary": "TDL",
+    "model": "Hubbard"
+  },
+  {
+    "id": "Hubbard/square_inf_0.875_6",
+    "ref": "main",
+    "sha": "4520b4df9ded87f89567c4f0548aca5e21b92f45",
+    "params": {
+      "U": 6,
+      "n": 0.875
+    },
+    "lattice": "square",
+    "boundary": "TDL",
+    "model": "Hubbard"
+  },
+  {
+    "id": "Hubbard/square_inf_1_2",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "1cf1ce3a4d8174fe10c549cde92286fb0928ca7c",
+    "params": {
+      "U": 2,
+      "n": 1
+    },
+    "lattice": "square",
+    "boundary": "TDL",
+    "model": "Hubbard"
+  },
+  {
+    "id": "Hubbard/square_inf_1_2",
+    "ref": "main",
+    "sha": "1cf1ce3a4d8174fe10c549cde92286fb0928ca7c",
+    "params": {
+      "U": 2,
+      "n": 1
+    },
+    "lattice": "square",
+    "boundary": "TDL",
+    "model": "Hubbard"
+  },
+  {
+    "id": "Hubbard/square_inf_1_4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "d2142e63d89eb2fde7f3e6916fcae1dba0c23629",
+    "params": {
+      "U": 4,
+      "n": 1
+    },
+    "lattice": "square",
+    "boundary": "TDL",
+    "model": "Hubbard"
+  },
+  {
+    "id": "Hubbard/square_inf_1_4",
+    "ref": "main",
+    "sha": "d2142e63d89eb2fde7f3e6916fcae1dba0c23629",
+    "params": {
+      "U": 4,
+      "n": 1
+    },
+    "lattice": "square",
+    "boundary": "TDL",
+    "model": "Hubbard"
+  },
+  {
+    "id": "Hubbard/square_inf_1_8",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "eba7ebaa7dc1544d81c780345468d80ea5e79543",
+    "params": {
+      "U": 8,
+      "n": 1
+    },
+    "lattice": "square",
+    "boundary": "TDL",
+    "model": "Hubbard"
+  },
+  {
+    "id": "Hubbard/square_inf_1_8",
+    "ref": "main",
+    "sha": "eba7ebaa7dc1544d81c780345468d80ea5e79543",
+    "params": {
+      "U": 8,
+      "n": 1
+    },
+    "lattice": "square",
+    "boundary": "TDL",
+    "model": "Hubbard"
+  },
+  {
+    "id": "Hubbard/square_inf_1_12",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "f43e1be00d0b066f18c3bf86d8ab3f8a30fbed4d",
+    "params": {
+      "U": 12,
+      "n": 1
+    },
+    "lattice": "square",
+    "boundary": "TDL",
+    "model": "Hubbard"
+  },
+  {
+    "id": "Hubbard/square_inf_1_12",
+    "ref": "main",
+    "sha": "f43e1be00d0b066f18c3bf86d8ab3f8a30fbed4d",
+    "params": {
+      "U": 12,
+      "n": 1
+    },
+    "lattice": "square",
+    "boundary": "TDL",
+    "model": "Hubbard"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "status": "author exact hosted pending independent review",
+  "files": {
+    "README.md": "c6bd8562e4a5de1d01525b666b7d89416789a19c",
+    "verify.js": "8a7f024a4e3f281be8eb2086f4b5a1b9308fee96",
+    "rows.json": "5b400487c0199806507f48e61afe7e709697145f",
+    "source-readbacks.json": "596e4b3e928ebb58855623358d304506713bf4ac",
+    "anchor-readbacks.json": "576684c865787f28593217b33119a3a78cf42916",
+    "replay.log": "26f005c4d36c2212b14007b25ae3ae035091e4b7"
+  },
+  "inputs": {
+    "prior-hubbard-pressure.json": "d32c39a2552a20b9820c58f74f9bce57101da315",
+    "prior-two-site.json": "98c521dc92a3063243a6576a41c4ca58a79f7df3"
+  },
+  "dependencies": {
+    "jointPeer": "c51bc92b994fcb608c3905da0d449816baca9fca",
+    "bathPeer": "c65e58ce33c801facea0c87a875c9d961a99af7c",
+    "localMomentPeer": "211464f28f852e1c7d918d4ce5fbe781d57b3415",
+    "microscopicModePeer": "3d842d510a5a875d02a78e08d6012723d3f35435"
+  },
+  "scope": "actual seven ordinary Hubbard TDL canonical 28 rows, local charge/spin fsum windows and SLD/WY; new U>0 Fourier M3 with collective QFI/WY, no entanglement/gap/transport/phase/energy"
+}

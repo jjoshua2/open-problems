@@ -1,0 +1,170 @@
+[
+  {
+    "id": "Hubbard/square_inf_0.3_4",
+    "T": "1",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_0.3_4",
+    "T": "2",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_0.3_4",
+    "T": "4",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_0.3_4",
+    "T": "8",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_0.6_8",
+    "T": "1",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_0.6_8",
+    "T": "2",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_0.6_8",
+    "T": "4",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_0.6_8",
+    "T": "8",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_0.875_6",
+    "T": "1",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_0.875_6",
+    "T": "2",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_0.875_6",
+    "T": "4",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_0.875_6",
+    "T": "8",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_1_2",
+    "T": "1",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_1_2",
+    "T": "2",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_1_2",
+    "T": "4",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_1_2",
+    "T": "8",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_1_4",
+    "T": "1",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_1_4",
+    "T": "2",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_1_4",
+    "T": "4",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_1_4",
+    "T": "8",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_1_8",
+    "T": "1",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_1_8",
+    "T": "2",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_1_8",
+    "T": "4",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_1_8",
+    "T": "8",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_1_12",
+    "T": "1",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_1_12",
+    "T": "2",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_1_12",
+    "T": "4",
+    "local": true,
+    "mode": 2
+  },
+  {
+    "id": "Hubbard/square_inf_1_12",
+    "T": "8",
+    "local": true,
+    "mode": 2
+  }
+]

@@ -1,0 +1,1715 @@
+{
+  "controls": [
+    {
+      "signs": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "activeEdges": 4,
+      "columnsPerIdentity": 256,
+      "identities": 8,
+      "nonzeroCrossColumns": 392
+    },
+    {
+      "signs": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "activeEdges": 2,
+      "columnsPerIdentity": 256,
+      "identities": 8,
+      "nonzeroCrossColumns": 224
+    }
+  ],
+  "geometric": [
+    {
+      "L": 6,
+      "z_active": 2,
+      "w4": 6,
+      "diag2": 8,
+      "diag4": 96
+    },
+    {
+      "L": 6,
+      "z_active": 4,
+      "w4": 36,
+      "diag2": 16,
+      "diag4": 576
+    }
+  ],
+  "twoLevel": {
+    "actualQFI_L": "106776133517/125000000000",
+    "QFI_L": "826660301761/1000000000000",
+    "actualWY_L": "113181116029/1000000000000",
+    "WY_L": "14009984197/125000000000"
+  },
+  "rows": [
+    {
+      "id": "Hubbard/square_inf_0.3_4",
+      "n": "3/10",
+      "U": 4,
+      "T": "1",
+      "kplus_lower": "27629/125000",
+      "kplus_upper": "93884351/100000000",
+      "D_interval": [
+        "75927/1000000000000",
+        "9/400"
+      ],
+      "local_F_lower": "27629/62500",
+      "local_M3_upper": "38890598180669/200000000000",
+      "local_QFI_lower": "20982378067/500000000000",
+      "local_current_Robertson_comparator": "763361641/62500000000",
+      "local_WY_lower": "5176094227/500000000000",
+      "prior_first_gap_cutoff_upper": "144775417134171/500000000000",
+      "new_third_gap_cutoff_upper": "20973201975609/500000000000",
+      "local_charge": {
+        "variance_upper": "51/200",
+        "frequency_band": [
+          "329164122601/500000000000",
+          "20973201975609/500000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "51/50"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "149999924073/500000000000",
+        "frequency_band": [
+          "303474403013/500000000000",
+          "20973201975609/500000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "149999924073/125000000000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "27629/62500",
+          "M3_upper": "130904648805633/500000000000",
+          "crude_M3_upper": "779502969777229/1000000000000",
+          "QFI_per_site_lower": "4525989279/125000000000",
+          "crude_QFI_lower": "10515424483/500000000000",
+          "WY_per_site_lower": "2240560173/250000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "27629/31250",
+          "M3_upper": "640000000000001/1000000000000",
+          "crude_M3_upper": "4288000000000001/1000000000000",
+          "QFI_per_site_lower": "32770730387/500000000000",
+          "crude_QFI_lower": "2538027403/100000000000",
+          "WY_per_site_lower": "8125972809/500000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_0.3_4",
+      "n": "3/10",
+      "U": 4,
+      "T": "2",
+      "kplus_lower": "60623/500000",
+      "kplus_upper": "46311/62500",
+      "D_interval": [
+        "72087381/1000000000000",
+        "9/400"
+      ],
+      "local_F_lower": "60623/250000",
+      "local_M3_upper": "38890598180669/200000000000",
+      "local_QFI_lower": "4239540487/250000000000",
+      "local_current_Robertson_comparator": "3675148129/1000000000000",
+      "local_WY_lower": "4120357887/1000000000000",
+      "prior_first_gap_cutoff_upper": "527852465235967/1000000000000",
+      "new_third_gap_cutoff_upper": "56635482092953/1000000000000",
+      "local_charge": {
+        "variance_upper": "51/200",
+        "frequency_band": [
+          "172386649317/250000000000",
+          "56635482092953/1000000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "46311/62500"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "149927912619/500000000000",
+        "frequency_band": [
+          "79485420809/125000000000",
+          "56635482092953/1000000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "46311/62500"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "60623/250000",
+          "M3_upper": "130904648805633/500000000000",
+          "crude_M3_upper": "779502969777229/1000000000000",
+          "QFI_per_site_lower": "7325869827/500000000000",
+          "crude_QFI_lower": "2133187843/250000000000",
+          "WY_per_site_lower": "1792621731/500000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "60623/125000",
+          "M3_upper": "640000000000001/1000000000000",
+          "crude_M3_upper": "4288000000000001/1000000000000",
+          "QFI_per_site_lower": "26540807681/1000000000000",
+          "crude_QFI_lower": "10306260617/1000000000000",
+          "WY_per_site_lower": "6519094071/1000000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_0.3_4",
+      "n": "3/10",
+      "U": 4,
+      "T": "4",
+      "kplus_lower": "15531/250000",
+      "kplus_upper": "437313/1000000",
+      "D_interval": [
+        "1619134067/1000000000000",
+        "9/400"
+      ],
+      "local_F_lower": "15531/125000",
+      "local_M3_upper": "38890598180669/200000000000",
+      "local_QFI_lower": "1539194997/250000000000",
+      "local_current_Robertson_comparator": "241211961/250000000000",
+      "local_WY_lower": "1455793457/1000000000000",
+      "prior_first_gap_cutoff_upper": "515098834588887/500000000000",
+      "new_third_gap_cutoff_upper": "39560576374371/500000000000",
+      "local_charge": {
+        "variance_upper": "51/200",
+        "frequency_band": [
+          "698030843747/1000000000000",
+          "39560576374371/500000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "437313/2000000"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "148380865933/500000000000",
+        "frequency_band": [
+          "32352717029/50000000000",
+          "39560576374371/500000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "437313/2000000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "15531/125000",
+          "M3_upper": "130904648805633/500000000000",
+          "crude_M3_upper": "779502969777229/1000000000000",
+          "QFI_per_site_lower": "5333034433/1000000000000",
+          "crude_QFI_lower": "1560706651/500000000000",
+          "WY_per_site_lower": "1277949447/1000000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "15531/62500",
+          "M3_upper": "640000000000001/1000000000000",
+          "crude_M3_upper": "4288000000000001/1000000000000",
+          "QFI_per_site_lower": "604601279/62500000000",
+          "crude_QFI_lower": "3776398567/1000000000000",
+          "WY_per_site_lower": "2334971427/1000000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_0.3_4",
+      "n": "3/10",
+      "U": 4,
+      "T": "8",
+      "kplus_lower": "31637/1000000",
+      "kplus_upper": "46417/200000",
+      "D_interval": [
+        "6509935847/1000000000000",
+        "9/400"
+      ],
+      "local_F_lower": "31637/500000",
+      "local_M3_upper": "38890598180669/200000000000",
+      "local_QFI_lower": "43864787/20000000000",
+      "local_current_Robertson_comparator": "125112471/500000000000",
+      "local_WY_lower": "123564091/250000000000",
+      "prior_first_gap_cutoff_upper": "252868476783513/125000000000",
+      "new_third_gap_cutoff_upper": "110872710366131/1000000000000",
+      "local_charge": {
+        "variance_upper": "51/200",
+        "frequency_band": [
+          "352230984819/500000000000",
+          "110872710366131/1000000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "46417/800000"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "143490064153/500000000000",
+        "frequency_band": [
+          "132810290263/200000000000",
+          "110872710366131/1000000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "46417/800000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "31637/500000",
+          "M3_upper": "130904648805633/500000000000",
+          "crude_M3_upper": "779502969777229/1000000000000",
+          "QFI_per_site_lower": "954574271/500000000000",
+          "crude_QFI_lower": "1128477613/1000000000000",
+          "WY_per_site_lower": "440350611/1000000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "31637/250000",
+          "M3_upper": "640000000000001/1000000000000",
+          "crude_M3_upper": "4288000000000001/1000000000000",
+          "QFI_per_site_lower": "1736082163/500000000000",
+          "crude_QFI_lower": "684890491/500000000000",
+          "WY_per_site_lower": "16227611/20000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_0.6_8",
+      "n": "3/5",
+      "U": 8,
+      "T": "1",
+      "kplus_lower": "66751/250000",
+      "kplus_upper": "1437416399/1000000000",
+      "D_interval": [
+        "33517/1000000000000",
+        "66421/1000000"
+      ],
+      "local_F_lower": "66751/125000",
+      "local_M3_upper": "64490598180669/200000000000",
+      "local_QFI_lower": "43319628771/1000000000000",
+      "local_current_Robertson_comparator": "4455696001/250000000000",
+      "local_WY_lower": "10724561461/1000000000000",
+      "prior_first_gap_cutoff_upper": "119848391784393/500000000000",
+      "new_third_gap_cutoff_upper": "49146129289239/1000000000000",
+      "local_charge": {
+        "variance_upper": "186421/500000",
+        "frequency_band": [
+          "598386065291/1000000000000",
+          "49146129289239/1000000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "186421/125000"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "299999966483/500000000000",
+        "frequency_band": [
+          "94340523253/200000000000",
+          "49146129289239/1000000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "299999966483/125000000000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "66751/125000",
+          "M3_upper": "58524121172541/125000000000",
+          "crude_M3_upper": "751790156856127/500000000000",
+          "QFI_per_site_lower": "8996856007/250000000000",
+          "crude_QFI_lower": "5028287101/250000000000",
+          "WY_per_site_lower": "1117023187/125000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "66751/62500",
+          "M3_upper": "1088000000000001/1000000000000",
+          "crude_M3_upper": "8384000000000001/1000000000000",
+          "QFI_per_site_lower": "33396520819/500000000000",
+          "crude_QFI_lower": "1205120251/50000000000",
+          "WY_per_site_lower": "16601149513/1000000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_0.6_8",
+      "n": "3/5",
+      "U": 8,
+      "T": "2",
+      "kplus_lower": "164889/1000000",
+      "kplus_upper": "133313/100000",
+      "D_interval": [
+        "102239497/1000000000000",
+        "7591/125000"
+      ],
+      "local_F_lower": "164889/500000",
+      "local_M3_upper": "64490598180669/200000000000",
+      "local_QFI_lower": "20922076617/1000000000000",
+      "local_current_Robertson_comparator": "339854779/50000000000",
+      "local_WY_lower": "638575143/125000000000",
+      "prior_first_gap_cutoff_upper": "38813990017527/100000000000",
+      "new_third_gap_cutoff_upper": "3126960281423/50000000000",
+      "local_charge": {
+        "variance_upper": "22591/62500",
+        "frequency_band": [
+          "27016439597/40000000000",
+          "3126960281423/50000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "133313/100000"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "299897760503/500000000000",
+        "frequency_band": [
+          "524317354681/1000000000000",
+          "3126960281423/50000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "133313/100000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "164889/500000",
+          "M3_upper": "58524121172541/125000000000",
+          "crude_M3_upper": "751790156856127/500000000000",
+          "QFI_per_site_lower": "8703352103/500000000000",
+          "crude_QFI_lower": "9750760933/1000000000000",
+          "WY_per_site_lower": "856141327/200000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "164889/250000",
+          "M3_upper": "1088000000000001/1000000000000",
+          "crude_M3_upper": "8384000000000001/1000000000000",
+          "QFI_per_site_lower": "2020119401/62500000000",
+          "crude_QFI_lower": "11692536219/1000000000000",
+          "WY_per_site_lower": "3983250733/500000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_0.6_8",
+      "n": "3/5",
+      "U": 8,
+      "T": "4",
+      "kplus_lower": "18793/200000",
+      "kplus_upper": "220849/250000",
+      "D_interval": [
+        "997817811/250000000000",
+        "1671/25000"
+      ],
+      "local_F_lower": "18793/100000",
+      "local_M3_upper": "64490598180669/200000000000",
+      "local_QFI_lower": "2227300251/250000000000",
+      "local_current_Robertson_comparator": "1103677653/500000000000",
+      "local_WY_lower": "2116084989/1000000000000",
+      "prior_first_gap_cutoff_upper": "681104666631193/1000000000000",
+      "new_third_gap_cutoff_upper": "41422389484117/500000000000",
+      "local_charge": {
+        "variance_upper": "4671/12500",
+        "frequency_band": [
+          "177291591431/250000000000",
+          "41422389484117/500000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "220849/500000"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "74002182189/125000000000",
+        "frequency_band": [
+          "22536724281/40000000000",
+          "41422389484117/500000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "220849/500000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "18793/100000",
+          "M3_upper": "58524121172541/125000000000",
+          "crude_M3_upper": "751790156856127/500000000000",
+          "QFI_per_site_lower": "7435391203/1000000000000",
+          "crude_QFI_lower": "2092670007/500000000000",
+          "WY_per_site_lower": "224089673/125000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "18793/50000",
+          "M3_upper": "1088000000000001/1000000000000",
+          "crude_M3_upper": "8384000000000001/1000000000000",
+          "QFI_per_site_lower": "13819935573/1000000000000",
+          "crude_QFI_lower": "5025987299/1000000000000",
+          "WY_per_site_lower": "837014443/250000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_0.6_8",
+      "n": "3/5",
+      "U": 8,
+      "T": "8",
+      "kplus_lower": "10151/200000",
+      "kplus_upper": "125581/250000",
+      "D_interval": [
+        "652039457/31250000000",
+        "38083/500000"
+      ],
+      "local_F_lower": "10151/100000",
+      "local_M3_upper": "64490598180669/200000000000",
+      "local_QFI_lower": "1732604823/500000000000",
+      "local_current_Robertson_comparator": "322008753/500000000000",
+      "local_WY_lower": "783114093/1000000000000",
+      "prior_first_gap_cutoff_upper": "126095951137819/100000000000",
+      "new_third_gap_cutoff_upper": "4508881046623/40000000000",
+      "local_charge": {
+        "variance_upper": "98083/250000",
+        "frequency_band": [
+          "719353805817/1000000000000",
+          "4508881046623/40000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "125581/1000000"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "8722960543/15625000000",
+        "frequency_band": [
+          "3015209377/5000000000",
+          "4508881046623/40000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "125581/1000000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "10151/100000",
+          "M3_upper": "58524121172541/125000000000",
+          "crude_M3_upper": "751790156856127/500000000000",
+          "QFI_per_site_lower": "1454858869/500000000000",
+          "crude_QFI_lower": "413474767/250000000000",
+          "WY_per_site_lower": "338027781/500000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "10151/50000",
+          "M3_upper": "1088000000000001/1000000000000",
+          "crude_M3_upper": "8384000000000001/1000000000000",
+          "QFI_per_site_lower": "5418647819/1000000000000",
+          "crude_QFI_lower": "1991914243/1000000000000",
+          "WY_per_site_lower": "1270555833/1000000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_0.875_6",
+      "n": "7/8",
+      "U": 6,
+      "T": "1",
+      "kplus_lower": "244093/1000000",
+      "kplus_upper": "401942889/250000000",
+      "D_interval": [
+        "2152551/1000000000000",
+        "75641/500000"
+      ],
+      "local_F_lower": "244093/500000",
+      "local_M3_upper": "51690598180669/200000000000",
+      "local_QFI_lower": "42274911251/1000000000000",
+      "local_current_Robertson_comparator": "7447674081/500000000000",
+      "local_WY_lower": "10451816743/1000000000000",
+      "prior_first_gap_cutoff_upper": "262195146931703/1000000000000",
+      "new_third_gap_cutoff_upper": "11504509978839/250000000000",
+      "local_charge": {
+        "variance_upper": "411939/1000000",
+        "frequency_band": [
+          "108861974009/200000000000",
+          "11504509978839/250000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "411939/250000"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "437497847449/500000000000",
+        "frequency_band": [
+          "373473426839/1000000000000",
+          "11504509978839/250000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "401942889/125000000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "244093/500000",
+          "M3_upper": "365001133495797/1000000000000",
+          "crude_M3_upper": "570770820872371/500000000000",
+          "QFI_per_site_lower": "4451560183/125000000000",
+          "crude_QFI_lower": "403479017/20000000000",
+          "WY_per_site_lower": "8832893217/1000000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "244093/250000",
+          "M3_upper": "864000000000001/1000000000000",
+          "crude_M3_upper": "6336000000000001/1000000000000",
+          "QFI_per_site_lower": "65496297943/1000000000000",
+          "crude_QFI_lower": "24233245297/1000000000000",
+          "WY_per_site_lower": "1626465851/100000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_0.875_6",
+      "n": "7/8",
+      "U": 6,
+      "T": "2",
+      "kplus_lower": "91373/500000",
+      "kplus_upper": "1542283/1000000",
+      "D_interval": [
+        "309746623/250000000000",
+        "77877/500000"
+      ],
+      "local_F_lower": "91373/250000",
+      "local_M3_upper": "51690598180669/200000000000",
+      "local_QFI_lower": "13591504167/500000000000",
+      "local_current_Robertson_comparator": "8349025129/1000000000000",
+      "local_WY_lower": "1316170181/200000000000",
+      "prior_first_gap_cutoff_upper": "87553215939063/250000000000",
+      "new_third_gap_cutoff_upper": "5318410303213/100000000000",
+      "local_charge": {
+        "variance_upper": "420883/1000000",
+        "frequency_band": [
+          "329468009443/500000000000",
+          "5318410303213/100000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "1542283/1000000"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "109065253377/125000000000",
+        "frequency_band": [
+          "457652395631/1000000000000",
+          "5318410303213/100000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "1542283/1000000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "91373/250000",
+          "M3_upper": "365001133495797/1000000000000",
+          "crude_M3_upper": "570770820872371/500000000000",
+          "QFI_per_site_lower": "22948180091/1000000000000",
+          "crude_QFI_lower": "13046420451/1000000000000",
+          "WY_per_site_lower": "350373579/62500000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "91373/125000",
+          "M3_upper": "864000000000001/1000000000000",
+          "crude_M3_upper": "6336000000000001/1000000000000",
+          "QFI_per_site_lower": "42239151237/1000000000000",
+          "crude_QFI_lower": "784429207/50000000000",
+          "WY_per_site_lower": "5177193093/500000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_0.875_6",
+      "n": "7/8",
+      "U": 6,
+      "T": "4",
+      "kplus_lower": "111827/1000000",
+      "kplus_upper": "67063/62500",
+      "D_interval": [
+        "11213/500000",
+        "168917/1000000"
+      ],
+      "local_F_lower": "111827/500000",
+      "local_M3_upper": "51690598180669/200000000000",
+      "local_QFI_lower": "12808527607/1000000000000",
+      "local_current_Robertson_comparator": "1563159741/500000000000",
+      "local_WY_lower": "2976404347/1000000000000",
+      "prior_first_gap_cutoff_upper": "286156294991371/500000000000",
+      "new_third_gap_cutoff_upper": "33994013789733/500000000000",
+      "local_charge": {
+        "variance_upper": "447209/1000000",
+        "frequency_band": [
+          "707185044031/1000000000000",
+          "33994013789733/500000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "67063/125000"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "207537/250000",
+        "frequency_band": [
+          "519051645221/1000000000000",
+          "33994013789733/500000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "67063/125000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "111827/500000",
+          "M3_upper": "365001133495797/1000000000000",
+          "crude_M3_upper": "570770820872371/500000000000",
+          "QFI_per_site_lower": "1357703729/125000000000",
+          "crude_QFI_lower": "777773679/125000000000",
+          "WY_per_site_lower": "643408533/250000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "111827/250000",
+          "M3_upper": "864000000000001/1000000000000",
+          "crude_M3_upper": "6336000000000001/1000000000000",
+          "QFI_per_site_lower": "5006622189/250000000000",
+          "crude_QFI_lower": "374993289/50000000000",
+          "WY_per_site_lower": "4781863559/1000000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_0.875_6",
+      "n": "7/8",
+      "U": 6,
+      "T": "8",
+      "kplus_lower": "29973/500000",
+      "kplus_upper": "559687/1000000",
+      "D_interval": [
+        "48223/500000",
+        "179319/1000000"
+      ],
+      "local_F_lower": "29973/250000",
+      "local_M3_upper": "51690598180669/200000000000",
+      "local_QFI_lower": "61033351/12500000000",
+      "local_current_Robertson_comparator": "898380729/1000000000000",
+      "local_WY_lower": "1063080389/1000000000000",
+      "prior_first_gap_cutoff_upper": "133453441430621/125000000000",
+      "new_third_gap_cutoff_upper": "92859357476897/1000000000000",
+      "local_charge": {
+        "variance_upper": "468013/1000000",
+        "frequency_band": [
+          "14315652169/20000000000",
+          "92859357476897/1000000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "559687/4000000"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "170527/250000",
+        "frequency_band": [
+          "118580567499/200000000000",
+          "92859357476897/1000000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "559687/4000000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "29973/250000",
+          "M3_upper": "365001133495797/1000000000000",
+          "crude_M3_upper": "570770820872371/500000000000",
+          "QFI_per_site_lower": "208692027/50000000000",
+          "crude_QFI_lower": "2424979923/1000000000000",
+          "WY_per_site_lower": "234956539/250000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "29973/125000",
+          "M3_upper": "864000000000001/1000000000000",
+          "crude_M3_upper": "6336000000000001/1000000000000",
+          "QFI_per_site_lower": "192991929/25000000000",
+          "crude_QFI_lower": "2936020359/1000000000000",
+          "WY_per_site_lower": "881249857/500000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_1_2",
+      "n": "1",
+      "U": 2,
+      "T": "1",
+      "kplus_lower": "43369/100000",
+      "kplus_upper": "81056947/50000000",
+      "D_interval": [
+        "12351/500000",
+        "1/4"
+      ],
+      "local_F_lower": "43369/50000",
+      "local_M3_upper": "26090598180669/200000000000",
+      "local_QFI_lower": "139610251679/1000000000000",
+      "local_current_Robertson_comparator": "1880870161/40000000000",
+      "local_WY_lower": "6724100393/200000000000",
+      "prior_first_gap_cutoff_upper": "14757084553483/100000000000",
+      "new_third_gap_cutoff_upper": "24527445195481/1000000000000",
+      "local_charge": {
+        "variance_upper": "1/2",
+        "frequency_band": [
+          "658551440663/1000000000000",
+          "24527445195481/1000000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "2"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "237649/250000",
+        "frequency_band": [
+          "14925426041/31250000000",
+          "24527445195481/1000000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "81056947/25000000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "43369/50000",
+          "M3_upper": "31723492345347/200000000000",
+          "crude_M3_upper": "417464297809717/1000000000000",
+          "QFI_per_site_lower": "6345122899/50000000000",
+          "crude_QFI_lower": "19686893919/250000000000",
+          "WY_per_site_lower": "7688386041/250000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "43369/25000",
+          "M3_upper": "416000000000001/1000000000000",
+          "crude_M3_upper": "2240000000000001/1000000000000",
+          "QFI_per_site_lower": "222203148083/1000000000000",
+          "crude_QFI_lower": "96403643961/1000000000000",
+          "WY_per_site_lower": "54232160529/1000000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_1_2",
+      "n": "1",
+      "U": 2,
+      "T": "2",
+      "kplus_lower": "266717/1000000",
+      "kplus_upper": "1414331/1000000",
+      "D_interval": [
+        "32943/500000",
+        "1/4"
+      ],
+      "local_F_lower": "266717/500000",
+      "local_M3_upper": "26090598180669/200000000000",
+      "local_QFI_lower": "66094068239/1000000000000",
+      "local_current_Robertson_comparator": "8892244761/500000000000",
+      "local_WY_lower": "3036796337/200000000000",
+      "prior_first_gap_cutoff_upper": "119977354274381/500000000000",
+      "new_third_gap_cutoff_upper": "7819098389961/250000000000",
+      "local_charge": {
+        "variance_upper": "1/2",
+        "frequency_band": [
+          "730365661843/1000000000000",
+          "7819098389961/250000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "1414331/1000000"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "217057/250000",
+        "frequency_band": [
+          "554253513729/1000000000000",
+          "7819098389961/250000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "1414331/1000000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "266717/500000",
+          "M3_upper": "31723492345347/200000000000",
+          "crude_M3_upper": "417464297809717/1000000000000",
+          "QFI_per_site_lower": "60269101893/1000000000000",
+          "crude_QFI_lower": "37752578781/1000000000000",
+          "WY_per_site_lower": "7015452711/500000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "266717/250000",
+          "M3_upper": "416000000000001/1000000000000",
+          "crude_M3_upper": "2240000000000001/1000000000000",
+          "QFI_per_site_lower": "105905139171/1000000000000",
+          "crude_QFI_lower": "5798738693/125000000000",
+          "WY_per_site_lower": "25037327593/1000000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_1_2",
+      "n": "1",
+      "U": 2,
+      "T": "4",
+      "kplus_lower": "61233/500000",
+      "kplus_upper": "418283/500000",
+      "D_interval": [
+        "37989/250000",
+        "1/4"
+      ],
+      "local_F_lower": "61233/250000",
+      "local_M3_upper": "26090598180669/200000000000",
+      "local_QFI_lower": "4011073451/200000000000",
+      "local_current_Robertson_comparator": "3749480289/1000000000000",
+      "local_WY_lower": "2180492861/500000000000",
+      "prior_first_gap_cutoff_upper": "6532425326213/12500000000",
+      "new_third_gap_cutoff_upper": "11539161727957/250000000000",
+      "local_charge": {
+        "variance_upper": "1/2",
+        "frequency_band": [
+          "699902850401/1000000000000",
+          "11539161727957/250000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "418283/1000000"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "87011/125000",
+        "frequency_band": [
+          "59318572461/100000000000",
+          "11539161727957/250000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "418283/1000000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "61233/250000",
+          "M3_upper": "31723492345347/200000000000",
+          "crude_M3_upper": "417464297809717/1000000000000",
+          "QFI_per_site_lower": "9181807509/500000000000",
+          "crude_QFI_lower": "11648879957/1000000000000",
+          "WY_per_site_lower": "4074064627/1000000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "61233/125000",
+          "M3_upper": "416000000000001/1000000000000",
+          "crude_M3_upper": "2240000000000001/1000000000000",
+          "QFI_per_site_lower": "8105110517/250000000000",
+          "crude_QFI_lower": "1798502893/125000000000",
+          "WY_per_site_lower": "920941617/125000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_1_2",
+      "n": "1",
+      "U": 2,
+      "T": "8",
+      "kplus_lower": "15543/250000",
+      "kplus_upper": "443373/1000000",
+      "D_interval": [
+        "200603/1000000",
+        "1/4"
+      ],
+      "local_F_lower": "15543/125000",
+      "local_M3_upper": "26090598180669/200000000000",
+      "local_QFI_lower": "6883795867/1000000000000",
+      "local_current_Robertson_comparator": "241584849/250000000000",
+      "local_WY_lower": "273093643/200000000000",
+      "prior_first_gap_cutoff_upper": "514701151643827/500000000000",
+      "new_third_gap_cutoff_upper": "64780545234147/1000000000000",
+      "local_charge": {
+        "variance_upper": "1/2",
+        "frequency_band": [
+          "141049778447/200000000000",
+          "64780545234147/1000000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "443373/4000000"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "299397/500000",
+        "frequency_band": [
+          "80556151099/125000000000",
+          "64780545234147/1000000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "443373/4000000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "15543/125000",
+          "M3_upper": "31723492345347/200000000000",
+          "crude_M3_upper": "417464297809717/1000000000000",
+          "QFI_per_site_lower": "6354440227/1000000000000",
+          "crude_QFI_lower": "4137145507/1000000000000",
+          "WY_per_site_lower": "1296478911/1000000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "15543/62500",
+          "M3_upper": "416000000000001/1000000000000",
+          "crude_M3_upper": "2240000000000001/1000000000000",
+          "QFI_per_site_lower": "11325141053/1000000000000",
+          "crude_QFI_lower": "2583881929/500000000000",
+          "WY_per_site_lower": "2394430169/1000000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_1_4",
+      "n": "1",
+      "U": 4,
+      "T": "1",
+      "kplus_lower": "153311/500000",
+      "kplus_upper": "81056947/50000000",
+      "D_interval": [
+        "127434813/1000000000000",
+        "1/4"
+      ],
+      "local_F_lower": "153311/250000",
+      "local_M3_upper": "38890598180669/200000000000",
+      "local_QFI_lower": "1711159637/25000000000",
+      "local_current_Robertson_comparator": "23504262721/1000000000000",
+      "local_WY_lower": "2100066811/125000000000",
+      "prior_first_gap_cutoff_upper": "208726053577369/1000000000000",
+      "new_third_gap_cutoff_upper": "35613991894677/1000000000000",
+      "local_charge": {
+        "variance_upper": "1/2",
+        "frequency_band": [
+          "110746918693/200000000000",
+          "35613991894677/1000000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "2"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "499872565187/500000000000",
+        "frequency_band": [
+          "24474962037/62500000000",
+          "35613991894677/1000000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "81056947/25000000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "153311/250000",
+          "M3_upper": "130904648805633/500000000000",
+          "crude_M3_upper": "779502969777229/1000000000000",
+          "QFI_per_site_lower": "29541488759/500000000000",
+          "crude_QFI_lower": "34347000321/1000000000000",
+          "WY_per_site_lower": "7284640721/500000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "153311/125000",
+          "M3_upper": "640000000000001/1000000000000",
+          "crude_M3_upper": "4288000000000001/1000000000000",
+          "QFI_per_site_lower": "2139472723/20000000000",
+          "crude_QFI_lower": "2591369131/62500000000",
+          "WY_per_site_lower": "13221684893/500000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_1_4",
+      "n": "1",
+      "U": 4,
+      "T": "2",
+      "kplus_lower": "108019/500000",
+      "kplus_upper": "1418833/1000000",
+      "D_interval": [
+        "3933/100000",
+        "1/4"
+      ],
+      "local_F_lower": "108019/250000",
+      "local_M3_upper": "38890598180669/200000000000",
+      "local_QFI_lower": "10007300137/250000000000",
+      "local_current_Robertson_comparator": "11668104361/1000000000000",
+      "local_WY_lower": "9528624579/1000000000000",
+      "prior_first_gap_cutoff_upper": "296244179264759/1000000000000",
+      "new_third_gap_cutoff_upper": "42428456950989/1000000000000",
+      "local_charge": {
+        "variance_upper": "1/2",
+        "frequency_band": [
+          "328662440811/500000000000",
+          "42428456950989/1000000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "1418833/1000000"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "46067/50000",
+        "frequency_band": [
+          "242116905829/500000000000",
+          "42428456950989/1000000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "1418833/1000000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "108019/250000",
+          "M3_upper": "130904648805633/500000000000",
+          "crude_M3_upper": "779502969777229/1000000000000",
+          "QFI_per_site_lower": "1732559623/50000000000",
+          "crude_QFI_lower": "20255547643/1000000000000",
+          "WY_per_site_lower": "8346690683/1000000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "108019/125000",
+          "M3_upper": "640000000000001/1000000000000",
+          "crude_M3_upper": "4288000000000001/1000000000000",
+          "QFI_per_site_lower": "62832446187/1000000000000",
+          "crude_QFI_lower": "6123909607/250000000000",
+          "WY_per_site_lower": "15232364021/1000000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_1_4",
+      "n": "1",
+      "U": 4,
+      "T": "4",
+      "kplus_lower": "297/2500",
+      "kplus_upper": "204351/250000",
+      "D_interval": [
+        "62589/500000",
+        "1/4"
+      ],
+      "local_F_lower": "297/1250",
+      "local_M3_upper": "38890598180669/200000000000",
+      "local_QFI_lower": "999821583/62500000000",
+      "local_current_Robertson_comparator": "88209/25000000",
+      "local_WY_lower": "226523091/62500000000",
+      "prior_first_gap_cutoff_upper": "538720538720539/1000000000000",
+      "new_third_gap_cutoff_upper": "57215551867279/1000000000000",
+      "local_charge": {
+        "variance_upper": "1/2",
+        "frequency_band": [
+          "43084219849/62500000000",
+          "57215551867279/1000000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "204351/500000"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "187411/250000",
+        "frequency_band": [
+          "281491760897/500000000000",
+          "57215551867279/1000000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "204351/500000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "297/1250",
+          "M3_upper": "130904648805633/500000000000",
+          "crude_M3_upper": "779502969777229/1000000000000",
+          "QFI_per_site_lower": "13917058737/1000000000000",
+          "crude_QFI_lower": "8216663157/1000000000000",
+          "WY_per_site_lower": "322391801/100000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "297/625",
+          "M3_upper": "640000000000001/1000000000000",
+          "crude_M3_upper": "4288000000000001/1000000000000",
+          "QFI_per_site_lower": "2530308619/100000000000",
+          "crude_QFI_lower": "4984855467/500000000000",
+          "WY_per_site_lower": "2967403409/500000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_1_4",
+      "n": "1",
+      "U": 4,
+      "T": "8",
+      "kplus_lower": "3083/50000",
+      "kplus_upper": "214749/500000",
+      "D_interval": [
+        "93733/500000",
+        "1/4"
+      ],
+      "local_F_lower": "3083/25000",
+      "local_M3_upper": "38890598180669/200000000000",
+      "local_QFI_lower": "1440270437/250000000000",
+      "local_current_Robertson_comparator": "9504889/10000000000",
+      "local_WY_lower": "241812459/200000000000",
+      "prior_first_gap_cutoff_upper": "1037950048653909/1000000000000",
+      "new_third_gap_cutoff_upper": "3176731743231/40000000000",
+      "local_charge": {
+        "variance_upper": "1/2",
+        "frequency_band": [
+          "70233894951/100000000000",
+          "3176731743231/40000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "214749/2000000"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "156267/250000",
+        "frequency_band": [
+          "125631376587/200000000000",
+          "3176731743231/40000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "214749/2000000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "3083/25000",
+          "M3_upper": "130904648805633/500000000000",
+          "crude_M3_upper": "779502969777229/1000000000000",
+          "QFI_per_site_lower": "5056681461/1000000000000",
+          "crude_QFI_lower": "3041237431/1000000000000",
+          "WY_per_site_lower": "1099144077/1000000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "3083/12500",
+          "M3_upper": "640000000000001/1000000000000",
+          "crude_M3_upper": "4288000000000001/1000000000000",
+          "QFI_per_site_lower": "4619281347/500000000000",
+          "crude_QFI_lower": "371384473/100000000000",
+          "WY_per_site_lower": "51249157/25000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_1_8",
+      "n": "1",
+      "U": 8,
+      "T": "1",
+      "kplus_lower": "2388/15625",
+      "kplus_upper": "81056947/50000000",
+      "D_interval": [
+        "468469/200000000000",
+        "79659/500000"
+      ],
+      "local_F_lower": "4776/15625",
+      "local_M3_upper": "64490598180669/200000000000",
+      "local_QFI_lower": "18786307273/1000000000000",
+      "local_current_Robertson_comparator": "1425636/244140625",
+      "local_WY_lower": "186807581/40000000000",
+      "prior_first_gap_cutoff_upper": "209380234505863/500000000000",
+      "new_third_gap_cutoff_upper": "64959257833497/1000000000000",
+      "local_charge": {
+        "variance_upper": "79659/250000",
+        "frequency_band": [
+          "244858245883/500000000000",
+          "64959257833497/1000000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "79659/62500"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "99999531531/100000000000",
+        "frequency_band": [
+          "276435088197/1000000000000",
+          "64959257833497/1000000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "81056947/25000000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "4776/15625",
+          "M3_upper": "58524121172541/125000000000",
+          "crude_M3_upper": "751790156856127/500000000000",
+          "QFI_per_site_lower": "7799875439/500000000000",
+          "crude_QFI_lower": "8712777309/1000000000000",
+          "WY_per_site_lower": "3884789569/1000000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "9552/15625",
+          "M3_upper": "1088000000000001/1000000000000",
+          "crude_M3_upper": "8384000000000001/1000000000000",
+          "QFI_per_site_lower": "28949394361/1000000000000",
+          "crude_QFI_lower": "10438845447/1000000000000",
+          "WY_per_site_lower": "3606563111/500000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_1_8",
+      "n": "1",
+      "U": 8,
+      "T": "2",
+      "kplus_lower": "151377/1000000",
+      "kplus_upper": "145263/100000",
+      "D_interval": [
+        "1696159747/1000000000000",
+        "16893/100000"
+      ],
+      "local_F_lower": "151377/500000",
+      "local_M3_upper": "64490598180669/200000000000",
+      "local_QFI_lower": "9207967673/500000000000",
+      "local_current_Robertson_comparator": "716093629/125000000000",
+      "local_WY_lower": "2252528187/500000000000",
+      "prior_first_gap_cutoff_upper": "84557099163017/200000000000",
+      "new_third_gap_cutoff_upper": "16317674444887/250000000000",
+      "local_charge": {
+        "variance_upper": "16893/50000",
+        "frequency_band": [
+          "669362777683/1000000000000",
+          "16317674444887/250000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "16893/12500"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "498303840253/500000000000",
+        "frequency_band": [
+          "389733584771/1000000000000",
+          "16317674444887/250000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "145263/100000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "151377/500000",
+          "M3_upper": "58524121172541/125000000000",
+          "crude_M3_upper": "751790156856127/500000000000",
+          "QFI_per_site_lower": "3063707183/200000000000",
+          "crude_QFI_lower": "8578336123/1000000000000",
+          "WY_per_site_lower": "1886065193/500000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "151377/250000",
+          "M3_upper": "1088000000000001/1000000000000",
+          "crude_M3_upper": "8384000000000001/1000000000000",
+          "QFI_per_site_lower": "28442668541/1000000000000",
+          "crude_QFI_lower": "10285689489/1000000000000",
+          "WY_per_site_lower": "7018358769/1000000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_1_8",
+      "n": "1",
+      "U": 8,
+      "T": "4",
+      "kplus_lower": "13273/125000",
+      "kplus_upper": "54639/62500",
+      "D_interval": [
+        "2159/31250",
+        "39301/200000"
+      ],
+      "local_F_lower": "13273/62500",
+      "local_M3_upper": "64490598180669/200000000000",
+      "local_QFI_lower": "1334674001/125000000000",
+      "local_current_Robertson_comparator": "176172529/62500000000",
+      "local_WY_lower": "2520792563/1000000000000",
+      "prior_first_gap_cutoff_upper": "602727341219017/1000000000000",
+      "new_third_gap_cutoff_upper": "9741563704851/125000000000",
+      "local_charge": {
+        "variance_upper": "39301/100000",
+        "frequency_band": [
+          "367546881581/500000000000",
+          "9741563704851/125000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "54639/125000"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "13466/15625",
+        "frequency_band": [
+          "496403970397/1000000000000",
+          "9741563704851/125000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "54639/125000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "13273/62500",
+          "M3_upper": "58524121172541/125000000000",
+          "crude_M3_upper": "751790156856127/500000000000",
+          "QFI_per_site_lower": "8917378273/1000000000000",
+          "crude_QFI_lower": "5025117497/1000000000000",
+          "WY_per_site_lower": "214060177/100000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "13273/31250",
+          "M3_upper": "1088000000000001/1000000000000",
+          "crude_M3_upper": "8384000000000001/1000000000000",
+          "QFI_per_site_lower": "2072266123/125000000000",
+          "crude_QFI_lower": "3018214251/500000000000",
+          "WY_per_site_lower": "4000829887/1000000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_1_8",
+      "n": "1",
+      "U": 8,
+      "T": "8",
+      "kplus_lower": "59627/1000000",
+      "kplus_upper": "438331/1000000",
+      "D_interval": [
+        "78493/500000",
+        "219989/1000000"
+      ],
+      "local_F_lower": "59627/500000",
+      "local_M3_upper": "64490598180669/200000000000",
+      "local_QFI_lower": "2191962619/500000000000",
+      "local_current_Robertson_comparator": "444422391/500000000000",
+      "local_WY_lower": "976584453/1000000000000",
+      "prior_first_gap_cutoff_upper": "1073339259060493/1000000000000",
+      "new_third_gap_cutoff_upper": "51999207801811/500000000000",
+      "local_charge": {
+        "variance_upper": "219989/500000",
+        "frequency_band": [
+          "23008378673/31250000000",
+          "51999207801811/500000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "438331/4000000"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "171507/250000",
+        "frequency_band": [
+          "589631333867/1000000000000",
+          "51999207801811/500000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "438331/4000000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "59627/500000",
+          "M3_upper": "58524121172541/125000000000",
+          "crude_M3_upper": "751790156856127/500000000000",
+          "QFI_per_site_lower": "3688163519/1000000000000",
+          "crude_QFI_lower": "2102864413/1000000000000",
+          "WY_per_site_lower": "847500007/1000000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "59627/250000",
+          "M3_upper": "1088000000000001/1000000000000",
+          "crude_M3_upper": "8384000000000001/1000000000000",
+          "QFI_per_site_lower": "6872479249/1000000000000",
+          "crude_QFI_lower": "2535029993/1000000000000",
+          "WY_per_site_lower": "39890959/25000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_1_12",
+      "n": "1",
+      "U": 12,
+      "T": "1",
+      "kplus_lower": "22153/250000",
+      "kplus_upper": "294483/200000",
+      "D_interval": [
+        "5363/125000000000",
+        "103079/1000000"
+      ],
+      "local_F_lower": "22153/125000",
+      "local_M3_upper": "90090598180669/200000000000",
+      "local_QFI_lower": "878127561/125000000000",
+      "local_current_Robertson_comparator": "490755409/250000000000",
+      "local_WY_lower": "1752130379/1000000000000",
+      "prior_first_gap_cutoff_upper": "144449961630479/200000000000",
+      "new_third_gap_cutoff_upper": "20166171744459/200000000000",
+      "local_charge": {
+        "variance_upper": "103079/500000",
+        "frequency_band": [
+          "115896730391/250000000000",
+          "20166171744459/200000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "103079/125000"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "62499994637/62500000000",
+        "frequency_band": [
+          "13155619611/62500000000",
+          "20166171744459/200000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "294483/100000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "22153/125000",
+          "M3_upper": "67457664114939/100000000000",
+          "crude_M3_upper": "2227657657647279/1000000000000",
+          "QFI_per_site_lower": "5742091031/1000000000000",
+          "crude_QFI_lower": "3160970783/1000000000000",
+          "WY_per_site_lower": "11466141/8000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "22153/62500",
+          "M3_upper": "1536000000000001/1000000000000",
+          "crude_M3_upper": "12480000000000001/1000000000000",
+          "QFI_per_site_lower": "10763731097/1000000000000",
+          "crude_QFI_lower": "3777694471/1000000000000",
+          "WY_per_site_lower": "2687218151/1000000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_1_12",
+      "n": "1",
+      "U": 12,
+      "T": "2",
+      "kplus_lower": "25137/250000",
+      "kplus_upper": "273889/200000",
+      "D_interval": [
+        "231164779/1000000000000",
+        "114887/1000000"
+      ],
+      "local_F_lower": "25137/125000",
+      "local_M3_upper": "90090598180669/200000000000",
+      "local_QFI_lower": "4233844129/500000000000",
+      "local_current_Robertson_comparator": "631868769/250000000000",
+      "local_WY_lower": "261844329/125000000000",
+      "prior_first_gap_cutoff_upper": "159127978676851/250000000000",
+      "new_third_gap_cutoff_upper": "2958033163557/31250000000",
+      "local_charge": {
+        "variance_upper": "114887/500000",
+        "frequency_band": [
+          "330754894991/500000000000",
+          "2958033163557/31250000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "114887/125000"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "499768835221/500000000000",
+        "frequency_band": [
+          "317166372451/1000000000000",
+          "2958033163557/31250000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "273889/200000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "25137/125000",
+          "M3_upper": "67457664114939/100000000000",
+          "crude_M3_upper": "2227657657647279/1000000000000",
+          "QFI_per_site_lower": "692765461/100000000000",
+          "crude_QFI_lower": "3818541427/1000000000000",
+          "WY_per_site_lower": "1719711557/1000000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "25137/62500",
+          "M3_upper": "1536000000000001/1000000000000",
+          "crude_M3_upper": "12480000000000001/1000000000000",
+          "QFI_per_site_lower": "405907161/31250000000",
+          "crude_QFI_lower": "1141302883/250000000000",
+          "WY_per_site_lower": "1613562319/500000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_1_12",
+      "n": "1",
+      "U": 12,
+      "T": "4",
+      "kplus_lower": "89917/1000000",
+      "kplus_upper": "205801/200000",
+      "D_interval": [
+        "14541/500000",
+        "2417/15625"
+      ],
+      "local_F_lower": "89917/500000",
+      "local_M3_upper": "90090598180669/200000000000",
+      "local_QFI_lower": "3548169901/500000000000",
+      "local_current_Robertson_comparator": "1010633361/500000000000",
+      "local_WY_lower": "1711284597/1000000000000",
+      "prior_first_gap_cutoff_upper": "711767518934129/1000000000000",
+      "new_third_gap_cutoff_upper": "100096485910429/1000000000000",
+      "local_charge": {
+        "variance_upper": "4834/15625",
+        "frequency_band": [
+          "190604259081/250000000000",
+          "100096485910429/1000000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "205801/400000"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "235459/250000",
+        "frequency_band": [
+          "2731041353/6250000000",
+          "100096485910429/1000000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "205801/400000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "89917/500000",
+          "M3_upper": "67457664114939/100000000000",
+          "crude_M3_upper": "2227657657647279/1000000000000",
+          "QFI_per_site_lower": "2911510913/500000000000",
+          "crude_QFI_lower": "64465069/20000000000",
+          "WY_per_site_lower": "355112801/250000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "89917/250000",
+          "M3_upper": "1536000000000001/1000000000000",
+          "crude_M3_upper": "12480000000000001/1000000000000",
+          "QFI_per_site_lower": "10925895089/1000000000000",
+          "crude_QFI_lower": "3858115761/1000000000000",
+          "WY_per_site_lower": "2672917161/1000000000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_inf_1_12",
+      "n": "1",
+      "U": 12,
+      "T": "8",
+      "kplus_lower": "28463/500000",
+      "kplus_upper": "101589/200000",
+      "D_interval": [
+        "27381/250000",
+        "23981/125000"
+      ],
+      "local_F_lower": "28463/250000",
+      "local_M3_upper": "90090598180669/200000000000",
+      "local_QFI_lower": "438542637/125000000000",
+      "local_current_Robertson_comparator": "810142369/1000000000000",
+      "local_WY_lower": "806631417/1000000000000",
+      "prior_first_gap_cutoff_upper": "1124266591715561/1000000000000",
+      "new_third_gap_cutoff_upper": "125801089126221/1000000000000",
+      "local_charge": {
+        "variance_upper": "23981/62500",
+        "frequency_band": [
+          "385178199163/500000000000",
+          "125801089126221/1000000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "101589/800000"
+      },
+      "local_spin_unscaled": {
+        "variance_upper": "97619/125000",
+        "frequency_band": [
+          "539974385829/1000000000000",
+          "125801089126221/1000000000000"
+        ],
+        "fraction_of_fsum_lower": "1/2",
+        "QFI_upper": "101589/800000"
+      },
+      "collective": [
+        {
+          "mode": "stripe",
+          "F_lower": "28463/250000",
+          "M3_upper": "67457664114939/100000000000",
+          "crude_M3_upper": "2227657657647279/1000000000000",
+          "QFI_per_site_lower": "579255533/200000000000",
+          "crude_QFI_lower": "50541033/31250000000",
+          "WY_per_site_lower": "682886521/1000000000000",
+          "separable_depth_witness_crossed": false
+        },
+        {
+          "mode": "checkerboard",
+          "F_lower": "28463/125000",
+          "M3_upper": "1536000000000001/1000000000000",
+          "crude_M3_upper": "12480000000000001/1000000000000",
+          "QFI_per_site_lower": "544254491/100000000000",
+          "crude_QFI_lower": "1940737473/1000000000000",
+          "WY_per_site_lower": "40363737/31250000000",
+          "separable_depth_witness_crossed": false
+        }
+      ]
+    }
+  ],
+  "zero_fsum": {
+    "QFI_lower": "0",
+    "WY_lower": "0",
+    "frequency_fraction": null
+  },
+  "collective_q0_fixed_species": {
+    "QFI": "0",
+    "WY": "0",
+    "fraction": null
+  },
+  "separable_witness_nonwins": 56
+}
