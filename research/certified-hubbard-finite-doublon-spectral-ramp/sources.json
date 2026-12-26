@@ -1,0 +1,849 @@
+{
+  "official": [
+    {
+      "id": "Hubbard/square_64_P_28_-2",
+      "ref": "main",
+      "sha": "9a65c082bae301980ddea3d82f3dd2dd13145433",
+      "params": {
+        "Nf": 28,
+        "U": -2
+      },
+      "N": 64,
+      "boundary": "P",
+      "nominal": [
+        [
+          "VMC",
+          -130.1568
+        ],
+        [
+          "FN-GFMC",
+          -130.1632
+        ],
+        [
+          "VMC",
+          -130.1632
+        ],
+        [
+          "FN-GFMC",
+          -130.1696
+        ],
+        [
+          "DQMC",
+          -130.1952
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_28_-2",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "9a65c082bae301980ddea3d82f3dd2dd13145433",
+      "params": {
+        "Nf": 28,
+        "U": -2
+      },
+      "N": 64,
+      "boundary": "P",
+      "nominal": [
+        [
+          "VMC",
+          -130.1568
+        ],
+        [
+          "FN-GFMC",
+          -130.1632
+        ],
+        [
+          "VMC",
+          -130.1632
+        ],
+        [
+          "FN-GFMC",
+          -130.1696
+        ],
+        [
+          "DQMC",
+          -130.1952
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_28_-4",
+      "ref": "main",
+      "sha": "55324539303fad6558a3a29b5b66f5a07d8ea423",
+      "params": {
+        "Nf": 28,
+        "U": -4
+      },
+      "N": 64,
+      "boundary": "P",
+      "nominal": [
+        [
+          "AFQMC",
+          -166.479
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_28_-4",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "55324539303fad6558a3a29b5b66f5a07d8ea423",
+      "params": {
+        "Nf": 28,
+        "U": -4
+      },
+      "N": 64,
+      "boundary": "P",
+      "nominal": [
+        [
+          "AFQMC",
+          -166.479
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_28_-8",
+      "ref": "main",
+      "sha": "d298981440f570fdb7c679d54e5ecb699363a3aa",
+      "params": {
+        "Nf": 28,
+        "U": -8
+      },
+      "N": 64,
+      "boundary": "P",
+      "nominal": [
+        [
+          "AFQMC",
+          -257.088
+        ],
+        [
+          "VMC",
+          -257.056
+        ],
+        [
+          "VMC",
+          -257.0304
+        ],
+        [
+          "FN-GFMC",
+          -257.0688
+        ],
+        [
+          "FN-GFMC",
+          -257.0752
+        ],
+        [
+          "VMC",
+          -255.68
+        ],
+        [
+          "VMC",
+          -256.9728
+        ],
+        [
+          "VMC",
+          -257.0688
+        ],
+        [
+          "VMC",
+          -257.0816
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_28_-8",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "d298981440f570fdb7c679d54e5ecb699363a3aa",
+      "params": {
+        "Nf": 28,
+        "U": -8
+      },
+      "N": 64,
+      "boundary": "P",
+      "nominal": [
+        [
+          "AFQMC",
+          -257.088
+        ],
+        [
+          "VMC",
+          -257.056
+        ],
+        [
+          "VMC",
+          -257.0304
+        ],
+        [
+          "FN-GFMC",
+          -257.0688
+        ],
+        [
+          "FN-GFMC",
+          -257.0752
+        ],
+        [
+          "VMC",
+          -255.68
+        ],
+        [
+          "VMC",
+          -256.9728
+        ],
+        [
+          "VMC",
+          -257.0688
+        ],
+        [
+          "VMC",
+          -257.0816
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_28_4",
+      "ref": "main",
+      "sha": "3082e006da1ffc27d050700f1a90b8b963d58e73",
+      "params": {
+        "Nf": 28,
+        "U": 4
+      },
+      "N": 64,
+      "boundary": "P",
+      "nominal": [
+        [
+          "VMC",
+          -64.371
+        ],
+        [
+          "FN-GFMC",
+          -64.553
+        ],
+        [
+          "CP-AFQMC",
+          -65.23072
+        ],
+        [
+          "VAFQMC",
+          -64.89024
+        ],
+        [
+          "vDBF",
+          -63.0048
+        ],
+        [
+          "vDBF",
+          -64.484928
+        ],
+        [
+          "vDBF",
+          -63.001536
+        ],
+        [
+          "vDBF",
+          -64.737216
+        ],
+        [
+          "vDBF",
+          -62.94432
+        ],
+        [
+          "vDBF",
+          -64.776832
+        ],
+        [
+          "vDBF",
+          -62.881408
+        ],
+        [
+          "vDBF",
+          -64.833728
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_28_4",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "3082e006da1ffc27d050700f1a90b8b963d58e73",
+      "params": {
+        "Nf": 28,
+        "U": 4
+      },
+      "N": 64,
+      "boundary": "P",
+      "nominal": [
+        [
+          "VMC",
+          -64.371
+        ],
+        [
+          "FN-GFMC",
+          -64.553
+        ],
+        [
+          "CP-AFQMC",
+          -65.23072
+        ],
+        [
+          "VAFQMC",
+          -64.89024
+        ],
+        [
+          "vDBF",
+          -63.0048
+        ],
+        [
+          "vDBF",
+          -64.484928
+        ],
+        [
+          "vDBF",
+          -63.001536
+        ],
+        [
+          "vDBF",
+          -64.737216
+        ],
+        [
+          "vDBF",
+          -62.94432
+        ],
+        [
+          "vDBF",
+          -64.776832
+        ],
+        [
+          "vDBF",
+          -62.881408
+        ],
+        [
+          "vDBF",
+          -64.833728
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_28_8",
+      "ref": "main",
+      "sha": "d89ea4d6063f459e5d64b66eaa7623a83a7a942a",
+      "params": {
+        "Nf": 28,
+        "U": 8
+      },
+      "N": 64,
+      "boundary": "P",
+      "nominal": [
+        [
+          "VMC",
+          -47.501
+        ],
+        [
+          "FN-GFMC",
+          -47.954
+        ],
+        [
+          "VMC",
+          -47.7312
+        ],
+        [
+          "VMC",
+          -47.7056
+        ],
+        [
+          "VMC",
+          -47.5008
+        ],
+        [
+          "VMC",
+          -47.104
+        ],
+        [
+          "VMC",
+          -46.656
+        ],
+        [
+          "VMC",
+          -46.464
+        ],
+        [
+          "CP-AFQMC",
+          -48.7424
+        ],
+        [
+          "VAFQMC",
+          -47.8016
+        ],
+        [
+          "VMC",
+          -48.2048
+        ],
+        [
+          "VMC",
+          -48.02176
+        ],
+        [
+          "VMC",
+          -48.02048
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_28_8",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "d89ea4d6063f459e5d64b66eaa7623a83a7a942a",
+      "params": {
+        "Nf": 28,
+        "U": 8
+      },
+      "N": 64,
+      "boundary": "P",
+      "nominal": [
+        [
+          "VMC",
+          -47.501
+        ],
+        [
+          "FN-GFMC",
+          -47.954
+        ],
+        [
+          "VMC",
+          -47.7312
+        ],
+        [
+          "VMC",
+          -47.7056
+        ],
+        [
+          "VMC",
+          -47.5008
+        ],
+        [
+          "VMC",
+          -47.104
+        ],
+        [
+          "VMC",
+          -46.656
+        ],
+        [
+          "VMC",
+          -46.464
+        ],
+        [
+          "CP-AFQMC",
+          -48.7424
+        ],
+        [
+          "VAFQMC",
+          -47.8016
+        ],
+        [
+          "VMC",
+          -48.2048
+        ],
+        [
+          "VMC",
+          -48.02176
+        ],
+        [
+          "VMC",
+          -48.02048
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_-4",
+      "ref": "main",
+      "sha": "f06b920af7fd6f99087502700dbfcbd097a8046a",
+      "params": {
+        "Nf": 32,
+        "U": -4
+      },
+      "N": 64,
+      "boundary": "P",
+      "nominal": [
+        [
+          "AFQMC",
+          -183.064
+        ],
+        [
+          "VMC",
+          -183.012992
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_-4",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "f06b920af7fd6f99087502700dbfcbd097a8046a",
+      "params": {
+        "Nf": 32,
+        "U": -4
+      },
+      "N": 64,
+      "boundary": "P",
+      "nominal": [
+        [
+          "AFQMC",
+          -183.064
+        ],
+        [
+          "VMC",
+          -183.012992
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_-8",
+      "ref": "main",
+      "sha": "6373f60247ba9d89e2102ab52d508764a6a68042",
+      "params": {
+        "Nf": 32,
+        "U": -8
+      },
+      "N": 64,
+      "boundary": "P",
+      "nominal": [
+        [
+          "AFQMC",
+          -289.657
+        ],
+        [
+          "VMC",
+          -289.653376
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_-8",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "6373f60247ba9d89e2102ab52d508764a6a68042",
+      "params": {
+        "Nf": 32,
+        "U": -8
+      },
+      "N": 64,
+      "boundary": "P",
+      "nominal": [
+        [
+          "AFQMC",
+          -289.657
+        ],
+        [
+          "VMC",
+          -289.653376
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_2",
+      "ref": "main",
+      "sha": "2ad7e12065d22726406f60c03421f5bb001bdfa7",
+      "params": {
+        "Nf": 32,
+        "U": 2
+      },
+      "N": 64,
+      "boundary": "P",
+      "nominal": [
+        [
+          "AFQMC",
+          -74.47
+        ],
+        [
+          "VMC",
+          -74.4064
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_2",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "2ad7e12065d22726406f60c03421f5bb001bdfa7",
+      "params": {
+        "Nf": 32,
+        "U": 2
+      },
+      "N": 64,
+      "boundary": "P",
+      "nominal": [
+        [
+          "AFQMC",
+          -74.47
+        ],
+        [
+          "VMC",
+          -74.4064
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_4",
+      "ref": "main",
+      "sha": "ba732030c11466e4fdac93b7e656d7187cdde228",
+      "params": {
+        "Nf": 32,
+        "U": 4
+      },
+      "N": 64,
+      "boundary": "P",
+      "nominal": [
+        [
+          "VMC",
+          -54.986
+        ],
+        [
+          "VMC",
+          -54.81638
+        ],
+        [
+          "FN-GFMC",
+          -54.8898
+        ],
+        [
+          "AFQMC",
+          -55.063
+        ],
+        [
+          "AFQMC",
+          -55.05
+        ],
+        [
+          "VMC",
+          -54.9184
+        ],
+        [
+          "VMC",
+          -54.952896
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_4",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "ba732030c11466e4fdac93b7e656d7187cdde228",
+      "params": {
+        "Nf": 32,
+        "U": 4
+      },
+      "N": 64,
+      "boundary": "P",
+      "nominal": [
+        [
+          "VMC",
+          -54.986
+        ],
+        [
+          "VMC",
+          -54.81638
+        ],
+        [
+          "FN-GFMC",
+          -54.8898
+        ],
+        [
+          "AFQMC",
+          -55.063
+        ],
+        [
+          "AFQMC",
+          -55.05
+        ],
+        [
+          "VMC",
+          -54.9184
+        ],
+        [
+          "VMC",
+          -54.952896
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_6",
+      "ref": "main",
+      "sha": "aeb7435c369deeaeb013d1c3b23d14f4bc40de6d",
+      "params": {
+        "Nf": 32,
+        "U": 6
+      },
+      "N": 64,
+      "boundary": "P",
+      "nominal": [
+        [
+          "AFQMC",
+          -42.16
+        ],
+        [
+          "VMC",
+          -41.9456
+        ],
+        [
+          "VMC",
+          -42.056448
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_6",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "aeb7435c369deeaeb013d1c3b23d14f4bc40de6d",
+      "params": {
+        "Nf": 32,
+        "U": 6
+      },
+      "N": 64,
+      "boundary": "P",
+      "nominal": [
+        [
+          "AFQMC",
+          -42.16
+        ],
+        [
+          "VMC",
+          -41.9456
+        ],
+        [
+          "VMC",
+          -42.056448
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_8",
+      "ref": "main",
+      "sha": "425c403f9a7c1cfe184165b65de4efe920916ccd",
+      "params": {
+        "Nf": 32,
+        "U": 8
+      },
+      "N": 64,
+      "boundary": "P",
+      "nominal": [
+        [
+          "VMC",
+          -33.574
+        ],
+        [
+          "AFQMC",
+          -33.642
+        ],
+        [
+          "VMC",
+          -33.65248
+        ],
+        [
+          "AFQMC",
+          -33.68
+        ],
+        [
+          "HF",
+          -30.3552
+        ],
+        [
+          "VMC",
+          -33.4656
+        ],
+        [
+          "VMC",
+          -33.568
+        ],
+        [
+          "VMC",
+          -33.2032
+        ],
+        [
+          "VMC",
+          -33.5424
+        ],
+        [
+          "VMC",
+          -33.568
+        ],
+        [
+          "VMC",
+          -33.592768
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_8",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "425c403f9a7c1cfe184165b65de4efe920916ccd",
+      "params": {
+        "Nf": 32,
+        "U": 8
+      },
+      "N": 64,
+      "boundary": "P",
+      "nominal": [
+        [
+          "VMC",
+          -33.574
+        ],
+        [
+          "AFQMC",
+          -33.642
+        ],
+        [
+          "VMC",
+          -33.65248
+        ],
+        [
+          "AFQMC",
+          -33.68
+        ],
+        [
+          "HF",
+          -30.3552
+        ],
+        [
+          "VMC",
+          -33.4656
+        ],
+        [
+          "VMC",
+          -33.568
+        ],
+        [
+          "VMC",
+          -33.2032
+        ],
+        [
+          "VMC",
+          -33.5424
+        ],
+        [
+          "VMC",
+          -33.568
+        ],
+        [
+          "VMC",
+          -33.592768
+        ]
+      ]
+    }
+  ],
+  "lowerIndex": "59a4cc492af4e2906b5b112f8b67964247d9f2f5",
+  "lowerRows": [
+    "Hubbard/square_64_P_28_-2,-410941/200000,-410941/3125,-2.054705,-131.50112,64,HUB-EXT36-HALF,ready; SU(2)/PH exact transfer,HUB-EXT36-HALF — three direct 8×8 half-filled proofs and four attractive-sector transfers,1395,3,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L1395",
+    "Hubbard/square_64_P_28_-4,-8253/3125,-528192/3125,-2.64096,-169.02144,64,HUB-EXT36-HALF,ready; SU(2)/PH exact transfer,HUB-EXT36-HALF — three direct 8×8 half-filled proofs and four attractive-sector transfers,1396,3,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L1396",
+    "Hubbard/square_64_P_28_-8,-1016023/250000,-4064092/15625,-4.064092,-260.101888,64,HUB-FIN-PQG-TRANSFER,ready; improves prior,\"HUB-FIN-PQG — 24 additional strictly tighter finite Hubbard floors (ten direct, fourteen derived)\",1082,2,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L1082",
+    "Hubbard/square_64_P_28_4,-536853/500000,-1073706/15625,-1.073706,-68.717184,64,HUB-FIN-PQG-DIRECT,ready; improves prior,\"HUB-FIN-PQG — 24 additional strictly tighter finite Hubbard floors (ten direct, fourteen derived)\",1083,2,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L1083",
+    "Hubbard/square_64_P_28_8,-803511/1000000,-803511/15625,-0.803511,-51.424704,64,HUB-PQG-458-ATTRIB,reproduced externally attributed detochenko #346726; roundoff-controlled; not accepted,Dec 24: independently reproduced stronger attributed 8×8 Hubbard frontier,1865,7,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L1865",
+    "Hubbard/square_64_P_32_-4,-36137/12500,-578192/3125,-2.89096,-185.02144,64,HUB-EXT36-HALF,ready; SU(2)/PH exact transfer,HUB-EXT36-HALF — three direct 8×8 half-filled proofs and four attractive-sector transfers,1397,3,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L1397",
+    "Hubbard/square_64_P_32_-8,-1141023/250000,-4564092/15625,-4.564092,-292.101888,64,HUB-FIN-PQG-TRANSFER,ready; improves prior,\"HUB-FIN-PQG — 24 additional strictly tighter finite Hubbard floors (ten direct, fourteen derived)\",1087,2,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L1087",
+    "Hubbard/square_64_P_32_2,-235941/200000,-235941/3125,-1.179705,-75.50112,64,HUB-EXT36-HALF,ready; direct exact witness,HUB-EXT36-HALF — three direct 8×8 half-filled proofs and four attractive-sector transfers,1398,3,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L1398",
+    "Hubbard/square_64_P_32_4,-11137/12500,-178192/3125,-0.89096,-57.02144,64,HUB-EXT36-HALF,ready; direct exact witness,HUB-EXT36-HALF — three direct 8×8 half-filled proofs and four attractive-sector transfers,1399,3,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L1399",
+    "Hubbard/square_64_P_32_6,-695931/1000000,-695931/15625,-0.695931,-44.539584,64,HUB-EXT36-HALF,ready; direct exact witness,HUB-EXT36-HALF — three direct 8×8 half-filled proofs and four attractive-sector transfers,1400,3,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L1400",
+    "Hubbard/square_64_P_32_8,-141023/250000,-564092/15625,-0.564092,-36.101888,64,HUB-FIN-PQG-DIRECT,ready; improves prior,\"HUB-FIN-PQG — 24 additional strictly tighter finite Hubbard floors (ten direct, fourteen derived)\",1091,3,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L1091"
+  ],
+  "momSources": "308b410700b5b37f2ec9556c1d6bbd8bcabda3a8",
+  "momRows": "d8e30d1138316ed47733fb88f254e513b60ada8b",
+  "momAudit": "1fb49481d3f7c9700fd82973b412c1907bb07124",
+  "attrRows": "6bcf5b5786d34ceabd1000572b7311d924567c04",
+  "extremeRows": "5c8029701e77f2328172be03443f9693361774f1",
+  "extremeGround": "e7929d4a087c2e1fb3807008bb82ebe49eedb8c7",
+  "weightedPrior": "3e61a14943f522f9f7cd0e04b2115c9dd3edba09",
+  "anchorPrior": "7c04aee696afb3e71807c9bfe1ea35c3c976881a",
+  "physicalRegistry": "c74473bbb91b51f561cdd59b25ee74a0f8c267a0"
+}

@@ -1,0 +1,192 @@
+{
+  "status": "AUTHOR EXACT HOSTED PASS; peer pending",
+  "README": "149fa9a551d79070be63bcb1ca720147614f84ca",
+  "checker": "7c39cb41a7c942df189152aab5167a0a6b39088b",
+  "controls": "740577f2856686be0e406d385dc02acba294b75e",
+  "donors": "9a8405393413a6bb5fa8a07102f2351c6fd51446",
+  "sources": "c4cde163e004d111726ea87f670a5611362f119d",
+  "summary": "902c0fd5b9b4d63017de698333f1de4152d89617",
+  "rows": [
+    {
+      "first": 0,
+      "count": 12,
+      "bytes": 40661,
+      "sha": "5109d00615ca28f0c2074011a460bc188c723ffc"
+    },
+    {
+      "first": 12,
+      "count": 12,
+      "bytes": 25285,
+      "sha": "1e1c494739638d1ec66f1eadee821ad5a0822725"
+    },
+    {
+      "first": 24,
+      "count": 12,
+      "bytes": 7385,
+      "sha": "e85b6f10a9ecdbddd03b750ca845cedb7ed72971"
+    },
+    {
+      "first": 36,
+      "count": 12,
+      "bytes": 8391,
+      "sha": "0c089c0409eb76b80c082c7d25580e46b333647e"
+    },
+    {
+      "first": 48,
+      "count": 12,
+      "bytes": 5620,
+      "sha": "697108aa58d2c12292ba73e6c9c4884296bb1f40"
+    },
+    {
+      "first": 60,
+      "count": 12,
+      "bytes": 4943,
+      "sha": "66d8a60bc827d6ed8b587eb99b8a42739297e3b2"
+    },
+    {
+      "first": 72,
+      "count": 12,
+      "bytes": 58005,
+      "sha": "9c4c92f758751f367eab27224f694a51a502b222"
+    },
+    {
+      "first": 84,
+      "count": 12,
+      "bytes": 48025,
+      "sha": "e3f1298f1e22478ef4e0a9a5283a016f581e060a"
+    },
+    {
+      "first": 96,
+      "count": 12,
+      "bytes": 16599,
+      "sha": "07a6827ba3cf4bf6ddaf9a864707ceec59a4b30c"
+    },
+    {
+      "first": 108,
+      "count": 12,
+      "bytes": 4928,
+      "sha": "b81c4991a9b2a90041f0629062e3095f8b7041c6"
+    },
+    {
+      "first": 120,
+      "count": 12,
+      "bytes": 4946,
+      "sha": "c0bcdbea281b365bec3d63ee880670686c1e0bcc"
+    },
+    {
+      "first": 132,
+      "count": 12,
+      "bytes": 4929,
+      "sha": "93b66225bb1c96082a7849e06c51beab644924aa"
+    },
+    {
+      "first": 144,
+      "count": 12,
+      "bytes": 78671,
+      "sha": "b2c2e425986a9e7b34946adf9d66ba2f6634e6dc"
+    },
+    {
+      "first": 156,
+      "count": 12,
+      "bytes": 66438,
+      "sha": "b4cb4fcb5cbdac7cac7e03d9138884f6f3cc562a"
+    },
+    {
+      "first": 168,
+      "count": 12,
+      "bytes": 27927,
+      "sha": "772b4d363eb4e87f3f0f036df890c97ce2e8e5e1"
+    },
+    {
+      "first": 180,
+      "count": 12,
+      "bytes": 4949,
+      "sha": "3773e2c6e216e6888eae5ede80ef97f901246c3d"
+    },
+    {
+      "first": 192,
+      "count": 12,
+      "bytes": 4953,
+      "sha": "2cd4d717b07157a3ba70b80b81f4f6e61740ecc3"
+    },
+    {
+      "first": 204,
+      "count": 12,
+      "bytes": 4950,
+      "sha": "3541508464ebf2188c5c1cfccea5e36fe8c94d4b"
+    },
+    {
+      "first": 216,
+      "count": 12,
+      "bytes": 90839,
+      "sha": "dd90b01395b8b933f5c799e778f9076f21242428"
+    },
+    {
+      "first": 228,
+      "count": 12,
+      "bytes": 83224,
+      "sha": "56f117ffd66f05bd6e550bafa3202a0d066390ef"
+    },
+    {
+      "first": 240,
+      "count": 12,
+      "bytes": 45400,
+      "sha": "7b15d0cee5196333d358d70e2a293fcaeb913a4b"
+    },
+    {
+      "first": 252,
+      "count": 12,
+      "bytes": 4949,
+      "sha": "a579296ecf7044ceaba9e062bd236c9592981f65"
+    },
+    {
+      "first": 264,
+      "count": 12,
+      "bytes": 4954,
+      "sha": "32918e6d9d4327516f7aa0c651dc959ba2317c25"
+    },
+    {
+      "first": 276,
+      "count": 12,
+      "bytes": 4929,
+      "sha": "bb10ace1b6c81d395af7d1e6ecf49841bf5a1b5c"
+    },
+    {
+      "first": 288,
+      "count": 12,
+      "bytes": 57234,
+      "sha": "dd89351ac878514da7565e48e35b3b90a115448c"
+    },
+    {
+      "first": 300,
+      "count": 12,
+      "bytes": 51719,
+      "sha": "b886b31dff2e400a7170c2f7f6bc223fd0d8501c"
+    },
+    {
+      "first": 312,
+      "count": 12,
+      "bytes": 36148,
+      "sha": "c1943e9ea0178e7514dd4b73500ba0837b5dcc1a"
+    },
+    {
+      "first": 324,
+      "count": 12,
+      "bytes": 4952,
+      "sha": "c4dd6dc969c864c76a9a151987170865ddf97bfe"
+    },
+    {
+      "first": 336,
+      "count": 12,
+      "bytes": 4968,
+      "sha": "2e7887b77cdef1dfde70d0355140d0f0052956f5"
+    },
+    {
+      "first": 348,
+      "count": 12,
+      "bytes": 4950,
+      "sha": "abb662a3c871d4c2ba86cb3955c6e16c74f3df1a"
+    }
+  ],
+  "readback": "9c9112300e77fce71c94966d98418a727a2847cd"
+}

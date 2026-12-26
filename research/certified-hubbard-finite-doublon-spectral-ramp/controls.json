@@ -1,0 +1,39 @@
+{
+  "actualEdges": 128,
+  "actualDegree": 4,
+  "toy": {
+    "levels": [
+      [
+        0,
+        16,
+        8,
+        10920
+      ],
+      [
+        8,
+        8,
+        2,
+        3360
+      ],
+      [
+        16,
+        0,
+        0,
+        120
+      ]
+    ],
+    "blocks": [
+      {
+        "up": 8,
+        "dn": 8
+      },
+      {
+        "up": 2,
+        "dn": 16
+      }
+    ],
+    "count": 14400,
+    "hops": 215040
+  },
+  "formula": "ΔD=n_other(dest)-n_other(src); all directed neighboring occupancy cases"
+}

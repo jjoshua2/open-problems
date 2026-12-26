@@ -1,0 +1,2139 @@
+{
+  "donorMeta": [
+    {
+      "id": "Hubbard/square_64_P_32_2",
+      "kind": "high",
+      "lines": [
+        {
+          "name": "Hubbard/square_64_P_32_-4",
+          "L": "-578192/3125",
+          "s": "6/1"
+        },
+        {
+          "name": "Hubbard/square_64_P_32_-8",
+          "L": "-4564092/15625",
+          "s": "10/1"
+        },
+        {
+          "name": "exact finite free canonical kinetic",
+          "L": "-19776334764831844055010554526310613/195312500000000000000000000000000",
+          "s": "2/1"
+        }
+      ],
+      "levelFloors": [
+        [
+          "exact finite free canonical kinetic",
+          "-19776334764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-19385709764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-18995084764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-18604459764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-18213834764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-17823209764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-17432584764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-17041959764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-16651334764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-16260709764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-15870084764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-15479459764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-15088834764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-14698209764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-14307584764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-13916959764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-13526334764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-13135709764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-12745084764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-12354459764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-11963834764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "Hubbard/square_64_P_32_-4",
+          "-184442/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_-4",
+          "-165692/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_-4",
+          "-146942/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_-4",
+          "-128192/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_-4",
+          "-109442/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_-4",
+          "-90692/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_-8",
+          "-345342/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_-8",
+          "-189092/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_-8",
+          "-32842/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_-8",
+          "123408/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_-8",
+          "279658/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_-8",
+          "435908/15625"
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_2",
+      "kind": "low",
+      "lines": [
+        {
+          "name": "Hubbard/square_64_P_32_4",
+          "L": "-378192/3125",
+          "s": "2/1"
+        },
+        {
+          "name": "Hubbard/square_64_P_32_6",
+          "L": "-2695931/15625",
+          "s": "4/1"
+        },
+        {
+          "name": "Hubbard/square_64_P_32_8",
+          "L": "-3564092/15625",
+          "s": "6/1"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=1/16",
+          "L": "-4288/1",
+          "s": "267/2"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=1/8",
+          "L": "-2240/1",
+          "s": "69/1"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=1/4",
+          "L": "-1216/1",
+          "s": "36/1"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=1/2",
+          "L": "-704/1",
+          "s": "18/1"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=3/4",
+          "L": "-1600/3",
+          "s": "32/3"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=1",
+          "L": "-448/1",
+          "s": "6/1"
+        }
+      ],
+      "levelFloors": [
+        [
+          "Hubbard/square_64_P_32_4",
+          "-378192/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-371942/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-365692/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-359442/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-353192/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-346942/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-340692/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-334442/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-328192/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-321942/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-315692/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-309442/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-303192/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-296942/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-290692/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-284442/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-278192/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-271942/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-265692/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-259442/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-253192/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-246942/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-240692/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-234442/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-228192/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-221942/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1070931/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1008431/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-939092/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-845342/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-751592/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-657842/15625"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=1/16",
+          "-16/1"
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_4",
+      "kind": "high",
+      "lines": [
+        {
+          "name": "Hubbard/square_64_P_32_-4",
+          "L": "-578192/3125",
+          "s": "8/1"
+        },
+        {
+          "name": "Hubbard/square_64_P_32_-8",
+          "L": "-4564092/15625",
+          "s": "12/1"
+        },
+        {
+          "name": "Hubbard/square_64_P_32_2",
+          "L": "-235941/3125",
+          "s": "2/1"
+        },
+        {
+          "name": "exact finite free canonical kinetic",
+          "L": "-19776334764831844055010554526310613/195312500000000000000000000000000",
+          "s": "4/1"
+        }
+      ],
+      "levelFloors": [
+        [
+          "Hubbard/square_64_P_32_2",
+          "-235941/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_2",
+          "-229691/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_2",
+          "-223441/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_2",
+          "-217191/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_2",
+          "-210941/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_2",
+          "-204691/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_2",
+          "-198441/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_2",
+          "-192191/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_2",
+          "-185941/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_2",
+          "-179691/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_2",
+          "-173441/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_2",
+          "-167191/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_2",
+          "-160941/3125"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-9620084764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-8838834764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-8057584764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-7276334764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-6495084764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-5713834764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-4932584764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-4151334764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "Hubbard/square_64_P_32_-4",
+          "-53192/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_-4",
+          "-28192/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_-4",
+          "-3192/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_-4",
+          "21808/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_-4",
+          "46808/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_-4",
+          "71808/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_-8",
+          "498408/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_-8",
+          "685908/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_-8",
+          "873408/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_-8",
+          "1060908/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_-8",
+          "1248408/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_-8",
+          "1435908/15625"
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_4",
+      "kind": "low",
+      "lines": [
+        {
+          "name": "Hubbard/square_64_P_32_6",
+          "L": "-1695931/15625",
+          "s": "2/1"
+        },
+        {
+          "name": "Hubbard/square_64_P_32_8",
+          "L": "-2564092/15625",
+          "s": "4/1"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=1/16",
+          "L": "-4224/1",
+          "s": "263/2"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=1/8",
+          "L": "-2176/1",
+          "s": "67/1"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=1/4",
+          "L": "-1152/1",
+          "s": "34/1"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=1/2",
+          "L": "-640/1",
+          "s": "16/1"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=3/4",
+          "L": "-1408/3",
+          "s": "26/3"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=1",
+          "L": "-384/1",
+          "s": "4/1"
+        }
+      ],
+      "levelFloors": [
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1695931/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1664681/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1633431/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1602181/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1570931/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1539681/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1508431/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1477181/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1445931/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1414681/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1383431/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1352181/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1320931/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1289681/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1258431/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1227181/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1195931/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1164681/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1133431/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1102181/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1070931/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1039681/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-1008431/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-977181/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-945931/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-914681/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-883431/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-852181/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-814092/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-751592/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-689092/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-626592/15625"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=1/16",
+          "-16/1"
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_6",
+      "kind": "high",
+      "lines": [
+        {
+          "name": "Hubbard/square_64_P_32_-4",
+          "L": "-578192/3125",
+          "s": "10/1"
+        },
+        {
+          "name": "Hubbard/square_64_P_32_-8",
+          "L": "-4564092/15625",
+          "s": "14/1"
+        },
+        {
+          "name": "Hubbard/square_64_P_32_2",
+          "L": "-235941/3125",
+          "s": "4/1"
+        },
+        {
+          "name": "Hubbard/square_64_P_32_4",
+          "L": "-178192/3125",
+          "s": "2/1"
+        },
+        {
+          "name": "exact finite free canonical kinetic",
+          "L": "-19776334764831844055010554526310613/195312500000000000000000000000000",
+          "s": "6/1"
+        }
+      ],
+      "levelFloors": [
+        [
+          "Hubbard/square_64_P_32_4",
+          "-178192/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-171942/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-165692/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-159442/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-153192/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-146942/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-140692/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-134442/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-128192/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-121942/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_2",
+          "-110941/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_2",
+          "-98441/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_2",
+          "-85941/3125"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-4541959764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-3370084764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-2198209764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-1026334764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "145540235168155944989445473689387/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "1317415235168155944989445473689387/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "2489290235168155944989445473689387/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "3661165235168155944989445473689387/195312500000000000000000000000000"
+        ],
+        [
+          "Hubbard/square_64_P_32_-4",
+          "78058/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_-4",
+          "109308/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_-4",
+          "140558/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_-4",
+          "171808/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_-4",
+          "203058/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_-4",
+          "234308/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_-8",
+          "1342158/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_-8",
+          "1560908/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_-8",
+          "1779658/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_-8",
+          "1998408/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_-8",
+          "2217158/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_-8",
+          "2435908/15625"
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_6",
+      "kind": "low",
+      "lines": [
+        {
+          "name": "Hubbard/square_64_P_32_8",
+          "L": "-1564092/15625",
+          "s": "2/1"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=1/16",
+          "L": "-4160/1",
+          "s": "259/2"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=1/8",
+          "L": "-2112/1",
+          "s": "65/1"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=1/4",
+          "L": "-1088/1",
+          "s": "32/1"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=1/2",
+          "L": "-576/1",
+          "s": "14/1"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=3/4",
+          "L": "-1216/3",
+          "s": "20/3"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=1",
+          "L": "-320/1",
+          "s": "2/1"
+        }
+      ],
+      "levelFloors": [
+        [
+          "Hubbard/square_64_P_32_8",
+          "-1564092/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-1532842/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-1501592/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-1470342/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-1439092/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-1407842/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-1376592/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-1345342/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-1314092/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-1282842/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-1251592/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-1220342/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-1189092/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-1157842/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-1126592/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-1095342/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-1064092/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-1032842/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-1001592/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-970342/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-939092/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-907842/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-876592/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-845342/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-814092/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-782842/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-751592/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-720342/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-689092/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-657842/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-626592/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_8",
+          "-595342/15625"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=1/16",
+          "-16/1"
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_8",
+      "kind": "high",
+      "lines": [
+        {
+          "name": "Hubbard/square_64_P_32_-4",
+          "L": "-578192/3125",
+          "s": "12/1"
+        },
+        {
+          "name": "Hubbard/square_64_P_32_-8",
+          "L": "-4564092/15625",
+          "s": "16/1"
+        },
+        {
+          "name": "Hubbard/square_64_P_32_2",
+          "L": "-235941/3125",
+          "s": "6/1"
+        },
+        {
+          "name": "Hubbard/square_64_P_32_4",
+          "L": "-178192/3125",
+          "s": "4/1"
+        },
+        {
+          "name": "Hubbard/square_64_P_32_6",
+          "L": "-695931/15625",
+          "s": "2/1"
+        },
+        {
+          "name": "exact finite free canonical kinetic",
+          "L": "-19776334764831844055010554526310613/195312500000000000000000000000000",
+          "s": "8/1"
+        }
+      ],
+      "levelFloors": [
+        [
+          "Hubbard/square_64_P_32_6",
+          "-695931/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-664681/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-633431/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-602181/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-570931/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-539681/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_6",
+          "-508431/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-90692/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-78192/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_4",
+          "-65692/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_2",
+          "-48441/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_2",
+          "-29691/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_2",
+          "-10941/3125"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "536165235168155944989445473689387/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "2098665235168155944989445473689387/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "3661165235168155944989445473689387/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "5223665235168155944989445473689387/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "6786165235168155944989445473689387/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "8348665235168155944989445473689387/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "9911165235168155944989445473689387/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "11473665235168155944989445473689387/195312500000000000000000000000000"
+        ],
+        [
+          "Hubbard/square_64_P_32_-4",
+          "209308/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_-4",
+          "246808/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_-4",
+          "284308/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_-4",
+          "321808/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_-4",
+          "359308/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_-4",
+          "396808/3125"
+        ],
+        [
+          "Hubbard/square_64_P_32_-8",
+          "2185908/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_-8",
+          "2435908/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_-8",
+          "2685908/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_-8",
+          "2935908/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_-8",
+          "3185908/15625"
+        ],
+        [
+          "Hubbard/square_64_P_32_-8",
+          "3435908/15625"
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_8",
+      "kind": "low",
+      "lines": [
+        {
+          "name": "certified auxiliary weighted absolute row r=1/16",
+          "L": "-4096/1",
+          "s": "255/2"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=1/8",
+          "L": "-2048/1",
+          "s": "63/1"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=1/4",
+          "L": "-1024/1",
+          "s": "30/1"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=1/2",
+          "L": "-512/1",
+          "s": "12/1"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=3/4",
+          "L": "-1024/3",
+          "s": "14/3"
+        }
+      ],
+      "levelFloors": [
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-1024/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-1010/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-332/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-982/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-968/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-318/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-940/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-926/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-304/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-898/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-884/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-290/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-856/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-842/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-276/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-814/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-800/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-262/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-772/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-758/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-248/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-730/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-716/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-234/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=1/2",
+          "-224/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=1/2",
+          "-212/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=1/2",
+          "-200/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=1/2",
+          "-188/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=1/2",
+          "-176/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=1/4",
+          "-154/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=1/4",
+          "-124/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=1/4",
+          "-94/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=1/16",
+          "-16/1"
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_28_8",
+      "kind": "high",
+      "lines": [
+        {
+          "name": "Hubbard/square_64_P_28_-2",
+          "L": "-410941/3125",
+          "s": "10/1"
+        },
+        {
+          "name": "Hubbard/square_64_P_28_-4",
+          "L": "-528192/3125",
+          "s": "12/1"
+        },
+        {
+          "name": "Hubbard/square_64_P_28_-8",
+          "L": "-4064092/15625",
+          "s": "16/1"
+        },
+        {
+          "name": "Hubbard/square_64_P_28_4",
+          "L": "-1073706/15625",
+          "s": "4/1"
+        },
+        {
+          "name": "exact finite free canonical kinetic",
+          "L": "-19776334764831844055010554526310613/195312500000000000000000000000000",
+          "s": "8/1"
+        }
+      ],
+      "levelFloors": [
+        [
+          "Hubbard/square_64_P_28_4",
+          "-1073706/15625"
+        ],
+        [
+          "Hubbard/square_64_P_28_4",
+          "-1011206/15625"
+        ],
+        [
+          "Hubbard/square_64_P_28_4",
+          "-948706/15625"
+        ],
+        [
+          "Hubbard/square_64_P_28_4",
+          "-886206/15625"
+        ],
+        [
+          "Hubbard/square_64_P_28_4",
+          "-823706/15625"
+        ],
+        [
+          "Hubbard/square_64_P_28_4",
+          "-761206/15625"
+        ],
+        [
+          "Hubbard/square_64_P_28_4",
+          "-698706/15625"
+        ],
+        [
+          "Hubbard/square_64_P_28_4",
+          "-636206/15625"
+        ],
+        [
+          "Hubbard/square_64_P_28_4",
+          "-573706/15625"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-5713834764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-4151334764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-2588834764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "-1026334764831844055010554526310613/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "536165235168155944989445473689387/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "2098665235168155944989445473689387/195312500000000000000000000000000"
+        ],
+        [
+          "exact finite free canonical kinetic",
+          "3661165235168155944989445473689387/195312500000000000000000000000000"
+        ],
+        [
+          "Hubbard/square_64_P_28_-2",
+          "89059/3125"
+        ],
+        [
+          "Hubbard/square_64_P_28_-2",
+          "120309/3125"
+        ],
+        [
+          "Hubbard/square_64_P_28_-2",
+          "151559/3125"
+        ],
+        [
+          "Hubbard/square_64_P_28_-4",
+          "184308/3125"
+        ],
+        [
+          "Hubbard/square_64_P_28_-4",
+          "221808/3125"
+        ],
+        [
+          "Hubbard/square_64_P_28_-4",
+          "259308/3125"
+        ],
+        [
+          "Hubbard/square_64_P_28_-4",
+          "296808/3125"
+        ],
+        [
+          "Hubbard/square_64_P_28_-8",
+          "1685908/15625"
+        ],
+        [
+          "Hubbard/square_64_P_28_-8",
+          "1935908/15625"
+        ],
+        [
+          "Hubbard/square_64_P_28_-8",
+          "2185908/15625"
+        ],
+        [
+          "Hubbard/square_64_P_28_-8",
+          "2435908/15625"
+        ],
+        [
+          "Hubbard/square_64_P_28_-8",
+          "2685908/15625"
+        ],
+        [
+          "Hubbard/square_64_P_28_-8",
+          "2935908/15625"
+        ]
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_28_8",
+      "kind": "low",
+      "lines": [
+        {
+          "name": "certified auxiliary weighted absolute row r=1/16",
+          "L": "-3616/1",
+          "s": "255/2"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=1/8",
+          "L": "-1824/1",
+          "s": "63/1"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=1/4",
+          "L": "-928/1",
+          "s": "30/1"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=1/2",
+          "L": "-480/1",
+          "s": "12/1"
+        },
+        {
+          "name": "certified auxiliary weighted absolute row r=3/4",
+          "L": "-992/3",
+          "s": "14/3"
+        }
+      ],
+      "levelFloors": [
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-992/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-326/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-964/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-950/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-312/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-922/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-908/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-298/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-880/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-866/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-284/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-838/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-824/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-270/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-796/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-782/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-256/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-754/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-740/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-242/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=3/4",
+          "-712/3"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=1/2",
+          "-228/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=1/2",
+          "-216/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=1/2",
+          "-204/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=1/2",
+          "-192/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=1/4",
+          "-178/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=1/4",
+          "-148/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=1/4",
+          "-118/1"
+        ],
+        [
+          "certified auxiliary weighted absolute row r=1/16",
+          "-46/1"
+        ]
+      ]
+    }
+  ],
+  "normMeta": [
+    {
+      "id": "Hubbard/square_64_P_32_2",
+      "kind": "high",
+      "adj": [
+        "22627417/500000",
+        "62992063/1000000",
+        "9486833/125000",
+        "86162637/1000000",
+        "94657277/1000000",
+        "101823377/1000000",
+        "107925901/1000000",
+        "22627417/200000",
+        "29393877/250000",
+        "15165751/125000",
+        "62225397/500000",
+        "126996063/1000000",
+        "32249031/250000",
+        "32619013/250000",
+        "65726707/500000",
+        "131939381/1000000",
+        "131939381/1000000",
+        "65726707/500000",
+        "32619013/250000",
+        "32249031/250000",
+        "126996063/1000000",
+        "62225397/500000",
+        "15165751/125000",
+        "29393877/250000",
+        "22627417/200000",
+        "107925901/1000000",
+        "101823377/1000000",
+        "94657277/1000000",
+        "86162637/1000000",
+        "9486833/125000",
+        "62992063/1000000",
+        "22627417/500000"
+      ],
+      "rowExamples": [
+        "1/4",
+        "131939381/512000000"
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_2",
+      "kind": "low",
+      "adj": [
+        "22627417/500000",
+        "62992063/1000000",
+        "9486833/125000",
+        "86162637/1000000",
+        "94657277/1000000",
+        "101823377/1000000",
+        "107925901/1000000",
+        "22627417/200000",
+        "29393877/250000",
+        "15165751/125000",
+        "62225397/500000",
+        "126996063/1000000",
+        "32249031/250000",
+        "32619013/250000",
+        "65726707/500000",
+        "131939381/1000000",
+        "131939381/1000000",
+        "65726707/500000",
+        "32619013/250000",
+        "32249031/250000",
+        "126996063/1000000",
+        "62225397/500000",
+        "15165751/125000",
+        "29393877/250000",
+        "22627417/200000",
+        "107925901/1000000",
+        "101823377/1000000",
+        "94657277/1000000",
+        "86162637/1000000",
+        "9486833/125000",
+        "62992063/1000000",
+        "22627417/500000"
+      ],
+      "rowExamples": [
+        "1/4",
+        "131939381/512000000"
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_4",
+      "kind": "high",
+      "adj": [
+        "22627417/500000",
+        "62992063/1000000",
+        "9486833/125000",
+        "86162637/1000000",
+        "94657277/1000000",
+        "101823377/1000000",
+        "107925901/1000000",
+        "22627417/200000",
+        "29393877/250000",
+        "15165751/125000",
+        "62225397/500000",
+        "126996063/1000000",
+        "32249031/250000",
+        "32619013/250000",
+        "65726707/500000",
+        "131939381/1000000",
+        "131939381/1000000",
+        "65726707/500000",
+        "32619013/250000",
+        "32249031/250000",
+        "126996063/1000000",
+        "62225397/500000",
+        "15165751/125000",
+        "29393877/250000",
+        "22627417/200000",
+        "107925901/1000000",
+        "101823377/1000000",
+        "94657277/1000000",
+        "86162637/1000000",
+        "9486833/125000",
+        "62992063/1000000",
+        "22627417/500000"
+      ],
+      "rowExamples": [
+        "1/4",
+        "131939381/512000000"
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_4",
+      "kind": "low",
+      "adj": [
+        "22627417/500000",
+        "62992063/1000000",
+        "9486833/125000",
+        "86162637/1000000",
+        "94657277/1000000",
+        "101823377/1000000",
+        "107925901/1000000",
+        "22627417/200000",
+        "29393877/250000",
+        "15165751/125000",
+        "62225397/500000",
+        "126996063/1000000",
+        "32249031/250000",
+        "32619013/250000",
+        "65726707/500000",
+        "131939381/1000000",
+        "131939381/1000000",
+        "65726707/500000",
+        "32619013/250000",
+        "32249031/250000",
+        "126996063/1000000",
+        "62225397/500000",
+        "15165751/125000",
+        "29393877/250000",
+        "22627417/200000",
+        "107925901/1000000",
+        "101823377/1000000",
+        "94657277/1000000",
+        "86162637/1000000",
+        "9486833/125000",
+        "62992063/1000000",
+        "22627417/500000"
+      ],
+      "rowExamples": [
+        "1/4",
+        "131939381/512000000"
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_6",
+      "kind": "high",
+      "adj": [
+        "22627417/500000",
+        "62992063/1000000",
+        "9486833/125000",
+        "86162637/1000000",
+        "94657277/1000000",
+        "101823377/1000000",
+        "107925901/1000000",
+        "22627417/200000",
+        "29393877/250000",
+        "15165751/125000",
+        "62225397/500000",
+        "126996063/1000000",
+        "32249031/250000",
+        "32619013/250000",
+        "65726707/500000",
+        "131939381/1000000",
+        "131939381/1000000",
+        "65726707/500000",
+        "32619013/250000",
+        "32249031/250000",
+        "126996063/1000000",
+        "62225397/500000",
+        "15165751/125000",
+        "29393877/250000",
+        "22627417/200000",
+        "107925901/1000000",
+        "101823377/1000000",
+        "94657277/1000000",
+        "86162637/1000000",
+        "9486833/125000",
+        "62992063/1000000",
+        "22627417/500000"
+      ],
+      "rowExamples": [
+        "1/4",
+        "131939381/512000000"
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_6",
+      "kind": "low",
+      "adj": [
+        "22627417/500000",
+        "62992063/1000000",
+        "9486833/125000",
+        "86162637/1000000",
+        "94657277/1000000",
+        "101823377/1000000",
+        "107925901/1000000",
+        "22627417/200000",
+        "29393877/250000",
+        "15165751/125000",
+        "62225397/500000",
+        "126996063/1000000",
+        "32249031/250000",
+        "32619013/250000",
+        "65726707/500000",
+        "131939381/1000000",
+        "131939381/1000000",
+        "65726707/500000",
+        "32619013/250000",
+        "32249031/250000",
+        "126996063/1000000",
+        "62225397/500000",
+        "15165751/125000",
+        "29393877/250000",
+        "22627417/200000",
+        "107925901/1000000",
+        "101823377/1000000",
+        "94657277/1000000",
+        "86162637/1000000",
+        "9486833/125000",
+        "62992063/1000000",
+        "22627417/500000"
+      ],
+      "rowExamples": [
+        "1/4",
+        "131939381/512000000"
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_8",
+      "kind": "high",
+      "adj": [
+        "22627417/500000",
+        "62992063/1000000",
+        "9486833/125000",
+        "86162637/1000000",
+        "94657277/1000000",
+        "101823377/1000000",
+        "107925901/1000000",
+        "22627417/200000",
+        "29393877/250000",
+        "15165751/125000",
+        "62225397/500000",
+        "126996063/1000000",
+        "32249031/250000",
+        "32619013/250000",
+        "65726707/500000",
+        "131939381/1000000",
+        "131939381/1000000",
+        "65726707/500000",
+        "32619013/250000",
+        "32249031/250000",
+        "126996063/1000000",
+        "62225397/500000",
+        "15165751/125000",
+        "29393877/250000",
+        "22627417/200000",
+        "107925901/1000000",
+        "101823377/1000000",
+        "94657277/1000000",
+        "86162637/1000000",
+        "9486833/125000",
+        "62992063/1000000",
+        "22627417/500000"
+      ],
+      "rowExamples": [
+        "1/4",
+        "131939381/512000000"
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_8",
+      "kind": "low",
+      "adj": [
+        "22627417/500000",
+        "62992063/1000000",
+        "9486833/125000",
+        "86162637/1000000",
+        "94657277/1000000",
+        "101823377/1000000",
+        "107925901/1000000",
+        "22627417/200000",
+        "29393877/250000",
+        "15165751/125000",
+        "62225397/500000",
+        "126996063/1000000",
+        "32249031/250000",
+        "32619013/250000",
+        "65726707/500000",
+        "131939381/1000000",
+        "131939381/1000000",
+        "65726707/500000",
+        "32619013/250000",
+        "32249031/250000",
+        "126996063/1000000",
+        "62225397/500000",
+        "15165751/125000",
+        "29393877/250000",
+        "22627417/200000",
+        "107925901/1000000",
+        "101823377/1000000",
+        "94657277/1000000",
+        "86162637/1000000",
+        "9486833/125000",
+        "62992063/1000000",
+        "22627417/500000"
+      ],
+      "rowExamples": [
+        "1/4",
+        "131939381/512000000"
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_28_8",
+      "kind": "high",
+      "adj": [
+        "42332021/1000000",
+        "29393877/500000",
+        "70654087/1000000",
+        "80000001/1000000",
+        "8763561/100000",
+        "93978721/1000000",
+        "9927739/100000",
+        "25922963/250000",
+        "107331263/1000000",
+        "110272391/1000000",
+        "112569979/1000000",
+        "22852571/200000",
+        "115377641/1000000",
+        "57965507/500000",
+        "57965507/500000",
+        "115377641/1000000",
+        "22852571/200000",
+        "112569979/1000000",
+        "110272391/1000000",
+        "107331263/1000000",
+        "25922963/250000",
+        "9927739/100000",
+        "93978721/1000000",
+        "8763561/100000",
+        "80000001/1000000",
+        "70654087/1000000",
+        "29393877/500000",
+        "42332021/1000000"
+      ],
+      "rowExamples": [
+        "2/7",
+        "57965507/196000000"
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_28_8",
+      "kind": "low",
+      "adj": [
+        "42332021/1000000",
+        "29393877/500000",
+        "70654087/1000000",
+        "80000001/1000000",
+        "8763561/100000",
+        "93978721/1000000",
+        "9927739/100000",
+        "25922963/250000",
+        "107331263/1000000",
+        "110272391/1000000",
+        "112569979/1000000",
+        "22852571/200000",
+        "115377641/1000000",
+        "57965507/500000",
+        "57965507/500000",
+        "115377641/1000000",
+        "22852571/200000",
+        "112569979/1000000",
+        "110272391/1000000",
+        "107331263/1000000",
+        "25922963/250000",
+        "9927739/100000",
+        "93978721/1000000",
+        "8763561/100000",
+        "80000001/1000000",
+        "70654087/1000000",
+        "29393877/500000",
+        "42332021/1000000"
+      ],
+      "rowExamples": [
+        "2/7",
+        "57965507/196000000"
+      ]
+    }
+  ],
+  "Lrows": [
+    {
+      "id": "Hubbard/square_64_P_28_-2",
+      "n": 28,
+      "U": -2,
+      "total": "-410941/3125"
+    },
+    {
+      "id": "Hubbard/square_64_P_28_-4",
+      "n": 28,
+      "U": -4,
+      "total": "-528192/3125"
+    },
+    {
+      "id": "Hubbard/square_64_P_28_-8",
+      "n": 28,
+      "U": -8,
+      "total": "-4064092/15625"
+    },
+    {
+      "id": "Hubbard/square_64_P_28_4",
+      "n": 28,
+      "U": 4,
+      "total": "-1073706/15625"
+    },
+    {
+      "id": "Hubbard/square_64_P_28_8",
+      "n": 28,
+      "U": 8,
+      "total": "-803511/15625"
+    },
+    {
+      "id": "Hubbard/square_64_P_32_-4",
+      "n": 32,
+      "U": -4,
+      "total": "-578192/3125"
+    },
+    {
+      "id": "Hubbard/square_64_P_32_-8",
+      "n": 32,
+      "U": -8,
+      "total": "-4564092/15625"
+    },
+    {
+      "id": "Hubbard/square_64_P_32_2",
+      "n": 32,
+      "U": 2,
+      "total": "-235941/3125"
+    },
+    {
+      "id": "Hubbard/square_64_P_32_4",
+      "n": 32,
+      "U": 4,
+      "total": "-178192/3125"
+    },
+    {
+      "id": "Hubbard/square_64_P_32_6",
+      "n": 32,
+      "U": 6,
+      "total": "-695931/15625"
+    },
+    {
+      "id": "Hubbard/square_64_P_32_8",
+      "n": 32,
+      "U": 8,
+      "total": "-564092/15625"
+    }
+  ]
+}
