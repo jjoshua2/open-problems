@@ -1,0 +1,9 @@
+32 seed 84067 kept acceptance 0.951875 max discrepancy 4.988010005035903e-11
+32 checked fillings, rejections, edge schedule, all 800 degrees and signs
+32 0.5 raw E, SE -0.75875477 0.00017859 gain vs raw, mixed, PR parent and restored (millionths) [  -0.      0.   -641.75   61.74  275.38   28.35 -664.68   66.64]
+32 0.5 mixed E, SE -0.75939653 0.00018851 gain vs raw, mixed, PR parent and restored (millionths) [641.75  61.74  -0.     0.   917.14  71.06 -22.92  10.48]
+32 0.5 half E, SE -0.7594283 0.00018915 gain vs raw, mixed, PR parent and restored (millionths) [673.52  66.5   31.77  11.57 948.91  75.     8.85   5.66]
+32 0.5 restored E, SE -0.75941945 0.00018874 gain vs raw, mixed, PR parent and restored (millionths) [664.68  66.64  22.92  10.48 940.06  75.19  -0.     0.  ]
+32 0.1 half E, SE -0.75943743 0.00018752 gain vs raw, mixed, PR parent and restored (millionths) [682.65  71.92  36.25  20.39 958.04  80.87   4.02   7.05]
+32 1.0 half E, SE -0.75942041 0.00018858 gain vs raw, mixed, PR parent and restored (millionths) [665.64  64.38  28.73   9.56 941.02  73.38   9.05   5.64]
+32 primary gate False

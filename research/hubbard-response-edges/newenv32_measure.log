@@ -1,0 +1,40 @@
+0 unique 964 of (25, 40)
+0 0 elapsed 33.91
+0 1 elapsed 63.03
+0 2 elapsed 96.54
+0 3 elapsed 123.42
+0 4 elapsed 159.1
+0 5 elapsed 191.41
+0 6 elapsed 215.38
+0 7 elapsed 251.96
+saved newenv32_part0.npz max_log 5.505285116669256e-11
+1 unique 973 of (25, 40)
+1 0 elapsed 300.61
+1 1 elapsed 338.4
+1 2 elapsed 383.59
+1 3 elapsed 425.41
+1 4 elapsed 456.38
+1 5 elapsed 491.25
+1 6 elapsed 520.55
+1 7 elapsed 553.44
+saved newenv32_part1.npz max_log 7.086953246471239e-11
+2 unique 957 of (25, 40)
+2 0 elapsed 584.58
+2 1 elapsed 615.29
+2 2 elapsed 643.54
+2 3 elapsed 682.51
+2 4 elapsed 721.49
+2 5 elapsed 746.32
+2 6 elapsed 779.06
+2 7 elapsed 809.18
+saved newenv32_part2.npz max_log 7.952394298627041e-11
+3 unique 961 of (25, 40)
+3 0 elapsed 841.92
+3 1 elapsed 868.96
+3 2 elapsed 904.74
+3 3 elapsed 928.4
+3 4 elapsed 952.95
+3 5 elapsed 978.75
+3 6 elapsed 1024.56
+3 7 elapsed 1058.51
+saved newenv32_part3.npz max_log 8.785818295109493e-09
