@@ -1,0 +1,9 @@
+Q-04 official verifier v1.14.2 (514417e) score runs, 65536 samples each
+seed 1316535008: E/electron -0.01978683 +- 5.22e-07 Ha, status warn, qualified True
+seed 1123803077: E/electron -0.01978642 +- 5.25e-07 Ha, status warn, qualified True
+combined: -0.01978663 +- 3.70e-07 Ha/electron, agreement 0.55 sigma, claim_ready True
+gates: chains/ess/sigma_agreement/thermalisation/tails/acceptance pass; rhat warn 1.0314/1.0360; modes warn
+physics gates: madelung/kinetic_paths/kinetic_estimators/continuity/gradient/compression/repeat/antisymmetry/twist pass
+second sampler not run (margin >>3 sigma, tails pass, modes warn disclosed)
+checkpoint sha256 4bfe16a569f3cd65fff132fb468128cd919ac0c7344314f03bd81eb318a8df9d verified unchanged from #20
+scorecards: research-index data/Q-04-42b50/
