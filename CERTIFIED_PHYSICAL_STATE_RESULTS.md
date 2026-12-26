@@ -2062,3 +2062,23 @@ Strict named thermal examples and latest tested strict endpoints (all59 exact na
 | AP504 | 12 | 0.087417516385 | 0.177313903267 | 0.03 | 0.462978036147 |
 | AP504 | 16 | 0.396785921583 | 0.724605192996 | 0.02 | 0.724605192996 |
 | AP504 | 20 |  |  | 0.005 | 0.792139515270 |
+
+## Actual continuum LiH local electron presence: symmetric-event IMS with event-localized gradient reserve
+
+[Corrected-scope exact proof](research/certified-LiH-symmetric-event-IMS-presence/README.md), [mandatory erratum](research/certified-LiH-symmetric-event-IMS-presence/ERRATUM.md), [independent full audit](research/certified-LiH-symmetric-event-IMS-presence/independent/INDEPENDENT_AUDIT.md), [all21 main and Pauli comparator exact rows](research/certified-LiH-symmetric-event-IMS-presence/rows.json). Actual Molecule/HLi-R2.815_q0_s0_none, R3.015 and R4.151, neutral fixed nuclei Li Z3/H Z1, 2↑2↓, all-electron basis-none (not same-R basis aliases), nuclear +3/R total Ha; all six source pin/live bytes same. Prior exact total L−10.467260610618/−10.461217157546/−10.509177429 from audited heteronuclear registry and U−7.984966048405/−7.987355425692/−7.948349049728 from audited correlated continuum LiH prior (last ionic-channel nonwin valid upper), not nominal. For any same-sector normalized finite-energy state E≤U (ground if present), literal position-event probability p at least one electron inside Li-centered radius r1.
+
+**Mandatory general theorem condition:** independent formal soft Bernoulli labels p_i=sin²θ_i(x_i) and event invariant under same-species permutations **and equivariant soft profiles**, or directly symmetric multipliers F=√P,G=√(1−P). Event invariance alone insufficient for arbitrary label-dependent profiles, explicit counterexample recorded. Actual common radial θ satisfies exact equivariance. Sum one-coordinate conditional mean-zero projections of indicator, Bessel bounds Σp_i(1−p_i)δ_i²≤P(1−P); weighted gradient sum ≤max||∇θ_i||², not N×; Lipschitz norms and a.e. weak level-set derivatives at P=0,1. All108 threshold ANOVA controls48 strict6 equal54 degenerate and independent156 extra event tests; labels are formal not electron independence. Actual common radial ramp θ=0 inside r0, π/2 outside r1, F=product sinθ, G complement, localization error I≤C=π²/[8(r1−r0)²] only on at-least-one-inside event. Full Coulomb form IMS and same-sector antisymmetry preserved, not sharp kinetic projection.
+
+Atomic single H nucleus with four electrons exterior reserve −5/8: prior exact full labeled H− bound (hydrogenic rank-one gap3/8 and inverse-repulsion Cauchy using exact product mean distance35/16); credited Lieb strict N_bound<2Z+1 (Phys Rev A29,3018, DOI10.1103/PhysRevA.29.3018; PRL52,315) and labeled fixed-nucleus HVZ yield spectral inf E4=E3=E2, not comparison operators on unequal spaces or actual threshold eigenstate. Pauli-only −5/4 comparator. A=−5/8+3/R; choose exact r0 grid ceil≥12/(A−L) =1.11/1.11/1.14 bohr. On F support coefficient A−L−3Σ1/r_i≥0; literal exterior all r_i≥r1 F=1. E≥L+(A−L−12/r1)(1−p)−Cp, hence p≥max(0,(A−12/r1−U)/(A−12/r1−L+C)). Event-localized error, outer potential reserve; no position/charge/spin assignment.
+
+18/21 strict,3 nonwins, all18 stronger vs naive4C and discrete old uniform-error grid,11 old-grid rescues, all18 stronger than Pauli-only incl1 rescue. Three actual geometries × seven radii, not21 molecules. Smaller .3R all three post-grid nonwins; at-most-one restricted radial-vector-field scalar formula nonwin (not a universal method barrier), so no ≥2 occupancy claim. Exact selected grid after exploratory screen not blind optimum, all controls archived. Original parser valid decimal U, unified rational/decimal corrected checker and original both independently replayed exactly main and .3R, rational-U variant identical. No global binding, dissociation, phase/energy, local spin/ionic charge or independence claim. Author53e6536677def4384e1079c871a86fe062a3161b mandatory erratum251030e60a021ba53a48e30452879a2f8903fe76 peer266aec4a67445507ecd3b9a9ff2220b2a9036159.
+
+| Li-centered outer radius / R | R2.815 probability lower | R3.015 probability lower | R4.151 probability lower |
+|---:|---:|---:|---:|
+| 2/5 | 0 (nonwin) | 0 (nonwin) | 0.103197008316 |
+| 1/2 | 0 (nonwin) | 0.037192735397 | 0.363172821695 |
+| 3/5 | 0.176513018372 | 0.256426141289 | 0.499287909923 |
+| 7/10 | 0.360233838365 | 0.418874705571 | 0.569819764887 |
+| 4/5 | 0.474623554180 | 0.513717703935 | 0.611147701694 |
+| 9/10 | 0.544100625417 | 0.571230223634 | 0.637906549972 |
+| 19/20 | 0.568733867686 | 0.591802369467 | 0.647991779792 |
