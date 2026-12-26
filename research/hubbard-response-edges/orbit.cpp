@@ -7,6 +7,9 @@ extern "C" void values(const Par* m, const double* coef, double c0, int n,
     scipy_openblas_set_num_threads64_(1);
     #pragma omp parallel
     {
+        // A new stack object can reuse an old address and repeat its stamp.
+        // Discard this worker's cached rows before creating the next object.
+        scr.who=nullptr;
         Fast c;
         c.cc=coef;
         c.init(m,coef,c0);
@@ -22,6 +25,7 @@ extern "C" void values(const Par* m, const double* coef, double c0, int n,
             o[1]=csign(c);
             o[2]=energies ? c.eloc()/m->L : 0.;
         }
+        scr.who=nullptr;
     }
 }
 // For directions only. Compute fresh amplitudes without constructing any hop tables.
