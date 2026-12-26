@@ -1,0 +1,13 @@
+{
+  "status": "author reusable exact holdout, all prior raw quantities unchanged",
+  "proof": "9c2f7cf5f47021d250e4001c294e57ba9dfe485e",
+  "method": "6e601f5c74585d7a9abf88d8f6303bb474cd83ff",
+  "prereg": "35ca21afb1503cfe4af48010ce275ff09ef5c1d5",
+  "actual": "4a682a0a8a4f7ce8a5109fcfc38f4999ae140193",
+  "offlist": "dfdf806cd5c56fd7448ff08af82fac34fab3cbf9",
+  "fourier": "60a87c0b84a408e112504109152bd7fa5e72c690",
+  "mixedCode": "c4418078c8f62b430714486b2cc673e05d34fbed",
+  "mixedRows": "4c3242389d27baefa5528543cb75083c774f13fc",
+  "source": "1bfdcf3b4ac868aef796ad7515c941226dca4a6b",
+  "prior": "f2bd2b035941525e42a3c3a1ea8dd508941e80dc"
+}
