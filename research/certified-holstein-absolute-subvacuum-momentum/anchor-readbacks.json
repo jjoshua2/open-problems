@@ -1,0 +1,35 @@
+{
+  "head": "b4db8e0c1716eea63ba1c86d33a1e878b67bc8c8",
+  "paths": [
+    {
+      "path": "CERTIFIED_THERMODYNAMIC_BOUNDS.md",
+      "sha": "c6833a9bbbe98d4ddfe08299891805bb2b671776",
+      "first": "# Certified thermodynamic-limit energy intervals\n\nLast checked 2026-12-25 UTC. Thermodynamic ground-energy certificates are recorded separately from the [finite-instance registry](CERTIFIED_LOWER_BOUNDS.md), so infinite problems never inflate the finite-instance count. Lower bounds wait for [QMBL proposal #43](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/43); upper candidates are submitted according to §14.3–14.4, but none of these is an accepted exact ground state. Bounds are not extrapolated reference estimates.\n\n| Actual QMBL TDL instance | Certified lower (per site) | Certified upper (per site) | Width (per site) | Listed extrapolated DMRG central | Official raw source blob |\n|---|---:|---:|---:|---:|---|\n| Holstein/chain_inf_f0.5_w1_g0.5 | −1496887727/2000000000 = −0.7484438635 | −7174376099/10000000000 = −0.7174376099 | 0.0310062536 | −0.71863 | babdaff406b59dc07ca50b1ea4516b3afba03e68 |\n| Holstein/chain_inf_f0.5_w1_g1.5 | −733/500 = −1.46"
+    },
+    {
+      "path": "research/certified-square-holstein-quarter-cayley/README.md",
+      "sha": "f82ffc84c21f947777d6d0a6bd14a2b2adfa9298",
+      "first": "# Improved quarter-filled square Holstein TDL variational upper\n\nActual `Holstein/square_inf_e0.5_w1_g1`, source blob d2d9137ecdf9e813839c8e07e1b8183c47cb1217, energy t/site. New exact outward upper −1652738103/1000000000 = −1.652738103 vs prior −1.651346472. Explicit charge/doublon number-preserving Cayley gate on disjoint horizontal dimers then normalized density-dependent coherent displacements. Independent exact global CAR, direct Möbius Wick RDM, directed trig/exp and normalization replay: E in [−1.6527381038665039,−1.6527381038664994]. Both R4 and R6 exact and independently reviewed. New energy below extrapolated central −1.652 by .000738103, within quoted extrapolation sigma; no claim of statistical significance or true ground-state phase. `proof.tar.gz` SHA256 fba18babe273d2388cb461b9794da85487fb0c1541b035a605fcddb2a43abc3f, `independent-audit.tar.gz` SHA256 a143f4fcaa09c249a192222ee5e2f88bd41415bf290ca13d2b3b3603a5e57086. Failed occupation-cell and larger lower screen preserve"
+    },
+    {
+      "path": "research/certified-square-holstein-tdl-upper/README.md",
+      "sha": "b3ac5876c594eae8862bc347c12c4d66cea09628",
+      "first": "# Square spinful Holstein exact thermodynamic upper candidates\n\nTwo actual pinned QMBL cases (see registry). Directed rational proof replay with exact fixed-number Slater spinors and normalized density-dependent coherent phonons; each upper independently checked with alternative directed arithmetic and direct contraction. `proof.tar.gz` SHA256 543feeccc172fc461017ee1ba599d4c2460a1a06ea1edf5a608764b19dd854be; `independent-audit.tar.gz` SHA256 edb217266ba23bb17eb0c3058ff1102c3eaa2b5bc57c46e5d285e70addb06f36. Physical and QMBL storage units t/site: -1.651346472 (n=.5,g=1), -2.177463579 (n=1,g=.7); only latter below listed extrapolated center. Primary literature arXiv:1709.00278 Eq.1, p.6 checked. Proof/archive explains state, parameters and reproducible inputs. Finite site extrapolation not used. Neither an exact ground state nor evidence of actual phase order."
+    },
+    {
+      "path": "research/certified-hubbard-holstein-tdl/README.md",
+      "sha": "5b2d8d391ba8e972f78b015e5744c2f0f6516f1f",
+      "first": "# Hubbard–Holstein thermodynamic certificates (11 QMBL instances)\n\nAnalytic archive SHA256 11651d01d393fc00354ae6ece92231d7487316d718ba8359e9ec3b63e483d0bf. Weighted archive SHA256 d18b2ec2e41e55d2669bfb3b57fe8246d4ba3f022fc9681f99c98a5c3a6ddbcf. Both clean extraction manifests and fresh root full exact replays passed. Independent reviewer checked all eleven current official blob identities, signs, coherent-state contraction and weighted-sector all-phonon proof. See PDFs/notes in archives and root log. The eleven uppers are variational, not exact ground energies, and the eleven lower bounds are registry-only. Existing published approximate comparison attributed in official source metadata."
+    },
+    {
+      "path": "research/certified-holstein-microscopic-mode-fsum/INDEPENDENT_AUDIT.md",
+      "sha": "3d842d510a5a875d02a78e08d6012723d3f35435",
+      "first": "# Independent PASS: microscopic full-oscillator Holstein mode response, fsum and third moment\n\nAudited immutable manifest 9b934fa79416a24af31b399315ff577adef2bb3d, author proof a8631c96cc55546d07be7f5b6746f71572390b88, exact checker 6d3ae8513c1008a23f85e5ef791d4850cdb74f7f, result 3e068ff771abb143436edc01978d5fd45bf4e82c. Full raw archive SHA256 b765e394fbdac98cbc35a18301566c59b5a3a615db35144a85e3d4fbe3fbaffe (armor b832a77b6098e667e85998b8d7462deff120492a exact decoded bytes local). All8 file Git object readbacks matched local exact hashes; SHA256SUMS pass. Fresh original normal python -B verify.py exact bytewise output matches rows.json. Official two source x pin/live four fetches independently exact: d2d9137ecdf9e813839c8e07e1b8183c47cb1217 square e=.5,w1,g1, 923e294327d820f3c95c7bc5436d0ca5ef5432bf square e1,w1,g=.7, pin 8f93cdc52874c5da118c520485f6ce9b5d2eda16 same current. Actual U0 spinful t=w1, balanced canonical compatible even P tori L≥6, no AF/phase inference. Verified 12 ex"
+    },
+    {
+      "path": "research/certified-holstein-full-oscillator-thermal-excess/INDEPENDENT_AUDIT.md",
+      "sha": "33a8fa49e1ac0c690eb54abc48441c357d18a021",
+      "first": "# Independent PASS — full thermal centered oscillator excess and quadrature transfer\n\nAuthor Arena, manifest003bee05aa6447b11ae7166ef246a54096646fa3, READMEac3c54ab2584985c4b9f1d640e46a5da780b0b80, verifierb4cae8627aa0e87c939118858aa6e33ef10a460b, exact rows5febaf80ce76549546d7719f3d52bc6db2a5cf3c. Full finite canonical oscillator Hilbert space, 12 square compatible TDL rows (two actual models), 10 chain compatible TDL and5 actual AP32, no new energy or phase. Known phonon-charge propagator relation credited Weber, Assaad, Hohenadler [arXiv:1504.07446](https://arxiv.org/pdf/1504.07446) Eq.(7)/Appendix independently checked primary source; our dimensionless oscillator conventions differ, no theorem novelty claim.\n\n## Exact model, full-domain thermal identities\n\nActual H=-K+U D+ωΣ b†b+gΣ n_i(b_i+b_i†), t=1, no zero phonon offset, unshifted density coupling. At fixed total density n and balanced canonical species shift a_i=b_i+gn/ω by **c-number** (not operator-conditioned), y_i=n_i-n, X="
+    }
+  ]
+}

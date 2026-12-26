@@ -1,0 +1,48 @@
+[
+  {
+    "id": "Holstein/square_inf_e0.5_w1_g1",
+    "pin": "d2d9137ecdf9e813839c8e07e1b8183c47cb1217",
+    "live": "d2d9137ecdf9e813839c8e07e1b8183c47cb1217",
+    "equal": true,
+    "params": {
+      "n": 0.5,
+      "w": 1,
+      "g": 1
+    }
+  },
+  {
+    "id": "Holstein/square_inf_e1_w1_g0.7",
+    "pin": "923e294327d820f3c95c7bc5436d0ca5ef5432bf",
+    "live": "923e294327d820f3c95c7bc5436d0ca5ef5432bf",
+    "equal": true,
+    "params": {
+      "n": 1,
+      "w": 1,
+      "g": 0.7
+    }
+  },
+  {
+    "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+    "pin": "3dd6eb4774895bd29df0fd5bf330c3fde195405c",
+    "live": "3dd6eb4774895bd29df0fd5bf330c3fde195405c",
+    "equal": true,
+    "params": {
+      "n": 1,
+      "U": 0.2,
+      "w": 0.25,
+      "g": 0.1
+    }
+  },
+  {
+    "id": "HubbardHolstein/chain_inf_e1_U10_w0.25_g0.1",
+    "pin": "50e964788318ca50a5eb443e4607841b457c525b",
+    "live": "50e964788318ca50a5eb443e4607841b457c525b",
+    "equal": true,
+    "params": {
+      "n": 1,
+      "U": 10,
+      "w": 0.25,
+      "g": 0.1
+    }
+  }
+]

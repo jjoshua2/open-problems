@@ -1,0 +1,184 @@
+{
+  "controls": [
+    {
+      "d": 1,
+      "L": 6,
+      "z": 2,
+      "w4": 6,
+      "kinetic_rank2_norm2": 132,
+      "potential_sites": 3,
+      "other_spin_masks": 8
+    },
+    {
+      "d": 2,
+      "L": 6,
+      "z": 4,
+      "w4": 36,
+      "kinetic_rank2_norm2": 1104,
+      "potential_sites": 5,
+      "other_spin_masks": 32
+    }
+  ],
+  "models": [
+    {
+      "id": "Holstein/square_inf_e0.5_w1_g1",
+      "atomic_min": "-1",
+      "upper": "-1652738103/1000000000",
+      "summary": {
+        "local-old": {
+          "T_over_w": "1/8",
+          "T_over_t": "1/8",
+          "upper_at_last_cell": "999994620903/1000000000000",
+          "firstFail": {
+            "lo": "1/8",
+            "hi": "63/500",
+            "gap": "-44306661/1000000000000"
+          },
+          "allCellsAtOrBelow": true
+        },
+        "local-M3": {
+          "T_over_w": "161/1000",
+          "T_over_t": "161/1000",
+          "upper_at_last_cell": "199963330837/200000000000",
+          "firstFail": {
+            "lo": "161/1000",
+            "hi": "81/500",
+            "gap": "-18667/5000000000"
+          },
+          "allCellsAtOrBelow": true
+        },
+        "stripe": {
+          "T_over_w": "41/250",
+          "T_over_t": "41/250",
+          "upper_at_last_cell": "499898442161/500000000000",
+          "firstFail": {
+            "lo": "41/250",
+            "hi": "33/200",
+            "gap": "-140153/250000000000"
+          },
+          "allCellsAtOrBelow": true
+        },
+        "checkerboard": {
+          "T_over_w": "87/500",
+          "T_over_t": "87/500",
+          "upper_at_last_cell": "999956984471/1000000000000",
+          "firstFail": {
+            "lo": "87/500",
+            "hi": "7/40",
+            "gap": "-220099557/1000000000000"
+          },
+          "allCellsAtOrBelow": true
+        }
+      }
+    },
+    {
+      "id": "Holstein/square_inf_e1_w1_g0.7",
+      "atomic_min": "-49/50",
+      "upper": "-2177463579/1000000000",
+      "summary": {
+        "local-old": {
+          "T_over_w": "149/1000",
+          "T_over_t": "149/1000",
+          "upper_at_last_cell": "19998868597/20000000000",
+          "firstFail": {
+            "lo": "149/1000",
+            "hi": "3/20",
+            "gap": "-66411189/1000000000000"
+          },
+          "allCellsAtOrBelow": true
+        },
+        "local-M3": {
+          "T_over_w": "191/1000",
+          "T_over_t": "191/1000",
+          "upper_at_last_cell": "999779249643/1000000000000",
+          "firstFail": {
+            "lo": "191/1000",
+            "hi": "24/125",
+            "gap": "-122376941/1000000000000"
+          },
+          "allCellsAtOrBelow": true
+        },
+        "stripe": {
+          "T_over_w": "39/200",
+          "T_over_t": "39/200",
+          "upper_at_last_cell": "999636758739/1000000000000",
+          "firstFail": {
+            "lo": "39/200",
+            "hi": "49/250",
+            "gap": "-908617/125000000000"
+          },
+          "allCellsAtOrBelow": true
+        },
+        "checkerboard": {
+          "T_over_w": "26/125",
+          "T_over_t": "26/125",
+          "upper_at_last_cell": "999893187467/1000000000000",
+          "firstFail": {
+            "lo": "26/125",
+            "hi": "209/1000",
+            "gap": "-353780657/1000000000000"
+          },
+          "allCellsAtOrBelow": true
+        }
+      }
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "atomic_min": "-1/25",
+      "upper": "-253123813/200000000",
+      "summary": {
+        "local-old": {
+          "T_over_w": "139/1000",
+          "T_over_t": "139/4000",
+          "upper_at_last_cell": "999960961893/1000000000000",
+          "firstFail": {
+            "lo": "139/1000",
+            "hi": "7/50",
+            "gap": "-5276399/125000000000"
+          },
+          "allCellsAtOrBelow": true
+        },
+        "local-M3": {
+          "T_over_w": "173/1000",
+          "T_over_t": "173/4000",
+          "upper_at_last_cell": "999808625983/1000000000000",
+          "firstFail": {
+            "lo": "173/1000",
+            "hi": "87/500",
+            "gap": "-28075581/1000000000000"
+          },
+          "allCellsAtOrBelow": true
+        }
+      }
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U10_w0.25_g0.1",
+      "atomic_min": "-1/25",
+      "upper": "-307200293/1000000000",
+      "summary": {
+        "local-old": {
+          "T_over_w": "21/250",
+          "T_over_t": "21/1000",
+          "upper_at_last_cell": "999998497729/1000000000000",
+          "firstFail": {
+            "lo": "21/250",
+            "hi": "17/200",
+            "gap": "-585587/1000000000000"
+          },
+          "allCellsAtOrBelow": true
+        },
+        "local-M3": {
+          "T_over_w": "93/1000",
+          "T_over_t": "93/4000",
+          "upper_at_last_cell": "39999921899/40000000000",
+          "firstFail": {
+            "lo": "93/1000",
+            "hi": "47/500",
+            "gap": "-1669941/500000000000"
+          },
+          "allCellsAtOrBelow": true
+        }
+      }
+    }
+  ]
+}

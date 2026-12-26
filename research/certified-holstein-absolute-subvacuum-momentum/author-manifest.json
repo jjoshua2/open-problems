@@ -1,0 +1,18 @@
+{
+  "status": "author exact PASS pending independent review",
+  "files": {
+    "README.md": "2ce21ab3bde5d6a191ca2c1057c236af1798fab3",
+    "verify.js": "8cce24ec5c1d7c08c05e8bc9e96db4595b7eb229",
+    "anchors.json": "fdf09ed2cc082d52cf9a6cae4ba59d3d7dce9ec5",
+    "source-readbacks.json": "23093af3ca2cfaf59e65994e4676e9332b4f77b7",
+    "anchor-readbacks.json": "eea91a3137ac88d6e6e8461950702a692129b94e",
+    "summary.json": "c7cf6154bfe1353a716d1f0c49cef5ed682158a5",
+    "replay.log": "4efbd6d7dc05bc76a1b6074ebedd490f97b5b218",
+    "model-0.json": "d60e5a3202cb4079fd17702aeb5aceb240b31aca",
+    "model-1.json": "d37f83898add0fe92766b8534ea7366b47e8f201",
+    "model-2.json": "7af2cb78475c57c189358ab446f0388fe6e42135",
+    "model-3.json": "da93af8359b2d3854183a80accd45631d894abd6"
+  },
+  "scope": "four actual TDL compatible balanced canonical full-oscillator low-T absolute squeezing; local M3 new and q mode transfer; no phase/energy",
+  "sourceHead": "b4db8e0c1716eea63ba1c86d33a1e878b67bc8c8"
+}
