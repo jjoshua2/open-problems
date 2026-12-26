@@ -1,0 +1,24 @@
+{
+  "title": "O64 D2 anisotropic horizontal range3 exact upper",
+  "refs": {
+    "code": "6ff0ecaeb25ef7b4cd19e324faa3c534925df359",
+    "ctrl": "a463ad56e9a4d2015e35ceaf7d79ad9be82864a3",
+    "cal2": "7a875312268b39dcc3797c3be58129134fd98793",
+    "smallCode": "e1d174f5e7f4abb8b396a3dbf0a4c2e4a4d255c6",
+    "smallCtrl": "1c116fa099319db60db19969f9d290dbc0697617",
+    "smallRows": "e1c795d6facab3aa4198eb321a5d1df0b5e7744d",
+    "cal": "fc7f3e6d9306b098b4925e3744ed3c6a62b54fbf",
+    "actual": "3db163f9e99af3818fe07478275ae31384a0eb5b",
+    "exact": "82543ddf19deea6117dd5f117769b822ee4611b9",
+    "exactCtrl": "7e6b58fef29b74bfbadd92234030d54436016429",
+    "rows3": "616643b99f090ace284c42fc5da3be1a964a1fef",
+    "rows4": "927a6ffed1b7791a22af0619719da9b35bc8dd90",
+    "rows8": "9711f6eb81b179b215593669fa05e97d6e1512b4",
+    "readme": "f531a525b36d755b1aa8451c69e3acc61aec49b7"
+  },
+  "source": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+  "prior": "64f4baeb370dbb5860d500e4afa72066d732d072",
+  "prereg": "4b6648ad364fa5913d7361147cda913fdbea4f4e",
+  "U": "-3.163908878611",
+  "status": "author frozen, material strict finite upper, independent review pending no registry"
+}
