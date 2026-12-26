@@ -1,0 +1,68 @@
+[
+  {
+    "n": 16,
+    "smith": [
+      4,
+      4
+    ],
+    "index": 16,
+    "halfGridIndex": 64,
+    "counts": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "chars": [
+      0,
+      0,
+      0
+    ],
+    "balancedOdd": "0/768",
+    "evenQ": 1
+  },
+  {
+    "n": 91,
+    "smith": [
+      1,
+      91
+    ],
+    "index": 91,
+    "halfGridIndex": 364,
+    "counts": [
+      23,
+      23,
+      23,
+      22
+    ],
+    "chars": [
+      1,
+      1,
+      -1
+    ],
+    "balancedOdd": "3/24843",
+    "evenQ": 1
+  },
+  {
+    "n": 169,
+    "smith": [
+      13,
+      13
+    ],
+    "index": 169,
+    "halfGridIndex": 676,
+    "counts": [
+      43,
+      42,
+      42,
+      42
+    ],
+    "chars": [
+      1,
+      1,
+      1
+    ],
+    "balancedOdd": "3/85683",
+    "evenQ": 1
+  }
+]

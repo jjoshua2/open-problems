@@ -1,0 +1,27 @@
+{
+  "status": "author exact pending independent audit",
+  "scope": "general weighted frame/alias theorem with finite heldout triangular parity events",
+  "counts": {
+    "actual": 4,
+    "officialReads": 8,
+    "aliasRows": 8,
+    "aliasStrict": 8,
+    "purityRows": 72,
+    "purityWin": 12,
+    "purityRescue": 4,
+    "purityNonwin": 60,
+    "bothTrivial": 46
+  },
+  "files": {
+    "selection.json": "63f94d637c43a9187d69a9393294732ba695c0c2",
+    "shape-inputs.json": "9aae8f4b787eb26a13db599f13da220cb6819181",
+    "README.md": "d1356b199322ae265a54b845e9e934d84cd49011",
+    "weights.js": "6f84e48a7cb74ad108834b46bc9027ee8628b75e",
+    "verify.js": "5dadf6b771ae0f27fde4dda9a83c579aa20b6648",
+    "controls.js": "e20948aafad2a7100501bbc12f9109d425721374",
+    "controls.json": "3f43f0dca8cc3de9858a52bc61cdc11a404dc32a",
+    "weight-rows.json": "ff88852b9e636345091511d71b0c401019b0afa6",
+    "rows.json": "dbd0435f42902d53937aa4ff13a1f476f591caf5",
+    "sources.json": "0eb71cb9ed809abbb54f7977a6c42403a3f0ebd8"
+  }
+}

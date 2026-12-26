@@ -1,0 +1,174 @@
+{
+  "hashes": [
+    [
+      "selection.json",
+      true
+    ],
+    [
+      "shape-inputs.json",
+      true
+    ],
+    [
+      "README.md",
+      true
+    ],
+    [
+      "weights.js",
+      true
+    ],
+    [
+      "verify.js",
+      true
+    ],
+    [
+      "controls.js",
+      true
+    ],
+    [
+      "controls.json",
+      true
+    ],
+    [
+      "weight-rows.json",
+      true
+    ],
+    [
+      "rows.json",
+      true
+    ],
+    [
+      "sources.json",
+      true
+    ]
+  ],
+  "sources": [
+    {
+      "id": "HEG2D/triangular_169_P_169_0_30",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "c4118a91289946c635eb0fa24bc31e53d1186821",
+      "match": true,
+      "params": {
+        "N_up": 169,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      }
+    },
+    {
+      "id": "HEG2D/triangular_169_P_169_0_30",
+      "ref": "live",
+      "sha": "c4118a91289946c635eb0fa24bc31e53d1186821",
+      "match": true,
+      "params": {
+        "N_up": 169,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      }
+    },
+    {
+      "id": "HEG2D/triangular_16_P_16_0_30",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "788c400bcce90b5f69fbc236d712d143ca0f8eb8",
+      "match": true,
+      "params": {
+        "N_up": 16,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      }
+    },
+    {
+      "id": "HEG2D/triangular_16_P_16_0_30",
+      "ref": "live",
+      "sha": "788c400bcce90b5f69fbc236d712d143ca0f8eb8",
+      "match": true,
+      "params": {
+        "N_up": 16,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      }
+    },
+    {
+      "id": "HEG2D/triangular_91_P_91_0_30",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "fcce5884a6e345a7bbf7501f558d629e776ecb11",
+      "match": true,
+      "params": {
+        "N_up": 91,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      }
+    },
+    {
+      "id": "HEG2D/triangular_91_P_91_0_30",
+      "ref": "live",
+      "sha": "fcce5884a6e345a7bbf7501f558d629e776ecb11",
+      "match": true,
+      "params": {
+        "N_up": 91,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      }
+    },
+    {
+      "id": "HEG2D/triangular_91_P_91_0_40",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "dc0f5f3fb0c870d4a85e34166b5c7e122248304d",
+      "match": true,
+      "params": {
+        "N_up": 91,
+        "N_dn": 0,
+        "rs": 40,
+        "twist": "Gamma"
+      }
+    },
+    {
+      "id": "HEG2D/triangular_91_P_91_0_40",
+      "ref": "live",
+      "sha": "dc0f5f3fb0c870d4a85e34166b5c7e122248304d",
+      "match": true,
+      "params": {
+        "N_up": 91,
+        "N_dn": 0,
+        "rs": 40,
+        "twist": "Gamma"
+      }
+    }
+  ],
+  "anchors": [
+    {
+      "id": "HEG2D/triangular_169_P_169_0_30",
+      "match": true
+    },
+    {
+      "id": "HEG2D/triangular_16_P_16_0_30",
+      "match": true
+    },
+    {
+      "id": "HEG2D/triangular_91_P_91_0_30",
+      "match": true
+    },
+    {
+      "id": "HEG2D/triangular_91_P_91_0_40",
+      "match": true
+    }
+  ],
+  "refs": {
+    "momentumPeer": {
+      "sha": "a8b193fcd840fa70f709f0a0d2ae82ef4d9758ef",
+      "content": "{\n  \"scope\": \"Independent full PASS planar momentum diagonal/Wick finite and compatible triangular TDL-first dilute mixture\",\n  \"author\": \"bb1a88a7260f4cb20711133e6d2b11c9c4ddf170\",\n  \"files\": {\n    \"credited-SHA-decoder.js\": \"e51a8bac6f61ddcdabd1ddc4e89f865913e11826\",\n    \"INDEPENDENT_AUDIT.md\": \"3e4efe8d053e068fe98daa264ce56b4a46bfbaa4\",\n    \"alternate.js\": \"66988079a3dac4cc16bf716bbf4fc1f0b4a3b5c2\",\n    \"independent-gzip.js\": \"fb0aa1af88dc9270a1cb5496b43faa4035d8c76b\",\n    \"alternate-results.json\": \"6b4fda08af245a480e5b15ddf226892f1980c51a\",\n    \"sources-live.json\": \"94691d3f56f79bde15e6e9d0aa3c24252403cb4a\",\n    \"anchors-live.json\": \"65a00a84faca399dabedc8c949f66f2148d97df9\"\n  }\n}"
+    },
+    "priorPlanar": {
+      "sha": "54f4012bb848a9a3ba43933cca413ba6c6f70f99",
+      "content": "{\n  \"status\": \"AUTHOR EXACT HOSTED PASS; peer pending\",\n  \"README\": \"da51ae58a816948670d26bb9dbb791c02587bc60\",\n  \"checker\": \"32f3924c47ce3047c24953ec2247e355cedddeed\",\n  \"rows\": \"34e125dcfe69e464595700851680d99509f8a2b5\",\n  \"controls\": \"2106be961f094cace0d51d5f255bacd5e67ac509\",\n  \"sources\": \"bdc94f742876267b3a5cbeb16fd4cbf7210a82b9\",\n  \"counts\": {\n    \"finite\": 3,\n    \"eventRows\": 36,\n    \"strict\": 13,\n    \"nonwins\": 23,\n    \"conditionalGains\": 13,\n    \"orientationUnionStrict\": 3\n  }\n}"
+    },
+    "priorPlanarHarmonic": {
+      "sha": "67ad0198a85f70ba8b810c99575035b1723c135c",
+      "content": "{\n  \"status\": \"author exact pending independent audit\",\n  \"scope\": \"finite commensurate square localization partial events only\",\n  \"counts\": {\n    \"actual\": 3,\n    \"eventRows\": 36,\n    \"harmonicRows\": 144,\n    \"strict\": 26,\n    \"rescue\": 13,\n    \"nonwins\": 10,\n    \"geometryStrict\": 18,\n    \"harmonicVsGeometry\": 20,\n    \"jointSmallGains\": 26,\n    \"kineticOnlyStrict\": 26,\n    \"kineticOnlyRescue\": 13,\n    \"unionStrict\": 15,\n    \"unionRescue\": 12,\n    \"partial90Strict\": 6,\n    \"partial95Strict\": 8\n  },\n  \"files\": {\n    \"selection.json\": \"02187619dec7aee5c97a75f83ca315c513d7d5e9\",\n    \"shape-inputs.json\": \"9aae8f4b787eb26a13db599f13da220cb6819181\",\n    \"prior-rows.json\": \"34e125dcfe69e464595700851680d99509f8a2b5\",\n    \"README.md\": \"cc802514a91ba9f94a3ffaa232f5170a15aa6565\",\n    \"weights.js\": \"5d4644b23b112acafc90d328658635b6774fc376\",\n    \"verify.js\": \"e4d38d499e09cecc402268755fedca19a371f9d8\",\n    \"weight-rows.json\": \"e7e1602b79c9be1df7c801de4f89caa388d3c9e5\",\n    \"rows.json\": \"d9c7e88d6e102eb195fc36d643175fa67171e503\",\n    \"sources.json\": \"fe34ff3a283f1b7ffdee7b30861be740021507b2\"\n  }\n}"
+    }
+  }
+}
