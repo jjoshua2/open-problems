@@ -1,0 +1,386 @@
+{
+  "finite": [
+    {
+      "id": "HEG3D/sc_54_P_27_27_10",
+      "strict": false,
+      "wick": false,
+      "smear": false,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/sc_54_P_27_27_100",
+      "strict": true,
+      "wick": true,
+      "smear": false,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/sc_54_P_27_27_15",
+      "strict": false,
+      "wick": false,
+      "smear": false,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/sc_54_P_27_27_20",
+      "strict": false,
+      "wick": false,
+      "smear": false,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/sc_54_P_27_27_50",
+      "strict": true,
+      "wick": true,
+      "smear": false,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_216_P_108_108_100",
+      "strict": true,
+      "wick": true,
+      "smear": true,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_216_P_108_108_125",
+      "strict": true,
+      "wick": true,
+      "smear": true,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_216_P_108_108_80",
+      "strict": true,
+      "wick": true,
+      "smear": true,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_216_P_108_108_90",
+      "strict": true,
+      "wick": true,
+      "smear": true,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_216_P_216_0_100",
+      "strict": true,
+      "wick": false,
+      "smear": true,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_216_P_216_0_125",
+      "strict": true,
+      "wick": true,
+      "smear": true,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_216_P_216_0_80",
+      "strict": true,
+      "wick": false,
+      "smear": true,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_216_P_216_0_90",
+      "strict": true,
+      "wick": false,
+      "smear": true,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_10",
+      "strict": false,
+      "wick": false,
+      "smear": false,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_30",
+      "strict": false,
+      "wick": false,
+      "smear": false,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_50",
+      "strict": false,
+      "wick": false,
+      "smear": false,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_70",
+      "strict": false,
+      "wick": false,
+      "smear": false,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_90",
+      "strict": true,
+      "wick": false,
+      "smear": false,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_512_P_256_256_100",
+      "strict": true,
+      "wick": true,
+      "smear": true,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_512_P_256_256_125",
+      "strict": true,
+      "wick": true,
+      "smear": true,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_512_P_256_256_80",
+      "strict": true,
+      "wick": true,
+      "smear": true,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_512_P_256_256_90",
+      "strict": true,
+      "wick": true,
+      "smear": true,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_512_P_512_0_100",
+      "strict": true,
+      "wick": false,
+      "smear": true,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_512_P_512_0_125",
+      "strict": true,
+      "wick": true,
+      "smear": true,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_512_P_512_0_80",
+      "strict": true,
+      "wick": false,
+      "smear": true,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_512_P_512_0_90",
+      "strict": true,
+      "wick": false,
+      "smear": true,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_64_P_32_32_100",
+      "strict": true,
+      "wick": true,
+      "smear": false,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_64_P_32_32_125",
+      "strict": true,
+      "wick": true,
+      "smear": false,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_64_P_32_32_80",
+      "strict": true,
+      "wick": true,
+      "smear": false,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_64_P_32_32_90",
+      "strict": true,
+      "wick": true,
+      "smear": false,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_64_P_64_0_100",
+      "strict": true,
+      "wick": false,
+      "smear": true,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_64_P_64_0_125",
+      "strict": true,
+      "wick": true,
+      "smear": true,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_64_P_64_0_80",
+      "strict": false,
+      "wick": false,
+      "smear": true,
+      "ballFractionalGain": false
+    },
+    {
+      "id": "HEG3D/bcc_64_P_64_0_90",
+      "strict": true,
+      "wick": false,
+      "smear": true,
+      "ballFractionalGain": false
+    }
+  ],
+  "tdl": [
+    {
+      "rs": "10/1",
+      "pol": false,
+      "strict": true,
+      "dephase": true
+    },
+    {
+      "rs": "15/1",
+      "pol": false,
+      "strict": true,
+      "dephase": true
+    },
+    {
+      "rs": "20/1",
+      "pol": false,
+      "strict": true,
+      "dephase": true
+    },
+    {
+      "rs": "30/1",
+      "pol": false,
+      "strict": true,
+      "dephase": true
+    },
+    {
+      "rs": "40/1",
+      "pol": false,
+      "strict": true,
+      "dephase": true
+    },
+    {
+      "rs": "50/1",
+      "pol": false,
+      "strict": true,
+      "dephase": true
+    },
+    {
+      "rs": "75/1",
+      "pol": false,
+      "strict": true,
+      "dephase": true
+    },
+    {
+      "rs": "100/1",
+      "pol": false,
+      "strict": true,
+      "dephase": true
+    },
+    {
+      "rs": "150/1",
+      "pol": false,
+      "strict": true,
+      "dephase": true
+    },
+    {
+      "rs": "200/1",
+      "pol": false,
+      "strict": true,
+      "dephase": true
+    },
+    {
+      "rs": "10/1",
+      "pol": true,
+      "strict": false,
+      "dephase": false
+    },
+    {
+      "rs": "15/1",
+      "pol": true,
+      "strict": false,
+      "dephase": false
+    },
+    {
+      "rs": "20/1",
+      "pol": true,
+      "strict": false,
+      "dephase": false
+    },
+    {
+      "rs": "30/1",
+      "pol": true,
+      "strict": true,
+      "dephase": true
+    },
+    {
+      "rs": "40/1",
+      "pol": true,
+      "strict": true,
+      "dephase": true
+    },
+    {
+      "rs": "50/1",
+      "pol": true,
+      "strict": true,
+      "dephase": true
+    },
+    {
+      "rs": "75/1",
+      "pol": true,
+      "strict": true,
+      "dephase": true
+    },
+    {
+      "rs": "100/1",
+      "pol": true,
+      "strict": true,
+      "dephase": true
+    },
+    {
+      "rs": "150/1",
+      "pol": true,
+      "strict": true,
+      "dephase": true
+    },
+    {
+      "rs": "200/1",
+      "pol": true,
+      "strict": true,
+      "dephase": true
+    }
+  ],
+  "dilute": [
+    {
+      "polarized": false,
+      "Xmax": "1439368719508500/3141592653589793",
+      "costLower": "1375276046603773623479094157/3141592653589793000000000000",
+      "mixtureMax": "7556074012766489760986787/1382832120616540113240080944"
+    },
+    {
+      "polarized": true,
+      "Xmax": "1813490948268750/3141592653589793",
+      "costLower": "1001153817843523623479094157/3141592653589793000000000000",
+      "mixtureMax": "7556074012766489760986787/1008709891856290113240080944"
+    }
+  ],
+  "counts": {
+    "strict": 26,
+    "wick": 17,
+    "smear": 20,
+    "ballFractional": 0,
+    "tdlBalanced": 10,
+    "tdlPolarized": 7
+  }
+}

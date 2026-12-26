@@ -1,0 +1,12 @@
+{
+  "scope": "finite 34 actual and compatible TDL 20 probes, momentum-diagonal class and separate Wick cumulant, dilute mixture weight",
+  "status": "author exact candidate pending independent peer",
+  "files": {
+    "README.md": "303c71145f9490429adfed767fecf6586f227359",
+    "verify.js": "2edb77758e267cb3a9beac15ec0aabe3044bacb8",
+    "inputs.json": "746ff0d936152929307fcf3973719132e13c9fe4",
+    "rows.json": "06aff1dcd8cde1d4ed48d2f4bd33968c4ee08e60",
+    "row_only.json": "e70bb1718b5d452e23ed8495edb55aacd573ea65",
+    "summary.json": "4849352dc2b6676e893d4fd3a652c5f943a568e8"
+  }
+}

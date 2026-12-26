@@ -1,0 +1,882 @@
+{
+  "source": [
+    {
+      "id": "HEG3D/sc_54_P_27_27_10",
+      "path": "data/HEG3D/sc_54_P_27_27_10.json",
+      "sha": "6b165ddd13167c208f53dbe4d7fae3d3abcc3e38",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "6b165ddd13167c208f53dbe4d7fae3d3abcc3e38",
+      "params": {
+        "N_up": 27,
+        "N_dn": 27,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "n": 54,
+      "lattice": "sc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/sc_54_P_27_27_100",
+      "path": "data/HEG3D/sc_54_P_27_27_100.json",
+      "sha": "bfcd4dd28e72a2fe29e33f0c2c7dd3d43d309464",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "bfcd4dd28e72a2fe29e33f0c2c7dd3d43d309464",
+      "params": {
+        "N_up": 27,
+        "N_dn": 27,
+        "rs": 100,
+        "twist": "Gamma"
+      },
+      "n": 54,
+      "lattice": "sc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/sc_54_P_27_27_15",
+      "path": "data/HEG3D/sc_54_P_27_27_15.json",
+      "sha": "d0443565cf817146532d801ca8e8131312f93fa3",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "d0443565cf817146532d801ca8e8131312f93fa3",
+      "params": {
+        "N_up": 27,
+        "N_dn": 27,
+        "rs": 15,
+        "twist": "Gamma"
+      },
+      "n": 54,
+      "lattice": "sc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/sc_54_P_27_27_20",
+      "path": "data/HEG3D/sc_54_P_27_27_20.json",
+      "sha": "2e9c903caa665f7f4bb619f631d2c4269fb56cb4",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "2e9c903caa665f7f4bb619f631d2c4269fb56cb4",
+      "params": {
+        "N_up": 27,
+        "N_dn": 27,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "n": 54,
+      "lattice": "sc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/sc_54_P_27_27_50",
+      "path": "data/HEG3D/sc_54_P_27_27_50.json",
+      "sha": "797495d4dcf365c0dd389dd0117c96f339b5d15e",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "797495d4dcf365c0dd389dd0117c96f339b5d15e",
+      "params": {
+        "N_up": 27,
+        "N_dn": 27,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "n": 54,
+      "lattice": "sc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_216_P_108_108_100",
+      "path": "data/HEG3D/bcc_216_P_108_108_100.json",
+      "sha": "fe2e376548eeced5a1879f922a96e0253b9cc135",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "fe2e376548eeced5a1879f922a96e0253b9cc135",
+      "params": {
+        "N_up": 108,
+        "N_dn": 108,
+        "rs": 100,
+        "twist": "Gamma"
+      },
+      "n": 216,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_216_P_108_108_125",
+      "path": "data/HEG3D/bcc_216_P_108_108_125.json",
+      "sha": "3143dea20ecc832aa6d16845d0c942ab4881fd03",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "3143dea20ecc832aa6d16845d0c942ab4881fd03",
+      "params": {
+        "N_up": 108,
+        "N_dn": 108,
+        "rs": 125,
+        "twist": "Gamma"
+      },
+      "n": 216,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_216_P_108_108_80",
+      "path": "data/HEG3D/bcc_216_P_108_108_80.json",
+      "sha": "816a244776a75886f62fc76f37dcf39c1b29985e",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "816a244776a75886f62fc76f37dcf39c1b29985e",
+      "params": {
+        "N_up": 108,
+        "N_dn": 108,
+        "rs": 80,
+        "twist": "Gamma"
+      },
+      "n": 216,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_216_P_108_108_90",
+      "path": "data/HEG3D/bcc_216_P_108_108_90.json",
+      "sha": "66bbb27578928b6efafc5f3209c1789c4080ceef",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "66bbb27578928b6efafc5f3209c1789c4080ceef",
+      "params": {
+        "N_up": 108,
+        "N_dn": 108,
+        "rs": 90,
+        "twist": "Gamma"
+      },
+      "n": 216,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_216_P_216_0_100",
+      "path": "data/HEG3D/bcc_216_P_216_0_100.json",
+      "sha": "7c1182175685db896a24bbbac8bf5211a746472f",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "7c1182175685db896a24bbbac8bf5211a746472f",
+      "params": {
+        "N_up": 216,
+        "N_dn": 0,
+        "rs": 100,
+        "twist": "Gamma"
+      },
+      "n": 216,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_216_P_216_0_125",
+      "path": "data/HEG3D/bcc_216_P_216_0_125.json",
+      "sha": "67d67cf41dc7f1b93b6f3e10266d049bea9a6e13",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "67d67cf41dc7f1b93b6f3e10266d049bea9a6e13",
+      "params": {
+        "N_up": 216,
+        "N_dn": 0,
+        "rs": 125,
+        "twist": "Gamma"
+      },
+      "n": 216,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_216_P_216_0_80",
+      "path": "data/HEG3D/bcc_216_P_216_0_80.json",
+      "sha": "23d0c44aa1f477090011a1acbbe044846d0aa144",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "23d0c44aa1f477090011a1acbbe044846d0aa144",
+      "params": {
+        "N_up": 216,
+        "N_dn": 0,
+        "rs": 80,
+        "twist": "Gamma"
+      },
+      "n": 216,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_216_P_216_0_90",
+      "path": "data/HEG3D/bcc_216_P_216_0_90.json",
+      "sha": "e044a06fefc8c31400dc4ff997b35d65a0612393",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "e044a06fefc8c31400dc4ff997b35d65a0612393",
+      "params": {
+        "N_up": 216,
+        "N_dn": 0,
+        "rs": 90,
+        "twist": "Gamma"
+      },
+      "n": 216,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_10",
+      "path": "data/HEG3D/bcc_27_P_27_0_10.json",
+      "sha": "457c21bf746286b50476399e64c1625df17103aa",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "457c21bf746286b50476399e64c1625df17103aa",
+      "params": {
+        "N_up": 27,
+        "N_dn": 0,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "n": 27,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_30",
+      "path": "data/HEG3D/bcc_27_P_27_0_30.json",
+      "sha": "8d0cbb0b11f7832e570f19aece0c70298dc364a6",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "8d0cbb0b11f7832e570f19aece0c70298dc364a6",
+      "params": {
+        "N_up": 27,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "n": 27,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_50",
+      "path": "data/HEG3D/bcc_27_P_27_0_50.json",
+      "sha": "caae769843d94f15e6e85e8df302a01d2a56acd3",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "caae769843d94f15e6e85e8df302a01d2a56acd3",
+      "params": {
+        "N_up": 27,
+        "N_dn": 0,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "n": 27,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_70",
+      "path": "data/HEG3D/bcc_27_P_27_0_70.json",
+      "sha": "dd00308b207bedf4269d9734fb3444d3ad6b46ff",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "dd00308b207bedf4269d9734fb3444d3ad6b46ff",
+      "params": {
+        "N_up": 27,
+        "N_dn": 0,
+        "rs": 70,
+        "twist": "Gamma"
+      },
+      "n": 27,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_90",
+      "path": "data/HEG3D/bcc_27_P_27_0_90.json",
+      "sha": "b9d6ee0953a61081a295520c81f186fbb6351c40",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "b9d6ee0953a61081a295520c81f186fbb6351c40",
+      "params": {
+        "N_up": 27,
+        "N_dn": 0,
+        "rs": 90,
+        "twist": "Gamma"
+      },
+      "n": 27,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_512_P_256_256_100",
+      "path": "data/HEG3D/bcc_512_P_256_256_100.json",
+      "sha": "6ab45e4bb31d030a2be0452f701d7ee3ae2814a1",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "6ab45e4bb31d030a2be0452f701d7ee3ae2814a1",
+      "params": {
+        "N_up": 256,
+        "N_dn": 256,
+        "rs": 100,
+        "twist": "Gamma"
+      },
+      "n": 512,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_512_P_256_256_125",
+      "path": "data/HEG3D/bcc_512_P_256_256_125.json",
+      "sha": "46491869fc1879b465c139357c3bdcbc39d81f77",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "46491869fc1879b465c139357c3bdcbc39d81f77",
+      "params": {
+        "N_up": 256,
+        "N_dn": 256,
+        "rs": 125,
+        "twist": "Gamma"
+      },
+      "n": 512,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_512_P_256_256_80",
+      "path": "data/HEG3D/bcc_512_P_256_256_80.json",
+      "sha": "c1c00d33be09a792bf7db51222f1ebdf790d3bde",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "c1c00d33be09a792bf7db51222f1ebdf790d3bde",
+      "params": {
+        "N_up": 256,
+        "N_dn": 256,
+        "rs": 80,
+        "twist": "Gamma"
+      },
+      "n": 512,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_512_P_256_256_90",
+      "path": "data/HEG3D/bcc_512_P_256_256_90.json",
+      "sha": "7c70359a3a3085cc6257dfba2146cca60d6816af",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "7c70359a3a3085cc6257dfba2146cca60d6816af",
+      "params": {
+        "N_up": 256,
+        "N_dn": 256,
+        "rs": 90,
+        "twist": "Gamma"
+      },
+      "n": 512,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_512_P_512_0_100",
+      "path": "data/HEG3D/bcc_512_P_512_0_100.json",
+      "sha": "91846b69ff543e128630598f63f3bddb45af1e58",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "91846b69ff543e128630598f63f3bddb45af1e58",
+      "params": {
+        "N_up": 512,
+        "N_dn": 0,
+        "rs": 100,
+        "twist": "Gamma"
+      },
+      "n": 512,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_512_P_512_0_125",
+      "path": "data/HEG3D/bcc_512_P_512_0_125.json",
+      "sha": "e7e8309f3e80fd1c2c29e2ba5874e15cd1e7dadc",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "e7e8309f3e80fd1c2c29e2ba5874e15cd1e7dadc",
+      "params": {
+        "N_up": 512,
+        "N_dn": 0,
+        "rs": 125,
+        "twist": "Gamma"
+      },
+      "n": 512,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_512_P_512_0_80",
+      "path": "data/HEG3D/bcc_512_P_512_0_80.json",
+      "sha": "5221e07188aeae102289a62999474f398d35c592",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "5221e07188aeae102289a62999474f398d35c592",
+      "params": {
+        "N_up": 512,
+        "N_dn": 0,
+        "rs": 80,
+        "twist": "Gamma"
+      },
+      "n": 512,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_512_P_512_0_90",
+      "path": "data/HEG3D/bcc_512_P_512_0_90.json",
+      "sha": "0fdd07b86d455d13ce4386d3149362a791f6f298",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "0fdd07b86d455d13ce4386d3149362a791f6f298",
+      "params": {
+        "N_up": 512,
+        "N_dn": 0,
+        "rs": 90,
+        "twist": "Gamma"
+      },
+      "n": 512,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_64_P_32_32_100",
+      "path": "data/HEG3D/bcc_64_P_32_32_100.json",
+      "sha": "2e7a9996d588a4776a5c6e102e68101d4892d4ee",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "2e7a9996d588a4776a5c6e102e68101d4892d4ee",
+      "params": {
+        "N_up": 32,
+        "N_dn": 32,
+        "rs": 100,
+        "twist": "Gamma"
+      },
+      "n": 64,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_64_P_32_32_125",
+      "path": "data/HEG3D/bcc_64_P_32_32_125.json",
+      "sha": "df9005bcfa4190f9905e96de996dfec082f84e60",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "df9005bcfa4190f9905e96de996dfec082f84e60",
+      "params": {
+        "N_up": 32,
+        "N_dn": 32,
+        "rs": 125,
+        "twist": "Gamma"
+      },
+      "n": 64,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_64_P_32_32_80",
+      "path": "data/HEG3D/bcc_64_P_32_32_80.json",
+      "sha": "5dc4906c02764106229853d5be1b2ea89fd1597c",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "5dc4906c02764106229853d5be1b2ea89fd1597c",
+      "params": {
+        "N_up": 32,
+        "N_dn": 32,
+        "rs": 80,
+        "twist": "Gamma"
+      },
+      "n": 64,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_64_P_32_32_90",
+      "path": "data/HEG3D/bcc_64_P_32_32_90.json",
+      "sha": "556712105e98eca9e5608a281f1103c2f00922a1",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "556712105e98eca9e5608a281f1103c2f00922a1",
+      "params": {
+        "N_up": 32,
+        "N_dn": 32,
+        "rs": 90,
+        "twist": "Gamma"
+      },
+      "n": 64,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_64_P_64_0_100",
+      "path": "data/HEG3D/bcc_64_P_64_0_100.json",
+      "sha": "8fdbd64fb23787aedc4e505979f08888d9b10797",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "8fdbd64fb23787aedc4e505979f08888d9b10797",
+      "params": {
+        "N_up": 64,
+        "N_dn": 0,
+        "rs": 100,
+        "twist": "Gamma"
+      },
+      "n": 64,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_64_P_64_0_125",
+      "path": "data/HEG3D/bcc_64_P_64_0_125.json",
+      "sha": "6a4ef2cbd6cfff8389aba4a5b0257012667b160e",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "6a4ef2cbd6cfff8389aba4a5b0257012667b160e",
+      "params": {
+        "N_up": 64,
+        "N_dn": 0,
+        "rs": 125,
+        "twist": "Gamma"
+      },
+      "n": 64,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_64_P_64_0_80",
+      "path": "data/HEG3D/bcc_64_P_64_0_80.json",
+      "sha": "7d17c7697575c590a1d972cfc8aa33e4e46ea913",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "7d17c7697575c590a1d972cfc8aa33e4e46ea913",
+      "params": {
+        "N_up": 64,
+        "N_dn": 0,
+        "rs": 80,
+        "twist": "Gamma"
+      },
+      "n": 64,
+      "lattice": "bcc",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG3D/bcc_64_P_64_0_90",
+      "path": "data/HEG3D/bcc_64_P_64_0_90.json",
+      "sha": "3edec346ad85fdb437c9fe272f518644da3331b5",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "live": "3edec346ad85fdb437c9fe272f518644da3331b5",
+      "params": {
+        "N_up": 64,
+        "N_dn": 0,
+        "rs": 90,
+        "twist": "Gamma"
+      },
+      "n": 64,
+      "lattice": "bcc",
+      "boundary": "P"
+    }
+  ],
+  "lower": {
+    "sha": "43c6f02d8e5beae00fb797030bb5951ee7798b3d",
+    "lines": [
+      "HEG3D/bcc_216_P_108_108_100,-836609/100000000,-22588443/12500000,-0.00836609,-1.80707544,216,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6200,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6200",
+      "HEG3D/bcc_216_P_108_108_125,-5263/781250,-568404/390625,-0.00673664,-1.45511424,216,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6201,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6201",
+      "HEG3D/bcc_216_P_108_108_80,-1038411/100000000,-28037097/12500000,-0.01038411,-2.24296776,216,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6202,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6202",
+      "HEG3D/bcc_216_P_108_108_90,-926527/100000000,-25016229/12500000,-0.00926527,-2.00129832,216,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6203,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6203",
+      "HEG3D/bcc_216_P_216_0_100,-836609/100000000,-22588443/12500000,-0.00836609,-1.80707544,216,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6204,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6204",
+      "HEG3D/bcc_216_P_216_0_125,-5263/781250,-568404/390625,-0.00673664,-1.45511424,216,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6205,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6205",
+      "HEG3D/bcc_216_P_216_0_80,-1038411/100000000,-28037097/12500000,-0.01038411,-2.24296776,216,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6206,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6206",
+      "HEG3D/bcc_216_P_216_0_90,-926527/100000000,-25016229/12500000,-0.00926527,-2.00129832,216,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6207,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6207",
+      "HEG3D/bcc_27_P_27_0_10,-63909/1000000,-1725543/1000000,-0.063909,-1.725543,27,HEG3D-NONCUBIC-OPT-CHARGE,ready; independently replayed exact positive mixture,Dec 24: optimized positive charge weights on BCC and FCC cells,1982,2,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L1982",
+      "HEG3D/bcc_27_P_27_0_30,-2098359/80000000,-56655693/80000000,-0.0262294875,-0.7081961625,27,HEG-ZPF-STRICT-CHORD29,\"ready, rigorous original chord with strict endpoints; independently verified\",HEG-ZPF-STRICT-CHORD29: dependent density-concavity restoration,6431,6,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6431",
+      "HEG3D/bcc_27_P_27_0_50,-16328871/1000000000,-440879517/1000000000,-0.016328871,-0.440879517,27,HEG-DENSITY-CONCAVITY-RECONCILE18,\"ready, exact finite chord independently audited; credited endpoints HEG3D-NONCUBIC-OPT-CHARGE + HEG3D-ZPF-STRICT-TRANSFER141\",Exact finite HEG scaled density-concavity reconciliation of active endpoint floors (2026-12-26 UTC),7367,5,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L7367",
+      "HEG3D/bcc_27_P_27_0_70,-592553/50000000,-15998931/50000000,-0.01185106,-0.31997862,27,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6210,4,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6210",
+      "HEG3D/bcc_27_P_27_0_90,-185811/20000000,-5016897/20000000,-0.00929055,-0.25084485,27,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6211,4,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6211",
+      "HEG3D/bcc_512_P_256_256_100,-836429/100000000,-1672858/390625,-0.00836429,-4.28251648,512,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6212,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6212",
+      "HEG3D/bcc_512_P_256_256_125,-673533/100000000,-1347066/390625,-0.00673533,-3.44848896,512,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6213,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6213",
+      "HEG3D/bcc_512_P_256_256_80,-259541/25000000,-2076328/390625,-0.01038164,-5.31539968,512,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6214,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6214",
+      "HEG3D/bcc_512_P_256_256_90,-926319/100000000,-1852638/390625,-0.00926319,-4.74275328,512,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6215,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6215",
+      "HEG3D/bcc_512_P_512_0_100,-836429/100000000,-1672858/390625,-0.00836429,-4.28251648,512,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6216,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6216",
+      "HEG3D/bcc_512_P_512_0_125,-673533/100000000,-1347066/390625,-0.00673533,-3.44848896,512,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6217,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6217",
+      "HEG3D/bcc_512_P_512_0_80,-259541/25000000,-2076328/390625,-0.01038164,-5.31539968,512,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6218,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6218",
+      "HEG3D/bcc_512_P_512_0_90,-926319/100000000,-1852638/390625,-0.00926319,-4.74275328,512,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6219,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6219",
+      "HEG3D/bcc_64_P_32_32_100,-837347/100000000,-837347/1562500,-0.00837347,-0.53590208,64,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6220,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6220",
+      "HEG3D/bcc_64_P_32_32_125,-674201/100000000,-674201/1562500,-0.00674201,-0.43148864,64,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6221,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6221",
+      "HEG3D/bcc_64_P_32_32_80,-41577/4000000,-41577/62500,-0.01039425,-0.665232,64,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6222,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6222",
+      "HEG3D/bcc_64_P_32_32_90,-185477/20000000,-185477/312500,-0.00927385,-0.5935264,64,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6223,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6223",
+      "HEG3D/bcc_64_P_64_0_100,-837347/100000000,-837347/1562500,-0.00837347,-0.53590208,64,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6224,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6224",
+      "HEG3D/bcc_64_P_64_0_125,-674201/100000000,-674201/1562500,-0.00674201,-0.43148864,64,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6225,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6225",
+      "HEG3D/bcc_64_P_64_0_80,-41577/4000000,-41577/62500,-0.01039425,-0.665232,64,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6226,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6226",
+      "HEG3D/bcc_64_P_64_0_90,-185477/20000000,-185477/312500,-0.00927385,-0.5935264,64,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6227,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6227",
+      "HEG3D/sc_54_P_27_27_10,-37891/544000,-1023057/272000,-0.06965257352941176,-3.761238970588235,54,HEG-ZPF-STRICT-CHORD29,\"ready, rigorous original chord with strict endpoints; independently verified\",HEG-ZPF-STRICT-CHORD29: dependent density-concavity restoration,6423,7,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6423",
+      "HEG3D/sc_54_P_27_27_100,-837541/100000000,-22613607/50000000,-0.00837541,-0.45227214,54,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6335,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6335",
+      "HEG3D/sc_54_P_27_27_15,-1016381/20400000,-9147429/3400000,-0.04982259803921569,-2.690420294117647,54,HEG-ZPF-STRICT-CHORD29,\"ready, rigorous original chord with strict endpoints; independently verified\",HEG-ZPF-STRICT-CHORD29: dependent density-concavity restoration,6417,7,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6417",
+      "HEG3D/sc_54_P_27_27_20,-525467/13600000,-14187609/6800000,-0.03863727941176471,-2.086413088235294,54,HEG-ZPF-STRICT-CHORD29,\"ready, rigorous original chord with strict endpoints; independently verified\",HEG-ZPF-STRICT-CHORD29: dependent density-concavity restoration,6418,10,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6418",
+      "HEG3D/sc_54_P_27_27_50,-327391/20000000,-8839557/10000000,-0.01636955,-0.8839557,54,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6337,3,7be8f59fc660556c28d65fc758e32f38aca5f0ec,https://github.com/jjoshua2/open-problems/blob/a2bcb5616ea01b55ae9482fd5ab0421517651c84/CERTIFIED_LOWER_BOUNDS.md#L6337"
+    ]
+  },
+  "finite": [
+    {
+      "id": "HEG3D/sc_54_P_27_27_10",
+      "U": "-38351228423/2500000000000",
+      "prior_U": "-153312857183/10000000000000",
+      "c": "4935764242837/10000000000000"
+    },
+    {
+      "id": "HEG3D/sc_54_P_27_27_100",
+      "U": "-29868784481/4000000000000",
+      "prior_U": "-149287562243/20000000000000",
+      "c": "29756806881/39200000000"
+    },
+    {
+      "id": "HEG3D/sc_54_P_27_27_15",
+      "U": "-61238402827/2500000000000",
+      "prior_U": "-367302397133/15000000000000",
+      "c": "1480729272851/3000000000000"
+    },
+    {
+      "id": "HEG3D/sc_54_P_27_27_20",
+      "U": "-237536238921/10000000000000",
+      "prior_U": "-237456825709/10000000000000",
+      "c": "10564869556693/20000000000000"
+    },
+    {
+      "id": "HEG3D/sc_54_P_27_27_50",
+      "U": "-673518143169/50000000000000",
+      "prior_U": "-336628774897/25000000000000",
+      "c": "682705783169/980000000000"
+    },
+    {
+      "id": "HEG3D/bcc_216_P_108_108_100",
+      "U": "-745817880241/100000000000000",
+      "prior_U": "-37275617223/5000000000000",
+      "c": "37855835886601/50000000000000"
+    },
+    {
+      "id": "HEG3D/bcc_216_P_108_108_125",
+      "U": "-762519602443/125000000000000",
+      "prior_U": "-381113063761/62500000000000",
+      "c": "96444834054477/125000000000000"
+    },
+    {
+      "id": "HEG3D/bcc_216_P_108_108_80",
+      "U": "-18158233261/2000000000000",
+      "prior_U": "-363010241847/40000000000000",
+      "c": "29618115092151/40000000000000"
+    },
+    {
+      "id": "HEG3D/bcc_216_P_108_108_90",
+      "U": "-737006168453/90000000000000",
+      "prior_U": "-736697897363/90000000000000",
+      "c": "4216277431867/5625000000000"
+    },
+    {
+      "id": "HEG3D/bcc_216_P_216_0_100",
+      "U": "-745817880241/100000000000000",
+      "prior_U": "-37275617223/5000000000000",
+      "c": "15267138507319/20000000000000"
+    },
+    {
+      "id": "HEG3D/bcc_216_P_216_0_125",
+      "U": "-762519602443/125000000000000",
+      "prior_U": "-381113063761/62500000000000",
+      "c": "9706885481787/12500000000000"
+    },
+    {
+      "id": "HEG3D/bcc_216_P_216_0_80",
+      "U": "-18158233261/2000000000000",
+      "prior_U": "-363010241847/40000000000000",
+      "c": "11972050189539/16000000000000"
+    },
+    {
+      "id": "HEG3D/bcc_216_P_216_0_90",
+      "U": "-737006168453/90000000000000",
+      "prior_U": "-736697897363/90000000000000",
+      "c": "13616891934653/18000000000000"
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_10",
+      "U": "-10587328051/250000000000",
+      "prior_U": "-10587328051/250000000000",
+      "c": "9571024477/15625000000"
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_30",
+      "U": "-146526453479/7500000000000",
+      "prior_U": "-19508669569/1000000000000",
+      "c": "3245616476737/5000000000000"
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_50",
+      "U": "-675702510007/50000000000000",
+      "prior_U": "-13492536239/1000000000000",
+      "c": "8918912485823/12500000000000"
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_70",
+      "U": "-8951840097/875000000000",
+      "prior_U": "-714980123763/70000000000000",
+      "c": "26010414493071/35000000000000"
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_90",
+      "U": "-41108431547/5000000000000",
+      "prior_U": "-184691826151/22500000000000",
+      "c": "3804787974949/5000000000000"
+    },
+    {
+      "id": "HEG3D/bcc_512_P_256_256_100",
+      "U": "-93222442317/12500000000000",
+      "prior_U": "-372663403479/50000000000000",
+      "c": "7568959901507/10000000000000"
+    },
+    {
+      "id": "HEG3D/bcc_512_P_256_256_125",
+      "U": "-76248981349/12500000000000",
+      "prior_U": "-762055852483/125000000000000",
+      "c": "2410571796193/3125000000000"
+    },
+    {
+      "id": "HEG3D/bcc_512_P_256_256_80",
+      "U": "-363139564139/40000000000000",
+      "prior_U": "-145164055149/16000000000000",
+      "c": "5921397542371/8000000000000"
+    },
+    {
+      "id": "HEG3D/bcc_512_P_256_256_90",
+      "U": "-736962663263/90000000000000",
+      "prior_U": "-368252656787/45000000000000",
+      "c": "3371914242757/4500000000000"
+    },
+    {
+      "id": "HEG3D/bcc_512_P_512_0_100",
+      "U": "-93222442317/12500000000000",
+      "prior_U": "-372663403479/50000000000000",
+      "c": "76337133782011/100000000000000"
+    },
+    {
+      "id": "HEG3D/bcc_512_P_512_0_125",
+      "U": "-76248981349/12500000000000",
+      "prior_U": "-762055852483/125000000000000",
+      "c": "97070406614661/125000000000000"
+    },
+    {
+      "id": "HEG3D/bcc_512_P_512_0_80",
+      "U": "-363139564139/40000000000000",
+      "prior_U": "-145164055149/16000000000000",
+      "c": "59861510190651/80000000000000"
+    },
+    {
+      "id": "HEG3D/bcc_512_P_512_0_90",
+      "U": "-736962663263/90000000000000",
+      "prior_U": "-368252656787/45000000000000",
+      "c": "68085819622081/90000000000000"
+    },
+    {
+      "id": "HEG3D/bcc_64_P_32_32_100",
+      "U": "-747169889907/100000000000000",
+      "prior_U": "-746277666179/100000000000000",
+      "c": "18973660890019/25000000000000"
+    },
+    {
+      "id": "HEG3D/bcc_64_P_32_32_125",
+      "U": "-47736631479/7812500000000",
+      "prior_U": "-76292868449/12500000000000",
+      "c": "6040682345461/7812500000000"
+    },
+    {
+      "id": "HEG3D/bcc_64_P_32_32_80",
+      "U": "-181936861743/20000000000000",
+      "prior_U": "-181711478233/20000000000000",
+      "c": "1856170322723/2500000000000"
+    },
+    {
+      "id": "HEG3D/bcc_64_P_32_32_90",
+      "U": "-92299011349/11250000000000",
+      "prior_U": "-737492042231/90000000000000",
+      "c": "4227058921291/5625000000000"
+    },
+    {
+      "id": "HEG3D/bcc_64_P_64_0_100",
+      "U": "-747169889907/100000000000000",
+      "prior_U": "-746277666179/100000000000000",
+      "c": "15296694168953/20000000000000"
+    },
+    {
+      "id": "HEG3D/bcc_64_P_64_0_125",
+      "U": "-47736631479/7812500000000",
+      "prior_U": "-76292868449/12500000000000",
+      "c": "19447948962413/25000000000000"
+    },
+    {
+      "id": "HEG3D/bcc_64_P_64_0_80",
+      "U": "-181936861743/20000000000000",
+      "prior_U": "-181711478233/20000000000000",
+      "c": "2399451104473/3200000000000"
+    },
+    {
+      "id": "HEG3D/bcc_64_P_64_0_90",
+      "U": "-92299011349/11250000000000",
+      "prior_U": "-737492042231/90000000000000",
+      "c": "13644354005069/18000000000000"
+    }
+  ],
+  "tdl": [
+    {
+      "rs": "10",
+      "U_scaled": "-30335658857/200000000000",
+      "c": "305475353078566987/625000000000000000",
+      "cluster": 16,
+      "prior_U_scaled": "-37852314821/250000000000"
+    },
+    {
+      "rs": "15",
+      "U_scaled": "-182834529281/500000000000",
+      "c": "305475353078566987/625000000000000000",
+      "cluster": 4,
+      "prior_U_scaled": "-4568168811/12500000000"
+    },
+    {
+      "rs": "20",
+      "U_scaled": "-236691560663/500000000000",
+      "c": "6607883119653566987/12500000000000000000",
+      "cluster": 4,
+      "prior_U_scaled": "-473116734163/1000000000000"
+    },
+    {
+      "rs": "30",
+      "U_scaled": "-58233368343/100000000000",
+      "c": "179711605029/290000000000",
+      "cluster": 4,
+      "prior_U_scaled": "-581989897659/1000000000000"
+    },
+    {
+      "rs": "40",
+      "U_scaled": "-159487143797/250000000000",
+      "c": "162619331297/243750000000",
+      "cluster": 4,
+      "prior_U_scaled": "-159388321807/250000000000"
+    },
+    {
+      "rs": "50",
+      "U_scaled": "-672393065827/1000000000000",
+      "c": "682416065827/980000000000",
+      "cluster": 16,
+      "prior_U_scaled": "-671719129639/1000000000000"
+    },
+    {
+      "rs": "75",
+      "U_scaled": "-719865655479/1000000000000",
+      "c": "2179642966437/2960000000000",
+      "cluster": 4,
+      "prior_U_scaled": "-719406442749/1000000000000"
+    },
+    {
+      "rs": "100",
+      "U_scaled": "-745858572299/1000000000000",
+      "c": "750870072299/990000000000",
+      "cluster": 11,
+      "prior_U_scaled": "-372595727523/500000000000"
+    },
+    {
+      "rs": "150",
+      "U_scaled": "-193593477839/250000000000",
+      "c": "583286183517/745000000000",
+      "cluster": 4,
+      "prior_U_scaled": "-30958472207/40000000000"
+    },
+    {
+      "rs": "200",
+      "U_scaled": "-15821349789/20000000000",
+      "c": "15871464789/19900000000",
+      "cluster": 11,
+      "prior_U_scaled": "-49408519517/62500000000"
+    }
+  ],
+  "sc54_rs1_U": "548668933531/1000000000000",
+  "sc54_rs1_ref": "research/certified-heg3d-sc54-symmetry-repair",
+  "bcc27_rs10_U": "-21534782423/500000000000",
+  "bcc27_rs10_ref": "research/certified-heg3d-bcc27-momentum-star",
+  "tdl_rs1_U": "61587/100000",
+  "tdl_rs1_ref": "research/lts-heg-rs1-analytic-upper/MANIFEST.md",
+  "cluster_receipt": "bc60597e35a827c299c6431dd8e26c6a6e8d3740",
+  "cluster_output": "4a498f95c383021c9ab4e531f50aa91883f46b64",
+  "priorRefs": {
+    "research/certified-heg3d-compact-spline-mean-nearest/AUTHOR_PROOF.md": "58a4107de1094ff38369fe5bbc7df8e30d57f943",
+    "research/certified-heg3d-compact-spline-mean-nearest/INDEPENDENT_AUDIT.md": "74103f2a683043e5b49ef10f7b268f23d8346f27",
+    "research/certified-heg-bcc-linear-correlated-clusters/README.md": "bc60597e35a827c299c6431dd8e26c6a6e8d3740",
+    "research/lts-heg-rs1-analytic-upper/MANIFEST.md": "df6bf785aaa756efe6cfe9591803502a4ac05f20",
+    "research/certified-heg3d-sc54-symmetry-repair/README.md": "2e875ded5695af67f867334c0e94e8fcc1471509",
+    "research/certified-heg3d-bcc27-momentum-star/INDEPENDENT_AUDIT.md": "02074b3766e31452449ce1c3f640d4314bcfc7c0",
+    "research/certified-heg-bcc-linear-correlated-clusters/AUDIT.md": "1dd27d1c13a58f5c76169226a77a9e350beec0af"
+  }
+}
