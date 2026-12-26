@@ -1993,3 +1993,33 @@ Strict named gains vs authenticated prior EOM only (exact rational floors; Y=rel
 | Holstein/square_inf_e1_w1_g0.7 | 4 | R_Y | 0 | 2519030544088955322678370548595421278851487158483593184823618345967816202402774646788403888462019165863/1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 | 0.000000000000 |
 | Holstein/square_inf_e1_w1_g0.7 | 8 | k | 0 | 4740681193558847856149910750032138474513208664222393910663039675451663434144703984141468984761982646882064633703/1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 | 0.000000004740 |
 | Holstein/square_inf_e1_w1_g0.7 | 8 | R_Y | 0 | 516143086684404286652589553411395625525590809664783709816717396018850999548981756136679047/50000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 | 0.000000000000 |
+
+## Actual finite strong Hubbard–Holstein extreme checkerboard charge-mask probability caps
+
+[Exact proof](research/certified-HH-finite-extreme-checker-charge-event/README.md), [independent full audit](research/certified-HH-finite-extreme-checker-charge-event/independent/INDEPENDENT_AUDIT.md), [15 ground exact rows](research/certified-HH-finite-extreme-checker-charge-event/ground-rows.json), [135 thermal exact rows](research/certified-HH-finite-extreme-checker-charge-event/thermal-rows.json). Actual AP32/O32/AP504, balanced fixed species at half filling, t=1,U=1,ω=5,g=4, real signed AP/O hopping, unshifted nX/no zero-point and **full oscillator**. Six official pin/live bytes match, exact same-geometry active L−6.21/−6.203125/−6.21 and U−6.091303150188/−6.091303150188/−6.093634181260 individually matched on live ledgers; nominal not proof. Event r=electron count on odd sublattice B, m=1−2r/N, P_k literal projector r≤k or r≥N−k (both reference patterns); p=Pr(|m|≥1−2k/N) inclusive. Not a class of product states or generic order parameter. Arbitrary ground density supported on actual ground space, no state PH/symmetry assumed.
+
+Within projected shell, occupancy type (r,a holes on A,b doubles on B), D=N/2−r+a+b. Full square completion gives type energy floor−5.9N+5.4(r−a−b); every NN CAR hop changes r exactly ±1. Absolute row/column norms via category edge census min(2x,2y,xy,E), both directions independent, ceil √FR and exact block positivity with type vector norms. No Marshall/stoquastic assumption. Shell-boundary only r=k→k+1 and symmetric branch; targets disjoint, max not sum. Perfect mask P0 exact QHP Gram2E I via signed one-hop orthogonal destinations, no oscillator truncation. Independent literal site-major N4/6/8 AP/O all89616 directed hops and47548 type-row checks, 24 strict matrix blocks and micro-unit nonwins. Eigenvector projection with shell lower L_P: p≤B/[B+(L_P−E)²] if E<L_P; upper actual E0≤NU. Both branches and all phonons, finite ground scope.
+
+Thermal finite canonical Gibbs uses spectral cutoff, not treating a mean-energy state as ground. Exact full oscillator comparison at β'=1 via convex blend global L and number floor with finite kinetic bound, minmax (not exponent operator monotonicity), trace binomial²×geometric. Denominator pure trial e^(−βNU). High-energy Gibbs weight bounded by exp N[(U−e_c)/T+e_c−Lg+s_x]; low eigenvectors satisfy cap with e_c. Sum p≤p_low+(1−p_low)tail; no P-H commutation assumed. Select exact x1/2/3 and three cuts; negative log upper by reciprocal positive Taylor. Fixed witness at colder positive T remains sufficient, not physical temperature monotonicity. All8/15 strict ground,7 nonwins,30/135 strict thermal,105 nonwins in [exact full rows](research/certified-HH-finite-extreme-checker-charge-event/thermal-rows.json). AP/O32 strict P0 through tested .06, .08 nonwin; AP504 ground P0<.096 and P1<.463, T=.01 P0≤.158358084989, P1≤.604518497677, P2≤.955580131261. AP504 P2 threshold |m|≥.99206349 (extreme, still weak cap). No moderate checkerboard order exclusion, TDL, phase, Tc, SC or energy change. Authorf8c623718dee25eb8b79fccdf7a3f4140fb69d3e peer fb8aacc614e137f3c341c9f900a54336a598f30a.
+
+| k | AP32 ground cap | O32 ground cap | AP504 ground cap |
+|---:|---:|---:|---:|
+| 0 | 0.630695843988 | 0.623270795756 | 0.095707174968 |
+| 1 | 0.999427703187 | 0.999010402829 | 0.462312643114 |
+| 2 | 1 (nonwin) | 1 (nonwin) | 0.843213793199 |
+| 3 | 1 (nonwin) | 1 (nonwin) | 0.995860750910 |
+| 4 | 1 (nonwin) | 1 (nonwin) | 1 (nonwin) |
+
+All30 strict named thermal caps (directed display; exact fractions archived). Blank means nonqualification on named grid, not absence/reversal of physical effect.
+
+| T/t | AP32 k0 | O32 k0 | O32 k1 | AP504 k0 | AP504 k1 | AP504 k2 |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.005 | 0.752234859134 | 0.746270350153 | 0.999938208145 | 0.158358084984 | 0.604518497630 | 0.905312787287 |
+| 0.01 | 0.752234959678 | 0.746270451049 |  | 0.158358084989 | 0.604518497677 | 0.955580131261 |
+| 0.02 | 0.752652017682 | 0.746636094947 |  | 0.158358108672 | 0.774737604106 | 0.988512322103 |
+| 0.03 | 0.872307423674 | 0.868728932326 |  | 0.297430112616 | 0.774737725723 |  |
+| 0.04 | 0.872693815749 | 0.869060961517 |  | 0.297430149054 | 0.932235868848 |  |
+| 0.05 | 0.964698136570 | 0.963600597798 |  | 0.628719825508 |  |  |
+| 0.06 | 0.964908977793 | 0.963776592524 |  | 0.628719865114 |  |  |
+| 0.08 |  |  |  |  |  |  |
+| 0.1 |  |  |  |  |  |  |

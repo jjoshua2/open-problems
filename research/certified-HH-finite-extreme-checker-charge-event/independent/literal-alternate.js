@@ -1,0 +1,9 @@
+function control(N,open){
+const pc=x=>{let n=0;while(x){x&=x-1;n++}return n},masks=[];for(let s=0;s<(1<<(2*N));s++){let a=0,b=0;for(let i=0;i<N;i++){a+=(s>>(2*i))&1;b+=(s>>(2*i+1))&1}if(a===N/2&&b===N/2)masks.push(s)}const set=new Set(masks),edges=[];for(let i=0;i<N-(open?1:0);i++)edges.push([i,(i+1)%N,i===N-1?1:-1]);
+function type(s){let r=0,a=0,b=0,A=[0,0,0],B=[0,0,0];for(let i=0;i<N;i++){let n=pc((s>>(2*i))&3);if(i%2){r+=n;if(n===2)b++;B[n]++}else{if(n===0)a++;A[n]++}}return {r,a,b,A,B}}
+const key=t=>[t.r,t.a,t.b].join(","),hops=new Map;
+for(let s of masks){const M=new Map;for(let [i,j,w] of edges)for(let spin=0;spin<2;spin++)for(let[a,b]of[[2*i+spin,2*j+spin],[2*j+spin,2*i+spin]])if(!(s&(1<<a))&&s&(1<<b)){let v=s^(1<<a)^(1<<b),k=0;for(let t=Math.min(a,b)+1;t<Math.max(a,b);t++)k+=(s>>t)&1;if(!set.has(v)||M.has(v))throw Error("hop");M.set(v,w*(k%2?-1:1))}hops.set(s,M)}
+let transitions=0,typeRowChecks=0;const E=edges.length,ec=(a,b)=>Math.min(a*b,2*a,2*b,E);
+for(let s of masks){let t=type(s),c=new Map;for(let[v,z]of hops.get(s)){if(hops.get(v).get(s)!==z)throw Error("hermiticity");let u=type(v),dr=u.r-t.r;if(Math.abs(dr)!==1)throw Error("shell");const i=dr*(u.a-t.a),j=dr*(u.b-t.b);if(i<0||i>1||j<0||j>1)throw Error("type");const k=key(u);if(!c.has(k))c.set(k,{u,n:0});c.get(k).n++;transitions++}for(let {u,n} of c.values()){const dr=u.r-t.r,i=dr*(u.a-t.a),j=dr*(u.b-t.b);const x=dr===1?2-i:i?0:1,y=dr===1?j:j?2:1;let cap=ec(t.A[x],t.B[y])*(dr===1?Math.min(x,2-y):Math.min(y,2-x));if(n>cap)throw Error("row");typeRowChecks++}}
+let P=masks.filter(s=>[0,N].includes(type(s).r));if(P.length!==2)throw Error("ref");let G=P.map(s=>P.map(t=>Array.from(hops.get(s)).reduce((z,[v,a])=>z+a*(hops.get(t).get(v)||0),0)));if(G[0][0]!==2*E||G[1][1]!==2*E||G[0][1]||G[1][0])throw Error("norm");
+return {N,open,dim:masks.length,transitions,typeRowChecks,G}}
