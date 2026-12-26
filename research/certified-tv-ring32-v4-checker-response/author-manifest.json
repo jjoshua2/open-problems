@@ -1,0 +1,27 @@
+{
+  "status": "author exact ring32 response variational upper and class physical proof, independent pending",
+  "files": {
+    "README.md": "e60700d4f5d04b83c3b760a0324e0a7e16d0023b",
+    "build.js": "dd98f972b2217c80094381e9c70a93c90107e344",
+    "proposal.js": "c7a8fc62e2e8961ab64c508d1c5d73b88e3625ff",
+    "compress.js": "b2d446826ad4359e14e309694b51a61ba6f5d64e",
+    "verify.js": "78d7322ed849bbb7faf43e61bdeb75c0945e0f50",
+    "physical.js": "1f6674a793cf94b81baf204b828b51d9d9c4f07c",
+    "witness-orbits.json": "9d69995ca730b3c98d0105c272ff3cd2e528a726",
+    "exact-result.json": "90e1412ab70e9da47548a238963d9ad2c8efef1a",
+    "physical-rows.json": "54d33a481025cc41581a441231c79a2e2d7ef987",
+    "depth3-control.json": "754d4d7fa0eed5372cbe1d4eac1f38ee431c236e",
+    "source-readback.json": "ce6e5f18da33e1d5151e1473369304c5b1b725e1",
+    "prior-comparison.json": "9a41fd5845e90acdd941ed8b9fcf0a531797edf0"
+  },
+  "upperTotal": "-2036728281778885979790440/285606288659805157887329",
+  "upperSite": "-254591035222360747473805/1142425154639220631549316",
+  "counts": {
+    "states": 28825,
+    "orbits": 952,
+    "directedEdges": 216832,
+    "physicalRows": 17,
+    "strict": 16
+  },
+  "supersedes": "6bbfe47b6248ceaaa29fdf868d8265a405af19df"
+}

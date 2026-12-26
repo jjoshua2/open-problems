@@ -1,0 +1,991 @@
+{
+  "oldL": [
+    "tV/chain_32_P_16_2,-6172/15625,-197504/15625,-0.395008,-12.640256,32,TV-SMOOTH-CHAIN14-16-CAR,ready; strict independently verified finite ED calibration lower,Exact finite periodic spinless tV enlarged smooth weighted CAR lower,7327,3,8842ea6f3369990476fbe3baf1e37b70bb3e8155,https://github.com/jjoshua2/open-problems/blob/5a8240b45e8c71bd5579b47d592e7364b32b4f68/CERTIFIED_LOWER_BOUNDS.md#L7327",
+    "tV/chain_32_P_16_4,-59767/250000,-119534/15625,-0.239068,-7.650176,32,TV-SMOOTH-CHAIN14-16-CAR,ready; strict independently verified finite ED calibration lower,Exact finite periodic spinless tV enlarged smooth weighted CAR lower,7328,3,8842ea6f3369990476fbe3baf1e37b70bb3e8155,https://github.com/jjoshua2/open-problems/blob/5a8240b45e8c71bd5579b47d592e7364b32b4f68/CERTIFIED_LOWER_BOUNDS.md#L7328"
+  ],
+  "oldU": [
+    {
+      "V": 4,
+      "tile_upper": "-203719291371/1000000000000",
+      "free_Slater_upper": "-41162480943/1000000000000",
+      "selected_upper": "-203719291371/1000000000000",
+      "K_tile": "-379279156957/999999158276",
+      "I_tile": "351119778576428888221755/7999986532421667994337408",
+      "norm": 999999158276
+    }
+  ],
+  "oldmatch": [
+    {
+      "V": 4,
+      "T": "0",
+      "old": {
+        "Cmin": "0",
+        "Cmax": "86170771571/800000000000",
+        "neg": "203719291371/2000000000000",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "113829228429/200000000000",
+        "positive_bonds": 7,
+        "lw": "fixed",
+        "hw": "dimension/0"
+      },
+      "new": {
+        "Cmin": "0",
+        "Cmax": "194429708629/2000000000000",
+        "neg": "203719291371/2000000000000",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "305570291371/500000000000",
+        "positive_bonds": 7,
+        "lw": "fixed",
+        "hw": "dimension/2"
+      },
+      "gains": {
+        "Cmin": false,
+        "Cmax": true,
+        "neg": false,
+        "M2": false
+      }
+    },
+    {
+      "V": 4,
+      "T": "1/20",
+      "old": {
+        "Cmin": "0",
+        "Cmax": "29895506978030625649856849/264835646185553000000000000",
+        "neg": "295440619451615/3182148515894864",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "36313404568357624350143151/66208911546388250000000000",
+        "positive_bonds": 6,
+        "lw": "fixed",
+        "hw": "3,1/3/0"
+      },
+      "new": {
+        "Cmin": "0",
+        "Cmax": "87086699503676159031/808109302162163000000",
+        "neg": "295440619451615/3182148515894864",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "114940626036864590969/202027325540540750000",
+        "positive_bonds": 6,
+        "lw": "fixed",
+        "hw": "3,1/4/2"
+      },
+      "gains": {
+        "Cmin": false,
+        "Cmax": true,
+        "neg": false,
+        "M2": false
+      }
+    },
+    {
+      "V": 4,
+      "T": "1/10",
+      "old": {
+        "Cmin": "0",
+        "Cmax": "46601135148591876949570547/394506938556659000000000000",
+        "neg": "132465186354815/1582148515894864",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "52025599490572873050429453/98626734639164750000000000",
+        "positive_bonds": 6,
+        "lw": "fixed",
+        "hw": "3,1/3/0"
+      },
+      "new": {
+        "Cmin": "0",
+        "Cmax": "69609529950114450207/599999999999999000000",
+        "neg": "132465186354815/1582148515894864",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "80390470049885299793/149999999999999750000",
+        "positive_bonds": 6,
+        "lw": "fixed",
+        "hw": "3,1/3/1"
+      },
+      "gains": {
+        "Cmin": false,
+        "Cmax": true,
+        "neg": false,
+        "M2": false
+      }
+    },
+    {
+      "V": 4,
+      "T": "1/5",
+      "old": {
+        "Cmin": "0",
+        "Cmax": "12743113695724188305341813/98986337229729500000000000",
+        "neg": "206539507520047/3162309428589984",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "12003470611708186694658187/24746584307432375000000000",
+        "positive_bonds": 5,
+        "lw": "fixed",
+        "hw": "4,2/3/0"
+      },
+      "new": {
+        "Cmin": "0",
+        "Cmax": "12743113695724188305341813/98986337229729500000000000",
+        "neg": "206539507520047/3162309428589984",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "12003470611708186694658187/24746584307432375000000000",
+        "positive_bonds": 5,
+        "lw": "fixed",
+        "hw": "4,2/3/0"
+      },
+      "gains": {
+        "Cmin": false,
+        "Cmax": false,
+        "neg": false,
+        "M2": false
+      }
+    },
+    {
+      "V": 4,
+      "T": "3/10",
+      "old": {
+        "Cmin": "0",
+        "Cmax": "27572701163552518041025439/197842384456611500000000000",
+        "neg": "293667656366541/6286928285769952",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "21887894950600356958974561/49460596114152875000000000",
+        "positive_bonds": 3,
+        "lw": "fixed",
+        "hw": "4,3/4/0"
+      },
+      "new": {
+        "Cmin": "0",
+        "Cmax": "27572701163552518041025439/197842384456611500000000000",
+        "neg": "293667656366541/6286928285769952",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "21887894950600356958974561/49460596114152875000000000",
+        "positive_bonds": 3,
+        "lw": "fixed",
+        "hw": "4,3/4/0"
+      },
+      "gains": {
+        "Cmin": false,
+        "Cmax": false,
+        "neg": false,
+        "M2": false
+      }
+    },
+    {
+      "V": 4,
+      "T": "2/5",
+      "old": {
+        "Cmin": "0",
+        "Cmax": "15296067313877838449044967/102027325540540500000000000",
+        "neg": "43564074423247/1562309428589984",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "10210764071257286550955033/25506831385135125000000000",
+        "positive_bonds": 2,
+        "lw": "fixed",
+        "hw": "5,3/2/0"
+      },
+      "new": {
+        "Cmin": "0",
+        "Cmax": "15296067313877838449044967/102027325540540500000000000",
+        "neg": "43564074423247/1562309428589984",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "10210764071257286550955033/25506831385135125000000000",
+        "positive_bonds": 2,
+        "lw": "fixed",
+        "hw": "5,3/2/0"
+      },
+      "gains": {
+        "Cmin": false,
+        "Cmax": false,
+        "neg": false,
+        "M2": false
+      }
+    },
+    {
+      "V": 4,
+      "T": "1/2",
+      "old": {
+        "Cmin": "0",
+        "Cmax": "13367853425062307199044967/83465735902799500000000000",
+        "neg": "11991528137393/1280000000000000",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "7498580550637567800955033/20866433975699875000000000",
+        "positive_bonds": 1,
+        "lw": "fixed",
+        "hw": "5,2/0"
+      },
+      "new": {
+        "Cmin": "0",
+        "Cmax": "13367853425062307199044967/83465735902799500000000000",
+        "neg": "11991528137393/1280000000000000",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "7498580550637567800955033/20866433975699875000000000",
+        "positive_bonds": 1,
+        "lw": "fixed",
+        "hw": "5,2/0"
+      },
+      "gains": {
+        "Cmin": false,
+        "Cmax": false,
+        "neg": false,
+        "M2": false
+      }
+    },
+    {
+      "V": 4,
+      "T": "3/5",
+      "old": {
+        "Cmin": "0",
+        "Cmax": "35795021696636921597134901/210397207708398500000000000",
+        "neg": "0",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "16804280230462703402865099/52599301927099625000000000",
+        "positive_bonds": 0,
+        "lw": "fixed",
+        "hw": "5,2/0"
+      },
+      "new": {
+        "Cmin": "0",
+        "Cmax": "35795021696636921597134901/210397207708398500000000000",
+        "neg": "0",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "16804280230462703402865099/52599301927099625000000000",
+        "positive_bonds": 0,
+        "lw": "fixed",
+        "hw": "5,2/0"
+      },
+      "gains": {
+        "Cmin": false,
+        "Cmax": false,
+        "neg": false,
+        "M2": false
+      }
+    },
+    {
+      "V": 4,
+      "T": "3/4",
+      "old": {
+        "Cmin": "0",
+        "Cmax": "31486483118086921597134901/170397207708398500000000000",
+        "neg": "0",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "11112818809012703402865099/42599301927099625000000000",
+        "positive_bonds": 0,
+        "lw": "fixed",
+        "hw": "5,2/0"
+      },
+      "new": {
+        "Cmin": "0",
+        "Cmax": "31486483118086921597134901/170397207708398500000000000",
+        "neg": "0",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "11112818809012703402865099/42599301927099625000000000",
+        "positive_bonds": 0,
+        "lw": "fixed",
+        "hw": "5,2/0"
+      },
+      "gains": {
+        "Cmin": false,
+        "Cmax": false,
+        "neg": false,
+        "M2": false
+      }
+    },
+    {
+      "V": 4,
+      "T": "1",
+      "old": {
+        "Cmin": "0",
+        "Cmax": "9059314846512307199044967/43465735902799500000000000",
+        "neg": "0",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "1807119129187567800955033/10866433975699875000000000",
+        "positive_bonds": 0,
+        "lw": "fixed",
+        "hw": "5,2/0"
+      },
+      "new": {
+        "Cmin": "0",
+        "Cmax": "9059314846512307199044967/43465735902799500000000000",
+        "neg": "0",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "1807119129187567800955033/10866433975699875000000000",
+        "positive_bonds": 0,
+        "lw": "fixed",
+        "hw": "5,2/0"
+      },
+      "gains": {
+        "Cmin": false,
+        "Cmax": false,
+        "neg": false,
+        "M2": false
+      }
+    },
+    {
+      "V": 4,
+      "T": "5/4",
+      "old": {
+        "Cmin": "0",
+        "Cmax": "4127679981309891430341813/17732867951399750000000000",
+        "neg": "0",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "305537006540046069658187/4433216987849937500000000",
+        "positive_bonds": 0,
+        "lw": "fixed",
+        "hw": "4,2/0"
+      },
+      "new": {
+        "Cmin": "0",
+        "Cmax": "4127679981309891430341813/17732867951399750000000000",
+        "neg": "0",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "305537006540046069658187/4433216987849937500000000",
+        "positive_bonds": 0,
+        "lw": "fixed",
+        "hw": "4,2/0"
+      },
+      "gains": {
+        "Cmin": false,
+        "Cmax": false,
+        "neg": false,
+        "M2": false
+      }
+    },
+    {
+      "V": 4,
+      "T": "3/2",
+      "old": {
+        "Cmin": "0",
+        "Cmax": "23633134722011662098711641/90397207708398500000000000",
+        "neg": "0",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "-1033832794912037098711641/22599301927099625000000000",
+        "positive_bonds": 0,
+        "lw": "fixed",
+        "hw": "3,2/0"
+      },
+      "new": {
+        "Cmin": "0",
+        "Cmax": "23633134722011662098711641/90397207708398500000000000",
+        "neg": "0",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "-1033832794912037098711641/22599301927099625000000000",
+        "positive_bonds": 0,
+        "lw": "fixed",
+        "hw": "3,2/0"
+      },
+      "gains": {
+        "Cmin": false,
+        "Cmax": false,
+        "neg": false,
+        "M2": false
+      }
+    },
+    {
+      "V": 4,
+      "T": "2",
+      "old": {
+        "Cmin": "0",
+        "Cmax": "7361713110969967430277767/23465735902799500000000000",
+        "neg": "0",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "-1495279135270092430277767/5866433975699875000000000",
+        "positive_bonds": 0,
+        "lw": "fixed",
+        "hw": "5/2,2/0"
+      },
+      "new": {
+        "Cmin": "0",
+        "Cmax": "7361713110969967430277767/23465735902799500000000000",
+        "neg": "0",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "-1495279135270092430277767/5866433975699875000000000",
+        "positive_bonds": 0,
+        "lw": "fixed",
+        "hw": "5/2,2/0"
+      },
+      "gains": {
+        "Cmin": false,
+        "Cmax": false,
+        "neg": false,
+        "M2": false
+      }
+    },
+    {
+      "V": 4,
+      "T": "5",
+      "old": {
+        "Cmin": "0",
+        "Cmax": "1/2",
+        "neg": "0",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "-1",
+        "positive_bonds": 0,
+        "lw": "fixed",
+        "hw": "fixed"
+      },
+      "new": {
+        "Cmin": "0",
+        "Cmax": "1/2",
+        "neg": "0",
+        "M2": "0",
+        "strong_prob": "0",
+        "staggered_nn_lower": "-1",
+        "positive_bonds": 0,
+        "lw": "fixed",
+        "hw": "fixed"
+      },
+      "gains": {
+        "Cmin": false,
+        "Cmax": false,
+        "neg": false,
+        "M2": false
+      }
+    }
+  ],
+  "oldpress": {
+    "sha": "5222861b8dd61689f3bf391f5ddc6fd83d2944f9",
+    "rows": [
+      {
+        "d": 1,
+        "V": 4,
+        "T": "1",
+        "prior": {
+          "Cmin": "0",
+          "Cmax": "9059314846512307199044967/43465735902799500000000000",
+          "Kmin": "0",
+          "Kmax": "12691463/20000000",
+          "Emin": "-39702381/125000000",
+          "Emax": "377873893/1000000000",
+          "Smin": "0",
+          "Smax": "116318641/200000000",
+          "neg": "0",
+          "M2": "0",
+          "strong_prob": "0",
+          "staggered_nn_lower": "1807119129187567800955033/10866433975699875000000000"
+        },
+        "old_composite": {
+          "Cmin": "0",
+          "Cmax": "164673501/1000000000",
+          "Kmin": "0",
+          "Kmax": "12691463/20000000",
+          "Emin": "-39702381/125000000",
+          "Emax": "377873893/1000000000",
+          "Smin": "0",
+          "Smax": "116318641/200000000",
+          "neg": "0",
+          "M2": "0",
+          "strong_prob": "0",
+          "staggered_nn_lower": "85326499/250000000"
+        },
+        "new": {
+          "Cmin": "0",
+          "Cmax": "153870957/1000000000",
+          "Kmin": "0",
+          "Kmax": "12691463/20000000",
+          "Emin": "-39702381/125000000",
+          "Emax": "61714273/250000000",
+          "Smin": "0",
+          "Smax": "493786561/1000000000",
+          "neg": "0",
+          "M2": "0",
+          "strong_prob": "0",
+          "staggered_nn_lower": "384516173/1000000000"
+        },
+        "strict_vs_strongest": [
+          "Cmax",
+          "Emax",
+          "Smax",
+          "staggered_nn_lower"
+        ],
+        "strict_vs_prior": [
+          "Cmax",
+          "Emax",
+          "Smax",
+          "staggered_nn_lower"
+        ]
+      },
+      {
+        "d": 1,
+        "V": 4,
+        "T": "2",
+        "prior": {
+          "Cmin": "0",
+          "Cmax": "309767697/1000000000",
+          "Kmin": "0",
+          "Kmax": "12691463/20000000",
+          "Emin": "-39702381/125000000",
+          "Emax": "1055993643/1000000000",
+          "Smin": "0",
+          "Smax": "631694977/1000000000",
+          "neg": "0",
+          "M2": "0",
+          "strong_prob": "0",
+          "staggered_nn_lower": "-59767697/250000000"
+        },
+        "old_composite": {
+          "Cmin": "0",
+          "Cmax": "131161711/500000000",
+          "Kmin": "0",
+          "Kmax": "12691463/20000000",
+          "Emin": "-39702381/125000000",
+          "Emax": "924203591/1000000000",
+          "Smin": "10783657/1000000000",
+          "Smax": "631694977/1000000000",
+          "neg": "0",
+          "M2": "0",
+          "strong_prob": "0",
+          "staggered_nn_lower": "-6161711/125000000"
+        },
+        "new": {
+          "Cmin": "0",
+          "Cmax": "200131703/1000000000",
+          "Kmin": "0",
+          "Kmax": "585555447/1000000000",
+          "Emin": "-220188397/1000000000",
+          "Emax": "12235961/20000000",
+          "Smin": "91941211/500000000",
+          "Smax": "299937823/500000000",
+          "neg": "0",
+          "M2": "0",
+          "strong_prob": "0",
+          "staggered_nn_lower": "199473191/1000000000"
+        },
+        "strict_vs_strongest": [
+          "Cmax",
+          "Kmax",
+          "Emin",
+          "Emax",
+          "Smin",
+          "Smax",
+          "staggered_nn_lower"
+        ],
+        "strict_vs_prior": [
+          "Cmax",
+          "Kmax",
+          "Emin",
+          "Emax",
+          "Smin",
+          "Smax",
+          "staggered_nn_lower"
+        ]
+      },
+      {
+        "d": 1,
+        "V": 4,
+        "T": "4",
+        "prior": {
+          "Cmin": "0",
+          "Cmax": "1/2",
+          "Kmin": "0",
+          "Kmax": "12691463/20000000",
+          "Emin": "-39702381/125000000",
+          "Emax": "399432223/200000000",
+          "Smin": "0",
+          "Smax": "631694977/1000000000",
+          "neg": "0",
+          "M2": "0",
+          "strong_prob": "0",
+          "staggered_nn_lower": "-1"
+        },
+        "old_composite": {
+          "Cmin": "0",
+          "Cmax": "351648557/1000000000",
+          "Kmin": "0",
+          "Kmax": "12691463/20000000",
+          "Emin": "-39702381/125000000",
+          "Emax": "1325887617/1000000000",
+          "Smin": "49376213/250000000",
+          "Smax": "631694977/1000000000",
+          "neg": "0",
+          "M2": "0",
+          "strong_prob": "0",
+          "staggered_nn_lower": "-406594227/1000000000"
+        },
+        "new": {
+          "Cmin": "29627537/1000000000",
+          "Cmax": "61927547/250000000",
+          "Kmin": "0",
+          "Kmax": "213596247/500000000",
+          "Emin": "2370203/20000000",
+          "Emax": "14481839/15625000",
+          "Smin": "42961309/100000000",
+          "Smax": "631694977/1000000000",
+          "neg": "0",
+          "M2": "0",
+          "strong_prob": "0",
+          "staggered_nn_lower": "572453/62500000"
+        },
+        "strict_vs_strongest": [
+          "Cmin",
+          "Cmax",
+          "Kmax",
+          "Emin",
+          "Emax",
+          "Smin",
+          "staggered_nn_lower"
+        ],
+        "strict_vs_prior": [
+          "Cmin",
+          "Cmax",
+          "Kmax",
+          "Emin",
+          "Emax",
+          "Smin",
+          "staggered_nn_lower"
+        ]
+      }
+    ]
+  },
+  "oldmoment": [
+    {
+      "GT_pair_u": "111111988159/1000000000000",
+      "M2": {
+        "direct": "575446538969/1000000000000",
+        "direct_lambda": "1/4",
+        "entropy": "411370938683/500000000000",
+        "entropy_lambda": "3/4",
+        "hi": "575446538969/1000000000000",
+        "lo": "0",
+        "negative_direct": "-6797104853/1000000000000",
+        "negative_entropy": "-103399164369/1000000000000",
+        "negative_entropy_lambda": "4",
+        "negative_lambda": "4",
+        "plain": "303020014337/500000000000",
+        "plain_lambda": "3/10"
+      },
+      "T": "2",
+      "V": 4,
+      "base_L": "587953241/2000000000",
+      "base_method": "prior",
+      "d": 1,
+      "entropy_alpha": "2",
+      "entropy_deficit_per_site": "223906277187/500000000000",
+      "event": {
+        "Markov": "1",
+        "direct": "12094101247/12500000000",
+        "direct_lambda": "1/5",
+        "entropy": "264668870691/250000000000",
+        "entropy_lambda": "4",
+        "hi": "12094101247/12500000000",
+        "lo": "0",
+        "negative_direct": "-9503302537/500000000000",
+        "negative_entropy": "-13993075117/125000000000",
+        "negative_entropy_lambda": "4",
+        "negative_lambda": "4",
+        "plain": "1000568248701/1000000000000",
+        "plain_lambda": "4"
+      },
+      "mode": "Q",
+      "uniform_M2": "1/31"
+    },
+    {
+      "GT_pair_u": "6060606297/200000000000",
+      "M2": {
+        "direct": "49927885059/250000000000",
+        "direct_lambda": "1/4",
+        "entropy": "392177953547/1000000000000",
+        "entropy_lambda": "3/5",
+        "hi": "49927885059/250000000000",
+        "lo": "2093469311/500000000000",
+        "negative_direct": "2093469311/500000000000",
+        "negative_entropy": "-15812703181/500000000000",
+        "negative_entropy_lambda": "4",
+        "negative_lambda": "4",
+        "plain": "217921257233/1000000000000",
+        "plain_lambda": "3/10"
+      },
+      "T": "4",
+      "V": 4,
+      "base_L": "420667734513/1000000000000",
+      "base_method": "atomic",
+      "d": 1,
+      "entropy_alpha": "2",
+      "entropy_deficit_per_site": "80358761173/500000000000",
+      "event": {
+        "Markov": "102252308601/200000000000",
+        "direct": "5191050071/15625000000",
+        "direct_lambda": "1/8",
+        "entropy": "411937728561/500000000000",
+        "entropy_lambda": "1/4",
+        "hi": "5191050071/15625000000",
+        "lo": "0",
+        "negative_direct": "-1246307601/200000000000",
+        "negative_entropy": "-40170842929/1000000000000",
+        "negative_entropy_lambda": "4",
+        "negative_lambda": "4",
+        "plain": "74017032227/200000000000",
+        "plain_lambda": "1/8"
+      },
+      "mode": "Q",
+      "uniform_M2": "1/31"
+    },
+    {
+      "GT_pair_u": "6849315079/500000000000",
+      "M2": {
+        "direct": "29421410387/250000000000",
+        "direct_lambda": "1/4",
+        "entropy": "44948894883/200000000000",
+        "entropy_lambda": "1/2",
+        "hi": "29421410387/250000000000",
+        "lo": "1048423203/100000000000",
+        "negative_direct": "1048423203/100000000000",
+        "negative_entropy": "-1150269853/125000000000",
+        "negative_entropy_lambda": "4",
+        "negative_lambda": "1",
+        "plain": "127858518469/1000000000000",
+        "plain_lambda": "1/4"
+      },
+      "T": "6",
+      "V": 4,
+      "base_L": "96843711357/200000000000",
+      "base_method": "atomic",
+      "d": 1,
+      "entropy_alpha": "3/2",
+      "entropy_deficit_per_site": "17756133049/250000000000",
+      "event": {
+        "Markov": "301275242363/1000000000000",
+        "direct": "1913284399/12500000000",
+        "direct_lambda": "1/10",
+        "entropy": "54245024081/125000000000",
+        "entropy_lambda": "1/5",
+        "hi": "1913284399/12500000000",
+        "lo": "0",
+        "negative_direct": "-339247839/125000000000",
+        "negative_entropy": "-17747595391/1000000000000",
+        "negative_entropy_lambda": "4",
+        "negative_lambda": "4",
+        "plain": "17930794709/100000000000",
+        "plain_lambda": "1/10"
+      },
+      "mode": "Q",
+      "uniform_M2": "1/31"
+    },
+    {
+      "GT_pair_u": "2020202021/200000000000",
+      "M2": {
+        "direct": "50117431353/500000000000",
+        "direct_lambda": "1/4",
+        "entropy": "46670452821/250000000000",
+        "entropy_lambda": "1/2",
+        "hi": "50117431353/500000000000",
+        "lo": "3215981113/250000000000",
+        "negative_direct": "3215981113/250000000000",
+        "negative_entropy": "-4444325933/1000000000000",
+        "negative_entropy_lambda": "4",
+        "negative_lambda": "1",
+        "plain": "54015609239/500000000000",
+        "plain_lambda": "1/4"
+      },
+      "T": "7",
+      "V": 4,
+      "base_L": "100721431363/200000000000",
+      "base_method": "atomic",
+      "d": 1,
+      "entropy_alpha": "3/2",
+      "entropy_deficit_per_site": "5199320063/100000000000",
+      "event": {
+        "Markov": "16037578033/62500000000",
+        "direct": "115224132451/1000000000000",
+        "direct_lambda": "1/10",
+        "entropy": "338803534819/1000000000000",
+        "entropy_lambda": "1/5",
+        "hi": "115224132451/1000000000000",
+        "lo": "0",
+        "negative_direct": "-98929441/50000000000",
+        "negative_entropy": "-1039181/80000000",
+        "negative_entropy_lambda": "4",
+        "negative_lambda": "4",
+        "plain": "135298016323/1000000000000",
+        "plain_lambda": "1/10"
+      },
+      "mode": "Q",
+      "uniform_M2": "1/31"
+    },
+    {
+      "GT_pair_u": "1550387597/200000000000",
+      "M2": {
+        "direct": "88164159377/1000000000000",
+        "direct_lambda": "1/5",
+        "entropy": "159809252829/1000000000000",
+        "entropy_lambda": "2/5",
+        "hi": "88164159377/1000000000000",
+        "lo": "7206361191/500000000000",
+        "negative_direct": "7206361191/500000000000",
+        "negative_entropy": "-682949611/500000000000",
+        "negative_entropy_lambda": "4",
+        "negative_lambda": "1/2",
+        "plain": "2373127573/25000000000",
+        "plain_lambda": "1/4"
+      },
+      "T": "8",
+      "V": 4,
+      "base_L": "10370254927/20000000000",
+      "base_method": "atomic",
+      "d": 1,
+      "entropy_alpha": "3/2",
+      "entropy_deficit_per_site": "39679493787/1000000000000",
+      "event": {
+        "Markov": "112850124003/500000000000",
+        "direct": "90805372889/1000000000000",
+        "direct_lambda": "1/10",
+        "entropy": "13640121109/50000000000",
+        "entropy_lambda": "7/40",
+        "hi": "90805372889/1000000000000",
+        "lo": "0",
+        "negative_direct": "-1504629541/1000000000000",
+        "negative_entropy": "-9911335789/1000000000000",
+        "negative_entropy_lambda": "4",
+        "negative_lambda": "4",
+        "plain": "106622737403/1000000000000",
+        "plain_lambda": "1/10"
+      },
+      "mode": "Q",
+      "uniform_M2": "1/31"
+    },
+    {
+      "GT_pair_u": "865051903/250000000000",
+      "M2": {
+        "direct": "12867776403/200000000000",
+        "direct_lambda": "7/40",
+        "entropy": "104297339493/1000000000000",
+        "entropy_lambda": "2/5",
+        "hi": "12867776403/200000000000",
+        "lo": "30860461/1562500000",
+        "negative_direct": "30860461/1562500000",
+        "negative_entropy": "261580757/62500000000",
+        "negative_entropy_lambda": "4",
+        "negative_lambda": "1/2",
+        "plain": "68334553493/1000000000000",
+        "plain_lambda": "1/5"
+      },
+      "T": "12",
+      "V": 4,
+      "base_L": "554514832279/1000000000000",
+      "base_method": "atomic",
+      "d": 1,
+      "entropy_alpha": "3/2",
+      "entropy_deficit_per_site": "4368682113/250000000000",
+      "event": {
+        "Markov": "164707537959/1000000000000",
+        "direct": "5821448163/125000000000",
+        "direct_lambda": "1/10",
+        "entropy": "142259443953/1000000000000",
+        "entropy_lambda": "3/20",
+        "hi": "5821448163/125000000000",
+        "lo": "0",
+        "negative_direct": "-653852251/1000000000000",
+        "negative_entropy": "-545018057/125000000000",
+        "negative_entropy_lambda": "4",
+        "negative_lambda": "4",
+        "plain": "54054116799/1000000000000",
+        "plain_lambda": "1/10"
+      },
+      "mode": "Q",
+      "uniform_M2": "1/31"
+    },
+    {
+      "GT_pair_u": "974658869/500000000000",
+      "M2": {
+        "direct": "54608474949/1000000000000",
+        "direct_lambda": "3/20",
+        "entropy": "129746991/1600000000",
+        "entropy_lambda": "3/10",
+        "hi": "54608474949/1000000000000",
+        "lo": "22937199837/1000000000000",
+        "negative_direct": "22937199837/1000000000000",
+        "negative_entropy": "7950986167/1000000000000",
+        "negative_entropy_lambda": "2",
+        "negative_lambda": "1/4",
+        "plain": "57425218057/1000000000000",
+        "plain_lambda": "7/40"
+      },
+      "T": "16",
+      "V": 4,
+      "base_L": "573161105643/1000000000000",
+      "base_method": "atomic",
+      "d": 1,
+      "entropy_alpha": "3/2",
+      "entropy_deficit_per_site": "4888256493/500000000000",
+      "event": {
+        "Markov": "13979769587/100000000000",
+        "direct": "7308104621/250000000000",
+        "direct_lambda": "3/40",
+        "entropy": "11367250939/125000000000",
+        "entropy_lambda": "3/20",
+        "hi": "7308104621/250000000000",
+        "lo": "0",
+        "negative_direct": "-180152899/500000000000",
+        "negative_entropy": "-2435590589/1000000000000",
+        "negative_entropy_lambda": "4",
+        "negative_lambda": "4",
+        "plain": "35067523317/1000000000000",
+        "plain_lambda": "3/40"
+      },
+      "mode": "Q",
+      "uniform_M2": "1/31"
+    },
+    {
+      "GT_pair_u": "27103209/31250000000",
+      "M2": {
+        "direct": "46175718309/1000000000000",
+        "direct_lambda": "1/10",
+        "entropy": "15414616413/250000000000",
+        "entropy_lambda": "1/4",
+        "hi": "46175718309/1000000000000",
+        "lo": "25323993463/1000000000000",
+        "negative_direct": "25323993463/1000000000000",
+        "negative_entropy": "13644986507/1000000000000",
+        "negative_entropy_lambda": "1/2",
+        "negative_lambda": "1/4",
+        "plain": "9554678643/200000000000",
+        "plain_lambda": "1/8"
+      },
+      "T": "24",
+      "V": 4,
+      "base_L": "296119674963/500000000000",
+      "base_method": "atomic",
+      "d": 1,
+      "entropy_alpha": "3/2",
+      "entropy_deficit_per_site": "2159689891/500000000000",
+      "event": {
+        "Markov": "14776229859/125000000000",
+        "direct": "1615860727/100000000000",
+        "direct_lambda": "3/40",
+        "entropy": "24388979677/500000000000",
+        "entropy_lambda": "1/8",
+        "hi": "1615860727/100000000000",
+        "lo": "0",
+        "negative_direct": "-76499047/500000000000",
+        "negative_entropy": "-133913411/125000000000",
+        "negative_entropy_lambda": "4",
+        "negative_lambda": "4",
+        "plain": "18818698433/1000000000000",
+        "plain_lambda": "3/40"
+      },
+      "mode": "Q",
+      "uniform_M2": "1/31"
+    }
+  ]
+}

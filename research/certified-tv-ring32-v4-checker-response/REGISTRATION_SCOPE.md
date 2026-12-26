@@ -1,0 +1,3 @@
+# Registration scope
+
+Author 34434d1b0b81668afa190fc7f46774d3e92da9cb; independent PASS 80acd2fd01038af7b073038a4136e930a1ba6785. Keep exact rational upper and local sign-correlation lower. Illustrative .655687 is rounded upward and is not a certified lower; use exact fraction or .655686782695. The old matching proof independently certified −203719291371/10^12/site, kept as provenance (no imaginary earlier active dedicated-ledger row). Both nominal ED and DMRG are stronger than trial. All17 physical rows are checked;16 strict within proof, T5.3 nonwin, stronger existing T4 occupied-bond lower and T2/4 M² upper remain. No whole-subspace minimum, phase, TDL, actual Tc or lower-bound change.

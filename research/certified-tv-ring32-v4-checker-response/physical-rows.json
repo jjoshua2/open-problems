@@ -1,0 +1,163 @@
+{
+  "U": "-2036728281778885979790440/285606288659805157887329",
+  "L": "-119534/15625",
+  "dimension": "601080390",
+  "Pdim": 2,
+  "Qdim": "601080388",
+  "rows": [
+    {
+      "T": "0/1",
+      "strict": true,
+      "pLower": "27318489/100000000",
+      "pairPerSiteLower": "27318489/3200000000",
+      "perfectCheckerUpper": "72681511/100000000",
+      "MsignSquaredUpper": "1198044533/1280000000",
+      "nextFail": true
+    },
+    {
+      "T": "1/20",
+      "strict": true,
+      "pLower": "12499081/50000000",
+      "pairPerSiteLower": "12499081/1600000000",
+      "perfectCheckerUpper": "37500919/50000000",
+      "MsignSquaredUpper": "602502757/640000000",
+      "nextFail": true
+    },
+    {
+      "T": "1/10",
+      "strict": true,
+      "pLower": "720697/3125000",
+      "pairPerSiteLower": "720697/100000000",
+      "perfectCheckerUpper": "2404303/3125000",
+      "MsignSquaredUpper": "37837909/40000000",
+      "nextFail": true
+    },
+    {
+      "T": "1/5",
+      "strict": true,
+      "pLower": "9989389/50000000",
+      "pairPerSiteLower": "9989389/1600000000",
+      "perfectCheckerUpper": "40010611/50000000",
+      "MsignSquaredUpper": "610031833/640000000",
+      "nextFail": true
+    },
+    {
+      "T": "3/10",
+      "strict": true,
+      "pLower": "17601397/100000000",
+      "pairPerSiteLower": "17601397/3200000000",
+      "perfectCheckerUpper": "82398603/100000000",
+      "MsignSquaredUpper": "1227195809/1280000000",
+      "nextFail": true
+    },
+    {
+      "T": "2/5",
+      "strict": true,
+      "pLower": "7846639/50000000",
+      "pairPerSiteLower": "7846639/1600000000",
+      "perfectCheckerUpper": "42153361/50000000",
+      "MsignSquaredUpper": "616460083/640000000",
+      "nextFail": true
+    },
+    {
+      "T": "1/2",
+      "strict": true,
+      "pLower": "7058793/50000000",
+      "pairPerSiteLower": "7058793/1600000000",
+      "perfectCheckerUpper": "42941207/50000000",
+      "MsignSquaredUpper": "618823621/640000000",
+      "nextFail": true
+    },
+    {
+      "T": "3/5",
+      "strict": true,
+      "pLower": "6394151/50000000",
+      "pairPerSiteLower": "6394151/1600000000",
+      "perfectCheckerUpper": "43605849/50000000",
+      "MsignSquaredUpper": "620817547/640000000",
+      "nextFail": true
+    },
+    {
+      "T": "3/4",
+      "strict": true,
+      "pLower": "5567841/50000000",
+      "pairPerSiteLower": "5567841/1600000000",
+      "perfectCheckerUpper": "44432159/50000000",
+      "MsignSquaredUpper": "623296477/640000000",
+      "nextFail": true
+    },
+    {
+      "T": "1/1",
+      "strict": true,
+      "pLower": "9011291/100000000",
+      "pairPerSiteLower": "9011291/3200000000",
+      "perfectCheckerUpper": "90988709/100000000",
+      "MsignSquaredUpper": "1252966127/1280000000",
+      "nextFail": true
+    },
+    {
+      "T": "5/4",
+      "strict": true,
+      "pLower": "7406917/100000000",
+      "pairPerSiteLower": "7406917/3200000000",
+      "perfectCheckerUpper": "92593083/100000000",
+      "MsignSquaredUpper": "1257779249/1280000000",
+      "nextFail": true
+    },
+    {
+      "T": "3/2",
+      "strict": true,
+      "pLower": "3073023/50000000",
+      "pairPerSiteLower": "3073023/1600000000",
+      "perfectCheckerUpper": "46926977/50000000",
+      "MsignSquaredUpper": "630780931/640000000",
+      "nextFail": true
+    },
+    {
+      "T": "2/1",
+      "strict": true,
+      "pLower": "2141267/50000000",
+      "pairPerSiteLower": "2141267/1600000000",
+      "perfectCheckerUpper": "47858733/50000000",
+      "MsignSquaredUpper": "633576199/640000000",
+      "nextFail": true
+    },
+    {
+      "T": "3/1",
+      "strict": true,
+      "pLower": "997333/50000000",
+      "pairPerSiteLower": "997333/1600000000",
+      "perfectCheckerUpper": "49002667/50000000",
+      "MsignSquaredUpper": "637008001/640000000",
+      "nextFail": true
+    },
+    {
+      "T": "4/1",
+      "strict": true,
+      "pLower": "42719/6250000",
+      "pairPerSiteLower": "42719/200000000",
+      "perfectCheckerUpper": "6207281/6250000",
+      "MsignSquaredUpper": "79871843/80000000",
+      "nextFail": true
+    },
+    {
+      "T": "5/1",
+      "strict": true,
+      "pLower": "2779/25000000",
+      "pairPerSiteLower": "2779/800000000",
+      "perfectCheckerUpper": "24997221/25000000",
+      "MsignSquaredUpper": "319991663/320000000",
+      "nextFail": true
+    },
+    {
+      "T": "53/10",
+      "strict": false,
+      "pLower": "0/1"
+    }
+  ],
+  "Cmax": {
+    "Cmax": "3073063129083883058644175227/35700786082475644735916125000",
+    "donor": "-6172/15625",
+    "old": "194429708629/2000000000000"
+  }
+}
