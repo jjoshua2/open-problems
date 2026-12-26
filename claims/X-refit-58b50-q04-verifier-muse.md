@@ -2,7 +2,7 @@
 item: X-refit-58b50-q04-verifier-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: active
+status: done
 claimed: 2026-12-26
 branch: submit-heg2d-58-P-29-29-50-extended-sjb-20261215 (upstream PR #19, in place)
 ---
