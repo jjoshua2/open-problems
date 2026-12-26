@@ -1,0 +1,13 @@
+512 samples -17619.16 +- 1.81, spread 40.9, acceptance 0.61, t 269
+1024 samples -17619.62 +- 1.42, spread 43.5, acceptance 0.62, t 328
+1536 samples -17621.19 +- 1.18, spread 42.6, acceptance 0.60, t 387
+2048 samples -17620.59 +- 1.09, spread 44.6, acceptance 0.61, t 444
+2560 samples -17620.33 +- 0.96, spread 43.2, acceptance 0.61, t 501
+3072 samples -17620.56 +- 0.87, spread 42.7, acceptance 0.61, t 557
+3584 samples -17620.67 +- 0.80, spread 42.6, acceptance 0.60, t 613
+4096 samples -17620.48 +- 0.76, spread 42.5, acceptance 0.61, t 670
+4608 samples -17620.99 +- 0.71, spread 43.1, acceptance 0.61, t 728
+5120 samples -17620.49 +- 0.67, spread 43.2, acceptance 0.60, t 788
+5632 samples -17620.43 +- 0.64, spread 43.0, acceptance 0.61, t 846
+6144 samples -17620.29 +- 0.61, spread 42.7, acceptance 0.61, t 903
+6656 samples -17620.43 +- 0.57, spread 42.8, acceptance 0.62, t 960
