@@ -1,0 +1,99 @@
+{
+  "U": "-4338456506107853/586214787013600",
+  "L": "-2003099422961/250000000000",
+  "quartetAnyEnergyAtMostU": "484475628581/1000000000000",
+  "quartetFloor": "-27/4",
+  "quartetExclusionGapLower": "650796776569/1000000000000",
+  "productMeanDistance": "35/48",
+  "rankOneRepulsion": "48/35",
+  "doubleCoreBare": "381506693766053/1978474906170900",
+  "doubleCoreNew": "2670546856362371/8221662387865740",
+  "meanCoreOccupationLower": "10892209244228111/8221662387865740",
+  "rows": [
+    {
+      "radius": "1/4",
+      "own1sProbabilityLower": "191153169461/1000000000000",
+      "quantumCoreDoubleLower": "324818355507/1000000000000",
+      "literalOppositeSpinPresenceLower": "0/1",
+      "bareLiteralLower": "0/1",
+      "strictImprovement": false,
+      "positive": false,
+      "rescue": false
+    },
+    {
+      "radius": "1/2",
+      "own1sProbabilityLower": "576809918873/1000000000000",
+      "quantumCoreDoubleLower": "324818355507/1000000000000",
+      "literalOppositeSpinPresenceLower": "0/1",
+      "bareLiteralLower": "0/1",
+      "strictImprovement": false,
+      "positive": false,
+      "rescue": false
+    },
+    {
+      "radius": "3/4",
+      "own1sProbabilityLower": "826421929089/1000000000000",
+      "quantumCoreDoubleLower": "324818355507/1000000000000",
+      "literalOppositeSpinPresenceLower": "8705301/125000000000",
+      "bareLiteralLower": "0/1",
+      "strictImprovement": true,
+      "positive": true,
+      "rescue": true
+    },
+    {
+      "radius": "1",
+      "own1sProbabilityLower": "938031195583/1000000000000",
+      "quantumCoreDoubleLower": "324818355507/1000000000000",
+      "literalOppositeSpinPresenceLower": "1950808999/31250000000",
+      "bareLiteralLower": "10112322953/1000000000000",
+      "strictImprovement": true,
+      "positive": true,
+      "rescue": false
+    },
+    {
+      "radius": "5/4",
+      "own1sProbabilityLower": "979743284943/1000000000000",
+      "quantumCoreDoubleLower": "324818355507/1000000000000",
+      "literalOppositeSpinPresenceLower": "155104415767/1000000000000",
+      "bareLiteralLower": "15663848941/250000000000",
+      "strictImprovement": true,
+      "positive": true,
+      "rescue": false
+    },
+    {
+      "radius": "3/2",
+      "own1sProbabilityLower": "993767804893/1000000000000",
+      "quantumCoreDoubleLower": "324818355507/1000000000000",
+      "literalOppositeSpinPresenceLower": "225418176489/1000000000000",
+      "bareLiteralLower": "113056189019/1000000000000",
+      "strictImprovement": true,
+      "positive": true,
+      "rescue": false
+    },
+    {
+      "radius": "2",
+      "own1sProbabilityLower": "999477741949/1000000000000",
+      "quantumCoreDoubleLower": "324818355507/1000000000000",
+      "literalOppositeSpinPresenceLower": "147466789709/500000000000",
+      "bareLiteralLower": "83992950561/500000000000",
+      "strictImprovement": true,
+      "positive": true,
+      "rescue": false
+    },
+    {
+      "radius": "3",
+      "own1sProbabilityLower": "999997243373/1000000000000",
+      "quantumCoreDoubleLower": "324818355507/1000000000000",
+      "literalOppositeSpinPresenceLower": "12904843827/40000000000",
+      "bareLiteralLower": "95489689277/500000000000",
+      "strictImprovement": true,
+      "positive": true,
+      "rescue": false
+    }
+  ],
+  "controls": {
+    "occupationTests": 9,
+    "angleBoundary": "zero",
+    "noninteractingCoreBound": "bare D=1 if U=-81/8; repulsive reserve only valid with Coulomb"
+  }
+}

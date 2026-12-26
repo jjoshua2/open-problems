@@ -1,0 +1,19 @@
+function verify(prior,source){
+const gcd=(a,b)=>{a=a<0n?-a:a;while(b)[a,b]=[b,a%b];return a||1n},Q=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let d=gcd(a,b);return[a/d,b/d]},P=s=>Q(...String(s).split('/')),add=(a,b)=>Q(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),neg=a=>[-a[0],a[1]],sub=(a,b)=>add(a,neg(b)),mul=(a,b)=>Q(a[0]*b[0],a[1]*b[1]),div=(a,b)=>Q(a[0]*b[1],a[1]*b[0]),cmp=(a,b)=>a[0]*b[1]-b[0]*a[1],pow=(a,n)=>Q(a[0]**BigInt(n),a[1]**BigInt(n)),max=(a,b)=>cmp(a,b)>=0n?a:b,fmt=a=>a.join('/'),Z=Q(0),O=Q(1),G=10n**45n,assert=(x,m)=>{if(!x)throw Error(m||'assert')};
+function fl(a,d=G){let n=a[0]*d,b=a[1];return Q(n>=0n?n/b:-((-n+b-1n)/b),d)}const ce=(a,d=G)=>neg(fl(neg(a),d));
+function isqrt(n){if(!n)return 0n;let x=1n<<BigInt(Math.ceil(n.toString(2).length/2));while(true){let y=(x+n/x)/2n;if(y>=x)return x;x=y}}
+function rt(a){let x=isqrt(a[0]*G*G/a[1]);return[Q(x,G),Q(x+1n,G)]}
+function expNeg(x){let n=Math.max(1,Number((x[0]+x[1]-1n)/x[1])),y=div(x,Q(n)),s=O,t=O;for(let j=1;j<=65;j++){t=div(mul(t,y),Q(j));s=add(s,t)}let up=add(s,mul(div(mul(t,y),Q(66)),Q(67,66))),l=fl(div(O,up)),h=ce(div(O,s)),lo=O,hi=O;for(let j=0;j<n;j++){lo=fl(mul(lo,l));hi=ce(mul(hi,h))}return[lo,hi]}
+let o=JSON.parse(source.raw);assert(source.pin===source.live&&source.pin==='4278cc8deebf82cfbdc8415c3415318c885e08eb'&&o.instance_id===prior.id&&o.params.Z===3&&o.params.charge===0&&o.params.basis==='none'&&o.params.N_up===2&&o.params.N_dn===1);
+const fac=n=>n<2?1n:BigInt(n)*fac(n-1),bin=(n,k)=>fac(n)/(fac(k)*fac(n-k)),moment=(i,j)=>Q(fac(i)*fac(j),4n**BigInt(i+1)*2n**BigInt(j+1));
+let E=Z;for(let l=0;l<=3;l++)E=add(E,mul(Q(bin(3,l)),moment(2+l,3-l)));for(let l=0;l<=1;l++)E=add(E,mul(Q(1,3),moment(4+l,1-l)));E=mul(Q(32,3),E);assert(cmp(E,Q(35,48))===0n);let w=div(O,E),U=P(prior.U),gap=sub(Q(-27,4),U),bare=div(gap,Q(27,8)),improved=div(gap,sub(Q(27,8),w));assert(cmp(improved,bare)>0n&&cmp(improved,O)<0n&&cmp(gap,Z)>0n&&cmp(w,Q(48,35))===0n);
+// Local occupation identity in fixed2+1 finite test; n_up_core≤1 follows Pauli occupancy.
+let occTests=0;for(let x=0;x<8;x++)for(let y=0;y<8;y++){let pop=m=>{let k=0;while(m){m&=m-1;k++}return k};if(pop(x)!==2||pop(y)!==1)continue;let a=x&1,b=y&1,C=a+b,Dc=a*b;assert(C<=1+Dc&&Dc===Math.max(0,C-1));occTests++}
+function event(D,b){if(cmp(add(D,b),O)<=0n)return Z;let a=rt(mul(D,b))[0],c=rt(mul(sub(O,D),sub(O,b)))[1],d=max(Z,sub(a,c));return pow(d,2)}
+assert(event(Q(1,2),Q(1,2))[0]===0n); // exact no positive at orthogonal-angle boundary
+let rows=[];for(let r0 of ['1/4','1/2','3/4','1','5/4','3/2','2','3']){
+let r=P(r0),x=mul(Q(6),r),q=expNeg(x)[1],tail=mul(q,add(O,add(x,div(pow(x,2),Q(2))))),own=max(Z,sub(O,tail)),b=pow(own,2),bareL=event(bare,b),newL=event(improved,b);
+rows.push({radius:r0,own1sProbabilityLower:fmt(fl(own,10n**12n)),quantumCoreDoubleLower:fmt(fl(improved,10n**12n)),literalOppositeSpinPresenceLower:fmt(fl(newL,10n**12n)),bareLiteralLower:fmt(fl(bareL,10n**12n)),strictImprovement:cmp(newL,bareL)>0n,positive:cmp(newL,Z)>0n,rescue:cmp(newL,Z)>0n&&cmp(bareL,Z)===0n})}
+let L=P(prior.L),quartetAnyEnergyAtMostU=div(sub(U,L),sub(Q(-27,4),L));assert(cmp(quartetAnyEnergyAtMostU,Z)>=0n&&cmp(quartetAnyEnergyAtMostU,O)<0n);return {U:fmt(U),L:fmt(L),quartetAnyEnergyAtMostU:fmt(ce(quartetAnyEnergyAtMostU,10n**12n)),quartetFloor:'-27/4',quartetExclusionGapLower:fmt(fl(gap,10n**12n)),productMeanDistance:fmt(E),rankOneRepulsion:fmt(w),doubleCoreBare:fmt(bare),doubleCoreNew:fmt(improved),meanCoreOccupationLower:fmt(add(O,improved)),rows,controls:{occupationTests:occTests,angleBoundary:"zero",noninteractingCoreBound:"bare D=1 if U=-81/8; repulsive reserve only valid with Coulomb"}};
+}
+if(typeof require!=='undefined'&&require.main===module){const fs=require('fs');console.log(JSON.stringify(verify(...process.argv.slice(2).map(p=>JSON.parse(fs.readFileSync(p,'utf8')))),null,2))}

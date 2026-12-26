@@ -1,0 +1,15 @@
+{
+  "status": "independent exact PASS",
+  "author": "0191742517323f00a15f486a65402322fc09fc85",
+  "audit": "2cb47e3d24383939aeaa48ee9b3b3bc0751a03df",
+  "alternate": "0000ded8eca7aa80de1923d9ffd5dc1762985223",
+  "rows": "8fe322ca2bec76416e76d6fd6b75715c6863c850",
+  "sources": "2c1961cd4851972626ee54afaa841df99c6dc7a9",
+  "counts": {
+    "radii": 8,
+    "strict": 6,
+    "nonwins": 2,
+    "rescue": 1
+  },
+  "scope": "actual continuum Li fixed2+1 hydrogenic named-mode occupation and literal opposite-spin presence, exact quartet sector exclusion incl minimizing sequences; no energy or gap"
+}

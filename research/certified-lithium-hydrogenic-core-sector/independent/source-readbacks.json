@@ -1,0 +1,38 @@
+{
+  "official": [
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "path": "data/Atom/Li_q0_s1_none.json",
+      "sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+      "byte_match": true,
+      "normalized": {
+        "element": "Li",
+        "Z": 3,
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 1,
+        "basis": "none"
+      }
+    },
+    {
+      "ref": "main",
+      "path": "data/Atom/Li_q0_s1_none.json",
+      "sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+      "byte_match": true,
+      "normalized": {
+        "element": "Li",
+        "Z": 3,
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 1,
+        "basis": "none"
+      }
+    }
+  ],
+  "ledger": {
+    "sha": "4e351d1faeec3775052e0969465ac68b25366cd4",
+    "line": "Atom/Li_q0_s1_none,-2003099422961/250000000000,-2003099422961/250000000000,-8.012397691844001,-8.012397691844001,1,ATOM-SPIN-PAIR-TEMPLE,\"ready, original stronger continuum floor; independent exact replay\",Spin-resolved continuum lithium pair-Temple certificate (2026-12-25),6055,3,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L6055",
+    "line_match": true
+  },
+  "priorAudit": "1496259d0d8eb7dacb86bcc317109d11e6dfd028"
+}
