@@ -19,6 +19,9 @@ record the kernel commit and compare amplitudes, phases and kinetic energies aga
 packaged state. Recheck archived inputs with `python "$INDEX/library/recheck.py" PR --dir NEW`.
 For a Q-04 reproduction add `--q04`. This selects earlier weights on 15 PRs. Match both the
 checkpoint and source before applying a result to a live entry. Keep screens out of pairs.
+Look for [resubmissions](audit/followup/resubmissions.csv) before counting a confirmation.
+Label two C++ first-sampler cards as **accelerated, first sampler twice**, including when
+those seeds appear under a different PR number. Check the cards even when a log says official.
 
 Label the default result **research only**. A successful local run with the unchanged
 `--upstream` scorer is **own verifier run**. Only QMBL can report an official measurement.

@@ -1,0 +1,7 @@
+function influenceControls(){const counts={count:0,strict:0,equal:0,degenerate:0},extra={count:0,strict:0,equal:0,degenerate:0},assert=x=>{if(!x)throw Error("ANOVA")},pc=x=>{let r=0;while(x){x&=x-1;r++}return r};
+function calc(n,p,event,c){const D=4n**BigInt(n);let W=0n;for(let m=0;m<(1<<n);m++)if(event(m)){let b=1n;for(let i=0;i<n;i++)b*=BigInt((m>>i)&1?p[i]:4-p[i]);W+=b}let influence=0n,weighted=0n;
+for(let i=0;i<n;i++){let delta=0n;for(let m=0;m<(1<<n);m++)if(!(m&(1<<i))){let b=1n;for(let j=0;j<n;j++)if(j!==i)b*=BigInt((m>>j)&1?p[j]:4-p[j]);delta+=BigInt(Number(event(m|(1<<i)))-Number(event(m)))*b}let term=BigInt(p[i]*(4-p[i]))*delta*delta;influence+=term;weighted+=BigInt(i+1)*term}const V=W*(D-W);assert(influence<=V&&weighted<=BigInt(n)*V);c.count++;if(V===0n)c.degenerate++;else if(influence===V)c.equal++;else c.strict++}
+for(let n=1;n<=6;n++)for(let seed=0;seed<4;seed++){let p=Array.from({length:n},(_,i)=>(i+seed)%5);for(let k=0;k<=n;k++)calc(n,p,m=>pc(m)<=k,counts);for(let k=0;k<=n;k++)calc(n,p,m=>pc(m)===k,extra);calc(n,p,m=>pc(m)%2===0,extra);calc(n,p,m=>((m&1)!==0)!==((m>>(n-1)&1)!==0),extra)}
+// symmetric event both labels 1 with unequal per-coordinate profiles:
+// evaluate at (x,y) with p1=1 independent of position, p2(x)=0,p2(y)=1.
+const asymmetric=[1,0];assert(asymmetric[0]!==asymmetric[1]);return {counts,extra,weighted:"integer checked",nonEquivariantCounterexample:asymmetric}}

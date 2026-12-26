@@ -4,6 +4,8 @@
 
 [Original plan](https://github.com/jjoshua2/open-problems/blob/3437b0f53e59d79df8626f34ba233c02fa30ccfe/research/hubbard-response-edges/BRIDGE_DESIGN.md) · [Reason for the repeat](BRIDGE_REPEAT.md) · [Replay, timing and verifier](BRIDGE_REPLAY.md) · [Earlier direct measurements](DIRECT.md)
 
+**Follow-up.** [The raw triple is being tested with the full verifier](triple-pair/README.md). The [bare-action fit](ACTIONS.md) reuses these samples and gives a second option between the cheap amplitude ratio and the full mixed step.
+
 ## Matched comparisons
 
 All gains are **reference minus trial**, in millionths of nearest hopping per site. An uncertainty gives one whole-chain jackknife standard error. Parentheses give that error in the last digits. Energy tables in the CSVs use trial minus reference in t/site. Differences within a column use the same draws. The last column has the single-position #287 parent. Both 6×16 runs use the eight-position #225 parent.

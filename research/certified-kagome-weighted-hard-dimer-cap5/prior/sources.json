@@ -1,0 +1,536 @@
+{
+  "officialPin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "official": [
+    {
+      "L": 12,
+      "N": 432,
+      "path": "data/Heisenberg/kagome-12x12_432_P.json",
+      "sha": "88af53288f58104e75e0fefd9e2db9c46bfe332a",
+      "model": "Heisenberg",
+      "lattice": "kagome-12x12",
+      "boundary": "P",
+      "params": {},
+      "cluster": "rhombic torus of 12 x 12 three-site unit cells, edge vectors 12 a1 and 12 a2 (a1, a2 the triangular Bravais vectors, 60 degrees apart), the pattern of kagome-8x8_192_P and kagome-10x10_300_P. Defined by arXiv:1311.5038: 'square (i.e., 3×L×L) clusters with periodic boundaries' (Model section; Table I sizes 48, 108, 192, 432), and by arXiv:1203.3421 (same authors): 'clusters with 432 (i.e. 3× 12× 12)'. The spin Hamiltonian is periodic; the 'mixed periodic-antiperiodic boundary conditions' these papers state are those of the fermionic mean-field state before projection",
+      "nominal": [
+        {
+          "energy": -740.717568,
+          "physical": -0.42865600000000004,
+          "sigma": 0.001728,
+          "method": "VMC",
+          "reference": "Iqbal, Poilblanc & Becca, Vanishing spin gap in a competing spin-liquid phase in the kagome Heisenberg antiferromagnet, Phys. Rev. B 89, 020407(R) (2014), doi:10.1103/PhysRevB.89.020407, arXiv:1311.5038",
+          "verified": {
+            "checked_on": "2026-11-12",
+            "method": "source text of arXiv:1311.5038 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-12)",
+            "reported_as": "−0.428656(1)",
+            "note": "Table I, row 432, column 0-LS (Gutzwiller-projected U(1) Dirac spin liquid); sources/1311.5038.txt line 70; version read: arXiv text (sources/1311.5038.txt, pypdf layout mode); journal version not read in this reading (it was read in the second reading of 2026-11-16) | H = J sum_<ij> S_i.S_j with spin-1/2 operators, nearest neighbours only; energies printed as E/J per site, the S.S convention per site (RULES.md 5). Plausibility: every value lies above the 192-site variational records (about -0.4359) and, for the Dirac state, within 1e-4 of its 192-site value (-0.4286749), as a gapless state's energy should.",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-11-16",
+              "scope": "value",
+              "method": "PRB 89, 020407(R) (2014) publisher PDF (fetched 2026-11-16), pypdf layout + plain; cross-read with arXiv:1311.5038 (latest v2) cached text qmbl/sources/1311.5038.txt; Table I row 432 identical in both",
+              "location": "Table I, row 432, column 0-LS (journal p. 2; arXiv line 70)",
+              "reported_as": "−0.428656(1)",
+              "conversion": "-0.428656 x 4 x 432 = -740.717568; sigma 0.0000010 x 1728 = 0.001728",
+              "note": "Eq. (1) H = J Σ_<ij> S_i·S_j, spin-1/2 operators, 'All energies will be given in units of J'; 'square (i.e., 3×L×L) clusters with periodic boundaries', L = 12 for 432. 0-LS is the bare Gutzwiller-projected U(1) Dirac state (no variational parameter): variational. The 432-site row is new in this paper (arXiv:1209.1858 Table I stops at 192 sites; the 48/108/192 rows of this table reprint 1209.1858). Journal = arXiv. Bracket not defined. No duplicate on data/Heisenberg/kagome-12x12_432_P.json.",
+              "source_entry": "RP2-heisenberg-tfising#40 (qmbl-verify 2026-11-16)"
+            }
+          }
+        },
+        {
+          "energy": -747.392832,
+          "physical": -0.432519,
+          "sigma": 0.001728,
+          "method": "VMC",
+          "reference": "Iqbal, Poilblanc & Becca, Vanishing spin gap in a competing spin-liquid phase in the kagome Heisenberg antiferromagnet, Phys. Rev. B 89, 020407(R) (2014), doi:10.1103/PhysRevB.89.020407, arXiv:1311.5038",
+          "verified": {
+            "checked_on": "2026-11-12",
+            "method": "source text of arXiv:1311.5038 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-12)",
+            "reported_as": "−0.432519(1)",
+            "note": "Table I, row 432, column 1-LS (one Lanczos step on the Dirac state); sources/1311.5038.txt line 70; version read: arXiv text (sources/1311.5038.txt, pypdf layout mode); journal version not read in this reading (it was read in the second reading of 2026-11-16) | H = J sum_<ij> S_i.S_j with spin-1/2 operators, nearest neighbours only; energies printed as E/J per site, the S.S convention per site (RULES.md 5). Plausibility: every value lies above the 192-site variational records (about -0.4359) and, for the Dirac state, within 1e-4 of its 192-site value (-0.4286749), as a gapless state's energy should.",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-11-16",
+              "scope": "value",
+              "method": "PRB 89, 020407(R) (2014) publisher PDF (fetched 2026-11-16), pypdf layout + plain; cross-read with arXiv:1311.5038 (latest v2) cached text qmbl/sources/1311.5038.txt; Table I row 432 identical in both",
+              "location": "Table I, row 432, column 1-LS (journal p. 2; arXiv line 70)",
+              "reported_as": "−0.432519(1)",
+              "conversion": "-0.432519 x 4 x 432 = -747.392832; sigma 0.0000010 x 1728 = 0.001728",
+              "note": "Eq. (1) H = J Σ_<ij> S_i·S_j, spin-1/2 operators, 'All energies will be given in units of J'; 'square (i.e., 3×L×L) clusters with periodic boundaries', L = 12 for 432. 1-LS is one Lanczos step on the Dirac state, a variational state (Eq. 4): variational. The 432-site row is new in this paper (arXiv:1209.1858 Table I stops at 192 sites; the 48/108/192 rows of this table reprint 1209.1858). Journal = arXiv. Bracket not defined. No duplicate on data/Heisenberg/kagome-12x12_432_P.json.",
+              "source_entry": "RP2-heisenberg-tfising#41 (qmbl-verify 2026-11-16)"
+            }
+          }
+        },
+        {
+          "energy": -754.30656,
+          "physical": -0.43652,
+          "sigma": 0.06912,
+          "method": "VMC",
+          "reference": "Iqbal, Poilblanc & Becca, Vanishing spin gap in a competing spin-liquid phase in the kagome Heisenberg antiferromagnet, Phys. Rev. B 89, 020407(R) (2014), doi:10.1103/PhysRevB.89.020407, arXiv:1311.5038",
+          "verified": {
+            "checked_on": "2026-11-12",
+            "method": "source text of arXiv:1311.5038 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-12)",
+            "reported_as": "−0.43652(4)",
+            "note": "Table I, row 432, column 'Ground state': zero-variance extrapolation, 'only two points have been used for the 432-site cluster' (Fig. 3 caption); sources/1311.5038.txt line 70; version read: arXiv text (sources/1311.5038.txt, pypdf layout mode); journal version not read in this reading (it was read in the second reading of 2026-11-16) | H = J sum_<ij> S_i.S_j with spin-1/2 operators, nearest neighbours only; energies printed as E/J per site, the S.S convention per site (RULES.md 5). Plausibility (1311.5038): the 0-LS and 1-LS energies lie above the best variational energy on 192 sites (-0.435949) and decrease with p, as variational energies must; the zero-variance value -0.43652(4) is an estimate, not a bound, and lies 2.2e-4 above the 192-site zero-variance estimate of the same table (-0.43674(3)).",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -740.67264,
+          "physical": -0.42863,
+          "sigma": 0.03456,
+          "method": "VMC",
+          "reference": "Ran, Hermele, Lee & Wen, Projected-wave-function study of the spin-1/2 Heisenberg model on the kagomé lattice, Phys. Rev. Lett. 98, 117205 (2007), doi:10.1103/PhysRevLett.98.117205, arXiv:cond-mat/0611414 (Table I, row SL-[0, π], column 12x12x3 lattice)",
+          "verified": {
+            "checked_on": "2026-11-12",
+            "method": "source text of arXiv:1105.0341 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-12)",
+            "reported_as": "−0.42863(2)",
+            "note": "page 3, 'Its energy per site is E/J = −0.42863(2)' for the nearest-neighbour U(1) Dirac spin liquid on the 432-site cluster ('on a 432-site cluster with mixed periodic-antiperiodic boundary conditions', lines 125-126); sources/1105.0341.txt line 136; version read: arXiv text (sources/1105.0341.txt, pypdf layout mode); journal version not read in this reading (it was read in the second reading of 2026-11-16) | H = J sum_<ij> S_i.S_j with spin-1/2 operators, nearest neighbours only; energies printed as E/J per site, the S.S convention per site (RULES.md 5). Plausibility: every value lies above the 192-site variational records (about -0.4359) and, for the Dirac state, within 1e-4 of its 192-site value (-0.4286749), as a gapless state's energy should.",
+            "secondary_of": "Iqbal, Becca & Poilblanc, Projected wave function study of Z2 spin liquids on the kagome lattice for the spin-1/2 quantum Heisenberg antiferromagnet, Phys. Rev. B 84, 020407(R) (2011), doi:10.1103/PhysRevB.84.020407, arXiv:1105.0341",
+            "journal_read": {
+              "checked_on": "2026-11-18",
+              "scope": "value",
+              "method": "published PDF, Phys. Rev. Lett. 98, 117205 (2007), journals.aps.org/prl/pdf/10.1103/PhysRevLett.98.117205, opened in a browser on 2026-11-18 (a script fetch of the same URL returned 401 on 2026-11-16); PDF text layer read and kept as the reading's evidence; arXiv compared: cond-mat/0611414",
+              "location": "Table I (p. 117205-2), row SL-[0, π], column '12 × 12 × 3 lattice'; repeated in Table II (p. 117205-3), row 'U(1)-Dirac spin liquid'",
+              "reported_as": "−0.42863(2) (energy per site, units of J)",
+              "conversion": "-0.42863 x 432 x 4 = -740.67264 (S.S to the stored Pauli convention) = stored; sigma 0.00002 x 1728 = 0.03456",
+              "note": "Journal and arXiv identical in this cell, and in the 8 × 8 × 3 cell (−0.42866(2)). The same table prints SL-[0, 0] on 12 × 12 × 3 as −0.4121(1), the coarser value the note on the uniform RVB row cites. Ran et al. are the reference since the correction of 2026-11-16 (ruled 2026-11-16); the row stays secondary of PRB 84, 020407(R), where the value was read.",
+              "source_entry": "RP2-heisenberg-tfising#43 journal read (qmbl-verify 2026-11-16)"
+            }
+          }
+        },
+        {
+          "energy": -712.21248,
+          "physical": -0.41216,
+          "sigma": 0.01728,
+          "method": "VMC",
+          "reference": "Iqbal, Becca & Poilblanc, Projected wave function study of Z2 spin liquids on the kagome lattice for the spin-1/2 quantum Heisenberg antiferromagnet, Phys. Rev. B 84, 020407(R) (2011), doi:10.1103/PhysRevB.84.020407, arXiv:1105.0341",
+          "verified": {
+            "checked_on": "2026-11-12",
+            "method": "source text of arXiv:1105.0341 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-12)",
+            "reported_as": "−0.41216(1)",
+            "note": "page 3, 'its energy per site is E/J = −0.41216(1)' for the nearest-neighbour uniform RVB state [0, 0] on the same 432-site cluster; the sentence cites refs. 18 and 19 (Ran, Hermele, Lee & Wen, PRL 98, 117205; Hermele et al., PRB 77, 224413); Ran et al. print this state on the same 12x12x3 cluster only as −0.4121(1), so the five-digit value is kept as this paper's (ruled 2026-11-16); arXiv:1203.3421 credits −0.41216(1) to Ran et al. (its Ref. [32]); sources/1105.0341.txt line 144; version read: arXiv text (sources/1105.0341.txt, pypdf layout mode); journal version not read in this reading (it was read in the second reading of 2026-11-16) | H = J sum_<ij> S_i.S_j with spin-1/2 operators, nearest neighbours only; energies printed as E/J per site, the S.S convention per site (RULES.md 5). Plausibility: every value lies above the 192-site variational records (about -0.4359) and, for the Dirac state, within 1e-4 of its 192-site value (-0.4286749), as a gapless state's energy should.",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -740.8132992,
+          "physical": -0.42871139999999996,
+          "sigma": 0.0005184,
+          "method": "VMC",
+          "reference": "Iqbal, Poilblanc, Thomale & Becca, Persistence of the gapless spin liquid in the breathing kagome Heisenberg antiferromagnet, Phys. Rev. B 97, 115127 (2018), doi:10.1103/PhysRevB.97.115127, arXiv:1712.04579",
+          "verified": {
+            "checked_on": "2026-11-12",
+            "method": "source text of arXiv:1712.04579 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-12)",
+            "reported_as": "−0.4287114(3)",
+            "note": "Supplemental Material Table S1, row J▽/J∆ = 1.0 (isotropic kagome), column 432; sources/1712.04579.txt line 509; version read: arXiv text (sources/1712.04579.txt, pypdf layout mode); journal version not read in this reading (it was read in the second reading of 2026-11-16) | Eq. (1): H = J∆ sum_∆ S_i.S_j + J▽ sum_▽ S_i.S_j with spin-1/2 operators; at J▽/J∆ = 1.0 the nearest-neighbour kagome Heisenberg model; energies printed as E/J per site, the S.S convention per site (RULES.md 5). Plausibility: every value lies above the 192-site variational records (about -0.4359) and, for the Dirac state, within 1e-4 of its 192-site value (-0.4286749), as a gapless state's energy should.",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-11-16",
+              "scope": "value",
+              "method": "PRB 97, 115127 (2018) publisher Supplemental Material PDF (journals.aps.org/prb/supplemental/10.1103/PhysRevB.97.115127/Supp_Mat.pdf, fetched 2026-11-16) and publisher main-text PDF, pypdf layout + plain mode; cross-read with arXiv:1712.04579 (latest version v2) cached text qmbl/sources/1712.04579.txt; journal and arXiv Tables S1/S2 agree digit for digit",
+              "location": "Supplemental Material Table S1, row J▽/J∆ = 1.0, column 432 (journal SM p. 2; arXiv text line 509)",
+              "reported_as": "−0.4287114(3)",
+              "conversion": "-0.4287114 x 4 x 432 = -740.8132992; sigma 3.0e-7 x 1728 = 0.0005184",
+              "note": "Eq. (1) H = J∆ Σ_∆ S_i·S_j + J▽ Σ_▽ S_i·S_j, S = 1/2 operators; at J▽/J∆ = 1.0 the nearest-neighbour kagome Heisenberg model; table prints 'variational ground-state energies per site E/J∆'; clusters 'T1 = La1 and T2 = La2 ... N = 3L^2', L = 12 for N = 432, the instance's rhombic torus; 'mixed boundary conditions, i.e., anti-periodic along a1 and periodic along a2' are those of the auxiliary fermionic Hamiltonian ('In order to have a nondegenerate ground state of the auxiliary Hamiltonian, we choose antiperiodic and periodic boundary conditions along a1 and a2', Sec. II A), the spin model is periodic. Pure VMC (no Lanczos step) of a Gutzwiller-projected state: variational. Next-nearest-neighbour hopping is a variational parameter of the auxiliary Hamiltonian, not a spin coupling. Bracket not defined in the paper (stored as printed). Journal SM = arXiv. No other row on the instance carries this number (duplicate check against data/Heisenberg/kagome-12x12_432_P.json).",
+              "source_entry": "RP2-heisenberg-tfising#0 (qmbl-verify 2026-11-16)"
+            }
+          }
+        },
+        {
+          "energy": -740.8395648,
+          "physical": -0.42872659999999996,
+          "sigma": 0.0006912,
+          "method": "VMC",
+          "reference": "Iqbal, Poilblanc, Thomale & Becca, Persistence of the gapless spin liquid in the breathing kagome Heisenberg antiferromagnet, Phys. Rev. B 97, 115127 (2018), doi:10.1103/PhysRevB.97.115127, arXiv:1712.04579",
+          "verified": {
+            "checked_on": "2026-11-12",
+            "method": "source text of arXiv:1712.04579 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-12)",
+            "reported_as": "−0.4287266(4)",
+            "note": "Supplemental Material Table S2, row J▽/J∆ = 1.0 (isotropic kagome), column 432; sources/1712.04579.txt line 530; version read: arXiv text (sources/1712.04579.txt, pypdf layout mode); journal version not read in this reading (it was read in the second reading of 2026-11-16) | Eq. (1): H = J∆ sum_∆ S_i.S_j + J▽ sum_▽ S_i.S_j with spin-1/2 operators; at J▽/J∆ = 1.0 the nearest-neighbour kagome Heisenberg model; energies printed as E/J per site, the S.S convention per site (RULES.md 5). Plausibility: every value lies above the 192-site variational records (about -0.4359) and, for the Dirac state, within 1e-4 of its 192-site value (-0.4286749), as a gapless state's energy should.",
+            "secondary_of": null,
+            "second_read": {
+              "checked_on": "2026-11-16",
+              "scope": "value",
+              "method": "PRB 97, 115127 (2018) publisher Supplemental Material PDF (journals.aps.org/prb/supplemental/10.1103/PhysRevB.97.115127/Supp_Mat.pdf, fetched 2026-11-16) and publisher main-text PDF, pypdf layout + plain mode; cross-read with arXiv:1712.04579 (latest version v2) cached text qmbl/sources/1712.04579.txt; journal and arXiv Tables S1/S2 agree digit for digit",
+              "location": "Supplemental Material Table S2, row J▽/J∆ = 1.0, column 432 (journal SM p. 2; arXiv text line 530)",
+              "reported_as": "−0.4287266(4)",
+              "conversion": "-0.4287266 x 4 x 432 = -740.8395648; sigma 4.0e-7 x 1728 = 0.0006912",
+              "note": "Eq. (1) H = J∆ Σ_∆ S_i·S_j + J▽ Σ_▽ S_i·S_j, S = 1/2 operators; at J▽/J∆ = 1.0 the nearest-neighbour kagome Heisenberg model; table prints 'variational ground-state energies per site E/J∆'; clusters 'T1 = La1 and T2 = La2 ... N = 3L^2', L = 12 for N = 432, the instance's rhombic torus; 'mixed boundary conditions, i.e., anti-periodic along a1 and periodic along a2' are those of the auxiliary fermionic Hamiltonian ('In order to have a nondegenerate ground state of the auxiliary Hamiltonian, we choose antiperiodic and periodic boundary conditions along a1 and a2', Sec. II A), the spin model is periodic. Pure VMC (no Lanczos step) of a Gutzwiller-projected state: variational. Next-nearest-neighbour hopping is a variational parameter of the auxiliary Hamiltonian, not a spin coupling. Bracket not defined in the paper (stored as printed). Journal SM = arXiv. No other row on the instance carries this number (duplicate check against data/Heisenberg/kagome-12x12_432_P.json).",
+              "source_entry": "RP2-heisenberg-tfising#1 (qmbl-verify 2026-11-16)"
+            }
+          }
+        },
+        {
+          "energy": -692.928,
+          "physical": -0.401,
+          "sigma": 0.1728,
+          "method": "VMC",
+          "reference": "Ran, Hermele, Lee & Wen, Projected-Wave-Function Study of the Spin-1/2 Heisenberg Model on the Kagomé Lattice, Phys. Rev. Lett. 98, 117205 (2007), doi:10.1103/PhysRevLett.98.117205, arXiv:cond-mat/0611414",
+          "verified": {
+            "checked_on": "2026-11-18",
+            "method": "source text of arXiv:cond-mat/0611414 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-18)",
+            "reported_as": "−0.4010(1)",
+            "note": "Table I, row SL-[π/2, 0], column 12x12x3 lattice ('For all candidate projected spin-liquids, we list the energy per site in unit of J'); sources/cond-mat-0611414.txt line 93; version read: Phys. Rev. Lett. 98, 117205 publisher PDF (2026-11-18, Tables I and III identical to the arXiv text) | H = J sum_<ij> S_i.S_j with spin-1/2 operators, nearest neighbours only; energies printed as E/J per site, the S.S convention per site (RULES.md 5). The spin Hamiltonian is periodic; the mixed periodic-antiperiodic boundary conditions are those of the fermionic mean-field state before projection. Plausibility: every value lies above the instance's best variational energy, -0.432519 per site (1-LS VMC, arXiv:1311.5038).",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -675.648,
+          "physical": -0.391,
+          "sigma": 0.1728,
+          "method": "VMC",
+          "reference": "Ran, Hermele, Lee & Wen, Projected-Wave-Function Study of the Spin-1/2 Heisenberg Model on the Kagomé Lattice, Phys. Rev. Lett. 98, 117205 (2007), doi:10.1103/PhysRevLett.98.117205, arXiv:cond-mat/0611414",
+          "verified": {
+            "checked_on": "2026-11-18",
+            "method": "source text of arXiv:cond-mat/0611414 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-18)",
+            "reported_as": "−0.3910(1)",
+            "note": "Table I, row SL-[±π/2, 0], column 12x12x3 lattice ('For all candidate projected spin-liquids, we list the energy per site in unit of J'); sources/cond-mat-0611414.txt line 95; version read: Phys. Rev. Lett. 98, 117205 publisher PDF (2026-11-18, Tables I and III identical to the arXiv text) | H = J sum_<ij> S_i.S_j with spin-1/2 operators, nearest neighbours only; energies printed as E/J per site, the S.S convention per site (RULES.md 5). The spin Hamiltonian is periodic; the mixed periodic-antiperiodic boundary conditions are those of the fermionic mean-field state before projection. Plausibility: every value lies above the instance's best variational energy, -0.432519 per site (1-LS VMC, arXiv:1311.5038).",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -660.4416,
+          "physical": -0.3822,
+          "sigma": 0.1728,
+          "method": "VMC",
+          "reference": "Ran, Hermele, Lee & Wen, Projected-Wave-Function Study of the Spin-1/2 Heisenberg Model on the Kagomé Lattice, Phys. Rev. Lett. 98, 117205 (2007), doi:10.1103/PhysRevLett.98.117205, arXiv:cond-mat/0611414",
+          "verified": {
+            "checked_on": "2026-11-18",
+            "method": "source text of arXiv:cond-mat/0611414 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-18)",
+            "reported_as": "−0.3822(1)",
+            "note": "Table I, row SL-[π/2, π], column 12x12x3 lattice ('For all candidate projected spin-liquids, we list the energy per site in unit of J'); sources/cond-mat-0611414.txt line 97; version read: Phys. Rev. Lett. 98, 117205 publisher PDF (2026-11-18, Tables I and III identical to the arXiv text) | H = J sum_<ij> S_i.S_j with spin-1/2 operators, nearest neighbours only; energies printed as E/J per site, the S.S convention per site (RULES.md 5). The spin Hamiltonian is periodic; the mixed periodic-antiperiodic boundary conditions are those of the fermionic mean-field state before projection. Plausibility: every value lies above the instance's best variational energy, -0.432519 per site (1-LS VMC, arXiv:1311.5038).",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -712.1088,
+          "physical": -0.41209999999999997,
+          "sigma": 0.1728,
+          "method": "VMC",
+          "reference": "Ran, Hermele, Lee & Wen, Projected-Wave-Function Study of the Spin-1/2 Heisenberg Model on the Kagomé Lattice, Phys. Rev. Lett. 98, 117205 (2007), doi:10.1103/PhysRevLett.98.117205, arXiv:cond-mat/0611414",
+          "verified": {
+            "checked_on": "2026-11-18",
+            "method": "source text of arXiv:cond-mat/0611414 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-18)",
+            "reported_as": "−0.4121(1)",
+            "note": "Table I, row uniform RVB SL-[0, 0], column 12x12x3 lattice ('For all candidate projected spin-liquids, we list the energy per site in unit of J'); sources/cond-mat-0611414.txt line 99; version read: Phys. Rev. Lett. 98, 117205 publisher PDF (2026-11-18, Tables I and III identical to the arXiv text) | H = J sum_<ij> S_i.S_j with spin-1/2 operators, nearest neighbours only; energies printed as E/J per site, the S.S convention per site (RULES.md 5). The spin Hamiltonian is periodic; the mixed periodic-antiperiodic boundary conditions are those of the fermionic mean-field state before projection. Plausibility: every value lies above the instance's best variational energy, -0.432519 per site (1-LS VMC, arXiv:1311.5038).",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -740.34432,
+          "physical": -0.42844000000000004,
+          "sigma": 0.03456,
+          "method": "VMC",
+          "reference": "Ran, Hermele, Lee & Wen, Projected-Wave-Function Study of the Spin-1/2 Heisenberg Model on the Kagomé Lattice, Phys. Rev. Lett. 98, 117205 (2007), doi:10.1103/PhysRevLett.98.117205, arXiv:cond-mat/0611414",
+          "verified": {
+            "checked_on": "2026-11-18",
+            "method": "source text of arXiv:cond-mat/0611414 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-18)",
+            "reported_as": "−0.42844(2)",
+            "note": "Table III, row 'VBS state (|χ1/χ2| = 1.05)', column 12x12x3 lattice ('energy per site in unit of J for possible' instabilities of the U(1)-Dirac state); sources/cond-mat-0611414.txt line 159; version read: Phys. Rev. Lett. 98, 117205 publisher PDF (2026-11-18, Tables I and III identical to the arXiv text) | H = J sum_<ij> S_i.S_j with spin-1/2 operators, nearest neighbours only; energies printed as E/J per site, the S.S convention per site (RULES.md 5). The spin Hamiltonian is periodic; the mixed periodic-antiperiodic boundary conditions are those of the fermionic mean-field state before projection. Plausibility: every value lies above the instance's best variational energy, -0.432519 per site (1-LS VMC, arXiv:1311.5038).",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -740.37888,
+          "physical": -0.42846,
+          "sigma": 0.03456,
+          "method": "VMC",
+          "reference": "Ran, Hermele, Lee & Wen, Projected-Wave-Function Study of the Spin-1/2 Heisenberg Model on the Kagomé Lattice, Phys. Rev. Lett. 98, 117205 (2007), doi:10.1103/PhysRevLett.98.117205, arXiv:cond-mat/0611414",
+          "verified": {
+            "checked_on": "2026-11-18",
+            "method": "source text of arXiv:cond-mat/0611414 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-18)",
+            "reported_as": "−0.42846(2)",
+            "note": "Table III, row 'VBS state (|χ1/χ2| = 0.95)', column 12x12x3 lattice ('energy per site in unit of J for possible' instabilities of the U(1)-Dirac state); sources/cond-mat-0611414.txt line 161; version read: Phys. Rev. Lett. 98, 117205 publisher PDF (2026-11-18, Tables I and III identical to the arXiv text) | H = J sum_<ij> S_i.S_j with spin-1/2 operators, nearest neighbours only; energies printed as E/J per site, the S.S convention per site (RULES.md 5). The spin Hamiltonian is periodic; the mixed periodic-antiperiodic boundary conditions are those of the fermionic mean-field state before projection. Plausibility: every value lies above the instance's best variational energy, -0.432519 per site (1-LS VMC, arXiv:1311.5038).",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -740.49984,
+          "physical": -0.42852999999999997,
+          "sigma": 0.03456,
+          "method": "VMC",
+          "reference": "Ran, Hermele, Lee & Wen, Projected-Wave-Function Study of the Spin-1/2 Heisenberg Model on the Kagomé Lattice, Phys. Rev. Lett. 98, 117205 (2007), doi:10.1103/PhysRevLett.98.117205, arXiv:cond-mat/0611414",
+          "verified": {
+            "checked_on": "2026-11-18",
+            "method": "source text of arXiv:cond-mat/0611414 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-18)",
+            "reported_as": "−0.42853(2)",
+            "note": "Table III, row 'chiral spin liquid (θ = 0.05)', column 12x12x3 lattice ('energy per site in unit of J for possible' instabilities of the U(1)-Dirac state); sources/cond-mat-0611414.txt line 163; version read: Phys. Rev. Lett. 98, 117205 publisher PDF (2026-11-18, Tables I and III identical to the arXiv text) | H = J sum_<ij> S_i.S_j with spin-1/2 operators, nearest neighbours only; energies printed as E/J per site, the S.S convention per site (RULES.md 5). The spin Hamiltonian is periodic; the mixed periodic-antiperiodic boundary conditions are those of the fermionic mean-field state before projection. Plausibility: every value lies above the instance's best variational energy, -0.432519 per site (1-LS VMC, arXiv:1311.5038).",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -740.82816,
+          "physical": -0.42872,
+          "sigma": 0.01728,
+          "method": "VMC",
+          "reference": "Iqbal, Becca & Poilblanc, Projected wave function study of Z2 spin liquids on the kagome lattice for the spin-1/2 quantum Heisenberg antiferromagnet, Phys. Rev. B 84, 020407(R) (2011), doi:10.1103/PhysRevB.84.020407, arXiv:1105.0341",
+          "verified": {
+            "checked_on": "2026-11-18",
+            "method": "source text of arXiv:1105.0341 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-18)",
+            "reported_as": "−0.42872(1)",
+            "note": "page 3, 'For the present cluster, these values are E/J = −0.42872(1) per site, and χ2 = −0.0186(2)' (the [0,π; 0,π] state, nearest-neighbour Hamiltonian); the same value is printed for the 576-site cluster in arXiv:1011.3954, a row there; sources/1105.0341.txt line 182; version read: Phys. Rev. B 84, 020407(R) publisher PDF (2026-11-16) and its Supplemental Material (2026-11-18), values identical to the arXiv text | H = J sum_<ij> S_i.S_j with spin-1/2 operators, nearest neighbours only; energies printed as E/J per site, the S.S convention per site (RULES.md 5). The spin Hamiltonian is periodic; the mixed periodic-antiperiodic boundary conditions are those of the fermionic mean-field state before projection. Plausibility: every value lies above the instance's best variational energy, -0.432519 per site (1-LS VMC, arXiv:1311.5038).",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -712.41984,
+          "physical": -0.41228000000000004,
+          "sigma": 0.01728,
+          "method": "VMC",
+          "reference": "Iqbal, Becca & Poilblanc, Projected wave function study of Z2 spin liquids on the kagome lattice for the spin-1/2 quantum Heisenberg antiferromagnet, Phys. Rev. B 84, 020407(R) (2011), doi:10.1103/PhysRevB.84.020407, arXiv:1105.0341",
+          "verified": {
+            "checked_on": "2026-11-18",
+            "method": "source text of arXiv:1105.0341 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-18)",
+            "reported_as": "−0.41228(1)",
+            "note": "Supplemental Material p. 1, 'The energies of the NN [0, 0] SL and the extended 2nd and 3rd n.n. [0, 0] SLs ... are E/J = −0.41216(1), E/J = −0.41228(1), E/J = −0.412308(1) respectively' (the 2nd-neighbour state is the [0, 0;π,π] state of the main text, page 4); journal Supplemental Material (Supp-material.pdf and .tex, APS) prints the same sentence; sources/1105.0341.txt line 318; version read: Phys. Rev. B 84, 020407(R) publisher PDF (2026-11-16) and its Supplemental Material (2026-11-18), values identical to the arXiv text | H = J sum_<ij> S_i.S_j with spin-1/2 operators, nearest neighbours only; energies printed as E/J per site, the S.S convention per site (RULES.md 5). The spin Hamiltonian is periodic; the mixed periodic-antiperiodic boundary conditions are those of the fermionic mean-field state before projection. Plausibility: every value lies above the instance's best variational energy, -0.432519 per site (1-LS VMC, arXiv:1311.5038).",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -712.468224,
+          "physical": -0.41230799999999995,
+          "sigma": 0.001728,
+          "method": "VMC",
+          "reference": "Iqbal, Becca & Poilblanc, Projected wave function study of Z2 spin liquids on the kagome lattice for the spin-1/2 quantum Heisenberg antiferromagnet, Phys. Rev. B 84, 020407(R) (2011), doi:10.1103/PhysRevB.84.020407, arXiv:1105.0341",
+          "verified": {
+            "checked_on": "2026-11-18",
+            "method": "source text of arXiv:1105.0341 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-18)",
+            "reported_as": "−0.412308(1)",
+            "note": "Supplemental Material p. 1, same sentence, the extended 3rd n.n. [0, 0] SL (the main text, page 4: 'the 3rd NN uniform RVB SL with optimized χ2 and χ′3s'); journal Supplemental Material prints the same sentence; sources/1105.0341.txt line 318; version read: Phys. Rev. B 84, 020407(R) publisher PDF (2026-11-16) and its Supplemental Material (2026-11-18), values identical to the arXiv text | H = J sum_<ij> S_i.S_j with spin-1/2 operators, nearest neighbours only; energies printed as E/J per site, the S.S convention per site (RULES.md 5). The spin Hamiltonian is periodic; the mixed periodic-antiperiodic boundary conditions are those of the fermionic mean-field state before projection. Plausibility: every value lies above the instance's best variational energy, -0.432519 per site (1-LS VMC, arXiv:1311.5038).",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -753.084864,
+          "physical": -0.435813,
+          "sigma": 0.003456,
+          "method": "VMC",
+          "reference": "Gapless Nature of Spin Liquid in the $S=1/2$ Kagome Heisenberg Antiferromagnet with Neural-Network Quantum States, arXiv:2611.18840",
+          "verified": {
+            "checked_on": "2026-11-26",
+            "method": "source text of arXiv:2611.18840 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; adversarial re-read: confirmed",
+            "reported_as": "−0.435813(2)",
+            "note": "Table 1, L=12 row | per site S.S, J=1, N=432, fully periodic torus | variance reported as 0.00411, not stored: convention not verified",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -712.0224,
+          "physical": -0.41204999999999997,
+          "sigma": 0.03456,
+          "method": "VMC",
+          "reference": "O. Ma & J. B. Marston, Weak Ferromagnetic Exchange and Anomalous Specific Heat in ZnCu3(OH)6Cl2, Phys. Rev. Lett. 101, 027204 (2008), arXiv:0801.2138",
+          "verified": {
+            "checked_on": "2026-11-29",
+            "method": "source text of arXiv:0801.2138 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; adversarial re-read: confirmed",
+            "reported_as": "-0.41205(2)",
+            "note": "Table I, row 'dimer order' under uniform state | Same as other Table I rows.",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -711.98784,
+          "physical": -0.41203,
+          "sigma": 0.03456,
+          "method": "VMC",
+          "reference": "O. Ma & J. B. Marston, Weak Ferromagnetic Exchange and Anomalous Specific Heat in ZnCu3(OH)6Cl2, Phys. Rev. Lett. 101, 027204 (2008), arXiv:0801.2138",
+          "verified": {
+            "checked_on": "2026-11-29",
+            "method": "source text of arXiv:0801.2138 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; adversarial re-read: confirmed",
+            "reported_as": "-0.41203(2)",
+            "note": "Table I, row 'plaquette order' under uniform state | Same as other Table I rows.",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -740.6208,
+          "physical": -0.42860000000000004,
+          "sigma": 0.05184,
+          "method": "VMC",
+          "reference": "O. Ma & J. B. Marston, Weak Ferromagnetic Exchange and Anomalous Specific Heat in ZnCu3(OH)6Cl2, Phys. Rev. Lett. 101, 027204 (2008), arXiv:0801.2138",
+          "verified": {
+            "checked_on": "2026-11-29",
+            "method": "source text of arXiv:0801.2138 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; adversarial re-read: confirmed",
+            "reported_as": "-0.42860(3)",
+            "note": "Text after Table I: 'imposition of a 5% modulation of the honeycomb type upon the pi-hexagon state raises the energy only slightly, to -0.42860(3)' | Text calls it an energy; lattice is the 432-site one of Table I. S.S, J1=1.",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -740.72448,
+          "physical": -0.42866,
+          "sigma": 0.03456,
+          "method": "VMC",
+          "reference": "O. Ma & J. B. Marston, Weak Ferromagnetic Exchange and Anomalous Specific Heat in ZnCu3(OH)6Cl2, Phys. Rev. Lett. 101, 027204 (2008), arXiv:0801.2138",
+          "verified": {
+            "checked_on": "2026-11-30",
+            "method": "source text of arXiv:0801.2138 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; adversarial re-read: confirmed; convention re-read 2026-11-29: implied",
+            "reported_as": "-0.42866(2)",
+            "note": "Table I, 12x12 3-site unit cells (432 sites), row pi-hexagon state, NN column | implied: Eq. 2: \"H = J1 sum_<ij> S_i . S_j - J2 sum_<<ij>> S_i . S_j ... For convenience, we set J1 = 1 in the following.\" Text: \"For the variational calculation we adopt periodic boundary conditions.\" \"The energies of the candidate states are calculated on an oblique lattice with 12 x 12 3-site unit cells ( (Eq. 2 and following; Sec. on 2D kagome lattice; Table I, NN column; text after Table I); S.S and J1 = 1 are printed (Eq. 2); the lattice is 12x12 three-site cells = 432 sites, periodic for the variational calculation (the mixed periodic/antiperiodic condition is the fermionic spinon choice, as the caption says). Per site is implied although the NN column is headed as a correlation funct",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -740.55168,
+          "physical": -0.42856,
+          "sigma": 0.05184,
+          "method": "VMC",
+          "reference": "O. Ma & J. B. Marston, Weak Ferromagnetic Exchange and Anomalous Specific Heat in ZnCu3(OH)6Cl2, Phys. Rev. Lett. 101, 027204 (2008), arXiv:0801.2138",
+          "verified": {
+            "checked_on": "2026-11-30",
+            "method": "source text of arXiv:0801.2138 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; adversarial re-read: confirmed; convention re-read 2026-11-29: implied",
+            "reported_as": "-0.42856(3)",
+            "note": "Table I, row 'dimer order' under pi-hexagon state; bond amplitudes modulated by 5% | implied: Eq. 2: \"H = J1 sum_<ij> S_i . S_j - J2 sum_<<ij>> S_i . S_j ... For convenience, we set J1 = 1 in the following.\" Text: \"For the variational calculation we adopt periodic boundary conditions.\" \"The energies of the candidate states are calculated on an oblique lattice with 12 x 12 3-site unit cells ( (Eq. 2 and following; Sec. on 2D kagome lattice; Table I, NN column; text after Table I); S.S and J1 = 1 are printed (Eq. 2); the lattice is 12x12 three-site cells = 432 sites, periodic for the variational calculation (the mixed periodic/antiperiodic condition is the fermionic spinon choice, as the caption says). Per site is implied although the NN column is headed as a correlation funct",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -740.29248,
+          "physical": -0.42840999999999996,
+          "sigma": 0.06912,
+          "method": "VMC",
+          "reference": "O. Ma & J. B. Marston, Weak Ferromagnetic Exchange and Anomalous Specific Heat in ZnCu3(OH)6Cl2, Phys. Rev. Lett. 101, 027204 (2008), arXiv:0801.2138",
+          "verified": {
+            "checked_on": "2026-11-30",
+            "method": "source text of arXiv:0801.2138 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; adversarial re-read: confirmed; convention re-read 2026-11-29: implied",
+            "reported_as": "-0.42841(4)",
+            "note": "Table I, row 'plaquette order' under pi-hexagon state; 5% modulation | implied: Eq. 2: \"H = J1 sum_<ij> S_i . S_j - J2 sum_<<ij>> S_i . S_j ... For convenience, we set J1 = 1 in the following.\" Text: \"For the variational calculation we adopt periodic boundary conditions.\" \"The energies of the candidate states are calculated on an oblique lattice with 12 x 12 3-site unit cells ( (Eq. 2 and following; Sec. on 2D kagome lattice; Table I, NN column; text after Table I); S.S and J1 = 1 are printed (Eq. 2); the lattice is 12x12 three-site cells = 432 sites, periodic for the variational calculation (the mixed periodic/antiperiodic condition is the fermionic spinon choice, as the caption says). Per site is implied although the NN column is headed as a correlation funct",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -712.1952,
+          "physical": -0.41215,
+          "sigma": 0.03456,
+          "method": "VMC",
+          "reference": "O. Ma & J. B. Marston, Weak Ferromagnetic Exchange and Anomalous Specific Heat in ZnCu3(OH)6Cl2, Phys. Rev. Lett. 101, 027204 (2008), arXiv:0801.2138",
+          "verified": {
+            "checked_on": "2026-11-30",
+            "method": "source text of arXiv:0801.2138 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; adversarial re-read: confirmed; convention re-read 2026-11-29: implied",
+            "reported_as": "-0.41215(2)",
+            "note": "Table I, row uniform state, NN column | implied: Eq. 2: \"H = J1 sum_<ij> S_i . S_j - J2 sum_<<ij>> S_i . S_j ... For convenience, we set J1 = 1 in the following.\" Text: \"For the variational calculation we adopt periodic boundary conditions.\" \"The energies of the candidate states are calculated on an oblique lattice with 12 x 12 3-site unit cells ( (Eq. 2 and following; Sec. on 2D kagome lattice; Table I, NN column; text after Table I); S.S and J1 = 1 are printed (Eq. 2); the lattice is 12x12 three-site cells = 432 sites, periodic for the variational calculation (the mixed periodic/antiperiodic condition is the fermionic spinon choice, as the caption says). Per site is implied although the NN column is headed as a correlation funct",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -663.06816,
+          "physical": -0.38372,
+          "sigma": 0.01728,
+          "method": "VMC",
+          "reference": "Iqbal, Becca & Poilblanc, Projected wave function study of Z2 spin liquids on the kagome lattice for the spin-1/2 quantum Heisenberg antiferromagnet, Phys. Rev. B 84, 020407(R) (2011), doi:10.1103/PhysRevB.84.020407, arXiv:1105.0341",
+          "verified": {
+            "checked_on": "2026-12-02",
+            "method": "source text of arXiv:1105.0341 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-29), convention resolved by a second reading of the source text (2026-12-02)",
+            "reported_as": "≃−0.38372(1)",
+            "note": "'The energy of the SL-[pi,pi] computed in this way is E/J ≃ -0.38372(1) per site' | All variational calculations of the paper are on a 432-site cluster with mixed periodic-antiperiodic boundary conditions (Results), the cluster of the paper's other rows on this instance; E/J per site printed; the energy is the theta -> 0 limit of a theta-flux insertion, computed approximately, so extrapolated; printed with ≃",
+            "secondary_of": null
+          }
+        }
+      ]
+    },
+    {
+      "L": 18,
+      "N": 972,
+      "path": "data/Heisenberg/kagome-18x18_972_P.json",
+      "sha": "f4120925b69ff3a2347aa9b541c3d213e98953d0",
+      "model": "Heisenberg",
+      "lattice": "kagome-18x18",
+      "boundary": "P",
+      "params": {},
+      "cluster": "rhombic torus of 18 x 18 three-site unit cells, edge vectors 18 a1 and 18 a2 (a1, a2 the triangular Bravais vectors, 60 degrees apart), the pattern of kagome-8x8_192_P and kagome-10x10_300_P. Defined by arXiv:2008.07829: 'The calculation is done on a L x L x 3 cluster' (Sec. III A; L = 18 is its largest converged cluster), with N = 3L^2 in arXiv:2611.05174 Table II. The spin Hamiltonian is periodic; 'periodic - anti-periodic boundary condition' is that of the fermionic state before projection",
+      "nominal": [
+        {
+          "energy": -1666.929456,
+          "physical": -0.42873700000000003,
+          "sigma": 0.003888,
+          "method": "VMC",
+          "reference": "Chun Zhang and Tao Li, Variational study of the ground state and spin dynamics of the spin-1/2 kagome antiferromagnetic heisenberg model and its implication for herbertsmithite ZnCu3(OH)6Cl2, Phys. Rev. B 102, 195106 (2020), arXiv:2008.07829, as printed in Sun, Roth, Chen & Heyl, Evidence for a Dirac Spin Liquid in the Kagome Heisenberg Antiferromagnet from High-Precision Neural-Network Quantum States, arXiv:2611.05174, Table II",
+          "verified": {
+            "checked_on": "2026-11-26",
+            "method": "source text of arXiv:2611.05174 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; re-read 2026-11-26 and a filing check 2026-11-26",
+            "reported_as": "-0.428737(1)J",
+            "note": "Table II of arXiv:2611.05174 (Supplemental Material, 'Variational energy density of the optimized Z2* reference state reported in Ref. [6]'), row L = 18, N = 3L^2 = 972, column E_Z2*/N; the main text prints -0.428783(1) for L = 8 as the Z2 projected mean-field VMC value of the same reference; Ref. [6] there is Zhang & Li (PRB 102, 195106). The local arXiv text of 2008.07829 (Sept 2020) prints no table, only Fig. 5 (U(1) and Z2 energy against L, error bar smaller than the symbol), whose points agree with the Table II values to the figure's resolution; version read: arXiv text of 2611.05174 (sources/2611.05174.txt lines 1161-1167), arXiv text of 2008.07829 | Zhang & Li Eq. (1): H_J = J sum_<ij> S_i.S_j over nearest-neighbour kagome bonds, spin-1/2; the calculation 'is done on a L x L x 3 cluster with periodic - anti-periodic boundary condition' (Sec. III A), the spinon (mean-field) boundary condition of the Gutzwiller state, so the spin torus is the rhombic L x L x 3 one of the instance. 2611 Table II lists N = 3L^2 and E/N in units of J, S.S per site; no conversion. The number exists as a table entry only in 2611.05174; the producing paper prints it as a plotted point, which is not read (RULES.md 8). Row is secondary of Zhang & Li; the Z2 state of Table II is the optimized Z2[0,pi]beta RVB ansatz with up to third-neighbour bonds.",
+            "secondary_of": "arXiv:2611.05174"
+          }
+        }
+      ]
+    },
+    {
+      "L": 24,
+      "N": 1728,
+      "path": "data/Heisenberg/kagome-24x24_1728_P.json",
+      "sha": "761209e2c14a0f34e88ff80a5dcaeb7b677ddec3",
+      "model": "Heisenberg",
+      "lattice": "kagome-24x24",
+      "boundary": "P",
+      "params": {},
+      "cluster": "rhombic torus of 24 x 24 three-site unit cells, edge vectors 24 a1 and 24 a2 (a1 = (2, 0), a2 = (1, sqrt3)), the pattern of kagome-8x8_192_P and kagome-12x12_432_P. Defined by arXiv:1712.04579: 'we consider toric clusters that are defined by T1 = La1 and T2 = La2, and thus consist of N = 3L2 sites' (Sec. I), 'All the clusters are of the type 3xLxL' (Tables S1, S2). The spin Hamiltonian is periodic; the 'mixed boundary conditions, i.e., anti-periodic along a1 and periodic along a2' of the table captions are those of the fermionic state before projection. Created for the table column printed '1768', which is the 24 x 24 cluster of 1728 sites (see convention_check)",
+      "nominal": [
+        {
+          "energy": -2963.291904,
+          "physical": -0.428717,
+          "sigma": 0.048384,
+          "method": "VMC",
+          "reference": "Iqbal, Poilblanc, Thomale & Becca, Persistence of the gapless spin liquid in the breathing kagome Heisenberg antiferromagnet, Phys. Rev. B 97, 115127 (2018), doi:10.1103/PhysRevB.97.115127, arXiv:1712.04579",
+          "verified": {
+            "checked_on": "2026-11-26",
+            "method": "source text of arXiv:1712.04579 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; re-read 2026-11-26 and a filing check 2026-11-26",
+            "reported_as": "-0.428717(7)",
+            "note": "Supplemental Material Table S1, row J_down/J_up = 1.0, column '1768' (sources/1712.04579.txt line 509); version read: arXiv text (sources/1712.04579.txt, v of 2018-03-16); journal version not read | Eq. (1): H = J_up sum S_i.S_j + J_down sum S_i.S_j with spin-1/2 operators; at J_down/J_up = 1.0 the nearest-neighbour kagome Heisenberg model; energies printed as E/J per site, S.S convention (RULES.md 5). Implied, not stated (RULES.md 8): the column headed 1768 is the 1728-site cluster. The paper states N = 3L^2 and 'All the clusters are of the type 3 x L x L' (Tables S1, S2), and 'L = 4n with n ranging from 1 to 7' (Sec. III). The seven printed columns 48, 192, 432, 768, 1200, 1768, 2352 are n = 1, 2, 3, 4, 5, (6), 7; 3(4n)^2 gives 1728 for n = 6, and 1768 is 3L^2 for no integer L (L = 24.28). Only n = 6 is missing from the printed sequence, so the printed 1768 is a misprint of 1728. Plausibility: the value lies between the printed 1200- and 2352-site values of the same row.",
+            "secondary_of": null
+          }
+        },
+        {
+          "energy": -2963.3472,
+          "physical": -0.428725,
+          "sigma": 0.06912,
+          "method": "VMC",
+          "reference": "Iqbal, Poilblanc, Thomale & Becca, Persistence of the gapless spin liquid in the breathing kagome Heisenberg antiferromagnet, Phys. Rev. B 97, 115127 (2018), doi:10.1103/PhysRevB.97.115127, arXiv:1712.04579",
+          "verified": {
+            "checked_on": "2026-11-26",
+            "method": "source text of arXiv:1712.04579 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; re-read 2026-11-26 and a filing check 2026-11-26",
+            "reported_as": "-0.428725(10)",
+            "note": "Supplemental Material Table S2, row J_down/J_up = 1.0, column '1768' (sources/1712.04579.txt line 530); version read: arXiv text (sources/1712.04579.txt, v of 2018-03-16); journal version not read | Eq. (1): H = J_up sum S_i.S_j + J_down sum S_i.S_j with spin-1/2 operators; at J_down/J_up = 1.0 the nearest-neighbour kagome Heisenberg model; energies printed as E/J per site, S.S convention (RULES.md 5). Implied, not stated (RULES.md 8): the column headed 1768 is the 1728-site cluster. The paper states N = 3L^2 and 'All the clusters are of the type 3 x L x L' (Tables S1, S2), and 'L = 4n with n ranging from 1 to 7' (Sec. III). The seven printed columns 48, 192, 432, 768, 1200, 1768, 2352 are n = 1, 2, 3, 4, 5, (6), 7; 3(4n)^2 gives 1728 for n = 6, and 1768 is 3L^2 for no integer L (L = 24.28). Only n = 6 is missing from the printed sequence, so the printed 1768 is a misprint of 1728. Plausibility: the value lies between the printed 1200- and 2352-site values of the same row.",
+            "secondary_of": null
+          }
+        }
+      ]
+    }
+  ],
+  "active": {
+    "head": "9e5018b1a6c150a6dd9fefdceb478d89a1031244",
+    "sha": "0a8614261c1833b4e5af2cc12a5c3758480dc70c",
+    "active": [
+      "| Heisenberg/kagome-12x12_432_P | −411360184147/1000000000000 (outward) | −710830398206879/1000000000000 raw total (outward) | Exact open three-18-spin tile long-seam response, 8 54-spin product groups, same fixed coefficients all L. Restricted 11D per-group interval [−.411360185,−.411360184147]/site, projected outer terms zero; improves prior paired−.410184504813. L6 closing seam rejects. | Nominal −.43652/site stronger; no record. | [Independent exact proof](research/certified-kagome-open-triple-depth/independent/INDEPENDENT_AUDIT.md) |",
+      "| Heisenberg/kagome-18x18_972_P | −411360184147/1000000000000 (outward) | −1599368395965477/1000000000000 raw total (outward) | Exact open three-18-spin tile long-seam response, 18 54-spin product groups, same fixed coefficients all L. Restricted 11D per-group interval [−.411360185,−.411360184147]/site, projected outer terms zero; rescues prior unmatched pair transfer nonwin−.409594614472. L6 closing seam rejects. | Nominal −.428737/site stronger; no record. | [Independent exact proof](research/certified-kagome-open-triple-depth/independent/INDEPENDENT_AUDIT.md) |",
+      "| Heisenberg/kagome-24x24_1728_P | −411360184147/1000000000000 (outward) | −2843321592827516/1000000000000 raw total (outward) | Exact open three-18-spin tile long-seam response, 32 54-spin product groups, same fixed coefficients all L. Restricted 11D per-group interval [−.411360185,−.411360184147]/site, projected outer terms zero; improves prior paired−.410184504813. L6 closing seam rejects. | Nominal −.428725/site stronger; no record. | [Independent exact proof](research/certified-kagome-open-triple-depth/independent/INDEPENDENT_AUDIT.md) |"
+    ]
+  },
+  "prior": {
+    "contractions": "5380344fa53b134d2ba1fe41c47cea9f4a0534c3",
+    "priorAuthor": "a072ddd7396b9effb96081f5deb84e5841027c15",
+    "priorPeer": "f532a1c1819bc78c46dc738e314ab5444722bb36",
+    "tripleAuthor": "6672b710e57771778521c8a4d3aaa63d605d8c9c",
+    "triplePeer": "04a50fdcdc9ab9213c46de7dd9e8fcd92f999536",
+    "tripleAudit": "ae088817435a925cca01223516387573b23ef029",
+    "tripleCensus": "b94cb1f9e3af8f1383940b102c03d97a80b5d72d",
+    "tripleExact": "15c9163e2c9d3fbd89871175c6be6535203fc0de"
+  },
+  "publicExactIDSearch": [
+    {
+      "query": "repo:quantum-many-body-leaderboard/open-problems is:pr \"kagome-12x12_432_P\"",
+      "count": 0,
+      "scope": "exact ID search only, not exhaustiveness"
+    },
+    {
+      "query": "repo:quantum-many-body-leaderboard/open-problems is:pr \"kagome-18x18_972_P\"",
+      "count": 0,
+      "scope": "exact ID search only, not exhaustiveness"
+    },
+    {
+      "query": "repo:quantum-many-body-leaderboard/open-problems is:pr \"kagome-24x24_1728_P\"",
+      "count": 0,
+      "scope": "exact ID search only, not exhaustiveness"
+    }
+  ]
+}

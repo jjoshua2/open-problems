@@ -30,6 +30,25 @@ class Evidence(unittest.TestCase):
         self.assertFalse(audit.match("-.02442550", "2.9e-7", r))
         self.assertFalse(audit.match("-.02442549", "", r))
 
+    def test_copied_numbers_on_another_pr(self):
+        r = audit.archived(audit.ROOT / "data/Q-04-113p20")
+        row = dict(pr="537", instance_id=r["instance"], energy=str(r["energy"]),
+                   sigma=str(r["sigma"]), full_energy="", full_sigma="")
+        def matches(**changes):
+            return audit.matching_cards(dict(row, **changes), [r], "full_energy", "full_sigma")
+        self.assertEqual(matches(), [r])
+        self.assertFalse(matches(instance_id="another cell"))
+        self.assertFalse(matches(full_sigma=row["sigma"]))
+        self.assertFalse(matches(full_energy=row["energy"], full_sigma="0.0001"))
+
+    def test_resubmission_pins_and_pair_selection(self):
+        from unittest import mock
+        self.assertEqual(recheck.resubmissions(), {"535": "151", "537": "114", "538": "141"})
+        with mock.patch.object(recheck, "inputs", return_value=[]) as inputs:
+            self.assertEqual(recheck.main(["537", "--prepare"]), 0)
+            self.assertEqual(inputs.call_args.args[0], recheck.checkpoint(114, q04=True))
+            self.assertEqual(inputs.call_args.args[1].parent.name, "114")
+
     def test_only_named_cards_and_consistent_seeds(self):
         folder = audit.ROOT / "data/Q-04-74p20"
         result = audit.archived(folder)

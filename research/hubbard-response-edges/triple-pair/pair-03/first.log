@@ -1,0 +1,4 @@
+[score] Hubbard/rectangular-6x32_192_P_84_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 48.0 h; seed 2130453138
+[score] streaming connected configurations through the NetKet kernel
+[score] burn-in 256/256 sweeps per chain, 53.6 min
+[score] local-energy check (block 0): max |dE| 1.82e-12, pass True

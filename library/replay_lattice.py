@@ -21,7 +21,7 @@ ARCHIVED = {
 }
 
 
-def run(pr, seed, burn, work, cache):
+def run(pr, seed, burn, work, cache, chunk=None):
     if seed not in ARCHIVED[pr] or burn not in (1, 256):
         raise ValueError("Expected an archived seed and one of the two warm-ups")
     row = recheck.checkpoint(pr)
@@ -36,7 +36,10 @@ def run(pr, seed, burn, work, cache):
     from qrec_verify import external, score, measure, research
     jax.config.update("jax_enable_x64", True)
     budget = 8192 if pr == 64 else 131072
-    chunk = 512 if pr == 64 else 8192
+    if chunk is None:
+        chunk = 512 if pr == 64 else 4096
+    if chunk < 1:
+        raise ValueError("Expected a positive batch size")
     energy, sigma = ARCHIVED[pr][seed]
     result = dict(diagnostic_only=True, claim_ready=False, pr=pr, seed=seed, requested_sweeps=burn,
                   instance=inst["instance_id"], instance_sha256=row["instance_sha256"],
@@ -83,7 +86,8 @@ if __name__ == "__main__":
     p.add_argument("pr", type=int, choices=sorted(ARCHIVED))
     p.add_argument("--seed", type=int, required=True)
     p.add_argument("--burn", type=int, required=True, choices=(1, 256))
+    p.add_argument("--chunk-size", type=int, help="Local-energy batch size (512 on #64, 4096 on #85)")
     p.add_argument("--dir", type=Path, required=True)
     p.add_argument("--cache", type=Path, default=Path.home() / ".cache" / "qmbl-rechecks")
     a = p.parse_args()
-    run(a.pr, a.seed, a.burn, a.dir.resolve(), a.cache)
+    run(a.pr, a.seed, a.burn, a.dir.resolve(), a.cache, a.chunk_size)

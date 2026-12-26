@@ -7,19 +7,36 @@ Use the [agent commands](../../VERIFICATION.md) and [checkpoint audit](../../VER
 Use the [recheck queue](queue.csv) for the exact command, code revision, SHA-256, archived seed matches and research pair outcomes. The 86 rows comprise the 44 originally flagged open checkpoints, four closed ones, four earlier capped states and 34 other accelerated combinations. This is an inventory of evidence. Only the first group describes the size of the original open issue. The other accelerated entries are included for provenance, even when the two bugs have no known effect.
 
 - If `superseded` is true the command selects the earlier Q-04 weights. Inspect the PR before starting a new measurement. Choose a new output directory if one already exists. Keep the exact seeds on a retry after an allocation failure.
-- A blank step comparison means neither build has a complete two-seed comparison in the table. A zero means neither seed matched. `q04_would_continue` counts the seeds where the newer rule would still be warming up at the archived step.
+- A blank step or estimate comparison means the two-seed comparison is incomplete or absent. For the closed lattice tests, `one_sweep_matches` and `full_warmup_matches` count completed seeds that match both the archived energy and uncertainty at that warm-up length. A zero means neither seed matched. `q04_would_continue` counts the seeds where the newer rule would still be warming up at the archived step.
 - The historical Q-04 verdict and the new `research_pair_passed` are different columns. False in the latter means no passing standard pair in this follow-up. Check the filenames and corresponding outcomes in order for failed and incomplete runs.
 
 Rebuild the checklist offline with `python "$INDEX/library/audit_queue.py" > queue.csv`. It checks input hashes, sampler identities, outcomes and the recorded build for the archived attempts. It cannot authenticate third-party artifacts or replace a run of the scorer.
 
 ## Which numbers changed
 
-[PR changes](updates.csv) and [scope changes](scope_delta.csv) extend the [original scope](../scope.csv) through upstream PR #534. Replace on the key `pr,instance` and retain rows absent from the delta. This covers 435 PRs from jjoshua2, including the schema PR #88 and 444 energy entries. At the scan, 389 entries were open and 55 were closed, including merges. The historical [RESULTS table](../../RESULTS.md) still refers to the December 24 inventory. Its labels have been corrected separately.
+[PR changes](updates.csv) and [scope changes](scope_delta.csv) extend the [original scope](../scope.csv) through upstream PR #542. Replace on the key `pr,instance` and retain rows absent from the delta. This covers 443 PRs from jjoshua2, including the schema PR #88 and 452 energy entries. At the scan, 397 entries were open and 55 were closed, including merges. The historical [RESULTS table](../../RESULTS.md) still refers to the December 24 inventory. Its labels have been corrected separately.
 
 - 25 PRs changed their reported numbers without changing anything under `state`, including the entry point, source URL and weight hash. Nineteen use both seeds and the exact energy and error of a Q-04 combination. Another five match the rounded values. The remaining PR, #22, cites a reduced 32,768-sample score. Eight of the 19 exact matches are in the original flagged set. They are #48, #66, #74, #77, #115, #116, #133 and #137. Retain the old estimates when analyzing why numbers changed. The two largest shifts among those eight were +2.01 combined reported errors for #137 and +1.99 for #115. The comparison uses quadrature for scale and assumes no covariance.
 - #16, #68 and the eight #86 entries were merged. #85 was closed without a merge. #527 and #530–534 added six HEG3D states, outside the two defects. The original 44 open checkpoints remain in scope.
 - [QMBL PR #528](https://github.com/quantum-many-body-leaderboard/open-problems/pull/528) proposed results for 11 entries, including #85. The [measurement comparison](qmbl_528.csv) records the files at [b27040f](https://github.com/quantum-many-body-leaderboard/open-problems/tree/b27040f56418b01ebed576565530a0c29e447d1c), with each result's Git blob ID. All 11 match the PR code and checkpoint URLs and reported numbers. The proposal uses two `first` measurements of each state with v1.14.1. The [upstream scorer](https://github.com/quantum-many-body-leaderboard/verifier/blob/9e6849c0638d764c1d3d62969756640047bfc997/qrec_verify/score.py) had the susceptible discard call and its requirements pinned NetKet 3.22.4. The result JSON does not establish the effective warm-up at the runtime site. This caveat concerns the two lattice entries. #68 has an independent exact check and #85 has the sampling-free reference below.
 - Publication was pending at this snapshot. Follow [the maintainer proposal](https://github.com/quantum-many-body-leaderboard/open-problems/pull/529) to keep PRs fixed once measurement begins. Record follow-up checks in the index. Use a new PR for an improved state.
+
+### Same weights, new PR numbers
+
+We checked the [eight resubmissions](resubmissions.csv) against the metadata blobs at both revisions. Each has the same instance, code URL, entry point, checkpoint URL and SHA-256 as its predecessor. For all four HEG rows, both seeds, the sample count, combined energy and uncertainty also match the archived Q-04 combination exactly. **Count each archived measurement once.** The same authors may report it again on a later PR.
+
+| Earlier PR | Later PR | Evidence at this snapshot |
+|---|---|---|
+| #151 | [#535](https://github.com/quantum-many-body-leaderboard/open-problems/pull/535) | [C++ first sampler twice](../../data/Q-04-69p40), capped flow |
+| #114 | [#537](https://github.com/quantum-many-body-leaderboard/open-problems/pull/537) | [C++ first sampler twice](../../data/Q-04-113p20), capped flow |
+| #141 | [#538](https://github.com/quantum-many-body-leaderboard/open-problems/pull/538) | [C++ first sampler twice](../../data/Q-04-114p30), crowding backflow |
+| #20 | [#539](https://github.com/quantum-many-body-leaderboard/open-problems/pull/539) | [Original scorer, first sampler twice](../../data/Q-04-42b50/run.sh), no fast evaluator indicated |
+| #235 | [#536](https://github.com/quantum-many-body-leaderboard/open-problems/pull/536) | Hydrogen chain, reports first and second at full budget |
+| #171 | [#540](https://github.com/quantum-many-body-leaderboard/open-problems/pull/540) | Hydrogen chain, reports a reduced first run |
+| #173 | [#541](https://github.com/quantum-many-body-leaderboard/open-problems/pull/541) | Hydrogen chain, reports first and second at full budget |
+| #172 | [#542](https://github.com/quantum-many-body-leaderboard/open-problems/pull/542) | Hydrogen chain, reports first and second at full budget |
+
+The first three PRs mention both official verifier runs and a fast kernel. The cards identify a C++ evaluator. Treat these as accelerated results subject to the same checks as their predecessors. None adds a new checkpoint to the 44. The queue lists the later numbers under `also_reported_by`. For these three the recheck command accepts either PR number and selects the same archived weights. For other diagnostic tools use the earlier number. All four hydrogen chains are outside the two defects.
 
 ## Accelerated evidence
 
@@ -29,7 +46,7 @@ The matching rule for the December 24 tables uses the same PR and instance and c
 
 **#115 has conflicting descriptions.** Its [updated metadata](https://github.com/quantum-many-body-leaderboard/open-problems/pull/115/files) describes an unmodified scorer. Both [seed 2348977193](../../data/Q-04-57p40/score_2348977193.json) and [seed 3798032450](../../data/Q-04-57p40/score_3798032450.json) name the C++ evaluator for moves and kinetic energy. The seeds and combined energy match. Use the accelerated label for this number. The evaluator field identifies the method. It does not identify the binary revision.
 
-Run the offline check before refreshing the index. It exits nonzero if either table credits a matching accelerated estimate or a known affected lattice measurement as a full verifier pass. It cannot determine the origin of arbitrary third-party measurements.
+Run the offline check before refreshing the index. It exits nonzero if either table credits a matching accelerated estimate or a known affected lattice measurement as a full verifier pass. It also checks for matching estimates in the same cell under another PR number, falling back to the submission when both full columns are empty. A match across PRs requires review. It cannot determine the origin of arbitrary third-party measurements.
 
 ```bash
 python "$INDEX/library/audit_evidence.py"
@@ -61,6 +78,10 @@ The earlier checkpoints on #40, #93, #130 and #139 contain a cap on the three-el
 
 The [sampled checks](sampled_heg.csv) and [raw diagnostics](sampled_heg.json) use a fresh seed of `9182000 + PR` and four chains with 64 retained draws each. They use the corrected kernel, step-dependent warm-up and verifier Ewald energy. We check every retained log amplitude and phase against the packaged JAX state, then evaluate the old kernel on those identical positions. The log-amplitude range removes a constant normalization shift. The signed mean, RMS and maximum absolute kinetic differences are in microhartrees per electron. These are **fixed-position differences**, not the bias of a complete run. An old sampler could draw from a different distribution. Use the larger of the between-chain and 16-draw block errors as a rough sensitivity scale. The estimates are too short to establish precision or rank states.
 
+**All 26 checkpoints completed this test.** They comprise 20 open, two closed and four superseded states. On all 6,656 retained configurations the corrected log amplitudes agreed with the submitted states within 3.85e−11. There was no wrapped phase difference. On those same draws the old build had nonconstant log-amplitude errors on every checkpoint. Its RMS kinetic difference ranged from 0.65 µHa/e on #252 to 2,514 µHa/e on the earlier #139, with a median of 29.25 across checkpoints. The largest recorded kinetic difference was 7,276 µHa/e on that earlier #139. These comparisons measure local errors even when the signed average cancels. They are unsuitable as corrections to an energy table.
+
+The four short estimates with split R-hat above 1.05 were #39, #74, #151 and #336. The largest was 1.142 on #336. A passing amplitude check does not establish equilibration.
+
 For the archived #40 weights, the old maximum log-amplitude error was 8.51 on the uniform positions. The maximum total kinetic error was 0.183 Ha, versus 5.64e−14 Ha with the corrected kernel. On the 256 sampled positions the old kinetic energy differed by 158 µHa/e RMS, and all corrected log amplitudes agreed with the packaged state to within 1.6e−13.
 
 ```bash
@@ -72,13 +93,33 @@ python "$INDEX/library/heg_sensitivity.py" 40 --q04 --repeat --compare-old --dir
 
 ### Which kernel fits the historical runs?
 
-The [replay helper](../../library/replay_tuning.py) reruns only the all-electron warm-up with the two [pinned builds](../sources.json), archived seeds, weights, cell and JAX FP64 Gaussian random stream. It follows [the accelerated loop](https://github.com/jjoshua2/open-problems/blob/ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9/research/fast-heg/vfast.py), including adaptation every 50 moves, using the candidate kernel for the initial amplitude too. For a match we require the same burn length and final step within 1e−12 relative tolerance. A mismatch can also arise from a different build, initial value or rounding.
+By default the [replay helper](../../library/replay_tuning.py) reruns only the all-electron warm-up with the two [pinned builds](../sources.json), archived seeds, weights, cell and JAX FP64 Gaussian random stream. It follows [the accelerated loop](https://github.com/jjoshua2/open-problems/blob/ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9/research/fast-heg/vfast.py), including adaptation every 50 moves, using the candidate kernel for the initial amplitude too. For a match we require the same burn length and final step within 1e−12 relative tolerance. A mismatch can also arise from a different build, initial value or rounding.
 
 The final step is determined by accumulated acceptance counts. Two different trajectories can have the same final step. Two matching seeds provide evidence for a particular move evaluator. They cannot certify the historical binary, the local kinetic energy used in production or convergence. The [fixed-configuration tests](../kernels.csv) and the [energy checks](../measurements.csv) address different questions.
 
 ```bash
 python "$INDEX/library/replay_tuning.py" 39 --dir checks/39-fixed
 python "$INDEX/library/replay_tuning.py" 39 --old --dir checks/39-old
+```
+
+### Do the retained energies reproduce?
+
+The [retained sample comparisons](production.csv) test the entire historical first sampler, including how it moved after warm-up. The [per-seed records](production.json) include hashes of all positions and energies, per-block means, attempted and accepted moves, the Ewald check and the historical stopping point. Each replay uses 128 chains with 512 retained draws each, the historical move count and a pinned evaluator for both moves and kinetic energy. The research verifier supplies the Ewald operator and error estimator. The rerun must repeat the warm-up trajectory from the separate step test. The queue's `fixed_estimate_matches` and `old_estimate_matches` count seeds where energy per electron, uncertainty per electron and total variance all match to 1e−12 absolute tolerance in their respective units.
+
+**#39 reproduces with the corrected kernel.** Both corrected energies match the archive exactly. The largest absolute error in the uncertainty is 7.1e−21 Ha per electron. The old build would have changed both energies on these seeds. It also changed the uncertainty and the variance. The archive is consistent with the correction even though this checkpoint is susceptible to the old code.
+
+| Archived seed | Archive and corrected replay, µHa/e | Old replay, µHa/e | Old minus corrected, µHa/e |
+|---|---:|---:|---:|
+| 2945432653 | −24498.236 ± 0.572 | −24495.973 ± 0.674 | +2.263 |
+| 1163002682 | −24498.128 ± 0.549 | −24495.924 ± 0.694 | +2.204 |
+
+**The shift has no universal sign.** On #249 both corrected energies again exactly match the archive, and the two old energies are lower by 0.875 and 2.089 µHa/e. On the earlier #40 and #130 checkpoints the corrected build also reproduces both archived energies exactly, with uncertainties and variances matching to better than 1e−12. Both comparisons apply only to the earlier Q-04 weights.
+
+These are retrospective results for these streams. They do not estimate the expectation of the shift over independent reruns. The uncertainty columns describe individual runs. The old sampler can change its own distribution and its estimator at the same time. Neither replay checks every physics gate or supplies the independent second sampler. Keep the Q-04 label even on a perfect reproduction.
+
+```bash
+python "$INDEX/library/replay_tuning.py" 39 --production --dir checks/39-retained
+python "$INDEX/library/replay_tuning.py" 39 --old --production --dir checks/39-retained-old
 ```
 
 ## Testing the lattice warm-up
@@ -94,7 +135,18 @@ The [sampler probe](../../library/burn_probe.py) counts proposed moves on a smal
 
 ### Historical seeds
 
-**Both #64 energies and both uncertainties reproduce with one sweep.** The [original log](https://github.com/jjoshua2/open-problems/blob/d8669137a77b455d6c7f36935bb04c81eab60ae3/submissions/tJ/square_64_P_h8_J0.4/2026-12-18_jjoshua2_agp-stripe-jastrow/log.txt) reported 256. Both seeds had 8,192 samples and the parameter fingerprint `47511f6e877b2d19`. These matches provide direct evidence of the discard problem at that checkpoint. They do not establish how much of the difference on fresh seeds was caused by burn-in.
+**Both #64 energies and both uncertainties reproduce with one sweep.** The [original log](https://github.com/jjoshua2/open-problems/blob/d8669137a77b455d6c7f36935bb04c81eab60ae3/submissions/tJ/square_64_P_h8_J0.4/2026-12-18_jjoshua2_agp-stripe-jastrow/log.txt) reported 256. Both seeds had 8,192 samples and the parameter fingerprint `47511f6e877b2d19`. These matches provide direct evidence of the discard problem at that checkpoint. With 256 actual sweeps, seed 171217 moved down by 0.00031535 per site and seed 171218 moved up by 0.00074885. The sign depends on the seed. The two comparisons identify the old sampling path. They cannot establish how much of the difference on fresh seeds was caused by initialization.
+
+| Seed | Archived and one sweep | 256 sweeps |
+|---|---:|---:|
+| 171217 | −0.64547003 ± 0.00040111 | −0.64578537 ± 0.00038601 |
+| 171218 | −0.64617387 ± 0.00038056 | −0.64542503 ± 0.00038593 |
+
+**Superseding research estimate for the closed #64 checkpoint** — [−0.645113819 ± 0.000068393 per site](64-pair.json). Research-stable 2.2 used 256 sweeps for each variant and 131,072 retained samples per measurement. Seed 98606401 passed at −0.64507080 ± 0.00009626. Seed 98606402 warned about tails at −0.64515768 ± 0.00009719. They agree within 0.64 standard errors and the combination passed. It lies 0.00072662 per site above the old submission, about 2.55 errors using independent uncertainties in quadrature. That difference includes sampling variation.
+
+This result belongs to closed #64 alone. The [#109 measurement log](https://github.com/quantum-many-body-leaderboard/open-problems/blob/dc46f4dbfee6e5b446b22cab54fc572f5c97082f/submissions/tJ/square_64_P_h8_J0.4/2026-12-20_jjoshua2_tj-basis/log.txt) for this cell records a different state and an independent sampler with 400 warm-up steps. The old verifier could affect a new check of #109. Its quoted energy came from its own sampler. The [four #89 hydrogen-chain estimates](../../log/2026-12-24-O-43-CLAUDE.md) already used the warm-up fix. The results table now states both distinctions.
+
+The errors in the historical seed table come from the individual screens. The short and long runs use the same seeds, so these errors are not independent estimates of the uncertainty of a shift. The #64 one-sweep windows both warn on mixing and effective sample size. Inspect all the warnings in the JSON before quoting precision.
 
 The [per-seed results](lattice.csv) and [checks and block means](lattice.json) compare the saved numbers with a replay using [research-stable 2.2](https://github.com/jjoshua2/verifier/commit/93bfcc4760c29f6d48468a032815febfd22f6ccd), NetKet 3.23.0 and the generic first estimator. The [helper](../../library/replay_lattice.py) calls the collector with the indicated actual sweeps, the original seed, 64 chains and blocks of 32. It requires the expected sample count and all local-energy and repeat checks. A match requires absolute difference at most 1e−12 in each reported quantity. These replays are diagnostics only. A replay of two first sampler runs does not meet the pair rule.
 
@@ -109,7 +161,7 @@ do
 done
 ```
 
-Use PR 85 and seeds 601 and 602 for the analogous 131,072-sample Hubbard comparison. The old [#85 submission](https://github.com/quantum-many-body-leaderboard/open-problems/pull/85/files) reports two separate estimates. Keep them distinct from the fresh pair and the exact value below.
+For #85 the one-sweep replay of seed 601 reproduced both the archived −0.19889474420955774 per site and its uncertainty of 0.000252111921710842. The initial seed 602 replay was killed after 24,576 samples during memory pressure. The initial #85 windows used a local-energy batch of 8,192. The helper now defaults to 4,096 on this state. Only completed windows are in the table. Use PR 85 and seeds 601 and 602 for the analogous 131,072-sample Hubbard comparison. The old [#85 submission](https://github.com/quantum-many-body-leaderboard/open-problems/pull/85/files) reports two separate estimates. Keep them distinct from the fresh pair and the exact value below.
 
 ## Independent references
 
@@ -152,13 +204,49 @@ python "$INDEX/library/plane_wave_reference.py"
 python "$INDEX/library/test_gutzwiller_reference.py"
 ```
 
+## Matched Hubbard windows
+
+[Matched estimates](hubbard_windows.csv) and [checks](hubbard_windows.json) use 16 independent chains with a fresh seed of `7245000 + PR`. Both warm-up lengths use the same starts and random seeds. These are independent C++ chain simulations, separate from a NetKet reproduction. First and last positions per chain are checked against the verifier. The first check on #449 ended during memory pressure after the short draws were saved. We reduced the number of simultaneous endpoint configurations in the reference check to one for the 288-site cells. For #254 the proposal omits the last correction, so every draw needs a reference local energy and a target weight. The paired jackknife drops the same chain from both estimates and recomputes both normalizations. It measures chain-to-chain variation. It cannot rule out incomplete mixing or heavy tails.
+
+On #254 the short estimate was lower by 0.000765 ± 0.000933 per site. The longer estimate was −0.66895 ± 0.00048. The weight effective sample sizes were 243 and 242 out of 256, before allowing for autocorrelation.
+
+On #253 increasing warm-up from 1 to 256 sweeps lowered the estimate by 0.00364 ± 0.00183 per site. The longer estimate of −0.76511 ± 0.00044 is consistent with the submitted −0.765174 ± 0.000079. The short diagnostic cannot validate the smaller submitted uncertainty. The initial #253 attempt stopped during resource contention before it produced estimates. We kept the same seeds.
+
+```bash
+python "$INDEX/library/hubbard_sensitivity.py" 253 --contrast --dir checks/253-windows
+```
+
+## Repeating the spin comparison
+
+The [repeat table](spin_repeats.csv) and [per-chain results](spin_repeats.json) use two new seeds per checkpoint, `82400000 + PR` and the next integer. Each repeat uses the chain count from its [initial comparison](../warmup_contrast.csv), 512 retained draws after 4,096 sweeps and 64 draws after 16 sweeps from the same starts. We compare just the first 64 draws in each window. The longer energy uses all 512 per chain. The independent samplers use staged acceptance. The verifier checks the packaged local energy on the first and last configuration of each chain in each series. Keep these separate from the NetKet screens below.
+
+For each long run the table reports the standard error across chain means and the maximum of that and the nonoverlapping block errors. Neither establishes the precision of the submission. To show how sensitive an estimate is to one draw, the table includes the largest fraction of the centered sum of squares attributable to one observation and the largest change in the mean if a single draw were omitted. No draws are removed.
+
+- **#343 changed direction.** The initial short-minus-long estimate was +0.003340 ± 0.001325 per site. This repeat gave −0.000423 ± 0.000729. Keep the short-warm-up warning. The initial seven positive Heisenberg results do not imply a shift of known sign on every run.
+- **#344 had one slow start.** The four differences were +0.18428, +0.01754, −0.00057 and −0.00199 per site. The first chain stayed at its initial retained configuration for 11 draws. Its first 64 averaged −0.30896 compared with −0.49324 after 4,096 sweeps. All four differences together gave +0.04982 ± 0.04504. The long series gave −0.4929251 with an error scale of 0.0001091. Using chain means alone would have given 0.0000404. One draw accounts for 11.4% of the long series' centered sum of squares.
+
+To reproduce a row and rebuild the table from completed directories, run the following from a scratch directory at the 2.2 pin.
+
+```bash
+N=344
+python "$INDEX/library/spin_sensitivity.py" "$N" --compare-short --keep 512 \
+  --first-seed "$((82400000+N))" --dir "repeats/$N"
+python "$INDEX/library/audit_spin_repeats.py" repeats > spin_repeats.csv
+```
+
+For a separate follow-up on #344 we fixed 16 new chains, seeds 82410344 and 82410345, and 512 draws per chain in each series. The eight windows after 16, 80, 144, 208, 272, 336, 400 and 464 sweeps all use the same late reference of 64 draws after 4,096 sweeps. They are correlated. The helper compares each early window's endpoints and each chain's most extreme local energy against the verifier as well as the late endpoints. This experiment was selected after observing the slow chain.
+
+```bash
+python "$INDEX/library/spin_sensitivity.py" 344 --profile --first-seed 82410344 --dir profile/344
+```
+
 ## New runs
 
-The #39 and #85 pair attempts and spin screens use [research-stable 2.1](https://github.com/jjoshua2/verifier/commit/71ff5a2be62c46ebd2417a82a247acbdadc0601e). The [#64 attempt](64-pair.json) uses [2.2](https://github.com/jjoshua2/verifier/commit/93bfcc4760c29f6d48468a032815febfd22f6ccd) with seeds 98606401 and 98606402. The HEG diagnostics record the build in each run. Each uses the original submitted state and the pinned problem file. The archive removes host names and shortens working paths. These runs omit a separate `--configs` file.
+The initial #39 and #85 pair attempts and spin screens use [research-stable 2.1](https://github.com/jjoshua2/verifier/commit/71ff5a2be62c46ebd2417a82a247acbdadc0601e). The [#64 attempt](64-pair.json) uses [2.2](https://github.com/jjoshua2/verifier/commit/93bfcc4760c29f6d48468a032815febfd22f6ccd) with seeds 98606401 and 98606402. The HEG diagnostics record the build in each run. Each uses the original submitted state and the pinned problem file. The archive removes host names and shortens working paths. These runs omit a separate `--configs` file.
 
-- [Step replays](tuning.csv) and [per-chunk acceptance counts](trajectories.json) compare archived warm-ups under both kernels. Only completed two-seed comparisons are tabulated. All 22 comparisons in the first 11 completed pairs matched the corrected step exactly. Every old step differed, including both #115 seeds.
+- [Step replays](tuning.csv) and [per-chunk acceptance counts](trajectories.json) compare archived warm-ups under both kernels. Only completed two-seed comparisons are tabulated. All 38 comparisons in the first 19 completed pairs matched the corrected step exactly, including both seeds of #98 despite that combination’s failed energy agreement. Every old step differed, including both #115 seeds.
 - [NetKet windows](netket.csv) and [raw cards](spin_cards.json) use the actual packaged JAX state and the verifier's second sampler. Each window retains 64 draws per chain. Use the same seed and chain count while changing the requested warm-up. This deliberately reproduces the short length on a working sampler. It cannot reconstruct the random stream of an earlier NetKet version. The 16-chain #183 short-minus-long result was −0.000600 per site. Its sign differed from the earlier staged-acceptance test. Both windows warned about chain count, mixing, effective sample size and tails. Four-chain windows fail the chain-count gate by design. Keep their other failures and warnings visible. There is no independent error estimate for a paired difference in these marginal scorecards.
-- The [full #39 attempt](39-pair.json) uses seeds 98603901 and 98603902. The [initial #85 attempt](85-pair.json) stopped without a score after 6,144 samples during a memory exhaustion event. The [#85 restart](85-8192-pair.json) kept the seeds 98608501 and 98608502 and raised the chunk size from 128 to 8,192 so that NetKet could split the connected configurations. The first sampler passed. The second stopped after 28,672 samples during memory pressure, so that pair failed. Discard incomplete measurements. No checkpoint or PR has been promoted from these diagnostics.
+- The [full #39 attempt](39-pair.json) used seeds 98603901 and 98603902. It stopped during memory pressure after 36,864 samples on the first sampler. No score was issued. The [2.2 restart](39-v22-pair.json) uses the same seeds and lowers the local-energy batch from 64 to 4. The [initial #85 attempt](85-pair.json) stopped without a score after 6,144 samples during a memory exhaustion event. The [#85 restart](85-8192-pair.json) kept the seeds 98608501 and 98608502 and raised the chunk size from 128 to 8,192 so that NetKet could split the connected configurations. The first sampler passed. The second stopped after 28,672 samples during memory pressure, so that pair failed. The [2.2 restart for #85](85-v22-pair.json) keeps those seeds and uses a batch size of 4,096. The first sampler passed and matched the earlier completed first measurement in both energy and uncertainty. Count it once. Discard incomplete measurements. No diagnostic here qualifies as an ordinary verifier pair. The closed #64 result comes from the separate full run.
 
 To reproduce the #183 comparison on the original release, use the index revision [08836dd](https://github.com/jjoshua2/open-problems/tree/08836dd27ce1baea26a7fb7423fb62af8a6fa1ab). Work in a fresh directory.
 
@@ -173,4 +261,4 @@ do
 done
 ```
 
-For #245, #246, #325, #343, #344 and #429 the planned diagnostic budget is four chains with 256 samples total, chunk size 128 and seed `98600001 + 100 × PR`. Record both cards even when they fail. The score command returns 3 on a failed check. Run a full `pair` before using an estimate as evidence of precision.
+For #245, #246, #325, #343, #344 and #429 the planned diagnostic budget is four chains with 256 samples total, chunk size 128 and seed `98600001 + 100 × PR`. The initial #344 short window was killed before it issued a score. The long attempt was interrupted to reduce memory use. Record both cards even when they fail. The score command returns 3 on a failed check. Run a full `pair` before using an estimate as evidence of precision.

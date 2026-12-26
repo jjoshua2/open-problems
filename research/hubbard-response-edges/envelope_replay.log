@@ -1,0 +1,24 @@
+16 mixture 735 0 gain, vs mixed in millionths, weight and edge share [7.9972780e+02 1.7106943e+02 1.9242432e+02 1.0013588e+02 4.1100000e-03
+ 1.4586000e-01]
+16 mixture 791 3 gain, vs mixed in millionths, weight and edge share [7.1932083e+02 1.3771047e+02 9.6959540e+01 5.0757340e+01 3.5700000e-03
+ 7.9660000e-02]
+16 mixture 933 1 gain, vs mixed in millionths, weight and edge share [ 5.7844402e+02  1.1478600e+02 -2.9071620e+01  3.5701820e+01
+  3.7200000e-03  4.7270000e-02]
+16 mixture 1619 0 gain, vs mixed in millionths, weight and edge share [6.310359e+02 1.505938e+02 8.082736e+01 6.538450e+01 3.900000e-03
+ 1.519200e-01]
+16 mixture (735, 791, 933, 1619) 4 gain, vs mixed in millionths, weight and edge share [6.8285788e+02 7.1887800e+01 8.5598420e+01 3.4361800e+01 1.0400000e-03
+ 4.8700000e-02]
+16 direct all 0 gain, vs mixed in millionths, weight and edge share [6.7395433e+02 6.9764840e+01 1.0347813e+02 4.6664150e+01 5.3000000e-04
+ 2.9410000e-02]
+32 mixture 735 19 gain, vs mixed in millionths, weight and edge share [ 3.685947e+02  7.566453e+01 -1.841670e+00  1.914350e+01  2.530000e-03
+  1.424900e-01]
+32 mixture 791 20 gain, vs mixed in millionths, weight and edge share [4.6816896e+02 1.0356065e+02 1.9782860e+01 1.4157030e+01 2.4400000e-03
+ 7.0320000e-02]
+32 mixture 933 24 gain, vs mixed in millionths, weight and edge share [3.7969805e+02 5.8329480e+01 1.7342450e+01 6.0109800e+00 2.2800000e-03
+ 7.1270000e-02]
+32 mixture 1613 16 gain, vs mixed in millionths, weight and edge share [7.2794814e+02 1.1447285e+02 3.3959870e+01 1.7991910e+01 2.2900000e-03
+ 1.1331000e-01]
+32 mixture (735, 791, 933, 1613) 79 gain, vs mixed in millionths, weight and edge share [4.8599358e+02 4.7197040e+01 1.7275150e+01 7.5778400e+00 6.3000000e-04
+ 3.6100000e-02]
+32 direct all 0 gain, vs mixed in millionths, weight and edge share [5.832270e+02 4.994093e+01 1.692829e+01 9.772720e+00 1.300000e-04
+ 5.341000e-02]

@@ -1,0 +1,14 @@
+function alternate(inp,rows){
+let Q=10n**12n,den=25n*Q*Q,D=den/5n,scale=s=>{s=String(s);let neg=s[0]==='-';if(neg)s=s.slice(1);let[a,b='']=s.split('.');if(b.length>12)throw Error('scale');return (neg?-1n:1n)*BigInt((a||'0')+b.padEnd(12,'0'))},rat=s=>String(s).split('/').map(BigInt),cmp=(a,b)=>a[0]*b[1]-a[1]*b[0],red=(a,b)=>{let x=a<0n?-a:a,y=b;while(y)[x,y]=[y,x%y];return[a/x,b/x]},same=(a,s)=>cmp(a,rat(s))===0n,ceil=([a,b])=>a*Q/b+(a*Q%b>0n?1n:0n),eqDec=(p,s)=>ceil(p)===scale(s),floor=([a,b],S)=>a*S/b-(a*S%b<0n?1n:0n);
+// Alternate directed exp using integer 10^18 floor terms, 16 terms, sufficient strict margins.
+let F=10n**18n,exp=(num,div)=>{let t=F,s=t;for(let j=1n;j<=16n;j++){t=t*num/(div*j);s+=t}return s},E=exp(1387n,1000n);if(E<=4n*F||1415n**2n<=2000000n)throw Error('constants');
+let log=[459n,146n,52n];for(let x=1n;x<=3n;x++){let A=exp(x,1n),B=exp(log[Number(x)-1],1000n);if((A-F)*B<=A*F)throw Error('log')}
+let count=0,neg=0,ground=0,out=[];
+for(let i=0;i<inp.length;i++){let r=inp[i],a=rows[i],lines=[],U=scale(r.U),prev=scale(r.prior);for(let j=0;j<r.donors.length;j++){let d=r.donors[j],oc=a.controls[j],g=scale(d.g),L=scale(d.L),gap=4n*Q-g,m=5n*Q*(U-L)+16n*Q*Q-g*g,dh=5n*Q*(L+915n*Q/1000n)+2n*g*g;if(gap<=0n||dh<0n||2n*g*g<=5n*Q*Q)throw Error('domain');let c=[m*Q,D*gap],old=[(U-L)*5n+8n*gap,5n*gap];if(!same(c,oc.centered)||!eqDec(c,oc.centeredUpper)||!eqDec(old,oc.unshiftedUpper)||(cmp(c,[prev,Q])<0n)!==oc.beatsPrior||(cmp(old,[prev,Q])<0n)!==oc.unshiftedBeatsPrior)throw Error('controls');
+for(let x=1n;x<=3n;x++){let S=(1387n+log[Number(x)-1])*den/1000n+x*dh,l=oc.lines[Number(x)-1],p=[-5n*m,S];if(!same([S,den],l.Supper)||!same(p,l.zeroT)||S<=0n)throw Error('line');lines.push({g:d.g,x,gap,m,S,root:cmp(p,[5n,x])<0n?p:[5n,x]})}}
+let root=lines.reduce((p,l)=>cmp(p,l.root)>=0n?p:l.root,[0n,1n]);if(!same(root,a.zeroBoundary)||floor(root,Q)!==scale(a.zeroBoundaryLower)||floor(root,1000n)*Q/1000n!==scale(a.temperatureThrough)||scale(a.next)-scale(a.temperatureThrough)!==Q/1000n)throw Error('root');
+let unique=new Map;
+for(let row of a.outcomes){let T=rat(row.T),[tn,td]=T,z=lines.filter(l=>l.x*tn<=5n*td).map(l=>({...l,C:[(5n*td*l.m+tn*l.S)*Q,den*td*l.gap]}));z.sort((a,b)=>cmp(a.C,b.C)<0n?-1:cmp(a.C,b.C)>0n?1:0);let w=z[0];if(w.g!==row.selected||w.x!==rat(row.x)[0]||!same(w.C,row.Cexact)||!eqDec(w.C,row.Cupper)||(w.C[0]<0n)!==row.negative||z.length!==row.all.length)throw Error('row');for(let k=0;k<z.length;k++){let v=z[k],b=row.all[k];if(v.g!==b.donor||v.x!==rat(b.x)[0]||!eqDec(v.C,b.Cupper))throw Error('all comparator')}unique.set(red(...T).join('/'),row);out.push({id:r.id,T:row.T,C:red(...w.C).map(String),negative:row.negative})}
+let named=a.outcomes.slice(0,14);count+=named.length;neg+=named.filter(v=>v.negative).length;ground+=named.filter(v=>v.T==='0/1'&&v.negative).length;
+let ep=a.outcomes.at(-2),nx=a.outcomes.at(-1);if(!ep.negative||nx.negative)throw Error('endpoint')}
+return{count,neg,ground,out}}

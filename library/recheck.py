@@ -41,6 +41,24 @@ def checkpoint(pr, q04=False):
     return row
 
 
+def resubmissions():
+    """Map later reports of the same accelerated measurement to their original pins."""
+    with (Q04.parent / "resubmissions.csv").open(newline="") as f:
+        aliases = [r for r in csv.DictReader(f) if r["evidence"] == "accelerated"]
+    with (Q04.parent / "accelerated.csv").open(newline="") as f:
+        pairs = {r["pr"]: r for r in csv.DictReader(f)}
+    mapping = {}
+    for a in aliases:
+        pr, prior = a["pr"], a["prior_pr"]
+        pin = checkpoint(prior, q04=True)
+        if (pr in mapping or pr in pairs or not pr.isdecimal() or
+                any(a[k] != pin[k] for k in ("instance", "code_commit", "weights_sha256")) or
+                any(a[k] != pairs[prior][k] for k in ("folder", "energy", "sigma", "seed_1", "seed_2"))):
+            raise ValueError(f"Inconsistent Q-04 resubmission #{pr}")
+        mapping[pr] = prior
+    return mapping
+
+
 def digest(p):
     with p.open("rb") as f:
         return hashlib.file_digest(f, "sha256").hexdigest()
@@ -139,6 +157,10 @@ def main(argv=None):
     if a.chunk_size is not None and a.chunk_size < 1:
         ap.error("Chunk size must be positive")
     try:
+        original = resubmissions().get(str(a.pr))
+        if original:
+            print(f"Report #{a.pr} quotes the archived measurement on #{original}.", file=sys.stderr)
+            a.pr, a.q04 = int(original), True
         row = checkpoint(a.pr, q04=a.q04)
     except ValueError as e:
         ap.error(str(e))
@@ -156,7 +178,7 @@ def main(argv=None):
     cmd = [sys.executable, str(ROOT / "verify.py"), "pair", *args, "--dir", str(a.dir),
            "--max-hours", str(a.max_hours)]
     if a.chunk_size or row["framework"] == "python" or a.pr == 85:
-        cmd.extend(["--chunk-size", str(a.chunk_size or 8192)])
+        cmd.extend(["--chunk-size", str(a.chunk_size or (4096 if a.pr == 85 else 8192))])
     if row["framework"] == "python":
         cmd.extend(["--host-chunk", "65536"])
     if a.seeds is not None:

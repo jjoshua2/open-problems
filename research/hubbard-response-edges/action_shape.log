@@ -1,0 +1,17 @@
+16 accept 0.8953125 max drift 5.981348749628523e-11
+even coefficient 0.12320155704436542
+16 bridge even actions, gain, unsigned, vs mixed, vs comparator (millionths) [8.00000e+00 5.31649e+02 6.68610e+01 2.37745e+02 7.21600e+01 4.21000e-01
+ 6.78300e+00 4.21000e-01 6.78300e+00]
+16 bridge hard actions, gain, unsigned, vs mixed, vs comparator (millionths) [  4.947 502.667  62.471 246.472  61.437 -28.562  11.767  -0.      0.   ]
+16 bridge ramp actions, gain, unsigned, vs mixed, vs comparator (millionths) [  4.947 494.559  61.965 246.231  60.937 -36.669  14.514  -8.107   8.464]
+16 bridge renorm actions, gain, unsigned, vs mixed, vs comparator (millionths) [  4.947 499.119  62.918 251.063  61.618 -32.109  14.605  -3.547   8.932]
+16 accept 0.9015625 max drift 5.4498627832799684e-12
+16 rep even actions, gain, unsigned, vs mixed, vs comparator (millionths) [  8.    522.203  84.966  61.275  85.076  11.018  10.471  11.018  10.471]
+16 rep hard actions, gain, unsigned, vs mixed, vs comparator (millionths) [  4.933 454.686  80.932  59.287  84.484 -56.499  19.113  -0.      0.   ]
+16 rep ramp actions, gain, unsigned, vs mixed, vs comparator (millionths) [  4.933 449.2    75.939  80.375  76.97  -61.985  24.143  -5.486  11.685]
+16 rep renorm actions, gain, unsigned, vs mixed, vs comparator (millionths) [  4.933 447.115  76.985  78.991  77.194 -64.071  23.765  -7.571  12.434]
+32 accept 0.9465625 max drift 5.229594535194337e-12
+32 bridge even actions, gain, unsigned, vs mixed, vs comparator (millionths) [  3.    613.752  68.403 270.944  73.779  -5.502   7.056  -5.502   7.056]
+32 bridge hard actions, gain, unsigned, vs mixed, vs comparator (millionths) [  2.341 605.26   61.692 284.122  69.672 -13.994  12.536  -0.      0.   ]
+32 bridge ramp actions, gain, unsigned, vs mixed, vs comparator (millionths) [  2.341 596.625  60.872 283.163  70.008 -22.629  14.208  -8.636   6.03 ]
+32 bridge renorm actions, gain, unsigned, vs mixed, vs comparator (millionths) [  2.341 601.338  61.538 280.102  71.708 -17.916  14.171  -3.922   5.911]

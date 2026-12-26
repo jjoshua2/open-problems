@@ -1,0 +1,33 @@
+{
+  "sources": [
+    {
+      "path": "data/J1J2/square_64_P_0.8.json",
+      "pin": "4a450bef43be63c4a98e860d5a682a235f0a42cb",
+      "live": "4a450bef43be63c4a98e860d5a682a235f0a42cb",
+      "same": true
+    },
+    {
+      "path": "data/J1J2/square_64_P_0.9.json",
+      "pin": "2d1e536f0310716cb1f7211cb4e7f2ebb901e72e",
+      "live": "2d1e536f0310716cb1f7211cb4e7f2ebb901e72e",
+      "same": true
+    },
+    {
+      "path": "data/J1J2/square_64_P_1.json",
+      "pin": "46a8155fcab0f341ff12fbd30ec072e1c12517a8",
+      "live": "46a8155fcab0f341ff12fbd30ec072e1c12517a8",
+      "same": true
+    }
+  ],
+  "geometry": {
+    "inner": [
+      96,
+      72
+    ],
+    "outer": [
+      32,
+      56
+    ],
+    "unique": 256
+  }
+}

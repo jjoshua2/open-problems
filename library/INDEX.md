@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-165 papers and other teams' entries, 198 formulas, 145 pieces of code, 71 ideas.
+165 papers and other teams' entries, 198 formulas, 145 pieces of code, 72 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -274,6 +274,7 @@ How to add an entry: [README.md](README.md).
 | [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) | works | J1J2 | F-191 |
 | [Compress the squared Hamiltonian MPO before contracting for the exact variance](ideas/mps-h2-mpo-compression.md) | mixed | tJ, Hubbard, J1J2, Heisenberg | E-243 |
 | [Converged-ladder variance extrapolation protocol for exact-MPS energies](ideas/mps-variance-extrapolation-protocol.md) | mixed | tJ, Hubbard, J1J2, Heisenberg | E-242 |
+| [exact-MPS verification is hundreds of times cheaper than the dense cost model suggests](ideas/mps-verification-economics.md) | works | tJ, Hubbard, J1J2, Heisenberg, TFIsing | E-241 |
 | [Small neural correction on top of a physical state](ideas/neural-residual-on-physics-state.md) | overtaken | HEG2D | V-023, V-024, V-025, V-026, V-027, E-031 … |
 | [Alternate node and amplitude steps, or solve them together](ideas/node-and-amplitude-optimization-order.md) | mixed | HEG2D, HEG3D | V-105, E-152, E-153, E-154, E-150, E-151 … |
 | [Choose the shape and strength of the outer amplitude](ideas/outer-amplitude-shape.md) | mixed | HEG2D | V-052, V-054, V-055, V-056, E-046, E-047 … |
@@ -317,6 +318,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Sample a compromise density and reweight to several states](ideas/guided-sampling-for-overlap.md) (works on HEG2D)
 - [Extra backflow, pairing and dressed orbitals for 14 and 26 electrons](ideas/moving-the-nodes-of-small-cells.md) (works on HEG3D, HEG2D)
 - [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) (works on J1J2)
+- [exact-MPS verification is hundreds of times cheaper than the dense cost model suggests](ideas/mps-verification-economics.md) (works on tJ, Hubbard, J1J2, Heisenberg, TFIsing; carried over: yes)
 - [Pairing determinants, like-spin Pfaffians and a pair flow at 26 electrons](ideas/pairing-determinants-in-2d.md) (works on HEG2D; carried over: partly)
 - [Periodic antisymmetric crystals with the center of mass released](ideas/projected-electron-crystals.md) (works on HEG2D, HEG3D)
 - [Penalize unbalanced neighbors with a three-electron field, after removing what the pair term already does](ideas/projected-three-electron-field.md) (works on HEG2D, HEG3D; carried over: yes)
@@ -397,6 +399,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Add three- and four-electron angular terms to the frozen base state](ideas/explicit-angular-jastrow.md) (works on HEG2D, HEG3D)
 - [Sample a compromise density and reweight to several states](ideas/guided-sampling-for-overlap.md) (works on HEG2D)
 - [Mean-field determinants as first entries on empty rows](ideas/mean-field-footholds.md) (works on HEG2D, HEG3D, Hchain, Hubbard; carried over: partly)
+- [exact-MPS verification is hundreds of times cheaper than the dense cost model suggests](ideas/mps-verification-economics.md) (works on tJ, Hubbard, J1J2, Heisenberg, TFIsing; carried over: yes)
 - [Periodic antisymmetric crystals with the center of mass released](ideas/projected-electron-crystals.md) (works on HEG2D, HEG3D)
 - [Penalize unbalanced neighbors with a three-electron field, after removing what the pair term already does](ideas/projected-three-electron-field.md) (works on HEG2D, HEG3D; carried over: yes)
 - [Get the signs right before tuning correlation factors](ideas/signs-before-correlation-on-lattices.md) (works on Hubbard, tJ; carried over: partly)
@@ -443,6 +446,18 @@ Our inference unless marked. Each idea page says what would have to change.
 - [One Gaussian field for both the motion and a many-electron amplitude](ideas/gaussian-path-backflow.md) (overtaken on HEG2D)
 - [A simple law for how polarization moves the motion and amplitude costs](ideas/spin-polarization-response.md) (failed on HEG2D)
 
+**To Heisenberg:**
+
+- [Krylov spans, canonical exponentials, propagator backflow and local-energy factors are four parametrizations of one correction object](ideas/correction-channels-one-object.md) (works on Hubbard, tJ, HEG2D, HEG3D; carried over: partly)
+- [Short-axis snake order for DMRG on narrow open rectangles](ideas/dmrg-ordering-orientation-rectangles.md) (works on tJ)
+- [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) (works on J1J2)
+- [exact-MPS verification is hundreds of times cheaper than the dense cost model suggests](ideas/mps-verification-economics.md) (works on tJ, Hubbard, J1J2, Heisenberg, TFIsing; carried over: yes)
+- [Start crystal states from the harmonic lattice and its cubic response](ideas/crystal-energy-from-lattice-dynamics.md) (mixed on HEG2D, HEG3D)
+- [Exact-MPS verification cost ceiling makes large lattice rows a catch-22; cost ~ N chi^3 d D_mpo](ideas/exact-mps-verification-ceiling.md) (mixed on tJ; carried over: partly)
+- [Screen a bounded local-energy step with one random neighbor](ideas/hubbard-bounded-step.md) (mixed on Hubbard)
+- [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
+- [Compressing a converged matrix product state cost as much as converging at the smaller size (t-J 6x8)](ideas/exact-mps-compression-not-free.md) (failed on tJ)
+
 **To Hchain:**
 
 - [Carry the 36-parameter base state to cells nobody optimized](ideas/base-state-on-new-closed-shells.md) (works on HEG2D, HEG3D)
@@ -453,17 +468,6 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Compress the squared Hamiltonian MPO before contracting for the exact variance](ideas/mps-h2-mpo-compression.md) (mixed on tJ, Hubbard, J1J2, Heisenberg)
 - [Converged-ladder variance extrapolation protocol for exact-MPS energies](ideas/mps-variance-extrapolation-protocol.md) (mixed on tJ, Hubbard, J1J2, Heisenberg)
 - [Screen a state for hidden clusters by the mean response to squeezing](ideas/compression-screen-by-mean.md) (open on HEG2D, HEG3D)
-
-**To Heisenberg:**
-
-- [Krylov spans, canonical exponentials, propagator backflow and local-energy factors are four parametrizations of one correction object](ideas/correction-channels-one-object.md) (works on Hubbard, tJ, HEG2D, HEG3D; carried over: partly)
-- [Short-axis snake order for DMRG on narrow open rectangles](ideas/dmrg-ordering-orientation-rectangles.md) (works on tJ)
-- [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) (works on J1J2)
-- [Start crystal states from the harmonic lattice and its cubic response](ideas/crystal-energy-from-lattice-dynamics.md) (mixed on HEG2D, HEG3D)
-- [Exact-MPS verification cost ceiling makes large lattice rows a catch-22; cost ~ N chi^3 d D_mpo](ideas/exact-mps-verification-ceiling.md) (mixed on tJ; carried over: partly)
-- [Screen a bounded local-energy step with one random neighbor](ideas/hubbard-bounded-step.md) (mixed on Hubbard)
-- [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
-- [Compressing a converged matrix product state cost as much as converging at the smaller size (t-J 6x8)](ideas/exact-mps-compression-not-free.md) (failed on tJ)
 
 **To HEG2D:**
 
@@ -497,6 +501,7 @@ Our inference unless marked. Each idea page says what would have to change.
 **To TFIsing:**
 
 - [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) (works on J1J2)
+- [exact-MPS verification is hundreds of times cheaper than the dense cost model suggests](ideas/mps-verification-economics.md) (works on tJ, Hubbard, J1J2, Heisenberg, TFIsing; carried over: yes)
 - [Compress the squared Hamiltonian MPO before contracting for the exact variance](ideas/mps-h2-mpo-compression.md) (mixed on tJ, Hubbard, J1J2, Heisenberg)
 - [Converged-ladder variance extrapolation protocol for exact-MPS energies](ideas/mps-variance-extrapolation-protocol.md) (mixed on tJ, Hubbard, J1J2, Heisenberg)
 

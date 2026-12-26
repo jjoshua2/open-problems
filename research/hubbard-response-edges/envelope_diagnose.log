@@ -1,0 +1,14 @@
+16 accept 0.8953125 max drift 5.981348749628523e-11
+16 bridge half over restored, restored over mixed (millionths) [9.48000e-02 6.84000e-01 9.82919e+01 3.49282e+01]
+16 accept 0.9015625 max drift 5.4498627832799684e-12
+16 rep half over restored, restored over mixed (millionths) [ 9.8243  6.4974 98.7347 56.8123]
+16 mixture half over restored, restored over mixed (millionths) [ 1.8838  2.2224 83.7146 34.3725]
+32 accept 0.9465625 max drift 5.229594535194337e-12
+32 bridge half over restored, restored over mixed (millionths) [-0.4153  1.2381 19.5406  8.5208]
+32 mixture half over restored, restored over mixed (millionths) [ 0.881   1.1383 16.3942  7.6008]
+16 0.5 equal protocols, over raw, over mixed [648.542  49.307  94.536  24.211]
+16 0.1 equal protocols, over raw, over mixed [709.706  77.977 151.577  61.376]
+16 1.0 equal protocols, over raw, over mixed [638.946  45.127  88.617  20.01 ]
+32 0.5 equal protocols, over raw, over mixed [555.472  41.842  18.2     5.715]
+32 0.1 equal protocols, over raw, over mixed [545.446  44.005   8.856  10.389]
+32 1.0 equal protocols, over raw, over mixed [557.013  40.35   19.919   5.005]

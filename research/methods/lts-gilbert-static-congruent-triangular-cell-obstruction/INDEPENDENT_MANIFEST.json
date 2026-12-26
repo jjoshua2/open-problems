@@ -1,0 +1,12 @@
+{
+  "author": "b356d5843f5ebf7605f38131bf8726dcfe850bc6",
+  "status": "independent full PASS; restricted static-cell obstruction and dominated control",
+  "files": {
+    "geom": "d5f932b19e4a00a1b2ad056253ed13afb4197bd8",
+    "geomRows": "b0c23001787c2beb6324680bcdc20539d4238c4f",
+    "polygon": "04a6a24bfeed325eb593055361e8f7073b19e720",
+    "polygonRows": "c36b6020097878d41bc93c66546e5b82cc777116",
+    "sources": "fd424d25eb1a904339997f841cbd5266ff506101",
+    "audit": "9aae4c862136210b428a9d1b2c913023eb88b3bf"
+  }
+}

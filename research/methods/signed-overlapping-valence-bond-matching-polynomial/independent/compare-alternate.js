@@ -1,0 +1,5 @@
+function compare(rows,comp,src){
+const E={I:[0,0],O:[0,0]};let unique=0;for(let i=0;i<64;i++)for(let j=i+1;j<64;j++){let x=i%8,y=Math.floor(i/8),X=j%8,Y=Math.floor(j/8),dx=Math.min(Math.abs(x-X),8-Math.abs(x-X)),dy=Math.min(Math.abs(y-Y),8-Math.abs(y-Y)),t=dx+dy===1?0:dx===1&&dy===1?1:-1;if(t<0)continue;unique++;E[Math.floor(x/4)===Math.floor(X/4)&&Math.floor(y/4)===Math.floor(Y/4)?"I":"O"][t]++}
+if(unique!==256||String(E.I)!=="96,72"||String(E.O)!=="32,56")throw Error("graph");
+let a=[];for(let x of rows.filter(x=>x.L===4))for(const j of [8n,9n,10n]){let d=BigInt(x.Z),raw=4n*(10n*BigInt(x.H[0])+j*BigInt(x.H[1])),D=10n*d*64n*4n,N=raw,nSite=N*10n**12n/D,prior=j===8n?-518557264074n:j===9n?-582281563607n:-646159663109n;let p=comp.comparisons[a.length];if(nSite!==BigInt(p.site_up_1e12)||N*10n**12n<=prior*D||p.strict||N*BigInt(p.D)!==BigInt(p.N)*D||BigInt(p.rawNumerator)*D!==256n*N*BigInt(p.D))throw Error("compare");
+a.push([x.nn,x.diag,String(j),String(nSite)])}return{a,geometry:E,unique}}

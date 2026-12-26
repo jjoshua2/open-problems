@@ -1,0 +1,398 @@
+{
+  "counts": {
+    "F": 12,
+    "P": 8,
+    "F0": 19,
+    "modes": 124,
+    "rows": [
+      {
+        "r": 0,
+        "count": "1",
+        "cumulative": "1",
+        "minD_signpaired": "1"
+      },
+      {
+        "r": 1,
+        "count": "0",
+        "cumulative": "1",
+        "minD_signpaired": "1"
+      },
+      {
+        "r": 2,
+        "count": "312",
+        "cumulative": "313",
+        "minD_signpaired": "5"
+      },
+      {
+        "r": 3,
+        "count": "0",
+        "cumulative": "313",
+        "minD_signpaired": "5"
+      },
+      {
+        "r": 4,
+        "count": "49836",
+        "cumulative": "50149",
+        "minD_signpaired": "797"
+      },
+      {
+        "r": 5,
+        "count": "0",
+        "cumulative": "50149",
+        "minD_signpaired": "797"
+      },
+      {
+        "r": 6,
+        "count": "1711128",
+        "cumulative": "1761277",
+        "minD_signpaired": "27957"
+      },
+      {
+        "r": 7,
+        "count": "0",
+        "cumulative": "1761277",
+        "minD_signpaired": "27957"
+      },
+      {
+        "r": 8,
+        "count": "12105306",
+        "cumulative": "13866583",
+        "minD_signpaired": "220105"
+      },
+      {
+        "r": 9,
+        "count": "0",
+        "cumulative": "13866583",
+        "minD_signpaired": "220105"
+      },
+      {
+        "r": 10,
+        "count": "19569528",
+        "cumulative": "33436111",
+        "minD_signpaired": "530732"
+      },
+      {
+        "r": 11,
+        "count": "0",
+        "cumulative": "33436111",
+        "minD_signpaired": "530732"
+      },
+      {
+        "r": 12,
+        "count": "7201560",
+        "cumulative": "40637671",
+        "minD_signpaired": "645043"
+      },
+      {
+        "r": 13,
+        "count": "0",
+        "cumulative": "40637671",
+        "minD_signpaired": "645043"
+      },
+      {
+        "r": 14,
+        "count": "510792",
+        "cumulative": "41148463",
+        "minD_signpaired": "653151"
+      },
+      {
+        "r": 15,
+        "count": "0",
+        "cumulative": "41148463",
+        "minD_signpaired": "653151"
+      },
+      {
+        "r": 16,
+        "count": "3675",
+        "cumulative": "41152138",
+        "minD_signpaired": "653209"
+      }
+    ],
+    "oneSpecies": [
+      "1",
+      "96",
+      "1848",
+      "12320",
+      "34650",
+      "44352",
+      "25872",
+      "6336",
+      "495"
+    ]
+  },
+  "energy": {
+    "piL": "3141592653589792928",
+    "piU": "3141592653589793556",
+    "aLo": "672070661400760964",
+    "aHi": "672070661400761144",
+    "rows": [
+      {
+        "inv": "1",
+        "r": 0,
+        "cumulative": "1",
+        "dmin": "1",
+        "siteUp": "161164202212",
+        "belowActive": true,
+        "belowVMC": true
+      },
+      {
+        "inv": "1",
+        "r": 2,
+        "cumulative": "313",
+        "dmin": "5",
+        "siteUp": "196536342286",
+        "belowActive": true,
+        "belowVMC": true
+      },
+      {
+        "inv": "1",
+        "r": 4,
+        "cumulative": "50149",
+        "dmin": "797",
+        "siteUp": "231908482360",
+        "belowActive": true,
+        "belowVMC": true
+      },
+      {
+        "inv": "1",
+        "r": 6,
+        "cumulative": "1761277",
+        "dmin": "27957",
+        "siteUp": "267280622433",
+        "belowActive": true,
+        "belowVMC": true
+      },
+      {
+        "inv": "1",
+        "r": 8,
+        "cumulative": "13866583",
+        "dmin": "220105",
+        "siteUp": "302652762507",
+        "belowActive": true,
+        "belowVMC": true
+      },
+      {
+        "inv": "1",
+        "r": 10,
+        "cumulative": "33436111",
+        "dmin": "530732",
+        "siteUp": "338024902581",
+        "belowActive": true,
+        "belowVMC": true
+      },
+      {
+        "inv": "1",
+        "r": 12,
+        "cumulative": "40637671",
+        "dmin": "645043",
+        "siteUp": "373397042655",
+        "belowActive": true,
+        "belowVMC": true
+      },
+      {
+        "inv": "1",
+        "r": 14,
+        "cumulative": "41148463",
+        "dmin": "653151",
+        "siteUp": "408769182728",
+        "belowActive": true,
+        "belowVMC": true
+      },
+      {
+        "inv": "1",
+        "r": 16,
+        "cumulative": "41152138",
+        "dmin": "653209",
+        "siteUp": "444141322802",
+        "belowActive": true,
+        "belowVMC": true
+      },
+      {
+        "inv": "2",
+        "r": 0,
+        "cumulative": "1",
+        "dmin": "1",
+        "siteUp": "2444656808847",
+        "belowActive": true,
+        "belowVMC": true
+      },
+      {
+        "inv": "2",
+        "r": 2,
+        "cumulative": "313",
+        "dmin": "5",
+        "siteUp": "2586145369142",
+        "belowActive": true,
+        "belowVMC": true
+      },
+      {
+        "inv": "2",
+        "r": 4,
+        "cumulative": "50149",
+        "dmin": "797",
+        "siteUp": "2727633929437",
+        "belowActive": true,
+        "belowVMC": true
+      },
+      {
+        "inv": "2",
+        "r": 6,
+        "cumulative": "1761277",
+        "dmin": "27957",
+        "siteUp": "2869122489732",
+        "belowActive": true,
+        "belowVMC": true
+      },
+      {
+        "inv": "2",
+        "r": 8,
+        "cumulative": "13866583",
+        "dmin": "220105",
+        "siteUp": "3010611050027",
+        "belowActive": true,
+        "belowVMC": true
+      },
+      {
+        "inv": "2",
+        "r": 10,
+        "cumulative": "33436111",
+        "dmin": "530732",
+        "siteUp": "3152099610322",
+        "belowActive": false,
+        "belowVMC": true
+      },
+      {
+        "inv": "2",
+        "r": 12,
+        "cumulative": "40637671",
+        "dmin": "645043",
+        "siteUp": "3293588170617",
+        "belowActive": false,
+        "belowVMC": false
+      },
+      {
+        "inv": "2",
+        "r": 14,
+        "cumulative": "41148463",
+        "dmin": "653151",
+        "siteUp": "3435076730912",
+        "belowActive": false,
+        "belowVMC": false
+      },
+      {
+        "inv": "2",
+        "r": 16,
+        "cumulative": "41152138",
+        "dmin": "653209",
+        "siteUp": "3576565291207",
+        "belowActive": false,
+        "belowVMC": false
+      }
+    ]
+  },
+  "literal": {
+    "rows": [
+      {
+        "q": 1,
+        "M": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "q": 2,
+        "M": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "q": 3,
+        "M": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "q": 4,
+        "M": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "q": 5,
+        "M": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ]
+      }
+    ],
+    "checks": 324
+  }
+}

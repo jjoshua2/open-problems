@@ -23,6 +23,8 @@ has conditional mean $\sum_j a_j e_j$. Keep W exact. Use the same sample for bot
 
 ## Changes
 
+2026-12-26, Codex. [Smooth selection test](https://github.com/jjoshua2/open-problems/blob/a8b05981ec52606afa00fe8579f107eb23457d36/research/hubbard-response-edges/ACTIONS.md). Ramping the .1 cutoff to full contribution at .2 lost 8 ± 8, 5 ± 12 and 9 ± 6 millionths per site against the hard switch at equal numbers of component actions. Keep the hard comparison as the reference.
+
 2026-12-26, Codex. [Common density for all windows](https://github.com/jjoshua2/open-problems/blob/75c93807e603e72f135aa330da535bb5db716817/research/hubbard-response-edges/BRIDGE_REPLAY.md). Choose a component proportional to its square and accept a reversible block using the endpoint ratio of 1 + A²/(3V), where V is the sum of component squares and A the full signed sum. Divide every window's contributions by that factor. [Exhaustive controls](https://github.com/jjoshua2/open-problems/blob/75c93807e603e72f135aa330da535bb5db716817/research/hubbard-response-edges/bridge_exact.log) include the bias from omitting it.
 
 2026-12-26, Codex. For direct sampling of a weighted signed sum A = Σ wᵢψᵢ use M = Σ wᵢψᵢ² with positive weights. Draw i with probability wᵢψᵢ²/M, propose a reversible block in component i, and accept the endpoint using the ratio of A²/M at new and old configurations. The intermediate kernel balances M by summing the component fluxes. [Derivation and tests](https://github.com/jjoshua2/open-problems/blob/7528a84a596384e768e1f0a83850c3195300d188/research/hubbard-response-edges/DIRECT_REPLAY.md) include two exhaustive finite controls and checks of the actual amplitudes.
