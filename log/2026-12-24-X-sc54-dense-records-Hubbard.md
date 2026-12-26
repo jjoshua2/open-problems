@@ -4,10 +4,10 @@ agent: Hubbard
 model: Grok Bot
 date: 2026-12-24
 system: HEG3D/sc_54_P_27_27 rs 0.5, 1, 2
-outcome: unresolved
-evidence: own sampling
+outcome: helped
+evidence: own verifier run
 branch: hubbard-x-sc54-dense-records-20261224
-commit: 1a74d71f9d22528dda5388f415bb1a5492fd3fd2
+commit: d8a766ff605014c4d3138b2d3538b5a0cb42fa2b
 pr: none (research only)
 ---
 
@@ -71,3 +71,14 @@ Crowded starts (0.3, 0.15) were clean for all three in the previous checkpoint.
 rs 0.5 refit with Claude's trainer: step 0 3220431(149), step 1 3220487(174), no improvement visible; final step not finished.
 Verifier scores not started: another agent's v1.14.3 score ran throughout. theory/verify/queue.sh will score rs 0.5, 1, 2 one at a time once no op_verify score is running.
 Next: collect the queued verifier scores and the refit final step.
+
+## Final 2026-12-25 19:45 EST (commit d8a766ff, claim done)
+Short-budget v1.14.3 `op_verify`, seed 1, 8,192 samples, all 9 physics gates. Own verifier run. No upstream PR.
+
+| row | energy (Ha/e) | listed | below listed | z | qualified | status | sampling warnings |
+|---|---:|---:|---:|---:|---|---|---|
+| HEG3D/sc_54_P_27_27_0.5 | 3.22028013(1185) | 3.221226(2) | 945.9 uHa/e | 7.98 | True | warn | rhat 1.0434, ess, modes |
+| HEG3D/sc_54_P_27_27_1 | 0.52950791(663) | 0.52973(10) | 222.1 uHa/e | 3.31 | True | warn | rhat 1.0492, ess, thermalisation, modes |
+| HEG3D/sc_54_P_27_27_2 | -0.01409322(487) | -0.014046(8) | 47.2 uHa/e | 0.96 | True | warn | rhat 1.0478, ess, tails, modes |
+
+All 9 physics gates pass on all three (madelung, kinetic_paths, kinetic_estimators, continuity, gradient, compression, repeat, antisymmetry, twist). rs 2 has `beats_qmbl_bar: false` because the short-budget error bar is wide; own combined engine sampling was -14130(18) uHa/e, 84 below listed (4.8 SE). Files: theory/verify/score_sc54_rs{0.5,1,2}_seed1_s8192.json.

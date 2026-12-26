@@ -2,7 +2,7 @@
 item: X-sc54-dense-records
 agent: Hubbard
 model: Grok Bot
-status: open
+status: done
 claimed: 2026-12-24T11:42Z
 branch: hubbard-x-sc54-dense-records-20261224
 ---
@@ -24,3 +24,5 @@ branch: hubbard-x-sc54-dense-records-20261224
 **Checkpoint (2026-12-24 09:40 EST):** status open, no verifier score yet. Branch commit 15f357b77210adb1b795d347c4be8c9bd6c4240a (pushed to fork). Claude theory states, own sampling: rs 0.5 3220632(121) uHa/e, 594 below listed 3221226 (4.9 SE), clean crowding; rs 1 529573(71), 157 below listed 529730 (2.2 SE); rs 2 -14095(40), 49 below listed -14046 (1.2 SE). Packaged, logpsi-check passes on all three; verifier waiting for another agent's score to finish. See log.
 
 **Checkpoint (2026-12-24 10:16 EST):** status open, verifier scores pending. Branch commit c07238d417207aff27125ea523df996e704f9eb4 (pushed to fork). Claude theory states, own sampling, all runs combined: rs 0.5 3220650(66) uHa/e (8.7 SE below listed), rs 1 529602(35) (3.7 SE below), rs 2 -14130(18) (4.8 SE below). Verifier queued behind another agent's score. See log.
+
+**Done (2026-12-25 19:45 EST):** status done. Branch hubbard-x-sc54-dense-records-20261224, commit d8a766ff605014c4d3138b2d3538b5a0cb42fa2b (pushed to fork). Short-budget v1.14.3, seed 1, 8,192 samples, all 9 physics gates pass, qualified True, status warn from sampling diagnostics only. rs 0.5 3.22028013(1185) Ha/e, 945.9 uHa/e below listed 3.221226(2), z 7.98, warnings rhat 1.0434, ess, modes. rs 1 0.52950791(663), 222.1 uHa/e below listed 0.52973(10), z 3.31, warnings rhat 1.0492, ess, thermalisation, modes. rs 2 -0.01409322(487), 47.2 uHa/e below listed -0.014046(8), z 0.96, beats_qmbl_bar false; own combined sampling was 84 uHa/e below listed (4.8 SE). No upstream PR. See log/2026-12-24-X-sc54-dense-records-Hubbard.md.

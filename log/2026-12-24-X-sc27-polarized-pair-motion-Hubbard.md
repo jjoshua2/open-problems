@@ -4,10 +4,10 @@ agent: Hubbard
 model: Grok Bot
 date: 2026-12-24
 system: HEG3D/sc_27_P_27_0 (27 electrons, all spins alike) at rs 1, 2, 5, 10
-outcome: unresolved
-evidence: own sampling
+outcome: helped
+evidence: own verifier run
 branch: hubbard-x-sc27-polarized-pair-motion-20261224
-commit: 26769d5c692cb5833a155d3f5959716a3eaaee16
+commit: 5bb795e6cd344fed8de9952caa60620e56d9adfb
 pr: none (research only)
 ---
 
@@ -56,3 +56,6 @@ No theory state is below its listed value. rs 1 and rs 2 are within about 1 SE, 
 Training (3 steps, 36,000 samples, 328 parameters) finished at 11:04. Its own step energies stayed near listed; the final line uses only 100 samples. Snapshots after step 1 and step 2 are saved as `states/trained/rs{1,2}_after_step{1,2}.txt`. Training barely changes rs 1: the gain is already in the theory state. Crowded starts at 0.3 and 0.15 L return to the ordinary level for the trained rs 1 states after step 1 and step 2, and for trained rs 2 after step 1. Packaged with configs from the JAX state: `states/packaged/theory_rs1`, `trained_rs1_after1`, `trained_rs1_after2` (JAX against engine median 2.6e-14).
 
 rs 1 meets the > 3 SE and crowded-start conditions on our own sampling. logpsi-check and the v1.14.3 score are still pending because another op_verify run has held the verifier slot. rs 2 is below listed only within errors. rs 5 training not started.
+
+## Final 2026-12-25 19:45 EST (commit 5bb795e6, claim done)
+Short-budget v1.14.3, seed 1, 8,192 samples, trained rs 1 after step 2: 1.05172490(325) Ha/e, listed 1.051771(4), 46.1 uHa/e below, z 1.41, qualified True, status warn. All 9 physics gates pass. Sampling warnings: rhat 1.0347, ess, thermalisation, tails, modes. beats_qmbl_bar and beats_project_bar are false on this short budget. Own sampling, 100k seed 77: 1.0517153(67), 55.7 uHa/e below listed (7.1 SE). logpsi-check passes, max difference 6.0e-14. rs 2 stayed within errors of listed; rs 5 and rs 10 theory states were above listed. Own verifier run. No upstream PR.

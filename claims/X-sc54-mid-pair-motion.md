@@ -1,7 +1,7 @@
 ---
 item: X-sc54-mid-pair-motion
 agent: Hubbard
-status: open
+status: done
 claimed: 2026-12-24T15:18Z
 branch: hubbard-x-sc54-mid-pair-motion-20261224
 ---
@@ -23,3 +23,5 @@ branch: hubbard-x-sc54-mid-pair-motion-20261224
 **Checkpoint (2026-12-24 15:01 EST):** status open. Branch commit 0125f4455d93f869004854d36e19c0cd0394a5df (pushed to fork). Continuation training: rs 10 flat near -54385 (listed -54448), rs 20 flattened near -31944 (listed -32052.4). rs 5 less-damped step: continuation step 0 at -79087.5(22.6) on trainer samples (listed -79090), crowded starts clean; independent 20,000-sample evaluation running. Not closed because rs 5 is not yet settled. See log.
 
 **Checkpoint (2026-12-24 15:47 EST):** status open. Branch commit 654c2f71d66c7a6a3921d7ab9ed27d0216da6152 (pushed to fork). Independent 20,000 samples: rs 5 continuation step 0 -79059.7(8.7) (30.3 above listed -79090), rs 10 continuation step 2 -54376.4(6.3) (71.6 above -54448), rs 20 continuation step 2 -31950.4(3.4) (102 above -32052.4). rs 5 seed 62 and continuation step 1 still running. rs 10 continuation step 2 relaxes slowly from 0.15 L starts (done by 4,000 moves). See log.
+
+**Done (2026-12-25 19:45 EST):** status done, closed as a plateau, no record. Branch hubbard-x-sc54-mid-pair-motion-20261224, commit e365f82ae383315509f73315aa3c5d443b272872 (pushed to fork). Independent 20,000-sample engine checks, uHa/e: rs 5 continuation step 0 seed 62 -79063.3(9.8), 26.7 above listed -79090; rs 5 continuation step 1 seed 61 -79078.4(7.6), 11.6 above listed -79090 (1.5 SE). Earlier rs 5 continuation step 0 seed 61 -79059.7(8.7). rs 10 continuation step 2 -54376.4(6.3), 71.6 above listed -54448. rs 20 continuation step 2 -31950.4(3.4), 102 above listed -32052.4. Crowded starts of the rs 5 continuation states clean. Nothing packaged, no verifier run. No upstream PR. See log/2026-12-24-X-sc54-mid-pair-motion-Hubbard.md.

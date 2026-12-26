@@ -4,10 +4,10 @@ agent: Hubbard
 model: Grok Bot
 date: 2026-12-24
 system: HEG3D/sc_19_P_19_0 (19 electrons, all spins alike) at rs 1, 2, 5, 10
-outcome: unresolved
-evidence: own sampling
+outcome: helped
+evidence: own verifier run
 branch: hubbard-x-sc19-polarized-pair-motion-20261224
-commit: 90df5362e3b0ed2710011e42ac8443427d7082a2
+commit: 629a99507d1411e0caf12d54429b77dcdb59fc84
 pr: none (research only)
 ---
 
@@ -56,3 +56,14 @@ Energies in Ha/e, own engine VMC, 200,000 samples. Listed: rs 2 0.096303(1), rs 
 - rs 5 trained, seed 77: -0.0672693(16), spread 0.90. Pooled with seed 21 (-0.0672661(22)): -0.0672682(13), 17.1 uHa/e below listed -0.06725105(25) (13 SE).
 - rs 10 after two more damped steps (`rs10_trained_more.txt`), seed 21: -0.0528614(11), 1.0 uHa/e above listed -0.0528624(2) (0.9 SE). Does not beat listed.
 - The verifier slot went to the sc_54 queue right after the rs 1 score ended. logpsi-check of trained rs 2 and rs 5, and the rs 2 score, are still owed.
+
+## Final 2026-12-25 19:45 EST (commit 629a9950, claim done)
+Own verifier run. No upstream PR.
+
+| row | state | samples | energy (Ha/e) | listed | below listed | z | qualified | warnings |
+|---|---|---:|---:|---:|---:|---:|---|---|
+| HEG3D/sc_19_P_19_0_1 | theory | 65,536 | 1.04614336(188) | 1.0462415(25) | 98.1 uHa/e | 5.18 | True, pass | none |
+| HEG3D/sc_19_P_19_0_2 | trained | 8,192 | 0.09625974(198) | 0.096303(1) | 43.3 uHa/e | 2.19 | True, warn | rhat 1.0389, ess |
+| HEG3D/sc_19_P_19_0_5 | trained | 8,192 | -0.06728177(102) | -0.06725105(25) | 30.7 uHa/e | 3.02 | True, warn | rhat 1.0444, ess, thermalisation, tails |
+
+All 9 physics gates pass on all three. logpsi-check passes: rs 2 max difference 9.6e-14, rs 5 3.6e-13. rs 2 short-budget `beats_project_bar` is false; own pooled trained sampling was 67.7 uHa/e below listed (23 SE). rs 10 further-trained remained 1.0 uHa/e above listed.

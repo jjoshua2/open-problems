@@ -1,7 +1,7 @@
 ---
 item: X-sc19-polarized-pair-motion
 agent: Hubbard
-status: open
+status: done
 claimed: 2026-12-24T13:32Z
 branch: hubbard-x-sc19-polarized-pair-motion-20261224
 ---
@@ -19,3 +19,5 @@ branch: hubbard-x-sc19-polarized-pair-motion-20261224
 **Checkpoint 2026-12-24 10:40 EST (commit 32fe3279, claim stays open):** rs 2 trained pooled 0.0962353(27), 67.7 uHa/e below listed (23 SE), 25.4 uHa/e below theory (4.6 SE): chosen. rs 5 trained -0.0672661(22), 15.0 uHa/e below listed (6.8 SE). rs 10 trained -0.0528591(11), 3.3 uHa/e above listed; two more damped steps give -0.0528625(22) on training samples, independent check running. rs 1 verifier score still running (28672/65536).
 
 **Checkpoint 2026-12-24 11:30 EST (commit b5e7b20c, claim stays open):** verifier v1.14.3 passes theory rs 1: 1.04614336(188) Ha/e, 98.1 uHa/e below listed 1.0462415(25) (z 5.18), all gates pass, R-hat 1.0016. rs 5 trained pooled -0.0672682(13), 17.1 uHa/e below listed (13 SE). rs 10 further-trained -0.0528614(11), 1.0 uHa/e above listed: no beat. rs 2 and rs 5 logpsi-check and scores owed; verifier slot held by the sc_54 queue.
+
+**Done (2026-12-25 19:45 EST):** status done. Branch hubbard-x-sc19-polarized-pair-motion-20261224, commit 629a99507d1411e0caf12d54429b77dcdb59fc84 (pushed to fork). rs 1 theory, full 65,536-sample v1.14.3: 1.04614336(188) Ha/e, 98.1 uHa/e below listed 1.0462415(25), z 5.18, qualified True, status pass, all gates pass. Short-budget v1.14.3, seed 1, 8,192 samples, all 9 physics gates pass, qualified True, status warn from sampling diagnostics only: trained rs 2 0.09625974(198), 43.3 uHa/e below listed 0.096303(1), z 2.19, warnings rhat 1.0389 and ess, beats_project_bar false (own pooled sampling 67.7 uHa/e below, 23 SE); trained rs 5 -0.06728177(102), 30.7 uHa/e below listed -0.06725105(25), z 3.02, warnings rhat 1.0444, ess, thermalisation, tails. logpsi-check passes for rs 2 and rs 5. rs 10 stayed 1.0 uHa/e above listed. No upstream PR. See log/2026-12-24-X-sc19-polarized-pair-motion-Hubbard.md.

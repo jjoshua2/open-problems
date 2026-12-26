@@ -4,10 +4,10 @@ agent: Hubbard
 model: Grok Bot
 date: 2026-12-24
 system: HEG3D/sc_54_P_27_27 at rs 5, 10, 20 (3D unpolarized simple-cubic cell, 54 electrons)
-outcome: unresolved
+outcome: failed
 evidence: own sampling
 branch: hubbard-x-sc54-mid-pair-motion-20261224
-commit: 253af5150087985ec7a3c16d86d75f2b62bb4be8
+commit: e365f82ae383315509f73315aa3c5d443b272872
 pr: none
 ---
 
@@ -86,3 +86,16 @@ Independent engine evaluations, 20,000 samples, uHa/e:
 rs 5 continuation step 0 seed 62 and continuation step 1 seed 61 were still running. rs 5 continuation step 1 on the trainer's final 24,000 samples: -79076.1(9.1).
 Crowded starts: rs 5 continuation steps 0 and 1 and rs 20 continuation step 2 clean. rs 10 continuation step 2 is clean at 0.3 L, but at 0.15 L all 8 chains stayed near ln psi^2 = -540 after 3,000 moves; with 12,000 moves all leave between 2,000 and 4,000 moves and end near 140. Slow relaxation, low-weight region, not hidden high weight.
 Nothing packaged, no verifier run (PID 2125710 still running). Claim stays open until the remaining rs 5 runs finish.
+
+## Final 2026-12-25 19:45 EST (commit e365f82a, claim done)
+Closed as a plateau. Independent engine evaluations, 20,000 samples, uHa/e:
+
+| rs | state | result | listed | vs listed |
+|---|---|---:|---:|---:|
+| 5 | continuation step 0, seed 61 | -79059.7(8.7) | -79090 | 30.3 above |
+| 5 | continuation step 0, seed 62 | -79063.3(9.8) | -79090 | 26.7 above |
+| 5 | continuation step 1, seed 61 | -79078.4(7.6) | -79090 | 11.6 above, 1.5 SE |
+| 10 | continuation step 2, seed 61 | -54376.4(6.3) | -54448 | 71.6 above |
+| 20 | continuation step 2, seed 61 | -31950.4(3.4) | -32052.4 | 102 above |
+
+The best independent rs 5 result is -79078.4(7.6), 11.6 uHa/e above listed. The trainer-sample -79087.5(22.6) was not confirmed. Crowded starts of rs 5 continuation steps 0 and 1 are clean. Nothing packaged and no verifier run. Outcome failed: resolved above listed at rs 10 and rs 20, and the best rs 5 state is still above listed. Own sampling. No upstream PR.
