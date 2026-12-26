@@ -1,0 +1,12 @@
+{
+  "title": "Actual periodic chain100 staggered singlet bond second moment",
+  "files": {
+    "verify.js": "3629bdc2c3db1d1c861a734f4c4c3f26cc522291",
+    "input.json": "2e8d4c368704cf129d0b97344d68ef4aa0f30257",
+    "expected.json": "0644e8d05e041401ae39682bfaf6e5a9dd148fb2",
+    "screen.json": "e50703317f693e01bb631b87679662db482e5d77",
+    "source.json": "62f8660e96328b80e9365157367905b6a5d40e79",
+    "replay.json": "d3097d93c0f3f3750a0452cb5a8e6db6afd085db",
+    "README.md": "1bcd87abcae3ab7bf43207bd4029b39d34e4cee2"
+  }
+}

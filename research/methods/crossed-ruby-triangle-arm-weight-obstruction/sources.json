@@ -1,0 +1,62 @@
+{
+  "official": [
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "c1c0c980b64033ddc8a6827650b743076d248ec4",
+      "id": "Heisenberg/crossedruby_inf",
+      "rows": [
+        {
+          "energy": -1.968,
+          "method": "NLCE",
+          "bound_type": "approximate"
+        },
+        {
+          "energy": -1.946,
+          "method": "DMRG",
+          "bound_type": "extrapolated"
+        },
+        {
+          "energy": -1.95784,
+          "method": "variational wave function",
+          "bound_type": "variational"
+        },
+        {
+          "energy": -1.8684,
+          "method": "NLCE",
+          "bound_type": "approximate"
+        }
+      ]
+    },
+    {
+      "ref": null,
+      "sha": "c1c0c980b64033ddc8a6827650b743076d248ec4",
+      "id": "Heisenberg/crossedruby_inf",
+      "rows": [
+        {
+          "energy": -1.968,
+          "method": "NLCE",
+          "bound_type": "approximate"
+        },
+        {
+          "energy": -1.946,
+          "method": "DMRG",
+          "bound_type": "extrapolated"
+        },
+        {
+          "energy": -1.95784,
+          "method": "variational wave function",
+          "bound_type": "variational"
+        },
+        {
+          "energy": -1.8684,
+          "method": "NLCE",
+          "bound_type": "approximate"
+        }
+      ]
+    }
+  ],
+  "tdlPrior": "c6833a9bbbe98d4ddfe08299891805bb2b671776",
+  "geometryPrior": "491a51ba55092c8f84a41cd356823bbfcc8cf9ef",
+  "priorFloor": "-541/1000",
+  "priorU": "-493540241/1000000000"
+}

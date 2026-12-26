@@ -1,0 +1,9 @@
+function cluster(){
+ // physical labels: core edges 01,12,20 =0,1,2; arm shared03=3; outer 0b=4,1b pair5,6,2b pair7,8,3 other B edge9, other C pair10,11.
+ const t=[[[0,2],[3,4]],[[0,1],[5,6]],[[1,2],[7,8]],[[3,9],[10,11]]];let edges=[];for(let i=0;i<4;i++){let [a,b]=t[i];edges.push([a[0],a[1],2*i],[b[0],b[1],2*i+1]);for(let x of a)for(let y of b)edges.push([x,y,8+i])}
+ let states=[],ix=new Map();for(let m=0;m<4096;m++){let c=0;for(let u=m;u;u&=u-1)c++;if(c===6){ix.set(m,states.length);states.push(m)}}let sw=edges.map(([i,j,k])=>Int32Array.from(states,m=>((m>>i)^(m>>j))&1?ix.get(m^(1<<i)^(1<<j)):-1));return {t,edges,states,sw}
+}
+
+function corr(q){let g=cluster(),N=q.reduce((s,x)=>s+BigInt(x)**2n,0n),Q=q.map(BigInt),out=[];for(let i=0;i<12;i++){let E=g.edges.map((e,k)=>e[2]===i?k:-1).filter(k=>k>=0),H=0n;for(let e of E){let S=g.sw[e];for(let j=0;j<Q.length;j++){H+=(S[j]>=0?-1n:1n)*Q[j]**2n;if(S[j]>=0)H+=2n*Q[j]*Q[S[j]]}}let D=4n*N*BigInt(E.length);out.push([H,D])}return out}
+function verify(W){let total=0n,x=Array(12).fill(0n),S=10000000000n;for(let row of W){let c=corr(row.q),w=BigInt(row.count);if(w<=0n)throw Error("mix");total+=w;for(let i=0;i<12;i++){let [a,b]=c[i],n=a*S,up=n/b+(n%b>0n?1n:0n);x[i]+=w*up}}let max=a=>a.reduce((u,v)=>u>v?u:v),cap=max(x.slice(0,8))+2n*max(x.slice(8)),den=S*total;if(cap*1000n>=-538n*den)throw Error("not material obstruction");return {count:W.length,total:String(total),maxRing:String(max(x.slice(0,8))),maxMixed:String(max(x.slice(8))),cap:String(cap),den:String(den),per:Number(cap)/Number(den),groups:x.map(String)}}
+function chosen(q,w){let c=corr(q),N=c[0][1]/4n,raw=0n;for(let i=0;i<12;i++){let [a,b]=c[i],mult=i<8?1n:4n;if(b!==4n*N*mult)throw Error("norm");raw+=BigInt(w[i])*a}let den=4n*N*1000n*8n;if(raw*1000n>=-541n*den)throw Error("not fixed nonwin");return {num:String(raw),den:String(den),per:Number(raw)/Number(den)}}
