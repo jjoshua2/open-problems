@@ -1,0 +1,15 @@
+{
+  "author": "542159b3d51523cd4c161524836f3248c776da9a",
+  "status": "independent PASS",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "67b3a24e3abf66afdf5a00e3016f8ef770df6286",
+    "alternate.js": "37933586ea13bef9309387e204dfbdd50c64f7aa",
+    "alternate-results.json": "52fdfc7330135b37ed8e36fa2f0b043863d024cd",
+    "sources.json": "20fa4d3a8089e0a3203fc7c8c60c28a5a6016411"
+  },
+  "h0rows": 48620,
+  "h1rows": 437580,
+  "directedHermiticity": 7636200,
+  "bindingSign": "not proved",
+  "scope": "finite same-Hamiltonian three-sector interval and exact h1 trial, conditional anchor diagnostic"
+}

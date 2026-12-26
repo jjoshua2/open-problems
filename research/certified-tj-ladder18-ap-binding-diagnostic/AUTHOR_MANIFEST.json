@@ -1,0 +1,16 @@
+{
+  "scope": "actual finite matched three-sector t-J AP energy and binding comparison; no sign, peer pending",
+  "files": {
+    "h0-proposal.js": "56b388c27e6b260ca6b2d12b6d5eb6a9733d62c6",
+    "h0-compressed.json": "55e8a8c3611364aa7e1c7ee1955bdbd787819a29",
+    "h0-verify.js": "c58d7f5862b3abaead08bd8fd871a1b0342b430d",
+    "h0-screen.json": "acd6b0fd399107be9a0956f65232608018203fb0",
+    "source-readback.json": "a9a805f65203093e134c0056d9a45de1f6a07dd0",
+    "README.md": "0e3237dd910e7d1103e847e93ea2abb4829664ab",
+    "h1.js": "ed785240c01eae668311612b902ca2819323327c",
+    "h1-output.json": "f8b7989279bd2e11ba8ecd7bef5aac28ab994881",
+    "interval-exact.js": "d40209684c836ee8570190458bd19e41049a4c2a",
+    "binding-interval.json": "4daf4b0eeca95684ea220fc66c6e3f989b0beebd",
+    "prior-active-anchors.json": "a76106fe1033d44ceb102acffd6e1be3eac0c772"
+  }
+}
