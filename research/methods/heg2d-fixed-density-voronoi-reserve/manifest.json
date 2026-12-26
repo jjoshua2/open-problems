@@ -1,0 +1,28 @@
+{
+  "status": "author exact negative method pending independent review",
+  "scope": "fixed-density actual30 finite +10 compatible triangular TDL probes; frozen hinge/Pauli/chord tightening targets",
+  "files": {
+    "selection.json": "1beb3e65406a8a5e1590e3e4d82e784846cf7161",
+    "prior-momentum-rows.json": "67e6e131b4a6ceb279aefd9fbd59af1c5301fac2",
+    "prior-hinge-certificates.json": "eecfa88e58b65163f68f071f68aa6bd6172d772d",
+    "prior-voronoi-rows.json": "808b947f6c81a814eebfac9f395dc723a94d9787",
+    "prior-hinge-audit.md": "75b8af27ddb33ff55394259f53749a0c23dacfe1",
+    "README.md": "5b1bcc11c7884b47ccc7f06e74b071568f9219f4",
+    "verify.js": "eca1ffbdfd85c19fae382f2e2a6cf1acf30318e6",
+    "rows.json": "00b6a8aece962027b169eb122bf38d1aa897d040",
+    "official-source-reads.json": "906aceed2c7705a8032e4eac0a7f9696a39ac079",
+    "active-lower-rows.json": "0e09f6bb49e28a9f559481421911d4a83243082c",
+    "current-upper-audit.json": "f52c08133297d5131dee6ca83c9612b7b2127624"
+  },
+  "counts": {
+    "finite": 30,
+    "tdl": 10,
+    "strict": 0,
+    "pauliOnlyImpossible": 30,
+    "upperOnlyAllSelectedImpossible": 30,
+    "donorOnlyAllImpossible": 36,
+    "optimisticUpperOnlyImpossible": 30,
+    "bothClosureAllDonorsNonwin": 0
+  },
+  "geometry": "No physical impossibility, no active energy or phase claim"
+}

@@ -1,0 +1,85 @@
+{
+  "priorMomentum": "67e6e131b4a6ceb279aefd9fbd59af1c5301fac2",
+  "priorHinge": "eecfa88e58b65163f68f071f68aa6bd6172d772d",
+  "priorVoronoi": "808b947f6c81a814eebfac9f395dc723a94d9787",
+  "currentLower": "f22bbcbfc00790b4a56e2a2fc04da6086442e372",
+  "range": [
+    30,
+    100
+  ],
+  "finite": [
+    "HEG2D/square_113_P_113_0_30",
+    "HEG2D/square_113_P_113_0_40",
+    "HEG2D/square_113_P_113_0_75",
+    "HEG2D/square_114_P_57_57_30",
+    "HEG2D/square_114_P_57_57_50",
+    "HEG2D/square_21_P_21_0_30",
+    "HEG2D/square_21_P_21_0_40",
+    "HEG2D/square_21_P_21_0_75",
+    "HEG2D/square_26_P_13_13_30",
+    "HEG2D/square_26_P_13_13_50",
+    "HEG2D/square_37_P_37_0_30",
+    "HEG2D/square_37_P_37_0_40",
+    "HEG2D/square_37_P_37_0_75",
+    "HEG2D/square_42_P_21_21_30",
+    "HEG2D/square_42_P_21_21_50",
+    "HEG2D/square_57_P_57_0_30",
+    "HEG2D/square_57_P_57_0_40",
+    "HEG2D/square_57_P_57_0_75",
+    "HEG2D/square_58_P_29_29_30",
+    "HEG2D/square_58_P_29_29_50",
+    "HEG2D/square_69_P_69_0_30",
+    "HEG2D/square_69_P_69_0_40",
+    "HEG2D/square_69_P_69_0_75",
+    "HEG2D/square_74_P_37_37_30",
+    "HEG2D/square_74_P_37_37_50",
+    "HEG2D/square_90_P_45_45_30",
+    "HEG2D/triangular_169_P_169_0_30",
+    "HEG2D/triangular_16_P_16_0_30",
+    "HEG2D/triangular_91_P_91_0_30",
+    "HEG2D/triangular_91_P_91_0_40"
+  ],
+  "tdl": [
+    {
+      "rs": "30/1",
+      "pol": 0
+    },
+    {
+      "rs": "40/1",
+      "pol": 0
+    },
+    {
+      "rs": "50/1",
+      "pol": 0
+    },
+    {
+      "rs": "75/1",
+      "pol": 0
+    },
+    {
+      "rs": "100/1",
+      "pol": 0
+    },
+    {
+      "rs": "30/1",
+      "pol": 1
+    },
+    {
+      "rs": "40/1",
+      "pol": 1
+    },
+    {
+      "rs": "50/1",
+      "pol": 1
+    },
+    {
+      "rs": "75/1",
+      "pol": 1
+    },
+    {
+      "rs": "100/1",
+      "pol": 1
+    }
+  ],
+  "screen": "All existing same-sector momentum rows in range, both exact hinge families all19 selected radii plus analytic baseline, potential c unchanged if no newer active lower/upper. Positive degree/shape and 10/25/40% lower fraction target; shape candidate independently pending but same cost d6 as audited degree, conditional scope for shape. Required potential reserve and simple Pauli-only total U target; no nominal estimate as rigorous."
+}
