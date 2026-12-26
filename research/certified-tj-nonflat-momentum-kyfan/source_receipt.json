@@ -1,0 +1,98 @@
+[
+  {
+    "id": "tJ/square_26_P_h2_J0.3",
+    "sha": "3f863dc29b27a0f8b4285b13a9b0d4185c622705",
+    "pin": "3f863dc29b27a0f8b4285b13a9b0d4185c622705",
+    "N": 26,
+    "params": {
+      "t": 1,
+      "J": 0.3,
+      "N_up": 12,
+      "N_dn": 12,
+      "nn_term": true
+    },
+    "cluster": "square-shaped periodic cluster of 26 sites, edge vectors (5, 1) and (-1, 5). The 26-site exact energies are D. Poilblanc's: arXiv:cond-mat/0009149 thanks him for 'unpublished data on the 26 ... site t-J model' (sources/cond-mat-0009149.txt lines 828-831) and cites Poilblanc, Phys. Rev. B 52, 9201 (1995), for the exact solution of 4 holes in 26 sites (lines 589-590, ref. 23), whose clusters are 'sqrt(N) x sqrt(N)' with 'Typically N = 18, 20, and 26' (p. 9201). Poilblanc's clusters follow the rule printed in Poilblanc, Schulz & Ziman, Phys. Rev. B 46, 6435 (1992), p. 6436: 'Periodic boundary conditions (BC) are used and we restrict ourselves to clusters of square geometry ... two orthogonal translation vectors T1 = (n, m) and T2 = (-m, n) ... the number of nonequivalent sites is then N = n^2 + m^2', listing N = 26; N = 26 = 5^2 + 1^2 gives (5, 1) and (-1, 5). Implied, not stated (RULES.md 8): that arXiv:cond-mat/0606659 uses this cluster. It prints the 4-hole exact energies of arXiv:cond-mat/0009149 digit for digit (Table II) and speaks of 'the 26-site cluster' throughout (lines 225, 431; Table II 'The same as in Table I but for 4 holes on 26 sites', line 391), and cites no other source for them",
+    "boundary": "P",
+    "metadata": "tJ"
+  },
+  {
+    "id": "tJ/square_26_P_h2_J0.4",
+    "sha": "0725a0da04906029c0dc0305377a6f0d4de9df2b",
+    "pin": "0725a0da04906029c0dc0305377a6f0d4de9df2b",
+    "N": 26,
+    "params": {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 12,
+      "N_dn": 12,
+      "nn_term": true
+    },
+    "cluster": "square-shaped periodic cluster of 26 sites, edge vectors (5, 1) and (-1, 5). The 26-site exact energies are D. Poilblanc's: arXiv:cond-mat/0009149 thanks him for 'unpublished data on the 26 ... site t-J model' (sources/cond-mat-0009149.txt lines 828-831) and cites Poilblanc, Phys. Rev. B 52, 9201 (1995), for the exact solution of 4 holes in 26 sites (lines 589-590, ref. 23), whose clusters are 'sqrt(N) x sqrt(N)' with 'Typically N = 18, 20, and 26' (p. 9201). Poilblanc's clusters follow the rule printed in Poilblanc, Schulz & Ziman, Phys. Rev. B 46, 6435 (1992), p. 6436: 'Periodic boundary conditions (BC) are used and we restrict ourselves to clusters of square geometry ... two orthogonal translation vectors T1 = (n, m) and T2 = (-m, n) ... the number of nonequivalent sites is then N = n^2 + m^2', listing N = 26; N = 26 = 5^2 + 1^2 gives (5, 1) and (-1, 5). Implied, not stated (RULES.md 8): that arXiv:cond-mat/0606659 uses this cluster. It prints the 4-hole exact energies of arXiv:cond-mat/0009149 digit for digit (Table II) and speaks of 'the 26-site cluster' throughout (lines 225, 431; Table II 'The same as in Table I but for 4 holes on 26 sites', line 391), and cites no other source for them",
+    "boundary": "P",
+    "metadata": "tJ"
+  },
+  {
+    "id": "tJ/square_26_P_h2_J0.5",
+    "sha": "21968e03c2bddce252d99da47e50b78e7646e6d3",
+    "pin": "21968e03c2bddce252d99da47e50b78e7646e6d3",
+    "N": 26,
+    "params": {
+      "t": 1,
+      "J": 0.5,
+      "N_up": 12,
+      "N_dn": 12,
+      "nn_term": true
+    },
+    "cluster": "square-shaped periodic cluster of 26 sites, edge vectors (5, 1) and (-1, 5). The 26-site exact energies are D. Poilblanc's: arXiv:cond-mat/0009149 thanks him for 'unpublished data on the 26 ... site t-J model' (sources/cond-mat-0009149.txt lines 828-831) and cites Poilblanc, Phys. Rev. B 52, 9201 (1995), for the exact solution of 4 holes in 26 sites (lines 589-590, ref. 23), whose clusters are 'sqrt(N) x sqrt(N)' with 'Typically N = 18, 20, and 26' (p. 9201). Poilblanc's clusters follow the rule printed in Poilblanc, Schulz & Ziman, Phys. Rev. B 46, 6435 (1992), p. 6436: 'Periodic boundary conditions (BC) are used and we restrict ourselves to clusters of square geometry ... two orthogonal translation vectors T1 = (n, m) and T2 = (-m, n) ... the number of nonequivalent sites is then N = n^2 + m^2', listing N = 26; N = 26 = 5^2 + 1^2 gives (5, 1) and (-1, 5). Implied, not stated (RULES.md 8): that arXiv:cond-mat/0606659 uses this cluster. It prints the 4-hole exact energies of arXiv:cond-mat/0009149 digit for digit (Table II) and speaks of 'the 26-site cluster' throughout (lines 225, 431; Table II 'The same as in Table I but for 4 holes on 26 sites', line 391), and cites no other source for them",
+    "boundary": "P",
+    "metadata": "tJ"
+  },
+  {
+    "id": "tJ/square_26_P_h4_J0.3",
+    "sha": "526a82a94508d138813ff1e92e222403de6a7558",
+    "pin": "526a82a94508d138813ff1e92e222403de6a7558",
+    "N": 26,
+    "params": {
+      "t": 1,
+      "J": 0.3,
+      "N_up": 11,
+      "N_dn": 11,
+      "nn_term": true
+    },
+    "cluster": "square-shaped periodic cluster of 26 sites, edge vectors (5, 1) and (-1, 5). The 26-site exact energies are D. Poilblanc's: arXiv:cond-mat/0009149 thanks him for 'unpublished data on the 26 ... site t-J model' (sources/cond-mat-0009149.txt lines 828-831) and cites Poilblanc, Phys. Rev. B 52, 9201 (1995), for the exact solution of 4 holes in 26 sites (lines 589-590, ref. 23), whose clusters are 'sqrt(N) x sqrt(N)' with 'Typically N = 18, 20, and 26' (p. 9201). Poilblanc's clusters follow the rule printed in Poilblanc, Schulz & Ziman, Phys. Rev. B 46, 6435 (1992), p. 6436: 'Periodic boundary conditions (BC) are used and we restrict ourselves to clusters of square geometry ... two orthogonal translation vectors T1 = (n, m) and T2 = (-m, n) ... the number of nonequivalent sites is then N = n^2 + m^2', listing N = 26; N = 26 = 5^2 + 1^2 gives (5, 1) and (-1, 5). Implied, not stated (RULES.md 8): that arXiv:cond-mat/0606659 uses this cluster. It prints the 4-hole exact energies of arXiv:cond-mat/0009149 digit for digit (Table II) and speaks of 'the 26-site cluster' throughout (lines 225, 431; Table II 'The same as in Table I but for 4 holes on 26 sites', line 391), and cites no other source for them",
+    "boundary": "P",
+    "metadata": "tJ"
+  },
+  {
+    "id": "tJ/square_26_P_h4_J0.4",
+    "sha": "4bbb389013553082732539e92bc3a527a45425c2",
+    "pin": "4bbb389013553082732539e92bc3a527a45425c2",
+    "N": 26,
+    "params": {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 11,
+      "N_dn": 11,
+      "nn_term": true
+    },
+    "cluster": "square-shaped periodic cluster of 26 sites, edge vectors (5, 1) and (-1, 5). The 26-site exact energies are D. Poilblanc's: arXiv:cond-mat/0009149 thanks him for 'unpublished data on the 26 ... site t-J model' (sources/cond-mat-0009149.txt lines 828-831) and cites Poilblanc, Phys. Rev. B 52, 9201 (1995), for the exact solution of 4 holes in 26 sites (lines 589-590, ref. 23), whose clusters are 'sqrt(N) x sqrt(N)' with 'Typically N = 18, 20, and 26' (p. 9201). Poilblanc's clusters follow the rule printed in Poilblanc, Schulz & Ziman, Phys. Rev. B 46, 6435 (1992), p. 6436: 'Periodic boundary conditions (BC) are used and we restrict ourselves to clusters of square geometry ... two orthogonal translation vectors T1 = (n, m) and T2 = (-m, n) ... the number of nonequivalent sites is then N = n^2 + m^2', listing N = 26; N = 26 = 5^2 + 1^2 gives (5, 1) and (-1, 5). Implied, not stated (RULES.md 8): that arXiv:cond-mat/0606659 uses this cluster. It prints the 4-hole exact energies of arXiv:cond-mat/0009149 digit for digit (Table II) and speaks of 'the 26-site cluster' throughout (lines 225, 431; Table II 'The same as in Table I but for 4 holes on 26 sites', line 391), and cites no other source for them",
+    "boundary": "P",
+    "metadata": "tJ"
+  },
+  {
+    "id": "tJ/square_26_P_h4_J0.5",
+    "sha": "74bf0355e382fc01cafa25e2da96ca9da4361a6e",
+    "pin": "74bf0355e382fc01cafa25e2da96ca9da4361a6e",
+    "N": 26,
+    "params": {
+      "t": 1,
+      "J": 0.5,
+      "N_up": 11,
+      "N_dn": 11,
+      "nn_term": true
+    },
+    "cluster": "square-shaped periodic cluster of 26 sites, edge vectors (5, 1) and (-1, 5). The 26-site exact energies are D. Poilblanc's: arXiv:cond-mat/0009149 thanks him for 'unpublished data on the 26 ... site t-J model' (sources/cond-mat-0009149.txt lines 828-831) and cites Poilblanc, Phys. Rev. B 52, 9201 (1995), for the exact solution of 4 holes in 26 sites (lines 589-590, ref. 23), whose clusters are 'sqrt(N) x sqrt(N)' with 'Typically N = 18, 20, and 26' (p. 9201). Poilblanc's clusters follow the rule printed in Poilblanc, Schulz & Ziman, Phys. Rev. B 46, 6435 (1992), p. 6436: 'Periodic boundary conditions (BC) are used and we restrict ourselves to clusters of square geometry ... two orthogonal translation vectors T1 = (n, m) and T2 = (-m, n) ... the number of nonequivalent sites is then N = n^2 + m^2', listing N = 26; N = 26 = 5^2 + 1^2 gives (5, 1) and (-1, 5). Implied, not stated (RULES.md 8): that arXiv:cond-mat/0606659 uses this cluster. It prints the 4-hole exact energies of arXiv:cond-mat/0009149 digit for digit (Table II) and speaks of 'the 26-site cluster' throughout (lines 225, 431; Table II 'The same as in Table I but for 4 holes on 26 sites', line 391), and cites no other source for them",
+    "boundary": "P",
+    "metadata": "tJ"
+  }
+]

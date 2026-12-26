@@ -1,0 +1,3 @@
+canonical spectator CAR covariance exact cases 832
+literal quotient C4, six four-orbits, staggered signs and endpoint CAR covariance PASS
+all mask distributions, independent support/slack Cramer vertices and 132 exact envelopes {'scalar': 3168, 'rows': 132, 'pi_strict': 66, 'offsum_strict': 132, 'offpi_strict': 66}
