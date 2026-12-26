@@ -1,0 +1,4 @@
+Original replay SUMMARY 28 15 0 6 0, exact row match; literal all4 PASS.
+Alternate directed exp and 2D corner minimization matches all28 coarse/band/selected/strict/material; prior exact rows match
+Three-site weighted literal CAR insertion/removal 256 exact column identities
+Literal degree-four star full Fock all1024 columns: odd charge change, B² neutral, B³=4B, spin commutation PASS

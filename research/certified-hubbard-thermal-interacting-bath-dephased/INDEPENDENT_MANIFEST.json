@@ -1,0 +1,10 @@
+{
+  "author": "f36157277c85450099bf1b4ff44d6b42845ec0fa",
+  "verdict": "PASS repulsive-U canonical TDL thermal",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "15cde0ddb363e8cbfc174a85cf21a6fe11fe93f0",
+    "independent_bath.py": "3f7c92b3fa39edd090774268d2dfeee5d6c8c466",
+    "independent_bath.log": "eea1c5bfe90b60f15d0124fe4bdf70c14951a9b9",
+    "independent_sources.json": "7bb74bb0b793f328a85975a575b14a6ea9379c31"
+  }
+}
