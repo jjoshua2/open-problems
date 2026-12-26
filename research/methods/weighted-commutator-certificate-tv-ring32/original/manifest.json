@@ -1,0 +1,19 @@
+{
+  "scope": "Author exact transferable weighted local commutator schema heldout ring32; peer pending",
+  "files": {
+    "README.md": "5b46481cbdd3eb5e623d5531461e53b3d000b986",
+    "local-expansion.js": "0265b3f161c625b09eb8a91a05fb661b1a2a56d4",
+    "propose-weights.js": "ff62c11fd98a01839e467e567326819027a94bf3",
+    "verify-schema.js": "107e7fa935c302b310ca51db6da09a6933db9b90",
+    "make-ring-schema.js": "7b1554efe6c44cd628b1e2eab1a7bdd1baf39261",
+    "certificates.json": "3920e9676e2b672398a9cb0e94c4db11e7283535",
+    "schema-negative.json": "42241c3204922a678d6b2aee6a4e6e3390be10fd",
+    "local-cuts.json": "937f93d317e10d1694179379f8f2cf12b879e4b5",
+    "periodic-control.js": "0257fc58106c501969ee24a578a3b25c0f314862",
+    "periodic-control-rows.json": "aecaddb6b8e32d371d144eb155005ea934622981",
+    "response.js": "f6267c750c4a44f6aa9f2172f8de5558453a559b",
+    "responses.json": "98a64831bd6f95982f8ce0efca7d57753acdec24",
+    "prior-ring-rows.json": "6b9fd663930b08e3b648f29c19dc3e1510081194",
+    "sources.json": "3f23d1a649b5df483b87aa0cacdfbe02a06e3e1e"
+  }
+}

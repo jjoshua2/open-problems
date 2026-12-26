@@ -1,0 +1,12 @@
+function response(prior,cuts){
+const D=10n**12n,gcd=(a,b)=>b?gcd(b,a%b):a<0n?-a:a,Q=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);let g=gcd(a,b);return[a/g,b/g]},p=s=>Q(...String(s).split('/')),add=(a,b)=>Q(a[0]*b[1]+a[1]*b[0],a[1]*b[1]),sub=(a,b)=>Q(a[0]*b[1]-a[1]*b[0],a[1]*b[1]),mul=(a,b)=>Q(a[0]*b[0],a[1]*b[1]),div=(a,b)=>Q(a[0]*b[1],a[1]*b[0]),pow=(a,n)=>Q(a[0]**BigInt(n),a[1]**BigInt(n)),cmp=(a,b)=>a[0]*b[1]-b[0]*a[1],max=(a,b)=>cmp(a,b)>0n?a:b,fl=a=>a[0]*D/a[1],ce=a=>(a[0]*D+a[1]-1n)/a[1],root=x=>{if(!x)return 0n;let a=1n<<BigInt(Math.ceil(x.toString(2).length/2));while(true){let b=(a+x/a)/2n;if(b>=a)return a;a=b}},sq=(a,up=false)=>{let n=a[0]*D*D,d=a[1],r=root(n/d);if(up&&r*r*d!==n)r++;return r},str=x=>String(x);
+let rows=[];for(let r of prior.rows.filter(x=>x.d===1)){let F=p(r.F[0]),T=p(r.T),old=p(r.M3_U),newM=add(Q(28),mul(Q(cuts.V.w.reduce((a,b)=>BigInt(a)>BigInt(b.cut)?a:b.cut,"0"),1000n),Q(r.V))),z=Q(0);
+function vals(M){let q=sq(div(mul(Q(4),pow(F,3)),add(mul(Q(4),mul(pow(T,2),F)),M))),wy=sq(div(pow(F,3),mul(Q(4),add(mul(Q(16),mul(pow(T,2),F)),M)))),hi=F[0]?sq(div(mul(Q(2),M),F),true):null,chi=fl(max(p(r.chi_equal_time_L),div(pow(F,2),M)));
+let sl=max(p(r.S[0]),Q(sq(div(pow(F,3),mul(Q(4),M))),D));
+let G=[];for(let j=1;j<=8;j++)G.push(fl(div(pow(F,2),add(M,mul(F,pow(mul(Q(44*j,7),T),2))))));
+return{q:String(q),wy:String(wy),hi:hi===null?null:String(hi),chi:String(chi),S:String(fl(sl)),G:G.map(String)}}
+let o=vals(old),n=vals(newM); // prior S includes old M bound, never weaken old; compare exact prior archived chi/G
+let chi=max(Q(BigInt(n.chi),D),p(r.chi[0])),S=max(Q(BigInt(n.S),D),p(r.S[0]));let G=n.G.map((x,i)=>String(fl(max(Q(BigInt(x),D),p(r.G_j_L[i+1])))));
+rows.push({id:'tV/chain_32_P_16_'+r.V,T:r.T,F:r.F,Mold:old.join('/'),Mnew:newM.join('/'),old:o,new:n,chi:String(fl(chi)),S:String(fl(S)),G,chiStrict:cmp(chi,p(r.chi[0]))>0n,SStrict:cmp(S,p(r.S[0]))>0n,qStrict:BigInt(n.q)>BigInt(o.q),wyStrict:BigInt(n.wy)>BigInt(o.wy),Gstrict:G.filter((x,i)=>cmp(Q(BigInt(x),D),p(r.G_j_L[i+1]))>0n).length})}
+return {rows,counts:{rows:rows.length,positive:rows.filter(x=>p(x.F[0])[0]>0n).length,qStrict:rows.filter(x=>x.qStrict).length,wyStrict:rows.filter(x=>x.wyStrict).length,chiStrict:rows.filter(x=>x.chiStrict).length,SStrict:rows.filter(x=>x.SStrict).length,Gstrict:rows.reduce((a,b)=>a+b.Gstrict,0),cutoffStrict:rows.filter(x=>x.new.hi!==null&&BigInt(x.new.hi)<BigInt(x.old.hi)).length}}
+}

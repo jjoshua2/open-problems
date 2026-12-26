@@ -1,0 +1,41 @@
+{
+  "K": {
+    "dimension": 16,
+    "nnz": 24,
+    "terms": 11,
+    "results": [
+      {
+        "sign": "1",
+        "cut": "47155",
+        "den": "1000",
+        "minSlack": "47155"
+      },
+      {
+        "sign": "-1",
+        "cut": "47155",
+        "den": "1000",
+        "minSlack": "47155"
+      }
+    ]
+  },
+  "V": {
+    "dimension": 16,
+    "nnz": 20,
+    "terms": 11,
+    "results": [
+      {
+        "sign": "1",
+        "cut": "19314",
+        "den": "1000",
+        "minSlack": "14628"
+      },
+      {
+        "sign": "-1",
+        "cut": "19861",
+        "den": "1000",
+        "minSlack": "19861"
+      }
+    ]
+  },
+  "zeroDen": "cut data"
+}

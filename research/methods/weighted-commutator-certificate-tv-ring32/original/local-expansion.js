@@ -1,0 +1,5 @@
+function local(kind){let L=4,n=1<<L,add=(r,j,v)=>{let c=(r.get(j)||0)+v;if(c)r.set(j,c);else r.delete(j)},zero=()=>Array.from({length:n},()=>new Map);
+function mat(k,e){let M=zero();for(let x=0;x<n;x++){if(k==='V'){if((x>>e&3)===3)add(M[x],x,1);continue}if((x>>e&1)===(x>>(e+1)&1))continue;let y=x^(3<<e);if(k==='K')add(M[y],x,-1);else{let o=(m)=>(-1)**e*(m>>e&1)-(-1)**e*(m>>(e+1)&1);add(M[y],x,o(y)-o(x))}}return M}
+function prod(A,B){let M=zero();for(let i=0;i<n;i++)for(let[j,v]of A[i])for(let[k,u]of B[j])add(M[i],k,v*u);return M}
+function comb(A,B,s){let M=A.map(r=>new Map(r));for(let i=0;i<n;i++)for(let[j,v]of B[i])add(M[i],j,s*v);return M}
+let comm=(A,B)=>comb(prod(A,B),prod(B,A),-1),total=zero(),pairs=[];for(let e=1;e<=3;e++){let sites=new Set([2,3,e,e+1]);for(let f=0;f<=4;f++)if(sites.has(f)||sites.has(f+1)){let off=Math.min(e,f,2);pairs.push([e,f]);total=comb(total,comm(mat('A',f-off),comm(mat(kind,2-off),mat('A',e-off))),-1)}}return {rows:total.map(r=>[...r]),pairs,max:Math.max(...total.map(r=>[...r.values()].reduce((a,b)=>a+Math.abs(b),0)))}}

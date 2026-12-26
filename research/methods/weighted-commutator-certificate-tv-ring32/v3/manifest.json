@@ -1,0 +1,10 @@
+{
+  "scope": "Mandatory cumulative verifier v3 fail-closed parsed sign and denominator",
+  "original": "fda2a018a292d2680b422a626c672571b340c28c",
+  "supersedes": "7c6ce02083d808f1f8508952214eaa96f64d41f9",
+  "files": {
+    "verify-schema-v3.js": "cff9b16d60aab6d07415d714ed189f0b7eafa5b4",
+    "regression.json": "284494aa9a5b7713cb657c3c85fa019cc6e612bb",
+    "ERRATUM.md": "4ad2cc300bb3fb11a0218aab0f0dcdf5cd7d75ca"
+  }
+}

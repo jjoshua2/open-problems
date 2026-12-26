@@ -1,0 +1,26 @@
+[
+  [
+    "bad matrix",
+    "nnz"
+  ],
+  [
+    "zero weight",
+    "cut data"
+  ],
+  [
+    "unsafe entry",
+    "safe exact integer"
+  ],
+  [
+    "wrong sign",
+    "adjoint sign"
+  ],
+  [
+    "low cut",
+    "weighted margin"
+  ],
+  [
+    "missing term",
+    "nnz"
+  ]
+]

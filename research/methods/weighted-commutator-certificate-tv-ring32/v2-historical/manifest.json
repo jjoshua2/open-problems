@@ -1,0 +1,9 @@
+{
+  "scope": "Mandatory generic verifier fail-closed denominator erratum, actual proof unaffected",
+  "original": "fda2a018a292d2680b422a626c672571b340c28c",
+  "files": {
+    "verify-schema-v2.js": "d1c26e3040325c3e3a1e2e497827132d99fb7c42",
+    "regression.json": "2e65b94bf577ca8146dfca2318eab25a64824c4b",
+    "ERRATUM.md": "9308bb96754e32ae3ced6554b1c13090170b5b66"
+  }
+}

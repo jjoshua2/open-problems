@@ -1,0 +1,1 @@
+Generic schema v1 explicit numeric den=0 fell through default1000 because || operator. Correct exact v2 uses cut.den===undefined?1000:cut.den, explicit zero rejected. All actual prior cut certificates den1000, all exact cuts and responses unchanged; original fda2a018a292d2680b422a626c672571b340c28c historical retained. Geometry scope unchanged.

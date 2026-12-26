@@ -1,0 +1,22 @@
+{
+  "status": "independent PASS mandatory v3",
+  "author": "fda2a018a292d2680b422a626c672571b340c28c",
+  "erratumV2": "7c6ce02083d808f1f8508952214eaa96f64d41f9",
+  "erratumV3": "13b5ee3ee75ccca85265eec2f4dca54821c6e4ef",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "31a923b7beb04d29b4bf53e6b48e98a9e9550a7e",
+    "alternate.js": "e21e2e81bc276880703a2954c2ac7a4ef875da1c",
+    "alternate-rows.json": "05aded8667de8e7f34136946a5b07e76a0066de6",
+    "fresh-source.json": "fcfa1b78a0eef2daa342f680ac097f3bb6cd7adb"
+  },
+  "counts": {
+    "rows": 51,
+    "positive": 30,
+    "qStrict": 30,
+    "wyStrict": 30,
+    "chiStrict": 30,
+    "SStrict": 29,
+    "Gstrict": 240,
+    "cutoffStrict": 30
+  }
+}
