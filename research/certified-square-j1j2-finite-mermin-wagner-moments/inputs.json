@@ -1,0 +1,426 @@
+{
+  "source": [
+    {
+      "L": 8,
+      "J": "9/20"
+    },
+    {
+      "L": 8,
+      "J": "1/2"
+    },
+    {
+      "L": 8,
+      "J": "11/20"
+    },
+    {
+      "L": 10,
+      "J": "9/20"
+    },
+    {
+      "L": 10,
+      "J": "1/2"
+    },
+    {
+      "L": 10,
+      "J": "11/20"
+    },
+    {
+      "L": 12,
+      "J": "9/20"
+    },
+    {
+      "L": 12,
+      "J": "1/2"
+    },
+    {
+      "L": 12,
+      "J": "11/20"
+    },
+    {
+      "L": 14,
+      "J": "9/20"
+    },
+    {
+      "L": 14,
+      "J": "1/2"
+    },
+    {
+      "L": 14,
+      "J": "11/20"
+    },
+    {
+      "L": 16,
+      "J": "9/20"
+    },
+    {
+      "L": 16,
+      "J": "1/2"
+    },
+    {
+      "L": 16,
+      "J": "11/20"
+    },
+    {
+      "L": 18,
+      "J": "9/20"
+    },
+    {
+      "L": 18,
+      "J": "1/2"
+    },
+    {
+      "L": 18,
+      "J": "11/20"
+    },
+    {
+      "L": 4,
+      "J": "1/2"
+    },
+    {
+      "L": 6,
+      "J": "1/2"
+    },
+    {
+      "L": 20,
+      "J": "1/2"
+    }
+  ],
+  "source_readback": [
+    {
+      "L": 8,
+      "J": "9/20",
+      "id": "J1J2/square_64_P_0.45",
+      "pin": "21dd0b7bdb4697ace0457db65df659882dd3b61a",
+      "live": "21dd0b7bdb4697ace0457db65df659882dd3b61a",
+      "metadata": {
+        "model": "J1J2",
+        "lattice": "square",
+        "N": 64,
+        "boundary": "P",
+        "params": {
+          "J2": 0.45
+        }
+      }
+    },
+    {
+      "L": 8,
+      "J": "1/2",
+      "id": "J1J2/square_64_P_0.5",
+      "pin": "5b7b197b183c13bec5e7132cfeeaf6150ae38b5e",
+      "live": "5b7b197b183c13bec5e7132cfeeaf6150ae38b5e",
+      "metadata": {
+        "model": "J1J2",
+        "lattice": "square",
+        "N": 64,
+        "boundary": "P",
+        "params": {
+          "J2": 0.5
+        }
+      }
+    },
+    {
+      "L": 8,
+      "J": "11/20",
+      "id": "J1J2/square_64_P_0.55",
+      "pin": "4c42793916f3643352178eb4e6bbca2c595fa1b7",
+      "live": "4c42793916f3643352178eb4e6bbca2c595fa1b7",
+      "metadata": {
+        "model": "J1J2",
+        "lattice": "square",
+        "N": 64,
+        "boundary": "P",
+        "params": {
+          "J2": 0.55
+        }
+      }
+    },
+    {
+      "L": 10,
+      "J": "9/20",
+      "id": "J1J2/square_100_P_0.45",
+      "pin": "893b8e45be62d275c2904e646a8d97231279c3b3",
+      "live": "893b8e45be62d275c2904e646a8d97231279c3b3",
+      "metadata": {
+        "model": "J1J2",
+        "lattice": "square",
+        "N": 100,
+        "boundary": "P",
+        "params": {
+          "J2": 0.45
+        }
+      }
+    },
+    {
+      "L": 10,
+      "J": "1/2",
+      "id": "J1J2/square_100_P_0.5",
+      "pin": "3f98a855ed9e038c93f507a624d00182eb9dfff3",
+      "live": "3f98a855ed9e038c93f507a624d00182eb9dfff3",
+      "metadata": {
+        "model": "J1J2",
+        "lattice": "square",
+        "N": 100,
+        "boundary": "P",
+        "params": {
+          "J2": 0.5
+        }
+      }
+    },
+    {
+      "L": 10,
+      "J": "11/20",
+      "id": "J1J2/square_100_P_0.55",
+      "pin": "deb6926927db3936beddf5542f0eb8b0082da0e8",
+      "live": "deb6926927db3936beddf5542f0eb8b0082da0e8",
+      "metadata": {
+        "model": "J1J2",
+        "lattice": "square",
+        "N": 100,
+        "boundary": "P",
+        "params": {
+          "J2": 0.55
+        }
+      }
+    },
+    {
+      "L": 12,
+      "J": "9/20",
+      "id": "J1J2/square_144_P_0.45",
+      "pin": "59f2b58370e0ab5148004dc1f01be653e13b7891",
+      "live": "59f2b58370e0ab5148004dc1f01be653e13b7891",
+      "metadata": {
+        "model": "J1J2",
+        "lattice": "square",
+        "N": 144,
+        "boundary": "P",
+        "params": {
+          "J2": 0.45
+        }
+      }
+    },
+    {
+      "L": 12,
+      "J": "1/2",
+      "id": "J1J2/square_144_P_0.5",
+      "pin": "af1192bfa8cf484e55b0601ad010098989220ae7",
+      "live": "af1192bfa8cf484e55b0601ad010098989220ae7",
+      "metadata": {
+        "model": "J1J2",
+        "lattice": "square",
+        "N": 144,
+        "boundary": "P",
+        "params": {
+          "J2": 0.5
+        }
+      }
+    },
+    {
+      "L": 12,
+      "J": "11/20",
+      "id": "J1J2/square_144_P_0.55",
+      "pin": "1493270e70a30fd18aa1ea2f05f2df674dc3b0c9",
+      "live": "1493270e70a30fd18aa1ea2f05f2df674dc3b0c9",
+      "metadata": {
+        "model": "J1J2",
+        "lattice": "square",
+        "N": 144,
+        "boundary": "P",
+        "params": {
+          "J2": 0.55
+        }
+      }
+    },
+    {
+      "L": 14,
+      "J": "9/20",
+      "id": "J1J2/square_196_P_0.45",
+      "pin": "a59713073b55e5a2e18a0267cd36a8cbfe84fced",
+      "live": "a59713073b55e5a2e18a0267cd36a8cbfe84fced",
+      "metadata": {
+        "model": "J1J2",
+        "lattice": "square",
+        "N": 196,
+        "boundary": "P",
+        "params": {
+          "J2": 0.45
+        }
+      }
+    },
+    {
+      "L": 14,
+      "J": "1/2",
+      "id": "J1J2/square_196_P_0.5",
+      "pin": "31df1ddb786f133bb2feb37e003752226dcf0570",
+      "live": "31df1ddb786f133bb2feb37e003752226dcf0570",
+      "metadata": {
+        "model": "J1J2",
+        "lattice": "square",
+        "N": 196,
+        "boundary": "P",
+        "params": {
+          "J2": 0.5
+        }
+      }
+    },
+    {
+      "L": 14,
+      "J": "11/20",
+      "id": "J1J2/square_196_P_0.55",
+      "pin": "838cbd2b9a6d2ce8121bc45907dead129f67a8cc",
+      "live": "838cbd2b9a6d2ce8121bc45907dead129f67a8cc",
+      "metadata": {
+        "model": "J1J2",
+        "lattice": "square",
+        "N": 196,
+        "boundary": "P",
+        "params": {
+          "J2": 0.55
+        }
+      }
+    },
+    {
+      "L": 16,
+      "J": "9/20",
+      "id": "J1J2/square_256_P_0.45",
+      "pin": "16a81ce49058274110feec955a0afd20302142db",
+      "live": "16a81ce49058274110feec955a0afd20302142db",
+      "metadata": {
+        "model": "J1J2",
+        "lattice": "square",
+        "N": 256,
+        "boundary": "P",
+        "params": {
+          "J2": 0.45
+        }
+      }
+    },
+    {
+      "L": 16,
+      "J": "1/2",
+      "id": "J1J2/square_256_P_0.5",
+      "pin": "e6c37da905283d6d7a250e1a7ce0f30b62c491de",
+      "live": "e6c37da905283d6d7a250e1a7ce0f30b62c491de",
+      "metadata": {
+        "model": "J1J2",
+        "lattice": "square",
+        "N": 256,
+        "boundary": "P",
+        "params": {
+          "J2": 0.5
+        }
+      }
+    },
+    {
+      "L": 16,
+      "J": "11/20",
+      "id": "J1J2/square_256_P_0.55",
+      "pin": "4e6c5e0eeef68e5214454ddcfb55beff6d238b50",
+      "live": "4e6c5e0eeef68e5214454ddcfb55beff6d238b50",
+      "metadata": {
+        "model": "J1J2",
+        "lattice": "square",
+        "N": 256,
+        "boundary": "P",
+        "params": {
+          "J2": 0.55
+        }
+      }
+    },
+    {
+      "L": 18,
+      "J": "9/20",
+      "id": "J1J2/square_324_P_0.45",
+      "pin": "382960d6e763f961e4741189c2f4d6829fcabba6",
+      "live": "382960d6e763f961e4741189c2f4d6829fcabba6",
+      "metadata": {
+        "model": "J1J2",
+        "lattice": "square",
+        "N": 324,
+        "boundary": "P",
+        "params": {
+          "J2": 0.45
+        }
+      }
+    },
+    {
+      "L": 18,
+      "J": "1/2",
+      "id": "J1J2/square_324_P_0.5",
+      "pin": "601f66bd572f991e3d541b5680e09fb21558d829",
+      "live": "601f66bd572f991e3d541b5680e09fb21558d829",
+      "metadata": {
+        "model": "J1J2",
+        "lattice": "square",
+        "N": 324,
+        "boundary": "P",
+        "params": {
+          "J2": 0.5
+        }
+      }
+    },
+    {
+      "L": 18,
+      "J": "11/20",
+      "id": "J1J2/square_324_P_0.55",
+      "pin": "a4ff3f114c14dedfbb9e6f5fc0b054ddd8007dae",
+      "live": "a4ff3f114c14dedfbb9e6f5fc0b054ddd8007dae",
+      "metadata": {
+        "model": "J1J2",
+        "lattice": "square",
+        "N": 324,
+        "boundary": "P",
+        "params": {
+          "J2": 0.55
+        }
+      }
+    },
+    {
+      "L": 4,
+      "J": "1/2",
+      "id": "J1J2/square_16_P_0.5",
+      "pin": "1ff73f41356f5c219b2a0cd36ac0d89149e4df12",
+      "live": "1ff73f41356f5c219b2a0cd36ac0d89149e4df12",
+      "metadata": {
+        "model": "J1J2",
+        "lattice": "square",
+        "N": 16,
+        "boundary": "P",
+        "params": {
+          "J2": 0.5
+        }
+      }
+    },
+    {
+      "L": 6,
+      "J": "1/2",
+      "id": "J1J2/square_36_P_0.5",
+      "pin": "873700c8db997fdd65b1a5758b1bc6a1a10b9fd5",
+      "live": "873700c8db997fdd65b1a5758b1bc6a1a10b9fd5",
+      "metadata": {
+        "model": "J1J2",
+        "lattice": "square",
+        "N": 36,
+        "boundary": "P",
+        "params": {
+          "J2": 0.5
+        }
+      }
+    },
+    {
+      "L": 20,
+      "J": "1/2",
+      "id": "J1J2/square_400_P_0.5",
+      "pin": "a68bff306c22a6424f9b7de230779b065594872d",
+      "live": "a68bff306c22a6424f9b7de230779b065594872d",
+      "metadata": {
+        "model": "J1J2",
+        "lattice": "square",
+        "N": 400,
+        "boundary": "P",
+        "params": {
+          "J2": 0.5
+        }
+      }
+    }
+  ]
+}
