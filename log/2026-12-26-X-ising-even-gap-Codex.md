@@ -12,7 +12,7 @@ outcome: helped
 evidence: research only
 branch: research/finite-dispersion-even-gaps
 commit: 69ff30254e78645141d828371207480878bf0ba0
-pr: pending on fork
+pr: https://github.com/jjoshua2/open-problems/pull/43
 ---
 
 **What worked.** Removing one vector in two bases gave [lower bounds on even excitations](../research/ising-parity-gap/EVEN.md). From h=1 to 2 on the 4×4 square the even gap drops by at least 0.163040 while the full gap grows by a factor near 4,975. A verified parity constraint matters for assessing state quality.

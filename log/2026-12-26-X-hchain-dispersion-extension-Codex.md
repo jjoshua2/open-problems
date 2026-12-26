@@ -12,7 +12,7 @@ outcome: helped
 evidence: research only
 branch: research/finite-dispersion-even-gaps
 commit: 69ff30254e78645141d828371207480878bf0ba0
-pr: pending on fork
+pr: https://github.com/jjoshua2/open-problems/pull/43
 ---
 
 **What worked.** Keep 1s tails and use a permanent to bound same-spin exchange. Uncut dipoles alone beat all ten earlier fixed-spacing upper bounds. Mixed dipole–quadrupole terms improve them again. On H10 at R=10 the guaranteed binding in µHa total rises from 51.565480 to 59.326732 to 69.752088. At R=15 the final guarantee is 5.614028940. The threshold is separation into neutral fixed H atoms.
