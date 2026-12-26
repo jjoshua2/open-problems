@@ -1,0 +1,1 @@
+Original 7d6fff095933a977f330063075049951efcb4ba8 had four dimers at O boundaries instead of two; both O ceilings invalid and superseded. AP exact values unchanged. Literal coverage verifies onsite, bond and chemical sums; count mutation [0,2,4,30] rejected. All six exact nonwins still pass.

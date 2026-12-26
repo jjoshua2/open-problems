@@ -1,0 +1,12 @@
+{
+  "status": "independent PASS corrected",
+  "author": "69c5d7bd8ef958cd1e65efd6f73a6ad1640b79fb",
+  "superseded": "7d6fff095933a977f330063075049951efcb4ba8",
+  "scope": "fixed profile chemical affine obstruction only; all6 corrected nonwins",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "ca65274e276f77e0cc3e45c75d6de1cd8ac10cc0",
+    "alternate.js": "da185e70abb63b5d8244c6a93a5c90c8357521f6",
+    "alternate_rows.json": "12c17f3b83cd58b919e33f2c847e655b745be98d",
+    "sources.json": "5f59f1654a86271ab058c7ab4f51267ed94649ac"
+  }
+}

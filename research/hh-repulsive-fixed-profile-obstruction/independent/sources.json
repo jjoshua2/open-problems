@@ -1,0 +1,832 @@
+{
+  "inventory": [
+    "HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.353553,-840687/500000,-840687/15625,-1.681374,-53.803968,32,HH-COMPLETE-SQUARE-7,ready; independently replayed exact larger patch,Dec 24: stronger six- and seven-site electronic Hubbard–Holstein patches,2171,3,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2171",
+    "HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.524404,-2151673/1000000,-2151673/31250,-2.151673,-68.853536,32,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2245,5,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2245",
+    "HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.612372,-617411/250000,-1234822/15625,-2.469644,-79.028608,32,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2246,4,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2246",
+    "HubbardHolstein/chain_32_A_e32_U0.4_w0.5_g0.5,-931321789/500000000,-931321789/15625000,-1.862643578,-59.604594496,32,HH-WEIGHTED-TRIMER-PH-TAIL,ready; strict independently verified full-phonon finite PH/kinetic lower,Nine finite Hubbard–Holstein weighted trimer lower transfers with full phonon tails,7244,6,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7244",
+    "HubbardHolstein/chain_32_A_e32_U0.4_w0.5_g0.612372,-547515049/250000000,-547515049/7812500,-2.190060196,-70.081926272,32,HH-WEIGHTED-TRIMER-PH-TAIL,ready; strict independently verified full-phonon finite PH/kinetic lower,Nine finite Hubbard–Holstein weighted trimer lower transfers with full phonon tails,7247,6,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7247",
+    "HubbardHolstein/chain_32_A_e32_U0.8_w0.5_g0.591608,-1006559849/500000000,-1006559849/15625000,-2.013119698,-64.419830336,32,HH-WEIGHTED-TRIMER-PH-TAIL,ready; strict independently verified full-phonon finite PH/kinetic lower,Nine finite Hubbard–Holstein weighted trimer lower transfers with full phonon tails,7250,6,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7250",
+    "HubbardHolstein/chain_32_A_e32_U1.6_w0.5_g0.353553,-1308869/1000000,-1308869/31250,-1.308869,-41.883808,32,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2250,4,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2250",
+    "HubbardHolstein/chain_32_A_e32_U1_w5_g2.23607,-2580223/1000000,-2580223/31250,-2.580223,-82.567136,32,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2251,4,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2251",
+    "HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228,-4229899/1000000,-4229899/31250,-4.229899,-135.356768,32,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2252,4,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2252",
+    "HubbardHolstein/chain_32_A_e32_U1_w5_g4,-621/100,-4968/25,-6.21,-198.72,32,HH-DECOUPLED-ONSITE-TRIMER-TAIL,ready; independently audited full infinite oscillator fixed total species lower,Strong-coupling Hubbard–Holstein decoupled onsite and oscillator weights (2026-12-26 UTC),7527,6,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7527",
+    "HubbardHolstein/chain_32_A_e32_U2_w5_g3.16228,-388423/100000,-388423/3125,-3.88423,-124.29536,32,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2254,4,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2254",
+    "HubbardHolstein/chain_32_A_e32_U2_w5_g3.4641,-436749/100000,-436749/3125,-4.36749,-139.75968,32,HH-DIMENSIONLESS-DECOUPLED-TRIMER-TAIL,ready; independently audited full infinite oscillator fixed species lower,Prospective dimensionless decoupled Hubbard–Holstein trimer weights (2026-12-26 UTC),7549,5,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7549",
+    "HubbardHolstein/chain_32_A_e32_U4_w5_g3.87298,-3701/800,-3701/25,-4.62625,-148.04,32,HH-DIMENSIONLESS-DECOUPLED-TRIMER-TAIL,ready; independently audited full infinite oscillator fixed species lower,Prospective dimensionless decoupled Hubbard–Holstein trimer weights (2026-12-26 UTC),7546,5,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7546",
+    "HubbardHolstein/chain_32_A_e32_U5_w5_g2.23607,-1729899/1000000,-1729899/31250,-1.729899,-55.356768,32,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2257,4,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2257",
+    "HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.353553,-822913/500000,-822913/15625,-1.645826,-52.666432,32,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2258,4,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2258",
+    "HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.524404,-105591/50000,-211182/3125,-2.11182,-67.57824,32,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2259,4,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2259",
+    "HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.612372,-2429791/1000000,-2429791/31250,-2.429791,-77.753312,32,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2260,3,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2260",
+    "HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.5,-920099811/500000000,-920099811/15625000,-1.840199622,-58.886387904,32,HH-WEIGHTED-TRIMER-PH-TAIL,ready; strict independently verified full-phonon finite PH/kinetic lower,Nine finite Hubbard–Holstein weighted trimer lower transfers with full phonon tails,7245,5,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7245",
+    "HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.612372,-1084166307/500000000,-1084166307/15625000,-2.168332614,-69.386643648,32,HH-WEIGHTED-TRIMER-PH-TAIL,ready; strict independently verified full-phonon finite PH/kinetic lower,Nine finite Hubbard–Holstein weighted trimer lower transfers with full phonon tails,7248,5,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7248",
+    "HubbardHolstein/chain_32_O_e32_U0.8_w0.5_g0.591608,-995519767/500000000,-995519767/15625000,-1.991039534,-63.713265088,32,HH-WEIGHTED-TRIMER-PH-TAIL,ready; strict independently verified full-phonon finite PH/kinetic lower,Nine finite Hubbard–Holstein weighted trimer lower transfers with full phonon tails,7251,6,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7251",
+    "HubbardHolstein/chain_32_O_e32_U1.6_w0.5_g0.353553,-158627/125000,-634508/15625,-1.269016,-40.608512,32,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2264,4,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2264",
+    "HubbardHolstein/chain_32_O_e32_U1_w5_g2.23607,-254037/100000,-254037/3125,-2.54037,-81.29184,32,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2265,4,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2265",
+    "HubbardHolstein/chain_32_O_e32_U1_w5_g3.16228,-2095023/500000,-2095023/15625,-4.190046,-134.081472,32,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2266,4,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2266",
+    "HubbardHolstein/chain_32_O_e32_U1_w5_g4,-397/64,-397/2,-6.203125,-198.5,32,HH-DECOUPLED-ONSITE-TRIMER-TAIL,ready; independently audited full infinite oscillator fixed total species lower,Strong-coupling Hubbard–Holstein decoupled onsite and oscillator weights (2026-12-26 UTC),7528,5,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7528",
+    "HubbardHolstein/chain_32_O_e32_U2_w5_g3.16228,-1922189/500000,-1922189/15625,-3.844378,-123.020096,32,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2268,3,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2268",
+    "HubbardHolstein/chain_32_O_e32_U2_w5_g3.4641,-1741121/400000,-1741121/12500,-4.3528025,-139.28968,32,HH-DIMENSIONLESS-DECOUPLED-TRIMER-TAIL,ready; independently audited full infinite oscillator fixed species lower,Prospective dimensionless decoupled Hubbard–Holstein trimer weights (2026-12-26 UTC),7550,5,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7550",
+    "HubbardHolstein/chain_32_O_e32_U4_w5_g3.87298,-7377/1600,-7377/50,-4.610625,-147.54,32,HH-DIMENSIONLESS-DECOUPLED-TRIMER-TAIL,ready; independently audited full infinite oscillator fixed species lower,Prospective dimensionless decoupled Hubbard–Holstein trimer weights (2026-12-26 UTC),7547,4,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7547",
+    "HubbardHolstein/chain_32_O_e32_U5_w5_g2.23607,-845023/500000,-845023/15625,-1.690046,-54.081472,32,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2271,4,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2271",
+    "HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.353553,-51511/31250,-12980772/15625,-1.648352,-830.769408,504,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2272,5,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2272",
+    "HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.524404,-2114347/1000000,-133203861/125000,-2.114347,-1065.630888,504,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2273,5,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2273",
+    "HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.612372,-1216159/500000,-76618017/62500,-2.432318,-1225.888272,504,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2274,4,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2274",
+    "HubbardHolstein/chain_504_A_e504_U0.4_w0.5_g0.5,-372324779/200000000,-23456461077/25000000,-1.861623895,-938.25844308,504,HH-WEIGHTED-TRIMER-PH-TAIL,ready; strict independently verified full-phonon finite PH/kinetic lower,Nine finite Hubbard–Holstein weighted trimer lower transfers with full phonon tails,7246,6,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7246",
+    "HubbardHolstein/chain_504_A_e504_U0.4_w0.5_g0.612372,-2189652323/1000000000,-137948096349/125000000,-2.189652323,-1103.584770792,504,HH-WEIGHTED-TRIMER-PH-TAIL,ready; strict independently verified full-phonon finite PH/kinetic lower,Nine finite Hubbard–Holstein weighted trimer lower transfers with full phonon tails,7249,5,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7249",
+    "HubbardHolstein/chain_504_A_e504_U0.8_w0.5_g0.591608,-125768997/62500000,-7923446811/7812500,-2.012303952,-1014.201191808,504,HH-WEIGHTED-TRIMER-PH-TAIL,ready; strict independently verified full-phonon finite PH/kinetic lower,Nine finite Hubbard–Holstein weighted trimer lower transfers with full phonon tails,7252,7,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7252",
+    "HubbardHolstein/chain_504_A_e504_U1.6_w0.5_g0.353553,-635771/500000,-40053573/62500,-1.271542,-640.857168,504,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2278,4,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2278",
+    "HubbardHolstein/chain_504_A_e504_U1_w5_g2.23607,-2542897/1000000,-160202511/125000,-2.542897,-1281.620088,504,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2279,4,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2279",
+    "HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228,-4192573/1000000,-264132099/125000,-4.192573,-2113.056792,504,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2280,4,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2280",
+    "HubbardHolstein/chain_504_A_e504_U1_w5_g4,-621/100,-78246/25,-6.21,-3129.84,504,HH-DECOUPLED-ONSITE-TRIMER-TAIL,ready; independently audited full infinite oscillator fixed total species lower,Strong-coupling Hubbard–Holstein decoupled onsite and oscillator weights (2026-12-26 UTC),7529,6,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7529",
+    "HubbardHolstein/chain_504_A_e504_U2_w5_g3.16228,-480863/125000,-30294369/15625,-3.846904,-1938.839616,504,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2282,4,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2282",
+    "HubbardHolstein/chain_504_A_e504_U2_w5_g3.4641,-436749/100000,-27515187/12500,-4.36749,-2201.21496,504,HH-DIMENSIONLESS-DECOUPLED-TRIMER-TAIL,ready; independently audited full infinite oscillator fixed species lower,Prospective dimensionless decoupled Hubbard–Holstein trimer weights (2026-12-26 UTC),7551,5,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7551",
+    "HubbardHolstein/chain_504_A_e504_U4_w5_g3.87298,-3701/800,-233163/100,-4.62625,-2331.63,504,HH-DIMENSIONLESS-DECOUPLED-TRIMER-TAIL,ready; independently audited full infinite oscillator fixed species lower,Prospective dimensionless decoupled Hubbard–Holstein trimer weights (2026-12-26 UTC),7548,5,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7548",
+    "HubbardHolstein/chain_504_A_e504_U5_w5_g2.23607,-1692573/1000000,-106632099/125000,-1.692573,-853.056792,504,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2285,4,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2285",
+    "HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5,-1420141/1000000,-1420141/125000,-1.420141,-11.361128,8,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2286,4,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2286"
+  ],
+  "allRaw": [
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.353553",
+      "path": "data/HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.353553.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "f4969297cf9fc5524e0f0d0e4294e9bb8e71930e",
+      "live": "f4969297cf9fc5524e0f0d0e4294e9bb8e71930e",
+      "params": {
+        "t": 1,
+        "U": 0.025,
+        "w": 0.5,
+        "g": 0.353553390593,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.524404",
+      "path": "data/HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.524404.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "fb52057d9c726f77cb8f636bed3944ec15fa46fe",
+      "live": "fb52057d9c726f77cb8f636bed3944ec15fa46fe",
+      "params": {
+        "t": 1,
+        "U": 0.025,
+        "w": 0.5,
+        "g": 0.524404424085,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.612372",
+      "path": "data/HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.612372.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "ef46359114f39bcfb765fb5c373f0b304b39d13e",
+      "live": "ef46359114f39bcfb765fb5c373f0b304b39d13e",
+      "params": {
+        "t": 1,
+        "U": 0.025,
+        "w": 0.5,
+        "g": 0.612372435696,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U0.4_w0.5_g0.5",
+      "path": "data/HubbardHolstein/chain_32_A_e32_U0.4_w0.5_g0.5.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "99a03088299cd069a039aa4ea0e9c158e080c0da",
+      "live": "99a03088299cd069a039aa4ea0e9c158e080c0da",
+      "params": {
+        "t": 1,
+        "U": 0.4,
+        "w": 0.5,
+        "g": 0.5,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U0.4_w0.5_g0.612372",
+      "path": "data/HubbardHolstein/chain_32_A_e32_U0.4_w0.5_g0.612372.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "156389c3a85608394e2f26190e849378a6c3257b",
+      "live": "156389c3a85608394e2f26190e849378a6c3257b",
+      "params": {
+        "t": 1,
+        "U": 0.4,
+        "w": 0.5,
+        "g": 0.612372435696,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U0.8_w0.5_g0.591608",
+      "path": "data/HubbardHolstein/chain_32_A_e32_U0.8_w0.5_g0.591608.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "5d28b4781743070105955305bdb3a4439532ff1f",
+      "live": "5d28b4781743070105955305bdb3a4439532ff1f",
+      "params": {
+        "t": 1,
+        "U": 0.8,
+        "w": 0.5,
+        "g": 0.59160797831,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U1.6_w0.5_g0.353553",
+      "path": "data/HubbardHolstein/chain_32_A_e32_U1.6_w0.5_g0.353553.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "ac152eb99e6fae90f2170afe3f84384c192933c3",
+      "live": "ac152eb99e6fae90f2170afe3f84384c192933c3",
+      "params": {
+        "t": 1,
+        "U": 1.6,
+        "w": 0.5,
+        "g": 0.353553390593,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U1_w5_g2.23607",
+      "path": "data/HubbardHolstein/chain_32_A_e32_U1_w5_g2.23607.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "2a98ab783c25247f89ab94b5d852f1c0e6121e5c",
+      "live": "2a98ab783c25247f89ab94b5d852f1c0e6121e5c",
+      "params": {
+        "t": 1,
+        "U": 1,
+        "w": 5,
+        "g": 2.2360679775,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228",
+      "path": "data/HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "16a488ec93aab7b0c869267e8db75bddf68f91af",
+      "live": "16a488ec93aab7b0c869267e8db75bddf68f91af",
+      "params": {
+        "t": 1,
+        "U": 1,
+        "w": 5,
+        "g": 3.16227766017,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U1_w5_g4",
+      "path": "data/HubbardHolstein/chain_32_A_e32_U1_w5_g4.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "91b819803576196d7d45f3b24f6a6cb5238ca4ec",
+      "live": "91b819803576196d7d45f3b24f6a6cb5238ca4ec",
+      "params": {
+        "t": 1,
+        "U": 1,
+        "w": 5,
+        "g": 4,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U2_w5_g3.16228",
+      "path": "data/HubbardHolstein/chain_32_A_e32_U2_w5_g3.16228.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "1e6c885748733d1bcb5b62e6e8437f7ce08b1de3",
+      "live": "1e6c885748733d1bcb5b62e6e8437f7ce08b1de3",
+      "params": {
+        "t": 1,
+        "U": 2,
+        "w": 5,
+        "g": 3.16227766017,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U2_w5_g3.4641",
+      "path": "data/HubbardHolstein/chain_32_A_e32_U2_w5_g3.4641.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "ca350d4cb3d8b4fadf137ec03389f45cee8c4741",
+      "live": "ca350d4cb3d8b4fadf137ec03389f45cee8c4741",
+      "params": {
+        "t": 1,
+        "U": 2,
+        "w": 5,
+        "g": 3.46410161514,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U4_w5_g3.87298",
+      "path": "data/HubbardHolstein/chain_32_A_e32_U4_w5_g3.87298.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "0ebd64cc7f750547630ce5cd43555aef7b0a8d19",
+      "live": "0ebd64cc7f750547630ce5cd43555aef7b0a8d19",
+      "params": {
+        "t": 1,
+        "U": 4,
+        "w": 5,
+        "g": 3.87298334621,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U5_w5_g2.23607",
+      "path": "data/HubbardHolstein/chain_32_A_e32_U5_w5_g2.23607.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "9e614cc03a4e62b14ea238f40e56a2f3ee1cdf47",
+      "live": "9e614cc03a4e62b14ea238f40e56a2f3ee1cdf47",
+      "params": {
+        "t": 1,
+        "U": 5,
+        "w": 5,
+        "g": 2.2360679775,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.353553",
+      "path": "data/HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.353553.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "c32e2651876d950a2e362249c714b62b59b9ba28",
+      "live": "c32e2651876d950a2e362249c714b62b59b9ba28",
+      "params": {
+        "t": 1,
+        "U": 0.025,
+        "w": 0.5,
+        "g": 0.353553390593,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "O"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.524404",
+      "path": "data/HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.524404.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "1d2d8ab1dbbbe3e765842c199cd49db7d2b1a378",
+      "live": "1d2d8ab1dbbbe3e765842c199cd49db7d2b1a378",
+      "params": {
+        "t": 1,
+        "U": 0.025,
+        "w": 0.5,
+        "g": 0.524404424085,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "O"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.612372",
+      "path": "data/HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.612372.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "91891cf991dfd3de9f9eada1391f7bf9cdba8b11",
+      "live": "91891cf991dfd3de9f9eada1391f7bf9cdba8b11",
+      "params": {
+        "t": 1,
+        "U": 0.025,
+        "w": 0.5,
+        "g": 0.612372435696,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "O"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.5",
+      "path": "data/HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.5.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "dd85e7c072fe84c6f8c11930b4a050e5ece55baa",
+      "live": "dd85e7c072fe84c6f8c11930b4a050e5ece55baa",
+      "params": {
+        "t": 1,
+        "U": 0.4,
+        "w": 0.5,
+        "g": 0.5,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "O"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.612372",
+      "path": "data/HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.612372.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "d24ffde895703a9aadc03b9697bcc0a6832b65c5",
+      "live": "d24ffde895703a9aadc03b9697bcc0a6832b65c5",
+      "params": {
+        "t": 1,
+        "U": 0.4,
+        "w": 0.5,
+        "g": 0.612372435696,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "O"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U0.8_w0.5_g0.591608",
+      "path": "data/HubbardHolstein/chain_32_O_e32_U0.8_w0.5_g0.591608.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "114108441603b3010e73e7f725b8e27354d3ff1f",
+      "live": "114108441603b3010e73e7f725b8e27354d3ff1f",
+      "params": {
+        "t": 1,
+        "U": 0.8,
+        "w": 0.5,
+        "g": 0.59160797831,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "O"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U1.6_w0.5_g0.353553",
+      "path": "data/HubbardHolstein/chain_32_O_e32_U1.6_w0.5_g0.353553.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "440dc0ff07f3b93ae4010fe4d8382c31992110c7",
+      "live": "440dc0ff07f3b93ae4010fe4d8382c31992110c7",
+      "params": {
+        "t": 1,
+        "U": 1.6,
+        "w": 0.5,
+        "g": 0.353553390593,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "O"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U1_w5_g2.23607",
+      "path": "data/HubbardHolstein/chain_32_O_e32_U1_w5_g2.23607.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "8daa51f2751394c4fea7eb073f6a3331d7561ecc",
+      "live": "8daa51f2751394c4fea7eb073f6a3331d7561ecc",
+      "params": {
+        "t": 1,
+        "U": 1,
+        "w": 5,
+        "g": 2.2360679775,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "O"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U1_w5_g3.16228",
+      "path": "data/HubbardHolstein/chain_32_O_e32_U1_w5_g3.16228.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "c57e252f4d23aaf5f1b2c008565b864437d6c69e",
+      "live": "c57e252f4d23aaf5f1b2c008565b864437d6c69e",
+      "params": {
+        "t": 1,
+        "U": 1,
+        "w": 5,
+        "g": 3.16227766017,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "O"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U1_w5_g4",
+      "path": "data/HubbardHolstein/chain_32_O_e32_U1_w5_g4.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "712430641e6a15c56936cb05b802fc0ff97984e5",
+      "live": "712430641e6a15c56936cb05b802fc0ff97984e5",
+      "params": {
+        "t": 1,
+        "U": 1,
+        "w": 5,
+        "g": 4,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "O"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U2_w5_g3.16228",
+      "path": "data/HubbardHolstein/chain_32_O_e32_U2_w5_g3.16228.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "cd7a06edc9139ab8453365f72dc9b233142d04d1",
+      "live": "cd7a06edc9139ab8453365f72dc9b233142d04d1",
+      "params": {
+        "t": 1,
+        "U": 2,
+        "w": 5,
+        "g": 3.16227766017,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "O"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U2_w5_g3.4641",
+      "path": "data/HubbardHolstein/chain_32_O_e32_U2_w5_g3.4641.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "ee581c10b7159fc1c2e396d38f5f7a6998fd2fc2",
+      "live": "ee581c10b7159fc1c2e396d38f5f7a6998fd2fc2",
+      "params": {
+        "t": 1,
+        "U": 2,
+        "w": 5,
+        "g": 3.46410161514,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "O"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U4_w5_g3.87298",
+      "path": "data/HubbardHolstein/chain_32_O_e32_U4_w5_g3.87298.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "7828d41ce178a0cc53a5eaa70aebbbe576f919d8",
+      "live": "7828d41ce178a0cc53a5eaa70aebbbe576f919d8",
+      "params": {
+        "t": 1,
+        "U": 4,
+        "w": 5,
+        "g": 3.87298334621,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "O"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U5_w5_g2.23607",
+      "path": "data/HubbardHolstein/chain_32_O_e32_U5_w5_g2.23607.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "950922c3717362454f74cdb5b7679bdde5800912",
+      "live": "950922c3717362454f74cdb5b7679bdde5800912",
+      "params": {
+        "t": 1,
+        "U": 5,
+        "w": 5,
+        "g": 2.2360679775,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "n_sites": 32,
+      "boundary": "O"
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.353553",
+      "path": "data/HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.353553.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "76981b491e187344d87b7f92e7bfd41369852693",
+      "live": "76981b491e187344d87b7f92e7bfd41369852693",
+      "params": {
+        "t": 1,
+        "U": 0.025,
+        "w": 0.5,
+        "g": 0.353553390593,
+        "spinless": false,
+        "N_up": 252,
+        "N_dn": 252
+      },
+      "n_sites": 504,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.524404",
+      "path": "data/HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.524404.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "2b7bfefb0f1a2a1368e6c04ae9767014287288ca",
+      "live": "2b7bfefb0f1a2a1368e6c04ae9767014287288ca",
+      "params": {
+        "t": 1,
+        "U": 0.025,
+        "w": 0.5,
+        "g": 0.524404424085,
+        "spinless": false,
+        "N_up": 252,
+        "N_dn": 252
+      },
+      "n_sites": 504,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.612372",
+      "path": "data/HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.612372.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "a63d65c97d873e6c3b52ac4e93d9a3b11d6ab0f5",
+      "live": "a63d65c97d873e6c3b52ac4e93d9a3b11d6ab0f5",
+      "params": {
+        "t": 1,
+        "U": 0.025,
+        "w": 0.5,
+        "g": 0.612372435696,
+        "spinless": false,
+        "N_up": 252,
+        "N_dn": 252
+      },
+      "n_sites": 504,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U0.4_w0.5_g0.5",
+      "path": "data/HubbardHolstein/chain_504_A_e504_U0.4_w0.5_g0.5.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "d804a106700c32ccf95252f1c5fb7295d815f1cb",
+      "live": "d804a106700c32ccf95252f1c5fb7295d815f1cb",
+      "params": {
+        "t": 1,
+        "U": 0.4,
+        "w": 0.5,
+        "g": 0.5,
+        "spinless": false,
+        "N_up": 252,
+        "N_dn": 252
+      },
+      "n_sites": 504,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U0.4_w0.5_g0.612372",
+      "path": "data/HubbardHolstein/chain_504_A_e504_U0.4_w0.5_g0.612372.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "bc3aa6596078e199363335cd1b91d4898a08b49a",
+      "live": "bc3aa6596078e199363335cd1b91d4898a08b49a",
+      "params": {
+        "t": 1,
+        "U": 0.4,
+        "w": 0.5,
+        "g": 0.612372435696,
+        "spinless": false,
+        "N_up": 252,
+        "N_dn": 252
+      },
+      "n_sites": 504,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U0.8_w0.5_g0.591608",
+      "path": "data/HubbardHolstein/chain_504_A_e504_U0.8_w0.5_g0.591608.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "a4a36869e2ccb931a9dbe8ed9c965cbcbda57404",
+      "live": "a4a36869e2ccb931a9dbe8ed9c965cbcbda57404",
+      "params": {
+        "t": 1,
+        "U": 0.8,
+        "w": 0.5,
+        "g": 0.59160797831,
+        "spinless": false,
+        "N_up": 252,
+        "N_dn": 252
+      },
+      "n_sites": 504,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U1.6_w0.5_g0.353553",
+      "path": "data/HubbardHolstein/chain_504_A_e504_U1.6_w0.5_g0.353553.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "86a430f4e6cf1b3566626fd0529834b45c53168e",
+      "live": "86a430f4e6cf1b3566626fd0529834b45c53168e",
+      "params": {
+        "t": 1,
+        "U": 1.6,
+        "w": 0.5,
+        "g": 0.353553390593,
+        "spinless": false,
+        "N_up": 252,
+        "N_dn": 252
+      },
+      "n_sites": 504,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U1_w5_g2.23607",
+      "path": "data/HubbardHolstein/chain_504_A_e504_U1_w5_g2.23607.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "e9d59f3fe2037a4283238c1c5accecac60751384",
+      "live": "e9d59f3fe2037a4283238c1c5accecac60751384",
+      "params": {
+        "t": 1,
+        "U": 1,
+        "w": 5,
+        "g": 2.2360679775,
+        "spinless": false,
+        "N_up": 252,
+        "N_dn": 252
+      },
+      "n_sites": 504,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228",
+      "path": "data/HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "48a42629f72210bb46d52f2cb0983735905c2835",
+      "live": "48a42629f72210bb46d52f2cb0983735905c2835",
+      "params": {
+        "t": 1,
+        "U": 1,
+        "w": 5,
+        "g": 3.16227766017,
+        "spinless": false,
+        "N_up": 252,
+        "N_dn": 252
+      },
+      "n_sites": 504,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U1_w5_g4",
+      "path": "data/HubbardHolstein/chain_504_A_e504_U1_w5_g4.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "5cf4cd1aa15d7e38030db8dc5e414417ed8ba16b",
+      "live": "5cf4cd1aa15d7e38030db8dc5e414417ed8ba16b",
+      "params": {
+        "t": 1,
+        "U": 1,
+        "w": 5,
+        "g": 4,
+        "spinless": false,
+        "N_up": 252,
+        "N_dn": 252
+      },
+      "n_sites": 504,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U2_w5_g3.16228",
+      "path": "data/HubbardHolstein/chain_504_A_e504_U2_w5_g3.16228.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "99025aade714d60dd6aa4d2e6082cfa1c4f8ca10",
+      "live": "99025aade714d60dd6aa4d2e6082cfa1c4f8ca10",
+      "params": {
+        "t": 1,
+        "U": 2,
+        "w": 5,
+        "g": 3.16227766017,
+        "spinless": false,
+        "N_up": 252,
+        "N_dn": 252
+      },
+      "n_sites": 504,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U2_w5_g3.4641",
+      "path": "data/HubbardHolstein/chain_504_A_e504_U2_w5_g3.4641.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "ae9acd4786af9ef7b14f5c1366cf9481e2e21246",
+      "live": "ae9acd4786af9ef7b14f5c1366cf9481e2e21246",
+      "params": {
+        "t": 1,
+        "U": 2,
+        "w": 5,
+        "g": 3.46410161514,
+        "spinless": false,
+        "N_up": 252,
+        "N_dn": 252
+      },
+      "n_sites": 504,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U4_w5_g3.87298",
+      "path": "data/HubbardHolstein/chain_504_A_e504_U4_w5_g3.87298.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "fe68da9fff5131d5f3346300265f9d46c008e9c8",
+      "live": "fe68da9fff5131d5f3346300265f9d46c008e9c8",
+      "params": {
+        "t": 1,
+        "U": 4,
+        "w": 5,
+        "g": 3.87298334621,
+        "spinless": false,
+        "N_up": 252,
+        "N_dn": 252
+      },
+      "n_sites": 504,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U5_w5_g2.23607",
+      "path": "data/HubbardHolstein/chain_504_A_e504_U5_w5_g2.23607.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "97d4a995dae683688d6e0938dabe7c7c984170bd",
+      "live": "97d4a995dae683688d6e0938dabe7c7c984170bd",
+      "params": {
+        "t": 1,
+        "U": 5,
+        "w": 5,
+        "g": 2.2360679775,
+        "spinless": false,
+        "N_up": 252,
+        "N_dn": 252
+      },
+      "n_sites": 504,
+      "boundary": "A"
+    },
+    {
+      "id": "HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5",
+      "path": "data/HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "e42abdcb54ce5d181de605346083d15165b73c1d",
+      "live": "e42abdcb54ce5d181de605346083d15165b73c1d",
+      "params": {
+        "t": 1,
+        "U": 8,
+        "w": 0.25,
+        "g": 0.5,
+        "spinless": false,
+        "N_up": 4,
+        "N_dn": 4
+      },
+      "n_sites": 8,
+      "boundary": "O"
+    }
+  ],
+  "current": {
+    "sha": "72d131194853b04271198ed49f5c2aa1d1f9c32f",
+    "current": [
+      "HubbardHolstein/chain_32_A_e32_U5_w5_g2.23607,-1729899/1000000,-1729899/31250,-1.729899,-55.356768,32,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2257,4,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2257",
+      "HubbardHolstein/chain_32_O_e32_U5_w5_g2.23607,-845023/500000,-845023/15625,-1.690046,-54.081472,32,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2271,4,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2271",
+      "HubbardHolstein/chain_504_A_e504_U5_w5_g2.23607,-1692573/1000000,-106632099/125000,-1.692573,-853.056792,504,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2285,4,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L2285"
+    ]
+  },
+  "selection": "{\n  \"selection\": \"No nonhalf HH chain in active inventory of43 (all e=L). Qualitatively repulsive U5,w5,g=2.2360679775, upward g0=2237/1000; AP/O 32 and AP504. Fixed W=.4,.2,.4; compare tied δ=A W vs frozen endpoint-light δ/A=.05,.9,.05 extended with signed A; no onsite weight scan. Fixed representative sectors, analytic empty/full and fully polarized, M6,R2. Assess strongest current lower. If both lose, preserve numerical proposal nonwin only or rigorous exact local trial ceiling. Other alternative U1 g3.16228 not selected.\"\n}"
+}

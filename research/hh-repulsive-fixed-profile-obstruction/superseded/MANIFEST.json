@@ -1,0 +1,16 @@
+{
+  "status": "author exact pending peer",
+  "selection": "76f53992add2cfc2e4684ddb63004479186e20a7",
+  "files": {
+    "README.md": "2ec8e6711078cb1db1d67404c0b6deaa850da893",
+    "exact.js": "c6a71acd7360e21d9cdc04338a7fe90053cb09db",
+    "assemble.js": "6c22f23b5d95d84c68305ed1a379c95344f5cb54",
+    "source.json": "79734c71c6592a549121fb7676d8e65110591d70",
+    "trials.json": "23ddb1c964912f5c0d423bf3bceb0c710b975a30",
+    "rows.json": "3bd6f7f0cc3d17cd40a5a81a37ee42a11ba1568a",
+    "screen.json": "6ad8eb60f758fd0b115ea00327cdd88ca72893bc",
+    "numeric-proposal.js": "ac64db674038f67f69d506a48b88234cfb106d96"
+  },
+  "strictNonwins": 6,
+  "scope": "fixed tied and signed extrapolated W profiles, actual U5 repulsive, arbitrary aggregate-constant chemical shifts at half filling, not whole family or energy"
+}

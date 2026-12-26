@@ -1,0 +1,20 @@
+{
+  "status": "corrected author pending independent peer",
+  "selection": "76f53992add2cfc2e4684ddb63004479186e20a7",
+  "files": {
+    "README.md": "b4f9c0f262923cddf1f155c9bdfe0e1c3ed2a2d0",
+    "exact.js": "c6a71acd7360e21d9cdc04338a7fe90053cb09db",
+    "assemble.js": "19a6a87fd57a160bfaec027bb86d7d25a300c14c",
+    "source.json": "79734c71c6592a549121fb7676d8e65110591d70",
+    "trials.json": "23ddb1c964912f5c0d423bf3bceb0c710b975a30",
+    "rows.json": "8b422013be218567260b5d2e93e5951495482057",
+    "screen.json": "6ad8eb60f758fd0b115ea00327cdd88ca72893bc",
+    "numeric-proposal.js": "ac64db674038f67f69d506a48b88234cfb106d96",
+    "coverage-controls.json": "7a8e7ecf1e2591113a3ec937735db12c6ada71f7",
+    "erratum.md": "6688e687417c87f3d6ecdf70cfa78f07bae4d188"
+  },
+  "strictNonwins": 6,
+  "scope": "fixed tied and signed extrapolated W profiles, actual U5 repulsive, arbitrary aggregate-constant chemical shifts at half filling, not whole family or energy",
+  "supersedes": "7d6fff095933a977f330063075049951efcb4ba8",
+  "erratum": "correct O dimer count and exact literal coverage regression"
+}
