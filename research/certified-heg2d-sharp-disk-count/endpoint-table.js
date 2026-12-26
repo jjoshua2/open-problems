@@ -1,0 +1,5 @@
+function oldEndpointTable(config,shapes,old){
+let cuts=[...shapes.flatMap(x=>x.grid.map(y=>P(y.b))),...["1/100000","1/10000","1/1000","1/100","1/20","1/10","1/5","1/4","2/5","1/2","3/5","3/4","1"].map(P),...config.radii.map(x=>M(q(2),P(x))).filter(x=>cmp(x,P("1.905"))<=0n)];
+let a=sqrtI(D(M(q(2),pi[0]),sqrtI(q(3))[1]))[0],dilute=[
+["1/2","0.000005407475"],["3/4","0.000074473256"],["9/10","0.000898491641"],["19/20","0.003332138992"],["97/100","0.010205312947"],["122/125","0.016382912490"],["49/50","0.023979113066"]].map(([alpha,cap])=>({b:str(low(M(P(alpha),a),10n**9n)),cap}));cuts.push(...dilute.map(x=>P(x.b)));cuts=cuts.sort((a,b)=>cmp(a,b)<0n?-1:cmp(a,b)>0n?1:0).filter((x,i,a)=>!i||cmp(x,a[i-1])!==0n);let direct=shapes.map(({shape})=>({shape:shape.name,C:shape.C,cuts:cuts.map(b=>{let G=low(Glo(Hpoly(shape.u),b),10n**23n);if(G[0]<=0n)throw Error("G");return {b:str(b),G:str(G)}})}));return{direct,dilute,allCuts:cuts.map(str)}
+}

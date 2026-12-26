@@ -1,0 +1,4 @@
+function displayPlanar(rows){
+function up(x){if(x===null)return null;let v=P(x),s=10n**12n,n=v[0]*s/v[1];if(v[0]>0n&&v[0]*s%v[1])n++;return str(q(n,s))}
+function down(x){if(x===null)return null;return str(low(P(x),10n**12n))}
+return rows.map(x=>({id:x.id,rs:x.rs,pol:x.pol,R:x.R,mu:x.mu,diskStrict:x.diskStrict,diskBeatsChord:x.diskBeatsChord,oldFactorialUpper12:up(x.old.F),chordFactorialUpper12:up(x.chordStats.F),factorialUpper12:up(x.best.F),varianceUpper12:up(x.best.variance),varianceReference:x.best.binomialReference,poisson:x.best.poisson,oldPoisson:x.old.poisson,chordPoisson:x.chordStats.poisson,binomial:x.best.binomial,nonemptyLower12:down(x.best.nonemptyLower),conditionalMultiUpper12:up(x.best.conditionalMultiCap),conditionalWin:x.conditionalWin,nonemptyWin:x.nonemptyWin,tailWins:x.tailWins,tailsUpper12:x.best.tails.map(t=>({k:t.k,cap:up(t.cap)}))}))}
