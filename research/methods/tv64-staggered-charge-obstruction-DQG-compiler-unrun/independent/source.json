@@ -1,0 +1,11 @@
+{
+  "official": {
+    "8f93cdc52874c5da118c520485f6ce9b5d2eda16": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7",
+    "main": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7"
+  },
+  "liveHead": "b192a8669f15272a5f63cf657e05cb8920e1b25e",
+  "L": "-91807/300000 per site",
+  "U": "-145573223/500000000 per site = -0.291146446 (author README displayed -0.291146445; exact current active controls)",
+  "source": "96ebcf6aa42269669d117b3aa386c95191f48d4c",
+  "author": "85fc956768ddcd451e754192cecab16a79af048d"
+}

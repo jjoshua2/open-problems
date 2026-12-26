@@ -1,0 +1,21 @@
+{
+  "status": "independent PASS all scalar-charge obstruction and DQG affine coefficient exact; numerical solve unrun",
+  "author": "85fc956768ddcd451e754192cecab16a79af048d",
+  "refs": {
+    "checker": "9e1a3c9ff9a4366f1373ae2466ee73952b5a34da",
+    "rows": "815dad7192129bb6596f6ef866046f4b70e0f98d",
+    "source": "9e741b03e256485acdede5e1a571cbbbbac3b2bd",
+    "audit": "8c5bbd1aa8ee9f9438c8adbc248bbb0f76012873"
+  },
+  "scope": "no physical energy or SDP result",
+  "counts": {
+    "D": 32784,
+    "Q": 32784,
+    "G": 133120,
+    "fourier": 32784,
+    "energyNonzero": 30144,
+    "contractions": 64,
+    "slater": 6,
+    "localColumns": 3025280
+  }
+}
