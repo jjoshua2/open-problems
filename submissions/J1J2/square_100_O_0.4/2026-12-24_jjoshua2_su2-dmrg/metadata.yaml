@@ -5,7 +5,7 @@ ai_involvement: "ai"
 ai_model: "Claude"
 harness: "Claude Code"
 instance: "J1J2/square_100_O_0.4"
-energy_per_site: -0.5094504639
+energy_per_site: -0.5095049954
 sigma_per_site: null
 sigma_method: "deterministic"
 samples: null
@@ -15,14 +15,14 @@ state:
   build: null
   kernel: null
   adapter: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/9e2ba94f9ac077df25a6d3d7206f5a57c2cb9bc4/research/j1j2-su2-dmrg"
-  checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-j1j2-su2-dmrg/J1J2-square_100_O_0.4-D800.h5"
-  checkpoint_sha256: "4af6928bb8a4214508988e889d3207cab987eee4aa714d79c94c4401ac49e34f"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/87a6027faf4d1379e6ff2145c688c955166e50d0/cylinder-dmrg"
+  checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-cylinder-dmrg/J1J2-square_100_O_0.4-sized.h5"
+  checkpoint_sha256: "494f7341142b1f865b68edbcc371d568b64bbb496c702d237701cbe6215b6db2"
   licence: "Apache-2.0"
 compute:
   hardware: "4-core Intel Xeon 2.1 GHz virtual machine, 16 GB memory, no GPU"
   gpu_hours: 0
-  cpu_core_hours: 0.6
-  notes: "DMRG only. Our own mps-score took another 70 minutes on 4 threads."
+  cpu_core_hours: 4
+  notes: "DMRG only. Our own mps-score took another 1.5 hours on 4 threads."
 paper: null
 date: "2026-12-24"
