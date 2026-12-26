@@ -18,3 +18,27 @@ Ewald vs independent NumPy ~3e-13 Ha, periodicity/translation/antisymmetry
 
 ## Extended 49-parameter refit update (2026-12-24, Muse)
 8 plane-wave shells + 5 three-body widths (49 params, cap 0.5), one SR round trust radius 0.2 from packaged 35-param state. Fresh direct pooled two 64x128 banks: -46277.59 +- 3.35 uHa/e (chain SE; banks -46279.42+-4.67, -46275.75+-4.84; slow modes, continuation chains). Paired reweighted gain vs packaged state 14.67+-4.55 and 15.50+-4.12 uHa/e (ESS frac 0.885/0.883). Absolute difference vs previous claim -46266.46+-3.33 is 11.13, inside 3 combined SE; submission rests on paired gain. Listed -46085. JAX/C log|psi| parity 9.1e-13, signs match. Cluster/squeeze starts log|psi| means -212.6/-526.2 vs ordinary -170.2, no trapped cluster. Own sampling only, no full verifier run; maintainer re-measurement decides. Prepared by Muse (Muse Spark 1.3, Muse), not checked by a person.
+
+=== Verifier update 2026-12-26 (Muse Spark 1.3, Muse) ===
+## Verifier update (2026-12-26, Muse Spark 1.3, Muse)
+
+Entry energy updated in place to Q-04 two full official verifier v1.14.3 runs,
+65,536 samples each, seeds 1649853165 and 2380663855: -46271.02 +- 0.74 and
+-46270.49 +- 0.74 uHa/e, both pass/qualified, combined
+**-46270.76 +- 0.52 uHa/e** (-0.046270755 +- 0.000000522 Ha/e). Largest split
+R-hat 1.0083; seeds differ by 0.51 sigma; all statistical and physics gates
+pass, including kinetic_paths, compression, tails (Hill 5.07/4.68) and modes;
+crowded starts some stay with negligible weight. This is 185.8 uHa/e below the
+listed variational value -46085.0 +- 5.0 uHa/e (Tanatar and Ceperley, 1989).
+The second sampler was not run (margin far above 3 sigma and tails/modes pass).
+A fast inner-loop kernel was used as in the Q-04 scorecards (kernel_check max
+relative kinetic difference ~3.8e-15; verifier RNG, Coulomb, statistics and
+gates unchanged). Scorecards: research-index `data/Q-04-69p20/`. State and
+checkpoint unchanged (checkpoint sha256 1149293d... verified against metadata;
+smooth (r-Lc)^3 pair/backflow cutoffs, (1-r^2/Lc^2)^3 three-body cutoff, cos
+periodic shells, capped 0.5*tanh(w_i/0.5) crowding -- no MIC kink, no
+erf/asinh). Earlier own sampling -46277.59 +- 3.35 uHa/e is superseded as the
+entry energy and is consistent within 2.0 combined sigma. QMBL re-measures the
+state on receipt and that re-measurement decides the entry. A lower
+iterated-backflow entry (#443) is open for this cell; this entry is left open.
+
