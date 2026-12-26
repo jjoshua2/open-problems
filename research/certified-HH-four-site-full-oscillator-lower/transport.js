@@ -1,0 +1,3 @@
+const alphabet="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
+function encodeQ(q){let s=[];for(let z of q){let x=BigInt(z);if(x<=0n||x>=1n<<48n)throw Error('uint48');let b=[];for(let i=0;i<6;i++){b.push(Number(x&255n));x>>=8n}let t='';for(let i=0;i<6;i+=3){let v=(b[i]<<16)|(b[i+1]<<8)|b[i+2];for(let j=18;j>=0;j-=6)t+=alphabet[(v>>>j)&63]}s.push(t)}return s.join('')}
+function decodeQ(s){if(s.length%8)throw Error('length');let q=[];for(let i=0;i<s.length;i+=8){let b=[];for(let k=0;k<8;k+=4){let z=0;for(let j=0;j<4;j++){let x=alphabet.indexOf(s[i+k+j]);if(x<0)throw Error('char');z=(z<<6)|x}b.push((z>>>16)&255,(z>>>8)&255,z&255)}let x=0n;for(let j=5;j>=0;j--)x=(x<<8n)+BigInt(b[j]);if(x<=0n)throw Error('zero');q.push(String(x))}return q}

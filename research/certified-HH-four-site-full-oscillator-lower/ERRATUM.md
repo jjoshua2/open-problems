@@ -1,0 +1,1 @@
+README display-only correction: AP32 has different U from AP504, so interval width .097696849812 vs .118696849812, not AP504 width. Exact site/total bounds and all witness rows unchanged. Historical manifest5235b2ea71485e0cf3634ed8deba81af2ed65056 README c87fe469ec596207ce2c7cab6b32b3c9760e2b71. Corrected README is active.

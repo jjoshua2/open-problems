@@ -1,0 +1,21 @@
+{
+  "status": "author exact full oscillator four-site lower, 3 strict actual gains, independent audit pending",
+  "files": {
+    "prereg": "0e30f56b1bf4275d80e60f3f8376b49085308689",
+    "transport": "0f28821a18c4bc9e1c01feba22aa5c85b056f533",
+    "witnessIndex": "18c5656d9ecee3137ac2da7711279e96b054fd52",
+    "verifier": "073be76b3189a91a2d629aaabe400696cd31e4d6",
+    "assemble": "35a1bdabd8c1269d3808f1d7500c250345e41f49",
+    "exactRows": "944efb206490ea86112ff7b3f920ccdee1cff458",
+    "proposal": "ca487db59786e741f3aa0087bf0e5145b95902de",
+    "proposalInitial": "44cba82c394df1892a71ec5b56ba38a9aa91157d",
+    "negative": "94e65cd6eebbbbea831b4740bb8f36270bff8503",
+    "finiteRay": "7bb88f2277a2f51a9695b8aa284428b34ff81da1",
+    "finiteControls": "e37d59fe9f157048b6510ea2c6b8e35e4834f9e9",
+    "sources": "89a496a27c4c10931124ec2e63e1176ce102118e",
+    "priorRefineCode": "33385c6550bb80a39f3f903b2e3c48a50a3ebd82",
+    "priorRefineRows": "71effafe2d5842b2608afcd977459a090356754f",
+    "screens": "d2d7667b0c3f4bfd44b2a99fb325fefccd141264",
+    "readme": "c87fe469ec596207ce2c7cab6b32b3c9760e2b71"
+  }
+}
