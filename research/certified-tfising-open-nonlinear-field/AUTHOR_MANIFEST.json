@@ -1,0 +1,15 @@
+{
+  "files": {
+    "README.md": "be8aeff76b79e992d92aea24700180a023af4a30",
+    "exact.py": "6eb42a3187cf2a45b54300c4d0a644e321db771f",
+    "screen.py": "1ae303ce3a1be30ff7100e8274c965168eb006fa",
+    "official_metadata.json": "3228fbdd360a3f95ea1846ed7c48e92d391ab4c3",
+    "raw_receipt.txt": "1239be98dadd7680f82e7afd01f0d9470d83c0cb",
+    "replay2.log": "08d3ac40289d6f099fbd4765249da8a0f2e1af84",
+    "rows.json.zlib.base64": "abc407cfb00c305f8463e25fff5f559610f1362b",
+    "SHA256SUMS": "ed2c8998ef194b098312110de48fd5cfbd0e1173"
+  },
+  "raw_rows_sha256": "fc92275a1be95fedcaecba1b3d975bfff5205fd53b8aee427795d713b03423a0",
+  "raw_bytes": 319694,
+  "source_previous": "c58582ba17a22c4beb83767feb39ce63169435cd"
+}
