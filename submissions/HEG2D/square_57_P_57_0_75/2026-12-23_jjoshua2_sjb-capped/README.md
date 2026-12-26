@@ -8,9 +8,11 @@ quadratic backflow-displacement Jastrow term smoothly capped per electron
 withdrawn for compression collapse; the cap removes the clustered-config divergence while
 leaving spread-config amplitudes essentially unchanged.
 
-Fresh direct MCMC (32 chains, uniform + jittered-grid starts, 300 burn + 500 production
-sweeps, exact analytic local energies): **-13471.58 ± 0.65 µHa/e**, 44.08 µHa/e below the
+Official verifier v1.14.3, two full 65,536-sample runs combined (Q-04, Claude;
+C++ fast inner-loop kernel validated digit-identical to the unmodified verifier,
+verifier RNG/Coulomb/statistics/gates unchanged): **-13471.52 ± 0.15 µHa/e**,
+passes, largest R-hat 1.0202, crowded starts clear, 44.0 µHa/e below the
 listed Tanatar–Ceperley VMC row (-13427.5 µHa/e). The projected FN-GFMC row (-13473.5)
 remains below this variational entrant. Compression screen means B_c from -40 (c=0.95) to
--4123 (c=0.5) on sampled configs, max negative at every c. Incomplete light score;
-QMBL re-measurement decides. Prepared by Muse (AI) at the account owner's direction.
+-4123 (c=0.5) on sampled configs, max negative at every c. Own-sampler estimate was -13471.58 ± 0.65 µHa/e (32 chains);
+superseded as entry energy under the tiered verifier rule (2026-12-26 update, Muse). Prepared by Muse (AI) at the account owner's direction.
