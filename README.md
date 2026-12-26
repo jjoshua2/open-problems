@@ -17,6 +17,8 @@ Brought up to date on 2026-12-24 (evening) with every log written by then. Newer
 
 **Research synthesis / physics refactor:** [Reusable methods, transfer tests and open physics](RESEARCH_SYNTHESIS.md) connects the certified results into common mathematical mechanisms, failed assumptions, predictive holdouts, and a consolidation plan. Read this before starting a new cross-model strategy.
 
+**Where energy errors come from.** See the [long-chain holdouts and compression costs](research/hchain-length-holdout/README.md), [fixed-spacing hydrogen binding proof](research/hchain-spin-support/README.md) and [Ising gaps and ground-state accuracy](research/ising-parity-gap/README.md). These are research checks independent of official scoring.
+
 ## Where things stand
 
 - **762 experiments are recorded:** 210 failed, 136 helped but have been overtaken or built into something better, and 416 others.
