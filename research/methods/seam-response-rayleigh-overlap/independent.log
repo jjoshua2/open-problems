@@ -1,0 +1,15 @@
+all generic centered/interval/charge controls PASS
+all9 literal wedge CAR alternate rows PASS
+heldout star [['1/2', '0', '0', '-1/2'], ['0', '1/2', '0', '0'], ['0', '0', '1/2', '0'], ['-1/2', '0', '0', '1/2']] -158/35 parallel cancellation PASS
+1000 independent interval boxes / all corners + mid/zero, directed PSD tests PASS
+HH two exact predictor source rows PASS (upper-endpoint model only)
+two adversarial API misuse tests expose null-H and one-shot iterable caveats
+
+all generic centered/interval/charge controls PASS
+all9 literal wedge CAR alternate rows PASS
+heldout star [['1/2', '0', '0', '-1/2'], ['0', '1/2', '0', '0'], ['0', '0', '1/2', '0'], ['-1/2', '0', '0', '1/2']] -158/35 parallel cancellation PASS
+1000 independent interval boxes / all corners + mid/zero, directed PSD tests PASS
+HH two exact predictor source rows PASS (upper-endpoint model only)
+v2 iterator and null interval controls PASS
+independent spin swap neutral 1/charged 2; polarization and antialigned controls PASS
+
