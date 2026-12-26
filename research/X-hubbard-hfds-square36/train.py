@@ -182,7 +182,7 @@ def main():
     for step in range(step0, a.steps):
         key, k1 = jax.random.split(key)
         X, acc = sweep(unravel(theta), X, k1)
-        lr = a.lr / (1 + step / 200)
+        lr = a.lr / (1 + step / a.lrdecay)
         theta, Em, Ev, Emax = sr_step(theta, X, lr, a.diag)
         hist.append([step, float(Em), float(jnp.sqrt(Ev / a.chains)), float(acc)])
         if step % 5 == 0 or step == a.steps - 1:
