@@ -1,0 +1,26 @@
+{
+  "status": "independent PASS",
+  "author": "bb815107975b021113baf96803e1d363fc0da448",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "091b045644dcd4d8b403c7c0a2d02e32618bf1d7",
+    "alternate-pressure.js": "e29215de25d3f67ac71689d55ac7e7c4af08618d",
+    "alternate-pressure-rows.json": "2c8f9d348aea1dc4ac0989b9fb8e2e0997754fc7",
+    "alternate-filter.js": "45fce91ca2654ebb8f21faa8cedd3f58ff3c06f3",
+    "direct-pt-controls.js": "d017771468ceca135c701e48b5be2de50f108f52",
+    "direct-pt-controls.json": "2f1333edbeafcc4d19456171567ffc6c5a7eb19d",
+    "sources-anchor.json": "7f363dbf2e0b175891484e6e738884f2d20dee6d",
+    "replay.json": "b00bf2dc9c2f3e3e06fea812837c96e60692d3e6"
+  },
+  "counts": {
+    "finite": 131,
+    "generic": 80,
+    "finitePositive": 69,
+    "genericPositive": 35,
+    "finiteTruncGain": 34,
+    "finiteTruncNonwin": 35,
+    "pressureStrict": 2,
+    "weightedPositive": 104,
+    "normalizedPositive": 104,
+    "matchedPriorSameT": 132
+  }
+}

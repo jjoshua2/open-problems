@@ -1,0 +1,325 @@
+{
+  "atomic": [
+    {
+      "N": 4,
+      "compositions": 35,
+      "moves": 160,
+      "cross": 96,
+      "atomicHist": [
+        "1",
+        "24",
+        "120",
+        "256"
+      ]
+    },
+    {
+      "N": 6,
+      "compositions": 462,
+      "moves": 3024,
+      "cross": 1680,
+      "atomicHist": [
+        "1",
+        "60",
+        "840",
+        "5920",
+        "35520",
+        "196608"
+      ]
+    },
+    {
+      "N": 8,
+      "compositions": 6435,
+      "moves": 54912,
+      "cross": 29568,
+      "atomicHist": [
+        "1",
+        "112",
+        "3024",
+        "40320",
+        "449120",
+        "6429696",
+        "121683968",
+        "2147483648"
+      ]
+    }
+  ],
+  "tailChecks": 8127,
+  "orientation2Site": [
+    {
+      "m": 2,
+      "oneLinkNormSquared": 2
+    },
+    {
+      "m": 3,
+      "oneLinkNormSquared": 3
+    },
+    {
+      "m": 4,
+      "oneLinkNormSquared": 4
+    },
+    {
+      "m": 5,
+      "oneLinkNormSquared": 5
+    },
+    {
+      "m": 6,
+      "oneLinkNormSquared": 6
+    },
+    {
+      "m": 7,
+      "oneLinkNormSquared": 7
+    },
+    {
+      "m": 8,
+      "oneLinkNormSquared": 8
+    },
+    {
+      "m": 9,
+      "oneLinkNormSquared": 9
+    },
+    {
+      "m": 10,
+      "oneLinkNormSquared": 10
+    },
+    {
+      "m": 11,
+      "oneLinkNormSquared": 11
+    },
+    {
+      "m": 12,
+      "oneLinkNormSquared": 12
+    },
+    {
+      "m": 13,
+      "oneLinkNormSquared": 13
+    },
+    {
+      "m": 14,
+      "oneLinkNormSquared": 14
+    },
+    {
+      "m": 15,
+      "oneLinkNormSquared": 15
+    },
+    {
+      "m": 16,
+      "oneLinkNormSquared": 16
+    },
+    {
+      "m": 17,
+      "oneLinkNormSquared": 17
+    },
+    {
+      "m": 18,
+      "oneLinkNormSquared": 18
+    },
+    {
+      "m": 19,
+      "oneLinkNormSquared": 19
+    },
+    {
+      "m": 20,
+      "oneLinkNormSquared": 20
+    }
+  ],
+  "filters": [
+    {
+      "p": [
+        1,
+        1,
+        1
+      ],
+      "w": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "D": 3,
+      "rows": [
+        {
+          "m": 0,
+          "successNumerator": 1,
+          "weightedNegativityNumerator": 0,
+          "denominator": 9,
+          "normalizedDefined": true
+        },
+        {
+          "m": 1,
+          "successNumerator": 2,
+          "weightedNegativityNumerator": 1,
+          "denominator": 9,
+          "normalizedDefined": true
+        },
+        {
+          "m": 2,
+          "successNumerator": 3,
+          "weightedNegativityNumerator": 3,
+          "denominator": 9,
+          "normalizedDefined": true
+        },
+        {
+          "m": 3,
+          "successNumerator": 2,
+          "weightedNegativityNumerator": 1,
+          "denominator": 9,
+          "normalizedDefined": true
+        },
+        {
+          "m": 4,
+          "successNumerator": 1,
+          "weightedNegativityNumerator": 0,
+          "denominator": 9,
+          "normalizedDefined": true
+        }
+      ]
+    },
+    {
+      "p": [
+        2,
+        3,
+        3
+      ],
+      "w": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "D": 8,
+      "rows": [
+        {
+          "m": 0,
+          "successNumerator": 4,
+          "weightedNegativityNumerator": 0,
+          "denominator": 64,
+          "normalizedDefined": true
+        },
+        {
+          "m": 1,
+          "successNumerator": 12,
+          "weightedNegativityNumerator": 1,
+          "denominator": 64,
+          "normalizedDefined": true
+        },
+        {
+          "m": 2,
+          "successNumerator": 21,
+          "weightedNegativityNumerator": 3,
+          "denominator": 64,
+          "normalizedDefined": true
+        },
+        {
+          "m": 3,
+          "successNumerator": 18,
+          "weightedNegativityNumerator": 1,
+          "denominator": 64,
+          "normalizedDefined": true
+        },
+        {
+          "m": 4,
+          "successNumerator": 9,
+          "weightedNegativityNumerator": 0,
+          "denominator": 64,
+          "normalizedDefined": true
+        }
+      ]
+    },
+    {
+      "p": [
+        4,
+        0,
+        0
+      ],
+      "w": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "D": 4,
+      "rows": [
+        {
+          "m": 0,
+          "successNumerator": 16,
+          "weightedNegativityNumerator": 0,
+          "denominator": 16,
+          "normalizedDefined": true
+        },
+        {
+          "m": 1,
+          "successNumerator": 0,
+          "weightedNegativityNumerator": 0,
+          "denominator": 16,
+          "normalizedDefined": false
+        },
+        {
+          "m": 2,
+          "successNumerator": 0,
+          "weightedNegativityNumerator": 0,
+          "denominator": 16,
+          "normalizedDefined": false
+        },
+        {
+          "m": 3,
+          "successNumerator": 0,
+          "weightedNegativityNumerator": 0,
+          "denominator": 16,
+          "normalizedDefined": false
+        },
+        {
+          "m": 4,
+          "successNumerator": 0,
+          "weightedNegativityNumerator": 0,
+          "denominator": 16,
+          "normalizedDefined": false
+        }
+      ]
+    }
+  ],
+  "variableTotalCounterexample": {
+    "p00": "1/4",
+    "p11": "1/4",
+    "offdiag01_10": "1/4",
+    "ordinaryPT": "PSD",
+    "negativity": "0"
+  },
+  "degenerateSectorCounterexample": {
+    "oneLocalCharge": "1",
+    "chargeOffdiag": "0",
+    "ordinaryNegativity": "1/2"
+  }
+}

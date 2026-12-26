@@ -1,0 +1,35 @@
+{
+  "status": "author exact with explicit extra-pressure input; independent review pending",
+  "files": {
+    "old-cross-input.json": "96cdee277698a9d5125558dd60aed0b0371a31b8",
+    "new-cross-input.json": "a2cddc81a3a093100571f7da89481e1e943948f0",
+    "old-full-input.json": "71c3c9f01f9fe9cb633fa609de0332345480f71b",
+    "new-full-input.json": "10ef9b33f75386e782cbe2d7e60e5504e1a3e1dd",
+    "README.md": "8c85cc4b4ec5f137399e55930ee7d484f5e15086",
+    "pressure.js": "cadb199b5c18cadb80733b89c548c46ad43c8cec",
+    "filter.js": "369aeb22e9fc59c80afc927f8a6d045c5ed6109d",
+    "controls.js": "3cfe7344bf70f64c3e6fc367f4bf3d19ab5e6b9f",
+    "controls.json": "204d977feb6a837bd47a976645d75b4d49529fb3",
+    "pressure-rows.json": "9d9a6ff746f76799a962cb3b8ab0c96afed536b9",
+    "extra-pressure-rows.json": "8afd42b780d85c056c8a0b1f1e79161c3282639a",
+    "rows.json": "60e8a9ced0119e9e2082d426bd76de7deff7bda2",
+    "source-readbacks.json": "811390eb67820a01ad08633f11388498d9f212a4",
+    "extra-pressure-input.json": "c4130a9a85ad370a819675024aa522eb56a1298d"
+  },
+  "priorNewCrossAudit": "cfc1df363123720fa747b2e0d8db94500b08f8ce",
+  "priorProjectionAudit": "21a5e1667fc91228fd80f1b684d51d7bbdf9d602",
+  "counts": {
+    "finite": 131,
+    "generic": 80,
+    "finitePositive": 69,
+    "genericPositive": 35,
+    "finiteTruncGain": 34,
+    "finiteTruncNonwin": 35,
+    "pressureStrict": 2,
+    "weightedPositive": 104,
+    "normalizedPositive": 104,
+    "matchedPriorSameT": 132
+  },
+  "scope": "general rank-one charge complement and independent-copy filter; actual Bose targeted 0/1 finite and compatible finite cut liminf; finite U8.5 strengthened fixed-P pressure, no phase/energy",
+  "previous_manifest": "24ccef157595bf023317f01c26f3a3ae79eb4e4d"
+}

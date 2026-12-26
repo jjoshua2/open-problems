@@ -1,0 +1,114 @@
+[
+  {
+    "id": "BoseHubbard/square_100_P_b100_U16",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "e64367fb5fe95c57108300a50bbe3b4b2d232bad",
+    "expected": "e64367fb5fe95c57108300a50bbe3b4b2d232bad",
+    "raw": true
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U16",
+    "ref": "main",
+    "sha": "e64367fb5fe95c57108300a50bbe3b4b2d232bad",
+    "expected": "e64367fb5fe95c57108300a50bbe3b4b2d232bad",
+    "raw": true
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U20",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "3b7597be54b377d2ec98ad54a7c736663f321192",
+    "expected": "3b7597be54b377d2ec98ad54a7c736663f321192",
+    "raw": true
+  },
+  {
+    "id": "BoseHubbard/square_100_P_b100_U20",
+    "ref": "main",
+    "sha": "3b7597be54b377d2ec98ad54a7c736663f321192",
+    "expected": "3b7597be54b377d2ec98ad54a7c736663f321192",
+    "raw": true
+  },
+  {
+    "id": "BoseHubbard/square_144_P_b144_U16.8",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "37f5a1e97e0ac2d8d43adf18e16b8c0cd5aa0b89",
+    "expected": "37f5a1e97e0ac2d8d43adf18e16b8c0cd5aa0b89",
+    "raw": true
+  },
+  {
+    "id": "BoseHubbard/square_144_P_b144_U16.8",
+    "ref": "main",
+    "sha": "37f5a1e97e0ac2d8d43adf18e16b8c0cd5aa0b89",
+    "expected": "37f5a1e97e0ac2d8d43adf18e16b8c0cd5aa0b89",
+    "raw": true
+  },
+  {
+    "id": "BoseHubbard/square_256_P_b256_U16.8",
+    "ref": "main",
+    "sha": "873307c72401cf42746c708c709d5e3e1aedf486",
+    "expected": "873307c72401cf42746c708c709d5e3e1aedf486",
+    "raw": true
+  },
+  {
+    "id": "BoseHubbard/square_256_P_b256_U16.8",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "873307c72401cf42746c708c709d5e3e1aedf486",
+    "expected": "873307c72401cf42746c708c709d5e3e1aedf486",
+    "raw": true
+  },
+  {
+    "id": "BoseHubbard/square_64_P_b64_U16.8",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "1a555848b949863ac476ccf5b51b4293af9efea0",
+    "expected": "1a555848b949863ac476ccf5b51b4293af9efea0",
+    "raw": true
+  },
+  {
+    "id": "BoseHubbard/square_400_P_b400_U16.8",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "9aa621220e0c9cf6efe1f42414ce2fccc9d5b375",
+    "expected": "9aa621220e0c9cf6efe1f42414ce2fccc9d5b375",
+    "raw": true
+  },
+  {
+    "id": "BoseHubbard/square_64_P_b64_U16.8",
+    "ref": "main",
+    "sha": "1a555848b949863ac476ccf5b51b4293af9efea0",
+    "expected": "1a555848b949863ac476ccf5b51b4293af9efea0",
+    "raw": true
+  },
+  {
+    "id": "BoseHubbard/square_400_P_b400_U16.8",
+    "ref": "main",
+    "sha": "9aa621220e0c9cf6efe1f42414ce2fccc9d5b375",
+    "expected": "9aa621220e0c9cf6efe1f42414ce2fccc9d5b375",
+    "raw": true
+  },
+  {
+    "id": "BoseHubbard/square_64_P_b64_U8.5",
+    "ref": "main",
+    "sha": "5157176f4ea2aa86872df97bed0848e10ca53a61",
+    "expected": "5157176f4ea2aa86872df97bed0848e10ca53a61",
+    "raw": true
+  },
+  {
+    "id": "BoseHubbard/square_64_P_b64_U17",
+    "ref": "main",
+    "sha": "c9e3cf4ae252265143ef255b4e8018f761ac6650",
+    "expected": "c9e3cf4ae252265143ef255b4e8018f761ac6650",
+    "raw": true
+  },
+  {
+    "id": "BoseHubbard/square_64_P_b64_U8.5",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "5157176f4ea2aa86872df97bed0848e10ca53a61",
+    "expected": "5157176f4ea2aa86872df97bed0848e10ca53a61",
+    "raw": true
+  },
+  {
+    "id": "BoseHubbard/square_64_P_b64_U17",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "c9e3cf4ae252265143ef255b4e8018f761ac6650",
+    "expected": "c9e3cf4ae252265143ef255b4e8018f761ac6650",
+    "raw": true
+  }
+]
