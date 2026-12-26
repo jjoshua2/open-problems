@@ -1,0 +1,6 @@
+function exact(V){V=V.slice().sort((a,b)=>a.nx-b.nx||a.ny-b.ny||a.g-b.g);
+const gcd=(a,b)=>b?gcd(b,a%b):a<0n?-a:a,Q=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);let g=gcd(a,b);return[a/g,b/g]},fmt=a=>a.join("/"),pop=b=>{let n=0;while(b){b&=b-1;n++}return n},assert=(x,m)=>{if(!x)throw Error(m)};
+let rows=[];for(let r of V){let N=r.N,states=[];for(let b=0;b<1<<N;b++)if(pop(b)===N/2)states.push(b);let map=new Map(states.map((b,i)=>[b,i])),a=r.coeff.map(BigInt),norm=a.reduce((s,x)=>s+x*x,0n);assert(a.length===r.dim&&norm>0n&&states.every((b,i)=>a[i]===a[map.get(((1<<N)-1)^b)]),"norm/parity");let val=(edges)=>{let t=0n;for(let [k,b]of states.entries())for(let [i,j]of edges){let flip=(b>>i&1)!==(b>>j&1),x=a[k];t+=x*x*(flip?-1n:1n);if(flip)t+=2n*x*a[map.get(b^(1<<i)^(1<<j))]}return t};let d=val(r.dimer),e=val(r.nn),h=10n*d+BigInt(Math.round(10*r.g))*e,den=40n*norm*BigInt(N);rows.push({nx:r.nx,ny:r.ny,g:r.g,N,dim:r.dim,norm:String(norm),dimer4numerator:String(d),nn4numerator:String(e),E_per_site:fmt(Q(h,den)),strict_below_dimer:8n*h<-3n*den});}
+return rows
+}
+if(typeof require!=="undefined"&&require.main===module)console.log(JSON.stringify(exact(process.argv.slice(2).flatMap(p=>JSON.parse(require("fs").readFileSync(p,"utf8")))),null,2))

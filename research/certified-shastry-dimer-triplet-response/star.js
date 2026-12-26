@@ -1,0 +1,11 @@
+function spectrum(){
+const assert=(x,m)=>{if(!x)throw Error(m)},choose=(n,k)=>{let r=1;for(let i=1;i<=k;i++)r=r*(n-i+1)/i;return r};
+let mult=[new Map([[0,1]])];for(let k=1;k<=4;k++){let next=new Map;for(let[s,m]of mult[k-1])for(let f=Math.abs(s-1);f<=s+1;f++)next.set(f,(next.get(f)||0)+m);mult.push(next)}
+let levels=[],checks=[];for(let k=0;k<=4;k++){for(let j=0;j<=1;j++){if(j===0){levels.push({central:0,k,s:null,F:null,Hstar:0,deg:choose(4,k)*3**k})}else for(let[s,m]of mult[k])for(let F=Math.abs(s-1);F<=s+1;F++)levels.push({central:1,k,s,F,Hstar:(F*(F+1)-2-s*(s+1))/2,deg:choose(4,k)*m*(2*F+1)})}
+let spins=k+1,full=3**spins,digits=i=>Array.from({length:spins},(_,s)=>Math.floor(i/3**s)%3-1),mask=x=>x.reduce((n,m,i)=>n+(m+1)*3**i,0);for(let M=0;M<=spins;M++){let states=Array.from({length:full},(_,i)=>i).filter(i=>digits(i).reduce((a,b)=>a+b,0)===M),n=states.length,index=new Map(states.map((x,i)=>[x,i]));let H=Array.from({length:n},()=>Array(n).fill(0n)),I=H.map((r,i)=>r.map((_,j)=>i===j?1n:0n));for(let[c,b]of states.entries()){let a=digits(b);for(let j=1;j<spins;j++){H[c][c]+=BigInt(a[0]*a[j]);for(let d of [-1,1]){let v=a.slice();v[0]+=d;v[j]-=d;if(v.every(x=>x>=-1&&x<=1))H[index.get(mask(v))][c]+=1n}}}let want=new Map;for(let[s,m]of mult[k])for(let F=Math.abs(s-1);F<=s+1;F++)if(F>=M){let h=(F*(F+1)-2-s*(s+1))/2;want.set(h,(want.get(h)||0)+m)}
+assert([...want.values()].reduce((a,b)=>a+b,0)===n,"dimension");let mm=(a,b)=>{let c=Array.from({length:n},()=>Array(n).fill(0n));for(let i=0;i<n;i++)for(let k=0;k<n;k++)if(a[i][k])for(let j=0;j<n;j++)if(b[k][j])c[i][j]+=a[i][k]*b[k][j];return c},trace=a=>a.reduce((s,r,i)=>s+r[i],0n);let P=I;for(let h of want.keys()){let A=H.map((r,i)=>r.map((v,j)=>v-(i===j?BigInt(h):0n)));P=mm(P,A)}assert(P.every(r=>r.every(x=>x===0n)),"annihilator");P=I;for(let p=0;p<want.size;p++){let t=[...want].reduce((s,[h,m])=>s+BigInt(m)*BigInt(h)**BigInt(p),0n);assert(trace(P)===t,"multiplicity");P=mm(P,H)}checks.push({k,M,dim:n,distinct:want.size});}}
+assert(levels.reduce((s,r)=>s+r.deg,0)===1024,"full star");
+let zero=levels.filter(r=>r.central===0&&r.k===0||r.central===1&&r.k===4&&r.Hstar===-5).reduce((s,r)=>s+r.deg,0);assert(zero===8,"zero star weight");
+return{levels,checks,zero_kernel:zero,dim:1024}
+}
+if(typeof require!=="undefined"&&require.main===module)console.log(JSON.stringify(spectrum(),null,2))

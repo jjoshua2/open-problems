@@ -1,0 +1,36 @@
+{
+  "status": "author exact hosted pending independent review",
+  "files": {
+    "README.md": "b43a3c7f36121f6e04732a2369d8ad4effc06c10",
+    "geometry.js": "c58d1da6ccd26e3935a0289a2edd8a85b777f2f4",
+    "geometry.json": "7adb95893abf1f4ea5fbc5de195ec85a8c3ecd4a",
+    "link.js": "9c75f5c9312dc9f4d718aa6b684962cb320c8aed",
+    "link.json": "b0ffdc0304c27ffa26274eb5245fedf57cd7479b",
+    "star.js": "8cf0dac02757dc2f0a592fbc04c3b0315abaafee",
+    "star.json": "ed056f801710ef621955ed56c90bb244e0ef659b",
+    "verify.js": "46e7af75ab3b88cf0cf56128ddba07fae325c5eb",
+    "rows.json": "a10cf8ad7009b34230b7b767b19477795ca8bd6d",
+    "source-readbacks.json": "232e6dfa4aa482952d7af4bb8b0e063c3072140b",
+    "anchor-readback.json": "20d37036b6c8b03fa084715eee0adfb2f9a057a9",
+    "screen-propose.js": "04f6ed12694b497ed11d0b1b0cb757a6f598f707",
+    "screen-exact.js": "8254929f706e261516962d53ba241eee374e2cb2",
+    "screen-rows.json": "e235a3e0e336083b0f62c3338ca36f2ffc74ab05",
+    "screen-finite-source.json": "2ad5fa9f0445755a411a65275af2192a0fcfb87b",
+    "screen-vectors-2x2-g0.7.json": "9c70002ad7ecc7042c72618a772efce819f72868",
+    "screen-vectors-2x2-g0.8.json": "ea1eb1ef4859b33f8a944968b606a67b5bf29c2d",
+    "screen-vectors-2x3-g0.7.json": "a94386050345d077d9940f494f80ad14ce175649",
+    "screen-vectors-2x3-g0.8.json": "480da4cf9d76ed2556766b6ca392ad3dd6e0b6de",
+    "screen-vectors-2x4-g0.7.json": "031a2600ac8d77fea1344a88fedfba3c700306cc",
+    "screen-vectors-2x4-g0.8.json": "3d706415a2114595500fc94f362dd1eba0b55bda",
+    "screen-vectors-3x3-g0.7.json": "2a6d0686e4c4e4b7c925d995fcd705bafb1c8de5",
+    "screen-vectors-3x3-g0.8.json": "2fccf2fafa18e639f6853a38ed764402dd6d5e0e"
+  },
+  "counts": {
+    "rows": 23,
+    "positive": 15,
+    "strict": 15,
+    "rescue": 11,
+    "all_allocation_nonwin": 8
+  },
+  "scope": "actual Shastry-Sutherland g=.8 TDL compatible periodic spin-half, preserving vs triplet-number-changing dimer exchange, auxiliary finite preserving-H uniqueness, positive uniform fsum and QFI through T=.22, all-allocation thermal nonwin≥.23, local dephasing distance; exact eight compact selected finite tile nonwins contextual only, no actual finite energy/phase/gap or public"
+}

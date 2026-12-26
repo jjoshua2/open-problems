@@ -1,0 +1,26 @@
+[
+  {
+    "target": 2,
+    "hilbert": 16,
+    "cross_norm_squared_scaled": 32,
+    "current_norm_squared_scaled": 128,
+    "onsite_norm_squared_scaled": 512,
+    "link_scaled_spectrum": [
+      -8,
+      0,
+      4
+    ]
+  },
+  {
+    "target": 3,
+    "hilbert": 16,
+    "cross_norm_squared_scaled": 32,
+    "current_norm_squared_scaled": 128,
+    "onsite_norm_squared_scaled": 512,
+    "link_scaled_spectrum": [
+      -8,
+      0,
+      4
+    ]
+  }
+]

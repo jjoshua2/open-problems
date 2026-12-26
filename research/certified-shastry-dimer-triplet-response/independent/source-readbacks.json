@@ -1,0 +1,82 @@
+[
+  {
+    "id": "ShastrySutherland/square_inf_J0.8_Jd1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "6dc875bb3d279a01321a5e9286b4d948d1b23cf8",
+    "want": "6dc875bb3d279a01321a5e9286b4d948d1b23cf8",
+    "matches": true,
+    "raw": true
+  },
+  {
+    "id": "ShastrySutherland/square_inf_J0.8_Jd1",
+    "ref": "main",
+    "sha": "6dc875bb3d279a01321a5e9286b4d948d1b23cf8",
+    "want": "6dc875bb3d279a01321a5e9286b4d948d1b23cf8",
+    "matches": true,
+    "raw": true
+  },
+  {
+    "id": "ShastrySutherland/square_144_P_J0.7_Jd1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "3aaa083181f434deea70bbe5330b00b50454ccfc",
+    "want": "3aaa083181f434deea70bbe5330b00b50454ccfc",
+    "matches": true,
+    "raw": null
+  },
+  {
+    "id": "ShastrySutherland/square_144_P_J0.7_Jd1",
+    "ref": "main",
+    "sha": "3aaa083181f434deea70bbe5330b00b50454ccfc",
+    "want": "3aaa083181f434deea70bbe5330b00b50454ccfc",
+    "matches": true,
+    "raw": null
+  },
+  {
+    "id": "ShastrySutherland/square_256_P_J0.7_Jd1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "c1c6b8b182e6afec4b0567945ec46bcd52f53576",
+    "want": "c1c6b8b182e6afec4b0567945ec46bcd52f53576",
+    "matches": true,
+    "raw": null
+  },
+  {
+    "id": "ShastrySutherland/square_256_P_J0.7_Jd1",
+    "ref": "main",
+    "sha": "c1c6b8b182e6afec4b0567945ec46bcd52f53576",
+    "want": "c1c6b8b182e6afec4b0567945ec46bcd52f53576",
+    "matches": true,
+    "raw": null
+  },
+  {
+    "id": "ShastrySutherland/square_64_P_J0.8_Jd1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "a70b8fef944ba887153409237805610e1112aee3",
+    "want": "a70b8fef944ba887153409237805610e1112aee3",
+    "matches": true,
+    "raw": null
+  },
+  {
+    "id": "ShastrySutherland/square_64_P_J0.8_Jd1",
+    "ref": "main",
+    "sha": "a70b8fef944ba887153409237805610e1112aee3",
+    "want": "a70b8fef944ba887153409237805610e1112aee3",
+    "matches": true,
+    "raw": null
+  },
+  {
+    "id": "ShastrySutherland/square_144_P_J0.8_Jd1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "2f8c1b5cdc4c03e905cf20eb280624c377ea12a6",
+    "want": "2f8c1b5cdc4c03e905cf20eb280624c377ea12a6",
+    "matches": true,
+    "raw": null
+  },
+  {
+    "id": "ShastrySutherland/square_144_P_J0.8_Jd1",
+    "ref": "main",
+    "sha": "2f8c1b5cdc4c03e905cf20eb280624c377ea12a6",
+    "want": "2f8c1b5cdc4c03e905cf20eb280624c377ea12a6",
+    "matches": true,
+    "raw": null
+  }
+]

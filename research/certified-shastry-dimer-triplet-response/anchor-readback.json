@@ -1,0 +1,15 @@
+{
+  "ledger": "c6833a9bbbe98d4ddfe08299891805bb2b671776",
+  "lines": [
+    "| ShastrySutherland/square_inf_J0.8_Jd1 | -0.4584783 | -0.432631487 | [-1.8339132,-1.730525948] | -0.44844 | 6dc875bb3d279a01321a5e9286b4d948d1b23cf8 |",
+    "### Credited earlier Shastry–Sutherland dimer transition upper replay (research only)",
+    "### 25 Dec 11:32 ET: Shastry and crossed-ruby refinements",
+    "Shastry–Sutherland g=.8 upper -.430736149, exact 8×8 hierarchical pure tile improved .002519829/site; stronger pair-class/correlation limits. [Proof and audit](research/certified-shastry-hierarchical-8x8-upper). Crossed-ruby spin½ 18-spin exact strip upper -.490401089, improves .001243815/site and below linked approximate variational center -.48946, above NLCE approximate -.492. [Proof and independent exact swap-check](research/certified-crossedruby-eighteen-spin-strip). A still stronger 24-spin candidate under audit; no public record/phase claim.",
+    "Submission readbacks (25 Dec 11:36 ET): [QMBL #72](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/72) created and verified open for crossed-ruby 24-spin raw -1.966136884; [QMBL #69](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/69) updated and verified open with new Shastry raw -1.722944596, original proof retained. Both pending independent official scoring, no acceptance claimed.",
+    "### 25 Dec: exact 144-spin Shastry–Sutherland charge-block MPS upper refinement",
+    "### Direct even-projected optimization: Shastry–Sutherland 144-spin upper refinement",
+    "## Shastry–Sutherland g=.8 exact 180° inversion projection on prior 144-spin even tile"
+  ],
+  "U": "-432631487/1000000000",
+  "proof": "40b43c80abdf49051fcf922c44eca76d0ff642f5"
+}

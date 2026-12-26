@@ -1,0 +1,90 @@
+[
+  {
+    "id": "ShastrySutherland/square_144_P_J0.7_Jd1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "3aaa083181f434deea70bbe5330b00b50454ccfc",
+    "params": {
+      "J": 0.7,
+      "Jd": 1
+    },
+    "n": 144,
+    "boundary": "P"
+  },
+  {
+    "id": "ShastrySutherland/square_144_P_J0.7_Jd1",
+    "ref": "main",
+    "sha": "3aaa083181f434deea70bbe5330b00b50454ccfc",
+    "params": {
+      "J": 0.7,
+      "Jd": 1
+    },
+    "n": 144,
+    "boundary": "P"
+  },
+  {
+    "id": "ShastrySutherland/square_256_P_J0.7_Jd1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "c1c6b8b182e6afec4b0567945ec46bcd52f53576",
+    "params": {
+      "J": 0.7,
+      "Jd": 1
+    },
+    "n": 256,
+    "boundary": "P"
+  },
+  {
+    "id": "ShastrySutherland/square_256_P_J0.7_Jd1",
+    "ref": "main",
+    "sha": "c1c6b8b182e6afec4b0567945ec46bcd52f53576",
+    "params": {
+      "J": 0.7,
+      "Jd": 1
+    },
+    "n": 256,
+    "boundary": "P"
+  },
+  {
+    "id": "ShastrySutherland/square_64_P_J0.8_Jd1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "a70b8fef944ba887153409237805610e1112aee3",
+    "params": {
+      "J": 0.8,
+      "Jd": 1
+    },
+    "n": 64,
+    "boundary": "P"
+  },
+  {
+    "id": "ShastrySutherland/square_64_P_J0.8_Jd1",
+    "ref": "main",
+    "sha": "a70b8fef944ba887153409237805610e1112aee3",
+    "params": {
+      "J": 0.8,
+      "Jd": 1
+    },
+    "n": 64,
+    "boundary": "P"
+  },
+  {
+    "id": "ShastrySutherland/square_144_P_J0.8_Jd1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "2f8c1b5cdc4c03e905cf20eb280624c377ea12a6",
+    "params": {
+      "J": 0.8,
+      "Jd": 1
+    },
+    "n": 144,
+    "boundary": "P"
+  },
+  {
+    "id": "ShastrySutherland/square_144_P_J0.8_Jd1",
+    "ref": "main",
+    "sha": "2f8c1b5cdc4c03e905cf20eb280624c377ea12a6",
+    "params": {
+      "J": 0.8,
+      "Jd": 1
+    },
+    "n": 144,
+    "boundary": "P"
+  }
+]

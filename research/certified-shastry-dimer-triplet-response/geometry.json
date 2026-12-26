@@ -1,0 +1,57 @@
+[
+  {
+    "L": 4,
+    "N": 16,
+    "dimers": 8,
+    "physical_sides": 32,
+    "links": 16,
+    "in_out": 2,
+    "degree": 4,
+    "max_on": 7,
+    "max_hop": 67
+  },
+  {
+    "L": 6,
+    "N": 36,
+    "dimers": 18,
+    "physical_sides": 72,
+    "links": 36,
+    "in_out": 2,
+    "degree": 4,
+    "max_on": 7,
+    "max_hop": 67
+  },
+  {
+    "L": 8,
+    "N": 64,
+    "dimers": 32,
+    "physical_sides": 128,
+    "links": 64,
+    "in_out": 2,
+    "degree": 4,
+    "max_on": 7,
+    "max_hop": 67
+  },
+  {
+    "L": 12,
+    "N": 144,
+    "dimers": 72,
+    "physical_sides": 288,
+    "links": 144,
+    "in_out": 2,
+    "degree": 4,
+    "max_on": 7,
+    "max_hop": 67
+  },
+  {
+    "L": 16,
+    "N": 256,
+    "dimers": 128,
+    "physical_sides": 512,
+    "links": 256,
+    "in_out": 2,
+    "degree": 4,
+    "max_on": 7,
+    "max_hop": 67
+  }
+]
