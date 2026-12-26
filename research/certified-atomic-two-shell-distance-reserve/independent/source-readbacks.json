@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Be_q0_s0_none",
+    "sha": "4bdab68a8d3378cd5ef9a2879a1d1b88a42c529b",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "params": {
+      "element": "Be",
+      "Z": 4,
+      "charge": 0,
+      "N_up": 2,
+      "N_dn": 2,
+      "basis": "none"
+    },
+    "N": 4
+  },
+  {
+    "name": "Be_q0_s0_none",
+    "sha": "4bdab68a8d3378cd5ef9a2879a1d1b88a42c529b",
+    "ref": "main",
+    "params": {
+      "element": "Be",
+      "Z": 4,
+      "charge": 0,
+      "N_up": 2,
+      "N_dn": 2,
+      "basis": "none"
+    },
+    "N": 4
+  },
+  {
+    "name": "Li_q0_s1_none",
+    "sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "params": {
+      "element": "Li",
+      "Z": 3,
+      "charge": 0,
+      "N_up": 2,
+      "N_dn": 1,
+      "basis": "none"
+    },
+    "N": 3
+  },
+  {
+    "name": "Li_q0_s1_none",
+    "sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+    "ref": "main",
+    "params": {
+      "element": "Li",
+      "Z": 3,
+      "charge": 0,
+      "N_up": 2,
+      "N_dn": 1,
+      "basis": "none"
+    },
+    "N": 3
+  }
+]

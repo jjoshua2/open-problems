@@ -1,0 +1,16 @@
+{
+  "lower_sha": "c7e9fd61f75c5d0843f170e4c3f2c868020c6cc6",
+  "lower_lines": [
+    "Atom/Be_q0_s0_none,-166250073/10000000,-166250073/10000000,-16.6250073,-16.6250073,1,ATOM-CONT-RATIONAL,\"ready, original lower; not global best\",All-electron continuum atoms and ions (2026-12-25 UTC),3060,1,8842ea6f3369990476fbe3baf1e37b70bb3e8155,https://github.com/jjoshua2/open-problems/blob/5a8240b45e8c71bd5579b47d592e7364b32b4f68/CERTIFIED_LOWER_BOUNDS.md#L3060",
+    "Atom/Li_q0_s1_none,-2003099422961/250000000000,-2003099422961/250000000000,-8.012397691844001,-8.012397691844001,1,ATOM-SPIN-PAIR-TEMPLE,\"ready, original stronger continuum floor; independent exact replay\",Spin-resolved continuum lithium pair-Temple certificate (2026-12-25),6055,3,8842ea6f3369990476fbe3baf1e37b70bb3e8155,https://github.com/jjoshua2/open-problems/blob/5a8240b45e8c71bd5579b47d592e7364b32b4f68/CERTIFIED_LOWER_BOUNDS.md#L6055"
+  ],
+  "physical_sha": "a0bdefc3cc5d03bb9d08392eb7b53c2e55468a82",
+  "prior_lines": [
+    "[Exact proof and all eight regional rows](research/certified-lithium-hydrogenic-core-sector/README.md), [independent audit](research/certified-lithium-hydrogenic-core-sector/independent/INDEPENDENT_AUDIT.md). Actual neutral Z3 Atom/Li_q0_s1_none continuum fixed2↑+1↓ total Hartree. Standard hydrogenic spectral projector onto named spatial Z3 1s, Pauli occupation per spin, weighted Cauchy retaining opposite-spin pair repulsion with exact mean distance35/48 gives D≥.324818355507 (double occupation probability) and C≥1.324818355507, vs bare .192828...; not actual natural orbital or individual electron assignment. Projected up wedge Gram determinant + exact two-projector overlap angle gives literal probability of at least one up and one down within same nuclear-centered ball, no actual dependence factorization. R1 bohr≥.062425887968 vs same-input bare .010112322953, R1.5≥.225418176489 vs .113056189019; six strict/one rescue (.75), two nonwins .25/.5. Quartet fully antisymmetric spatial sector H≥−27/4 vs prior independently exact Slater U≤−7.400796776569; therefore quartet weight→0 for fixed-sector or SU2-equivalent full-space minimizing sequences and if ground eigenvector exists S=1/2 (not uniqueness). Arbitrary E≤U state quartet probability≤.484475628581 from prior certified L, not exact doublet. Independent alternate incomplete-gamma radial and alternating exp/angle arithmetic all exact, actual source pin/live and current L readbacks; previous nominal stronger VMC not used. No actual full excitation spectral gap, natural-orbital configuration, phase, energy or scoring change. Molecular Localization author, Arena independent."
+  ],
+  "upper_sha": "374c91c5c348d10cee08cd46cffdf61c8d2536f0",
+  "upper_lines": [],
+  "li_prior_author": "e329221506244b317ced3f5a1bb0d1a99c8a2357",
+  "li_prior_independent": "1496259d0d8eb7dacb86bcc317109d11e6dfd028",
+  "li_core_manifest": "0191742517323f00a15f486a65402322fc09fc85"
+}

@@ -1,0 +1,16 @@
+{
+  "status": "author exact hosted pending peer",
+  "files": {
+    "README.md": "7b032010914fe1688055962153c451d04d6f734a",
+    "verify.js": "cdb397a4c210b43f0b8d485c2a3aa5b2bd6191d9",
+    "rows.json": "8f85baffd630e40dba977b7373a191c5170a9614",
+    "source-readbacks.json": "aa41c3c399578fa1a617a86a92f9602a596c69d0",
+    "anchors.json": "a06b8357236df70885f28ce9ce1b03473b9c363f"
+  },
+  "scope": "Two actual continuum atoms Be and Li; simultaneous two-shell distance projection reserve, named core occupancy/spin, stronger saturated-spin separators, no energy or phase",
+  "dependencies": {
+    "LiSlater": "e329221506244b317ced3f5a1bb0d1a99c8a2357",
+    "LiSlaterAudit": "1496259d0d8eb7dacb86bcc317109d11e6dfd028",
+    "LiCore": "0191742517323f00a15f486a65402322fc09fc85"
+  }
+}
