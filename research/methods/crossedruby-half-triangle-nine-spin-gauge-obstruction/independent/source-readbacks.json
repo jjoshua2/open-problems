@@ -1,0 +1,20 @@
+[
+  {
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "c1c0c980b64033ddc8a6827650b743076d248ec4",
+    "rawEqual": true,
+    "model": "Heisenberg/crossedruby_inf"
+  },
+  {
+    "ref": "main",
+    "sha": "c1c0c980b64033ddc8a6827650b743076d248ec4",
+    "rawEqual": true,
+    "model": "Heisenberg/crossedruby_inf"
+  },
+  {
+    "sha": "c6833a9bbbe98d4ddfe08299891805bb2b671776",
+    "active": [
+      "| Heisenberg/crossedruby_inf | -541/1000 = -0.541 | -493540241/1000000000 = -0.493540241 | [-2.164,-1.974160964] | -0.48946 |"
+    ]
+  }
+]

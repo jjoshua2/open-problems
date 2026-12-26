@@ -1,0 +1,10 @@
+{
+  "status": "Independent hosted PASS method nonwin only",
+  "author": "2c5c295a81efcc0bbbe0e8c26351a65b1f128936",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "35bda0e05775fc1e12a7a9f3dc753cd0d489962f",
+    "alternate.js": "f97e4ad4adc8648c73f49a69b9bd985ea29befbd",
+    "independent-output.json": "002f0b624343c4092f3fb68dd9c2302374cd13e2",
+    "source-readbacks.json": "1b25bb6cdfbab8d44780e6f4477fbce4d42bea4b"
+  }
+}

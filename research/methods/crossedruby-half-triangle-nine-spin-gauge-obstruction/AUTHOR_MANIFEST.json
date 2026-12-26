@@ -1,0 +1,24 @@
+{
+  "status": "author exact obstruction; independent peer pending",
+  "scope": "Heisenberg/crossedruby_inf nine-spin triangle gauge nonwin",
+  "files": {
+    "README.md": "58d38c85154a5d10d0a9b07d803a18cb42635385",
+    "geometry.js": "434da953b478f6f0915ed1e99054d617b2518886",
+    "torus.js": "88e94f6de86bdff578ca4e38e9a72ff60a46ee00",
+    "screen.js": "8a3079e6642afea758f884cb69d284a0811da0a3",
+    "check.js": "a5cd2fbe630fdac2d3c556038c489f7d665857ba",
+    "classes.json": "15cf441e132f25e78c60a4eb3171bb0719951108",
+    "torus-controls.json": "ae69eb7ec9803b1a46af62d8dc3578c67b058c79",
+    "witnesses.json": "baf28e539f723e315573f8b1d1eceb73b45599ed",
+    "obstruction.json": "20bcdaca6e87bed240399aadc942eb125c59bdd2",
+    "source.json": "bbad3bfb990cffe9e5db8dfa843b95aec0ba6be3"
+  },
+  "activeLower": "-541/1000",
+  "obstruction": {
+    "u": "22736975052760576",
+    "v": "24406417848847346",
+    "num": "-6172168169541753949688492864169900",
+    "den": "11314414261633563975921989795806608",
+    "strict": true
+  }
+}
