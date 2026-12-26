@@ -1,0 +1,44 @@
+[
+  {
+    "id": "HEG3D/sc_54_P_27_27_1",
+    "pin": "43bea6682384b769de8256c0a2d05d6f93fb3bda",
+    "live": "43bea6682384b769de8256c0a2d05d6f93fb3bda",
+    "same": true,
+    "N": 54,
+    "params": {
+      "N_up": 27,
+      "N_dn": 27,
+      "rs": 1,
+      "twist": "Gamma"
+    },
+    "boundary": "P"
+  },
+  {
+    "id": "HEG3D/sc_54_P_27_27_0.5",
+    "pin": "cb30c75bcb38f5a0353596738b0e998b9c04738a",
+    "live": "cb30c75bcb38f5a0353596738b0e998b9c04738a",
+    "same": true,
+    "N": 54,
+    "params": {
+      "N_up": 27,
+      "N_dn": 27,
+      "rs": 0.5,
+      "twist": "Gamma"
+    },
+    "boundary": "P"
+  },
+  {
+    "id": "HEG3D/sc_66_P_33_33_1",
+    "pin": "a535f932edc7eabbcee0aa2fa051f9c70d4f16cd",
+    "live": "a535f932edc7eabbcee0aa2fa051f9c70d4f16cd",
+    "same": true,
+    "N": 66,
+    "params": {
+      "N_up": 33,
+      "N_dn": 33,
+      "rs": 1,
+      "twist": "Gamma"
+    },
+    "boundary": "P"
+  }
+]

@@ -1,0 +1,134 @@
+{
+  "model": "HEG3D",
+  "lattice": "sc",
+  "n_sites": 114,
+  "boundary": "P",
+  "params": {
+    "N_up": 57,
+    "N_dn": 57,
+    "rs": 1,
+    "twist": "Gamma"
+  },
+  "instance_id": "HEG3D/sc_114_P_57_57_1",
+  "rows": [
+    {
+      "energy": 68.8503,
+      "sigma": 0.0285,
+      "energy_variance": null,
+      "dof": 114,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "SJ",
+      "method_detail": "",
+      "method_as_published": "VMC SJ",
+      "family": "classic VMC",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Y. Kwon, D. M. Ceperley & R. M. Martin, Effects of backflow correlation in the three-dimensional electron gas: Quantum Monte Carlo study, Phys. Rev. B 58, 6800 (1998), arXiv:cond-mat/9803092, doi:10.1103/PhysRevB.58.6800",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-17",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-17",
+        "method": "source text of arXiv:cond-mat/9803092 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "1.2079(5)",
+        "note": "Table III, row N=114, rs=1.0; sources/cond-mat-9803092.txt line 658; printed in Ry per electron; version read: arXiv text (sources/cond-mat-9803092.txt), Tables II and III; APS copy not read | Ry per electron (converted × 1/2), N electrons in a cube with periodic boundary conditions (simple cubic). Checked against arXiv:0801.0518 on the same instance: the fixed-node DMC energy with backflow nodes, 1.0601(2) Ry = 0.53005 Ha at N = 54, rs = 1, agrees with its 0.52989(1) Ha. The Hamiltonian prints the uniform-background constant (Eq. (1) 'the constant is the term due to the uniform background of opposite charge', lines 116-123) and Ewald sums (lines 240-241), so the Madelung term is included.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:cond-mat/9803092v1 (qmbl sources/cond-mat-9803092.txt, pypdf text; only version on arXiv), independent parse of Tables II and III by line; APS journal copy not read (arXiv only)",
+          "location": "Table III, row N = 114, column rs = 1 (txt line 658)",
+          "reported_as": "1.2079(5) Ry per electron",
+          "conversion": "1.2079 Ry/e x 114 / 2 = 68.8503 Ha; sigma 5 in last digit x 114/2 = 0.0285 Ha",
+          "note": "Eq. (1) H in Ry with length unit a = rs a0, '+ constant' from the uniform background; Ewald sums for the Coulomb potential; N electrons in a cube with periodic boundary conditions (sc); N = 114 is a Gamma-point closed shell (twist not stated, inferred from the shell numbers 54, 66, 114, 162, 246). The Madelung/background term is printed: Eq. (1) H in Ry 'The constant is the term due to the uniform background of opposite charge' (lines 116-123) with 'The Ewald method is used for the Coulomb potential' (lines 240-241). VMC with the stated trial function: variational. No duplicate on the instance: Pescia et al.'s own FN-DMC (SJ) on sc_54 rs = 5 prints the same -0.07867 Ha/e (Appendix F, their own run), an agreement of two computations, not a quote.",
+          "source_entry": "SP7-heg3d-tfising#0"
+        }
+      },
+      "corrections": [
+        {
+          "field": "verified.note",
+          "edit": [
+            ", 0.0376 Ha below QMBL's HF energy 0.569245.",
+            ". The Hamiltonian prints the uniform-background constant (Eq. (1) 'the constant is the term due to the uniform background of opposite charge', lines 116-123) and Ewald sums (lines 240-241), so the Madelung term is included."
+          ],
+          "location": "sources/cond-mat-9803092.txt lines 116-123, 240-241",
+          "version_read": "sources/cond-mat-9803092.txt (arXiv text)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-12-01",
+          "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. Since 2026-12-01 that energy is used only to convert a printed correlation energy to a total (RULES.md 5, 12.3), never as evidence of a convention, so the printed passage that states the convention replaces it. Wording only; no number changes.",
+          "source_entry": "hf-notes-2026-12-01 cond-mat/9803092 1",
+          "from": "Table III, row N=114, rs=1.0; sources/cond-mat-9803092.txt line 658; printed in Ry per electron; version read: arXiv text (sources/cond-mat-9803092.txt), Tables II and III; APS copy not read | Ry per electron (converted × 1/2), N electrons in a cube with periodic boundary conditions (simple cubic). Checked against arXiv:0801.0518 on the same instance: the fixed-node DMC energy with backflow nodes, 1.0601(2) Ry = 0.53005 Ha at N = 54, rs = 1, agrees with its 0.52989(1) Ha, 0.0376 Ha below QMBL's HF energy 0.569245.",
+          "to": "Table III, row N=114, rs=1.0; sources/cond-mat-9803092.txt line 658; printed in Ry per electron; version read: arXiv text (sources/cond-mat-9803092.txt), Tables II and III; APS copy not read | Ry per electron (converted × 1/2), N electrons in a cube with periodic boundary conditions (simple cubic). Checked against arXiv:0801.0518 on the same instance: the fixed-node DMC energy with backflow nodes, 1.0601(2) Ry = 0.53005 Ha at N = 54, rs = 1, agrees with its 0.52989(1) Ha. The Hamiltonian prints the uniform-background constant (Eq. (1) 'the constant is the term due to the uniform background of opposite charge', lines 116-123) and Ewald sums (lines 240-241), so the Madelung term is included."
+        },
+        {
+          "field": "verified.second_read.note",
+          "edit": [
+            "Energy below QMBL's HF energy by a plausible correlation energy, so the background/Madelung term is included.",
+            "The Madelung/background term is printed: Eq. (1) H in Ry 'The constant is the term due to the uniform background of opposite charge' (lines 116-123) with 'The Ewald method is used for the Coulomb potential' (lines 240-241)."
+          ],
+          "location": "sources/cond-mat-9803092.txt lines 116-123, 240-241",
+          "version_read": "sources/cond-mat-9803092.txt (arXiv text)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-12-01",
+          "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. Since 2026-12-01 that energy is used only to convert a printed correlation energy to a total (RULES.md 5, 12.3), never as evidence of a convention, so the printed passage that states the convention replaces it. Wording only; no number changes.",
+          "source_entry": "hf-notes-2026-12-01 cond-mat/9803092 2",
+          "from": "Eq. (1) H in Ry with length unit a = rs a0, '+ constant' from the uniform background; Ewald sums for the Coulomb potential; N electrons in a cube with periodic boundary conditions (sc); N = 114 is a Gamma-point closed shell (twist not stated, inferred from the shell numbers 54, 66, 114, 162, 246). Energy below QMBL's HF energy by a plausible correlation energy, so the background/Madelung term is included. VMC with the stated trial function: variational. No duplicate on the instance: Pescia et al.'s own FN-DMC (SJ) on sc_54 rs = 5 prints the same -0.07867 Ha/e (Appendix F, their own run), an agreement of two computations, not a quote.",
+          "to": "Eq. (1) H in Ry with length unit a = rs a0, '+ constant' from the uniform background; Ewald sums for the Coulomb potential; N electrons in a cube with periodic boundary conditions (sc); N = 114 is a Gamma-point closed shell (twist not stated, inferred from the shell numbers 54, 66, 114, 162, 246). The Madelung/background term is printed: Eq. (1) H in Ry 'The constant is the term due to the uniform background of opposite charge' (lines 116-123) with 'The Ewald method is used for the Coulomb potential' (lines 240-241). VMC with the stated trial function: variational. No duplicate on the instance: Pescia et al.'s own FN-DMC (SJ) on sc_54 rs = 5 prints the same -0.07867 Ha/e (Appendix F, their own run), an agreement of two computations, not a quote."
+        }
+      ]
+    },
+    {
+      "energy": 68.25978,
+      "sigma": 0.00684,
+      "energy_variance": null,
+      "dof": 114,
+      "einf": null,
+      "v_score": null,
+      "method": "ph-AFQMC",
+      "ansatz": "RHF",
+      "method_detail": "RHF trial, time step 0.005 a.u., 2880 walkers; basis M=2109",
+      "method_as_published": "RHF+ph-AFQMC [RHF trial, time step 0.005 a.u., 2880 walkers; basis M=2109] (arXiv:1905.04361)",
+      "family": "AFQMC / GFMC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "Joonho Lee, Fionn D. Malone, Miguel A. Morales, An Auxiliary-Field Quantum Monte Carlo Perspective on the Ground State of the Dense Uniform Electron Gas: An Investigation with Hartree-Fock Trial Wavefunctions, J. Chem. Phys. 151, 064122, arXiv:1905.04361, doi:10.1063/1.5109572",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:1905.04361 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "0.59877(6)",
+        "note": "Table VI, rs=1.0; sources/1905.04361.txt line 676; printed in Ha per electron; version read: arXiv text in sources/; journal copy not read | Eq. (19) (txt line 210): H = T + Vee + E_M; txt lines 232-237: 'the Madelung energy E_M is included to account for the self-interaction of the Ewald sum under periodic boundary conditions. For simplicity we use the formula proposed by Schoof and co-workers' E_M ~ -2.837297 (3/4pi)^(1/3) N^(2/3)/rs (Eq. 22, txt line 238-239). So the Madelung term is included, but through the approximate closed form (Ref 76: T. Schoof, S. Groth, J. Vorberger, M. Bonitz, PRL 115, 130402 (2015)), not through a stated Ewald sum. No Hartree-Fock energy is printed. Reader's own check (python, scratch-R8/hf.py, NOT QM",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:1905.04361 (qmbl sources/1905.04361.txt, pypdf layout; v2 is the latest arXiv version); J. Chem. Phys. copy not read (arXiv only)",
+          "location": "Table VI (N = 114, M = 2109), rs = 1, Eh per electron",
+          "reported_as": "0.59877(6) Eh per electron",
+          "conversion": "0.59877 x 114 = 68.25978 Ha; sigma 0.00006000000000000001 x 114 = 0.00684",
+          "note": "Eq. (19) H = T + Vee + E_M; plane-wave basis of 2M spin orbitals, M = 2109; PBC, 'no twist averaging was performed' (Gamma), sc cell, closed shell; QMCPACK, time step 0.005 a.u., 2880 walkers; RHF trial: phaseless constraint, projected. Finite-basis value (no CBS extrapolation). The totals agree with independent methods on the same instance (N = 54, rs = 0.5: 3.22087(2) vs i-FCIQMC 3.22086(2), FN-DMC-BF 3.22112(4)), so the Madelung term is the standard one even though Eq. (22) as printed lacks a factor 1/2 if read in hartree. Table VI caption quotes Kwon et al.'s VMC (SJ) 0.60395(25) Eh/e, which is the Kwon row already on this instance, not a Lee row. Record row: re-read energy, sigma, N, rs, basis and column; the paper produced the number.",
+          "source_entry": "SP7-heg3d-tfising#133"
+        }
+      },
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "QMCPACK",
+            "version": null,
+            "url": "https://qmcpack.org/"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "Unless otherwise noted, the AFQMC calculations in this work were performed by a development version of QMCPACK87. PAUXY88 was also used in the initial testing stages. Unless noted otherwise, AFQMC results below are obtained using QMCPACK. ... ph-AFQMC calculations were performed using the development version of QMCPACK.",
+          "location": "arXiv:1905.04361 (sources/1905.04361.txt), Sec. III Computational Details ... caption of Table IV",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/libraries-2026-10-22.json"
+        }
+      }
+    }
+  ]
+}
