@@ -1,0 +1,65 @@
+{
+  "out": [
+    {
+      "path": "data/tJ/ladder-3x6_18_A_h2_J0.5.json",
+      "pin": "f4577febed74d0841b9dcf6b06b3437c5a661393",
+      "live": "f4577febed74d0841b9dcf6b06b3437c5a661393",
+      "match": true,
+      "params": {
+        "t": 1,
+        "J": 0.5,
+        "N_up": 8,
+        "N_dn": 8,
+        "nn_term": true
+      },
+      "rows": [
+        {
+          "energy": -11.8068,
+          "method": "ED",
+          "sigma": null
+        }
+      ]
+    },
+    {
+      "path": "data/tJ/honeycomb-flake24_24_O_h2_J0.333333.json",
+      "pin": "0703203927f0f0364daa460548a6c4db992abda2",
+      "live": "0703203927f0f0364daa460548a6c4db992abda2",
+      "match": true,
+      "params": {
+        "t": 1,
+        "J": 0.3333333333333333,
+        "N_up": 11,
+        "N_dn": 11,
+        "nn_term": true
+      },
+      "rows": [
+        {
+          "energy": -7.166,
+          "method": "VMC",
+          "sigma": null
+        },
+        {
+          "energy": -8.892,
+          "method": "VMC",
+          "sigma": null
+        },
+        {
+          "energy": -9.552,
+          "method": "VMC",
+          "sigma": null
+        },
+        {
+          "energy": -9.94466666667,
+          "method": "ED",
+          "sigma": null
+        }
+      ]
+    }
+  ],
+  "old": [
+    "tJ/ladder-3x6_18_A_h2_J0.5,-788/1125,-1576/125,-0.7004444444444444,-12.608,18,TJ-FULLWIDTH-LADDER-NULL,ready; strict independently verified finite full-width ladder lower,Exact finite full-width periodic and antiperiodic t-J ladder lower improvements,7263,2,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7263"
+  ],
+  "upper": [],
+  "lowerSHA": "72d131194853b04271198ed49f5c2aa1d1f9c32f",
+  "upperSHA": "cfcc56b1ce92e4b548d3c4ca3ab22217a7ed523b"
+}

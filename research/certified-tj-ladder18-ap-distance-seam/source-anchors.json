@@ -1,0 +1,78 @@
+{
+  "head": "8b4ca646e38dd32827db0989be47f35241042d25",
+  "upperSHA": "cfcc56b1ce92e4b548d3c4ca3ab22217a7ed523b",
+  "upperMatching": [],
+  "lowerSHA": "a22a3d956eb5403df36ef4ab74e2474100e3198e",
+  "lower": [
+    "tJ/ladder-3x6_18_A_h2_J0.5,-788/1125,-1576/125,-0.7004444444444444,-12.608,18,TJ-FULLWIDTH-LADDER-NULL,ready; strict independently verified finite full-width ladder lower,Exact finite full-width periodic and antiperiodic t-J ladder lower improvements,7263,2,bdfa850ec8008dcf8708de805f791f7dd26f35c7,https://github.com/jjoshua2/open-problems/blob/827de1d9a15452c475768a1bda429090c8625699/CERTIFIED_LOWER_BOUNDS.md#L7263"
+  ],
+  "physicalSHA": "1f0b9f474198e0608ea06125d7dfcfa3b89c24c6",
+  "physical": [
+    "- t-J finite 31 actual square/rectangular/ladder/tilted instances: exact plaquette projected-CAR circulation-square inequalities, one-hole sector C²≤3+P(S=3/2), C²+(2/3)ΣP_s≤4; two-hole C²≤4+4P(S=0). Here a conditional moment above thresholds implies occupied-spin multiplet weight, not that a ground state actually reaches those moments. Exact 81-state Schur proof, independently rebuilt quotient geometry, seams and vacancy-path integer Collatz majorants; 4 strictly improved caps, including 8×8 O H1 16→14.8189752 and 3×6 AP H1 16→12. All fixed-hole states; conditioning on plaquette hole count, not a particular hole position. No claim of spontaneous current, phase or cat-state exclusion. Two honeycomb rows outside square-plaquette scope, and t2/t3 only NN current. [Proof and independent audit](research/certified-tj-plaquette-current)."
+  ],
+  "claimSHA": "7dc22ff9c37f77b0a59895df318b52fe382604d4",
+  "source": [
+    {
+      "path": "data/tJ/ladder-3x6_18_A_h2_J0.5.json",
+      "pin": "f4577febed74d0841b9dcf6b06b3437c5a661393",
+      "live": "f4577febed74d0841b9dcf6b06b3437c5a661393",
+      "params": {
+        "t": 1,
+        "J": 0.5,
+        "N_up": 8,
+        "N_dn": 8,
+        "nn_term": true
+      },
+      "rows": [
+        {
+          "energy": -11.8068,
+          "method": "ED",
+          "sigma": null,
+          "detail": "Lanczos"
+        }
+      ],
+      "lattice": "ladder-3x6",
+      "boundary": "A"
+    },
+    {
+      "path": "data/tJ/honeycomb-flake24_24_O_h2_J0.333333.json",
+      "pin": "0703203927f0f0364daa460548a6c4db992abda2",
+      "live": "0703203927f0f0364daa460548a6c4db992abda2",
+      "params": {
+        "t": 1,
+        "J": 0.3333333333333333,
+        "N_up": 11,
+        "N_dn": 11,
+        "nn_term": true
+      },
+      "rows": [
+        {
+          "energy": -7.166,
+          "method": "VMC",
+          "sigma": null,
+          "detail": "two-hole Bloch-wave-like state, m = 0"
+        },
+        {
+          "energy": -8.892,
+          "method": "VMC",
+          "sigma": null,
+          "detail": "two-hole phase-string state, m = ±1"
+        },
+        {
+          "energy": -9.552,
+          "method": "VMC",
+          "sigma": null,
+          "detail": "two-hole phase-string state, m = ±1, with longitudinal spin-polaron factor"
+        },
+        {
+          "energy": -9.94466666667,
+          "method": "ED",
+          "sigma": null,
+          "detail": ""
+        }
+      ],
+      "lattice": "honeycomb-flake24",
+      "boundary": "O"
+    }
+  ]
+}

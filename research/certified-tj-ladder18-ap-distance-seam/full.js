@@ -1,0 +1,10 @@
+function fullSpin(frozen=null){const W=3,L=6,N=18,id=(x,y)=>((x+6)%6)*3+y,edges=[];for(let x=0;x<L;x++)for(let y=0;y<W;y++){let i=id(x,y);edges.push([i,id(x+1,y)]);if(y<2)edges.push([i,i+1]);}
+const pc=x=>{let n=0;while(x){x&=x-1;n++}return n},canon=(i,j)=>{let min=Infinity;for(let dx=0;dx<6;dx++)for(let sx of [-1,1])for(let sy of [-1,1]){let f=n=>id((sx*Math.floor(n/3)+dx+6)%6,sy===1?n%3:2-n%3),a=f(i),b=f(j);min=Math.min(min,18*Math.min(a,b)+Math.max(a,b));}return min};
+let masks=[],idx=new Int32Array(1<<16).fill(-1);for(let n=0;n<(1<<16);n++)if(pc(n)===8){idx[n]=masks.length;masks.push(n)}
+let reps=new Set,rows=[],weights={},all=[];for(let i=0;i<N;i++)for(let j=i+1;j<N;j++){let k=canon(i,j);all.push([i,j,k]);if(reps.has(k))continue;reps.add(k);let a=Math.floor(k/18),b=k%18,sites=Array.from({length:N},(_,i)=>i).filter(i=>i!==a&&i!==b),loc=new Map(sites.map((s,t)=>[s,t])),ed=edges.filter(e=>e.every(s=>loc.has(s))).map(e=>e.map(s=>loc.get(s)));
+let starts=[],links=[],deg=[];for(let n of masks){starts.push(links.length);let c=0;for(let [u,v]of ed){if(((n>>u)^(n>>v))&1){c++;links.push(idx[n^(1<<u)^(1<<v)])}}deg.push(c)}starts.push(links.length);let v;if(frozen){v=frozen[k].map(BigInt);if(v.length!==masks.length||v.some(x=>x<=0n))throw Error('weights')}else{let q=new Float64Array(masks.length).fill(1),w=new Float64Array(masks.length);for(let it=0;it<360;it++){let mx=0;for(let i=0;i<q.length;i++){let v=(20+deg[i])*q[i];for(let t=starts[i];t<starts[i+1];t++)v+=q[links[t]];w[i]=v;mx=Math.max(mx,v)}for(let i=0;i<q.length;i++)w[i]/=mx;[q,w]=[w,q]}v=Array.from(q,x=>BigInt(Math.max(1,Math.round(x*1e12))))}
+let p=0n,r=1n;for(let i=0;i<v.length;i++){let s=BigInt(deg[i])*v[i];for(let t=starts[i];t<starts[i+1];t++)s+=v[links[t]];if(s*r>v[i]*p){p=s;r=v[i]}}
+let cap=(p*1000000000n+r-1n)/r;for(let i=0;i<v.length;i++){let s=BigInt(deg[i])*v[i];for(let t=starts[i];t<starts[i+1];t++)s+=v[links[t]];if(s*1000000000n>cap*v[i])throw Error('row')}
+rows.push({key:k,holes:[a,b],edges:ed.length,n:masks.length,cap:String(cap)});weights[k]=v.map(String);}
+return {rows,all,weights};}
+module.exports=fullSpin;

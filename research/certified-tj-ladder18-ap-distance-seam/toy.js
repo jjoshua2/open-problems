@@ -1,0 +1,7 @@
+function toy(pairTJ){
+let states=[],v=[];for(let i=0;i<3;i++)for(let j=0;j<3;j++)if(i!==j){states.push((1<<(2*i))|(1<<(2*j+1)));v.push(String((i+j)%2?i+j+2:-i-j-2))}
+let q={states,v,edges:[[0,1],[1,2]]},p=new Map(states.map((z,i)=>[z,BigInt(v[i])])),G=[...p.values()].reduce((s,x)=>s+x*x,0n);const pc=n=>{let k=0;while(n){n&=n-1;k++}return k};
+function literal(A,edges){let R=new Map,add=(n,z)=>R.set(n,(R.get(n)||0n)+z);for(let [n,x]of A){for(let [i,j,t]of edges){let a=n>>(2*i)&3,b=n>>(2*j)&3;if(a&&b&&a!==b){add(n,-2n*x);add(n^(3<<(2*i))^(3<<(2*j)),2n*x)}else if(!!a!==!!b){let s=a?i:j,d=a?j:i,k=(a||b)===1?0:1,src=2*s+k,dst=2*d+k,z=pc(n&((1<<src)-1));let n2=n^(1<<src);z+=pc(n2&((1<<dst)-1));add(n2^(1<<dst),BigInt(-8*t*(z%2?-1:1))*x);}}}return R}
+function dot(A,B){let s=0n;for(let [n,x]of A)s+=x*(B.get(n)||0n);return s}
+q.G=String(G);q.E=String(dot(p,literal(p,[[0,1,1],[1,2,1]])));let m=pairTJ(q,[[2,0,1],[0,2,-1]]),psi=new Map;for(let [a,x]of p)for(let[b,y]of p)psi.set(a|(b<<6),x*y);let seam=[[2,3,1],[0,5,-1]],ed=[[0,1,1],[1,2,1],[3,4,1],[4,5,1],...seam];let basis=[psi,...seam.map(e=>new Map([...literal(psi,[e])].map(([s,x])=>[s,-x])))];let g=basis.map(a=>basis.map(b=>String(dot(a,b)))),h=basis.map(a=>basis.map(b=>String(dot(a,literal(b,ed)))));if(JSON.stringify(g)!==JSON.stringify(m.G)||JSON.stringify(h)!==JSON.stringify(m.H))throw Error('literal CAR mismatch');return{q,g,h}}
+module.exports=toy;

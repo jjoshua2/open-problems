@@ -1,0 +1,23 @@
+{
+  "author": "176693533d30e84512d9510949f4d347a7e32b80",
+  "status": "independent PASS",
+  "files": {
+    "audit": "108e46a5263550cba7ab564015d7479a63f23f0e",
+    "pair": "cf984a84c66a4b621e7ea4c80a53eb8597bbcfc0",
+    "pairRows": "c492f62a1019c5ea5059516571d39203bb0c9ba3",
+    "bracket": "ed52278f6613a18f2224032f960783528936d9db",
+    "bracketRows": "df007fd7a4143215935b3835ee5b47c7a1653df6",
+    "spin": "48e4d856af7f41e454ed57bbf220fe0e893ca71b",
+    "spinRows": "37d2ddeae49f2f1a096c36f9488afbe778f7b7f9",
+    "geometry": "355b57af6cf6a81377350869c0ada33ad7f5afda",
+    "geometryRows": "a88c7d5573673f1e4e98f74d3c92e37135ff64ac",
+    "tilt": "a6d95b7b8a01a4c68c450361dfc31aa0838d1ec9",
+    "tiltRows": "150d76a3ec06ec299231f50e04b152cebe72b9de",
+    "sources": "7dc7308cfd18144313898de38d636ff297515fe2"
+  },
+  "fragmentRows": 8316,
+  "fullRows": 180180,
+  "masks": 153,
+  "upperTotal": "-11338774754340/1000000000000",
+  "thermalLast": "1/8"
+}
