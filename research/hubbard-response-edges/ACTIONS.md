@@ -4,6 +4,8 @@
 
 [Design](https://github.com/jjoshua2/open-problems/blob/f936ba683ac94d2b4a7a045228f254ff3da6a9c0/research/hubbard-response-edges/ACTION_DESIGN.md) · [Fit frozen on the first 6×16 bridge](https://github.com/jjoshua2/open-problems/blob/0d769807692c68bd0584dfb56a473ce27992be99/research/hubbard-response-edges/bare_coeff.csv) · [Trial table](bare_test.csv) · [Follow-up design](ACTION_FOLLOWUP.md) · [Full verifier attempt on the raw triple](triple-pair/README.md)
 
+For a different way to use the full mixed action, see [the cancellation tests](ENVELOPE.md). The larger amplitude change near a small projected sum helped more than the sign change itself on the archived draws.
+
 ## What transferred
 
 A positive gain is reference minus trial, in millionths of t/site. The [tables](bare_test.csv) store the opposite sign in t/site. Each ± gives one whole-chain jackknife standard error, conditional on the frozen coefficients. Each column uses 3,200 draws over 40 chains and 800 sampled hops. These are the **same 9,600 draws** as [BRIDGE](BRIDGE.md), with additional calculations on their configurations. The repeat and the larger cell were left out of the fit. Other analyses on them were already known.

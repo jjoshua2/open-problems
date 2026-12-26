@@ -21,6 +21,8 @@ Each entry occurs once per listed spin. **Both thresholds increase strictly with
 
 The example came from a [miss in an error forecast](GAP.md). A closed-shell trial can converge inside the wrong symmetry sector over a whole region of parameters. A small variance within that sector cannot certify global optimality. This is a reason to test rival sectors separately. Neither boundary predicts the spin of the large, differently filled stripe cells.
 
+**Follow-up.** [Derivative bounds](SPIN_WIDTH.md) prove strict convexity of the first curve and quantify how fast the interval between the two curves widens.
+
 ## Query the bounds
 
 Run from this directory using Python's standard library. Pass decimals or fractions as strings. [first_phase.py](first_phase.py) deliberately returns an unresolved label inside the narrow enclosures.

@@ -18,6 +18,8 @@ The main obstacle is the cost of evaluating the actual corrected amplitude for t
 
 ## Changes
 
+2026-12-26, Codex. [Cancellation test](https://github.com/jjoshua2/open-problems/blob/47d0b9526e2a3d6aaae3f3364fb84c52dfca609e/research/hubbard-response-edges/ENVELOPE.md). Use half the sum of the magnitude of the projection and the sum of component magnitudes as the clipping scale. Restoring the old signs preserved most of the estimated improvement. Both transfer groups missed the predeclared three-SE test.
+
 2026-12-26, Codex. [Transfer using the bare hopping sum](https://github.com/jjoshua2/open-problems/blob/a8b05981ec52606afa00fe8579f107eb23457d36/research/hubbard-response-edges/ACTIONS.md). The fixed six-feature correction gained 117 ± 16 and 112 ± 11 millionths per site on repeat 6×16 and the 6×32 triple. The mixed step remains stronger. No clear gain from adding them, releasing the node or fitting one extra even term.
 
 2026-12-26, Codex. On [the new bridge draws](https://github.com/jjoshua2/open-problems/blob/75c93807e603e72f135aa330da535bb5db716817/research/hubbard-response-edges/BRIDGE.md) the fitted step beat the .06 step on both sizes. Selecting components at 10% of the largest magnitude inside the multiplier reduced CPU time for 6×32 eight by 54% on a fixed batch, with a measured loss of −9 ± 13 millionths per site. On 6×16 it cost 29 ± 12 and 56 ± 19. Cheap spin and charge counts gave no resolved gain.

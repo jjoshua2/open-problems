@@ -17,6 +17,8 @@ Everything here is the square-lattice Hubbard model with t = 1, U = 8, no t' and
 
 On 40 rows per cell the [prototype](research/hubbard-response-edges/bare_candidate.log) took about half the process CPU time of the mixed-step amplitude. It still visits every legal hop. Adding the two corrections showed no clear extra gain. The sign-changing direction, smooth cutoff and control variates also missed their tests.
 
+**A more promising step near cancellation.** In [three archived comparisons](research/hubbard-response-edges/ENVELOPE.md), using half the sum of the absolute parent and the sum of absolute components to limit the step added 98 ± 35, 109 ± 59 and 19 ± 9 millionths per site over mixed. Restoring the old signs preserved most of the gain. Both transfer groups missed the three-SE target. [A fresh comparison](research/hubbard-response-edges/ENVELOPE_REPEAT.md) is separate from the full raw triple run.
+
 ## Comparing stripe positions on identical samples, 26 December 2026
 
 **Keep the 6×32 weighted triple as the first practical candidate.** On [9,600 new draws](research/hubbard-response-edges/BRIDGE.md), matched comparisons favored three positions over #287’s one by .000217(28) per site. Eight gained another .000053(39) over three, short of the three-SE test. On 6×16 all eight beat four even positions by .000055(4). The earlier direct result below uses different draws.
@@ -54,6 +56,8 @@ The largest forecasting miss revealed a second example. On a periodic 4×3 cell 
 The [zero-residual selection error](research/hubbard-response-edges/RIVAL.md) on the same torus at t′ = −.35 led to a [second complete sequence and a continuous saturation curve](research/hubbard-response-edges/SATURATION.md). At −.35 the two crossings are near 3.070824 and 6.064296. For every −.35 ≤ t′ ≤ −.30, a rational formula brackets saturation to width 10⁻¹⁴ in U. At U = 8 spin 3 gives way to spin 2 at t′ ≈ −.327822043593 as t′ increases. [Query the curve](research/hubbard-response-edges/sat_uniform.py) using only Python and the [coefficient table](research/hubbard-response-edges/sat_functions.csv). The occupancy is six electrons on 12 sites throughout.
 
 The [first transition is now enclosed too](research/hubbard-response-edges/FIRST_CURVE.md), to width 2 × 10⁻¹⁵ in U for that entire hopping interval. The sequence is always 0 → 2 → 3. At U = 6 the spin is always 2. Use [the two-curve query](research/hubbard-response-edges/first_phase.py) to test any point in the interval. This proof is for the six-electron torus only.
+
+[The intervening spin-2 interval widens strictly](research/hubbard-response-edges/SPIN_WIDTH.md) as t′ increases on this torus. Its width in U grows by more than .348 for any .01 increase in t′ in that range. The first threshold is strictly convex as well.
 
 Across [273 small controls](research/hubbard-response-edges/SPIN_SCAN.md), trying other total spins improved the two-step single-product start on 136, cutting mean error from .03770 to .00915 per site. On the 36 earlier tied test cases the full shell still won 24 times and the full-shell two-hop basis won all 36. Eighteen matches have an analytic explanation for four electrons with both boundaries antiperiodic.
 

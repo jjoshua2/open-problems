@@ -8,6 +8,8 @@
 
 [The bare-action correction](ACTIONS.md) costs about half as much as the mixed step in a small standalone timing test. It gained 117 ± 16 on repeat 6×16 and 112 ± 11 on 6×32 in millionths of t/site. These reuse the archived bridge draws. The full mixed step gives the larger matched gain. See the same report for the unsuccessful sign-changing and smooth-cutoff trials.
 
+[Changing the correction near cancellation](ENVELOPE.md) produced lower central estimates than mixed, with no clear benefit from flipping signs themselves. These are reused samples. See [the new draw plan](ENVELOPE_REPEAT.md).
+
 ## How many stripe positions to use
 
 [Matched comparisons and limits](BRIDGE.md) favor using the weighted 6×32 triple for the next full verification. On 6×16 the eight positions have a resolved edge over four. The fitted step helped across seeds, while a stronger response ratio failed the two-cell test. See [the arrays and checks](BRIDGE_REPLAY.md) and [timings for selective evaluation](selected_timing.log). The 6×16 first seed and the preplanned longer repeat are shown separately. The [earlier direct test](DIRECT.md) below remains the absolute comparison for the raw triple.
@@ -31,6 +33,8 @@ The [three-action estimator](SUBSET.md) samples the components needed for the en
 The [forecast test](GAP.md) covered 108 new exact-diagonalization references. Its largest miss led to the [complete 4×3 spin sequence](CROSSINGS.md), with two certified crossings. The [spin scan](SPIN_SCAN.md) compared starting sectors on 273 cases. An [error lower bound](ERROR_FLOOR.md) shows when the original forecast is already contradicted by a competitor.
 
 The [exact competitor at −.35](RIVAL.md) led to the [complete spin sequence there and a saturation formula](SATURATION.md). On this six-electron torus, the midpoint of the two endpoint thresholds overestimates saturation at −.325 by .49859 in U. The [complete two-curve result](FIRST_CURVE.md) extends 0 → 2 → 3 to every hopping in [−.35,−.30]. Run `python first_phase.py -0.325 6` for the ground spin or `python first_uniform.py -0.325` for the lower transition.
+
+The [derivative checks](SPIN_WIDTH.md) show that both boundaries curve upwards and the spin-2 interval grows strictly as diagonal hopping increases.
 
 ## Original bounded-step test
 
