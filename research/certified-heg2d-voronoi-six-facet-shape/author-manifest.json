@@ -1,0 +1,21 @@
+{
+  "status": "author exact pending independent peer",
+  "scope": "compatible triangular TDL-first dilute expected tagged six-facet simultaneous geometry and near-shell",
+  "files": {
+    "selection.json": "793241e40e725c1a894478176f5ec120b2695ce2",
+    "prior-voronoi-rows.json": "808b947f6c81a814eebfac9f395dc723a94d9787",
+    "prior-voronoi-sources.json": "bb96580e413a225610c9110ebec8ef264f670fa7",
+    "prior-audit.md": "3cdffa66020830ef8f2f268c08c00f0b31d45f1c",
+    "README.md": "a8fbc7bbc70b0405599a76822a46390a4f420d16",
+    "verify.js": "eaa09a4e2bedf9d33ab0eabb7e716958c8e32e6c",
+    "rows.json": "f9137a1e84c5792bdbc559b24a8184fe3bc5eb07",
+    "geometry-control.js": "81612986b344d88a8d3d0229ab6bddacd5ab8f2c",
+    "geometry-control.json": "2892a02d05e860d68b5e42ceed34592c30fccc17"
+  },
+  "shapeFraction": "8552593214096749/20000000000000000",
+  "jointShell": "7393775485496749/20000000000000000",
+  "strictRows": 6,
+  "nonwin": 1,
+  "priorAuthor": "e4a8451b857c351b5b3a2962044aec4736d9171a",
+  "priorPeer": "0dc671c5d6ba22b3cfe1b1fbb9718b75b9c6a29f"
+}

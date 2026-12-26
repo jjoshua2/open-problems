@@ -1,0 +1,50 @@
+[
+  {
+    "path": "research/certified-heg2d-singular-pair-harmonic-nearest/certificates.json",
+    "ref": "70eb9666cb0c196c3d15b3c0a424956454081b5d",
+    "sha": "eecfa88e58b65163f68f071f68aa6bd6172d772d",
+    "match": true
+  },
+  {
+    "path": "research/certified-heg2d-singular-pair-harmonic-nearest/certificates.json",
+    "ref": "research-index",
+    "sha": "eecfa88e58b65163f68f071f68aa6bd6172d772d",
+    "match": true
+  },
+  {
+    "path": "research/certified-heg2d-singular-pair-harmonic-nearest/independent/INDEPENDENT_AUDIT.md",
+    "ref": "70eb9666cb0c196c3d15b3c0a424956454081b5d",
+    "sha": "75b8af27ddb33ff55394259f53749a0c23dacfe1",
+    "match": true
+  },
+  {
+    "path": "research/certified-heg2d-singular-pair-harmonic-nearest/independent/INDEPENDENT_AUDIT.md",
+    "ref": "research-index",
+    "sha": "75b8af27ddb33ff55394259f53749a0c23dacfe1",
+    "match": true
+  },
+  {
+    "path": "research/certified-heg2d-tail-safe-dual-coordination/INDEPENDENT_AUDIT.md",
+    "ref": "70eb9666cb0c196c3d15b3c0a424956454081b5d",
+    "sha": "9def9be5bbf7774163ad03e2e9b5a82854eec06e",
+    "match": true
+  },
+  {
+    "path": "research/certified-heg2d-tail-safe-dual-coordination/INDEPENDENT_AUDIT.md",
+    "ref": "research-index",
+    "sha": "9def9be5bbf7774163ad03e2e9b5a82854eec06e",
+    "match": true
+  },
+  {
+    "path": "research/certified-heg2d-airr-positive-neighbor-shell/README.md",
+    "ref": "70eb9666cb0c196c3d15b3c0a424956454081b5d",
+    "sha": "92caceda64bcc1897cf4c44ef003a9a5ab92bfba",
+    "match": true
+  },
+  {
+    "path": "research/certified-heg2d-airr-positive-neighbor-shell/README.md",
+    "ref": "research-index",
+    "sha": "92caceda64bcc1897cf4c44ef003a9a5ab92bfba",
+    "match": true
+  }
+]

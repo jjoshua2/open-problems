@@ -1,0 +1,31 @@
+{
+  "criterion": "L>2Rmax; triangular L²/a²=N, square L²/a²=N√3/2",
+  "Rmax": "742/625",
+  "rows": [
+    {
+      "N": 2,
+      "triangularDistinctGuard": false,
+      "squareDistinctGuard": false
+    },
+    {
+      "N": 5,
+      "triangularDistinctGuard": false,
+      "squareDistinctGuard": false
+    },
+    {
+      "N": 6,
+      "triangularDistinctGuard": true,
+      "squareDistinctGuard": false
+    },
+    {
+      "N": 7,
+      "triangularDistinctGuard": true,
+      "squareDistinctGuard": true
+    },
+    {
+      "N": 8,
+      "triangularDistinctGuard": true,
+      "squareDistinctGuard": true
+    }
+  ]
+}

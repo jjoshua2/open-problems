@@ -1,0 +1,51 @@
+{
+  "scope": "Existing audited Voronoi full-cell area penalty; six-sided facet-normal angular gap, support distance, tagged nearest relative to hypothetical triangular a. No actual lattice or phase.",
+  "priorAuthor": "e4a8451b857c351b5b3a2962044aec4736d9171a",
+  "priorPeer": "0dc671c5d6ba22b3cfe1b1fbb9718b75b9c6a29f",
+  "priorRegistered": "70eb9666cb0c196c3d15b3c0a424956454081b5d",
+  "selected": {
+    "angleDeviationDeg": 25,
+    "facetExcess": "3/25",
+    "nearestLow": "47/50",
+    "nearestHigh": "53/50"
+  },
+  "controls": [
+    {
+      "angleDeviationDeg": 15,
+      "facetExcess": "3/25",
+      "nearestLow": "47/50",
+      "nearestHigh": "53/50"
+    },
+    {
+      "angleDeviationDeg": 20,
+      "facetExcess": "1/10",
+      "nearestLow": "47/50",
+      "nearestHigh": "53/50"
+    },
+    {
+      "angleDeviationDeg": 22,
+      "facetExcess": "11/100",
+      "nearestLow": "47/50",
+      "nearestHigh": "53/50"
+    },
+    {
+      "angleDeviationDeg": 24,
+      "facetExcess": "3/25",
+      "nearestLow": "47/50",
+      "nearestHigh": "53/50"
+    },
+    {
+      "angleDeviationDeg": 26,
+      "facetExcess": "3/25",
+      "nearestLow": "47/50",
+      "nearestHigh": "53/50"
+    },
+    {
+      "angleDeviationDeg": 25,
+      "facetExcess": "1/10",
+      "nearestLow": "19/20",
+      "nearestHigh": "21/20"
+    }
+  ],
+  "notes": "Proposal screen from approximate scalar costs prior to exact arithmetic. No claim of global optimizer. Keep angular tighter and radial/nearest tighter nonwins. Only inherited compatible triangular TDL-first dilution numerical scope."
+}

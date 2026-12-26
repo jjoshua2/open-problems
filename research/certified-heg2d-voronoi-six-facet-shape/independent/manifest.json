@@ -1,0 +1,13 @@
+{
+  "status": "independent PASS",
+  "author": "2f7bbf94d5c83dd8cf3b21c00c8263af3a308212",
+  "audit": "e2eb51f30dd3e94a473cecbebb3fe312d8b23999",
+  "alternate": "51404c1e0e47806e38f17467cf76cbe393051285",
+  "rows": "8b60cdb1f12e569b9ee17b5c3d3f3f084d391a94",
+  "sources": "ade10b6e82c0d4aecf7a4d0c50d99349f67c3915",
+  "shapeFraction": "8552593214096749/20000000000000000",
+  "shellFraction": "7393775485496749/20000000000000000",
+  "strict": 6,
+  "nonwin": 1,
+  "scope": "same compatible triangular TDL-first dilute expected tagged shape+shell, no actual phase"
+}
