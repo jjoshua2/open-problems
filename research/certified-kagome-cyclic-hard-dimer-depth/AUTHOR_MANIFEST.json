@@ -1,0 +1,12 @@
+{
+  "status": "author frozen, peer pending",
+  "files": {
+    "README.md": "cc1b51ba5364fdc1f58bc5cc669d2b8437556a53",
+    "verify.js": "f974156ac04a6e03a698b973e807b3f787a08316",
+    "rows.json": "416dcccc0f03b20aa6517c991d10731fe9a379f8",
+    "sources.json": "c6258fec875179c7eaff53d1aa4392fb60a2b846",
+    "physical.json": "6669775b44a3cd6c8d312ff48c7f823b244fa921",
+    "screen.json": "e78e72659f02b4a2189ec4140859c9a7543dddf3",
+    "prior-contractions.json": "5380344fa53b134d2ba1fe41c47cea9f4a0534c3"
+  }
+}

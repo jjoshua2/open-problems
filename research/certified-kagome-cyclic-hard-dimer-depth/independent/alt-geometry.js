@@ -1,0 +1,14 @@
+function altGeometry(L,A){
+ const N=3*L*L,site=(x,y,a)=>3*((((x%L)+L)%L)*L+((y%L)+L)%L)+a,adj=Array.from({length:N},()=>new Set()),edges=[],inc=Array(N).fill(0),edgeSet=new Set();
+ function tri(a){for(let i of a)inc[i]++;for(let i=0;i<3;i++)for(let j=i+1;j<3;j++){let u=a[i],v=a[j],k=Math.min(u,v)+","+Math.max(u,v);if(edgeSet.has(k))throw Error("duplicate triangle bond");edgeSet.add(k);edges.push([u,v]);adj[u].add(v);adj[v].add(u)}}
+ for(let x=0;x<L;x++)for(let y=0;y<L;y++){tri([site(x,y,0),site(x,y,1),site(x,y,2)]);tri([site(x,y,0),site(x-1,y,1),site(x,y-1,2)])}
+ if(!inc.every(x=>x===2)||!adj.every(x=>x.size===4)||edges.length!==2*N)throw Error("physical graph");
+ const unpack=i=>{let a=i%3,v=(i-a)/3,y=v%L,x=(v-y)/L;return{tx:Math.floor(x/2),ty:Math.floor(y/3),p:9*(x%2)+3*(y%3)+a}},n=L/2,ny=L/3;
+ let local=new Map(),seams=new Map(),outer=0,close=0;function put(m,k,v){if(!m.has(k))m.set(k,[]);m.get(k).push(v)}
+ for(let [i,j] of edges){let a=unpack(i),b=unpack(j);if(a.tx===b.tx&&a.ty===b.ty){put(local,a.tx+","+a.ty,[Math.min(a.p,b.p),Math.max(a.p,b.p)].join(":"));continue}if(a.ty!==b.ty){outer++;continue}if((b.tx-a.tx+n)%n!==1)[a,b]=[b,a];if((b.tx-a.tx+n)%n!==1)throw Error("tile adjacency");if(a.tx===n-1)close++;put(seams,a.tx+","+a.ty,a.p+":"+b.p);}
+ let l=A.g.tileEdges.map(([i,j])=>Math.min(i,j)+":"+Math.max(i,j)).sort().join(","),k=["10:0","13:2","13:3","16:5","16:6"].sort().join(",");if(local.size!==n*ny||seams.size!==n*ny||[...local.values()].some(v=>v.sort().join(",")!==l)||[...seams.values()].some(v=>v.sort().join(",")!==k))throw Error("local labels");
+ // independent connected subsets: union all seed root-containing sets, canonical isomorphism via DFS labeling
+ function canon(a){let v=0;function rec(p,remaining){if(!remaining.length){let z=0;for(let i=0;i<p.length;i++)for(let j=i+1;j<p.length;j++)z=z*2+Number(adj[p[i]].has(p[j]));if(v===null||z<v)v=z;return}for(let j=0;j<remaining.length;j++)rec([...p,remaining[j]],remaining.filter((_,k)=>k!==j))}v=null;rec([],a);return v}
+ let roots=[0,1,2],sets=roots.map(r=>new Set([String(r)])),out=[];for(let m=1;m<=5;m++){let union=new Set(sets.flatMap(x=>[...x])),classes=new Map();for(let k of union){let a=k.split(",").map(Number),code=canon(a);classes.set(code,(classes.get(code)||0)+1)}let counts=sets.map(x=>x.size);out.push({n:m,counts,rootedMultiplicity:counts.reduce((a,b)=>a+b,0),total:union.size,classes:[...classes].sort((a,b)=>a[0]-b[0])});sets=sets.map(x=>{let y=new Set();for(let s of x){let a=s.split(",").map(Number),outside=new Set(a.flatMap(i=>[...adj[i]]).filter(i=>!a.includes(i)));for(let j of outside)y.add([...a,j].sort((a,b)=>a-b).join(","))}return y})}
+ return{g:{L,N,n,ny,internal:27*local.size,selected:5*seams.size,closing:close,outer},census:{L,N,out,triangles:2*L*L,bonds:edges.length}};
+}

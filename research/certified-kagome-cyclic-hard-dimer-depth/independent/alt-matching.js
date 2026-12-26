@@ -1,0 +1,16 @@
+function altMatching(A){
+ const gcd=(a,b)=>{if(a<0n)a=-a;if(b<0n)b=-b;while(b)[a,b]=[b,a%b];return a},R=(a,b=1n)=>{if(typeof a==="string"&&a.includes("/"))[a,b]=a.split("/");a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let g=gcd(a,b);return[a/g,b/g]},add=(a,b)=>R(a[0]*b[1]+a[1]*b[0],a[1]*b[1]),mul=(a,b)=>R(a[0]*b[0],a[1]*b[1]),div=(a,b)=>R(a[0]*b[1],a[1]*b[0]),pow=(a,n)=>R(a[0]**BigInt(n),a[1]**BigInt(n)),str=x=>x.join("/"),ceil=(a,F)=>{let p=a[0]*F,q=p/a[1];return p>0n&&p%a[1]?q+1n:q};
+ let G=BigInt(A.G),E=BigInt(A.E),mat=A.outs[0],c=[146417n,110152n,97400n,81663n,89179n],B=0n,Q0=0n,Q1=0n,D=0n;for(let i=4;i>=0;i--)for(let j=4;j>=0;j--){let b=BigInt(mat.Bm[i][j]);B+=c[i]*c[j]*b;Q0+=c[i]*c[j]*BigInt(mat.Qm0[i][j]);Q1+=c[i]*c[j]*BigInt(mat.Qm1[i][j]);D-=c[j]*b}
+ let b=R(B,G*G*1000000n**2n),h=R(Q0+Q1,B),d=R(D,G*G*1000000n),e=R(E,G);
+ function lists(n,cyclic,cap){let M=[];function rec(i,used,chosen){if(i===n-(cyclic?0:1)){M.push(chosen);return}rec(i+1,used,chosen);let j=(i+1)%n;if(chosen.length<cap&&!used.has(i)&&!used.has(j))rec(i+1,new Set([...used,i,j]),[...chosen,i])}rec(0,new Set(),[]);return M}
+ function choose(n,k){let p=1;for(let i=1;i<=k;i++)p=p*(n-i+1)/i;return p}
+ function ray(n,cyclic,scale){let cap=n/3,M=lists(n,cyclic,cap),C=Array(cap+1).fill(0),T=Array(cap+1).fill(0),H=R(0),Z=R(0),pairs=0,near=0;
+ for(let a of M){let k=a.length;C[k]++;let norm=mul(pow(b,k),pow(scale,2*k));Z=add(Z,norm);H=add(H,mul(norm,add(mul(R(n-2*k),e),mul(R(k),h))))}
+ for(let i=0;i<M.length;i++)for(let j=i+1;j<M.length;j++){pairs++;let a=M[i],z=M[j],diff=[...a.filter(x=>!z.includes(x)),...z.filter(x=>!a.includes(x))],deg=Array(n).fill(0);for(let x of diff){deg[x]++;deg[(x+1)%n]++}let ends=deg.map((x,i)=>x===1?i:-1).filter(x=>x>=0);if(ends.length<2)throw Error("cycle component");let close=ends.length===2&&([1,n-1].includes(Math.abs(ends[0]-ends[1])));if(close!==(diff.length===1))throw Error("path guard");if(!close)continue;near++;let k=Math.max(a.length,z.length);if(Math.abs(a.length-z.length)!==1)throw Error("rank transition");T[k]++;H=add(H,mul(R(2),mul(d,mul(pow(b,k-1),pow(scale,a.length+z.length)))))}
+ if(C.some((v,k)=>v!==(cyclic?n*choose(n-k,k)/(n-k):choose(n-k,k)))||T.some((v,k)=>v!==k*C[k]))throw Error("count");
+ let U=div(H,mul(Z,R(72*n))),L=2*n,N=3*L*L,site=ceil(U,1000000000000n),raw=ceil(mul(U,R(4*N)),1000000000000n);
+ return {cyclic,scale:str(scale),census:{C,T,dim:M.length,pairChecks:pairs,near},norm:str(Z),rawStripEnergyNumerator:str(H),site:str(U),siteUpper:String(site)+"/1000000000000",rawTotalUpper:String(raw)+"/1000000000000",decimal:Number(site)/1e12}}
+ let rows=[];for(let n of [6,9,12])rows.push({n,open:ray(n,false,R(1)),frozen:ray(n,true,R(1)),selected:ray(n,true,R(932,1000))});
+ let bad=[];for(let[n,cap]of [[3,1],[6,3]]){let M=lists(n,true,cap),flag=null;for(let i=0;i<M.length&&!flag;i++)for(let j=i+1;j<M.length&&!flag;j++){let a=M[i],z=M[j],diff=[...a.filter(x=>!z.includes(x)),...z.filter(x=>!a.includes(x))],deg=Array(n).fill(0);for(let x of diff){deg[x]++;deg[(x+1)%n]++}let ends=deg.map((x,i)=>x===1?i:-1).filter(x=>x>=0);if(!ends.length||(ends.length===2&&[1,n-1].includes(Math.abs(ends[0]-ends[1]))&&diff.length!==1))flag={a,z,diff,ends}}if(!flag)throw Error("missing negative");bad.push({n,cap,flag})}
+ return{B:String(B),Q0:String(Q0),Q1:String(Q1),D:String(D),rows,bad};
+}
