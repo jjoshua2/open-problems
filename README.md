@@ -17,6 +17,8 @@ Brought up to date on 2026-12-24 (evening) with every log written by then. Newer
 
 **Certified physical states:** [physical-state and phase-constraint register](CERTIFIED_PHYSICAL_STATE_RESULTS.md) records independently verified order/sector conclusions, with scoped finite and thermodynamic proofs separate from energy records.
 
+**H102 at one bohr with 320 multiplets.** [P320](research/hchain-320/README.md) gives −0.340922316611 Ha per atom, 0.158616 µHa per atom below P256. [Reusing a smaller allocation during training](research/hchain-320/ALLOCATION.md) lowers that by another 0.028017 with 1.49% fewer projected coefficients and a peak of **375**. Keeping the peak at 320, one compression preserves 98.93% of the P256 → P320 gain with 11.40% fewer coefficients. These are research calculations.
+
 **Hydrogen chain updates.** At one bohr, [256 multiplets](research/hchain-256/README.md) give −0.340922157995 Ha per atom on H102, 0.509445 µHa per atom below P200. [Bond-dependent compression](research/hchain-256/COMPRESSION.md) saved storage at a higher peak rank. The [spacing transfer](research/hchain-transfer-14/README.md) tested four predictions at 1.4 bohr. [Sampler diagnostics](research/hchain-p200-support/README.md) explain why a signed amplitude export can still fail at startup. These are solver and sampling studies. No entry or verifier result changed.
 
 For neutral continuum chains at large separation, the [three-atom term](research/hchain-full-dispersion/asymptotic/HIGHER.md) increases the binding lower bound. This is separate from the finite-basis DMRG runs.
