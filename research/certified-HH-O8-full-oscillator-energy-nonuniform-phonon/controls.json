@@ -1,0 +1,19 @@
+{
+  "prereg": "actual O8 fixed4+4, exact U6 lower vs active, uniform-only U8 and density response U, physical dark event if strict",
+  "electronic": {
+    "U6": 6000,
+    "U8": 6000,
+    "shift": 50
+  },
+  "onePh": {
+    "iterations": 1500,
+    "shift": 40,
+    "seed": "q8 vacuum, −.057216 C_i q8"
+  },
+  "twoPh": {
+    "method": "preconditioned residual one direction, beta=1030318/1e12, no full solve",
+    "numericAlpha": 0.000001030318037014559
+  },
+  "inventory": "Official code search HH chain_4 and chain_2 returned none, chain_8 actual source; not exhaustive.",
+  "scope": "no gap or exact precision claim, no product class beyond uniform-only; BE approximate"
+}

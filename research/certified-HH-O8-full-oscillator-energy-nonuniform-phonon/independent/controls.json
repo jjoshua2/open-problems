@@ -1,0 +1,14 @@
+[
+  {
+    "name": "zero positive electronic",
+    "rejected": "positive"
+  },
+  {
+    "name": "wrong one-phonon uniform",
+    "rejected": "one uniform"
+  },
+  {
+    "name": "missing witness component",
+    "rejected": "witness length"
+  }
+]

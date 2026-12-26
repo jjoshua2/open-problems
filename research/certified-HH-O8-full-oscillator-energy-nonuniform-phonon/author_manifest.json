@@ -1,0 +1,15 @@
+{
+  "title": "Actual HH O8 full oscillator exact energy interval and nonuniform phonon event",
+  "author": "united_atom_audit",
+  "status": "author exact, independent peer pending",
+  "refs": {
+    "README": "f88651803b93cd364993d54a859c1951881dbae5",
+    "checker": "585ac606ebd1021cd1b3dfcbe6db05116b65d8ad",
+    "rows": "7662611eab745e31f95b7d3370eac169b359fb17",
+    "index": "16b68e7b5cc652b0f19bed336b0f0efd4dceaf56",
+    "source": "26a55c8a4e2cec5cfd3480a992e1752cf002569a",
+    "controls": "a4a8a710873af16efe468523f3f555d109033894"
+  },
+  "chunks": 19,
+  "integers": 53900
+}
