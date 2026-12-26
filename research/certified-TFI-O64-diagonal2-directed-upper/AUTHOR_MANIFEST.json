@@ -1,0 +1,25 @@
+{
+  "title": "O64 h3 diagonal2 width18 exact upper",
+  "refs": {
+    "code": "0fd7e2e8f29a0d9964d727a5ba33c49d69d75f32",
+    "ctrl": "a1141a5ebfae838d9da7f43865a961fbade0fe97",
+    "cal": "ee973738f936767f33f4308aa9e54d57e4299fe3",
+    "smallCode": "f102815cdbaf1bd9cfed8316c75930f851ebaad2",
+    "smallCtrl": "212fdb94f3ccc0dcbdeadd96fa59a5bf057d47d8",
+    "smallRows": "082e9c0c483ee97369a2066935f86637fe6a9a32",
+    "exact": "f7256f7a99174a513fccb02d70f445b67532477e",
+    "exactCtrl": "bf810898e67f2f8f6e8ac9beb255b7d6e19aa776",
+    "rows3": "4c8d5cbd67efe49886b6c77dca37cd7da857135d",
+    "rows4": "84236f0ce360e920f86ec693156495999d97893b",
+    "rows8": "b9e1544040a71f65c52e19c6a2b50b863e01c2d8",
+    "actual": "23948b745c090f5a7c0df2cb76d8d487b7237861",
+    "display": "8a4ba8dcc3a53907dd00cad082cb76e25f99a868",
+    "readme": "ac1210f43d54530af652ff782dd0928e26e9dc4c"
+  },
+  "source": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+  "priorLS": "bbdca9582cc8f0495dd7dfc4e2dfd76645e9d7fa",
+  "priorT": "927b948dac1499c20f11ee08c5366a4a0ffad869",
+  "prereg": "cd247d35c539d4a6f29e0b0aee8ec06799590144",
+  "U": "-3.163800819117",
+  "status": "author frozen; exact material gain; pending independent audit, no registry"
+}

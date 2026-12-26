@@ -1,0 +1,23 @@
+{
+  "status": "independent PASS strict U but material gate nonwin",
+  "author": "bbdca9582cc8f0495dd7dfc4e2dfd76645e9d7fa",
+  "audit": "4b9d2828867ba6f4b208462fa579916f08c097f0",
+  "checker": "768b4e0453e56e135eccc4f5d3edb5403dfc7fa5",
+  "rows": "4d461fdf509e1898400850eb984ccb976f4008ce",
+  "numeric": "b39e61fd6ea7210858b5d01bc82028a1ac04a445",
+  "source": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+  "upper": "-3.163703068649",
+  "partitionRefs": {
+    "0": "fb25759dea3999c9c65046bfb10e2a47d4e2ba57",
+    "1": "a2543835b74c48af841b0a2aeaa4b38fb1939830",
+    "2": "02e6b269913800457331bc88105996ab301170bc",
+    "3": "e1c2312cc4370cb4209d4c4193db5218c9919167",
+    "9": "d74dac33618a78168f57e4f93f47fc1878cff028",
+    "10": "bc3635f0476d2702aa5b6abfffd2ce55a8718212",
+    "11": "dc67ddcd34b82db8168c459a3cb91b699fdfd587",
+    "18": "2093d2d606f658469b8e23808e032c56e5ec7084",
+    "19": "d62299040fd7bbf0e596d635be76e447eafe8867",
+    "27": "dee2ec9d0eb05e4470944bbfb7d15270090bf06e",
+    "-1": "e9201d3bf5cb94030d5cd2e7dccb59f873adcf75"
+  }
+}

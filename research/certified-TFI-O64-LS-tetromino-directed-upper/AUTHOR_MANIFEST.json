@@ -1,0 +1,21 @@
+{
+  "title": "O64 h3 L/S width17 accuracy-first modest gain",
+  "refs": {
+    "code": "035e50628bcfc77151dedf660ea0fa92cb984bc9",
+    "ctrl": "f308287e8496cd99cc2fb6b4dfb7798522232bb4",
+    "cal": "cb7e8c5f307576d7ce65e2b53041402d2bec74c0",
+    "smallCode": "8a242c669180586e039cd37d25980fd6fa27cac4",
+    "smallCtrl": "48b53433a657288f800010f55c637c2f2f2cfcef",
+    "smallRows": "1deea0534d7377726303fdeca42165f7a3ea240f",
+    "exact": "8f64dcba946ca96dc95fce1f9e2f77a7d1d1cf7b",
+    "exactCtrl": "d5be51807adf5111e7667851becaa9b52811b491",
+    "exactRows": "6a1220139f85ba259a871406fd8f4d306129f019",
+    "actual": "b258c32a0ac113a1837913c69b2403af3f18090d",
+    "readme": "eabc5b325e02109a9239496afd9ca6652ee0c3e8"
+  },
+  "source": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+  "prior": "927b948dac1499c20f11ee08c5366a4a0ffad869",
+  "prereg": "c7200187fe75dcc97afbc236406708d310b4b6fe",
+  "U": "-3.163703021771",
+  "status": "author frozen; material gate missed; exact strict upper, no registry"
+}
