@@ -23,3 +23,8 @@ branch: hubbard-x-heisenberg-honeycomb98-vmc-20261225
 - Local energy of the JAX entry state (det times (-1)^{sum up indices}, the Marshall sign on odd sites = sublattice B) agrees with v1.14.3 connected elements to 2.4e-7 Pauli.
 - Projected Fermi sea: -0.5264 per site. Spin Jastrow on it: -0.5368(7) and -0.5360(7). Switched local-energy factor on the Fermi sea: -0.53677(25).
 - Direct samples of the Jastrow host times the factor at t = 0.34: -0.54091(89) and -0.54152(99) per site, Pauli -212.04(35) and -212.28(39), above both -214.01909144 and the merged LatticeViT -214.03695079. Host-sample dressed energies at larger t were not the dressed-state expectation.
+
+**Checkpoint 2026-12-25 22:12 ET:** still open, no record. Work branch `623a4d625` plus the next checkpoint commit.
+- Direct dressed Jastrow-pair samples: best t = 0.22, -0.54274(102) per site, Pauli -212.752(398). t = 0.34: Pauli -212.037(347) and -212.276(387). All above listed -214.01909144 and merged LatticeViT -214.03695079.
+- Saved Marshall RBM: Pauli -213.552(103) and -213.588(84), about 0.45 above listed. Factor on host samples, best t = 0.22: Pauli -213.949 +- 1.201, still above listed; this is not a dressed-state sample.
+- No op_verify and no pull request.
