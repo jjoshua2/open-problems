@@ -1,0 +1,25 @@
+{
+ "quadrature": {
+  "exact": 1.0957224092843512,
+  "errors": {
+   "signedNorm": -1.1102230246251565e-16,
+   "energy": -8.881784197001252e-16,
+   "projectedResidual": 0.0,
+   "guideResidual": 1.2712477381204082e-16,
+   "guided": 0.0,
+   "shifted": -1.7763568394002505e-15
+  },
+  "negativeControls": {
+   "unsigned": 3.3055159370753917,
+   "noCost": -0.32178472181615936,
+   "noGuideWeight": 1.9933459508306024
+  }
+ },
+ "deletion": {
+  "errors": [
+   0.0,
+   1.457167719820518e-16
+  ],
+  "invalidRejected": true
+ }
+}
