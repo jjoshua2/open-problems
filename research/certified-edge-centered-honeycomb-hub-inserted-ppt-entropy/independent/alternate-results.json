@@ -1,0 +1,2474 @@
+{
+  "spectra": [
+    [
+      "0",
+      "144",
+      "-288",
+      "2448",
+      "-8640",
+      "51984",
+      "-227808",
+      "1217808",
+      "-5800320",
+      "29710224",
+      "-145952928",
+      "736141968",
+      "-3657326400",
+      "18344027664",
+      "-91509687648",
+      "458064998928"
+    ],
+    [
+      "0",
+      "48",
+      "-96",
+      "576",
+      "-1920",
+      "8448",
+      "-32256",
+      "132096"
+    ],
+    [
+      "0",
+      "12",
+      "-24",
+      "84"
+    ]
+  ],
+  "controls": 64,
+  "checks": 22504,
+  "rows": [
+    {
+      "id": "Heisenberg/edge-centered-honeycomb-2x2_20_P",
+      "N": 20,
+      "edges": 24,
+      "hubStars": 8,
+      "edgeStars": 12,
+      "ground": {
+        "global": "3579538207432144515607914390762408180/16474308668306314313088342413190959621",
+        "meanBond": "3211236427776860497688440771/23136032664256092105784036564",
+        "fraction": "3211236427776860497688440771/11568016332128046052892018282",
+        "pureNat": "122490107651/500000000000",
+        "pureBits": "88357935433/250000000000",
+        "pinsker": "23605304739/250000000000"
+      },
+      "thresholds": [
+        {
+          "kind": "dimension",
+          "T": "240291/1000000",
+          "next": "60073/250000",
+          "h": 0,
+          "e": 0
+        },
+        {
+          "kind": "bond",
+          "T": "261843/1000000",
+          "next": "65461/250000",
+          "h": 2,
+          "e": 0
+        },
+        {
+          "kind": "hub",
+          "T": "55203/200000",
+          "next": "17251/62500",
+          "h": 3,
+          "e": 0
+        },
+        {
+          "kind": "mixed",
+          "T": "283987/1000000",
+          "next": "70997/250000",
+          "h": 3,
+          "e": 2
+        }
+      ],
+      "thermal": [
+        {
+          "T": "0",
+          "forms": {
+            "dimension": {
+              "global": "217280025493/1000000000000",
+              "meanBond": "138798059043/1000000000000",
+              "fraction": "277596118087/1000000000000",
+              "strict": true
+            },
+            "bond": {
+              "global": "217280025493/1000000000000",
+              "meanBond": "138798059043/1000000000000",
+              "fraction": "277596118087/1000000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "217280025493/1000000000000",
+              "meanBond": "138798059043/1000000000000",
+              "fraction": "277596118087/1000000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "217280025493/1000000000000",
+              "meanBond": "138798059043/1000000000000",
+              "fraction": "277596118087/1000000000000",
+              "strict": true
+            }
+          },
+          "best": "217280025493/1000000000000",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".05",
+          "forms": {
+            "dimension": {
+              "global": "2688567923/15625000000",
+              "meanBond": "2747923163/25000000000",
+              "fraction": "219833853041/1000000000000",
+              "strict": true
+            },
+            "bond": {
+              "global": "89897079533/500000000000",
+              "meanBond": "28713040061/250000000000",
+              "fraction": "229704320489/1000000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "46585577113/250000000000",
+              "meanBond": "119035105377/1000000000000",
+              "fraction": "119035105377/500000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "188755358419/1000000000000",
+              "meanBond": "120576557017/1000000000000",
+              "fraction": "48230622807/200000000000",
+              "strict": true
+            }
+          },
+          "best": "188755358419/1000000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": false
+        },
+        {
+          "T": ".1",
+          "forms": {
+            "dimension": {
+              "global": "126856668651/1000000000000",
+              "meanBond": "81035793997/1000000000000",
+              "fraction": "81035793997/500000000000",
+              "strict": true
+            },
+            "bond": {
+              "global": "70167676151/500000000000",
+              "meanBond": "44822975491/500000000000",
+              "fraction": "35858380393/200000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "151250880249/1000000000000",
+              "meanBond": "6038673067/62500000000",
+              "fraction": "38647507629/200000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "77859914009/500000000000",
+              "meanBond": "99473524243/1000000000000",
+              "fraction": "198947048487/1000000000000",
+              "strict": true
+            }
+          },
+          "best": "77859914009/500000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": false
+        },
+        {
+          "T": ".15",
+          "forms": {
+            "dimension": {
+              "global": "8164499023/100000000000",
+              "meanBond": "52154661473/1000000000000",
+              "fraction": "104309322947/1000000000000",
+              "strict": true
+            },
+            "bond": {
+              "global": "12342954633/125000000000",
+              "meanBond": "31538621961/500000000000",
+              "fraction": "31538621961/250000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "7025637911/62500000000",
+              "meanBond": "71807422031/1000000000000",
+              "fraction": "71807422031/500000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "1485717929/12500000000",
+              "meanBond": "15185179723/200000000000",
+              "fraction": "15185179723/100000000000",
+              "strict": true
+            }
+          },
+          "best": "1485717929/12500000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": false
+        },
+        {
+          "T": ".2",
+          "forms": {
+            "dimension": {
+              "global": "36433311809/1000000000000",
+              "meanBond": "465470579/20000000000",
+              "fraction": "46547057901/1000000000000",
+              "strict": true
+            },
+            "bond": {
+              "global": "13745930067/250000000000",
+              "meanBond": "3512349391/100000000000",
+              "fraction": "70246987821/1000000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "70399577947/1000000000000",
+              "meanBond": "44971113909/1000000000000",
+              "fraction": "44971113909/500000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "77799675877/1000000000000",
+              "meanBond": "1242457053/25000000000",
+              "fraction": "1242457053/12500000000",
+              "strict": true
+            }
+          },
+          "best": "77799675877/1000000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": false
+        },
+        {
+          "T": ".21",
+          "forms": {
+            "dimension": {
+              "global": "219127809/8000000000",
+              "meanBond": "3499460489/200000000000",
+              "fraction": "34994604891/1000000000000",
+              "strict": true
+            },
+            "bond": {
+              "global": "46258112461/1000000000000",
+              "meanBond": "29549592559/1000000000000",
+              "fraction": "59099185119/1000000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "96379121/1562500000",
+              "meanBond": "9850687303/250000000000",
+              "fraction": "3152219937/40000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "1384007883/20000000000",
+              "meanBond": "5525634703/125000000000",
+              "fraction": "5525634703/62500000000",
+              "strict": true
+            }
+          },
+          "best": "1384007883/20000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": false
+        },
+        {
+          "T": ".22",
+          "forms": {
+            "dimension": {
+              "global": "18348640441/1000000000000",
+              "meanBond": "11721075941/1000000000000",
+              "fraction": "11721075941/500000000000",
+              "strict": true
+            },
+            "bond": {
+              "global": "585464539/15625000000",
+              "meanBond": "11967795599/500000000000",
+              "fraction": "47871182397/1000000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "52809105187/1000000000000",
+              "meanBond": "8433588503/250000000000",
+              "fraction": "2698748321/40000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "60408111087/1000000000000",
+              "meanBond": "38588584249/1000000000000",
+              "fraction": "38588584249/500000000000",
+              "strict": true
+            }
+          },
+          "best": "60408111087/1000000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": false
+        },
+        {
+          "T": ".23",
+          "forms": {
+            "dimension": {
+              "global": "9306304757/1000000000000",
+              "meanBond": "1486212359/250000000000",
+              "fraction": "11889698873/1000000000000",
+              "strict": true
+            },
+            "bond": {
+              "global": "2861789451/100000000000",
+              "meanBond": "18281055531/1000000000000",
+              "fraction": "36562111063/1000000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "43774723407/1000000000000",
+              "meanBond": "13981604223/500000000000",
+              "fraction": "55926416893/1000000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "10283251079/200000000000",
+              "meanBond": "6568920853/200000000000",
+              "fraction": "65689208531/1000000000000",
+              "strict": true
+            }
+          },
+          "best": "10283251079/200000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": false
+        },
+        {
+          "T": ".24",
+          "forms": {
+            "dimension": {
+              "global": "16498067/62500000000",
+              "meanBond": "168622931/1000000000000",
+              "fraction": "337245863/1000000000000",
+              "strict": true
+            },
+            "bond": {
+              "global": "3940382957/200000000000",
+              "meanBond": "1573193121/125000000000",
+              "fraction": "25171089937/1000000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "17287539273/500000000000",
+              "meanBond": "2760811643/125000000000",
+              "fraction": "44172986289/1000000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "10554488509/250000000000",
+              "meanBond": "2696874719/100000000000",
+              "fraction": "53937494381/1000000000000",
+              "strict": true
+            }
+          },
+          "best": "10554488509/250000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": false
+        },
+        {
+          "T": ".25",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "10721091571/1000000000000",
+              "meanBond": "684861251/100000000000",
+              "fraction": "13697225021/1000000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "25205594087/1000000000000",
+              "meanBond": "16101284637/1000000000000",
+              "fraction": "16101284637/500000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "32806014711/1000000000000",
+              "meanBond": "5239104649/250000000000",
+              "fraction": "41912837193/1000000000000",
+              "strict": true
+            }
+          },
+          "best": "32806014711/1000000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": true
+        },
+        {
+          "T": ".26",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "1674714903/1000000000000",
+              "meanBond": "1069804633/1000000000000",
+              "fraction": "1069804633/500000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "15661522961/1000000000000",
+              "meanBond": "1250568813/125000000000",
+              "fraction": "20009101009/1000000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "11586550003/500000000000",
+              "meanBond": "7401465679/500000000000",
+              "fraction": "7401465679/250000000000",
+              "strict": true
+            }
+          },
+          "best": "11586550003/500000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": true
+        },
+        {
+          "T": ".27",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "2968969763/500000000000",
+              "meanBond": "3793144257/1000000000000",
+              "fraction": "1517257703/200000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "6825293/500000000",
+              "meanBond": "68124749/7812500000",
+              "fraction": "3487987149/200000000000",
+              "strict": true
+            }
+          },
+          "best": "6825293/500000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": true
+        },
+        {
+          "T": ".28",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "7863463/2000000000",
+              "meanBond": "2511582459/1000000000000",
+              "fraction": "5023164919/1000000000000",
+              "strict": true
+            }
+          },
+          "best": "7863463/2000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": true
+        },
+        {
+          "T": ".29",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".3",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".35",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".4",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        }
+      ]
+    },
+    {
+      "id": "Heisenberg/edge-centered-honeycomb-4x4_80_P",
+      "N": 80,
+      "edges": 96,
+      "hubStars": 32,
+      "edgeStars": 48,
+      "ground": {
+        "global": "1355422790719244724772654165194292413846897046790914693794741918050418895221479046930042138608452968089183569321/7397745771515074144631408104634561533578611318278270342109774085160224000059105845861698409546538973028923233250",
+        "meanBond": "1013857276348747096576263839862010805042180250345303288381912496741208576512883612520322246452707543239/8461223066030149633177677354866435103201648820646449114569477821904821303181955426936471145457023220000",
+        "fraction": "1013857276348747096576263839862010805042180250345303288381912496741208576512883612520322246452707543239/4230611533015074816588838677433217551600824410323224557284738910952410651590977713468235572728511610000",
+        "pureNat": "124950687027/1000000000000",
+        "pureBits": "18026573653/100000000000",
+        "pinsker": "67139910569/1000000000000"
+      },
+      "thresholds": [
+        {
+          "kind": "dimension",
+          "T": "207443/1000000",
+          "next": "51861/250000",
+          "h": 0,
+          "e": 0
+        },
+        {
+          "kind": "bond",
+          "T": "3532/15625",
+          "next": "226049/1000000",
+          "h": 2,
+          "e": 0
+        },
+        {
+          "kind": "hub",
+          "T": "238283/1000000",
+          "next": "59571/250000",
+          "h": 3,
+          "e": 0
+        },
+        {
+          "kind": "mixed",
+          "T": "49033/200000",
+          "next": "122583/500000",
+          "h": 3,
+          "e": 2
+        }
+      ],
+      "thermal": [
+        {
+          "T": "0",
+          "forms": {
+            "dimension": {
+              "global": "183221055789/1000000000000",
+              "meanBond": "23964792523/200000000000",
+              "fraction": "239647925231/1000000000000",
+              "strict": true
+            },
+            "bond": {
+              "global": "183221055789/1000000000000",
+              "meanBond": "23964792523/200000000000",
+              "fraction": "239647925231/1000000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "183221055789/1000000000000",
+              "meanBond": "23964792523/200000000000",
+              "fraction": "239647925231/1000000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "183221055789/1000000000000",
+              "meanBond": "23964792523/200000000000",
+              "fraction": "239647925231/1000000000000",
+              "strict": true
+            }
+          },
+          "best": "183221055789/1000000000000",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".05",
+          "forms": {
+            "dimension": {
+              "global": "139059341573/1000000000000",
+              "meanBond": "22735707523/250000000000",
+              "fraction": "36377132037/200000000000",
+              "strict": true
+            },
+            "bond": {
+              "global": "7293090569/50000000000",
+              "meanBond": "95391548523/1000000000000",
+              "fraction": "190783097047/1000000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "3022868917/20000000000",
+              "meanBond": "98845662291/1000000000000",
+              "fraction": "98845662291/500000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "76608507877/500000000000",
+              "meanBond": "50100873747/500000000000",
+              "fraction": "200403494989/1000000000000",
+              "strict": true
+            }
+          },
+          "best": "76608507877/500000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": false
+        },
+        {
+          "T": ".1",
+          "forms": {
+            "dimension": {
+              "global": "23724406839/250000000000",
+              "meanBond": "62061697569/1000000000000",
+              "fraction": "62061697569/500000000000",
+              "strict": true
+            },
+            "bond": {
+              "global": "106536290949/1000000000000",
+              "meanBond": "696732179/10000000000",
+              "fraction": "696732179/5000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "115501657029/1000000000000",
+              "meanBond": "18884109927/250000000000",
+              "fraction": "18884109927/125000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "119504611221/1000000000000",
+              "meanBond": "39077157387/500000000000",
+              "fraction": "39077157387/250000000000",
+              "strict": true
+            }
+          },
+          "best": "119504611221/1000000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": false
+        },
+        {
+          "T": ".15",
+          "forms": {
+            "dimension": {
+              "global": "2536795657/50000000000",
+              "meanBond": "6636113009/200000000000",
+              "fraction": "66361130091/1000000000000",
+              "strict": true
+            },
+            "bond": {
+              "global": "65085066711/1000000000000",
+              "meanBond": "42564707243/1000000000000",
+              "fraction": "42564707243/500000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "76487866063/1000000000000",
+              "meanBond": "25010987859/500000000000",
+              "fraction": "25010987859/250000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "81827914121/1000000000000",
+              "meanBond": "2675714557/50000000000",
+              "fraction": "107028582281/1000000000000",
+              "strict": true
+            }
+          },
+          "best": "81827914121/1000000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": false
+        },
+        {
+          "T": ".2",
+          "forms": {
+            "dimension": {
+              "global": "6574198923/1000000000000",
+              "meanBond": "2149716261/500000000000",
+              "fraction": "1719773009/200000000000",
+              "strict": true
+            },
+            "bond": {
+              "global": "22621447801/1000000000000",
+              "meanBond": "184926311/12500000000",
+              "fraction": "29588209761/1000000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "3463171323/100000000000",
+              "meanBond": "22648647523/1000000000000",
+              "fraction": "22648647523/500000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "20305594933/500000000000",
+              "meanBond": "13279570067/500000000000",
+              "fraction": "53118280269/1000000000000",
+              "strict": true
+            }
+          },
+          "best": "20305594933/500000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": false
+        },
+        {
+          "T": ".21",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "559482411/40000000000",
+              "meanBond": "1829467667/200000000000",
+              "fraction": "18294676671/1000000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "25813354621/1000000000000",
+              "meanBond": "4220391627/250000000000",
+              "fraction": "33763133017/1000000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "397737079/12500000000",
+              "meanBond": "20809151079/1000000000000",
+              "fraction": "20809151079/500000000000",
+              "strict": true
+            }
+          },
+          "best": "397737079/12500000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": true
+        },
+        {
+          "T": ".22",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "5290554853/1000000000000",
+              "meanBond": "3459947571/1000000000000",
+              "fraction": "3459947571/500000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "1052286399/62500000000",
+              "meanBond": "2752721309/250000000000",
+              "fraction": "22021770473/1000000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "22829411073/1000000000000",
+              "meanBond": "149301099/10000000000",
+              "fraction": "149301099/5000000000",
+              "strict": true
+            }
+          },
+          "best": "22829411073/1000000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": true
+        },
+        {
+          "T": ".23",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "7697089201/1000000000000",
+              "meanBond": "5033786781/1000000000000",
+              "fraction": "5033786781/500000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "6944807031/500000000000",
+              "meanBond": "9083609899/1000000000000",
+              "fraction": "9083609899/500000000000",
+              "strict": true
+            }
+          },
+          "best": "6944807031/500000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": true
+        },
+        {
+          "T": ".24",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "955587021/200000000000",
+              "meanBond": "195293847/62500000000",
+              "fraction": "195293847/31250000000",
+              "strict": true
+            }
+          },
+          "best": "955587021/200000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": true
+        },
+        {
+          "T": ".25",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".26",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".27",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".28",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".29",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".3",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".35",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".4",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        }
+      ]
+    },
+    {
+      "id": "Heisenberg/edge-centered-honeycomb-6x6_180_P",
+      "N": 180,
+      "edges": 216,
+      "hubStars": 72,
+      "edgeStars": 108,
+      "ground": {
+        "global": "6381511731519766716256548982538172285437169161698442627184031813555212809793242748298446682103028691033518859397012930832058425493203778284823286034975611485672/35252837259558137821800111672529225813035715551581274088371482178638050638050168361398589647372560755842269750243581233637609954803619097785865826286825542074125",
+        "meanBond": "596671952416502314904198559465334813775173710450790614996645210382877960150942741026824755547146205010922952178538422474587665824466286581103655772531/5040084658493400571316469506511885891417398652977396170946995481994092481601553711583729675118022702869493359219282000905770003665250811303737149226250",
+        "fraction": "596671952416502314904198559465334813775173710450790614996645210382877960150942741026824755547146205010922952178538422474587665824466286581103655772531/2520042329246700285658234753255942945708699326488698085473497740997046240800776855791864837559011351434746679609641000452885001832625405651868574613125",
+        "pureNat": "7575871237/62500000000",
+        "pureBits": "6994989993/40000000000",
+        "pinsker": "65537366693/1000000000000"
+      },
+      "thresholds": [
+        {
+          "kind": "dimension",
+          "T": "25619/125000",
+          "next": "204953/1000000",
+          "h": 0,
+          "e": 0
+        },
+        {
+          "kind": "bond",
+          "T": "111667/500000",
+          "next": "44667/200000",
+          "h": 2,
+          "e": 0
+        },
+        {
+          "kind": "hub",
+          "T": "117711/500000",
+          "next": "235423/1000000",
+          "h": 3,
+          "e": 0
+        },
+        {
+          "kind": "mixed",
+          "T": "121111/500000",
+          "next": "242223/1000000",
+          "h": 3,
+          "e": 2
+        }
+      ],
+      "thermal": [
+        {
+          "T": "0",
+          "forms": {
+            "dimension": {
+              "global": "18102122347/100000000000",
+              "meanBond": "11838530359/100000000000",
+              "fraction": "11838530359/50000000000",
+              "strict": true
+            },
+            "bond": {
+              "global": "18102122347/100000000000",
+              "meanBond": "11838530359/100000000000",
+              "fraction": "11838530359/50000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "18102122347/100000000000",
+              "meanBond": "11838530359/100000000000",
+              "fraction": "11838530359/50000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "18102122347/100000000000",
+              "meanBond": "11838530359/100000000000",
+              "fraction": "11838530359/50000000000",
+              "strict": true
+            }
+          },
+          "best": "18102122347/100000000000",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".05",
+          "forms": {
+            "dimension": {
+              "global": "136859509253/1000000000000",
+              "meanBond": "44752085533/500000000000",
+              "fraction": "179008342133/1000000000000",
+              "strict": true
+            },
+            "bond": {
+              "global": "143605573103/1000000000000",
+              "meanBond": "18783200161/200000000000",
+              "fraction": "18783200161/100000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "74413916441/500000000000",
+              "meanBond": "97331284369/1000000000000",
+              "fraction": "194662568739/1000000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "75444575433/500000000000",
+              "meanBond": "98679356991/1000000000000",
+              "fraction": "98679356991/500000000000",
+              "strict": true
+            }
+          },
+          "best": "75444575433/500000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": false
+        },
+        {
+          "T": ".1",
+          "forms": {
+            "dimension": {
+              "global": "92697795037/1000000000000",
+              "meanBond": "60623038543/1000000000000",
+              "fraction": "121246077087/1000000000000",
+              "strict": true
+            },
+            "bond": {
+              "global": "104220677981/1000000000000",
+              "meanBond": "34079419989/500000000000",
+              "fraction": "136317679957/1000000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "7066087431/62500000000",
+              "meanBond": "73937929679/1000000000000",
+              "fraction": "147875859359/1000000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "58516444757/500000000000",
+              "meanBond": "38268921979/500000000000",
+              "fraction": "153075687917/1000000000000",
+              "strict": true
+            }
+          },
+          "best": "58516444757/500000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": false
+        },
+        {
+          "T": ".15",
+          "forms": {
+            "dimension": {
+              "global": "2426804041/50000000000",
+              "meanBond": "1587095301/50000000000",
+              "fraction": "1587095301/25000000000",
+              "strict": true
+            },
+            "bond": {
+              "global": "62706869609/1000000000000",
+              "meanBond": "10252350047/250000000000",
+              "fraction": "82018800377/1000000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "231278693/3125000000",
+              "meanBond": "6050118933/125000000000",
+              "fraction": "6050118933/62500000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "79284755371/1000000000000",
+              "meanBond": "10370220303/200000000000",
+              "fraction": "103702203031/1000000000000",
+              "strict": true
+            }
+          },
+          "best": "79284755371/1000000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": false
+        },
+        {
+          "T": ".2",
+          "forms": {
+            "dimension": {
+              "global": "1093591651/250000000000",
+              "meanBond": "357596687/125000000000",
+              "fraction": "5721546993/1000000000000",
+              "strict": true
+            },
+            "bond": {
+              "global": "10132242301/500000000000",
+              "meanBond": "828292781/62500000000",
+              "fraction": "828292781/31250000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "32043675207/1000000000000",
+              "meanBond": "20956107493/1000000000000",
+              "fraction": "20956107493/500000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "1517138701/40000000000",
+              "meanBond": "6201169477/250000000000",
+              "fraction": "6201169477/125000000000",
+              "strict": true
+            }
+          },
+          "best": "1517138701/40000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": false
+        },
+        {
+          "T": ".21",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "11621649179/1000000000000",
+              "meanBond": "3800196573/500000000000",
+              "fraction": "15200786293/1000000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "5800569421/250000000000",
+              "meanBond": "3793489839/250000000000",
+              "fraction": "30347918713/1000000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "7276618177/250000000000",
+              "meanBond": "3807043773/200000000000",
+              "fraction": "3807043773/100000000000",
+              "strict": true
+            }
+          },
+          "best": "7276618177/250000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": true
+        },
+        {
+          "T": ".22",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "729158771/250000000000",
+              "meanBond": "1907437831/1000000000000",
+              "fraction": "1907437831/500000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "710102633/50000000000",
+              "meanBond": "1857588059/200000000000",
+              "fraction": "18575880591/1000000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "5038666949/250000000000",
+              "meanBond": "3295216467/250000000000",
+              "fraction": "3295216467/125000000000",
+              "strict": true
+            }
+          },
+          "best": "5038666949/250000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": true
+        },
+        {
+          "T": ".23",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "1259670391/250000000000",
+              "meanBond": "131809041/40000000000",
+              "fraction": "131809041/20000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "11193741121/1000000000000",
+              "meanBond": "7320547367/1000000000000",
+              "fraction": "2928218947/200000000000",
+              "strict": true
+            }
+          },
+          "best": "11193741121/1000000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": true
+        },
+        {
+          "T": ".24",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "2055370353/1000000000000",
+              "meanBond": "336045739/250000000000",
+              "fraction": "336045739/125000000000",
+              "strict": true
+            }
+          },
+          "best": "2055370353/1000000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": true
+        },
+        {
+          "T": ".25",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".26",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".27",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".28",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".29",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".3",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".35",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".4",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        }
+      ]
+    },
+    {
+      "id": "Heisenberg/edge-centered-honeycomb-8x8_320_P",
+      "N": 320,
+      "edges": 384,
+      "hubStars": 128,
+      "edgeStars": 192,
+      "ground": {
+        "global": "813251220669567421069059338704863005964663315896287480358407055535285910317557078881572412912640243449598633767/4438647462909044486778844862780736920147166790966962205265864451096134400035463507517019045727923383817353939950",
+        "meanBond": "608312530393425025058387715304725875725919171473523983441485545496287025823502537416849206524901461353/5076733839618089779906606412919861061920989292387869468741686693142892781909173256161882687274213932000",
+        "fraction": "608312530393425025058387715304725875725919171473523983441485545496287025823502537416849206524901461353/2538366919809044889953303206459930530960494646193934734370843346571446390954586628080941343637106966000",
+        "pureNat": "15618716983/125000000000",
+        "pureBits": "45066091073/250000000000",
+        "pinsker": "33569752709/500000000000"
+      },
+      "thresholds": [
+        {
+          "kind": "dimension",
+          "T": "103721/500000",
+          "next": "207443/1000000",
+          "h": 0,
+          "e": 0
+        },
+        {
+          "kind": "bond",
+          "T": "226047/1000000",
+          "next": "3532/15625",
+          "h": 2,
+          "e": 0
+        },
+        {
+          "kind": "hub",
+          "T": "119141/500000",
+          "next": "238283/1000000",
+          "h": 3,
+          "e": 0
+        },
+        {
+          "kind": "mixed",
+          "T": "49033/200000",
+          "next": "122583/500000",
+          "h": 3,
+          "e": 2
+        }
+      ],
+      "thermal": [
+        {
+          "T": "0",
+          "forms": {
+            "dimension": {
+              "global": "183220502971/1000000000000",
+              "meanBond": "119823601081/1000000000000",
+              "fraction": "119823601081/500000000000",
+              "strict": true
+            },
+            "bond": {
+              "global": "183220502971/1000000000000",
+              "meanBond": "119823601081/1000000000000",
+              "fraction": "119823601081/500000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "183220502971/1000000000000",
+              "meanBond": "119823601081/1000000000000",
+              "fraction": "119823601081/500000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "183220502971/1000000000000",
+              "meanBond": "119823601081/1000000000000",
+              "fraction": "119823601081/500000000000",
+              "strict": true
+            }
+          },
+          "best": "183220502971/1000000000000",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".05",
+          "forms": {
+            "dimension": {
+              "global": "27811757751/200000000000",
+              "meanBond": "90942468557/1000000000000",
+              "fraction": "36376987423/200000000000",
+              "strict": true
+            },
+            "bond": {
+              "global": "145861244387/1000000000000",
+              "meanBond": "47695588859/500000000000",
+              "fraction": "190782355437/1000000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "151142863937/1000000000000",
+              "meanBond": "1544457527/15625000000",
+              "fraction": "1544457527/7812500000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "76608215381/500000000000",
+              "meanBond": "50100682459/500000000000",
+              "fraction": "50100682459/250000000000",
+              "strict": true
+            }
+          },
+          "best": "76608215381/500000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": false
+        },
+        {
+          "T": ".1",
+          "forms": {
+            "dimension": {
+              "global": "94897074539/1000000000000",
+              "meanBond": "31030668017/500000000000",
+              "fraction": "31030668017/250000000000",
+              "strict": true
+            },
+            "bond": {
+              "global": "26633927259/250000000000",
+              "meanBond": "69672837337/1000000000000",
+              "fraction": "69672837337/500000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "115501042787/1000000000000",
+              "meanBond": "75536038003/1000000000000",
+              "fraction": "75536038003/500000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "59751995039/500000000000",
+              "meanBond": "15630781711/200000000000",
+              "fraction": "15630781711/100000000000",
+              "strict": true
+            }
+          },
+          "best": "59751995039/500000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": false
+        },
+        {
+          "T": ".15",
+          "forms": {
+            "dimension": {
+              "global": "25367680161/500000000000",
+              "meanBond": "33180203511/1000000000000",
+              "fraction": "33180203511/500000000000",
+              "strict": true
+            },
+            "bond": {
+              "global": "6508446907/100000000000",
+              "meanBond": "21282158197/500000000000",
+              "fraction": "85128632789/1000000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "7648724317/100000000000",
+              "meanBond": "10004313671/200000000000",
+              "fraction": "10004313671/100000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "40913637513/500000000000",
+              "meanBond": "53513873181/1000000000000",
+              "fraction": "107027746363/1000000000000",
+              "strict": true
+            }
+          },
+          "best": "40913637513/500000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": false
+        },
+        {
+          "T": ".2",
+          "forms": {
+            "dimension": {
+              "global": "3286823053/500000000000",
+              "meanBond": "4299070987/1000000000000",
+              "fraction": "343925679/40000000000",
+              "strict": true
+            },
+            "bond": {
+              "global": "22620855497/1000000000000",
+              "meanBond": "7396858761/500000000000",
+              "fraction": "7396858761/250000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "4328882857/125000000000",
+              "meanBond": "5662055547/250000000000",
+              "fraction": "5662055547/125000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "20305257849/500000000000",
+              "meanBond": "13279349619/500000000000",
+              "fraction": "53117398477/1000000000000",
+              "strict": true
+            }
+          },
+          "best": "20305257849/500000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": false
+        },
+        {
+          "T": ".21",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "1748308231/125000000000",
+              "meanBond": "2286737397/250000000000",
+              "fraction": "18293899177/1000000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "12906349229/500000000000",
+              "meanBond": "16881137387/1000000000000",
+              "fraction": "16881137387/500000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "3181828467/100000000000",
+              "meanBond": "2080870529/100000000000",
+              "fraction": "2080870529/50000000000",
+              "strict": true
+            }
+          },
+          "best": "3181828467/100000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": true
+        },
+        {
+          "T": ".22",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "5289958287/1000000000000",
+              "meanBond": "138382297/40000000000",
+              "fraction": "6919114851/1000000000000",
+              "strict": true
+            },
+            "hub": {
+              "global": "16835920327/1000000000000",
+              "meanBond": "550522613/50000000000",
+              "fraction": "22020904521/1000000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "11414360887/500000000000",
+              "meanBond": "3732414777/250000000000",
+              "fraction": "29859318217/1000000000000",
+              "strict": true
+            }
+          },
+          "best": "11414360887/500000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": true
+        },
+        {
+          "T": ".23",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "7696421143/1000000000000",
+              "meanBond": "5033349881/1000000000000",
+              "fraction": "5033349881/500000000000",
+              "strict": true
+            },
+            "mixed": {
+              "global": "13888936589/1000000000000",
+              "meanBond": "9083166841/1000000000000",
+              "fraction": "18166333683/1000000000000",
+              "strict": true
+            }
+          },
+          "best": "13888936589/1000000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": true
+        },
+        {
+          "T": ".24",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "191090037/40000000000",
+              "meanBond": "781063527/250000000000",
+              "fraction": "781063527/125000000000",
+              "strict": true
+            }
+          },
+          "best": "191090037/40000000000",
+          "improvesDimension": true,
+          "improvesHub": true,
+          "rescue": true
+        },
+        {
+          "T": ".25",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".26",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".27",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".28",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".29",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".3",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".35",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        },
+        {
+          "T": ".4",
+          "forms": {
+            "dimension": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "bond": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "hub": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            },
+            "mixed": {
+              "global": "0/1",
+              "meanBond": "0/1",
+              "fraction": "0/1",
+              "strict": false
+            }
+          },
+          "best": "0/1",
+          "improvesDimension": false,
+          "improvesHub": false,
+          "rescue": false
+        }
+      ]
+    }
+  ]
+}

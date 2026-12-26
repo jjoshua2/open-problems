@@ -1,0 +1,12 @@
+{
+  "status": "author exact pending independent review",
+  "preregister": "580bda5ea442f11f12f41a116bdadef84feab413",
+  "files": {
+    "sources.json": "d9b56eff10af77b9b7e663d21e4c1c31472a07a2",
+    "radial-input.json": "1f7b7b0553d14b4bc94c66212f95b2b99ee95d94",
+    "angular-input.json": "4174066240ae3fc15ffda350c305892f2e5b17f9",
+    "verify.js": "795f14fc8fc6d73248f8b31e67ac9bd1d594e145",
+    "rows.json": "a748d62a5509d2538573f9ff69f21488f8835290",
+    "README.md": "6b58b8980eec145df5b38c933de79135e7dd603e"
+  }
+}

@@ -1468,5 +1468,215 @@
       }
     },
     "log": "One research score. 'qualified' applies to the requested budget. Save the card with --out and report actual n_samples. Use pair for a full check.\n[score] Heisenberg/pyrochlore-3x3x3_108_P: second sampler: Metropolis exchange on the J1 and J2 bonds, 4 chains, no tempering; budget 256 samples; cap 2.0 h; seed 98632501\n[score] burn-in 16/16 sweeps per chain, 0.2 min\n[score] local-energy check (block 0): max |dE| 0.00e+00, pass True\n[score] 256 samples, 4.0 min, E_total -212.208761, sigma_total 0.191\n[score] screen E/site -0.49122398 +- 0.00044, status fail, qualified False, 256 samples, 0.07 h\n"
+  },
+  "325-98632501-4096": {
+    "card": {
+      "instance_id": "Heisenberg/pyrochlore-3x3x3_108_P",
+      "state": "$WORK/cache/325/3274734c3349e0acf21e2dc63ed0250038063a28726787fbcb943ac7c62c70d0/params.npz",
+      "sampler": "second sampler: Metropolis exchange on the J1 and J2 bonds, 4 chains, no tempering",
+      "energy_total": -212.0083787195826,
+      "sigma_total": 0.23370440873568793,
+      "energy_per_site": -0.4907601359249597,
+      "sigma_per_site": 0.0005409824276289073,
+      "variance_total": 14.528482374017036,
+      "v_score": 0.03490904407423584,
+      "einf": 0.0,
+      "dof": 108,
+      "status": "fail",
+      "gates": [
+        {
+          "name": "zero_mean",
+          "status": "pass",
+          "detail": "Hermitian sampler control +5.86e-03 per site, z +0.88"
+        },
+        {
+          "name": "chains",
+          "status": "fail",
+          "detail": "M = 4"
+        },
+        {
+          "name": "rhat",
+          "status": "pass",
+          "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0060"
+        },
+        {
+          "name": "ess",
+          "status": "warn",
+          "detail": "ESS bulk 258, tail 221, IAT 0.63"
+        },
+        {
+          "name": "sigma_agreement",
+          "status": "pass",
+          "detail": "sigma max/min over (IAT, blocking, chain means) = 1.33"
+        },
+        {
+          "name": "thermalisation",
+          "status": "warn",
+          "detail": "Geweke z +0.61, halves z +0.90, MSER cut 16.7% (z +1.32)"
+        },
+        {
+          "name": "tails",
+          "status": "warn",
+          "detail": "Hill tail index 1.62 (sqrt-n 1.62, 0.1% nan), possible heavy tails, sigma unreliable"
+        },
+        {
+          "name": "acceptance",
+          "status": "pass",
+          "detail": "mean 0.9844, chain min 0.9844, last/first 1.07, frozen chains 0"
+        },
+        {
+          "name": "modes",
+          "status": "pass",
+          "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+        }
+      ],
+      "values": {
+        "zero_mean_z": 0.8759135210129781,
+        "zero_mean_mean": 2.5335183551598544,
+        "zero_mean_se": 2.8924297825998693,
+        "e_rhat": 1.002830811169682,
+        "e_rhat_bulk": 1.002830811169682,
+        "e_rhat_folded": 0.9966544704385493,
+        "logabs_rhat": 1.0060048490954192,
+        "logabs_rhat_bulk": 1.0060048490954192,
+        "logabs_rhat_folded": 0.9895128634217135,
+        "ess_bulk": 257.7242444031231,
+        "ess_tail": 221.0122400043735,
+        "ess_raw": 407.6190548677771,
+        "iat": 0.6280373720091199,
+        "tau_netket": -0.18598131399544005,
+        "sigma": 0.23370440873568793,
+        "sigma_iat": 0.1887916954097748,
+        "sigma_blocking": 0.23370440873568793,
+        "sigma_chain_means": 0.17551213402865473,
+        "sigma_ratio_max_min": 1.3315569890884724,
+        "blocking_out_of_levels": false,
+        "geweke_z": 0.613187589537253,
+        "halves_z": 0.8972468216691999,
+        "mser_cut_fraction": 0.16666666666666666,
+        "mser_cut_steps": 10,
+        "mser_cut_z": 1.317856564514733,
+        "alpha": 1.6161981164126555,
+        "alpha_sqrt_n": 1.6161981164126555,
+        "alpha_0p1pct": null,
+        "trim_1e-4_shift_iid_sigma": 0.6938597906756859,
+        "acceptance_mean": 0.984375,
+        "acceptance_chain_min": 0.984375,
+        "acceptance_last_over_first": 1.0666666666666667,
+        "chains_frozen_last_quarter": 0,
+        "high_chain_fraction": 0.0,
+        "high_chain_delta_logabs": 0.0,
+        "mode_weight": 0.0,
+        "logabs_chain_median_spread": 1.2960706986039823
+      },
+      "n_chains": 4,
+      "n_steps": 64,
+      "n_samples": 256,
+      "imag_max": 3.2109741723727107e-14,
+      "wall_s": 1666.922699072,
+      "device": "TFRT_CPU_0",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "seed": 98632501,
+      "n_burn": 4096,
+      "record": {
+        "energy_total": -210.4272,
+        "sigma_total": 0.0432,
+        "energy_per_site": -0.4871,
+        "method": "VMC",
+        "bound_type": "variational",
+        "reference": "[paper](https://journals.aps.org/prx/abstract/10.1103/PhysRevX.11.041021)"
+      },
+      "margin_per_site": 0.0036601359249597122,
+      "z_vs_record": 6.6530115046222456,
+      "beats_qmbl_bar": true,
+      "beats_project_bar": true,
+      "state_hash": "c855ced75d17009a",
+      "stop": "budget",
+      "kernel_checks": [
+        {
+          "n": 32,
+          "max_abs_diff": 0.0,
+          "max_rel": 0.0,
+          "rtol": 1e-07,
+          "pass": true,
+          "when": "block 0"
+        },
+        {
+          "n": 4,
+          "max_abs_diff": 0.0,
+          "max_rel": 0.0,
+          "rtol": 1e-07,
+          "pass": true,
+          "when": "block 1"
+        },
+        {
+          "n": 4,
+          "max_abs_diff": 0.0,
+          "max_rel": 0.0,
+          "rtol": 1e-07,
+          "pass": true,
+          "when": "block 2"
+        },
+        {
+          "n": 4,
+          "max_abs_diff": 0.0,
+          "max_rel": 0.0,
+          "rtol": 1e-07,
+          "pass": true,
+          "when": "block 3"
+        }
+      ],
+      "repeat_check": {
+        "n": 48,
+        "max_diff": 0.0,
+        "tol": 1e-08,
+        "pass": true
+      },
+      "local_energy": "verifier's own estimator over the connected elements (compiled), cross-checked against the unchunked one",
+      "variant": "second",
+      "budget_samples": 256,
+      "sigma_target_per_site": null,
+      "qualified": false,
+      "__METRIC__": -0.4907601359249597,
+      "scorer": "qrec_verify.score v1.12",
+      "verifier": "research-stable 2.1 (based on QMBL v1.14.3)",
+      "research": {
+        "instance_sha256": "6bce9af0e7b9ee3658af31f26f411c84f1edeffe0815e36edbd1ab94e403acc0",
+        "verifier_sha256": "13434c3e47a47ce415d9933d37781e3e5d14bba1034919fb7c2db4df95ef5e39",
+        "verifier_commit": "71ff5a2be62c46ebd2417a82a247acbdadc0601e",
+        "dependencies": {
+          "python": "3.13.5",
+          "numpy": "2.5.3",
+          "scipy": "1.18.1",
+          "netket": "3.23.0",
+          "jax": "0.8.3",
+          "jaxlib": "0.8.3",
+          "flax": "0.12.6",
+          "h5py": "3.16.0"
+        },
+        "framework": "jax",
+        "entry_point": "build",
+        "state_file_sha256": "a3b4d3d63e9c356b67c299995c5f547f82a8813f315e11933e65a1f717c26699",
+        "checkpoint_sha256": "3274734c3349e0acf21e2dc63ed0250038063a28726787fbcb943ac7c62c70d0",
+        "kernel_sha256": null,
+        "refresh": false,
+        "spin_burn": 4096,
+        "spin_chains": 4
+      },
+      "full_budget": false,
+      "evidence": "screen",
+      "state_spec": "jax:$WORK/cache/325/3274734c3349e0acf21e2dc63ed0250038063a28726787fbcb943ac7c62c70d0/state.py:build",
+      "state_framework": "jax",
+      "isolation": {
+        "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+        "transport": "jax.export (StableHLO), symbolic batch",
+        "variables_from": "the parameter file, read by the scorer"
+      },
+      "nonfinite_fields": {
+        "/values/alpha_0p1pct": "nan"
+      }
+    },
+    "log": "One research score. 'qualified' applies to the requested budget. Save the card with --out and report actual n_samples. Use pair for a full check.\n[score] Heisenberg/pyrochlore-3x3x3_108_P: second sampler: Metropolis exchange on the J1 and J2 bonds, 4 chains, no tempering; budget 256 samples; cap 2.0 h; seed 98632501\n[score] burn-in 256/4096 sweeps per chain, 1.7 min\n[score] burn-in 512/4096 sweeps per chain, 2.8 min\n[score] burn-in 768/4096 sweeps per chain, 4.2 min\n[score] burn-in 1024/4096 sweeps per chain, 5.5 min\n[score] burn-in 1280/4096 sweeps per chain, 7.3 min\n[score] burn-in 1536/4096 sweeps per chain, 9.1 min\n[score] burn-in 1792/4096 sweeps per chain, 10.5 min\n[score] burn-in 2048/4096 sweeps per chain, 12.1 min\n[score] burn-in 2304/4096 sweeps per chain, 13.7 min\n[score] burn-in 2560/4096 sweeps per chain, 15.4 min\n[score] burn-in 2816/4096 sweeps per chain, 17.1 min\n[score] burn-in 3072/4096 sweeps per chain, 18.8 min\n[score] burn-in 3328/4096 sweeps per chain, 20.3 min\n[score] burn-in 3584/4096 sweeps per chain, 21.9 min\n[score] burn-in 3840/4096 sweeps per chain, 23.3 min\n[score] burn-in 4096/4096 sweeps per chain, 24.5 min\n[score] local-energy check (block 0): max |dE| 0.00e+00, pass True\n[score] 256 samples, 27.8 min, E_total -212.008379, sigma_total 0.234\n[score] screen E/site -0.49076014 +- 0.00054, status fail, qualified False, 256 samples, 0.46 h\n"
   }
 }

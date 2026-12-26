@@ -1,0 +1,99 @@
+{
+  "status": "AUTHOR EXACT HOSTED JS PASS; independent audit pending; no registry/public",
+  "scope": "Actual finite Heisenberg pyrochlore 2x2x3/4/6 P, deterministic explicit induced-ring fused-block Rayleigh uppers only; nominal stochastic stronger",
+  "files": [
+    {
+      "path": "README.md",
+      "sha": "795293b899ee19b84842cb3a0e1b3d21d7f42995",
+      "length": 9147
+    },
+    {
+      "path": "verify.js",
+      "sha": "e025182a09c350c5b59655f456631a82666b0f41",
+      "length": 5632
+    },
+    {
+      "path": "witness.json",
+      "sha": "54a38b55bfc10182efcaf92e215c9e8643627072",
+      "length": 86492
+    },
+    {
+      "path": "rows.json",
+      "sha": "7d514a364639146e1849a1448011122d2b645941",
+      "length": 11228
+    },
+    {
+      "path": "sources.json",
+      "sha": "c2637fd8aeac191f30a59e0c3344978295e6ca9f",
+      "length": 43762
+    },
+    {
+      "path": "proposal.js",
+      "sha": "1b272956fb8b084d0920270ddc487c3ac992d905",
+      "length": 8691
+    },
+    {
+      "path": "ring-cover-controls.json",
+      "sha": "d36a609d6be91d150d3bbe89dab69add343c6286",
+      "length": 4157
+    },
+    {
+      "path": "layer-controls.json",
+      "sha": "3946a4ac0711229e55e41def704f4bddd9e11129",
+      "length": 130987
+    },
+    {
+      "path": "layer-checker.js",
+      "sha": "7a3e6fc38dfe8178d2787d5c2e535dc376d13638",
+      "length": 7047
+    },
+    {
+      "path": "layer-replay.json",
+      "sha": "705c015bcbf676652b8018876061dca0cb44f263",
+      "length": 2025
+    },
+    {
+      "path": "alternate-word-pair.js",
+      "sha": "1747aba3a88e32e90bb3f40a81959abc8b664945",
+      "length": 3317
+    }
+  ],
+  "checks": {
+    "officialPinLive": 6,
+    "actualCases": 3,
+    "metricCasesEach": 2000,
+    "selectedTiles": [
+      6,
+      6,
+      9
+    ],
+    "layerControlMatrices": 5,
+    "alternateWordPairExact": true,
+    "sourcePriorFiniteUpperRows": 0,
+    "ringPairCandidates": [
+      24,
+      32,
+      48
+    ]
+  },
+  "energies": [
+    {
+      "N": 48,
+      "exact": "-161697779/332305134",
+      "outward": "-486594284757/1000000000000",
+      "rawTotalOutward": "-93426102673454/1000000000000"
+    },
+    {
+      "N": 64,
+      "exact": "-8611779150256883/17972968635115648",
+      "outward": "-479151737539/1000000000000",
+      "rawTotalOutward": "-122662844810087/1000000000000"
+    },
+    {
+      "N": 96,
+      "exact": "-8611779150256883/17972968635115648",
+      "outward": "-479151737539/1000000000000",
+      "rawTotalOutward": "-183994267215131/1000000000000"
+    }
+  ]
+}

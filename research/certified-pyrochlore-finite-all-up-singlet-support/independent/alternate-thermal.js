@@ -1,0 +1,15 @@
+const gcd=(a,b)=>{while(b){let t=a%b;a=b;b=t}return a<0n?-a:a};function q(a,b=1){a=BigInt(a);b=BigInt(b);if(!b)throw Error("zero");if(b<0n){a=-a;b=-b}let g=gcd(a,b);return [a/g,b/g]}
+const P=s=>{let z=String(s);if(z.includes("/"))return q(...z.split("/"));let [a,b=""]=z.split(".");return q(a+b,10n**BigInt(b.length))},A=(a,b)=>q(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),M=(a,b)=>q(a[0]*b[0],a[1]*b[1]),N=a=>q(-a[0],a[1]),S=(a,b)=>A(a,N(b)),D=(a,b)=>q(a[0]*b[1],a[1]*b[0]),pow=(a,n)=>q(a[0]**BigInt(n),a[1]**BigInt(n)),cmp=(a,b)=>a[0]*b[1]-b[0]*a[1],str=a=>a.join("/"),min=(a,b)=>cmp(a,b)<=0n?a:b,max=(a,b)=>cmp(a,b)>=0n?a:b,sum=a=>a.reduce(A,q(0));function ck(c,s){if(!c)throw Error(s)}
+function low(x,scale=10n**18n){let n=x[0]*scale/x[1];if(x[0]<0n&&x[0]*scale%x[1])n--;return q(n,scale)}
+function altThermal(sel,cert){
+const O=q(0),I=q(1),s=10n**52n,down=x=>low(x,s),up=x=>N(low(N(x),s)),ou=x=>str(N(low(N(x),10n**12n))),ol=x=>str(low(x,10n**12n));
+function logCore(x){let y=up(D(S(x,I),A(x,I))),y2=up(M(y,y)),t=y,v=O;for(let j=0;j<105;j++){v=up(A(v,D(t,q(2*j+1))));t=up(M(t,y2));}return up(M(q(2),A(v,D(t,S(I,y2)))))}
+const ln2=logCore(q(2));function log(x){let n=0;while(cmp(x,q(2))>0n){x=D(x,q(2));n++}return A(M(q(n),ln2),logCore(x))}
+function expNeg(x){if(cmp(x,O)<=0n)return I;let k=1;while(cmp(M(q(4),x),q(k))>0n)k*=2;let y=down(D(x,q(k))),z=I,t=I;for(let j=1;j<=34;j++){t=down(D(M(t,y),q(j)));z=down(A(z,t));}let a=up(D(I,z));while(k>1){a=up(M(a,a));k/=2}return a}
+const ent=[0,1,2,3,4,6,8].map(n=>{let b=q(n,2);return {a:D(A(M(q(3,2),b),log(A(q(2),A(M(q(9),expNeg(b)),M(q(5),expNeg(M(q(3),b))))))),q(4)),c:D(b,q(2))}})
+const defs=(e)=>[cert.star.reduce((v,x)=>max(v,D(S(q(x.allSectorMu,4000000),e),q(x.l4,4))),O),cert.pair.reduce((v,x)=>max(v,D(S(q(3*x.mu,2000000),e),q(3*x.l4,4))),O)];
+return sel.map(a=>{let U=P(a.U),old=P(a.previous),n=q(a.N),m=q(a.N,4),c=q(-3,8),B=M(q(23,16),m),B0=M(q(27,16),m);
+const cap=(e,b)=>cmp(e,c)>=0n?I:D(b,A(b,pow(M(n,S(c,e)),2)));
+let th=O;for(let x of cert.star){let h=q(x.allSectorMu,4000000);if(cmp(h,U)<=0n)continue;for(let r of ent){let v=D(S(h,U),A(r.a,M(r.c,h)));if(cmp(M(v,r.c),I)<0n)th=max(th,v);}}
+let thermal=["0",".005",".01",".015",".02",".025",".03",".04",".05",".06",".07",".08",".09",".1",".12",".15",".2"].map(z=>{let T=P(z),forms={};for(let [kind,u,b,es] of [["new",U,B,ent],["oldU",old,B,ent],["naive",U,B0,ent],["dimension",U,B,[ent[0]]]]){let e=I;for(let r of es){let d=S(I,M(T,r.c));if(cmp(d,O)>0n)e=min(e,D(A(u,M(T,r.a)),d));}
+let [star,pair]=defs(e),best=S(I,star);if(T[0]===0n)best=min(best,cap(u,b));else for(let h=1;h<8;h++){let cut=A(u,M(q(h,8),S(c,u))),tail=I;if(cmp(cut,c)>=0n)continue;for(let r of es){let den=S(I,M(T,r.c));if(cmp(den,O)<=0n)continue;let gap=S(S(M(den,cut),M(T,r.a)),u);tail=min(tail,expNeg(D(M(n,gap),T)));}let v=cap(cut,b);best=min(best,A(v,M(S(I,v),tail)));}forms[kind]={energy:ou(e),star:ol(star),pair:ol(pair),cap:ou(best),meanFromJoint:ol(D(S(I,best),m)),meanBest:ol(max(star,D(S(I,best),m)))};}return {T:z,forms};});return {id:a.id,threshold:str(low(th,10n**6n)),thermal};});}

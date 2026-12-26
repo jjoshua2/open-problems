@@ -1,0 +1,89 @@
+"""Compare the archived #64 and #85 seeds after 1 and 256 actual sweeps.
+
+Run the pinned research collector directly. These sensitivity experiments
+deliberately do not create scorecards and must never be combined as a pair.
+"""
+import argparse
+import hashlib
+import json
+import math
+from pathlib import Path
+import sys
+
+import recheck
+
+# Energy/site, sigma/site from the submitted log.txt at the closed_inputs.csv pins.
+ARCHIVED = {
+    64: {171217: (-0.6454700279002904, 0.00040111247831073994),
+         171218: (-0.6461738731066606, 0.00038056022486594303)},
+    85: {601: (-0.19889474420955774, 0.000252111921710842),
+         602: (-0.19893917328392985, 0.00023225861783604898)},
+}
+
+
+def run(pr, seed, burn, work, cache):
+    if seed not in ARCHIVED[pr] or burn not in (1, 256):
+        raise ValueError("Expected an archived seed and one of the two warm-ups")
+    row = recheck.checkpoint(pr)
+    args = recheck.inputs(row, (cache / str(pr) / row["weights_sha256"]).resolve())
+    inst = json.loads(Path(args[1]).read_text())
+    sys.path.insert(0, str(recheck.ROOT))
+    import verify
+    revision = verify.bundle_revision()
+    sys.path.insert(0, str(verify.BUNDLE))
+    import jax
+    import numpy as np
+    from qrec_verify import external, score, measure, research
+    jax.config.update("jax_enable_x64", True)
+    budget = 8192 if pr == 64 else 131072
+    chunk = 512 if pr == 64 else 8192
+    energy, sigma = ARCHIVED[pr][seed]
+    result = dict(diagnostic_only=True, claim_ready=False, pr=pr, seed=seed, requested_sweeps=burn,
+                  instance=inst["instance_id"], instance_sha256=row["instance_sha256"],
+                  weights_sha256=row["weights_sha256"], state_sha256=row["state_sha256"],
+                  verifier=revision, source_sha256=research.source_digest(), dependencies=research.versions(),
+                  variant="first", chunk=chunk, samples=budget,
+                  archived_energy=energy, archived_sigma=sigma)
+    work.mkdir(parents=True, exist_ok=False)
+    (work / "plan.json").write_text(json.dumps(result, indent=2) + "\n")
+    system = score.Hm.build(inst)
+    sampler = score.default_sampler(system, inst)
+    state = external.load_state(args[3], args[5], inst, read_only=[str(work)])
+    try:
+        result["state_hash"] = measure.state_hash(state.variables)
+        series = score.collect_adaptive(
+            system, state.model, state.variables, sampler, seed=seed, n_burn=burn,
+            block=32, min_samples=budget, sigma_target_total=None, max_seconds=21600,
+            chunk_size=chunk, per_site=score.I.per_site_divisor(inst))
+    finally:
+        state.close()
+    values = np.asarray(series["e_loc"])
+    if (series["n_burn"] != burn or values.shape != (64, budget // 64)
+            or not series["repeat_check"]["pass"] or not series["kernel_checks"]
+            or not all(k["pass"] for k in series["kernel_checks"])):
+        raise ValueError("Incomplete series or failed local-energy checks")
+    card = measure.scorecard(inst, series)
+    e, s = card["energy_per_site"], card["sigma_per_site"]
+    result.update(sweeps=series["n_burn"], chains=len(values), status=card["status"], stop=series["stop"],
+                  energy=e, sigma=s, energy_matches=math.isclose(e, energy, rel_tol=0, abs_tol=1e-12),
+                  sigma_matches=math.isclose(s, sigma, rel_tol=0, abs_tol=1e-12),
+                  blocks_per_site=(values.real.reshape(64, -1, 32).mean((0, 2)) /
+                                   score.I.per_site_divisor(inst)).tolist(),
+                  max_imag=series["imag_max"], local_energy_checks=series["kernel_checks"],
+                  repeat_check=series["repeat_check"], wall_seconds=series["wall_s"],
+                  series_sha256=hashlib.sha256(values.tobytes()).hexdigest(),
+                  warnings=[g["name"] for g in card["gates"] if g["status"] == "warn"],
+                  failures=[g["name"] for g in card["gates"] if g["status"] == "fail"])
+    (work / "diagnostic.json").write_text(json.dumps(result, indent=2, allow_nan=False) + "\n")
+    print(pr, seed, burn, e, s, result["energy_matches"], result["sigma_matches"])
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("pr", type=int, choices=sorted(ARCHIVED))
+    p.add_argument("--seed", type=int, required=True)
+    p.add_argument("--burn", type=int, required=True, choices=(1, 256))
+    p.add_argument("--dir", type=Path, required=True)
+    p.add_argument("--cache", type=Path, default=Path.home() / ".cache" / "qmbl-rechecks")
+    a = p.parse_args()
+    run(a.pr, a.seed, a.burn, a.dir.resolve(), a.cache)

@@ -1,0 +1,13 @@
+warmup 16 40 [1.25217692e-01 7.39341033e-10] log discrepancy 1.2789769243681803e-13 elapsed 44.08755454099992
+step 16 accept 0.895312 log discrepancy 6.679101716144942e-13 elapsed 57.1
+step 32 accept 0.91875 log discrepancy 5.981348749628523e-11 elapsed 69.5
+step 48 accept 0.901562 log discrepancy 5.981348749628523e-11 elapsed 80.9
+step 64 accept 0.8875 log discrepancy 5.981348749628523e-11 elapsed 92.1
+step 80 accept 0.884375 log discrepancy 5.981348749628523e-11 elapsed 103.8
+step 96 accept 0.914062 log discrepancy 5.981348749628523e-11 elapsed 120.2
+step 112 accept 0.903125 log discrepancy 5.981348749628523e-11 elapsed 133.6
+step 128 accept 0.907812 log discrepancy 5.981348749628523e-11 elapsed 148.1
+step 144 accept 0.901562 log discrepancy 5.981348749628523e-11 elapsed 159.8
+step 160 accept 0.865625 log discrepancy 5.981348749628523e-11 elapsed 167.7
+step 176 accept 0.898438 log discrepancy 5.981348749628523e-11 elapsed 178.2
+saved 16 3200

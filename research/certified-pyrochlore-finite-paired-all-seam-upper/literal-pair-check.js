@@ -1,0 +1,6 @@
+function literalFilter(wit,rows){let out=[];for(let [N,a,b] of [[48,0,3],[64,4,5]]){let c=wit.cases.find(x=>x.N===N),r=rows.find(x=>x.N===N).records.find(x=>x.a===a&&x.b===b),A=c.tiles[a],B=c.tiles[b],na=A.n,nb=B.n,den=BigInt(r.choices.all.best.den);let K=r.seams.map(x=>[x.i,na+x.j]),H=[...A.edges,...B.edges.map(([i,j])=>[na+i,na+j]),...K];let q=new Map;for(let i=0;i<A.states.length;i++)for(let j=0;j<B.states.length;j++){let v=BigInt(A.q[i])*BigInt(B.q[j]);if(v)q.set(A.states[i]|B.states[j]<<na,v)}
+let f=new Map;function inc(m,v){if(v)f.set(m,(f.get(m)||0n)+v)}
+for(let [m,v]of q){inc(m,den*v);for(let [i,j]of K){let diff=((m>>i)^(m>>j))&1;inc(m,diff?v:-v);if(diff)inc(m^(1<<i)^(1<<j),-2n*v)}}
+let norm=0n,E=0n,nonzero=0;for(let [m,v]of f){if(!v)continue;let pc=0;for(let x=m;x;x&=x-1)pc++;if(pc!==(na+nb)/2)throw Error('rank');let comp=((1<<(na+nb))-1)^m;if((f.get(comp)||0n)!==BigInt(A.parity*B.parity)*v)throw Error('comp');
+norm+=v*v;nonzero++;for(let [i,j]of H){let diff=((m>>i)^(m>>j))&1;E+=diff?-v*v:v*v;if(diff)E+=2n*v*(f.get(m^(1<<i)^(1<<j))||0n)}}
+if(String(norm)!==r.choices.all.best.norm||String(E)!==r.choices.all.best.energyNum)throw Error('literal mismatch');out.push({N,a,b,den:String(den),nonzero,norm:String(norm),rawEnergy:String(E),H:H.length,K:K.length})}return out;}

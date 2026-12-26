@@ -1,0 +1,34 @@
+[
+  {
+    "netket": "3.22.4",
+    "jax": "0.8.3",
+    "runs": [
+      {
+        "requested": 256,
+        "discard_argument": 1,
+        "explicit_draws": 256
+      },
+      {
+        "requested": 4096,
+        "discard_argument": 16,
+        "explicit_draws": 4096
+      }
+    ]
+  },
+  {
+    "netket": "3.23.0",
+    "jax": "0.8.3",
+    "runs": [
+      {
+        "requested": 256,
+        "discard_argument": 256,
+        "explicit_draws": 256
+      },
+      {
+        "requested": 4096,
+        "discard_argument": 4096,
+        "explicit_draws": 4096
+      }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+function alternate(witnesses){
+function pop(x){let k=0;while(x){k++;x&=x-1}return k}
+let fourier=Array.from({length:16},(_,s)=>{let c=0;for(let x=0;x<16;x++)if(pop(x)===2)c+=pop(s&x)%2?-1:1;return c});if(fourier.some((c,s)=>c!==[6,0,-2,0,6][pop(s)]))throw Error("Fourier");
+function layer(W,q){let n=W*W,adj=[];for(let i=0;i<n;i++){let x=i%W,y=Math.floor(i/W),v=[i];if(x>0)v.push(i-1);if(y>0)v.push(i-W);adj.push(v)}
+let pe=Array.from({length:1<<n},(_,x)=>x).filter(x=>pop(x)%2===0),ix=new Map(pe.map((x,i)=>[x,i])),mat=Array.from(pe,()=>Array(pe.length).fill(0n)),degree=Array(n).fill(0);let even=0,odd=0;
+function dfs(i,a,aw){if(i===n){let b=0,good=0;for(let j=0;j<n;j++){if(degree[j]%2)b|=1<<j;if(degree[j]===0||degree[j]===3)good++;}if(pop(a)%2!==pop(b)%2)throw Error("parity");if(!ix.has(a)){odd++;return;}even++;mat[ix.get(a)][ix.get(b)]+=aw*3n**BigInt(good);return;}
+let v=adj[i];for(let k=0;k<1<<v.length;k++){let d=pop(k);for(let j=0;j<v.length;j++)if(k>>j&1)degree[v[j]]++;dfs(i+1,a|((d%2)<<i),aw*(d===0||d===3?3n:1n));for(let j=0;j<v.length;j++)if(k>>j&1)degree[v[j]]--;}}
+dfs(0,0,1n);let row=mat.map((r,i)=>{let num=r.reduce((a,x,j)=>a+x*BigInt(q[j]),0n);return[num,BigInt(q[i])]});let min=row[0],max=row[0];for(let r of row){if(r[0]*min[1]<min[0]*r[1])min=r;if(r[0]*max[1]>max[0]*r[1])max=r}let total=mat.reduce((a,r)=>a+r.reduce((b,x)=>b+x,0n),0n),k=BigInt(2*n),upBound=(p,s)=>max[0]*s**k<max[1]*(2n*p)**k;
+return{W,n,edges:adj.reduce((a,x)=>a+x.length,0),dim:pe.length,even,odd,total:String(total),lo:min.map(String),hi:max.map(String),belowPending:upBound(1507044923400n,10n**12n),belowPublished:upBound(15053744189n,10n**10n),T00:String(mat[0][0]),T2_00:String(mat[0].reduce((a,x,i)=>a+x*mat[i][0],0n))};}
+function control(L){let n=4*L,edges=[];for(let i=0;i<n;i++){let x=i%2,y=(i>>1)%2,z=i>>2;edges.push([i,n+i]);if(x)edges.push([i,n+i-1]);if(y)edges.push([i,n+i-2]);if(z)edges.push([i,n+i-4]);}
+let par=Array.from({length:2*n},(_,i)=>i),find=x=>{while(par[x]!==x)x=par[x];return x},tree=Array.from(par,()=>[]),extra=[];for(let [k,[u,v]] of edges.entries()){let a=find(u),b=find(v);if(a===b)extra.push([k,u,v]);else{par[a]=b;tree[u].push([v,k]);tree[v].push([u,k]);}}
+let basis=extra.map(([k,u,v])=>{function path(x,prev){if(x===v)return 0n;for(let [y,j] of tree[x])if(y!==prev){let p=path(y,x);if(p!==null)return p^(1n<<BigInt(j))}return null;}return (1n<<BigInt(k))^path(u,-1)});
+let sum=0n,count=0;for(let i=0;i<1<<basis.length;i++){let m=0n;for(let j=0;j<basis.length;j++)if(i>>j&1)m^=basis[j];let d=Array(2*n).fill(0);for(let [k,[u,v]] of edges.entries())if(m>>BigInt(k)&1n){d[u]++;d[v]++}if(d.some(x=>x%2))throw Error("cycle parity");sum+=3n**BigInt(d.filter(x=>x===0||x===4).length);count++;}return{L,edges:edges.length,cycleRank:basis.length,evenCount:count,sum:String(sum)};}
+return{fourier,layers:witnesses.map(x=>layer(x.W,x.vec)),controls:[1,2].map(control)}}

@@ -1,0 +1,52 @@
+{
+  "srcs": [
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "2c7361465083b2f452f5d00c21baf45e96df6a99",
+      "match": true,
+      "params": {
+        "element": "He",
+        "Z": 2,
+        "charge": 0,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none"
+      },
+      "raw": "{\n  \"model\": \"Atom\",\n  \"lattice\": \"atom\",\n  \"n_sites\": 1,\n  \"boundary\": \"O\",\n  \"n_electrons\": 2,\n  \"params\": {\n    \"element\": \"He\",\n    \"Z\": 2,\n    \"charge\": 0,\n    \"N_up\": 1,\n    \"N_dn\": 1,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Atom/He_q0_s0_none\",\n  \"rows\": [\n    {\n      \"energy\": -2.90372,\n      \"sigma\": 0.00001,\n      \"energy_variance\": null,\n      \"dof\": 2,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"PauliNet\",\n      \"method_detail\": \"deep Jastrow factor on the Hartree-Fock determinant (node-less ground state)\",\n      \"method_as_published\": \"PauliNet [VMC, deep Jastrow factor on the Hartree-Fock determinant (node-less ground state)]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"Z. Schätzle, J. Hermann & F. Noé, Convergence to the fixed-node limit in deep variational Monte Carlo, J. Chem. Phys. 154, 124108 (2021), arXiv:2010.05316, doi:10.1063/5.0032836\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:2010.05316 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"2.90 372(1) (printed without a minus sign)\",\n        \"note\": \"J. Chem. Phys. 154, 124108 Table I, journal text line 346; same digits (and the same missing sign) in the arXiv text | Hartree, total energy of the He atom; singlet ground state\",\n        \"secondary_of\": null\n      },\n      \"corrections\": [\n        {\n          \"field\": \"energy\",\n          \"from\": \"2.90372 (as printed)\",\n          \"to\": -2.90372,\n          \"reason\": \"sign restored (ruling of 2026-11-12): the exact reference beside it is −2.903 724 722 and the correlation fraction 99.98(2)% needs a negative energy; same misprint in arXiv v2\"\n        }\n      ]\n    }\n  ]\n}\n"
+    },
+    {
+      "ref": "main",
+      "sha": "2c7361465083b2f452f5d00c21baf45e96df6a99",
+      "match": true,
+      "params": {
+        "element": "He",
+        "Z": 2,
+        "charge": 0,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none"
+      },
+      "raw": "{\n  \"model\": \"Atom\",\n  \"lattice\": \"atom\",\n  \"n_sites\": 1,\n  \"boundary\": \"O\",\n  \"n_electrons\": 2,\n  \"params\": {\n    \"element\": \"He\",\n    \"Z\": 2,\n    \"charge\": 0,\n    \"N_up\": 1,\n    \"N_dn\": 1,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Atom/He_q0_s0_none\",\n  \"rows\": [\n    {\n      \"energy\": -2.90372,\n      \"sigma\": 0.00001,\n      \"energy_variance\": null,\n      \"dof\": 2,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"PauliNet\",\n      \"method_detail\": \"deep Jastrow factor on the Hartree-Fock determinant (node-less ground state)\",\n      \"method_as_published\": \"PauliNet [VMC, deep Jastrow factor on the Hartree-Fock determinant (node-less ground state)]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"Z. Schätzle, J. Hermann & F. Noé, Convergence to the fixed-node limit in deep variational Monte Carlo, J. Chem. Phys. 154, 124108 (2021), arXiv:2010.05316, doi:10.1063/5.0032836\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:2010.05316 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"2.90 372(1) (printed without a minus sign)\",\n        \"note\": \"J. Chem. Phys. 154, 124108 Table I, journal text line 346; same digits (and the same missing sign) in the arXiv text | Hartree, total energy of the He atom; singlet ground state\",\n        \"secondary_of\": null\n      },\n      \"corrections\": [\n        {\n          \"field\": \"energy\",\n          \"from\": \"2.90372 (as printed)\",\n          \"to\": -2.90372,\n          \"reason\": \"sign restored (ruling of 2026-11-12): the exact reference beside it is −2.903 724 722 and the correlation fraction 99.98(2)% needs a negative energy; same misprint in arXiv v2\"\n        }\n      ]\n    }\n  ]\n}\n"
+    }
+  ],
+  "refs": {
+    "3c7367cdd66e6d375ff5d3b259871f2fe567d8a6": {
+      "sha": "3c7367cdd66e6d375ff5d3b259871f2fe567d8a6",
+      "content": "{\n  \"files\": [\n    {\n      \"file\": \"README.md\",\n      \"sha256\": \"b0a76df27072007787234517c7d4579eef3c78b2a0c38b888850a69365074819\",\n      \"git\": \"bc4fdc3dc1ff983a9c25b6b5d731b477c7ecbd6a\"\n    },\n    {\n      \"file\": \"verify_observable.py\",\n      \"sha256\": \"096cdbfde0f691f39034712146ac941c16b5e88dcd548b5f34a94ce1cc400ea8\",\n      \"git\": \"8f9187db5c9b9c017cfbd8b56fe748f7407a6780\"\n    },\n    {\n      \"file\": \"replay.log\",\n      \"sha256\": \"b335cce95564ec97c791529b21b4ce3f981371270fdfb13906f68a477ab73516\",\n      \"git\": \"71460ef6a4978970177ad34f64fbaabbbfe6da8b\"\n    },\n    {\n      \"file\": \"rows.json\",\n      \"sha256\": \"98468c2c2eebf4a5cf998045d134ccab63258439126c8cf3d8031061c1a46c6f\",\n      \"git\": \"4174066240ae3fc15ffda350c305892f2e5b17f9\"\n    },\n    {\n      \"file\": \"anchor.json\",\n      \"sha256\": \"7751642f47ce9a35affdb519e3b3f295ed42225bd2d95757160bae7aed1b3fc7\",\n      \"git\": \"2569df4318ee9f54c41fdfd8336e9020a1197505\"\n    },\n    {\n      \"file\": \"old_analytic_cert.json\",\n      \"sha256\": \"7ae60bcef2e94c783bd2407738ed433f761de852a9c85431ab0d1d80b8a7171c\",\n      \"git\": \"8e17f0e9ba348a35d2c4e26be090d4d97d98d7cb\"\n    },\n    {\n      \"file\": \"He_q0_s0_none.json\",\n      \"sha256\": \"46931ee8f330dc5f66c92a8361c2c2a74ef2caf2c4098c5ecd7a19f7a04c4088\",\n      \"git\": \"2c7361465083b2f452f5d00c21baf45e96df6a99\"\n    },\n    {\n      \"file\": \"QMBL_LICENSE\",\n      \"sha256\": \"feb39d08315eb3838fc3a12ddc6a085692d4253a30dae51f72a99bd68162205a\",\n      \"git\": \"b4ef87f2b60a214ca3eb2819f899940fb1ef0c2b\"\n    },\n    {\n      \"file\": \"SHA256SUMS\",\n      \"sha256\": \"873158cce8e087f312c390a8177cc536f4d8aeda49e1319197d8215aa573736d\",\n      \"git\": \"e841de90ddf47dff7d8a20523abed1d6b9b3d638\"\n    }\n  ],\n  \"prior_analytic\": \"08eb57d90779dd6d2ca7d9e0105fb05d22cb6e8b\",\n  \"prior_lower\": \"d9e317379c38695ef864b2d5d09114c7984a0d49\",\n  \"status\": \"author exact frozen pending independent audit\"\n}\n"
+    },
+    "b59ac02176fc98a03f5573fa5dfeca1cea7dcebc": {
+      "sha": "b59ac02176fc98a03f5573fa5dfeca1cea7dcebc",
+      "content": "{\n  \"author\": \"3c7367cdd66e6d375ff5d3b259871f2fe567d8a6\",\n  \"verdict\": \"PASS independent exact kinetic-form and angular recurrence\",\n  \"files\": {\n    \"INDEPENDENT_AUDIT.md\": \"d06991e9d56fab38cac8f525fddea75b09c602b3\",\n    \"independent_angular.py\": \"bcb3f73829417499fe4f9b94ce3435482488e3b0\",\n    \"independent_angular.log\": \"40f632e59836d5995fa81892bf05f2aae06f3422\"\n  }\n}\n"
+    },
+    "f77606b83e7d2e42961738511297761f9bb30740": {
+      "sha": "f77606b83e7d2e42961738511297761f9bb30740",
+      "content": "{\n  \"status\": \"author exact hosted pending peer\",\n  \"files\": {\n    \"README.md\": \"1a4b49cc0974f6078dc8a1171686118baa0a8fcf\",\n    \"verify.js\": \"7fdced5f887d134d1e6b09d1ad3d4b1d094970b4\",\n    \"rows.json\": \"1f7b7b0553d14b4bc94c66212f95b2b99ee95d94\",\n    \"source-readback.json\": \"1de9ae8d3a5f5e92e885aab252018f008a37306c\",\n    \"current-ledger-readback.json\": \"fdc0a8c6fa38ba8b7bde12a4493d5ec366c53b3c\",\n    \"old_analytic_cert.json\": \"8e17f0e9ba348a35d2c4e26be090d4d97d98d7cb\",\n    \"anchor.json\": \"2569df4318ee9f54c41fdfd8336e9020a1197505\",\n    \"prior-angular-rows.json\": \"4174066240ae3fc15ffda350c305892f2e5b17f9\",\n    \"SOURCE_LICENSE\": \"b4ef87f2b60a214ca3eb2819f899940fb1ef0c2b\"\n  },\n  \"counts\": {\n    \"rows\": 10,\n    \"strictNegative\": 5,\n    \"strictPositive\": 0,\n    \"nonwins\": 5\n  },\n  \"dependency\": {\n    \"author\": \"3c7367cdd66e6d375ff5d3b259871f2fe567d8a6\",\n    \"peer\": \"b59ac02176fc98a03f5573fa5dfeca1cea7dcebc\"\n  }\n}\n"
+    },
+    "484f609576453f58581dd635ce6cf5d3d1438e34": {
+      "sha": "484f609576453f58581dd635ce6cf5d3d1438e34",
+      "content": "{\n  \"status\": \"independent PASS\",\n  \"author\": \"f77606b83e7d2e42961738511297761f9bb30740\",\n  \"audit\": \"db10dc5fea943db81e426fd4fe8631452fe2245b\",\n  \"alternate\": \"91ee96ca3aa51fbb23edb4d808d22aa909dc760f\",\n  \"rows\": \"c60b96b35758a9028e3044d8f48e210bac403a0c\",\n  \"source\": \"94c946f0e89076be58d2edf954e056045d387907\"\n}"
+    }
+  },
+  "radialHash": "1f7b7b0553d14b4bc94c66212f95b2b99ee95d94",
+  "angularHash": "4174066240ae3fc15ffda350c305892f2e5b17f9"
+}

@@ -1,0 +1,31 @@
+const gcd=(a,b)=>{while(b){let t=a%b;a=b;b=t;}return a<0n?-a:a;};
+function q(a,b=1){a=BigInt(a);b=BigInt(b);if(!b)throw Error('zero');if(b<0n){a=-a;b=-b;}let g=gcd(a,b);return[a/g,b/g];}
+const P=s=>{let z=String(s);if(z.includes('/'))return q(...z.split('/'));let[a,b='']=z.split('.');return q(a+b,10n**BigInt(b.length));},A=(a,b)=>q(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),M=(a,b)=>q(a[0]*b[0],a[1]*b[1]),N=a=>q(-a[0],a[1]),S=(a,b)=>A(a,N(b)),D=(a,b)=>q(a[0]*b[1],a[1]*b[0]),pow=(a,n)=>q(a[0]**BigInt(n),a[1]**BigInt(n)),cmp=(a,b)=>a[0]*b[1]-b[0]*a[1],str=a=>a.join('/'),abs=a=>a[0]<0n?N(a):a,min=(a,b)=>cmp(a,b)<=0n?a:b,max=(a,b)=>cmp(a,b)>=0n?a:b,sum=a=>a.reduce(A,q(0));
+function ck(c,m){if(!c)throw Error(m);}
+const comb=(n,k)=>{let x=1n;for(let j=1;j<=k;j++)x=x*BigInt(n+1-j)/BigInt(j);return x;},fac=[1n];for(let j=1;j<=64;j++)fac.push(fac[j-1]*BigInt(j));
+function atan(d,n){let t=sum(Array.from({length:n},(_,j)=>q(j%2?-1:1,BigInt(2*j+1)*BigInt(d)**BigInt(2*j+1))));let s=A(t,q(n%2?-1:1,BigInt(2*n+1)*BigInt(d)**BigInt(2*n+1)));return[min(t,s),max(t,s)];}
+const a=atan(5,32),b=atan(239,16),pi=[S(M(q(16),a[0]),M(q(4),b[1])),S(M(q(16),a[1]),M(q(4),b[0]))];
+function sqrtI(x){let scale=10n**35n,lo=0n,hi=scale;while(hi*hi*x[1]<=x[0]*scale*scale)hi*=2n;while(hi-lo>1n){let m=(lo+hi)/2n;if(m*m*x[1]<=x[0]*scale*scale)lo=m;else hi=m;}return[q(lo,scale),q(hi,scale)];}
+const ci=[D(q(1),sqrtI(pi[1])[1]),D(q(1),sqrtI(pi[0])[0])];
+function low(x,scale=10n**18n){let n=x[0]*scale/x[1];if(x[0]<0n&&x[0]*scale%x[1])n--;return q(n,scale);}
+function verifyECH(sel){
+ const O=q(0),I=q(1),s=10n**60n,down=x=>low(x,s),up=x=>N(low(N(x),s));
+ function logUnit(x){ck(cmp(x,I)>=0n&&cmp(x,q(2))<=0n,'log unit');let y=D(S(x,I),A(x,I)),a=down(y),b=up(y),aa=down(pow(a,2)),bb=up(pow(b,2)),tl=a,th=b,l=O,h=O;for(let j=0;j<100;j++){l=down(A(l,D(tl,q(2*j+1))));h=up(A(h,D(th,q(2*j+1))));tl=down(M(tl,aa));th=up(M(th,bb));}return [M(q(2),l),M(q(2),A(h,D(th,M(q(201),S(I,bb)))))]}
+ let ln2=logUnit(q(2));function logI(x){if(cmp(x,I)<0n){let z=logI(D(I,x));return[N(z[1]),N(z[0])]}let n=0;while(cmp(x,q(2))>0n){x=D(x,q(2));n++;}let z=logUnit(x);return [A(z[0],M(q(n),ln2[0])),A(z[1],M(q(n),ln2[1]))]}
+ function expMinusUp(x){let v=I,t=I;for(let j=1;j<=80;j++){t=D(M(t,x),q(j));v=A(v,t);}return up(D(I,v))}
+ function logZ(beta,ground,deg,gaps){let z=sum(deg.map((d,i)=>M(q(d),expMinusUp(M(beta,gaps[i])))));return A(M(beta,N(ground)),logI(z)[1]);}
+ let beta=Array.from({length:7},(_,i)=>q(i,2)),H=beta.map(b=>logZ(b,q(-5,4),[3,2,6,5],[O,q(1,2),q(3,2),q(2)])),E=beta.map(b=>logZ(b,q(-1),[2,2,4],[O,I,q(3,2)])),B=beta.map(b=>logZ(b,q(-3,4),[1,3],[O,I]));
+ let caps=[{kind:'dimension',h:0,e:0,a:ln2[1],b:O}];for(let i=0;i<7;i++){caps.push({kind:'hub',h:i,e:0,a:M(q(1,5),A(H[i],ln2[1])),b:D(beta[i],q(2))});caps.push({kind:'bond',h:i,e:0,a:A(M(q(2,5),B[i]),M(q(1,5),ln2[1])),b:D(beta[i],q(3))});for(let j=0;j<7;j++)caps.push({kind:'mixed',h:i,e:j,a:A(M(q(4,25),H[i]),M(q(3,25),E[j])),b:A(M(q(2,5),beta[i]),M(q(1,5),beta[j]))});}
+ const cut=q(-3,10),sAt=c=>A(c.a,M(c.b,cut)),bestkind=k=>caps.filter(c=>c.kind===k).reduce((a,b)=>cmp(sAt(a),sAt(b))<0n?a:b),best=['dimension','bond','hub','mixed'].map(bestkind);let rows=[];
+ for(let x of sel){let L=x.L,Ns=x.N,U=P(x.U),Lphys=P(x.Lphys),n=Nsc(Ns),id=(x,y,z)=>5*((((x%L)+L)%L)+L*(((y%L)+L)%L))+z;function Nsc(n){return n}
+ let edges=[],hub=[],insert=[];for(let y=0;y<L;y++)for(let i=0;i<L;i++){hub.push(id(i,y,0),id(i,y,1));for(let k=0;k<3;k++){let e=id(i,y,k+2),a=id(i,y,0),b=id(i-(k===1?1:0),y-(k===2?1:0),1);insert.push(e);edges.push([a,e],[b,e]);}}
+ let adj=Array.from({length:Ns},()=>[]),keys=new Set();for(let [u,v] of edges){ck(!keys.has(u+','+v)&&hub.includes(u)&&insert.includes(v),'edge');keys.add(u+','+v);adj[u].push(v);adj[v].push(u);}ck(edges.length===6*L*L&&hub.every(x=>adj[x].length===3)&&insert.every(x=>adj[x].length===2),'degree');
+ let sh=hub.map(x=>[x,...adj[x]]),se=insert.map(x=>[x,...adj[x]]);for(let site=0;site<Ns;site++){let a=sh.filter(s=>s.includes(site)).length,b=se.filter(s=>s.includes(site)).length;ck(2*a+b===5,'SSA fraction cover');ck(a+(hub.includes(site)?1:0)===2,'hub cover');ck(adj[site].length+(insert.includes(site)?1:0)===3,'bond cover');}for(let [a,b] of edges){ck(sh.filter(s=>s.includes(a)&&s.includes(b)).length===1&&se.filter(s=>s.includes(a)&&s.includes(b)).length===1,'edge cover');}
+ let gap=S(cut,U),globDen=S(N(Lphys),cut),ground={global:str(D(gap,globDen)),meanBond:str(M(q(5,6),gap)),fraction:str(M(q(5,3),gap))};
+ let hi=q(3,10),p=D(S(U,Lphys),S(hi,Lphys)),r=D(S(cut,Lphys),S(hi,Lphys));ck(cmp(p,O)>0n&&cmp(p,r)<0n&&cmp(r,I)<0n,'pure probabilities');let kl=A(M(p,logI(D(p,r))[0]),M(S(I,p),logI(D(S(I,p),S(I,r)))[0]));ground.pureNat=str(low(kl,10n**12n));ground.pureBits=str(low(D(kl,ln2[1]),10n**12n));ground.pinsker=str(low(M(q(2),pow(S(r,p),2)),10n**12n));
+ let thresholds=best.map(c=>{let T=D(gap,sAt(c)),k=T[0]*1000000n/T[1],lo=q(k,1000000n),hi=q(k+1n,1000000n);ck(cmp(M(lo,c.b),I)<0n&&cmp(S(gap,M(lo,sAt(c))),O)>0n&&cmp(S(gap,M(hi,sAt(c))),O)<=0n,'threshold');return {kind:c.kind,T:str(lo),next:str(hi)}});
+ let thermal=[];for(let ts of ["0",".05",".1",".15",".2",".21",".22",".23",".24",".25",".26",".27",".28",".29",".3",".35",".4"]){let T=P(ts),forms={};for(let kind of ['dimension','bond','hub','mixed']){let cand=caps.filter(c=>c.kind===kind&&cmp(M(T,c.b),I)<0n).map(c=>({h:c.h,e:c.e,eu:D(A(U,M(T,c.a)),S(I,M(T,c.b)))}));let v=cand.reduce((a,b)=>cmp(a.eu,b.eu)<=0n?a:b),g=max(O,S(cut,v.eu));forms[kind]={h:v.h,e:v.e,Eupper:str(up(v.eu)),global:str(low(D(g,globDen),10n**12n)),meanBond:str(low(M(q(5,6),g),10n**12n)),fraction:str(low(M(q(5,3),g),10n**12n)),strict:cmp(g,O)>0n};}let g=Object.values(forms).reduce((a,b)=>cmp(P(a.global),P(b.global))>=0n?a:b);thermal.push({T:ts,forms,best:g.global,improvesDimension:cmp(P(g.global),P(forms.dimension.global))>0n,improvesHub:cmp(P(g.global),P(forms.hub.global))>0n,rescue:!forms.dimension.strict&&g.strict});}
+ rows.push({id:x.id,N:Ns,edges:edges.length,hubStars:sh.length,edgeStars:se.length,ground,thresholds,thermal});
+ }
+ return {rows,entropyBest:best.map(c=>({kind:c.kind,betaHub:str(beta[c.h]),betaEdge:str(beta[c.e]),intercept:str(c.a),slope:str(c.b),entropyAtCut:str(sAt(c))})),controls:caps.map(c=>({kind:c.kind,h:c.h,e:c.e,a:str(c.a),b:str(c.b),sAtCut:str(sAt(c))}))};
+}

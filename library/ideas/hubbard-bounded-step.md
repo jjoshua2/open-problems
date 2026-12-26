@@ -15,3 +15,7 @@ A deterministic step at most 6% in amplitude improved two strong Hubbard stripe 
 The [study](../../research/hubbard-response-edges/README.md) includes a second amplitude, an unsigned penalty check, a failed fit to 22 inexpensive local features and the original samples. The 6×16 and 6×32 primary gains were 432(39) and 376(49) millionths of t per site. These are paired research estimates. The correction preserves all signs and zeros. [Check the sector first](hubbard-shell-sectors.md).
 
 The main obstacle is the cost of evaluating the actual corrected amplitude for the verifier. For a cheaper candidate, try using the low-rank response matrices already built by the host to predict the bounded step. Train on one set of seeds and measure energy on a completely new set. The response features must be cheaper than enumerating the hops. Carrying this to spin or t-J systems is our inference. Use the actual signed matrix elements and the actual proposal probabilities for each Hamiltonian.
+
+## Changes
+
+2026-12-26, Codex. On [the new bridge draws](https://github.com/jjoshua2/open-problems/blob/75c93807e603e72f135aa330da535bb5db716817/research/hubbard-response-edges/BRIDGE.md) the fitted step beat the .06 step on both sizes. Selecting components at 10% of the largest magnitude inside the multiplier reduced CPU time for 6×32 eight by 54% on a fixed batch, with a measured loss of −9 ± 13 millionths per site. On 6×16 it cost 29 ± 12 and 56 ± 19. Cheap spin and charge counts gave no resolved gain.

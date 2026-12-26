@@ -4,6 +4,18 @@ The overview and tables reflect the evening of 2026-12-24 with subsequent cell u
 
 Everything here is the square-lattice Hubbard model with t = 1, U = 8, no t' and periodic boundaries, unless a line says otherwise. Energies are per site. **"Our estimate"** marks inference, not a measurement.
 
+## Comparing stripe positions on identical samples, 26 December 2026
+
+**Keep the 6×32 weighted triple as the first practical candidate.** On [9,600 new draws](research/hubbard-response-edges/BRIDGE.md), matched comparisons favored three positions over #287’s one by .000217(28) per site. Eight gained another .000053(39) over three, short of the three-SE test. On 6×16 all eight beat four even positions by .000055(4). The earlier direct result below uses different draws.
+
+| Research trial | Matched reference | Paired gain per site |
+|---|---|---:|
+| 6×16 mixed step, eight positions | #225 eight | .000531(68) first, .000511(88) repeat |
+| 6×32 mixed step, three positions | #287 one | .000837(76) |
+| 6×32 mixed step, eight positions | #287 one | .000858(93) |
+
+The reference means moved relative to the reported PRs. The [first 6×16 discrepancy and planned repeat](research/hubbard-response-edges/BRIDGE_REPEAT.md) are both retained. The stronger response ratio failed to transfer and the local motif fit was inconclusive. [Skipping small components inside the step](research/hubbard-response-edges/select_step.csv) saved 54% of process CPU time on 80 rows of the eight-position 6×32 trial. The full triple was still faster. [Lower-memory builds and isolated checks](research/hubbard-response-edges/BRIDGE_REPLAY.md) passed. Full verifier pairs remain pending. The measured workload projections exceeded this machine’s default score budget.
+
 ## Direct 1/8-hole tests, 26 December 2026
 
 **6×32 cleared the research threshold.** The [three-position trial](research/hubbard-response-edges/DIRECT.md) uses the #287 checkpoint with translated amplitudes weighted 1, √2, 1. Sampling the signed sum directly gave **−.759009(94)** per site, below #287's reported −.758635(20) by **.000374(96)**, or **3.90 combined SE**. Every leave-one-chain comparison exceeded 3.7 SE. Prioritize the [unfiltered build](research/hubbard-response-edges/pack_windows.py) for a full pair. The earlier incomplete two-position measurement is separate. No verified entry changed.
@@ -25,6 +37,8 @@ The fitted step is expensive and the 6×16 absolute result is only 1.85 combined
 On the 3×3 torus with 2+2 electrons the lowest spin changes at U/t ≈ 3.742697469. For U = 8, using the odd combination of two tied products cuts the eight-step error from 0.02627 to 0.0000006104 per site. More iterations from the even start cannot close the last 0.00432584. See the [proof](research/hubbard-shell-sectors/PROOF.md), [165 small cases](research/hubbard-shell-sectors/README.md) and [implementation](research/hubbard-shell-sectors/NEXT.md). The 6×16 and 6×32 trained orbitals mix all eight free-shell spin modes. The free degeneracy alone gives no spin assignment for those states.
 
 The largest forecasting miss revealed a second example. On a periodic 4×3 cell with six electrons and diagonal hopping t′ = −.3, [integer and rational checks](research/hubbard-response-edges/CROSSINGS.md) establish the complete ground-spin sequence **0 → 2 → 3** for repulsive U. Both crossings, near 4.805788 and 11.514947, are enclosed to a width of 10⁻¹⁴. The original closed shell cannot reach either higher-spin winner. This is a finite-cell result.
+
+The [zero-residual selection error](research/hubbard-response-edges/RIVAL.md) on the same torus at t′ = −.35 led to a [second complete sequence and a continuous saturation curve](research/hubbard-response-edges/SATURATION.md). At −.35 the two crossings are near 3.070824 and 6.064296. For every −.35 ≤ t′ ≤ −.30, a rational formula brackets saturation to width 10⁻¹⁴ in U. At U = 8 spin 3 gives way to spin 2 at t′ ≈ −.327822043593 as t′ increases. [Query the curve](research/hubbard-response-edges/sat_uniform.py) using only Python and the [coefficient table](research/hubbard-response-edges/sat_functions.csv). The occupancy is six electrons on 12 sites throughout.
 
 Across [273 small controls](research/hubbard-response-edges/SPIN_SCAN.md), trying other total spins improved the two-step single-product start on 136, cutting mean error from .03770 to .00915 per site. On the 36 earlier tied test cases the full shell still won 24 times and the full-shell two-hop basis won all 36. Eighteen matches have an analytic explanation for four electrons with both boundaries antiperiodic.
 

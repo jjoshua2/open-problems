@@ -1,0 +1,181 @@
+{
+  "hashes": [
+    [
+      "README.md",
+      true
+    ],
+    [
+      "selection.json",
+      true
+    ],
+    [
+      "verify.js",
+      true
+    ],
+    [
+      "literal-pair-check.js",
+      true
+    ],
+    [
+      "rows.json",
+      true
+    ],
+    [
+      "source_readback.json",
+      true
+    ]
+  ],
+  "prior": "5bbab24bbc3486716c802026854bb865240c07cf",
+  "witness": "54a38b55bfc10182efcaf92e215c9e8643627072",
+  "prereg": "57e50d74e04904451f58983fa50b39171d0a7ec3",
+  "source": [
+    {
+      "path": "data/Heisenberg/pyrochlore-2x2x3_48_P.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "629779a1833c5df5bdb387e4b576d7284a508329",
+      "match": true,
+      "N": 48,
+      "rows": [
+        [
+          "VMC",
+          -96.5376,
+          0.0384
+        ]
+      ]
+    },
+    {
+      "path": "data/Heisenberg/pyrochlore-2x2x3_48_P.json",
+      "ref": "main",
+      "sha": "629779a1833c5df5bdb387e4b576d7284a508329",
+      "match": true,
+      "N": 48,
+      "rows": [
+        [
+          "VMC",
+          -96.5376,
+          0.0384
+        ]
+      ]
+    },
+    {
+      "path": "data/Heisenberg/pyrochlore-2x2x4_64_P.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "85202adefc54d5cf0a29c1bcf7d47ac7782188cc",
+      "match": true,
+      "N": 64,
+      "rows": [
+        [
+          "VMC",
+          -126.0544,
+          0.0512
+        ],
+        [
+          "VMC",
+          -125.6448,
+          0.0512
+        ],
+        [
+          "DMRG",
+          -126.0288,
+          null
+        ]
+      ]
+    },
+    {
+      "path": "data/Heisenberg/pyrochlore-2x2x4_64_P.json",
+      "ref": "main",
+      "sha": "85202adefc54d5cf0a29c1bcf7d47ac7782188cc",
+      "match": true,
+      "N": 64,
+      "rows": [
+        [
+          "VMC",
+          -126.0544,
+          0.0512
+        ],
+        [
+          "VMC",
+          -125.6448,
+          0.0512
+        ],
+        [
+          "DMRG",
+          -126.0288,
+          null
+        ]
+      ]
+    },
+    {
+      "path": "data/Heisenberg/pyrochlore-2x2x6_96_P.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "33ca5bb1cf942687201ce9afaf3201434106be37",
+      "match": true,
+      "N": 96,
+      "rows": [
+        [
+          "VMC",
+          -188.8128,
+          0.1536
+        ],
+        [
+          "VMC",
+          -188.16,
+          0.384
+        ]
+      ]
+    },
+    {
+      "path": "data/Heisenberg/pyrochlore-2x2x6_96_P.json",
+      "ref": "main",
+      "sha": "33ca5bb1cf942687201ce9afaf3201434106be37",
+      "match": true,
+      "N": 96,
+      "rows": [
+        [
+          "VMC",
+          -188.8128,
+          0.1536
+        ],
+        [
+          "VMC",
+          -188.16,
+          0.384
+        ]
+      ]
+    }
+  ],
+  "liveUpper": {
+    "sha": "d8a90fc33a2d4871fdf45268ca176a416f725296",
+    "lines": [
+      "| Heisenberg/pyrochlore-2x2x3_48_P | -161697779/332305134 ≤ -486594284757/1000000000000 S·S/site | -5174328928/55384189 ≤ -93426102673454/1000000000000 | Literal finite primitive periodic induced-ring fused product of normalized integer tiles, exact Rayleigh; no spin-pure or restricted eigenminimum. | Primary mVMC -0.5028/site and [PR #143](https://github.com/quantum-many-body-leaderboard/open-problems/pull/143) −.5038641220384 ± .0000154346741 (merged external; tails/Rhat) stronger stochastic, not exact; no record. | [Independent proof](research/certified-pyrochlore-finite-fused-ring-upper/INDEPENDENT_AUDIT.md) |",
+      "| Heisenberg/pyrochlore-2x2x4_64_P | -8611779150256883/17972968635115648 ≤ -479151737539/1000000000000 S·S/site | -17223558300513766/140413817461841 ≤ -122662844810087/1000000000000 | Literal finite primitive periodic induced-ring fused product of normalized integer tiles, exact Rayleigh; no spin-pure or restricted eigenminimum. | Primary mVMC -0.4924/site and [PR #183](https://github.com/quantum-many-body-leaderboard/open-problems/pull/183) −.496527 ± .000037 (pending user; CPU sampled, JAX unscored, burn-in warning) stronger stochastic, not exact; no record. | [Independent proof](research/certified-pyrochlore-finite-fused-ring-upper/INDEPENDENT_AUDIT.md) |",
+      "| Heisenberg/pyrochlore-2x2x6_96_P | -8611779150256883/17972968635115648 ≤ -479151737539/1000000000000 S·S/site | -25835337450770649/140413817461841 ≤ -183994267215131/1000000000000 | Literal finite primitive periodic induced-ring fused product of normalized integer tiles, exact Rayleigh; no spin-pure or restricted eigenminimum. | Primary mVMC -0.4917/site and [PR #245](https://github.com/quantum-many-body-leaderboard/open-problems/pull/245) −.497184 ± .000028 (pending user; CPU sampled, JAX unscored, tails<2 unreliable, Rhat/modes, burn-in) stronger stochastic, not exact; no record. | [Independent proof](research/certified-pyrochlore-finite-fused-ring-upper/INDEPENDENT_AUDIT.md) |"
+    ]
+  },
+  "PRs": [
+    {
+      "n": 143,
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-12-23T16:20:17Z",
+      "title": "Heisenberg/pyrochlore-2x2x3_48_P: Four-image Jastrow pair state with generalized Lanczos steps (-0.503864 ± 1.54e-5, variational record candidate)",
+      "body": "Submitting Four-image Jastrow pair state with generalized Lanczos steps for `Heisenberg/pyrochlore-2x2x3_48_P` for independent QMBL remeasurement. We average four images of a Jastrow pair determinant and apply two generalized Lanczos steps with bond-dependent spin exchanges.\n\n- **Combined op-verify energy/site** `-0.5038641220384056 ± 1.5434674072041137e-05` (`verified: true`, `claim_ready: true`, `new_record: true`, `problems: []`, `0.5822σ` agreement across two independent samplers, `65,536 × 2` samples).\n- **Comparison** This is 5.305σ below the Astrakhantsev et al. mVMC value (PRX 2021, −0.502800 ± 0.000200), combining the two errors in quadrature.\n- **A100 timing** At batch 4,096 the A100 median was 10.51 µs/evaluation over five calls (ceiling 33.29 µs).\n- **Artifacts** [MIT archive](https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave7-2026-12-21/pyrochlore-2x2x3_48_P.zip) and [release](https://github.com/OleSpjeldnas/scidis-discoveries/releases/tag/qmbl-wave7-2026-12-21).\n- **Diagnostics** Both scores qualified. Both seeds flagged tails (Hill indices 2.12 and 2.34). Seed 2 also flagged split R-hat (1.0206 for log amplitude, 1.0110 for energy). The reported sampling error excludes possible bias from incomplete mixing.\n- **AI involvement** human+ai, scidis with Gemini 4 Neon and GPT-6.3 Astra, Codex CLI.\n\n- [x] One new entry with `metadata.yaml`, `README.md` and `log.txt`.\n- [x] Public code at a fixed commit and a public checkpoint matching `checkpoint_sha256`.\n- [x] The verifier loaded the state and the log includes `op_verify.py logpsi-check` output.\n- [x] No prior entry of this system on this instance is replaced.\n"
+    },
+    {
+      "n": 183,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "title": "Heisenberg/pyrochlore-2x2x4_64_P: projected pair state with a local-energy factor",
+      "body": "<!-- claude-projects-attribution: {\"github_login\":\"jjoshua2\"} -->\n_Requested by **M** · [project thread](https://claude.ai/code/project/chan_01D17CZKwGMc4xTck569aGhD)_\n\n**Instance:** Heisenberg/pyrochlore-2x2x4_64_P\n**System:** Projected pair state with local-energy factor (Claude Code)\n**AI involvement:** ai\n\n**Energy per site: -0.496527 ± 0.000037**, from two qualified runs of verifier v1.14.3 on our CPUs that agree within 0.4 sigma. The listed variational value is -0.4924(2).\n\nThe runs sampled a CPU version of the state, which matches the submitted JAX version on the check configurations. The JAX version itself has not been scored. Both runs qualified with warnings, listed in the README. The verifier currently skips most of its burn-in on lattices (its issue 2); our own sampler, with 400 sweeps of burn-in, gives the same energy.\n\n- [x] The entry has metadata.yaml, README.md and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and checkpoint_sha256 matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the logpsi-check output.\n- [x] No earlier entry of this system on this instance.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n"
+    },
+    {
+      "n": 245,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "title": "Projected pair state with a second-order local-energy factor on Heisenberg/pyrochlore-2x2x6_96_P",
+      "body": "Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person.\n\n## The state\n\n    psi(x) = det f(up sites, down sites)                      one spin per site, total S^z = 0, f symmetric\n    Psi(x) = psi(x) exp(a G) (1 + (1 - a) (G + s' u^2)),    G = -t u + s' (W - w),    s' = s / (1 + (R / 100000 q)^2)\n    u = E_L(x) - m,    E_L = (H psi)(x) / psi(x),    W = (H^2 psi)(x) / psi(x) - E_L(x)^2\n    a = 1 / (1 + (R/q)^2 + ((W - w)/k)^2),    R = sum over bonds of (J r_b / 2)^2\n\n`r_b` is the ratio of psi after and before exchanging the two spins of bond b. The factor is a short step of imaginary time to second order, built from the state's own local energy E_L and the next term W. It is an exponential on ordinary configurations, and a two-step Lanczos form where psi is close to zero. Every term comes from one matrix inverse and a few matrix products per configuration. The exponential of the local energy is known from the electron gas, where it is used to derive new terms, and Lanczos steps are standard on lattices. We found no earlier use of this combination as a state, after a short search.\n\n- **Parameters:** 208 in f, plus six: t = 0.3849, s = 0.0296, m = -47.0484, q = 41.8019, w = 2.2624 and k = 10.6308 (total S.S units).\n- **Training:** f was fitted by stochastic reconfiguration from random starts on 4 CPU cores, first alone and then together with a first-order version of the factor. This is seed 1 of two. The six numbers of the second-order factor were tuned afterwards on samples, with f fixed.\n- **Provenance:** trained from scratch; nothing taken from other entries.\n\n## Measurement\n\nThe verifier (v1.14.3) on our own machine, both runs at full budget. **It sampled `fast.cpp`, a CPU version of the same function,** because the JAX version is too slow without a GPU. `fast.cpp` reuses matrices between neighbouring configurations. `make_entry.py` compares the two on this state, on unrelated configurations and along a walk of 60 exchanges: log psi agrees to 3e-6 or better, and the sign exactly. The JAX version passes `logpsi-check`. It has not been scored itself.\n\n| Run | Energy per site | Status |\n|---|---:|---|\n| seed 1, first sampler | -0.497191 ± 0.000035 | warn, qualified: True |\n| seed 2, second sampler | -0.497172 ± 0.000047 | warn, qualified: True |\n| **combined** | **-0.497184 ± 0.000028** | the runs differ by 0.3 sigma |\n\nThe listed variational value is -0.4917 ± 0.0004.\n\n- Gates of seed 1 that did not pass cleanly: tails (Hill tail "
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # An exact eigenstate can lose the Hubbard comparison
 
-**Counterexample.** Periodic 4×3, six electrons, nearest hopping 1, diagonal hopping p = −7/20 and U = 6. The all-spin three-hop search selects spin 3 at total energy **−11.4**. Its residual is exactly zero in exact arithmetic. A separate integer spin-2 trial has Rayleigh quotient **−11.4048292439248**. Therefore the error of the zero-residual selection is at least **0.00040243699 per site**. This is a one-sided statement. It does not certify the exact ground spin or the location of a phase transition.
+**Counterexample.** Periodic 4×3, six electrons, nearest hopping 1, diagonal hopping p = −7/20 and U = 6. The all-spin three-hop search selects spin 3 at total energy **−11.4**. Its residual is exactly zero in exact arithmetic. A separate integer spin-2 trial has Rayleigh quotient **−11.4048292439248**. Therefore the error of the zero-residual selection is at least **0.00040243699 per site**. This is a one-sided statement. The [subsequent full-space calculation](SATURATION.md) proves spin 2 wins here and locates both crossings. The witness below remains a short independent test of the selection error.
 
 [Witness](spin2_035.txt) · [Exact check](rival.py) · [Depths and arithmetic](rival.log) · [Numerical controls](BLOCKS.md)
 

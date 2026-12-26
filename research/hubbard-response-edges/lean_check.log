@@ -1,0 +1,22 @@
+lean_16 batch 1 max complex log error 1.4210854715202004e-14
+lean_16 batch 8 max complex log error 9.947598300641403e-14
+lean_16 batch 129 max complex log error 7.815970093361102e-13
+lean_16 batch 8 max complex log error 7.815970093361102e-13
+lean_16 batch 1 max complex log error 7.815970093361102e-13
+lean_16 connected energies 8 max error 3.3306701824555536e-14
+lean_three32 batch 1 max complex log error 2.842170943040401e-14
+lean_three32 batch 8 max complex log error 1.1226575225009583e-12
+lean_three32 batch 129 max complex log error 4.3939962779404595e-11
+lean_three32 batch 8 max complex log error 4.3939962779404595e-11
+lean_three32 batch 1 max complex log error 4.3939962779404595e-11
+lean_three32 connected energies 8 max error 1.6986416904797505e-14
+lean_ratio16 batch 1 max complex log error 1.4210854715202004e-14
+lean_ratio16 batch 8 max complex log error 9.947598300641403e-14
+lean_ratio16 batch 129 max complex log error 7.815970093361102e-13
+lean_ratio16 batch 8 max complex log error 7.815970093361102e-13
+lean_ratio16 batch 1 max complex log error 7.815970093361102e-13
+lean_ratio32 batch 1 max complex log error 2.842170943040401e-14
+lean_ratio32 batch 8 max complex log error 1.1226575225009583e-12
+lean_ratio32 batch 129 max complex log error 4.4011017052980606e-11
+lean_ratio32 batch 8 max complex log error 4.4011017052980606e-11
+lean_ratio32 batch 1 max complex log error 4.4011017052980606e-11

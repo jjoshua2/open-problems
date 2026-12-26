@@ -17,6 +17,10 @@ Brought up to date on 2026-12-24 (evening) with every log written by then. Newer
 
 **Certified physical states:** [physical-state and phase-constraint register](CERTIFIED_PHYSICAL_STATE_RESULTS.md) records independently verified order/sector conclusions, with scoped finite and thermodynamic proofs separate from energy records.
 
+**Hydrogen chain updates.** At one bohr, [256 multiplets](research/hchain-256/README.md) give −0.340922157995 Ha per atom on H102, 0.509445 µHa per atom below P200. [Bond-dependent compression](research/hchain-256/COMPRESSION.md) saved storage at a higher peak rank. The [spacing transfer](research/hchain-transfer-14/README.md) tested four predictions at 1.4 bohr. [Sampler diagnostics](research/hchain-p200-support/README.md) explain why a signed amplitude export can still fail at startup. These are solver and sampling studies. No entry or verifier result changed.
+
+For neutral continuum chains at large separation, the [three-atom term](research/hchain-full-dispersion/asymptotic/HIGHER.md) increases the binding lower bound. This is separate from the finite-basis DMRG runs.
+
 **H102 at 1 bohr.** [The 200-multiplet singlet and run logs](research/hchain-102-multiplets/README.md) give −0.340921648550 Ha per atom, 4.575 µHa below the earlier 121-multiplet solver estimate. This is a research checkpoint. The submitted state and its verifier results are unchanged.
 
 **Research synthesis / physics refactor:** [Reusable methods, transfer tests and open physics](RESEARCH_SYNTHESIS.md) connects the certified results into common mathematical mechanisms, failed assumptions, predictive holdouts, and a consolidation plan. Read this before starting a new cross-model strategy.

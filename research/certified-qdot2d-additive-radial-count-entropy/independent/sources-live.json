@@ -1,0 +1,68 @@
+{
+  "checks": [
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w0.5",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "expected": "e6230402955a609cb19550636f356a923b7fabc0",
+      "actual": "e6230402955a609cb19550636f356a923b7fabc0",
+      "exact": true
+    },
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w0.5",
+      "ref": "main",
+      "expected": "e6230402955a609cb19550636f356a923b7fabc0",
+      "actual": "e6230402955a609cb19550636f356a923b7fabc0",
+      "exact": true
+    },
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w1",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "expected": "6ad033ddf2847e528e806f8d5d89f62dff9de09f",
+      "actual": "6ad033ddf2847e528e806f8d5d89f62dff9de09f",
+      "exact": true
+    },
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w1",
+      "ref": "main",
+      "expected": "6ad033ddf2847e528e806f8d5d89f62dff9de09f",
+      "actual": "6ad033ddf2847e528e806f8d5d89f62dff9de09f",
+      "exact": true
+    }
+  ],
+  "manifests": [
+    {
+      "sha": "db58f204bf891acbe11464e40a1cd2ec370060cb",
+      "read": true
+    },
+    {
+      "sha": "6efc26a42554d177cc307f74c858153ea6d69fce",
+      "read": true
+    },
+    {
+      "sha": "13e0e4bd5494daa8fccfbf68eadc9d8166209ef0",
+      "read": true
+    },
+    {
+      "sha": "3f1f30c3c7ef6c5341aa6c059b91369f21678aa2",
+      "read": true
+    },
+    {
+      "sha": "0b7ef501a23a3ae8c4339eb11deb87076f1bb282",
+      "read": true
+    },
+    {
+      "sha": "ce1c084b65818101f2353a48eb9edb888a20f4cf",
+      "read": true
+    },
+    {
+      "sha": "3aa9f6e31b65d872c8d2dab2176c937d2721d7f3",
+      "read": true
+    },
+    {
+      "sha": "b9695b43fb66ed04f2c2c5f0d12311dd7fe61982",
+      "read": true
+    }
+  ],
+  "angularExact": true,
+  "witnessExact": true
+}

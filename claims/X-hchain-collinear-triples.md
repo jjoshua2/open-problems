@@ -2,7 +2,7 @@
 item: X-hchain-collinear-triples
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-26T16:39Z
 branch: research/hchain-transfer-14
 ---
