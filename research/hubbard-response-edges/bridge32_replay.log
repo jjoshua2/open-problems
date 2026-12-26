@@ -1,0 +1,13 @@
+32 accept 0.9465625 max drift 5.229594535194337e-12
+state filter | vs parent PR | vs own | vs own abs cost | vs same filter triple  (millionths)
+one raw 0.0 0.0 0.0 0.0 0.0 0.0 217.45 28.44
+two raw -158.95 18.38 0.0 0.0 0.0 0.0 58.5 10.8
+even raw -130.27 56.09 0.0 0.0 0.0 0.0 87.18 39.73
+eight raw -270.84 60.39 0.0 0.0 0.0 0.0 -53.39 39.06
+eight step06 -697.3 67.07 -426.46 31.3 -273.42 44.88 -37.76 36.72
+eight mixed -857.89 92.78 -587.06 69.47 -263.86 85.03 -21.19 40.87
+eight pooled -285.78 60.8 -14.94 2.96 -10.92 3.0 -53.2 39.25
+eight ratio -291.33 61.12 -20.49 5.85 -6.47 5.93 -53.24 39.29
+eight first -295.04 60.55 -24.2 5.27 -11.05 5.41 -57.63 39.33
+three raw -217.45 28.44 0.0 0.0 0.0 0.0 0.0 0.0
+state filter | vs parent PR | vs own | vs own abs cost | vs same filter triple  (millionths)
