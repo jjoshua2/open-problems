@@ -106,10 +106,12 @@ Join and validate the previous P320 and G320 archives and prepare the one-bohr c
   python "$HERE/sine320.py" grow
   python tight.py S320
   NT=1 OMP_NUM_THREADS=1 python "$HERE/profile_state.py" "$MPSDIR" S320 --samples 1024
+  NT=8 OMP_NUM_THREADS=8 python "$HERE/sweep.py" S320
+  NT=1 OMP_NUM_THREADS=1 python "$HERE/profile_state.py" "$MPSDIR" HS320 --samples 1024
 )
 ```
 
-Only compare S320 against U320 and G320 **before** the additional sweep. HG320 and HU320 have each received that extra tight single-site sweep. A realized peak of 375 belongs in a separate category from a hard limit of 320.
+Only compare S320 against U320 and G320 **before** the additional sweep. For the [follow-up](POLISH.md) compare HS320 to HG320 and HU320 after the extra tight single-site sweep. Include the actual peaks of 379 and 375 when comparing to a hard cap of 320. The S320 continuation used eight threads and the other two used five.
 
 ## Archive checks
 
@@ -137,7 +139,7 @@ done
 
 Profile checks expand spin projections on private copies. They compare all per-site sizes against independent predictions from the sector counts, check normalization and total spin, draw 1,024 balanced configurations at seed 1947 and check probabilities by reverse contraction. These are deterministic energy and sampling diagnostics. They do not evaluate sampled local energies or test scorer mixing.
 
-For the 1.8-bohr archive and its sensitivity check, reuse the instance and computed caches in trial18. For the one-bohr HG320 state, use H and the independent tighter operator described in [the 320 replay](../hchain-320/REPLAY.md). The 1.8-bohr instance file here omits the original coverage metadata as well as the rows. Only its defining fields enter the calculations.
+For the 1.8-bohr archive and its sensitivity check, reuse the instance and computed caches in trial18. For the one-bohr HG320 and HS320 states, use H and the independent tighter operator described in [the 320 replay](../hchain-320/REPLAY.md). The 1.8-bohr instance file here omits the original coverage metadata as well as the rows. Only its defining fields enter the calculations.
 
 ```sh
 (cd "$HERE/70-r18" && sha256sum -c A.sha256)
@@ -163,6 +165,20 @@ For the 1.8-bohr archive and its sensitivity check, reuse the instance and compu
   python tight.py HG320
   python "$P/precision.py" HG320
 )
+(
+  cd "$HERE/one"
+  grep 'part' HS320.sha256 | sha256sum -c -
+  cat HS320.tar.xz.part* > HS320.tar.xz
+  sha256sum -c HS320.sha256
+)
+(
+  cd "$H"
+  export NT=4 OMP_NUM_THREADS=4 MPSDIR=run/reload-HS320
+  mkdir "$MPSDIR"
+  tar -xJf "$HERE/one/HS320.tar.xz" -C "$MPSDIR"
+  python tight.py HS320
+  python "$P/precision.py" HS320
+)
 ```
 
 For the one-bohr signed amplitude check, switch to [the JAX export environment](../hchain-320/EXACT.md) and use the updated packer in P. Run the following commands with the environment above and JAX installed. The raw archive has the native center layout. The loader normalizes the final tensor fusion on a temporary copy before expanding spin projections.
@@ -173,6 +189,8 @@ For the one-bohr signed amplitude check, switch to [the JAX export environment](
   export NT=1 OMP_NUM_THREADS=1
   python pack_exact.py "$H/run/reload-HG320" HG320 outHG
   python audit_exact.py outHG "$H/instance.json"
+  python pack_exact.py "$H/run/reload-HS320" HS320 outHS
+  python audit_exact.py outHS "$H/instance.json"
 )
 ```
 

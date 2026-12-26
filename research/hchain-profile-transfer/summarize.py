@@ -43,6 +43,7 @@ def layout(folder, tag, n, req=None):
     r = profile["ranks"]
     if (
         profile["tag"] != tag
+        or profile["n"] != n
         or len(r) != n - 1
         or min(r) < 1
         or max(r) != profile["peak"]
@@ -51,18 +52,18 @@ def layout(folder, tag, n, req=None):
         raise ValueError(tag)
     if req is not None and any(x > y for x, y in zip(r, req, strict=True)):
         raise ValueError(("rank excess", tag))
-    if "spin_squared" in profile:
-        if (
-            not abs(profile["norm_squared"] - 1) < 2e-8
-            or not abs(profile["spin_squared"]) < 1e-8
-        ):
-            raise ValueError(("spin", tag))
-        checks = profile["sampling"]
-        if (
-            checks["draws"] < 1024
-            or not checks["max_relative_probability_error"] < 1e-9
-        ):
-            raise ValueError(("draws", tag))
+    if (
+        not abs(profile["norm_squared"] - 1) < 2e-8
+        or not abs(profile["spin_squared"]) < 1e-8
+    ):
+        raise ValueError(("spin", tag))
+    checks = profile["sampling"]
+    if (
+        checks["draws"] < 1024
+        or checks["seed"] != 1947
+        or not checks["max_relative_probability_error"] < 1e-9
+    ):
+        raise ValueError(("draws", tag))
     return profile
 
 
@@ -133,8 +134,12 @@ def high():
         r["tag"]: (int(r["actual_peak"]), int(r["coeffs"]), int(r["tensor_bytes"]))
         for r in summary
     }
-    for tag in ("HG320", "HU320", "S320"):
-        path = folder / "caps.csv" if tag == "S320" else prior / "transfer/transfer.csv"
+    for tag in ("HG320", "HU320", "S320", "HS320"):
+        path = (
+            folder / "caps.csv"
+            if tag.removeprefix("H") == "S320"
+            else prior / "transfer/transfer.csv"
+        )
         req = [int(r[tag.removeprefix("H")]) for r in read(path)]
         p = layout(folder, tag, 102, req)
         records[tag] = tuple(p[k] for k in ["peak", "sz_coefficients", "tensor_bytes"])
@@ -144,8 +149,9 @@ def high():
             if not abs(e - old[tag]) < 1e-10:
                 raise ValueError(path)
     rows = []
-    for tag in ("P320", "U320", "G320", "S320", "HU320", "HG320"):
+    for tag in ("P320", "U320", "G320", "S320", "HU320", "HG320", "HS320"):
         e = old[tag]
+        control = "HU320" if tag.startswith("H") else "U320"
         rows.append(
             [
                 tag,
@@ -154,6 +160,42 @@ def high():
                 *records[tag],
                 *[f"{(old[t] - e) * 1e6 / 102:.8f}" for t in ("P320", "G320", "U320")],
                 f"{100 * (1 - records[tag][1] / records['P320'][1]):.5f}",
+                control if tag != "P320" else "",
+                f"{(old[control] - e) * 1e6 / 102:.8f}" if tag != "P320" else "",
+            ]
+        )
+    return rows
+
+
+def rank_comparisons():
+    """Compare realized ranks before the optional one-site optimization."""
+    rows = []
+    for cell, spacing in (("70", 1.4), ("102", 1.4), ("70-r18", 1.8), ("one", 1.0)):
+        if cell == "one":
+            n = 102
+            files = [
+                prior / "transfer/U320.json",
+                prior / "transfer/G320.json",
+                here / "one/S320.json",
+            ]
+        else:
+            n = int(cell.split("-")[0])
+            files = [here / cell / f"{t}.json" for t in "FAS"]
+        flat, learned, sine = (json.loads(f.read_text())["ranks"] for f in files)
+        diff = [abs(x - y) for x, y in zip(sine, learned, strict=True)]
+        more = sum(x > y for x, y in zip(sine, flat, strict=True))
+        fewer = sum(x < y for x, y in zip(sine, flat, strict=True))
+        ratios = [sum(x**k for x in sine) / sum(x**k for x in flat) for k in (2, 3)]
+        rows.append(
+            [
+                n,
+                spacing,
+                more,
+                fewer,
+                n - 1 - more - fewer,
+                f"{sum(diff) / (n - 1):.4f}",
+                max(diff),
+                *[f"{x:.6f}" for x in ratios],
             ]
         )
     return rows
@@ -161,12 +203,17 @@ def high():
 
 if __name__ == "__main__":
     write(
+        here / "ranks.csv",
+        "n spacing sine_gt_flat sine_lt_flat sine_eq_flat mean_abs_sine_learned max_abs_sine_learned sine_over_flat_sum_squared sine_over_flat_sum_cubed",
+        rank_comparisons(),
+    )
+    write(
         here / "transfers.csv",
         "n spacing tag total_Ha Ha_per_atom peak projected_coefficients tensor_bytes gain_vs_F gain_vs_source saving_percent_vs_F",
         migration(),
     )
     write(
         here / "one.csv",
-        "tag total_Ha Ha_per_atom peak projected_coefficients tensor_bytes gain_vs_P320 gain_vs_G320 gain_vs_U320 saving_percent_vs_P320",
+        "tag total_Ha Ha_per_atom peak projected_coefficients tensor_bytes gain_vs_P320 gain_vs_G320 gain_vs_U320 saving_percent_vs_P320 matched_flat gain_vs_matched_flat",
         high(),
     )

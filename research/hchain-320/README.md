@@ -4,7 +4,7 @@ The [P320 archive](SHA256SUMS) lowers the energy by **0.158616 µHa per atom** r
 
 **If peak rank can rise, [G320](ALLOCATION.md) does better.** Scaling up the allocation learned at 200 and continuing from P320 gives **−34.77407915202427 Ha** or **−0.34092234462769 Ha per atom**. That gains 0.028017 µHa per atom over P320 and 0.186633 over P256 while using 1.49% fewer projected coefficients than P320. G320 reaches **375** on its busiest bond. For a strict 320 ceiling, see the separate P320 and compression results.
 
-**[Follow-up across lengths and spacings](../hchain-profile-transfer/README.md).** A tight sweep lowers G320 by a further 0.001690 µHa per atom at the same peak of 375. The matched flat continuation finishes just above P320. A simple allocation based on the length of the chain also beats flat allocation on three comparisons at the 200 scale.
+**[Follow-up across lengths and spacings](../hchain-profile-transfer/README.md).** The lowest one-bohr result is now −34.774079368490 Ha for a length-based allocation followed by a tight sweep. It gains 0.030139 µHa per atom over P320 with 1.50% fewer projected coefficients at a peak of 379. Polishing G320 gives a gain of 0.029707 at peak 375. The matching flat continuation finishes just above P320. The length-based rule also beats flat allocation on three comparisons at the 200 scale.
 
 [Replay](REPLAY.md) · [Archive parts](PARTS.sha) · [Fixed-budget results](energies.csv) · [Allocation experiments](ALLOCATION.md) · [Signed checks](EXACT.md)
 
