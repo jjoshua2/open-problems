@@ -1,0 +1,8 @@
+honeycomb exact literal cover 7 441
+honeycomb exact literal cover 8 576
+checkerboard 12 16 8 28 pair 4
+checkerboard exact literal periodic cover 6 108
+checkerboard exact literal periodic cover 8 192
+independent checkerboard 6 literal shell maps 144 28 exact individual cancellations
+independent checkerboard 8 literal shell maps 256 28 exact individual cancellations
+v2 domain controls PASS

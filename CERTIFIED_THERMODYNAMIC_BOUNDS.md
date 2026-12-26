@@ -171,15 +171,17 @@ New independently audited checkerboard spin-half 144-spin upper **−510783873/1
 
 | Actual TDL instance | Physical lower S·S/site | Physical upper S·S/site | Raw certified interval (×4 per QMBL) | Listed extrapolated center (physical) | Official source blob |
 |---|---:|---:|---:|---:|---|
-| J1J2/honeycomb_inf_0.25 | -0.45598185 | -0.426719952 | [-1.8239274,-1.706879808] | -0.4378 | a17497e9e7e3c69358e067eb583dc02eb4a092b4 |
-| J1J2/honeycomb_inf_0.3 | -0.4523 | -0.417390351 | [-1.8092,-1.669561404] | -0.4255 | 524e3e9aba878c185524684cb2a5eb4c4ab883e7 |
+| J1J2/honeycomb_inf_0.25 | -0.45594 | -0.426719952 | [-1.82376,-1.706879808] | -0.4378 | a17497e9e7e3c69358e067eb583dc02eb4a092b4 |
+| J1J2/honeycomb_inf_0.3 | -0.44636 | -0.417390351 | [-1.78544,-1.669561404] | -0.4255 | 524e3e9aba878c185524684cb2a5eb4c4ab883e7 |
 
 Weighted hex-star operator gauge, exact 924-dimensional Sz0 decomposition, four PSD blocks; explicit periodic product of 18-spin three-hexagon blocks with exact rational coefficients, zero site magnetization and all 21 NN and 30 NNN internal bonds. Crossblock energies exactly zero. Full independent exact operator/tiling/energy replay and root all four endpoints; published extrapolated estimates lie within intervals, upper candidates are 3.38% and 2.94% higher, not new numerical bests. No phase inference. [Proof and independent audit](research/certified-honeycomb-j1j2-tdl).
 
 
+**Stronger independently verified 12-spin four-spin scalar gauges:** [author exact proof and independent audit](research/certified-honeycomb-j1j2-four-spin-gauge/INDEPENDENT_AUDIT.md) lifts 13 exact translated-zero operator differences (three pair, ten disjoint two-pair products) to compatible periodic tori. Full reverse spin-swap 924-sector exact matrices and alternate integer Gram residual verify new lower floors **−.45594 / −.44636** physical/site at g=.25/.3, strictly improving previous −.45598185/−.4523 (gains .00004185/.00594). All individual gauge coefficients cancel on independently reconstructed L7/L8 literal torus, not a finite-size extrapolation; TDL source actual, no finite lower index change. Same upper/nominal centers retained, no phase. The generic helper transfer to spin-half checkerboard correctly folds all28 gauges but numeric screen is dominated by prior −.545 and not a new bound. [Reusable audited helper and negative control](research/methods/translated-zero-affine-scalar-gauges/INDEPENDENT_METHOD_AUDIT.md).
+
 ### Continuous honeycomb coupling proof and correlation-sign constraints (research-only beyond the official points)
 
-Exact rational lower-envelope LP over local operator witnesses and independent rational upper planes tighten the actual .25 lower to −0.45598185/site (prior −0.4588); .3 remains unchanged. Strict aggregate NNN correlation is positive for 0≤J2<0.07694295 and negative for J2>0.82717630. This is not a phase-boundary proof. Fresh independent eliminated-LP check over all 212 entries and exact graph/no-wrap replay passed. [Proof and restored independent audit](research/certified-honeycomb-continuous-envelope). Prior external witness credits preserved.
+Prior exact rational lower-envelope LP over local operator witnesses and independent rational upper planes tightened the actual .25 lower to −0.45598185/site (prior −0.4588); .3 remained unchanged in that historical continuous proof. Both are now superseded at these actual two points by the stronger four-spin gauges above; the continuous proof otherwise remains unchanged. Strict aggregate NNN correlation is positive for 0≤J2<0.07694295 and negative for J2>0.82717630. This is not a phase-boundary proof. Fresh independent eliminated-LP check over all 212 entries and exact graph/no-wrap replay passed. [Proof and restored independent audit](research/certified-honeycomb-continuous-envelope). Prior external witness credits preserved.
 
 ## Actual Shastry–Sutherland thermodynamic ground energy at J=.8, Jd=1
 

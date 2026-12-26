@@ -1,0 +1,17 @@
+independent torus 7 group 588 base bonds 147 294 individual gauge support [147, 294, 147, 294, 588, 588, 294, 588, 588, 294, 588, 294, 588]
+independent torus 8 group 768 base bonds 192 384 individual gauge support [192, 384, 192, 384, 768, 768, 384, 768, 768, 384, 768, 384, 768]
+independent exact PSD 1/4 -22797/50000 matrix hash 005132ba22db8c120afc7902736b6e6fd71fca637c1ddf51114269eb390869df row square 134825726088374916 R 32768 shift 1066 margin 1069249309137
+independent exact PSD 3/10 -11159/25000 matrix hash ff701004879872069814dbebad62b639b93cba90f5ce2bd037b18681ce856065 row square 125450177282643950 R 32768 shift 1066 margin 1070839860805
+
+Original replay:
+literal finite cover 7 441 PASS
+literal finite cover 8 576 PASS
+margin 218862849824 D 192000000 reserve 960
+exact full Mz0 dimension 924 D 192000000 R 16384 reserve 960 maxnorm 33706460086233423 minGersh 218862849824 Hsha 005132ba22db8c120afc7902736b6e6fd71fca637c1ddf51114269eb390869df floor -22797/50000
+PASS 1/4 -22797/50000 raw -22797/12500 coeff terms 237
+literal finite cover 7 441 PASS
+literal finite cover 8 576 PASS
+margin 220967505457 D 192000000 reserve 960
+exact full Mz0 dimension 924 D 192000000 R 16384 reserve 960 maxnorm 31362572840948445 minGersh 220967505457 Hsha ff701004879872069814dbebad62b639b93cba90f5ce2bd037b18681ce856065 floor -11159/25000
+PASS 3/10 -11159/25000 raw -11159/6250 coeff terms 237
+time 5.323007061997487

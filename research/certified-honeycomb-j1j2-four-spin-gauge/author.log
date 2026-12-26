@@ -1,0 +1,11 @@
+literal finite cover 7 441 PASS
+literal finite cover 8 576 PASS
+margin 218862849824 D 192000000 reserve 960
+exact full Mz0 dimension 924 D 192000000 R 16384 reserve 960 maxnorm 33706460086233423 minGersh 218862849824 Hsha 005132ba22db8c120afc7902736b6e6fd71fca637c1ddf51114269eb390869df floor -22797/50000
+PASS 1/4 -22797/50000 raw -22797/12500 coeff terms 237
+literal finite cover 7 441 PASS
+literal finite cover 8 576 PASS
+margin 220967505457 D 192000000 reserve 960
+exact full Mz0 dimension 924 D 192000000 R 16384 reserve 960 maxnorm 31362572840948445 minGersh 220967505457 Hsha ff701004879872069814dbebad62b639b93cba90f5ce2bd037b18681ce856065 floor -11159/25000
+PASS 3/10 -11159/25000 raw -11159/6250 coeff terms 237
+time 4.957449813002313
