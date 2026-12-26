@@ -1,0 +1,11 @@
+{
+  "status": "independent PASS",
+  "author": "b8f95cc21b4d9b73fd24b0beae36f25ed2d02b54",
+  "files": {
+    "alternate.py": "c3a860d91e4b398a0271d3a32afb86910ee393ca",
+    "source-readback.json": "1c78ddf8e38ca2938d2fb3119cf551afe7a85f04",
+    "independent-replay.log": "4453d13127801788f0b17cd1ff61b2fb9bd0ad08",
+    "INDEPENDENT_AUDIT.md": "feec9bbad8197fed8bc1ecb871757ec4169c1c5f"
+  },
+  "scope": "fixed local charged pair channels, actual six finite plus fixed T compatible TDL; no phase/stiffness"
+}

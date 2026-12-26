@@ -1,0 +1,19 @@
+Fresh author normal Python -B exit0, caps complete T1,2,4,8,16,32,.5, JSON output, plateau controls PASS. 
+Independent alternate exit0:
+direct grounded Green + 41 orbits + 16384 literal folds PASS
+exact caps 1
+exact caps 2
+exact caps 4
+exact caps 8
+exact caps 16
+exact caps 32
+exact caps 1/2
+all574 certified caps, strict difference 0
+42 rows wins [26, 30, 26, 30]
+site-major norm and supports 2 16
+site-major norm and supports 5 1024
+alternate plateau shell 10
+alternate plateau shell 16
+alternate plateau shell 22
+alternate plateau shell 28
+PASS
