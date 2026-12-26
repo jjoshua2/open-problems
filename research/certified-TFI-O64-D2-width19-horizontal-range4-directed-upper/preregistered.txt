@@ -1,0 +1,6 @@
+{
+  "title": "O64 anisotropic next range D2 width19",
+  "source": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+  "prior": "edb4b43def25a3fb6004da6e32c1a3e82bfcbb92",
+  "plan": "Add horizontal-only (2,3) old/new offset using width19 three-new-bit preinsert, horizontal axial4 and (1,4) row/adjacent row. D2 reflection orbits 16 actual, no rotated terms. Literal L3/4/5 where feasible (L5 direct 2^25 excessive; L4 tests (2,3), use geometry subset checks for range4 and exact L5 transfer if useful). L6 three-coeff fixed base first, joint only if material; actual fixed calibration, ablations, one inherited correction. Aim >30µ/site. If exact width19 actual expensive, independently freeze chunks per partition/CPU handoff; no VM."
+}

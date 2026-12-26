@@ -1,0 +1,29 @@
+{
+  "status": "independent PASS all17 exact partitions, L3-5 control and numeric ablations",
+  "author": "d656033992ff433b1f01cb551a312fc340272725",
+  "audit": "eef617a1c8d3b95955fbf044bae6190383425ffe",
+  "checker": "d453202a02fa755bad25f23b2ed3defb8db852d8",
+  "rows": "cc713d9b91089ab733ea5ecacfec2a816a685c95",
+  "numeric": "10d94ad28459a50ff51ecaebe9013e2d38608824",
+  "source": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+  "upper": "-3.163943367389",
+  "partitionRefs": {
+    "0": "d1f642a2869e21755777cfe986654e04be6cc3cd",
+    "1": "f37a9b25e66a17d7abe63d30ad28ed8fa5a215cc",
+    "2": "5f5c90fb8a5e5a82c8cf07430012fa46f35076fa",
+    "3": "f61049a75c751fc5bc942c30b0e281ca5c4d7843",
+    "8": "8d6ce07b7edf95081a9f6e5da29cf8d5ac916eb3",
+    "9": "a7c0eb804b5890eed635378ed4c11f115d19b88e",
+    "10": "02c20cdf238af7b2b42b308989108ca557ec6eff",
+    "11": "ba8f0e2ba5ca9cfbd0293c67903db46f1c9d18d6",
+    "16": "722e0ea05d53d829d92b00242cab71246f31a731",
+    "17": "b6223f0b3cf6111e90f483ffde18bbd723048622",
+    "18": "515a082602b486026ceb78dfa0a3ab1b28f3172b",
+    "19": "6cefbe6c037aee05c85c1777ce94b6562ba9feb7",
+    "24": "2f98abb18c9311dbf306dc01a12dce0e16f6eb9e",
+    "25": "9bd29496bb5c1e59eed307500614725d1bdc15b3",
+    "26": "6c15652881692484fa0103da756837d338137b85",
+    "27": "4c14d12169432cb83640d5d0c550d3d7d1e29100",
+    "-1": "36272baa9220aa8f664a9b5f4fc84daea272dfe1"
+  }
+}
