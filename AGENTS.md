@@ -11,7 +11,10 @@ The bundled verifier is a tested snapshot. Make scorer changes in jjoshua2/verif
 
 Before reusing a reported energy, check [the verifier audit](VERIFIER_AUDIT.md) by PR and
 checkpoint SHA-256. The [status table](audit/status.csv) lists the protocol and warnings.
-Treat flagged warm-up runs as provisional. For accelerated HEG results,
+Treat flagged warm-up runs as provisional. Read the [follow-up](audit/followup/README.md)
+for changed PR numbers and scorecard conflicts. Run `python "$INDEX/library/audit_evidence.py"`
+before crediting historical passes. Preserve entry branches under measurement.
+A version label on a scorecard cannot establish which evaluator ran. For accelerated HEG results,
 record the kernel commit and compare amplitudes, phases and kinetic energies against the
 packaged state. Recheck archived inputs with `python "$INDEX/library/recheck.py" PR --dir NEW`.
 Use the live files instead if the checkpoint has changed. Keep diagnostic screens out of pairs.

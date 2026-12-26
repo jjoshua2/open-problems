@@ -78,7 +78,7 @@ Source: [wave/README.md](https://github.com/jjoshua2/open-problems/blob/fee9d9e4
 
 ### Q-06: Let the opposite-spin zeros of the 2D crystal move
 
-**Done, 2026-12-24** ([log](log/2026-12-24-Q-06-Codex.md)). In 3D (64 electrons, bcc, rs 90) moving zeros give -8466.874 ± 0.304 µHa/e against -8450.950 ± 0.539 for the singlet on the polarized zeros. In 2D (128 electrons, rs 32) the stripe released its old crossings but still loses 6.342 ± 0.202 to the equally refitted polarized state. No entry. **Still open:** The 2D crystals at lower density.
+**Done, 2026-12-24** ([log](log/2026-12-24-Q-06-Codex.md)). In 3D (54 electrons, bcc, rs 90) moving zeros give -8466.874 ± 0.304 µHa/e against -8450.950 ± 0.539 for the singlet on the polarized zeros. In 2D (128 electrons, rs 32) the stripe released its old crossings but still loses 6.342 ± 0.202 to the equally refitted polarized state. No entry. **Still open:** The 2D crystals at lower density.
 
 The spin-singlet crystal still inherits its zeros from the polarized parent, and the newest notes name that as the limiting issue. It costs 3.115 µHa/e at 128 electrons.
 

@@ -1,32 +1,32 @@
 pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
-15,jjoshua2,HEG2D/square_26_P_13_13_50,-0.01982505560747015,1.4318591781434524e-06,full x2,-0.01982478,2.7e-07,log/2026-12-24-X-pair-motion-26b50-Claude.md,"**a lower state is ready, -19838.7 ± 0.1** (two full runs with our own fast code), new entry not opened yet ([log](log/2026-12-24-X-pair-motion-26b50-Claude.md))"
-16,jjoshua2,HEG2D/square_21_P_21_0_75,-0.013496040740148834,1.1162621667665292e-06,full x2,-0.01349676,1.9e-07,log/2026-12-24-X-refit-21p75-MUSE.md,
-17,jjoshua2,HEG2D/square_37_P_37_0_40,-0.02445275477279312,1.798627827048428e-06,full x2,-0.02445297,2.9e-07,log/2026-12-23-Q-04-37p40-Claude.md,
-19,jjoshua2,HEG2D/square_58_P_29_29_50,-0.01977325046409868,1.9423618450582126e-06,full x2,-0.01977631,3.4e-07,log/2026-12-24-X-refit-58b50-CLAUDE.md,
+15,jjoshua2,HEG2D/square_26_P_13_13_50,-0.01982505560747015,1.4318591781434524e-06,fast x2,-0.01982478,2.7e-07,log/2026-12-24-X-pair-motion-26b50-Claude.md,"**a lower state is ready, -19838.7 ± 0.1** (two full runs with our own fast code), new entry not opened yet ([log](log/2026-12-24-X-pair-motion-26b50-Claude.md))"
+16,jjoshua2,HEG2D/square_21_P_21_0_75,-0.013496040740148834,1.1162621667665292e-06,fast x2,-0.01349676,1.9e-07,log/2026-12-24-X-refit-21p75-MUSE.md,
+17,jjoshua2,HEG2D/square_37_P_37_0_40,-0.02445275477279312,1.798627827048428e-06,fast x2,-0.02445297,2.9e-07,log/2026-12-23-Q-04-37p40-Claude.md,
+19,jjoshua2,HEG2D/square_58_P_29_29_50,-0.01977325046409868,1.9423618450582126e-06,"fast x2, second needed",-0.01977631,3.4e-07,log/2026-12-24-X-refit-58b50-CLAUDE.md,
 20,jjoshua2,HEG2D/square_42_P_21_21_50,-0.019785299432134244,1.8789032183680188e-06,full x2,,,log/2026-12-23-Q-04-42b50-Claude.md,
-21,jjoshua2,HEG2D/square_74_P_37_37_50,-0.0197514410055465,1.7351434814736231e-06,full x2,-0.0197565,3.8e-07,log/2026-12-23-Q-04-full-checks-Claude.md,
+21,jjoshua2,HEG2D/square_74_P_37_37_50,-0.0197514410055465,1.7351434814736231e-06,fast x2,-0.0197565,3.8e-07,log/2026-12-23-Q-04-full-checks-Claude.md,
 22,jjoshua2,HEG2D/square_37_P_37_0_75,-0.01348160183405913,8.917654002973449e-07,full x2,-0.01348023,1.7e-07,log/2026-12-24-X-refit-37p75-muse-MUSE.md,
 27,Alex,Hubbard/square_36_P_12_4,-1.18477752,0.0000195,,,,,
 32,Alex,Hubbard/square_64_P_28_4,-1.01431330,0.0000373,,,,,
 33,Alex,Hubbard/square_64_P_25_4,-1.13073720,0.0000158,,,,,
 36,Alex,Hubbard/square_64_P_25_8,-0.91590336,0.0000457,,,,,
 37,Alex,Hubbard/square_36_P_24_4,0.14858133,0.0000207,,,,,
-38,jjoshua2,HEG2D/square_21_P_21_0_30,-0.032049734199,3.34401e-06,full x2,-0.03204741,5.1e-07,log/2026-12-24-X-refit-21p30-muse-MUSE.md,"a state at -32057.9 ± 0.5 in our own sampling uses the local energy as a factor, not entered ([log](log/2026-12-24-X-own-energy-cells-Claude.md))"
-39,jjoshua2,HEG2D/square_21_P_21_0_40,-0.024499258303559927,6.076153204854682e-07,full x2,-0.02449818,4e-07,log/2026-12-24-X-refit-21p40-MUSE.md,
-40,jjoshua2,HEG2D/square_37_P_37_0_30,-0.03196030,1.34e-06,full x2,-0.03196143,4.9e-07,log/2026-12-24-X-refit-37p30-muse.md,
-41,jjoshua2,HEG2D/square_26_P_13_13_20,-0.046346020430,9.02377e-06,full x2,-0.04634098,1.4e-06,,
-42,jjoshua2,HEG2D/square_26_P_13_13_30,-0.03196206748771303,1.3896167825271176e-06,full x2,-0.03196216,7.3e-07,,
-43,jjoshua2,HEG2D/square_42_P_21_21_30,-0.0319235,5.0e-06,full x2,-0.03192234,7.2e-07,,
+38,jjoshua2,HEG2D/square_21_P_21_0_30,-0.032049734199,3.34401e-06,fast x2,-0.03204741,5.1e-07,log/2026-12-24-X-refit-21p30-muse-MUSE.md,"a state at -32057.9 ± 0.5 in our own sampling uses the local energy as a factor, not entered ([log](log/2026-12-24-X-own-energy-cells-Claude.md))"
+39,jjoshua2,HEG2D/square_21_P_21_0_40,-0.024499258303559927,6.076153204854682e-07,fast x2,-0.02449818,4e-07,log/2026-12-24-X-refit-21p40-MUSE.md,
+40,jjoshua2,HEG2D/square_37_P_37_0_30,-0.03196030,1.34e-06,fast x2,-0.03196143,4.9e-07,log/2026-12-24-X-refit-37p30-muse.md,
+41,jjoshua2,HEG2D/square_26_P_13_13_20,-0.046346020430,9.02377e-06,fast x2,-0.04634098,1.4e-06,,
+42,jjoshua2,HEG2D/square_26_P_13_13_30,-0.03196206748771303,1.3896167825271176e-06,fast x2,-0.03196216,7.3e-07,,
+43,jjoshua2,HEG2D/square_42_P_21_21_30,-0.0319235,5.0e-06,fast x2,-0.03192234,7.2e-07,,
 44,jjoshua2,HEG3D/sc_14_P_7_7_80,-0.00950232654897309,3.5296529379265416e-07,full x2,,,log/2026-12-23-Q-01-Hubbard.md,
-45,jjoshua2,HEG2D/square_26_P_13_13_10,-0.085533315,2.0898e-05,full x2,-0.0855055,3.39e-06,log/2026-12-24-X-refit-26b10-MUSE.md,
-46,jjoshua2,HEG2D/square_21_P_21_0_20,-0.046492219656,3.941385e-06,full x2,-0.04649114,7.2e-07,log/2026-12-24-X-iterated-backflow-polarized-Claude.md,
+45,jjoshua2,HEG2D/square_26_P_13_13_10,-0.085533315,2.0898e-05,fast x2,-0.0855055,3.39e-06,log/2026-12-24-X-refit-26b10-MUSE.md,
+46,jjoshua2,HEG2D/square_21_P_21_0_20,-0.046492219656,3.941385e-06,fast x2,-0.04649114,7.2e-07,log/2026-12-24-X-iterated-backflow-polarized-Claude.md,
 47,jjoshua2,HEG2D/square_37_P_37_0_20,-0.0463239973916398026,3.743799827912143e-06,"full x2, seeds disagree",-0.04632255,3.7e-07,,"seeds: the first two full runs differ by 3.7 standard errors, the limit is 2.5. The value is the mean of six seeds"
-48,jjoshua2,HEG2D/square_42_P_21_21_20,-0.0463320,3.0e-06,full x2,-0.04633188,1.09e-06,log/2026-12-24-X-refit-42b20-MUSE.md,
+48,jjoshua2,HEG2D/square_42_P_21_21_20,-0.0463320,3.0e-06,fast x2,-0.04633188,1.09e-06,log/2026-12-24-X-refit-42b20-MUSE.md,
 49,jjoshua2,HEG3D/sc_14_P_7_7_70,-0.010748650477615586,4.137758089224715e-07,full x2,,,log/2026-12-24-X-submit-3d14-moved-nodes-Claude.md,
 50,jjoshua2,HEG3D/sc_14_P_7_7_60,-0.012382130612732996,4.7356742595717e-07,full x2,,,log/2026-12-23-Q-04-3d14-rs60-Claude.md,run the verifier's second sampler before a public claim
 51,jjoshua2,HEG3D/sc_14_P_7_7_40,-0.017830631861896915,9.752483108388819e-07,full x2,,,log/2026-12-23-Q-04-3d14-rs40-Claude.md,run the verifier's second sampler before a public claim
-52,jjoshua2,HEG3D/sc_14_P_7_7_30,-0.02298650022910323,8.47179957536326e-06,full x2,-0.02297627,1.28e-06,log/2026-12-24-X-q02-direct-3d14-rs30-Hubbard.md,"our direct sampling agrees, -22978.7 ± 4.7 ([log](log/2026-12-24-X-q02-direct-3d14-rs30-Hubbard.md))"
-53,jjoshua2,HEG2D/square_37_P_37_0_10,-0.08489631,0.00000106,full x2,-0.08489712,1.41e-06,log/2026-12-24-X-refit-37p10-muse-MUSE.md,
+52,jjoshua2,HEG3D/sc_14_P_7_7_30,-0.02298650022910323,8.47179957536326e-06,"fast x2, second needed",-0.02297627,1.28e-06,log/2026-12-24-X-q02-direct-3d14-rs30-Hubbard.md,"our direct sampling agrees, -22978.7 ± 4.7 ([log](log/2026-12-24-X-q02-direct-3d14-rs30-Hubbard.md))"
+53,jjoshua2,HEG2D/square_37_P_37_0_10,-0.08489631,0.00000106,fast x2,-0.08489712,1.41e-06,log/2026-12-24-X-refit-37p10-muse-MUSE.md,
 54,jjoshua2,HEG2D/square_57_P_57_0_10,-0.08459854,0.00000206,own sampling,,,log/2026-12-23-X-refit-57p10-CLAUDE.md,"**a lower state is ready, -84636.1 ± 0.6** (two full runs with our own fast code), not entered ([log](log/2026-12-24-X-polarized-large-2d-CLAUDE.md))"
 55,jjoshua2,HEG2D/square_74_P_37_37_10,-0.08556670,0.00000097,"full x2, own code",,,log/2026-12-24-X-iterated-backflow-74b10-CLAUDE.md,"shared pair-motion numbers give -85595.1 ± 2.8 without training on this cell, own sampling ([log](log/2026-12-24-X-joint-pair-motion-wide-CLAUDE.md))"
 56,jjoshua2,HEG2D/square_114_P_57_57_10,-0.08535792,0.00000268,own sampling,,,log/2026-12-23-X-refit-114b10-CLAUDE.md,
@@ -34,14 +34,14 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 62,scidis,Hubbard/square_64_P_25_8,-0.9149610752426722,4.897163482944322e-05,,,,,
 63,jjoshua2,HEG2D/square_113_P_113_0_10,-0.08457929,0.00000177,own sampling,,,log/2026-12-23-X-refit-113p10-CLAUDE.md,
 65,jjoshua2,HEG3D/sc_14_P_7_7_90,-0.008521916277164383,2.6556760334294924e-07,full x2,,,log/2026-12-23-Q-04-3d14-rs90-Claude.md,run the second sampler before a public claim. Fixed-node runs on these zeros reach -8531.77 ± 0.08 ([O-33](log/2026-12-23-O-33-Hubbard.md))
-66,jjoshua2,HEG2D/square_57_P_57_0_20,-0.04622553571156543,3.0104813870864575e-06,full x2,-0.04622311,7.1e-07,log/2026-12-24-X-refit-57p20-muse-MUSE.md,"**a lower state is ready, -46268.3 ± 0.4** (two full runs with our own fast code), not entered ([log](log/2026-12-24-X-polarized-large-2d-CLAUDE.md)); its error bar is unreliable (tail index below 2)"
+66,jjoshua2,HEG2D/square_57_P_57_0_20,-0.04622553571156543,3.0104813870864575e-06,"fast x2, second needed",-0.04622311,7.1e-07,log/2026-12-24-X-refit-57p20-muse-MUSE.md,"**a lower state is ready, -46268.3 ± 0.4** (two full runs with our own fast code), not entered ([log](log/2026-12-24-X-polarized-large-2d-CLAUDE.md)); its error bar is unreliable (tail index below 2)"
 67,jjoshua2,TFIsing/chain_8_P_2,-2.127270558785069,,exact,,,,can't become a record: the exact value is already official
 68,jjoshua2,TFIsing/chain_8_P_0.5,-1.0636352793925345,,exact,,,,can't become a record: the exact value is already official
-74,jjoshua2,HEG2D/square_58_P_29_29_30,-0.031846426,4.45e-06,full x2,-0.0318422,8.4e-07,log/2026-12-24-X-refit-58b30-MUSE.md,
+74,jjoshua2,HEG2D/square_58_P_29_29_30,-0.031846426,4.45e-06,fast x2,-0.0318422,8.4e-07,log/2026-12-24-X-refit-58b30-MUSE.md,
 75,jjoshua2,HEG2D/square_58_P_29_29_20,-0.04637130,0.00000037,"full x2, own code",,,log/2026-12-24-X-refit-58b20-rounds-MUSE.md,
 76,jjoshua2,HEG2D/square_58_P_29_29_10,-0.08555198,0.00000093,"full x2, own code",,,log/2026-12-24-X-refit-58b10-MUSE.md,"shared pair-motion numbers give -85573.5 ± 2.6 without training on this cell, own sampling ([log](log/2026-12-24-X-joint-pair-motion-wide-CLAUDE.md))"
-77,jjoshua2,HEG2D/square_69_P_69_0_10,-0.08475927346087435,5.833652227174374e-06,full x2,-0.08475996,1.1e-06,log/2026-12-24-X-refit-69p10-muse-MUSE.md,"**a lower state is ready, -84802.7 ± 0.6** (one full run with our own fast code), not entered ([log](log/2026-12-24-X-polarized-large-2d-CLAUDE.md))"
-79,jjoshua2,HEG2D/square_74_P_37_37_5,-0.14886320507687165,5.2119557620447376e-05,full x2,-0.14889649,9.89e-06,,
+77,jjoshua2,HEG2D/square_69_P_69_0_10,-0.08475927346087435,5.833652227174374e-06,fast x2,-0.08475996,1.1e-06,log/2026-12-24-X-refit-69p10-muse-MUSE.md,"**a lower state is ready, -84802.7 ± 0.6** (one full run with our own fast code), not entered ([log](log/2026-12-24-X-polarized-large-2d-CLAUDE.md))"
+79,jjoshua2,HEG2D/square_74_P_37_37_5,-0.14886320507687165,5.2119557620447376e-05,fast x2,-0.14889649,9.89e-06,,
 82,jjoshua2,Impurity/TB-DMFT_9,-112.90428524413696,,exact,,,,total to beat -112.90428524371; ours is lower by less than 2e-9
 84,jjoshua2,Impurity/TB-DMFT-SOC_9,-112.87177033766945,,exact,,,,total to beat -112.87177033737; ours is lower by less than 2e-9
 86,jjoshua2,HEG2D/square_18_P_9_9_0.1,40.26911033725733,0.012433127409952293,full x2,,,,
@@ -60,7 +60,7 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 92,jjoshua2,HEG2D/square_74_P_37_37_5,-0.15011164,0.00000252,"full x2, own code",,,log/2026-12-24-X-iterated-backflow-74b5-CLAUDE.md,"**a lower state is ready, -150244.5 ± 2.3** (one full run with our own fast code), not live yet ([claim](claims/X-pair-motion-74b5-114b5.md))"
 93,jjoshua2,HEG2D/square_42_P_21_21_10,-0.08576363,0.00000110,"full x2, own code",,,log/2026-12-24-X-refit-42b10-limit-CLAUDE.md,
 94,jjoshua2,HEG2D/square_114_P_57_57_20,-0.04624734,0.00000467,own sampling,,,log/2026-12-23-X-refit-114b20-MUSE.md,"shared pair-motion numbers give -46358.3 ± 0.8 without training on this cell, own sampling ([log](log/2026-12-24-X-joint-pair-motion-wide-CLAUDE.md))"
-95,jjoshua2,HEG2D/square_74_P_37_37_30,-0.03190745,2.3e-07,full x2,-0.03190746,4.9e-07,log/2026-12-23-Q-03-submit-MUSE.md,
+95,jjoshua2,HEG2D/square_74_P_37_37_30,-0.03190745,2.3e-07,fast x2,-0.03190746,4.9e-07,log/2026-12-23-Q-03-submit-MUSE.md,
 96,jjoshua2,HEG2D/square_113_P_113_0_5,-0.14369388,0.00000578,own sampling,,,log/2026-12-23-X-refit-113p5-CLAUDE.md,
 97,jjoshua2,HEG2D/square_114_P_57_57_5,-0.14945355,0.00000971,own sampling,,,log/2026-12-24-X-refit-114b5-MUSE.md,"shared pair-motion numbers give -149813.3 ± 10.4 without training on this cell, own sampling ([log](log/2026-12-24-X-joint-pair-motion-wide-CLAUDE.md))"
 98,jjoshua2,HEG2D/square_74_P_37_37_20,-0.04629552,0.00000067,"full x2, seeds disagree",-0.04629401,7.9e-07,log/2026-12-24-X-refit-74b20-rounds-muse.md,"the two full runs differ by 3.1 standard errors, the limit is 2.5. **A lower state exists, -46384.6 ± 0.7** in our own sampling, still in training ([log](log/2026-12-24-X-joint-pair-motion-CLAUDE.md))"
@@ -72,36 +72,36 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 106,scidis,Hubbard/square_64_P_22_4,-1.1858080656276633,7.4408378379090314e-06,,,,,
 108,scidis,tJ/square_64_P_h14_J0.2,-0.6917087460187626,2.4510922222338145e-05,,,,,
 109,jjoshua2,tJ/square_64_P_h8_J0.4,-0.6655421561200039,0.00012527713612728363,own sampling,,,log/2026-12-23-Q-08-CLAUDE.md,the verifier's warm-up bug reaches this entry
-110,jjoshua2,HEG2D/square_57_P_57_0_5,-0.14366846,0.00000448,full x2,-0.14366784,3.61e-06,log/2026-12-23-X-refit-57p5-CLAUDE.md,"**a lower state is ready, -143721.6 ± 1.5** (two full runs with our own fast code), not entered ([log](log/2026-12-24-X-polarized-large-2d-CLAUDE.md))"
+110,jjoshua2,HEG2D/square_57_P_57_0_5,-0.14366846,0.00000448,"fast x2, second needed",-0.14366784,3.61e-06,log/2026-12-23-X-refit-57p5-CLAUDE.md,"**a lower state is ready, -143721.6 ± 1.5** (two full runs with our own fast code), not entered ([log](log/2026-12-24-X-polarized-large-2d-CLAUDE.md))"
 112,jjoshua2,HEG3D/sc_66_P_33_33_20,-0.03190160,0.00000069,"full x2, own code",,,log/2026-12-24-X-refit-3d-cubes-CLAUDE.md,
 114,jjoshua2,HEG2D/square_113_P_113_0_20,-0.04622536,0.00000084,own sampling,,,log/2026-12-24-X-refit-113p20-MUSE.md,
-115,jjoshua2,HEG2D/square_57_P_57_0_40,-0.02442624,0.00000024,full x2,-0.02442549,2.9e-07,log/2026-12-23-X-refit-57p40-CLAUDE.md,
-116,jjoshua2,HEG2D/square_69_P_69_0_30,-0.03194116,0.00000053,full x2,-0.03194192,2.8e-07,log/2026-12-23-X-refit-69p30-MUSE.md,"**a lower state is ready, -31956.5 ± 0.2** (one full run with our own fast code), not entered ([log](log/2026-12-24-X-polarized-large-2d-CLAUDE.md))"
+115,jjoshua2,HEG2D/square_57_P_57_0_40,-0.02442624,0.00000024,"fast x2, second needed",-0.02442549,2.9e-07,log/2026-12-23-X-refit-57p40-CLAUDE.md,
+116,jjoshua2,HEG2D/square_69_P_69_0_30,-0.03194116,0.00000053,fast x2,-0.03194192,2.8e-07,log/2026-12-23-X-refit-69p30-MUSE.md,"**a lower state is ready, -31956.5 ± 0.2** (one full run with our own fast code), not entered ([log](log/2026-12-24-X-polarized-large-2d-CLAUDE.md))"
 119,jjoshua2,Impurity/TB-DMFT_19,-224.33607130630054,,exact,,,,total to beat -224.3360713048; ours is lower by less than 2e-9
 120,jjoshua2,HEG3D/sc_66_P_33_33_2,-0.00317844,0.00000905,"full x2, own code",,,log/2026-12-24-X-refit-3d-cubes-CLAUDE.md,
 121,jjoshua2,HEG3D/sc_162_P_81_81_20,-0.03151414,0.00001775,own sampling,,,log/2026-12-24-X-refit-3d-cubes-CLAUDE.md,"**a lower state is ready, -31863.3 ± 0.4** (two full runs with our own fast code), not live yet ([log](log/2026-12-24-X-refit-3d-cubes-CLAUDE.md))"
 124,jjoshua2,HEG3D/sc_114_P_57_57_2,0.00443197,0.00000717,"full x2, own code",,,log/2026-12-24-X-refit-3d-cubes-CLAUDE.md,
 125,jjoshua2,HEG3D/sc_114_P_57_57_0.5,3.48493296,0.00002624,"full x2, own code",,,log/2026-12-24-X-refit-3d-cubes-CLAUDE.md,
-126,jjoshua2,HEG3D/fcc_102_P_51_51_2,0.00075617,0.00022704,full x2,0.00081912,3.12e-05,log/2026-12-24-X-refit-fcc102-rs2-MUSE.md,
+126,jjoshua2,HEG3D/fcc_102_P_51_51_2,0.00075617,0.00022704,fast x2,0.00081912,3.12e-05,log/2026-12-24-X-refit-fcc102-rs2-MUSE.md,
 127,jjoshua2,HEG3D/fcc_178_P_89_89_2,0.00875874,0.00019032,own sampling,,,,
 128,jjoshua2,HEG3D/fcc_226_P_113_113_2,0.00189417,0.00019559,own sampling,,,,
 129,jjoshua2,HEG3D/sc_162_P_81_81_10,-0.05392401,0.00000098,"full x2, own code",,,log/2026-12-24-X-refit-3d-cubes-CLAUDE.md,
-130,jjoshua2,HEG2D/square_26_P_13_13_5,-0.14965029,1.61e-05,full x2,-0.14967768,8.42e-06,log/2026-12-24-X-refit-26b5-MUSE.md,"**a lower state is ready, -150182.7 ± 3.7** (two full runs with our own fast code), not live yet ([log](log/2026-12-24-X-iterated-backflow-26b5-Claude.md))"
-131,jjoshua2,HEG2D/square_37_P_37_0_5,-0.14466607214666927,1.5791817458348908e-05,full x2,-0.14464905,2.86e-06,log/2026-12-23-X-refit-37p5-CLAUDE.md,the refitted size-transfer family ties with it ([log](log/2026-12-23-X-refit-37p5-CLAUDE.md))
-133,jjoshua2,HEG2D/square_57_P_57_0_30,-0.031919214586011673,2.510981213928806e-06,full x2,-0.03191813,4e-07,log/2026-12-24-X-refit-57p30-ext49-muse.md,"**a lower state is ready, -31946.9 ± 0.1** (two full runs with our own fast code), not entered ([log](log/2026-12-24-X-polarized-large-2d-CLAUDE.md))"
+130,jjoshua2,HEG2D/square_26_P_13_13_5,-0.14965029,1.61e-05,fast x2,-0.14967768,8.42e-06,log/2026-12-24-X-refit-26b5-MUSE.md,"**a lower state is ready, -150182.7 ± 3.7** (two full runs with our own fast code), not live yet ([log](log/2026-12-24-X-iterated-backflow-26b5-Claude.md))"
+131,jjoshua2,HEG2D/square_37_P_37_0_5,-0.14466607214666927,1.5791817458348908e-05,fast x2,-0.14464905,2.86e-06,log/2026-12-23-X-refit-37p5-CLAUDE.md,the refitted size-transfer family ties with it ([log](log/2026-12-23-X-refit-37p5-CLAUDE.md))
+133,jjoshua2,HEG2D/square_57_P_57_0_30,-0.031919214586011673,2.510981213928806e-06,"fast x2, second needed",-0.03191813,4e-07,log/2026-12-24-X-refit-57p30-ext49-muse.md,"**a lower state is ready, -31946.9 ± 0.1** (two full runs with our own fast code), not entered ([log](log/2026-12-24-X-polarized-large-2d-CLAUDE.md))"
 134,jjoshua2,HEG2D/square_58_P_29_29_1,-0.20562147,0.00002192,"full x2, own code",,,log/2026-12-24-X-iterated-backflow-58-rs1-10-CLAUDE.md,
 135,jjoshua2,HEG2D/square_58_P_29_29_5,-0.14987805,0.00000240,"full x2, own code",,,log/2026-12-24-X-extended-backflow-58-CLAUDE.md,"shared pair-motion numbers give -149898.7 ± 9.8 without training on this cell, own sampling ([log](log/2026-12-24-X-joint-pair-motion-wide-CLAUDE.md)). Our entry is also below the published -149511.1 ± 0.5 ([Drummond and Needs 2009](library/papers/drummond-2009-fermi-fluid.md)), which the leaderboard does not list"
-136,jjoshua2,HEG2D/square_69_P_69_0_5,-0.14429823462765473,1.643803774736207e-05,full x2,-0.14430234,2.92e-06,,"**a lower state is ready, -144391.3 ± 1.4** (one full run with our own fast code), not entered ([log](log/2026-12-24-X-polarized-large-2d-CLAUDE.md))"
+136,jjoshua2,HEG2D/square_69_P_69_0_5,-0.14429823462765473,1.643803774736207e-05,fast x2,-0.14430234,2.92e-06,,"**a lower state is ready, -144391.3 ± 1.4** (one full run with our own fast code), not entered ([log](log/2026-12-24-X-polarized-large-2d-CLAUDE.md))"
 137,jjoshua2,HEG2D/square_69_P_69_0_20,-0.04627758619127919,3.35204821304408e-06,own sampling,,,log/2026-12-24-X-refit-69p20-ext49-muse.md,"**a lower state is ready, -46301.1 ± 0.2** (one full run with our own fast code), not entered ([log](log/2026-12-24-X-polarized-large-2d-CLAUDE.md))"
 138,jjoshua2,Hubbard/rectangular-8x48_384_P_176_8,-0.6431459224611572,0.00006630962369598271,own sampling,,,log/2026-12-23-Q-08-CLAUDE.md,
-139,jjoshua2,HEG2D/square_74_P_37_37_1,-0.2170072,0.00015862,full x2,-0.21688219,2.69e-05,,
+139,jjoshua2,HEG2D/square_74_P_37_37_1,-0.2170072,0.00015862,fast x2,-0.21688219,2.69e-05,,
 140,jjoshua2,HEG3D/sc_66_P_33_33_10,-0.05394289,0.00000108,"full x2, own code",,,log/2026-12-24-X-refit-3d-cubes-CLAUDE.md,
-141,jjoshua2,HEG2D/square_114_P_57_57_30,-0.03189381,4.3e-07,full x2,-0.03189484,4.1e-07,log/2026-12-23-O-01-MUSE.md,"**a lower state exists, -31953.3 ± 0.7** in our own sampling, carried over from 42 electrons ([log](log/2026-12-24-X-pair-motion-second-order-Claude.md))"
+141,jjoshua2,HEG2D/square_114_P_57_57_30,-0.03189381,4.3e-07,fast x2,-0.03189484,4.1e-07,log/2026-12-23-O-01-MUSE.md,"**a lower state exists, -31953.3 ± 0.7** in our own sampling, carried over from 42 electrons ([log](log/2026-12-24-X-pair-motion-second-order-Claude.md))"
 142,jjoshua2,HEG2D/square_42_P_21_21_5,-0.15080339,0.00000275,"full x2, own code",,,log/2026-12-24-X-iterated-backflow-42b5-CLAUDE.md,"**a lower state is ready, -150836.8 ± 2.0** (two full runs with our own fast code), not live yet ([log](log/2026-12-24-X-pair-motion-42b5-Claude.md))"
 145,jjoshua2,HEG3D/sc_66_P_33_33_1,0.57120702,0.00001941,"full x2, own code",,,log/2026-12-24-X-refit-3d-cubes-CLAUDE.md,
-148,jjoshua2,HEG3D/bcc_64_P_32_32_80,-0.009421648210225736,1.4212893806819429e-06,full x2,-0.00942207,2.1e-07,log/2026-12-24-X-refit-bcc64b-rs80-MUSE.md,
-149,jjoshua2,HEG3D/bcc_64_P_32_32_90,-0.008462006427828615,9.316082669073531e-07,full x2,-0.00846166,1.5e-07,log/2026-12-24-X-refit-bcc64b-rs90-MUSE.md,
-151,jjoshua2,HEG2D/square_69_P_69_0_40,-0.02443248,0.00000018,full x2,-0.02443233,2.2e-07,log/2026-12-24-X-refit-69p40-ext49-MUSE.md,
+148,jjoshua2,HEG3D/bcc_64_P_32_32_80,-0.009421648210225736,1.4212893806819429e-06,fast x2,-0.00942207,2.1e-07,log/2026-12-24-X-refit-bcc64b-rs80-MUSE.md,
+149,jjoshua2,HEG3D/bcc_64_P_32_32_90,-0.008462006427828615,9.316082669073531e-07,fast x2,-0.00846166,1.5e-07,log/2026-12-24-X-refit-bcc64b-rs90-MUSE.md,
+151,jjoshua2,HEG2D/square_69_P_69_0_40,-0.02443248,0.00000018,fast x2,-0.02443233,2.2e-07,log/2026-12-24-X-refit-69p40-ext49-MUSE.md,
 152,jjoshua2,HEG2D/square_90_P_45_45_30,-0.03190500,0.00000074,own sampling,,,log/2026-12-24-X-refit-90b30-MUSE.md,
 154,yiannosste,J1J2/square_144_P_0.52,-0.49146086,0.0000167,,,,,
 154,yiannosste,ShastrySutherland/square_256_P_J0.7_Jd1,-0.38045294,0.0000211,,,,,
@@ -114,9 +114,9 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 155,yiannosste,HEG2D/square_57_P_57_0_40,-0.02438100,0.0000005662,,,,,
 155,yiannosste,HEG2D/square_69_P_69_0_20,-0.04623998,0.0000007585,,,,,
 155,yiannosste,HEG2D/square_69_P_69_0_30,-0.03190123,0.0000005505,,,,,
-156,jjoshua2,HEG3D/bcc_64_P_32_32_100,-0.007679396927312387,6.864568410670042e-07,"full x2, failed",-0.00767925,1.2e-07,log/2026-12-24-X-refit-bcc64b-rs100-MUSE.md,"both full runs give this energy but fail the verifier's thermalisation gate, because its burn-in is too short at this density ([log](log/2026-12-24-Q-04-low-density-burn-in-Claude.md))"
+156,jjoshua2,HEG3D/bcc_64_P_32_32_100,-0.007679396927312387,6.864568410670042e-07,"fast x2, failed",-0.00767925,1.2e-07,log/2026-12-24-X-refit-bcc64b-rs100-MUSE.md,"both full runs give this energy but fail the verifier's thermalisation gate, because its burn-in is too short at this density ([log](log/2026-12-24-Q-04-low-density-burn-in-Claude.md))"
 158,jjoshua2,HEG2D/square_114_P_57_57_50,-0.01977236,0.00000020,own sampling,,,log/2026-12-23-X-refit-114b50-MUSE.md,"**a lower state exists, -19811.3 ± 0.2:** shared pair-motion numbers without training on this cell, own sampling ([log](log/2026-12-24-X-joint-pair-motion-wide-CLAUDE.md)). The live state has a limit per electron and passes the crowded-start test; the first refit, -19771.2, had no valid energy ([log](log/2026-12-23-X-refit-crowding-CLAUDE.md))"
-159,jjoshua2,HEG3D/bcc_64_P_64_0_80,-0.009416239622774217,7.090990940413418e-07,full x2,-0.00941676,2e-07,,
+159,jjoshua2,HEG3D/bcc_64_P_64_0_80,-0.009416239622774217,7.090990940413418e-07,fast x2,-0.00941676,2e-07,,
 160,jjoshua2,TFIsing/square_64_O_3,-3.164198983926696,,exact,,,,
 161,jjoshua2,TFIsing/square_100_O_3,-3.1699812074230094,,exact,,,,
 162,jjoshua2,TFIsing/square_121_O_3,-3.1721106743360075,,exact,,,,
@@ -129,13 +129,13 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 174,jjoshua2,Hchain/chain_6_O_R10_none,-0.4999985941,2.035860e-06,short run,,,log/2026-12-23-X-q17-hchain-submit-MUSE.md,
 175,jjoshua2,Hchain/chain_6_O_R15_none,-0.5000004787,6.139823e-07,short run,,,log/2026-12-23-X-q17-hchain-submit-MUSE.md,
 176,jjoshua2,Hchain/chain_4_O_R15_none,-0.5000005468,4.662192e-07,short run,,,log/2026-12-23-X-q17-hchain-submit-MUSE.md,
-177,jjoshua2,HEG2D/square_57_P_57_0_75,-0.013471578,6.53e-07,full x2,-0.01347152,1.5e-07,log/2026-12-24-X-refit-57p75-MUSE.md,
+177,jjoshua2,HEG2D/square_57_P_57_0_75,-0.013471578,6.53e-07,fast x2,-0.01347152,1.5e-07,log/2026-12-24-X-refit-57p75-MUSE.md,
 178,jjoshua2,Hubbard/rectangular-6x32_192_P_84_8,-0.754454,0.000050,own sampling,,,log/2026-12-23-N-04-CLAUDE.md,
 179,jjoshua2,Hubbard/rectangular-6x48_288_P_126_8,-0.754349,0.000087,own sampling,,,log/2026-12-23-Q-12-CLAUDE.md,
 180,jjoshua2,Hubbard/rectangular-6x64_384_P_168_8,-0.754192,0.000073,own sampling,,,log/2026-12-23-Q-12-CLAUDE.md,
 181,jjoshua2,HEG2D/square_69_P_69_0_75,-0.013464189,1.11e-06,own sampling,,,log/2026-12-24-X-refit-69p75-ext49-MUSE.md,
 182,jjoshua2,HEG2D/square_113_P_113_0_75,-0.013444004,7.22e-07,own sampling,,,log/2026-12-24-X-refit-113p75-muse.md,
-183,jjoshua2,Heisenberg/pyrochlore-2x2x4_64_P,-0.49652747,0.0000368,full x2,,,log/2026-12-24-X-pyrochlore-shuriken-Claude.md,the runs scored a CPU version of the same function; the JAX version has not been scored
+183,jjoshua2,Heisenberg/pyrochlore-2x2x4_64_P,-0.49652747,0.0000368,short warm-up,,,log/2026-12-24-X-pyrochlore-shuriken-Claude.md,the runs scored a CPU version of the same function; the JAX version has not been scored
 184,scidis,Hsheet/square_4_O_R2.4_none,-0.5282104209958576,7.415557270746034e-06,,,,,
 185,scidis,Hsheet/square_4_O_R1_none,-0.35970727444003375,1.4974422394160413e-06,,,,,
 186,scidis,Hchain/chain_10_O_R1_none,-0.44207243010806646,1.6017590008891833e-05,,,,,
@@ -190,17 +190,17 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 235,jjoshua2,Hchain/chain_4_O_R10_none,-0.5000020312,3.897202e-07,own sampling,,,log/2026-12-24-X-q17-4-10-MUSE.md,
 236,jjoshua2,HEG2D/square_26_P_13_13_30,-0.03198232,0.00000065,"full x1, own code",,,log/2026-12-24-X-own-energy-cells-Claude.md,
 243,jjoshua2,Hubbard/rectangular-16x32_512_P_224_8,-0.754273,0.000066,short run,,,log/2026-12-24-X-hubbard-wide-cells-16x32-CLAUDE.md,"the version with the two-body response has -0.75754(50) in a short sampling run, not entered ([log](log/2026-12-24-X-hubbard-wide-cells-16x32-CLAUDE.md))"
-244,jjoshua2,ShastrySutherland/square_256_P_J0.7_Jd1,-0.38607988,0.0000355,full x1,,,log/2026-12-24-X-weak-magnets-ss16-CLAUDE.md,
-245,jjoshua2,Heisenberg/pyrochlore-2x2x6_96_P,-0.49718378,0.0000282,full x2,,,log/2026-12-24-X-pyrochlore-shuriken-Claude.md,the JAX version has not been scored
-246,jjoshua2,Heisenberg/shuriken_96_P,-0.43998185,0.0000162,full x2,,,log/2026-12-24-X-pyrochlore-shuriken-Claude.md,the JAX version has not been scored
+244,jjoshua2,ShastrySutherland/square_256_P_J0.7_Jd1,-0.38607988,0.0000355,short warm-up,,,log/2026-12-24-X-weak-magnets-ss16-CLAUDE.md,
+245,jjoshua2,Heisenberg/pyrochlore-2x2x6_96_P,-0.49718378,0.0000282,short warm-up,,,log/2026-12-24-X-pyrochlore-shuriken-Claude.md,the JAX version has not been scored
+246,jjoshua2,Heisenberg/shuriken_96_P,-0.43998185,0.0000162,short warm-up,,,log/2026-12-24-X-pyrochlore-shuriken-Claude.md,the JAX version has not been scored
 247,JouleBeat,Heisenberg/shuriken_96_P,-0.439222,0.000043,,,,,
 248,jjoshua2,HEG2D/square_114_P_57_57_1,-0.20483349,0.00036491,own sampling,,,log/2026-12-24-X-114b1-MUSE.md,
 249,jjoshua2,HEG2D/square_21_P_21_0_10,-0.0854135824756727,4.414797954262009e-06,own sampling,,,log/2026-12-24-X-refit-21p10-muse.md,
 250,jjoshua2,HEG3D/bcc_64_P_64_0_90,-0.008456948933737,1.434052e-06,own sampling,,,log/2026-12-24-X-bcc64p-rs90-MUSE.md,
 251,jjoshua2,HEG3D/sc_14_P_7_7_20,-0.032490732,1.144e-05,own sampling,,,log/2026-12-24-X-sc14-rs20-100-muse-MUSE.md,
 252,jjoshua2,HEG2D/square_21_P_21_0_5,-0.146377056645,3.052439e-06,own sampling,,,log/2026-12-24-X-refit-21p5-muse.md,
-253,jjoshua2,Hubbard/square_144_P_60_10,-0.765174,0.000079,short run,,,log/2026-12-24-X-hubbard-12x12-sixth-holes-response-CLAUDE.md,
-254,jjoshua2,Hubbard/square_144_P_60_15,-0.668632,0.000120,short run,,,log/2026-12-24-X-hubbard-pairing-tprime-12x12-CLAUDE.md,
+253,jjoshua2,Hubbard/square_144_P_60_10,-0.765174,0.000079,warm-up unclear,,,log/2026-12-24-X-hubbard-12x12-sixth-holes-response-CLAUDE.md,
+254,jjoshua2,Hubbard/square_144_P_60_15,-0.668632,0.000120,warm-up unclear,,,log/2026-12-24-X-hubbard-pairing-tprime-12x12-CLAUDE.md,
 255,jjoshua2,HEG3D/fcc_130_P_65_65_30,-0.02266331,0.00000031,"full x2, own code",,,log/2026-12-24-Q-15-CLAUDE.md,
 256,jjoshua2,HEG3D/fcc_130_P_65_65_40,-0.01763027,0.00000023,"full x2, own code",,,log/2026-12-24-Q-15-CLAUDE.md,
 257,jjoshua2,HEG3D/fcc_130_P_65_65_50,-0.01445236,0.00000020,"full x2, own code",,,log/2026-12-24-Q-15-CLAUDE.md,
@@ -264,15 +264,15 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 315,jjoshua2,Hubbard/rectangular-8x32_256_P_112_8,-0.757675,0.000056,short run,,,log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md,
 316,jjoshua2,Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2,-0.743581,0.000087,short run,,,log/2026-12-24-X-hubbard-wide-cells-paired-CLAUDE.md,
 317,jjoshua2,Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2,-0.743220,0.000060,short run,,,log/2026-12-24-X-hubbard-wide-cells-paired-CLAUDE.md,
-318,jjoshua2,Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2,-0.739288,0.000075,short run,,,log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md,
+318,jjoshua2,Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2,-0.739288,0.000075,warm-up unclear,,,log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md,
 319,jjoshua2,Hchain/chain_30_O_R1.4_none,-0.5423799,0.0000824,short run,,,log/2026-12-24-X-hchain-free-space-Claude.md,
 320,jjoshua2,Hchain/chain_30_O_R1.6_none,-0.5602327,0.0000620,short run,,,log/2026-12-24-X-hchain-free-space-Claude.md,
 321,jjoshua2,Hchain/chain_30_O_R1.8_none,-0.5652541,0.0000644,short run,,,log/2026-12-24-X-hchain-free-space-Claude.md,
 322,jjoshua2,Hchain/chain_30_O_R2_none,-0.5636354,0.0000628,short run,,,log/2026-12-24-X-hchain-free-space-Claude.md,
 323,jjoshua2,Hchain/chain_30_O_R2.4_none,-0.5522465,0.0000433,short run,,,log/2026-12-24-X-hchain-free-space-Claude.md,
 324,jjoshua2,Hchain/chain_30_O_R2.8_none,-0.5380390,0.0000402,short run,,,log/2026-12-24-X-hchain-free-space-Claude.md,
-325,jjoshua2,Heisenberg/pyrochlore-3x3x3_108_P,-0.49098467,0.0000303,full x2,,,log/2026-12-24-X-pyrochlore-shuriken-Claude.md,the JAX version has not been scored
-326,jjoshua2,J1J2/triangular_196_P_0.125,-0.51042676,0.0000372,full x1,,,log/2026-12-24-X-weak-magnets-triangular-CLAUDE.md,"tail index 1.74, below 2, so the error bar is uncertain"
+325,jjoshua2,Heisenberg/pyrochlore-3x3x3_108_P,-0.49098467,0.0000303,short warm-up,,,log/2026-12-24-X-pyrochlore-shuriken-Claude.md,the JAX version has not been scored
+326,jjoshua2,J1J2/triangular_196_P_0.125,-0.51042676,0.0000372,short warm-up,,,log/2026-12-24-X-weak-magnets-triangular-CLAUDE.md,"tail index 1.74, below 2, so the error bar is uncertain"
 327,jjoshua2,J1J2/triangular_400_P_0.125,-0.509561,0.000127,own sampling,,,log/2026-12-24-X-weak-magnets-triangular-CLAUDE.md,
 328,jjoshua2,HEG3D/sc_14_P_7_7_3,-0.07429423,0.00000300,full x1,,,log/2026-12-24-X-pair-lifts-3d-CLAUDE.md,
 329,jjoshua2,HEG3D/sc_14_P_7_7_4,-0.08283437,0.00000237,full x1,,,log/2026-12-24-X-pair-lifts-3d-CLAUDE.md,
@@ -289,8 +289,8 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 340,jjoshua2,HEG3D/sc_14_P_7_7_1,0.56864850,0.00000790,full x1,,,log/2026-12-24-X-dense-3d-14-38-Hubbard.md,
 341,jjoshua2,HEG3D/sc_14_P_7_7_2,-0.00854260,0.00000510,full x1,,,log/2026-12-24-X-dense-3d-14-38-Hubbard.md,
 342,jjoshua2,HEG3D/sc_14_P_7_7_5,-0.07993200,0.00000280,full x1,,,log/2026-12-24-X-dense-3d-14-38-Hubbard.md,
-343,jjoshua2,Heisenberg/shuriken_216_P,-0.43949113,0.0000128,full x2,,,log/2026-12-24-X-pyrochlore-shuriken-Claude.md,the JAX version has not been scored
-344,jjoshua2,Heisenberg/pyrochlore-2x2x2_128_P,-0.4926432,0.0000245,full x2,,,log/2026-12-24-X-pyrochlore-128-sum-Claude.md,"heavy tails, so the error bar is uncertain"
+343,jjoshua2,Heisenberg/shuriken_216_P,-0.43949113,0.0000128,short warm-up,,,log/2026-12-24-X-pyrochlore-shuriken-Claude.md,the JAX version has not been scored
+344,jjoshua2,Heisenberg/pyrochlore-2x2x2_128_P,-0.4926432,0.0000245,short warm-up,,,log/2026-12-24-X-pyrochlore-128-sum-Claude.md,"heavy tails, so the error bar is uncertain"
 345,jjoshua2,HEG2D/square_21_P_21_0_20,-0.04650769,0.00000026,"full x2, own code",,,log/2026-12-24-X-iterated-backflow-polarized-Claude.md,
 346,jjoshua2,HEG2D/square_42_P_21_21_10,-0.08578257,0.00000087,"full x2, own code",,,log/2026-12-24-X-joint-pair-motion-CLAUDE.md,
 347,jjoshua2,HEG2D/square_42_P_21_21_20,-0.04643245,0.00000035,"full x2, own code",,,log/2026-12-24-X-joint-pair-motion-CLAUDE.md,

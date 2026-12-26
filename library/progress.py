@@ -74,7 +74,7 @@ def ours():
     for r in rows:
         if r["status"] not in ("entered", "not submitted", "started"):
             sys.exit(f"{r['instance_id']}: unknown status {r['status']!r}")
-        if r["evidence"] not in ("", "sampling", "short run", "passed", "deterministic"):
+        if r["evidence"] not in ("", "sampling", "short run", "passed", "deterministic", "accelerated", "warm-up review"):
             sys.exit(f"{r['instance_id']}: unknown evidence {r['evidence']!r}")
     return {r["instance_id"]: r for r in rows}
 
@@ -353,8 +353,8 @@ def section(rows, tried, cells, date):
     L = ["## How far along is every open problem", "",
          f"The leaderboard has {len(rows):,} open problems, and its verifier can score {scorable:,} of them. "
          f"We have entries on **{entered}** and have started **{c['progress']}** more. "
-         "**None of our entries has been officially measured yet**, "
-         "so none of the blue squares is a record yet." if not c["official"] else
+         "The live QMBL data used here lists no published measurements for this team. "
+         "Check the [audit](audit/followup/README.md) for pending results." if not c["official"] else
          f"The leaderboard has {len(rows):,} open problems, and its verifier can score {scorable:,} of them. "
          f"We have entries on **{entered}**, of which **{c['official']}** are officially measured, "
          f"and have started **{c['progress']}** more.", "",
@@ -362,7 +362,7 @@ def section(rows, tried, cells, date):
          f"- **{gas} of the {entered} entries are electron-gas cells.** Molecules, atoms and quantum dots are mostly "
          "outside what the verifier can score today.",
          "- **\"Passed our verifier runs\"** means two full-budget runs of the official scoring code by us, or a "
-         "tensor-network energy that has no sampling error. Our own sampling and short runs count as weaker evidence.",
+         "tensor-network energy that has no sampling error. Accelerated evaluations, provisional warm-ups and short runs stay separate.",
          "- **\"Started\"** means an open claim, or a state of ours that isn't entered.", "",
          picture("gains", "How far our energies lie below the listed value, by family, on a logarithmic percent scale"), "",
          "A large gain can mean an old or weak listed value as much as a good state of ours. "

@@ -17,6 +17,11 @@ US = "jjoshua2"
 CHECKS = {   # code in data/entries.csv: words in the table, strongest first
     "exact": "tensor network or exact, no sampling error",
     "full x2": "two full verifier runs by us, both passed",
+    "fast x2": "two accelerated runs with the first sampler",
+    "fast x2, second needed": "two accelerated runs with the first sampler, second sampler required by the archived checks",
+    "fast x2, failed": "two accelerated runs, failed checks",
+    "short warm-up": "reported short warm-up, provisional",
+    "warm-up unclear": "reduced run, warm-up unconfirmed",
     "full x2, own code": "two full-budget runs, both passed, with our own fast code for the state",
     "full x1": "one full verifier run by us",
     "full x1, own code": "one full-budget run with our own fast code for the state",
@@ -86,11 +91,13 @@ def main():
            f"One pull request can hold several cells: {len(prs)} pull requests cover {len(ours)} cells.", "",
            "| Evidence | Entries |", "|---|---:|"]
     count = Counter(r["checks"] for rs in ours.values() for r in rs)
+    if unknown := set(count) - CHECKS.keys():
+        raise ValueError(f"Unknown evidence labels {sorted(unknown)}")
     out += [f"| {t} | {count[k]} |" for k, t in CHECKS.items() if count[k]]
     out += ["", f"([#88]({UP}88) is a schema change, not an entry.)", "", "## Every system with an entry", "",
             "HEG energies are in µHa per electron, with rs the last number in the name. Other energies are per site, or "
             "per atom for chains, and Impurity energies are totals. \"To beat\" is the best variational value in the "
-            "official data saved on 2026-12-23. \"Live entry\" refers to the table snapshot. Bold numbers under "
+            "official data in [the map snapshot](data/progress.csv). \"Live entry\" refers to the table snapshot. Bold numbers under "
             "\"Evidence\" come from full runs. Check the [audit](VERIFIER_AUDIT.md) before quoting them. \"Margin\" is in combined standard "
             "errors, from the full runs where there are any, and the leaderboard asks for more than 2. A large margin from "
             "weak evidence is still weak evidence. Rival numbers are the other teams' own, not checked by us.", ""]
@@ -118,6 +125,8 @@ def main():
                 width = math.hypot(qs or 0, ls or 0)
                 margin = f"{(le - q) / width:.1f}" if width else ("below" if q < le else "above")
             ev = CHECKS[best["checks"]] + (f": **{show(i, q, qs)}**" if best["full_energy"] else "")
+            if best["checks"].startswith("fast x2"):
+                ev += " · [scorecards](audit/followup/accelerated.csv)"
             record = archived.get((best["pr"], i))
             if record and record["category"] != "exact-ising-rechecked":
                 # A PR can change in place. These warnings describe historical evidence only.
@@ -142,7 +151,8 @@ def main():
     out += ["### States of ours that beat a listed value and are not entered", "",
             "Improved states for cells that already have an entry are in the last column above.", "",
             "| System | To beat | Ours | Evidence | Where | Best open rival |", "|---|---:|---:|---|---|---|"]
-    words = {"passed": CHECKS["full x2"], "deterministic": "tensor network or exact", "short run": "one verifier run by us",
+    words = {"accelerated": "accelerated evaluation", "warm-up review": "warm-up review",
+             "passed": CHECKS["full x2"], "deterministic": "tensor network or exact", "short run": "one verifier run by us",
              "sampling": "our own sampling, or full-budget runs with our own fast code"}
     free = 0
     for r in sorted(read("our-results.csv"), key=lambda r: (r["instance_id"].split("/")[0], order(r["instance_id"]))):
