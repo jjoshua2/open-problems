@@ -1,0 +1,158 @@
+id	supported	reason	best	best_pub	RHF	UHF
+Hchain/chain_102_O_R1.4_sto6g	True		None	None	None	None
+Hchain/chain_102_O_R1.8_sto6g	True		None	None	None	None
+Hchain/chain_102_O_R1_sto6g	True		None	None	None	None
+Hchain/chain_102_O_R2.8_sto6g	True		None	None	None	None
+Hchain/chain_10_O_R1.2_ccpv5z	True		-4.8840913626	UHF	-4.88409135962	-4.8840913626
+Hchain/chain_10_O_R1.2_ccpvdz	True		-5.0271	DMRG [Block, bond dimension up to 2000]	-4.81361854815	-4.81361854815
+Hchain/chain_10_O_R1.2_ccpvqz	True		-4.88271313171	RHF	-4.88271313171	-4.88271020551
+Hchain/chain_10_O_R1.2_ccpvtz	True		-5.1302	DMRG [Block, bond dimension up to 2000]	-4.87815471574	-4.87815475229
+Hchain/chain_10_O_R1.4_ccpv5z	True		-5.22871572983	RHF	-5.22871572983	-5.2287157173
+Hchain/chain_10_O_R1.4_ccpvdz	True		-5.4087	DMRG [Block, bond dimension up to 2000]	-5.18910747414	-5.18910747414
+Hchain/chain_10_O_R1.4_ccpvqz	True		-5.47831979	MRCI [(10,10) CASSCF reference, internally contracted]	-5.22780895728	-5.22780902244
+Hchain/chain_10_O_R1.4_ccpvtz	True		-5.4769	DMRG [Block, bond dimension up to 2000]	-5.22504680759	-5.22504680712
+Hchain/chain_10_O_R1.6_ccpv5z	True		-5.36835889336	UHF	-5.36835889299	-5.36835889336
+Hchain/chain_10_O_R1.6_ccpvdz	True		-5.5702	DMRG [Block, bond dimension up to 2000]	-5.34474530916	-5.34474530916
+Hchain/chain_10_O_R1.6_ccpvqz	True		-5.62025213	MRCI [(10,10) CASSCF reference, internally contracted]	-5.3676332147	-5.36763321462
+Hchain/chain_10_O_R1.6_ccpvtz	True		-5.6191	DMRG [Block, bond dimension up to 2000]	-5.36546452934	-5.3654645287
+Hchain/chain_10_O_R1.8_ccpv5z	True		-5.40155598146	UHF	-5.39745606971	-5.40155598146
+Hchain/chain_10_O_R1.8_ccpvdz	True		-5.6141	DMRG [Block, bond dimension up to 2000]	-5.3823050869	-5.38619128447
+Hchain/chain_10_O_R1.8_ccpvqz	True		-5.65417121	MRCI [(10,10) CASSCF reference, internally contracted]	-5.39680825716	-5.40090871883
+Hchain/chain_10_O_R1.8_ccpvtz	True		-5.6523	DMRG [Block, bond dimension up to 2000]	-5.39490245748	-5.39899044926
+Hchain/chain_10_O_R1_augccpvqz	False	nearly linearly dependent basis (overlap eigenvalue below 1e-10)	-4.1566	HF	None	None
+Hchain/chain_10_O_R1_augccpvtz	False	nearly linearly dependent basis (overlap eigenvalue below 1e-10)	-4.1495	HF	None	None
+Hchain/chain_10_O_R1_ccpv5z	False	nearly linearly dependent basis (overlap eigenvalue below 1e-10)	-4.155	HF	-4.15488500239	-4.15488393431
+Hchain/chain_10_O_R1_ccpvdz	True		-4.2186	DMRG [Block, bond dimension up to 2000]	-4.01006600635	-4.01006600635
+Hchain/chain_10_O_R1_ccpvqz	True		-4.1505	HF	-4.15035747319	-4.15035746691
+Hchain/chain_10_O_R1_ccpvtz	True		-4.395	DMRG [Block, bond dimension up to 2000]	-4.13895581611	-4.13895581591
+Hchain/chain_10_O_R2.4_ccpv5z	True		-5.28115611522	UHF	-5.22204091561	-5.28115611522
+Hchain/chain_10_O_R2.4_ccpvdz	True		-5.4761	DMRG [Block, bond dimension up to 2000]	-5.21390918521	-5.27294213443
+Hchain/chain_10_O_R2.4_ccpvqz	True		-5.50911803	MRCI [(10,10) CASSCF reference, internally contracted]	-5.22156314035	-5.28068491511
+Hchain/chain_10_O_R2.4_ccpvtz	True		-5.5059	DMRG [Block, bond dimension up to 2000]	-5.22000604608	-5.27917411375
+Hchain/chain_10_O_R2.8_ccpv5z	True		-5.17412924667	UHF	-5.0440022216	-5.17412924667
+Hchain/chain_10_O_R2.8_ccpvdz	True		-5.3344	DMRG [Block, bond dimension up to 2000]	-5.03494270532	-5.16624622813
+Hchain/chain_10_O_R2.8_ccpvqz	True		-5.36713102	MRCI [(10,10) CASSCF reference, internally contracted]	-5.04351218338	-5.17368223424
+Hchain/chain_10_O_R2.8_ccpvtz	True		-5.3626	DMRG [Block, bond dimension up to 2000]	-5.04178893906	-5.17220675219
+Hchain/chain_10_O_R2_ccpv5z	True		-5.38216950822	UHF	-5.36626313413	-5.38216950822
+Hchain/chain_10_O_R2_ccpvdz	True		-5.5949	DMRG [Block, bond dimension up to 2000]	-5.35537424101	-5.37097520652
+Hchain/chain_10_O_R2_ccpvqz	True		-5.6303301	MRCI [(10,10) CASSCF reference, internally contracted]	-5.36567967251	-5.38158762686
+Hchain/chain_10_O_R2_ccpvtz	True		-5.6282	DMRG [Block, bond dimension up to 2000]	-5.36396297276	-5.37986001315
+Hchain/chain_10_O_R3.2_ccpv5z	True		-5.09660492587	UHF	-4.86934602745	-5.09660492587
+Hchain/chain_10_O_R3.2_ccpvdz	True		-5.2125	DMRG [Block, bond dimension up to 2000]	-4.85773862446	-5.0887498866
+Hchain/chain_10_O_R3.2_ccpvqz	True		-5.2434126	MRCI [(10,10) CASSCF reference, internally contracted]	-4.86872174654	-5.09615070949
+Hchain/chain_10_O_R3.2_ccpvtz	True		-5.2382	DMRG [Block, bond dimension up to 2000]	-4.86655788428	-5.09471370703
+Hchain/chain_10_O_R3.6_ccpv5z	True		-5.05029145258	UHF	-4.71072675327	-5.05029145258
+Hchain/chain_10_O_R3.6_ccpvdz	True		-5.1238	DMRG [Block, bond dimension up to 2000]	-4.69594192974	-5.04264348419
+Hchain/chain_10_O_R3.6_ccpvqz	True		-5.15022544	MRCI [(10,10) CASSCF reference, internally contracted]	-4.7098060809	-5.04982226649
+Hchain/chain_10_O_R3.6_ccpvtz	True		-5.1448	DMRG [Block, bond dimension up to 2000]	-4.70701824226	-5.04841876212
+Hchain/chain_16_O_R1.51178_sto3g	True		-8.40363	UCCSD (TenCirChem)	None	None
+Hchain/chain_20_O_R3.6_sto6g	True		None	None	None	None
+Hchain/chain_22_O_R1.4_sto6g	True		None	None	None	None
+Hchain/chain_22_O_R1.8_sto6g	True		None	None	None	None
+Hchain/chain_22_O_R1_sto6g	True		None	None	None	None
+Hchain/chain_22_O_R2.8_sto6g	True		None	None	None	None
+Hchain/chain_30_O_R1.2_ccpv5z	False	1650 orbitals (Cholesky vectors above 64 GB)	-14.218445	UHF	-14.2150866	-14.218445
+Hchain/chain_30_O_R1.2_ccpvdz	False	nearly linearly dependent basis (overlap eigenvalue below 1e-10)	-14.67325	DMRG [Block, bond dimension up to 2000]	-13.9889547	-13.989488
+Hchain/chain_30_O_R1.2_ccpvqz	False	900 orbitals (Cholesky vectors above 64 GB)	-14.210483	UHF	-14.2087721	-14.210483
+Hchain/chain_30_O_R1.2_ccpvtz	False	nearly linearly dependent basis (overlap eigenvalue below 1e-10)	-14.194322	UHF	-14.1931556	-14.194322
+Hchain/chain_30_O_R1.2_sto6g	True		-13.85415	DMRG [Block, bond dimension up to 2000]	-13.5690816987	-13.5690816989
+Hchain/chain_30_O_R1.4_ccpv5z	False	1650 orbitals (Cholesky vectors above 64 GB)	-15.467532	UHF	-15.4594943	-15.467532
+Hchain/chain_30_O_R1.4_ccpvdz	True		-16.03384	DMRG [Block, bond dimension up to 2000]	-15.3344288	-15.341943
+Hchain/chain_30_O_R1.4_ccpvqz	False	900 orbitals (Cholesky vectors above 64 GB)	-15.464685	UHF	-15.4566848	-15.464685
+Hchain/chain_30_O_R1.4_ccpvtz	True		-15.456122	UHF	-15.44819	-15.456122
+Hchain/chain_30_O_R1.4_sto6g	True		-15.39619	DMRG [Block, bond dimension up to 2000]	-15.0626167954	-15.0710594476
+Hchain/chain_30_O_R1.6_ccpv5z	False	1650 orbitals (Cholesky vectors above 64 GB)	-16.012457	UHF	-15.9878125	-16.012457
+Hchain/chain_30_O_R1.6_ccpvdz	True		-16.62775	DMRG [Block, bond dimension up to 2000]	-15.9139813	-15.93777
+Hchain/chain_30_O_R1.6_ccpvqz	False	900 orbitals (Cholesky vectors above 64 GB)	-16.010294	UHF	-15.9856596	-16.010294
+Hchain/chain_30_O_R1.6_ccpvtz	True		-16.00366	UHF	-15.9790855	-16.00366
+Hchain/chain_30_O_R1.6_sto6g	True		-16.04934	DMRG [Block, bond dimension up to 2000]	-15.6578354884	-15.6887179512
+Hchain/chain_30_O_R1.8_ccpv5z	False	1650 orbitals (Cholesky vectors above 64 GB)	-16.184352	UHF	-16.1336655	-16.184352
+Hchain/chain_30_O_R1.8_ccpvdz	True		-16.81563	DMRG [Block, bond dimension up to 2000]	-16.0872803	-16.13678
+Hchain/chain_30_O_R1.8_ccpvqz	False	900 orbitals (Cholesky vectors above 64 GB)	-16.182414	UHF	-16.1317414	-16.182414
+Hchain/chain_30_O_R1.8_ccpvtz	True		-16.176581	UHF	-16.1259988	-16.176581
+Hchain/chain_30_O_R1.8_sto6g	True		-16.22969	DMRG [Block, bond dimension up to 2000]	-15.766977275	-15.8359058279
+Hchain/chain_30_O_R1_ccpv5z	False	1650 orbitals (Cholesky vectors above 64 GB)	-11.907174	UHF	-11.8748819	-11.907174
+Hchain/chain_30_O_R1_ccpvdz	False	nearly linearly dependent basis (overlap eigenvalue below 1e-10)	-11.8129	DMRG [Block, bond dimension up to 2000]	-11.1335717	-11.149601
+Hchain/chain_30_O_R1_ccpvqz	False	900 orbitals (Cholesky vectors above 64 GB)	-11.844393	UHF	-11.801972	-11.844393
+Hchain/chain_30_O_R1_ccpvtz	False	nearly linearly dependent basis (overlap eigenvalue below 1e-10)	-11.695165	UHF	-11.6779261	-11.695165
+Hchain/chain_30_O_R1_sto6g	True		-10.55663	DMRG [Block, bond dimension up to 2000]	-10.3136558465	-10.3136558467
+Hchain/chain_30_O_R2.4_ccpv5z	False	1650 orbitals (Cholesky vectors above 64 GB)	-15.876648	UHF	-15.6683804	-15.876648
+Hchain/chain_30_O_R2.4_ccpvdz	True		-16.448796	DMRG [Block, bond dimension up to 2000]	-15.6452364	-15.852488
+Hchain/chain_30_O_R2.4_ccpvqz	False	900 orbitals (Cholesky vectors above 64 GB)	-15.875246	UHF	-15.6670099	-15.875246
+Hchain/chain_30_O_R2.4_ccpvtz	True		-15.87072	UHF	-15.6624787	-15.87072
+Hchain/chain_30_O_R2.4_sto6g	True		-15.69355	DMRG [Block, bond dimension up to 2000]	-14.895572271	-15.2498663905
+Hchain/chain_30_O_R2.8_ccpv5z	False	1650 orbitals (Cholesky vectors above 64 GB)	-15.550667	UHF	-15.1426952	-15.550667
+Hchain/chain_30_O_R2.8_ccpvdz	True		-16.022287	DMRG [Block, bond dimension up to 2000]	-15.1172864	-15.527374
+Hchain/chain_30_O_R2.8_ccpvqz	False	900 orbitals (Cholesky vectors above 64 GB)	-15.549348	UHF	-15.1413496	-15.549348
+Hchain/chain_30_O_R2.8_ccpvtz	True		-15.544928	UHF	-15.1364226	-15.544928
+Hchain/chain_30_O_R2.8_sto6g	True		-15.16211	DMRG [Block, bond dimension up to 2000]	-14.009491979	-14.7730060406
+Hchain/chain_30_O_R2_ccpv5z	False	1650 orbitals (Cholesky vectors above 64 GB)	-16.160454	UHF	-16.0725067	-16.160454
+Hchain/chain_30_O_R2_ccpvdz	True		-16.7864	DMRG [Block, bond dimension up to 2000]	-16.0399811	-16.126563
+Hchain/chain_30_O_R2_ccpvqz	False	900 orbitals (Cholesky vectors above 64 GB)	-16.158704	UHF	-16.0707774	-16.158704
+Hchain/chain_30_O_R2_ccpvtz	True		-16.153479	UHF	-16.0656488	-16.153479
+Hchain/chain_30_O_R2_sto6g	True		-16.15657	DMRG [Block, bond dimension up to 2000]	-15.6050709641	-15.7343669358
+Hchain/chain_30_O_R3.2_ccpv5z	False	1650 orbitals (Cholesky vectors above 64 GB)	-15.308206	UHF	-14.62003	-15.308206
+Hchain/chain_30_O_R3.2_ccpvdz	True		-15.650845	DMRG [Block, bond dimension up to 2000]	-14.5874027	-15.284737
+Hchain/chain_30_O_R3.2_ccpvqz	False	900 orbitals (Cholesky vectors above 64 GB)	-15.306862	UHF	-14.618348	-15.306862
+Hchain/chain_30_O_R3.2_ccpvtz	True		-15.302544	UHF	-14.6121446	-15.302544
+Hchain/chain_30_O_R3.2_sto6g	True		-14.7391	DMRG [Block, bond dimension up to 2000]	-13.1315205456	-14.4609163067
+Hchain/chain_30_O_R3.6_ccpv5z	False	1650 orbitals (Cholesky vectors above 64 GB)	-15.16126	UHF	-14.1429422	-15.16126
+Hchain/chain_30_O_R3.6_ccpvdz	True		-15.379529	DMRG [Block, bond dimension up to 2000]	-14.1012166	-15.138307
+Hchain/chain_30_O_R3.6_ccpvqz	False	900 orbitals (Cholesky vectors above 64 GB)	-15.159862	UHF	-14.1404116	-15.159862
+Hchain/chain_30_O_R3.6_ccpvtz	True		-15.155637	UHF	-14.1323738	-15.155637
+Hchain/chain_30_O_R3.6_sto6g	True		-14.46061	DMRG [Block, bond dimension up to 2000]	-12.3395987816	-14.2918057404
+Hchain/chain_50_O_R1.2_ccpv5z	False	2750 orbitals (Cholesky vectors above 64 GB)	-23.622731	UHF [basis vectors with overlap eigenvalue below 1e-7 removed (near linear dependence; Appendix A.1)]	-23.56477991	-23.622731
+Hchain/chain_50_O_R1.2_ccpvdz	False	nearly linearly dependent basis (overlap eigenvalue below 1e-10)	-24.3091	DMRG [Block, bond dimension up to 2000]	-23.1501815	-23.158598
+Hchain/chain_50_O_R1.2_ccpvqz	False	1500 orbitals (Cholesky vectors above 64 GB)	-23.557198	UHF [basis vectors with overlap eigenvalue below 1e-7 removed (near linear dependence; Appendix A.1)]	-23.5185639	-23.557198
+Hchain/chain_50_O_R1.2_ccpvtz	False	nearly linearly dependent basis (overlap eigenvalue below 1e-10)	-23.502577	UHF [basis vectors with overlap eigenvalue below 1e-7 removed (near linear dependence; Appendix A.1)]	-23.4923783	-23.502577
+Hchain/chain_50_O_R1.2_sto6g	True		-22.94765	LDMRG [M = 500]	-22.46127	-22.4680543466
+Hchain/chain_50_O_R1.4_ccpv5z	False	2750 orbitals (Cholesky vectors above 64 GB)	-25.713163	UHF [basis vectors with overlap eigenvalue below 1e-7 removed (near linear dependence; Appendix A.1)]	-25.68738031	-25.713163
+Hchain/chain_50_O_R1.4_ccpvdz	True		-26.65927	DMRG [Block, bond dimension up to 2000]	-25.4774047	-25.502198
+Hchain/chain_50_O_R1.4_ccpvqz	False	1500 orbitals (Cholesky vectors above 64 GB)	-25.708525	UHF [basis vectors with overlap eigenvalue below 1e-7 removed (near linear dependence; Appendix A.1)]	-25.6828033	-25.708525
+Hchain/chain_50_O_R1.4_ccpvtz	False	nearly linearly dependent basis (overlap eigenvalue below 1e-10)	-25.694342	UHF [basis vectors with overlap eigenvalue below 1e-7 removed (near linear dependence; Appendix A.1)]	-25.6687432	-25.694342
+Hchain/chain_50_O_R1.4_sto6g	True		-25.59378	LDMRG [M = 500]	-25.02976	-25.0589089637
+Hchain/chain_50_O_R1.6_ccpv5z	False	2750 orbitals (Cholesky vectors above 64 GB)	-26.662482	UHF	-26.60751536	-26.662482
+Hchain/chain_50_O_R1.6_ccpvdz	True		-26.537047	UHF	-26.4836463	-26.537047
+Hchain/chain_50_O_R1.6_ccpvqz	False	1500 orbitals (Cholesky vectors above 64 GB)	-26.658913	UHF	-26.603982	-26.658913
+Hchain/chain_50_O_R1.6_ccpvtz	True		-26.64786	UHF	-26.5930454	-26.64786
+Hchain/chain_50_O_R1.6_sto6g	True		-26.71944	LDMRG [M = 500]	-26.06225	-26.1301875178
+Hchain/chain_50_O_R1.8_ccpv5z	False	2750 orbitals (Cholesky vectors above 64 GB)	-26.968996	UHF	-26.8706355	-26.968996
+Hchain/chain_50_O_R1.8_ccpvdz	True		-28.0209	DMRG [Block, bond dimension up to 2000]	-26.7931157	-26.889329
+Hchain/chain_50_O_R1.8_ccpvqz	False	1500 orbitals (Cholesky vectors above 64 GB)	-26.965776	UHF	-26.867471	-26.965776
+Hchain/chain_50_O_R1.8_ccpvtz	True		-26.956042	UHF	-26.8579084	-26.956042
+Hchain/chain_50_O_R1.8_sto6g	True		-27.03865	LDMRG [M = 500]	-26.26598	-26.3966880538
+Hchain/chain_50_O_R1_ccpv5z	False	2750 orbitals (Cholesky vectors above 64 GB)	-19.65359	UHF [basis vectors with overlap eigenvalue below 1e-7 removed (near linear dependence; Appendix A.1)]	-19.60242697	-19.65359
+Hchain/chain_50_O_R1_ccpvdz	False	nearly linearly dependent basis (overlap eigenvalue below 1e-10)	-19.4127	DMRG [Block, bond dimension up to 2000]	-18.2222931	-18.277591
+Hchain/chain_50_O_R1_ccpvqz	False	1500 orbitals (Cholesky vectors above 64 GB)	-19.546319	UHF [basis vectors with overlap eigenvalue below 1e-7 removed (near linear dependence; Appendix A.1)]	-19.4829213	-19.546319
+Hchain/chain_50_O_R1_ccpvtz	False	nearly linearly dependent basis (overlap eigenvalue below 1e-10)	-19.335912	UHF [basis vectors with overlap eigenvalue below 1e-7 removed (near linear dependence; Appendix A.1)]	-19.2450197	-19.335912
+Hchain/chain_50_O_R1_sto6g	True		-17.28407	LDMRG [M = 500]	-16.86488	-16.864875917
+Hchain/chain_50_O_R2.4_ccpv5z	False	2750 orbitals (Cholesky vectors above 64 GB)	-26.472144	UHF	-26.11503211	-26.472144
+Hchain/chain_50_O_R2.4_ccpvdz	True		-27.42288	DMRG [Block, bond dimension up to 2000]	-26.0768816	-26.432039
+Hchain/chain_50_O_R2.4_ccpvqz	False	1500 orbitals (Cholesky vectors above 64 GB)	-26.469811	UHF	-26.1127708	-26.469811
+Hchain/chain_50_O_R2.4_ccpvtz	True		-26.46227	UHF	-26.1052665	-26.46227
+Hchain/chain_50_O_R2.4_sto6g	True		-26.16057	LDMRG [M = 250]	-24.83576	-25.4340244053
+Hchain/chain_50_O_R2.8_ccpv5z	False	2750 orbitals (Cholesky vectors above 64 GB)	-25.927202	UHF	-25.2415052	-25.927202
+Hchain/chain_50_O_R2.8_ccpvdz	True		-25.8885	UHF	-25.1997353	-25.8885
+Hchain/chain_50_O_R2.8_ccpvqz	False	1500 orbitals (Cholesky vectors above 64 GB)	-25.925011	UHF	-25.2393035	-25.925011
+Hchain/chain_50_O_R2.8_ccpvtz	True		-25.917647	UHF	-25.2311712	-25.917647
+Hchain/chain_50_O_R2.8_sto6g	True		-25.2748	LDMRG [M = 250]	-23.36081	-24.6341856684
+Hchain/chain_50_O_R2_ccpv5z	False	2750 orbitals (Cholesky vectors above 64 GB)	-26.939155	UHF	-26.77941002	-26.939155
+Hchain/chain_50_O_R2_ccpvdz	True		-26.882595	UHF	-26.7253155	-26.882595
+Hchain/chain_50_O_R2_ccpvqz	False	1500 orbitals (Cholesky vectors above 64 GB)	-26.936237	UHF	-26.7765697	-26.936237
+Hchain/chain_50_O_R2_ccpvtz	True		-26.92752	UHF	-26.7680373	-26.92752
+Hchain/chain_50_O_R2_sto6g	True		-26.92609	DMRG [Block, bond dimension up to 2000]	-26.0082	-26.2377696095
+Hchain/chain_50_O_R3.2_ccpv5z	False	2750 orbitals (Cholesky vectors above 64 GB)	-25.519807	UHF	-24.37059059	-25.519807
+Hchain/chain_50_O_R3.2_ccpvdz	True		-26.08957	DMRG [Block, bond dimension up to 2000]	-24.3170653	-25.480724
+Hchain/chain_50_O_R3.2_ccpvqz	False	1500 orbitals (Cholesky vectors above 64 GB)	-25.517573	UHF	-24.3678593	-25.517573
+Hchain/chain_50_O_R3.2_ccpvtz	True		-25.510374	UHF	-24.3576525	-25.510374
+Hchain/chain_50_O_R3.2_sto6g	True		-24.56828	DMRG [Block, bond dimension up to 2000]	-21.89633	-24.1085980847
+Hchain/chain_50_O_R3.6_ccpv5z	False	2750 orbitals (Cholesky vectors above 64 GB)	-25.272228	UHF	-23.57395946	-25.272228
+Hchain/chain_50_O_R3.6_ccpvdz	True		-25.233971	UHF	-23.5064519	-25.233971
+Hchain/chain_50_O_R3.6_ccpvqz	False	1500 orbitals (Cholesky vectors above 64 GB)	-25.269903	UHF	-23.571175	-25.269903
+Hchain/chain_50_O_R3.6_ccpvtz	True		-25.262856	UHF	-23.5578279	-25.262856
+Hchain/chain_50_O_R3.6_sto6g	True		-24.10277	LDMRG [M = 100]	-20.57429	-23.8232647827
+Hchain/chain_50_O_R4.2_sto6g	True		-23.74971	LDMRG [M = 50]	-18.95595	None
+Hchain/chain_70_O_R1.4_sto6g	True		None	None	None	None
+Hchain/chain_70_O_R1.8_sto6g	True		None	None	None	None
+Hchain/chain_70_O_R1_sto6g	True		None	None	None	None
+Hchain/chain_70_O_R2.8_sto6g	True		None	None	None	None
