@@ -1,0 +1,15 @@
+{
+  "title": "Full oscillator thermal occupation excessive and quadrature transfer; independent audit pending",
+  "files": {
+    "README.md": "ac3c54ab2584985c4b9f1d640e46a5da780b0b80",
+    "verify.py": "b4cae8627aa0e87c939118858aa6e33ef10a460b",
+    "rows.json": "5febaf80ce76549546d7719f3d52bc6db2a5cf3c",
+    "official.json": "ff404f7c980b1e8a53603da7f321a6c6b0fb58f2"
+  },
+  "predecessors": [
+    "07f50c06107e9970444a618451405b721b90bafd",
+    "6d95a07f636c8097b9670f96a917bc805a5b1e55"
+  ],
+  "replay": "python -B verify.py > replay.json; cmp replay.json rows.json",
+  "scope": "27 actual thermal rows, all strict centered occupation excess and X quadrature enhancement, 7 previously unresolved chain C caps rescued, 19 strict Y suppression (8 nonwins), no energy/phase claims"
+}

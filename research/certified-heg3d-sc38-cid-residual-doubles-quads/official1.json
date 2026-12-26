@@ -1,0 +1,109 @@
+{
+  "model": "HEG3D",
+  "lattice": "sc",
+  "n_sites": 38,
+  "boundary": "P",
+  "params": {
+    "N_up": 19,
+    "N_dn": 19,
+    "rs": 1,
+    "twist": "Gamma"
+  },
+  "instance_id": "HEG3D/sc_38_P_19_19_1",
+  "rows": [
+    {
+      "energy": 19.9416301332,
+      "sigma": 0.001,
+      "energy_variance": null,
+      "dof": 38,
+      "einf": null,
+      "v_score": null,
+      "method": "FCIQMC",
+      "ansatz": null,
+      "method_detail": "initiator (n_add = 3), run at 922 spin orbitals; extrapolated: 1/M → 0 (complete basis)",
+      "method_as_published": "i-FCIQMC, single-point basis-limit estimate (run at M = 922)",
+      "family": "FCIQMC / CC",
+      "bound_type": "extrapolated",
+      "bound_type_reason": "complete-basis-set extrapolation (1/M → 0); not an upper bound (RULES.md 12.4; assigned during source reading)",
+      "reference": "J. J. Shepherd, G. H. Booth & A. Alavi, Investigation of the full configuration interaction quantum Monte Carlo method using homogeneous electron gas models, J. Chem. Phys. 136, 244101 (2012), arXiv:1201.4691, doi:10.1063/1.4720076",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:1201.4691 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "E_c = -1.590(1) (total, Ha)",
+        "note": "Table II, rs=1.0, N=38, column Ecorr (a.u.); sources/1201.4691.txt line 21002; printed correlation energy -1.590(1) Ha for 38 electrons; E = E_HF + E_c with E_HF = 0.56662184561 Ha per electron (QMBL, checks/heg-hf/hf.mjs); version read: arXiv text, Tables I and II; AIP copy not read; qmbl-verify 2026-10-19 SP7-heg3d-tfising#128: sigma 0.000988 -> 0.001 (The printed error bar is 0.001 (total). The loader stored sigma_per_site rounded to two significant digits (\"sigma_per_site\": 0.000026,), so sigma = round(0.001/38, 2 s.f.) x 38 = 0.000988. One loader) | Correlation energy E_c = E - E_HF, total for the cell, Hartree; 14, 38 or 54 electrons in a simple cubic cell at the Gamma point, a closed shell, so E_HF is the unique plane-wave determinant's. Stored E = E_HF + E_c with E_HF from QMBL (checks/heg-hf/hf.mjs; RULES.md 12.3, 2026-10-19).",
+        "secondary_of": null
+      }
+    },
+    {
+      "energy": 19.98536204,
+      "sigma": 0.0015129738,
+      "energy_variance": null,
+      "dof": 38,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "SJB",
+      "method_detail": "plane-wave determinant",
+      "method_as_published": "Slater-Jastrow-backflow (Claude Code)",
+      "family": "backflow / Pfaffian",
+      "bound_type": "variational",
+      "bound_type_reason": "variational state, its energy measured by QMBL's verifier (RULES.md 8.3, QMBL: Open Problems)",
+      "reference": "patunz, https://github.com/patunz/qmbl-heg2d @ 7ea9812, QMBL: Open Problems entry 2026-12-09_patunz_sjb (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/7)",
+      "peer_reviewed": false,
+      "source": "open-problems:submissions/HEG3D/sc_38_P_19_19_1/2026-12-09_patunz_sjb",
+      "provenance": "unpublished",
+      "submitted_by": {
+        "account": "patunz",
+        "issue": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/7",
+        "system": "Claude Fable 5.2 (Claude Code)",
+        "human_checked": false
+      },
+      "artifacts": {
+        "code": "https://github.com/patunz/qmbl-heg2d",
+        "commit": "7ea9812",
+        "checkpoint": "https://github.com/patunz/qmbl-heg2d/raw/7ea9812f993ef36a26f9329a588ad6525f91a86e/checkpoints/sc_38_P_19_19_1.npz",
+        "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/HEG3D_sc_38_P_19_19_1_2026-12-09_patunz_sjb.npz",
+        "checkpoint_sha256": "04b843816a80132c068ce3c19fd94afda919ae2cb7acb525f9670d9f5c9791bb",
+        "evaluation": "python op_verify.py score --instance-file sc_38_P_19_19_1.json --state jax:state3d.py:build --seed <seed> (open-problems maintainer/remeasure.sh, twice)",
+        "log": "https://github.com/quantum-many-body-leaderboard/open-problems/blob/main/submissions/HEG3D/sc_38_P_19_19_1/2026-12-09_patunz_sjb/log.txt",
+        "licence": "Apache-2.0"
+      },
+      "verified": {
+        "checked_on": "2026-12-11",
+        "method": "re-measured twice by QMBL with new seeds, the submitted code in a sandbox without network (RULES.md 8.3 and 8.4; QMBL: Open Problems, maintainer/remeasure.sh); the row carries the submitted value",
+        "reported_as": "0.52593058 +/- 0.0000398151 per site, as submitted (metadata.yaml)",
+        "note": "op-verify 1 (qrec_verify v1.11); measurements 0.5259171375941906 +/- 0.00009744964311733572 (seed 3598831283, 65536 samples) and 0.5260223369989376 +/- 0.00009568026446073833 (seed 2522567346, 65536 samples) per site, combined 0.5259707010103755 +/- 0.00006827313724082481, 0.508 combined error bars from the submitted value.",
+        "secondary_of": null,
+        "reevaluated": {
+          "energy": 19.9868866384,
+          "sigma": 0.00259437921515,
+          "seed": [
+            3598831283,
+            2522567346
+          ],
+          "command": "python op_verify.py score --instance-file sc_38_P_19_19_1.json --state jax:state3d.py:build --seed <seed> (open-problems maintainer/remeasure.sh, twice)",
+          "verifier": "op-verify 1 (qrec_verify v1.11)",
+          "gpu_hours": 0.04
+        }
+      },
+      "compute": {
+        "parameters": null,
+        "gpu_hours": 0.09,
+        "cpu_core_hours": null,
+        "device": "1x NVIDIA A100-SXM4-80GB",
+        "n_devices": null,
+        "samples": 409600,
+        "wall_clock": null,
+        "bond_dimension": null,
+        "iterations": null,
+        "reported_as": "SR optimisation, 200 measurement blocks and two verifier scores",
+        "source": "submissions/HEG3D/sc_38_P_19_19_1/2026-12-09_patunz_sjb/metadata.yaml (compute), QMBL: Open Problems",
+        "scope": "row",
+        "confidence": "high"
+      }
+    }
+  ]
+}

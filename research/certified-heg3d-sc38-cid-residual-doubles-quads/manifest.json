@@ -1,0 +1,19 @@
+{
+  "README.md": "34a63f8f66b1b0bfd7307ce23594723979cd6611",
+  "verify1.py": "74ef71d571167913e31b1710ae91e3176678bc78",
+  "verify05.py": "7d4dfa5b6605f9f83026794307211503fb188252",
+  "verify_double1.py": "bab50b34cc920040447c0ca1620499f98ab17e55",
+  "verify_quad1.py": "d194fac96ea6517bbb218d50e1a8d39495973e2f",
+  "exact1.log": "123e83abf991aa35999c8f066831f3b914a6ac06",
+  "exact05.log": "5d19b222c73d67128fc38a8b700ffeb70da86b84",
+  "double1.log": "5f67b5403897e933753e31e007382e8537608654",
+  "quad1.log": "6b96999c6ea963104335a3a761cd8567dd266d0b",
+  "screen_double.py": "48704ac1b94a191425a09ef36012f33001475ef1",
+  "screen_quad.py": "540efcba6f44b84280903666ffea7c79fa854ab1",
+  "screen_comb1.py": "83d157d4c13e82e4cb3309dcf62aae8b8e988a9c",
+  "screen_comb05.py": "23aaca0061356adc5ed0b74ed39faf3c52053a61",
+  "screen_double05.py": "dfbcbfe116c902cb9440605f5ab29d469c841dfa",
+  "screen_summary.json": "d3d1e365d7fe8ce812c5a0f2fd5a462f7939594b",
+  "official1.json": "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e",
+  "official05.json": "958e0778fb46340b4f68eed79a87c615bcf3fb39"
+}
