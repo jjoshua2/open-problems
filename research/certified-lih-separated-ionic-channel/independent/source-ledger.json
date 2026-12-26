@@ -1,0 +1,69 @@
+{
+  "rr": [
+    {
+      "id": "Molecule/HLi-R3.015_q0_s0_none",
+      "ref": "main",
+      "sha": "bb6aa18f8d057249c35cd2ca1334be6996c28f61",
+      "match": true
+    },
+    {
+      "id": "Molecule/HLi-R3.015_q0_s0_none",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "bb6aa18f8d057249c35cd2ca1334be6996c28f61",
+      "match": true
+    },
+    {
+      "id": "Molecule/HLi-R2.815_q0_s0_none",
+      "ref": "main",
+      "sha": "1dd71b2e96953f14409c451c80adc9b02f0dc50d",
+      "match": true
+    },
+    {
+      "id": "Molecule/HLi-R2.815_q0_s0_none",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "1dd71b2e96953f14409c451c80adc9b02f0dc50d",
+      "match": true
+    },
+    {
+      "id": "Molecule/HLi-R4.151_q0_s0_none",
+      "ref": "main",
+      "sha": "906cd54b0b2bd4d18f0bb3c036781ede4e20d474",
+      "match": true
+    },
+    {
+      "id": "Molecule/HLi-R4.151_q0_s0_none",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "906cd54b0b2bd4d18f0bb3c036781ede4e20d474",
+      "match": true
+    },
+    {
+      "id": "Atom/He_q0_s0_none",
+      "ref": "main",
+      "sha": "2c7361465083b2f452f5d00c21baf45e96df6a99",
+      "match": true
+    },
+    {
+      "id": "Atom/He_q0_s0_none",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "2c7361465083b2f452f5d00c21baf45e96df6a99",
+      "match": true
+    },
+    {
+      "id": "Atom/Li_q0_s1_none",
+      "ref": "main",
+      "sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+      "match": true
+    },
+    {
+      "id": "Atom/Li_q0_s1_none",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+      "match": true
+    }
+  ],
+  "rows": [
+    "Atom/He_q0_s0_none,-72593116857504900905025819/25000000000000000000000000,-72593116857504900905025819/25000000000000000000000000,-2.903724674300196,-2.903724674300196,1,ATOM-HE-ANGULAR-LAPLACE-TEMPLE,\"ready, exact independent replay; historical stronger bound not reproduced\",Helium angular-tail refinement and positive Laplace spectral gap (2026-12-25 UTC),5857,5,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L5857",
+    "Atom/Li_q0_s1_none,-799/100,-799/100,-7.99,-7.99,1,ATOM-N3-INVERSE-PAIR-RESERVE,ready; independently audited full continuum fixed species lower; external literature comparisons reported only,Exact atomic full n3 inverse-pair continuum lower improvements,7437,4,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L7437"
+  ],
+  "sha": "6775dbcfbf8f7bfc832b4fc57c59aeb7cecf6c77"
+}

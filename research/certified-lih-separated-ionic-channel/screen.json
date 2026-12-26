@@ -1,0 +1,959 @@
+[
+  {
+    "id": "Molecule/Be2-R4.64873_q0_s0_none",
+    "N": 8,
+    "source": "0aa91002f088316032b9c9c4c4bcd15bc3b9cf2e",
+    "formula": "Be2",
+    "charge": 0,
+    "spin": [
+      4,
+      4
+    ],
+    "nominal": -29.33523941040039,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "Be",
+        "count": 2,
+        "floor": -15.53
+      }
+    ],
+    "screenFloor": -31.06,
+    "nominalMinusFloor": 1.724760589599608
+  },
+  {
+    "id": "Molecule/CH-R2.13713_q1_s0_none",
+    "N": 6,
+    "source": "d0e5e2d46b64f43a9f0e835b9392848f413ecea4",
+    "formula": "CH",
+    "charge": 1,
+    "spin": [
+      3,
+      3
+    ],
+    "nominal": -38.0863,
+    "method": "VMC",
+    "fragmentFloors": [],
+    "screenFloor": null,
+    "nominalMinusFloor": null
+  },
+  {
+    "id": "Molecule/BeH-R2.50748_q0_s1_none",
+    "N": 5,
+    "source": "f8bce6e328ded47ea94d310ede62649f9317c713",
+    "formula": "BeH",
+    "charge": 0,
+    "spin": [
+      3,
+      2
+    ],
+    "nominal": -15.2452,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "Be",
+        "count": 1,
+        "floor": -15.53
+      },
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      }
+    ],
+    "screenFloor": -16.03,
+    "nominalMinusFloor": 0.7848000000000006
+  },
+  {
+    "id": "Molecule/B2-R3.00504_q0_s2_none",
+    "N": 10,
+    "source": "4145926717cf07edc42450bcc449f443bbefda76",
+    "formula": "B2",
+    "charge": 0,
+    "spin": [
+      6,
+      4
+    ],
+    "nominal": -49.405738830566406,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "B",
+        "count": 2,
+        "floor": -26.23
+      }
+    ],
+    "screenFloor": -52.46,
+    "nominalMinusFloor": 3.0542611694335946
+  },
+  {
+    "id": "Molecule/BH-R2.3109_q0_s0_none",
+    "N": 6,
+    "source": "2bae9702e1f5aa4d67a0641d0c7a38be9122ba0f",
+    "formula": "BH",
+    "charge": 0,
+    "spin": [
+      3,
+      3
+    ],
+    "nominal": -25.2883,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "B",
+        "count": 1,
+        "floor": -26.23
+      },
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      }
+    ],
+    "screenFloor": -26.73,
+    "nominalMinusFloor": 1.4417000000000009
+  },
+  {
+    "id": "Molecule/AlH-R3.11389_q0_s0_none",
+    "N": 14,
+    "source": "7bb60c0e03d109e7c1083bbf8930e34645fa8d2d",
+    "formula": "AlH",
+    "charge": 0,
+    "spin": [
+      7,
+      7
+    ],
+    "nominal": -242.96184,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "Al",
+        "count": 1,
+        "floor": -261.58942933788967
+      },
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      }
+    ],
+    "screenFloor": -262.08942933788967,
+    "nominalMinusFloor": 19.127589337889674
+  },
+  {
+    "id": "Molecule/FH-R1.73055_q0_s0_none",
+    "N": 10,
+    "source": "011d4a6c9ef8ec9fc97fa8fcbecfb102c29ca4a3",
+    "formula": "FH",
+    "charge": 0,
+    "spin": [
+      5,
+      5
+    ],
+    "nominal": -100.4597,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "F",
+        "count": 1,
+        "floor": -109.64441905362519
+      },
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      }
+    ],
+    "screenFloor": -110.14441905362519,
+    "nominalMinusFloor": 9.684719053625187
+  },
+  {
+    "id": "Molecule/FH-R1.7325_q0_s0_none",
+    "N": 10,
+    "source": "36ee9122741ccba918382d8c3719dda8f2076e3a",
+    "formula": "FH",
+    "charge": 0,
+    "spin": [
+      5,
+      5
+    ],
+    "nominal": -100.45902,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "F",
+        "count": 1,
+        "floor": -109.64441905362519
+      },
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      }
+    ],
+    "screenFloor": -110.14441905362519,
+    "nominalMinusFloor": 9.68539905362519
+  },
+  {
+    "id": "Molecule/HHe-R1.4632_q1_s0_none",
+    "N": 2,
+    "source": "d2593f7b84f0c871428bff46ee9bc7200e605201",
+    "formula": "HHe",
+    "charge": 1,
+    "spin": [
+      1,
+      1
+    ],
+    "nominal": -2.9787081,
+    "method": "James–Coolidge",
+    "fragmentFloors": [],
+    "screenFloor": null,
+    "nominalMinusFloor": null
+  },
+  {
+    "id": "Molecule/HLi-R2.882_q0_s0_none",
+    "N": 4,
+    "source": "712bfde590d510be316c3d6c05a378f303ee9fb3",
+    "formula": "HLi",
+    "charge": 0,
+    "spin": [
+      2,
+      2
+    ],
+    "nominal": -8.069882,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Li",
+        "count": 1,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -8.49,
+    "nominalMinusFloor": 0.42011800000000044
+  },
+  {
+    "id": "Molecule/HLi-R2.815_q0_s0_none",
+    "N": 4,
+    "source": "1dd71b2e96953f14409c451c80adc9b02f0dc50d",
+    "formula": "HLi",
+    "charge": 0,
+    "spin": [
+      2,
+      2
+    ],
+    "nominal": -8.069021,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Li",
+        "count": 1,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -8.49,
+    "nominalMinusFloor": 0.4209790000000009
+  },
+  {
+    "id": "Molecule/ClH-R2.40864_q0_s0_none",
+    "N": 18,
+    "source": "9fb9ce2dd1fc787804eae8f0100f9696542543e7",
+    "formula": "ClH",
+    "charge": 0,
+    "spin": [
+      9,
+      9
+    ],
+    "nominal": -460.81123,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "Cl",
+        "count": 1,
+        "floor": -491.26020662892546
+      },
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      }
+    ],
+    "screenFloor": -491.76020662892546,
+    "nominalMinusFloor": 30.948976628925436
+  },
+  {
+    "id": "Molecule/HLi-R3.01411_q0_s0_none",
+    "N": 4,
+    "source": "ba4e9b5f1d67fa39e9fc9085731db1ab1fa12e64",
+    "formula": "HLi",
+    "charge": 0,
+    "spin": [
+      2,
+      2
+    ],
+    "nominal": -8.070318222045898,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Li",
+        "count": 1,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -8.49,
+    "nominalMinusFloor": 0.4196817779541018
+  },
+  {
+    "id": "Molecule/HLi-R3.01392_q0_s0_none",
+    "N": 4,
+    "source": "49f9645721c13fca898d34eaac801a30d61563ee",
+    "formula": "HLi",
+    "charge": 0,
+    "spin": [
+      2,
+      2
+    ],
+    "nominal": -8.07051,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Li",
+        "count": 1,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -8.49,
+    "nominalMinusFloor": 0.4194899999999997
+  },
+  {
+    "id": "Molecule/HLi-R3.082_q0_s0_none",
+    "N": 4,
+    "source": "db8bd6ba7fcb54f097cd1c59ca3a5ef21f4d9781",
+    "formula": "HLi",
+    "charge": 0,
+    "spin": [
+      2,
+      2
+    ],
+    "nominal": -8.070371,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Li",
+        "count": 1,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -8.49,
+    "nominalMinusFloor": 0.4196290000000005
+  },
+  {
+    "id": "Molecule/HLi-R3.015_q0_s0_none",
+    "N": 4,
+    "source": "bb6aa18f8d057249c35cd2ca1334be6996c28f61",
+    "formula": "HLi",
+    "charge": 0,
+    "spin": [
+      2,
+      2
+    ],
+    "nominal": -8.070696,
+    "method": "UCCSD(T)",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Li",
+        "count": 1,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -8.49,
+    "nominalMinusFloor": 0.41930400000000034
+  },
+  {
+    "id": "Molecule/HLi-R3.148_q0_s0_none",
+    "N": 4,
+    "source": "5fd2082a3165a713d0cb1485ee2ceab14cdff211",
+    "formula": "HLi",
+    "charge": 0,
+    "spin": [
+      2,
+      2
+    ],
+    "nominal": -8.069958,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Li",
+        "count": 1,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -8.49,
+    "nominalMinusFloor": 0.42004200000000047
+  },
+  {
+    "id": "Molecule/HLi-R2.948_q0_s0_none",
+    "N": 4,
+    "source": "a5569de0645a61bddbc18b487e91980e196e2af5",
+    "formula": "HLi",
+    "charge": 0,
+    "spin": [
+      2,
+      2
+    ],
+    "nominal": -8.070345,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Li",
+        "count": 1,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -8.49,
+    "nominalMinusFloor": 0.41965500000000056
+  },
+  {
+    "id": "Molecule/HLi-R3.548_q0_s0_none",
+    "N": 4,
+    "source": "3ee5e07a971ca238e45577bed8037b446ab18e9d",
+    "formula": "HLi",
+    "charge": 0,
+    "spin": [
+      2,
+      2
+    ],
+    "nominal": -8.063663,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Li",
+        "count": 1,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -8.49,
+    "nominalMinusFloor": 0.4263370000000002
+  },
+  {
+    "id": "Molecule/HLi-R3.348_q0_s0_none",
+    "N": 4,
+    "source": "e2c173df2e6515d8473a3d28d3c0e1eb10b42d49",
+    "formula": "HLi",
+    "charge": 0,
+    "spin": [
+      2,
+      2
+    ],
+    "nominal": -8.067207,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Li",
+        "count": 1,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -8.49,
+    "nominalMinusFloor": 0.4227930000000004
+  },
+  {
+    "id": "Molecule/HLi-R3.415_q0_s0_none",
+    "N": 4,
+    "source": "44ef24c1f02ab22a42a0e21f73bb559dcb027098",
+    "formula": "HLi",
+    "charge": 0,
+    "spin": [
+      2,
+      2
+    ],
+    "nominal": -8.066352,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Li",
+        "count": 1,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -8.49,
+    "nominalMinusFloor": 0.423648
+  },
+  {
+    "id": "Molecule/HLi-R3.281_q0_s0_none",
+    "N": 4,
+    "source": "c9260db0ec223404c94ce5da9e4feccd47b32ea7",
+    "formula": "HLi",
+    "charge": 0,
+    "spin": [
+      2,
+      2
+    ],
+    "nominal": -8.068203,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Li",
+        "count": 1,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -8.49,
+    "nominalMinusFloor": 0.42179699999999976
+  },
+  {
+    "id": "Molecule/HLi-R3.215_q0_s0_none",
+    "N": 4,
+    "source": "33a61de201600642bf3d929216fc27352b563a5b",
+    "formula": "HLi",
+    "charge": 0,
+    "spin": [
+      2,
+      2
+    ],
+    "nominal": -8.069331,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Li",
+        "count": 1,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -8.49,
+    "nominalMinusFloor": 0.4206690000000002
+  },
+  {
+    "id": "Molecule/HLi-R3.481_q0_s0_none",
+    "N": 4,
+    "source": "709c1cdb455e565a5be0fbb4f90da43fe302914d",
+    "formula": "HLi",
+    "charge": 0,
+    "spin": [
+      2,
+      2
+    ],
+    "nominal": -8.065065,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Li",
+        "count": 1,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -8.49,
+    "nominalMinusFloor": 0.4249349999999996
+  },
+  {
+    "id": "Molecule/HLi-R3.883_q0_s0_none",
+    "N": 4,
+    "source": "173f4a4e32978329c53058ac53e2741e485af38d",
+    "formula": "HLi",
+    "charge": 0,
+    "spin": [
+      2,
+      2
+    ],
+    "nominal": -8.055407,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Li",
+        "count": 1,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -8.49,
+    "nominalMinusFloor": 0.43459299999999956
+  },
+  {
+    "id": "Molecule/HLi-R3.816_q0_s0_none",
+    "N": 4,
+    "source": "abbccff0cf855b87027790a9d3062094129b0b4f",
+    "formula": "HLi",
+    "charge": 0,
+    "spin": [
+      2,
+      2
+    ],
+    "nominal": -8.057171,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Li",
+        "count": 1,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -8.49,
+    "nominalMinusFloor": 0.4328289999999999
+  },
+  {
+    "id": "Molecule/HLi-R3.682_q0_s0_none",
+    "N": 4,
+    "source": "e5b952b045b88f9e1bc226d258ad540017ba7ebb",
+    "formula": "HLi",
+    "charge": 0,
+    "spin": [
+      2,
+      2
+    ],
+    "nominal": -8.060571,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Li",
+        "count": 1,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -8.49,
+    "nominalMinusFloor": 0.4294290000000007
+  },
+  {
+    "id": "Molecule/HLi-R3.749_q0_s0_none",
+    "N": 4,
+    "source": "5ed1ad9b05d5651ff1c82da7111ee12eadc93ca5",
+    "formula": "HLi",
+    "charge": 0,
+    "spin": [
+      2,
+      2
+    ],
+    "nominal": -8.058894,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Li",
+        "count": 1,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -8.49,
+    "nominalMinusFloor": 0.43110599999999977
+  },
+  {
+    "id": "Molecule/HLi-R3.95_q0_s0_none",
+    "N": 4,
+    "source": "68a6be6a07a4848835b8696d8f97656ca7e3c5d0",
+    "formula": "HLi",
+    "charge": 0,
+    "spin": [
+      2,
+      2
+    ],
+    "nominal": -8.053575,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Li",
+        "count": 1,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -8.49,
+    "nominalMinusFloor": 0.43642499999999984
+  },
+  {
+    "id": "Molecule/HLi-R3.615_q0_s0_none",
+    "N": 4,
+    "source": "5181f108a2a34b65a8b44b48c918828f478ce08c",
+    "formula": "HLi",
+    "charge": 0,
+    "spin": [
+      2,
+      2
+    ],
+    "nominal": -8.062156,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Li",
+        "count": 1,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -8.49,
+    "nominalMinusFloor": 0.42784400000000034
+  },
+  {
+    "id": "Molecule/Li2-R5.05086_q0_s0_none",
+    "N": 6,
+    "source": "108a863d5f11647f66ba6b621919f09a593fe793",
+    "formula": "Li2",
+    "charge": 0,
+    "spin": [
+      3,
+      3
+    ],
+    "nominal": -14.994331359863281,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "Li",
+        "count": 2,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -15.98,
+    "nominalMinusFloor": 0.9856686401367192
+  },
+  {
+    "id": "Molecule/HNa-R3.56667_q0_s0_none",
+    "N": 12,
+    "source": "77e376125bdfa2d266953a32c8872325023ee00f",
+    "formula": "HNa",
+    "charge": 0,
+    "spin": [
+      6,
+      6
+    ],
+    "nominal": -162.8261,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Na",
+        "count": 1,
+        "floor": -176.76440823514503
+      }
+    ],
+    "screenFloor": -177.26440823514503,
+    "nominalMinusFloor": 14.43830823514503
+  },
+  {
+    "id": "Molecule/HLi-R4.017_q0_s0_none",
+    "N": 4,
+    "source": "a573274234ddbae3df504a778aec3e80c6aa3be7",
+    "formula": "HLi",
+    "charge": 0,
+    "spin": [
+      2,
+      2
+    ],
+    "nominal": -8.051748,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Li",
+        "count": 1,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -8.49,
+    "nominalMinusFloor": 0.4382520000000003
+  },
+  {
+    "id": "Molecule/HMg-R3.26866_q0_s1_none",
+    "N": 13,
+    "source": "5f59fd1c40beb79fad857f1dbb86a1dfe18be4f5",
+    "formula": "HMg",
+    "charge": 0,
+    "spin": [
+      7,
+      6
+    ],
+    "nominal": -200.60296,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Mg",
+        "count": 1,
+        "floor": -216.87014652977004
+      }
+    ],
+    "screenFloor": -217.37014652977004,
+    "nominalMinusFloor": 16.767186529770044
+  },
+  {
+    "id": "Molecule/HLi-R4.151_q0_s0_none",
+    "N": 4,
+    "source": "906cd54b0b2bd4d18f0bb3c036781ede4e20d474",
+    "formula": "HLi",
+    "charge": 0,
+    "spin": [
+      2,
+      2
+    ],
+    "nominal": -8.047965,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Li",
+        "count": 1,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -8.49,
+    "nominalMinusFloor": 0.4420350000000006
+  },
+  {
+    "id": "Molecule/HLi-R4.084_q0_s0_none",
+    "N": 4,
+    "source": "75ce140871d50c3e4d91a36bf5229555913552a5",
+    "formula": "HLi",
+    "charge": 0,
+    "spin": [
+      2,
+      2
+    ],
+    "nominal": -8.049849,
+    "method": "VMC",
+    "fragmentFloors": [
+      {
+        "el": "H",
+        "count": 1,
+        "floor": -0.5
+      },
+      {
+        "el": "Li",
+        "count": 1,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -8.49,
+    "nominalMinusFloor": 0.4401510000000002
+  },
+  {
+    "id": "Molecule/Li2-R5.051_q0_s0_none",
+    "N": 6,
+    "source": "54d86f9ac51ed6074babd044d1acd7236bd52fe7",
+    "formula": "Li2",
+    "charge": 0,
+    "spin": [
+      3,
+      3
+    ],
+    "nominal": -14.99507,
+    "method": "UCCSD(T)",
+    "fragmentFloors": [
+      {
+        "el": "Li",
+        "count": 2,
+        "floor": -7.99
+      }
+    ],
+    "screenFloor": -15.98,
+    "nominalMinusFloor": 0.9849300000000003
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "status": "independent PASS",
+  "author": "eb75eb422d508eeb0b826c6efbe57e1dd2061003",
+  "scope": "two finite actual ionic separated channel thresholds, no neutral binding or local charge",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "cbdbb75352baf798cd5e7a2bf7f422d35031f5d8",
+    "alternate.js": "ed01d1158e003a5dd20f696b43885ae8fba17003",
+    "alternate-rows.json": "edacde4b60fef3630edc4aca618c256b0b838460",
+    "source-ledger.json": "a1de49a1a4ad2dcd62bce00d5afe7045150b262a"
+  }
+}

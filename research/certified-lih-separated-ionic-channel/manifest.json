@@ -1,0 +1,22 @@
+{
+  "status": "author exact pending independent peer",
+  "scope": "two actual LiH molecular trial ceilings below separated Li+ plus H− ionic threshold; distinguished neutral and fixed-support nonwins",
+  "files": {
+    "README.md": "4ca861eaf328a70346b4ca05f1e0350d77fcd66e",
+    "proof-inputs.json": "dc301473201e7b2f597802290a3e8e54de19515c",
+    "verify.js": "cf325992f2528bada9ad9f37099e83fe1c402078",
+    "rows.json": "c80a2cf28252e5c8cae31802e8731f421af39be4",
+    "source-readbacks.json": "8fcb024fcd0e088011fea814a1cd1220f2518d1e",
+    "screen.json": "514969cc847846ef98b0086b9086941f0f18f670",
+    "numeric-proposals.js": "9c1e55d92ddef0fce0c9105eff1195380bfeac65",
+    "numeric-screen.json": "34a691cef01bda141da0a1626778b376dc13e8d1"
+  },
+  "counts": {
+    "actualStrict": 2,
+    "exactTrials": 6,
+    "strictTrials": 4,
+    "fixedNonwins": 2,
+    "sourceReads": 10,
+    "screen": 37
+  }
+}
