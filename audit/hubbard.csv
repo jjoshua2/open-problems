@@ -1,0 +1,2 @@
+pr,instance,submitted,sigma,chains,burn,per_chain,thin,mean,se_jackknife,difference_in_combined_se,checked,max_abs_total_error,estimator
+254,Hubbard/square_144_P_60_15,-0.668632,0.000120,4,256,16,4,-0.6672116450359649,0.0008060532448816753,1.742902184749966,64,,weighted ratio

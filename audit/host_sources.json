@@ -1,0 +1,47 @@
+{
+  "253": {
+    "commit": "67378e5d941d1519530a408dcd24a41a7e711dd1",
+    "sources": {
+      "research/hubbard-backflow/entry/response/cbf.cpp": "643fe5b951942e9452b61fd3de98063991752406225d515c36a8dab6189c8c41",
+      "research/hubbard-backflow/entry/response/host.cpp": "09c7518cc16ad45d61828a2429a10a030b56f071592b3f338a92fa22551a3152",
+      "research/hubbard-backflow/entry/response/prf.cpp": "a1d3997069cf5cf6bccffc9c6ade67c86bc3fd1ef531e32e9694919369647524"
+    }
+  },
+  "254": {
+    "commit": "8851b1ec8848050e81b6aa52e1d620c05d233979",
+    "sources": {
+      "research/hubbard-backflow/cbf.cpp": "6f66f0848f817c09ec39ff69c2a0f294d6637df61d9f4481ff191b9179979eea"
+    }
+  },
+  "318": {
+    "commit": "816537affc4bdc8ecbd8c3709eeb8a82ad86899e",
+    "sources": {
+      "research/hubbard-backflow/cbf.cpp": "a8690cd2413c0ec9c60ea826627c30b32ec7c76d95ebe8b1b5c492b867aea599",
+      "research/hubbard-backflow/entry/wide/cbf_host.cpp": "a90091e6d368681b79388669c519c7616192aa814e0b5138f4e5285f0366878e"
+    }
+  },
+  "449": {
+    "commit": "11b6957fb0d763915cf98353b22322cf51a18628",
+    "sources": {
+      "research/hubbard-tilted/entry/cbf.cpp": "643fe5b951942e9452b61fd3de98063991752406225d515c36a8dab6189c8c41",
+      "research/hubbard-tilted/entry/host.cpp": "09c7518cc16ad45d61828a2429a10a030b56f071592b3f338a92fa22551a3152",
+      "research/hubbard-tilted/entry/prf.cpp": "a1d3997069cf5cf6bccffc9c6ade67c86bc3fd1ef531e32e9694919369647524"
+    }
+  },
+  "450": {
+    "commit": "3992faf33827d97b3adc7b1c814ad15e5f9aa1e2",
+    "sources": {
+      "research/hubbard-tilted/entry/cbf.cpp": "643fe5b951942e9452b61fd3de98063991752406225d515c36a8dab6189c8c41",
+      "research/hubbard-tilted/entry/host.cpp": "09c7518cc16ad45d61828a2429a10a030b56f071592b3f338a92fa22551a3152",
+      "research/hubbard-tilted/entry/prf.cpp": "a1d3997069cf5cf6bccffc9c6ade67c86bc3fd1ef531e32e9694919369647524"
+    }
+  },
+  "451": {
+    "commit": "3992faf33827d97b3adc7b1c814ad15e5f9aa1e2",
+    "sources": {
+      "research/hubbard-tilted/entry/cbf.cpp": "643fe5b951942e9452b61fd3de98063991752406225d515c36a8dab6189c8c41",
+      "research/hubbard-tilted/entry/host.cpp": "09c7518cc16ad45d61828a2429a10a030b56f071592b3f338a92fa22551a3152",
+      "research/hubbard-tilted/entry/prf.cpp": "a1d3997069cf5cf6bccffc9c6ade67c86bc3fd1ef531e32e9694919369647524"
+    }
+  }
+}

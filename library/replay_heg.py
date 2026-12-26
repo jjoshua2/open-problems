@@ -58,14 +58,21 @@ def main():
     p.add_argument("--dir", required=True, type=Path, help="new directory for the build and diagnostic")
     p.add_argument("--cache", type=Path, default=Path.home() / ".cache" / "qmbl-rechecks")
     p.add_argument("--old", action="store_true", help="reproduce the historical failure")
-    p.add_argument("--amplitudes-only", action="store_true", help="check log amplitude and phase, omit kinetic")
+    mode = p.add_mutually_exclusive_group()
+    mode.add_argument("--amplitudes-only", action="store_true", help="check log amplitude and phase, omit kinetic")
+    mode.add_argument("--low-memory", action="store_true",
+                      help="also evaluate directional derivatives on a directly imported, hash-pinned fixture")
     a = p.parse_args()
     if not __debug__ or os.environ.get("KDEF") or os.environ.get("KTAG"):
         p.error("Require assertions and a default compiler configuration")
     with recheck.TABLE.open(newline="") as f:
         row = next((r for r in csv.DictReader(f) if int(r["pr"]) == a.pr), None)
     if not row or row["category"] not in {"capped-sjb", "capped-flow", "crowding-backflow"}:
-        p.error("Use one of the 21 archived HEG entries")
+        p.error("Use one of the archived HEG entries in audit/checkpoints.csv")
+    if a.low_memory:
+        import kinetic_trace
+        if kinetic_trace.PINS.get(a.pr) != row["state_sha256"]:
+            p.error("This checkpoint uses the standard kinetic check. Omit --low-memory.")
     os.environ["JAX_ENABLE_X64"] = "1"
     root = a.dir.resolve()
     root.mkdir(parents=True, exist_ok=False)
@@ -81,14 +88,25 @@ def main():
     arrays, library_sha = candidate(root, cache, row, a.amplitudes_only)
     configs = root / "candidate.npz"
     np.savez(configs, **arrays)
+    if a.low_memory:
+        configs = root / "amplitudes.npz"
+        np.savez(configs, x=arrays["x"], logpsi=arrays["logpsi"])
     meta = dict(pr=a.pr, kernel=rev, library_sha256=library_sha, files=pins, diagnostic_only=True,
                 checkpoint=row["weights_sha256"], state=row["state_sha256"], instance=row["instance_sha256"],
+                directional=a.low_memory,
                 kinetic=not a.amplitudes_only, positions_sha256=hashlib.sha256(arrays["x"].tobytes()).hexdigest(),
                 verifier=(recheck.ROOT / "verifier" / "REVISION").read_text().strip())
     (root / "provenance.json").write_text(json.dumps(meta, indent=2) + "\n")
     cmd = [sys.executable, str(recheck.ROOT / "verify.py"), "compare-evaluators", *args,
            "--configs", str(configs), "--chunk-size", "2", "--out", str(root / "comparison.json")]
-    return subprocess.call(cmd)
+    outcome = subprocess.call(cmd)
+    if outcome or not a.low_memory:
+        return outcome
+    # Keep the isolated amplitude report intact. Never replace a failed comparison.
+    report = kinetic_trace.check(a.pr, cache, arrays, recheck.ROOT)
+    (root / "directional.json").write_text(json.dumps(report, indent=2, allow_nan=False) + "\n")
+    print(json.dumps(report["checks"]["kinetic"]))
+    return 0 if report["pass"] else 1
 
 
 if __name__ == "__main__":

@@ -4,13 +4,15 @@ Start with the [findings and commands](../VERIFIER_AUDIT.md). This directory is 
 
 | File | Contents |
 |---|---|
-| [scope.csv](scope.csv) | One submitted instance per row, including the 13 closed historical entries checked. A negative screen is not a proof of correctness. |
-| [checkpoints.csv](checkpoints.csv) | Reproduction inputs for 21 open HEG states, 24 flagged open lattice states and two exact controls. The host states need a clean source worktree because they compile sibling files. |
+| [status.csv](status.csv) | One row per pinned checkpoint. The status column separates 44 open rechecks, two closed historical states and two exact controls. The index snapshot and PR measurements are kept separately. |
+| [scope.csv](scope.csv) | One submitted instance per row, including the 45 closed historical entries checked. A negative screen is not a proof of correctness. |
+| [checkpoints.csv](checkpoints.csv) | Reproduction inputs for 20 open HEG states, two closed HEG states, 24 flagged open lattice states and two exact controls. [Host sources](host_sources.json) pin all C++ inputs for the six Hubbard reruns. |
 | [kernels.csv](kernels.csv) | Eight identical positions per checkpoint. Absolute differences are maxima, phase is wrapped in radians, kinetic energies are totals in hartree. Empty fields indicate missing comparisons. |
 | [sources.json](sources.json) | SHA-256 of each compiled or imported file used by the HEG replay helper, keyed by kernel commit. |
 | [warmup.csv](warmup.csv) | First and final cumulative blocks in the first available log per flagged lattice state. Empty shifts indicate no intermediate block. |
 | [measurements.csv](measurements.csv) | One row per completed sampler. Combined values appear on both rows for convenience. Never pool rows across versions or count repetitions as fresh seeds. |
 | [spin.csv](spin.csv) | Independent sampling checks with real warm-up. Standard errors are from between-chain variation. |
+| [hubbard.csv](hubbard.csv) | Independent checks with 256 warm-up sweeps. The ratio estimate on #254 uses all target log amplitudes and local energies from the bundled verifier. |
 | [runs/](runs/) | Pair plans and outputs, including the initial #67 refusal, single-card flags before the fix, and separate independent diagnostics. |
 
 ## Reproduce a result
@@ -22,6 +24,16 @@ The HEG probes used NumPy's default random generator with seed 913, uniform frac
 The Q-04 columns connect a published table update with the latest commit on that PR at or before the update whose metadata was inspected. The checkpoint hash is compared to the submitted one. An author may have started measuring earlier. This reconstruction cannot recover the binary used. A missing match does not imply that the state was never measured.
 
 The spin checks use the seeds `60901100 + PR` and the next integer for two equal groups of independent chains. Each chain begins with a random zero-magnetization state. [The diagnostic](../library/spin_sensitivity.py) rebuilds the sampling code and computes the local-energy comparison in the pinned verifier. Report every chain. Its defaults are chosen to reproduce the sampling checks here. A four-chain result can have a particularly uncertain error estimate.
+
+## Lower-memory kinetic checks
+
+The [trace helper](../library/kinetic_trace.py) uses forward directional derivatives of the real log amplitude. It sums minus one half of the second derivative plus the square of the first derivative along each Cartesian axis. It does not allocate the full matrix of second derivatives. This identity applies away from nodes for the real-valued states in this archive.
+
+For the capped flows the packaged function inverts an eight-step map. Write the forward map as $F$, recovered position as $q$, cell length as $L$, position in bohr as $y$ and one basis direction as $e$. Differentiate $F(q(t))=(y+t e)/L$. Solve for $u=q'(0)$ and $v=q''(0)$ using $D F u=e/L$ and $D F v=-D^2 F[u,u]$. The second derivative at zero can then be evaluated on the polynomial $q+t u+t^2 v/2$, retaining all explicit dependence on $y+t e$. This also checks the inverse residual and the matrix inverse. The original diagnostic compared the exposed value to the corrected amplitude, which had already been checked against the packaged state. The reusable helper compares it directly to the original function. A nonlinear toy example compares both implementations against a full reference Hessian.
+
+## Independent Hubbard implementation
+
+The C++ inputs are listed by commit and SHA-256 in [host_sources.json](host_sources.json). The native sampler uses `wrun` for the paired state and `crun` for the determinant. The retained CPython-host checks use the submitted occupation convention, down first. The research verifier constructs its own operator and sums the complex amplitude ratios on the connected states. A run is kept only if every checked total local energy agrees within 1e−5 and log amplitudes agree within 1e−6. On #254 the proposal and target differ by construction, so we instead use the verifier for every target energy and the squared amplitude ratio. Its reported effective weight count ignores Markov-chain dependence.
 
 ## Experimental HEG implementation
 

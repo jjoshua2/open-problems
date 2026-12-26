@@ -1,52 +1,54 @@
 # Historical verifier audit
 
-**Before reusing a number, match the state and checkpoint.** A pull request can replace its weights. Use [the archived inputs](audit/checkpoints.csv) for a reproduction, and use [the current state](VERIFICATION.md) for a new result. Only QMBL can issue an official measurement.
+**Before reusing a number, match the state and checkpoint.** A pull request can replace its weights. See the [per-PR audit status](audit/status.csv) for the evidence and remaining work. Use [the archived inputs](audit/checkpoints.csv) for a reproduction, and use [the current state](VERIFICATION.md) for a new result. Only QMBL can issue an official measurement.
 
 | What the audit found | What to do |
 |---|---|
 | 18 sampled spin entries reported a shortened warm-up. Six Hubbard submissions used a potentially affected scorer. | Keep those energies provisional until the same checkpoint has a corrected standard pair. |
-| The old HEG evaluator disagreed with 21 open checkpoints on a fixed test. The corrected evaluator matched all 21 on log amplitude and phase. | Use the [corrected kernel](https://github.com/jjoshua2/open-problems/tree/ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9/research/fast-heg) for research. Validate the actual run against the packaged state, including total kinetic energy. |
+| The old HEG evaluator disagreed with 20 open and two closed PRs on the fixed configurations. The corrected evaluator matched all 22 on log amplitude and phase. | Use the [corrected kernel](https://github.com/jjoshua2/open-problems/tree/ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9/research/fast-heg) for research. Validate the actual run against the packaged state, including total kinetic energy. |
 | Two exact Ising controls were rerun with the full warm-up. | Use these to test a new environment. They cannot establish mixing on larger lattices. |
 
 ## Run one archived state
 
-Use the [research environment](VERIFICATION.md) with `INDEX` set to an absolute path. Work outside the index. Each output directory must be new. The runner fetches just the pinned inputs for a JAX or Flax state and verifies SHA-256 hashes. Use `--prepare` to cache them without scoring. Use `--cache` to choose a different cache. By default two fresh seeds are recorded before scoring.
+Use the [research environment](VERIFICATION.md) with `INDEX` set to an absolute path. Work outside the index. Each output directory must be new. The runner fetches just the pinned inputs for each supported state and verifies SHA-256 hashes. Use `--prepare` to cache them without scoring. Use `--cache` to choose a different cache. By default two fresh seeds are recorded before scoring.
 
 ```bash
 python "$INDEX/verify.py" --pins
 python "$INDEX/library/recheck.py" 183 --dir runs/183
 ```
 
-The six Hubbard states compile other files from their source tree. For example, for #253, use the exact source commit in a clean detached worktree. The helper checks the commit, source, weights and instance. The instance includes the rows used in this audit. Increase the time budget as needed.
+The six Hubbard states compile C++ with g++ and the OpenBLAS bundled with NumPy. This works from the same index checkout. The helper verifies the [additional source hashes](audit/host_sources.json) and requests a fresh build for each pair. A clean pinned worktree can supply the sources with `--checkout` if preferred. The instance includes the reference rows at the time of the audit. Increase the time budget as needed.
 
 ```bash
-git -C "$OPEN_PROBLEMS" worktree add --detach "$PWD/src253" 67378e5d941d1519530a408dcd24a41a7e711dd1
-python "$INDEX/library/recheck.py" 253 --checkout "$PWD/src253" --max-hours 24 --dir runs/253
+python "$INDEX/library/recheck.py" 318 --prepare
+python "$INDEX/library/recheck.py" 253 --max-hours 24 --dir runs/253
 ```
 
 Require both scorecards, exit zero and `passed: true` in the summary. Inspect all warnings. Report failed or capped attempts too. Compare the result with the latest reference and check that the live entry still has the same weights. Keep screens, independent sampling and full pairs separate. No result in this audit updates a submission.
 
 ## What was inspected
 
-[Scope](audit/scope.csv) covers 395 submission rows in 385 open PRs by jjoshua2 through #526 and 13 closed historical entries. #88 changes the schema and has no energy. This includes all 294 prior rows for our team in [the index snapshot](https://github.com/jjoshua2/open-problems/blob/39fe8d8122de26db52775231e424ed0393855133/data/entries.csv). The unit is a PR and instance, so multi-instance PRs count more than once. The input file pins use [this QMBL data revision](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data).
+[Scope](audit/scope.csv) covers all 429 PRs by jjoshua2 through #526. There are 393 submitted instances in 383 open PRs, plus 45 entries in closed PRs. #88 changes the schema and has no energy. This includes all 294 prior rows for our team in [the index snapshot](https://github.com/jjoshua2/open-problems/blob/39fe8d8122de26db52775231e424ed0393855133/data/entries.csv). The unit is a PR and instance, so multi-instance PRs count more than once. The input file pins use [this QMBL data revision](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data).
 
-The scan used submission metadata, linked states, README files, logs, verifier versions and the history of the [Q-04 table](log/2026-12-23-Q-04-full-checks-Claude.md). Scope labels describe evidence for these specific defects. Unattributed historical runs, private runs, and unrelated errors remain possible. The scan does not certify every other entry.
+The initial scan counted #159 and #181 as open after obtaining their files separately. A check of every PR status corrected both to closed and expanded the archive to all 45 closed PRs. The scan used submission metadata, linked states, README files, logs, verifier versions and the history of the [Q-04 table](log/2026-12-23-Q-04-full-checks-Claude.md). Scope labels describe evidence for these specific defects. Unattributed historical runs, private runs, and unrelated errors remain possible. The scan does not certify every other entry.
 
 ## Electron gas
 
-The [old kernel](https://github.com/jjoshua2/open-problems/tree/afc3ad7bd96d6f02bff0026a8fbc1871af5c15b8/research/fast-heg) missed state terms. The largest absolute log-amplitude error was about 99.68 on #181. Such an error can change both the sampling distribution and local energies. The error on a fixed position does not tell us the energy shift.
+The [old kernel](https://github.com/jjoshua2/open-problems/tree/afc3ad7bd96d6f02bff0026a8fbc1871af5c15b8/research/fast-heg) missed state terms. The largest absolute log-amplitude error was about 37.28 on #158 among open PRs and 99.68 on closed #181. Such an error can change both the sampling distribution and local energies. The error on a fixed position does not tell us the energy shift.
 
 | Affected implementation | Open PRs |
 |---|---|
-| Three-body cap or extended Slater–Jastrow form | #39, #48, #66, #74, #77, #133, #137, #181, #249, #252 |
+| Three-body cap or extended Slater–Jastrow form | #39, #48, #66, #74, #77, #133, #137, #249, #252 |
 | Capped flow | #63, #96, #98, #114, #115, #116, #151, #152, #158, #336 |
 | Extra backflow in a crowding state | #141 |
 
-[Kernel comparisons](audit/kernels.csv) use eight reproducible uniform positions per cell, generated in FP64 with NumPy seed 913. Both kernels saw identical positions. The reference used the submitted state loaded in isolation by research-stable. We compared absolute log amplitudes and wrapped phases with tolerance 1e−7. The maximum corrected log error across the 21 open entries was 7.08e−9 or less. All wrapped phase errors were zero. Nine controls also gave identical old and new values on these positions. Blank fields mean the comparison was not run.
+[Kernel comparisons](audit/kernels.csv) use eight reproducible uniform positions per cell, generated in FP64 with NumPy seed 913. Both kernels saw identical positions. The reference used the submitted state loaded in isolation by research-stable. We compared absolute log amplitudes and wrapped phases with tolerance 1e−7. The maximum corrected log error across the 22 open and closed entries was 7.08e−9 or less. All wrapped phase errors were zero. Nine controls also gave identical old and new values on these positions. Blank fields mean the comparison was not run.
 
-For #39, #66, #77, #133, #137, #181, #249 and #252 we also compared total kinetic energy against the verifier's FP64 Hessian trace. Every old implementation failed and the largest corrected error was below 3.7e−12 Ha. The matrix of second derivatives for #48 exceeded available memory during compilation. The separate [step-size checks](audit/finite-difference.json) agreed at two steps on #74. #48 and the #39 control were sensitive to step size. Keep those finite differences diagnostic only.
+For #39, #66, #77, #133, #137, #181, #249 and #252 we also compared total kinetic energy against the verifier's FP64 Hessian trace. Every old implementation failed and the largest corrected error was below 3.7e−12 Ha. Compiling the full matrix of second derivatives for #48 and the linearized gradient on #98 exceeded available memory. The separate [step-size checks](audit/finite-difference.json) agreed at two steps on #74. #48 and the #39 control were sensitive to step size. Keep those finite differences diagnostic only. A lower-memory cross-check used forward derivatives one coordinate at a time for #48, #74, #141. The largest absolute corrected error was 4.29e-13 Ha. Inverse flow checks used implicit derivatives for #98. The largest corrected total kinetic discrepancy on those states was 1.01e-10 Ha.
 
-**Which historical numbers used the bad kernel?** The test establishes susceptibility. It does not show that an entry was measured with that binary. The 21 live estimates describe their own samplers or other verifier builds. Of these, 17 had a Q-04 table result. The latest matching rows appeared after the relevant cap and backflow fixes were published. The table does not pin each binary. In particular #181's later loader change ignored unused duplicate parameters. Keep the original evidence labels and require a fresh pair before promoting a fast run.
+**Which historical numbers used the bad kernel?** The test establishes susceptibility. It does not show that an entry was measured with that binary. The 20 open PRs describe their own samplers or other verifier builds. Sixteen have matching Q-04 rows. Closed #181 also has a matching row. The latest matching rows appeared after the relevant cap and backflow fixes were published. The table does not pin each binary. In particular #181's later loader change ignored unused duplicate parameters. Keep the original evidence labels and require a fresh pair before promoting a fast run.
+
+For those 16 open entries, the two largest differences between the archived Q-04 table and the submitted energies were #137 (2.01 combined standard errors) and #115 (1.99). These differences use the printed Q-04 uncertainty and assume independence for scale only. A difference of this size across many comparisons cannot identify its cause. The 3.1 standard error disagreement between the two samplers on #98 remains a separate failure.
 
 The 97 revisions of the Q-04 log contain six replacements among the flagged entries. Comparing the last PR commit available at each posting time with the current checkpoint gives the following history. Posting time only approximates the time of the run.
 
@@ -68,7 +70,13 @@ python "$INDEX/library/replay_heg.py" 39 --dir checks/39-fixed
 python "$INDEX/library/replay_heg.py" 39 --old --dir checks/39-old
 ```
 
-Use `--amplitudes-only` for a smaller check, especially on flow states. This omits the kinetic test. For a new state, save actual fast outputs on representative samples and use [compare-evaluators](VERIFICATION.md). Include configurations near the cap, crowded configurations and independent starts. Never resume from a sampler cache made with a different state or kernel.
+For #48, #74, #141, #358 or any of the ten capped flows, `--low-memory` computes the kinetic energy one axis at a time. This runs the isolated amplitude and phase comparison first. It then imports only a reviewed Python function with a matching source hash for directional derivatives. Both `comparison.json` and `directional.json` must pass. The [method notes](audit/README.md) explain the inverse map check.
+
+```bash
+python "$INDEX/library/replay_heg.py" 98 --low-memory --dir checks/98
+```
+
+Use `--amplitudes-only` for a smaller check. This omits the kinetic test. For a new state, save actual fast outputs on representative samples and use [compare-evaluators](VERIFICATION.md). Include configurations near the cap, crowded configurations and independent starts. Never resume from a sampler cache made with a different state or kernel.
 
 ## Lattice burn-in
 
@@ -84,7 +92,7 @@ The 18 spin submissions explicitly describe the short warm-up. The six Hubbard e
 
 [Original block analysis](audit/warmup.csv) uses the first available sampler in each log. When an intermediate cumulative mean exists, the shift after dropping its first block is `first_count × (final_mean − first_mean) / (final_count − first_count)`. The CSV converts that shift from total energy to energy per site. Nine logs permit this comparison. The largest shift was −1.01 of the original standard errors on #429. Fifteen logs have only a final mean. These overlapping subsets cannot supply independent errors or stand in for the missing burn-in.
 
-Keep the old invalid #138 trial and closed #243 separate from current entries. #138 subsequently reported corrected measurements. #286 used a working 256-sweep warm-up, shorter than the current spin protocol. #89 and multiple Hubbard and Hchain runs describe an explicit fix. Standalone samplers and exact MPS contractions do not acquire this defect from the version of NetKet installed alongside them.
+Two further closed lattice entries, #64 and #85, mention legacy scoring but lack enough evidence to reconstruct the effective warm-up. Closed #353 explicitly switched it on. Keep the old invalid #138 trial and closed #243 separate from current entries. #138 subsequently reported corrected measurements. #286 used a working 256-sweep warm-up, shorter than the current spin protocol. #89 and multiple Hubbard and Hchain runs describe an explicit fix. Standalone samplers and exact MPS contractions do not acquire this defect from the version of NetKet installed alongside them.
 
 ## New measurements
 
@@ -100,6 +108,14 @@ Keep the old invalid #138 trial and closed #243 separate from current entries. #
 The two eight-site Ising controls have zero reported uncertainty. Independent diagonalization of all 256 basis states gave matching energies. #67 was five floating-point steps below the exact reference in total energy. The old pair rejected it. The first revision corrected the combination but still marked the single scores as records. [The current pin](https://github.com/jjoshua2/verifier/commit/a634f183511ade81d944d36e5c57b7dbe99a7556) applies one check throughout, never sets a record against an exact solution and writes JSON null for undefined significance. It allows 16 floating-point steps only when both uncertainties vanish. With any positive combined uncertainty, the original three-sigma rule applies.
 
 ### Accelerated HEG research runs
+
+The PRs below switched from their earlier estimates to 16,384-sample runs. The [#39](https://github.com/jjoshua2/open-problems/commit/906e0bed3f5551a6fa43d8e12e4ca9197f0fce3b), [#249](https://github.com/jjoshua2/open-problems/commit/f1a3fa7d307f07962bd2db6ac73d1ccbb1aa3e27) and [#252](https://github.com/jjoshua2/open-problems/commit/a1367226604962c8b8199bc53c51e361e42e7bdb) earlier metadata each match the energy in the index snapshot. Each state commit and weight hash stayed the same across this switch. The difference between these numbers alone cannot be attributed to the fast evaluator.
+
+| PR | Indexed Ha/e | Updated PR Ha/e |
+|---|---:|---:|
+| #39 | −0.024499258 ± 0.000000608 | −0.024498822 ± 0.000001084 |
+| #249 | −0.085413582 ± 0.000004415 | −0.085413062 ± 0.000004951 |
+| #252 | −0.146377057 ± 0.000003052 | −0.146392452 ± 0.000008965 |
 
 | PR | Submitted Ha/e | Accelerated pair Ha/e | Seed difference in SE | Warnings |
 |---|---:|---:|---:|---|
@@ -119,27 +135,41 @@ These used the [first research release](https://github.com/jjoshua2/verifier/tre
 | [#245](audit/runs/245-long.json) | -0.49718378 | -0.4973653 ± 0.0001563 | 8 × 512 | -1.14 |
 | [#246](audit/runs/246-long.json) | -0.43998185 | -0.4399284 ± 0.0001398 | 8 × 512 | +0.38 |
 | [#325](audit/runs/325-long.json) | -0.49098467 | -0.4910602 ± 0.0002174 | 8 × 512 | -0.34 |
+| [#343](audit/runs/343-long.json) | -0.43949113 | -0.4396870 ± 0.0001864 | 4 × 256 | -1.05 |
+| [#344](audit/runs/344-long.json) | -0.4926432 | -0.4930331 ± 0.0003068 | 4 × 256 | -1.27 |
 | [#412](audit/runs/412-long.json) | -0.49239760 | -0.4924274 ± 0.0000891 | 4 × 256 | -0.33 |
 | [#414](audit/runs/414-long.json) | -0.48629389 | -0.4863564 ± 0.0000745 | 4 × 256 | -0.76 |
 | [#415](audit/runs/415-long.json) | -0.50948603 | -0.5095411 ± 0.0000733 | 4 × 256 | -0.74 |
+| [#416](audit/runs/416-long.json) | -0.50926781 | -0.5092863 ± 0.0000352 | 4 × 256 | -0.48 |
 | [#417](audit/runs/417-long.json) | -0.52316803 | -0.5230865 ± 0.0001638 | 4 × 256 | +0.50 |
+| [#418](audit/runs/418-long.json) | -0.48593833 | -0.4861139 ± 0.0001268 | 4 × 256 | -1.36 |
 | [#429](audit/runs/429-long.json) | -0.49665709 | -0.4962037 ± 0.0003896 | 4 × 256 | +1.16 |
 
 The sampler used 4,096 actual sweeps per chain, 80% bond proposals and 20% unrestricted exchanges. It used [the independent C++ sampler](https://github.com/jjoshua2/open-problems/tree/60ea2a5484b5bca83538671f8f8b84acee0207a2/research/lattice-energy-factor/second). The error shown is the sample standard deviation of the chain means divided by the square root of their count. The research verifier evaluated the packaged JAX state and its own local-energy operator on the first and last retained configuration of every chain. Only results with that comparison complete are in the table. The maximum absolute discrepancy was 5.73e-09 in Pauli total energy.
 
-These few-chain estimates can miss sectors. Compare the individual chain means as well as the pooled mean. The independent errors are often much larger than the original errors. A small difference cannot certify the published precision. For the supported pair states, reproduce the diagnostic with the command below. It checks the state hash and builds the pinned C++ sources in a fresh directory.
+These few-chain estimates can miss sectors. Compare the individual chain means as well as the pooled mean. The independent errors are often much larger than the original errors. A small difference cannot certify the published precision. For #344 the sampler also uses [the projected sum](https://github.com/jjoshua2/open-problems/tree/e46d1547afedae61b74869bd8df9ef3cedc75210/research/spin-phase-map/sum2). For any of the 18 pair states, reproduce the diagnostic with the command below. It checks the state hash and builds the pinned C++ sources in a fresh directory.
 
 ```bash
 python "$INDEX/library/spin_sensitivity.py" 245 --dir checks/spin245
 ```
 
+### Independent Hubbard sensitivity checks
+
+| PR | Submitted per site | Diagnostic per site | Chains × kept | Shift in SE |
+|---|---:|---:|---:|---:|
+| [#254](audit/runs/254-hubbard.json) | -0.668632 | -0.6672116 ± 0.0008061 | 4 × 16 | +1.74 |
+
+These [small diagnostics](audit/hubbard.csv) used four independent chains with 256 actual sweeps each. Each sweep attempted one move per site on average. The original C++ sampler used nearest-neighbor hops and unrestricted site exchanges with probabilities 0.75 and 0.25. Errors use a delete-one-chain jackknife. With only four chains they are especially uncertain. Shifts combine that estimated error with the submitted error in quadrature.
+
+For #254 the checkpoint multiplies a base state by a factor depending on its local energy. We sampled the base state at four-sweep intervals and used the target-to-base squared amplitude ratio as a weight. The new verifier evaluated the target log amplitudes and local energies on all 64 draws. The weight-only effective sample size was 58.8 before accounting for autocorrelation. The ratio estimator can have finite-sample bias. Treat this result as an indication of scale only.
+
 ## Remaining work
 
-Use [the queue](audit/checkpoints.csv) for **standard, same-checkpoint research pairs** on all 21 HEG and 24 lattice entries. The two exact controls are separate. Prioritize #98 for the earlier seed disagreement, #158 for mixing, #429 for chain spread and #318 and #449–451 for short Hubbard runs. Check live weights before making a statement about a current PR. Look for the latest dated log alongside this snapshot. The CPU checks here establish neither an official energy nor a leaderboard improvement.
+Use [the queue](audit/checkpoints.csv) for **standard, same-checkpoint research pairs** on the 20 flagged open HEG and 24 flagged open lattice entries. The two exact controls and the closed #181 and #358 are separate. Prioritize #98 for the earlier seed disagreement, #158 for mixing, #429 for chain spread and #318 and #449–451 for short Hubbard runs. Check live weights before making a statement about a current PR. Look for the latest dated log alongside this snapshot. The CPU checks here establish neither an official energy nor a leaderboard improvement.
 
-The standard #39 CPU run completed only part of the first sampler in the time available. The first 8,192 draws took about 48 minutes. That pace would exceed the four-hour sampler budget. No partial standard result was used. The separate 16-chain sampler screen on #183 also has no completed pair. The six Hubbard entries still need corrected measurements. The 10 MB #318 checkpoint could not be transferred by the file connector. Its manifest uses the SHA-256 from submission metadata and checks it against a local checkout before scoring.
+The standard #39 CPU run completed only part of the first sampler in the time available. The first 8,192 draws took about 48 minutes. That pace would exceed the four-hour sampler budget. No partial standard result was used. The separate 16-chain sampler screen on #183 also has no completed pair. All six Hubbard entries still need standard pairs. The recovered #318 weights matched both the Git object ID and the submission SHA-256.
 
-The spin diagnostics above cover 10 of the 18 flagged states. No completed, cross-checked spin diagnostic is claimed for #326, #343, #344, #413, #416, #418, #460, #461.
+The spin diagnostics above cover 14 of the 18 flagged states. No completed, cross-checked spin diagnostic is claimed for #326, #413, #460, #461.
 
 ## Reproducibility
 

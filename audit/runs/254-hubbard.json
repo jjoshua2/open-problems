@@ -1,0 +1,57 @@
+{
+  "evidence": "independent short diagnostic only",
+  "claim_ready": false,
+  "plan": {
+    "pr": 254,
+    "seed": 5538654,
+    "chains": 4,
+    "burn": 256,
+    "thin": 4,
+    "draws": 16,
+    "sites": 144,
+    "same_spin_particles": 60,
+    "sources": {
+      "commit": "8851b1ec8848050e81b6aa52e1d620c05d233979",
+      "sources": {
+        "research/hubbard-backflow/cbf.cpp": "6f66f0848f817c09ec39ff69c2a0f294d6637df61d9f4481ff191b9179979eea"
+      }
+    },
+    "instance": "08b577edaa7ee90eb296a034b546e715107e8b0d2b219c92a570bd2a966ad129",
+    "checkpoint": "378d9ec0ea0cff3a22b834d063b30b3596eb067e4cc9d54045d6dfa5a4050b82",
+    "state": "0378636acf283f2c3e0648a9dadc41f53284c8aaa0192f6a260d21c74457907f",
+    "pswap": 0.0,
+    "pany": 0.25,
+    "refresh_interval": 4,
+    "sampler": "cbf.cpp crun",
+    "diagnostic_only": true,
+    "reweight_target": true
+  },
+  "verifier": "a634f183511ade81d944d36e5c57b7dbe99a7556",
+  "sampling": {
+    "library_sha256": "0ebf56e4916df213435755b76a75e69f341240ab2476c394932ace759854a903",
+    "acceptance": 0.19755985689386296,
+    "refresh_max_error": 7.545963853772264e-12
+  },
+  "estimator": {
+    "per_chain": [
+      -0.6689770344883622,
+      -0.6680766800164055,
+      -0.6660261580707446,
+      -0.6656859969014107
+    ],
+    "mean": -0.6672116450359649,
+    "se_jackknife": 0.0008060532448816753
+  },
+  "check": {
+    "n": 64,
+    "method": "ratio estimate. All target local energies and log amplitudes from research-stable. Proposal sampled the bare state.",
+    "weight_ess": 58.75849491735359,
+    "max_weight_fraction": 0.03768286965087214,
+    "weight_sum_by_chain": [
+      6.970056890234824,
+      6.312528667682494,
+      7.221699878841829,
+      6.032971658172739
+    ]
+  }
+}

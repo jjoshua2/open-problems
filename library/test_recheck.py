@@ -24,9 +24,45 @@ class Archive(unittest.TestCase):
                 self.assertRegex(row[k], r"^https://raw\.githubusercontent\.com/[^/]+/[^/]+/[a-f0-9]{40}/")
         with (recheck.TABLE.parent / "kernels.csv").open(newline="") as f:
             replay = {(r["pr"], r["weights_sha256"]) for r in csv.DictReader(f)
-                      if r["snapshot"] == "open" and r["old_pass"] == "False" and r["new_pass"] == "True"}
+                      if r["snapshot"] in ("open", "closed") and r["old_pass"] == "False" and r["new_pass"] == "True"}
         expected = {(r["pr"], r["weights_sha256"]) for r in rows if r["instance"].startswith("HEG2D/")}
         self.assertEqual(replay, expected)
+        hosts = {r["pr"]: r for r in rows if r["framework"] == "python"}
+        pins = json.loads((recheck.TABLE.parent / "host_sources.json").read_text())
+        self.assertEqual(set(hosts), set(pins))
+        for pr, pin in pins.items():
+            self.assertEqual(pin["commit"], hosts[pr]["code_commit"])
+            names = [Path(p).name for p in pin["sources"]]
+            self.assertIn("cbf.cpp", names)
+            self.assertEqual(len(names), len(set(names)))
+            for sha in pin["sources"].values():
+                self.assertRegex(sha, r"^[a-f0-9]{64}$")
+
+    def test_host_inputs_are_checked_on_reuse(self):
+        with tempfile.TemporaryDirectory() as td, patch("urllib.request.urlopen") as fetch:
+            d = Path(td)
+            src = b"// Example C++ source"
+            fetch.return_value.__enter__.return_value.read.return_value = src
+            f = d / "fixture.cpp"
+            f.write_bytes(src)
+            pins = {"123": {"commit": "a"*40, "sources": {"research/cbf.cpp": recheck.digest(f)}}}
+            (d / "host_sources.json").write_text(json.dumps(pins))
+            url = "https://raw.githubusercontent.com/jjoshua2/open-problems/" + "a"*40 + "/"
+            r = dict(pr="123", code_commit="a"*40)
+            with patch.object(recheck, "TABLE", d / "checkpoints.csv"):
+                recheck.host_sources(r, d, url, None)
+                self.assertEqual((d / "cbf.cpp").read_bytes(), src)
+                fetch.assert_called_once_with(url + "research/cbf.cpp", timeout=180)
+                (d / "cbf.cpp").write_bytes(src + b"x")
+                with self.assertRaises(ValueError):
+                    recheck.host_sources(r, d, url, None)
+                with self.assertRaises(ValueError):
+                    recheck.host_sources(dict(r, code_commit="b"*40), d, url, None)
+
+    def test_reject_nested_cache_names(self):
+        for name in ["../p", "/absolute", "..", "bad/x", ""]:
+            with self.assertRaises(ValueError):
+                recheck.materialize(Path("."), name, "", "0"*64)
 
     def test_dirty_cached_files_never_start_a_pair(self):
         with tempfile.TemporaryDirectory() as td, patch("urllib.request.urlopen") as fetch:

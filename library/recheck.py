@@ -3,6 +3,7 @@ import argparse
 import csv
 import hashlib
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -26,6 +27,8 @@ def check(p, sha):
 
 
 def materialize(cache, name, source, sha):
+    if Path(name).name != name or name in ("", ".", ".."):
+        raise ValueError("Cache inputs must have plain file names")
     p = cache / name
     if not p.exists():
         prefix = "https://raw.githubusercontent.com/"
@@ -43,11 +46,30 @@ def materialize(cache, name, source, sha):
     return check(p, sha)
 
 
-def inputs(row, cache, checkout=None):
-    if row["framework"] == "python":
+def host_sources(row, cache, prefix, checkout):
+    """Archive the exact C++ files beside state.py, as supported by all six loaders."""
+    pins = json.loads((TABLE.parent / "host_sources.json").read_text()).get(row["pr"])
+    if not pins or pins["commit"] != row["code_commit"] or not pins["sources"]:
+        raise ValueError("Missing or stale host source pins")
+    seen = set()
+    for path, sha in pins["sources"].items():
+        name = Path(path).name
+        if (not path.startswith("research/") or ".." in Path(path).parts or
+                not name.endswith(".cpp") or name in seen):
+            raise ValueError(f"Unexpected host source {path}")
+        seen.add(name)
         if checkout is None:
-            raise ValueError("This host state compiles helper files. Supply --checkout pointing to a clean "
-                             "open-problems worktree at " + row["code_commit"])
+            materialize(cache, name, prefix + path, sha)
+        else:
+            check(checkout / path, sha)
+
+
+def inputs(row, cache, checkout=None):
+    prefix = "https://raw.githubusercontent.com/jjoshua2/open-problems/" + row["code_commit"] + "/"
+    host = row["framework"] == "python"
+    if checkout is not None:
+        if not host:
+            raise ValueError("--checkout is only supported for a compiled host state")
         def git(*args):
             return subprocess.check_output(["git", "-C", str(checkout), *args], text=True).strip()
         if git("rev-parse", "HEAD") != row["code_commit"] or git("status", "--porcelain"):
@@ -55,9 +77,10 @@ def inputs(row, cache, checkout=None):
         state = check(checkout / row["code_path"], row["state_sha256"])
     else:
         state = materialize(cache, "state.py", row["code_url"], row["state_sha256"])
+    if host:
+        host_sources(row, cache, prefix, checkout)
     url = row["weights_url"]
-    prefix = "https://raw.githubusercontent.com/jjoshua2/open-problems/" + row["code_commit"] + "/"
-    if row["framework"] == "python" and url.startswith(prefix):
+    if checkout is not None and url.startswith(prefix):
         params = check(checkout / url[len(prefix):], row["weights_sha256"])
     else:
         suffix = Path(urllib.parse.urlparse(url).path).suffix
@@ -73,7 +96,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("pr", type=int)
     ap.add_argument("--cache", type=Path, default=Path.home() / ".cache" / "qmbl-rechecks")
-    ap.add_argument("--checkout", type=Path, help="pinned worktree for compiled Python host states only")
+    ap.add_argument("--checkout", type=Path, help="optional pinned worktree for compiled Python host states")
     ap.add_argument("--dir", type=Path, help="new pair directory")
     ap.add_argument("--prepare", action="store_true", help="check inputs and print the cache directory, then stop")
     ap.add_argument("--seeds", type=int, nargs=2)
@@ -101,6 +124,11 @@ def main(argv=None):
         cmd.extend(["--chunk-size", "8192", "--host-chunk", "65536"])
     if a.seeds is not None:
         cmd.extend(["--seeds", *map(str, a.seeds)])
+    if row["framework"] == "python":
+        # A clean build for every pair also prevents reusing a stale object
+        # when compiler flags or the Python environment have changed.
+        with tempfile.TemporaryDirectory(prefix="qmbl-host-") as build:
+            return subprocess.call(cmd, env=dict(os.environ, QMBL_BUILD_DIR=build))
     return subprocess.call(cmd)
 
 
