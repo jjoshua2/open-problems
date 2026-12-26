@@ -1,0 +1,42 @@
+[
+  {
+    "id": "Impurity/SB-IMP_9",
+    "sha": "dcc75664a28b5f3d1ff70a1b9cc855bd51936f9b",
+    "sector": {
+      "conserved": "N_up = 5, N_dn = 5 (10 sites per spin)",
+      "dimension": 63504,
+      "nonzeros": 698544,
+      "lattice_symmetries": "none"
+    }
+  },
+  {
+    "id": "Impurity/SB-DMFT-MT-HF_9",
+    "sha": "a4f2f6af2ee3578f299d039d82f1dd3875ee4e33",
+    "sector": {
+      "conserved": "N_up = 5, N_dn = 5 (10 sites per spin)",
+      "dimension": 63504,
+      "nonzeros": 698282,
+      "lattice_symmetries": "none"
+    }
+  },
+  {
+    "id": "Impurity/SB-DMFT-MT-AHF_9",
+    "sha": "13e898f5f2271eac830b5fb100b2805034462882",
+    "sector": {
+      "conserved": "N_up = 4, N_dn = 4 (10 sites per spin)",
+      "dimension": 44100,
+      "nonzeros": 467460,
+      "lattice_symmetries": "none"
+    }
+  },
+  {
+    "id": "Impurity/SB-DMFT-MI-HF_10",
+    "sha": "4606311d4a84c978d6b4f357f44afc3da46e48e2",
+    "sector": {
+      "conserved": "N_up = 6, N_dn = 5 (11 sites per spin)",
+      "dimension": 213444,
+      "nonzeros": 2541924,
+      "lattice_symmetries": "none"
+    }
+  }
+]

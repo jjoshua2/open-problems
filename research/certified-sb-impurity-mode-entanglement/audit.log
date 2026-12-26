@@ -1,0 +1,5 @@
+SB-IMP_9 exact HDF+chain 10 vertices 8 gap 0.9451595226666618 entropy 0.809440965
+SB-DMFT-MT-HF_9 exact HDF+chain 10 vertices 6 gap 0.5835977244444392 entropy 0.832718226
+SB-DMFT-MT-AHF_9 exact HDF+chain 10 vertices 6 gap 0.7411373897864557 entropy 0.951846111
+SB-DMFT-MI_9 exact HDF+chain 11 vertices 6 gap 0.12797855195037514 entropy 0.014296371
+all4 exact HDF, Lanczos, diagonal minimum, alternative polygon/log and epsilon controls PASS
