@@ -1,0 +1,30 @@
+{
+  "result": [
+    [
+      "data/Molecule/HHe-R1.4632_q1_s0_none.json",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "d2593f7b84f0c871428bff46ee9bc7200e605201",
+      true
+    ],
+    [
+      "data/Molecule/HHe-R1.4632_q1_s0_none.json",
+      "main",
+      "d2593f7b84f0c871428bff46ee9bc7200e605201",
+      true
+    ],
+    [
+      "data/Hchain/chain_2_O_R1.4_none.json",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "e9c58cb7f331dda7cbec8119559f5a449a1b4a91",
+      true
+    ],
+    [
+      "data/Hchain/chain_2_O_R1.4_none.json",
+      "main",
+      "e9c58cb7f331dda7cbec8119559f5a449a1b4a91",
+      true
+    ]
+  ],
+  "upper": "374c91c5c348d10cee08cd46cffdf61c8d2536f0",
+  "lines": []
+}

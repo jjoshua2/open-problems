@@ -1,0 +1,22 @@
+{
+  "status": "author exact hosted pending independent audit",
+  "files": {
+    "README.md": "3674b44293c5cd0fbdbe13f6e4322557873295bc",
+    "verify.js": "ab859f5ec5f16c0b0cb9916d3ebd869c714c0820",
+    "rows.json": "d48d1983215dcdd4fb73464265865219a4d5699c",
+    "source-readbacks.json": "26b5e28cf7da4805cd9ce9a7c640a9ee7bfa2f01",
+    "archive-checks.json": "b7d7cd20a0649349e38a70fe724a4015cf6e1a48",
+    "trial_cert.json": "51e202c431e84bdad29c2b27c2160c7ba66266b7",
+    "projector_cert.json": "3a7f7f2e1ae19ff6656d9e1b3128c3083788d375",
+    "SHA256SUMS-prior.txt": "fdc40342454d32d7e5448ed1b05fea86003b80d9",
+    "pair-upper-rows.json": "66b5ea0ef55d63c9f3b30d025d97b889868ec949",
+    "archive-unpack.js": "8a78610e7856c6045c892e8d55ae4b373e9ab56f"
+  },
+  "dependencies": {
+    "originalProjectorArchive": "3275bafeb48f376f93153630224e946ea82d510b",
+    "originalAudit": "746adb563493308bb06dd5837a29d4287ffac7b1",
+    "pairUpperAuthor": "fadfe3889b7781ba70d2c5cf043ce93bc4e3ee82",
+    "pairUpperAudit": "c8e04522a4113b01a1e7be8a5dabd979242385c6"
+  },
+  "scope": "actual HHe+ named molecular orbital and literal nearer-He region, actual H2 nonwin, no phase/energy"
+}

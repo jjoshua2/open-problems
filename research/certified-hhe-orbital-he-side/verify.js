@@ -1,0 +1,28 @@
+function moleculeMoment(trials){
+const gcd=(a,b)=>b?gcd(b,a%b):a<0n?-a:a;function Q(a,b=1n){a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let g=gcd(a,b);return[a/g,b/g]}const P=s=>Q(...String(s).split('/')),A=(a,b)=>Q(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),S=(a,b)=>A(a,[-b[0],b[1]]),M=(a,b)=>Q(a[0]*b[0],a[1]*b[1]),D=(a,b)=>Q(a[0]*b[1],a[1]*b[0]),pow=(a,n)=>Q(a[0]**BigInt(n),a[1]**BigInt(n)),C=(a,b)=>a[0]*b[1]-b[0]*a[1],sum=x=>x.reduce(A,Q(0)),fact=n=>{let s=1n;for(let i=2n;i<=BigInt(n);i++)s*=i;return s},comb=(n,k)=>fact(n)/(fact(k)*fact(n-k)),fmt=a=>a.join('/');
+function conv(a,b){let c=Array(a.length+b.length-1).fill(Q(0));for(let i=0;i<a.length;i++)for(let j=0;j<b.length;j++)c[i+j]=A(c[i+j],M(a[i],b[j]));return c}
+let rows=[];for(let t of trials){let p=M(Q(2),P(t.p)),R=P(t.R),rad=conv(t.radial.map(P),t.radial.map(P)),ang=conv(t.angular.map(P),t.angular.map(P));
+const xc=new Map,yc=new Map;function X(k){if(xc.has(k))return xc.get(k);let v=[];for(let i=0;i<rad.length;i++)for(let j=0;j<=k;j++)v.push(M(M(rad[i],Q(comb(k,j))),D(Q(fact(i+j)),pow(p,i+j+1))));let out=sum(v);xc.set(k,out);return out}
+function Y(k,lo=Q(-1),hi=Q(1)){let key=[k,fmt(lo),fmt(hi)].join();if(yc.has(key))return yc.get(key);let out=sum(ang.map((v,i)=>M(v,D(S(pow(hi,i+k+1),pow(lo,i+k+1)),Q(i+k+1)))));yc.set(key,out);return out}
+let norm=S(M(X(2),Y(0)),M(X(0),Y(2)));if(C(norm,P(t.norm))!==0n)throw Error("norm mismatch");
+let moment=(i,j,lo=Q(-1),hi=Q(1))=>D(S(M(X(i+2),Y(j,lo,hi)),M(X(i),Y(j+2,lo,hi))),norm);
+let ra=M(D(R,Q(2)),A(moment(1,0),moment(0,1))),rb=M(D(R,Q(2)),S(moment(1,0),moment(0,1))),side=moment(0,0,Q(-1),Q(0)),r12bound=M(Q(2),C(ra,rb)<0n?ra:rb);let r2=M(D(pow(R,2),Q(4)),A(A(moment(2,0),M(Q(2),moment(1,1))),moment(0,2)));
+let zA=M(D(R,Q(2)),A(Q(1),moment(1,1))),rms2=M(Q(2),S(r2,pow(zA,2)));const memo=new Map;function cart(a,b,c){let k=[a,b,c].join();if(memo.has(k))return memo.get(k);if(a%2||b%2)return Q(0);let m=(a+b)/2,aa=a/2,bb=b/2,phi=Q(fact(a)*fact(b),4n**BigInt(m)*fact(aa)*fact(bb)*fact(m)),terms=[];for(let i=0;i<=m;i++)for(let j=0;j<=m;j++)for(let l=0;l<=c;l++){let sign=(m-i+j)%2?-1:1;terms.push(M(Q(BigInt(sign)*comb(m,i)*comb(m,j)*comb(c,l)),moment(2*i+l,2*j+l)))}let val=M(M(phi,pow(D(R,Q(2)),a+b+c)),sum(terms));memo.set(k,val);return val}
+function diff(a,b,c){let terms=[];for(let i=0;i<=a;i++)for(let j=0;j<=b;j++)for(let k=0;k<=c;k++){let sg=(i+j+k)%2?-1:1,coef=Q(BigInt(sg)*comb(a,i)*comb(b,j)*comb(c,k));terms.push(M(coef,M(cart(i,j,k),cart(a-i,b-j,c-k))))}return sum(terms)}
+function Dmom(n){let terms=[];for(let i=0;i<=n;i++)for(let j=0;j<=n-i;j++){let k=n-i-j;terms.push(M(Q(fact(n)/(fact(i)*fact(j)*fact(k))),diff(2*i,2*j,2*k)))}return sum(terms)}
+let d2=Dmom(1),d4=Dmom(2),d6=Dmom(3);if(C(d2,rms2)!==0n)throw Error('Cartesian control');
+rows.push({d4:fmt(d4),d6:fmt(d6),R:t.R,ra:fmt(ra),rb:fmt(rb),side:fmt(side),r12bound:fmt(r12bound),r2:fmt(r2),zA:fmt(zA),relativeRMS2:fmt(rms2),norm:fmt(norm)})}return rows}
+
+function support(trials,certs,moments,pairRows){
+const gcd=(a,b)=>{while(b){let t=a%b;a=b;b=t}return a<0n?-a:a};function Q(a,b=1n){a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let g=gcd(a,b);return[a/g,b/g]}const P=s=>Q(...String(s).split('/')),A=(a,b)=>Q(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),S=(a,b)=>A(a,[-b[0],b[1]]),M=(a,b)=>Q(a[0]*b[0],a[1]*b[1]),D=(a,b)=>Q(a[0]*b[1],a[1]*b[0]),sq=a=>M(a,a),C=(a,b)=>a[0]*b[1]-b[0]*a[1],max=(a,b)=>C(a,b)>0n?a:b,min=(a,b)=>C(a,b)<0n?a:b,z=Q(0),one=Q(1),fmt=a=>a.join('/'),scale=10n**40n;
+function isqrt(n){if(n===0n)return 0n;let x=1n<<BigInt(Math.ceil(n.toString(2).length/2));for(;;){let y=(x+n/x)>>1n;if(y>=x)return x;x=y}}
+function lo(a){if(C(a,z)<0n)throw Error('root');return Q(isqrt(a[0]*scale*scale/a[1]),scale)}function hi(a){return A(lo(a),Q(1,scale))}
+function angle(d,b){if(C(A(d,b),one)<=0n)return z;let v=S(lo(M(d,b)),hi(M(S(one,d),S(one,b))));return sq(max(z,v))}
+let rows=[];for(let i=0;i<2;i++){let t=trials[i],c=certs.find(x=>x.R===t.R),m=moments[i],R=P(t.R),h0=P(c.h0),h1=P(c.h1),G=S(h1,h0),eps=D(S(P(t.rayleigh),h0),G),dp=P(c.projector_distance_upper),ds=hi(eps);if(C(eps,z)<0n||C(eps,one)>=0n||C(sq(dp),S(M(Q(2),eps),sq(eps)))<0n)throw Error('prior fidelity');
+let id=t.Za===2?'Molecule/HHe-R1.4632_q1_s0_none':'Hchain/chain_2_O_R1.4_none',U=P(pairRows.find(x=>x.id===id).U),Vnn=D(Q(t.Za*t.Zb),R),C0=A(M(Q(2),h0),Vnn),denom=G,
+wmean=D(one,P(m.r12bound)),mean2=P(m.relativeRMS2),var2=S(P(m.d4),sq(mean2)),den3=S(P(m.d6),M(mean2,P(m.d4))),rmsU=hi(mean2),correction=D(sq(var2),M(M(Q(4),rmsU),den3)),distU=S(rmsU,correction),wrms=D(one,rmsU),whigher=D(one,distU),w=max(wmean,max(wrms,whigher)),bare=max(z,D(S(S(A(C0,G),M(G,dp)),U),G)),shellMean=C(G,wmean)>0n?max(z,D(S(S(A(C0,G),M(G,dp)),U),S(G,wmean))):z,
+joint=C(G,w)>0n?max(z,D(S(S(A(C0,G),M(G,dp)),U),S(G,w))):z;
+if(C(joint,one)>0n)throw Error('infeasible');
+let rmsDouble=C(G,wrms)>0n?max(z,D(S(S(A(C0,G),M(G,dp)),U),S(G,wrms))):z;let trueDouble=max(z,S(joint,dp)),Cfloor=max(z,A(S(Q(2),D(S(S(U,C0),M(w,joint)),G)),M(Q(-2),ds))),oneDensity=D(Cfloor,Q(2)),side=P(m.side),both=sq(side),any=S(one,sq(S(one,side))),bareCfloor=max(z,S(S(Q(2),D(S(U,C0),G)),M(Q(2),ds)));
+rows.push(Object.fromEntries(Object.entries({id,U,C0,G,eps,dp,ds,wmean,wrms,whigher,distU,correction,bare,shellMean,rmsDouble,joint,trueDouble,Cfloor,bareCfloor,side,bothHeSide_lower:angle(joint,both),bothSide_bare:angle(bare,both),atLeastOneSide_lower:angle(joint,any),atLeastOneSide_bare:angle(bare,any),randomElectronSide_lower:angle(oneDensity,side),randomElectronSide_bare:angle(D(bareCfloor,Q(2)),side),atLeastOneBest:max(angle(joint,any),angle(oneDensity,side)),atLeastOneBestBare:max(angle(bare,any),angle(D(bareCfloor,Q(2)),side))}).map(([k,v])=>[k,k==='id'?v:fmt(v)])))}
+return rows}

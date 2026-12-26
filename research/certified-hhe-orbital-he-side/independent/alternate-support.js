@@ -1,0 +1,15 @@
+function altSupport(T,C,M,P,R){
+const abs=x=>x<0n?-x:x,gcd=(a,b)=>{while(b){let u=a%b;a=b;b=u}return abs(a)},q=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let g=gcd(a,b);return[a/g,b/g]},p=s=>q(...s.split('/')),a=(x,y)=>q(x[0]*y[1]+y[0]*x[1],x[1]*y[1]),n=x=>[-x[0],x[1]],d=(x,y)=>a(x,n(y)),m=(x,y)=>q(x[0]*y[0],x[1]*y[1]),v=(x,y)=>q(x[0]*y[1],x[1]*y[0]),sq=x=>m(x,x),cmp=(x,y)=>d(x,y)[0],fmt=x=>x.join('/'),z=q(0),o=q(1),ma=(x,y)=>cmp(x,y)>=0n?x:y,mi=(x,y)=>cmp(x,y)<=0n?x:y,must=(x,s)=>{if(!x)throw Error(s)},D=10n**40n;
+function root(x){must(x[0]>=0n,'root');let L=0n,H=1n,X=x[0]*D*D;while(H*H*x[1]<=X)H*=2n;while(H-L>1n){let b=(L+H)/2n;if(b*b*x[1]<=X)L=b;else H=b}return[q(L,D),q(H,D)]}
+function angle(t,b){if(cmp(a(t,b),o)<=0n)return z;let u=d(root(m(t,b))[0],root(m(d(o,t),d(o,b)))[1]);return sq(ma(z,u))}
+let rows=[];for(let i=0;i<2;i++){let t=T[i],c=C.find(x=>x.R===t.R),row=M[i],ref=R.support[i],h0=p(c.h0),h1=p(c.h1),G=d(h1,h0),eps=v(d(p(t.rayleigh),h0),G),dp=p(c.projector_distance_upper),ds=root(eps)[1],U=p(P.find(x=>x.id===ref.id).U),C0=a(m(q(2),h0),v(q(t.Za*t.Zb),p(t.R)));
+must(cmp(eps,z)>=0n&&cmp(eps,o)<0n&&cmp(sq(dp),d(m(q(2),eps),sq(eps)))>=0n,'fidelity');
+let mu=p(row.relativeRMS2),v2=d(p(row.d4),sq(mu)),k=d(p(row.d6),m(mu,p(row.d4))),sr=root(mu)[1],corr=v(sq(v2),m(q(4),m(sr,k))),dist=d(sr,corr);must(cmp(v2,z)>0n&&cmp(k,z)>0n&&cmp(dist,z)>0n,'moments');
+let wmean=v(o,p(row.r12bound)),wrms=v(o,sr),whigher=v(o,dist),w=ma(wmean,ma(wrms,whigher)),N=d(a(C0,m(G,d(o,dp))),U);must(cmp(G,w)>0n,'positive slope');
+let dd=weight=>ma(z,v(N,d(G,weight))),bare=dd(z),shellMean=dd(wmean),rmsDouble=dd(wrms),joint=dd(w),trueDouble=ma(z,d(joint,dp));must(cmp(joint,o)<=0n,'prob');
+let Cfn=(weight,D0)=>ma(z,d(d(q(2),m(q(2),ds)),v(d(d(U,C0),m(weight,D0)),G))),Cfloor=Cfn(w,joint),bareCfloor=Cfn(z,z),side=p(row.side),both=sq(side),any=d(o,sq(d(o,side)));let bothHeSide_lower=angle(joint,both),bothSide_bare=angle(bare,both),atLeastOneSide_lower=angle(joint,any),atLeastOneSide_bare=angle(bare,any),randomElectronSide_lower=angle(v(Cfloor,q(2)),side),randomElectronSide_bare=angle(v(bareCfloor,q(2)),side);
+let vals={U,C0,G,eps,dp,ds,wmean,wrms,whigher,distU:dist,correction:corr,bare,shellMean,rmsDouble,joint,trueDouble,Cfloor,bareCfloor,side,bothHeSide_lower,bothSide_bare,atLeastOneSide_lower,atLeastOneSide_bare,randomElectronSide_lower,randomElectronSide_bare,atLeastOneBest:ma(atLeastOneSide_lower,randomElectronSide_lower),atLeastOneBestBare:ma(atLeastOneSide_bare,randomElectronSide_bare)};
+for(let [k,x] of Object.entries(vals))must(cmp(x,p(ref[k]))===0n,'equal '+k);
+let S=10n**12n,ceil=(dist[0]*S+dist[1]-1n)/dist[1],down=x=>String(x[0]*S/x[1]);rows.push({id:ref.id,...Object.fromEntries(Object.entries(vals).map(([k,x])=>[k,fmt(x)])),outward12:{distanceUpper:String(ceil),jointLower:down(joint),trueDoubleLower:down(trueDouble),bothLower:down(bothHeSide_lower),randomLower:down(randomElectronSide_lower),Cfloor:down(Cfloor)}});}
+return rows;
+}

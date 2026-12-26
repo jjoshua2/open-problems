@@ -1,0 +1,15 @@
+function altMom(T,R){
+const abs=x=>x<0n?-x:x,g=(a,b)=>{while(b){let t=a%b;a=b;b=t}return abs(a)},q=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let c=g(a,b);return[a/c,b/c]},p=s=>q(...s.split('/')),a=(x,y)=>q(x[0]*y[1]+y[0]*x[1],x[1]*y[1]),n=x=>[-x[0],x[1]],d=(x,y)=>a(x,n(y)),m=(x,y)=>q(x[0]*y[0],x[1]*y[1]),v=(x,y)=>q(x[0]*y[1],x[1]*y[0]),pow=(x,i)=>q(x[0]**BigInt(i),x[1]**BigInt(i)),fmt=x=>x.join('/'),cmp=(x,y)=>d(x,y)[0],z=q(0),one=q(1),must=(x,s)=>{if(!x)throw Error(s)},fact=n=>{let p=1n;for(let i=1n;i<=BigInt(n);i++)p*=i;return p},comb=(n,k)=>fact(n)/(fact(k)*fact(n-k)),sum=xs=>xs.reduce(a,z),lcm=(a,b)=>a/g(a,b)*b;
+function squareInt(xs){let den=xs.map(x=>p(x)[1]).reduce(lcm,1n),c=xs.map(x=>{let [u,v]=p(x);return u*(den/v)}),s=Array(2*c.length-1).fill(0n);for(let i=0;i<c.length;i++)for(let j=0;j<c.length;j++)s[i+j]+=c[i]*c[j];return{s,den:den**2n}}
+let out=[];for(let [index,t] of T.slice(0,2).entries()){let X=squareInt(t.radial),Y=squareInt(t.angular),rate=m(q(2),p(t.p)),K=X.s.length-1+10,KY=Y.s.length+10,L=Array.from({length:KY},(_,i)=>BigInt(i+1)).reduce(lcm,1n),momR=new Map,momA=new Map;
+function radial(k){if(momR.has(k))return momR.get(k);let val=0n;for(let i=0;i<X.s.length;i++)for(let j=0;j<=k;j++){let degree=i+j;val+=X.s[i]*comb(k,j)*fact(degree)*rate[1]**BigInt(degree+1)*rate[0]**BigInt(K-degree);}momR.set(k,val);return val}
+function angular(k,half=false){let key=k+':'+half;if(momA.has(key))return momA.get(key);let val=0n;for(let i=0;i<Y.s.length;i++){let e=i+k+1;let fac=half?((e%2)?1n:-1n):((e%2)?2n:0n);val+=Y.s[i]*fac*(L/BigInt(e))}momA.set(key,val);return val}
+let Z=radial(2)*angular(0)-radial(0)*angular(2),norm=q(Z,X.den*rate[0]**BigInt(K+1)*Y.den*L);must(cmp(norm,p(t.norm))===0n,'norm');
+const xi=(i,j,half=false)=>q(radial(i+2)*angular(j,half)-radial(i)*angular(j+2,half),Z),R2=v(p(t.R),q(2));let ra=m(R2,a(xi(1,0),xi(0,1))),rb=m(R2,d(xi(1,0),xi(0,1))),side=xi(0,0,true),r2=m(sq(R2),sum([xi(2,0),m(q(2),xi(1,1)),xi(0,2)])),zA=m(R2,a(one,xi(1,1)));function sq(x){return m(x,x)}
+let cache=new Map;function cyl(i,j){let key=i+','+j;if(cache.has(key))return cache.get(key);let terms=[];for(let h=0;h<=i;h++)for(let k=0;k<=i;k++)for(let l=0;l<=j;l++){let sign=(i-h+k)%2?-1n:1n;terms.push(m(q(sign*comb(i,h)*comb(i,k)*comb(j,l)),xi(2*h+l,2*k+l)));}let res=m(pow(R2,2*i+j),sum(terms));cache.set(key,res);return res}
+function dz(i,j,k){let c=[];for(let l=0;l<=2*k;l++)c.push(m(q((l%2?-1n:1n)*comb(2*k,l)),m(cyl(i,l),cyl(j,2*k-l))));return sum(c)}
+function B(n,extra=0){let terms=[];for(let i=0;i<=n;i++)for(let j=0;j<=n-i;j++){let k=n-i-j;terms.push(m(q(fact(n)/(fact(i)*fact(j)*fact(k))),dz(i+extra,j+extra,k)))}return sum(terms)}
+let d2=B(1),d4=a(B(2),m(q(2),B(0,1))),d6=a(B(3),m(q(6),B(1,1)));must(cmp(d2,m(q(2),d(r2,sq(zA))))===0n,'rms');
+let row={d4,d6,R:p(t.R),ra,rb,side,r12bound:m(q(2),cmp(ra,rb)<0n?ra:rb),r2,zA,relativeRMS2:d2,norm};for(let [k,x]of Object.entries(row))must(cmp(x,p(R.moments[index][k]))===0n,'exact '+k);out.push(Object.fromEntries(Object.entries(row).map(([k,x])=>[k,fmt(x)])));}
+return out;
+}

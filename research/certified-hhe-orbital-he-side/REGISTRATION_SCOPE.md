@@ -1,0 +1,3 @@
+# Registration scope and rounding
+
+Author manifest aff71bebd418f78e0c028c7bea66261e3fa96e4a; independent manifest 3639091c36f2f2c473084a895b8b1f3a9821aa02. Historical author bytes are preserved. The illustrative HHe+ distance decimal 1.16528398951 is truncated and NOT a certified upper endpoint: use the exact rational in the rows or outward 1.165283989511. All physical probabilities are rounded down. Auxiliary χ⊗χ is used only for evaluating the compression, not as an assumption on interacting electrons. No majority, phase, actual energy record or natural orbital claim. H2 control nonwins preserved.

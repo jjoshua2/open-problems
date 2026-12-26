@@ -1,0 +1,26 @@
+[
+  {
+    "name": "trial_cert.json",
+    "actual": "0f07c611e747816b993d34aac577514f1e179dc07a9a67eb721f6d81d707441e",
+    "expected": "0f07c611e747816b993d34aac577514f1e179dc07a9a67eb721f6d81d707441e",
+    "match": true
+  },
+  {
+    "name": "projector_cert.json",
+    "actual": "da3174f63278594ef7a910185b6999f915ce97badba3ab07314147af0d66c8a8",
+    "expected": "da3174f63278594ef7a910185b6999f915ce97badba3ab07314147af0d66c8a8",
+    "match": true
+  },
+  {
+    "name": "orientation_cert.json",
+    "actual": "e33d6ff99b3983e250ec24cf303fb18c427c57fbf21149a6ab86d7a59d2a35b7",
+    "expected": "e33d6ff99b3983e250ec24cf303fb18c427c57fbf21149a6ab86d7a59d2a35b7",
+    "match": true
+  },
+  {
+    "name": "registry_rows.json",
+    "actual": "a2f7cbab5f32fa37c51cc0dfda8a5522faf3d0a3d7db1297b2ccb2de827d2985",
+    "expected": "a2f7cbab5f32fa37c51cc0dfda8a5522faf3d0a3d7db1297b2ccb2de827d2985",
+    "match": true
+  }
+]

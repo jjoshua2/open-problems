@@ -1,0 +1,62 @@
+[
+  {
+    "path": "qmbl_two_center_projector.tar.gz",
+    "git": "3275bafeb48f376f93153630224e946ea82d510b",
+    "crc": 1100831764,
+    "sz": 368640,
+    "checks": {
+      "trial_cert.json": {
+        "hash": "0f07c611e747816b993d34aac577514f1e179dc07a9a67eb721f6d81d707441e",
+        "expected": "0f07c611e747816b993d34aac577514f1e179dc07a9a67eb721f6d81d707441e",
+        "match": true,
+        "exactInline": true
+      },
+      "projector_cert.json": {
+        "hash": "da3174f63278594ef7a910185b6999f915ce97badba3ab07314147af0d66c8a8",
+        "expected": "da3174f63278594ef7a910185b6999f915ce97badba3ab07314147af0d66c8a8",
+        "match": true,
+        "exactInline": true
+      },
+      "orientation_cert.json": {
+        "hash": "e33d6ff99b3983e250ec24cf303fb18c427c57fbf21149a6ab86d7a59d2a35b7",
+        "expected": "e33d6ff99b3983e250ec24cf303fb18c427c57fbf21149a6ab86d7a59d2a35b7",
+        "match": true,
+        "exactInline": null
+      },
+      "registry_rows.json": {
+        "hash": "a2f7cbab5f32fa37c51cc0dfda8a5522faf3d0a3d7db1297b2ccb2de827d2985",
+        "expected": "a2f7cbab5f32fa37c51cc0dfda8a5522faf3d0a3d7db1297b2ccb2de827d2985",
+        "match": true,
+        "exactInline": null
+      }
+    }
+  },
+  {
+    "path": "qmbl_two_center_projector_audit.tar.gz",
+    "git": "746adb563493308bb06dd5837a29d4287ffac7b1",
+    "crc": 3573939944,
+    "sz": 40960,
+    "checks": {
+      "auditFiles": [
+        "qmbl_two_center_projector_audit/alternative_replay_projector.py",
+        "qmbl_two_center_projector_audit/orientation.log",
+        "qmbl_two_center_projector_audit/projector.log",
+        "qmbl_two_center_projector_audit/AUDIT.md",
+        "qmbl_two_center_projector_audit/check_final.py",
+        "qmbl_two_center_projector_audit/alternative_replay_orientation.py",
+        "qmbl_two_center_projector_audit/final_clean.log",
+        "qmbl_two_center_projector_audit/final_independent.log",
+        "qmbl_two_center_projector_audit/finalize.log",
+        "qmbl_two_center_projector_audit/manifest.log",
+        "qmbl_two_center_projector_audit/spectral.log",
+        "qmbl_two_center_projector_audit/alternative_orientation.log"
+      ],
+      "auditText": [
+        [
+          "qmbl_two_center_projector_audit/AUDIT.md",
+          "# Independent exact two-center projector continuum proof audit\nFinal immutable qmbl_two_center_projector.tar.gz SHA256 2e4306f47180229911d79c1f6f0dff22684add1c2ac41c1b0d41ae9df5f44a15. Fresh manifest and all selected exact scripts (spectral, projector, orientation, finalize) pass. Official source pin 8f93cdc52874c5da118c520485f6ce9b5d2eda16 and current Git hashes independently fetched and identical: Molecule/HHe-R1.4632_q1_s0_none d2593f7b84f0c871428bff46ee9bc7200e605201, Hchain/chain_2_O_R1.4_none e9c58cb7f331dda7cbec8119559f5a449a1b4a91, Hchain/chain_2_O_R10_none dafe8d464b069e7c3624cac6dd84a3ca989df737. Exact ledger baseline retrieval 7cdf001e3307e03445d12e03de9bc962480821b6 L5627â5629 blob64563fdc5bb34dbd45c626d1ecd77a5cb4070229 matches all3. Actual fixed 1+1 electron populations, continuum Coulomb with nuclear repulsion, geometry and charges exact. License preserved. Replay spectral requires SymPy despite README shorthand \"stdlib\".\n\nProlate hâT weighted form congruence yields negative-index comparison, not physical eigenvalues equal Sturm eigenvalues. Distance coordinates and physical volume/kinetic factors correct. Axis-away compact tests dense by logarithmic transverse cutoff plus outer cutoff; Coulomb relatively form-bounded. For a=Î¾Â²â1 or 1âÎ·Â², Q=âa(ââL), Q*Q=ââaâ+aLÂ²+(aL)'; partner QQ*=ââaâ+a(LÂ²âL')+(a')Â²/(4a)âa''/2, last term exactly 1/a in both. Positive partner trial âa g cancels singular 1/a, generates polynomial Barta expression. Q closure and maximal Q* graph core at endpoint: w=âa f has H1 derivative/trace zero since f LÂ² and a linearly vanishes; cutoffs error controlled by integral |w'|Â² near endpoint. Infinity cutoff scales with Î¾. Positive partner bound implies Q*Q gap on complement of at most rank-one kernel by polar decomposition. Thus spectral counts valid with unweighted form comparison; all mâ¥1 bounded by centrifugal mÂ²/a. Legendre exact angular finite-tail Schur complement uses band 2 coupling, tail â¥L(L+1)âpÂ²â|d|+Î¼x, and exact lower finite matrix inertia. Fresh replay validates all Bernstein partitions, exact pivot signs, long parity rankâ¤2 and odd floor. Two trial parity Rayleigh values below h1 establish exact one low eigenstate per parity in long case. No reliance on guessed numerical ground states.\n\nPair inequality: s=r1+r2 and K=r1r2+r1vecÂ·r2vecâ¥0, r12Â²=sÂ²â2K. Bernoulli gives reciprocal lower 1/s+K/sÂ³; Laplace first scalar 2-point quadrature positive by coefficientwise series 12bÂ²â¤1, 3^kâ¥2k+1; weighted Jensen on tÂ² for second term, exact mean and weight, positive tails omitted. Signed Cartesian component products jointly Kâ¥0, do not discard negatives in moments. Î¾-only long kernel follows midpoint triangle. W nonnegative bounded and â¤actual Coulomb. Full h1+h2â¥2h0+G(IâPâP). Trial Rayleigh gives fidelity deficitâ¤Îµ; product projector norm distanceâ¤sqrt(2ÎµâÎµÂ²). In long parity rank4, orthogonal individual parity blocks each rank1, take maximum Îµ; W/WÂ² commute each parity. Compression mean floor p and cross-block normÂ² upper c via exact variance; GQ+Wâ¥(G+pâsqrt((Gâp)^2+4c))/2. Subtract GD for approximate projector, take max with 0 via Wâ¥0, add nuclear repulsion. All trial moments normalized by correct prolate norm. Azimuth transverse means and mixed terms vanish by symmetry, xÂ²,yÂ² factor RÂ²(Î¾Â²â1)(1âÎ·Â²)/8. All radial integrals exact factorials; angular interval Taylor/recurrent bounds valid. Original independent recurrence suffered cancellation at tiny b; final adaptive |b|<.1 direct degree150 with rigorous remainder 6|b|^151/151! is valid. Separately re-ran independent all-b angular direct degree150 alternative on identical selected witness data (both orientation states PASS), coefficient polynomial convolution and independent explicit bounded remainder; code/log included. This is an alternative replay, not new variational state.\n\nFresh exact selected spectral, projector, orientation, finalize all pass, separate direct final exact Schur/rational outward reconstruction confirms all3. Final total HeH+ â3.369107317073 (gain0.667209333951605), H2 R1.4 â1.435569536961 (gain0.349583320130206), H2 R10 â1.017452070053 (gain0.1730153057849028). Half these are per-electron physical lower floors; no exact ground/literature-best claim, no new physics phase assertion. No blockers found.\n"
+        ]
+      ]
+    }
+  }
+]
