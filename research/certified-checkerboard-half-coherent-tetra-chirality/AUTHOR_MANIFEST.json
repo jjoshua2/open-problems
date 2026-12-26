@@ -1,0 +1,52 @@
+{
+  "status": "AUTHOR EXACT HOSTED JS PASS; independent audit pending; no registry/public/energy",
+  "scope": "Actual checkerboard spin-half TDL, average local chiral projector and ordinary uniform/staggered macro chirality second moment, compatible sequences",
+  "files": [
+    {
+      "path": "README.md",
+      "sha": "6cff2da4fa0b41a75da68eb08e369c2bcc4e0e2c",
+      "length": 9627
+    },
+    {
+      "path": "verify.js",
+      "sha": "1c43852948932f21d57861e93fd5c5473beea02b",
+      "length": 14067
+    },
+    {
+      "path": "rows.json",
+      "sha": "b171b29ef0b96900ec350a6f5173dc2f4147d610",
+      "length": 139066
+    },
+    {
+      "path": "sources.json",
+      "sha": "99856f7e7644387b5da33765465dfaf9fcee62a1",
+      "length": 17088
+    },
+    {
+      "path": "screen.js",
+      "sha": "29436a8af30acf179ff1c205d9b9ea16c8e18b84",
+      "length": 2860
+    },
+    {
+      "path": "screen_rows.json",
+      "sha": "a7e8961fd7a7341c58a8216b6686d0a1b31da96b",
+      "length": 11599
+    }
+  ],
+  "checks": {
+    "positiveBlocks": 47,
+    "geometryRows": 20,
+    "literalPauli": 64,
+    "fullProjectorDimension": 16,
+    "fullTenSpinMinimalMzDimension": 252,
+    "negativeControls": 4
+  },
+  "keyResults": {
+    "macroGroundCap": ".021051516",
+    "localChiralitySquareGroundFloor": ".000535851073",
+    "rank6GroundFloor": ".008573617176",
+    "rank6T0827Floor": ".000005618960",
+    "T0828": "nonwin"
+  },
+  "sourceRegistryHead": "48c363d20e62be1d1b4cb45872c13c923eb315ce"
+}

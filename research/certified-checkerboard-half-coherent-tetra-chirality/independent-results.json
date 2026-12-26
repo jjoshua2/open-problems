@@ -1,0 +1,476 @@
+{
+  "matrix": {
+    "geos": [
+      {
+        "shape": "single",
+        "L": 4,
+        "N": 16,
+        "tetra": 8,
+        "bonds": 48,
+        "patches": 8,
+        "coverage": 1
+      },
+      {
+        "shape": "pair",
+        "L": 4,
+        "N": 16,
+        "tetra": 8,
+        "bonds": 48,
+        "patches": 32,
+        "coverage": 8
+      },
+      {
+        "shape": "straight",
+        "L": 4,
+        "N": 16,
+        "tetra": 8,
+        "bonds": 48,
+        "patches": 16,
+        "coverage": 6
+      },
+      {
+        "shape": "bent",
+        "L": 4,
+        "N": 16,
+        "tetra": 8,
+        "bonds": 48,
+        "patches": 32,
+        "coverage": 12
+      },
+      {
+        "shape": "single",
+        "L": 6,
+        "N": 36,
+        "tetra": 18,
+        "bonds": 108,
+        "patches": 18,
+        "coverage": 1
+      },
+      {
+        "shape": "pair",
+        "L": 6,
+        "N": 36,
+        "tetra": 18,
+        "bonds": 108,
+        "patches": 72,
+        "coverage": 8
+      },
+      {
+        "shape": "straight",
+        "L": 6,
+        "N": 36,
+        "tetra": 18,
+        "bonds": 108,
+        "patches": 36,
+        "coverage": 6
+      },
+      {
+        "shape": "bent",
+        "L": 6,
+        "N": 36,
+        "tetra": 18,
+        "bonds": 108,
+        "patches": 72,
+        "coverage": 12
+      },
+      {
+        "shape": "single",
+        "L": 8,
+        "N": 64,
+        "tetra": 32,
+        "bonds": 192,
+        "patches": 32,
+        "coverage": 1
+      },
+      {
+        "shape": "pair",
+        "L": 8,
+        "N": 64,
+        "tetra": 32,
+        "bonds": 192,
+        "patches": 128,
+        "coverage": 8
+      },
+      {
+        "shape": "straight",
+        "L": 8,
+        "N": 64,
+        "tetra": 32,
+        "bonds": 192,
+        "patches": 64,
+        "coverage": 6
+      },
+      {
+        "shape": "bent",
+        "L": 8,
+        "N": 64,
+        "tetra": 32,
+        "bonds": 192,
+        "patches": 128,
+        "coverage": 12
+      },
+      {
+        "shape": "single",
+        "L": 12,
+        "N": 144,
+        "tetra": 72,
+        "bonds": 432,
+        "patches": 72,
+        "coverage": 1
+      },
+      {
+        "shape": "pair",
+        "L": 12,
+        "N": 144,
+        "tetra": 72,
+        "bonds": 432,
+        "patches": 288,
+        "coverage": 8
+      },
+      {
+        "shape": "straight",
+        "L": 12,
+        "N": 144,
+        "tetra": 72,
+        "bonds": 432,
+        "patches": 144,
+        "coverage": 6
+      },
+      {
+        "shape": "bent",
+        "L": 12,
+        "N": 144,
+        "tetra": 72,
+        "bonds": 432,
+        "patches": 288,
+        "coverage": 12
+      },
+      {
+        "shape": "single",
+        "L": 16,
+        "N": 256,
+        "tetra": 128,
+        "bonds": 768,
+        "patches": 128,
+        "coverage": 1
+      },
+      {
+        "shape": "pair",
+        "L": 16,
+        "N": 256,
+        "tetra": 128,
+        "bonds": 768,
+        "patches": 512,
+        "coverage": 8
+      },
+      {
+        "shape": "straight",
+        "L": 16,
+        "N": 256,
+        "tetra": 128,
+        "bonds": 768,
+        "patches": 256,
+        "coverage": 6
+      },
+      {
+        "shape": "bent",
+        "L": 16,
+        "N": 256,
+        "tetra": 128,
+        "bonds": 768,
+        "patches": 512,
+        "coverage": 12
+      }
+    ],
+    "checks": [
+      {
+        "shape": "single",
+        "mode": "geo",
+        "a": 0,
+        "l": 62501,
+        "dimensions": [
+          6
+        ],
+        "detDigits": [
+          34
+        ]
+      },
+      {
+        "shape": "single",
+        "mode": "macro",
+        "a": 8,
+        "l": -750001,
+        "dimensions": [
+          6
+        ],
+        "detDigits": [
+          27
+        ]
+      },
+      {
+        "shape": "pair",
+        "mode": "geo",
+        "a": 0,
+        "l": 49528,
+        "dimensions": [
+          35
+        ],
+        "detDigits": [
+          256
+        ]
+      },
+      {
+        "shape": "pair",
+        "mode": "macro",
+        "a": 8,
+        "l": -696872,
+        "dimensions": [
+          35
+        ],
+        "detDigits": [
+          291
+        ]
+      },
+      {
+        "shape": "pair",
+        "mode": "geo",
+        "a": 0,
+        "l": 49528,
+        "dimensions": [
+          35
+        ],
+        "detDigits": [
+          256
+        ]
+      },
+      {
+        "shape": "pair",
+        "mode": "macro",
+        "a": 8,
+        "l": -696872,
+        "dimensions": [
+          35
+        ],
+        "detDigits": [
+          291
+        ]
+      },
+      {
+        "shape": "straight",
+        "mode": "geo",
+        "a": 0,
+        "l": 45438,
+        "dimensions": [
+          71,
+          55,
+          55,
+          71
+        ],
+        "detDigits": [
+          598,
+          470,
+          469,
+          590
+        ]
+      },
+      {
+        "shape": "straight",
+        "mode": "macro",
+        "a": 8,
+        "l": -691611,
+        "dimensions": [
+          71,
+          55,
+          55,
+          71
+        ],
+        "detDigits": [
+          676,
+          530,
+          529,
+          668
+        ]
+      },
+      {
+        "shape": "straight",
+        "mode": "geo",
+        "a": 0,
+        "l": 45438,
+        "dimensions": [
+          71,
+          55,
+          55,
+          71
+        ],
+        "detDigits": [
+          598,
+          470,
+          469,
+          590
+        ]
+      },
+      {
+        "shape": "straight",
+        "mode": "macro",
+        "a": 8,
+        "l": -691611,
+        "dimensions": [
+          71,
+          55,
+          55,
+          71
+        ],
+        "detDigits": [
+          676,
+          530,
+          529,
+          668
+        ]
+      },
+      {
+        "shape": "bent",
+        "mode": "geo",
+        "a": 0,
+        "l": 45779,
+        "dimensions": [
+          71,
+          55,
+          55,
+          71
+        ],
+        "detDigits": [
+          601,
+          464,
+          467,
+          597
+        ]
+      },
+      {
+        "shape": "bent",
+        "mode": "macro",
+        "a": 8,
+        "l": -679196,
+        "dimensions": [
+          71,
+          55,
+          55,
+          71
+        ],
+        "detDigits": [
+          675,
+          527,
+          526,
+          669
+        ]
+      },
+      {
+        "shape": "bent",
+        "mode": "geo",
+        "a": 0,
+        "l": 45779,
+        "dimensions": [
+          71,
+          55,
+          55,
+          71
+        ],
+        "detDigits": [
+          601,
+          464,
+          467,
+          597
+        ]
+      },
+      {
+        "shape": "bent",
+        "mode": "macro",
+        "a": 8,
+        "l": -679196,
+        "dimensions": [
+          71,
+          55,
+          55,
+          71
+        ],
+        "detDigits": [
+          675,
+          527,
+          526,
+          669
+        ]
+      },
+      {
+        "shape": "pair",
+        "mode": "local",
+        "a": 512,
+        "l": -506216,
+        "dimensions": [
+          35
+        ],
+        "detDigits": [
+          338
+        ]
+      },
+      {
+        "shape": "straight",
+        "mode": "local",
+        "a": 68,
+        "l": -474346,
+        "dimensions": [
+          71,
+          55,
+          55,
+          71
+        ],
+        "detDigits": [
+          712,
+          560,
+          562,
+          720
+        ]
+      },
+      {
+        "shape": "bent",
+        "mode": "local",
+        "a": 256,
+        "l": -495074,
+        "dimensions": [
+          71,
+          55,
+          55,
+          71
+        ],
+        "detDigits": [
+          748,
+          588,
+          588,
+          742
+        ]
+      }
+    ],
+    "blockCount": 47,
+    "rank": 6
+  },
+  "thermal": {
+    "aUpper40": "9130244825723055931066438152418079092706",
+    "a6": [
+      "698771",
+      "680429",
+      "677840",
+      "677488"
+    ],
+    "checks": 479,
+    "endpoint": [
+      {
+        "z": 8,
+        "p12": "351185",
+        "rank6Floor12": "5618960"
+      },
+      {
+        "z": 2,
+        "p12": "0",
+        "rank6Floor12": "0"
+      }
+    ]
+  }
+}
