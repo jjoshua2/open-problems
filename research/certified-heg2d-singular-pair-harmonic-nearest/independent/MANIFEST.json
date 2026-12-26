@@ -1,0 +1,35 @@
+{
+  "author": "07d30549bd9c9acfabe6c46fced21aca628f83cb",
+  "status": "independent PASS",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "75b8af27ddb33ff55394259f53749a0c23dacfe1",
+    "alternate-positive.js": "7e78259749cf442b27aa7cdc32fd89d757bbc902",
+    "alternate-rows.js": "b246b66388644dc2fffd2c0827c65113b670d720",
+    "gzip-decoder.js": "57fd10cf2bbdaffb2a6b8fb25f210f7067059f26",
+    "alternate-results.json": "eddc7025e4c7201495508fd9deeaf40f210d95ca",
+    "sources.json": "6fbd74d5468a9e17029f8e59d442fdd75f8c7171"
+  },
+  "scenarios": 19,
+  "hingeChecks": 38,
+  "directEndpointChecks": 26,
+  "sourceReads": 16,
+  "summary": {
+    "finite": {
+      "strict": 23,
+      "joint": 45,
+      "empty": 54,
+      "hardy": 17,
+      "matched": 56
+    },
+    "tdl": {
+      "strict": 33,
+      "joint": 70,
+      "matched": 70
+    },
+    "dilute": {
+      "strict": 7,
+      "joint": 7,
+      "matched": 7
+    }
+  }
+}

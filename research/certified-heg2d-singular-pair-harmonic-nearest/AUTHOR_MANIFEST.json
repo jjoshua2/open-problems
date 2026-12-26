@@ -1,0 +1,17 @@
+{
+  "status": "author candidate pending independent peer",
+  "scope": "joint singular inverse pair/reciprocal, hinge harmonic nearest, finite same-spin angular Hardy, planar 8 actual and10 compatible TDL+1 dilute",
+  "files": {
+    "README.md": "0f473a0c93b6b25ce1d8e7ab9980132a344d754f",
+    "verify.js": "08c903394b2b86486d6163881ef527788be7f992",
+    "compare.js": "ed90d02839dbcc6e1acb761b00463b9d89f57d55",
+    "inputs.json": "f265c4cd3de09f59c88fb4482e6c567f0b34848c",
+    "certificates.json": "eecfa88e58b65163f68f071f68aa6bd6172d772d",
+    "lower_readback.json": "0a857f872f9a59790d6862b64ec69ffc8a5de510",
+    "row1.json": "34b1672b0c73342755455fe21d33f6b3dae31e2f",
+    "row2.json": "b5cfb156628d973bb4fc2ca88174063baffcc13d",
+    "row3.json": "fada49d84ce69db61abe288e8d9185b7a2d6e3ae",
+    "row4.json": "02f27acb7acc0cc8d445a63432b6b7d4dc738921",
+    "row5.json": "07584d8caf49763217964a9db92fc7762db1d912"
+  }
+}
