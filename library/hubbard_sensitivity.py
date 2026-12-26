@@ -129,12 +129,16 @@ def check(sources, plan, draws, out):
     use = slice(None) if plan["reweight_target"] else [0, -1]
     positions = draws["x"][use]
     x = np.concatenate([positions >> 1, positions & 1], axis=-1).reshape(-1, 2 * size)
+    # The compiled host keeps an inverse and update buffers per independent
+    # row. Asking for all endpoints at once can keep gigabytes live throughout
+    # the comparison. Keep the entire connected set for each endpoint together.
+    batch = 1 if size >= 192 else 4
     state = external.load_state(sources[3], sources[5], inst, chunk=65536, read_only=[str(out)])
     try:
         system = hamiltonians.build(inst)
-        lp = state.host(x).real
+        lp = np.concatenate([state.host(x[i:i+batch]).real for i in range(0, len(x), batch)])
         ref = np.concatenate([score.generic_local_energy(system, state.model, state.variables,
-                                                         x[i:i+4], 8192) for i in range(0, len(x), 4)])
+                                                         x[i:i+batch], 8192) for i in range(0, len(x), batch)])
     finally:
         state.close()
     if not np.isfinite(ref).all() or np.max(abs(ref.imag)) >= 1e-6 or not np.isfinite(lp).all():
@@ -158,7 +162,7 @@ def check(sources, plan, draws, out):
         cross = dict(method="first and last draw per chain", max_abs_total=float(err),
                      max_abs_log_amplitude=float(logerr))
     return dict(evidence="independent short diagnostic only", claim_ready=False, plan=plan,
-                verifier=revision, estimator=result, check=dict(n=len(x), **cross))
+                verifier=revision, estimator=result, check=dict(n=len(x), batch=batch, **cross))
 
 
 def prepare(n, cache, out, contrast=False):
