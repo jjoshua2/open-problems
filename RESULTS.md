@@ -24,7 +24,7 @@ Four kinds of number are kept apart here. Don't mix them in a comparison.
 
 ## Official results from this account
 
-**None of our pull requests has been officially measured yet.**
+**Historical snapshot:** no account PR remeasurement had been posted when this table was prepared. Three upstream merges were verified on Dec26; see [the accepted submitted revisions and precise evidence](AGENT_SCORECARD.md#verified-upstream-merge-delta-2026-12-26-10191020-utc). #68 (Grok exact Ising), #86 (Devin eight first-state baselines), and #16 (Grok state/Codex cap/Muse qualified MC) are merged. This confirms acceptance of those revisions, not a newly observed scoreboard refresh or separately posted QMBL-server remeasurement. The generated table below remains the Dec24 historical snapshot; its open/record labels for these three PRs are superseded by the merge annotation. Two accepted submitted results improve listed bars, eight are first-state entries; not ten displaced records.
 
 What the official data does contain from this account is exact rows, submitted through the main QMBL repository and accepted: 17 Holstein chains, 5 small spin systems, 2 small Hubbard clusters, the 6x6 J1-J2 cell at J2 = 0.35, and further small chains (including the 8-site Ising chains).
 
