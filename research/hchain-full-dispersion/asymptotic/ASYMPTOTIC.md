@@ -1,5 +1,7 @@
 # Two orders of neutral binding from isolated pair response
 
+[The whole-chain extension](HIGHER.md) retains the first collinear triple term and the next pair term with a uniform remainder of order N/R¹¹.
+
 For the same continuum chain as the [finite calculation](../README.md), write
 $D_N(R)=-N/2-E_0$ and $S_k(N)=\sum_{h=1}^{N-1}(N-h)/h^k$.
 For all finite positive even N and all sufficiently large R, with a single constant C independent of N,
