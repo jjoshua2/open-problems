@@ -1,0 +1,1 @@
+function thresholds(rows){let out=[];for(let q of rows){let [a,b]=q.LPT.split('/').map(BigInt),[c,d]=q.U.split('/').map(BigInt),n=(a*d-b*c)*1000000n*1000000n,den=b*d*693148n,k=n/den;if(n-k*den<=0n||n-(k+1n)*den>=0n)throw Error('threshold');out.push({j:q.j,Tlower:String(k)+'/1000000',next:String(k+1n)+'/1000000',strict:true,nextNonwin:true})}return out}

@@ -1,0 +1,24 @@
+{
+  "scope": "Finite actual chain100 even/odd spin-site bipartition, ordinary spin partial transpose and pure-state entropy lower from bounded energy witness; all five j=.1,.2,.3,.4,.6; no general dimer/phase or local bond",
+  "anchor": "8a136cd7adea2ee7e2a958b5e032172aec0378de",
+  "peer": "dd5033b976e948c54003fe2067f554c64ee99709",
+  "primary": "analytic weighted signed triple min/max for all j",
+  "heldout": "same fixed open length4/6/8 inverse-incidence signed PT cluster at j=.6; apply to all5 only if material or exact useful transfer",
+  "controls": [
+    "independent bond PT min",
+    "same-side NNN not sign-flipped; wrong PT all-bond flip reject",
+    "pure entropy only from Schmidt dephasing, mixed separable counterexample",
+    "nonwin .6 if no strict exact floor",
+    "next thermal grid nonwin not physical absence"
+  ],
+  "T": [
+    "0",
+    ".025",
+    ".05",
+    ".1",
+    ".15",
+    ".2",
+    ".25",
+    ".3"
+  ]
+}

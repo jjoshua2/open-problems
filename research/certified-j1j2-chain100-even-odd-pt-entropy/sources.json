@@ -1,0 +1,107 @@
+{
+  "src": [
+    {
+      "path": "data/J1J2/chain_100_P_0.1.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "b075baaff13b24aad1456d74a33a9a876ad8e820",
+      "match": true,
+      "params": {
+        "J2": 0.1
+      }
+    },
+    {
+      "path": "data/J1J2/chain_100_P_0.1.json",
+      "ref": "main",
+      "sha": "b075baaff13b24aad1456d74a33a9a876ad8e820",
+      "match": true,
+      "params": {
+        "J2": 0.1
+      }
+    },
+    {
+      "path": "data/J1J2/chain_100_P_0.2.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "35a03eb53ae078dea4fb9fb6c74d966cf413bd37",
+      "match": true,
+      "params": {
+        "J2": 0.2
+      }
+    },
+    {
+      "path": "data/J1J2/chain_100_P_0.2.json",
+      "ref": "main",
+      "sha": "35a03eb53ae078dea4fb9fb6c74d966cf413bd37",
+      "match": true,
+      "params": {
+        "J2": 0.2
+      }
+    },
+    {
+      "path": "data/J1J2/chain_100_P_0.3.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "99919c80a74505d97eec6d3b2ce6eb8eda3a7e0d",
+      "match": true,
+      "params": {
+        "J2": 0.3
+      }
+    },
+    {
+      "path": "data/J1J2/chain_100_P_0.3.json",
+      "ref": "main",
+      "sha": "99919c80a74505d97eec6d3b2ce6eb8eda3a7e0d",
+      "match": true,
+      "params": {
+        "J2": 0.3
+      }
+    },
+    {
+      "path": "data/J1J2/chain_100_P_0.4.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "3b7c913d82ce76082241b6a05d523b24a62e1f73",
+      "match": true,
+      "params": {
+        "J2": 0.4
+      }
+    },
+    {
+      "path": "data/J1J2/chain_100_P_0.4.json",
+      "ref": "main",
+      "sha": "3b7c913d82ce76082241b6a05d523b24a62e1f73",
+      "match": true,
+      "params": {
+        "J2": 0.4
+      }
+    },
+    {
+      "path": "data/J1J2/chain_100_P_0.6.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "821752e72fc149eda852aa722fe718e42ed56eaa",
+      "match": true,
+      "params": {
+        "J2": 0.6
+      }
+    },
+    {
+      "path": "data/J1J2/chain_100_P_0.6.json",
+      "ref": "main",
+      "sha": "821752e72fc149eda852aa722fe718e42ed56eaa",
+      "match": true,
+      "params": {
+        "J2": 0.6
+      }
+    }
+  ],
+  "priorLines": [
+    "| J1J2/chain_100_P_0.1 | -3252228750523879846081197361682044142888946952395688930970826094969/7784941028620518440677402142619661246183942309765298746771262135600 (outward -417758944938/10^12) | -3252228750523879846081197361682044142888946952395688930970826094969/19462352571551296101693505356549153115459855774413246866928155339 | Exact normalized 4D paired-seam explicit integer vector repeated as 5 open20 blocks, all actual 185 internal/15 external bonds checked; outer spin means zero by rank/even flip. No restricted or full-space minimum. Ten-site seed outward -411641757386/10^12 and 2D/3D controls retained. | Rende et al. reported best -0.4254174 physical/site stronger, no nominal record. | [Exact proof and independent audit](research/certified-j1j2-chain100-paired-seam-cover-cap/independent/INDEPENDENT_AUDIT.md) |",
+    "| J1J2/chain_100_P_0.2 | -718299994427363394525808074744435280108971780323972884159650701179/1782948178133961200235340471364879345559906855168530475647423327000 (outward -402872053846/10^12) | -1436599988854726789051616149488870560217943560647945768319301402358/8914740890669806001176702356824396727799534275842652378237116635 | Exact normalized 4D paired-seam explicit integer vector repeated as 5 open20 blocks, all actual 185 internal/15 external bonds checked; outer spin means zero by rank/even flip. No restricted or full-space minimum. Ten-site seed outward -398557983361/10^12 and 2D/3D controls retained. | Rende et al. reported best -0.408572967 physical/site stronger, no nominal record. | [Exact proof and independent audit](research/certified-j1j2-chain100-paired-seam-cover-cap/independent/INDEPENDENT_AUDIT.md) |",
+    "| J1J2/chain_100_P_0.3 | -1448698079222868917590547281876562896870019661587063623078479229419/3718704938668182449446289719577151026791904286466451907471705844600 (outward -389570590599/10^12) | -2897396158445737835181094563753125793740039323174127246156958458838/18593524693340912247231448597885755133959521432332259537358529223 | Exact normalized 4D paired-seam explicit integer vector repeated as 5 open20 blocks, all actual 185 internal/15 external bonds checked; outer spin means zero by rank/even flip. No restricted or full-space minimum. Ten-site seed outward -387130470747/10^12 and 2D/3D controls retained. | Rende et al. reported best -0.393126745 physical/site stronger, no nominal record. | [Exact proof and independent audit](research/certified-j1j2-chain100-paired-seam-cover-cap/independent/INDEPENDENT_AUDIT.md) |",
+    "| J1J2/chain_100_P_0.4 | -2099230478591991092194331414319389082038519749594705733558034311/5534853948668502080365804608802641257218370317895818297768562200 (outward -379274773654/10^12) | -4198460957183982184388662828638778164077039499189411467116068622/27674269743342510401829023044013206286091851589479091488842811 | Exact normalized 4D paired-seam explicit integer vector repeated as 5 open20 blocks, all actual 185 internal/15 external bonds checked; outer spin means zero by rank/even flip. No restricted or full-space minimum. Ten-site seed outward -378528889484/10^12 and 2D/3D controls retained. | Rende et al. reported best -0.3803882 physical/site stronger, no nominal record. | [Exact proof and independent audit](research/certified-j1j2-chain100-paired-seam-cover-cap/independent/INDEPENDENT_AUDIT.md) |",
+    "| J1J2/chain_100_P_0.6 | -2798629842463229537492356965825135852966748347332060375926696666397/7365152383451883216115938815404474478909836529811122702579853133875 (outward -379982612274/10^12) | -44778077479411672599877711453202173647467973557312966014827146662352/294606095338075328644637552616178979156393461192444908103194125355 | Exact normalized 4D paired-seam explicit integer vector repeated as 5 open20 blocks, all actual 185 internal/15 external bonds checked; outer spin means zero by rank/even flip. No restricted or full-space minimum. Ten-site seed outward -379244658758/10^12 and 2D/3D controls retained. | Rende et al. reported best -0.380804138 physical/site stronger, no nominal record. | [Exact proof and independent audit](research/certified-j1j2-chain100-paired-seam-cover-cap/independent/INDEPENDENT_AUDIT.md) |"
+  ],
+  "priorPhysics": [
+    "## Actual finite J1J2 chain100: specific two oriented NN singlet-cover span probability cap",
+    "[Exact author trial and projection proof](research/certified-j1j2-chain100-paired-seam-cover-cap/README.md), [independent exact spin-word, matching and thermal audit](research/certified-j1j2-chain100-paired-seam-cover-cap/independent/INDEPENDENT_AUDIT.md), [all five energy rows and35 thermal controls](research/certified-j1j2-chain100-paired-seam-cover-cap/expected.json). Five actual periodic N100 spin-half J1=1,J2=.1,.2,.3,.4,.6, all10 source pin/live. Let P orthogonal projector onto span of exactly two normalized oriented NN singlet perfect covers D0 and unit translate D1 (including oriented wrap99→0). Not all dimerized states, other covers, or general dimer phase. Credited Majumdar–Ghosh identity H(.5)=−3N/8+(3/4)Σ triple S=3/2 projectors, both D states exact eigenvectors, no exhaustive kernel assumption. H(j)=H(.5)+δ V; W=4V=2Σ NNN swaps−N. Independent exact union-find oriented loop Gram G=[[2^50,2],[2,2^50]], W diag0/off600, W² diag675539944105574400/off170400. Translation +/- channels compressed V and second moment, QHP=δQVP and orthogonal translation labels give B=||QHP||², L=min eigenvalue PHP. For each low-energy eigenstate E<L, projected equation yields (L−E)²p≤B(1−p), not a general mean-energy state premise. Actual exact new finite 4D paired-seam U total yields all ground-supported mixture cap p≤B/[B+(L−U)²] of .247083653901/.302866765680/.414019117429/.672360034567/.601670959847. Specific competitor *span* excluded from wholly supported ground states; no lower on dimer order. Full finite Gibbs trace (no Mz restriction) split E*=U+(L−U)/3, upper high mass min(1,2^100 e^{−(E*−U)/T}), low eigenstate cap with remaining ≥2(L−U)/3 and convex spectral sum; no [P,H] assumption. Exact35 named thermal rows 28 strict vs trivial1,7 nonwins; T=.01 at j=.1/.2 ≤.424751714311/.494311910759, j=.3 nonwin; at j=.4/.6 T=.002 ≤.847778890388/.772654999833 (T=.003 nonwins). Base controls, fixed j=.1 transfer j=.6 nonwin and strongest explicit anchor retained. No general dimer/order phase, entanglement depth, total excitation gap, monotonic T, TDL/Tc, lower energy or nominal record. Author8a136cd7adea2ee7e2a958b5e032172aec0378de, peer dd5033b976e948c54003fe2067f554c64ee99709.",
+    "## Actual finite periodic J1J2 chain100: collective staggered NN bond second moment",
+    "[Exact author proof](research/certified-j1j2-chain100-staggered-bond-square/README.md), [independent exact spin-word and thermal audit](research/certified-j1j2-chain100-staggered-bond-square/independent/INDEPENDENT_AUDIT.md), [all actual/heldout rows](research/certified-j1j2-chain100-staggered-bond-square/expected.json). Five actual spin-half N100 periodic J1=1, j=.1,.2,.3,.4,.6; physical H with raw QMBL=4H. D=N⁻¹Σ_i (−1)^i S_i·S_(i+1), equivalently negative staggered mean NN singlet projector, D² nonnegative; distinct from specific two-cover span. Odd m=3/9 contiguous patches, literal translate coverage with staggered sign and reflection, exact floor L for both ± tilts yields A=H/N−L≥±λD. Full local SU2 irreps in Mz=1/2, exact all12 chosen tilt certificates incl calibration, both signs and geometry independent26 blocks. Exact geometry comparator from pure m9 d gives ||D||≤.417865, D²≤.174611158225 (not a strongest-literature geometry claim; m11 numerical proposal not used). For H eigenstate, h=E/N−L, X=〈D²〉, regularize B=A+ηI, D B⁻¹ D≤B/λ², spectral Cauchy and double commutator give λ² X²≤h² X+h eps, eps=½||[D,[H/N,D]]|| upper by exact signed Pauli-word aggregation. Applies arbitrary eigenstates, ground-supported mixture by linearity, not arbitrary mean energy. Actual prior exact U retained; five ground caps .085653790005/.098863678198/.112001721946/.127960334299/.172284703459 all strict vs geometry. Known off-list Majumdar–Ghosh j=.5 oriented complete NN singlet product D²=453/3200=.1415625 by exact overlap or independent local correlations, no complete ground-kernel assumption. Actual j≤.4 upper lower than this off-list product moment; j=.6 nonwin, not general dimerization exclusion. Full finite Gibbs split Ecut/N=U+kT/N, high trace probability≤min(1,2^100 e^−k), low eigenstate bound monotone in cut, combine once with geometry. 35 actual named thermal rows22 strict13 nonwins; separate seven MG calibration rows4 strict. j=.4 T=.002/.005 ≤.133405111966/.141548620235; j=.1 T=.05 ≤.145174531912. All ten actual source pin/live, exact alternate 26 PSD and all six commutator l1 counts, 42 outward thermal endpoints agree. No state symmetry assumption, physical temperature monotonicity, general dimer phase, total spectral gap, Tc, TDL or energy change. Author dd790bc4bf5593383ec0dde5376f750cd64af07e, peer fb3840f6652cf10eefcca7afd11e375771b8b199."
+  ]
+}

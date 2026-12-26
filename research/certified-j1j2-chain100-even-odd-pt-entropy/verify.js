@@ -1,0 +1,9 @@
+function mat(k,j){let masks=[];for(let x=0;x<2**k;x++){let n=0;for(let y=x;y;y&=y-1)n++;if(n===k/2)masks.push(x)}let ix=new Map(masks.map((m,i)=>[m,i])),D=40*(k-1)*(k-2),A=masks.map(()=>masks.map(()=>0));for(let i=0;i<masks.length;i++){let m=masks[i];for(let d=1;d<=2;d++)for(let a=0;a+d<k;a++){let b=a+d,w=d===1?-10*(k-2):j*(k-1),anti=((m>>a)^(m>>b))&1;A[i][i]+=anti?-w:w;if(anti)A[i][ix.get(m^(1<<a)^(1<<b))]+=2*w}}return {A,D,k,j}}
+function exact(A,num,den,D,upper){let n=A.length,M=A.map((r,i)=>r.map((x,j)=>(upper?-1n:1n)*BigInt(x)*BigInt(den)+(i===j?(upper?1n:-1n)*BigInt(num)*BigInt(D):0n))),prev=1n,piv=[];
+for(let k=0;k<n;k++){let d=M[k][k];if(d<=0n)throw Error('not PD '+k);piv.push(d);for(let i=k+1;i<n;i++)for(let j=i;j<n;j++){let x=(M[i][j]*d-M[i][k]*M[k][j]);if(x%prev!==0n)throw Error('Bareiss');M[i][j]=M[j][i]=x/prev}prev=d}
+return {pivots:n,first:String(piv[0]),last:String(piv.at(-1)),min:String(piv.reduce((a,b)=>a<b?a:b))}
+}
+function verify(C){let out=[];for(let a of C){const {A,D}=mat(a.k,a.j);if(D!==a.D||A.length!==a.dim||a.scale!==1000000)throw Error('metadata');let l=exact(A,a.lo,a.scale,D,false),h=exact(A,a.hi,a.scale,D,true);if(JSON.stringify(l)!==JSON.stringify(a.lowProof)||JSON.stringify(h)!==JSON.stringify(a.highProof))throw Error('proof digest');out.push({k:a.k,j:a.j,lo:a.lo,hi:a.hi,pivots:2*A.length})}
+if(out.length!==15||new Set(out.map(x=>x.k+':'+x.j)).size!==15)throw Error('scope');
+let covers=[];for(let k of [4,6,8]){let count=new Map(),N=100;for(let t=0;t<N;t++)for(let d=1;d<=2;d++)for(let x=0;x<k-d;x++){let a=(t+x)%N,b=(t+x+d)%N,key=d+':'+a+':'+b;count.set(key,(count.get(key)||0)+1);if((a%2!==b%2)!==(d===1))throw Error('cut')};if(count.size!==200||[...count].some(([s,v])=>v!==k-Number(s[0])))throw Error('cover');covers.push({k,edges:count.size,NN:k-1,NNN:k-2})}
+return {certificates:out,pivots:out.reduce((s,a)=>s+a.pivots,0),covers}}

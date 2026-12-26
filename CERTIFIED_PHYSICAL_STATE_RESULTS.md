@@ -1720,3 +1720,24 @@ Parity event on **fixed aligned half-cubic grid** (a/2)Z³, one arbitrary common
 | 0.028 | -641607597477577491/1000000000000000000 | 8/100 | no | nonwin |
 | 0.03 | -641989788383902507/1000000000000000000 | 8/100 | no | nonwin |
 | 0.04 | -64411144233969851/100000000000000000 | 10/100 | no | nonwin |
+
+
+## Actual finite J1J2 chain100 even/odd bipartition ordinary negativity and pure-state entropy
+
+[Exact author proof](research/certified-j1j2-chain100-even-odd-pt-entropy/README.md), [independent literal partial transpose, spectral and information audit](research/certified-j1j2-chain100-even-odd-pt-entropy/independent/INDEPENDENT_AUDIT.md), [all40 thermal and5 pure rows and thresholds](research/certified-j1j2-chain100-even-odd-pt-entropy/rows.json). Five actual P100 spin-half J1=1,J2=.1,.2,.3,.4,.6, all10 source pin/live; same exact prior paired-seam U/site, raw QMBL total=4×physical H, nominal stronger. Bipartition specified even/odd spin sites, ordinary tensor partial transpose on even sites. Conjugate transposed sites by iσ_y, every S^T→−S incl imaginary Y; NN crosses cut including wrap, NNN stays same parity, so H^Γ unitarily equivalent −Σ NN S·S+j Σ NNN S·S, not all bonds flipped. Exact signed local weighted triple spectral floor and ceiling, then translated 4/6/8-site inverse-incidence clusters, all15×2 endpoints960 exact positive Bareiss pivots, even SU2 all multiplets in Mz0, no Marshall premise. Spectral interval N[l,h] for H^Γ alone gives A=H^Γ−NlI PSD with norm≤N(h−l); Tr Aρ^Γ≥−N(h−l)ν, ν=Tr(ρ^Γ)_−=(||ρ^Γ||₁−1)/2. Therefore any mixed state ν≥max(0,(l−e)/(h−l)), e=E/N; total ordinary cut negativity, not density/log negativity/reduced pair; PPT e≥l. Ground any ground-supported density e≤u, finite full Gibbs e≤u+T ln2 (F≤U and S≤100ln2). All40 named rows30 strict and30 improve analytic triple including6 rescues,10 nonwins. Five ground ν≥.265543301784/.281558310093/.255981455066/.173073140317/.038698260405 and conservative sufficient positive T/J≤.278092/.292682/.273565/.200270/.052910 (next 10⁻⁶ grid fails rounded conservative criterion only). At j=.6,T=.05 ν≥.002128562146, analytic triple/bond nonwins, .1 nonwin. Distinct pure-state entropy proof: choose dephased Schmidt separable σ, D(|ψ〉〈ψ| ∥ σ)=S(ρ_even), use normalized physical-H two-outcome POVM with exact operator bounds [L_phys,h_phys] and energy gap e≤u<l separating PPT. Outcome p≤x and q≥y with 0<x<y<1, binary KL monotone in endpoints gives S≥D_B(x||y), stronger than same-event Pinsker. Applies pure qualifying ground only, not mixed entanglement entropy or misuse of Rényi/negativity. Five entropy rows exact below. Mixed separable classical-correlation counterexample and all nonwins preserved, no actual entropy ordering, local bond/dimer, depth/extensivity, phase/Tc, TDL, energy. Independent alternate full-square fraction-free and directed rational log exactly reproduce all outputs, literal256 transpose and200 bond coverage controls. Author 3dfdcee7971b6427713217cb2703bb04cd5b7e59, peer e42ea44494f917a7d771e379808b82d05fb5bafc.
+
+| J2/J1 | Exact ground ordinary ν lower | Exact pure entropy nats lower | Exact pure entropy bits lower | Conservative strict positive T/J through |
+|---:|---:|---:|---:|---:|
+| .1 | 33192912723/125000000000 | 47168838109/250000000000 | 136100497649/500000000000 | 278092/1000000 |
+| .2 | 281558310093/1000000000000 | 214316567897/1000000000000 | 154596724843/500000000000 | 292682/1000000 |
+| .3 | 127990727533/500000000000 | 25809734579/125000000000 | 297884608671/1000000000000 | 273565/1000000 |
+| .4 | 173073140317/1000000000000 | 148918151277/1000000000000 | 107421739173/500000000000 | 200270/1000000 |
+| .6 | 7739652081/200000000000 | 474902503/50000000000 | 13702789719/1000000000000 | 52910/1000000 |
+
+| J2/J1 | T=0 | .025 | .05 | .1 | .15 | .2 | .25 | .3 |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| .1 | 33192912723/125000000000 | 241671440609/1000000000000 | 43559915887/200000000000 | 85027928543/500000000000 | 122312134737/1000000000000 | 18642103097/250000000000 | 26824690039/1000000000000 | nonwin |
+| .2 | 281558310093/1000000000000 | 51501700639/200000000000 | 29182337037/125000000000 | 185359082499/1000000000000 | 68629734351/500000000000 | 17831970981/200000000000 | 10265060277/250000000000 | nonwin |
+| .3 | 127990727533/500000000000 | 232588440683/1000000000000 | 209195426299/1000000000000 | 162409397531/1000000000000 | 115623368763/1000000000000 | 17209334999/250000000000 | 5512827807/250000000000 (rescue) | nonwin |
+| .4 | 173073140317/1000000000000 | 37867048431/250000000000 | 129863247131/1000000000000 | 10831669243/125000000000 | 21721730379/500000000000 (rescue) | 58391893/250000000000 (rescue) | nonwin | nonwin |
+| .6 | 7739652081/200000000000 (rescue) | 5103352819/250000000000 (rescue) | 1064281073/500000000000 (rescue) | nonwin | nonwin | nonwin | nonwin | nonwin |

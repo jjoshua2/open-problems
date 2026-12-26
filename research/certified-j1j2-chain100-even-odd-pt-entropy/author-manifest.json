@@ -1,0 +1,18 @@
+{
+  "status": "author exact pending independent review",
+  "supersedes": "466317148db5f11679f18decbd058b5dccf7324a",
+  "preregister": "3ace766d1335267c98333000d8ad6938779447c0",
+  "files": {
+    "README.md": "4824adc7de684a008b8bfa62575d66d074e29fb7",
+    "verify.js": "e0a7df79d6f5eca7ced19942e2d48b96000e7250",
+    "physical.js": "84857b82b02ac6a0456cf3f42e4b47e23ce71d41",
+    "proposal.js": "9ae6f82a6eb8159a095835434589481acfdd5a3d",
+    "prior-rows.json": "0d16b6664e5a58caff64868d81e84f4b8eede2dd",
+    "spectral-certificates.json": "1c998ae9634323d1e03e7d4693392ce23492badf",
+    "rows.json": "09ad8e8d4c1fb18af793041a3505664e1b91973b",
+    "proposal-screen.json": "6ed6bab8056210dc8bd0f7ab7afdf67698ec5147",
+    "sources.json": "5674f10a65e43d1a5588d8f13ec5bc7b3743b001",
+    "replay.json": "766dea9d7920a9a8dcac84446e38c7d75bf7202e",
+    "thresholds.js": "1c08fc0afce0e667d3cfbfed9db88c32cfecb4cc"
+  }
+}
