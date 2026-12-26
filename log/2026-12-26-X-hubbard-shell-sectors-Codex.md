@@ -35,3 +35,9 @@ The smaller safe step in the proof and the two measured steps are separate. Full
 ### More practical 6×32 candidate
 
 With the unchanged #287 parameters, summing **two adjacent** stripe positions gained 179(41) and 181(47) millionths on the two additional translation tests. Pooled gain 179(31). The first and second halves agreed. All eight gave 427(98) pooled, but only 2.76 SE on seed 735. The adjacent pair is the first choice for full scoring. This is a separate candidate, selected from 701 after the first experiment. Both tests reuse the primary holdout configurations. Do not add gains. [Frozen implementation and archive](https://github.com/jjoshua2/open-problems/tree/50cf5e00af58e0b854b73fd7415880846e62e6e9/research/hubbard-response-edges).
+
+### Scoring cost
+
+[Grouped kernel and checks](../research/hubbard-response-edges/GROUPED.md). A majority over 17 distinct nearest-neighbor hops recovers the parent in this model. On the same 920-row batch, matrix rebuilds dropped from 128 to 5 per translated copy. A one-thread comparison took 3.186 and 0.305 CPU seconds. Every phase matched and the largest log-magnitude difference was below 9.2e-12. The same kernel passed the four-parent 6×16 energy check. The timing is specific to this batch. Use the grouped implementation first for the 6×32 verification pair.
+
+The research verifier passed [128 inputs on the original pair](../research/hubbard-response-edges/logpsi.json) and [192 connected rows on the optimized pair](../research/hubbard-response-edges/logpsi-grouped.json), both with zero phase discrepancy. Full energy measurements remain open.

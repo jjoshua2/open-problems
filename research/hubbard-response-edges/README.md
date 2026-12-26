@@ -22,7 +22,7 @@ The pooled parent estimates on these same samples were −0.759959(236) and −0
 * Replacing every hopping penalty by its absolute value still gave estimated gains of **0.000290(46)** and **0.000340(47)** at 0.06. This tests whether the sign-dependent part is doing all the work. It is a statistical check.
 * Doubling $a$ to 0.12 gained **0.000680(115)** on 6×16, but 0.000366(133) on 6×32. The 6×16 result repeated on both seeds. The extra step lost the sign-agnostic margin and did not reliably improve 6×32 over 0.06. Prioritize the smaller common step.
 * [Proof and estimator](THEORY.md). There is a sufficient step that cannot raise the exact variational energy and is strictly improving if the supported local energy varies. Its guaranteed sizes are much smaller than the empirical ones. The proof and the energy-gain estimates are separate claims.
-* [An additional two-position 6×32 screen](TWO.md) tests an alternative with an inexpensive exact amplitude.
+* [An additional two-position 6×32 screen](TWO.md) tests an alternative with an inexpensive exact amplitude. The [grouped builder](GROUPED.md) is the priority for full verification. It uses the same parameters as #287.
 
 ## Where the earlier ideas broke down
 

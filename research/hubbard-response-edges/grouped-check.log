@@ -1,0 +1,18 @@
+grouped-single input 9.947598300641403e-14
+grouped-single 64 cpu 0.03030966200000007 full,step,near [[1, 0, 64]]
+grouped-single 920 cpu 0.132977362 full,step,near [[5, 0, 919]]
+grouped-single fresh neighbor check 14 1.2789769243681803e-13
+grouped-single 1830 cpu 0.19629789099999995 full,step,near [[4, 0, 1830]]
+grouped-single rep 0 counts [[86, 0, 7296]] CPU 1.729416827 max E err 1.5321126526122637e-14
+grouped-single rep 1 counts [[86, 0, 7296]] CPU 1.6994520079999997 max E err 1.5321126526122637e-14
+grouped-single rep 2 counts [[86, 0, 7296]] CPU 1.6571755110000002 max E err 1.5321126526122637e-14
+grouped-single median 1.6994520079999997
+grouped-two input 9.947598300641403e-14
+grouped-two 64 cpu 0.09337530999999988 full,step,near [[1, 0, 64], [1, 0, 64]]
+grouped-two 920 cpu 0.26639114400000086 full,step,near [[5, 0, 919], [5, 0, 919]]
+grouped-two fresh neighbor check 14 9.947598300641403e-14
+grouped-two 1830 cpu 0.41677176399999993 full,step,near [[4, 0, 1830], [4, 0, 1830]]
+grouped-two rep 0 counts [[86, 0, 7296], [86, 0, 7296]] CPU 3.3863347799999985 max E err 1.2656585900817242e-14
+grouped-two rep 1 counts [[86, 0, 7296], [86, 0, 7296]] CPU 3.5186989739999994 max E err 1.2656585900817242e-14
+grouped-two rep 2 counts [[86, 0, 7296], [86, 0, 7296]] CPU 4.965079122000001 max E err 1.2656585900817242e-14
+grouped-two median 3.5186989739999994

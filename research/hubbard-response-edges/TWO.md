@@ -35,6 +35,10 @@ The packed two-position host [passed the reference check](logpsi.json) on **128 
 
 The tested instance SHA-256 was `673849f45f1ae0468401cf99afb5808c2e46b4f1bb5d98568115482f53ce06d0`. Reference fixture SHA-256 `94134c796a93027b4f87f3519e38e5978469e15d24a692d82438e68b7055681f`. The fixture can be regenerated with [reference.py](reference.py) and the numeric archives. The translated archive has SHA-256 `31d19590a37189efb35168eb2e14b163300eccb5bb6c813b10111680dc05f7fb`.
 
+## Faster version of the same state
+
+For full verification use the [grouped implementation and checks](GROUPED.md). This page reproduces the original two-term baseline. The faster version improves how connected configurations share a parent. The wavefunction is the same.
+
 ## Reproduce the state
 
 From this study's folder on Linux with g++ and the compatible NumPy wheel, run

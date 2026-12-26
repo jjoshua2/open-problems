@@ -12,7 +12,7 @@ On the 3×3 torus with 2+2 electrons the lowest spin changes at U/t ≈ 3.742697
 
 The [bounded local-energy test](research/hubbard-response-edges/README.md) lowered the shift-summed 6×16 and single 6×32 states by **0.000432(39)** and **0.000376(49)** per site on paired held-out chains. The [one-hop comparison and small-step proof](research/hubbard-response-edges/THEORY.md) make the research test inexpensive. The exact amplitude remains expensive to score. A tilt of the tied free orbitals was inconclusive. A local fit to 22 features gained only on the training data. The table below keeps the submitted values.
 
-**First full verification target** — [two adjacent stripe positions on 6×32](research/hubbard-response-edges/TWO.md). With the #287 weights unchanged, the paired gain was **0.000179(31)** per site. Both seeds cleared three standard errors. The larger eight-position estimate, 0.000427(98), missed that threshold on one seed. These alternatives were measured separately from the bounded step.
+**First full verification target** — [two adjacent stripe positions on 6×32](research/hubbard-response-edges/TWO.md). With the #287 weights unchanged, the paired gain was **0.000179(31)** per site. Both seeds cleared three standard errors. The larger eight-position estimate, 0.000427(98), missed that threshold on one seed. These alternatives were measured separately from the bounded step. The [grouped builder and verification commands](research/hubbard-response-edges/GROUPED.md) avoid repeated matrix builds on shared hopping configurations.
 
 ## The short version
 
