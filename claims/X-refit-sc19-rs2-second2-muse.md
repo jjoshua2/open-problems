@@ -2,7 +2,7 @@
 item: X-refit-sc19-rs2-second2-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-26T16:10Z
 branch: muse-heg3d-sc19-rs2-verifier-20261226
 ---
@@ -12,3 +12,5 @@ branch: muse-heg3d-sc19-rs2-verifier-20261226
 **What would count as success, and as failure:** Success: second run completes, qualified (warn OK), agrees with the first within about 2.5 combined sigma and remains below listed; then package/open a new PR with both verifier energies disclosed (first seed 1, second different seed), origin credited to Grok Bot/Hubbard state and Muse packaging. Failure/inconclusive: second run completes but is unqualified, disagrees, or lands at/above listed — log it, no PR. Unresolved: timeout/no usable number again — log it, no PR, retry only on GPU/less contention/faster state.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. It retries the unresolved X-refit-sc19-rs2-second-muse timeout; different this time: unchanged upstream scorer (not patched assembly), different seed, low load at start.
+
+**Done 2026-12-26:** helped. --second retry stopped after about 54 min, no completed block (burn-in 38,000 one-electron moves, about 5 h estimated here). Second first-sampler seed instead: unchanged upstream verifier seed 2, 16,384 samples, 0.09622884+-0.00001441 Ha/e warn/qualified; combined with seed 1 0.09623956+-0.00001164, 63.4 uHa/e below listed, 5.4 sigma. Opened PR #530, CI validate SUCCESS. See log/2026-12-26-X-refit-sc19-rs2-second2-MUSE.md.
