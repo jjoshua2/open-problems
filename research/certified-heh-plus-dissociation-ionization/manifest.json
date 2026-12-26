@@ -1,0 +1,25 @@
+{
+  "status": "author exact pending independent peer",
+  "scope": "actual continuum HHe+ fixed-R Born-Oppenheimer electronic dissociation and vertical ionization interval, asymptotic separated allocation same molecule, H2 control only",
+  "files": {
+    "README.md": "8b4b6f73d721d6e9ccb62698f88df5e240ecf4c0",
+    "inputs.json": "41f4d359f901afe2facadf407cd9c1a40ab624f3",
+    "verify.js": "51829f6fc15d7d0edf41fb92f9971032339a0faa",
+    "rows.json": "c0de50f140014a25ae23bf6f80abf8217410ccc8",
+    "source-readbacks.json": "81ab8148bf3b79d8270b9a7c513d7c9846fdbe4a"
+  },
+  "prior": {
+    "molecularUpper": "66b5ea0ef55d63c9f3b30d025d97b889868ec949",
+    "prolateSupport": "226589ad774bd20278c99258f150c89f32616ab2",
+    "heliumProof": "bc4fdc3dc1ff983a9c25b6b5d731b477c7ecbd6a",
+    "heliumLowerArchive": "d9e317379c38695ef864b2d5d09114c7984a0d49"
+  },
+  "counts": {
+    "actualNew": 1,
+    "asymptoticRadii": 18,
+    "positive": 14,
+    "nonwins": 4
+  },
+  "supersedes": "1bde05e972206d73c5b6205cdef428de0839f2f8",
+  "note": "Helium prior archive SHA corrected in metadata only; no endpoint changes."
+}

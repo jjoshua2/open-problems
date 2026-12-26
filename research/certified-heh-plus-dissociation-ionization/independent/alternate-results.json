@@ -1,0 +1,333 @@
+{
+  "assignments": [
+    {
+      "up": 0,
+      "down": 0,
+      "n": [
+        2,
+        0,
+        0
+      ],
+      "cost": 4,
+      "L": "-72593116857504900905025819/25000000000000000000000000"
+    },
+    {
+      "up": 0,
+      "down": 1,
+      "n": [
+        1,
+        1,
+        0
+      ],
+      "cost": 6,
+      "L": "-5/2"
+    },
+    {
+      "up": 0,
+      "down": 2,
+      "n": [
+        1,
+        0,
+        1
+      ],
+      "cost": 14,
+      "L": "-2/1"
+    },
+    {
+      "up": 1,
+      "down": 0,
+      "n": [
+        1,
+        1,
+        0
+      ],
+      "cost": 6,
+      "L": "-5/2"
+    },
+    {
+      "up": 1,
+      "down": 1,
+      "n": [
+        0,
+        2,
+        0
+      ],
+      "cost": 8,
+      "L": "-1/1"
+    },
+    {
+      "up": 1,
+      "down": 2,
+      "n": [
+        0,
+        1,
+        1
+      ],
+      "cost": 16,
+      "L": "-1/2"
+    },
+    {
+      "up": 2,
+      "down": 0,
+      "n": [
+        1,
+        0,
+        1
+      ],
+      "cost": 14,
+      "L": "-2/1"
+    },
+    {
+      "up": 2,
+      "down": 1,
+      "n": [
+        0,
+        1,
+        1
+      ],
+      "cost": 16,
+      "L": "-1/2"
+    },
+    {
+      "up": 2,
+      "down": 2,
+      "n": [
+        0,
+        0,
+        2
+      ],
+      "cost": 24,
+      "L": "0/1"
+    }
+  ],
+  "channelCount": 6,
+  "ionAs": "754336590526",
+  "diss": {
+    "lower": "563648906070099094974181/25000000000000000000000000",
+    "upper": "1606398686296266150801393123835940558791403/3451777965382951200969212793211000000000000",
+    "lower12": "22545956242",
+    "upper12": "465382971445"
+  },
+  "ions": [
+    {
+      "id": "Molecule/HHe-R1.4632_q1_s0_none",
+      "h0": "-2713753/1000000",
+      "hU12": "-2713752595851",
+      "nuc": "2500/1829",
+      "ion": [
+        "1579384771056",
+        "2022221861736"
+      ],
+      "proofPrior": [
+        "C0",
+        "G",
+        "eps",
+        "U"
+      ]
+    },
+    {
+      "id": "Hchain/chain_2_O_R1.4_none",
+      "h0": "-12842693/10000000",
+      "hU12": "-1284269242342",
+      "nuc": "5/7",
+      "ion": [
+        "585118062851",
+        "865586008905"
+      ],
+      "proofPrior": [
+        "C0",
+        "G",
+        "eps",
+        "U"
+      ]
+    }
+  ],
+  "asymptotic": [
+    {
+      "R": "1829/1250",
+      "IMS": "18454483212884",
+      "gap": "-10764947059511",
+      "bothHeWithinHalfRLower": "0",
+      "coarseUniformBadLower": "0",
+      "strictGain": false,
+      "positive": false,
+      "limitingChannel": "0,0,2"
+    },
+    {
+      "R": "5/1",
+      "IMS": "1580408163266",
+      "gap": "-1096275654372",
+      "bothHeWithinHalfRLower": "0",
+      "coarseUniformBadLower": "0",
+      "strictGain": false,
+      "positive": false,
+      "limitingChannel": "1,0,1"
+    },
+    {
+      "R": "10/1",
+      "IMS": "395102040817",
+      "gap": "-96275654372",
+      "bothHeWithinHalfRLower": "0",
+      "coarseUniformBadLower": "0",
+      "strictGain": false,
+      "positive": false,
+      "limitingChannel": "1,0,1"
+    },
+    {
+      "R": "15/1",
+      "IMS": "175600907030",
+      "gap": "237057678961",
+      "bothHeWithinHalfRLower": "0",
+      "coarseUniformBadLower": "0",
+      "strictGain": false,
+      "positive": false,
+      "limitingChannel": "1,0,1"
+    },
+    {
+      "R": "20/1",
+      "IMS": "98775510205",
+      "gap": "303724345628",
+      "bothHeWithinHalfRLower": "16293838461",
+      "coarseUniformBadLower": "0",
+      "strictGain": true,
+      "positive": true,
+      "limitingChannel": "1,1,0"
+    },
+    {
+      "R": "25/1",
+      "IMS": "63216326531",
+      "gap": "323724345628",
+      "bothHeWithinHalfRLower": "310474082209",
+      "coarseUniformBadLower": "0",
+      "strictGain": true,
+      "positive": true,
+      "limitingChannel": "1,1,0"
+    },
+    {
+      "R": "30/1",
+      "IMS": "43900226758",
+      "gap": "337057678961",
+      "bothHeWithinHalfRLower": "474174388678",
+      "coarseUniformBadLower": "0",
+      "strictGain": true,
+      "positive": true,
+      "limitingChannel": "1,1,0"
+    },
+    {
+      "R": "35/1",
+      "IMS": "32253227822",
+      "gap": "346581488485",
+      "bothHeWithinHalfRLower": "577187625491",
+      "coarseUniformBadLower": "0",
+      "strictGain": true,
+      "positive": true,
+      "limitingChannel": "1,1,0"
+    },
+    {
+      "R": "40/1",
+      "IMS": "24693877552",
+      "gap": "353724345628",
+      "bothHeWithinHalfRLower": "647482908394",
+      "coarseUniformBadLower": "0",
+      "strictGain": true,
+      "positive": true,
+      "limitingChannel": "1,1,0"
+    },
+    {
+      "R": "50/1",
+      "IMS": "15804081633",
+      "gap": "363724345628",
+      "bothHeWithinHalfRLower": "736602504660",
+      "coarseUniformBadLower": "0",
+      "strictGain": true,
+      "positive": true,
+      "limitingChannel": "1,1,0"
+    },
+    {
+      "R": "60/1",
+      "IMS": "10975056690",
+      "gap": "370391012295",
+      "bothHeWithinHalfRLower": "790379029785",
+      "coarseUniformBadLower": "0",
+      "strictGain": true,
+      "positive": true,
+      "limitingChannel": "1,1,0"
+    },
+    {
+      "R": "80/1",
+      "IMS": "6173469388",
+      "gap": "378724345628",
+      "bothHeWithinHalfRLower": "851677162991",
+      "coarseUniformBadLower": "634583128924",
+      "strictGain": true,
+      "positive": true,
+      "limitingChannel": "1,1,0"
+    },
+    {
+      "R": "100/1",
+      "IMS": "3951020409",
+      "gap": "383724345628",
+      "bothHeWithinHalfRLower": "885461996589",
+      "coarseUniformBadLower": "784262306635",
+      "strictGain": true,
+      "positive": true,
+      "limitingChannel": "1,1,0"
+    },
+    {
+      "R": "150/1",
+      "IMS": "1756009071",
+      "gap": "390391012295",
+      "bothHeWithinHalfRLower": "927194338901",
+      "coarseUniformBadLower": "894883060292",
+      "strictGain": true,
+      "positive": true,
+      "limitingChannel": "1,1,0"
+    },
+    {
+      "R": "200/1",
+      "IMS": "987755103",
+      "gap": "393724345628",
+      "bothHeWithinHalfRLower": "946694291742",
+      "coarseUniformBadLower": "930898673734",
+      "strictGain": true,
+      "positive": true,
+      "limitingChannel": "1,1,0"
+    },
+    {
+      "R": "300/1",
+      "IMS": "439002268",
+      "gap": "397057678961",
+      "bothHeWithinHalfRLower": "965314017759",
+      "coarseUniformBadLower": "959139528749",
+      "strictGain": true,
+      "positive": true,
+      "limitingChannel": "1,1,0"
+    },
+    {
+      "R": "500/1",
+      "IMS": "158040817",
+      "gap": "399724345628",
+      "bothHeWithinHalfRLower": "979590833269",
+      "coarseUniformBadLower": "977570814507",
+      "strictGain": true,
+      "positive": true,
+      "limitingChannel": "1,1,0"
+    },
+    {
+      "R": "1000/1",
+      "IMS": "39510205",
+      "gap": "401724345628",
+      "bothHeWithinHalfRLower": "989944572072",
+      "coarseUniformBadLower": "989472885288",
+      "strictGain": true,
+      "positive": true,
+      "limitingChannel": "1,1,0"
+    }
+  ],
+  "controls": {
+    "positive": 14,
+    "nonwins": 4,
+    "sourceChecks": 6,
+    "priorProlateAll8": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "status": "independent PASS",
+  "author": "bd7efac0f9b5236fbad6345a0270512a316ea9a0",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "427e02e0356f0594a739f0cdb089343a971a2a20",
+    "alternate.js": "1bbeb7beb254171d894534802b08f510db943851",
+    "alternate-results.json": "8f391c751a79b0c1fb16f4936017b05086e96f0b",
+    "source.json": "66c08ee5d9416d2c92ac257aa64be26c84b6c649",
+    "prior-inputs.json": "fdfbefc9dcb5205f8b2027e47db409cf74db9cab",
+    "negative-controls.json": "81b89b76bf37e96181c58a89c6d420b75f3512b3"
+  },
+  "counts": {
+    "sources": 6,
+    "labeledAssignments": 9,
+    "countGroups": 6,
+    "actual": 1,
+    "H2control": 1,
+    "asymptoticControls": 18,
+    "positive": 14,
+    "nonwins": 4,
+    "malformed": 3
+  },
+  "authorReplay": true
+}

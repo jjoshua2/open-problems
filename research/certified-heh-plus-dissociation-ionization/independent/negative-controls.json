@@ -1,0 +1,17 @@
+[
+  {
+    "name": "roundedR",
+    "rejected": true,
+    "reason": "exact R"
+  },
+  {
+    "name": "alteredProlate",
+    "rejected": true,
+    "reason": "prior Molecule/HHe-R1.4632_q1_s0_none"
+  },
+  {
+    "name": "missingEscape",
+    "rejected": true,
+    "reason": "Cannot read properties of undefined (reading 'fragmentFloor')"
+  }
+]

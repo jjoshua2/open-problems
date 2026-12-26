@@ -1,0 +1,162 @@
+{
+  "official": [
+    {
+      "id": "Atom/He_q0_s0_none",
+      "ref": "main",
+      "sha": "2c7361465083b2f452f5d00c21baf45e96df6a99",
+      "params": {
+        "element": "He",
+        "Z": 2,
+        "charge": 0,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none"
+      }
+    },
+    {
+      "id": "Atom/He_q0_s0_none",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "2c7361465083b2f452f5d00c21baf45e96df6a99",
+      "params": {
+        "element": "He",
+        "Z": 2,
+        "charge": 0,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none"
+      }
+    },
+    {
+      "id": "Molecule/HHe-R1.4632_q1_s0_none",
+      "ref": "main",
+      "sha": "d2593f7b84f0c871428bff46ee9bc7200e605201",
+      "params": {
+        "formula": "HHe",
+        "name": "helium hydride cation",
+        "charge": 1,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "He",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              1.4632
+            ]
+          }
+        ],
+        "geometry_source": "arXiv:2612.17078 App. A 1 b: 'at nuclei distance R = 1.4632 bohr' (Fig. 3: He at z = -R/2, H at z = +R/2)"
+      }
+    },
+    {
+      "id": "Molecule/HHe-R1.4632_q1_s0_none",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "d2593f7b84f0c871428bff46ee9bc7200e605201",
+      "params": {
+        "formula": "HHe",
+        "name": "helium hydride cation",
+        "charge": 1,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "He",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              1.4632
+            ]
+          }
+        ],
+        "geometry_source": "arXiv:2612.17078 App. A 1 b: 'at nuclei distance R = 1.4632 bohr' (Fig. 3: He at z = -R/2, H at z = +R/2)"
+      }
+    },
+    {
+      "id": "Hchain/chain_2_O_R1.4_none",
+      "ref": "main",
+      "sha": "e9c58cb7f331dda7cbec8119559f5a449a1b4a91",
+      "params": {
+        "N_up": 1,
+        "N_dn": 1,
+        "R": 1.4,
+        "basis": "none"
+      }
+    },
+    {
+      "id": "Hchain/chain_2_O_R1.4_none",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "e9c58cb7f331dda7cbec8119559f5a449a1b4a91",
+      "params": {
+        "N_up": 1,
+        "N_dn": 1,
+        "R": 1.4,
+        "basis": "none"
+      }
+    }
+  ],
+  "activeSha": "6775dbcfbf8f7bfc832b4fc57c59aeb7cecf6c77",
+  "active": [
+    "Atom/He_q0_s0_none,-72593116857504900905025819/25000000000000000000000000,-72593116857504900905025819/25000000000000000000000000,-2.903724674300196,-2.903724674300196,1,ATOM-HE-ANGULAR-LAPLACE-TEMPLE,\"ready, exact independent replay; historical stronger bound not reproduced\",Helium angular-tail refinement and positive Laplace spectral gap (2026-12-25 UTC),5857,5,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L5857",
+    "Hchain/chain_2_O_R1.4_none,-1435569536961/2000000000000,-1435569536961/1000000000000,-0.7177847684805,-1.435569536961,2,MOLECULE-TWO-CENTER-PROJECTOR,\"ready, original stronger continuum floor; independent exact replay\",Two-center continuum spectral projector and positive pair kernel (3 stronger floors; 2026-12-25),5926,3,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L5926",
+    "Molecule/HHe-R1.4632_q1_s0_none,-3369107317073/2000000000000,-3369107317073/1000000000000,-1.6845536585365,-3.369107317073,2,MOLECULE-TWO-CENTER-PROJECTOR,\"ready, original stronger continuum floor; independent exact replay\",Two-center continuum spectral projector and positive pair kernel (3 stronger floors; 2026-12-25),5925,3,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L5925"
+  ],
+  "upperSha": "c88adaa0b74654ef2b620a2cda051299a3eec780",
+  "upper": [],
+  "priorPaths": [
+    {
+      "path": "research/certified-two-center-projector/README.md",
+      "sha": "07330de7738286cd1cd90fee720b8772e909bd56",
+      "encoding": "utf-8",
+      "len": 73
+    },
+    {
+      "path": "research/certified-two-center-projector/proof.tar.gz"
+    },
+    {
+      "path": "research/certified-helium-angular-laplace/README.md"
+    },
+    {
+      "path": "research/certified-helium-angular-laplace/proof.tar.gz",
+      "sha": "d9e317379c38695ef864b2d5d09114c7984a0d49",
+      "encoding": "base64",
+      "len": 881694
+    },
+    {
+      "path": "research/certified-helium-angular-observables/README.md",
+      "sha": "bc4fdc3dc1ff983a9c25b6b5d731b477c7ecbd6a",
+      "encoding": "utf-8",
+      "len": 61
+    },
+    {
+      "path": "research/certified-hhe-orbital-he-side/independent/rows.json",
+      "sha": "226589ad774bd20278c99258f150c89f32616ab2",
+      "encoding": "utf-8",
+      "len": 1
+    },
+    {
+      "path": "research/certified-two-electron-molecular-pair-avoidance/rows.json",
+      "sha": "66b5ea0ef55d63c9f3b30d025d97b889868ec949",
+      "encoding": "utf-8",
+      "len": 1
+    }
+  ]
+}
