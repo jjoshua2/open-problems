@@ -7472,3 +7472,11 @@ Exact full continuum dilation at fixed neutral H chain length, unit geometry and
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Molecule/HMg-R3.26866_q0_s1_none | -127250151/6500000 Ha/e | -127250151/500000 | MOLECULE-SHORT-RADIAL-IMS | ready; independently audited full continuum fixed-species lower |
+
+## Prospective symmetric homonuclear radial-inverse IMS continuum lower improvement (2026-12-26 UTC)
+
+[Author proof and matched controls](research/certified-n2-homonuclear-radial-ims/README.md), [independent exact PASS](research/certified-n2-homonuclear-radial-ims/independent/INDEPENDENT_AUDIT.md), [predeclared selection](research/certified-n2-homonuclear-radial-ims/preregistered_selection.json). One strict actual N2 long-separation lower (R=32/5 bohr, neutral fixed7↑7↓): full continuum radial inverse external attraction envelope with symmetric midpoint and width R/8, eta=.05 paid for each electron, intra/cross exact n3 reserve. Exact total−141.114053 Ha improves prior by12.262476889319, exact matched cross gain10053/7600. Uniform same-cut and eta-paid no-reserve controls fail, three selected-cut diagonal surrogate ceilings below prior strongest; not actual physical upper or whole-family obstruction. All source, fixed species, radial and core/IMS arithmetic independently verified. Nominal VMC−109.17857 stronger, no global record, actual charge/spin, binding or phase claim.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/N2-R6.4_q0_s0_none | -141114053/14000000 Ha/e | -141114053/1000000 | MOLECULE-HOMO-RADIAL-IMS | ready; independently audited full continuum fixed-species lower |

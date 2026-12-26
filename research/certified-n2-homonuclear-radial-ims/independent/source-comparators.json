@@ -1,0 +1,183 @@
+{
+  "source": [
+    {
+      "id": "N2-R6.4_q0_s0_none",
+      "sha": "742e1812685037b71c13e478346e2ceae1fd2e77",
+      "coords": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "6.4"
+        ]
+      ],
+      "params": {
+        "formula": "N2",
+        "charge": 0,
+        "N_up": 7,
+        "N_dn": 7,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "N",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "N",
+            "r": [
+              0,
+              0,
+              6.4
+            ]
+          }
+        ],
+        "geometry_source": "arXiv:2610.12985 SI: N2 bond length 6.4000 a0 (point 31 of the 32-point grid 1.6 + 4.8k/31 a0, printed to 4 decimals)"
+      }
+    },
+    {
+      "id": "N2-R4.0774_q0_s0_none",
+      "sha": "e2f183e2f72e5ea1f8d92def716e07cc5e0e739a",
+      "coords": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "4.07741935483871"
+        ]
+      ],
+      "params": {
+        "formula": "N2",
+        "charge": 0,
+        "N_up": 7,
+        "N_dn": 7,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "N",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "N",
+            "r": [
+              0,
+              0,
+              4.07741935483871
+            ]
+          }
+        ],
+        "geometry_source": "arXiv:2610.12985 SI: N2 bond length 4.0774 a0 (point 16 of the 32-point grid 1.6 + 4.8k/31 a0, printed to 4 decimals)"
+      }
+    },
+    {
+      "id": "Be2-R4.64873_q0_s0_none",
+      "sha": "0aa91002f088316032b9c9c4c4bcd15bc3b9cf2e",
+      "coords": [
+        [
+          "-2.324363133215026",
+          "0",
+          "0"
+        ],
+        [
+          "2.324363133215026",
+          "0",
+          "0"
+        ]
+      ],
+      "params": {
+        "formula": "Be2",
+        "name": "Be2",
+        "charge": 0,
+        "N_up": 4,
+        "N_dn": 4,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "Be",
+            "r": [
+              -2.324363133215026,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "Be",
+            "r": [
+              2.324363133215026,
+              0,
+              0
+            ]
+          }
+        ],
+        "geometry_source": "DeepQMC 0.1.1 data/systems.toml [Be2] (ångström, converted × 1/0.52917721092): [Be2]; coords = [[-1.230, 0.0, 0.0], [1.230, 0.0, 0.0]]; charges = [4, 4]; charge = 0; spin = 0"
+      }
+    },
+    {
+      "id": "Li2-R5.051_q0_s0_none",
+      "sha": "54d86f9ac51ed6074babd044d1acd7236bd52fe7",
+      "coords": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "5.051"
+        ]
+      ],
+      "params": {
+        "formula": "Li2",
+        "name": "Li2",
+        "charge": 0,
+        "N_up": 3,
+        "N_dn": 3,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "Li",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "Li",
+            "r": [
+              0,
+              0,
+              5.051
+            ]
+          }
+        ],
+        "geometry_source": "arXiv:1909.02487 (PRR 2, 033429): bond length 5.051 a0 (Table II)"
+      }
+    }
+  ],
+  "live": {
+    "sha": "19b0a9bdb9d354e0634a3d242186d651db6f383b",
+    "rows": [
+      "Molecule/N2-R6.4_q0_s0_none,-153376529889319/14000000000000,-153376529889319/1000000000000,-10.955466420665642,-153.376529889319,14,MOLECULE-SQUARED-RADIUS-HOMO72,\"ready, original exact continuum proof; independently audited\",72 stronger homonuclear continuum bounds (2026-12-25 UTC),6748,5,acb8d1041b4b786968eb438128143dd24da4c69d,https://github.com/jjoshua2/open-problems/blob/43302ae2d065dc3dd116ee1722a46fb16ba2063b/CERTIFIED_LOWER_BOUNDS.md#L6748",
+      "Molecule/N2-R4.0774_q0_s0_none,-4290294529093/400000000000,-30032061703651/200000000000,-10.7257363227325,-150.160308518255,14,MOLECULE-SQUARED-RADIUS-HOMO72,\"ready, original exact continuum proof; independently audited\",72 stronger homonuclear continuum bounds (2026-12-25 UTC),6731,5,acb8d1041b4b786968eb438128143dd24da4c69d,https://github.com/jjoshua2/open-problems/blob/43302ae2d065dc3dd116ee1722a46fb16ba2063b/CERTIFIED_LOWER_BOUNDS.md#L6731",
+      "Molecule/Be2-R4.64873_q0_s0_none,-38186349178507/8000000000000,-38186349178507/1000000000000,-4.773293647313375,-38.186349178507,8,MOLECULE-SQUARED-RADIUS-HOMO72,\"ready, original exact continuum proof; independently audited\",72 stronger homonuclear continuum bounds (2026-12-25 UTC),6679,7,acb8d1041b4b786968eb438128143dd24da4c69d,https://github.com/jjoshua2/open-problems/blob/43302ae2d065dc3dd116ee1722a46fb16ba2063b/CERTIFIED_LOWER_BOUNDS.md#L6679",
+      "Molecule/Li2-R5.051_q0_s0_none,-1637016444681/500000000000,-4911049334043/250000000000,-3.274032889362,-19.644197336172,6,MOLECULE-SQUARED-RADIUS-HOMO72,\"ready, original exact continuum proof; independently audited\",72 stronger homonuclear continuum bounds (2026-12-25 UTC),6711,6,acb8d1041b4b786968eb438128143dd24da4c69d,https://github.com/jjoshua2/open-problems/blob/43302ae2d065dc3dd116ee1722a46fb16ba2063b/CERTIFIED_LOWER_BOUNDS.md#L6711"
+    ]
+  }
+}

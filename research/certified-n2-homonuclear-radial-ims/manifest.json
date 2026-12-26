@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "scope": "prospective four actual homonuclear heldouts, one N2 R6.4 continuum lower gain, three exact selected-cut surrogate nonwins; independent peer pending",
+  "files": {
+    "verify.js": "7a180fc2c567fd1039364ffc00ce04dcb9a040e3",
+    "radial_exact.json": "946240c05cd9f68ac236086b95aedf939a651557",
+    "core_exact.json": "56de1c4ec531b0fc68184b65afb741f2bc0a7f00",
+    "n2_and_matched_controls.json": "c0d61ea3761bda131a54cccdcb5ef9de4bd1d88f",
+    "negative_witnesses.json": "59a1d819e941a04d66aa34abf255881c64593d42",
+    "official_sources.json": "adacb45deac21dfb1aa8608f0ee143ce23dc5bb0",
+    "geometry.json": "776d87d16e9a8b2b142b1fae03a7b8835e046dc3",
+    "comparators.json": "169d300670df932e9b9f56c50f3ee4a14f800c3a",
+    "numeric_screen.js": "a87f82b8e19cb28a21729386470087626006917c",
+    "numeric_screen.json": "1459b02df6418bd3c808c038da07f800adea9b57",
+    "preregistered_selection.json": "2dc72bf5e0cbf85b69e4388bbf5cf1a5369f4b2b",
+    "README.md": "67aac0e9efbab760e756c7f99dfbfb7e2ba9e981",
+    "LICENSE.source": "b4ef87f2b60a214ca3eb2819f899940fb1ef0c2b"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "scope": "Independent full exact PASS N2 symmetric radial inverse IMS lower and three selected surrogate nonwins",
+  "author": "98d6af9cd832b6690f25cc1329863ba33c84aacf",
+  "priorCore": "6986f8d63f71061773df164477c364ea4fb45441",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "2d6c759232fa5aa484551217aaf70293014892c8",
+    "radial-alt.js": "1f85ccb3ad9e307ad910aac95d22dcf3c628cc83",
+    "radial-alt-rows.json": "b65c3943de63b7be51e85d43115e953edf966d8d",
+    "core-alt.js": "9ad872d5b183e4bf0e7a3e0c6c3beb1e82dcd63d",
+    "core-alt-rows.json": "efd7eecd432c1f3812f62d92a8f8fc6ee3ce7c45",
+    "ims-alt.js": "8cce19759427a3a74f71034efbbed84aa8679bda",
+    "ims-alt-rows.json": "d395203ca52274d462dce1dc50df9b32fc8c7d46",
+    "source-comparators.json": "bcef02e6c96f78e61f440934a717d7a7a7314bcd",
+    "numeric-selection.json": "8ee804b924d179283264a9ff2891f36802b3c7b1"
+  }
+}

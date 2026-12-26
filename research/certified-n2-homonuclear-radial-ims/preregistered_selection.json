@@ -1,0 +1,10 @@
+{
+  "scope": "prospective homonuclear symmetry heldout radial reserve; no numeric outcomes examined",
+  "ids": [
+    "N2-R6.4_q0_s0_none",
+    "N2-R4.0774_q0_s0_none",
+    "Be2-R4.64873_q0_s0_none",
+    "Li2-R5.051_q0_s0_none"
+  ],
+  "rule": "same full n3 pair+radial external envelope as MgH. Fixed midpoint c=R/2, w=R/8, symmetric eta common both centers in predeclared {.05,.1,.2,.4} Ha; same charge-specific pair weights t1=3/20,t2=1/40 all, no asymmetry or cut optimization; x=Zr grid1/4 to40, exact raw geometry. Numeric max full regional count minimum chooses eta; exact selected certificate if ≥.1 Ha active gain, otherwise fixed-selected diagonal ceiling witness; controls uniform same cut, eta-paid no reserve, matched no cross, all eta screens. No active overlap."
+}
