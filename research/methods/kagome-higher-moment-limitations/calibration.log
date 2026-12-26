@@ -1,0 +1,4 @@
+off-list ring6 literal moment difference norm bound 39/8 first coefficients [(0, '0'), (1, '9/32'), (2, '3/16'), (3, '69/256'), (4, '141/128'), (5, '-1449/1024'), (6, '4143/512'), (7, '-79557/4096'), (8, '132063/2048'), (9, '-2877921/16384')]
+off-list ring6 beta 1/4 third moment difference interval -0.06263350153487357 -0.06263350153487357 direction three<alternating
+off-list ring6 beta 1/2 third moment difference interval -0.10272579088628378 -0.10272579088628378 direction three<alternating
+off-list ring6 beta 1 third moment difference interval -0.08514390529754683 -0.08514390529754683 direction three<alternating

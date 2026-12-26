@@ -1,0 +1,11 @@
+D words/triangle cap 10368 27 support counts Counter({4: 9504, 2: 864})
+Tr D 0 Tr H D 0
+Tr H² D 0 h2 support 205093
+space group orbits 30 nonzero 30 sym cap 27
+Tr H³ D 0
+Tr H⁴ D 9/16
+Sdiff words 2592 cap 18 tr0,1,2 0 0 0
+Sdiff orbits 12 nonzero 12 tr3 0
+Sdiff tr4 0
+D frob2 89/768 H tr4 77355/16
+beta0 1/200000000 D_lower_at_beta0 3/819200000000000000000000000000000000 nu2_threshold 3697842585600000000000000000000000000000000 Matsubara_index_at_beta0 1602481276022
