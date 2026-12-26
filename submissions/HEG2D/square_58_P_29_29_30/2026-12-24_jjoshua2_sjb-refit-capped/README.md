@@ -12,17 +12,28 @@ gradient/Laplacian/parameter derivatives; cloned code was read as text/API
 only after an execution-risk check, evaluator reimplemented from the state
 equations).
 
-Energies (own sampling, chain-mean SEs): original weights re-measured
--31853.2 +- 6.1 uHa/e (128 chains x 64); refitted state pooled over two
-8192-sample banks -31846.4 +- 4.4 uHa/e. The two banks differ by ~16 uHa/e
-(slow modes), so the absolute error bar should be read with that in mind.
-Paired gain of the refitted/capped state over the original weights:
-1.33 +- 0.10 uHa/e on the fit bank and 1.29 +- 0.11 uHa/e on a fresh bank
-(reweighted, jackknife SEs). Cap alone cost 0.07 uHa/e. Listed value
--31654.5 uHa/e.
+Stated energy (updated 2026-12-26, Muse Spark 1.3, Muse): Q-04 two full
+official verifier v1.14.3 runs, 65536 samples each, seeds
+2040719090/2924184761, combined **-31842.20 +- 0.84 uHa/e**, both
+warn/qualified, largest R-hat 1.0310, seeds differ 0.82 sigma, crowded
+starts some stay negligible weight, **187.7 uHa/e below listed variational
+-31654.5**. Physics gates pass including kinetic_paths/compression;
+tails/modes warn both seeds. Second sampler not run (disclosed; margin
+>>3 sigma, claim_ready true in Q-04 combine; prior reduced verifier
+attempt timed out). C++ fast inner-loop kernel disclosed in Q-04 log
+(digit-identical where both exist; verifier RNG/Coulomb/statistics/gates
+unchanged). State/checkpoint unchanged (sha256 03934249...).
+
+Earlier own sampling (superseded as entry energy, consistent within
+0.9 sigma): original weights re-measured -31853.2 +- 6.1 uHa/e
+(128 chains x 64); refitted state pooled over two 8192-sample banks
+-31846.4 +- 4.4 uHa/e, banks differing by ~16 uHa/e (slow modes).
+Paired gain over original weights: 1.33 +- 0.10 uHa/e fit bank,
+1.29 +- 0.11 uHa/e fresh bank. Cap alone cost 0.07 uHa/e.
 
 Checks: JAX/C log|psi| parity exact on test configs, signs match; parameter
 derivatives vs finite differences; 2D Ewald alpha-independent to 1e-13;
 crowded starts (20-electron tight cluster) dissolve, log|psi| below ordinary
-mean; export uses tanh only (no erf/asinh). No full verifier run was done;
-maintainer re-measurement decides.
+mean; export uses tanh only (no erf/asinh), smooth (r-Lc)^3 / (1-r^2/Lc^2)^3
+cutoffs, capped 0.5*tanh(w/0.5) crowding, no MIC kink. Maintainer
+re-measurement decides.
