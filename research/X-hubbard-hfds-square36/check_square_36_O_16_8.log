@@ -1,0 +1,6 @@
+generic_local_energy signature: (system, model, variables, x, chunk: 'int' = 64)
+Hubbard/square_36_O_16_8 nh 8 configs 128 connected per config 129
+max |Im E_loc| = 8.644076761424736e-12
+E_loc[:5] = [ 87.27230118  65.44359387  64.74516298 562.6195472   67.55072475]
+mean E_loc on random configs = 608.4874877731422
+brute-force vs verifier-connection E_loc: max abs diff = 2.5124791136477143e-11  max |Im brute| = 3.046800122702082e-13

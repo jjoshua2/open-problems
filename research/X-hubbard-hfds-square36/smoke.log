@@ -1,0 +1,7 @@
+start Hubbard/square_36_P_24_4 nh=8 width=32 chains=256 npar=23888 step0=0
+step 0 E 8648668824.13170 err 202381435519.58136 var 10485310833399417259687936.0000 acc 0.134 t 5s
+step 5 E 9.51214 err 0.35419 var 32.1158 acc 0.124 t 21s
+step 10 E 9.24479 err 0.32702 var 27.3766 acc 0.126 t 38s
+step 11 E 9.17605 err 0.32954 var 27.8012 acc 0.124 t 42s
+done
+exit 0
