@@ -1,0 +1,35 @@
+{
+  "status": "independent PASS corrected",
+  "author": "a28d43fbea47455c3ce2211820597ee1687c7d91",
+  "original": "7c26f14803809179c248d9a1d8a181f194675f71",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "4175929d7d7adfee4fd095653e7cfd04b4fea06d",
+    "alternate.js": "f419cb6fad222c8e8878ed13bb12c11e33cd9fad",
+    "literal-controls.js": "6eed553348c322e10d1033c31692e96434ba3bbd",
+    "literal-controls.json": "fa9876c7e16b5a53291613321d36278e27adf4cc",
+    "finite-alternate.json": "4559a803fca095a8e0880ef636663d87e218ba9e",
+    "alternate-rows.json": "4199f32fa2014daff4c2f5730da5bdb7f88dbb94",
+    "source-prior-readback.json": "aa2df2d5e0d9e2fa91ea9dcded643d25da5b5bb7",
+    "correction-audit.json": "8306c0e9a77265dd4fb0fdd8f049296afff2a67a"
+  },
+  "counts": {
+    "finite": 5,
+    "TDL": 297,
+    "finitePositive": 2,
+    "TDLPositive": 235,
+    "upperStrict": 79,
+    "normUpperStrict": 79,
+    "weightedContrasts": 141,
+    "oldWeightedContrasts": 123,
+    "newWeighted": 18,
+    "normContrasts": 70,
+    "oldNormContrasts": 61,
+    "newNorm": 9
+  },
+  "correction": {
+    "successUpper": 7,
+    "normalizedLower": 3,
+    "contrastRows": 13,
+    "classificationChanges": 0
+  }
+}

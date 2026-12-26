@@ -1,0 +1,172 @@
+{
+  "TDL": [
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "ref": "main",
+      "expected": "3dd6eb4774895bd29df0fd5bf330c3fde195405c",
+      "sha": "3dd6eb4774895bd29df0fd5bf330c3fde195405c",
+      "rawEqual": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "expected": "3dd6eb4774895bd29df0fd5bf330c3fde195405c",
+      "sha": "3dd6eb4774895bd29df0fd5bf330c3fde195405c",
+      "rawEqual": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U1_w0.25_g0.1",
+      "ref": "main",
+      "expected": "1edec22e864d219845fe7466b662f0839c090f5e",
+      "sha": "1edec22e864d219845fe7466b662f0839c090f5e",
+      "rawEqual": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U1_w0.25_g0.1",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "expected": "1edec22e864d219845fe7466b662f0839c090f5e",
+      "sha": "1edec22e864d219845fe7466b662f0839c090f5e",
+      "rawEqual": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U3_w0.25_g0.1",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "expected": "161ad57010ebadf77a67ef42d3af527995928152",
+      "sha": "161ad57010ebadf77a67ef42d3af527995928152",
+      "rawEqual": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U2_w0.25_g0.1",
+      "ref": "main",
+      "expected": "4528b024d58a487f591e3c508972028e9506c1b3",
+      "sha": "4528b024d58a487f591e3c508972028e9506c1b3",
+      "rawEqual": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U2_w0.25_g0.1",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "expected": "4528b024d58a487f591e3c508972028e9506c1b3",
+      "sha": "4528b024d58a487f591e3c508972028e9506c1b3",
+      "rawEqual": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U3_w0.25_g0.1",
+      "ref": "main",
+      "expected": "161ad57010ebadf77a67ef42d3af527995928152",
+      "sha": "161ad57010ebadf77a67ef42d3af527995928152",
+      "rawEqual": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U4_w0.25_g0.1",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "expected": "29c6972c779ddd63eb8bf1ce1fc9fffad20a7f06",
+      "sha": "29c6972c779ddd63eb8bf1ce1fc9fffad20a7f06",
+      "rawEqual": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U5_w0.25_g0.1",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "expected": "7c9a0e2119927f53e8c04d71551181fcbf435854",
+      "sha": "7c9a0e2119927f53e8c04d71551181fcbf435854",
+      "rawEqual": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U4_w0.25_g0.1",
+      "ref": "main",
+      "expected": "29c6972c779ddd63eb8bf1ce1fc9fffad20a7f06",
+      "sha": "29c6972c779ddd63eb8bf1ce1fc9fffad20a7f06",
+      "rawEqual": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U5_w0.25_g0.1",
+      "ref": "main",
+      "expected": "7c9a0e2119927f53e8c04d71551181fcbf435854",
+      "sha": "7c9a0e2119927f53e8c04d71551181fcbf435854",
+      "rawEqual": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U6_w0.25_g0.1",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "expected": "058de1cba6f8053563c0601098bda81661223238",
+      "sha": "058de1cba6f8053563c0601098bda81661223238",
+      "rawEqual": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U7_w0.25_g0.1",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "expected": "994320142304c06f5a964ce248a98c256e0630b1",
+      "sha": "994320142304c06f5a964ce248a98c256e0630b1",
+      "rawEqual": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U6_w0.25_g0.1",
+      "ref": "main",
+      "expected": "058de1cba6f8053563c0601098bda81661223238",
+      "sha": "058de1cba6f8053563c0601098bda81661223238",
+      "rawEqual": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U7_w0.25_g0.1",
+      "ref": "main",
+      "expected": "994320142304c06f5a964ce248a98c256e0630b1",
+      "sha": "994320142304c06f5a964ce248a98c256e0630b1",
+      "rawEqual": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U9_w0.25_g0.1",
+      "ref": "main",
+      "expected": "caa69fe34b42d64d5cf539146df50a3032b7f9f2",
+      "sha": "caa69fe34b42d64d5cf539146df50a3032b7f9f2",
+      "rawEqual": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U8_w0.25_g0.1",
+      "ref": "main",
+      "expected": "fa10ab4b66b77ff10f2ce7cf1f1bc7ab778a8c9a",
+      "sha": "fa10ab4b66b77ff10f2ce7cf1f1bc7ab778a8c9a",
+      "rawEqual": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U8_w0.25_g0.1",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "expected": "fa10ab4b66b77ff10f2ce7cf1f1bc7ab778a8c9a",
+      "sha": "fa10ab4b66b77ff10f2ce7cf1f1bc7ab778a8c9a",
+      "rawEqual": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U9_w0.25_g0.1",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "expected": "caa69fe34b42d64d5cf539146df50a3032b7f9f2",
+      "sha": "caa69fe34b42d64d5cf539146df50a3032b7f9f2",
+      "rawEqual": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U10_w0.25_g0.1",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "expected": "50e964788318ca50a5eb443e4607841b457c525b",
+      "sha": "50e964788318ca50a5eb443e4607841b457c525b",
+      "rawEqual": true
+    },
+    {
+      "id": "HubbardHolstein/chain_inf_e1_U10_w0.25_g0.1",
+      "ref": "main",
+      "expected": "50e964788318ca50a5eb443e4607841b457c525b",
+      "sha": "50e964788318ca50a5eb443e4607841b457c525b",
+      "rawEqual": true
+    }
+  ],
+  "finite": [
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "id": "HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.353553",
+      "sha": "f4969297cf9fc5524e0f0d0e4294e9bb8e71930e",
+      "raw": "{\n  \"model\": \"HubbardHolstein\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 32,\n  \"boundary\": \"A\",\n  \"params\": {\n    \"t\": 1,\n    \"U\": 0.025,\n    \"w\": 0.5,\n    \"g\": 0.353553390593,\n    \"spinless\": false,\n    \"N_up\": 16,\n    \"N_dn\": 16\n  },\n  \"instance_id\": \"HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.353553\",\n  \"rows\": [\n    {\n      \"energy\": -49.472,\n      \"sigma\": null,\n      \"energy_variance\": null,\n      \"dof\": 32,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"DMET\",\n      \"ansatz\": null,\n      \"method_detail\": \"2-site impurity cluster, exact-diagonalization solver, phonon cutoff 8\",\n      \"method_as_published\": \"DMET (2-site cluster), 8 phonons\",\n      \"family\": \"other\",\n      \"bound_type\": \"approximate\",\n      \"bound_type_reason\": \"built on a fixed approximation (RPA, MP2, channel-truncated CC, or a transcorrelated Hamiltonian with its three-body term dropped); error of unknown sign (RULES.md 4; assigned during source reading)\",\n      \"reference\": \"Sandhoefer & Chan, Density matrix embedding theory for interacting electron-phonon systems, Phys. Rev. B 94, 085115 (2016), doi:10.1103/PhysRevB.94.085115, arXiv:1602.04195\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-11-26\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-26\",\n        \"method\": \"source text of arXiv:1602.04195 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; first reading (2026-11-16), full reading of the paper and of Ref. 22 (2026-11-25)\",\n        \"reported_as\": \"-1.546\",\n        \"note\": \"Table I, ω = 0.5, λ = 0.5, U = 0.025, column DMET Energy (32) (line 254); version read: the journal text (PRB 94, 085115, same Table I) and the arXiv text (sources/1602.04195.txt), 2026-11-25 | Eq. (1), lines 44-50: H = sum_<ij>,s t c+_is c_js + U sum n_i,up n_i,dn + w0 sum a+_i a_i + g sum n_i (a+_i + a_i), coupling to n_i, no zero-point term; lambda = 2 g^2 / w0 and all units t = 1 (line 190), so g = sqrt(lambda w0 / 2). Table I (lines 247-266): energies per site, phmax = 8; DMRG with open, DMET with antiperiodic boundaries and a 2-site impurity cluster (lines 193-197), DMET also on 504 sites (lines 210-212). Implied, not stated (RULES.md 8): (1) half filling. The g = 0, U -> infinity limit is called a Mott insulator (lines 206-209), and the DMRG reference energies are Fehske and Jeckelmann's (lines 186-187, 342), whose study of this chain is 'Metallicity in the half-filled Holstein-Hubbard model' (Ref. 22, EPL 84, 57001, energies 'at half-filling with Ne=N'). (2) the energy zero of Eq. (1), not of the shifted Eq. (2), which drops a constant of lambda/2 per site at half filling (3.2 at lambda = 6.4): the DMET and DMRG columns differ by 0.3 to 5.6 %, so they share one zero, and Fehske and Jeckelmann's Hamiltonian (EPL Eq. (1)) couples to n_i with no shift. No conversion.\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n"
+    },
+    {
+      "ref": "main",
+      "id": "HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.353553",
+      "sha": "f4969297cf9fc5524e0f0d0e4294e9bb8e71930e",
+      "raw": "{\n  \"model\": \"HubbardHolstein\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 32,\n  \"boundary\": \"A\",\n  \"params\": {\n    \"t\": 1,\n    \"U\": 0.025,\n    \"w\": 0.5,\n    \"g\": 0.353553390593,\n    \"spinless\": false,\n    \"N_up\": 16,\n    \"N_dn\": 16\n  },\n  \"instance_id\": \"HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.353553\",\n  \"rows\": [\n    {\n      \"energy\": -49.472,\n      \"sigma\": null,\n      \"energy_variance\": null,\n      \"dof\": 32,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"DMET\",\n      \"ansatz\": null,\n      \"method_detail\": \"2-site impurity cluster, exact-diagonalization solver, phonon cutoff 8\",\n      \"method_as_published\": \"DMET (2-site cluster), 8 phonons\",\n      \"family\": \"other\",\n      \"bound_type\": \"approximate\",\n      \"bound_type_reason\": \"built on a fixed approximation (RPA, MP2, channel-truncated CC, or a transcorrelated Hamiltonian with its three-body term dropped); error of unknown sign (RULES.md 4; assigned during source reading)\",\n      \"reference\": \"Sandhoefer & Chan, Density matrix embedding theory for interacting electron-phonon systems, Phys. Rev. B 94, 085115 (2016), doi:10.1103/PhysRevB.94.085115, arXiv:1602.04195\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-11-26\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-26\",\n        \"method\": \"source text of arXiv:1602.04195 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; first reading (2026-11-16), full reading of the paper and of Ref. 22 (2026-11-25)\",\n        \"reported_as\": \"-1.546\",\n        \"note\": \"Table I, ω = 0.5, λ = 0.5, U = 0.025, column DMET Energy (32) (line 254); version read: the journal text (PRB 94, 085115, same Table I) and the arXiv text (sources/1602.04195.txt), 2026-11-25 | Eq. (1), lines 44-50: H = sum_<ij>,s t c+_is c_js + U sum n_i,up n_i,dn + w0 sum a+_i a_i + g sum n_i (a+_i + a_i), coupling to n_i, no zero-point term; lambda = 2 g^2 / w0 and all units t = 1 (line 190), so g = sqrt(lambda w0 / 2). Table I (lines 247-266): energies per site, phmax = 8; DMRG with open, DMET with antiperiodic boundaries and a 2-site impurity cluster (lines 193-197), DMET also on 504 sites (lines 210-212). Implied, not stated (RULES.md 8): (1) half filling. The g = 0, U -> infinity limit is called a Mott insulator (lines 206-209), and the DMRG reference energies are Fehske and Jeckelmann's (lines 186-187, 342), whose study of this chain is 'Metallicity in the half-filled Holstein-Hubbard model' (Ref. 22, EPL 84, 57001, energies 'at half-filling with Ne=N'). (2) the energy zero of Eq. (1), not of the shifted Eq. (2), which drops a constant of lambda/2 per site at half filling (3.2 at lambda = 6.4): the DMET and DMRG columns differ by 0.3 to 5.6 %, so they share one zero, and Fehske and Jeckelmann's Hamiltonian (EPL Eq. (1)) couples to n_i with no shift. No conversion.\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "status": "corrected author exact replay, independent peer pending",
+  "scope": "actual11 HH TDL finite-cut and actual finite AP32 electronic independent-copy local (1,1) species filter, exact full-phonon canonical pressure and parity response, no phase/energy",
+  "files": {
+    "tdl-input.json": "20c8fb4df62b04943cd0a6dee5df8fd02f06e20f",
+    "prior-thermal-input.json": "6d95a07f636c8097b9670f96a917bc805a5b1e55",
+    "README.md": "088996c03e29914c4e7018b299c1cbf707e1f297",
+    "finite-pressure.js": "1e36b970444743f4d48c4299fb0285f0c08e55df",
+    "finite-pressure-rows.json": "a4e25c90a680aebf8e4fcfba0da8eba0a7fcfae4",
+    "joint-filter.js": "65dfbc5eb2c5b792a3a9ac09b6dd6f3c2b7136bc",
+    "rows.json": "0d2b76def8629fbd5d46e0a336d410866fa2114d",
+    "controls.js": "ba11d9bcbd163129080477b1887518e13d3d32df",
+    "controls.json": "7968f31db71284a1e13e3a3823c70e5db43fc75c",
+    "source-readbacks.json": "cc2749e4d9192f6cbd5d37693ceb0300558e847f",
+    "ERRATUM.md": "208d276cbddd5bb3fde1c5c605afc1b6e52e00f2",
+    "success-quadratic-diff.json": "1ec6d581d2f16f81f468590fe16a0cd9413fab53"
+  },
+  "counts": {
+    "finite": 5,
+    "TDL": 297,
+    "finitePositive": 2,
+    "TDLPositive": 235,
+    "upperStrict": 79,
+    "normUpperStrict": 79,
+    "weightedContrasts": 141,
+    "oldWeightedContrasts": 123,
+    "newWeighted": 18,
+    "normContrasts": 70,
+    "oldNormContrasts": 61,
+    "newNorm": 9
+  },
+  "priorAudit": "4d6d1d27fe5379d365b0ffd83434fe28632538fd",
+  "supersedes": "7c26f14803809179c248d9a1d8a181f194675f71",
+  "erratumCounts": {
+    "successUpper": 7,
+    "normalizedLower": 3,
+    "contrastGaps": 13,
+    "classificationChanges": 0
+  }
+}

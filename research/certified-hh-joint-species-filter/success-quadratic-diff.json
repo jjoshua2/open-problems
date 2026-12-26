@@ -1,0 +1,299 @@
+[
+  {
+    "type": "rows",
+    "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+    "T": "1",
+    "changes": {
+      "normalizedJointLower": [
+        "7463362325",
+        "8031024778"
+      ],
+      "successUpper": [
+        "466991330312",
+        "433982660624"
+      ]
+    }
+  },
+  {
+    "type": "rows",
+    "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+    "T": "2",
+    "changes": {
+      "normalizedJointLower": [
+        "1265996900",
+        "1678434602"
+      ],
+      "successUpper": [
+        "401371857800",
+        "302743715600"
+      ]
+    }
+  },
+  {
+    "type": "rows",
+    "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+    "T": "4",
+    "changes": {
+      "normalizedJointLower": [
+        "6538487",
+        "9403998"
+      ],
+      "successUpper": [
+        "383226339912",
+        "266452679824"
+      ]
+    }
+  },
+  {
+    "type": "rows",
+    "id": "HubbardHolstein/chain_inf_e1_U4_w0.25_g0.1",
+    "T": "2",
+    "changes": {
+      "successUpper": [
+        "468672635778",
+        "437345271556"
+      ]
+    }
+  },
+  {
+    "type": "rows",
+    "id": "HubbardHolstein/chain_inf_e1_U4_w0.25_g0.1",
+    "T": "4",
+    "changes": {
+      "successUpper": [
+        "404375971272",
+        "308751942544"
+      ]
+    }
+  },
+  {
+    "type": "rows",
+    "id": "HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.353553",
+    "T": "2",
+    "changes": {
+      "successUpper": [
+        "439991661512",
+        "379983323024"
+      ]
+    }
+  },
+  {
+    "type": "rows",
+    "id": "HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.353553",
+    "T": "4",
+    "changes": {
+      "successUpper": [
+        "393283691538",
+        "286567383076"
+      ]
+    }
+  },
+  {
+    "type": "contrasts",
+    "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+    "low": "1",
+    "high": "1.25",
+    "changes": {
+      "normGap": [
+        "-1309561897305",
+        "-1308994234852"
+      ],
+      "oldNormGap": [
+        "-1492536637675",
+        "-1491968975222"
+      ]
+    }
+  },
+  {
+    "type": "contrasts",
+    "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+    "low": "1",
+    "high": "1.5",
+    "changes": {
+      "normGap": [
+        "-1077431183490",
+        "-1076863521037"
+      ],
+      "oldNormGap": [
+        "-1492536637675",
+        "-1491968975222"
+      ]
+    }
+  },
+  {
+    "type": "contrasts",
+    "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+    "low": "1",
+    "high": "2",
+    "changes": {
+      "normGap": [
+        "-710275487306",
+        "-709707824853"
+      ],
+      "oldNormGap": [
+        "-1275686662511",
+        "-1275119000058"
+      ]
+    }
+  },
+  {
+    "type": "contrasts",
+    "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+    "low": "1",
+    "high": "3",
+    "changes": {
+      "normGap": [
+        "-242756950999",
+        "-242189288546"
+      ],
+      "oldNormGap": [
+        "-346128193415",
+        "-345560530962"
+      ]
+    }
+  },
+  {
+    "type": "contrasts",
+    "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+    "low": "1",
+    "high": "4",
+    "changes": {
+      "normGap": [
+        "-124789598510",
+        "-124221936057"
+      ],
+      "oldNormGap": [
+        "-156786608567",
+        "-156218946114"
+      ]
+    }
+  },
+  {
+    "type": "contrasts",
+    "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+    "low": "1",
+    "high": "6",
+    "changes": {
+      "normGap": [
+        "-49300188039",
+        "-48732525586"
+      ],
+      "oldNormGap": [
+        "-55533962847",
+        "-54966300394"
+      ]
+    }
+  },
+  {
+    "type": "contrasts",
+    "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+    "low": "1",
+    "high": "8",
+    "changes": {
+      "normGap": [
+        "-24144039390",
+        "-23576376937"
+      ],
+      "oldNormGap": [
+        "-26107716604",
+        "-25540054151"
+      ]
+    }
+  },
+  {
+    "type": "contrasts",
+    "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+    "low": "2",
+    "high": "3",
+    "changes": {
+      "normGap": [
+        "-248954316424",
+        "-248541878722"
+      ],
+      "oldNormGap": [
+        "-352325558840",
+        "-351913121138"
+      ]
+    }
+  },
+  {
+    "type": "contrasts",
+    "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+    "low": "2",
+    "high": "4",
+    "changes": {
+      "normGap": [
+        "-130986963935",
+        "-130574526233"
+      ],
+      "oldNormGap": [
+        "-162983973992",
+        "-162571536290"
+      ]
+    }
+  },
+  {
+    "type": "contrasts",
+    "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+    "low": "2",
+    "high": "6",
+    "changes": {
+      "normGap": [
+        "-55497553464",
+        "-55085115762"
+      ],
+      "oldNormGap": [
+        "-61731328272",
+        "-61318890570"
+      ]
+    }
+  },
+  {
+    "type": "contrasts",
+    "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+    "low": "2",
+    "high": "8",
+    "changes": {
+      "normGap": [
+        "-30341404815",
+        "-29928967113"
+      ],
+      "oldNormGap": [
+        "-32305082029",
+        "-31892644327"
+      ]
+    }
+  },
+  {
+    "type": "contrasts",
+    "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+    "low": "4",
+    "high": "6",
+    "changes": {
+      "normGap": [
+        "-56757011877",
+        "-56754146366"
+      ],
+      "oldNormGap": [
+        "-62990786685",
+        "-62987921174"
+      ]
+    }
+  },
+  {
+    "type": "contrasts",
+    "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+    "low": "4",
+    "high": "8",
+    "changes": {
+      "normGap": [
+        "-31600863228",
+        "-31597997717"
+      ],
+      "oldNormGap": [
+        "-33564540442",
+        "-33561674931"
+      ]
+    }
+  }
+]

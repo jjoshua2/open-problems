@@ -1,0 +1,31 @@
+{
+  "status": "author hosted exact pending independent peer",
+  "scope": "actual11 HH TDL finite-cut and actual finite AP32 electronic independent-copy local (1,1) species filter, exact full-phonon canonical pressure and parity response, no phase/energy",
+  "files": {
+    "tdl-input.json": "20c8fb4df62b04943cd0a6dee5df8fd02f06e20f",
+    "prior-thermal-input.json": "6d95a07f636c8097b9670f96a917bc805a5b1e55",
+    "README.md": "5df1d3ad8bd16db44bf407c3f1081b76bc7c277f",
+    "finite-pressure.js": "1e36b970444743f4d48c4299fb0285f0c08e55df",
+    "finite-pressure-rows.json": "a4e25c90a680aebf8e4fcfba0da8eba0a7fcfae4",
+    "joint-filter.js": "e261ddab6c95fd29da0860dc3a78d44284c754dd",
+    "rows.json": "74492a8a2a20e0eeb685e613e17802a85b86f9b4",
+    "controls.js": "ba11d9bcbd163129080477b1887518e13d3d32df",
+    "controls.json": "7968f31db71284a1e13e3a3823c70e5db43fc75c",
+    "source-readbacks.json": "cc2749e4d9192f6cbd5d37693ceb0300558e847f"
+  },
+  "counts": {
+    "finite": 5,
+    "TDL": 297,
+    "finitePositive": 2,
+    "TDLPositive": 235,
+    "upperStrict": 79,
+    "normUpperStrict": 79,
+    "weightedContrasts": 141,
+    "oldWeightedContrasts": 123,
+    "newWeighted": 18,
+    "normContrasts": 70,
+    "oldNormContrasts": 61,
+    "newNorm": 9
+  },
+  "priorAudit": "4d6d1d27fe5379d365b0ffd83434fe28632538fd"
+}

@@ -1,0 +1,342 @@
+{
+  "originalReplay": {
+    "finite": true,
+    "joint": true,
+    "controls": true
+  },
+  "correctedReplay": true,
+  "alternateMatchingRows": 302,
+  "alternateMatchingContrasts": 3871,
+  "counts": {
+    "finite": 5,
+    "TDL": 297,
+    "finitePositive": 2,
+    "TDLPositive": 235,
+    "upperStrict": 79,
+    "normUpperStrict": 79,
+    "weightedContrasts": 141,
+    "oldWeightedContrasts": 123,
+    "newWeighted": 18,
+    "normContrasts": 70,
+    "oldNormContrasts": 61,
+    "newNorm": 9
+  },
+  "changes": [
+    {
+      "i": 19,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "T": "1",
+      "k": "normalizedJointLower",
+      "new": "8031024778",
+      "old": "7463362325"
+    },
+    {
+      "i": 19,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "T": "1",
+      "k": "successUpper",
+      "new": "433982660624",
+      "old": "466991330312"
+    },
+    {
+      "i": 22,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "T": "2",
+      "k": "normalizedJointLower",
+      "new": "1678434602",
+      "old": "1265996900"
+    },
+    {
+      "i": 22,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "T": "2",
+      "k": "successUpper",
+      "new": "302743715600",
+      "old": "401371857800"
+    },
+    {
+      "i": 24,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "T": "4",
+      "k": "normalizedJointLower",
+      "new": "9403998",
+      "old": "6538487"
+    },
+    {
+      "i": 24,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "T": "4",
+      "k": "successUpper",
+      "new": "266452679824",
+      "old": "383226339912"
+    },
+    {
+      "i": 130,
+      "id": "HubbardHolstein/chain_inf_e1_U4_w0.25_g0.1",
+      "T": "2",
+      "k": "successUpper",
+      "new": "437345271556",
+      "old": "468672635778"
+    },
+    {
+      "i": 132,
+      "id": "HubbardHolstein/chain_inf_e1_U4_w0.25_g0.1",
+      "T": "4",
+      "k": "successUpper",
+      "new": "308751942544",
+      "old": "404375971272"
+    },
+    {
+      "i": 300,
+      "id": "HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.353553",
+      "T": "2",
+      "k": "successUpper",
+      "new": "379983323024",
+      "old": "439991661512"
+    },
+    {
+      "i": 301,
+      "id": "HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.353553",
+      "T": "4",
+      "k": "successUpper",
+      "new": "286567383076",
+      "old": "393283691538"
+    }
+  ],
+  "contrastGapFieldChanges": [
+    {
+      "i": 323,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "1",
+      "high": "1.25",
+      "k": "normGap",
+      "new": "-1308994234852",
+      "old": "-1309561897305"
+    },
+    {
+      "i": 323,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "1",
+      "high": "1.25",
+      "k": "oldNormGap",
+      "new": "-1491968975222",
+      "old": "-1492536637675"
+    },
+    {
+      "i": 324,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "1",
+      "high": "1.5",
+      "k": "normGap",
+      "new": "-1076863521037",
+      "old": "-1077431183490"
+    },
+    {
+      "i": 324,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "1",
+      "high": "1.5",
+      "k": "oldNormGap",
+      "new": "-1491968975222",
+      "old": "-1492536637675"
+    },
+    {
+      "i": 325,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "1",
+      "high": "2",
+      "k": "normGap",
+      "new": "-709707824853",
+      "old": "-710275487306"
+    },
+    {
+      "i": 325,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "1",
+      "high": "2",
+      "k": "oldNormGap",
+      "new": "-1275119000058",
+      "old": "-1275686662511"
+    },
+    {
+      "i": 326,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "1",
+      "high": "3",
+      "k": "normGap",
+      "new": "-242189288546",
+      "old": "-242756950999"
+    },
+    {
+      "i": 326,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "1",
+      "high": "3",
+      "k": "oldNormGap",
+      "new": "-345560530962",
+      "old": "-346128193415"
+    },
+    {
+      "i": 327,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "1",
+      "high": "4",
+      "k": "normGap",
+      "new": "-124221936057",
+      "old": "-124789598510"
+    },
+    {
+      "i": 327,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "1",
+      "high": "4",
+      "k": "oldNormGap",
+      "new": "-156218946114",
+      "old": "-156786608567"
+    },
+    {
+      "i": 328,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "1",
+      "high": "6",
+      "k": "normGap",
+      "new": "-48732525586",
+      "old": "-49300188039"
+    },
+    {
+      "i": 328,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "1",
+      "high": "6",
+      "k": "oldNormGap",
+      "new": "-54966300394",
+      "old": "-55533962847"
+    },
+    {
+      "i": 329,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "1",
+      "high": "8",
+      "k": "normGap",
+      "new": "-23576376937",
+      "old": "-24144039390"
+    },
+    {
+      "i": 329,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "1",
+      "high": "8",
+      "k": "oldNormGap",
+      "new": "-25540054151",
+      "old": "-26107716604"
+    },
+    {
+      "i": 341,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "2",
+      "high": "3",
+      "k": "normGap",
+      "new": "-248541878722",
+      "old": "-248954316424"
+    },
+    {
+      "i": 341,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "2",
+      "high": "3",
+      "k": "oldNormGap",
+      "new": "-351913121138",
+      "old": "-352325558840"
+    },
+    {
+      "i": 342,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "2",
+      "high": "4",
+      "k": "normGap",
+      "new": "-130574526233",
+      "old": "-130986963935"
+    },
+    {
+      "i": 342,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "2",
+      "high": "4",
+      "k": "oldNormGap",
+      "new": "-162571536290",
+      "old": "-162983973992"
+    },
+    {
+      "i": 343,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "2",
+      "high": "6",
+      "k": "normGap",
+      "new": "-55085115762",
+      "old": "-55497553464"
+    },
+    {
+      "i": 343,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "2",
+      "high": "6",
+      "k": "oldNormGap",
+      "new": "-61318890570",
+      "old": "-61731328272"
+    },
+    {
+      "i": 344,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "2",
+      "high": "8",
+      "k": "normGap",
+      "new": "-29928967113",
+      "old": "-30341404815"
+    },
+    {
+      "i": 344,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "2",
+      "high": "8",
+      "k": "oldNormGap",
+      "new": "-31892644327",
+      "old": "-32305082029"
+    },
+    {
+      "i": 348,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "4",
+      "high": "6",
+      "k": "normGap",
+      "new": "-56754146366",
+      "old": "-56757011877"
+    },
+    {
+      "i": 348,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "4",
+      "high": "6",
+      "k": "oldNormGap",
+      "new": "-62987921174",
+      "old": "-62990786685"
+    },
+    {
+      "i": 349,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "4",
+      "high": "8",
+      "k": "normGap",
+      "new": "-31597997717",
+      "old": "-31600863228"
+    },
+    {
+      "i": 349,
+      "id": "HubbardHolstein/chain_inf_e1_U0.2_w0.25_g0.1",
+      "low": "4",
+      "high": "8",
+      "k": "oldNormGap",
+      "new": "-33561674931",
+      "old": "-33564540442"
+    }
+  ]
+}

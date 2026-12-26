@@ -1,0 +1,100 @@
+{
+  "out": [
+    {
+      "AP": false,
+      "ordering": "site",
+      "stateCount": 36,
+      "trans": 192,
+      "change": 128,
+      "keep": 64,
+      "fiberRows": 8
+    },
+    {
+      "AP": true,
+      "ordering": "site",
+      "stateCount": 36,
+      "trans": 192,
+      "change": 128,
+      "keep": 64,
+      "fiberRows": 8
+    },
+    {
+      "AP": false,
+      "ordering": "spin",
+      "stateCount": 36,
+      "trans": 192,
+      "change": 128,
+      "keep": 64,
+      "fiberRows": 8
+    },
+    {
+      "AP": true,
+      "ordering": "spin",
+      "stateCount": 36,
+      "trans": 192,
+      "change": 128,
+      "keep": 64,
+      "fiberRows": 8
+    }
+  ],
+  "star": [
+    {
+      "z": 2,
+      "s": 0,
+      "bit": 0,
+      "full": 16
+    },
+    {
+      "z": 2,
+      "s": 0,
+      "bit": 1,
+      "full": 16
+    },
+    {
+      "z": 2,
+      "s": 1,
+      "bit": 0,
+      "full": 16
+    },
+    {
+      "z": 2,
+      "s": 1,
+      "bit": 1,
+      "full": 16
+    },
+    {
+      "z": 4,
+      "s": 0,
+      "bit": 0,
+      "full": 256
+    },
+    {
+      "z": 4,
+      "s": 0,
+      "bit": 1,
+      "full": 256
+    },
+    {
+      "z": 4,
+      "s": 1,
+      "bit": 0,
+      "full": 256
+    },
+    {
+      "z": 4,
+      "s": 1,
+      "bit": 1,
+      "full": 256
+    }
+  ],
+  "sym": {
+    "success": 16,
+    "weighted": 6,
+    "den": 64
+  },
+  "asym": {
+    "success": 32,
+    "weighted": 0,
+    "den": 144
+  }
+}

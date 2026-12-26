@@ -1,0 +1,116 @@
+{
+  "CAR": [
+    {
+      "ordering": "site",
+      "seam": 1,
+      "states": 36,
+      "transitions": 192,
+      "cross": 128,
+      "hole": 128,
+      "doub": 128
+    },
+    {
+      "ordering": "site",
+      "seam": -1,
+      "states": 36,
+      "transitions": 192,
+      "cross": 128,
+      "hole": 128,
+      "doub": 128
+    },
+    {
+      "ordering": "spin",
+      "seam": 1,
+      "states": 36,
+      "transitions": 192,
+      "cross": 128,
+      "hole": 128,
+      "doub": 128
+    },
+    {
+      "ordering": "spin",
+      "seam": -1,
+      "states": 36,
+      "transitions": 192,
+      "cross": 128,
+      "hole": 128,
+      "doub": 128
+    }
+  ],
+  "stars": [
+    {
+      "z": 2,
+      "type": 0,
+      "spin": 0,
+      "fullBathDim": 16,
+      "exactAnticommutator": true
+    },
+    {
+      "z": 2,
+      "type": 0,
+      "spin": 1,
+      "fullBathDim": 16,
+      "exactAnticommutator": true
+    },
+    {
+      "z": 2,
+      "type": 1,
+      "spin": 0,
+      "fullBathDim": 16,
+      "exactAnticommutator": true
+    },
+    {
+      "z": 2,
+      "type": 1,
+      "spin": 1,
+      "fullBathDim": 16,
+      "exactAnticommutator": true
+    },
+    {
+      "z": 4,
+      "type": 0,
+      "spin": 0,
+      "fullBathDim": 256,
+      "exactAnticommutator": true
+    },
+    {
+      "z": 4,
+      "type": 0,
+      "spin": 1,
+      "fullBathDim": 256,
+      "exactAnticommutator": true
+    },
+    {
+      "z": 4,
+      "type": 1,
+      "spin": 0,
+      "fullBathDim": 256,
+      "exactAnticommutator": true
+    },
+    {
+      "z": 4,
+      "type": 1,
+      "spin": 1,
+      "fullBathDim": 256,
+      "exactAnticommutator": true
+    }
+  ],
+  "symmetricFilter": {
+    "successNumerator": 16,
+    "weightedNumerator": 6,
+    "denominator": 64,
+    "HJnumerator": 4
+  },
+  "spinAsymmetryCounterexample": {
+    "successNumerator": 32,
+    "weightedNumerator": 0,
+    "denominator": 144,
+    "HJnumerator": 1
+  },
+  "phononDegenerateControl": {
+    "fixedLocalElectronCharge": true,
+    "localPhononEntangled": "rank-two Bell vector",
+    "chargeOffdiag": "0",
+    "ordinaryNegativity": "1/2"
+  }
+}
