@@ -1,0 +1,18 @@
+local direct exact contractions CacheInfo(hits=101400, misses=16249, maxsize=None, currsize=16249)
+generic network modulus PASS 9 10 134217727
+generic network modulus PASS 9 10 134217725
+generic network modulus PASS 9 10 134217723
+generic network modulus PASS 9 10 134217721
+generic network modulus PASS 9 10 134217719
+generic network modulus PASS 9 10 134217709
+generic network modulus PASS 9 10 134217707
+generic network modulus PASS 9 10 134217703
+generic network modulus PASS 1 1 134217727
+generic network modulus PASS 1 1 134217725
+generic network modulus PASS 1 1 134217723
+generic network modulus PASS 1 1 134217721
+generic network modulus PASS 1 1 134217719
+generic network modulus PASS 1 1 134217709
+generic network modulus PASS 1 1 134217707
+generic network modulus PASS 1 1 134217703
+all 2×8×8 exact Gram/H by modular generic matching network with norm uniqueness PASS

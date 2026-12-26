@@ -1,0 +1,50 @@
+{
+  "1": {
+    "sha": "46a8155fcab0f341ff12fbd30ec072e1c12517a8",
+    "pin": "46a8155fcab0f341ff12fbd30ec072e1c12517a8",
+    "rows": [
+      {
+        "energy": -0.700508,
+        "sigma": 0,
+        "method": "VMC",
+        "type": "variational"
+      },
+      {
+        "energy": -0.69928125,
+        "sigma": 0.00028125,
+        "method": "VMC",
+        "type": "variational"
+      }
+    ],
+    "meta": {
+      "id": "J1J2/square_64_P_1",
+      "N": 64,
+      "boundary": "P",
+      "lattice": "square",
+      "params": {
+        "J2": 1
+      }
+    }
+  },
+  "0.9": {
+    "sha": "2d1e536f0310716cb1f7211cb4e7f2ebb901e72e",
+    "pin": "2d1e536f0310716cb1f7211cb4e7f2ebb901e72e",
+    "rows": [
+      {
+        "energy": -0.637518,
+        "sigma": 0,
+        "method": "VMC",
+        "type": "variational"
+      }
+    ],
+    "meta": {
+      "id": "J1J2/square_64_P_0.9",
+      "N": 64,
+      "boundary": "P",
+      "lattice": "square",
+      "params": {
+        "J2": 0.9
+      }
+    }
+  }
+}
