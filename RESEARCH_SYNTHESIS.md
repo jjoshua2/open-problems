@@ -2,6 +2,8 @@
 
 Date: 2026-12-25. This is a synthesis of the existing experiment and proof records, not a replacement for them or a claim of a new universal physical law. Use the [existing library](library/README.md), [negative results](FAILED.md), [finite energy registry](CERTIFIED_LOWER_BOUNDS.md), [thermodynamic bounds](CERTIFIED_THERMODYNAMIC_BOUNDS.md) and [physical properties](CERTIFIED_PHYSICAL_STATE_RESULTS.md) for source evidence. The goal is to reduce duplicated derivations and verifier code, understand which mathematical mechanisms transfer, and discover better methods before buying more compute.
 
+**Outcome of the STO-6G budget test below.** [The N=102, R=1 run](https://github.com/jjoshua2/open-problems/tree/1222ffc022df72ea07090f8c586ebab8c482ac12/research/hchain-102-multiplets) lowered the previous DMRG estimate by 4.575 µHa/atom at 200 multiplets. The discarded-weight forecast overpredicted all three gains with absolute errors below 0.66 µHa/atom. Preserve the original holdout and compressed entry as historical controls.
+
 ## Finite energy checks across models (26 December)
 
 - **Continuum hydrogen chains.** [Alternating spin supports](https://github.com/jjoshua2/open-problems/tree/aaa7a053ae7fd2d29294c77ce70920a92644d5b4/research/hchain-spin-support) let the base orbitals extend twice as far as the angular response. This lowers all five deterministic R=15 upper bounds, including the later H8 and H10 archives. The stronger R=10 trials still win. The sign argument needs radial screening and the same-spin support separation.

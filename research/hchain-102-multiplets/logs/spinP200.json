@@ -1,0 +1,12 @@
+{
+  "tag": "P200",
+  "su2_dim": 200,
+  "norm_squared": 1.000000000000002,
+  "spin_squared": -2.4424906541753397e-15,
+  "max_sz_dim": 473,
+  "max_block": 62,
+  "max_charge_offset": 4,
+  "max_twosz": 4,
+  "pack_covers_all": true,
+  "balanced_path_fraction": 0.013143373468968919
+}

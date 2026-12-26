@@ -1,0 +1,190 @@
+integral symmetrize error =  0.0
+integral cutoff error =  3.0371708863059334e-06
+mpo terms =    1802807
+
+Build MPO | Nsites =   102 | Nterms =    1802807 | Algorithm = FastBlockedDisSVD | Cutoff = 1.00e-09 | Max bond dimension =    -1
+ | Disjoint : All blocks = F Multiplier =  1.00
+ Site =     0 /   102 .. Mmpo =    14 DW = 3.92e-39 Error = 1.91e-15 NNZ =       14 SPT = 0.0000 Tsvd = 0.024 T = 0.086
+ Site =     1 /   102 .. Mmpo =    38 DW = 3.88e-11 Error = 6.23e-06 NNZ =      137 SPT = 0.7425 Tsvd = 0.034 T = 0.113
+ Site =     2 /   102 .. Mmpo =    49 DW = 2.65e-09 Error = 5.15e-05 NNZ =      386 SPT = 0.7927 Tsvd = 0.020 T = 0.140
+ Site =     3 /   102 .. Mmpo =    56 DW = 3.24e-09 Error = 5.70e-05 NNZ =      621 SPT = 0.7737 Tsvd = 0.026 T = 0.215
+ Site =     4 /   102 .. Mmpo =    60 DW = 4.17e-09 Error = 6.45e-05 NNZ =      749 SPT = 0.7771 Tsvd = 0.050 T = 0.253
+ Site =     5 /   102 .. Mmpo =    60 DW = 4.85e-09 Error = 6.96e-05 NNZ =      831 SPT = 0.7692 Tsvd = 0.029 T = 0.288
+ Site =     6 /   102 .. Mmpo =    60 DW = 5.31e-09 Error = 7.29e-05 NNZ =      831 SPT = 0.7692 Tsvd = 0.043 T = 0.232
+ Site =     7 /   102 .. Mmpo =    60 DW = 5.58e-09 Error = 7.47e-05 NNZ =      831 SPT = 0.7692 Tsvd = 0.030 T = 0.205
+ Site =     8 /   102 .. Mmpo =    61 DW = 4.91e-09 Error = 7.01e-05 NNZ =      849 SPT = 0.7680 Tsvd = 0.040 T = 0.176
+ Site =     9 /   102 .. Mmpo =    61 DW = 5.25e-09 Error = 7.24e-05 NNZ =      868 SPT = 0.7667 Tsvd = 0.058 T = 0.216
+ Site =    10 /   102 .. Mmpo =    61 DW = 5.30e-09 Error = 7.28e-05 NNZ =      868 SPT = 0.7667 Tsvd = 0.067 T = 0.293
+ Site =    11 /   102 .. Mmpo =    61 DW = 5.32e-09 Error = 7.30e-05 NNZ =      868 SPT = 0.7667 Tsvd = 0.040 T = 0.284
+ Site =    12 /   102 .. Mmpo =    61 DW = 5.34e-09 Error = 7.31e-05 NNZ =      868 SPT = 0.7667 Tsvd = 0.034 T = 0.290
+ Site =    13 /   102 .. Mmpo =    61 DW = 5.36e-09 Error = 7.32e-05 NNZ =      868 SPT = 0.7667 Tsvd = 0.016 T = 0.248
+ Site =    14 /   102 .. Mmpo =    61 DW = 5.38e-09 Error = 7.34e-05 NNZ =      868 SPT = 0.7667 Tsvd = 0.046 T = 0.273
+ Site =    15 /   102 .. Mmpo =    61 DW = 5.41e-09 Error = 7.35e-05 NNZ =      868 SPT = 0.7667 Tsvd = 0.035 T = 0.311
+ Site =    16 /   102 .. Mmpo =    61 DW = 5.44e-09 Error = 7.37e-05 NNZ =      868 SPT = 0.7667 Tsvd = 0.072 T = 0.338
+ Site =    17 /   102 .. Mmpo =    61 DW = 5.48e-09 Error = 7.40e-05 NNZ =      868 SPT = 0.7667 Tsvd = 0.024 T = 0.262
+ Site =    18 /   102 .. Mmpo =    61 DW = 5.53e-09 Error = 7.43e-05 NNZ =      868 SPT = 0.7667 Tsvd = 0.058 T = 0.302
+ Site =    19 /   102 .. Mmpo =    61 DW = 5.58e-09 Error = 7.47e-05 NNZ =      868 SPT = 0.7667 Tsvd = 0.025 T = 0.421
+ Site =    20 /   102 .. Mmpo =    61 DW = 5.65e-09 Error = 7.52e-05 NNZ =      868 SPT = 0.7667 Tsvd = 0.036 T = 0.297
+ Site =    21 /   102 .. Mmpo =    61 DW = 5.73e-09 Error = 7.57e-05 NNZ =      868 SPT = 0.7667 Tsvd = 0.029 T = 0.346
+ Site =    22 /   102 .. Mmpo =    62 DW = 4.81e-09 Error = 6.94e-05 NNZ =      887 SPT = 0.7655 Tsvd = 0.024 T = 0.272
+ Site =    23 /   102 .. Mmpo =    62 DW = 5.00e-09 Error = 7.07e-05 NNZ =      907 SPT = 0.7640 Tsvd = 0.020 T = 0.378
+ Site =    24 /   102 .. Mmpo =    62 DW = 5.10e-09 Error = 7.14e-05 NNZ =      907 SPT = 0.7640 Tsvd = 0.055 T = 0.487
+ Site =    25 /   102 .. Mmpo =    62 DW = 5.23e-09 Error = 7.23e-05 NNZ =      907 SPT = 0.7640 Tsvd = 0.079 T = 0.414
+ Site =    26 /   102 .. Mmpo =    62 DW = 5.33e-09 Error = 7.30e-05 NNZ =      907 SPT = 0.7640 Tsvd = 0.042 T = 0.380
+ Site =    27 /   102 .. Mmpo =    62 DW = 5.36e-09 Error = 7.32e-05 NNZ =      907 SPT = 0.7640 Tsvd = 0.148 T = 0.511
+ Site =    28 /   102 .. Mmpo =    62 DW = 5.36e-09 Error = 7.32e-05 NNZ =      906 SPT = 0.7643 Tsvd = 0.067 T = 0.408
+ Site =    29 /   102 .. Mmpo =    62 DW = 5.36e-09 Error = 7.32e-05 NNZ =      907 SPT = 0.7640 Tsvd = 0.063 T = 0.413
+ Site =    30 /   102 .. Mmpo =    62 DW = 5.36e-09 Error = 7.32e-05 NNZ =      907 SPT = 0.7640 Tsvd = 0.057 T = 0.467
+ Site =    31 /   102 .. Mmpo =    62 DW = 5.36e-09 Error = 7.32e-05 NNZ =      907 SPT = 0.7640 Tsvd = 0.082 T = 0.432
+ Site =    32 /   102 .. Mmpo =    62 DW = 5.37e-09 Error = 7.33e-05 NNZ =      907 SPT = 0.7640 Tsvd = 0.064 T = 0.380
+ Site =    33 /   102 .. Mmpo =    62 DW = 5.37e-09 Error = 7.33e-05 NNZ =      907 SPT = 0.7640 Tsvd = 0.052 T = 0.395
+ Site =    34 /   102 .. Mmpo =    62 DW = 5.37e-09 Error = 7.33e-05 NNZ =      906 SPT = 0.7643 Tsvd = 0.075 T = 0.402
+ Site =    35 /   102 .. Mmpo =    62 DW = 5.37e-09 Error = 7.33e-05 NNZ =      906 SPT = 0.7643 Tsvd = 0.035 T = 0.455
+ Site =    36 /   102 .. Mmpo =    62 DW = 5.37e-09 Error = 7.33e-05 NNZ =      906 SPT = 0.7643 Tsvd = 0.044 T = 0.368
+ Site =    37 /   102 .. Mmpo =    62 DW = 5.37e-09 Error = 7.33e-05 NNZ =      906 SPT = 0.7643 Tsvd = 0.088 T = 0.426
+ Site =    38 /   102 .. Mmpo =    62 DW = 5.37e-09 Error = 7.33e-05 NNZ =      906 SPT = 0.7643 Tsvd = 0.063 T = 0.356
+ Site =    39 /   102 .. Mmpo =    62 DW = 5.38e-09 Error = 7.33e-05 NNZ =      907 SPT = 0.7640 Tsvd = 0.047 T = 0.379
+ Site =    40 /   102 .. Mmpo =    62 DW = 5.38e-09 Error = 7.33e-05 NNZ =      907 SPT = 0.7640 Tsvd = 0.065 T = 0.393
+ Site =    41 /   102 .. Mmpo =    62 DW = 5.38e-09 Error = 7.33e-05 NNZ =      907 SPT = 0.7640 Tsvd = 0.065 T = 0.381
+ Site =    42 /   102 .. Mmpo =    62 DW = 5.38e-09 Error = 7.33e-05 NNZ =      907 SPT = 0.7640 Tsvd = 0.023 T = 0.363
+ Site =    43 /   102 .. Mmpo =    62 DW = 5.38e-09 Error = 7.33e-05 NNZ =      907 SPT = 0.7640 Tsvd = 0.051 T = 0.374
+ Site =    44 /   102 .. Mmpo =    62 DW = 5.38e-09 Error = 7.33e-05 NNZ =      907 SPT = 0.7640 Tsvd = 0.060 T = 0.407
+ Site =    45 /   102 .. Mmpo =    62 DW = 5.38e-09 Error = 7.34e-05 NNZ =      907 SPT = 0.7640 Tsvd = 0.053 T = 0.380
+ Site =    46 /   102 .. Mmpo =    62 DW = 5.38e-09 Error = 7.34e-05 NNZ =      907 SPT = 0.7640 Tsvd = 0.023 T = 0.358
+ Site =    47 /   102 .. Mmpo =    62 DW = 5.38e-09 Error = 7.34e-05 NNZ =      907 SPT = 0.7640 Tsvd = 0.038 T = 0.383
+ Site =    48 /   102 .. Mmpo =    62 DW = 5.38e-09 Error = 7.34e-05 NNZ =      907 SPT = 0.7640 Tsvd = 0.033 T = 0.391
+ Site =    49 /   102 .. Mmpo =    62 DW = 5.38e-09 Error = 7.34e-05 NNZ =      907 SPT = 0.7640 Tsvd = 0.083 T = 0.432
+ Site =    50 /   102 .. Mmpo =    62 DW = 5.38e-09 Error = 7.34e-05 NNZ =      907 SPT = 0.7640 Tsvd = 0.026 T = 0.347
+ Site =    51 /   102 .. Mmpo =    62 DW = 5.38e-09 Error = 7.34e-05 NNZ =      905 SPT = 0.7646 Tsvd = 0.252 T = 0.603
+ Site =    52 /   102 .. Mmpo =    62 DW = 5.38e-09 Error = 7.34e-05 NNZ =      905 SPT = 0.7646 Tsvd = 0.090 T = 0.403
+ Site =    53 /   102 .. Mmpo =    62 DW = 5.38e-09 Error = 7.34e-05 NNZ =      905 SPT = 0.7646 Tsvd = 0.344 T = 0.682
+ Site =    54 /   102 .. Mmpo =    62 DW = 5.38e-09 Error = 7.33e-05 NNZ =      905 SPT = 0.7646 Tsvd = 0.040 T = 0.389
+ Site =    55 /   102 .. Mmpo =    62 DW = 5.38e-09 Error = 7.33e-05 NNZ =      905 SPT = 0.7646 Tsvd = 0.148 T = 0.635
+ Site =    56 /   102 .. Mmpo =    62 DW = 5.38e-09 Error = 7.33e-05 NNZ =      905 SPT = 0.7646 Tsvd = 0.193 T = 0.606
+ Site =    57 /   102 .. Mmpo =    62 DW = 5.38e-09 Error = 7.33e-05 NNZ =      905 SPT = 0.7646 Tsvd = 0.310 T = 0.742
+ Site =    58 /   102 .. Mmpo =    62 DW = 5.38e-09 Error = 7.33e-05 NNZ =      905 SPT = 0.7646 Tsvd = 0.089 T = 0.560
+ Site =    59 /   102 .. Mmpo =    62 DW = 5.38e-09 Error = 7.33e-05 NNZ =      905 SPT = 0.7646 Tsvd = 0.070 T = 0.450
+ Site =    60 /   102 .. Mmpo =    62 DW = 5.37e-09 Error = 7.33e-05 NNZ =      905 SPT = 0.7646 Tsvd = 0.156 T = 0.493
+ Site =    61 /   102 .. Mmpo =    62 DW = 5.37e-09 Error = 7.33e-05 NNZ =      904 SPT = 0.7648 Tsvd = 0.029 T = 0.429
+ Site =    62 /   102 .. Mmpo =    62 DW = 5.37e-09 Error = 7.33e-05 NNZ =      904 SPT = 0.7648 Tsvd = 0.145 T = 0.493
+ Site =    63 /   102 .. Mmpo =    62 DW = 5.37e-09 Error = 7.33e-05 NNZ =      904 SPT = 0.7648 Tsvd = 0.207 T = 0.680
+ Site =    64 /   102 .. Mmpo =    62 DW = 5.37e-09 Error = 7.33e-05 NNZ =      904 SPT = 0.7648 Tsvd = 0.064 T = 0.448
+ Site =    65 /   102 .. Mmpo =    62 DW = 5.37e-09 Error = 7.33e-05 NNZ =      904 SPT = 0.7648 Tsvd = 0.082 T = 0.404
+ Site =    66 /   102 .. Mmpo =    62 DW = 5.37e-09 Error = 7.33e-05 NNZ =      905 SPT = 0.7646 Tsvd = 0.072 T = 0.461
+ Site =    67 /   102 .. Mmpo =    62 DW = 5.37e-09 Error = 7.33e-05 NNZ =      905 SPT = 0.7646 Tsvd = 0.255 T = 0.631
+ Site =    68 /   102 .. Mmpo =    62 DW = 5.36e-09 Error = 7.32e-05 NNZ =      905 SPT = 0.7646 Tsvd = 0.245 T = 0.655
+ Site =    69 /   102 .. Mmpo =    62 DW = 5.36e-09 Error = 7.32e-05 NNZ =      905 SPT = 0.7646 Tsvd = 0.057 T = 0.423
+ Site =    70 /   102 .. Mmpo =    62 DW = 5.36e-09 Error = 7.32e-05 NNZ =      905 SPT = 0.7646 Tsvd = 0.104 T = 0.523
+ Site =    71 /   102 .. Mmpo =    62 DW = 5.36e-09 Error = 7.32e-05 NNZ =      905 SPT = 0.7646 Tsvd = 0.172 T = 0.644
+ Site =    72 /   102 .. Mmpo =    62 DW = 5.36e-09 Error = 7.32e-05 NNZ =      905 SPT = 0.7646 Tsvd = 0.063 T = 0.446
+ Site =    73 /   102 .. Mmpo =    62 DW = 5.36e-09 Error = 7.32e-05 NNZ =      905 SPT = 0.7646 Tsvd = 0.023 T = 0.348
+ Site =    74 /   102 .. Mmpo =    62 DW = 5.36e-09 Error = 7.32e-05 NNZ =      905 SPT = 0.7646 Tsvd = 0.056 T = 0.360
+ Site =    75 /   102 .. Mmpo =    62 DW = 5.35e-09 Error = 7.32e-05 NNZ =      905 SPT = 0.7646 Tsvd = 0.033 T = 0.336
+ Site =    76 /   102 .. Mmpo =    62 DW = 5.35e-09 Error = 7.31e-05 NNZ =      905 SPT = 0.7646 Tsvd = 0.023 T = 0.304
+ Site =    77 /   102 .. Mmpo =    61 DW = 6.23e-09 Error = 7.89e-05 NNZ =      885 SPT = 0.7660 Tsvd = 0.036 T = 0.400
+ Site =    78 /   102 .. Mmpo =    61 DW = 5.79e-09 Error = 7.61e-05 NNZ =      866 SPT = 0.7673 Tsvd = 0.034 T = 0.277
+ Site =    79 /   102 .. Mmpo =    61 DW = 5.66e-09 Error = 7.53e-05 NNZ =      866 SPT = 0.7673 Tsvd = 0.022 T = 0.293
+ Site =    80 /   102 .. Mmpo =    61 DW = 5.58e-09 Error = 7.47e-05 NNZ =      866 SPT = 0.7673 Tsvd = 0.012 T = 0.257
+ Site =    81 /   102 .. Mmpo =    61 DW = 5.52e-09 Error = 7.43e-05 NNZ =      866 SPT = 0.7673 Tsvd = 0.031 T = 0.327
+ Site =    82 /   102 .. Mmpo =    61 DW = 5.47e-09 Error = 7.40e-05 NNZ =      866 SPT = 0.7673 Tsvd = 0.015 T = 0.258
+ Site =    83 /   102 .. Mmpo =    61 DW = 5.43e-09 Error = 7.37e-05 NNZ =      866 SPT = 0.7673 Tsvd = 0.021 T = 0.222
+ Site =    84 /   102 .. Mmpo =    61 DW = 5.40e-09 Error = 7.35e-05 NNZ =      866 SPT = 0.7673 Tsvd = 0.022 T = 0.226
+ Site =    85 /   102 .. Mmpo =    61 DW = 5.38e-09 Error = 7.33e-05 NNZ =      866 SPT = 0.7673 Tsvd = 0.021 T = 0.309
+ Site =    86 /   102 .. Mmpo =    61 DW = 5.36e-09 Error = 7.32e-05 NNZ =      866 SPT = 0.7673 Tsvd = 0.018 T = 0.170
+ Site =    87 /   102 .. Mmpo =    61 DW = 5.35e-09 Error = 7.31e-05 NNZ =      866 SPT = 0.7673 Tsvd = 0.016 T = 0.168
+ Site =    88 /   102 .. Mmpo =    61 DW = 5.33e-09 Error = 7.30e-05 NNZ =      866 SPT = 0.7673 Tsvd = 0.086 T = 0.195
+ Site =    89 /   102 .. Mmpo =    61 DW = 5.32e-09 Error = 7.29e-05 NNZ =      866 SPT = 0.7673 Tsvd = 0.033 T = 0.128
+ Site =    90 /   102 .. Mmpo =    61 DW = 5.30e-09 Error = 7.28e-05 NNZ =      866 SPT = 0.7673 Tsvd = 0.026 T = 0.089
+ Site =    91 /   102 .. Mmpo =    61 DW = 5.26e-09 Error = 7.25e-05 NNZ =      866 SPT = 0.7673 Tsvd = 0.015 T = 0.088
+ Site =    92 /   102 .. Mmpo =    61 DW = 5.10e-09 Error = 7.14e-05 NNZ =      866 SPT = 0.7673 Tsvd = 0.004 T = 0.055
+ Site =    93 /   102 .. Mmpo =    60 DW = 5.49e-09 Error = 7.41e-05 NNZ =      847 SPT = 0.7686 Tsvd = 0.031 T = 0.054
+ Site =    94 /   102 .. Mmpo =    60 DW = 5.17e-09 Error = 7.19e-05 NNZ =      829 SPT = 0.7697 Tsvd = 0.068 T = 0.084
+ Site =    95 /   102 .. Mmpo =    60 DW = 4.75e-09 Error = 6.90e-05 NNZ =      829 SPT = 0.7697 Tsvd = 0.020 T = 0.035
+ Site =    96 /   102 .. Mmpo =    60 DW = 4.13e-09 Error = 6.43e-05 NNZ =      829 SPT = 0.7697 Tsvd = 0.001 T = 0.023
+ Site =    97 /   102 .. Mmpo =    56 DW = 3.22e-09 Error = 5.67e-05 NNZ =      745 SPT = 0.7783 Tsvd = 0.001 T = 0.005
+ Site =    98 /   102 .. Mmpo =    49 DW = 2.60e-09 Error = 5.10e-05 NNZ =      619 SPT = 0.7744 Tsvd = 0.000 T = 0.017
+ Site =    99 /   102 .. Mmpo =    38 DW = 2.77e-11 Error = 5.27e-06 NNZ =      386 SPT = 0.7927 Tsvd = 0.000 T = 0.001
+ Site =   100 /   102 .. Mmpo =    14 DW = 3.66e-30 Error = 4.02e-14 NNZ =      137 SPT = 0.7425 Tsvd = 0.000 T = 0.017
+ Site =   101 /   102 .. Mmpo =     1 DW = 0.00e+00 Error = 3.18e-14 NNZ =       14 SPT = 0.0000 Tsvd = 0.000 T = 0.000
+Ttotal =     33.967 Tsvd-total = 6.315 MPO bond dimension =    62 MaxDW = 6.23e-09 Total error = 7.13e-04
+NNZ =        85445 SIZE =       365272 SPT = 0.7661
+
+Rank =     0 Ttotal =     34.137 MPO method = FastBlockedDisjointSVD bond dimension =      62 NNZ =        85445 SIZE =       365272 SPT = 0.7661
+OPERATOR 1e-09 51.0
+
+Sweep =    0 | Direction =  forward | Bond dimension =   16 | Noise =  1.00e-04 | Dav threshold =  1.00e-05
+Time elapsed =     18.619 | E =     -26.2885844509 | DW = 5.79565e-04
+
+Sweep =    1 | Direction = backward | Bond dimension =   16 | Noise =  1.00e-04 | Dav threshold =  1.00e-05
+Time elapsed =     35.196 | E =     -29.0470289979 | DE = -2.76e+00 | DW = 1.38722e-03
+
+Sweep =    2 | Direction =  forward | Bond dimension =   16 | Noise =  1.00e-04 | Dav threshold =  1.00e-05
+Time elapsed =     49.155 | E =     -29.9185870800 | DE = -8.72e-01 | DW = 1.56886e-03
+
+Sweep =    3 | Direction = backward | Bond dimension =   16 | Noise =  1.00e-04 | Dav threshold =  1.00e-05
+Time elapsed =     63.176 | E =     -30.5519923055 | DE = -6.33e-01 | DW = 2.00137e-03
+
+Sweep =    4 | Direction =  forward | Bond dimension =   28 | Noise =  1.00e-04 | Dav threshold =  1.00e-06
+Time elapsed =     80.513 | E =     -31.5635747632 | DE = -1.01e+00 | DW = 1.46384e-04
+
+Sweep =    5 | Direction = backward | Bond dimension =   28 | Noise =  1.00e-04 | Dav threshold =  1.00e-06
+Time elapsed =    103.298 | E =     -32.2927858738 | DE = -7.29e-01 | DW = 2.30117e-04
+
+Sweep =    6 | Direction =  forward | Bond dimension =   28 | Noise =  1.00e-04 | Dav threshold =  1.00e-06
+Time elapsed =    124.294 | E =     -32.8449307905 | DE = -5.52e-01 | DW = 2.72681e-04
+
+Sweep =    7 | Direction = backward | Bond dimension =   28 | Noise =  1.00e-05 | Dav threshold =  1.00e-06
+Time elapsed =    145.427 | E =     -33.2490637418 | DE = -4.04e-01 | DW = 2.61220e-04
+
+Sweep =    8 | Direction =  forward | Bond dimension =   40 | Noise =  1.00e-05 | Dav threshold =  1.00e-07
+Time elapsed =    180.491 | E =     -33.7429447410 | DE = -4.94e-01 | DW = 5.38320e-05
+
+Sweep =    9 | Direction = backward | Bond dimension =   40 | Noise =  1.00e-05 | Dav threshold =  1.00e-07
+Time elapsed =    207.564 | E =     -34.0698774986 | DE = -3.27e-01 | DW = 8.55680e-05
+
+Sweep =   10 | Direction =  forward | Bond dimension =   40 | Noise =  1.00e-06 | Dav threshold =  1.00e-07
+Time elapsed =    240.262 | E =     -34.2791312903 | DE = -2.09e-01 | DW = 1.02399e-04
+
+Sweep =   11 | Direction = backward | Bond dimension =   40 | Noise =  0.00e+00 | Dav threshold =  1.00e-07
+Time elapsed =    269.912 | E =     -34.4490528595 | DE = -1.70e-01 | DW = 7.60699e-05
+
+ATTENTION: DMRG is not converged to desired tolerance of 1.00000e-06
+SAVED L40 327.3
+RESULT L40 -34.449052859488575 -0.3377358123479272 7.606988282513563e-05 274.9
+
+Sweep =    0 | Direction =  forward | Bond dimension =   60 | Noise =  1.00e-06 | Dav threshold =  1.00e-08
+Time elapsed =     52.609 | E =     -34.6033180587 | DW = 1.13812e-05
+
+Sweep =    1 | Direction = backward | Bond dimension =   60 | Noise =  1.00e-06 | Dav threshold =  1.00e-08
+Time elapsed =    118.386 | E =     -34.7132025390 | DE = -1.10e-01 | DW = 1.96351e-05
+
+Sweep =    2 | Direction =  forward | Bond dimension =   80 | Noise =  1.00e-07 | Dav threshold =  1.00e-08
+Time elapsed =    173.367 | E =     -34.7647970376 | DE = -5.16e-02 | DW = 4.06444e-06
+
+Sweep =    3 | Direction = backward | Bond dimension =   80 | Noise =  0.00e+00 | Dav threshold =  1.00e-08
+Time elapsed =    220.205 | E =     -34.7702010381 | DE = -5.40e-03 | DW = 4.45888e-06
+
+Sweep =    4 | Direction =  forward | Bond dimension =   80 | Noise =  0.00e+00 | Dav threshold =  1.00e-08
+Time elapsed =    252.603 | E =     -34.7707466785 | DE = -5.46e-04 | DW = 4.99142e-06
+
+ATTENTION: DMRG is not converged to desired tolerance of 1.00000e-06
+SAVED L80 583.0
+RESULT L80 -34.770746678544356 -0.34088967331906234 4.991416647710825e-06 255.7
+
+Sweep =    0 | Direction = backward | Bond dimension =  112 | Noise =  1.00e-07 | Dav threshold =  1.00e-09
+Time elapsed =     74.351 | E =     -34.7725388757 | DW = 9.35809e-07
+
+Sweep =    1 | Direction =  forward | Bond dimension =  112 | Noise =  1.00e-07 | Dav threshold =  1.00e-09
+Time elapsed =    150.352 | E =     -34.7725672478 | DE = -2.84e-05 | DW = 1.64027e-06
+
+Sweep =    2 | Direction = backward | Bond dimension =  132 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    246.895 | E =     -34.7728916298 | DE = -3.24e-04 | DW = 7.70616e-07
+
+Sweep =    3 | Direction =  forward | Bond dimension =  132 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    310.065 | E =     -34.7728962855 | DE = -4.66e-06 | DW = 1.00989e-06
+
+Sweep =    4 | Direction = backward | Bond dimension =  132 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    373.874 | E =     -34.7728954911 | DE = 7.94e-07 | DW = 1.04180e-06
+
+SAVED L132 962.0
+RESULT L132 -34.77289549110833 -0.3409107401089052 1.041800730368327e-06 379.1

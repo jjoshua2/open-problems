@@ -1,0 +1,12 @@
+{
+  "tag": "L132",
+  "su2_dim": 132,
+  "norm_squared": 1.0000000000000069,
+  "spin_squared": 2.483790266518906e-16,
+  "max_sz_dim": 300,
+  "max_block": 41,
+  "max_charge_offset": 4,
+  "max_twosz": 4,
+  "pack_covers_all": true,
+  "balanced_path_fraction": 0.008014961564867836
+}

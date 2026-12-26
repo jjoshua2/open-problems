@@ -38,3 +38,7 @@ Run `node holdout.js > replay.csv` and `diff -u residuals.csv replay.csv` in thi
 - [Catalogue blobs](sources.csv) at [QMBL](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data/Hchain) give the lowest printed FCI/DMRG/LDMRG total divided by N at 10, 30 and 50. At 50 this selects LDMRG. The old rule takes the lowest printed value even when less precise, as at N=10, R=1.8. Rounding matters on this scale. Long-chain ph-AFQMC totals are separate diagnostics.
 - [O-43](../../log/2026-12-24-O-43-CLAUDE.md) supplies the deterministic 22-atom column. The [long-chain log](../../log/2026-12-24-X-hchain-mps-long-Claude.md) supplies both deterministic columns for 70 and 102. [Entries 391–398](../../data/entries.csv) and [our results](../../data/our-results.csv) supply sampled means and uncertainties. Use these standard errors in Ha/atom. The initial record-book queue understated them by about 100×.
 - Checks rejected a missing row, duplicate cell, zero uncertainty and inconsistent training data. Changing a held-out energy leaves its quadratic prediction unchanged. This analysis makes no new verifier measurement or leaderboard claim.
+
+## Prospective follow-up
+
+[The 102-atom test](../hchain-102-multiplets/README.md) improved on K121 by 4.575 µHa/atom with 200 multiplets and one final tight sweep. The original holdout and compression targets above stay frozen. The new checkpoint is a research state without a verifier score.

@@ -1,0 +1,12 @@
+{
+  "tag": "L200",
+  "su2_dim": 200,
+  "norm_squared": 1.0000000000000058,
+  "spin_squared": -8.0461367903276315e-16,
+  "max_sz_dim": 473,
+  "max_block": 62,
+  "max_charge_offset": 4,
+  "max_twosz": 4,
+  "pack_covers_all": true,
+  "balanced_path_fraction": 0.013143373468968919
+}

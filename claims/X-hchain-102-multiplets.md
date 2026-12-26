@@ -2,7 +2,7 @@
 item: X-hchain-102-multiplets
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-26T15:18Z
 branch: research/multiplets-and-symmetry
 ---

@@ -1,0 +1,12 @@
+{
+  "tag": "L160",
+  "su2_dim": 160,
+  "norm_squared": 1.0000000000000022,
+  "spin_squared": 6.661338147750924e-16,
+  "max_sz_dim": 370,
+  "max_block": 54,
+  "max_charge_offset": 4,
+  "max_twosz": 4,
+  "pack_covers_all": true,
+  "balanced_path_fraction": 0.008060701676940533
+}

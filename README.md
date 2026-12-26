@@ -17,6 +17,8 @@ Brought up to date on 2026-12-24 (evening) with every log written by then. Newer
 
 **Certified physical states:** [physical-state and phase-constraint register](CERTIFIED_PHYSICAL_STATE_RESULTS.md) records independently verified order/sector conclusions, with scoped finite and thermodynamic proofs separate from energy records.
 
+**H102 at 1 bohr.** [The 200-multiplet singlet and run logs](research/hchain-102-multiplets/README.md) give −0.340921648550 Ha per atom, 4.575 µHa below the earlier 121-multiplet solver estimate. This is a research checkpoint. The submitted state and its verifier results are unchanged.
+
 **Research synthesis / physics refactor:** [Reusable methods, transfer tests and open physics](RESEARCH_SYNTHESIS.md) connects the certified results into common mathematical mechanisms, failed assumptions, predictive holdouts, and a consolidation plan. Read this before starting a new cross-model strategy.
 
 **Where energy errors come from.** See the [long-chain holdouts and compression costs](research/hchain-length-holdout/README.md), [fixed-spacing hydrogen binding proof](research/hchain-spin-support/README.md) and [Ising gaps and ground-state accuracy](research/ising-parity-gap/README.md). These are research checks independent of official scoring.
