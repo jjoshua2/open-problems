@@ -1,0 +1,48 @@
+{
+  "official": [
+    {
+      "k": "honeycomb-7x7_98_O_K-1 null",
+      "sha": "84a182eba2a5b41a3ffc7296255b5086b1fe6fd1",
+      "pass": true,
+      "cluster": "7 x 7 two-site unit cells (N = Lx x Ly x 2, arXiv:2112.08394 Table III footnote) on the 60-degree rhombus (A(m,n) bonded to B(m,n), B(m-1,n) and B(m,n-1), 0 <= m,n < 7), open boundaries: neither is printed in the source; the flux-free free-Majorana energy of this open patch reproduces the source's Exact column to all 8 printed digits, and the 120-degree rhombus does not (SWEEP.md, 2026-10-20; checks/exact-recompute-2026-10-families/, 2026-10-24)"
+    },
+    {
+      "k": "honeycomb-7x7_98_O_K-1 8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "84a182eba2a5b41a3ffc7296255b5086b1fe6fd1",
+      "pass": true,
+      "cluster": "7 x 7 two-site unit cells (N = Lx x Ly x 2, arXiv:2112.08394 Table III footnote) on the 60-degree rhombus (A(m,n) bonded to B(m,n), B(m-1,n) and B(m,n-1), 0 <= m,n < 7), open boundaries: neither is printed in the source; the flux-free free-Majorana energy of this open patch reproduces the source's Exact column to all 8 printed digits, and the 120-degree rhombus does not (SWEEP.md, 2026-10-20; checks/exact-recompute-2026-10-families/, 2026-10-24)"
+    },
+    {
+      "k": "honeycomb-11x11_242_O_K-1 null",
+      "sha": "811cf3c8f5c97e48fbc826e4b3f7e913d102b5f8",
+      "pass": true,
+      "cluster": "11 x 11 two-site unit cells (N = Lx x Ly x 2, arXiv:2112.08394 Table III footnote) on the 60-degree rhombus (A(m,n) bonded to B(m,n), B(m-1,n) and B(m,n-1), 0 <= m,n < 11), open boundaries: neither is printed in the source; the flux-free free-Majorana energy of this open patch reproduces the source's Exact column to all 8 printed digits, and the 120-degree rhombus does not (SWEEP.md, 2026-10-20; checks/exact-recompute-2026-10-families/, 2026-10-24)"
+    },
+    {
+      "k": "honeycomb-11x11_242_O_K-1 8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "811cf3c8f5c97e48fbc826e4b3f7e913d102b5f8",
+      "pass": true,
+      "cluster": "11 x 11 two-site unit cells (N = Lx x Ly x 2, arXiv:2112.08394 Table III footnote) on the 60-degree rhombus (A(m,n) bonded to B(m,n), B(m-1,n) and B(m,n-1), 0 <= m,n < 11), open boundaries: neither is printed in the source; the flux-free free-Majorana energy of this open patch reproduces the source's Exact column to all 8 printed digits, and the 120-degree rhombus does not (SWEEP.md, 2026-10-20; checks/exact-recompute-2026-10-families/, 2026-10-24)"
+    },
+    {
+      "k": "honeycomb-6x6_72_PO_K1 null",
+      "sha": "3e13a1ec6a97a23eac19ef4b858819ee77c9d41a",
+      "pass": true,
+      "cluster": "6 x 6 two-site unit cells on a cylinder, open along x and periodic along y (arXiv:2009.04129, Fig. 2(a))"
+    },
+    {
+      "k": "honeycomb-6x6_72_PO_K1 8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "3e13a1ec6a97a23eac19ef4b858819ee77c9d41a",
+      "pass": true,
+      "cluster": "6 x 6 two-site unit cells on a cylinder, open along x and periodic along y (arXiv:2009.04129, Fig. 2(a))"
+    }
+  ],
+  "current": [
+    [
+      "Kitaev/honeycomb-11x11_242_O_K-1,-183327866014388939/968000000000000000,-183327866014388939/1000000000000000,-0.1893882913371786,-183.3278660143889,968,KITAEV-OPEN-SITE-HERMITE-WALSH,ready; independently verified exact finite all-gauge lower; inherited open rhombus geometry; no vortex-cap change,Exact finite Kitaev site-resolved Hermite/Walsh lower bounds (primary242 and fixed-rule heldout98),7411,2,cf8ace9c6fb4986146c6ca77e702c4d96a105ac8,https://github.com/jjoshua2/open-problems/blob/7c70be477b5cb310658e67429ca30c77ac8e2e67/CERTIFIED_LOWER_BOUNDS.md#L7411",
+      "Kitaev/honeycomb-6x6_72_PO_K1,-55012960243/288000000000,-55012960243/1000000000,-0.1910172230659722,-55.012960243,288,KITAEV-OPEN-FLUX-XOR,\"ready; exact-solution calibration, strict independently verified improvement; credited prior physical projection and Hermite trace\",Finite Kitaev cylinder exact XOR reserve refinement (25 Dec 2026),7146,2,cf8ace9c6fb4986146c6ca77e702c4d96a105ac8,https://github.com/jjoshua2/open-problems/blob/7c70be477b5cb310658e67429ca30c77ac8e2e67/CERTIFIED_LOWER_BOUNDS.md#L7146",
+      "Kitaev/honeycomb-7x7_98_O_K-1,-2070148653539079/11200000000000000,-14491040574773553/200000000000000,-0.1848347012088463,-72.45520287386776,392,KITAEV-OPEN-SITE-HERMITE-WALSH,ready; independently verified exact finite all-gauge lower; inherited open rhombus geometry; no vortex-cap change,Exact finite Kitaev site-resolved Hermite/Walsh lower bounds (primary242 and fixed-rule heldout98),7410,2,cf8ace9c6fb4986146c6ca77e702c4d96a105ac8,https://github.com/jjoshua2/open-problems/blob/7c70be477b5cb310658e67429ca30c77ac8e2e67/CERTIFIED_LOWER_BOUNDS.md#L7410"
+    ],
+    []
+  ]
+}

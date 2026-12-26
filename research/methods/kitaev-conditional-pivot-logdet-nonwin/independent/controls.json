@@ -1,0 +1,47 @@
+{
+  "inertia": [
+    {
+      "neg": 1,
+      "zero": 0,
+      "twos": 1
+    },
+    {
+      "neg": 0,
+      "zero": 1,
+      "twos": 0
+    },
+    {
+      "neg": 1,
+      "zero": 1,
+      "twos": 0
+    }
+  ],
+  "compare": [
+    {
+      "x": 1,
+      "classes": 11,
+      "contained": true
+    },
+    {
+      "x": 2,
+      "classes": 22,
+      "contained": true
+    }
+  ],
+  "differences": [
+    {
+      "r": 1,
+      "differenceNumerator": "301117825226447000000",
+      "denominator": "200000000000000000000",
+      "exactLower": "73960792/1000000",
+      "exactUpper": "73961130/1000000"
+    },
+    {
+      "r": 2,
+      "differenceNumerator": "68339025226447000000",
+      "denominator": "200000000000000000000",
+      "exactLower": "72796898/1000000",
+      "exactUpper": "72797702/1000000"
+    }
+  ]
+}

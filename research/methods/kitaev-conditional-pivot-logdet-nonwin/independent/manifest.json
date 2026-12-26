@@ -1,0 +1,13 @@
+{
+  "status": "independent PASS",
+  "author": "b7f41bf84b0e29a733fad2b8835846b41ae4eb8e",
+  "scope": "exact r1/r2 separable lex conditional-pivot envelope nonwins, r3 aborted, no physical/new energy bound",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "aa9e640d477b2b1241630ea4ad42e5b5a83d18a5",
+    "alternate.js": "4795a3ac76cefde7d93a0f84152e3db784a4962f",
+    "exact.json": "89762f64e5e138889cc7fb591cf4391853d59a18",
+    "screens.json": "d6afb5dfd65332d5174a4c9626ee28112c476190",
+    "controls.json": "a28a021b728479741b9b65d18624413a5409094e",
+    "source-readback.json": "973b2e91b7ba170fbe9d2e83bfd54794e63c15aa"
+  }
+}

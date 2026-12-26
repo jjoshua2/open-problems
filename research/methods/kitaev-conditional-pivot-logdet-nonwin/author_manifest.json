@@ -1,0 +1,12 @@
+{
+  "scope": "Author conditional-pivot trace norm exact two nonwins; peer pending",
+  "files": {
+    "README.md": "ab4dac882662891a1ec98c704c0d698b20a0c70f",
+    "screen.js": "aa60cad069d70f0bea142c574df91f311dae56e4",
+    "exact-negative.js": "b4575cf2d174810fdcfe3da33383f91ed908973d",
+    "screens.json": "dd36ef174e153593a3c45bda1ab781d47b683633",
+    "exact-negative.json": "488a2dc4cf68cfc62e8ef0e329291010f1a4778f",
+    "sources.json": "4856dcceed67e72aa2514f42f243d5271a7d9050",
+    "comparators.json": "9a054a820dbe8524a06a2e01176b0c5209c308d5"
+  }
+}
