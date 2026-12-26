@@ -1,0 +1,6 @@
+{
+  "replay": true,
+  "badChargeRejected": true,
+  "orientationEqualExact": true,
+  "proof": "all two exact matrices replay byte-identical after fixed-charge/geometry guards"
+}

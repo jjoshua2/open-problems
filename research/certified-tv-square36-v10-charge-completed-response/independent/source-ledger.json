@@ -1,0 +1,108 @@
+{
+  "out": [
+    {
+      "V": "0.01",
+      "ref": null,
+      "sha": "0572c3d3cc99396eb8c8e9a4f685f5e47b2c54ea",
+      "params": {
+        "Nf": 13,
+        "V": 0.01
+      },
+      "N": 36,
+      "boundary": "P"
+    },
+    {
+      "V": "0.01",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "0572c3d3cc99396eb8c8e9a4f685f5e47b2c54ea",
+      "params": {
+        "Nf": 13,
+        "V": 0.01
+      },
+      "N": 36,
+      "boundary": "P"
+    },
+    {
+      "V": "0.1",
+      "ref": null,
+      "sha": "2ab81796d94c0d8c975be742a800fea9dc7d5f11",
+      "params": {
+        "Nf": 13,
+        "V": 0.1
+      },
+      "N": 36,
+      "boundary": "P"
+    },
+    {
+      "V": "0.1",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "2ab81796d94c0d8c975be742a800fea9dc7d5f11",
+      "params": {
+        "Nf": 13,
+        "V": 0.1
+      },
+      "N": 36,
+      "boundary": "P"
+    },
+    {
+      "V": "1",
+      "ref": null,
+      "sha": "17bd519728e14eca7ae6cf91fcd2ab32a85875ac",
+      "params": {
+        "Nf": 13,
+        "V": 1
+      },
+      "N": 36,
+      "boundary": "P"
+    },
+    {
+      "V": "1",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "17bd519728e14eca7ae6cf91fcd2ab32a85875ac",
+      "params": {
+        "Nf": 13,
+        "V": 1
+      },
+      "N": 36,
+      "boundary": "P"
+    },
+    {
+      "V": "10",
+      "ref": null,
+      "sha": "a61c40adac5dc49c6039f785b8e5b1d619ed6b95",
+      "params": {
+        "Nf": 13,
+        "V": 10
+      },
+      "N": 36,
+      "boundary": "P"
+    },
+    {
+      "V": "10",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "a61c40adac5dc49c6039f785b8e5b1d619ed6b95",
+      "params": {
+        "Nf": 13,
+        "V": 10
+      },
+      "N": 36,
+      "boundary": "P"
+    }
+  ],
+  "upperSha": "bb09eccd4a812075100f92a45e0c265c02c26d9f",
+  "upper": [
+    "| tV/square_36_P_13_0.01 | −25140064832128288757/32400000060045636960 ≈ −.77592792547954/site | −25140064832128288757/900000001667934360 total | Explicit normalized 543-determinant correlated momentum CI Rayleigh, exact CAR; below prior exact Slater −419/15 total, no restricted min. | Nominal ED −27.933405318364226 stronger; no record. | [Independent exact proof](research/certified-spinless-tv-nonhalf-ci-matching/INDEPENDENT_AUDIT.md) |",
+    "| tV/square_36_P_13_0.1 | −3075809975062689461/4049999976920513265 ≈ −.75945925742978/site | −12303239900250757844/449999997435612585 total | Explicit normalized 543-determinant momentum CI Rayleigh, exact CAR; below prior exact Slater −82/3 total; no restricted min. | Nominal ED −27.340544159534836 stronger; no record. | [Independent exact proof](research/certified-spinless-tv-nonhalf-ci-matching/INDEPENDENT_AUDIT.md) |",
+    "| tV/square_36_P_13_1 | −7925642945160633319/12960000105402242736 ≈ −.61154651857271/site | −7925642945160633319/360000002927840076 total | Explicit normalized 1343-determinant momentum CI Rayleigh, exact CAR; below prior exact Slater −64/3 total; no restricted min. | Nominal ED −22.07737235783086 stronger; no record. | [Independent exact proof](research/certified-spinless-tv-nonhalf-ci-matching/INDEPENDENT_AUDIT.md) |",
+    "| tV/square_36_P_13_10 | −40257414482546744287852618/196061716157051192693180877 | −161029657930186977151410472/21784635128561243632575653 total ≈ −7.391891440 | Explicit 5920-mask normalized integer signed response trial, same p128+q5792 support as first response, all31608 directed support links; exact CAR contraction, not restricted minimum. Corrected metadata preserves original first integers as historical. | Nominal ED −7.928026240978371 stronger; no record. | [Independent exact refinement](research/certified-spinless-tv-v10-component-response/refinement/independent/INDEPENDENT_AUDIT.md), [erratum audit](research/certified-spinless-tv-v10-component-response/refinement/independent/ERRATUM_RECEIPT.md) |",
+    "| tV/square_36_P_13_10 historical | −5324415631055103067679375072781442/26155912950435539862783938862015093 | −21297662524220412270717500291125768/2906212550048393318087104318001677 total ≈ −7.328322398 | First normalized component response p+1372/10^6 q, p128 q5792, superseded own upper by same-support relaxation. | Nominal ED stronger. | [Independent first response](research/certified-spinless-tv-v10-component-response/independent/INDEPENDENT_AUDIT.md) |",
+    "| tV/square_36_P_13_10 historical | −1259189336455545883661803510742417238833695802402080865211106189/7500000034493346725776654445915621382729955250387783730374651520 ≈ −.167891910756/site | −1259189336455545883661803510742417238833695802402080865211106189/208333334291481853493795956830989482853609868066327325843740320 total | Explicit 3×3 four normalized tile product charges3+3+3+4, all72 bonds, exact density seams and zero hopping; dominated CI positive historical nonwin. | Nominal ED −7.928026240978371 stronger; no record. | [Independent exact proof](research/certified-spinless-tv-nonhalf-ci-matching/INDEPENDENT_AUDIT.md) |"
+  ],
+  "lowerSha": "6775dbcfbf8f7bfc832b4fc57c59aeb7cecf6c77",
+  "lower": [
+    "tV/square_36_P_13_0.01,-387963980773/500000000000,-3491675826957/125000000000,-0.775927961546,-27.933406615656,36,TV-WEAK-FESHBACH-RESOLVENT,ready; strict independently verified finite ED calibration lower,Exact finite weak spinless t–V positive-resolvent Feshbach lower improvements,7280,2,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L7280",
+    "tV/square_36_P_13_0.1,-75950503443/100000000000,-683554530987/25000000000,-0.75950503443,-27.34218123948,36,TV-WEAK-FESHBACH-RESOLVENT,ready; strict independently verified finite ED calibration lower,Exact finite weak spinless t–V positive-resolvent Feshbach lower improvements,7281,2,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L7281",
+    "tV/square_36_P_13_1,-47/72,-47/2,-0.6527777777777778,-23.5,36,TV-LOW-KINETIC-FESHBACH-DONOR,ready; strict independently verified exact finite lower,Exact finite fixed13 spinless tV enlarged momentum Feshbach lower,7300,3,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L7300",
+    "tV/square_36_P_13_10,-103/250,-1854/125,-0.412,-14.832,36,TV-WEIGHTED-RECTANGLE-CAR,ready; strict independently verified exact finite lower,Exact finite nonhalf spinless tV weighted rectangular CAR V10 lower,7318,3,a281d95ab48a728fe1a6e6adf815419ac7cc0d83,https://github.com/jjoshua2/open-problems/blob/39d959e2235de7c57e3e20252111557c086f889c/CERTIFIED_LOWER_BOUNDS.md#L7318"
+  ]
+}

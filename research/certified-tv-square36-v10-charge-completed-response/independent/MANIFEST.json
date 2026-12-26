@@ -1,0 +1,16 @@
+{
+  "scope": "Independent full PASS V10 support boundary charge response and rank-pinched finite event",
+  "author": "1de74e1e1ea78cd89611ceddd09f7a15ce08ff70",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "6d946b7b07f1b1af57fe7709677eaa2875c049d7",
+    "alternate.js": "9b24824fe4764cc9a67c7105a87f93968a8a4930",
+    "alternate-rows.json": "2711cae84a9be37d1d8002be11c492ce27ef15ad",
+    "alternate-bracket.js": "23536f921b9f1ac5b5a2fe01161970d018ab5c7f",
+    "alternate-bracket-rows.json": "21ea4abe3d7d9cc59c7522345f38adb4d8447292",
+    "alternate-rank-cross.js": "844b812fd35c3a4b55b5f0ee287098b3692c57cd",
+    "alternate-rank-cross-rows.json": "dbd728a97f07a1b8078ecc2fb29f19967dfa4e3d",
+    "alternate-event.js": "f3b205a54a0d2f72017594e7a13a334da8b55c0e",
+    "alternate-event-rows.json": "27da7aa527a9a25c9f111ed1d86380aa1fc67a20",
+    "source-ledger.json": "aa400a3ccb472239a1b4c55c13103cf5230a4e95"
+  }
+}

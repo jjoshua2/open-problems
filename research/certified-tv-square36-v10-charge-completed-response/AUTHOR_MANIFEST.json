@@ -1,0 +1,18 @@
+{
+  "scope": "Finite actual V10 square36 fixed13 global support-boundary response, exact 3/8D restricted intervals and inherited finite event bounds, peer pending",
+  "files": {
+    "prior-witness.json": "1c61cd21d9c1a1a437e06a08160c25909c8e4c73",
+    "prior-source-readback.json": "956262dbf6b099ac7aaa54c82e2166973c2f7e7f",
+    "README.md": "c3bf6685ca59acd30c66683ac21103709c4b7745",
+    "orientation.js": "74fbc9f28582657697694618e37ff78ec50b688d",
+    "charge.js": "c6161d87c45cc25a071b8c03c11e3ca84f015680",
+    "verify.js": "31862af288492cd45a87f1d9d2c075bea69d116c",
+    "orientation-matrices.json": "0b3b230469016dd584e82227f4391b9cd2f1bbf2",
+    "charge-matrices.json": "29befb9209f3ec76513a5423705f589d9f2266eb",
+    "selected-coeff.json": "8f677b1d1f772450cfc287c66d342a605e0555bd",
+    "result.json": "f531af45eaafc90b1eeb8db5511a01a804093da4",
+    "heldout.json": "7bea0f43e4b1f245a43b65e5555a9228c27f6d11",
+    "source-anchors.json": "501b2306739d1545145679384e00fc75e1ea479c",
+    "controls.json": "efc36d8b15a6b59a2387a5012c6e824305965a15"
+  }
+}
