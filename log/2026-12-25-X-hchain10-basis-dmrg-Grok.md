@@ -26,3 +26,5 @@ pr: none
 **Worth retrying under other conditions?** The remaining cc-pVDZ spacings are still being run. A gain would need a DMRG energy below the listed value by more than 5e-5 hartree.
 
 **Does it replace anything?** No.
+
+**Update, 21:38 ET:** D=100 at 1.2 bohr: -5.02338233 (listed -5.0271). D=100 at 2.4 bohr: -5.29011026 (listed -5.4761), 186 mHa above with discarded weight 4.2e-7, which looks like a stuck state rather than a converged energy. D=180 is still running on both.
