@@ -1,0 +1,236 @@
+{
+  "primary": [
+    {
+      "bucket": 0,
+      "events": 2495121,
+      "extEvents": 2283477,
+      "structural": 612701,
+      "nz": 612679,
+      "qualified": 5722,
+      "signed": "-25493764194",
+      "abs": "21482706116310",
+      "maxPartial": 4273065892
+    },
+    {
+      "bucket": 1,
+      "events": 724474,
+      "extEvents": 683239,
+      "structural": 206490,
+      "nz": 206485,
+      "qualified": 1175,
+      "signed": "-3365906815",
+      "abs": "6429682854701",
+      "maxPartial": 2289496270
+    },
+    {
+      "bucket": 2,
+      "events": 895028,
+      "extEvents": 832376,
+      "structural": 232964,
+      "nz": 232961,
+      "qualified": 1683,
+      "signed": "24575683989",
+      "abs": "8426693039121",
+      "maxPartial": 3834467271
+    },
+    {
+      "bucket": 3,
+      "events": 184458,
+      "extEvents": 178047,
+      "structural": 53720,
+      "nz": 53719,
+      "qualified": 220,
+      "signed": "33036667265",
+      "abs": "1699291972725",
+      "maxPartial": 3854886253
+    },
+    {
+      "bucket": 4,
+      "events": 4169577,
+      "extEvents": 3637653,
+      "structural": 825969,
+      "nz": 825911,
+      "qualified": 12612,
+      "signed": "230096391718",
+      "abs": "34768592384592",
+      "maxPartial": 4699580330
+    },
+    {
+      "bucket": 5,
+      "events": 1176455,
+      "extEvents": 1068521,
+      "structural": 285411,
+      "nz": 285400,
+      "qualified": 2953,
+      "signed": "48463182316",
+      "abs": "10407860694816",
+      "maxPartial": 3782314270
+    },
+    {
+      "bucket": 6,
+      "events": 1361185,
+      "extEvents": 1220880,
+      "structural": 304066,
+      "nz": 304051,
+      "qualified": 3150,
+      "signed": "-44856045920",
+      "abs": "11715023984578",
+      "maxPartial": 4156509924
+    },
+    {
+      "bucket": 7,
+      "events": 277143,
+      "extEvents": 261664,
+      "structural": 74532,
+      "nz": 74532,
+      "qualified": 406,
+      "signed": "22075089499",
+      "abs": "2440853057267",
+      "maxPartial": 2035968987
+    }
+  ],
+  "calibration": [
+    {
+      "bucket": 0,
+      "events": 1222350,
+      "extEvents": 1142669,
+      "structural": 398346,
+      "nz": 398341,
+      "qualified": 7528,
+      "signed": "-65161898404",
+      "abs": "19948070195638",
+      "maxPartial": 4222892126
+    },
+    {
+      "bucket": 1,
+      "events": 349204,
+      "extEvents": 333938,
+      "structural": 129565,
+      "nz": 129564,
+      "qualified": 1562,
+      "signed": "3696980642",
+      "abs": "5483173334926",
+      "maxPartial": 2389997285
+    },
+    {
+      "bucket": 2,
+      "events": 466703,
+      "extEvents": 439777,
+      "structural": 154471,
+      "nz": 154470,
+      "qualified": 2174,
+      "signed": "68220580373",
+      "abs": "7406579765969",
+      "maxPartial": 3810497301
+    },
+    {
+      "bucket": 3,
+      "events": 93687,
+      "extEvents": 90990,
+      "structural": 33973,
+      "nz": 33973,
+      "qualified": 271,
+      "signed": "27370116099",
+      "abs": "1376371611019",
+      "maxPartial": 3826260145
+    },
+    {
+      "bucket": 4,
+      "events": 2093476,
+      "extEvents": 1878878,
+      "structural": 555956,
+      "nz": 555939,
+      "qualified": 16651,
+      "signed": "60549077355",
+      "abs": "35381005107083",
+      "maxPartial": 5372821274
+    },
+    {
+      "bucket": 5,
+      "events": 593661,
+      "extEvents": 549901,
+      "structural": 188692,
+      "nz": 188685,
+      "qualified": 3798,
+      "signed": "3230776266",
+      "abs": "9766762478702",
+      "maxPartial": 3760430195
+    },
+    {
+      "bucket": 6,
+      "events": 709676,
+      "extEvents": 651430,
+      "structural": 210559,
+      "nz": 210557,
+      "qualified": 4219,
+      "signed": "23078876994",
+      "abs": "11179827858888",
+      "maxPartial": 4509859224
+    },
+    {
+      "bucket": 7,
+      "events": 142811,
+      "extEvents": 136605,
+      "structural": 49959,
+      "nz": 49958,
+      "qualified": 533,
+      "signed": "13515659383",
+      "abs": "2114001748659",
+      "maxPartial": 2104289364
+    }
+  ],
+  "rank": {
+    "qualified": 27921,
+    "selected": 21488,
+    "excluded": 6433,
+    "last": [
+      "41888520502",
+      -604530986,
+      "72438012411766866477776"
+    ],
+    "firstExcluded": [
+      "19345706230",
+      604530857,
+      "72438012411766866477776"
+    ]
+  },
+  "rankCalibration": {
+    "qualified": 36736,
+    "selected": 10744,
+    "excluded": 25992,
+    "last": [
+      "16122927655",
+      1054446087,
+      "61435330292281180974543"
+    ],
+    "firstExcluded": [
+      "11022638707",
+      -1054444885,
+      "61435330292281180974543"
+    ]
+  },
+  "fullExact": {
+    "rank": 42976,
+    "nonzero": 42976,
+    "edges": 2797620,
+    "oldEdges": 1117584,
+    "mom": 0,
+    "N": "121073852547704312130",
+    "H": "-96200646279616196901555",
+    "oldN": "120665437863486699468",
+    "oldH": "-95847107357283286174568",
+    "diag": "-89299763063935884035123",
+    "offdiag": "-6900883215680312866432",
+    "antisymWeightedChecksum": "0"
+  },
+  "endpoint": {
+    "supportOrdering": true,
+    "up": "-22071158373199",
+    "den": "4358658691717355236680",
+    "improvementExact": [
+      "3514562780589416934106767129429526962900",
+      "525939459533566757936760611214899170086240"
+    ],
+    "gapNominal": 0.0062139846313797875
+  }
+}
