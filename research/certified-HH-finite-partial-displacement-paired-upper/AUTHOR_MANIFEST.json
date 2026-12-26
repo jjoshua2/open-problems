@@ -1,0 +1,49 @@
+{
+  "title": "actual six HH partially displaced electronic seam upper",
+  "witnessRefs": [
+    {
+      "U": 1,
+      "ss": [
+        0.85
+      ],
+      "sha": "f3f2fb7e87f691a0b95fc60bb28e0c40247e09d5"
+    },
+    {
+      "U": 2,
+      "ss": [
+        0.8
+      ],
+      "sha": "d4748aa4cd65b49dba4dbc94c1046861a74b42a9"
+    },
+    {
+      "U": 1,
+      "ss": [
+        0.6,
+        1
+      ],
+      "sha": "2c9309990a1538bbf07d45b6d57685e3adb6c314"
+    },
+    {
+      "U": 2,
+      "ss": [
+        0.6,
+        1
+      ],
+      "sha": "5111fd91d8c51ed09dab0cc2bc0185dfccd7ff38"
+    }
+  ],
+  "codeRefs": {
+    "proposal": "952f294ff59275aee57a30d825cd4037f68083c5",
+    "smear": "65a647d1606150a2c892b9d73dd168273c83c96b",
+    "exactTwoBranch": "64645efd12e7765e0ec1c1d6918bdbe35e3980e0",
+    "exactPair": "d50e19f227b7fd4bed51c3a92f27cb954ac02d26"
+  },
+  "results": "c86c40fe26ffd9f8a15aaa20f4a63d6b7553b068",
+  "compControls": "383f10dcbef3aafd1436e514b9e3635a15ca34a1",
+  "screens": "91996d0884793579cab42bed9c94742ead320e1a",
+  "sources": "f758c80d51005e5327e7e3856dfe08fff2e8c727",
+  "transfer": "6450eabe4929c9dbb60ce3d7559cebb2b66f8c11",
+  "replay": "017558ca2eb5109a45a47a9c967a9e1a2b3c200a",
+  "replayLog": "a70c23f54c20932b7091a0994452b2d1ba4c97aa",
+  "README": "6e731534a216d5310a9978854f0b95a3dfb35c2f"
+}

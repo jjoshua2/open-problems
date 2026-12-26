@@ -1,0 +1,175 @@
+{
+  "official": [
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "16a488ec93aab7b0c869267e8db75bddf68f91af",
+      "pass": true,
+      "nominal": [
+        [
+          "DMET",
+          -126.24
+        ]
+      ]
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228",
+      "ref": "main",
+      "sha": "16a488ec93aab7b0c869267e8db75bddf68f91af",
+      "pass": true,
+      "nominal": [
+        [
+          "DMET",
+          -126.24
+        ]
+      ]
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U2_w5_g3.16228",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "1e6c885748733d1bcb5b62e6e8437f7ce08b1de3",
+      "pass": true,
+      "nominal": [
+        [
+          "DMET",
+          -114.976
+        ]
+      ]
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U2_w5_g3.16228",
+      "ref": "main",
+      "sha": "1e6c885748733d1bcb5b62e6e8437f7ce08b1de3",
+      "pass": true,
+      "nominal": [
+        [
+          "DMET",
+          -114.976
+        ]
+      ]
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U1_w5_g3.16228",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "c57e252f4d23aaf5f1b2c008565b864437d6c69e",
+      "pass": true,
+      "nominal": [
+        [
+          "DMRG",
+          -125.856
+        ]
+      ]
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U1_w5_g3.16228",
+      "ref": "main",
+      "sha": "c57e252f4d23aaf5f1b2c008565b864437d6c69e",
+      "pass": true,
+      "nominal": [
+        [
+          "DMRG",
+          -125.856
+        ]
+      ]
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U2_w5_g3.16228",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "cd7a06edc9139ab8453365f72dc9b233142d04d1",
+      "pass": true,
+      "nominal": [
+        [
+          "DMRG",
+          -113.856
+        ]
+      ]
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U2_w5_g3.16228",
+      "ref": "main",
+      "sha": "cd7a06edc9139ab8453365f72dc9b233142d04d1",
+      "pass": true,
+      "nominal": [
+        [
+          "DMRG",
+          -113.856
+        ]
+      ]
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "48a42629f72210bb46d52f2cb0983735905c2835",
+      "pass": true,
+      "nominal": [
+        [
+          "DMET",
+          -1988.28
+        ]
+      ]
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228",
+      "ref": "main",
+      "sha": "48a42629f72210bb46d52f2cb0983735905c2835",
+      "pass": true,
+      "nominal": [
+        [
+          "DMET",
+          -1988.28
+        ]
+      ]
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U2_w5_g3.16228",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "99025aade714d60dd6aa4d2e6082cfa1c4f8ca10",
+      "pass": true,
+      "nominal": [
+        [
+          "DMET",
+          -1808.352
+        ]
+      ]
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U2_w5_g3.16228",
+      "ref": "main",
+      "sha": "99025aade714d60dd6aa4d2e6082cfa1c4f8ca10",
+      "pass": true,
+      "nominal": [
+        [
+          "DMET",
+          -1808.352
+        ]
+      ]
+    }
+  ],
+  "registry": [
+    {
+      "path": "CERTIFIED_FINITE_VARIATIONAL_UPPERS.md",
+      "sha": "8defedd08492dfd1b4aa6e71fc722c32e34cd354",
+      "rows": []
+    },
+    {
+      "path": "BEST_CERTIFIED_LOWER_BOUNDS.csv",
+      "sha": "59a4cc492af4e2906b5b112f8b67964247d9f2f5",
+      "rows": [
+        "HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228,-1046649/250000,-2093298/15625,-4.186596,-133.971072,32,HH-LIEB-WU-DISPLACED-VACUUM-SCHUR,ready; independently audited full-oscillator finite lower,Exact six Hubbard–Holstein full-oscillator displaced-vacuum Schur and credited Lieb–Wu transfer,7632,5,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L7632",
+        "HubbardHolstein/chain_32_A_e32_U2_w5_g3.16228,-1913269/500000,-1913269/15625,-3.826538,-122.449216,32,HH-LIEB-WU-DISPLACED-VACUUM-SCHUR,ready; independently audited full-oscillator finite lower,Exact six Hubbard–Holstein full-oscillator displaced-vacuum Schur and credited Lieb–Wu transfer,7633,5,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L7633",
+        "HubbardHolstein/chain_32_O_e32_U1_w5_g3.16228,-2077433/500000,-2077433/15625,-4.154866,-132.955712,32,HH-LIEB-WU-DISPLACED-VACUUM-SCHUR,ready; independently audited full-oscillator finite lower,Exact six Hubbard–Holstein full-oscillator displaced-vacuum Schur and credited Lieb–Wu transfer,7634,5,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L7634",
+        "HubbardHolstein/chain_32_O_e32_U2_w5_g3.16228,-949063/250000,-1898126/15625,-3.796252,-121.480064,32,HH-LIEB-WU-DISPLACED-VACUUM-SCHUR,ready; independently audited full-oscillator finite lower,Exact six Hubbard–Holstein full-oscillator displaced-vacuum Schur and credited Lieb–Wu transfer,7635,4,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L7635",
+        "HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228,-1040117/250000,-65527371/31250,-4.160468,-2096.875872,504,HH-LIEB-WU-DISPLACED-VACUUM-SCHUR,ready; independently audited full-oscillator finite lower,Exact six Hubbard–Holstein full-oscillator displaced-vacuum Schur and credited Lieb–Wu transfer,7636,5,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L7636",
+        "HubbardHolstein/chain_504_A_e504_U2_w5_g3.16228,-3804143/1000000,-239661009/125000,-3.804143,-1917.288072,504,HH-LIEB-WU-DISPLACED-VACUUM-SCHUR,ready; independently audited full-oscillator finite lower,Exact six Hubbard–Holstein full-oscillator displaced-vacuum Schur and credited Lieb–Wu transfer,7637,5,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L7637"
+      ]
+    }
+  ],
+  "mandatoryErratum": {
+    "original": "53f9c228f3eccc95dbfcc7e55840b118c89fc240",
+    "correctedREADME": "b2f2ac1e246066ad556297b903b26e7442dc0173",
+    "erratum": "0f37a2897c4cac2c0b9cef5e436207b47433a487",
+    "unchangedReplay": "017558ca2eb5109a45a47a9c967a9e1a2b3c200a",
+    "unchangedRows": "6450eabe4929c9dbb60ce3d7559cebb2b66f8c11",
+    "unchangedReplayLog": "a70c23f54c20932b7091a0994452b2d1ba4c97aa"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "result": {
+    "exactPair": 2,
+    "exactTwoBranch": 2,
+    "transfer": [
+      "HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228",
+      "HubbardHolstein/chain_32_A_e32_U2_w5_g3.16228",
+      "HubbardHolstein/chain_32_O_e32_U1_w5_g3.16228",
+      "HubbardHolstein/chain_32_O_e32_U2_w5_g3.16228",
+      "HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228",
+      "HubbardHolstein/chain_504_A_e504_U2_w5_g3.16228"
+    ],
+    "heldout": {
+      "direct": [
+        "1150",
+        "-250930000000280778371320857700",
+        "-2000"
+      ],
+      "factor": [
+        "1150",
+        "-250930000000280778371320857700",
+        "-2000"
+      ],
+      "cross": "1150",
+      "seamResponseDiagonal": "0",
+      "P": 16,
+      "A": 16
+    }
+  },
+  "rejected": 4
+}
