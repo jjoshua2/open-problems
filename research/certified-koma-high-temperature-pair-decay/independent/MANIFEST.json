@@ -1,0 +1,17 @@
+{
+  "status": "independent PASS",
+  "author": "529a1962bcb936e913e3694bf768ead738198d77",
+  "files": {
+    "audit.md": "ec0f5d4cd27df9b8ba1c4ca7d7db15096af6b223",
+    "coefficients.js": "0fb93618325d373c2ec775bda35910157db64a19",
+    "coefficient-rows.json": "cdc23f41e7340f1f86a8c373700735a9dc035461",
+    "literal-bond.js": "34af007f67df183403e2a1f93fc7c53de639808a",
+    "literal-bond-rows.json": "41694f99bef358e38ebe79ed920ce23f89705bc7",
+    "census.js": "29f546b0f47fd37a32666ac2debe8091bc77a998",
+    "census-rows.json": "c195138fac452928cc2af60192dcd6e553552692",
+    "trace-factor.js": "7405f2d0e393e36f7c95d00699a0001431929e23",
+    "trace-factor-rows.json": "2219a2a7e4b48f097d7b52ad3f7ef0eee25b04e1"
+  },
+  "supersedes": "179f05fc3efe69bae4f2fa795ddbbcf26e060325",
+  "note": "control count wording only"
+}

@@ -1,0 +1,8 @@
+function traceFactorTest(){
+function opsApply(mask,ops,n){let l=[];for(let i=0;i<n;i++)if(mask>>i&1)l.push(i);let sign=1n;for(let [i,create]of ops){let p=l.indexOf(i);if(create){if(p>=0)return null;p=l.filter(v=>v<i).length;l.splice(p,0,i)}else{if(p<0)return null;l.splice(p,1)}if(p%2)sign=-sign}return[l.reduce((m,i)=>m+2**i,0),sign]}
+function graph(n,edges,marked,max){let d=2**(2*n),terms=[];for(let [a,b,g,k]of edges){for(let [i,j,s] of [[a,b,1],[b,a,-1]]){terms.push({op:[[2*j,0],[2*j+1,0],[2*i+1,1],[2*i,1]],r:BigInt(g),im:0n});for(let h=0;h<2;h++)terms.push({op:[[2*j+h,0],[2*i+h,1]],r:0n,im:BigInt(s*k)})}}let lists=Array.from({length:d},(_,m)=>terms.flatMap(t=>{let z=opsApply(m,t.op,2*n);return z?[[z[0],z[1]*t.r,z[1]*t.im]]:[]})),out=Array.from({length:max+1},()=>[0n,0n]);for(let i=0;i<d;i++){let z=new Map([[i,[1n,0n]]]);for(let m=0;m<=max;m++){for(let [j,[a,b]]of z){let target=marked?opsApply(j,[[2*marked[1],0],[2*marked[1]+1,0],[2*marked[0]+1,1],[2*marked[0],1]],2*n):[j,1n];if(target&&target[0]===i){out[m][0]+=target[1]*a;out[m][1]+=target[1]*b}}
+let next=new Map;for(let [j,[a,b]]of z)for(let [k,x,y]of lists[j]){let v=next.get(k)||[0n,0n];next.set(k,[v[0]+a*x-b*y,v[1]+a*y+b*x])}z=next}}return out}
+let A=graph(2,[[0,1,3,1]],[0,1],6),B=graph(2,[[0,1,2,-1]],null,6),C=graph(4,[[0,1,3,1],[2,3,2,-1]],[0,1],6),choose=(n,k)=>{let a=1n;for(let i=1;i<=k;i++)a=a*BigInt(n+1-i)/BigInt(i);return a};
+for(let n=0;n<=6;n++){let x=0n,y=0n;for(let k=0;k<=n;k++){let [a,b]=A[k],[c,d]=B[n-k],w=choose(n,k);x+=w*(a*c-b*d);y+=w*(a*d+b*c)}if(x!==C[n][0]||y!==C[n][1])throw Error('disconnected trace')}
+return{A:A.map(z=>z.map(String)),B:B.map(z=>z.map(String)),C:C.map(z=>z.map(String)),dimensions:[16,16,256],match:true}
+}

@@ -1,0 +1,16 @@
+{
+  "status": "author candidate pending independent peer",
+  "scope": "same explicit Koma grand full Fock cubic pair hopping weak single hopping B=gprime=0, high-T onsite pair exclusion only",
+  "priorLowAuthor": "a4316a52ab173890ac17097f140b5c7e13462911",
+  "priorLowCode": "d0b13badbfa06e9946fab892f92874f018c78348",
+  "files": {
+    "README.md": "f44b80b3c37729fe980f849e73cc8ce1dbec7590",
+    "cert.js": "8e6289ba3aefc947663c66cf321456cdba1e890e",
+    "rows.json": "6f61ddd22f6841f6e4ddcb0aac10c9bbaee6b4d0"
+  },
+  "thresholds": {
+    "k<=1/40": "19/2",
+    "k<=1/20": "23/2",
+    "k=0": ">6"
+  }
+}
