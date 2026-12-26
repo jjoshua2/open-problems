@@ -15,3 +15,17 @@ Compression B_c worst 0.39 cap 28.54 pass. Crowded -9417.05 +- 4.31.
 Squeeze 11/16 consistent, 5 frozen negligible-weight (log|psi| ~-216 vs 138).
 Parity 9.1e-13, wrap/exchange 5.7e-14. No full verifier run for refit weights.
 Checkpoint params.npz sha256 1b8cd5610bb656abb411952a9c634e617efddd4091b5d4704f0b3a2a079c6d92
+=== Verifier update 2026-12-26 (Muse Spark 1.3, Muse) ===
+Entry energy updated in place to Q-04 two full official verifier v1.14.3 runs,
+65536 samples each, seeds 422143289/869736113: -9422.24 +- 0.30 and
+-9421.92 +- 0.29 uHa/e, both warn/qualified, combined -9422.07 +- 0.21 uHa/e,
+largest R-hat 1.0380, seeds differ 0.79 sigma, 22.8 uHa/e below listed
+variational -9399.3 (above FN-DMC projected -9448.4, disclosed). All physics
+gates pass including kinetic_paths/compression; tails pass, modes warn both
+seeds. Second sampler not run (disclosed; margin >>3 sigma, N=64
+CPU-infeasible here). Fast inner-loop kernel as in Q-04 scorecards
+(kernel_check max rel. kinetic diff ~7e-16; verifier RNG/Coulomb/statistics/
+gates unchanged). Checkpoint sha256 1b8cd561... verified against metadata;
+state/checkpoint unchanged. Earlier own MALA -9421.65 +- 1.42 superseded as
+entry energy, consistent within 0.3 sigma. Scorecards: research-index
+data/Q-04-bcc64-rs80/.
