@@ -1,0 +1,11 @@
+{
+  "status": "independent PASS all exact physical and selection",
+  "author": "2ecd2919dfbdacaead67e286532ebf0f4a7e6b49",
+  "audit": "7ada14641e36ef34ed135874ef64fb6f86ae45cd",
+  "rows": "7623044888019c905854a3b037b5cab9ebcaff79",
+  "group": "ab6c4ee97d1db0bfa23006459a109a6496780243",
+  "target": "2833c1dea597b9a0c16f95c314fd712e7805204b",
+  "source": "17bd519728e14eca7ae6cf91fcd2ab32a85875ac",
+  "checkpoint": "903b19778bdcc39f5946f0023a65da08e9976e76",
+  "upper": "-22.072390260901"
+}

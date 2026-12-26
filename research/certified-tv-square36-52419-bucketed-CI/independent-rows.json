@@ -1,0 +1,240 @@
+{
+  "status": "independent PASS all16 bucket census and all9443 selected target residuals and ranking, full physical exact",
+  "sourcePinLive": "17bd519728e14eca7ae6cf91fcd2ab32a85875ac",
+  "exactPhysical": {
+    "rank": 52419,
+    "nonzero": 52419,
+    "edges": 3615732,
+    "oldEdges": 2797620,
+    "mom": 0,
+    "N": "121154802390118940929",
+    "H": "-96270338892137382050556",
+    "oldN": "121073852547704312130",
+    "oldH": "-96200646279616196901555",
+    "diag": "-89340979156640663934264",
+    "offdiag": "-6929359735496718116292",
+    "antisymWeightedChecksum": "0"
+  },
+  "supportOrdering": true,
+  "target": {
+    "count": 9443,
+    "links": 368623,
+    "qualified": [
+      1529,
+      426,
+      356,
+      55,
+      492,
+      129,
+      67,
+      21,
+      3103,
+      968,
+      890,
+      140,
+      903,
+      196,
+      128,
+      40
+    ],
+    "rank": "exact all",
+    "first": [
+      "1075124471",
+      607126901,
+      "52250837804799531598365"
+    ],
+    "last": [
+      "35450663095",
+      -370355828,
+      "38085197056718127079155"
+    ]
+  },
+  "stats": [
+    {
+      "bucket": 0,
+      "events": 3746018,
+      "extEvents": 3305215,
+      "structural": 645820,
+      "nz": 645508,
+      "qualified": 1529,
+      "signed": "16170526084",
+      "abs": "15894802289234",
+      "maxPartial": 2932105510
+    },
+    {
+      "bucket": 1,
+      "events": 1272846,
+      "extEvents": 1169850,
+      "structural": 262706,
+      "nz": 262658,
+      "qualified": 426,
+      "signed": "6363230293",
+      "abs": "6394613879739",
+      "maxPartial": 2505491837
+    },
+    {
+      "bucket": 2,
+      "events": 1181056,
+      "extEvents": 1087390,
+      "structural": 243336,
+      "nz": 243129,
+      "qualified": 356,
+      "signed": "-18393066253",
+      "abs": "5698631333511",
+      "maxPartial": 1862287630
+    },
+    {
+      "bucket": 3,
+      "events": 294686,
+      "extEvents": 283071,
+      "structural": 73408,
+      "nz": 73374,
+      "qualified": 55,
+      "signed": "-11064030153",
+      "abs": "1572495137245",
+      "maxPartial": 1241555768
+    },
+    {
+      "bucket": 4,
+      "events": 1392703,
+      "extEvents": 1263254,
+      "structural": 277527,
+      "nz": 277501,
+      "qualified": 492,
+      "signed": "-9340999723",
+      "abs": "7055933514319",
+      "maxPartial": 3100614442
+    },
+    {
+      "bucket": 5,
+      "events": 375519,
+      "extEvents": 353967,
+      "structural": 93464,
+      "nz": 93432,
+      "qualified": 129,
+      "signed": "2587564248",
+      "abs": "2183649492462",
+      "maxPartial": 949663942
+    },
+    {
+      "bucket": 6,
+      "events": 319258,
+      "extEvents": 304036,
+      "structural": 75425,
+      "nz": 75405,
+      "qualified": 67,
+      "signed": "15947346235",
+      "abs": "1691459461159",
+      "maxPartial": 970150016
+    },
+    {
+      "bucket": 7,
+      "events": 62895,
+      "extEvents": 61399,
+      "structural": 19834,
+      "nz": 19817,
+      "qualified": 21,
+      "signed": "1903994693",
+      "abs": "334581316335",
+      "maxPartial": 701225985
+    },
+    {
+      "bucket": 8,
+      "events": 6073738,
+      "extEvents": 5044391,
+      "structural": 807731,
+      "nz": 807259,
+      "qualified": 3103,
+      "signed": "62424363182",
+      "abs": "22649853786502",
+      "maxPartial": 4132061134
+    },
+    {
+      "bucket": 9,
+      "events": 2177233,
+      "extEvents": 1868425,
+      "structural": 344424,
+      "nz": 344311,
+      "qualified": 968,
+      "signed": "-8296297827",
+      "abs": "9754237098335",
+      "maxPartial": 3654042074
+    },
+    {
+      "bucket": 10,
+      "events": 1899266,
+      "extEvents": 1659331,
+      "structural": 320726,
+      "nz": 320500,
+      "qualified": 890,
+      "signed": "12385498047",
+      "abs": "8207478893455",
+      "maxPartial": 3792801635
+    },
+    {
+      "bucket": 11,
+      "events": 487777,
+      "extEvents": 448459,
+      "structural": 95734,
+      "nz": 95707,
+      "qualified": 140,
+      "signed": "-6229010449",
+      "abs": "2443359727457",
+      "maxPartial": 2257445250
+    },
+    {
+      "bucket": 12,
+      "events": 2057023,
+      "extEvents": 1774731,
+      "structural": 329573,
+      "nz": 329543,
+      "qualified": 903,
+      "signed": "-2550611257",
+      "abs": "9093155386311",
+      "maxPartial": 4165942440
+    },
+    {
+      "bucket": 13,
+      "events": 518928,
+      "extEvents": 475205,
+      "structural": 102455,
+      "nz": 102417,
+      "qualified": 196,
+      "signed": "-5959729151",
+      "abs": "2820806507175",
+      "maxPartial": 1736913054
+    },
+    {
+      "bucket": 14,
+      "events": 463171,
+      "extEvents": 427460,
+      "structural": 93715,
+      "nz": 93701,
+      "qualified": 128,
+      "signed": "7462642847",
+      "abs": "2324341716989",
+      "maxPartial": 2045501183
+    },
+    {
+      "bucket": 15,
+      "events": 80040,
+      "extEvents": 78353,
+      "structural": 20545,
+      "nz": 20532,
+      "qualified": 40,
+      "signed": "2004211774",
+      "abs": "411605932306",
+      "maxPartial": 631623701
+    }
+  ],
+  "endpoint": {
+    "den": "4361572886044281873444",
+    "up": "-22072390260901",
+    "gainExact": [
+      "650525935533884606440510231414990799685",
+      "528072432480990526347383866502473734075720"
+    ],
+    "gain": 0.0012318877023698867,
+    "gapNominal": 0.004982096929012414
+  }
+}

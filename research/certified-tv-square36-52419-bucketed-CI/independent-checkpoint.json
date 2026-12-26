@@ -1,0 +1,8 @@
+{
+  "author": "2ecd2919dfbdacaead67e286532ebf0f4a7e6b49",
+  "priorPeer": "a985aad56964f93b4ce7473d56b60a0b5f1e7ce7",
+  "group": "ab6c4ee97d1db0bfa23006459a109a6496780243",
+  "target": "2833c1dea597b9a0c16f95c314fd712e7805204b",
+  "checkpoint": "395bfe0c92b4dc7df125f778be79d2be3c59bb11",
+  "status": "independent checkpoint; exact physical and all selected target rows pass, 13 of 16 streaming bucket stats pass; remaining 9,10,11 pending"
+}

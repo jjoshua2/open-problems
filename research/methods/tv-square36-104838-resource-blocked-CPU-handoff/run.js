@@ -1,0 +1,7 @@
+// node --max-old-space-size=8192 run.js mode ...  (place cpu.js next to this file)
+const fs=require('fs'),a=require('./cpu.js'),[mode,...args]=process.argv.slice(2);const read=p=>JSON.parse(fs.readFileSync(p)),write=(p,x)=>fs.writeFileSync(p,JSON.stringify(x));
+if(mode==='assemble'){const [out,...parts]=args;let basis=[],q=[];for(let path of parts){let x=read(path);if(x.start!==basis.length||x.basis.length!==x.q.length)throw Error('part');basis.push(...x.basis);q.push(...x.q)}write(out,{V:'1',basis,q});}
+else if(mode==='select'){const [input,out,...prefix]=args,tr=read(input),N='121154802390118940929',H='-96270338892137382050556',cap=52419,group=prefix.map(Number);if(!group.length||group.some(x=>x<0||x>15||!Number.isInteger(x))||new Set(group).size!==group.length||group.includes(0)&&group.length!==1)throw Error('prefix');let r=group[0]===0?a.bucketOne(tr,N,H,cap,0):a.bucketGroup(tr,N,H,cap,group);write(out,r);}
+else if(mode==='merge'){const [input,out,...files]=args;write(out,a.mergeLow(read(input),files.map(read)));}
+else if(mode==='optimize'){const [selected,out]=args,tr=read(selected).next,s=a.csr2(tr),before=a.exactCSR(s,tr.q),r=a.optimize(s,tr.q);write(out,{stats:{N:s.N,edges:s.C.length,mom:s.mom},before,after:r.exact,history:r.history,trial:{V:'1',basis:tr.basis,q:r.q}});}
+else throw Error('unknown mode');
