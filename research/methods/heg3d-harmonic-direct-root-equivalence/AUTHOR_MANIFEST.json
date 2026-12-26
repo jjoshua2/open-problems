@@ -1,0 +1,10 @@
+{
+  "status": "author theorem and bounded numerical nonwin; independent review pending",
+  "prior": "cef42b55c2394198791217981c8b2190482fae20",
+  "files": {
+    "README.md": "0ec739860dd749cae974d3b84728cecb9d2862e3",
+    "screen.js": "1686500be94eb9c00fdaa3ca498622635644b99a",
+    "rows.json": "3bee62457c785b33dee02130707ba8bb6a3d714d"
+  },
+  "scope": "equivalence theorem exact; shape perturbation screen not certificate"
+}
