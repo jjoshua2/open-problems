@@ -1,0 +1,12 @@
+{
+  "author": "c07e1c88315b5e5e1e71e0fd3e9c87c4ad9f6247",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "3f15df831ceccfcd8dabb87f64ba43a0e9fb5c8e",
+    "audit.py": "399e0812b30c5a4e70309d2a7468841b7ab5cb88",
+    "audit.log": "d5dba7c08b6b0f2c7c87b819134588b3da8e293f",
+    "source_readback.json": "d8acf2ebdd5e32f3d33d52236ece3ef7b5c152de",
+    "prior_macro_subset.json": "20248f6ff42f96c8377d46c3f77e1d74c1e37b48",
+    "prior_upper_summary.json": "18eff7d421e50df34af09dad83bf6ef45481a3fb"
+  },
+  "verdict": "PASS 135 all exact and 129 strict finite ground-only Hamming-tail probabilities"
+}

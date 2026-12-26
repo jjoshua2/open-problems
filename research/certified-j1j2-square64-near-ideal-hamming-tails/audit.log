@@ -1,0 +1,16 @@
+J 1/10 nine exact rows PASS
+J 1/5 nine exact rows PASS
+J 3/10 nine exact rows PASS
+J 2/5 nine exact rows PASS
+J 9/20 nine exact rows PASS
+J 12/25 nine exact rows PASS
+J 1/2 nine exact rows PASS
+J 13/25 nine exact rows PASS
+J 11/20 nine exact rows PASS
+J 3/5 nine exact rows PASS
+J 13/20 nine exact rows PASS
+J 7/10 nine exact rows PASS
+J 4/5 nine exact rows PASS
+J 9/10 nine exact rows PASS
+J 1 nine exact rows PASS
+all 135 exact rows; 129 strict vs both baseline and macro, 6 nonwins
