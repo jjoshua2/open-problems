@@ -1,0 +1,9 @@
+{
+  "tag": "P256",
+  "su2_dim": 256,
+  "draws": 4096,
+  "seed": 1947,
+  "unique": 4096,
+  "norm_squared": 1.0000000000000075,
+  "max_relative_probability_error": 1.136868377216225e-13
+}

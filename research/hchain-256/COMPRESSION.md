@@ -89,4 +89,4 @@ cp "$MPSDIR"/RA97-mps_info.bin "$MPSDIR"/F.MPS.RA97.* "$MPSDIR"/F.MPS.INFO.RA97.
 MPSDIR=run/compact python "$HERE/save_compact.py"
 ```
 
-To check the distributed compact state alone, verify the digests in HERE, unpack `RA97.tar.xz` into a clean directory, and follow the P256 verification commands with tag RA97 and that directory. The direct-draw check used 1,024 samples and seed 1947. Its structural path fraction matches P200's 1.31434%. No sampler or energy qualification follows from the DMRG result.
+To check the distributed compact state alone, use `grep RA97 PARTS.sha | sha256sum -c -` in HERE, unpack `RA97.tar.xz` into a clean directory, and follow the P256 verification commands with tag RA97 and that directory. The direct-draw check used 1,024 samples and seed 1947. Its structural path fraction matches P200's 1.31434%. No sampler or energy qualification follows from the DMRG result.
