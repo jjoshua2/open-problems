@@ -2,7 +2,7 @@
 item: X-refit-113p40-verifier-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-26T00:40Z
 branch: muse-refit-113p40-20261224
 ---
@@ -12,3 +12,5 @@ branch: muse-refit-113p40-20261224
 **Checks before claiming:** grepped all claim contents for 113p40/square_113_P_113_0_40 (X-refit-113p40-muse and X-refit-113p40-ext49-muse done; X-floating-crystal-2d released, 113 rs40 not done); BACKLOG/FAILED/OVERTAKEN/UNTRIED/library INDEX searched; library/lib.py not run (cloned content not executed), INDEX text search replicated.
 
 **Success:** qualified verifier energy (8k-16k, disclosed) below listed, pre-screen pass, #336 updated in place, CI validate pass. **Failure:** verifier at/above listed (failed; #336 corrected/withdrawn) or inside bars/unqualified (inconclusive). Unresolved only if no usable verifier number.
+
+**Outcome: unresolved (Muse, Muse Spark 1.3).** Verifier reduced 8192 produced no sample in ~15 min CPU and was stopped; no usable number, PR #336 untouched. Log: log/2026-12-26-X-refit-113p40-verifier-muse.md.
