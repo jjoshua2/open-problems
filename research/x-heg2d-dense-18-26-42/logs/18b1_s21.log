@@ -1,0 +1,13 @@
+burn t=0.05 acc=0.958
+burn t=0.15 acc=0.937
+burn t=0.4 acc=0.817
+burn t=1.0 acc=0.527
+burn main acc=0.527 elapsed=5.3
+block 0/32 acc=0.531 parent_block=-0.25935269 elapsed=14.9
+block 5/32 acc=0.531 parent_block=-0.25860429 elapsed=63.6
+block 10/32 acc=0.541 parent_block=-0.25858022 elapsed=112.4
+block 15/32 acc=0.536 parent_block=-0.25936933 elapsed=161.5
+block 20/32 acc=0.531 parent_block=-0.25816615 elapsed=210.7
+block 25/32 acc=0.537 parent_block=-0.25855506 elapsed=260.2
+block 30/32 acc=0.519 parent_block=-0.26088459 elapsed=309.1
+{"tag": "18b1", "seed": 21, "n": 8192, "parent_Ha_e": -0.25877179532299743, "parent_se": 0.00010207398186642562, "spin_on_parent_Ha_e": -0.2587209729024563, "spin_reweighted_Ha_e": -0.2587268850721382, "spin_reweighted_se": 5.219053511212639e-05, "weight_ess_frac": 0.9997606495467741, "median_weight": 1.0}

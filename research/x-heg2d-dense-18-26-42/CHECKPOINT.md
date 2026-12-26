@@ -39,3 +39,22 @@ Second mixed chain, seed 3, 2048 samples:
 - <S^2> = -0.00005, std 0.0089
 
 The two seeds do not agree on a gain, and neither resolves the 39 uHa/e linear-response estimate from the 2026-12-25 total-spin log. No crowded-start check and no op_verify yet. square_18 rs 0.5, 1, 2 and the 26 and 42 electron cells are not measured.
+
+## Checkpoint 2026-12-25 20:47 ET, status open
+
+Collected the spin-0 screen (c = 1/7) that the previous run left going. No optimization was repeated. Paired difference = spin-0 local energy minus parent local energy on the same parent samples, block errors over 256-walker blocks. Energies in Ha/e, differences in uHa/e.
+
+| cell | seeds | samples | parent | spin-0 reweighted | paired spin - parent | spin-0 - entry | claimed gain |
+|---|---|---:|---:|---:|---:|---:|---:|
+| square_18 rs 0.1 | 11 | 4096 | 40.130830(1646) | 40.131285(1124) | +472 +/- 926 | +1011 +/- 1179 | 39 |
+| square_18 rs 0.5 | 21, 22 | 24576 | 0.492791(94) | 0.492751(57) | -37 +/- 65 | +107 +/- 79 | 23 |
+| square_18 rs 1 | 21 | 8192 | -0.258772(102) | -0.258727(52) | +51 +/- 63 | -49 +/- 57 | 15 |
+| square_18 rs 2 | 21 | 8192 | -0.272138(35) | -0.272131(27) | +8 +/- 18 | +38 +/- 29 | 13 |
+| square_26 rs 0.1 | 31 | 4096 | 45.810216(1185) | 45.809994(1248) | -85 +/- 747 | -219 +/- 1303 | 197 |
+| square_26 rs 0.5 | 31 | 4096 | 0.731366(315) | 0.731507(261) | +169 +/- 154 | -78 +/- 267 | 115 |
+| square_42 rs 0.1 | 41 | 1024 | 42.164011(662) | 42.163670(985) | -317 +/- 1500 | -229 +/- 1011 | 63 |
+| square_42 rs 0.5 | 41 | 1024 | 0.588905(333) | 0.588815(281) | -91 +/- 120 | -44 +/- 283 | 27 |
+
+The 18 rs 0.5 seeds disagree: seed 21 paired -281 +/- 110, seed 22 +85 +/- 77.
+
+No cell has a spin-0 energy more than 3 combined standard errors below its pair-motion entry, so nothing was packaged, no crowded-start check was run, and op_verify was not run (none was running). Outcome for every cell: inconclusive. The paired spin-minus-parent differences are all within about 1.1 standard errors of zero, and their sample spread is 1.5 to 66 mHa/e, so resolving the claimed 13 to 197 uHa/e gains with this estimator would take roughly 10^2 to 10^3 times more samples. The claimed gains come from the total-spin tool's lower-variance estimate, which this direct local-energy screen neither confirms nor rules out.

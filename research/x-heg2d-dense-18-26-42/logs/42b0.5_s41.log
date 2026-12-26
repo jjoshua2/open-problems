@@ -1,0 +1,7 @@
+burn t=0.05 acc=0.903
+burn t=0.15 acc=0.900
+burn t=0.4 acc=0.785
+burn t=1.0 acc=0.501
+burn main acc=0.498 elapsed=25.8
+block 0/4 acc=0.508 parent_block=0.58841001 elapsed=321.1
+{"tag": "42b0.5", "seed": 41, "n": 1024, "parent_Ha_e": 0.5889054902718409, "parent_se": 0.00033272804697915057, "spin_on_parent_Ha_e": 0.5888147194122078, "spin_reweighted_Ha_e": 0.5888154670486676, "spin_reweighted_se": 0.0002805754634631232, "weight_ess_frac": 0.9996608187440842, "median_weight": 1.0}
