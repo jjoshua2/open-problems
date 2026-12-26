@@ -448,3 +448,7 @@ More general arbitrary correlated S and trial counting T_r contained in **common
 ### tV36 second common-support response round: affine incremental gain nonmaterial
 
 [Full two-round exact proof](research/certified-tv-square36-two-round-expanded-Jacobi-CI/INDEPENDENT_AUDIT.md): ordinary single Jacobi superior to affine both rounds; third affine vector beyond generic+Jacobi improves second reduced span only ~3.4e−7 total. Scope fixed common-support four-vector construction; not general affine or full-CI obstruction. Strong new integerized U separately registered, exact final support10744 and all14 controls. Further whole-support reopt preferred for accuracy, no sampled/ED record or phase.
+
+### HH dual-q and generic local-energy control variate cost nonwin
+
+[Exact Hermitian zero expectation and full heldout replay](research/methods/HH4-dual-q-unbiased-control-variate-cost-nonwin/INDEPENDENT_AUDIT.md). Unchanged same physical variational state. AP32 q per-sample variance reduction8.896% < predeclared10, observed variance×wall improvement4.81%; noisy SE²×wall10.99% not robust, AP8 cost worsens. Generic EL AP8 43.258% per-configuration variance gain but5.82× observed wall,3.304× variance×wall; no AP32 generic run. All35 paired raw/adjusted/control/leak paths59392 and six exact calibration moments archived. No mean energy/ground accuracy or general estimator impossibility claim.

@@ -1,0 +1,14 @@
+function controlCal(s,table,exactFactors){
+let {np,es,n,d,J,ph,pow,F,hops,D,M}=s,B=100000000000n,G=223606797750n,S=1000000n,scale=720n**4n,labels=["q","m","nm","D","J","EL"],Q=new Array(D),W=ph.map(a=>scale/a.reduce((v,x)=>v*BigInt(F[x]),1n)),site=exactFactors.site.map(a=>a.map(BigInt)),el=exactFactors.electron.map(BigInt),feat=Array.from({length:labels.length},()=>new Float64Array(D));let qtab=table.map(a=>a.map(v=>Math.round(v*Number(S))));
+for(let e=0;e<es.length;e++)for(let m=0;m<np;m++){let i=e*np+m,q=el[e],z=0,fm=0,fnm=0;for(let j=0;j<4;j++){q*=site[n[e][j]][ph[m][j]];z+=qtab[n[e][j]][ph[m][j]];fm+=ph[m][j];fnm+=n[e][j]*ph[m][j]}Q[i]=q;feat[0][i]=z;feat[1][i]=fm*Number(S);feat[2][i]=fnm*Number(S);feat[3][i]=d[e]*Number(S);feat[4][i]=J[e]*Number(S)}
+let H=new Array(D),N=0n,EN=0n,E2=0n,leak=0n;
+function visit(e,m,fn){let i=e*np+m;for(let j of hops[e])fn(j*np+m,-B);for(let x=0;x<4;x++){let k=ph[m][x],c=-G*BigInt(n[e][x]);if(k<M)fn(i+pow[x],c);if(k>0)fn(i-pow[x],c*BigInt(k))}}
+function round(a,b){let z=a/b,r=a%b;if(r<0n)r=-r;if(2n*r>=b)z+=a<0n?-1n:1n;return z}
+for(let e=0;e<es.length;e++)for(let m=0;m<np;m++){let i=e*np+m,q=Q[i],z=W[m]*q*q,h=B*BigInt(d[e]+5*ph[m].reduce((z,x)=>z+x,0))*q;visit(e,m,(j,c)=>h+=c*Q[j]);H[i]=h;let f=round(h*S,B*q);if(f<-(1n<<53n)||f>=(1n<<53n))throw Error("EL feature range");feat[5][i]=Number(f);N+=z;EN+=W[m]*q*h;E2+=W[m]*h*h;leak+=z*G*G*BigInt(ph[m].reduce((z,x,j)=>z+(x===M?n[e][j]**2*(M+1):0),0))}
+let CS=labels.map(()=>0n),EC=labels.map(()=>0n),C2=labels.map(()=>0n);
+for(let e=0;e<es.length;e++)for(let m=0;m<np;m++){let i=e*np+m,q=Q[i],c=labels.map(()=>0n);visit(e,m,(j,val)=>{if(!val)return;let v=val*Q[j];for(let k=0;k<c.length;k++)c[k]+=v*BigInt(feat[k][j]-feat[k][i])});for(let k=0;k<c.length;k++){CS[k]+=W[m]*q*c[k];EC[k]+=W[m]*H[i]*c[k];C2[k]+=W[m]*c[k]*c[k]}}
+if(CS.some(x=>x!==0n))throw Error("nonzero exact mean");let rational=(a,b)=>{let x=a,y=b;while(y){[x,y]=[y,x%y]}if(x<0n)x=-x;if(b<0n)x=-x;return [String(a/x),String(b/x)]},mean=Number(EN)/Number(B*N),varNum=E2*N-EN*EN,varDen=B*B*N*N,baseVar=Number(varNum)/Number(varDen);
+let rows=labels.map((kind,k)=>{let bn=-EC[k]*S,bd=C2[k],gainNum=EC[k]*EC[k]*N,gainDen=C2[k]*B*B*N*N; // covariance²/varC = EC²/(C2 B² N)
+let vn=varNum*C2[k]-EC[k]*EC[k]*N,vd=varDen*C2[k],approx=(a,b)=>Number(a*10n**18n/b)/1e18,variance=approx(vn,vd);if(vn<0n)throw Error('variance');return {kind,meanC:String(CS[k]),CovNum:String(EC[k]),C2:String(C2[k]),b:rational(bn,bd),bApprox:Number(bn)/Number(bd),variance,reduction:approx(EC[k]*EC[k]*N,varNum*C2[k]),varianceRational:[String(vn),String(vd)],reductionRational:[String(EC[k]*EC[k]*N),String(varNum*C2[k])]}})
+return {qtab,N:String(N),EN:String(EN),E2:String(E2),meanTotal:mean,varProjected:baseVar,varFull:baseVar+Number(leak)/Number(N*B*B),rows}
+}
