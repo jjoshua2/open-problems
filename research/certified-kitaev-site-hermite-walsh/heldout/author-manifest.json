@@ -1,0 +1,24 @@
+{
+  "scope": "Kitaev/honeycomb-7x7_98_O_K-1",
+  "status": "heldout fixed-method exact; independent peer pending",
+  "primary": "25f96aa89eb0e69760502addf77a922b8f350047",
+  "sharedCode": {
+    "README.md": "0d57d1a29974130705f36735231f51cc48fb8c13",
+    "moments.js": "a9de8eb425bb9b35a958b3f7be293bb27615c775",
+    "local-exact.js": "0644aeaba2d5e006550bc8bf15c14a828253597d",
+    "proposal.js": "be6726cc81ca6ce6377aa8ff12d58d1245f0feb8",
+    "alternate.js": "0a9c48a473ee6b0f8a54720eea9bf18d8df9e1f0",
+    "selected.json": "48968928d79570f2d64d8e1f3b2f8d15548a2343",
+    "controls.json": "33dcb2a8f1e19afd549d05fee9509ecd4d5bab76",
+    "prior-source.json": "1e1a969c35d7ea878b3153cbf6136e36696ae8ce"
+  },
+  "files": {
+    "README.md": "8209807af7890e9ccc0ed57c89f56a23e6b954c1",
+    "selected.json": "b77dc0469a947515e9cb4cd4cf3eb0c4a23deae2",
+    "alternate-controls.json": "ca45c4a6e2237890a07ea1245b921a32c333a23f",
+    "source-prior.json": "92ab76703dc4aa5505a5d4b1a39699bfcf244938"
+  },
+  "rawLower": "-72455202873867765/1000000000000000",
+  "physicalSite": "-72455202873867765/392000000000000000",
+  "noVortexCapChange": true
+}

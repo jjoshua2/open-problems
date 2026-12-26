@@ -1,0 +1,17 @@
+{
+  "scope": "Kitaev/honeycomb-11x11_242_O_K-1",
+  "status": "author exact; peer pending",
+  "files": {
+    "README.md": "0d57d1a29974130705f36735231f51cc48fb8c13",
+    "moments.js": "a9de8eb425bb9b35a958b3f7be293bb27615c775",
+    "local-exact.js": "0644aeaba2d5e006550bc8bf15c14a828253597d",
+    "proposal.js": "be6726cc81ca6ce6377aa8ff12d58d1245f0feb8",
+    "alternate.js": "0a9c48a473ee6b0f8a54720eea9bf18d8df9e1f0",
+    "selected.json": "48968928d79570f2d64d8e1f3b2f8d15548a2343",
+    "controls.json": "33dcb2a8f1e19afd549d05fee9509ecd4d5bab76",
+    "prior-source.json": "1e1a969c35d7ea878b3153cbf6136e36696ae8ce"
+  },
+  "rawLower": "-183327866014388939/1000000000000000",
+  "physicalSite": "-183327866014388939/968000000000000000",
+  "noVortexCapChange": true
+}

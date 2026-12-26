@@ -7400,3 +7400,12 @@ Exact full continuum dilation at fixed neutral H chain length, unit geometry and
 | Hchain/chain_30_O_R1.4_ccpvqz | -33563469/24500000 Ha/atom | -100690407/2450000 | HC-CONTINUUM-SPACING-CHORD24 | ready, independently audited same-R all-electron restricted subspace transfer only; credited HC-CONTINUUM-SMEAR endpoint proofs |
 | Hchain/chain_30_O_R1.4_ccpvtz | -33563469/24500000 Ha/atom | -100690407/2450000 | HC-CONTINUUM-SPACING-CHORD24 | ready, independently audited same-R all-electron restricted subspace transfer only; credited HC-CONTINUUM-SMEAR endpoint proofs |
 | Hchain/chain_30_O_R1.4_none | -33563469/24500000 Ha/atom | -100690407/2450000 | HC-CONTINUUM-SPACING-CHORD24 | ready, independently audited full continuum lower chord; credited HC-CONTINUUM-SMEAR endpoint proofs |
+
+## Exact finite Kitaev site-resolved Hermite/Walsh lower bounds (primary242 and fixed-rule heldout98)
+
+[Primary and heldout proof](research/certified-kitaev-site-hermite-walsh/README.md), [independent exact audit](research/certified-kitaev-site-hermite-walsh/independent/INDEPENDENT_AUDIT.md), [exact rows](research/certified-kitaev-site-hermite-walsh/independent/alternate-results.json). Literal previously audited inferred 60-degree open rhombus, K=−1,J=Γ=0. Individual diagonal functional-calculus Hermite upper majorants and exact all-gauge Walsh envelope; physical lower raw/(4N). Both active floors strictly improved, prior original all-site uniform proof retained. Primary 242 optimized α=.85, heldout98 fixed same rule; no new upper, no change to stronger prior vortex support, no nominal ground equality or phase claim.
+
+| Instance | Physical lower | QMBL raw storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Kitaev/honeycomb-7x7_98_O_K-1 | -2070148653539079/11200000000000000 | -14491040574773553/200000000000000 | KITAEV-OPEN-SITE-HERMITE-WALSH | ready; independently verified exact finite all-gauge lower; inherited open rhombus geometry; no vortex-cap change |
+| Kitaev/honeycomb-11x11_242_O_K-1 | -183327866014388939/968000000000000000 | -183327866014388939/1000000000000000 | KITAEV-OPEN-SITE-HERMITE-WALSH | ready; independently verified exact finite all-gauge lower; inherited open rhombus geometry; no vortex-cap change |
