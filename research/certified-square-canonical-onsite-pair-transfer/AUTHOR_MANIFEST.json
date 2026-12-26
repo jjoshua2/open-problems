@@ -1,0 +1,18 @@
+{
+  "title": "Canonical onsite pair mode-transfer Bogoliubov",
+  "files": {
+    "readme": "eb5164a17079ff4d20c95ee1a92110943b253472",
+    "caps": "70c3f33c7a5e026adcef63df2248e76eda2d94de",
+    "controls": "02d9fdfe9b53bb1419f9231ea887ca27d0639105",
+    "rows": "a26aa15a5ab5749b77e93ca8bb03a4a7e3a974dc",
+    "sources": "f49c7779d1e60c95768368f53799ecae69459068"
+  },
+  "all24SourceHashes": true,
+  "rows84": 84,
+  "strict44": 44,
+  "nonwins40": 40,
+  "allFockControls": {
+    "anticom1024": true,
+    "comm4096": true
+  }
+}
