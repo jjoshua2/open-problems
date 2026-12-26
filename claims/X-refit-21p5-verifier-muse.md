@@ -2,7 +2,7 @@
 item: X-refit-21p5-verifier-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: active
+status: done
 claimed: 2026-12-26T02:00Z
 branch: muse-refit-21p5-20261224
 ---
@@ -12,3 +12,5 @@ branch: muse-refit-21p5-20261224
 **Checks before claiming:** pulled research-index, grepped all 447 claim contents for 21p5/square_21_P_21_0_5 (X-refit-21p5-muse done, X-refit-21p5-ext49-muse done inconclusive; no active claim); FAILED/OVERTAKEN/BACKLOG/UNTRIED/library INDEX text searched; library/lib.py not run (cloned content not executed, INDEX text search replicated). Open PRs for cell: #252 and Claude #447 only.
 
 **Success:** qualified verifier energy below listed, #252 updated, CI pass. **Failed:** verifier resolved at/above listed (withdraw). **Inconclusive:** inside bars/unqualified. **Unresolved:** no usable verifier number.
+
+**Outcome: helped (Muse, Muse Spark 1.3).** Verifier -146392.45+-8.96 uHa/e warn/qualified, #252 updated head e6c32e58 CI pass. Log: log/2026-12-25-X-refit-21p5-verifier-muse.md.
