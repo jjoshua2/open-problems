@@ -1,0 +1,18 @@
+2 0 1 rows 288 high-tail controls 46 margin 115589348880/1552599191
+2 0 2 rows 144 high-tail controls 23 margin 53463350703/97737769
+2 1 1 rows 576 high-tail controls 92 margin 19604541508/780962789
+2 1 2 rows 288 high-tail controls 46 margin 49789042086/123411367
+2 2 2 rows 144 high-tail controls 23 margin 173950194084/190734863
+3 0 1 rows 5184 high-tail controls 1191 margin 4855560/248593
+3 0 2 rows 5184 high-tail controls 1191 margin 160305420/1145503
+3 1 1 rows 15552 high-tail controls 3573 margin 314237664/2166856195
+3 1 2 rows 15552 high-tail controls 3573 margin 1769538/42349
+3 2 2 rows 15552 high-tail controls 3573 margin 734208/14681
+Holstein/chain_12_O_e4_w1_g1 cover PASS exact gain 273779/500000
+Holstein/chain_12_P_e4_w1_g1 cover PASS exact gain 34223/62500
+Holstein/chain_16_O_e4_w1_g1 cover PASS exact gain 273799/500000
+Holstein/chain_16_P_e4_w1_g1 cover PASS exact gain 68451/125000
+Holstein/chain_24_O_e4_w1_g1 cover PASS exact gain 273839/500000
+Holstein/chain_24_P_e4_w1_g1 cover PASS exact gain 68461/125000
+Holstein/chain_60_O_e4_w1_g1 cover PASS exact gain 274019/500000
+all literal independent rows 58464 simultaneous/one high controls 13331 all7 covers/source prior and singleton PASS

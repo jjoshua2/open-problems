@@ -7196,3 +7196,18 @@ All three strict finite lower improvements, unchanged instance count. Exact sign
 | Impurity/TB-DMFT_9 | -1150317407411/10000000000 | -1150317407411/10000000000 | IMPURITY-BATH-VECTOR-RETAINED | ready; strict independent robust no-SOC all-Fock and fixed total 38 lower |
 | Impurity/TB-DMFT_19 | -2268083653681/10000000000 | -2268083653681/10000000000 | IMPURITY-BATH-VECTOR-ROW | ready; independently verified intermediate robust all-Fock and fixed-total lower |
 | Impurity/TB-DMFT_19 | -2266234754581/10000000000 | -2266234754581/10000000000 | IMPURITY-BATH-VECTOR-RETAINED | ready; strict independent robust no-SOC all-Fock and fixed total 78 lower |
+
+
+## Seven actual finite four-electron Holstein weighted full-phonon trimer lower bounds
+
+[Full local proof and independent audit](research/certified-holstein-weighted-trimer/INDEPENDENT_AUDIT.md). Actual spinful unshifted n, t=ω=g=1, Nup=Ndn=2; exact O/P clipped/wrapped path cover with weights19/50,6/25,19/50 for oscillator/coupling and half each bond. Ten local dimer/trimer charge sectors and all 58,464 exact positive-vector rows; independent 13,331 simultaneous high-tail controls establish all infinite oscillator occupations, not truncation. Exact total −12 t (not per-site or per-electron), strict gain .547558–.548038. Seven existing active IDs, no new distinct coverage. Prior exact Schur histories and nominal DMRG/SC-VAED −10.77…−10.846 preserved; no exact ground, TDL/phase or leaderboard acceptance claim. Author rigorous_screening; independent molecular_localization.
+
+| Instance | Physical total lower | QMBL raw total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_12_O_e4_w1_g1 | -12 | -12 | HOL-WEIGHTED-TRIMER-TAIL | ready; strict independently verified full-phonon weighted local lower |
+| Holstein/chain_12_P_e4_w1_g1 | -12 | -12 | HOL-WEIGHTED-TRIMER-TAIL | ready; strict independently verified full-phonon weighted local lower |
+| Holstein/chain_16_O_e4_w1_g1 | -12 | -12 | HOL-WEIGHTED-TRIMER-TAIL | ready; strict independently verified full-phonon weighted local lower |
+| Holstein/chain_16_P_e4_w1_g1 | -12 | -12 | HOL-WEIGHTED-TRIMER-TAIL | ready; strict independently verified full-phonon weighted local lower |
+| Holstein/chain_24_O_e4_w1_g1 | -12 | -12 | HOL-WEIGHTED-TRIMER-TAIL | ready; strict independently verified full-phonon weighted local lower |
+| Holstein/chain_24_P_e4_w1_g1 | -12 | -12 | HOL-WEIGHTED-TRIMER-TAIL | ready; strict independently verified full-phonon weighted local lower |
+| Holstein/chain_60_O_e4_w1_g1 | -12 | -12 | HOL-WEIGHTED-TRIMER-TAIL | ready; strict independently verified full-phonon weighted local lower |

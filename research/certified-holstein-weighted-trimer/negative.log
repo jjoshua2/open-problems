@@ -1,0 +1,4 @@
+zero REJECT positive witness
+wrong length REJECT positive witness
+bad tail slope REJECT nonnegative infinite-tail slope
+one corrupted positive REJECT ('negative row', [228, 144], 1, 1, 0, (1, 0), -91199999999999999999999999999999999999995256062623792

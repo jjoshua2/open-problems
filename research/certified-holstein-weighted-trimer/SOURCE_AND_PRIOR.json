@@ -1,0 +1,126 @@
+{
+  "fresh": [
+    {
+      "path": "data/Holstein/chain_12_O_e4_w1_g1.json",
+      "sha": "7fdfe02a257a455c948356521a94597d23d79205",
+      "instance": "Holstein/chain_12_O_e4_w1_g1",
+      "n": 12,
+      "boundary": "O",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1,
+        "spinless": false,
+        "N_up": 2,
+        "N_dn": 2
+      },
+      "nominal_best": -10.782
+    },
+    {
+      "path": "data/Holstein/chain_12_P_e4_w1_g1.json",
+      "sha": "2348c933659dca22ddc45a0504273705883df334",
+      "instance": "Holstein/chain_12_P_e4_w1_g1",
+      "n": 12,
+      "boundary": "P",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1,
+        "spinless": false,
+        "N_up": 2,
+        "N_dn": 2
+      },
+      "nominal_best": -10.77
+    },
+    {
+      "path": "data/Holstein/chain_16_O_e4_w1_g1.json",
+      "sha": "543dfe6a073169ea8be5eb1a33f7ce38c38a0c22",
+      "instance": "Holstein/chain_16_O_e4_w1_g1",
+      "n": 16,
+      "boundary": "O",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1,
+        "spinless": false,
+        "N_up": 2,
+        "N_dn": 2
+      },
+      "nominal_best": -10.797
+    },
+    {
+      "path": "data/Holstein/chain_16_P_e4_w1_g1.json",
+      "sha": "8a861a8f3092a487da99f16683114de14cd39429",
+      "instance": "Holstein/chain_16_P_e4_w1_g1",
+      "n": 16,
+      "boundary": "P",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1,
+        "spinless": false,
+        "N_up": 2,
+        "N_dn": 2
+      },
+      "nominal_best": -10.81
+    },
+    {
+      "path": "data/Holstein/chain_24_O_e4_w1_g1.json",
+      "sha": "e0a95a29bea2fe513d5794ce95bbe96527ce4b23",
+      "instance": "Holstein/chain_24_O_e4_w1_g1",
+      "n": 24,
+      "boundary": "O",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1,
+        "spinless": false,
+        "N_up": 2,
+        "N_dn": 2
+      },
+      "nominal_best": -10.828
+    },
+    {
+      "path": "data/Holstein/chain_24_P_e4_w1_g1.json",
+      "sha": "be91a780bb18fd140a4632e87efeb332b872c57e",
+      "instance": "Holstein/chain_24_P_e4_w1_g1",
+      "n": 24,
+      "boundary": "P",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1,
+        "spinless": false,
+        "N_up": 2,
+        "N_dn": 2
+      },
+      "nominal_best": -10.83
+    },
+    {
+      "path": "data/Holstein/chain_60_O_e4_w1_g1.json",
+      "sha": "b7d9c07accedecb167efbbdb7db04c095251f6e1",
+      "instance": "Holstein/chain_60_O_e4_w1_g1",
+      "n": 60,
+      "boundary": "O",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1,
+        "spinless": false,
+        "N_up": 2,
+        "N_dn": 2
+      },
+      "nominal_best": -10.846
+    }
+  ],
+  "current_csv_sha": "638f5998753858b76ab471000c4abc1d99d3a704",
+  "current_rows": [
+    "Holstein/chain_12_O_e4_w1_g1,-6273779/500000,-6273779/500000,-12.547558,-12.547558,1,HOL-PHONON2,\"ready, original finite certificate\",Multi-electron Holstein: exact full-phonon Schur lower (2026-12-25 UTC),2758,1,45a04adb1c906aa855dee3595436770a3fe8ff99,https://github.com/jjoshua2/open-problems/blob/57a7316daf4a53720d988887b967d04afe477619/CERTIFIED_LOWER_BOUNDS.md#L2758",
+    "Holstein/chain_12_P_e4_w1_g1,-784223/62500,-784223/62500,-12.547568,-12.547568,1,HOL-PHONON2,\"ready, original finite certificate\",Multi-electron Holstein: exact full-phonon Schur lower (2026-12-25 UTC),2759,1,45a04adb1c906aa855dee3595436770a3fe8ff99,https://github.com/jjoshua2/open-problems/blob/57a7316daf4a53720d988887b967d04afe477619/CERTIFIED_LOWER_BOUNDS.md#L2759",
+    "Holstein/chain_16_O_e4_w1_g1,-6273799/500000,-6273799/500000,-12.547598,-12.547598,1,HOL-PHONON2,\"ready, original finite certificate\",Multi-electron Holstein: exact full-phonon Schur lower (2026-12-25 UTC),2760,1,45a04adb1c906aa855dee3595436770a3fe8ff99,https://github.com/jjoshua2/open-problems/blob/57a7316daf4a53720d988887b967d04afe477619/CERTIFIED_LOWER_BOUNDS.md#L2760",
+    "Holstein/chain_16_P_e4_w1_g1,-1568451/125000,-1568451/125000,-12.547608,-12.547608,1,HOL-PHONON2,\"ready, original finite certificate\",Multi-electron Holstein: exact full-phonon Schur lower (2026-12-25 UTC),2761,1,45a04adb1c906aa855dee3595436770a3fe8ff99,https://github.com/jjoshua2/open-problems/blob/57a7316daf4a53720d988887b967d04afe477619/CERTIFIED_LOWER_BOUNDS.md#L2761",
+    "Holstein/chain_24_O_e4_w1_g1,-6273839/500000,-6273839/500000,-12.547678,-12.547678,1,HOL-PHONON2,\"ready, original finite certificate\",Multi-electron Holstein: exact full-phonon Schur lower (2026-12-25 UTC),2762,1,45a04adb1c906aa855dee3595436770a3fe8ff99,https://github.com/jjoshua2/open-problems/blob/57a7316daf4a53720d988887b967d04afe477619/CERTIFIED_LOWER_BOUNDS.md#L2762",
+    "Holstein/chain_24_P_e4_w1_g1,-1568461/125000,-1568461/125000,-12.547688,-12.547688,1,HOL-PHONON2,\"ready, original finite certificate\",Multi-electron Holstein: exact full-phonon Schur lower (2026-12-25 UTC),2763,1,45a04adb1c906aa855dee3595436770a3fe8ff99,https://github.com/jjoshua2/open-problems/blob/57a7316daf4a53720d988887b967d04afe477619/CERTIFIED_LOWER_BOUNDS.md#L2763",
+    "Holstein/chain_60_O_e4_w1_g1,-6274019/500000,-6274019/500000,-12.548038,-12.548038,1,HOL-PHONON2,\"ready, original finite certificate\",Multi-electron Holstein: exact full-phonon Schur lower (2026-12-25 UTC),2768,1,45a04adb1c906aa855dee3595436770a3fe8ff99,https://github.com/jjoshua2/open-problems/blob/57a7316daf4a53720d988887b967d04afe477619/CERTIFIED_LOWER_BOUNDS.md#L2768"
+  ]
+}
