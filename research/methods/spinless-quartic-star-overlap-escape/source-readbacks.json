@@ -1,0 +1,74 @@
+[
+  {
+    "id": "tV/square_64_P_32_1",
+    "sha": "2919bbe903a11aeb476472fb01b064872364beb3",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "params": {
+      "Nf": 32,
+      "V": 1
+    },
+    "n": 64,
+    "boundary": "P",
+    "lattice": "square"
+  },
+  {
+    "id": "tV/square_64_P_32_1",
+    "sha": "2919bbe903a11aeb476472fb01b064872364beb3",
+    "ref": "main",
+    "params": {
+      "Nf": 32,
+      "V": 1
+    },
+    "n": 64,
+    "boundary": "P",
+    "lattice": "square"
+  },
+  {
+    "id": "tV/square_64_P_32_2",
+    "sha": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "params": {
+      "Nf": 32,
+      "V": 2
+    },
+    "n": 64,
+    "boundary": "P",
+    "lattice": "square"
+  },
+  {
+    "id": "tV/square_64_P_32_2",
+    "sha": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7",
+    "ref": "main",
+    "params": {
+      "Nf": 32,
+      "V": 2
+    },
+    "n": 64,
+    "boundary": "P",
+    "lattice": "square"
+  },
+  {
+    "id": "tV/square_64_P_32_4",
+    "sha": "fa442f26db8767646d0b715b2135086c819e6bff",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "params": {
+      "Nf": 32,
+      "V": 4
+    },
+    "n": 64,
+    "boundary": "P",
+    "lattice": "square"
+  },
+  {
+    "id": "tV/square_64_P_32_4",
+    "sha": "fa442f26db8767646d0b715b2135086c819e6bff",
+    "ref": "main",
+    "params": {
+      "Nf": 32,
+      "V": 4
+    },
+    "n": 64,
+    "boundary": "P",
+    "lattice": "square"
+  }
+]

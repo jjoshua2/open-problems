@@ -1,0 +1,20 @@
+{
+  "status": "author exact pending peer",
+  "files": {
+    "README.md": "645ad8329dcd50b1c469d2282c403d179f141241",
+    "verify.js": "12df01d22e1b40e7f42b2c8aeed1b63a97401bd1",
+    "rows.json": "ed9912e5d03e89836bb98af0d53bcb40bcec55a3",
+    "source-readbacks.json": "6f4de622c81fc804eacd8158d04a46c492d794ff",
+    "active-floors.json": "789b0b2b046244fd64eacd768df469ecd71da926"
+  },
+  "inputs": {
+    "fictitious-vectors.json": "5e4cdddc0e4c96fa41f42cb5b5f1847393ee316f",
+    "old-rows.json": "74e5fd5e94a7af9abe33248938de182ac09f6c61",
+    "prior-fourier-rows.json": "90e8f30da3b583dba56e1b39ca7caf2975341fbb"
+  },
+  "dependencies": [
+    "315f421e9fa2313d9844b6dc6b354cc884f41427",
+    "cb29087eeabd989165ad75272b461efe6d45c4ef"
+  ],
+  "scope": "all8 previous strict method ceilings exceeded by direct quartic overlap floors; 7 nonwins, all3 active energy nonwins; actual spinless finite fixed32 square8 only for examples, general star lemma"
+}

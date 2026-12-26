@@ -1,0 +1,11 @@
+{
+  "author": "313bcd424a46bb34601494c40fbc43ccfcd0efbb",
+  "status": "Independent exact PASS; method only",
+  "files": {
+    "audit": "7783b83dd49a3b7d43cbb463029a229807c868ec",
+    "alternate": "1880bf7051247a8eedddc7181031dfcea9ede2f8",
+    "rows": "a70333d8f70deb237aa005710e2393f0e6f04c91",
+    "sources": "b12e4f415c55e05e17c68c23847281ab796c6daa"
+  },
+  "priorFourierAudit": "d84d2b7df02077428358f446bb1f4e9a6398e8c0"
+}
