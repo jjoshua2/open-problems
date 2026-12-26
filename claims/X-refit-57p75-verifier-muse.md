@@ -2,7 +2,7 @@
 item: X-refit-57p75-verifier-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-26T11:00Z
 branch: q16-57p75-capped
 ---
