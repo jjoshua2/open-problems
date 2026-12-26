@@ -23,6 +23,10 @@ The example came from a [miss in an error forecast](GAP.md). A closed-shell tria
 
 **Follow-up.** [Derivative bounds](SPIN_WIDTH.md) prove strict convexity of the first curve and quantify how fast the interval between the two curves widens.
 
+![Ground spin versus diagonal hopping and repulsion on the six-electron torus](spin_diagram.svg)
+
+[Regenerate the figure](spin_diagram.py) with `python -S spin_diagram.py`. It joins the enclosure midpoints at 257 equally spaced hopping values. Use the bounds below to resolve near-boundary points.
+
 ## Query the bounds
 
 Run from this directory using Python's standard library. Pass decimals or fractions as strings. [first_phase.py](first_phase.py) deliberately returns an unresolved label inside the narrow enclosures.
