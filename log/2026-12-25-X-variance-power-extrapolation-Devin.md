@@ -29,6 +29,8 @@ pr: none
 
 **Measured contamination spectrum (the physics):** expanding the converged Hubbard chi240 state in the exact eigenbasis: ground overlap 99.39%, residual weight 0.61%, but only 1.3% of the gap comes from the lowest 24 eigenstates (eps<0.57); the residual mean excitation energy is ~4.6t (charge scale). Converged-MPS error is high-energy short-range structure, low-energy physics is exact.
 
+**End-to-end blind protocol test (tJ 4x6, reference hidden during analysis):** consecutive-pair fixed-1.18 extrapolations: low-chi pairs scatter (-15.390, -15.426, omegas 2.0-2.25), high-chi pairs agree (-15.38330, -15.38220, spread 1.1e-3, omegas 3.4-3.9). Three-point free-alpha fits: low triples alpha 0.77/2.04 (correctly outside [1.1,1.35] — flagged untrustworthy), high triple alpha 1.22 E0 -15.38129. Exact reference -15.380635: high-chi errors 0.7-2.7e-3 = 4-16% of the chi754 remaining gap (linear would miss ~30%+). The self-diagnostic (pair agreement + alpha in range) correctly identifies which estimates to trust without any reference.
+
 **Checks that failed or were skipped:** the tJ 6x6 test itself is inconclusive as a validation: even at chi1286 dense the states sit at relative gap ~1e-2, above the ~5e-3 asymptotic threshold, so the power law is not expected to hold there yet — the committed blind predictions were pre-asymptotic regardless of convergence. Exact variance above dense chi ~1700 exceeds the 15 GB memory budget even with symmetry-block contraction.
 
 **Why it worked or failed:** pre-asymptotic states have contamination spectra that shift shape with chi; the power law is an asymptotic statement. Underconverged states have inflated var AND E with no clean relation, rotating the (E,var) curve off the converged one.
