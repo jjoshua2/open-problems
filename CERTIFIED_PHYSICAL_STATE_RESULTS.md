@@ -1686,3 +1686,16 @@ Parity event on **fixed aligned half-cubic grid** (a/2)Z³, one arbitrary common
 | 1/10 | nonwin |
 | 1/8 | nonwin |
 | 1/4 | nonwin |
+
+
+## Actual five finite planar QDots: pure ground spin-species spatial-mode entanglement entropy
+
+[Exact author proof](research/certified-qdot2d-spin-species-ground-entropy/README.md), [independent angular and entropy audit](research/certified-qdot2d-spin-species-ground-entropy/independent/AUDIT.md), [all exact physical rows and controls](research/certified-qdot2d-spin-species-ground-entropy/rows.json). Five actual fixed N_up=N_dn=1 finite open planar harmonic dots ω=.01,.1,.28,.5,1, Coulomb1/r, no field, exact10 official pin/live. Fixed creation order identifies sector with L²(R²)_up⊗L²(R²)_down; **spin-species spatial-mode partition**, not spin-only, spatial-region or indistinguishable-particle-label entanglement. Number-preserving local species azimuth measurement. Unique pure ground via exact COM separation, radial m0 strictly lowest by positive centrifugal term, radial simple by positivity/Sturm–Liouville, fixed opposite-spin even relative sector allowed; both angular marginals uniform by rotational invariance. Credited standard Holevo information theorem: for finite local angular bins measured classical MI≤marginal von Neumann entropy, extend via finite-generating partition KL refinement (no differential entropy). For unique pure ground entropy S is entanglement entropy; binary data processing using obtuse event A={r_up·r_down<0}, product uniform marginals give Q(A)=1/2, S≥p ln(2p)+(1−p)ln(2(1−p)), increasing for p>1/2. Three prior exact angular bounds reused; .5 and1 fresh independent radial probabilities via conditional COM integration 1−exp(−ωr²/2), exact polynomial Gaussian moment ratio. .5 radial Temple bracket and radial gap premise (not full angular/COM gap), trace-distance effect error<.000000121228; ω1 exact analytic positive radial. All five lower bounds strictly positive and stronger than same-event Pinsker; free oscillator product p=.5 S=0, mixed separable correlated state has MI ln2 but no entanglement so no mixed/thermal interpretation. Pure ground species spatial entropy only, no entropy equality, actual ordering across ω, Wigner/phase or energy update. Exact directed alternate100-decimal roots and range-reduced logs reproduce all15-decimal outputs. Author db58f204bf891acbe11464e40a1cd2ec370060cb, peer 6efc26a42554d177cc307f74c858153ea6d69fce.
+
+| Actual ω | Exact obtuse p lower | Entropy nats lower | Entropy bits lower | Bits decimal (outward) |
+|---:|---:|---:|---:|---:|
+| 1/100 | 950388951484551/1000000000000000 | 30986173594299/62500000000000 | 178814395922479/250000000000000 | .715257583689916 |
+| 1/10 | 163235027820409/200000000000000 | 54000790686341/250000000000000 | 311626691709069/1000000000000000 | .311626691709069 |
+| 7/25 | 742130434451161/1000000000000000 | 2446608939271/20000000000000 | 44121382296011/250000000000000 | .176485529184044 |
+| 1/2 | 701698264308099/1000000000000000 | 83728688560503/1000000000000000 | 60397481883187/500000000000000 | .120794963766374 |
+| 1/1 | 657462455901991/1000000000000000 | 12610723645889/250000000000000 | 36386856931891/500000000000000 | .072773713863782 |

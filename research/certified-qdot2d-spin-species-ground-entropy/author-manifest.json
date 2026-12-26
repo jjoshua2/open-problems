@@ -1,0 +1,12 @@
+{
+  "status": "author exact pending independent audit",
+  "preregister": "f401c2541729020d83377a82598d54d306fa156f",
+  "files": {
+    "sources.json": "db7bfc3ee7a3c4b157292fed99866985be8189b4",
+    "prior-angular-rows.json": "e4e5c9d9dd9ee61a9723aa151ad4642a7af01303",
+    "verify.js": "1b94a172f6ae1377be45b4987c4a78eeaa228f38",
+    "rows.json": "cd9d647facb291c77f1a9654ee7fdde43b97d99c",
+    "witnesses.json": "b58045a20d433783d1bcdc2b63826774a04cf029",
+    "README.md": "c92fd1c60e4c3cb2eefaeb9c1ece590afcd874be"
+  }
+}

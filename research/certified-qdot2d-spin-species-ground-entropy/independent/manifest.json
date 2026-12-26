@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "author": "db58f204bf891acbe11464e40a1cd2ec370060cb",
+  "files": {
+    "alternate.js": "b5fa1d78a7645131196ffb2224ff5a5ee0c5c927",
+    "alternate.json": "9fbddd4e60d484d0a969d89e375d1ab2f319e51c",
+    "source-rechecked.json": "5be80b1b07c063f199ee8069cfbde6c3fc7e965e",
+    "fresh-radial-peer.md": "df6000ce476a77b73891dad6b0018c1355363c8b",
+    "author-replay.json": "0e72eb7609ac3f08d52326c59981f3f195ed902e",
+    "AUDIT.md": "1dfd4c7055a64b4b0753793fabc07927c76cb88a"
+  }
+}

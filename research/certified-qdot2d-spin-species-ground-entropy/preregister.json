@@ -1,0 +1,20 @@
+{
+  "scope": "Five actual fixed1+1 QDot2D ground spin-species bipartition entropy lower via local angular measurements and tagged dot<0 event. Pure unique ground only; not indistinguishable particle entanglement, no thermal extension.",
+  "ids": [
+    "QDot2D/harmonic_2_O_1_1_w0.01",
+    "QDot2D/harmonic_2_O_1_1_w0.1",
+    "QDot2D/harmonic_2_O_1_1_w0.28",
+    "QDot2D/harmonic_2_O_1_1_w0.5",
+    "QDot2D/harmonic_2_O_1_1_w1"
+  ],
+  "priorAngularRows": "e4e5c9d9dd9ee61a9723aa151ad4642a7af01303",
+  "freshRadialAuthor": "13e0e4bd5494daa8fccfbf68eadc9d8166209ef0",
+  "freshRadialPeer": "3f1f30c3c7ef6c5341aa6c059b91369f21678aa2",
+  "target": "strict binary-KL lower greater than free species entropy0 and same-event Pinsker 2(p-.5)^2 if exact; retain any nonwins",
+  "controls": [
+    "p=.5 exact no positive entropy",
+    "rotational marginal alone not dependence: free product",
+    "classical correlated mixed state not pure quantum entropy inference",
+    "do not infer frequency ordering from entropy lower bounds"
+  ]
+}
