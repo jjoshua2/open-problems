@@ -8,15 +8,15 @@ The [disjoint-ball trial](../certified-hchain-retained-localization-kinetic/AUDI
 
 ## Finite comparisons
 
-Let D = −N/2 − E₀, measured here in **µHa for the entire chain**. Each new number below is a lower bound on D, rounded down. The comparison column uses [prior inputs and source blobs](../certified-hchain-retained-localization-kinetic/inputs.json), [H2 at R10](../certified-h2-dissociation-two-sided/README.md), the [R10 dependency audit](../certified-hchain-disjoint-cusp-r10/BINDING_DEPENDENCIES.md) and [prior H8/H10 uppers](../../CERTIFIED_FINITE_VARIATIONAL_UPPERS.md). A negative prior bound left the sign open.
+Let D = −N/2 − E₀, measured here in **µHa for the entire chain**. Each new number below is a lower bound on D, rounded down. The comparison column uses [prior inputs and source blobs](../certified-hchain-retained-localization-kinetic/inputs.json), [H2 at R10](../certified-h2-dissociation-two-sided/README.md), the [R10 dependency audit](../certified-hchain-disjoint-cusp-r10/BINDING_DEPENDENCIES.md) and [H8](../certified-hchain-dispersion8-r15/README.md) and [H10](../certified-hchain-dispersion10-r15/README.md) dispersion CI. In particular [issue 62](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/62#issuecomment-8067304841) already reports strict binding for H10. The earlier disjoint-ball baselines in the finite-upper index are weaker than the archived CI results.
 
 | N | R=15 prior | R=15 here | R=10 prior | R=10 here |
 |---:|---:|---:|---:|---:|
 | 2 | 0.526696717 | 0.563962074 | 6.038198794 | 3.759976338 |
 | 4 | 1.232130 | 1.710729501 | 19.495510 | 12.937488030 |
 | 6 | 2.101370 | 2.858593069 | 32.626980 | 22.125228256 |
-| 8 | −731.911512 | 4.006519398 | 40.090760 | 31.313365009 |
-| 10 | −914.889390 | 5.154453030 | 51.565480 | 40.501373601 |
+| 8 | 2.970590 | 4.006519398 | 40.090760 | 31.313365009 |
+| 10 | 0.801650 | 5.154453030 | 51.565480 | 40.501373601 |
 
 The trials give no lower bound on E₀. For example, combining the H2 R15 result with the [earlier floor](../certified-h2-dipole-point/README.md) only puts D in [0.563962074, 41.501515] µHa. No stochastic comparison, leaderboard score or exact eigenvalue is inferred.
 
