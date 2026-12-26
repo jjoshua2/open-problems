@@ -1,0 +1,40 @@
+[
+  {
+    "id": "square_16_O_3.5",
+    "pin": "5a0f1defe06af42cd70c2ec5cd0ec597f0e4dfb0",
+    "live": "5a0f1defe06af42cd70c2ec5cd0ec597f0e4dfb0",
+    "rows": [
+      {
+        "energy": -57.824369776403735,
+        "sigma": null,
+        "method": "ED",
+        "reported": "-57.824369776403735 (issue #17; E_total in logs/tfi_square_16_O_3.5.log at the commit), residual 1.1e-13"
+      },
+      {
+        "energy": -57.82436977,
+        "sigma": null,
+        "method": "DMRG",
+        "reported": "−57.82436977"
+      }
+    ]
+  },
+  {
+    "id": "square_9_O_0.5",
+    "pin": "3b87064dbf71e31b37a46212adcd33c3615f1dd4",
+    "live": "3b87064dbf71e31b37a46212adcd33c3615f1dd4",
+    "rows": [
+      {
+        "energy": -12.44916,
+        "sigma": null,
+        "method": "ED",
+        "reported": "−1.38324"
+      },
+      {
+        "energy": -12.4479,
+        "sigma": null,
+        "method": "PT2",
+        "reported": "−1.38310"
+      }
+    ]
+  }
+]

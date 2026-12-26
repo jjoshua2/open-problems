@@ -1,0 +1,4 @@
+{
+  "title": "High-field exact log-amplitude recursion through order4",
+  "plan": "Formal t=1/h expansion K_A=Σ t^n k_{n,A}, even nonempty spin characters. k1 NN1/4; for n≥2 compute lower-order local exp polynomial, k_n,A=Σ_i coeff_{t^n,z_A}exp(−2Σ_{B∋i}K_B^{<n} z_B)/(2|A|). Products symmetric difference. Exact rational group algebra, verify all nonconstant local E/h coefficients vanish through4 on L3/L4 and direct literal config check. Compare leading boundary coefficients and same-size fitted constants. Parameter-free order2/3/4 trial, restrict existing sparse k4 graph, preserve site-specific boundary values; L4 h3.5 exact actual, L6 h4 off-list and h3.5 holdout, then actual O121 h4/h3.5 only if prediction material or near fitted baseline. Quantize rational ratios and directed Rayleigh only if actual, no asymptotic as rigorous bound. Negative low-field or truncated orders preserved. No VM/registry/public."
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Exact formal high-field log-amplitude recursion order4 and predictive heldout",
+  "refs": {
+    "recurrence": "d657b39924ea684ac236437c795efa8a5076db48",
+    "summary": "c05c7aec9be7029cb6f563d224e396d71e78abe2",
+    "literalEnergy": "fcdb65d328fcfb9934288df3146e7c29293da955",
+    "L6": "872881cb6408b94b5bf50f8e39d8fa0042e41f87",
+    "numericFront": "73919af480c79518fbf262109532303f10ba69ce",
+    "numericPS": "d503289b5c183edba885d2abf1dd1e556f52fad6",
+    "numericCtrl": "9855083d9b19b2b48b0c0863bf93b25f89f3d898",
+    "source": "2ad0873524bd4aff018261b73bf3a0db3e332ea0",
+    "coefficients": {
+      "3": "cb0cc24441e02c79dc773d9bf1f1acde0b9d32e8",
+      "4": "d4170d42eed3fb3ef84f37f3bcb72a3b5f093f75",
+      "6": "a0c1f9dd594c58932743f084b8d196ee36035d4b",
+      "11": "37569759357dce21921cb83d93bf3ced8707c191"
+    },
+    "actual": "145e7fe7492c8ba01be7591c3a0608fd738ac0b6",
+    "classes": "4eeec429bcfb01f4a3628f84e03c096d9f7f749b",
+    "ED": "0e8b188b03c006690f8a6fc2fb95a9a5d0132871",
+    "literalCode": "57de12514f5bb194a39211d3b68a3bce9921648e",
+    "readme": "46c485c442f86390575e28708d1d56a1036cd012"
+  },
+  "prereg": "73b546fe6cfc1ec5dd94a5a62f56904880cda85a",
+  "prior": "9c5eb1ba89ba42a79b1f2572c018cb0025c35458",
+  "status": "formal exact recursion, predictive numerical actual nonwin, no new U, peer pending"
+}
