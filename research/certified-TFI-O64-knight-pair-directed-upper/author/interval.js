@@ -1,0 +1,44 @@
+function prep(L){
+let N=1<<L,pc=new Uint8Array(N);for(let i=1;i<N;i++)pc[i]=pc[i>>1]+(i&1);let mask=N-1,orbits=[[-1,-1]];for(let i=0;i<Math.ceil(L/2);i++)for(let j=i;j<Math.ceil(L/2);j++)orbits.push([i,j]);
+return orbits.map(([hr,hc])=>{let hole=(r,c)=>r===hr&&c===hc, rows=[],near=[],vertical=[], counts=[0,0,0,0],mult=0;
+for(let r=0;r<L;r++)for(let c=0;c<L;c++){let u=Math.min(r,L-1-r),v=Math.min(c,L-1-c);if(Math.min(u,v)===hr&&Math.max(u,v)===hc)mult++}
+for(let r=0;r<L;r++){let m1=0,m2=0;for(let j=0;j<L;j++){if(j+1<L&&!hole(r,j)&&!hole(r,j+1))m1|=1<<j;else if(j+1<L)counts[0]++;if(j+2<L&&!hole(r,j)&&!hole(r,j+2))m2|=1<<j;else if(j+2<L)counts[2]++}
+let a=new Int8Array(N),b=new Int8Array(N);for(let x=0;x<N;x++){a[x]=pc[m1]-2*pc[(x^(x>>1))&m1];b[x]=pc[m2]-2*pc[(x^(x>>2))&m2]}rows.push([a,b]);
+if(r>0){let m0=0,mp=0,mm=0,m4=0,mp2=0,mm2=0;for(let j=0;j<L;j++){if(!hole(r-1,j)&&!hole(r,j))m0|=1<<j;else counts[0]++;
+if(j+2<L){if(!hole(r-1,j)&&!hole(r,j+2))mp2|=1<<j;if(!hole(r-1,j+2)&&!hole(r,j))mm2|=1<<j;}if(j+1<L){if(!hole(r-1,j)&&!hole(r,j+1))mp|=1<<j;else counts[1]++;if(!hole(r-1,j+1)&&!hole(r,j))mm|=1<<j;else counts[1]++;if(!hole(r-1,j)&&!hole(r-1,j+1)&&!hole(r,j)&&!hole(r,j+1))m4|=1<<j;else counts[3]++}}
+let a=new Int8Array(N*N),b=new Int8Array(N*N),c=new Int8Array(N*N),d=new Int8Array(N*N);for(let x=0;x<N;x++)for(let y=0;y<N;y++){let k=x*N+y;a[k]=pc[m0]-2*pc[(x^y)&m0];b[k]=pc[mp]+pc[mm]-2*(pc[(x^(y>>1))&mp]+pc[((x>>1)^y)&mm]);c[k]=pc[m4]-2*pc[(x^y^((x^y)>>1))&m4];d[k]=pc[mp2]+pc[mm2]-2*(pc[(x^(y>>2))&mp2]+pc[((x>>2)^y)&mm2])}near.push([a,b,c,d]);}
+if(r>=2){let v=[];for(let j=0;j<L;j++){let h=hole(r-2,j)||hole(r,j);v.push(h);if(h)counts[2]++}vertical.push(v);}}
+let trans=[];for(let r=2;r<L;r++){let T=[];for(let j=0;j<L;j++){let M=j===L-1?N:2*N,ids=new Int32Array(M),wc=new Int8Array(M),kc=new Int8Array(M),mask=(1<<(j+1))-1;for(let i=0;i<M;i++){let uj=(i>>j)&1,ul=j?((i>>(j-1))&1):0,ur=j+1<L?((i>>(j+1))&1):0;ids[i]=(i&mask)|((i&~((1<<(j+2))-1)));wc[i]=hole(r-2,j)||hole(r,j)?0:1-2*uj;kc[i]=0;if(j&&!hole(r-2,j)&&!hole(r,j-1))kc[i]+=1-2*ul;if(j+1<L&&!hole(r-2,j)&&!hole(r,j+1))kc[i]+=1-2*ur;}T.push([ids,wc,kc])}trans.push(T)}return {N,L,hr,hc,rows,near,vertical,counts,mult,trans};})}
+
+const S=2**44, SB=BigInt(S), ratios=[[13n,11n],[34n,33n],[50n,49n],[1n,1n],[85n,84n]];
+const lo=x=>Math.max(0,Math.floor(x)-1),hi=x=>Math.ceil(x)+1;
+function ratio(counts,power=2){let n=1n,d=1n;for(let i=0;i<counts.length;i++){if(counts[i]<0||!Number.isSafeInteger(counts[i]))throw Error("count");n*=ratios[i][1]**BigInt(power*counts[i]);d*=ratios[i][0]**BigInt(power*counts[i])}return [Number(n*SB/d),Number((n*SB+d-1n)/d)]}
+function makeWeights(arr,idx){let a=arr[0].length,outl=new Float64Array(a),outh=new Float64Array(a),cache=new Map();for(let i=0;i<a;i++){let cs=[0,0,0,0,0];for(let j=0;j<arr.length;j++)cs[idx[j]]=(arr[j][0]-arr[j][i])/2;let k=cs.join(",");let w=cache.get(k);if(!w){w=ratio(cs);cache.set(k,w)}outl[i]=w[0];outh[i]=w[1]}return [outl,outh]}
+function intervalPart(o,obs){
+let {N,L,rows,near,trans,hr,hc}=o,hole=(r,c)=>r===hr&&c===hc,w=rows.map(a=>makeWeights(a,[0,2])),A=near.map(a=>makeWeights(a,[0,1,3,4]));
+let T=trans.map((t,r)=>t.map(([ids,wc,kc],j)=>{let a0=Number(!hole(r,j)&&!hole(r+2,j)),a1=Number(j>0&&!hole(r,j)&&!hole(r+2,j-1))+Number(j+1<L&&!hole(r,j)&&!hole(r+2,j+1));let a=new Float64Array(ids.length),b=new Float64Array(ids.length),c=new Float64Array(ids.length),d=new Float64Array(ids.length),cache=new Map();for(let i=0;i<ids.length;i++){let k=wc[i]+","+kc[i],v=cache.get(k);if(!v){v=[...ratio([0,0,(a0-wc[i])/2,0,(a1-kc[i])/2]),...ratio([0,0,(a0+wc[i])/2,0,(a1+kc[i])/2])];cache.set(k,v)}[a[i],b[i],c[i],d[i]]=v}return [ids,a,b,c,d]}));
+let v=new Float64Array(N*N),V=new Float64Array(N*N),g=new Float64Array(N*N),G=new Float64Array(N*N),d=new Float64Array(N*N),D=new Float64Array(N*N),e=new Float64Array(N*N),E=new Float64Array(N*N);
+let exponent=0,maxval=0;
+for(let s=0;s<N;s++)for(let t=0;t<N;t++){let k=t*N+s,l=s*N+t;
+v[k]=lo(lo(w[0][0][s]*w[1][0][t]/S)*A[0][0][l]/S);V[k]=hi(hi(w[0][1][s]*w[1][1][t]/S)*A[0][1][l]/S);
+if(obs){let c=(rows[0][0][0]+rows[0][0][s]+rows[1][0][0]+rows[1][0][t]+near[0][0][0]+near[0][0][l])/2;g[k]=lo(v[k]*c/128);G[k]=hi(V[k]*c/128)}}
+let xx=new Float64Array(2*N),XX=new Float64Array(2*N),yy=new Float64Array(2*N),YY=new Float64Array(2*N),gx=new Float64Array(2*N),GX=new Float64Array(2*N),gy=new Float64Array(2*N),GY=new Float64Array(2*N);
+for(let r=2;r<L;r++){maxval=0;for(let t=0;t<N;t++){let off=t*N;for(let s=0;s<N;s++){xx[2*s]=xx[2*s+1]=v[off+s];XX[2*s]=XX[2*s+1]=V[off+s];if(obs){gx[2*s]=gx[2*s+1]=g[off+s];GX[2*s]=GX[2*s+1]=G[off+s]}}
+for(let j=0;j<L;j++){let [ids,a,b,c,d]=T[r-2][j],bit=1<<(j+1);
+for(let i=0;i<ids.length;i++){let k=ids[i],q=k|bit;yy[i]=lo((a[i]*xx[k]+c[i]*xx[q])/(2*S));YY[i]=hi((b[i]*XX[k]+d[i]*XX[q])/(2*S));if(obs){gy[i]=lo((a[i]*gx[k]+c[i]*gx[q])/(2*S));GY[i]=hi((b[i]*GX[k]+d[i]*GX[q])/(2*S))}}
+[xx,yy]=[yy,xx];[XX,YY]=[YY,XX];if(obs){[gx,gy]=[gy,gx];[GX,GY]=[GY,GX]}}
+for(let u=0;u<N;u++){let k=u*N+t,l=off+u;
+let a=lo(A[r-1][0][l]*w[r][0][u]/S),b=hi(A[r-1][1][l]*w[r][1][u]/S);
+d[k]=lo(xx[u]*a/S);D[k]=hi(XX[u]*b/S);if(D[k]>maxval)maxval=D[k];
+if(obs){let c=(rows[r][0][0]+rows[r][0][u]+near[r-1][0][0]+near[r-1][0][l])/2;
+e[k]=lo(gx[u]*a/S)+lo(d[k]*c/128);E[k]=hi(GX[u]*b/S)+hi(D[k]*c/128)}}
+}
+let fac=1,k=0;while(maxval*fac<S/4){fac*=2;k++;if(k>44)throw Error("underflow")};if(maxval*fac>S*2)throw Error("scale");
+for(let i=0;i<d.length;i++){d[i]*=fac;D[i]*=fac;if(obs){e[i]*=fac;E[i]*=fac}if(!Number.isSafeInteger(d[i])||!Number.isSafeInteger(D[i])||d[i]>D[i]||D[i]>2*S||obs&&(!Number.isSafeInteger(e[i])||!Number.isSafeInteger(E[i])||e[i]>E[i]||E[i]>2*S))throw Error("integer bounds")}
+exponent-=k;[v,d]=[d,v];[V,D]=[D,V];if(obs){[g,e]=[e,g];[G,E]=[E,G]}}
+function sum(a){return a.reduce((s,x)=>s+BigInt(x),0n)}
+return {l:sum(v).toString(),u:sum(V).toString(),al:obs?sum(g).toString():"0",au:obs?sum(G).toString():"0",exponent,hr,hc,mult:o.mult};
+}
+function calc(L){let O=prep(L),out=[];for(let i=0;i<O.length;i++){let r=intervalPart(O[i],i===0);out.push(r);if(i===0||L===8){} }return out}
+
+// Replay in hosted JS or Node: calc(3), calc(4), calc(8).

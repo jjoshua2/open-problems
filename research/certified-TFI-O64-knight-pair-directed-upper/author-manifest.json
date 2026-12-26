@@ -1,0 +1,18 @@
+{
+  "title": "TFI O64 h3 material knight-pair exact directed transfer",
+  "refs": {
+    "prereg": "eab2791e1528cd11c0c7c510578fc5cd55ef9c35",
+    "interval": "0910a0085d38f85a00de51f82b03c45972bd244c",
+    "controls": "722e5ae40f2db21b3800c06ba8bbf6489c8609a8",
+    "numericPlaquette": "46092b7c8ee725c2a78e7365250f738df0c856e5",
+    "numericKnight": "d589c92aacfedfe840796132701f9adac5191788",
+    "results": "909507b6e9827648965a8ec8dcb16abe7bc274bb",
+    "source": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+    "readme": "21bc7d4dc2045c2dcdd8e0e4c7291ebc46e9bc26"
+  },
+  "sourceOfficial": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+  "prior": "824033e13b0a474dd8e756ccf055582773eaa2ae",
+  "strongerMarked": "504ccefab461c034ef8201879939ec1d97a6800e",
+  "U": "-3.163568459271",
+  "status": "author pending independent audit, no registry"
+}

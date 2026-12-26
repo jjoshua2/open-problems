@@ -456,3 +456,7 @@ More general arbitrary correlated S and trial counting T_r contained in **common
 ### P30 Holstein cost-complement smaller L5/Q20 profile proposed witness fails
 
 [All22 failed q chunks84987 exact rows, source clarification and peer](research/methods/Holstein-P30-full-space-lower-cost-complement-handoff/README.md). Target−2.78, chosen witness all rows fail despite outside/central-tail guards; worst≈−3.77287266677823. Not fixed-profile impossibility or any new lower. Full Q40 34,482,957 row CPU handoff NOT run, guards only; exact source commit vs blob corrected. Prior stronger allowance labelled, current exact Gen15 U unchanged. No full-space interval or phase.
+
+### TFI O64 symmetric plaquette controls and knight screening nonwins
+
+[All exact proof and numeric controls](research/certified-TFI-O64-knight-pair-directed-upper/INDEPENDENT_AUDIT.md). Six fixed symmetric four-spin plaquette trials at inherited pair weights all worse; among five signed knight numeric screens only .003/.006 met prereg material target. Successful frozen actual knight85/84 fixed-state upper separately active. Numeric nonwins not family-wide impossibility; no new physical lower or phase, no speed claim.
