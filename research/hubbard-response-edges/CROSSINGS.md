@@ -9,6 +9,8 @@
 
 The ground spin is **0 below the first crossing, 2 between them and 3 above the second**. There is one ground multiplet in each open region and exactly the two indicated multiplets at a crossing. In the last region the total energy is $-56/5$, or $-14/15$ per site, also attained at $U_2$. These statements include all repulsive U for this one finite Hamiltonian. They do not identify a bulk phase or the spin of either 1/8-hole entry.
 
+The [two-curve certificate](FIRST_CURVE.md) now extends this spin sequence to every diagonal hopping between −.35 and −.30 on the same torus.
+
 This example came from the [largest relative miss of an error forecast](GAP.md). The original closed-shell trial stays in the wrong symmetry block throughout the last two regions, even after arbitrarily many powers of H. The [spin scan](SPIN_SCAN.md) tests how often a change of starting sector helps on other cells.
 
 [Block construction and first certificates](FERRO.md) · [Positive margins](interval_positive.csv) · [Trial inequalities](interval_trials.csv) · [Rational crossing checks](refined.csv) · [Full-space audit](interval-audit.log)

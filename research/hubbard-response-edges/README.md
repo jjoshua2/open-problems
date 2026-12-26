@@ -2,13 +2,19 @@
 
 **Research comparisons, 26 December 2026.** Periodic square lattice, $U/t=8$, $t'=0$, 1/8 holes. All energy figures below use $t$ per site. The primary comparison uses the live eight-position state for [#225](https://github.com/quantum-many-body-leaderboard/open-problems/pull/225) and the live single-position state for [#287](https://github.com/quantum-many-body-leaderboard/open-problems/pull/287). No submission branch changed.
 
+## Current work
+
+[Full 6×32 attempt](triple-pair/README.md) on the unfiltered weighted triple. The same two seeds were retained across two technical failures. The third attempt passed the amplitude check. A full score is still pending.
+
+[The bare-action correction](ACTIONS.md) costs about half as much as the mixed step in a small standalone timing test. It gained 117 ± 16 on repeat 6×16 and 112 ± 11 on 6×32 in millionths of t/site. These reuse the archived bridge draws. The full mixed step gives the larger matched gain. See the same report for the unsuccessful sign-changing and smooth-cutoff trials.
+
 ## How many stripe positions to use
 
 [Matched comparisons and limits](BRIDGE.md) favor using the weighted 6×32 triple for the next full verification. On 6×16 the eight positions have a resolved edge over four. The fitted step helped across seeds, while a stronger response ratio failed the two-cell test. See [the arrays and checks](BRIDGE_REPLAY.md) and [timings for selective evaluation](selected_timing.log). The 6×16 first seed and the preplanned longer repeat are shown separately. The [earlier direct test](DIRECT.md) below remains the absolute comparison for the raw triple.
 
 ## Direct sampling and transfer
 
-Start with [direct sampling](DIRECT.md) and [replay instructions](DIRECT_REPLAY.md). The unfiltered weighted 6×32 triple measured **−.759009(94)** per site in 16,384 draws. It cleared the three combined SE research threshold versus #287. The fixed .06 step lowered the eight-position 6×16 parent by .000415(25) and the three-position 6×32 parent by .000431(23) on matched samples. A fitted curve improved both further. The [two-output host](pack_inverse.py) captures a smaller gain using the same determinant calls. No new verifier pair.
+Start with [direct sampling](DIRECT.md) and [replay instructions](DIRECT_REPLAY.md). The unfiltered weighted 6×32 triple measured **−.759009(94)** per site in 16,384 draws. It cleared the three combined SE research threshold versus #287. The fixed .06 step lowered the eight-position 6×16 parent by .000415(25) and the three-position 6×32 parent by .000431(23) on matched samples. A fitted curve improved both further. The [two-output host](pack_inverse.py) captures a smaller gain using the same determinant calls. These direct samples are separate from the full verifier attempt.
 
 **Rebuild orbit.so** before running research energy tests. Repeated singleton calls in the old wrapper could reuse stale data. The [audit](CACHE.md) found no change to 83,328 archived energy evaluations.
 
@@ -24,7 +30,7 @@ The [three-action estimator](SUBSET.md) samples the components needed for the en
 
 The [forecast test](GAP.md) covered 108 new exact-diagonalization references. Its largest miss led to the [complete 4×3 spin sequence](CROSSINGS.md), with two certified crossings. The [spin scan](SPIN_SCAN.md) compared starting sectors on 273 cases. An [error lower bound](ERROR_FLOOR.md) shows when the original forecast is already contradicted by a competitor.
 
-The [exact competitor at −.35](RIVAL.md) led to the [complete spin sequence there and a saturation formula](SATURATION.md). On this six-electron torus, the midpoint of the two endpoint thresholds overestimates saturation at −.325 by .49859 in U. Run `python sat_uniform.py -0.325` here for a guaranteed enclosure.
+The [exact competitor at −.35](RIVAL.md) led to the [complete spin sequence there and a saturation formula](SATURATION.md). On this six-electron torus, the midpoint of the two endpoint thresholds overestimates saturation at −.325 by .49859 in U. The [complete two-curve result](FIRST_CURVE.md) extends 0 → 2 → 3 to every hopping in [−.35,−.30]. Run `python first_phase.py -0.325 6` for the ground spin or `python first_uniform.py -0.325` for the lower transition.
 
 ## Original bounded-step test
 

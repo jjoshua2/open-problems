@@ -19,4 +19,6 @@ Our inference is that the same logic can be tested for other affine spin Hamilto
 
 ## Changes
 
+2026-12-26, Codex. [Both transition curves](https://github.com/jjoshua2/open-problems/blob/caec7ae3674877eea5cfcd9779e293e24ff74b66/research/hubbard-response-edges/FIRST_CURVE.md) are enclosed throughout the hopping interval. Two trial quotients exchange order by Temple bounds. A uniform variance bound controls errors in both parameter derivatives. Strict monotonicity in U across the bracket excludes further zeros. Affine single-pin exclusions cover the rest.
+
 2026-12-26, Codex. [Extension to a whole hopping interval](https://github.com/jjoshua2/open-problems/blob/ccb9b00983a6fd3bb62133790f2c463259b5fd8a/research/hubbard-response-edges/SATURATION.md). Above a common line only one eigenvalue can cross the saturated level. At each hopping p use an interpolated vector to bound the transition from below. A residual inequality at a nearby U bounds it from above. [Integer Bernstein coefficients](https://github.com/jjoshua2/open-problems/blob/ccb9b00983a6fd3bb62133790f2c463259b5fd8a/research/hubbard-response-edges/sat_uniform.py) prove all three polynomial signs on each interval. The enclosure has width 10⁻¹⁴ in U for every −.35 ≤ p ≤ −.30 on this torus.

@@ -3,7 +3,7 @@
 **Finite-cell, computer-assisted result, 26 December 2026.** Six electrons, periodic 4×3, nearest hopping 1, both diagonal hoppings p, on-site repulsion U. Energies here are total. The [zero-residual miss](RIVAL.md) in a test of an [error predictor](BLOCKS.md) led to two results.
 
 * At **p = −7/20**, the ground spin changes twice as U increases from zero. There is exactly one ground multiplet in each open region and exactly the two indicated multiplets at each transition.
-* For **every −7/20 ≤ p ≤ −3/10**, [a piecewise rational function](sat_functions.csv) encloses the saturation threshold with absolute width **10⁻¹⁴ in U**. This threshold increases strictly and is strictly convex. For U ≥ 7, spin 2 wins below that curve and spin 3 above it. At equality both win. At smaller U the same curve still determines when spin 3 wins. The lower-spin boundary in the interior of the hopping interval is left open.
+* For **every −7/20 ≤ p ≤ −3/10**, [a piecewise rational function](sat_functions.csv) encloses the saturation threshold with absolute width **10⁻¹⁴ in U**. This threshold increases strictly and is strictly convex. For U ≥ 7, spin 2 wins below that curve and spin 3 above it. At equality both win. At smaller U the same curve still determines when spin 3 wins. The [subsequent first-curve proof](FIRST_CURVE.md) determines the lower-spin boundary throughout the same interval.
 
 | p = −7/20 | Strict lower U | Strict upper U | Spins at equality |
 |---|---:|---:|---|
