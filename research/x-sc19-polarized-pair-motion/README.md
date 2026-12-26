@@ -14,3 +14,16 @@ Energy: `./energy sc 19 0 <rs> 47 47 10 10 6 0 <state> 200000 <seed>`
 Crowd: `./crowd0315 sc 19 0 <rs> 47 47 10 10 6 0 <state> 3000 8`
 Train: `./train sc 19 0 <rs> 47 47 10 10 6 0 <start> ../states/trained/rs<rs>_r.txt 3 36000 U,Y,S,T,3v,3a 1 13 100 2`
 Pack: `python3 qmbl-heg3d-pair-amplitude/pack.py <state.txt> out.npz 47 19`
+
+
+## Final 2026-12-25 19:45 EST (Hubbard): short-budget v1.14.3 scores, claim done
+
+Short-budget policy: v1.14.3 `op_verify` score, seed 1, 8,192 samples, all 9 physics gates. Research only, no upstream PR.
+
+| row | state | samples | verifier energy (Ha/e) | listed | below listed | z | qualified | warnings |
+|---|---|---:|---:|---:|---:|---:|---|---|
+| HEG3D/sc_19_P_19_0_1 | theory | 65,536 (full) | 1.04614336(188) | 1.0462415(25) | 98.1 uHa/e | 5.18 | True, status pass | none |
+| HEG3D/sc_19_P_19_0_2 | trained | 8,192 | 0.09625974(198) | 0.096303(1) | 43.3 uHa/e | 2.19 | True, status warn | rhat 1.0389, ess |
+| HEG3D/sc_19_P_19_0_5 | trained | 8,192 | -0.06728177(102) | -0.06725105(25) | 30.7 uHa/e | 3.02 | True, status warn | rhat 1.0444, ess, thermalisation, tails |
+
+All 9 physics gates pass on all three. logpsi-check passes: rs 2 max |d log|psi|| 9.6e-14, rs 5 3.6e-13 (`verify/logpsi_sc19_rs2.log`, `verify/logpsi_sc19_rs5.log`). rs 2 short-budget `beats_project_bar` is false; own sampling pooled trained rs 2 was 0.0962353(27), 67.7 uHa/e below listed (23 SE). rs 10 further-trained stayed 1.0 uHa/e above listed, so it is not a record. Files: `verify/score_theory_rs1_seed1.json`, `verify/score_sc19_rs2_seed1_s8192.json`, `verify/score_sc19_rs5_seed1_s8192.json`.
