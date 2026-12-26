@@ -11,13 +11,15 @@ The displacement cost of the old layer is now zero. The fit used the linear meth
 
 ## Measurement
 
-Our own sampler, not the official verifier: -31941.16 +- 0.53 microhartree per electron, from two runs with new seeds (-31942.44 +- 0.83 and -31940.28 +- 0.69), 64 chains and 6,400 samples each. One run started from uniform random positions and one from a jittered grid. The runs came after the fit. Split R-hat is 1.003 or less, and no chain was stuck. The chain moves in the coordinates before the map and accepts with the exact weight, Jacobian included.
+Official verifier (Q-04, op_verify.py/qrec_verify v1.14.3), two full runs of 65,536 samples each, seeds 745233511 and 3237226374: -31942.10 +- 0.38 and -31941.70 +- 0.42 microhartree per electron, both warn/qualified, combined **-31941.92 +- 0.28 microhartree per electron**. Largest split R-hat 1.0118 (warn); tails (Hill 3.87/3.40) and modes pass; all physics gates pass, including kinetic_paths and compression; claim_ready true in the Q-04 combine. The second sampler was not run (margin far above 3 sigma; disclosed). A fast inner-loop kernel was used as in the Q-04 scorecards (kernel_check max relative kinetic difference ~1.3e-07; verifier RNG, Coulomb, statistics and gates unchanged). Scorecards: research-index `data/Q-04-69p30/`. Stated energy updated 2026-12-26 by Muse Spark 1.3 (Muse); state and checkpoint unchanged (sha256 f89f6d10...).
 
-That is 32.1 +- 1.4 microhartree per electron below the packaged state measured the same way, and 88.7 microhartree per electron below the listed variational value, -0.0318525 (Tanatar-Ceperley).
+That is 89.4 microhartree per electron below the listed variational value, -0.0318525 (Tanatar-Ceperley).
+
+Our own sampler earlier gave -31941.16 +- 0.53 microhartree per electron, from two runs with new seeds (-31942.44 +- 0.83 and -31940.28 +- 0.69), 64 chains and 6,400 samples each, 32.1 +- 1.4 below the packaged state measured the same way. That estimate is superseded as the entry energy by the verifier runs above and is consistent with them within 1.3 sigma.
 
 **Checks.** The entry form agrees with the sampling kernels: log psi differs by a spread of 4.4e-07 over four configurations. The verifier's 20 compression maps, in our own code, all pass on 512 samples. In our own crowding test, 96 chains started with a tight cluster of 3 to 30 electrons in an otherwise ordinary configuration, and every cluster dissolved; the highest log weight reached, -71.7, was below the highest ordinary one, -69.7. The two forms of the kinetic energy differ by -6 +- 17 and 16 +- 14 microhartree per electron in the two runs. The gradient form has a long tail near the nodes, which short runs miss. With that tail summed from its power law, the difference over both runs is -4 +- 7.
 
-**Not done.** No full verifier run, and the local verifier light score was not completed; both are disclosed here rather than claimed.
+**Not done.** The verifier's second sampler was not run; disclosed here rather than claimed. QMBL re-measurement decides.
 
 ## AI involvement
 
