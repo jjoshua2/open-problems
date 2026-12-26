@@ -82,7 +82,7 @@ class Launcher(unittest.TestCase):
         with patch.object(verify.os, "execv") as run, patch("sys.stderr", new_callable=io.StringIO) as log:
             verify.main(args)
             self.assertIn("actual n_samples", log.getvalue())
-            run.assert_called_once_with(sys.executable, [sys.executable, str(verify.BUNDLE / "op_verify.py"), *args])
+            run.assert_called_once_with(sys.executable, [sys.executable, "-u", str(verify.BUNDLE / "op_verify.py"), *args])
 
 
 if __name__ == "__main__":

@@ -6,6 +6,11 @@ You can work offline after installing the requirements for most states. No submo
 branch needs to be kept up to date.
 
 For an old result, check [the audit and recheck commands](VERIFIER_AUDIT.md) first.
+The [follow-up](audit/followup/README.md) distinguishes code and weight changes from
+new measurements. Inspect `evaluator`, `kernel_check`, `compression_kernel` and both sampler
+variants, and match the exact seeds. Run `python "$INDEX/library/audit_evidence.py"` to catch
+misclassified archived cards before updating the results table. Keep entries fixed after
+measurement starts. See [QMBL's proposed guidance](https://github.com/quantum-many-body-leaderboard/open-problems/pull/529).
 The archived runner verifies the state, parameters and instance against recorded SHA-256
 hashes. A PR number alone can refer to several different states.
 

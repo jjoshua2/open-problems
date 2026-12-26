@@ -1,0 +1,127 @@
+"""Replay archived Q-04 tuning under a specific pinned kernel. No energies are measured."""
+import argparse
+import csv
+import hashlib
+import json
+import math
+import os
+from pathlib import Path
+import shutil
+import sys
+
+import numpy as np
+import recheck
+import replay_heg as kernels
+
+
+def archive(pr, inst):
+    """Use only first-variant scorecards named by the saved combination."""
+    pairs = []
+    for entry in sorted((recheck.ROOT / "data").glob("Q-04*/entry.json")):
+        result = json.loads(entry.read_text())
+        if result["instance_id"] != inst or result.get("variants") != ["first", "first"]:
+            continue
+        paths = [entry.parent / f"score_{m['seed']}.json" for m in result["measurements"]]
+        if len(paths) != 2 or not all(p.is_file() for p in paths):
+            continue
+        cards = [json.loads(p.read_text()) for p in paths]
+        if not all(c.get("state") == f"code/{pr}/ck.npz" for c in cards):
+            continue
+        for p, c, m in zip(paths, cards, result["measurements"]):
+            if (c["instance_id"] != inst or c["moves"] != "all" or c["variant"] != "first"
+                    or c["seed"] != m["seed"] or c["n_chains"] != 128
+                    or c["energy_per_site"] != m["energy_per_site"]
+                    or "C++ kernel" not in c.get("evaluator", "")
+                    or not 0 < c["step_bohr"] < math.inf):
+                raise ValueError(f"Unexpected scorecard {p}")
+        pairs.append(list(zip(paths, cards)))
+    if len(pairs) != 1:
+        raise ValueError(f"Expected one archived Q-04 pair for #{pr}, found {len(pairs)}")
+    return pairs[0]
+
+
+def replay(k, cell, card):
+    import jax
+    import jax.numpy as jnp
+    from qrec_verify import continuum as ct, molecule as mol
+
+    # Same float64 random stream, wrap, 50-move chunks and reduction order as
+    # vfast.py's _runner and the verifier's collect. Use the kernel for the
+    # initial log amplitudes too. Inspect the discrepancy if a replay diverges.
+    n, dim, nc = cell.n, cell.dim, card["n_chains"]
+    shape = (nc, n * dim)
+
+    def one(key):
+        k1, k2 = jax.random.split(key)
+        return mol._displacement(k1, shape, n, dim, "all"), jnp.log(jax.random.uniform(k2, (nc,)))
+
+    rnd = jax.jit(lambda key: jax.vmap(one)(jax.random.split(key, 50)))
+    key, start = jax.random.split(jax.random.PRNGKey(card["seed"]))
+    x = np.asarray((jax.random.uniform(start, (nc, n, dim)) @ jnp.asarray(cell.A)).reshape(shape))
+    signs, la = k.logpsi(x)
+    if not np.isfinite(la).all() or not (np.abs(signs) == 1).all():
+        raise ValueError("Invalid initial amplitude")
+    step = 0.3 * float(np.mean(np.linalg.norm(cell.A, axis=1))) / n ** (1.0 / dim)
+    start_step = step
+    minimum = max(ct.HEG["n_burn"], 20 * n)
+    hits = []
+    while len(hits) * 50 < ct.burn_moves(cell, step, minimum, ct.HEG["burn_paths"]):
+        key, sub = jax.random.split(key)
+        moves, thresholds = rnd(sub)
+        x, la, acc = k.run(x, la, float(step), np.asarray(moves), np.asarray(thresholds), cell.A)
+        if not np.isfinite(la).all() or not np.isin(acc, (0, 1)).all():
+            raise ValueError("Invalid trajectory")
+        hits.append(int(acc.sum()))
+        step *= float(np.exp(np.mean(np.asarray(jnp.asarray(acc).mean(0))) - ct.HEG["target_acc"]))
+    saved = card["step_bohr"]
+    return dict(seed=card["seed"], start_step=start_step, step_bohr=step, archived_step_bohr=saved,
+                n_burn=50 * len(hits), archived_n_burn=card["n_burn"], accepted_by_chunk=hits,
+                end_position_sha256=hashlib.sha256(x.tobytes()).hexdigest(),
+                matches=len(hits) * 50 == card["n_burn"] and math.isclose(step, saved, rel_tol=1e-12))
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("pr", type=int)
+    p.add_argument("--dir", type=Path, required=True)
+    p.add_argument("--cache", type=Path, default=Path.home() / ".cache" / "qmbl-rechecks")
+    p.add_argument("--old", action="store_true")
+    a = p.parse_args()
+    if not __debug__ or os.environ.get("KDEF") or os.environ.get("KTAG"):
+        p.error("Require assertions and default compiler configuration")
+    with recheck.TABLE.open(newline="") as f:
+        row = next((r for r in csv.DictReader(f) if int(r["pr"]) == a.pr), None)
+    if not row or row["category"] not in {"capped-sjb", "capped-flow", "crowding-backflow"}:
+        p.error("Use an archived square HEG2D checkpoint")
+    pair = archive(a.pr, row["instance"])
+    sys.path.insert(0, str(recheck.ROOT / "verifier"))
+    import jax
+    jax.config.update("jax_enable_x64", True)
+    from qrec_verify import continuum as ct
+    root = a.dir.resolve()
+    root.mkdir(parents=True, exist_ok=False)
+    cache = (a.cache / str(a.pr) / row["weights_sha256"]).resolve()
+    recheck.inputs(row, cache)
+    rev = kernels.OLD if a.old else kernels.FIXED
+    pins = json.loads((recheck.TABLE.parent / "sources.json").read_text())[rev]
+    (root / "kernels").mkdir()
+    for name, sha in pins.items():
+        src = recheck.materialize(a.cache / "sources" / rev, name, kernels.SOURCE.format(rev, name), sha)
+        shutil.copyfile(src, root / "kernels" / name)
+    k, inst, lib = kernels.load_kernel(root, cache, row)
+    cell = ct.cell_from_instance(inst)
+    result = dict(diagnostic_only=True, pr=a.pr, instance=row["instance"], kernel=rev, library_sha256=lib,
+                  state_sha256=row["state_sha256"], checkpoint_sha256=row["weights_sha256"],
+                  verifier=(recheck.ROOT / "verifier" / "REVISION").read_text().strip(),
+                  jax=jax.__version__, trajectories=[])
+    for path, card in pair:
+        record = replay(k, cell, card)
+        record.update(scorecard=str(path.relative_to(recheck.ROOT)), scorecard_sha256=recheck.digest(path))
+        result["trajectories"].append(record)
+        print(a.pr, rev[:8], record["seed"], record["step_bohr"], record["archived_step_bohr"],
+              record["matches"], flush=True)
+        (root / "tuning.json").write_text(json.dumps(result, indent=2, allow_nan=False) + "\n")
+
+
+if __name__ == "__main__":
+    main()

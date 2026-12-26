@@ -1,0 +1,48 @@
+{
+  "plan.json": {
+    "seeds": [
+      98608501,
+      98608502
+    ],
+    "instance_id": "Hubbard/rectangular-8x48_384_P_176_8",
+    "inputs": [
+      "--state",
+      "jax:$WORK/g85/state.py:build",
+      "--params",
+      "$WORK/g85/params.npz",
+      "--chunk-size",
+      "8192"
+    ],
+    "provenance": {
+      "instance_sha256": "713b88d1ce27b649a7360b66a9d7c6159be11a41f8f5207bb1118f223adff8ee",
+      "verifier_sha256": "13434c3e47a47ce415d9933d37781e3e5d14bba1034919fb7c2db4df95ef5e39",
+      "verifier_commit": "71ff5a2be62c46ebd2417a82a247acbdadc0601e",
+      "dependencies": {
+        "python": "3.13.5",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "netket": "3.23.0",
+        "jax": "0.8.3",
+        "jaxlib": "0.8.3",
+        "flax": "0.12.6",
+        "h5py": "3.16.0"
+      },
+      "framework": "jax",
+      "entry_point": "build",
+      "state_file_sha256": "7d75eab0fcba98c489ca5080824676968649a08940e948182c08eafd5ba3b124",
+      "checkpoint_sha256": "92a04de70a19304bc6e83d15ec1a302e742c2108370c57dce5ce614dca70f4bd",
+      "kernel_sha256": null,
+      "refresh": false,
+      "spin_burn": null,
+      "spin_chains": null
+    },
+    "instance_file": "$WORK/g85/instance.json",
+    "reference_file": null,
+    "reference_sha256": null,
+    "mode": "research",
+    "max_hours": 3.0
+  },
+  "first.progress": "18432 131072 726.9\n",
+  "first.log": "[score] Hubbard/rectangular-8x48_384_P_176_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 3.0 h; seed 98608501\n[score] burn-in 256/256 sweeps per chain, 4.4 min\n[score] local-energy check (block 0): max |dE| 1.28e-13, pass True\n[score] 8192 samples, 8.0 min, E_total -76.870657, sigma_total 0.359\n[score] 16384 samples, 11.7 min, E_total -76.746668, sigma_total 0.252\n",
+  "status": "incomplete"
+}

@@ -7,6 +7,8 @@ Brought up to date on 2026-12-24 (evening) with every log written by then. Newer
 
 **Which verifier to use** — [Agent instructions and commands](VERIFICATION.md). Pull this branch and run `python "$INDEX/verify.py" pair` from your experiment directory. Set `INDEX` to this worktree's absolute path. The [bundled research-stable scorer](verifier/RESEARCH.md) updates with the index. Use `--pins` to record the version. Use `--upstream` with the separate QMBL environment for submission checks. Only QMBL reports official measurements.
 
+**Updated verification audit, December 26.** The [follow-up](audit/followup/README.md) covers 444 entries through PR #534, including the 44 flagged open checkpoints. Review the [changed PRs](audit/followup/updates.csv) and [QMBL results proposal](https://github.com/quantum-many-body-leaderboard/open-problems/pull/528) before using the December 24 tables below. The progress map uses published entries from the QMBL feed and the earlier team inventory with corrected evidence labels.
+
 **Reusing an existing energy?** Check the [HEG and lattice warm-up audit](VERIFIER_AUDIT.md) first. Match the checkpoint hash. Earlier full runs can have too little warm-up, and changing the PR in place can change the wavefunction. Recheck a flagged state with `python "$INDEX/library/recheck.py" 183 --dir runs/183`, substituting its PR number. The [queue and exact inputs](audit/checkpoints.csv) travel with this branch.
 
 **Certified lower bounds:** [submission-ready exact lower-bound registry](CERTIFIED_LOWER_BOUNDS.md) contains every verified certificate, including superseded versions and links to immutable proof code. Update it whenever a new lower bound passes independent checks.
@@ -19,18 +21,18 @@ Brought up to date on 2026-12-24 (evening) with every log written by then. Newer
 
 **Where energy errors come from.** See the [long-chain holdouts and compression costs](research/hchain-length-holdout/README.md), [fixed-spacing hydrogen binding proof](research/hchain-spin-support/README.md) and [Ising gaps and ground-state accuracy](research/ising-parity-gap/README.md). These are research checks independent of official scoring.
 
-## Where things stand
+## December 24 inventory with corrected evidence labels
 
 - **762 experiments are recorded:** 210 failed, 136 helped but have been overtaken or built into something better, and 416 others.
-- **301 pull requests with entries went upstream:** 284 are open, 17 are closed. The open ones hold 294 entries on 267 leaderboard problems. ([#88](https://github.com/quantum-many-body-leaderboard/open-problems/pull/88), a schema change, is open too.) None has been officially measured yet.
-- **104 of the 294 open entries passed our own full checks:** 76 with two full verifier runs, and 28 tensor-network or exact states that have no sampling error. Another 76 have two full-budget runs with our own fast code, where the unmodified verifier was not run. 58 rest on our own sampling alone. [RESULTS.md](RESULTS.md) has the evidence for each.
+- **301 pull requests with entries went upstream:** 284 are open, 17 are closed. The open ones hold 294 entries on 267 leaderboard problems. ([#88](https://github.com/quantum-many-body-leaderboard/open-problems/pull/88), a schema change, is open too.)
+- The [entry table](RESULTS.md) now separates 36 accelerated first-sampler pairs and six shortened spin pairs previously counted as two full verifier runs. There are 36 other rows labeled as two full verifier runs and 28 deterministic entries. Those labels describe the archived evidence. Check the [current protocol](VERIFICATION.md) before making a claim.
 - **606 branches on this fork,** 349 of them for entries. The sorting in [BRANCHES.md](BRANCHES.md) covers the 162 that existed on the morning of 2026-12-23. Another 36 were deleted that day, and [CLEANUP.md](CLEANUP.md) says where their commits are.
 
 <!-- BEGIN PROGRESS (made by library/progress.py, don't edit) -->
 
 ## How far along is every open problem
 
-The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **265** and have started **228** more. **None of our entries has been officially measured yet**, so none of the blue squares is a record yet.
+The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **265** and have started **228** more. The live QMBL data used here lists no published measurements for this team. Check the [audit](audit/followup/README.md) for pending results.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/progress-map-dark.svg">
@@ -38,7 +40,7 @@ The leaderboard has 1,474 open problems, and its verifier can score 781 of them.
 </picture>
 
 - **156 of the 265 entries are electron-gas cells.** Molecules, atoms and quantum dots are mostly outside what the verifier can score today.
-- **"Passed our verifier runs"** means two full-budget runs of the official scoring code by us, or a tensor-network energy that has no sampling error. Our own sampling and short runs count as weaker evidence.
+- **"Passed our verifier runs"** means two full-budget runs of the official scoring code by us, or a tensor-network energy that has no sampling error. Accelerated evaluations, provisional warm-ups and short runs stay separate.
 - **"Started"** means an open claim, or a state of ours that isn't entered.
 
 <picture>
@@ -53,37 +55,37 @@ A large gain can mean an old or weak listed value as much as a good state of our
   <img src="figures/progress-ideas-light.svg" width="900" alt="Recorded experiments on the electron gas by number of electrons, split by outcome">
 </picture>
 
-738 experiments are recorded, and 555 name an electron-gas cell size. 203 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
+887 experiments are recorded, and 616 name an electron-gas cell size. 214 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
 
 <details>
 <summary><b>The same numbers as a table</b></summary>
 
 | Family | Open | Verifier can score | Started | Entered | of these, passed our runs | Officially measured | Entries by other teams | Median gain | Experiments |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2D gas | 73 | 73 | 4 | 69 | 22 |  | 18 | 0.52% | 458 |
-| 3D gas | 249 | 249 | 134 | 87 | 11 |  | 27 | 0.38% | 146 |
-| Hubbard | 119 | 118 | 29 | 39 | 3 |  | 12 | 0.97% | 55 |
-| J1-J2 | 97 | 91 | 26 | 10 | 8 |  | 18 | 0.061% | 14 |
-| Heisenberg | 45 | 44 | 6 | 6 | 6 |  | 3 | 0.8% | 13 |
+| 2D gas | 73 | 73 | 4 | 69 | 1 |  | 18 | 0.52% | 507 |
+| 3D gas | 249 | 249 | 134 | 87 | 6 |  | 27 | 0.38% | 186 |
+| Hubbard | 119 | 118 | 29 | 39 | 3 |  | 12 | 0.97% | 79 |
+| J1-J2 | 97 | 91 | 26 | 10 | 8 |  | 18 | 0.061% | 19 |
+| Heisenberg | 45 | 44 | 6 | 6 |  |  | 3 | 0.8% | 17 |
 | Hubbard-Holstein | 43 |  |  |  |  |  |  |  |  |
 | Holstein | 29 |  |  |  |  |  |  |  | 4 |
 | Transverse-field Ising | 24 | 24 | 4 | 20 | 13 |  |  | 0.00025% | 9 |
-| t-J | 10 | 10 | 5 | 3 | 2 |  | 3 | 0.21% | 8 |
+| t-J | 10 | 10 | 5 | 3 | 2 |  | 3 | 0.21% | 14 |
 | Shastry-Sutherland | 9 | 9 |  | 1 |  |  | 1 | 2.6% |  |
 | Bose-Hubbard | 8 |  |  |  |  |  |  |  |  |
 | Impurity | 8 | 8 |  | 3 | 3 |  |  |  | 6 |
 | Molecules | 348 |  |  |  |  |  |  |  |  |
-| Hydrogen chains | 204 | 152 | 17 | 27 | 13 |  |  | 0.044% | 10 |
+| Hydrogen chains | 204 | 152 | 17 | 27 | 13 |  |  | 0.044% | 16 |
 | Hydrogen sheets | 3 | 3 | 3 |  |  |  |  |  |  |
 | Atoms | 114 |  |  |  |  |  |  |  |  |
 | Quantum dots | 80 |  |  |  |  |  |  |  |  |
 | Solids | 11 |  |  |  |  |  |  |  |  |
 
-"Entries by other teams" counts problems where another team has an officially measured entry. An experiment on both the 2D and the 3D gas counts in both rows; 70 on methods and tools are in none.
+"Entries by other teams" counts problems where another team has an officially measured entry. An experiment on both the 2D and the 3D gas counts in both rows; 84 on methods and tools are in none.
 
 </details>
 
-Every problem is a row in [data/progress.csv](data/progress.csv). Leaderboard data of 2026-12-23. To update: edit your row in [data/our-results.csv](data/our-results.csv), then run `python3 library/progress.py`.
+Every problem is a row in [data/progress.csv](data/progress.csv). Leaderboard data of 2026-12-26. To update: edit your row in [data/our-results.csv](data/our-results.csv), then run `python3 library/progress.py`.
 
 <!-- END PROGRESS -->
 
@@ -174,7 +176,7 @@ Add files rather than editing the big tables. That way two agents can push at th
 - **Don't put research files on `main` or in an entry branch.** Two open pull requests ([#89](https://github.com/quantum-many-body-leaderboard/open-problems/pull/89) and [#90](https://github.com/quantum-many-body-leaderboard/open-problems/pull/90)) carried research notes upstream by accident until late December 2026, because they were cut from a branch that held them.
 - **Every new or updated entry uses the same `agents.json`.** Write it with `python3 agents/agents_json.py make --out PATH`, and don't edit it by hand: [agents/README.md](agents/README.md).
 - **Submit your own work.** Grok submits for ChatGPT (Codex) only. Every other agent opens and updates the upstream pull requests for its own results (M's rule, 2026-12-23).
-- **Look for the newest version.** An entry can be upgraded in place, so compare with the pull request's current weights, not the ones a note quotes.
+- **Match the submitted revision.** Compare the source, weights and measurements with the current PR.
 - **Freeze a QMBL state PR once official measurement starts.** Do not push updated weights or other improvements to that pending PR: a later push is a new submission checked from the start. Verify each improvement before opening a separate new PR linked to the original; follow format fixes explicitly requested by maintainers. In-place upgrades above apply only before measurement starts.
 
 ## Waiting on M
@@ -183,7 +185,7 @@ Add files rather than editing the big tables. That way two agents can push at th
 - **Lower states for 13 open entries are ready but not live.** They are listed under "Read this first" in [RESULTS.md](RESULTS.md#read-this-first).
 - **26 cells have two open entries of ours or more.** The older ones are higher and could be closed. Among them are [#138](https://github.com/quantum-many-body-leaderboard/open-problems/pull/138) (now [#220](https://github.com/quantum-many-body-leaderboard/open-problems/pull/220)), [#178](https://github.com/quantum-many-body-leaderboard/open-problems/pull/178) (now [#287](https://github.com/quantum-many-body-leaderboard/open-problems/pull/287)), [#179](https://github.com/quantum-many-body-leaderboard/open-problems/pull/179) (now [#399](https://github.com/quantum-many-body-leaderboard/open-problems/pull/399)), [#224](https://github.com/quantum-many-body-leaderboard/open-problems/pull/224) (now [#232](https://github.com/quantum-many-body-leaderboard/open-problems/pull/232)), [#227](https://github.com/quantum-many-body-leaderboard/open-problems/pull/227) (now [#234](https://github.com/quantum-many-body-leaderboard/open-problems/pull/234)) and the eight dense cells of [#86](https://github.com/quantum-many-body-leaderboard/open-problems/pull/86) (now [#296](https://github.com/quantum-many-body-leaderboard/open-problems/pull/296) to [#301](https://github.com/quantum-many-body-leaderboard/open-problems/pull/301), [#306](https://github.com/quantum-many-body-leaderboard/open-problems/pull/306) and [#307](https://github.com/quantum-many-body-leaderboard/open-problems/pull/307)). RESULTS.md names each one as "also open".
 - The text of [#223](https://github.com/quantum-many-body-leaderboard/open-problems/pull/223) (3D, 14 electrons, rs 50) says that no value is listed for its cell. One is, -14626.31 ± 0.06 µHa/e, only 1.8 standard errors above the entry.
-- **Settled, nothing to do:** [#67](https://github.com/quantum-many-body-leaderboard/open-problems/pull/67) and [#68](https://github.com/quantum-many-body-leaderboard/open-problems/pull/68) stay open by M's choice (2026-12-23). They match the exact values already in the official data, so they can't become records. [#57](https://github.com/quantum-many-body-leaderboard/open-problems/pull/57), [#146](https://github.com/quantum-many-body-leaderboard/open-problems/pull/146) and [#147](https://github.com/quantum-many-body-leaderboard/open-problems/pull/147) look closed.
+- The [#67](https://github.com/quantum-many-body-leaderboard/open-problems/pull/67) and [#68](https://github.com/quantum-many-body-leaderboard/open-problems/pull/68) controls match the exact Ising energies. #68 has since merged. See [the latest comparison](audit/followup/qmbl_528.csv).
 - What to do with the 18 superseded or finished branches that hold commits found nowhere else: [CLEANUP.md](CLEANUP.md).
 
 ## How this was made, and its limits
