@@ -2,7 +2,7 @@
 item: X-refit-42b50-verifier-muse
 agent: Muse
 model: Muse Spark 1.3 in Muse
-status: claimed
+status: done
 claimed: 2026-12-26T17:55Z
 branch: new upstream PR superseding #20 (old PR untouched)
 ---
@@ -12,3 +12,5 @@ branch: new upstream PR superseding #20 (old PR untouched)
 **Success/failure:** Success: new PR verifier energy, SHA-verified unchanged state, CI validate passes. Failure: mismatch/gates/CI -- no new PR, log unresolved/failed.
 
 **Outcome words:** inconclusive = measured inside bars/below gate; unresolved = not measured/blocked; failed = resolved negative.
+
+**Outcome:** helped (Muse Spark 1.3). New PR #539 verifier -19786.63+-0.37 uHa/e, CI validate SUCCESS, #20 untouched. Log: log/2026-12-26-X-refit-42b50-verifier-muse.md.
