@@ -42,6 +42,22 @@ On this sample the **absolute** three-position estimate is above the previously 
 
 Each cell uses 20 independently started chains and 32 saved draws per chain, three sweeps apart. The research sampler and the pinned verification run are separate. We retained the full 640 draws per cell and one uniformly drawn allowed hop on one random member of each pair of draws, 320 edges per cell. Acceptance fractions were .12590 on 6×16 and .12863 on 6×32. On the saved draws the largest sampled versus rebuilt log errors were below 1.6 × 10⁻¹³ and 4.3 × 10⁻¹² respectively. Equilibration, rare hops, variable signs, multiple comparisons and ratio bias remain limitations.
 
+## How much can a couple of chains change the result?
+
+[All contrasts](stress.csv) · [Code](stress.py) · [Replay](stress.log). As a retrospective check we dropped every pair of chains, then resampled the 20 whole chains with replacement 20,000 times, separately for each cell and seed. Every replicate retained the matching of estimates on the same configurations. The table gives the gain in millionths of t per site on the longer samples. The last column contains the 2.5th and 97.5th percentiles. These intervals are descriptive. They do not adjust for all the trials or reveal a mode missed by every chain.
+
+| Comparison | Gain | Range over all 190 deletions of two chains | Bootstrap interval |
+|---|---:|---:|---:|
+| 6×16 eight, .06 vs #225 | 399 | 339 to 446 | 284 to 518 |
+| 6×16 eight, .12 over .06 | 9 | −142 to 164 | −305 to 338 |
+| 6×32 two vs #287, unfiltered | 203 | 163 to 228 | 135 to 283 |
+| 6×32 three vs #287, unfiltered | 285 | 222 to 325 | 178 to 408 |
+| 6×32 three over two, unfiltered | 82 | 59 to 99 | 39 to 128 |
+| 6×32 two, .06 vs #287 | 726 | 648 to 765 | 601 to 870 |
+| 6×32 eight, .06 vs #287 | 907 | 742 to 1,077 | 575 to 1,238 |
+
+The advantage of the unfiltered triple over the pair also stayed positive for all 190 deletions on 933, with a minimum of 69. For both lengths the .06 correction on eight positions stayed positive for every such deletion on both runs even in the absolute edge sensitivity analysis. On 6×16 the extra gain from .12 on 933 did not replicate convincingly on 1619. These checks use the all-component estimates.
+
 ## Reproduction
 
 [Analysis](longer.py) · [Output](longer.log) · [6×16 sampler](fresh1619.log) · [6×32 sampler](subset-sample.log) · [Full 6×32 actions](expand1613.log). In the first preliminary 6×16 replay the shared diagnostic divided zero by zero when asked for the largest share of an absent edge penalty. The final replay checks the unfiltered penalty is zero and leaves that diagnostic blank. All numerical entries must be finite. A clean replay with warnings treated as errors reproduced all four analysis tables and three logs byte for byte.
@@ -59,6 +75,7 @@ export OPENBLAS_NUM_THREADS=1
 python3 -Werror subset.py
 python3 -Werror subset_results.py
 python3 -Werror longer.py
+python3 -Werror stress.py
 ~~~
 
 To generate new trajectories use a separate directory with the pinned [checkpoint setup](JOINT_REPLAY.md) and compiled sampler. Keep the three-action archive in place when expanding the same set of 6×32 draws. The longer run adds all actions and new neighboring configurations.
