@@ -444,3 +444,7 @@ More general arbitrary correlated S and trial counting T_r contained in **common
 ### P30 Holstein certified-q tangent/selected-support accuracy nonwin
 
 [Exact author+independent](research/methods/Holstein-P30-strong-base-tangent-support-compression/INDEPENDENT_AUDIT.md). Strong own gen8+128 candidate, donor intersection128/617, five unique rank2 expectations all lose printed MLP, generic stronger than donor even same support. On 696-state full restricted spectra, donor/generic beat weaker printed MLP but certified restricted floor > existing gen9 Rayleigh, cannot close gap on those supports even reoptimized. 41.27% fewer states is diagnostic only, no speed/accuracy goal achieved, no actual MLP checkpoint or MC. All10 tangent,5 restricted exact and literal directed counts archived, stronger own gen20 approximate retained. No new active U or broad impossibility/phase.
+
+### tV36 second common-support response round: affine incremental gain nonmaterial
+
+[Full two-round exact proof](research/certified-tv-square36-two-round-expanded-Jacobi-CI/INDEPENDENT_AUDIT.md): ordinary single Jacobi superior to affine both rounds; third affine vector beyond generic+Jacobi improves second reduced span only ~3.4e−7 total. Scope fixed common-support four-vector construction; not general affine or full-CI obstruction. Strong new integerized U separately registered, exact final support10744 and all14 controls. Further whole-support reopt preferred for accuracy, no sampled/ED record or phase.
