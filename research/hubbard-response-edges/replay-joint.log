@@ -1,0 +1,11 @@
+joint.csv 128 reproduced
+windows.csv 72 reproduced
+modes.csv 30 reproduced
+radii.csv 42 reproduced
+extra.csv 180 reproduced
+curvature.csv 44 reproduced
+scale_test.csv 24 reproduced
+blur_test.csv 12 reproduced
+distill.csv 12 reproduced
+energy_fit.csv 18 reproduced
+all previous shifts agree
