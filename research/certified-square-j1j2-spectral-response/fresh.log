@@ -1,0 +1,8 @@
+RESULT_GIT 13b9c44cd9caa4940a8f6935c1ee7630226be345
+mode rows 210 positive F and response 123
+contrasts 105 {'Q': 28, 'unresolved': 72, 'stripe': 5} static strict 0
+all mode moment norm improvements vs naive 210 Pauli vs local 210
+full 64-site column exact Q 1 2 0xaa55aa55aa55aa55 2241
+full 64-site column exact Q 1 2 0xff00ff00ff00ff 1408
+full 64-site column exact stripe 1 1 0xaa55aa55aa55aa55 1793
+full 64-site column exact stripe 1 1 0xff00ff00ff00ff 4929

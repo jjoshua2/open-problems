@@ -1,0 +1,16 @@
+{
+  "prior_04_rows.json": "b59afc8adce804a35f612ec1e287bd273415e56d",
+  "prior_055_rows.json": "d8d83f5725534b9a1122c2e9489fc09186615ddf",
+  "finite_upper_source.md": "92097cd80bf0bd6dc09ad3bf1c7bede043017a5d",
+  "README.md": "79e70473ff198cf1be644b10a0a9d5c9fdbf2dde",
+  "verify.py": "80e828a2a2b063fcb2a577a68bdc993ada9d801b",
+  "moment.py": "6fe86847003f7c3d3bb700d308740f09b41ee352",
+  "pauli.py": "60642eb00112d610ba9f416c8264961e1fc9629e",
+  "control.py": "99ac0b246295e6d6fbd0699849523b5da9f73191",
+  "official_metadata.json": "bb18e53ab7e578f22b4f411239be7d9fbcc2625c",
+  "active_lower_extract.csv": "ac17373709c09182fb9f17307eb0e36c02547050",
+  "rows.json": "13b9c44cd9caa4940a8f6935c1ee7630226be345",
+  "replay.log": "38bc581cfd729bdd178db7bb9118b0acdf65a2fb",
+  "control.log": "31ec83dfb57484e03fce3c917e73cdac4cbd6de2",
+  "SHA256SUMS": "6aeed2c4e08c6fb0a3b1278c5c6ad4f39abb54d6"
+}

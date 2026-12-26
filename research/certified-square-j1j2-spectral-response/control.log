@@ -1,0 +1,4 @@
+full 64-site column exact Q 1 2 0xaa55aa55aa55aa55 2241
+full 64-site column exact Q 1 2 0xff00ff00ff00ff 1408
+full 64-site column exact stripe 1 1 0xaa55aa55aa55aa55 1793
+full 64-site column exact stripe 1 1 0xff00ff00ff00ff 4929
