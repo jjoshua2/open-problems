@@ -1,0 +1,6 @@
+PASS 4 exact local matrix/projector ranks and spectra for both g; literal 4 tori; 40 exact rows, 27 strict/13 nonwins
+strict vs even tighter plain log2 entropy cap 27
+separate ladder Casimir matrices and literal inverse incidence all PASS
+ground 1/4 942917/7812500
+ground 3/10 60869883/400000000
+40 exact alternative entropy rows,27 strict and13 all-tilt obstructions PASS
