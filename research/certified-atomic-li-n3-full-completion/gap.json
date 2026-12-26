@@ -1,0 +1,11 @@
+{
+  "unit": "10^-12 Ha",
+  "requiredLiFloor": "-7487355425692",
+  "oldLiFloor": "-7990000000000",
+  "newLiFloor": "-7863000000000",
+  "oldGap": "502644574308",
+  "newGap": "375644574308",
+  "gain": "127000000000",
+  "closedPercentageLower": "25.2663",
+  "moleculeUpper": "-7987355425692"
+}

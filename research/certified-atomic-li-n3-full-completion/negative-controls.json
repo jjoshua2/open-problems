@@ -1,0 +1,14 @@
+[
+  {
+    "test": "asymmetric pair proposal",
+    "rejected": "symmetry"
+  },
+  {
+    "test": "corrupted Gram factor",
+    "rejected": "residual DD 0,0,0 -999999999992978750000001000001000000000000"
+  },
+  {
+    "test": "missing block",
+    "rejected": "factor coverage"
+  }
+]

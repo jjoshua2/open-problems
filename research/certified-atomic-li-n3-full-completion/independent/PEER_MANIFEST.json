@@ -1,0 +1,20 @@
+{
+  "author": "87010ee5b4517e677247225fef4ea96a2b0ba76e",
+  "status": "independent PASS",
+  "files": {
+    "audit": "942d8ccacc17e770fe9baa4d9c7b5fe3e9d8938b",
+    "alternate": "d3eec32f612a7cec1d54776f50283f455c5f44fc",
+    "rows": "5eb258a06f0141c522e34b03ae896507f804f06b",
+    "controls": "a53c8a3f92134a4789ce33cfbc671c3a9356cbf1"
+  },
+  "source": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+  "strict": "-7863/1000",
+  "gain": "127/1000",
+  "distanceEntries": 38416,
+  "blocks": 39,
+  "totalDimension": 1590,
+  "metricChecks": 211038,
+  "factorEntries": 106314,
+  "negativeControls": 5,
+  "neutralBinding": false
+}
