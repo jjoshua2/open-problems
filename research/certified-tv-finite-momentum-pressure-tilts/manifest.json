@@ -1,0 +1,16 @@
+{
+  "scope": "finite tV named momentum selection and signed pressure candidate, independent pending",
+  "files": {
+    "README.md": "05d115bef3b93b2db6c11858949281b116b0afc9",
+    "verify.py": "b1d123df3c679cd43ea18b148859359efbdc6023",
+    "rows.json": "67e059eeca296b0f7e37d46567e06d174b897ef2",
+    "screen.py": "3e6c2b1e65b132fa12f7f688faa2398c33cf66ab"
+  },
+  "prior": [
+    "32a67a06c77db56314b8f1c2f2f1a80c4173bb62",
+    "02d06ef663dea4d2800210d7087ba9b06c1dd465",
+    "6bcf0ddb4f5069ef66262153e7b0ff2fe44e3f55",
+    "8c3cb93358817b01b598ce0a00265e1168f0d930"
+  ],
+  "replay": "python -B verify.py > replay.json; cmp replay.json rows.json"
+}

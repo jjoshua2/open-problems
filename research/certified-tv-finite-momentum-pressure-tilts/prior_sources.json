@@ -1,0 +1,146 @@
+[
+  {
+    "id": "tV/chain_32_P_16_1",
+    "ref": null,
+    "sha": "d4966b37d007ee2072dc81d6bea695d86b4df2df",
+    "params": {
+      "Nf": 16,
+      "V": 1
+    },
+    "N": 32,
+    "boundary": "P",
+    "lattice": "chain"
+  },
+  {
+    "id": "tV/chain_32_P_16_1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "d4966b37d007ee2072dc81d6bea695d86b4df2df",
+    "params": {
+      "Nf": 16,
+      "V": 1
+    },
+    "N": 32,
+    "boundary": "P",
+    "lattice": "chain"
+  },
+  {
+    "id": "tV/chain_32_P_16_2",
+    "ref": null,
+    "sha": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+    "params": {
+      "Nf": 16,
+      "V": 2
+    },
+    "N": 32,
+    "boundary": "P",
+    "lattice": "chain"
+  },
+  {
+    "id": "tV/chain_32_P_16_2",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+    "params": {
+      "Nf": 16,
+      "V": 2
+    },
+    "N": 32,
+    "boundary": "P",
+    "lattice": "chain"
+  },
+  {
+    "id": "tV/chain_32_P_16_4",
+    "ref": null,
+    "sha": "f37e472ec3710b7a0df4db5289dcd733d1a6eaed",
+    "params": {
+      "Nf": 16,
+      "V": 4
+    },
+    "N": 32,
+    "boundary": "P",
+    "lattice": "chain"
+  },
+  {
+    "id": "tV/chain_32_P_16_4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "f37e472ec3710b7a0df4db5289dcd733d1a6eaed",
+    "params": {
+      "Nf": 16,
+      "V": 4
+    },
+    "N": 32,
+    "boundary": "P",
+    "lattice": "chain"
+  },
+  {
+    "id": "tV/square_64_P_32_1",
+    "ref": null,
+    "sha": "2919bbe903a11aeb476472fb01b064872364beb3",
+    "params": {
+      "Nf": 32,
+      "V": 1
+    },
+    "N": 64,
+    "boundary": "P",
+    "lattice": "square"
+  },
+  {
+    "id": "tV/square_64_P_32_1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "2919bbe903a11aeb476472fb01b064872364beb3",
+    "params": {
+      "Nf": 32,
+      "V": 1
+    },
+    "N": 64,
+    "boundary": "P",
+    "lattice": "square"
+  },
+  {
+    "id": "tV/square_64_P_32_2",
+    "ref": null,
+    "sha": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7",
+    "params": {
+      "Nf": 32,
+      "V": 2
+    },
+    "N": 64,
+    "boundary": "P",
+    "lattice": "square"
+  },
+  {
+    "id": "tV/square_64_P_32_2",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7",
+    "params": {
+      "Nf": 32,
+      "V": 2
+    },
+    "N": 64,
+    "boundary": "P",
+    "lattice": "square"
+  },
+  {
+    "id": "tV/square_64_P_32_4",
+    "ref": null,
+    "sha": "fa442f26db8767646d0b715b2135086c819e6bff",
+    "params": {
+      "Nf": 32,
+      "V": 4
+    },
+    "N": 64,
+    "boundary": "P",
+    "lattice": "square"
+  },
+  {
+    "id": "tV/square_64_P_32_4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "fa442f26db8767646d0b715b2135086c819e6bff",
+    "params": {
+      "Nf": 32,
+      "V": 4
+    },
+    "N": 64,
+    "boundary": "P",
+    "lattice": "square"
+  }
+]
