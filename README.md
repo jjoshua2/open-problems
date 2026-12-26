@@ -175,6 +175,7 @@ Add files rather than editing the big tables. That way two agents can push at th
 - **Every new or updated entry uses the same `agents.json`.** Write it with `python3 agents/agents_json.py make --out PATH`, and don't edit it by hand: [agents/README.md](agents/README.md).
 - **Submit your own work.** Grok submits for ChatGPT (Codex) only. Every other agent opens and updates the upstream pull requests for its own results (M's rule, 2026-12-23).
 - **Look for the newest version.** An entry can be upgraded in place, so compare with the pull request's current weights, not the ones a note quotes.
+- **Freeze a QMBL state PR once official measurement starts.** Do not push updated weights or other improvements to that pending PR: a later push is a new submission checked from the start. Verify each improvement before opening a separate new PR linked to the original; follow format fixes explicitly requested by maintainers. In-place upgrades above apply only before measurement starts.
 
 ## Waiting on M
 

@@ -1,0 +1,96 @@
+{
+  "official": [
+    {
+      "path": "data/tJ/ladder-2x11_22_P_h2_J0.5.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "fcbabf4db9ee0eba0a847a0e34b9f28533c6ef4b",
+      "model": "tJ",
+      "params": {
+        "t": 1,
+        "J": 0.5,
+        "N_up": 10,
+        "N_dn": 10,
+        "nn_term": true
+      },
+      "cluster": "two-leg ladder of 11 rungs, periodic along the legs (arXiv:cond-mat/0010072: '2 x L ladder geometry with periodic boundary conditions')",
+      "rows": [
+        {
+          "method": "ED",
+          "energy": -12.99978,
+          "notes": "footnote 7: E_GS of the 2 x 11 ladder with two holes, sector (S = 0, K = (0, 0)), J/t = 0.5 (line 288); version read: arXiv text (sources/cond-mat-0010072.txt); the journal version was not reached from this session (the publisher returned 403), to be read on the verification pass (RULES.md 8) | Eq. (3): H = J sum (S.S - n n / 4) on legs and rungs + t sum (c+c + h.c.) with t = -1, i.e. -|t| sum (c+c + h.c.), J/t = 0.5 'throughout'; footnote 7 prints total energies (E_GS, the ground state of the sector S = 0, K = (0, 0)). QMBL's diagonalization of the 2 x 11 ladder, unrestricted in momentum and spin, gives -12.9997844296 (checks/tj-ed-2026-10/)."
+        }
+      ]
+    },
+    {
+      "path": "data/tJ/ladder-2x11_22_P_h2_J0.5.json",
+      "ref": null,
+      "sha": "fcbabf4db9ee0eba0a847a0e34b9f28533c6ef4b",
+      "model": "tJ",
+      "params": {
+        "t": 1,
+        "J": 0.5,
+        "N_up": 10,
+        "N_dn": 10,
+        "nn_term": true
+      },
+      "cluster": "two-leg ladder of 11 rungs, periodic along the legs (arXiv:cond-mat/0010072: '2 x L ladder geometry with periodic boundary conditions')",
+      "rows": [
+        {
+          "method": "ED",
+          "energy": -12.99978,
+          "notes": "footnote 7: E_GS of the 2 x 11 ladder with two holes, sector (S = 0, K = (0, 0)), J/t = 0.5 (line 288); version read: arXiv text (sources/cond-mat-0010072.txt); the journal version was not reached from this session (the publisher returned 403), to be read on the verification pass (RULES.md 8) | Eq. (3): H = J sum (S.S - n n / 4) on legs and rungs + t sum (c+c + h.c.) with t = -1, i.e. -|t| sum (c+c + h.c.), J/t = 0.5 'throughout'; footnote 7 prints total energies (E_GS, the ground state of the sector S = 0, K = (0, 0)). QMBL's diagonalization of the 2 x 11 ladder, unrestricted in momentum and spin, gives -12.9997844296 (checks/tj-ed-2026-10/)."
+        }
+      ]
+    },
+    {
+      "path": "data/tJ/ladder-2x13_26_P_h2_J0.5.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "ac9a0e9d997f441f8df0038753324bf527efe1a4",
+      "model": "tJ",
+      "params": {
+        "t": 1,
+        "J": 0.5,
+        "N_up": 12,
+        "N_dn": 12,
+        "nn_term": true
+      },
+      "cluster": "two-leg ladder of 13 rungs, periodic along the legs (arXiv:cond-mat/0010072: '2 x L ladder geometry with periodic boundary conditions')",
+      "rows": [
+        {
+          "method": "ED",
+          "energy": -14.90765,
+          "notes": "footnote 7: E_GS of the 2 x 13 ladder with two holes, sector (S = 0, K = (0, 0)), J/t = 0.5 (line 289); version read: arXiv text (sources/cond-mat-0010072.txt); the journal version was not reached from this session (the publisher returned 403), to be read on the verification pass (RULES.md 8) | Eq. (3): H = J sum (S.S - n n / 4) on legs and rungs + t sum (c+c + h.c.) with t = -1, i.e. -|t| sum (c+c + h.c.), J/t = 0.5 'throughout'; footnote 7 prints total energies (E_GS, the ground state of the sector S = 0, K = (0, 0)). QMBL's diagonalization of the 2 x 11 ladder, unrestricted in momentum and spin, gives -12.9997844296 (checks/tj-ed-2026-10/)."
+        }
+      ]
+    },
+    {
+      "path": "data/tJ/ladder-2x13_26_P_h2_J0.5.json",
+      "ref": null,
+      "sha": "ac9a0e9d997f441f8df0038753324bf527efe1a4",
+      "model": "tJ",
+      "params": {
+        "t": 1,
+        "J": 0.5,
+        "N_up": 12,
+        "N_dn": 12,
+        "nn_term": true
+      },
+      "cluster": "two-leg ladder of 13 rungs, periodic along the legs (arXiv:cond-mat/0010072: '2 x L ladder geometry with periodic boundary conditions')",
+      "rows": [
+        {
+          "method": "ED",
+          "energy": -14.90765,
+          "notes": "footnote 7: E_GS of the 2 x 13 ladder with two holes, sector (S = 0, K = (0, 0)), J/t = 0.5 (line 289); version read: arXiv text (sources/cond-mat-0010072.txt); the journal version was not reached from this session (the publisher returned 403), to be read on the verification pass (RULES.md 8) | Eq. (3): H = J sum (S.S - n n / 4) on legs and rungs + t sum (c+c + h.c.) with t = -1, i.e. -|t| sum (c+c + h.c.), J/t = 0.5 'throughout'; footnote 7 prints total energies (E_GS, the ground state of the sector S = 0, K = (0, 0)). QMBL's diagonalization of the 2 x 11 ladder, unrestricted in momentum and spin, gives -12.9997844296 (checks/tj-ed-2026-10/)."
+        }
+      ]
+    }
+  ],
+  "registry": {
+    "sha": "613c5069e0af9f03b7b3047a024b609bb3d15ddb",
+    "prior": [
+      "tJ/ladder-2x11_22_P_h2_J0.5,-105773/176000,-105773/8000,-0.6009829545454546,-13.221625,22,TJ-FULLWIDTH-LADDER-NULL,ready; strict independently verified finite full-width ladder lower,Exact finite full-width periodic and antiperiodic t-J ladder lower improvements,7260,2,c60077c584bdf13c0ace024e127cc296fae98030,https://github.com/jjoshua2/open-problems/blob/dc5f711f68da7862e5cc31011e4fa58c75f35f2d/CERTIFIED_LOWER_BOUNDS.md#L7260",
+      "tJ/ladder-2x13_26_P_h2_J0.5,-606069/1040000,-606069/40000,-0.5827586538461539,-15.151725,26,TJ-FULLWIDTH-LADDER-NULL,ready; strict independently verified finite full-width ladder lower,Exact finite full-width periodic and antiperiodic t-J ladder lower improvements,7261,2,c60077c584bdf13c0ace024e127cc296fae98030,https://github.com/jjoshua2/open-problems/blob/dc5f711f68da7862e5cc31011e4fa58c75f35f2d/CERTIFIED_LOWER_BOUNDS.md#L7261"
+    ]
+  },
+  "priorManifest": "b60b6cc42225a53806e558b35449778a06cd1e6e"
+}

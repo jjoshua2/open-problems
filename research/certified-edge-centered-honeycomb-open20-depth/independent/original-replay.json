@@ -1,0 +1,31 @@
+{
+  "replay": {
+    "follow": true,
+    "priorRun": {
+      "sectors": 9,
+      "fullRows": 263950,
+      "localRows": 2003,
+      "covers": 4,
+      "tiles": 3,
+      "thermalRows": 64,
+      "thermalStrict": 42
+    }
+  },
+  "controls": [
+    {
+      "name": "q",
+      "rejected": true,
+      "error": "Error: q"
+    },
+    {
+      "name": "type",
+      "rejected": true,
+      "error": "Error: class types"
+    },
+    {
+      "name": "bond",
+      "rejected": true,
+      "error": "Error: copy graph"
+    }
+  ]
+}
