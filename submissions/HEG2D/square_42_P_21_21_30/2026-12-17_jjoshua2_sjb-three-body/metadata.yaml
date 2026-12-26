@@ -5,10 +5,10 @@ ai_involvement: "ai"
 ai_model: "Muse Spark, Grok Bot, Codex/ChatGPT"
 harness: "agent CLIs"
 instance: "HEG2D/square_42_P_21_21_30"
-energy_per_site: -0.0319235
-sigma_per_site: 5.0e-06
+energy_per_site: -0.03192233540277257
+sigma_per_site: 7.23913450559255e-07
 sigma_method: "chains"
-samples: 2048
+samples: 131072
 state:
   framework: "jax"
   entry_point: "state.py:build"
@@ -22,6 +22,6 @@ compute:
   hardware: "CPU (4-core VM, shared)"
   gpu_hours: 0
   cpu_core_hours: 3.0
-  notes: "In-place upgrade (owner approved queue reset; best version wins) replacing queued entrant -31913.279+-3.869 uHa/e. Muse kinetic-metric ridge SR refit (ridge 0.3) of coeff/c3/ext + gated Codex angular block on 2048 pooled parent configs; quadrupole-only held-out gain ~0, gain from pair/dipole + existing-span refit. Fresh direct verification: candidate -31928.6+-6.1 uHa/e (1024 configs, 16 chains, single-electron MCMC), fresh parent -31913.4+-5.7, direct gain 15.2+-8.4; bidirectional reweight gains 8.0+-2.4 and 6.7+-4.6 (ESS 0.83/0.84), pooled 7.7+-2.1. Entrant -31923.5+-5.0 pools direct + reweight estimates. Compression sampled audit: B_c max negative at c=0.08..0.95 (max -1.71 at c=0.95), 0/16 squeezed-start chains trapped. Export: arcsinh as log(z+sqrt(z^2+1)), JAX x64 vs NumPy parity 6.4e-13. Local verifier light score not run; QMBL re-measurement decides. AI-prepared, not checked by a person."
+  notes: "In-place upgrade (owner approved queue reset; best version wins) replacing queued entrant -31913.279+-3.869 uHa/e. Muse kinetic-metric ridge SR refit (ridge 0.3) of coeff/c3/ext + gated Codex angular block on 2048 pooled parent configs; quadrupole-only held-out gain ~0, gain from pair/dipole + existing-span refit. Fresh direct verification: candidate -31928.6+-6.1 uHa/e (1024 configs, 16 chains, single-electron MCMC), fresh parent -31913.4+-5.7, direct gain 15.2+-8.4; bidirectional reweight gains 8.0+-2.4 and 6.7+-4.6 (ESS 0.83/0.84), pooled 7.7+-2.1. Entrant -31923.5+-5.0 pools direct + reweight estimates. Compression sampled audit: B_c max negative at c=0.08..0.95 (max -1.71 at c=0.95), 0/16 squeezed-start chains trapped. Export: arcsinh as log(z+sqrt(z^2+1)), JAX x64 vs NumPy parity 6.4e-13. Stated energy updated 2026-12-26 to Q-04 two full official verifier v1.14.3 runs (65536 samples each, seeds 2317282248/1384048712, combined -31922.34 +- 0.72 uHa/e, both warn/qualified, largest R-hat 1.0200, seeds differ 1.4 sigma, crowded starts clear, claim_ready true, 81.4 uHa/e below listed patunz -31840.94; rhat warn both seeds, tails warn seed 2317282248, modes warn seed 1384048712, physics gates pass including kinetic_paths/compression; C++ fast inner-loop kernel disclosed, digit-identical where both exist, verifier RNG/Coulomb/statistics/gates unchanged; second sampler not run, disclosed). State/checkpoint unchanged (sha256 419327f9...). Earlier own-sampling pooled estimate -31923.5 +- 5.0 superseded as entry energy, consistent within 0.2 sigma. QMBL re-measurement decides. AI-prepared, not checked by a person."
 paper: null
 date: "2026-12-17"
