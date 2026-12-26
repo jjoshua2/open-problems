@@ -1,0 +1,143 @@
+{
+  "model": "Hubbard",
+  "lattice": "rectangular-6x32",
+  "n_sites": 192,
+  "boundary": "P",
+  "params": {
+    "Nf": 84,
+    "U": 8
+  },
+  "instance_id": "Hubbard/rectangular-6x32_192_P_84_8",
+  "rows": [
+    {
+      "energy": -143.6736,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 168,
+      "einf": 294,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "Jastrow + BF",
+      "method_detail": "stripe λ = 8 + Jastrow + backflow",
+      "method_as_published": "VMC, stripe λ = 8 (Jastrow + backflow)",
+      "family": "backflow / Pfaffian",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Marino, Becca & Tocchio, Stripes in the extended t-t' Hubbard model: A Variational Monte Carlo analysis, SciPost Phys. 12, 180 (2022), arXiv:2111.04623",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-07",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-07",
+        "method": "source text of arXiv:2111.04623 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-0.7483",
+        "note": "Table 1 (U/t = 8, t' = 0), row Lx = 32, column 'Energy striped state (λ = 8)'; no per-value error bar | Energy per site in units of t on Lx x 6 ladders with 'periodic boundary conditions along both the x and the y directions', hole doping 1/8 (n = 7/8). 'The error bar on the energy is always smaller than 10^-4' is one statement for the whole table, not a per-value sigma.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-07",
+          "scope": "value",
+          "method": "arXiv:2111.04623v4 PDF (md5 9a4166ea..., = qmbl/sources/2111.04623.pdf), pypdf plain + layout text extracted locally; TeX source arXiv e-print v4 (MBT_Stripes_last.tex lines 146, 257-274, 389-412)",
+          "location": "Table 1 (U/t = 8, t' = 0), row Lx = 32, column 'Energy striped state (λ = 8)', p. 7 (TeX line 268)",
+          "reported_as": "-0.7483 per site, units of t ('The error bar on the energy is always smaller than 10−4')",
+          "conversion": "-0.7483 x 192 = -143.6736 (stored -143.6736); sigma null (one bound for the whole table, not a per-value sigma)",
+          "note": "C1: Eq. (1) t-t'-U Hubbard, no constant shift; t' = 0 here, so VarBench's plain Hubbard. C3: 'ladders with L = Lx × 6 sites and periodic boundary conditions along both the x and the y directions' (Sec. 2) -> rectangular-6x32_192_P; the group's 6 x 48 VarBench decks run ibc=0 ('periodic-periodic'). C4: δ = 1/8, N = 168 = 84 + 84 (N↑ = N↓ not printed; singlet BCS term of Eq. (9) in both states, and the group's deck for 6 x 48 uses nelup=126, neldo=162); stripe wavelength λ = 8 imposed (Lx = 2kλ). C5: U/t = 8, t' = 0. Variational VMC energy (Jastrow + backflow), own number; no per-value sigma, as stored. No duplicate: the instance carries only this paper's two rows (created by this pass). SciPost Phys. 12, 180 not read (scipost.org bot check); arXiv v4 is dated after publication (2022-06-01). peer_reviewed true.",
+          "source_entry": "RP6-hubbard-j1j2#12"
+        },
+        "journal_read": {
+          "checked_on": "2026-10-15",
+          "scope": "value",
+          "method": "published PDF SciPost Phys. 12, 180 (2022), sources/journal/scipost12-180.pdf, sha256 820f88a4 (fetched in the logged-in automation browser, in-page fetch of scipost.org/SciPostPhys.12.6.180/pdf), pypdf layout + plain (scipost12-180.R5.*.txt); compared with arXiv:2111.04623v4 (sources/arxiv/2111.04623v4.pdf, sha256 5e123436, layout)",
+          "location": "Table 1 (p. 6), row Lx = 32, striped (λ = 8)",
+          "reported_as": "-0.7483 per site, units of t (caption: 'The error bar on the energy is always smaller than 10−4')",
+          "conversion": "-0.7483 x 192 = -143.6736",
+          "note": "Journal and arXiv v4 print the same value (arXiv Table 1 same row). Journal Sec. 2 (p. 4): 'ladders with L = Lx × 6 sites and periodic boundary conditions along both the x and the y directions' (the introduction, p. 3, calls it a '6-leg cylinder geometry', in both versions; Sec. 2 is the explicit statement and matches the stored P). Eq. (1) t-t'-U Hubbard, no constant shift; t' = 0, doping 1/8; Jastrow + backflow VMC, variational; sigma null right (one table-wide bound). Received 01-12-2021, published 01-06-2022; reference and peer_reviewed true are right. No field changes.",
+          "source_entry": "R5-browser#2"
+        }
+      }
+    },
+    {
+      "energy": -142.7904,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 168,
+      "einf": 294,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "Jastrow + BF",
+      "method_detail": "uniform + Jastrow + backflow",
+      "method_as_published": "VMC, uniform state (Jastrow + backflow)",
+      "family": "backflow / Pfaffian",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Marino, Becca & Tocchio, Stripes in the extended t-t' Hubbard model: A Variational Monte Carlo analysis, SciPost Phys. 12, 180 (2022), arXiv:2111.04623",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-07",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-07",
+        "method": "source text of arXiv:2111.04623 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-0.7437",
+        "note": "Table 1 (U/t = 8, t' = 0), row Lx = 32, column 'Energy uniform state'; no per-value error bar | Energy per site in units of t on Lx x 6 ladders with 'periodic boundary conditions along both the x and the y directions', hole doping 1/8 (n = 7/8). 'The error bar on the energy is always smaller than 10^-4' is one statement for the whole table, not a per-value sigma.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-07",
+          "scope": "value",
+          "method": "arXiv:2111.04623v4 PDF (md5 9a4166ea..., = qmbl/sources/2111.04623.pdf), pypdf plain + layout text extracted locally; TeX source arXiv e-print v4 (MBT_Stripes_last.tex lines 146, 257-274, 389-412)",
+          "location": "Table 1 (U/t = 8, t' = 0), row Lx = 32, column 'Energy uniform state', p. 7 (TeX line 268)",
+          "reported_as": "-0.7437 per site, units of t ('The error bar on the energy is always smaller than 10−4')",
+          "conversion": "-0.7437 x 192 = -142.7904 (stored -142.7904); sigma null (one bound for the whole table, not a per-value sigma)",
+          "note": "C1: Eq. (1) t-t'-U Hubbard, no constant shift; t' = 0 here, so VarBench's plain Hubbard. C3: 'ladders with L = Lx × 6 sites and periodic boundary conditions along both the x and the y directions' (Sec. 2) -> rectangular-6x32_192_P; the group's 6 x 48 VarBench decks run ibc=0 ('periodic-periodic'). C4: δ = 1/8, N = 168 = 84 + 84 (N↑ = N↓ not printed; singlet BCS term of Eq. (9) in both states, and the group's deck for 6 x 48 uses nelup=126, neldo=162); uniform state (Δc = Δs = 0, Néel ΔAF allowed). C5: U/t = 8, t' = 0. Variational VMC energy (Jastrow + backflow), own number; no per-value sigma, as stored. No duplicate: the instance carries only this paper's two rows (created by this pass). SciPost Phys. 12, 180 not read (scipost.org bot check); arXiv v4 is dated after publication (2022-06-01). peer_reviewed true.",
+          "source_entry": "RP6-hubbard-j1j2#13"
+        },
+        "journal_read": {
+          "checked_on": "2026-10-15",
+          "scope": "value",
+          "method": "published PDF SciPost Phys. 12, 180 (2022), sources/journal/scipost12-180.pdf, sha256 820f88a4 (fetched in the logged-in automation browser, in-page fetch of scipost.org/SciPostPhys.12.6.180/pdf), pypdf layout + plain (scipost12-180.R5.*.txt); compared with arXiv:2111.04623v4 (sources/arxiv/2111.04623v4.pdf, sha256 5e123436, layout)",
+          "location": "Table 1 (p. 6), row Lx = 32, uniform",
+          "reported_as": "-0.7437 per site, units of t (caption: 'The error bar on the energy is always smaller than 10−4')",
+          "conversion": "-0.7437 x 192 = -142.7904",
+          "note": "Journal and arXiv v4 print the same value (arXiv Table 1 same row). Journal Sec. 2 (p. 4): 'ladders with L = Lx × 6 sites and periodic boundary conditions along both the x and the y directions' (the introduction, p. 3, calls it a '6-leg cylinder geometry', in both versions; Sec. 2 is the explicit statement and matches the stored P). Eq. (1) t-t'-U Hubbard, no constant shift; t' = 0, doping 1/8; Jastrow + backflow VMC, variational; sigma null right (one table-wide bound). Received 01-12-2021, published 01-06-2022; reference and peer_reviewed true are right. No field changes.",
+          "source_entry": "R5-browser#3"
+        }
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "checked_on": "2026-11-26",
+      "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+      "screened": [
+        "arXiv:2611.26604",
+        "arXiv:2611.16430",
+        "arXiv:2506.08329",
+        "arXiv:2602.02665"
+      ],
+      "found": 0,
+      "note": "Only papers whose tables matched the instance by size were read; not a citation screen."
+    },
+    {
+      "checked_on": "2026-11-26",
+      "method": "citation screen of the seed papers of the Hubbard-rectangular instances, restricted to citing works dated 2024 or later whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened": [
+        "arXiv:2604.10156",
+        "arXiv:2609.19490",
+        "arXiv:2608.12465",
+        "arXiv:2310.07813",
+        "arXiv:2403.02073"
+      ],
+      "found": 0,
+      "note": "11 citing works, 11 on arXiv, 11 fetched; 5 read in full, 6 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+    },
+    {
+      "checked_on": "2026-11-29",
+      "method": "citation screen of the seed papers of the Hubbard-rectangular instances, restricted to citing works dated before 2024 whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened": [
+        "arXiv:2303.00756",
+        "arXiv:2303.06672",
+        "arXiv:2305.13557"
+      ],
+      "found": 0,
+      "note": "6 citing works, 6 on arXiv, 6 fetched; 3 read in full, 3 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+    }
+  ]
+}

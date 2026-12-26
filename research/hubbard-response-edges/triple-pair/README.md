@@ -17,6 +17,20 @@ python "$INDEX/verify.py" pair --instance-file instance32.json \
 
 The per-score time limit was raised to 48 hours for a CPU workload that projected well past four. The default burn-in, 131,072 samples minimum per sampler, normal and alternate proposal rules, verifier Hamiltonian and all gates are intact. No custom energy kernel. Per-sampler logs need to be read through completion and the pair needs a passing summary before any energy can be reported as a research pair. Official measurement belongs to QMBL.
 
+## Exact run inputs
+
+[Ready directory](ready/) contains the five files used for this pair. The checkpoint is the original [6×32 state](https://github.com/jjoshua2/open-problems/blob/b8db95040017c7b4c5ddfde45191818cd5e0a240/research/hubbard-response/entry/6x32/state.npz) with the same Git blob. The two source files are the outputs of [pack_windows.py](../pack_windows.py) and [pack_lean.py](../pack_lean.py). There is no fitted amplitude multiplier. The 256 reference rows test the signed three-term sum. This package omits compiled objects.
+
+To reproduce the files in an empty directory, set SOURCE to this folder in the current research checkout. INDEX can point to a different checkout holding the [pinned verifier revision](https://github.com/jjoshua2/open-problems/tree/aae307abb903936f78f6f6c3c0880273dc2b9d73). Follow the [verification protocol](../../../VERIFICATION.md), compare current entry and instance hashes before starting new measurements, and keep each measurement directory separate.
+
+```bash
+cp -R "$SOURCE/ready/." .
+sha256sum -c "$SOURCE/inputs.sha256"
+python "$INDEX/verify.py" --pins | diff -u "$SOURCE/pins.txt" -
+```
+
+For a repeat of the original plan keep the explicit seeds below. Do not overwrite a previous attempt or discard failed attempts. The verifier does not resume partially sampled chains from a progress file.
+
 ## Retry with the same plan
 
 [Attempt 1](pair-01/first.log) stopped during warm-up on 26 December. The isolated state process disconnected and the scorer reported a broken pipe. [No usable score](pair-01/summary.json). The cause is unresolved. Memory headroom was low with a separate calculation running, so the retry keeps those jobs apart and uses seven OpenMP workers. The failed attempt had no reported draws or energy. We retained its directory and verified all five input hashes before restarting.
