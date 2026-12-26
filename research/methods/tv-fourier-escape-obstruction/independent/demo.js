@@ -1,0 +1,5 @@
+function demo(R){const p=s=>s.split('/').map(BigInt),cmp=(a,b)=>a[0]*b[1]-b[0]*a[1],edges=[[0,1],[0,2],[1,3],[2,3]],M=[];let A=[6,9],B=[3,5,10,12]; // independently literal exterior 2-particle ordered orbitals
+function apply(mask,src,dst){let occupied=[0,1,2,3].filter(i=>mask&(1<<i)),r=occupied.indexOf(src);if(r<0||occupied.includes(dst))return null;occupied.splice(r,1);let s=occupied.filter(x=>x<dst).length;occupied.push(dst);return [occupied.reduce((t,x)=>t|(1<<x),0),(-1)**(s+r)]}
+for(let b of A)M.push(B.map(c=>edges.flatMap(([i,j])=>[apply(b,i,j),apply(b,j,i)]).filter(v=>v&&v[0]===c).reduce((s,x)=>s+x[1],0)));
+if(M.some((r,i)=>M.some((s,j)=>r.reduce((a,x,k)=>a+x*s[k],0)!==(i===j?4:0))))throw Error('Gram');
+let D=1000000n,out=[];for(let [v,s] of [[1n,2236068n],[2n,2828428n],[4n,4472136n]]){if(s*s<=(v*v+4n)*D*D)throw Error('sqrt');let l=[v*D-s-2n*791054n,4n*D],row=R.demo.find(r=>r.V===Number(v));if(cmp(l,p(row.Lnew))!==0n||((cmp(l,p(row.oldCeiling))>0n)!==row.escapes)||cmp(l,p(row.active))>=0n)throw Error('endpoints');out.push([Number(v),l.map(String),row.escapes,false]);}return {M,out}}

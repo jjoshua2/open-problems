@@ -1,0 +1,17 @@
+{
+  "status": "author exact candidate, independent peer pending",
+  "files": {
+    "README.md": "235d82fe8e169846022b32dd75407969cc1ba662",
+    "verify.js": "6b6dfde1669cbe140100746755dbcddceb4fe0e6",
+    "selection.json": "ff2074b4309514bb57731414c0dc2a0edca6ff0a",
+    "rows.json": "90e8f30da3b583dba56e1b39ca7caf2975341fbb",
+    "active-floor-readback.json": "789b0b2b046244fd64eacd768df469ecd71da926",
+    "source-readbacks.json": "6f4de622c81fc804eacd8158d04a46c492d794ff"
+  },
+  "inputs": {
+    "fictitious-vectors.json": "5e4cdddc0e4c96fa41f42cb5b5f1847393ee316f",
+    "old-rows.json": "74e5fd5e94a7af9abe33248938de182ac09f6c61"
+  },
+  "dependency": "315f421e9fa2313d9844b6dc6b354cc884f41427",
+  "scope": "actual finite tV 8x8 fixed32; 14/15 separate pseudo-witnesses; 7/8 prior strict obstructions; exact all-moment survivor; 2/3 constructive escapes from isolated ceilings but 0/3 active energy gain"
+}
