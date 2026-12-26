@@ -1,0 +1,32 @@
+[
+  {
+    "particles": 1,
+    "basis": 4,
+    "commutatorEntries": 16,
+    "antiEntries": 16,
+    "fsumEntries": 16,
+    "rotationEntries": 16,
+    "anisotropyNegative": true,
+    "zeroInteractionDensityCommutator": true
+  },
+  {
+    "particles": 2,
+    "basis": 10,
+    "commutatorEntries": 100,
+    "antiEntries": 100,
+    "fsumEntries": 100,
+    "rotationEntries": 100,
+    "anisotropyNegative": true,
+    "zeroInteractionDensityCommutator": true
+  },
+  {
+    "particles": 4,
+    "basis": 35,
+    "commutatorEntries": 1225,
+    "antiEntries": 1225,
+    "fsumEntries": 1225,
+    "rotationEntries": 1225,
+    "anisotropyNegative": true,
+    "zeroInteractionDensityCommutator": true
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "dual": {
+    "exactRationalCases": 12870
+  },
+  "zeroTRejected": true,
+  "wrongSectorRejected": true
+}

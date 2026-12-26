@@ -1,0 +1,1425 @@
+{
+  "checked": 456,
+  "rows": [
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "T": "1/20",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "T": "1/10",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "T": "1/4",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "T": "3/10",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "T": "7/20",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "T": "1/2",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "T": "3/4",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "T": "1/1",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "T": "3/2",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "T": "2/1",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "T": "5/2",
+      "strict": true,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "T": "3/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "T": "7/2",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "T": "4/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "T": "9/2",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "T": "5/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "T": "6/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "T": "8/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "T": "12/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "T": "1/20",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "T": "1/10",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "T": "1/4",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "T": "3/10",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "T": "7/20",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "T": "1/2",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "T": "3/4",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "T": "1/1",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "T": "3/2",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "T": "2/1",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "T": "5/2",
+      "strict": true,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "T": "3/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "T": "7/2",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "T": "4/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "T": "9/2",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "T": "5/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "T": "6/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "T": "8/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "T": "12/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_144_P_b144_U16.8",
+      "T": "1/20",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_144_P_b144_U16.8",
+      "T": "1/10",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_144_P_b144_U16.8",
+      "T": "1/4",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_144_P_b144_U16.8",
+      "T": "3/10",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_144_P_b144_U16.8",
+      "T": "7/20",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_144_P_b144_U16.8",
+      "T": "1/2",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_144_P_b144_U16.8",
+      "T": "3/4",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_144_P_b144_U16.8",
+      "T": "1/1",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_144_P_b144_U16.8",
+      "T": "3/2",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_144_P_b144_U16.8",
+      "T": "2/1",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_144_P_b144_U16.8",
+      "T": "5/2",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_144_P_b144_U16.8",
+      "T": "3/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_144_P_b144_U16.8",
+      "T": "7/2",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_144_P_b144_U16.8",
+      "T": "4/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_144_P_b144_U16.8",
+      "T": "9/2",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_144_P_b144_U16.8",
+      "T": "5/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_144_P_b144_U16.8",
+      "T": "6/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_144_P_b144_U16.8",
+      "T": "8/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_144_P_b144_U16.8",
+      "T": "12/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_256_P_b256_U16.8",
+      "T": "1/20",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_256_P_b256_U16.8",
+      "T": "1/10",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_256_P_b256_U16.8",
+      "T": "1/4",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_256_P_b256_U16.8",
+      "T": "3/10",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_256_P_b256_U16.8",
+      "T": "7/20",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_256_P_b256_U16.8",
+      "T": "1/2",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_256_P_b256_U16.8",
+      "T": "3/4",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_256_P_b256_U16.8",
+      "T": "1/1",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_256_P_b256_U16.8",
+      "T": "3/2",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_256_P_b256_U16.8",
+      "T": "2/1",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_256_P_b256_U16.8",
+      "T": "5/2",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_256_P_b256_U16.8",
+      "T": "3/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_256_P_b256_U16.8",
+      "T": "7/2",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_256_P_b256_U16.8",
+      "T": "4/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_256_P_b256_U16.8",
+      "T": "9/2",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_256_P_b256_U16.8",
+      "T": "5/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_256_P_b256_U16.8",
+      "T": "6/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_256_P_b256_U16.8",
+      "T": "8/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_256_P_b256_U16.8",
+      "T": "12/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_400_P_b400_U16.8",
+      "T": "1/20",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_400_P_b400_U16.8",
+      "T": "1/10",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_400_P_b400_U16.8",
+      "T": "1/4",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_400_P_b400_U16.8",
+      "T": "3/10",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_400_P_b400_U16.8",
+      "T": "7/20",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_400_P_b400_U16.8",
+      "T": "1/2",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_400_P_b400_U16.8",
+      "T": "3/4",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_400_P_b400_U16.8",
+      "T": "1/1",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_400_P_b400_U16.8",
+      "T": "3/2",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_400_P_b400_U16.8",
+      "T": "2/1",
+      "strict": true,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_400_P_b400_U16.8",
+      "T": "5/2",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_400_P_b400_U16.8",
+      "T": "3/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_400_P_b400_U16.8",
+      "T": "7/2",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_400_P_b400_U16.8",
+      "T": "4/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_400_P_b400_U16.8",
+      "T": "9/2",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_400_P_b400_U16.8",
+      "T": "5/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_400_P_b400_U16.8",
+      "T": "6/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_400_P_b400_U16.8",
+      "T": "8/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_400_P_b400_U16.8",
+      "T": "12/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U16.8",
+      "T": "1/20",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U16.8",
+      "T": "1/10",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U16.8",
+      "T": "1/4",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U16.8",
+      "T": "3/10",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U16.8",
+      "T": "7/20",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U16.8",
+      "T": "1/2",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U16.8",
+      "T": "3/4",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U16.8",
+      "T": "1/1",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U16.8",
+      "T": "3/2",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U16.8",
+      "T": "2/1",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U16.8",
+      "T": "5/2",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U16.8",
+      "T": "3/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U16.8",
+      "T": "7/2",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U16.8",
+      "T": "4/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U16.8",
+      "T": "9/2",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U16.8",
+      "T": "5/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U16.8",
+      "T": "6/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U16.8",
+      "T": "8/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U16.8",
+      "T": "12/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U17",
+      "T": "1/20",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U17",
+      "T": "1/10",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U17",
+      "T": "1/4",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U17",
+      "T": "3/10",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U17",
+      "T": "7/20",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U17",
+      "T": "1/2",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U17",
+      "T": "3/4",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U17",
+      "T": "1/1",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U17",
+      "T": "3/2",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U17",
+      "T": "2/1",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U17",
+      "T": "5/2",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U17",
+      "T": "3/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U17",
+      "T": "7/2",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U17",
+      "T": "4/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U17",
+      "T": "9/2",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U17",
+      "T": "5/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U17",
+      "T": "6/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U17",
+      "T": "8/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U17",
+      "T": "12/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U8.5",
+      "T": "1/20",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U8.5",
+      "T": "1/10",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U8.5",
+      "T": "1/4",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U8.5",
+      "T": "3/10",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U8.5",
+      "T": "7/20",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U8.5",
+      "T": "1/2",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U8.5",
+      "T": "3/4",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U8.5",
+      "T": "1/1",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U8.5",
+      "T": "3/2",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U8.5",
+      "T": "2/1",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U8.5",
+      "T": "5/2",
+      "strict": false,
+      "dual": false,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U8.5",
+      "T": "3/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U8.5",
+      "T": "7/2",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U8.5",
+      "T": "4/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U8.5",
+      "T": "9/2",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U8.5",
+      "T": "5/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U8.5",
+      "T": "6/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U8.5",
+      "T": "8/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    },
+    {
+      "id": "BoseHubbard/square_64_P_b64_U8.5",
+      "T": "12/1",
+      "strict": true,
+      "dual": true,
+      "kinetic": false,
+      "merged": true
+    }
+  ],
+  "limits": [
+    {
+      "L": 8,
+      "T": "1/10",
+      "shell": 3,
+      "dyadic": 1,
+      "Hlower": "3/2",
+      "cap": "1/1"
+    },
+    {
+      "L": 8,
+      "T": "1/1",
+      "shell": 3,
+      "dyadic": 1,
+      "Hlower": "3/2",
+      "cap": "1/1"
+    },
+    {
+      "L": 8,
+      "T": "3/1",
+      "shell": 3,
+      "dyadic": 1,
+      "Hlower": "3/2",
+      "cap": "1/1"
+    },
+    {
+      "L": 8,
+      "T": "12/1",
+      "shell": 3,
+      "dyadic": 1,
+      "Hlower": "3/2",
+      "cap": "1/1"
+    },
+    {
+      "L": 20,
+      "T": "1/10",
+      "shell": 9,
+      "dyadic": 3,
+      "Hlower": "5/2",
+      "cap": "1/1"
+    },
+    {
+      "L": 20,
+      "T": "1/1",
+      "shell": 9,
+      "dyadic": 3,
+      "Hlower": "5/2",
+      "cap": "1/1"
+    },
+    {
+      "L": 20,
+      "T": "3/1",
+      "shell": 9,
+      "dyadic": 3,
+      "Hlower": "5/2",
+      "cap": "1/1"
+    },
+    {
+      "L": 20,
+      "T": "12/1",
+      "shell": 9,
+      "dyadic": 3,
+      "Hlower": "5/2",
+      "cap": "408125915081/500000000000"
+    },
+    {
+      "L": 100,
+      "T": "1/10",
+      "shell": 49,
+      "dyadic": 5,
+      "Hlower": "7/2",
+      "cap": "1/1"
+    },
+    {
+      "L": 100,
+      "T": "1/1",
+      "shell": 49,
+      "dyadic": 5,
+      "Hlower": "7/2",
+      "cap": "1/1"
+    },
+    {
+      "L": 100,
+      "T": "3/1",
+      "shell": 49,
+      "dyadic": 5,
+      "Hlower": "7/2",
+      "cap": "1/1"
+    },
+    {
+      "L": 100,
+      "T": "12/1",
+      "shell": 49,
+      "dyadic": 5,
+      "Hlower": "7/2",
+      "cap": "167921686747/250000000000"
+    },
+    {
+      "L": 1000,
+      "T": "1/10",
+      "shell": 499,
+      "dyadic": 8,
+      "Hlower": "5/1",
+      "cap": "1/1"
+    },
+    {
+      "L": 1000,
+      "T": "1/1",
+      "shell": 499,
+      "dyadic": 8,
+      "Hlower": "5/1",
+      "cap": "1/1"
+    },
+    {
+      "L": 1000,
+      "T": "3/1",
+      "shell": 499,
+      "dyadic": 8,
+      "Hlower": "5/1",
+      "cap": "1/1"
+    },
+    {
+      "L": 1000,
+      "T": "12/1",
+      "shell": 499,
+      "dyadic": 8,
+      "Hlower": "5/1",
+      "cap": "265349833413/500000000000"
+    },
+    {
+      "L": 1000000,
+      "T": "1/10",
+      "shell": 499999,
+      "dyadic": 18,
+      "Hlower": "10/1",
+      "cap": "1/1"
+    },
+    {
+      "L": 1000000,
+      "T": "1/1",
+      "shell": 499999,
+      "dyadic": 18,
+      "Hlower": "10/1",
+      "cap": "1/1"
+    },
+    {
+      "L": 1000000,
+      "T": "3/1",
+      "shell": 499999,
+      "dyadic": 18,
+      "Hlower": "10/1",
+      "cap": "25003732829/31250000000"
+    },
+    {
+      "L": 1000000,
+      "T": "12/1",
+      "shell": 499999,
+      "dyadic": 18,
+      "Hlower": "10/1",
+      "cap": "312237468497/1000000000000"
+    },
+    {
+      "L": 1073741824,
+      "T": "1/10",
+      "shell": 536870911,
+      "dyadic": 28,
+      "Hlower": "15/1",
+      "cap": "1/1"
+    },
+    {
+      "L": 1073741824,
+      "T": "1/1",
+      "shell": 536870911,
+      "dyadic": 28,
+      "Hlower": "15/1",
+      "cap": "1/1"
+    },
+    {
+      "L": 1073741824,
+      "T": "3/1",
+      "shell": 536870911,
+      "dyadic": 28,
+      "Hlower": "15/1",
+      "cap": "309487139997/500000000000"
+    },
+    {
+      "L": 1073741824,
+      "T": "12/1",
+      "shell": 536870911,
+      "dyadic": 28,
+      "Hlower": "15/1",
+      "cap": "44237254513/200000000000"
+    }
+  ],
+  "pi": [
+    "31415926535897932384626433832795028841184",
+    "31415926535897932384626433832795028842756"
+  ],
+  "counts": {
+    "strict": 70,
+    "dual": 67,
+    "kinetic": 0,
+    "merged": 152
+  }
+}

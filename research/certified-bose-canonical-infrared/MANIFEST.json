@@ -1,0 +1,30 @@
+{
+  "status": "author exact pending independent peer",
+  "scope": "canonical Bose2D finite occupation fraction caps and standard Hohenberg absence of extensive BEC on compatible positive-T periodic cuts, not BKT/Tc",
+  "files": {
+    "README.md": "95e8bed2fe14391bb22214fc164cf0ae75d39977",
+    "verify.js": "db9e915f7550f23b36505c89bb6d03c21d28bc6e",
+    "inputs.json": "2c7e201bf18355b641bae4a3688acb520150ee5b",
+    "rows.json": "52778bcf55a40d54059ca60a2c57bc371d10a843",
+    "source.json": "f50c07675cfc86f63f1690e0b91888d41cab9c81",
+    "operator-controls.json": "4ceb7a7b8b2fc22b33a109d9dbd5d200aaaffdcf",
+    "negative-controls.json": "495ee16279fc078d02bc73c14181b8aff696e44e",
+    "numeric-screen.json": "00d1c047eaba3b392e637a0999812bad0bbe34c9"
+  },
+  "counts": {
+    "named": 152,
+    "strict": 70,
+    "rescue": 70,
+    "dualStrict": 67,
+    "kineticStrict": 0,
+    "nonwin": 82
+  },
+  "sourceChecks": 16,
+  "originalSource": "bb9c41d596222348466ab11190576661b778d6ac",
+  "priorFull152": "10ef9b33f75386e782cbe2d7e60e5504e1a3e1dd",
+  "priorU20": "d48ac523e1b1101ef5e3fda6cf336a869e60a474",
+  "controls": {
+    "literalEntriesPerIdentity": 1341,
+    "dualCases": 12870
+  }
+}
