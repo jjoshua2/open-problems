@@ -18,3 +18,8 @@ branch: hubbard-x-heisenberg-honeycomb98-vmc-20261225
 **What would count as success, and as failure:** Success is a state more than 3 SE below -214.03695079 on 2 independent seeds, confirmed by short-budget v1.14.3 `op_verify`. A state below -214.01909144 but above -214.03695079 beats the QMBL-listed value but not the merged LatticeViT entry. Failure (`failed`) is a resolved energy above both; `inconclusive` if inside error bars; `unresolved` if no usable number.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** not a retry. Related: V-127 (local-energy factor on pyrochlore) and V-104 (Marshall RBM on 6x6 J1-J2).
+
+**Checkpoint 2026-12-25 22:05 ET:** still open. Work branch `hubbard-x-heisenberg-honeycomb98-vmc-20261225` at `623a4d625`.
+- Local energy of the JAX entry state (det times (-1)^{sum up indices}, the Marshall sign on odd sites = sublattice B) agrees with v1.14.3 connected elements to 2.4e-7 Pauli.
+- Projected Fermi sea: -0.5264 per site. Spin Jastrow on it: -0.5368(7) and -0.5360(7). Switched local-energy factor on the Fermi sea: -0.53677(25).
+- Direct samples of the Jastrow host times the factor at t = 0.34: -0.54091(89) and -0.54152(99) per site, Pauli -212.04(35) and -212.28(39), above both -214.01909144 and the merged LatticeViT -214.03695079. Host-sample dressed energies at larger t were not the dressed-state expectation.
