@@ -1,0 +1,286 @@
+{
+  "read": [
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "sha": "e64367fb5fe95c57108300a50bbe3b4b2d232bad",
+      "raw": "{\n  \"model\": \"BoseHubbard\",\n  \"lattice\": \"square\",\n  \"n_sites\": 100,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"t\": 1,\n    \"U\": 16,\n    \"N_b\": 100\n  },\n  \"instance_id\": \"BoseHubbard/square_100_P_b100_U16\",\n  \"rows\": [\n    {\n      \"energy\": -58.972,\n      \"sigma\": 0.003,\n      \"energy_variance\": null,\n      \"dof\": 100,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"NBFJ\",\n      \"method_detail\": \"ResNet backflow of depth 6\",\n      \"method_as_published\": \"NBFJ, D = 6\",\n      \"family\": \"backflow / Pfaffian\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"Denis & Carleo, Accurate neural quantum states for interacting lattice bosons, Quantum 9, 1772 (2025), doi:10.22331/q-2025-06-17-1772, arXiv:2404.07869\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-11-27\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-27\",\n        \"method\": \"source text of arXiv:2404.07869 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-27)\",\n        \"reported_as\": \"-0.58972(3)\",\n        \"note\": \"Table 1, 10x10, U/J = 16.0, NBFJ (6683 parameters); sources/2404.07869.txt line 360; boundary periodic: stated for 16 x 16 and 20 x 20 (text, Sec. 4.1); for every size implied by the cited code, cqsl/lattice-bosons v1.0.0 vmc.py 'g = nk.graph.Hypercube(N, n_dim=n_dim)' (NetKet default pbc=True; RULES.md 8, 2026-11-26); version read: the version accepted in Quantum (sources/2404.07869.txt, 'Accepted in Quantum 2025-06-04'), which Quantum publishes as Quantum 9, 1772 (2025) | Eq. (1): H = -J sum_<i,j> (a†_i a_j + a†_j a_i) + (U/2) sum_i a†_i a†_i a_i a_i, which is the instance's Hamiltonian with t = J (a†a†aa = n(n-1)); 'L x L two-dimensional square lattices at fixed number of particles N and unit density n = N/L^2 = 1'; tables print E_θ/JL^2, the energy per site in units of J, so no conversion.\",\n        \"secondary_of\": null\n      },\n      \"artifacts\": {\n        \"code\": \"https://doi.org/10.5281/zenodo.15632176\",\n        \"commit\": \"528a17e\",\n        \"script\": \"vmc.py\",\n        \"read_from\": {\n          \"quote\": \"All simulations were carried out with NetKet 3 [99]; the code used for this article can be found at Ref. [106]. ... [106] Zakari Denis. cqsl/lattice-bosons: v1.0.0, June 2025. URL https://doi.org/10.5281/zenodo.15632176.\",\n          \"location\": \"Quantum 9, 1772 (2025), arXiv:2404.07869 (sources/2404.07869.txt lines 504-506 and 847-849), Acknowledgements; reference [106]\",\n          \"checked_on\": \"2026-11-27\",\n          \"pass\": \"passes/code/code-links-2026-11-27.json\"\n        }\n      }\n    }\n  ]\n}\n",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "prior": {
+        "id": "BoseHubbard/square_100_P_b100_U16",
+        "U": 16,
+        "L": 10,
+        "N": 100,
+        "upper": "-169522178201/500000000000",
+        "exact_total": "-161273033821715026601693614268994202904409120/4756694242989091104067242943570493139161357",
+        "internal_bonds": 128,
+        "seam_bonds": 72,
+        "cover": [
+          {
+            "x": 0,
+            "y": 0,
+            "nx": 4,
+            "ny": 2,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 2,
+            "y": 6,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 7,
+            "y": 0,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 4,
+            "y": 3,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 7,
+            "y": 3,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 4,
+            "y": 6,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 6,
+            "y": 6,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 8,
+            "y": 6,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "sha": "3b7597be54b377d2ec98ad54a7c736663f321192",
+      "raw": "{\n  \"model\": \"BoseHubbard\",\n  \"lattice\": \"square\",\n  \"n_sites\": 100,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"t\": 1,\n    \"U\": 20,\n    \"N_b\": 100\n  },\n  \"instance_id\": \"BoseHubbard/square_100_P_b100_U20\",\n  \"rows\": [\n    {\n      \"energy\": -43.329,\n      \"sigma\": 0.003,\n      \"energy_variance\": null,\n      \"dof\": 100,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"NBFJ\",\n      \"method_detail\": \"ResNet backflow of depth 6\",\n      \"method_as_published\": \"NBFJ, D = 6\",\n      \"family\": \"backflow / Pfaffian\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"Denis & Carleo, Accurate neural quantum states for interacting lattice bosons, Quantum 9, 1772 (2025), doi:10.22331/q-2025-06-17-1772, arXiv:2404.07869\",\n      \"peer_reviewed\": true,\n      \"source\": \"sweep-allresults-2026-11-27\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-27\",\n        \"method\": \"source text of arXiv:2404.07869 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-27)\",\n        \"reported_as\": \"-0.43329(3)\",\n        \"note\": \"Table 1, 10x10, U/J = 20.0, NBFJ (6683 parameters); sources/2404.07869.txt line 362; boundary periodic: stated for 16 x 16 and 20 x 20 (text, Sec. 4.1); for every size implied by the cited code, cqsl/lattice-bosons v1.0.0 vmc.py 'g = nk.graph.Hypercube(N, n_dim=n_dim)' (NetKet default pbc=True; RULES.md 8, 2026-11-26); version read: the version accepted in Quantum (sources/2404.07869.txt, 'Accepted in Quantum 2025-06-04'), which Quantum publishes as Quantum 9, 1772 (2025) | Eq. (1): H = -J sum_<i,j> (a†_i a_j + a†_j a_i) + (U/2) sum_i a†_i a†_i a_i a_i, which is the instance's Hamiltonian with t = J (a†a†aa = n(n-1)); 'L x L two-dimensional square lattices at fixed number of particles N and unit density n = N/L^2 = 1'; tables print E_θ/JL^2, the energy per site in units of J, so no conversion.\",\n        \"secondary_of\": null\n      },\n      \"artifacts\": {\n        \"code\": \"https://doi.org/10.5281/zenodo.15632176\",\n        \"commit\": \"528a17e\",\n        \"script\": \"vmc.py\",\n        \"read_from\": {\n          \"quote\": \"All simulations were carried out with NetKet 3 [99]; the code used for this article can be found at Ref. [106]. ... [106] Zakari Denis. cqsl/lattice-bosons: v1.0.0, June 2025. URL https://doi.org/10.5281/zenodo.15632176.\",\n          \"location\": \"Quantum 9, 1772 (2025), arXiv:2404.07869 (sources/2404.07869.txt lines 504-506 and 847-849), Acknowledgements; reference [106]\",\n          \"checked_on\": \"2026-11-27\",\n          \"pass\": \"passes/code/code-links-2026-11-27.json\"\n        }\n      }\n    }\n  ]\n}\n",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "prior": {
+        "id": "BoseHubbard/square_100_P_b100_U20",
+        "U": 20,
+        "L": 10,
+        "N": 100,
+        "upper": "-518936507/1953125000",
+        "exact_total": "-3808571203699353976515809975118535552341772/143343463639159481820346875523945128819685",
+        "internal_bonds": 128,
+        "seam_bonds": 72,
+        "cover": [
+          {
+            "x": 0,
+            "y": 0,
+            "nx": 4,
+            "ny": 2,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 2,
+            "y": 6,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 7,
+            "y": 0,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 4,
+            "y": 3,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 7,
+            "y": 3,
+            "nx": 3,
+            "ny": 3,
+            "tile": [
+              3,
+              3
+            ]
+          },
+          {
+            "x": 4,
+            "y": 6,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 6,
+            "y": 6,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          },
+          {
+            "x": 8,
+            "y": 6,
+            "nx": 2,
+            "ny": 4,
+            "tile": [
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "ledgerSha": "5cbf2e9ca194f7fbedd0ec4f762d4b5d85ef82e0",
+  "ledgerLines": [
+    "| BoseHubbard/square_100_P_b100_U16 | -445388596381/1000000000000 (outward) | -22269429819083/500000000000 total (outward) | Exact global fixed-number projected 2×2 plaquette product with full seam hopping, cap4 trial only; same frozen U16.8 local q without retuning. Improves prior fixed-local-number physical anchor -169522178201/500000000000/site [prior proof](research/certified-bose-full-number-thermal-witnesses/README.md); no restricted minimum. | Nominal VMC -0.58972/site stronger; no record. | [Independent exact proof](research/certified-bose-global-number-plaquettes/independent/INDEPENDENT_AUDIT.md) |"
+  ],
+  "physSha": "95e12c019306d84a17045af8852d6e131cd240b6",
+  "physLines": []
+}

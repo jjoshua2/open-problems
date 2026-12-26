@@ -1,0 +1,8 @@
+function alternate(w,U,b){
+const p=Array.from({length:10},(_,i)=>5**i),f=[1n,1n,2n,6n,24n],s=m=>p.map(v=>Math.floor(m/v)%5),wt=m=>s(m).reduce((a,n)=>a*f[n],1n),P=new Map(); // replace conversion below
+P.clear(); for(let [m,q] of w.q){let k=p.reduce((a,v,i)=>a+v*(Math.floor(m/3**i)%3),0);if(q)P.set(k,BigInt(q));}
+let edges=[];for(let i=0;i<10;i++)for(let j=i+1;j<10;j++)if(Math.abs(Math.floor(i/5)-Math.floor(j/5))+Math.abs(i%5-j%5)===1)edges.push([i,j]);
+let dot=(A,B)=>{let z=0n;for(let[m,a]of A)z+=a*(B.get(m)||0n)*wt(m);return z},form=(A,B)=>{let z=0n;for(let[m,a]of A){let n=s(m),v=BigInt(U*n.reduce((r,k)=>r+k*(k-1)/2,0))*(B.get(m)||0n);for(let [i,j]of edges)for(let [k,l]of [[i,j],[j,i]])if(n[k])v-=BigInt(n[l]+1)*(B.get(m-p[k]+p[l])||0n);z+=a*wt(m)*v;}return z}; // gather source occupation n_l+1, with target n_k>0
+let ch=(i,delta)=>new Map([...P].flatMap(([m,a])=>{let n=s(m)[i];return delta===1?[[m+p[i],a]]:n?[[m-p[i],a*BigInt(n)]]:[]})),G=dot(P,P),E=form(P,P),B=0n,Q=0n,parts=[];
+for(let sign of [-1,1]){let A=Array.from({length:5},(_,i)=>ch(i+5,sign)),C=Array.from({length:5},(_,i)=>ch(i,-sign));let mat=(v,fn)=>v.map(a=>v.map(c=>fn(a,c))),ga=mat(A,dot),gc=mat(C,dot),ha=mat(A,form),hc=mat(C,form);for(let i=0;i<5;i++)for(let j=0;j<5;j++){B+=ga[i][j]*gc[i][j];Q+=ha[i][j]*gc[i][j]+ga[i][j]*hc[i][j]}parts.push({sign,ga,gc,ha,hc})}
+let a=1000000n,N0=G*G,H0=2n*G*E,pair={num:a*a*H0-2n*a*b*B+b*b*Q,den:a*a*N0+b*b*B};let num=4n*pair.num*G+2n*E*pair.den,den=pair.den*G;return{G,E,B,Q,N0,H0,parts,a,b,pair,num,den}}

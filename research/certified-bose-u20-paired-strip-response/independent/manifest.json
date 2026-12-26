@@ -1,0 +1,12 @@
+{
+  "scope": "Independent PASS exact finite U20 upper; two U16 nonwins",
+  "author": "b7c3ef8e12b3093e390f2e281cf3306a1be4d568",
+  "files": {
+    "alternate.js": "af59163935e0c80f0d658738e2881c26f8ff1a69",
+    "alternate-rows.json": "004743b4835d46858918d6e6e640f204de48c9bd",
+    "literal-control.js": "746015c0adf4daadba44e681d7ff9f8701519e8b",
+    "geometry-control.json": "033f7b1d6213aab198843747c8c990dce185a9b1",
+    "source-check.json": "f5a81e6ae6a55d89f2bfdebdfa84c6df6f67f689",
+    "INDEPENDENT_AUDIT.md": "f77bb0ac5aedbd4d86edf548c095038a4e7266ff"
+  }
+}

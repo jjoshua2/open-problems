@@ -1,0 +1,15 @@
+{
+  "scope": "Author exact U20 finite upper and fixed U16 nonwin; independent pending",
+  "files": {
+    "README.md": "574e56209942fbb41e780b18b393750904067cbd",
+    "proposal.js": "b5b64d42297e4b52deeb2cfe8ddc81645f09840f",
+    "exact.js": "b270ab991d9521095ffd28ccd2750d314b4e75c6",
+    "witness.json": "e0a4d2ffd9e952b4beb9d41885ebf4a0d94fca21",
+    "selected.json": "013cd2c6a2f4eec3541414453bd553398e878c99",
+    "heldout.json": "cf4d575191aac8b9fbbbd612282f80c372de464c",
+    "heldout-retune-nonwin.json": "f0b714011d13a52c3f325529e939a6194f6d8971",
+    "control.js": "12f5660493063c8e158b8cb77be5755d38c8b337",
+    "control-results.json": "ec7604839604189279d832a1fdf985669d265ed8",
+    "source.json": "83fd54cbab97aeed3331a3d7faec45fa9988c7d5"
+  }
+}

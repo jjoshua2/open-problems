@@ -1,0 +1,34 @@
+{
+  "fresh": [
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "e64367fb5fe95c57108300a50bbe3b4b2d232bad",
+      "match": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U16",
+      "ref": null,
+      "sha": "e64367fb5fe95c57108300a50bbe3b4b2d232bad",
+      "match": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "3b7597be54b377d2ec98ad54a7c736663f321192",
+      "match": true
+    },
+    {
+      "id": "BoseHubbard/square_100_P_b100_U20",
+      "ref": null,
+      "sha": "3b7597be54b377d2ec98ad54a7c736663f321192",
+      "match": true
+    }
+  ],
+  "ledger": {
+    "ledger": "5cbf2e9ca194f7fbedd0ec4f762d4b5d85ef82e0",
+    "lines": [
+      "| BoseHubbard/square_100_P_b100_U16 | -445388596381/1000000000000 (outward) | -22269429819083/500000000000 total (outward) | Exact global fixed-number projected 2×2 plaquette product with full seam hopping, cap4 trial only; same frozen U16.8 local q without retuning. Improves prior fixed-local-number physical anchor -169522178201/500000000000/site [prior proof](research/certified-bose-full-number-thermal-witnesses/README.md); no restricted minimum. | Nominal VMC -0.58972/site stronger; no record. | [Independent exact proof](research/certified-bose-global-number-plaquettes/independent/INDEPENDENT_AUDIT.md) |"
+    ]
+  }
+}
