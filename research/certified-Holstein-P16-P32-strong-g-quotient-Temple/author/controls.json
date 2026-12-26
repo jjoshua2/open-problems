@@ -1,0 +1,25 @@
+{
+  "priorBrightNonwin": "4ab7091867a84788d493690c5cb3460a6c8b0841",
+  "target": "both actual full interval width and reference proximity1µ, matched gen14; only gen15 if needed",
+  "initial": {
+    "N": 4,
+    "M": 18,
+    "L": -2.9,
+    "tau": 4.6,
+    "iterations": 1500,
+    "min": 0.3469865626986697,
+    "bad": 0
+  },
+  "refine": {
+    "L": -2.6,
+    "iterations": 500,
+    "min": 0.11935083216060205,
+    "bad": 0
+  },
+  "negHigher": -2.3,
+  "negRows": 213,
+  "trial": {
+    "iterations": 800,
+    "seed": "same size weak q times g^n, matched gen14, scale1e18"
+  }
+}

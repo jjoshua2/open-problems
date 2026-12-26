@@ -1,0 +1,19 @@
+{
+  "status": "independent PASS actual finite strong g full-oscillator",
+  "author": "b8018a42d10302f632161662ea65678c08bf61b2",
+  "audit": "3f7ee16ba0c6aeeb9987b7049daa3e348e59b800",
+  "checker": "d4d89bd0f5bae4d635b3390dde253800a7949ef4",
+  "rows": "accdf38db43245ca2dca22785804d8efd29b8924",
+  "source": "73f3c2c6b5f5616e673e1ac7add75e6397a3f8b2",
+  "controls": "80212360c17a23ebd3640101c8ce897b26a66512",
+  "intervals": [
+    [
+      "-2.998828236439",
+      "-2.998828204921"
+    ],
+    [
+      "-2.998828217391",
+      "-2.998828185913"
+    ]
+  ]
+}

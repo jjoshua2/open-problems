@@ -1,0 +1,22 @@
+{
+  "5": {
+    "count": 21,
+    "bad": 6,
+    "createBad": 0
+  },
+  "8": {
+    "count": 45,
+    "bad": 0,
+    "createBad": 0
+  },
+  "16": {
+    "count": 153,
+    "bad": 0,
+    "createBad": 0
+  },
+  "32": {
+    "count": 561,
+    "bad": 0,
+    "createBad": 0
+  }
+}

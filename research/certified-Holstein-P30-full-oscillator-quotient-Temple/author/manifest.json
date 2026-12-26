@@ -1,0 +1,18 @@
+{
+  "title": "Actual P30 exact full oscillator quotient spectral-pole and Temple",
+  "author": "united_atom_audit",
+  "scope": "Author proof exact; peer pending",
+  "refs": {
+    "README": "63032ba7287714eb2ebf1736b87903dc1c8901ad",
+    "fold_checker": "710994c50e3e9875f4ab2b39e1cc9fe1bb9943c4",
+    "fold_rows": "468593bb8a54286179b50746d671def8594b065e",
+    "temple_checker": "9bea42c114e4557df4e29d2bb173e45d46b33f4e",
+    "temple_rows": "5bbe412004c900445d41281fdfc7cbae98154b33",
+    "index": "da593d78189dfa2a4aebfb725056cb2b158d4221",
+    "source": "ad86f5ee940c6743d5d61bd809ebd835473e3114",
+    "controls": "a154e6863269c1446a0c475ca5aaf27a9adace19"
+  },
+  "newChunks": 75,
+  "newIntegers": 442368,
+  "priorGen15Index": "59dbeb85f94a90434517ac3fcc4ea0e4e2ce3f46"
+}

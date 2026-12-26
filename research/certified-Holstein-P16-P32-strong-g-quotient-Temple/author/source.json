@@ -1,0 +1,72 @@
+{
+  "src": [
+    {
+      "path": "data/Holstein/chain_16_P_f1_w1_g1.41421.json",
+      "pin": "ba61f7c81b89a5332b0a6ad41ded476cc966e032",
+      "live": "ba61f7c81b89a5332b0a6ad41ded476cc966e032",
+      "same": true,
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1.41421356237,
+        "spinless": true,
+        "N": 1
+      },
+      "rows": [
+        {
+          "E": -2.99882816,
+          "method": "ED",
+          "note": "Table I, λ/ω = √2, column ED N=16 (H. Fehske, private communication, Ref. [26]) (line 1147); version read: arXiv text (sources/cond-mat-9812252.txt); the journal version was not reached from this session, to be read on the verification pass (RULES.md 8) | Eq. (1), line 154: H = -t sum (c+_j c_j+1 + H.c.) - λ sum c+_j c_j (a_j + a+_j) + ω sum a+a, one electron; λ has units of energy (lines 157-163), so the instance's g is λ; t = 1 (lines 1050-1051); Table I at λ = ω = 1 and λ = √2, ω = 1. The ED column is H. Fehske's 16-site chain (Ref. [26], lines 1261-1264) with periodic boundaries (line 283: finite chains of N sites with periodic boundary conditions)."
+        },
+        {
+          "E": -2.9988282058713973,
+          "method": "ED",
+          "reeval": -2.9988282058714013,
+          "note": "Total energy, t = 1, one electron on the periodic 16-site chain, H = -t sum (c+c + h.c.) + w sum b+b + g sum n (b+ + b), w = 1, g = 1.41421356237. Basis: 1,375,174 states: one electron at k = 0 with the phonon configurations (relative to the electron) reached from the phonon vacuum by 19 applications of the off-diagonal part of H. The energy dropped by 1.3e-13 in the last enlargement of the basis (issue #19). The ground state is at k = 0: for one electron H is stoquastic after b -> -b and connected (Perron-Frobenius)."
+        }
+      ]
+    },
+    {
+      "path": "data/Holstein/chain_32_P_f1_w1_g1.41421.json",
+      "pin": "8bbdf9fedc1efae9c53a6d88d768ab4a0f677a2f",
+      "live": "8bbdf9fedc1efae9c53a6d88d768ab4a0f677a2f",
+      "same": true,
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1.41421356237,
+        "spinless": true,
+        "N": 1
+      },
+      "rows": [
+        {
+          "E": -2.99802,
+          "method": "Global-Local variation",
+          "note": "Table 2, row Global-Local variation (this paper), (J/ħω, g) = (1, √2) (line 290); version read: arXiv text (sources/cond-mat-9710321.txt); the journal version was not reached from this session, to be read on the verification pass (RULES.md 8) | Eqs. (1)-(4), lines 88-94: H = -J sum a+_n (a_n+1 + a_n-1) + ħω sum b+b - għω sum a+_n a_n (b+_n + b_n), one electron, periodic boundaries on N sites (lines 96-97); energies in units of ħω (Table 1, line 234) at J/ħω = 1, so t = ω = 1 and the instance's g is the printed g (1 and √2). Global-Local energies computed on 32-site lattices (line 148)."
+        },
+        {
+          "E": -2.99833,
+          "method": "variational state",
+          "note": "Table 1, row 'This paper (N = 32), column g = sqrt(2)' (arXiv line 637, journal Table I); version read: arXiv text (sources/cond-mat-0011180.txt) and the journal PDF text layer (PRB 62, 1496, qmbl-runs/qmbl-worklist/2026-11-24-holstein/txt/0011180-prb.txt), Table I agrees digit for digit | Eq. (1) (arXiv lines 155-158): H = -t sum_<i,j> c+_i c_j + w0 sum_q a+_q a_q + (w0 g/sqrt(N)) sum_{i,q} c+_i c_i [e^{iqR_i} a_q + h.c.], one electron, no zero-point term; in real space the coupling is w0 g n_i (b+_i + b_i), so the instance's g is w0 g = g at w0 = 1. Table 1 caption (arXiv lines 449-453): w0/t = 1, 'energies ... are given in units of w0', so t = w0 = 1 and the energy is a total in units of t. g = 1 and g = sqrt(2) are the two column headings. N is the number of lattice sites (Eq. (1) carries 1/sqrt(N); the paper counts parameters 'depends on the number of lattice sites'). Implied, not stated (RULES.md 8): periodic boundaries. Evidence: (1) the trial state is a translationally invariant Bloch state |psi_k> = N^(-1/2) sum_n e^{ikR_n}|psi_k(R_n)> (Eq. (2), lines 161-168) with phonon wave vectors q of the N-site lattice (Eq. (1)), and the table energy is the k = 0 ground state (line 'we will limit our attention to the one-dimensional ground state (k = 0)'); translation by one site is a symmetry of a finite chain only with periodic closure, so open ends exclude this ansatz; (2) the same Table 1 lists N = 32 and N = 6 rows of other methods (GLVM of Romero et al., DMRG, EDSC) at the same g, so the N of this paper's rows is the site count of the lattice those methods are quoted for. Only the periodic reading fits a k-resolved energy of a finite chain. Bound type: the energy is the minimum of <psi|H|psi>/<psi|psi> over the variational parameters (line 'The minimization of the quantity <psi_k|H|psi_k>/<psi_k|psi_k>'), and the text states it lies 'slightly upper than the DMRG energies', so variational. No phonon truncation (the Bloch-state ansatz uses coherent-state phonon functions). The minus sign is a leading '2' in the OCR text layer of the journal PDF (txt/0011180-prb.txt, line 160-166); the digits agree with the arXiv text."
+        },
+        {
+          "E": -2.9988281868615685,
+          "method": "ED",
+          "reeval": -2.9988281868615694,
+          "note": "Total energy, t = 1, one electron on the periodic 32-site chain, H = -t sum (c+c + h.c.) + w sum b+b + g sum n (b+ + b), w = 1, g = 1.41421356237. Basis: 1,475,616 states: one electron at k = 0 with the phonon configurations (relative to the electron) reached from the phonon vacuum by 19 applications of the off-diagonal part of H. The energy dropped by 1.3e-13 in the last enlargement of the basis (issue #19). The ground state is at k = 0: for one electron H is stoquastic after b -> -b and connected (Perron-Frobenius)."
+        }
+      ]
+    }
+  ],
+  "lower": {
+    "sha": "a8956d6b0d8e7ac5279e492b6fedade94a021325",
+    "rows": [
+      "Holstein/chain_16_P_f1_w1_g1.41421,-234283497/78125000,-234283497/78125000,-2.9988287616,-2.9988287616,1,HOL,\"ready, double precision with allowance\",\"Bounds from `research/proved-bounds` (added 2026-12-24 by Claude, thread \"\"Prove lower bounds for our records\"\")\",192,1,041b57f232cca072396a0ea9f6b75bd2faa1217f,https://github.com/jjoshua2/open-problems/blob/3f2fcc3fd9339feabd1cda88eb200523af61e943/CERTIFIED_LOWER_BOUNDS.md#L192",
+      "Holstein/chain_32_P_f1_w1_g1.41421,-29988321803/10000000000,-29988321803/10000000000,-2.9988321803,-2.9988321803,1,HOL,\"ready, double precision with allowance\",\"Bounds from `research/proved-bounds` (added 2026-12-24 by Claude, thread \"\"Prove lower bounds for our records\"\")\",193,1,041b57f232cca072396a0ea9f6b75bd2faa1217f,https://github.com/jjoshua2/open-problems/blob/3f2fcc3fd9339feabd1cda88eb200523af61e943/CERTIFIED_LOWER_BOUNDS.md#L193"
+    ]
+  },
+  "upper": {
+    "sha": "59fa81e32e78bff754ebf585fcd1b05e81ad8e61",
+    "rows": []
+  }
+}

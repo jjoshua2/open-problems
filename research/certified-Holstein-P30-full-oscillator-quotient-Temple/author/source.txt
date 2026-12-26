@@ -1,0 +1,50 @@
+{
+  "official": {
+    "path": "data/Holstein/chain_30_P_f1_w0.5_g0.994987.json",
+    "pin": "721e7e12b5b3b8f672b50be1acd572a0edd172cf",
+    "live": "721e7e12b5b3b8f672b50be1acd572a0edd172cf",
+    "same": true,
+    "params": {
+      "t": 1,
+      "w": 0.5,
+      "g": 0.994987437107,
+      "spinless": true,
+      "N": 1
+    },
+    "rows": [
+      {
+        "E": -2.76116298,
+        "method": "VMC"
+      },
+      {
+        "E": -2.76855402241,
+        "method": "VMC"
+      },
+      {
+        "E": -2.77622714,
+        "method": "VMC"
+      },
+      {
+        "E": -2.77663454,
+        "method": "VMC"
+      },
+      {
+        "E": -2.7772702630840174,
+        "method": "ED",
+        "reeval": -2.777270263084018
+      }
+    ]
+  },
+  "lower": {
+    "sha": "a8956d6b0d8e7ac5279e492b6fedade94a021325",
+    "rows": [
+      "Holstein/chain_30_P_f1_w0.5_g0.994987,-867898329/312500000,-867898329/312500000,-2.7772746528,-2.7772746528,1,HOL-C,\"ready, double precision with allowance\",\"Tighter floors for 13 chain instances (2026-12-24, later the same day)\",348,2,041b57f232cca072396a0ea9f6b75bd2faa1217f,https://github.com/jjoshua2/open-problems/blob/3f2fcc3fd9339feabd1cda88eb200523af61e943/CERTIFIED_LOWER_BOUNDS.md#L348"
+    ]
+  },
+  "upper": {
+    "sha": "59fa81e32e78bff754ebf585fcd1b05e81ad8e61",
+    "rows": [
+      "| Holstein/chain_30_P_f1_w0.5_g0.994987 | −555454020607/200000000000 t total/electron (dof1) | −555454020607/200000000000 = −2.777270103035 total | Exact explicit 88052-state positive factorial-weighted Gen15 Rayleigh; restricted compressed interval [−2.777270103036,−2.777270103035] only, no full-space lower. Directed integer full H row checks, 15 q chunks; first dedicated exact U. | Own Grok/QMBL issue19 Gen20 2,974,902-state reevaluated numerical −2.777270263084018 (~0.160049µ lower), stronger and no quoted sigma; printed MLP−2.77663454 weaker, no new numerical record. Existing HOL-C lower double precision w/allowance unmodified, not rigorous full interval. | [Author and independent audited proof](research/certified-Holstein-P30-Gen15-accuracy-first-Rayleigh/INDEPENDENT_AUDIT.md) |"
+    ]
+  }
+}
