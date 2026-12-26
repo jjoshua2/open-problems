@@ -1,0 +1,31 @@
+{
+  "status": "author exact pending independent audit",
+  "scope": "four finite aligned commensurate BCC event rows, no orientation union or phase",
+  "counts": {
+    "actual": 4,
+    "officialReads": 8,
+    "events": 60,
+    "harmonicRows": 240,
+    "strict": 40,
+    "nonwins": 20,
+    "firstConditionalGain": 40,
+    "harmonicGain": 24,
+    "jointGain": 40,
+    "higherHarmonicRescue": 0
+  },
+  "files": {
+    "selection.json": "73324f591cf06fad9ee8f2a1c6b50de6173a6229",
+    "README.md": "803f2274932949637d5e885f7d9e6b2f25e3cd1f",
+    "arithmetic.js": "40d070a76563c54f0b1d661808bd772f31aefed8",
+    "spline.js": "c5937b189658c96a66396194f73efd81c29bac4f",
+    "shape-build.js": "192ad9f08882b6cf20b825a42ec940acebd22ff8",
+    "shape.json": "f6790ad168c5b0873a5b99eba9b9ac3bf9e235a5",
+    "weights.js": "4b2170a437f96ada69b23240dd02e539fb583a12",
+    "verify.js": "26f4455da4d2f628af4b220b22ef66b0a19ae719",
+    "geometry.js": "1525d76b7467201d3d7be9f86f45353ea4d8a439",
+    "geometry.json": "777ea01ac24386754b4a6cdecfc485e703a4610b",
+    "weight-rows.json": "20680f9a2a8e295db856bebfbdd0d1601c38d4b6",
+    "rows.json": "e1b5248374c40f74a7b020676e46e1f92ba867f6",
+    "sources.json": "1cdcfac423ff8673ff0a8823d2f1b2a67ba86d90"
+  }
+}

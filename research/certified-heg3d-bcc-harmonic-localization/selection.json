@@ -1,0 +1,79 @@
+{
+  "scope": "Four actual finite 3D SC/BCC cells, fixed aligned equal-density BCC orientation, no TDL or arbitrary orientation",
+  "anchors": [
+    {
+      "id": "HEG3D/sc_54_P_27_27_20",
+      "rs": "20/1",
+      "U": "-237536238921/500000000000",
+      "K": "9869604401089357120529513782849/9281003178841761635436100000000",
+      "source": "2e9c903caa665f7f4bb619f631d2c4269fb56cb4",
+      "shape": "sc"
+    },
+    {
+      "id": "HEG3D/sc_54_P_27_27_100",
+      "rs": "100/1",
+      "U": "-29868784481/40000000000",
+      "K": "9869604401089357120529513782849/9281003178841761635436100000000",
+      "source": "bfcd4dd28e72a2fe29e33f0c2c7dd3d43d309464",
+      "shape": "sc"
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_30",
+      "rs": "30/1",
+      "U": "-146526453479/250000000000",
+      "K": "9869604401089357120529513782849/5220564288098490919932806250000",
+      "source": "8d0cbb0b11f7832e570f19aece0c70298dc364a6",
+      "shape": "bcc"
+    },
+    {
+      "id": "HEG3D/bcc_27_P_27_0_90",
+      "rs": "90/1",
+      "U": "-369975883923/500000000000",
+      "K": "9869604401089357120529513782849/5220564288098490919932806250000",
+      "source": "b9d6ee0953a61081a295520c81f186fbb6351c40",
+      "shape": "bcc"
+    }
+  ],
+  "radii": [
+    ".05",
+    ".1",
+    ".15",
+    ".2",
+    ".3"
+  ],
+  "missingFractions": [
+    "0",
+    ".05",
+    ".1"
+  ],
+  "harmonics": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "C": "898334428208/1000000000000",
+  "shape": {
+    "params": [
+      "-.989611",
+      "-.901544",
+      "-.749742",
+      "-.6",
+      "-.209",
+      ".083141",
+      ".615353",
+      "1.128063",
+      "1.848246",
+      "2.216781"
+    ],
+    "rho": "40796703/25000000",
+    "splineH": "1/8"
+  },
+  "comparators": [
+    "trivial1",
+    "single harmonic1 Jensen mean Markov and conditional",
+    "all separate harmonic kinetic-only and with same reciprocal budget",
+    "joint simultaneous distinct harmonic reciprocal charge plus max kinetic",
+    "global convex cos sqrt lower clipped −1 beyond π², preserve broad nonwins"
+  ]
+}
