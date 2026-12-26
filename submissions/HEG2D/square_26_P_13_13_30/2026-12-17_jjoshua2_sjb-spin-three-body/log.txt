@@ -36,3 +36,11 @@ max split R-hat 1.0395 (log|psi|; e_loc 1.0093); ESS bulk 9455, tail 16750, IAT 
 [  371.6s] E_loc/e spread [-0.03195, -0.03183, -0.03186, -0.03213, -0.03194, -0.03201, -0.032, -0.03199] mean -0.031964
 [  371.6s] E_loc/e compressed-start [-0.032, -0.0205, -0.0319, -0.0318, -0.0314, -0.0318, -0.0319, -0.032]
 [  371.6s] note: 1/8 compressed-start chains trapped
+
+== verifier-energy update 2026-12-26 (Muse)
+Q-04 two full official verifier v1.14.3 runs, 65536 samples each:
+seed 3619237592: -31961.27 +- 1.09 uHa/e, warn, qualified True, max R-hat 1.0199, tails warn (Hill 2.65), modes pass
+seed 2191765707: -31962.91 +- 0.99 uHa/e, warn, qualified True, max R-hat 1.0172, tails warn (Hill 2.51), modes pass
+combined: -31962.16 +- 0.73 uHa/e (-0.03196216484510905 +- 7.335945382716559e-07 Ha/e), 131072 samples, seeds differ 1.1 sigma, crowded starts clear, claim_ready true
+112.3 uHa/e below listed patunz -31849.88 uHa/e. Second sampler not run (disclosed). State/checkpoint unchanged, sha256 29726527a04e8f07b456d1e8dfb1a204cb14ee38234bca0bc97453549afb5a08 verified.
+Earlier 32768-sample v1.11 estimate -31962.07 +- 1.39 superseded as entry energy.
