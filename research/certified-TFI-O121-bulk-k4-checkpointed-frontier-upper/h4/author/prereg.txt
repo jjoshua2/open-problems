@@ -1,0 +1,6 @@
+{
+  "title": "O121 h4 sparse profile graph selection",
+  "prior": "811cf49ae2cd8480ae76969a191d76adb1586a92",
+  "source": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+  "plan": "Enumerate all 25 reflective 3/4/5-column sets and 625 alternating profile A/B pairs (row pair start parity, vertical reflection L11 maps r→8−r same parity). Keep peak≤18 and assignment sum≤16,544,510. Score added vertical-span2 motifs sum p_k^2 using frozen h4 calibrated ratios (proposal heuristic not rigorous energy predictor); choose best, compare existing k2 and cost-matched alternatives. Actual h4 primary using same frozen rational ratios first; no per-target coefficient tuning. If meaningful gain, test boundary-adaptive profile or h3.5 fixed holdout only if resource supports. Independent audit of new proof. Prefix/suffix method pending external checker; if expensive freeze numerical/CPU handoff. No VM."
+}

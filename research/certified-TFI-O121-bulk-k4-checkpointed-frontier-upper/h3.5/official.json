@@ -1,0 +1,204 @@
+{
+  "model": "TFIsing",
+  "lattice": "square",
+  "n_sites": 121,
+  "boundary": "O",
+  "params": {
+    "h": 3.5
+  },
+  "cluster": "11 x 11 square lattice, open boundaries in both directions (arXiv:1405.3259: 'the two-dimensional square lattice geometry with open boundary conditions and size N = L × L considered throughout this work', Ising runs 'only for the two system sizes 11 × 11 and 21 × 21')",
+  "instance_id": "TFIsing/square_121_O_3.5",
+  "rows": [
+    {
+      "energy": -440.55737,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 121,
+      "einf": 0,
+      "v_score": null,
+      "method": "full update",
+      "ansatz": "PEPS",
+      "method_detail": "finite PEPS",
+      "method_as_published": "finite PEPS, full update, D = 2",
+      "family": "tensor network",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Lubasch, Cirac & Bañuls, Algorithms for finite projected entangled pair states, Phys. Rev. B 90, 064425 (2014), doi:10.1103/PhysRevB.90.064425, arXiv:1405.3259",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-11-12",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-12",
+        "method": "source text of arXiv:1405.3259 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-12)",
+        "reported_as": "-3.64097(3)",
+        "note": "Appendix C, Table VI (11 × 11, full update), row D = 2, column B = 3.5; sources/1405.3259.txt line 924; the bracket after each energy is the paper's imaginary-time convergence estimate, the difference to the energy of the converged PEPS at the previous time step (Sec. IV A); a deterministic contraction at D' = 100, checked against D' = 200, so it is not a sigma (RULES.md 6; correction of 2026-11-16); version read: arXiv text (sources/1405.3259.txt, pypdf layout mode); journal version not read in this reading (it was read in the second reading of 2026-11-16) | Sec. IV C: H = − sum_<l,m> σZ_l σZ_m − B sum_l σX_l (Pauli matrices), the instance's Hamiltonian with h = B; Tables VI-VIII print the energy per site, the stored per-site convention (E/N, Pauli; RULES.md 5). Plausibility: at fixed B the 21 x 21 energies lie below the 11 x 11 ones, as the smaller boundary fraction requires.",
+        "secondary_of": null
+      },
+      "corrections": [
+        {
+          "field": "sigma",
+          "to": null,
+          "reported_as": "−3.64097(3) (energy per site, Pauli, H = −Σ σZσZ − B Σ σX)",
+          "location": "Appendix C, Table VI (11 × 11, FU), row D = 2, column B = 3.5; journal text line 931, arXiv v2 line 924",
+          "version_read": "Phys. Rev. B 90, 064425 (2014), APS publisher PDF fetched 2026-11-16 (sources/PRB.90.064425.pdf), pypdf layout mode; cross-checked against arXiv:1405.3259v2 PDF (sources/1405.3259v2.txt, identical to the project's sources/1405.3259.txt) and v1 (sources/1405.3259v1.txt)",
+          "conversion": "energy -3.64097 × 121 = -440.55737 = stored -440.55737 (agrees); bracket (3) = 3e-5 per site × 121 = 0.00363 = stored sigma; proposed null",
+          "checked_on": "2026-11-16",
+          "reason": "The bracket is not a statistical error bar: the energy is a deterministic boundary-MPO contraction of a stated PEPS (no sampling), and the bracket is the imaginary-time convergence estimate, |E(τ = 1e-4) − E(previous time step)|. Sec. IV A (journal p. 064425-8; arXiv v2 and v1 same wording): 'Energies and correlators reported here for a certain value of D correspond to the final PEPS for the smallest time step. The error in the corresponding observable was estimated via the difference to the expectation value calculated with the converged PEPS for the previous time step. All contractions were performed with boundary bond dimension D′ = 100, big enough to neglect contraction errors, as we explicitly checked by comparison to results from D′ = 200.' Sec. IV C: 'For each value of B, we converge the imaginary time evolution independently, using time steps τ = 10−2, 10−3, and 10−4.' RULES.md 6: 'A deterministic energy has no sigma. ... tensor-network contractions carry no statistical error.' Keep the bracket in the verification note as the time-step convergence estimate. Energy, lattice (11 × 11 square, open on all four sides: 'the two-dimensional square lattice geometry with open boundary conditions and size N = L×L considered throughout this work', Sec. II), h = B = 3.5, per-site Pauli convention (Sec. IV C: 'H = −Σ⟨l,m⟩ σZl σZm − B Σl σXl', the QMBL TFIsing form with h = B, no constant), own computation (Appendix C: 'precise energy values obtained with the PEPS ground state approximations considered in this paper'), peer_reviewed and reference all agree. bound_type variational stands (RULES.md 4 and the converged-contraction rule): the printed energy is the expectation value of the final PEPS, contracted at D′ = 100 and checked against D′ = 200; it is a strict bound only up to that contraction error, which the paper states is negligible but does not print. Footnote 16 (journal; arXiv v2 note 65): 'on the 11×11 lattice, we ran the FU with D′ = 8 for D = 2, D′ = 54 for D = 3, and D′ = 128 for D = 4, while on the 21×21 lattice, we ran the FU with D′ = 8 for D = 2, D′ = 36 for D = 3, and D′ = 128 for D = 4'; Sec. IV C: 'here, we have not performed such an extensive convergence analysis with D′ as we have done before for the Heisenberg Hamiltonian' (this refers to the update environment D′; the evaluation contraction is the D′ = 100 of Sec. IV A).. Effect on ranks: ties now go by energy alone.",
+          "source_entry": "RP1-arxiv-1405-3259#18 (qmbl-verify 2026-11-16)",
+          "from": 0.00363
+        }
+      ],
+      "compute": {
+        "parameters": null,
+        "gpu_hours": null,
+        "device": null,
+        "n_devices": null,
+        "samples": null,
+        "wall_clock": null,
+        "cpu_core_hours": null,
+        "bond_dimension": 2,
+        "iterations": null,
+        "reported_as": "method string: \"finite PEPS, full update, D = 2\"",
+        "source": "the row's published method string (scripts/method_names.mjs, 2026-09-17)",
+        "scope": "row",
+        "confidence": "high",
+        "note": "Only the numbers the method string states; nothing else about this run's cost is recorded."
+      }
+    },
+    {
+      "energy": -440.58036,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 121,
+      "einf": 0,
+      "v_score": null,
+      "method": "full update",
+      "ansatz": "PEPS",
+      "method_detail": "finite PEPS",
+      "method_as_published": "finite PEPS, full update, D = 3",
+      "family": "tensor network",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Lubasch, Cirac & Bañuls, Algorithms for finite projected entangled pair states, Phys. Rev. B 90, 064425 (2014), doi:10.1103/PhysRevB.90.064425, arXiv:1405.3259",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-11-12",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-12",
+        "method": "source text of arXiv:1405.3259 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-12)",
+        "reported_as": "-3.64116(1)",
+        "note": "Appendix C, Table VI (11 × 11, full update), row D = 3, column B = 3.5; sources/1405.3259.txt line 925; the bracket after each energy is the paper's imaginary-time convergence estimate, the difference to the energy of the converged PEPS at the previous time step (Sec. IV A); a deterministic contraction at D' = 100, checked against D' = 200, so it is not a sigma (RULES.md 6; correction of 2026-11-16); version read: arXiv text (sources/1405.3259.txt, pypdf layout mode); journal version not read in this reading (it was read in the second reading of 2026-11-16) | Sec. IV C: H = − sum_<l,m> σZ_l σZ_m − B sum_l σX_l (Pauli matrices), the instance's Hamiltonian with h = B; Tables VI-VIII print the energy per site, the stored per-site convention (E/N, Pauli; RULES.md 5). Plausibility: at fixed B the 21 x 21 energies lie below the 11 x 11 ones, as the smaller boundary fraction requires.",
+        "secondary_of": null
+      },
+      "corrections": [
+        {
+          "field": "sigma",
+          "to": null,
+          "reported_as": "−3.64116(1) (energy per site, Pauli, H = −Σ σZσZ − B Σ σX)",
+          "location": "Appendix C, Table VI (11 × 11, FU), row D = 3, column B = 3.5; journal text line 932, arXiv v2 line 925",
+          "version_read": "Phys. Rev. B 90, 064425 (2014), APS publisher PDF fetched 2026-11-16 (sources/PRB.90.064425.pdf), pypdf layout mode; cross-checked against arXiv:1405.3259v2 PDF (sources/1405.3259v2.txt, identical to the project's sources/1405.3259.txt) and v1 (sources/1405.3259v1.txt)",
+          "conversion": "energy -3.64116 × 121 = -440.58036 = stored -440.58036 (agrees); bracket (1) = 1e-5 per site × 121 = 0.00121 = stored sigma; proposed null",
+          "checked_on": "2026-11-16",
+          "reason": "The bracket is not a statistical error bar: the energy is a deterministic boundary-MPO contraction of a stated PEPS (no sampling), and the bracket is the imaginary-time convergence estimate, |E(τ = 1e-4) − E(previous time step)|. Sec. IV A (journal p. 064425-8; arXiv v2 and v1 same wording): 'Energies and correlators reported here for a certain value of D correspond to the final PEPS for the smallest time step. The error in the corresponding observable was estimated via the difference to the expectation value calculated with the converged PEPS for the previous time step. All contractions were performed with boundary bond dimension D′ = 100, big enough to neglect contraction errors, as we explicitly checked by comparison to results from D′ = 200.' Sec. IV C: 'For each value of B, we converge the imaginary time evolution independently, using time steps τ = 10−2, 10−3, and 10−4.' RULES.md 6: 'A deterministic energy has no sigma. ... tensor-network contractions carry no statistical error.' Keep the bracket in the verification note as the time-step convergence estimate. Energy, lattice (11 × 11 square, open on all four sides: 'the two-dimensional square lattice geometry with open boundary conditions and size N = L×L considered throughout this work', Sec. II), h = B = 3.5, per-site Pauli convention (Sec. IV C: 'H = −Σ⟨l,m⟩ σZl σZm − B Σl σXl', the QMBL TFIsing form with h = B, no constant), own computation (Appendix C: 'precise energy values obtained with the PEPS ground state approximations considered in this paper'), peer_reviewed and reference all agree. bound_type variational stands (RULES.md 4 and the converged-contraction rule): the printed energy is the expectation value of the final PEPS, contracted at D′ = 100 and checked against D′ = 200; it is a strict bound only up to that contraction error, which the paper states is negligible but does not print. Footnote 16 (journal; arXiv v2 note 65): 'on the 11×11 lattice, we ran the FU with D′ = 8 for D = 2, D′ = 54 for D = 3, and D′ = 128 for D = 4, while on the 21×21 lattice, we ran the FU with D′ = 8 for D = 2, D′ = 36 for D = 3, and D′ = 128 for D = 4'; Sec. IV C: 'here, we have not performed such an extensive convergence analysis with D′ as we have done before for the Heisenberg Hamiltonian' (this refers to the update environment D′; the evaluation contraction is the D′ = 100 of Sec. IV A).. Effect on ranks: ties now go by energy alone.",
+          "source_entry": "RP1-arxiv-1405-3259#19 (qmbl-verify 2026-11-16)",
+          "from": 0.00121
+        }
+      ],
+      "compute": {
+        "parameters": null,
+        "gpu_hours": null,
+        "device": null,
+        "n_devices": null,
+        "samples": null,
+        "wall_clock": null,
+        "cpu_core_hours": null,
+        "bond_dimension": 3,
+        "iterations": null,
+        "reported_as": "method string: \"finite PEPS, full update, D = 3\"",
+        "source": "the row's published method string (scripts/method_names.mjs, 2026-09-17)",
+        "scope": "row",
+        "confidence": "high",
+        "note": "Only the numbers the method string states; nothing else about this run's cost is recorded."
+      }
+    },
+    {
+      "energy": -440.58036,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 121,
+      "einf": 0,
+      "v_score": null,
+      "method": "full update",
+      "ansatz": "PEPS",
+      "method_detail": "finite PEPS",
+      "method_as_published": "finite PEPS, full update, D = 4",
+      "family": "tensor network",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Lubasch, Cirac & Bañuls, Algorithms for finite projected entangled pair states, Phys. Rev. B 90, 064425 (2014), doi:10.1103/PhysRevB.90.064425, arXiv:1405.3259",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-11-12",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-12",
+        "method": "source text of arXiv:1405.3259 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-12)",
+        "reported_as": "-3.64116(1)",
+        "note": "Appendix C, Table VI (11 × 11, full update), row D = 4, column B = 3.5; sources/1405.3259.txt line 926; the bracket after each energy is the paper's imaginary-time convergence estimate, the difference to the energy of the converged PEPS at the previous time step (Sec. IV A); a deterministic contraction at D' = 100, checked against D' = 200, so it is not a sigma (RULES.md 6; correction of 2026-11-16); version read: arXiv text (sources/1405.3259.txt, pypdf layout mode); journal version not read in this reading (it was read in the second reading of 2026-11-16) | Sec. IV C: H = − sum_<l,m> σZ_l σZ_m − B sum_l σX_l (Pauli matrices), the instance's Hamiltonian with h = B; Tables VI-VIII print the energy per site, the stored per-site convention (E/N, Pauli; RULES.md 5). Plausibility: at fixed B the 21 x 21 energies lie below the 11 x 11 ones, as the smaller boundary fraction requires.",
+        "secondary_of": null
+      },
+      "corrections": [
+        {
+          "field": "sigma",
+          "to": null,
+          "reported_as": "−3.64116(1) (energy per site, Pauli, H = −Σ σZσZ − B Σ σX)",
+          "location": "Appendix C, Table VI (11 × 11, FU), row D = 4, column B = 3.5; journal text line 933, arXiv v2 line 926",
+          "version_read": "Phys. Rev. B 90, 064425 (2014), APS publisher PDF fetched 2026-11-16 (sources/PRB.90.064425.pdf), pypdf layout mode; cross-checked against arXiv:1405.3259v2 PDF (sources/1405.3259v2.txt, identical to the project's sources/1405.3259.txt) and v1 (sources/1405.3259v1.txt)",
+          "conversion": "energy -3.64116 × 121 = -440.58036 = stored -440.58036 (agrees); bracket (1) = 1e-5 per site × 121 = 0.00121 = stored sigma; proposed null",
+          "checked_on": "2026-11-16",
+          "reason": "The bracket is not a statistical error bar: the energy is a deterministic boundary-MPO contraction of a stated PEPS (no sampling), and the bracket is the imaginary-time convergence estimate, |E(τ = 1e-4) − E(previous time step)|. Sec. IV A (journal p. 064425-8; arXiv v2 and v1 same wording): 'Energies and correlators reported here for a certain value of D correspond to the final PEPS for the smallest time step. The error in the corresponding observable was estimated via the difference to the expectation value calculated with the converged PEPS for the previous time step. All contractions were performed with boundary bond dimension D′ = 100, big enough to neglect contraction errors, as we explicitly checked by comparison to results from D′ = 200.' Sec. IV C: 'For each value of B, we converge the imaginary time evolution independently, using time steps τ = 10−2, 10−3, and 10−4.' RULES.md 6: 'A deterministic energy has no sigma. ... tensor-network contractions carry no statistical error.' Keep the bracket in the verification note as the time-step convergence estimate. Energy, lattice (11 × 11 square, open on all four sides: 'the two-dimensional square lattice geometry with open boundary conditions and size N = L×L considered throughout this work', Sec. II), h = B = 3.5, per-site Pauli convention (Sec. IV C: 'H = −Σ⟨l,m⟩ σZl σZm − B Σl σXl', the QMBL TFIsing form with h = B, no constant), own computation (Appendix C: 'precise energy values obtained with the PEPS ground state approximations considered in this paper'), peer_reviewed and reference all agree. bound_type variational stands (RULES.md 4 and the converged-contraction rule): the printed energy is the expectation value of the final PEPS, contracted at D′ = 100 and checked against D′ = 200; it is a strict bound only up to that contraction error, which the paper states is negligible but does not print. Footnote 16 (journal; arXiv v2 note 65): 'on the 11×11 lattice, we ran the FU with D′ = 8 for D = 2, D′ = 54 for D = 3, and D′ = 128 for D = 4, while on the 21×21 lattice, we ran the FU with D′ = 8 for D = 2, D′ = 36 for D = 3, and D′ = 128 for D = 4'; Sec. IV C: 'here, we have not performed such an extensive convergence analysis with D′ as we have done before for the Heisenberg Hamiltonian' (this refers to the update environment D′; the evaluation contraction is the D′ = 100 of Sec. IV A).. Effect on ranks: ties now go by energy alone.",
+          "source_entry": "RP1-arxiv-1405-3259#20 (qmbl-verify 2026-11-16)",
+          "from": 0.00121
+        }
+      ],
+      "compute": {
+        "parameters": null,
+        "gpu_hours": null,
+        "device": null,
+        "n_devices": null,
+        "samples": null,
+        "wall_clock": null,
+        "cpu_core_hours": null,
+        "bond_dimension": 4,
+        "iterations": null,
+        "reported_as": "method string: \"finite PEPS, full update, D = 4\"",
+        "source": "the row's published method string (scripts/method_names.mjs, 2026-09-17)",
+        "scope": "row",
+        "confidence": "high",
+        "note": "Only the numbers the method string states; nothing else about this run's cost is recorded."
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "checked_on": "2026-11-26",
+      "method": "citation screen of the seed papers of the TFIsing-square instances, restricted to citing works dated 2024 or later whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened_count": 47,
+      "found": 0,
+      "note": "102 citing works, 102 on arXiv, 102 fetched; 47 read in full, 55 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+    },
+    {
+      "checked_on": "2026-11-29",
+      "method": "citation screen of the seed papers of the TFIsing-square instances, restricted to citing works dated before 2024 whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened": [
+        "arXiv:2306.16877",
+        "arXiv:2006.02799",
+        "arXiv:2301.06788",
+        "arXiv:2204.04198",
+        "arXiv:2112.10526",
+        "arXiv:2002.02973"
+      ],
+      "found": 0,
+      "note": "18 citing works, 18 on arXiv, 18 fetched; 6 read in full, 12 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+    }
+  ]
+}

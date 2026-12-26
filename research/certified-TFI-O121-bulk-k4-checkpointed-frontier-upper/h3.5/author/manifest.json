@@ -1,0 +1,12 @@
+{
+  "title": "O121 h3.5 heldout bulk k4 exact upper",
+  "readme": "2e2e06a3e6a93cc493be65f9d9f8715091ca52e2",
+  "primary": "9c5eb1ba89ba42a79b1f2572c018cb0025c35458",
+  "source": "bb3dea3de1e1cd186aa0b25ae1fcc0061ee15191",
+  "prior": "1bb9c2f259f80641ff9bf00d475a1fb8b7223fa0",
+  "checkpointCode": "e6a3f20ffed9ef8e38d7e75d25411099d5521c91",
+  "small": "baabb0b7e3aeb6ff8756b320bd764166dde2465f",
+  "actual": "d77119a0d303fceb922c17dbbb54eee56988b5d3",
+  "U": "-3.640580611721",
+  "status": "author frozen heldout strict, peer pending no registry"
+}

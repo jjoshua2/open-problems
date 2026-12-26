@@ -1,0 +1,15 @@
+{
+  "title": "O121 h4 graph-selected k4 exact upper checkpointed frontier",
+  "readme": "22ca7ff45ed48c1cbdbae27db53f3118ddfa0cfd",
+  "prereg": "03f5aaa6f1e560fc724295f0384a8f84de49074e",
+  "source": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+  "prior": "1bb9c2f259f80641ff9bf00d475a1fb8b7223fa0",
+  "graphScreen": "696dd8307224bbe2792184000927accd7c51195e",
+  "initialCode": "074986c819edf7f55a94b9e404bc8ef78345aaf2",
+  "literal": "1bab98efd196d686d8a73d862b81122e3293d9db",
+  "checkpointCode": "e6a3f20ffed9ef8e38d7e75d25411099d5521c91",
+  "checkpointControls": "13367175c50d2ba1528e87d46a352e332402d3aa",
+  "actual": "abc17abad9ec3f7127146ecd3fd2db35cff5a9fe",
+  "U": "-4.120423174057",
+  "status": "author frozen, independent peer pending, no registry"
+}

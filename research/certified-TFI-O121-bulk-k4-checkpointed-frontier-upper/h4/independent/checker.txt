@@ -1,0 +1,21 @@
+function checker(A,L,sel,h){
+let terms=A.filter(L,A.full(L),sel),P=A.structural(L,terms),N=L*L,holes=[],needG=new Set([N]),start=Array.from({length:N},()=>[]);for(let r=0;r<Math.ceil(L/2);r++)for(let c=0;c<Math.ceil(L/2);c++){let i=r*L+c,j=P.first[i],k=P.fin[i],m=(r*2===L-1?1:2)*(c*2===L-1?1:2);holes.push({i,j,k,m});start[j].push({i,j,k,m});needG.add(k+1)}
+let check=(x,m)=>{if(!x)throw Error(m)},gcp=new Map,baseMin=1,assignments=0,calls=0,maxLive=0;
+function prepare(s){let {size,masks,drop}=s,n=size/2,counts=Array(15).fill(0),stride=[],rad=1,bitN=Math.log2(size),touch=Array.from({length:bitN},()=>[]);for(let t of masks)counts[t.k]++;for(let k=0;k<15;k++){stride[k]=rad;rad*=counts[k]+1}for(let t of masks)for(let bit=0;bit<bitN;bit++)if(t.mask&(1<<bit))touch[bit].push(t);
+let codes=new Int32Array(size),align=new Uint8Array(size),proj=new Uint32Array(size),pMap=Array(bitN).fill(0),at=0;for(let b=0;b<bitN;b++)if(!drop.includes(b))pMap[b]=1<<at++;
+let c0=0,a0=0;for(let t of masks){if(A.params[t.k][0]<A.params[t.k][1])c0+=stride[t.k];if(t.k===0)a0++}codes[0]=c0;align[0]=a0;
+for(let x=1;x<size;x++){let bit=31-Math.clz32(x&-x),y=x&(x-1),c=codes[y],a=align[y];for(let t of touch[bit]){let par=A.par[x&t.mask],bad=par^(A.params[t.k][0]<A.params[t.k][1]?1:0);c+=bad?stride[t.k]:-stride[t.k];if(t.k===0)a+=par?-1:1}codes[x]=c;align[x]=a;proj[x]=proj[y]|pMap[bit]}
+let powers=A.params.map(([p,q],k)=>{let r=Math.min(p,q)/Math.max(p,q),w=r*r,v=[1];for(let j=1;j<=counts[k];j++)v.push(v[j-1]*w);return v});
+let cache=new Float64Array(rad);function weight(c){if(cache[c]!==0)return cache[c];let y=c,z=1;for(let k=0;k<15;k++){let b=counts[k]+1,t=y%b;y=(y-t)/b;z*=powers[k][t]}check(y===0&&z>0&&Number.isFinite(z),"weight");cache[c]=z;return z}
+let weights=new Float64Array(size);for(let x=0;x<size;x++)weights[x]=weight(codes[x]);return{size,n,m:1<<at,masks,codes,align,proj,weights,weight,stride}}
+function backwards(next,s){let q=prepare(s),g=new Float64Array(q.n);for(let x=0;x<q.n;x++)g[x]=q.weights[x]*next[q.proj[x]]+q.weights[x+q.n]*next[q.proj[x+q.n]];return g}
+let g=Float64Array.of(1);gcp.set(N,g);for(let i=N-1;i>=0;i--){g=backwards(g,P.st[i]);if(needG.has(i))gcp.set(i,g)}
+let back=g[0],f=Float64Array.of(1),a=Float64Array.of(0),active=[],rows=[];
+function forward(f,a,q,hole=-1){let z=new Float64Array(q.m),obs=a?new Float64Array(q.m):null,rem=hole<0?[]:q.masks.filter(t=>t.ids.includes(hole)),mask=q.n-1;
+if(obs){for(let x=0;x<q.size;x++){let j=x&mask,d=q.proj[x],w=q.weights[x],v=f[j]*w;z[d]+=v;obs[d]+=a[j]*w+v*q.align[x]}}
+else if(rem.length===0){for(let x=0;x<q.size;x++)z[q.proj[x]]+=f[x&mask]*q.weights[x]}
+else{for(let x=0;x<q.size;x++){let c=q.codes[x];for(let t of rem)if(A.par[x&t.mask]^(A.params[t.k][0]<A.params[t.k][1]?1:0))c-=q.stride[t.k];z[q.proj[x]]+=f[x&mask]*q.weight(c)}}assignments+=q.size;calls++;return [z,obs]}
+for(let i=0;i<N;i++){let q=prepare(P.st[i]);for(let h of start[i])active.push({...h,f});[f,a]=forward(f,a,q);for(let h of active){[h.f]=forward(h.f,null,q,h.i);if(h.k===i){let g=gcp.get(i+1);check(g&&g.length===h.f.length,"join");let z=0;for(let j=0;j<g.length;j++)z+=g[j]*h.f[j];rows.push({hole:h.i,m:h.m,Z:z,join:g.length,first:h.j,last:h.k})}}
+maxLive=Math.max(maxLive,active.reduce((s,h)=>s+h.f.length,0));active=active.filter(h=>h.k!==i)}
+check(!active.length&&rows.length===holes.length,"holes");rows.sort((a,b)=>a.hole-b.hole);return {L,sel,h,cnt:P.cnt,inc:P.inc,N,peak:P.peak,sum:P.sum,Z:f[0],A:a[0],back,rows,calls,assignments,maxLive,checkpoints:gcp.size}}
+return checker;
