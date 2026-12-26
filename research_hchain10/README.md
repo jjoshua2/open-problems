@@ -22,3 +22,8 @@ This reproduces F-180 (Claude: -5.614053 at 180 multiplets, -5.614104 at 350).
 The verifier's `mps-score` refuses Hchain MPS files ("model Hchain has no MPS route ... score a sampled state instead"), so a state would have to go in as the flax MPS-as-function of `library/code/hydrogen-chain-mps-state.md`.
 
 Running: R=1.2 and R=2.4 bohr, D=100 then 180.
+
+## Update 21:38 ET
+
+- `chain_10_O_R1.2_ccpvdz`, D=100: -5.02338233, listed -5.0271 (3.7 mHa above; D=180 still running).
+- `chain_10_O_R2.4_ccpvdz`, D=100: -5.29011026, listed -5.4761 (186 mHa above, discarded weight 4.2e-7). This looks like a stuck state, the failure mode F-180 describes for starts that lose symmetry sectors, not a converged energy. D=180 still running; if it stays high, restart from a different start.
