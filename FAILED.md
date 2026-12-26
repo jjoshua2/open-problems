@@ -420,3 +420,7 @@ More general arbitrary correlated S and trial counting T_r contained in **common
 ### tV: scoped exact 4×5 fixed-overlap objective obstruction
 
 [Author, all eight chunks and independent proof](research/methods/tv-4x5-overlap-fixed-objective-and-angle-handoff/INDEPENDENT_AUDIT.md), actual square64 P half-filled V2. Exact fixed-overlap Rayleigh ceiling −.302128720788 below reported 2σ target −.295312467429, so identical A' cannot attain it even with perfect local PSD. Material +.001 still unexcluded, not verified; rank-only reserves insufficient n7–13. Wider/differently weighted overlap open; smaller local projector-angle handoff conditional only. Not physical upper/lower, phase or family-wide impossibility. All exact and proposal-only controls archived.
+
+### HH4 uniform same-g U2 primary material nonwin
+
+[All controls and independent exact proof](research/certified-HH4-uniform-profile-same-g-coupling-transfer/INDEPENDENT_AUDIT.md). Fixed isolated uniform profile on actual AP32/AP504 U2 g3.16227766017, local physical M6 Rayleigh−.729964681863561 below material gate−.725; max strict potential gain≤.000035318136439; tiny gain remains possible, no O32 or broader profile impossibility. 52 donor q controls1,999,936 exact rows, uniform threshold tests not clipped proposed floors. U1 heldout succeeded separately and is registered. No actual energy upper or phase.

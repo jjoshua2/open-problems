@@ -1,0 +1,1 @@
+function eUniform(r){let K=r.K.map(BigInt),W=r.W.map(BigInt),D=r.D.map(BigInt),[dn,dd]=r.delta.map(BigInt),den=4n*BigInt(r.den)*dd,num=dd*(K[0]+2n*K[1]+K[2]+W.reduce((a,b)=>a+b,0n))+dn*D.reduce((a,b)=>a+b,0n);return {num:String(num),den:String(den),approx:Number(num)/Number(den)}}
