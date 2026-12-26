@@ -1,0 +1,87 @@
+{
+  "sources": [
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "16a488ec93aab7b0c869267e8db75bddf68f91af",
+      "pass": true
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228",
+      "ref": "main",
+      "sha": "16a488ec93aab7b0c869267e8db75bddf68f91af",
+      "pass": true
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U2_w5_g3.16228",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "1e6c885748733d1bcb5b62e6e8437f7ce08b1de3",
+      "pass": true
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U2_w5_g3.16228",
+      "ref": "main",
+      "sha": "1e6c885748733d1bcb5b62e6e8437f7ce08b1de3",
+      "pass": true
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U1_w5_g3.16228",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "c57e252f4d23aaf5f1b2c008565b864437d6c69e",
+      "pass": true
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U1_w5_g3.16228",
+      "ref": "main",
+      "sha": "c57e252f4d23aaf5f1b2c008565b864437d6c69e",
+      "pass": true
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U2_w5_g3.16228",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "cd7a06edc9139ab8453365f72dc9b233142d04d1",
+      "pass": true
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U2_w5_g3.16228",
+      "ref": "main",
+      "sha": "cd7a06edc9139ab8453365f72dc9b233142d04d1",
+      "pass": true
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "48a42629f72210bb46d52f2cb0983735905c2835",
+      "pass": true
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228",
+      "ref": "main",
+      "sha": "48a42629f72210bb46d52f2cb0983735905c2835",
+      "pass": true
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U2_w5_g3.16228",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "99025aade714d60dd6aa4d2e6082cfa1c4f8ca10",
+      "pass": true
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U2_w5_g3.16228",
+      "ref": "main",
+      "sha": "99025aade714d60dd6aa4d2e6082cfa1c4f8ca10",
+      "pass": true
+    }
+  ],
+  "upper": {
+    "sha": "0df0989039cdc9161d6409c0d231e3f2bad4627a",
+    "rows": [
+      "| HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228 | -96765531131/25000000000 (−3.87062124524) | -96765531131/781250000 = −123.85987984768 | Explicit normalized full-oscillator partially displaced electronic coherent state, 2 paired 8+8 tiles; exact Rayleigh upper only, not restricted eigenminimum. | DMET -126.24 total (-3.945/site) stronger nominal, approximate; no record. | [Independent proof](research/certified-HH-finite-partial-displacement-paired-upper/INDEPENDENT_AUDIT.md), [mandatory corrected README](research/certified-HH-finite-partial-displacement-paired-upper/README.md) |",
+      "| HubbardHolstein/chain_32_A_e32_U2_w5_g3.16228 | -3493243098431/1000000000000 (−3.493243098431) | -3493243098431/31250000000 = −111.783779149792 | Explicit normalized full-oscillator partially displaced electronic coherent state, 2 paired 8+8 tiles; exact Rayleigh upper only, not restricted eigenminimum. | DMET -114.976 total (-3.593/site) stronger nominal, approximate; no record. | [Independent proof](research/certified-HH-finite-partial-displacement-paired-upper/INDEPENDENT_AUDIT.md), [mandatory corrected README](research/certified-HH-finite-partial-displacement-paired-upper/README.md) |",
+      "| HubbardHolstein/chain_32_O_e32_U1_w5_g3.16228 | -96765531131/25000000000 (−3.87062124524) | -96765531131/781250000 = −123.85987984768 | Explicit normalized full-oscillator partially displaced electronic coherent state, 2 paired 8+8 tiles; exact Rayleigh upper only, not restricted eigenminimum. | DMRG -125.856 total (-3.933/site) stronger nominal; no record. | [Independent proof](research/certified-HH-finite-partial-displacement-paired-upper/INDEPENDENT_AUDIT.md), [mandatory corrected README](research/certified-HH-finite-partial-displacement-paired-upper/README.md) |",
+      "| HubbardHolstein/chain_32_O_e32_U2_w5_g3.16228 | -3493243098431/1000000000000 (−3.493243098431) | -3493243098431/31250000000 = −111.783779149792 | Explicit normalized full-oscillator partially displaced electronic coherent state, 2 paired 8+8 tiles; exact Rayleigh upper only, not restricted eigenminimum. | DMRG -113.856 total (-3.558/site) stronger nominal; no record. | [Independent proof](research/certified-HH-finite-partial-displacement-paired-upper/INDEPENDENT_AUDIT.md), [mandatory corrected README](research/certified-HH-finite-partial-displacement-paired-upper/README.md) |",
+      "| HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228 | -3870447041577/1000000000000 (−3.870447041577) | -243838163619351/125000000000 = −1950.705308954808 | Explicit normalized full-oscillator partially displaced electronic coherent state, 31 paired 8+8 tiles+one singleton; exact Rayleigh upper only, not restricted eigenminimum. | DMET -1988.28 total (-3.945/site) stronger nominal, approximate; no record. | [Independent proof](research/certified-HH-finite-partial-displacement-paired-upper/INDEPENDENT_AUDIT.md), [mandatory corrected README](research/certified-HH-finite-partial-displacement-paired-upper/README.md) |",
+      "| HubbardHolstein/chain_504_A_e504_U2_w5_g3.16228 | -698598524653/200000000000 (−3.492992623265) | -44011707053139/25000000000 = −1760.46828212556 | Explicit normalized full-oscillator partially displaced electronic coherent state, 31 paired 8+8 tiles+one singleton; exact Rayleigh upper only, not restricted eigenminimum. | DMET -1808.352 total (-3.588/site) stronger nominal, approximate; no record. | [Independent proof](research/certified-HH-finite-partial-displacement-paired-upper/INDEPENDENT_AUDIT.md), [mandatory corrected README](research/certified-HH-finite-partial-displacement-paired-upper/README.md) |"
+    ]
+  }
+}

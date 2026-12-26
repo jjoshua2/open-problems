@@ -1,0 +1,8 @@
+function optimize(r,d){
+ const n=d,y=Math.exp(-(3.16227766017**2)*r.s**2/25),G=r.G.slice(0,n).map(a=>a.slice(0,n).map(Number)),H=r.V.slice(0,n).map((a,i)=>a.slice(0,n).map((v,j)=>Number(v)/Number(r.den)+y*Number(r.K[i][j]))),s=G.map((a,i)=>Math.sqrt(a[i]));for(let i=0;i<n;i++)for(let j=0;j<n;j++){G[i][j]/=s[i]*s[j];H[i][j]/=s[i]*s[j]}
+ let L=G.map(a=>a.map(()=>0));for(let i=0;i<n;i++)for(let j=0;j<=i;j++){let t=G[i][j];for(let k=0;k<j;k++)t-=L[i][k]*L[j][k];if(i===j){if(t<=1e-12)throw Error("singular");L[i][j]=Math.sqrt(t)}else L[i][j]=t/L[j][j]}
+ let R=L.map(a=>a.map(()=>0));for(let j=0;j<n;j++)for(let i=0;i<n;i++){let t=Number(i===j);for(let k=0;k<i;k++)t-=L[i][k]*R[k][j];R[i][j]=t/L[i][i]}
+ let B=H.map((a,i)=>a.map((v,j)=>{let t=0;for(let k=0;k<n;k++)for(let l=0;l<n;l++)t+=R[i][k]*H[k][l]*R[j][l];return t})),Q=G.map((a,i)=>a.map((v,j)=>Number(i===j)));
+ for(let it=0;it<1000;it++){let i=0,j=1;for(let u=0;u<n;u++)for(let v=u+1;v<n;v++)if(Math.abs(B[u][v])>Math.abs(B[i][j]))[i,j]=[u,v];if(Math.abs(B[i][j])<1e-14)break;let z=.5*Math.atan2(2*B[i][j],B[j][j]-B[i][i]),c=Math.cos(z),a=Math.sin(z),bi=B[i][i],bj=B[j][j],bij=B[i][j];for(let k=0;k<n;k++)if(k!==i&&k!==j){let x=B[k][i],u=B[k][j];B[k][i]=B[i][k]=c*x-a*u;B[k][j]=B[j][k]=a*x+c*u}B[i][i]=c*c*bi+a*a*bj-2*a*c*bij;B[j][j]=a*a*bi+c*c*bj+2*a*c*bij;B[i][j]=B[j][i]=0;for(let k=0;k<n;k++){let x=Q[k][i],u=Q[k][j];Q[k][i]=c*x-a*u;Q[k][j]=a*x+c*u}}
+ let k=0;for(let i=1;i<n;i++)if(B[i][i]<B[k][k])k=i;let q=s.map((v,i)=>{let a=0;for(let j=0;j<n;j++)a+=R[j][i]*Q[j][k];return a/v});q=q.map(v=>v/q[0]);return {dimension:d,E:B[k][k]/16,q};
+}

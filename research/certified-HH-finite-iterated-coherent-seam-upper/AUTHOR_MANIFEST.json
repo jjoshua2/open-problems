@@ -1,0 +1,33 @@
+{
+  "original": "53f9c228f3eccc95dbfcc7e55840b118c89fc240",
+  "mandatoryOriginalErratum": "8a76fdd53e4e514342eb4f85a6870980f75f3bad",
+  "witnessRefs": [
+    {
+      "U": 1,
+      "ss": [
+        0.85
+      ],
+      "sha": "f3f2fb7e87f691a0b95fc60bb28e0c40247e09d5"
+    },
+    {
+      "U": 2,
+      "ss": [
+        0.8
+      ],
+      "sha": "d4748aa4cd65b49dba4dbc94c1046861a74b42a9"
+    }
+  ],
+  "priorPairRows": "c86c40fe26ffd9f8a15aaa20f4a63d6b7553b068",
+  "priorSource": "f758c80d51005e5327e7e3856dfe08fff2e8c727",
+  "checker": "2ead08e9900294c7bb1cafafa10f8d49ad49c601",
+  "matrices": "2c129aa50d3f55cbf3c265a14f3fb744de021305",
+  "coefficients": "f335edc5009c09f548b9bb0f0b283585dcab0afe",
+  "exactRows": "a07f4a243b3bf3fd64586f9a5b31744d43a21819",
+  "transfer": "602c0180d9014b30477f053d2cc57b93cf80522e",
+  "toy": "236a85b9a146d2e221fa86b2cde0f03bc0ada346",
+  "proposal": "70724229d24af93e3f2792a8c8807d7957d99841",
+  "screens": "20ced4bf4e8bf0b43a93f81e0b8890ff86a7bc94",
+  "sixDScreenMatrix": "a2adde48ed660442c06a8d96fb84c2578a7e0fa7",
+  "replayLog": "9db9a1589ff768e0d3285626db60316eec415ca8",
+  "README": "ad9cb083aa0a25584815bd1e4b6cec563849c3f3"
+}
