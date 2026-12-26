@@ -1,0 +1,5 @@
+SB-IMP_9 PASS
+SB-DMFT-MT-HF_9 PASS
+SB-DMFT-MT-AHF_9 PASS
+SB-DMFT-MI_9 PASS
+alternate exact fixed-grid 44 rows all displayed endpoints reproduced or improved; equal rows 42
