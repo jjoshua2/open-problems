@@ -1,0 +1,26 @@
+{
+  "status": "author exact pending independent peer",
+  "files": {
+    "README.md": "e903757563d2274393966c0b4df775e35d7022e5",
+    "checker.js": "3dfc94f6a125289768f0a38bc46a32f919f708b4",
+    "kinetic-histogram.json": "061684a1ed4a2b5db2490b71844a99187ebfc8ac",
+    "rows.json": "d8e30d1138316ed47733fb88f254e513b60ada8b",
+    "car-controls.js": "fba07c2bc9bb99b29e40622b7ae75a285def46fb",
+    "car-controls.json": "7ab27c182d6bc2b21ea9f59aba4808fefdb632cd",
+    "sources.json": "308b410700b5b37f2ec9556c1d6bbd8bcabda3a8"
+  },
+  "counts": {
+    "rows": 98,
+    "positive": 66,
+    "strict": 59,
+    "dimensionRescue": 47,
+    "sameFdimRescue": 45,
+    "pureRescue": 31,
+    "atomicRescue": 0,
+    "Dmatched": 36,
+    "Dwins": 22,
+    "Dnonwins": 14,
+    "dimerStrict": 40
+  },
+  "scope": "seven actual finite spinful canonical momentum-occupation-diagonal class, two half PH controls, no energy/phase"
+}

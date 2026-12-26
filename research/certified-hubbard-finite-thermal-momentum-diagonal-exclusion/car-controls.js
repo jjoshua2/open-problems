@@ -1,0 +1,10 @@
+
+function carControls(){
+let out=[],pc=x=>{let n=0;while(x){x&=x-1;n++}return n},op=(s,j,c)=>Boolean(s>>j&1)===c?null:[s^(1<<j),pc(s&((1<<j)-1))%2?-1:1],mul=(a,b)=>{let z=Array(a.length+b.length-1).fill(0n);for(let i=0;i<a.length;i++)for(let j=0;j<b.length;j++)z[i+j]+=a[i]*b[j];return z};
+for(let U of [-8,-4,2,4,6,8])for(let u=0;u<=2;u++)for(let d=0;d<=2;d++){let b=Array.from({length:16},(_,i)=>i).filter(s=>pc(s&5)===u&&pc(s&10)===d),n=b.length,H=Array.from({length:n},()=>Array(n).fill(0));for(let [i,s] of b.entries()){H[i][i]=U*((s&3)===3)+U*((s&12)===12);for(let spin=0;spin<2;spin++)for(let [a,c] of [[spin,spin+2],[spin+2,spin]]){let t=op(s,a,false);if(t){let v=op(t[0],c,true);if(v)H[b.indexOf(v[0])][i]-=t[1]*v[1]}}}let poly=Array(n+1).fill(0n);function perm(p,used,sign){if(p.length===n){let z=[1n];for(let i=0;i<n;i++)z=mul(z,p[i]===i?[BigInt(-H[i][p[i]]),1n]:[BigInt(-H[i][p[i]])]);for(let i=0;i<z.length;i++)poly[i]+=sign*z[i];return}for(let j=0;j<n;j++)if(!used.has(j)){let s=sign;for(let k of p)if(k>j)s=-s;used.add(j);perm([...p,j],used,s);used.delete(j)}}perm([],new Set,1n);
+let want;if(u===1&&d===1)want=mul(mul([0n,1n],[-BigInt(U),1n]),[-4n,-BigInt(U),1n]);else if((u===1&&d===0)||(u===0&&d===1))want=[-1n,0n,1n];else if((u===2&&d===1)||(u===1&&d===2))want=[BigInt(U*U-1),BigInt(-2*U),1n];else want=[BigInt(u===2&&d===2?-2*U:0),1n];if(poly.join(",")!==want.join(","))throw Error("charpoly");out.push({U,u,d,n,poly:poly.map(String)})}
+return out}
+
+function geometry(){let edges=[],match=[];for(let x=0;x<8;x++)for(let y=0;y<8;y++){let i=x*8+y;edges.push([i,((x+1)%8)*8+y],[i,x*8+(y+1)%8]);if(x%2===0)match.push([i,(x+1)*8+y])}let all=new Set(edges.map(e=>e.slice().sort((a,b)=>a-b).join(","))),m=new Set(match.map(e=>e.slice().sort((a,b)=>a-b).join(","))),sites=match.flat();if(all.size!==128||m.size!==32||new Set(sites).size!==64||[...m].some(e=>!all.has(e)))throw Error("matching");return{edges:all.size,dimers:m.size,seams:all.size-m.size,cover:sites.length}}
+
+// Call carControls() and geometry().

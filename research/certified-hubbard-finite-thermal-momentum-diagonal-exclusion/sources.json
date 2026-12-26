@@ -1,0 +1,289 @@
+{
+  "official": [
+    {
+      "id": "Hubbard/square_64_P_32_2",
+      "pin": "2ad7e12065d22726406f60c03421f5bb001bdfa7",
+      "live": "2ad7e12065d22726406f60c03421f5bb001bdfa7",
+      "match": true,
+      "params": {
+        "Nf": 32,
+        "U": 2
+      },
+      "boundary": "P",
+      "N": 64,
+      "nominal": [
+        {
+          "energy": -74.47,
+          "sigma": 0.005,
+          "method": "AFQMC"
+        },
+        {
+          "energy": -74.4064,
+          "sigma": null,
+          "method": "VMC"
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_4",
+      "pin": "ba732030c11466e4fdac93b7e656d7187cdde228",
+      "live": "ba732030c11466e4fdac93b7e656d7187cdde228",
+      "match": true,
+      "params": {
+        "Nf": 32,
+        "U": 4
+      },
+      "boundary": "P",
+      "N": 64,
+      "nominal": [
+        {
+          "energy": -54.986,
+          "sigma": 0.00049,
+          "method": "VMC"
+        },
+        {
+          "energy": -54.81638,
+          "sigma": 0.00072,
+          "method": "VMC"
+        },
+        {
+          "energy": -54.8898,
+          "sigma": 0.0006,
+          "method": "FN-GFMC"
+        },
+        {
+          "energy": -55.063,
+          "sigma": 0.004,
+          "method": "AFQMC"
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_6",
+      "pin": "aeb7435c369deeaeb013d1c3b23d14f4bc40de6d",
+      "live": "aeb7435c369deeaeb013d1c3b23d14f4bc40de6d",
+      "match": true,
+      "params": {
+        "Nf": 32,
+        "U": 6
+      },
+      "boundary": "P",
+      "N": 64,
+      "nominal": [
+        {
+          "energy": -42.16,
+          "sigma": 0.02,
+          "method": "AFQMC"
+        },
+        {
+          "energy": -41.9456,
+          "sigma": null,
+          "method": "VMC"
+        },
+        {
+          "energy": -42.056448,
+          "sigma": 0.000896,
+          "method": "VMC"
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_8",
+      "pin": "425c403f9a7c1cfe184165b65de4efe920916ccd",
+      "live": "425c403f9a7c1cfe184165b65de4efe920916ccd",
+      "match": true,
+      "params": {
+        "Nf": 32,
+        "U": 8
+      },
+      "boundary": "P",
+      "N": 64,
+      "nominal": [
+        {
+          "energy": -33.574,
+          "sigma": 0.00061,
+          "method": "VMC"
+        },
+        {
+          "energy": -33.642,
+          "sigma": 0.005,
+          "method": "AFQMC"
+        },
+        {
+          "energy": -33.65248,
+          "sigma": null,
+          "method": "VMC"
+        },
+        {
+          "energy": -33.68,
+          "sigma": 0.03,
+          "method": "AFQMC"
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_28_8",
+      "pin": "d89ea4d6063f459e5d64b66eaa7623a83a7a942a",
+      "live": "d89ea4d6063f459e5d64b66eaa7623a83a7a942a",
+      "match": true,
+      "params": {
+        "Nf": 28,
+        "U": 8
+      },
+      "boundary": "P",
+      "N": 64,
+      "nominal": [
+        {
+          "energy": -47.501,
+          "sigma": 0.002,
+          "method": "VMC"
+        },
+        {
+          "energy": -47.954,
+          "sigma": 0.001,
+          "method": "FN-GFMC"
+        },
+        {
+          "energy": -47.7312,
+          "sigma": 0.0384,
+          "method": "VMC"
+        },
+        {
+          "energy": -47.7056,
+          "sigma": 0.0576,
+          "method": "VMC"
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_-4",
+      "pin": "f06b920af7fd6f99087502700dbfcbd097a8046a",
+      "live": "f06b920af7fd6f99087502700dbfcbd097a8046a",
+      "match": true,
+      "params": {
+        "Nf": 32,
+        "U": -4
+      },
+      "boundary": "P",
+      "N": 64,
+      "nominal": [
+        {
+          "energy": -183.064,
+          "sigma": 0.004,
+          "method": "AFQMC"
+        },
+        {
+          "energy": -183.012992,
+          "sigma": null,
+          "method": "VMC"
+        }
+      ]
+    },
+    {
+      "id": "Hubbard/square_64_P_32_-8",
+      "pin": "6373f60247ba9d89e2102ab52d508764a6a68042",
+      "live": "6373f60247ba9d89e2102ab52d508764a6a68042",
+      "match": true,
+      "params": {
+        "Nf": 32,
+        "U": -8
+      },
+      "boundary": "P",
+      "N": 64,
+      "nominal": [
+        {
+          "energy": -289.657,
+          "sigma": 0.006,
+          "method": "AFQMC"
+        },
+        {
+          "energy": -289.653376,
+          "sigma": null,
+          "method": "VMC"
+        }
+      ]
+    }
+  ],
+  "anchors": [
+    {
+      "id": "Hubbard/square_64_P_32_2",
+      "U": 2,
+      "p": 32,
+      "upper": "-44806481771184283525904004033/618970019642690137449562112",
+      "priorAF": "-44806481771184283525904004033/618970019642690137449562112",
+      "g": "2/5"
+    },
+    {
+      "id": "Hubbard/square_64_P_32_4",
+      "U": 4,
+      "p": 32,
+      "upper": "-31565573951590025858821990227/618970019642690137449562112",
+      "priorAF": "-31565573951590025858821990227/618970019642690137449562112",
+      "g": "7/5"
+    },
+    {
+      "id": "Hubbard/square_64_P_32_6",
+      "U": 6,
+      "p": 32,
+      "upper": "-46958120060936760234793548095/1237940039285380274899124224",
+      "priorAF": "-46958120060936760234793548095/1237940039285380274899124224",
+      "g": "5/2"
+    },
+    {
+      "id": "Hubbard/square_64_P_32_8",
+      "U": 8,
+      "p": 32,
+      "upper": "-18454816312731695742257097329/618970019642690137449562112",
+      "priorAF": "-18454816312731695742257097329/618970019642690137449562112",
+      "g": "18/5"
+    },
+    {
+      "id": "Hubbard/square_64_P_28_8",
+      "U": 8,
+      "p": 28,
+      "upper": "-69149573/1562500",
+      "priorAF": "-20876051434239322180658156023/618970019642690137449562112",
+      "g": "29/10"
+    },
+    {
+      "id": "Hubbard/square_64_P_32_-4",
+      "U": -4,
+      "p": 32,
+      "upper": "-110793736465854363452365940563/618970019642690137449562112",
+      "priorAF": "-31565573951590025858821990227/618970019642690137449562112",
+      "g": "7/5"
+    },
+    {
+      "id": "Hubbard/square_64_P_32_-8",
+      "U": -8,
+      "p": 32,
+      "upper": "-176911141341260370929344998001/618970019642690137449562112",
+      "priorAF": "-18454816312731695742257097329/618970019642690137449562112",
+      "g": "18/5"
+    }
+  ],
+  "temps": [
+    "0",
+    "1/10",
+    "1/4",
+    "1/2",
+    "3/4",
+    "1",
+    "5/4",
+    "3/2",
+    "2",
+    "3",
+    "4",
+    "8",
+    "16",
+    "32"
+  ],
+  "priorDrows": "6bcf5b5786d34ceabd1000572b7311d924567c04",
+  "priorEtaRawSHA256": "109d6672f8f784bfaca0948a85d42f7614fb7ff32d233b4e8a08ac966aadeb49",
+  "priorEtaParts": [
+    "19651a5d8b598e11b7babc17d76cf64b4de353a7",
+    "4bf17cf359f8cbe889d6006556cfa76a59478a3a"
+  ],
+  "decoder": "e51a8bac6f61ddcdabd1ddc4e89f865913e11826",
+  "priorMPSREADME": "97c9955241cbf0417df66c17f7b7782996bbc09c"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "independent exact PASS",
+  "author": "42235391c084ec6455fd6e908d9c3a85a6281121",
+  "files": {
+    "audit.md": "1fb49481d3f7c9700fd82973b412c1907bb07124",
+    "alternate-grouped-dp.js": "fc18ecc63d2d741841bfaa416eb7fabf3b338bf8",
+    "alternate-car.js": "52e5f60125b6af9d1c87be86d8d5aa57b1b0b834",
+    "alternate-geometry.js": "9a26e84fd12613ecbaa440a415e3f4e82a3cbc5e",
+    "alternate-pressure.js": "a2cc8874366e3530f38f45a400561814e27b8177",
+    "alternate-results.json": "66ee80d4cc6d8ec9d4422f5442817436efb034d8",
+    "sources.json": "e13ed71c4bf9234f08a2e7edacc95d4d97cb12d4"
+  },
+  "counts": {
+    "rows": 98,
+    "positive": 66,
+    "strict": 59,
+    "dimensionRescue": 47,
+    "sameFdimRescue": 45,
+    "pureRescue": 31,
+    "atomicRescue": 0,
+    "Dmatched": 36,
+    "Dwins": 22,
+    "Dnonwins": 14,
+    "dimerStrict": 40
+  }
+}
