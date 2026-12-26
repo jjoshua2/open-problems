@@ -1,0 +1,12 @@
+{
+  "tag": "P256",
+  "su2_dim": 256,
+  "norm_squared": 1.0000000000000089,
+  "spin_squared": 1.1102230246251467e-15,
+  "max_sz_dim": 605,
+  "max_block": 78,
+  "max_charge_offset": 4,
+  "max_twosz": 5,
+  "pack_covers_all": true,
+  "balanced_path_fraction": 0.021566449585374844
+}

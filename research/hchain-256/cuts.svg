@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 630" font-family="DejaVu Sans,Arial,sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">One-bohr H102 cut profile</title>
+<desc id="desc">Single-cut losses for 90 multiplets peak on odd bonds near the center. Adaptive compression spends fewer ranks near the ends.</desc>
+<rect width="890" height="630" fill="#ffffff"/>
+<text x="36" y="38" text-anchor="start" font-size="24" fill="#192c41" font-weight="700">Where a uniform cap loses the most weight</text>
+<text x="36" y="65" text-anchor="start" font-size="15" fill="#475d73" font-weight="400">H102 · 1 bohr · STO-6G · reference state P200</text>
+<text x="38" y="105" text-anchor="start" font-size="16" fill="#192c41" font-weight="700">Omitted Schmidt weight at D = 90 (ppm)</text>
+<text x="570" y="105" text-anchor="start" font-size="14" fill="#116390" font-weight="700">Even cut</text>
+<text x="693" y="105" text-anchor="start" font-size="14" fill="#b74314" font-weight="700">Odd cut</text>
+<path d="M74 300.0L834 300.0" stroke="#d9e1ea"/>
+<text x="62" y="305.0" text-anchor="end" font-size="14" fill="#192c41" font-weight="400">0</text>
+<path d="M74 257.5L834 257.5" stroke="#d9e1ea"/>
+<text x="62" y="262.5" text-anchor="end" font-size="14" fill="#192c41" font-weight="400">4</text>
+<path d="M74 215.0L834 215.0" stroke="#d9e1ea"/>
+<text x="62" y="220.0" text-anchor="end" font-size="14" fill="#192c41" font-weight="400">8</text>
+<path d="M74 172.5L834 172.5" stroke="#d9e1ea"/>
+<text x="62" y="177.5" text-anchor="end" font-size="14" fill="#192c41" font-weight="400">12</text>
+<path d="M74 130.0L834 130.0" stroke="#d9e1ea"/>
+<text x="62" y="135.0" text-anchor="end" font-size="14" fill="#192c41" font-weight="400">16</text>
+<path d="M74.0 130L74.0 300" stroke="#edf0f4"/>
+<text x="74.0" y="321" text-anchor="middle" font-size="13" fill="#192c41" font-weight="400">1</text>
+<path d="M150.0 130L150.0 300" stroke="#edf0f4"/>
+<text x="150.0" y="321" text-anchor="middle" font-size="13" fill="#192c41" font-weight="400">11</text>
+<path d="M226.0 130L226.0 300" stroke="#edf0f4"/>
+<text x="226.0" y="321" text-anchor="middle" font-size="13" fill="#192c41" font-weight="400">21</text>
+<path d="M302.0 130L302.0 300" stroke="#edf0f4"/>
+<text x="302.0" y="321" text-anchor="middle" font-size="13" fill="#192c41" font-weight="400">31</text>
+<path d="M378.0 130L378.0 300" stroke="#edf0f4"/>
+<text x="378.0" y="321" text-anchor="middle" font-size="13" fill="#192c41" font-weight="400">41</text>
+<path d="M454.0 130L454.0 300" stroke="#edf0f4"/>
+<text x="454.0" y="321" text-anchor="middle" font-size="13" fill="#192c41" font-weight="400">51</text>
+<path d="M530.0 130L530.0 300" stroke="#edf0f4"/>
+<text x="530.0" y="321" text-anchor="middle" font-size="13" fill="#192c41" font-weight="400">61</text>
+<path d="M606.0 130L606.0 300" stroke="#edf0f4"/>
+<text x="606.0" y="321" text-anchor="middle" font-size="13" fill="#192c41" font-weight="400">71</text>
+<path d="M682.0 130L682.0 300" stroke="#edf0f4"/>
+<text x="682.0" y="321" text-anchor="middle" font-size="13" fill="#192c41" font-weight="400">81</text>
+<path d="M758.0 130L758.0 300" stroke="#edf0f4"/>
+<text x="758.0" y="321" text-anchor="middle" font-size="13" fill="#192c41" font-weight="400">91</text>
+<path d="M834.0 130L834.0 300" stroke="#edf0f4"/>
+<text x="834.0" y="321" text-anchor="middle" font-size="13" fill="#192c41" font-weight="400">101</text>
+<polyline points="81.6,300.00 96.8,300.00 112.0,299.64 127.2,298.41 142.4,295.96 157.6,292.14 172.8,286.98 188.0,280.58 203.2,273.24 218.4,265.30 233.6,256.87 248.8,248.18 264.0,239.65 279.2,231.31 294.4,223.26 309.6,215.55 324.8,208.30 340.0,201.61 355.2,195.57 370.4,190.24 385.6,185.60 400.8,181.72 416.0,178.75 431.2,176.89 446.4,175.91 461.6,175.89 476.8,176.93 492.0,178.83 507.2,181.80 522.4,185.66 537.6,190.28 552.8,195.64 568.0,201.71 583.2,208.42 598.4,215.68 613.6,223.39 628.8,231.43 644.0,239.78 659.2,248.28 674.4,256.95 689.6,265.37 704.8,273.30 720.0,280.62 735.2,287.00 750.4,292.15 765.6,295.96 780.8,298.41 796.0,299.64 811.2,300.00 826.4,300.00" fill="none" stroke="#116390" stroke-linejoin="round" stroke-width="2.6"/>
+<polyline points="74.0,300.00 89.2,300.00 104.4,299.91 119.6,298.96 134.8,296.75 150.0,292.95 165.2,287.46 180.4,280.34 195.6,271.88 210.8,262.31 226.0,251.98 241.2,241.39 256.4,230.57 271.6,219.69 286.8,208.93 302.0,198.43 317.2,188.40 332.4,178.94 347.6,170.12 362.8,162.08 378.0,155.51 393.2,149.83 408.4,145.12 423.6,141.67 438.8,139.33 454.0,138.37 469.2,139.36 484.4,141.72 499.6,145.20 514.8,149.87 530.0,155.56 545.2,162.13 560.4,170.11 575.6,178.96 590.8,188.43 606.0,198.48 621.2,209.00 636.4,219.76 651.6,230.65 666.8,241.46 682.0,252.04 697.2,262.36 712.4,271.92 727.6,280.37 742.8,287.48 758.0,292.97 773.2,296.76 788.4,298.96 803.6,299.91 818.8,300.00 834.0,300.00" fill="none" stroke="#b74314" stroke-linejoin="round" stroke-width="2.6"/>
+<text x="38" y="368" text-anchor="start" font-size="16" fill="#192c41" font-weight="700">Realized number of spin multiplets</text>
+<text x="570" y="368" text-anchor="start" font-size="14" fill="#116390" font-weight="700">Flat request</text>
+<text x="693" y="368" text-anchor="start" font-size="14" fill="#b74314" font-weight="700">Adjusted</text>
+<path d="M74 563.0L834 563.0" stroke="#d9e1ea"/>
+<text x="62" y="568.0" text-anchor="end" font-size="14" fill="#192c41" font-weight="400">0</text>
+<path d="M74 520.5L834 520.5" stroke="#d9e1ea"/>
+<text x="62" y="525.5" text-anchor="end" font-size="14" fill="#192c41" font-weight="400">30</text>
+<path d="M74 478.0L834 478.0" stroke="#d9e1ea"/>
+<text x="62" y="483.0" text-anchor="end" font-size="14" fill="#192c41" font-weight="400">60</text>
+<path d="M74 435.5L834 435.5" stroke="#d9e1ea"/>
+<text x="62" y="440.5" text-anchor="end" font-size="14" fill="#192c41" font-weight="400">90</text>
+<path d="M74 393.0L834 393.0" stroke="#d9e1ea"/>
+<text x="62" y="398.0" text-anchor="end" font-size="14" fill="#192c41" font-weight="400">120</text>
+<path d="M74.0 393L74.0 563" stroke="#edf0f4"/>
+<text x="74.0" y="584" text-anchor="middle" font-size="13" fill="#192c41" font-weight="400">1</text>
+<path d="M150.0 393L150.0 563" stroke="#edf0f4"/>
+<text x="150.0" y="584" text-anchor="middle" font-size="13" fill="#192c41" font-weight="400">11</text>
+<path d="M226.0 393L226.0 563" stroke="#edf0f4"/>
+<text x="226.0" y="584" text-anchor="middle" font-size="13" fill="#192c41" font-weight="400">21</text>
+<path d="M302.0 393L302.0 563" stroke="#edf0f4"/>
+<text x="302.0" y="584" text-anchor="middle" font-size="13" fill="#192c41" font-weight="400">31</text>
+<path d="M378.0 393L378.0 563" stroke="#edf0f4"/>
+<text x="378.0" y="584" text-anchor="middle" font-size="13" fill="#192c41" font-weight="400">41</text>
+<path d="M454.0 393L454.0 563" stroke="#edf0f4"/>
+<text x="454.0" y="584" text-anchor="middle" font-size="13" fill="#192c41" font-weight="400">51</text>
+<path d="M530.0 393L530.0 563" stroke="#edf0f4"/>
+<text x="530.0" y="584" text-anchor="middle" font-size="13" fill="#192c41" font-weight="400">61</text>
+<path d="M606.0 393L606.0 563" stroke="#edf0f4"/>
+<text x="606.0" y="584" text-anchor="middle" font-size="13" fill="#192c41" font-weight="400">71</text>
+<path d="M682.0 393L682.0 563" stroke="#edf0f4"/>
+<text x="682.0" y="584" text-anchor="middle" font-size="13" fill="#192c41" font-weight="400">81</text>
+<path d="M758.0 393L758.0 563" stroke="#edf0f4"/>
+<text x="758.0" y="584" text-anchor="middle" font-size="13" fill="#192c41" font-weight="400">91</text>
+<path d="M834.0 393L834.0 563" stroke="#edf0f4"/>
+<text x="834.0" y="584" text-anchor="middle" font-size="13" fill="#192c41" font-weight="400">101</text>
+<polyline points="74.0,558.75 81.6,548.83 89.2,513.42 96.8,432.67 104.4,432.67 112.0,431.25 119.6,432.67 127.2,431.25 134.8,432.67 142.4,431.25 150.0,432.67 157.6,431.25 165.2,434.08 172.8,431.25 180.4,434.08 188.0,432.67 195.6,434.08 203.2,432.67 210.8,434.08 218.4,432.67 226.0,434.08 233.6,432.67 241.2,434.08 248.8,432.67 256.4,434.08 264.0,432.67 271.6,434.08 279.2,432.67 286.8,434.08 294.4,431.25 302.0,434.08 309.6,431.25 317.2,434.08 324.8,431.25 332.4,434.08 340.0,431.25 347.6,434.08 355.2,431.25 362.8,434.08 370.4,431.25 378.0,434.08 385.6,432.67 393.2,434.08 400.8,432.67 408.4,434.08 416.0,432.67 423.6,434.08 431.2,432.67 438.8,434.08 446.4,432.67 454.0,435.50 461.6,432.67 469.2,434.08 476.8,432.67 484.4,434.08 492.0,432.67 499.6,434.08 507.2,432.67 514.8,434.08 522.4,432.67 530.0,434.08 537.6,431.25 545.2,434.08 552.8,431.25 560.4,434.08 568.0,431.25 575.6,434.08 583.2,431.25 590.8,434.08 598.4,431.25 606.0,434.08 613.6,431.25 621.2,434.08 628.8,432.67 636.4,434.08 644.0,432.67 651.6,434.08 659.2,432.67 666.8,434.08 674.4,432.67 682.0,434.08 689.6,432.67 697.2,434.08 704.8,432.67 712.4,434.08 720.0,432.67 727.6,434.08 735.2,431.25 742.8,434.08 750.4,431.25 758.0,432.67 765.6,431.25 773.2,432.67 780.8,431.25 788.4,432.67 796.0,431.25 803.6,432.67 811.2,432.67 818.8,513.42 826.4,548.83 834.0,558.75" fill="none" stroke="#116390" stroke-linejoin="round" stroke-width="2.6"/>
+<polyline points="74.0,558.75 81.6,548.83 89.2,520.50 96.8,502.08 104.4,483.67 112.0,486.50 119.6,473.75 127.2,473.75 134.8,469.50 142.4,463.83 150.0,465.25 157.6,458.17 165.2,461.00 172.8,451.08 180.4,452.50 188.0,446.83 195.6,448.25 203.2,442.58 210.8,442.58 218.4,439.75 226.0,436.92 233.6,438.33 241.2,434.08 248.8,435.50 256.4,428.42 264.0,434.08 271.6,424.17 279.2,431.25 286.8,424.17 294.4,427.00 302.0,419.92 309.6,427.00 317.2,418.50 324.8,424.17 332.4,417.08 340.0,421.33 347.6,415.67 355.2,419.92 362.8,415.67 370.4,418.50 378.0,415.67 385.6,418.50 393.2,414.25 400.8,419.92 408.4,412.83 416.0,418.50 423.6,412.83 431.2,417.08 438.8,412.83 446.4,418.50 454.0,412.83 461.6,418.50 469.2,412.83 476.8,417.08 484.4,412.83 492.0,418.50 499.6,412.83 507.2,419.92 514.8,414.25 522.4,419.92 530.0,415.67 537.6,418.50 545.2,415.67 552.8,419.92 560.4,415.67 568.0,421.33 575.6,417.08 583.2,424.17 590.8,418.50 598.4,427.00 606.0,421.33 613.6,427.00 621.2,424.17 628.8,431.25 636.4,424.17 644.0,434.08 651.6,428.42 659.2,435.50 666.8,434.08 674.4,438.33 682.0,436.92 689.6,439.75 697.2,442.58 704.8,442.58 712.4,448.25 720.0,446.83 727.6,452.50 735.2,451.08 742.8,461.00 750.4,458.17 758.0,465.25 765.6,463.83 773.2,469.50 780.8,473.75 788.4,473.75 796.0,486.50 803.6,483.67 811.2,502.08 818.8,521.92 826.4,548.83 834.0,558.75" fill="none" stroke="#b74314" stroke-linejoin="round" stroke-width="2.6"/>
+<text x="454" y="615" text-anchor="middle" font-size="15" fill="#192c41" font-weight="400">Cut after atom</text>
+</svg>

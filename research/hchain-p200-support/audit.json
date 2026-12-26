@@ -1,0 +1,32 @@
+{
+  "layout": {
+    "blocks": 9244,
+    "coefficients": 5208100,
+    "supported_paths": 2098828992645522250005866550614548850856721841016970246150,
+    "total_strings": 159687236887910831125978877964976082132100673421122146572544
+  },
+  "born": {
+    "rows": 512,
+    "nonzero": 512,
+    "negative": 0,
+    "max_relative_error": 7.10542735760075e-14
+  },
+  "hop": {
+    "rows": 512,
+    "nonzero": 511,
+    "negative": 0,
+    "max_relative_error": 7.10542735760075e-14
+  },
+  "uniform": {
+    "rows": 2048,
+    "nonzero": 40,
+    "negative": 13,
+    "max_relative_error": 9.947598300641897e-14
+  },
+  "bridge": {
+    "rows": 3076,
+    "finite": 3076,
+    "max_relative_error": 9.947598300641897e-14,
+    "min_logabs": -299.8218943297041
+  }
+}

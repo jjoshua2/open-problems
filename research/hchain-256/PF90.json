@@ -1,0 +1,16 @@
+{
+  "tag": "PF90",
+  "fidelity": 0.9981993345291362,
+  "sum_squares": 826510,
+  "peak": 93,
+  "tensor_bytes": 2652504,
+  "sz_coefficients": 1133041,
+  "norm_squared": 1.0000000000000075,
+  "spin_squared": 0.0,
+  "max_sz_dim": 211,
+  "max_block": 33,
+  "max_charge_offset": 4,
+  "max_twosz": 4,
+  "pack_covers_all": true,
+  "balanced_path_fraction": 0.013143373468968919
+}

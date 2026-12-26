@@ -1,0 +1,4 @@
+case,observed,original,local,observed_minus_original,observed_minus_local
+H70_R1.4,0.112810,0.148731,0.153806,-0.035921,-0.040995
+H102_R1.4,0.284517,0.369836,0.370431,-0.085320,-0.085915
+H102_R1_retrospective,1.002186,1.413174,1.356684,-0.410987,-0.354498

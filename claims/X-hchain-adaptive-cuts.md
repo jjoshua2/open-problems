@@ -2,7 +2,7 @@
 item: X-hchain-adaptive-cuts
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-26T16:59Z
 branch: research/hchain-transfer-14
 ---

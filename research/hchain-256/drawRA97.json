@@ -1,0 +1,9 @@
+{
+  "tag": "RA97",
+  "su2_dim": 106,
+  "draws": 1024,
+  "seed": 1947,
+  "unique": 1024,
+  "norm_squared": 0.9999999999999964,
+  "max_relative_probability_error": 1.136868377216225e-13
+}

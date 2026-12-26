@@ -1,0 +1,16 @@
+{
+  "tag": "PA97",
+  "fidelity": 0.9988107848744614,
+  "sum_squares": 974074,
+  "peak": 106,
+  "tensor_bytes": 3216800,
+  "sz_coefficients": 1365462,
+  "norm_squared": 1.0000000000000013,
+  "spin_squared": -3.330669073875465e-16,
+  "max_sz_dim": 244,
+  "max_block": 38,
+  "max_charge_offset": 4,
+  "max_twosz": 4,
+  "pack_covers_all": true,
+  "balanced_path_fraction": 0.013143373468968919
+}
