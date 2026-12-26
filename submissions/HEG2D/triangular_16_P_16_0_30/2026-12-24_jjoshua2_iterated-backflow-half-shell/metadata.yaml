@@ -2,7 +2,7 @@ system: "Iterated backflow with a half-filled shell"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
-ai_model: "FILL IN"
+ai_model: "Claude"
 harness: "Claude Code"
 instance: "HEG2D/triangular_16_P_16_0_30"
 energy_per_site: -0.03202187
