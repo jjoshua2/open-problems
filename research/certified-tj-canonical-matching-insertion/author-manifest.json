@@ -1,0 +1,43 @@
+{
+  "status": "author candidate; independent audit required; no public or registry claim",
+  "scope": "actual six finite J=.4 O plus generic compatible TDL sequence; 77 finite strict vs stronger old entropy construction, 15/21 generic rounded positive, all fixed T theorem",
+  "files": {
+    "README.md": "4fb2f415a2fb3bb42b9f125702b5c43726f2a6c8",
+    "verify.js": "383d99a4039391f6bf77ac4fd27256172e768413",
+    "car.js": "82314adf869ac32471c83502ff5723a89890ecb1",
+    "rows.json": "38abed7e06dab5c57bd64678eeb6c9f99e39a2fd",
+    "car_rows.json": "b9c82605e115bea54eea546548c37a05764f052a",
+    "source.json": "21f13a4b65b01fb96753c5a07f2bfb77dc5b8128",
+    "anchors.json": "74f2a0d2db6d4122182c2bb0e93bfa9dd7466aa2"
+  },
+  "readback": [
+    [
+      "README.md",
+      true
+    ],
+    [
+      "verify.js",
+      true
+    ],
+    [
+      "car.js",
+      true
+    ],
+    [
+      "rows.json",
+      true
+    ],
+    [
+      "car_rows.json",
+      true
+    ],
+    [
+      "source.json",
+      true
+    ],
+    [
+      "anchors.json",
+      true
+    ]
+  ]
+}
