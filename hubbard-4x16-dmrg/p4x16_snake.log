@@ -1,0 +1,4 @@
+Hubbard/rectangular-4x16_64_P_28_8 P electrons 56 mean bond length 4.5 cut 10
+Hubbard/rectangular-4x16_64_P_28_8 snake D=50 E=-44.13759755 E/N=-0.689649962 dw=3.69e-03 sweeps=18 8s
+Hubbard/rectangular-4x16_64_P_28_8 snake D=100 E=-45.46211068 E/N=-0.710345479 dw=1.85e-03 sweeps=6 9s
+Hubbard/rectangular-4x16_64_P_28_8 snake D=200 E=-46.59566193 E/N=-0.728057218 dw=1.03e-03 sweeps=6 53s

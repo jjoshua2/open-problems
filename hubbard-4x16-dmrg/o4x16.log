@@ -1,0 +1,5 @@
+Hubbard/rectangular-4x16_64_O_28_8 O electrons 56 mean bond length 2.6666666666666665 cut 5
+Hubbard/rectangular-4x16_64_O_28_8 col D=50 E=-39.23829323 E/N=-0.613098332 dw=4.41e-03 sweeps=18 6s
+Hubbard/rectangular-4x16_64_O_28_8 col D=100 E=-40.66939821 E/N=-0.635459347 dw=1.35e-03 sweeps=6 7s
+Hubbard/rectangular-4x16_64_O_28_8 col D=200 E=-41.72424468 E/N=-0.651941323 dw=8.51e-04 sweeps=6 41s
+Hubbard/rectangular-4x16_64_O_28_8 col D=400 E=-42.76821202 E/N=-0.668253313 dw=4.86e-04 sweeps=6 317s
