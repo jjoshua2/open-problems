@@ -5,3 +5,15 @@ t-J 6x6, 4 holes: states 519,815  E -20.73831  linear -20.96195  p=1.18 -20.9228
 t-J 6x6, 4 holes: states 815,1286  E -20.80246  linear -21.15541  p=1.18 -21.09697
 Hubbard 3x4 U=8 5+5: states 105,160  E -7.95426  linear -8.09569  p=1.18 -8.06925
 Hubbard 3x4 U=8 5+5: states 160,240  E -7.99964  linear -8.03703  p=1.18 -8.02884
+Fri Dec 25 16:55:57 EST 2026 J1J2 5x6
+
+Fri Dec 25 22:40 EST - CONSISTENCY TEST PROTOCOL (committed before any chi>1286 measurement on 6x6)
+Question: committed pair predictions for tJ 6x6 disagree with omega-universality:
+  pair(815,1286) p=1.18 -> E0 -21.09697 implies omega~1.0-1.1 (flat), vs validated systems omega 3.3-3.7 at rel gap 1.5-3e-3.
+  If omega~3.5 instead, E0 ~ -20.89, near the chi1000-multiplet reference itself (-20.88666).
+Test: extend 6x6 multiplet ramp (550, 700) with exact (E,var) at each. For each new point:
+  predicted: gap_new/gap_1286 = (var_new/var_1286)^1.18 using committed E0=-21.09697, gap1286=0.29451
+  i.e. E_pred(chi) = -21.09697 + 0.29451*(var_new/0.305104)^1.18
+  PASS if measured E within +-15% of the predicted remaining-gap curve AND local exponent ln(g1/g2)/ln(v1/v2) in [0.9,1.5] under best-fit E0.
+  FAIL clearly discriminates: if measured points sit far above the curve (omega-universality), the fixed-exponent two-point extrapolation OVEREXTRAPOLATES on 2D-like 6x6 - the method then needs the exponent fitted per-system or an omega prior, and the Hubbard 3x4 success is system-specific luck.
+Same protocol for tJ 4x8 (committed E0 -18.95488 pair 750,1226; gap1286... use pair values) and J1J2 6x5 (no reference; pure curve-shape test).
