@@ -1,0 +1,16 @@
+{
+  "author": "95d07696bab12836bc2ad6714b310b621677b86c",
+  "verdict": "PASS credited archival reconciliation",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "9b10c22ce68fec883124695fbdebac64c1f8845e",
+    "unpack.js": "a35dc1abbea3342473476d7f12ad30c6d0567dd8",
+    "sha256.js": "d7e26e49d16aec9f34f177ca627445c352dfd467",
+    "archive-hashes.json": "e67b2c65cf1ebd44067c6347ceb1e3ec413cae1b",
+    "audit-archive.json": "0f06c441089338a26d4a64ff8c775f6278e70e2b",
+    "alternate-radial.js": "5315d0e07f4bbaa5ac1bb6d97ea846ba0a092992",
+    "radial-results.json": "bf7086a338a46b329879441ececce2ff616c1ad4",
+    "alternate-reconcile.js": "95f01db7681c321b76b62af48a17fc896022755c",
+    "reconciliation.json": "399bd08896b93db1e2c8c9e95766896ddfb02c1f",
+    "source-readback.json": "4cb914db4a19efde409b411cd54217a97f52654d"
+  }
+}

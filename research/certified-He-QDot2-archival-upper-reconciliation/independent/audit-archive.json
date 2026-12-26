@@ -1,0 +1,16 @@
+[
+  {
+    "archive": "3fc2f70cfc707d8a20228b29874d869af10f302e",
+    "sha256": "df15823576e269b450a148eb2f5148560c592f1b433ef58409c463e253296b41",
+    "files": 7,
+    "manifestMatches": 6,
+    "snippets": 7
+  },
+  {
+    "archive": "53f2cf360f702a72e753c13a4027b602e3a211ca",
+    "sha256": "a79a26ba7a682ae9d10fdc67454b9d9280dd6f0491a1d8105086a5f90c31aa37",
+    "files": 9,
+    "manifestMatches": 0,
+    "snippets": 9
+  }
+]
