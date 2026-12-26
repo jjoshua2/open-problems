@@ -1,0 +1,7 @@
+ckpt_square_16_O_h2_J0.4_nh4.npz nh 4 width 32 step 1500 E -8.69665258 var 5.07481e-01 overlap2 0.443629
+ckpt_cont_lr05.npz nh 4 width 32 step 2190 E -8.73167932 var 4.36863e-01 overlap2 0.460581
+ckpt_nh8.npz nh 8 width 48 step 2550 E -8.74717722 var 3.35339e-01 overlap2 0.422419
+ckpt_sup8.npz nh 8 width 48 step 1 E -7.83139502 var 1.80060e+00 overlap2 0.050633
+ckpt_sup8b.npz nh 8 width 48 step 20 E -8.08152305 var 1.84269e+00 overlap2 0.243923
+ckpt_sup8c.npz nh 8 width 48 step 70 E -8.01738712 var 2.62193e+00 overlap2 0.470856
+ckpt_sup8d.npz nh 8 width 48 step 25 E -8.27698636 var 1.91393e+00 overlap2 0.530638

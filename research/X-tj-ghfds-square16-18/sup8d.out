@@ -1,0 +1,15 @@
+init from ckpt_nh8.npz
+step 1 overlap2 0.436648 E -8.63242063 t 13s
+step 5 overlap2 0.427530 E -8.36647679 t 37s
+step 10 overlap2 0.481158 E -8.31327042 t 64s
+step 15 overlap2 0.497598 E -8.21317778 t 91s
+step 20 overlap2 0.517107 E -8.22119089 t 119s
+step 25 overlap2 0.530638 E -8.27698636 t 149s
+step 30 overlap2 0.547938 E -8.28460059 t 179s
+step 35 overlap2 0.571097 E -8.29783950 t 210s
+step 40 overlap2 0.577115 E -8.30576885 t 239s
+step 45 overlap2 0.582922 E -8.30354939 t 267s
+step 50 overlap2 0.601870 E -8.32444367 t 297s
+step 55 overlap2 0.609378 E -8.29370222 t 327s
+step 60 overlap2 0.609607 E -8.28344600 t 354s
+done

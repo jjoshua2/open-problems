@@ -15,6 +15,7 @@ ap.add_argument("--steps", type=int, default=3000)
 ap.add_argument("--lr", type=float, default=0.02)
 ap.add_argument("--ns", type=int, default=2048)
 ap.add_argument("--tag", default="sup")
+ap.add_argument("--init", default="")
 ap.add_argument("--minutes", type=float, default=8)
 a = ap.parse_args()
 name = "square_16_O_h2_J0.4"
@@ -29,6 +30,11 @@ w, v, h = T.free_orbitals(inst, cl)
 nh = a.nh
 p = G.init_params(jax.random.PRNGKey(0), n, nu, nd, nh, a.width, v[:, :nu], v[:, :nd], scale=1e-2)
 f1, fb = G.make_logpsi(n, nu, nd, nh)
+if a.init:
+    d = np.load(a.init)
+    leaves0, td0 = jax.tree.flatten(p)
+    p = jax.tree.unflatten(td0, [jnp.asarray(d[f"p{i}"]) for i in range(len(leaves0))])
+    print("init from", a.init, flush=True)
 sgn_gs = np.sign(gs)
 ab_gs = np.abs(gs)
 
@@ -91,7 +97,7 @@ for step in range(1, a.steps + 1):
         new.append(jnp.asarray(np.asarray(l) + a.lr * mh / (np.sqrt(vh) + 1e-8)))
     p = jax.tree.unflatten(jax.tree.structure(p), new)
     leaves = jax.tree.leaves(p)
-    if step % 100 == 0 or step == 1:
+    if step % 5 == 0 or step == 1:
         ov, E = report(p)
         print(f"step {step} overlap2 {ov:.6f} E {E:.8f} t {time.time()-t0:.0f}s", flush=True)
         if ov > best:
