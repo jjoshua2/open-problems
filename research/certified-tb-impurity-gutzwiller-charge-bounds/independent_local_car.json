@@ -1,0 +1,54 @@
+[
+  {
+    "optionalSelf": false,
+    "ordered": false,
+    "minima": [
+      0,
+      0,
+      11,
+      33,
+      86,
+      150,
+      225
+    ]
+  },
+  {
+    "optionalSelf": false,
+    "ordered": true,
+    "minima": [
+      0,
+      0,
+      7,
+      25,
+      82,
+      150,
+      225
+    ]
+  },
+  {
+    "optionalSelf": true,
+    "ordered": false,
+    "minima": [
+      0,
+      -8,
+      -5,
+      9,
+      70,
+      142,
+      225
+    ]
+  },
+  {
+    "optionalSelf": true,
+    "ordered": true,
+    "minima": [
+      0,
+      -8,
+      -5,
+      9,
+      70,
+      142,
+      225
+    ]
+  }
+]
