@@ -1,0 +1,14 @@
+{
+  "scope": "Independent exact PASS NaH actual finite continuum lower; nine exact chosen-cut method ceilings",
+  "author": "6abdae8de115c02fc1b640f3ecc5beaed482ffc2",
+  "prior": "30b3eb9bbb0184efc8359102258ace35671e0b31",
+  "priorAlternate": "6986f8d63f71061773df164477c364ea4fb45441",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "774b8fe4d192022685ca251921bd343341dfa8eb",
+    "alternate-IMS.js": "711c72b83bea871c9e479402adbbd66bc4efba81",
+    "alternate-IMS-rows.json": "0d7ddb0c77f0a96a2bd5176ebb57b5f963176018",
+    "alternate-core-rows.json": "25216acd44f9f12e1900654a5d03300c8bcd5a5b",
+    "source-comparators.json": "d220d948b3f1feb375936e9591b6b0e7b9d5397b",
+    "screen-replay.json": "236e3e316379a40463027a285f1c5418ac1135c5"
+  }
+}

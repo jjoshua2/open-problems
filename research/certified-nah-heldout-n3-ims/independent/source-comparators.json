@@ -1,0 +1,449 @@
+{
+  "source": [
+    {
+      "id": "HLi-R4.151_q0_s0_none",
+      "sha": "906cd54b0b2bd4d18f0bb3c036781ede4e20d474",
+      "coords": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "4.151"
+        ]
+      ],
+      "params": {
+        "formula": "HLi",
+        "name": "Lithium hydride",
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 2,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "Li",
+            "r": [
+              0,
+              0,
+              4.151
+            ]
+          }
+        ],
+        "geometry_source": "Nat. Commun. 15, 5214, Supplementary Data Tables (Lithium hydride), bond length 4.151 a0 as printed"
+      }
+    },
+    {
+      "id": "HLi-R3.015_q0_s0_none",
+      "sha": "bb6aa18f8d057249c35cd2ca1334be6996c28f61",
+      "coords": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "3.015"
+        ]
+      ],
+      "params": {
+        "formula": "HLi",
+        "name": "LiH",
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 2,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "Li",
+            "r": [
+              0,
+              0,
+              3.015
+            ]
+          }
+        ],
+        "geometry_source": "arXiv:1909.02487 (PRR 2, 033429): bond length 3.015 a0 (Table II)"
+      }
+    },
+    {
+      "id": "CH-R2.13713_q1_s0_none",
+      "sha": "d0e5e2d46b64f43a9f0e835b9392848f413ecea4",
+      "coords": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "2.1371290687931195",
+          "0",
+          "0"
+        ]
+      ],
+      "params": {
+        "formula": "CH",
+        "name": "CH+",
+        "charge": 1,
+        "N_up": 3,
+        "N_dn": 3,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "C",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              2.1371290687931195,
+              0,
+              0
+            ]
+          }
+        ],
+        "geometry_source": "Nat. Commun. 14, 274, Supplementary Table I (ångström, converted × 1/0.52917721092, unrounded): CH+ C           (0.00000, 0.00000, 0.00000) H           (1.13092, 0.00000, 0.00000)"
+      }
+    },
+    {
+      "id": "CO-R2.14209_q0_s0_none",
+      "sha": "e680693caa2fbc9e885e54758b4a6ae07aba551a",
+      "coords": [
+        [
+          "0",
+          "0",
+          "-1.249420773148059"
+        ],
+        [
+          "0",
+          "0",
+          "0.8926669369959194"
+        ]
+      ],
+      "params": {
+        "formula": "CO",
+        "name": "CO",
+        "charge": 0,
+        "N_up": 7,
+        "N_dn": 7,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "C",
+            "r": [
+              0,
+              0,
+              -1.249420773148059
+            ]
+          },
+          {
+            "el": "O",
+            "r": [
+              0,
+              0,
+              0.8926669369959194
+            ]
+          }
+        ],
+        "geometry_source": "Nat. Commun. 14, 274, Supplementary Table I (ångström, converted × 1/0.52917721092, unrounded): CO C        (0.000000, 0.000000, -0.661165) O        (0.000000, 0.000000, 0.472379)"
+      }
+    },
+    {
+      "id": "CO-R2.173_q0_s0_none",
+      "sha": "3a4dc99244f65458dd1bc9f04a0f3ce20eb19862",
+      "coords": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "2.173"
+        ]
+      ],
+      "params": {
+        "formula": "CO",
+        "name": "CO",
+        "charge": 0,
+        "N_up": 7,
+        "N_dn": 7,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "C",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "O",
+            "r": [
+              0,
+              0,
+              2.173
+            ]
+          }
+        ],
+        "geometry_source": "arXiv:1909.02487 (PRR 2, 033429): bond length 2.173 a0 (Table II)"
+      }
+    },
+    {
+      "id": "HNa-R3.56667_q0_s0_none",
+      "sha": "77e376125bdfa2d266953a32c8872325023ee00f",
+      "coords": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "3.566669087504098"
+        ]
+      ],
+      "params": {
+        "formula": "HNa",
+        "name": "NaH",
+        "charge": 0,
+        "N_up": 6,
+        "N_dn": 6,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "Na",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              3.566669087504098
+            ]
+          }
+        ],
+        "geometry_source": "CCCBDB Release 22 experimental geometry for NaH (sodium hydride) (cccbdb.nist.gov/expgeom2x.asp, formula NaH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Na (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.8874)"
+      }
+    },
+    {
+      "id": "HMg-R3.26866_q0_s1_none",
+      "sha": "5f59fd1c40beb79fad857f1dbb86a1dfe18be4f5",
+      "coords": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "3.2686592776601873"
+        ]
+      ],
+      "params": {
+        "formula": "HMg",
+        "name": "MgH",
+        "charge": 0,
+        "N_up": 7,
+        "N_dn": 6,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "Mg",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              3.2686592776601873
+            ]
+          }
+        ],
+        "geometry_source": "CCCBDB Release 22 experimental geometry for MgH (magnesium monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula MgH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Mg (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.7297)"
+      }
+    },
+    {
+      "id": "AlH-R3.11389_q0_s0_none",
+      "sha": "7bb60c0e03d109e7c1083bbf8930e34645fa8d2d",
+      "coords": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "3.113890708058309"
+        ]
+      ],
+      "params": {
+        "formula": "AlH",
+        "name": "AlH",
+        "charge": 0,
+        "N_up": 7,
+        "N_dn": 7,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "Al",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              3.113890708058309
+            ]
+          }
+        ],
+        "geometry_source": "CCCBDB Release 22 experimental geometry for AlH (aluminum monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula AlH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Al (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.6478)"
+      }
+    },
+    {
+      "id": "ClH-R2.40864_q0_s0_none",
+      "sha": "9fb9ce2dd1fc787804eae8f0100f9696542543e7",
+      "coords": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "2.4086449183706278"
+        ]
+      ],
+      "params": {
+        "formula": "ClH",
+        "name": "HCl",
+        "charge": 0,
+        "N_up": 9,
+        "N_dn": 9,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "Cl",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              2.4086449183706278
+            ]
+          }
+        ],
+        "geometry_source": "CCCBDB Release 22 experimental geometry for HCl (Hydrogen chloride) (cccbdb.nist.gov/expgeom2x.asp, formula HCl; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Cl (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.2746)"
+      }
+    },
+    {
+      "id": "FH-R1.7325_q0_s0_none",
+      "sha": "36ee9122741ccba918382d8c3719dda8f2076e3a",
+      "coords": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1.7325009110012486"
+        ]
+      ],
+      "params": {
+        "formula": "FH",
+        "name": "HF",
+        "charge": 0,
+        "N_up": 5,
+        "N_dn": 5,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "F",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              1.7325009110012486
+            ]
+          }
+        ],
+        "geometry_source": "CCCBDB Release 22 experimental geometry for HF (Hydrogen fluoride) (cccbdb.nist.gov/expgeom2x.asp, formula HF; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: F (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 0.9168)"
+      }
+    }
+  ],
+  "live": {
+    "sha": "125ab62ee072f158709f160c659c4ec33f8d9db5",
+    "rows": [
+      "Molecule/HLi-R4.151_q0_s0_none,-10509177429/4000000000,-10509177429/1000000000,-2.62729435725,-10.509177429,4,MOLECULE-SQUARED-RADIUS-HETERO45,\"ready, original exact continuum proof; independently audited\",45 stronger heteronuclear continuum bounds (2026-12-25 UTC),6878,2,39e91a773b98b13fffe372340b532fb7a02aa15c,https://github.com/jjoshua2/open-problems/blob/48461e2a7d6cd1c907c86fff5e821a0324c781cb/CERTIFIED_LOWER_BOUNDS.md#L6878",
+      "Molecule/HLi-R3.015_q0_s0_none,-5230608578773/2000000000000,-5230608578773/500000000000,-2.6153042893865,-10.461217157546,4,MOLECULE-SQUARED-RADIUS-HETERO45,\"ready, original exact continuum proof; independently audited\",45 stronger heteronuclear continuum bounds (2026-12-25 UTC),6861,2,39e91a773b98b13fffe372340b532fb7a02aa15c,https://github.com/jjoshua2/open-problems/blob/48461e2a7d6cd1c907c86fff5e821a0324c781cb/CERTIFIED_LOWER_BOUNDS.md#L6861",
+      "Molecule/CH-R2.13713_q1_s0_none,-159197626920427123898010937280420001733/16886840319665102103198336000000000000,-159197626920427123898010937280420001733/2814473386610850350533056000000000000,-9.427318782367946,-56.563912694207666,6,MOLECULE-SHELL-IMS-SYNERGY,\"ready, original rigorous continuum floor\",Capped shell and multiple-region IMS molecular synergy (2026-12-25 UTC),4807,2,39e91a773b98b13fffe372340b532fb7a02aa15c,https://github.com/jjoshua2/open-problems/blob/48461e2a7d6cd1c907c86fff5e821a0324c781cb/CERTIFIED_LOWER_BOUNDS.md#L4807",
+      "Molecule/CO-R2.14209_q0_s0_none,-78111014030019/7000000000000,-78111014030019/500000000000,-11.158716290002713,-156.222028060038,14,MOLECULE-SQUARED-RADIUS-HETERO2,\"ready, original exact continuum proof; independently audited\",Two heteronuclear exact continuum transfers (2026-12-25 UTC),6757,5,39e91a773b98b13fffe372340b532fb7a02aa15c,https://github.com/jjoshua2/open-problems/blob/48461e2a7d6cd1c907c86fff5e821a0324c781cb/CERTIFIED_LOWER_BOUNDS.md#L6757",
+      "Molecule/CO-R2.173_q0_s0_none,-22326747657943/2000000000000,-156287233605601/1000000000000,-11.1633738289715,-156.287233605601,14,MOLECULE-SQUARED-RADIUS-HETERO45,\"ready, original exact continuum proof; independently audited\",45 stronger heteronuclear continuum bounds (2026-12-25 UTC),6855,5,39e91a773b98b13fffe372340b532fb7a02aa15c,https://github.com/jjoshua2/open-problems/blob/48461e2a7d6cd1c907c86fff5e821a0324c781cb/CERTIFIED_LOWER_BOUNDS.md#L6855",
+      "Molecule/HNa-R3.56667_q0_s0_none,-39522488292628517215669690036897713049/2218432351030703097081311520000000000,-39522488292628517215669690036897713049/184869362585891924756775960000000000,-17.815503039462087,-213.78603647354507,12,MOLECULE-SHELL-IMS-SYNERGY,\"ready, original rigorous continuum floor\",Capped shell and multiple-region IMS molecular synergy (2026-12-25 UTC),4874,4,39e91a773b98b13fffe372340b532fb7a02aa15c,https://github.com/jjoshua2/open-problems/blob/48461e2a7d6cd1c907c86fff5e821a0324c781cb/CERTIFIED_LOWER_BOUNDS.md#L4874",
+      "Molecule/HMg-R3.26866_q0_s1_none,-599626873970320853715537050527150037429/30223339731845058607963827400000000000,-599626873970320853715537050527150037429/2324872287065004508304909800000000000,-19.839861487528438,-257.9181993378697,13,MOLECULE-SHELL-IMS-SYNERGY,\"ready, original rigorous continuum floor\",Capped shell and multiple-region IMS molecular synergy (2026-12-25 UTC),4870,3,39e91a773b98b13fffe372340b532fb7a02aa15c,https://github.com/jjoshua2/open-problems/blob/48461e2a7d6cd1c907c86fff5e821a0324c781cb/CERTIFIED_LOWER_BOUNDS.md#L4870",
+      "Molecule/AlH-R3.11389_q0_s0_none,-15518121982407804763861708681558996543/707569826498044850353668200000000000,-15518121982407804763861708681558996543/50540701892717489310976300000000000,-21.931576787567668,-307.0420750259474,14,MOLECULE-SHELL-IMS-SYNERGY,\"ready, original rigorous continuum floor\",Capped shell and multiple-region IMS molecular synergy (2026-12-25 UTC),4703,4,39e91a773b98b13fffe372340b532fb7a02aa15c,https://github.com/jjoshua2/open-problems/blob/48461e2a7d6cd1c907c86fff5e821a0324c781cb/CERTIFIED_LOWER_BOUNDS.md#L4703",
+      "Molecule/ClH-R2.40864_q0_s0_none,-997503893082434237282406105335307233719/32341314719358610724428956000000000000,-997503893082434237282406105335307233719/1796739706631033929134942000000000000,-30.843022361281935,-555.1744025030748,18,MOLECULE-SHELL-IMS-SYNERGY,\"ready, original rigorous continuum floor\",Capped shell and multiple-region IMS molecular synergy (2026-12-25 UTC),4851,3,39e91a773b98b13fffe372340b532fb7a02aa15c,https://github.com/jjoshua2/open-problems/blob/48461e2a7d6cd1c907c86fff5e821a0324c781cb/CERTIFIED_LOWER_BOUNDS.md#L4851",
+      "Molecule/FH-R1.7325_q0_s0_none,-14919431154740116419396189366950652158197/1096011221044930696772314620000000000000,-14919431154740116419396189366950652158197/109601122104493069677231462000000000000,-13.612480299714464,-136.12480299714466,10,MOLECULE-SHELL-IMS-SYNERGY,\"ready, original rigorous continuum floor\",Capped shell and multiple-region IMS molecular synergy (2026-12-25 UTC),4854,3,39e91a773b98b13fffe372340b532fb7a02aa15c,https://github.com/jjoshua2/open-problems/blob/48461e2a7d6cd1c907c86fff5e821a0324c781cb/CERTIFIED_LOWER_BOUNDS.md#L4854"
+    ]
+  }
+}

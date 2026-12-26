@@ -1,0 +1,16 @@
+{
+  "scope": "prospective heldout transfer of BeO n3 IMS; no outcomes examined",
+  "ids": [
+    "HLi-R4.151_q0_s0_none",
+    "HLi-R3.015_q0_s0_none",
+    "CH-R2.13713_q1_s0_none",
+    "CO-R2.14209_q0_s0_none",
+    "CO-R2.173_q0_s0_none",
+    "HNa-R3.56667_q0_s0_none",
+    "HMg-R3.26866_q0_s1_none",
+    "AlH-R3.11389_q0_s0_none",
+    "ClH-R2.40864_q0_s0_none",
+    "FH-R1.7325_q0_s0_none"
+  ],
+  "rule": "exact same halfspace IMS, n3 inverse-pair block weights t1=3/20,t2=1/40 fixed for all charges; uniform core-n3 coefficient, cross rank5 radius6.1/Z. Numerical gate: choose c,w on 1/8 bohr grid with 0<c-w<c+w<R; maximize full approximate all-species/count minimum with cross reserve; ties smaller c then w. Exact certify local core targets floor(100*estimate)/100-0.01; must gain ≥0.1 Ha against current exact ledger to qualify. All chosen nonwins retained, no cut optimization beyond fixed grid, geometry raw decimal not filename. Existing official cases only; no user active claims."
+}

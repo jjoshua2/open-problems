@@ -7455,3 +7455,12 @@ Exact full continuum dilation at fixed neutral H chain length, unit geometry and
 | Molecule/BeO-R6.515_q0_s2_none | -15266069/1500000 Ha/e | -15266069/125000 | MOLECULE-N3-IMS-CROSS-RESERVE | ready; independently audited full continuum fixed species lower; exact regional and cross Coulomb reserve |
 | Molecule/BeO-R6.015_q0_s2_none | -1560013/150000 Ha/e | -1560013/12500 | MOLECULE-N3-IMS-CROSS-RESERVE | ready; independently audited full continuum fixed species lower; exact regional and cross Coulomb reserve |
 | Molecule/BeO-R5.515_q0_s2_none | -63969217/6000000 Ha/e | -63969217/500000 | MOLECULE-N3-IMS-CROSS-RESERVE | ready; independently audited full continuum fixed species lower; exact regional and cross Coulomb reserve |
+
+
+## Predeclared NaH n3 IMS cross-reserve continuum heldout lower improvement
+
+[Author proof](research/certified-nah-heldout-n3-ims/README.md), [independent PASS](research/certified-nah-heldout-n3-ims/independent/INDEPENDENT_AUDIT.md), [predeclared selection](research/certified-nah-heldout-n3-ims/preregistered_selection.json). One of ten actual heldout heteronuclear all-electron fixed-species geometries improves: NaH 6↑6↓ exact R3.566669087504098 bohr, c19/8,w5/8. Total lower −211.351215 Ha improves own active by2.43482147, matched cross reserve improves .480068 Ha (relaxed minimizing H core count switches2→0, not actual population). Nine other fixed selected cuts exact surrogate ceiling nonwins via concrete diagonal core/count witnesses, not actual energy uppers or whole family obstruction. Exact full continuum radial/IMS, all species counts, source pin/live, no global record, chemical charge or phase inference.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/HNa-R3.56667_q0_s0_none | -14090081/800000 Ha/e | -42270243/200000 | MOLECULE-N3-IMS-CROSS-RESERVE | ready; independently audited full continuum fixed species heldout lower |
