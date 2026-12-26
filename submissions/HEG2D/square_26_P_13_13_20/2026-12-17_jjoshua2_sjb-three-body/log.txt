@@ -1,3 +1,20 @@
 paired_result gain_uHa_e=9.535429929673985 se=4.159373200016766
 E_claim_uHa_e=-46346.020429929675 sigma_uHa_e=9.02377135221287
 gates={"compression": {"0.08": {"max": -2820.0902432130047, "mean": -2909.450821252731, "frac_pos": 0.0}, "0.3": {"max": -1000.2588861293221, "mean": -1042.6337372358068, "frac_pos": 0.0}, "0.5": {"max": -431.75152554187383, "mean": -469.5864025372404, "frac_pos": 0.0}, "0.7": {"max": -136.49061995533503, "mean": -163.6395742576938, "frac_pos": 0.0}, "0.85": {"max": -29.769361808732253, "mean": -44.672270310728805, "frac_pos": 0.0}, "0.95": {"max": -1.28042748289623, "mean": -6.895508963269421, "frac_pos": 0.0}}, "export": {"custom_calls": ["lapack_dgetrf_ffi"], "has_asinh": false, "compile_s": 1.5, "check_exported_vjp2": "PASS"}, "parity": 1.0658141036401503e-13, "params_sha256": "d09eba20d99835c76c04a8f48f42d232daf73155dd573788d39452ba3f968e58"}
+
+=== Updated stated energy 2026-12-26: Q-04 two full verifier runs ===
+Claim X-refit-26b20-verifier-muse on research-index before work (Muse, Muse Spark 1.3), claim commit b369399.
+Metadata-first check: entry quoted anchored own-sampler estimate -46346.02 +- 9.02 uHa/e, samples 1152.
+Q-04 full-checks log (log/2026-12-23-Q-04-full-checks-Claude.md on research-index):
+two full official verifier v1.14.3 runs, 65536 samples each, combined
+-46340.98 +- 1.40 uHa/e, passes, largest R-hat 1.0133, seeds differ 0.0 sigma,
+crowded starts clear, 106.7 uHa/e below listed patunz -46234.32.
+Fast inner-loop kernel as described in Q-04 log, digit-identical where both
+exist; verifier RNG/Coulomb/statistics/gates unchanged.
+Checkpoint sha256 verified d09eba20d99835c76c04a8f48f42d232daf73155dd573788d39452ba3f968e58;
+state.py sha256 96d81ba84bf5b1918cfc1e5d0425a0d489a304a15d809d5137e8bea54f0ec12c.
+Smoothness pre-screen: (r-Lc)^3 pair/backflow cutoffs at Lc=L/2,
+(1-r^2/Lc^2)^3 three-body cutoff, (1-t)^3 angular cutoff at 3 rs, cos shells,
+sin-periodic AGP; no MIC kink, no erf/asinh. kinetic_paths/compression pass in Q-04 runs.
+No --second per tiered rule (margin >>3 sigma, tails/modes not warned).
+State/checkpoint unchanged; only stated energy updated to verifier energy.
