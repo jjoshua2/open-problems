@@ -1,0 +1,21 @@
+Instance Hchain/chain_4_O_R10_none state: free-atom 1s determinants + pair factor a=-0.8 L=1.5
+Pinned code 25a82d9d972afb2943ea7c21c8d3d416fc306d4f q17-hchain/state.py sha256 f13f493a5c21510bf3e9a8d9e9554c927ff9bfa6fbdc50167220e797216a3033
+Checkpoint params_chain_4_O_R10_none.npz sha256 1b871b802004b4ce9c6a33d70724ded445357c834df2a0c6286cd78bc4d46931 (matches PR #235 metadata)
+Official verifier v1.14.3 main 83528b6fd8fe40032b6ff8f5d33c30b8a3db42be, QMBL_CHILD_SANDBOX=0 (VM cannot unshare /proc; pinned code only)
+
+[hydrogen] Hchain/chain_4_O_R10_none: all-electron Gaussian Metropolis, 512 chains, 50 moves per sample, budget 262144 samples; seed 1
+[score] E/atom -0.49999935 +- 2e-06 Ha, status pass, qualified True
+[hydrogen] Hchain/chain_4_O_R10_none: one-electron Gaussian Metropolis, 512 chains, 50 moves per sample, budget 262144 samples; seed 2 (--second)
+[score] E/atom -0.50000206 +- 2.3e-06 Ha, status pass, qualified True
+
+[hydrogen] Hchain/chain_4_O_R10_none: all-electron Gaussian Metropolis, 512 chains, 50 moves per sample, budget 1048576 samples; seed 11
+[score] E/atom -0.50000307 +- 1e-06 Ha, status pass, qualified True
+  exact: -0.5000030745767291 +- 1.0486720922343833e-06, all gates pass incl kinetic_paths/compression/antisymmetry
+[hydrogen] Hchain/chain_4_O_R10_none: one-electron Gaussian Metropolis, 512 chains, 50 moves per sample, budget 1048576 samples; seed 12 (--second)
+[score] E/atom -0.50000122 +- 1e-06 Ha, status pass, qualified True
+  exact: -0.500001221384063 +- 1.0176145314354195e-06, all gates pass incl kinetic_paths/compression/antisymmetry
+
+Combined full pair: -0.5000021201320602 +- 7.302951087038188e-07 Ha/atom (2097152 samples)
+Listed variational FermiNet: -0.4999977(6) Ha/atom; margin 4.42 uHa/atom, 4.7 combined sigma.
+PR #235 own sampling: -0.5000020312 +- 3.897e-07 Ha/atom, consistent.
+New PR superseding #235; old PR untouched. QMBL re-measurement decides.
