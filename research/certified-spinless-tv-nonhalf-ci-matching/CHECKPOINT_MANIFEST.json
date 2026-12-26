@@ -1,0 +1,13 @@
+{
+  "scope": "checkpoint before HEG audit, preliminary author-only",
+  "files": {
+    "CI-trials.json": "84ccc91f19a3443c05872ad18f8847335befeb3d",
+    "V10-tile-trial.json": "cb07f013be00371356df31119a2fb54fee1c20c2",
+    "verify-uppers.py": "aa75ab61942f877b0db067c89d7c0d3ea6c2747d",
+    "CI-proposal.py": "c8473cbe42d121536f1bf94e87ac9f5e1960f2af",
+    "tile-proposal.py": "3941db5b0e371a5ed6b75a7c4035b2a61520fe1b",
+    "physical-preliminary.py": "99ceb620c372f8143e22a8d2800dd180ce45cc14",
+    "physical-preliminary-rows.json": "cb8bfa88139eead0118d8bb5040404fbdd824bc6"
+  },
+  "verifier": "All 4 CI exact literal ordered-q CAR replay and V10 tile literal72 geometry PASS. No independently audited upper/physical claims yet. Preliminary physical columns Cmin,Cmax,PPT,density deficit,rho-staggered NN sign lower; pending full scope and matching entropy extension."
+}

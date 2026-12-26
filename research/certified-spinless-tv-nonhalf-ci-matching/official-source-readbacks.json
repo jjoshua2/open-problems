@@ -1,0 +1,196 @@
+[
+  {
+    "path": "data/tV/square_36_P_13_0.01.json",
+    "sha": "0572c3d3cc99396eb8c8e9a4f685f5e47b2c54ea",
+    "live": "0572c3d3cc99396eb8c8e9a4f685f5e47b2c54ea",
+    "instance": "tV/square_36_P_13_0.01",
+    "params": {
+      "Nf": 13,
+      "V": 0.01
+    },
+    "n_sites": 36,
+    "boundary": "P",
+    "comparators": [
+      {
+        "method": "ED",
+        "energy": -27.933405318364226,
+        "sigma": null,
+        "bound_type": "exact"
+      },
+      {
+        "method": "VMC",
+        "energy": -27.933406617812544,
+        "sigma": 0.000004794376639741114,
+        "bound_type": "variational"
+      },
+      {
+        "method": "VMC",
+        "energy": -27.93340599860148,
+        "sigma": 0.000009830457944288756,
+        "bound_type": "variational"
+      },
+      {
+        "method": "HF",
+        "energy": -27.9333330012,
+        "sigma": null,
+        "bound_type": "variational"
+      },
+      {
+        "method": "VMC",
+        "energy": -27.9331999992,
+        "sigma": 0.0004,
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "path": "data/tV/square_36_P_13_0.1.json",
+    "sha": "2ab81796d94c0d8c975be742a800fea9dc7d5f11",
+    "live": "2ab81796d94c0d8c975be742a800fea9dc7d5f11",
+    "instance": "tV/square_36_P_13_0.1",
+    "params": {
+      "Nf": 13,
+      "V": 0.1
+    },
+    "n_sites": 36,
+    "boundary": "P",
+    "comparators": [
+      {
+        "method": "ED",
+        "energy": -27.340544159534836,
+        "sigma": null,
+        "bound_type": "exact"
+      },
+      {
+        "method": "VMC",
+        "energy": -27.340552854988303,
+        "sigma": 0.000051675701044022145,
+        "bound_type": "variational"
+      },
+      {
+        "method": "VMC",
+        "energy": -27.340544159534552,
+        "sigma": 0.0000031407743965395807,
+        "bound_type": "variational"
+      },
+      {
+        "method": "DMRG",
+        "energy": -27.340535848504246,
+        "sigma": null,
+        "bound_type": "variational"
+      },
+      {
+        "method": "HF",
+        "energy": -27.333333,
+        "sigma": null,
+        "bound_type": "variational"
+      },
+      {
+        "method": "VMC",
+        "energy": -27.33199992,
+        "sigma": 0.001,
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "path": "data/tV/square_36_P_13_1.json",
+    "sha": "17bd519728e14eca7ae6cf91fcd2ab32a85875ac",
+    "live": "17bd519728e14eca7ae6cf91fcd2ab32a85875ac",
+    "instance": "tV/square_36_P_13_1",
+    "params": {
+      "Nf": 13,
+      "V": 1
+    },
+    "n_sites": 36,
+    "boundary": "P",
+    "comparators": [
+      {
+        "method": "ED",
+        "energy": -22.07737235783086,
+        "sigma": null,
+        "bound_type": "exact"
+      },
+      {
+        "method": "VMC",
+        "energy": -22.01792828440506,
+        "sigma": 0.0035860259963217092,
+        "bound_type": "variational"
+      },
+      {
+        "method": "VMC",
+        "energy": -22.074943902768254,
+        "sigma": 0.00023630448270180502,
+        "bound_type": "variational"
+      },
+      {
+        "method": "DMRG",
+        "energy": -22.076147854622903,
+        "sigma": null,
+        "bound_type": "variational"
+      },
+      {
+        "method": "HF",
+        "energy": -21.3333329988,
+        "sigma": null,
+        "bound_type": "variational"
+      },
+      {
+        "method": "VMC",
+        "energy": -21.8499999984,
+        "sigma": 0.01,
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "path": "data/tV/square_36_P_13_10.json",
+    "sha": "a61c40adac5dc49c6039f785b8e5b1d619ed6b95",
+    "live": "a61c40adac5dc49c6039f785b8e5b1d619ed6b95",
+    "instance": "tV/square_36_P_13_10",
+    "params": {
+      "Nf": 13,
+      "V": 10
+    },
+    "n_sites": 36,
+    "boundary": "P",
+    "comparators": [
+      {
+        "method": "ED",
+        "energy": -7.928026240978371,
+        "sigma": null,
+        "bound_type": "exact"
+      },
+      {
+        "method": "VMC",
+        "energy": -6.168047091994237,
+        "sigma": 0.08708582883788366,
+        "bound_type": "variational"
+      },
+      {
+        "method": "VMC",
+        "energy": -7.566606087928786,
+        "sigma": 0.007289486653868896,
+        "bound_type": "variational"
+      },
+      {
+        "method": "DMRG",
+        "energy": -7.924461196776301,
+        "sigma": null,
+        "bound_type": "variational"
+      },
+      {
+        "method": "HF",
+        "energy": -6.90861492,
+        "sigma": null,
+        "bound_type": "variational"
+      },
+      {
+        "method": "VMC",
+        "energy": -7.22999988,
+        "sigma": 0.03,
+        "bound_type": "variational"
+      }
+    ]
+  }
+]

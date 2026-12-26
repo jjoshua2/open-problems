@@ -1,0 +1,99 @@
+{
+  "official": [
+    [
+      "Hubbard/square_64_P_25_-4",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "481695d54cfb5c3c52ad4a5c9d0770d15c993fe0",
+      "481695d54cfb5c3c52ad4a5c9d0770d15c993fe0",
+      true
+    ],
+    [
+      "Hubbard/square_64_P_25_-4",
+      "main",
+      "481695d54cfb5c3c52ad4a5c9d0770d15c993fe0",
+      "481695d54cfb5c3c52ad4a5c9d0770d15c993fe0",
+      true
+    ],
+    [
+      "Hubbard/square_64_P_28_-4",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "55324539303fad6558a3a29b5b66f5a07d8ea423",
+      "55324539303fad6558a3a29b5b66f5a07d8ea423",
+      true
+    ],
+    [
+      "Hubbard/square_64_P_28_-4",
+      "main",
+      "55324539303fad6558a3a29b5b66f5a07d8ea423",
+      "55324539303fad6558a3a29b5b66f5a07d8ea423",
+      true
+    ],
+    [
+      "Hubbard/square_64_P_32_-4",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "f06b920af7fd6f99087502700dbfcbd097a8046a",
+      "f06b920af7fd6f99087502700dbfcbd097a8046a",
+      true
+    ],
+    [
+      "Hubbard/square_64_P_32_-4",
+      "main",
+      "f06b920af7fd6f99087502700dbfcbd097a8046a",
+      "f06b920af7fd6f99087502700dbfcbd097a8046a",
+      true
+    ],
+    [
+      "Hubbard/square_64_P_25_-8",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "fa9a5a4b1e846a9d66954109083d3e4a4bdb54b6",
+      "fa9a5a4b1e846a9d66954109083d3e4a4bdb54b6",
+      true
+    ],
+    [
+      "Hubbard/square_64_P_25_-8",
+      "main",
+      "fa9a5a4b1e846a9d66954109083d3e4a4bdb54b6",
+      "fa9a5a4b1e846a9d66954109083d3e4a4bdb54b6",
+      true
+    ],
+    [
+      "Hubbard/square_64_P_28_-8",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "d298981440f570fdb7c679d54e5ecb699363a3aa",
+      "d298981440f570fdb7c679d54e5ecb699363a3aa",
+      true
+    ],
+    [
+      "Hubbard/square_64_P_28_-8",
+      "main",
+      "d298981440f570fdb7c679d54e5ecb699363a3aa",
+      "d298981440f570fdb7c679d54e5ecb699363a3aa",
+      true
+    ],
+    [
+      "Hubbard/square_64_P_32_-8",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "6373f60247ba9d89e2102ab52d508764a6a68042",
+      "6373f60247ba9d89e2102ab52d508764a6a68042",
+      true
+    ],
+    [
+      "Hubbard/square_64_P_32_-8",
+      "main",
+      "6373f60247ba9d89e2102ab52d508764a6a68042",
+      "6373f60247ba9d89e2102ab52d508764a6a68042",
+      true
+    ]
+  ],
+  "active_lower": {
+    "sha": "947067e7eb91ea033d07c56c45166be332784248",
+    "rows": [
+      "Hubbard/square_64_P_25_-4,-122673/50000,-490692/3125,-2.45346,-157.02144,64,HUB-EXT36-HALF,ready; SU(2)/PH exact transfer,HUB-EXT36-HALF — three direct 8×8 half-filled proofs and four attractive-sector transfers,1394,3,01ea921518040d4e97f6c1bdce53496e7ae9d753,https://github.com/jjoshua2/open-problems/blob/9d91b5bec7fd14a2c9dd676386047a35a36bddc9/CERTIFIED_LOWER_BOUNDS.md#L1394",
+      "Hubbard/square_64_P_25_-8,-922273/250000,-3689092/15625,-3.689092,-236.101888,64,HUB-FIN-PQG-TRANSFER,ready; improves prior,\"HUB-FIN-PQG — 24 additional strictly tighter finite Hubbard floors (ten direct, fourteen derived)\",1077,2,01ea921518040d4e97f6c1bdce53496e7ae9d753,https://github.com/jjoshua2/open-problems/blob/9d91b5bec7fd14a2c9dd676386047a35a36bddc9/CERTIFIED_LOWER_BOUNDS.md#L1077",
+      "Hubbard/square_64_P_28_-4,-8253/3125,-528192/3125,-2.64096,-169.02144,64,HUB-EXT36-HALF,ready; SU(2)/PH exact transfer,HUB-EXT36-HALF — three direct 8×8 half-filled proofs and four attractive-sector transfers,1396,3,01ea921518040d4e97f6c1bdce53496e7ae9d753,https://github.com/jjoshua2/open-problems/blob/9d91b5bec7fd14a2c9dd676386047a35a36bddc9/CERTIFIED_LOWER_BOUNDS.md#L1396",
+      "Hubbard/square_64_P_28_-8,-1016023/250000,-4064092/15625,-4.064092,-260.101888,64,HUB-FIN-PQG-TRANSFER,ready; improves prior,\"HUB-FIN-PQG — 24 additional strictly tighter finite Hubbard floors (ten direct, fourteen derived)\",1082,2,01ea921518040d4e97f6c1bdce53496e7ae9d753,https://github.com/jjoshua2/open-problems/blob/9d91b5bec7fd14a2c9dd676386047a35a36bddc9/CERTIFIED_LOWER_BOUNDS.md#L1082",
+      "Hubbard/square_64_P_32_-4,-36137/12500,-578192/3125,-2.89096,-185.02144,64,HUB-EXT36-HALF,ready; SU(2)/PH exact transfer,HUB-EXT36-HALF — three direct 8×8 half-filled proofs and four attractive-sector transfers,1397,3,01ea921518040d4e97f6c1bdce53496e7ae9d753,https://github.com/jjoshua2/open-problems/blob/9d91b5bec7fd14a2c9dd676386047a35a36bddc9/CERTIFIED_LOWER_BOUNDS.md#L1397",
+      "Hubbard/square_64_P_32_-8,-1141023/250000,-4564092/15625,-4.564092,-292.101888,64,HUB-FIN-PQG-TRANSFER,ready; improves prior,\"HUB-FIN-PQG — 24 additional strictly tighter finite Hubbard floors (ten direct, fourteen derived)\",1087,2,01ea921518040d4e97f6c1bdce53496e7ae9d753,https://github.com/jjoshua2/open-problems/blob/9d91b5bec7fd14a2c9dd676386047a35a36bddc9/CERTIFIED_LOWER_BOUNDS.md#L1087"
+    ]
+  }
+}

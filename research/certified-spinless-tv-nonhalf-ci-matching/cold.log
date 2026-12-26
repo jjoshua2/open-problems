@@ -1,0 +1,8 @@
+CI exact ordered-q CAR 1/100 543 -0.7759279254795433
+CI exact ordered-q CAR 1/10 543 -0.7594592574297826
+CI exact ordered-q CAR 1 1343 -0.6115465185727051
+CI exact ordered-q CAR 10 543 0.5251201845683954
+product exact geometry all72 bonds and literal CAR -0.16789191075525225
+exit 0
+all36 prior and new dimensional-baseline rows byte-identical column values; matching 66 improvements in18 rows, 0 rescues.
+free exact rank13 sum -28

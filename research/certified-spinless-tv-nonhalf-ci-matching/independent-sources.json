@@ -1,0 +1,67 @@
+{
+  "fresh": [
+    [
+      "data/tV/square_36_P_13_0.01.json",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "0572c3d3cc99396eb8c8e9a4f685f5e47b2c54ea",
+      "0572c3d3cc99396eb8c8e9a4f685f5e47b2c54ea",
+      true
+    ],
+    [
+      "data/tV/square_36_P_13_0.01.json",
+      "main",
+      "0572c3d3cc99396eb8c8e9a4f685f5e47b2c54ea",
+      "0572c3d3cc99396eb8c8e9a4f685f5e47b2c54ea",
+      true
+    ],
+    [
+      "data/tV/square_36_P_13_0.1.json",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "2ab81796d94c0d8c975be742a800fea9dc7d5f11",
+      "2ab81796d94c0d8c975be742a800fea9dc7d5f11",
+      true
+    ],
+    [
+      "data/tV/square_36_P_13_0.1.json",
+      "main",
+      "2ab81796d94c0d8c975be742a800fea9dc7d5f11",
+      "2ab81796d94c0d8c975be742a800fea9dc7d5f11",
+      true
+    ],
+    [
+      "data/tV/square_36_P_13_1.json",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "17bd519728e14eca7ae6cf91fcd2ab32a85875ac",
+      "17bd519728e14eca7ae6cf91fcd2ab32a85875ac",
+      true
+    ],
+    [
+      "data/tV/square_36_P_13_1.json",
+      "main",
+      "17bd519728e14eca7ae6cf91fcd2ab32a85875ac",
+      "17bd519728e14eca7ae6cf91fcd2ab32a85875ac",
+      true
+    ],
+    [
+      "data/tV/square_36_P_13_10.json",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "a61c40adac5dc49c6039f785b8e5b1d619ed6b95",
+      "a61c40adac5dc49c6039f785b8e5b1d619ed6b95",
+      true
+    ],
+    [
+      "data/tV/square_36_P_13_10.json",
+      "main",
+      "a61c40adac5dc49c6039f785b8e5b1d619ed6b95",
+      "a61c40adac5dc49c6039f785b8e5b1d619ed6b95",
+      true
+    ]
+  ],
+  "active": "947067e7eb91ea033d07c56c45166be332784248",
+  "rows": [
+    "tV/square_36_P_13_0.01,-125143/161280,-125143/4480,-0.775936259920635,-27.93370535714286,36,TV-TEMPLE,ED calibration,Dec 24: all 14 spinless t–V cases and L12 half-filled U6,1916,1,01ea921518040d4e97f6c1bdce53496e7ae9d753,https://github.com/jjoshua2/open-problems/blob/9d91b5bec7fd14a2c9dd676386047a35a36bddc9/CERTIFIED_LOWER_BOUNDS.md#L1916",
+    "tV/square_36_P_13_0.1,-439/576,-439/16,-0.7621527777777778,-27.4375,36,TV-TEMPLE,ED calibration,Dec 24: all 14 spinless t–V cases and L12 half-filled U6,1917,1,01ea921518040d4e97f6c1bdce53496e7ae9d753,https://github.com/jjoshua2/open-problems/blob/9d91b5bec7fd14a2c9dd676386047a35a36bddc9/CERTIFIED_LOWER_BOUNDS.md#L1917",
+    "tV/square_36_P_13_1,-1898387/2700000,-1898387/75000,-0.7031062962962963,-25.31182666666666,36,TV-NONHALF-CHARGE-AFFINE-3X3,ready; strict independently verified exact finite lower,Exact finite nonhalf spinless t–V charge-affine generalized Fourier lower improvements,7271,2,01ea921518040d4e97f6c1bdce53496e7ae9d753,https://github.com/jjoshua2/open-problems/blob/9d91b5bec7fd14a2c9dd676386047a35a36bddc9/CERTIFIED_LOWER_BOUNDS.md#L7271",
+    "tV/square_36_P_13_10,-9018767/21600000,-9018767/600000,-0.4175355092592593,-15.03127833333333,36,TV-NONHALF-CHARGE-AFFINE-3X3,ready; strict independently verified exact finite lower,Exact finite nonhalf spinless t–V charge-affine generalized Fourier lower improvements,7272,2,01ea921518040d4e97f6c1bdce53496e7ae9d753,https://github.com/jjoshua2/open-problems/blob/9d91b5bec7fd14a2c9dd676386047a35a36bddc9/CERTIFIED_LOWER_BOUNDS.md#L7272"
+  ]
+}

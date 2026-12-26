@@ -1,0 +1,10 @@
+alternate antisymmetrized pair matrix PASS 1/100 543
+alternate antisymmetrized pair matrix PASS 1/10 543
+alternate antisymmetrized pair matrix PASS 1 1343
+alternate antisymmetrized pair matrix PASS 10 543
+alternate tile all72 bonds PASS
+literal exact four disjoint perfect matchings PASS
+all36 independent directed log/affine/PPT endpoint & next-grid checks PASS
+anchor [24, 4, 0, 4, 4] 28
+matching [10, 16, 8, 16, 16] 18
+combined [25, 17, 8, 17, 17] 34

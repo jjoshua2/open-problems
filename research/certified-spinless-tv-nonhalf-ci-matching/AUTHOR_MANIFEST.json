@@ -1,0 +1,20 @@
+{
+  "status": "final author freeze; independent review pending",
+  "parent_checkpoint": "71298d84812b5b141aab0332310231bc761dadab",
+  "files": {
+    "CI-trials.json": "84ccc91f19a3443c05872ad18f8847335befeb3d",
+    "V10-tile-trial.json": "cb07f013be00371356df31119a2fb54fee1c20c2",
+    "verify-uppers.py": "aa75ab61942f877b0db067c89d7c0d3ea6c2747d",
+    "CI-proposal.py": "c8473cbe42d121536f1bf94e87ac9f5e1960f2af",
+    "tile-proposal.py": "3941db5b0e371a5ed6b75a7c4035b2a61520fe1b",
+    "physical-preliminary.py": "99ceb620c372f8143e22a8d2800dd180ce45cc14",
+    "physical-preliminary-rows.json": "cb8bfa88139eead0118d8bb5040404fbdd824bc6",
+    "README.md": "fbb028f76243f1d7a57b116f4d0d0b3ef89417e9",
+    "matching.py": "29974ddae6509de0e33e14f4153a6a71faf6fa56",
+    "matching-rows.json": "316759ee6834c04c3d3523407ff6aabff66ec88d",
+    "official-source-readbacks.json": "37a1fc9dc45ca810075b3f13c13cb9da21ac72ce",
+    "cold.log": "4ff5c5ed725bb90bb4c34a2d683e8bf753ae4341"
+  },
+  "lower_source": "e8b067d7fcc8f5454bf4ab30893c64f5cba97fec",
+  "current_lower_ledger": "9d91b5bec7fd14a2c9dd676386047a35a36bddc9"
+}
