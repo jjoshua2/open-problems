@@ -7225,3 +7225,11 @@ Six existing actual projected t-J open lower floors (t=1, J=2/5, balanced specie
 | tJ/square_64_O_h8_J0.4 | -3290047/4800000 | -3290047/75000 | TJ-CLIPPED-SHAPE-KERNEL | ready; strict independently verified exact lower |
 | tJ/rectangular-8x10_80_O_h10_J0.4 | -16604663/24000000 | -16604663/300000 | TJ-CLIPPED-SHAPE-KERNEL | ready; strict independently verified exact lower |
 | tJ/rectangular-8x12_96_O_h12_J0.4 | -1113841/1600000 | -3341523/50000 | TJ-CLIPPED-SHAPE-KERNEL | ready; strict independently verified exact lower |
+
+## Exact finite spinless t–V Fourier-compensated local lower improvement
+
+Actual 8×8 P fixed32 V=1 spinless t–V: independently audited exact uniform opposite-sublattice long-hopping compensation and exact fixed32 Q(√2) residual Fourier minimum (all64 momenta), local prior neutral quartic CAR retained. 33 complete exact PSD sectors, 8,768 literal translated support keys. Selected cleaner certificate drops all added disjoint KK, improves previous −.51507572943109 to −.5073953888227383/site, gain .00768034060835; mixed exact variant weaker and retained, no nominal/phase claim. One existing active ID only, history retained. Exact V2/V4 saturated frozen uniform-compensation obstruction separately in [method archive](research/methods/spinless-tv-fourier-compensation-obstruction/README.md), not new lower floors. [Author proof](research/certified-spinless-tv-fourier-compensation/README.md), [independent audit](research/certified-spinless-tv-fourier-compensation/INDEPENDENT_AUDIT.md).
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| tV/square_64_P_32_1 | -1217748933174571772731/2400000000000000000000 | -1217748933174571772731/37500000000000000000 | TV-FOURIER-COMPENSATION-4X4 | ready; strict independently verified exact lower |

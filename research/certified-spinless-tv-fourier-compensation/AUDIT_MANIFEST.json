@@ -1,0 +1,12 @@
+{
+  "author": "6fe6fc6d8763beaf6188a55442ed0ef723f4a00b",
+  "files": {
+    "alternate_psd.py": "38cab72a6087c3cea8763f965df45fdf26db893a",
+    "alternate_coverage.js": "47e0bcbebec49cfd275d21e952fd853d3b8f6e38",
+    "alternate_coverage.json": "ba5b21efcd30e8cac952ce013a35eda739dea669",
+    "alternate_psd.log": "54bcfa658e708ae2e185acc4ce2ea5a3dca1438a",
+    "source_readback.json": "cfa4da2dbcee8d37ff68d8406e4b7914cd84ce82",
+    "INDEPENDENT_AUDIT.md": "769fe7c7f7aa49b7299f26f1eca37be27da01418"
+  },
+  "verdict": "PASS primary and mixed"
+}

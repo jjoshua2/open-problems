@@ -1,0 +1,15 @@
+{
+  "scope": "exact limitation on frozen V2/V4 uniform-compensation family; no new physics bound",
+  "prior_V2": "d2daba68dbd6ac7fba3485423eec03b03606988c",
+  "prior_V4": "8e92190fbc2eb1fa5ced978ab3ab00e1b79c713c",
+  "files": {
+    "rows.json": "03f78838510b4e71da020dbd75d54e68f730bd2e",
+    "verify-obstruction.py": "cfd3c96ff904ab7ee792459f014bd5e339a39664",
+    "construct-obstruction.py": "18c7a1072f36615e6fbf161456e0ee00597b3883",
+    "verify.log": "5306649664741e33dc90143730be826eb810450e",
+    "screen.py": "5238fadb3339821085d0ff4efa0549df9ffe23e2",
+    "screen.log": "677cc2a7622d42a629ba4ebcaa0bb029a7ef4a81",
+    "source-readback.json": "611e8a52723e88e70239140b926ecc586df4e43d",
+    "README.md": "416842cf0f20731e8ddaa4817c9a8c2f0bd6a2d7"
+  }
+}
