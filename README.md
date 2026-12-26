@@ -51,7 +51,7 @@ A large gain can mean an old or weak listed value as much as a good state of our
   <img src="figures/progress-ideas-light.svg" width="900" alt="Recorded experiments on the electron gas by number of electrons, split by outcome">
 </picture>
 
-737 experiments are recorded, and 555 name an electron-gas cell size. 203 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
+738 experiments are recorded, and 555 name an electron-gas cell size. 203 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
 
 <details>
 <summary><b>The same numbers as a table</b></summary>
@@ -60,7 +60,7 @@ A large gain can mean an old or weak listed value as much as a good state of our
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2D gas | 73 | 73 | 4 | 69 | 22 |  | 18 | 0.52% | 458 |
 | 3D gas | 249 | 249 | 134 | 87 | 11 |  | 27 | 0.38% | 146 |
-| Hubbard | 119 | 118 | 29 | 39 | 3 |  | 12 | 0.97% | 54 |
+| Hubbard | 119 | 118 | 29 | 39 | 3 |  | 12 | 0.97% | 55 |
 | J1-J2 | 97 | 91 | 26 | 10 | 8 |  | 18 | 0.061% | 14 |
 | Heisenberg | 45 | 44 | 6 | 6 | 6 |  | 3 | 0.8% | 13 |
 | Hubbard-Holstein | 43 |  |  |  |  |  |  |  |  |
@@ -90,7 +90,7 @@ Every problem is a row in [data/progress.csv](data/progress.csv). Leaderboard da
 | Page | Use it to |
 |---|---|
 | [BACKLOG.md](BACKLOG.md) | pick something to work on |
-| [HUBBARD.md](HUBBARD.md) | see our Hubbard states cell by cell, what is left to gain, and what is settled |
+| [HUBBARD.md](HUBBARD.md) | compare submitted states, the [3×3 sector proof](research/hubbard-shell-sectors/PROOF.md) and the [paired 6×16 and 6×32 screens](research/hubbard-response-edges/README.md) |
 | [UNTRIED.md](UNTRIED.md) | see which leaderboard rows are left, what the first tries showed, and new rival entries |
 | [claims/](claims/) | see what is taken, and claim your item |
 | [FAILED.md](FAILED.md) | check that your idea hasn't already failed |

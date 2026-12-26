@@ -8,6 +8,12 @@ Everything here is the square-lattice Hubbard model with t = 1, U = 8, no t' and
 
 On the 3×3 torus with 2+2 electrons the lowest spin changes at U/t ≈ 3.742697469. For U = 8, using the odd combination of two tied products cuts the eight-step error from 0.02627 to 0.0000006104 per site. More iterations from the even start cannot close the last 0.00432584. See the [proof](research/hubbard-shell-sectors/PROOF.md), [165 small cases](research/hubbard-shell-sectors/README.md) and [implementation](research/hubbard-shell-sectors/NEXT.md). The 6×16 and 6×32 trained orbitals mix all eight free-shell spin modes. The free degeneracy alone gives no spin assignment for those states.
 
+## New research screens on the live 1/8-hole states
+
+The [bounded local-energy test](research/hubbard-response-edges/README.md) lowered the shift-summed 6×16 and single 6×32 states by **0.000432(39)** and **0.000376(49)** per site on paired held-out chains. The [one-hop comparison and small-step proof](research/hubbard-response-edges/THEORY.md) make the research test inexpensive. The exact amplitude remains expensive to score. A tilt of the tied free orbitals was inconclusive. A local fit to 22 features gained only on the training data. The table below keeps the submitted values.
+
+**First full verification target** — [two adjacent stripe positions on 6×32](research/hubbard-response-edges/TWO.md). With the #287 weights unchanged, the paired gain was **0.000179(31)** per site. Both seeds cleared three standard errors. The larger eight-position estimate, 0.000427(98), missed that threshold on one seed. These alternatives were measured separately from the bounded step.
+
 ## The short version
 
 - **Two steps won almost every cell.** First, propagator backflow: one determinant with the stripe's moments in the spin plane, whose local tables are learned on 6x16 and carried to larger cells. Second, the [two-body response](library/formulas/two-body-response-on-determinant.md) on top of it, worth 0.002 to 0.010 per site. We have 42 open entries, on 39 cells.

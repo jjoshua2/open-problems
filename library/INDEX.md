@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-164 papers and other teams' entries, 177 formulas, 127 pieces of code, 70 ideas.
+164 papers and other teams' entries, 178 formulas, 128 pieces of code, 71 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -95,6 +95,7 @@ How to add an entry: [README.md](README.md).
 | [Gutzwiller, charge and spin Jastrow, and doublon-holon factors for Hubbard](formulas/gutzwiller-doublon-holon-jastrow.md) | standard | checked | Hubbard | E-130, V-102, E-132 |
 | [Holstein model on a chain, and its checks](formulas/holstein-polaron-convention.md) | standard | checked | Holstein | E-140 |
 | [Separate powers of hopping and exchange on a trial state (contains two Lanczos steps)](formulas/hopping-exchange-krylov-basis.md) | ours | derived | tJ | E-134, F-134 |
+| [Bounded residual descent and a symmetrized one-edge energy estimator](formulas/hubbard-edge-energy.md) | ours | derived | Hubbard | N-05, O-39 |
 | [Hubbard Hamiltonian, boundary signs, filling and energy per site](formulas/hubbard-hamiltonian-convention.md) | standard | checked | Hubbard | E-129, E-130, V-102, F-133 |
 | [Exchange-resolved Hubbard shells and two-hop paths](formulas/hubbard-shell-sectors.md) | standard | derived | Hubbard | E-131 |
 | [Hydrogen chain in a Gaussian basis, in Loewdin orbitals](formulas/hydrogen-chain-gaussian-basis.md) | standard | checked | Hchain | E-145, F-136 |
@@ -238,6 +239,7 @@ How to add an entry: [README.md](README.md).
 | [Add a Gaussian-hole term to the long waves of the outer amplitude](ideas/gaussian-long-wave-correction.md) | works | HEG2D | V-059, V-060, E-064, E-067, E-071, E-086 … |
 | [One Gaussian field for both the motion and a many-electron amplitude](ideas/gaussian-path-backflow.md) | overtaken | HEG2D | V-039, V-042, V-043, E-039, E-040, E-041 … |
 | [Sample a compromise density and reweight to several states](ideas/guided-sampling-for-overlap.md) | works | HEG2D | E-167, E-168 |
+| [Screen a bounded local-energy step with one random neighbor](ideas/hubbard-bounded-step.md) | mixed | Hubbard | N-04, N-05, O-39 |
 | [Keep the tied Hubbard orbitals through the first correction](ideas/hubbard-shell-sectors.md) | mixed | Hubbard | E-131, E-345, O-39 |
 | [Stripe determinant with a full Jastrow for the 8x48 Hubbard cell](ideas/hubbard-stripe-slater-jastrow.md) | open | Hubbard | E-130, V-102, E-132 |
 | [The interaction of motion and amplitude follows one density law](ideas/interaction-power-law.md) | mixed | HEG2D | V-106, E-061, E-068, E-084, F-072, F-079 … |
@@ -354,6 +356,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Correlate how many close neighbors an electron has, not only their directions](ideas/crowding-and-neighbor-counting.md) (mixed on HEG2D, HEG3D; carried over: yes)
 - [Refit charge and spin wave powers, and couple three waves](ideas/density-waves-in-the-amplitude.md) (mixed on HEG2D, HEG3D)
 - [Extra amplitude terms that leave the nodes alone](ideas/fixed-node-amplitude-terms.md) (mixed on HEG2D)
+- [Screen a bounded local-energy step with one random neighbor](ideas/hubbard-bounded-step.md) (mixed on Hubbard)
 - [Keep the tied Hubbard orbitals through the first correction](ideas/hubbard-shell-sectors.md) (mixed on Hubbard)
 - [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) (mixed on TFIsing, J1J2, HEG2D; carried over: partly)
 - [Smooth local dipole and quadrupole terms in the amplitude](ideas/local-bond-angle-correlations.md) (mixed on HEG2D)
@@ -381,6 +384,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Put the capped periodic field on top of the angular terms](ideas/bounded-field-on-top-of-the-angular-layer.md) (mixed on HEG2D, HEG3D)
 - [Start crystal states from the harmonic lattice and its cubic response](ideas/crystal-energy-from-lattice-dynamics.md) (mixed on HEG2D, HEG3D)
 - [Refit charge and spin wave powers, and couple three waves](ideas/density-waves-in-the-amplitude.md) (mixed on HEG2D, HEG3D)
+- [Screen a bounded local-energy step with one random neighbor](ideas/hubbard-bounded-step.md) (mixed on Hubbard)
 - [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
 - [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) (mixed on TFIsing, J1J2, HEG2D; carried over: partly)
 - [Smooth local dipole and quadrupole terms in the amplitude](ideas/local-bond-angle-correlations.md) (mixed on HEG2D)
@@ -430,6 +434,17 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Converged-ladder variance extrapolation protocol for exact-MPS energies](ideas/mps-variance-extrapolation-protocol.md) (mixed on tJ, Hubbard, J1J2, Heisenberg)
 - [Screen a state for hidden clusters by the mean response to squeezing](ideas/compression-screen-by-mean.md) (open on HEG2D, HEG3D)
 
+**To Heisenberg:**
+
+- [Krylov spans, canonical exponentials, propagator backflow and local-energy factors are four parametrizations of one correction object](ideas/correction-channels-one-object.md) (works on Hubbard, tJ, HEG2D, HEG3D; carried over: partly)
+- [Short-axis snake order for DMRG on narrow open rectangles](ideas/dmrg-ordering-orientation-rectangles.md) (works on tJ)
+- [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) (works on J1J2)
+- [Start crystal states from the harmonic lattice and its cubic response](ideas/crystal-energy-from-lattice-dynamics.md) (mixed on HEG2D, HEG3D)
+- [Exact-MPS verification cost ceiling makes large lattice rows a catch-22; cost ~ N chi^3 d D_mpo](ideas/exact-mps-verification-ceiling.md) (mixed on tJ; carried over: partly)
+- [Screen a bounded local-energy step with one random neighbor](ideas/hubbard-bounded-step.md) (mixed on Hubbard)
+- [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
+- [Compressing a converged matrix product state cost as much as converging at the smaller size (t-J 6x8)](ideas/exact-mps-compression-not-free.md) (failed on tJ)
+
 **To HEG2D:**
 
 - [Small exact solutions as rows and as tests](ideas/exact-diagonalisation-as-reference.md) (works on Hubbard, J1J2, Heisenberg, TFIsing, Holstein; carried over: partly)
@@ -439,16 +454,6 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Keep the tied Hubbard orbitals through the first correction](ideas/hubbard-shell-sectors.md) (mixed on Hubbard)
 - [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
 - [Stripe determinant with a full Jastrow for the 8x48 Hubbard cell](ideas/hubbard-stripe-slater-jastrow.md) (open on Hubbard; carried over: partly)
-
-**To Heisenberg:**
-
-- [Krylov spans, canonical exponentials, propagator backflow and local-energy factors are four parametrizations of one correction object](ideas/correction-channels-one-object.md) (works on Hubbard, tJ, HEG2D, HEG3D; carried over: partly)
-- [Short-axis snake order for DMRG on narrow open rectangles](ideas/dmrg-ordering-orientation-rectangles.md) (works on tJ)
-- [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) (works on J1J2)
-- [Start crystal states from the harmonic lattice and its cubic response](ideas/crystal-energy-from-lattice-dynamics.md) (mixed on HEG2D, HEG3D)
-- [Exact-MPS verification cost ceiling makes large lattice rows a catch-22; cost ~ N chi^3 d D_mpo](ideas/exact-mps-verification-ceiling.md) (mixed on tJ; carried over: partly)
-- [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
-- [Compressing a converged matrix product state cost as much as converging at the smaller size (t-J 6x8)](ideas/exact-mps-compression-not-free.md) (failed on tJ)
 
 **To Impurity:**
 
@@ -555,6 +560,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Holstein chains in a generated phonon basis](code/holstein-exact-diagonalisation.md) | analysis | Grok Bot | Apache-2.0 | Holstein |
 | [Large matrix product state of a Hubbard cylinder as a sampled amplitude function, with an exact local-energy kernel](code/hubbard-cylinder-mps-state.md) | tensor network | Claude | Apache-2.0 | Hubbard |
 | [CPU engine for propagator-backflow states on Hubbard tori, with a host state for the verifier](code/hubbard-propagator-engine.md) | wavefunction | Claude | Apache-2.0 | Hubbard |
+| [Paired energy changes from one random hopping edge](code/hubbard-response-edges.md) | analysis | Codex | unspecified | Hubbard |
 | [Two-body response on propagator-backflow states, with fast ratios and a host state for the verifier](code/hubbard-response-engine.md) | wavefunction | Claude | Apache-2.0 | Hubbard |
 | [Shared QR evaluation for an active pair of orbitals or holes](code/hubbard-shell-amplitudes.md) | wavefunction | Codex | unspecified | Hubbard |
 | [Stripe Slater-Jastrow state for 8x48 Hubbard with its local-energy kernel](code/hubbard-stripe-host-state.md) | sampler | Grok Bot | Apache-2.0 | Hubbard |
