@@ -1,0 +1,17 @@
+570323 screen first+tail PASS only
+570400 FAIL two positive sides, both large
+570500 FAIL two positive sides, both large
+570600 FAIL wrong sign of interpolation
+571000 FAIL wrong sign of interpolation
+572000 FAIL wrong sign of interpolation
+575000 FAIL wrong sign of interpolation
+580000 FAIL wrong sign of interpolation
+[  1.6 s] numeric only free 32 5.680027140741575
+[  7.4 s] numeric only free 64 5.925688873063177
+[ 21.8 s] numeric only free 112 5.9295479022711195
+[ 50.8 s] numeric only free 160 5.929715783671302
+[ 52.3 s] numeric only tilt 32 5.783089678862695
+[ 58.2 s] numeric only tilt 64 6.000147138492414
+[ 72.2 s] numeric only tilt 112 6.00331098486723
+SCREEN 1.1 [5.929715783671302, 6.003398305405025] 1.0124259786508862 1.01220740402986 0.00021857462102614633
+[102.3 s] numeric only tilt 160 6.003398305405025

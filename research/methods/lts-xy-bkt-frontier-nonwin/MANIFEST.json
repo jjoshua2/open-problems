@@ -1,0 +1,9 @@
+{
+  "scope": "exploration only; no bound",
+  "files": {
+    "lower-local-tail-screen.py": "868cb8b0f3903f00f268a0b268584384c8a6f2bd",
+    "upper-numeric-screen.py": "dbb2a5b8b4d79b84e145e8537d7d58f3b587d9fe",
+    "screen.log": "847c2647caaaf85bff1a8c277e59f4d09dcd9bb6",
+    "README.md": "62a89ec5c4facc867d007ff4aedd9a9b6f36a986"
+  }
+}
