@@ -7739,3 +7739,14 @@ Exact full continuum dilation at fixed neutral H chain length, unit geometry and
 | Hubbard/square_36_P_24_4 | -97463/1875000 | -292389/156250 | HUB-PH-MISSED-FULL | ready; independently audited credited HUB-AFFINE-FINITE-P donor |
 | Hubbard/square_256_P_128_-8 | -286219/62500 | -18318016/15625 | HUB-PH-MISSED-DOWN | ready; independently audited credited final corrected FENT donor |
 | Hubbard/square_16_P_8_6 | -739647/1000000 | -739647/62500 | HUB-AFFINE-MISSED-MIDPOINT | exact-reference calibration; independently audited PQG and Claude FSOS midpoint |
+
+## Credited finite TFI reflection-positive omitted O144 geometry transfer
+
+[Author proof, original credited evidence, and independent exact recombination](research/certified-TFI-RPC-O144-credited-transfer/README.md). Original Claude and independent breaker at 059321f8f417e0e5b71fcb0f34fca92dbfd7114c; no fresh original large PSD replay or novel theorem. Actual 12×12 open square Pauli H=-ΣNN ZZ−hΣX, 144 sites and264 bonds, all8 source pin/live byte reads. Reflection-positive cut real SVD with 2xy≤x²+y², exact even-width concavity of open strips/rings (valid ≥4 periodic width, no length2 duplicate bonds), monotone normalized compatible rings and nonnegative axis-separated corner+strip+bulk coefficients sum area144. Field chords only of same quantity; all24 original outward7 endpoints and all56 candidate recombinations independently exact, P256 h3.05 −3.2462676 unchanged. h2.5/3/3.5/4 gains .0242858313/.0155614749/.0102887908/.0115638297/site. Raw unrounded total fractions −99214252567/250000000, −1372975442047/3000000000, −131220513007/250000000, −111322144351/187500000 archived, selected conservative seven-digit outward floors below. Original local PSD credited, nominal VMC/DMRG stronger, no record/energy equality/gap/phase/TDL. Same 1655 active distinct finite, 5541 total histories. Author818baa74b9a3775470c6c1b403a90094c63aec2b, peerf3fd5b4f3113b51aeb41ef45534bc149f6b86a2c.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| TFIsing/square_144_O_2.5 | -2.7559515 | -49607127/125000 | TFIS-RPC-OMITTED-O144 | ready; credited Claude and original independent audit; exact new recombination independently verified |
+| TFIsing/square_144_O_3 | -3.1781839 | -286036551/625000 | TFIS-RPC-OMITTED-O144 | ready; credited Claude and original independent audit; exact new recombination independently verified |
+| TFIsing/square_144_O_3.5 | -3.6450143 | -328051287/625000 | TFIS-RPC-OMITTED-O144 | ready; credited Claude and original independent audit; exact new recombination independently verified |
+| TFIsing/square_144_O_4 | -4.1230424 | -46384227/78125 | TFIS-RPC-OMITTED-O144 | ready; credited Claude and original independent audit; exact new recombination independently verified |

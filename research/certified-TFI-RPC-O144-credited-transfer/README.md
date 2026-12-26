@@ -1,0 +1,3 @@
+# Credited TFI RPC lower transfer, four omitted actual O144 geometries
+
+[Author](author/README.md), [independent exact audit](independent/INDEPENDENT_AUDIT.md), and original credited [table](credited/table.py), [directed exact donors](credited/exact.txt), [floor certificates](credited/certificates/floors.json). Original evidence and breaker copied by exact immutable blob, source commit 059321f8f417e0e5b71fcb0f34fca92dbfd7114c; no fresh large PSD replay or new reflection theorem. Both author and peer all24 previous endpoints and56 candidates, four strict actual finite O12×12 h2.5/3/3.5/4, P256 unchanged. Raw total and seven-digit outward both archived; explicitly select outward lower only. Original nominal VMC/DMRG stronger, no record, phase, gap, TDL or new upper claim.
