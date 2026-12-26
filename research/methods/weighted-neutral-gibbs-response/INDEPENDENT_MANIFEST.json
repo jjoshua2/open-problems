@@ -1,0 +1,11 @@
+{
+  "status": "independent PASS",
+  "author": "35eca9ea7001d899cc256d1005980d03d9efa6e6",
+  "files": {
+    "alternate.js": "095cf7a36eb0e6e597c11dd03319e513c79b056e",
+    "alternate.log": "51cb3a8e4dc199af30fe8af37427c80b83c6bd78",
+    "source-readback.json": "48e633fb8b8fe1cffc145193ebc076cc35c1d074",
+    "INDEPENDENT_AUDIT.md": "b6a3cae4ad7d1b8534672eaff13c44787f0134f9"
+  },
+  "scope": "GC weighted neutral Duhamel and macro Fourier canonical/GC; no equal-time pointwise or phase/Tc"
+}

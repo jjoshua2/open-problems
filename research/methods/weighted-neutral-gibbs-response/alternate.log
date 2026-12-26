@@ -1,0 +1,43 @@
+{
+  "rows": 48,
+  "strictCharge": 35,
+  "strictSpin": 35,
+  "allOldDominance": 9,
+  "nonwins": 13,
+  "asym": [
+    {
+      "Teff": [
+        "141",
+        "25"
+      ],
+      "Cceil": [
+        "903594658111478300",
+        "1"
+      ],
+      "firstDominatesAllOld": 687
+    },
+    {
+      "Teff": [
+        "113",
+        "20"
+      ],
+      "Cceil": [
+        "399898159355520",
+        "1"
+      ],
+      "firstDominatesAllOld": 576
+    },
+    {
+      "Teff": [
+        "57",
+        "10"
+      ],
+      "Cceil": [
+        "1817989007882",
+        "1"
+      ],
+      "firstDominatesAllOld": 569
+    }
+  ]
+}
+Author hosted replay PASS all48 exact rows, same 35/35 strict, same asymptotic crossovers.
