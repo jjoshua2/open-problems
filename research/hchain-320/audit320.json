@@ -1,0 +1,35 @@
+{
+  "layout": {
+    "blocks": 11080,
+    "coefficients": 13117154,
+    "max_charge": 4,
+    "max_twosz": 5,
+    "width": 99,
+    "supported_paths": 4979062166158168212021622367538354566066868966314782792618,
+    "total_strings": 159687236887910831125978877964976082132100673421122146572544
+  },
+  "born": {
+    "rows": 512,
+    "nonzero": 512,
+    "negative": 0,
+    "max_relative_error": 6.394884621841106e-14
+  },
+  "hop": {
+    "rows": 512,
+    "nonzero": 512,
+    "negative": 0,
+    "max_relative_error": 5.68434188608064e-14
+  },
+  "uniform": {
+    "rows": 2048,
+    "nonzero": 73,
+    "negative": 24,
+    "max_relative_error": 3.4106051316478993e-13
+  },
+  "boundaries": {
+    "rows": 5,
+    "nonzero": 5,
+    "negative": 2,
+    "max_relative_error": 3.552713678800564e-14
+  }
+}
