@@ -1,0 +1,121 @@
+Hubbard/rectangular-4x8_32_PO_14_8 PO electrons 28 mean bond length 2.6666666666666665 cut 6
+
+Sweep =    0 | Direction =  forward | Bond dimension =   50 | Noise =  1.00e-03 | Dav threshold =  1.00e-06
+Time elapsed =      0.232 | E =     -17.7932516786 | DW = 1.19192e-04
+
+Sweep =    1 | Direction = backward | Bond dimension =   50 | Noise =  1.00e-03 | Dav threshold =  1.00e-06
+Time elapsed =      0.429 | E =     -20.5291533643 | DE = -2.74e+00 | DW = 2.53694e-03
+
+Sweep =    2 | Direction =  forward | Bond dimension =   50 | Noise =  1.00e-03 | Dav threshold =  1.00e-06
+Time elapsed =      0.599 | E =     -20.9523693008 | DE = -4.23e-01 | DW = 3.35658e-03
+
+Sweep =    3 | Direction = backward | Bond dimension =   50 | Noise =  1.00e-03 | Dav threshold =  1.00e-06
+Time elapsed =      0.764 | E =     -21.2329269991 | DE = -2.81e-01 | DW = 3.52594e-03
+
+Sweep =    4 | Direction =  forward | Bond dimension =   50 | Noise =  1.00e-04 | Dav threshold =  1.00e-06
+Time elapsed =      0.933 | E =     -21.4340148228 | DE = -2.01e-01 | DW = 3.76709e-03
+
+Sweep =    5 | Direction = backward | Bond dimension =   50 | Noise =  1.00e-04 | Dav threshold =  1.00e-06
+Time elapsed =      1.101 | E =     -21.6157220945 | DE = -1.82e-01 | DW = 3.89962e-03
+
+Sweep =    6 | Direction =  forward | Bond dimension =   50 | Noise =  1.00e-04 | Dav threshold =  1.00e-06
+Time elapsed =      1.266 | E =     -21.7605981715 | DE = -1.45e-01 | DW = 2.95821e-03
+
+Sweep =    7 | Direction = backward | Bond dimension =   50 | Noise =  1.00e-04 | Dav threshold =  1.00e-06
+Time elapsed =      1.428 | E =     -21.8345449162 | DE = -7.39e-02 | DW = 2.77930e-03
+
+Sweep =    8 | Direction =  forward | Bond dimension =   50 | Noise =  1.00e-05 | Dav threshold =  1.00e-06
+Time elapsed =      1.592 | E =     -21.9146612681 | DE = -8.01e-02 | DW = 2.73297e-03
+
+Sweep =    9 | Direction = backward | Bond dimension =   50 | Noise =  1.00e-05 | Dav threshold =  1.00e-06
+Time elapsed =      1.753 | E =     -21.9324640750 | DE = -1.78e-02 | DW = 2.74530e-03
+
+Sweep =   10 | Direction =  forward | Bond dimension =   50 | Noise =  1.00e-05 | Dav threshold =  1.00e-06
+Time elapsed =      1.914 | E =     -21.9806004417 | DE = -4.81e-02 | DW = 2.84219e-03
+
+Sweep =   11 | Direction = backward | Bond dimension =   50 | Noise =  1.00e-05 | Dav threshold =  1.00e-06
+Time elapsed =      2.088 | E =     -21.9960292862 | DE = -1.54e-02 | DW = 2.92154e-03
+
+Sweep =   12 | Direction =  forward | Bond dimension =   50 | Noise =  0.00e+00 | Dav threshold =  1.00e-06
+Time elapsed =      2.266 | E =     -22.1146860017 | DE = -1.19e-01 | DW = 3.06507e-03
+
+Sweep =   13 | Direction = backward | Bond dimension =   50 | Noise =  0.00e+00 | Dav threshold =  1.00e-06
+Time elapsed =      2.433 | E =     -22.4146366729 | DE = -3.00e-01 | DW = 2.31431e-03
+
+Sweep =   14 | Direction =  forward | Bond dimension =   50 | Noise =  0.00e+00 | Dav threshold =  1.00e-06
+Time elapsed =      2.595 | E =     -22.6195105825 | DE = -2.05e-01 | DW = 1.53761e-03
+
+Sweep =   15 | Direction = backward | Bond dimension =   50 | Noise =  0.00e+00 | Dav threshold =  1.00e-08
+Time elapsed =      2.800 | E =     -22.6936158999 | DE = -7.41e-02 | DW = 1.40374e-03
+
+Sweep =   16 | Direction =  forward | Bond dimension =   50 | Noise =  0.00e+00 | Dav threshold =  1.00e-08
+Time elapsed =      2.996 | E =     -22.7278724333 | DE = -3.43e-02 | DW = 1.45973e-03
+
+Sweep =   17 | Direction = backward | Bond dimension =   50 | Noise =  0.00e+00 | Dav threshold =  1.00e-08
+Time elapsed =      3.186 | E =     -22.7378284866 | DE = -9.96e-03 | DW = 1.47680e-03
+
+ATTENTION: DMRG is not converged to desired tolerance of 1.00000e-06
+Hubbard/rectangular-4x8_32_PO_14_8 col D=50 E=-22.73782849 E/N=-0.710557140 dw=1.48e-03 sweeps=18 3s
+
+Sweep =    0 | Direction =  forward | Bond dimension =  100 | Noise =  1.00e-05 | Dav threshold =  1.00e-06
+Time elapsed =      0.296 | E =     -23.0901759528 | DW = 1.66637e-04
+
+Sweep =    1 | Direction = backward | Bond dimension =  100 | Noise =  1.00e-05 | Dav threshold =  1.00e-06
+Time elapsed =      0.775 | E =     -23.1306476730 | DE = -4.05e-02 | DW = 4.96425e-04
+
+Sweep =    2 | Direction =  forward | Bond dimension =  100 | Noise =  1.00e-06 | Dav threshold =  1.00e-06
+Time elapsed =      1.237 | E =     -23.1389227999 | DE = -8.28e-03 | DW = 5.87078e-04
+
+Sweep =    3 | Direction = backward | Bond dimension =  100 | Noise =  0.00e+00 | Dav threshold =  1.00e-08
+Time elapsed =      1.921 | E =     -23.1408472415 | DE = -1.92e-03 | DW = 6.03386e-04
+
+Sweep =    4 | Direction =  forward | Bond dimension =  100 | Noise =  0.00e+00 | Dav threshold =  1.00e-08
+Time elapsed =      2.595 | E =     -23.1418003643 | DE = -9.53e-04 | DW = 6.06729e-04
+
+Sweep =    5 | Direction = backward | Bond dimension =  100 | Noise =  0.00e+00 | Dav threshold =  1.00e-08
+Time elapsed =      3.251 | E =     -23.1419741646 | DE = -1.74e-04 | DW = 6.13493e-04
+
+ATTENTION: DMRG is not converged to desired tolerance of 1.00000e-06
+Hubbard/rectangular-4x8_32_PO_14_8 col D=100 E=-23.14197416 E/N=-0.723186693 dw=6.13e-04 sweeps=6 3s
+
+Sweep =    0 | Direction =  forward | Bond dimension =  200 | Noise =  1.00e-05 | Dav threshold =  1.00e-06
+Time elapsed =      1.048 | E =     -23.2906661887 | DW = 6.91238e-05
+
+Sweep =    1 | Direction = backward | Bond dimension =  200 | Noise =  1.00e-05 | Dav threshold =  1.00e-06
+Time elapsed =      2.921 | E =     -23.3008584497 | DE = -1.02e-02 | DW = 2.15978e-04
+
+Sweep =    2 | Direction =  forward | Bond dimension =  200 | Noise =  1.00e-06 | Dav threshold =  1.00e-06
+Time elapsed =      4.607 | E =     -23.3028914710 | DE = -2.03e-03 | DW = 2.48707e-04
+
+Sweep =    3 | Direction = backward | Bond dimension =  200 | Noise =  0.00e+00 | Dav threshold =  1.00e-08
+Time elapsed =      7.677 | E =     -23.3029958324 | DE = -1.04e-04 | DW = 2.54745e-04
+
+Sweep =    4 | Direction =  forward | Bond dimension =  200 | Noise =  0.00e+00 | Dav threshold =  1.00e-08
+Time elapsed =     10.751 | E =     -23.3030750598 | DE = -7.92e-05 | DW = 2.56044e-04
+
+Sweep =    5 | Direction = backward | Bond dimension =  200 | Noise =  0.00e+00 | Dav threshold =  1.00e-08
+Time elapsed =     13.791 | E =     -23.3030825724 | DE = -7.51e-06 | DW = 2.57222e-04
+
+ATTENTION: DMRG is not converged to desired tolerance of 1.00000e-06
+Hubbard/rectangular-4x8_32_PO_14_8 col D=200 E=-23.30308257 E/N=-0.728221330 dw=2.57e-04 sweeps=6 14s
+
+Sweep =    0 | Direction =  forward | Bond dimension =  400 | Noise =  1.00e-05 | Dav threshold =  1.00e-06
+Time elapsed =      4.761 | E =     -23.3662141899 | DW = 3.17475e-05
+
+Sweep =    1 | Direction = backward | Bond dimension =  400 | Noise =  1.00e-05 | Dav threshold =  1.00e-06
+Time elapsed =     13.712 | E =     -23.3706108526 | DE = -4.40e-03 | DW = 9.91742e-05
+
+Sweep =    2 | Direction =  forward | Bond dimension =  400 | Noise =  1.00e-06 | Dav threshold =  1.00e-06
+Time elapsed =     21.816 | E =     -23.3716303359 | DE = -1.02e-03 | DW = 1.14052e-04
+
+Sweep =    3 | Direction = backward | Bond dimension =  400 | Noise =  0.00e+00 | Dav threshold =  1.00e-08
+Time elapsed =     37.877 | E =     -23.3717443258 | DE = -1.14e-04 | DW = 1.17317e-04
+
+Sweep =    4 | Direction =  forward | Bond dimension =  400 | Noise =  0.00e+00 | Dav threshold =  1.00e-08
+Time elapsed =     53.984 | E =     -23.3717703975 | DE = -2.61e-05 | DW = 1.18171e-04
+
+Sweep =    5 | Direction = backward | Bond dimension =  400 | Noise =  0.00e+00 | Dav threshold =  1.00e-08
+Time elapsed =     70.075 | E =     -23.3717714568 | DE = -1.06e-06 | DW = 1.18456e-04
+
+ATTENTION: DMRG is not converged to desired tolerance of 1.00000e-06
+Hubbard/rectangular-4x8_32_PO_14_8 col D=400 E=-23.37177146 E/N=-0.730367858 dw=1.18e-04 sweeps=6 70s

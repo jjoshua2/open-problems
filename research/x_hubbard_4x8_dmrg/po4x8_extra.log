@@ -1,0 +1,12 @@
+Hubbard/rectangular-4x8_32_PO_14_8 PO electrons 28 mean bond length 2.6666666666666665 cut 6
+
+Sweep =    0 | Direction =  forward | Bond dimension =  800 | Noise =  1.00e-04 | Dav threshold =  1.00e-08
+Time elapsed =     88.623 | E =     -23.3991573996 | DW = 4.76798e-05
+
+Sweep =    1 | Direction = backward | Bond dimension =  800 | Noise =  1.00e-04 | Dav threshold =  1.00e-08
+Time elapsed =    181.889 | E =     -23.3991520602 | DE = 5.34e-06 | DW = 4.74851e-05
+
+Sweep =    2 | Direction =  forward | Bond dimension =  800 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    278.390 | E =     -23.3991606431 | DE = -8.58e-06 | DW = 4.72166e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  800 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
