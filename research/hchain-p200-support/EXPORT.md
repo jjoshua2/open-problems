@@ -28,7 +28,7 @@ The audit loads this trusted state through the verifier's internal JAX loader an
 | Test | Rows | Nonzero | Negative | Max relative error on nonzero amplitudes |
 |---|---:|---:|---:|---:|
 | Born draws, seed 734 | 512 | 512 | 0 | 7.11 × 10⁻¹⁴ |
-| One same-spin hop per draw | 512 | 511 | 0 | 7.11 × 10⁻¹⁴ |
+| 502 same-spin hops and 10 unchanged rows | 512 | 511 | 0 | 7.11 × 10⁻¹⁴ |
 | Uniform balanced strings | 2,048 | 40 | 13 | 9.95 × 10⁻¹⁴ |
 
-Seed 735 generates the balanced strings first, then the hops. The [saved report](audit.json) shows exact agreement on sign and support in all three groups. The empirical 40/2,048 is subject to sampling fluctuations. Counting structurally admitted strings directly in the packed table gives an upper bound of **1.31434%** over the full balanced population. Cancellations can reduce support further. This check compares two contraction paths sharing the same spin conversion. It cannot establish the ground energy, initialization success or correctness of any scorer's local energies.
+Seed 735 generates the balanced strings first, then the attempted hops. The original packer cleared the source before selecting the empty destination. Ten of 512 proposals restored the original occupation. The table covers all 512 outcomes and preserves the original seeded test. The [saved report](audit.json) shows exact agreement on sign and support in all three groups. The empirical 40/2,048 is subject to sampling fluctuations. Counting structurally admitted strings directly in the packed table gives an upper bound of **1.31434%** over the full balanced population. Cancellations can reduce support further. This check compares two contraction paths sharing the same spin conversion. It cannot establish the ground energy, initialization success or correctness of any scorer's local energies.
