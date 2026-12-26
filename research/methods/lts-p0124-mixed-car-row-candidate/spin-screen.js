@@ -1,0 +1,20 @@
+function screen(D,old,sym){
+const h=Number(D.unit),pi=Math.PI,n=3/(4*pi),b=.999524754,N=D.shells.at(-1),F=D.F.map(m=>m.map(a=>a.map(v=>v.map(x=>x/1e6))));
+let fields=[];for(let i=0;i<N;i++){let x=i+.5,k=D.shells.findLastIndex(a=>a<=x),u=(x-D.shells[k])/(D.shells[k+1]-D.shells[k]);fields.push(F.map((m,a)=>m.map((y,j)=>y.map(v=>(v[k]*(1-u)+v[k+1]*u)*(a===0?old.norm[j]:b))).flat()))}
+const B=[[0,1],[0,2],[1,2]],bm=B.map(([a,b])=>Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>i===a&&j===b?1:i===b&&j===a?-1:0))),metric=sym.G.map(g=>bm.map(A=>bm.map(B=>{let q=0;for(let i=0;i<3;i++)for(let j=0;j<3;j++)for(let k=0;k<3;k++)q+=2*A[i][j]*B[i][k]*g[j][k];return q})));
+const cuts=[.25,.5,.75,1,1.5,2,2.5,3,3.25,3.5,3.75,4,4.25,4.5,5,6,7],CT=cuts.length,y=sym.baseY.map((a,i)=>a+sym.newH[i]),pairs=[[0,0],[1,0],[1,1],[2,0],[2,1],[2,2]],RH=Array.from({length:3},()=>cuts.map(()=>new Float64Array(6))),RG=Array.from({length:3},()=>cuts.map(()=>new Float64Array(6))),oldScore=[];
+const J=(s,t,Q)=>(Math.max(0,(s+t)**2-Q*Q)-Math.max(0,(s-t)**2-Q*Q))/2;
+for(let r=0;r<3;r++){let val=0,c=sym.best[r].c,Q=sym.cuts[sym.best[r].k];for(let i=0;i<N;i++){let s=(i+.5)*h,fs=fields[i];for(let j=0;j<N;j++){let t=(j+.5)*h,ft=fields[j],la=0;for(let a=0;a<3;a++)for(let b0=0;b0<3;b0++){let z=a===b0?c[a]:a===0&&b0===1||a===1&&b0===0?c[3]:a===0&&b0===2||a===2&&b0===0?c[4]:c[5];la+=z*(fs[0][3*r+a]*ft[2][3*r+b0]-fs[2][3*r+a]*ft[0][3*r+b0]);}val+=h*h*s*t*la*la*J(s,t,Q)*(.5-Number(y[i]>0))/(4*pi*pi)}}
+oldScore.push(2/n*val/(2*pi*pi))}
+let jf=new Float64Array(CT),la=new Float64Array(3),lg=new Float64Array(3),ph=new Float64Array(6),pg=new Float64Array(6);
+for(let i=0;i<N;i++){let s=(i+.5)*h,fs=fields[i],occ=Number(y[i]>0);for(let j=0;j<N;j++){let t=(j+.5)*h,ft=fields[j],w=h*h*s*t*(.5-occ)/(4*pi*pi)*2/n/(2*pi*pi);for(let k=0;k<CT;k++)jf[k]=J(s,t,cuts[k]);for(let r=0;r<3;r++){let l=3*r;for(let k=0;k<3;k++){let[a,b]=B[k];la[k]=fs[0][l+a]*ft[2][l+b]-fs[0][l+b]*ft[2][l+a]-fs[2][l+a]*ft[0][l+b]+fs[2][l+b]*ft[0][l+a];lg[k]=fs[0][l+a]*ft[1][l+b]-fs[0][l+b]*ft[1][l+a]-fs[1][l+a]*ft[0][l+b]+fs[1][l+b]*ft[0][l+a]}
+for(let k=0;k<6;k++){let[a,b]=pairs[k];ph[k]=w*la[a]*la[b];pg[k]=-w*lg[a]*lg[b]}for(let k=0;k<CT;k++)for(let p=0;p<6;p++){RH[r][k][p]+=ph[p]*jf[k];RG[r][k][p]+=pg[p]*(2*s*t-jf[k])}}}}
+function maxEig(M,arr){let L=Array.from({length:3},()=>Array(3).fill(0));for(let i=0;i<3;i++)for(let j=0;j<=i;j++){let s=M[i][j];for(let k=0;k<j;k++)s-=L[i][k]*L[j][k];L[i][j]=i===j?Math.sqrt(s):s/L[j][j]}
+let inv=Array.from({length:3},()=>Array(3).fill(0));for(let i=0;i<3;i++)for(let j=0;j<3;j++){let s=Number(j===i);for(let k=0;k<i;k++)s-=L[i][k]*inv[k][j];inv[i][j]=s/L[i][i]}let A=Array.from({length:3},()=>Array(3).fill(0));pairs.forEach(([i,j],p)=>A[i][j]=A[j][i]=arr[p]);let B=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>inv[i].reduce((s,x,a)=>s+x*inv[j].reduce((t,y,b)=>t+y*A[a][b],0),0))),V=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>Number(i===j)));
+for(let it=0;it<30;it++){let p=0,q=1;for(let i=0;i<3;i++)for(let j=i+1;j<3;j++)if(Math.abs(B[i][j])>Math.abs(B[p][q])){p=i;q=j}if(Math.abs(B[p][q])<1e-16)break;let t=.5*Math.atan2(2*B[p][q],B[q][q]-B[p][p]),c=Math.cos(t),s=Math.sin(t);for(let i=0;i<3;i++){let a=B[i][p],b=B[i][q];B[i][p]=c*a-s*b;B[i][q]=s*a+c*b;}for(let i=0;i<3;i++){let a=B[p][i],b=B[q][i];B[p][i]=c*a-s*b;B[q][i]=s*a+c*b;}for(let i=0;i<3;i++){let a=V[i][p],b=V[i][q];V[i][p]=c*a-s*b;V[i][q]=s*a+c*b;}}
+let j=[0,1,2].reduce((p,q)=>B[q][q]>B[p][p]?q:p);let x=V.map(r=>r[j]),c=Array.from({length:3},(_,i)=>x.reduce((s,z,j)=>s+inv[j][i]*z,0));return {e:B[j][j],c,check:c.reduce((s,z,i)=>s+z*c.reduce((t,w,j)=>t+w*M[i][j],0),0)}
+}
+let rows=[];for(let r=0;r<3;r++)for(let k=0;k<CT;k++)rows.push({r,q:cuts[k],creation:maxEig(metric[r],RH[r][k]),ann:maxEig(metric[r],RG[r][k]),replaceBaselineDerivative:oldScore[r]});
+return {metric,oldScore,rows};
+}
+module.exports=screen;

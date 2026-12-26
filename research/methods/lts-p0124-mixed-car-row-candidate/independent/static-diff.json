@@ -1,0 +1,116 @@
+[
+  {
+    "i": 4,
+    "j": 4,
+    "a": [
+      "# Modified: CAR pair rows, parameters, translated Gauss panels, primitive",
+      "# tables, normalization checks, Bernstein interpolation and integration."
+    ],
+    "b": [
+      "# Adapted by ChatGPT Dot from green87945 #371787 at 5468dffd12763b5afb658419bbb71e796f2ee9c5 (Apache-2.0).",
+      "# New: rational symmetric alpha-mixed pair creator rows; all density-wave,",
+      "# signed-smearing, zero-mode, quadrature and filling proof machinery retained.",
+      "# Candidate only until independent cold execution."
+    ]
+  },
+  {
+    "i": 468,
+    "j": 470,
+    "a": [],
+    "b": [
+      "C_DEN = 1000000",
+      "C_MIX = [[[1410774,116331,10096],[116331,-878438,-565752],[10096,-565752,8603610]],[[1418870,0,-22276],[0,-347866,0],[-22276,0,-389018]],[[-361731,886851,0],[886851,2150762,58482],[0,58482,-252540]]]",
+      "assert all(C_MIX[i][a][b] == C_MIX[i][b][a] for i in range(3) for a in range(3) for b in range(3))",
+      ""
+    ]
+  },
+  {
+    "i": 503,
+    "j": 509,
+    "a": [],
+    "b": [
+      "    # Each symmetric rational row D has squared CAR norm <= integral sum |C f|^2.",
+      "    mix_norm_hi = []",
+      "    for i in range(3):",
+      "        combined = [[sum(C_MIX[i][a][j] * F[0][i][j][k] for j in range(3)) for k in range(len(sh))] for a in range(3)]",
+      "        z = factor_hi * scales[i] ** 2 * sum(integral_integer(row) for row in combined) / C_DEN ** 2",
+      "        assert z < 1",
+      "        mix_norm_hi.append(z)",
+      "    print('exact mixed CAR row norm uppers', [float(z) for z in mix_norm_hi], flush=True)"
+    ]
+  },
+  {
+    "i": 643,
+    "j": 657,
+    "a": [
+      "cutoffs = [184, 204, 204]"
+    ],
+    "b": [
+      "cutoffs = [184, 200, 160]",
+      "CM = V(np.array(C_MIX)) / cast(Q(C_DEN))"
+    ]
+  },
+  {
+    "i": 899,
+    "j": 914,
+    "a": [
+      "        parts.append((ft, wt, plus, minus))"
+    ],
+    "b": [
+      "        # Symmetric alpha mixing precomputed on each t panel, outside s batches.",
+      "        cf = stack([stack([sum(CM[a, j, k] * ft[0, a, k] for k in range(3)) for j in range(3)]) for a in range(3)])",
+      "        ch = stack([stack([sum(CM[a, j, k] * ft[2, a, k] for k in range(3)) for j in range(3)]) for a in range(3)])",
+      "        parts.append((ft, wt, plus, minus, cf, ch))"
+    ]
+  },
+  {
+    "i": 910,
+    "j": 928,
+    "a": [
+      "        for ft, wt, plus, minus in parts:"
+    ],
+    "b": [
+      "        for ft, wt, plus, minus, cf, ch in parts:"
+    ]
+  },
+  {
+    "i": 927,
+    "j": 945,
+    "a": [
+      "                L = ph - hp"
+    ],
+    "b": [
+      "                # L_C(s,t)=f(s)^T C h(t)-h(s)^T C f(t), C symmetric.",
+      "                L = dot3(sf[0, a].T, ch[a]) - dot3(sf[2, a].T, cf[a])"
+    ]
+  },
+  {
+    "i": 1016,
+    "j": 1035,
+    "a": [
+      "# Each spin contributes a separate pair row of weight two.",
+      "sR = K / (2 * sq(pi))"
+    ],
+    "b": [
+      "# Each spin contributes one C-mixed row; the normalization includes the",
+      "# old weight sqrt(2) if C=sqrt(2)*I, so no additional factor two.",
+      "sR = K / (4 * sq(pi))"
+    ]
+  },
+  {
+    "i": 1040,
+    "j": 1060,
+    "a": [
+      "assert 50115000 < digits < 64680000"
+    ],
+    "b": [
+      "assert 50218410 < digits < 64680000  # fail closed unless strictly above the pinned pending comparator"
+    ]
+  },
+  {
+    "i": 1043,
+    "j": 1063,
+    "a": [],
+    "b": []
+  }
+]

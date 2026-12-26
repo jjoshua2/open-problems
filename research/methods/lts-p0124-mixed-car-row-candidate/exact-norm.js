@@ -1,0 +1,10 @@
+function rationalNorm(D,C){
+function gcd(a,b){a=a<0n?-a:a;while(b){let r=a%b;a=b;b=r}return a}const Q=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(!b)throw Error('zero');if(b<0n){a=-a;b=-b}let g=gcd(a,b);return [a/g,b/g]},add=(a,b)=>Q(a[0]*b[1]+a[1]*b[0],a[1]*b[1]),sub=(a,b)=>add(a,Q(-b[0],b[1])),mul=(a,b)=>Q(a[0]*b[0],a[1]*b[1]),div=(a,b)=>Q(a[0]*b[1],a[1]*b[0]),pow=(a,k)=>Q(a[0]**BigInt(k),a[1]**BigInt(k)),cmp=(a,b)=>a[0]*b[1]-a[1]*b[0],str=a=>a.map(String),floor=a=>a[0]>=0n?a[0]/a[1]:(a[0]-a[1]+1n)/a[1];
+function atan(q,m){let s=Q(0);for(let k=0;k<m;k++)s=add(s,Q(BigInt(k%2?-1:1),BigInt(q)**BigInt(2*k+1)*BigInt(2*k+1)));let t=add(s,Q(BigInt(m%2?-1:1),BigInt(q)**BigInt(2*m+1)*BigInt(2*m+1)));return cmp(s,t)<0n?[s,t]:[t,s]}
+let [a,b]=atan(5,40),[c,d]=atan(239,16),pl=sub(mul(Q(16),a),mul(Q(4),d)),ph=sub(mul(Q(16),b),mul(Q(4),c));if(cmp(pl,ph)>=0n)throw Error('pi');const unit=Q(199912,10000000),den=BigInt(D.scale_den),factor=div(pow(unit,3),mul(Q(120n*den*den),pow(pl,2)));
+function I(v){let z=0n;for(let k=0;k<D.shells.length-1;k++){let A=BigInt(D.shells[k]),B=BigInt(D.shells[k+1]),d=B-A,u=BigInt(v[k]),w=BigInt(v[k+1]),m=[];for(let p=0n;p<3n;p++)m.push(60n*A*A/(p+1n)+120n*A*d/(p+2n)+60n*d*d/(p+3n));let[m0,m1,m2]=m;z+=d*((m0-2n*m1+m2)*u*u+2n*(m1-m2)*u*w+m2*w*w)}return z}
+function isqrt(n){let x=1n<<BigInt(Math.ceil(n.toString(2).length/2));for(;;){let y=(x+n/x)/2n;if(y>=x)return x;x=y}}
+let rows=[];for(let r=0;r<3;r++){let F=D.F[0][r],norm=mul(Q(2n*F.reduce((s,v)=>s+I(v),0n)),factor),xx=div(Q(999999999,1000000000),norm),sc=Q(isqrt(floor(mul(xx,Q(10n**24n)))),10n**12n),c=C[r].map(x=>x.map(BigInt)),z=0n;for(let row of c){let v=F[0].map((_,k)=>row.reduce((s,x,j)=>s+x*BigInt(F[j][k]),0n));z+=I(v)}let cn=mul(mul(factor,pow(sc,2)),Q(z,10n**12n));if(c.some((row,i)=>row.some((x,j)=>x!==c[j][i]))||cmp(cn,Q(1))>=0n||cmp(mul(norm,pow(sc,2)),Q(1))>=0n)throw Error('norm');rows.push({scale:str(sc),originalNormUpper:str(mul(norm,pow(sc,2))),mixedNormUpper:str(cn),approx:Number(cn[0])/Number(cn[1]),margin:str(sub(Q(1),cn))})}
+return {rows,pi:[str(pl),str(ph)]};
+}
+module.exports=rationalNorm;

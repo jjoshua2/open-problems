@@ -1,0 +1,25 @@
+{
+  "scope": "exact new symmetric CAR-row theorem + norm/control; rational candidate and bounded numeric screens, NO cold numerical certification/new bound",
+  "files": {
+    "README.md": "1381b4a4f79e0d9b8afc86555a5f4f074fdebaa2",
+    "UPSTREAM_README.md": "e0d8d1c7e2eb870fdf7095e868b47b81038642e0",
+    "run_candidate.py": "e0c29c082dd10d8865ad69eaccfc67a23090e1a1",
+    "candidate-status.json": "08afbaebd9a6a0dabbddc211a54ea1f3ba3583de",
+    "source-anchors.json": "e38a4bcdc64bec2c83942ec4bd1e33d2745bd5ef",
+    "rational-C.json": "c68ddc595587fba33e533255d05e296429584eea",
+    "exact-norm.js": "d908d8fd9f985d9bb0b0f850a22088785a922e07",
+    "exact-norm-rows.json": "1a80c87765eeee03e47fb68a95270b9ce31f7d76",
+    "literal-CAR.js": "1c70639e6a618b3e0419e8ae6e77d0876aee381c",
+    "literal-CAR-rows.json": "9ae3b78e59a3825e8f57280da70ec0104e5d264d",
+    "ann-screen.js": "99e34233e3fa7777044aaa1319899a314a675b93",
+    "ann-screen-rows.json": "5390f2d1adf4b41a5f023052d0edc16ed7448464",
+    "group-screen.js": "e2c9790e91675769dd43bc66ef02295a887b5e47",
+    "group-screen-rows.json": "c0be2dc8cb96279fc83cfb82326e4bf03c756b4b",
+    "sym-screen.js": "80a325a3573b1e27cb5bb88c93c2b9f2d81c8052",
+    "sym-screen-rows.json": "aa72cbe61bbb3684922f0ee1450c98faaf55dc1a",
+    "spin-screen.js": "cead3f8d413183a82ba2d82afa38996fcb6cf700",
+    "spin-screen-rows.json": "99a3f9ee2007edf8179be8289b942713fe5f4633",
+    "rational-screen.js": "b828d2c7d3f804bb13e9644dcd312f8c47932423",
+    "rational-screen-rows.json": "0aad5eed7bbc1dfac8c0c66c88d9fbb5d9c6aafe"
+  }
+}

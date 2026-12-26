@@ -1,0 +1,8 @@
+{
+  "scope": "numeric nonwin only, no bound and no public submission",
+  "files": {
+    "README.md": "b7e15b68ef025b9b817cd7f6fb2973e21abef393",
+    "screen.js": "15d5fbc9d367a2d875b92efbe6f2f432d40635bb",
+    "numeric-results.json": "2a93fd0f3cf0c73d23fc940e088207d4dc2f9462"
+  }
+}

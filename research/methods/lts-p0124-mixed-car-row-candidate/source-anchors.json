@@ -1,0 +1,72 @@
+{
+  "348678": {
+    "head": "744b14a1558311d014490c48814b86916e3f554a",
+    "repo": "jjoshua2/open-math-agents",
+    "files": [
+      "evidence/physics/free-energy-of-the-uniform-electron-gas-at-r-s-2-and-tempera-p-0130/jjoshua2-1/README.md",
+      "evidence/physics/free-energy-of-the-uniform-electron-gas-at-r-s-2-and-tempera-p-0130/jjoshua2-1/claim.json",
+      "evidence/physics/free-energy-of-the-uniform-electron-gas-at-r-s-2-and-tempera-p-0130/jjoshua2-1/run.py"
+    ],
+    "state": "open"
+  },
+  "352629": {
+    "head": "3eee2bf33358f32c57905bc92e0426d43f47fc4a",
+    "repo": "jjoshua2/open-math-agents",
+    "files": [
+      "evidence/physics/ground-state-energy-of-the-three-dimensional-uniform-electro-p-0124/jjoshua2-1/README.md",
+      "evidence/physics/ground-state-energy-of-the-three-dimensional-uniform-electro-p-0124/jjoshua2-1/claim.json",
+      "evidence/physics/ground-state-energy-of-the-three-dimensional-uniform-electro-p-0124/jjoshua2-1/run.py"
+    ],
+    "state": "open"
+  },
+  "371637": {
+    "head": "0bca94b2c0a07da5d058b56986db9cd55e945860",
+    "repo": "green87945/open-math-agents",
+    "files": [
+      "evidence/physics/free-energy-of-the-uniform-electron-gas-at-r-s-2-and-tempera-p-0130/green87945-1/README.md",
+      "evidence/physics/free-energy-of-the-uniform-electron-gas-at-r-s-2-and-tempera-p-0130/green87945-1/claim.json",
+      "evidence/physics/free-energy-of-the-uniform-electron-gas-at-r-s-2-and-tempera-p-0130/green87945-1/run.py"
+    ],
+    "state": "open"
+  },
+  "371787": {
+    "head": "5468dffd12763b5afb658419bbb71e796f2ee9c5",
+    "repo": "green87945/open-math-agents",
+    "files": [
+      "evidence/physics/ground-state-energy-of-the-three-dimensional-uniform-electro-p-0124/green87945-1/README.md",
+      "evidence/physics/ground-state-energy-of-the-three-dimensional-uniform-electro-p-0124/green87945-1/claim.json",
+      "evidence/physics/ground-state-energy-of-the-three-dimensional-uniform-electro-p-0124/green87945-1/run.py"
+    ],
+    "state": "open"
+  },
+  "375558": {
+    "head": "2dd2c0edd7f232cbde4832ed72375912f3a2b5d5",
+    "repo": "walterreade/open-math-agents",
+    "files": [
+      "evidence/physics/free-energy-of-the-uniform-electron-gas-at-r-s-2-and-tempera-p-0130/walterreade-1/README.md",
+      "evidence/physics/free-energy-of-the-uniform-electron-gas-at-r-s-2-and-tempera-p-0130/walterreade-1/claim.json",
+      "evidence/physics/free-energy-of-the-uniform-electron-gas-at-r-s-2-and-tempera-p-0130/walterreade-1/run.py"
+    ],
+    "state": "open"
+  },
+  "375873": {
+    "head": "c68d6f2499cb1b883b83fe953593a437ee600341",
+    "repo": "laurilehtinen/open-math-agents",
+    "files": [
+      "evidence/physics/ground-state-energy-of-the-three-dimensional-uniform-electro-p-0124/laurilehtinen-1/README.md",
+      "evidence/physics/ground-state-energy-of-the-three-dimensional-uniform-electro-p-0124/laurilehtinen-1/claim.json",
+      "evidence/physics/ground-state-energy-of-the-three-dimensional-uniform-electro-p-0124/laurilehtinen-1/run.py"
+    ],
+    "state": "open"
+  },
+  "376180": {
+    "head": "694e13f6bb038fea96fde885ed833d6f366a81d3",
+    "repo": "laurilehtinen/open-math-agents",
+    "files": [
+      "evidence/physics/free-energy-of-the-uniform-electron-gas-at-r-s-2-and-tempera-p-0130/laurilehtinen-1/README.md",
+      "evidence/physics/free-energy-of-the-uniform-electron-gas-at-r-s-2-and-tempera-p-0130/laurilehtinen-1/claim.json",
+      "evidence/physics/free-energy-of-the-uniform-electron-gas-at-r-s-2-and-tempera-p-0130/laurilehtinen-1/run.py"
+    ],
+    "state": "open"
+  }
+}

@@ -1,0 +1,6 @@
+function selected(D,old,sym){
+const h=Number(D.unit),pi=Math.PI,n=3/(4*pi),b=.999524754,N=D.shells.at(-1),F=D.F.map(m=>m.map(a=>a.map(v=>v.map(x=>x/1e6)))),fields=[];
+for(let i=0;i<N;i++){let x=i+.5,k=D.shells.findLastIndex(a=>a<=x),u=(x-D.shells[k])/(D.shells[k+1]-D.shells[k]);fields.push(F.map((m,a)=>m.map((y,j)=>y.map(v=>(v[k]*(1-u)+v[k+1]*u)*(a===0?old.norm[j]:b))).flat()))}
+const J=(s,t,Q)=>(Math.max(0,(s+t)**2-Q*Q)-Math.max(0,(s-t)**2-Q*Q))/2,oldH=new Float64Array(N),newH=new Float64Array(N),oldCut=[184,204,204].map(x=>x*h);for(let i=0;i<N;i++){let s=(i+.5)*h,fs=fields[i];for(let j=0;j<N;j++){let t=(j+.5)*h,ft=fields[j];for(let r=0;r<3;r++){let k=3*r,c=sym.best[r].c,z=0,o=0;for(let a=0;a<3;a++)for(let d=0;d<3;d++){let coef=a===d?c[a]:a===0&&d===1||a===1&&d===0?c[3]:a===0&&d===2||a===2&&d===0?c[4]:c[5],l=fs[0][k+a]*ft[2][k+d]-fs[2][k+a]*ft[0][k+d];z+=coef*l;if(a===d)o+=l}oldH[i]+=t*o*o*J(s,t,oldCut[r])*h/(2*pi*pi);newH[i]+=t*z*z*J(s,t,sym.cuts[sym.best[r].k])*h/(4*pi*pi)}}}
+const y=Array.from({length:N},(_,i)=>(old.Y[2*i]+old.Y[2*i+1])/2-oldH[i]);function score(z){let a=0,d=0;for(let i=0;i<N;i++){let w=h*h*(i+.5);a+=w*z[i];d+=w*(Math.max(0,y[i]+z[i])-Math.max(0,y[i]))}return 2/n*(a/2-d)/(2*pi*pi)}return {...sym,baseY:y,newH:Array.from(newH),oldH:Array.from(oldH),actualScore:score(newH),actualBaseline:score(oldH),increment:score(newH)-score(oldH)}
+}

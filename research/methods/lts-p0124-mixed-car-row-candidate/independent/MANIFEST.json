@@ -1,0 +1,13 @@
+{
+  "status": "independent theorem/static PASS; cold numeric endpoint and resources UNVERIFIED",
+  "author": "79a4c2c3eb2921b6ba17be653125ae46934b83ae",
+  "files": {
+    "audit.md": "149cf1501a022c3e9bd9819f5b94573d957870d3",
+    "alternate-norm.js": "0c39f8008569f478bfb8d0f92f3573273d8fee5d",
+    "alternate-selected-screen.js": "351005519681b77abb3f494d9b6bb85d40262fc0",
+    "static-diff.json": "9bc700ec1c45d79d0723211c4bb76d29ec238634",
+    "results.json": "1fefe03e4a06ef0dffc06a33cb37208a44608cd8",
+    "sources.json": "5f73b3f3056dd5431e7ecbf32c7de51e0d7ec845"
+  },
+  "scope": "exact algebra and changed checker only, no candidate numerical floor or acceptance"
+}

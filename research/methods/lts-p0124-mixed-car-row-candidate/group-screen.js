@@ -1,0 +1,22 @@
+function screen(D,old){
+const h=Number(D.unit),pi=Math.PI,n=3/(4*pi),b=.999524754,N=D.shells.at(-1),F=D.F.map(m=>m.map(a=>a.map(v=>v.map(x=>x/1e6)))) ,fn=Array.from({length:3},()=>Array(3).fill(0));for(let j=0;j<3;j++)for(let k=0;k<D.shells.length-1;k++){let A=D.shells[k]*h,B=D.shells[k+1]*h;for(let x of [.1127016653792583,.5,.8872983346207417]){let s=A+(B-A)*x,ww=(x===.5?4/9:5/18)*(B-A)*s*s/(2*pi*pi);for(let l=0;l<3;l++){let u=F[0][j][l][k]*(1-x)+F[0][j][l][k+1]*x;fn[j][l]+=ww*u*u*old.norm[j]**2}}}
+let fields=[];for(let i=0;i<N;i++){let x=i+.5,k=D.shells.findLastIndex(a=>a<=x),u=(x-D.shells[k])/(D.shells[k+1]-D.shells[k]);fields.push(F.map((m,a)=>m.map((y,j)=>y.map(v=>(v[k]*(1-u)+v[k+1]*u)*(a===0?old.norm[j]:b))).flat()))}
+const cuts=[0,.5,1,1.5,2,2.5,3,3.25,3.5,3.75,4,4.25,4.5,4.75,5,5.5,6,7,8],G=7,CT=cuts.length,RH=Array.from({length:3},()=>Array.from({length:G},()=>cuts.map(()=>new Float64Array(N)))),RG=Array.from({length:3},()=>Array.from({length:G},()=>cuts.slice(1,7).map(()=>new Float64Array(N)))),oldH=new Float64Array(N),oldCut=[184,204,204].map(x=>x*h);
+function J(s,t,Q){return (Math.max(0,(s+t)**2-Q*Q)-Math.max(0,(s-t)**2-Q*Q))/2}
+let jh=new Float64Array(CT),jg=new Float64Array(6);
+for(let i=0;i<N;i++){let s=(i+.5)*h,fs=fields[i];for(let j=0;j<N;j++){let t=(j+.5)*h,ft=fields[j];for(let k=0;k<CT;k++)jh[k]=J(s,t,cuts[k]);for(let k=0;k<6;k++)jg[k]=2*s*t-jh[k+1];for(let r=0;r<3;r++){let l0=3*r,ah=[],ag=[];for(let k=l0;k<l0+3;k++){ah.push(fs[0][k]*ft[2][k]-fs[2][k]*ft[0][k]);ag.push(fs[0][k]*ft[1][k]-fs[1][k]*ft[0][k]);}
+oldH[i]+=t*(ah[0]+ah[1]+ah[2])**2*J(s,t,oldCut[r])*h/(2*pi*pi);
+for(let m=1;m<=7;m++){let zh=0,zg=0;for(let a=0;a<3;a++)if(m>>a&1){zh+=ah[a];zg+=ag[a]}zh=t*zh*zh;zg=t*zg*zg;for(let k=0;k<CT;k++)RH[r][m-1][k][i]+=zh*jh[k];for(let k=0;k<6;k++)RG[r][m-1][k][i]+=zg*jg[k];}}}}
+const y=Array.from({length:N},(_,i)=>(old.Y[2*i]+old.Y[2*i+1])/2-oldH[i]),zold=Array.from(oldH),partitions=[[7],[1,6],[2,5],[3,4],[1,2,4]];
+function vec(r,m,k,alpha,ann=false){let d=alpha*.999999999/(fn[r].reduce((s,x,i)=>s+(m>>i&1?x:0),0));return Array.from((ann?RG:RH)[r][m-1][k],z=>z*h*d/(4*pi*pi))}
+function score(z,ann=false){let tot=0,delta=0;for(let i=0;i<N;i++){let w=h*h*(i+.5);tot+=w*z[i];delta+=w*(Math.max(0,y[i]+(ann?-z[i]:z[i]))-Math.max(0,y[i]))}return 2/n*((ann?-1:1)*tot/2-delta)/(2*pi*pi)}
+// Coordinate optimization for complete creation correction; baseline evaluated relative original no-pair.
+function value(rows){let z=new Float64Array(N);for(let p of rows){if(p.alpha===0)continue;let a=vec(p.r,p.m,p.k,p.alpha);for(let i=0;i<N;i++)z[i]+=a[i];}return score(z)}
+let baseline=score(zold),best=null,census=[],allOpts=[];
+for(let r=0;r<3;r++){let opts=[];for(let p of partitions){let selected=[];for(let m of p){let best=null;for(let k=0;k<CT;k++)for(let alpha of [0,.25,.5,.75,1]){let z={r,m,k,q:cuts[k],alpha};let e=value([...selected,z]);if(best===null||e>best.e)best={e,...z}}selected.push(best)}opts.push({p,selected,score:value(selected)})}opts.sort((a,b)=>b.score-a.score);allOpts.push(opts);census.push(opts.map(x=>({p:x.p,score:x.score,selected:x.selected})))}
+let selected=allOpts.flatMap(x=>x[0].selected);for(let it=0;it<3;it++)for(let r=0;r<3;r++){let rest=selected.filter(x=>x.r!==r),win=null;for(let p of partitions){let curr=[];for(let m of p){let best=null;for(let k=0;k<CT;k++)for(let alpha of [0,.25,.5,.75,1]){let z={r,m,k,q:cuts[k],alpha},e=value([...rest,...curr,z]);if(best===null||e>best.e)best={e,...z}}curr.push(best)}let e=value([...rest,...curr]);if(win===null||e>win.e)win={e,curr}}selected=rest.concat(win.curr)}
+let newgain=value(selected),whole={baseline,newgain,increment:newgain-baseline,selected};
+let combined=new Float64Array(N);for(let p of selected){let x=vec(p.r,p.m,p.k,p.alpha);for(let i=0;i<N;i++)combined[i]+=x[i]}let yH=y.map((x,i)=>x+combined[i]),ann=[];for(let r=0;r<3;r++)for(let m=1;m<=7;m++){let best=null;for(let k=0;k<6;k++)for(let alpha of [.125,.25,.5,1]){let z=vec(r,m,k,alpha,true),tot=0,delta=0;for(let i=0;i<N;i++){let w=h*h*(i+.5);tot+=w*z[i];delta+=w*(Math.max(0,yH[i])-Math.max(0,yH[i]-z[i]))}let gain=2/n*(delta-tot/2)/(2*pi*pi);if(best===null||gain>best.gain)best={r,m,k,q:cuts[k+1],alpha,gain}}ann.push(best)}
+return {fn,whole,census,ann};
+}
+module.exports=screen;

@@ -1,0 +1,60 @@
+{
+  "prs": {
+    "352629": {
+      "state": "open",
+      "merged": false,
+      "head": "3eee2bf33358f32c57905bc92e0426d43f47fc4a",
+      "repo": "jjoshua2/open-math-agents",
+      "user": "jjoshua2",
+      "title": "Physics result: ground-state-energy-of-the-three-dimensional-uniform-electro-p-0124"
+    },
+    "371787": {
+      "state": "open",
+      "merged": false,
+      "head": "5468dffd12763b5afb658419bbb71e796f2ee9c5",
+      "repo": "green87945/open-math-agents",
+      "user": "green87945",
+      "title": "Physics result: ground-state-energy-of-the-three-dimensional-uniform-electro-p-0124"
+    },
+    "375873": {
+      "state": "open",
+      "merged": false,
+      "head": "c68d6f2499cb1b883b83fe953593a437ee600341",
+      "repo": "laurilehtinen/open-math-agents",
+      "user": "laurilehtinen",
+      "title": "Physics result: ground-state-energy-of-the-three-dimensional-uniform-electro-p-0124"
+    }
+  },
+  "files": {
+    "371787/README.md": {
+      "sha": "e0d8d1c7e2eb870fdf7095e868b47b81038642e0"
+    },
+    "371787/claim.json": {
+      "sha": "a22add8a86e4d79b1a02a6487e5ec406b5a2b482",
+      "claim": "{\"interval\": [\"0.5021841\", \"0.6468\"]}\n"
+    },
+    "371787/run.py": {
+      "sha": "73ace6350d9293c3a085bc6f8af2ade4a7322ee0"
+    },
+    "375873/README.md": {
+      "sha": "a52f5eb1b073ac960cde065245ed7c171f2f40f3"
+    },
+    "375873/claim.json": {
+      "sha": "bd7edd51486b39d6020dd80eab1c8e88c8e1acc1",
+      "claim": "{\"interval\": [\"0.2049\", \"0.6136873\"]}\n"
+    },
+    "375873/run.py": {
+      "sha": "3670aa1ec1fd3c940306759d2371d07b72536065"
+    },
+    "352629/README.md": {
+      "sha": "fef112e0ee8df502e3e848315715f82235418a91"
+    },
+    "352629/claim.json": {
+      "sha": "401b4c959ba0afc7d7e46e4febac76b12d5972a4",
+      "claim": "{\"interval\":[\"10023/20000\",\"61587/100000\"]}\n"
+    },
+    "352629/run.py": {
+      "sha": "03e4428707901d8bfae2450f5adbfaf1b3a4cf42"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+function controls(){
+const n=4,N=1<<n,pc=x=>{let p=0;while(x){x&=x-1;p++}return p},Z=()=>Array.from({length:N},()=>Array(N).fill(0n)),add=(A,B,c=1n)=>A.map((r,i)=>r.map((x,j)=>x+c*B[i][j])),mul=(A,B)=>A.map(r=>Array.from({length:N},(_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0n))),T=A=>A.map((r,i)=>r.map((_,j)=>A[j][i])),scale=(A,c)=>A.map(r=>r.map(x=>x*c)),iszero=A=>A.every(r=>r.every(x=>x===0n)),eq=(A,B)=>iszero(add(A,B,-1n)),a=[];
+for(let k=0;k<n;k++){let A=Z();for(let m=0;m<N;m++)if(m>>k&1)A[m^(1<<k)][m]=pc(m&((1<<k)-1))%2?-1n:1n;a.push(A)}
+const f=[[2,-1],[1,3],[0,2]],g=[[1,2],[-2,0],[3,1]],h=[[3,1],[2,-1],[1,-2]],op=(v,sp)=>v.reduce((A,x,k)=>add(A,a[sp*2+k],BigInt(x)),Z()),F=[0,1].map(s=>f.map(v=>op(v,s))),G=[0,1].map(s=>g.map(v=>op(v,s))),H=[0,1].map(s=>h.map(v=>op(v,s))),C=[[2,-1,3],[-1,1,2],[3,2,-2]],A=[[0,2,-1],[-2,0,3],[1,-3,0]],lin=(ops,row)=>ops.reduce((x,y,j)=>add(x,y,BigInt(row[j])),Z());
+let bOrth=0,pair=0,negative=false;
+const kernel=(M,v,s,t)=>M.reduce((u,r,i)=>u+r.reduce((q,x,j)=>q+BigInt(x)*(BigInt(f[i][s])*BigInt(v[j][t])-BigInt(v[i][s])*BigInt(f[j][t])),0n),0n);
+for(let sp=0;sp<2;sp++)for(let create of [false,true]){let D=C.map(row=>lin(F[sp].map(x=>create?T(x):x),row)),B=F[sp].map(x=>create?scale(T(x),-1n):x),z=D.reduce((s,x,j)=>add(s,mul(x,B[j])),Z());if(!iszero(z))throw Error('orth');bOrth++;
+let row=D.reduce((s,x,j)=>add(s,mul(x,create?T(H[sp][j]):G[sp][j])),Z()),v=create?h:g,p=Z();for(let s=0;s<2;s++)for(let t=s+1;t<2;t++){let x=create?T(a[2*sp+s]):a[2*sp+s],y=create?T(a[2*sp+t]):a[2*sp+t];p=add(p,mul(x,y),kernel(C,v,s,t))}if(!eq(row,p))throw Error('pair');pair++;
+let Cbad=C.map(r=>r.slice());Cbad[0][1]++;let Db=Cbad.map(row=>lin(F[sp].map(x=>create?T(x):x),row));if(!iszero(Db.reduce((s,x,j)=>add(s,mul(x,B[j])),Z())))negative=true;
+}
+let mixedOrth=0,mixedPair=0;for(let create of [false,true]){let U=A.map(row=>lin(F[1].map(x=>create?T(x):x),row)),V=A[0].map((_,j)=>lin(F[0].map(x=>create?T(x):x),A.map(r=>r[j]))),z=Z(),p=Z();for(let j=0;j<3;j++){z=add(z,mul(U[j],create?T(F[0][j]):F[0][j]));z=add(z,mul(V[j],create?T(F[1][j]):F[1][j]));p=add(p,mul(U[j],create?T(H[0][j]):G[0][j]));p=add(p,mul(V[j],create?T(H[1][j]):G[1][j]))}if(!iszero(z))throw Error('mixed orth');mixedOrth++;let v=create?h:g,q=Z();for(let s=0;s<2;s++)for(let t=0;t<2;t++){if(kernel(A,v,s,t)!==kernel(A,v,t,s))throw Error('symmetric');q=add(q,mul(create?T(a[s]):a[s],create?T(a[2+t]):a[2+t]),kernel(A,v,s,t))}if(!eq(p,q))throw Error('mixed pair');mixedPair++;}
+if(!negative)throw Error('negative control');return {Fock:N,bOrth,pair,mixedOrth,mixedPair,nonSymmetricRejected:negative};
+}
+module.exports=controls;

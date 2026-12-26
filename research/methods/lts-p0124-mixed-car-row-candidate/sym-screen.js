@@ -1,0 +1,21 @@
+function screen(D,old){
+const h=Number(D.unit),pi=Math.PI,n=3/(4*pi),b=.999524754,N=D.shells.at(-1),F=D.F.map(m=>m.map(a=>a.map(v=>v.map(x=>x/1e6))));
+let G=Array.from({length:3},()=>Array.from({length:3},()=>Array(3).fill(0)));for(let r=0;r<3;r++)for(let k=0;k<D.shells.length-1;k++){let A=D.shells[k]*h,B=D.shells[k+1]*h;for(let x of [.1127016653792583,.5,.8872983346207417]){let s=A+(B-A)*x,w=(x===.5?4/9:5/18)*(B-A)*s*s/(2*pi*pi),f=F[0][r].map(v=>(v[k]*(1-x)+v[k+1]*x)*old.norm[r]);for(let a=0;a<3;a++)for(let c=0;c<3;c++)G[r][a][c]+=w*f[a]*f[c]}}
+const B=[[0,0],[1,1],[2,2],[0,1],[0,2],[1,2]],bm=B.map(([a,b])=>Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>Number(i===a&&j===b||i===b&&j===a)))),metric=G.map(g=>bm.map(A=>bm.map(B=>{let q=0;for(let i=0;i<3;i++)for(let j=0;j<3;j++)for(let k=0;k<3;k++)q+=A[i][j]*B[i][k]*g[j][k];return q})));
+let fields=[];for(let i=0;i<N;i++){let x=i+.5,k=D.shells.findLastIndex(a=>a<=x),u=(x-D.shells[k])/(D.shells[k+1]-D.shells[k]);fields.push(F.map((m,a)=>m.map((y,j)=>y.map(v=>(v[k]*(1-u)+v[k+1]*u)*(a===0?old.norm[j]:b))).flat()))}
+const cuts=[160,170,180,184,190,195,200,204,210,220,230].map(x=>x*h),CT=cuts.length,pairs=[];for(let i=0;i<6;i++)for(let j=0;j<=i;j++)pairs.push([i,j]);let R=Array.from({length:3},()=>cuts.map(()=>pairs.map(()=>new Float64Array(N)))),oldH=new Float64Array(N),oldCut=[184,204,204].map(x=>x*h);
+const J=(s,t,Q)=>(Math.max(0,(s+t)**2-Q*Q)-Math.max(0,(s-t)**2-Q*Q))/2;
+let jf=new Float64Array(CT),la=new Float64Array(6),prod=new Float64Array(21);
+for(let i=0;i<N;i++){let s=(i+.5)*h,fs=fields[i];for(let j=0;j<N;j++){let t=(j+.5)*h,ft=fields[j];for(let k=0;k<CT;k++)jf[k]=J(s,t,cuts[k]);for(let r=0;r<3;r++){let l=3*r;for(let k=0;k<6;k++){let [a,b]=B[k];let z=fs[0][l+a]*ft[2][l+b]-fs[2][l+a]*ft[0][l+b];if(a!==b)z+=fs[0][l+b]*ft[2][l+a]-fs[2][l+b]*ft[0][l+a];la[k]=z}oldH[i]+=t*(la[0]+la[1]+la[2])**2*J(s,t,oldCut[r])*h/(2*pi*pi);for(let k=0;k<21;k++){let [a,b]=pairs[k];prod[k]=t*la[a]*la[b]*(a===b?1:2)}for(let k=0;k<CT;k++)if(jf[k]>0)for(let p=0;p<21;p++)R[r][k][p][i]+=prod[p]*jf[k]}}}
+const y=Array.from({length:N},(_,i)=>(old.Y[2*i]+old.Y[2*i+1])/2-oldH[i]),W=Float64Array.from({length:N},(_,i)=>h*h*(i+.5)),norm=(r,c)=>Math.sqrt(c.reduce((u,x,i)=>u+x*c.reduce((v,z,j)=>v+z*metric[r][i][j],0),0)),normalize=(r,c)=>{let q=norm(r,c);return c.map(x=>x*Math.sqrt(.999999999)/q)};
+function vec(r,k,c){let v=new Float64Array(N);for(let p=0;p<21;p++){let[a,b]=pairs[p],q=c[a]*c[b]*h/(4*pi*pi),row=R[r][k][p];for(let i=0;i<N;i++)v[i]+=q*row[i]}return v}
+function score(z){let tot=0,delta=0;for(let i=0;i<N;i++){tot+=W[i]*z[i];delta+=W[i]*(Math.max(0,y[i]+z[i])-Math.max(0,y[i]))}return 2/n*(tot/2-delta)/(2*pi*pi)}
+let orig=[0,1,2].map((r)=>{let k=[3,7,7][r],c=[Math.sqrt(2),Math.sqrt(2),Math.sqrt(2),0,0,0];return{r,k,c,z:vec(r,k,c)}}),baseline=score(oldH),best=orig.map(x=>({...x,z:x.z.slice()})),history=[];
+function makeRest(r){let z=new Float64Array(N);for(let a=0;a<3;a++)if(a!==r)for(let i=0;i<N;i++)z[i]+=best[a].z[i];return z}
+function obj(r,k,c,other){let z=vec(r,k,c),v=z.map((a,i)=>a+other[i]);return{score:score(v),z}}
+for(let sweep=0;sweep<3;sweep++)for(let r=0;r<3;r++){let other=makeRest(r),cur=best[r],x=obj(r,cur.k,cur.c,other);let record={...cur,...x};for(let k=0;k<CT;k++){let p=obj(r,k,cur.c,other);if(p.score>record.score)record={r,k,c:cur.c.slice(),...p}};
+for(let step of [.3,.15,.075,.0375,.01875,.009375,.0046875]){for(let q=0;q<4;q++){let improved=false;for(let m=0;m<6;m++)for(let s of [-1,1]){let c=record.c.slice();c[m]+=s*step/Math.sqrt(metric[r][m][m]);c=normalize(r,c);let p=obj(r,record.k,c,other);if(p.score>record.score+1e-12){record={r,k:record.k,c,...p};improved=true}}if(!improved)break}}
+for(let k=0;k<CT;k++){let p=obj(r,k,record.c,other);if(p.score>record.score)record={r,k,c:record.c.slice(),...p}}best[r]=record;history.push({sweep,r,k:record.k,Q:cuts[record.k],score:record.score,c:record.c,norm:norm(r,record.c)})}
+let z=new Float64Array(N);for(let a of best)for(let i=0;i<N;i++)z[i]+=a.z[i];return {G,metric,cuts,baseline,score:score(z),increment:score(z)-baseline,best:best.map(({z,...r})=>r),history,deltaR:Array.from(z,(a,i)=>a-oldH[i]),baseY:Array.from(y),oldH:Array.from(oldH),newH:Array.from(z)};
+}
+module.exports=screen;
