@@ -1,0 +1,11 @@
+old all 111 x3 primal/dual checks PASS
+new all 111 x3 primal/dual checks PASS
+1 historical [('Cmin', 0, 0), ('Cmax', 0, 0), ('neg', 0, 0), ('M2', 0, 0)]
+1 joint_exact_dimension [('Cmin', 0, 0), ('Cmax', 0, 0), ('neg', 0, 0), ('M2', 0, 0)]
+1 matching [('Cmin', 0, 0), ('Cmax', 0, 0), ('neg', 0, 0), ('M2', 0, 0)]
+2 historical [('Cmin', 0, 0), ('Cmax', 0, 0), ('neg', 0, 0), ('M2', 0, 0)]
+2 joint_exact_dimension [('Cmin', 0, 0), ('Cmax', 5, 4), ('neg', 0, 0), ('M2', 0, 0)]
+2 matching [('Cmin', 0, 0), ('Cmax', 7, 6), ('neg', 6, 0), ('M2', 0, 0)]
+4 historical [('Cmin', 0, 0), ('Cmax', 0, 0), ('neg', 0, 0), ('M2', 0, 0)]
+4 joint_exact_dimension [('Cmin', 0, 0), ('Cmax', 10, 8), ('neg', 0, 0), ('M2', 0, 0)]
+4 matching [('Cmin', 0, 0), ('Cmax', 4, 4), ('neg', 0, 0), ('M2', 0, 0)]

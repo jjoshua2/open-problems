@@ -1,0 +1,11 @@
+SUMMARY 120 192
+P0 46 44
+P1 47 46
+P2 45 42
+N 42 42
+Sz 12 12
+ROW_HASH 5c4cd3f96015d507440ed9a6c8afebd99727279a2fc9343d9fb42b398b81dacb
+CONTRAST_HASH 09d9fd4b6b67ee4bfbf7b5a467adf7cc66ab9556c6858635d58c34e68b8ff9a6
+C_COUNTS 12 98 86
+Independent direct canonical subsets all240 endpoints identical, literal CAR four fixed-species star controls PASS
+All1100 exact comparisons independently reproduced [(0,10,10),(2,13,11),(0,9,9),(10,66,56)], totals [12,98,86]; strict material nonwins 192 186 48

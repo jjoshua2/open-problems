@@ -1,0 +1,10 @@
+{
+  "files": {
+    "verify.py": "cf61358d1183a9822c87d9d9e2ac7603f5b443d6",
+    "rows.json.zlib.base64": "be86b4f055a954817c52cc5d5e835e6b0455703c",
+    "compare-registered.py": "11493a4e75c7a676f566b77cbf7d701e7a5a9643",
+    "replay.log": "1d9ac05b09a4c908839ac0beee95e3d2364b0b46",
+    "README.md": "b6d6b4ada54b341c836e80c3b921cf5a85443790"
+  },
+  "scope": "parameter anchor transfer matched finite canonical proof; independent audit pending"
+}

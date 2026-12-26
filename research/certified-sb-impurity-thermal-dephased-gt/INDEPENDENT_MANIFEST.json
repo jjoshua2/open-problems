@@ -1,0 +1,12 @@
+{
+  "author": "28b05b82a308f4b7328ffe67f2214dcbefffa923",
+  "files": {
+    "independent-subsets-car.py": "ad5feccf362ca023a51418b8935f99741ec63bae",
+    "independent-contrasts.py": "e43ffe2d504cef6b4cdef9489d91813b073f5ae9",
+    "author-replay.py": "f782ca1b24d112d596fa9a6948c64170a05d8f18",
+    "source-readback.json": "ecc82d2fcea7a100cda15834ce435c24454512ce",
+    "replay.log": "a5ce7499f3d433029e34483723b4d69840948513",
+    "INDEPENDENT_AUDIT.md": "cef556a3fc1de25aa68cd8bd24d355a71fd85509"
+  },
+  "verdict": "PASS"
+}

@@ -1,0 +1,146 @@
+{
+  "reads": [
+    {
+      "path": "data/Impurity/SB-IMP_9.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "expected": "dcc75664a28b5f3d1ff70a1b9cc855bd51936f9b",
+      "sha": "dcc75664a28b5f3d1ff70a1b9cc855bd51936f9b",
+      "len": 46800,
+      "metadata": {}
+    },
+    {
+      "path": "data/Impurity/SB-IMP_9.json",
+      "ref": "main",
+      "expected": "dcc75664a28b5f3d1ff70a1b9cc855bd51936f9b",
+      "sha": "dcc75664a28b5f3d1ff70a1b9cc855bd51936f9b",
+      "len": 46800,
+      "metadata": {}
+    },
+    {
+      "path": "vendor/varbench/Impurity/HamParams/SB-IMP_9.h5",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "expected": "eb7fc74c2f2517ebec02574e3d6b1d5ad278a437",
+      "sha": "eb7fc74c2f2517ebec02574e3d6b1d5ad278a437",
+      "len": 149882
+    },
+    {
+      "path": "vendor/varbench/Impurity/HamParams/SB-IMP_9.h5",
+      "ref": "main",
+      "expected": "eb7fc74c2f2517ebec02574e3d6b1d5ad278a437",
+      "sha": "eb7fc74c2f2517ebec02574e3d6b1d5ad278a437",
+      "len": 149882
+    },
+    {
+      "path": "data/Impurity/SB-DMFT-MT-HF_9.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "expected": "a4f2f6af2ee3578f299d039d82f1dd3875ee4e33",
+      "sha": "a4f2f6af2ee3578f299d039d82f1dd3875ee4e33",
+      "len": 47330,
+      "metadata": {}
+    },
+    {
+      "path": "data/Impurity/SB-DMFT-MT-HF_9.json",
+      "ref": "main",
+      "expected": "a4f2f6af2ee3578f299d039d82f1dd3875ee4e33",
+      "sha": "a4f2f6af2ee3578f299d039d82f1dd3875ee4e33",
+      "len": 47330,
+      "metadata": {}
+    },
+    {
+      "path": "vendor/varbench/Impurity/HamParams/SB-DMFT-MT-HF_9.h5",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "expected": "c7e2de212ea6c45cf56ed47350037bd411453982",
+      "sha": "c7e2de212ea6c45cf56ed47350037bd411453982",
+      "len": 149882
+    },
+    {
+      "path": "vendor/varbench/Impurity/HamParams/SB-DMFT-MT-HF_9.h5",
+      "ref": "main",
+      "expected": "c7e2de212ea6c45cf56ed47350037bd411453982",
+      "sha": "c7e2de212ea6c45cf56ed47350037bd411453982",
+      "len": 149882
+    },
+    {
+      "path": "data/Impurity/SB-DMFT-MT-AHF_9.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "expected": "13e898f5f2271eac830b5fb100b2805034462882",
+      "sha": "13e898f5f2271eac830b5fb100b2805034462882",
+      "len": 28689,
+      "metadata": {}
+    },
+    {
+      "path": "data/Impurity/SB-DMFT-MT-AHF_9.json",
+      "ref": "main",
+      "expected": "13e898f5f2271eac830b5fb100b2805034462882",
+      "sha": "13e898f5f2271eac830b5fb100b2805034462882",
+      "len": 28689,
+      "metadata": {}
+    },
+    {
+      "path": "vendor/varbench/Impurity/HamParams/SB-DMFT-MT-AHF_9.h5",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "expected": "5872399b3d63cd8bcf329699cf305317edde346b",
+      "sha": "5872399b3d63cd8bcf329699cf305317edde346b",
+      "len": 149882
+    },
+    {
+      "path": "vendor/varbench/Impurity/HamParams/SB-DMFT-MT-AHF_9.h5",
+      "ref": "main",
+      "expected": "5872399b3d63cd8bcf329699cf305317edde346b",
+      "sha": "5872399b3d63cd8bcf329699cf305317edde346b",
+      "len": 149882
+    },
+    {
+      "path": "data/Impurity/SB-DMFT-MI-HF_10.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "expected": "4606311d4a84c978d6b4f357f44afc3da46e48e2",
+      "sha": "4606311d4a84c978d6b4f357f44afc3da46e48e2",
+      "len": 54098,
+      "metadata": {}
+    },
+    {
+      "path": "data/Impurity/SB-DMFT-MI-HF_10.json",
+      "ref": "main",
+      "expected": "4606311d4a84c978d6b4f357f44afc3da46e48e2",
+      "sha": "4606311d4a84c978d6b4f357f44afc3da46e48e2",
+      "len": 54098,
+      "metadata": {}
+    },
+    {
+      "path": "vendor/varbench/Impurity/HamParams/SB-DMFT-MI_9.h5",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "expected": "faf312225c778ba1fa077f9274d56aaa9f3dd2b2",
+      "sha": "faf312225c778ba1fa077f9274d56aaa9f3dd2b2",
+      "len": 161463
+    },
+    {
+      "path": "vendor/varbench/Impurity/HamParams/SB-DMFT-MI_9.h5",
+      "ref": "main",
+      "expected": "faf312225c778ba1fa077f9274d56aaa9f3dd2b2",
+      "sha": "faf312225c778ba1fa077f9274d56aaa9f3dd2b2",
+      "len": 161463
+    }
+  ],
+  "binaryHashes": [
+    {
+      "i": 2,
+      "expect": "eb7fc74c2f2517ebec02574e3d6b1d5ad278a437",
+      "output": "110568 eb7fc74c2f2517ebec02574e3d6b1d5ad278a437"
+    },
+    {
+      "i": 6,
+      "expect": "c7e2de212ea6c45cf56ed47350037bd411453982",
+      "output": "110568 c7e2de212ea6c45cf56ed47350037bd411453982"
+    },
+    {
+      "i": 10,
+      "expect": "5872399b3d63cd8bcf329699cf305317edde346b",
+      "output": "110568 5872399b3d63cd8bcf329699cf305317edde346b"
+    },
+    {
+      "i": 14,
+      "expect": "faf312225c778ba1fa077f9274d56aaa9f3dd2b2",
+      "output": "119112 faf312225c778ba1fa077f9274d56aaa9f3dd2b2"
+    }
+  ]
+}
