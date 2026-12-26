@@ -1,0 +1,16 @@
+{
+  "status": "independent PASS",
+  "author": "c06c7b6897f711ac736b4842538604ca9041cd9c",
+  "files": {
+    "audit": "c139f47f4e2187e48c7f47ad186d45b5d0bd5161",
+    "census": "464e2d9f2f7adea120d78822e088d3c4962a7a00",
+    "thermal": "66befffaca410ca61ad66d0aa190c8fb584218d1",
+    "results": "28274ec5e38c8f79f87a350c773d27dcfe00f0de",
+    "sources": "51919790c9dd03a5c4fec0643fdea13a0881aa6e"
+  },
+  "rows": 44,
+  "positive": 34,
+  "strict": 31,
+  "rescues": 15,
+  "nonpositive": 10
+}

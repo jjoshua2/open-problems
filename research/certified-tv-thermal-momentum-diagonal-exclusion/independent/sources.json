@@ -1,0 +1,37 @@
+{
+  "out": [
+    {
+      "id": "tV/square_36_P_13_0.01",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "0572c3d3cc99396eb8c8e9a4f685f5e47b2c54ea",
+      "first": -27.933405318364226
+    },
+    {
+      "id": "tV/square_36_P_13_0.01",
+      "ref": "main",
+      "sha": "0572c3d3cc99396eb8c8e9a4f685f5e47b2c54ea",
+      "first": -27.933405318364226
+    },
+    {
+      "id": "tV/square_36_P_13_0.1",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "2ab81796d94c0d8c975be742a800fea9dc7d5f11",
+      "first": -27.340544159534836
+    },
+    {
+      "id": "tV/square_36_P_13_0.1",
+      "ref": "main",
+      "sha": "2ab81796d94c0d8c975be742a800fea9dc7d5f11",
+      "first": -27.340544159534836
+    }
+  ],
+  "anchor": [
+    "| tV/square_36_P_13_0.01 | −25140064832128288757/32400000060045636960 ≈ −.77592792547954/site | −25140064832128288757/900000001667934360 total | Explicit normalized 543-determinant correlated momentum CI Rayleigh, exact CAR; below prior exact Slater −419/15 total, no restricted min. | Nominal ED −27.933405318364226 stronger; no record. | [Independent exact proof](research/certified-spinless-tv-nonhalf-ci-matching/INDEPENDENT_AUDIT.md) |",
+    "| tV/square_36_P_13_0.1 | −3075809975062689461/4049999976920513265 ≈ −.75945925742978/site | −12303239900250757844/449999997435612585 total | Explicit normalized 543-determinant momentum CI Rayleigh, exact CAR; below prior exact Slater −82/3 total; no restricted min. | Nominal ED −27.340544159534836 stronger; no record. | [Independent exact proof](research/certified-spinless-tv-nonhalf-ci-matching/INDEPENDENT_AUDIT.md) |"
+  ],
+  "liveSha": "8defedd08492dfd1b4aa6e71fc722c32e34cd354",
+  "live": [
+    "| tV/square_36_P_13_0.01 | −25140064832128288757/32400000060045636960 ≈ −.77592792547954/site | −25140064832128288757/900000001667934360 total | Explicit normalized 543-determinant correlated momentum CI Rayleigh, exact CAR; below prior exact Slater −419/15 total, no restricted min. | Nominal ED −27.933405318364226 stronger; no record. | [Independent exact proof](research/certified-spinless-tv-nonhalf-ci-matching/INDEPENDENT_AUDIT.md) |",
+    "| tV/square_36_P_13_0.1 | −3075809975062689461/4049999976920513265 ≈ −.75945925742978/site | −12303239900250757844/449999997435612585 total | Explicit normalized 543-determinant momentum CI Rayleigh, exact CAR; below prior exact Slater −82/3 total; no restricted min. | Nominal ED −27.340544159534836 stronger; no record. | [Independent exact proof](research/certified-spinless-tv-nonhalf-ci-matching/INDEPENDENT_AUDIT.md) |"
+  ]
+}

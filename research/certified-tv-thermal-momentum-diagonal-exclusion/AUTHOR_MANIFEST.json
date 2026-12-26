@@ -1,0 +1,23 @@
+{
+  "status": "author exact pending independent peer",
+  "files": {
+    "README.md": "0779710af9fbda1dd755835442b510d399fdaed3",
+    "checker.js": "823d455bc974e69be202ecdfbf19042a23facf34",
+    "histogram.json": "9e75d71788789820538842403e1cf665654d5abf",
+    "rows.json": "1e1f524446929e04418d01e7de51ee4f0b265b57",
+    "sources.json": "dc18c392c944bdfc1bf27cff274ea79fffbb66ad"
+  },
+  "counts": {
+    "actual": 2,
+    "rows": 44,
+    "positive": 34,
+    "strict": 31,
+    "rescues": 15,
+    "nonwins": 10
+  },
+  "thresholds": {
+    ".01": ".092",
+    ".1": ".15"
+  },
+  "scope": "actual finite fixed13 momentum occupation diagonal class exclusion only"
+}
