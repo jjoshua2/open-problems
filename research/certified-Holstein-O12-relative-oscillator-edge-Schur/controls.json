@@ -1,0 +1,23 @@
+{
+  "boostedDelta1e6": {
+    "M": 8,
+    "states": 4356,
+    "edges": 14520,
+    "capacityRows": 52272,
+    "minCapacity": "94184588460",
+    "pivots": 261360,
+    "minPivot": "-10774",
+    "bad": 14520,
+    "base": [
+      "-87255433428",
+      "-87255433296"
+    ],
+    "effective": [
+      "-14515330361",
+      "-14515250197"
+    ],
+    "lower": null
+  },
+  "capacity": "Error: capacity",
+  "missing": "Error: missing edge"
+}

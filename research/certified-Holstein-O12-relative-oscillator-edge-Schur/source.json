@@ -1,0 +1,28 @@
+{
+  "priorMethod": "eec3a765a5fc1b73ea7cc45e4d9152f9395638e6",
+  "priorO8": "77ec2c402493b08051d751d412e74c7f3d6bfd42",
+  "actual": {
+    "id": "chain_12_O_e4_w1_g1",
+    "pin": "7fdfe02a257a455c948356521a94597d23d79205",
+    "live": "7fdfe02a257a455c948356521a94597d23d79205",
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1,
+      "spinless": false,
+      "N_up": 2,
+      "N_dn": 2
+    },
+    "rows": [
+      {
+        "energy": -10.782,
+        "sigma": null,
+        "method": "DMRG"
+      }
+    ],
+    "boundary": "O"
+  },
+  "active": [
+    "Holstein/chain_12_O_e4_w1_g1,-12,-12,-12,-12,1,HOL-WEIGHTED-TRIMER-TAIL,ready; strict independently verified full-phonon weighted local lower,Seven actual finite four-electron Holstein weighted full-phonon trimer lower bounds,7207,2,f214c9f32d3c0f1e16a33cea5c930f94daa99acd,https://github.com/jjoshua2/open-problems/blob/e0f126ad96294111dfb775101df81166d2ac2f18/CERTIFIED_LOWER_BOUNDS.md#L7207"
+  ]
+}

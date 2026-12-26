@@ -1,0 +1,90 @@
+{
+  "oldMethod": "eec3a765a5fc1b73ea7cc45e4d9152f9395638e6",
+  "donor": "812f8bfe776a37e87802259f26c48a69146252dc",
+  "actual": [
+    {
+      "id": "chain_6_P_f3_w1_g1.5",
+      "pin": "331226c334a704341beebb4e10f3acb8eef4ec42",
+      "live": "331226c334a704341beebb4e10f3acb8eef4ec42",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1.5,
+        "spinless": true,
+        "N": 3
+      },
+      "rows": [
+        {
+          "energy": -8.5794,
+          "sigma": 0.0012,
+          "method": "VMC"
+        },
+        {
+          "energy": -8.583,
+          "sigma": 0.006,
+          "method": "GFMC"
+        },
+        {
+          "energy": -8.0244,
+          "sigma": 0.0012,
+          "method": "VMC"
+        },
+        {
+          "energy": -8.5248,
+          "sigma": 0.0018,
+          "method": "VMC"
+        },
+        {
+          "energy": -8.46948,
+          "sigma": 0.00018,
+          "method": "VMC"
+        }
+      ],
+      "boundary": "P"
+    },
+    {
+      "id": "chain_8_A_f4_w1_g1.5",
+      "pin": "050366553bf46df294ff7cc8c4b03c5c10ea1b43",
+      "live": "050366553bf46df294ff7cc8c4b03c5c10ea1b43",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1.5,
+        "spinless": true,
+        "N": 4
+      },
+      "rows": [
+        {
+          "energy": -11.3848,
+          "sigma": 0.0008,
+          "method": "VMC"
+        },
+        {
+          "energy": -11.388,
+          "sigma": 0.016,
+          "method": "GFMC"
+        },
+        {
+          "energy": -10.6912,
+          "sigma": 0.0016,
+          "method": "VMC"
+        },
+        {
+          "energy": -11.2872,
+          "sigma": 0.0024,
+          "method": "VMC"
+        },
+        {
+          "energy": -11.21072,
+          "sigma": 0.00024,
+          "method": "VMC"
+        }
+      ],
+      "boundary": "A"
+    }
+  ],
+  "old": [
+    "Holstein/chain_6_P_f3_w1_g1.5,-96816126667/10000000000,-96816126667/10000000000,-9.6816126667,-9.6816126667,1,HOLSTEIN-TDL-PH,\"ready, first coverage; stochastic-reference calibration, not exact ground energy\",Exact spinless Holstein TDL-to-finite particle-hole block transfer (2026-12-25 UTC),6545,1,f214c9f32d3c0f1e16a33cea5c930f94daa99acd,https://github.com/jjoshua2/open-problems/blob/e0f126ad96294111dfb775101df81166d2ac2f18/CERTIFIED_LOWER_BOUNDS.md#L6545",
+    "Holstein/chain_8_A_f4_w1_g1.5,-5069283793/400000000,-5069283793/400000000,-12.6732094825,-12.6732094825,1,HOLSTEIN-TDL-PH,\"ready, first coverage; stochastic-reference calibration, not exact ground energy\",Exact spinless Holstein TDL-to-finite particle-hole block transfer (2026-12-25 UTC),6546,1,f214c9f32d3c0f1e16a33cea5c930f94daa99acd,https://github.com/jjoshua2/open-problems/blob/e0f126ad96294111dfb775101df81166d2ac2f18/CERTIFIED_LOWER_BOUNDS.md#L6546"
+  ]
+}

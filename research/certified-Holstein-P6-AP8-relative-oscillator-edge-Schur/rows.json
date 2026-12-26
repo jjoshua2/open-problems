@@ -1,0 +1,330 @@
+{
+  "rows": [
+    {
+      "L": 6,
+      "N": 3,
+      "pass": 0,
+      "M": 8,
+      "states": 20,
+      "edges": 36,
+      "capacityRows": 120,
+      "minCapacity": "33399995000000167",
+      "pivots": 648,
+      "minPivot": "-181785",
+      "bad": 36,
+      "base": [
+        "-40000000001",
+        "-39999999999"
+      ],
+      "effective": [
+        "7078601685",
+        "7078601758"
+      ],
+      "lower": null
+    },
+    {
+      "L": 6,
+      "N": 3,
+      "pass": 0,
+      "M": 24,
+      "states": 20,
+      "edges": 36,
+      "capacityRows": 120,
+      "minCapacity": "33399995000000167",
+      "pivots": 1800,
+      "minPivot": "123",
+      "bad": 0,
+      "base": [
+        "-40000000001",
+        "-39999999999"
+      ],
+      "effective": [
+        "7078601685",
+        "7078601758"
+      ],
+      "lower": "-90421398316"
+    },
+    {
+      "L": 6,
+      "N": 3,
+      "pass": 0,
+      "M": 8,
+      "states": 20,
+      "edges": 36,
+      "capacityRows": 120,
+      "minCapacity": "33399995000000167",
+      "pivots": 648,
+      "minPivot": "1175627",
+      "bad": 0,
+      "base": [
+        "-40000000001",
+        "-39999999999"
+      ],
+      "effective": [
+        "7074601685",
+        "7074601756"
+      ],
+      "lower": "-90425398316",
+      "deltaReduction": "0.0001"
+    },
+    {
+      "L": 6,
+      "N": 3,
+      "pass": 5,
+      "M": 8,
+      "states": 20,
+      "edges": 36,
+      "capacityRows": 120,
+      "minCapacity": "33399995000000167",
+      "pivots": 648,
+      "minPivot": "-274116",
+      "bad": 36,
+      "base": [
+        "-40000000001",
+        "-39999999999"
+      ],
+      "effective": [
+        "7368584290",
+        "7368584378"
+      ],
+      "lower": null
+    },
+    {
+      "L": 6,
+      "N": 3,
+      "pass": 5,
+      "M": 24,
+      "states": 20,
+      "edges": 36,
+      "capacityRows": 120,
+      "minCapacity": "33399995000000167",
+      "pivots": 1800,
+      "minPivot": "123",
+      "bad": 0,
+      "base": [
+        "-40000000001",
+        "-39999999999"
+      ],
+      "effective": [
+        "7368584290",
+        "7368584378"
+      ],
+      "lower": "-90131415711"
+    },
+    {
+      "L": 6,
+      "N": 3,
+      "pass": 5,
+      "M": 8,
+      "states": 20,
+      "edges": 36,
+      "capacityRows": 120,
+      "minCapacity": "33399995000000167",
+      "pivots": 648,
+      "minPivot": "1175627",
+      "bad": 0,
+      "base": [
+        "-40000000001",
+        "-39999999999"
+      ],
+      "effective": [
+        "7364584290",
+        "7364584378"
+      ],
+      "lower": "-90135415711",
+      "deltaReduction": "0.0001"
+    },
+    {
+      "L": 8,
+      "N": 4,
+      "pass": 0,
+      "M": 8,
+      "states": 70,
+      "edges": 160,
+      "capacityRows": 560,
+      "minCapacity": "10381514143898600",
+      "pivots": 2880,
+      "minPivot": "-293502",
+      "bad": 160,
+      "base": [
+        "-52262518596",
+        "-52262518595"
+      ],
+      "effective": [
+        "8885678067",
+        "8885678234"
+      ],
+      "lower": null
+    },
+    {
+      "L": 8,
+      "N": 4,
+      "pass": 0,
+      "M": 24,
+      "states": 70,
+      "edges": 160,
+      "capacityRows": 560,
+      "minCapacity": "10381514143898600",
+      "pivots": 8000,
+      "minPivot": "113",
+      "bad": 0,
+      "base": [
+        "-52262518596",
+        "-52262518595"
+      ],
+      "effective": [
+        "8885678067",
+        "8885678234"
+      ],
+      "lower": "-120311210880"
+    },
+    {
+      "L": 8,
+      "N": 4,
+      "pass": 0,
+      "M": 8,
+      "states": 70,
+      "edges": 160,
+      "capacityRows": 560,
+      "minCapacity": "10381514143898600",
+      "pivots": 2880,
+      "minPivot": "1123247",
+      "bad": 0,
+      "base": [
+        "-52262518596",
+        "-52262518595"
+      ],
+      "effective": [
+        "8880451815",
+        "8880451982"
+      ],
+      "lower": "-120316437132",
+      "deltaReduction": "0.0001"
+    },
+    {
+      "L": 8,
+      "N": 4,
+      "pass": 5,
+      "M": 8,
+      "states": 70,
+      "edges": 160,
+      "capacityRows": 560,
+      "minCapacity": "10381514143898600",
+      "pivots": 2880,
+      "minPivot": "-293502",
+      "bad": 160,
+      "base": [
+        "-52262518596",
+        "-52262518595"
+      ],
+      "effective": [
+        "9341268603",
+        "9341268769"
+      ],
+      "lower": null
+    },
+    {
+      "L": 8,
+      "N": 4,
+      "pass": 5,
+      "M": 24,
+      "states": 70,
+      "edges": 160,
+      "capacityRows": 560,
+      "minCapacity": "10381514143898600",
+      "pivots": 8000,
+      "minPivot": "113",
+      "bad": 0,
+      "base": [
+        "-52262518596",
+        "-52262518595"
+      ],
+      "effective": [
+        "9341268603",
+        "9341268769"
+      ],
+      "lower": "-119855620344"
+    },
+    {
+      "L": 8,
+      "N": 4,
+      "pass": 5,
+      "M": 8,
+      "states": 70,
+      "edges": 160,
+      "capacityRows": 560,
+      "minCapacity": "10381514143898600",
+      "pivots": 2880,
+      "minPivot": "1123247",
+      "bad": 0,
+      "base": [
+        "-52262518596",
+        "-52262518595"
+      ],
+      "effective": [
+        "9336042351",
+        "9336042517"
+      ],
+      "lower": "-119860846596",
+      "deltaReduction": "0.0001"
+    }
+  ],
+  "controls": [
+    {
+      "L": 6,
+      "boosted": {
+        "L": 6,
+        "N": 3,
+        "pass": 5,
+        "M": 24,
+        "states": 20,
+        "edges": 36,
+        "capacityRows": 120,
+        "minCapacity": "33399995000000167",
+        "pivots": 1800,
+        "minPivot": "-14396",
+        "bad": 36,
+        "base": [
+          "-40000000001",
+          "-39999999999"
+        ],
+        "effective": [
+          "7368624290",
+          "7368624378"
+        ],
+        "lower": null
+      },
+      "wrongBoundary": "Error: geometry",
+      "capacity": "Error: capacity",
+      "missing": "Error: missing edge"
+    },
+    {
+      "L": 8,
+      "boosted": {
+        "L": 8,
+        "N": 4,
+        "pass": 5,
+        "M": 24,
+        "states": 70,
+        "edges": 160,
+        "capacityRows": 560,
+        "minCapacity": "10381514143898600",
+        "pivots": 8000,
+        "minPivot": "-14532",
+        "bad": 160,
+        "base": [
+          "-52262518596",
+          "-52262518595"
+        ],
+        "effective": [
+          "9341320865",
+          "9341321029"
+        ],
+        "lower": null
+      },
+      "wrongBoundary": "Error: geometry",
+      "capacity": "Error: capacity",
+      "missing": "Error: missing edge"
+    }
+  ]
+}

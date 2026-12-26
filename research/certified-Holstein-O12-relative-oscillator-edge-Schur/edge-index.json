@@ -1,0 +1,66 @@
+{
+  "weight": "e822f97da494f623ff480e9ca1ac1ee780971689",
+  "chunks": [
+    {
+      "name": "edges-0.json",
+      "offset": 0,
+      "count": 1500,
+      "sha": "3ec5daa14a8974b984b291495531cea4c17d5540"
+    },
+    {
+      "name": "edges-1500.json",
+      "offset": 1500,
+      "count": 1500,
+      "sha": "99e534fd0d9bc459743221d7c0a2a4dc6c80b2da"
+    },
+    {
+      "name": "edges-3000.json",
+      "offset": 3000,
+      "count": 1500,
+      "sha": "78d8dba45fd3c588c23c24afda52ce9d49bb13b0"
+    },
+    {
+      "name": "edges-4500.json",
+      "offset": 4500,
+      "count": 1500,
+      "sha": "857e7a2bcc228369488cd48f949b9e24637921ea"
+    },
+    {
+      "name": "edges-6000.json",
+      "offset": 6000,
+      "count": 1500,
+      "sha": "43385ea5425eb31351c1e960d47161763f62efd9"
+    },
+    {
+      "name": "edges-7500.json",
+      "offset": 7500,
+      "count": 1500,
+      "sha": "c67d5924a76cab70227fbdff2807f67781d460b7"
+    },
+    {
+      "name": "edges-9000.json",
+      "offset": 9000,
+      "count": 1500,
+      "sha": "df3f152e773a9212f415f3f3e936380258d1bcec"
+    },
+    {
+      "name": "edges-10500.json",
+      "offset": 10500,
+      "count": 1500,
+      "sha": "eaadef13b9cf2c1fd8929530465d963ffa336abc"
+    },
+    {
+      "name": "edges-12000.json",
+      "offset": 12000,
+      "count": 1500,
+      "sha": "f90b13473829a4055521ff47ebf849ed3373cbc2"
+    },
+    {
+      "name": "edges-13500.json",
+      "offset": 13500,
+      "count": 1020,
+      "sha": "6eaba76ec1767677279e012909d4c556a347ab06"
+    }
+  ],
+  "total": 14520
+}

@@ -1,0 +1,23 @@
+{
+  "title": "O12 full relative oscillator edge Schur",
+  "files": {
+    "weights.json": "e822f97da494f623ff480e9ca1ac1ee780971689",
+    "edges-0.json": "3ec5daa14a8974b984b291495531cea4c17d5540",
+    "edges-1500.json": "99e534fd0d9bc459743221d7c0a2a4dc6c80b2da",
+    "edges-3000.json": "78d8dba45fd3c588c23c24afda52ce9d49bb13b0",
+    "edges-4500.json": "857e7a2bcc228369488cd48f949b9e24637921ea",
+    "edges-6000.json": "43385ea5425eb31351c1e960d47161763f62efd9",
+    "edges-7500.json": "c67d5924a76cab70227fbdff2807f67781d460b7",
+    "edges-9000.json": "df3f152e773a9212f415f3f3e936380258d1bcec",
+    "edges-10500.json": "eaadef13b9cf2c1fd8929530465d963ffa336abc",
+    "edges-12000.json": "f90b13473829a4055521ff47ebf849ed3373cbc2",
+    "edges-13500.json": "6eaba76ec1767677279e012909d4c556a347ab06",
+    "edge-index.json": "bd929b253ea575c5dbf9ab3c1d750a30e43468fa",
+    "verify.js": "7b236f71bc9fde7f0b5caec59f5b209afac1314c",
+    "rows.json": "ab69d3211e8a881af0433afa3824e8673f5e5c46",
+    "controls.json": "20684a04b450e827c27aba30e95d8f64608db972",
+    "source.json": "54938d666243727c2647c1e6427b332ed7b1e548",
+    "controls.js": "9acefb64a48e0e04b46aa6ef236481bc423d57ad",
+    "README.md": "c790ef4309a5af260d7c27cd11742aef3e6f5f20"
+  }
+}

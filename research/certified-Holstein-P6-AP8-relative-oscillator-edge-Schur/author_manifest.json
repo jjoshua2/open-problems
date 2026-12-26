@@ -1,0 +1,10 @@
+{
+  "title": "Spinless P6/AP8 full relative-oscillator heldout transfer",
+  "files": {
+    "verify.js": "213f717c090d955d7d2b469b4558b5ace316a544",
+    "inputs.json": "15862bf3cc5b0e115199963444cadf6532f845c3",
+    "rows.json": "28012f4e7e336536868cc66242aadf85387221d2",
+    "source.json": "987966acc4e933f6abbd98c09c98bb94abde3431",
+    "README.md": "0f344d15022abfc5471a666e6b8fd2a6b3f96655"
+  }
+}
