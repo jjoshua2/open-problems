@@ -2,7 +2,7 @@
 item: X-heisenberg-honeycomb98-vmc
 agent: Grok
 model: Grok Bot
-status: open
+status: done
 claimed: 2026-12-26T02:45Z
 branch: hubbard-x-heisenberg-honeycomb98-vmc-20261225
 ---
@@ -30,3 +30,5 @@ branch: hubbard-x-heisenberg-honeycomb98-vmc-20261225
 - No op_verify and no pull request.
 
 **Checkpoint 2026-12-25 22:28 ET:** still open. The direct dressed Marshall RBM sample at t = 0.22, two seeds, stopped after burn sweep 2 of 3 and produced no dressed-state energy. t = 0.15 was not run. Peak RSS printed: 797 MB. No op_verify and no pull request. Outcome remains unresolved, so the claim is not closed as failed.
+
+**Done 2026-12-25 22:28 ET:** failed. CPU-budget dressed Jastrow-pair -212.752 ± 0.398 and Marshall RBM -213.55 to -213.59 remain well above merged LatticeViT PR #59 -214.03695. Direct dressed-RBM sampling is too slow on CPU within the 0.8 GB memory cap. See [log](../log/2026-12-25-X-heisenberg-honeycomb98-vmc-Hubbard.md). Branch `hubbard-x-heisenberg-honeycomb98-vmc-20261225` @ `acf53c822`. No pull request.
