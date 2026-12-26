@@ -1,0 +1,17 @@
+{
+  "strict": {
+    "groups": 25,
+    "instances": 76,
+    "result": []
+  },
+  "conditional": {
+    "groups": 25,
+    "instances": 76,
+    "result": []
+  },
+  "noMirror": {
+    "groups": 25,
+    "instances": 76,
+    "result": []
+  }
+}

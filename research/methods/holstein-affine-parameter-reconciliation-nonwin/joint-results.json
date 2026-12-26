@@ -1,0 +1,16 @@
+{
+  "strict": {
+    "groups": 22,
+    "instances": 76,
+    "simplices": 62691,
+    "feasible": 14701,
+    "result": []
+  },
+  "conditional": {
+    "groups": 22,
+    "instances": 76,
+    "simplices": 62913,
+    "feasible": 15083,
+    "result": []
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "status": "author exact same-Hamiltonian affine nonwin",
+  "files": {
+    "README.md": "d7952549022231a17bf10164a442b9cf6da6432c",
+    "fixed-w.js": "554e2a78a70e2e01951c20fb8f734f8cdc2ce19e",
+    "joint.js": "a5bbc7816069edf481d18b6ef78b035f6ad93b3e",
+    "fixed-w-results.json": "4b9e3e94b1aa0e409b7dae4948b0d0f186e01914",
+    "joint-results.json": "b914701087dec9d95e05df145ad4bf11d0b1d7c6",
+    "active-rows.csv": "83609134df189a87467073ac4b74c4e980b87132",
+    "source-readback.json": "9f8892121586cb2566ab9f41b7d19b2b2a1afe99"
+  },
+  "counts": {
+    "instances": 76,
+    "strictJointSimplices": 62691,
+    "feasible": 14701,
+    "gains": 0
+  }
+}

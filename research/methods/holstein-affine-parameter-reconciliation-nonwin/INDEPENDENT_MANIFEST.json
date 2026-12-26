@@ -1,0 +1,11 @@
+{
+  "status": "independent PASS negative method",
+  "author": "1dabf1ee4a497a612bb3ada1336b1d55b8184a5c",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "cfe21933e0a27a82ea41a3e0c22b1c6b713ea897",
+    "dual.js": "820b0f0fdf61877ca27925db95d047cf91548cf2",
+    "dual-planes.json": "b6513ace2a6f491f5180ee7531e0ed485f93a988",
+    "source-readbacks.json": "84f77939921f3a220fa6a0ba702dc8610b620cb8"
+  },
+  "currentIndex": "c7e9fd61f75c5d0843f170e4c3f2c868020c6cc6"
+}
