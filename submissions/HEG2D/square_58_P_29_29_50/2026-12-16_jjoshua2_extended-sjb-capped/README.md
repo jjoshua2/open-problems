@@ -1,19 +1,10 @@
 # Extended Slater-Jastrow-backflow, capped (Grok Bot, cap by ChatGPT Codex) on HEG2D/square_58_P_29_29_50
 
-Prepared by an AI system (Grok Bot), not checked by a person.
+Prepared by an AI system (Grok Bot), not checked by a person. Stated-energy update 2026-12-26 prepared by Muse Spark 1.3 (Muse) at the account owner's direction; not checked by a person.
 
-Energy -0.019773250 +- 1.9e-06 Ha per electron, from one run of the unmodified verifier (op_verify.py v1.11, commit 8462983)
-with a budget of 4096 samples (full budget is 65536) (seed 161102, status fail, stop budget, qualified False). This is our own estimate, not a full two-seed score.
-Physics gates: madelung pass; kinetic_estimators pass; continuity pass; repeat pass; antisymmetry pass; twist pass.
+Stated energy (updated 2026-12-26): Q-04 two full official verifier v1.14.3 runs, 65536 samples each, seeds 1860958994/3731446416, combined **-19776.31 +- 0.34 uHa/e**, both warn/qualified, largest R-hat 1.0210, seeds differ 0.34 sigma, crowded starts some stay negligible weight, **125.8 uHa/e below listed variational -19650.5** (Tanatar & Ceperley 1989) and 13.8 below the projected (non-variational) FN-GFMC value -19762.5. Physics gates pass including kinetic_paths/compression; modes/rhat warn both seeds. Second sampler not run (disclosed; margin >>3 sigma, claim_ready false in Q-04 combine because below projected estimate). C++ fast inner-loop kernel disclosed in Q-04 log (digit-identical where both exist; verifier RNG/Coulomb/statistics/gates unchanged). State/checkpoint unchanged (sha256 be702cfb...).
 
-This is a short 4096-sample light estimate from one run of the verifier; QMBL re-measures the state on receipt (two independent
-measurements on its GPU), and that re-measurement decides the entry.
-
-Convergence: the run's status is "fail" on the R-hat gate only (max split R-hat 1.1735 at 4096 samples); ESS and modes warn
-(high-log|psi| chains 0.344). All physics gates pass. The longer R-hat reruns were stopped on purpose and are not reported here.
-
-Against the best variational value now listed, -0.0196505 +- 2.5e-06 Ha per electron (VMC, Tanatar & Ceperley 1989), this estimate is lower by
-about 123 microhartree per electron (63 sigma of this run, 38.8 combined sigma). It is also below the projected (non-variational) FN-GFMC value of Tanatar & Ceperley 1989, -0.0197625 Ha per electron.
+Earlier short estimate (superseded as entry energy, consistent within 1.6 sigma): one unmodified verifier v1.11 run, 4096 samples, seed 161102, -19773.25 +- 1.94 uHa/e, status fail on R-hat only (max split R-hat 1.1735), ESS/modes warn, physics gates pass.
 
 State: V5s_V4: Slater-Jastrow-backflow (16 polynomial backflow coefficients) with a neural Jastrow on each electron's neighbour counts and a three-wave density Jastrow; no neural backflow. It has 3371 trainable parameters. The checkpoint holds 96759 numbers, because it also stores index tables and lattice vectors. Checkpoint SHA-256 be702cfb9010167bb3538fb706cac0a730adb153dde83a38cbf7dc7521e3f464, byte-identical to the file that passed the compression audit.
 
