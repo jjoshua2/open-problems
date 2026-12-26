@@ -1,0 +1,14 @@
+{
+  "task": "independent p0130 guarded combined audit",
+  "receipt": "24fa8bdb26e4fd204f2b5b27024fe2c9aae17da7",
+  "alternate": "95ebd9c805ae3a02d5312308abb83bcebe4b52e3",
+  "combined": "3fbfc271aa651c5a292c3d87387e95f1db34d216",
+  "sha256": "f8b7c3db49da67434c1cf5886e55389204e7c76b35421f56364672ffca3bd3af",
+  "claim": [
+    "-0.81741107",
+    "-0.6955687"
+  ],
+  "wall_s": 208.17655966700113,
+  "peak_kib": 239388,
+  "exit": 0
+}

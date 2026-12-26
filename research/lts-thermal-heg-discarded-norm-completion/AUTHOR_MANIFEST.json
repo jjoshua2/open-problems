@@ -1,0 +1,26 @@
+{
+  "author": "united_atom_audit extension of green87945 and prior #348678",
+  "scope": "exact retuned lower and unchanged independently audited upper; peer pending",
+  "files": {
+    "credited-run.py": "9d84c8392d9a993515360de06ea2cbdeda33c5fb",
+    "credited-README.md": "31122a8351469f105e2b8605b7124fc5bddfe130",
+    "credited-claim.json": "b23694b0f52247db4b6ec8332b44faf7b4a99585",
+    "credited-cold.log": "66676850b6f44415657c0b09053f8aa148d48edb",
+    "matched-norm.py": "f6c2a77bd058dbd5e1775bdf27b588a631298124",
+    "matched-norm.log": "2ac4259d34df5ffb16547d649ea06ea006463699",
+    "retuned-lower.py": "05cfbc7ea5ae20af7374413001967ae3d560b7f0",
+    "retuned-lower.log": "119834d7b5a0407148d933558911e649e2c841b5",
+    "numeric-first.py": "54b17f9f3c88cb6c14843b6433ccfb6e305b9395",
+    "numeric-first.log": "39c47aa99038213ab4fbb52913783cd615eefe76",
+    "numeric-retune.py": "418e4538679d12300b84d5d0ebfd6a621b1c0804",
+    "numeric-retune.log": "505bb55e5e0568494db3850a428d3d2728039439",
+    "combined-run.py": "d5fdd7222da3d651389ed072830512dac08b9e27",
+    "claim.json": "ca98d67d51a481534b8b84ca4213d696774d2f2c",
+    "retuned-lower-final.py": "f080a1168eb9561c10bb67441ff63879ee76a9be",
+    "combined-run-final.py": "3fbfc271aa651c5a292c3d87387e95f1db34d216",
+    "README.md": "675cd5b805c2ae0c9ecc87bfde5ab6895894b1d2",
+    "credited-independent-audit.md": "a75628ef10cb3953d24e8883917fa3446736ae44"
+  },
+  "creditedHead": "0bca94b2c0a07da5d058b56986db9cd55e945860",
+  "priorHead": "be95db928bde303883af5db1624bc6e29dbd55bc"
+}
