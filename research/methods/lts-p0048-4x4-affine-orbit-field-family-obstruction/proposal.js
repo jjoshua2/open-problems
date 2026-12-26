@@ -1,0 +1,7 @@
+function screen(){
+let N=16,L=4,pc=x=>{let n=0;for(;x;x&=x-1)n++;return n},words=Array.from({length:65536},(_,i)=>i).filter(x=>pc(x)===8),ix=new Int32Array(65536).fill(-1);words.forEach((m,i)=>ix[m]=i);let edges=[],A=0;for(let x=0;x<L;x++)for(let y=0;y<L;y++){let i=x*L+y;if((x+y)%2===0)A|=1<<i;edges.push([i,((x+1)%L)*L+y],[i,x*L+(y+1)%L])}
+let diag=new Float64Array(words.length),mag=new Float64Array(words.length),links=words.map((m,i)=>{let u=[];mag[i]=2*pc(m&A)-8;for(let [a,b]of edges){let d=((m>>a)^(m>>b))&1;diag[i]+=d?-.25:.25;if(d)u.push(ix[m^(1<<a)^(1<<b)])}return Int32Array.from(u)});
+let q=Float64Array.from(words,m=>1+.1*(2*pc(m&A)-8)),norm=v=>Math.sqrt(v.reduce((s,x)=>s+x*x,0)),rows=[];
+for(let h of [0,.03,.05,.08,.10,.13,.16,.20,.25,.30,.35,.45]){for(let it=0;it<350;it++){let v=Float64Array.from(q,(x,i)=>{let a=(20-diag[i]+h*mag[i])*x;for(let j of links[i])a+=q[j]/2;return a});let n=norm(v);for(let i=0;i<v.length;i++)v[i]/=n;q=v}let E=0,M=0;for(let i=0;i<q.length;i++){let a=diag[i]*q[i];for(let j of links[i])a-=q[j]/2;E+=q[i]*a;M+=mag[i]*q[i]*q[i]}rows.push({h,E:E/N,m:M/N});if(E/N<-.669061295&&M/N>.335){let scale=1e8/Math.max(...q);return{rows,selected:h,q:Array.from(q,x=>Math.round(x*scale))}}}
+return{rows};
+}
