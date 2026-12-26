@@ -1,0 +1,56 @@
+{
+  "finite": 50,
+  "tdl": 18,
+  "source": 100,
+  "priorCompressedSHA256": "6fda7138d83c3a1b61cb8bab25b4531e226499754a3f64435467a3881751ea97",
+  "priorUncompressedBytes": 176040,
+  "priorCRC32": 1394026782,
+  "allPriorCopiedExactly": true,
+  "selectionExact": true,
+  "liveLowerSHA": "72d131194853b04271198ed49f5c2aa1d1f9c32f",
+  "all50LowerLinesMatch": true,
+  "finiteUpperMatches": [],
+  "counts": {
+    "finite": 50,
+    "strict": 16,
+    "rowStrict": 11,
+    "dephase": 16,
+    "wick": 10,
+    "disk": 46,
+    "wickDisk": 2,
+    "tdlBalanced": 9,
+    "tdlPolarized": 8,
+    "tdlBalancedDephase": 9,
+    "tdlPolarizedDephase": 8
+  },
+  "alternate": {
+    "finite": 50,
+    "tdl": 18,
+    "geometries": 14,
+    "allExact": true,
+    "dilute": [
+      {
+        "pol": 0,
+        "cost": "1191979258014889864434703583/2356194490192344750000000000",
+        "mix": "1130973355292325480000/1191980388988245156760183583"
+      },
+      {
+        "pol": 1,
+        "cost": "606192820388889864434703583/2356194490192344750000000000",
+        "mix": "1130973355292325480000/606193951362245156760183583"
+      }
+    ]
+  },
+  "directedDilute": [
+    {
+      "pol": 0,
+      "costFloor12": "505891709269",
+      "mixCeil12": "948819"
+    },
+    {
+      "pol": 1,
+      "costFloor12": "257276223551",
+      "mixCeil12": "1865696"
+    }
+  ]
+}

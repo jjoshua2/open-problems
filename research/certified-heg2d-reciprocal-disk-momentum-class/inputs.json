@@ -1,0 +1,2143 @@
+{
+  "sources": [
+    {
+      "id": "HEG2D/square_113_P_113_0_10",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "95dcce128189f962678b6a1399c5bf5bd3506ded",
+      "ok": true,
+      "params": {
+        "N_up": 113,
+        "N_dn": 0,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "N": 113,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_113_P_113_0_10",
+      "ref": "main",
+      "sha": "95dcce128189f962678b6a1399c5bf5bd3506ded",
+      "ok": true,
+      "params": {
+        "N_up": 113,
+        "N_dn": 0,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "N": 113,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_113_P_113_0_20",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "8c69eeb525b01e0999aa1a561067569f4588f519",
+      "ok": true,
+      "params": {
+        "N_up": 113,
+        "N_dn": 0,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "N": 113,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_113_P_113_0_20",
+      "ref": "main",
+      "sha": "8c69eeb525b01e0999aa1a561067569f4588f519",
+      "ok": true,
+      "params": {
+        "N_up": 113,
+        "N_dn": 0,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "N": 113,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_113_P_113_0_30",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "480cb38c8b3cb51d5fb96882e2de7b18bd924260",
+      "ok": true,
+      "params": {
+        "N_up": 113,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 113,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_113_P_113_0_30",
+      "ref": "main",
+      "sha": "480cb38c8b3cb51d5fb96882e2de7b18bd924260",
+      "ok": true,
+      "params": {
+        "N_up": 113,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 113,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_113_P_113_0_40",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "d0c16f229bc44dd437da0a885bf15fea3a22cf31",
+      "ok": true,
+      "params": {
+        "N_up": 113,
+        "N_dn": 0,
+        "rs": 40,
+        "twist": "Gamma"
+      },
+      "N": 113,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_113_P_113_0_40",
+      "ref": "main",
+      "sha": "d0c16f229bc44dd437da0a885bf15fea3a22cf31",
+      "ok": true,
+      "params": {
+        "N_up": 113,
+        "N_dn": 0,
+        "rs": 40,
+        "twist": "Gamma"
+      },
+      "N": 113,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_113_P_113_0_75",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "9be9f0a297620e530b201967f73dcdaa361c55e9",
+      "ok": true,
+      "params": {
+        "N_up": 113,
+        "N_dn": 0,
+        "rs": 75,
+        "twist": "Gamma"
+      },
+      "N": 113,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_113_P_113_0_75",
+      "ref": "main",
+      "sha": "9be9f0a297620e530b201967f73dcdaa361c55e9",
+      "ok": true,
+      "params": {
+        "N_up": 113,
+        "N_dn": 0,
+        "rs": 75,
+        "twist": "Gamma"
+      },
+      "N": 113,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_114_P_57_57_10",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "e4d82a6a55872137d895db2418b21e60eb562515",
+      "ok": true,
+      "params": {
+        "N_up": 57,
+        "N_dn": 57,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "N": 114,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_114_P_57_57_10",
+      "ref": "main",
+      "sha": "e4d82a6a55872137d895db2418b21e60eb562515",
+      "ok": true,
+      "params": {
+        "N_up": 57,
+        "N_dn": 57,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "N": 114,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_114_P_57_57_20",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "c4e1fe7759a47166b4ca64881fda634a4584c2ba",
+      "ok": true,
+      "params": {
+        "N_up": 57,
+        "N_dn": 57,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "N": 114,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_114_P_57_57_20",
+      "ref": "main",
+      "sha": "c4e1fe7759a47166b4ca64881fda634a4584c2ba",
+      "ok": true,
+      "params": {
+        "N_up": 57,
+        "N_dn": 57,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "N": 114,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_114_P_57_57_30",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "436f7585a8218431b8ad57df8701e97033ba9af1",
+      "ok": true,
+      "params": {
+        "N_up": 57,
+        "N_dn": 57,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 114,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_114_P_57_57_30",
+      "ref": "main",
+      "sha": "436f7585a8218431b8ad57df8701e97033ba9af1",
+      "ok": true,
+      "params": {
+        "N_up": 57,
+        "N_dn": 57,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 114,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_114_P_57_57_50",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "421154452b11639bdceecc4fc3ce856ceab58aa0",
+      "ok": true,
+      "params": {
+        "N_up": 57,
+        "N_dn": 57,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "N": 114,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_114_P_57_57_50",
+      "ref": "main",
+      "sha": "421154452b11639bdceecc4fc3ce856ceab58aa0",
+      "ok": true,
+      "params": {
+        "N_up": 57,
+        "N_dn": 57,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "N": 114,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_21_P_21_0_10",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "c0b819bab186012f41db4544407cef416c7968a5",
+      "ok": true,
+      "params": {
+        "N_up": 21,
+        "N_dn": 0,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "N": 21,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_21_P_21_0_10",
+      "ref": "main",
+      "sha": "c0b819bab186012f41db4544407cef416c7968a5",
+      "ok": true,
+      "params": {
+        "N_up": 21,
+        "N_dn": 0,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "N": 21,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_21_P_21_0_20",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "3b04de197421622938517036805d27ec952b66fe",
+      "ok": true,
+      "params": {
+        "N_up": 21,
+        "N_dn": 0,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "N": 21,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_21_P_21_0_20",
+      "ref": "main",
+      "sha": "3b04de197421622938517036805d27ec952b66fe",
+      "ok": true,
+      "params": {
+        "N_up": 21,
+        "N_dn": 0,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "N": 21,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_21_P_21_0_30",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "e171f65ba8cbd8f3bcfd555db3f056b62b75e9cd",
+      "ok": true,
+      "params": {
+        "N_up": 21,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 21,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_21_P_21_0_30",
+      "ref": "main",
+      "sha": "e171f65ba8cbd8f3bcfd555db3f056b62b75e9cd",
+      "ok": true,
+      "params": {
+        "N_up": 21,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 21,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_21_P_21_0_40",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "923f0ebcdc0188711fab62cc87bbc4d47614cba6",
+      "ok": true,
+      "params": {
+        "N_up": 21,
+        "N_dn": 0,
+        "rs": 40,
+        "twist": "Gamma"
+      },
+      "N": 21,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_21_P_21_0_40",
+      "ref": "main",
+      "sha": "923f0ebcdc0188711fab62cc87bbc4d47614cba6",
+      "ok": true,
+      "params": {
+        "N_up": 21,
+        "N_dn": 0,
+        "rs": 40,
+        "twist": "Gamma"
+      },
+      "N": 21,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_21_P_21_0_75",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "2e73620774399928593a314d22090d876ea34ac2",
+      "ok": true,
+      "params": {
+        "N_up": 21,
+        "N_dn": 0,
+        "rs": 75,
+        "twist": "Gamma"
+      },
+      "N": 21,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_21_P_21_0_75",
+      "ref": "main",
+      "sha": "2e73620774399928593a314d22090d876ea34ac2",
+      "ok": true,
+      "params": {
+        "N_up": 21,
+        "N_dn": 0,
+        "rs": 75,
+        "twist": "Gamma"
+      },
+      "N": 21,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_10",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "3ea01be8a59db8607d8f4b8aa51ab4b952954ef3",
+      "ok": true,
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "N": 26,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_10",
+      "ref": "main",
+      "sha": "3ea01be8a59db8607d8f4b8aa51ab4b952954ef3",
+      "ok": true,
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "N": 26,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_20",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "731501e899288e1c099dce92fcd99dc29b94060e",
+      "ok": true,
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "N": 26,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_20",
+      "ref": "main",
+      "sha": "731501e899288e1c099dce92fcd99dc29b94060e",
+      "ok": true,
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "N": 26,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_30",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "3f9dacb43df49aaaa803d382a4cf3699ab04e725",
+      "ok": true,
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 26,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_30",
+      "ref": "main",
+      "sha": "3f9dacb43df49aaaa803d382a4cf3699ab04e725",
+      "ok": true,
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 26,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_50",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "cdaf14faa55f8b86c6c5a7c5fb27fd16d58d6b43",
+      "ok": true,
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "N": 26,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_50",
+      "ref": "main",
+      "sha": "cdaf14faa55f8b86c6c5a7c5fb27fd16d58d6b43",
+      "ok": true,
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "N": 26,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_10",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "846c6d7975fc1f655d0d3129c19fa4735a189137",
+      "ok": true,
+      "params": {
+        "N_up": 37,
+        "N_dn": 0,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "N": 37,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_10",
+      "ref": "main",
+      "sha": "846c6d7975fc1f655d0d3129c19fa4735a189137",
+      "ok": true,
+      "params": {
+        "N_up": 37,
+        "N_dn": 0,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "N": 37,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_20",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "d9a4338ea1de07b6511a4791be153e1b3753f0e0",
+      "ok": true,
+      "params": {
+        "N_up": 37,
+        "N_dn": 0,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "N": 37,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_20",
+      "ref": "main",
+      "sha": "d9a4338ea1de07b6511a4791be153e1b3753f0e0",
+      "ok": true,
+      "params": {
+        "N_up": 37,
+        "N_dn": 0,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "N": 37,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_30",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "af035f609a1613291b43ca79b39ba9c48f7b160a",
+      "ok": true,
+      "params": {
+        "N_up": 37,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 37,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_30",
+      "ref": "main",
+      "sha": "af035f609a1613291b43ca79b39ba9c48f7b160a",
+      "ok": true,
+      "params": {
+        "N_up": 37,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 37,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_40",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "f0311199b45494020328152790bd3baf67fb2fec",
+      "ok": true,
+      "params": {
+        "N_up": 37,
+        "N_dn": 0,
+        "rs": 40,
+        "twist": "Gamma"
+      },
+      "N": 37,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_40",
+      "ref": "main",
+      "sha": "f0311199b45494020328152790bd3baf67fb2fec",
+      "ok": true,
+      "params": {
+        "N_up": 37,
+        "N_dn": 0,
+        "rs": 40,
+        "twist": "Gamma"
+      },
+      "N": 37,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_75",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "0812406ecb020d5fc380fe3a221929808ce10027",
+      "ok": true,
+      "params": {
+        "N_up": 37,
+        "N_dn": 0,
+        "rs": 75,
+        "twist": "Gamma"
+      },
+      "N": 37,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_75",
+      "ref": "main",
+      "sha": "0812406ecb020d5fc380fe3a221929808ce10027",
+      "ok": true,
+      "params": {
+        "N_up": 37,
+        "N_dn": 0,
+        "rs": 75,
+        "twist": "Gamma"
+      },
+      "N": 37,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_10",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "780270566dbec89e4e863f4925f97b37a77ddedc",
+      "ok": true,
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "N": 42,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_10",
+      "ref": "main",
+      "sha": "780270566dbec89e4e863f4925f97b37a77ddedc",
+      "ok": true,
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "N": 42,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_20",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "aef1e82372c4c8507c8901c78278c4b43df738c1",
+      "ok": true,
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "N": 42,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_20",
+      "ref": "main",
+      "sha": "aef1e82372c4c8507c8901c78278c4b43df738c1",
+      "ok": true,
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "N": 42,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_30",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "7617bbd11638d3a4585af254895abe0b97d8c3f2",
+      "ok": true,
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 42,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_30",
+      "ref": "main",
+      "sha": "7617bbd11638d3a4585af254895abe0b97d8c3f2",
+      "ok": true,
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 42,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_50",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "7baedacd380dbd181494aa354459d123a2d30898",
+      "ok": true,
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "N": 42,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_50",
+      "ref": "main",
+      "sha": "7baedacd380dbd181494aa354459d123a2d30898",
+      "ok": true,
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "N": 42,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_57_P_57_0_10",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "6b968cb8a5992c980d4a6d31021d28017572ef41",
+      "ok": true,
+      "params": {
+        "N_up": 57,
+        "N_dn": 0,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "N": 57,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_57_P_57_0_10",
+      "ref": "main",
+      "sha": "6b968cb8a5992c980d4a6d31021d28017572ef41",
+      "ok": true,
+      "params": {
+        "N_up": 57,
+        "N_dn": 0,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "N": 57,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_57_P_57_0_20",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "ca23db8c6deb296b13f8027c8d9708d45c1a7af8",
+      "ok": true,
+      "params": {
+        "N_up": 57,
+        "N_dn": 0,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "N": 57,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_57_P_57_0_20",
+      "ref": "main",
+      "sha": "ca23db8c6deb296b13f8027c8d9708d45c1a7af8",
+      "ok": true,
+      "params": {
+        "N_up": 57,
+        "N_dn": 0,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "N": 57,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_57_P_57_0_30",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "b5ec35b94edee82900359e027f3f07c4929e0f89",
+      "ok": true,
+      "params": {
+        "N_up": 57,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 57,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_57_P_57_0_30",
+      "ref": "main",
+      "sha": "b5ec35b94edee82900359e027f3f07c4929e0f89",
+      "ok": true,
+      "params": {
+        "N_up": 57,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 57,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_57_P_57_0_40",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "e0bf1433f37077844068ee22ad67992d11e234af",
+      "ok": true,
+      "params": {
+        "N_up": 57,
+        "N_dn": 0,
+        "rs": 40,
+        "twist": "Gamma"
+      },
+      "N": 57,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_57_P_57_0_40",
+      "ref": "main",
+      "sha": "e0bf1433f37077844068ee22ad67992d11e234af",
+      "ok": true,
+      "params": {
+        "N_up": 57,
+        "N_dn": 0,
+        "rs": 40,
+        "twist": "Gamma"
+      },
+      "N": 57,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_57_P_57_0_75",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "7d5fe1868fdccbcaa5e6d8823417a089b5caa123",
+      "ok": true,
+      "params": {
+        "N_up": 57,
+        "N_dn": 0,
+        "rs": 75,
+        "twist": "Gamma"
+      },
+      "N": 57,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_57_P_57_0_75",
+      "ref": "main",
+      "sha": "7d5fe1868fdccbcaa5e6d8823417a089b5caa123",
+      "ok": true,
+      "params": {
+        "N_up": 57,
+        "N_dn": 0,
+        "rs": 75,
+        "twist": "Gamma"
+      },
+      "N": 57,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_10",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "43ce19b0a875361a449203814ea4385307943c37",
+      "ok": true,
+      "params": {
+        "N_up": 29,
+        "N_dn": 29,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "N": 58,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_10",
+      "ref": "main",
+      "sha": "43ce19b0a875361a449203814ea4385307943c37",
+      "ok": true,
+      "params": {
+        "N_up": 29,
+        "N_dn": 29,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "N": 58,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_20",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "23275df08acc34f1ef88ab9d32e7388360fc1eae",
+      "ok": true,
+      "params": {
+        "N_up": 29,
+        "N_dn": 29,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "N": 58,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_20",
+      "ref": "main",
+      "sha": "23275df08acc34f1ef88ab9d32e7388360fc1eae",
+      "ok": true,
+      "params": {
+        "N_up": 29,
+        "N_dn": 29,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "N": 58,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_30",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "17474644dbe10fcc3afc21365514318495c91ce3",
+      "ok": true,
+      "params": {
+        "N_up": 29,
+        "N_dn": 29,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 58,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_30",
+      "ref": "main",
+      "sha": "17474644dbe10fcc3afc21365514318495c91ce3",
+      "ok": true,
+      "params": {
+        "N_up": 29,
+        "N_dn": 29,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 58,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_50",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "a5f6e79b8c78685a424344d36093f058e02b7a28",
+      "ok": true,
+      "params": {
+        "N_up": 29,
+        "N_dn": 29,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "N": 58,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_50",
+      "ref": "main",
+      "sha": "a5f6e79b8c78685a424344d36093f058e02b7a28",
+      "ok": true,
+      "params": {
+        "N_up": 29,
+        "N_dn": 29,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "N": 58,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_69_P_69_0_10",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "ec85f1435b2509357fce581cd7366b4d161daa1a",
+      "ok": true,
+      "params": {
+        "N_up": 69,
+        "N_dn": 0,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "N": 69,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_69_P_69_0_10",
+      "ref": "main",
+      "sha": "ec85f1435b2509357fce581cd7366b4d161daa1a",
+      "ok": true,
+      "params": {
+        "N_up": 69,
+        "N_dn": 0,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "N": 69,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_69_P_69_0_20",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "43d01268c0a1cb60cbb7ba38c7dae8f8f97d3dbc",
+      "ok": true,
+      "params": {
+        "N_up": 69,
+        "N_dn": 0,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "N": 69,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_69_P_69_0_20",
+      "ref": "main",
+      "sha": "43d01268c0a1cb60cbb7ba38c7dae8f8f97d3dbc",
+      "ok": true,
+      "params": {
+        "N_up": 69,
+        "N_dn": 0,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "N": 69,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_69_P_69_0_30",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "438cc305a88d3a13eb5ee4880f9d8ef60183b429",
+      "ok": true,
+      "params": {
+        "N_up": 69,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 69,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_69_P_69_0_30",
+      "ref": "main",
+      "sha": "438cc305a88d3a13eb5ee4880f9d8ef60183b429",
+      "ok": true,
+      "params": {
+        "N_up": 69,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 69,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_69_P_69_0_40",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "aca48ed25946564ad090fc6056291244d37f1a20",
+      "ok": true,
+      "params": {
+        "N_up": 69,
+        "N_dn": 0,
+        "rs": 40,
+        "twist": "Gamma"
+      },
+      "N": 69,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_69_P_69_0_40",
+      "ref": "main",
+      "sha": "aca48ed25946564ad090fc6056291244d37f1a20",
+      "ok": true,
+      "params": {
+        "N_up": 69,
+        "N_dn": 0,
+        "rs": 40,
+        "twist": "Gamma"
+      },
+      "N": 69,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_69_P_69_0_75",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "3715b2a29f564f25990e04e3099c97ce6fea2b9a",
+      "ok": true,
+      "params": {
+        "N_up": 69,
+        "N_dn": 0,
+        "rs": 75,
+        "twist": "Gamma"
+      },
+      "N": 69,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_69_P_69_0_75",
+      "ref": "main",
+      "sha": "3715b2a29f564f25990e04e3099c97ce6fea2b9a",
+      "ok": true,
+      "params": {
+        "N_up": 69,
+        "N_dn": 0,
+        "rs": 75,
+        "twist": "Gamma"
+      },
+      "N": 69,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_74_P_37_37_10",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "3a32f8869c291e51d9ed26ac124baead52edca5f",
+      "ok": true,
+      "params": {
+        "N_up": 37,
+        "N_dn": 37,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "N": 74,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_74_P_37_37_10",
+      "ref": "main",
+      "sha": "3a32f8869c291e51d9ed26ac124baead52edca5f",
+      "ok": true,
+      "params": {
+        "N_up": 37,
+        "N_dn": 37,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "N": 74,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_74_P_37_37_20",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "2303bc30be118ecc7d0401022742a81d018b8b03",
+      "ok": true,
+      "params": {
+        "N_up": 37,
+        "N_dn": 37,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "N": 74,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_74_P_37_37_20",
+      "ref": "main",
+      "sha": "2303bc30be118ecc7d0401022742a81d018b8b03",
+      "ok": true,
+      "params": {
+        "N_up": 37,
+        "N_dn": 37,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "N": 74,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_74_P_37_37_30",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "761e032e24a72f38a11309d52ded84e316c71bec",
+      "ok": true,
+      "params": {
+        "N_up": 37,
+        "N_dn": 37,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 74,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_74_P_37_37_30",
+      "ref": "main",
+      "sha": "761e032e24a72f38a11309d52ded84e316c71bec",
+      "ok": true,
+      "params": {
+        "N_up": 37,
+        "N_dn": 37,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 74,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_74_P_37_37_50",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "daf12e14496dbd7f5569ba0bcb49687263fdad7e",
+      "ok": true,
+      "params": {
+        "N_up": 37,
+        "N_dn": 37,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "N": 74,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_74_P_37_37_50",
+      "ref": "main",
+      "sha": "daf12e14496dbd7f5569ba0bcb49687263fdad7e",
+      "ok": true,
+      "params": {
+        "N_up": 37,
+        "N_dn": 37,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "N": 74,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_90_P_45_45_30",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "272658c2b3e5e2af0c4323484c81e1c9b337c55f",
+      "ok": true,
+      "params": {
+        "N_up": 45,
+        "N_dn": 45,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 90,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/square_90_P_45_45_30",
+      "ref": "main",
+      "sha": "272658c2b3e5e2af0c4323484c81e1c9b337c55f",
+      "ok": true,
+      "params": {
+        "N_up": 45,
+        "N_dn": 45,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 90,
+      "lattice": "square",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/triangular_169_P_169_0_30",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "c4118a91289946c635eb0fa24bc31e53d1186821",
+      "ok": true,
+      "params": {
+        "N_up": 169,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 169,
+      "lattice": "triangular",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/triangular_169_P_169_0_30",
+      "ref": "main",
+      "sha": "c4118a91289946c635eb0fa24bc31e53d1186821",
+      "ok": true,
+      "params": {
+        "N_up": 169,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 169,
+      "lattice": "triangular",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/triangular_16_P_16_0_30",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "788c400bcce90b5f69fbc236d712d143ca0f8eb8",
+      "ok": true,
+      "params": {
+        "N_up": 16,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 16,
+      "lattice": "triangular",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/triangular_16_P_16_0_30",
+      "ref": "main",
+      "sha": "788c400bcce90b5f69fbc236d712d143ca0f8eb8",
+      "ok": true,
+      "params": {
+        "N_up": 16,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 16,
+      "lattice": "triangular",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/triangular_91_P_91_0_30",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "fcce5884a6e345a7bbf7501f558d629e776ecb11",
+      "ok": true,
+      "params": {
+        "N_up": 91,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 91,
+      "lattice": "triangular",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/triangular_91_P_91_0_30",
+      "ref": "main",
+      "sha": "fcce5884a6e345a7bbf7501f558d629e776ecb11",
+      "ok": true,
+      "params": {
+        "N_up": 91,
+        "N_dn": 0,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "N": 91,
+      "lattice": "triangular",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/triangular_91_P_91_0_40",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "dc0f5f3fb0c870d4a85e34166b5c7e122248304d",
+      "ok": true,
+      "params": {
+        "N_up": 91,
+        "N_dn": 0,
+        "rs": 40,
+        "twist": "Gamma"
+      },
+      "N": 91,
+      "lattice": "triangular",
+      "boundary": "P"
+    },
+    {
+      "id": "HEG2D/triangular_91_P_91_0_40",
+      "ref": "main",
+      "sha": "dc0f5f3fb0c870d4a85e34166b5c7e122248304d",
+      "ok": true,
+      "params": {
+        "N_up": 91,
+        "N_dn": 0,
+        "rs": 40,
+        "twist": "Gamma"
+      },
+      "N": 91,
+      "lattice": "triangular",
+      "boundary": "P"
+    }
+  ],
+  "lower": {
+    "sha": "72d131194853b04271198ed49f5c2aa1d1f9c32f",
+    "lines": [
+      "HEG2D/square_113_P_113_0_10,-191087/2000000,-21592831/2000000,-0.0955435,-10.7964155,113,HEG2D-ZPF-SELF-CHORD18,\"ready, strict independently verified material improvement\",18 new exact density-concavity chord refinements (2026-12-25 UTC),6529,7,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6529",
+      "HEG2D/square_113_P_113_0_20,-202941/4000000,-22932333/4000000,-0.05073525,-5.73308325,113,HEG2D-ZPF-SELF-CHORD18,\"ready, strict independently verified material improvement\",18 new exact density-concavity chord refinements (2026-12-25 UTC),6528,9,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6528",
+      "HEG2D/square_113_P_113_0_30,-1930979/56000000,-218200627/56000000,-0.03448176785714286,-3.8964397678571427,113,HEG-DENSITY-CONCAVITY-RECONCILE18,\"ready, exact finite chord independently audited; credited endpoints HEG2D-OPT-CHARGE-SQ-REMAIN + HEG2D-ZPF-SELF-TRANSFER20\",Exact finite HEG scaled density-concavity reconciliation of active endpoint floors (2026-12-26 UTC),7366,8,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7366",
+      "HEG2D/square_113_P_113_0_40,-52217/2000000,-5900521/2000000,-0.0261085,-2.9502605,113,HEG2D-ZPF-SELF-REFINE15,\"ready, new compensation theorem and strict finite witness; independently verified\",HEG2D-ZPF-SELF-REFINE15: genuinely improved compensation theorem,6445,7,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6445",
+      "HEG2D/square_113_P_113_0_75,-4409/312500,-498217/312500,-0.0141088,-1.5942944,113,HEG2D-ZPF-SELF-TRANSFER20,\"ready, strict independently verified material improvement\",20 new exact planar compensation transfers (2026-12-25 UTC),6488,6,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6488",
+      "HEG2D/square_114_P_57_57_10,-944703/9500000,-2834109/250000,-0.09944242105263158,-11.336436,114,HEG2D-ZPF-SQRT-CHORD10,\"ready, strict independently verified material improvement\",Ten stronger square-root planar density chords (2026-12-25 UTC),6572,10,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6572",
+      "HEG2D/square_114_P_57_57_20,-256463/5000000,-14618391/2500000,-0.0512926,-5.8473564,114,HEG2D-ZPF-SQRT5,\"ready, strict independently verified stronger theorem\",Five planar square-root AM–GM compensation improvements (2026-12-25 UTC),6554,8,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6554",
+      "HEG2D/square_114_P_57_57_30,-345749/10000000,-19707693/5000000,-0.0345749,-3.9415386,114,HEG2D-ZPF-SELF-TRANSFER20,\"ready, strict independently verified material improvement\",20 new exact planar compensation transfers (2026-12-25 UTC),6490,7,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6490",
+      "HEG2D/square_114_P_57_57_50,-20987/1000000,-1196259/500000,-0.020987,-2.392518,114,HEG2D-ZPF-SELF-REFINE15,\"ready, new compensation theorem and strict finite witness; independently verified\",HEG2D-ZPF-SELF-REFINE15: genuinely improved compensation theorem,6446,6,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6446",
+      "HEG2D/square_21_P_21_0_10,-2673481/28000000,-8020443/4000000,-0.09548146428571429,-2.00511075,21,HEG-DENSITY-CONCAVITY-RECONCILE18,\"ready, exact finite chord independently audited; credited endpoints HEG2D-OPT-CHARGE-SQ-REMAIN + HEG2D-ZPF-SELF-TRANSFER20\",Exact finite HEG scaled density-concavity reconciliation of active endpoint floors (2026-12-26 UTC),7357,5,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7357",
+      "HEG2D/square_21_P_21_0_20,-5680847/112000000,-17042541/16000000,-0.050721848214285714,-1.0651588125,21,HEG-DENSITY-CONCAVITY-RECONCILE18,\"ready, exact finite chord independently audited; credited endpoints HEG2D-OPT-CHARGE-SQ-REMAIN + HEG2D-ZPF-SELF-TRANSFER20\",Exact finite HEG scaled density-concavity reconciliation of active endpoint floors (2026-12-26 UTC),7370,10,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7370",
+      "HEG2D/square_21_P_21_0_30,-965357/28000000,-2896071/4000000,-0.03447703571428572,-0.72401775,21,HEG-DENSITY-CONCAVITY-RECONCILE18,\"ready, exact finite chord independently audited; credited endpoints HEG2D-OPT-CHARGE-SQ-REMAIN + HEG2D-ZPF-SELF-TRANSFER20\",Exact finite HEG scaled density-concavity reconciliation of active endpoint floors (2026-12-26 UTC),7359,8,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7359",
+      "HEG2D/square_21_P_21_0_40,-130563/5000000,-2741823/5000000,-0.0261126,-0.5483646,21,HEG2D-ZPF-SELF-REFINE15,\"ready, new compensation theorem and strict finite witness; independently verified\",HEG2D-ZPF-SELF-REFINE15: genuinely improved compensation theorem,6448,7,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6448",
+      "HEG2D/square_21_P_21_0_75,-4409/312500,-92589/312500,-0.0141088,-0.2962848,21,HEG2D-ZPF-SELF-TRANSFER20,\"ready, strict independently verified material improvement\",20 new exact planar compensation transfers (2026-12-25 UTC),6491,6,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6491",
+      "HEG2D/square_26_P_13_13_10,-9437307/95000000,-122684991/47500000,-0.09934007368421052,-2.5828419157894738,26,HEG2D-ZPF-SQRT-CHORD10,\"ready, strict independently verified material improvement\",Ten stronger square-root planar density chords (2026-12-25 UTC),6570,10,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6570",
+      "HEG2D/square_26_P_13_13_20,-256463/5000000,-3334019/2500000,-0.0512926,-1.3336076,26,HEG2D-ZPF-SQRT5,\"ready, strict independently verified stronger theorem\",Five planar square-root AM–GM compensation improvements (2026-12-25 UTC),6555,8,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6555",
+      "HEG2D/square_26_P_13_13_30,-345749/10000000,-4494737/5000000,-0.0345749,-0.8989474,26,HEG2D-ZPF-SELF-TRANSFER20,\"ready, strict independently verified material improvement\",20 new exact planar compensation transfers (2026-12-25 UTC),6493,7,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6493",
+      "HEG2D/square_26_P_13_13_50,-20987/1000000,-272831/500000,-0.020987,-0.545662,26,HEG2D-ZPF-SELF-REFINE15,\"ready, new compensation theorem and strict finite witness; independently verified\",HEG2D-ZPF-SELF-REFINE15: genuinely improved compensation theorem,6449,6,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6449",
+      "HEG2D/square_37_P_37_0_10,-267521/2800000,-9898277/2800000,-0.09554321428571429,-3.5350989285714287,37,HEG-DENSITY-CONCAVITY-RECONCILE18,\"ready, exact finite chord independently audited; credited endpoints HEG2D-OPT-CHARGE-SQ-INITIAL + HEG2D-ZPF-SELF-TRANSFER20\",Exact finite HEG scaled density-concavity reconciliation of active endpoint floors (2026-12-26 UTC),7358,5,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7358",
+      "HEG2D/square_37_P_37_0_20,-1775813/35000000,-65705081/35000000,-0.05073751428571428,-1.8772880285714286,37,HEG2D-ZPF-SELF-CHORD18,\"ready, strict independently verified material improvement\",18 new exact density-concavity chord refinements (2026-12-25 UTC),6525,9,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6525",
+      "HEG2D/square_37_P_37_0_30,-96549/2800000,-3572313/2800000,-0.034481785714285715,-1.2758260714285714,37,HEG-DENSITY-CONCAVITY-RECONCILE18,\"ready, exact finite chord independently audited; credited endpoints HEG2D-OPT-CHARGE-SQ-INITIAL + HEG2D-ZPF-SELF-TRANSFER20\",Exact finite HEG scaled density-concavity reconciliation of active endpoint floors (2026-12-26 UTC),7363,8,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7363",
+      "HEG2D/square_37_P_37_0_40,-130549/5000000,-4830313/5000000,-0.0261098,-0.9660626,37,HEG2D-ZPF-SELF-REFINE15,\"ready, new compensation theorem and strict finite witness; independently verified\",HEG2D-ZPF-SELF-REFINE15: genuinely improved compensation theorem,6451,7,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6451",
+      "HEG2D/square_37_P_37_0_75,-4409/312500,-163133/312500,-0.0141088,-0.5220256,37,HEG2D-ZPF-SELF-TRANSFER20,\"ready, strict independently verified material improvement\",20 new exact planar compensation transfers (2026-12-25 UTC),6494,6,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6494",
+      "HEG2D/square_42_P_21_21_10,-2362721/23750000,-49617141/11875000,-0.09948298947368421,-4.178285557894736,42,HEG2D-ZPF-SQRT-CHORD10,\"ready, strict independently verified material improvement\",Ten stronger square-root planar density chords (2026-12-25 UTC),6569,10,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6569",
+      "HEG2D/square_42_P_21_21_20,-256463/5000000,-5385723/2500000,-0.0512926,-2.1542892,42,HEG2D-ZPF-SQRT5,\"ready, strict independently verified stronger theorem\",Five planar square-root AM–GM compensation improvements (2026-12-25 UTC),6556,8,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6556",
+      "HEG2D/square_42_P_21_21_30,-345749/10000000,-7260729/5000000,-0.0345749,-1.4521458,42,HEG2D-ZPF-SELF-TRANSFER20,\"ready, strict independently verified material improvement\",20 new exact planar compensation transfers (2026-12-25 UTC),6496,7,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6496",
+      "HEG2D/square_42_P_21_21_50,-20987/1000000,-440727/500000,-0.020987,-0.881454,42,HEG2D-ZPF-SELF-REFINE15,\"ready, new compensation theorem and strict finite witness; independently verified\",HEG2D-ZPF-SELF-REFINE15: genuinely improved compensation theorem,6452,6,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6452",
+      "HEG2D/square_57_P_57_0_10,-190969/2000000,-10885233/2000000,-0.0954845,-5.4426165,57,HEG2D-ZPF-SELF-CHORD18,\"ready, strict independently verified material improvement\",18 new exact density-concavity chord refinements (2026-12-25 UTC),6532,7,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6532",
+      "HEG2D/square_57_P_57_0_20,-202899/4000000,-11565243/4000000,-0.05072475,-2.89131075,57,HEG2D-ZPF-SELF-CHORD18,\"ready, strict independently verified material improvement\",18 new exact density-concavity chord refinements (2026-12-25 UTC),6527,9,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6527",
+      "HEG2D/square_57_P_57_0_30,-1930709/56000000,-110050413/56000000,-0.03447694642857143,-1.9651859464285715,57,HEG-DENSITY-CONCAVITY-RECONCILE18,\"ready, exact finite chord independently audited; credited endpoints HEG2D-OPT-CHARGE-SQ-REMAIN + HEG2D-ZPF-SELF-TRANSFER20\",Exact finite HEG scaled density-concavity reconciliation of active endpoint floors (2026-12-26 UTC),7364,8,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7364",
+      "HEG2D/square_57_P_57_0_40,-6527/250000,-372039/250000,-0.026108,-1.488156,57,HEG2D-ZPF-SELF-REFINE15,\"ready, new compensation theorem and strict finite witness; independently verified\",HEG2D-ZPF-SELF-REFINE15: genuinely improved compensation theorem,6454,7,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6454",
+      "HEG2D/square_57_P_57_0_75,-4409/312500,-251313/312500,-0.0141088,-0.8042016,57,HEG2D-ZPF-SELF-TRANSFER20,\"ready, strict independently verified material improvement\",20 new exact planar compensation transfers (2026-12-25 UTC),6497,6,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6497",
+      "HEG2D/square_58_P_29_29_10,-18889541/190000000,-547796689/95000000,-0.09941863684210527,-5.766280936842105,58,HEG2D-ZPF-SQRT-CHORD10,\"ready, strict independently verified material improvement\",Ten stronger square-root planar density chords (2026-12-25 UTC),6573,10,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6573",
+      "HEG2D/square_58_P_29_29_20,-256463/5000000,-7437427/2500000,-0.0512926,-2.9749708,58,HEG2D-ZPF-SQRT5,\"ready, strict independently verified stronger theorem\",Five planar square-root AM–GM compensation improvements (2026-12-25 UTC),6557,8,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6557",
+      "HEG2D/square_58_P_29_29_30,-345749/10000000,-10026721/5000000,-0.0345749,-2.0053442,58,HEG2D-ZPF-SELF-TRANSFER20,\"ready, strict independently verified material improvement\",20 new exact planar compensation transfers (2026-12-25 UTC),6499,7,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6499",
+      "HEG2D/square_58_P_29_29_50,-20987/1000000,-608623/500000,-0.020987,-1.217246,58,HEG2D-ZPF-SELF-REFINE15,\"ready, new compensation theorem and strict finite witness; independently verified\",HEG2D-ZPF-SELF-REFINE15: genuinely improved compensation theorem,6455,6,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6455",
+      "HEG2D/square_69_P_69_0_10,-6689647/70000000,-461585643/70000000,-0.09556638571428572,-6.594080614285715,69,HEG2D-ZPF-SELF-CHORD18,\"ready, strict independently verified material improvement\",18 new exact density-concavity chord refinements (2026-12-25 UTC),6530,7,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6530",
+      "HEG2D/square_69_P_69_0_20,-7103693/140000000,-490154817/140000000,-0.05074066428571428,-3.5011058357142857,69,HEG2D-ZPF-SELF-CHORD18,\"ready, strict independently verified material improvement\",18 new exact density-concavity chord refinements (2026-12-25 UTC),6526,9,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6526",
+      "HEG2D/square_69_P_69_0_30,-1931073/56000000,-133244037/56000000,-0.03448344642857143,-2.3793578035714287,69,HEG-DENSITY-CONCAVITY-RECONCILE18,\"ready, exact finite chord independently audited; credited endpoints HEG2D-OPT-CHARGE-SQ-REMAIN + HEG2D-ZPF-SELF-TRANSFER20\",Exact finite HEG scaled density-concavity reconciliation of active endpoint floors (2026-12-26 UTC),7365,8,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L7365",
+      "HEG2D/square_69_P_69_0_40,-261097/10000000,-18015693/10000000,-0.0261097,-1.8015693,69,HEG2D-ZPF-SELF-REFINE15,\"ready, new compensation theorem and strict finite witness; independently verified\",HEG2D-ZPF-SELF-REFINE15: genuinely improved compensation theorem,6457,7,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6457",
+      "HEG2D/square_69_P_69_0_75,-4409/312500,-304221/312500,-0.0141088,-0.9735072,69,HEG2D-ZPF-SELF-TRANSFER20,\"ready, strict independently verified material improvement\",20 new exact planar compensation transfers (2026-12-25 UTC),6500,6,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6500",
+      "HEG2D/square_74_P_37_37_10,-994651/10000000,-36802087/5000000,-0.0994651,-7.3604174,74,HEG2D-ZPF-SQRT-CHORD10,\"ready, strict independently verified material improvement\",Ten stronger square-root planar density chords (2026-12-25 UTC),6571,10,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6571",
+      "HEG2D/square_74_P_37_37_20,-256463/5000000,-9489131/2500000,-0.0512926,-3.7956524,74,HEG2D-ZPF-SQRT5,\"ready, strict independently verified stronger theorem\",Five planar square-root AM–GM compensation improvements (2026-12-25 UTC),6558,8,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6558",
+      "HEG2D/square_74_P_37_37_30,-345749/10000000,-12792713/5000000,-0.0345749,-2.5585426,74,HEG2D-ZPF-SELF-TRANSFER20,\"ready, strict independently verified material improvement\",20 new exact planar compensation transfers (2026-12-25 UTC),6502,7,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6502",
+      "HEG2D/square_74_P_37_37_50,-20987/1000000,-776519/500000,-0.020987,-1.553038,74,HEG2D-ZPF-SELF-REFINE15,\"ready, new compensation theorem and strict finite witness; independently verified\",HEG2D-ZPF-SELF-REFINE15: genuinely improved compensation theorem,6458,6,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6458",
+      "HEG2D/square_90_P_45_45_30,-345749/10000000,-3111741/1000000,-0.0345749,-3.111741,90,HEG2D-ZPF-SELF-TRANSFER20,\"ready, strict independently verified material improvement\",20 new exact planar compensation transfers (2026-12-25 UTC),6503,7,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6503",
+      "HEG2D/triangular_169_P_169_0_30,-345623/10000000,-58410287/10000000,-0.0345623,-5.8410287,169,HEG2D-ZPF-SELF-TRANSFER20,\"ready, strict independently verified material improvement\",20 new exact planar compensation transfers (2026-12-25 UTC),6504,6,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6504",
+      "HEG2D/triangular_16_P_16_0_30,-345641/10000000,-345641/625000,-0.0345641,-0.5530256,16,HEG2D-ZPF-SELF-TRANSFER20,\"ready, strict independently verified material improvement\",20 new exact planar compensation transfers (2026-12-25 UTC),6505,6,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6505",
+      "HEG2D/triangular_91_P_91_0_30,-34563/1000000,-3145233/1000000,-0.034563,-3.145233,91,HEG2D-ZPF-SELF-TRANSFER20,\"ready, strict independently verified material improvement\",20 new exact planar compensation transfers (2026-12-25 UTC),6506,6,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6506",
+      "HEG2D/triangular_91_P_91_0_40,-261303/10000000,-23778573/10000000,-0.0261303,-2.3778573,91,HEG2D-ZPF-SELF-TRANSFER20,\"ready, strict independently verified material improvement\",20 new exact planar compensation transfers (2026-12-25 UTC),6507,6,c65ee46d268578727571e0ef3f973d7639c816ca,https://github.com/jjoshua2/open-problems/blob/8f99ae5290b4b165c70a976f820b36c7afb83530/CERTIFIED_LOWER_BOUNDS.md#L6507"
+    ]
+  },
+  "finite": [
+    {
+      "id": "HEG2D/square_113_P_113_0_10",
+      "N": 113,
+      "rs": "10",
+      "g": "square",
+      "HF_upper": "-3750988027/50000000000",
+      "c": "425191078079/500000000000",
+      "trial": "-15679996533/250000000000"
+    },
+    {
+      "id": "HEG2D/square_113_P_113_0_20",
+      "N": 113,
+      "rs": "20",
+      "g": "square",
+      "HF_upper": "-40014494039/1000000000000",
+      "c": "4933902780596528804580180809355131259048398024417011706007358438981749500370799419525897284141030958433651003722581847881/5608421926322833111645509301446539357654848926018458188670722484126687049865722656250000000000000000000000000000000000000",
+      "trial": "-5185242197/125000000000"
+    },
+    {
+      "id": "HEG2D/square_113_P_113_0_30",
+      "N": 113,
+      "rs": "30",
+      "g": "square",
+      "HF_upper": "-6808227549/250000000000",
+      "c": "5242605485414963595398584414459974319521057320527578810691405127110653058803070751074588080039468458433651003722581847881/5608421926322833111645509301446539357654848926018458188670722484126687049865722656250000000000000000000000000000000000000",
+      "trial": "-30045962669/1000000000000"
+    },
+    {
+      "id": "HEG2D/square_113_P_113_0_40",
+      "N": 113,
+      "rs": "40",
+      "g": "square",
+      "HF_upper": "-20633400461/1000000000000",
+      "c": "5396956837824180990807786217012395849757386968582862363033428471175104838019206416848933477988687208433651003722581847881/5608421926322833111645509301446539357654848926018458188670722484126687049865722656250000000000000000000000000000000000000",
+      "trial": "-23431223609/1000000000000"
+    },
+    {
+      "id": "HEG2D/square_113_P_113_0_75",
+      "N": 113,
+      "rs": "75",
+      "g": "square",
+      "HF_upper": "-34876009/3125000000",
+      "c": "5039729754305153286665080124654476459294191050829864903351615775840356558615855881895778762645085483638732410553621574205816428466431729999976364097/5035565135409045329261080183945839659484289773041999289233557921815646668080705175552000000000000000000000000000000000000000000000000000000000000000",
+      "trial": "-6583127339/500000000000"
+    },
+    {
+      "id": "HEG2D/square_114_P_57_57_10",
+      "N": 114,
+      "rs": "10",
+      "g": "square",
+      "HF_upper": "-5526230633/100000000000",
+      "c": "75363002103/125000000000",
+      "trial": null
+    },
+    {
+      "id": "HEG2D/square_114_P_57_57_20",
+      "N": 114,
+      "rs": "20",
+      "g": "square",
+      "HF_upper": "-28888177003/1000000000000",
+      "c": "75363002103/125000000000",
+      "trial": null
+    },
+    {
+      "id": "HEG2D/square_114_P_57_57_30",
+      "N": 114,
+      "rs": "30",
+      "g": "square",
+      "HF_upper": "-19538123299/1000000000000",
+      "c": "75363002103/125000000000",
+      "trial": null
+    },
+    {
+      "id": "HEG2D/square_114_P_57_57_50",
+      "N": 114,
+      "rs": "50",
+      "g": "square",
+      "HF_upper": "-5928478261/500000000000",
+      "c": "75363002103/125000000000",
+      "trial": null
+    },
+    {
+      "id": "HEG2D/square_21_P_21_0_10",
+      "N": 21,
+      "rs": "10",
+      "g": "square",
+      "HF_upper": "-38508764947/500000000000",
+      "c": "86705888191/100000000000",
+      "trial": null
+    },
+    {
+      "id": "HEG2D/square_21_P_21_0_20",
+      "N": 21,
+      "rs": "20",
+      "g": "square",
+      "HF_upper": "-40930854521/1000000000000",
+      "c": "86705888191/100000000000",
+      "trial": null
+    },
+    {
+      "id": "HEG2D/square_21_P_21_0_30",
+      "N": 21,
+      "rs": "30",
+      "g": "square",
+      "HF_upper": "-1113019139/40000000000",
+      "c": "86705888191/100000000000",
+      "trial": null
+    },
+    {
+      "id": "HEG2D/square_21_P_21_0_40",
+      "N": 21,
+      "rs": "40",
+      "g": "square",
+      "HF_upper": "-10535474827/500000000000",
+      "c": "86705888191/100000000000",
+      "trial": null
+    },
+    {
+      "id": "HEG2D/square_21_P_21_0_75",
+      "N": 21,
+      "rs": "75",
+      "g": "square",
+      "HF_upper": "-11388547611/1000000000000",
+      "c": "86705888191/100000000000",
+      "trial": null
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_10",
+      "N": 26,
+      "rs": "10",
+      "g": "square",
+      "HF_upper": "-55484974339/1000000000000",
+      "c": "150024224064676811392505172908580251366884831759157904712929599648613049496773093758670286696136871042430457/220695332278739261282023132068271367292004983050925768911838531494140625000000000000000000000000000000000000",
+      "trial": "-62772972257/1000000000000"
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_20",
+      "N": 26,
+      "rs": "20",
+      "g": "square",
+      "HF_upper": "-7260934641/250000000000",
+      "c": "4737014530308526157040160143326675344165191405707744814076658053602668351465691616404396637925674269140617411/5533714761557108237385448013479836263479732945018912729695439338684082031250000000000000000000000000000000000",
+      "trial": "-41499583181/1000000000000"
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_30",
+      "N": 26,
+      "rs": "30",
+      "g": "square",
+      "HF_upper": "-19651659353/1000000000000",
+      "c": "5030469984592326636619767941974583817412018456506442693698759710695239610010613491404396637925674269140617411/5468830333867158894568533212651764481495883480001940553635358810424804687500000000000000000000000000000000000",
+      "trial": "-6011545281/200000000000"
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_50",
+      "N": 26,
+      "rs": "50",
+      "g": "square",
+      "HF_upper": "-149122447/12500000000",
+      "c": "5343470069607311998894978749145697316051467266017564801862164175416919297510613491404396637925674269140617411/5505907149689987090463913098839234071200940317154496082812547683715820312500000000000000000000000000000000000",
+      "trial": "-191824779/10000000000"
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_10",
+      "N": 37,
+      "rs": "10",
+      "g": "square",
+      "HF_upper": "-7587044711/100000000000",
+      "c": "107230024067/125000000000",
+      "trial": "-245111229/3906250000"
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_20",
+      "N": 37,
+      "rs": "20",
+      "g": "square",
+      "HF_upper": "-40413616591/1000000000000",
+      "c": "10715350473049632616041660035391847978134759188069010730371979387908309495223514090294563760158836390967762200308987/12184892288944452571760007658904874467562945186746252931132361292839050292968750000000000000000000000000000000000000",
+      "trial": "-41491427209/1000000000000"
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_30",
+      "N": 37,
+      "rs": "30",
+      "g": "square",
+      "HF_upper": "-6873291267/250000000000",
+      "c": "11388169864396305592528927092581350410956633505987192717096018882275318746788255224938118447658836390967762200308987/12184892288944452571760007658904874467562945186746252931132361292839050292968750000000000000000000000000000000000000",
+      "trial": "-30052289091/1000000000000"
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_40",
+      "N": 37,
+      "rs": "40",
+      "g": "square",
+      "HF_upper": "-10413203277/500000000000",
+      "c": "11724579560069642080772560621176101627367570664946283710458038629458823372570625792259895791408836390967762200308987/12184892288944452571760007658904874467562945186746252931132361292839050292968750000000000000000000000000000000000000",
+      "trial": "-937438737/40000000000"
+    },
+    {
+      "id": "HEG2D/square_37_P_37_0_75",
+      "N": 37,
+      "rs": "75",
+      "g": "square",
+      "HF_upper": "-11261627951/1000000000000",
+      "c": "12195553134012313164313647561208753330342882687489011101164866275515729848665944586510384072658836390967762200308987/12184892288944452571760007658904874467562945186746252931132361292839050292968750000000000000000000000000000000000000",
+      "trial": "-13168757693/1000000000000"
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_10",
+      "N": 42,
+      "rs": "10",
+      "g": "square",
+      "HF_upper": "-1411653559/25000000000",
+      "c": "613103215087/1000000000000",
+      "trial": null
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_20",
+      "N": 42,
+      "rs": "20",
+      "g": "square",
+      "HF_upper": "-29444115967/1000000000000",
+      "c": "613103215087/1000000000000",
+      "trial": null
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_30",
+      "N": 42,
+      "rs": "30",
+      "g": "square",
+      "HF_upper": "-4974632927/250000000000",
+      "c": "613103215087/1000000000000",
+      "trial": null
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_50",
+      "N": 42,
+      "rs": "50",
+      "g": "square",
+      "HF_upper": "-2413659427/200000000000",
+      "c": "613103215087/1000000000000",
+      "trial": null
+    },
+    {
+      "id": "HEG2D/square_57_P_57_0_10",
+      "N": 57,
+      "rs": "10",
+      "g": "square",
+      "HF_upper": "-18801828259/250000000000",
+      "c": "426317518701/500000000000",
+      "trial": null
+    },
+    {
+      "id": "HEG2D/square_57_P_57_0_20",
+      "N": 57,
+      "rs": "20",
+      "g": "square",
+      "HF_upper": "-20058852097/500000000000",
+      "c": "426317518701/500000000000",
+      "trial": null
+    },
+    {
+      "id": "HEG2D/square_57_P_57_0_30",
+      "N": 57,
+      "rs": "30",
+      "g": "square",
+      "HF_upper": "-2730381339/100000000000",
+      "c": "426317518701/500000000000",
+      "trial": null
+    },
+    {
+      "id": "HEG2D/square_57_P_57_0_40",
+      "N": 57,
+      "rs": "40",
+      "g": "square",
+      "HF_upper": "-1292960251/62500000000",
+      "c": "426317518701/500000000000",
+      "trial": null
+    },
+    {
+      "id": "HEG2D/square_57_P_57_0_75",
+      "N": 57,
+      "rs": "75",
+      "g": "square",
+      "HF_upper": "-11189690441/1000000000000",
+      "c": "426317518701/500000000000",
+      "trial": null
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_10",
+      "N": 58,
+      "rs": "10",
+      "g": "square",
+      "HF_upper": "-55191343239/1000000000000",
+      "c": "1521688103510650162583440812476418156583805857930133707004552846071899603971424403849978562981212978130761002401/2243993384317425838383490554635937822969381783025393975116312503814697265625000000000000000000000000000000000000",
+      "trial": "-1254625453/20000000000"
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_20",
+      "N": 58,
+      "rs": "20",
+      "g": "square",
+      "HF_upper": "-180410979/6250000000",
+      "c": "3719663215817293731481690116812914751365308050391182162781459397572167285213504528738794186489558882598361812071/4349894868061471625174150921294279472217570840941532936379313468933105468750000000000000000000000000000000000000",
+      "trial": "-41485697919/1000000000000"
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_30",
+      "N": 58,
+      "rs": "30",
+      "g": "square",
+      "HF_upper": "-156208631/8000000000",
+      "c": "3994893657450051915144797806949154204306889563423329650848453722959145971069370007254419186489558882598361812071/4349894868061471625174150921294279472217570840941532936379313468933105468750000000000000000000000000000000000000",
+      "trial": "-7512117391/250000000000"
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_50",
+      "N": 58,
+      "rs": "50",
+      "g": "square",
+      "HF_upper": "-11851123061/1000000000000",
+      "c": "4133975177205610517759200401240290689734139075836039663094279792110502787361179089285669186489558882598361812071/4262896970700242192670667902868393882773219424122702277651727199554443359375000000000000000000000000000000000000",
+      "trial": "-3835384759/200000000000"
+    },
+    {
+      "id": "HEG2D/square_69_P_69_0_10",
+      "N": 69,
+      "rs": "10",
+      "g": "square",
+      "HF_upper": "-75561465679/1000000000000",
+      "c": "213714393829/250000000000",
+      "trial": null
+    },
+    {
+      "id": "HEG2D/square_69_P_69_0_20",
+      "N": 69,
+      "rs": "20",
+      "g": "square",
+      "HF_upper": "-20130902901/500000000000",
+      "c": "213714393829/250000000000",
+      "trial": null
+    },
+    {
+      "id": "HEG2D/square_69_P_69_0_30",
+      "N": 69,
+      "rs": "30",
+      "g": "square",
+      "HF_upper": "-5478510683/200000000000",
+      "c": "213714393829/250000000000",
+      "trial": null
+    },
+    {
+      "id": "HEG2D/square_69_P_69_0_40",
+      "N": 69,
+      "rs": "40",
+      "g": "square",
+      "HF_upper": "-10375585571/500000000000",
+      "c": "213714393829/250000000000",
+      "trial": null
+    },
+    {
+      "id": "HEG2D/square_69_P_69_0_75",
+      "N": 69,
+      "rs": "75",
+      "g": "square",
+      "HF_upper": "-11221669149/1000000000000",
+      "c": "213714393829/250000000000",
+      "trial": null
+    },
+    {
+      "id": "HEG2D/square_74_P_37_37_10",
+      "N": 74,
+      "rs": "10",
+      "g": "square",
+      "HF_upper": "-2785083783/50000000000",
+      "c": "925642181263874107220263333682967656554352326481024288324854377922007727583397232671136029282293567618474042645677/1367622216752428258778845091000162818982561419243121746410913765430450439453125000000000000000000000000000000000000",
+      "trial": "-7840725889/125000000000"
+    },
+    {
+      "id": "HEG2D/square_74_P_37_37_20",
+      "N": 74,
+      "rs": "20",
+      "g": "square",
+      "HF_upper": "-29090034347/1000000000000",
+      "c": "29448228424767035479691479971137778218867745832762272579405245306664435480326539553130868449988455655711565388841471/34464079862161192121226896293204103038360547764926668009555026888847351074218750000000000000000000000000000000000000",
+      "trial": "-41483877103/1000000000000"
+    },
+    {
+      "id": "HEG2D/square_74_P_37_37_30",
+      "N": 74,
+      "rs": "30",
+      "g": "square",
+      "HF_upper": "-3933746647/200000000000",
+      "c": "31635967493015058780720974093932838783508216801444252154820387718042027850240594423736337199988455655711565388841471/34464079862161192121226896293204103038360547764926668009555026888847351074218750000000000000000000000000000000000000",
+      "trial": "-30047255687/1000000000000"
+    },
+    {
+      "id": "HEG2D/square_74_P_37_37_50",
+      "N": 74,
+      "rs": "50",
+      "g": "square",
+      "HF_upper": "-11933420903/1000000000000",
+      "c": "32746014927665696813371710660867773411364633948679120199724520169179954995006448305572274699988455655711565388841471/33774798264917968278802358367340020977593336809628134649363926351070404052734375000000000000000000000000000000000000",
+      "trial": "-19176195469/1000000000000"
+    },
+    {
+      "id": "HEG2D/square_90_P_45_45_30",
+      "N": 90,
+      "rs": "30",
+      "g": "square",
+      "HF_upper": "-19651777611/1000000000000",
+      "c": "27719436541848867314121357348971348179927120986147296987671379248928488230681985771684915708612316643945697/30197274545895517763772280912299763905982155851344808936119079589843750000000000000000000000000000000000000",
+      "trial": "-15023277863/500000000000"
+    },
+    {
+      "id": "HEG2D/triangular_169_P_169_0_30",
+      "N": 169,
+      "rs": "30",
+      "g": "triangular",
+      "HF_upper": "-5442358169/200000000000",
+      "c": "174469763674449806693546605005011699400558558364754379243826684622333866445426636132796470243061453787490770806802547/183206618175846256715294174314018649542997564803525998252660993411663903326208000000000000000000000000000000000000000",
+      "trial": "-30631087751/1000000000000"
+    },
+    {
+      "id": "HEG2D/triangular_16_P_16_0_30",
+      "N": 16,
+      "rs": "30",
+      "g": "triangular",
+      "HF_upper": "-5540688943/200000000000",
+      "c": "1449923138907322139214303234919146213733454231175364769537491800185053111752065629786412011191860021503211/1520059112627059523004536130141041216605055874266525251806311743488000000000000000000000000000000000000000",
+      "trial": "-239544523/7812500000"
+    },
+    {
+      "id": "HEG2D/triangular_91_P_91_0_30",
+      "N": 91,
+      "rs": "30",
+      "g": "triangular",
+      "HF_upper": "-5461960083/200000000000",
+      "c": "2173029710335252760471723120104022422773721107835411409856463986346924542377469871075781661833639033202592067078009924937420551/2281953077944958269217242348786909365620654753946909339455039099407456841683669578940416000000000000000000000000000000000000000",
+      "trial": "-30632490079/1000000000000"
+    },
+    {
+      "id": "HEG2D/triangular_91_P_91_0_40",
+      "N": 91,
+      "rs": "40",
+      "g": "triangular",
+      "HF_upper": "-1034521509/50000000000",
+      "c": "741424040741336818245600071319721575470702834702420728534880049102558815459999753276465538324994566267530689026003308312473517/760651025981652756405747449595636455206884917982303113151679699802485613894556526313472000000000000000000000000000000000000000",
+      "trial": "-1483989693/62500000000"
+    }
+  ],
+  "tdl": [
+    {
+      "rs": "10",
+      "pol": 0,
+      "HF_upper": "-55021087743/1000000000000",
+      "c": "38793972008881243144022919048670522860511980850396756328772902995593666774699417598453209/53574750019995095363410847218313138689676998082560000000000000000000000000000000000000000",
+      "trial": "-4213182807/62500000000"
+    },
+    {
+      "rs": "10",
+      "pol": 1,
+      "HF_upper": "-14976527263/200000000000",
+      "c": "8907486099356576039106060623867728459843583893463731901795303305203181363225439781672321259975433349609375/10493884834384433394296975605475437056683786017575498733969955136507744584550113540564081030434796960325692",
+      "trial": "-4213182807/62500000000"
+    },
+    {
+      "rs": "20",
+      "pol": 0,
+      "HF_upper": "-28760543871/1000000000000",
+      "c": "397081110227458705941391564742598839859423618693785454307124518035458603244034673693613319/450027900167958801052651116633830364993286783893504000000000000000000000000000000000000000",
+      "trial": "-1339605877/31250000000"
+    },
+    {
+      "rs": "20",
+      "pol": 1,
+      "HF_upper": "-39941318157/1000000000000",
+      "c": "408331807731657675967707842658444598984255788291123054307124518035458603244034673693613319/450027900167958801052651116633830364993286783893504000000000000000000000000000000000000000",
+      "trial": "-1339605877/31250000000"
+    },
+    {
+      "rs": "30",
+      "pol": 0,
+      "HF_upper": "-4862868423/250000000000",
+      "c": "1263100278638557351131681337204624881412494417581618762921373554106375809732104021080839957/1350083700503876403157953349901491094979860351680512000000000000000000000000000000000000000",
+      "trial": "-15315086059/500000000000"
+    },
+    {
+      "rs": "30",
+      "pol": 1,
+      "HF_upper": "-13591550497/500000000000",
+      "c": "1285601673646955291184313893036316399662158756776293962921373554106375809732104021080839957/1350083700503876403157953349901491094979860351680512000000000000000000000000000000000000000",
+      "trial": "-15315086059/500000000000"
+    },
+    {
+      "rs": "40",
+      "pol": 0,
+      "HF_upper": "-2938554387/200000000000",
+      "c": "433009584205549322595144886231013020776535399443916654307124518035458603244034673693613319/450027900167958801052651116633830364993286783893504000000000000000000000000000000000000000",
+      "trial": "-23742096617/1000000000000"
+    },
+    {
+      "rs": "40",
+      "pol": 1,
+      "HF_upper": "-10297829539/500000000000",
+      "c": "438634932957648807608303025188935900338951484242585454307124518035458603244034673693613319/450027900167958801052651116633830364993286783893504000000000000000000000000000000000000000",
+      "trial": "-23742096617/1000000000000"
+    },
+    {
+      "rs": "50",
+      "pol": 0,
+      "HF_upper": "-2951054387/250000000000",
+      "c": "440195279001167445925895550528695856959957755593942894307124518035458603244034673693613319/450027900167958801052651116633830364993286783893504000000000000000000000000000000000000000",
+      "trial": "-19363021707/1000000000000"
+    },
+    {
+      "rs": "50",
+      "pol": 1,
+      "HF_upper": "-16576527263/1000000000000",
+      "c": "444695558002847033936422061695034160609890623432877934307124518035458603244034673693613319/450027900167958801052651116633830364993286783893504000000000000000000000000000000000000000",
+      "trial": "-19363021707/1000000000000"
+    },
+    {
+      "rs": "75",
+      "pol": 0,
+      "HF_upper": "-791392281/100000000000",
+      "c": "92248179232496379708180552626497756295588027327643679675326795089897354480396073431645180047/91934271034311583643613013826625345991485728709672960000000000000000000000000000000000000000",
+      "trial": "-415311591/31250000000"
+    },
+    {
+      "rs": "75",
+      "pol": 1,
+      "HF_upper": "-1392488383/125000000000",
+      "c": "92861074372725123599137972718675258602197932185708166075326795089897354480396073431645180047/91934271034311583643613013826625345991485728709672960000000000000000000000000000000000000000",
+      "trial": "-415311591/31250000000"
+    },
+    {
+      "rs": "100",
+      "pol": 0,
+      "HF_upper": "-2976054387/500000000000",
+      "c": "276083778783347297736285929393249331759597006492248064186245837478081943622560453981721138010796638257/271387755049238864322677079425794703360000000000000000000000000000000000000000000000000000000000000000",
+      "trial": "-10123037421/1000000000000"
+    },
+    {
+      "rs": "100",
+      "pol": 1,
+      "HF_upper": "-8388263631/1000000000000",
+      "c": "277440717558593492057899314790378305276397006492248064186245837478081943622560453981721138010796638257/271387755049238864322677079425794703360000000000000000000000000000000000000000000000000000000000000000",
+      "trial": "-10123037421/1000000000000"
+    },
+    {
+      "rs": "150",
+      "pol": 0,
+      "HF_upper": "-3979183627/1000000000000",
+      "c": "264885413988880970245635736062031325704523889271673515827776458606966270761816447637037063355139481341819/256187431268836783700757906467571105792000000000000000000000000000000000000000000000000000000000000000000",
+      "trial": "-1717697173/250000000000"
+    },
+    {
+      "rs": "150",
+      "pol": 1,
+      "HF_upper": "-701799747/125000000000",
+      "c": "265739372093110426191304929083589896057163889271673515827776458606966270761816447637037063355139481341819/256187431268836783700757906467571105792000000000000000000000000000000000000000000000000000000000000000000",
+      "trial": "-1717697173/250000000000"
+    },
+    {
+      "rs": "200",
+      "pol": 0,
+      "HF_upper": "-2988554387/1000000000000",
+      "c": "8096486761114660500728400144814076690757208165968856646211581675361302520091365649294024580029/7757580943095273812545599948533967831754277580756221952000000000000000000000000000000000000000",
+      "trial": "-1301483811/250000000000"
+    },
+    {
+      "rs": "200",
+      "pol": 1,
+      "HF_upper": "-843826363/200000000000",
+      "c": "8115880713472398685259764144685411610336593859920747201091581675361302520091365649294024580029/7757580943095273812545599948533967831754277580756221952000000000000000000000000000000000000000",
+      "trial": "-1301483811/250000000000"
+    }
+  ],
+  "prior": "aa8191b400c1e3a16ddb14eb0e23c1d7f32e294d",
+  "priorAudit": "65c68898bd13c1e1090eff4e43cd3a6e324be417",
+  "dualAudit": "9def9be5bbf7774163ad03e2e9b5a82854eec06e",
+  "selection": "25f79a46fb0bf20c29310e8d4c2423352ba6da7b"
+}

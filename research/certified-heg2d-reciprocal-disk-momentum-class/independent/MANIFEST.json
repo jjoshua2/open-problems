@@ -1,0 +1,13 @@
+{
+  "scope": "Independent full PASS planar momentum diagonal/Wick finite and compatible triangular TDL-first dilute mixture",
+  "author": "bb1a88a7260f4cb20711133e6d2b11c9c4ddf170",
+  "files": {
+    "credited-SHA-decoder.js": "e51a8bac6f61ddcdabd1ddc4e89f865913e11826",
+    "INDEPENDENT_AUDIT.md": "3e4efe8d053e068fe98daa264ce56b4a46bfbaa4",
+    "alternate.js": "66988079a3dac4cc16bf716bbf4fc1f0b4a3b5c2",
+    "independent-gzip.js": "fb0aa1af88dc9270a1cb5496b43faa4035d8c76b",
+    "alternate-results.json": "6b4fda08af245a480e5b15ddf226892f1980c51a",
+    "sources-live.json": "94691d3f56f79bde15e6e9d0aa3c24252403cb4a",
+    "anchors-live.json": "65a00a84faca399dabedc8c949f66f2148d97df9"
+  }
+}

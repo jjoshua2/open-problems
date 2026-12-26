@@ -1,0 +1,25 @@
+{
+  "status": "author pending independent peer",
+  "selection": "25f79a46fb0bf20c29310e8d4c2423352ba6da7b",
+  "files": {
+    "README.md": "e40916ed0b4211b8733b68a28852501fbca434d4",
+    "verify.js": "3b7c7f3ca635b875809b7c501f6a6fb93eb8834b",
+    "inputs.json": "c94bc855ca36acf8159d028074c25495b6ac6cc3",
+    "rows.json": "67e6e131b4a6ceb279aefd9fbd59af1c5301fac2"
+  },
+  "counts": {
+    "finite": 50,
+    "strict": 16,
+    "rowStrict": 11,
+    "dephase": 16,
+    "wick": 10,
+    "disk": 46,
+    "wickDisk": 2,
+    "tdlBalanced": 9,
+    "tdlPolarized": 8,
+    "tdlBalancedDephase": 9,
+    "tdlPolarizedDephase": 8
+  },
+  "sourceChecks": 100,
+  "scope": "finite planar momentum-diagonal determinant class and separate Wick energy deficit, compatible TDL-first then dilution conditional mixture"
+}
