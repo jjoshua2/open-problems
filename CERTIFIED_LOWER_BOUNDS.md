@@ -7621,3 +7621,17 @@ Exact full continuum dilation at fixed neutral H chain length, unit geometry and
 | Hubbard/square_16_PA_8_2 | -1399155511481/1000000000000 t/site | -1399155511481/62500000000 | HUBBARD-PA16-SCALED-RESERVE-MOMENTUM | ready; strict independently audited finite lower |
 | Hubbard/square_16_PA_8_4 | -283327585247/250000000000 t/site | -283327585247/15625000000 | HUBBARD-PA16-SAME-GEOMETRY-U-CHORD | ready; strict independently audited finite lower |
 | Hubbard/square_16_PA_8_6 | -433732585247/500000000000 t/site | -433732585247/31250000000 | HUBBARD-PA16-SAME-GEOMETRY-U-CHORD | ready; strict independently audited finite lower |
+
+
+## Exact six Hubbard–Holstein full-oscillator displaced-vacuum Schur and credited Lieb–Wu transfer
+
+[Author proof](research/certified-hubbard-holstein-displaced-vacuum-schur-lieb-wu/README.md), [independent PASS](research/certified-hubbard-holstein-displaced-vacuum-schur-lieb-wu/independent/INDEPENDENT_AUDIT.md). Six existing actual half-filled fixed-spin AP32/O32/AP504, U=1 or 2, ω=5, exact g=3.16227766017 unshifted no zero-point. Full infinite oscillator A_i, exact density-conditioned vacuum Schur with nontrivial electronic complement lower, all50 sectors independently replayed by interleaved signed CAR and directed interval LDL; 13 overlap intervals, both exact bad target controls, two independently re-integrated Lieb–Wu donors and signed seam, clipped 3/2 dimer paths. Six exact normalized gains .032105–.057692 t/site strictly improve existing active priors; keep prior credited donor and negative numerical coupling screens. Original screen dimer uses explicit 3/2 override, not default n/(n−1). No actual upper, TDL, phase or accepted record.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228 | -1046649/250000 t/site | -2093298/15625 | HH-LIEB-WU-DISPLACED-VACUUM-SCHUR | ready; independently audited full-oscillator finite lower |
+| HubbardHolstein/chain_32_A_e32_U2_w5_g3.16228 | -1913269/500000 t/site | -1913269/15625 | HH-LIEB-WU-DISPLACED-VACUUM-SCHUR | ready; independently audited full-oscillator finite lower |
+| HubbardHolstein/chain_32_O_e32_U1_w5_g3.16228 | -2077433/500000 t/site | -2077433/15625 | HH-LIEB-WU-DISPLACED-VACUUM-SCHUR | ready; independently audited full-oscillator finite lower |
+| HubbardHolstein/chain_32_O_e32_U2_w5_g3.16228 | -949063/250000 t/site | -1898126/15625 | HH-LIEB-WU-DISPLACED-VACUUM-SCHUR | ready; independently audited full-oscillator finite lower |
+| HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228 | -1040117/250000 t/site | -65527371/31250 | HH-LIEB-WU-DISPLACED-VACUUM-SCHUR | ready; independently audited full-oscillator finite lower |
+| HubbardHolstein/chain_504_A_e504_U2_w5_g3.16228 | -3804143/1000000 t/site | -239661009/125000 | HH-LIEB-WU-DISPLACED-VACUUM-SCHUR | ready; independently audited full-oscillator finite lower |

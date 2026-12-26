@@ -1,0 +1,12 @@
+{
+  "status": "independent PASS",
+  "author": "198f4900150baa86e08ad0f0303f40403a35317a",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "28ad7be65d72219c72223d68d25e817c3ddf0d19",
+    "independent.js": "039d3e2fb8ab0927d4798f0dc0e52631e1ee6134",
+    "inputs.json": "c10a39dc2477e5ff17eb66e69016eaf3e022cdb5",
+    "rows.json": "16952b6d5df506f2eddf3a1f3111190b2fa7c63d",
+    "source.json": "76859ee5d569667f143e46af284477be347a8c71"
+  },
+  "scope": "six actual finite HH full oscillator shifted donor+local Schur strictly improved"
+}

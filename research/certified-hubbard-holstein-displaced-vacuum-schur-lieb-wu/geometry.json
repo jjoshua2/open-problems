@@ -1,0 +1,38 @@
+[
+  {
+    "L": 32,
+    "periodic": true,
+    "patches": {
+      "1": 0,
+      "2": 0,
+      "3": 32
+    },
+    "siteIncidence": 3,
+    "bondIncidence": 2,
+    "signedWrap": 2
+  },
+  {
+    "L": 32,
+    "periodic": false,
+    "patches": {
+      "1": 2,
+      "2": 2,
+      "3": 30
+    },
+    "siteIncidence": 3,
+    "bondIncidence": 2,
+    "signedWrap": 0
+  },
+  {
+    "L": 504,
+    "periodic": true,
+    "patches": {
+      "1": 0,
+      "2": 0,
+      "3": 504
+    },
+    "siteIncidence": 3,
+    "bondIncidence": 2,
+    "signedWrap": 2
+  }
+]

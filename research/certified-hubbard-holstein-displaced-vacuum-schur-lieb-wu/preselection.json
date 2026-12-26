@@ -1,0 +1,18 @@
+{
+  "scope": "Actual HH six half chain AP32/O32/AP504 U1/U2 w5 g3.16227766017, local displaced vacuum Schur reserve plus exact prior centered Lieb-Wu floor",
+  "selection": [
+    {
+      "U": 1,
+      "alpha": "3/10",
+      "trimer": "-1202/1000",
+      "dimer": "-793/1000"
+    },
+    {
+      "U": 2,
+      "alpha": "2/5",
+      "trimer": "-1488/1000",
+      "dimer": "-982/1000"
+    }
+  ],
+  "control": "selected donor same exact prior round-up c, no extrapolation; U5 w5 g2.236 and U4 strong prior numeric nonwins, old square proof credited; no new phase/upper"
+}

@@ -1,0 +1,20 @@
+{
+  "status": "author exact pending independent peer",
+  "scope": "six actual finite HH lower strict gains full oscillator, selected split only",
+  "preselection": "e5b3d97791a7cece46b14cab93da22344c3188aa",
+  "files": {
+    "README.md": "9763e22cce5f395ae8a5a6cd3697385bba179935",
+    "exact.js": "a51bfdb98d0dcd5b2907107a51e5c34473559526",
+    "blocks.json": "0127162001bebd61226f633d8ee84fd0ee246bbe",
+    "geometry.js": "4dc6f40c7d7a7399e5250268d6056f2cba6cfa8b",
+    "geometry.json": "86fd5a79c0088093f1fc0e70b918ae199f88b473",
+    "assembly.js": "1b71e6f95e4a19a913c3c2670e736f602d9f8c31",
+    "assembly.json": "509c67604351b586924fc7705cefc275f8880875",
+    "sources.json": "138e81b438baa95bce2faccf1b9df14156bcaca2",
+    "screen.js": "378862ba4e242599caa3cd916567f38d7a23fa37",
+    "screen.json": "ec4b098b2142b12ee0d62046cf9ddb39f8d6657e",
+    "negative.json": "85c2235c56289ccce313e1845a45e0780b722648"
+  },
+  "blocks": 50,
+  "gains": 6
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "U": 1,
+    "ell": "-119/100",
+    "rejected": true,
+    "reason": "nonpositive 8"
+  },
+  {
+    "U": 2,
+    "ell": "-147/100",
+    "rejected": true,
+    "reason": "nonpositive 8"
+  }
+]
