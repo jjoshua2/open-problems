@@ -1,0 +1,10 @@
+function cutScreen(D,base){
+const m=2,N=D.shells.at(-1)*m,h=Number(D.unit)/m,pi=Math.PI,n=3/(4*pi),F=D.F.map(k=>k.map(a=>a.map(r=>r.map(x=>x/D.scale_den)))),cut=[184,204,204].map(x=>x*m),fields=[],choices=cut.map(c=>Array.from({length:31},(_,i)=>c-40+2*i)),delta=choices.map(a=>a.map(()=>new Float64Array(N))),Y=base.Y.slice();
+for(let i=0;i<N;i++){let x=(i+.5)/m,k=D.shells.findLastIndex(a=>a<=x),u=(x-D.shells[k])/(D.shells[k+1]-D.shells[k]);fields.push(F.map((a,b)=>a.map((r,j)=>r.map(v=>(v[k]*(1-u)+v[k+1]*u)*(b===0?base.norm[j]:1))).flat()))}
+function kernel(i,j,r){let a=fields[i],b=fields[j],L=0;for(let k=3*r;k<3*r+3;k++)L+=a[0][k]*b[2][k]-a[2][k]*b[0][k];return L*L}
+for(let i=0;i<N;i++){let diff=Array.from({length:3},()=>new Float64Array(2*N+1));for(let j=0;j<N;j++){let t=(j+.5)*h,lo=Math.abs(i-j),hi=i+j+1;for(let r=0;r<3;r++){let v=t*kernel(i,j,r);diff[r][lo]+=v;diff[r][hi]-=v}}for(let r=0;r<3;r++){let p=[0],z=0;for(let k=0;k<2*N;k++){z+=diff[r][k];p.push(p.at(-1)+z*(2*k+1)*h*h/2)}for(let k=0;k<choices[r].length;k++)delta[r][k][i]=(p[cut[r]]-p[choices[r][k]])*h/(2*pi*pi)}}
+let evalR=(selected)=>{let d=0;for(let i=0;i<N;i++){let s=(i+.5)*h,z=0;for(let [r,k,a]of selected)z+=a*delta[r][k][i];d+=h*s*(z/2-(Math.max(0,Y[i]+z)-Math.max(0,Y[i])))/(2*pi*pi)}return 2/n*d};
+let single=[],best=[];for(let r=0;r<3;r++){let a=[];for(let k=0;k<choices[r].length;k++)for(let frac of [.125,.25,.5,.75,1])a.push({r,k,cut:choices[r][k],frac,gain:evalR([[r,k,frac]])});a.sort((a,b)=>b.gain-a.gain);single.push(a.slice(0,6));best.push(a[0])}
+let current=best.map(x=>[x.r,x.k,x.frac]);for(let pass=0;pass<3;pass++)for(let r=0;r<3;r++){let b={gain:evalR(current),k:current[r][1],frac:current[r][2]};for(let k=0;k<choices[r].length;k++)for(let frac of [.125,.25,.5,.75,1]){let sel=current.slice();sel[r]=[r,k,frac];let gain=evalR(sel);if(gain>b.gain)b={gain,k,frac}}current[r]=[r,b.k,b.frac]}
+return{single,best,current:current.map(([r,k,frac])=>({r,cut:choices[r][k],frac})),gain:evalR(current),baseline:cut,choices:choices.map(x=>[x[0],x.at(-1)])}
+}
