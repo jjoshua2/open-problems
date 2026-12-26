@@ -1,0 +1,6 @@
+{'T': '1/2', 'M': 214, 'chi0_L': 1.8884542101094035, 'checker_gap': 1.891819011777755, 'stripe_gap': 1.63738281705881, 'T4_cap': 1.25, 'strict': True}
+{'T': '1', 'M': 120, 'chi0_L': 1.8065594143067123, 'checker_gap': 1.8025807101023785, 'stripe_gap': 1.559901394083023, 'T4_cap': 1.25, 'strict': True}
+{'T': '2', 'M': 72, 'chi0_L': 1.3030303204608358, 'checker_gap': 1.2545958010104756, 'stripe_gap': 1.07774523424348, 'T4_cap': 1.25, 'strict': True}
+{'T': '3', 'M': 55, 'chi0_L': 0.8439022907977772, 'checker_gap': 0.7634994797284587, 'stripe_gap': 0.6419793437914555, 'T4_cap': 1.25, 'strict': False}
+strict named same-hamiltonian contrasts 11 of 15
+T4 classical bound 1.1733711246807974

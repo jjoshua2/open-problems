@@ -1,0 +1,62 @@
+[
+  {
+    "id": "TFIsing/square_64_P_3.05",
+    "ref": null,
+    "sha": "3d97ed6fc6965e1c848bbc50162b41b2182e5404",
+    "correct": true,
+    "metadata": {
+      "model": "TFIsing",
+      "lattice": "square",
+      "n": 64,
+      "boundary": "P",
+      "params": {
+        "h": 3.05
+      }
+    }
+  },
+  {
+    "id": "TFIsing/square_64_P_3.05",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "3d97ed6fc6965e1c848bbc50162b41b2182e5404",
+    "correct": true,
+    "metadata": {
+      "model": "TFIsing",
+      "lattice": "square",
+      "n": 64,
+      "boundary": "P",
+      "params": {
+        "h": 3.05
+      }
+    }
+  },
+  {
+    "id": "TFIsing/square_256_P_3.05",
+    "ref": null,
+    "sha": "24b4870b4c26011178f17154943345a98150d3f7",
+    "correct": true,
+    "metadata": {
+      "model": "TFIsing",
+      "lattice": "square",
+      "n": 256,
+      "boundary": "P",
+      "params": {
+        "h": 3.05
+      }
+    }
+  },
+  {
+    "id": "TFIsing/square_256_P_3.05",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "24b4870b4c26011178f17154943345a98150d3f7",
+    "correct": true,
+    "metadata": {
+      "model": "TFIsing",
+      "lattice": "square",
+      "n": 256,
+      "boundary": "P",
+      "params": {
+        "h": 3.05
+      }
+    }
+  }
+]
