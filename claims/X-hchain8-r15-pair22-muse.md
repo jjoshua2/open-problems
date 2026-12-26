@@ -2,7 +2,7 @@
 item: X-hchain8-r15-pair22-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-26T18:40Z
 branch: research-index
 ---
