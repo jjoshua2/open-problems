@@ -1,0 +1,49 @@
+{
+  "actual": {
+    "id": "Holstein/chain_16_A_f8_w1_g1.5",
+    "pin": "54f057a69cddb4f83335aaa892a93ed674f05012",
+    "live": "54f057a69cddb4f83335aaa892a93ed674f05012",
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1.5,
+      "spinless": true,
+      "N": 8
+    },
+    "boundary": "A",
+    "rows": [
+      {
+        "energy": -22.656,
+        "sigma": 0.0032,
+        "method": "VMC"
+      },
+      {
+        "energy": -22.664,
+        "sigma": 0.016,
+        "method": "GFMC"
+      },
+      {
+        "energy": -21.3712,
+        "sigma": 0.0064,
+        "method": "VMC"
+      },
+      {
+        "energy": -22.4208,
+        "sigma": 0.008,
+        "method": "VMC"
+      },
+      {
+        "energy": -22.26928,
+        "sigma": 0.00032,
+        "method": "VMC"
+      }
+    ]
+  },
+  "live": {
+    "lower": [
+      "Holstein/chain_16_A_f8_w1_g1.5,-12340292431/500000000,-12340292431/500000000,-24.680584862,-24.680584862,1,HOLSTEIN-TDL-PH,\"ready, first coverage; stochastic-reference calibration, not exact ground energy\",Exact spinless Holstein TDL-to-finite particle-hole block transfer (2026-12-25 UTC),6540,1,44fe67e2f826422496a053eb5c9102b58e405153,https://github.com/jjoshua2/open-problems/blob/af8182b17a5d00703b7f1c78c29c28e36104aa0e/CERTIFIED_LOWER_BOUNDS.md#L6540"
+    ],
+    "upper": []
+  },
+  "donor": "6e4374678bafff9ba67ae98784120bae96c9483f"
+}

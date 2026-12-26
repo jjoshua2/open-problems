@@ -1,0 +1,28 @@
+{
+  "title": "AP16 spinless full oscillator relative Schur heldout",
+  "files": {
+    "q-0.json": "2c4958f3fa4df51d6f1471afbe22ec7e3ca658fe",
+    "q-5000.json": "227ff68aa52728dd55323e8ca406bb74c54de346",
+    "q-10000.json": "069da08b63585ff027f1a415ca058d74ddbd9a69",
+    "p-0.json": "18116d1fdcdfb1a4c7ce089d3828c682d17b8b74",
+    "p-5000.json": "4e8f75d640e36477b82400b84deffd8e18599648",
+    "p-10000.json": "952e540dc7f3aaa5b01db11758fd2ea5faa82d70",
+    "edges-0.json": "4cb796fa65bc0214f297c4ea240f2bb3e6461976",
+    "edges-5000.json": "7a0af42f2f1336f9c9cb17323469a1551e479a0d",
+    "edges-10000.json": "e91b8333d87e0667d35dba95a8497813eeb9ef3a",
+    "edges-15000.json": "a96148bac273321e3ad9f897487c60e2c248609c",
+    "edges-20000.json": "1438ba7d895c6cb5a023d3d74a0c6311254aa102",
+    "edges-25000.json": "f30f63c67740575afc873208aa00f4b7414e3da2",
+    "edges-30000.json": "6dad18fcf9df8a541c1c7d30bb3cd98faa82e8e4",
+    "edges-35000.json": "f8d7c0a43703d3c27ddbdf7abf9a4faf1dc47cfd",
+    "edges-40000.json": "d8501a8717a540ab4b2cc7c732895d6b49b7f9ae",
+    "edges-45000.json": "454d80ef32f5ced3a32173fb11bdf2d88d439b9c",
+    "edges-50000.json": "7a770263ce2ad46e7aa1e04c8ba77057e5ac016a",
+    "index.json": "71155852c3d86170dadeefd5b241761e84199a67",
+    "verify.js": "f01e8d461d4a373988c119d90318e9e29edccb4e",
+    "rows.json": "42db66d45d83abac0d00c789d42c4a8a21b331a4",
+    "source.json": "8081a1453b7344451393e687a5711b7c6212a054",
+    "controls.json": "1e472d0707946cdc4d574dca86f49f31518963f1",
+    "README.md": "b271dda0317e78de5bda2716ca948951af204c70"
+  }
+}

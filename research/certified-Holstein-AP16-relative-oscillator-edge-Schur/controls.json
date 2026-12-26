@@ -1,0 +1,27 @@
+{
+  "boosted": {
+    "L": 16,
+    "N": 8,
+    "pass": 5,
+    "M": 24,
+    "states": 12870,
+    "edges": 54912,
+    "capacityRows": 205920,
+    "minCapacity": "1412302903475",
+    "pivots": 2745600,
+    "minPivot": "-15592",
+    "bad": 54912,
+    "base": [
+      "-102516617911",
+      "-102516617894"
+    ],
+    "effective": [
+      "17088264974",
+      "17238789078"
+    ],
+    "lower": null
+  },
+  "wrongBoundary": "Error: geometry",
+  "capacity": "Error: capacity",
+  "missing": "Error: missing edge"
+}
