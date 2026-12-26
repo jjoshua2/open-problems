@@ -7557,3 +7557,11 @@ Exact full continuum dilation at fixed neutral H chain length, unit geometry and
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---|---|---|---|
 | Atom/B_q0_s1_none | -259/10 Ha | -259/10 | ATOM-B-N4-SPARSE-COMPARISON | ready; independent exact full continuum fixed species lower; no physical upper or global record |
+
+### Exact heldout carbon cation n4 sparse continuum comparison lower (2026-12-26 UTC)
+
+[Exact author proof](research/certified-atomic-cplus-n4-sparse-comparison/README.md), [independent PASS](research/certified-atomic-cplus-n4-sparse-comparison/independent/audit.md), [exact rows](research/certified-atomic-cplus-n4-sparse-comparison/rows.json). Actual C+ Z6 fixed3up2dn basis none total Ha, same-electron heldout transfer of frozen Li n4 pair reserve and Be/neutral B sparse metric-weighted comparison. Exact −39.30→−38.80 (+.50 Ha), 64 representative count/parity blocks, 48441 dimensions, 5377425 exact nonzero metric checks, all positive residuals; independent literal CAR 8307646 applications. Exterior n4 vs n≥5+continuum derivative ≤−.273, not a physical orbital assumption. Both fixed unsigned comparison matrices at −38.6, γ=.011 and .014, have exact negative directions, not physical or signed-surrogate upper, nor all-method obstruction. Alternative γ numerical only. Prior Li/Be/B and C+ n3 history preserved. Nominal reported VMC/FN-DMC stronger, not certification; no universal charge scaling, automatic molecular/dissociation transfer, new coverage, energy upper, TDL, phase or record.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/C_q1_s1_none | -194/5 Ha | -194/5 | ATOM-CPLUS-N4-SPARSE-COMPARISON | ready; independent exact full continuum fixed species lower; no physical upper or global record |
