@@ -1,0 +1,21 @@
+{
+  "status": "author exact; peer pending",
+  "scope": "TFIsing/square_64_P_3.05",
+  "files": {
+    "README.md": "738d8d109cfd56bf15f0c449080498956186e627",
+    "orbit-transfer.js": "0af82eca8173fba345dd7cc076c4ea752cea4595",
+    "moments.js": "bdbb13bca8eb9e89504b4eed6c11ed2ac9e25712",
+    "mixed-proposal.js": "6cdfc22e33424bbb33eeef4d0f464641b10a094e",
+    "checker.js": "efe35249c76589a0ec346aec820eaceee4add769",
+    "exact-screens.json": "bbd5c09bfb89db730e07127e2fd0e5fdc576997b",
+    "moments.json": "b67dba378142010d90855166ce6a1a0cf3d12565",
+    "mixed-witness.json": "bad1df49d3983ae1037e30b4cb3b15c4514feb3f",
+    "exact-replay.json": "c6849918dd39eb398bfd693109783b8803499ab2",
+    "controls.json": "66ce9c000008fbf68e722b8a4b3e190faec5336f",
+    "source-and-prior.json": "d8334a957d18cea502363ebf63b3d1f64789dfc0"
+  },
+  "pureSite": "-3233303097108/1000000000000",
+  "mixedSite": "-3233395101296/1000000000000",
+  "prior": "-322331425209/100000000000",
+  "mixedRaw": "-206937286482996/1000000000000"
+}
