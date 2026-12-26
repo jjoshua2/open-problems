@@ -1,0 +1,37 @@
+{
+  "status": "author exact hosted pending independent peer",
+  "files": {
+    "README.md": "8970b2958acc9561573a34cfb7d461a9ba50dc51",
+    "propose.js": "810cde78094521a7658639ba293adafc20a9a399",
+    "exactTiles.js": "92df9f0cf9a27c34eb47b99d30b1ac3277c4ce58",
+    "verify.js": "2dd639fc9f14d135e9d8dd55ef08a794f8a552cd",
+    "controls.js": "944efef7dd102e1e8688a84460f202701831dd39",
+    "controls.json": "d59df473a0f44bb9e7dc191f3f0d91b39e360b33",
+    "source-readbacks.json": "bb9c41d596222348466ab11190576661b778d6ac",
+    "lower-readbacks.json": "40fda782af115154b76fb25dd86bfdbc98e02501",
+    "anchor-readbacks.json": "86a9d57d563647a078fd93f827d4f027c5c86bb4",
+    "tile-rows.json": "cd9f25ab3ef453535694ceff6d3aa2a29df732c1",
+    "rows.json": "71c3c9f01f9fe9cb633fa609de0332345480f71b",
+    "vectors-U8.5.json": "52f5266324cf885dcb612dabc95106e24522aa88",
+    "vectors-U16.json": "848c81d4292a87e39b4be4c76335f430322113f8",
+    "vectors-U16.8.json": "ff34d440f26341377dd0443669fcf886c0f99be6",
+    "vectors-U17.json": "e87d932d0b7b03ea86380c1bece8c62c838ede21",
+    "vectors-U20.json": "ea622996d08454aa5e984c4f54dcb0ce0657674d"
+  },
+  "counts": {
+    "finite": 152,
+    "generic": 95,
+    "subPoisson_finite": 98,
+    "subPoisson_generic": 60,
+    "finite_rescue": 5,
+    "finite_mode_strict": 8,
+    "bounded_nonclassical_finite": 58,
+    "bounded_nonclassical_generic": 34,
+    "all_F_positive": 247
+  },
+  "scope": "eight actual finite canonical unit-filled Bose–Hubbard, 5 generic same-U compatible TDL not official; fixed-N full-sector admissible tile uppers, atomic-Gibbs rotation all-T activity and density fsum, uniform local vacancy/multiboson and first current, sub-Poisson plus bounded coherent-mixture trace distance, finite-only max natural mode fraction caps; no BEC absence, energy record, phase/gap/transport",
+  "dependencies": {
+    "priorStrict": "4fa90b5136d67048804c83af2d3d932acc0ad7ae",
+    "currentLower": "eb342204af9bdb9f6abd38c35ed03524469c279c"
+  }
+}

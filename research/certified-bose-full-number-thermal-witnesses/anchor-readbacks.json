@@ -1,0 +1,17 @@
+{
+  "current_sha": "eb342204af9bdb9f6abd38c35ed03524469c279c",
+  "previous": "eb342204af9bdb9f6abd38c35ed03524469c279c",
+  "same_lines": true,
+  "excerpt": {
+    "sha": "901ef1bd7b528a6f088f288f6012bc4aa3adccf0",
+    "content": "\n[Exact full infinite-phonon Schur proof and fixed-number PH transfer](https://github.com/jjoshua2/open-problems/tree/f71bd5437600f4d5942645ef0f7fafd6b96d960e/research/certified-holstein-tdl-adaptive-six-site). Strict improved total floor for current 51-site geometry.\n\n| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |\n|---|---:|---:|---|---|\n| Holstein/chain_51_O_f25_w1_g1.5 | -73641/1000 t, total | -73641/1000 | HOLSTEIN-TDL-ADAPTIVE-PH | ready, strict independent full-tail proof and finite transfer |\n\n### Eight finite Bose–Hubbard fully strict BSOS re-certifications (2026-12-25 UTC)\n\n[Eight exact pinned original Claude witnesses, independent strict replay and source audit](https://github.com/jjoshua2/open-problems/tree/4fa90b5136d67048804c83af2d3d932acc0ad7ae/research/certified-bose-finite-bsos-recertification). Six ties deliberately retain newer stricter verification, two tiny numerical improvements; no invalid earlier value found.\n\n| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |\n|---|---:|---:|---|---|\n| BoseHubbard/square_64_P_b64_U17 | -548319/1000000 t/site | -548319/15625 | BOSE-BSOS-STRICT8 | ready, independent strict arithmetic; Claude original witness credited; same floor |\n| BoseHubbard/square_64_P_b64_U8.5 | -390527/250000 t/site | -1562108/15625 | BOSE-BSOS-STRICT8 | ready, independent strict arithmetic; Claude original witness credited; same floor |\n| BoseHubbard/square_100_P_b100_U20 | -435383/1000000 t/site | -435383/10000 | BOSE-BSOS-STRICT8 | ready, independent strict arithmetic; Claude original witness credited; same floor |\n| BoseHubbard/square_100_P_b100_U16 | -303589/500000 t/site | -303589/5000 | BOSE-BSOS-STRICT8 | ready, independent strict arithmetic; Claude original witness credited; same floor |\n| BoseHubbard/square_64_P_b64_U16.8 | -559217/1000000 t/site | -559217/15625 | BOSE-BSOS-STRICT8 | ready, independent strict arithmetic; Claude original witness credited; same floor |\n| BoseHubbard/square_144_P_b144_U16.8 | -139309/250000 t/site | -1253781/15625 | BOSE-BSOS-STRICT8 | ready, independent strict arithmetic; Claude original witness credited; stronger floor |\n| BoseHubbard/square_256_P_b256_U16.8 | -566017/1000000 t/site | -2264068/15625 | BOSE-BSOS-STRICT8 | ready, independent strict arithmetic; Claude original witness credited; stronger floor |\n| BoseHubbard/square_400_P_b400_U16.8 | -281587/500000 t/site | -281587/1250 | BOSE-BSOS-STRICT8 | ready, independent strict arithmetic; Claude original witness credited; same floor |\n\n### 38 open spin-lattice RPC bounds with fully strict source premises (2026-12-25 UTC)\n\n[New strict corners, strips, direct-open and exact RPC recombination](https://github.com/jjoshua2/open-problems/tree/78fa6123319c431fe77ad7dce37db3aa292ceeec/research/sosw-rpc-open38-strict). Original Claude method credited; prior rounded numerical floors marginally strengthened through more rigorous error accounting. Remaining two periodic inherited dependencies reviewed separately."
+  },
+  "prior_physical": {
+    "sha": "d5781652529469744e756b5277d8ae85ea3bbeec",
+    "lines": []
+  },
+  "prior_upper": {
+    "sha": "374c91c5c348d10cee08cd46cffdf61c8d2536f0",
+    "lines": []
+  }
+}
