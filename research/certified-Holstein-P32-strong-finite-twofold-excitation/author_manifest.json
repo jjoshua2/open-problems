@@ -1,0 +1,11 @@
+{
+  "title": "P32 strong finite first-level identity heldout",
+  "files": {
+    "verify.js": "84dd113bfc30cd066c391ea4c265d6fbe467df3a",
+    "index.json": "148a2f933b6c21b177d488cd8bdd5b2a05c6f828",
+    "rows.json": "b9cb5861548a2b6dd7ab361eaa671044df9c5c42",
+    "source.json": "fb8c40f6bf4622df69de2551e943f2a78087d481",
+    "controls.json": "1e9ae79c6ca856d1f9d65b3db1ec49939d529cce",
+    "README.md": "e10dee199445398f64677e79a1e9e8d382d6cf5f"
+  }
+}

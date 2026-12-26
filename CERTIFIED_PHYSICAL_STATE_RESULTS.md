@@ -2361,3 +2361,12 @@ Actual same periodic spinless one-electron P30, t=1,ω=.5,literal g=.99498743710
 |---|---|---|
 | Holstein/chain_30_P_f1_w0.5_g0.994987 | Actual finite full first excitation gap Δ/t, fixed one-electron sector | .01161 ≤ Δ/t ≤ .015400515168 |
 | Holstein/chain_30_P_f1_w0.5_g0.994987 | First excited level multiplicity and momentum labels | Exactly two, one state each m=−1,+1 |
+
+## Actual strong-coupling P32 Holstein exactly twofold finite first excited level
+
+Actual Holstein/chain_32_P_f1_w1_g1.41421, periodic P32 one spinless electron t=ω=1 literal g=1.41421356237, no zero-point, source pin/live8bbdf9fedc1efae9c53a6d88d768ab4a0f677a2f. Inherit full E0 bracket [−2.998828217391,−2.998828185913], unique k0 ground, all-k lower gap≥.017870912, vacuum p≥.489005583, k0 Q compression≥−2.6 and k0 excited gap≥.398828185913. Unchanged original43310 positive integer q, all8 chunks full alternate exact tuple BFS, norm Z=2672614738085178459849223007278690939449667659060, each translation direction28823 terms with same exact T numerator2047457831819880183924727782521454212400386487000; use one not both. H0 first moment separately matches. Orthogonal real same-state k1 trial costs c1 T; directed c1≤.038429439304 and T≤.766087907338, width31478e−12 ⇒ gap upper .029440360215 (peer tighter .029440360214, author conservative selected); simple T≤1 also gives .038429470782 sufficient to separate .060. No phase fit. For folded |m|≥2, c≥.152230, Δ=.398828,p≥.489005, rank-two nonlinear modulus lower shifted .060 trace .431058, det≥.0002257673370922>0; next .061 determinant nonwin not actual gap cap. Absolute ±1 trial≤−2.969387825698<−2.6; Q excludes vacuum preserves modulus, same QH_kQ≥−2.6 all k, codim1 minmax and compact resolvent one below pole each ±1, conjugacy equal, other sectors excluded. Exactly twofold first excited level, one in each ±1. No monotonic dispersion, effective mass, phase, bulk gap or new ground energy. Author56b08683bfa6f9dce201f3e055b86dc54c8fb439, independent720e417de17586841607eb2aad7456145e191f9f. [Full independent exact proof](research/certified-Holstein-P32-strong-finite-twofold-excitation/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Observable | Certified result |
+|---|---|---|
+| Holstein/chain_32_P_f1_w1_g1.41421 | Actual finite full first excitation gap Δ/t, fixed one-electron sector | .017870912 ≤ Δ/t ≤ .029440360215 |
+| Holstein/chain_32_P_f1_w1_g1.41421 | First excited level multiplicity and momentum labels | Exactly two, one state each m=−1,+1 |
