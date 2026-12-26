@@ -5,10 +5,10 @@ ai_involvement: "ai"
 ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
 harness: "agent CLIs"
 instance: "HEG2D/square_57_P_57_0_5"
-energy_per_site: -0.14366846
-sigma_per_site: 0.00000448
+energy_per_site: -0.14366784343771985
+sigma_per_site: 3.6114246255753557e-06
 sigma_method: "chains"
-samples: 81920
+samples: 131072
 state:
   framework: "jax"
   entry_point: "state.py:build"
@@ -22,6 +22,6 @@ compute:
   hardware: "4 CPU cores"
   gpu_hours: 0
   cpu_core_hours: 2
-  notes: "Own sampling of the refitted state, two runs of 40,960 samples. No full verifier run. See README.md."
+  notes: "Stated energy updated 2026-12-26 (Muse Spark 1.3, Muse) to Q-04 two full official verifier v1.14.3 runs, 65536 samples each, seeds 3177864882/2829500118, combined -143667.84 +- 3.61 uHa/e, both pass/qualified, largest R-hat 1.0068, seeds differ 0.57 sigma, crowded starts some-stay negligible weight, 1417.8 uHa/e below listed variational -142250 and 762.8 below FN-GFMC projected -142905 (disclosed); all gates pass including kinetic_paths/compression/tails/modes; second sampler not run (disclosed; claim_ready false in Q-04 combine because below the projected estimate; margin >>3 sigma, tails/modes pass). C++ fast inner-loop kernel disclosed in README (digit-identical where both exist; verifier RNG/Coulomb/statistics/gates unchanged). State/checkpoint unchanged (sha256 aa17cb65...). Earlier own-sampling estimate -143668.46 +- 4.48 uHa/e superseded as entry energy, consistent within 0.1 sigma. QMBL re-measurement decides."
 paper: null
 date: "2026-12-23"
