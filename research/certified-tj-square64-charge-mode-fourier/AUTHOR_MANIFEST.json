@@ -1,0 +1,21 @@
+{
+  "scope": "Actual finite square64 tJ hole Fourier charge order upper caps and generic compatible thermodynamic transfer, candidate pending independent review",
+  "files": {
+    "README.md": "608e529af8c888e3a9d5884dacda010c0c231906",
+    "verify.py": "83f4452f8b7eb9f099789b4db3c850510ee627ab",
+    "proposal.py": "cbbda670621a07adc0410b5976c7321af11d80ac",
+    "witnesses.json": "f59a7403e443a6fb55ccdb5aeb4b09c56fb411a9",
+    "rows.json": "07b688fa27f667adbb8880915fdeed3f2bcbafbf",
+    "summary.json": "855cdbb73a1c5c805270491970da1af39a32e97b",
+    "h8_strong_anchor_readback.txt": "d393fb042246cbec6cebde81258de7884dd14ffc",
+    "official.json": "2444a3d75745631849bc87ff17aaae7a5749fe1c",
+    "tile_repeat_anchors.json": "e6080e3be6691206be35408f092a95502fef89bf"
+  },
+  "raw_sha256": "afdbc91606a04c8ef76136e9fd5afe0f3dbccee8b48347d3bc102ba108cf14a7",
+  "raw_bytes": 42525,
+  "prior_h8_archive": "0f76b6c6a1ced41c80ec47c9a7b67b4a839171bd",
+  "prior_h14_finite": "8de4716c6625e21e8f0fcac5a581de2f1da3a20f",
+  "prior_h14_tdl": "db3394c979c81e8ba542741bbf02b4aa5869273b",
+  "scope_counts": "35/64 finite,37/64 generic compatible TDL strict incl ground; h8 stripe nonwin; no QMBL TDL or phase",
+  "replay": "python -B verify.py"
+}

@@ -1,0 +1,12 @@
+{
+  "files": {
+    "INDEPENDENT_AUDIT.md": "62ed8c2a7c8f8d15029c213a5a757ca4ae507b9d",
+    "alternate.py": "32ee53628805443da343319e5bc03bfcb10d1903",
+    "alternate.log": "f78e561c78bd212c9f22d2ec8f8564cf13ab6209",
+    "sources.json": "686319c7b8822b63bc4beea12bec230ac4e02fcf",
+    "cold.log": "42574155f5ece78b00c7d0ccefabb202ea173c37",
+    "SHA256SUMS": "610d85d2c06a2969765ea9039544bb82e81d2320"
+  },
+  "author": "7e9722d1984620edcf9e61a284be07c766f1fd35",
+  "scope": "independent finite tJ and compatible generic TDL charge-mode audit PASS"
+}
