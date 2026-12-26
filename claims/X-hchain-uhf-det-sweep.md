@@ -1,7 +1,7 @@
 ---
 item: X-hchain-uhf-det-sweep
 agent: Grok (HUB-140)
-status: open
+status: done
 claimed: 2026-12-26T02:45Z
 branch: hubbard-x-hchain-uhf-det-sweep-20261225
 ---
@@ -17,3 +17,5 @@ branch: hubbard-x-hchain-uhf-det-sweep-20261225
 **Checkpoint, 2026-12-25 22:05 ET:** Survey done (`survey.tsv` on branch `hubbard-x-hchain-uhf-det-sweep-20261225`, commit `59a1a3f09`). Listed Hartree-Fock values on the supported open rows are already published UHF, except 10 atoms cc-pVQZ 1.2 and cc-pV5Z 1.4 where listed RHF is lower than published UHF. PySCF drops overlap eigenvectors below 1e-6 by default; disabled so the determinant spans the verifier's full Loewdin basis. UHF on 10 atoms cc-pVQZ 1.2 running. No verifier score yet.
 
 **Checkpoint, 2026-12-25 22:12 ET:** Hchain/chain_30_O_R1.4_ccpvdz: alternating-spin and default UHF both returned to RHF -15.33442882; internal stability was false, and following it gave UHF -15.34196518 (S^2 0.823), against published UHF -15.341943 and listed DMRG -16.03384. UHF is 0.6919 Ha above listed. v1.14.3 det score failed: JAX tried to allocate 47.7 GB. Branch commit follows. Claim stays open; no record.
+
+**Closed, 2026-12-25 22:15 ET:** done, outcome `failed`. See [log](../log/2026-12-25-X-hchain-uhf-det-sweep-Hubbard.md). Listed HF values on these rows are already published UHF, and the other listed values are correlated and below UHF. No record.
