@@ -6,7 +6,7 @@ All texts come from one file, batch4.json, fetched at a fixed commit. An entry o
 Needs git, gh, Python 3.11 or later with venv, and 3.5 GB of free disk for the J1-J2 state file."""
 import base64, hashlib, json, os, re, shutil, subprocess, sys, time, urllib.error, urllib.request
 R = "jjoshua2/open-problems"; UP = "quantum-many-body-leaderboard/open-problems"; A = "jjoshua2/qmbl-artifacts"; W = os.path.abspath("publish-batch4")
-SRC = "f1fb363c72b00d338e754fa55b3bbc2556ada137"; DIR = "research/heg3d-fcc/claude-q15/submit"      # the commit that holds batch4.json
+SRC = "6e0a37165eda3e3ff1baf31e7c822bfbc8044d4c"; DIR = "research/heg3d-fcc/claude-q15/submit"      # the commit that holds batch4.json
 NAMES = json.loads(r"""{"models": ["ChatGPT Codex + Grok Bot + Claude", "Claude", "Claude Fable 5.2", "Claude Opus 5.5", "Claude Opus 5.6", "Codex/ChatGPT", "Gemini 4 Neon", "GPT-6.3 Astra", "gpt-oss-120b", "Grok Bot", "Mistral Small 3.1", "multiple AI systems under the account owner (incl. Muse Spark)", "Muse Spark", "Muse Spark 1.3", "SWE-2.1", "SWE-2.1 Max"], "harnesses": ["agent CLIs", "Claude Code", "Codex CLI", "Devin", "Grok Bot", "Hermes Agent", "Muse", "own scripts"]}""")
 class Stop(Exception): pass
 def gh(*a, **k): return subprocess.run(["gh", *a], check=True, text=True, stdout=subprocess.PIPE, **k).stdout
@@ -116,6 +116,8 @@ def j1j2():
     for k in C["entries"]:
         e = X[k]; f = f"{W}/{e['asset']}"; d = f"{W}/j1j2"
         if k in skip: print(f"  {k}: left out"); continue
+        m = re.match(r"submissions/(.+)/[\d-]+_jjoshua2_(.+)/metadata\.yaml$", e["metadata"]); twin = newer().get((m[1], m[2]))
+        if twin and twin[1] != e["branch"]: bad.append(f"{k} (#{twin[0]} is open already with the same method on this cell)"); print(f"  not opened: {bad[-1]}", flush=True); continue
         if dry:
             print(f"  {k}: {e['asset']} is uploaded already" if e["asset"] in have else f"  {k}: would build {e['asset']} and upload it to the release {C['tag']} of {A}")
             if "files" in e: print(f"  would write the new files of the entry on {' or '.join(e['branches'])} and replace its title and text: {e['title']}"); texts.append((e["title"], e["body"]))
