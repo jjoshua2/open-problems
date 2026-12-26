@@ -12,7 +12,7 @@ outcome: helped
 evidence: research only
 branch: research/multiplets-and-symmetry
 commit: 1222ffc022df72ea07090f8c586ebab8c482ac12
-pr: pending on fork
+pr: https://github.com/jjoshua2/open-problems/pull/44
 ---
 
 **Result.** [Saved checkpoint and replay](../research/hchain-102-multiplets/README.md) · [forecast and code](../library/formulas/hchain-102-multiplets.md). At 200 multiplets and one single-site sweep the saved-state contraction is −34.774008152095 Ha total or −0.340921648550 Ha per atom. This improves the [older K121 estimate](2026-12-24-X-hchain-mps-long-Claude.md) by 4.575040 µHa/atom and the DMRG estimate of the compressed state by 14.871373. Deterministic solver comparison with no Monte Carlo error bar.
