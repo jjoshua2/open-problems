@@ -1,0 +1,11 @@
+{
+  "status": "independent PASS",
+  "author": "52d46a7ce574dac061da800c8de910fda23cd649",
+  "scope": "exact real-integer supplied local tensor algebra; literal heldout TFI8 and CAR toy, no active row",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "b2bae8f9074e4f438cbc7d9cf82fcd671191a4ca",
+    "alternate.js": "4d857c7638664543e4b222129e370da0a997d1d3",
+    "alternate-rows.json": "6f073b587d93f3406651218a133effe8fb1105f5",
+    "source-ledger.json": "b3a0eee6255766da573c707b04219329b13f50d5"
+  }
+}

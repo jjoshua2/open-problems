@@ -1,0 +1,145 @@
+{
+  "triangle": {
+    "match": true,
+    "Hsingles": [
+      [
+        "-1267500",
+        "-4096",
+        "-4096"
+      ],
+      [
+        "-4096",
+        "-1267500",
+        "-4096"
+      ],
+      [
+        "-4096",
+        "-4096",
+        "-1267500"
+      ]
+    ],
+    "Gsingles": [
+      [
+        "274625",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "274625",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "274625"
+      ]
+    ],
+    "stats": {
+      "GramCandidates": 16,
+      "GramSkipped": 12,
+      "HCandidates": 96,
+      "HSkipped": 72,
+      "localDotRequests": 84,
+      "localDotDistinct": 48,
+      "GramMatrixEntries": 16,
+      "HMatrixEntries": 16
+    }
+  },
+  "wrongCARmatchesLiteral": true,
+  "wrongCAR": {
+    "G": [
+      [
+        "64",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "768",
+        "-256"
+      ],
+      [
+        "0",
+        "-256",
+        "768"
+      ]
+    ],
+    "H": [
+      [
+        "-768",
+        "-512",
+        "-512"
+      ],
+      [
+        "-512",
+        "1024",
+        "1024"
+      ],
+      [
+        "-512",
+        "1024",
+        "1024"
+      ]
+    ]
+  },
+  "checks": [
+    [
+      "false transition",
+      "false allowed transition"
+    ],
+    [
+      "mixed sector",
+      "vector must occupy exactly one declared sector"
+    ],
+    [
+      "unsafe coefficient",
+      "safe integer"
+    ],
+    [
+      "duplicate support",
+      "operator support/ref"
+    ],
+    [
+      "overlap",
+      "overlap"
+    ]
+  ],
+  "wrongSingleSeamMatches": false,
+  "wrongSingleSeam": {
+    "G": [
+      [
+        "64",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "768",
+        "256"
+      ],
+      [
+        "0",
+        "256",
+        "768"
+      ]
+    ],
+    "H": [
+      [
+        "-768",
+        "-1024",
+        "-1024"
+      ],
+      [
+        "-1024",
+        "-1024",
+        "-1024"
+      ],
+      [
+        "-1024",
+        "-1024",
+        "-1024"
+      ]
+    ]
+  }
+}

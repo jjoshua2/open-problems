@@ -1,0 +1,21 @@
+{
+  "scope": "Author reusable exact branch symmetry seam contraction + heldout finite TFI and CAR/triangle controls, peer pending",
+  "prior": {
+    "kagome": "a072ddd7396b9effb96081f5deb84e5841027c15",
+    "triangular": "67b93ef3d515771ed3b0c386621694daa9179ab6",
+    "tV": "1e182b11b1f5f1e2ace60521c6d57182e0b8f047"
+  },
+  "files": {
+    "README.md": "037059b89a82074a0e58f974c293c37059df393b",
+    "method.js": "bb614ec3fa976d7fdf98232a90e2bc6ffac352e5",
+    "heldout-tfi.js": "b8bec487429aa82d1f5a7f5bb922544131c6903d",
+    "heldout-tfi-rows.json": "726dc10e82c4ebdcd54803bc70c0270e70a7c42d",
+    "optimize.js": "a691c3b5230f79479fe6aab213d8e64a1f776938",
+    "heldout-coefficients.json": "c159f0ba37cd2fccbdf330f562bd9e6a0096090e",
+    "car-toy.js": "c63bbcb830b9b0af142304c290f2f31ccf7a88b7",
+    "car-toy-rows.json": "4cb50c30fa7e1ffa326116534417fe032bb121b3",
+    "negative.js": "2387930f90ce772d9473a7d1c40efe255070439a",
+    "negative-rows.json": "d938e36f5f1e20a3f416d5d41960a595e95e62d9",
+    "heldout-source.json": "de47bb67162fbb47f8be2c5602c7aac486e5c55b"
+  }
+}

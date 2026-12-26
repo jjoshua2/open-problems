@@ -1,0 +1,245 @@
+{
+  "TFI": {
+    "match": true,
+    "map": [
+      0,
+      2,
+      3,
+      4,
+      1,
+      6,
+      5
+    ],
+    "skipG": 40,
+    "skipH": 332,
+    "sameSignature": "65536",
+    "coefficients": {
+      "old": {
+        "g": "18683105689654111875",
+        "h": "-315096948321615503108",
+        "upper": "-2108167624508"
+      },
+      "closedSingle": {
+        "g": "18922207184046302500",
+        "h": "-321324423665565568448",
+        "upper": "-2122667433430"
+      },
+      "full": {
+        "g": "18941971794421008998",
+        "h": "-321727240147509783000",
+        "upper": "-2123110806779"
+      },
+      "orbit": {
+        "g": "18941971794421008998",
+        "h": "-321727240147509783000",
+        "upper": "-2123110806779"
+      }
+    },
+    "stats": {
+      "GramCandidates": 49,
+      "GramSkipped": 40,
+      "HCandidates": 392,
+      "HSkipped": 332,
+      "localDotRequests": 276,
+      "localDotDistinct": 72,
+      "GramMatrixEntries": 49,
+      "HMatrixEntries": 49
+    },
+    "noSkip": {
+      "GramCandidates": 49,
+      "GramSkipped": 0,
+      "HCandidates": 392,
+      "HSkipped": 0,
+      "localDotRequests": 1764,
+      "localDotDistinct": 144,
+      "GramMatrixEntries": 49,
+      "HMatrixEntries": 49
+    }
+  },
+  "triangle": {
+    "match": true,
+    "G": [
+      [
+        "274625",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "274625",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "274625",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "274625"
+      ]
+    ],
+    "H": [
+      [
+        "-3396900",
+        "-274625",
+        "-274625",
+        "-274625"
+      ],
+      [
+        "-274625",
+        "-1267500",
+        "-4096",
+        "-4096"
+      ],
+      [
+        "-274625",
+        "-4096",
+        "-1267500",
+        "-4096"
+      ],
+      [
+        "-274625",
+        "-4096",
+        "-4096",
+        "-1267500"
+      ]
+    ]
+  },
+  "CAR": {
+    "matrix": {
+      "G": [
+        [
+          "64",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "768",
+          "-256"
+        ],
+        [
+          "0",
+          "-256",
+          "768"
+        ]
+      ],
+      "H": [
+        [
+          "-768",
+          "-512",
+          "-512"
+        ],
+        [
+          "-512",
+          "1024",
+          "1024"
+        ],
+        [
+          "-512",
+          "1024",
+          "1024"
+        ]
+      ]
+    },
+    "wrongBothGauge": true,
+    "wrongOne": {
+      "G": [
+        [
+          "64",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "768",
+          "256"
+        ],
+        [
+          "0",
+          "256",
+          "768"
+        ]
+      ],
+      "H": [
+        [
+          "-768",
+          "-1024",
+          "-1024"
+        ],
+        [
+          "-1024",
+          "-1024",
+          "-1024"
+        ],
+        [
+          "-1024",
+          "-1024",
+          "-1024"
+        ]
+      ]
+    }
+  },
+  "malformed": [
+    [
+      "zero local",
+      "vector must occupy exactly one declared sector"
+    ],
+    [
+      "bad adjoint",
+      "adjoint mismatch"
+    ],
+    [
+      "dup column",
+      "column"
+    ],
+    [
+      "unknown op",
+      "operator support/ref"
+    ],
+    [
+      "nondecimal string",
+      "integer string"
+    ],
+    [
+      "vector shape",
+      "vector dimension"
+    ],
+    [
+      "column range",
+      "column"
+    ]
+  ],
+  "splitBranchToy": {
+    "G": [
+      [
+        "530",
+        "15"
+      ],
+      [
+        "15",
+        "665"
+      ]
+    ],
+    "H": [
+      [
+        "298",
+        "-1072"
+      ],
+      [
+        "-1072",
+        "10408"
+      ]
+    ]
+  },
+  "independentCARSkips": {
+    "GramSkipped": 32,
+    "HSkipped": 276
+  }
+}
