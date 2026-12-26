@@ -1,0 +1,33 @@
+{
+  "head": "29a37c814a409c88ef5532bcf62a79b74a867cfb",
+  "paths": [
+    {
+      "path": "research/certified-holstein-absolute-subvacuum-momentum/summary.json",
+      "sha": "c7cf6154bfe1353a716d1f0c49cef5ed682158a5"
+    },
+    {
+      "path": "research/certified-holstein-absolute-subvacuum-momentum/independent/INDEPENDENT_AUDIT.md",
+      "sha": "211464f28f852e1c7d918d4ce5fbe781d57b3415"
+    },
+    {
+      "path": "research/certified-holstein-abel-residual-nonclassicality/rows.json",
+      "sha": "90bcd89f6155b7162efb728c15cf05883d1852cf"
+    },
+    {
+      "path": "research/certified-holstein-abel-residual-nonclassicality/independent/INDEPENDENT_AUDIT.md",
+      "sha": "64770e392a03060444c1e759e5c0b4d7632d9f65"
+    },
+    {
+      "path": "research/certified-holstein-full-oscillator-thermal-excess/rows.json",
+      "sha": "5febaf80ce76549546d7719f3d52bc6db2a5cf3c"
+    },
+    {
+      "path": "CERTIFIED_THERMODYNAMIC_BOUNDS.md",
+      "sha": "c6833a9bbbe98d4ddfe08299891805bb2b671776"
+    },
+    {
+      "path": "CERTIFIED_PHYSICAL_STATE_RESULTS.md",
+      "sha": "58e615b4880f1b6e430c34dff58f2f87cfcd89a4"
+    }
+  ]
+}

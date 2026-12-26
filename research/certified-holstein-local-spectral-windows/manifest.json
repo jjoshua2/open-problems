@@ -1,0 +1,26 @@
+{
+  "status": "author exact hosted pending peer",
+  "files": {
+    "README.md": "64f96bef47c77c847c06afd8f53459605687da03",
+    "verify.js": "54c05b215919a8efcca69ebd2d2efc3c9f028183",
+    "rows.json": "c4c5b374fec541696bc21c6977a6feda7bb8377c",
+    "source-readbacks.json": "759d45d9c418139ade1806f7160803ab63941e5a",
+    "anchors.json": "fdf09ed2cc082d52cf9a6cae4ba59d3d7dce9ec5",
+    "anchor-readbacks.json": "2b1e4d2a358be1a815fa9df8e5b26af71cc6c380",
+    "replay.log": "416753740ccfe0b99eefbbf627f38555309fddab"
+  },
+  "inputs": {
+    "prior-thermal.json": "5febaf80ce76549546d7719f3d52bc6db2a5cf3c",
+    "abel-rows.json": "90bcd89f6155b7162efb728c15cf05883d1852cf",
+    "model-0.json": "d60e5a3202cb4079fd17702aeb5aceb240b31aca",
+    "model-1.json": "d37f83898add0fe92766b8534ea7366b47e8f201",
+    "model-2.json": "7af2cb78475c57c189358ab446f0388fe6e42135",
+    "model-3.json": "da93af8359b2d3854183a80accd45631d894abd6"
+  },
+  "dependencies": {
+    "localMomentPeer": "211464f28f852e1c7d918d4ce5fbe781d57b3415",
+    "abelPeer": "64770e392a03060444c1e759e5c0b4d7632d9f65",
+    "EOMPeer": "33a8fa49e1ac0c690eb54abc48441c357d18a021"
+  },
+  "scope": "four actual canonical full-oscillator TDL local positive fsum spectral measures, uniform cold and five named; finite below/above bare spectral windows and near-resonance charge upper; no phase/transport/gap/energy"
+}

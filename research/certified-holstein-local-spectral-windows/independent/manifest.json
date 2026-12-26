@@ -1,0 +1,24 @@
+{
+  "status": "independent PASS hosted",
+  "author": "2fa3bca485d9d7853deb6c901da1c85380db872a",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "4cff1028b39f9eaccaa1f95d8a3caa8d333fa0b4",
+    "alternate.js": "e7f218b646f7b02f9f2dc3d9317a58ea69546f16",
+    "alternate-rows.json": "be2b545200e86bac7908449d9b50bbebe54f95ed",
+    "source-readback.json": "6ca9d361df605fc078a2bd0a21c8a04d5d5d34df",
+    "current-ledger-readback.json": "1e382a45624a9613ec21736fb02ae3146d9f2d7d",
+    "cold-array.json": "704f43c97544318a81befacf59356cbcdac1c50c",
+    "anchors.json": "fdf09ed2cc082d52cf9a6cae4ba59d3d7dce9ec5",
+    "prior-thermal.json": "5febaf80ce76549546d7719f3d52bc6db2a5cf3c",
+    "abel-rows.json": "90bcd89f6155b7162efb728c15cf05883d1852cf",
+    "author-rows.json": "c4c5b374fec541696bc21c6977a6feda7bb8377c"
+  },
+  "counts": {
+    "cold": 4,
+    "named": 5,
+    "strictSoft": 9,
+    "strictSuper": 9,
+    "hardStrict": 7,
+    "hardNonwins": 2
+  }
+}
