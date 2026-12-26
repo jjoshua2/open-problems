@@ -1,0 +1,10 @@
+{
+  "author": "e18dfc6e46b898d2e03439fdbdcb04ec46e678d6",
+  "verdict": "PASS small method controls only",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "9f6b4e277a8534aaa54d8492efada52d17e8d626",
+    "alternate-literal-orbits.js": "4f80c05ad0e6cacc118215517bd2bd3f7cce4aa4",
+    "alternate-rows.json": "6a021cc44d2c1a3b765aa1b7f3d19758703c213e",
+    "source.json": "4d4e8b59099059d9c9cf2a9eeea5d5c322eafb55"
+  }
+}

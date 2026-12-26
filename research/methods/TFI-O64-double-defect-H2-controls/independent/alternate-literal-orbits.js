@@ -1,0 +1,12 @@
+function orbit(L){let N=L*L,canon=(i,j)=>Math.min(i,j)*N+Math.max(i,j),rot=i=>(i%L)*L+(L-1-Math.floor(i/L)),mir=i=>Math.floor(i/L)*L+L-1-i%L,seen=new Set,out=[];for(let i=0;i<N;i++)for(let j=i+1;j<N;j++){let k=canon(i,j);if(seen.has(k))continue;let set=new Set([k]),Q=[k];for(let x of Q)for(let f of [rot,mir]){let z=canon(f(Math.floor(x/N)),f(x%N));if(!set.has(z)){set.add(z);Q.push(z)}}let a=Math.min(...Q);for(let x of Q)seen.add(x);out.push({i:Math.floor(a/N),j:a%N,m:Q.length,count:Q.length});}if(seen.size!==N*(N-1)/2)throw Error("pairs");return out;}
+function check(L,p,h){
+let N=L*L,E=[],deg=i=>4-(i%L===0)-(i%L===L-1)-(Math.floor(i/L)===0)-(Math.floor(i/L)===L-1);for(let i=0;i<N;i++){let x=i%L,y=Math.floor(i/L);for(let [dx,dy,k] of [[1,0,0],[0,1,0],[-1,1,3],[1,1,3],[2,0,4],[0,2,4]]){let X=x+dx,Y=y+dy;if(X<0||X>=L||Y>=L)continue;let j=X+Y*L,g=k||Math.min(2,8-deg(i)-deg(j));E.push([i,j,g]);}}
+const n=1<<N,psi=[],ap=[];let Z=0n,A1=0n,A2=0n;for(let m=0;m<n;m++){let q=1n,a=0n;for(let [i,j,g]of E){let z=((m>>i)^(m>>j))&1;q*=BigInt(p[g][z]);if(g<3)a+=z?-1n:1n;}psi.push(q);ap.push(a*q);Z+=q*q;A1+=q*q*a;A2+=a*a*q*q;}
+let bp=Array(n).fill(0n);for(let i=0;i<N;i++)for(let m=0;m<n;m++)bp[m]+=psi[m^(1<<i)];let B1=0n,AB=0n,B2=0n,H2=0n,H1=0n;for(let m=0;m<n;m++){B1+=psi[m]*bp[m];AB+=2n*ap[m]*bp[m];B2+=bp[m]**2n;let hp=-ap[m]-BigInt(h)*bp[m];H1+=psi[m]*hp;H2+=hp*hp;}
+let pair=[],qsum=0n;for(let i=0;i<N;i++)for(let j=i+1;j<N;j++){let x=0n,d=(1<<i)^(1<<j);for(let s=0;s<n;s++)if(s<(s^d))x+=2n*psi[s]*psi[s^d];pair.push({i,j,x:String(x)});qsum+=x;}
+if(B2!==BigInt(N)*Z+2n*qsum||H2!==A2+BigInt(h)*AB+BigInt(h*h)*B2)throw Error("decomp");
+let reps=orbit(L),weighted=0n;
+for(let {i,j,m}of reps){let a=0n;for(let s=0;s<n;s++){let w=1n;for(let [u,v,g]of E){const p0=u===i||u===j,p1=v===i||v===j;let z=((s>>u)^(s>>v))&1;w*=p0!==p1?BigInt(p[g][0])*BigInt(p[g][1]):BigInt(p[g][z])**2n;}a+=w;}let b=pair.find(x=>x.i===i&&x.j===j);if(a!==BigInt(b.x))throw Error("xor");weighted+=BigInt(m)*a;}
+if(weighted!==qsum)throw Error("weighted");
+return {Z:String(Z),A1:String(A1),A2:String(A2),B1:String(B1),AB:String(AB),B2:String(B2),H1:String(H1),H2:String(H2),variance:[String(H2*Z-H1*H1),String(Z*Z)],pair,weighted:String(weighted)};
+}
