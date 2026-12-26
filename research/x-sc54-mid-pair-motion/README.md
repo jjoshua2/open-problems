@@ -131,3 +131,18 @@ Crowded starts:
   (typical value about 140, mean distance 2.70 L). With 12,000 moves (`runs/crowdl_cont2_rs10.log`) every chain leaves that region
   between 2,000 and 4,000 moves and ends near 140. So the 0.15 L starts relax slowly for this state; the trapped region has low weight
   (ln psi^2 about -540), not hidden high weight.
+
+
+## Final 2026-12-25 19:45 EST (Hubbard): rs 5, 10, 20 closed as a plateau
+
+Independent engine evaluations, 20,000 samples, uHa/e. The two remaining rs 5 logs were finished outside the worktree and are now copied in.
+
+| rs | state | result | listed | vs listed |
+|---|---|---:|---:|---:|
+| 5 | continuation step 0, seed 61 | -79059.7(8.7) | -79090 | 30.3 above |
+| 5 | continuation step 0, seed 62 | -79063.3(9.8) | -79090 | 26.7 above |
+| 5 | continuation step 1, seed 61 | -79078.4(7.6) | -79090 | 11.6 above, 1.5 SE |
+| 10 | continuation step 2, seed 61 | -54376.4(6.3) | -54448 | 71.6 above |
+| 20 | continuation step 2, seed 61 | -31950.4(3.4) | -32052.4 | 102 above |
+
+Best rs 5 independent result is -79078.4(7.6), 11.6 uHa/e above listed -79090 (1.5 SE). The earlier trainer-sample value -79087.5(22.6) was not confirmed. Crowded starts of rs 5 continuation steps 0 and 1 are clean at 0.3 and 0.15 L. No state beats listed, nothing packaged, no verifier run. Closed as a plateau. No upstream PR.
