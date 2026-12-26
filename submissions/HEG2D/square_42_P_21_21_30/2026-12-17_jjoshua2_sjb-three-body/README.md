@@ -9,10 +9,22 @@ In-place upgrade (owner approved queue reset; best version wins) replacing
 the queued entrant -0.031913279 +- 3.869e-06 Ha/e (margin 72.34 uHa/e vs
 listed patunz -0.03184094).
 
-**Entrant: -0.0319235 +- 5.0e-06 Ha per electron** (margin ~82.6 uHa/e vs
-listed patunz), pooling the fresh direct and reweight estimates below.
-This is our own short estimate, not a full verifier score; QMBL
-re-measurement decides the entry. Local verifier light score was not run.
+**Entrant: -0.03192233540277257 +- 7.23913450559255e-07 Ha per electron**
+(-31922.34 +- 0.72 uHa/e, margin 81.4 uHa/e vs listed patunz -31840.94),
+from Q-04 two full official verifier v1.14.3 runs (65536 samples each,
+seeds 2317282248 and 1384048712: -31921.24 +- 1.07 and -31923.24 +- 0.98
+uHa/e, both warn/qualified, seeds differ 1.4 sigma, largest R-hat 1.0200,
+crowded starts clear, claim_ready true). Warn flags: rhat both seeds, tails
+(Hill 2.92) seed 2317282248, modes seed 1384048712; ess, sigma_agreement,
+thermalisation and acceptance pass; physics gates pass including
+kinetic_paths and compression. A C++ kernel replaces the two slow inner
+loops (log|psi| in the moves and the kinetic energy); it gives the
+unmodified verifier's result to every printed digit where both exist, and
+the verifier's RNG, Coulomb energy, statistics and gates are unchanged.
+Second sampler not run (disclosed). State/checkpoint unchanged.
+Earlier own-sampling pooled estimate -31923.5 +- 5.0 uHa/e (below) is
+superseded as the entry energy and consistent within 0.2 sigma.
+QMBL re-measurement decides the entry.
 
 ## Construction
 
