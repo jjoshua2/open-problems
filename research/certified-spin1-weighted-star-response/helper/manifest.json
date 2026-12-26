@@ -1,0 +1,9 @@
+{
+  "scope": "Additive exact replay helpers, no result changes",
+  "author": "acb8f82c524f553f90a1d250541de29647617648",
+  "files": {
+    "replay-cuts.js": "d882ea1024c0d124eea8afa25b719a042f0915f3",
+    "old-matched-grid-verify.js": "e031383133ae538c70763788c98da366a5ccfaf2",
+    "README.md": "52160753892137ac4d01f353643a2bfa3a2a35ce"
+  }
+}

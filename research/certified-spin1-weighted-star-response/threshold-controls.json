@@ -1,0 +1,2206 @@
+{
+  "a": [
+    {
+      "id": "Heisenberg/pyrochlore_inf_S1",
+      "T": "13/1",
+      "physical_L": "-1637/1000",
+      "physical_U": "-1462948907/1000000000",
+      "energy_magnitude_lower": "23886460991/500000000000",
+      "dimer_lower": "25540275049/1000000000000",
+      "tetra_lower": "23886460991/500000000000",
+      "ground_entropy_lower": "-12819020093/1000000000",
+      "dipole_F_lower": "63697229309/1000000000000",
+      "Q_F_lower": "191091687927/1000000000000",
+      "Q_M3_bound": "3900/1",
+      "dipole_M3_bound": "555769230769231/1000000000000",
+      "Q_band": [
+        "965179764937/1000000000000",
+        "285720499621863/1000000000000"
+      ],
+      "first_current_cutoff": "1318738678451927/250000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "15924307327/500000000000",
+      "Q_local_mean_QFI_lower": "82249731/31250000000",
+      "dipole_local_mean_QFI_lower": "656945831/500000000000",
+      "Q_local_mean_WY_lower": "628467989/1000000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "15994631/1000000000000",
+      "chi_dipole_minus_Q_lower": null,
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 13,
+          "c": "205246490433/250000000000",
+          "lhs": "53278704972619213/1000000000000",
+          "prev_nonwin": 12
+        },
+        "static": {
+          "T": 21,
+          "c": "99296325467/100000000000",
+          "lhs": "52547615437150449/1000000000000",
+          "prev_nonwin": 20
+        },
+        "QFI": {
+          "T": 23,
+          "c": "509733282459/500000000000",
+          "lhs": "12943147508207651/250000000000",
+          "prev_nonwin": 22
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/pyrochlore_inf_S1",
+      "T": "20/1",
+      "physical_L": "-1637/1000",
+      "physical_U": "-1462948907/1000000000",
+      "energy_magnitude_lower": "7353704623/200000000000",
+      "dimer_lower": "4159733777/250000000000",
+      "tetra_lower": "7353704623/200000000000",
+      "ground_entropy_lower": "-20509311093/1000000000",
+      "dipole_F_lower": "49024697487/1000000000000",
+      "Q_F_lower": "147074092461/1000000000000",
+      "Q_M3_bound": "2535/1",
+      "dipole_M3_bound": "1445/4",
+      "Q_band": [
+        "262566145649/250000000000",
+        "262573497414213/1000000000000"
+      ],
+      "first_current_cutoff": "1713422097551433/250000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "24512348743/1000000000000",
+      "Q_local_mean_QFI_lower": "2143233093/1000000000000",
+      "dipole_local_mean_QFI_lower": "1035331253/1000000000000",
+      "Q_local_mean_WY_lower": "478318587/1000000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "42978557/250000000000",
+      "chi_dipole_minus_Q_lower": null,
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 13,
+          "c": "205246490433/250000000000",
+          "lhs": "53278704972619213/1000000000000",
+          "prev_nonwin": 12
+        },
+        "static": {
+          "T": 21,
+          "c": "99296325467/100000000000",
+          "lhs": "52547615437150449/1000000000000",
+          "prev_nonwin": 20
+        },
+        "QFI": {
+          "T": 23,
+          "c": "509733282459/500000000000",
+          "lhs": "12943147508207651/250000000000",
+          "prev_nonwin": 22
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/pyrochlore_inf_S1",
+      "T": "22/1",
+      "physical_L": "-1637/1000",
+      "physical_U": "-1462948907/1000000000",
+      "energy_magnitude_lower": "8597050363/250000000000",
+      "dimer_lower": "7565337001/500000000000",
+      "tetra_lower": "8597050363/250000000000",
+      "ground_entropy_lower": "-22706537093/1000000000",
+      "dipole_F_lower": "4585093527/100000000000",
+      "Q_F_lower": "13755280581/100000000000",
+      "Q_M3_bound": "460909090909091/200000000000",
+      "dipole_M3_bound": "328409090909091/1000000000000",
+      "Q_band": [
+        "1065274916597/1000000000000",
+        "258873686375239/1000000000000"
+      ],
+      "first_current_cutoff": "7328094792863317/1000000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "4585093527/200000000000",
+      "Q_local_mean_QFI_lower": "251539397/125000000000",
+      "dipole_local_mean_QFI_lower": "192274801/200000000000",
+      "Q_local_mean_WY_lower": "87883037/200000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "178898507/1000000000000",
+      "chi_dipole_minus_Q_lower": "1062693/500000000000",
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 13,
+          "c": "205246490433/250000000000",
+          "lhs": "53278704972619213/1000000000000",
+          "prev_nonwin": 12
+        },
+        "static": {
+          "T": 21,
+          "c": "99296325467/100000000000",
+          "lhs": "52547615437150449/1000000000000",
+          "prev_nonwin": 20
+        },
+        "QFI": {
+          "T": 23,
+          "c": "509733282459/500000000000",
+          "lhs": "12943147508207651/250000000000",
+          "prev_nonwin": 22
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/pyrochlore_inf_S1",
+      "T": "12/1",
+      "physical_L": "-1637/1000",
+      "physical_U": "-1462948907/1000000000",
+      "energy_magnitude_lower": "49706758503/1000000000000",
+      "dimer_lower": "5529953917/200000000000",
+      "tetra_lower": "49706758503/1000000000000",
+      "ground_entropy_lower": "-11720407093/1000000000",
+      "dipole_F_lower": "16568919501/250000000000",
+      "Q_F_lower": "49706758503/250000000000",
+      "Q_M3_bound": "4225/1",
+      "dipole_M3_bound": "301041666666667/500000000000",
+      "Q_band": [
+        "945897274049/1000000000000",
+        "291545025267051/1000000000000"
+      ],
+      "first_current_cutoff": "2534866561302633/500000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "16568919501/500000000000",
+      "Q_local_mean_QFI_lower": "672917913/250000000000",
+      "dipole_local_mean_QFI_lower": "67430087/50000000000",
+      "Q_local_mean_WY_lower": "80970453/125000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": null,
+      "chi_dipole_minus_Q_lower": null,
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 13,
+          "c": "205246490433/250000000000",
+          "lhs": "53278704972619213/1000000000000",
+          "prev_nonwin": 12
+        },
+        "static": {
+          "T": 21,
+          "c": "99296325467/100000000000",
+          "lhs": "52547615437150449/1000000000000",
+          "prev_nonwin": 20
+        },
+        "QFI": {
+          "T": 23,
+          "c": "509733282459/500000000000",
+          "lhs": "12943147508207651/250000000000",
+          "prev_nonwin": 22
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/pyrochlore_inf_S1",
+      "T": "19/1",
+      "physical_L": "-1637/1000",
+      "physical_U": "-1462948907/1000000000",
+      "energy_magnitude_lower": "3807201021/100000000000",
+      "dimer_lower": "17511520737/1000000000000",
+      "tetra_lower": "3807201021/100000000000",
+      "ground_entropy_lower": "-19410698093/1000000000",
+      "dipole_F_lower": "50762680281/1000000000000",
+      "Q_F_lower": "152288040843/1000000000000",
+      "Q_M3_bound": "2668421052631579/1000000000000",
+      "dipole_M3_bound": "380263157894737/1000000000000",
+      "Q_band": [
+        "1041658432983/1000000000000",
+        "132371435746361/500000000000"
+      ],
+      "first_current_cutoff": "6619035837746371/1000000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "1269067007/50000000000",
+      "Q_local_mean_QFI_lower": "1105797671/500000000000",
+      "dipole_local_mean_QFI_lower": "1074056927/1000000000000",
+      "Q_local_mean_WY_lower": "99771073/200000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "164890363/1000000000000",
+      "chi_dipole_minus_Q_lower": null,
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 13,
+          "c": "205246490433/250000000000",
+          "lhs": "53278704972619213/1000000000000",
+          "prev_nonwin": 12
+        },
+        "static": {
+          "T": 21,
+          "c": "99296325467/100000000000",
+          "lhs": "52547615437150449/1000000000000",
+          "prev_nonwin": 20
+        },
+        "QFI": {
+          "T": 23,
+          "c": "509733282459/500000000000",
+          "lhs": "12943147508207651/250000000000",
+          "prev_nonwin": 22
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/pyrochlore_inf_S1",
+      "T": "21/1",
+      "physical_L": "-1637/1000",
+      "physical_U": "-1462948907/1000000000",
+      "energy_magnitude_lower": "35542371911/1000000000000",
+      "dimer_lower": "15849056603/1000000000000",
+      "tetra_lower": "35542371911/1000000000000",
+      "ground_entropy_lower": "-21607924093/1000000000",
+      "dipole_F_lower": "23694914607/500000000000",
+      "Q_F_lower": "71084743821/500000000000",
+      "Q_M3_bound": "482857142857143/200000000000",
+      "dipole_M3_bound": "17202380952381/50000000000",
+      "Q_band": [
+        "5290521513/5000000000",
+        "260628034481201/1000000000000"
+      ],
+      "first_current_cutoff": "56721031592279/8000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "23694914607/1000000000000",
+      "Q_local_mean_QFI_lower": "1038377019/500000000000",
+      "dipole_local_mean_QFI_lower": "997738857/1000000000000",
+      "Q_local_mean_WY_lower": "57311209/125000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "44101839/250000000000",
+      "chi_dipole_minus_Q_lower": "668331/1000000000000",
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 13,
+          "c": "205246490433/250000000000",
+          "lhs": "53278704972619213/1000000000000",
+          "prev_nonwin": 12
+        },
+        "static": {
+          "T": 21,
+          "c": "99296325467/100000000000",
+          "lhs": "52547615437150449/1000000000000",
+          "prev_nonwin": 20
+        },
+        "QFI": {
+          "T": 23,
+          "c": "509733282459/500000000000",
+          "lhs": "12943147508207651/250000000000",
+          "prev_nonwin": 22
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/checkerboard_inf_S1",
+      "T": "13/1",
+      "physical_L": "-4089/2500",
+      "physical_U": "-95418463/62500000",
+      "energy_magnitude_lower": "23886460991/500000000000",
+      "dimer_lower": "25540275049/1000000000000",
+      "tetra_lower": "23886460991/500000000000",
+      "ground_entropy_lower": "-1594409199/125000000",
+      "dipole_F_lower": "63697229309/1000000000000",
+      "Q_F_lower": "191091687927/1000000000000",
+      "Q_M3_bound": "3900/1",
+      "dipole_M3_bound": "555769230769231/1000000000000",
+      "Q_band": [
+        "965179764937/1000000000000",
+        "285720499621863/1000000000000"
+      ],
+      "first_current_cutoff": "1318738678451927/250000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "15924307327/500000000000",
+      "Q_local_mean_QFI_lower": "82249731/31250000000",
+      "dipole_local_mean_QFI_lower": "656945831/500000000000",
+      "Q_local_mean_WY_lower": "628467989/1000000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "15994631/1000000000000",
+      "chi_dipole_minus_Q_lower": null,
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 13,
+          "c": "205246490433/250000000000",
+          "lhs": "53278704972619213/1000000000000",
+          "prev_nonwin": 12
+        },
+        "static": {
+          "T": 21,
+          "c": "99296325467/100000000000",
+          "lhs": "52547615437150449/1000000000000",
+          "prev_nonwin": 20
+        },
+        "QFI": {
+          "T": 23,
+          "c": "509733282459/500000000000",
+          "lhs": "12943147508207651/250000000000",
+          "prev_nonwin": 22
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/checkerboard_inf_S1",
+      "T": "20/1",
+      "physical_L": "-4089/2500",
+      "physical_U": "-95418463/62500000",
+      "energy_magnitude_lower": "7353704623/200000000000",
+      "dimer_lower": "4159733777/250000000000",
+      "tetra_lower": "7353704623/200000000000",
+      "ground_entropy_lower": "-1277847787/62500000",
+      "dipole_F_lower": "49024697487/1000000000000",
+      "Q_F_lower": "147074092461/1000000000000",
+      "Q_M3_bound": "2535/1",
+      "dipole_M3_bound": "1445/4",
+      "Q_band": [
+        "262566145649/250000000000",
+        "262573497414213/1000000000000"
+      ],
+      "first_current_cutoff": "1713422097551433/250000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "24512348743/1000000000000",
+      "Q_local_mean_QFI_lower": "2143233093/1000000000000",
+      "dipole_local_mean_QFI_lower": "1035331253/1000000000000",
+      "Q_local_mean_WY_lower": "478318587/1000000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "42978557/250000000000",
+      "chi_dipole_minus_Q_lower": null,
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 13,
+          "c": "205246490433/250000000000",
+          "lhs": "53278704972619213/1000000000000",
+          "prev_nonwin": 12
+        },
+        "static": {
+          "T": 21,
+          "c": "99296325467/100000000000",
+          "lhs": "52547615437150449/1000000000000",
+          "prev_nonwin": 20
+        },
+        "QFI": {
+          "T": 23,
+          "c": "509733282459/500000000000",
+          "lhs": "12943147508207651/250000000000",
+          "prev_nonwin": 22
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/checkerboard_inf_S1",
+      "T": "22/1",
+      "physical_L": "-4089/2500",
+      "physical_U": "-95418463/62500000",
+      "energy_magnitude_lower": "8597050363/250000000000",
+      "dimer_lower": "7565337001/500000000000",
+      "tetra_lower": "8597050363/250000000000",
+      "ground_entropy_lower": "-353793603/15625000",
+      "dipole_F_lower": "4585093527/100000000000",
+      "Q_F_lower": "13755280581/100000000000",
+      "Q_M3_bound": "460909090909091/200000000000",
+      "dipole_M3_bound": "328409090909091/1000000000000",
+      "Q_band": [
+        "1065274916597/1000000000000",
+        "258873686375239/1000000000000"
+      ],
+      "first_current_cutoff": "7328094792863317/1000000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "4585093527/200000000000",
+      "Q_local_mean_QFI_lower": "251539397/125000000000",
+      "dipole_local_mean_QFI_lower": "192274801/200000000000",
+      "Q_local_mean_WY_lower": "87883037/200000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "178898507/1000000000000",
+      "chi_dipole_minus_Q_lower": "1062693/500000000000",
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 13,
+          "c": "205246490433/250000000000",
+          "lhs": "53278704972619213/1000000000000",
+          "prev_nonwin": 12
+        },
+        "static": {
+          "T": 21,
+          "c": "99296325467/100000000000",
+          "lhs": "52547615437150449/1000000000000",
+          "prev_nonwin": 20
+        },
+        "QFI": {
+          "T": 23,
+          "c": "509733282459/500000000000",
+          "lhs": "12943147508207651/250000000000",
+          "prev_nonwin": 22
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/checkerboard_inf_S1",
+      "T": "12/1",
+      "physical_L": "-4089/2500",
+      "physical_U": "-95418463/62500000",
+      "energy_magnitude_lower": "49706758503/1000000000000",
+      "dimer_lower": "5529953917/200000000000",
+      "tetra_lower": "49706758503/1000000000000",
+      "ground_entropy_lower": "-728541287/62500000",
+      "dipole_F_lower": "16568919501/250000000000",
+      "Q_F_lower": "49706758503/250000000000",
+      "Q_M3_bound": "4225/1",
+      "dipole_M3_bound": "301041666666667/500000000000",
+      "Q_band": [
+        "945897274049/1000000000000",
+        "291545025267051/1000000000000"
+      ],
+      "first_current_cutoff": "2534866561302633/500000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "16568919501/500000000000",
+      "Q_local_mean_QFI_lower": "672917913/250000000000",
+      "dipole_local_mean_QFI_lower": "67430087/50000000000",
+      "Q_local_mean_WY_lower": "80970453/125000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": null,
+      "chi_dipole_minus_Q_lower": null,
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 13,
+          "c": "205246490433/250000000000",
+          "lhs": "53278704972619213/1000000000000",
+          "prev_nonwin": 12
+        },
+        "static": {
+          "T": 21,
+          "c": "99296325467/100000000000",
+          "lhs": "52547615437150449/1000000000000",
+          "prev_nonwin": 20
+        },
+        "QFI": {
+          "T": 23,
+          "c": "509733282459/500000000000",
+          "lhs": "12943147508207651/250000000000",
+          "prev_nonwin": 22
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/checkerboard_inf_S1",
+      "T": "19/1",
+      "physical_L": "-4089/2500",
+      "physical_U": "-95418463/62500000",
+      "energy_magnitude_lower": "3807201021/100000000000",
+      "dimer_lower": "17511520737/1000000000000",
+      "tetra_lower": "3807201021/100000000000",
+      "ground_entropy_lower": "-2418368949/125000000",
+      "dipole_F_lower": "50762680281/1000000000000",
+      "Q_F_lower": "152288040843/1000000000000",
+      "Q_M3_bound": "2668421052631579/1000000000000",
+      "dipole_M3_bound": "380263157894737/1000000000000",
+      "Q_band": [
+        "1041658432983/1000000000000",
+        "132371435746361/500000000000"
+      ],
+      "first_current_cutoff": "6619035837746371/1000000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "1269067007/50000000000",
+      "Q_local_mean_QFI_lower": "1105797671/500000000000",
+      "dipole_local_mean_QFI_lower": "1074056927/1000000000000",
+      "Q_local_mean_WY_lower": "99771073/200000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "164890363/1000000000000",
+      "chi_dipole_minus_Q_lower": null,
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 13,
+          "c": "205246490433/250000000000",
+          "lhs": "53278704972619213/1000000000000",
+          "prev_nonwin": 12
+        },
+        "static": {
+          "T": 21,
+          "c": "99296325467/100000000000",
+          "lhs": "52547615437150449/1000000000000",
+          "prev_nonwin": 20
+        },
+        "QFI": {
+          "T": 23,
+          "c": "509733282459/500000000000",
+          "lhs": "12943147508207651/250000000000",
+          "prev_nonwin": 22
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/checkerboard_inf_S1",
+      "T": "21/1",
+      "physical_L": "-4089/2500",
+      "physical_U": "-95418463/62500000",
+      "energy_magnitude_lower": "35542371911/1000000000000",
+      "dimer_lower": "15849056603/1000000000000",
+      "tetra_lower": "35542371911/1000000000000",
+      "ground_entropy_lower": "-2693022199/125000000",
+      "dipole_F_lower": "23694914607/500000000000",
+      "Q_F_lower": "71084743821/500000000000",
+      "Q_M3_bound": "482857142857143/200000000000",
+      "dipole_M3_bound": "17202380952381/50000000000",
+      "Q_band": [
+        "5290521513/5000000000",
+        "260628034481201/1000000000000"
+      ],
+      "first_current_cutoff": "56721031592279/8000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "23694914607/1000000000000",
+      "Q_local_mean_QFI_lower": "1038377019/500000000000",
+      "dipole_local_mean_QFI_lower": "997738857/1000000000000",
+      "Q_local_mean_WY_lower": "57311209/125000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "44101839/250000000000",
+      "chi_dipole_minus_Q_lower": "668331/1000000000000",
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 13,
+          "c": "205246490433/250000000000",
+          "lhs": "53278704972619213/1000000000000",
+          "prev_nonwin": 12
+        },
+        "static": {
+          "T": 21,
+          "c": "99296325467/100000000000",
+          "lhs": "52547615437150449/1000000000000",
+          "prev_nonwin": 20
+        },
+        "QFI": {
+          "T": 23,
+          "c": "509733282459/500000000000",
+          "lhs": "12943147508207651/250000000000",
+          "prev_nonwin": 22
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "T": "17/1",
+      "physical_L": "-32251/20000",
+      "physical_U": "-11641813/7812500",
+      "energy_magnitude_lower": "3912543153/200000000000",
+      "dimer_lower": "3912543153/200000000000",
+      "tetra_lower": "0/1",
+      "ground_entropy_lower": "-2148283617/125000000",
+      "dipole_F_lower": "1304181051/50000000000",
+      "Q_F_lower": "3912543153/50000000000",
+      "Q_M3_bound": "2982352941176471/1000000000000",
+      "dipole_M3_bound": "425/1",
+      "Q_band": [
+        "141258522151/200000000000",
+        "390449567875073/1000000000000"
+      ],
+      "first_current_cutoff": "2576329411797289/200000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "1304181051/100000000000",
+      "Q_local_mean_QFI_lower": "31590447/40000000000",
+      "dipole_local_mean_QFI_lower": "15796587/40000000000",
+      "Q_local_mean_WY_lower": "94629941/500000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": null,
+      "chi_dipole_minus_Q_lower": null,
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 18,
+          "c": "88706365503/200000000000",
+          "lhs": "55182455852156057/1000000000000",
+          "prev_nonwin": 17
+        },
+        "static": {
+          "T": 31,
+          "c": "444136337377/1000000000000",
+          "lhs": "25608901213171577/500000000000",
+          "prev_nonwin": 30
+        },
+        "QFI": {
+          "T": 35,
+          "c": "444202701477/1000000000000",
+          "lhs": "816222463965189/15625000000",
+          "prev_nonwin": 34
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "T": "29/1",
+      "physical_L": "-32251/20000",
+      "physical_U": "-11641813/7812500",
+      "energy_magnitude_lower": "5742574257/500000000000",
+      "dimer_lower": "5742574257/500000000000",
+      "tetra_lower": "0/1",
+      "ground_entropy_lower": "-3796203117/125000000",
+      "dipole_F_lower": "15313531353/1000000000000",
+      "Q_F_lower": "45940594059/1000000000000",
+      "Q_M3_bound": "874137931034483/500000000000",
+      "dipole_M3_bound": "249137931034483/1000000000000",
+      "Q_band": [
+        "706826683417/1000000000000",
+        "195077273631793/500000000000"
+      ],
+      "first_current_cutoff": "21941379310538707/1000000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "1914191419/250000000000",
+      "Q_local_mean_QFI_lower": "2821669/6250000000",
+      "dipole_local_mean_QFI_lower": "109290021/500000000000",
+      "Q_local_mean_WY_lower": "50604137/500000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "35201673/1000000000000",
+      "chi_dipole_minus_Q_lower": null,
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 18,
+          "c": "88706365503/200000000000",
+          "lhs": "55182455852156057/1000000000000",
+          "prev_nonwin": 17
+        },
+        "static": {
+          "T": 31,
+          "c": "444136337377/1000000000000",
+          "lhs": "25608901213171577/500000000000",
+          "prev_nonwin": 30
+        },
+        "QFI": {
+          "T": 35,
+          "c": "444202701477/1000000000000",
+          "lhs": "816222463965189/15625000000",
+          "prev_nonwin": 34
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "T": "33/1",
+      "physical_L": "-32251/20000",
+      "physical_U": "-11641813/7812500",
+      "energy_magnitude_lower": "10094830223/1000000000000",
+      "dimer_lower": "10094830223/1000000000000",
+      "tetra_lower": "0/1",
+      "ground_entropy_lower": "-4345509617/125000000",
+      "dipole_F_lower": "13459773631/1000000000000",
+      "Q_F_lower": "40379320893/1000000000000",
+      "Q_M3_bound": "1536363636363637/1000000000000",
+      "dipole_M3_bound": "109469696969697/500000000000",
+      "Q_band": [
+        "141378088267/200000000000",
+        "390119357310761/1000000000000"
+      ],
+      "first_current_cutoff": "4992654545484161/200000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "1345977363/200000000000",
+      "Q_local_mean_QFI_lower": "392178849/1000000000000",
+      "dipole_local_mean_QFI_lower": "1464503/7812500000",
+      "Q_local_mean_WY_lower": "85721747/1000000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "8684439/250000000000",
+      "chi_dipole_minus_Q_lower": "5213/20000000000",
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 18,
+          "c": "88706365503/200000000000",
+          "lhs": "55182455852156057/1000000000000",
+          "prev_nonwin": 17
+        },
+        "static": {
+          "T": 31,
+          "c": "444136337377/1000000000000",
+          "lhs": "25608901213171577/500000000000",
+          "prev_nonwin": 30
+        },
+        "QFI": {
+          "T": 35,
+          "c": "444202701477/1000000000000",
+          "lhs": "816222463965189/15625000000",
+          "prev_nonwin": 34
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "T": "30/1",
+      "physical_L": "-32251/20000",
+      "physical_U": "-11641813/7812500",
+      "energy_magnitude_lower": "44411547/4000000000",
+      "dimer_lower": "44411547/4000000000",
+      "tetra_lower": "0/1",
+      "ground_entropy_lower": "-1966764871/62500000",
+      "dipole_F_lower": "14803849/1000000000",
+      "Q_F_lower": "44411547/1000000000",
+      "Q_M3_bound": "1690/1",
+      "dipole_M3_bound": "120416666666667/500000000000",
+      "Q_band": [
+        "706845035173/1000000000000",
+        "39014441771513/100000000000"
+      ],
+      "first_current_cutoff": "22696800001134841/1000000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "14803849/2000000000",
+      "Q_local_mean_QFI_lower": "17408521/40000000000",
+      "dipole_local_mean_QFI_lower": "105025409/500000000000",
+      "Q_local_mean_WY_lower": "24239299/250000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "8818623/250000000000",
+      "chi_dipole_minus_Q_lower": null,
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 18,
+          "c": "88706365503/200000000000",
+          "lhs": "55182455852156057/1000000000000",
+          "prev_nonwin": 17
+        },
+        "static": {
+          "T": 31,
+          "c": "444136337377/1000000000000",
+          "lhs": "25608901213171577/500000000000",
+          "prev_nonwin": 30
+        },
+        "QFI": {
+          "T": 35,
+          "c": "444202701477/1000000000000",
+          "lhs": "816222463965189/15625000000",
+          "prev_nonwin": 34
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "T": "34/1",
+      "physical_L": "-32251/20000",
+      "physical_U": "-11641813/7812500",
+      "energy_magnitude_lower": "9798270893/1000000000000",
+      "dimer_lower": "9798270893/1000000000000",
+      "tetra_lower": "0/1",
+      "ground_entropy_lower": "-2241418121/62500000",
+      "dipole_F_lower": "13064361191/1000000000000",
+      "Q_F_lower": "39193083573/1000000000000",
+      "Q_M3_bound": "372794117647059/250000000000",
+      "dipole_M3_bound": "425/2",
+      "Q_band": [
+        "8836287183/12500000000",
+        "78022488108203/200000000000"
+      ],
+      "first_current_cutoff": "25718823529731359/1000000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "1306436119/200000000000",
+      "Q_local_mean_QFI_lower": "189733223/500000000000",
+      "dipole_local_mean_QFI_lower": "45195257/250000000000",
+      "Q_local_mean_WY_lower": "1287687/15625000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "8595307/250000000000",
+      "chi_dipole_minus_Q_lower": "333739/1000000000000",
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 18,
+          "c": "88706365503/200000000000",
+          "lhs": "55182455852156057/1000000000000",
+          "prev_nonwin": 17
+        },
+        "static": {
+          "T": 31,
+          "c": "444136337377/1000000000000",
+          "lhs": "25608901213171577/500000000000",
+          "prev_nonwin": 30
+        },
+        "QFI": {
+          "T": 35,
+          "c": "444202701477/1000000000000",
+          "lhs": "816222463965189/15625000000",
+          "prev_nonwin": 34
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "T": "16/1",
+      "physical_L": "-32251/20000",
+      "physical_U": "-11641813/7812500",
+      "energy_magnitude_lower": "20779220779/1000000000000",
+      "dimer_lower": "20779220779/1000000000000",
+      "tetra_lower": "0/1",
+      "ground_entropy_lower": "-31421203/1953125",
+      "dipole_F_lower": "5541125541/200000000000",
+      "Q_F_lower": "16623376623/200000000000",
+      "Q_M3_bound": "12675/4",
+      "dipole_M3_bound": "7225/16",
+      "Q_band": [
+        "141237572719/200000000000",
+        "195253741163553/500000000000"
+      ],
+      "first_current_cutoff": "3031875000068691/250000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "3463203463/250000000000",
+      "Q_local_mean_QFI_lower": "168032899/200000000000",
+      "dipole_local_mean_QFI_lower": "421009263/1000000000000",
+      "Q_local_mean_WY_lower": "202255349/1000000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": null,
+      "chi_dipole_minus_Q_lower": null,
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 18,
+          "c": "88706365503/200000000000",
+          "lhs": "55182455852156057/1000000000000",
+          "prev_nonwin": 17
+        },
+        "static": {
+          "T": 31,
+          "c": "444136337377/1000000000000",
+          "lhs": "25608901213171577/500000000000",
+          "prev_nonwin": 30
+        },
+        "QFI": {
+          "T": 35,
+          "c": "444202701477/1000000000000",
+          "lhs": "816222463965189/15625000000",
+          "prev_nonwin": 34
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "T": "28/1",
+      "physical_L": "-32251/20000",
+      "physical_U": "-11641813/7812500",
+      "energy_magnitude_lower": "743415463/62500000000",
+      "dimer_lower": "743415463/62500000000",
+      "tetra_lower": "0/1",
+      "ground_entropy_lower": "-914719123/31250000",
+      "dipole_F_lower": "7929764939/500000000000",
+      "Q_F_lower": "23789294817/500000000000",
+      "Q_M3_bound": "905357142857143/500000000000",
+      "dipole_M3_bound": "51607142857143/200000000000",
+      "Q_band": [
+        "353403166071/500000000000",
+        "78033156218833/200000000000"
+      ],
+      "first_current_cutoff": "2648250000036981/125000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "7929764939/1000000000000",
+      "Q_local_mean_QFI_lower": "234421851/500000000000",
+      "dipole_local_mean_QFI_lower": "227693939/1000000000000",
+      "Q_local_mean_WY_lower": "2643873/25000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "4369181/125000000000",
+      "chi_dipole_minus_Q_lower": null,
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 18,
+          "c": "88706365503/200000000000",
+          "lhs": "55182455852156057/1000000000000",
+          "prev_nonwin": 17
+        },
+        "static": {
+          "T": 31,
+          "c": "444136337377/1000000000000",
+          "lhs": "25608901213171577/500000000000",
+          "prev_nonwin": 30
+        },
+        "QFI": {
+          "T": 35,
+          "c": "444202701477/1000000000000",
+          "lhs": "816222463965189/15625000000",
+          "prev_nonwin": 34
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "T": "32/1",
+      "physical_L": "-32251/20000",
+      "physical_U": "-11641813/7812500",
+      "energy_magnitude_lower": "5204944697/500000000000",
+      "dimer_lower": "5204944697/500000000000",
+      "tetra_lower": "0/1",
+      "ground_entropy_lower": "-263011437/7812500",
+      "dipole_F_lower": "6939926263/500000000000",
+      "Q_F_lower": "20819778789/500000000000",
+      "Q_M3_bound": "12675/8",
+      "dipole_M3_bound": "7225/32",
+      "Q_band": [
+        "353438357757/500000000000",
+        "97531733119187/250000000000"
+      ],
+      "first_current_cutoff": "378246093765449/15625000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "6939926263/1000000000000",
+      "Q_local_mean_QFI_lower": "40565719/100000000000",
+      "dipole_local_mean_QFI_lower": "194534101/1000000000000",
+      "Q_local_mean_WY_lower": "89236383/1000000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "35018209/1000000000000",
+      "chi_dipole_minus_Q_lower": "16051/100000000000",
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 18,
+          "c": "88706365503/200000000000",
+          "lhs": "55182455852156057/1000000000000",
+          "prev_nonwin": 17
+        },
+        "static": {
+          "T": 31,
+          "c": "444136337377/1000000000000",
+          "lhs": "25608901213171577/500000000000",
+          "prev_nonwin": 30
+        },
+        "QFI": {
+          "T": 35,
+          "c": "444202701477/1000000000000",
+          "lhs": "816222463965189/15625000000",
+          "prev_nonwin": 34
+        }
+      }
+    }
+  ],
+  "b": [
+    {
+      "id": "Heisenberg/pyrochlore_inf_S1",
+      "T": "13/1",
+      "physical_L": "-1637/1000",
+      "physical_U": "-1462948907/1000000000",
+      "energy_magnitude_lower": "23886460991/500000000000",
+      "dimer_lower": "25540275049/1000000000000",
+      "tetra_lower": "23886460991/500000000000",
+      "ground_entropy_lower": "-12819020093/1000000000",
+      "dipole_F_lower": "63697229309/1000000000000",
+      "Q_F_lower": "191091687927/1000000000000",
+      "Q_M3_bound": "3428859467307693/1000000000000",
+      "dipole_M3_bound": "474103773/1000000",
+      "Q_band": [
+        "965179764937/1000000000000",
+        "267906925395439/1000000000000"
+      ],
+      "first_current_cutoff": "1318738678451927/250000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "15924307327/500000000000",
+      "Q_local_mean_QFI_lower": "350104301/125000000000",
+      "dipole_local_mean_QFI_lower": "706914757/500000000000",
+      "Q_local_mean_WY_lower": "41558299/62500000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "2098377/40000000000",
+      "chi_dipole_minus_Q_lower": null,
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 13,
+          "c": "205246490433/250000000000",
+          "lhs": "53278704972619213/1000000000000",
+          "prev_nonwin": 12
+        },
+        "static": {
+          "T": 20,
+          "c": "244494462271/250000000000",
+          "lhs": "187771747024277/4000000000",
+          "prev_nonwin": 19
+        },
+        "QFI": {
+          "T": 22,
+          "c": "1006746959457/1000000000000",
+          "lhs": "5847186340526651/125000000000",
+          "prev_nonwin": 21
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/pyrochlore_inf_S1",
+      "T": "20/1",
+      "physical_L": "-1637/1000",
+      "physical_U": "-1462948907/1000000000",
+      "energy_magnitude_lower": "7353704623/200000000000",
+      "dimer_lower": "4159733777/250000000000",
+      "tetra_lower": "7353704623/200000000000",
+      "ground_entropy_lower": "-20509311093/1000000000",
+      "dipole_F_lower": "49024697487/1000000000000",
+      "Q_F_lower": "147074092461/1000000000000",
+      "Q_M3_bound": "1783006923/800000",
+      "dipole_M3_bound": "6163349049/20000000",
+      "Q_band": [
+        "262566145649/250000000000",
+        "30775381218563/125000000000"
+      ],
+      "first_current_cutoff": "1713422097551433/250000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "24512348743/1000000000000",
+      "Q_local_mean_QFI_lower": "2272516819/1000000000000",
+      "dipole_local_mean_QFI_lower": "276030803/250000000000",
+      "Q_local_mean_WY_lower": "31305627/62500000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "24310709/125000000000",
+      "chi_dipole_minus_Q_lower": "1080093/1000000000000",
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 13,
+          "c": "205246490433/250000000000",
+          "lhs": "53278704972619213/1000000000000",
+          "prev_nonwin": 12
+        },
+        "static": {
+          "T": 20,
+          "c": "244494462271/250000000000",
+          "lhs": "187771747024277/4000000000",
+          "prev_nonwin": 19
+        },
+        "QFI": {
+          "T": 22,
+          "c": "1006746959457/1000000000000",
+          "lhs": "5847186340526651/125000000000",
+          "prev_nonwin": 21
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/pyrochlore_inf_S1",
+      "T": "22/1",
+      "physical_L": "-1637/1000",
+      "physical_U": "-1462948907/1000000000",
+      "energy_magnitude_lower": "8597050363/250000000000",
+      "dimer_lower": "7565337001/500000000000",
+      "tetra_lower": "8597050363/250000000000",
+      "ground_entropy_lower": "-22706537093/1000000000",
+      "dipole_F_lower": "4585093527/100000000000",
+      "Q_F_lower": "13755280581/100000000000",
+      "Q_M3_bound": "2026144230681819/1000000000000",
+      "dipole_M3_bound": "560304459/2000000",
+      "Q_band": [
+        "1065274916597/1000000000000",
+        "30341738462221/125000000000"
+      ],
+      "first_current_cutoff": "7328094792863317/1000000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "4585093527/200000000000",
+      "Q_local_mean_QFI_lower": "2131005521/1000000000000",
+      "dipole_local_mean_QFI_lower": "1022318937/1000000000000",
+      "Q_local_mean_WY_lower": "458775137/1000000000000",
+      "QFI_Q_minus_dipole_lower": "468721/10000000000",
+      "WY_Q_minus_dipole_lower": "198258459/1000000000000",
+      "chi_dipole_minus_Q_lower": "3776009/1000000000000",
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 13,
+          "c": "205246490433/250000000000",
+          "lhs": "53278704972619213/1000000000000",
+          "prev_nonwin": 12
+        },
+        "static": {
+          "T": 20,
+          "c": "244494462271/250000000000",
+          "lhs": "187771747024277/4000000000",
+          "prev_nonwin": 19
+        },
+        "QFI": {
+          "T": 22,
+          "c": "1006746959457/1000000000000",
+          "lhs": "5847186340526651/125000000000",
+          "prev_nonwin": 21
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/pyrochlore_inf_S1",
+      "T": "12/1",
+      "physical_L": "-1637/1000",
+      "physical_U": "-1462948907/1000000000",
+      "energy_magnitude_lower": "49706758503/1000000000000",
+      "dimer_lower": "5529953917/200000000000",
+      "tetra_lower": "49706758503/1000000000000",
+      "ground_entropy_lower": "-11720407093/1000000000",
+      "dipole_F_lower": "16568919501/250000000000",
+      "Q_F_lower": "49706758503/250000000000",
+      "Q_M3_bound": "594335641/160000",
+      "dipole_M3_bound": "2054449683/4000000",
+      "Q_band": [
+        "945897274049/1000000000000",
+        "273368314268671/1000000000000"
+      ],
+      "first_current_cutoff": "2534866561302633/500000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "16568919501/500000000000",
+      "Q_local_mean_QFI_lower": "2865454637/1000000000000",
+      "dipole_local_mean_QFI_lower": "145269837/100000000000",
+      "Q_local_mean_WY_lower": "171559523/250000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": null,
+      "chi_dipole_minus_Q_lower": null,
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 13,
+          "c": "205246490433/250000000000",
+          "lhs": "53278704972619213/1000000000000",
+          "prev_nonwin": 12
+        },
+        "static": {
+          "T": 20,
+          "c": "244494462271/250000000000",
+          "lhs": "187771747024277/4000000000",
+          "prev_nonwin": 19
+        },
+        "QFI": {
+          "T": 22,
+          "c": "1006746959457/1000000000000",
+          "lhs": "5847186340526651/125000000000",
+          "prev_nonwin": 21
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/pyrochlore_inf_S1",
+      "T": "19/1",
+      "physical_L": "-1637/1000",
+      "physical_U": "-1462948907/1000000000",
+      "energy_magnitude_lower": "3807201021/100000000000",
+      "dimer_lower": "17511520737/1000000000000",
+      "tetra_lower": "3807201021/100000000000",
+      "ground_entropy_lower": "-19410698093/1000000000",
+      "dipole_F_lower": "50762680281/1000000000000",
+      "Q_F_lower": "152288040843/1000000000000",
+      "Q_M3_bound": "1173030870394737/500000000000",
+      "dipole_M3_bound": "40548349006579/125000000000",
+      "Q_band": [
+        "1041658432983/1000000000000",
+        "62059292924241/250000000000"
+      ],
+      "first_current_cutoff": "6619035837746371/1000000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "1269067007/50000000000",
+      "Q_local_mean_QFI_lower": "2346406613/1000000000000",
+      "dipole_local_mean_QFI_lower": "573515973/500000000000",
+      "Q_local_mean_WY_lower": "523188553/1000000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "189223551/1000000000000",
+      "chi_dipole_minus_Q_lower": null,
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 13,
+          "c": "205246490433/250000000000",
+          "lhs": "53278704972619213/1000000000000",
+          "prev_nonwin": 12
+        },
+        "static": {
+          "T": 20,
+          "c": "244494462271/250000000000",
+          "lhs": "187771747024277/4000000000",
+          "prev_nonwin": 19
+        },
+        "QFI": {
+          "T": 22,
+          "c": "1006746959457/1000000000000",
+          "lhs": "5847186340526651/125000000000",
+          "prev_nonwin": 21
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/pyrochlore_inf_S1",
+      "T": "21/1",
+      "physical_L": "-1637/1000",
+      "physical_U": "-1462948907/1000000000",
+      "energy_magnitude_lower": "35542371911/1000000000000",
+      "dimer_lower": "15849056603/1000000000000",
+      "tetra_lower": "35542371911/1000000000000",
+      "ground_entropy_lower": "-21607924093/1000000000",
+      "dipole_F_lower": "23694914607/500000000000",
+      "Q_F_lower": "71084743821/500000000000",
+      "Q_M3_bound": "424525457857143/200000000000",
+      "dipole_M3_bound": "293492811857143/1000000000000",
+      "Q_band": [
+        "5290521513/5000000000",
+        "48875775789363/200000000000"
+      ],
+      "first_current_cutoff": "56721031592279/8000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "23694914607/1000000000000",
+      "Q_local_mean_QFI_lower": "2200659337/1000000000000",
+      "dipole_local_mean_QFI_lower": "26562937/25000000000",
+      "Q_local_mean_WY_lower": "239701491/500000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "39464133/200000000000",
+      "chi_dipole_minus_Q_lower": "1375607/500000000000",
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 13,
+          "c": "205246490433/250000000000",
+          "lhs": "53278704972619213/1000000000000",
+          "prev_nonwin": 12
+        },
+        "static": {
+          "T": 20,
+          "c": "244494462271/250000000000",
+          "lhs": "187771747024277/4000000000",
+          "prev_nonwin": 19
+        },
+        "QFI": {
+          "T": 22,
+          "c": "1006746959457/1000000000000",
+          "lhs": "5847186340526651/125000000000",
+          "prev_nonwin": 21
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/checkerboard_inf_S1",
+      "T": "13/1",
+      "physical_L": "-4089/2500",
+      "physical_U": "-95418463/62500000",
+      "energy_magnitude_lower": "23886460991/500000000000",
+      "dimer_lower": "25540275049/1000000000000",
+      "tetra_lower": "23886460991/500000000000",
+      "ground_entropy_lower": "-1594409199/125000000",
+      "dipole_F_lower": "63697229309/1000000000000",
+      "Q_F_lower": "191091687927/1000000000000",
+      "Q_M3_bound": "3428859467307693/1000000000000",
+      "dipole_M3_bound": "474103773/1000000",
+      "Q_band": [
+        "965179764937/1000000000000",
+        "267906925395439/1000000000000"
+      ],
+      "first_current_cutoff": "1318738678451927/250000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "15924307327/500000000000",
+      "Q_local_mean_QFI_lower": "350104301/125000000000",
+      "dipole_local_mean_QFI_lower": "706914757/500000000000",
+      "Q_local_mean_WY_lower": "41558299/62500000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "2098377/40000000000",
+      "chi_dipole_minus_Q_lower": null,
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 13,
+          "c": "205246490433/250000000000",
+          "lhs": "53278704972619213/1000000000000",
+          "prev_nonwin": 12
+        },
+        "static": {
+          "T": 20,
+          "c": "244494462271/250000000000",
+          "lhs": "187771747024277/4000000000",
+          "prev_nonwin": 19
+        },
+        "QFI": {
+          "T": 22,
+          "c": "1006746959457/1000000000000",
+          "lhs": "5847186340526651/125000000000",
+          "prev_nonwin": 21
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/checkerboard_inf_S1",
+      "T": "20/1",
+      "physical_L": "-4089/2500",
+      "physical_U": "-95418463/62500000",
+      "energy_magnitude_lower": "7353704623/200000000000",
+      "dimer_lower": "4159733777/250000000000",
+      "tetra_lower": "7353704623/200000000000",
+      "ground_entropy_lower": "-1277847787/62500000",
+      "dipole_F_lower": "49024697487/1000000000000",
+      "Q_F_lower": "147074092461/1000000000000",
+      "Q_M3_bound": "1783006923/800000",
+      "dipole_M3_bound": "6163349049/20000000",
+      "Q_band": [
+        "262566145649/250000000000",
+        "30775381218563/125000000000"
+      ],
+      "first_current_cutoff": "1713422097551433/250000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "24512348743/1000000000000",
+      "Q_local_mean_QFI_lower": "2272516819/1000000000000",
+      "dipole_local_mean_QFI_lower": "276030803/250000000000",
+      "Q_local_mean_WY_lower": "31305627/62500000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "24310709/125000000000",
+      "chi_dipole_minus_Q_lower": "1080093/1000000000000",
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 13,
+          "c": "205246490433/250000000000",
+          "lhs": "53278704972619213/1000000000000",
+          "prev_nonwin": 12
+        },
+        "static": {
+          "T": 20,
+          "c": "244494462271/250000000000",
+          "lhs": "187771747024277/4000000000",
+          "prev_nonwin": 19
+        },
+        "QFI": {
+          "T": 22,
+          "c": "1006746959457/1000000000000",
+          "lhs": "5847186340526651/125000000000",
+          "prev_nonwin": 21
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/checkerboard_inf_S1",
+      "T": "22/1",
+      "physical_L": "-4089/2500",
+      "physical_U": "-95418463/62500000",
+      "energy_magnitude_lower": "8597050363/250000000000",
+      "dimer_lower": "7565337001/500000000000",
+      "tetra_lower": "8597050363/250000000000",
+      "ground_entropy_lower": "-353793603/15625000",
+      "dipole_F_lower": "4585093527/100000000000",
+      "Q_F_lower": "13755280581/100000000000",
+      "Q_M3_bound": "2026144230681819/1000000000000",
+      "dipole_M3_bound": "560304459/2000000",
+      "Q_band": [
+        "1065274916597/1000000000000",
+        "30341738462221/125000000000"
+      ],
+      "first_current_cutoff": "7328094792863317/1000000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "4585093527/200000000000",
+      "Q_local_mean_QFI_lower": "2131005521/1000000000000",
+      "dipole_local_mean_QFI_lower": "1022318937/1000000000000",
+      "Q_local_mean_WY_lower": "458775137/1000000000000",
+      "QFI_Q_minus_dipole_lower": "468721/10000000000",
+      "WY_Q_minus_dipole_lower": "198258459/1000000000000",
+      "chi_dipole_minus_Q_lower": "3776009/1000000000000",
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 13,
+          "c": "205246490433/250000000000",
+          "lhs": "53278704972619213/1000000000000",
+          "prev_nonwin": 12
+        },
+        "static": {
+          "T": 20,
+          "c": "244494462271/250000000000",
+          "lhs": "187771747024277/4000000000",
+          "prev_nonwin": 19
+        },
+        "QFI": {
+          "T": 22,
+          "c": "1006746959457/1000000000000",
+          "lhs": "5847186340526651/125000000000",
+          "prev_nonwin": 21
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/checkerboard_inf_S1",
+      "T": "12/1",
+      "physical_L": "-4089/2500",
+      "physical_U": "-95418463/62500000",
+      "energy_magnitude_lower": "49706758503/1000000000000",
+      "dimer_lower": "5529953917/200000000000",
+      "tetra_lower": "49706758503/1000000000000",
+      "ground_entropy_lower": "-728541287/62500000",
+      "dipole_F_lower": "16568919501/250000000000",
+      "Q_F_lower": "49706758503/250000000000",
+      "Q_M3_bound": "594335641/160000",
+      "dipole_M3_bound": "2054449683/4000000",
+      "Q_band": [
+        "945897274049/1000000000000",
+        "273368314268671/1000000000000"
+      ],
+      "first_current_cutoff": "2534866561302633/500000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "16568919501/500000000000",
+      "Q_local_mean_QFI_lower": "2865454637/1000000000000",
+      "dipole_local_mean_QFI_lower": "145269837/100000000000",
+      "Q_local_mean_WY_lower": "171559523/250000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": null,
+      "chi_dipole_minus_Q_lower": null,
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 13,
+          "c": "205246490433/250000000000",
+          "lhs": "53278704972619213/1000000000000",
+          "prev_nonwin": 12
+        },
+        "static": {
+          "T": 20,
+          "c": "244494462271/250000000000",
+          "lhs": "187771747024277/4000000000",
+          "prev_nonwin": 19
+        },
+        "QFI": {
+          "T": 22,
+          "c": "1006746959457/1000000000000",
+          "lhs": "5847186340526651/125000000000",
+          "prev_nonwin": 21
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/checkerboard_inf_S1",
+      "T": "19/1",
+      "physical_L": "-4089/2500",
+      "physical_U": "-95418463/62500000",
+      "energy_magnitude_lower": "3807201021/100000000000",
+      "dimer_lower": "17511520737/1000000000000",
+      "tetra_lower": "3807201021/100000000000",
+      "ground_entropy_lower": "-2418368949/125000000",
+      "dipole_F_lower": "50762680281/1000000000000",
+      "Q_F_lower": "152288040843/1000000000000",
+      "Q_M3_bound": "1173030870394737/500000000000",
+      "dipole_M3_bound": "40548349006579/125000000000",
+      "Q_band": [
+        "1041658432983/1000000000000",
+        "62059292924241/250000000000"
+      ],
+      "first_current_cutoff": "6619035837746371/1000000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "1269067007/50000000000",
+      "Q_local_mean_QFI_lower": "2346406613/1000000000000",
+      "dipole_local_mean_QFI_lower": "573515973/500000000000",
+      "Q_local_mean_WY_lower": "523188553/1000000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "189223551/1000000000000",
+      "chi_dipole_minus_Q_lower": null,
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 13,
+          "c": "205246490433/250000000000",
+          "lhs": "53278704972619213/1000000000000",
+          "prev_nonwin": 12
+        },
+        "static": {
+          "T": 20,
+          "c": "244494462271/250000000000",
+          "lhs": "187771747024277/4000000000",
+          "prev_nonwin": 19
+        },
+        "QFI": {
+          "T": 22,
+          "c": "1006746959457/1000000000000",
+          "lhs": "5847186340526651/125000000000",
+          "prev_nonwin": 21
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/checkerboard_inf_S1",
+      "T": "21/1",
+      "physical_L": "-4089/2500",
+      "physical_U": "-95418463/62500000",
+      "energy_magnitude_lower": "35542371911/1000000000000",
+      "dimer_lower": "15849056603/1000000000000",
+      "tetra_lower": "35542371911/1000000000000",
+      "ground_entropy_lower": "-2693022199/125000000",
+      "dipole_F_lower": "23694914607/500000000000",
+      "Q_F_lower": "71084743821/500000000000",
+      "Q_M3_bound": "424525457857143/200000000000",
+      "dipole_M3_bound": "293492811857143/1000000000000",
+      "Q_band": [
+        "5290521513/5000000000",
+        "48875775789363/200000000000"
+      ],
+      "first_current_cutoff": "56721031592279/8000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "23694914607/1000000000000",
+      "Q_local_mean_QFI_lower": "2200659337/1000000000000",
+      "dipole_local_mean_QFI_lower": "26562937/25000000000",
+      "Q_local_mean_WY_lower": "239701491/500000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "39464133/200000000000",
+      "chi_dipole_minus_Q_lower": "1375607/500000000000",
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 13,
+          "c": "205246490433/250000000000",
+          "lhs": "53278704972619213/1000000000000",
+          "prev_nonwin": 12
+        },
+        "static": {
+          "T": 20,
+          "c": "244494462271/250000000000",
+          "lhs": "187771747024277/4000000000",
+          "prev_nonwin": 19
+        },
+        "QFI": {
+          "T": 22,
+          "c": "1006746959457/1000000000000",
+          "lhs": "5847186340526651/125000000000",
+          "prev_nonwin": 21
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "T": "17/1",
+      "physical_L": "-32251/20000",
+      "physical_U": "-11641813/7812500",
+      "energy_magnitude_lower": "3912543153/200000000000",
+      "dimer_lower": "3912543153/200000000000",
+      "tetra_lower": "0/1",
+      "ground_entropy_lower": "-2148283617/125000000",
+      "dipole_F_lower": "1304181051/50000000000",
+      "Q_F_lower": "3912543153/50000000000",
+      "Q_M3_bound": "524413800882353/200000000000",
+      "dipole_M3_bound": "45318743007353/125000000000",
+      "Q_band": [
+        "141258522151/200000000000",
+        "36610653904717/100000000000"
+      ],
+      "first_current_cutoff": "2576329411797289/200000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "1304181051/100000000000",
+      "Q_local_mean_QFI_lower": "420287689/500000000000",
+      "dipole_local_mean_QFI_lower": "425157577/1000000000000",
+      "Q_local_mean_WY_lower": "200360221/1000000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "856889/100000000000",
+      "chi_dipole_minus_Q_lower": null,
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 17,
+          "c": "88684311469/200000000000",
+          "lhs": "49209150747986191/1000000000000",
+          "prev_nonwin": 16
+        },
+        "static": {
+          "T": 29,
+          "c": "11102310231/25000000000",
+          "lhs": "44817805940594059/1000000000000",
+          "prev_nonwin": 28
+        },
+        "QFI": {
+          "T": 33,
+          "c": "17766901193/40000000000",
+          "lhs": "46435572958091159/1000000000000",
+          "prev_nonwin": 32
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "T": "29/1",
+      "physical_L": "-32251/20000",
+      "physical_U": "-11641813/7812500",
+      "energy_magnitude_lower": "5742574257/500000000000",
+      "dimer_lower": "5742574257/500000000000",
+      "tetra_lower": "0/1",
+      "ground_entropy_lower": "-3796203117/125000000",
+      "dipole_F_lower": "15313531353/1000000000000",
+      "Q_F_lower": "45940594059/1000000000000",
+      "Q_M3_bound": "153707493362069/100000000000",
+      "dipole_M3_bound": "8501171102069/40000000000",
+      "Q_band": [
+        "706826683417/1000000000000",
+        "182914955918057/500000000000"
+      ],
+      "first_current_cutoff": "21941379310538707/1000000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "1914191419/250000000000",
+      "Q_local_mean_QFI_lower": "478821471/1000000000000",
+      "dipole_local_mean_QFI_lower": "233240989/1000000000000",
+      "Q_local_mean_WY_lower": "106051283/1000000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "40044683/1000000000000",
+      "chi_dipole_minus_Q_lower": "16429/1000000000000",
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 17,
+          "c": "88684311469/200000000000",
+          "lhs": "49209150747986191/1000000000000",
+          "prev_nonwin": 16
+        },
+        "static": {
+          "T": 29,
+          "c": "11102310231/25000000000",
+          "lhs": "44817805940594059/1000000000000",
+          "prev_nonwin": 28
+        },
+        "QFI": {
+          "T": 33,
+          "c": "17766901193/40000000000",
+          "lhs": "46435572958091159/1000000000000",
+          "prev_nonwin": 32
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "T": "33/1",
+      "physical_L": "-32251/20000",
+      "physical_U": "-11641813/7812500",
+      "energy_magnitude_lower": "10094830223/1000000000000",
+      "dimer_lower": "10094830223/1000000000000",
+      "tetra_lower": "0/1",
+      "ground_entropy_lower": "-4345509617/125000000",
+      "dipole_F_lower": "13459773631/1000000000000",
+      "Q_F_lower": "40379320893/1000000000000",
+      "Q_M3_bound": "675381410227273/500000000000",
+      "dipole_M3_bound": "186768153/1000000",
+      "Q_band": [
+        "141378088267/200000000000",
+        "182898457920751/500000000000"
+      ],
+      "first_current_cutoff": "4992654545484161/200000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "1345977363/200000000000",
+      "Q_local_mean_QFI_lower": "41533453/100000000000",
+      "dipole_local_mean_QFI_lower": "99682817/500000000000",
+      "Q_local_mean_WY_lower": "89510337/1000000000000",
+      "QFI_Q_minus_dipole_lower": "3731301/500000000000",
+      "WY_Q_minus_dipole_lower": "19263173/500000000000",
+      "chi_dipole_minus_Q_lower": "7469/15625000000",
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 17,
+          "c": "88684311469/200000000000",
+          "lhs": "49209150747986191/1000000000000",
+          "prev_nonwin": 16
+        },
+        "static": {
+          "T": 29,
+          "c": "11102310231/25000000000",
+          "lhs": "44817805940594059/1000000000000",
+          "prev_nonwin": 28
+        },
+        "QFI": {
+          "T": 33,
+          "c": "17766901193/40000000000",
+          "lhs": "46435572958091159/1000000000000",
+          "prev_nonwin": 32
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "T": "30/1",
+      "physical_L": "-32251/20000",
+      "physical_U": "-11641813/7812500",
+      "energy_magnitude_lower": "44411547/4000000000",
+      "dimer_lower": "44411547/4000000000",
+      "tetra_lower": "0/1",
+      "ground_entropy_lower": "-1966764871/62500000",
+      "dipole_F_lower": "14803849/1000000000",
+      "Q_F_lower": "44411547/1000000000",
+      "Q_M3_bound": "594335641/400000",
+      "dipole_M3_bound": "2054449683/10000000",
+      "Q_band": [
+        "706845035173/1000000000000",
+        "91455103456511/250000000000"
+      ],
+      "first_current_cutoff": "22696800001134841/1000000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "14803849/2000000000",
+      "Q_local_mean_QFI_lower": "461419331/1000000000000",
+      "dipole_local_mean_QFI_lower": "223955207/1000000000000",
+      "Q_local_mean_WY_lower": "6344203/62500000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "1244517/31250000000",
+      "chi_dipole_minus_Q_lower": "96859/500000000000",
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 17,
+          "c": "88684311469/200000000000",
+          "lhs": "49209150747986191/1000000000000",
+          "prev_nonwin": 16
+        },
+        "static": {
+          "T": 29,
+          "c": "11102310231/25000000000",
+          "lhs": "44817805940594059/1000000000000",
+          "prev_nonwin": 28
+        },
+        "QFI": {
+          "T": 33,
+          "c": "17766901193/40000000000",
+          "lhs": "46435572958091159/1000000000000",
+          "prev_nonwin": 32
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "T": "34/1",
+      "physical_L": "-32251/20000",
+      "physical_U": "-11641813/7812500",
+      "energy_magnitude_lower": "9798270893/1000000000000",
+      "dimer_lower": "9798270893/1000000000000",
+      "tetra_lower": "0/1",
+      "ground_entropy_lower": "-2241418121/62500000",
+      "dipole_F_lower": "13064361191/1000000000000",
+      "Q_F_lower": "39193083573/1000000000000",
+      "Q_M3_bound": "1311034502205883/1000000000000",
+      "dipole_M3_bound": "45318743007353/250000000000",
+      "Q_band": [
+        "8836287183/12500000000",
+        "365790430305747/1000000000000"
+      ],
+      "first_current_cutoff": "25718823529731359/1000000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "1306436119/200000000000",
+      "Q_local_mean_QFI_lower": "12553691/31250000000",
+      "dipole_local_mean_QFI_lower": "192104613/1000000000000",
+      "Q_local_mean_WY_lower": "8598063/100000000000",
+      "QFI_Q_minus_dipole_lower": "3494439/200000000000",
+      "WY_Q_minus_dipole_lower": "3794989/100000000000",
+      "chi_dipole_minus_Q_lower": "260483/500000000000",
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 17,
+          "c": "88684311469/200000000000",
+          "lhs": "49209150747986191/1000000000000",
+          "prev_nonwin": 16
+        },
+        "static": {
+          "T": 29,
+          "c": "11102310231/25000000000",
+          "lhs": "44817805940594059/1000000000000",
+          "prev_nonwin": 28
+        },
+        "QFI": {
+          "T": 33,
+          "c": "17766901193/40000000000",
+          "lhs": "46435572958091159/1000000000000",
+          "prev_nonwin": 32
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "T": "16/1",
+      "physical_L": "-32251/20000",
+      "physical_U": "-11641813/7812500",
+      "energy_magnitude_lower": "20779220779/1000000000000",
+      "dimer_lower": "20779220779/1000000000000",
+      "tetra_lower": "0/1",
+      "ground_entropy_lower": "-31421203/1953125",
+      "dipole_F_lower": "5541125541/200000000000",
+      "Q_F_lower": "16623376623/200000000000",
+      "Q_M3_bound": "1783006923/640000",
+      "dipole_M3_bound": "6163349049/16000000",
+      "Q_band": [
+        "141237572719/200000000000",
+        "366160842755867/1000000000000"
+      ],
+      "first_current_cutoff": "3031875000068691/250000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "3463203463/250000000000",
+      "Q_local_mean_QFI_lower": "894422537/1000000000000",
+      "dipole_local_mean_QFI_lower": "4535261/10000000000",
+      "Q_local_mean_WY_lower": "214280153/1000000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": null,
+      "chi_dipole_minus_Q_lower": null,
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 17,
+          "c": "88684311469/200000000000",
+          "lhs": "49209150747986191/1000000000000",
+          "prev_nonwin": 16
+        },
+        "static": {
+          "T": 29,
+          "c": "11102310231/25000000000",
+          "lhs": "44817805940594059/1000000000000",
+          "prev_nonwin": 28
+        },
+        "QFI": {
+          "T": 33,
+          "c": "17766901193/40000000000",
+          "lhs": "46435572958091159/1000000000000",
+          "prev_nonwin": 32
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "T": "28/1",
+      "physical_L": "-32251/20000",
+      "physical_U": "-11641813/7812500",
+      "energy_magnitude_lower": "743415463/62500000000",
+      "dimer_lower": "743415463/62500000000",
+      "tetra_lower": "0/1",
+      "ground_entropy_lower": "-914719123/31250000",
+      "dipole_F_lower": "7929764939/500000000000",
+      "Q_F_lower": "23789294817/500000000000",
+      "Q_M3_bound": "795985233482143/500000000000",
+      "dipole_M3_bound": "110059804446429/500000000000",
+      "Q_band": [
+        "353403166071/500000000000",
+        "91460111320141/250000000000"
+      ],
+      "first_current_cutoff": "2648250000036981/125000000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "7929764939/1000000000000",
+      "Q_local_mean_QFI_lower": "62177879/125000000000",
+      "dipole_local_mean_QFI_lower": "243164487/1000000000000",
+      "Q_local_mean_WY_lower": "3466049/31250000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "8022419/200000000000",
+      "chi_dipole_minus_Q_lower": null,
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 17,
+          "c": "88684311469/200000000000",
+          "lhs": "49209150747986191/1000000000000",
+          "prev_nonwin": 16
+        },
+        "static": {
+          "T": 29,
+          "c": "11102310231/25000000000",
+          "lhs": "44817805940594059/1000000000000",
+          "prev_nonwin": 28
+        },
+        "QFI": {
+          "T": 33,
+          "c": "17766901193/40000000000",
+          "lhs": "46435572958091159/1000000000000",
+          "prev_nonwin": 32
+        }
+      }
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "T": "32/1",
+      "physical_L": "-32251/20000",
+      "physical_U": "-11641813/7812500",
+      "energy_magnitude_lower": "5204944697/500000000000",
+      "dimer_lower": "5204944697/500000000000",
+      "tetra_lower": "0/1",
+      "ground_entropy_lower": "-263011437/7812500",
+      "dipole_F_lower": "6939926263/500000000000",
+      "Q_F_lower": "20819778789/500000000000",
+      "Q_M3_bound": "1783006923/1280000",
+      "dipole_M3_bound": "6163349049/32000000",
+      "Q_band": [
+        "353438357757/500000000000",
+        "11431375585157/31250000000"
+      ],
+      "first_current_cutoff": "378246093765449/15625000000",
+      "cutoff_strict": true,
+      "band_minus_total_dipole_F_lower": "6939926263/1000000000000",
+      "Q_local_mean_QFI_lower": "429769979/1000000000000",
+      "dipole_local_mean_QFI_lower": "103533247/500000000000",
+      "Q_local_mean_WY_lower": "18652177/200000000000",
+      "QFI_Q_minus_dipole_lower": null,
+      "WY_Q_minus_dipole_lower": "39042711/1000000000000",
+      "chi_dipole_minus_Q_lower": "414029/1000000000000",
+      "uniform_all_higher_T": {
+        "WY": {
+          "T": 17,
+          "c": "88684311469/200000000000",
+          "lhs": "49209150747986191/1000000000000",
+          "prev_nonwin": 16
+        },
+        "static": {
+          "T": 29,
+          "c": "11102310231/25000000000",
+          "lhs": "44817805940594059/1000000000000",
+          "prev_nonwin": 28
+        },
+        "QFI": {
+          "T": 33,
+          "c": "17766901193/40000000000",
+          "lhs": "46435572958091159/1000000000000",
+          "prev_nonwin": 32
+        }
+      }
+    }
+  ],
+  "compare": [
+    {
+      "id": "Heisenberg/pyrochlore_inf_S1",
+      "T": "13/1",
+      "old": {
+        "QFI": null,
+        "WY": "15994631/1000000000000",
+        "chi": null
+      },
+      "new": {
+        "QFI": null,
+        "WY": "2098377/40000000000",
+        "chi": null
+      },
+      "newRescue": []
+    },
+    {
+      "id": "Heisenberg/pyrochlore_inf_S1",
+      "T": "20/1",
+      "old": {
+        "QFI": null,
+        "WY": "42978557/250000000000",
+        "chi": null
+      },
+      "new": {
+        "QFI": null,
+        "WY": "24310709/125000000000",
+        "chi": "1080093/1000000000000"
+      },
+      "newRescue": [
+        "chi_dipole_minus_Q_lower"
+      ]
+    },
+    {
+      "id": "Heisenberg/pyrochlore_inf_S1",
+      "T": "22/1",
+      "old": {
+        "QFI": null,
+        "WY": "178898507/1000000000000",
+        "chi": "1062693/500000000000"
+      },
+      "new": {
+        "QFI": "468721/10000000000",
+        "WY": "198258459/1000000000000",
+        "chi": "3776009/1000000000000"
+      },
+      "newRescue": [
+        "QFI_Q_minus_dipole_lower"
+      ]
+    },
+    {
+      "id": "Heisenberg/pyrochlore_inf_S1",
+      "T": "12/1",
+      "old": {
+        "QFI": null,
+        "WY": null,
+        "chi": null
+      },
+      "new": {
+        "QFI": null,
+        "WY": null,
+        "chi": null
+      },
+      "newRescue": []
+    },
+    {
+      "id": "Heisenberg/pyrochlore_inf_S1",
+      "T": "19/1",
+      "old": {
+        "QFI": null,
+        "WY": "164890363/1000000000000",
+        "chi": null
+      },
+      "new": {
+        "QFI": null,
+        "WY": "189223551/1000000000000",
+        "chi": null
+      },
+      "newRescue": []
+    },
+    {
+      "id": "Heisenberg/pyrochlore_inf_S1",
+      "T": "21/1",
+      "old": {
+        "QFI": null,
+        "WY": "44101839/250000000000",
+        "chi": "668331/1000000000000"
+      },
+      "new": {
+        "QFI": null,
+        "WY": "39464133/200000000000",
+        "chi": "1375607/500000000000"
+      },
+      "newRescue": []
+    },
+    {
+      "id": "Heisenberg/checkerboard_inf_S1",
+      "T": "13/1",
+      "old": {
+        "QFI": null,
+        "WY": "15994631/1000000000000",
+        "chi": null
+      },
+      "new": {
+        "QFI": null,
+        "WY": "2098377/40000000000",
+        "chi": null
+      },
+      "newRescue": []
+    },
+    {
+      "id": "Heisenberg/checkerboard_inf_S1",
+      "T": "20/1",
+      "old": {
+        "QFI": null,
+        "WY": "42978557/250000000000",
+        "chi": null
+      },
+      "new": {
+        "QFI": null,
+        "WY": "24310709/125000000000",
+        "chi": "1080093/1000000000000"
+      },
+      "newRescue": [
+        "chi_dipole_minus_Q_lower"
+      ]
+    },
+    {
+      "id": "Heisenberg/checkerboard_inf_S1",
+      "T": "22/1",
+      "old": {
+        "QFI": null,
+        "WY": "178898507/1000000000000",
+        "chi": "1062693/500000000000"
+      },
+      "new": {
+        "QFI": "468721/10000000000",
+        "WY": "198258459/1000000000000",
+        "chi": "3776009/1000000000000"
+      },
+      "newRescue": [
+        "QFI_Q_minus_dipole_lower"
+      ]
+    },
+    {
+      "id": "Heisenberg/checkerboard_inf_S1",
+      "T": "12/1",
+      "old": {
+        "QFI": null,
+        "WY": null,
+        "chi": null
+      },
+      "new": {
+        "QFI": null,
+        "WY": null,
+        "chi": null
+      },
+      "newRescue": []
+    },
+    {
+      "id": "Heisenberg/checkerboard_inf_S1",
+      "T": "19/1",
+      "old": {
+        "QFI": null,
+        "WY": "164890363/1000000000000",
+        "chi": null
+      },
+      "new": {
+        "QFI": null,
+        "WY": "189223551/1000000000000",
+        "chi": null
+      },
+      "newRescue": []
+    },
+    {
+      "id": "Heisenberg/checkerboard_inf_S1",
+      "T": "21/1",
+      "old": {
+        "QFI": null,
+        "WY": "44101839/250000000000",
+        "chi": "668331/1000000000000"
+      },
+      "new": {
+        "QFI": null,
+        "WY": "39464133/200000000000",
+        "chi": "1375607/500000000000"
+      },
+      "newRescue": []
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "T": "17/1",
+      "old": {
+        "QFI": null,
+        "WY": null,
+        "chi": null
+      },
+      "new": {
+        "QFI": null,
+        "WY": "856889/100000000000",
+        "chi": null
+      },
+      "newRescue": [
+        "WY_Q_minus_dipole_lower"
+      ]
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "T": "29/1",
+      "old": {
+        "QFI": null,
+        "WY": "35201673/1000000000000",
+        "chi": null
+      },
+      "new": {
+        "QFI": null,
+        "WY": "40044683/1000000000000",
+        "chi": "16429/1000000000000"
+      },
+      "newRescue": [
+        "chi_dipole_minus_Q_lower"
+      ]
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "T": "33/1",
+      "old": {
+        "QFI": null,
+        "WY": "8684439/250000000000",
+        "chi": "5213/20000000000"
+      },
+      "new": {
+        "QFI": "3731301/500000000000",
+        "WY": "19263173/500000000000",
+        "chi": "7469/15625000000"
+      },
+      "newRescue": [
+        "QFI_Q_minus_dipole_lower"
+      ]
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "T": "30/1",
+      "old": {
+        "QFI": null,
+        "WY": "8818623/250000000000",
+        "chi": null
+      },
+      "new": {
+        "QFI": null,
+        "WY": "1244517/31250000000",
+        "chi": "96859/500000000000"
+      },
+      "newRescue": [
+        "chi_dipole_minus_Q_lower"
+      ]
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "T": "34/1",
+      "old": {
+        "QFI": null,
+        "WY": "8595307/250000000000",
+        "chi": "333739/1000000000000"
+      },
+      "new": {
+        "QFI": "3494439/200000000000",
+        "WY": "3794989/100000000000",
+        "chi": "260483/500000000000"
+      },
+      "newRescue": [
+        "QFI_Q_minus_dipole_lower"
+      ]
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "T": "16/1",
+      "old": {
+        "QFI": null,
+        "WY": null,
+        "chi": null
+      },
+      "new": {
+        "QFI": null,
+        "WY": null,
+        "chi": null
+      },
+      "newRescue": []
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "T": "28/1",
+      "old": {
+        "QFI": null,
+        "WY": "4369181/125000000000",
+        "chi": null
+      },
+      "new": {
+        "QFI": null,
+        "WY": "8022419/200000000000",
+        "chi": null
+      },
+      "newRescue": []
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "T": "32/1",
+      "old": {
+        "QFI": null,
+        "WY": "35018209/1000000000000",
+        "chi": "16051/100000000000"
+      },
+      "new": {
+        "QFI": null,
+        "WY": "39042711/1000000000000",
+        "chi": "414029/1000000000000"
+      },
+      "newRescue": []
+    }
+  ]
+}

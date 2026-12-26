@@ -1,0 +1,14 @@
+{
+  "Q_local_mean_QFI_lower": 39,
+  "dipole_local_mean_QFI_lower": 39,
+  "Q_local_mean_WY_lower": 39,
+  "QFI_Q_minus_dipole_lower": 3,
+  "WY_Q_minus_dipole_lower": 11,
+  "chi_dipole_minus_Q_lower": 6,
+  "Q_M3_bound": 39,
+  "dipole_M3_bound": 39,
+  "band": 39,
+  "uniformSame": true,
+  "controls": 20,
+  "rescues": 9
+}

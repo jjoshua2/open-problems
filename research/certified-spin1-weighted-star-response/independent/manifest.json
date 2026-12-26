@@ -1,0 +1,23 @@
+{
+  "status": "independent PASS",
+  "author": "acb8f82c524f553f90a1d250541de29647617648",
+  "helper": "4aa59484647bd5dd34da6d2b95a3939df648b3ff",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "559258911a1ef49de847260f5ffba94cca7fc476",
+    "alternate.js": "5d7f92d6933a59153f944775c2d2f3b8d7a74c00",
+    "alternate-results.json": "d4931184e7630f6a922a23bea01c238f4a06ba0d",
+    "source.json": "282545a48e633797283478e34e5d80dcd07b86ea",
+    "author-replay.json": "18e3dcec05a55831afa2c5059bb5e082244b208d"
+  },
+  "counts": {
+    "literalSignedRows": 17496,
+    "outer27Both": 2,
+    "graphs": 9,
+    "endpointChecks": 2714,
+    "oldNewRows": 118,
+    "thresholds": 18,
+    "sourceMatches": 6,
+    "originalUniform": 36,
+    "signRescues": 9
+  }
+}

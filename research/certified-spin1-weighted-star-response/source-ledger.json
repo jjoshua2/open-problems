@@ -1,0 +1,48 @@
+{
+  "out": [
+    {
+      "id": "Heisenberg/pyrochlore_inf_S1",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "01d13f6993f650371be90c57fb622f8605c7de65",
+      "match": true
+    },
+    {
+      "id": "Heisenberg/pyrochlore_inf_S1",
+      "ref": "main",
+      "sha": "01d13f6993f650371be90c57fb622f8605c7de65",
+      "match": true
+    },
+    {
+      "id": "Heisenberg/checkerboard_inf_S1",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "b619bb83ff09dbea46552ccc28da0336684da25c",
+      "match": true
+    },
+    {
+      "id": "Heisenberg/checkerboard_inf_S1",
+      "ref": "main",
+      "sha": "b619bb83ff09dbea46552ccc28da0336684da25c",
+      "match": true
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "4b4cfb33df5f4ef9412ed21ffb994160689e5162",
+      "match": true
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf_S1",
+      "ref": "main",
+      "sha": "4b4cfb33df5f4ef9412ed21ffb994160689e5162",
+      "match": true
+    }
+  ],
+  "ledgerSha": "c6833a9bbbe98d4ddfe08299891805bb2b671776",
+  "lines": [
+    "| Heisenberg/checkerboard_inf_S1 | -4089/2500 = -1.6356 | -95418463/62500000 = -1.526695408 | [-4089/625,-95418463/15625000] | -1.5339 |",
+    "| Heisenberg/crossedruby_inf_S1 | -32251/20000 = -1.61255 | -11641813/7812500 = -1.490152064 | [-32251/5000,-5.960608256] | -1.49 |",
+    "| Heisenberg/pyrochlore_inf_S1 | -1637/1000 = -1.637 | -1462948907/1000000000 = -1.462948907 | [-1637/250,-5.851795628] | -1.490 | 01d13f6993f650371be90c57fb622f8605c7de65 |",
+    "Actual `Heisenberg/crossedruby_inf` and `Heisenberg/crossedruby_inf_S1`, official blobs c1c0c980b64033ddc8a6827650b743076d248ec4 and 4b4cfb33df5f4ef9412ed21ffb994160689e5162. 24-spin four-ring cluster normalized nonorthogonal integer contraction and fixed Mz/spin inversion, cross-tile expectations zero exactly; independent 864-spin torus 2592-bond geometry and arbitrary-precision exact replay agree with independently reconstructed 230-bit CRT and directed FP enclosures. Existing exact lower retained. Six-ring all-spin Marshall floor −.467129273/−1.436237197 means every true ground-energy sequence has summed inter-ring exchange per site ≤−.009041480/−.019149064 respectively; excludes independent zero-local-moment ring products, not other phases. Nominal linked-cluster estimates are lower but not rigorous closures. [Proof, source witness, independent audit and negative screens](research/certified-crossedruby-tdl-upper). Research-only no competitive numerical submission. Coverage 50/50 actual TDL, 41 two-sided, 9 lower-only, not official score count.",
+    "[Author and independent exact proof](research/certified-pyrochlore-s1-noncommuting-quartic-gauges/INDEPENDENT_AUDIT.md). Actual source `Heisenberg/pyrochlore_inf_S1` at pinned and live blob `01d13f6993f650371be90c57fb622f8605c7de65`. The independently reproduced outward lower is **−1637/1000** physical S·S/site (raw Pauli factor four: −1637/250), replacing historical −3293/2000 by +0.0095/site; the exact upper remains −1462948907/1000000000, and the nominal extrapolation −1.490 remains a comparator, not proof. Typed translated-zero symmetrized quartic gauge cancellations and full spin-sector coverage are verified on actual periodic geometry with exact rounded Gram residual positivity, then transferred on compatible growing tori. This is not an overall literature record: Kránitz and Penc [arXiv:2601.07800v1](https://arxiv.org/html/2601.07800v1), Table 1 and §V.4, report a stronger numerical Crown Anderson lower −1.632985(8), which we have not independently outward-certified. All numerical/rounding and checkerboard typed-nullspace nonwins are archived; no phase or finite-catalogue inference."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "replay": {
+    "base": {
+      "local": 39,
+      "cutoff_strict": 39,
+      "QFI_order": 3,
+      "WY_order": 11,
+      "chi_order": 6,
+      "uniform_positive": 9,
+      "uniform_nonwins": 27
+    },
+    "up": {
+      "local": 39,
+      "cutoff_strict": 39,
+      "QFI_order": 3,
+      "WY_order": 11,
+      "chi_order": 6,
+      "uniform_positive": 9,
+      "uniform_nonwins": 27
+    },
+    "controlA": 20,
+    "controlB": 20
+  },
+  "controls": {
+    "genericV3": true,
+    "zeroWeightRejected": true,
+    "zeroCutRejected": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "scope": "Author exact weighted full spin1 star response refinement peer pending",
+  "files": {
+    "README.md": "d4e300ae1ff67a71913fe5d3c338837e79a96a44",
+    "star-matrix-weight.js": "503e554e7f85c222636fa7ab3bc9446b0bd70985",
+    "signed-check-results.json": "b9a2aa86c729fcf2fcd14420f7ac7936e0a96b82",
+    "updated-verify.js": "97e8798f86aab4ad6bf3910f9df83f0c21cefc70",
+    "updated-rows.json": "0da8b6c1fc6319b54fd02df959504668f5ecda53",
+    "matched-counts.json": "25c7a355f03c25929eb1ea51d5dd025b785784a6",
+    "threshold-controls.json": "49e342bd0c728c2615a7b20bc1cd7c9bcff7fa42",
+    "source-ledger.json": "7af972ca06c822db488d15b330403b00875fc82d",
+    "dependencies.json": "665221434e762beafe061d801be00a75c9e66cb7",
+    "w-D-B.json": "c6de6b68fcb2a78cde46a996ada6ab9c4f1074af",
+    "w-D-C.json": "5193413195d216a9c334ee6b538cd2198d9d8388",
+    "w-Q-B.json": "af5d60e1af8cd9b8fceec7453db25a58968494d9",
+    "w-Q-C.json": "1165b51875faeb630d6a5be16cc8898d7e7b722b"
+  }
+}

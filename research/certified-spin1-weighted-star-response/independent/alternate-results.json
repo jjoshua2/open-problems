@@ -1,0 +1,408 @@
+{
+  "matrix": {
+    "D": {
+      "N": 2187,
+      "H": {
+        "nnz": 12840,
+        "max": 12
+      },
+      "A": {
+        "nnz": 11664,
+        "max": 12
+      },
+      "B": {
+        "nnz": 30844,
+        "max": 72
+      },
+      "C": {
+        "nnz": 122403,
+        "max": 888
+      },
+      "Bcuts": [
+        {
+          "sign": -1,
+          "cut": "42507",
+          "minSlack": "5540526",
+          "rows": 2187
+        },
+        {
+          "sign": 1,
+          "cut": "42507",
+          "minSlack": "5540526",
+          "rows": 2187
+        }
+      ],
+      "Ccuts": [
+        {
+          "sign": -1,
+          "cut": "346210",
+          "minSlack": "41758330",
+          "rows": 2187
+        },
+        {
+          "sign": 1,
+          "cut": "338317",
+          "minSlack": "36199919",
+          "rows": 2187
+        }
+      ],
+      "outer": {
+        "N": 27,
+        "outerNorm": 2
+      }
+    },
+    "Q": {
+      "N": 2187,
+      "H": {
+        "nnz": 12840,
+        "max": 12
+      },
+      "A": {
+        "nnz": 11664,
+        "max": 12
+      },
+      "B": {
+        "nnz": 53341,
+        "max": 156
+      },
+      "C": {
+        "nnz": 122403,
+        "max": 3120
+      },
+      "Bcuts": [
+        {
+          "sign": -1,
+          "cut": "85895",
+          "minSlack": "9870050",
+          "rows": 2187
+        },
+        {
+          "sign": 1,
+          "cut": "85109",
+          "minSlack": "10968767",
+          "rows": 2187
+        }
+      ],
+      "Ccuts": [
+        {
+          "sign": -1,
+          "cut": "1162634",
+          "minSlack": "122960714",
+          "rows": 2187
+        },
+        {
+          "sign": 1,
+          "cut": "1154496",
+          "minSlack": "117437568",
+          "rows": 2187
+        }
+      ],
+      "outer": {
+        "N": 27,
+        "outerNorm": 2
+      }
+    }
+  },
+  "geometry": [
+    {
+      "tag": "checkerboard",
+      "l": 4,
+      "N": 16,
+      "matching": 8,
+      "tetra": 8,
+      "partition": 4,
+      "minInner": 6,
+      "maxOuter": 18
+    },
+    {
+      "tag": "crossedruby",
+      "l": 4,
+      "N": 96,
+      "matching": 48,
+      "tetra": 48,
+      "partition": 0,
+      "minInner": 7,
+      "maxOuter": 16
+    },
+    {
+      "tag": "pyrochlore",
+      "l": 4,
+      "N": 256,
+      "matching": 128,
+      "tetra": 128,
+      "partition": 64,
+      "minInner": 6,
+      "maxOuter": 18
+    },
+    {
+      "tag": "checkerboard",
+      "l": 6,
+      "N": 36,
+      "matching": 18,
+      "tetra": 18,
+      "partition": 9,
+      "minInner": 6,
+      "maxOuter": 18
+    },
+    {
+      "tag": "crossedruby",
+      "l": 6,
+      "N": 216,
+      "matching": 108,
+      "tetra": 108,
+      "partition": 0,
+      "minInner": 7,
+      "maxOuter": 16
+    },
+    {
+      "tag": "pyrochlore",
+      "l": 6,
+      "N": 864,
+      "matching": 432,
+      "tetra": 432,
+      "partition": 216,
+      "minInner": 6,
+      "maxOuter": 18
+    },
+    {
+      "tag": "checkerboard",
+      "l": 8,
+      "N": 64,
+      "matching": 32,
+      "tetra": 32,
+      "partition": 16,
+      "minInner": 6,
+      "maxOuter": 18
+    },
+    {
+      "tag": "crossedruby",
+      "l": 8,
+      "N": 384,
+      "matching": 192,
+      "tetra": 192,
+      "partition": 0,
+      "minInner": 7,
+      "maxOuter": 16
+    },
+    {
+      "tag": "pyrochlore",
+      "l": 8,
+      "N": 2048,
+      "matching": 1024,
+      "tetra": 1024,
+      "partition": 512,
+      "minInner": 6,
+      "maxOuter": 18
+    }
+  ],
+  "thermal": {
+    "stats": {
+      "rows": 118,
+      "endpoints": 2714,
+      "thresholds": [
+        {
+          "key": "old Heisenberg/pyrochlore_inf_S1 WY",
+          "T": 13,
+          "margin": "2578704972619213/1000000000000",
+          "prevMargin": "-1797577505036829/250000000000"
+        },
+        {
+          "key": "old Heisenberg/pyrochlore_inf_S1 static",
+          "T": 21,
+          "margin": "1847615437150449/1000000000000",
+          "prevMargin": "-15028252975723/4000000000"
+        },
+        {
+          "key": "old Heisenberg/pyrochlore_inf_S1 QFI",
+          "T": 23,
+          "margin": "268147508207651/250000000000",
+          "prevMargin": "-490313659473349/125000000000"
+        },
+        {
+          "key": "old Heisenberg/checkerboard_inf_S1 WY",
+          "T": 13,
+          "margin": "2578704972619213/1000000000000",
+          "prevMargin": "-1797577505036829/250000000000"
+        },
+        {
+          "key": "old Heisenberg/checkerboard_inf_S1 static",
+          "T": 21,
+          "margin": "1847615437150449/1000000000000",
+          "prevMargin": "-15028252975723/4000000000"
+        },
+        {
+          "key": "old Heisenberg/checkerboard_inf_S1 QFI",
+          "T": 23,
+          "margin": "268147508207651/250000000000",
+          "prevMargin": "-490313659473349/125000000000"
+        },
+        {
+          "key": "old Heisenberg/crossedruby_inf_S1 WY",
+          "T": 18,
+          "margin": "4482455852156057/1000000000000",
+          "prevMargin": "-1490849252013809/1000000000000"
+        },
+        {
+          "key": "old Heisenberg/crossedruby_inf_S1 static",
+          "T": 31,
+          "margin": "258901213171577/500000000000",
+          "prevMargin": "-2735529237601777/1000000000000"
+        },
+        {
+          "key": "old Heisenberg/crossedruby_inf_S1 QFI",
+          "T": 35,
+          "margin": "24034963965189/15625000000",
+          "prevMargin": "-1405761383285303/1000000000000"
+        },
+        {
+          "key": "new Heisenberg/pyrochlore_inf_S1 WY",
+          "T": 13,
+          "margin": "8703531897619213/1000000000000",
+          "prevMargin": "-266370773786829/250000000000"
+        },
+        {
+          "key": "new Heisenberg/pyrochlore_inf_S1 static",
+          "T": 20,
+          "margin": "9471054724277/4000000000",
+          "prevMargin": "-2917414746872371/1000000000000"
+        },
+        {
+          "key": "new Heisenberg/pyrochlore_inf_S1 QFI",
+          "T": 22,
+          "margin": "275289706151651/125000000000",
+          "prevMargin": "-2537080725279641/1000000000000"
+        },
+        {
+          "key": "new Heisenberg/checkerboard_inf_S1 WY",
+          "T": 13,
+          "margin": "8703531897619213/1000000000000",
+          "prevMargin": "-266370773786829/250000000000"
+        },
+        {
+          "key": "new Heisenberg/checkerboard_inf_S1 static",
+          "T": 20,
+          "margin": "9471054724277/4000000000",
+          "prevMargin": "-2917414746872371/1000000000000"
+        },
+        {
+          "key": "new Heisenberg/checkerboard_inf_S1 QFI",
+          "T": 22,
+          "margin": "275289706151651/125000000000",
+          "prevMargin": "-2537080725279641/1000000000000"
+        },
+        {
+          "key": "new Heisenberg/crossedruby_inf_S1 WY",
+          "T": 17,
+          "margin": "4633977672986191/1000000000000",
+          "prevMargin": "-199597731883117/200000000000"
+        },
+        {
+          "key": "new Heisenberg/crossedruby_inf_S1 static",
+          "T": 29,
+          "margin": "242632865594059/1000000000000",
+          "prevMargin": "-2797365088593883/1000000000000"
+        },
+        {
+          "key": "new Heisenberg/crossedruby_inf_S1 QFI",
+          "T": 33,
+          "margin": "1860399883091159/1000000000000",
+          "prevMargin": "-912932346307743/1000000000000"
+        }
+      ],
+      "mismatches": []
+    },
+    "matched": {
+      "counts": {
+        "Q_local_mean_QFI_lower": 39,
+        "dipole_local_mean_QFI_lower": 39,
+        "Q_local_mean_WY_lower": 39,
+        "QFI_Q_minus_dipole_lower": 3,
+        "WY_Q_minus_dipole_lower": 11,
+        "chi_dipole_minus_Q_lower": 6,
+        "Q_M3_bound": 39,
+        "dipole_M3_bound": 39,
+        "band": 39
+      },
+      "rescued": 0
+    },
+    "controls": {
+      "counts": {
+        "Q_local_mean_QFI_lower": 20,
+        "dipole_local_mean_QFI_lower": 20,
+        "Q_local_mean_WY_lower": 20,
+        "QFI_Q_minus_dipole_lower": 0,
+        "WY_Q_minus_dipole_lower": 16,
+        "chi_dipole_minus_Q_lower": 7,
+        "Q_M3_bound": 20,
+        "dipole_M3_bound": 20,
+        "band": 20
+      },
+      "rescued": 9
+    },
+    "rescues": [
+      {
+        "id": "Heisenberg/pyrochlore_inf_S1",
+        "T": "20/1",
+        "wins": [
+          "chi_dipole_minus_Q_lower"
+        ]
+      },
+      {
+        "id": "Heisenberg/pyrochlore_inf_S1",
+        "T": "22/1",
+        "wins": [
+          "QFI_Q_minus_dipole_lower"
+        ]
+      },
+      {
+        "id": "Heisenberg/checkerboard_inf_S1",
+        "T": "20/1",
+        "wins": [
+          "chi_dipole_minus_Q_lower"
+        ]
+      },
+      {
+        "id": "Heisenberg/checkerboard_inf_S1",
+        "T": "22/1",
+        "wins": [
+          "QFI_Q_minus_dipole_lower"
+        ]
+      },
+      {
+        "id": "Heisenberg/crossedruby_inf_S1",
+        "T": "17/1",
+        "wins": [
+          "WY_Q_minus_dipole_lower"
+        ]
+      },
+      {
+        "id": "Heisenberg/crossedruby_inf_S1",
+        "T": "29/1",
+        "wins": [
+          "chi_dipole_minus_Q_lower"
+        ]
+      },
+      {
+        "id": "Heisenberg/crossedruby_inf_S1",
+        "T": "33/1",
+        "wins": [
+          "QFI_Q_minus_dipole_lower"
+        ]
+      },
+      {
+        "id": "Heisenberg/crossedruby_inf_S1",
+        "T": "30/1",
+        "wins": [
+          "chi_dipole_minus_Q_lower"
+        ]
+      },
+      {
+        "id": "Heisenberg/crossedruby_inf_S1",
+        "T": "34/1",
+        "wins": [
+          "QFI_Q_minus_dipole_lower"
+        ]
+      }
+    ]
+  }
+}
