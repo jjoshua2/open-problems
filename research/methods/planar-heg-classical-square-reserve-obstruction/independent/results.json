@@ -1,0 +1,1598 @@
+{
+  "Ewald": {
+    "scale": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "pi": [
+      "3141592653589793238462643383279502884197169399375105820974944592307816406286208998628034825342117067982148086513282306647093844609550582231725359408128481117450284102701938521105559644622948954930381964428810975665933446128475648233786783165271201909145648566923460348610454326648213393607260249138832",
+      "3141592653589793238462643383279502884197169399375105820974944592307816406286208998628034825342117067982148086513282306647093844609550582231725359408128481117450284102701938521105559644622948954930381964428810975665933446128475648233786783165271201909145648566923460348610454326648213393607260249143624"
+    ],
+    "E": [
+      "-1100244420470913239710552538508204601254100098560996955336707354333909143294707394576695036593706626800587186489994341742703904559306775245738606698489369382504179612556856615092660242597781701755392802508098741522274366616960615544829418645874029688529108531817382277917415352200557301052176836834445",
+      "-1100244420470913239710552538507450376894134081502278258061462627708656148003056015945406455583754101717873586329455639208589322407872404556403757538518879552439291000111493570502941123553346557986227302029890537175660917846646842704551996590740825527556735544837156117874530608490120224780185770109747"
+    ],
+    "tail": [
+      "754224359966017058718697275244726625252995291651378631288581009952525082713600160538702534114582151434370689334849159970489830064888612445363044589719044317224962301886561692300810407644613445455982260529608236032460807342916673013529143361671691688846603784983363435040",
+      "754224359966017058718697275244726625252995291651378631288581009952525082713600160538702534114582151434370689334849159970489830064888612445363044589719044317224962301886561692300810407644613445455982260529608236032460807342916673013529143361671691688846603784983363435042"
+    ],
+    "shells": 19
+  },
+  "geometry": {
+    "lattices": [
+      {
+        "id": "HEG2D/square_26_P_13_13_30",
+        "N": 26,
+        "det": 26,
+        "cosets": 26,
+        "first": 4,
+        "dualCharacterResidues": 26
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "N": 26,
+        "det": 26,
+        "cosets": 26,
+        "first": 4,
+        "dualCharacterResidues": 26
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "N": 37,
+        "det": 37,
+        "cosets": 37,
+        "first": 4,
+        "dualCharacterResidues": 37
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "N": 37,
+        "det": 37,
+        "cosets": 37,
+        "first": 4,
+        "dualCharacterResidues": 37
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "N": 37,
+        "det": 37,
+        "cosets": 37,
+        "first": 4,
+        "dualCharacterResidues": 37
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_30",
+        "N": 58,
+        "det": 58,
+        "cosets": 58,
+        "first": 4,
+        "dualCharacterResidues": 58
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "N": 58,
+        "det": 58,
+        "cosets": 58,
+        "first": 4,
+        "dualCharacterResidues": 58
+      }
+    ],
+    "counts": [
+      {
+        "id": "HEG2D/square_26_P_13_13_30",
+        "R": "1/4",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_30",
+        "R": "3/8",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_30",
+        "R": "1/2",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_30",
+        "R": "5/8",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_30",
+        "R": "3/4",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": false
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_30",
+        "R": "9/10",
+        "zero": false,
+        "strict": true,
+        "priorBinomial": false
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_30",
+        "R": "19/20",
+        "zero": false,
+        "strict": true,
+        "priorBinomial": false
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_30",
+        "R": "1",
+        "zero": false,
+        "strict": true,
+        "priorBinomial": false
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "1/4",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "3/8",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "1/2",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "5/8",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "3/4",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "9/10",
+        "zero": false,
+        "strict": true,
+        "priorBinomial": false
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "19/20",
+        "zero": false,
+        "strict": true,
+        "priorBinomial": false
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "1",
+        "zero": false,
+        "strict": true,
+        "priorBinomial": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "1/4",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "3/8",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "1/2",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "5/8",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "3/4",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "9/10",
+        "zero": false,
+        "strict": true,
+        "priorBinomial": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "19/20",
+        "zero": false,
+        "strict": true,
+        "priorBinomial": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "1",
+        "zero": false,
+        "strict": true,
+        "priorBinomial": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "R": "1/4",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "R": "3/8",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "R": "1/2",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "R": "5/8",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "R": "3/4",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "R": "9/10",
+        "zero": false,
+        "strict": true,
+        "priorBinomial": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "R": "19/20",
+        "zero": false,
+        "strict": true,
+        "priorBinomial": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "R": "1",
+        "zero": false,
+        "strict": true,
+        "priorBinomial": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "1/4",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "3/8",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "1/2",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "5/8",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "3/4",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "9/10",
+        "zero": false,
+        "strict": true,
+        "priorBinomial": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "19/20",
+        "zero": false,
+        "strict": true,
+        "priorBinomial": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "1",
+        "zero": false,
+        "strict": true,
+        "priorBinomial": false
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_30",
+        "R": "1/4",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_30",
+        "R": "3/8",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_30",
+        "R": "1/2",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_30",
+        "R": "5/8",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_30",
+        "R": "3/4",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": false
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_30",
+        "R": "9/10",
+        "zero": false,
+        "strict": true,
+        "priorBinomial": false
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_30",
+        "R": "19/20",
+        "zero": false,
+        "strict": true,
+        "priorBinomial": false
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_30",
+        "R": "1",
+        "zero": false,
+        "strict": true,
+        "priorBinomial": false
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "R": "1/4",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "R": "3/8",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "R": "1/2",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "R": "5/8",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "R": "3/4",
+        "zero": true,
+        "strict": true,
+        "priorBinomial": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "R": "9/10",
+        "zero": false,
+        "strict": true,
+        "priorBinomial": false
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "R": "19/20",
+        "zero": false,
+        "strict": true,
+        "priorBinomial": false
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "R": "1",
+        "zero": false,
+        "strict": true,
+        "priorBinomial": false
+      }
+    ],
+    "windows": [
+      {
+        "id": "HEG2D/square_26_P_13_13_30",
+        "R": "1/4",
+        "aOverR": "2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_30",
+        "R": "1/4",
+        "aOverR": "5/2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_30",
+        "R": "1/4",
+        "aOverR": "3",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_30",
+        "R": "3/8",
+        "aOverR": "2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_30",
+        "R": "3/8",
+        "aOverR": "5/2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_30",
+        "R": "3/8",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_30",
+        "R": "1/2",
+        "aOverR": "2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_30",
+        "R": "1/2",
+        "aOverR": "5/2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_30",
+        "R": "1/2",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_30",
+        "R": "5/8",
+        "aOverR": "2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_30",
+        "R": "5/8",
+        "aOverR": "5/2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_30",
+        "R": "5/8",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "1/4",
+        "aOverR": "2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "1/4",
+        "aOverR": "5/2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "1/4",
+        "aOverR": "3",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "3/8",
+        "aOverR": "2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "3/8",
+        "aOverR": "5/2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "3/8",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "1/2",
+        "aOverR": "2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "1/2",
+        "aOverR": "5/2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "1/2",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "5/8",
+        "aOverR": "2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "5/8",
+        "aOverR": "5/2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "5/8",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "1/4",
+        "aOverR": "2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "1/4",
+        "aOverR": "5/2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "1/4",
+        "aOverR": "3",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "3/8",
+        "aOverR": "2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "3/8",
+        "aOverR": "5/2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "3/8",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "1/2",
+        "aOverR": "2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "1/2",
+        "aOverR": "5/2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "1/2",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "5/8",
+        "aOverR": "2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "5/8",
+        "aOverR": "5/2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "5/8",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "R": "1/4",
+        "aOverR": "2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "R": "1/4",
+        "aOverR": "5/2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "R": "1/4",
+        "aOverR": "3",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "R": "3/8",
+        "aOverR": "2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "R": "3/8",
+        "aOverR": "5/2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "R": "3/8",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "R": "1/2",
+        "aOverR": "2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "R": "1/2",
+        "aOverR": "5/2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "R": "1/2",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "R": "5/8",
+        "aOverR": "2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "R": "5/8",
+        "aOverR": "5/2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "R": "5/8",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "1/4",
+        "aOverR": "2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "1/4",
+        "aOverR": "5/2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "1/4",
+        "aOverR": "3",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "3/8",
+        "aOverR": "2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "3/8",
+        "aOverR": "5/2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "3/8",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "1/2",
+        "aOverR": "2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "1/2",
+        "aOverR": "5/2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "1/2",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "5/8",
+        "aOverR": "2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "5/8",
+        "aOverR": "5/2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "5/8",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_30",
+        "R": "1/4",
+        "aOverR": "2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_30",
+        "R": "1/4",
+        "aOverR": "5/2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_30",
+        "R": "1/4",
+        "aOverR": "3",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_30",
+        "R": "3/8",
+        "aOverR": "2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_30",
+        "R": "3/8",
+        "aOverR": "5/2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_30",
+        "R": "3/8",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_30",
+        "R": "1/2",
+        "aOverR": "2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_30",
+        "R": "1/2",
+        "aOverR": "5/2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_30",
+        "R": "1/2",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_30",
+        "R": "5/8",
+        "aOverR": "2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_30",
+        "R": "5/8",
+        "aOverR": "5/2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_30",
+        "R": "5/8",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "R": "1/4",
+        "aOverR": "2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "R": "1/4",
+        "aOverR": "5/2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "R": "1/4",
+        "aOverR": "3",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "R": "3/8",
+        "aOverR": "2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "R": "3/8",
+        "aOverR": "5/2",
+        "empty": true,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "R": "3/8",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "R": "1/2",
+        "aOverR": "2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "R": "1/2",
+        "aOverR": "5/2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "R": "1/2",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "R": "5/8",
+        "aOverR": "2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "R": "5/8",
+        "aOverR": "5/2",
+        "empty": false,
+        "geometry": true
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "R": "5/8",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true
+      }
+    ],
+    "relations": [
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "1/4",
+        "aOverR": "2",
+        "empty": true,
+        "geometry": true,
+        "oldNegative": true,
+        "oldBelowIid": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "1/4",
+        "aOverR": "5/2",
+        "empty": true,
+        "geometry": true,
+        "oldNegative": true,
+        "oldBelowIid": true
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "1/4",
+        "aOverR": "3",
+        "empty": true,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "3/8",
+        "aOverR": "2",
+        "empty": true,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "3/8",
+        "aOverR": "5/2",
+        "empty": true,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "3/8",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "1/2",
+        "aOverR": "2",
+        "empty": false,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "1/2",
+        "aOverR": "5/2",
+        "empty": false,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "1/2",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "5/8",
+        "aOverR": "2",
+        "empty": false,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "5/8",
+        "aOverR": "5/2",
+        "empty": false,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "R": "5/8",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "1/4",
+        "aOverR": "2",
+        "empty": true,
+        "geometry": true,
+        "oldNegative": true,
+        "oldBelowIid": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "1/4",
+        "aOverR": "5/2",
+        "empty": true,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "1/4",
+        "aOverR": "3",
+        "empty": true,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "3/8",
+        "aOverR": "2",
+        "empty": true,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "3/8",
+        "aOverR": "5/2",
+        "empty": true,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "3/8",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "1/2",
+        "aOverR": "2",
+        "empty": false,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "1/2",
+        "aOverR": "5/2",
+        "empty": false,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "1/2",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "5/8",
+        "aOverR": "2",
+        "empty": false,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "5/8",
+        "aOverR": "5/2",
+        "empty": false,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "R": "5/8",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "1/4",
+        "aOverR": "2",
+        "empty": true,
+        "geometry": true,
+        "oldNegative": true,
+        "oldBelowIid": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "1/4",
+        "aOverR": "5/2",
+        "empty": true,
+        "geometry": true,
+        "oldNegative": true,
+        "oldBelowIid": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "1/4",
+        "aOverR": "3",
+        "empty": true,
+        "geometry": true,
+        "oldNegative": true,
+        "oldBelowIid": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "3/8",
+        "aOverR": "2",
+        "empty": true,
+        "geometry": true,
+        "oldNegative": true,
+        "oldBelowIid": true
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "3/8",
+        "aOverR": "5/2",
+        "empty": true,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "3/8",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "1/2",
+        "aOverR": "2",
+        "empty": false,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "1/2",
+        "aOverR": "5/2",
+        "empty": false,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "1/2",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "5/8",
+        "aOverR": "2",
+        "empty": false,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "5/8",
+        "aOverR": "5/2",
+        "empty": false,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "R": "5/8",
+        "aOverR": "3",
+        "empty": false,
+        "geometry": true,
+        "oldNegative": false,
+        "oldBelowIid": false
+      }
+    ],
+    "summary": {
+      "count": 56,
+      "zeroFactorial": 35,
+      "priorBinomial": 32,
+      "windows": 84,
+      "zeroCross": 35,
+      "priorMatches": 36,
+      "priorNegative": 7,
+      "priorZero": 15
+    }
+  },
+  "reserves": {
+    "scale": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "shapes": [
+      {
+        "name": "K10",
+        "C": [
+          "1106103248757835513896158903121545171688101258657997713688171443421284936882986828973487320404214726886056695812723414703379862989652325732730979040035537986585675274119196879520704928700435945142423160491545640441109017054346433244416926616222799025526908972046136475381837490317493231702602132796293",
+          "1106103248757835513896158903121545171688101258657997713688171443421284936882986828973487320404214726886056695812723414703379862989652325732730979040035537986585675274119196879520704928700435945142423160491545640441109017054346433244416926616222799025526908972046136475381837490317493231702602132797155"
+        ],
+        "Chi": "276525812189459/250000000000000",
+        "sum": [
+          "22275918337677060000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "22275918337677060000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        ],
+        "pairAndReciprocal": [
+          "11717656573844548371212729226681140868002320194001516702928178174751587176558868793584567621016200170939018645458145921351916860691100973984744683092337208162991323124680528856089372205308486774060715966893797837669300874771635399175015940697538673995600880457508394928844276233871861300850591923696",
+          "11717656573844548371212729228189589587934354311438911253417631425257577759861626056161729640921250336366218966535550989581081163559842352654443003033316868292768548015406618035527610294178774312391716923310206530896198415399181079729860050963946995940346854417960715014613763654746013844832725374816"
+        ]
+      },
+      {
+        "name": "tail3",
+        "C": [
+          "1106103066707999640241658903121545171688101258657997713688171443421284936882986828973487320404214726886056695812723414703379862989652325732730979040035537986585675274119196879520704928700435945142423160491545640441109017054346433244416926616222799025526908972046136475381837490317493231702602132796293",
+          "1106103066707999640241658903121545171688101258657997713688171443421284936882986828973487320404214726886056695812723414703379862989652325732730979040035537986585675274119196879520704928700435945142423160491545640441109017054346433244416926616222799025526908972046136475381837490317493231702602132797155"
+        ],
+        "Chi": "276525766677/250000000000",
+        "sum": [
+          "22276100387512933654500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "22276100387512933654500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        ],
+        "pairAndReciprocal": [
+          "11717292474172801062212729226681140868002320194001516702928178174751587176558868793584567621016200170939018645458145921351916860691100973984744683092337208162991323124680528856089372205308486774060715966893797837669300874771635399175015940697538673995600880457508394928844276233871861300850591923696",
+          "11717292474172801062212729228189589587934354311438911253417631425257577759861626056161729640921250336366218966535550989581081163559842352654443003033316868292768548015406618035527610294178774312391716923310206530896198415399181079729860050963946995940346854417960715014613763654746013844832725374816"
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "id": "HEG2D/square_26_P_13_13_30",
+        "source": "3f9dacb43df49aaaa803d382a4cf3699ab04e725",
+        "c": "5030469984592326636619767941974583817412018456506442693698759710695239610010613491404396637925674269140617411/5468830333867158894568533212651764481495883480001940553635358810424804687500000000000000000000000000000000000",
+        "U": "-18034635843/20000000000",
+        "K": "1691626813471427/3250000000000000",
+        "rs": "30/1",
+        "marginLower": "180400564017764822958929899487996506042501497686189742170385706695462923938927106703044266548132331009580412652132359125695427897488013059619593487052286873183895697539171318627259298548928150369583861552679631508035392504796149478986600103307504200938531617418882278521133725114619578655107649988275",
+        "both": [
+          {
+            "name": "K10",
+            "exactUpper": "11717656573844548371212729228189589587934354311438911253417631425257577759861626056161729640921250336366218966535550989581081163559842352654443003033316868292768548015406618035527610294178774312391716923310206530896198415399181079729860050963946995940346854417960715014613763654746013844832725374816",
+            "budgetLower": "372518784609375166496754721961092258296734832367822968217846157973613551871742181515275621928756458583413652645353439834212210979231217006431671897066814641489209394855355496248636349991163184766713119045578188664748949316298613548869207025133357346763592145163452321293206233248998707749843759757056",
+            "marginLower": "360801128035530618125541992732902668708800478056384056964428526548355974111880555459113892287835208247047433678817888844631129815671374653777228894033497773196440846839948878213108739696984410454321402122267982133852750900899432469139346974169410350823245290745491606278592469594252693905011034382240"
+          },
+          {
+            "name": "tail3",
+            "exactUpper": "11717292474172801062212729228189589587934354311438911253417631425257577759861626056161729640921250336366218966535550989581081163559842352654443003033316868292768548015406618035527610294178774312391716923310206530896198415399181079729860050963946995940346854417960715014613763654746013844832725374816",
+            "budgetLower": "372518420509703166496754721961092258296734832367822968217846157973613551871742181515275621928756458583413652645353439834212210979231217006431671897066814641489209394855355496248636349991163184766713119045578188664748949316298613548869207025133357346763592145163452321293206233248998707749843759757056",
+            "marginLower": "360801128035530365434541992732902668708800478056384056964428526548355974111880555459113892287835208247047433678817888844631129815671374653777228894033497773196440846839948878213108739696984410454321402122267982133852750900899432469139346974169410350823245290745491606278592469594252693905011034382240"
+          }
+        ]
+      },
+      {
+        "id": "HEG2D/square_26_P_13_13_50",
+        "source": "cdaf14faa55f8b86c6c5a7c5fb27fd16d58d6b43",
+        "c": "5343470069607311998894978749145697316051467266017564801862164175416919297510613491404396637925674269140617411/5505907149689987090463913098839234071200940317154496082812547683715820312500000000000000000000000000000000000",
+        "U": "-191824779/200000000",
+        "K": "1691626813471427/3250000000000000",
+        "rs": "50/1",
+        "marginLower": "129746748727905585502285197518142998610405378142270107462767020704753054636820249221989039801695153036407182129177713508274023471358388700571493600225940269267221304292355186273990569058924419432385274560503092170812809757193248135726269319341829003445927115571256960208258101452197501771364865997849",
+        "both": [
+          {
+            "name": "K10",
+            "exactUpper": "11717656573844548371212729228189589587934354311438911253417631425257577759861626056161729640921250336366218966535550989581081163559842352654443003033316868292768548015406618035527610294178774312391716923310206530896198415399181079729860050963946995940346854417960715014613763654746013844832725374816",
+            "budgetLower": "271211154029656691583465318021385243432542593279983698802608785992193813267528466553165168435882102637067191599444148599369402126971968288335472123414121433655860608361723231542098891011155722892315945061225109990303783821092810862348545457202006951778383141468201684667454985924154553982358191776204",
+            "marginLower": "259493497455812143212252588793195653844608238968544787549191154566936235507666840497003438794960852300700972632908597609788320963412125935681029120380804565363092060346316613506571280716976948579924228137914903459407585405693629782618685406238059955838036287050240969652841222269408540137525466401388"
+          },
+          {
+            "name": "tail3",
+            "exactUpper": "11717292474172801062212729228189589587934354311438911253417631425257577759861626056161729640921250336366218966535550989581081163559842352654443003033316868292768548015406618035527610294178774312391716923310206530896198415399181079729860050963946995940346854417960715014613763654746013844832725374816",
+            "budgetLower": "271210789929984691583465318021385243432542593279983698802608785992193813267528466553165168435882102637067191599444148599369402126971968288335472123414121433655860608361723231542098891011155722892315945061225109990303783821092810862348545457202006951778383141468201684667454985924154553982358191776204",
+            "marginLower": "259493497455811890521252588793195653844608238968544787549191154566936235507666840497003438794960852300700972632908597609788320963412125935681029120380804565363092060346316613506571280716976948579924228137914903459407585405693629782618685406238059955838036287050240969652841222269408540137525466401388"
+          }
+        ]
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_30",
+        "source": "af035f609a1613291b43ca79b39ba9c48f7b160a",
+        "c": "11388169864396305592528927092581350410956633505987192717096018882275318746788255224938118447658836390967762200308987/12184892288944452571760007658904874467562945186746252931132361292839050292968750000000000000000000000000000000000000",
+        "U": "-90156867273/100000000000",
+        "K": "84823001646924411/85562500000000000",
+        "rs": "30/1",
+        "marginLower": "165630507245847308082940194394044959709616654560629188066675320533313537618599526617569407252966187844686820664210612090613123270173979433063176472911542715329855370786509844155864432587518612012687341889798253740237243049374608508058853334921317155547225427513306928219865058420380237826327424119146",
+        "both": [
+          {
+            "name": "K10",
+            "exactUpper": "11717656573844548371212729228189589587934354311438911253417631425257577759861626056161729640921250336366218966535550989581081163559842352654443003033316868292768548015406618035527610294178774312391716923310206530896198415399181079729860050963946995940346854417960715014613763654746013844832725374816",
+            "budgetLower": "342978671065540136744775311773189165630965146116701860010425385649314779231087021344325903338424172253626468669509945764047601724603149753318837868785326325781128741350032547305846618068344108052920079719815433129152650405455531607013713488360983255980979765352301620690668899860520026092283308018798",
+            "marginLower": "331261014491695588373562582544999576043030791805262948757007754224057201471225395288164173697502921917260249702974394774466520561043307400664394865752009457488360193334625929270319007774165333740528362796505226598256451990056350527283853437397036260040632910934340905676055136205774012247450582643982"
+          },
+          {
+            "name": "tail3",
+            "exactUpper": "11717292474172801062212729228189589587934354311438911253417631425257577759861626056161729640921250336366218966535550989581081163559842352654443003033316868292768548015406618035527610294178774312391716923310206530896198415399181079729860050963946995940346854417960715014613763654746013844832725374816",
+            "budgetLower": "342978306965868136744775311773189165630965146116701860010425385649314779231087021344325903338424172253626468669509945764047601724603149753318837868785326325781128741350032547305846618068344108052920079719815433129152650405455531607013713488360983255980979765352301620690668899860520026092283308018798",
+            "marginLower": "331261014491695335682562582544999576043030791805262948757007754224057201471225395288164173697502921917260249702974394774466520561043307400664394865752009457488360193334625929270319007774165333740528362796505226598256451990056350527283853437397036260040632910934340905676055136205774012247450582643982"
+          }
+        ]
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_40",
+        "source": "f0311199b45494020328152790bd3baf67fb2fec",
+        "c": "11724579560069642080772560621176101627367570664946283710458038629458823372570625792259895791408836390967762200308987/12184892288944452571760007658904874467562945186746252931132361292839050292968750000000000000000000000000000000000000",
+        "U": "-937438737/1000000000",
+        "K": "84823001646924411/85562500000000000",
+        "rs": "40/1",
+        "marginLower": "138021753085700453170176190720950377524125378160261878608456771405673500887653704762656643249293093262501329387810244781154904721046339396332230651056629951326182276204324352879464065278060393463559701853067307918382330285370935413476667843644916788237767208964179288183134112598525325062323751024563",
+        "both": [
+          {
+            "name": "K10",
+            "exactUpper": "11717656573844548371212729228189589587934354311438911253417631425257577759861626056161729640921250336366218966535550989581081163559842352654443003033316868292768548015406618035527610294178774312391716923310206530896198415399181079729860050963946995940346854417960715014613763654746013844832725374816",
+            "budgetLower": "287761162745246426919247304427000001259982593315967241093988287394034705769195377634500375331077983089255486116709211145131164626347869679856946225075500797773782552185661564753045883449427670954664799646353541485442824877448185417849342505808182521362063328254046340617207008216810200564275961829632",
+            "marginLower": "276043506171401878548034575198810411672048239004528329840570655968777128009333751578338645690156732752889267150173660155550083462788027327202503222042183929481014004170254946717518273155248896642273082723043334954546626462049004338119482454844235525421716473836085625602593244562064186719443236454816"
+          },
+          {
+            "name": "tail3",
+            "exactUpper": "11717292474172801062212729228189589587934354311438911253417631425257577759861626056161729640921250336366218966535550989581081163559842352654443003033316868292768548015406618035527610294178774312391716923310206530896198415399181079729860050963946995940346854417960715014613763654746013844832725374816",
+            "budgetLower": "287760798645574426919247304427000001259982593315967241093988287394034705769195377634500375331077983089255486116709211145131164626347869679856946225075500797773782552185661564753045883449427670954664799646353541485442824877448185417849342505808182521362063328254046340617207008216810200564275961829632",
+            "marginLower": "276043506171401625857034575198810411672048239004528329840570655968777128009333751578338645690156732752889267150173660155550083462788027327202503222042183929481014004170254946717518273155248896642273082723043334954546626462049004338119482454844235525421716473836085625602593244562064186719443236454816"
+          }
+        ]
+      },
+      {
+        "id": "HEG2D/square_37_P_37_0_75",
+        "source": "0812406ecb020d5fc380fe3a221929808ce10027",
+        "c": "12195553134012313164313647561208753330342882687489011101164866275515729848665944586510384072658836390967762200308987/12184892288944452571760007658904874467562945186746252931132361292839050292968750000000000000000000000000000000000000",
+        "U": "-39506273079/40000000000",
+        "K": "84823001646924411/85562500000000000",
+        "rs": "75/1",
+        "marginLower": "99369497261494856292306585578617962464437591199747645366950802626977449464329554165778773644150760847441641600849730547913398752267643344908906500459752081721039943789264665092503551044818887494781005801643983767785452415765793081061608155857956274004525702995400592131710788447928447192718608692148",
+        "both": [
+          {
+            "name": "K10",
+            "exactUpper": "11717656573844548371212729228189589587934354311438911253417631425257577759861626056161729640921250336366218966535550989581081163559842352654443003033316868292768548015406618035527610294178774312391716923310206530896198415399181079729860050963946995940346854417960715014613763654746013844832725374816",
+            "budgetLower": "210456651096835233163508094142335171140607019394938774610976349836642602922547076440744636120793318259136110542788182678648152688790477577010297923881745058563497887355542189179124854982944659017107407543506893184249069138237900753019223130234261492895580316316488948514360359915616444825065677164802",
+            "marginLower": "198738994522990684792295364914145581552672665083499863357558718411385025162685450384582906479872067922769891576252631689067071525230635224355854920848428190270729339340135571143597244688765884704715690620196686653352870722838719673289363079270314496955233461898528233499746596260870430980232951789986"
+          },
+          {
+            "name": "tail3",
+            "exactUpper": "11717292474172801062212729228189589587934354311438911253417631425257577759861626056161729640921250336366218966535550989581081163559842352654443003033316868292768548015406618035527610294178774312391716923310206530896198415399181079729860050963946995940346854417960715014613763654746013844832725374816",
+            "budgetLower": "210456286997163233163508094142335171140607019394938774610976349836642602922547076440744636120793318259136110542788182678648152688790477577010297923881745058563497887355542189179124854982944659017107407543506893184249069138237900753019223130234261492895580316316488948514360359915616444825065677164802",
+            "marginLower": "198738994522990432101295364914145581552672665083499863357558718411385025162685450384582906479872067922769891576252631689067071525230635224355854920848428190270729339340135571143597244688765884704715690620196686653352870722838719673289363079270314496955233461898528233499746596260870430980232951789986"
+          }
+        ]
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_30",
+        "source": "17474644dbe10fcc3afc21365514318495c91ce3",
+        "c": "3994893657450051915144797806949154204306889563423329650848453722959145971069370007254419186489558882598361812071/4349894868061471625174150921294279472217570840941532936379313468933105468750000000000000000000000000000000000000",
+        "U": "-22536352173/25000000000",
+        "K": "53407075111026481/105125000000000000",
+        "rs": "30/1",
+        "marginLower": "181855866581477703542123945248361891894066835819526312811660785031801747374648358231819928624354842114060304719236059898060548761452812200816874226996053934779621008010956403099709569770552492208835665017829977600407362344829148571193516307706627205351190679032579041400638584355484280850090815112456",
+        "both": [
+          {
+            "name": "K10",
+            "exactUpper": "11717656573844548371212729228189589587934354311438911253417631425257577759861626056161729640921250336366218966535550989581081163559842352654443003033316868292768548015406618035527610294178774312391716923310206530896198415399181079729860050963946995940346854417960715014613763654746013844832725374816",
+            "budgetLower": "375429389736800927663142813481823029999865508634496109500396314646291198743184684572826946081201480792373436779560841378942452707160815288826233376954348764680660015798925665193536892434411868445216725975878880849492888996364611733283039433931603355588910268390845847052215951730728112139810090005418",
+            "marginLower": "363711733162956379291930084253633440411931154323057198246978683221033620983323058516665216440280230456007217813025290389361371543600972936171790373921031896387891467783519047158009282140233094132825009052568674318596690580965430653553179382967656359648563413972885132037602188075982098294977364630602"
+          },
+          {
+            "name": "tail3",
+            "exactUpper": "11717292474172801062212729228189589587934354311438911253417631425257577759861626056161729640921250336366218966535550989581081163559842352654443003033316868292768548015406618035527610294178774312391716923310206530896198415399181079729860050963946995940346854417960715014613763654746013844832725374816",
+            "budgetLower": "375429025637128927663142813481823029999865508634496109500396314646291198743184684572826946081201480792373436779560841378942452707160815288826233376954348764680660015798925665193536892434411868445216725975878880849492888996364611733283039433931603355588910268390845847052215951730728112139810090005418",
+            "marginLower": "363711733162956126600930084253633440411931154323057198246978683221033620983323058516665216440280230456007217813025290389361371543600972936171790373921031896387891467783519047158009282140233094132825009052568674318596690580965430653553179382967656359648563413972885132037602188075982098294977364630602"
+          }
+        ]
+      },
+      {
+        "id": "HEG2D/square_58_P_29_29_50",
+        "source": "a5f6e79b8c78685a424344d36093f058e02b7a28",
+        "c": "4133975177205610517759200401240290689734139075836039663094279792110502787361179089285669186489558882598361812071/4262896970700242192670667902868393882773219424122702277651727199554443359375000000000000000000000000000000000000",
+        "U": "-3835384759/4000000000",
+        "K": "53407075111026481/105125000000000000",
+        "rs": "50/1",
+        "marginLower": "130487185984773269613085532586321312441562699267577944745525701231365203039191077835086439224628716409734061514020094644988720375535176922706754178154233933324787316337309264266064788711924229289632885971220394770673078468187416427657462166513166775957404236520984722773175298167395254352463832747207",
+        "both": [
+          {
+            "name": "K10",
+            "exactUpper": "11717656573844548371212729228189589587934354311438911253417631425257577759861626056161729640921250336366218966535550989581081163559842352654443003033316868292768548015406618035527610294178774312391716923310206530896198415399181079729860050963946995940346854417960715014613763654746013844832725374816",
+            "budgetLower": "272692028543392059805065988157741871094857235530599373368126147045418110072270123779359967281749229383720950369128910872798795935325544732605993279270708761770992632451631387526247330317155342606811167882659715190024321243081147446210931151544682496801337383367657209797289379354550059144556125274920",
+            "marginLower": "260974371969547511433853258929552281506922881219160462114708515620160532312408497723198237640827979047354731402593359883217714771765702379951550276237391893478224084436224769490719720022976568294419450959349508659128122827681966366481071100580735500860990528949696494782675615699804045299723399900104"
+          },
+          {
+            "name": "tail3",
+            "exactUpper": "11717292474172801062212729228189589587934354311438911253417631425257577759861626056161729640921250336366218966535550989581081163559842352654443003033316868292768548015406618035527610294178774312391716923310206530896198415399181079729860050963946995940346854417960715014613763654746013844832725374816",
+            "budgetLower": "272691664443720059805065988157741871094857235530599373368126147045418110072270123779359967281749229383720950369128910872798795935325544732605993279270708761770992632451631387526247330317155342606811167882659715190024321243081147446210931151544682496801337383367657209797289379354550059144556125274920",
+            "marginLower": "260974371969547258742853258929552281506922881219160462114708515620160532312408497723198237640827979047354731402593359883217714771765702379951550276237391893478224084436224769490719720022976568294419450959349508659128122827681966366481071100580735500860990528949696494782675615699804045299723399900104"
+          }
+        ]
+      }
+    ]
+  }
+}

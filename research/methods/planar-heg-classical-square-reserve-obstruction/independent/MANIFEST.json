@@ -1,0 +1,12 @@
+{
+  "author": "6dcb9a248f833408aa40c65734cd2dd7a76ea71b",
+  "mandatoryErratum": "43c84c80a983021b7bdcf461b02f909bd56544d8",
+  "correctedREADME": "921f27255b3d7bae16ddf0f88ec285e39529e1e4",
+  "erratum": "5dc1b3ebec02a25fcab21707225a6d4dc2d0e14c",
+  "alternateEwald": "31c3300ae7399f5e2e2c1ab87408af87de6c6ac1",
+  "alternateGeometry": "65e12dea0622c8f87c70f6ffb95d37913115ec44",
+  "alternateReserve": "6245defaa26b46f697e01f5823f5175292b10ec8",
+  "results": "71c3077e84478230ef9aafd3377d68a382921b2a",
+  "sources": "2c77dbdd686531023fd867499040e25864c781e0",
+  "audit": "223d6d10fa53b1919ac62008f14e1fa9d1371b8a"
+}

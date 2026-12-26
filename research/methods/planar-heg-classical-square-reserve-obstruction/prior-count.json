@@ -1,0 +1,2578 @@
+[
+  {
+    "id": "HEG2D/square_26_P_13_13_30",
+    "rs": "30/1",
+    "pol": null,
+    "R": "1/4",
+    "mu": "1/16",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "4915108757/500000000000",
+    "chordFactorialUpper12": "169328859/40000000000",
+    "factorialUpper12": "400498931/125000000000",
+    "varianceUpper12": "7724717681/125000000000",
+    "varianceReference": "415/6656",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": true,
+    "nonemptyLower12": "15224501069/250000000000",
+    "conditionalMultiUpper12": "26306210573/1000000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "400498931/250000000000"
+      },
+      {
+        "k": 3,
+        "cap": "21359943/40000000000"
+      },
+      {
+        "k": 4,
+        "cap": "33374911/125000000000"
+      },
+      {
+        "k": 5,
+        "cap": "160199573/1000000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_26_P_13_13_30",
+    "rs": "30/1",
+    "pol": null,
+    "R": "3/8",
+    "mu": "9/64",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "10023830251/250000000000",
+    "chordFactorialUpper12": "18470162879/1000000000000",
+    "factorialUpper12": "2639293233/200000000000",
+    "varianceUpper12": "6702303777/50000000000",
+    "varianceReference": "14895/106496",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": true,
+    "binomial": true,
+    "nonemptyLower12": "134026766917/1000000000000",
+    "conditionalMultiUpper12": "49230711401/1000000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "6598233083/1000000000000"
+      },
+      {
+        "k": 3,
+        "cap": "549852757/250000000000"
+      },
+      {
+        "k": 4,
+        "cap": "549852757/500000000000"
+      },
+      {
+        "k": 5,
+        "cap": "659823309/1000000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_26_P_13_13_30",
+    "rs": "30/1",
+    "pol": null,
+    "R": "1/2",
+    "mu": "1/4",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "32199399171/250000000000",
+    "chordFactorialUpper12": "62196481991/1000000000000",
+    "factorialUpper12": "1019697783/25000000000",
+    "varianceUpper12": "5707197783/25000000000",
+    "varianceReference": "103/416",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": true,
+    "binomial": true,
+    "nonemptyLower12": "11480302217/50000000000",
+    "conditionalMultiUpper12": "4441075521/50000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "1019697783/50000000000"
+      },
+      {
+        "k": 3,
+        "cap": "339899261/50000000000"
+      },
+      {
+        "k": 4,
+        "cap": "339899261/100000000000"
+      },
+      {
+        "k": 5,
+        "cap": "1019697783/500000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_26_P_13_13_30",
+    "rs": "30/1",
+    "pol": null,
+    "R": "5/8",
+    "mu": "25/64",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "413151045249/1000000000000",
+    "chordFactorialUpper12": "50309988121/250000000000",
+    "factorialUpper12": "116081698797/1000000000000",
+    "varianceUpper12": "88529702043/250000000000",
+    "varianceReference": "40975/106496",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": true,
+    "nonemptyLower12": "332584150601/1000000000000",
+    "conditionalMultiUpper12": "17451477857/100000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "58040849399/1000000000000"
+      },
+      {
+        "k": 3,
+        "cap": "96734749/5000000000"
+      },
+      {
+        "k": 4,
+        "cap": "96734749/10000000000"
+      },
+      {
+        "k": 5,
+        "cap": "290204247/50000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_26_P_13_13_30",
+    "rs": "30/1",
+    "pol": null,
+    "R": "3/4",
+    "mu": "9/16",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "724822301569/500000000000",
+    "chordFactorialUpper12": "381406712713/500000000000",
+    "factorialUpper12": "72184007127/200000000000",
+    "varianceUpper12": "121402757127/200000000000",
+    "varianceReference": "3663/6656",
+    "poisson": false,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": false,
+    "nonemptyLower12": "191019991091/500000000000",
+    "conditionalMultiUpper12": "472358983963/1000000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "90230008909/500000000000"
+      },
+      {
+        "k": 3,
+        "cap": "60153339273/1000000000000"
+      },
+      {
+        "k": 4,
+        "cap": "30076669637/1000000000000"
+      },
+      {
+        "k": 5,
+        "cap": "9023000891/500000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_26_P_13_13_30",
+    "rs": "30/1",
+    "pol": null,
+    "R": "9/10",
+    "mu": "81/100",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "4233206792083/1000000000000",
+    "chordFactorialUpper12": "4233206792083/1000000000000",
+    "factorialUpper12": "708513150097/250000000000",
+    "varianceUpper12": "746988150097/250000000000",
+    "varianceReference": "204039/260000",
+    "poisson": false,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": false,
+    "nonemptyLower12": "180046797329/1000000000000",
+    "conditionalMultiUpper12": "1/1",
+    "conditionalWin": false,
+    "nonemptyWin": true,
+    "tailWins": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "81/200"
+      },
+      {
+        "k": 3,
+        "cap": "27/100"
+      },
+      {
+        "k": 4,
+        "cap": "81/400"
+      },
+      {
+        "k": 5,
+        "cap": "7085131501/50000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_26_P_13_13_30",
+    "rs": "30/1",
+    "pol": null,
+    "R": "19/20",
+    "mu": "361/400",
+    "diskStrict": false,
+    "diskBeatsChord": false,
+    "oldFactorialUpper12": "2729806650951/500000000000",
+    "chordFactorialUpper12": "2729806650951/500000000000",
+    "factorialUpper12": "2729806650951/500000000000",
+    "varianceUpper12": "2773803525951/500000000000",
+    "varianceReference": "3624079/4160000",
+    "poisson": false,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": false,
+    "nonemptyLower12": "128024480443/1000000000000",
+    "conditionalMultiUpper12": "1/1",
+    "conditionalWin": false,
+    "nonemptyWin": false,
+    "tailWins": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "361/800"
+      },
+      {
+        "k": 3,
+        "cap": "150416666667/500000000000"
+      },
+      {
+        "k": 4,
+        "cap": "361/1600"
+      },
+      {
+        "k": 5,
+        "cap": "361/2000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_26_P_13_13_30",
+    "rs": "30/1",
+    "pol": null,
+    "R": "1",
+    "mu": "1/1",
+    "diskStrict": false,
+    "diskBeatsChord": false,
+    "oldFactorialUpper12": "3412718032611/500000000000",
+    "chordFactorialUpper12": "3412718032611/500000000000",
+    "factorialUpper12": "3412718032611/500000000000",
+    "varianceUpper12": "3412718032611/500000000000",
+    "varianceReference": "25/26",
+    "poisson": false,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": false,
+    "nonemptyLower12": "31947101467/250000000000",
+    "conditionalMultiUpper12": "1/1",
+    "conditionalWin": false,
+    "nonemptyWin": false,
+    "tailWins": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "1/2"
+      },
+      {
+        "k": 3,
+        "cap": "166666666667/500000000000"
+      },
+      {
+        "k": 4,
+        "cap": "1/4"
+      },
+      {
+        "k": 5,
+        "cap": "1/5"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_26_P_13_13_50",
+    "rs": "50/1",
+    "pol": null,
+    "R": "1/4",
+    "mu": "1/16",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "7224660171/1000000000000",
+    "chordFactorialUpper12": "1540991367/500000000000",
+    "factorialUpper12": "291581907/125000000000",
+    "varianceUpper12": "7615800657/125000000000",
+    "varianceReference": "415/6656",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": true,
+    "binomial": true,
+    "nonemptyLower12": "15333418093/250000000000",
+    "conditionalMultiUpper12": "594253319/31250000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "291581907/250000000000"
+      },
+      {
+        "k": 3,
+        "cap": "97193969/250000000000"
+      },
+      {
+        "k": 4,
+        "cap": "97193969/500000000000"
+      },
+      {
+        "k": 5,
+        "cap": "116632763/1000000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_26_P_13_13_50",
+    "rs": "50/1",
+    "pol": null,
+    "R": "3/8",
+    "mu": "9/64",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "7496714913/250000000000",
+    "chordFactorialUpper12": "13447140299/1000000000000",
+    "factorialUpper12": "9607643047/1000000000000",
+    "varianceUpper12": "65228626211/500000000000",
+    "varianceReference": "14895/106496",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": true,
+    "binomial": true,
+    "nonemptyLower12": "33955294619/250000000000",
+    "conditionalMultiUpper12": "35368722149/1000000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "1200955381/250000000000"
+      },
+      {
+        "k": 3,
+        "cap": "800636921/500000000000"
+      },
+      {
+        "k": 4,
+        "cap": "800636921/1000000000000"
+      },
+      {
+        "k": 5,
+        "cap": "480382153/1000000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_26_P_13_13_50",
+    "rs": "50/1",
+    "pol": null,
+    "R": "1/2",
+    "mu": "1/4",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "49009141917/500000000000",
+    "chordFactorialUpper12": "45281940659/1000000000000",
+    "factorialUpper12": "7423875599/250000000000",
+    "varianceUpper12": "54298875599/250000000000",
+    "varianceReference": "103/416",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": true,
+    "binomial": true,
+    "nonemptyLower12": "117576124401/500000000000",
+    "conditionalMultiUpper12": "63141012997/1000000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "7423875599/500000000000"
+      },
+      {
+        "k": 3,
+        "cap": "6186563/1250000000"
+      },
+      {
+        "k": 4,
+        "cap": "6186563/2500000000"
+      },
+      {
+        "k": 5,
+        "cap": "18559689/12500000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_26_P_13_13_50",
+    "rs": "50/1",
+    "pol": null,
+    "R": "5/8",
+    "mu": "25/64",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "61712766049/200000000000",
+    "chordFactorialUpper12": "146512074233/1000000000000",
+    "factorialUpper12": "84512892501/1000000000000",
+    "varianceUpper12": "80637500469/250000000000",
+    "varianceReference": "40975/106496",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": true,
+    "binomial": true,
+    "nonemptyLower12": "348368553749/1000000000000",
+    "conditionalMultiUpper12": "7581131713/62500000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "42256446251/1000000000000"
+      },
+      {
+        "k": 3,
+        "cap": "3521370521/250000000000"
+      },
+      {
+        "k": 4,
+        "cap": "3521370521/500000000000"
+      },
+      {
+        "k": 5,
+        "cap": "2112822313/500000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_26_P_13_13_50",
+    "rs": "50/1",
+    "pol": null,
+    "R": "3/4",
+    "mu": "9/16",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "1109138777189/1000000000000",
+    "chordFactorialUpper12": "277681982717/500000000000",
+    "factorialUpper12": "262766662327/1000000000000",
+    "varianceUpper12": "508860412327/1000000000000",
+    "varianceReference": "3663/6656",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": true,
+    "nonemptyLower12": "107779167209/250000000000",
+    "conditionalMultiUpper12": "60950244173/200000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "32845832791/250000000000"
+      },
+      {
+        "k": 3,
+        "cap": "21897221861/500000000000"
+      },
+      {
+        "k": 4,
+        "cap": "21897221861/1000000000000"
+      },
+      {
+        "k": 5,
+        "cap": "13138333117/1000000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_26_P_13_13_50",
+    "rs": "50/1",
+    "pol": null,
+    "R": "9/10",
+    "mu": "81/100",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "460250042511/125000000000",
+    "chordFactorialUpper12": "460250042511/125000000000",
+    "factorialUpper12": "2063323268753/1000000000000",
+    "varianceUpper12": "2217223268753/1000000000000",
+    "varianceReference": "204039/260000",
+    "poisson": false,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": false,
+    "nonemptyLower12": "22834186711/100000000000",
+    "conditionalMultiUpper12": "1/1",
+    "conditionalWin": false,
+    "nonemptyWin": true,
+    "tailWins": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "81/200"
+      },
+      {
+        "k": 3,
+        "cap": "27/100"
+      },
+      {
+        "k": 4,
+        "cap": "17194360573/100000000000"
+      },
+      {
+        "k": 5,
+        "cap": "51583081719/500000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_26_P_13_13_50",
+    "rs": "50/1",
+    "pol": null,
+    "R": "19/20",
+    "mu": "361/400",
+    "diskStrict": false,
+    "diskBeatsChord": false,
+    "oldFactorialUpper12": "4849529444849/1000000000000",
+    "chordFactorialUpper12": "4849529444849/1000000000000",
+    "factorialUpper12": "4849529444849/1000000000000",
+    "varianceUpper12": "4937523194849/1000000000000",
+    "varianceReference": "3624079/4160000",
+    "poisson": false,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": false,
+    "nonemptyLower12": "5664131297/40000000000",
+    "conditionalMultiUpper12": "1/1",
+    "conditionalWin": false,
+    "nonemptyWin": false,
+    "tailWins": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "361/800"
+      },
+      {
+        "k": 3,
+        "cap": "150416666667/500000000000"
+      },
+      {
+        "k": 4,
+        "cap": "361/1600"
+      },
+      {
+        "k": 5,
+        "cap": "361/2000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_26_P_13_13_50",
+    "rs": "50/1",
+    "pol": null,
+    "R": "1",
+    "mu": "1/1",
+    "diskStrict": false,
+    "diskBeatsChord": false,
+    "oldFactorialUpper12": "246363974307/40000000000",
+    "chordFactorialUpper12": "246363974307/40000000000",
+    "factorialUpper12": "246363974307/40000000000",
+    "varianceUpper12": "246363974307/40000000000",
+    "varianceReference": "25/26",
+    "poisson": false,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": false,
+    "nonemptyLower12": "3492059371/25000000000",
+    "conditionalMultiUpper12": "1/1",
+    "conditionalWin": false,
+    "nonemptyWin": false,
+    "tailWins": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "1/2"
+      },
+      {
+        "k": 3,
+        "cap": "166666666667/500000000000"
+      },
+      {
+        "k": 4,
+        "cap": "1/4"
+      },
+      {
+        "k": 5,
+        "cap": "1/5"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_30",
+    "rs": "30/1",
+    "pol": null,
+    "R": "1/4",
+    "mu": "1/16",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "567672363/62500000000",
+    "chordFactorialUpper12": "1948766899/500000000000",
+    "factorialUpper12": "2949920063/1000000000000",
+    "varianceUpper12": "61543670063/1000000000000",
+    "varianceReference": "591/9472",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": true,
+    "binomial": true,
+    "nonemptyLower12": "1907032499/31250000000",
+    "conditionalMultiUpper12": "6042437793/250000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "46092501/31250000000"
+      },
+      {
+        "k": 3,
+        "cap": "15364167/31250000000"
+      },
+      {
+        "k": 4,
+        "cap": "15364167/62500000000"
+      },
+      {
+        "k": 5,
+        "cap": "36874001/250000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_30",
+    "rs": "30/1",
+    "pol": null,
+    "R": "3/8",
+    "mu": "9/64",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "18598812009/500000000000",
+    "chordFactorialUpper12": "17005508573/1000000000000",
+    "factorialUpper12": "6075003777/500000000000",
+    "varianceUpper12": "132999616929/1000000000000",
+    "varianceReference": "21231/151552",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": true,
+    "binomial": true,
+    "nonemptyLower12": "134549996223/1000000000000",
+    "conditionalMultiUpper12": "705477047/15625000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "6075003777/1000000000000"
+      },
+      {
+        "k": 3,
+        "cap": "2025001259/1000000000000"
+      },
+      {
+        "k": 4,
+        "cap": "101250063/100000000000"
+      },
+      {
+        "k": 5,
+        "cap": "303750189/500000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_30",
+    "rs": "30/1",
+    "pol": null,
+    "R": "1/2",
+    "mu": "1/4",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "60212284417/500000000000",
+    "chordFactorialUpper12": "1431610017/25000000000",
+    "factorialUpper12": "18776747671/500000000000",
+    "varianceUpper12": "112526747671/500000000000",
+    "varianceReference": "147/592",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": true,
+    "binomial": true,
+    "nonemptyLower12": "231223252329/1000000000000",
+    "conditionalMultiUpper12": "81206139441/1000000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "18776747671/1000000000000"
+      },
+      {
+        "k": 3,
+        "cap": "6258915891/1000000000000"
+      },
+      {
+        "k": 4,
+        "cap": "1564728973/500000000000"
+      },
+      {
+        "k": 5,
+        "cap": "117354673/62500000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_30",
+    "rs": "30/1",
+    "pol": null,
+    "R": "5/8",
+    "mu": "25/64",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "383672177521/1000000000000",
+    "chordFactorialUpper12": "18528194687/100000000000",
+    "factorialUpper12": "53438303089/500000000000",
+    "varianceUpper12": "344913715553/1000000000000",
+    "varianceReference": "58575/151552",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": true,
+    "nonemptyLower12": "337186696911/1000000000000",
+    "conditionalMultiUpper12": "79241416667/500000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "53438303089/1000000000000"
+      },
+      {
+        "k": 3,
+        "cap": "17812767697/1000000000000"
+      },
+      {
+        "k": 4,
+        "cap": "8906383849/1000000000000"
+      },
+      {
+        "k": 5,
+        "cap": "5343830309/1000000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_30",
+    "rs": "30/1",
+    "pol": null,
+    "R": "3/4",
+    "mu": "9/16",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "696899565693/500000000000",
+    "chordFactorialUpper12": "5486903147/7812500000",
+    "factorialUpper12": "332299683391/1000000000000",
+    "varianceUpper12": "578393433391/1000000000000",
+    "varianceReference": "5247/9472",
+    "poisson": false,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": false,
+    "nonemptyLower12": "12385942447/31250000000",
+    "conditionalMultiUpper12": "83839927001/200000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "5192182553/31250000000"
+      },
+      {
+        "k": 3,
+        "cap": "27691640283/500000000000"
+      },
+      {
+        "k": 4,
+        "cap": "27691640283/1000000000000"
+      },
+      {
+        "k": 5,
+        "cap": "1661498417/100000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_30",
+    "rs": "30/1",
+    "pol": null,
+    "R": "9/10",
+    "mu": "81/100",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "98561615353/20000000000",
+    "chordFactorialUpper12": "98561615353/20000000000",
+    "factorialUpper12": "2609316992243/1000000000000",
+    "varianceUpper12": "2763216992243/1000000000000",
+    "varianceReference": "293139/370000",
+    "poisson": false,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": false,
+    "nonemptyLower12": "95940212839/500000000000",
+    "conditionalMultiUpper12": "1/1",
+    "conditionalWin": false,
+    "nonemptyWin": true,
+    "tailWins": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "81/200"
+      },
+      {
+        "k": 3,
+        "cap": "27/100"
+      },
+      {
+        "k": 4,
+        "cap": "81/400"
+      },
+      {
+        "k": 5,
+        "cap": "130465849613/1000000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_30",
+    "rs": "30/1",
+    "pol": null,
+    "R": "19/20",
+    "mu": "361/400",
+    "diskStrict": false,
+    "diskBeatsChord": false,
+    "oldFactorialUpper12": "656533534831/100000000000",
+    "chordFactorialUpper12": "656533534831/100000000000",
+    "factorialUpper12": "656533534831/100000000000",
+    "varianceUpper12": "665332909831/100000000000",
+    "varianceReference": "5212479/5920000",
+    "poisson": false,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": false,
+    "nonemptyLower12": "109068587081/1000000000000",
+    "conditionalMultiUpper12": "1/1",
+    "conditionalWin": false,
+    "nonemptyWin": false,
+    "tailWins": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "361/800"
+      },
+      {
+        "k": 3,
+        "cap": "150416666667/500000000000"
+      },
+      {
+        "k": 4,
+        "cap": "361/1600"
+      },
+      {
+        "k": 5,
+        "cap": "361/2000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_30",
+    "rs": "30/1",
+    "pol": null,
+    "R": "1",
+    "mu": "1/1",
+    "diskStrict": false,
+    "diskBeatsChord": false,
+    "oldFactorialUpper12": "8409506547911/1000000000000",
+    "chordFactorialUpper12": "8409506547911/1000000000000",
+    "factorialUpper12": "8409506547911/1000000000000",
+    "varianceUpper12": "8409506547911/1000000000000",
+    "varianceReference": "36/37",
+    "poisson": false,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": false,
+    "nonemptyLower12": "26568874651/250000000000",
+    "conditionalMultiUpper12": "1/1",
+    "conditionalWin": false,
+    "nonemptyWin": false,
+    "tailWins": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "1/2"
+      },
+      {
+        "k": 3,
+        "cap": "166666666667/500000000000"
+      },
+      {
+        "k": 4,
+        "cap": "1/4"
+      },
+      {
+        "k": 5,
+        "cap": "1/5"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_40",
+    "rs": "40/1",
+    "pol": null,
+    "R": "1/4",
+    "mu": "1/16",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "3828758231/500000000000",
+    "chordFactorialUpper12": "1635026787/500000000000",
+    "factorialUpper12": "2475000127/1000000000000",
+    "varianceUpper12": "61068750127/1000000000000",
+    "varianceReference": "591/9472",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": true,
+    "binomial": true,
+    "nonemptyLower12": "1914453123/31250000000",
+    "conditionalMultiUpper12": "10099980123/500000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "38671877/31250000000"
+      },
+      {
+        "k": 3,
+        "cap": "206250011/500000000000"
+      },
+      {
+        "k": 4,
+        "cap": "206250011/1000000000000"
+      },
+      {
+        "k": 5,
+        "cap": "123750007/1000000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_40",
+    "rs": "40/1",
+    "pol": null,
+    "R": "3/8",
+    "mu": "9/64",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "31670141689/1000000000000",
+    "chordFactorialUpper12": "3566930203/250000000000",
+    "factorialUpper12": "2548481789/250000000000",
+    "varianceUpper12": "131043536531/1000000000000",
+    "varianceReference": "21231/151552",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": true,
+    "binomial": true,
+    "nonemptyLower12": "67764018211/500000000000",
+    "conditionalMultiUpper12": "37608185821/1000000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "2548481789/500000000000"
+      },
+      {
+        "k": 3,
+        "cap": "84949393/50000000000"
+      },
+      {
+        "k": 4,
+        "cap": "84949393/100000000000"
+      },
+      {
+        "k": 5,
+        "cap": "254848179/500000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_40",
+    "rs": "40/1",
+    "pol": null,
+    "R": "1/2",
+    "mu": "1/4",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "12936799403/125000000000",
+    "chordFactorialUpper12": "6005645743/125000000000",
+    "factorialUpper12": "15753800739/500000000000",
+    "varianceUpper12": "109503800739/500000000000",
+    "varianceReference": "147/592",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": true,
+    "binomial": true,
+    "nonemptyLower12": "234246199261/1000000000000",
+    "conditionalMultiUpper12": "2101661733/31250000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "15753800739/1000000000000"
+      },
+      {
+        "k": 3,
+        "cap": "5251266913/1000000000000"
+      },
+      {
+        "k": 4,
+        "cap": "2625633457/1000000000000"
+      },
+      {
+        "k": 5,
+        "cap": "787690037/500000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_40",
+    "rs": "40/1",
+    "pol": null,
+    "R": "5/8",
+    "mu": "25/64",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "163204408417/500000000000",
+    "chordFactorialUpper12": "19431579171/125000000000",
+    "factorialUpper12": "8967009553/100000000000",
+    "varianceUpper12": "65541440981/200000000000",
+    "varianceReference": "58575/151552",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": true,
+    "nonemptyLower12": "69157990447/200000000000",
+    "conditionalMultiUpper12": "32414944011/250000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "8967009553/200000000000"
+      },
+      {
+        "k": 3,
+        "cap": "7472507961/500000000000"
+      },
+      {
+        "k": 4,
+        "cap": "7472507961/1000000000000"
+      },
+      {
+        "k": 5,
+        "cap": "4483504777/1000000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_40",
+    "rs": "40/1",
+    "pol": null,
+    "R": "3/4",
+    "mu": "9/16",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "1175483806053/1000000000000",
+    "chordFactorialUpper12": "147313429099/250000000000",
+    "factorialUpper12": "139400693881/500000000000",
+    "varianceUpper12": "262447568881/500000000000",
+    "varianceReference": "5247/9472",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": true,
+    "nonemptyLower12": "423099306119/1000000000000",
+    "conditionalMultiUpper12": "32947511817/100000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "139400693881/1000000000000"
+      },
+      {
+        "k": 3,
+        "cap": "46466897961/1000000000000"
+      },
+      {
+        "k": 4,
+        "cap": "23233448981/1000000000000"
+      },
+      {
+        "k": 5,
+        "cap": "13940069389/1000000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_40",
+    "rs": "40/1",
+    "pol": null,
+    "R": "9/10",
+    "mu": "81/100",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "1129175994671/250000000000",
+    "chordFactorialUpper12": "1129175994671/250000000000",
+    "factorialUpper12": "2189232611247/1000000000000",
+    "varianceUpper12": "2343132611247/1000000000000",
+    "varianceReference": "293139/370000",
+    "poisson": false,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": false,
+    "nonemptyLower12": "218755956953/1000000000000",
+    "conditionalMultiUpper12": "1/1",
+    "conditionalWin": false,
+    "nonemptyWin": true,
+    "tailWins": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "81/200"
+      },
+      {
+        "k": 3,
+        "cap": "27/100"
+      },
+      {
+        "k": 4,
+        "cap": "91218025469/500000000000"
+      },
+      {
+        "k": 5,
+        "cap": "109461630563/1000000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_40",
+    "rs": "40/1",
+    "pol": null,
+    "R": "19/20",
+    "mu": "361/400",
+    "diskStrict": false,
+    "diskBeatsChord": false,
+    "oldFactorialUpper12": "152612693849/25000000000",
+    "chordFactorialUpper12": "152612693849/25000000000",
+    "factorialUpper12": "152612693849/25000000000",
+    "varianceUpper12": "154812537599/25000000000",
+    "varianceReference": "5212479/5920000",
+    "poisson": false,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": false,
+    "nonemptyLower12": "116241665287/1000000000000",
+    "conditionalMultiUpper12": "1/1",
+    "conditionalWin": false,
+    "nonemptyWin": false,
+    "tailWins": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "361/800"
+      },
+      {
+        "k": 3,
+        "cap": "150416666667/500000000000"
+      },
+      {
+        "k": 4,
+        "cap": "361/1600"
+      },
+      {
+        "k": 5,
+        "cap": "361/2000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_40",
+    "rs": "40/1",
+    "pol": null,
+    "R": "1",
+    "mu": "1/1",
+    "diskStrict": false,
+    "diskBeatsChord": false,
+    "oldFactorialUpper12": "1975491778227/250000000000",
+    "chordFactorialUpper12": "1975491778227/250000000000",
+    "factorialUpper12": "1975491778227/250000000000",
+    "varianceUpper12": "1975491778227/250000000000",
+    "varianceReference": "36/37",
+    "poisson": false,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": false,
+    "nonemptyLower12": "1123347219/10000000000",
+    "conditionalMultiUpper12": "1/1",
+    "conditionalWin": false,
+    "nonemptyWin": false,
+    "tailWins": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "1/2"
+      },
+      {
+        "k": 3,
+        "cap": "166666666667/500000000000"
+      },
+      {
+        "k": 4,
+        "cap": "1/4"
+      },
+      {
+        "k": 5,
+        "cap": "1/5"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_75",
+    "rs": "75/1",
+    "pol": null,
+    "R": "1/4",
+    "mu": "1/16",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "2811713719/500000000000",
+    "chordFactorialUpper12": "2391581261/1000000000000",
+    "factorialUpper12": "1810112217/1000000000000",
+    "varianceUpper12": "60403862217/1000000000000",
+    "varianceReference": "591/9472",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": true,
+    "binomial": true,
+    "nonemptyLower12": "61594943891/1000000000000",
+    "conditionalMultiUpper12": "14693675339/1000000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "905056109/1000000000000"
+      },
+      {
+        "k": 3,
+        "cap": "30168537/100000000000"
+      },
+      {
+        "k": 4,
+        "cap": "30168537/200000000000"
+      },
+      {
+        "k": 5,
+        "cap": "90505611/1000000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_75",
+    "rs": "75/1",
+    "pol": null,
+    "R": "3/8",
+    "mu": "9/64",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "23700261079/1000000000000",
+    "chordFactorialUpper12": "10434817947/1000000000000",
+    "factorialUpper12": "7455414599/1000000000000",
+    "varianceUpper12": "64152511987/500000000000",
+    "varianceReference": "21231/151552",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": true,
+    "binomial": true,
+    "nonemptyLower12": "1368972927/10000000000",
+    "conditionalMultiUpper12": "2722995631/100000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "37277073/10000000000"
+      },
+      {
+        "k": 3,
+        "cap": "12425691/10000000000"
+      },
+      {
+        "k": 4,
+        "cap": "12425691/20000000000"
+      },
+      {
+        "k": 5,
+        "cap": "37277073/100000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_75",
+    "rs": "75/1",
+    "pol": null,
+    "R": "1/2",
+    "mu": "1/4",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "77602555453/1000000000000",
+    "chordFactorialUpper12": "7027647463/200000000000",
+    "factorialUpper12": "23043350069/1000000000000",
+    "varianceUpper12": "210543350069/1000000000000",
+    "varianceReference": "147/592",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": true,
+    "binomial": true,
+    "nonemptyLower12": "47695664993/200000000000",
+    "conditionalMultiUpper12": "48313300741/1000000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "2304335007/200000000000"
+      },
+      {
+        "k": 3,
+        "cap": "768111669/200000000000"
+      },
+      {
+        "k": 4,
+        "cap": "1920279173/1000000000000"
+      },
+      {
+        "k": 5,
+        "cap": "72010469/62500000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_75",
+    "rs": "75/1",
+    "pol": null,
+    "R": "5/8",
+    "mu": "25/64",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "60619486487/250000000000",
+    "chordFactorialUpper12": "22738318893/200000000000",
+    "factorialUpper12": "65580980623/1000000000000",
+    "varianceUpper12": "151809044999/500000000000",
+    "varianceReference": "58575/151552",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": true,
+    "binomial": true,
+    "nonemptyLower12": "44729313711/125000000000",
+    "conditionalMultiUpper12": "45817954143/500000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "4098811289/125000000000"
+      },
+      {
+        "k": 3,
+        "cap": "5465081719/500000000000"
+      },
+      {
+        "k": 4,
+        "cap": "5465081719/1000000000000"
+      },
+      {
+        "k": 5,
+        "cap": "409881129/125000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_75",
+    "rs": "75/1",
+    "pol": null,
+    "R": "3/4",
+    "mu": "9/16",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "864812153673/1000000000000",
+    "chordFactorialUpper12": "430955875407/1000000000000",
+    "factorialUpper12": "101951873143/500000000000",
+    "varianceUpper12": "224998748143/500000000000",
+    "varianceReference": "5247/9472",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": true,
+    "nonemptyLower12": "460548126857/1000000000000",
+    "conditionalMultiUpper12": "55342681469/250000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "101951873143/1000000000000"
+      },
+      {
+        "k": 3,
+        "cap": "6796791543/200000000000"
+      },
+      {
+        "k": 4,
+        "cap": "8495989429/500000000000"
+      },
+      {
+        "k": 5,
+        "cap": "2039037463/200000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_75",
+    "rs": "75/1",
+    "pol": null,
+    "R": "9/10",
+    "mu": "81/100",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "3934349331311/1000000000000",
+    "chordFactorialUpper12": "3934349331311/1000000000000",
+    "factorialUpper12": "400278619463/250000000000",
+    "varianceUpper12": "438753619463/250000000000",
+    "varianceReference": "293139/370000",
+    "poisson": false,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": false,
+    "nonemptyLower12": "272114827407/1000000000000",
+    "conditionalMultiUpper12": "1/1",
+    "conditionalWin": false,
+    "nonemptyWin": true,
+    "tailWins": [
+      false,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "81/200"
+      },
+      {
+        "k": 3,
+        "cap": "16678275811/62500000000"
+      },
+      {
+        "k": 4,
+        "cap": "16678275811/125000000000"
+      },
+      {
+        "k": 5,
+        "cap": "80055723893/1000000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_75",
+    "rs": "75/1",
+    "pol": null,
+    "R": "19/20",
+    "mu": "361/400",
+    "diskStrict": false,
+    "diskBeatsChord": false,
+    "oldFactorialUpper12": "2726236330377/500000000000",
+    "chordFactorialUpper12": "2726236330377/500000000000",
+    "factorialUpper12": "2726236330377/500000000000",
+    "varianceUpper12": "2770233205377/500000000000",
+    "varianceReference": "5212479/5920000",
+    "poisson": false,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": false,
+    "nonemptyLower12": "25633666531/200000000000",
+    "conditionalMultiUpper12": "1/1",
+    "conditionalWin": false,
+    "nonemptyWin": false,
+    "tailWins": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "361/800"
+      },
+      {
+        "k": 3,
+        "cap": "150416666667/500000000000"
+      },
+      {
+        "k": 4,
+        "cap": "361/1600"
+      },
+      {
+        "k": 5,
+        "cap": "361/2000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_37_P_37_0_75",
+    "rs": "75/1",
+    "pol": null,
+    "R": "1",
+    "mu": "1/1",
+    "diskStrict": false,
+    "diskBeatsChord": false,
+    "oldFactorialUpper12": "7184091707057/1000000000000",
+    "chordFactorialUpper12": "7184091707057/1000000000000",
+    "factorialUpper12": "7184091707057/1000000000000",
+    "varianceUpper12": "7184091707057/1000000000000",
+    "varianceReference": "36/37",
+    "poisson": false,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": false,
+    "nonemptyLower12": "122188269119/1000000000000",
+    "conditionalMultiUpper12": "1/1",
+    "conditionalWin": false,
+    "nonemptyWin": false,
+    "tailWins": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "1/2"
+      },
+      {
+        "k": 3,
+        "cap": "166666666667/500000000000"
+      },
+      {
+        "k": 4,
+        "cap": "1/4"
+      },
+      {
+        "k": 5,
+        "cap": "1/5"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_58_P_29_29_30",
+    "rs": "30/1",
+    "pol": null,
+    "R": "1/4",
+    "mu": "1/16",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "9903629097/1000000000000",
+    "chordFactorialUpper12": "4266296983/1000000000000",
+    "factorialUpper12": "645805051/200000000000",
+    "varianceUpper12": "12364555051/200000000000",
+    "varianceReference": "927/14848",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": true,
+    "nonemptyLower12": "15221371843/250000000000",
+    "conditionalMultiUpper12": "6629299923/250000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "403628157/250000000000"
+      },
+      {
+        "k": 3,
+        "cap": "134542719/250000000000"
+      },
+      {
+        "k": 4,
+        "cap": "134542719/500000000000"
+      },
+      {
+        "k": 5,
+        "cap": "161451263/1000000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_58_P_29_29_30",
+    "rs": "30/1",
+    "pol": null,
+    "R": "3/8",
+    "mu": "9/64",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "5047449809/125000000000",
+    "chordFactorialUpper12": "18614476147/1000000000000",
+    "factorialUpper12": "332489359/25000000000",
+    "varianceUpper12": "26829836747/200000000000",
+    "varianceReference": "33327/237568",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": true,
+    "binomial": true,
+    "nonemptyLower12": "6698760641/50000000000",
+    "conditionalMultiUpper12": "49634458791/1000000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "332489359/50000000000"
+      },
+      {
+        "k": 3,
+        "cap": "2216595727/1000000000000"
+      },
+      {
+        "k": 4,
+        "cap": "138537233/125000000000"
+      },
+      {
+        "k": 5,
+        "cap": "332489359/500000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_58_P_29_29_30",
+    "rs": "30/1",
+    "pol": null,
+    "R": "1/2",
+    "mu": "1/4",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "25923098123/200000000000",
+    "chordFactorialUpper12": "2507297717/40000000000",
+    "factorialUpper12": "41106600269/1000000000000",
+    "varianceUpper12": "228606600269/1000000000000",
+    "varianceReference": "231/928",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": true,
+    "nonemptyLower12": "45889339973/200000000000",
+    "conditionalMultiUpper12": "89577667259/1000000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "4110660027/200000000000"
+      },
+      {
+        "k": 3,
+        "cap": "1370220009/200000000000"
+      },
+      {
+        "k": 4,
+        "cap": "3425550023/1000000000000"
+      },
+      {
+        "k": 5,
+        "cap": "1027665007/500000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_58_P_29_29_30",
+    "rs": "30/1",
+    "pol": null,
+    "R": "5/8",
+    "mu": "25/64",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "41604305079/100000000000",
+    "chordFactorialUpper12": "202812304361/1000000000000",
+    "factorialUpper12": "1169886821/10000000000",
+    "varianceUpper12": "14201031659/40000000000",
+    "varianceReference": "92175/237568",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": true,
+    "nonemptyLower12": "6642613179/20000000000",
+    "conditionalMultiUpper12": "2201480783/12500000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "1169886821/20000000000"
+      },
+      {
+        "k": 3,
+        "cap": "4874528421/250000000000"
+      },
+      {
+        "k": 4,
+        "cap": "4874528421/500000000000"
+      },
+      {
+        "k": 5,
+        "cap": "1169886821/200000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_58_P_29_29_30",
+    "rs": "30/1",
+    "pol": null,
+    "R": "3/4",
+    "mu": "9/16",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "304078117499/200000000000",
+    "chordFactorialUpper12": "384386761987/500000000000",
+    "factorialUpper12": "363740016129/1000000000000",
+    "varianceUpper12": "609833766129/1000000000000",
+    "varianceReference": "8271/14848",
+    "poisson": false,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": false,
+    "nonemptyLower12": "76125998387/200000000000",
+    "conditionalMultiUpper12": "95562626129/200000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "36374001613/200000000000"
+      },
+      {
+        "k": 3,
+        "cap": "30311668011/500000000000"
+      },
+      {
+        "k": 4,
+        "cap": "30311668011/1000000000000"
+      },
+      {
+        "k": 5,
+        "cap": "18187000807/1000000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_58_P_29_29_30",
+    "rs": "30/1",
+    "pol": null,
+    "R": "9/10",
+    "mu": "81/100",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "203861696869/31250000000",
+    "chordFactorialUpper12": "203861696869/31250000000",
+    "factorialUpper12": "2856195934821/1000000000000",
+    "varianceUpper12": "3010095934821/1000000000000",
+    "varianceReference": "463239/580000",
+    "poisson": false,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": false,
+    "nonemptyLower12": "178959338689/1000000000000",
+    "conditionalMultiUpper12": "1/1",
+    "conditionalWin": false,
+    "nonemptyWin": true,
+    "tailWins": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "81/200"
+      },
+      {
+        "k": 3,
+        "cap": "27/100"
+      },
+      {
+        "k": 4,
+        "cap": "81/400"
+      },
+      {
+        "k": 5,
+        "cap": "71404898371/500000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_58_P_29_29_30",
+    "rs": "30/1",
+    "pol": null,
+    "R": "19/20",
+    "mu": "361/400",
+    "diskStrict": false,
+    "diskBeatsChord": false,
+    "oldFactorialUpper12": "1120453767579/125000000000",
+    "chordFactorialUpper12": "1120453767579/125000000000",
+    "factorialUpper12": "1120453767579/125000000000",
+    "varianceUpper12": "1131452986329/125000000000",
+    "varianceReference": "8244879/9280000",
+    "poisson": false,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": false,
+    "nonemptyLower12": "8255579831/100000000000",
+    "conditionalMultiUpper12": "1/1",
+    "conditionalWin": false,
+    "nonemptyWin": false,
+    "tailWins": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "361/800"
+      },
+      {
+        "k": 3,
+        "cap": "150416666667/500000000000"
+      },
+      {
+        "k": 4,
+        "cap": "361/1600"
+      },
+      {
+        "k": 5,
+        "cap": "361/2000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_58_P_29_29_30",
+    "rs": "30/1",
+    "pol": null,
+    "R": "1",
+    "mu": "1/1",
+    "diskStrict": false,
+    "diskBeatsChord": false,
+    "oldFactorialUpper12": "5869823349361/500000000000",
+    "chordFactorialUpper12": "5869823349361/500000000000",
+    "factorialUpper12": "5869823349361/500000000000",
+    "varianceUpper12": "5869823349361/500000000000",
+    "varianceReference": "57/58",
+    "poisson": false,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": false,
+    "nonemptyLower12": "15699022487/200000000000",
+    "conditionalMultiUpper12": "1/1",
+    "conditionalWin": false,
+    "nonemptyWin": false,
+    "tailWins": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "1/2"
+      },
+      {
+        "k": 3,
+        "cap": "166666666667/500000000000"
+      },
+      {
+        "k": 4,
+        "cap": "1/4"
+      },
+      {
+        "k": 5,
+        "cap": "1/5"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_58_P_29_29_50",
+    "rs": "50/1",
+    "pol": null,
+    "R": "1/4",
+    "mu": "1/16",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "3631695811/500000000000",
+    "chordFactorialUpper12": "3098811083/1000000000000",
+    "factorialUpper12": "2345392101/1000000000000",
+    "varianceUpper12": "60939142101/1000000000000",
+    "varianceReference": "927/14848",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": true,
+    "binomial": true,
+    "nonemptyLower12": "61327303949/1000000000000",
+    "conditionalMultiUpper12": "19121924083/1000000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "1172696051/1000000000000"
+      },
+      {
+        "k": 3,
+        "cap": "97724671/250000000000"
+      },
+      {
+        "k": 4,
+        "cap": "97724671/500000000000"
+      },
+      {
+        "k": 5,
+        "cap": "58634803/500000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_58_P_29_29_50",
+    "rs": "50/1",
+    "pol": null,
+    "R": "3/8",
+    "mu": "9/64",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "3013769439/100000000000",
+    "chordFactorialUpper12": "13520564839/1000000000000",
+    "factorialUpper12": "9660103031/1000000000000",
+    "varianceUpper12": "65254856203/500000000000",
+    "varianceReference": "33327/237568",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": true,
+    "binomial": true,
+    "nonemptyLower12": "33948737121/250000000000",
+    "conditionalMultiUpper12": "142274851/4000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "1207512879/250000000000"
+      },
+      {
+        "k": 3,
+        "cap": "402504293/250000000000"
+      },
+      {
+        "k": 4,
+        "cap": "402504293/500000000000"
+      },
+      {
+        "k": 5,
+        "cap": "15093911/31250000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_58_P_29_29_50",
+    "rs": "50/1",
+    "pol": null,
+    "R": "1/2",
+    "mu": "1/4",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "24627244577/250000000000",
+    "chordFactorialUpper12": "45529190673/1000000000000",
+    "factorialUpper12": "29857646803/1000000000000",
+    "varianceUpper12": "217357646803/1000000000000",
+    "varianceReference": "231/928",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": true,
+    "binomial": true,
+    "nonemptyLower12": "117535588299/500000000000",
+    "conditionalMultiUpper12": "63507672941/1000000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "7464411701/500000000000"
+      },
+      {
+        "k": 3,
+        "cap": "1244068617/250000000000"
+      },
+      {
+        "k": 4,
+        "cap": "1244068617/500000000000"
+      },
+      {
+        "k": 5,
+        "cap": "1492882341/1000000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_58_P_29_29_50",
+    "rs": "50/1",
+    "pol": null,
+    "R": "5/8",
+    "mu": "25/64",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "12406478357/40000000000",
+    "chordFactorialUpper12": "36828016129/250000000000",
+    "factorialUpper12": "84974352713/1000000000000",
+    "varianceUpper12": "40376432761/125000000000",
+    "varianceReference": "92175/237568",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": true,
+    "binomial": true,
+    "nonemptyLower12": "348137823643/1000000000000",
+    "conditionalMultiUpper12": "3813789169/31250000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "42487176357/1000000000000"
+      },
+      {
+        "k": 3,
+        "cap": "14162392119/1000000000000"
+      },
+      {
+        "k": 4,
+        "cap": "354059803/50000000000"
+      },
+      {
+        "k": 5,
+        "cap": "1062179409/250000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_58_P_29_29_50",
+    "rs": "50/1",
+    "pol": null,
+    "R": "3/4",
+    "mu": "9/16",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "557538564461/500000000000",
+    "chordFactorialUpper12": "11167927577/20000000000",
+    "factorialUpper12": "66050357481/250000000000",
+    "varianceUpper12": "127573794981/250000000000",
+    "varianceReference": "8271/14848",
+    "poisson": true,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": true,
+    "nonemptyLower12": "215199642519/500000000000",
+    "conditionalMultiUpper12": "30692596283/100000000000",
+    "conditionalWin": true,
+    "nonemptyWin": true,
+    "tailWins": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "66050357481/500000000000"
+      },
+      {
+        "k": 3,
+        "cap": "22016785827/500000000000"
+      },
+      {
+        "k": 4,
+        "cap": "22016785827/1000000000000"
+      },
+      {
+        "k": 5,
+        "cap": "13210071497/1000000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_58_P_29_29_50",
+    "rs": "50/1",
+    "pol": null,
+    "R": "9/10",
+    "mu": "81/100",
+    "diskStrict": true,
+    "diskBeatsChord": true,
+    "oldFactorialUpper12": "2839836751569/500000000000",
+    "chordFactorialUpper12": "2839836751569/500000000000",
+    "factorialUpper12": "1037294741269/500000000000",
+    "varianceUpper12": "1114244741269/500000000000",
+    "varianceReference": "463239/580000",
+    "poisson": false,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": false,
+    "nonemptyLower12": "227450042361/1000000000000",
+    "conditionalMultiUpper12": "1/1",
+    "conditionalWin": false,
+    "nonemptyWin": true,
+    "tailWins": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "81/200"
+      },
+      {
+        "k": 3,
+        "cap": "27/100"
+      },
+      {
+        "k": 4,
+        "cap": "172882456879/1000000000000"
+      },
+      {
+        "k": 5,
+        "cap": "103729474127/1000000000000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_58_P_29_29_50",
+    "rs": "50/1",
+    "pol": null,
+    "R": "19/20",
+    "mu": "361/400",
+    "diskStrict": false,
+    "diskBeatsChord": false,
+    "oldFactorialUpper12": "1001465901733/125000000000",
+    "chordFactorialUpper12": "1001465901733/125000000000",
+    "factorialUpper12": "1001465901733/125000000000",
+    "varianceUpper12": "1012465120483/125000000000",
+    "varianceReference": "8244879/9280000",
+    "poisson": false,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": false,
+    "nonemptyLower12": "91371493059/1000000000000",
+    "conditionalMultiUpper12": "1/1",
+    "conditionalWin": false,
+    "nonemptyWin": false,
+    "tailWins": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "361/800"
+      },
+      {
+        "k": 3,
+        "cap": "150416666667/500000000000"
+      },
+      {
+        "k": 4,
+        "cap": "361/1600"
+      },
+      {
+        "k": 5,
+        "cap": "361/2000"
+      }
+    ]
+  },
+  {
+    "id": "HEG2D/square_58_P_29_29_50",
+    "rs": "50/1",
+    "pol": null,
+    "R": "1",
+    "mu": "1/1",
+    "diskStrict": false,
+    "diskBeatsChord": false,
+    "oldFactorialUpper12": "10686490715117/1000000000000",
+    "chordFactorialUpper12": "10686490715117/1000000000000",
+    "factorialUpper12": "10686490715117/1000000000000",
+    "varianceUpper12": "10686490715117/1000000000000",
+    "varianceReference": "57/58",
+    "poisson": false,
+    "oldPoisson": false,
+    "chordPoisson": false,
+    "binomial": false,
+    "nonemptyLower12": "42784443353/500000000000",
+    "conditionalMultiUpper12": "1/1",
+    "conditionalWin": false,
+    "nonemptyWin": false,
+    "tailWins": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "tailsUpper12": [
+      {
+        "k": 2,
+        "cap": "1/2"
+      },
+      {
+        "k": 3,
+        "cap": "166666666667/500000000000"
+      },
+      {
+        "k": 4,
+        "cap": "1/4"
+      },
+      {
+        "k": 5,
+        "cap": "1/5"
+      }
+    ]
+  }
+]

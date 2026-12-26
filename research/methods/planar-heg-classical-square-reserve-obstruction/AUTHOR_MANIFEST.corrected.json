@@ -1,0 +1,15 @@
+{
+  "original": "6dcb9a248f833408aa40c65734cd2dd7a76ea71b",
+  "scope": "notation only; exact C versus outward upper, no numerical changes",
+  "files": {
+    "selection.json": "408411375ef88902e057cbfd0264191c193797db",
+    "README.md": "921f27255b3d7bae16ddf0f88ec285e39529e1e4",
+    "verify.js": "6f0601dee7cd52b902c8dc0d529933f2bf9179a3",
+    "rows.json": "c36c18d5b3d640f085730c90366393aa7c4614d6",
+    "source.json": "77be1c8c9a687a1933c169c2984a9ba7382f47b4",
+    "prior-count.json": "cbad15f5e88f84cce19e3176bbdf388cbd7ab585",
+    "prior-cross.json": "b9962cdd7c8e6662b5b55bc15c0eb699da5051f8",
+    "README.original.md": "da475e2fd6d368824a36788f885afd449077aa3a",
+    "ERRATUM.md": "5dc1b3ebec02a25fcab21707225a6d4dc2d0e14c"
+  }
+}
