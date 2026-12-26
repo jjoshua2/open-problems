@@ -1,0 +1,1416 @@
+[
+  {
+    "id": "Heisenberg/square_inf",
+    "Uhi": "-668482760000",
+    "Llo": "-673596411000",
+    "cl": "-500000000000",
+    "top": "500000000000",
+    "groundDistance": "143561072972",
+    "robustness": "168482760000",
+    "projectorOverlap": "855810658260",
+    "records": [
+      {
+        "name": "dimension",
+        "cap": "693147180560",
+        "Tmicro": "243069",
+        "margin": "167968",
+        "next": "-525178"
+      },
+      {
+        "name": "pair-3",
+        "cap": "621226662448",
+        "Tmicro": "271209",
+        "margin": "498104",
+        "next": "-123122"
+      },
+      {
+        "name": "causal-path-v4",
+        "cap": "462098120374",
+        "Tmicro": "364603",
+        "margin": "399017",
+        "next": "-63080"
+      }
+    ],
+    "best": {
+      "name": "causal-path-v4",
+      "cap": "462098120374",
+      "Tmicro": "364603",
+      "margin": "399017",
+      "next": "-63080"
+    },
+    "named": [
+      {
+        "Tmicro": 0,
+        "eU": "-668482760000",
+        "distance": "143561072972",
+        "robustness": "168482760000",
+        "positive": true
+      },
+      {
+        "Tmicro": 25000,
+        "eU": "-660641923536",
+        "distance": "136880039876",
+        "robustness": "160641923536",
+        "positive": true
+      },
+      {
+        "Tmicro": 50000,
+        "eU": "-652421209419",
+        "distance": "129875319991",
+        "robustness": "152421209419",
+        "positive": true
+      },
+      {
+        "Tmicro": 75000,
+        "eU": "-643792325470",
+        "distance": "122522806071",
+        "robustness": "143792325470",
+        "positive": true
+      },
+      {
+        "Tmicro": 100000,
+        "eU": "-634724098499",
+        "distance": "114795936010",
+        "robustness": "134724098499",
+        "positive": true
+      },
+      {
+        "Tmicro": 125000,
+        "eU": "-625182098000",
+        "distance": "106665372207",
+        "robustness": "125182098000",
+        "positive": true
+      },
+      {
+        "Tmicro": 150000,
+        "eU": "-615128199292",
+        "distance": "98098629318",
+        "robustness": "115128199292",
+        "positive": true
+      },
+      {
+        "Tmicro": 175000,
+        "eU": "-604520074408",
+        "distance": "89059640459",
+        "robustness": "104520074408",
+        "positive": true
+      },
+      {
+        "Tmicro": 200000,
+        "eU": "-593310596410",
+        "distance": "79508249629",
+        "robustness": "93310596410",
+        "positive": true
+      },
+      {
+        "Tmicro": 225000,
+        "eU": "-581447139435",
+        "distance": "69399615295",
+        "robustness": "81447139435",
+        "positive": true
+      },
+      {
+        "Tmicro": 250000,
+        "eU": "-568870752560",
+        "distance": "58683506454",
+        "robustness": "68870752560",
+        "positive": true
+      },
+      {
+        "Tmicro": 300000,
+        "eU": "-541305694031",
+        "distance": "35195825110",
+        "robustness": "41305694031",
+        "positive": true
+      },
+      {
+        "Tmicro": 350000,
+        "eU": "-509975026598",
+        "distance": "8499537409",
+        "robustness": "9975026598",
+        "positive": true
+      },
+      {
+        "Tmicro": 400000,
+        "eU": "-474050563001",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      }
+    ]
+  },
+  {
+    "id": "J1J2/honeycomb_inf_0.25",
+    "Uhi": "-426719952000",
+    "Llo": "-455940000000",
+    "cl": "-375000000000",
+    "top": "562500000000",
+    "groundDistance": "50783504182",
+    "robustness": "55167948800",
+    "projectorOverlap": "947716428591",
+    "records": [
+      {
+        "name": "dimension",
+        "cap": "693147180560",
+        "Tmicro": "74616",
+        "margin": "81975",
+        "next": "-611171"
+      },
+      {
+        "name": "archived-hex",
+        "cap": "534464333334",
+        "Tmicro": "96769",
+        "margin": "372927",
+        "next": "-161536"
+      },
+      {
+        "name": "archived-rank23",
+        "cap": "476812870549",
+        "Tmicro": "108470",
+        "margin": "59931",
+        "next": "-416881"
+      },
+      {
+        "name": "rank3-51/25",
+        "cap": "547182855574",
+        "Tmicro": "94520",
+        "margin": "228491",
+        "next": "-318691"
+      },
+      {
+        "name": "rank23-2/5,8/5,1/100",
+        "cap": "456693252162",
+        "Tmicro": "113248",
+        "margin": "354579",
+        "next": "-102114"
+      }
+    ],
+    "best": {
+      "name": "rank23-2/5,8/5,1/100",
+      "cap": "456693252162",
+      "Tmicro": "113248",
+      "margin": "354579",
+      "next": "-102114"
+    },
+    "named": [
+      {
+        "Tmicro": 0,
+        "eU": "-426719952000",
+        "distance": "50783504182",
+        "robustness": "55167948800",
+        "positive": true
+      },
+      {
+        "Tmicro": 25000,
+        "eU": "-417250138255",
+        "distance": "41485152051",
+        "robustness": "45066814138",
+        "positive": true
+      },
+      {
+        "Tmicro": 50000,
+        "eU": "-406537679267",
+        "distance": "30966654164",
+        "robustness": "33640191218",
+        "positive": true
+      },
+      {
+        "Tmicro": 75000,
+        "eU": "-394849952372",
+        "distance": "19490546691",
+        "robustness": "21173282530",
+        "positive": true
+      },
+      {
+        "Tmicro": 100000,
+        "eU": "-382203127123",
+        "distance": "7072706417",
+        "robustness": "7683335598",
+        "positive": true
+      },
+      {
+        "Tmicro": 125000,
+        "eU": "-368291619349",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 150000,
+        "eU": "-352915742336",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 175000,
+        "eU": "-335831434544",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 200000,
+        "eU": "-316737208187",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 225000,
+        "eU": "-295256203537",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 250000,
+        "eU": "-270911064932",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 300000,
+        "eU": "-218775797832",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 350000,
+        "eU": "-184118438804",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 400000,
+        "eU": "-149461079776",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      }
+    ]
+  },
+  {
+    "id": "J1J2/honeycomb_inf_0.3",
+    "Uhi": "-417390351000",
+    "Llo": "-446360000000",
+    "cl": "-375000000000",
+    "top": "600000000000",
+    "groundDistance": "40512205168",
+    "robustness": "43477283076",
+    "projectorOverlap": "958334231342",
+    "records": [
+      {
+        "name": "dimension",
+        "cap": "693147180560",
+        "Tmicro": "61156",
+        "margin": "242025",
+        "next": "-451121"
+      },
+      {
+        "name": "archived-hex",
+        "cap": "547536333334",
+        "Tmicro": "77420",
+        "margin": "88073",
+        "next": "-459462"
+      },
+      {
+        "name": "archived-rank23",
+        "cap": "487999299641",
+        "Tmicro": "86865",
+        "margin": "291836",
+        "next": "-196162"
+      },
+      {
+        "name": "rank3-163/100",
+        "cap": "597921153807",
+        "Tmicro": "70896",
+        "margin": "132879",
+        "next": "-465041"
+      },
+      {
+        "name": "rank23-3/5,33/20,1/20",
+        "cap": "473810840485",
+        "Tmicro": "89466",
+        "margin": "390345",
+        "next": "-83465"
+      }
+    ],
+    "best": {
+      "name": "rank23-3/5,33/20,1/20",
+      "cap": "473810840485",
+      "Tmicro": "89466",
+      "margin": "390345",
+      "next": "-83465"
+    },
+    "named": [
+      {
+        "Tmicro": 0,
+        "eU": "-417390351000",
+        "distance": "40512205168",
+        "robustness": "43477283076",
+        "positive": true
+      },
+      {
+        "Tmicro": 25000,
+        "eU": "-406859275085",
+        "distance": "30447718839",
+        "robustness": "32676179574",
+        "positive": true
+      },
+      {
+        "Tmicro": 50000,
+        "eU": "-395381263188",
+        "distance": "19478251451",
+        "robustness": "20903859680",
+        "positive": true
+      },
+      {
+        "Tmicro": 75000,
+        "eU": "-382822582554",
+        "distance": "7475995407",
+        "robustness": "8023161594",
+        "positive": true
+      },
+      {
+        "Tmicro": 100000,
+        "eU": "-369023074193",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 125000,
+        "eU": "-353789286222",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 150000,
+        "eU": "-336885348740",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 175000,
+        "eU": "-318020673342",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 200000,
+        "eU": "-296833108810",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 225000,
+        "eU": "-272865466228",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 250000,
+        "eU": "-245532154687",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 300000,
+        "eU": "-209446196832",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 350000,
+        "eU": "-174788837804",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 400000,
+        "eU": "-140131478776",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      }
+    ]
+  },
+  {
+    "id": "Heisenberg/triangular_144_P",
+    "Uhi": "-481852694317",
+    "Llo": "-568440600000",
+    "cl": "-375000000000",
+    "top": "750000000000",
+    "groundDistance": "81044754172",
+    "robustness": "94980172726",
+    "projectorOverlap": "913258545596",
+    "records": [
+      {
+        "name": "dimension",
+        "cap": "693147180560",
+        "Tmicro": "154155",
+        "margin": "590698",
+        "next": "-102448"
+      },
+      {
+        "name": "pair-9/5",
+        "cap": "674097959288",
+        "Tmicro": "158512",
+        "margin": "78594",
+        "next": "-595503"
+      },
+      {
+        "name": "triangle-3",
+        "cap": "649543168580",
+        "Tmicro": "164504",
+        "margin": "244913",
+        "next": "-404629"
+      },
+      {
+        "name": "star-4/5",
+        "cap": "612428919232",
+        "Tmicro": "174473",
+        "margin": "383492",
+        "next": "-228936"
+      },
+      {
+        "name": "star-17/20",
+        "cap": "612373891599",
+        "Tmicro": "174489",
+        "margin": "186346",
+        "next": "-426027"
+      },
+      {
+        "name": "star-9/10",
+        "cap": "612777254328",
+        "Tmicro": "174374",
+        "margin": "273371",
+        "next": "-339405"
+      }
+    ],
+    "best": {
+      "name": "star-17/20",
+      "cap": "612373891599",
+      "Tmicro": "174489",
+      "margin": "186346",
+      "next": "-426027"
+    },
+    "named": [
+      {
+        "Tmicro": 0,
+        "eU": "-481852694317",
+        "distance": "81044754172",
+        "robustness": "94980172726",
+        "positive": true
+      },
+      {
+        "Tmicro": 25000,
+        "eU": "-467725447281",
+        "distance": "70329635845",
+        "robustness": "82422619805",
+        "positive": true
+      },
+      {
+        "Tmicro": 50000,
+        "eU": "-453225340353",
+        "distance": "59331713808",
+        "robustness": "69533635869",
+        "positive": true
+      },
+      {
+        "Tmicro": 75000,
+        "eU": "-438337414814",
+        "distance": "48039642297",
+        "robustness": "56299924279",
+        "positive": true
+      },
+      {
+        "Tmicro": 100000,
+        "eU": "-423045900932",
+        "distance": "36441460413",
+        "robustness": "42707467495",
+        "positive": true
+      },
+      {
+        "Tmicro": 125000,
+        "eU": "-407334162242",
+        "distance": "24524549867",
+        "robustness": "28741477548",
+        "positive": true
+      },
+      {
+        "Tmicro": 150000,
+        "eU": "-391184635166",
+        "distance": "12275589182",
+        "robustness": "14386342370",
+        "positive": true
+      },
+      {
+        "Tmicro": 175000,
+        "eU": "-374658211243",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 200000,
+        "eU": "-357793769386",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 225000,
+        "eU": "-340508489240",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 250000,
+        "eU": "-322777137349",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 300000,
+        "eU": "-285905319509",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 350000,
+        "eU": "-247026872126",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 400000,
+        "eU": "-205973406708",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      }
+    ]
+  },
+  {
+    "id": "Heisenberg/triangular_576_P",
+    "Uhi": "-486029526848",
+    "Llo": "-568440600000",
+    "cl": "-375000000000",
+    "top": "750000000000",
+    "groundDistance": "84212763812",
+    "robustness": "98692912754",
+    "projectorOverlap": "910172431616",
+    "records": [
+      {
+        "name": "dimension",
+        "cap": "693147180560",
+        "Tmicro": "160181",
+        "margin": "518319",
+        "next": "-174827"
+      },
+      {
+        "name": "pair-9/5",
+        "cap": "674097959288",
+        "Tmicro": "164708",
+        "margin": "200170",
+        "next": "-473927"
+      },
+      {
+        "name": "triangle-3",
+        "cap": "649543168580",
+        "Tmicro": "170934",
+        "margin": "514870",
+        "next": "-134672"
+      },
+      {
+        "name": "star-4/5",
+        "cap": "612428919232",
+        "Tmicro": "181293",
+        "margin": "450794",
+        "next": "-161634"
+      },
+      {
+        "name": "star-17/20",
+        "cap": "612373891599",
+        "Tmicro": "181310",
+        "margin": "16562",
+        "next": "-595811"
+      },
+      {
+        "name": "star-9/10",
+        "cap": "612777254328",
+        "Tmicro": "181190",
+        "margin": "416137",
+        "next": "-196640"
+      }
+    ],
+    "best": {
+      "name": "star-17/20",
+      "cap": "612373891599",
+      "Tmicro": "181310",
+      "margin": "16562",
+      "next": "-595811"
+    },
+    "named": [
+      {
+        "Tmicro": 0,
+        "eU": "-486029526848",
+        "distance": "84212763812",
+        "robustness": "98692912754",
+        "positive": true
+      },
+      {
+        "Tmicro": 25000,
+        "eU": "-471956681394",
+        "distance": "73538907550",
+        "robustness": "86183716794",
+        "positive": true
+      },
+      {
+        "Tmicro": 50000,
+        "eU": "-457512411865",
+        "distance": "62583336606",
+        "robustness": "73344366103",
+        "positive": true
+      },
+      {
+        "Tmicro": 75000,
+        "eU": "-442681817149",
+        "distance": "51334748906",
+        "robustness": "60161615244",
+        "positive": true
+      },
+      {
+        "Tmicro": 100000,
+        "eU": "-427449188239",
+        "distance": "39781229612",
+        "robustness": "46621500657",
+        "positive": true
+      },
+      {
+        "Tmicro": 125000,
+        "eU": "-411797952733",
+        "distance": "27910209025",
+        "robustness": "32709291318",
+        "positive": true
+      },
+      {
+        "Tmicro": 150000,
+        "eU": "-395710614689",
+        "distance": "15708416966",
+        "robustness": "18409435279",
+        "positive": true
+      },
+      {
+        "Tmicro": 175000,
+        "eU": "-379223055539",
+        "distance": "3203068488",
+        "robustness": "3753827146",
+        "positive": true
+      },
+      {
+        "Tmicro": 200000,
+        "eU": "-362390912109",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 225000,
+        "eU": "-345164194291",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 250000,
+        "eU": "-327492916013",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 300000,
+        "eU": "-290746019462",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 350000,
+        "eU": "-251999291806",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 400000,
+        "eU": "-211084915051",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      }
+    ]
+  },
+  {
+    "id": "Heisenberg/triangular_768_P",
+    "Uhi": "-481852694317",
+    "Llo": "-568440600000",
+    "cl": "-375000000000",
+    "top": "750000000000",
+    "groundDistance": "81044754172",
+    "robustness": "94980172726",
+    "projectorOverlap": "913258545596",
+    "records": [
+      {
+        "name": "dimension",
+        "cap": "693147180560",
+        "Tmicro": "154155",
+        "margin": "590698",
+        "next": "-102448"
+      },
+      {
+        "name": "pair-9/5",
+        "cap": "674097959288",
+        "Tmicro": "158512",
+        "margin": "78594",
+        "next": "-595503"
+      },
+      {
+        "name": "triangle-3",
+        "cap": "649543168580",
+        "Tmicro": "164504",
+        "margin": "244913",
+        "next": "-404629"
+      },
+      {
+        "name": "star-4/5",
+        "cap": "612428919232",
+        "Tmicro": "174473",
+        "margin": "383492",
+        "next": "-228936"
+      },
+      {
+        "name": "star-17/20",
+        "cap": "612373891599",
+        "Tmicro": "174489",
+        "margin": "186346",
+        "next": "-426027"
+      },
+      {
+        "name": "star-9/10",
+        "cap": "612777254328",
+        "Tmicro": "174374",
+        "margin": "273371",
+        "next": "-339405"
+      }
+    ],
+    "best": {
+      "name": "star-17/20",
+      "cap": "612373891599",
+      "Tmicro": "174489",
+      "margin": "186346",
+      "next": "-426027"
+    },
+    "named": [
+      {
+        "Tmicro": 0,
+        "eU": "-481852694317",
+        "distance": "81044754172",
+        "robustness": "94980172726",
+        "positive": true
+      },
+      {
+        "Tmicro": 25000,
+        "eU": "-467725447281",
+        "distance": "70329635845",
+        "robustness": "82422619805",
+        "positive": true
+      },
+      {
+        "Tmicro": 50000,
+        "eU": "-453225340353",
+        "distance": "59331713808",
+        "robustness": "69533635869",
+        "positive": true
+      },
+      {
+        "Tmicro": 75000,
+        "eU": "-438337414814",
+        "distance": "48039642297",
+        "robustness": "56299924279",
+        "positive": true
+      },
+      {
+        "Tmicro": 100000,
+        "eU": "-423045900932",
+        "distance": "36441460413",
+        "robustness": "42707467495",
+        "positive": true
+      },
+      {
+        "Tmicro": 125000,
+        "eU": "-407334162242",
+        "distance": "24524549867",
+        "robustness": "28741477548",
+        "positive": true
+      },
+      {
+        "Tmicro": 150000,
+        "eU": "-391184635166",
+        "distance": "12275589182",
+        "robustness": "14386342370",
+        "positive": true
+      },
+      {
+        "Tmicro": 175000,
+        "eU": "-374658211243",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 200000,
+        "eU": "-357793769386",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 225000,
+        "eU": "-340508489240",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 250000,
+        "eU": "-322777137349",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 300000,
+        "eU": "-285905319509",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 350000,
+        "eU": "-247026872126",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 400000,
+        "eU": "-205973406708",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      }
+    ]
+  },
+  {
+    "id": "Heisenberg/triangular_1200_P",
+    "Uhi": "-497837247709",
+    "Llo": "-568440600000",
+    "cl": "-375000000000",
+    "top": "750000000000",
+    "groundDistance": "93168586972",
+    "robustness": "109188664630",
+    "projectorOverlap": "901559880558",
+    "records": [
+      {
+        "name": "dimension",
+        "cap": "693147180560",
+        "Tmicro": "177216",
+        "margin": "476959",
+        "next": "-216187"
+      },
+      {
+        "name": "pair-9/5",
+        "cap": "674097959288",
+        "Tmicro": "182224",
+        "margin": "421176",
+        "next": "-252921"
+      },
+      {
+        "name": "triangle-3",
+        "cap": "649543168580",
+        "Tmicro": "189113",
+        "margin": "190470",
+        "next": "-459073"
+      },
+      {
+        "name": "star-4/5",
+        "cap": "612428919232",
+        "Tmicro": "200573",
+        "margin": "542092",
+        "next": "-70336"
+      },
+      {
+        "name": "star-17/20",
+        "cap": "612373891599",
+        "Tmicro": "200591",
+        "margin": "556419",
+        "next": "-55953"
+      },
+      {
+        "name": "star-9/10",
+        "cap": "612777254328",
+        "Tmicro": "200459",
+        "margin": "532084",
+        "next": "-80692"
+      }
+    ],
+    "best": {
+      "name": "star-17/20",
+      "cap": "612373891599",
+      "Tmicro": "200591",
+      "margin": "556419",
+      "next": "-55953"
+    },
+    "named": [
+      {
+        "Tmicro": 0,
+        "eU": "-497837247709",
+        "distance": "93168586972",
+        "robustness": "109188664630",
+        "positive": true
+      },
+      {
+        "Tmicro": 25000,
+        "eU": "-483918193120",
+        "distance": "82611376743",
+        "robustness": "96816171662",
+        "positive": true
+      },
+      {
+        "Tmicro": 50000,
+        "eU": "-469631773453",
+        "distance": "71775530466",
+        "robustness": "84117131958",
+        "positive": true
+      },
+      {
+        "Tmicro": 75000,
+        "eU": "-454963250437",
+        "distance": "60649869579",
+        "robustness": "71078444833",
+        "positive": true
+      },
+      {
+        "Tmicro": 100000,
+        "eU": "-439897086737",
+        "distance": "49222609450",
+        "robustness": "57686299322",
+        "positive": true
+      },
+      {
+        "Tmicro": 125000,
+        "eU": "-424416891058",
+        "distance": "37481317746",
+        "robustness": "43926125385",
+        "positive": true
+      },
+      {
+        "Tmicro": 150000,
+        "eU": "-408505358656",
+        "distance": "25412869307",
+        "robustness": "29782541028",
+        "positive": true
+      },
+      {
+        "Tmicro": 175000,
+        "eU": "-392144206815",
+        "distance": "13003397207",
+        "robustness": "15239294947",
+        "positive": true
+      },
+      {
+        "Tmicro": 200000,
+        "eU": "-375401469260",
+        "distance": "304503108",
+        "robustness": "356861565",
+        "positive": true
+      },
+      {
+        "Tmicro": 225000,
+        "eU": "-358325666588",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 250000,
+        "eU": "-340824213760",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 300000,
+        "eU": "-304430464169",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 350000,
+        "eU": "-266056102355",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 400000,
+        "eU": "-225534923097",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      }
+    ]
+  },
+  {
+    "id": "Heisenberg/triangular_1728_P",
+    "Uhi": "-486029526848",
+    "Llo": "-568440600000",
+    "cl": "-375000000000",
+    "top": "750000000000",
+    "groundDistance": "84212763812",
+    "robustness": "98692912754",
+    "projectorOverlap": "910172431616",
+    "records": [
+      {
+        "name": "dimension",
+        "cap": "693147180560",
+        "Tmicro": "160181",
+        "margin": "518319",
+        "next": "-174827"
+      },
+      {
+        "name": "pair-9/5",
+        "cap": "674097959288",
+        "Tmicro": "164708",
+        "margin": "200170",
+        "next": "-473927"
+      },
+      {
+        "name": "triangle-3",
+        "cap": "649543168580",
+        "Tmicro": "170934",
+        "margin": "514870",
+        "next": "-134672"
+      },
+      {
+        "name": "star-4/5",
+        "cap": "612428919232",
+        "Tmicro": "181293",
+        "margin": "450794",
+        "next": "-161634"
+      },
+      {
+        "name": "star-17/20",
+        "cap": "612373891599",
+        "Tmicro": "181310",
+        "margin": "16562",
+        "next": "-595811"
+      },
+      {
+        "name": "star-9/10",
+        "cap": "612777254328",
+        "Tmicro": "181190",
+        "margin": "416137",
+        "next": "-196640"
+      }
+    ],
+    "best": {
+      "name": "star-17/20",
+      "cap": "612373891599",
+      "Tmicro": "181310",
+      "margin": "16562",
+      "next": "-595811"
+    },
+    "named": [
+      {
+        "Tmicro": 0,
+        "eU": "-486029526848",
+        "distance": "84212763812",
+        "robustness": "98692912754",
+        "positive": true
+      },
+      {
+        "Tmicro": 25000,
+        "eU": "-471956681394",
+        "distance": "73538907550",
+        "robustness": "86183716794",
+        "positive": true
+      },
+      {
+        "Tmicro": 50000,
+        "eU": "-457512411865",
+        "distance": "62583336606",
+        "robustness": "73344366103",
+        "positive": true
+      },
+      {
+        "Tmicro": 75000,
+        "eU": "-442681817149",
+        "distance": "51334748906",
+        "robustness": "60161615244",
+        "positive": true
+      },
+      {
+        "Tmicro": 100000,
+        "eU": "-427449188239",
+        "distance": "39781229612",
+        "robustness": "46621500657",
+        "positive": true
+      },
+      {
+        "Tmicro": 125000,
+        "eU": "-411797952733",
+        "distance": "27910209025",
+        "robustness": "32709291318",
+        "positive": true
+      },
+      {
+        "Tmicro": 150000,
+        "eU": "-395710614689",
+        "distance": "15708416966",
+        "robustness": "18409435279",
+        "positive": true
+      },
+      {
+        "Tmicro": 175000,
+        "eU": "-379223055539",
+        "distance": "3203068488",
+        "robustness": "3753827146",
+        "positive": true
+      },
+      {
+        "Tmicro": 200000,
+        "eU": "-362390912109",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 225000,
+        "eU": "-345164194291",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 250000,
+        "eU": "-327492916013",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 300000,
+        "eU": "-290746019462",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 350000,
+        "eU": "-251999291806",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 400000,
+        "eU": "-211084915051",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      }
+    ]
+  },
+  {
+    "id": "J1J2/triangular_400_P_0.125",
+    "Uhi": "-479631020071",
+    "Llo": "-528392300000",
+    "cl": "-375000000000",
+    "top": "843750000000",
+    "groundDistance": "76253767609",
+    "robustness": "85851093392",
+    "projectorOverlap": "920936587057",
+    "records": [
+      {
+        "name": "dimension",
+        "cap": "693147180560",
+        "Tmicro": "150950",
+        "margin": "453166",
+        "next": "-239980"
+      },
+      {
+        "name": "archived-star-11/8",
+        "cap": "621252210018",
+        "Tmicro": "168419",
+        "margin": "344112",
+        "next": "-277139"
+      },
+      {
+        "name": "archived-star-123/100",
+        "cap": "614298435004",
+        "Tmicro": "170326",
+        "margin": "24831",
+        "next": "-589467"
+      },
+      {
+        "name": "star-17/20",
+        "cap": "608184543411",
+        "Tmicro": "172038",
+        "margin": "167592",
+        "next": "-440591"
+      },
+      {
+        "name": "star-9/10",
+        "cap": "607838565053",
+        "Tmicro": "172136",
+        "margin": "120837",
+        "next": "-487000"
+      },
+      {
+        "name": "star-19/20",
+        "cap": "607870916609",
+        "Tmicro": "172127",
+        "margin": "22808",
+        "next": "-585062"
+      }
+    ],
+    "best": {
+      "name": "star-9/10",
+      "cap": "607838565053",
+      "Tmicro": "172136",
+      "margin": "120837",
+      "next": "-487000"
+    },
+    "named": [
+      {
+        "Tmicro": 0,
+        "eU": "-479631020071",
+        "distance": "76253767609",
+        "robustness": "85851093392",
+        "positive": true
+      },
+      {
+        "Tmicro": 25000,
+        "eU": "-465884955009",
+        "distance": "66235808785",
+        "robustness": "74572270776",
+        "positive": true
+      },
+      {
+        "Tmicro": 50000,
+        "eU": "-451608334061",
+        "distance": "55831187524",
+        "robustness": "62858120255",
+        "positive": true
+      },
+      {
+        "Tmicro": 75000,
+        "eU": "-436817291830",
+        "distance": "45051662520",
+        "robustness": "50721880476",
+        "positive": true
+      },
+      {
+        "Tmicro": 100000,
+        "eU": "-421467153657",
+        "distance": "33864675447",
+        "robustness": "38126895308",
+        "positive": true
+      },
+      {
+        "Tmicro": 125000,
+        "eU": "-405732580608",
+        "distance": "22397517085",
+        "robustness": "25216476396",
+        "positive": true
+      },
+      {
+        "Tmicro": 150000,
+        "eU": "-389642718205",
+        "distance": "10671428324",
+        "robustness": "12014538015",
+        "positive": true
+      },
+      {
+        "Tmicro": 175000,
+        "eU": "-373087111195",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 200000,
+        "eU": "-356164363881",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 225000,
+        "eU": "-338837447414",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 250000,
+        "eU": "-321031575534",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 300000,
+        "eU": "-283901270792",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 350000,
+        "eU": "-244598108287",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      },
+      {
+        "Tmicro": 400000,
+        "eU": "-202925606197",
+        "distance": "0",
+        "robustness": "0",
+        "positive": false
+      }
+    ]
+  }
+]

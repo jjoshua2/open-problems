@@ -1,0 +1,254 @@
+{
+  "official": [
+    {
+      "id": "tdl/Heisenberg/square_inf",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "d31841b820161cac9451f19746c48d0dd1d27df3",
+      "model": "Heisenberg",
+      "lattice": "square",
+      "N": "inf",
+      "boundary": "TDL",
+      "params": {},
+      "verified": true
+    },
+    {
+      "id": "tdl/J1J2/honeycomb_inf_0.3",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "524e3e9aba878c185524684cb2a5eb4c4ab883e7",
+      "model": "J1J2",
+      "lattice": "honeycomb",
+      "N": "inf",
+      "boundary": "TDL",
+      "params": {
+        "J2": 0.3
+      },
+      "verified": true
+    },
+    {
+      "id": "tdl/J1J2/honeycomb_inf_0.3",
+      "ref": "main",
+      "sha": "524e3e9aba878c185524684cb2a5eb4c4ab883e7",
+      "model": "J1J2",
+      "lattice": "honeycomb",
+      "N": "inf",
+      "boundary": "TDL",
+      "params": {
+        "J2": 0.3
+      },
+      "verified": true
+    },
+    {
+      "id": "tdl/Heisenberg/square_inf",
+      "ref": "main",
+      "sha": "d31841b820161cac9451f19746c48d0dd1d27df3",
+      "model": "Heisenberg",
+      "lattice": "square",
+      "N": "inf",
+      "boundary": "TDL",
+      "params": {},
+      "verified": true
+    },
+    {
+      "id": "tdl/J1J2/honeycomb_inf_0.25",
+      "ref": "main",
+      "sha": "a17497e9e7e3c69358e067eb583dc02eb4a092b4",
+      "model": "J1J2",
+      "lattice": "honeycomb",
+      "N": "inf",
+      "boundary": "TDL",
+      "params": {
+        "J2": 0.25
+      },
+      "verified": true
+    },
+    {
+      "id": "tdl/J1J2/honeycomb_inf_0.25",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "a17497e9e7e3c69358e067eb583dc02eb4a092b4",
+      "model": "J1J2",
+      "lattice": "honeycomb",
+      "N": "inf",
+      "boundary": "TDL",
+      "params": {
+        "J2": 0.25
+      },
+      "verified": true
+    },
+    {
+      "id": "data/Heisenberg/triangular_576_P",
+      "ref": "main",
+      "sha": "16f30fa2cb843615feaf759724320b19b00b05a1",
+      "model": "Heisenberg",
+      "lattice": "triangular",
+      "N": 576,
+      "boundary": "P",
+      "params": {},
+      "verified": true
+    },
+    {
+      "id": "data/J1J2/triangular_400_P_0.125",
+      "ref": "main",
+      "sha": "783862ff87f7eb6c718546135f47cf6588de19a4",
+      "model": "J1J2",
+      "lattice": "triangular",
+      "N": 400,
+      "boundary": "P",
+      "params": {
+        "J2": 0.125
+      },
+      "cluster": "20 x 20 torus of the triangular lattice, periodic along both primitive vectors (Iqbal et al., PRB 93, 144411, Table IV: 'on 6x6 and 8x8 tori'; Table III lists the L = 6 to 20 clusters of the same construction)",
+      "verified": true
+    },
+    {
+      "id": "data/J1J2/triangular_400_P_0.125",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "783862ff87f7eb6c718546135f47cf6588de19a4",
+      "model": "J1J2",
+      "lattice": "triangular",
+      "N": 400,
+      "boundary": "P",
+      "params": {
+        "J2": 0.125
+      },
+      "cluster": "20 x 20 torus of the triangular lattice, periodic along both primitive vectors (Iqbal et al., PRB 93, 144411, Table IV: 'on 6x6 and 8x8 tori'; Table III lists the L = 6 to 20 clusters of the same construction)",
+      "verified": true
+    },
+    {
+      "id": "data/Heisenberg/triangular_144_P",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "d2b3cea0ab1fb3048df30a0b47d17cf92d66f167",
+      "model": "Heisenberg",
+      "lattice": "triangular",
+      "N": 144,
+      "boundary": "P",
+      "params": {},
+      "verified": true
+    },
+    {
+      "id": "data/Heisenberg/triangular_576_P",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "16f30fa2cb843615feaf759724320b19b00b05a1",
+      "model": "Heisenberg",
+      "lattice": "triangular",
+      "N": 576,
+      "boundary": "P",
+      "params": {},
+      "verified": true
+    },
+    {
+      "id": "data/Heisenberg/triangular_144_P",
+      "ref": "main",
+      "sha": "d2b3cea0ab1fb3048df30a0b47d17cf92d66f167",
+      "model": "Heisenberg",
+      "lattice": "triangular",
+      "N": 144,
+      "boundary": "P",
+      "params": {},
+      "verified": true
+    },
+    {
+      "id": "data/Heisenberg/triangular_768_P",
+      "ref": "main",
+      "sha": "81d4efc3839ff0370522498bfe10d3e6a2135264",
+      "model": "Heisenberg",
+      "lattice": "triangular",
+      "N": 768,
+      "boundary": "P",
+      "params": {},
+      "cluster": "torus of N = 3L^2 = 768 sites (L = 16) with the full 60-degree rotation symmetry: edge vectors 16(a1 + a2) and 16(2 a2 - a1), each of length 16 sqrt(3) (a1, a2 the triangular Bravais vectors, 60 degrees apart). arXiv:2612.08449 prints 'tori of N = 3L^2 sites, with L up to 24' and evaluates every energy on the state projected with the 60-degree rotation R (Supplemental Material Eq. (S4), 'RK has order 6'), so R maps the torus onto itself. A torus invariant under R has edge vectors (a, b) and R(a, b) in the basis a1, a2 and a^2 + ab + b^2 sites; for N = 768 the only solution up to a reflection is a = b = 16 (2 and 5 are inert in the Eisenstein integers, 3 ramifies), so the cluster is the one printed by implication (RULES.md 8, implied facts, 2026-11-26)",
+      "verified": true
+    },
+    {
+      "id": "data/Heisenberg/triangular_1200_P",
+      "ref": "main",
+      "sha": "1047858b4c3b9a4ba81b175fe6f0e3e09793b386",
+      "model": "Heisenberg",
+      "lattice": "triangular",
+      "N": 1200,
+      "boundary": "P",
+      "params": {},
+      "cluster": "torus of N = 3L^2 = 1200 sites (L = 20) with the full 60-degree rotation symmetry: edge vectors 20(a1 + a2) and 20(2 a2 - a1), each of length 20 sqrt(3) (a1, a2 the triangular Bravais vectors, 60 degrees apart). arXiv:2612.08449 prints 'tori of N = 3L^2 sites, with L up to 24' and evaluates every energy on the state projected with the 60-degree rotation R (Supplemental Material Eq. (S4), 'RK has order 6'), so R maps the torus onto itself. A torus invariant under R has edge vectors (a, b) and R(a, b) in the basis a1, a2 and a^2 + ab + b^2 sites; for N = 1200 the only solution up to a reflection is a = b = 20 (2 and 5 are inert in the Eisenstein integers, 3 ramifies), so the cluster is the one printed by implication (RULES.md 8, implied facts, 2026-11-26)",
+      "verified": true
+    },
+    {
+      "id": "data/Heisenberg/triangular_768_P",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "81d4efc3839ff0370522498bfe10d3e6a2135264",
+      "model": "Heisenberg",
+      "lattice": "triangular",
+      "N": 768,
+      "boundary": "P",
+      "params": {},
+      "cluster": "torus of N = 3L^2 = 768 sites (L = 16) with the full 60-degree rotation symmetry: edge vectors 16(a1 + a2) and 16(2 a2 - a1), each of length 16 sqrt(3) (a1, a2 the triangular Bravais vectors, 60 degrees apart). arXiv:2612.08449 prints 'tori of N = 3L^2 sites, with L up to 24' and evaluates every energy on the state projected with the 60-degree rotation R (Supplemental Material Eq. (S4), 'RK has order 6'), so R maps the torus onto itself. A torus invariant under R has edge vectors (a, b) and R(a, b) in the basis a1, a2 and a^2 + ab + b^2 sites; for N = 768 the only solution up to a reflection is a = b = 16 (2 and 5 are inert in the Eisenstein integers, 3 ramifies), so the cluster is the one printed by implication (RULES.md 8, implied facts, 2026-11-26)",
+      "verified": true
+    },
+    {
+      "id": "data/Heisenberg/triangular_1728_P",
+      "ref": "main",
+      "sha": "383f697df803c583f4c2f5206c4da80bfa7aa041",
+      "model": "Heisenberg",
+      "lattice": "triangular",
+      "N": 1728,
+      "boundary": "P",
+      "params": {},
+      "cluster": "torus of N = 3L^2 = 1728 sites (L = 24) with the full 60-degree rotation symmetry: edge vectors 24(a1 + a2) and 24(2 a2 - a1), each of length 24 sqrt(3) (a1, a2 the triangular Bravais vectors, 60 degrees apart). arXiv:2612.08449 prints 'tori of N = 3L^2 sites, with L up to 24' and evaluates every energy on the state projected with the 60-degree rotation R (Supplemental Material Eq. (S4), 'RK has order 6'), so R maps the torus onto itself. A torus invariant under R has edge vectors (a, b) and R(a, b) in the basis a1, a2 and a^2 + ab + b^2 sites; for N = 1728 the only solution up to a reflection is a = b = 24 (2 and 5 are inert in the Eisenstein integers, 3 ramifies), so the cluster is the one printed by implication (RULES.md 8, implied facts, 2026-11-26)",
+      "verified": true
+    },
+    {
+      "id": "data/Heisenberg/triangular_1728_P",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "383f697df803c583f4c2f5206c4da80bfa7aa041",
+      "model": "Heisenberg",
+      "lattice": "triangular",
+      "N": 1728,
+      "boundary": "P",
+      "params": {},
+      "cluster": "torus of N = 3L^2 = 1728 sites (L = 24) with the full 60-degree rotation symmetry: edge vectors 24(a1 + a2) and 24(2 a2 - a1), each of length 24 sqrt(3) (a1, a2 the triangular Bravais vectors, 60 degrees apart). arXiv:2612.08449 prints 'tori of N = 3L^2 sites, with L up to 24' and evaluates every energy on the state projected with the 60-degree rotation R (Supplemental Material Eq. (S4), 'RK has order 6'), so R maps the torus onto itself. A torus invariant under R has edge vectors (a, b) and R(a, b) in the basis a1, a2 and a^2 + ab + b^2 sites; for N = 1728 the only solution up to a reflection is a = b = 24 (2 and 5 are inert in the Eisenstein integers, 3 ramifies), so the cluster is the one printed by implication (RULES.md 8, implied facts, 2026-11-26)",
+      "verified": true
+    },
+    {
+      "id": "data/Heisenberg/triangular_1200_P",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "1047858b4c3b9a4ba81b175fe6f0e3e09793b386",
+      "model": "Heisenberg",
+      "lattice": "triangular",
+      "N": 1200,
+      "boundary": "P",
+      "params": {},
+      "cluster": "torus of N = 3L^2 = 1200 sites (L = 20) with the full 60-degree rotation symmetry: edge vectors 20(a1 + a2) and 20(2 a2 - a1), each of length 20 sqrt(3) (a1, a2 the triangular Bravais vectors, 60 degrees apart). arXiv:2612.08449 prints 'tori of N = 3L^2 sites, with L up to 24' and evaluates every energy on the state projected with the 60-degree rotation R (Supplemental Material Eq. (S4), 'RK has order 6'), so R maps the torus onto itself. A torus invariant under R has edge vectors (a, b) and R(a, b) in the basis a1, a2 and a^2 + ab + b^2 sites; for N = 1200 the only solution up to a reflection is a = b = 20 (2 and 5 are inert in the Eisenstein integers, 3 ramifies), so the cluster is the one printed by implication (RULES.md 8, implied facts, 2026-11-26)",
+      "verified": true
+    }
+  ],
+  "active": [
+    [
+      "| J1J2/triangular_400_P_0.125 | −479631020/1000000000 (upward-rounded from exact rational) | −23981551/31250 = −767.409632 | Explicit normalized periodic 5×5 seam-matching Rayleigh trial on actual 20×20 primitive torus; first verified deterministic research baseline here, not restricted-subspace minimum. | Stronger nominal Gutzwiller VMC −803.064 total (−.501915 physical/site), not beaten. No record claim. | [Independent exact finite witness](research/certified-triangular-j1j2-weighted-seam-depth/INDEPENDENT_SEAM_AUDIT.md) |"
+    ],
+    [
+      "Heisenberg/triangular_1200_P,-2842203/5000000,-8526609/3125,-0.5684406,-2728.51488,4800,ENT16-CORRECTED,\"ready, attributed corrected proof\",\"Triangular ENT16 corrected arithmetic, 19 active finite instances (2026-12-25 UTC)\",5868,2,acb8d1041b4b786968eb438128143dd24da4c69d,https://github.com/jjoshua2/open-problems/blob/43302ae2d065dc3dd116ee1722a46fb16ba2063b/CERTIFIED_LOWER_BOUNDS.md#L5868",
+      "Heisenberg/triangular_144_P,-2842203/5000000,-25579827/78125,-0.5684406,-327.4217856,576,ENT16-CORRECTED,\"ready, attributed corrected proof\",\"Triangular ENT16 corrected arithmetic, 19 active finite instances (2026-12-25 UTC)\",5870,4,acb8d1041b4b786968eb438128143dd24da4c69d,https://github.com/jjoshua2/open-problems/blob/43302ae2d065dc3dd116ee1722a46fb16ba2063b/CERTIFIED_LOWER_BOUNDS.md#L5870",
+      "Heisenberg/triangular_1728_P,-2842203/5000000,-306957924/78125,-0.5684406,-3929.0614272,6912,ENT16-CORRECTED,\"ready, attributed corrected proof\",\"Triangular ENT16 corrected arithmetic, 19 active finite instances (2026-12-25 UTC)\",5871,2,acb8d1041b4b786968eb438128143dd24da4c69d,https://github.com/jjoshua2/open-problems/blob/43302ae2d065dc3dd116ee1722a46fb16ba2063b/CERTIFIED_LOWER_BOUNDS.md#L5871",
+      "Heisenberg/triangular_576_P,-2842203/5000000,-102319308/78125,-0.5684406,-1309.6871424,2304,ENT16-CORRECTED,\"ready, attributed corrected proof\",\"Triangular ENT16 corrected arithmetic, 19 active finite instances (2026-12-25 UTC)\",5877,4,acb8d1041b4b786968eb438128143dd24da4c69d,https://github.com/jjoshua2/open-problems/blob/43302ae2d065dc3dd116ee1722a46fb16ba2063b/CERTIFIED_LOWER_BOUNDS.md#L5877",
+      "Heisenberg/triangular_768_P,-2842203/5000000,-136425744/78125,-0.5684406,-1746.2495232,3072,ENT16-CORRECTED,\"ready, attributed corrected proof\",\"Triangular ENT16 corrected arithmetic, 19 active finite instances (2026-12-25 UTC)\",5878,2,acb8d1041b4b786968eb438128143dd24da4c69d,https://github.com/jjoshua2/open-problems/blob/43302ae2d065dc3dd116ee1722a46fb16ba2063b/CERTIFIED_LOWER_BOUNDS.md#L5878",
+      "J1J2/triangular_400_P_0.125,-5283923/10000000,-5283923/6250,-0.5283923,-845.42768,1600,ENT16-CORRECTED,\"ready, attributed corrected proof\",\"Triangular ENT16 corrected arithmetic, 19 active finite instances (2026-12-25 UTC)\",5884,3,acb8d1041b4b786968eb438128143dd24da4c69d,https://github.com/jjoshua2/open-problems/blob/43302ae2d065dc3dd116ee1722a46fb16ba2063b/CERTIFIED_LOWER_BOUNDS.md#L5884"
+    ],
+    [
+      "| J1J2/honeycomb_inf_0.25 | -0.45594 | -0.426719952 | [-1.82376,-1.706879808] | -0.4378 | a17497e9e7e3c69358e067eb583dc02eb4a092b4 |",
+      "| J1J2/honeycomb_inf_0.3 | -0.44636 | -0.417390351 | [-1.78544,-1.669561404] | -0.4255 | 524e3e9aba878c185524684cb2a5eb4c4ab883e7 |",
+      "| Heisenberg/square_inf | -673596411/1000000000 = -0.673596411 | -16712069/25000000 = -0.668482760 | [-2.694385644,-2.673931040] | d31841b820161cac9451f19746c48d0dd1d27df3 |"
+    ]
+  ],
+  "prior": [
+    [
+      "129215fc6b96e60c03e37adb417b27317f52a415",
+      "# Honeycomb J1-J2 rank-2 / rank-3 conditional entropy cover\nCandidate pending independent review. No ground-energy or class-floor change; no phase, actual transition, exact depth, or arbitrary finite transfer. Actual QMBL J1J2/honeycomb_inf_0.25 and _0.3 spin-1/2 physical S.S/site, J1=1, kB=1, raw x4. Source fresh live+8f93cdc52874c5da118c520485f6ce9b5d2eda16 match a17497e9e7e3c69358e067eb583dc02eb4a092b4 and 524e3e9aba878c185524684cb2a5eb4c4ab883e7. Independent class floors alpha=−.422/−.4145 for arbitrary mixed ≤6-producible states; unchanged independently registered U=−.426719952/−.417390351. Registry snapshot 8f3053b3e046203e8b32106afcdf4aab269b01e1. Prior hexagon entropy affine upper at class floor .479631/.501453, sufficient positive temperatures .009840798/.005763951 (second includes updated 108-spin trial), exact archived anchors in source receipts. No nominal energy used.\n\n## Derivation and geometry\nQuantum chain rule S(rho)=sum_i S(i|all earlier), SSA bounds this from above by sum of S(i|chosen earlier subset). Use actual honeycomb cell (x,y), sublattice A/B; A(x,y) has B(x,y),B(x−1,y),B(x,y−1) NN. NNN edges same sublattice, primitive differences ±e1,±e2,±(e1−e2). On L×L torus L≥4 put all A before all B, each color lexicographically ordered by (x,y). A root with x,y>0 chooses A(x−1,y),A(x,y−1), adjacent NNN leaves both earlier; otherwise empty conditioning. Every B chooses its three NN A leaves, pairwise NNN. Thus ranks 2 and 3 cover (L−1)^2 and L² sites respectively. Thin B rank3 conditionings by f=(L−1)^2/L², in the convex upper bound (f times valid rank3 conditional entropy and 1−f times empty bound ln2); no state dependence, no requirement to realize independent choices. Each term is valid for the same global order, avoids cyclic arbitrary root-wise conditioning.\n\nAverage translations, permutations of the three NN directions d=(0,−e1,−e2), and sublattice exchange/inversion. For permuted d'_i, affine M columns d'_0−d'_1,d'_0−d'_2; A(x)→A(Mx), B(x)→B(Mx+d'_0), unimodular integer and maps NN and NNN literally. Inversion A(x)→B(−x), B(x)→A(−x). Thus each NN and NNN respectively single orbit; maps apply to all states, never impose state invariance. Literal independent checks in checker enumerate all 12 orientations plus translations L4/5/7. Analytic infinite-lattice count: N=2L², NN 3N/2, NNN 3N. Before thinning the rank2 root and leaf NNN edge coefficients per bond are f/3 and f/6 respectively, rank3 root NN 1 and rank3 leaf NNN 1/2. After thinning rank3 by f both reference lines share factor f. \n\nFor reference R_r=exp(−b_r S_root·Σ S_leaf) (positive unnormalized), DPI relative entropy under trace-root gives S(root|leaf)≤b_r ⟨S_root·T⟩ + ⟨ln Tr_root R_r⟩. This follows either directly or by normalizing R, whose log trace cancels. For leaf total j, trace is scalar z_j=Σ_{J=|j−1/2|}^{j+1/2}(2J+1) exp[−b_r(J(J+1)−3/4−j(j+1))/2]/(2j+1), no restriction to a single j. Choose linear majorant ln z_j≤A_r+κ_r j(j+1) using exact all allowed j (rank2 j=0,1; rank3 j=1/2,3/2) and directed rational upper logs. Then S(root|leaf)≤a_r+b_r∑root-leaf X+2κ_r∑leaf-leaf X, a_r=A_r+3rκ_r/4. This is the previously independently reviewed toolkit conditional_reference; pinned helper unchanged. Directed positive exponential series and atanh log with rational tails, as audited.\n\nTotal entropy/site cap s≤ f[a+c e]+(1−f)ln2 where a=(a2+a3)/2, c=b3 and κ3+(b2+κ2)/3=c J2. For example rank3 supplies NNN κ3 per bond, rank2 supplies (b2+κ2)/3 after affine majorant and equal counts. No residual energy reserve or independence assumption. This bound holds for arbitrary normalized states on square compatible tori, with actual finite e. For class Gibbs truncation inference use only prior class L and upper U in thermodynamic limit, same physical H, entropy c sign checked: F=e−Ts≥(1−Tfc)e−T[f a+(1−f)ln2], so if e≥alpha up to o(1), limiting F lower≥alpha−T(a+c alpha), strictly greater than U at selected threshold. Pure trial product bounds limsup F≤U; compatible sequences whose finite U_N approach U, class floors hold with o(1) boundary. Strict limiting margin implies excludes arbitrary mixed ≤6-producible Gibbs at each fixed T up to stated endpoint for all sufficiently large L. Seam factor tends to1; exact Lmin in output controls only half strict margin from entropy seam; not a finite transition size or control of energy convergence, class-floor o(1) separately needed. T=0 uses prior ground-class proof.\n\n## Candidate results and controls\nExact class-floor caps .36777287054815067 and .41057929964080103. Sufficient T/J1 .012833/.007039 versus prior .009840798/.005763951 (+30.4%, +22.1%). Rank3-only T=.010458/.005417: first improves prior, second a nonwin; no optimization optimality claimed. Fixed rational proposals b3,b2,κ2=(2.32,.4,.02)/(1.96,.64,.06), κ3=.44/133/375. Rank3-only b3=2.04/1.63. Exact next grid .000001 fails selected affine line, not general impossibility. Incorrect keeping κ3=b3 J2 after adding rank2 violates exact coefficient identity; forcing common slope b2=b3 and κ2=0 demands negative κ3 at both (negative control only for imposed nonnegative reserve, not proof no common slope possible). A positive delta in actual temperature doesn't imply monotonic phase. Order control requires literal earlier sets checked independently; cyclic all-root conditioning invalid as in toolkit.\nReproduce: python -B checker.py, stdlib and entropy_cover.py exact pinned helper. JSON stdout should equal result.json (float display only, all decisions exact Fraction). Source receipts record class/upper anchors and pinned live official paths; old exact proof not replaced. No branch or public edits before independent review.\n"
+    ],
+    [
+      "29ae614eb52bd86a0743810923b10bdf7f1c25ec",
+      "# Actual triangular spin-half arbitrary five-producible exclusion\nIndependent PASS: see [author proof](AUTHOR_PROOF.md), [audit](INDEPENDENT_AUDIT.md), [archive manifest](archive_manifest.json), and exact independent sparse replica/trial code. Ordered nine ASCII chunks decode and concatenate to raw archive SHA256 2d8e17686989210baafdf5403549b1810b95d63a11171bbdd9cc490476b5dd53. Extract and run normal assertions-on author scripts as described, no optimization. Alternate scripts assume extracted qmbl_triangular_open_clipped folder at current working directory. All five official sources and current prior ENT16 lower verified. No phase/energy record, no stochastic extrapolation or public issue.\n"
+    ],
+    [
+      "d21c62812689df4e8c3012d28ea5a50de6abbdf1",
+      "# Triangular Heisenberg: six-producible exclusion by exact replica and seam-response certificates\n\nAuthor: molecular_localization. Independent reviewer: united_atom_audit.\n\nActual QMBL Heisenberg/triangular_1200_P source (pinned and live) blob 1047858b4c3b9a4ba81b175fe6f0e3e09793b386. Physical J=1 S·S energy/site; raw QMBL total = 4N times physical/site. All results concern the stated Hamiltonian.\n\nIndependent connected-class enumeration: 814 rooted sets reduce to 22 size-six graph classes; 44 exact PSD blocks, complement/copy symmetry, and independent FLINT residuals all pass. Combined with prior verified size≤5 class floor, arbitrary mixed/disconnected six-producible states have energy/site ≥−3981/8000. The exact 80-spin block and chain Rayleigh states cover the 1200 torus with 12 and 3 tiles; 3039 internal and 561 crossing bonds. Mz=0 and spin-inversion evenness give zero one-site spin means and exact zero cross-block expectation. The tile energies are respectively −174144934331833935891644153425223922023228827870665039/349365837274203891126459983249456390835923693135633120 and −6941486164146288770326038444416499352706249359474334897/14013415051468327404606041780261007384192374124064763840. Their weighted mean 4/5 and 1/5 is approximately −0.49783724770967475, strictly below the class floor. All actual class and variational Hamiltonian matrices independently reproduced via separate operator algebra and full tensor contraction.\n\nGround entanglement depth ≥7; full finite canonical Gibbs depth ≥7 for T/J≤303/1000000 and depth ≥6 for T/J≤24053/1000000 (prior .008378). Compatible growing rectangular tori tiled with the 8×10 block admit the same six-producible exclusion as an energy-density inequality; no arbitrary infinite-state representation claim, phase inference, exact depth, or unrestricted energy record. Nominal VMC not a rigorous comparator.\n\n## Reconstruct and replay\nDecode each archive.partNN.b64 separately in numeric order, concatenate, and verify SHA256 6e0fc8a506df480c35a5f2fbe290016d774f221394058f868f031b54daee7edb before extraction:\n```sh\nfor f in archive.part*.b64; do base64 -d \"$f\"; done > qmbl_triangular_seam_response.tar.gz\nsha256sum qmbl_triangular_seam_response.tar.gz\ntar -xzf qmbl_triangular_seam_response.tar.gz\n```\nThe extracted author README supplies complete derivation and replay commands. Use normal Python, not -O. Independent replay and alternate scripts/logs are included in this directory; see INDEPENDENT_AUDIT.md for details. Prior class5 archive is preserved at ../certified-triangular-five-producible-replica.\n"
+    ]
+  ]
+}

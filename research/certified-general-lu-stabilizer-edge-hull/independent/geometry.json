@@ -1,0 +1,131 @@
+[
+  {
+    "kind": "square",
+    "L": 4,
+    "N": 16,
+    "edges": 32,
+    "good": 9,
+    "missing": 7
+  },
+  {
+    "kind": "square",
+    "L": 6,
+    "N": 36,
+    "edges": 72,
+    "good": 25,
+    "missing": 11
+  },
+  {
+    "kind": "square",
+    "L": 8,
+    "N": 64,
+    "edges": 128,
+    "good": 49,
+    "missing": 15
+  },
+  {
+    "kind": "honeycomb",
+    "L": 4,
+    "N": 32,
+    "NN": 48,
+    "NNN": 96,
+    "good2": 9,
+    "good3": 16
+  },
+  {
+    "kind": "honeycomb",
+    "L": 5,
+    "N": 50,
+    "NN": 75,
+    "NNN": 150,
+    "good2": 16,
+    "good3": 25
+  },
+  {
+    "kind": "honeycomb",
+    "L": 7,
+    "N": 98,
+    "NN": 147,
+    "NNN": 294,
+    "good2": 36,
+    "good3": 49
+  },
+  {
+    "kind": "tri",
+    "L": 12,
+    "tilt": false,
+    "N": 144,
+    "NN": 432,
+    "NNN": 432,
+    "triangles": 288,
+    "covered": 144,
+    "star": 7,
+    "bond4": 4,
+    "bond2": 2
+  },
+  {
+    "kind": "tri",
+    "L": 24,
+    "tilt": false,
+    "N": 576,
+    "NN": 1728,
+    "NNN": 1728,
+    "triangles": 1152,
+    "covered": 576,
+    "star": 7,
+    "bond4": 4,
+    "bond2": 2
+  },
+  {
+    "kind": "tri",
+    "L": 16,
+    "tilt": true,
+    "N": 768,
+    "NN": 2304,
+    "NNN": 2304,
+    "triangles": 1536,
+    "covered": 768,
+    "star": 7,
+    "bond4": 4,
+    "bond2": 2
+  },
+  {
+    "kind": "tri",
+    "L": 20,
+    "tilt": true,
+    "N": 1200,
+    "NN": 3600,
+    "NNN": 3600,
+    "triangles": 2400,
+    "covered": 1200,
+    "star": 7,
+    "bond4": 4,
+    "bond2": 2
+  },
+  {
+    "kind": "tri",
+    "L": 24,
+    "tilt": true,
+    "N": 1728,
+    "NN": 5184,
+    "NNN": 5184,
+    "triangles": 3456,
+    "covered": 1728,
+    "star": 7,
+    "bond4": 4,
+    "bond2": 2
+  },
+  {
+    "kind": "tri",
+    "L": 20,
+    "tilt": false,
+    "N": 400,
+    "NN": 1200,
+    "NNN": 1200,
+    "triangles": 800,
+    "covered": 400,
+    "star": 7,
+    "bond4": 4,
+    "bond2": 2
+  }
+]

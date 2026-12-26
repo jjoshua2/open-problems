@@ -1,0 +1,134 @@
+[
+  {
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "count": 36720,
+    "bellEdges": 4320,
+    "inactive": 55296,
+    "active": 45360,
+    "rotatedNonaxis": 33840,
+    "oneSiteDifference": 16848,
+    "singleFactorChecks": 32400,
+    "edgeTensorEntries": 991440
+  },
+  {
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "count": 36720,
+    "bellEdges": 5760,
+    "inactive": 71424,
+    "active": 60480,
+    "rotatedNonaxis": 45120,
+    "oneSiteDifference": 16848,
+    "singleFactorChecks": 43200,
+    "edgeTensorEntries": 1321920
+  },
+  {
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "count": 36720,
+    "bellEdges": 4320,
+    "inactive": 51840,
+    "active": 45360,
+    "rotatedNonaxis": 33840,
+    "oneSiteDifference": 16848,
+    "singleFactorChecks": 32400,
+    "edgeTensorEntries": 991440
+  },
+  {
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "count": 36720,
+    "bellEdges": 2880,
+    "inactive": 40320,
+    "active": 30240,
+    "rotatedNonaxis": 22560,
+    "oneSiteDifference": 16848,
+    "singleFactorChecks": 21600,
+    "edgeTensorEntries": 660960
+  },
+  {
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "count": 36720,
+    "bellEdges": 8640,
+    "inactive": 93312,
+    "active": 90720,
+    "rotatedNonaxis": 67680,
+    "oneSiteDifference": 16848,
+    "singleFactorChecks": 64800,
+    "edgeTensorEntries": 1982880
+  }
+]

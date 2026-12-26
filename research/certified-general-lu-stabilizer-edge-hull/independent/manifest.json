@@ -1,0 +1,14 @@
+{
+  "status": "independent PASS",
+  "author": "d6c5c3746197c428518db65d1e4f2ceccd03d107",
+  "scope": "general edge-bilinear LU stabilizer hull, nine actual finite/TDL exact class exclusions, 49 thresholds and126 named rows, no phase or generic 2-producibility",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "615c8861026908e31272f3bc302fb07a5c203a44",
+    "alternate.js": "4377163db95a0181a3e04ae3046e1bfd2e1a4394",
+    "geometry.json": "0204ffb3bed317f51b223c102d1c7a7b69d6d196",
+    "stabilizer.json": "e82d10f23a12179718774de0a4df379a2c2c123d",
+    "moments.json": "4e8cace27e2afc1373f8fb9619aabdc416432118",
+    "rows.json": "c35836c0de39956cf6ff6ff1aa9255d4e9f726e2",
+    "sources-anchors.json": "8dfdc0c7dadf913ca05d94c5ed4342de3e035e06"
+  }
+}

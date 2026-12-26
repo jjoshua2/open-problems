@@ -1,0 +1,64 @@
+{
+  "status": "author exact pending independent peer",
+  "scope": "LU stabilizer pair tensor reduction; nine actual finite/TDL square/honeycomb/triangular class exclusions and thermal",
+  "files": {
+    "prior-honeycomb.json": "624e897e2acc70f36ce8f88610b13588e813d119",
+    "prior-triangular.json": "0a6aa6a668bb4896c73b2f3b98aa1d743acd0e84",
+    "README.md": "a1ccfd8c3f82aa18ab406ae0ab54c95896617cdf",
+    "geometry.js": "a49ffce375423e1c440daa86ec1ea9bbea18d657",
+    "geometry.json": "0fd27a1c1ee014d10c059ccb10ad16f0f9575371",
+    "moments.js": "e243d1a0106b01c62baecfefb2fc91f3d26b5be9",
+    "moments.json": "1f56679398da19d2a43e536b61561bef4d800ad6",
+    "intervals.js": "eee88dde709b8207d6524da06d9879b70394b073",
+    "rows.json": "3ee642bf5d848de9bdecea28cf1906e58bce9840",
+    "source-readback.json": "b3e9c7f532289bbede6e3fd79d561166e89f6b65",
+    "controls.js": "7638937a239969ad73172fc3ec2f906da03ef7ad",
+    "controls.json": "ee9ebde99c1b81c64233470f99ae0002c4ff9852"
+  },
+  "ids": [
+    {
+      "id": "Heisenberg/square_inf",
+      "Tmicro": "364603"
+    },
+    {
+      "id": "J1J2/honeycomb_inf_0.25",
+      "Tmicro": "113248"
+    },
+    {
+      "id": "J1J2/honeycomb_inf_0.3",
+      "Tmicro": "89466"
+    },
+    {
+      "id": "Heisenberg/triangular_144_P",
+      "Tmicro": "174489"
+    },
+    {
+      "id": "Heisenberg/triangular_576_P",
+      "Tmicro": "181310"
+    },
+    {
+      "id": "Heisenberg/triangular_768_P",
+      "Tmicro": "174489"
+    },
+    {
+      "id": "Heisenberg/triangular_1200_P",
+      "Tmicro": "200591"
+    },
+    {
+      "id": "Heisenberg/triangular_1728_P",
+      "Tmicro": "181310"
+    },
+    {
+      "id": "J1J2/triangular_400_P_0.125",
+      "Tmicro": "172136"
+    }
+  ],
+  "prior": "98bf42804341b0f78603ec36f94b483f2af94d9e",
+  "supersedes": "85de1a086fbfc2478b69fd2ee62f3a2983f8a46b",
+  "controlCounts": {
+    "stateGraphPairs": 183600,
+    "tensorEntries": 5948640,
+    "namedRows": 126,
+    "entropyLines": 49
+  }
+}

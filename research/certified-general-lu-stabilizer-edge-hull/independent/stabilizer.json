@@ -1,0 +1,51 @@
+{
+  "counts": [
+    1,
+    255,
+    5355,
+    11475,
+    2295
+  ],
+  "stats": [
+    {
+      "cases": 36720,
+      "entries": 991440,
+      "bells": 4320,
+      "active": 45360,
+      "inactive": 55296,
+      "fieldMismatch": 16848
+    },
+    {
+      "cases": 36720,
+      "entries": 1321920,
+      "bells": 5760,
+      "active": 60480,
+      "inactive": 71424,
+      "fieldMismatch": 16848
+    },
+    {
+      "cases": 36720,
+      "entries": 991440,
+      "bells": 4320,
+      "active": 45360,
+      "inactive": 51840,
+      "fieldMismatch": 16848
+    },
+    {
+      "cases": 36720,
+      "entries": 660960,
+      "bells": 2880,
+      "active": 30240,
+      "inactive": 40320,
+      "fieldMismatch": 16848
+    },
+    {
+      "cases": 36720,
+      "entries": 1982880,
+      "bells": 8640,
+      "active": 90720,
+      "inactive": 93312,
+      "fieldMismatch": 16848
+    }
+  ]
+}

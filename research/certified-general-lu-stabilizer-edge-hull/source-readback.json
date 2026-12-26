@@ -1,0 +1,226 @@
+{
+  "official": [
+    {
+      "id": "tdl/Heisenberg/square_inf",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "d31841b820161cac9451f19746c48d0dd1d27df3",
+      "model": "Heisenberg",
+      "lattice": "square",
+      "N": "inf",
+      "boundary": "TDL",
+      "params": {}
+    },
+    {
+      "id": "tdl/J1J2/honeycomb_inf_0.3",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "524e3e9aba878c185524684cb2a5eb4c4ab883e7",
+      "model": "J1J2",
+      "lattice": "honeycomb",
+      "N": "inf",
+      "boundary": "TDL",
+      "params": {
+        "J2": 0.3
+      }
+    },
+    {
+      "id": "tdl/J1J2/honeycomb_inf_0.3",
+      "ref": "main",
+      "sha": "524e3e9aba878c185524684cb2a5eb4c4ab883e7",
+      "model": "J1J2",
+      "lattice": "honeycomb",
+      "N": "inf",
+      "boundary": "TDL",
+      "params": {
+        "J2": 0.3
+      }
+    },
+    {
+      "id": "tdl/Heisenberg/square_inf",
+      "ref": "main",
+      "sha": "d31841b820161cac9451f19746c48d0dd1d27df3",
+      "model": "Heisenberg",
+      "lattice": "square",
+      "N": "inf",
+      "boundary": "TDL",
+      "params": {}
+    },
+    {
+      "id": "tdl/J1J2/honeycomb_inf_0.25",
+      "ref": "main",
+      "sha": "a17497e9e7e3c69358e067eb583dc02eb4a092b4",
+      "model": "J1J2",
+      "lattice": "honeycomb",
+      "N": "inf",
+      "boundary": "TDL",
+      "params": {
+        "J2": 0.25
+      }
+    },
+    {
+      "id": "tdl/J1J2/honeycomb_inf_0.25",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "a17497e9e7e3c69358e067eb583dc02eb4a092b4",
+      "model": "J1J2",
+      "lattice": "honeycomb",
+      "N": "inf",
+      "boundary": "TDL",
+      "params": {
+        "J2": 0.25
+      }
+    },
+    {
+      "id": "data/Heisenberg/triangular_576_P",
+      "ref": "main",
+      "sha": "16f30fa2cb843615feaf759724320b19b00b05a1",
+      "model": "Heisenberg",
+      "lattice": "triangular",
+      "N": 576,
+      "boundary": "P",
+      "params": {}
+    },
+    {
+      "id": "data/J1J2/triangular_400_P_0.125",
+      "ref": "main",
+      "sha": "783862ff87f7eb6c718546135f47cf6588de19a4",
+      "model": "J1J2",
+      "lattice": "triangular",
+      "N": 400,
+      "boundary": "P",
+      "params": {
+        "J2": 0.125
+      }
+    },
+    {
+      "id": "data/J1J2/triangular_400_P_0.125",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "783862ff87f7eb6c718546135f47cf6588de19a4",
+      "model": "J1J2",
+      "lattice": "triangular",
+      "N": 400,
+      "boundary": "P",
+      "params": {
+        "J2": 0.125
+      }
+    },
+    {
+      "id": "data/Heisenberg/triangular_144_P",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "d2b3cea0ab1fb3048df30a0b47d17cf92d66f167",
+      "model": "Heisenberg",
+      "lattice": "triangular",
+      "N": 144,
+      "boundary": "P",
+      "params": {}
+    },
+    {
+      "id": "data/Heisenberg/triangular_576_P",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "16f30fa2cb843615feaf759724320b19b00b05a1",
+      "model": "Heisenberg",
+      "lattice": "triangular",
+      "N": 576,
+      "boundary": "P",
+      "params": {}
+    },
+    {
+      "id": "data/Heisenberg/triangular_144_P",
+      "ref": "main",
+      "sha": "d2b3cea0ab1fb3048df30a0b47d17cf92d66f167",
+      "model": "Heisenberg",
+      "lattice": "triangular",
+      "N": 144,
+      "boundary": "P",
+      "params": {}
+    },
+    {
+      "id": "data/Heisenberg/triangular_768_P",
+      "ref": "main",
+      "sha": "81d4efc3839ff0370522498bfe10d3e6a2135264",
+      "model": "Heisenberg",
+      "lattice": "triangular",
+      "N": 768,
+      "boundary": "P",
+      "params": {}
+    },
+    {
+      "id": "data/Heisenberg/triangular_1200_P",
+      "ref": "main",
+      "sha": "1047858b4c3b9a4ba81b175fe6f0e3e09793b386",
+      "model": "Heisenberg",
+      "lattice": "triangular",
+      "N": 1200,
+      "boundary": "P",
+      "params": {}
+    },
+    {
+      "id": "data/Heisenberg/triangular_768_P",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "81d4efc3839ff0370522498bfe10d3e6a2135264",
+      "model": "Heisenberg",
+      "lattice": "triangular",
+      "N": 768,
+      "boundary": "P",
+      "params": {}
+    },
+    {
+      "id": "data/Heisenberg/triangular_1728_P",
+      "ref": "main",
+      "sha": "383f697df803c583f4c2f5206c4da80bfa7aa041",
+      "model": "Heisenberg",
+      "lattice": "triangular",
+      "N": 1728,
+      "boundary": "P",
+      "params": {}
+    },
+    {
+      "id": "data/Heisenberg/triangular_1728_P",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "383f697df803c583f4c2f5206c4da80bfa7aa041",
+      "model": "Heisenberg",
+      "lattice": "triangular",
+      "N": 1728,
+      "boundary": "P",
+      "params": {}
+    },
+    {
+      "id": "data/Heisenberg/triangular_1200_P",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "1047858b4c3b9a4ba81b175fe6f0e3e09793b386",
+      "model": "Heisenberg",
+      "lattice": "triangular",
+      "N": 1200,
+      "boundary": "P",
+      "params": {}
+    }
+  ],
+  "finiteLower": [
+    "Heisenberg/triangular_1200_P,-2842203/5000000,-8526609/3125,-0.5684406,-2728.51488,4800,ENT16-CORRECTED,\"ready, attributed corrected proof\",\"Triangular ENT16 corrected arithmetic, 19 active finite instances (2026-12-25 UTC)\",5868,2,afac819995eadbe2fd1921ac75a41ad3f7d1f3f3,https://github.com/jjoshua2/open-problems/blob/80b0700f255e7079ede9bd948461ba55bb1c40db/CERTIFIED_LOWER_BOUNDS.md#L5868",
+    "Heisenberg/triangular_144_P,-2842203/5000000,-25579827/78125,-0.5684406,-327.4217856,576,ENT16-CORRECTED,\"ready, attributed corrected proof\",\"Triangular ENT16 corrected arithmetic, 19 active finite instances (2026-12-25 UTC)\",5870,4,afac819995eadbe2fd1921ac75a41ad3f7d1f3f3,https://github.com/jjoshua2/open-problems/blob/80b0700f255e7079ede9bd948461ba55bb1c40db/CERTIFIED_LOWER_BOUNDS.md#L5870",
+    "Heisenberg/triangular_1728_P,-2842203/5000000,-306957924/78125,-0.5684406,-3929.0614272,6912,ENT16-CORRECTED,\"ready, attributed corrected proof\",\"Triangular ENT16 corrected arithmetic, 19 active finite instances (2026-12-25 UTC)\",5871,2,afac819995eadbe2fd1921ac75a41ad3f7d1f3f3,https://github.com/jjoshua2/open-problems/blob/80b0700f255e7079ede9bd948461ba55bb1c40db/CERTIFIED_LOWER_BOUNDS.md#L5871",
+    "Heisenberg/triangular_576_P,-2842203/5000000,-102319308/78125,-0.5684406,-1309.6871424,2304,ENT16-CORRECTED,\"ready, attributed corrected proof\",\"Triangular ENT16 corrected arithmetic, 19 active finite instances (2026-12-25 UTC)\",5877,4,afac819995eadbe2fd1921ac75a41ad3f7d1f3f3,https://github.com/jjoshua2/open-problems/blob/80b0700f255e7079ede9bd948461ba55bb1c40db/CERTIFIED_LOWER_BOUNDS.md#L5877",
+    "Heisenberg/triangular_768_P,-2842203/5000000,-136425744/78125,-0.5684406,-1746.2495232,3072,ENT16-CORRECTED,\"ready, attributed corrected proof\",\"Triangular ENT16 corrected arithmetic, 19 active finite instances (2026-12-25 UTC)\",5878,2,afac819995eadbe2fd1921ac75a41ad3f7d1f3f3,https://github.com/jjoshua2/open-problems/blob/80b0700f255e7079ede9bd948461ba55bb1c40db/CERTIFIED_LOWER_BOUNDS.md#L5878",
+    "J1J2/triangular_400_P_0.125,-5283923/10000000,-5283923/6250,-0.5283923,-845.42768,1600,ENT16-CORRECTED,\"ready, attributed corrected proof\",\"Triangular ENT16 corrected arithmetic, 19 active finite instances (2026-12-25 UTC)\",5884,3,afac819995eadbe2fd1921ac75a41ad3f7d1f3f3,https://github.com/jjoshua2/open-problems/blob/80b0700f255e7079ede9bd948461ba55bb1c40db/CERTIFIED_LOWER_BOUNDS.md#L5884"
+  ],
+  "priorFiles": [
+    {
+      "sha": "129215fc6b96e60c03e37adb417b27317f52a415",
+      "title": "README.md"
+    },
+    {
+      "sha": "624e897e2acc70f36ce8f88610b13588e813d119",
+      "title": "result.json"
+    },
+    {
+      "sha": "0a6aa6a668bb4896c73b2f3b98aa1d743acd0e84",
+      "title": "result.json"
+    },
+    {
+      "sha": "29ae614eb52bd86a0743810923b10bdf7f1c25ec",
+      "title": "README.md"
+    },
+    {
+      "sha": "d21c62812689df4e8c3012d28ea5a50de6abbdf1",
+      "title": "README.md"
+    }
+  ]
+}
