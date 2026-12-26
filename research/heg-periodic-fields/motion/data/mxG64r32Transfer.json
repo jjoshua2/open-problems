@@ -1,0 +1,39 @@
+{
+ "name": "mxG64r32Transfer",
+ "targetD": "gridG64r32D",
+ "phase": "G",
+ "n": 64,
+ "rs": 32,
+ "scale": 1.016001016001524,
+ "source": "mxG128r31Refit",
+ "compression": {
+  "rcond": 1e-10,
+  "dimensions": [
+   882,
+   95
+  ],
+  "rank": 95,
+  "largest": 3.5442062161887606,
+  "smallestKept": 1.0710895848802744,
+  "kernelError": 2.2737367544323206e-13,
+  "operatorSHA256": "f49fe789afce4d13e406e8e606e285061d060f73208c8c9597cd22d81691db3d",
+  "pair": {
+   "sourceNorm": 0.3266243334973029,
+   "residualNorm": 0.3048782927319653,
+   "relative": 0.9334218595029535
+  },
+  "tri": {
+   "sourceNorm": 1.374577495156626,
+   "residualNorm": 1.2881068019216395,
+   "relative": 0.9370928932419822
+  }
+ },
+ "incrementNorm": 0.2593125307108403,
+ "inputs": {
+  "gridG128r31D": "e7431037212a5a7bed426fed7d1c8bd298bf3a4a8e12c0e0d7aba3ef3050c603",
+  "mxG128r31Refit": "4757ca9290c9e2bf5af2a81e4d88b7d9ad1b3ae6b3be126814231dfea8d57644",
+  "gridG64r32D": "45d78e2e876a97fe146c5cc27718e654d4a09b63c0ab1db64bea036bdc5a18f2"
+ },
+ "modelSHA256": "a89deda1b724f69a47874388548b84e10538522fc0adba5bb9d0abbf942f4e39",
+ "codeSHA256": "e36be66cb108c74f4d76a30a3d185f33d64e4ae41a220b3f65226193ebe6d74c"
+}

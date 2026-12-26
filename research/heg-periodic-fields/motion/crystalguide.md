@@ -48,7 +48,7 @@ Since \(2|\psi_L\psi_R|\le\psi_L^2+\psi_R^2\), \(|W|\le1/(1-b)\). Similarly,
  \le \frac{c}{1-b}.
 \]
 
-The last bound targets the cross term. It leaves the endpoint Laplacians, relative signed weights and high-energy tails to be checked. An exact determinant zero in a production evaluation is treated as a failure and retained in the diagnostic record.
+The last bound targets the cross term. It leaves the endpoint Laplacians, relative signed weights and high-energy tails to be checked. The projection code rejects retained rows and endpoints with zero determinants. Singular rejected proposals during sampling are not counted separately.
 
 ## Energy, tails and interpretation
 

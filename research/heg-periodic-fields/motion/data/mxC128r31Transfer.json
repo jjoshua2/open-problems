@@ -1,0 +1,17 @@
+{
+ "name": "mxC128r31Transfer",
+ "targetD": "gridC128r31D",
+ "phase": "C",
+ "n": 128,
+ "rs": 31,
+ "scale": 1.0,
+ "source": "mxC128r31Refit",
+ "compression": null,
+ "incrementNorm": 0.7082787020783197,
+ "inputs": {
+  "gridC128r31D": "ae996b12aff3f5e1c7a1d9d238516dd79d0e7b8063b56bba05dd64d4cd759417",
+  "mxC128r31Refit": "100086c866b63085d3e79c9d806912c4f2c2d012c6cd6709c2ba8332567a2314"
+ },
+ "modelSHA256": "68e89c17ef738dd9e8f5b033acb2a2a80ec0c1c4d12606e748baa5675d453f41",
+ "codeSHA256": "e36be66cb108c74f4d76a30a3d185f33d64e4ae41a220b3f65226193ebe6d74c"
+}

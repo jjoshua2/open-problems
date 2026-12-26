@@ -1,0 +1,49 @@
+# Cross, Flex and a positive scalar control at 128/31
+
+Research only. The frozen polarized pair A = Cross and B = Flex uses independent HMC banks X3 and A0 for repeat 0, X4 and A1 for repeat 1. Amp M changes only the scalar part of Cross, with the same training banks as Flex. Each repeat runs separately for phase G or C and final twist 10 or 11. The estimates in µHa/e obey
+
+\[
+\mathrm{gain}=E_A-E_B,\quad \mathrm{ampGain}=E_A-E_M,\quad
+\mathrm{overAmp}=E_M-E_B.
+\]
+
+Positive means improvement. The last contrast includes amplitude compensation and potentially different step sizes. A gain there does not isolate the energy of a nodal displacement.
+
+## Estimator
+
+Use the same signed translations, equal mixture of two sampling laws, and Bennett normalization as [bridge](bridge.md). If \(p_A,p_B\) are posterior probabilities in this mixture and \(W_A,W_B\) the signed conditional weights before combining the banks, the three weights and energy columns are
+
+\[
+ (2p_AW_A,\ 2p_BW_B,\ 2p_AW_A e^{2J}),\qquad
+ (E_{A,L},\ E_{B,L},\ E_{A,L}+K|\nabla J|^2).
+\]
+
+Here \(M=e^J A\), \(K=10^6/(2Nr_s^2)\), coordinates are in units of \(r_s\), and crystal local energies are averaged over the two endpoints. Gas has \(W=1\). The scalar ratio is translation invariant, so it commutes with projection. For either endpoint product, integration by parts in the common coordinates gives
+
+\[
+ \nabla(e^J A_l)\cdot\nabla(e^J A_r)
+ = e^{2J}\left[\nabla A_l\cdot\nabla A_r+
+ \nabla J\cdot\nabla(A_lA_r)+A_lA_r|\nabla J|^2\right].
+\]
+
+The first two terms integrate to the symmetrized Cross Laplacian with weight \(e^{2J}\). Periodic products cancel boundary terms. The last term is the explicit price. No derivative of a nodal ratio or extra sampled stratum is needed. A common maximum shift protects the scalar exponential against overflow. Amp can still have inadequate overlap. Inspect signed ESS, largest relative weight, norm shares, sign and block diagnostics.
+
+All three frozen Fourier arrays and bases must agree exactly. Their common translation-invariant log drops out of both endpoint weights and BAR. A single common basis call per chunk restores the full Laplacian and gradients to both models at every kinetic endpoint. Native scalar differences are checked against the full wave functions at four shifts. The first up to 32 rows of each source compare the fast endpoint columns against the original bridge evaluator, including signs. The two-bank read checks and motion manifest checks still run.
+
+Each chain deletion, start parity split and time split re-solves BAR, with source masses fixed at one half. If \(u=\log(Z_B/Z_A)\), then \(\partial_u\log p_A=p_B\). The Amp influence used for lag and block errors is \(H+\langle H p_B\rangle\,IF_u\), where \(H=w_M(E_{M,L}-E_M)/\langle w_M\rangle\). The reported gain covariance is singular by construction since gain equals ampGain plus overAmp. Block covariances use the same identity. Lag windows are selected separately, so their errors are marginal. Endpoint sign changes indicate different sampled signs under the chosen convention. Absence of observed changes cannot establish equal nodes.
+
+## Run from the research root
+
+```bash
+source motion/env.sh
+research_cpu motion/three.py --test
+research_cpu motion/three.py --rep 0 --phase C --tw 0 --per 32
+research_cpu motion/three.py --rep 0 --per 8192
+research_cpu motion/three.py --rep 0 1 --per 8192 --reuse
+```
+
+The test includes the bridge torus, a periodic positive multiplier with known energy, comparison of Cross and Flex against bridge statistics, covariance identities and a finite difference of the signed Amp influence. Production requires built day kernels including scalar and scalarcap, the frozen day fits and local HMC banks. Omit --reuse to recompute. Reuse checks input modification times, model and bank metadata hashes, and this script's hash. Rerun after any dependency or native build change.
+
+Files under motion/data are threeCheck, three{phase}{repeat}t1{tw}p{per} and threePool summaries, all JSON. Analysis seeds begin at 47100000 with offsets for source, purpose, twist, phase and repeat. --per is the number per chain, selected systematically with random offsets for subsets. Subsets and full runs on a bank are dependent. The pool uses equal independent job weights within phase and reports results by twist and repeat. Treat any flagged job as a diagnostic before interpretation.
+
+Budget per full pair of 12 × 8192 banks on four low-priority threads is roughly 5–25 minutes and under 2 GiB, an estimate pending timing. Gas uses two full endpoint calls, two scalar calls and one common density call per chunk. Crystal uses four full calls and two additional midpoint calls. Check actual seconds and peakKiB per job, including the bank audit. Peak RSS is a process high-water mark.

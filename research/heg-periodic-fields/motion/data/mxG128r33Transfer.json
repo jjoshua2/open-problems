@@ -1,0 +1,18 @@
+{
+ "name": "mxG128r33Transfer",
+ "targetD": "gridG128r33D",
+ "phase": "G",
+ "n": 128,
+ "rs": 33,
+ "scale": 1.031753909143192,
+ "source": "mxG128r31Refit",
+ "compression": null,
+ "incrementNorm": 1.4577141031144256,
+ "inputs": {
+  "gridG128r31D": "e7431037212a5a7bed426fed7d1c8bd298bf3a4a8e12c0e0d7aba3ef3050c603",
+  "mxG128r31Refit": "4757ca9290c9e2bf5af2a81e4d88b7d9ad1b3ae6b3be126814231dfea8d57644",
+  "gridG128r33D": "bae0fb4f5c7da83cd2b0d6124141ab9ff87609a25df25d17ddcd9cfb352e447d"
+ },
+ "modelSHA256": "e60f6b5e57a28e216514f1b1c473dda7aa9cf9ddc40b26b47e9fcdd5a966fea1",
+ "codeSHA256": "e36be66cb108c74f4d76a30a3d185f33d64e4ae41a220b3f65226193ebe6d74c"
+}

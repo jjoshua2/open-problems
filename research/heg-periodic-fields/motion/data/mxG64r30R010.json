@@ -1,0 +1,26 @@
+{
+ "cfg": {
+  "name": "mxG64r30R010",
+  "fit": "mxG64r30Refit",
+  "n": 64,
+  "rs": 30,
+  "tw": 0,
+  "spin": "gasP",
+  "chains": 12,
+  "seed": 31700000,
+  "burn": 1920,
+  "count": 8192,
+  "step": 0.09512,
+  "jitter": 0.19,
+  "leaps": 6,
+  "sha": "1439967460b3b3e9992db1f9adca5bb49913ed01a0bc4bd6fea3cc6a25048164"
+ },
+ "maxPinnedError": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "seconds": 180.6327166230185,
+ "peakKiB": 271468,
+ "status": "complete"
+}

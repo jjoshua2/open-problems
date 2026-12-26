@@ -1,0 +1,519 @@
+{
+ "parent": "gridC64r31D",
+ "parentSHA256": "0a973ff4c7e0155dd51d3bde4c3af236a7d89b68db7e50eaa66989ea995ba3b8",
+ "n": 64,
+ "rs": 31,
+ "phase": "C",
+ "K": 8.129552549427679,
+ "forceStages": [
+  "T",
+  "U"
+ ],
+ "metricStage": "V",
+ "featureCount": 95,
+ "metricPerChain": 24,
+ "forcePerTwist": 92160,
+ "boundedMass": 0.65,
+ "inputs": [
+  {
+   "key": "gridC64r31V10",
+   "seeds": [
+    1210200,
+    6210200,
+    15510200
+   ],
+   "motion": {
+    "chargeMoves": [
+     3071,
+     3069,
+     3071,
+     3071,
+     3071,
+     3071,
+     3071,
+     3071,
+     3071,
+     3071,
+     3071,
+     3071
+    ],
+    "longestHolds": [
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "minFrequency": 0.9993487463366981
+   },
+   "chainDigests": [
+    "b5f286dd6f8accf41a0e20423feacbcd",
+    "a09b9a9c64f01a61b4abfe007fa93b2f",
+    "46c3629ce5db1fcf5b7649f494782655",
+    "0c58db3e49473f1d6604d591ba5c65f2",
+    "5997dbcc6602b38bfc15e24c46c43262",
+    "5104d665e85d8386101807051e242af0",
+    "120651098bfa93f941941447cfdfeef4",
+    "495760aa00d8008b79f78d669e5fd28c",
+    "182cadd948a9e418c080c399c0bc2b3c",
+    "d1a14cb464e8e866bcdf7cb15db59d89",
+    "01383dd585c09082a6efba91ba5f6cc8",
+    "c2cd6bbe9d2059b24816fa0a1623106a"
+   ],
+   "daySHA256": "9751879f12b066ad226db08b97aa2d2d3a72e4013fe9e1fe42333e2f92c260bf",
+   "pinnedError": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "times": [
+    64,
+    192,
+    320,
+    448,
+    576,
+    704,
+    832,
+    960,
+    1088,
+    1216,
+    1344,
+    1472,
+    1600,
+    1728,
+    1856,
+    1984,
+    2112,
+    2240,
+    2368,
+    2496,
+    2624,
+    2752,
+    2880,
+    3008
+   ],
+   "endpointChecks": [
+    9.094947017729282e-13,
+    4.547473508864641e-13
+   ],
+   "meanSign": 0.9970530129326721,
+   "meanWeight": 0.06807081305653016,
+   "essFraction": 0.6914290158965075,
+   "maxRelative": 3.7684859378008775,
+   "minDeleteMass": 0.89005979749271,
+   "energy": -30975.407291362102,
+   "rowsSHA256": "a46b12d3c4d5c0db2e382772d6ef8b0935e0b170cf7c91f371b6135426a9a37e",
+   "featureMaxError": 7.105427357601002e-15
+  },
+  {
+   "key": "gridC64r31V11",
+   "seeds": [
+    1210300,
+    6210300,
+    15510300
+   ],
+   "motion": {
+    "chargeMoves": [
+     3071,
+     3071,
+     3071,
+     3071,
+     3071,
+     3071,
+     3071,
+     3071,
+     3071,
+     3071,
+     3071,
+     3071
+    ],
+    "longestHolds": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "minFrequency": 1.0
+   },
+   "chainDigests": [
+    "db315a81ab6d08835e8779c2ad68c493",
+    "724d52d8426bfef1194409baf5a45b18",
+    "9d6273dada9595190e0397e9a7037420",
+    "364968b28ae61809e8fb03dbd00e1aac",
+    "a7c4b9213ba4a080efb9b7aa71e201eb",
+    "6a5d3a2f4a66594d4794545fb20d1d1a",
+    "d1ccd3213a61b003211d21e20920f28f",
+    "2d7e992d801ca9212c78a080ea26ccb7",
+    "c862c9c120f514d2dcdff0edfbdcd7fe",
+    "17d5f44d9ee86d9abb22f089ca94add4",
+    "bd8c17f004cd3a46f9addc6235b361d8",
+    "d4cb9921ccb3e5d3f4d51e5273ba8e62"
+   ],
+   "daySHA256": "92afcac60f6a62d993376366353f1decb291e69eeca83d722b69bdc9f439e763",
+   "pinnedError": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "times": [
+    64,
+    192,
+    320,
+    448,
+    576,
+    704,
+    832,
+    960,
+    1088,
+    1216,
+    1344,
+    1472,
+    1600,
+    1728,
+    1856,
+    1984,
+    2112,
+    2240,
+    2368,
+    2496,
+    2624,
+    2752,
+    2880,
+    3008
+   ],
+   "endpointChecks": [
+    4.547473508864641e-13,
+    4.547473508864641e-13
+   ],
+   "meanSign": 0.9350060900001402,
+   "meanWeight": 0.06735099966756299,
+   "essFraction": 0.5506653920240915,
+   "maxRelative": 9.39042395270747,
+   "minDeleteMass": 0.8978930819021742,
+   "energy": -30966.870231591227,
+   "rowsSHA256": "9cffda83e099ff28d56fefd2adb7dbd56d34da0c41fe8df79ca64946f48ea115",
+   "featureMaxError": 7.105427357601002e-15
+  },
+  {
+   "key": "gridC64r31T10",
+   "seeds": [
+    1010200,
+    6010200,
+    8110200
+   ],
+   "motion": {
+    "chargeMoves": [
+     3140,
+     3113,
+     3132,
+     3098,
+     3050,
+     3078,
+     3086,
+     3091,
+     3097,
+     3114,
+     3067,
+     3058
+    ],
+    "longestHolds": [
+     4,
+     5,
+     4,
+     5,
+     6,
+     4,
+     4,
+     5,
+     4,
+     3,
+     4,
+     3
+    ],
+    "minFrequency": 0.8512419759977672
+   },
+   "chainDigests": [
+    "5ef4d2c1120cacfdf37416708c5f6682",
+    "380ca5f44922227368d06a071e2e3718",
+    "d674bba5fa0712dcba46c36350b178d2",
+    "450650236b0d8d00c6c4560727f649db",
+    "1f6565a2f0a5e34438403adb192e9bb1",
+    "f460e641ff29221c05856c368e0ea913",
+    "3fc394e2ddadf15a5b98149e72c5f45c",
+    "90d0717c35e38ef34e7064a02d3874a8",
+    "33bb30448df0d9d646a84df728d6d588",
+    "5e63ae8be3cd3afc5644f3bee8630e9a",
+    "65f639ef689b9fdf99c0f97563eac04e",
+    "44c8114f08a2f9718426a9d353169294"
+   ],
+   "daySHA256": "4a52ca8eca66503612f4f970c0b04169dbc5466e7262e087055930ececfe7ffc",
+   "pinnedError": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "meanSign": 0.9551600438524499,
+   "meanWeight": 0.06549557437136866,
+   "essFraction": 0.5260459200303084,
+   "maxRelative": 41.730696715600274,
+   "minDeleteMass": 0.9142462192063405,
+   "energy": -30969.629730892302,
+   "rowsSHA256": "7ad99b494b3db92b2d23b6fb68497b774027d323fbe03df90ebc627fc212786c"
+  },
+  {
+   "key": "gridC64r31T11",
+   "seeds": [
+    1010300,
+    6010300,
+    8110300
+   ],
+   "motion": {
+    "chargeMoves": [
+     3080,
+     3127,
+     3082,
+     3121,
+     3114,
+     3074,
+     3080,
+     3144,
+     3115,
+     3113,
+     3076,
+     3131
+    ],
+    "longestHolds": [
+     5,
+     4,
+     5,
+     3,
+     4,
+     3,
+     5,
+     3,
+     3,
+     3,
+     4,
+     3
+    ],
+    "minFrequency": 0.8579402735138152
+   },
+   "chainDigests": [
+    "8f7a895910b6d04eb211e3e461c33384",
+    "e1a0562a007d59aa8703c6f78f0dd665",
+    "a9b503b53ee2a23fc0007dc3660d71d5",
+    "dde4bb30c92acbf5de48ac9b1a723f00",
+    "a3eb9fcf3c3ac83619e67a55d9235e83",
+    "c2b8419e208dd6e1bbc972d0c3575336",
+    "a3df44c63935d6f3cd724e5d6ca663f9",
+    "0b607b4c1c83b37625ad7fcfe9eff44f",
+    "b53e9733a6ea82899b11f375eba0563f",
+    "5b389838f5a105e1c2d1a6cbb9644ba6",
+    "957c54f6076f00d3f5be40d74a054834",
+    "e23aee3fe0e3be4ed5438aee5962c626"
+   ],
+   "daySHA256": "e61ef6e238c0d22287ce2d3616af6f27a96327c87a1021cd2e3740431958b61a",
+   "pinnedError": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "meanSign": 0.9636710906383551,
+   "meanWeight": 0.06585553427095286,
+   "essFraction": 0.5430127539709378,
+   "maxRelative": 36.67406749718281,
+   "minDeleteMass": 0.9148536683677719,
+   "energy": -30969.770857225503,
+   "rowsSHA256": "b6875d832eff427ec56518314e4afe72cebabfa038fe9a0266f37b863e564d7f"
+  },
+  {
+   "key": "gridC64r31U10",
+   "seeds": [
+    1013400,
+    6013400,
+    8113400
+   ],
+   "motion": {
+    "chargeMoves": [
+     3684,
+     3673,
+     3649,
+     3657,
+     3674,
+     3698,
+     3677,
+     3672,
+     3636,
+     3670,
+     3668,
+     3717
+    ],
+    "longestHolds": [
+     3,
+     3,
+     6,
+     3,
+     4,
+     3,
+     3,
+     4,
+     3,
+     4,
+     3,
+     3
+    ],
+    "minFrequency": 0.8879120879120879
+   },
+   "chainDigests": [
+    "5b86dd3a3d6e563f6a5bbb72d361c175",
+    "db65750b80e0b9f933f8a9ef48f43934",
+    "4b6cbd8f357fb6657d147e8ecc44bc0c",
+    "89483d61dafc3d994cd589364f8cf007",
+    "9008d6d49b2b1baedfe6319de260b7c2",
+    "1ff723e4f4942e2c5386f82f0f14f2a4",
+    "a53163045a454b3461913d9128c936dc",
+    "e990f9d63063a26a1fd62a92ba6c959f",
+    "4c68d257a2c195b6264b4a99038e25ed",
+    "82eed56ed3472c033981fcd3f88e6ceb",
+    "f73ae6b0e8b65b1e280a84ab3708529d",
+    "e8260dc45e3abb9d8c442ad31c8d3282"
+   ],
+   "daySHA256": "7782b90eebd48c1dd29efbc08d8ce853c9203d016714fe25bcbdd2e79f5d2ce8",
+   "pinnedError": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "meanSign": 0.9569311125743127,
+   "meanWeight": 0.06567913678347896,
+   "essFraction": 0.5416824165439459,
+   "maxRelative": 42.89426347017002,
+   "minDeleteMass": 0.9154242271132041,
+   "energy": -30969.83238188691,
+   "rowsSHA256": "d2a5662ed738a870b280767e2ef7b619c016a85f6b5bba433e3d9c83fa0dcd68"
+  },
+  {
+   "key": "gridC64r31U11",
+   "seeds": [
+    1013500,
+    6013500,
+    8113500
+   ],
+   "motion": {
+    "chargeMoves": [
+     3701,
+     3653,
+     3676,
+     3649,
+     3690,
+     3663,
+     3706,
+     3658,
+     3686,
+     3698,
+     3649,
+     3686
+    ],
+    "longestHolds": [
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     4,
+     3,
+     4
+    ],
+    "minFrequency": 0.8910866910866911
+   },
+   "chainDigests": [
+    "09913e0767bbb78aae86ff445998ea89",
+    "49393b2708d7b1f09e70124efe53a501",
+    "5ec18cbaabbfc7325a4a380b0ecfc45b",
+    "c08b963dd7e3611d1f196fc893370d0e",
+    "24cd0ad183096ea412c45bcfea9f702b",
+    "785d76821d5740cf1c54aca1808ccb80",
+    "8973bf21ad43bd1f2abb74d3e14fa85e",
+    "5054857ad3d5934033c273eb808dce6e",
+    "da987fb72f21a9cdfa2b73710408b3a9",
+    "347915339b8af04481821172b007ce43",
+    "16ac6f73c13eb1a2da0a79bef746bcc0",
+    "0beb91f90abe4a9d8c563a6d10efba94"
+   ],
+   "daySHA256": "a845851419d3ef93fd1bcf7beb521fef88d027a4fe7b4f2c76d3048d17a6295c",
+   "pinnedError": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "meanSign": 0.950588177920408,
+   "meanWeight": 0.0658675928400268,
+   "essFraction": 0.521537652274234,
+   "maxRelative": 42.939476698039584,
+   "minDeleteMass": 0.9138728409493253,
+   "energy": -30970.062591052636,
+   "rowsSHA256": "d7f0429195e1a788fa7c90796da5d3b9dffcf06119eef3ee6310498616fb05cc"
+  }
+ ],
+ "rawMetricMinDiagonal": 0.511248214767352,
+ "normalizedMetricMinEigen": 0.04001455281213734,
+ "ridge": 0.05,
+ "trustLimit": 0.15,
+ "spread": [
+  {
+   "pinned": 0.01736687345378784,
+   "absolute": 0.016979305066007793
+  },
+  {
+   "pinned": 0.017164775582327412,
+   "absolute": 0.018283906682412053
+  }
+ ],
+ "scores": [
+  [
+   0.07266570916443252,
+   0.03680286438276855
+  ],
+  [
+   0.03680286438276857,
+   0.0653946086151741
+  ]
+ ],
+ "apparent": 0.05291651163628594,
+ "corrected": 0.03680286438276856,
+ "correctedDeleteChainSEConditionalMetric": 0.007953455059618055,
+ "cost": 0.050354391255619406,
+ "alpha": 0.7308769595871435,
+ "decision": "updated",
+ "predictedGain": 0.02689836562417586,
+ "seconds": 6.169600821915083,
+ "peakKiB": 153892,
+ "codeSHA256": {
+  "motion/refit.py": "ada5a9944099e6ecfc0dfc7d3c8fcdacd803b2a88b9d48434035e9a3fea3751b",
+  "guide31/crossfit.py": "d7b7ed1ccb8f12cf88a16149689a57c5964b8226f471a52da8450d80b384a1e7",
+  "guide31/values.cpp": "6e2ffdd7b7fd165746c1fcb2a36bde001cee686136d0b3355854c3912f8a2aca",
+  "day/densities.py": "3d8ae1d3168a5798c6f4f8b3a74ff5df59ed4f82561136f9c2880e5485396028",
+  "grid/bounded.py": "8448bb534d9bcea479fba7e49fd81477f9a1e18b8082cd301fc89cbced992118"
+ },
+ "name": "mxC64r31Refit",
+ "modelSHA256": "1743b3897051f4366a07d6fc9094226aa5696d7ebdbee90b72aba6f9d65f1864"
+}
