@@ -1,0 +1,13 @@
+{
+  "author": "5b73ed76e31690f481468e1a2f88638f3d5e38ea",
+  "prior": "83e791f6d5d0f29ee4635a528f9988a1174a98e0",
+  "priorRows": "db3394c979c81e8ba542741bbf02b4aa5869273b",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "2844a4dabf4e0a8fa6167c35500be3b304df3d77",
+    "audit.py": "90989285bd3686134a24643125eeecadec275659",
+    "audit.log": "ae1f446c6ed325e8952b068042d01ce6806c62b6",
+    "cold.log": "f3a60e8eeb5ab505c08b606577aa45ba0eebd0f6",
+    "official.json": "95378a47fb04ba2b9fdc5c0275c9a2b2f5c24c08"
+  },
+  "verdict": "PASS independent, ground-only physical scope"
+}

@@ -1,0 +1,12 @@
+pair H 2 2 313600 882136
+all exact pair matrix and density PASS H 2 2
+pair H 2 0 39200 112128
+all exact pair matrix and density PASS H 2 0
+pair V 2 2 313600 882136
+all exact pair matrix and density PASS V 2 2
+pair V 2 0 39200 112128
+all exact pair matrix and density PASS V 2 0
+exact full product + all outer exchange PASS H -36.730298021492395 15.247211567635581
+exact full product + all outer exchange PASS V -36.71142915559763 15.257142549685458
+exact improved A and momentum caps PASS
+numeric 7.79430312258006 2.832779073907606 3.7596567018607647

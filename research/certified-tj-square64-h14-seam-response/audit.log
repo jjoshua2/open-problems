@@ -1,0 +1,5 @@
+exact literal 128 edges, 96+32 and fixed density H -36.730298021492395
+exact literal 128 edges, 96+32 and fixed density V -36.71142915559763
+dual slopes exact all five ranks, orbit total/offdiag 15.247211567635581 7.79430312258006 2.832779073907606
+dual slopes exact all five ranks, orbit total/offdiag 16.006920225215563 8.122521003550162 2.895098924724714
+scalar CAR original, exact geometry, source constraints and strict rank improvements PASS
