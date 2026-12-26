@@ -4,7 +4,7 @@
 
 ## Current work
 
-[Full 6×32 attempt](triple-pair/README.md) on the unfiltered weighted triple. The same two seeds were retained across two technical failures. The third attempt passed the amplitude check. A full score is still pending.
+[Full 6×32 attempt](triple-pair/README.md) on the unfiltered weighted triple. The same two seeds were retained across two technical failures. At 18:58 UTC, the third attempt had passed the amplitude check, 256 warm-up sweeps per chain and the first local-energy check. It had recorded 2,048 of 131,072 samples on the first sampler. Both full scores are pending.
 
 [The bare-action correction](ACTIONS.md) costs about half as much as the mixed step in a small standalone timing test. It gained 117 ± 16 on repeat 6×16 and 112 ± 11 on 6×32 in millionths of t/site. These reuse the archived bridge draws. The full mixed step gives the larger matched gain. See the same report for the unsuccessful sign-changing and smooth-cutoff trials.
 

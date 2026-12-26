@@ -6,7 +6,7 @@ Everything here is the square-lattice Hubbard model with t = 1, U = 8, no t' and
 
 ## Full 6×32 verification and a cheaper energy correction, 26 December 2026
 
-**The raw 1, √2, 1 triple is under [full research verification](research/hubbard-response-edges/triple-pair/README.md).** Two attempts stopped in warm-up. The third uses the original seeds and the same 131,072 samples per sampler. The amplitude checks passed. No usable score yet. Neither entry has changed.
+**The raw 1, √2, 1 triple is under [full research verification](research/hubbard-response-edges/triple-pair/README.md).** Two attempts stopped in warm-up. The third uses the original seeds and the same 131,072 samples per sampler. At 18:58 UTC the first sampler had finished 256 warm-up sweeps per chain and 2,048 retained samples. The first local-energy check passed. Both full scorecards remain pending. Neither entry has changed.
 
 [An intermediate-cost correction](research/hubbard-response-edges/ACTIONS.md) uses the hopping sum of the bare state while retaining the full response in the parent. Six coefficients fitted once on the first 6×16 group transferred to the other two groups. All gains below are matched estimates in t/site on the existing bridge draws, with one chain jackknife SE. The full mixed step below remains the stronger trial.
 

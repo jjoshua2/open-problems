@@ -52,3 +52,9 @@ python -u "$INDEX"/verify.py pair --instance-file instance32.json --state python
 ```
 
 Both seeds and both complete scorecards must pass the pinned verifier's gates. An isolated amplitude check alone supplies no energy. If this run stops, carry the exact manifest and original seeds to a quiet machine, preserve all attempted directories and use a fresh output directory. Do not pool partial results.
+
+## Progress snapshots
+
+**26 December, 18:58 UTC.** [First log](pair-03/first.log) and [progress](pair-03/first.progress) at the end of block 1. The normal sampler discarded 256 full warm-up sweeps per chain in 53.6 minutes. It then recorded 2,048 of the required 131,072 samples. Its first independent local-energy check passed with maximum difference 1.82 × 10⁻¹². Elapsed scoring time was 3,873 seconds including warm-up. At this early pace the 64 blocks plus warm-up would take roughly 12.6 hours. Later blocks may run at a different rate. The alternate sampler has yet to start. These files are point-in-time snapshots. Neither is a scorecard or a restart checkpoint.
+
+The [fresh paired comparisons](../ENVELOPE_RESULTS.md) used other samples. The candidate in those tests adds a correction that is absent from this run.
