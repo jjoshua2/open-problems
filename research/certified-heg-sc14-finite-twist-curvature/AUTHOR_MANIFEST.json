@@ -1,0 +1,13 @@
+{
+  "files": {
+    "inputs.json": "e90e3037ac13351ac197b08d7bf80a7997f15ea6",
+    "prior_thermal_rows.json": "a187012d1a8190d3ca1b0fa020745a86f8254f73",
+    "verify.py": "5328fc0f8451e68fe08feb3ceb0b9061fa5f9f48",
+    "rows.json": "e15224d4ece814ee5970b16a406843c9f5bc50c5",
+    "replay.log": "e50bbcf8e68fce60139c2c05958a7a58b826a78a",
+    "README.md": "7f3e9ab73f898caf46f1f69cbdf158880298a2e0"
+  },
+  "priorThermal": "a3fb3686b798d073ffec5ca94c02113d9a0aa4ab",
+  "scope": "finite canonical SC14 single-electron phase curvature, no superfluid claim",
+  "status": "author frozen; independent audit required"
+}

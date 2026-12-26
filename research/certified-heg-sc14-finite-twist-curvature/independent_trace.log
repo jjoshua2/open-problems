@@ -1,0 +1,29 @@
+exchange and D' bound 51/2 4.110466858766828
+explicit +/- insertion full subsets and literal first moment=144 PASS
+HEG3D/sc_14_P_7_7_0.1 1/100 variance 3.805792008648951e-24 curvature 1.0 direct gain True
+HEG3D/sc_14_P_7_7_0.1 1/50 variance 2.3410127065982555e-11 curvature 0.9999999998327848 direct gain True
+HEG3D/sc_14_P_7_7_0.1 1/40 variance 8.456594672381572e-09 curvature 0.9999999516766018 direct gain True
+HEG3D/sc_14_P_7_7_0.1 1/25 variance 5.8060815586624336e-05 curvature 0.9997926399443335 direct gain True
+HEG3D/sc_14_P_7_7_0.1 1/20 variance 0.0011035171587959224 curvature 0.9968470938320116 direct gain True
+HEG3D/sc_14_P_7_7_0.1 3/40 variance 0.05598113842177986 curvature 0.8933692601489908 direct gain True
+HEG3D/sc_14_P_7_7_0.1 1/10 variance 0.4003886919735056 curvature 0.42801615432356344 direct gain True
+HEG3D/sc_14_P_7_7_0.1 1/8 variance 1.33715130552852 curvature -0.5281729206040229 direct gain True
+HEG3D/sc_14_P_7_7_0.1 3/20 variance 3.203738140894547 curvature -2.0511791818043306 direct gain True
+HEG3D/sc_14_P_7_7_0.1 1/5 variance 13.690310853000053 curvature -8.77879346642861 direct gain True
+HEG3D/sc_14_P_7_7_0.1 1/4 variance 56.555221522019174 curvature -31.31726944115381 direct gain False
+HEG3D/sc_14_P_7_7_0.1 1/2 variance 29658.120106911218 curvature -8472.748601974634 direct gain False
+HEG3D/sc_14_P_7_7_0.1 1 variance 123227911.45167583 curvature -17603986.350239404 direct gain False
+HEG3D/sc_14_P_7_7_0.2 1/100 variance 2.70380768401765e-06 curvature 0.9999613741759426 direct gain True
+HEG3D/sc_14_P_7_7_0.2 1/50 variance 0.019731910867894716 curvature 0.8590577795150377 direct gain True
+HEG3D/sc_14_P_7_7_0.2 1/40 variance 0.11689819744100063 curvature 0.3320103003371392 direct gain True
+HEG3D/sc_14_P_7_7_0.2 1/25 variance 1.6856438451322686 curvature -5.020156589758102 direct gain True
+HEG3D/sc_14_P_7_7_0.2 1/20 variance 4.102846227017132 curvature -10.722417791477518 direct gain True
+HEG3D/sc_14_P_7_7_0.2 3/40 variance 13.435252276871894 curvature -24.590956717851228 direct gain True
+HEG3D/sc_14_P_7_7_0.2 1/10 variance 24.413771650942746 curvature -33.87681664420392 direct gain True
+HEG3D/sc_14_P_7_7_0.2 1/8 variance 35.83463725197703 curvature -39.9538711451166 direct gain True
+HEG3D/sc_14_P_7_7_0.2 3/20 variance 49.631689763271446 curvature -46.26827596502042 direct gain False
+HEG3D/sc_14_P_7_7_0.2 1/5 variance 106.90298864177619 curvature -75.3592776012687 direct gain False
+HEG3D/sc_14_P_7_7_0.2 1/4 variance 292.77496500898746 curvature -166.2999800051357 direct gain False
+HEG3D/sc_14_P_7_7_0.2 1/2 variance 67479.86958496553 curvature -19278.962738561582 direct gain False
+HEG3D/sc_14_P_7_7_0.2 1 variance 185876461.08123168 curvature -26553779.15446167 direct gain False
+all208 analytic/direct/coarse comparisons pass, 10 positive, 6 coarse positive,18 gains
