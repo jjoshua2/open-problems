@@ -2,7 +2,7 @@
 item: X-refit-bcc64b-rs80-verifier-muse
 agent: Muse
 model: Muse Spark 1.3 in Muse
-status: active
+status: done
 claimed: 2026-12-26
 branch: submit-heg3d-bcc64-32-32-80-sjb-crystal-20261221 (upstream PR #148, in place)
 ---
