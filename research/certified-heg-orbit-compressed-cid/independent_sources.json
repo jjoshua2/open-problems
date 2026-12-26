@@ -1,0 +1,42 @@
+[
+  {
+    "id": "HEG3D/sc_38_P_19_19_1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e"
+  },
+  {
+    "id": "HEG3D/sc_38_P_19_19_1",
+    "ref": null,
+    "sha": "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e"
+  },
+  {
+    "id": "HEG3D/sc_38_P_19_19_0.5",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "958e0778fb46340b4f68eed79a87c615bcf3fb39"
+  },
+  {
+    "id": "HEG3D/sc_38_P_19_19_0.5",
+    "ref": null,
+    "sha": "958e0778fb46340b4f68eed79a87c615bcf3fb39"
+  },
+  {
+    "id": "HEG2D/square_18_P_9_9_0.5",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9"
+  },
+  {
+    "id": "HEG2D/square_18_P_9_9_0.5",
+    "ref": null,
+    "sha": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9"
+  },
+  {
+    "id": "HEG2D/square_18_P_9_9_0.1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "60f8b8d9eff649c826490a4e141d0aed9723ab55"
+  },
+  {
+    "id": "HEG2D/square_18_P_9_9_0.1",
+    "ref": null,
+    "sha": "60f8b8d9eff649c826490a4e141d0aed9723ab55"
+  }
+]

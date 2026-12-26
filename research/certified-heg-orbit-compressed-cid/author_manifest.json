@@ -1,0 +1,13 @@
+{
+  "README.md": "e616b8ec76cef7718713850a5bda5529551fed0d",
+  "verify_sc.py": "9e3069d4f44643a0b2ca4b74e4a9ff542fe9ad71",
+  "verify_planar.py": "ee004cc8f74006f47931067857297c2c7aa2d150",
+  "sc1.log": "1b616bdae30e482acfb6af9761ad7441d0619c7d",
+  "sc05.log": "e2bd0231f571123a1a400773a874d9dc069d21a8",
+  "planar05.log": "93081dedbd52ee7916089259cc590b5ac297ef8a",
+  "planar01.log": "62803bfff7ca964b0c6f7c45ae9891f58c23e51e",
+  "orbit_sc.py": "0281257271e481aa167975e2462e269706c1c25a",
+  "orbit_planar.py": "f90bc27566dcfe19e9bc51be71696149a72c3f15",
+  "opt_sc.py": "e9852ffd47bc6a9fb1b8c26c9462b0877ba2b0bd",
+  "opt_planar.py": "9acab17df89e33d599f1d602ff1cc38d91e0627c"
+}

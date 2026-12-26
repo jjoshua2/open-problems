@@ -1,0 +1,66 @@
+{
+  "author": [
+    {
+      "key": "sc1",
+      "replay": "byte-identical",
+      "wall": 1.9587525559999999
+    },
+    {
+      "key": "sc05",
+      "replay": "byte-identical",
+      "wall": 1.786182146
+    },
+    {
+      "key": "p05",
+      "replay": "byte-identical",
+      "wall": 0.710324255
+    },
+    {
+      "key": "p01",
+      "replay": "byte-identical",
+      "wall": 0.814835569
+    }
+  ],
+  "independent": [
+    [
+      "sc1",
+      {
+        "chunk_id": "f78040",
+        "wall_time_seconds": 0.573570206,
+        "exit_code": 0,
+        "original_token_count": 84,
+        "output": "old asymmetry generator violations 46924\norbit sizes [96, 96, 48, 24, 48, 96, 12] prior selected [84, 44, 38, 12, 22, 44, 12] total 256\nexact literal wedge CAR and directed energy PASS 3 1 10005137445732131827181 607968564705792665729172 13728 1056 new 0.5395088986041285 0.5395088986963883 gain vs prior lower 2.282672961165851e-05\n"
+      }
+    ],
+    [
+      "sc05",
+      {
+        "chunk_id": "d838ca",
+        "wall_time_seconds": 0.000024106,
+        "exit_code": 0,
+        "original_token_count": 84,
+        "output": "old asymmetry generator violations 46366\norbit sizes [96, 96, 48, 24, 48, 96, 12] prior selected [84, 44, 38, 12, 22, 44, 12] total 256\nexact literal wedge CAR and directed energy PASS 3 05 10001993638478494830740 603619008553218547759622 13728 1056 new 3.219701347338286 3.219701347522806 gain vs prior lower 2.7998111194379268e-05\n"
+      }
+    ],
+    [
+      "p05",
+      {
+        "chunk_id": "4f9075",
+        "wall_time_seconds": 0.00002042,
+        "exit_code": 0,
+        "original_token_count": 113,
+        "output": "old asymmetry generator violations 34064\norbit sizes [16, 16, 8, 16, 4, 16, 16, 8, 4, 16, 8, 16, 4, 4, 4, 16, 16, 8, 8, 8, 8, 8, 8, 8, 8, 16] prior selected [16, 16, 8, 16, 4, 16, 16, 8, 4, 16, 8, 4, 4, 4, 4, 16, 16, 8, 8, 8, 8, 8, 8, 8, 8, 16] total 256\nexact literal wedge CAR and directed energy PASS 2 0.5 10001932550663784586405 248881323021022939552094 1456 352 new 0.5075506240568796 0.507550624322841 gain vs prior lower 7.093891158914997e-06\n"
+      }
+    ],
+    [
+      "p01",
+      {
+        "chunk_id": "2526dd",
+        "wall_time_seconds": 0.000030516,
+        "exit_code": 0,
+        "original_token_count": 113,
+        "output": "old asymmetry generator violations 25726\norbit sizes [16, 16, 8, 16, 4, 16, 16, 8, 4, 16, 8, 16, 4, 4, 4, 16, 16, 8, 8, 8, 8, 8, 8, 8, 8, 16] prior selected [16, 16, 8, 16, 4, 16, 16, 8, 4, 16, 8, 4, 4, 4, 4, 16, 16, 8, 8, 8, 8, 8, 8, 8, 8, 16] total 256\nexact literal wedge CAR and directed energy PASS 2 0.1 10000009904148947707824 240609514315639836519240 1456 352 new 40.13874588757625 40.13874588890606 gain vs prior lower 7.858959452698598e-07\n"
+      }
+    ]
+  ]
+}
