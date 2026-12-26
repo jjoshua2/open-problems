@@ -7,3 +7,5 @@ pooled -46332.0+-3.0 claimed, samples 36864. R-hat E 1.037/1.042, LA 1.18, stuck
 Parity JAX x64 vs C kernel 6.6e-13; FD eloc diff -0.023 uHa/e; squeeze B max
 +0.60 c=0.98, negative c<=0.9; crowded cluster dissolves, la -52.4 vs -39.2.
 No full verifier run. Pin muse-heg2d-refit-42b20-20261224 @ 4d4260df.
+
+verifier_update_2026-12-26: Q-04 two full official verifier v1.14.3 runs, 65536 each, seeds 694721158 (-46332.69+-1.50) / 3800821837 (-46330.96+-1.58), combined E_uHa_e=-46331.87505681858 sigma=1.0881386146585307, both warn/qualified, largest R-hat 1.0169, seeds differ 0.8 sigma, crowded clear, claim_ready true, 96.6 below listed patunz -46235.31. Rhat/tails warn both seeds, modes warn one seed; all physics gates pass incl. kinetic_paths/compression; fast inner-loop kernel disclosed; second sampler not run (disclosed, margin >>3 sigma). State/checkpoint unchanged. Own-sampling estimate superseded as entry energy.
