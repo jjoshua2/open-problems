@@ -1,0 +1,13 @@
+{
+  "status": "independent PASS",
+  "author": "00cd708a948612d814fe2a923b1e207b3bf4344c",
+  "audit": "36d6d872f9a62142d9e1f4c459f5c605eb2c585e",
+  "alternate": "1b8ec0f8d8601f5580bbeebe37c9b482091f1be6",
+  "rows": "f60df753f8a3e01f7b9e8a27c25a8086736a4c63",
+  "sources": "e5f32ba298d16438b05d1ae0a48ee3d3f3bed6a6",
+  "scope": "finite and compatible TDL/dilute harmonic and common reciprocal reserve only; no phase or energy",
+  "harmonicWins": 7,
+  "countWins": 2,
+  "countNonwins": 47,
+  "lateNonwins": 2
+}

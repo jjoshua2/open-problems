@@ -1,0 +1,1 @@
+function replay3D(I){let shapes={};for(const [name,par,free]of [["extended",old,half],["local2",local2,[]]]){let s=build(par,free),p=proveH2(s);if(p.bad.length||p.cells!==10)throw Error("convexity");shapes[name]={b:s.b.map(str),g0:str(s.g0),m2:str(s.m2),contacts:s.contacts.map(str),pieces:s.pieces.map(x=>x.map(str)),p}}return buildRows(I.rows,I.prior,shapes)}

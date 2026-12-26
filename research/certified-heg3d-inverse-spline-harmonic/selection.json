@@ -1,0 +1,16 @@
+{
+  "selection": "Predeclared before spline harmonic/reciprocal screen: three actual BCC finite controls, N27 polarized rs30, N64 polarized rs125, N216 balanced rs100, plus compatible TDL fixed-density rs50/100/200 and dilute. Use exact same prior compact-spline nearest c rows and prior selected shape/scale per row, then compare analytic clipping. Test H'' nonnegative on first core for exact inverse-coordinate Jensen; if fails, safe convex lower hinge or positive Bernstein. Reciprocal weight from n fhat=3 hat g/q², not planar w(q/2). Existing count caps at matched radii and low reciprocal cutoff, no lattice inference. No new shape/scale tuning before first test.",
+  "ids": [
+    "HEG3D/bcc_27_P_27_0_30",
+    "HEG3D/bcc_64_P_64_0_125",
+    "HEG3D/bcc_216_P_108_108_100"
+  ],
+  "tdl": [
+    "50",
+    "100",
+    "200",
+    "infty"
+  ],
+  "source": "4dce24e7239565df546364ab18cb59bd9a812168",
+  "sha": "398da0f7bbe004b0ddc0a8e713ad2881542a3ef8"
+}

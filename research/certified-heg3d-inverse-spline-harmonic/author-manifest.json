@@ -1,0 +1,32 @@
+{
+  "status": "author candidate pending peer",
+  "selection": "398da0f7bbe004b0ddc0a8e713ad2881542a3ef8",
+  "priorAuthor": "22677026cc33890e304ef2be42e2688b425724c9",
+  "priorPeer": "74103f2a683043e5b49ef10f7b268f23d8346f27",
+  "files": {
+    "README.md": "f81823041844a22c3a6d40ee186cca490ed5f2b0",
+    "arithmetic.js": "40d070a76563c54f0b1d661808bd772f31aefed8",
+    "spline.js": "c5937b189658c96a66396194f73efd81c29bac4f",
+    "transfer.js": "96c28eb53c7eb078847caea9913b9e468f33bb69",
+    "inputs.json": "13a62f122c57caef361efa877fa73d0b77c80217",
+    "late-controls.json": "74040a1158b530555df57853e1f1a4923746236b",
+    "gzip-decoder.js": "57fd10cf2bbdaffb2a6b8fb25f210f7067059f26",
+    "selection.json": "0c82692445b62d201ee52b02f70ae18c8ee14966",
+    "shape-convex-results.json": "a7b7f3afe207d9c3a3b5907be8ea3fb2db3162ad",
+    "row1.json": "dd69aa95c48c92e36ae7dabef0f4aa9d277712f1",
+    "row2.json": "2af595ebf39ea33ef6e4027ae7fb7d08dd5c25e4",
+    "row3.json": "1b68c9dab5642e79a1ff5419ae3e7e6d99734bbb",
+    "row4.json": "36b601296b99b5ac12fd5b3dabdbbc1e607e7be0",
+    "row5.json": "da17844d7de4f19f9b6f0e26010be367105eabf7",
+    "row6.json": "5d41f30a72c06fd270a1ca2ef927382b28844d20",
+    "row7.json": "23de24a48d744d09c7ad47b9a5ebfb5aadd8e704",
+    "replay.js": "1084793838ee6bc0a676682dbed4dc910b633e2f"
+  },
+  "scenarios": 7,
+  "harmonicClipWins": 7,
+  "countHistoricalWins": 2,
+  "countHistoricalNonwins": 47,
+  "latestDiluteCountNonwins": 2,
+  "supersedes": "82b18de4643e224aaa2a3a7522124c0ba0cc3a54",
+  "note": "adds single-call replay entry"
+}
