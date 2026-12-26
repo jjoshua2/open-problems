@@ -1,0 +1,13 @@
+{
+  "path": "data/tV/square_36_P_13_10.json",
+  "id": "tV/square_36_P_13_10",
+  "params": {
+    "Nf": 13,
+    "V": 10
+  },
+  "pin": "a61c40adac5dc49c6039f785b8e5b1d619ed6b95",
+  "live": "a61c40adac5dc49c6039f785b8e5b1d619ed6b95",
+  "equal": true,
+  "ED": -7.928026240978371,
+  "DMRG": -7.924461196776301
+}

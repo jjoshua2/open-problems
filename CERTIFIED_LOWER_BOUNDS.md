@@ -7308,3 +7308,11 @@ Arena_rewrite author; united_atom_audit independent. Four actual existing IDs at
 | tV/chain_32_P_16_1 | -509753/1000000 | -509753/31250 | TV-CENTERED-WEIGHTED-CAR-CHAIN | ready; strict independently verified finite ED calibration lower |
 | tV/chain_32_P_16_2 | -398149/1000000 | -398149/31250 | TV-CENTERED-WEIGHTED-CAR-CHAIN | ready; strict independently verified finite ED calibration lower |
 | tV/chain_32_P_16_4 | -122187/500000 | -122187/15625 | TV-CENTERED-WEIGHTED-CAR-CHAIN | ready; strict independently verified finite ED calibration lower |
+
+## Exact finite nonhalf spinless tV weighted rectangular CAR V10 lower
+
+529_verify author; independent exact hosted peer. Actual 6×6 P fixed13 spinless t=1 V10. Weighted translated open 4×3 rectangle with each orientation sum48 and exact affine particle charge shift, all4096 local canonical-Fock states in13 charge groups. Full signed CAR exact Gram/residual PSD, two stronger target charge4 negative Rayleigh witnesses and other failed screens retained. Strict gain −103/250/site vs −9018767/21600000, existing exact upper and nominal ED/DMRG stronger, no accepted record or phase. [Proof](research/certified-tv-fixed13-v10-weighted-rectangle/README.md), [independent audit](research/certified-tv-fixed13-v10-weighted-rectangle/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical lower/site | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| tV/square_36_P_13_10 | -103/250 | -1854/125 | TV-WEIGHTED-RECTANGLE-CAR | ready; strict independently verified exact finite lower |

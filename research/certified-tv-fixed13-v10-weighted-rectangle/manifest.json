@@ -1,0 +1,11 @@
+{
+  "status": "author exact PASS pending independent",
+  "readme": "2ef04efc08ccc9d63501f5a179fa9ea35df11064",
+  "checker": "2c4c919fb6adb232e913acd8bdcbbbf72ba5b6f8",
+  "rows": "b7b7d760553193957fa8f001b867873411ad5e4b",
+  "screen": "cd1f3fcd73df321b21882731e367241d132d4214",
+  "controls": "8b65179b8254d5adf5239f120fed7d2147c045cc",
+  "source": "6a348ecde422d064331b36c06746895e5fc1b070",
+  "new_lower": "-103/250",
+  "old_lower": "-9018767/21600000"
+}
