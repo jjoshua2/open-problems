@@ -1,0 +1,25 @@
+{
+  "status": "author exact frozen pending independent audit",
+  "dependencies": {
+    "nonhalf": "2ba297e80c70ff6808598f05f12e033541c29079",
+    "halfUpper": "research/certified-spinless-tv-v1-ci-minimum and certified-spinless-tv-v2v4-ci-rayleigh",
+    "pressure": "67e059eeca296b0f7e37d46567e06d174b897ef2"
+  },
+  "files": {
+    "weighted-moments.py": "1c321b59314296da085a9e2ea2566d749ba2d167",
+    "certificates.json": "fc743632bbf0b3691571983143a2c088a2ff742a",
+    "rows.json": "ae6c71efa401a39ac9e8c2f1e143dd822b12a58d",
+    "selected-weights.json": "d32e04c54bc61e9a0c1128c9553e88699bf320d2",
+    "half-budget.py": "bb25b11fa49412afc5e49a6e9e184c221be14df6",
+    "half-budget.json": "9329aa0f28043d0b68ba8d2a18d2beb5e8201b6e",
+    "six-budget.json": "80f2e10b38bea9a0a6a3ee3025e66e3634ede220",
+    "density-max-dp.py": "9baa9d1f311c62ec698eca2df742111c6650819c",
+    "source-readback.json": "57c1e01896302e9b45687516eb900cbb63f1a476",
+    "prior-pressure.json": "1d95dce3af5fe785ab64d57f3bad2627ee4a8745",
+    "numerical-screen.py": "17d24afa2c661b946278d80bf77905e3466939f7",
+    "numerical-optimize.py": "758a3a129f2d621bd44cd1d089e9d206f9c42a9f",
+    "numerical-proposals.json": "4a1fc958df4c2b65b9894e2df78ec88be4583f71",
+    "numerical-select.py": "3cdbe4b43367a8ceba5f4653e47090fdffe2a295",
+    "README.md": "0e08582c5269a3fb02aa26dabb5b904d9cb3a179"
+  }
+}

@@ -1,0 +1,326 @@
+[
+  {
+    "V": "1/100",
+    "T": "0",
+    "event": "7584065050963/20250000000000",
+    "dual": "13874416489/250000000000",
+    "combined": "13874416489/250000000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1/100",
+    "T": "1/100",
+    "event": "1550319744371/4050000000000",
+    "dual": "1655817839/15625000000",
+    "combined": "1655817839/15625000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1/100",
+    "T": "1/40",
+    "event": "198026055397/506250000000",
+    "dual": "1091872397/7812500000",
+    "combined": "1091872397/7812500000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1/100",
+    "T": "1/20",
+    "event": "8160918404797/20250000000000",
+    "dual": "89132380671/500000000000",
+    "combined": "89132380671/500000000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1/100",
+    "T": "1/10",
+    "event": "2136671043541/5062500000000",
+    "dual": "231740180081/1000000000000",
+    "combined": "231740180081/1000000000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1/100",
+    "T": "3/20",
+    "event": "8807945132509/20250000000000",
+    "dual": "138417622369/500000000000",
+    "combined": "138417622369/500000000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1/100",
+    "T": "1/5",
+    "event": "8933569395937/20250000000000",
+    "dual": "316802721697/1000000000000",
+    "combined": "316802721697/1000000000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1/100",
+    "T": "3/10",
+    "event": "9166314242797/20250000000000",
+    "dual": "91782401833/250000000000",
+    "combined": "91782401833/250000000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1/100",
+    "T": "1/2",
+    "event": "9576452306281/20250000000000",
+    "dual": "54324093241/125000000000",
+    "combined": "54324093241/125000000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1/10",
+    "T": "0",
+    "event": "7855541850223/20250000000000",
+    "dual": "63163204347/500000000000",
+    "combined": "63163204347/500000000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1/10",
+    "T": "1/100",
+    "event": "796485882439/2025000000000",
+    "dual": "148268489109/1000000000000",
+    "combined": "148268489109/1000000000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1/10",
+    "T": "1/40",
+    "event": "8116765515181/20250000000000",
+    "dual": "172560104547/1000000000000",
+    "combined": "172560104547/1000000000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1/10",
+    "T": "1/20",
+    "event": "8330543392237/20250000000000",
+    "dual": "201048539279/1000000000000",
+    "combined": "201048539279/1000000000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1/10",
+    "T": "1/10",
+    "event": "4347493814117/10125000000000",
+    "dual": "127712987243/500000000000",
+    "combined": "127712987243/500000000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1/10",
+    "T": "3/20",
+    "event": "8844659668201/20250000000000",
+    "dual": "147878396073/500000000000",
+    "combined": "147878396073/500000000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1/10",
+    "T": "1/5",
+    "event": "897062625937/2025000000000",
+    "dual": "66849530441/200000000000",
+    "combined": "66849530441/200000000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1/10",
+    "T": "3/10",
+    "event": "4601988666491/10125000000000",
+    "dual": "18840343441/50000000000",
+    "combined": "18840343441/50000000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1/10",
+    "T": "1/2",
+    "event": "4807249022873/10125000000000",
+    "dual": "110436930841/250000000000",
+    "combined": "110436930841/250000000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1",
+    "T": "0",
+    "event": "8956332996589/20250000000000",
+    "dual": "171179040669/500000000000",
+    "combined": "171179040669/500000000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1",
+    "T": "1/100",
+    "event": "8982036748171/20250000000000",
+    "dual": "347620892443/1000000000000",
+    "combined": "347620892443/1000000000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1",
+    "T": "1/40",
+    "event": "2255066109073/5062500000000",
+    "dual": "88465848687/250000000000",
+    "combined": "88465848687/250000000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1",
+    "T": "1/20",
+    "event": "4541373429497/10125000000000",
+    "dual": "182151512999/500000000000",
+    "combined": "182151512999/500000000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1",
+    "T": "1/10",
+    "event": "230129923423/506250000000",
+    "dual": "192806814409/500000000000",
+    "combined": "192806814409/500000000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1",
+    "T": "3/20",
+    "event": "2330226264493/5062500000000",
+    "dual": "40680045489/100000000000",
+    "combined": "40680045489/100000000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1",
+    "T": "1/5",
+    "event": "9437931338473/20250000000000",
+    "dual": "424156746077/1000000000000",
+    "combined": "424156746077/1000000000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1",
+    "T": "3/10",
+    "event": "9646213040689/20250000000000",
+    "dual": "113433169757/250000000000",
+    "combined": "113433169757/250000000000",
+    "event_stronger": false,
+    "dual_strict_vs_event": true
+  },
+  {
+    "V": "1",
+    "T": "1/2",
+    "event": "10010343202951/20250000000000",
+    "dual": "506219923659/1000000000000",
+    "combined": "10010343202951/20250000000000",
+    "event_stronger": true,
+    "dual_strict_vs_event": false
+  },
+  {
+    "V": "10",
+    "T": "0",
+    "event": "5152493732183/10125000000000",
+    "dual": "16300154321/31250000000",
+    "combined": "5152493732183/10125000000000",
+    "event_stronger": true,
+    "dual_strict_vs_event": false
+  },
+  {
+    "V": "10",
+    "T": "1/100",
+    "event": "10319936993521/20250000000000",
+    "dual": "16300154321/31250000000",
+    "combined": "10319936993521/20250000000000",
+    "event_stronger": true,
+    "dual_strict_vs_event": false
+  },
+  {
+    "V": "10",
+    "T": "1/40",
+    "event": "2068339701053/4050000000000",
+    "dual": "16300154321/31250000000",
+    "combined": "2068339701053/4050000000000",
+    "event_stronger": true,
+    "dual_strict_vs_event": false
+  },
+  {
+    "V": "10",
+    "T": "1/20",
+    "event": "1297019873/2531250000",
+    "dual": "16300154321/31250000000",
+    "combined": "1297019873/2531250000",
+    "event_stronger": true,
+    "dual_strict_vs_event": false
+  },
+  {
+    "V": "10",
+    "T": "1/10",
+    "event": "417521898313/810000000000",
+    "dual": "16300154321/31250000000",
+    "combined": "417521898313/810000000000",
+    "event_stronger": true,
+    "dual_strict_vs_event": false
+  },
+  {
+    "V": "10",
+    "T": "3/20",
+    "event": "5244837955631/10125000000000",
+    "dual": "16300154321/31250000000",
+    "combined": "5244837955631/10125000000000",
+    "event_stronger": true,
+    "dual_strict_vs_event": false
+  },
+  {
+    "V": "10",
+    "T": "1/5",
+    "event": "1316160517427/2531250000000",
+    "dual": "16300154321/31250000000",
+    "combined": "1316160517427/2531250000000",
+    "event_stronger": true,
+    "dual_strict_vs_event": false
+  },
+  {
+    "V": "10",
+    "T": "3/10",
+    "event": "169/324",
+    "dual": "16300154321/31250000000",
+    "combined": "169/324",
+    "event_stronger": true,
+    "dual_strict_vs_event": false
+  },
+  {
+    "V": "10",
+    "T": "1/2",
+    "event": "169/324",
+    "dual": "16300154321/31250000000",
+    "combined": "169/324",
+    "event_stronger": true,
+    "dual_strict_vs_event": false
+  }
+]

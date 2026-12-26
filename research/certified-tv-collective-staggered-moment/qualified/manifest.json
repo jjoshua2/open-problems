@@ -1,0 +1,13 @@
+{
+  "author": "de9518e837899543a126eaf208985da1554ecf08",
+  "audit": "0998fd5813b0259cffac69ade3d25be715711216",
+  "event_author": "e379a19e7273445bc41b11f0a09066fc89a01568",
+  "event_audit": "98184079def5db113d693e756a7c28407e069cde",
+  "event_rows": "21d85cfd757ed0dde216f5cfc47d1511fbf216ae",
+  "files": {
+    "qualified-compare.py": "a6179d8559b839bb4c6a66bfd8e0f0c56614fead",
+    "qualified-rows.json": "a38fcd86450b8eca0ce61afba87dbf766e7879aa",
+    "QUALIFIED_COMPARISON.md": "46c5b10fd08a678c60e79ed977c2968bc78d0ac6",
+    "event-source-readback.json": "14d775bffe487d2ea9c02353799269d929e0c1cd"
+  }
+}

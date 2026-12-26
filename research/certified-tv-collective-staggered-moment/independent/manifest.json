@@ -1,0 +1,13 @@
+{
+  "author": "de9518e837899543a126eaf208985da1554ecf08",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "a9094b53e5beb97325c8d509974e08ebeb943392",
+    "alternate-moments.py": "da46e484d3214d7ad0de9cc40b5c4671b4e218ad",
+    "alternate-half-budget.py": "75c721ab7bf9150d96a598a40747d39255bd0260",
+    "alternate-density-car.py": "b10ca95e111cc3765fb2448f50a5d42e40a3916d",
+    "source-readback.json": "27f10850186ebe6ea5bc85d3d6c92e6076fd1a32",
+    "conditional-event-compare.py": "5757b3be22830f3d1b913578f46a6e55ca973039",
+    "conditional-event-comparison.json": "d5ff156a2806020aea4914adf252ad16b0458df3",
+    "author-cold-replay.json": "dda680e1a2e5e4a44848dda73a7c42f479f2b0c9"
+  }
+}

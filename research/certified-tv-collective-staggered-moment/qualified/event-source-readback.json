@@ -1,0 +1,18 @@
+{
+  "head": "0699440e5bcb14d95c79878f5a881cae7fa3128b",
+  "README.md": {
+    "expected": "71ccf65147e86c8f25da2c6e56ddaaa6d9bcc5cc",
+    "actual": "71ccf65147e86c8f25da2c6e56ddaaa6d9bcc5cc",
+    "ok": true
+  },
+  "INDEPENDENT_AUDIT.md": {
+    "expected": "3ed86d4bd65aabb8d81269ba3a6733a973aedd62",
+    "actual": "3ed86d4bd65aabb8d81269ba3a6733a973aedd62",
+    "ok": true
+  },
+  "spectral-rows.json": {
+    "expected": "21d85cfd757ed0dde216f5cfc47d1511fbf216ae",
+    "actual": "21d85cfd757ed0dde216f5cfc47d1511fbf216ae",
+    "ok": true
+  }
+}
