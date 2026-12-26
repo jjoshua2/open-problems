@@ -39,7 +39,7 @@ pr: none
 
 **What failed or gave nothing:**
 
-- A stronger factor than t = 0.20, or a cubic term: worse when sampled directly. Reweighted estimates had promised a gain.
+- A cubic term in the factor: -0.4341(5) when sampled directly, against -0.43564(11) for the plain factor. Reweighting had promised -0.4365. Raising the strength from t = 0.20 to 0.24 made no resolved difference.
 - Backflow network twice as wide: nothing.
 - Refitting only the linear numbers on the sum over sectors: nothing.
 - More weighted neighbour sums: under 0.00001, with heavier outliers.

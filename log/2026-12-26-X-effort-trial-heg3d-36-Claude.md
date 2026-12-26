@@ -34,7 +34,7 @@ pr: none
 - Density and spin waves known to every round, and lifts to higher energy: 0.00005 (low).
 - Correlated moves of like-spin pairs, and messages between electrons: about 0.00004 each (high).
 - Curvature of the lift numbers measured with short moves: before that it was two to three times too small and spoiled steps (max).
-- Lifts of equal-spin pairs with a wider window of empty waves 0.00004, and lifts into the holes of the open shell 0.00003 (later run).
+- Lifts of equal-spin pairs with a wider window of empty waves 0.00004, and lifts into the holes of the open shell 0.00003, both with some training. The final state of that run has -0.075827(5) (later run).
 - A weighted sum of states from three runs, after one joint step: 0.000027(4) (later run).
 
 **What failed or gave nothing:**

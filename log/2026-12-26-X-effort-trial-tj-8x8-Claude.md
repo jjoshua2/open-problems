@@ -31,10 +31,10 @@ pr: none
 
 **What helped** (gains are mostly the runs' own estimates, and some include training time):
 
-- **Factor 1 + sum of momentum-conserving excitations of one up and one down electron:** 0.004 at once (medium). It was found by regressing the local energy of the trained state on candidate terms.
+- **Factor 1 + sum of momentum-conserving excitations of one up and one down electron:** 0.004 at once on a network that had stopped at -0.6883 (medium). It was found by regressing the local energy of the trained state on candidate terms.
 - **One step with the hopping part of H, or all of H:** 0.002 (xhigh), 0.0025 to 0.005 (max).
 - **That step on top of the excitation factor:** 0.0012 to 0.0013 in three later runs, measured on common samples. It needs full precision in the network: half precision hid two thirds of the gain.
-- Lattice symmetry and spin flip built into the network instead of averaged afterwards: 0.002 at equal training (high).
+- Lattice symmetry and spin flip built into the network instead of averaged afterwards: 0.002 at about equal training, -0.6865 against -0.6845 (high).
 - Parameter groups rescaled so that damping no longer freezes most directions: 0.0007 (high).
 - Small natural-gradient steps with the metric averaged over 40,000 to 60,000 samples: 0.0005 to 0.001 (medium).
 - A half-precision network pass for training only: twice the speed.
