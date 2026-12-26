@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "scope": "full continuum lower, fixed actual species, 5 active comparisons, Be stronger than reported Seco; B/C weaker than credited literature; no global record, independent audit pending",
+  "replay": "author full exact hosted replay byte-identical",
+  "files": {
+    "verify.js": "5f4b6c558be2d0d75ea634715adaa5480a6a6887",
+    "exact_rows.json": "11c3ebec53562b9b016abed7ac5bfbee056fbd8a",
+    "official_sources.json": "cef0a673f078754000cf5d1c03a547b1bc61c5b7",
+    "comparators.json": "e74d725caea89106cfdec625c458d5480e62d6ed",
+    "numerical_screen.json": "c8fe91b29d411db042a0e4f8ffb669e280f3de14",
+    "README.md": "4221461a05c9079f1962192d3eb60dccc677d450",
+    "numerical_screen.js": "090527c314892f765be23c428f200bf2d21f1900",
+    "LICENSE.source": "b4ef87f2b60a214ca3eb2819f899940fb1ef0c2b"
+  }
+}

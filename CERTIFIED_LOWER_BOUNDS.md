@@ -7409,3 +7409,16 @@ Exact full continuum dilation at fixed neutral H chain length, unit geometry and
 |---|---:|---:|---|---|
 | Kitaev/honeycomb-7x7_98_O_K-1 | -2070148653539079/11200000000000000 | -14491040574773553/200000000000000 | KITAEV-OPEN-SITE-HERMITE-WALSH | ready; independently verified exact finite all-gauge lower; inherited open rhombus geometry; no vortex-cap change |
 | Kitaev/honeycomb-11x11_242_O_K-1 | -183327866014388939/968000000000000000 | -183327866014388939/1000000000000000 | KITAEV-OPEN-SITE-HERMITE-WALSH | ready; independently verified exact finite all-gauge lower; inherited open rhombus geometry; no vortex-cap change |
+
+
+## Exact atomic inverse pair-distance continuum lower improvements
+
+[Exact operator proof](research/certified-atomic-inverse-pair-distance/README.md), [independent PASS](research/certified-atomic-inverse-pair-distance/independent/INDEPENDENT_AUDIT.md), [all exact rows and nonwins](research/certified-atomic-inverse-pair-distance/exact_rows.json). Full 25-dimensional pair distance compression with exact metric inverse, wedge signs and exterior hydrogenic n≥3 floor; rank5 is the lower surrogate, not a basis truncation. Five stricter active existing IDs. Be −15.90 improves prior own floor and Seco −16.06 as reported by Hofacker (arXiv:2610.34480v1 Table1, not independently replayed or global record); B/C improvements remain weaker than Seco reported −26.76/−40.86, preserved and not portrayed as strongest literature. Conditional Hofacker column not a rigorous floor. C+ −39.73 genuine registry gain, no external record claim. All five Li/N/O active comparison and three reported B/C stronger-target nonwins retained. Independent 200 blocks,4680 positive pivots,41 negative block witnesses. No upper, physical or TDL change.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Be_q0_s0_none | -159/10 Ha | -159/10 | ATOM-INVERSE-PAIR-DISTANCE | ready; independently audited full continuum fixed species lower; stronger reported literature retained where applicable |
+| Atom/B_q0_s1_none | -2693/100 Ha | -2693/100 | ATOM-INVERSE-PAIR-DISTANCE | ready; independently audited full continuum fixed species lower; stronger reported literature retained where applicable |
+| Atom/C_q0_s0_none | -4173/100 Ha | -4173/100 | ATOM-INVERSE-PAIR-DISTANCE | ready; independently audited full continuum fixed species lower; stronger reported literature retained where applicable |
+| Atom/C_q0_s2_none | -4173/100 Ha | -4173/100 | ATOM-INVERSE-PAIR-DISTANCE | ready; independently audited full continuum fixed species lower; stronger reported literature retained where applicable |
+| Atom/C_q1_s1_none | -3973/100 Ha | -3973/100 | ATOM-INVERSE-PAIR-DISTANCE | ready; independently audited full continuum fixed species lower; stronger reported literature retained where applicable |

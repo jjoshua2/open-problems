@@ -1,0 +1,99 @@
+{
+  "status": "independent PASS",
+  "author": "0ce26153813e426c043fb2135153905e0f94c130",
+  "scope": "full continuum fixed species lower, 5 actual active wins, 8 target nonwins incl external; 200 exact blocks, 4680 positive pivots, 41 negative block witnesses, stronger external reported literature caveats, no global record",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "4034add9287d808f7431a9006d4aec1b905e1fa1",
+    "alternate.js": "b3130529dd41e340a5ec376d20713d99a2554450",
+    "pair.json": "3a0bc54acc4309c0b834e75e063bce474f1ec8f6",
+    "stats.json": "69d24dcdb2a8b624d8195a2f48338adcaaab8a60",
+    "source-readback.json": "44de5ec7f33ff74bcd8169cccf52ca9b254d4d3c",
+    "blocks-0.json": "76876bd9d579212a7c55ec8ba5f3763dffb8241a",
+    "blocks-1.json": "0f302aa619c765464f337ad68e143337ae3c538d",
+    "blocks-2.json": "2bd95ac4fca58ef5ff12292f24115151b0021ae1",
+    "blocks-3.json": "e5420ae2b9736f2e7bd08a101da7850baff88774",
+    "blocks-4.json": "a9f1348fa00b9fc789f9f7f364b42ce7e69fd7b9",
+    "blocks-5.json": "b0bb506bfeac497bcc32cc261f8eff2b9458d35b",
+    "blocks-6.json": "0115e364b84b5cf719c67ec4f42b57373a7ce1a4",
+    "blocks-7.json": "9eed4e79c80c67ed176cb30aaf4b83f45c660dd2",
+    "blocks-8.json": "bbdfd0402333aad0c5b3751cd669268417428767",
+    "blocks-9.json": "f13795f75daabd4b73b63db0dbc88f922e387668",
+    "blocks-10.json": "eb4f11e23e367f371492b2d226a9a55c5cb2c62e",
+    "blocks-11.json": "1e4b07a300e513fb08ddff1003dd12cb1a40d668",
+    "blocks-12.json": "1c71fbdf6ba7c68b56a3a4d7b0cb988a05cdad10"
+  },
+  "readback": [
+    [
+      "INDEPENDENT_AUDIT.md",
+      true
+    ],
+    [
+      "alternate.js",
+      true
+    ],
+    [
+      "pair.json",
+      true
+    ],
+    [
+      "stats.json",
+      true
+    ],
+    [
+      "source-readback.json",
+      true
+    ],
+    [
+      "blocks-0.json",
+      true
+    ],
+    [
+      "blocks-1.json",
+      true
+    ],
+    [
+      "blocks-2.json",
+      true
+    ],
+    [
+      "blocks-3.json",
+      true
+    ],
+    [
+      "blocks-4.json",
+      true
+    ],
+    [
+      "blocks-5.json",
+      true
+    ],
+    [
+      "blocks-6.json",
+      true
+    ],
+    [
+      "blocks-7.json",
+      true
+    ],
+    [
+      "blocks-8.json",
+      true
+    ],
+    [
+      "blocks-9.json",
+      true
+    ],
+    [
+      "blocks-10.json",
+      true
+    ],
+    [
+      "blocks-11.json",
+      true
+    ],
+    [
+      "blocks-12.json",
+      true
+    ]
+  ]
+}

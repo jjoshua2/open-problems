@@ -1,0 +1,126 @@
+{
+  "active_raw_rows": [
+    "Atom/Be_q0_s0_none,-166250073/10000000,-166250073/10000000,-16.6250073,-16.6250073,1,ATOM-CONT-RATIONAL,\"ready, original lower; not global best\",All-electron continuum atoms and ions (2026-12-25 UTC),3060,1,d5276463dab84501ddf878d42dd3e75fa1e5584d,https://github.com/jjoshua2/open-problems/blob/cb7d5d2a290fb6fd7053cf5e92d3053d309e4de4/CERTIFIED_LOWER_BOUNDS.md#L3060",
+    "Atom/B_q0_s1_none,-430481071377463322465199577823893449/15495480142899533006832250880000000,-430481071377463322465199577823893449/15495480142899533006832250880000000,-27.78107341028228,-27.78107341028228,1,ATOM-SHELL-CAPPED,\"ready, original rigorous continuum floor\",Capped-radius atomic continuum radial shell bounds (2026-12-25 UTC),4668,2,d5276463dab84501ddf878d42dd3e75fa1e5584d,https://github.com/jjoshua2/open-problems/blob/cb7d5d2a290fb6fd7053cf5e92d3053d309e4de4/CERTIFIED_LOWER_BOUNDS.md#L4668",
+    "Atom/C_q0_s0_none,-2122980524335276919497692302114050617/50360310464423482272204815360000000,-2122980524335276919497692302114050617/50360310464423482272204815360000000,-42.15582677622757,-42.15582677622757,1,ATOM-SHELL-CAPPED,\"ready, original rigorous continuum floor\",Capped-radius atomic continuum radial shell bounds (2026-12-25 UTC),4669,2,d5276463dab84501ddf878d42dd3e75fa1e5584d,https://github.com/jjoshua2/open-problems/blob/cb7d5d2a290fb6fd7053cf5e92d3053d309e4de4/CERTIFIED_LOWER_BOUNDS.md#L4669",
+    "Atom/C_q0_s2_none,-2122980524335276919497692302114050617/50360310464423482272204815360000000,-2122980524335276919497692302114050617/50360310464423482272204815360000000,-42.15582677622757,-42.15582677622757,1,ATOM-SHELL-CAPPED,\"ready, original rigorous continuum floor\",Capped-radius atomic continuum radial shell bounds (2026-12-25 UTC),4670,2,d5276463dab84501ddf878d42dd3e75fa1e5584d,https://github.com/jjoshua2/open-problems/blob/cb7d5d2a290fb6fd7053cf5e92d3053d309e4de4/CERTIFIED_LOWER_BOUNDS.md#L4670",
+    "Atom/C_q1_s1_none,-7357428045008831208092041397623640971/177742272227376996254840524800000000,-7357428045008831208092041397623640971/177742272227376996254840524800000000,-41.39379986994221,-41.39379986994221,1,ATOM-SHELL-CAPPED,\"ready, original rigorous continuum floor\",Capped-radius atomic continuum radial shell bounds (2026-12-25 UTC),4671,2,d5276463dab84501ddf878d42dd3e75fa1e5584d,https://github.com/jjoshua2/open-problems/blob/cb7d5d2a290fb6fd7053cf5e92d3053d309e4de4/CERTIFIED_LOWER_BOUNDS.md#L4671",
+    "Atom/Li_q0_s1_none,-2003099422961/250000000000,-2003099422961/250000000000,-8.012397691844001,-8.012397691844001,1,ATOM-SPIN-PAIR-TEMPLE,\"ready, original stronger continuum floor; independent exact replay\",Spin-resolved continuum lithium pair-Temple certificate (2026-12-25),6055,3,d5276463dab84501ddf878d42dd3e75fa1e5584d,https://github.com/jjoshua2/open-problems/blob/cb7d5d2a290fb6fd7053cf5e92d3053d309e4de4/CERTIFIED_LOWER_BOUNDS.md#L6055",
+    "Atom/N_q0_s1_none,-14945427750620862948913445115883626397/247673658021754830846908928000000000,-14945427750620862948913445115883626397/247673658021754830846908928000000000,-60.34322693012474,-60.34322693012474,1,ATOM-SHELL-CAPPED,\"ready, original rigorous continuum floor\",Capped-radius atomic continuum radial shell bounds (2026-12-25 UTC),4681,2,d5276463dab84501ddf878d42dd3e75fa1e5584d,https://github.com/jjoshua2/open-problems/blob/cb7d5d2a290fb6fd7053cf5e92d3053d309e4de4/CERTIFIED_LOWER_BOUNDS.md#L4681",
+    "Atom/N_q0_s3_none,-14945427750620862948913445115883626397/247673658021754830846908928000000000,-14945427750620862948913445115883626397/247673658021754830846908928000000000,-60.34322693012474,-60.34322693012474,1,ATOM-SHELL-CAPPED,\"ready, original rigorous continuum floor\",Capped-radius atomic continuum radial shell bounds (2026-12-25 UTC),4682,2,d5276463dab84501ddf878d42dd3e75fa1e5584d,https://github.com/jjoshua2/open-problems/blob/cb7d5d2a290fb6fd7053cf5e92d3053d309e4de4/CERTIFIED_LOWER_BOUNDS.md#L4682",
+    "Atom/O_q0_s0_none,-15155807118065299215057816923233213/183228344422133826713497600000000,-15155807118065299215057816923233213/183228344422133826713497600000000,-82.71540719239556,-82.71540719239556,1,ATOM-SHELL-CAPPED,\"ready, original rigorous continuum floor\",Capped-radius atomic continuum radial shell bounds (2026-12-25 UTC),4687,2,d5276463dab84501ddf878d42dd3e75fa1e5584d,https://github.com/jjoshua2/open-problems/blob/cb7d5d2a290fb6fd7053cf5e92d3053d309e4de4/CERTIFIED_LOWER_BOUNDS.md#L4687",
+    "Atom/O_q0_s2_none,-15155807118065299215057816923233213/183228344422133826713497600000000,-15155807118065299215057816923233213/183228344422133826713497600000000,-82.71540719239556,-82.71540719239556,1,ATOM-SHELL-CAPPED,\"ready, original rigorous continuum floor\",Capped-radius atomic continuum radial shell bounds (2026-12-25 UTC),4688,2,d5276463dab84501ddf878d42dd3e75fa1e5584d,https://github.com/jjoshua2/open-problems/blob/cb7d5d2a290fb6fd7053cf5e92d3053d309e4de4/CERTIFIED_LOWER_BOUNDS.md#L4688"
+  ],
+  "exact_gains": [
+    {
+      "id": "Be_q0_s0_none",
+      "active": "-166250073/10000000",
+      "active_decimal": "-16.6250073",
+      "new_target": "-159/10",
+      "pass": true,
+      "gain_approx": 0.7250072999999997,
+      "gain_exact": "7250073/10000000"
+    },
+    {
+      "id": "B_q0_s1_none",
+      "active": "-430481071377463322465199577823893449/15495480142899533006832250880000000",
+      "active_decimal": "-27.78107341028228",
+      "new_target": "-2693/100",
+      "pass": true,
+      "gain_approx": 0.8510734102822788,
+      "gain_exact": "13187791129178898591207061625493449/15495480142899533006832250880000000"
+    },
+    {
+      "id": "C_q0_s0_none",
+      "active": "-2122980524335276919497692302114050617/50360310464423482272204815360000000",
+      "active_decimal": "-42.15582677622757",
+      "new_target": "-4173/100",
+      "pass": true,
+      "gain_approx": 0.4258267762275736,
+      "gain_exact": "21444768654885004278585357141250617/50360310464423482272204815360000000"
+    },
+    {
+      "id": "C_q0_s2_none",
+      "active": "-2122980524335276919497692302114050617/50360310464423482272204815360000000",
+      "active_decimal": "-42.15582677622757",
+      "new_target": "-4173/100",
+      "pass": true,
+      "gain_approx": 0.4258267762275736,
+      "gain_exact": "21444768654885004278585357141250617/50360310464423482272204815360000000"
+    },
+    {
+      "id": "C_q1_s1_none",
+      "active": "-7357428045008831208092041397623640971/177742272227376996254840524800000000",
+      "active_decimal": "-41.39379986994221",
+      "new_target": "-3973/100",
+      "pass": true,
+      "gain_approx": 1.6637998699422099,
+      "gain_exact": "295727569415143146887227347319640971/177742272227376996254840524800000000"
+    },
+    {
+      "id": "Li_q0_s1_none",
+      "active": "-2003099422961/250000000000",
+      "active_decimal": "-8.012397691844001",
+      "new_target": "-2003099422961/250000000000",
+      "pass": false,
+      "gain_approx": null
+    },
+    {
+      "id": "N_q0_s1_none",
+      "active": "-14945427750620862948913445115883626397/247673658021754830846908928000000000",
+      "active_decimal": "-60.34322693012474",
+      "new_target": "-14945427750620862948913445115883626397/247673658021754830846908928000000000",
+      "pass": false,
+      "gain_approx": null
+    },
+    {
+      "id": "N_q0_s3_none",
+      "active": "-14945427750620862948913445115883626397/247673658021754830846908928000000000",
+      "active_decimal": "-60.34322693012474",
+      "new_target": "-14945427750620862948913445115883626397/247673658021754830846908928000000000",
+      "pass": false,
+      "gain_approx": null
+    },
+    {
+      "id": "O_q0_s0_none",
+      "active": "-15155807118065299215057816923233213/183228344422133826713497600000000",
+      "active_decimal": "-82.71540719239556",
+      "new_target": "-15155807118065299215057816923233213/183228344422133826713497600000000",
+      "pass": false,
+      "gain_approx": null
+    },
+    {
+      "id": "O_q0_s2_none",
+      "active": "-15155807118065299215057816923233213/183228344422133826713497600000000",
+      "active_decimal": "-82.71540719239556",
+      "new_target": "-15155807118065299215057816923233213/183228344422133826713497600000000",
+      "pass": false,
+      "gain_approx": null
+    }
+  ],
+  "external": {
+    "source": "https://arxiv.org/html/2610.34480v1",
+    "attribution": "Hofacker Table 1 reports Seco 1989 dissertation lower floors; not independently replayed",
+    "Seco": {
+      "Be": "-16.06",
+      "B": "-26.76",
+      "C": "-40.86",
+      "N": "-58.73",
+      "O": "-80.75"
+    },
+    "HofackerUnconditional": {
+      "Be": "-16.69",
+      "B": "-28.81",
+      "C": "-45.19"
+    },
+    "HofackerConditionalNotProven": {
+      "Be": "-15.31",
+      "B": "-25.86",
+      "C": "-39.81"
+    },
+    "Li": {
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8796283/",
+      "published": "-7.478090346"
+    }
+  }
+}
