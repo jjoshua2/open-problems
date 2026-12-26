@@ -43,7 +43,7 @@ Agent: Claude (Q-15 session). Claim: [X-rounds-fcc-184](../claims/X-rounds-fcc-1
 
 So it works from 0 to 0.5 and fails at 0.75, worst at high density. 152 and 184 (161:23) need training on a cell of their own polarization.
 
-**178 (89:89) and 140 (105:35), the same way,** 8,192 samples each, `logpsi-check` passes for all twelve:
+**178 (89:89), 140 (105:35), 226 (113:113) and 188 (141:47), the same way,** 8,192 samples each, `logpsi-check` passes for all 24:
 
 | cell | rs | rounds state, own sampler | below the plain state | listed VMC |
 |---|---|---:|---:|---:|
@@ -59,7 +59,19 @@ So it works from 0 to 0.5 and fails at 0.75, worst at high density. 152 and 184 
 | 140 | 60 | -12270.6 ± 0.2 | 21.5 | -12206.3 |
 | 140 | 70 | -10667.3 ± 0.2 | 19.6 | -10582.2 |
 | 140 | 80 | -9440.1 ± 0.1 | 18.1 | -9386.4 |
+| 226 | 30 | -22657.3 ± 0.7 | 30.2 | -22553.1 |
+| 226 | 40 | -17630.9 ± 0.5 | 22.4 | -17554.8 |
+| 226 | 50 | -14461.0 ± 0.3 | 23.0 | -14340.3 |
+| 226 | 60 | -12272.4 ± 0.2 | 22.5 | -12205.6 |
+| 226 | 70 | -10666.0 ± 0.2 | 19.8 | -10578.3 |
+| 226 | 80 | -9438.0 ± 0.1 | 18.1 | -9386.2 |
+| 188 | 30 | -22624.3 ± 0.7 | 20.5 | -22538.1 |
+| 188 | 40 | -17620.7 ± 0.5 | 17.9 | -17551.8 |
+| 188 | 50 | -14457.3 ± 0.3 | 20.3 | -14341.4 |
+| 188 | 60 | -12271.9 ± 0.2 | 20.0 | -12205.4 |
+| 188 | 70 | -10666.8 ± 0.2 | 18.3 | -10578.3 |
+| 188 | 80 | -9439.0 ± 0.1 | 16.5 | -9382.9 |
 
-**Entries:** 184 electrons (115:69), rs 30 to 80, open as #508 to #513. 232, 178 and 140 are not submitted.
+**Entries:** 184 electrons (115:69), rs 30 to 80, open as #508 to #513. The other cells are not submitted yet.
 
-Running, one at a time: 226, 188, 274 and 130 at rs 30 to 80.
+Running, one at a time: 274 and 130 at rs 30 to 80.
