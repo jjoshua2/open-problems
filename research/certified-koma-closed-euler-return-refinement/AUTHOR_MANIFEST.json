@@ -1,0 +1,22 @@
+{
+  "status": "author exact pending independent peer",
+  "prior": "529a1962bcb936e913e3694bf768ead738198d77",
+  "priorPeer": "ec0f5d4cd27df9b8ba1c4ca7d7db15096af6b223",
+  "files": {
+    "README.md": "0b077639776914061214b23e4f6901ba4489c571",
+    "cert.js": "de602f07b12fb72d5ad4aad269c21d116322a4aa",
+    "controls.js": "78622c62eec8c9fdd524b0d470876c8ba93d5820",
+    "rows.json": "0303a0d45c60a1a5131cf012e36a0bd6f39b2baa"
+  },
+  "thresholds": {
+    "allSide4": {
+      ".025": "7.2",
+      ".05": "8"
+    },
+    "side14TDL": {
+      ".025": "6.8",
+      ".05": "7.4"
+    }
+  },
+  "scope": "same explicit Koma grand B=0 onsite pair RDM absence in sufficient high-T; no Tc or ordinary Hubbard"
+}
