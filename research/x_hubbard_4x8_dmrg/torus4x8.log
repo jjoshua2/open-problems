@@ -1,0 +1,4 @@
+Hubbard/rectangular-4x8_32_P_14_8 P electrons 28 mean bond length 4.25 cut 10
+Hubbard/rectangular-4x8_32_P_14_8 col D=50 E=-22.74753332 E/N=-0.710860416 dw=1.50e-03 sweeps=18 4s
+Hubbard/rectangular-4x8_32_P_14_8 col D=100 E=-23.27336172 E/N=-0.727292554 dw=1.29e-03 sweeps=6 4s
+Hubbard/rectangular-4x8_32_P_14_8 col D=200 E=-23.68234204 E/N=-0.740073189 dw=1.19e-03 sweeps=6 18s

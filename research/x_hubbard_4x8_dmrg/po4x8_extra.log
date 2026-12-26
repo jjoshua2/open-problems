@@ -10,3 +10,6 @@ Sweep =    2 | Direction =  forward | Bond dimension =  800 | Noise =  1.00e-05 
 Time elapsed =    278.390 | E =     -23.3991606431 | DE = -8.58e-06 | DW = 4.72166e-05
 
 Sweep =    3 | Direction = backward | Bond dimension =  800 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    385.153 | E =     -23.3991661249 | DE = -5.48e-06 | DW = 4.72300e-05
+
+Sweep =    4 | Direction =  forward | Bond dimension =  800 | Noise =  0.00e+00 | Dav threshold =  1.00e-08
