@@ -1,0 +1,62 @@
+literal global quartic zero gauge 3 972
+literal global quartic zero gauge 4 2304
+literal global quartic zero gauge 3 5832
+literal global quartic zero gauge 4 13824
+literal weighted base diamond cover 3 324
+literal weighted base diamond cover 4 768
+exact sector (0, 0, 0) total 19 blocks 4 maxdim 7 minmargin 14038747001 maxnorm 241239638605440 lower -60643/50000
+exact sector (0, 0, 1) total 51 blocks 4 maxdim 17 minmargin 13995993332 maxnorm 299246037478739 lower -120047/100000
+exact sector (0, 0, 2) total 71 blocks 4 maxdim 24 minmargin 13960702183 maxnorm 374751917985855 lower -118867/100000
+exact sector (0, 0, 3) total 79 blocks 4 maxdim 27 minmargin 13900637659 maxnorm 558141944956101 lower -117477/100000
+exact sector (0, 1, 1) total 141 blocks 4 maxdim 41 minmargin 13842178015 maxnorm 365259800401240 lower -61613/50000
+exact sector (0, 1, 2) total 201 blocks 2 maxdim 101 minmargin 13570760401 maxnorm 451581219188506 lower -122677/100000
+exact sector (0, 1, 3) total 231 blocks 2 maxdim 116 minmargin 13450476267 maxnorm 825997256668224 lower -30291/25000
+exact sector (0, 2, 2) total 301 blocks 4 maxdim 83 minmargin 13643947736 maxnorm 810132691608900 lower -31499/25000
+exact sector (0, 2, 3) total 363 blocks 2 maxdim 182 minmargin 13096457981 maxnorm 868046978993769 lower -124669/100000
+exact sector (0, 3, 3) total 463 blocks 4 maxdim 125 minmargin 13362964077 maxnorm 921077096959504 lower -63179/50000
+exact sector (1, 1, 1) total 393 blocks 4 maxdim 109 minmargin 13480258045 maxnorm 524508976552505 lower -30913/25000
+exact sector (1, 1, 2) total 573 blocks 4 maxdim 159 minmargin 13240891018 maxnorm 772408770971049 lower -61531/50000
+exact sector (1, 1, 3) total 673 blocks 4 maxdim 187 minmargin 12996209999 maxnorm 843350291764036 lower -30403/25000
+exact sector (1, 2, 2) total 865 blocks 4 maxdim 230 minmargin 12954222903 maxnorm 822889235114116 lower -124811/100000
+exact sector (1, 2, 3) total 1057 blocks 2 maxdim 529 minmargin 11166535456 maxnorm 908048554216336 lower -123661/100000
+exact sector (1, 3, 3) total 1351 blocks 4 maxdim 353 minmargin 12097644246 maxnorm 958764961044900 lower -7783/6250
+exact sector (2, 2, 2) total 1329 blocks 4 maxdim 353 minmargin 11961972780 maxnorm 853198570650969 lower -24829/20000
+exact sector (2, 2, 3) total 1661 blocks 4 maxdim 441 minmargin 11551944023 maxnorm 937831580929296 lower -15351/12500
+exact sector (2, 3, 3) total 2137 blocks 4 maxdim 557 minmargin 11063869037 maxnorm 1039367757557529 lower -4909/4000
+exact sector (3, 3, 3) total 2781 blocks 4 maxdim 724 minmargin 9763009291 maxnorm 1084029614406025 lower -121441/100000
+exact omitted-arm transfer (0, 0, 0, 0) -60643/37500
+exact omitted-arm transfer (0, 0, 0, 1) -481427/300000
+exact omitted-arm transfer (0, 0, 0, 2) -477887/300000
+exact omitted-arm transfer (0, 0, 0, 3) -473717/300000
+exact omitted-arm transfer (0, 0, 1, 1) -81091/50000
+exact omitted-arm transfer (0, 0, 1, 2) -121067/75000
+exact omitted-arm transfer (0, 0, 1, 3) -119963/75000
+exact omitted-arm transfer (0, 0, 2, 2) -81621/50000
+exact omitted-arm transfer (0, 0, 2, 3) -80947/50000
+exact omitted-arm transfer (0, 0, 3, 3) -48767/30000
+exact sector (0, 1, 1, 1) total 393 blocks 4 maxdim 109 minmargin 13457431793 maxnorm 674322749537898 lower -1637/1000
+exact sector (0, 1, 1, 2) total 573 blocks 4 maxdim 159 minmargin 13231684953 maxnorm 974014289476804 lower -1637/1000
+exact omitted-arm transfer (0, 1, 1, 3) -243583/150000
+exact sector (0, 1, 2, 2) total 865 blocks 4 maxdim 230 minmargin 12703754941 maxnorm 1019571709917289 lower -1637/1000
+exact sector (0, 1, 2, 3) total 1057 blocks 2 maxdim 529 minmargin 10746456285 maxnorm 1107968048111716 lower -1637/1000
+exact sector (0, 1, 3, 3) total 1351 blocks 4 maxdim 353 minmargin 11729644414 maxnorm 1156244064880921 lower -1637/1000
+exact sector (0, 2, 2, 2) total 1329 blocks 4 maxdim 353 minmargin 12022251563 maxnorm 1051755750854656 lower -1637/1000
+exact sector (0, 2, 2, 3) total 1661 blocks 4 maxdim 441 minmargin 11466649755 maxnorm 1140152075435044 lower -1637/1000
+exact sector (0, 2, 3, 3) total 2137 blocks 4 maxdim 557 minmargin 10355380968 maxnorm 1241921808109921 lower -1637/1000
+exact sector (0, 3, 3, 3) total 2781 blocks 4 maxdim 724 minmargin 9478907516 maxnorm 1290197836616976 lower -1637/1000
+exact sector (1, 1, 1, 1) total 1107 blocks 8 maxdim 178 minmargin 13062057368 maxnorm 944548821321169 lower -1637/1000
+exact sector (1, 1, 1, 2) total 1639 blocks 4 maxdim 450 minmargin 11334144752 maxnorm 990106261130116 lower -1637/1000
+exact omitted-arm transfer (1, 1, 1, 3) -61061/37500
+exact sector (1, 1, 2, 2) total 2495 blocks 8 maxdim 380 minmargin 11728567153 maxnorm 1049037150878649 lower -1637/1000
+exact sector (1, 1, 2, 3) total 3081 blocks 4 maxdim 849 minmargin 8831471466 maxnorm 1124060064270025 lower -1637/1000
+exact sector (1, 1, 3, 3) total 3951 blocks 8 maxdim 590 minmargin 10003019868 maxnorm 1212456356278336 lower -1637/1000
+exact sector (1, 2, 2, 2) total 3855 blocks 4 maxdim 1016 minmargin 8322983261 maxnorm 1081221188997184 lower -1637/1000
+exact sector (1, 2, 2, 3) total 4855 blocks 4 maxdim 1283 minmargin 6674887715 maxnorm 1182990916783225 lower -1637/1000
+exact sector (1, 2, 3, 3) total 6269 blocks 4 maxdim 1623 minmargin 4122578764 maxnorm 1258013853817081 lower -1637/1000
+exact sector (1, 3, 3, 3) total 8187 blocks 4 maxdim 2123 minmargin 1151406952 maxnorm 1346410153545444 lower -1637/1000
+exact sector (2, 2, 2, 2) total 6021 blocks 8 maxdim 868 minmargin 8817009162 maxnorm 1153525513615281 lower -1637/1000
+exact sector (2, 2, 2, 3) total 7689 blocks 4 maxdim 2031 minmargin 1735561367 maxnorm 1215174979609600 lower -1637/1000
+exact omitted-arm transfer (2, 2, 3, 3) -245533/150000
+exact omitted-arm transfer (2, 3, 3, 3) -30601/18750
+exact omitted-arm transfer (3, 3, 3, 3) -121441/75000
+PASS all sectors H3 20 direct 20 transfer 15 floor -1637/1000 raw -1637/250 seconds 36.17130660999828

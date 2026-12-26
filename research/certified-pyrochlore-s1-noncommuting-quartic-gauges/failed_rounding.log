@@ -1,0 +1,30 @@
+literal global quartic zero gauge 3 5832
+literal global quartic zero gauge 4 13824
+literal weighted base diamond cover 3 324
+literal weighted base diamond cover 4 768
+Traceback (most recent call last):
+  File "<string>", line 222, in <module>
+  File "<string>", line 212, in cert
+AssertionError: ((0, 0, 0), 0, 7, -431198)
+
+literal global quartic zero gauge 4 13824
+literal weighted base diamond cover 3 324
+literal weighted base diamond cover 4 768
+exact sector (0, 0, 0) total 19 blocks 4 maxdim 7 minmargin 1928256790 maxnorm 241198280113256 lower -121267/100000
+exact sector (0, 0, 1) total 51 blocks 4 maxdim 17 minmargin 1899053021 maxnorm 299204660788835 lower -30007/25000
+exact sector (0, 0, 2) total 71 blocks 4 maxdim 24 minmargin 1854138833 maxnorm 374710550808068 lower -3714/3125
+exact sector (0, 0, 3) total 79 blocks 4 maxdim 27 minmargin 1788644618 maxnorm 558100578603042 lower -58729/50000
+exact sector (0, 1, 1) total 141 blocks 4 maxdim 41 minmargin 1734327314 maxnorm 365218424396077 lower -123207/100000
+exact sector (0, 1, 2) total 201 blocks 2 maxdim 101 minmargin 1432974242 maxnorm 451539818229760 lower -61329/50000
+exact sector (0, 1, 3) total 231 blocks 2 maxdim 116 minmargin 1300463014 maxnorm 825955871344704 lower -24229/20000
+exact sector (0, 2, 2) total 301 blocks 4 maxdim 83 minmargin 1554941363 maxnorm 810091307182609 lower -125977/100000
+exact sector (0, 2, 3) total 363 blocks 2 maxdim 182 minmargin 970666732 maxnorm 868005613944225 lower -2493/2000
+exact sector (0, 3, 3) total 463 blocks 4 maxdim 125 minmargin 1285357952 maxnorm 921035701044900 lower -126339/100000
+exact sector (1, 1, 1) total 393 blocks 4 maxdim 109 minmargin 1435058036 maxnorm 524467578247859 lower -123633/100000
+exact sector (1, 1, 2) total 573 blocks 4 maxdim 159 minmargin 1126783652 maxnorm 772367361084004 lower -123043/100000
+exact sector (1, 1, 3) total 673 blocks 4 maxdim 187 minmargin 925315693 maxnorm 843308880527961 lower -121593/100000
+exact sector (1, 2, 2) total 865 blocks 4 maxdim 230 minmargin 832197708 maxnorm 822847812984976 lower -15599/12500
+Traceback (most recent call last):
+  File "<string>", line 222, in <module>
+  File "<string>", line 212, in cert
+AssertionError: ((1, 2, 3), 0, 529, -971725016)

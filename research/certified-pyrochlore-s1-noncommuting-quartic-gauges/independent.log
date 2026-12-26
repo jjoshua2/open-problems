@@ -1,0 +1,70 @@
+initial independent typed representation mismatch (fixed nested vs flattened site):
+independent typed gauge folded 3 5832
+Traceback (most recent call last):
+  File "<string>", line 88, in <module>
+AssertionError
+
+corrected alternate replay:
+independent typed gauge folded 3 972
+independent typed gauge folded 3 5832
+independent typed base cover each bond core/spoke/peripheral 1/2/2 3 324
+independent typed gauge folded 4 2304
+independent typed gauge folded 4 13824
+independent typed base cover each bond core/spoke/peripheral 1/2/2 4 768
+literal omitted arm identity all typed terms PASS
+independent alternate exact PSD (0, 0, 0) 19 4 7 33700832055 -60643/50000
+independent alternate exact PSD (0, 0, 1) 51 4 17 33632831344 -120047/100000
+independent alternate exact PSD (0, 0, 2) 71 4 24 33514591339 -118867/100000
+independent alternate exact PSD (0, 0, 3) 79 4 27 33534825010 -117477/100000
+independent alternate exact PSD (0, 1, 1) 141 4 41 33422951669 -61613/50000
+independent alternate exact PSD (0, 1, 2) 201 2 101 32857703800 -122677/100000
+independent alternate exact PSD (0, 1, 3) 231 2 116 32566392891 -30291/25000
+independent alternate exact PSD (0, 2, 2) 301 4 83 32977082823 -31499/25000
+independent alternate exact PSD (0, 2, 3) 363 2 182 31688825767 -124669/100000
+independent alternate exact PSD (0, 3, 3) 463 4 125 32415799468 -63179/50000
+independent alternate exact PSD (1, 1, 1) 393 4 109 32631808385 -30913/25000
+independent alternate exact PSD (1, 1, 2) 573 4 159 32127966679 -61531/50000
+independent alternate exact PSD (1, 1, 3) 673 4 187 31591301652 -30403/25000
+independent alternate exact PSD (1, 2, 2) 865 4 230 31524535546 -124811/100000
+independent alternate exact PSD (1, 2, 3) 1057 2 529 27842318127 -123661/100000
+independent alternate exact PSD (1, 3, 3) 1351 4 353 29879011879 -7783/6250
+independent alternate exact PSD (2, 2, 2) 1329 4 353 29744730517 -24829/20000
+independent alternate exact PSD (2, 2, 3) 1661 4 441 28725688488 -15351/12500
+independent alternate exact PSD (2, 3, 3) 2137 4 557 27710285128 -4909/4000
+independent alternate exact PSD (3, 3, 3) 2781 4 724 24827986786 -121441/100000
+exact independent omission transfer (0, 0, 0, 0) -60643/37500
+exact independent omission transfer (0, 0, 0, 1) -481427/300000
+exact independent omission transfer (0, 0, 0, 2) -477887/300000
+exact independent omission transfer (0, 0, 0, 3) -473717/300000
+exact independent omission transfer (0, 0, 1, 1) -81091/50000
+exact independent omission transfer (0, 0, 1, 2) -121067/75000
+exact independent omission transfer (0, 0, 1, 3) -119963/75000
+exact independent omission transfer (0, 0, 2, 2) -81621/50000
+exact independent omission transfer (0, 0, 2, 3) -80947/50000
+exact independent omission transfer (0, 0, 3, 3) -48767/30000
+independent alternate exact PSD (0, 1, 1, 1) 393 4 109 32627274371 -1637/1000
+independent alternate exact PSD (0, 1, 1, 2) 573 4 159 32036408230 -1637/1000
+exact independent omission transfer (0, 1, 1, 3) -243583/150000
+independent alternate exact PSD (0, 1, 2, 2) 865 4 230 30843062537 -1637/1000
+independent alternate exact PSD (0, 1, 2, 3) 1057 2 529 26962427282 -1637/1000
+independent alternate exact PSD (0, 1, 3, 3) 1351 4 353 29228521337 -1637/1000
+independent alternate exact PSD (0, 2, 2, 2) 1329 4 353 29743833937 -1637/1000
+independent alternate exact PSD (0, 2, 2, 3) 1661 4 441 28568256079 -1637/1000
+independent alternate exact PSD (0, 2, 3, 3) 2137 4 557 26145521432 -1637/1000
+independent alternate exact PSD (0, 3, 3, 3) 2781 4 724 24952915322 -1637/1000
+independent alternate exact PSD (1, 1, 1, 1) 1107 8 178 31625602892 -1637/1000
+independent alternate exact PSD (1, 1, 1, 2) 1639 4 450 28418209404 -1637/1000
+exact independent omission transfer (1, 1, 1, 3) -61061/37500
+independent alternate exact PSD (1, 1, 2, 2) 2495 8 380 29121805497 -1637/1000
+independent alternate exact PSD (1, 1, 2, 3) 3081 4 849 22974709467 -1637/1000
+independent alternate exact PSD (1, 1, 3, 3) 3951 8 590 25957083400 -1637/1000
+independent alternate exact PSD (1, 2, 2, 2) 3855 4 1016 22592724574 -1637/1000
+independent alternate exact PSD (1, 2, 2, 3) 4855 4 1283 19146516486 -1637/1000
+independent alternate exact PSD (1, 2, 3, 3) 6269 4 1623 13270083238 -1637/1000
+independent alternate exact PSD (1, 3, 3, 3) 8187 4 2123 8293001089 -1637/1000
+independent alternate exact PSD (2, 2, 2, 2) 6021 8 868 23080311603 -1637/1000
+independent alternate exact PSD (2, 2, 2, 3) 7689 4 2031 8273744351 -1637/1000
+exact independent omission transfer (2, 2, 3, 3) -245533/150000
+exact independent omission transfer (2, 3, 3, 3) -30601/18750
+exact independent omission transfer (3, 3, 3, 3) -121441/75000
+all40 direct and15 omissions PASS
