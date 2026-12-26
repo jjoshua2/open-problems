@@ -1,0 +1,24 @@
+{
+  "status": "author exact batch transfer pending independent peer",
+  "previous": "e4e03fd8e248c987191eece5e4b6dd1bd7b798b5",
+  "registry": "78e31dc30fb949eac193e6fc25e8dd90740b6648",
+  "files": {
+    "README.md": "66213468a59ff925cc9dbe3751b9e332ffa27692",
+    "batch.js": "d9997c117e970cb4ff0f82ffadb5b827338c37e8",
+    "sources.json": "674248a8f9261a8dc316fdfd6a3caf69ca47aa26",
+    "ids.json": "b4a1dd448f000009e4c895271478b3e295698344",
+    "rows.json": "defd8d06db543a9a9d1941ea3c1ad851905f7c71"
+  },
+  "counts": {
+    "registryMolecule": 348,
+    "eligibleSuffix": 253,
+    "previousExcluded": 7,
+    "positive": 242,
+    "minimalFinalMz": 207,
+    "fixedFinalMz": 35,
+    "deltaZero": 4,
+    "geometries": 234,
+    "distinctEndpoints": 32,
+    "positiveTrials": 968
+  }
+}
