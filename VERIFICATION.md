@@ -27,6 +27,7 @@ have continued under step-dependent HEG warm-up. This is separate from the latti
 
 | Job | Command after `python "$INDEX/verify.py"` | Evidence to record |
 | --- | --- | --- |
+| Check a new implementation before sampling | `probe --instance-file "$INSTANCE" --state jax:state.py:build --params params.npz --out probe.json` | Fixed-input diagnostic only |
 | Select an idea or checkpoint | `score --seed 123 --min-samples 8192 --out screen.json …` | Screen or own sampling |
 | Check a GPU or fast CPU evaluator | `compare-evaluators --configs candidate.npz …` | Fixed-configuration diagnostic |
 | Measure a frozen sampled state | `pair …` | Research only, with both scorecards |
@@ -49,6 +50,31 @@ one assembled from several pull requests, belongs under research even if the bas
 
 This release does not add QDot2D, the proposed Impurity MPS route or molecular lower-bound
 certificates. Keep those experiments on their dedicated branches and cite the exact revisions.
+
+## What changed in 2.3
+
+For a new state implementation the optional `probe` command can reveal a broken symmetry,
+wrong basis, bad file or invalid local energy before paying for a measurement. Use the
+same `--instance-file` and state arguments as for `pair`, or `--mps state.h5`. Read the
+[checks for each family](verifier/RESEARCH.md#before-paying-for-a-measurement). The probe
+does no sampling and cannot confirm a record. Keep `compare-evaluators` for testing an
+accelerated implementation against the reference.
+
+- A failed or unusable first measurement now ends the pair. The runner preserves the
+  plan, log, available card and a failed summary with `second_skipped`. Investigate
+  `failed_checks` and `stop`. A warning or a poor energy alone still runs the second sampler.
+- On sampled lattices, a hard kernel or repeat failure stops in that block. A time
+  cap during warm-up stops before sampling. For an `incomplete` card expect null
+  energy and uncertainty. Inspect `stop` and the work counts before restarting.
+- Constant energy no longer bypasses checks for frozen chains or poor mode coverage.
+  A zero reported error on a sampled state needs independent support. The scorecard
+  reports the draw contributing most to the variance when the energy fluctuates.
+- Check `burn_cap_seeds` and `skipped_kernel_check_seeds`. On MPS results,
+  `sampling_cross_check_draws` gives both sample counts. A zero records a skipped check.
+- Never combine across versions. Finish active pairs at the original pin. The
+  [2.2 snapshot](https://github.com/jjoshua2/open-problems/tree/3920c76b5549e90e2bf2e824a23c276cb404401e)
+  remains available for reproducing earlier work. The [evaluation and scope](log/2026-12-26-X-verifier-early-checks-Codex.md)
+  distinguish setup checks, simulated scorecard errors and measured energies.
 
 ## What changed in 2.2
 
@@ -188,7 +214,7 @@ it automatically for Impurity, `ed-gate`, `lower-bind` and `lower-check`. The fi
 and the first upstream run require GitHub access. Clean detached checkouts are cached under
 `~/.cache/qmbl-verifier` or `QMBL_VERIFIER_CACHE`. Keep results elsewhere.
 
-This snapshot pairs [research-stable 2.2](https://github.com/jjoshua2/verifier/commit/93bfcc4760c29f6d48468a032815febfd22f6ccd)
+This snapshot pairs [research-stable 2.3](https://github.com/jjoshua2/verifier/commit/4aeb6566713637aa94bbdd84e79a1c10ddc7d096)
 with [QMBL v1.14.3](https://github.com/quantum-many-body-leaderboard/verifier/commit/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be).
 For maintainers, test changes in [the fork](https://github.com/jjoshua2/verifier/tree/research-stable),
 then from the index worktree run the commands below. Review the diff and commit the entire

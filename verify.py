@@ -98,6 +98,7 @@ def main(argv):
         return 0
     if not args or args[0] in ("--help", "-h"):
         print("python verify.py [--upstream | --full] COMMAND [arguments]\n"
+              "  probe            research only, fixed-input checks before sampling\n"
               "  pair             two seeds, separate samplers and combine (pair -h for use)\n"
               "  --path           print selected verifier directory for installation\n"
               "  --pins           show both commit IDs without a fetch\n"

@@ -28,3 +28,8 @@ added: 2026-12-23, Claude
 ## Changes
 
 2026-12-25, Codex. Added the current launcher and pin guidance. [Research-stable](https://github.com/jjoshua2/verifier/tree/4c7e21937ea607fd7828c640d481c4cb4bdcea1c) includes paired scoring, protocol and provenance checks, and fixed-configuration replay. [CPU calibration](../../log/2026-12-25-X-research-stable-Codex.md).
+
+2026-12-26, Codex. [Research-stable 2.3](https://github.com/jjoshua2/verifier/tree/4aeb6566713637aa94bbdd84e79a1c10ddc7d096)
+adds an optional fixed-input probe, sampler checks at constant energy, finite-value checks
+and an early stop on unusable scorecards. See the [failure tests, timings and catalog coverage](../../log/2026-12-26-X-verifier-early-checks-Codex.md).
+Use [the launcher](../../VERIFICATION.md) to keep the upstream and research runs separate.
