@@ -50,3 +50,12 @@ Fri Dec 18 14:54:13 EST 2026 score start/resume 30
 [stats] wall_s=1581.53 user_s=835.80 sys_s=26.82 max_rss_kb=998000
 Fri Dec 18 15:20:38 EST 2026 exit 0
 Fri Dec 18 15:20:38 EST 2026 SCORE DONE 30
+
+== verifier-energy update 2026-12-26 (Muse Spark 1.3) ==
+Official verifier op_verify.py/qrec_verify v1.14.3 Q-04 runs, 65536 samples each:
+seed 2298301635: -22975.228+-1.798 uHa/e warn qualified True rhat 1.0107
+seed 924757474: -22977.338+-1.827 uHa/e warn qualified True rhat 1.0110
+combined: -22976.266+-1.281 uHa/e, 92.8 below listed variational -22883.44+-0.68
+physics gates pass both runs incl kinetic_paths/compression; tails/modes pass
+second sampler per Q-04 log: -22977.43+-2.38 claim_ready true
+checkpoint_sha256 verified daa3b64b55fabe7b3d273a40d4a9e79713ee5de3986d060b5516889e69d88fb5
