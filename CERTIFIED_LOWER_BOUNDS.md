@@ -7298,3 +7298,13 @@ Arena_rewrite author; united_atom_audit independent. Four actual existing IDs at
 | Instance | Physical lower/site | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | tV/square_36_P_13_1 | -47/72 | -47/2 | TV-LOW-KINETIC-FESHBACH-DONOR | ready; strict independently verified exact finite lower |
+
+## Exact finite periodic spinless tV weighted open CAR cluster lower
+
+529_verify author; molecular_localization independent. Actual periodic 32-site fixed16 spinless chain at V=1,2,4, unshifted t=1. Centered density affine shift exact at fixed16; cyclic weighted translated open 12-site cluster, all local particle groups, literal CAR and arbitrary-integer positive-vector row residual via Gershgorin. All three prior TV-CAR-CLUSTER lower floors strictly improved. 8/10-site and alternative profile controls retained; nominal ED/DMRG stronger calibration, no accepted record or phase. [Proof](research/certified-tv-chain32-weighted-car/README.md), [independent audit](research/certified-tv-chain32-weighted-car/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical lower/site | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| tV/chain_32_P_16_1 | -509753/1000000 | -509753/31250 | TV-CENTERED-WEIGHTED-CAR-CHAIN | ready; strict independently verified finite ED calibration lower |
+| tV/chain_32_P_16_2 | -398149/1000000 | -398149/31250 | TV-CENTERED-WEIGHTED-CAR-CHAIN | ready; strict independently verified finite ED calibration lower |
+| tV/chain_32_P_16_4 | -122187/500000 | -122187/15625 | TV-CENTERED-WEIGHTED-CAR-CHAIN | ready; strict independently verified finite ED calibration lower |

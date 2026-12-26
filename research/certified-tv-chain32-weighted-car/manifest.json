@@ -1,0 +1,12 @@
+{
+  "readme": "4d34108bd4d4575231b05ddba4f58f7a7a9f56c6",
+  "verify": "83ce88044834c3d826234fee95fbffd19c144922",
+  "rows": "987ed92e32d0e8f78592b0c9efb6d6c05de7d457",
+  "source": "64b4015aac32500b8964c2df42fa2fa0a457c805",
+  "floor": [
+    "-509753/1000000",
+    "-398149/1000000",
+    "-244374/1000000"
+  ],
+  "status": "author exact, awaiting peer; no branch"
+}

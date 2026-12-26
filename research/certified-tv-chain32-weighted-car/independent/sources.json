@@ -1,0 +1,32 @@
+[
+  {
+    "id": "tV/chain_32_P_16_1",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "d4966b37d007ee2072dc81d6bea695d86b4df2df",
+    "current": "d4966b37d007ee2072dc81d6bea695d86b4df2df",
+    "params": {
+      "Nf": 16,
+      "V": 1
+    }
+  },
+  {
+    "id": "tV/chain_32_P_16_2",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+    "current": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+    "params": {
+      "Nf": 16,
+      "V": 2
+    }
+  },
+  {
+    "id": "tV/chain_32_P_16_4",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "f37e472ec3710b7a0df4db5289dcd733d1a6eaed",
+    "current": "f37e472ec3710b7a0df4db5289dcd733d1a6eaed",
+    "params": {
+      "Nf": 16,
+      "V": 4
+    }
+  }
+]
