@@ -1,0 +1,18 @@
+{
+  "status": "independent PASS exact fixed-N periodic CAR frontier, literal and reverse-window audit",
+  "author": "ea9bf26eb8c514e983b9b62c94511967af0c33da",
+  "refs": {
+    "checker": "b013b2a8377d3742fc86b4d734997d0a181836aa",
+    "rows": "16d967da4830d0169f2a61730913148460fed974",
+    "source": "9a64d4222d1d5089bef82dd5d6b239facf79ca52",
+    "audit": "dc6fcdd61f569ea3ad2cceadcf61ba6726b53f67"
+  },
+  "counts": {
+    "N5states": 4368,
+    "N4states": 1820,
+    "edgesEach": 32,
+    "N5DirectedEach": 64064,
+    "N4Directed": 23296
+  },
+  "scope": "methods only; no new actual energy"
+}
