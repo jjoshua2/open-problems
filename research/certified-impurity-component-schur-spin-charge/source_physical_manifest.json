@@ -1,0 +1,14 @@
+{
+  "AUTHOR_README.md": "f1e99b87065f056f061ab3f8b2d18ce11f59428c",
+  "upper.py": "e658cb1683b6916a83e9d96e79cc19a140ef9a28",
+  "upper.log": "973c53d0c339e49293d89dcf7da744b3ae9c7283",
+  "checker.py": "0793d9a00cf01cb1ad233caa14d104f8c302d103",
+  "checker.log": "ecbde7d0af8c6e652383ad06f2dcfbef5a952126",
+  "upper_screen.py": "5b57e4b9f1d1c23075959df63f3c8d5c5e9b159d",
+  "perturb_screen.py": "d626775343470e9075b39d0123f73273adcc900b",
+  "prior_independent.py": "a1ed7e5d0356dc846bd264c4505e21090b21b6da",
+  "independent_tetramer.py": "3ce071b6725a7ff4dd095777fba3e4538fa054b4",
+  "INDEPENDENT_AUDIT.md": "b0bd3a2e3e2b8bafab9206ccef0815dbadae3c98",
+  "independent_physical.py": "ae35e7311a44079b2bb85cf9df64b41d2311dc22",
+  "independent.log": "8ab8f173656d0a76fb57773229d3fffd51d65a8d"
+}
