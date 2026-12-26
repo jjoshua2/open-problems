@@ -1,0 +1,283 @@
+{
+  "rows": [
+    {
+      "id": "Hchain/chain_10_O_R2_ccpv5z",
+      "old": "-1154393/1000000",
+      "new": "-28741257/25000000",
+      "gain": "14821/3125000",
+      "raw": "-28741257/2500000",
+      "donors": [
+        "Hchain/chain_10_O_R1.8_none",
+        "Hchain/chain_10_O_R2.4_none"
+      ]
+    },
+    {
+      "id": "Hchain/chain_10_O_R2_ccpvqz",
+      "old": "-1154393/1000000",
+      "new": "-28741257/25000000",
+      "gain": "14821/3125000",
+      "raw": "-28741257/2500000",
+      "donors": [
+        "Hchain/chain_10_O_R1.8_none",
+        "Hchain/chain_10_O_R2.4_none"
+      ]
+    },
+    {
+      "id": "Hchain/chain_10_O_R2_ccpvtz",
+      "old": "-1154393/1000000",
+      "new": "-28741257/25000000",
+      "gain": "14821/3125000",
+      "raw": "-28741257/2500000",
+      "donors": [
+        "Hchain/chain_10_O_R1.8_none",
+        "Hchain/chain_10_O_R2.4_none"
+      ]
+    },
+    {
+      "id": "Hchain/chain_10_O_R2_none",
+      "old": "-1154393/1000000",
+      "new": "-28741257/25000000",
+      "gain": "14821/3125000",
+      "raw": "-28741257/2500000",
+      "donors": [
+        "Hchain/chain_10_O_R1.8_none",
+        "Hchain/chain_10_O_R2.4_none"
+      ]
+    },
+    {
+      "id": "Hchain/chain_30_O_R1.4_ccpv5z",
+      "old": "-342847/250000",
+      "new": "-33563469/24500000",
+      "gain": "35537/24500000",
+      "raw": "-100690407/2450000",
+      "donors": [
+        "Hchain/chain_30_O_R1.2_none",
+        "Hchain/chain_30_O_R1.6_none"
+      ]
+    },
+    {
+      "id": "Hchain/chain_30_O_R1.4_ccpvdz",
+      "old": "-342847/250000",
+      "new": "-33563469/24500000",
+      "gain": "35537/24500000",
+      "raw": "-100690407/2450000",
+      "donors": [
+        "Hchain/chain_30_O_R1.2_none",
+        "Hchain/chain_30_O_R1.6_none"
+      ]
+    },
+    {
+      "id": "Hchain/chain_30_O_R1.4_ccpvqz",
+      "old": "-342847/250000",
+      "new": "-33563469/24500000",
+      "gain": "35537/24500000",
+      "raw": "-100690407/2450000",
+      "donors": [
+        "Hchain/chain_30_O_R1.2_none",
+        "Hchain/chain_30_O_R1.6_none"
+      ]
+    },
+    {
+      "id": "Hchain/chain_30_O_R1.4_ccpvtz",
+      "old": "-342847/250000",
+      "new": "-33563469/24500000",
+      "gain": "35537/24500000",
+      "raw": "-100690407/2450000",
+      "donors": [
+        "Hchain/chain_30_O_R1.2_none",
+        "Hchain/chain_30_O_R1.6_none"
+      ]
+    },
+    {
+      "id": "Hchain/chain_30_O_R1.4_none",
+      "old": "-342847/250000",
+      "new": "-33563469/24500000",
+      "gain": "35537/24500000",
+      "raw": "-100690407/2450000",
+      "donors": [
+        "Hchain/chain_30_O_R1.2_none",
+        "Hchain/chain_30_O_R1.6_none"
+      ]
+    },
+    {
+      "id": "Hchain/chain_30_O_R2_ccpv5z",
+      "old": "-575217/500000",
+      "new": "-3580287/3125000",
+      "gain": "59277/12500000",
+      "raw": "-10740861/312500",
+      "donors": [
+        "Hchain/chain_30_O_R1.8_none",
+        "Hchain/chain_30_O_R2.4_none"
+      ]
+    },
+    {
+      "id": "Hchain/chain_30_O_R2_ccpvdz",
+      "old": "-575217/500000",
+      "new": "-3580287/3125000",
+      "gain": "59277/12500000",
+      "raw": "-10740861/312500",
+      "donors": [
+        "Hchain/chain_30_O_R1.8_none",
+        "Hchain/chain_30_O_R2.4_none"
+      ]
+    },
+    {
+      "id": "Hchain/chain_30_O_R2_ccpvqz",
+      "old": "-575217/500000",
+      "new": "-3580287/3125000",
+      "gain": "59277/12500000",
+      "raw": "-10740861/312500",
+      "donors": [
+        "Hchain/chain_30_O_R1.8_none",
+        "Hchain/chain_30_O_R2.4_none"
+      ]
+    },
+    {
+      "id": "Hchain/chain_30_O_R2_ccpvtz",
+      "old": "-575217/500000",
+      "new": "-3580287/3125000",
+      "gain": "59277/12500000",
+      "raw": "-10740861/312500",
+      "donors": [
+        "Hchain/chain_30_O_R1.8_none",
+        "Hchain/chain_30_O_R2.4_none"
+      ]
+    },
+    {
+      "id": "Hchain/chain_30_O_R2_none",
+      "old": "-575217/500000",
+      "new": "-3580287/3125000",
+      "gain": "59277/12500000",
+      "raw": "-10740861/312500",
+      "donors": [
+        "Hchain/chain_30_O_R1.8_none",
+        "Hchain/chain_30_O_R2.4_none"
+      ]
+    },
+    {
+      "id": "Hchain/chain_50_O_R1.4_ccpv5z",
+      "old": "-1370257/1000000",
+      "new": "-16762569/12250000",
+      "gain": "92317/49000000",
+      "raw": "-16762569/245000",
+      "donors": [
+        "Hchain/chain_50_O_R1.2_none",
+        "Hchain/chain_50_O_R1.6_none"
+      ]
+    },
+    {
+      "id": "Hchain/chain_50_O_R1.4_ccpvdz",
+      "old": "-1370257/1000000",
+      "new": "-16762569/12250000",
+      "gain": "92317/49000000",
+      "raw": "-16762569/245000",
+      "donors": [
+        "Hchain/chain_50_O_R1.2_none",
+        "Hchain/chain_50_O_R1.6_none"
+      ]
+    },
+    {
+      "id": "Hchain/chain_50_O_R1.4_ccpvqz",
+      "old": "-1370257/1000000",
+      "new": "-16762569/12250000",
+      "gain": "92317/49000000",
+      "raw": "-16762569/245000",
+      "donors": [
+        "Hchain/chain_50_O_R1.2_none",
+        "Hchain/chain_50_O_R1.6_none"
+      ]
+    },
+    {
+      "id": "Hchain/chain_50_O_R1.4_ccpvtz",
+      "old": "-1370257/1000000",
+      "new": "-16762569/12250000",
+      "gain": "92317/49000000",
+      "raw": "-16762569/245000",
+      "donors": [
+        "Hchain/chain_50_O_R1.2_none",
+        "Hchain/chain_50_O_R1.6_none"
+      ]
+    },
+    {
+      "id": "Hchain/chain_50_O_R1.4_none",
+      "old": "-1370257/1000000",
+      "new": "-16762569/12250000",
+      "gain": "92317/49000000",
+      "raw": "-16762569/245000",
+      "donors": [
+        "Hchain/chain_50_O_R1.2_none",
+        "Hchain/chain_50_O_R1.6_none"
+      ]
+    },
+    {
+      "id": "Hchain/chain_50_O_R2_ccpv5z",
+      "old": "-1149643/1000000",
+      "new": "-57245019/50000000",
+      "gain": "237131/50000000",
+      "raw": "-57245019/1000000",
+      "donors": [
+        "Hchain/chain_50_O_R1.8_none",
+        "Hchain/chain_50_O_R2.4_none"
+      ]
+    },
+    {
+      "id": "Hchain/chain_50_O_R2_ccpvdz",
+      "old": "-1149643/1000000",
+      "new": "-57245019/50000000",
+      "gain": "237131/50000000",
+      "raw": "-57245019/1000000",
+      "donors": [
+        "Hchain/chain_50_O_R1.8_none",
+        "Hchain/chain_50_O_R2.4_none"
+      ]
+    },
+    {
+      "id": "Hchain/chain_50_O_R2_ccpvqz",
+      "old": "-1149643/1000000",
+      "new": "-57245019/50000000",
+      "gain": "237131/50000000",
+      "raw": "-57245019/1000000",
+      "donors": [
+        "Hchain/chain_50_O_R1.8_none",
+        "Hchain/chain_50_O_R2.4_none"
+      ]
+    },
+    {
+      "id": "Hchain/chain_50_O_R2_ccpvtz",
+      "old": "-1149643/1000000",
+      "new": "-57245019/50000000",
+      "gain": "237131/50000000",
+      "raw": "-57245019/1000000",
+      "donors": [
+        "Hchain/chain_50_O_R1.8_none",
+        "Hchain/chain_50_O_R2.4_none"
+      ]
+    },
+    {
+      "id": "Hchain/chain_50_O_R2_none",
+      "old": "-1149643/1000000",
+      "new": "-57245019/50000000",
+      "gain": "237131/50000000",
+      "raw": "-57245019/1000000",
+      "donors": [
+        "Hchain/chain_50_O_R1.8_none",
+        "Hchain/chain_50_O_R2.4_none"
+      ]
+    }
+  ],
+  "donors": [
+    "Hchain/chain_10_O_R1.8_none",
+    "Hchain/chain_10_O_R2.4_none",
+    "Hchain/chain_30_O_R1.2_none",
+    "Hchain/chain_30_O_R1.6_none",
+    "Hchain/chain_30_O_R1.8_none",
+    "Hchain/chain_30_O_R2.4_none",
+    "Hchain/chain_50_O_R1.2_none",
+    "Hchain/chain_50_O_R1.6_none",
+    "Hchain/chain_50_O_R1.8_none",
+    "Hchain/chain_50_O_R2.4_none"
+  ],
+  "instances": 203,
+  "groups": 13,
+  "continuum": 46
+}

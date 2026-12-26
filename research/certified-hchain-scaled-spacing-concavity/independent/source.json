@@ -1,0 +1,1022 @@
+[
+  {
+    "id": "Hchain/chain_10_O_R2_ccpv5z",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "b53f1d21dc81a5c054faf20749eae8d6996cb429",
+    "params": {
+      "N_up": 5,
+      "N_dn": 5,
+      "R": 2,
+      "basis": "cc-pV5Z"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 10
+  },
+  {
+    "id": "Hchain/chain_10_O_R2_ccpv5z",
+    "ref": "main",
+    "sha": "b53f1d21dc81a5c054faf20749eae8d6996cb429",
+    "params": {
+      "N_up": 5,
+      "N_dn": 5,
+      "R": 2,
+      "basis": "cc-pV5Z"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 10
+  },
+  {
+    "id": "Hchain/chain_10_O_R2_ccpvtz",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "6b713fcb7097218c00bdb26abacfb99025429e74",
+    "params": {
+      "N_up": 5,
+      "N_dn": 5,
+      "R": 2,
+      "basis": "cc-pVTZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 10
+  },
+  {
+    "id": "Hchain/chain_10_O_R2_ccpvtz",
+    "ref": "main",
+    "sha": "6b713fcb7097218c00bdb26abacfb99025429e74",
+    "params": {
+      "N_up": 5,
+      "N_dn": 5,
+      "R": 2,
+      "basis": "cc-pVTZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 10
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.8_none",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "0bc8667c79c168884221df1b41a0173301da4dd8",
+    "params": {
+      "N_up": 5,
+      "N_dn": 5,
+      "R": 1.8,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 10
+  },
+  {
+    "id": "Hchain/chain_10_O_R1.8_none",
+    "ref": "main",
+    "sha": "0bc8667c79c168884221df1b41a0173301da4dd8",
+    "params": {
+      "N_up": 5,
+      "N_dn": 5,
+      "R": 1.8,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 10
+  },
+  {
+    "id": "Hchain/chain_10_O_R2_ccpvqz",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "a45c9a16c359d469fcdd2f33f62343638d7fce35",
+    "params": {
+      "N_up": 5,
+      "N_dn": 5,
+      "R": 2,
+      "basis": "cc-pVQZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 10
+  },
+  {
+    "id": "Hchain/chain_10_O_R2_ccpvqz",
+    "ref": "main",
+    "sha": "a45c9a16c359d469fcdd2f33f62343638d7fce35",
+    "params": {
+      "N_up": 5,
+      "N_dn": 5,
+      "R": 2,
+      "basis": "cc-pVQZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 10
+  },
+  {
+    "id": "Hchain/chain_10_O_R2.4_none",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "38334a8f5571e614486983bd951e913fdf503d60",
+    "params": {
+      "N_up": 5,
+      "N_dn": 5,
+      "R": 2.4,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 10
+  },
+  {
+    "id": "Hchain/chain_10_O_R2.4_none",
+    "ref": "main",
+    "sha": "38334a8f5571e614486983bd951e913fdf503d60",
+    "params": {
+      "N_up": 5,
+      "N_dn": 5,
+      "R": 2.4,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 10
+  },
+  {
+    "id": "Hchain/chain_50_O_R2_ccpv5z",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "5c172f5362c685bbc11aa7cedcc805fee12d336b",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 2,
+      "basis": "cc-pV5Z"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_50_O_R2_ccpv5z",
+    "ref": "main",
+    "sha": "5c172f5362c685bbc11aa7cedcc805fee12d336b",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 2,
+      "basis": "cc-pV5Z"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_10_O_R2_none",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "c51b3f2a195e5c536d5bf9b7ca56f6b3782e3444",
+    "params": {
+      "N_up": 5,
+      "N_dn": 5,
+      "R": 2,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 10
+  },
+  {
+    "id": "Hchain/chain_10_O_R2_none",
+    "ref": "main",
+    "sha": "c51b3f2a195e5c536d5bf9b7ca56f6b3782e3444",
+    "params": {
+      "N_up": 5,
+      "N_dn": 5,
+      "R": 2,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 10
+  },
+  {
+    "id": "Hchain/chain_50_O_R2.4_none",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "2e4db35048da45809632e97397a2583f9b47d7d1",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 2.4,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_50_O_R2.4_none",
+    "ref": "main",
+    "sha": "2e4db35048da45809632e97397a2583f9b47d7d1",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 2.4,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.8_none",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "e3f5509e9df8fd903766fd26ee18d2fdceab736f",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 1.8,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.8_none",
+    "ref": "main",
+    "sha": "e3f5509e9df8fd903766fd26ee18d2fdceab736f",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 1.8,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_50_O_R2_ccpvdz",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "84aec1cfad8fdbe2b1ca81a9656937f474e9d9e2",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 2,
+      "basis": "cc-pVDZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_50_O_R2_ccpvdz",
+    "ref": "main",
+    "sha": "84aec1cfad8fdbe2b1ca81a9656937f474e9d9e2",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 2,
+      "basis": "cc-pVDZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.8_none",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "355441220e291fae7511166b689d6fe3e8e3d8d5",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 1.8,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.8_none",
+    "ref": "main",
+    "sha": "355441220e291fae7511166b689d6fe3e8e3d8d5",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 1.8,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_50_O_R2_ccpvqz",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "55f82b6a04f870981b334e78e27b0a3df054c26b",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 2,
+      "basis": "cc-pVQZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_50_O_R2_ccpvqz",
+    "ref": "main",
+    "sha": "55f82b6a04f870981b334e78e27b0a3df054c26b",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 2,
+      "basis": "cc-pVQZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_50_O_R2_none",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "0b33a843d643b1e7a1ed4640806ededb7f2a257d",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 2,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_50_O_R2_none",
+    "ref": "main",
+    "sha": "0b33a843d643b1e7a1ed4640806ededb7f2a257d",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 2,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_50_O_R2_ccpvtz",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "d21e61dfe6d42ed5b07f45a42c6ff336a3cc5e49",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 2,
+      "basis": "cc-pVTZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_50_O_R2_ccpvtz",
+    "ref": "main",
+    "sha": "d21e61dfe6d42ed5b07f45a42c6ff336a3cc5e49",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 2,
+      "basis": "cc-pVTZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_30_O_R2_ccpv5z",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "705477cf4a044eeb4975162f6f1468b78350c3fb",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 2,
+      "basis": "cc-pV5Z"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_30_O_R2_ccpv5z",
+    "ref": "main",
+    "sha": "705477cf4a044eeb4975162f6f1468b78350c3fb",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 2,
+      "basis": "cc-pV5Z"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_30_O_R2_ccpvqz",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "752a24f20a6cfcacf36e5087d8f5e002b2ea08c9",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 2,
+      "basis": "cc-pVQZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_30_O_R2_ccpvqz",
+    "ref": "main",
+    "sha": "752a24f20a6cfcacf36e5087d8f5e002b2ea08c9",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 2,
+      "basis": "cc-pVQZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_30_O_R2_ccpvtz",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "ae11c74b255132b2f5c08caa76abce113b3cd7f4",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 2,
+      "basis": "cc-pVTZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_30_O_R2_ccpvtz",
+    "ref": "main",
+    "sha": "ae11c74b255132b2f5c08caa76abce113b3cd7f4",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 2,
+      "basis": "cc-pVTZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_30_O_R2_ccpvdz",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "90fe59a307c12bcb7a104add3fa4aeffe4d6e34b",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 2,
+      "basis": "cc-pVDZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_30_O_R2_ccpvdz",
+    "ref": "main",
+    "sha": "90fe59a307c12bcb7a104add3fa4aeffe4d6e34b",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 2,
+      "basis": "cc-pVDZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_30_O_R2.4_none",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "ef755702e943feeb3594b402d49570a5e0ae0763",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 2.4,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_30_O_R2.4_none",
+    "ref": "main",
+    "sha": "ef755702e943feeb3594b402d49570a5e0ae0763",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 2.4,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_30_O_R2_none",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "cf5845d1e598f9bce63d64fcfb62f38ceb00cca3",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 2,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_30_O_R2_none",
+    "ref": "main",
+    "sha": "cf5845d1e598f9bce63d64fcfb62f38ceb00cca3",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 2,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.4_ccpv5z",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "5cb214bc7bf0801a8d9226cb456a7b9c2ec5f2d8",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 1.4,
+      "basis": "cc-pV5Z"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.4_ccpv5z",
+    "ref": "main",
+    "sha": "5cb214bc7bf0801a8d9226cb456a7b9c2ec5f2d8",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 1.4,
+      "basis": "cc-pV5Z"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.4_ccpvqz",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "6be6b973d0155f84de68e02b84ce6b73124abd45",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 1.4,
+      "basis": "cc-pVQZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.4_ccpvqz",
+    "ref": "main",
+    "sha": "6be6b973d0155f84de68e02b84ce6b73124abd45",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 1.4,
+      "basis": "cc-pVQZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.4_ccpvdz",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "643eb5749c2b9c733945a5dee212c888f3729af7",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 1.4,
+      "basis": "cc-pVDZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.4_ccpvdz",
+    "ref": "main",
+    "sha": "643eb5749c2b9c733945a5dee212c888f3729af7",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 1.4,
+      "basis": "cc-pVDZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.6_none",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "94f0ea42e8c89a7c6122b01f780f5b1f77af8cf1",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 1.6,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.6_none",
+    "ref": "main",
+    "sha": "94f0ea42e8c89a7c6122b01f780f5b1f77af8cf1",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 1.6,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.2_none",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "1dccab5adc02a032eca9d972b4018a1707eb23e5",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 1.2,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.2_none",
+    "ref": "main",
+    "sha": "1dccab5adc02a032eca9d972b4018a1707eb23e5",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 1.2,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.4_ccpv5z",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "696192ef22625e92489aa2a17eb3f3d7a15eb233",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 1.4,
+      "basis": "cc-pV5Z"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.4_ccpv5z",
+    "ref": "main",
+    "sha": "696192ef22625e92489aa2a17eb3f3d7a15eb233",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 1.4,
+      "basis": "cc-pV5Z"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.4_none",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "44a49a3118652df96415f672878f54ce02dd0f1c",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 1.4,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.4_none",
+    "ref": "main",
+    "sha": "44a49a3118652df96415f672878f54ce02dd0f1c",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 1.4,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.6_none",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "f876db9272366262f84a2bf296091bf5c7c7541b",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 1.6,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.6_none",
+    "ref": "main",
+    "sha": "f876db9272366262f84a2bf296091bf5c7c7541b",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 1.6,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.2_none",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "0c16ee4b82cc4a142e117f95b4f59481a145d684",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 1.2,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.2_none",
+    "ref": "main",
+    "sha": "0c16ee4b82cc4a142e117f95b4f59481a145d684",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 1.2,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.4_ccpvtz",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "7de6d2762433f829a33cceacdd4b53b2916c55dd",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 1.4,
+      "basis": "cc-pVTZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_50_O_R1.4_ccpvtz",
+    "ref": "main",
+    "sha": "7de6d2762433f829a33cceacdd4b53b2916c55dd",
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 1.4,
+      "basis": "cc-pVTZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 50
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.4_ccpvtz",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "c3a280189a16c04647861a7f3016bfdfa3cd5770",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 1.4,
+      "basis": "cc-pVTZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.4_ccpvtz",
+    "ref": "main",
+    "sha": "c3a280189a16c04647861a7f3016bfdfa3cd5770",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 1.4,
+      "basis": "cc-pVTZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.4_ccpvdz",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "6c1a455e3ae175849f21a43693cae2b1efe12924",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 1.4,
+      "basis": "cc-pVDZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.4_ccpvdz",
+    "ref": "main",
+    "sha": "6c1a455e3ae175849f21a43693cae2b1efe12924",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 1.4,
+      "basis": "cc-pVDZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.4_ccpvqz",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "f9c3eca5633ee30c070bf1284abe19e1c97b8325",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 1.4,
+      "basis": "cc-pVQZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.4_ccpvqz",
+    "ref": "main",
+    "sha": "f9c3eca5633ee30c070bf1284abe19e1c97b8325",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 1.4,
+      "basis": "cc-pVQZ"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.4_none",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "8c23cdff0baf19966f2c9768e90be9f084b82a00",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 1.4,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  },
+  {
+    "id": "Hchain/chain_30_O_R1.4_none",
+    "ref": "main",
+    "sha": "8c23cdff0baf19966f2c9768e90be9f084b82a00",
+    "params": {
+      "N_up": 15,
+      "N_dn": 15,
+      "R": 1.4,
+      "basis": "none"
+    },
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O",
+    "N": 30
+  }
+]

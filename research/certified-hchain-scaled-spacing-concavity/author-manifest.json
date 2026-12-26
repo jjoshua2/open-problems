@@ -1,0 +1,20 @@
+{
+  "status": "author exact continuum-to-continuum chord and same-R finite-basis transfer pending peer",
+  "files": {
+    "README.md": "2d90042f352c7300104e812b31c0bfd447a64a4e",
+    "verify.js": "b8f46b61a1ac81dec45cbd87f8625f4c35582b30",
+    "rows.json": "a7dd1d3c08969e4d44cae49c293151741851947a",
+    "source-readback.json": "0bef77fa65233294bda2a4f14b16aa93f20b5063",
+    "source-checks.json": "19f9c87ea973f9c840f84a1b603b27f90542bc43",
+    "active-rows.csv": "2d323c185461ed5b1e7616001e06d40689bf0828",
+    "donor-rows.csv": "48c685e499aca78c7b3fe9ac3b72c2ecda0bee9f"
+  },
+  "counts": {
+    "screen": 203,
+    "continuumDonors": 46,
+    "strict": 24,
+    "continuumTargets": 5,
+    "basisTargets": 19,
+    "sourceMatches": 34
+  }
+}

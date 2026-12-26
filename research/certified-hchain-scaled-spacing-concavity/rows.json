@@ -1,0 +1,343 @@
+{
+  "groups": 13,
+  "instances": 203,
+  "continuum": 46,
+  "result": [
+    {
+      "id": "Hchain/chain_10_O_R2_ccpv5z",
+      "old": "-1154393/1000000",
+      "new": "-28741257/25000000",
+      "gain": "14821/3125000",
+      "gainFloat": 0.00474272,
+      "raw": "-28741257/2500000",
+      "donors": [
+        "Hchain/chain_10_O_R1.8_none",
+        "Hchain/chain_10_O_R2.4_none"
+      ],
+      "previousLine": "Hchain/chain_10_O_R2_ccpv5z,-1154393/1000000,-1154393/100000,-1.154393,-11.54393,10,HC-CONTINUUM-SMEAR,\"ready, continuum lower and subspace transfer\",Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC),3374,1,be91ae832897ae66bb924e1326f22e5f54a7c9fe,https://github.com/jjoshua2/open-problems/blob/f566d9d11c56df258d4282905132cddd14730dfb/CERTIFIED_LOWER_BOUNDS.md#L3374",
+      "basis": "ccpv5z"
+    },
+    {
+      "id": "Hchain/chain_10_O_R2_ccpvqz",
+      "old": "-1154393/1000000",
+      "new": "-28741257/25000000",
+      "gain": "14821/3125000",
+      "gainFloat": 0.00474272,
+      "raw": "-28741257/2500000",
+      "donors": [
+        "Hchain/chain_10_O_R1.8_none",
+        "Hchain/chain_10_O_R2.4_none"
+      ],
+      "previousLine": "Hchain/chain_10_O_R2_ccpvqz,-1154393/1000000,-1154393/100000,-1.154393,-11.54393,10,HC-CONTINUUM-SMEAR,\"ready, continuum lower and subspace transfer\",Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC),3376,1,be91ae832897ae66bb924e1326f22e5f54a7c9fe,https://github.com/jjoshua2/open-problems/blob/f566d9d11c56df258d4282905132cddd14730dfb/CERTIFIED_LOWER_BOUNDS.md#L3376",
+      "basis": "ccpvqz"
+    },
+    {
+      "id": "Hchain/chain_10_O_R2_ccpvtz",
+      "old": "-1154393/1000000",
+      "new": "-28741257/25000000",
+      "gain": "14821/3125000",
+      "gainFloat": 0.00474272,
+      "raw": "-28741257/2500000",
+      "donors": [
+        "Hchain/chain_10_O_R1.8_none",
+        "Hchain/chain_10_O_R2.4_none"
+      ],
+      "previousLine": "Hchain/chain_10_O_R2_ccpvtz,-1154393/1000000,-1154393/100000,-1.154393,-11.54393,10,HC-CONTINUUM-SMEAR,\"ready, continuum lower and subspace transfer\",Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC),3377,1,be91ae832897ae66bb924e1326f22e5f54a7c9fe,https://github.com/jjoshua2/open-problems/blob/f566d9d11c56df258d4282905132cddd14730dfb/CERTIFIED_LOWER_BOUNDS.md#L3377",
+      "basis": "ccpvtz"
+    },
+    {
+      "id": "Hchain/chain_10_O_R2_none",
+      "old": "-1154393/1000000",
+      "new": "-28741257/25000000",
+      "gain": "14821/3125000",
+      "gainFloat": 0.00474272,
+      "raw": "-28741257/2500000",
+      "donors": [
+        "Hchain/chain_10_O_R1.8_none",
+        "Hchain/chain_10_O_R2.4_none"
+      ],
+      "previousLine": "Hchain/chain_10_O_R2_none,-1154393/1000000,-1154393/100000,-1.154393,-11.54393,10,HC-CONTINUUM-SMEAR,\"ready, continuum lower and subspace transfer\",Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC),3378,1,be91ae832897ae66bb924e1326f22e5f54a7c9fe,https://github.com/jjoshua2/open-problems/blob/f566d9d11c56df258d4282905132cddd14730dfb/CERTIFIED_LOWER_BOUNDS.md#L3378",
+      "basis": "none"
+    },
+    {
+      "id": "Hchain/chain_50_O_R2_ccpv5z",
+      "old": "-1149643/1000000",
+      "new": "-57245019/50000000",
+      "gain": "237131/50000000",
+      "gainFloat": 0.00474262,
+      "raw": "-57245019/1000000",
+      "donors": [
+        "Hchain/chain_50_O_R1.8_none",
+        "Hchain/chain_50_O_R2.4_none"
+      ],
+      "previousLine": "Hchain/chain_50_O_R2_ccpv5z,-1149643/1000000,-1149643/20000,-1.149643,-57.48215,50,HC-CONTINUUM-SMEAR,\"ready, continuum lower and subspace transfer\",Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC),3479,1,be91ae832897ae66bb924e1326f22e5f54a7c9fe,https://github.com/jjoshua2/open-problems/blob/f566d9d11c56df258d4282905132cddd14730dfb/CERTIFIED_LOWER_BOUNDS.md#L3479",
+      "basis": "ccpv5z"
+    },
+    {
+      "id": "Hchain/chain_50_O_R2_ccpvdz",
+      "old": "-1149643/1000000",
+      "new": "-57245019/50000000",
+      "gain": "237131/50000000",
+      "gainFloat": 0.00474262,
+      "raw": "-57245019/1000000",
+      "donors": [
+        "Hchain/chain_50_O_R1.8_none",
+        "Hchain/chain_50_O_R2.4_none"
+      ],
+      "previousLine": "Hchain/chain_50_O_R2_ccpvdz,-1149643/1000000,-1149643/20000,-1.149643,-57.48215,50,HC-CONTINUUM-SMEAR,\"ready, continuum lower and subspace transfer\",Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC),3480,1,be91ae832897ae66bb924e1326f22e5f54a7c9fe,https://github.com/jjoshua2/open-problems/blob/f566d9d11c56df258d4282905132cddd14730dfb/CERTIFIED_LOWER_BOUNDS.md#L3480",
+      "basis": "ccpvdz"
+    },
+    {
+      "id": "Hchain/chain_50_O_R2_ccpvqz",
+      "old": "-1149643/1000000",
+      "new": "-57245019/50000000",
+      "gain": "237131/50000000",
+      "gainFloat": 0.00474262,
+      "raw": "-57245019/1000000",
+      "donors": [
+        "Hchain/chain_50_O_R1.8_none",
+        "Hchain/chain_50_O_R2.4_none"
+      ],
+      "previousLine": "Hchain/chain_50_O_R2_ccpvqz,-1149643/1000000,-1149643/20000,-1.149643,-57.48215,50,HC-CONTINUUM-SMEAR,\"ready, continuum lower and subspace transfer\",Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC),3481,1,be91ae832897ae66bb924e1326f22e5f54a7c9fe,https://github.com/jjoshua2/open-problems/blob/f566d9d11c56df258d4282905132cddd14730dfb/CERTIFIED_LOWER_BOUNDS.md#L3481",
+      "basis": "ccpvqz"
+    },
+    {
+      "id": "Hchain/chain_50_O_R2_ccpvtz",
+      "old": "-1149643/1000000",
+      "new": "-57245019/50000000",
+      "gain": "237131/50000000",
+      "gainFloat": 0.00474262,
+      "raw": "-57245019/1000000",
+      "donors": [
+        "Hchain/chain_50_O_R1.8_none",
+        "Hchain/chain_50_O_R2.4_none"
+      ],
+      "previousLine": "Hchain/chain_50_O_R2_ccpvtz,-1149643/1000000,-1149643/20000,-1.149643,-57.48215,50,HC-CONTINUUM-SMEAR,\"ready, continuum lower and subspace transfer\",Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC),3482,1,be91ae832897ae66bb924e1326f22e5f54a7c9fe,https://github.com/jjoshua2/open-problems/blob/f566d9d11c56df258d4282905132cddd14730dfb/CERTIFIED_LOWER_BOUNDS.md#L3482",
+      "basis": "ccpvtz"
+    },
+    {
+      "id": "Hchain/chain_50_O_R2_none",
+      "old": "-1149643/1000000",
+      "new": "-57245019/50000000",
+      "gain": "237131/50000000",
+      "gainFloat": 0.00474262,
+      "raw": "-57245019/1000000",
+      "donors": [
+        "Hchain/chain_50_O_R1.8_none",
+        "Hchain/chain_50_O_R2.4_none"
+      ],
+      "previousLine": "Hchain/chain_50_O_R2_none,-1149643/1000000,-1149643/20000,-1.149643,-57.48215,50,HC-CONTINUUM-SMEAR,\"ready, continuum lower and subspace transfer\",Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC),3483,1,be91ae832897ae66bb924e1326f22e5f54a7c9fe,https://github.com/jjoshua2/open-problems/blob/f566d9d11c56df258d4282905132cddd14730dfb/CERTIFIED_LOWER_BOUNDS.md#L3483",
+      "basis": "none"
+    },
+    {
+      "id": "Hchain/chain_30_O_R2_ccpv5z",
+      "old": "-575217/500000",
+      "new": "-3580287/3125000",
+      "gain": "59277/12500000",
+      "gainFloat": 0.00474216,
+      "raw": "-10740861/312500",
+      "donors": [
+        "Hchain/chain_30_O_R1.8_none",
+        "Hchain/chain_30_O_R2.4_none"
+      ],
+      "previousLine": "Hchain/chain_30_O_R2_ccpv5z,-575217/500000,-1725651/50000,-1.150434,-34.51302,30,HC-CONTINUUM-SMEAR,\"ready, continuum lower and subspace transfer\",Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC),3427,1,be91ae832897ae66bb924e1326f22e5f54a7c9fe,https://github.com/jjoshua2/open-problems/blob/f566d9d11c56df258d4282905132cddd14730dfb/CERTIFIED_LOWER_BOUNDS.md#L3427",
+      "basis": "ccpv5z"
+    },
+    {
+      "id": "Hchain/chain_30_O_R2_ccpvdz",
+      "old": "-575217/500000",
+      "new": "-3580287/3125000",
+      "gain": "59277/12500000",
+      "gainFloat": 0.00474216,
+      "raw": "-10740861/312500",
+      "donors": [
+        "Hchain/chain_30_O_R1.8_none",
+        "Hchain/chain_30_O_R2.4_none"
+      ],
+      "previousLine": "Hchain/chain_30_O_R2_ccpvdz,-575217/500000,-1725651/50000,-1.150434,-34.51302,30,HC-CONTINUUM-SMEAR,\"ready, continuum lower and subspace transfer\",Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC),3428,1,be91ae832897ae66bb924e1326f22e5f54a7c9fe,https://github.com/jjoshua2/open-problems/blob/f566d9d11c56df258d4282905132cddd14730dfb/CERTIFIED_LOWER_BOUNDS.md#L3428",
+      "basis": "ccpvdz"
+    },
+    {
+      "id": "Hchain/chain_30_O_R2_ccpvqz",
+      "old": "-575217/500000",
+      "new": "-3580287/3125000",
+      "gain": "59277/12500000",
+      "gainFloat": 0.00474216,
+      "raw": "-10740861/312500",
+      "donors": [
+        "Hchain/chain_30_O_R1.8_none",
+        "Hchain/chain_30_O_R2.4_none"
+      ],
+      "previousLine": "Hchain/chain_30_O_R2_ccpvqz,-575217/500000,-1725651/50000,-1.150434,-34.51302,30,HC-CONTINUUM-SMEAR,\"ready, continuum lower and subspace transfer\",Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC),3429,1,be91ae832897ae66bb924e1326f22e5f54a7c9fe,https://github.com/jjoshua2/open-problems/blob/f566d9d11c56df258d4282905132cddd14730dfb/CERTIFIED_LOWER_BOUNDS.md#L3429",
+      "basis": "ccpvqz"
+    },
+    {
+      "id": "Hchain/chain_30_O_R2_ccpvtz",
+      "old": "-575217/500000",
+      "new": "-3580287/3125000",
+      "gain": "59277/12500000",
+      "gainFloat": 0.00474216,
+      "raw": "-10740861/312500",
+      "donors": [
+        "Hchain/chain_30_O_R1.8_none",
+        "Hchain/chain_30_O_R2.4_none"
+      ],
+      "previousLine": "Hchain/chain_30_O_R2_ccpvtz,-575217/500000,-1725651/50000,-1.150434,-34.51302,30,HC-CONTINUUM-SMEAR,\"ready, continuum lower and subspace transfer\",Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC),3430,1,be91ae832897ae66bb924e1326f22e5f54a7c9fe,https://github.com/jjoshua2/open-problems/blob/f566d9d11c56df258d4282905132cddd14730dfb/CERTIFIED_LOWER_BOUNDS.md#L3430",
+      "basis": "ccpvtz"
+    },
+    {
+      "id": "Hchain/chain_30_O_R2_none",
+      "old": "-575217/500000",
+      "new": "-3580287/3125000",
+      "gain": "59277/12500000",
+      "gainFloat": 0.00474216,
+      "raw": "-10740861/312500",
+      "donors": [
+        "Hchain/chain_30_O_R1.8_none",
+        "Hchain/chain_30_O_R2.4_none"
+      ],
+      "previousLine": "Hchain/chain_30_O_R2_none,-575217/500000,-1725651/50000,-1.150434,-34.51302,30,HC-CONTINUUM-SMEAR,\"ready, continuum lower and subspace transfer\",Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC),3431,1,be91ae832897ae66bb924e1326f22e5f54a7c9fe,https://github.com/jjoshua2/open-problems/blob/f566d9d11c56df258d4282905132cddd14730dfb/CERTIFIED_LOWER_BOUNDS.md#L3431",
+      "basis": "none"
+    },
+    {
+      "id": "Hchain/chain_50_O_R1.4_ccpv5z",
+      "old": "-1370257/1000000",
+      "new": "-16762569/12250000",
+      "gain": "92317/49000000",
+      "gainFloat": 0.0018840204081632653,
+      "raw": "-16762569/245000",
+      "donors": [
+        "Hchain/chain_50_O_R1.2_none",
+        "Hchain/chain_50_O_R1.6_none"
+      ],
+      "previousLine": "Hchain/chain_50_O_R1.4_ccpv5z,-1370257/1000000,-1370257/20000,-1.370257,-68.51285,50,HC-CONTINUUM-SMEAR,\"ready, continuum lower and subspace transfer\",Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC),3449,1,be91ae832897ae66bb924e1326f22e5f54a7c9fe,https://github.com/jjoshua2/open-problems/blob/f566d9d11c56df258d4282905132cddd14730dfb/CERTIFIED_LOWER_BOUNDS.md#L3449",
+      "basis": "ccpv5z"
+    },
+    {
+      "id": "Hchain/chain_50_O_R1.4_ccpvdz",
+      "old": "-1370257/1000000",
+      "new": "-16762569/12250000",
+      "gain": "92317/49000000",
+      "gainFloat": 0.0018840204081632653,
+      "raw": "-16762569/245000",
+      "donors": [
+        "Hchain/chain_50_O_R1.2_none",
+        "Hchain/chain_50_O_R1.6_none"
+      ],
+      "previousLine": "Hchain/chain_50_O_R1.4_ccpvdz,-1370257/1000000,-1370257/20000,-1.370257,-68.51285,50,HC-CONTINUUM-SMEAR,\"ready, continuum lower and subspace transfer\",Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC),3450,1,be91ae832897ae66bb924e1326f22e5f54a7c9fe,https://github.com/jjoshua2/open-problems/blob/f566d9d11c56df258d4282905132cddd14730dfb/CERTIFIED_LOWER_BOUNDS.md#L3450",
+      "basis": "ccpvdz"
+    },
+    {
+      "id": "Hchain/chain_50_O_R1.4_ccpvqz",
+      "old": "-1370257/1000000",
+      "new": "-16762569/12250000",
+      "gain": "92317/49000000",
+      "gainFloat": 0.0018840204081632653,
+      "raw": "-16762569/245000",
+      "donors": [
+        "Hchain/chain_50_O_R1.2_none",
+        "Hchain/chain_50_O_R1.6_none"
+      ],
+      "previousLine": "Hchain/chain_50_O_R1.4_ccpvqz,-1370257/1000000,-1370257/20000,-1.370257,-68.51285,50,HC-CONTINUUM-SMEAR,\"ready, continuum lower and subspace transfer\",Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC),3451,1,be91ae832897ae66bb924e1326f22e5f54a7c9fe,https://github.com/jjoshua2/open-problems/blob/f566d9d11c56df258d4282905132cddd14730dfb/CERTIFIED_LOWER_BOUNDS.md#L3451",
+      "basis": "ccpvqz"
+    },
+    {
+      "id": "Hchain/chain_50_O_R1.4_ccpvtz",
+      "old": "-1370257/1000000",
+      "new": "-16762569/12250000",
+      "gain": "92317/49000000",
+      "gainFloat": 0.0018840204081632653,
+      "raw": "-16762569/245000",
+      "donors": [
+        "Hchain/chain_50_O_R1.2_none",
+        "Hchain/chain_50_O_R1.6_none"
+      ],
+      "previousLine": "Hchain/chain_50_O_R1.4_ccpvtz,-1370257/1000000,-1370257/20000,-1.370257,-68.51285,50,HC-CONTINUUM-SMEAR,\"ready, continuum lower and subspace transfer\",Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC),3452,1,be91ae832897ae66bb924e1326f22e5f54a7c9fe,https://github.com/jjoshua2/open-problems/blob/f566d9d11c56df258d4282905132cddd14730dfb/CERTIFIED_LOWER_BOUNDS.md#L3452",
+      "basis": "ccpvtz"
+    },
+    {
+      "id": "Hchain/chain_50_O_R1.4_none",
+      "old": "-1370257/1000000",
+      "new": "-16762569/12250000",
+      "gain": "92317/49000000",
+      "gainFloat": 0.0018840204081632653,
+      "raw": "-16762569/245000",
+      "donors": [
+        "Hchain/chain_50_O_R1.2_none",
+        "Hchain/chain_50_O_R1.6_none"
+      ],
+      "previousLine": "Hchain/chain_50_O_R1.4_none,-1370257/1000000,-1370257/20000,-1.370257,-68.51285,50,HC-CONTINUUM-SMEAR,\"ready, continuum lower and subspace transfer\",Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC),3453,1,be91ae832897ae66bb924e1326f22e5f54a7c9fe,https://github.com/jjoshua2/open-problems/blob/f566d9d11c56df258d4282905132cddd14730dfb/CERTIFIED_LOWER_BOUNDS.md#L3453",
+      "basis": "none"
+    },
+    {
+      "id": "Hchain/chain_30_O_R1.4_ccpv5z",
+      "old": "-342847/250000",
+      "new": "-33563469/24500000",
+      "gain": "35537/24500000",
+      "gainFloat": 0.0014504897959183674,
+      "raw": "-100690407/2450000",
+      "donors": [
+        "Hchain/chain_30_O_R1.2_none",
+        "Hchain/chain_30_O_R1.6_none"
+      ],
+      "previousLine": "Hchain/chain_30_O_R1.4_ccpv5z,-342847/250000,-1028541/25000,-1.371388,-41.14164,30,HC-CONTINUUM-SMEAR,\"ready, continuum lower and subspace transfer\",Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC),3397,1,be91ae832897ae66bb924e1326f22e5f54a7c9fe,https://github.com/jjoshua2/open-problems/blob/f566d9d11c56df258d4282905132cddd14730dfb/CERTIFIED_LOWER_BOUNDS.md#L3397",
+      "basis": "ccpv5z"
+    },
+    {
+      "id": "Hchain/chain_30_O_R1.4_ccpvdz",
+      "old": "-342847/250000",
+      "new": "-33563469/24500000",
+      "gain": "35537/24500000",
+      "gainFloat": 0.0014504897959183674,
+      "raw": "-100690407/2450000",
+      "donors": [
+        "Hchain/chain_30_O_R1.2_none",
+        "Hchain/chain_30_O_R1.6_none"
+      ],
+      "previousLine": "Hchain/chain_30_O_R1.4_ccpvdz,-342847/250000,-1028541/25000,-1.371388,-41.14164,30,HC-CONTINUUM-SMEAR,\"ready, continuum lower and subspace transfer\",Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC),3398,1,be91ae832897ae66bb924e1326f22e5f54a7c9fe,https://github.com/jjoshua2/open-problems/blob/f566d9d11c56df258d4282905132cddd14730dfb/CERTIFIED_LOWER_BOUNDS.md#L3398",
+      "basis": "ccpvdz"
+    },
+    {
+      "id": "Hchain/chain_30_O_R1.4_ccpvqz",
+      "old": "-342847/250000",
+      "new": "-33563469/24500000",
+      "gain": "35537/24500000",
+      "gainFloat": 0.0014504897959183674,
+      "raw": "-100690407/2450000",
+      "donors": [
+        "Hchain/chain_30_O_R1.2_none",
+        "Hchain/chain_30_O_R1.6_none"
+      ],
+      "previousLine": "Hchain/chain_30_O_R1.4_ccpvqz,-342847/250000,-1028541/25000,-1.371388,-41.14164,30,HC-CONTINUUM-SMEAR,\"ready, continuum lower and subspace transfer\",Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC),3399,1,be91ae832897ae66bb924e1326f22e5f54a7c9fe,https://github.com/jjoshua2/open-problems/blob/f566d9d11c56df258d4282905132cddd14730dfb/CERTIFIED_LOWER_BOUNDS.md#L3399",
+      "basis": "ccpvqz"
+    },
+    {
+      "id": "Hchain/chain_30_O_R1.4_ccpvtz",
+      "old": "-342847/250000",
+      "new": "-33563469/24500000",
+      "gain": "35537/24500000",
+      "gainFloat": 0.0014504897959183674,
+      "raw": "-100690407/2450000",
+      "donors": [
+        "Hchain/chain_30_O_R1.2_none",
+        "Hchain/chain_30_O_R1.6_none"
+      ],
+      "previousLine": "Hchain/chain_30_O_R1.4_ccpvtz,-342847/250000,-1028541/25000,-1.371388,-41.14164,30,HC-CONTINUUM-SMEAR,\"ready, continuum lower and subspace transfer\",Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC),3400,1,be91ae832897ae66bb924e1326f22e5f54a7c9fe,https://github.com/jjoshua2/open-problems/blob/f566d9d11c56df258d4282905132cddd14730dfb/CERTIFIED_LOWER_BOUNDS.md#L3400",
+      "basis": "ccpvtz"
+    },
+    {
+      "id": "Hchain/chain_30_O_R1.4_none",
+      "old": "-342847/250000",
+      "new": "-33563469/24500000",
+      "gain": "35537/24500000",
+      "gainFloat": 0.0014504897959183674,
+      "raw": "-100690407/2450000",
+      "donors": [
+        "Hchain/chain_30_O_R1.2_none",
+        "Hchain/chain_30_O_R1.6_none"
+      ],
+      "previousLine": "Hchain/chain_30_O_R1.4_none,-342847/250000,-1028541/25000,-1.371388,-41.14164,30,HC-CONTINUUM-SMEAR,\"ready, continuum lower and subspace transfer\",Continuum hydrogen-chain proof and larger-basis transfers (2026-12-25 UTC),3401,1,be91ae832897ae66bb924e1326f22e5f54a7c9fe,https://github.com/jjoshua2/open-problems/blob/f566d9d11c56df258d4282905132cddd14730dfb/CERTIFIED_LOWER_BOUNDS.md#L3401",
+      "basis": "none"
+    }
+  ]
+}
