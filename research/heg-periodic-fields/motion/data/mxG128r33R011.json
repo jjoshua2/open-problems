@@ -1,0 +1,26 @@
+{
+ "cfg": {
+  "name": "mxG128r33R011",
+  "fit": "mxG128r33Refit",
+  "n": 128,
+  "rs": 33,
+  "tw": 1,
+  "spin": "gasP",
+  "chains": 12,
+  "seed": 31701301,
+  "burn": 1920,
+  "count": 8192,
+  "step": 0.082,
+  "jitter": 0.19,
+  "leaps": 6,
+  "sha": "85456c92d775bec863043e0402e9abd3e3cca373676ac33efaf273d313da1369"
+ },
+ "maxPinnedError": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "seconds": 594.0740999149857,
+ "peakKiB": 501260,
+ "status": "complete"
+}
