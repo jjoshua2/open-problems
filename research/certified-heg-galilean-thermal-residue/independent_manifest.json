@@ -1,0 +1,26 @@
+{
+  "author": "025a0ed3b07a9d87913b17439560cbe5ddb760e4",
+  "scope": "independent finite canonical Galilean residue audit",
+  "files": {
+    "INDEPENDENT_AUDIT.md": {
+      "sha": "15af0fd81339ad7f86d415762f0b7749f7a18b46",
+      "chars": 4104
+    },
+    "independent_gaussian.py": {
+      "sha": "eb79b22ba4d6118e5d29b2e88b1edfc4ae996e6c",
+      "chars": 56896
+    },
+    "independent.log": {
+      "sha": "a3d9397c1b58b7bf462403bda1308ecca6b030d3",
+      "chars": 8284
+    },
+    "author_cold.log": {
+      "sha": "d1fd4e5c4896c98f28e9babd21a120d3f056b779",
+      "chars": 2590
+    },
+    "source_readback.json": {
+      "sha": "83248e6a63ab16cee2e0167ba50825f6ac3a0074",
+      "chars": 17249
+    }
+  }
+}

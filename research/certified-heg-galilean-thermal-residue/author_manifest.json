@@ -1,0 +1,12 @@
+{
+  "files": {
+    "verify.py": "d9b30b975b8910ad2233cf9698d0120f66ae35d8",
+    "inputs.json": "e90e3037ac13351ac197b08d7bf80a7997f15ea6",
+    "rows.json": "4f9b0239ecf213fc257c7ae35ca80614eb4e8bc9",
+    "replay.log": "88544d739456a49489ada9999113cc53e4702c9d",
+    "README.md": "89ea64a6a27e7545aad7d2597156e27e3170973e"
+  },
+  "sourceProof": "ca56a4949b494d5d96c6a68642b7eb8ac3bce195",
+  "priorThermalAuthor": "633d48d7b2de975e99722e0f4ae366f6f55e38ab",
+  "status": "frozen, independent review required; no branch edits"
+}
