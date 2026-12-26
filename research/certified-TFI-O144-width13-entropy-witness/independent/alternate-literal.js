@@ -1,0 +1,3 @@
+function direct(L,P,Q){let N=L*L,E=[];for(let i=0;i<N;i++)for(let j=i+1;j<N;j++){let dx=Math.abs(i%L-j%L),dy=Math.abs(Math.floor(i/L)-Math.floor(j/L));if(dx+dy===1)E.push([i,j,P,1]);else if(dx===1&&dy===1)E.push([i,j,Q,0]);}let A=[],Z=0n,M=0n,X=0n;for(let s=0;s<1<<N;s++){let a=1n,m=0;for(let [i,j,w,t]of E){let d=((s>>i)^(s>>j))&1;a*=BigInt(w[d]);m+=t*(1-d);}A.push(a);Z+=a*a;M+=BigInt(m)*a*a;}
+for(let s=0;s<A.length;s++)for(let i=0;i<N;i++)if(!(s&(1<<i)))X+=2n*A[s]*A[s^(1<<i)];
+return {Z:String(Z),M:String(M),X:String(X),num:String(BigInt(2*L*(L-1))*Z-2n*M-3n*X),den:String(BigInt(N)*Z)};}

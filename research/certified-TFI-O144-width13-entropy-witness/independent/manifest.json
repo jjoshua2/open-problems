@@ -1,0 +1,17 @@
+{
+  "author": "2ce2e992b8d9081e1d6ae402060857a0b351c19d",
+  "verdict": "PASS",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "5e63af0f0918786de8571b920e22844dce02b698",
+    "alternate-transfer.js": "81f470882c826912ce372ec77d5977f3b856d4a0",
+    "trial-results.json": "3e64aad9e7480e3665e2dc3bfdcd0bdb15ddd40b",
+    "alternate-donor.js": "e93a7043042b19d967f0fa5233400f6dbd62fdfb",
+    "donor-results.json": "361fbe138196c337550fdeba7d6b1ed5687b3c9a",
+    "alternate-diagnostics.js": "f876bc19eadc7964f70a212ee2e8414d1b131ac1",
+    "thresholds.json": "d230b4039a9a3bd7851204126424fd5a6f6d7e8a",
+    "alternate-literal.js": "e5065a1ee46bebe14c90315e42676d8d0e6bb01f",
+    "controls.json": "8f6931ec558a2c74282fc05e80737a833c37bf86",
+    "source-readback.json": "3b076928a615a1d257041f5e38c58ee6882d8b72"
+  },
+  "diagnosticRows": "verified all28 immutable author chunks exact byte-match, not duplicated"
+}

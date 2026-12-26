@@ -1,0 +1,13 @@
+function diagnosticAudit(trials,donor,expected){
+const gcd=(a,b)=>b?gcd(b,a%b):a<0n?-a:a,Q=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let g=gcd(a,b);return[a/g,b/g]},q=x=>{x=String(x);if(x.includes('/'))return Q(...x.split('/'));if(x.includes('.')){let[a,b]=x.split('.');return Q(a+b,10n**BigInt(b.length));}return Q(x)},add=(a,b)=>Q(a[0]*b[1]+a[1]*b[0],a[1]*b[1]),neg=a=>[-a[0],a[1]],sub=(a,b)=>add(a,neg(b)),mul=(a,b)=>Q(a[0]*b[0],a[1]*b[1]),div=(a,b)=>Q(a[0]*b[1],a[1]*b[0]),gt=(a,b)=>a[0]*b[1]>b[0]*a[1],eq=(a,b)=>a[0]*b[1]===b[0]*a[1],mx=(a,b)=>gt(a,b)?a:b,mn=(a,b)=>gt(a,b)?b:a,str=a=>a.join('/'),ceil=(a,b)=>a>=0n?(a+b-1n)/b:a/b, grid=10n**12n,P=10n**48n,Z=Q(0),O=Q(1),TWO=Q(2),B=Q(11,6);
+function logPair(v){if(gt(O,v)||gt(v,TWO))throw Error("range");let z=div(sub(v,O),add(v,O)),a=z[0]*P/z[1],b=ceil(z[0]*P,z[1]),l=a,u=b,a2=a*a/P,b2=ceil(b*b,P),L=0n,H=0n;for(let k=0n;k<60n;k++){L+=l/(2n*k+1n);H+=ceil(u,2n*k+1n);l=l*a2/P;u=ceil(u*b2,P);}if(18n*P>=8n*121n*3n**121n)throw Error("remainder");return [Q(2n*L,P),Q(2n*H+1n,P)];}
+let ln2=logPair(TWO),ln2grid=Q(ceil(ln2[1][0]*grid,ln2[1][1]),grid);
+function neglog(x){let t=0n;while(gt(O,x)){x=mul(x,TWO);t++;}return sub(mul(Q(t),ln2[1]),logPair(x)[0]);}
+function entropy(m){if(!gt(m,Z))return ln2grid;if(gt(m,O))throw Error("m");let p=div(sub(O,m),TWO);if(!p[0])return Z;let a=add(mul(p,neglog(p)),mul(sub(O,p),neglog(sub(O,p))));return mn(ln2grid,Q(ceil(a[0]*grid,a[1]),grid));}
+const ds=donor.don.map(x=>[q(x.id.split('_').at(-1)),Q(x.scaledFloor,10000000)]),old=donor.old.map(x=>[q(x.h),q(x.lower)]);
+function calc(h,U,T,list,it){let s=ln2grid,history=[str(s)],L=Z,R=O,e,c0,c1;for(let i=0;i<=it;i++){e=add(U,mul(T,s));L=Z;R=O;c0=mx(Z,div(neg(add(e,h)),B));c1=O;for(let [a,b] of list){if(gt(h,a)){L=mx(L,div(sub(b,e),sub(h,a)));c1=mn(c1,div(sub(mul(a,e),mul(h,b)),mul(B,sub(h,a))));}if(gt(a,h)){R=mn(R,div(sub(e,b),sub(a,h)));c0=mx(c0,div(sub(mul(h,b),mul(a,e)),mul(B,sub(a,h))));}}if(gt(L,R)||gt(c0,c1))throw Error("infeasible");if(i<it){s=mn(s,entropy(L));history.push(str(s));}}
+let a=div(h,Q(4)),C=neg(add(mul(B,add(O,mul(a,a))),mul(a,sub(Q(4),mul(TWO,B))))),n=mx(Z,div(sub(C,e),mul(B,mul(TWO,mul(a,a))))),c=mul(n,Q(528));
+return {T:str(T),S:str(s),ml:str(L),mh:str(R),Clo:str(c0),Chi:str(c1),E:str(e),classE:str(C),neg:str(n),count:str(Q(ceil(c[0],c[1]))),history,strict:gt(n,Z)};
+}
+let out=[];for(let i=0;i<trials.length;i++){let a=trials[i],h=Q(...a.h),U=Q(a.u,grid),rows=[];for(let t=0;t<=60;t++){let T=Q(t,100),row={new:calc(h,U,T,ds,12),ln2:calc(h,U,T,ds,0),oldDonors:calc(h,U,T,old,12)},b=expected[i][t];if(JSON.stringify(row)!==JSON.stringify(b))throw Error("row "+i+" "+t+" "+JSON.stringify([row,b]));rows.push(row);}out.push(rows);}return {ln2:str(ln2grid),out};
+}

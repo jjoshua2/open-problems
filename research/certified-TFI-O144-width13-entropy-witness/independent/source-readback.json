@@ -1,0 +1,66 @@
+[
+  {
+    "p": "data/TFIsing/square_144_O_2.5.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "617a216c6095610cd1fbedd1b90cf4b6ebc1aa86"
+  },
+  {
+    "p": "data/TFIsing/square_144_O_2.5.json",
+    "ref": "main",
+    "sha": "617a216c6095610cd1fbedd1b90cf4b6ebc1aa86"
+  },
+  {
+    "p": "data/TFIsing/square_144_O_3.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "5a9827fd6d0cd47d8cc779d9dd3ed9f3e96a2ff6"
+  },
+  {
+    "p": "data/TFIsing/square_144_O_3.json",
+    "ref": "main",
+    "sha": "5a9827fd6d0cd47d8cc779d9dd3ed9f3e96a2ff6"
+  },
+  {
+    "p": "data/TFIsing/square_144_O_3.5.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "3a9ab99150c9186a687a6556680bb36094003134"
+  },
+  {
+    "p": "data/TFIsing/square_144_O_3.5.json",
+    "ref": "main",
+    "sha": "3a9ab99150c9186a687a6556680bb36094003134"
+  },
+  {
+    "p": "data/TFIsing/square_144_O_4.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "d89bed65ba94c10ec92ac820be2d2ab533ff59b3"
+  },
+  {
+    "p": "data/TFIsing/square_144_O_4.json",
+    "ref": "main",
+    "sha": "d89bed65ba94c10ec92ac820be2d2ab533ff59b3"
+  },
+  {
+    "path": "BEST_CERTIFIED_LOWER_BOUNDS.csv",
+    "author": "ee6475262a58f9bf88d736de865a16a699d68f98",
+    "live": "7d75e68d21ff606d5439f6ef485933faab1d7053",
+    "lines": [
+      "TFIsing/square_144_O_2,-753581/312500,-27128916/78125,-2.4114592,-347.2501248,144,\"TFIS-RPC, interior: 4 x 6 torus\",ready,\"TFIS-RPC — mirror argument, exact small cells and sums of squares for 24 transverse-field Ising squares (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",3183,2,b7aed8aa6924929d017d15368744159907f01a27,https://github.com/jjoshua2/open-problems/blob/3d35c6c2000feb997d1559a2211f221444e07568/CERTIFIED_LOWER_BOUNDS.md#L3183",
+      "TFIsing/square_144_O_2.5,-5511903/2000000,-49607127/125000,-2.7559515,-396.857016,144,TFIS-RPC-OMITTED-O144,ready; credited Claude and original independent audit; exact new recombination independently verified,Credited finite TFI reflection-positive omitted O144 geometry transfer,7749,2,b7aed8aa6924929d017d15368744159907f01a27,https://github.com/jjoshua2/open-problems/blob/3d35c6c2000feb997d1559a2211f221444e07568/CERTIFIED_LOWER_BOUNDS.md#L7749",
+      "TFIsing/square_144_O_3,-31781839/10000000,-286036551/625000,-3.1781839,-457.6584816,144,TFIS-RPC-OMITTED-O144,ready; credited Claude and original independent audit; exact new recombination independently verified,Credited finite TFI reflection-positive omitted O144 geometry transfer,7750,2,b7aed8aa6924929d017d15368744159907f01a27,https://github.com/jjoshua2/open-problems/blob/3d35c6c2000feb997d1559a2211f221444e07568/CERTIFIED_LOWER_BOUNDS.md#L7750",
+      "TFIsing/square_144_O_3.5,-36450143/10000000,-328051287/625000,-3.6450143,-524.8820592,144,TFIS-RPC-OMITTED-O144,ready; credited Claude and original independent audit; exact new recombination independently verified,Credited finite TFI reflection-positive omitted O144 geometry transfer,7751,2,b7aed8aa6924929d017d15368744159907f01a27,https://github.com/jjoshua2/open-problems/blob/3d35c6c2000feb997d1559a2211f221444e07568/CERTIFIED_LOWER_BOUNDS.md#L7751",
+      "TFIsing/square_144_O_4,-5153803/1250000,-46384227/78125,-4.1230424,-593.7181056,144,TFIS-RPC-OMITTED-O144,ready; credited Claude and original independent audit; exact new recombination independently verified,Credited finite TFI reflection-positive omitted O144 geometry transfer,7752,2,b7aed8aa6924929d017d15368744159907f01a27,https://github.com/jjoshua2/open-problems/blob/3d35c6c2000feb997d1559a2211f221444e07568/CERTIFIED_LOWER_BOUNDS.md#L7752"
+    ],
+    "onlyLastTwoChanged": true
+  },
+  {
+    "path": "CERTIFIED_FINITE_VARIATIONAL_UPPERS.md",
+    "author": "78aeab24f634fa7a8fd762342105470ba3a58206",
+    "live": "78aeab24f634fa7a8fd762342105470ba3a58206",
+    "rows": []
+  },
+  {
+    "path": "CERTIFIED_PHYSICAL_STATE_RESULTS.md",
+    "author": "f2d15f045e4b99965c75decda218c3d49ae13c71",
+    "live": "f2d15f045e4b99965c75decda218c3d49ae13c71"
+  }
+]
