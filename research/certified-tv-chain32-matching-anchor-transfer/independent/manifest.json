@@ -1,0 +1,10 @@
+{
+  "author": "b5db0076e69657a5257e96e0538baece57299e65",
+  "status": "independent hosted PASS exact ring32 transfer; separate 6x6 numeric donor screen only",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "9f2581f59557ff9c6b018a7bbeded29917b22f34",
+    "alternate.js": "06b5710ef6d6dae5e4113cf3f9ec3ee5e5879391",
+    "alternate-rows.json": "ecb36ccaa3c6f1692b9dacb5c3bdd70ee0b26195",
+    "source-readback.json": "d409551e2271015024dbc2ad11a1130dbb07ff93"
+  }
+}
