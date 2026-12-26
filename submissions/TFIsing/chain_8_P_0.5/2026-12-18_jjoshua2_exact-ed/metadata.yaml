@@ -1,0 +1,25 @@
+system: "Exact diagonalization ground-state table (Grok Bot)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Grok Bot"
+harness: "Grok Bot"
+instance: "TFIsing/chain_8_P_0.5"
+energy_per_site: -1.0636352793925345
+sigma_method: "deterministic"
+state:
+  framework: "flax"
+  entry_point: "qmbl-other-families/tfising_ed_state.py:build_model"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/509e2ba6f8de729100dad58f12b4cf7055c1ef42"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/509e2ba6f8de729100dad58f12b4cf7055c1ef42/qmbl-other-families/states/TFIsing_chain_8_P_0.5/state.msgpack"
+  checkpoint_sha256: "aa35d5ff6bf53b68fbb31bd455aae6f8d4bb8d7846f0b56f83ba551a88297449"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU virtual machine (1 CPU core), no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 0.02
+  notes: "Dense diagonalization of the 256-dimensional Hamiltonian plus two official op_verify.py v1.11 scores (seeds 171217 and 171218)."
+paper: null
+date: "2026-12-18"
