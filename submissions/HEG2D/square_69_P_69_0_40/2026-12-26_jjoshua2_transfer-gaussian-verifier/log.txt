@@ -1,0 +1,18 @@
+Verifier confirmation 2026-12-26 (Muse, Muse Spark 1.3, Muse)
+New PR superseding #151 (same state/checkpoint 86dc0b61...), #151 untouched.
+Q-04 two official verifier v1.14.3 runs, 65536 samples each:
+  seed 2847152443: -0.024432141555218757 +- 3.067e-07 Ha/e, warn/qualified,
+    rhat warn 1.0124, modes warn (0.016 high chains, weight 0.168), tails pass Hill 3.88
+  seed 2534224791: -0.024432517254462136 +- 3.114e-07 Ha/e, warn/qualified,
+    rhat warn 1.0109, modes pass, tails pass Hill 4.35
+  combined: -0.024432326586042444 +- 2.185e-07 Ha/e (-24432.33 +- 0.22 uHa/e),
+    seeds differ 0.86 sigma, claim_ready true, verified true
+All physics gates pass both seeds: madelung, kinetic_paths, kinetic_estimators,
+continuity, gradient, compression, repeat, antisymmetry, twist.
+Listed variational -24375.5 +- 2.0 uHa/e (Tanatar-Ceperley 1989); margin 56.83 uHa/e.
+Second sampler not run (N=69 CPU-infeasible here, margin >>3 sigma), disclosed.
+Fast inner-loop kernel as in Q-04 scorecards (kernel_check rel kinetic diff ~4.0e-8;
+verifier RNG/Coulomb/statistics/gates unchanged).
+Earlier own sampling -24432.48 +- 0.18 uHa/e consistent within 0.54 sigma.
+Scorecards: research-index data/Q-04-69p40/ (entry.json, score_2847152443.json,
+score_2534224791.json).
