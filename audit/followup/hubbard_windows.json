@@ -134,5 +134,173 @@
     },
     "short_minus_long": 0.003637336271354541,
     "paired_jackknife_se": 0.0018253449250283625
+  },
+  "254": {
+    "diagnostic_only": true,
+    "claim_ready": false,
+    "short": {
+      "evidence": "independent short diagnostic only",
+      "claim_ready": false,
+      "plan": {
+        "pr": 254,
+        "seed": 7245254,
+        "chains": 16,
+        "burn": 1,
+        "thin": 4,
+        "draws": 16,
+        "sites": 144,
+        "same_spin_particles": 60,
+        "sources": {
+          "commit": "8851b1ec8848050e81b6aa52e1d620c05d233979",
+          "sources": {
+            "research/hubbard-backflow/cbf.cpp": "6f66f0848f817c09ec39ff69c2a0f294d6637df61d9f4481ff191b9179979eea"
+          }
+        },
+        "instance": "08b577edaa7ee90eb296a034b546e715107e8b0d2b219c92a570bd2a966ad129",
+        "checkpoint": "378d9ec0ea0cff3a22b834d063b30b3596eb067e4cc9d54045d6dfa5a4050b82",
+        "state": "0378636acf283f2c3e0648a9dadc41f53284c8aaa0192f6a260d21c74457907f",
+        "pswap": 0.0,
+        "pany": 0.25,
+        "refresh_interval": 4,
+        "sampler": "cbf.cpp crun",
+        "diagnostic_only": true,
+        "reweight_target": true
+      },
+      "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "estimator": {
+        "per_chain": [
+          -0.6707998110976997,
+          -0.6720144121233117,
+          -0.6696519123732251,
+          -0.6690927730814439,
+          -0.6656465215319711,
+          -0.6671167780640151,
+          -0.6704323221448293,
+          -0.6673392598835578,
+          -0.669647904450955,
+          -0.6763920331785607,
+          -0.6717805636852185,
+          -0.6668158490978818,
+          -0.6678237583892315,
+          -0.6713181363340658,
+          -0.6669626039693575,
+          -0.6712290756981049
+        ],
+        "mean": -0.6697125843218579,
+        "se_jackknife": 0.000698034855918331
+      },
+      "check": {
+        "n": 256,
+        "method": "ratio estimate using every target energy from research-stable",
+        "weight_ess": 243.28286025112166,
+        "max_weight_fraction": 0.008128936905561367,
+        "weight_sum_by_chain": [
+          7.912515111481582,
+          7.223402261709661,
+          7.619811915104533,
+          7.657023895382792,
+          7.498773284331286,
+          7.009694141954404,
+          8.120445822362425,
+          7.452543227067055,
+          7.848837255316549,
+          8.455783814559938,
+          7.977017845899026,
+          7.863944208754244,
+          6.8589806918068135,
+          7.830481149003165,
+          7.638395394203049,
+          8.049665974235404
+        ]
+      },
+      "sampling": {
+        "library_sha256": "8b48be283864242ae4bb21ac667b80779d5adbe3b36ccc529f828a4d8416bd86",
+        "acceptance": 0.2051461935367068,
+        "refresh_max_error": 1.8758328224066645e-12
+      }
+    },
+    "long": {
+      "evidence": "independent short diagnostic only",
+      "claim_ready": false,
+      "plan": {
+        "pr": 254,
+        "seed": 7245254,
+        "chains": 16,
+        "burn": 256,
+        "thin": 4,
+        "draws": 16,
+        "sites": 144,
+        "same_spin_particles": 60,
+        "sources": {
+          "commit": "8851b1ec8848050e81b6aa52e1d620c05d233979",
+          "sources": {
+            "research/hubbard-backflow/cbf.cpp": "6f66f0848f817c09ec39ff69c2a0f294d6637df61d9f4481ff191b9179979eea"
+          }
+        },
+        "instance": "08b577edaa7ee90eb296a034b546e715107e8b0d2b219c92a570bd2a966ad129",
+        "checkpoint": "378d9ec0ea0cff3a22b834d063b30b3596eb067e4cc9d54045d6dfa5a4050b82",
+        "state": "0378636acf283f2c3e0648a9dadc41f53284c8aaa0192f6a260d21c74457907f",
+        "pswap": 0.0,
+        "pany": 0.25,
+        "refresh_interval": 4,
+        "sampler": "cbf.cpp crun",
+        "diagnostic_only": true,
+        "reweight_target": true
+      },
+      "verifier": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+      "estimator": {
+        "per_chain": [
+          -0.6640400319166011,
+          -0.6667231046434948,
+          -0.6707090093414412,
+          -0.6712525450510534,
+          -0.6691367150006226,
+          -0.6701626365098289,
+          -0.6666154834753151,
+          -0.6689386623907575,
+          -0.6691393941213089,
+          -0.6683724212273493,
+          -0.6688747445270403,
+          -0.6696760827044578,
+          -0.6680776529724622,
+          -0.6704367761935002,
+          -0.6696675381437058,
+          -0.6712692119055061
+        ],
+        "mean": -0.6689479872285726,
+        "se_jackknife": 0.00047975596709494926
+      },
+      "check": {
+        "n": 256,
+        "method": "ratio estimate using every target energy from research-stable",
+        "weight_ess": 242.0011882964227,
+        "max_weight_fraction": 0.008241997298369583,
+        "weight_sum_by_chain": [
+          7.683286511373855,
+          7.453905068447667,
+          7.352633649775601,
+          8.03997611378953,
+          8.070427727205145,
+          7.374160207722229,
+          7.6633589143698435,
+          7.132132397593616,
+          7.313711015812387,
+          7.506180720285847,
+          7.15782439205645,
+          8.229157721503704,
+          7.561770535650132,
+          7.8465558981315375,
+          7.529554909610081,
+          7.415178313774551
+        ]
+      },
+      "sampling": {
+        "library_sha256": "8b48be283864242ae4bb21ac667b80779d5adbe3b36ccc529f828a4d8416bd86",
+        "acceptance": 0.1978172491006534,
+        "refresh_max_error": 2.4300561562995426e-12
+      }
+    },
+    "short_minus_long": -0.0007645970932852464,
+    "paired_jackknife_se": 0.0009328859835739874
   }
 }

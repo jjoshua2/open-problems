@@ -63,6 +63,14 @@ def match(e, s, ref):
             abs(float(s)-ref["sigma"]) <= (5.001e-8 if ref["sigma"] >= 1e-5 else 5.001e-9))
 
 
+def matching_cards(row, refs, col_e, col_s):
+    """Check copied estimates across PR numbers. Never pair fields from different estimates."""
+    e, s = row[col_e], row[col_s]
+    if not e and not s:
+        e, s = row["energy"], row["sigma"]
+    return [r for r in refs if r["instance"] == row["instance_id"] and match(e, s, r)]
+
+
 def scan(root=ROOT):
     refs = {}
     for entry in sorted((root / "data").glob("Q-04*/entry.json")):
@@ -87,10 +95,12 @@ def scan(root=ROOT):
                 continue
             k = row["pr"], row["instance_id"]
             unmodified = row.get("checks") in ("full x1", "full x2") or row.get("evidence") == "passed"
-            if k in refs and match(row[col_e], row[col_s], refs[k]):
-                refs[k][label] = True
+            for ref in matching_cards(row, refs.values(), col_e, col_s):
+                if ref["pr"] == k[0] and row[col_e] and row[col_s]:
+                    ref[label] = True
                 if unmodified:
-                    errors.append(f"{table} #{k[0]} quotes accelerated {refs[k]['folder']} as a verifier pass")
+                    errors.append(f"{table} #{k[0]} matches accelerated {ref['folder']} "
+                                  f"on #{ref['pr']}. Check evidence before crediting a verifier pass.")
             if k in lattice and row["energy"] and float(row["energy"]) == float(lattice[k]["submitted"]) and unmodified:
                 errors.append(f"{table} #{k[0]} quotes a flagged lattice measurement as a verifier pass")
     return sorted(refs.values(), key=lambda r: int(r["pr"])), errors

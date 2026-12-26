@@ -1,6 +1,6 @@
 # Historical verifier audit
 
-**December 26 follow-up.** [Changes through #534, evidence corrections and new checks](audit/followup/README.md) supersede the dated inventory below. The 44 flagged open checkpoints still require standard pairs. We found 36 successful entries labeled as ordinary verifier pairs whose values match two accelerated first-sampler cards. Six other full spin pairs used a shortened warm-up. The [map](README.md) now counts 49 cells in its passed category, down from 81, without changing the energies. See [accelerated evidence](audit/followup/accelerated.csv) and [new PR numbers](audit/followup/updates.csv) before quoting a result.
+**December 26 follow-up.** [Changes through #540, evidence corrections and new checks](audit/followup/README.md) supersede the dated inventory below. The 44 flagged open checkpoints still require standard pairs. We found 36 successful entries labeled as ordinary verifier pairs whose values match two accelerated first-sampler cards. Six other full spin pairs used a shortened warm-up. The [map](README.md) now counts 49 cells in its passed category, down from 81, without changing the energies. See [accelerated evidence](audit/followup/accelerated.csv) and [changed measurements](audit/followup/updates.csv) and [resubmissions](audit/followup/resubmissions.csv) before quoting a result.
 
 **[Recheck queue with one command per checkpoint](audit/followup/queue.csv).** This covers the flagged states and accelerated scorecards together. Use the checksums to distinguish submissions from earlier versions.
 

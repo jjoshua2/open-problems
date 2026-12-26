@@ -73,6 +73,7 @@ def check_attempt(row, run):
 
 
 def checklist():
+    aliases = recheck.resubmissions()
     primary = {r["pr"]: r for p in (recheck.TABLE, recheck.CLOSED)
                for r in rows(p) if r["category"] != "exact-ising-rechecked"}
     cards = {r["pr"]: r for r in rows(HERE / "accelerated.csv")}
@@ -110,7 +111,8 @@ def checklist():
             require(len(warm) == 2 and len(replay) in (0, 2), f"Expected two seeds on #{n}")
         attempt_files = sorted(HERE.glob(n + "-*-pair.json")) + list(HERE.glob(n + "-pair.json"))
         attempts = [check_attempt(row, json.loads(p.read_text())) for p in attempt_files]
-        yield dict(pr=n, instance=row["instance"], group=group, initial_reason=row["category"],
+        yield dict(pr=n, also_reported_by="|".join(p for p, source in aliases.items() if source == n),
+                   instance=row["instance"], group=group, initial_reason=row["category"],
                    superseded=previous, checkpoint_sha256=target, code_commit=row["code_commit"],
                    q04_combination=cards.get(n, {}).get("verified", ""),
                    q04_would_continue=sum(r["would_continue"] == "True" for r in warm) if warm else "",

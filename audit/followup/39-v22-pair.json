@@ -42,6 +42,7 @@
     "mode": "research",
     "max_hours": 8.0
   },
+  "first.progress": "8192 65536 1571.2\n",
   "first.log": "[heg] HEG2D/square_21_P_21_0_40: all-electron Gaussian Metropolis, 128 chains, 21 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 8.0 h; seed 98603901\n[heg] burn-in 2000 moves, step 2.748 bohr, 62.1 s\n",
   "status": "incomplete"
 }

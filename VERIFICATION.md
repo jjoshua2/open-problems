@@ -14,7 +14,10 @@ measurement starts. See [QMBL's proposed guidance](https://github.com/quantum-ma
 The archived runner verifies the state, parameters and instance against recorded SHA-256
 hashes. A PR number alone can refer to several different states.
 For the archived accelerated Q-04 scorecards use `python "$INDEX/library/recheck.py" PR --q04 --dir NEW`.
-For the later submission snapshot omit `--q04`. Compare both source and weight hashes against
+For the later submission snapshot omit `--q04`. The [resubmissions](audit/followup/resubmissions.csv)
+#535, #537 and #538 quote accelerated runs from #151, #114 and #141 respectively.
+Count them once and label them **accelerated, first sampler twice**. The recheck command
+recognizes both numbers. Compare both source and weight hashes against
 the live entry. [Fifteen earlier states](audit/followup/previous_inputs.csv) were replaced.
 Use [the historical burn lengths](audit/followup/burn_lengths.csv) to check which runs would
 have continued under step-dependent HEG warm-up. This is separate from the lattice discard bug.
