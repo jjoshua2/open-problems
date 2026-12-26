@@ -1,0 +1,14 @@
+{
+  "status": "independent PASS hosted",
+  "author": "6f2e1aa216a67baa45d7edff8f063b7507474aa2",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "9a507f32324d146b42686d344b81280d6526af5b",
+    "alternate.js": "89dc70a4bbd1fbd2e0d2531f547d72f86d124569",
+    "alternate-rows.json": "78bb005d8e48ea86b44e4a86e83d2530bb20b103"
+  },
+  "counts": {
+    "strictCounterfactualNoNorm": 3,
+    "strictMarginalRecombination": 3,
+    "nonqualifications": 3
+  }
+}

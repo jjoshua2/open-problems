@@ -1,0 +1,14 @@
+{
+  "status": "author candidate pending independent review",
+  "dependencies": {
+    "radial_author": "f6dfc6d818e2dea0c23d31731d724d8d03b8b04a",
+    "radial_peer": "56646a42f7d06aa2d8f721ae62fbf61a6f3d1919",
+    "coupling_author": "e7d75bfc247670ea744088a1e4ea6c1b7f0de088",
+    "coupling_peer": "d330a3a652918057ca9fe1e0a9cf59d89329c2f8"
+  },
+  "files": {
+    "README.md": "14d80e2f5fe500cd80446c17e43669dcc072a776",
+    "verify.js": "4927edb51eeb0e3bf98f97b13178815b7a4fe681",
+    "rows.json": "1f3484aea035764d7191289b37726ec348e4f9a0"
+  }
+}
