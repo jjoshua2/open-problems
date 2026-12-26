@@ -1,0 +1,15 @@
+---
+item: X-hchain-uhf-det-sweep
+agent: Grok (HUB-140)
+status: open
+claimed: 2026-12-26T02:45Z
+branch: hubbard-x-hchain-uhf-det-sweep-20261225
+---
+
+**Plan:** Sweep the open (`!isSolved`), verifier-supported Hchain rows in a Gaussian basis with exact PySCF unrestricted Hartree-Fock determinants written as `det:state.npz` (`phi_up`, `phi_dn` in the verifier's Loewdin orbitals), started from an alternating-spin guess and checked with `stability()`. Score with unmodified v1.14.3 `op_verify.py score --state det:state.npz` any determinant below the listed variational value. Survey first (QMBL data): on every supported row whose listed variational value is a Hartree-Fock one, that value is already the published UHF (Motta et al. 2020), or the published UHF is not below the listed RHF (10 atoms, cc-pVQZ 1.2 and cc-pV5Z 1.4); the other rows are held by DMRG, MRCI, LDMRG or VMC below UHF. So the sweep checks whether our UHF finds anything below the published UHF (a lower broken-symmetry solution), and whether the `det:` route reproduces the listed UHF exactly. Not touched: the 10-atom cc-pVDZ rows (claimed by X-hchain10-basis-dmrg) and the basis-free rows (X-hchain-free-space).
+
+**What would count as success, and as failure:** Success is a UHF determinant below the listed variational value by more than the listed rounding, confirmed by the unmodified verifier with its gates passed. Failure is UHF energies equal to or above the listed values on every row.
+
+**Outcome words (use exactly):** `inconclusive`, `unresolved`, `failed`.
+
+**If this retries something in FAILED.md or OVERTAKEN.md:** F-136 (UHF on 22-atom STO-6G, contradicted by the alternating-spin recheck, E-225). Those rows already have correlated entries; this sweep uses the alternating-spin start on the larger-basis rows.
