@@ -5,7 +5,9 @@ Prepared by an AI system (Grok Bot), not checked by a person.
 This replaces the entry previously in this pull request, which was withdrawn as invalid after it failed the compression test
 (the uncapped backflow-displacement Jastrow term 0.5 w sum_i |F_i|^2 reached max B 7856).
 
-Energy -0.013481602 +- 8.92e-07 Ha per electron, from one run of the verifier (op_verify.py v1.11; local-energy chunk 4
+**Verifier update (2026-12-26, Muse):** official verifier code (main 83528b6 + PR10 4aaaf93 + PR8 088e4d2) `op_verify.py score` seed 1, reduced 32,768 samples: **-0.01348036 +- 3.1e-07 Ha/electron, status warn, qualified True** — 42.36 microhartree/electron below listed -0.013438 (Tanatar & Ceperley 1989). Gates: rhat warn 1.0324, modes warn; chains/ess/sigma_agreement/thermalisation/tails (Hill 5.49)/acceptance pass; all physics gates pass including kinetic_paths and compression. A reduced 16,384-sample run gave -0.01348054 +- 4.0e-07, status fail/qualified False on R-hat 1.0553 only. Modes warned, so `score --second` was run (seed 1, reduced 8,192): -0.01348047 +- 6.9e-07, status fail/qualified False (R-hat 1.1573; physics gates pass), agreeing within 0.15 combined SE. State/checkpoint unchanged.
+
+Original energy -0.013481602 +- 8.92e-07 Ha per electron, from one run of the verifier (op_verify.py v1.11; local-energy chunk 4
 through a wrapper that only splits the evaluation) with a budget of 4096 samples (seed 171217, status fail, stop budget).
 This is our own short estimate, not a full two-seed score. QMBL re-measures the state on receipt (two independent measurements on its
 GPU), and that re-measurement decides the entry.
