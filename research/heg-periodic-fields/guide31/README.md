@@ -65,3 +65,22 @@ The [Z holdout](data/crossZ.json) and [new guided samples](data/cross345.json) a
 On fresh draws the Cross gain over D is .373, .372 and .370 in the fluid and .257, .299 and .282 in the crystal for batches 3, 4 and 5 respectively. The changed-state **reweighted** energies are **−30956.553 ± .094** and **−30956.267 ± .070**. Their contrast is −.286 ± .117, with maximum block SE .120, or −.343 ± .167 and −.229 ± .164 at the two twists separately. Cross lowers the fluid .092 ± .012 more than the crystal relative to D. That paired change is much better determined than the sign of the final contrast.
 
 Next sample [guide31GCross](../day/data/guide31GCross.json) and [guide31CCross](../day/data/guide31CCross.json) directly, as in the [handoff](handoff.md). The reweighting only changes scalar factors, so it cannot show that the nodes are optimal. Compare a nonredundant backflow change on matched fresh chains. For size extrapolation, test a third commensurate torus and inequivalent twists before interpreting a melting trend.
+
+## Does the rule extrapolate?
+
+The retrospective [U,V panel](data/panel.json) reuses both original twists and the original projection estimator. All entries below are **savings relative to Smooth**, separately for each size. The same linear regression is evaluated at each target. Away uses no Fourier coefficients fitted at the target, but still uses the local fit and basis there. The endpoint rules extrapolate. These are individual chain SEs and the comparisons share training inputs. Several 64 crystal arms have severe projection tails, with signed weight fraction down to .029. Interpret small gains there cautiously.
+
+| N | $r_s$ | Pool fluid | Pool crystal | Away fluid | Away crystal |
+|---:|---:|---:|---:|---:|---:|
+|64|30|−0.003 ± 0.004|0.002 ± 0.005|−0.149 ± 0.012|−0.076 ± 0.018|
+|64|31|0.073 ± 0.006|0.002 ± 0.004|0.078 ± 0.008|−0.009 ± 0.006|
+|64|32|0.014 ± 0.004|0.013 ± 0.006|0.003 ± 0.005|0.006 ± 0.008|
+|64|33|0.021 ± 0.002|0.015 ± 0.002|−0.020 ± 0.008|−0.026 ± 0.008|
+|128|30|0.084 ± 0.005|0.047 ± 0.006|−0.303 ± 0.017|−0.253 ± 0.020|
+|128|31|0.126 ± 0.009|0.113 ± 0.007|0.085 ± 0.013|0.090 ± 0.010|
+|128|32|0.127 ± 0.010|0.140 ± 0.008|0.087 ± 0.015|0.124 ± 0.012|
+|128|33|0.097 ± 0.005|0.036 ± 0.005|−0.207 ± 0.018|−0.301 ± 0.017|
+
+At 128, including the target row in the line fit helps both families at all four densities. Leaving it out helps at both interior points but costs .21 to .30 at the edges. At 64 the gains are smaller and less consistent. Use pooling as a candidate generator, and retain a target-density fit and independent check at the boundaries.
+
+[Serialized model checks](data/models.json) compare the change in amplitude derivatives and kinetic energy against direct Fourier products at two archived coordinates, using both phases, both twists and all three proposed changes. All twelve checks passed with errors below 1.1e-12. This is a pointwise diagnostic. Direct sampling of the changed models remains open.
