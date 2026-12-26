@@ -1,0 +1,27 @@
+{
+  "status": "independent PASS hosted",
+  "author": "849b1a82a89d135bed9a42698d8fb799df51dab7",
+  "supersedes_manifest": "aa920791544174070e82828436243e54b246c42a",
+  "correction": "grid input SHA transcription only; proof, alternate code and rows unchanged",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "08d396df866e2f4946d7ac8ffebe02ff0e352f05",
+    "alternate.js": "ab2229881d1bdf030d8baae59ebc68c739ada1d7",
+    "alternate-rows.json": "920e9d4dbeccf822c5313e619acaabc60bb483ef",
+    "source-readback.json": "6a8475e23f1905783213bd6baa26924831ea3b73",
+    "current-ledger-readback.json": "a15dec480b6fed76c32d68c7a385d2ff8b6e46d8",
+    "grid.json": "8713590a7ca6a3ffcd1cd3d7b71cc7893103b468",
+    "entropy-result.json": "d579a3279020d4f56e97f6a10d626f1a06517de8",
+    "prior-local-rows.json": "a76ffca6c71de5869d6b719d0cb5e797bbc82ff8",
+    "author-rows.json": "1cb9b81fe4e144b40de12ff1ad968c13c4d6b77e"
+  },
+  "counts": {
+    "grid": 33,
+    "unconditionalPositive": 30,
+    "conditionalPositive": 30,
+    "nonwins": 3,
+    "oldCurrentOptimizedStrict": 10,
+    "priorPositiveThermal": 13,
+    "staggeredStrict": 10,
+    "staggeredRescues": 2
+  }
+}

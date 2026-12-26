@@ -1,0 +1,1124 @@
+[
+  {
+    "T": "0/1",
+    "energySupportUpper": "-432631487/1000000000",
+    "energyDimensionUpper": "-432631487/1000000000",
+    "oldP": "57631487/300000000",
+    "oldConditionalR": null,
+    "staggeredSupportAbsUpper": "22583647/50000000",
+    "staggeredSquareUpper": "204008444729/1000000000000",
+    "staggeredDimensionSupport": "22583647/50000000",
+    "staggeredStrict": true,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "1/2",
+        "sideUpper": "-57631487/300000000",
+        "tripletSupportLower": "96052478333/500000000000",
+        "pJointLower": "96052478333/500000000000",
+        "pSupportLower": "96052478333/500000000000",
+        "pGain": false,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "13045587/20000000",
+        "sideUpper": "-57631487/147720650",
+        "tripletSupportLower": "101791669289/200000000000",
+        "pJointLower": "271318304111/1000000000000",
+        "pSupportLower": "271318304111/1000000000000",
+        "pGain": true,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "1/200",
+    "energySupportUpper": "-215187820309/500000000000",
+    "energyDimensionUpper": "-429131487/1000000000",
+    "oldP": "0/1",
+    "oldConditionalR": "404158655469/1000000000000",
+    "staggeredSupportAbsUpper": "3625829569/8000000000",
+    "staggeredSquareUpper": "12838515687/62500000000",
+    "staggeredDimensionSupport": "658425763/1450000000",
+    "staggeredStrict": true,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "987/2000",
+        "sideUpper": "-18639016747485482078685157183071771/100000000000000000000000000000000000",
+        "tripletSupportLower": "93195083737/500000000000",
+        "pJointLower": "185307348227/1000000000000",
+        "pSupportLower": "185307348227/1000000000000",
+        "pGain": true,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "324183/500000",
+        "sideUpper": "-923638894831924554149882860724499/2500000000000000000000000000000000",
+        "tripletSupportLower": "120494115591/250000000000",
+        "pJointLower": "26069819961/100000000000",
+        "pSupportLower": "26069819961/100000000000",
+        "pGain": true,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "1/100",
+    "energySupportUpper": "-214044755199/500000000000",
+    "energyDimensionUpper": "-425631487/1000000000",
+    "oldP": "35803347081/200000000000",
+    "oldConditionalR": "186670081313/500000000000",
+    "staggeredSupportAbsUpper": "454805337657/1000000000000",
+    "staggeredSquareUpper": "206847895161/1000000000000",
+    "staggeredDimensionSupport": "661925763/1450000000",
+    "staggeredStrict": true,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "487/1000",
+        "sideUpper": "-4522818343617093062487221528133383/25000000000000000000000000000000000",
+        "tripletSupportLower": "11307045859/62500000000",
+        "pJointLower": "89272057147/500000000000",
+        "pSupportLower": "35803347081/200000000000",
+        "pGain": false,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "3219/5000",
+        "sideUpper": "-34983238080618850632519486124174089/100000000000000000000000000000000000",
+        "tripletSupportLower": "228188437961/500000000000",
+        "pJointLower": "62483881109/250000000000",
+        "pSupportLower": "62483881109/250000000000",
+        "pGain": true,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "1/50",
+    "energySupportUpper": "-211711962979/500000000000",
+    "energyDimensionUpper": "-418631487/1000000000",
+    "oldP": "0/1",
+    "oldConditionalR": "317105669789/1000000000000",
+    "staggeredSupportAbsUpper": "229011491049/500000000000",
+    "staggeredSquareUpper": "20978505213/100000000000",
+    "staggeredDimensionSupport": "668925763/1450000000",
+    "staggeredStrict": true,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "473/1000",
+        "sideUpper": "-17062632827427948429252834402587147/100000000000000000000000000000000000",
+        "tripletSupportLower": "85313164137/500000000000",
+        "pJointLower": "6603935329/40000000000",
+        "pSupportLower": "6603935329/40000000000",
+        "pGain": true,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "633363/1000000",
+        "sideUpper": "-6277534815863761116619421337518009/20000000000000000000000000000000000",
+        "tripletSupportLower": "409470632929/1000000000000",
+        "pJointLower": "56992705521/250000000000",
+        "pSupportLower": "56992705521/250000000000",
+        "pGain": true,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "3/100",
+    "energySupportUpper": "-418629618173/1000000000000",
+    "energyDimensionUpper": "-411631487/1000000000",
+    "oldP": "0/1",
+    "oldConditionalR": "267825786343/1000000000000",
+    "staggeredSupportAbsUpper": "23066470063/50000000000",
+    "staggeredSquareUpper": "212824816467/1000000000000",
+    "staggeredDimensionSupport": "675925763/1450000000",
+    "staggeredStrict": true,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "459/1000",
+        "sideUpper": "-128936561506672010894576562315113/800000000000000000000000000000000",
+        "tripletSupportLower": "161170701883/1000000000000",
+        "pJointLower": "1517275171/10000000000",
+        "pSupportLower": "1517275171/10000000000",
+        "pGain": true,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "310159/500000",
+        "sideUpper": "-28224723050060378417495608804373523/100000000000000000000000000000000000",
+        "tripletSupportLower": "3682080801/10000000000",
+        "pJointLower": "205400114209/1000000000000",
+        "pSupportLower": "205400114209/1000000000000",
+        "pGain": true,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "1/25",
+    "energySupportUpper": "-413701185317/1000000000000",
+    "energyDimensionUpper": "-404631487/1000000000",
+    "oldP": "0/1",
+    "oldConditionalR": "7030119511/31250000000",
+    "staggeredSupportAbsUpper": "464728320471/1000000000000",
+    "staggeredSquareUpper": "26996551481/125000000000",
+    "staggeredDimensionSupport": "682925763/1450000000",
+    "staggeredStrict": true,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "887/2000",
+        "sideUpper": "-7623616017205777433835297647222803/50000000000000000000000000000000000",
+        "tripletSupportLower": "19059040043/125000000000",
+        "pJointLower": "138391298773/1000000000000",
+        "pSupportLower": "138391298773/1000000000000",
+        "pGain": true,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "121063/200000",
+        "sideUpper": "-6366313675778477327810932908664231/25000000000000000000000000000000000",
+        "tripletSupportLower": "166104597853/500000000000",
+        "pJointLower": "36439594097/200000000000",
+        "pSupportLower": "36439594097/200000000000",
+        "pGain": true,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "1/20",
+    "energySupportUpper": "-408632919139/1000000000000",
+    "energyDimensionUpper": "-397631487/1000000000",
+    "oldP": "27331334207/200000000000",
+    "oldConditionalR": "187812973981/1000000000000",
+    "staggeredSupportAbsUpper": "58527959557/125000000000",
+    "staggeredSquareUpper": "109616705597/500000000000",
+    "staggeredDimensionSupport": "689925763/1450000000",
+    "staggeredStrict": true,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "107/250",
+        "sideUpper": "-7223187224695096595158929393533313/50000000000000000000000000000000000",
+        "tripletSupportLower": "144463744493/1000000000000",
+        "pJointLower": "125051336077/1000000000000",
+        "pSupportLower": "27331334207/200000000000",
+        "pGain": false,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "36813/62500",
+        "sideUpper": "-23067345659318579018849991050447817/100000000000000000000000000000000000",
+        "tripletSupportLower": "300927064657/1000000000000",
+        "pJointLower": "159535220917/1000000000000",
+        "pSupportLower": "159535220917/1000000000000",
+        "pGain": true,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "3/50",
+    "energySupportUpper": "-403418782809/1000000000000",
+    "energyDimensionUpper": "-390631487/1000000000",
+    "oldP": "0/1",
+    "oldConditionalR": "155620910891/1000000000000",
+    "staggeredSupportAbsUpper": "94363926509/200000000000",
+    "staggeredSquareUpper": "44522753131/200000000000",
+    "staggeredDimensionSupport": "696925763/1450000000",
+    "staggeredStrict": true,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "103/250",
+        "sideUpper": "-6854089191238437199419757362459249/50000000000000000000000000000000000",
+        "tripletSupportLower": "8567611489/62500000000",
+        "pJointLower": "111670279149/1000000000000",
+        "pSupportLower": "111670279149/1000000000000",
+        "pGain": true,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "571397/1000000",
+        "sideUpper": "-5246300990378161227954018985975493/25000000000000000000000000000000000",
+        "tripletSupportLower": "34220537999/125000000000",
+        "pJointLower": "28155676293/200000000000",
+        "pSupportLower": "28155676293/200000000000",
+        "pGain": true,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "3/40",
+    "energySupportUpper": "-98827498047/250000000000",
+    "energyDimensionUpper": "-380131487/1000000000",
+    "oldP": "0/1",
+    "oldConditionalR": null,
+    "staggeredSupportAbsUpper": "477411901939/1000000000000",
+    "staggeredSquareUpper": "227922124113/1000000000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": true,
+    "staggeredEntropyRescue": true,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "773/2000",
+        "sideUpper": "-3176523825720895079806877573252601/25000000000000000000000000000000000",
+        "tripletSupportLower": "31765238257/250000000000",
+        "pJointLower": "91444365589/1000000000000",
+        "pSupportLower": "91444365589/1000000000000",
+        "pGain": true,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "135511/250000",
+        "sideUpper": "-4589783774945119865245724502548143/25000000000000000000000000000000000",
+        "tripletSupportLower": "59876423547/250000000000",
+        "pJointLower": "14257065597/125000000000",
+        "pSupportLower": "14257065597/125000000000",
+        "pGain": true,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "2/25",
+    "energySupportUpper": "-19626348171/50000000000",
+    "energyDimensionUpper": "-376631487/1000000000",
+    "oldP": "0/1",
+    "oldConditionalR": "103341774337/1000000000000",
+    "staggeredSupportAbsUpper": "119832808031/250000000000",
+    "staggeredSquareUpper": "22975843009/100000000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": true,
+    "staggeredEntropyRescue": true,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "189/500",
+        "sideUpper": "-193711320953622085075398244089623/1562500000000000000000000000000000",
+        "tripletSupportLower": "12397524541/100000000000",
+        "pJointLower": "21161006251/250000000000",
+        "pSupportLower": "21161006251/250000000000",
+        "pGain": true,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "66451/125000",
+        "sideUpper": "-17596661733775374062624159344358299/100000000000000000000000000000000000",
+        "tripletSupportLower": "229558781557/1000000000000",
+        "pJointLower": "4217622951/40000000000",
+        "pSupportLower": "4217622951/40000000000",
+        "pGain": true,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "1/10",
+    "energySupportUpper": "-95242473567/250000000000",
+    "energyDimensionUpper": "-362631487/1000000000",
+    "oldP": "79605083457/1000000000000",
+    "oldConditionalR": "63394127571/1000000000000",
+    "staggeredSupportAbsUpper": "121703/250000",
+    "staggeredSquareUpper": "14811620209/62500000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": false,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "171/500",
+        "sideUpper": "-11275377203448770524865687048708751/100000000000000000000000000000000000",
+        "tripletSupportLower": "56376886017/500000000000",
+        "pJointLower": "1140825947/20000000000",
+        "pSupportLower": "79605083457/1000000000000",
+        "pGain": false,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "488557/1000000",
+        "sideUpper": "-15002029873234311297357511513908569/100000000000000000000000000000000000",
+        "tripletSupportLower": "195710285887/1000000000000",
+        "pJointLower": "71947908029/1000000000000",
+        "pSupportLower": "79605083457/1000000000000",
+        "pGain": false,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "3/25",
+    "energySupportUpper": "-23042794207/62500000000",
+    "energyDimensionUpper": "-348631487/1000000000",
+    "oldP": "57273932691/1000000000000",
+    "oldConditionalR": null,
+    "staggeredSupportAbsUpper": "121703/250000",
+    "staggeredSquareUpper": "14811620209/62500000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": false,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "609/2000",
+        "sideUpper": "-10308980643814318333188756128740393/100000000000000000000000000000000000",
+        "tripletSupportLower": "51544903219/500000000000",
+        "pJointLower": "71513343/2500000000",
+        "pSupportLower": "57273932691/1000000000000",
+        "pGain": false,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "441593/1000000",
+        "sideUpper": "-12981680405036465373192761269187831/100000000000000000000000000000000000",
+        "tripletSupportLower": "16935364113/100000000000",
+        "pJointLower": "7859227249/200000000000",
+        "pSupportLower": "57273932691/1000000000000",
+        "pGain": false,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "13/100",
+    "energySupportUpper": "-181123611333/500000000000",
+    "energyDimensionUpper": "-341631487/1000000000",
+    "oldP": "46401571287/1000000000000",
+    "oldConditionalR": null,
+    "staggeredSupportAbsUpper": "121703/250000",
+    "staggeredSquareUpper": "14811620209/62500000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": false,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "57/200",
+        "sideUpper": "-1234458835863615885357889536115087/12500000000000000000000000000000000",
+        "tripletSupportLower": "98756706869/1000000000000",
+        "pJointLower": "13997128079/1000000000000",
+        "pSupportLower": "46401571287/1000000000000",
+        "pGain": false,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "417459/1000000",
+        "sideUpper": "-12136393776527722151306661783561997/100000000000000000000000000000000000",
+        "tripletSupportLower": "158326380877/1000000000000",
+        "pJointLower": "11520010219/500000000000",
+        "pSupportLower": "46401571287/1000000000000",
+        "pGain": false,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "7/50",
+    "energySupportUpper": "-8890008881/25000000000",
+    "energyDimensionUpper": "-334631487/1000000000",
+    "oldP": "17973223579/500000000000",
+    "oldConditionalR": "7722970713/1000000000000",
+    "staggeredSupportAbsUpper": "121703/250000",
+    "staggeredSquareUpper": "14811620209/62500000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": false,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "53/200",
+        "sideUpper": "-9471728157764690070705790059629621/100000000000000000000000000000000000",
+        "tripletSupportLower": "94717281577/1000000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "17973223579/500000000000",
+        "pGain": false,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "12271/31250",
+        "sideUpper": "-11380515694807092849189765446089797/100000000000000000000000000000000000",
+        "tripletSupportLower": "148465507601/1000000000000",
+        "pJointLower": "336138663/50000000000",
+        "pSupportLower": "17973223579/500000000000",
+        "pGain": false,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "3/20",
+    "energySupportUpper": "-348733720721/1000000000000",
+    "energyDimensionUpper": "-327631487/1000000000",
+    "oldP": "25970375329/1000000000000",
+    "oldConditionalR": null,
+    "staggeredSupportAbsUpper": "121703/250000",
+    "staggeredSquareUpper": "14811620209/62500000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": false,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "49/200",
+        "sideUpper": "-1818920904648291723980246599241629/20000000000000000000000000000000000",
+        "tripletSupportLower": "5684127827/62500000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "25970375329/1000000000000",
+        "pGain": false,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "366581/1000000",
+        "sideUpper": "-10701798580585128101303766491420541/100000000000000000000000000000000000",
+        "tripletSupportLower": "139611244439/1000000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "25970375329/1000000000000",
+        "pGain": false,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "31/200",
+    "energySupportUpper": "-345214556373/1000000000000",
+    "energyDimensionUpper": "-324131487/1000000000",
+    "oldP": "4239882847/200000000000",
+    "oldConditionalR": null,
+    "staggeredSupportAbsUpper": "121703/250000",
+    "staggeredSquareUpper": "14811620209/62500000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": false,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "469/2000",
+        "sideUpper": "-8915367581700893599346985686922229/100000000000000000000000000000000000",
+        "tripletSupportLower": "89153675817/1000000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "4239882847/200000000000",
+        "pGain": false,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "70707/200000",
+        "sideUpper": "-10388087286757313462039679764213339/100000000000000000000000000000000000",
+        "tripletSupportLower": "67759348231/500000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "4239882847/200000000000",
+        "pGain": false,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "4/25",
+    "energySupportUpper": "-34163623657/100000000000",
+    "energyDimensionUpper": "-320631487/1000000000",
+    "oldP": "4152207259/250000000000",
+    "oldConditionalR": null,
+    "staggeredSupportAbsUpper": "121703/250000",
+    "staggeredSquareUpper": "14811620209/62500000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": false,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "449/2000",
+        "sideUpper": "-546375210110950339218507026047759/6250000000000000000000000000000000",
+        "tripletSupportLower": "87420033617/1000000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "4152207259/250000000000",
+        "pGain": false,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "34049/100000",
+        "sideUpper": "-5044972196518787352479733296069141/50000000000000000000000000000000000",
+        "tripletSupportLower": "32907311851/250000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "4152207259/250000000000",
+        "pGain": false,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "33/200",
+    "energySupportUpper": "-337997257107/1000000000000",
+    "energyDimensionUpper": "-317131487/1000000000",
+    "oldP": "6134858207/500000000000",
+    "oldConditionalR": null,
+    "staggeredSupportAbsUpper": "121703/250000",
+    "staggeredSquareUpper": "14811620209/62500000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": false,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "107/500",
+        "sideUpper": "-8574242822270667832953741050035903/100000000000000000000000000000000000",
+        "tripletSupportLower": "42871214111/500000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "6134858207/500000000000",
+        "pGain": false,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "81861/250000",
+        "sideUpper": "-4903162942543926203286356507977737/50000000000000000000000000000000000",
+        "tripletSupportLower": "31982319371/250000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "6134858207/500000000000",
+        "pGain": false,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "17/100",
+    "energySupportUpper": "-41787007793/125000000000",
+    "energyDimensionUpper": "-313631487/1000000000",
+    "oldP": "4098745041/500000000000",
+    "oldConditionalR": null,
+    "staggeredSupportAbsUpper": "121703/250000",
+    "staggeredSquareUpper": "14811620209/62500000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": false,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "407/2000",
+        "sideUpper": "-4205926408753545021716210768981943/50000000000000000000000000000000000",
+        "tripletSupportLower": "3364741127/40000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "4098745041/500000000000",
+        "pGain": false,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "314399/1000000",
+        "sideUpper": "-7450207974090115328681605150501/78125000000000000000000000000000",
+        "tripletSupportLower": "15550773807/125000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "4098745041/500000000000",
+        "pGain": false,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "7/40",
+    "energySupportUpper": "-330531042991/1000000000000",
+    "energyDimensionUpper": "-310131487/1000000000",
+    "oldP": "223811863/50000000000",
+    "oldConditionalR": null,
+    "staggeredSupportAbsUpper": "121703/250000",
+    "staggeredSquareUpper": "14811620209/62500000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": false,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "193/1000",
+        "sideUpper": "-8254608311608542719486209642041429/100000000000000000000000000000000000",
+        "tripletSupportLower": "20636520779/250000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "223811863/50000000000",
+        "pGain": false,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "300701/1000000",
+        "sideUpper": "-4639458111234212657301875582060309/50000000000000000000000000000000000",
+        "tripletSupportLower": "24209781769/200000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "223811863/50000000000",
+        "pGain": false,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "9/50",
+    "energySupportUpper": "-81675133443/250000000000",
+    "energyDimensionUpper": "-306631487/1000000000",
+    "oldP": "1357828183/1000000000000",
+    "oldConditionalR": null,
+    "staggeredSupportAbsUpper": "121703/250000",
+    "staggeredSquareUpper": "14811620209/62500000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": false,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "73/400",
+        "sideUpper": "-4051146353305629068088026368476641/50000000000000000000000000000000000",
+        "tripletSupportLower": "40511463533/500000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "1357828183/1000000000000",
+        "pGain": false,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "287003/1000000",
+        "sideUpper": "-9033447199409127431148877300794007/100000000000000000000000000000000000",
+        "tripletSupportLower": "117846621349/1000000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "1357828183/1000000000000",
+        "pGain": false,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "37/200",
+    "energySupportUpper": "-322802810969/1000000000000",
+    "energyDimensionUpper": "-303131487/1000000000",
+    "oldP": "0/1",
+    "oldConditionalR": null,
+    "staggeredSupportAbsUpper": "121703/250000",
+    "staggeredSquareUpper": "14811620209/62500000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": false,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "43/250",
+        "sideUpper": "-3977349096188771319616868460708727/50000000000000000000000000000000000",
+        "tripletSupportLower": "79546981923/1000000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "0/1",
+        "pGain": false,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "54661/200000",
+        "sideUpper": "-351964732164042726251029511368309/4000000000000000000000000000000000",
+        "tripletSupportLower": "114789663359/1000000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "0/1",
+        "pGain": false,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "19/100",
+    "energySupportUpper": "-318836089841/1000000000000",
+    "energyDimensionUpper": "-299631487/1000000000",
+    "oldP": "0/1",
+    "oldConditionalR": null,
+    "staggeredSupportAbsUpper": "121703/250000",
+    "staggeredSquareUpper": "14811620209/62500000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": false,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "161/1000",
+        "sideUpper": "-3905815882014851895192470686540421/50000000000000000000000000000000000",
+        "tripletSupportLower": "1952907941/25000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "0/1",
+        "pGain": false,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "259607/1000000",
+        "sideUpper": "-428762016394106807351721500774031/5000000000000000000000000000000000",
+        "tripletSupportLower": "111869043743/1000000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "0/1",
+        "pGain": false,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "1/5",
+    "energySupportUpper": "-155344095997/500000000000",
+    "energyDimensionUpper": "-292631487/1000000000",
+    "oldP": "0/1",
+    "oldConditionalR": null,
+    "staggeredSupportAbsUpper": "121703/250000",
+    "staggeredSquareUpper": "14811620209/62500000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": false,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "279/2000",
+        "sideUpper": "-7538353796034760702994690318366673/100000000000000000000000000000000000",
+        "tripletSupportLower": "1884588449/25000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "0/1",
+        "pGain": false,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "231559/1000000",
+        "sideUpper": "-8156355602163745792587190958710603/100000000000000000000000000000000000",
+        "tripletSupportLower": "10640444661/100000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "0/1",
+        "pGain": false,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "1/4",
+    "energySupportUpper": "-265107418911/1000000000000",
+    "energyDimensionUpper": "-257631487/1000000000",
+    "oldP": "0/1",
+    "oldConditionalR": null,
+    "staggeredSupportAbsUpper": "121703/250000",
+    "staggeredSquareUpper": "14811620209/62500000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": false,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "27/1000",
+        "sideUpper": "-319438731275107606939354371851339/5000000000000000000000000000000000",
+        "tripletSupportLower": "12777549251/200000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "0/1",
+        "pGain": false,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "85449/1000000",
+        "sideUpper": "-1302619371179724869818303453966411/20000000000000000000000000000000000",
+        "tripletSupportLower": "84967171673/1000000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "0/1",
+        "pGain": false,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "3/10",
+    "energySupportUpper": "-222631487/1000000000",
+    "energyDimensionUpper": "-222631487/1000000000",
+    "oldP": "0/1",
+    "oldConditionalR": null,
+    "staggeredSupportAbsUpper": "121703/250000",
+    "staggeredSquareUpper": "14811620209/62500000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": false,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "0/1",
+        "sideUpper": "-5297557580643919431962116108939689/100000000000000000000000000000000000",
+        "tripletSupportLower": "26487787903/500000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "0/1",
+        "pGain": false,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "0/1",
+        "sideUpper": "-5297557580643919431962116108939689/100000000000000000000000000000000000",
+        "tripletSupportLower": "13821949661/200000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "0/1",
+        "pGain": false,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "7/20",
+    "energySupportUpper": "-187631487/1000000000",
+    "energyDimensionUpper": "-187631487/1000000000",
+    "oldP": "0/1",
+    "oldConditionalR": null,
+    "staggeredSupportAbsUpper": "121703/250000",
+    "staggeredSquareUpper": "14811620209/62500000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": false,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "0/1",
+        "sideUpper": "-1863279459001215140780487064694173/50000000000000000000000000000000000",
+        "tripletSupportLower": "1863279459/50000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "0/1",
+        "pGain": false,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "0/1",
+        "sideUpper": "-1863279459001215140780487064694173/50000000000000000000000000000000000",
+        "tripletSupportLower": "1944605943/40000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "0/1",
+        "pGain": false,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "2/5",
+    "energySupportUpper": "-152631487/1000000000",
+    "energyDimensionUpper": "-152631487/1000000000",
+    "oldP": "0/1",
+    "oldConditionalR": null,
+    "staggeredSupportAbsUpper": "121703/250000",
+    "staggeredSquareUpper": "14811620209/62500000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": false,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "0/1",
+        "sideUpper": "-1700359599764904631330670545546931/100000000000000000000000000000000000",
+        "tripletSupportLower": "17003595997/1000000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "0/1",
+        "pGain": false,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "0/1",
+        "sideUpper": "-1700359599764904631330670545546931/100000000000000000000000000000000000",
+        "tripletSupportLower": "2218218909/100000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "0/1",
+        "pGain": false,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "21/50",
+    "energySupportUpper": "-138631487/1000000000",
+    "energyDimensionUpper": "-138631487/1000000000",
+    "oldP": "0/1",
+    "oldConditionalR": null,
+    "staggeredSupportAbsUpper": "121703/250000",
+    "staggeredSquareUpper": "14811620209/62500000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": false,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "0/1",
+        "sideUpper": "-388745857533504226099329633576037/50000000000000000000000000000000000",
+        "tripletSupportLower": "155498343/20000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "0/1",
+        "pGain": false,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "0/1",
+        "sideUpper": "-388745857533504226099329633576037/50000000000000000000000000000000000",
+        "tripletSupportLower": "1014283581/100000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "0/1",
+        "pGain": false,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "43/100",
+    "energySupportUpper": "-131631487/1000000000",
+    "energyDimensionUpper": "-131631487/1000000000",
+    "oldP": "0/1",
+    "oldConditionalR": null,
+    "staggeredSupportAbsUpper": "121703/250000",
+    "staggeredSquareUpper": "14811620209/62500000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": false,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "0/1",
+        "sideUpper": "-147130664359286438893926738267/50000000000000000000000000000000",
+        "tripletSupportLower": "2942613287/1000000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "0/1",
+        "pGain": false,
+        "rStrict": true
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "0/1",
+        "sideUpper": "-147130664359286438893926738267/50000000000000000000000000000000",
+        "tripletSupportLower": "959702941/250000000000",
+        "pJointLower": "0/1",
+        "pSupportLower": "0/1",
+        "pGain": false,
+        "rStrict": true
+      }
+    }
+  },
+  {
+    "T": "11/25",
+    "energySupportUpper": "-124631487/1000000000",
+    "energyDimensionUpper": "-124631487/1000000000",
+    "oldP": "0/1",
+    "oldConditionalR": null,
+    "staggeredSupportAbsUpper": "121703/250000",
+    "staggeredSquareUpper": "14811620209/62500000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": false,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "0/1",
+        "sideUpper": "101375670819097284273869214204369/50000000000000000000000000000000000",
+        "tripletSupportLower": "0/1",
+        "pJointLower": "0/1",
+        "pSupportLower": "0/1",
+        "pGain": false,
+        "rStrict": false
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "0/1",
+        "sideUpper": "101375670819097284273869214204369/50000000000000000000000000000000000",
+        "tripletSupportLower": "0/1",
+        "pJointLower": "0/1",
+        "pSupportLower": "0/1",
+        "pGain": false,
+        "rStrict": false
+      }
+    }
+  },
+  {
+    "T": "9/20",
+    "energySupportUpper": "-117631487/1000000000",
+    "energyDimensionUpper": "-117631487/1000000000",
+    "oldP": "0/1",
+    "oldConditionalR": null,
+    "staggeredSupportAbsUpper": "121703/250000",
+    "staggeredSquareUpper": "14811620209/62500000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": false,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "0/1",
+        "sideUpper": "712998485874204457981357895636441/100000000000000000000000000000000000",
+        "tripletSupportLower": "0/1",
+        "pJointLower": "0/1",
+        "pSupportLower": "0/1",
+        "pGain": false,
+        "rStrict": false
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "0/1",
+        "sideUpper": "712998485874204457981357895636441/100000000000000000000000000000000000",
+        "tripletSupportLower": "0/1",
+        "pJointLower": "0/1",
+        "pSupportLower": "0/1",
+        "pGain": false,
+        "rStrict": false
+      }
+    }
+  },
+  {
+    "T": "1/2",
+    "energySupportUpper": "-82631487/1000000000",
+    "energyDimensionUpper": "-82631487/1000000000",
+    "oldP": "0/1",
+    "oldConditionalR": null,
+    "staggeredSupportAbsUpper": "121703/250000",
+    "staggeredSquareUpper": "14811620209/62500000000",
+    "staggeredDimensionSupport": "121703/250000",
+    "staggeredStrict": false,
+    "staggeredEntropyRescue": false,
+    "modes": {
+      "unconditional": {
+        "plateau": "1/2",
+        "q": "0/1",
+        "sideUpper": "430574241848168614741018975039483/12500000000000000000000000000000000",
+        "tripletSupportLower": "0/1",
+        "pJointLower": "0/1",
+        "pSupportLower": "0/1",
+        "pGain": false,
+        "rStrict": false
+      },
+      "conditional": {
+        "plateau": "13045587/20000000",
+        "q": "0/1",
+        "sideUpper": "430574241848168614741018975039483/12500000000000000000000000000000000",
+        "tripletSupportLower": "0/1",
+        "pJointLower": "0/1",
+        "pSupportLower": "0/1",
+        "pGain": false,
+        "rStrict": false
+      }
+    }
+  }
+]

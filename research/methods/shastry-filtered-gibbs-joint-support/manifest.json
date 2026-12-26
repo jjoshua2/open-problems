@@ -1,0 +1,33 @@
+{
+  "status": "author exact PASS independent pending",
+  "files": {
+    "README.md": "dbeb7328abb311cd6c049b8c5885894f256f7038",
+    "entropy.js": "ef7b11efd8c1d95d72ba1cf92495ab0f21ae8b62",
+    "entropy-result.json": "d579a3279020d4f56e97f6a10d626f1a06517de8",
+    "geometry.js": "a856abc7c4879ba925ffdbe6d16ab27e34b756b0",
+    "local.js": "73262a013c2b058115bdde1cb2c583ad5de4ba44",
+    "transfer.js": "5e89687d42040cec45582868620ee640604c2fcb",
+    "rows.json": "1cb9b81fe4e144b40de12ff1ad968c13c4d6b77e",
+    "grid.json": "8713590a7ca6a3ffcd1cd3d7b71cc7893103b468",
+    "prior-local-rows.json": "a76ffca6c71de5869d6b719d0cb5e797bbc82ff8",
+    "negative-pair-screen.js": "b5b9657cbc8aa749d1a78f5d073092d043b9ff48",
+    "source-readback.json": "c695a7bfb5b4d25e500856d9bc1445683597fc2e"
+  },
+  "dependencies": {
+    "plateau": "research/certified-shastry-thermal-triplet-contrast",
+    "priorAffine": "research/certified-shastry-collective-singlet-affine-cap",
+    "priorEntropyPeer": "25aa0a5056782836890a3b22c30a271879732a1f",
+    "priorLocalPeer": "2df4a97dc590f88d171c866b4c5632ccd35e9767"
+  },
+  "counts": {
+    "grid": 33,
+    "unconditionalPositive": 30,
+    "conditionalPositive": 30,
+    "nonwins": 3,
+    "oldConditionalImproved": 10,
+    "priorLocalPositive": 13,
+    "conditionalJointMatchedThermalGain": 2,
+    "staggeredStrict": 10,
+    "staggeredRescues": 2
+  }
+}

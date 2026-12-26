@@ -1,0 +1,3 @@
+# Finite-temperature Shastry–Sutherland dimer-population contrasts
+
+All eight independent rational enclosures verify. Credited dimer plateau source #324850 exact patch and 12/24/36 periodic geometry; common multiple24 for current positive-g upper. Gibbs trace partition lower by scalar eigenvalue monotonicity and minmax, no operator-monotonic exponential assumption. Free-energy concavity secants and separate lower energy imply triplet density contrast. At T=.01 Jd/kB, g=.6 triplet ≤0.00269527 vs g=.8 ≥0.37334016. At g=.8 strictly positive lower through .14. No critical point or long-range order claimed. See complete proof and independent receipt.
