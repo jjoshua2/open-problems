@@ -1,0 +1,52 @@
+{
+  "check": [
+    {
+      "path": "tdl/Heisenberg/kagome_inf.json",
+      "ref": "main",
+      "sha": "4500aff3d2dfa85e739f27232a928a0bfcb6b78f",
+      "expected": "4500aff3d2dfa85e739f27232a928a0bfcb6b78f",
+      "rawEqual": true
+    },
+    {
+      "path": "tdl/Heisenberg/kagome_inf.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "4500aff3d2dfa85e739f27232a928a0bfcb6b78f",
+      "expected": "4500aff3d2dfa85e739f27232a928a0bfcb6b78f",
+      "rawEqual": true
+    },
+    {
+      "path": "tdl/Heisenberg/checkerboard_inf.json",
+      "ref": "main",
+      "sha": "f06a5a0abb417d3fa19867a9ad3346738c36f3d1",
+      "expected": "f06a5a0abb417d3fa19867a9ad3346738c36f3d1",
+      "rawEqual": true
+    },
+    {
+      "path": "tdl/Heisenberg/checkerboard_inf.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "f06a5a0abb417d3fa19867a9ad3346738c36f3d1",
+      "expected": "f06a5a0abb417d3fa19867a9ad3346738c36f3d1",
+      "rawEqual": true
+    },
+    {
+      "path": "tdl/Heisenberg/crossedruby_inf.json",
+      "ref": "main",
+      "sha": "c1c0c980b64033ddc8a6827650b743076d248ec4",
+      "expected": "c1c0c980b64033ddc8a6827650b743076d248ec4",
+      "rawEqual": true
+    },
+    {
+      "path": "tdl/Heisenberg/crossedruby_inf.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "c1c0c980b64033ddc8a6827650b743076d248ec4",
+      "expected": "c1c0c980b64033ddc8a6827650b743076d248ec4",
+      "rawEqual": true
+    }
+  ],
+  "ledger": "c6833a9bbbe98d4ddfe08299891805bb2b671776",
+  "lines": [
+    "| Heisenberg/checkerboard_inf | -109/200 = -0.545 | -510783873/1000000000 = -0.510783873 | [-2.18,-2.043135492] | -0.513442 |",
+    "| Heisenberg/crossedruby_inf | -541/1000 = -0.541 | -493540241/1000000000 = -0.493540241 | [-2.164,-1.974160964] | -0.48946 |",
+    "| Heisenberg/kagome_inf | -111499/250000 = -0.445996 | -4339677/10000000 = -0.4339677 | [-1.783984,-1.7358708] | -0.43752 to -0.4386 | 4500aff3d2dfa85e739f27232a928a0bfcb6b78f |"
+  ]
+}

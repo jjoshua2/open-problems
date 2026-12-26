@@ -1,0 +1,17 @@
+{
+  "status": "independent PASS",
+  "author": "2034bc35f9423b3882fe86629419d0c6419c94f0",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "6394b8f8fa0f68a024a406c296f56155ca4b3eb9",
+    "alternate.js": "59c70781345b3c1820945ef6a5d333ecaa5400ec",
+    "alternate-rows.json": "374049f2ea46ed7eaa648dbfabd2b0d3a13db33f",
+    "fresh-source.json": "d7b1345e287225f5c8a58ab5860b0913021957a5"
+  },
+  "authorReplaySeconds": 10.538,
+  "thresholds": [
+    119359,
+    240971,
+    202328
+  ],
+  "scope": "finite-cut compatible line-graph LU stabilizer hull, no phase or energy"
+}

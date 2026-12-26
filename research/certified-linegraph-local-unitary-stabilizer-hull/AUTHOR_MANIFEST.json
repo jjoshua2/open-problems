@@ -1,0 +1,27 @@
+{
+  "status": "author exact cold replay PASS; independent audit pending",
+  "scope": "three actual spin-half compatible finite-cut TDL local-unitary stabilizer convex hull exclusions, physical/synthesis only",
+  "priorStarLog": "0a616ce9fb3b9eddbccba18ae0c3a55ccb7b62bb",
+  "coldReplay": true,
+  "thresholdsMicro": [
+    {
+      "id": "Heisenberg/kagome_inf",
+      "T": "119359"
+    },
+    {
+      "id": "Heisenberg/checkerboard_inf",
+      "T": "240971"
+    },
+    {
+      "id": "Heisenberg/crossedruby_inf",
+      "T": "202328"
+    }
+  ],
+  "files": {
+    "README.md": "bf67de4b1ce5132a189554e3ec927761ba7629d9",
+    "verify.js": "36722a841ad4cbe234e4027fc995c6b0dbf02268",
+    "rows.json": "758ea28f6165ac00ddb8bc62b4d8eb33cf3d0f7e",
+    "star-receipt.json": "b8333793c5455fe44502b06c9d43e68e06452afb",
+    "source.json": "ea3415d92f26d83de121e313a4cae9ce3cd37d49"
+  }
+}
