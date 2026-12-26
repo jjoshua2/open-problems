@@ -1,0 +1,26 @@
+{
+  "status": "author hosted exact pending independent audit",
+  "files": {
+    "README.md": "b66be973ed092a5c308e2fe1d7b37d0636195be9",
+    "verify.js": "59ba2762a864e21deb60d5534f2d300b6ad8d96c",
+    "source-readbacks.json": "23093af3ca2cfaf59e65994e4676e9332b4f77b7",
+    "anchors.json": "fdf09ed2cc082d52cf9a6cae4ba59d3d7dce9ec5",
+    "anchor-readbacks.json": "8c67a695d1af20a436e90538374b3a745ed333b9",
+    "rows.json": "90bcd89f6155b7162efb728c15cf05883d1852cf",
+    "summary.json": "c9afb09c6eb7fd856bfdcd2d669530b5ee3c8595",
+    "replay.log": "b2715027df812bef3486d736daf07a8b83cc5232"
+  },
+  "inputs": {
+    "prior-thermal.json": "5febaf80ce76549546d7719f3d52bc6db2a5cf3c",
+    "model-0.json": "d60e5a3202cb4079fd17702aeb5aceb240b31aca",
+    "model-1.json": "d37f83898add0fe92766b8534ea7366b47e8f201",
+    "model-2.json": "7af2cb78475c57c189358ab446f0388fe6e42135",
+    "model-3.json": "da93af8359b2d3854183a80accd45631d894abd6"
+  },
+  "dependencies": {
+    "squeezingAuthor": "77fe63d78d8f2f8f90e7d3aa893040e28578668d",
+    "squeezingPeer": "2d4cba2d54038830dcfa7d5fc54eb141a3c6af01",
+    "priorThermalPeer": "33a8fa49e1ac0c690eb54abc48441c357d18a021"
+  },
+  "scope": "full oscillator canonical actual compatible TDL 4 uniform cold occupation reserve, 14 named; bounded trace distance to positive coherent mixture and literal centered non-vacuum probability, no phase/energy"
+}

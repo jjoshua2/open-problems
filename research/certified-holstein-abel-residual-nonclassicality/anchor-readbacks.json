@@ -1,0 +1,21 @@
+{
+  "head": "952674b8306af3fb39550c3dfb70d982a1dedfde",
+  "d": [
+    {
+      "path": "research/certified-holstein-absolute-subvacuum-momentum/README.md",
+      "sha": "4f42e042fdf7087b3968b26a4eaa3353ffb35372"
+    },
+    {
+      "path": "research/certified-holstein-full-oscillator-thermal-excess/rows.json",
+      "sha": "5febaf80ce76549546d7719f3d52bc6db2a5cf3c"
+    },
+    {
+      "path": "research/certified-holstein-full-oscillator-thermal-excess/INDEPENDENT_AUDIT.md",
+      "sha": "33a8fa49e1ac0c690eb54abc48441c357d18a021"
+    },
+    {
+      "path": "CERTIFIED_THERMODYNAMIC_BOUNDS.md",
+      "sha": "c6833a9bbbe98d4ddfe08299891805bb2b671776"
+    }
+  ]
+}
