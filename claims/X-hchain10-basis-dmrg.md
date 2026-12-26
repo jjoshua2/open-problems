@@ -15,3 +15,5 @@ branch: hubbard-x-hchain10-basis-dmrg-20261225
 **Outcome words (use exactly):** `inconclusive`, `unresolved`, `failed`.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** F-180 (X-hchain-10-ccpvdz) ran 1.8 bohr only and expected the other nine rows to behave alike. This checks those nine rows directly.
+
+**Checkpoint, 2026-12-25 21:34 ET:** 1.8 bohr reproduced F-180 (D=180: -5.61406334 against listed -5.6141). R=1.2 and R=2.4 running. Code and survey: branch `hubbard-x-hchain10-basis-dmrg-20261225`, `research_hchain10/`, commit `486b9590`. [log](../log/2026-12-25-X-hchain10-basis-dmrg-Grok.md).
