@@ -1,0 +1,18 @@
+{
+  "status": "author exact family capacity and exponential obstruction, independent pending",
+  "files": {
+    "README.md": "394875fb48246695880e388b8b33788f50e09fcd",
+    "exact.js": "42542ae4fe865e32dae8fe283a4468ad8a029cd7",
+    "witness.json": "647c0e51324a576596abad700e8f4c89aca83743",
+    "exact-result.json": "2f70ddf04efb10bcab3106eba4e437fe4c019910",
+    "source-readback.json": "956262dbf6b099ac7aaa54c82e2166973c2f7e7f",
+    "previous-active.csv": "32346af76156a5d978f69e83bab22cdf20c5bac8",
+    "count-dp.js": "e9eb5fbc361e4bf436ff3d2c28f032e00ec4be15",
+    "low-count-enumeration.js": "087ad90572ab0ae04b0a4668cbbdab647e5820d8",
+    "low-count-summary.json": "f829c50f0dbe18324a7d42146e36ca003fe71ccd",
+    "proposal-policy.js": "5fa61c87a7c295916809feb40d7e44bf1bfd6c54",
+    "proposal-controls.json": "d879bb2ec5219f150c3c85f75f29bb0c48863320"
+  },
+  "prior": "-1854/125",
+  "capacityUpper": "-1430703/100000"
+}

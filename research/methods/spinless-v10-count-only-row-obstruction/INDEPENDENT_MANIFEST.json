@@ -1,0 +1,11 @@
+{
+  "status": "Independent hosted PASS",
+  "author": "495df31846f27e27b3a21693317396a06bd503b6",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "6dd16e8f88c3616a5cef839ee7ca03dcb4f500a6",
+    "alternate.js": "8372c0ca797f6e9f18458e76f5e558b11955b7eb",
+    "independent-output.json": "ca870f9c31117ca27af8bee1439c3acc411e5237",
+    "source-readbacks.json": "fcba87a4102f7a8d08bba26778f83415e558dc08"
+  },
+  "scope": "exponential family obstruction, arbitrary count-only lower certificate ceiling, no actual energy bound or phase"
+}
