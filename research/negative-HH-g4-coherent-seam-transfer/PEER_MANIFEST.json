@@ -1,0 +1,18 @@
+{
+  "status": "independent exact PASS, negative transfer only",
+  "author": "ae81beab3c28a070db7d9028a1893f7f8ea9baec",
+  "refs": {
+    "audit.md": "6344cccf0ab8cda741fb41f42efd9c040431c4f4",
+    "alternate-matrices.js": "b107cfd52c925eb3b29cd6bfac134fb71145ae49",
+    "alternate-intervals.js": "11c7f0299b766c67a0bb758c9c032a44b675d486",
+    "alternate-results.json": "fa4ab5617475193aa4fb44f9ecd58b51bf30d5fd",
+    "sources.json": "ae64c874dcbf7bc4242e48c7c5c8978ecd6ee2b8"
+  },
+  "counts": {
+    "actualMatrices": 96,
+    "heldout": 48,
+    "sourceReads": 6,
+    "firstOrderRows": 102,
+    "physicalNonwins": 3
+  }
+}
