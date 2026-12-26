@@ -1,0 +1,109 @@
+[
+  {
+    "scale": 32768,
+    "shift": 195,
+    "output": {
+      "status": "nonpositive-residual",
+      "kk": 1,
+      "margin": -50737958,
+      "row": 462,
+      "min": 11.679668887257847,
+      "max": 236546,
+      "maxErr": 16,
+      "completed": []
+    }
+  },
+  {
+    "scale": 131072,
+    "shift": 195,
+    "output": {
+      "status": "nonpositive-proposal",
+      "kk": 5,
+      "i": 894,
+      "r": -4.5955884644796186,
+      "completed": [
+        {
+          "kk": 1,
+          "M": 924,
+          "nr": 11228,
+          "minProposalPivot": 11.679668887257847,
+          "maxFactor": 946185,
+          "maxErr": 16,
+          "minResidual": 186933203,
+          "row": 461,
+          "denominator": 17179869184,
+          "shift8quarter": 195
+        },
+        {
+          "kk": 3,
+          "M": 924,
+          "nr": 11228,
+          "minProposalPivot": 11.670519727549404,
+          "maxFactor": 876264,
+          "maxErr": 0,
+          "minResidual": 194412060,
+          "row": 466,
+          "denominator": 17179869184,
+          "shift8quarter": 195
+        }
+      ]
+    }
+  },
+  {
+    "scale": 131072,
+    "shift": 196,
+    "output": {
+      "status": "PASS",
+      "N": 5544,
+      "M": 924,
+      "Q": 462,
+      "orbits": 924,
+      "translations": 5544,
+      "conjugate": [
+        1,
+        3,
+        5
+      ],
+      "sqrtFloor": 1816186,
+      "sqrtDen": 1048576,
+      "blocks": [
+        {
+          "kk": 1,
+          "M": 924,
+          "nr": 11228,
+          "minProposalPivot": 12.069009751642927,
+          "maxFactor": 948478,
+          "maxErr": 16,
+          "minResidual": 189098303,
+          "row": 463,
+          "denominator": 17179869184,
+          "shift8quarter": 196
+        },
+        {
+          "kk": 3,
+          "M": 924,
+          "nr": 11228,
+          "minProposalPivot": 12.07004290888909,
+          "maxFactor": 878713,
+          "maxErr": 0,
+          "minResidual": 189068340,
+          "row": 468,
+          "denominator": 17179869184,
+          "shift8quarter": 196
+        },
+        {
+          "kk": 5,
+          "M": 924,
+          "nr": 11228,
+          "minProposalPivot": 11.50661079414618,
+          "maxFactor": 878713,
+          "maxErr": 16,
+          "minResidual": 192717808,
+          "row": 474,
+          "denominator": 17179869184,
+          "shift8quarter": 196
+        }
+      ]
+    }
+  }
+]

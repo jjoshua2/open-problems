@@ -1,0 +1,58 @@
+{
+  "0": [
+    {
+      "found": false
+    },
+    {
+      "found": false
+    }
+  ],
+  "1": [
+    {
+      "sha": "3ba5db7c2c9522f2d20d05a3d3863027cc6de098",
+      "found": true,
+      "params": {
+        "t": 1,
+        "J": 0.5,
+        "N_up": 9,
+        "N_dn": 8,
+        "nn_term": true
+      }
+    },
+    {
+      "sha": "3ba5db7c2c9522f2d20d05a3d3863027cc6de098",
+      "found": true,
+      "params": {
+        "t": 1,
+        "J": 0.5,
+        "N_up": 9,
+        "N_dn": 8,
+        "nn_term": true
+      }
+    }
+  ],
+  "2": [
+    {
+      "sha": "f4577febed74d0841b9dcf6b06b3437c5a661393",
+      "found": true,
+      "params": {
+        "t": 1,
+        "J": 0.5,
+        "N_up": 8,
+        "N_dn": 8,
+        "nn_term": true
+      }
+    },
+    {
+      "sha": "f4577febed74d0841b9dcf6b06b3437c5a661393",
+      "found": true,
+      "params": {
+        "t": 1,
+        "J": 0.5,
+        "N_up": 8,
+        "N_dn": 8,
+        "nn_term": true
+      }
+    }
+  ]
+}

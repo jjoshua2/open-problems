@@ -1,0 +1,19 @@
+{
+  "localH0": "-4866210555007",
+  "localH1Shift12": "-6109375000000",
+  "residual": "187238268",
+  "residualDen": "137438953472",
+  "localH1ResidualFloor12": "-6108012662299",
+  "globalCases": [
+    "-10974223217306",
+    "-10966025324598"
+  ],
+  "selectedGlobalLower12": "-10974223217306",
+  "gain12": "108596782694",
+  "updatedBindingUpper12": "996932957495",
+  "missingH1TargetNumerator": "-20951513477117",
+  "missingH1GapNumerator": "996932957495",
+  "missingH1GapDenominator": "2000000000000",
+  "bindingLower12": "-1043616333343",
+  "familyCeiling12": "-10914991749254"
+}

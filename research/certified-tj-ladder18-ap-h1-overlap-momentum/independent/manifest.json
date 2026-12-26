@@ -1,0 +1,12 @@
+{
+  "status": "independent PASS",
+  "author": "e980bf1b4d053e52c5802039c00625cd62a5f06e",
+  "audit": "9e80e2fb0b63256c7e12734ba7184953b341fcdf",
+  "alternateMomentum": "a7f9964b40075d7b377c9e0674ae3993afd91e7b",
+  "alternateH0": "32793467a9ed2654eabba49d5d9f84be63563bbb",
+  "alternateAffine": "f5acbfccec31c0b3d16befd2887342bb418d780b",
+  "rows": "3db56af6ccb9f5eb623c0ba1429f4990fecba89e",
+  "sources": "4e4ab645c051c8019638bc82f34f13dbcc77ab96",
+  "lower": "-10974223217306/1000000000000",
+  "scope": "actual finite one-hole lower; binding sign unresolved; particular scalar-shift family ceiling only"
+}

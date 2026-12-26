@@ -1,0 +1,17 @@
+{
+  "lower": {
+    "sha": "4353ad195d89d58cd38b7ec916e514637caa39f9",
+    "lines": [
+      "tJ/ladder-3x6_18_A_h1_J0.5,-554141/900000,-554141/50000,-0.6157122222222222,-11.08282,18,TJ-FULLWIDTH-LADDER-NULL,ready; strict independently verified finite full-width ladder lower,Exact finite full-width periodic and antiperiodic t-J ladder lower improvements,7262,2,dea37098a89e493f45e4870a8c48c59180bf102f,https://github.com/jjoshua2/open-problems/blob/91cdca1e498b674f4048ea2bc85c007de93cd600/CERTIFIED_LOWER_BOUNDS.md#L7262",
+      "tJ/ladder-3x6_18_A_h2_J0.5,-788/1125,-1576/125,-0.7004444444444444,-12.608,18,TJ-FULLWIDTH-LADDER-NULL,ready; strict independently verified finite full-width ladder lower,Exact finite full-width periodic and antiperiodic t-J ladder lower improvements,7263,2,dea37098a89e493f45e4870a8c48c59180bf102f,https://github.com/jjoshua2/open-problems/blob/91cdca1e498b674f4048ea2bc85c007de93cd600/CERTIFIED_LOWER_BOUNDS.md#L7263"
+    ]
+  },
+  "upper": {
+    "sha": "ceeabe17c8cfbc6169073bbf01c48ba167b17e56",
+    "lines": [
+      "| tJ/ladder-3x6_18_A_h2_J0.5 historical | −629931930796/1000000000000 (outward) | −11338774754340/1000000000000 total (outward) | Exact normalized two 3×3 fixed4+4 seeds with both physical seam responses, all30 bonds incl3 negative wrap AP hoppings and full exchange/density/cross terms. Restricted 7D interval [−11.338774755,−11.338774754340] total within named span only; product−10.833098325872, equal−11.333711500161. | Nominal ED−11.8068 stronger (solved instance; no record). | [Independent exact proof](research/certified-tj-ladder18-ap-distance-seam/independent/INDEPENDENT_AUDIT.md) |",
+      "| tJ/ladder-3x6_18_A_h2_J0.5 | −650460728246/1000000000000 (outward) | −11708293108435/1000000000000 total (outward) | Full fixed 8↑8↓ projected 1,969,110-state exact signed CAR integer Krylov variational span, 6 directions; restricted interval [−11.708293109000,−11.708293108435] only. Improves prior exact total by .369518354095; source AP along legs, open width, 30 bonds including 3 negative hopping wraps. | Nominal ED−11.8068 stronger, no nominal record. | [Independent exact proof](research/certified-tj-ladder18-ap-krylov-distance/independent/INDEPENDENT_AUDIT.md) |"
+    ]
+  },
+  "precedingAuthor": "542159b3d51523cd4c161524836f3248c776da9a"
+}

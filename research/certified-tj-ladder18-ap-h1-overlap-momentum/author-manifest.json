@@ -1,0 +1,17 @@
+{
+  "scope": "strict actual finite h1 lower, full AP momentum PSD and scalar-shift family ceiling; binding sign unresolved, peer pending",
+  "files": {
+    "README.md": "fe1445d2d14ae72a4447030f18ce4cede826165d",
+    "momentum.js": "28b0c3c577f303f574481ec113b747c83d7308f0",
+    "momentum-output.json": "e4580c92173d9702b2372173941a4bfbdcaec51a",
+    "momentum-controls.json": "b9aec3220dbebed23f52660c320a4d6e77e5b8f6",
+    "h0-proposal.js": "e445f145fe9aefedc18a383c6760efc63ee509ee",
+    "h0-verify.js": "e6668d4784a793d94f06318ccba742065f8f87f9",
+    "h0-weights.json": "0f3e5303e84d0b6cccb8b71c328e3154ea3dd9a4",
+    "affine-screen.js": "3b58f7eab60eef1b7bb516ae03b9140957901443",
+    "affine-screen-output.json": "00395d9a74a6d037be4ff70d90f96b2ef8feae5e",
+    "assembled-exact.json": "bdff0e615f0d45bc3ed997396444e65adf406a12",
+    "source-readback.json": "a9a805f65203093e134c0056d9a45de1f6a07dd0",
+    "prior-active-anchors.json": "b3e9d3084a2137321832a55a82b18cfa60eb92ed"
+  }
+}

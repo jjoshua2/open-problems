@@ -1,0 +1,82 @@
+{
+  "official": [
+    {
+      "h": 0,
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": null,
+      "params": null
+    },
+    {
+      "h": 0,
+      "ref": "main",
+      "sha": null,
+      "params": null
+    },
+    {
+      "h": 1,
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "3ba5db7c2c9522f2d20d05a3d3863027cc6de098",
+      "params": {
+        "t": 1,
+        "J": 0.5,
+        "N_up": 9,
+        "N_dn": 8,
+        "nn_term": true
+      }
+    },
+    {
+      "h": 1,
+      "ref": "main",
+      "sha": "3ba5db7c2c9522f2d20d05a3d3863027cc6de098",
+      "params": {
+        "t": 1,
+        "J": 0.5,
+        "N_up": 9,
+        "N_dn": 8,
+        "nn_term": true
+      }
+    },
+    {
+      "h": 2,
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "f4577febed74d0841b9dcf6b06b3437c5a661393",
+      "params": {
+        "t": 1,
+        "J": 0.5,
+        "N_up": 8,
+        "N_dn": 8,
+        "nn_term": true
+      }
+    },
+    {
+      "h": 2,
+      "ref": "main",
+      "sha": "f4577febed74d0841b9dcf6b06b3437c5a661393",
+      "params": {
+        "t": 1,
+        "J": 0.5,
+        "N_up": 8,
+        "N_dn": 8,
+        "nn_term": true
+      }
+    }
+  ],
+  "active": {
+    "BEST_CERTIFIED_LOWER_BOUNDS.csv": {
+      "sha": "78e31dc30fb949eac193e6fc25e8dd90740b6648",
+      "lines": [
+        "tJ/ladder-3x6_18_A_h1_J0.5,-554141/900000,-554141/50000,-0.6157122222222222,-11.08282,18,TJ-FULLWIDTH-LADDER-NULL,ready; strict independently verified finite full-width ladder lower,Exact finite full-width periodic and antiperiodic t-J ladder lower improvements,7262,2,6625cf381a9199df0d746ed9586450e06dcd447d,https://github.com/jjoshua2/open-problems/blob/67e2ccfbfe2c0e01e13548f240bc532053dec1b9/CERTIFIED_LOWER_BOUNDS.md#L7262",
+        "tJ/ladder-3x6_18_A_h2_J0.5,-788/1125,-1576/125,-0.7004444444444444,-12.608,18,TJ-FULLWIDTH-LADDER-NULL,ready; strict independently verified finite full-width ladder lower,Exact finite full-width periodic and antiperiodic t-J ladder lower improvements,7263,2,6625cf381a9199df0d746ed9586450e06dcd447d,https://github.com/jjoshua2/open-problems/blob/67e2ccfbfe2c0e01e13548f240bc532053dec1b9/CERTIFIED_LOWER_BOUNDS.md#L7263"
+      ]
+    },
+    "CERTIFIED_FINITE_VARIATIONAL_UPPERS.md": {
+      "sha": "8defedd08492dfd1b4aa6e71fc722c32e34cd354",
+      "lines": [
+        "| tJ/ladder-3x6_18_A_h2_J0.5 historical | −629931930796/1000000000000 (outward) | −11338774754340/1000000000000 total (outward) | Exact normalized two 3×3 fixed4+4 seeds with both physical seam responses, all30 bonds incl3 negative wrap AP hoppings and full exchange/density/cross terms. Restricted 7D interval [−11.338774755,−11.338774754340] total within named span only; product−10.833098325872, equal−11.333711500161. | Nominal ED−11.8068 stronger (solved instance; no record). | [Independent exact proof](research/certified-tj-ladder18-ap-distance-seam/independent/INDEPENDENT_AUDIT.md) |",
+        "| tJ/ladder-3x6_18_A_h2_J0.5 | −650460728246/1000000000000 (outward) | −11708293108435/1000000000000 total (outward) | Full fixed 8↑8↓ projected 1,969,110-state exact signed CAR integer Krylov variational span, 6 directions; restricted interval [−11.708293109000,−11.708293108435] only. Improves prior exact total by .369518354095; source AP along legs, open width, 30 bonds including 3 negative hopping wraps. | Nominal ED−11.8068 stronger, no nominal record. | [Independent exact proof](research/certified-tj-ladder18-ap-krylov-distance/independent/INDEPENDENT_AUDIT.md) |",
+        "| tJ/ladder-3x6_18_A_h1_J0.5 | −577989002031/1000000000000 (outward) | −10403802036570/1000000000000 total (outward) | Full fixed9↑8↓ projected 437580-state exact signed integer Rayleigh (200 iterations only proposal, no eigenvalue claim); exact total −4119390065109067/395950446829820, 30 actual bonds incl3 negative AP wrap hoppings. First dedicated deterministic upper here, no binding sign. | Nominal ED−10.40757 stronger; no nominal record. | [Independent exact proof](research/certified-tj-ladder18-ap-binding-diagnostic/independent/INDEPENDENT_AUDIT.md) |"
+      ]
+    }
+  },
+  "priorBindingAudit": "67b3a24e3abf66afdf5a00e3016f8ef770df6286"
+}

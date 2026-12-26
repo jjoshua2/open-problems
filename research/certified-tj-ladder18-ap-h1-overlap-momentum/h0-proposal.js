@@ -1,0 +1,5 @@
+function h0(){
+let pc=x=>{let n=0;while(x){x&=x-1;n++}return n},state=[],rank=new Int32Array(4096).fill(-1),E=[];for(let x=0;x<6;x++)for(let y=0;y<2;y++)E.push([(1<<(2*x+y))|(1<<(2*((x+1)%6)+y)),y?1:2]);for(let x=0;x<6;x++)E.push([3<<(2*x),2]);for(let x=0;x<4096;x++)if(pc(x)===6){rank[x]=state.length;state.push(x)}let N=state.length,w=new Float64Array(N).fill(1),v=new Float64Array(N);
+for(let k=0;k<400;k++){let m=0;for(let i=0;i<N;i++){let x=state[i],s=0;for(let [e,a] of E)if((x&e)!==0&&(x&e)!==e)s+=a*(w[i]+w[rank[x^e]]);v[i]=s;m=Math.max(m,s)}for(let i=0;i<N;i++)v[i]/=m;[w,v]=[v,w]}
+let q=Array.from(w,x=>BigInt(Math.max(1,Math.round(x*1e12)))),hi=0n,hd=1n,num=0n,den=0n;for(let i=0;i<N;i++){let x=state[i],s=0n;for(let[e,a]of E)if((x&e)!==0&&(x&e)!==e)s+=BigInt(a)*(q[i]+q[rank[x^e]]);if(s*hd>hi*q[i]){hi=s;hd=q[i]}num-=s*q[i];den+=8n*q[i]*q[i]}let S=10n**12n;return {N,weights:q.map(String),ratio:[String(hi),String(hd)],num:String(num),den:String(den),lower12:String(-((hi*S+8n*hd-1n)/(8n*hd))),upper12:String(num*S/den)};
+}module.exports=h0;

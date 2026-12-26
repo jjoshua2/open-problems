@@ -1,0 +1,54 @@
+{
+  "seconds": 69.126,
+  "status": "PASS",
+  "N": 5544,
+  "M": 924,
+  "Q": 462,
+  "orbits": 924,
+  "translations": 5544,
+  "conjugate": [
+    1,
+    3,
+    5
+  ],
+  "sqrtFloor": 1816186,
+  "sqrtDen": 1048576,
+  "blocks": [
+    {
+      "kk": 1,
+      "M": 924,
+      "nr": 11228,
+      "minProposalPivot": 11.875547253266662,
+      "maxFactor": 947332,
+      "maxErr": 16,
+      "minResidual": 187238268,
+      "row": 464,
+      "denominator": 17179869184,
+      "shift8quarter": 195.5
+    },
+    {
+      "kk": 3,
+      "M": 924,
+      "nr": 11228,
+      "minProposalPivot": 11.871962213769992,
+      "maxFactor": 877490,
+      "maxErr": 0,
+      "minResidual": 192570417,
+      "row": 462,
+      "denominator": 17179869184,
+      "shift8quarter": 195.5
+    },
+    {
+      "kk": 5,
+      "M": 924,
+      "nr": 11228,
+      "minProposalPivot": 11.260269579419973,
+      "maxFactor": 877490,
+      "maxErr": 16,
+      "minResidual": 192305463,
+      "row": 462,
+      "denominator": 17179869184,
+      "shift8quarter": 195.5
+    }
+  ]
+}

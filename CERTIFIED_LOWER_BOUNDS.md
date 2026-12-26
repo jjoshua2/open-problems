@@ -7594,3 +7594,12 @@ Exact full continuum dilation at fixed neutral H chain length, unit geometry and
 | Molecule/AlH-R3.11389_q0_s0_none_bfd | -9878132698111643187766124747/6617708391241566800000000000 Ha/e | -9878132698111643187766124747/1654427097810391700000000000 | MOLECULE-ALH-BE-DONOR-TRANSFER | ready; independently audited full continuum fixed species; named scalar ECP only |
 | Molecule/AlH-R3.11389_q0_s0_none_ccecp | -5596050600998506780178949111/3308854195620783400000000000 Ha/e | -5596050600998506780178949111/827213548905195850000000000 | MOLECULE-ALH-BE-DONOR-TRANSFER | ready; independently audited full continuum fixed species; named scalar ECP only |
 | Molecule/AlH-R3.11389_q0_s0_none_stu | -86522674462787058378717902923/59559375521174101200000000000 Ha/e | -86522674462787058378717902923/14889843880293525300000000000 | MOLECULE-ALH-BE-DONOR-TRANSFER | ready; independently audited full continuum fixed species; named scalar ECP only |
+
+
+## Exact one-hole AP 3×6 t-J full-length overlapping strip momentum lower
+
+[Proof](research/certified-tj-ladder18-ap-h1-overlap-momentum/README.md), [independent audit](research/certified-tj-ladder18-ap-h1-overlap-momentum/independent/audit.md). Actual AP3×6 fixed9+8 one hole J/t=.5, 30 bonds incl3 negative wraps. Two overlapping full-length width2 strips, center bond half weights, one center-hole shift δ=−5/8, exact assembly min(L0+L1,2L1−2δ). Signed CAR orbit translation T^6=−I; all5544 columns independently commute, three924-dimensional complex positive blocks and conjugates cover all. Full h0 924 exact row check, minimum integer residual187238268/2^34 and exact sqrt enclosure. New total lower **−10.974223217306**, gain .108596782694 over−11.08282, nominal ED−10.40757 stronger. Nine affine exact controls give ceiling−10.914991749254 for this scalar-shift independent-minima family only; conditional on held energy anchors, cannot establish negative binding sign via that family. Previously pending auxiliary E0 and h1 upper now independently registered; same h2 bounds, exact finite B interval [−1.043616333343,+.996932957495], sign unresolved. h0 auxiliary not actual benchmark; no TDL, phase, superconductivity, full ground exact or nominal record. Preserve coarse-scale residual and stronger shift numerical nonwins.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| tJ/ladder-3x6_18_A_h1_J0.5 | -5487111608653/9000000000000 | -5487111608653/500000000000 | TJ-AP-LADDER18-H1-OVERLAP-MOMENTUM | ready; strict independently audited finite lower |

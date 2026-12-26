@@ -1,0 +1,4 @@
+function verify(q){
+const s=[],ix=new Int32Array(4096).fill(-1);for(let i=0;i<4096;i++){let p=0;for(let j=i;j;j&=j-1)p++;if(p===6){ix[i]=s.length;s.push(i)}}if(q.length!==s.length||s.length!==924)throw Error('dimension');q=q.map(BigInt);if(q.some(x=>x<=0n))throw Error('positive');let E=[];for(let a=0;a<12;a++)for(let b=a+1;b<12;b++){let x=Math.floor(a/2),y=Math.floor(b/2),u=a%2,v=b%2;if(x===y&&v-u===1)E.push([(1<<a)|(1<<b),2]);if(u===v&&[1,5].includes(y-x))E.push([(1<<a)|(1<<b),u?1:2])}
+if(E.length!==18)throw Error('geometry');let hi=0n,hd=1n,num=0n,den=0n;for(let i=0;i<s.length;i++){let z=0n;for(let [e,w] of E)if((s[i]&e)!==0&&(s[i]&e)!==e)z+=BigInt(w)*(q[i]+q[ix[s[i]^e]]);num-=q[i]*z;den+=8n*q[i]*q[i];if(z*hd>hi*q[i]){hi=z;hd=q[i]}}const S=10n**12n;return {N:s.length,ratio:[String(hi),String(hd)],num:String(num),den:String(den),lower12:String(-((hi*S+8n*hd-1n)/(8n*hd))),upper12:String(num*S/den)};
+}module.exports=verify;
