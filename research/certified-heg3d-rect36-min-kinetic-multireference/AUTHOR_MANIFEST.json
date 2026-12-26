@@ -1,0 +1,15 @@
+{
+  "scope": "actual rectangle36 minimum-kinetic multireference absolute upper candidate, independent review pending",
+  "priorHF": "4703f8b8d477749d12788cb3dfa22e6226d05460",
+  "methodNegative": "1e7b37bb1fa1dd65accf2af21ea16c78d425dc3c",
+  "files": {
+    "README.md": "20eaa25622bea1497d43b054400a6e37a52cf204",
+    "min_kinetic.py": "f6a9f357c45dc02b6f5147b702ab1510692563ad",
+    "min_kinetic.log": "7389603504fc8978c6539105270732ab9f3f28b7",
+    "absolute.py": "9aa1d9a4ec3060e3f4ead8439b1d7173be8bb749",
+    "absolute.log": "f5d451c24665748ef9b2f3c069126912096b71bd",
+    "rows.json": "09d54d174f7e5f76ff4de42662464c6570811d4c",
+    "sources.json": "8b919d8ee5757c0086eaa3e6b4d8302282939c63",
+    "anchors.json": "689f0b531fa9423996c47039ed7ba32a181082a9"
+  }
+}

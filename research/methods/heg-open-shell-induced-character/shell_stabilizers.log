@@ -1,0 +1,10 @@
+bcc group 48 subgroups 98
+bcc 27 shell 6 lower 19 shell_size 24 fill 8 full_orbit_sizes [24] max_spatial_stab 16 lex_stab 2 chosen_momentum (0, 0, 0) character Counter({-1: 8, 1: 8})
+bcc 32 shell 6 lower 19 shell_size 24 fill 13 full_orbit_sizes [24] max_spatial_stab 2 lex_stab 1 chosen_momentum (-12, -2, 2) character Counter({-1: 1, 1: 1})
+bcc 64 shell 10 lower 55 shell_size 24 fill 9 full_orbit_sizes [24] max_spatial_stab 3 lex_stab 1 chosen_momentum (-8, 8, -8) character Counter({1: 3})
+bcc 108 shell 14 lower 87 shell_size 48 fill 21 full_orbit_sizes [48] max_spatial_stab 3 lex_stab 1 chosen_momentum (-20, 20, -20) character Counter({1: 3})
+bcc 216 shell 22 lower 201 shell_size 24 fill 15 full_orbit_sizes [24] max_spatial_stab 6 lex_stab 2 chosen_momentum (-4, 4, -4) character Counter({1: 6})
+bcc 256 shell 26 lower 249 shell_size 72 fill 7 full_orbit_sizes [24, 48] max_spatial_stab 2 lex_stab 1 chosen_momentum (0, -7, -1) character Counter({-1: 1, 1: 1})
+bcc 512 shell 38 lower 459 shell_size 72 fill 53 full_orbit_sizes [24, 48] max_spatial_stab 2 lex_stab 1 chosen_momentum (-76, -4, 4) character Counter({1: 2})
+rect group 16 subgroups 35
+rect 18 shell 13 lower 11 shell_size 8 fill 7 full_orbit_sizes [8] max_spatial_stab 2 lex_stab 2 chosen_momentum (0, -2, -3) character Counter({-1: 1, 1: 1})

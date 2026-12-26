@@ -1,0 +1,96 @@
+{
+  "bcc_ids": [
+    "HEG3D/bcc_216_P_108_108_100",
+    "HEG3D/bcc_216_P_108_108_125",
+    "HEG3D/bcc_216_P_108_108_80",
+    "HEG3D/bcc_216_P_108_108_90",
+    "HEG3D/bcc_216_P_216_0_100",
+    "HEG3D/bcc_216_P_216_0_125",
+    "HEG3D/bcc_216_P_216_0_80",
+    "HEG3D/bcc_216_P_216_0_90",
+    "HEG3D/bcc_27_P_27_0_10",
+    "HEG3D/bcc_27_P_27_0_30",
+    "HEG3D/bcc_27_P_27_0_50",
+    "HEG3D/bcc_27_P_27_0_70",
+    "HEG3D/bcc_27_P_27_0_90",
+    "HEG3D/bcc_512_P_256_256_100",
+    "HEG3D/bcc_512_P_256_256_125",
+    "HEG3D/bcc_512_P_256_256_80",
+    "HEG3D/bcc_512_P_256_256_90",
+    "HEG3D/bcc_512_P_512_0_100",
+    "HEG3D/bcc_512_P_512_0_125",
+    "HEG3D/bcc_512_P_512_0_80",
+    "HEG3D/bcc_512_P_512_0_90",
+    "HEG3D/bcc_64_P_32_32_100",
+    "HEG3D/bcc_64_P_32_32_125",
+    "HEG3D/bcc_64_P_32_32_80",
+    "HEG3D/bcc_64_P_32_32_90",
+    "HEG3D/bcc_64_P_64_0_100",
+    "HEG3D/bcc_64_P_64_0_125",
+    "HEG3D/bcc_64_P_64_0_80",
+    "HEG3D/bcc_64_P_64_0_90"
+  ],
+  "rect": [
+    {
+      "id": "HEG3D/rect-3x3x2_36_P_18_18_10",
+      "sha": "949b834b26d31b0a19edad92c56fa493123f5d2b",
+      "reason": "noncubic rectangular geometry not transferred"
+    },
+    {
+      "id": "HEG3D/rect-3x3x2_36_P_18_18_100",
+      "sha": "f9dd6f7cbd2e6380fe3dcc71eb52cb4664f4692e",
+      "reason": "noncubic rectangular geometry not transferred"
+    },
+    {
+      "id": "HEG3D/rect-3x3x2_36_P_18_18_30",
+      "sha": "7eeb5abb05eef6be9d2a35c31851fc9a98885247",
+      "reason": "noncubic rectangular geometry not transferred"
+    },
+    {
+      "id": "HEG3D/rect-3x3x2_36_P_18_18_50",
+      "sha": "7bbf7eb082c989bbe3faf1395779d528ce9e0bbd",
+      "reason": "noncubic rectangular geometry not transferred"
+    },
+    {
+      "id": "HEG3D/rect-3x3x2_36_P_18_18_80",
+      "sha": "92de696f5c1dbd5be40b1154e4521244e85fd666",
+      "reason": "noncubic rectangular geometry not transferred"
+    },
+    {
+      "id": "HEG3D/rect-3x3x2_36_P_18_18_86.6",
+      "sha": "3bfa896a829e784713b2730f08177b1e8b0a2f2d",
+      "reason": "noncubic rectangular geometry not transferred"
+    },
+    {
+      "id": "HEG3D/rect-3x3x2_36_P_18_18_86.7",
+      "sha": "3713f3cff837ec27a066ca3cfa249bc02689cee7",
+      "reason": "noncubic rectangular geometry not transferred"
+    },
+    {
+      "id": "HEG3D/rect-3x3x2_36_P_18_18_86.8",
+      "sha": "51c132fabfa56dd06dc28b971ae8495113ab92d6",
+      "reason": "noncubic rectangular geometry not transferred"
+    },
+    {
+      "id": "HEG3D/rect-3x3x2_36_P_18_18_86.9",
+      "sha": "bf7458b4e46668dfdcee726a2f412a3017edc1be",
+      "reason": "noncubic rectangular geometry not transferred"
+    },
+    {
+      "id": "HEG3D/rect-3x3x2_36_P_18_18_87",
+      "sha": "c4d647373106673859a70caa0c12d4cdfb5e1863",
+      "reason": "noncubic rectangular geometry not transferred"
+    },
+    {
+      "id": "HEG3D/rect-3x3x2_36_P_18_18_87.1",
+      "sha": "b9dd00bc7ae5fbcbc1cfdb954f6a3a86cb5dd76c",
+      "reason": "noncubic rectangular geometry not transferred"
+    }
+  ],
+  "deterministicBranches": [
+    "research/deterministic-fcc54-cid-20261224",
+    "research/deterministic-heg2d-cid-20261224",
+    "research/deterministic-heg-c25-20261224",
+    "research/deterministic-heg-cid-20261224"
+  ]
+}

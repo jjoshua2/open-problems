@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HEG3D/bcc_216_P_108_108_100",
+    "sha": "fe2e376548eeced5a1879f922a96e0253b9cc135",
+    "live": "fe2e376548eeced5a1879f922a96e0253b9cc135",
+    "n": 216,
+    "params": {
+      "N_up": 108,
+      "N_dn": 108,
+      "rs": 100,
+      "twist": "Gamma"
+    },
+    "lattice": "bcc",
+    "boundary": "P"
+  },
+  {
+    "id": "HEG3D/bcc_216_P_216_0_100",
+    "sha": "7c1182175685db896a24bbbac8bf5211a746472f",
+    "live": "7c1182175685db896a24bbbac8bf5211a746472f",
+    "n": 216,
+    "params": {
+      "N_up": 216,
+      "N_dn": 0,
+      "rs": 100,
+      "twist": "Gamma"
+    },
+    "lattice": "bcc",
+    "boundary": "P"
+  },
+  {
+    "id": "HEG3D/bcc_27_P_27_0_10",
+    "sha": "457c21bf746286b50476399e64c1625df17103aa",
+    "live": "457c21bf746286b50476399e64c1625df17103aa",
+    "n": 27,
+    "params": {
+      "N_up": 27,
+      "N_dn": 0,
+      "rs": 10,
+      "twist": "Gamma"
+    },
+    "lattice": "bcc",
+    "boundary": "P"
+  },
+  {
+    "id": "HEG3D/bcc_512_P_256_256_100",
+    "sha": "6ab45e4bb31d030a2be0452f701d7ee3ae2814a1",
+    "live": "6ab45e4bb31d030a2be0452f701d7ee3ae2814a1",
+    "n": 512,
+    "params": {
+      "N_up": 256,
+      "N_dn": 256,
+      "rs": 100,
+      "twist": "Gamma"
+    },
+    "lattice": "bcc",
+    "boundary": "P"
+  },
+  {
+    "id": "HEG3D/bcc_512_P_512_0_100",
+    "sha": "91846b69ff543e128630598f63f3bddb45af1e58",
+    "live": "91846b69ff543e128630598f63f3bddb45af1e58",
+    "n": 512,
+    "params": {
+      "N_up": 512,
+      "N_dn": 0,
+      "rs": 100,
+      "twist": "Gamma"
+    },
+    "lattice": "bcc",
+    "boundary": "P"
+  },
+  {
+    "id": "HEG3D/bcc_64_P_32_32_100",
+    "sha": "2e7a9996d588a4776a5c6e102e68101d4892d4ee",
+    "live": "2e7a9996d588a4776a5c6e102e68101d4892d4ee",
+    "n": 64,
+    "params": {
+      "N_up": 32,
+      "N_dn": 32,
+      "rs": 100,
+      "twist": "Gamma"
+    },
+    "lattice": "bcc",
+    "boundary": "P"
+  },
+  {
+    "id": "HEG3D/bcc_64_P_64_0_100",
+    "sha": "8fdbd64fb23787aedc4e505979f08888d9b10797",
+    "live": "8fdbd64fb23787aedc4e505979f08888d9b10797",
+    "n": 64,
+    "params": {
+      "N_up": 64,
+      "N_dn": 0,
+      "rs": 100,
+      "twist": "Gamma"
+    },
+    "lattice": "bcc",
+    "boundary": "P"
+  },
+  {
+    "id": "HEG3D/rect-3x3x2_36_P_18_18_10",
+    "sha": "949b834b26d31b0a19edad92c56fa493123f5d2b",
+    "live": "949b834b26d31b0a19edad92c56fa493123f5d2b",
+    "n": 36,
+    "params": {
+      "N_up": 18,
+      "N_dn": 18,
+      "rs": 10,
+      "twist": "Gamma"
+    },
+    "lattice": "rect-3x3x2",
+    "boundary": "P"
+  }
+]

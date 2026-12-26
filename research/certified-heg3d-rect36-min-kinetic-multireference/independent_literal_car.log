@@ -1,0 +1,6 @@
+full literal shell matrix 216 diag -843416993/31724550 blocks Counter({2: 12, 1: 8, 4: 6, 8: 1})
+character (0, 0, 0, 0) shift 8339/20592
+character (0, 0, 1, 1) shift 4531/20592
+character (1, 0, 0, 0) shift -3829/20592
+character (1, 0, 1, 1) shift -3893/20592
+PASS all389 exact nonnegative minors, only full P0 zero; 8 trace moments, saturating vector -755035241/28199600 all12 incompatible +12 deliberate bad character controls

@@ -1,0 +1,12 @@
+{
+  "scope": "method limitation plus tiny exact relative calibration; no active energy claim",
+  "files": {
+    "README.md": "cbeb2af6d715f9b857a06b0bef5362f09c8f5ef3",
+    "shell_stabilizers.py": "d9492f2abca570b7408ba535b74f6a0cce6537b1",
+    "shell_stabilizers.log": "c0c264c896c8d5edc66e3cb7208d63d09f157d94",
+    "rect_control.py": "083fd7c2e2640dc1e9acf69613b3728098fd35af",
+    "rect_control.log": "e2e0f02c5290a798cbcd3449a9abfbf92e7258f4",
+    "source_receipts.json": "b31d8b145a3f1889325bcc2e57423e67502fe36f",
+    "inventory.json": "26695dc154772a02ef3208ba13a913b746125b07"
+  }
+}

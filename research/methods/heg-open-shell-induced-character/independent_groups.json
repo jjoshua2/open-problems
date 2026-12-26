@@ -1,0 +1,122 @@
+[
+  {
+    "typ": "bcc",
+    "size": 48,
+    "subgroups": 98,
+    "out": [
+      {
+        "n": 27,
+        "m": 6,
+        "lower": 19,
+        "shell": 24,
+        "f": 8,
+        "all": [
+          24
+        ],
+        "full": false,
+        "max": 16,
+        "lex": 2
+      },
+      {
+        "n": 32,
+        "m": 6,
+        "lower": 19,
+        "shell": 24,
+        "f": 13,
+        "all": [
+          24
+        ],
+        "full": false,
+        "max": 2,
+        "lex": 1
+      },
+      {
+        "n": 64,
+        "m": 10,
+        "lower": 55,
+        "shell": 24,
+        "f": 9,
+        "all": [
+          24
+        ],
+        "full": false,
+        "max": 3,
+        "lex": 1
+      },
+      {
+        "n": 108,
+        "m": 14,
+        "lower": 87,
+        "shell": 48,
+        "f": 21,
+        "all": [
+          48
+        ],
+        "full": false,
+        "max": 3,
+        "lex": 1
+      },
+      {
+        "n": 216,
+        "m": 22,
+        "lower": 201,
+        "shell": 24,
+        "f": 15,
+        "all": [
+          24
+        ],
+        "full": false,
+        "max": 6,
+        "lex": 2
+      },
+      {
+        "n": 256,
+        "m": 26,
+        "lower": 249,
+        "shell": 72,
+        "f": 7,
+        "all": [
+          24,
+          48
+        ],
+        "full": false,
+        "max": 2,
+        "lex": 1
+      },
+      {
+        "n": 512,
+        "m": 38,
+        "lower": 459,
+        "shell": 72,
+        "f": 53,
+        "all": [
+          24,
+          48
+        ],
+        "full": false,
+        "max": 2,
+        "lex": 1
+      }
+    ]
+  },
+  {
+    "typ": "rect",
+    "size": 16,
+    "subgroups": 35,
+    "out": [
+      {
+        "n": 18,
+        "m": 13,
+        "lower": 11,
+        "shell": 8,
+        "f": 7,
+        "all": [
+          8
+        ],
+        "full": false,
+        "max": 2,
+        "lex": 2
+      }
+    ]
+  }
+]

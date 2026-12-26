@@ -1,0 +1,58 @@
+[
+  {
+    "id": "HEG3D/bcc_216_P_108_108_100",
+    "expected": "fe2e376548eeced5a1879f922a96e0253b9cc135",
+    "pin": "fe2e376548eeced5a1879f922a96e0253b9cc135",
+    "live": "fe2e376548eeced5a1879f922a96e0253b9cc135",
+    "actual": "{\n  \"model\": \"HEG3D\",\n  \"lattice\": \"bcc\",\n  \"n_sites\": 216,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"N_up\": 108,\n    \"N_dn\": 108,\n    \"rs\": 100,\n    \"twist\": \"Gamma\"\n  },\n  \"instance_id\": \"HEG3D/bcc_216_P_108_108_100\",\n  \"rows\": [\n    {\n      \"energy\": -1.65438072,\n      \"sigma\": 0.00001944,\n      \"energy_variance\": 0.0000129,\n      \"dof\": 216,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"SJ\",\n      \"method_detail\": \"antiferromagnetic bcc crystal\",\n      \"method_as_published\": \"VMC (Slater-Jastrow, antiferromagnetic bcc crystal, Supplemental Material)\",\n      \"family\": \"classic VMC\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Mater"
+  },
+  {
+    "id": "HEG3D/bcc_216_P_216_0_100",
+    "expected": "7c1182175685db896a24bbbac8bf5211a746472f",
+    "pin": "7c1182175685db896a24bbbac8bf5211a746472f",
+    "live": "7c1182175685db896a24bbbac8bf5211a746472f",
+    "actual": "{\n  \"model\": \"HEG3D\",\n  \"lattice\": \"bcc\",\n  \"n_sites\": 216,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"N_up\": 216,\n    \"N_dn\": 0,\n    \"rs\": 100,\n    \"twist\": \"Gamma\"\n  },\n  \"instance_id\": \"HEG3D/bcc_216_P_216_0_100\",\n  \"rows\": [\n    {\n      \"energy\": -1.6542144,\n      \"sigma\": 0.0000432,\n      \"energy_variance\": 0.0000125,\n      \"dof\": 216,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"SJ\",\n      \"method_detail\": \"ferromagnetic bcc crystal\",\n      \"method_as_published\": \"VMC (Slater-Jastrow, ferromagnetic bcc crystal, Supplemental Material)\",\n      \"family\": \"classic VMC\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)\",\n      \""
+  },
+  {
+    "id": "HEG3D/bcc_27_P_27_0_10",
+    "expected": "457c21bf746286b50476399e64c1625df17103aa",
+    "pin": "457c21bf746286b50476399e64c1625df17103aa",
+    "live": "457c21bf746286b50476399e64c1625df17103aa",
+    "actual": "{\n  \"model\": \"HEG3D\",\n  \"lattice\": \"bcc\",\n  \"n_sites\": 27,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"N_up\": 27,\n    \"N_dn\": 0,\n    \"rs\": 10,\n    \"twist\": \"Gamma\"\n  },\n  \"instance_id\": \"HEG3D/bcc_27_P_27_0_10\",\n  \"rows\": [\n    {\n      \"energy\": -1.35864,\n      \"sigma\": 0.000135,\n      \"energy_variance\": null,\n      \"dof\": 27,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"16 dense determinants, 4 layers 512/64\",\n      \"method_as_published\": \"FermiNet (16 dense determinants)\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"G. Cassella, H. Sutterud, S. Azadi, N. D. Drummond, D. Pfau, J. S. Spencer & W. M. C. Foulkes, Discovering Quantum Phase Transitions with Fermionic Neural Networks, Phys. Rev. Lett. 130, 036401 (2023), arXiv:2202.05183, doi:10.1103/PhysRevLett."
+  },
+  {
+    "id": "HEG3D/bcc_512_P_256_256_100",
+    "expected": "6ab45e4bb31d030a2be0452f701d7ee3ae2814a1",
+    "pin": "6ab45e4bb31d030a2be0452f701d7ee3ae2814a1",
+    "live": "6ab45e4bb31d030a2be0452f701d7ee3ae2814a1",
+    "actual": "{\n  \"model\": \"HEG3D\",\n  \"lattice\": \"bcc\",\n  \"n_sites\": 512,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"N_up\": 256,\n    \"N_dn\": 256,\n    \"rs\": 100,\n    \"twist\": \"Gamma\"\n  },\n  \"instance_id\": \"HEG3D/bcc_512_P_256_256_100\",\n  \"rows\": [\n    {\n      \"energy\": -3.91969792,\n      \"sigma\": 0.00004608,\n      \"energy_variance\": 0.0000289,\n      \"dof\": 512,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"SJ\",\n      \"method_detail\": \"antiferromagnetic bcc crystal\",\n      \"method_as_published\": \"VMC (Slater-Jastrow, antiferromagnetic bcc crystal, Supplemental Material)\",\n      \"family\": \"classic VMC\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Mater"
+  },
+  {
+    "id": "HEG3D/bcc_512_P_512_0_100",
+    "expected": "91846b69ff543e128630598f63f3bddb45af1e58",
+    "pin": "91846b69ff543e128630598f63f3bddb45af1e58",
+    "live": "91846b69ff543e128630598f63f3bddb45af1e58",
+    "actual": "{\n  \"model\": \"HEG3D\",\n  \"lattice\": \"bcc\",\n  \"n_sites\": 512,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"N_up\": 512,\n    \"N_dn\": 0,\n    \"rs\": 100,\n    \"twist\": \"Gamma\"\n  },\n  \"instance_id\": \"HEG3D/bcc_512_P_512_0_100\",\n  \"rows\": [\n    {\n      \"energy\": -3.9207936,\n      \"sigma\": 0.0002048,\n      \"energy_variance\": 0.000026,\n      \"dof\": 512,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"SJ\",\n      \"method_detail\": \"ferromagnetic bcc crystal\",\n      \"method_as_published\": \"VMC (Slater-Jastrow, ferromagnetic bcc crystal, Supplemental Material)\",\n      \"family\": \"classic VMC\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)\",\n      \"p"
+  },
+  {
+    "id": "HEG3D/bcc_64_P_32_32_100",
+    "expected": "2e7a9996d588a4776a5c6e102e68101d4892d4ee",
+    "pin": "2e7a9996d588a4776a5c6e102e68101d4892d4ee",
+    "live": "2e7a9996d588a4776a5c6e102e68101d4892d4ee",
+    "actual": "{\n  \"model\": \"HEG3D\",\n  \"lattice\": \"bcc\",\n  \"n_sites\": 64,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"N_up\": 32,\n    \"N_dn\": 32,\n    \"rs\": 100,\n    \"twist\": \"Gamma\"\n  },\n  \"instance_id\": \"HEG3D/bcc_64_P_32_32_100\",\n  \"rows\": [\n    {\n      \"energy\": -0.49096256,\n      \"sigma\": 0.00000512,\n      \"energy_variance\": 0.00000384,\n      \"dof\": 64,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"SJ\",\n      \"method_detail\": \"antiferromagnetic bcc crystal\",\n      \"method_as_published\": \"VMC (Slater-Jastrow, antiferromagnetic bcc crystal, Supplemental Material)\",\n      \"family\": \"classic VMC\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)\","
+  },
+  {
+    "id": "HEG3D/bcc_64_P_64_0_100",
+    "expected": "8fdbd64fb23787aedc4e505979f08888d9b10797",
+    "pin": "8fdbd64fb23787aedc4e505979f08888d9b10797",
+    "live": "8fdbd64fb23787aedc4e505979f08888d9b10797",
+    "actual": "{\n  \"model\": \"HEG3D\",\n  \"lattice\": \"bcc\",\n  \"n_sites\": 64,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"N_up\": 64,\n    \"N_dn\": 0,\n    \"rs\": 100,\n    \"twist\": \"Gamma\"\n  },\n  \"instance_id\": \"HEG3D/bcc_64_P_64_0_100\",\n  \"rows\": [\n    {\n      \"energy\": -0.4910016,\n      \"sigma\": 0.0000192,\n      \"energy_variance\": null,\n      \"dof\": 64,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"SJ\",\n      \"method_detail\": \"Gaussian exponent C = 0.00011 [Eq. (7)]; VMC variance (Ha^2) in the same row: 0.00000329\",\n      \"method_as_published\": \"SJ-VMC [Gaussian exponent C = 0.00011 [Eq. (7)]; VMC variance (Ha^2) in the same row: 0.00000329] (arXiv:2201.08743)\",\n      \"family\": \"classic VMC\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"Sam Azadi and N. D. Drummond, Low-density Phase Diagram of the Three-Dimensional Electron Gas, Phys. Rev. B 1"
+  },
+  {
+    "id": "HEG3D/rect-3x3x2_36_P_18_18_10",
+    "expected": "949b834b26d31b0a19edad92c56fa493123f5d2b",
+    "pin": "949b834b26d31b0a19edad92c56fa493123f5d2b",
+    "live": "949b834b26d31b0a19edad92c56fa493123f5d2b",
+    "actual": "{\n  \"model\": \"HEG3D\",\n  \"lattice\": \"rect-3x3x2\",\n  \"n_sites\": 36,\n  \"boundary\": \"P\",\n  \"params\": {\n    \"N_up\": 18,\n    \"N_dn\": 18,\n    \"rs\": 10,\n    \"twist\": \"Gamma\"\n  },\n  \"instance_id\": \"HEG3D/rect-3x3x2_36_P_18_18_10\",\n  \"rows\": [\n    {\n      \"energy\": -1.933647,\n      \"sigma\": 0.000008,\n      \"energy_variance\": null,\n      \"dof\": 36,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"MP-NQS\",\n      \"method_detail\": \"1 message-passing iterations, plane-wave reference\",\n      \"method_as_published\": \"MPNN (1 message-passing iterations, plane-wave reference), before basis transformation\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"variational ansatz at a stated size; energy is an upper bound (assigned during source reading)\",\n      \"reference\": \"Liu, Qian & Wang, Enhancing Neural-Network Variational Monte Carlo through Basis Transformation, arXiv:2604.15888\",\n      \"peer_reviewed\": false,\n      \"source\": \""
+  }
+]
