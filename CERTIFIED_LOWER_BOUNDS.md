@@ -7646,3 +7646,14 @@ Exact full continuum dilation at fixed neutral H chain length, unit geometry and
 | TFIsing/square_16_O_2 | -35907257620408900389/16000000000000000000 | -35907257620408900389/1000000000000000000 | TFIS-PARITY | exact-reference calibration with independent full-row audit |
 | TFIsing/square_16_O_3 | -50186623882777774898/16000000000000000000 | -50186623882777774898/1000000000000000000 | TFIS-PARITY | exact-reference calibration with independent full-row audit |
 | TFIsing/square_16_O_3.5 | -57824369776403626505/16000000000000000000 | -57824369776403626505/1000000000000000000 | TFIS-PARITY | exact-reference calibration with independent full-row audit |
+
+## Four H4 full-continuum integer box and retained-pair lower improvements
+
+[Exact original two-rectangle proof and independent audit](research/certified-h4-integer-box-pair-reserve/independent/INDEPENDENT_AUDIT.md) and [two heldout improvements with independent audit](research/certified-h4-integer-box-pair-reserve/heldout/independent/INDEPENDENT_AUDIT.md). Neutral four-proton rectangles y=2.4, x=2.188,2.646,1.8,3 bohr, 2up2dn, all-electron basis none. Full 3D continuum form, exact total BO Ha includes nuclear repulsion; physical Ha/e is total/4. Fixed original a=2 solid-ball smear and positive Bernstein radial profile; exact integer dyadic pointwise Q cover tightens prior enclosures, retained all six residual electron pair terms including repeated group and dummy. Independent direct rational Bernstein, BFS box/group census and 704,353,900 direct plus 708,433,980 exhaustively accounted heldout multiset costs. Gains +.436196/.202974/.680440/.164052 total Ha over active priors; new same-Q pair-only +.000200/.000196/.004618/.000196, most gain tighter Q. Hsheet4 R4 and Hchain2 R1.4 exact selected-profile pointwise configuration ceilings are method nonwins, not physical energy or universal impossibility, archived in [FAILED.md](FAILED.md). All actual source pin/live reads matched, old proof histories preserved. No new distinct finite IDs, upper/TDL, binding/phase or global record. **1647 active distinct, 5513 total histories**.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/H4-g83eb24_q0_s0_none | -569519/500000 Ha/e | -569519/125000 | HC-RECT-INTEGER-PAIR-COVER | ready; strict independently verified full-continuum lower |
+| Molecule/H4-g1cc6f1_q0_s0_none | -2156277/2000000 Ha/e | -2156277/500000 | HC-RECT-INTEGER-PAIR-COVER | ready; strict independently verified full-continuum lower |
+| Molecule/H4-gb0bf6c_q0_s0_none | -250053/200000 Ha/e | -250053/50000 | HC-RECT-INTEGER-PAIR-COVER | ready; strict independently verified full-continuum lower |
+| Molecule/H4-g4d1d07_q0_s0_none | -20943/20000 Ha/e | -20943/5000 | HC-RECT-INTEGER-PAIR-COVER | ready; strict independently verified full-continuum lower |

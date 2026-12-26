@@ -1,0 +1,338 @@
+{
+  "rr": [
+    {
+      "id": "Molecule/H4-gb0bf6c_q0_s0_none",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "de2e32e1895372b87ce543c16e5b51de562ce6a7",
+      "model": "Molecule",
+      "n_sites": 4,
+      "boundary": "O",
+      "n_electrons": 4,
+      "params": {
+        "formula": "H4",
+        "name": "rectangular H4, r_x = 1.8, r_y = 2.4 bohr",
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 2,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              1.8,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              2.4,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              1.8,
+              2.4,
+              0
+            ]
+          }
+        ],
+        "geometry_source": "arXiv:1905.06971 Fig. 1 and text: rectangle of four protons, r_y = 2.4 a.u. fixed and r_x varied (r_x = 1.8 in Table I); same instance as the rows of arXiv:2605.17083"
+      },
+      "firstRow": {
+        "checked_on": "2026-11-26",
+        "method": "source text of arXiv:1905.06971 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; re-read 2026-11-26 and a filing check 2026-11-26",
+        "reported_as": "−2.1957± 0.0004",
+        "note": "arXiv:1905.06971v1 (only version) Table I, sources/1905.06971.txt line 214 (rx = 1.80); journal version not reached | Hartree, total energy of H4 (Table I caption: 'All the energies are expressed in Hartree'; Table II caption: 'All the energies are expressed in Hartree'; energies near -2.1 are totals). Geometry: rectangle, r_y = 2.4 a.u. fixed (text 'ry = 2.4 a.u.'), r_x as in the row; a.u. = bohr. Singlet N_up = N_dn = 2: the AGP is built from singlet pairs (Eqs. 3-5). Nuclear repulsion included (all-electron Hamiltonian; the trial basis only builds the trial state). Not a held value; same table of the primary; new instance (rectangle r_x = 1.8 bohr). ",
+        "secondary_of": null
+      }
+    },
+    {
+      "id": "Molecule/H4-gb0bf6c_q0_s0_none",
+      "ref": "main",
+      "sha": "de2e32e1895372b87ce543c16e5b51de562ce6a7",
+      "model": "Molecule",
+      "n_sites": 4,
+      "boundary": "O",
+      "n_electrons": 4,
+      "params": {
+        "formula": "H4",
+        "name": "rectangular H4, r_x = 1.8, r_y = 2.4 bohr",
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 2,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              1.8,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              2.4,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              1.8,
+              2.4,
+              0
+            ]
+          }
+        ],
+        "geometry_source": "arXiv:1905.06971 Fig. 1 and text: rectangle of four protons, r_y = 2.4 a.u. fixed and r_x varied (r_x = 1.8 in Table I); same instance as the rows of arXiv:2605.17083"
+      },
+      "firstRow": {
+        "checked_on": "2026-11-26",
+        "method": "source text of arXiv:1905.06971 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; re-read 2026-11-26 and a filing check 2026-11-26",
+        "reported_as": "−2.1957± 0.0004",
+        "note": "arXiv:1905.06971v1 (only version) Table I, sources/1905.06971.txt line 214 (rx = 1.80); journal version not reached | Hartree, total energy of H4 (Table I caption: 'All the energies are expressed in Hartree'; Table II caption: 'All the energies are expressed in Hartree'; energies near -2.1 are totals). Geometry: rectangle, r_y = 2.4 a.u. fixed (text 'ry = 2.4 a.u.'), r_x as in the row; a.u. = bohr. Singlet N_up = N_dn = 2: the AGP is built from singlet pairs (Eqs. 3-5). Nuclear repulsion included (all-electron Hamiltonian; the trial basis only builds the trial state). Not a held value; same table of the primary; new instance (rectangle r_x = 1.8 bohr). ",
+        "secondary_of": null
+      }
+    },
+    {
+      "id": "Molecule/H4-g4d1d07_q0_s0_none",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "8db9951b7c80480965467fbb7b4dec67731aafd5",
+      "model": "Molecule",
+      "n_sites": 4,
+      "boundary": "O",
+      "n_electrons": 4,
+      "params": {
+        "formula": "H4",
+        "name": "rectangular H4, r_x = 3.0, r_y = 2.4 bohr",
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 2,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              2.4,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              3,
+              2.4,
+              0
+            ]
+          }
+        ],
+        "geometry_source": "arXiv:2605.17083 Fig. 3 and Table I: rectangle of four protons, sides r_x = 3.0 and r_y = 2.4 bohr (the configurations of Genovese, Meninno and Sorella, J. Chem. Phys. 150, 084102 (2019))"
+      },
+      "firstRow": {
+        "checked_on": "2026-11-12",
+        "method": "source text of arXiv:2605.17083 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+        "reported_as": "-2.15327(1) (total energy, Hartree)",
+        "note": "arXiv:2605.17083 v1 Table I, text line 323 | Hartree, total energy with nuclear repulsion (FCI/cc-pVQZ in the same row within 1-3 mHa). Geometry r_x = 3.0, r_y = 2.4 bohr. Neutral singlet (AGP singlet pairing), N_up = N_dn = 2.",
+        "secondary_of": null
+      }
+    },
+    {
+      "id": "Molecule/H4-g4d1d07_q0_s0_none",
+      "ref": "main",
+      "sha": "8db9951b7c80480965467fbb7b4dec67731aafd5",
+      "model": "Molecule",
+      "n_sites": 4,
+      "boundary": "O",
+      "n_electrons": 4,
+      "params": {
+        "formula": "H4",
+        "name": "rectangular H4, r_x = 3.0, r_y = 2.4 bohr",
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 2,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              2.4,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              3,
+              2.4,
+              0
+            ]
+          }
+        ],
+        "geometry_source": "arXiv:2605.17083 Fig. 3 and Table I: rectangle of four protons, sides r_x = 3.0 and r_y = 2.4 bohr (the configurations of Genovese, Meninno and Sorella, J. Chem. Phys. 150, 084102 (2019))"
+      },
+      "firstRow": {
+        "checked_on": "2026-11-12",
+        "method": "source text of arXiv:2605.17083 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+        "reported_as": "-2.15327(1) (total energy, Hartree)",
+        "note": "arXiv:2605.17083 v1 Table I, text line 323 | Hartree, total energy with nuclear repulsion (FCI/cc-pVQZ in the same row within 1-3 mHa). Geometry r_x = 3.0, r_y = 2.4 bohr. Neutral singlet (AGP singlet pairing), N_up = N_dn = 2.",
+        "secondary_of": null
+      }
+    },
+    {
+      "id": "Hsheet/square_4_O_R4_none",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "88e949e146f9ff749fb43ca964c419f18f087985",
+      "model": "Hsheet",
+      "n_sites": 4,
+      "boundary": "O",
+      "params": {
+        "N_up": 2,
+        "N_dn": 2,
+        "R": 4,
+        "basis": "none"
+      },
+      "firstRow": {
+        "checked_on": "2026-11-12",
+        "method": "source text of arXiv:2112.03491 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+        "reported_as": "-2.0342 (Table 2, a = 4.0, column FCI; total energy)",
+        "note": "J. Comput. Phys. 474, 111765 Table 2 (body not in the journal accessibility text); arXiv v1 Table II, text line 1011 | Hartree, total energy of the square H4 of side a = 4.0 bohr (Fig. 9: \"The side length is a\"), stored per atom (x 1/4); neutral, N_up = N_dn = 2; the paper estimates the extrapolation error at a few 1e-4 Ha | version read: arXiv v1: the journal table body is missing from the Safari accessibility text",
+        "secondary_of": null
+      }
+    },
+    {
+      "id": "Hsheet/square_4_O_R4_none",
+      "ref": "main",
+      "sha": "88e949e146f9ff749fb43ca964c419f18f087985",
+      "model": "Hsheet",
+      "n_sites": 4,
+      "boundary": "O",
+      "params": {
+        "N_up": 2,
+        "N_dn": 2,
+        "R": 4,
+        "basis": "none"
+      },
+      "firstRow": {
+        "checked_on": "2026-11-12",
+        "method": "source text of arXiv:2112.03491 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+        "reported_as": "-2.0342 (Table 2, a = 4.0, column FCI; total energy)",
+        "note": "J. Comput. Phys. 474, 111765 Table 2 (body not in the journal accessibility text); arXiv v1 Table II, text line 1011 | Hartree, total energy of the square H4 of side a = 4.0 bohr (Fig. 9: \"The side length is a\"), stored per atom (x 1/4); neutral, N_up = N_dn = 2; the paper estimates the extrapolation error at a few 1e-4 Ha | version read: arXiv v1: the journal table body is missing from the Safari accessibility text",
+        "secondary_of": null
+      }
+    },
+    {
+      "id": "Hchain/chain_2_O_R1.4_none",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "e9c58cb7f331dda7cbec8119559f5a449a1b4a91",
+      "model": "Hchain",
+      "n_sites": 2,
+      "boundary": "O",
+      "params": {
+        "N_up": 1,
+        "N_dn": 1,
+        "R": 1.4,
+        "basis": "none"
+      },
+      "firstRow": {
+        "checked_on": "2026-11-12",
+        "method": "source text of arXiv:2010.05316 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+        "reported_as": "−1.17 446(1) (total, H2 at d = 1.4)",
+        "note": "J. Chem. Phys. 154, 124108 Table I, journal text line 345; same digits in the arXiv text | Hartree, total energy; d = 1.4 read as bohr (Table I gives no unit; its exact reference −1.174 474 820 is the H2 energy at R = 1.4 bohr); H2 stays on Hchain (ruling of 2026-11-11)",
+        "secondary_of": null
+      }
+    },
+    {
+      "id": "Hchain/chain_2_O_R1.4_none",
+      "ref": "main",
+      "sha": "e9c58cb7f331dda7cbec8119559f5a449a1b4a91",
+      "model": "Hchain",
+      "n_sites": 2,
+      "boundary": "O",
+      "params": {
+        "N_up": 1,
+        "N_dn": 1,
+        "R": 1.4,
+        "basis": "none"
+      },
+      "firstRow": {
+        "checked_on": "2026-11-12",
+        "method": "source text of arXiv:2010.05316 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+        "reported_as": "−1.17 446(1) (total, H2 at d = 1.4)",
+        "note": "J. Chem. Phys. 154, 124108 Table I, journal text line 345; same digits in the arXiv text | Hartree, total energy; d = 1.4 read as bohr (Table I gives no unit; its exact reference −1.174 474 820 is the H2 energy at R = 1.4 bohr); H2 stays on Hchain (ruling of 2026-11-11)",
+        "secondary_of": null
+      }
+    }
+  ],
+  "archived": [
+    "15964f61c0db06821c7ef2c243631415983d3275",
+    "59a4cc492af4e2906b5b112f8b67964247d9f2f5"
+  ],
+  "live": {
+    "head": "ebdeac23b928c561a52fcc63f5c8372422bf6418",
+    "sha": "f51318764979dbb4d416cef0ec5fa95c5c6ee66c",
+    "lines": [
+      "Hchain/chain_2_O_R1.4_none,-1435569536961/2000000000000,-1435569536961/1000000000000,-0.7177847684805,-1.435569536961,2,MOLECULE-TWO-CENTER-PROJECTOR,\"ready, original stronger continuum floor; independent exact replay\",Two-center continuum spectral projector and positive pair kernel (3 stronger floors; 2026-12-25),5926,3,5a7cf80d289c111da8e25cde06b9a4fa18812aa0,https://github.com/jjoshua2/open-problems/blob/f7871f2d1418b8d7b15ae0a93c364eda925d3843/CERTIFIED_LOWER_BOUNDS.md#L5926",
+      "Hsheet/square_4_O_R4_none,-860787/1000000,-860787/250000,-0.860787,-3.443148,4,HC-RECT-POLY,\"ready, two independent enclosures\",HC-RECT-PAIR: retaining every residual electron-pair repulsion,3874,2,5a7cf80d289c111da8e25cde06b9a4fa18812aa0,https://github.com/jjoshua2/open-problems/blob/f7871f2d1418b8d7b15ae0a93c364eda925d3843/CERTIFIED_LOWER_BOUNDS.md#L3874",
+      "Molecule/H4-g4d1d07_q0_s0_none,-1088163/1000000,-1088163/250000,-1.088163,-4.352652,4,HC-RECT-POLY-TRANSFER,\"ready, independently checked interval proof\",HC-RECT-POLY-TRANSFER and HC-RECT-PAULI,3883,2,5a7cf80d289c111da8e25cde06b9a4fa18812aa0,https://github.com/jjoshua2/open-problems/blob/f7871f2d1418b8d7b15ae0a93c364eda925d3843/CERTIFIED_LOWER_BOUNDS.md#L3883",
+      "Molecule/H4-gb0bf6c_q0_s0_none,-11363/8000,-11363/2000,-1.420375,-5.6815,4,HC-RECT-POLY-TRANSFER,\"ready, independently checked interval proof\",HC-RECT-POLY-TRANSFER and HC-RECT-PAULI,3885,2,5a7cf80d289c111da8e25cde06b9a4fa18812aa0,https://github.com/jjoshua2/open-problems/blob/f7871f2d1418b8d7b15ae0a93c364eda925d3843/CERTIFIED_LOWER_BOUNDS.md#L3885"
+    ]
+  }
+}

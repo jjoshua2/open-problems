@@ -1,0 +1,22 @@
+{
+  "status": "author exact pending peer",
+  "scope": "four fixed-profile heldouts, two lower strict and two scoped pointwise certificate ceilings",
+  "prior": "061a88ded5973610993a3ddc9d7cc55e9e95b7a0",
+  "refs": {
+    "README.md": "de3e20eff999304e927d88fcbeb6faa5ec5e1ceb",
+    "cover.js": "3ed8f3f25adfce99957b01f3b5d4eaa9111ae375",
+    "negative-witness.js": "3e61202b8ac97a9829d6fa89bcd8ddfde6cadc72",
+    "positive-cover.json": "8c1210ec718e892cc6fb3177d371e8c7f26ab9b1",
+    "positive-pairs.json": "25a028194d8fa3d0d3d706d1f96dc059a90c0924",
+    "rows.json": "ba42479c6f0808aa3cb95d4dc3e8279ff4218dc3",
+    "screen.json": "263357b3bc0d561391515a805ecfc35f3afeee7c",
+    "sources.json": "b1377d6ba82f54723d8b2d7978b552030cbfea3f"
+  },
+  "counts": {
+    "sources": 8,
+    "positive": 2,
+    "negative": 2,
+    "boxes": 321768,
+    "fullMultisets": 708433980
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "fresh": [
+    {
+      "id": "Molecule/H4-g83eb24_q0_s0_none",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "4637731f85cd0c8b4bcbb5369fe0d3826f809a53"
+    },
+    {
+      "id": "Molecule/H4-g83eb24_q0_s0_none",
+      "ref": "main",
+      "sha": "4637731f85cd0c8b4bcbb5369fe0d3826f809a53"
+    },
+    {
+      "id": "Molecule/H4-g1cc6f1_q0_s0_none",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "c745f613755e328b3916d42210b9e6f9544f85dd"
+    },
+    {
+      "id": "Molecule/H4-g1cc6f1_q0_s0_none",
+      "ref": "main",
+      "sha": "c745f613755e328b3916d42210b9e6f9544f85dd"
+    }
+  ],
+  "currentLowerIndex": "59a4cc492af4e2906b5b112f8b67964247d9f2f5"
+}

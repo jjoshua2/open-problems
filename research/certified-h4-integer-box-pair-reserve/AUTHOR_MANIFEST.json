@@ -1,0 +1,27 @@
+{
+  "original": "d89aefaa20eec873a897b0f7767f59514bf85c5a",
+  "status": "author exact pending independent peer; fresh source readback appended",
+  "refs": {
+    "README.md": "238b17a48d2c974e77ddf101f3735cad50697a86",
+    "radial.js": "7931e3d481656210380ecb2266ee9418591c82b9",
+    "cover.js": "facb5bae78d5141c8108257e2343a287e4e1b470",
+    "pairs.js": "4647c5ee520e360c49bbd321a6593244cbbbad2c",
+    "constant.js": "dea8981710c4fa25a0f7c01a54ffc40351964f0b",
+    "min-full.js": "50fc90bf40fb1dc7722c1770923d5c5a7f58b6a5",
+    "radial-table.json": "73df59f7cdb50bc1865e6f1e58e2092d9af1a901",
+    "cover-results.json": "861573c73af99f74cf6207e0fd593580d96f05a3",
+    "pair-results.json": "7f76702e637ef879fadd1001229c935b2d6bbb18",
+    "rows.json": "57060f2d3b72a783f6211b8bdd601e15751cdeef",
+    "controls.json": "8b57917c016df93f80c69be522d54de1571c7617",
+    "screen.js": "30a51652a4f065edb2b9139ca6edbe8ee10afedd",
+    "sources.json": "0e8cdbf4d7b062e773849dfecebfcf6c9d2d4537",
+    "fresh-source-readback.json": "1400168b741df3e4a87edb47a3974032141185c5"
+  },
+  "counts": {
+    "geometry": 2,
+    "boxes": 453832,
+    "fullMultisets": 704353900,
+    "sourceReads": 4,
+    "strict": 2
+  }
+}

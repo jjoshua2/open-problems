@@ -1,0 +1,13 @@
+{
+  "author": "c7640b28ffb5a241b5f8282c74d37b69305b2241",
+  "parentPeer": "19b94a14ee86de25d30c0caef912a8271e0d01cf",
+  "verdict": "PASS",
+  "refs": {
+    "INDEPENDENT_AUDIT.md": "7fe966f6e727ea52f6c73f186bcf9998a6e017e8",
+    "alternate-cover.js": "262ecf6f22b36cd2fe78af26277af6e278337641",
+    "held-pair.js": "26ad91daca66cf6a1c3bd6e7deb1a9bd4ca8790a",
+    "point-power.js": "3adaecb757856d12e41a6824e1197dd0be30743e",
+    "rows.json": "0ff091ae02a603fc8c325543e7da1cf8fdc30b5b",
+    "sources.json": "934f348cc03a8b4af8f3bf5f6c22fb6366fc20d7"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "rr": [
+    {
+      "path": "data/Molecule/H4-g83eb24_q0_s0_none.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "4637731f85cd0c8b4bcbb5369fe0d3826f809a53",
+      "N": 4,
+      "Z": [
+        "H",
+        "H",
+        "H",
+        "H"
+      ],
+      "coords": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2.188,
+          0,
+          0
+        ],
+        [
+          0,
+          2.4,
+          0
+        ],
+        [
+          2.188,
+          2.4,
+          0
+        ]
+      ],
+      "charge": 0,
+      "Nup": 2,
+      "Ndn": 2,
+      "basis": "none",
+      "notes": "arXiv:2605.17083 v1 Table I, text line 320 | Hartree, total energy with nuclear repulsion (FCI/cc-pVQZ in the same row within 1-3 mHa). Geometry r_x = 2.188, r_y = 2.4 bohr. Neutral singlet (AGP singlet pairing), N_up = N_dn = 2."
+    },
+    {
+      "path": "data/Molecule/H4-g83eb24_q0_s0_none.json",
+      "ref": "main",
+      "sha": "4637731f85cd0c8b4bcbb5369fe0d3826f809a53",
+      "N": 4,
+      "Z": [
+        "H",
+        "H",
+        "H",
+        "H"
+      ],
+      "coords": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2.188,
+          0,
+          0
+        ],
+        [
+          0,
+          2.4,
+          0
+        ],
+        [
+          2.188,
+          2.4,
+          0
+        ]
+      ],
+      "charge": 0,
+      "Nup": 2,
+      "Ndn": 2,
+      "basis": "none",
+      "notes": "arXiv:2605.17083 v1 Table I, text line 320 | Hartree, total energy with nuclear repulsion (FCI/cc-pVQZ in the same row within 1-3 mHa). Geometry r_x = 2.188, r_y = 2.4 bohr. Neutral singlet (AGP singlet pairing), N_up = N_dn = 2."
+    },
+    {
+      "path": "data/Molecule/H4-g1cc6f1_q0_s0_none.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "c745f613755e328b3916d42210b9e6f9544f85dd",
+      "N": 4,
+      "Z": [
+        "H",
+        "H",
+        "H",
+        "H"
+      ],
+      "coords": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2.646,
+          0,
+          0
+        ],
+        [
+          0,
+          2.4,
+          0
+        ],
+        [
+          2.646,
+          2.4,
+          0
+        ]
+      ],
+      "charge": 0,
+      "Nup": 2,
+      "Ndn": 2,
+      "basis": "none",
+      "notes": "arXiv:2605.17083 v1 Table I, text line 322 | Hartree, total energy with nuclear repulsion (FCI/cc-pVQZ in the same row within 1-3 mHa). Geometry r_x = 2.646, r_y = 2.4 bohr. Neutral singlet (AGP singlet pairing), N_up = N_dn = 2."
+    },
+    {
+      "path": "data/Molecule/H4-g1cc6f1_q0_s0_none.json",
+      "ref": "main",
+      "sha": "c745f613755e328b3916d42210b9e6f9544f85dd",
+      "N": 4,
+      "Z": [
+        "H",
+        "H",
+        "H",
+        "H"
+      ],
+      "coords": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2.646,
+          0,
+          0
+        ],
+        [
+          0,
+          2.4,
+          0
+        ],
+        [
+          2.646,
+          2.4,
+          0
+        ]
+      ],
+      "charge": 0,
+      "Nup": 2,
+      "Ndn": 2,
+      "basis": "none",
+      "notes": "arXiv:2605.17083 v1 Table I, text line 322 | Hartree, total energy with nuclear repulsion (FCI/cc-pVQZ in the same row within 1-3 mHa). Geometry r_x = 2.646, r_y = 2.4 bohr. Neutral singlet (AGP singlet pairing), N_up = N_dn = 2."
+    }
+  ],
+  "old": "59a4cc492af4e2906b5b112f8b67964247d9f2f5",
+  "current": {
+    "head": "f7871f2d1418b8d7b15ae0a93c364eda925d3843",
+    "sha": "15964f61c0db06821c7ef2c243631415983d3275",
+    "lines": [
+      "Molecule/H4-g1cc6f1_q0_s0_none,-564441/500000,-564441/125000,-1.128882,-4.515528,4,HC-RECT-POLY-TRANSFER,\"ready, independently checked interval proof\",HC-RECT-POLY-TRANSFER and HC-RECT-PAULI,3882,2,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L3882",
+      "Molecule/H4-g83eb24_q0_s0_none,-1248087/1000000,-1248087/250000,-1.248087,-4.992348,4,HC-RECT-POLY-TRANSFER,\"ready, independently checked interval proof\",HC-RECT-POLY-TRANSFER and HC-RECT-PAULI,3884,2,cf2c40d81eaab1e3cd2e742e858dd3c588793f69,https://github.com/jjoshua2/open-problems/blob/b676507ed6407f967a903405f27bdce4b5e850d7/CERTIFIED_LOWER_BOUNDS.md#L3884"
+    ]
+  }
+}
