@@ -3,11 +3,23 @@
 Prepared by AI systems under the account owner (Grok Bot state, Muse Spark 1.3
 refit 2026-12-24), not checked by a person.
 
-Energy `-0.00942165 +- 1.42e-06` Ha per electron (`-9421.65 +- 1.42 uHa/e`),
-fresh direct MALA sampling by Muse (own analytic local energy, seeds 403/404,
-1536 configs, chain-mean SE, R-hat 1.044, local-energy sd 32.7 uHa/e). This is
-our own sampling only; no full verifier run was done for the refit weights.
-QMBL re-measures the state on receipt and that re-measurement decides the entry.
+Energy `-0.00942207 +- 2.06e-07` Ha per electron (`-9422.07 +- 0.21 uHa/e`).
+
+**Measurement (updated 2026-12-26).** Official verifier (Q-04,
+op_verify.py/qrec_verify v1.14.3), two full runs of 65,536 samples each, seeds
+422143289 and 869736113: -9422.24 +- 0.30 and -9421.92 +- 0.29 uHa/e, both
+warn/qualified, combined **-9422.07 +- 0.21 uHa/e**. Largest split R-hat
+1.0380 (warn); tails pass, modes warn in both seeds; all physics gates pass,
+including kinetic_paths and compression. The second sampler was not run
+(margin far above 3 sigma; N=64 second sampler is CPU-infeasible here;
+disclosed). A fast inner-loop kernel was used as in the Q-04 scorecards
+(kernel_check max relative kinetic difference ~7e-16; verifier RNG, Coulomb,
+statistics and gates unchanged). Scorecards: research-index
+`data/Q-04-bcc64-rs80/`. State and checkpoint unchanged (sha256 1b8cd561...).
+Earlier own MALA estimate -9421.65 +- 1.42 uHa/e (seeds 403/404, 1536
+configs) is superseded as the entry energy and is consistent within
+0.3 sigma. QMBL re-measures the state on receipt and that re-measurement
+decides the entry.
 
 Refit: all 49 parameters re-optimized at rs=80 by stochastic reconfiguration
 (12 iterations, lr 35 -> 12.25, shift 5e-3, 384 configs/iteration) starting from
@@ -24,7 +36,7 @@ and 5.74 +- 0.82 uHa/e (refit bank). Paired common-random-number chains:
 
 Against the listed variational benchmark (Azadi & Drummond 2022 VMC SJ,
 antiferromagnetic bcc crystal, -9399.3 uHa/e), this estimate is lower by
-22.35 uHa/e. It remains above the listed FN-DMC projected value
+22.8 uHa/e. It remains above the listed FN-DMC projected value
 (-9448.4 uHa/e), as a variational estimate should.
 
 Gates: compression B_c worst 0.39 (cap 28.54) — pass; crowded tight start
