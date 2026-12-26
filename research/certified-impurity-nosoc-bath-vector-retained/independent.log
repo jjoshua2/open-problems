@@ -1,0 +1,5 @@
+TB-DMFT_9 False all 4096 alternate literal-CAR rows 60 impurity-first exact Bareiss ranks -1152582697751/10000000000 -1152582697751/10000000000 (-17691695199, (3, 3), 400, 569878458071605)
+TB-DMFT_9 True all 4096 alternate literal-CAR rows 60 impurity-first exact Bareiss ranks -1150317407411/10000000000 -1150317407411/10000000000 (-17465166165, (3, 3), 400, 619993869024150)
+TB-DMFT_19 False all 4096 alternate literal-CAR rows 120 impurity-first exact Bareiss ranks -2268083653681/10000000000 -2268083653681/10000000000 (-17521032028, (3, 3), 400, 576022345345142)
+TB-DMFT_19 True all 4096 alternate literal-CAR rows 120 impurity-first exact Bareiss ranks -2266234754581/10000000000 -2266234754581/10000000000 (-17336142118, (3, 3), 400, 638749253561366)
+all 16384 literal alternate CAR and 360 exact one-body lower ranks PASS

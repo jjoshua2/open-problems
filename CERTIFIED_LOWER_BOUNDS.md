@@ -7184,3 +7184,15 @@ All three strict finite lower improvements, unchanged instance count. Exact sign
 | Impurity/TB-DMFT_9 | -1166506686601/10000000000 | -1166506686601/10000000000 | IMPURITY-KANAMORI-ROBUST-SHIFT | ready; first coverage; exact no-SOC all-Fock robust lower; independent audit; DMRG comparator |
 | Impurity/TB-DMFT_19 | -2443270065801/10000000000 | -2443270065801/10000000000 | IMPURITY-KANAMORI-ROBUST-UNSHIFTED | ready; historical exact all-Fock robust interaction reserve; DMRG comparator |
 | Impurity/TB-DMFT_19 | -2280471714201/10000000000 | -2280471714201/10000000000 | IMPURITY-KANAMORI-ROBUST-SHIFT | ready; first coverage; exact no-SOC all-Fock robust lower; independent audit; DMRG comparator |
+
+
+## Actual no-SOC three-band impurity rank-one bath-vector retained interaction lower (2026-12-25 UTC)
+
+[Exact proof and independent audit](research/certified-impurity-nosoc-bath-vector-retained/INDEPENDENT_AUDIT.md), [author explanation](research/certified-impurity-nosoc-bath-vector-retained/README.md), [frozen exact positive-vector replay](research/certified-impurity-nosoc-bath-vector-retained/verify.py). Actual TB-DMFT_9 and TB-DMFT_19, independent raw HDF verification and fresh official pin/live. Split six extracted rank-one hybridizing bath directions into a local 12-mode interacting block, exact comparison matrix retains SF/PH absolute transitions under same robust optional self/ordered convention and one binary source reserve. All49 local spin-charge blocks,4096 weighted exact rows per witness, global free arrowhead rank60/120. Same grand and fixed total38/78 lower endpoints, independently valid scopes. Row-diagonal variant retained as intermediate. Existing strongest certified Gutzwiller uppers −112.778720546/−224.203133211 unchanged, previous reported DMRG −112.90428524370733/−224.33607130480158 nominal not outward certificate. Gains1.618927919/1.423695962 eV close41.81%/37.04% of prior rigorous interval widths. No fixed spin or phase claim, no SOC/119/309, no leaderboard acceptance. Author rigorous_screening, independent united_atom_audit.
+
+| QMBL instance | Certified physical lower E total | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Impurity/TB-DMFT_9 | -1152582697751/10000000000 | -1152582697751/10000000000 | IMPURITY-BATH-VECTOR-ROW | ready; independently verified intermediate robust all-Fock and fixed-total lower |
+| Impurity/TB-DMFT_9 | -1150317407411/10000000000 | -1150317407411/10000000000 | IMPURITY-BATH-VECTOR-RETAINED | ready; strict independent robust no-SOC all-Fock and fixed total 38 lower |
+| Impurity/TB-DMFT_19 | -2268083653681/10000000000 | -2268083653681/10000000000 | IMPURITY-BATH-VECTOR-ROW | ready; independently verified intermediate robust all-Fock and fixed-total lower |
+| Impurity/TB-DMFT_19 | -2266234754581/10000000000 | -2266234754581/10000000000 | IMPURITY-BATH-VECTOR-RETAINED | ready; strict independent robust no-SOC all-Fock and fixed total 78 lower |

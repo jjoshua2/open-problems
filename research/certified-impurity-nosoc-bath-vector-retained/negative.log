@@ -1,0 +1,5 @@
+tau REJECT norm upper
+weight REJECT positive integer weight
+rank REJECT free rank sorted
+endpoint REJECT endpoint
+missing REJECT '(3, 3)'

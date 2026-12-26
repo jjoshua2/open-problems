@@ -1,0 +1,12 @@
+{
+  "author": "7fb141bdd1b9c8b3a09d55a1d269514594613b62",
+  "files": {
+    "independent.py": "4ac750045668249cb057de1d09334ffb2e45867a",
+    "independent.log": "a49f3f456cc99f809a71c732fdf13fbedb2c93d6",
+    "parsed_hdf.json": "83658db9595ba500ea03caf96faad0daac37d6c2",
+    "source_readback.json": "00340d431bff2c32e56e49d7c5d12a6e8409a710",
+    "cold_author.log": "30a587405c226acb8791970ef2fa0b48de8d7697",
+    "INDEPENDENT_AUDIT.md": "50b6a2fbdad3219f21eb41011a08d17e3793c53c"
+  },
+  "verdict": "PASS two strict actual noSOC lower bounds, grand/fixed optional robust source scope"
+}
