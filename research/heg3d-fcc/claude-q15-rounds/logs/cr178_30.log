@@ -6,3 +6,6 @@ squeezed to 0.12 [(4, -21), (6, -49), (9, -129), (13, -268), (20, -702), (32, -1
 40 moves: lowest log psi -53078, median -275, highest 2
 160 moves: lowest log psi -16454, median -160, highest 16
 640 moves: lowest log psi -170, median -26, highest 12
+1280 moves: lowest log psi -30, median -7, highest 13
+after 1280 moves: far below ordinary log psi 0 [] ; most neighbours within one rs 3 ; highest log psi seen 3.3 above the largest ordinary one ; energies: median -22631.8, ordinary -22648.4, lowest -22768.8, ordinary -22829.7
+done

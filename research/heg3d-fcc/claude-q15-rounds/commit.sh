@@ -1,6 +1,6 @@
 #!/bin/bash
 # commit.sh "message": tools, weights and logs of the carried states on the code branch; prints the commit
-T=/home/claude/q15b/research/heg3d-fcc/claude-q15-rounds; mkdir -p $T/states $T/logs; cd /home/claude/rounds; cp w/{fast,own2,settle,start136,mkr}.py w/{rq,pack,crowd,commit}.sh $T/; cp w/[fo][0-9]*_*.log w/o*_*.json w/cr*.log $T/logs/ 2>/dev/null
+T=/home/claude/q15b/research/heg3d-fcc/claude-q15-rounds; mkdir -p $T/states $T/logs; cd /home/claude/rounds; cp w/{fast,own2,settle,start136,mkr,starts_w}.py w/{rq,pack,crowd,crowd6,crowd7,commit}.sh $T/; cp w/[fo][0-9]*_*.log w/o*_*.json w/c[rw]*.log $T/logs/ 2>/dev/null
 for d in out/*; do grep -q '"pass": true' $d/logpsi.log && { mkdir -p $T/states/$(basename $d); cp $d/params.npz $d/logpsi.log $T/states/$(basename $d)/; }; done
 [ -f $T/README.md ] || cat > $T/README.md <<'R'
 # The 136-electron rounds state carried to other fcc cells

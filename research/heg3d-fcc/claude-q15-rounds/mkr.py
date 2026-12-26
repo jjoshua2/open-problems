@@ -10,8 +10,12 @@ for R in [a for a in sys.argv[3:] if a!='push']:
     else: pe,ps=float(m[1]),float(m[2]); pt='our own sampling'
     cr=''; cf=f'{W}cr{cell}_{R}.log'
     if os.path.exists(cf) and 'after' in open(cf).read():
-        g=re.search(r'after (\d+) moves: far below ordinary log psi (\d+) (\[.*?\]) ; .*?highest log psi seen (-?[\d.]+) above',open(cf).read()); assert float(g[4])<0,'a cluster has more weight than ordinary places'
-        cr=f"- Crowded starts: 72 chains began with a tight cluster of 4 to {n} electrons, squeezed to between 0.6 and 0.12 of its distances. After {g[1]} moves {72-int(g[2])} were back among ordinary configurations"+(f", and the other {'one was' if g[2]=='1' else g[2]+' were'} still loosening at a far lower log psi" if g[2]!='0' else '')+f". No chain ever had a log psi above the largest of ordinary configurations.\n"
+        g=re.search(r'after (\d+) moves: far below ordinary log psi (\d+) (\[.*?\]) ; .*?highest log psi seen (-?[\d.]+) above',open(cf).read())
+        if float(g[4])<0: top=" No chain ever had a log psi above the largest of 256 ordinary configurations."
+        else:
+            w=open(f'{W}cw{cell}_{R}.log').read(); assert 'done' in w; t=re.search(r'largest log psi (\S+) at .*?rs there (\d+)',w); o0=re.search(r'ordinary log psi (\S+) \+- (\S+), largest (\S+)',w); q=int(re.search(r'in the first 1024: (\d+)',w)[1]); assert int(t[2])<=q and abs(float(t[1])-float(o0[3])-float(g[4]))<.11,(t[2],q)
+            top=f" The highest log psi that any chain reached was {g[4]} above the largest of 256 ordinary configurations, whose spread is {o0[2]}. It was reached with the cluster gone: no electron had more than {t[2]} others within one rs, against up to {q} in ordinary configurations."
+        cr=f"- Crowded starts: 72 chains began with a tight cluster of 4 to {n} electrons, squeezed to between 0.6 and 0.12 of its distances. After {g[1]} moves {'all' if g[2]=='0' else 72-int(g[2])} were back among ordinary configurations"+(f", and the other {'one was' if g[2]=='1' else g[2]+' were'} still loosening at a far lower log psi" if g[2]!='0' else '')+f".{top}\n"
     raw=open(D+'/params.npz','rb').read(); rel=f'research/heg3d-fcc/claude-q15-rounds/states/{I}/params.npz'; src=f'/home/claude/rounds/entry_{I}'; shutil.rmtree(src,ignore_errors=True); out=f'{src}/submissions/HEG3D/{I}/2026-12-25_jjoshua2_rounds-spin-waves'; os.makedirs(out)
     open(out+'/README.md','w').write(f"""# Electrons that move in rounds, with waves of the spin density, on HEG3D/{I}
 
