@@ -16,3 +16,5 @@ branch: hubbard-x-j1j2-sq144-sq256-lef-20261225
 **Checkpoint (2026-12-25 22:29 ET):** work branch `hubbard-x-j1j2-sq144-sq256-lef-20261225`. Host local energy on `square_144_P_0.6` agrees with v1.14.3 to 9.5e-13. Trained pair state -0.473160(147) per site; two Lanczos steps, reweighted, -0.477247(77) against listed -0.47715. Direct seeds not finished. Claim stays open.
 
 **Checkpoint (2026-12-25 22:41 ET):** `square_144_P_0.6` direct seeds -0.477167(76) and -0.477310(59), combined -0.477256(47) per site, 2.28 SE below listed -0.47715, so not a >3 SE win. `square_144_P_0.5` two Lanczos steps, reweighted, -0.493292(351) against listed -0.496989. `square_256_P_0.6` host still training. Claim stays open.
+
+**Checkpoint (2026-12-25 23:04 ET):** `square_144_P_0.6` four direct seeds pooled -0.477247(44) per site, 2.24 SE below listed -0.47715, not a >3 SE win. `square_256_P_0.6` two direct seeds pooled -0.477003(88), 5.01 SE below listed -0.47656. Packaged; verifier checks waiting because another `op_verify` is running. `square_196_P_0.6` not started. Claim stays open.
