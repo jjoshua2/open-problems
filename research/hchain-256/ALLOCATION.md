@@ -1,0 +1,5 @@
+# Fixed and adaptive compression, H102 at one bohr
+
+Use the identical P200 source for all arms. Compare a single right-to-left block2 truncation with a flat 90-multiplet cap to bond-dependent caps with 100% and 85% of its requested sum of squared ranks (clipped at the available source ranks). Allocate by largest remaining single-cut Schmidt weight per incremental square cost. Use only P200 spectra to choose caps. Report all arms, including realized rank costs, peak rank, tensor bytes, float64 spin-projected coefficient counts, norm, squared fidelity and normalized 1e−17 MPO energies. No subsequent energy fitting.
+
+The proxy is a planning tool. Actual storage and compute can differ. Report actual storage even if it misses the target. The goal is a gain over flat with no increase in the number of projected coefficients. Expect different peak ranks. This tests redistribution only when the cap can vary. The old submitted state used a different source, training and sector policy. No comparison here tests a fixed maximum of 90 on all arms.
