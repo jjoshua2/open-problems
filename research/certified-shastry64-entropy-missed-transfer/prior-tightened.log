@@ -1,0 +1,20 @@
+   proposals after 0 s
+   cluster 0: 14 sites, T = 0.05545, contribution -0.55393751, error of the exponent 1.0e-05, of its exponential 7.7e-11  (4 s)
+/workspace/scratch/11ceae138d77/qmbl_ent_corrected/source/certificates/honeycomb14b.npz: E0/N >= -0.5539376  PROVED for the infinite lattice and the cells with [98] sites  (4 s)
+   proposals after 0 s
+   cluster 0: 14 sites, T = 0.03293, contribution -0.45966350, error of the exponent 1.0e-05, of its exponential 7.7e-11  (5 s)
+/workspace/scratch/11ceae138d77/qmbl_ent_corrected/source/certificates/honeycomb14_J2.npz: E0/N >= -0.4596636  PROVED for the infinite lattice and the cells with [98] sites  (5 s)
+   proposals after 0 s
+   cluster 0: 14 sites, T = 0.04742, contribution -0.44937841, error of the exponent 1.0e-05, of its exponential 3.8e-11  (4 s)
+/workspace/scratch/11ceae138d77/qmbl_ent_corrected/source/certificates/shuriken14.npz: E0/N >= -0.4493785  PROVED for the infinite lattice and the cells with [96, 216, 384] sites  (4 s)
+   proposals after 0 s
+   cluster 0: 15 sites, T = 0.00916, contribution -0.39956606, error of the exponent 1.0e-05, of its exponential 1.9e-10  (19 s)
+/workspace/scratch/11ceae138d77/qmbl_ent_corrected/source/certificates/shastry7_15.npz: E0/N >= -0.3995661  PROVED for the infinite lattice and the cells with [64, 100, 144, 196, 256, 324] sites  (19 s)
+   proposals after 0 s
+   cluster 0: 15 sites, T = 0.01067, contribution -0.45847810, error of the exponent 1.0e-05, of its exponential 1.8e-10  (20 s)
+/workspace/scratch/11ceae138d77/qmbl_ent_corrected/source/certificates/shastry8_15.npz: E0/N >= -0.4584782  PROVED for the infinite lattice and the cells with [64, 100, 144, 196, 256, 324] sites  (20 s)
+{"honeycomb14b": {"physical_lower": "-5539377/10000000", "cells": [[98, [[7, 0], [0, 7]]]]}, "honeycomb14_J2": {"physical_lower": "-4596637/10000000", "cells": [[98, [[7, 0], [0, 7]]]]}, "shuriken14": {"physical_lower": "-2246893/5000000", "cells": [[96, [[4, 0], [0, 4]]], [216, [[6, 0], [0, 6]]], [384, [[8, 0], [0, 8]]]]}, "shastry7_15": {"physical_lower": "-3995661/10000000", "cells": [[64, [[4, 0], [0, 4]]], [100, [[5, 0], [0, 5]]], [144, [[6, 0], [0, 6]]], [196, [[7, 0], [0, 7]]], [256, [[8, 0], [0, 8]]], [324, [[9, 0], [0, 9]]]]}, "shastry8_15": {"physical_lower": "-4584783/10000000", "cells": [[64, [[4, 0], [0, 4]]], [100, [[5, 0], [0, 5]]], [144, [[6, 0], [0, 6]]], [196, [[7, 0], [0, 7]]], [256, [[8, 0], [0, 8]]], [324, [[9, 0], [0, 9]]]]}}
+
+real	0m52.387s
+user	0m49.832s
+sys	0m2.538s

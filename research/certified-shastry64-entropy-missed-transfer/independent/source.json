@@ -1,0 +1,24 @@
+{
+  "source": [
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "a70b8fef944ba887153409237805610e1112aee3",
+      "match": true
+    },
+    {
+      "ref": "main",
+      "sha": "a70b8fef944ba887153409237805610e1112aee3",
+      "match": true
+    }
+  ],
+  "sha": "4e351d1faeec3775052e0969465ac68b25366cd4",
+  "lines": [
+    "ShastrySutherland/square_100_P_J0.8_Jd1,-4584783/10000000,-4584783/25000,-0.4584783,-183.39132,400,ENT-CORRECTED shastry8_15,\"ready, Claude witness with independently corrected rounding\",Corrected generic entropy floors for 13 active finite geometries (2026-12-25 UTC),5785,3,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L5785",
+    "ShastrySutherland/square_144_P_J0.8_Jd1,-4584783/10000000,-41263047/156250,-0.4584783,-264.0835008,576,ENT-CORRECTED shastry8_15,\"ready, Claude witness with independently corrected rounding\",Corrected generic entropy floors for 13 active finite geometries (2026-12-25 UTC),5787,3,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L5787",
+    "ShastrySutherland/square_196_P_J0.8_Jd1,-4584783/10000000,-224654367/625000,-0.4584783,-359.4469872,784,ENT-CORRECTED shastry8_15,\"ready, Claude witness with independently corrected rounding\",Corrected generic entropy floors for 13 active finite geometries (2026-12-25 UTC),5788,3,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L5788",
+    "ShastrySutherland/square_256_P_J0.8_Jd1,-4584783/10000000,-36678264/78125,-0.4584783,-469.4817792,1024,ENT-CORRECTED shastry8_15,\"ready, Claude witness with independently corrected rounding\",Corrected generic entropy floors for 13 active finite geometries (2026-12-25 UTC),5790,3,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L5790",
+    "ShastrySutherland/square_324_P_J0.8_Jd1,-4584783/10000000,-371367423/625000,-0.4584783,-594.1878768,1296,ENT-CORRECTED shastry8_15,\"ready, Claude witness with independently corrected rounding\",Corrected generic entropy floors for 13 active finite geometries (2026-12-25 UTC),5791,3,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L5791",
+    "ShastrySutherland/square_400_O_J0.8_Jd1,-4584783/10000000,-4584783/6250,-0.4584783,-733.56528,1600,ENT-CORRECTED shastry8_15,\"ready, Claude witness with independently corrected rounding\",Corrected generic entropy floors for 13 active finite geometries (2026-12-25 UTC),5792,2,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L5792",
+    "ShastrySutherland/square_64_P_J0.8_Jd1,-233397/500000,-1867176/15625,-0.466794,-119.499264,256,MAG `ss8_4x4_00_r5`,ready,\"Bounds from `research/proved-bounds` (added 2026-12-24 by Claude, thread \"\"Prove lower bounds for our records\"\")\",294,1,dd00119807313aabdc343427fc8ebf71ec561199,https://github.com/jjoshua2/open-problems/blob/1790f5aa5a9096f3fb384443199fe9234011e90b/CERTIFIED_LOWER_BOUNDS.md#L294"
+  ]
+}

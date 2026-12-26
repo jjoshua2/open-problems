@@ -7336,3 +7336,11 @@ Arena_rewrite author; united_atom_audit independent. Four actual existing IDs at
 | Heisenberg/triangular_100_O | -36928639/65000000 | -36928639/162500 | TRIANGULAR-OPEN-CORNER-CYCLE | ready; strict independently verified exact finite lower |
 | Heisenberg/triangular_144_O | -208815983/367500000 | -1252895898/3828125 | TRIANGULAR-OPEN-CORNER-CYCLE | ready; strict independently verified exact finite lower |
 | Heisenberg/triangular_196_O | -1809983311/3185000000 | -1809983311/4062500 | TRIANGULAR-OPEN-CORNER-CYCLE | ready; strict independently verified exact finite lower |
+
+## Credited corrected entropy transfer to missed periodic Shastry–Sutherland 64-site geometry (2026-12-26 UTC)
+
+Actual 8×8 P J/Jd=.8, spin-half. Claude's prior source entropy certificate `shastry8_15` and independently corrected rounding proof explicitly included N=64; this row was omitted by the historical active-registry transfer, not rejected by geometry. Independent archive hash/header replay, literal 128 NN/32 dimer bonds, exact 128 affine automorphisms and weighted cover, nonaliased 28-site cluster/partner support and four overlap maps pass; off-list L=6 aliases and fails. Prior corrected entropy numerical proof inherited, no new cold floating replay or original solver. One existing finite ID improves +.0083157 per site, no new distinct coverage. [Proof](research/certified-shastry64-entropy-missed-transfer/README.md), [independent audit](research/certified-shastry64-entropy-missed-transfer/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical lower/site | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| ShastrySutherland/square_64_P_J0.8_Jd1 | -4584783/10000000 S.S/site | -9169566/78125 | ENT-CORRECTED shastry8_15 finite64 transfer | ready, credited Claude witness with independently corrected rounding; exact finite transfer independently audited |

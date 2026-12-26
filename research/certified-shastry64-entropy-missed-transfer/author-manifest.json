@@ -1,0 +1,21 @@
+{
+  "status": "author exact finite-geometry transfer, peer pending; prior rounding proof inherited",
+  "files": {
+    "README.md": "39a172e798b6a6bedcacc07ec25911c9dc95f861",
+    "extract.js": "ac472b19993227c847ddfaf2652f31213917589d",
+    "header.json": "b4eb84bafbad9f0763718f378e4b19dfc223edf8",
+    "geometry.js": "73f680e660ccec079816e3a95cc1d43f460c2f97",
+    "geometry.json": "5db4bc95a8d5c0d58e4bf51caa9b3f3a887ef9c3",
+    "source-readback.json": "3b0325ff01cc95248f0ae509cbc338be844b063d",
+    "previous-active.json": "5815a02880eb804d0807f4cc9b8c1c39a23da3f1",
+    "archive-hashes.json": "4781c70f5bbdc35a9058d64ad2c74afb41b4c86e",
+    "prior-tightened.log": "e4f7491f81f5ac9432ea3b4deea01fea15d03942",
+    "prior-tightened.json": "54bcb6a650c2e0a7190dde39dd010fed3b3c24ad",
+    "prior-transfer.py": "5e2252e2ca8c8cfdee6e5f8ce4b1e5ce84c409ae"
+  },
+  "prior": "01148fcbf0ee3d1c48fa0d1bd5dc3ce05002dabf",
+  "old": "-233397/500000",
+  "new": "-4584783/10000000",
+  "raw": "-9169566/78125",
+  "supersedes": "848f1bee09f0e89db9447a9378966df9451755e8"
+}

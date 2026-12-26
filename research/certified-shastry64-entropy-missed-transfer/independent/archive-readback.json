@@ -1,0 +1,218 @@
+{
+  "archive": "20b928cad342f8511d9233909e77078a8d61b501cc3dd8f7e254239adc7115a2",
+  "len": 5255495,
+  "NPZ": "8cb344d1de422d9b93e673b9c8247a1cd499633a342cc1c44b3706f1e0f9286b",
+  "header": true,
+  "list": [
+    {
+      "name": "./",
+      "size": 0
+    },
+    {
+      "name": "./README.md",
+      "size": 4267
+    },
+    {
+      "name": "./LICENSE_QMBL.txt",
+      "size": 11345
+    },
+    {
+      "name": "./shastry8_15.tightened.json",
+      "size": 846
+    },
+    {
+      "name": "./corrected.log",
+      "size": 2507
+    },
+    {
+      "name": "./tightened.log",
+      "size": 2509
+    },
+    {
+      "name": "./honeycomb14_J2.corrected.json",
+      "size": 191
+    },
+    {
+      "name": "./shastry7_15.tightened.json",
+      "size": 846
+    },
+    {
+      "name": "./certified_rows.json",
+      "size": 5661
+    },
+    {
+      "name": "./verify_transfer.py",
+      "size": 4567
+    },
+    {
+      "name": "./honeycomb14_J2.tightened.json",
+      "size": 191
+    },
+    {
+      "name": "./SHA256SUMS",
+      "size": 4365
+    },
+    {
+      "name": "./official/",
+      "size": 0
+    },
+    {
+      "name": "./official/ShastrySutherland__square_400_O_J0.8_Jd1.json",
+      "size": 14783
+    },
+    {
+      "name": "./official/Heisenberg__honeycomb-7x7_98_P.json",
+      "size": 13807
+    },
+    {
+      "name": "./official/ShastrySutherland__square_196_P_J0.8_Jd1.json",
+      "size": 83433
+    },
+    {
+      "name": "./official/Heisenberg__shuriken_384_P.json",
+      "size": 9754
+    },
+    {
+      "name": "./official/Heisenberg__shuriken_216_P.json",
+      "size": 9751
+    },
+    {
+      "name": "./official/ShastrySutherland__square_256_P_J0.7_Jd1.json",
+      "size": 4451
+    },
+    {
+      "name": "./official/ShastrySutherland__square_144_P_J0.8_Jd1.json",
+      "size": 38854
+    },
+    {
+      "name": "./official/ShastrySutherland__square_324_P_J0.8_Jd1.json",
+      "size": 5793
+    },
+    {
+      "name": "./official/Heisenberg__shuriken_96_P.json",
+      "size": 37321
+    },
+    {
+      "name": "./official/ShastrySutherland__square_256_P_J0.8_Jd1.json",
+      "size": 5747
+    },
+    {
+      "name": "./official/ShastrySutherland__square_144_P_J0.7_Jd1.json",
+      "size": 48211
+    },
+    {
+      "name": "./official/J1J2__honeycomb-7x7_98_P_0.2.json",
+      "size": 12819
+    },
+    {
+      "name": "./official/ShastrySutherland__square_100_P_J0.8_Jd1.json",
+      "size": 41699
+    },
+    {
+      "name": "./shuriken14.corrected.json",
+      "size": 452
+    },
+    {
+      "name": "./transfer.log",
+      "size": 861
+    },
+    {
+      "name": "./tightened.py",
+      "size": 5923
+    },
+    {
+      "name": "./source/",
+      "size": 0
+    },
+    {
+      "name": "./source/check.py",
+      "size": 12716
+    },
+    {
+      "name": "./source/REPORT.md",
+      "size": 16182
+    },
+    {
+      "name": "./source/paths.py",
+      "size": 5391
+    },
+    {
+      "name": "./source/search.py",
+      "size": 18904
+    },
+    {
+      "name": "./source/words.cpp",
+      "size": 1707
+    },
+    {
+      "name": "./source/lattices.py",
+      "size": 8116
+    },
+    {
+      "name": "./source/certificates/",
+      "size": 0
+    },
+    {
+      "name": "./source/certificates/shastry7_15.npz",
+      "size": 1451380
+    },
+    {
+      "name": "./source/certificates/honeycomb14_J2.npz",
+      "size": 563428
+    },
+    {
+      "name": "./source/certificates/shastry8_15.npz",
+      "size": 1445288
+    },
+    {
+      "name": "./source/certificates/shuriken14.npz",
+      "size": 1188432
+    },
+    {
+      "name": "./source/certificates/honeycomb14b.npz",
+      "size": 569396
+    },
+    {
+      "name": "./shastry7_15.corrected.json",
+      "size": 845
+    },
+    {
+      "name": "./corrected.py",
+      "size": 5412
+    },
+    {
+      "name": "./shuriken14.tightened.json",
+      "size": 452
+    },
+    {
+      "name": "./honeycomb14b.tightened.json",
+      "size": 191
+    },
+    {
+      "name": "./shastry8_15.corrected.json",
+      "size": 845
+    },
+    {
+      "name": "./source_manifest.json",
+      "size": 1784
+    },
+    {
+      "name": "./registry_active_snapshot.json",
+      "size": 10251
+    },
+    {
+      "name": "./honeycomb14b.corrected.json",
+      "size": 191
+    }
+  ],
+  "priorLog": [
+    [
+      "./shastry8_15.tightened.json",
+      "{\n  \"physical_lower\": \"-4584783/10000000\",\n  \"cells\": [\n    [\n      64,\n      [\n        [\n          4,\n          0\n        ],\n        [\n          0,\n          4\n        ]\n      ]\n    ],\n    [\n      100,\n      [\n        [\n          5,\n          0\n        ],\n        [\n          0,\n          5\n        ]\n      ]\n    ],\n    [\n      144,\n      [\n        [\n          6,\n          0\n        ],\n        [\n          0,\n          6\n        ]\n      ]\n    ],\n    [\n      196,\n      [\n        [\n          7,\n          0\n        ],\n        [\n          0,\n          7\n        ]\n      ]\n    ],\n    [\n      256,\n      [\n        [\n          8,\n          0\n        ],\n        [\n          0,\n          8\n        ]\n      ]\n    ],\n    [\n      324,\n      [\n        [\n          9,\n          0\n        ],\n        [\n          0,\n          9\n        ]\n      ]\n    ]\n  ]\n}\n"
+    ],
+    [
+      "./tightened.log",
+      "   proposals after 0 s\n   cluster 0: 14 sites, T = 0.05545, contribution -0.55393751, error of the exponent 1.0e-05, of its exponential 7.7e-11  (4 s)\n/workspace/scratch/11ceae138d77/qmbl_ent_corrected/source/certificates/honeycomb14b.npz: E0/N >= -0.5539376  PROVED for the infinite lattice and the cells with [98] sites  (4 s)\n   proposals after 0 s\n   cluster 0: 14 sites, T = 0.03293, contribution -0.45966350, error of the exponent 1.0e-05, of its exponential 7.7e-11  (5 s)\n/workspace/scratch/11ceae138d77/qmbl_ent_corrected/source/certificates/honeycomb14_J2.npz: E0/N >= -0.4596636  PROVED for the infinite lattice and the cells with [98] sites  (5 s)\n   proposals after 0 s\n   cluster 0: 14 sites, T = 0.04742, contribution -0.44937841, error of the exponent 1.0e-05, of its exponential 3.8e-11  (4 s)\n/workspace/scratch/11ceae138d77/qmbl_ent_corrected/source/certificates/shuriken14.npz: E0/N >= -0.4493785  PROVED for the infinite lattice and the cells with [96, 216, 384] sites  (4 s)\n   proposals after 0 s\n   cluster 0: 15 sites, T = 0.00916, contribution -0.39956606, error of the exponent 1.0e-05, of its exponential 1.9e-10  (19 s)\n/workspace/scratch/11ceae138d77/qmbl_ent_corrected/source/certificates/shastry7_15.npz: E0/N >= -0.3995661  PROVED for the infinite lattice and the cells with [64, 100, 144, 196, 256, 324] sites  (19 s)\n   proposals after 0 s\n   cluster 0: 15 sites, T = 0.01067, contribution -0.45847810, error of the exponent 1.0e-05, of its exponential 1.8e-10  (20 s)\n/workspace/scratch/11ceae138d77/qmbl_ent_corrected/source/certificates/shastry8_15.npz: E0/N >= -0.4584782  PROVED for the infinite lattice and the cells with [64, 100, 144, 196, 256, 324] sites  (20 s)\n{\"honeycomb14b\": {\"physical_lower\": \"-5539377/10000000\", \"cells\": [[98, [[7, 0], [0, 7]]]]}, \"honeycomb14_J2\": {\"physical_lower\": \"-4596637/10000000\", \"cells\": [[98, [[7, 0], [0, 7]]]]}, \"shuriken14\": {\"physical_lower\": \"-2246893/5000000\", \"cells\": [[96, [[4, 0], [0, 4]]], [216, [[6, 0], [0, 6]]], [384, [[8, 0], [0, 8]]]]}, \"shastry7_15\": {\"physical_lower\": \"-3995661/10000000\", \"cells\": [[64, [[4, 0], [0, 4]]], [100, [[5, 0], [0, 5]]], [144, [[6, 0], [0, 6]]], [196, [[7, 0], [0, 7]]], [256, [[8, 0], [0, 8]]], [324, [[9, 0], [0, 9]]]]}, \"shastry8_15\": {\"physical_lower\": \"-4584783/10000000\", \"cells\": [[64, [[4, 0], [0, 4]]], [100, [[5, 0], [0, 5]]], [144, [[6, 0], [0, 6]]], [196, [[7, 0], [0, 7]]], [256, [[8, 0], [0, 8]]], [324, [[9, 0], [0, 9]]]]}}\n\nreal\t0m52.387s\nuser\t0m49.832s\nsys\t0m2.538s\n"
+    ]
+  ]
+}
