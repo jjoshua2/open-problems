@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-164 papers and other teams' entries, 173 formulas, 126 pieces of code, 67 ideas.
+164 papers and other teams' entries, 176 formulas, 126 pieces of code, 68 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -44,6 +44,7 @@ How to add an entry: [README.md](README.md).
 | [Smooth cap for the positive squared-displacement Jastrow term](formulas/capped-displacement-square.md) | ours | derived | HEG2D | E-049, E-050, E-089, E-090, V-053, F-095 |
 | [One response direction for all charge-shell changes](formulas/charge-shell-response-row.md) | ours | derived | HEG2D | E-069, E-070, E-085, F-076 |
 | [Carry a fitted charge Jastrow to another particle number](formulas/charge-transfer-across-size.md) | ours | mismatch | HEG2D | V-057, V-058, F-066, F-069, F-070, E-059 … |
+| [cluster_cover_entropy_independent_audit](formulas/cluster_cover_entropy_independent_audit.md) |  |  |  |  |
 | [Oscillator price of the motion, amplitude and their interaction](formulas/collective-oscillator-costs.md) | ours | derived | HEG2D | E-063, E-070, E-085, F-072, F-074, F-079 |
 | [Exact singlet projection of a collinear Slater determinant](formulas/collinear-singlet-pencil.md) | ours | derived | HEG2D, HEG3D | Q-06 |
 | [How two verifier runs become one entry](formulas/combining-two-measurements.md) | standard | checked | all | E-137, E-138 |
@@ -79,6 +80,7 @@ How to add an entry: [README.md](README.md).
 | [Starting charge shells: RPA minus what the state already has](formulas/finite-shell-jastrow-start.md) | ours | derived | HEG2D | V-065, V-066, E-082, F-090 |
 | [Leading finite-size corrections for the 2D electron gas](formulas/finite-size-2d-long-wave.md) | paper | mismatch | HEG2D |  |
 | [Spin peak and cost of a winding singlet at fixed wavevector](formulas/fixed-q-spin-winding.md) | ours | derived | HEG2D | O-03, V-001, F-109 |
+| [fixed-sector-cluster-cover-entropy](formulas/fixed-sector-cluster-cover-entropy.md) |  |  |  |  |
 | [Extend amplitude and kinetic prices to longer flows from two fitted lengths](formulas/flow-length-continuation.md) | ours | derived | HEG2D | E-074, E-075, E-076, E-077 |
 | [Probe noise of the flow determinant grows linearly in N at fixed step strength](formulas/flow-probe-noise-scaling.md) | ours | derived | HEG2D | E-166, O-46 |
 | [Determinant of one flow step from local blocks and one positive random probe](formulas/flow-volume-local-blocks.md) | ours | derived | HEG2D | E-166 |
@@ -114,6 +116,7 @@ How to add an entry: [README.md](README.md).
 | [Backflow and pairing terms that move the nodes of the 14- and 26-electron states](formulas/moved-node-backflow-and-pairing.md) | ours | derived | HEG3D, HEG2D | V-098, V-097, V-099, V-080, V-105, F-106 … |
 | [Choosing the bond sizes of a matrix product state under a cost limit](formulas/mps-bond-sizes-under-a-cost-limit.md) | ours | checked | J1J2, tJ, Hubbard, Heisenberg, TFIsing |  |
 | [Energy of a matrix product state, and how it follows the discarded weight](formulas/mps-energy-and-truncation-error.md) | standard | checked | TFIsing, Impurity, Hubbard, tJ, J1J2 | E-137, E-141, E-143, E-144 |
+| [Energy variance of a matrix product state follows a power law in the remaining gap, with omega the residual excitation energy](formulas/mps-variance-power-law.md) | ours | checked | tJ, Hubbard, J1J2, Heisenberg | E-242 |
 | [Nearest-neighbour backflow for a Hubbard determinant](formulas/nearest-neighbour-backflow-hubbard.md) | paper | unchecked | Hubbard | Q-10 |
 | [Four- and five-electron terms at pair cost](formulas/neighbor-star-contractions.md) | ours | derived | HEG2D, HEG3D | V-017, V-016, V-095, V-082, E-107, E-106 … |
 | [Nested inversion pairs give a highest-weight electron fluid at zero total momentum](formulas/nested-inversion-pairs.md) | standard | derived | HEG2D | Q-06 |
@@ -245,6 +248,7 @@ How to add an entry: [README.md](README.md).
 | [Mean-field determinants as first entries on empty rows](ideas/mean-field-footholds.md) | works | HEG2D, HEG3D, Hchain, Hubbard | E-128, E-145, F-136, V-102 |
 | [Extra backflow, pairing and dressed orbitals for 14 and 26 electrons](ideas/moving-the-nodes-of-small-cells.md) | works | HEG3D, HEG2D | V-098, V-097, V-099, V-083, E-123, E-124 … |
 | [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) | works | J1J2 | F-191 |
+| [Converged-ladder variance extrapolation protocol for exact-MPS energies](ideas/mps-variance-extrapolation-protocol.md) | mixed | tJ, Hubbard, J1J2, Heisenberg | E-242 |
 | [Small neural correction on top of a physical state](ideas/neural-residual-on-physics-state.md) | overtaken | HEG2D | V-023, V-024, V-025, V-026, V-027, E-031 … |
 | [Alternate node and amplitude steps, or solve them together](ideas/node-and-amplitude-optimization-order.md) | mixed | HEG2D, HEG3D | V-105, E-152, E-153, E-154, E-150, E-151 … |
 | [Choose the shape and strength of the outer amplitude](ideas/outer-amplitude-shape.md) | mixed | HEG2D | V-052, V-054, V-055, V-056, E-046, E-047 … |
@@ -410,6 +414,16 @@ Our inference unless marked. Each idea page says what would have to change.
 - [One Gaussian field for both the motion and a many-electron amplitude](ideas/gaussian-path-backflow.md) (overtaken on HEG2D)
 - [A simple law for how polarization moves the motion and amplitude costs](ideas/spin-polarization-response.md) (failed on HEG2D)
 
+**To Hchain:**
+
+- [Carry the 36-parameter base state to cells nobody optimized](ideas/base-state-on-new-closed-shells.md) (works on HEG2D, HEG3D)
+- [Find and repair states that favour clustered electrons](ideas/compression-safe-states.md) (works on HEG2D, HEG3D; carried over: partly)
+- [Small exact solutions as rows and as tests](ideas/exact-diagonalisation-as-reference.md) (works on Hubbard, J1J2, Heisenberg, TFIsing, Holstein; carried over: partly)
+- [Matrix product states for impurity models, scored exactly](ideas/exact-mps-for-impurity-models.md) (works on Impurity)
+- [Repair the electron contact slope behind backflow and a map](ideas/contact-cusp-after-flow.md) (mixed on HEG2D)
+- [Converged-ladder variance extrapolation protocol for exact-MPS energies](ideas/mps-variance-extrapolation-protocol.md) (mixed on tJ, Hubbard, J1J2, Heisenberg)
+- [Screen a state for hidden clusters by the mean response to squeezing](ideas/compression-screen-by-mean.md) (open on HEG2D, HEG3D)
+
 **To Heisenberg:**
 
 - [Krylov spans, canonical exponentials, propagator backflow and local-energy factors are four parametrizations of one correction object](ideas/correction-channels-one-object.md) (works on Hubbard, tJ, HEG2D, HEG3D; carried over: partly)
@@ -429,14 +443,14 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
 - [Stripe determinant with a full Jastrow for the 8x48 Hubbard cell](ideas/hubbard-stripe-slater-jastrow.md) (open on Hubbard; carried over: partly)
 
-**To Hchain:**
+**To Impurity:**
 
 - [Carry the 36-parameter base state to cells nobody optimized](ideas/base-state-on-new-closed-shells.md) (works on HEG2D, HEG3D)
-- [Find and repair states that favour clustered electrons](ideas/compression-safe-states.md) (works on HEG2D, HEG3D; carried over: partly)
+- [Solve the 2D Ising model in the basis where parity is diagonal, then rotate back](ideas/dmrg-in-the-parity-basis.md) (works on TFIsing)
 - [Small exact solutions as rows and as tests](ideas/exact-diagonalisation-as-reference.md) (works on Hubbard, J1J2, Heisenberg, TFIsing, Holstein; carried over: partly)
-- [Matrix product states for impurity models, scored exactly](ideas/exact-mps-for-impurity-models.md) (works on Impurity)
-- [Repair the electron contact slope behind backflow and a map](ideas/contact-cusp-after-flow.md) (mixed on HEG2D)
-- [Screen a state for hidden clusters by the mean response to squeezing](ideas/compression-screen-by-mean.md) (open on HEG2D, HEG3D)
+- [Exact-MPS lattice entries — production economics and the per-class record structure](ideas/exact-mps-production-economics.md) (works on TFIsing, J1J2, tJ, Hubbard, Heisenberg)
+- [Mean-field determinants as first entries on empty rows](ideas/mean-field-footholds.md) (works on HEG2D, HEG3D, Hchain, Hubbard; carried over: partly)
+- [Converged-ladder variance extrapolation protocol for exact-MPS energies](ideas/mps-variance-extrapolation-protocol.md) (mixed on tJ, Hubbard, J1J2, Heisenberg)
 
 **To Molecule:**
 
@@ -447,14 +461,6 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Repair the electron contact slope behind backflow and a map](ideas/contact-cusp-after-flow.md) (mixed on HEG2D)
 - [Screen a state for hidden clusters by the mean response to squeezing](ideas/compression-screen-by-mean.md) (open on HEG2D, HEG3D)
 
-**To Impurity:**
-
-- [Carry the 36-parameter base state to cells nobody optimized](ideas/base-state-on-new-closed-shells.md) (works on HEG2D, HEG3D)
-- [Solve the 2D Ising model in the basis where parity is diagonal, then rotate back](ideas/dmrg-in-the-parity-basis.md) (works on TFIsing)
-- [Small exact solutions as rows and as tests](ideas/exact-diagonalisation-as-reference.md) (works on Hubbard, J1J2, Heisenberg, TFIsing, Holstein; carried over: partly)
-- [Exact-MPS lattice entries — production economics and the per-class record structure](ideas/exact-mps-production-economics.md) (works on TFIsing, J1J2, tJ, Hubbard, Heisenberg)
-- [Mean-field determinants as first entries on empty rows](ideas/mean-field-footholds.md) (works on HEG2D, HEG3D, Hchain, Hubbard; carried over: partly)
-
 **To J1-J2:**
 
 - [Short-axis snake order for DMRG on narrow open rectangles](ideas/dmrg-ordering-orientation-rectangles.md) (works on tJ)
@@ -463,6 +469,11 @@ Our inference unless marked. Each idea page says what would have to change.
 **To TFIsing:**
 
 - [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) (works on J1J2)
+- [Converged-ladder variance extrapolation protocol for exact-MPS energies](ideas/mps-variance-extrapolation-protocol.md) (mixed on tJ, Hubbard, J1J2, Heisenberg)
+
+**To HEG:**
+
+- [Converged-ladder variance extrapolation protocol for exact-MPS energies](ideas/mps-variance-extrapolation-protocol.md) (mixed on tJ, Hubbard, J1J2, Heisenberg)
 
 **To Transverse-field Ising:**
 

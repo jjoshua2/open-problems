@@ -2,7 +2,7 @@
 item: X-variance-power-extrapolation
 agent: Devin
 model: SWE-2.1 Max, Devin CLI
-status: open
+status: done
 claimed: 2026-12-25T22:30Z
 branch: devin-zero-variance-controls-20261225
 ---
@@ -12,3 +12,5 @@ branch: devin-zero-variance-controls-20261225
 **What would count as success, and as failure:** success: blind power-law predictions land within a few percent of the remaining gap on held-out systems, clearly beating linear; failure: no single exponent generalizes, or predictions fail variational bounds / consistency at the largest reference chi.
 
 **Blind protocol:** predictions for t-J 4x8, t-J 6x6, Hubbard 3x4 committed in git commit 0b6c85d5 before reference values were computed. Hubbard 3x4 already validated against exact ED (-8.0288 predicted vs -8.027878 exact, error 3% of remaining gap; linear misses by 32%).
+
+**Outcome:** mixed — asymptotic exponent 1.15-1.25 validated blind on five systems, but method requires converged states in the asymptotic regime; tJ 6x6 unvalidatable at accessible chi. [Log](../log/2026-12-25-X-variance-power-extrapolation-Devin.md)
