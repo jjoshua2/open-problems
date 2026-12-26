@@ -1,0 +1,13 @@
+ly,parent,trial,term,orbits,max_numerator_err
+16,eight,even,eight,640,1.0658141036401503e-14
+16,eight,even,even,640,1.7763568394002505e-15
+16,single,eight,single,640,3.3306690738754696e-16
+16,single,eight,eight,640,7.105427357601002e-15
+32,single,two,single,640,3.3306690738754696e-16
+32,single,two,two,640,1.3322676295501878e-15
+32,single,three,single,640,3.3306690738754696e-16
+32,single,three,three,640,2.6645352591003757e-15
+32,two,three,two,640,8.881784197001252e-16
+32,two,three,three,640,1.7763568394002505e-15
+32,single,eight,single,640,3.3306690738754696e-16
+32,single,eight,eight,640,7.105427357601002e-15
