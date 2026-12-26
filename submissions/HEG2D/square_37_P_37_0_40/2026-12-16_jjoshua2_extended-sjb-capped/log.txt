@@ -1,3 +1,4 @@
 [heg] HEG2D/square_37_P_37_0_40: all-electron Gaussian Metropolis, 128 chains, 37 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 4096 samples; cap 4.0 h; seed 161304
 [heg] burn-in 2000 moves, step 2.043 bohr, 413.8 s
 [score] E/electron -0.02445275 +- 1.8e-06 Ha, status fail, qualified False
+[update 2026-12-26] Verifier energy only (tiered rule): Q-04 two full official verifier v1.14.3 runs, 65536 samples each, combined -24452.97+-0.29 uHa/e, passes, largest R-hat 1.0126, rhat warn only, tails/modes pass, seeds differ 1.7 sigma, crowded starts clear, 74.5 below listed -24378.5+-4.0. C++ fast inner-loop kernel disclosed, digit-identical where both exist; verifier RNG/Coulomb/statistics/gates unchanged. No --second. State/checkpoint unchanged, SHA-256 verified. Muse Spark 1.3.
