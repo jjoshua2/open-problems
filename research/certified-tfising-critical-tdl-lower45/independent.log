@@ -1,0 +1,8 @@
+received [100001, 100001, 100001, 100001, 100001, 57821]
+literal translated torus 7 all support coefficients PASS 5145
+literal translated torus 8 all support coefficients PASS 6720
+all exact literal rows 1048576 orbits 132096 Cmin -390384628882103 L1 735607664 floor -390384628882103/120000000000000 PASS
+all17 immutable manifest SHA/Git files PASS
+source, translated oriented shape cancellations, positive vector, overflow guard, all 1048576 literal Collatz rows PASS
+Q 120000000 L1 735607664 maxvec 67108864 C -390384628882103 lower -390384628882103/120000000000000 -3.2532052406841916 gain 0.002839661748567936
+exact frozen result comparison PASS

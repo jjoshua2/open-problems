@@ -1,0 +1,2 @@
+source, translated oriented shape cancellations, positive vector, overflow guard, all 1048576 literal Collatz rows PASS
+Q 120000000 L1 735607664 maxvec 67108864 C -390384628882103 lower -390384628882103/120000000000000 -3.2532052406841916 gain 0.002839661748567936
