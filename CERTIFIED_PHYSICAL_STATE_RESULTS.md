@@ -2323,3 +2323,14 @@ Actual O8 fixed4+4 spinful Hubbard–Holstein, t1,U8,ω=1/4,g=1/2 unshifted dens
 | HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | Probability at least one nonuniform bare phonon | >.00036245 |
 | HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | Uniform bare phonon mean | =32 |
 | HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | Total bare phonon mean | >32.00036245 |
+
+## Actual O121 h4/h3.5 finite ordinary NN bond negativity
+
+Credited existing decomposable energy witness (prior author5cf0a021e8e775ba579f004dd43eb1fa8f822013 and O144 proof2ce2e992b8d9081e1d6ae402060857a0b351c19d/677db53131a9261819230b24e2c34090407458c8; standard Vidal/Werner ordinary two-qubit negativity). Actual O121 220 bonds, a=h/4, W=(1+a²)I−XX−a(ZI+IZ)=4vv†+2ss†+(2a²ss†)^Γ. Boundary field residual exact a(4N−2B), ∥Q∥=2a², mean lower and count ceil(440 mean). Ground h4 mean≥.03309524152605 count15; h3.5 mean≥.040238405169208166 (exact fraction) count18. Any mixed ground-supported state, no individual bond uniformity. At finite Gibbs E/N≤U+T ln2, exact ln2<.693148 via atanh series; uniform sufficient T≤.17/.16 positive, no actual thermal monotonicity, next .18/.17 witness nonwins (not disappearance). Prior O121 h4 local negativity sufficient .04, QFI .0725 separate collective witness; not first physical result. No phase, SSR/depth>2, TDL/Tc or energy increment from this corollary. Author7c22939a529b50630723765833c23851c20f024d, peer64ae332f57585b2ea3d0587f0860df721b3babe8. [Independent exact corollary](research/certified-TFI-O121-sparse-frontier-prefix-suffix-upper/independent/physics-audit.md).
+
+| Instance | Tmax/J (ground at0, sufficient all T≤Tmax) | Mean NN negativity lower (exact) | Entangled NN count lower |
+|---|---:|---:|---:|
+| TFIsing/square_121_O_4 | 0/1 | 661904830521/20000000000000 | 15 |
+| TFIsing/square_121_O_3.5 | 0/1 | 1232301158307/30625000000000 | 18 |
+| TFIsing/square_121_O_4 | 17/100 | 13811450521/20000000000000 | 1 |
+| TFIsing/square_121_O_3.5 | 4/25 | 12360678307/30625000000000 | 1 |

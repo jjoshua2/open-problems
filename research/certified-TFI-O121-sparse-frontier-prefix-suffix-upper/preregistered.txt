@@ -1,0 +1,9 @@
+{
+  "title": "O121 h3.5/h4 compact sparse frontier transfer",
+  "sources": [
+    "b639c373edcddfd66c67e82d04a02e5f3413774a",
+    "bb3dea3de1e1cd186aa0b25ae1fcc0061ee15191"
+  ],
+  "prior": "d656033992ff433b1f01cb551a312fc340272725",
+  "plan": "Actual 11x11 open h4 primary and h3.5 heldout. No dedicated current finite U, strongest nominal PEPS−4.12071(1)/−3.64116(1) convergence estimate not sigma. General frontier graph: retain all motifs span rows≤1 with horizontal span≤2 when row-span1 (all intra-row long), retain row-span2 only if all extreme-row sites in reflective selected columns [1,2,L−3,L−2] k4; compare k0 and k2=[floor((L−1)/4),reflection] with same coefficients. D2. Actual max frontier18 k4,16 k2,14 k0. Starting p_h=p3*(3/h)^order vector [1,2,2,3,3,4,3,3,3,4,3,4,5,4,5]; L6 calibrate h4 and h3.5 (separate) all active, fixed actual transfer; simple NN+diag same initial/refit compare. Actual exact best if useful, no claim actual nominal unless comparison. Small literal checks, exact sources, no VM."
+}

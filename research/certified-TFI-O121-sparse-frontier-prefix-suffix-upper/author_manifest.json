@@ -1,0 +1,60 @@
+{
+  "title": "O121 h4/h3.5 compact sparse frontier exact uppers",
+  "refs": {
+    "numeric": "8c028be0af45743f6b3d2e2d48dd7d467fe6ef0e",
+    "exact": "0374b7de22764dd99846cdbdfd905f8d1a101a55",
+    "controls": "90d14dcda00dbbe6ad1b5b7927039a5a85176f19",
+    "small": "508fe7a73cc8781a69bc52265e4f40cc77395161",
+    "numericCtrl": "ae2a497a794698d38f2182f329c8848a3182fa91",
+    "cal": "d58f4b80f85b5d05e6b99dd269ad025da68f5bbb",
+    "baseline": "ce00b8e71409f13aacfe2acfb6b40a2defd3a128",
+    "scaled2": "6a0689c769de349dc9874719429ad04a3bdb41d6",
+    "refit2": "86adeac053e68b2b1a50f68f292a2729ac3f8bef",
+    "source": "8b1d55121828af584366c6af93916c604ebb4e09",
+    "chunkCode": "1e2df335db8487245f60f8b58eb756e71f5f3d88",
+    "ratios": "a6aaefe1da7e88b7060c29d4bf71c2e6f28383be",
+    "geom": "5391fb0bfbcdddb37368b6b4efaf64f521130b12",
+    "lower": "3cea472416f3eeb513a1b8554e100fe24e6db8f5",
+    "simple": {
+      "code": "c7eb08588e8a04eeca03dc3918144072090b4d12",
+      "rows": "c1da2353ea332231e64ac8076613ba94676932a8"
+    },
+    "phys": "7c22939a529b50630723765833c23851c20f024d",
+    "readme": "77ecac3462f4c7143ddb749691241720e7741d8f"
+  },
+  "results": [
+    {
+      "h": "4",
+      "U": "-4.120346325874",
+      "receipt": "5dcf050ac85ff68086b6ed16972e64ac299048eb",
+      "small": "10470232fbaff080447a22f43c8af445fb05bf9d",
+      "chunks": [
+        "1a932555105cb91604290dcf126d262953c984ec",
+        "010ec0fc5786f2662e7f24614e12456e85b76ed7",
+        "81310e0168ba4f004568a66d0f2203e17b6e5cd5",
+        "f3ead77fae42d04d45c586c0022c070e8cf6210e",
+        "f84dcdc432bf8de988df322e20c38bcd59fb0468",
+        "74d9cf99e9d5a3130093de72edfeb8558d4167ed",
+        "f4fec93a3a9b12f508c8018d3a7620cc9c3e6c64"
+      ]
+    },
+    {
+      "h": "7/2",
+      "U": "-3.640436458772",
+      "receipt": "3844cff56e48d79d15205e4731827efb3c9f90e0",
+      "small": "78877954142f30b38bfa6853ad0e76d6d4ca3ca5",
+      "chunks": [
+        "c9430b1ae10782c7d6a58f0c2b2454e59e8331a3",
+        "2218bff0323e7ee2119d93dde7f42cfabf170d52",
+        "55f6c27c67ea41af5ffc56124502a66840d0aae5",
+        "2fe6c0edd4840171db79392867efca9c747b55cd",
+        "26d953a8d1ee07f6355ad07c62701576ed038f80",
+        "fb0e8fd11a0c9bebb6f595452c3fd4566060fed9",
+        "47bdc3cfbb83e0a9d629601ebc2ffcf7e259932a"
+      ]
+    }
+  ],
+  "prereg": "68d5378218ef4611e20b02915fd0a1f7628051bf",
+  "prior": "d656033992ff433b1f01cb551a312fc340272725",
+  "status": "two first dedicated finite uppers, material vs exact matched control, nominal stronger, peer pending no registry"
+}

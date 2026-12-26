@@ -1,0 +1,14 @@
+{
+  "status": "independent PASS two exact uppers and reusable prefix/suffix method",
+  "author": "811cf49ae2cd8480ae76969a191d76adb1586a92",
+  "audit": "30f29cc00df0544b16207fdf5e48fd0cb32d4894",
+  "checker": "5a07868e8b2e70849f93c5056b024c9248e2e5cd",
+  "comparison": "a516d5c29268e79d38499cc4146cf6e1fe8a334e",
+  "small": "c975a5d74b76baf6e3c1fa45599787c61003c5e2",
+  "controls": "07be66dd3a2ce4a0442870ec2df54de5fbdf017f",
+  "actual4": "e859917d4d1954659da80a1efd13e4d50c067a2b",
+  "actual35": "377487abd1ac48349cc90d0c94dba27997266793",
+  "upper4": "-4.120346332822",
+  "upper35": "-3.640436468937",
+  "physics": "64ae332f57585b2ea3d0587f0860df721b3babe8"
+}

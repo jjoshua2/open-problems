@@ -1,0 +1,7 @@
+{
+  "sha": "5e8aef642c450074ab3a266264f9cca886f0ee6d",
+  "rows": [
+    "TFIsing/square_121_O_3.5,-36434911/10000000,-4408624231/10000000,-3.6434911,-440.8624231,121,\"TFIS-RPC, interior: 4 x 6 torus\",ready,\"TFIS-RPC — mirror argument, exact small cells and sums of squares for 24 transverse-field Ising squares (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",3181,2,e728755b9836ee8e3da5bfb2d3337a9df5376bef,https://github.com/jjoshua2/open-problems/blob/521a968bb58a3b5c0d7bbeb80bae3be37ca868b7/CERTIFIED_LOWER_BOUNDS.md#L3181",
+    "TFIsing/square_121_O_4,-1288079/312500,-155857559/312500,-4.1218528,-498.7441888,121,\"TFIS-RPC, interior: 4 x 6 torus\",ready,\"TFIS-RPC — mirror argument, exact small cells and sums of squares for 24 transverse-field Ising squares (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",3182,2,e728755b9836ee8e3da5bfb2d3337a9df5376bef,https://github.com/jjoshua2/open-problems/blob/521a968bb58a3b5c0d7bbeb80bae3be37ca868b7/CERTIFIED_LOWER_BOUNDS.md#L3182"
+  ]
+}

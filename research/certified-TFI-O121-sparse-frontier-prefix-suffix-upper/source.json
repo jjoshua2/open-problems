@@ -1,0 +1,62 @@
+[
+  {
+    "id": "square_121_O_4",
+    "live": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+    "pin": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+    "identical": true,
+    "params": {
+      "h": 4
+    },
+    "cluster": "11 x 11 square lattice, open boundaries in both directions (arXiv:1405.3259: 'the two-dimensional square lattice geometry with open boundary conditions and size N = L × L considered throughout this work', Ising runs 'only for the two system sizes 11 × 11 and 21 × 21')",
+    "rows": [
+      {
+        "energy": -498.59744,
+        "sigma": null,
+        "method": "full update",
+        "reported": "-4.12064(2)"
+      },
+      {
+        "energy": -498.60591,
+        "sigma": null,
+        "method": "full update",
+        "reported": "-4.12071(1)"
+      },
+      {
+        "energy": -498.60591,
+        "sigma": null,
+        "method": "full update",
+        "reported": "-4.12071(1)"
+      }
+    ]
+  },
+  {
+    "id": "square_121_O_3.5",
+    "live": "bb3dea3de1e1cd186aa0b25ae1fcc0061ee15191",
+    "pin": "bb3dea3de1e1cd186aa0b25ae1fcc0061ee15191",
+    "identical": true,
+    "params": {
+      "h": 3.5
+    },
+    "cluster": "11 x 11 square lattice, open boundaries in both directions (arXiv:1405.3259: 'the two-dimensional square lattice geometry with open boundary conditions and size N = L × L considered throughout this work', Ising runs 'only for the two system sizes 11 × 11 and 21 × 21')",
+    "rows": [
+      {
+        "energy": -440.55737,
+        "sigma": null,
+        "method": "full update",
+        "reported": "-3.64097(3)"
+      },
+      {
+        "energy": -440.58036,
+        "sigma": null,
+        "method": "full update",
+        "reported": "-3.64116(1)"
+      },
+      {
+        "energy": -440.58036,
+        "sigma": null,
+        "method": "full update",
+        "reported": "-3.64116(1)"
+      }
+    ]
+  }
+]
