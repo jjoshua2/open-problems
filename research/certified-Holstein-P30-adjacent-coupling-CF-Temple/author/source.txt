@@ -1,0 +1,97 @@
+{
+  "src": [
+    {
+      "path": "data/Holstein/chain_30_P_f1_w0.5_g1.14891.json",
+      "pin": "7816e231157ea649fe18a39f3fac58b1f0410129",
+      "live": "7816e231157ea649fe18a39f3fac58b1f0410129",
+      "same": true,
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 1.14891252931,
+        "spinless": true,
+        "N": 1
+      },
+      "rows": [
+        {
+          "E": -3.10155059,
+          "method": "VMC",
+          "note": "Supplemental Material, fig_2_hol.dat (Fig. 2, left), λ = 1.32, column hol_nh_0 (line 6 of sources/2405.08701-fig_2_hol.dat); version read: the journal text and Supplemental Material (PRB 112, 184310), 2026-11-25 | Table I of the journal version: Holstein coupling g sum_i c+_i c_i (b+_i + b_i), lambda = g^2 / (2 w t), so g = sqrt(2 lambda w0) = sqrt(lambda) at w0 = 0.5 (Fig. 2 caption); phonon term w0 sum b+b, no zero-point term; t = 1. One electron on the 30-site chain (Fig. 2 caption). Implied, not stated (RULES.md 8): (1) periodic boundaries. At lambda = 0 the NQS energies reach -1.999925 to -2.000000, below the lowest one-electron energy of the open chain, -2 cos(π/31) = -1.98974, and of the antiperiodic chain, -2 cos(π/30) = -1.98904, which no variational energy can do; the authors' code (github.com/ankit76/nn_eph, at commit 33a242f of 2024-04-12, before arXiv v1) builds the polaron hopping on a ring only. (2) the columns hol_nh_0 to hol_nh_3 are nH = 1, 5, 10, 20 in the legend order of Fig. 2: their relative errors against hol_ref are the plotted ones. (3) total energies in units of t: -2 at lambda = 0 is the k = 0 band bottom. Direct VMC energies of one optimised state; no error bars printed. No conversion."
+        },
+        {
+          "E": -3.13809171167,
+          "method": "VMC",
+          "note": "Supplemental Material, fig_2_hol.dat (Fig. 2, left), λ = 1.32, column hol_nh_1 (line 6 of sources/2405.08701-fig_2_hol.dat); version read: the journal text and Supplemental Material (PRB 112, 184310), 2026-11-25 | Table I of the journal version: Holstein coupling g sum_i c+_i c_i (b+_i + b_i), lambda = g^2 / (2 w t), so g = sqrt(2 lambda w0) = sqrt(lambda) at w0 = 0.5 (Fig. 2 caption); phonon term w0 sum b+b, no zero-point term; t = 1. One electron on the 30-site chain (Fig. 2 caption). Implied, not stated (RULES.md 8): (1) periodic boundaries. At lambda = 0 the NQS energies reach -1.999925 to -2.000000, below the lowest one-electron energy of the open chain, -2 cos(π/31) = -1.98974, and of the antiperiodic chain, -2 cos(π/30) = -1.98904, which no variational energy can do; the authors' code (github.com/ankit76/nn_eph, at commit 33a242f of 2024-04-12, before arXiv v1) builds the polaron hopping on a ring only. (2) the columns hol_nh_0 to hol_nh_3 are nH = 1, 5, 10, 20 in the legend order of Fig. 2: their relative errors against hol_ref are the plotted ones. (3) total energies in units of t: -2 at lambda = 0 is the k = 0 band bottom. Direct VMC energies of one optimised state; no error bars printed. No conversion."
+        },
+        {
+          "E": -3.14518691,
+          "method": "VMC",
+          "note": "Supplemental Material, fig_2_hol.dat (Fig. 2, left), λ = 1.32, column hol_nh_2 (line 6 of sources/2405.08701-fig_2_hol.dat); version read: the journal text and Supplemental Material (PRB 112, 184310), 2026-11-25 | Table I of the journal version: Holstein coupling g sum_i c+_i c_i (b+_i + b_i), lambda = g^2 / (2 w t), so g = sqrt(2 lambda w0) = sqrt(lambda) at w0 = 0.5 (Fig. 2 caption); phonon term w0 sum b+b, no zero-point term; t = 1. One electron on the 30-site chain (Fig. 2 caption). Implied, not stated (RULES.md 8): (1) periodic boundaries. At lambda = 0 the NQS energies reach -1.999925 to -2.000000, below the lowest one-electron energy of the open chain, -2 cos(π/31) = -1.98974, and of the antiperiodic chain, -2 cos(π/30) = -1.98904, which no variational energy can do; the authors' code (github.com/ankit76/nn_eph, at commit 33a242f of 2024-04-12, before arXiv v1) builds the polaron hopping on a ring only. (2) the columns hol_nh_0 to hol_nh_3 are nH = 1, 5, 10, 20 in the legend order of Fig. 2: their relative errors against hol_ref are the plotted ones. (3) total energies in units of t: -2 at lambda = 0 is the k = 0 band bottom. Direct VMC energies of one optimised state; no error bars printed. No conversion."
+        },
+        {
+          "E": -3.15082751,
+          "method": "VMC",
+          "note": "Supplemental Material, fig_2_hol.dat (Fig. 2, left), λ = 1.32, column hol_nh_3 (line 6 of sources/2405.08701-fig_2_hol.dat); version read: the journal text and Supplemental Material (PRB 112, 184310), 2026-11-25 | Table I of the journal version: Holstein coupling g sum_i c+_i c_i (b+_i + b_i), lambda = g^2 / (2 w t), so g = sqrt(2 lambda w0) = sqrt(lambda) at w0 = 0.5 (Fig. 2 caption); phonon term w0 sum b+b, no zero-point term; t = 1. One electron on the 30-site chain (Fig. 2 caption). Implied, not stated (RULES.md 8): (1) periodic boundaries. At lambda = 0 the NQS energies reach -1.999925 to -2.000000, below the lowest one-electron energy of the open chain, -2 cos(π/31) = -1.98974, and of the antiperiodic chain, -2 cos(π/30) = -1.98904, which no variational energy can do; the authors' code (github.com/ankit76/nn_eph, at commit 33a242f of 2024-04-12, before arXiv v1) builds the polaron hopping on a ring only. (2) the columns hol_nh_0 to hol_nh_3 are nH = 1, 5, 10, 20 in the legend order of Fig. 2: their relative errors against hol_ref are the plotted ones. (3) total energies in units of t: -2 at lambda = 0 is the k = 0 band bottom. Direct VMC energies of one optimised state; no error bars printed. No conversion."
+        },
+        {
+          "E": -3.151794355565601,
+          "method": "ED",
+          "reeval": -3.1517943555655896,
+          "note": "Total energy, t = 1, one electron on the periodic 30-site chain, H = -t sum (c+c + h.c.) + w sum b+b + g sum n (b+ + b), w = 0.5, g = 1.14891252931. Basis: 2,974,902 states: one electron at k = 0 with the phonon configurations (relative to the electron) reached from the phonon vacuum by 20 applications of the off-diagonal part of H. The energy dropped by 1.8e-7 in the last enlargement of the basis (issue #19); the strong-coupling 30-site rows are converged only to about 1e-9 to 1e-5, and stay upper bounds. The ground state is at k = 0: for one electron H is stoquastic after b -> -b and connected (Perron-Frobenius)."
+        }
+      ]
+    },
+    {
+      "path": "data/Holstein/chain_30_P_f1_w0.5_g0.812404.json",
+      "pin": "996d5c9277cca241ca996f0cfa5672ea8a51f7f7",
+      "live": "996d5c9277cca241ca996f0cfa5672ea8a51f7f7",
+      "same": true,
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 0.812403840464,
+        "spinless": true,
+        "N": 1
+      },
+      "rows": [
+        {
+          "E": -2.47902024,
+          "method": "VMC",
+          "note": "Supplemental Material, fig_2_hol.dat (Fig. 2, left), λ = 0.66, column hol_nh_0 (line 4 of sources/2405.08701-fig_2_hol.dat); version read: the journal text and Supplemental Material (PRB 112, 184310), 2026-11-25 | Table I of the journal version: Holstein coupling g sum_i c+_i c_i (b+_i + b_i), lambda = g^2 / (2 w t), so g = sqrt(2 lambda w0) = sqrt(lambda) at w0 = 0.5 (Fig. 2 caption); phonon term w0 sum b+b, no zero-point term; t = 1. One electron on the 30-site chain (Fig. 2 caption). Implied, not stated (RULES.md 8): (1) periodic boundaries. At lambda = 0 the NQS energies reach -1.999925 to -2.000000, below the lowest one-electron energy of the open chain, -2 cos(π/31) = -1.98974, and of the antiperiodic chain, -2 cos(π/30) = -1.98904, which no variational energy can do; the authors' code (github.com/ankit76/nn_eph, at commit 33a242f of 2024-04-12, before arXiv v1) builds the polaron hopping on a ring only. (2) the columns hol_nh_0 to hol_nh_3 are nH = 1, 5, 10, 20 in the legend order of Fig. 2: their relative errors against hol_ref are the plotted ones. (3) total energies in units of t: -2 at lambda = 0 is the k = 0 band bottom. Direct VMC energies of one optimised state; no error bars printed. No conversion."
+        },
+        {
+          "E": -2.48040593363,
+          "method": "VMC",
+          "note": "Supplemental Material, fig_2_hol.dat (Fig. 2, left), λ = 0.66, column hol_nh_1 (line 4 of sources/2405.08701-fig_2_hol.dat); version read: the journal text and Supplemental Material (PRB 112, 184310), 2026-11-25 | Table I of the journal version: Holstein coupling g sum_i c+_i c_i (b+_i + b_i), lambda = g^2 / (2 w t), so g = sqrt(2 lambda w0) = sqrt(lambda) at w0 = 0.5 (Fig. 2 caption); phonon term w0 sum b+b, no zero-point term; t = 1. One electron on the 30-site chain (Fig. 2 caption). Implied, not stated (RULES.md 8): (1) periodic boundaries. At lambda = 0 the NQS energies reach -1.999925 to -2.000000, below the lowest one-electron energy of the open chain, -2 cos(π/31) = -1.98974, and of the antiperiodic chain, -2 cos(π/30) = -1.98904, which no variational energy can do; the authors' code (github.com/ankit76/nn_eph, at commit 33a242f of 2024-04-12, before arXiv v1) builds the polaron hopping on a ring only. (2) the columns hol_nh_0 to hol_nh_3 are nH = 1, 5, 10, 20 in the legend order of Fig. 2: their relative errors against hol_ref are the plotted ones. (3) total energies in units of t: -2 at lambda = 0 is the k = 0 band bottom. Direct VMC energies of one optimised state; no error bars printed. No conversion."
+        },
+        {
+          "E": -2.48299707,
+          "method": "VMC",
+          "note": "Supplemental Material, fig_2_hol.dat (Fig. 2, left), λ = 0.66, column hol_nh_2 (line 4 of sources/2405.08701-fig_2_hol.dat); version read: the journal text and Supplemental Material (PRB 112, 184310), 2026-11-25 | Table I of the journal version: Holstein coupling g sum_i c+_i c_i (b+_i + b_i), lambda = g^2 / (2 w t), so g = sqrt(2 lambda w0) = sqrt(lambda) at w0 = 0.5 (Fig. 2 caption); phonon term w0 sum b+b, no zero-point term; t = 1. One electron on the 30-site chain (Fig. 2 caption). Implied, not stated (RULES.md 8): (1) periodic boundaries. At lambda = 0 the NQS energies reach -1.999925 to -2.000000, below the lowest one-electron energy of the open chain, -2 cos(π/31) = -1.98974, and of the antiperiodic chain, -2 cos(π/30) = -1.98904, which no variational energy can do; the authors' code (github.com/ankit76/nn_eph, at commit 33a242f of 2024-04-12, before arXiv v1) builds the polaron hopping on a ring only. (2) the columns hol_nh_0 to hol_nh_3 are nH = 1, 5, 10, 20 in the legend order of Fig. 2: their relative errors against hol_ref are the plotted ones. (3) total energies in units of t: -2 at lambda = 0 is the k = 0 band bottom. Direct VMC energies of one optimised state; no error bars printed. No conversion."
+        },
+        {
+          "E": -2.48314011,
+          "method": "VMC",
+          "note": "Supplemental Material, fig_2_hol.dat (Fig. 2, left), λ = 0.66, column hol_nh_3 (line 4 of sources/2405.08701-fig_2_hol.dat); version read: the journal text and Supplemental Material (PRB 112, 184310), 2026-11-25 | Table I of the journal version: Holstein coupling g sum_i c+_i c_i (b+_i + b_i), lambda = g^2 / (2 w t), so g = sqrt(2 lambda w0) = sqrt(lambda) at w0 = 0.5 (Fig. 2 caption); phonon term w0 sum b+b, no zero-point term; t = 1. One electron on the 30-site chain (Fig. 2 caption). Implied, not stated (RULES.md 8): (1) periodic boundaries. At lambda = 0 the NQS energies reach -1.999925 to -2.000000, below the lowest one-electron energy of the open chain, -2 cos(π/31) = -1.98974, and of the antiperiodic chain, -2 cos(π/30) = -1.98904, which no variational energy can do; the authors' code (github.com/ankit76/nn_eph, at commit 33a242f of 2024-04-12, before arXiv v1) builds the polaron hopping on a ring only. (2) the columns hol_nh_0 to hol_nh_3 are nH = 1, 5, 10, 20 in the legend order of Fig. 2: their relative errors against hol_ref are the plotted ones. (3) total energies in units of t: -2 at lambda = 0 is the k = 0 band bottom. Direct VMC energies of one optimised state; no error bars printed. No conversion."
+        },
+        {
+          "E": -2.4833340347779953,
+          "method": "ED",
+          "reeval": -2.483334034777995,
+          "note": "Total energy, t = 1, one electron on the periodic 30-site chain, H = -t sum (c+c + h.c.) + w sum b+b + g sum n (b+ + b), w = 0.5, g = 0.812403840464. Basis: 2,974,902 states: one electron at k = 0 with the phonon configurations (relative to the electron) reached from the phonon vacuum by 20 applications of the off-diagonal part of H. The energy dropped by 1.2e-12 in the last enlargement of the basis (issue #19). The ground state is at k = 0: for one electron H is stoquastic after b -> -b and connected (Perron-Frobenius)."
+        }
+      ]
+    }
+  ],
+  "lower": {
+    "sha": "29c22f2994f1aa581773bf5065535db9bec1a442",
+    "rows": [
+      "Holstein/chain_30_P_f1_w0.5_g0.812404,-12416692109/5000000000,-12416692109/5000000000,-2.4833384218,-2.4833384218,1,HOL-C,\"ready, double precision with allowance\",\"Tighter floors for 13 chain instances (2026-12-24, later the same day)\",347,2,4be3dee975eaccfb5a4738a5b420716748bfa7da,https://github.com/jjoshua2/open-problems/blob/5c4cdb81be4b3da3a20540afadbe1ea0da997d7d/CERTIFIED_LOWER_BOUNDS.md#L347",
+      "Holstein/chain_30_P_f1_w0.5_g1.14891,-6303604199/2000000000,-6303604199/2000000000,-3.1518020995,-3.1518020995,1,HOL-C,\"ready, double precision with allowance\",\"Tighter floors for 13 chain instances (2026-12-24, later the same day)\",349,2,4be3dee975eaccfb5a4738a5b420716748bfa7da,https://github.com/jjoshua2/open-problems/blob/5c4cdb81be4b3da3a20540afadbe1ea0da997d7d/CERTIFIED_LOWER_BOUNDS.md#L349"
+    ]
+  },
+  "upper": {
+    "sha": "eb15fec1cf0a6d43c3974ee8e1f14f70013da430",
+    "rows": []
+  }
+}
