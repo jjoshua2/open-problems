@@ -1,0 +1,7 @@
+function reserve(){const abs=x=>x<0n?-x:x,gcd=(a,b)=>b?gcd(b,a%b):abs(a),r=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let g=gcd(a,b);return[a/g,b/g]},q=s=>{s=String(s);if(s.includes('/'))return r(...s.split('/'));if(!s.includes('.'))return r(s);let[a,b]=s.split('.');return r(BigInt(a+b),10n**BigInt(b.length))},add=(a,b)=>r(a[0]*b[1]+a[1]*b[0],a[1]*b[1]),sub=(a,b)=>add(a,[-b[0],b[1]]),mul=(a,b)=>r(a[0]*b[0],a[1]*b[1]),div=(a,b)=>r(a[0]*b[1],a[1]*b[0]),le=(a,b)=>a[0]*b[1]<=a[1]*b[0],str=a=>a.map(String).join('/');const pLo=q(".165965"),pHi=q(".16598"),pNew=div(sub(r(1),div(sub(q("-3.03889319175"),q("-3.233395101296")),q(".25"))),r(2));
+const rr=q(".669"),t=q(".818"),a=q(".08298"),s=q(".4073"),S=q(".4075"),R=q(".00061935"),A=q(".005545"),r0=q("-3.24564760435"),err=q(".0000001");
+if(!(le(pNew,mul(rr,pLo))&&le(pNew,mul(mul(t,t),pLo))&&le(a,div(pLo,r(2)))&&le(mul(s,s),pLo)&&le(pHi,mul(S,S))&&le(pHi,q(".25"))))throw Error("ratio");
+const C=div(sub(R,mul(a,A)),sub(s,a));if(!le(r(0),C))throw Error("class budget");
+const simple=mul(t,R),mixed=add(mul(rr,R),mul(mul(sub(t,rr),S),C)),F=sub(sub(r0,mixed),err),target=q("-3.2460920");if(!(le(target,F)&&le(mixed,simple)&&le(q("-3.2462676"),target)))throw Error("floor");
+return Object.fromEntries(Object.entries({pLo,pHi,pNew,rr,t,a,s,S,R,A,r0,err,C,simple,mixed,F,target,gain:sub(target,q("-3.2462676"))}).map(([k,v])=>[k,str(v)]));}
+if(typeof module!=="undefined")module.exports={reserve};
