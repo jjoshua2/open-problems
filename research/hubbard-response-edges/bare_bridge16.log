@@ -1,0 +1,36 @@
+0 0 elapsed 16.16
+0 128 elapsed 24.52
+0 256 elapsed 31.97
+0 384 elapsed 39.26
+0 512 elapsed 46.68
+0 640 elapsed 56.09
+0 768 elapsed 64.98
+0 896 elapsed 70.97
+saved bare_bridge16_0.npz
+1 0 elapsed 79.23
+1 128 elapsed 87.28
+1 256 elapsed 95.01
+1 384 elapsed 102.42
+1 512 elapsed 110.4
+1 640 elapsed 120.02
+1 768 elapsed 129.83
+1 896 elapsed 136.02
+saved bare_bridge16_1.npz
+2 0 elapsed 143.81
+2 128 elapsed 153.52
+2 256 elapsed 165.53
+2 384 elapsed 179.82
+2 512 elapsed 193.29
+2 640 elapsed 204.99
+2 768 elapsed 218.28
+2 896 elapsed 226.18
+saved bare_bridge16_2.npz
+3 0 elapsed 236.79
+3 128 elapsed 243.31
+3 256 elapsed 249.45
+3 384 elapsed 256.3
+3 512 elapsed 262.47
+3 640 elapsed 269.01
+3 768 elapsed 275.79
+3 896 elapsed 281.49
+saved bare_bridge16_3.npz

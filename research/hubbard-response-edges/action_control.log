@@ -1,0 +1,6 @@
+train16 scalar row and chain variance ratio, shift and SE (millionths) [   0.9824    1.0442 -115.1459   43.8453]
+train16 ridge row and chain variance ratio, shift and SE (millionths) [   0.9398    0.9678 -108.343   102.8572]
+test16 scalar row and chain variance ratio, shift and SE (millionths) [ 1.0036  1.145  13.2655 54.6984]
+test16 ridge row and chain variance ratio, shift and SE (millionths) [ 1.0263  1.1414 44.5728 89.0778]
+test32 scalar row and chain variance ratio, shift and SE (millionths) [ 0.9957  1.0123 12.98   41.5388]
+test32 ridge row and chain variance ratio, shift and SE (millionths) [  1.0172   1.0226 -11.1164  58.336 ]

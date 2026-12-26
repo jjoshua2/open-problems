@@ -1,0 +1,36 @@
+0 0 elapsed 6.29
+0 128 elapsed 12.86
+0 256 elapsed 21.65
+0 384 elapsed 28.44
+0 512 elapsed 36.43
+0 640 elapsed 44.02
+0 768 elapsed 50.76
+0 896 elapsed 56.38
+saved bare_rep16_0.npz
+1 0 elapsed 63.66
+1 128 elapsed 70.71
+1 256 elapsed 77.98
+1 384 elapsed 83.93
+1 512 elapsed 89.43
+1 640 elapsed 95.05
+1 768 elapsed 101.69
+1 896 elapsed 107.39
+saved bare_rep16_1.npz
+2 0 elapsed 115.2
+2 128 elapsed 122.11
+2 256 elapsed 127.98
+2 384 elapsed 134.55
+2 512 elapsed 148.69
+2 640 elapsed 161.28
+2 768 elapsed 175.02
+2 896 elapsed 183.75
+saved bare_rep16_2.npz
+3 0 elapsed 192.33
+3 128 elapsed 202.03
+3 256 elapsed 209.41
+3 384 elapsed 215.61
+3 512 elapsed 221.17
+3 640 elapsed 226.48
+3 768 elapsed 231.92
+3 896 elapsed 236.09
+saved bare_rep16_3.npz

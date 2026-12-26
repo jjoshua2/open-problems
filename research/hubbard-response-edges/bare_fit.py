@@ -86,8 +86,16 @@ def study(ly,tag,key,data,c):
 
 def run(onlyfit=False):
     d=inputs(16,'bridge','eight')
-    c=fit(d)
-    save('bare_coeff.csv',[dict(name=n,weight=v) for n,v in zip(names,c)])
+    candidate=fit(d)
+    if onlyfit:
+        # Do not replace the frozen transfer coefficients when replaying the fit.
+        save('bare_refit.csv',[dict(name=n,weight=v) for n,v in zip(names,candidate)])
+    with open('bare_coeff.csv') as f:
+        rows=list(csv.DictReader(f))
+    assert [r['name'] for r in rows]==names
+    c=np.array([float(r['weight']) for r in rows])
+    np.testing.assert_allclose(candidate,c,rtol=0,atol=2e-12)
+    print('refit max difference',abs(c-candidate).max(),flush=True)
     print('trained on 16 bridge',c,flush=True)
     out=list(study(16,'bridge','eight',d,c))
     if onlyfit:return
