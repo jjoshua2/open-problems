@@ -7535,3 +7535,17 @@ Exact full continuum dilation at fixed neutral H chain length, unit geometry and
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---|---|---|---|
 | Atom/Be_q0_s0_none | -153/10 Ha | -153/10 | ATOM-BE-N4-CROSS-RESERVE | ready; independently audited full continuum fixed species lower; no energy record or binding inference |
+
+
+### Prospective dimensionless decoupled Hubbard–Holstein trimer weights (2026-12-26 UTC)
+
+[Author exact proof](research/certified-hubbard-holstein-dimensionless-weight-rule/README.md), [independent PASS](research/certified-hubbard-holstein-dimensionless-weight-rule/independent/INDEPENDENT_AUDIT.md), [preselection](research/certified-hubbard-holstein-dimensionless-weight-rule/selection.json), [exact rows](research/certified-hubbard-holstein-dimensionless-weight-rule/rows.json). OpenAI agent-assisted transfer of the earlier U1 training witness; independent agent replay, not human or formal-kernel review. Two held-out actual half-filled families U4,w5,g≈3.873 and U2,w5,g≈3.464; fixed W=(2/5,1/5,2/5) inverse-degree heuristic and δ/A=(1/20,9/10,1/20), unique solution only to the specified max-min bond-penalty LP with endpoint regularization. Cauchy common G/Ω minimizes the chemical-shift penalty, not the spectral floor. Physical U is retained by zero-sum local gauge, even where a local U_i is negative. Exact upward g rounding by even concavity, all 25344 simultaneous infinite-oscillator representative rows, all local sectors and actual fixed species AP/clipped-O cover. Six strict existing finite floors gain .152656–.25798 t/site; no new coverage. Same-W tied local finite-trial ceilings at (1,1) below the untied uniform trimer floor in both families, two (1,2) nonwins preserved; no arbitrary tied-family obstruction or comparison of actual global energies. Six malformed controls rejected. Nominal DMET/DMRG are separate comparators, not rigorously certified U; no TDL/phase/upper/SC/record or universal optimality claim.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HubbardHolstein/chain_32_A_e32_U4_w5_g3.87298 | -3701/800 t/site | -3701/25 | HH-DIMENSIONLESS-DECOUPLED-TRIMER-TAIL | ready; independently audited full infinite oscillator fixed species lower |
+| HubbardHolstein/chain_32_O_e32_U4_w5_g3.87298 | -7377/1600 t/site | -7377/50 | HH-DIMENSIONLESS-DECOUPLED-TRIMER-TAIL | ready; independently audited full infinite oscillator fixed species lower |
+| HubbardHolstein/chain_504_A_e504_U4_w5_g3.87298 | -3701/800 t/site | -233163/100 | HH-DIMENSIONLESS-DECOUPLED-TRIMER-TAIL | ready; independently audited full infinite oscillator fixed species lower |
+| HubbardHolstein/chain_32_A_e32_U2_w5_g3.4641 | -436749/100000 t/site | -436749/3125 | HH-DIMENSIONLESS-DECOUPLED-TRIMER-TAIL | ready; independently audited full infinite oscillator fixed species lower |
+| HubbardHolstein/chain_32_O_e32_U2_w5_g3.4641 | -1741121/400000 t/site | -1741121/12500 | HH-DIMENSIONLESS-DECOUPLED-TRIMER-TAIL | ready; independently audited full infinite oscillator fixed species lower |
+| HubbardHolstein/chain_504_A_e504_U2_w5_g3.4641 | -436749/100000 t/site | -27515187/12500 | HH-DIMENSIONLESS-DECOUPLED-TRIMER-TAIL | ready; independently audited full infinite oscillator fixed species lower |

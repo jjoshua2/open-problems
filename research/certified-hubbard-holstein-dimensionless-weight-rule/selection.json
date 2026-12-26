@@ -1,0 +1,26 @@
+{
+  "scope": "prospective fixed dimensionless decoupled onsite weight rule, genuine heldout different HH couplings",
+  "training": "c72c9c32a6568194d6f9e8f83f2ea65955cd8353 U1,w5,g4 only",
+  "rule": "On path3 choose phonon W_i proportional 1/deg_i, gives (2/5,1/5,2/5). For A=g²/ω−U/2>0 choose δ_i>=A/20 and sum A to maximize minimum δ_i+δ_j over both path bonds; unique optimizer (A/20,9A/10,A/20). This is convex surrogate maximizing minimal virtual singly-occupied pair cost, no spectral optimum theorem. Use full hopping 1/2, matched tied δ_i=A W_i with same W. Source g downward? choose g0 rounded up to rational 3.875 and3.465 respectively, parity+concavity validates monotonic ground E lower transfer. Keep all exact sectors/tails when strict; no new per-instance W/δ optimization.",
+  "heldout": [
+    {
+      "family": "U4,w5,g3.87298",
+      "g0": "31/8",
+      "ids": [
+        "HubbardHolstein/chain_32_A_e32_U4_w5_g3.87298",
+        "HubbardHolstein/chain_32_O_e32_U4_w5_g3.87298",
+        "HubbardHolstein/chain_504_A_e504_U4_w5_g3.87298"
+      ]
+    },
+    {
+      "family": "U2,w5,g3.4641",
+      "g0": "693/200",
+      "ids": [
+        "HubbardHolstein/chain_32_A_e32_U2_w5_g3.4641",
+        "HubbardHolstein/chain_32_O_e32_U2_w5_g3.4641",
+        "HubbardHolstein/chain_504_A_e504_U2_w5_g3.4641"
+      ]
+    }
+  ],
+  "negative": "Tied same geometry exact finite local trial if obstruction; no claim all other weights fail. If untied no gain against current prior, preserve exact selected floor if inexpensive. M6 as training, R2; if needed numerical witness iterations/M cap ≤8, no weight scan."
+}

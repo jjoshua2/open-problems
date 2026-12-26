@@ -1,0 +1,109 @@
+{
+  "out": [
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U4_w5_g3.87298",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "0ebd64cc7f750547630ce5cd43555aef7b0a8d19",
+      "match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U4_w5_g3.87298",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "fe68da9fff5131d5f3346300265f9d46c008e9c8",
+      "match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U2_w5_g3.4641",
+      "ref": "main",
+      "sha": "ca350d4cb3d8b4fadf137ec03389f45cee8c4741",
+      "match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U2_w5_g3.4641",
+      "ref": "main",
+      "sha": "ee581c10b7159fc1c2e396d38f5f7a6998fd2fc2",
+      "match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U2_w5_g3.4641",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "ee581c10b7159fc1c2e396d38f5f7a6998fd2fc2",
+      "match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U4_w5_g3.87298",
+      "ref": "main",
+      "sha": "fe68da9fff5131d5f3346300265f9d46c008e9c8",
+      "match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U4_w5_g3.87298",
+      "ref": "main",
+      "sha": "0ebd64cc7f750547630ce5cd43555aef7b0a8d19",
+      "match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U4_w5_g3.87298",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "7828d41ce178a0cc53a5eaa70aebbbe576f919d8",
+      "match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U2_w5_g3.4641",
+      "ref": "main",
+      "sha": "ae9acd4786af9ef7b14f5c1366cf9481e2e21246",
+      "match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U2_w5_g3.4641",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "ae9acd4786af9ef7b14f5c1366cf9481e2e21246",
+      "match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U4_w5_g3.87298",
+      "ref": "main",
+      "sha": "7828d41ce178a0cc53a5eaa70aebbbe576f919d8",
+      "match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U2_w5_g3.4641",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "ca350d4cb3d8b4fadf137ec03389f45cee8c4741",
+      "match": true
+    }
+  ],
+  "prior": [
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U4_w5_g3.87298",
+      "line": "HubbardHolstein/chain_32_A_e32_U4_w5_g3.87298,-488423/100000,-488423/3125,-4.88423,-156.29536,32,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2256,4,bdfa850ec8008dcf8708de805f791f7dd26f35c7,https://github.com/jjoshua2/open-problems/blob/827de1d9a15452c475768a1bda429090c8625699/CERTIFIED_LOWER_BOUNDS.md#L2256",
+      "match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U4_w5_g3.87298",
+      "line": "HubbardHolstein/chain_32_O_e32_U4_w5_g3.87298,-2422189/500000,-2422189/15625,-4.844378,-155.020096,32,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2270,3,bdfa850ec8008dcf8708de805f791f7dd26f35c7,https://github.com/jjoshua2/open-problems/blob/827de1d9a15452c475768a1bda429090c8625699/CERTIFIED_LOWER_BOUNDS.md#L2270",
+      "match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U4_w5_g3.87298",
+      "line": "HubbardHolstein/chain_504_A_e504_U4_w5_g3.87298,-605863/125000,-38169369/15625,-4.846904,-2442.839616,504,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2284,4,bdfa850ec8008dcf8708de805f791f7dd26f35c7,https://github.com/jjoshua2/open-problems/blob/827de1d9a15452c475768a1bda429090c8625699/CERTIFIED_LOWER_BOUNDS.md#L2284",
+      "match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U2_w5_g3.4641",
+      "line": "HubbardHolstein/chain_32_A_e32_U2_w5_g3.4641,-142421/31250,-2278736/15625,-4.557472,-145.839104,32,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2255,4,bdfa850ec8008dcf8708de805f791f7dd26f35c7,https://github.com/jjoshua2/open-problems/blob/827de1d9a15452c475768a1bda429090c8625699/CERTIFIED_LOWER_BOUNDS.md#L2255",
+      "match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U2_w5_g3.4641",
+      "line": "HubbardHolstein/chain_32_O_e32_U2_w5_g3.4641,-225881/50000,-451762/3125,-4.51762,-144.56384,32,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2269,4,bdfa850ec8008dcf8708de805f791f7dd26f35c7,https://github.com/jjoshua2/open-problems/blob/827de1d9a15452c475768a1bda429090c8625699/CERTIFIED_LOWER_BOUNDS.md#L2269",
+      "match": true
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U2_w5_g3.4641",
+      "line": "HubbardHolstein/chain_504_A_e504_U2_w5_g3.4641,-2260073/500000,-142384599/62500,-4.520146,-2278.153584,504,HH-LIEB-WU-SIGNED-CUT,ready; independent outward integral and finite tiling proof,Dec 24: rigorous infinite-to-finite Lieb–Wu Hubbard–Holstein lower transfer,2283,4,bdfa850ec8008dcf8708de805f791f7dd26f35c7,https://github.com/jjoshua2/open-problems/blob/827de1d9a15452c475768a1bda429090c8625699/CERTIFIED_LOWER_BOUNDS.md#L2283",
+      "match": true
+    }
+  ],
+  "csv": "a22a3d956eb5403df36ef4ab74e2474100e3198e"
+}

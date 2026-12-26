@@ -1,0 +1,26 @@
+[
+  [
+    "zero-q",
+    "Error: tail or weights"
+  ],
+  [
+    "tail-R1",
+    "Error: tail or weights"
+  ],
+  [
+    "duplicate-sector",
+    "Error: sector census"
+  ],
+  [
+    "missing-sector",
+    "Error: inventory"
+  ],
+  [
+    "wrong-g",
+    "Error: sector census"
+  ],
+  [
+    "corrupt-q",
+    "Error: row positivity 4 2 0 1 1,0"
+  ]
+]

@@ -1,0 +1,19 @@
+{
+  "author": "c20b36e3a8327d54b520b8d415208c639b3e3646",
+  "status": "independent PASS",
+  "files": {
+    "audit": "39ebf1ab4fb4a1423fc0bd296358f835ce0d56e1",
+    "alternateLocal": "9de94ef02009f720e74691b47c93015c8d965405",
+    "localRows": "594c19fd2acd0af4c8ad35611a2b8f0f54c7c344",
+    "tiedRows": "fc48532d9b79c1b781636e383ea654c91a493f3d",
+    "alternateCover": "689815ba39b078d1dc1ef7f7b07332e577e90964",
+    "coverRows": "7ba7ce687253b24c23288dcbe76b21a0830b37a3",
+    "sources": "f14768ff29f46f9c0c52f2cc23895680c121d037",
+    "controls": "70adde5ab9bb7e67e85735aa3d5f31c2c5fad5f0"
+  },
+  "localRows": 25344,
+  "strict": 6,
+  "tiedSeparationWins": 2,
+  "tiedNonwins": 2,
+  "malformed": 6
+}

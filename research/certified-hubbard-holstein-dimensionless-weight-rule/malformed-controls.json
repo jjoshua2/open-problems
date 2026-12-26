@@ -1,0 +1,26 @@
+[
+  [
+    "zero q",
+    "tail or weights"
+  ],
+  [
+    "tail R1",
+    "tail or weights"
+  ],
+  [
+    "duplicate sector",
+    "sector census"
+  ],
+  [
+    "bad witness count",
+    "inventory"
+  ],
+  [
+    "g mismatch",
+    "sector census"
+  ],
+  [
+    "corrupt row",
+    "row positivity 4 2 0 1 0,0"
+  ]
+]

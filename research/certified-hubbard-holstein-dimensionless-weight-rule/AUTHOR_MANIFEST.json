@@ -1,0 +1,19 @@
+{
+  "status": "author exact pending independent peer",
+  "scope": "prospective fixed dimensionless decoupled HH onsite weight rule, two actual heldout families six strict finite lower improvements",
+  "selection": "4c63aa5a529fba60a9173ca07cff341cc29940ad",
+  "training": "c72c9c32a6568194d6f9e8f83f2ea65955cd8353",
+  "files": {
+    "README.md": "928688c38a2ffa88971856dba2773fe7cbf51fae",
+    "exact.js": "c9756bed55cdebd705e5cd6211bf10046be99230",
+    "assemble.js": "fc3b01f7e6d71c8f2039eb9b3ff19cff73a97ab9",
+    "source.json": "4d77ca4c9babfe03a91f7a08a690bc177383c96e",
+    "witnesses.json": "e17b6923b9ae24d911678a4f95125f64c4318825",
+    "tied-trials.json": "4be5c086704e334216d2bde5afefa215e6d25aac",
+    "rows.json": "ace870c38eb4ef2d3a8d9c29bacd7409f54d0438",
+    "numeric-proposal.js": "ac64db674038f67f69d506a48b88234cfb106d96",
+    "screen.json": "8d35e6797458685d0c6c01f1f6638d0cb2c1eab7",
+    "malformed-controls.json": "e2318703c108c9dc544a3e7e7fa62efef320f37b"
+  },
+  "supersedes": "21194c658fbd97050161116378d8ef568a471a26"
+}
