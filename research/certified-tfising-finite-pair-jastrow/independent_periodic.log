@@ -1,0 +1,7 @@
+literal dense wired/free/hole/ZZ five integers baseline5.log PASS
+literal dense wired/free/hole/ZZ five integers axial2_exact5.log PASS
+literal periodic induced graph and complete external incidence 8 5 72
+literal periodic induced graph and complete external incidence 8 5 102
+literal periodic induced graph and complete external incidence 16 11 420
+literal periodic induced graph and complete external incidence 16 9 398
+all11 exact energy fractions, upward endpoints and nominal comparisons PASS

@@ -1,0 +1,120 @@
+[
+  {
+    "path": "data/TFIsing/square_64_O_3.json",
+    "hashes": [
+      "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+      "5127dd95ef41072cbc31c09ef174b7ed650f3f31"
+    ],
+    "model": "TFIsing",
+    "lattice": "square",
+    "N": 64,
+    "boundary": "O",
+    "params": {
+      "h": 3
+    },
+    "nominal": [
+      {
+        "energy": -202.423,
+        "sigma": 0.0099,
+        "method": "VMC"
+      },
+      {
+        "energy": -202.4597,
+        "sigma": 0.0074,
+        "method": "VMC"
+      },
+      {
+        "energy": -202.5077,
+        "sigma": null,
+        "method": "DMRG"
+      },
+      {
+        "energy": -201.4058,
+        "sigma": 0.0314,
+        "method": "VMC"
+      },
+      {
+        "energy": -201.7627,
+        "sigma": 0.0269,
+        "method": "VMC"
+      },
+      {
+        "energy": -201.5256,
+        "sigma": 0.0315,
+        "method": "VMC"
+      },
+      {
+        "energy": -200.9939,
+        "sigma": 0.0441,
+        "method": "VMC"
+      },
+      {
+        "energy": -201.7624,
+        "sigma": 0.0296,
+        "method": "VMC"
+      },
+      {
+        "energy": -200.8296,
+        "sigma": 0.0445,
+        "method": "VMC"
+      },
+      {
+        "energy": -200.679,
+        "sigma": 0.045,
+        "method": "VMC"
+      },
+      {
+        "energy": -201.5419,
+        "sigma": 0.033,
+        "method": "VMC"
+      },
+      {
+        "energy": -202.3941,
+        "sigma": 0.011,
+        "method": "VMC"
+      }
+    ]
+  },
+  {
+    "path": "data/TFIsing/square_64_P_3.05.json",
+    "hashes": [
+      "3d97ed6fc6965e1c848bbc50162b41b2182e5404",
+      "3d97ed6fc6965e1c848bbc50162b41b2182e5404"
+    ],
+    "model": "TFIsing",
+    "lattice": "square",
+    "N": 64,
+    "boundary": "P",
+    "params": {
+      "h": 3.05
+    },
+    "nominal": [
+      {
+        "energy": -207.465088,
+        "sigma": 0.000128,
+        "method": "VMC"
+      }
+    ]
+  },
+  {
+    "path": "data/TFIsing/square_256_P_3.05.json",
+    "hashes": [
+      "24b4870b4c26011178f17154943345a98150d3f7",
+      "24b4870b4c26011178f17154943345a98150d3f7"
+    ],
+    "model": "TFIsing",
+    "lattice": "square",
+    "N": 256,
+    "boundary": "P",
+    "params": {
+      "h": 3.05
+    },
+    "nominal": [
+      {
+        "energy": -829.329408,
+        "sigma": 0.000512,
+        "method": "VMC"
+      }
+    ]
+  }
+]

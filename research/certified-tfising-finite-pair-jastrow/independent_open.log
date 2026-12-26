@@ -1,0 +1,11 @@
+alternate literal all bitflip small.log 512 PASS
+alternate literal all bitflip small4.log 65536 PASS
+alternate split half-seam full integer norm NN all holes X base8.log PASS
+alternate split half-seam full integer norm NN all holes X scan_13_11_34_33_50_49.log PASS
+alternate literal all bitflip small.log 512 PASS
+alternate literal all bitflip small4.log 65536 PASS
+alternate split half-seam full integer norm NN all holes X axial8.log PASS
+alternate split half-seam full integer norm NN all holes X scan_13_11_29_28_68_67.log PASS
+alternate split half-seam full integer norm NN all holes X scan_13_11_34_33_1_1.log PASS
+alternate split half-seam full integer norm NN all holes X scan_6_5_34_33_68_67.log PASS
+alternate split half-seam full integer norm NN all holes X scan_7_6_34_33_68_67.log PASS

@@ -1,0 +1,12 @@
+{
+  "author": "824033e13b0a474dd8e756ccf055582773eaa2ae",
+  "files": {
+    "independent_open.py": "764d8923bbaa6f3a79cecdd1992acc0d7ce330df",
+    "independent_open.log": "38441182ac981a80227a13d1eccea28418209412",
+    "independent_periodic.py": "e81ca885fd849e564167217d5dbfd04c725c5c3f",
+    "independent_periodic.log": "3e8eff7ec25862cbca1c7060258fe6aa71f57d0e",
+    "source_readback.json": "a0074c7f6af73ae08af8463a269ec3cfd78422ea",
+    "INDEPENDENT_AUDIT.md": "2280adc46c6bbf74d759f31b8e5e43ace2ca08b9"
+  },
+  "verdict": "PASS full seven O64 exact alternate half-seam controls, all four periodic certificates and actual source"
+}
