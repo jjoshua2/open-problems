@@ -1,0 +1,28 @@
+system: "free-atom 1s determinants"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Muse Spark"
+harness: "Muse"
+instance: "Hchain/chain_10_O_R15_none"
+energy_per_site: -0.4999983578
+sigma_per_site: 9.175e-07
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/25a82d9d972afb2943ea7c21c8d3d416fc306d4f/q17-hchain"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/25a82d9d972afb2943ea7c21c8d3d416fc306d4f/q17-hchain/params/params_chain_10_O_R15_none.npz"
+  checkpoint_sha256: "6c38b19327cfb74d504bced57197f532a4f02edaf2d328fa8e5266b496199e1a"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU"
+  gpu_hours: 0
+  cpu_core_hours: 0.5
+  notes: "Verifier-only resubmission of PR #171 (same pinned state/checkpoint, old PR untouched per maintainer PR #529 guidance). Entry energy from official verifier v1.14.3 op_verify.py score seed 1, 131072 samples (reduced budget; official 2^20/measurement), status warn (R-hat 1.0167), qualified True: -0.49999836 +- 9.18e-07 Ha/atom, margin 9.36 uHa/atom below listed variational FermiNet -0.499989(1) Ha/atom (Pfau et al. 2020), 6.9 combined sigma; tails/modes and all physics gates pass including kinetic_paths/compression. Second sampler not run (margin >>3 sigma, tails/modes pass, tiered rule), disclosed. Earlier PR #171 pooled own sampling -0.50000088 +- 6.65e-07 with this verifier run; own sampling is not used in this entry energy. Simple free-atom limit state: alternating-spin determinants of free 1s orbitals exp(-|r-R_a|). AI involvement: ai (Muse Spark, harness Muse), prepared by AI at the account owner's direction, not checked by a person."
+paper: null
+date: "2026-12-26"
