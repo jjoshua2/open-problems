@@ -1699,3 +1699,24 @@ Parity event on **fixed aligned half-cubic grid** (a/2)Z³, one arbitrary common
 | 7/25 | 742130434451161/1000000000000000 | 2446608939271/20000000000000 | 44121382296011/250000000000000 | .176485529184044 |
 | 1/2 | 701698264308099/1000000000000000 | 83728688560503/1000000000000000 | 60397481883187/500000000000000 | .120794963766374 |
 | 1/1 | 657462455901991/1000000000000000 | 12610723645889/250000000000000 | 36386856931891/500000000000000 | .072773713863782 |
+
+
+## Actual finite W4×8 PO Heisenberg specified full-width ring-separable class exclusion
+
+[Exact author proof](research/certified-heisenberg-po-ring-separability/README.md), [independent spin-word, row pressure and mixture audit](research/certified-heisenberg-po-ring-separability/independent/AUDIT.md), [all exact ground, heldout and thermal rows](research/certified-heisenberg-po-ring-separability/rows.json). Actual finite spin-half J=1 S·S Heisenberg W4×8 N32 and W6×12 N72 PO, periodic short/open long, Sandvik Table3 literal60/138 bonds, source caption typo explicitly corrected; raw total 4N times physical/site. First dedicated deterministic exact variational anchors U4=−4838212870057145245/7541818165642536872 and U6=−10936036260817191815/17917418179682931012 per site, outward−.641518101311/−.610357817803. Two W4×4 / four W6×3 full-width tiles, all12870/48620 fixed Mz0 words, 537/1157 signed integer orbit magnitudes, literal 56+4/120+18 inner/outer bond census; zero outer S means by spin flip/fixed local Mz, not assumed singlet; explicit normalized Rayleigh only, nominal SSE stronger, no restricted minimum claim. Class is convex hull of products on the SPECIFIED full physical rings, each arbitrary mixed/magnetized/internal entangled; not arbitrary k-producible. For each product interring m_i·m_j≥−(|m_i|²+|m_j|²)/2; with tilt λ subtract λΣ〈h_y〉, row functional (1−λ)〈h_y〉−d_y/2Σ|m|² is exact expectation in two copies of same row density of K=(1−λ)(h⊗I+I⊗h)/2−d_y/2ΣS⊗S. Unrestricted doubled scalar floor from exact positive Marshall row ratios, all24 blocks4242 rows (all integer-spin SU2 irreps contain Mz0); same x parity in two copies for ferro rungs. Convex extension to arbitrary separable mixtures, no factorization unconditional marginals. W4 class lower L=−21032755834549853/33077728575676976≈−.635858528993 > U, exact gap>.005659572318/site. Conditional weight outside specified separable class in any such decomposition of mean E≤U state ≥11294976644521696419444198077594432000000000/107926642308894085959472670800631411826681123≈.104654202177 (using global L), not optimized entanglement measure. W6 class L=−3136573411750345/5033965881281688 loses U, no physical class result. For arbitrary separable mixtures entropy subadditivity of unconditional marginals S≤ΣS_y plus row variational free term λ〈h_y〉−TS_y; W4 ring h=(S0+S2)·(S1+S3) has energies −2,−1,0,+1 multiplicities1,3,7,5. Add row free term to same tilted class floor, no double counting or decomposition-entropy subtraction; full finite Gibbs F≤U. Named13 T rows10 strict incl ground, baseline3 strict through .008 and7 rescues. All 0<T≤.027 certified by fixed-λ colder row bound, at .027 λ=.08 gap≥.000080390735957858/site; .028/.03/.04 nonwins not actual threshold, no monotonic entanglement. Independent all117 tilted and13 baseline/best labels, four official source pin/live. No arbitrary all-cut/depth, phase, Tc, TDL or nominal record. Author 2e234fa5f7f88077e66851ecd80ca82e1a55aa5a, peer 3a5ef1fd5eb4346f79691aefcf2e623b141210a3.
+
+| T/J | Exact best ring-separable free lower / site | λ | Dimension baseline strict? | Class exclusion? |
+|---:|---:|---:|---|---|
+| 0 | -635858528992702821/1000000000000000000 | 0/100 | yes | strict |
+| 0.005 | -636951499289940017/1000000000000000000 | 1/100 | yes | strict |
+| 0.008 | -12749541086303697/20000000000000000 | 2/100 | yes | strict |
+| 0.009 | -63773713183868967/100000000000000000 | 2/100 | no | strict |
+| 0.01 | -318950354176312733/500000000000000000 | 3/100 | no | strict |
+| 0.015 | -127778420381003193/200000000000000000 | 4/100 | no | strict |
+| 0.02 | -31996720232214019/50000000000000000 | 5/100 | no | strict |
+| 0.025 | -1001781433485153/1562500000000000 | 8/100 | no | strict |
+| 0.026 | -64128192154978631/100000000000000000 | 8/100 | no | strict |
+| 0.027 | -6414377105752193/10000000000000000 | 8/100 | no | strict |
+| 0.028 | -641607597477577491/1000000000000000000 | 8/100 | no | nonwin |
+| 0.03 | -641989788383902507/1000000000000000000 | 8/100 | no | nonwin |
+| 0.04 | -64411144233969851/100000000000000000 | 10/100 | no | nonwin |
