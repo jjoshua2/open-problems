@@ -1,0 +1,823 @@
+{
+  "hashes": [
+    [
+      "README.md",
+      true
+    ],
+    [
+      "verify.js",
+      true
+    ],
+    [
+      "generator.js",
+      true
+    ],
+    [
+      "witnesses.json",
+      true
+    ],
+    [
+      "results.json",
+      true
+    ],
+    [
+      "sources.json",
+      true
+    ]
+  ],
+  "source": [
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w0.5",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "e6230402955a609cb19550636f356a923b7fabc0",
+      "match": true,
+      "params": {
+        "omega": 0.5,
+        "N_up": 1,
+        "N_dn": 1
+      },
+      "rows": [
+        {
+          "energy": 1.72343,
+          "method": "VMC",
+          "bound": "variational",
+          "sigma": 0.00007
+        },
+        {
+          "energy": 1.659637,
+          "method": "VMC",
+          "bound": "variational",
+          "sigma": 0.000006
+        },
+        {
+          "energy": 1.65974,
+          "method": "VMC",
+          "bound": "variational",
+          "sigma": 0.00001
+        },
+        {
+          "energy": 1.7983,
+          "method": "VMC",
+          "bound": "variational",
+          "sigma": 0.0003
+        },
+        {
+          "energy": 1.659768,
+          "method": "VMC",
+          "bound": "variational",
+          "sigma": 0.000005
+        },
+        {
+          "energy": 1.786914,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.673874,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.667259,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.664808,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.663535,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.662762,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.662244,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.661875,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.661599,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.661378,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.659772,
+          "method": "Exact solution",
+          "bound": "exact",
+          "sigma": null
+        },
+        {
+          "energy": 1.65975,
+          "method": "FN-DMC",
+          "bound": "projected",
+          "sigma": 0.00002
+        },
+        {
+          "energy": 1.673837,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.663509,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.662218,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.661295,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.66021,
+          "method": "VMC",
+          "bound": "variational",
+          "sigma": 0.00005
+        },
+        {
+          "energy": 1.65977,
+          "method": "FN-DMC",
+          "bound": "projected",
+          "sigma": 0.00001
+        }
+      ]
+    },
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w0.5",
+      "ref": null,
+      "sha": "e6230402955a609cb19550636f356a923b7fabc0",
+      "match": true,
+      "params": {
+        "omega": 0.5,
+        "N_up": 1,
+        "N_dn": 1
+      },
+      "rows": [
+        {
+          "energy": 1.72343,
+          "method": "VMC",
+          "bound": "variational",
+          "sigma": 0.00007
+        },
+        {
+          "energy": 1.659637,
+          "method": "VMC",
+          "bound": "variational",
+          "sigma": 0.000006
+        },
+        {
+          "energy": 1.65974,
+          "method": "VMC",
+          "bound": "variational",
+          "sigma": 0.00001
+        },
+        {
+          "energy": 1.7983,
+          "method": "VMC",
+          "bound": "variational",
+          "sigma": 0.0003
+        },
+        {
+          "energy": 1.659768,
+          "method": "VMC",
+          "bound": "variational",
+          "sigma": 0.000005
+        },
+        {
+          "energy": 1.786914,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.673874,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.667259,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.664808,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.663535,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.662762,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.662244,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.661875,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.661599,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.661378,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.659772,
+          "method": "Exact solution",
+          "bound": "exact",
+          "sigma": null
+        },
+        {
+          "energy": 1.65975,
+          "method": "FN-DMC",
+          "bound": "projected",
+          "sigma": 0.00002
+        },
+        {
+          "energy": 1.673837,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.663509,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.662218,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.661295,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 1.66021,
+          "method": "VMC",
+          "bound": "variational",
+          "sigma": 0.00005
+        },
+        {
+          "energy": 1.65977,
+          "method": "FN-DMC",
+          "bound": "projected",
+          "sigma": 0.00001
+        }
+      ]
+    },
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w1",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "6ad033ddf2847e528e806f8d5d89f62dff9de09f",
+      "match": true,
+      "params": {
+        "omega": 1,
+        "N_up": 1,
+        "N_dn": 1
+      },
+      "rows": [
+        {
+          "energy": 3.0789,
+          "method": "VMC",
+          "bound": "variational",
+          "sigma": 0.0001
+        },
+        {
+          "energy": 2.999587,
+          "method": "VMC",
+          "bound": "variational",
+          "sigma": 0.000005
+        },
+        {
+          "energy": 2.99936,
+          "method": "VMC",
+          "bound": "variational",
+          "sigma": 0.00001
+        },
+        {
+          "energy": 3.1484,
+          "method": "VMC",
+          "bound": "variational",
+          "sigma": 0.0003
+        },
+        {
+          "energy": 3,
+          "method": "VMC",
+          "bound": "variational",
+          "sigma": 0.00002
+        },
+        {
+          "energy": 3.152329,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.025232,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.013627,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.009237,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.000895,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.000654,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.000505,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.000406,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.000335,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.000282,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3,
+          "method": "Exact solution",
+          "bound": "exact",
+          "sigma": null
+        },
+        {
+          "energy": 3,
+          "method": "FN-DMC",
+          "bound": "projected",
+          "sigma": 0.00003
+        },
+        {
+          "energy": 3.0068,
+          "method": "IM-SRG(2)",
+          "bound": "projected",
+          "sigma": null
+        },
+        {
+          "energy": 3.0176,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 2.9961,
+          "method": "IM-SRG(2)",
+          "bound": "projected",
+          "sigma": null
+        },
+        {
+          "energy": 3.0069,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.009234,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.152164,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.025149,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.013554,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.009168,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.006873,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.003834,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.000089638,
+          "method": "CCSD",
+          "bound": "extrapolated",
+          "sigma": null
+        },
+        {
+          "energy": 3.0003,
+          "method": "VMC",
+          "bound": "variational",
+          "sigma": 0.00005
+        },
+        {
+          "energy": 3,
+          "method": "FN-DMC",
+          "bound": "projected",
+          "sigma": 0.00001
+        }
+      ]
+    },
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w1",
+      "ref": null,
+      "sha": "6ad033ddf2847e528e806f8d5d89f62dff9de09f",
+      "match": true,
+      "params": {
+        "omega": 1,
+        "N_up": 1,
+        "N_dn": 1
+      },
+      "rows": [
+        {
+          "energy": 3.0789,
+          "method": "VMC",
+          "bound": "variational",
+          "sigma": 0.0001
+        },
+        {
+          "energy": 2.999587,
+          "method": "VMC",
+          "bound": "variational",
+          "sigma": 0.000005
+        },
+        {
+          "energy": 2.99936,
+          "method": "VMC",
+          "bound": "variational",
+          "sigma": 0.00001
+        },
+        {
+          "energy": 3.1484,
+          "method": "VMC",
+          "bound": "variational",
+          "sigma": 0.0003
+        },
+        {
+          "energy": 3,
+          "method": "VMC",
+          "bound": "variational",
+          "sigma": 0.00002
+        },
+        {
+          "energy": 3.152329,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.025232,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.013627,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.009237,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.000895,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.000654,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.000505,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.000406,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.000335,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.000282,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3,
+          "method": "Exact solution",
+          "bound": "exact",
+          "sigma": null
+        },
+        {
+          "energy": 3,
+          "method": "FN-DMC",
+          "bound": "projected",
+          "sigma": 0.00003
+        },
+        {
+          "energy": 3.0068,
+          "method": "IM-SRG(2)",
+          "bound": "projected",
+          "sigma": null
+        },
+        {
+          "energy": 3.0176,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 2.9961,
+          "method": "IM-SRG(2)",
+          "bound": "projected",
+          "sigma": null
+        },
+        {
+          "energy": 3.0069,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.009234,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.152164,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.025149,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.013554,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.009168,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.006873,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.003834,
+          "method": "FCI",
+          "bound": "variational",
+          "sigma": null
+        },
+        {
+          "energy": 3.000089638,
+          "method": "CCSD",
+          "bound": "extrapolated",
+          "sigma": null
+        },
+        {
+          "energy": 3.0003,
+          "method": "VMC",
+          "bound": "variational",
+          "sigma": 0.00005
+        },
+        {
+          "energy": 3,
+          "method": "FN-DMC",
+          "bound": "projected",
+          "sigma": 0.00001
+        }
+      ]
+    },
+    {
+      "id": "Atom/Be_q0_s0_augccpcv5z",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "0995deb8966f3c5cfbf8432d8aded9257b104fa2",
+      "match": true,
+      "params": {
+        "element": "Be",
+        "Z": 4,
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 2,
+        "basis": "aug-cc-pCV5Z"
+      },
+      "rows": [
+        {
+          "energy": -14.57301,
+          "method": "HF",
+          "bound": "variational",
+          "sigma": null
+        }
+      ]
+    },
+    {
+      "id": "Atom/Be_q0_s0_augccpcv5z",
+      "ref": null,
+      "sha": "0995deb8966f3c5cfbf8432d8aded9257b104fa2",
+      "match": true,
+      "params": {
+        "element": "Be",
+        "Z": 4,
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 2,
+        "basis": "aug-cc-pCV5Z"
+      },
+      "rows": [
+        {
+          "energy": -14.57301,
+          "method": "HF",
+          "bound": "variational",
+          "sigma": null
+        }
+      ]
+    },
+    {
+      "id": "Atom/Li_q0_s1_augccpcv5z",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "8790e4c5c958c422c6dd85b3490a40483498118a",
+      "match": true,
+      "params": {
+        "element": "Li",
+        "Z": 3,
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 1,
+        "basis": "aug-cc-pCV5Z"
+      },
+      "rows": [
+        {
+          "energy": -7.432747,
+          "method": "HF",
+          "bound": "variational",
+          "sigma": null
+        }
+      ]
+    },
+    {
+      "id": "Atom/Li_q0_s1_augccpcv5z",
+      "ref": null,
+      "sha": "8790e4c5c958c422c6dd85b3490a40483498118a",
+      "match": true,
+      "params": {
+        "element": "Li",
+        "Z": 3,
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 1,
+        "basis": "aug-cc-pCV5Z"
+      },
+      "rows": [
+        {
+          "energy": -7.432747,
+          "method": "HF",
+          "bound": "variational",
+          "sigma": null
+        }
+      ]
+    }
+  ],
+  "prior": {
+    "hash": "42d3d33e8f8c5e5cb6dff97c172669fdf63d2894",
+    "matches": [],
+    "qdot": 80
+  }
+}

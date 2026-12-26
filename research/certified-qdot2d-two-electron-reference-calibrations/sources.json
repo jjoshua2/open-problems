@@ -1,0 +1,792 @@
+{
+  "qdot": [
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w0.5",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "e6230402955a609cb19550636f356a923b7fabc0",
+      "params": {
+        "omega": 0.5,
+        "N_up": 1,
+        "N_dn": 1
+      },
+      "rows": [
+        {
+          "method": "VMC",
+          "energy": 1.72343,
+          "bound_type": "variational",
+          "note": "Table I, row N = 2, ω = 0.5, column RBM; sources/2210.00365.txt line 898; version read: arXiv text (sources/2210.00365.txt); journal version read 2026-11-28 (publisher PDF), the same digits: Front. Phys. 11, 1061580 (2023), Table 2 | Eq. (4): H = 1/2 sum_i [ -nabla_i^2 + ω^2 r_i^2 + sum_{j≠i} 1/r_ij ] (the bracket encloses the pair sum, PDF p. 3), the instance's Hamiltonian; 'natural units' (ref. [15]); Table I caption: 'The energy is given in Hartree units, and the numbers in parenthesis are th"
+        },
+        {
+          "method": "VMC",
+          "energy": 1.659637,
+          "bound_type": "variational",
+          "note": "Table I, row N = 2, ω = 0.5, column RBM+PJ; sources/2210.00365.txt line 898; version read: arXiv text (sources/2210.00365.txt); journal version read 2026-11-28 (publisher PDF), the same digits: Front. Phys. 11, 1061580 (2023), Table 2 | Eq. (4): H = 1/2 sum_i [ -nabla_i^2 + ω^2 r_i^2 + sum_{j≠i} 1/r_ij ] (the bracket encloses the pair sum, PDF p. 3), the instance's Hamiltonian; 'natural units' (ref. [15]); Table I caption: 'The energy is given in Hartree units, and the numbers in parenthesis are"
+        },
+        {
+          "method": "VMC",
+          "energy": 1.65974,
+          "bound_type": "variational",
+          "note": "Table I, row N = 2, ω = 0.5, column Slater-Jastrow; sources/2210.00365.txt line 898; version read: arXiv text (sources/2210.00365.txt); journal version read 2026-11-28 (publisher PDF), the same digits: Front. Phys. 11, 1061580 (2023), Table 2 | Eq. (4): H = 1/2 sum_i [ -nabla_i^2 + ω^2 r_i^2 + sum_{j≠i} 1/r_ij ] (the bracket encloses the pair sum, PDF p. 3), the instance's Hamiltonian; 'natural units' (ref. [15]); Table I caption: 'The energy is given in Hartree units, and the numbers in parenth"
+        },
+        {
+          "method": "VMC",
+          "energy": 1.7983,
+          "bound_type": "variational",
+          "note": "Table I, row N = 2, ω = 0.5, column Ref.; sources/2210.00365.txt line 898; version read: arXiv text (sources/2210.00365.txt); journal version read 2026-11-28 (publisher PDF), the same digits: Front. Phys. 11, 1061580 (2023), Table 2 | Eq. (4): H = 1/2 sum_i [ -nabla_i^2 + ω^2 r_i^2 + sum_{j≠i} 1/r_ij ] (the bracket encloses the pair sum, PDF p. 3), the instance's Hamiltonian; 'natural units' (ref. [15]); Table I caption: 'The energy is given in Hartree units, and the numbers in parenthesis are t"
+        },
+        {
+          "method": "VMC",
+          "energy": 1.659768,
+          "bound_type": "variational",
+          "note": "Table I, row N = 2, ω = 0.5, column FermiNet; sources/2410.01652.txt line 364; version read: arXiv v1 text (sources/2410.01652.txt); journal version read 2026-11-29 (publisher PDF), the same digits: J. Chem. Phys. 162, 154305 (2025), Table I | Eq. (4): H = sum_i (-ħ^2/2m nabla_i^2 + 1/2 m ω^2 r_i^2) + sum_{i<j} e^2/(4πε0 |r_i - r_j|), a 2D circular dot without field; Table I caption: 'NNVMC energies of unpolarized (S_z = 0) quantum dots ... All energies are expressed in Hartrees', ω in Hartree; "
+        },
+        {
+          "method": "FCI",
+          "energy": 1.786914,
+          "bound_type": "variational",
+          "note": "Table I, ω = 0.5, R = 2, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies ar"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.673874,
+          "bound_type": "variational",
+          "note": "Table I, ω = 0.5, R = 4, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies ar"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.667259,
+          "bound_type": "variational",
+          "note": "Table I, ω = 0.5, R = 6, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies ar"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.664808,
+          "bound_type": "variational",
+          "note": "Table I, ω = 0.5, R = 8, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies ar"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.663535,
+          "bound_type": "variational",
+          "note": "Table I, ω = 0.5, R = 10, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies a"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.662762,
+          "bound_type": "variational",
+          "note": "Table I, ω = 0.5, R = 12, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies a"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.662244,
+          "bound_type": "variational",
+          "note": "Table I, ω = 0.5, R = 14, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies a"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.661875,
+          "bound_type": "variational",
+          "note": "Table I, ω = 0.5, R = 16, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies a"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.661599,
+          "bound_type": "variational",
+          "note": "Table I, ω = 0.5, R = 18, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies a"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.661378,
+          "bound_type": "variational",
+          "note": "Table I, ω = 0.5, R = 20, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies a"
+        },
+        {
+          "method": "Exact solution",
+          "energy": 1.659772,
+          "bound_type": "exact",
+          "note": "Table I, ω = 0.5, column CCSD-Veff (the same value at every R = 2 to 20); Sec. III: the effective interaction 'irrespective of size of model space ... always gives the exact lowest-lying eigenvalues by construction (a similarity transformation preserves always the eigenvalues)'; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which"
+        },
+        {
+          "method": "FN-DMC",
+          "energy": 1.65975,
+          "bound_type": "projected",
+          "note": "Table I, ω = 0.5, column DMC; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies are in atomic units'; closed shell"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.673837,
+          "bound_type": "variational",
+          "note": "Table III, N = 2, ħω = 5.928 6 meV, R = 3, column CCSD (This work); no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = ħω/11.857 20 meV to the printed digits (at most 6; ruled 2026-11-29); Tables I and II"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.663509,
+          "bound_type": "variational",
+          "note": "Table III, N = 2, ħω = 5.928 6 meV, R = 9, column CCSD (This work); no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = ħω/11.857 20 meV to the printed digits (at most 6; ruled 2026-11-29); Tables I and II"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.662218,
+          "bound_type": "variational",
+          "note": "Table III, N = 2, ħω = 5.928 6 meV, R = 13, column CCSD (This work); no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = ħω/11.857 20 meV to the printed digits (at most 6; ruled 2026-11-29); Tables I and I"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.661295,
+          "bound_type": "variational",
+          "note": "Table III, N = 2, ħω = 5.928 6 meV, R = 19, column CCSD (This work); no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = ħω/11.857 20 meV to the printed digits (at most 6; ruled 2026-11-29); Tables I and I"
+        },
+        {
+          "method": "VMC",
+          "energy": 1.66021,
+          "bound_type": "variational",
+          "note": "Table 6.5, N = 2, ω = 0.5, column EVMC; thesis PDF read 2026-11-29 (University of Oslo repository, hdl:10852/37167); no arXiv version or DOI | Eqs. (5.18)-(5.19), (5.24)-(5.25): H = sum_i (-1/2 nabla_i^2 + 1/2 ω^2 r_i^2) + sum_{i<j} 1/r_ij, 'atomic units ... ħ = e = m_e = 4πε0 = 1', the instance's Hamiltonian; Table 6.5 'Ground state energy results for two-dimensional N-electron quantum dots with frequency ω'; closed shells; total energies, no conversion."
+        },
+        {
+          "method": "FN-DMC",
+          "energy": 1.65977,
+          "bound_type": "projected",
+          "note": "Table 6.5, N = 2, ω = 0.5, column EDMC; thesis PDF read 2026-11-29 (University of Oslo repository, hdl:10852/37167); no arXiv version or DOI | Eqs. (5.18)-(5.19), (5.24)-(5.25): H = sum_i (-1/2 nabla_i^2 + 1/2 ω^2 r_i^2) + sum_{i<j} 1/r_ij, 'atomic units ... ħ = e = m_e = 4πε0 = 1', the instance's Hamiltonian; Table 6.5 'Ground state energy results for two-dimensional N-electron quantum dots with frequency ω'; closed shells; total energies, no conversion."
+        }
+      ]
+    },
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w0.5",
+      "ref": null,
+      "sha": "e6230402955a609cb19550636f356a923b7fabc0",
+      "params": {
+        "omega": 0.5,
+        "N_up": 1,
+        "N_dn": 1
+      },
+      "rows": [
+        {
+          "method": "VMC",
+          "energy": 1.72343,
+          "bound_type": "variational",
+          "note": "Table I, row N = 2, ω = 0.5, column RBM; sources/2210.00365.txt line 898; version read: arXiv text (sources/2210.00365.txt); journal version read 2026-11-28 (publisher PDF), the same digits: Front. Phys. 11, 1061580 (2023), Table 2 | Eq. (4): H = 1/2 sum_i [ -nabla_i^2 + ω^2 r_i^2 + sum_{j≠i} 1/r_ij ] (the bracket encloses the pair sum, PDF p. 3), the instance's Hamiltonian; 'natural units' (ref. [15]); Table I caption: 'The energy is given in Hartree units, and the numbers in parenthesis are th"
+        },
+        {
+          "method": "VMC",
+          "energy": 1.659637,
+          "bound_type": "variational",
+          "note": "Table I, row N = 2, ω = 0.5, column RBM+PJ; sources/2210.00365.txt line 898; version read: arXiv text (sources/2210.00365.txt); journal version read 2026-11-28 (publisher PDF), the same digits: Front. Phys. 11, 1061580 (2023), Table 2 | Eq. (4): H = 1/2 sum_i [ -nabla_i^2 + ω^2 r_i^2 + sum_{j≠i} 1/r_ij ] (the bracket encloses the pair sum, PDF p. 3), the instance's Hamiltonian; 'natural units' (ref. [15]); Table I caption: 'The energy is given in Hartree units, and the numbers in parenthesis are"
+        },
+        {
+          "method": "VMC",
+          "energy": 1.65974,
+          "bound_type": "variational",
+          "note": "Table I, row N = 2, ω = 0.5, column Slater-Jastrow; sources/2210.00365.txt line 898; version read: arXiv text (sources/2210.00365.txt); journal version read 2026-11-28 (publisher PDF), the same digits: Front. Phys. 11, 1061580 (2023), Table 2 | Eq. (4): H = 1/2 sum_i [ -nabla_i^2 + ω^2 r_i^2 + sum_{j≠i} 1/r_ij ] (the bracket encloses the pair sum, PDF p. 3), the instance's Hamiltonian; 'natural units' (ref. [15]); Table I caption: 'The energy is given in Hartree units, and the numbers in parenth"
+        },
+        {
+          "method": "VMC",
+          "energy": 1.7983,
+          "bound_type": "variational",
+          "note": "Table I, row N = 2, ω = 0.5, column Ref.; sources/2210.00365.txt line 898; version read: arXiv text (sources/2210.00365.txt); journal version read 2026-11-28 (publisher PDF), the same digits: Front. Phys. 11, 1061580 (2023), Table 2 | Eq. (4): H = 1/2 sum_i [ -nabla_i^2 + ω^2 r_i^2 + sum_{j≠i} 1/r_ij ] (the bracket encloses the pair sum, PDF p. 3), the instance's Hamiltonian; 'natural units' (ref. [15]); Table I caption: 'The energy is given in Hartree units, and the numbers in parenthesis are t"
+        },
+        {
+          "method": "VMC",
+          "energy": 1.659768,
+          "bound_type": "variational",
+          "note": "Table I, row N = 2, ω = 0.5, column FermiNet; sources/2410.01652.txt line 364; version read: arXiv v1 text (sources/2410.01652.txt); journal version read 2026-11-29 (publisher PDF), the same digits: J. Chem. Phys. 162, 154305 (2025), Table I | Eq. (4): H = sum_i (-ħ^2/2m nabla_i^2 + 1/2 m ω^2 r_i^2) + sum_{i<j} e^2/(4πε0 |r_i - r_j|), a 2D circular dot without field; Table I caption: 'NNVMC energies of unpolarized (S_z = 0) quantum dots ... All energies are expressed in Hartrees', ω in Hartree; "
+        },
+        {
+          "method": "FCI",
+          "energy": 1.786914,
+          "bound_type": "variational",
+          "note": "Table I, ω = 0.5, R = 2, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies ar"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.673874,
+          "bound_type": "variational",
+          "note": "Table I, ω = 0.5, R = 4, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies ar"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.667259,
+          "bound_type": "variational",
+          "note": "Table I, ω = 0.5, R = 6, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies ar"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.664808,
+          "bound_type": "variational",
+          "note": "Table I, ω = 0.5, R = 8, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies ar"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.663535,
+          "bound_type": "variational",
+          "note": "Table I, ω = 0.5, R = 10, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies a"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.662762,
+          "bound_type": "variational",
+          "note": "Table I, ω = 0.5, R = 12, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies a"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.662244,
+          "bound_type": "variational",
+          "note": "Table I, ω = 0.5, R = 14, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies a"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.661875,
+          "bound_type": "variational",
+          "note": "Table I, ω = 0.5, R = 16, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies a"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.661599,
+          "bound_type": "variational",
+          "note": "Table I, ω = 0.5, R = 18, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies a"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.661378,
+          "bound_type": "variational",
+          "note": "Table I, ω = 0.5, R = 20, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies a"
+        },
+        {
+          "method": "Exact solution",
+          "energy": 1.659772,
+          "bound_type": "exact",
+          "note": "Table I, ω = 0.5, column CCSD-Veff (the same value at every R = 2 to 20); Sec. III: the effective interaction 'irrespective of size of model space ... always gives the exact lowest-lying eigenvalues by construction (a similarity transformation preserves always the eigenvalues)'; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which"
+        },
+        {
+          "method": "FN-DMC",
+          "energy": 1.65975,
+          "bound_type": "projected",
+          "note": "Table I, ω = 0.5, column DMC; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies are in atomic units'; closed shell"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.673837,
+          "bound_type": "variational",
+          "note": "Table III, N = 2, ħω = 5.928 6 meV, R = 3, column CCSD (This work); no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = ħω/11.857 20 meV to the printed digits (at most 6; ruled 2026-11-29); Tables I and II"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.663509,
+          "bound_type": "variational",
+          "note": "Table III, N = 2, ħω = 5.928 6 meV, R = 9, column CCSD (This work); no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = ħω/11.857 20 meV to the printed digits (at most 6; ruled 2026-11-29); Tables I and II"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.662218,
+          "bound_type": "variational",
+          "note": "Table III, N = 2, ħω = 5.928 6 meV, R = 13, column CCSD (This work); no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = ħω/11.857 20 meV to the printed digits (at most 6; ruled 2026-11-29); Tables I and I"
+        },
+        {
+          "method": "FCI",
+          "energy": 1.661295,
+          "bound_type": "variational",
+          "note": "Table III, N = 2, ħω = 5.928 6 meV, R = 19, column CCSD (This work); no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = ħω/11.857 20 meV to the printed digits (at most 6; ruled 2026-11-29); Tables I and I"
+        },
+        {
+          "method": "VMC",
+          "energy": 1.66021,
+          "bound_type": "variational",
+          "note": "Table 6.5, N = 2, ω = 0.5, column EVMC; thesis PDF read 2026-11-29 (University of Oslo repository, hdl:10852/37167); no arXiv version or DOI | Eqs. (5.18)-(5.19), (5.24)-(5.25): H = sum_i (-1/2 nabla_i^2 + 1/2 ω^2 r_i^2) + sum_{i<j} 1/r_ij, 'atomic units ... ħ = e = m_e = 4πε0 = 1', the instance's Hamiltonian; Table 6.5 'Ground state energy results for two-dimensional N-electron quantum dots with frequency ω'; closed shells; total energies, no conversion."
+        },
+        {
+          "method": "FN-DMC",
+          "energy": 1.65977,
+          "bound_type": "projected",
+          "note": "Table 6.5, N = 2, ω = 0.5, column EDMC; thesis PDF read 2026-11-29 (University of Oslo repository, hdl:10852/37167); no arXiv version or DOI | Eqs. (5.18)-(5.19), (5.24)-(5.25): H = sum_i (-1/2 nabla_i^2 + 1/2 ω^2 r_i^2) + sum_{i<j} 1/r_ij, 'atomic units ... ħ = e = m_e = 4πε0 = 1', the instance's Hamiltonian; Table 6.5 'Ground state energy results for two-dimensional N-electron quantum dots with frequency ω'; closed shells; total energies, no conversion."
+        }
+      ]
+    },
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w1",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "6ad033ddf2847e528e806f8d5d89f62dff9de09f",
+      "params": {
+        "omega": 1,
+        "N_up": 1,
+        "N_dn": 1
+      },
+      "rows": [
+        {
+          "method": "VMC",
+          "energy": 3.0789,
+          "bound_type": "variational",
+          "note": "Table I, row N = 2, ω = 1.0, column RBM; sources/2210.00365.txt line 899; version read: arXiv text (sources/2210.00365.txt); journal version read 2026-11-28 (publisher PDF), the same digits: Front. Phys. 11, 1061580 (2023), Table 2 | Eq. (4): H = 1/2 sum_i [ -nabla_i^2 + ω^2 r_i^2 + sum_{j≠i} 1/r_ij ] (the bracket encloses the pair sum, PDF p. 3), the instance's Hamiltonian; 'natural units' (ref. [15]); Table I caption: 'The energy is given in Hartree units, and the numbers in parenthesis are th"
+        },
+        {
+          "method": "VMC",
+          "energy": 2.999587,
+          "bound_type": "variational",
+          "note": "Table I, row N = 2, ω = 1.0, column RBM+PJ; sources/2210.00365.txt line 899; version read: arXiv text (sources/2210.00365.txt); journal version read 2026-11-28 (publisher PDF), the same digits: Front. Phys. 11, 1061580 (2023), Table 2 | Eq. (4): H = 1/2 sum_i [ -nabla_i^2 + ω^2 r_i^2 + sum_{j≠i} 1/r_ij ] (the bracket encloses the pair sum, PDF p. 3), the instance's Hamiltonian; 'natural units' (ref. [15]); Table I caption: 'The energy is given in Hartree units, and the numbers in parenthesis are"
+        },
+        {
+          "method": "VMC",
+          "energy": 2.99936,
+          "bound_type": "variational",
+          "note": "Table I, row N = 2, ω = 1.0, column Slater-Jastrow; sources/2210.00365.txt line 899; version read: arXiv text (sources/2210.00365.txt); journal version read 2026-11-28 (publisher PDF), the same digits: Front. Phys. 11, 1061580 (2023), Table 2 | Eq. (4): H = 1/2 sum_i [ -nabla_i^2 + ω^2 r_i^2 + sum_{j≠i} 1/r_ij ] (the bracket encloses the pair sum, PDF p. 3), the instance's Hamiltonian; 'natural units' (ref. [15]); Table I caption: 'The energy is given in Hartree units, and the numbers in parenth"
+        },
+        {
+          "method": "VMC",
+          "energy": 3.1484,
+          "bound_type": "variational",
+          "note": "Table I, row N = 2, ω = 1.0, column Ref.; sources/2210.00365.txt line 899; version read: arXiv text (sources/2210.00365.txt); journal version read 2026-11-28 (publisher PDF), the same digits: Front. Phys. 11, 1061580 (2023), Table 2 | Eq. (4): H = 1/2 sum_i [ -nabla_i^2 + ω^2 r_i^2 + sum_{j≠i} 1/r_ij ] (the bracket encloses the pair sum, PDF p. 3), the instance's Hamiltonian; 'natural units' (ref. [15]); Table I caption: 'The energy is given in Hartree units, and the numbers in parenthesis are t"
+        },
+        {
+          "method": "VMC",
+          "energy": 3,
+          "bound_type": "variational",
+          "note": "Table I, row N = 2, ω = 1.0, column FermiNet; sources/2410.01652.txt line 365; version read: arXiv v1 text (sources/2410.01652.txt); journal version read 2026-11-29 (publisher PDF), the same digits: J. Chem. Phys. 162, 154305 (2025), Table I | Eq. (4): H = sum_i (-ħ^2/2m nabla_i^2 + 1/2 m ω^2 r_i^2) + sum_{i<j} e^2/(4πε0 |r_i - r_j|), a 2D circular dot without field; Table I caption: 'NNVMC energies of unpolarized (S_z = 0) quantum dots ... All energies are expressed in Hartrees', ω in Hartree; "
+        },
+        {
+          "method": "FCI",
+          "energy": 3.152329,
+          "bound_type": "variational",
+          "note": "Table I, ω = 1.0, R = 2, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies ar"
+        },
+        {
+          "method": "FCI",
+          "energy": 3.025232,
+          "bound_type": "variational",
+          "note": "Table I, ω = 1.0, R = 4, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies ar"
+        },
+        {
+          "method": "FCI",
+          "energy": 3.013627,
+          "bound_type": "variational",
+          "note": "Table I, ω = 1.0, R = 6, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies ar"
+        },
+        {
+          "method": "FCI",
+          "energy": 3.009237,
+          "bound_type": "variational",
+          "note": "Table I, ω = 1.0, R = 8, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies ar"
+        },
+        {
+          "method": "FCI",
+          "energy": 3.000895,
+          "bound_type": "variational",
+          "note": "Table I, ω = 1.0, R = 10, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies a"
+        },
+        {
+          "method": "FCI",
+          "energy": 3.000654,
+          "bound_type": "variational",
+          "note": "Table I, ω = 1.0, R = 12, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies a"
+        },
+        {
+          "method": "FCI",
+          "energy": 3.000505,
+          "bound_type": "variational",
+          "note": "Table I, ω = 1.0, R = 14, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies a"
+        },
+        {
+          "method": "FCI",
+          "energy": 3.000406,
+          "bound_type": "variational",
+          "note": "Table I, ω = 1.0, R = 16, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies a"
+        },
+        {
+          "method": "FCI",
+          "energy": 3.000335,
+          "bound_type": "variational",
+          "note": "Table I, ω = 1.0, R = 18, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies a"
+        },
+        {
+          "method": "FCI",
+          "energy": 3.000282,
+          "bound_type": "variational",
+          "note": "Table I, ω = 1.0, R = 20, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies a"
+        },
+        {
+          "method": "Exact solution",
+          "energy": 3,
+          "bound_type": "exact",
+          "note": "Table I, ω = 1.0, column CCSD-Veff (the same value at every R = 2 to 20); Sec. III: the effective interaction 'irrespective of size of model space ... always gives the exact lowest-lying eigenvalues by construction (a similarity transformation preserves always the eigenvalues)'; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which"
+        },
+        {
+          "method": "FN-DMC",
+          "energy": 3,
+          "bound_type": "projected",
+          "note": "Table I, ω = 1.0, column DMC; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies are in atomic units'; closed shell"
+        },
+        {
+          "method": "IM-SRG(2)",
+          "energy": 3.0068,
+          "bound_type": "projected",
+          "note": "Table II, N = 2, ω = 1.0, K = 5, column IM-SRG(2); no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables I and V print the same digits in the arXiv text (sources/1707.00229.txt); Table II stored as the journal prints it | Eq. (1): H = sum_i (p_i^2/2m + m ω^2 r_i^2/2) + sum_{i<j} e^2/(4πε |r_i - r_j|), strictly 2D, no field; 'we will use atomic units, chosen such that ħ = m = e = 4πε = 1', 'energies and frequencies are presented in hartrees'; closed shells; total energies,"
+        },
+        {
+          "method": "FCI",
+          "energy": 3.0176,
+          "bound_type": "variational",
+          "note": "Table II, N = 2, ω = 1.0, K = 5, column CCSD; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables I and V print the same digits in the arXiv text (sources/1707.00229.txt); Table II stored as the journal prints it | Eq. (1): H = sum_i (p_i^2/2m + m ω^2 r_i^2/2) + sum_{i<j} e^2/(4πε |r_i - r_j|), strictly 2D, no field; 'we will use atomic units, chosen such that ħ = m = e = 4πε = 1', 'energies and frequencies are presented in hartrees'; closed shells; total energies, no c"
+        },
+        {
+          "method": "IM-SRG(2)",
+          "energy": 2.9961,
+          "bound_type": "projected",
+          "note": "Table II, N = 2, ω = 1.0, K = 10, column IM-SRG(2); no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables I and V print the same digits in the arXiv text (sources/1707.00229.txt); Table II stored as the journal prints it | Eq. (1): H = sum_i (p_i^2/2m + m ω^2 r_i^2/2) + sum_{i<j} e^2/(4πε |r_i - r_j|), strictly 2D, no field; 'we will use atomic units, chosen such that ħ = m = e = 4πε = 1', 'energies and frequencies are presented in hartrees'; closed shells; total energies"
+        },
+        {
+          "method": "FCI",
+          "energy": 3.0069,
+          "bound_type": "variational",
+          "note": "Table II, N = 2, ω = 1.0, K = 10, column CCSD; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables I and V print the same digits in the arXiv text (sources/1707.00229.txt); Table II stored as the journal prints it | Eq. (1): H = sum_i (p_i^2/2m + m ω^2 r_i^2/2) + sum_{i<j} e^2/(4πε |r_i - r_j|), strictly 2D, no field; 'we will use atomic units, chosen such that ħ = m = e = 4πε = 1', 'energies and frequencies are presented in hartrees'; closed shells; total energies, no "
+        },
+        {
+          "method": "FCI",
+          "energy": 3.009234,
+          "bound_type": "variational",
+          "note": "Table I, N = 2, ħω = 11.857 20 meV, R = 7, column CCSD (This work); no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = ħω/11.857 20 meV to the printed digits (at most 6; ruled 2026-11-29); Tables I and II"
+        },
+        {
+          "method": "FCI",
+          "energy": 3.152164,
+          "bound_type": "variational",
+          "note": "Table III, N = 2, ħω = 11.857 meV, R = 1, column CCSD (This work); Secs. IV.A and IV.C call the 11.857 meV rows the 11.857 20 meV dot of Table I, ω = 1; no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = "
+        },
+        {
+          "method": "FCI",
+          "energy": 3.025149,
+          "bound_type": "variational",
+          "note": "Table III, N = 2, ħω = 11.857 meV, R = 3, column CCSD (This work); Secs. IV.A and IV.C call the 11.857 meV rows the 11.857 20 meV dot of Table I, ω = 1; no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = "
+        },
+        {
+          "method": "FCI",
+          "energy": 3.013554,
+          "bound_type": "variational",
+          "note": "Table III, N = 2, ħω = 11.857 meV, R = 5, column CCSD (This work); Secs. IV.A and IV.C call the 11.857 meV rows the 11.857 20 meV dot of Table I, ω = 1; no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = "
+        },
+        {
+          "method": "FCI",
+          "energy": 3.009168,
+          "bound_type": "variational",
+          "note": "Table III, N = 2, ħω = 11.857 meV, R = 7, column CCSD (This work); Secs. IV.A and IV.C call the 11.857 meV rows the 11.857 20 meV dot of Table I, ω = 1; no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = "
+        },
+        {
+          "method": "FCI",
+          "energy": 3.006873,
+          "bound_type": "variational",
+          "note": "Table III, N = 2, ħω = 11.857 meV, R = 9, column CCSD (This work); Secs. IV.A and IV.C call the 11.857 meV rows the 11.857 20 meV dot of Table I, ω = 1; no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = "
+        },
+        {
+          "method": "FCI",
+          "energy": 3.003834,
+          "bound_type": "variational",
+          "note": "Table III, N = 2, ħω = 11.857 meV, R = 15, column CCSD (This work); Secs. IV.A and IV.C call the 11.857 meV rows the 11.857 20 meV dot of Table I, ω = 1; no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω ="
+        },
+        {
+          "method": "CCSD",
+          "energy": 3.000089638,
+          "bound_type": "extrapolated",
+          "note": "Sec. IV.A, 'The final extrapolated energy ... n = 29 and |m_l| = 30 is E = 3.000 089 638 a.u.*' (N = 2, ħω = 11.857 20 meV); no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = ħω/11.857 20 meV to the prin"
+        },
+        {
+          "method": "VMC",
+          "energy": 3.0003,
+          "bound_type": "variational",
+          "note": "Table 6.5, N = 2, ω = 1.0, column EVMC; thesis PDF read 2026-11-29 (University of Oslo repository, hdl:10852/37167); no arXiv version or DOI | Eqs. (5.18)-(5.19), (5.24)-(5.25): H = sum_i (-1/2 nabla_i^2 + 1/2 ω^2 r_i^2) + sum_{i<j} 1/r_ij, 'atomic units ... ħ = e = m_e = 4πε0 = 1', the instance's Hamiltonian; Table 6.5 'Ground state energy results for two-dimensional N-electron quantum dots with frequency ω'; closed shells; total energies, no conversion."
+        },
+        {
+          "method": "FN-DMC",
+          "energy": 3,
+          "bound_type": "projected",
+          "note": "Table 6.5, N = 2, ω = 1.0, column EDMC; thesis PDF read 2026-11-29 (University of Oslo repository, hdl:10852/37167); no arXiv version or DOI | Eqs. (5.18)-(5.19), (5.24)-(5.25): H = sum_i (-1/2 nabla_i^2 + 1/2 ω^2 r_i^2) + sum_{i<j} 1/r_ij, 'atomic units ... ħ = e = m_e = 4πε0 = 1', the instance's Hamiltonian; Table 6.5 'Ground state energy results for two-dimensional N-electron quantum dots with frequency ω'; closed shells; total energies, no conversion."
+        }
+      ]
+    },
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w1",
+      "ref": null,
+      "sha": "6ad033ddf2847e528e806f8d5d89f62dff9de09f",
+      "params": {
+        "omega": 1,
+        "N_up": 1,
+        "N_dn": 1
+      },
+      "rows": [
+        {
+          "method": "VMC",
+          "energy": 3.0789,
+          "bound_type": "variational",
+          "note": "Table I, row N = 2, ω = 1.0, column RBM; sources/2210.00365.txt line 899; version read: arXiv text (sources/2210.00365.txt); journal version read 2026-11-28 (publisher PDF), the same digits: Front. Phys. 11, 1061580 (2023), Table 2 | Eq. (4): H = 1/2 sum_i [ -nabla_i^2 + ω^2 r_i^2 + sum_{j≠i} 1/r_ij ] (the bracket encloses the pair sum, PDF p. 3), the instance's Hamiltonian; 'natural units' (ref. [15]); Table I caption: 'The energy is given in Hartree units, and the numbers in parenthesis are th"
+        },
+        {
+          "method": "VMC",
+          "energy": 2.999587,
+          "bound_type": "variational",
+          "note": "Table I, row N = 2, ω = 1.0, column RBM+PJ; sources/2210.00365.txt line 899; version read: arXiv text (sources/2210.00365.txt); journal version read 2026-11-28 (publisher PDF), the same digits: Front. Phys. 11, 1061580 (2023), Table 2 | Eq. (4): H = 1/2 sum_i [ -nabla_i^2 + ω^2 r_i^2 + sum_{j≠i} 1/r_ij ] (the bracket encloses the pair sum, PDF p. 3), the instance's Hamiltonian; 'natural units' (ref. [15]); Table I caption: 'The energy is given in Hartree units, and the numbers in parenthesis are"
+        },
+        {
+          "method": "VMC",
+          "energy": 2.99936,
+          "bound_type": "variational",
+          "note": "Table I, row N = 2, ω = 1.0, column Slater-Jastrow; sources/2210.00365.txt line 899; version read: arXiv text (sources/2210.00365.txt); journal version read 2026-11-28 (publisher PDF), the same digits: Front. Phys. 11, 1061580 (2023), Table 2 | Eq. (4): H = 1/2 sum_i [ -nabla_i^2 + ω^2 r_i^2 + sum_{j≠i} 1/r_ij ] (the bracket encloses the pair sum, PDF p. 3), the instance's Hamiltonian; 'natural units' (ref. [15]); Table I caption: 'The energy is given in Hartree units, and the numbers in parenth"
+        },
+        {
+          "method": "VMC",
+          "energy": 3.1484,
+          "bound_type": "variational",
+          "note": "Table I, row N = 2, ω = 1.0, column Ref.; sources/2210.00365.txt line 899; version read: arXiv text (sources/2210.00365.txt); journal version read 2026-11-28 (publisher PDF), the same digits: Front. Phys. 11, 1061580 (2023), Table 2 | Eq. (4): H = 1/2 sum_i [ -nabla_i^2 + ω^2 r_i^2 + sum_{j≠i} 1/r_ij ] (the bracket encloses the pair sum, PDF p. 3), the instance's Hamiltonian; 'natural units' (ref. [15]); Table I caption: 'The energy is given in Hartree units, and the numbers in parenthesis are t"
+        },
+        {
+          "method": "VMC",
+          "energy": 3,
+          "bound_type": "variational",
+          "note": "Table I, row N = 2, ω = 1.0, column FermiNet; sources/2410.01652.txt line 365; version read: arXiv v1 text (sources/2410.01652.txt); journal version read 2026-11-29 (publisher PDF), the same digits: J. Chem. Phys. 162, 154305 (2025), Table I | Eq. (4): H = sum_i (-ħ^2/2m nabla_i^2 + 1/2 m ω^2 r_i^2) + sum_{i<j} e^2/(4πε0 |r_i - r_j|), a 2D circular dot without field; Table I caption: 'NNVMC energies of unpolarized (S_z = 0) quantum dots ... All energies are expressed in Hartrees', ω in Hartree; "
+        },
+        {
+          "method": "FCI",
+          "energy": 3.152329,
+          "bound_type": "variational",
+          "note": "Table I, ω = 1.0, R = 2, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies ar"
+        },
+        {
+          "method": "FCI",
+          "energy": 3.025232,
+          "bound_type": "variational",
+          "note": "Table I, ω = 1.0, R = 4, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies ar"
+        },
+        {
+          "method": "FCI",
+          "energy": 3.013627,
+          "bound_type": "variational",
+          "note": "Table I, ω = 1.0, R = 6, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies ar"
+        },
+        {
+          "method": "FCI",
+          "energy": 3.009237,
+          "bound_type": "variational",
+          "note": "Table I, ω = 1.0, R = 8, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies ar"
+        },
+        {
+          "method": "FCI",
+          "energy": 3.000895,
+          "bound_type": "variational",
+          "note": "Table I, ω = 1.0, R = 10, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies a"
+        },
+        {
+          "method": "FCI",
+          "energy": 3.000654,
+          "bound_type": "variational",
+          "note": "Table I, ω = 1.0, R = 12, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies a"
+        },
+        {
+          "method": "FCI",
+          "energy": 3.000505,
+          "bound_type": "variational",
+          "note": "Table I, ω = 1.0, R = 14, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies a"
+        },
+        {
+          "method": "FCI",
+          "energy": 3.000406,
+          "bound_type": "variational",
+          "note": "Table I, ω = 1.0, R = 16, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies a"
+        },
+        {
+          "method": "FCI",
+          "energy": 3.000335,
+          "bound_type": "variational",
+          "note": "Table I, ω = 1.0, R = 18, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies a"
+        },
+        {
+          "method": "FCI",
+          "energy": 3.000282,
+          "bound_type": "variational",
+          "note": "Table I, ω = 1.0, R = 20, column CCSD-V; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies a"
+        },
+        {
+          "method": "Exact solution",
+          "energy": 3,
+          "bound_type": "exact",
+          "note": "Table I, ω = 1.0, column CCSD-Veff (the same value at every R = 2 to 20); Sec. III: the effective interaction 'irrespective of size of model space ... always gives the exact lowest-lying eigenvalues by construction (a similarity transformation preserves always the eigenvalues)'; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which"
+        },
+        {
+          "method": "FN-DMC",
+          "energy": 3,
+          "bound_type": "projected",
+          "note": "Table I, ω = 1.0, column DMC; journal version read 2026-11-29 (publisher PDF); Tables III-V print the same digits in the arXiv text (sources/1009.4833.txt, where the Hartree-Fock column is headed E0); Tables I and II differ from the arXiv text, which has another R grid, and the journal's are stored | Sec. II: H = sum_i (p_i^2/2m* + m* ω^2 r_i^2/2) + sum_{i<j} e^2/(ε r_ij) in units ħ = e^2/ε = m* = 1 (effective atomic units), strictly 2D, no field; 'All energies are in atomic units'; closed shell"
+        },
+        {
+          "method": "IM-SRG(2)",
+          "energy": 3.0068,
+          "bound_type": "projected",
+          "note": "Table II, N = 2, ω = 1.0, K = 5, column IM-SRG(2); no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables I and V print the same digits in the arXiv text (sources/1707.00229.txt); Table II stored as the journal prints it | Eq. (1): H = sum_i (p_i^2/2m + m ω^2 r_i^2/2) + sum_{i<j} e^2/(4πε |r_i - r_j|), strictly 2D, no field; 'we will use atomic units, chosen such that ħ = m = e = 4πε = 1', 'energies and frequencies are presented in hartrees'; closed shells; total energies,"
+        },
+        {
+          "method": "FCI",
+          "energy": 3.0176,
+          "bound_type": "variational",
+          "note": "Table II, N = 2, ω = 1.0, K = 5, column CCSD; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables I and V print the same digits in the arXiv text (sources/1707.00229.txt); Table II stored as the journal prints it | Eq. (1): H = sum_i (p_i^2/2m + m ω^2 r_i^2/2) + sum_{i<j} e^2/(4πε |r_i - r_j|), strictly 2D, no field; 'we will use atomic units, chosen such that ħ = m = e = 4πε = 1', 'energies and frequencies are presented in hartrees'; closed shells; total energies, no c"
+        },
+        {
+          "method": "IM-SRG(2)",
+          "energy": 2.9961,
+          "bound_type": "projected",
+          "note": "Table II, N = 2, ω = 1.0, K = 10, column IM-SRG(2); no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables I and V print the same digits in the arXiv text (sources/1707.00229.txt); Table II stored as the journal prints it | Eq. (1): H = sum_i (p_i^2/2m + m ω^2 r_i^2/2) + sum_{i<j} e^2/(4πε |r_i - r_j|), strictly 2D, no field; 'we will use atomic units, chosen such that ħ = m = e = 4πε = 1', 'energies and frequencies are presented in hartrees'; closed shells; total energies"
+        },
+        {
+          "method": "FCI",
+          "energy": 3.0069,
+          "bound_type": "variational",
+          "note": "Table II, N = 2, ω = 1.0, K = 10, column CCSD; no error bar printed; journal version read 2026-11-29 (publisher PDF); Tables I and V print the same digits in the arXiv text (sources/1707.00229.txt); Table II stored as the journal prints it | Eq. (1): H = sum_i (p_i^2/2m + m ω^2 r_i^2/2) + sum_{i<j} e^2/(4πε |r_i - r_j|), strictly 2D, no field; 'we will use atomic units, chosen such that ħ = m = e = 4πε = 1', 'energies and frequencies are presented in hartrees'; closed shells; total energies, no "
+        },
+        {
+          "method": "FCI",
+          "energy": 3.009234,
+          "bound_type": "variational",
+          "note": "Table I, N = 2, ħω = 11.857 20 meV, R = 7, column CCSD (This work); no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = ħω/11.857 20 meV to the printed digits (at most 6; ruled 2026-11-29); Tables I and II"
+        },
+        {
+          "method": "FCI",
+          "energy": 3.152164,
+          "bound_type": "variational",
+          "note": "Table III, N = 2, ħω = 11.857 meV, R = 1, column CCSD (This work); Secs. IV.A and IV.C call the 11.857 meV rows the 11.857 20 meV dot of Table I, ω = 1; no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = "
+        },
+        {
+          "method": "FCI",
+          "energy": 3.025149,
+          "bound_type": "variational",
+          "note": "Table III, N = 2, ħω = 11.857 meV, R = 3, column CCSD (This work); Secs. IV.A and IV.C call the 11.857 meV rows the 11.857 20 meV dot of Table I, ω = 1; no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = "
+        },
+        {
+          "method": "FCI",
+          "energy": 3.013554,
+          "bound_type": "variational",
+          "note": "Table III, N = 2, ħω = 11.857 meV, R = 5, column CCSD (This work); Secs. IV.A and IV.C call the 11.857 meV rows the 11.857 20 meV dot of Table I, ω = 1; no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = "
+        },
+        {
+          "method": "FCI",
+          "energy": 3.009168,
+          "bound_type": "variational",
+          "note": "Table III, N = 2, ħω = 11.857 meV, R = 7, column CCSD (This work); Secs. IV.A and IV.C call the 11.857 meV rows the 11.857 20 meV dot of Table I, ω = 1; no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = "
+        },
+        {
+          "method": "FCI",
+          "energy": 3.006873,
+          "bound_type": "variational",
+          "note": "Table III, N = 2, ħω = 11.857 meV, R = 9, column CCSD (This work); Secs. IV.A and IV.C call the 11.857 meV rows the 11.857 20 meV dot of Table I, ω = 1; no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = "
+        },
+        {
+          "method": "FCI",
+          "energy": 3.003834,
+          "bound_type": "variational",
+          "note": "Table III, N = 2, ħω = 11.857 meV, R = 15, column CCSD (This work); Secs. IV.A and IV.C call the 11.857 meV rows the 11.857 20 meV dot of Table I, ω = 1; no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω ="
+        },
+        {
+          "method": "CCSD",
+          "energy": 3.000089638,
+          "bound_type": "extrapolated",
+          "note": "Sec. IV.A, 'The final extrapolated energy ... n = 29 and |m_l| = 30 is E = 3.000 089 638 a.u.*' (N = 2, ħω = 11.857 20 meV); no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = ħω/11.857 20 meV to the prin"
+        },
+        {
+          "method": "VMC",
+          "energy": 3.0003,
+          "bound_type": "variational",
+          "note": "Table 6.5, N = 2, ω = 1.0, column EVMC; thesis PDF read 2026-11-29 (University of Oslo repository, hdl:10852/37167); no arXiv version or DOI | Eqs. (5.18)-(5.19), (5.24)-(5.25): H = sum_i (-1/2 nabla_i^2 + 1/2 ω^2 r_i^2) + sum_{i<j} 1/r_ij, 'atomic units ... ħ = e = m_e = 4πε0 = 1', the instance's Hamiltonian; Table 6.5 'Ground state energy results for two-dimensional N-electron quantum dots with frequency ω'; closed shells; total energies, no conversion."
+        },
+        {
+          "method": "FN-DMC",
+          "energy": 3,
+          "bound_type": "projected",
+          "note": "Table 6.5, N = 2, ω = 1.0, column EDMC; thesis PDF read 2026-11-29 (University of Oslo repository, hdl:10852/37167); no arXiv version or DOI | Eqs. (5.18)-(5.19), (5.24)-(5.25): H = sum_i (-1/2 nabla_i^2 + 1/2 ω^2 r_i^2) + sum_{i<j} 1/r_ij, 'atomic units ... ħ = e = m_e = 4πε0 = 1', the instance's Hamiltonian; Table 6.5 'Ground state energy results for two-dimensional N-electron quantum dots with frequency ω'; closed shells; total energies, no conversion."
+        }
+      ]
+    }
+  ],
+  "atom": [
+    {
+      "id": "Atom/Be_q0_s0_augccpcv5z",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "0995deb8966f3c5cfbf8432d8aded9257b104fa2",
+      "params": {
+        "element": "Be",
+        "Z": 4,
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 2,
+        "basis": "aug-cc-pCV5Z"
+      },
+      "model": "Atom",
+      "rows": [
+        {
+          "method": "HF",
+          "energy": -14.57301,
+          "bound_type": "variational",
+          "note": "PRR 2, 033429 Table I (journal p. 7, rotated table, checked on the page image); arXiv text line 387 | Hartree, total energy of the neutral atom; spin sector N_up - N_dn = 0, the ground-state term the paper compares with (Chakravorty et al. 1993 exact estimates, Table I)"
+        }
+      ]
+    },
+    {
+      "id": "Atom/Be_q0_s0_augccpcv5z",
+      "ref": null,
+      "sha": "0995deb8966f3c5cfbf8432d8aded9257b104fa2",
+      "params": {
+        "element": "Be",
+        "Z": 4,
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 2,
+        "basis": "aug-cc-pCV5Z"
+      },
+      "model": "Atom",
+      "rows": [
+        {
+          "method": "HF",
+          "energy": -14.57301,
+          "bound_type": "variational",
+          "note": "PRR 2, 033429 Table I (journal p. 7, rotated table, checked on the page image); arXiv text line 387 | Hartree, total energy of the neutral atom; spin sector N_up - N_dn = 0, the ground-state term the paper compares with (Chakravorty et al. 1993 exact estimates, Table I)"
+        }
+      ]
+    },
+    {
+      "id": "Atom/Li_q0_s1_augccpcv5z",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "8790e4c5c958c422c6dd85b3490a40483498118a",
+      "params": {
+        "element": "Li",
+        "Z": 3,
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 1,
+        "basis": "aug-cc-pCV5Z"
+      },
+      "model": "Atom",
+      "rows": [
+        {
+          "method": "HF",
+          "energy": -7.432747,
+          "bound_type": "variational",
+          "note": "PRR 2, 033429 Table I (journal p. 7, rotated table, checked on the page image); arXiv text line 386 | Hartree, total energy of the neutral atom; spin sector N_up - N_dn = 1, the ground-state term the paper compares with (Chakravorty et al. 1993 exact estimates, Table I)"
+        }
+      ]
+    },
+    {
+      "id": "Atom/Li_q0_s1_augccpcv5z",
+      "ref": null,
+      "sha": "8790e4c5c958c422c6dd85b3490a40483498118a",
+      "params": {
+        "element": "Li",
+        "Z": 3,
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 1,
+        "basis": "aug-cc-pCV5Z"
+      },
+      "model": "Atom",
+      "rows": [
+        {
+          "method": "HF",
+          "energy": -7.432747,
+          "bound_type": "variational",
+          "note": "PRR 2, 033429 Table I (journal p. 7, rotated table, checked on the page image); arXiv text line 386 | Hartree, total energy of the neutral atom; spin sector N_up - N_dn = 1, the ground-state term the paper compares with (Chakravorty et al. 1993 exact estimates, Table I)"
+        }
+      ]
+    }
+  ],
+  "priorCSV": "42d3d33e8f8c5e5cb6dff97c172669fdf63d2894",
+  "priorRadial": "51647b10c88027088e21c5619af88ec6472c2f57"
+}

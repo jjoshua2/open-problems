@@ -1,0 +1,11 @@
+{
+  "author": "13e0e4bd5494daa8fccfbf68eadc9d8166209ef0",
+  "verdict": "PASS",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "df6000ce476a77b73891dad6b0018c1355363c8b",
+    "alternate.js": "9fec6fd017cbe126c5951808301b6c4f5b0e61a8",
+    "source-checks.json": "fe127fc66070e85435c798a0e4454789b6bd5796",
+    "alternate-results.json": "5a84122da531c251aef17c53d47f4ba74ecba7ba",
+    "original-replay.json": "6b59def84753fbff25a39e2cc1dd8b75a8f42f5a"
+  }
+}
