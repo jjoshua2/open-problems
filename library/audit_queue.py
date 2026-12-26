@@ -5,6 +5,7 @@ import math
 import sys
 
 import recheck
+from replay_lattice import ARCHIVED
 
 HERE = recheck.Q04.parent
 # Instance JSON fingerprint in the scorer includes the reference rows.
@@ -119,6 +120,39 @@ def retained_matches(replays, kernel, tuning):
     return matches
 
 
+def check_lattice(table, evidence):
+    """Validate both replay tables and return counts only for complete seed pairs."""
+    counts, seen = {}, set()
+    for r in table:
+        n, seed, burn = (int(r[k]) for k in ("pr", "seed", "sweeps"))
+        key = f"{n}-{seed}-{burn}"
+        require(n in ARCHIVED and seed in ARCHIVED[n] and burn in (1, 256)
+                and key in evidence and key not in seen, f"Unexpected lattice replay {key}")
+        seen.add(key)
+        doc, pin = evidence[key], recheck.checkpoint(n)
+        require(all(str(doc[k]) == v for k, v in r.items()), f"Replay disagrees with CSV {key}")
+        require(doc["diagnostic_only"] is True and doc["claim_ready"] is False
+                and doc["variant"] == "first" and doc["requested_sweeps"] == burn
+                and doc["state_hash"] == {64: "47511f6e877b2d19", 85: "ecfd1bf158bc4733"}[n]
+                and all(doc[k] == pin[k] for k in ("weights_sha256", "instance_sha256", "state_sha256"))
+                and RELEASES.get(doc["verifier"]) == doc["source_sha256"]
+                and doc["chains"] == 64 and doc["samples"] == (8192 if n == 64 else 131072)
+                and doc["stop"] == "target" and doc["repeat_check"]["pass"] is True
+                and doc["local_energy_checks"] and all(c["pass"] is True for c in doc["local_energy_checks"]),
+                f"Wrong lattice state, method or checks {key}")
+        blocks = doc["blocks_per_site"]
+        require(len(blocks)*32*64 == doc["samples"] and math.isfinite(doc["energy"])
+                and math.isclose(math.fsum(blocks)/len(blocks), doc["energy"], rel_tol=0, abs_tol=1e-12)
+                and 0 < doc["sigma"] < math.inf, f"Invalid lattice estimate {key}")
+        for field, archived in zip(("energy", "sigma"), ARCHIVED[n][seed]):
+            require(doc["archived_"+field] == archived
+                    and doc[field+"_matches"] is (abs(doc[field]-archived) <= 1e-12),
+                    f"Incorrect archived match {key}")
+        counts.setdefault((str(n), burn), []).append(doc["energy_matches"] and doc["sigma_matches"])
+    require(seen == evidence.keys(), "Missing lattice rows")
+    return {k: sum(v) for k, v in counts.items() if len(v) == 2}
+
+
 def checklist():
     aliases = recheck.resubmissions()
     primary = {r["pr"]: r for p in (recheck.TABLE, recheck.CLOSED)
@@ -129,7 +163,7 @@ def checklist():
     spin = {r["pr"]: r for r in rows(HERE / "netket.csv")}
     repeats = {r["pr"]: r for r in rows(HERE / "spin_repeats.csv")}
     hubbard = {r["pr"]: r for r in rows(HERE / "hubbard_windows.csv")}
-    lattice = rows(HERE / "lattice.csv")
+    lattice = check_lattice(rows(HERE / "lattice.csv"), json.loads((HERE / "lattice.json").read_text()))
     tuning = rows(HERE / "tuning.csv")
     production = rows(HERE / "production.csv")
     require(all(r["pr"] in cards and r["kernel"] in ("old", "fixed") for r in production),
@@ -149,13 +183,6 @@ def checklist():
         replay = [r for r in tuning if r["pr"] == n]
         full = [r for r in production if r["pr"] == n]
         details = [d[n] for d in (diagnostics, spin, repeats, hubbard) if n in d]
-        seeds = [r for r in lattice if r["pr"] == n]
-        require(all(r["weights_sha256"] == target for r in seeds), f"Wrong lattice checkpoint on #{n}")
-        def matches(burn):
-            kept = [r for r in seeds if int(r["sweeps"]) == burn]
-            require(len({r["seed"] for r in kept}) == len(kept), f"Duplicate replay on #{n}")
-            return (sum(r["energy_matches"] == r["sigma_matches"] == "True" for r in kept)
-                    if kept else "")
         require(all(r["checkpoint_sha256"] == target for r in replay + details + full)
                 and all(r["matched_checkpoint_sha256"] == target for r in warm),
                 f"Evidence for another checkpoint on #{n}")
@@ -174,7 +201,7 @@ def checklist():
                    old_estimate_matches=retained_matches(full, "old", replay),
                    sampled_heg=n in diagnostics, netket_windows=n in spin, spin_repeat=n in repeats,
                    hubbard_windows=n in hubbard,
-                   one_sweep_matches=matches(1), full_warmup_matches=matches(256),
+                   one_sweep_matches=lattice.get((n, 1), ""), full_warmup_matches=lattice.get((n, 256), ""),
                    pair_attempts="|".join(p.name for p in attempt_files),
                    outcomes="|".join(attempts), research_pair_passed="passed" in attempts,
                    reproduce=f'python "$INDEX/library/recheck.py" {n}' + (" --q04" if previous else "")

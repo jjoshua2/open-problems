@@ -16,6 +16,26 @@ def read(path):
 
 
 class Checkpoints(unittest.TestCase):
+    def test_lattice_replay_needs_both_pinned_seeds_and_correct_lengths(self):
+        import audit_queue as q
+        table = read(q.HERE / "lattice.csv")
+        evidence = json.loads((q.HERE / "lattice.json").read_text())
+        key = "64-171217-1"
+        self.assertEqual(q.check_lattice(table, evidence)["64", 1], 2)
+        self.assertEqual(q.check_lattice(table, evidence)["64", 256], 0)
+        r = next(t for t in table if t["seed"] == "171217" and t["sweeps"] == "1")
+        self.assertEqual(q.check_lattice([r], {key: evidence[key]}), {})
+        with self.assertRaises(ValueError):
+            q.check_lattice([r, r], {key: evidence[key]})
+        evidence[key]["requested_sweeps"] = 256
+        with self.assertRaises(ValueError):
+            q.check_lattice(table, evidence)
+        evidence[key]["requested_sweeps"] = 1
+        evidence[key]["energy_matches"] = False
+        r["energy_matches"] = "False"
+        with self.assertRaises(ValueError):
+            q.check_lattice(table, evidence)
+
     def test_retained_replay_uses_both_archived_seeds(self):
         import audit_queue as q
         def select(name):
@@ -90,6 +110,88 @@ class Checkpoints(unittest.TestCase):
 
 @unittest.skipUnless(importlib.util.find_spec("numpy"), "requires numpy")
 class Tuning(unittest.TestCase):
+    def test_component_against_enumerated_hamiltonian(self):
+        from itertools import combinations
+        import numpy as np
+        from spin_precision import component, inverse_det
+        with self.assertRaises(ValueError):
+            inverse_det(np.ones((2, 2), dtype=np.longdouble))
+        rng = np.random.default_rng(9162)
+        f = rng.normal(size=(6, 6))
+        f = f + f.T
+        K = np.triu(rng.normal(size=(6, 6)), 1)
+        K = K + K.T
+        states = list(combinations(range(6), 3))
+        H = np.zeros((len(states), len(states)))
+        phi = np.zeros(len(states))
+        for k, up in enumerate(states):
+            y = np.where(np.isin(np.arange(6), up), 1, -1)
+            H[k, k] = (y @ K @ y) / 8
+            down = np.flatnonzero(y < 0)
+            phi[k] = (-1)**sum(up) * np.linalg.det(f[np.ix_(up, down)])
+            for i in up:
+                for j in down:
+                    v = tuple(sorted(set(up) - {i} | {j}))
+                    H[k, states.index(v)] = K[i, j]/2
+        e = H @ phi / phi
+        w = H @ H @ phi / phi - e**2
+        for k, up in enumerate(states):
+            y = np.where(np.isin(np.arange(6), up), 1, -1)
+            r = np.sum(np.delete(H[k] * phi / phi[k], k)**2)
+            for rev in (False, True):
+                got = component(f.astype(np.longdouble), K.astype(np.longdouble), y, rev)
+                np.testing.assert_allclose(got[:4], [phi[k], e[k], r, w[k]], rtol=1e-11, atol=1e-11)
+
+    def test_profile_replay_ignores_only_zero_connections(self):
+        from spin_replay import local_energy
+        from types import SimpleNamespace
+        import numpy as np
+        connected = np.array([[[1], [2], [-1]], [[-1], [1], [0]]])
+        weights = np.array([[2., -1., 0.], [0., 1., 1.]])
+        h = SimpleNamespace(get_conn_padded=lambda samples: (connected, weights))
+        system = SimpleNamespace(hamiltonian=h)
+        x = np.array([[0], [1]])
+        def evaluate(y):
+            self.assertEqual(y[:, 0].tolist(), [0, 1, 1, 2, 1, 0])
+            return np.log(1. + y[:, 0])
+        np.testing.assert_allclose(local_energy(system, evaluate, x), [1., 1.5])
+        with self.assertRaises(ValueError):
+            local_energy(system, lambda y: np.full(len(y), np.nan), x)
+        weights[0] = 0.
+        with self.assertRaises(ValueError):
+            local_energy(system, evaluate, x)
+
+    def test_replay_retains_duplicates_and_bad_draws(self):
+        from spin_replay import restore, compare
+        import numpy as np
+        order = np.zeros(2048, dtype=int)
+        order[5*64] = 1
+        actual = restore([0., 512.], order, (2, 16, 64))
+        r = compare(actual, np.zeros_like(actual))
+        self.assertEqual(r["short_minus_long"], 1/1024)
+        self.assertEqual(r["paired_se"], 1/1024)
+        self.assertEqual(r["n_outside_tolerance"], [1, 0])
+        self.assertEqual(r["outside"][0]["chain"], 5)
+        with self.assertRaises(ValueError):
+            restore([0.], order, (2, 16, 64))
+        with self.assertRaises(ValueError):
+            compare(actual, actual * np.nan)
+
+    def test_failed_endpoint_keeps_draw_and_fails(self):
+        from spin_sensitivity import check_energies
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            dest = Path(tmp)
+            where = [(0, 63), (5, 0)]
+            check_energies(dest, where, [1., 2.], [1., 2.], "test")
+            self.assertFalse((dest / "failed-endpoints.json").exists())
+            with self.assertRaises(AssertionError):
+                check_energies(dest, where, [1., 2.], [1., 2.00001+1e-14j], "test")
+            report = json.loads((dest / "failed-endpoints.json").read_text())
+            self.assertFalse(report["passed"])
+            self.assertEqual(report["outside"][0]["chain"], 5)
+            self.assertEqual(report["outside"][0]["draw"], 0)
+
     def test_early_windows_use_one_fixed_late_reference(self):
         from spin_sensitivity import contrast
         import numpy as np

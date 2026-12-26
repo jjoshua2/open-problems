@@ -155,6 +155,28 @@ def contrast(short, long, draws=64, offset=0):
                 paired_se=float(differences.std(ddof=1) / np.sqrt(len(a))))
 
 
+def check_energies(out, locations, energies, ref, revision):
+    """Preserve failed endpoint checks, including the draw within each chain."""
+    actual, ref = np.asarray(energies), np.asarray(ref)
+    if actual.shape != ref.shape or ref.shape != (len(locations),) or not len(locations):
+        raise ValueError("Missing or misaligned endpoints")
+    if not np.isfinite(ref).all() or not np.isfinite(actual).all():
+        raise ValueError("Non-finite endpoint")
+    tol = dict(rtol=1e-7, atol=1e-7, equal_nan=False)
+    bad = np.flatnonzero(~np.isclose(actual, ref, **tol))
+    result = dict(n=len(ref), verifier=revision, max_abs_total=float(np.max(abs(ref - actual))))
+    if len(bad):
+        failed = dict(result, diagnostic_only=True, claim_ready=False, passed=False,
+                      tolerance=tol, outside=[
+                          dict(index=int(i), chain=int(locations[i][0]), draw=int(locations[i][1]),
+                               sampler_total=float(actual[i]), reference_real=float(ref[i].real),
+                               reference_imag=float(ref[i].imag)) for i in bad])
+        (out / "failed-endpoints.json").write_text(json.dumps(failed, indent=2, allow_nan=False) + "\n")
+        np.testing.assert_allclose(actual, ref, **tol)
+        raise ValueError("Endpoint check failed")
+    return result
+
+
 def compare(out, sources, profile=False):
     # Evaluate the first and last retained state of every chain using the independent operator.
     sys.path.insert(0, str(recheck.ROOT))
@@ -165,7 +187,8 @@ def compare(out, sources, profile=False):
     jax.config.update("jax_enable_x64", True)
     from qrec_verify import external as EX, score as SC, hamiltonians as Hm
 
-    x, energies = [], []
+    x, energies, locations = [], [], []
+    chain = 0
     for b in range(2):
         with np.load(out / f"b{b}.npz", allow_pickle=False) as z:
             samples, e = z["x"], z["eloc"]
@@ -178,6 +201,8 @@ def compare(out, sources, profile=False):
                         indices += [i for i in range(len(values)) if i % 64 in (0, 63)]
                     indices.append(int(np.argmax(abs(values - values.mean()))))
                 pick = sorted(set(indices))
+                locations.extend((chain, j) for j in pick)
+                chain += 1
                 x.extend(states[pick])
                 energies.extend(values[pick])
     inst = json.loads(Path(sources[1]).read_text())
@@ -189,8 +214,7 @@ def compare(out, sources, profile=False):
                               for i in range(0, len(x), 8)])
     finally:
         state.close()
-    np.testing.assert_allclose(energies, ref, rtol=1e-7, atol=1e-7, equal_nan=False)
-    return dict(n=len(x), verifier=revision, max_abs_total=float(np.max(abs(ref - energies))))
+    return check_energies(out, locations, energies, ref, revision)
 
 
 def main():
