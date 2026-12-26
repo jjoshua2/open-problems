@@ -429,3 +429,9 @@ Do not use a certified upper as an exact floor or infer an actual physical phase
 | Actual instance | Independent rigorous physical upper (native units) | QMBL raw storage upper (total) | Method / scope | Reported comparator | Proof |
 |---|---:|---:|---|---|---|
 | Holstein/chain_30_P_f1_w0.5_g0.812404 | -2.483334033753 t total/electron | -2.483334033753 | Full oscillator exact interval [-2.483334051369,-2.483334033753] via vacuum-excluded M5 continued-fraction complement k0 pole and full residual, exact physical Rayleigh. First dedicated U. No all-k gap. | Known reevaluated ED −2.483334034777995 inside and stronger by ~.001025µ, no σ or numerical record. | [Independent exact full-space proof](research/certified-Holstein-P30-adjacent-coupling-CF-Temple/INDEPENDENT_AUDIT.md) |
+
+## Actual weak P30 Holstein continued-fraction precision calibration
+
+| Actual instance | Independent rigorous physical upper (native units) | QMBL raw storage upper (total) | Method / scope | Reported comparator | Proof |
+|---|---:|---:|---|---|---|
+| Holstein/chain_30_P_f1_w0.5_g0.574456 | -2.229469402103 t total/electron | -2.229469402103 | Full oscillator exact interval [-2.229469405724,-2.229469402103] via vacuum-excluded M5 continued-fraction complement k0 pole and full residual, exact physical Rayleigh. First dedicated U. No all-k gap. | Known reevaluated ED −2.229469402516784 inside and stronger by ~.000414µ, no σ/numerical record. | [Independent exact full-space proof](research/certified-Holstein-P30-weak-CF-Temple/INDEPENDENT_AUDIT.md) |

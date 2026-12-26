@@ -1,0 +1,29 @@
+// Exact sparse real Pauli words: letters I=0,X=1,Z=2,XZ=3. XZ is real antisymmetric.
+const check=(x,m)=>{if(!x)throw Error(m)};
+const pc=x=>{let n=0;while(x){x&=x-1n;n++}return n};
+const key=(x,z)=>x.toString(16)+":"+z.toString(16);
+const dec=k=>k.split(":").map(a=>BigInt("0x"+a));
+const word=(x,z)=>new Map([[key(x,z),1n]]);
+const add=(a,b,c=1n)=>{for(let [k,v] of b){let w=(a.get(k)||0n)+c*v;if(w)a.set(k,w);else a.delete(k)}return a};
+const mul=(a,b)=>{let c=new Map;for(let [i,u] of a)for(let [j,v] of b){let [x,z]=dec(i),[y,w]=dec(j);add(c,new Map([[key(x^y,z^w),u*v*(pc(z&y)%2?-1n:1n)]]))}return c};
+const tr=a=>new Map([...a].map(([k,v])=>{let [x,z]=dec(k);return [k,v*(pc(x&z)%2?-1n:1n)]}));
+const comm=(a,b)=>add(mul(a,b),mul(b,a),-1n);
+const bit=i=>1n<<BigInt(i);
+function geom(L){check(Number.isSafeInteger(L)&&L>=2,"L");let N=L*L,edges=[],maps=[];for(let i=0;i<N;i++){if(i%L<L-1)edges.push([i,i+1]);if(i+L<N)edges.push([i,i+L])}for(let r=0;r<8;r++)maps.push(Array.from({length:N},(_,i)=>{let x=i%L,y=Math.floor(i/L);if(r&1)[x,y]=[y,x];if(r&2)x=L-1-x;if(r&4)y=L-1-y;return x+L*y}));return {L,N,edges,maps}}
+function ham(g,h=3n,J=1n){let H=new Map;for(let i=0;i<g.N;i++)add(H,word(0n,bit(i)),-h);for(let [i,j] of g.edges)add(H,word(bit(i)|bit(j),0n),-J);return H}
+function transform(k,p){let [x,z]=dec(k),a=0n,b=0n;for(let i=0;i<p.length;i++){if(x&bit(i))a|=bit(p[i]);if(z&bit(i))b|=bit(p[i])}return key(a,b)}
+// Ground expectation only: real ground, even X-basis excitation parity, D4-invariant unique ground.
+// Never use these simplifications for an arbitrary state or operator PSD claim.
+function canon(k,g){let [x,z]=dec(k);if(pc(x)%2||pc(x&z)%2)return null;return g.maps.map(p=>transform(k,p)).sort()[0]}
+function red(a,g){let b=new Map;for(let [k,v] of a){let c=canon(k,g);if(c!==null)add(b,new Map([[c,v]]))}return b}
+function basis(g,i,r=1){let sites=Array.from({length:g.N},(_,j)=>j).filter(j=>Math.abs(j%g.L-i%g.L)+Math.abs(Math.floor(j/g.L)-Math.floor(i/g.L))<=r);
+let b=[word(0n,0n)];for(let j of sites)for(let s=1;s<4;s++)b.push(word(s&1?bit(j):0n,s&2?bit(j):0n));
+for(let j of sites)if(j!==i)for(let s=1;s<4;s++)for(let t=1;t<4;t++)b.push(word((s&1?bit(i):0n)|(t&1?bit(j):0n),(s&2?bit(i):0n)|(t&2?bit(j):0n)));
+return b}
+function model(L,r=1){let g=geom(L),H=ham(g),seen=new Set,reps=[];for(let i=0;i<g.N;i++){if(seen.has(i))continue;let orbit=[...new Set(g.maps.map(p=>p[i]))];orbit.forEach(x=>seen.add(x));let b=basis(g,i,r),C=b.map(x=>comm(H,x));let G=[],K=[],S=[],vars=new Set;for(let a=0;a<b.length;a++){S.push(red(comm(H,b[a]),g));for(let c=a;c<b.length;c++){let m=red(add(mul(tr(b[a]),b[c]),mul(tr(b[c]),b[a])),g);let n=red(add(mul(tr(b[a]),C[c]),mul(tr(b[c]),C[a])),g);G.push([a,c,[...m].map(([k,v])=>[k,String(v)])]);K.push([a,c,[...n].map(([k,v])=>[k,String(v)])]);for(let k of [...m.keys(),...n.keys()])vars.add(k)}}reps.push({i,orbit,b:b.map(a=>[...a.keys()][0]),G,K,S:S.map(a=>[...a].map(([k,v])=>[k,String(v)])),variables:vars.size})}return {L,N:g.N,edges:g.edges,H:[...red(H,g)].map(([k,v])=>[k,String(v)]),reps}}
+function loadOp(a,g){check(Array.isArray(a),"operator array");let m=new Map;for(let [k,v] of a){check(/^(0|[1-9a-f][0-9a-f]*):(0|[1-9a-f][0-9a-f]*)$/.test(k),"noncanonical key");let [x,z]=dec(k);check((x|z)<(1n<<BigInt(g.N)),"outside geometry");check(!m.has(k),"duplicate term");check(typeof v==="string"&&/^-?(0|[1-9][0-9]*)$/.test(v),"coefficient");m.set(k,BigInt(v))}return m}
+function certificate(g,H,den,ell,terms,station=[]){let literal=geom(g.L);check(JSON.stringify(g)===JSON.stringify(literal),"geometry mismatch");let h=-(H.get(key(0n,1n))||0n),J=-(H.get(key(3n,0n))||0n);check(h>0n&&J>=0n,"Hamiltonian sign");check(add(new Map(H),ham(g,h,J),-1n).size===0,"Hamiltonian mismatch");const int=x=>{check(typeof x==="bigint"||(typeof x==="number"&&Number.isSafeInteger(x))||(typeof x==="string"&&/^-?(0|[1-9][0-9]*)$/.test(x)),"integer");return BigInt(x)};den=int(den);ell=int(ell);check(den>0n,"den");let res=red(add(new Map([...H].map(([k,v])=>[k,v*den])),word(0n,0n),-ell),g);
+for(let t of terms){let a=loadOp(t.a,g),w=int(t.w);check(w>=0n,"negative square weight");check(t.kind==="G"||t.kind==="K","kind");let s=mul(tr(a),t.kind==="G"?a:comm(H,a));add(res,red(s,g),-w)}
+for(let t of station)add(res,red(comm(H,loadOp(t.a,g)),g),-int(t.w));
+let constant=res.get("0:0")||0n;res.delete("0:0");let loss=0n;for(let v of res.values())loss+=v<0n?-v:v;return {lowerNumerator:String(ell+constant-loss),den:String(den),residualTerms:res.size,loss:String(loss)}}
+return {geom,ham,word,add,mul,tr,comm,bit,key,dec,red,canon,transform,basis,model,certificate,pc};

@@ -7850,3 +7850,11 @@ Actual finite P30 single spinless electron t=1,ω=.5,literal g=.812403840464, no
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Holstein/chain_30_P_f1_w0.5_g0.812404 | -2.483334051369 t total/electron | -2.483334051369 | HOL-P30-M5-CF-TEMPLE | ready; exact independent full-oscillator continued-fraction Temple proof, known ED comparison |
+
+## Exact weak P30 Holstein continued-fraction complement full oscillator Temple
+
+Actual finite P30 single spinless electron t=1,ω=.5,literal g=.574456264654, no zero point, total/electron factor1. Inherited M5 norm-lump vacuum-excluded k0 comparison, scalar central continued-fraction tail (all fixed off-origin tuples) at cutoff12; all6187 retained rows,1820 boundary4367 internal up,13 exact scalar chain pivots positive and tail/inverse order guard. Pole −2, higher −1.8 same q rejects55, no all-k excitation gap. Full actual gen12 10391/10856 interior/exterior, gen15 88052/90564, all19 q chunks104630 positive integers and full residual. Gen12 [−2.229469641695,−2.229469374034] broad tolerance width.267661µ but lower worse than earlier allowance; gen15 [−2.229469405724,−2.229469402103] width.003621µ; actual lower +.115776µ, first dedicated exact U, nominal reevaluated ED −2.229469402516784 inside and stronger by .000414µ, no σ or record. Prospective strong residual-preconditioner CPU handoff unrun, all H² cross terms needed, no benefit or stronger coupling promotion. Author1705a6b7a23e68b3b1f193212eb7d8db178d257d, peer7b4729943ee5a763c8d3fca1cc57823025ac1ebe. No phase/TDL. [Exact proof and controls](research/certified-Holstein-P30-weak-CF-Temple/INDEPENDENT_AUDIT.md). Same 1655 active, 5570 histories.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_30_P_f1_w0.5_g0.574456 | -2.229469405724 t total/electron | -2.229469405724 | HOL-P30-WEAK-M5-CF-TEMPLE | ready; exact independent full-oscillator continued-fraction Temple proof, known ED comparison |

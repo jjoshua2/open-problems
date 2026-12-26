@@ -1,0 +1,20 @@
+{
+  "target": "full width/reference1µ, M5 cutoff12 pole−2.0, gen12 then15",
+  "aux": {
+    "iterations": 1000,
+    "min": 0.13590710522675709,
+    "bad": 0
+  },
+  "negative": {
+    "L": "-1800000000000",
+    "bad": 55,
+    "min": "-137967046547327218942268756480000000000000"
+  },
+  "trial": {
+    "iterations": 600,
+    "seed": "same-size archived g=.994987 q prefix multiplied by (g/g0)^n",
+    "scale": "1e18"
+  },
+  "gen12": "actual tolerance pass, lower nonwin vs allowance",
+  "gen15": "both tolerance and prior L gain"
+}
