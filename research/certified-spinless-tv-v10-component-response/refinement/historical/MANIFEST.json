@@ -1,0 +1,15 @@
+{
+  "status": "author exact same-support refinement pending independent",
+  "prior": "cb4d8523f2b69524d39678a28a8de8751dd85ebe",
+  "files": {
+    "README.md": "ee8089e17607ea971f72e50f5b97dea431a300ea",
+    "proposal.js": "5f78633689a9641386651eac0db5400ef57847c2",
+    "exact-alternate.js": "505f759f51eb83921bb7310e50115ef32b63cd5b",
+    "witness.json": "1c61cd21d9c1a1a437e06a08160c25909c8e4c73",
+    "exact-result.json": "cf84355d14b1d1cb4979102660d14f78d64959fd",
+    "physical-transfer.js": "8309e8b3b082af4f200f336ec160f9ccd5b3502a",
+    "physical-rows.json": "f9f446a81a70374c41d9e42a326a4fb5cf8de16f"
+  },
+  "upperTotal": "-161029657930186977151410472/21784635128561243632575653",
+  "upperSite": "-40257414482546744287852618/196061716157051192693180877"
+}

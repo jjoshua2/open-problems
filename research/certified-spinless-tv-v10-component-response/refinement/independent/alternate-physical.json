@@ -1,0 +1,112 @@
+{
+  "U": "-161029657930186977151410472/21784635128561243632575653",
+  "previousUpper": "-21297662524220412270717500291125768/2906212550048393318087104318001677",
+  "gain": "4024605625334854853886984561804273780624082866104213635040/63310780008849780465786922504420561015644596043541483370081",
+  "rows": [
+    {
+      "T": "0/1",
+      "pLower": "1210479/100000000",
+      "strict": true,
+      "zeroMargin": true,
+      "gridOne": true
+    },
+    {
+      "T": "1/100",
+      "pLower": "1111387/100000000",
+      "strict": true,
+      "zeroMargin": true,
+      "gridOne": true
+    },
+    {
+      "T": "1/40",
+      "pLower": "485621/50000000",
+      "strict": true,
+      "zeroMargin": true,
+      "gridOne": true
+    },
+    {
+      "T": "1/20",
+      "pLower": "47479/6250000",
+      "strict": true,
+      "zeroMargin": true,
+      "gridOne": true
+    },
+    {
+      "T": "1/10",
+      "pLower": "415703/100000000",
+      "strict": true,
+      "zeroMargin": true,
+      "gridOne": true
+    },
+    {
+      "T": "3/20",
+      "pLower": "173973/100000000",
+      "strict": true,
+      "zeroMargin": true,
+      "gridOne": true
+    },
+    {
+      "T": "1/5",
+      "pLower": "1727/5000000",
+      "strict": true,
+      "zeroMargin": true,
+      "gridOne": true
+    },
+    {
+      "T": "11/50",
+      "pLower": "8397/100000000",
+      "strict": true,
+      "zeroMargin": true,
+      "gridOne": true
+    },
+    {
+      "T": "23/100",
+      "pLower": "97/5000000",
+      "strict": true,
+      "zeroMargin": true,
+      "gridOne": true
+    },
+    {
+      "T": "29/125",
+      "pLower": "1189/100000000",
+      "strict": true,
+      "zeroMargin": true,
+      "gridOne": true
+    },
+    {
+      "T": "233/1000",
+      "pLower": "441/50000000",
+      "strict": true,
+      "zeroMargin": true,
+      "gridOne": true
+    },
+    {
+      "T": "237/1000",
+      "pLower": "11/10000000",
+      "strict": true,
+      "zeroMargin": true,
+      "gridOne": true
+    },
+    {
+      "T": "119/500",
+      "pLower": "1/3125000",
+      "strict": true,
+      "zeroMargin": true,
+      "gridOne": true
+    },
+    {
+      "T": "239/1000",
+      "pLower": "0/1",
+      "strict": false,
+      "zeroMargin": true,
+      "gridOne": false
+    },
+    {
+      "T": "6/25",
+      "pLower": "0/1",
+      "strict": false,
+      "zeroMargin": false,
+      "gridOne": false
+    }
+  ]
+}

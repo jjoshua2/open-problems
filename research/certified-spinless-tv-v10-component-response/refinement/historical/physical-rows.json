@@ -1,0 +1,113 @@
+{
+  "U": "-161029657930186977151410472/21784635128561243632575653",
+  "num": "-136305040155010638532592001863204915200",
+  "den": "18599760320309717235757467635210732800",
+  "D": "2310789600",
+  "Pdim": 21600,
+  "Qdim": "2310768000",
+  "rows": [
+    {
+      "T": "0/1",
+      "pLower": "1210479/100000000",
+      "CperSiteLower": "403493/1200000000",
+      "strict": true,
+      "nextFail": true
+    },
+    {
+      "T": "1/100",
+      "pLower": "1111387/100000000",
+      "CperSiteLower": "1111387/3600000000",
+      "strict": true,
+      "nextFail": true
+    },
+    {
+      "T": "1/40",
+      "pLower": "485621/50000000",
+      "CperSiteLower": "485621/1800000000",
+      "strict": true,
+      "nextFail": true
+    },
+    {
+      "T": "1/20",
+      "pLower": "47479/6250000",
+      "CperSiteLower": "47479/225000000",
+      "strict": true,
+      "nextFail": true
+    },
+    {
+      "T": "1/10",
+      "pLower": "415703/100000000",
+      "CperSiteLower": "415703/3600000000",
+      "strict": true,
+      "nextFail": true
+    },
+    {
+      "T": "3/20",
+      "pLower": "173973/100000000",
+      "CperSiteLower": "57991/1200000000",
+      "strict": true,
+      "nextFail": true
+    },
+    {
+      "T": "1/5",
+      "pLower": "1727/5000000",
+      "CperSiteLower": "1727/180000000",
+      "strict": true,
+      "nextFail": true
+    },
+    {
+      "T": "11/50",
+      "pLower": "8397/100000000",
+      "CperSiteLower": "933/400000000",
+      "strict": true,
+      "nextFail": true
+    },
+    {
+      "T": "23/100",
+      "pLower": "97/5000000",
+      "CperSiteLower": "97/180000000",
+      "strict": true,
+      "nextFail": true
+    },
+    {
+      "T": "29/125",
+      "pLower": "1189/100000000",
+      "CperSiteLower": "1189/3600000000",
+      "strict": true,
+      "nextFail": true
+    },
+    {
+      "T": "233/1000",
+      "pLower": "441/50000000",
+      "CperSiteLower": "49/200000000",
+      "strict": true,
+      "nextFail": true
+    },
+    {
+      "T": "237/1000",
+      "pLower": "11/10000000",
+      "CperSiteLower": "11/360000000",
+      "strict": true,
+      "nextFail": true
+    },
+    {
+      "T": "119/500",
+      "pLower": "1/3125000",
+      "CperSiteLower": "1/112500000",
+      "strict": true,
+      "nextFail": true
+    },
+    {
+      "T": "239/1000",
+      "pLower": "0/1",
+      "CperSiteLower": "0/1",
+      "strict": false,
+      "nextFail": true
+    },
+    {
+      "T": "6/25",
+      "pLower": "0/1",
+      "strict": false
+    }
+  ]
+}

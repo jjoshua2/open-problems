@@ -1,0 +1,13 @@
+{
+  "status": "independent PASS",
+  "author": "cb4d8523f2b69524d39678a28a8de8751dd85ebe",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "c7aee29481d48d33e0d036a806bf7270cace0c88",
+    "alternate-census-car.js": "a06d5a437ed9580f37eb0fb7d73cb1d3830776e1",
+    "alternate-census-car.json": "36272dcb0105f4a51af2de184e357187baa6d09c",
+    "alternate-physical.js": "c3aa10f1e9260be7966aadeae154f48bd1d71522",
+    "alternate-physical.json": "54c2ebd6b5638d59cb661f2a88f57ed705e716c0",
+    "source-readbacks.json": "a03aa3cf471407c6f6e200819964940cfa5a480f",
+    "current-lower.json": "58a428fffa0a7f4f9f5f1e5e14a74ffc48ee855a"
+  }
+}

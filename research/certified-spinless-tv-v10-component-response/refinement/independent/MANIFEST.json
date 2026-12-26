@@ -1,0 +1,12 @@
+{
+  "status": "independent PASS with historical num/den metadata caveat",
+  "author": "56a9fd4232f90a6814356cf739f199953f829dde",
+  "priorIndependent": "bcacc3447b43ae5cdc9fa019122f2d8fe5b79b5e",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "7acc4807e277bdb5e5a432ecf2b33f7141a0cacf",
+    "alternate-car.js": "2691f06d430adca4267a92a69d536f32efdc1b56",
+    "alternate-car.json": "1cd86723fc904d03e312e4940bb2348255f3a266",
+    "alternate-physical.js": "dc75eb40baf685d1cf82d2698b5dd7d0520401fb",
+    "alternate-physical.json": "e1c01d1b657e3674d42ff2f72b86f88952aa3180"
+  }
+}

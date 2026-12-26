@@ -1,0 +1,28 @@
+{
+  "status": "author exact V10 response upper and occupied-bond event pending independent",
+  "files": {
+    "README.md": "5ca61446f1f25b258c1bf71cc20c904b46688788",
+    "census.js": "058c3b375d7d3dd64d7ac8af2d2c349114876701",
+    "constrained-row.js": "a768ab9613ad904a02f7bb3cf3fabafa00ba8ad4",
+    "cross-gram.js": "f8ce13009a1e794625add1a98ce8b77c014f6348",
+    "response.js": "d8fc013c01df53fb60551c38b055ec4d96cd3648",
+    "physical.js": "e1c115f63e388297c0740496896eedb0a0b0d7f0",
+    "response-witness.json": "bdee1977fe257d1b7dadfc5e24980f28357ea66a",
+    "physical.json": "67d997eb4cf095ba922a7d684e2957175609f6b3",
+    "census-summary.json": "2aa276b3d5ebae2acdbe31efbceb58c9c2cde2ad",
+    "source-readback.json": "956262dbf6b099ac7aaa54c82e2166973c2f7e7f",
+    "prior-upper.json": "da8a3750c5fe3781824a178f43de27d3d4f18fdb",
+    "prior-lower.csv": "32346af76156a5d978f69e83bab22cdf20c5bac8",
+    "prior-physical-overlaps.json": "75d03bc966c6e885acbb2ed1b65eb0d792ad6836"
+  },
+  "upperTotal": "-21297662524220412270717500291125768/2906212550048393318087104318001677",
+  "counts": {
+    "P": 21600,
+    "components": 8604,
+    "trialP": 128,
+    "trialQ": 5792,
+    "crossQ": 730584,
+    "thermalStrict": 10,
+    "thermalNonwins": 2
+  }
+}

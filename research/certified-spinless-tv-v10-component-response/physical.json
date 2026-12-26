@@ -1,0 +1,90 @@
+{
+  "U": "-21297662524220412270717500291125768/2906212550048393318087104318001677",
+  "num": "-136305040155010638532592001863204915200",
+  "den": "18599760320309717235757467635210732800",
+  "D": "2310789600",
+  "Pdim": 21600,
+  "Qdim": "2310768000",
+  "rows": [
+    {
+      "T": "0/1",
+      "pLower": "287311/25000000",
+      "CperSiteLower": "287311/900000000",
+      "strict": true,
+      "nextFail": true
+    },
+    {
+      "T": "1/100",
+      "pLower": "1052769/100000000",
+      "CperSiteLower": "350923/1200000000",
+      "strict": true,
+      "nextFail": true
+    },
+    {
+      "T": "1/40",
+      "pLower": "57281/6250000",
+      "CperSiteLower": "57281/225000000",
+      "strict": true,
+      "nextFail": true
+    },
+    {
+      "T": "1/20",
+      "pLower": "711263/100000000",
+      "CperSiteLower": "711263/3600000000",
+      "strict": true,
+      "nextFail": true
+    },
+    {
+      "T": "1/10",
+      "pLower": "379783/100000000",
+      "CperSiteLower": "379783/3600000000",
+      "strict": true,
+      "nextFail": true
+    },
+    {
+      "T": "3/20",
+      "pLower": "75313/50000000",
+      "CperSiteLower": "75313/1800000000",
+      "strict": true,
+      "nextFail": true
+    },
+    {
+      "T": "1/5",
+      "pLower": "12177/50000000",
+      "CperSiteLower": "1353/200000000",
+      "strict": true,
+      "nextFail": true
+    },
+    {
+      "T": "11/50",
+      "pLower": "3773/100000000",
+      "CperSiteLower": "3773/3600000000",
+      "strict": true,
+      "nextFail": true
+    },
+    {
+      "T": "23/100",
+      "pLower": "37/20000000",
+      "CperSiteLower": "37/720000000",
+      "strict": true,
+      "nextFail": true
+    },
+    {
+      "T": "29/125",
+      "pLower": "1/6250000",
+      "CperSiteLower": "1/225000000",
+      "strict": true,
+      "nextFail": true
+    },
+    {
+      "T": "233/1000",
+      "pLower": "0/1",
+      "strict": false
+    },
+    {
+      "T": "6/25",
+      "pLower": "0/1",
+      "strict": false
+    }
+  ]
+}

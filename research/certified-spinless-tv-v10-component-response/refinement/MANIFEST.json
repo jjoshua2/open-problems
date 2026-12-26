@@ -1,0 +1,18 @@
+{
+  "status": "author exact same-support refinement; corrected physical metadata (independent arithmetic PASS reported, erratum replay exact)",
+  "prior": "cb4d8523f2b69524d39678a28a8de8751dd85ebe",
+  "files": {
+    "README.md": "ee8089e17607ea971f72e50f5b97dea431a300ea",
+    "proposal.js": "5f78633689a9641386651eac0db5400ef57847c2",
+    "exact-alternate.js": "505f759f51eb83921bb7310e50115ef32b63cd5b",
+    "witness.json": "1c61cd21d9c1a1a437e06a08160c25909c8e4c73",
+    "exact-result.json": "cf84355d14b1d1cb4979102660d14f78d64959fd",
+    "physical-transfer.js": "f4c3cc2ae78eab07a36b97a5aa83728dcf8f8f98",
+    "physical-rows.json": "6fc09a5fd82b17eb46947d60cb31fbe9d9ebae8a",
+    "ERRATUM.md": "7dc73c98874784169db8af489eb135fbf3ccfe6a"
+  },
+  "upperTotal": "-161029657930186977151410472/21784635128561243632575653",
+  "upperSite": "-40257414482546744287852618/196061716157051192693180877",
+  "supersedes": "56a9fd4232f90a6814356cf739f199953f829dde",
+  "erratumOf": "f9f446a81a70374c41d9e42a326a4fb5cf8de16f"
+}
