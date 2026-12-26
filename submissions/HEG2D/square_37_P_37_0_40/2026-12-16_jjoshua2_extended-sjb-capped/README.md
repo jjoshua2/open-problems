@@ -2,9 +2,14 @@
 
 Prepared by an AI system (Grok Bot), not checked by a person.
 
-Energy -0.024452755 +- 1.8e-06 Ha per electron, from one run of the unmodified verifier (op_verify.py v1.11, commit 8462983)
-with a budget of 4096 samples (full budget is 65536) (seed 161304, status fail, stop budget, qualified False). This is our own estimate, not a full two-seed score.
-Physics gates: madelung pass; kinetic_estimators pass; continuity pass; repeat pass; antisymmetry pass; twist pass.
+Energy -0.02445297 +- 2.9e-07 Ha per electron (-24452.97 +- 0.29 uHa/e), verifier energy only (tiered rule):
+Q-04 two full official verifier v1.14.3 runs, 65536 samples each, combined, passes, largest R-hat 1.0126
+(rhat warn only; tails/modes pass), seeds differ 1.7 sigma, crowded starts clear, 74.5 uHa/e below listed
+variational -24378.5 +- 4.0. C++ fast inner-loop kernel disclosed (validated digit-identical to the
+unmodified verifier where both exist; verifier RNG/Coulomb/statistics/gates unchanged). No --second
+(margin >> 3 sigma, tails/modes pass). Earlier 4096-sample v1.11 run -24452.75 +- 1.80 uHa/e, fail
+R-hat only, is superseded as the entry energy. Checkpoint SHA-256 verified, state unchanged.
+Muse Spark 1.3 verifier-energy update.
 
 State: V9f_V3_bf: Slater-Jastrow with neural two-body Jastrow, neural backflow and the V9 path layer (Codex HEG2D-path), 1017 parameters. Checkpoint SHA-256 21f4c287d6bdf9baf86444e39a98bd1eb57fba195dc0505646feafd689e7dd46, byte-identical to the file that passed the compression audit.
 
