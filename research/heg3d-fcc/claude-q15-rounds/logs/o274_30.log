@@ -1,0 +1,17 @@
+512 samples -22651.30 +- 2.00, spread 45.2, acceptance 0.61, t 447
+1024 samples -22651.33 +- 1.49, spread 45.6, acceptance 0.62, t 560
+1536 samples -22651.82 +- 1.26, spread 46.1, acceptance 0.60, t 672
+2048 samples -22651.98 +- 1.10, spread 46.6, acceptance 0.61, t 783
+2560 samples -22651.72 +- 0.99, spread 46.8, acceptance 0.60, t 889
+3072 samples -22651.76 +- 0.90, spread 46.6, acceptance 0.59, t 995
+3584 samples -22651.51 +- 0.85, spread 46.7, acceptance 0.61, t 1107
+4096 samples -22651.35 +- 0.80, spread 46.7, acceptance 0.60, t 1216
+4608 samples -22651.55 +- 0.76, spread 46.6, acceptance 0.61, t 1326
+5120 samples -22651.69 +- 0.73, spread 47.0, acceptance 0.61, t 1438
+5632 samples -22651.77 +- 0.70, spread 46.7, acceptance 0.60, t 1550
+6144 samples -22651.88 +- 0.66, spread 46.5, acceptance 0.62, t 1663
+6656 samples -22651.98 +- 0.64, spread 46.4, acceptance 0.60, t 1772
+7168 samples -22651.97 +- 0.62, spread 46.4, acceptance 0.59, t 1883
+7680 samples -22651.99 +- 0.61, spread 46.3, acceptance 0.60, t 1994
+8192 samples -22651.98 +- 0.60, spread 46.2, acceptance 0.61, t 2107
+E -22651.98 +- 0.60 uHa per electron, 8192 samples; halves -22651.35 and -22652.60; lowest and highest -22944 -22316
