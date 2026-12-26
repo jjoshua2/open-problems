@@ -2023,3 +2023,42 @@ All30 strict named thermal caps (directed display; exact fractions archived). Bl
 | 0.06 | 0.964908977793 | 0.963776592524 |  | 0.628719865114 |  |  |
 | 0.08 |  |  |  |  |  |  |
 | 0.1 |  |  |  |  |  |  |
+
+## Actual finite strong Hubbard–Holstein contiguous half-window extreme charge-segregation event
+
+[Exact proof](research/certified-HH-finite-contiguous-segregation-event/README.md), [independent full audit](research/certified-HH-finite-contiguous-segregation-event/independent/INDEPENDENT_AUDIT.md), [all refined ground rows](research/certified-HH-finite-contiguous-segregation-event/refined-rows.json), [all189 refined thermal rows](research/certified-HH-finite-contiguous-segregation-event/thermal-refined.json), [original ground](research/certified-HH-finite-contiguous-segregation-event/base-rows.json) and [thermal controls](research/certified-HH-finite-contiguous-segregation-event/thermal-base.json). Same actual AP32/O32/AP504 balanced fixed species, t=U=1,ω=5,g4, unshifted nX, full oscillator/no zero point. Six official pin/live exact, same three exact active U/L individually unchanged. Distinct from checker mask prior: P_k union of literal electronic occupations for which **some contiguous half-window W holds ≥N−k electrons** (cyclic starts AP and all nonwrapping starts O); r=min_W(N−Σ_W n_i). Includes shorter extendable contiguous spans. Basis union deduplicated, all phonons and spins; no assumption of unique W or O complement contiguous. No actual comparative probability ordering between checker and segregation or moderate phase-separation/phase conclusion.
+
+Choose an achieving W per mask, ≤2r internal hops each region plus≤4 crossing, atomic odd-deficit singles penalty odd r forces one single each side. Full completion diagonal floor and signed CAR absolute row → L_P=−5.9N−4(k−k mod2)−4 for k≥1, exact −5.9N k0. P0 no internal K, distinct perfect windows' one-hop destinations orthogonal, exact B=||QHP||² bound4 (max attained). For k≥1 guard 3(k+1)<N: maximizing Q windows pairwise starts within k+1, all fit in short arc or ordinary O interval, at most k+2 starts. P→Q≤4, base Q→P≤4(k+2) and B0=16(k+2). Refined maximizing window compares adjacent shifts a≤d,c≤b; inward capacity min(a,2−b)+min(c,2−d)≤2 (O endpoint one edge), Q→P≤2(k+2) hence B=8(k+2). Direct union and conservative count, not sum of duplicate mask probabilities. Full oscillator domain and block spectral inequality all ground supported densities, p≤B/[B+(L_P−NU)²] positive gap, nonpositive gap nonwin. Literal signed small N4/6/8/10 AP/O controls all137680 configurations and1430256 directed hops,14 eligible rows, all exact including P0 Gram and window maxima.
+
+Inherited independently audited finite thermal spectral-tail method at β'=1, use cutoff low eigenspace bound plus (1−p_low)tail, not mean-energy assumption or P-H commutation. Full oscillator minmax pressure exact and trial denominator. 13/21 eligible ground strict,8 nonwins and12 ineligible, 59/189 thermal strict130 nonwins,38 refined improvements vs base (same59 signs, no sign rescue); ineligible 108 temperatures not evaluated. Witness sufficient colder fixed positive T, not actual monotonicity. AP504 ground k20 event ≥484/504≈96.0% electrons in one half-window capped .487896380043, k22 .859959622340; k24/28 no result. No moderate segregation, comparative checker probability, macroscopic phase, TDL, Tc, SC or energy result. Author020af8bc6a7f22067622fc0192c9c7efd290797f peer8d27ad18560972bb3da295da34f285ec277a4980.
+
+| k defects outside an optimal half-window | AP32 ground cap | O32 ground cap | AP504 ground cap |
+|---:|---:|---:|---:|
+| 0 | 0.096443127412 | 0.096443127412 | 0.000419809742 |
+| 1 | 0.842057566942 | 0.842057566942 | 0.002732429346 |
+| 2 | 1 nonwin | 1 nonwin | 0.004349051224 |
+| 4 | 1 nonwin | 1 nonwin | 0.007909748927 |
+| 8 | 1 nonwin | 1 nonwin | 0.020653003781 |
+| 12 | ineligible | ineligible | 0.051127627007 |
+| 16 | ineligible | ineligible | 0.141222934385 |
+| 20 | ineligible | ineligible | 0.487896380043 |
+| 22 | ineligible | ineligible | 0.859959622340 |
+| 24 | ineligible | ineligible | 1 nonwin |
+| 28 | ineligible | ineligible | 1 nonwin |
+
+Strict named thermal examples and latest tested strict endpoints (all59 exact named caps in [full refined rows](research/certified-HH-finite-contiguous-segregation-event/thermal-refined.json); blanks no strict at that named T, not physical zero/reversal):
+
+| Actual chain | k | T=.01 cap | T=.02 cap | Latest tested strict T/t | Cap at latest tested strict |
+|---|---:|---:|---:|---:|---:|
+| AP32 | 0 | 0.159491177904 | 0.160905989822 | 0.06 | 0.632932549783 |
+| AP32 | 1 | 0.955208923594 | 0.988420390391 | 0.02 | 0.988420390391 |
+| O32 | 0 | 0.159491171007 | 0.160702409216 | 0.06 | 0.632510280545 |
+| O32 | 1 | 0.955208907429 | 0.988419517518 | 0.02 | 0.988419517518 |
+| AP504 | 0 | 0.000746084826 | 0.000746112944 | 0.06 | 0.006675030192 |
+| AP504 | 1 | 0.004847350480 | 0.004847458682 | 0.06 | 0.041998262710 |
+| AP504 | 2 | 0.007705581771 | 0.007778073862 | 0.05 | 0.065323413038 |
+| AP504 | 4 | 0.013975796431 | 0.030905628463 | 0.05 | 0.113133652112 |
+| AP504 | 8 | 0.036135983080 | 0.077792094298 | 0.04 | 0.252290257086 |
+| AP504 | 12 | 0.087417516385 | 0.177313903267 | 0.03 | 0.462978036147 |
+| AP504 | 16 | 0.396785921583 | 0.724605192996 | 0.02 | 0.724605192996 |
+| AP504 | 20 |  |  | 0.005 | 0.792139515270 |
