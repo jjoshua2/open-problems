@@ -1,0 +1,18 @@
+[
+  {
+    "id": "Atom/Li_q0_s1_none",
+    "source_sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+    "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "N": 3,
+    "spins": [
+      2,
+      1
+    ],
+    "Z": 3,
+    "basis": "none",
+    "lower_total": "-2003099422961/250000000000",
+    "old_lower_total": "-8301249/1000000",
+    "gain_total": "72212827039/250000000000",
+    "old_source": "https://github.com/jjoshua2/open-problems/blob/ca3955e9d329a94709c4dc2b7c0ae490bc988b84/CERTIFIED_LOWER_BOUNDS.md#L3091"
+  }
+]

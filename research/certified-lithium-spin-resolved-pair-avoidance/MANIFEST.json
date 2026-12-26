@@ -1,0 +1,15 @@
+{
+  "status": "author exact frozen pending independent audit",
+  "prior_archive": "34b05162b2c686eb62c8884d6e18fdddfea47fb5",
+  "prior_audit": "02c31f179df700b63c7fcaec0649ca8b5683f68e",
+  "files": {
+    "QMBL_LICENSE": "b4ef87f2b60a214ca3eb2819f899940fb1ef0c2b",
+    "README.md": "66aa73c13773c2c9cd8699cabbd80ae83e3bbcb2",
+    "verify.py": "164bd5a4f7c4d66076d8dad069c19bbcefb0f25b",
+    "rows.json": "204e3f810b6becf59c8997f757a5a60c0e652f62",
+    "certificate.json": "2317f09163e673b333b8be5fef549696888429b9",
+    "prior_registry_rows.json": "5a7b6aad47b64f8e74599fbe9d56253eed3ebfb4",
+    "PRIOR_SHA256SUMS": "8fe05bb3c5072799e092692a9452dd4f1a8b62a2",
+    "Li_q0_s1_none.json": "4278cc8deebf82cfbdc8415c3415318c885e08eb"
+  }
+}

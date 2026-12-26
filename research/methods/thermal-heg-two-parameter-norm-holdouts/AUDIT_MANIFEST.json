@@ -1,0 +1,11 @@
+{
+  "author": "4815ad953bf2bd0867448a715349956c29aeaf11",
+  "status": "independent PASS",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "4e76c612c80df458191ac227bc1f2ef68c1bce69",
+    "alternate.py": "77832aa654abccbd47b57706f3d7be8789b7c776",
+    "alternate.log": "6bcd6551efaa41779617c67af683f0846a414203",
+    "verify_prior_surface.py": "b0a522210748abc89cb46b5864b48a7249ee2eef",
+    "cold_independent.log": "d15c0314c0f977b44d9c90d3706fd7221b7ad50e"
+  }
+}

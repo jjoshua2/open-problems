@@ -1,0 +1,24 @@
+{
+  "scope": "off-leaderboard two heldout density/temperature exact matched norm transfer, independent audit pending",
+  "files": {
+    "verify.py": "4c31e04171df7f6a51f4790e855ea76105b8a85c",
+    "cold_hot_exact.log": "7ec703c55f47608495700cbbedf3628c778862bd",
+    "exact_raw.json": "93b37559094804276412e5eadb6164627e4a6111",
+    "compare.py": "c209593144f5959071a071b2db182bb49fd2d5ac",
+    "selected_rows.json": "bd6c6abb8afbc975badee81b05ec12cac1d75634",
+    "comparison.log": "f2233bac5adcf381844a6814e3063b92a1463349",
+    "basic_ideal.py": "be39d2e474791d23c28e8dd592b74eff90913d22",
+    "basic_ideal.log": "6328ecae9b85debbd7704eea16ccd1b71bec353c",
+    "ideal_mu_proposals.py": "5991a541d951c7d531cd030e3ac8769362938f77",
+    "ideal_mu_proposals.log": "a23116e7d93051d34068514ea1e887cc74f8c9b3",
+    "numeric_screen.py": "5978517b808bf7896adda3d27bd2b45dc2fa79b0",
+    "numeric_screen.log": "e96f57604c5804b283680590a551a20881c8a749",
+    "README.md": "6ed10787c2f5e793fc196f38e778b51644165b4c"
+  },
+  "dependencies": {
+    "isothermal": "d2e593b3f7d4a4d97a5591ad69ecc7991bf5a956",
+    "prior_source": "3fbfc271aa651c5a292c3d87387e95f1db34d216",
+    "prior_audit": "24fa8bdb26e4fd204f2b5b27024fe2c9aae17da7",
+    "prior_surface": "65eb03eab3898e387168d131793ca746b2fd08d2"
+  }
+}
