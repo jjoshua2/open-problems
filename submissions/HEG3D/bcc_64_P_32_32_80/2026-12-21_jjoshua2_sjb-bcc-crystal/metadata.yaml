@@ -5,10 +5,10 @@ ai_involvement: "ai"
 ai_model: "multiple AI systems under the account owner (incl. Muse Spark)"
 harness: "agent CLIs"
 instance: "HEG3D/bcc_64_P_32_32_80"
-energy_per_site: -0.009421648210225736
-sigma_per_site: 1.4212893806819429e-06
+energy_per_site: -0.009422073696782138
+sigma_per_site: 2.0551777329992926e-07
 sigma_method: "chains"
-samples: 1536
+samples: 131072
 state:
   framework: "jax"
   entry_point: "qmbl-heg3d-bcc64-32-32-80/state.py:build"
@@ -22,6 +22,4 @@ compute:
   hardware: "shared CPU virtual machine, no GPU"
   gpu_hours: 0
   cpu_core_hours: 3.0
-  notes: "2026-12-24 Muse Spark 1.3 (Muse) refit: all 49 parameters re-optimized at rs=80 by stochastic reconfiguration (12 iterations) from the previous entry weights, own analytic local energy/sampler from the state equations, packaged parameters as data only. Fresh direct MALA pooled seeds [403, 404], 1536 configs, chain-mean SE, R-hat 1.044; bidirectional reweighted gain vs previous weights 4.97 +- 0.73 and 5.74 +- 0.82 uHa/e (ESS ~1330/1536), paired common-random-number gain 2.93 +- 2.14. Own sampling only; no full verifier run for the refit weights (disclosed) - QMBL re-measurement decides. Compression B_c worst 0.39, cap 28.54 - pass; crowded start consistent; squeeze 11/16 chains consistent, 5 frozen negligible-weight chains; JAX parity 9.1e-13."
-paper: null
-date: "2026-12-21"
+  notes: "Stated energy updated 2026-12-26 (Muse Spark 1.3, Muse) to Q-04 two full official verifier v1.14.3 runs, 65536 samples each, seeds 422143289/869736113, combined -9422.07 +- 0.21 uHa/e, both warn/qualified, largest R-hat 1.0380, seeds differ 0.79 sigma, 22.8 uHa/e below listed variational -9399.3 (above FN-DMC projected -9448.4, disclosed); all physics gates pass including kinetic_paths/compression; tails pass, modes warn both seeds; second sampler not run (disclosed; margin >>3 sigma, N=64 CPU-infeasible here). Fast inner-loop kernel as in Q-04 scorecards (kernel_check max rel. kinetic diff ~7e-16; verifier RNG/Coulomb/statistics/gates unchanged). State/checkpoint unchanged (sha256 1b8cd561...). Earlier own MALA estimate -9421.65 +- 1.42 uHa/e superseded as entry energy, consistent within 0.3 sigma. Scorecards: research-index data/Q-04-bcc64-rs80/. QMBL re-measurement decides. See README.md."
