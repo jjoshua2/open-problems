@@ -1,0 +1,5 @@
+n,spacing,sine_gt_flat,sine_lt_flat,sine_eq_flat,mean_abs_sine_learned,max_abs_sine_learned,sine_over_flat_sum_squared,sine_over_flat_sum_cubed
+70,1.4,33,30,6,2.3188,5,0.970245,1.002315
+102,1.4,51,44,6,3.0990,18,0.970194,1.013990
+70,1.8,33,30,6,2.3188,5,0.971016,1.003053
+102,1.0,51,42,8,4.6436,21,0.970331,1.011021

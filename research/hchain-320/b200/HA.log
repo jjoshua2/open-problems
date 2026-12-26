@@ -1,0 +1,10 @@
+LOADED 102 429.12240778933455
+
+Sweep =    0 | Direction =  forward | Bond dimension =  235 | Noise =  0.00e+00 | Dav threshold =  1.00e-11
+Time elapsed =    293.167 | E =     -34.7740287436 | DW = 3.85008e-09
+
+SWEEP_MINIMUM -34.77402874361417
+SAVED HA200 373.9
+STATS {'tag': 'HA200', 'norm2': 1.0000000000000027, 'fidelity': 0.9999907082097271, 'peak': 235, 'sum_squares': 3646701, 'tensor_bytes': 10924884, 'sz_coefficients': 5098999}
+LOADED 102 429.12240778933455
+STORED HA200 0.9999999999999973 -34.774028739853485 -0.3409218503907204

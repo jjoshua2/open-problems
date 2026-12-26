@@ -1,0 +1,12 @@
+{
+  "tag": "P320",
+  "su2_dim": 320,
+  "norm_squared": 1.0000000000000158,
+  "spin_squared": -1.9984014443252502e-15,
+  "max_sz_dim": 766,
+  "max_block": 99,
+  "max_charge_offset": 4,
+  "max_twosz": 5,
+  "pack_covers_all": true,
+  "balanced_path_fraction": 0.031180088422803124
+}

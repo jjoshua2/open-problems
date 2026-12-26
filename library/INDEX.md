@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-165 papers and other teams' entries, 195 formulas, 142 pieces of code, 72 ideas.
+165 papers and other teams' entries, 199 formulas, 146 pieces of code, 72 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -95,11 +95,15 @@ How to add an entry: [README.md](README.md).
 | [Gutzwiller, charge and spin Jastrow, and doublon-holon factors for Hubbard](formulas/gutzwiller-doublon-holon-jastrow.md) | standard | checked | Hubbard | E-130, V-102, E-132 |
 | [Forecast the energy gain from additional spin multiplets](formulas/hchain-102-multiplets.md) | ours | derived | Hchain | O-43 |
 | [Reset the multiplet forecast from the latest measured gain](formulas/hchain-256.md) | ours | derived | Hchain | O-43 |
+| [Measure diminishing energy gains from higher multiplet budgets](formulas/hchain-320.md) | ours | derived | Hchain | O-43 |
 | [Spend spin multiplets where the discarded Schmidt weight is largest](formulas/hchain-adaptive-cuts.md) | ours | derived | Hchain | O-43 |
 | [Three-body binding and the next pair response in a long hydrogen chain](formulas/hchain-collinear-triples.md) | ours | derived | Hchain |  |
 | [Finite hydrogen binding with uncut dipoles and mixed quadrupoles](formulas/hchain-full-dispersion.md) | ours | derived | Hchain |  |
+| [Carry a smaller multiplet allocation into a larger training sweep](formulas/hchain-high-allocation.md) | ours | derived | Hchain | O-43 |
 | [Length holdouts and compression errors in STO-6G hydrogen chains](formulas/hchain-length-holdout.md) | ours | derived | Hchain | O-43 |
 | [Full support for a real spin singlet with many exact zeros](formulas/hchain-p200-support.md) | ours | derived | Hchain | O-43 |
+| [Allocate spin multiplets by position on an open hydrogen chain](formulas/hchain-profile-transfer.md) | ours | derived | Hchain | O-43 |
+| [Price a spin multiplet by its neighbors and plan all cut ranks together](formulas/hchain-sector-dp.md) | ours | derived | Hchain | O-43 |
 | [Alternating spin supports for fixed-spacing hydrogen binding](formulas/hchain-spin-support.md) | ours | derived | Hchain |  |
 | [Test spin-multiplet energy forecasts across chain lengths and spacings](formulas/hchain-transfer-14.md) | ours | derived | Hchain | O-43 |
 | [Holstein model on a chain, and its checks](formulas/holstein-polaron-convention.md) | standard | checked | Holstein | E-140 |
@@ -578,11 +582,15 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Sampler with a cheap fitted guide and exact acceptance](code/guided-block-sampler.md) | sampler | Codex (jjoshua2) | Apache-2.0 | HEG2D |
 | [Train and re-contract H102 singlets and draw configurations from the stored state](code/hchain-102-multiplets-replay.md) | tensor network | Codex | none found | Hchain |
 | [Replay · Reset the multiplet forecast from the latest measured gain](code/hchain-256-replay.md) | tensor network | Codex | none found | Hchain |
+| [Replay · Measure diminishing energy gains from higher multiplet budgets](code/hchain-320-replay.md) | tensor network | Codex | none found | Hchain |
 | [Replay · Spend spin multiplets where the discarded Schmidt weight is largest](code/hchain-adaptive-cuts-replay.md) | tensor network | Codex | none found | Hchain |
 | [Replay · Three-body binding and the next pair response in a long hydrogen chain](code/hchain-collinear-triples-replay.md) | verifier | Codex | none found | Hchain |
 | [Replay ten continuum bounds and two isolated response forms with exact arithmetic](code/hchain-full-dispersion-replay.md) | verifier | Codex | none found | Hchain |
+| [Replay · Carry a smaller multiplet allocation into a larger training sweep](code/hchain-high-allocation-replay.md) | tensor network | Codex | none found | Hchain |
 | [Compare long chains with multiple short-chain fits and separate compression from measurement](code/hchain-length-holdout-replay.md) | analysis | Codex | none found | Hchain |
 | [Replay · Full support for a real spin singlet with many exact zeros](code/hchain-p200-support-replay.md) | tensor network | Codex | none found | Hchain |
+| [Replay · Allocate spin multiplets by position on an open hydrogen chain](code/hchain-profile-transfer-replay.md) | tensor network | Codex | none found | Hchain |
+| [Replay · Price a spin multiplet by its neighbors and plan all cut ranks together](code/hchain-sector-dp-replay.md) | tensor network | Codex | none found | Hchain |
 | [Bound the continuum energy of an even neutral open hydrogen chain with an all-pair dipole trial](code/hchain-spin-support-replay.md) | verifier | Codex | none found | Hchain |
 | [Replay · Test spin-multiplet energy forecasts across chain lengths and spacings](code/hchain-transfer-14-replay.md) | tensor network | Codex | none found | Hchain |
 | [CPU sampler and field kernels for small closed-shell gases](code/heg-cpu-sampler.md) | sampler | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |

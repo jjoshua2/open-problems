@@ -1,0 +1,10 @@
+LOADED 102 429.12240778933455
+
+Sweep =    0 | Direction =  forward | Bond dimension =  200 | Noise =  0.00e+00 | Dav threshold =  1.00e-11
+Time elapsed =    244.952 | E =     -34.7740068953 | DW = 8.16084e-09
+
+SWEEP_MINIMUM -34.77400689531862
+SAVED HF200 326.4
+STATS {'tag': 'HF200', 'norm2': 1.0000000000000142, 'fidelity': 0.9999796999957011, 'peak': 200, 'sum_squares': 3754420, 'tensor_bytes': 11196920, 'sz_coefficients': 5218337}
+LOADED 102 429.12240778933455
+STORED HF200 1.0000000000000109 -34.77400689530831 -0.34092163622851285

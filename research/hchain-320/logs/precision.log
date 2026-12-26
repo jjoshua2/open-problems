@@ -1,0 +1,113 @@
+DROPPED 1.0763054671016148e-08
+mpo terms =    6327198
+
+Build MPO | Nsites =   102 | Nterms =    6327198 | Algorithm = FastBlockedDisSVD | Cutoff = 1.00e-18 | Max bond dimension =    -1
+ | Disjoint : All blocks = F Multiplier =  1.00
+ Site =     0 /   102 .. Mmpo =    14 DW = 3.92e-39 Error = 1.85e-15 NNZ =       14 SPT = 0.0000 Tsvd = 0.053 T = 0.128
+ Site =     1 /   102 .. Mmpo =    42 DW = 8.87e-39 Error = 2.07e-15 NNZ =      185 SPT = 0.6854 Tsvd = 0.003 T = 0.130
+ Site =     2 /   102 .. Mmpo =    78 DW = 2.56e-20 Error = 1.60e-10 NNZ =      907 SPT = 0.7231 Tsvd = 0.015 T = 0.184
+ Site =     3 /   102 .. Mmpo =   114 DW = 2.09e-20 Error = 1.45e-10 NNZ =     2150 SPT = 0.7582 Tsvd = 0.015 T = 0.253
+ Site =     4 /   102 .. Mmpo =   147 DW = 1.44e-18 Error = 1.20e-09 NNZ =     3840 SPT = 0.7709 Tsvd = 0.063 T = 0.719
+ Site =     5 /   102 .. Mmpo =   166 DW = 5.94e-18 Error = 2.44e-09 NNZ =     5569 SPT = 0.7718 Tsvd = 0.094 T = 0.968
+ Site =     6 /   102 .. Mmpo =   174 DW = 6.25e-18 Error = 2.50e-09 NNZ =     6585 SPT = 0.7720 Tsvd = 0.248 T = 1.513
+ Site =     7 /   102 .. Mmpo =   182 DW = 5.33e-18 Error = 2.31e-09 NNZ =     7172 SPT = 0.7735 Tsvd = 0.125 T = 1.268
+ Site =     8 /   102 .. Mmpo =   184 DW = 6.21e-18 Error = 2.49e-09 NNZ =     7619 SPT = 0.7725 Tsvd = 0.172 T = 1.285
+ Site =     9 /   102 .. Mmpo =   187 DW = 5.55e-18 Error = 2.36e-09 NNZ =     7930 SPT = 0.7695 Tsvd = 0.199 T = 1.404
+ Site =    10 /   102 .. Mmpo =   189 DW = 5.63e-18 Error = 2.37e-09 NNZ =     8250 SPT = 0.7666 Tsvd = 0.272 T = 2.123
+ Site =    11 /   102 .. Mmpo =   191 DW = 5.71e-18 Error = 2.39e-09 NNZ =     8526 SPT = 0.7638 Tsvd = 0.156 T = 1.755
+ Site =    12 /   102 .. Mmpo =   191 DW = 7.83e-18 Error = 2.80e-09 NNZ =     8785 SPT = 0.7592 Tsvd = 0.302 T = 1.963
+ Site =    13 /   102 .. Mmpo =   191 DW = 6.37e-18 Error = 2.52e-09 NNZ =     8783 SPT = 0.7592 Tsvd = 0.221 T = 1.789
+ Site =    14 /   102 .. Mmpo =   191 DW = 6.86e-18 Error = 2.62e-09 NNZ =     8784 SPT = 0.7592 Tsvd = 0.327 T = 1.933
+ Site =    15 /   102 .. Mmpo =   192 DW = 6.04e-18 Error = 2.46e-09 NNZ =     8841 SPT = 0.7589 Tsvd = 0.227 T = 1.978
+ Site =    16 /   102 .. Mmpo =   192 DW = 6.09e-18 Error = 2.47e-09 NNZ =     8905 SPT = 0.7584 Tsvd = 0.221 T = 1.804
+ Site =    17 /   102 .. Mmpo =   192 DW = 6.13e-18 Error = 2.48e-09 NNZ =     8894 SPT = 0.7587 Tsvd = 0.201 T = 2.190
+ Site =    18 /   102 .. Mmpo =   192 DW = 6.18e-18 Error = 2.49e-09 NNZ =     8902 SPT = 0.7585 Tsvd = 0.194 T = 1.769
+ Site =    19 /   102 .. Mmpo =   192 DW = 6.23e-18 Error = 2.50e-09 NNZ =     8902 SPT = 0.7585 Tsvd = 0.243 T = 2.267
+ Site =    20 /   102 .. Mmpo =   192 DW = 6.30e-18 Error = 2.51e-09 NNZ =     8897 SPT = 0.7587 Tsvd = 0.211 T = 1.858
+ Site =    21 /   102 .. Mmpo =   192 DW = 6.39e-18 Error = 2.53e-09 NNZ =     8903 SPT = 0.7585 Tsvd = 0.147 T = 2.176
+ Site =    22 /   102 .. Mmpo =   192 DW = 6.51e-18 Error = 2.55e-09 NNZ =     8893 SPT = 0.7588 Tsvd = 0.255 T = 2.427
+ Site =    23 /   102 .. Mmpo =   192 DW = 6.65e-18 Error = 2.58e-09 NNZ =     8900 SPT = 0.7586 Tsvd = 0.258 T = 2.206
+ Site =    24 /   102 .. Mmpo =   192 DW = 6.81e-18 Error = 2.61e-09 NNZ =     8899 SPT = 0.7586 Tsvd = 0.198 T = 2.114
+ Site =    25 /   102 .. Mmpo =   192 DW = 6.94e-18 Error = 2.64e-09 NNZ =     8897 SPT = 0.7587 Tsvd = 0.153 T = 2.279
+ Site =    26 /   102 .. Mmpo =   192 DW = 7.00e-18 Error = 2.65e-09 NNZ =     8905 SPT = 0.7584 Tsvd = 0.203 T = 2.041
+ Site =    27 /   102 .. Mmpo =   192 DW = 7.03e-18 Error = 2.65e-09 NNZ =     8895 SPT = 0.7587 Tsvd = 0.215 T = 2.119
+ Site =    28 /   102 .. Mmpo =   192 DW = 7.06e-18 Error = 2.66e-09 NNZ =     8888 SPT = 0.7589 Tsvd = 0.219 T = 2.241
+ Site =    29 /   102 .. Mmpo =   192 DW = 7.08e-18 Error = 2.66e-09 NNZ =     8904 SPT = 0.7585 Tsvd = 0.719 T = 3.795
+ Site =    30 /   102 .. Mmpo =   192 DW = 7.10e-18 Error = 2.66e-09 NNZ =     8903 SPT = 0.7585 Tsvd = 0.360 T = 3.544
+ Site =    31 /   102 .. Mmpo =   192 DW = 7.11e-18 Error = 2.67e-09 NNZ =     8898 SPT = 0.7586 Tsvd = 0.310 T = 2.252
+ Site =    32 /   102 .. Mmpo =   192 DW = 7.13e-18 Error = 2.67e-09 NNZ =     8899 SPT = 0.7586 Tsvd = 0.088 T = 1.890
+ Site =    33 /   102 .. Mmpo =   192 DW = 7.14e-18 Error = 2.67e-09 NNZ =     8903 SPT = 0.7585 Tsvd = 0.212 T = 2.663
+ Site =    34 /   102 .. Mmpo =   192 DW = 7.16e-18 Error = 2.68e-09 NNZ =     8895 SPT = 0.7587 Tsvd = 0.471 T = 2.919
+ Site =    35 /   102 .. Mmpo =   192 DW = 7.17e-18 Error = 2.68e-09 NNZ =     8902 SPT = 0.7585 Tsvd = 0.242 T = 2.603
+ Site =    36 /   102 .. Mmpo =   192 DW = 7.19e-18 Error = 2.68e-09 NNZ =     8892 SPT = 0.7588 Tsvd = 0.218 T = 2.220
+ Site =    37 /   102 .. Mmpo =   192 DW = 7.21e-18 Error = 2.68e-09 NNZ =     8896 SPT = 0.7587 Tsvd = 0.225 T = 2.608
+ Site =    38 /   102 .. Mmpo =   192 DW = 7.22e-18 Error = 2.69e-09 NNZ =     8900 SPT = 0.7586 Tsvd = 0.761 T = 3.271
+ Site =    39 /   102 .. Mmpo =   192 DW = 7.23e-18 Error = 2.69e-09 NNZ =     8901 SPT = 0.7585 Tsvd = 0.097 T = 1.874
+ Site =    40 /   102 .. Mmpo =   192 DW = 7.25e-18 Error = 2.69e-09 NNZ =     8900 SPT = 0.7586 Tsvd = 0.143 T = 2.137
+ Site =    41 /   102 .. Mmpo =   192 DW = 7.26e-18 Error = 2.69e-09 NNZ =     8894 SPT = 0.7587 Tsvd = 0.192 T = 2.510
+ Site =    42 /   102 .. Mmpo =   192 DW = 7.27e-18 Error = 2.70e-09 NNZ =     8898 SPT = 0.7586 Tsvd = 0.141 T = 1.840
+ Site =    43 /   102 .. Mmpo =   192 DW = 7.29e-18 Error = 2.70e-09 NNZ =     8898 SPT = 0.7586 Tsvd = 0.100 T = 1.808
+ Site =    44 /   102 .. Mmpo =   192 DW = 7.30e-18 Error = 2.70e-09 NNZ =     8899 SPT = 0.7586 Tsvd = 0.101 T = 1.973
+ Site =    45 /   102 .. Mmpo =   192 DW = 7.30e-18 Error = 2.70e-09 NNZ =     8898 SPT = 0.7586 Tsvd = 0.234 T = 2.197
+ Site =    46 /   102 .. Mmpo =   192 DW = 7.31e-18 Error = 2.70e-09 NNZ =     8897 SPT = 0.7587 Tsvd = 0.417 T = 2.862
+ Site =    47 /   102 .. Mmpo =   192 DW = 7.32e-18 Error = 2.70e-09 NNZ =     8900 SPT = 0.7586 Tsvd = 0.125 T = 2.236
+ Site =    48 /   102 .. Mmpo =   192 DW = 7.32e-18 Error = 2.71e-09 NNZ =     8896 SPT = 0.7587 Tsvd = 0.133 T = 2.265
+ Site =    49 /   102 .. Mmpo =   192 DW = 7.32e-18 Error = 2.71e-09 NNZ =     8896 SPT = 0.7587 Tsvd = 0.096 T = 1.972
+ Site =    50 /   102 .. Mmpo =   192 DW = 7.32e-18 Error = 2.71e-09 NNZ =     8898 SPT = 0.7586 Tsvd = 0.163 T = 2.197
+ Site =    51 /   102 .. Mmpo =   192 DW = 7.32e-18 Error = 2.71e-09 NNZ =     8900 SPT = 0.7586 Tsvd = 0.098 T = 1.937
+ Site =    52 /   102 .. Mmpo =   192 DW = 7.32e-18 Error = 2.71e-09 NNZ =     8887 SPT = 0.7589 Tsvd = 0.077 T = 1.658
+ Site =    53 /   102 .. Mmpo =   192 DW = 7.31e-18 Error = 2.70e-09 NNZ =     8900 SPT = 0.7586 Tsvd = 0.095 T = 1.520
+ Site =    54 /   102 .. Mmpo =   192 DW = 7.31e-18 Error = 2.70e-09 NNZ =     8899 SPT = 0.7586 Tsvd = 0.092 T = 1.543
+ Site =    55 /   102 .. Mmpo =   192 DW = 7.30e-18 Error = 2.70e-09 NNZ =     8893 SPT = 0.7588 Tsvd = 0.120 T = 1.386
+ Site =    56 /   102 .. Mmpo =   192 DW = 7.29e-18 Error = 2.70e-09 NNZ =     8893 SPT = 0.7588 Tsvd = 0.302 T = 1.505
+ Site =    57 /   102 .. Mmpo =   192 DW = 7.28e-18 Error = 2.70e-09 NNZ =     8896 SPT = 0.7587 Tsvd = 0.277 T = 1.600
+ Site =    58 /   102 .. Mmpo =   192 DW = 7.27e-18 Error = 2.70e-09 NNZ =     8897 SPT = 0.7587 Tsvd = 0.129 T = 1.340
+ Site =    59 /   102 .. Mmpo =   192 DW = 7.26e-18 Error = 2.69e-09 NNZ =     8899 SPT = 0.7586 Tsvd = 0.108 T = 1.354
+ Site =    60 /   102 .. Mmpo =   192 DW = 7.24e-18 Error = 2.69e-09 NNZ =     8895 SPT = 0.7587 Tsvd = 0.080 T = 1.080
+ Site =    61 /   102 .. Mmpo =   192 DW = 7.23e-18 Error = 2.69e-09 NNZ =     8901 SPT = 0.7585 Tsvd = 0.142 T = 1.121
+ Site =    62 /   102 .. Mmpo =   192 DW = 7.22e-18 Error = 2.69e-09 NNZ =     8897 SPT = 0.7587 Tsvd = 0.231 T = 1.616
+ Site =    63 /   102 .. Mmpo =   192 DW = 7.20e-18 Error = 2.68e-09 NNZ =     8907 SPT = 0.7584 Tsvd = 0.392 T = 1.850
+ Site =    64 /   102 .. Mmpo =   192 DW = 7.19e-18 Error = 2.68e-09 NNZ =     8891 SPT = 0.7588 Tsvd = 0.265 T = 1.311
+ Site =    65 /   102 .. Mmpo =   192 DW = 7.17e-18 Error = 2.68e-09 NNZ =     8894 SPT = 0.7587 Tsvd = 0.181 T = 1.700
+ Site =    66 /   102 .. Mmpo =   192 DW = 7.16e-18 Error = 2.68e-09 NNZ =     8897 SPT = 0.7587 Tsvd = 0.151 T = 1.040
+ Site =    67 /   102 .. Mmpo =   192 DW = 7.14e-18 Error = 2.67e-09 NNZ =     8895 SPT = 0.7587 Tsvd = 0.279 T = 2.030
+ Site =    68 /   102 .. Mmpo =   192 DW = 7.13e-18 Error = 2.67e-09 NNZ =     8899 SPT = 0.7586 Tsvd = 0.287 T = 1.490
+ Site =    69 /   102 .. Mmpo =   192 DW = 7.11e-18 Error = 2.67e-09 NNZ =     8896 SPT = 0.7587 Tsvd = 0.069 T = 1.741
+ Site =    70 /   102 .. Mmpo =   192 DW = 7.10e-18 Error = 2.66e-09 NNZ =     8898 SPT = 0.7586 Tsvd = 0.073 T = 0.845
+ Site =    71 /   102 .. Mmpo =   192 DW = 7.08e-18 Error = 2.66e-09 NNZ =     8904 SPT = 0.7585 Tsvd = 0.122 T = 1.408
+ Site =    72 /   102 .. Mmpo =   192 DW = 7.06e-18 Error = 2.66e-09 NNZ =     8899 SPT = 0.7586 Tsvd = 0.204 T = 0.858
+ Site =    73 /   102 .. Mmpo =   192 DW = 7.04e-18 Error = 2.65e-09 NNZ =     8898 SPT = 0.7586 Tsvd = 0.233 T = 1.440
+ Site =    74 /   102 .. Mmpo =   192 DW = 7.01e-18 Error = 2.65e-09 NNZ =     8893 SPT = 0.7588 Tsvd = 0.152 T = 1.048
+ Site =    75 /   102 .. Mmpo =   192 DW = 6.96e-18 Error = 2.64e-09 NNZ =     8899 SPT = 0.7586 Tsvd = 0.152 T = 1.708
+ Site =    76 /   102 .. Mmpo =   192 DW = 6.84e-18 Error = 2.62e-09 NNZ =     8901 SPT = 0.7585 Tsvd = 0.407 T = 1.151
+ Site =    77 /   102 .. Mmpo =   192 DW = 6.65e-18 Error = 2.58e-09 NNZ =     8907 SPT = 0.7584 Tsvd = 0.386 T = 1.799
+ Site =    78 /   102 .. Mmpo =   192 DW = 6.49e-18 Error = 2.55e-09 NNZ =     8905 SPT = 0.7584 Tsvd = 0.147 T = 0.697
+ Site =    79 /   102 .. Mmpo =   192 DW = 6.37e-18 Error = 2.52e-09 NNZ =     8902 SPT = 0.7585 Tsvd = 0.164 T = 0.703
+ Site =    80 /   102 .. Mmpo =   192 DW = 6.29e-18 Error = 2.51e-09 NNZ =     8901 SPT = 0.7585 Tsvd = 0.101 T = 0.658
+ Site =    81 /   102 .. Mmpo =   192 DW = 6.22e-18 Error = 2.49e-09 NNZ =     8900 SPT = 0.7586 Tsvd = 0.279 T = 1.172
+ Site =    82 /   102 .. Mmpo =   192 DW = 6.17e-18 Error = 2.48e-09 NNZ =     8897 SPT = 0.7587 Tsvd = 0.107 T = 0.674
+ Site =    83 /   102 .. Mmpo =   192 DW = 6.13e-18 Error = 2.48e-09 NNZ =     8900 SPT = 0.7586 Tsvd = 0.071 T = 0.365
+ Site =    84 /   102 .. Mmpo =   192 DW = 6.10e-18 Error = 2.47e-09 NNZ =     8894 SPT = 0.7587 Tsvd = 0.022 T = 0.135
+ Site =    85 /   102 .. Mmpo =   192 DW = 6.07e-18 Error = 2.46e-09 NNZ =     8892 SPT = 0.7588 Tsvd = 0.012 T = 0.101
+ Site =    86 /   102 .. Mmpo =   191 DW = 6.93e-18 Error = 2.63e-09 NNZ =     8836 SPT = 0.7591 Tsvd = 0.012 T = 0.099
+ Site =    87 /   102 .. Mmpo =   191 DW = 6.49e-18 Error = 2.55e-09 NNZ =     8781 SPT = 0.7593 Tsvd = 0.389 T = 1.239
+ Site =    88 /   102 .. Mmpo =   191 DW = 7.62e-18 Error = 2.76e-09 NNZ =     8783 SPT = 0.7592 Tsvd = 0.314 T = 0.981
+ Site =    89 /   102 .. Mmpo =   191 DW = 5.72e-18 Error = 2.39e-09 NNZ =     8777 SPT = 0.7594 Tsvd = 0.252 T = 0.633
+ Site =    90 /   102 .. Mmpo =   189 DW = 5.66e-18 Error = 2.38e-09 NNZ =     8522 SPT = 0.7639 Tsvd = 0.131 T = 1.386
+ Site =    91 /   102 .. Mmpo =   187 DW = 5.65e-18 Error = 2.38e-09 NNZ =     8241 SPT = 0.7668 Tsvd = 0.027 T = 0.110
+ Site =    92 /   102 .. Mmpo =   184 DW = 6.01e-18 Error = 2.45e-09 NNZ =     7913 SPT = 0.7700 Tsvd = 0.020 T = 0.090
+ Site =    93 /   102 .. Mmpo =   181 DW = 6.27e-18 Error = 2.50e-09 NNZ =     7556 SPT = 0.7731 Tsvd = 0.017 T = 0.069
+ Site =    94 /   102 .. Mmpo =   172 DW = 8.25e-18 Error = 2.87e-09 NNZ =     7061 SPT = 0.7732 Tsvd = 0.022 T = 0.084
+ Site =    95 /   102 .. Mmpo =   166 DW = 5.88e-18 Error = 2.42e-09 NNZ =     6539 SPT = 0.7710 Tsvd = 0.041 T = 0.172
+ Site =    96 /   102 .. Mmpo =   147 DW = 1.43e-18 Error = 1.20e-09 NNZ =     5532 SPT = 0.7733 Tsvd = 0.008 T = 0.074
+ Site =    97 /   102 .. Mmpo =   114 DW = 1.93e-20 Error = 1.39e-10 NNZ =     3783 SPT = 0.7743 Tsvd = 0.017 T = 0.088
+ Site =    98 /   102 .. Mmpo =    78 DW = 2.55e-20 Error = 1.60e-10 NNZ =     2080 SPT = 0.7661 Tsvd = 0.007 T = 0.042
+ Site =    99 /   102 .. Mmpo =    42 DW = 8.24e-39 Error = 2.89e-14 NNZ =      867 SPT = 0.7353 Tsvd = 0.000 T = 0.007
+ Site =   100 /   102 .. Mmpo =    14 DW = 3.66e-30 Error = 2.87e-14 NNZ =      173 SPT = 0.7058 Tsvd = 0.000 T = 0.004
+ Site =   101 /   102 .. Mmpo =     1 DW = 0.00e+00 Error = 1.45e-14 NNZ =       14 SPT = 0.0000 Tsvd = 0.001 T = 0.001
+Ttotal =    149.185 Tsvd-total = 18.019 MPO bond dimension =   192 MaxDW = 8.25e-18 Total error = 2.50e-08
+NNZ =       810271 SIZE =      3379298 SPT = 0.7602
+
+Rank =     0 Ttotal =    149.494 MPO method = FastBlockedDisjointSVD bond dimension =     192 NNZ =       810271 SIZE =      3379298 SPT = 0.7602
+STORED P256 1.000000000000006 -34.77406011905439 -0.340922158029945
+STORED P320 1.0000000000000095 -34.77407629790696 -0.34092231664614664

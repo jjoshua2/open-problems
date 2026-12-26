@@ -1,0 +1,5 @@
+{"lower": 2.3569188689251684e-08, "loss": 2.359799964875603e-08, "cost": 11599027, "limit": 11599529, "cap": 320, "lambda_lo": 5.739234960682614e-14, "lambda_hi": 5.739234961025161e-14, "flat_measured": 11716696, "source": "P320", "source_coefficients": 13117154, "greedy_loss": 9.770404953264632e-09, "greedy_cost": 11919507}
+COMPRESSED C320 0
+STATS {'tag': 'C320', 'norm2': 0.9999999771685045, 'fidelity': 0.9999999771684672, 'peak': 320, 'sum_squares': 8400865, 'tensor_bytes': 24039196, 'sz_coefficients': 11621527}
+LOADED 102 429.12240778933455
+STORED C320 0.9999999771684945 -34.77407612116078 -0.340922314913341

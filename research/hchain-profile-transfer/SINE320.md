@@ -1,0 +1,5 @@
+# Can the same formula replace a learned schedule at the 320 scale?
+
+This is an exploratory extension specified after seeing the 1.4-bohr H70 training minima. The H102 one-bohr targets are known. Take the previously archived P320. Repeat its G320 and U320 growth procedure using ranks proportional to √sin(πi/102) with the coefficient on a 0.001 grid, rounded down after multiplication. Keep the first and last two requests at the original P320 ranks and clip all four outer cuts per end to the physical sector capacities. Spend at most 97% of the actual P320 squared-rank sum, the budget used for G320. A peak above 320 is allowed.
+
+One backward two-site sweep, same loose training operator, PureSVD and solver settings. Evaluate stored tensors with the tight operator. Report differences relative to U320, G320 and P320, along with realized size and peak. Compare **before** any additional single-site sweep. This tests whether a length-only shape can recover the benefit at the higher scale without learning from the 200-target truncation spectrum. P320 is still needed as a starting state and to set the budget.

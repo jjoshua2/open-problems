@@ -1,0 +1,10 @@
+LOADED 102 429.12240778933455
+
+Sweep =    0 | Direction =  forward | Bond dimension =  256 | Noise =  0.00e+00 | Dav threshold =  1.00e-11
+Time elapsed =    220.671 | E =     -34.7740595186 | DW = 2.73826e-09
+
+SWEEP_MINIMUM -34.77405951855809
+SAVED HF256 275.3
+STATS {'tag': 'HF256', 'norm2': 1.000000000000011, 'fidelity': 0.9999944621163072, 'peak': 256, 'sum_squares': 6129268, 'tensor_bytes': 17606280, 'sz_coefficients': 8258021}
+LOADED 102 429.12240778933455
+STORED HF256 1.0000000000000053 -34.77405951854249 -0.3409221521425734
