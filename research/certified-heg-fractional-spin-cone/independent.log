@@ -1,0 +1,5 @@
+34 exact parent spin and pre-chord charge anchors PASS
+finite 136 2 0 PASS
+TDL 160 55 0 PASS
+asym 48 25 19 PASS
+PASS independent full integer cone minima, 34 source anchors, all344 direct/union rows and asymptotic stationary costs

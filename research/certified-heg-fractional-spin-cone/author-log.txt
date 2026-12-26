@@ -1,0 +1,1 @@
+Normal exact calculation and frozen row replay: finite136, strict2, union wins0; TDL160 strict55 union wins0; sequential48 strict25 union gains19. All 64 fixed TDL and16 sequential dilute r_s30/50 nonwins. Same34 source pins and pre-chord charge anchor. No public edits.

@@ -1,0 +1,274 @@
+[
+  {
+    "id": "HEG2D/square_18_P_9_9_0.1",
+    "pin": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+    "live": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+    "dim": 2,
+    "N": 18,
+    "rs": "1/10"
+  },
+  {
+    "id": "HEG2D/square_18_P_9_9_0.5",
+    "pin": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9",
+    "live": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9",
+    "dim": 2,
+    "N": 18,
+    "rs": "1/2"
+  },
+  {
+    "id": "HEG2D/square_18_P_9_9_1",
+    "pin": "92bb706e3759c0a8ea8c43cacee12f6b75795a92",
+    "live": "92bb706e3759c0a8ea8c43cacee12f6b75795a92",
+    "dim": 2,
+    "N": 18,
+    "rs": "1"
+  },
+  {
+    "id": "HEG2D/square_18_P_9_9_2",
+    "pin": "4515097b80019c6b5c919581b0c463dadee2099c",
+    "live": "4515097b80019c6b5c919581b0c463dadee2099c",
+    "dim": 2,
+    "N": 18,
+    "rs": "2"
+  },
+  {
+    "id": "HEG2D/square_26_P_13_13_0.1",
+    "pin": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+    "live": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+    "dim": 2,
+    "N": 26,
+    "rs": "1/10"
+  },
+  {
+    "id": "HEG2D/square_26_P_13_13_0.5",
+    "pin": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+    "live": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+    "dim": 2,
+    "N": 26,
+    "rs": "1/2"
+  },
+  {
+    "id": "HEG2D/square_26_P_13_13_1",
+    "pin": "df2c31e05d4915ee3729e5b9c10d43edb33ce3a0",
+    "live": "df2c31e05d4915ee3729e5b9c10d43edb33ce3a0",
+    "dim": 2,
+    "N": 26,
+    "rs": "1"
+  },
+  {
+    "id": "HEG2D/square_42_P_21_21_0.1",
+    "pin": "b6c7e08cbbee52124dca78e393c2152e0f5cc7b4",
+    "live": "b6c7e08cbbee52124dca78e393c2152e0f5cc7b4",
+    "dim": 2,
+    "N": 42,
+    "rs": "1/10"
+  },
+  {
+    "id": "HEG2D/square_42_P_21_21_0.5",
+    "pin": "d9b0e18bfefd6558d8e0bc9a55dffcef4bb002dd",
+    "live": "d9b0e18bfefd6558d8e0bc9a55dffcef4bb002dd",
+    "dim": 2,
+    "N": 42,
+    "rs": "1/2"
+  },
+  {
+    "id": "HEG2D/square_42_P_21_21_1",
+    "pin": "8e8869f48ba7bfc80a562cbcf36b4d395190ff6a",
+    "live": "8e8869f48ba7bfc80a562cbcf36b4d395190ff6a",
+    "dim": 2,
+    "N": 42,
+    "rs": "1"
+  },
+  {
+    "id": "HEG3D/sc_114_P_57_57_0.5",
+    "pin": "fefc731ab5505bcd1aa9a99d0190f701ea45f564",
+    "live": "fefc731ab5505bcd1aa9a99d0190f701ea45f564",
+    "dim": 3,
+    "N": 114,
+    "rs": "1/2"
+  },
+  {
+    "id": "HEG3D/sc_114_P_57_57_1",
+    "pin": "58f9a9ebcf95cad018f08f8714c6eb452812a334",
+    "live": "58f9a9ebcf95cad018f08f8714c6eb452812a334",
+    "dim": 3,
+    "N": 114,
+    "rs": "1"
+  },
+  {
+    "id": "HEG3D/sc_114_P_57_57_2",
+    "pin": "89d97ae82f70ac64a3549e15a856dbcd5498ffb4",
+    "live": "89d97ae82f70ac64a3549e15a856dbcd5498ffb4",
+    "dim": 3,
+    "N": 114,
+    "rs": "2"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.1",
+    "pin": "b0954f254e7a557ed473c7134f29aceeba9357fe",
+    "live": "b0954f254e7a557ed473c7134f29aceeba9357fe",
+    "dim": 3,
+    "N": 14,
+    "rs": "1/10"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.2",
+    "pin": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+    "live": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+    "dim": 3,
+    "N": 14,
+    "rs": "1/5"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.3",
+    "pin": "3b9f96d7bfb15d0ae89cacbdab8ee874536213da",
+    "live": "3b9f96d7bfb15d0ae89cacbdab8ee874536213da",
+    "dim": 3,
+    "N": 14,
+    "rs": "3/10"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.4",
+    "pin": "9ac604a4d7cb4289ec2d7ffe29528913beb2092d",
+    "live": "9ac604a4d7cb4289ec2d7ffe29528913beb2092d",
+    "dim": 3,
+    "N": 14,
+    "rs": "2/5"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.5",
+    "pin": "149a74c455ba3b2acbc3035bfc09d1c4c64f1eec",
+    "live": "149a74c455ba3b2acbc3035bfc09d1c4c64f1eec",
+    "dim": 3,
+    "N": 14,
+    "rs": "1/2"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.6",
+    "pin": "08a58723325adeec67d3bf44093a9ee07e471318",
+    "live": "08a58723325adeec67d3bf44093a9ee07e471318",
+    "dim": 3,
+    "N": 14,
+    "rs": "3/5"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.7",
+    "pin": "57fdbe5da52df5508d9decec020197ff61e79925",
+    "live": "57fdbe5da52df5508d9decec020197ff61e79925",
+    "dim": 3,
+    "N": 14,
+    "rs": "7/10"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.8",
+    "pin": "b108c038badc5661a325b017167ead65e4dec4cf",
+    "live": "b108c038badc5661a325b017167ead65e4dec4cf",
+    "dim": 3,
+    "N": 14,
+    "rs": "4/5"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.9",
+    "pin": "16d15c4d2aac6cb81d762dbaebff47ea70fbb9a3",
+    "live": "16d15c4d2aac6cb81d762dbaebff47ea70fbb9a3",
+    "dim": 3,
+    "N": 14,
+    "rs": "9/10"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_1",
+    "pin": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+    "live": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+    "dim": 3,
+    "N": 14,
+    "rs": "1"
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_2",
+    "pin": "52b1cd27e4ae0f99410365b7831873328eb585d9",
+    "live": "52b1cd27e4ae0f99410365b7831873328eb585d9",
+    "dim": 3,
+    "N": 14,
+    "rs": "2"
+  },
+  {
+    "id": "HEG3D/sc_162_P_81_81_1",
+    "pin": "abf615a04bdeadd347c8d77eae043728814db454",
+    "live": "abf615a04bdeadd347c8d77eae043728814db454",
+    "dim": 3,
+    "N": 162,
+    "rs": "1"
+  },
+  {
+    "id": "HEG3D/sc_246_P_123_123_1",
+    "pin": "770e6ebfd169076d9f676854e8aaca32411522fa",
+    "live": "770e6ebfd169076d9f676854e8aaca32411522fa",
+    "dim": 3,
+    "N": 246,
+    "rs": "1"
+  },
+  {
+    "id": "HEG3D/sc_38_P_19_19_0.5",
+    "pin": "958e0778fb46340b4f68eed79a87c615bcf3fb39",
+    "live": "958e0778fb46340b4f68eed79a87c615bcf3fb39",
+    "dim": 3,
+    "N": 38,
+    "rs": "1/2"
+  },
+  {
+    "id": "HEG3D/sc_38_P_19_19_1",
+    "pin": "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e",
+    "live": "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e",
+    "dim": 3,
+    "N": 38,
+    "rs": "1"
+  },
+  {
+    "id": "HEG3D/sc_38_P_19_19_2",
+    "pin": "33e12f5e1a4764732a2f37246bb1ec2c089e02ff",
+    "live": "33e12f5e1a4764732a2f37246bb1ec2c089e02ff",
+    "dim": 3,
+    "N": 38,
+    "rs": "2"
+  },
+  {
+    "id": "HEG3D/sc_54_P_27_27_0.5",
+    "pin": "cb30c75bcb38f5a0353596738b0e998b9c04738a",
+    "live": "cb30c75bcb38f5a0353596738b0e998b9c04738a",
+    "dim": 3,
+    "N": 54,
+    "rs": "1/2"
+  },
+  {
+    "id": "HEG3D/sc_54_P_27_27_1",
+    "pin": "43bea6682384b769de8256c0a2d05d6f93fb3bda",
+    "live": "43bea6682384b769de8256c0a2d05d6f93fb3bda",
+    "dim": 3,
+    "N": 54,
+    "rs": "1"
+  },
+  {
+    "id": "HEG3D/sc_54_P_27_27_2",
+    "pin": "da39069267431ea6f9abeef229d2b5f685d7f64f",
+    "live": "da39069267431ea6f9abeef229d2b5f685d7f64f",
+    "dim": 3,
+    "N": 54,
+    "rs": "2"
+  },
+  {
+    "id": "HEG3D/sc_66_P_33_33_1",
+    "pin": "a535f932edc7eabbcee0aa2fa051f9c70d4f16cd",
+    "live": "a535f932edc7eabbcee0aa2fa051f9c70d4f16cd",
+    "dim": 3,
+    "N": 66,
+    "rs": "1"
+  },
+  {
+    "id": "HEG3D/sc_66_P_33_33_2",
+    "pin": "6bc5692d5ef10e509a64ae91a681121b953beaab",
+    "live": "6bc5692d5ef10e509a64ae91a681121b953beaab",
+    "dim": 3,
+    "N": 66,
+    "rs": "2"
+  }
+]

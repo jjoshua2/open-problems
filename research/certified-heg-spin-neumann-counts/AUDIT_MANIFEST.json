@@ -1,0 +1,32 @@
+{
+  "archive": "qmbl_spin_neumann_audit.tar.gz",
+  "encoding": "ordered standalone base64 chunks, decode each and concatenate",
+  "sha256": "37ea161de3eb3ec89bc23bf8705cc557d4ffe3d8ca0c2c6752da9c09aae30e86",
+  "size": 54196,
+  "parts": [
+    {
+      "part": 0,
+      "sha": "472512018911533ed342d5cf895655365f8580f9",
+      "decoded_bytes": 24000
+    },
+    {
+      "part": 1,
+      "sha": "29a783efeeea58e7145025226ab3fbc832875dc3",
+      "decoded_bytes": 24000
+    },
+    {
+      "part": 2,
+      "sha": "6f1e6ab5aef3c7cbe5e008a8d51b7a4a4a88b4d4",
+      "decoded_bytes": 6196
+    }
+  ],
+  "files": {
+    "SHA256SUMS": "4c8d1241ca3dc9a3a5229a6ea35f9d0f117a3974",
+    "author-replay.log": "aeabf2ee957446b0df0a7055f479cb1c702f6ca3",
+    "INDEPENDENT_AUDIT.md": "330e725a0962012e918458029336842e364c920e",
+    "independent.py": "25b64c20bcd9326d6b7d798fdcce62bbab9a380f",
+    "source_readback.json": "a5dba4c01091e52f346340a5a0c42143a3aed386",
+    "independent.log": "4c9dfbe47774d39018ee38d17314d4f1665d4745"
+  },
+  "author_manifest": "2ffe56f8e6345eca20951971b7663616f085b3fc"
+}

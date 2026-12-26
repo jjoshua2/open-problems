@@ -1,0 +1,26 @@
+{
+  "format": "spinbox-neumann-kinetic-v1",
+  "proof": "459d04c2230653f6940dd4fcd3d02ed1a6b6c068",
+  "files": {
+    "exact_py": "1d78ecba02e5513b4b9689633f71bd589ce7b434",
+    "anchors": "eb6a3f7562a42be802a3a1fe6d4104c25541f092",
+    "source": "f317ae8a3a9f36ffd98c490d8459d19c9468bd5a",
+    "finite_rows": "20e5ab217138da11a96d807dbdc982ca0e01ab71",
+    "TDL_rows": "775f623db67f0d493f733fcd2588ebbdd675a421",
+    "asymptotic_rows": "c40dab088291c0004316c44c6c23740db7d541dc",
+    "proposal_screen": "748a117a34371cb463c05b4adabe01d5eb515fbc"
+  },
+  "log": "7f8857532e31892b821344eb0259eab4b816fcb1",
+  "prior": {
+    "audit": "afa6a74a243c6edfdf7bd452ded3bc1b5add620d",
+    "finite_armor": "cc62325deb25557de3614a80c427e9433187af75",
+    "tdl_checker": "85f4eaedf599fb2d5d30c2f3983d785d44606124"
+  },
+  "counts": {
+    "finite_inputs": 34,
+    "finite_wins": 28,
+    "finite_winning_ids": 16,
+    "tdl_wins": 88,
+    "large_box_wins": 24
+  }
+}

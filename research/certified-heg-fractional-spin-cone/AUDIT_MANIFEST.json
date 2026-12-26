@@ -1,0 +1,27 @@
+{
+  "archive": "qmbl_spin_cone_audit.tar.gz",
+  "encoding": "ordered standalone base64 chunks, decode each and concatenate",
+  "sha256": "263810ed0151a28724d03a5f86149c4770e7077f5812d15f62da151b296093f7",
+  "size": 25953,
+  "parts": [
+    {
+      "part": 0,
+      "sha": "4a5f38ac6d2282123beed40cf0a24baa33648a39",
+      "decoded_bytes": 24000
+    },
+    {
+      "part": 1,
+      "sha": "c4855a54306f3571e86d4deb489a6633cd48d53a",
+      "decoded_bytes": 1953
+    }
+  ],
+  "files": {
+    "independent.log": "6c0a49a7469f470a429fa45f933f112fc3ebe6f3",
+    "SHA256SUMS": "201698f35fc6109634a0b821bc0806f96cf360d7",
+    "author-replay.log": "c5773fc559cc0c2e6a15c88691c027aabf96fa9b",
+    "independent.py": "afaa3c19ae0ff8b980bb4889f25ff518fe493679",
+    "INDEPENDENT_AUDIT.md": "910727bce576dd7a38de13bb28722b73791cded5"
+  },
+  "author_manifest": "115cb6485bb75b67d2139cc68fdac3d8c2b5f484",
+  "parent_audit": "be72bc5d1e02caf38d106067be5645783dc83cf2"
+}

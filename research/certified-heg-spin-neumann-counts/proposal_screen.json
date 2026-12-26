@@ -1,0 +1,46 @@
+import json,gzip,math,numpy as np
+from fractions import Fraction as F
+from itertools import product
+data=json.load(gzip.open('qmbl_heg_susceptibility_independent/finite_frozen.json.gz','rt'))['uniform']
+def qlist(d,k):
+ n=2*math.ceil(k**(1/d))+4
+ q=sorted(sum(x*x for x in a)for a in product(range(n),repeat=d))
+ return np.array(q[:k],dtype=float)
+def fill(d,N):
+ n=10
+ q=sorted(sum(x*x for x in a)for a in product(range(-n,n+1),repeat=d))
+ assert q[N//2-1]<q[N//2]
+ alpha=2*math.pi**2/(math.pi*N if d==2 else(4*math.pi*N/3)**(2/3))
+ return alpha*sum(q[:N//2])*2/N
+def alpha(d,mu):return math.pi**2/2/(math.pi*mu if d==2 else(4*math.pi*mu/3)**(2/3))
+def calc(d,mu,T,nmax=None):
+ N=int(nmax or max(8*mu,64));q=qlist(d,N);S=np.r_[0,np.cumsum(q)]
+ mid=int(mu/2);hs=sorted(set(q[max(0,mid//4):min(N,3*mid+4)]))
+ if len(hs)>128:hs=hs[::max(1,len(hs)//128)]
+ ret=[]
+ for eps in [.25,.5,.75,1,1.5,2]:
+  m=math.ceil(eps*mu-1e-10)
+  if m>N:ret.append(None);continue
+  best=1
+  for h in hs:
+   g=S-h*np.arange(N+1);g0=min(g);cost=min(g[:N+1-m]+g[m:])-2*g0
+   if cost<=0:continue
+   slack=T*mu/alpha(d,mu)-h*mu-2*g0
+   if slack/cost<best:best=slack/cost
+  ret.append(best)
+ return ret
+for r in data:
+ d,N,rs,e=r['dim'],r['N'],float(F(r['rs'])),float(F(r['slack']))
+ if rs>2:continue
+ T=fill(d,N)+e;mu=N/2**d
+ vals=calc(d,mu,T,N//2)
+ if min(v for v in vals if v is not None)<1:print('finite',r['id'],mu,vals)
+print('TDL approximate')
+for d in (2,3):
+ kF=math.sqrt(2)if d==2 else(9*math.pi/4)**(1/3)
+ T0=d*kF*kF/(2*(d+2));C=8749/7875 if d==2 else .9;X=4*math.sqrt(2)/(3*math.pi)if d==2 else 3*kF/(4*math.pi)
+ for r in [.01,.1,1,30,50]:
+  e=r*(C-X)
+  for mu in ([32,128,512,2048]if d==2 else[128,512,2048,8192]):
+   vals=calc(d,mu,T0+e)
+   print(d,r,mu,vals)

@@ -1,0 +1,28 @@
+{
+  "format": "fractional-spin-neumann-cone-union-v1",
+  "proof": "c2de918ebd1e5e0e5d36e43047da9320d6624b84",
+  "files": {
+    "exact_py": "8876f7157ddc598b35e7477e8a2dbf54c460745f",
+    "anchors": "efba671165032cbda533173cdf706497b2bb8d87",
+    "finite_rows": "fae755e51beecb7d19776e39b1539819e2f27e26",
+    "TDL_rows": "7bd2e620eed67cb76cf73d9499f03c72cd586076",
+    "asym_rows": "05dbef478fc5ea0b02a262b10e18adad837875c3",
+    "source": "f317ae8a3a9f36ffd98c490d8459d19c9468bd5a"
+  },
+  "log": "8597366333c0f87f11db3ad2ef402546b43712db",
+  "parent_spin": "2ffe56f8e6345eca20951971b7663616f085b3fc",
+  "charge_sources": [
+    "9def9be5bbf7774163ad03e2e9b5a82854eec06e",
+    "74103f2a683043e5b49ef10f7b268f23d8346f27"
+  ],
+  "counts": {
+    "finite": 136,
+    "finite_wins": 2,
+    "finite_ids_win": 1,
+    "tdl": 160,
+    "tdl_wins": 55,
+    "asym": 48,
+    "asym_wins": 25,
+    "asym_union_gain": 19
+  }
+}

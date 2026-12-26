@@ -1,0 +1,1 @@
+Normal frozen exact.py replay: finite 204 28 PASS; TDL 240 88 PASS; large-box limit 48 24 PASS. All34 official source pin/live pairs PASS, finite closed shells, Neumann cutoff assertions. No public edits.
