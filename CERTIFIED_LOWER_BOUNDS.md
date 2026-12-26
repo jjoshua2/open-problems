@@ -7785,3 +7785,11 @@ Exact full continuum dilation at fixed neutral H chain length, unit geometry and
 | HubbardHolstein/chain_32_A_e32_U1_w5_g2.23607 | -1015000000000150481/400000000000000000 | -1015000000000150481/12500000000000000 | HH4-WEAK-G-CONSERVED-PROFILE-RESCUE | ready; independently audited full oscillator exact finite new conserved profile |
 | HubbardHolstein/chain_32_O_e32_U1_w5_g2.23607 | -1009543750000150481/400000000000000000 | -1009543750000150481/12500000000000000 | HH4-WEAK-G-CONSERVED-PROFILE-RESCUE | ready; independently audited full oscillator exact finite new conserved profile |
 | HubbardHolstein/chain_504_A_e504_U1_w5_g2.23607 | -1015000000000150481/400000000000000000 | -63945000000009480303/50000000000000000 | HH4-WEAK-G-CONSERVED-PROFILE-RESCUE | ready; independently audited full oscillator exact finite new conserved profile |
+
+## Actual finite one-electron Holstein P4 full-oscillator precision upgrade
+
+[Author and independent exact proof](research/certified-Holstein-P4-one-electron-full-oscillator-interval/INDEPENDENT_AUDIT.md). Actual source pin/live 0c023d04bb49a9becc0aad0fce24beb39926854a; one spinless electron, t=g=1, ω=1/2, periodic four sites, total/electron factor1 (not per site), no oscillator zero point. Electron-relative Fourier reduction to k=0 by modulus; full-space Schur tail n≥33 with floor5/2 and exact 58905 positive factorial-weighted row margins; same finite supported Rayleigh yields narrow exact interval [−2.834349023521,−2.834349023519]. All10 exact q chunks, independent full replay and wrong-endpoint rejection. Historical Claude numerical floor −2.8343490236 retained, exact upgrade +7.9e−11. Published Marsiglio ED −2.8343 and Grok/QMBL issue19 reevaluated ED −2.834349023519828 inside interval, not novel state energy or new record vs ED; Ohgoe–Imada VMC−2.796±.001 variational systematic gap ~38σ, not sampling contradiction. No phase/TDL. Author8532a4931bf02d4cbeb8ba8fd19cdf14448f8d68, independent8d021a52b9605d6f273217a62158d88c9bd53b4c. Same1655 active,5556 histories.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_4_P_f1_w0.5_g1 | -2834349023521/1000000000000 t, total/electron | -2834349023521/1000000000000 | HOL-P4-EXACT-OSCILLATOR-TAIL | ready; exact independent full-oscillator precision upgrade, known ED calibration |
