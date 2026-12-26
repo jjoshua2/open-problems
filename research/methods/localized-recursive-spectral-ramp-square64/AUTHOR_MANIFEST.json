@@ -1,0 +1,59 @@
+{
+  "status": "AUTHOR EXACT HOSTED JS PASS; independent audit pending; no registry/public/energy",
+  "scope": "actual finite periodic 8x8 fixed32 spinless tV V4 occupied-bond high-event and exactly maximal stripe event, qualified localized recursive ramp method transfer",
+  "files": [
+    {
+      "path": "README.md",
+      "sha": "5bfc1e0d7539f2e4302b45e064cd21125847bea4",
+      "length": 11660
+    },
+    {
+      "path": "verify.js",
+      "sha": "f322ebf241c73ffa4ffc791ae6055b4c2931205b",
+      "length": 20239
+    },
+    {
+      "path": "inputs.json",
+      "sha": "b8c6c397d93ab54c9e0e6bbde96335a366758678",
+      "length": 147924
+    },
+    {
+      "path": "rows.json",
+      "sha": "26f53a09211597da10dd9e47c3637896a3e0921d",
+      "length": 442534
+    },
+    {
+      "path": "sources.json",
+      "sha": "f7e3556c296bb54179ec9fa2885c24ffb24716b3",
+      "length": 172214
+    },
+    {
+      "path": "screen-rows.json",
+      "sha": "97c7e9728bc5d2943229eec705570014d82ddfca",
+      "length": 10892
+    }
+  ],
+  "checks": {
+    "thermalRows": 66,
+    "strictVsMatchedMarkov": 46,
+    "nonwins": 20,
+    "recursiveGains": 37,
+    "endpointEnvelopeGains": 44,
+    "rankTailGains": 29,
+    "multiDonorGains": 43,
+    "rampEnvelopeStrict": 1537,
+    "rampEnvelopeTotal": 1596,
+    "degreeOnlyNonwins": 1596,
+    "localCases": 16384,
+    "CARMasks": 82,
+    "signedHops": 4620,
+    "sourcePinLive": 6
+  },
+  "key": {
+    "C32Ground": ".008284395607265",
+    "C56Ground": ".000000000475898",
+    "C56T4": ".000000368956860",
+    "C48T4": ".127365981547460",
+    "C56Rank": 16
+  }
+}
