@@ -1,0 +1,12 @@
+{
+  "title": "HH4 strong source local conditional phonon scalar Schur obstruction",
+  "commit": "1e22bd59f24d6f6fa1307cc5450f9421d01b9ef2",
+  "tree": "ce8ebe624ff52e4dbf70d97a413b2c216ff45751",
+  "files": {
+    "README.md": "0230bf0551ea0fe3ce06bbd805f0840d6cad78d4",
+    "verify.js": "76d5f6ac5154a60a721fe4597d8b9b15298e3fa9",
+    "witnesses.json": "61d582642d0125a19dc56d6e312a206a29c55c0c",
+    "rows.json": "9aa780945b4d850d7d9ff9a711304f401939c46c",
+    "source.json": "93b622688c98023d549ccc500fff7cebff93c062"
+  }
+}

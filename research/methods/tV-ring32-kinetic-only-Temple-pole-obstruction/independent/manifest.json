@@ -1,0 +1,10 @@
+{
+  "author": "7940f5b14d150f8577d61f34fbb2bd60dc439abf",
+  "status": "independent FULL PASS method-only",
+  "files": {
+    "checker": "cafe5128f6c9ec8a83bd8f444092e504a4a374ec",
+    "rows": "c205e2b74bc7e6ac8ff873b57f14c7456af0967b",
+    "source": "c74475b0238f0b0ed7167caa36e4aa56a4426c4c",
+    "audit": "bd4c3ff8eef9b056205e170581f32ad74fd2df20"
+  }
+}

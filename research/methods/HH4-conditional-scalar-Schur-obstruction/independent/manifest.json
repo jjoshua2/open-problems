@@ -1,0 +1,12 @@
+{
+  "title": "Independent fixed-profile HH4 conditional scalar Schur nonwin PASS",
+  "reviewer": "molecule_rdm",
+  "author": "252f6518d883caee58835d419305d6e624a6777e",
+  "files": {
+    "independent-site-major-CAR.js": "74dd7f58ebab75815b0fb8a9203c62e3361f3516",
+    "independent-exact.json": "af0d624eb03ba3272dc7f7e34b52a2ec436e6bad",
+    "matched-author-rows.json": "350a18cf0439b2c500820ad1149959230e9cf40d",
+    "actual-source-and-active.json": "2cde05bb62aa97fdbd2a6c722e72b5b1b3a0488b",
+    "README.md": "94a0e58a6443ee400094074f6d756fd4af4d7e6a"
+  }
+}
