@@ -1,4 +1,4 @@
-"""Projected pair state times a second-order factor of its own local energy, for S = 1/2 magnets (one spin per site, total S^z = 0).
+"""Projected pair state times a second-order factor of its own local energy (polynomial branch weighted by POLY), for S = 1/2 magnets (one spin per site, total S^z = 0).
 
     psi(x) = det f(up sites, down sites)                                   (host; f is an N x N table)
     Psi(x) = psi(x) exp(a G) (1 + (1 - a) (G + s' u^2)),    G = -t u + s' (W - w),    s' = s / (1 + (R / 100000 q)^2)
@@ -9,6 +9,9 @@ H = sum K_ij S_i.S_j over pairs, S.S units.  Everything comes from one matrix in
 --state jax:state.py:build --params state.npz      (arrays f, K, t, m, q, s, w, k)"""
 import jax
 import jax.numpy as jnp
+
+
+POLY = 0.3   # weight of the polynomial (Lanczos) branch; 1 is the plain second-order factor. 0.5 lightens the local-energy tail
 
 
 def build(instance):
@@ -45,7 +48,7 @@ def build(instance):
         a = 1.0 / (1.0 + (R / p["q"]) ** 2 + (v / p["k"]) ** 2)
         s = p["s"] / (1.0 + 1e-10 * (R / p["q"]) ** 2)
         G = -p["t"] * u + s * v
-        F = 1.0 + (1.0 - a) * (G + s * u * u)
+        F = 1.0 + (1.0 - a) * POLY * (G + s * u * u)
         odd = odd + (F < 0)
         return logabs + jnp.minimum(300.0, a * G) + jnp.log(jnp.abs(F)) + 1j * jnp.pi * (odd % 2)
 

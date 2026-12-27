@@ -15,9 +15,10 @@ extern "C" int qmbl_init(const char *path) {
   ptr.assign(1, 0); idx.clear(); for (int k = 0; k < nb; k++) { for (int l = 0; l < nb; l++) if (bi[k] == bi[l] || bi[k] == bj[l] || bj[k] == bi[l] || bj[k] == bj[l]) idx.push_back(l); ptr.push_back(int(idx.size())); }
   L = Lat{N, N / 2, nb, bi.data(), bj.data(), Jb.data(), f.data()}; return 0;
 }
+static const double POLY = 0.3;   // same weight as state.py
 struct Val { double re; int neg; };
 // log|Psi| and its sign, from a state whose matrix is up to date
-static Val value(const State &S, double lg, int neg) { static thread_local Work w; static thread_local vector<double> h; h.resize(nb); Obs2 o = obs2_all(S, Near{ptr.data(), idx.data()}, h, w); double z = o.R / P.q, s = P.s / (1 + 1e-10 * z * z), u = o.E - P.m, v = o.W - P.w, a = 1 / (1 + z * z + v * v / (P.k * P.k)), G = -P.t * u + s * v, F = 1 + (1 - a) * (G + s * u * u); return {lg + std::min(300., a * G) + std::log(std::fabs(F)), neg ^ (F < 0)}; }
+static Val value(const State &S, double lg, int neg) { static thread_local Work w; static thread_local vector<double> h; h.resize(nb); Obs2 o = obs2_all(S, Near{ptr.data(), idx.data()}, h, w); double z = o.R / P.q, s = P.s / (1 + 1e-10 * z * z), u = o.E - P.m, v = o.W - P.w, a = 1 / (1 + z * z + v * v / (P.k * P.k)), G = -P.t * u + s * v, F = 1 + (1 - a) * POLY * (G + s * u * u); return {lg + std::min(300., a * G) + std::log(std::fabs(F)), neg ^ (F < 0)}; }
 struct Slot {
   State S; Val base; vector<int8_t> x, last; Val vlast; int age = 0; Slot() : S(L), x(N), last(N) {}
   void load(const int8_t *y) { vector<int> z(y, y + N); S.set(z.data()); int odd = 0; for (int i = 0; i < N; i++) { x[i] = y[i]; if (y[i] > 0) odd ^= i & 1; } if (odd) S.sg = -S.sg; age = 0; base = value(S, S.lg, S.sg < 0); last = x; vlast = base; }

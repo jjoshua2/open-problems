@@ -17,3 +17,14 @@ ss-16x16-0.8 256 sites 520 parameters {'init': 'neel', 'sym': '1', 'steps': '400
   step 160: E/N -0.43977  var/N 0.0233  acc 0.140  3397 s
   step 170: E/N -0.44003  var/N 0.0224  acc 0.141  3598 s
   step 180: E/N -0.44004  var/N 0.0215  acc 0.140  3782 s
+  step 190: E/N -0.44009  var/N 0.0187  acc 0.140  3946 s
+  step 200: E/N -0.44049  var/N 0.0201  acc 0.139  4114 s
+  step 210: E/N -0.44047  var/N 0.0199  acc 0.139  4283 s
+  step 220: E/N -0.44056  var/N 0.0202  acc 0.138  4431 s
+  step 230: E/N -0.44059  var/N 0.0189  acc 0.138  4571 s
+  step 240: E/N -0.44070  var/N 0.0176  acc 0.138  4700 s
+  step 250: E/N -0.44062  var/N 0.0188  acc 0.137  4818 s
+  step 260: E/N -0.44091  var/N 0.0212  acc 0.138  4920 s
+  step 270: E/N -0.44079  var/N 0.0190  acc 0.137  5047 s
+  step 280: E/N -0.44075  var/N 0.0205  acc 0.136  5175 s
+  step 290: E/N -0.44078  var/N 0.0184  acc 0.137  5307 s
