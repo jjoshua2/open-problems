@@ -1,0 +1,11 @@
+parameters 1725 start at 0
+10 E -346.98109 +- 0.00047 var 0.0090 acc 0.21 step 0.03 t 86 (eloc 2.90 grad 0.46 solve 0.53)
+20 E -346.98282 +- 0.00013 var 0.0007 acc 0.22 step 0.01 t 164 (eloc 1.99 grad 0.66 solve 0.30)
+30 E -346.98273 +- 0.00010 var 0.0004 acc 0.22 step 0.01 t 234 (eloc 2.23 grad 0.66 solve 0.41)
+40 E -346.98281 +- 0.00009 var 0.0004 acc 0.21 step 0.01 t 322 (eloc 1.95 grad 0.92 solve 0.39)
+50 E -346.98269 +- 0.00009 var 0.0004 acc 0.22 step 0.01 t 415 (eloc 3.42 grad 0.74 solve 0.63)
+60 E -346.98261 +- 0.00010 var 0.0004 acc 0.22 step 0.01 t 499 (eloc 1.37 grad 0.31 solve 0.24)
+70 E -346.98272 +- 0.00009 var 0.0003 acc 0.22 step 0.01 t 573 (eloc 1.90 grad 0.65 solve 0.28)
+80 E -346.98265 +- 0.00009 var 0.0004 acc 0.22 step 0.01 t 670 (eloc 3.38 grad 0.32 solve 0.24)
+90 E -346.98281 +- 0.00009 var 0.0003 acc 0.21 step 0.01 t 782 (eloc 2.48 grad 0.82 solve 0.62)
+100 E -346.98275 +- 0.00009 var 0.0003 acc 0.21 step 0.01 t 891 (eloc 4.07 grad 0.79 solve 0.97)
