@@ -1,0 +1,32 @@
+{
+  "status": "AUTHOR exact PASS matched simple improvement .05, nominal stretch nonwin, pure S0 variational trial",
+  "instance": "Atom/Ne_q0_s0_none",
+  "files": {
+    "model.js": "efb601bda21ade9f539732bee360aaf999e06ab0",
+    "proposal.js": "db7d3a2b148de2e920a41d86cf7294792499d009",
+    "exact-CI.js": "edcaf9aef6c185ad25fd2492520c5a17549940dc",
+    "simple-screen.json": "733ee58541129048701cd13979e35ea0811320dc",
+    "transfer-screen.json": "f66ee778b18b0a4ffe5547a777fb0391675443e4",
+    "base-rows.json": "4658d9ca9dfc07972cdc96a4310e18f83b1ffbd7",
+    "simpleAnchor.json": "ca7af7fdb3b26381d8518eb3bd34f1cb632bbee1",
+    "simpleSP.json": "6758c95bf62e31ef7183d4959f6c6c3f74c823df",
+    "simpleD.json": "af5a151297a2b1ca068f97e097d954c7678153cc",
+    "transferAnchor.json": "fe8d5692404c886f1ade7e260971386d9cd3d301",
+    "transferSP.json": "df4b7eb1fa2a9fb662acb1c01010bae6d7f26b7e",
+    "transferD.json": "2a96919b51be3db3e92c218840b2490e10dd74ba",
+    "source.json": "98c484ee6a56910b0d13ec389721a184831ca51b",
+    "upper-ledger.md": "186b3cfb25ae48de68a4bd6681a45fb3b85e39e8",
+    "lower-best.csv": "5d0d40fc49fcae8e98557f12277034d17cad5c80",
+    "F-author.json": "9be3ee228315b7a16e9a412f896a1738a7606aae",
+    "prereg.json": "6cb4a635e6c65e1d067b1f537e5474ab5b6c5180",
+    "scope.js": "0ab8361fd1ac01335b9ed4ffe05467e3290be319",
+    "scope.json": "71bfc3c5d484d2f3f47c4a8fbe03eb9cd02381fa",
+    "spin.js": "ff6378f1829fb4d4919b6b20fd803166d005ce4b",
+    "spin-proof.json": "9949ab07bdd03f6616ce08fe71cded68254ae6af",
+    "spinProjected.json": "074f8c2dd89af4e27770e428405b1348e42c4b3c",
+    "verify.js": "5e9803318b5b3c51122bb2c61116cfdc7a044c80",
+    "rows.json": "0a1181499cb2fa9082d6c8c939407261732399ff",
+    "comparisons.json": "aa1be43d5d4efc5d445dc18d1914c9f94f4c5fcd",
+    "AUTHOR.md": "adef0b92ac8d1e02373d73950036daf9296b49a5"
+  }
+}

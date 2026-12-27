@@ -1290,3 +1290,11 @@ Actual HubbardHolstein chain504 antiperiodic half-filled252+252, U=.025 ω=.5 g=
 |---|---:|---:|---|
 | HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.353553 | -51700501537799/33600000000000 t/site | -775507523066985/1000000000000 | Exact finite AP radius-eight coherent Slater retuned |
 | HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.524404 | -470002707056359/252000000000000 t/site | -940005414112718/1000000000000 | Exact finite AP radius-eight coherent Slater retuned |
+
+## Neutral Ne held-out angular CI exact singlet upper (December 27)
+
+Actual Atom/Ne_q0_s0_none, Z=N10 fixed5+5. Fixed fourteen spatial orbital dictionary, parity census64331 and cap3 exact2289 D/213 SP/1 bare, inherited F radial and virtual scales without additional tuning. All27 simple bare and9 transfer grid controls independently reproduced; alternate radial incomplete-gamma/CAR 75-digit all43 rows and246722 contractions. Simple bare/SP/D upper−127.512877018579/−127.785675218243/−127.874007322201; transferred−128.414702686406/−128.547781732525/−128.628656349795. Exact pure S0 projection, both ladders zero and full coefficient map verified. **Exact feasible U−128.628656349795 Ha**, matched simple bare gain [1.115779331216,1.115779331217], matched same D transfer [.754649027594,.754649027595], transferred SP→D [.080874617270,.080874617271]. First dedicated checked literal Ne upper, not prior global record; nominal LAVA remains .309286650205 Ha stronger. Separate saturated-spin exclusion; no actual singlet ground label or new global lower. [Independent FULL PASS](research/certified-Ne-angular-CI-spin-projected-heldout/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Ne_q0_s0_none | −128.628656349795 Ha | −128.628656349795 | Exact pure S0 angular multizeta CI with bounded spatial support |

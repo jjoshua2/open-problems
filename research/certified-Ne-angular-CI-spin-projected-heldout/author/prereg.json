@@ -1,0 +1,50 @@
+{
+  "instance": "Atom/Ne_q0_s0_none",
+  "heldoutFrom": "F/O/N/C/B angular CI",
+  "primaryTrueGainHa": 0.05,
+  "comparator": "best exact simple determinant in prespecified 27 grid; no previous literal Ne upper found in checked register",
+  "stretch": "strongest applicable nominal uncertainty",
+  "spinSector": "5up5down all reflections even; f2g2px2py2pz2 reference",
+  "dictionary": "14 spatial one sv,pv,d radial",
+  "simpleGrid": {
+    "a": [
+      940,
+      970,
+      1000
+    ],
+    "b": [
+      310,
+      340,
+      370
+    ],
+    "c": [
+      270,
+      300,
+      330
+    ]
+  },
+  "transferScale": {
+    "s": [
+      108,
+      111.1,
+      114
+    ],
+    "p": [
+      103,
+      111,
+      119
+    ]
+  },
+  "virtualFixed": {
+    "s": 255,
+    "p": 380,
+    "d": 310
+  },
+  "virtualProposals": 0,
+  "cap": "frozen core and spin-invariant spatial occupation substitution distance≤3; no unrestricted or one-core-hole expansion",
+  "controls": [
+    "simple SP,D",
+    "F/O/N/C/B transfer SP,D",
+    "exact S0 projection"
+  ]
+}
