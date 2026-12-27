@@ -8363,3 +8363,12 @@ Actual tV/square_64_P_32_4, fixed32 spinless periodic8×8 V/t=4, original indepe
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | tV/square_64_P_32_4 | -844511/4800000 t/site | -844511/75000 | TV-V4-JOINT-WEIGHTED-PROFILE | ready; independently exact local and representative weighted joint full finite lower |
+
+## Neutral O signed core penalty full-continuum lower improvement (December 27)
+
+Actual neutral all-electron oxygen Z=N=8, fixed Mz0 and1 (4+4,5+3). Independently reconstruct existing exact rank14 spatial n≤3 inverse-pair Dhat/B2 gauge, includes all exterior n≥4 and continuum, no double use of separate radius reserve. Three separate full-form lower inequalities H−20(I−P_double), H−40P_empty, H−20(2−n1) each ≥−80.66, positive penalties imply same physical H lower individually; do not sum. Full 25+24 core blocks per penalty,1793 positive exact pivots per (5379 total), independent literal frontal signed CAR and reverse component Bareiss,60873 exact symmetric entries each; exact minima exterior counts and all negative controls checked. Even N fixed Mz0 contains all integer spin irreps; H and named spin-scalar penalties invariant, hence full fixed-N global lower, Mz1 separately passes. Prior −80.74 both rows, **exact new −4033/50 Ha, gain .08 Ha**. Explicit U−73.922799084484 unchanged, stronger nominal VMC retained. Fresh source connector 404; frozen raw source and previous independent pin/live equality retained, no fresh live claim. λ24 absence/44 empty fail exact diagonal controls. S≥3 floor−80.25 is not above U; no new spin exclusion or phase. [Independent FULL PASS](research/certified-O-core-absence-signed-pair-penalty/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/O_q0_s0_none | -4033/50 Ha | -4033/50 | ATOM-O-CORE-PENALTY | ready; independently verified full continuum global lower |
+| Atom/O_q0_s2_none | -4033/50 Ha | -4033/50 | ATOM-O-CORE-PENALTY | ready; independently verified full continuum fixed species lower |

@@ -45,3 +45,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## Simultaneous nuclear-width proposal nonwin on Be354 (December 27)
 
 [Be354 independent matched comparison](research/certified-Be-354-joint-nuclear-control-nonwin/INDEPENDENT.md): rank-two joint opposite-spin nuclear precision increments win briefly at rank294, lose later against generic replacements. Best exact control improves .002484496496 Ha, both .003 fallback fail. Equal pool and rank, separately report small screening-cost difference; no universal negative. Use ordinary residual selection control, do not infer physical basis limits. Nominal VMC still .00481 Ha stronger.
+
+## Positive core-absence penalties strengthen both full-continuum O energy and local occupancy (December 27)
+
+[O exact signed inverse-pair peer](research/certified-O-core-absence-signed-pair-penalty/independent/INDEPENDENT_AUDIT.md) reuses qualified B2 pair reserve and proves three separate H−λP ≥−80.66 inequalities. Nonnegative P alone gives stronger global lower (+.08 Ha) and comparison to existing U gives named-core occupancy d≥.663139954224 vs prior .32902. Fixed N3 radial donor .39325 useful but signed penalty stronger; never add separate certificates. 5379 independent exact pivots and 32 spatial checks, λ24/44 diagonal failures and S≥3 nonseparation retained. Transfer opportunity to positive local observables of full continuum, no natural orbital/phase inference.
