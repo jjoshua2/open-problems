@@ -1,0 +1,16 @@
+{
+  "status": "INDEPENDENT FULL PASS",
+  "author": "f5fec1b98097de186962265f1875c3a34dd664c7",
+  "files": {
+    "alternate": "4d1f989a3f61ddb98051ebe2713caf54eca6a776",
+    "rows": "2fe21d750b22e31d297b8e977d55cc7cc33a57a8",
+    "sources": "09a55ee2881944bf052f80e79092f933a68b08c9",
+    "readme": "1568cbf34fec243bbd1279574598c2014c2999c1"
+  },
+  "priorRank2": "d8de8802489e0b33df69b63d2c709a97bb141155",
+  "L": "-3.132145479718",
+  "W": [
+    "0.449807066018",
+    "1.092707391571"
+  ]
+}

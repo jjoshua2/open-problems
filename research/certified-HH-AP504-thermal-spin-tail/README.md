@@ -1,0 +1,3 @@
+# Actual AP504 finite canonical thermal spin tails
+
+[Author exact](author/README.md), [independent PASS](independent/README.md). Actual moderate/strong same fixed balanced252+252 AP signed chain, full oscillator. Exact sector lower and conditional shifted oscillator trace, ground/pair uniform mode ladder, minmax positive heat trace; all14 old/new low-T improvements and28 selected/adjacent lines. All-T positive binomial-polynomial caps strong S≥120≤.001154916125 and S≥126≤1e−12, moderate S≥149≤.030582924712. Seven exact controls and coefficient nonwins only sufficient method failure. No actual spin-probability monotonicity, phase/TDL/Tc or energy.

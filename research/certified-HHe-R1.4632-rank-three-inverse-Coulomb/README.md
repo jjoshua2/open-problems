@@ -1,0 +1,3 @@
+# Actual HeH+ R1.4632 asymmetric rank3 continuum L and coupling observable
+
+[Author](author/README.md), [independent FULL PASS](independent/README.md). Same literal asymmetric prolate χ, exact Cartesian moments, rank3 inverse-distance metric full Loewner reserve, no inversion assumption. L−3.132145479718 total gain .026061551185, U−2.967931467916 unchanged, width .164214011802 (absolute material yes, alternate20% no). λ1.5 exact G-cap lower yields actual ground W≥.449807066018, λ0 retained upper1.092707391571, harmonic distance [.915158081398,2.223175391291] bohr. Previous rank2 W lower .424523659448 independently accepted separately and historical. No ordinary mean/contact, H2 ordering, phase/binding.

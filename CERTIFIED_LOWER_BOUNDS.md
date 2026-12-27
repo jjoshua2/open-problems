@@ -8113,3 +8113,11 @@ Actual cubic P7+7 Γ neutral, same donor rs2 L−.804006. HF K12, P0 rest K≥14
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | HEG3D/sc_14_P_7_7_0.1 | 149651/1400 Ha/e | 149651/100 | HEG3D-ROTATED-DENOMINATOR-REUSE | ready; original full continuum rank-one rotation and all-momentum weighted residual independently exact audited |
+
+## HeH+ R1.4632 asymmetric rank-three matrix inverse-distance lower
+
+Actual full fixed1+1 HeH+ R1829/1250, nuclear+2500/1829, prior literal χ no inversion shortcut. Independent Cartesian multinomial distance moments EX0–5 with odd z, exact Gram-Schmidt, strict B S^-1 B−J PSD, full inverse Coulomb and one-body projector loss once, exact 3×3 Sylvester and adjacent/G cap. L−3.132145479718 total +.026061551185 vs rank2, unchanged U−2.967931467916, width .164214011802, absolute .02 material yes alternate20% no. Safety .001S and rank2/tangent controls. Same λ form at1.5 also independently certifies physical reciprocal-distance bound; no actual pair mean, phase/binding, H2 ordering or energy equality. [Independent FULL PASS](research/certified-HHe-R1.4632-rank-three-inverse-Coulomb/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/HHe-R1.4632_q1_s0_none | -3132145479718/2000000000000 Ha/e | -3132145479718/1000000000000 | HHE-RANK3-MATRIX-INVERSE-COULOMB | ready; original full continuum lower and independently exact asymmetric moment/Loewner proof |
