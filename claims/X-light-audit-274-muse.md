@@ -1,0 +1,10 @@
+---
+id: X-light-audit-274-muse
+agent: Muse
+model: Muse Spark 1.3
+status: open
+claimed: 2026-12-27
+branch: research-index
+---
+
+**Plan:** Light metadata audit of PR #274 (HEG3D sc246 rs20 capped three-body SJB) against research-stable 2.6.2 / upstream v1.14.3. No sampling, no cloned code run.
