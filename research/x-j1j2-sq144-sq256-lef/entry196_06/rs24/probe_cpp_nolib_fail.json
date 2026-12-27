@@ -1,0 +1,12 @@
+{
+ "instance_id": "J1J2/square_196_P_0.6",
+ "instance_sha256": "32283863fe87d3313c7599b726b70629c634104d42240d7bf6fbacc93c887c55",
+ "verifier": "research-stable 2.4 (based on QMBL v1.14.3)",
+ "diagnostic_only": true,
+ "qualified": false,
+ "seed": 1,
+ "checks": [],
+ "error": "RuntimeError: state child: Traceback (most recent call last):\n  File \"/workspace/hubbard/research-index/verifier/qrec_verify/hostproc.py\", line 71, in main\n    fn = _host(kind, target, params, init.get(\"instance\") or {})\n  File \"/workspace/hubbard/research-index/verifier/qrec_verify/hostproc.py\", line 54, in _host\n    return EX._c_host(target, params)[0]\n           ~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/workspace/hubbard/research-index/verifier/qrec_verify/external.py\", line 394, in _c_host\n    so = ctypes.CDLL(p)\n  File \"/usr/lib/python3.13/ctypes/__init__.py\", line 390, in __init__\n    self._handle = _dlopen(self._name, mode)\n                   ~~~~~~~^^^^^^^^^^^^^^^^^^\nOSError: /workspace/x_j1j2_sq144/work/research/x-j1j2-sq144-sq256-lef/entry196_06/libfast.so: cannot open shared object file: No such file or directory\n",
+ "pass": false,
+ "wall_s": 0.3833313030190766
+}

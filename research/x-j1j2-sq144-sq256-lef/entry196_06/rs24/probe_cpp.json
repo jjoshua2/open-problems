@@ -1,0 +1,26 @@
+{
+ "instance_id": "J1J2/square_196_P_0.6",
+ "instance_sha256": "32283863fe87d3313c7599b726b70629c634104d42240d7bf6fbacc93c887c55",
+ "verifier": "research-stable 2.4 (based on QMBL v1.14.3)",
+ "diagnostic_only": true,
+ "qualified": false,
+ "seed": 1,
+ "checks": [
+  {
+   "name": "repeat",
+   "pass": true
+  },
+  {
+   "name": "generic_local_energy_finite",
+   "n": 6,
+   "pass": true
+  }
+ ],
+ "n_inputs": 8,
+ "n_finite": 8,
+ "state_hash": "aa88a9a6cde2075a",
+ "route": "J1J2",
+ "scope": "fixed inputs, repeatability and the checks listed below",
+ "pass": true,
+ "wall_s": 6.859565264021512
+}

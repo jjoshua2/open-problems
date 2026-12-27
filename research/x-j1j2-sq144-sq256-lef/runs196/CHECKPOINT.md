@@ -19,3 +19,8 @@
 - Packaged in entry196_06/ (state.npz JAX, state.bin C++, configs.npz, state.py). JAX against C++ 1.3e-11 on 20 configurations; chain of 200 exchanges max 4.0e-8, no sign differences. Peak RSS 878 MB.
 - entry196_06 probe (C++, JAX) and logpsi-check queued behind /tmp/op_verify.lock (check196.sh).
 - 16x16 C++ seed-1 score (PID 3238441) still running, no scorecard.
+
+## Update 2026-12-26 20:17 ET
+- A second box-wide OOM at 20:13:50 ET killed the 16x16 C++ seed-1 score (PID 3238441, about 43 min in, no scorecard) and the queued 14x14 checks. Other workers' processes of 3.5-4.4 GB were killed in the same event.
+- entry196_06 research-stable 2.4 checks (research only): JAX probe pass (8/8 finite); JAX logpsi-check pass, max |d log|psi|| 2.6e-13, phase 0. The first C++ probe failed only because libfast.so had not been copied into entry196_06; after copying it, C++ probe pass (8/8 finite), C++ logpsi-check pass, max |d log|psi|| 1.3e-11, phase 0.
+- 16x16 C++ seed-1 score restarted at about 20:16 ET, same command (--host-chunk 256, seed 1, 8192), op_verify PID 3299286, C++ child 3299313.
