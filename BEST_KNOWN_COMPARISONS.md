@@ -279,3 +279,8 @@ All 69 square and four triangular existing finite HEG2D floors strengthened, twi
 ## Open continuum Hchain and finite Gaussian subspaces (Dec 25 UTC)
 
 [46 independent geometry proofs, 168 source-specific transfers](https://github.com/jjoshua2/open-problems/tree/f3c30f3c7bde883c7b901d8f86d7b8d50c389f63/research/certified-hchain-continuum-transfer). Compact Coulomb smear and full continuum Barta floor, identical integer-fixed replay on every geometry. 46 full continuum, 122 finite basis inherited bounds; no claim of 168 independent computations. All improve elementary united-atom Pauli floor. At H102 R1.8 −1.169328 vs listed −0.565377; H2 R15 −0.595647 vs listed −0.50000021. No claim of defeating strong published small molecule or finite-basis lower bounds, nor chemically accurate or infinite-lattice result. Registry c02b29dbb4b4c06fec39c7e86719d2f4da83d0bc: 1097 distinct / 2611 proof histories.
+
+
+## Actual AP4 two-electron Holstein full oscillator precision, prior numerical ED calibration
+
+[Holstein/chain_4_A_f2_w1_g1.5 exact interval](research/certified-Holstein-AP4-spinless-two-electron-full-oscillator-interval/README.md), [independent FULL PASS](research/certified-Holstein-AP4-spinless-two-electron-full-oscillator-interval/independent/README.md), official unshifted native total t. New [−5.825950300000,−5.825950135565], width .164435µt, old rigorous lower−6.7170707812 retained. Both endpoints within reported VMC−5.82576±.00028 **1σ** and GFMC−5.83±.004 **2σ** but not GFMC1σ (both above −5.826). Prior numerical ED−5.8259502 inside; not new numerical record or remeasurement, no estimator validity claim. Exact full oscillator exterior + Rayleigh finite trial, no phase/TDL.
