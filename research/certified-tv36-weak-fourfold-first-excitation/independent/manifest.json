@@ -1,0 +1,49 @@
+{
+  "title": "Independent exact weak tV36 fourfold excitation",
+  "commit": "57e2e827b0a835080724dafe2f3ed329a791f101",
+  "tree": "43e7f2afd9e56a8e59150c09fb1f87e24dd9b004",
+  "files": [
+    {
+      "path": "research/certified-tv36-weak-fourfold-first-excitation/independent/README.md",
+      "sha": "54c60fd486d27023556e641ee1b942f0827b1e1b",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-tv36-weak-fourfold-first-excitation/independent/checker.js",
+      "sha": "01e24f80eaf04ce4b5db69e3b9ec1208ec2cf27c",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-tv36-weak-fourfold-first-excitation/independent/rows.json",
+      "sha": "f01940ee931ee19be8e1a7a74d425750d169fb65",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-tv36-weak-fourfold-first-excitation/independent/source.json",
+      "sha": "a5d6a628847bf9103f9de21c347c15d96e741541",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-tv36-weak-fourfold-first-excitation/independent/author_matrix.json",
+      "sha": "2dfd98c4b5a82bbcc28f40fa5086227bdcf9b4bd",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-tv36-weak-fourfold-first-excitation/independent/author_rows.json",
+      "sha": "70f9fc877e547c019c00ab6374f427de02b02ef8",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-tv36-weak-fourfold-first-excitation/independent/author_identity.json",
+      "sha": "f78be5f6683b7a7e9bff54a9dfc635cd9185ab02",
+      "mode": "100644",
+      "type": "blob"
+    }
+  ]
+}

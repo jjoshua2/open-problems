@@ -1,0 +1,29 @@
+{
+  "live": [
+    {
+      "v": "0.1",
+      "path": "data/tV/square_36_P_13_0.1.json",
+      "sha": "2ab81796d94c0d8c975be742a800fea9dc7d5f11",
+      "geometry": {
+        "Nf": 13,
+        "V": 0.1
+      }
+    },
+    {
+      "v": "0.01",
+      "path": "data/tV/square_36_P_13_0.01.json",
+      "sha": "0572c3d3cc99396eb8c8e9a4f685f5e47b2c54ea",
+      "geometry": {
+        "Nf": 13,
+        "V": 0.01
+      }
+    }
+  ],
+  "activeL": "2f99d517d2d1c5ce0f6490fc376ee200ee659a78",
+  "activeU": "484dce740ee66dffe56ff344cb000e1ee7c9dbe6",
+  "author": "64fe7c8decfe72c4bb9695f3ce75b1ef9c9403f9",
+  "ground": [
+    "45465248f8657feb15a7179c713908247072d6b3",
+    "2a5b0f22bb46c9b750844306fc37a49ba0c9e4a9"
+  ]
+}
