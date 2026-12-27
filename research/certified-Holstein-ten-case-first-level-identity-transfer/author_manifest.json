@@ -1,0 +1,13 @@
+{
+  "title": "Ten finite Holstein first-level identity survey",
+  "files": {
+    "verify.js": "11c7ab669ac68458d3c13c38e80043d55cc9a826",
+    "rows.json": "cc328a742467ebb88609e09f8754a889df122864",
+    "P16strong-index.json": "385c9096e32c5d54a2b95312ab1de007ed2c0df6",
+    "P16weak-phase.json": "7db816b7d8518bb4127b7ab34d28ded6a2f6d347",
+    "source.json": "e16e8aafb5ef887ebc20f4ae076ad166b4c5c088",
+    "shifted-pole.js": "1c9ca015710789dcfbfca8c3e5f159eb01ad53d5",
+    "shifted-pole.json": "e94adc523477270fab518f3f513153a23d27510a",
+    "README.md": "a17aa287792a35eb3cc71c5cbd3cf23732cce281"
+  }
+}

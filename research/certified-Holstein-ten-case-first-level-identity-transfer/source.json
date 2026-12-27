@@ -1,0 +1,182 @@
+[
+  {
+    "id": "Holstein/chain_16_P_f1_w1_g1",
+    "sha": "11fd82cf955f61914c65ccc7a851215e6e2353bf",
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1,
+      "spinless": true,
+      "N": 1
+    },
+    "boundary": "P",
+    "lower": [
+      "Holstein/chain_16_P_f1_w1_g1,-617421193781/250000000000,-617421193781/250000000000,-2.469684775124,-2.469684775124,1,HOL-P16-P32-BRIGHT-DARK-TEMPLE,\"ready; exact independent full-oscillator Temple proof, known ED comparison\",Exact finite P16/P32 Holstein full-oscillator Temple precision intervals,7831,2,795ac0333235a38c92f62b8657141b2e59ddbaf8,https://github.com/jjoshua2/open-problems/blob/16d5ff95c91e1f8a324921a4241ce53b19394cb8/CERTIFIED_LOWER_BOUNDS.md#L7831"
+    ],
+    "upper": [
+      "| Holstein/chain_16_P_f1_w1_g1 | -2.469684775113 t total/electron | -2.469684775113 | Full-space exact interval [-2.469684775124,-2.469684775113] via k0 minimum, bright-dark k0 second-eigenvalue pole, full residual Temple and exact physical Rayleigh; first dedicated U, no global excitation gap. | Listed ED −2.46968477 is only eight-decimal display, no σ; not a certified interval or new numerical record. | [Independent exact proof](research/certified-Holstein-P16-P32-full-oscillator-Temple/INDEPENDENT_AUDIT.md) |"
+    ]
+  },
+  {
+    "id": "Holstein/chain_32_P_f1_w1_g1",
+    "sha": "bb72ccec29c94cce9107571d2d9d605d0137133f",
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1,
+      "spinless": true,
+      "N": 1
+    },
+    "boundary": "P",
+    "lower": [
+      "Holstein/chain_32_P_f1_w1_g1,-2469684724061/1000000000000,-2469684724061/1000000000000,-2.469684724061,-2.469684724061,1,HOL-P16-P32-BRIGHT-DARK-TEMPLE,\"ready; exact independent full-oscillator Temple proof, known ED comparison\",Exact finite P16/P32 Holstein full-oscillator Temple precision intervals,7832,2,795ac0333235a38c92f62b8657141b2e59ddbaf8,https://github.com/jjoshua2/open-problems/blob/16d5ff95c91e1f8a324921a4241ce53b19394cb8/CERTIFIED_LOWER_BOUNDS.md#L7832"
+    ],
+    "upper": [
+      "| Holstein/chain_32_P_f1_w1_g1 | -2.469684723929 t total/electron | -2.469684723929 | Full-space exact interval [-2.469684724061,-2.469684723929] via k0 minimum, bright-dark k0 second-eigenvalue pole, full residual Temple and exact physical Rayleigh; first dedicated U, no global excitation gap. | Nominal re-evaluated ED −2.469684723932819 inside interval, exact trial weaker by ~3.89 pico; no σ or numerical record. | [Independent exact proof](research/certified-Holstein-P16-P32-full-oscillator-Temple/INDEPENDENT_AUDIT.md) |"
+    ]
+  },
+  {
+    "id": "Holstein/chain_16_P_f1_w1_g1.41421",
+    "sha": "ba61f7c81b89a5332b0a6ad41ded476cc966e032",
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1.41421356237,
+      "spinless": true,
+      "N": 1
+    },
+    "boundary": "P",
+    "lower": [
+      "Holstein/chain_16_P_f1_w1_g1.41421,-2998828236439/1000000000000,-2998828236439/1000000000000,-2.998828236439,-2.998828236439,1,HOL-P16-P32-M4-QUOTIENT-TEMPLE,\"ready; exact independent full-oscillator Temple proof, known ED comparison\",Exact finite Holstein norm-lumped vacuum-excluded Temple full oscillator bounds,7843,2,795ac0333235a38c92f62b8657141b2e59ddbaf8,https://github.com/jjoshua2/open-problems/blob/16d5ff95c91e1f8a324921a4241ce53b19394cb8/CERTIFIED_LOWER_BOUNDS.md#L7843"
+    ],
+    "upper": [
+      "| Holstein/chain_16_P_f1_w1_g1.41421 | -2.998828204921 t total/electron | -2.998828204921 | Full-space exact interval [-2.998828236439,-2.998828204921] by k0-only minmax pole and full H/H² residual Temple proof plus exact physical Rayleigh; first dedicated upper. No all-k excitation gap. | Reevaluated ED −2.9988282058714013 inside, explicit trial weaker by approx .000950µ, no numerical record. | [Exact independent proof](research/certified-Holstein-P16-P32-strong-g-quotient-Temple/INDEPENDENT_AUDIT.md) |"
+    ]
+  },
+  {
+    "id": "Holstein/chain_30_P_f1_w0.5_g0.574456",
+    "sha": "caf6361bd378f9deec1e542ddff41c82a7719987",
+    "params": {
+      "t": 1,
+      "w": 0.5,
+      "g": 0.574456264654,
+      "spinless": true,
+      "N": 1
+    },
+    "boundary": "P",
+    "lower": [
+      "Holstein/chain_30_P_f1_w0.5_g0.574456,-557367351431/250000000000,-557367351431/250000000000,-2.229469405724,-2.229469405724,1,HOL-P30-WEAK-M5-CF-TEMPLE,\"ready; exact independent full-oscillator continued-fraction Temple proof, known ED comparison\",Exact weak P30 Holstein continued-fraction complement full oscillator Temple,7860,2,795ac0333235a38c92f62b8657141b2e59ddbaf8,https://github.com/jjoshua2/open-problems/blob/16d5ff95c91e1f8a324921a4241ce53b19394cb8/CERTIFIED_LOWER_BOUNDS.md#L7860"
+    ],
+    "upper": [
+      "| Holstein/chain_30_P_f1_w0.5_g0.574456 | -2.229469402103 t total/electron | -2.229469402103 | Full oscillator exact interval [-2.229469405724,-2.229469402103] via vacuum-excluded M5 continued-fraction complement k0 pole and full residual, exact physical Rayleigh. First dedicated U. No all-k gap. | Known reevaluated ED −2.229469402516784 inside and stronger by ~.000414µ, no σ/numerical record. | [Independent exact full-space proof](research/certified-Holstein-P30-weak-CF-Temple/INDEPENDENT_AUDIT.md) |"
+    ]
+  },
+  {
+    "id": "Holstein/chain_30_P_f1_w0.5_g0.812404",
+    "sha": "996d5c9277cca241ca996f0cfa5672ea8a51f7f7",
+    "params": {
+      "t": 1,
+      "w": 0.5,
+      "g": 0.812403840464,
+      "spinless": true,
+      "N": 1
+    },
+    "boundary": "P",
+    "lower": [
+      "Holstein/chain_30_P_f1_w0.5_g0.812404,-2483334051369/1000000000000,-2483334051369/1000000000000,-2.483334051369,-2.483334051369,1,HOL-P30-M5-CF-TEMPLE,\"ready; exact independent full-oscillator continued-fraction Temple proof, known ED comparison\",Exact moderate P30 Holstein continued-fraction complement full oscillator Temple,7852,3,795ac0333235a38c92f62b8657141b2e59ddbaf8,https://github.com/jjoshua2/open-problems/blob/16d5ff95c91e1f8a324921a4241ce53b19394cb8/CERTIFIED_LOWER_BOUNDS.md#L7852"
+    ],
+    "upper": [
+      "| Holstein/chain_30_P_f1_w0.5_g0.812404 | -2.483334033753 t total/electron | -2.483334033753 | Full oscillator exact interval [-2.483334051369,-2.483334033753] via vacuum-excluded M5 continued-fraction complement k0 pole and full residual, exact physical Rayleigh. First dedicated U. No all-k gap. | Known reevaluated ED −2.483334034777995 inside and stronger by ~.001025µ, no σ or numerical record. | [Independent exact full-space proof](research/certified-Holstein-P30-adjacent-coupling-CF-Temple/INDEPENDENT_AUDIT.md) |"
+    ]
+  },
+  {
+    "id": "Holstein/chain_4_P_f1_w0.5_g0.707107",
+    "sha": "30382a9e17562e63e2690b9c879a99bda0dee96a",
+    "params": {
+      "t": 1,
+      "w": 0.5,
+      "g": 0.707106781187,
+      "spinless": true,
+      "N": 1
+    },
+    "boundary": "P",
+    "lower": [
+      "Holstein/chain_4_P_f1_w0.5_g0.707107,-1196079407571/500000000000,-1196079407571/500000000000,-2.392158815142,-2.392158815142,1,HOL-P4-WEAK-STRONG-EXACT-TAIL,\"ready; exact independent full-oscillator precision upgrade, known ED calibration\",Actual P4 weak/strong Holstein full oscillator precision calibration transfer,7813,2,795ac0333235a38c92f62b8657141b2e59ddbaf8,https://github.com/jjoshua2/open-problems/blob/16d5ff95c91e1f8a324921a4241ce53b19394cb8/CERTIFIED_LOWER_BOUNDS.md#L7813"
+    ],
+    "upper": [
+      "| Holstein/chain_4_P_f1_w0.5_g0.707107 | -2.392158815141 t total/electron | -2.392158815141 | Full-oscillator exact interval [-2.392158815142,-2.392158815141] using relative-frame modulus and Schur-tail weighted positive row plus exact physical Rayleigh, first dedicated U. | Known Grok/QMBL issue19 reevaluated numerical ED −2.3921588151412956 inside, earlier HF−2.3808 weaker; not a new numerical record. | [Independent exact proof](research/certified-Holstein-P4-weak-strong-full-oscillator-intervals/INDEPENDENT_AUDIT.md) |"
+    ]
+  },
+  {
+    "id": "Holstein/chain_4_P_f1_w0.5_g1",
+    "sha": "0c023d04bb49a9becc0aad0fce24beb39926854a",
+    "params": {
+      "t": 1,
+      "w": 0.5,
+      "g": 1,
+      "spinless": true,
+      "N": 1
+    },
+    "boundary": "P",
+    "lower": [
+      "Holstein/chain_4_P_f1_w0.5_g1,-2834349023521/1000000000000,-2834349023521/1000000000000,-2.834349023521,-2.834349023521,1,HOL-P4-EXACT-OSCILLATOR-TAIL,\"ready; exact independent full-oscillator precision upgrade, known ED calibration\",Actual finite one-electron Holstein P4 full-oscillator precision upgrade,7795,2,795ac0333235a38c92f62b8657141b2e59ddbaf8,https://github.com/jjoshua2/open-problems/blob/16d5ff95c91e1f8a324921a4241ce53b19394cb8/CERTIFIED_LOWER_BOUNDS.md#L7795"
+    ],
+    "upper": [
+      "| Holstein/chain_4_P_f1_w0.5_g1 | −2834349023519/1000000000000 t total/electron | −2834349023519/1000000000000 | Full-oscillator lower/upper interval [−2.834349023521,−2.834349023519], exact finite Rayleigh upper and positive weighted Schur-tail proof, all58905 rows; first dedicated U, native total/electron dof1 not per site. | Published ED−2.8343, Grok/QMBL issue19 reevaluated ED−2.834349023519828 inside; VMC−2.796±.001 ~38σ variational bias, not a sampling contradiction. No novel energy vs ED. | [Author+independent](research/certified-Holstein-P4-one-electron-full-oscillator-interval/INDEPENDENT_AUDIT.md) |"
+    ]
+  },
+  {
+    "id": "Holstein/chain_4_P_f1_w0.5_g1.09545",
+    "sha": "314948f1554d83d6a3cc3f5b98c69438064d42ea",
+    "params": {
+      "t": 1,
+      "w": 0.5,
+      "g": 1.09544511501,
+      "spinless": true,
+      "N": 1
+    },
+    "boundary": "P",
+    "lower": [
+      "Holstein/chain_4_P_f1_w0.5_g1.09545,-3043101753317/1000000000000,-3043101753317/1000000000000,-3.043101753317,-3.043101753317,1,HOL-P4-WEAK-STRONG-EXACT-TAIL,\"ready; exact independent full-oscillator precision upgrade, known ED calibration\",Actual P4 weak/strong Holstein full oscillator precision calibration transfer,7814,2,795ac0333235a38c92f62b8657141b2e59ddbaf8,https://github.com/jjoshua2/open-problems/blob/16d5ff95c91e1f8a324921a4241ce53b19394cb8/CERTIFIED_LOWER_BOUNDS.md#L7814"
+    ],
+    "upper": [
+      "| Holstein/chain_4_P_f1_w0.5_g1.09545 | -3.043101753316 t total/electron | -3.043101753316 | Full-oscillator exact interval [-3.043101753317,-3.043101753316] using relative-frame modulus and Schur-tail weighted positive row plus exact physical Rayleigh, first dedicated U. | Known Grok/QMBL issue19 reevaluated numerical ED −3.043101753316443 inside, earlier HF−2.9435 weaker; not a new numerical record. | [Independent exact proof](research/certified-Holstein-P4-weak-strong-full-oscillator-intervals/INDEPENDENT_AUDIT.md) |"
+    ]
+  },
+  {
+    "id": "Holstein/chain_6_P_f1_w1_g1",
+    "sha": "2203bb05eb00f530bfc6ba2f35e94958c8e067b1",
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1,
+      "spinless": true,
+      "N": 1
+    },
+    "boundary": "P",
+    "lower": [
+      "Holstein/chain_6_P_f1_w1_g1,-30893470803/12500000000,-30893470803/12500000000,-2.47147766424,-2.47147766424,1,HOL-P6-FOURIER-ZERO-EXACT-TAIL,\"ready; exact independent full-oscillator precision upgrade, known ED calibration\",Exact finite P6 Holstein full-oscillator precision calibration,7822,2,795ac0333235a38c92f62b8657141b2e59ddbaf8,https://github.com/jjoshua2/open-problems/blob/16d5ff95c91e1f8a324921a4241ce53b19394cb8/CERTIFIED_LOWER_BOUNDS.md#L7822"
+    ],
+    "upper": [
+      "| Holstein/chain_6_P_f1_w1_g1 | -2.471477664238 t total/electron | -2.471477664238 | Full-space exact interval [-2.471477664240,-2.471477664238] via Fourier zero oscillator displacement, relative-frame modulus and positive Schur-tail exact rows, first dedicated U. | Listed numerical ED −2.4714776642382605 inside interval; not novel numerical record. | [Exact author and independent proof](research/certified-Holstein-P6-full-oscillator-intervals/INDEPENDENT_AUDIT.md) |"
+    ]
+  },
+  {
+    "id": "Holstein/chain_6_P_f1_w1_g1.41421",
+    "sha": "66acfa604f05e249be83d4c342102dda6b96bf38",
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1.41421356237,
+      "spinless": true,
+      "N": 1
+    },
+    "boundary": "P",
+    "lower": [
+      "Holstein/chain_6_P_f1_w1_g1.41421,-3000756231017/1000000000000,-3000756231017/1000000000000,-3.000756231017,-3.000756231017,1,HOL-P6-FOURIER-ZERO-EXACT-TAIL,\"ready; exact independent full-oscillator precision upgrade, known ED calibration\",Exact finite P6 Holstein full-oscillator precision calibration,7823,2,795ac0333235a38c92f62b8657141b2e59ddbaf8,https://github.com/jjoshua2/open-problems/blob/16d5ff95c91e1f8a324921a4241ce53b19394cb8/CERTIFIED_LOWER_BOUNDS.md#L7823"
+    ],
+    "upper": [
+      "| Holstein/chain_6_P_f1_w1_g1.41421 | -3.000756231014 t total/electron | -3.000756231014 | Full-space exact interval [-3.000756231017,-3.000756231014] via Fourier zero oscillator displacement, relative-frame modulus and positive Schur-tail exact rows, first dedicated U. | Listed numerical ED −3.000756231014699 (reevaluated −3.000756231014691) inside interval; not novel numerical record. | [Exact author and independent proof](research/certified-Holstein-P6-full-oscillator-intervals/INDEPENDENT_AUDIT.md) |"
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "actual": {
+    "id": "Holstein/chain_16_P_f1_w1_g1",
+    "sha": "11fd82cf955f61914c65ccc7a851215e6e2353bf",
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1,
+      "spinless": true,
+      "N": 1
+    },
+    "boundary": "P",
+    "lower": [
+      "Holstein/chain_16_P_f1_w1_g1,-617421193781/250000000000,-617421193781/250000000000,-2.469684775124,-2.469684775124,1,HOL-P16-P32-BRIGHT-DARK-TEMPLE,\"ready; exact independent full-oscillator Temple proof, known ED comparison\",Exact finite P16/P32 Holstein full-oscillator Temple precision intervals,7831,2,795ac0333235a38c92f62b8657141b2e59ddbaf8,https://github.com/jjoshua2/open-problems/blob/16d5ff95c91e1f8a324921a4241ce53b19394cb8/CERTIFIED_LOWER_BOUNDS.md#L7831"
+    ],
+    "upper": [
+      "| Holstein/chain_16_P_f1_w1_g1 | -2.469684775113 t total/electron | -2.469684775113 | Full-space exact interval [-2.469684775124,-2.469684775113] via k0 minimum, bright-dark k0 second-eigenvalue pole, full residual Temple and exact physical Rayleigh; first dedicated U, no global excitation gap. | Listed ED −2.46968477 is only eight-decimal display, no σ; not a certified interval or new numerical record. | [Independent exact proof](research/certified-Holstein-P16-P32-full-oscillator-Temple/INDEPENDENT_AUDIT.md) |"
+    ]
+  },
+  "priorGap": "6df2e17eeedf4ab3d1c568b15d2a3fc31324fefb",
+  "priorGapRows": "95d5dc5e1bc1df3c9fc0c392987b62ed7a5ab574",
+  "priorGround": "4ab7091867a84788d493690c5cb3460a6c8b0841",
+  "priorGroundPole": "9065597b53a852134d5c81e471334882b319d3b3",
+  "priorSurvey": "5639c30c7f13b5f62a57c52ca81bd4e958cc9d51",
+  "phase": "7db816b7d8518bb4127b7ab34d28ded6a2f6d347",
+  "q": "5cb4a7ced53cbd3ac19dcfd84cab85bd74025df9"
+}
