@@ -370,3 +370,11 @@ Next live heldouts: N42 M1 streamed full continuum (strict membership of child p
 ## P4 thermal proof targets real eigenstates rather than only spin sector (December 27)
 
 [Independent FULL PASS](research/certified-Holstein-P4-spinful-thermal-two-state/peer/README.md): validated two actual physical states incl uniform-mode vacuum, rest pole plus sorted comparator trace and exact oscillator tails. ≥99% pair population through .023 vs .019 and positive first-state lower across .018–.023, remaining-state odds gain4.49×. Different from mere singlet-sector population; no all-M, unique thermal ensemble outside fixed M0, actual monotonicity or Tc inference.
+
+## Analytic shifted-pole reuse transfers to 3D SC14 global gap (December 27)
+
+[Independent FULL PASS](research/certified-HEG3D-SC14-rs08-analytic-global-gap/independent/README.md): exact old continuum Schur and new finite Aup guard improve .005→.05 Ha for full gap, 10×, no external residual rebuild. Scalar/weighted 100 fails even at primary .05, full exact8×8 matrix positivity succeeds; .1 conservative matrix nonwin. A second distinct geometry and physical constraint validating the analytic reuse theorem, not an inferred physical gap upper.
+
+## O16 thermal max-spin comparison: odds gain but narrow absolute nonwin (December 27)
+
+[Independent FULL PASS](research/certified-Holstein-O16-polarized-thermal/independent/README.md): fixed M0 trace of maximal spin via fully polarized representation, ordered projector-split exact comparator plus full tail. P(S2)≤.01 through .0247 vs .0228, .025 odds gain2.544× but absolute .025 fails. More restrictive empty-endpoint subset gives negligible additional gain. Preserve both material and absolute outcomes; no Tc or actual S0/S1 population.

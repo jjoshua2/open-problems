@@ -1,0 +1,10 @@
+{
+  "kind": "SC14 rs08 analytic pole reuse independent exact PASS",
+  "author": "39e81bb628d7bb154a2c4ae06e5dcc846a742961",
+  "priorIndependent": "b3d491c87e0c51d886ae34e270dd514d5181cead",
+  "priorR5": "24b6fffa19f63342fe3c908b0d8c848874711282",
+  "census": "c30e367b5ade455a5a343b4215757b0bb3876278",
+  "loewner": "e8f9b18e0f2683348e8c96001b2bd803837db71a",
+  "rows": "b1a6cd33f0bb5f01429be3e0ef3340f56a6bd8b1",
+  "note": "95bc055b1a6382222edc5fe9048332bf66d21d43"
+}
