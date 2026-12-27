@@ -1,0 +1,6 @@
+libs/lib_nofast.so init 0
+  walk, one call each: max 9.130850315841599e-07 median 9.364811148770968e-10
+  random, one call each: max 1.7576269328856142e-09 median 1.8346213437325787e-11
+  walk as one batch: max 7.841734372959763e-09 median 3.1384672638523625e-11
+  peak rss MB 299.8671875
+exit 0 peak_rss_kb 307380

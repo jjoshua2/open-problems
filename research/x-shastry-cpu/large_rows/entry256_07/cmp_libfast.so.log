@@ -1,0 +1,6 @@
+./libfast.so init 0
+  walk, one call each: max 3.142740311545822e-06 median 1.3413625765679171e-09
+  random, one call each: max 1.212683287121763e-09 median 1.9056756173085887e-11
+  walk as one batch: max 4.680273946178204e-09 median 3.3153924050566275e-11
+  peak rss MB 321.0859375
+exit 0 peak_rss_kb 329768

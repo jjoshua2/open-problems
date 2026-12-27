@@ -34,7 +34,7 @@ struct Slot {
       else { while (k > 1) { if (!move(u[k - 1], d[k - 1])) return false; k--; } base = value(S, S.lg, S.sg < 0); }
       if (diff(y, x.data(), u, d) != 1) return false; }
     v = near(y, u[0], d[0]); std::copy(y, y + N, last.begin()); vlast = v; return true; }
-  Val get(const int8_t *y) { Val v; if (!eval(y, v)) { load(y); v = base; } return v; }
+  Val get(const int8_t *y) { load(y); return base; }
 };
 static vector<std::unique_ptr<Slot>> slots;
 extern "C" void logpsi(const int8_t *x, int nc, int ns, double *re, double *im) {

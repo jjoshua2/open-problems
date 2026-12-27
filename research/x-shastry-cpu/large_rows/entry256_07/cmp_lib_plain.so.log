@@ -1,0 +1,6 @@
+libs/lib_plain.so init 0
+  walk, one call each: max 1.7224841570850913e-06 median 1.362522539238853e-09
+  random, one call each: max 2.009315380746557e-09 median 1.389821591146756e-11
+  walk as one batch: max 1.48198751048767e-08 median 3.581135388230905e-11
+  peak rss MB 311.375
+exit 0 peak_rss_kb 319508

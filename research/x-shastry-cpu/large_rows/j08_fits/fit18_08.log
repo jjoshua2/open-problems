@@ -2,3 +2,9 @@ ss-18x18-0.8 324 sites 650 parameters {'init': 'neel', 'sym': '1', 'steps': '400
   step 10: E/N -0.29912  var/N 0.1665  acc 0.146  322 s
   step 20: E/N -0.38591  var/N 0.0670  acc 0.138  579 s
   step 30: E/N -0.41615  var/N 0.0398  acc 0.137  849 s
+  step 40: E/N -0.43012  var/N 0.0284  acc 0.136  1745 s
+  step 50: E/N -0.43899  var/N 0.0194  acc 0.136  2165 s
+  step 60: E/N -0.43960  var/N 0.0212  acc 0.136  2560 s
+  step 70: E/N -0.43984  var/N 0.0230  acc 0.136  2916 s
+  step 80: E/N -0.43979  var/N 0.0195  acc 0.136  3256 s
+  step 90: E/N -0.43990  var/N 0.0225  acc 0.135  3622 s

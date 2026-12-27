@@ -1,0 +1,6 @@
+libs/lib_rebuild.so init 0
+  walk, one call each: max 2.7933992896578275e-09 median 2.809485977195436e-11
+  random, one call each: max 1.212683287121763e-09 median 1.9056756173085887e-11
+  walk as one batch: max 4.680273946178204e-09 median 3.3153924050566275e-11
+  peak rss MB 310.5390625
+exit 0 peak_rss_kb 318684
