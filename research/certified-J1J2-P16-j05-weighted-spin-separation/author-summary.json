@@ -1,0 +1,18 @@
+{
+  "L_M1": "-7603000000000",
+  "U_M1": "-7592768213371",
+  "U_ground": "-8457923351394",
+  "gapLower": "854923351394",
+  "width": "10231786629",
+  "scale": "1000000000000",
+  "physicalDimension": 11440,
+  "blocks": 18,
+  "finalEntries": 1745755,
+  "allControls": 66,
+  "allControlEntries": 8333855,
+  "weightedRescues": 12,
+  "ordinaryPasses": 6,
+  "weightedUpdates": 12856,
+  "pureNextPass": 9,
+  "pureNextFail": 3
+}

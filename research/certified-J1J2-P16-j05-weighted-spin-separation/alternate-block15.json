@@ -1,0 +1,65 @@
+{
+  "i": 15,
+  "k": 10,
+  "r": 1,
+  "n": 170,
+  "m": 170,
+  "star": 1,
+  "controls": [
+    {
+      "F": 16,
+      "max": 36268,
+      "entries": 14535,
+      "min": "-936556",
+      "unweighted": false,
+      "weighted": {
+        "pass": false,
+        "min": "-406687966178805304784057887157415821",
+        "maxQ": "1351856589540264851135401196922",
+        "updates": 4319,
+        "sweeps": 26
+      },
+      "pass": false
+    },
+    {
+      "F": 32,
+      "max": 72535,
+      "entries": 14535,
+      "min": "-1226099",
+      "unweighted": false,
+      "weighted": {
+        "pass": false,
+        "min": "-1312048339010711910465065663531",
+        "maxQ": "3040763898551236754026355",
+        "updates": 16958,
+        "sweeps": 100
+      },
+      "pass": false
+    },
+    {
+      "F": 64,
+      "max": 145070,
+      "entries": 14535,
+      "min": "-296485",
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "912992",
+        "maxQ": "1072123",
+        "updates": 33,
+        "sweeps": 5
+      },
+      "pass": true
+    }
+  ],
+  "next": {
+    "F": 128,
+    "max": 290140,
+    "entries": 14535,
+    "min": "6695543",
+    "unweighted": true,
+    "weighted": null,
+    "pass": true
+  },
+  "pass": true
+}

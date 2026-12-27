@@ -1,0 +1,81 @@
+{
+  "i": 11,
+  "k": 5,
+  "r": 1,
+  "n": 340,
+  "m": 680,
+  "star": 4,
+  "controls": [
+    {
+      "F": 16,
+      "max": 26356,
+      "entries": 231540,
+      "min": "-3863946",
+      "unweighted": false,
+      "weighted": {
+        "pass": false,
+        "min": "-317069294947581237145338120707616246",
+        "maxQ": "1052350467637271942413650573180",
+        "updates": 2869,
+        "sweeps": 5
+      },
+      "pass": false
+    },
+    {
+      "F": 32,
+      "max": 52711,
+      "entries": 231540,
+      "min": "-7137135",
+      "unweighted": false,
+      "weighted": {
+        "pass": false,
+        "min": "-1106521734606344190549046867462023049",
+        "maxQ": "1017680458119740977870326561742",
+        "updates": 5786,
+        "sweeps": 9
+      },
+      "pass": false
+    },
+    {
+      "F": 64,
+      "max": 105422,
+      "entries": 231540,
+      "min": "-12371948",
+      "unweighted": false,
+      "weighted": {
+        "pass": false,
+        "min": "-4709224266207553776985854747826143101",
+        "maxQ": "1030958015018144136904553422387",
+        "updates": 12317,
+        "sweeps": 19
+      },
+      "pass": false
+    },
+    {
+      "F": 128,
+      "max": 210845,
+      "entries": 231540,
+      "min": "-15873091",
+      "unweighted": false,
+      "weighted": {
+        "pass": false,
+        "min": "-10791843991668244287894688864211474825",
+        "maxQ": "1016848791856950139334092462449",
+        "updates": 37073,
+        "sweeps": 55
+      },
+      "pass": false
+    },
+    {
+      "F": 256,
+      "max": 421689,
+      "entries": 231540,
+      "min": "1476241",
+      "unweighted": true,
+      "weighted": null,
+      "pass": true
+    }
+  ],
+  "next": null,
+  "pass": true
+}

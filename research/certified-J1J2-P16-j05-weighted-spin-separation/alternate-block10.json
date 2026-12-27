@@ -1,0 +1,95 @@
+{
+  "i": 10,
+  "k": 5,
+  "r": 0,
+  "n": 375,
+  "m": 750,
+  "star": 4,
+  "controls": [
+    {
+      "F": 16,
+      "max": 26356,
+      "entries": 281625,
+      "min": "-4153302",
+      "unweighted": false,
+      "weighted": {
+        "pass": false,
+        "min": "-205451649163326751691732892686283150",
+        "maxQ": "1421958675912790206629735638903",
+        "updates": 2714,
+        "sweeps": 4
+      },
+      "pass": false
+    },
+    {
+      "F": 32,
+      "max": 52711,
+      "entries": 281625,
+      "min": "-7738898",
+      "unweighted": false,
+      "weighted": {
+        "pass": false,
+        "min": "-1092756034974164219860332574497198966",
+        "maxQ": "1636311253344648625520136704729",
+        "updates": 5548,
+        "sweeps": 8
+      },
+      "pass": false
+    },
+    {
+      "F": 64,
+      "max": 105422,
+      "entries": 281625,
+      "min": "-13405696",
+      "unweighted": false,
+      "weighted": {
+        "pass": false,
+        "min": "-2977547533619953428272916069605320430",
+        "maxQ": "1080334137992208380045519826102",
+        "updates": 11393,
+        "sweeps": 16
+      },
+      "pass": false
+    },
+    {
+      "F": 128,
+      "max": 210845,
+      "entries": 281625,
+      "min": "-22334989",
+      "unweighted": false,
+      "weighted": {
+        "pass": false,
+        "min": "-6982600976927240990774863009308528642",
+        "maxQ": "1069877088642463800777296975654",
+        "updates": 29893,
+        "sweeps": 40
+      },
+      "pass": false
+    },
+    {
+      "F": 256,
+      "max": 421689,
+      "entries": 281625,
+      "min": "-28503286",
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "532241",
+        "maxQ": "1923982",
+        "updates": 921,
+        "sweeps": 9
+      },
+      "pass": true
+    }
+  ],
+  "next": {
+    "F": 512,
+    "max": 843378,
+    "entries": 281625,
+    "min": "10888615",
+    "unweighted": true,
+    "weighted": null,
+    "pass": true
+  },
+  "pass": true
+}

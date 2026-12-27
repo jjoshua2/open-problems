@@ -1,0 +1,858 @@
+{
+  "kind": "J1J2 .5 coarse weighted residual prereg",
+  "preregister": "1f032cd373203394ed1b9db9a3e1219539631a51",
+  "source": "1ff73f41356f5c219b2a0cd36ac0d89149e4df12",
+  "code": "7ea0e0b4511481193827f366d35b6f5a1cff0e6f",
+  "q": "0f07e91e009c50efc2326ae0075459865f855535",
+  "rows": [
+    {
+      "i": 0,
+      "sha": "468ff94cf49024e9a0933c8914e9c31d4464bc88",
+      "n": 225,
+      "m": 225,
+      "pass": true,
+      "controls": [
+        {
+          "F": 16,
+          "min": "-1364043",
+          "entries": 25425,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-307558119724345647886144828491009993",
+            "updates": 3734,
+            "sweeps": 17,
+            "maxQ": "1125168370534732051401821193547"
+          }
+        },
+        {
+          "F": 32,
+          "min": "-2061804",
+          "entries": 25425,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-771054811346839232005511301532246649",
+            "updates": 9955,
+            "sweeps": 45,
+            "maxQ": "1210895684013787352692248112521"
+          }
+        },
+        {
+          "F": 64,
+          "min": "-3074100",
+          "entries": 25425,
+          "unweighted": false,
+          "weighted": {
+            "pass": true,
+            "min": "34698",
+            "updates": 605,
+            "sweeps": 11,
+            "maxQ": "2725014"
+          }
+        }
+      ]
+    },
+    {
+      "i": 1,
+      "sha": "429508f3fb8a1b87f7a289bcc573244bdb4907ad",
+      "n": 170,
+      "m": 170,
+      "pass": true,
+      "controls": [
+        {
+          "F": 16,
+          "min": "-926072",
+          "entries": 14535,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-268174825896722248378606504262173630",
+            "updates": 4354,
+            "sweeps": 26,
+            "maxQ": "1105065512167657409545066178670"
+          }
+        },
+        {
+          "F": 32,
+          "min": "-1283373",
+          "entries": 14535,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-130068396353712636384838371330",
+            "updates": 16953,
+            "sweeps": 100,
+            "maxQ": "322441718459632333846494"
+          }
+        },
+        {
+          "F": 64,
+          "min": "-323375",
+          "entries": 14535,
+          "unweighted": false,
+          "weighted": {
+            "pass": true,
+            "min": "88416",
+            "updates": 27,
+            "sweeps": 4,
+            "maxQ": "1079044"
+          }
+        }
+      ]
+    },
+    {
+      "i": 2,
+      "sha": "6a688e5085c72b5ba981bc801acc16639c35c8a7",
+      "n": 170,
+      "m": 170,
+      "pass": true,
+      "controls": [
+        {
+          "F": 16,
+          "min": "-895423",
+          "entries": 14535,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-330921232552652163045422866737514698",
+            "updates": 4818,
+            "sweeps": 29,
+            "maxQ": "1128135958363036735430246383216"
+          }
+        },
+        {
+          "F": 32,
+          "min": "-1231016",
+          "entries": 14535,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-563737550994790852538641",
+            "updates": 16951,
+            "sweeps": 100,
+            "maxQ": "2005927797960649808"
+          }
+        },
+        {
+          "F": 64,
+          "min": "-517515",
+          "entries": 14535,
+          "unweighted": false,
+          "weighted": {
+            "pass": true,
+            "min": "593",
+            "updates": 6,
+            "sweeps": 3,
+            "maxQ": "1123639"
+          }
+        }
+      ]
+    },
+    {
+      "i": 3,
+      "sha": "f3954a2263947b4ec25c079675144492ae4ce98d",
+      "n": 150,
+      "m": 150,
+      "pass": true,
+      "controls": [
+        {
+          "F": 16,
+          "min": "-770643",
+          "entries": 11325,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-237051239914109962195069651673190996",
+            "updates": 5023,
+            "sweeps": 34,
+            "maxQ": "1000264390757997140222206391358"
+          }
+        },
+        {
+          "F": 32,
+          "min": "-907191",
+          "entries": 11325,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-59771713766",
+            "updates": 14277,
+            "sweeps": 100,
+            "maxQ": "6520313"
+          }
+        },
+        {
+          "F": 64,
+          "min": "202349",
+          "entries": 11325,
+          "unweighted": true,
+          "weighted": null
+        }
+      ]
+    },
+    {
+      "i": 4,
+      "sha": "91a4bf19fb86db0c937cce5db66ef7ac886636e9",
+      "n": 395,
+      "m": 790,
+      "pass": false,
+      "controls": [
+        {
+          "F": 16,
+          "min": "-4379429",
+          "entries": 312445,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-173501852892389415327389993812656712",
+            "updates": 2663,
+            "sweeps": 4,
+            "maxQ": "1122096421469447779103035370388"
+          }
+        },
+        {
+          "F": 32,
+          "min": "-8169250",
+          "entries": 312445,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-676635587839594340470070483142423883",
+            "updates": 5379,
+            "sweeps": 7,
+            "maxQ": "1008780093753217715178594383967"
+          }
+        },
+        {
+          "F": 64,
+          "min": "-14538231",
+          "entries": 312445,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-2799444089849301892019501245366336055",
+            "updates": 11294,
+            "sweeps": 15,
+            "maxQ": "1129095038690634221670024071811"
+          }
+        }
+      ]
+    },
+    {
+      "i": 5,
+      "sha": "885c87fa80d0dd7f89dd24e382af3611bd632d2c",
+      "n": 320,
+      "m": 640,
+      "pass": false,
+      "controls": [
+        {
+          "F": 16,
+          "min": "-3508892",
+          "entries": 205120,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-305034346347321735877586625220200742",
+            "updates": 2912,
+            "sweeps": 5,
+            "maxQ": "1003752603970484882228273307864"
+          }
+        },
+        {
+          "F": 32,
+          "min": "-6719091",
+          "entries": 205120,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-1155122275658149364182473994540461939",
+            "updates": 5965,
+            "sweeps": 10,
+            "maxQ": "1032492141998647629903648310227"
+          }
+        },
+        {
+          "F": 64,
+          "min": "-10731048",
+          "entries": 205120,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-4460927759985891766653082259614908721",
+            "updates": 12915,
+            "sweeps": 21,
+            "maxQ": "1005945218496532215164774061582"
+          }
+        }
+      ]
+    },
+    {
+      "i": 6,
+      "sha": "af6c2585367e85916f30dd845a5a30a2e2176801",
+      "n": 225,
+      "m": 225,
+      "pass": true,
+      "controls": [
+        {
+          "F": 16,
+          "min": "-1264240",
+          "entries": 25425,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-169014315505565715801818464045981911",
+            "updates": 3737,
+            "sweeps": 17,
+            "maxQ": "1074908279302778439154811811592"
+          }
+        },
+        {
+          "F": 32,
+          "min": "-1889387",
+          "entries": 25425,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-518554459795170678079327224721566701",
+            "updates": 10101,
+            "sweeps": 45,
+            "maxQ": "1105143027020153118981108133167"
+          }
+        },
+        {
+          "F": 64,
+          "min": "-2769756",
+          "entries": 25425,
+          "unweighted": false,
+          "weighted": {
+            "pass": true,
+            "min": "38988",
+            "updates": 586,
+            "sweeps": 12,
+            "maxQ": "2593340"
+          }
+        }
+      ]
+    },
+    {
+      "i": 7,
+      "sha": "f1d0ebe2b0302bdbbd7327ecf00a3a4ca379d87e",
+      "n": 170,
+      "m": 170,
+      "pass": true,
+      "controls": [
+        {
+          "F": 16,
+          "min": "-948003",
+          "entries": 14535,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-255404425711738263539982162414729110",
+            "updates": 4200,
+            "sweeps": 25,
+            "maxQ": "1045512991005173922349677624989"
+          }
+        },
+        {
+          "F": 32,
+          "min": "-1327723",
+          "entries": 14535,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-10035799293310865991826332463199",
+            "updates": 16960,
+            "sweeps": 100,
+            "maxQ": "23918223255306889991440057"
+          }
+        },
+        {
+          "F": 64,
+          "min": "-737702",
+          "entries": 14535,
+          "unweighted": false,
+          "weighted": {
+            "pass": true,
+            "min": "344747",
+            "updates": 35,
+            "sweeps": 5,
+            "maxQ": "1176722"
+          }
+        }
+      ]
+    },
+    {
+      "i": 8,
+      "sha": "df60dc6453c147105681f1fb014c3b1a80845b5e",
+      "n": 170,
+      "m": 170,
+      "pass": true,
+      "controls": [
+        {
+          "F": 16,
+          "min": "-887025",
+          "entries": 14535,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-373456383906480093732919385896101908",
+            "updates": 4696,
+            "sweeps": 28,
+            "maxQ": "1416430292556249684194473729008"
+          }
+        },
+        {
+          "F": 32,
+          "min": "-1251763",
+          "entries": 14535,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-1515780722206920115212365",
+            "updates": 16940,
+            "sweeps": 100,
+            "maxQ": "4552985718049662764"
+          }
+        },
+        {
+          "F": 64,
+          "min": "-381992",
+          "entries": 14535,
+          "unweighted": false,
+          "weighted": {
+            "pass": true,
+            "min": "431841",
+            "updates": 13,
+            "sweeps": 4,
+            "maxQ": "1092953"
+          }
+        }
+      ]
+    },
+    {
+      "i": 9,
+      "sha": "41325685e9c47c74262be77fd135c2fcd19f75d9",
+      "n": 150,
+      "m": 150,
+      "pass": true,
+      "controls": [
+        {
+          "F": 16,
+          "min": "-783352",
+          "entries": 11325,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-410203311993195971412306424892846271",
+            "updates": 5283,
+            "sweeps": 36,
+            "maxQ": "1596919694187899900707249452943"
+          }
+        },
+        {
+          "F": 32,
+          "min": "-1130257",
+          "entries": 11325,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-471634060659",
+            "updates": 14571,
+            "sweeps": 100,
+            "maxQ": "21982320"
+          }
+        },
+        {
+          "F": 64,
+          "min": "178369",
+          "entries": 11325,
+          "unweighted": true,
+          "weighted": null
+        }
+      ]
+    },
+    {
+      "i": 10,
+      "sha": "5d4ba58b3dd9a9ff2d188469cff6b5cb7c0de15b",
+      "n": 375,
+      "m": 750,
+      "pass": false,
+      "controls": [
+        {
+          "F": 16,
+          "min": "-4153302",
+          "entries": 281625,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-205451649163326751691732892686283150",
+            "updates": 2714,
+            "sweeps": 4,
+            "maxQ": "1421958675912790206629735638903"
+          }
+        },
+        {
+          "F": 32,
+          "min": "-7738898",
+          "entries": 281625,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-1092756034974164219860332574497198966",
+            "updates": 5548,
+            "sweeps": 8,
+            "maxQ": "1636311253344648625520136704729"
+          }
+        },
+        {
+          "F": 64,
+          "min": "-13405696",
+          "entries": 281625,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-2977547533619953428272916069605320430",
+            "updates": 11393,
+            "sweeps": 16,
+            "maxQ": "1080334137992208380045519826102"
+          }
+        }
+      ]
+    },
+    {
+      "i": 11,
+      "sha": "772d3b95df8bf5f0060c9bb84f26442f1054a66f",
+      "n": 340,
+      "m": 680,
+      "pass": false,
+      "controls": [
+        {
+          "F": 16,
+          "min": "-3863946",
+          "entries": 231540,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-317069294947581237145338120707616246",
+            "updates": 2869,
+            "sweeps": 5,
+            "maxQ": "1052350467637271942413650573180"
+          }
+        },
+        {
+          "F": 32,
+          "min": "-7137135",
+          "entries": 231540,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-1106521734606344190549046867462023049",
+            "updates": 5786,
+            "sweeps": 9,
+            "maxQ": "1017680458119740977870326561742"
+          }
+        },
+        {
+          "F": 64,
+          "min": "-12371948",
+          "entries": 231540,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-4709224266207553776985854747826143101",
+            "updates": 12317,
+            "sweeps": 19,
+            "maxQ": "1030958015018144136904553422387"
+          }
+        }
+      ]
+    },
+    {
+      "i": 12,
+      "sha": "5763014fb5107445ae38c90c8ecc4a33ea765bb5",
+      "n": 395,
+      "m": 790,
+      "pass": false,
+      "controls": [
+        {
+          "F": 16,
+          "min": "-4039354",
+          "entries": 312445,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-198320900054142087795086615856504632",
+            "updates": 2842,
+            "sweeps": 4,
+            "maxQ": "1208063357293692502288609235106"
+          }
+        },
+        {
+          "F": 32,
+          "min": "-7604270",
+          "entries": 312445,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-1012965365707527485869296914228341737",
+            "updates": 5908,
+            "sweeps": 8,
+            "maxQ": "1566093787884190651231593839054"
+          }
+        },
+        {
+          "F": 64,
+          "min": "-12844053",
+          "entries": 312445,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-2610274303499807813966404524918045368",
+            "updates": 12603,
+            "sweeps": 16,
+            "maxQ": "1195818383223439175969709738624"
+          }
+        }
+      ]
+    },
+    {
+      "i": 13,
+      "sha": "90cbadc1d0e0a99b3e65f069f1ed057e74c820b5",
+      "n": 320,
+      "m": 640,
+      "pass": false,
+      "controls": [
+        {
+          "F": 16,
+          "min": "-3334574",
+          "entries": 205120,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-330460880040036752388687846452221361",
+            "updates": 2923,
+            "sweeps": 5,
+            "maxQ": "1080443439473459505427652900550"
+          }
+        },
+        {
+          "F": 32,
+          "min": "-6382217",
+          "entries": 205120,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-1191348876181849984425948434003776539",
+            "updates": 6114,
+            "sweeps": 10,
+            "maxQ": "1031344317009859288498823484006"
+          }
+        },
+        {
+          "F": 64,
+          "min": "-10323299",
+          "entries": 205120,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-4136061131357804002766639757423084475",
+            "updates": 13696,
+            "sweeps": 22,
+            "maxQ": "1003761283736369639456052955409"
+          }
+        }
+      ]
+    },
+    {
+      "i": 14,
+      "sha": "13f6920419efc2b53ddbf8958ec7e8e5a188c90a",
+      "n": 225,
+      "m": 225,
+      "pass": true,
+      "controls": [
+        {
+          "F": 16,
+          "min": "-1224331",
+          "entries": 25425,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-358178692565358523090609297167357497",
+            "updates": 3803,
+            "sweeps": 17,
+            "maxQ": "1129200067026929522625917093427"
+          }
+        },
+        {
+          "F": 32,
+          "min": "-2017356",
+          "entries": 25425,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-630708589672544815037873677424770127",
+            "updates": 10100,
+            "sweeps": 45,
+            "maxQ": "1084956089475939126021418545115"
+          }
+        },
+        {
+          "F": 64,
+          "min": "-3244839",
+          "entries": 25425,
+          "unweighted": false,
+          "weighted": {
+            "pass": true,
+            "min": "172077",
+            "updates": 576,
+            "sweeps": 11,
+            "maxQ": "2871502"
+          }
+        }
+      ]
+    },
+    {
+      "i": 15,
+      "sha": "b8d87454ae4d0e9fbacaf4c6d425a63cb2466a84",
+      "n": 170,
+      "m": 170,
+      "pass": true,
+      "controls": [
+        {
+          "F": 16,
+          "min": "-936556",
+          "entries": 14535,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-406687966178805304784057887157415821",
+            "updates": 4319,
+            "sweeps": 26,
+            "maxQ": "1351856589540264851135401196922"
+          }
+        },
+        {
+          "F": 32,
+          "min": "-1226099",
+          "entries": 14535,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-1312048339010711910465065663531",
+            "updates": 16958,
+            "sweeps": 100,
+            "maxQ": "3040763898551236754026355"
+          }
+        },
+        {
+          "F": 64,
+          "min": "-296485",
+          "entries": 14535,
+          "unweighted": false,
+          "weighted": {
+            "pass": true,
+            "min": "912992",
+            "updates": 33,
+            "sweeps": 5,
+            "maxQ": "1072123"
+          }
+        }
+      ]
+    },
+    {
+      "i": 16,
+      "sha": "0301be3982282e0728e8a1c1cc2f96058b328d09",
+      "n": 170,
+      "m": 170,
+      "pass": true,
+      "controls": [
+        {
+          "F": 16,
+          "min": "-918777",
+          "entries": 14535,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-345742385749061780614463347109023991",
+            "updates": 4634,
+            "sweeps": 28,
+            "maxQ": "1351357521148989761659042022837"
+          }
+        },
+        {
+          "F": 32,
+          "min": "-1228480",
+          "entries": 14535,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-20087869821485429439670307",
+            "updates": 16945,
+            "sweeps": 100,
+            "maxQ": "61629564214693421139"
+          }
+        },
+        {
+          "F": 64,
+          "min": "-249673",
+          "entries": 14535,
+          "unweighted": false,
+          "weighted": {
+            "pass": true,
+            "min": "1710409",
+            "updates": 15,
+            "sweeps": 4,
+            "maxQ": "1060674"
+          }
+        }
+      ]
+    },
+    {
+      "i": 17,
+      "sha": "778e5ee62964b68dff5fa8fee65cdbafe0011db3",
+      "n": 150,
+      "m": 150,
+      "pass": true,
+      "controls": [
+        {
+          "F": 16,
+          "min": "-832785",
+          "entries": 11325,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-264901123186602034355743543922107900",
+            "updates": 4921,
+            "sweeps": 33,
+            "maxQ": "1230383705139044636646776000504"
+          }
+        },
+        {
+          "F": 32,
+          "min": "-956588",
+          "entries": 11325,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-33464486164",
+            "updates": 14261,
+            "sweeps": 100,
+            "maxQ": "5481982"
+          }
+        },
+        {
+          "F": 64,
+          "min": "406132",
+          "entries": 11325,
+          "unweighted": true,
+          "weighted": null
+        }
+      ]
+    }
+  ],
+  "coarsePass": 12,
+  "coarseFail": 6,
+  "cut": -7603
+}

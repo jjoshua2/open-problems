@@ -141,3 +141,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## Weighted residual precision transfer succeeds at actual J1J2 .55 heldout (December 27)
 
 [Independent FULL PASS](research/certified-J1J2-P16-j055-weighted-spin-separation/independent/INDEPENDENT_AUDIT.md): fixed F64/F256 exact precision, all36 M1/M2 symmetry blocks pass without escalation, 25 weighted-only rescues/11 direct passes. Actual ground S0, lowest nonzero spin S1 now distinguished from S≥2 by .050211957736 J, spin excitation gap≥.987513082233 J. 2,597,619 independent residual entries and exact pure trial spin. No first global excitation vs singlet competitors yet, no universal precision/timing claim.
+
+## Weighted absolute residual precision rescue at frustrated J1J2 .5 (December 27)
+
+[Independent FULL PASS](research/certified-J1J2-P16-j05-weighted-spin-separation/INDEPENDENT.md): exact M1 full symmetry certificate with 12 weighted-only rescued blocks, 6 ordinary, and retained lower-precision/next-unweighted nonwins; ground S0 and all S≥1 separated≥.854923351394 J. Exact separate pure S1 trial brackets S1 and nonzero-spin infimum with .010231786629 width, not actual equality/full first excitation. Distinct sign-frustrated spin model transfer of diagonal weighting, no universal time claim.
