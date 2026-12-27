@@ -1,0 +1,72 @@
+[
+  {
+    "path": "fast/kernels/par.py",
+    "sha256": "24cb83bc4cdfd461f9c93c6ae4040663f1e40415e9d39b69d0e1ffcc5d138b28",
+    "commit": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+    "source": "research/fast-heg/kernels/par.py"
+  },
+  {
+    "path": "fast/kernels/parmodes.py",
+    "sha256": "443f9cad8a36e0eb4c339677714ab315f13140e3ee06156008a05c768c42592f",
+    "commit": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+    "source": "research/fast-heg/kernels/parmodes.py"
+  },
+  {
+    "path": "fast/kernels/modes3d.cpp",
+    "sha256": "973eaa6f324b916394c7c989048b091fb312965ba362ec10a66bb3120cb0e116",
+    "commit": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+    "source": "research/fast-heg/kernels/modes3d.cpp"
+  },
+  {
+    "path": "fast/kernels/hv.hpp",
+    "sha256": "3306ef585fa2fee822aa3615b532c842b6202a16ef64c16e6fbc0fc3cc4d5d2a",
+    "commit": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+    "source": "research/fast-heg/kernels/hv.hpp"
+  },
+  {
+    "path": "fast/kernels/drive.hpp",
+    "sha256": "e4320b58b9087199b259fe26c1c207ee7bb366c7e5ec72b11ada6c16170c9ca8",
+    "commit": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+    "source": "research/fast-heg/kernels/drive.hpp"
+  },
+  {
+    "path": "fast/kernels/sjb2d.cpp",
+    "sha256": "94509c484ca7632ed5f6b92f5448941c469dcdb5d23479f0d6bc0d005ea948d6",
+    "commit": "ea71ce1ace96bb6ca8702ebbed02cd8bf25f66d9",
+    "source": "research/fast-heg/kernels/sjb2d.cpp"
+  },
+  {
+    "path": "39/state.py",
+    "sha256": "0a550cabaf710bfa0c143a06fbcbc1ce41919ed92eb5d995a9c5d70ad4c72b83",
+    "commit": "054dba7cad4332cb6e9668a8f1366adbdc4c3e68",
+    "source": "research/heg2d-refit-21p40-muse/state.py"
+  },
+  {
+    "path": "39/params.npz",
+    "sha256": "c66b5f4bf509cf570346433c9820421f4e29cfb898f08f67ae1f9022968e3a94",
+    "commit": "054dba7cad4332cb6e9668a8f1366adbdc4c3e68",
+    "source": "research/heg2d-refit-21p40-muse/params.npz"
+  },
+  {
+    "path": "39/qmbl.json",
+    "sha256": "4f8e8c5037a67ab57bf49daa86037ebef6873b457f67b8e8a5e7ff425c10f2d6",
+    "url": "https://qmbl.org/api/i/HEG2D/square_21_P_21_0_40.json"
+  },
+  {
+    "path": "51/state.py",
+    "sha256": "2c1fcb182196e1e482e865620157895e7946731906a55af6ded4f195f2540ca1",
+    "commit": "bf9afddf8ae4546f84b9b05306a7fc789b2e86bd",
+    "source": "qmbl-heg3d-beyond-modes/state.py"
+  },
+  {
+    "path": "51/params.npz",
+    "sha256": "b8724732e5c92b88d6f43679e9be127ac74e4df1d0433131996437cbe23f8978",
+    "commit": "bf9afddf8ae4546f84b9b05306a7fc789b2e86bd",
+    "source": "qmbl-heg3d-beyond-modes/states/sc_14_P_7_7_40/params.npz"
+  },
+  {
+    "path": "51/qmbl.json",
+    "sha256": "a256123a0b003506fccf34d4aa0baa18c906f40cbe4af12ba1d927c445c754a3",
+    "url": "https://qmbl.org/api/i/HEG3D/sc_14_P_7_7_40.json"
+  }
+]
