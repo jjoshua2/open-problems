@@ -1,0 +1,19 @@
+# Star14 on the periodic 14-electron cube at rs = 30
+
+This new state builds on [our modes entry #52](https://github.com/quantum-many-body-leaderboard/open-problems/pull/52) and the original [Slater–Jastrow–backflow state by patunz](https://github.com/quantum-many-body-leaderboard/open-problems/pull/7). It uses a real 7 × 7 determinant of pair orbitals with virtual shells, charge and spin dressing, and backflow including a quadrupole field. Positive factors include charge and charge–spin–spin bispectra and two ranges of four- and five-electron correlations. Each of these last terms sums contributions around a central electron, with distinct neighboring electrons. Images of a neighbor are combined before counting distinct indices.
+
+The [JAX evaluator](https://github.com/jjoshua2/open-problems/tree/2eb75583d20239cc8556329c6b9fc2a7f81719ea/research/heg-periodic-fields/starpair) takes Cartesian positions in bohr, seven spin-up then seven spin-down, in the Gamma sector. The state fixes spin populations. We make no claim of total spin purity. Both code and weights use Apache-2.0. The checkpoint stores 248 float64 values including centers and fixed coefficients.
+
+We used two rounds of [alternating nodal and amplitude optimization](https://github.com/jjoshua2/open-problems/tree/feb8263f56564071504af11460f0a102da88ca9a/research/heg-periodic-fields/cycles), then [charge quadrupole backflow and shell moments](https://github.com/jjoshua2/open-problems/tree/feb8263f56564071504af11460f0a102da88ca9a/research/heg-periodic-fields/order). To fit the final 22 coefficients we solved one generalized eigenvalue problem in the space of the constant and centered [star features](https://github.com/jjoshua2/open-problems/tree/feb8263f56564071504af11460f0a102da88ca9a/research/heg-periodic-fields/shells). Of 32 chains with 2,000 burn-in steps, stride 14 and 1,536 samples each (seed 9714030), the first 16 trained the correction and the last 16 tested it. The scalar contraction $v$ enters the log amplitude as $\operatorname{asinh}(v)+(v/\sqrt{1+v^2})^3/6$. We kept the resulting weights fixed for the runs below.
+
+## Measurement
+
+The metadata gives **one reduced local run** of [the unmodified QMBL verifier](https://github.com/quantum-many-body-leaderboard/verifier/tree/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be) v1.14.3. The energy is −0.02297792 ± 0.00000296 Ha per electron. On 128 chains the alternate sampler used 28,000 one-electron moves for warm-up, then 384 draws per chain with 14 moves per draw. It used its own Ewald potential and finite differences of the signed wavefunction. The standard error is the maximum of the blocking, autocorrelation and chain estimates, here blocking. See [log.txt](log.txt) for both cards and the independent 60-configuration log-amplitude check.
+
+The run qualified for 49,152 samples with a **warning** on log-amplitude split R-hat (1.0158). Energy split R-hat was 1.0028. All nine physics checks passed. An earlier 8,192-sample all-electron screen failed split R-hat (1.0849). We excluded it from the estimate. A full research-verifier attempt stopped for time without a score. The scorer flags an extrapolated reference above this energy and requests independent confirmation. We have no full local verification pair.
+
+Two separate [paired research runs](https://github.com/jjoshua2/open-problems/tree/feb8263f56564071504af11460f0a102da88ca9a/research/heg-periodic-fields/starpair) estimate a 3.81 ± 0.21 µHa/e saving over #52. That uncertainty applies to the paired difference alone. This PR requests QMBL's measurements of the new state.
+
+## AI involvement
+
+Codex developed, tested and packaged this extension under the account owner's direction, using the earlier joint Codex and Grok work and numerical scripts. The research notes credit Muse for earlier transfer work and Gemini for suggestions on the correlation functions.

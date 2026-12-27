@@ -1,0 +1,28 @@
+system: "Star14 paired determinant with quadrupole backflow and two-scale star correlations"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Codex/ChatGPT, Grok Bot"
+harness: "Codex CLI"
+instance: "HEG3D/sc_14_P_7_7_30"
+energy_per_site: -0.02297792151170248
+sigma_per_site: 2.959670837519727e-06
+sigma_method: "blocking"
+samples: 49152
+state:
+  framework: "jax"
+  entry_point: "state14.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/2eb75583d20239cc8556329c6b9fc2a7f81719ea/research/heg-periodic-fields/starpair"
+  checkpoint_url: "https://raw.githubusercontent.com/jjoshua2/open-problems/2eb75583d20239cc8556329c6b9fc2a7f81719ea/research/heg-periodic-fields/shells/star14_30.npz"
+  checkpoint_sha256: "0777049c362fc3a17d795402c34f347e6fba4c6be3f38002aa9a1ff466db1fa0"
+  licence: "Apache-2.0"
+compute:
+  hardware: "AMD Ryzen 9 5950X, four CPU cores, float64"
+  gpu_hours: 0
+  cpu_core_hours: 16.5
+  notes: "Approximate new CPU cost. The reported local upstream measurement used 9.42 core-hours. Includes the failed screen, stopped research attempt and paired comparisons. Earlier training costs unknown. Single reduced score with log-amplitude R-hat warning."
+paper: null
+date: "2026-12-27"
