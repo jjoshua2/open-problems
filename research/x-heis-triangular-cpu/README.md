@@ -82,3 +82,31 @@ Next-nearest hopping t2 added to the Dirac hopping on 100_O made the energy wors
 The same minSR fit on triangular_196_O peaked at about 1.21 GB RSS and was stopped after 7 steps (about -0.499). A subspace test on small clusters was stopped because it reached about 1.7 GB RSS.
 
 No row beaten. Nothing packaged. No verifier run.
+
+## 120-degree pivot, 2026-12-27 01:10 ET
+
+Periodic listed values (S.S per site, best variational row in the QMBL data): 108_P -0.553150 (GCNN), 144_P -0.551477 (ResNet), 300_P -0.551691 (ViT), 324_P -0.551703 (ViT), 576_P -0.551602 (ViT), 768_P -0.551553 (ViT), 900_P -0.551528 (ViT), 1200_P -0.551528 (ViT), 1728_P -0.551525 (ViT), 1764_P -0.551429 (ViT). No open upstream PR and no other claim covers Heisenberg/triangular rows.
+
+Exact checks of the 120-degree phase times a distance-shell spin Jastrow (p120/small120.py):
+
+| cluster | exact | phase only | + Jastrow | L1 | L2 |
+|---|---:|---:|---:|---:|---:|
+| 3x4 periodic | -0.577568 | -0.375000 | -0.448907 | -0.503910 | -0.544175 |
+| 3x4 open | -0.472722 | -0.304924 | -0.389126 | -0.417532 | -0.440327 |
+| 4x4 periodic | -0.534720 | -0.225000 | -0.323869 | -0.393280 | -0.432933 |
+| 4x4 open | -0.481853 | -0.309375 | -0.403205 | -0.427811 | -0.445073 |
+
+4x4 clusters do not have three equal sublattices, which hurts the 120-degree phase there. Even on 3x4 the 120-degree Jastrow state is well above the Dirac determinant (3x4 open Dirac -0.465595, 3x4 periodic Dirac -0.505398).
+
+Larger clusters, earlier C++ 120-degree phase times Jastrow code, SR optimized:
+- 6x6 periodic: base -0.5137, best reweighted polynomial factor -0.5216. Exact about -0.5604.
+- 10x10 open: base -0.4418, best reweighted polynomial factor -0.4616. Listed -0.51477. Dirac on the same row is -0.4931.
+
+Dirac determinant times the 120-degree phase is poor on every small cluster tested (best -0.3608 on 3x4 periodic, -0.1559 on 3x4 open).
+
+Coplanar 120-degree field in a BdG state, evaluated as a Pfaffian (p120/coplanar.py). The Pfaffian does not reproduce the Dirac determinant when the field is zero (3x4 periodic -0.4924 versus -0.5054), so treat these numbers as this implementation only:
+- 4x4 open: best -0.4725, with two Lanczos steps -0.4812, the same as Dirac plus two Lanczos steps (-0.481161).
+- 3x4 open: best -0.4663, two Lanczos steps -0.4723, the same as Dirac.
+- 3x4 periodic: best -0.4648, worse than Dirac -0.5054.
+
+Conclusion: neither the 120-degree Jastrow state nor this coplanar Pfaffian beats the optimized projected pair state plus Lanczos on the open rows (about -0.508 on 100_O, listed -0.51477). No row beaten, nothing packaged, no verifier run.

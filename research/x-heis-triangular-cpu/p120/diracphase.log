@@ -1,0 +1,24 @@
+== 3 4 P N 12 exact -0.577568 dim 924 sub [4 4 4]
+  E -0.505398 gauge pi ax 1 ay -1 marsh 1 phase 0  L1 -0.530088 L2 -0.540275 norm 1.255e-03
+  E -0.490658 gauge 0 ax 1 ay -1 marsh 1 phase 0  L1 -0.531378 L2 -0.540539 norm 3.481e-03
+  E -0.488286 gauge pi ax -1 ay -1 marsh 1 phase 0  L1 -0.533167 L2 -0.543573 norm 1.013e-03
+  E -0.486571 gauge pi ax -1 ay 1 marsh 1 phase 0  L1 -0.549708 L2 -0.566429 norm 1.382e-03
+  E -0.430121 gauge pi ax 1 ay 1 marsh 1 phase 0  L1 -0.498681 L2 -0.523874 norm 1.184e-03
+== 3 4 O N 12 exact -0.472722 dim 924 sub [4 4 4]
+  E -0.465595 gauge pi ax 1 ay 1 marsh 1 phase 0  L1 -0.471877 L2 -0.472485 norm 1.050e-03
+  E -0.465595 gauge pi ax 1 ay -1 marsh 1 phase 0  L1 -0.471877 L2 -0.472485 norm 1.050e-03
+  E -0.465595 gauge pi ax -1 ay 1 marsh 1 phase 0  L1 -0.471877 L2 -0.472485 norm 1.050e-03
+  E -0.465595 gauge pi ax -1 ay -1 marsh 1 phase 0  L1 -0.471877 L2 -0.472485 norm 1.050e-03
+  E -0.356551 gauge 0 ax 1 ay 1 marsh 1 phase 0  L1 -0.390944 L2 -0.401703 norm 1.096e-03
+== 4 4 O N 16 exact -0.481853 dim 12870 sub [6 5 5]
+  E -0.471862 gauge pi ax 1 ay 1 marsh 1 phase 0  L1 -0.480004 L2 -0.481161 norm 6.579e-05
+  E -0.471862 gauge pi ax 1 ay -1 marsh 1 phase 0  L1 -0.480004 L2 -0.481161 norm 6.579e-05
+  E -0.471862 gauge pi ax -1 ay 1 marsh 1 phase 0  L1 -0.480004 L2 -0.481161 norm 6.579e-05
+  E -0.471862 gauge pi ax -1 ay -1 marsh 1 phase 0  L1 -0.480004 L2 -0.481161 norm 6.579e-05
+  E -0.328511 gauge 0 ax 1 ay 1 marsh 1 phase 0  L1 -0.367718 L2 -0.386250 norm 6.557e-05
+== 6 3 P N 18 exact -0.581108 dim 48620 sub [6 6 6]
+  E -0.541335 gauge pi ax -1 ay 1 marsh 1 phase 0  L1 -0.561353 L2 -0.569386 norm 3.495e-05
+  E -0.541335 gauge pi ax 1 ay 1 marsh 1 phase 0  L1 -0.561353 L2 -0.569386 norm 3.495e-05
+  E -0.541335 gauge pi ax -1 ay -1 marsh 1 phase 0  L1 -0.561353 L2 -0.569386 norm 3.495e-05
+  E -0.541335 gauge pi ax 1 ay -1 marsh 1 phase 0  L1 -0.561353 L2 -0.569386 norm 3.495e-05
+  E -0.387833 gauge 0 ax -1 ay -1 marsh 1 phase 0  L1 -0.455309 L2 -0.492273 norm 2.859e-05

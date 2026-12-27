@@ -1,0 +1,20 @@
+== 3 4 P exact -0.577568 shells 3 sub counts [4 4 4]
+  phase 1.0  bare -0.375000  +jastrow -0.448907  L1 -0.503910  L2 -0.544175
+  phase -1.0  bare -0.375000  +jastrow -0.448907  L1 -0.503910  L2 -0.544175
+/workspace/x_heis_triangular/p120/small120.py:25: RuntimeWarning: invalid value encountered in scalar divide
+  return (np.vdot(psi, Hd @ psi) / np.vdot(psi, psi)).real / N
+/workspace/hubbard/venv/lib/python3.13/site-packages/scipy/optimize/_optimize.py:870: RuntimeWarning: invalid value encountered in subtract
+  np.max(np.abs(fsim[0] - fsim[1:])) <= fatol):
+  phase 0.5  bare 0.125000  +jastrow -inf  L1 -0.366297  L2 -0.414258
+== 3 4 O exact -0.472722 shells 8 sub counts [4 4 4]
+  phase 1.0  bare -0.304924  +jastrow -0.389126  L1 -0.417532  L2 -0.440327
+  phase -1.0  bare -0.304924  +jastrow -0.389126  L1 -0.417532  L2 -0.440327
+  phase 0.5  bare 0.058712  +jastrow -0.231995  L1 -0.337247  L2 -0.401726
+== 4 4 P exact -0.534720 shells 3 sub counts [6 5 5]
+  phase 1.0  bare -0.225000  +jastrow -0.323869  L1 -0.393280  L2 -0.432933
+  phase -1.0  bare -0.225000  +jastrow -0.323869  L1 -0.393280  L2 -0.432933
+  phase 0.5  bare 0.208333  +jastrow -0.250000  L1 -0.375000  L2 -0.429727
+== 4 4 O exact -0.481853 shells 9 sub counts [6 5 5]
+  phase 1.0  bare -0.309375  +jastrow -0.403205  L1 -0.427811  L2 -0.445073
+  phase -1.0  bare -0.309375  +jastrow -0.403205  L1 -0.427811  L2 -0.445073
+  phase 0.5  bare 0.057292  +jastrow -inf  L1 -0.305556  L2 -0.350859

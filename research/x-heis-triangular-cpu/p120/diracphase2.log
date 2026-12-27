@@ -1,0 +1,25 @@
+== 3 4 P N 12 exact -0.577568 dim 924 sub [4 4 4]
+  E -0.360835 gauge 0 ax 1 ay -1 marsh 0 phase 1  L1 -0.478535 L2 -0.527334 norm 3.481e-03
+  E -0.360835 gauge 0 ax 1 ay -1 marsh 0 phase -1  L1 -0.478535 L2 -0.527334 norm 3.481e-03
+  E -0.207161 gauge pi ax 1 ay 1 marsh 0 phase 1  L1 -0.374744 L2 -0.456289 norm 1.184e-03
+  E -0.207161 gauge pi ax 1 ay 1 marsh 0 phase -1  L1 -0.374744 L2 -0.456289 norm 1.184e-03
+  E -0.196733 gauge pi ax -1 ay 1 marsh 0 phase 1  L1 -0.356388 L2 -0.446904 norm 1.382e-03
+== 3 4 O N 12 exact -0.472722 dim 924 sub [4 4 4]
+  E -0.155936 gauge pi ax 1 ay 1 marsh 0 phase 1  L1 -0.316449 L2 -0.386738 norm 1.050e-03
+  E -0.155936 gauge pi ax 1 ay 1 marsh 0 phase -1  L1 -0.316449 L2 -0.386738 norm 1.050e-03
+  E -0.155936 gauge pi ax 1 ay -1 marsh 0 phase 1  L1 -0.316449 L2 -0.386738 norm 1.050e-03
+  E -0.155936 gauge pi ax 1 ay -1 marsh 0 phase -1  L1 -0.316449 L2 -0.386738 norm 1.050e-03
+  E -0.155936 gauge pi ax -1 ay 1 marsh 0 phase 1  L1 -0.316449 L2 -0.386738 norm 1.050e-03
+== 4 4 O N 16 exact -0.481853 dim 12870 sub [6 5 5]
+  E -0.151863 gauge 0 ax 1 ay 1 marsh 0 phase 1  L1 -0.251388 L2 -0.318425 norm 6.557e-05
+  E -0.151863 gauge 0 ax 1 ay 1 marsh 0 phase -1  L1 -0.251388 L2 -0.318425 norm 6.557e-05
+  E -0.151863 gauge 0 ax 1 ay -1 marsh 0 phase 1  L1 -0.251388 L2 -0.318425 norm 6.557e-05
+  E -0.151863 gauge 0 ax 1 ay -1 marsh 0 phase -1  L1 -0.251388 L2 -0.318425 norm 6.557e-05
+  E -0.151863 gauge 0 ax -1 ay 1 marsh 0 phase 1  L1 -0.251388 L2 -0.318425 norm 6.557e-05
+== 6 3 P N 18 exact -0.581108 dim 48620 sub [6 6 6]
+  E -0.243949 gauge pi ax 1 ay -1 marsh 0 phase 1  L1 -0.390789 L2 -0.464848 norm 3.495e-05
+  E -0.243949 gauge pi ax 1 ay -1 marsh 0 phase -1  L1 -0.390789 L2 -0.464848 norm 3.495e-05
+  E -0.243949 gauge pi ax 1 ay 1 marsh 0 phase 1  L1 -0.390789 L2 -0.464848 norm 3.495e-05
+  E -0.243949 gauge pi ax 1 ay 1 marsh 0 phase -1  L1 -0.390789 L2 -0.464848 norm 3.495e-05
+  E -0.237238 gauge pi ax -1 ay 1 marsh 0 phase 1  L1 -0.385983 L2 -0.460157 norm 3.495e-05
+phase nonzero best per cluster

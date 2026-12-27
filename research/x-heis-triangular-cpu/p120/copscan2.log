@@ -1,0 +1,10 @@
+E -0.472441 plane xy h 0.4 delta 0.50 nn120 L1 -0.480072 L2 -0.481156
+E -0.472351 plane xy h 0.4 delta 0.10 nn L1 -0.480126 L2 -0.481194
+E -0.472331 plane xy h 0.4 delta 0.10 nn120 L1 -0.480132 L2 -0.481198
+E -0.472178 plane xy h 0.8 delta 0.50 nn120 L1 -0.479902 L2 -0.480995
+E -0.472017 plane xy h 0.8 delta 0.10 nn L1 -0.479922 L2 -0.481012
+E -0.471991 plane xy h 0.0 delta 0.50 nn120 L1 -0.479947 L2 -0.481120
+E -0.471991 plane xz h 0.0 delta 0.50 nn120 L1 -0.479947 L2 -0.481120
+E -0.471985 plane xy h 0.8 delta 0.10 nn120 L1 -0.479920 L2 -0.481012
+E -0.471896 plane xy h 0.0 delta 0.10 nn L1 -0.479999 L2 -0.481156
+E -0.471896 plane xz h 0.0 delta 0.10 nn L1 -0.479999 L2 -0.481156
