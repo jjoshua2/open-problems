@@ -93,3 +93,17 @@ Candidate order: preserve exact Xhigh state; test relaxed/free pairing degree an
 Other seeded continuation evidence: [original HEG log](2026-12-26-X-effort-trial-heg3d-36-Claude.md) reports weighted sum of three runs after one joint step, gain .000027(4) Ha/e. Do not infer exact effort or duration of these later runs unless original records establish them.
 
 No new solver started for this memo.
+
+## Recovered Opus continuation records and superseding experimental design (2026-12-27, 18:11 ET)
+
+Mark supplied recovered original-run details (user report; original native receipts yet to be provided). Opus **Medium and Max** each ran **two extra hours on four CPU cores**, starting from the **best five-hour state** and receiving results and methods from **all five Opus effort levels**. Per Mark's records:
+
+| Problem | Medium result | Max result | Reported gain |
+|---|---|---|---|
+| t-J | about −0.6944 | about −0.6944 | ~0.0012 both |
+| Kagome | no gain | −0.43728(7) | ~0.0003 Max |
+| 3D HEG | near −0.0759 (own) | near −0.0759 (own) | 0.000027 Medium; 0.000032 Max |
+
+Reported costs about $8/run Medium and $23/run Max; not independently reconciled to provider receipts and not comparable to unknown Astra token cost. No continuation without the summary existed, so these data confound added compute and shared ideas. J1–J2 omitted from Opus continuation because Opus Max already approached estimated exact energy; little headroom. This supersedes earlier tentative hybrid effort/duration statements; original native J1–J2 state request remains useful for *separate* common grading, not the seeded experiment.
+
+**Superseding direction:** Do not use the earlier Astra J1–J2 all-ideas prompt or run its proposed extra extension. Preserve Xhigh five-hour blind checkpoint and common grade. Mark proposes a more informative **Kagome and t-J** seeded experiment, Xhigh on four cores, exact same best-five-hour starting states used by Opus, with and without the exact same five-Opus-level results/methods brief. Four arms × five hours =20 solver hours, one at a time. Capture immutable two-hour and five-hour checkpoints; grade both arms at each point under the same scoring protocol/uncertainty and preserve own vs independent scores. Two-hour checkpoint corresponds to Opus continuation, five-hour comparison measures extra time. Identical state and prompt aside from summary; keep no-ideas workspace blind to other run logs and newer research. Report actual CPU allocation, compute and wall time separately. Kagome prioritized because only Opus Max improved it. Claude/QMBL project to package original checkpoint source/parameters/HOW/hashes/load/scoring command and exact with-ideas brief, plus neutral base brief. No new runs until assets verified and scope ready; current common Xhigh J1–J2 score remains outstanding. This is a separate seeded idea-sharing experiment, not part of the blind reasoning-effort benchmark.
