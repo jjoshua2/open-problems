@@ -1,0 +1,30 @@
+{
+ "cfg": {
+  "name": "mxC128r31A811",
+  "fit": "mxCflex",
+  "n": 128,
+  "rs": 31,
+  "tw": 1,
+  "spin": "polar",
+  "chains": 12,
+  "seed": 30181111,
+  "burn": 4096,
+  "count": 8192,
+  "step": [
+   0.112,
+   0.143
+  ],
+  "jitter": 0.0,
+  "leaps": 7,
+  "sha": "9cf46049e2d5055e5707039996cb73ed953d46fb69976fddfff1d755705a75ac"
+ },
+ "maxPinnedError": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "seconds": 986.8482118300162,
+ "peakKiB": 463460,
+ "shiftSeed": 37281111,
+ "status": "complete"
+}

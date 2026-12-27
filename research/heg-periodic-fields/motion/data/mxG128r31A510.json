@@ -1,0 +1,29 @@
+{
+ "cfg": {
+  "name": "mxG128r31A510",
+  "fit": "mxGflex",
+  "n": 128,
+  "rs": 31,
+  "tw": 0,
+  "spin": "gasP",
+  "chains": 12,
+  "seed": 30151100,
+  "burn": 4096,
+  "count": 8192,
+  "step": [
+   0.112,
+   0.143
+  ],
+  "jitter": 0.0,
+  "leaps": 7,
+  "sha": "c60e6efc2fe122abed3408cec0ed17082be7c6d1c8287c344064925f8bb3f190"
+ },
+ "maxPinnedError": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "seconds": 600.7933202860877,
+ "peakKiB": 450220,
+ "status": "complete"
+}
