@@ -1,0 +1,3 @@
+sq-10x10-0.6 host -0.473368(0.000113) var/N 0.0119 4 s
+none -0.473233  one step -0.477079  two steps -0.478433(0.000102)  held-out -0.478368  t 0.6240 s 0.0730 80 s
+exit 0 peak_rss_kb 89188
