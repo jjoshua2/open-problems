@@ -1,0 +1,12 @@
+{
+  "seed": "Be354 ablation U−14.662551765511",
+  "seedManifest": "c3d5367e86c109a68dbfdf5a203ab99ab0786022",
+  "gate": "true gain >=.003 or U<=−14.66722; tighter source edges also reported",
+  "rankCap": 474,
+  "checkpoints": [
+    394,
+    434,
+    474
+  ],
+  "method": "Same 80 source, all six pair fixed grid, four nuclear fixed grid,1000 random common mutation. Same pool seed647203. Compare standard one-by-one full numerical Ritz with block4 exact 2D orthogonal rotation t=-2g/(h+hypot(h,2g)) per added direction between full solves; same residual score and full rank, same total wedge columns. Report actual full solves and weights/time; time comparison not claim if reset; preserve checkpoints. No cap escalation."
+}

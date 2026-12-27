@@ -1182,3 +1182,11 @@ Actual neutral all-electron carbon Z6, prior independently audited explicit S1 t
 |---|---:|---:|---|
 | Atom/C_q0_s0_none | −37.529525772329 Ha | −37.529525772329 | Exact spin-lowered prior S1 Slater trial |
 | Atom/C_q0_s2_none | −37.529525772329 Ha | −37.529525772329 | Exact prior S1 highest-weight Slater trial |
+
+## Be474 block-four versus conventional residual selector (December 27)
+
+Actual all-electron Be fixed2+2, exact prior generic354 U−14.662551765511. Predeclared same8650 accepted candidate pool and cap474, equal4117340 wedge evaluations, 31 block vs121 conventional full solves. Independent conventional true U−14.664267495756, improvement [.001715730244,.001715730245] Ha; block U−14.663437085601, improvement [.000885320089,.000885320090]. Block higher [.000830410155,.000830410156] at same rank, ordinary434 U−14.663896040263 stronger by [.000458954662,.000458954663] at nearly equal observed time. Block wall215.811s vs288.023s (~25.1% shorter but gain/time ratio .68866), max logged in-block residual .3900. Independent 900600 primitive evaluations, 24 interval comparisons, fixed pool/all474 memberships/121 prefixes/7 checkpoints per arm. No optimizer trajectory rerun or generalized timing claim. Both .003 fallback and +2σ selected−14.66722 nonwins, tighter references Psiformer/FermiNet even stronger. No posthoc cap growth, actual global L/phase unchanged. [Independent FULL PASS](research/certified-Be-474-block4-matched-control-nonwin/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Be_q0_s0_none | −14.664267495756 Ha | −14.664267495756 | Exact conventional residual ECG rank474 |
