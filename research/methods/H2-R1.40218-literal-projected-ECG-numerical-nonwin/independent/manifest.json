@@ -1,0 +1,10 @@
+{
+  "title": "H2 R1.40218 independent numerical-only nonwin audit",
+  "author": "1fe5e490d025988f58fda169cd737658e5ea2ea1",
+  "files": {
+    "checker": "ee99432b6405127f27b259496fe3916859deb298",
+    "rows": "47f3f2c6f4f4cc8e344f397095005a13a67ae898",
+    "source": "990f95e55907ddfb0002df7bb784e8df80c2c638",
+    "README": "09e4269933e195b7c55cdd5289113f253a161fc7"
+  }
+}
