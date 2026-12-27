@@ -1044,3 +1044,11 @@ Actual tJ/square_18_P_h2_J0.4 tilted18 periodic two holes, complete valid fixed 
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | tJ/square_18_P_h2_J0.4 | −11.173790022230 t total | −11.173790022230 | Exact signed full-space integer Krylov Rayleigh degree3 |
+
+## Li224 cusp-targeted exact continuum variational refinement (December 27)
+
+Actual neutral all-electron Atom/Li_q0_s1_none, previous exact rank164 ECG seed. Nested rank224 explicit antisymmetric three-electron trial exact U−7.477575825472 Ha and true gain [.000501293712,.000501293713] over prior. All seven exact interval rows and 42 rank-one checks independently pass. Equal-budget mutation-only control remains weaker by [.000049858547,.000049858548] Ha at224, a much smaller advantage than prior stage; nominal VMC−7.47807±.00003 remains stronger by .000494174528 Ha (~16.47 printed σ). Primary .0005 gain passes, stretch nonwin; no new global lower, actual spin, exact cusp or MC-error-band agreement. [Independent FULL PASS](research/certified-Li-224-cusp-targeted-ECG/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Li_q0_s1_none | −7.477575825472 Ha | −7.477575825472 | Exact three-electron cusp-informed ECG trial |

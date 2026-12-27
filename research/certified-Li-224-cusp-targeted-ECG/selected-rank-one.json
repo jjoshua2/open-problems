@@ -1,0 +1,431 @@
+{
+  "selected": [
+    {
+      "index": 164,
+      "tag": "nuclear-cusp",
+      "seed": 25,
+      "i": 0,
+      "b": "7200000000"
+    },
+    {
+      "index": 165,
+      "tag": "mutation"
+    },
+    {
+      "index": 166,
+      "tag": "nuclear-cusp",
+      "seed": 76,
+      "i": 1,
+      "b": "50000"
+    },
+    {
+      "index": 167,
+      "tag": "pair-cusp",
+      "seed": 49,
+      "i": 0,
+      "j": 1,
+      "b": "600000"
+    },
+    {
+      "index": 168,
+      "tag": "pair-cusp",
+      "seed": 49,
+      "i": 0,
+      "j": 2,
+      "b": "600000"
+    },
+    {
+      "index": 169,
+      "tag": "nuclear-cusp",
+      "seed": 28,
+      "i": 0,
+      "b": "3000000"
+    },
+    {
+      "index": 170,
+      "tag": "nuclear-cusp",
+      "seed": 126,
+      "i": 2,
+      "b": "7200000000"
+    },
+    {
+      "index": 171,
+      "tag": "nuclear-cusp",
+      "seed": 162,
+      "i": 0,
+      "b": "800000"
+    },
+    {
+      "index": 172,
+      "tag": "nuclear-cusp",
+      "seed": 58,
+      "i": 0,
+      "b": "10000000"
+    },
+    {
+      "index": 173,
+      "tag": "nuclear-cusp",
+      "seed": 40,
+      "i": 2,
+      "b": "800000"
+    },
+    {
+      "index": 174,
+      "tag": "pair-cusp",
+      "seed": 124,
+      "i": 0,
+      "j": 2,
+      "b": "600000"
+    },
+    {
+      "index": 175,
+      "tag": "nuclear-cusp",
+      "seed": 76,
+      "i": 2,
+      "b": "800000"
+    },
+    {
+      "index": 176,
+      "tag": "nuclear-cusp",
+      "seed": 134,
+      "i": 0,
+      "b": "800000"
+    },
+    {
+      "index": 177,
+      "tag": "mutation"
+    },
+    {
+      "index": 178,
+      "tag": "nuclear-cusp",
+      "seed": 0,
+      "i": 0,
+      "b": "3000000"
+    },
+    {
+      "index": 179,
+      "tag": "mutation"
+    },
+    {
+      "index": 180,
+      "tag": "mutation"
+    },
+    {
+      "index": 181,
+      "tag": "nuclear-cusp",
+      "seed": 68,
+      "i": 0,
+      "b": "800000"
+    },
+    {
+      "index": 182,
+      "tag": "nuclear-cusp",
+      "seed": 51,
+      "i": 2,
+      "b": "800000"
+    },
+    {
+      "index": 183,
+      "tag": "mutation"
+    },
+    {
+      "index": 184,
+      "tag": "nuclear-cusp",
+      "seed": 153,
+      "i": 2,
+      "b": "1400000000"
+    },
+    {
+      "index": 185,
+      "tag": "nuclear-cusp",
+      "seed": 88,
+      "i": 2,
+      "b": "50000"
+    },
+    {
+      "index": 186,
+      "tag": "nuclear-cusp",
+      "seed": 138,
+      "i": 1,
+      "b": "800000"
+    },
+    {
+      "index": 187,
+      "tag": "nuclear-cusp",
+      "seed": 89,
+      "i": 1,
+      "b": "3000000"
+    },
+    {
+      "index": 188,
+      "tag": "mutation"
+    },
+    {
+      "index": 189,
+      "tag": "nuclear-cusp",
+      "seed": 96,
+      "i": 2,
+      "b": "35000000"
+    },
+    {
+      "index": 190,
+      "tag": "mutation"
+    },
+    {
+      "index": 191,
+      "tag": "nuclear-cusp",
+      "seed": 23,
+      "i": 2,
+      "b": "3000000"
+    },
+    {
+      "index": 192,
+      "tag": "nuclear-cusp",
+      "seed": 62,
+      "i": 2,
+      "b": "200000"
+    },
+    {
+      "index": 193,
+      "tag": "nuclear-cusp",
+      "seed": 154,
+      "i": 0,
+      "b": "3000000"
+    },
+    {
+      "index": 194,
+      "tag": "mutation"
+    },
+    {
+      "index": 195,
+      "tag": "pair-cusp",
+      "seed": 124,
+      "i": 0,
+      "j": 2,
+      "b": "6000000"
+    },
+    {
+      "index": 196,
+      "tag": "pair-cusp",
+      "seed": 14,
+      "i": 0,
+      "j": 2,
+      "b": "20000000"
+    },
+    {
+      "index": 197,
+      "tag": "mutation"
+    },
+    {
+      "index": 198,
+      "tag": "mutation"
+    },
+    {
+      "index": 199,
+      "tag": "nuclear-cusp",
+      "seed": 118,
+      "i": 0,
+      "b": "10000000"
+    },
+    {
+      "index": 200,
+      "tag": "nuclear-cusp",
+      "seed": 98,
+      "i": 2,
+      "b": "35000000"
+    },
+    {
+      "index": 201,
+      "tag": "nuclear-cusp",
+      "seed": 9,
+      "i": 1,
+      "b": "50000"
+    },
+    {
+      "index": 202,
+      "tag": "nuclear-cusp",
+      "seed": 97,
+      "i": 2,
+      "b": "50000"
+    },
+    {
+      "index": 203,
+      "tag": "mutation"
+    },
+    {
+      "index": 204,
+      "tag": "nuclear-cusp",
+      "seed": 121,
+      "i": 2,
+      "b": "800000"
+    },
+    {
+      "index": 205,
+      "tag": "pair-cusp",
+      "seed": 158,
+      "i": 0,
+      "j": 1,
+      "b": "200000"
+    },
+    {
+      "index": 206,
+      "tag": "nuclear-cusp",
+      "seed": 72,
+      "i": 1,
+      "b": "200000"
+    },
+    {
+      "index": 207,
+      "tag": "pair-cusp",
+      "seed": 140,
+      "i": 1,
+      "j": 2,
+      "b": "600000"
+    },
+    {
+      "index": 208,
+      "tag": "pair-cusp",
+      "seed": 149,
+      "i": 0,
+      "j": 2,
+      "b": "200000"
+    },
+    {
+      "index": 209,
+      "tag": "mutation"
+    },
+    {
+      "index": 210,
+      "tag": "nuclear-cusp",
+      "seed": 155,
+      "i": 0,
+      "b": "3000000"
+    },
+    {
+      "index": 211,
+      "tag": "mutation"
+    },
+    {
+      "index": 212,
+      "tag": "nuclear-cusp",
+      "seed": 141,
+      "i": 2,
+      "b": "120000000"
+    },
+    {
+      "index": 213,
+      "tag": "mutation"
+    },
+    {
+      "index": 214,
+      "tag": "pair-cusp",
+      "seed": 16,
+      "i": 1,
+      "j": 2,
+      "b": "25000"
+    },
+    {
+      "index": 215,
+      "tag": "mutation"
+    },
+    {
+      "index": 216,
+      "tag": "mutation"
+    },
+    {
+      "index": 217,
+      "tag": "pair-cusp",
+      "seed": 13,
+      "i": 1,
+      "j": 2,
+      "b": "25000"
+    },
+    {
+      "index": 218,
+      "tag": "mutation"
+    },
+    {
+      "index": 219,
+      "tag": "nuclear-cusp",
+      "seed": 19,
+      "i": 2,
+      "b": "1400000000"
+    },
+    {
+      "index": 220,
+      "tag": "nuclear-cusp",
+      "seed": 156,
+      "i": 2,
+      "b": "800000"
+    },
+    {
+      "index": 221,
+      "tag": "nuclear-cusp",
+      "seed": 6,
+      "i": 1,
+      "b": "50000"
+    },
+    {
+      "index": 222,
+      "tag": "mutation"
+    },
+    {
+      "index": 223,
+      "tag": "nuclear-cusp",
+      "seed": 121,
+      "i": 1,
+      "b": "50000"
+    }
+  ],
+  "distinctStructured": 10815,
+  "poolCounts": [
+    {
+      "seed": 164,
+      "pair-cusp": 5412,
+      "nuclear-cusp": 5402,
+      "mutation": 3977
+    },
+    {
+      "seed": 164,
+      "mutation": 14791
+    }
+  ],
+  "source": [
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+      "bytes": true
+    },
+    {
+      "ref": "main",
+      "sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+      "bytes": true
+    }
+  ],
+  "co": [
+    "25000",
+    "75000",
+    "200000",
+    "600000",
+    "2000000",
+    "6000000",
+    "20000000",
+    "60000000",
+    "200000000",
+    "800000000",
+    "3200000000"
+  ],
+  "nu": [
+    "50000",
+    "200000",
+    "800000",
+    "3000000",
+    "10000000",
+    "35000000",
+    "120000000",
+    "400000000",
+    "1400000000",
+    "3600000000",
+    "7200000000"
+  ]
+}

@@ -2922,3 +2922,7 @@ Actual H2 R=7/5 bohr, fixed1+1 M0 full continuum, nuclear+5/7 once, prior E0∈[
 ## Adaptive rank support and local uniqueness from concavity (December 27)
 
 [P12 selected rank4](research/certified-Holstein-P12-warm-iterative-rank4-refinement/INDEPENDENT_AUDIT.md): warm rank3 and iterative omitted-residual group selection beat listed nominal SC-VAED by .0186196t while using 37.2% of cold rank4 reduced support. Cold run incomplete; optional .002 extra misses. [J1J2 uniqueness addendum](research/certified-J1J2-P16-finite-first-excitation-crossover/local-uniqueness-INDEPENDENT.md): an existence bracket plus strictly separated exterior secants of two concave fixed-sector minima proves exactly one root in the bracket without new diagonalization. Not arbitrary ordered eigenvalues or a bulk transition.
+
+## Cusp-directed ECG continuation with shrinking marginal gains (December 27)
+
+[Li224 matched exact audit](research/certified-Li-224-cusp-targeted-ECG/independent/README.md): targeted precision directions continue to improve the rank164 seed, but the equal-budget mutation-only control is now within .000049858548 Ha. Nested support still yields a true ≥.000501293712 Ha gain; the remaining nominal gap is ~16.47 printed SE. Preserve matched control and failed stretch rather than extrapolating early-stage gains or claiming approximate or exact cusp satisfaction.

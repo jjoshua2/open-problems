@@ -1,0 +1,96 @@
+{
+  "status": "Independent FULL PASS, unreferenced immutable blobs only",
+  "instance": "Atom/Li_q0_s1_none",
+  "official": {
+    "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "pinLiveIdentical": true,
+    "source": "4278cc8deebf82cfbdc8415c3415318c885e08eb"
+  },
+  "registry": {
+    "lower": "1e6631be22d315ddfe30721e4a3deee3a28bceb3",
+    "upper": "791741b00baae5c76277db459cad81bc0092644b",
+    "L": "-7.803",
+    "oldU": "-7.473523532413"
+  },
+  "files": {
+    "README.md": {
+      "sha": "b1b9489eb4de276504ea0ae9496b8c9d4dd2a683",
+      "characters": 5775
+    },
+    "verify.js": {
+      "sha": "ed5f6ad5d473547e9e335e7f77d6ec61693722c2",
+      "characters": 2785
+    },
+    "inputs.json": {
+      "sha": "511622ae98285801a934d18620b2f0988969f21e",
+      "characters": 117008
+    },
+    "author-rows.json": {
+      "sha": "573025433acdc610f09c34f045cf61ec741f7eb0",
+      "characters": 4992
+    },
+    "proposal.js": {
+      "sha": "87838c3091ffa2dd42a5457be61a2e33b55357ee",
+      "characters": 7196
+    },
+    "proposal-receipt.json": {
+      "sha": "97852722b195bdee21c205f0cddf6e96d3d63043",
+      "characters": 14657
+    },
+    "INDEPENDENT_AUDIT.md": {
+      "sha": "40d59872388aa563646b99e4931a4ed72ff20752",
+      "characters": 7222
+    },
+    "alternate.js": {
+      "sha": "141d8bcc7b7ad0f4e84b4aea9eeac7ca27a0a4d8",
+      "characters": 9020
+    },
+    "independent-rows.json": {
+      "sha": "aa8c09cc556a19849dd978267597522782168264",
+      "characters": 19066
+    },
+    "Li.source.json": {
+      "sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+      "characters": 13497
+    },
+    "prior120-inputs.json": {
+      "sha": "32fa508125516fd835fe46de9dab55cc59e886b5",
+      "characters": 57653
+    },
+    "prior120-rows.json": {
+      "sha": "eefc443a755508643d559b3f685bb8b7ec6b6f06",
+      "characters": 5814
+    },
+    "prior120-INDEPENDENT_AUDIT.md": {
+      "sha": "b8959bfeb7b393cd08a817fc34b6dd02b31c2490",
+      "characters": 7520
+    },
+    "prior120-manifest.json": {
+      "sha": "437c6c4d099963451ee31b2864787dce5014bf11",
+      "characters": 2941
+    },
+    "ion-inputs.json": {
+      "sha": "3d5d3d0eff4c236078f6c30081dbd1ef0ca4485a",
+      "characters": 991
+    },
+    "ion-rows.json": {
+      "sha": "3462c35e87ba1c28420b94036cad00ff5239a554",
+      "characters": 1131
+    }
+  },
+  "replay": {
+    "author": "node verify.js inputs.json",
+    "independent": "node alternate.js inputs.json author-rows.json prior120-inputs.json proposal-receipt.json",
+    "independentFinalFrozenOutputIdentical": true
+  },
+  "results": {
+    "newU": "-7.477074531760",
+    "truePriorGain": "[.003550999346,.003550999347]",
+    "matched130": "[.001962678960,.001962678961]",
+    "matched164": "[.001674618934,.001674618935]",
+    "nominal": "-7.47807+/-0.00003, upper difference .000995468240, no MC agreement",
+    "verticalIonization": "[.184298112577,.524008813043]",
+    "scope": "Exact finite trial upper, no optimizer minimum, ground orbital L or LiH binding."
+  }
+}
