@@ -1,0 +1,25 @@
+{
+  "status": "INDEPENDENT FULL PASS identity; corrected inherited m2 lower and gap lower",
+  "instance": "QDot2D/harmonic_2_O_1_1_w0.01",
+  "files": {
+    "prereg": "4fb62c12f6d90dd1ee9142dfafc8547dd9d3d145",
+    "priorAuthor": "faa2cd5ba527b1a1dd423b9d4270612701c2fe25",
+    "priorPeer": "036a9e39b0b243e4de0d495edadd263115c5ca1d",
+    "priorArchive": "4b2f447687124cb7626cb91546ba4d0c2bff9c41",
+    "priorWeakPeer": "210fa9e5122813a3d68a3e8971a3bf637e62fa44",
+    "priorWeakSummary": "1297ce736951df33ddf0711ebb7de12cce111d91",
+    "verify.js": "402689c35d665eb84ebabbdd5570938bd5d84094",
+    "rows.json": "0e303ffbe95a1a9bb74e0a73299cc3eb086c1097",
+    "registry.txt": "aa5513f4282012bf2f3b3ea7ff62498cbea459ff",
+    "source.json": "e113c7317bbe54744b2072b4420424aa37d5a7c8",
+    "README.md": "58a933a5830f8464ba9d9cd290c43ad6703bb138",
+    "authorManifest": "b2cb83a2bcbc62e56b3bcde241207d90f886f4fd",
+    "priorFirstPeer": "441b5abdffcbfd26d0d39d11e7a0df8c8ac6a82f",
+    "priorFirstRows": "beae270bc33c6a82ec6938909022f6d0e4c03d98",
+    "independentCode": "30e1e3081b9ea438173553b9f84baafb0e13f3d7",
+    "independentSturmRows": "5d1f209a738cbc62126b3bab487c7aa93352229b",
+    "independentCompactRows": "00572baa4a1b821d4b9a9962cf3a0d4958a5c554",
+    "independentPhysics": "dfc8b5b66154ece82b6b16d1390fba18368d3b9a",
+    "independentNote": "7ab03d2da7e55076ad26fff58e4c75494a5c97f7"
+  }
+}

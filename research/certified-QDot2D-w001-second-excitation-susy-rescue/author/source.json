@@ -1,0 +1,68 @@
+{
+  "model": "QDot2D",
+  "lattice": "harmonic",
+  "n_sites": 2,
+  "boundary": "O",
+  "params": {
+    "omega": 0.01,
+    "N_up": 1,
+    "N_dn": 1
+  },
+  "instance_id": "QDot2D/harmonic_2_O_1_1_w0.01",
+  "rows": [
+    {
+      "energy": 0.07406,
+      "sigma": 0.00005,
+      "energy_variance": null,
+      "dof": 2,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "SJ",
+      "method_detail": "Padé-Jastrow factor",
+      "method_as_published": "Slater-Jastrow (Padé-Jastrow)",
+      "family": "classic VMC",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Høgberget, Quantum Monte-Carlo Studies of Generalized Many-body Systems, Master's thesis, University of Oslo (2013), hdl:10852/37167",
+      "peer_reviewed": false,
+      "venue_type": "thesis",
+      "source": "sweep-allresults-2026-11-29",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-29",
+        "method": "hdl:10852/37167: the thesis PDF's text layer (not committed), Table 6.5 at line 6621, checked against the page image; single reading (2026-11-29), checked against an independent reader's list",
+        "reported_as": "0.07406(5)",
+        "note": "Table 6.5, N = 2, ω = 0.01, column EVMC; thesis PDF read 2026-11-29 (University of Oslo repository, hdl:10852/37167); no arXiv version or DOI | Eqs. (5.18)-(5.19), (5.24)-(5.25): H = sum_i (-1/2 nabla_i^2 + 1/2 ω^2 r_i^2) + sum_{i<j} 1/r_ij, 'atomic units ... ħ = e = m_e = 4πε0 = 1', the instance's Hamiltonian; Table 6.5 'Ground state energy results for two-dimensional N-electron quantum dots with frequency ω'; closed shells; total energies, no conversion.",
+        "secondary_of": null
+      }
+    },
+    {
+      "energy": 0.073839,
+      "sigma": 0.000002,
+      "energy_variance": null,
+      "dof": 2,
+      "einf": null,
+      "v_score": null,
+      "method": "FN-DMC",
+      "ansatz": "SJ",
+      "method_detail": "",
+      "method_as_published": "FN-DMC (Slater-Jastrow trial state)",
+      "family": "DMC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "Høgberget, Quantum Monte-Carlo Studies of Generalized Many-body Systems, Master's thesis, University of Oslo (2013), hdl:10852/37167",
+      "peer_reviewed": false,
+      "venue_type": "thesis",
+      "source": "sweep-allresults-2026-11-29",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-29",
+        "method": "hdl:10852/37167: the thesis PDF's text layer (not committed), Table 6.5 at line 6621, checked against the page image; single reading (2026-11-29), checked against an independent reader's list",
+        "reported_as": "0.073839(2)",
+        "note": "Table 6.5, N = 2, ω = 0.01, column EDMC; thesis PDF read 2026-11-29 (University of Oslo repository, hdl:10852/37167); no arXiv version or DOI | Eqs. (5.18)-(5.19), (5.24)-(5.25): H = sum_i (-1/2 nabla_i^2 + 1/2 ω^2 r_i^2) + sum_{i<j} 1/r_ij, 'atomic units ... ħ = e = m_e = 4πε0 = 1', the instance's Hamiltonian; Table 6.5 'Ground state energy results for two-dimensional N-electron quantum dots with frequency ω'; closed shells; total energies, no conversion.",
+        "secondary_of": null
+      }
+    }
+  ]
+}

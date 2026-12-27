@@ -1,0 +1,420 @@
+[
+  {
+    "n": 5,
+    "name": "base",
+    "tick": "6000",
+    "pass": {
+      "pass": true,
+      "leaves": 1,
+      "maxDepth": 0,
+      "fail": "",
+      "degree": 4
+    },
+    "next": {
+      "pass": false,
+      "leaves": 0,
+      "maxDepth": 0,
+      "fail": "negative endpoint",
+      "degree": 5
+    }
+  },
+  {
+    "n": 5,
+    "name": "point",
+    "tick": "896",
+    "pass": {
+      "pass": true,
+      "leaves": 8,
+      "maxDepth": 7,
+      "fail": "",
+      "degree": 14
+    },
+    "next": {
+      "pass": false,
+      "leaves": 1,
+      "maxDepth": 1,
+      "fail": "negative endpoint",
+      "degree": 14
+    }
+  },
+  {
+    "n": 5,
+    "name": "partner 1/1 1/2",
+    "tick": "666",
+    "pass": {
+      "pass": true,
+      "leaves": 2,
+      "maxDepth": 1,
+      "fail": "",
+      "degree": 14
+    },
+    "next": {
+      "pass": false,
+      "leaves": 0,
+      "maxDepth": 0,
+      "fail": "negative endpoint",
+      "degree": 14
+    }
+  },
+  {
+    "n": 5,
+    "name": "partner 1/1 1/1",
+    "tick": "666",
+    "pass": {
+      "pass": true,
+      "leaves": 1,
+      "maxDepth": 0,
+      "fail": "",
+      "degree": 14
+    },
+    "next": {
+      "pass": false,
+      "leaves": 0,
+      "maxDepth": 0,
+      "fail": "negative endpoint",
+      "degree": 14
+    }
+  },
+  {
+    "n": 5,
+    "name": "partner 1/1 2/1",
+    "tick": "666",
+    "pass": {
+      "pass": true,
+      "leaves": 1,
+      "maxDepth": 0,
+      "fail": "",
+      "degree": 14
+    },
+    "next": {
+      "pass": false,
+      "leaves": 0,
+      "maxDepth": 0,
+      "fail": "negative endpoint",
+      "degree": 14
+    }
+  },
+  {
+    "n": 5,
+    "name": "partner 3/2 1/2",
+    "tick": "-4776",
+    "pass": {
+      "pass": true,
+      "leaves": 7,
+      "maxDepth": 6,
+      "fail": "",
+      "degree": 14
+    },
+    "next": {
+      "pass": false,
+      "leaves": 3,
+      "maxDepth": 7,
+      "fail": "negative endpoint",
+      "degree": 14
+    }
+  },
+  {
+    "n": 5,
+    "name": "partner 3/2 1/1",
+    "tick": "-76",
+    "pass": {
+      "pass": true,
+      "leaves": 7,
+      "maxDepth": 6,
+      "fail": "",
+      "degree": 14
+    },
+    "next": {
+      "pass": false,
+      "leaves": 3,
+      "maxDepth": 8,
+      "fail": "negative endpoint",
+      "degree": 14
+    }
+  },
+  {
+    "n": 5,
+    "name": "partner 3/2 2/1",
+    "tick": "1410",
+    "pass": {
+      "pass": true,
+      "leaves": 6,
+      "maxDepth": 5,
+      "fail": "",
+      "degree": 14
+    },
+    "next": {
+      "pass": false,
+      "leaves": 3,
+      "maxDepth": 7,
+      "fail": "negative endpoint",
+      "degree": 14
+    }
+  },
+  {
+    "n": 5,
+    "name": "partner 2/1 1/2",
+    "tick": "-13060",
+    "pass": {
+      "pass": true,
+      "leaves": 8,
+      "maxDepth": 7,
+      "fail": "",
+      "degree": 14
+    },
+    "next": {
+      "pass": false,
+      "leaves": 6,
+      "maxDepth": 10,
+      "fail": "negative endpoint",
+      "degree": 14
+    }
+  },
+  {
+    "n": 5,
+    "name": "partner 2/1 1/1",
+    "tick": "-3782",
+    "pass": {
+      "pass": true,
+      "leaves": 6,
+      "maxDepth": 5,
+      "fail": "",
+      "degree": 14
+    },
+    "next": {
+      "pass": false,
+      "leaves": 7,
+      "maxDepth": 9,
+      "fail": "negative endpoint",
+      "degree": 14
+    }
+  },
+  {
+    "n": 5,
+    "name": "partner 2/1 2/1",
+    "tick": "-54",
+    "pass": {
+      "pass": true,
+      "leaves": 7,
+      "maxDepth": 6,
+      "fail": "",
+      "degree": 14
+    },
+    "next": {
+      "pass": false,
+      "leaves": 2,
+      "maxDepth": 4,
+      "fail": "negative endpoint",
+      "degree": 14
+    }
+  },
+  {
+    "n": 6,
+    "name": "base",
+    "tick": "6381",
+    "pass": {
+      "pass": true,
+      "leaves": 3,
+      "maxDepth": 2,
+      "fail": "",
+      "degree": 6
+    },
+    "next": {
+      "pass": false,
+      "leaves": 1,
+      "maxDepth": 1,
+      "fail": "negative endpoint",
+      "degree": 6
+    }
+  },
+  {
+    "n": 6,
+    "name": "point",
+    "tick": "888",
+    "pass": {
+      "pass": true,
+      "leaves": 6,
+      "maxDepth": 5,
+      "fail": "",
+      "degree": 16
+    },
+    "next": {
+      "pass": false,
+      "leaves": 1,
+      "maxDepth": 1,
+      "fail": "negative endpoint",
+      "degree": 16
+    }
+  },
+  {
+    "n": 6,
+    "name": "partner 1/1 1/2",
+    "tick": "0",
+    "pass": {
+      "pass": true,
+      "leaves": 1,
+      "maxDepth": 0,
+      "fail": "",
+      "degree": 15
+    },
+    "next": {
+      "pass": false,
+      "leaves": 0,
+      "maxDepth": 0,
+      "fail": "negative endpoint",
+      "degree": 16
+    }
+  },
+  {
+    "n": 6,
+    "name": "partner 1/1 1/1",
+    "tick": "0",
+    "pass": {
+      "pass": true,
+      "leaves": 1,
+      "maxDepth": 0,
+      "fail": "",
+      "degree": 15
+    },
+    "next": {
+      "pass": false,
+      "leaves": 0,
+      "maxDepth": 0,
+      "fail": "negative endpoint",
+      "degree": 16
+    }
+  },
+  {
+    "n": 6,
+    "name": "partner 1/1 2/1",
+    "tick": "0",
+    "pass": {
+      "pass": true,
+      "leaves": 1,
+      "maxDepth": 0,
+      "fail": "",
+      "degree": 15
+    },
+    "next": {
+      "pass": false,
+      "leaves": 0,
+      "maxDepth": 0,
+      "fail": "negative endpoint",
+      "degree": 16
+    }
+  },
+  {
+    "n": 6,
+    "name": "partner 3/2 1/2",
+    "tick": "-4777",
+    "pass": {
+      "pass": true,
+      "leaves": 8,
+      "maxDepth": 7,
+      "fail": "",
+      "degree": 16
+    },
+    "next": {
+      "pass": false,
+      "leaves": 3,
+      "maxDepth": 7,
+      "fail": "negative endpoint",
+      "degree": 16
+    }
+  },
+  {
+    "n": 6,
+    "name": "partner 3/2 1/1",
+    "tick": "-76",
+    "pass": {
+      "pass": true,
+      "leaves": 7,
+      "maxDepth": 6,
+      "fail": "",
+      "degree": 16
+    },
+    "next": {
+      "pass": false,
+      "leaves": 1,
+      "maxDepth": 1,
+      "fail": "negative endpoint",
+      "degree": 16
+    }
+  },
+  {
+    "n": 6,
+    "name": "partner 3/2 2/1",
+    "tick": "1000",
+    "pass": {
+      "pass": true,
+      "leaves": 2,
+      "maxDepth": 1,
+      "fail": "",
+      "degree": 15
+    },
+    "next": {
+      "pass": false,
+      "leaves": 0,
+      "maxDepth": 0,
+      "fail": "negative endpoint",
+      "degree": 16
+    }
+  },
+  {
+    "n": 6,
+    "name": "partner 2/1 1/2",
+    "tick": "-13061",
+    "pass": {
+      "pass": true,
+      "leaves": 8,
+      "maxDepth": 7,
+      "fail": "",
+      "degree": 16
+    },
+    "next": {
+      "pass": false,
+      "leaves": 4,
+      "maxDepth": 7,
+      "fail": "negative endpoint",
+      "degree": 16
+    }
+  },
+  {
+    "n": 6,
+    "name": "partner 2/1 1/1",
+    "tick": "-3783",
+    "pass": {
+      "pass": true,
+      "leaves": 6,
+      "maxDepth": 5,
+      "fail": "",
+      "degree": 16
+    },
+    "next": {
+      "pass": false,
+      "leaves": 3,
+      "maxDepth": 4,
+      "fail": "negative endpoint",
+      "degree": 16
+    }
+  },
+  {
+    "n": 6,
+    "name": "partner 2/1 2/1",
+    "tick": "-54",
+    "pass": {
+      "pass": true,
+      "leaves": 7,
+      "maxDepth": 6,
+      "fail": "",
+      "degree": 16
+    },
+    "next": {
+      "pass": false,
+      "leaves": 2,
+      "maxDepth": 4,
+      "fail": "negative endpoint",
+      "degree": 16
+    }
+  }
+]
