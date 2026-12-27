@@ -1,0 +1,17 @@
+{
+  "files": {
+    "verify.js": "631a7935005d19db7d30351ae4a40e8d65eafd58",
+    "fixtures.part00": "5279aea5b0ee819d9f268041f89a3b417a446824",
+    "fixtures.part01": "a358ba09017968f6e8d6a947743948c9452d1a5e",
+    "source.4.json": "3b7c913d82ce76082241b6a05d523b24a62e1f73",
+    "source.6.json": "821752e72fc149eda852aa722fe718e42ed56eaa",
+    "AUTHOR.md": "7e800d96b8804b2b4f1a37f3d7dcafb92223f8f9"
+  },
+  "assemble": "Concatenate fixture parts without separators",
+  "prior": {
+    "SC14": "7025cd827e4dc16161dd2a761032c329c3832077",
+    "tV64Rank8Nonwin": "bd4dd123886f9f39354d5e1c5a20fbbc3779a3a9",
+    "tV64ExactJoint": "2ea35a82a3e45d7f0e486eaede4c3638624cd6f6"
+  },
+  "status": "author exact, peer pending; strongest registered floors nonwins"
+}

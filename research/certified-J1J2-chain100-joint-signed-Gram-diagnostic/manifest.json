@@ -1,0 +1,77 @@
+{
+  "description": "J1J2 chain100 .4/.6 joint signed Gram independent exact audit PASS",
+  "files": [
+    {
+      "file": "independent/README.md",
+      "sha": "bc829f393529a219a305665e053068c94880b0e9",
+      "chars": 4676,
+      "eq": true
+    },
+    {
+      "file": "independent/verify.js",
+      "sha": "7445648c912e6fea85fc85751a55777cf312bafa",
+      "chars": 5238,
+      "eq": true
+    },
+    {
+      "file": "independent/receipt.json",
+      "sha": "3e3c830507b645cd8fdb10c8788a542010e60586",
+      "chars": 5878,
+      "eq": true
+    },
+    {
+      "file": "author/manifest.json",
+      "sha": "38322a15616e84d2558eeaff548023a7a2b87ac2",
+      "chars": 752,
+      "existing": true
+    },
+    {
+      "file": "author/verify.js",
+      "sha": "631a7935005d19db7d30351ae4a40e8d65eafd58",
+      "chars": 6405,
+      "existing": true
+    },
+    {
+      "file": "author/README.md",
+      "sha": "7e800d96b8804b2b4f1a37f3d7dcafb92223f8f9",
+      "chars": 6479,
+      "existing": true
+    },
+    {
+      "file": "author/fixtures.part00",
+      "sha": "5279aea5b0ee819d9f268041f89a3b417a446824",
+      "chars": 30000,
+      "existing": true
+    },
+    {
+      "file": "author/fixtures.part01",
+      "sha": "a358ba09017968f6e8d6a947743948c9452d1a5e",
+      "chars": 24366,
+      "existing": true
+    },
+    {
+      "file": "source/4.json",
+      "sha": "3b7c913d82ce76082241b6a05d523b24a62e1f73",
+      "chars": 11554,
+      "existing": true
+    },
+    {
+      "file": "source/6.json",
+      "sha": "821752e72fc149eda852aa722fe718e42ed56eaa",
+      "chars": 10095,
+      "existing": true
+    },
+    {
+      "file": "prior/lowers.csv",
+      "sha": "1e6631be22d315ddfe30721e4a3deee3a28bceb3",
+      "chars": 808554,
+      "existing": true
+    },
+    {
+      "file": "prior/uppers.md",
+      "sha": "cd3d997daaef8d1f6e9abfa7fe673f02689a05ee",
+      "chars": 306503,
+      "existing": true
+    }
+  ]
+}
