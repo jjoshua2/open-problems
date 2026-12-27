@@ -141,6 +141,7 @@ From the same disposable export with completed R0,R1 banks, use the following. T
 
 ~~~bash
 research_cpu motion/panel.py R2 --cell 64 30
+research_cpu motion/mobile.py --cell 64 31 --rep 2 3 --count 4096
 for r in 31 30 33 32; do
   for n in 64 128; do
     research_cpu motion/starpool.py --generate --n "$n" --rs "$r" R0 R1
@@ -157,3 +158,16 @@ research_cpu motion/stepcheck.py
 From the original export before moving any archived files, check the [covariance reduction](samechains.md) directly with `nice -n 19 python3 -BS motion/samechains.py --check`. This consumes only committed JSON and source files. After a full sampling replay, run `research_cpu motion/samechains.py` without the comparison flag. It requires the guide summaries, the HMC reduction and the third Langevin pair. It writes a new summary and refuses to overwrite one already present.
 
 [Import failure preserved](data/importFailure.txt). A one-line test using `python3 -c 'import three'` from the research root resolved the old top-level bridge.py before motion/bridge.py and tried to load gas.so. The stand-alone script invocation `research_cpu motion/three.py --test` in the Flex recipe searches the intended directory first. The control passed with the corrected import path. The problem occurred before any sampling in the test command.
+
+## Independent Flex confirmation to run next
+
+Use a fresh export of this revision, the frozen day models and the build above. Skip X, R, guides and fitting. These stages are reserved for the next experiment and have **not** been run in this study.
+
+~~~bash
+source motion/env.sh
+research_cpu motion/panel.py A3 A4 A5 A6 A7 A8 --cell 128 31 --model 'mx{p}flex' --count 8192
+~~~
+
+This runs 24 jobs in series, each 12 chains × 8,192 retained draws. A5 and A8 use Langevin, the other four stages HMC. The seed formula in [direct.py](direct.py) assigns 30131100 through 30181111 in the 128/31 cell, with offsets for stage, phase and twist. For the combined file `motion/data/gap128r31A3A4A5A6A7A8.json` require the same sign on each twist, both halves and both kernels and over three chain and block errors on the conventional and bounded gaps, with acceptable weight, kinetic and split diagnostics. Use the individual cards for kernel subsets. Reserve the full sample before inspecting energies. A failed sign or precision test is inconclusive. This design does not establish the bulk phase.
+
+Four low-priority threads, no GPU. Based on X0–5 time and the A2 rate, allow 6–9 hours, about 5 GiB for new position banks plus overhead and build files, and 2 GiB resident as a planning estimate. More load can extend this. Scaling the A0–2 gap error by the square root of the draw ratio predicts .091 µHa/e. That assumes comparable autocorrelation and no new tail problems.

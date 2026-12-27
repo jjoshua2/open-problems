@@ -98,3 +98,10 @@ Run the [small reduction](sizecheck.py) after the eight R0/R1 pools. It verifies
 ## Three dimensions
 
 Separate endpoints matter. The [14-electron submission](../starpair/README.md) is a simple cubic fixed-population state. The [earlier independent BCC54 singlet check](../day/README.md) gave −8466.874 ± .304 at 90, Gamma and zero momentum. Against the two historical trials that is [a gain of 15.925](../day/data/comparison.json) ± .619, remaining −3.925 ± .408, fraction 1.327 ± .042. For $f=(A-C)/(A-B)$ with $A$ old singlet, $B$ two-sublattice and $C$ new, propagate the joint covariance against $(1-f,f,-1)/(A-B)$, using independent trial errors here. This comparison includes unequal optimization. Releasing the old zeros and adding strong scalar correlations both mattered. The earlier BCC result was recovered from archived checks. It was not sampled again in this panel.
+
+## Most useful next experiments
+
+1. Freeze the two Flex trials and run a [new absolute comparison](replay.md#independent-flex-confirmation-to-run-next) on 2,359,296 new draws. Target a direct gap SE below .10 µHa/e. Inspect each final twist, each kernel and bounded shifts before asking whether the fluid wins at 128/31. The trial choice and fitting histories still matter.
+2. At 128/31 run the two independent near-node samplers on **Flex**. The current mobility and guide studies focus on Refit or Cross. Adapt their model provenance checks and choose new seeds. Do not relabel existing banks. Report the bounded tail masses alongside the partitioned kinetic residual.
+3. For transfer, freeze a small subspace of target forces before fitting any amplitudes. Compare local kinetic-metric steps against fixed transferred coefficients in blind chains, with identical extra budgets in both phases. A third commensurate size and alternative spin sectors are more informative for melting than increasing precision at a single size.
+4. Revisit the BCC54 projection estimate using a paired potential difference at the reference density. The affine scaled-energy identity applies to the **sum** of kinetic and potential contrasts. Test it on unchanged scaled states before reoptimization.
