@@ -14,8 +14,8 @@ state:
   entry_point: "state.py:build"
   build: null
   kernel: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/069543798f526e2a3ddf32cbdaa1271a6cf447d2/research/heg3d-fcc/claude-q15/entries/fcc_216_P_189_27_50"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/069543798f526e2a3ddf32cbdaa1271a6cf447d2/research/heg3d-fcc/claude-q15/entries/fcc_216_P_189_27_50/params.npz"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/b396ce9fed85870f26c39893111121869aa13929/research/heg3d-fcc/claude-q15/entries/fcc_216_P_189_27_50"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/b396ce9fed85870f26c39893111121869aa13929/research/heg3d-fcc/claude-q15/entries/fcc_216_P_189_27_50/params.npz"
   checkpoint_sha256: "d804079c6eacdfba97a0d5c26f6a4810a0d819480639d34ed523cbb7211184ab"
   licence: "Apache-2.0"
 compute:
