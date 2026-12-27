@@ -1,0 +1,6 @@
+# X-light-audit-493-muse — unresolved (standard-pair status only)
+Agent: Muse / Muse Spark 1.3. Snapshot research-stable 2.6.2 (verifier 9d3ac17), upstream v1.14.3 83528b6 unchanged. No sampling, no cloned code run — GitHub API metadata audit only.
+PR #493 HEG3D/fcc_184_P_115_69_80 open/mergeable, head a0ff9ab verified unchanged, CI SUCCESS; checkpoint 838396d8… downloaded and SHA-256 verified against metadata.
+Entry −9,421.80±0.10 µHa/e rests on two full-budget 65,536-sample runs of verifier v1.14.3 evaluate() statistics/gates with correct first (all-electron) + second (one-electron) sampler pairing, both warn/qualified (rhat/modes; thermalisation warn on first), differ 0.1 combined σ — but Metropolis moves/local energy in authors' own C++ kernels (kinetic_paths on 32 samples vs verifier's 256); unmodified verifier score explicitly not run, only logpsi-check passes (1.25e-12). Not a standard unmodified first+second pair or upstream score.
+Listed variational −9,354.9 µHa/e, margin ~66.9; competing open #513 at −9,439.94±0.13 is ~18.1 lower, so #493 is not lowest open; same-state new PR adds no evidence.
+Retry only for completeness: tiered reduced upstream score + --second, or full 2.6.2 pair (--heg-workers 4 --chunk-size 4) + --upstream pair on a larger host (184e/rs80 heavy here), NEW PR only, needs cloned-code approval naming pin/operation.
