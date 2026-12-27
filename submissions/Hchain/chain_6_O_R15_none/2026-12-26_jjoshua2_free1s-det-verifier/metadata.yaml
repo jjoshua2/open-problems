@@ -1,0 +1,28 @@
+system: "free-atom 1s determinants"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Muse Spark"
+harness: "Muse"
+instance: "Hchain/chain_6_O_R15_none"
+energy_per_site: -0.4999999462
+sigma_per_site: 2.360064e-07
+sigma_method: "chains"
+samples: 2097152
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/25a82d9d972afb2943ea7c21c8d3d416fc306d4f/q17-hchain"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/25a82d9d972afb2943ea7c21c8d3d416fc306d4f/q17-hchain/params/params_chain_6_O_R15_none.npz"
+  checkpoint_sha256: "4329cfb7d0bc369b16a6c3f144a2603e4a8d75e4ff1470207e2e8324fab3d43d"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU"
+  gpu_hours: 0
+  cpu_core_hours: 0.2
+  notes: "Verifier-pair resubmission of PR #175 (same pinned state/checkpoint, old PR untouched per maintainer PR #529 guidance). Entry energy is the inverse-variance combination of a full-budget upstream verifier pair (research-stable 2.4 first+second protocol, unchanged upstream verifier v1.14.3 scorer 83528b6), 1048576 samples each: score seed 20261232, status pass, qualified True, -0.499999504 +- 3.349e-07 Ha/atom; score --second seed 20261233, status pass, qualified True, -0.500000382 +- 3.326e-07 Ha/atom. Combined -0.499999946 +- 2.360e-07 Ha/atom, margin 9.95 uHa/atom below listed variational FermiNet -0.49999 Ha/atom (Pfau et al. 2020), 9.7 combined sigma; samplers agree within 1.86 sigma; all sampling and physics gates pass including kinetic_paths/compression/tails/modes. Earlier PR #175 pooled own sampling with reduced verifier run(s); own sampling is not used in this entry energy. Simple free-atom limit state: alternating-spin determinants of free 1s orbitals exp(-|r-R_a|). Sandbox off disclosed: VM unshare /proc unavailable, pinned own code only (QMBL_CHILD_SANDBOX=0). AI involvement: ai (Muse Spark, harness Muse), prepared by AI at the account owner's direction, not checked by a person."
+paper: null
+date: "2026-12-26"
