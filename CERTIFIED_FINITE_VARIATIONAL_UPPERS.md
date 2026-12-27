@@ -1370,3 +1370,11 @@ Independently exact signed tile wavefunctions on lengths5+6, fixed tile occupati
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | tJ/ladder-2x11_22_P_h2_J0.5 | −12.215204563316 t total | −12.215204563316 | Exact fermionic tile wedge Rayleigh |
+
+## Actual Mg all-electron nested core-hole correlation (December 27)
+
+Actual Atom/Mg_q0_s0_none, prior exact pure S0 U−199.693467112172 unchanged under embedding. Equal 6254-word single-core vs residual-selected frozen-core valuation support, both individually .02 material gate nonwins; U−199.712123959597/−199.695201455443, gains .018656847424/.001734343270, matched core advantage .016922504154. Exact independently complete 26,464-candidate pool and same594 selected words, cutoff ties and near-tied interior order differences retained; no ranking robustness or equal selection-cost claim. Nested +49 double-hole words (6303) pure S0 U−199.720734689460, gain .027267577287 material fallback passes, incremental .008610729863 not equal-size comparison. All4 rows 1,276,976 75-digit exact contractions and 2,508,746 literal46-bit CAR checks, all spin-ladder zeros after projection. Nominal LAVA deficit .332855310540, primary +2σ nonwin, S6 not excluded. No actual ground spin/core occupation. [Independent FULL PASS](research/certified-Mg-core-hole-matched-accuracy/independent/INDEPENDENT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Mg_q0_s0_none | −199.720734689460 Ha | −199.720734689460 | Pure S0 nested core-pair angular CI |

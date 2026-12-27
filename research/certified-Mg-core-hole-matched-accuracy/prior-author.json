@@ -1,0 +1,26 @@
+{
+  "status": "AUTHOR exact fallback tight PASS, diffuse nonwin, nominal primary nonwin",
+  "instance": "Atom/Mg_q0_s0_none",
+  "files": {
+    "prereg.json": "bed26bbeb26056705be83652d1dc4a854bfd0873",
+    "model-proposal-exact.js": "f79c0a7d4d6481fd406f55e919da115a67bd1b06",
+    "verify.js": "4a33095a99454c7bfd1fc2de9686a555313a8a72",
+    "tightD.json": "d448a445bf6220080c8742e1a1f14a7ee03a2781",
+    "diffuseD.json": "3b1e1c7a5db2352ff74cd86f485f9475c1cb34f3",
+    "anchor.json": "dcdd5afdf56918c0611d7c86bccb102569c2c3ff",
+    "projected.json": "9dbee99abb1de41430a0a3a2c516674f78ca1b27",
+    "prior-projected.json": "6b8daada7400b62242933179396d3ea16a0e93ed",
+    "priorRows.json": "5fa6cf576439bb8689b5a76204f1c624e81dc2d7",
+    "prior-author.json": "a5e38a66f8fcab4cd67b4708a14586eb0da621a8",
+    "prior-peer.json": "fe7c6d0469cbdab8092f77060147c6a60208256f",
+    "source.json": "3e109e02a0aa556bd0e9cf980347934086ec1f31",
+    "scope-spin.json": "187f4274c947e80099c6d910525c7b0785d44fba",
+    "comparisons.json": "bee237f34e9f3ebd410745bec01d372a5eb073d1",
+    "priorEmbedded-row.json": "1c9fe5fae572611768f1f0d433a5b28e56ff8aaa",
+    "tightD-row.json": "c7af23eba1b8db6f7934a4ce669e09752fd4e696",
+    "tightD-S0-row.json": "dd1f996313fcf4970e128823cd4a1d9a8f966cc9",
+    "diffuseD-row.json": "9266f4543109af722775e27a9a75315f286ae96e",
+    "AUTHOR.md": "7ef2aad0b7568ffe64fce0a52a33212e72a61448"
+  },
+  "priorArchive": "b47b8c3e6001cc6f88eb9814f7ccdb65f1b56aa2"
+}

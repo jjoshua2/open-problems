@@ -1,0 +1,25 @@
+{
+  "oddsRatioTicks": [
+    "1459137730299",
+    "1459137730300"
+  ],
+  "twoXNonwin": true,
+  "gridThresholdBoth": 15,
+  "continuousExtensionUpper": "< (0.0016/0.0015)-1 = 1/15",
+  "old2ExactSqrtOutward": true,
+  "DonlyRankThresholdDeficitTicks": "6881350216",
+  "pAt15": {
+    "base": [
+      "7812411382",
+      "7812411383"
+    ],
+    "ordered": [
+      "5367323222",
+      "5367323223"
+    ]
+  },
+  "pAt16": [
+    "13647226444",
+    "13647226445"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "status": "INDEPENDENT FULL PASS absolute, material and stretch NONWIN",
+  "files": {
+    "independent.js": "68fc609880c52317a26f37ffe18c485995334240",
+    "electron-rows.json": "f33ceda9cac08ec1dfbd013b0ce760f6af14acdc",
+    "profile.json": "062f893fe646ee07146c066f50421195325dee6d",
+    "thermal125.json": "92a6e72d348208821b9ab59b935cd58d8a4095c8",
+    "scalars.json": "954b2f166d2629360a85038695f257a8a85d1b2c",
+    "author-manifest.json": "7e69ce5c8ce174070bef3da65587911eb51c5472",
+    "author-q.json": "ab29f0eec256789096b945310e21da373262aa62",
+    "author-rows.json": "6a23ab31f184dbf8d3d73b706ca3d386e83bae48",
+    "source.json": "2348c933659dca22ddc45a0504273705883df334",
+    "prior-spin-peer.md": "f95ef3cd24671fe9c4acabc631949f3fa3f5ae53",
+    "prior-upper-peer.md": "c54d2296471ffd2fc00bb0aaecd3925ace6ed54e",
+    "prior-S2-peer.md": "b61bd61f10b913d4e42bd96f951f5f58c5468695",
+    "prereg.txt": "15c8a7554bc6a2d9280d42ee3b594328502b6116",
+    "followup.txt": "52016fdd66ad4396290f29e1eed6cf5dabcbc99f",
+    "INDEPENDENT.md": "8d13fcb95fbeb6973040d52c3cb6c40aacf9b1f9"
+  }
+}

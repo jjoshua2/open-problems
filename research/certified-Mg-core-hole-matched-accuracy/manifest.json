@@ -1,0 +1,27 @@
+{
+  "status": "AUTHOR exact nested core-pair fallback PASS, matched arms individually nonwin, primary nominal all nonwin",
+  "instance": "Atom/Mg_q0_s0_none",
+  "files": {
+    "prereg.json": "5d822826c83b2e297c511ccba3f27f39ecbe81c2",
+    "model-proposal-exact.js": "6e8531e9c7528e9a1059fc416089665ef37b88e5",
+    "verify.js": "d6ead6e0952d2e5b63653fc251d43f7e5a296351",
+    "prior-author.json": "2fcff899d5a9d32ce6fbb6510431e1de636bfd54",
+    "prior-peer.json": "0b5ac16ed1715a9564b330221f5e19939fe8643c",
+    "prior-projected.json": "9dbee99abb1de41430a0a3a2c516674f78ca1b27",
+    "priorRow.json": "dd1f996313fcf4970e128823cd4a1d9a8f966cc9",
+    "source.json": "3e109e02a0aa556bd0e9cf980347934086ec1f31",
+    "selection.json": "3c08cff865e335ce2ebbab55155035f83eb1b2f1",
+    "comparisons.json": "8d9b1e9ffea581053ad5354f6e963c84df3d7231",
+    "coreSingle.json": "2caa21c26ca792daa6841a186b33a25d8e3e425c",
+    "coreSingle-receipt.json": "11d15766f7771248016544b67e4cec5988e57cba",
+    "coreSingle-projected.json": "84658c341912ad71e81b19b3831bdb9d15251013",
+    "valenceMatched.json": "dbc72d6f53253cff6e30f794d1b9dd776ea19980",
+    "valenceMatched-receipt.json": "e0fa0c79f10384079695ce15e4806a80536206f3",
+    "valenceMatched-projected.json": "78bea31f06b6d4387102a69d9497ecad0230e412",
+    "corePair.json": "d59bea31187f466ff6d485a7731fac4305318f71",
+    "corePair-receipt.json": "2ae1612f88cad488f7ff7d588550fda433d73dd6",
+    "corePair-projected.json": "2fb25978f13d440ec5e32d7fdd4daba2732217b9",
+    "AUTHOR.md": "4f43acdde19c01c437ed6935a402917759b770c3"
+  },
+  "priorArchive": "c17ccbc3166974e8868a4b9fbd90132d89c05d5e"
+}

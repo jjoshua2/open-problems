@@ -338,3 +338,11 @@ Next live heldouts: N42 M1 streamed full continuum (strict membership of child p
 ## J1J2 .5 full first-excitation transfer without cut repair (December 27)
 
 [Independent FULL PASS](research/certified-J1J2-P16-j05-full-first-excitation/independent/README.md): 39 exact blocks and pure spin lifts, unique singlets A1/B1, gap [.308923351394,.329014412563] J. First identity differs from .25; finite discrete coupling comparison only. Reusable fixed-rank positivity and explicit spin projection, new literal lower−2117/4000/site, no nominal energy win.
+
+## Mg missing-core diagnostic and nested fallback (December 27)
+
+[Independent FULL PASS](research/certified-Mg-core-hole-matched-accuracy/independent/INDEPENDENT.md): equal6254 core-hole/valence supports give matched core advantage .016922504154 Ha; both alone miss .02 gate. Adding49 core-pair words yields .027267577287 total gain and U−199.720734689460, not matched. Residual rank near ties and all594 word membership match independently; selection cost not equal by inference. Nominal deficit .332855310540 remains. Candidate heldout Ne tests fixed donor core diagnostic with no retuning; do not count before peer.
+
+## P12 ordered thermal comparison: absolute success, material nonwin (December 27)
+
+[Independent FULL PASS](research/certified-Holstein-P12-thermal-ordered-projector/independent/INDEPENDENT.md): sorted branchwise minmax maximum across 10 comparator eigenvalue sequences, then baseline infinite tail, not pointwise sums or operator maximum. Fixed M0 ≥99% singlet through .0015 both strongest matched and new; odds gain1.459× <2, extension <10%. Reuse exact prior poles/relative mode but do not infer actual transition or full Gibbs ground mass.

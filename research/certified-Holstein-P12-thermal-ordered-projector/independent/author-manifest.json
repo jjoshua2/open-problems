@@ -1,0 +1,12 @@
+{
+  "kind": "P12 low-temperature singlet-sector minmax absolute pass material nonwin",
+  "preregister": "15c8a7554bc6a2d9280d42ee3b594328502b6116",
+  "followup": "52016fdd66ad4396290f29e1eed6cf5dabcbc99f",
+  "source": "2348c933659dca22ddc45a0504273705883df334",
+  "code": "1e8b23d9e4a0467206f0678bdee7450629638dbe",
+  "q": "ab29f0eec256789096b945310e21da373262aa62",
+  "rows": "6a23ab31f184dbf8d3d73b706ca3d386e83bae48",
+  "note": "7cd7448239348f93aefcd4dc2a5b0b0b556bf078",
+  "priorSpinPeer": "f95ef3cd24671fe9c4acabc631949f3fa3f5ae53",
+  "priorUpperPeer": "c54d2296471ffd2fc00bb0aaecd3925ace6ed54e"
+}
