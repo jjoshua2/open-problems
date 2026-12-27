@@ -1149,3 +1149,11 @@ Actual all-electron neutral N Z7, fixed4+3 or5+2. Exact orthogonal radial 1s/2s 
 |---|---:|---:|---|
 | Atom/N_q0_s1_none | −54.159198223353 Ha | −54.159198223353 | Exact screened Slater S3/2 spin-lowered trial |
 | Atom/N_q0_s3_none | −54.159198223353 Ha | −54.159198223353 | Exact screened Slater S3/2 highest-weight trial |
+
+## Be354 joint nuclear precision matched control exact upper (December 27)
+
+Actual neutral all-electron four-electron Atom/Be_q0_s0_none; prior exact rank274 U−14.660067269015. Equal processed9523 candidates, common7283 plus2240 joint rank-two nuclear increments or generic replacement. Matched cap354 conventional replacement U−14.662551765511, true improvement [.002484496496,.002484496497]; joint U−14.662362319112, gain [.002295050096,.002295050097]. Both miss .003 fallback and nominal +2σ target−14.66722. Joint slightly wins rank294 by .000039367645 then loses324/354, final control advantage≥.000189446399. Matching selected matrix/rank/pool, screening calls9249/11489 (actual total3390128/3392368), not exact equal compute. Main selects8 joint updates, no net selection benefit. Independent all7 outward intervals/21 intersections,1407920 wedge terms,351980 primitive evaluations, witness/source/rank/pool/checkpoint controls exact. Nominal−14.66736±.00007 gap .004808234489; no new ground spin, lower, phase or MC-band agreement. [Independent FULL PASS](research/certified-Be-354-joint-nuclear-control-nonwin/INDEPENDENT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Be_q0_s0_none | −14.662551765511 Ha | −14.662551765511 | Exact ECG generic replacement residual continuation |

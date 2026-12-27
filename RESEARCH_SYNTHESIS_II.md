@@ -41,3 +41,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## Shell-radius reserve n3 transfer strengthens actual N core diagnostic (December 27)
 
 [N full continuum peer](research/certified-N-n3-shell-radius-transfer/independent/README.md): simultaneous inverse compression with n1/2/3 correct offdiagonal radius PSD reserve improves named 1s double occupancy floor .40575→.47018 (matched stronger-U n2 .41346), strengthens saturated-spin separation and makes R2/7 joint spatial event positive. Includes n≥4 continuum and exact Pauli counts, no actual occupancy delta or spin ordering. Improved screened S3/2 Slater U, nominal VMC stronger. This supplies transferable shell-reserve bounds without truncated orbital eigenvalues.
+
+## Simultaneous nuclear-width proposal nonwin on Be354 (December 27)
+
+[Be354 independent matched comparison](research/certified-Be-354-joint-nuclear-control-nonwin/INDEPENDENT.md): rank-two joint opposite-spin nuclear precision increments win briefly at rank294, lose later against generic replacements. Best exact control improves .002484496496 Ha, both .003 fallback fail. Equal pool and rank, separately report small screening-cost difference; no universal negative. Use ordinary residual selection control, do not infer physical basis limits. Nominal VMC still .00481 Ha stronger.

@@ -1,0 +1,27 @@
+{
+  "status": "INDEPENDENT FULL PASS exact smaller upper; both prereg nonwins",
+  "instance": "Atom/Be_q0_s0_none",
+  "files": {
+    "proposal.js": "42ab9c0baeb48d17702eea12b711c7ae14c5ae2b",
+    "verify.js": "ac88aa545a21c99771a14ec998e0e1d1a189daf9",
+    "proposal-joint.json": "c4adafe28dc54bf291c2b33135166f5113923f5d",
+    "proposal-ablation.json": "dea7aabe23eff0d0f6693f2f7d7f6248c05d8281",
+    "checkpoint-joint294.json": "5b2db5bb88dc3fe97b14c504ffe225f15007d836",
+    "checkpoint-joint324.json": "245e32cffde5b4248431d5b13339b337ebf16e9d",
+    "checkpoint-ablation294.json": "52ff2cc51f0d5865344ce57711ce54f8c999063c",
+    "checkpoint-ablation324.json": "6d18558ef14791ebe1b4d885ae341ec963818ae6",
+    "rank-pool-telemetry.json": "ff331e06e6dd6f4cdfac1931da1fac24ab3b6a5f",
+    "inputs.json": "e8f2b28060e08606514074acf8852d7adf20cb44",
+    "rows.json": "f75cd6c79f2d2f9c09cbbd26ab66ab3d9bed2662",
+    "prior-274-inputs.json": "b3c5601998e5c123f7a1c9b8924d72bdee51a251",
+    "prior-274-author-manifest.json": "f4ae4fdbedde62b00b9d5fd5c8128eaedbd6db2f",
+    "prior-274-peer-manifest.json": "de977cbaeae2104513e15c7383d93052be109212",
+    "actual-Be.source.json": "4bdab68a8d3378cd5ef9a2879a1d1b88a42c529b",
+    "prior-lower.csv": "1e6631be22d315ddfe30721e4a3deee3a28bceb3",
+    "AUTHOR.md": "11325302a20469c1a66a9a0193836e9dfd007ac0",
+    "author-manifest.json": "c3d5367e86c109a68dbfdf5a203ab99ab0786022",
+    "INDEPENDENT.js": "75522d8ac2eb2a351cde52a3f7e6356d7962f047",
+    "independent-rows.json": "ebafcd6642ac27c80c448aae497b45b88bc7bb73",
+    "INDEPENDENT.md": "f97080d44c287860b952d0fc8ea6914d68733e15"
+  }
+}

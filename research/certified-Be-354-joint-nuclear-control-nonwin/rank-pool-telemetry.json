@@ -1,0 +1,1204 @@
+{
+  "N": 9523,
+  "commonN": 7283,
+  "jointN": 2240,
+  "commonPoolIdentical": true,
+  "noReplacementJointOverlap": true,
+  "sourceIds": [
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    273,
+    170,
+    206,
+    31,
+    168,
+    129,
+    208,
+    184,
+    185,
+    172,
+    166,
+    152,
+    70,
+    134,
+    192,
+    209,
+    202,
+    163,
+    176,
+    190,
+    128
+  ],
+  "structuredKeys": 8289,
+  "arms": [
+    {
+      "mode": "joint",
+      "poolTags": {
+        "seed": 274,
+        "pair": 2555,
+        "nuclear": 3457,
+        "common-mutation": 997,
+        "joint-nuclear": 2240
+      },
+      "selected": [
+        {
+          "rank": 275,
+          "tag": "nuclear",
+          "index": 217,
+          "i": 0,
+          "b": "5000000000"
+        },
+        {
+          "rank": 276,
+          "tag": "nuclear",
+          "index": 271,
+          "i": 2,
+          "b": "5000000000"
+        },
+        {
+          "rank": 277,
+          "tag": "nuclear",
+          "index": 219,
+          "i": 2,
+          "b": "15000000"
+        },
+        {
+          "rank": 278,
+          "tag": "nuclear",
+          "index": 215,
+          "i": 2,
+          "b": "1500000000"
+        },
+        {
+          "rank": 279,
+          "tag": "nuclear",
+          "index": 166,
+          "i": 2,
+          "b": "5000000"
+        },
+        {
+          "rank": 280,
+          "tag": "nuclear",
+          "index": 261,
+          "i": 2,
+          "b": "150000000"
+        },
+        {
+          "rank": 281,
+          "tag": "nuclear",
+          "index": 245,
+          "i": 2,
+          "b": "400000"
+        },
+        {
+          "rank": 282,
+          "tag": "nuclear",
+          "index": 244,
+          "i": 2,
+          "b": "5000000"
+        },
+        {
+          "rank": 283,
+          "tag": "nuclear",
+          "index": 184,
+          "i": 2,
+          "b": "15000000"
+        },
+        {
+          "rank": 284,
+          "tag": "nuclear",
+          "index": 184,
+          "i": 2,
+          "b": "1500000"
+        },
+        {
+          "rank": 285,
+          "tag": "pair",
+          "index": 218,
+          "i": 0,
+          "j": 2,
+          "b": "20000000"
+        },
+        {
+          "rank": 286,
+          "tag": "joint-nuclear",
+          "index": 235,
+          "i": 0,
+          "j": 2,
+          "b": "3000000"
+        },
+        {
+          "rank": 287,
+          "tag": "pair",
+          "index": 202,
+          "i": 0,
+          "j": 2,
+          "b": "6000000"
+        },
+        {
+          "rank": 288,
+          "tag": "pair",
+          "index": 163,
+          "i": 0,
+          "j": 2,
+          "b": "6000000"
+        },
+        {
+          "rank": 289,
+          "tag": "joint-nuclear",
+          "index": 258,
+          "i": 0,
+          "j": 3,
+          "b": "800000"
+        },
+        {
+          "rank": 290,
+          "tag": "common-mutation"
+        },
+        {
+          "rank": 291,
+          "tag": "common-mutation"
+        },
+        {
+          "rank": 292,
+          "tag": "nuclear",
+          "index": 129,
+          "i": 0,
+          "b": "1500000"
+        },
+        {
+          "rank": 293,
+          "tag": "nuclear",
+          "index": 172,
+          "i": 0,
+          "b": "5000000"
+        },
+        {
+          "rank": 294,
+          "tag": "nuclear",
+          "index": 228,
+          "i": 0,
+          "b": "5000000"
+        },
+        {
+          "rank": 295,
+          "tag": "pair",
+          "index": 246,
+          "i": 0,
+          "j": 2,
+          "b": "2000000"
+        },
+        {
+          "rank": 296,
+          "tag": "pair",
+          "index": 185,
+          "i": 0,
+          "j": 2,
+          "b": "600000"
+        },
+        {
+          "rank": 297,
+          "tag": "nuclear",
+          "index": 247,
+          "i": 2,
+          "b": "5000000"
+        },
+        {
+          "rank": 298,
+          "tag": "joint-nuclear",
+          "index": 217,
+          "i": 1,
+          "j": 2,
+          "b": "50000"
+        },
+        {
+          "rank": 299,
+          "tag": "nuclear",
+          "index": 223,
+          "i": 0,
+          "b": "5000000"
+        },
+        {
+          "rank": 300,
+          "tag": "nuclear",
+          "index": 267,
+          "i": 2,
+          "b": "15000000"
+        },
+        {
+          "rank": 301,
+          "tag": "nuclear",
+          "index": 267,
+          "i": 2,
+          "b": "5000000"
+        },
+        {
+          "rank": 302,
+          "tag": "pair",
+          "index": 70,
+          "i": 0,
+          "j": 2,
+          "b": "600000"
+        },
+        {
+          "rank": 303,
+          "tag": "common-mutation"
+        },
+        {
+          "rank": 304,
+          "tag": "joint-nuclear",
+          "index": 256,
+          "i": 0,
+          "j": 2,
+          "b": "3000000"
+        },
+        {
+          "rank": 305,
+          "tag": "joint-nuclear",
+          "index": 230,
+          "i": 1,
+          "j": 2,
+          "b": "800000"
+        },
+        {
+          "rank": 306,
+          "tag": "nuclear",
+          "index": 244,
+          "i": 0,
+          "b": "15000000"
+        },
+        {
+          "rank": 307,
+          "tag": "nuclear",
+          "index": 244,
+          "i": 0,
+          "b": "150000000"
+        },
+        {
+          "rank": 308,
+          "tag": "nuclear",
+          "index": 264,
+          "i": 2,
+          "b": "25000"
+        },
+        {
+          "rank": 309,
+          "tag": "nuclear",
+          "index": 264,
+          "i": 2,
+          "b": "5000000"
+        },
+        {
+          "rank": 310,
+          "tag": "nuclear",
+          "index": 218,
+          "i": 0,
+          "b": "500000000"
+        },
+        {
+          "rank": 311,
+          "tag": "nuclear",
+          "index": 216,
+          "i": 2,
+          "b": "50000000"
+        },
+        {
+          "rank": 312,
+          "tag": "nuclear",
+          "index": 264,
+          "i": 0,
+          "b": "15000000"
+        },
+        {
+          "rank": 313,
+          "tag": "nuclear",
+          "index": 266,
+          "i": 3,
+          "b": "5000000"
+        },
+        {
+          "rank": 314,
+          "tag": "joint-nuclear",
+          "index": 225,
+          "i": 0,
+          "j": 2,
+          "b": "12000000"
+        },
+        {
+          "rank": 315,
+          "tag": "nuclear",
+          "index": 236,
+          "i": 0,
+          "b": "5000000"
+        },
+        {
+          "rank": 316,
+          "tag": "nuclear",
+          "index": 227,
+          "i": 0,
+          "b": "5000000"
+        },
+        {
+          "rank": 317,
+          "tag": "nuclear",
+          "index": 228,
+          "i": 3,
+          "b": "1500000"
+        },
+        {
+          "rank": 318,
+          "tag": "pair",
+          "index": 240,
+          "i": 0,
+          "j": 2,
+          "b": "75000"
+        },
+        {
+          "rank": 319,
+          "tag": "nuclear",
+          "index": 238,
+          "i": 0,
+          "b": "50000000"
+        },
+        {
+          "rank": 320,
+          "tag": "nuclear",
+          "index": 214,
+          "i": 0,
+          "b": "500000000"
+        },
+        {
+          "rank": 321,
+          "tag": "nuclear",
+          "index": 238,
+          "i": 0,
+          "b": "150000000"
+        },
+        {
+          "rank": 322,
+          "tag": "pair",
+          "index": 273,
+          "i": 0,
+          "j": 2,
+          "b": "2000000"
+        },
+        {
+          "rank": 323,
+          "tag": "pair",
+          "index": 202,
+          "i": 1,
+          "j": 2,
+          "b": "200000"
+        },
+        {
+          "rank": 324,
+          "tag": "common-mutation"
+        },
+        {
+          "rank": 325,
+          "tag": "pair",
+          "index": 221,
+          "i": 1,
+          "j": 3,
+          "b": "200000"
+        },
+        {
+          "rank": 326,
+          "tag": "nuclear",
+          "index": 209,
+          "i": 2,
+          "b": "150000000"
+        },
+        {
+          "rank": 327,
+          "tag": "pair",
+          "index": 258,
+          "i": 0,
+          "j": 3,
+          "b": "600000"
+        },
+        {
+          "rank": 328,
+          "tag": "pair",
+          "index": 223,
+          "i": 1,
+          "j": 3,
+          "b": "25000"
+        },
+        {
+          "rank": 329,
+          "tag": "pair",
+          "index": 247,
+          "i": 0,
+          "j": 2,
+          "b": "200000"
+        },
+        {
+          "rank": 330,
+          "tag": "nuclear",
+          "index": 128,
+          "i": 1,
+          "b": "400000"
+        },
+        {
+          "rank": 331,
+          "tag": "joint-nuclear",
+          "index": 271,
+          "i": 0,
+          "j": 2,
+          "b": "12000000"
+        },
+        {
+          "rank": 332,
+          "tag": "pair",
+          "index": 271,
+          "i": 1,
+          "j": 2,
+          "b": "75000"
+        },
+        {
+          "rank": 333,
+          "tag": "common-mutation"
+        },
+        {
+          "rank": 334,
+          "tag": "nuclear",
+          "index": 231,
+          "i": 2,
+          "b": "500000000"
+        },
+        {
+          "rank": 335,
+          "tag": "common-mutation"
+        },
+        {
+          "rank": 336,
+          "tag": "nuclear",
+          "index": 250,
+          "i": 0,
+          "b": "50000000"
+        },
+        {
+          "rank": 337,
+          "tag": "nuclear",
+          "index": 236,
+          "i": 0,
+          "b": "1500000"
+        },
+        {
+          "rank": 338,
+          "tag": "nuclear",
+          "index": 219,
+          "i": 0,
+          "b": "25000"
+        },
+        {
+          "rank": 339,
+          "tag": "nuclear",
+          "index": 236,
+          "i": 0,
+          "b": "150000000"
+        },
+        {
+          "rank": 340,
+          "tag": "common-mutation"
+        },
+        {
+          "rank": 341,
+          "tag": "common-mutation"
+        },
+        {
+          "rank": 342,
+          "tag": "pair",
+          "index": 184,
+          "i": 0,
+          "j": 2,
+          "b": "600000"
+        },
+        {
+          "rank": 343,
+          "tag": "joint-nuclear",
+          "index": 247,
+          "i": 1,
+          "j": 2,
+          "b": "200000"
+        },
+        {
+          "rank": 344,
+          "tag": "nuclear",
+          "index": 176,
+          "i": 2,
+          "b": "1500000"
+        },
+        {
+          "rank": 345,
+          "tag": "nuclear",
+          "index": 220,
+          "i": 2,
+          "b": "400000"
+        },
+        {
+          "rank": 346,
+          "tag": "nuclear",
+          "index": 184,
+          "i": 2,
+          "b": "150000000"
+        },
+        {
+          "rank": 347,
+          "tag": "nuclear",
+          "index": 217,
+          "i": 2,
+          "b": "50000000"
+        },
+        {
+          "rank": 348,
+          "tag": "nuclear",
+          "index": 252,
+          "i": 2,
+          "b": "500000000"
+        },
+        {
+          "rank": 349,
+          "tag": "nuclear",
+          "index": 224,
+          "i": 2,
+          "b": "150000000"
+        },
+        {
+          "rank": 350,
+          "tag": "nuclear",
+          "index": 264,
+          "i": 2,
+          "b": "15000000"
+        },
+        {
+          "rank": 351,
+          "tag": "nuclear",
+          "index": 250,
+          "i": 2,
+          "b": "5000000"
+        },
+        {
+          "rank": 352,
+          "tag": "nuclear",
+          "index": 250,
+          "i": 2,
+          "b": "400000"
+        },
+        {
+          "rank": 353,
+          "tag": "nuclear",
+          "index": 228,
+          "i": 0,
+          "b": "100000"
+        },
+        {
+          "rank": 354,
+          "tag": "pair",
+          "index": 209,
+          "i": 0,
+          "j": 2,
+          "b": "6000000"
+        }
+      ],
+      "selectedCounts": {
+        "nuclear": 48,
+        "pair": 16,
+        "joint-nuclear": 8,
+        "common-mutation": 8
+      },
+      "evals": 3390128,
+      "gradEvals": 716549,
+      "rankingMs": 28994,
+      "wallMs": 242210
+    },
+    {
+      "mode": "ablation",
+      "poolTags": {
+        "seed": 274,
+        "pair": 2555,
+        "nuclear": 3457,
+        "common-mutation": 997,
+        "replacement-mutation": 2240
+      },
+      "selected": [
+        {
+          "rank": 275,
+          "tag": "nuclear",
+          "index": 217,
+          "i": 0,
+          "b": "5000000000"
+        },
+        {
+          "rank": 276,
+          "tag": "nuclear",
+          "index": 271,
+          "i": 2,
+          "b": "5000000000"
+        },
+        {
+          "rank": 277,
+          "tag": "nuclear",
+          "index": 219,
+          "i": 2,
+          "b": "15000000"
+        },
+        {
+          "rank": 278,
+          "tag": "nuclear",
+          "index": 215,
+          "i": 2,
+          "b": "1500000000"
+        },
+        {
+          "rank": 279,
+          "tag": "nuclear",
+          "index": 166,
+          "i": 2,
+          "b": "5000000"
+        },
+        {
+          "rank": 280,
+          "tag": "nuclear",
+          "index": 261,
+          "i": 2,
+          "b": "150000000"
+        },
+        {
+          "rank": 281,
+          "tag": "nuclear",
+          "index": 245,
+          "i": 2,
+          "b": "400000"
+        },
+        {
+          "rank": 282,
+          "tag": "nuclear",
+          "index": 244,
+          "i": 2,
+          "b": "5000000"
+        },
+        {
+          "rank": 283,
+          "tag": "nuclear",
+          "index": 184,
+          "i": 2,
+          "b": "15000000"
+        },
+        {
+          "rank": 284,
+          "tag": "nuclear",
+          "index": 184,
+          "i": 2,
+          "b": "1500000"
+        },
+        {
+          "rank": 285,
+          "tag": "pair",
+          "index": 218,
+          "i": 0,
+          "j": 2,
+          "b": "20000000"
+        },
+        {
+          "rank": 286,
+          "tag": "pair",
+          "index": 202,
+          "i": 0,
+          "j": 2,
+          "b": "6000000"
+        },
+        {
+          "rank": 287,
+          "tag": "nuclear",
+          "index": 250,
+          "i": 0,
+          "b": "50000000"
+        },
+        {
+          "rank": 288,
+          "tag": "pair",
+          "index": 209,
+          "i": 0,
+          "j": 2,
+          "b": "2000000"
+        },
+        {
+          "rank": 289,
+          "tag": "pair",
+          "index": 172,
+          "i": 0,
+          "j": 2,
+          "b": "6000000"
+        },
+        {
+          "rank": 290,
+          "tag": "pair",
+          "index": 170,
+          "i": 0,
+          "j": 2,
+          "b": "2000000"
+        },
+        {
+          "rank": 291,
+          "tag": "pair",
+          "index": 185,
+          "i": 0,
+          "j": 2,
+          "b": "600000"
+        },
+        {
+          "rank": 292,
+          "tag": "nuclear",
+          "index": 244,
+          "i": 2,
+          "b": "1500000"
+        },
+        {
+          "rank": 293,
+          "tag": "nuclear",
+          "index": 172,
+          "i": 0,
+          "b": "15000000"
+        },
+        {
+          "rank": 294,
+          "tag": "nuclear",
+          "index": 168,
+          "i": 0,
+          "b": "1500000"
+        },
+        {
+          "rank": 295,
+          "tag": "nuclear",
+          "index": 261,
+          "i": 0,
+          "b": "400000"
+        },
+        {
+          "rank": 296,
+          "tag": "nuclear",
+          "index": 272,
+          "i": 0,
+          "b": "1500000"
+        },
+        {
+          "rank": 297,
+          "tag": "nuclear",
+          "index": 228,
+          "i": 0,
+          "b": "5000000"
+        },
+        {
+          "rank": 298,
+          "tag": "pair",
+          "index": 258,
+          "i": 0,
+          "j": 3,
+          "b": "600000"
+        },
+        {
+          "rank": 299,
+          "tag": "common-mutation"
+        },
+        {
+          "rank": 300,
+          "tag": "replacement-mutation"
+        },
+        {
+          "rank": 301,
+          "tag": "replacement-mutation"
+        },
+        {
+          "rank": 302,
+          "tag": "common-mutation"
+        },
+        {
+          "rank": 303,
+          "tag": "replacement-mutation"
+        },
+        {
+          "rank": 304,
+          "tag": "common-mutation"
+        },
+        {
+          "rank": 305,
+          "tag": "nuclear",
+          "index": 240,
+          "i": 2,
+          "b": "1500000"
+        },
+        {
+          "rank": 306,
+          "tag": "nuclear",
+          "index": 217,
+          "i": 1,
+          "b": "25000"
+        },
+        {
+          "rank": 307,
+          "tag": "replacement-mutation"
+        },
+        {
+          "rank": 308,
+          "tag": "nuclear",
+          "index": 230,
+          "i": 1,
+          "b": "1500000"
+        },
+        {
+          "rank": 309,
+          "tag": "nuclear",
+          "index": 176,
+          "i": 2,
+          "b": "1500000"
+        },
+        {
+          "rank": 310,
+          "tag": "nuclear",
+          "index": 230,
+          "i": 0,
+          "b": "15000000"
+        },
+        {
+          "rank": 311,
+          "tag": "common-mutation"
+        },
+        {
+          "rank": 312,
+          "tag": "nuclear",
+          "index": 264,
+          "i": 2,
+          "b": "15000000"
+        },
+        {
+          "rank": 313,
+          "tag": "replacement-mutation"
+        },
+        {
+          "rank": 314,
+          "tag": "nuclear",
+          "index": 243,
+          "i": 0,
+          "b": "500000000"
+        },
+        {
+          "rank": 315,
+          "tag": "nuclear",
+          "index": 214,
+          "i": 0,
+          "b": "500000000"
+        },
+        {
+          "rank": 316,
+          "tag": "replacement-mutation"
+        },
+        {
+          "rank": 317,
+          "tag": "common-mutation"
+        },
+        {
+          "rank": 318,
+          "tag": "nuclear",
+          "index": 233,
+          "i": 2,
+          "b": "15000000"
+        },
+        {
+          "rank": 319,
+          "tag": "replacement-mutation"
+        },
+        {
+          "rank": 320,
+          "tag": "replacement-mutation"
+        },
+        {
+          "rank": 321,
+          "tag": "nuclear",
+          "index": 256,
+          "i": 3,
+          "b": "15000000"
+        },
+        {
+          "rank": 322,
+          "tag": "nuclear",
+          "index": 236,
+          "i": 0,
+          "b": "15000000"
+        },
+        {
+          "rank": 323,
+          "tag": "nuclear",
+          "index": 31,
+          "i": 2,
+          "b": "150000000"
+        },
+        {
+          "rank": 324,
+          "tag": "replacement-mutation"
+        },
+        {
+          "rank": 325,
+          "tag": "nuclear",
+          "index": 228,
+          "i": 3,
+          "b": "1500000"
+        },
+        {
+          "rank": 326,
+          "tag": "nuclear",
+          "index": 238,
+          "i": 0,
+          "b": "150000000"
+        },
+        {
+          "rank": 327,
+          "tag": "nuclear",
+          "index": 236,
+          "i": 0,
+          "b": "150000000"
+        },
+        {
+          "rank": 328,
+          "tag": "nuclear",
+          "index": 128,
+          "i": 1,
+          "b": "400000"
+        },
+        {
+          "rank": 329,
+          "tag": "common-mutation"
+        },
+        {
+          "rank": 330,
+          "tag": "nuclear",
+          "index": 230,
+          "i": 0,
+          "b": "150000000"
+        },
+        {
+          "rank": 331,
+          "tag": "nuclear",
+          "index": 254,
+          "i": 0,
+          "b": "50000000"
+        },
+        {
+          "rank": 332,
+          "tag": "nuclear",
+          "index": 248,
+          "i": 2,
+          "b": "1500000"
+        },
+        {
+          "rank": 333,
+          "tag": "nuclear",
+          "index": 264,
+          "i": 2,
+          "b": "25000"
+        },
+        {
+          "rank": 334,
+          "tag": "replacement-mutation"
+        },
+        {
+          "rank": 335,
+          "tag": "common-mutation"
+        },
+        {
+          "rank": 336,
+          "tag": "pair",
+          "index": 217,
+          "i": 0,
+          "j": 2,
+          "b": "2000000"
+        },
+        {
+          "rank": 337,
+          "tag": "nuclear",
+          "index": 184,
+          "i": 2,
+          "b": "5000000"
+        },
+        {
+          "rank": 338,
+          "tag": "nuclear",
+          "index": 225,
+          "i": 0,
+          "b": "50000000"
+        },
+        {
+          "rank": 339,
+          "tag": "pair",
+          "index": 256,
+          "i": 0,
+          "j": 3,
+          "b": "20000000"
+        },
+        {
+          "rank": 340,
+          "tag": "nuclear",
+          "index": 218,
+          "i": 3,
+          "b": "100000"
+        },
+        {
+          "rank": 341,
+          "tag": "pair",
+          "index": 209,
+          "i": 0,
+          "j": 2,
+          "b": "6000000"
+        },
+        {
+          "rank": 342,
+          "tag": "nuclear",
+          "index": 267,
+          "i": 2,
+          "b": "100000"
+        },
+        {
+          "rank": 343,
+          "tag": "replacement-mutation"
+        },
+        {
+          "rank": 344,
+          "tag": "nuclear",
+          "index": 266,
+          "i": 3,
+          "b": "5000000"
+        },
+        {
+          "rank": 345,
+          "tag": "nuclear",
+          "index": 264,
+          "i": 2,
+          "b": "500000000"
+        },
+        {
+          "rank": 346,
+          "tag": "nuclear",
+          "index": 227,
+          "i": 2,
+          "b": "5000000000"
+        },
+        {
+          "rank": 347,
+          "tag": "nuclear",
+          "index": 248,
+          "i": 2,
+          "b": "5000000"
+        },
+        {
+          "rank": 348,
+          "tag": "replacement-mutation"
+        },
+        {
+          "rank": 349,
+          "tag": "replacement-mutation"
+        },
+        {
+          "rank": 350,
+          "tag": "nuclear",
+          "index": 172,
+          "i": 0,
+          "b": "5000000"
+        },
+        {
+          "rank": 351,
+          "tag": "nuclear",
+          "index": 166,
+          "i": 0,
+          "b": "25000"
+        },
+        {
+          "rank": 352,
+          "tag": "nuclear",
+          "index": 254,
+          "i": 2,
+          "b": "5000000"
+        },
+        {
+          "rank": 353,
+          "tag": "pair",
+          "index": 227,
+          "i": 1,
+          "j": 2,
+          "b": "600000"
+        },
+        {
+          "rank": 354,
+          "tag": "common-mutation"
+        }
+      ],
+      "selectedCounts": {
+        "nuclear": 48,
+        "pair": 11,
+        "common-mutation": 8,
+        "replacement-mutation": 13
+      },
+      "evals": 3392368,
+      "gradEvals": 719283,
+      "rankingMs": 29633,
+      "wallMs": 241139
+    }
+  ]
+}
