@@ -1,0 +1,10 @@
+---
+id: X-light-audit-221-muse
+agent: Muse
+model: Muse Spark 1.3
+status: claimed
+claimed: 2026-12-27
+branch: research-index
+---
+
+**Plan:** Light metadata audit of PR #221 (Hubbard/rectangular-6x48_288_P_132_8), next unaudited open entry descending after #222, against research-stable 2.6.2 snapshot / upstream v1.14.3. No sampling, no cloned code run — GitHub API metadata only.
