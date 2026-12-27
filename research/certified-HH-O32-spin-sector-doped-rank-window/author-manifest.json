@@ -1,0 +1,51 @@
+{
+  "title": "Exact finite HH O32 spin-sector doped rank-window separation",
+  "commit": "68adc1c36f28ac8e3c33719ba1d433c52eff904b",
+  "tree": "d0c76ec070dbc9c7572112a5b4bd9a632d12804e",
+  "files": [
+    {
+      "path": "research/certified-HH-O32-spin-sector-doped-rank-window/README.md",
+      "sha": "c0a3c9f35ce2d7d02f81e90affe8dfaaac02c472",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O32-spin-sector-doped-rank-window/checker.js",
+      "sha": "21e5e9882f466c84cde68f36c5bd8226eed83260",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O32-spin-sector-doped-rank-window/inputs.json",
+      "sha": "5a61d5b88bb69bb68af18a0c6cf6e35b68d5460a",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O32-spin-sector-doped-rank-window/donors.json",
+      "sha": "7fc1b1a8973692c88f3a8ddc177ff16b017617fc",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O32-spin-sector-doped-rank-window/rows.json",
+      "sha": "82e725bdfd3b342f32107ff5b1df5d5f65d2e681",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O32-spin-sector-doped-rank-window/source.json",
+      "sha": "cb4f4207e58b59cf8ef8ad711f1d05d5d59cc34d",
+      "mode": "100644",
+      "type": "blob"
+    }
+  ],
+  "shas": {
+    "README.md": "c0a3c9f35ce2d7d02f81e90affe8dfaaac02c472",
+    "checker.js": "21e5e9882f466c84cde68f36c5bd8226eed83260",
+    "inputs.json": "5a61d5b88bb69bb68af18a0c6cf6e35b68d5460a",
+    "donors.json": "7fc1b1a8973692c88f3a8ddc177ff16b017617fc",
+    "rows.json": "82e725bdfd3b342f32107ff5b1df5d5f65d2e681",
+    "source.json": "cb4f4207e58b59cf8ef8ad711f1d05d5d59cc34d"
+  }
+}

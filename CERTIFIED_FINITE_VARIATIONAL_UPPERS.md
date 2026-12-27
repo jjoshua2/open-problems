@@ -562,4 +562,10 @@ Actual H₂ R=7/5 continuum opposite1+1, fixed nuclei +1/R. Heldout same HeH gre
 
 | Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
 |---|---:|---:|---|---|---|
-| HEG3D/sc_14_P_7_7_0.1 | 748378533568177/7000000000000 Ha/e | 748378533568177/500000000000 Ha total | Exact 717 determinant signed cubic full continuum Rayleigh | Strict active U gain; CCSDT nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-signed-cubic-CI-upper/independent/README.md) |
+| HEG3D/sc_14_P_7_7_0.1 historical | 748378533568177/7000000000000 Ha/e | 748378533568177/500000000000 Ha total | Exact 717 determinant signed cubic full continuum Rayleigh | Strict active U gain; CCSDT nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-signed-cubic-CI-upper/independent/README.md) |
+
+## Actual SC14 rs.1 complete sphere CID full continuum upper
+
+| Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
+|---|---:|---:|---|---|---|
+| HEG3D/sc_14_P_7_7_0.1 | 213807232053591/2000000000000 Ha/e | 1496650624375137/1000000000000 Ha total | Exact 3045 determinant complete sphere CID signed continuum Rayleigh | Strict active U gain; CCSDT nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-complete-K6-CID-upper/independent/README.md) |

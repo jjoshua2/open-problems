@@ -1,0 +1,119 @@
+{
+  "live": [
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U1_w5_g3.16228",
+      "sha": "c57e252f4d23aaf5f1b2c008565b864437d6c69e",
+      "data": {
+        "model": "HubbardHolstein",
+        "lattice": "chain",
+        "n_sites": 32,
+        "boundary": "O",
+        "params": {
+          "t": 1,
+          "U": 1,
+          "w": 5,
+          "g": 3.16227766017,
+          "spinless": false,
+          "N_up": 16,
+          "N_dn": 16
+        },
+        "instance_id": "HubbardHolstein/chain_32_O_e32_U1_w5_g3.16228",
+        "rows": [
+          {
+            "energy": -125.856,
+            "sigma": null,
+            "energy_variance": null,
+            "dof": 32,
+            "einf": null,
+            "v_score": null,
+            "method": "DMRG",
+            "ansatz": null,
+            "method_detail": "phonon cutoff 8",
+            "method_as_published": "DMRG (Fehske & Jeckelmann), 8 phonons",
+            "family": "tensor network",
+            "bound_type": "variational",
+            "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+            "reference": "H. Fehske and E. Jeckelmann, unpublished DMRG energies of the open 32-site chain, printed in Sandhoefer & Chan, Density matrix embedding theory for interacting electron-phonon systems, Phys. Rev. B 94, 085115 (2016), Table I, arXiv:1602.04195 (acknowledgements)",
+            "peer_reviewed": true,
+            "source": "sweep-allresults-2026-11-26",
+            "provenance": "secondary",
+            "verified": {
+              "checked_on": "2026-11-26",
+              "method": "source text of arXiv:1602.04195 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; first reading (2026-11-16), full reading of the paper and of Ref. 22 (2026-11-25)",
+              "reported_as": "-3.933",
+              "note": "Table I, ω = 5, λ = 4, U = 1, column DMRG Energy (line 260); the DMRG energies of Fehske and Jeckelmann (lines 186-187), supplied to the authors (acknowledgements, line 342); Fehske, Hager & Jeckelmann, EPL 84, 57001 (2008), the DMRG study of this chain, read in full, shows no ground-state energies; version read: the journal text (PRB 94, 085115, same Table I) and the arXiv text (sources/1602.04195.txt), 2026-11-25 | Eq. (1), lines 44-50: H = sum_<ij>,s t c+_is c_js + U sum n_i,up n_i,dn + w0 sum a+_i a_i + g sum n_i (a+_i + a_i), coupling to n_i, no zero-point term; lambda = 2 g^2 / w0 and all units t = 1 (line 190), so g = sqrt(lambda w0 / 2). Table I (lines 247-266): energies per site, phmax = 8; DMRG with open, DMET with antiperiodic boundaries and a 2-site impurity cluster (lines 193-197), DMET also on 504 sites (lines 210-212). Implied, not stated (RULES.md 8): (1) half filling. The g = 0, U -> infinity limit is called a Mott insulator (lines 206-209), and the DMRG reference energies are Fehske and Jeckelmann's (lines 186-187, 342), whose study of this chain is 'Metallicity in the half-filled Holstein-Hubbard model' (Ref. 22, EPL 84, 57001, energies 'at half-filling with Ne=N'). (2) the energy zero of Eq. (1), not of the shifted Eq. (2), which drops a constant of lambda/2 per site at half filling (3.2 at lambda = 6.4): the DMET and DMRG columns differ by 0.3 to 5.6 %, so they share one zero, and Fehske and Jeckelmann's Hamiltonian (EPL Eq. (1)) couples to n_i with no shift. No conversion.",
+              "secondary_of": "arXiv:1602.04195"
+            }
+          }
+        ]
+      },
+      "pin": "c57e252f4d23aaf5f1b2c008565b864437d6c69e"
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U1_w5_g4",
+      "sha": "712430641e6a15c56936cb05b802fc0ff97984e5",
+      "data": {
+        "model": "HubbardHolstein",
+        "lattice": "chain",
+        "n_sites": 32,
+        "boundary": "O",
+        "params": {
+          "t": 1,
+          "U": 1,
+          "w": 5,
+          "g": 4,
+          "spinless": false,
+          "N_up": 16,
+          "N_dn": 16
+        },
+        "instance_id": "HubbardHolstein/chain_32_O_e32_U1_w5_g4",
+        "rows": [
+          {
+            "energy": -194.656,
+            "sigma": null,
+            "energy_variance": null,
+            "dof": 32,
+            "einf": null,
+            "v_score": null,
+            "method": "DMRG",
+            "ansatz": null,
+            "method_detail": "phonon cutoff 8",
+            "method_as_published": "DMRG (Fehske & Jeckelmann), 8 phonons",
+            "family": "tensor network",
+            "bound_type": "variational",
+            "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+            "reference": "H. Fehske and E. Jeckelmann, unpublished DMRG energies of the open 32-site chain, printed in Sandhoefer & Chan, Density matrix embedding theory for interacting electron-phonon systems, Phys. Rev. B 94, 085115 (2016), Table I, arXiv:1602.04195 (acknowledgements)",
+            "peer_reviewed": true,
+            "source": "sweep-allresults-2026-11-26",
+            "provenance": "secondary",
+            "verified": {
+              "checked_on": "2026-11-26",
+              "method": "source text of arXiv:1602.04195 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; first reading (2026-11-16), full reading of the paper and of Ref. 22 (2026-11-25)",
+              "reported_as": "-6.083",
+              "note": "Table I, ω = 5, λ = 6.4, U = 1, column DMRG Energy (line 259); the DMRG energies of Fehske and Jeckelmann (lines 186-187), supplied to the authors (acknowledgements, line 342); Fehske, Hager & Jeckelmann, EPL 84, 57001 (2008), the DMRG study of this chain, read in full, shows no ground-state energies; version read: the journal text (PRB 94, 085115, same Table I) and the arXiv text (sources/1602.04195.txt), 2026-11-25 | Eq. (1), lines 44-50: H = sum_<ij>,s t c+_is c_js + U sum n_i,up n_i,dn + w0 sum a+_i a_i + g sum n_i (a+_i + a_i), coupling to n_i, no zero-point term; lambda = 2 g^2 / w0 and all units t = 1 (line 190), so g = sqrt(lambda w0 / 2). Table I (lines 247-266): energies per site, phmax = 8; DMRG with open, DMET with antiperiodic boundaries and a 2-site impurity cluster (lines 193-197), DMET also on 504 sites (lines 210-212). Implied, not stated (RULES.md 8): (1) half filling. The g = 0, U -> infinity limit is called a Mott insulator (lines 206-209), and the DMRG reference energies are Fehske and Jeckelmann's (lines 186-187, 342), whose study of this chain is 'Metallicity in the half-filled Holstein-Hubbard model' (Ref. 22, EPL 84, 57001, energies 'at half-filling with Ne=N'). (2) the energy zero of Eq. (1), not of the shifted Eq. (2), which drops a constant of lambda/2 per site at half filling (3.2 at lambda = 6.4): the DMET and DMRG columns differ by 0.3 to 5.6 %, so they share one zero, and Fehske and Jeckelmann's Hamiltonian (EPL Eq. (1)) couples to n_i with no shift. No conversion.",
+              "secondary_of": "arXiv:1602.04195"
+            }
+          }
+        ]
+      },
+      "pin": "712430641e6a15c56936cb05b802fc0ff97984e5"
+    }
+  ],
+  "L": {
+    "sha": "a1269b4d5c1ccea59eeedc38ed32350be0f2622d",
+    "rows": [
+      "HubbardHolstein/chain_32_O_e32_U1_w5_g3.16228,-103076562500102500044289/25000000000000000000000,-103076562500102500044289/781250000000000000000,-4.1230625000041001,-131.9380000001312001,32,HH4-SAME-G-UNIFORM-HOLDOUT,ready; exact independent prospective uniform-profile full oscillator transfer,\"Actual finite same-g HH4 uniform profile prospective transfer (U1 success, U2 scoped nonwin)\",7804,7,83dc6960b6066e7bef290485500a79f8ba8a43f7,https://github.com/jjoshua2/open-problems/blob/67e1b0f96a618dcf923a93a4ecf457fc013f3d56/CERTIFIED_LOWER_BOUNDS.md#L7804",
+      "HubbardHolstein/chain_32_O_e32_U1_w5_g4,-198159/32000,-198159/1000,-6.19246875,-198.159,32,HH-FOUR-SITE-POSITIVE-SOURCE-TAIL,ready; strict independently audited full oscillator translated finite lower,Actual finite strong Hubbard–Holstein translated four-site full-oscillator lower improvements,7730,6,83dc6960b6066e7bef290485500a79f8ba8a43f7,https://github.com/jjoshua2/open-problems/blob/67e1b0f96a618dcf923a93a4ecf457fc013f3d56/CERTIFIED_LOWER_BOUNDS.md#L7730"
+    ]
+  },
+  "U": {
+    "sha": "e6a4b8d3e6fdd768221399e384c2c9b678199526",
+    "rows": [
+      "| HubbardHolstein/chain_32_O_e32_U1_w5_g4 | −1522825787547/250000000000 (−6.091303150188) | −194.921700806017 | Exact full-phonon 8-dimensional paired-response product minimum raw [−194.921700806018,−194.921700806017]; open actual geometry; not full-space exact. | DMRG printed −194.656 (−6.083/site), strict improvement even versus −6.0835/site rounding edge; not yet official. | [Independent exact restricted proof](research/certified-HH-finite-seam-response/INDEPENDENT_SUBSPACE_AUDIT.md) |",
+      "| HubbardHolstein/chain_32_O_e32_U1_w5_g3.16228 | -121079306181/31250000000 (−3.874537797792) | -121079306181/976562500 = −123.985209529344 | Explicit normalized full-oscillator coherent 4D iterated electronic seam trial on each paired tile; U1 selected coefficients. Rayleigh upper, not restricted eigenminimum; previous first-order upper retained as historical. | DMRG -125.856 total (-3.933/site) stronger nominal; no record. | [Independent exact proof](research/certified-HH-finite-iterated-coherent-seam-upper/INDEPENDENT_AUDIT.md) |"
+    ]
+  },
+  "physicalRegister": "e4fb4839b3b241e4f5355c64ae2f1bb2e6d690c1",
+  "priorLiebWu": "b351b45e76546d19d929d98b69eef80fad1606b3",
+  "priorLiebWuREADME": "29cd7fe98128b47195a7bfbd278cce1d1c632669"
+}

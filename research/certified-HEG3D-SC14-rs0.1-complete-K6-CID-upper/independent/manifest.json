@@ -1,0 +1,16 @@
+{
+  "status": "independent FULL PASS",
+  "intermediate": "239ecbc6713afc1810a98ed644b34b37cb9dfa8f",
+  "final": "d06b0932c3c5d21f957c38e0f1b357f541d15afc",
+  "files": {
+    "audit": "e8bd2152b32ad9139e6847257045e7978b8940b9",
+    "alternate": "c6cb009dd0f341b063a2e26c496198b4dba0a128",
+    "rows": "59e9ac7292c8a789a6c69c7dd15375138e4be944",
+    "scalar": "c8b3e2acbc58666ccba609812ce0142ea599d1ea",
+    "scalarRows": "3e69c237f08110911005ed216f1afa547cc913c2",
+    "cap": "82ee252efacc68922a19df6af6f54f3e74c53f35",
+    "capRows": "30fe8ccf6efc7acd4225cbf694fbfca0552ce1b6",
+    "source": "ea969a2b99f2af84d7673d944140ddaaaaef3c6d",
+    "originalReplay": "435663ff986e83994e9e2e26effde23683ffc572"
+  }
+}
