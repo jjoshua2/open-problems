@@ -1,0 +1,107 @@
+[
+  {
+    "id": "square_121_O_4",
+    "pin": {
+      "sha": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+      "n": 121,
+      "h": 4,
+      "boundary": "O"
+    },
+    "live": {
+      "sha": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+      "n": 121,
+      "h": 4,
+      "boundary": "O"
+    }
+  },
+  {
+    "id": "square_144_O_4",
+    "pin": {
+      "sha": "d89bed65ba94c10ec92ac820be2d2ab533ff59b3",
+      "n": 144,
+      "h": 4,
+      "boundary": "O"
+    },
+    "live": {
+      "sha": "d89bed65ba94c10ec92ac820be2d2ab533ff59b3",
+      "n": 144,
+      "h": 4,
+      "boundary": "O"
+    }
+  },
+  {
+    "id": "square_441_O_4",
+    "pin": {
+      "sha": "2bdf9cc66b49ffe74f2db9f97170eb1ba0ee3373",
+      "n": 441,
+      "h": 4,
+      "boundary": "O"
+    },
+    "live": {
+      "sha": "2bdf9cc66b49ffe74f2db9f97170eb1ba0ee3373",
+      "n": 441,
+      "h": 4,
+      "boundary": "O"
+    }
+  },
+  {
+    "id": "square_16_O_3.5",
+    "pin": {
+      "sha": "5a0f1defe06af42cd70c2ec5cd0ec597f0e4dfb0",
+      "n": 16,
+      "h": 3.5,
+      "boundary": "O"
+    },
+    "live": {
+      "sha": "5a0f1defe06af42cd70c2ec5cd0ec597f0e4dfb0",
+      "n": 16,
+      "h": 3.5,
+      "boundary": "O"
+    }
+  },
+  {
+    "id": "square_64_O_3",
+    "pin": {
+      "sha": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+      "n": 64,
+      "h": 3,
+      "boundary": "O"
+    },
+    "live": {
+      "sha": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+      "n": 64,
+      "h": 3,
+      "boundary": "O"
+    }
+  },
+  {
+    "id": "square_121_O_3.5",
+    "pin": {
+      "sha": "bb3dea3de1e1cd186aa0b25ae1fcc0061ee15191",
+      "n": 121,
+      "h": 3.5,
+      "boundary": "O"
+    },
+    "live": {
+      "sha": "bb3dea3de1e1cd186aa0b25ae1fcc0061ee15191",
+      "n": 121,
+      "h": 3.5,
+      "boundary": "O"
+    }
+  },
+  {
+    "id": "square_9_O_0.5",
+    "pin": {
+      "sha": "3b87064dbf71e31b37a46212adcd33c3615f1dd4",
+      "n": 9,
+      "h": 0.5,
+      "boundary": "O"
+    },
+    "live": {
+      "sha": "3b87064dbf71e31b37a46212adcd33c3615f1dd4",
+      "n": 9,
+      "h": 0.5,
+      "boundary": "O"
+    }
+  }
+]

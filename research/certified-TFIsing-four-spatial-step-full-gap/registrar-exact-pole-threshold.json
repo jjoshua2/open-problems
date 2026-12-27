@@ -1,0 +1,14 @@
+{
+  "base": "31e443a7de4ce002cb6677cd203480c677fcc53e",
+  "scale": "1000000000000",
+  "L": "-498744188800000",
+  "U": "-498571204194602",
+  "muLo": "-498571204349724",
+  "gap": "2268119811000",
+  "physicalPole": "-496476068989000",
+  "margin": "2095135205602",
+  "productNumerator": "362425811794956205646152",
+  "productDenominator": "1000000000000000000000000",
+  "strictSufficientVarianceBelow": "0.362425811794",
+  "actualVarianceCertified": false
+}
