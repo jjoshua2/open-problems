@@ -1,6 +1,6 @@
 """mkr.py COMMIT CELL RS...: entry folders and rows file of the carried state, for batch 3 (weights at research/heg3d-fcc/claude-q15-rounds/states/NAME/params.npz in COMMIT)"""
 import sys,json,os,re,hashlib,subprocess,shutil
-sys.path.insert(0,'/home/claude/pub'); from mkb3 import branch,AI,BOX
+DAY=os.environ.get('DAY','2026-12-25'); sys.path.insert(0,'/home/claude/pub'); from mkb3 import branch,AI,BOX
 W='/home/claude/rounds/w/'; CODE='c964ac0d62cc8e77b5f4a3876a5a2a696ea68882'; F='https://github.com/jjoshua2/open-problems'; commit,cell=sys.argv[1:3]; C={'178':(89,89),'226':(113,113),'274':(137,137),'130':(65,65),'184a':(115,69),'232':(145,87),'152':(133,19),'188':(141,47),'184b':(161,23),'140':(105,35),'244':(183,61),'216':(189,27)}[cell]; u,d=C; n=u+d
 bars=json.load(open('/home/claude/q15/bars.json')); rows=[]
 for R in [a for a in sys.argv[3:] if a!='push']:
@@ -14,9 +14,9 @@ for R in [a for a in sys.argv[3:] if a!='push']:
         if float(g[4])<0: top=" No chain ever had a log psi above the largest of 256 ordinary configurations."
         else:
             w=open(f'{W}cw{cell}_{R}.log').read(); assert 'done' in w; t=re.search(r'largest log psi (\S+) at .*?rs there (\d+)',w); o0=re.search(r'ordinary log psi (\S+) \+- (\S+), largest (\S+)',w); q=int(re.search(r'in the first 1024: (\d+)',w)[1]); assert int(t[2])<=q and abs(float(t[1])-float(o0[3])-float(g[4]))<.11,(t[2],q)
-            top=f" The highest log psi that any chain reached was {g[4]} above the largest of 256 ordinary configurations, whose spread is {o0[2]}. It was reached with the cluster gone: no electron had more than {t[2]} others within one rs, against up to {q} in ordinary configurations."
+            top=f" The highest log psi that any chain reached was {g[4]} above the largest of 256 ordinary configurations, whose spread is {o0[2]}. It was reached with the cluster gone: no electron had more than {t[2]} other{'' if t[2]=='1' else 's'} within one rs, against up to {q} in ordinary configurations."
         cr=f"- Crowded starts: 72 chains began with a tight cluster of 4 to {n} electrons, squeezed to between 0.6 and 0.12 of its distances. After {g[1]} moves {'all' if g[2]=='0' else 72-int(g[2])} were back among ordinary configurations"+(f", and the other {'one was' if g[2]=='1' else g[2]+' were'} still loosening at a far lower log psi" if g[2]!='0' else '')+f".{top}\n"
-    raw=open(D+'/params.npz','rb').read(); rel=f'research/heg3d-fcc/claude-q15-rounds/states/{I}/params.npz'; src=f'/home/claude/rounds/entry_{I}'; shutil.rmtree(src,ignore_errors=True); out=f'{src}/submissions/HEG3D/{I}/2026-12-25_jjoshua2_rounds-spin-waves'; os.makedirs(out)
+    raw=open(D+'/params.npz','rb').read(); rel=f'research/heg3d-fcc/claude-q15-rounds/states/{I}/params.npz'; src=f'/home/claude/rounds/entry_{I}'; shutil.rmtree(src,ignore_errors=True); out=f'{src}/submissions/HEG3D/{I}/{DAY}_jjoshua2_rounds-spin-waves'; os.makedirs(out)
     open(out+'/README.md','w').write(f"""# Electrons that move in rounds, with waves of the spin density, on HEG3D/{I}
 
 Prepared by an AI system (Claude in Claude Code), not checked by a person. Energies on this page are microhartree per electron, errors one standard error.
@@ -77,9 +77,9 @@ compute:
   cpu_core_hours: 3
   notes: "Rough estimate of carrying the state to this cell and our own measurement. The training at 136 electrons and of the plain state is not counted."
 paper: null
-date: "2026-12-25"
+date: "{DAY}"
 ''')
-    ti=f'HEG3D fcc, {n} electrons ({u} up, {d} down), rs {R}: electrons moving in rounds with spin-density waves'; br=f'submit-heg3d-fcc-{n}-{u}-{d}-rs{R}-rounds-spin-waves-20261225'; meta,t=branch(br,src,ti)
+    ti=f'HEG3D fcc, {n} electrons ({u} up, {d} down), rs {R}: electrons moving in rounds with spin-density waves'; br=f'submit-heg3d-fcc-{n}-{u}-{d}-rs{R}-rounds-spin-waves-{DAY.replace("-","")}'; meta,t=branch(br,src,ti)
     rows.append(dict(branch=br,meta=meta,title=ti,d=R,md=t,body=f"""**Instance:** HEG3D/{I}
 **System:** Electrons moving in rounds with spin-density waves (Claude Code)
 {AI}
