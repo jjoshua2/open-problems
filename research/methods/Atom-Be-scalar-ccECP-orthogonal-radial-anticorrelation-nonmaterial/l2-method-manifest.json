@@ -1,0 +1,14 @@
+{
+  "scope": "Be l2 fixed angular extension strict nonmaterial method",
+  "prior": "acb6dd9a91eaf1994aec68ea7d2d9771ae740769",
+  "files": {
+    "verify.js": "d65059e03061aaa3f11b943a355e8f8a0132ad60",
+    "rows.json": "33f6266ff1717c1e0e9bf00a357053f7a7f3e3a7",
+    "d.json": "7c1de61e7122a45ee0a7b5053afdf361ea35701e",
+    "source.json": "626eba93fdf517269cb309dfe62faff52f6d9780",
+    "ccECP.dat": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+    "q-fine.json": "fd052073a88a0728294ba5cc2f08f793fda1fe55",
+    "p.json": "f0519c8552313c6643ae7e2c14a439c11796002f",
+    "README.md": "360521338ef82807417f52468b6f97d90195d1db"
+  }
+}

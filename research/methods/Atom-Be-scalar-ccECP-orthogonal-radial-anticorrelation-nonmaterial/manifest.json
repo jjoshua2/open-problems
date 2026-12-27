@@ -1,0 +1,14 @@
+{
+  "scope": "Be orthogonal radial rank-two correlation strict nonmaterial candidate",
+  "prior": "acb6dd9a91eaf1994aec68ea7d2d9771ae740769",
+  "files": {
+    "verify.js": "fd7825bb9126980e23199bd54e1a7db3f70aedbc",
+    "rows.json": "dc9f850350859af7e44479b1bfc660066d7c90b2",
+    "t.json": "da252d39239df400a412b11c3af8a114c08fa7ec",
+    "source.json": "626eba93fdf517269cb309dfe62faff52f6d9780",
+    "ccECP.dat": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+    "q-fine.json": "fd052073a88a0728294ba5cc2f08f793fda1fe55",
+    "p.json": "f0519c8552313c6643ae7e2c14a439c11796002f",
+    "README.md": "6a81dc3170f3fdcc9355ef27e448fd73057f2d2d"
+  }
+}
