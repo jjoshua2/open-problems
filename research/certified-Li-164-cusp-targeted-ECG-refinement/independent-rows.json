@@ -1,0 +1,914 @@
+{
+  "precision": 70,
+  "pi": [
+    "31415926535897932384626433832795028841971693993751058209749445923077676",
+    "31415926535897932384626433832795028841971693993751058209749445923078648"
+  ],
+  "rows": [
+    {
+      "label": "seed120",
+      "basis": 120,
+      "G": [
+        "9999999999966139292720661339609912531361222330842450120908504335223704764376689283224547566977",
+        "9999999999966139292720661339609912531361222330842450120908504335226727380030368873156155190195"
+      ],
+      "H": [
+        "-74735235323886029460263116310649962953767221981504391294343489300072339755196724838346714808827",
+        "-74735235323886029460263116310649962953767221981504391294343489299934241220845760639440620266002"
+      ],
+      "E": [
+        "-74735235324139088252939432732046251089007286533432674581500668057803528",
+        "-74735235324139088252939432732046251089007286525959151049112065111639116"
+      ],
+      "ticks": [
+        "-7473523532414",
+        "-7473523532413"
+      ],
+      "count": 14400,
+      "primitiveTerms": 57600,
+      "uniquePrimitives": 28920
+    },
+    {
+      "label": "cusp125",
+      "basis": 125,
+      "G": [
+        "9999999999963061283760516411888432384517402886127631543153614475164552178454924249991404505887",
+        "9999999999963061283760516411888432384517402886127631543153614475165635935708940800085619413919"
+      ],
+      "H": [
+        "-74755055336263655053320869656262294492433580221225752670483271557972203047684495404572560942677",
+        "-74755055336263655053320869656262294492433580221225752670483271557808750371688918674368607931257"
+      ],
+      "E": [
+        "-74755055336539790630975203319291333859703142854272108040458651149747466",
+        "-74755055336539790630975203319291333859703142846796602506832285644251925"
+      ],
+      "ticks": [
+        "-7475505533654",
+        "-7475505533653"
+      ],
+      "count": 15625,
+      "primitiveTerms": 62500,
+      "uniquePrimitives": 31375
+    },
+    {
+      "label": "cusp130",
+      "basis": 130,
+      "G": [
+        "10000000000055546182694849276381484672302266784289866608746792807759724725533555245993287423267",
+        "10000000000055546182694849276381484672302266784289866608746792807764400841477505378590161531605"
+      ],
+      "H": [
+        "-74763710371644443421434196592176194152481303353701539064946028039473069540510264972298717580945",
+        "-74763710371644443421434196592176194152481303353701539064946028038005125446689782614252356569972"
+      ],
+      "E": [
+        "-74763710371229159549911687341065202656142456744516258816746345125272555",
+        "-74763710371229159549911687341065202656142456737039887779581900781661190"
+      ],
+      "ticks": [
+        "-7476371037123",
+        "-7476371037122"
+      ],
+      "count": 16900,
+      "primitiveTerms": 67600,
+      "uniquePrimitives": 33930
+    },
+    {
+      "label": "cusp164",
+      "basis": 164,
+      "G": [
+        "9999999999945935961037494480985530265680570201994922235489210874905577037362008106495004531608",
+        "9999999999945935961037494480985530265680570201994922235489210874910371564939229845864980744216"
+      ],
+      "H": [
+        "-74770745317195767468021678235744682296882036992351000040669210541158883514006534372428682517457",
+        "-74770745317195767468021678235744682296882036992351000040669210540416335705889492677934829775859"
+      ],
+      "E": [
+        "-74770745317600008316832308630490368960125534857466698521436521028937398",
+        "-74770745317600008316832308630490368960125534849989623989716944281392682"
+      ],
+      "ticks": [
+        "-7477074531761",
+        "-7477074531760"
+      ],
+      "count": 26896,
+      "primitiveTerms": 107584,
+      "uniquePrimitives": 53956
+    },
+    {
+      "label": "mutation130",
+      "basis": 130,
+      "G": [
+        "9999999999987070056024384311315545328165791594210690063207755365092150652539939078337602595222",
+        "9999999999987070056024384311315545328165791594210690063207755365095567305652049665979354759350"
+      ],
+      "H": [
+        "-74744083581531730369020624142415054343761876663971296308822859299859158910097247341664678813276",
+        "-74744083581531730369020624142415054343761876663971296308822859299645569863757087757149305236281"
+      ],
+      "E": [
+        "-74744083581628374050342543272638295916146739353649456175574460700915239",
+        "-74744083581628374050342543272638295916146739346175047817421287663799586"
+      ],
+      "ticks": [
+        "-7474408358163",
+        "-7474408358162"
+      ],
+      "count": 16900,
+      "primitiveTerms": 67600,
+      "uniquePrimitives": 33930
+    },
+    {
+      "label": "mutation164",
+      "basis": 164,
+      "G": [
+        "9999999999959091762530051224986002878816339868094293465329765236230082020797420137955729716401",
+        "9999999999959091762530051224986002878816339868094293465329765236237506535620762637245987428601"
+      ],
+      "H": [
+        "-74753999127952865947115781735968708884790565247138256370896265969350613553720371588464810671947",
+        "-74753999127952865947115781735968708884790565247138256370896265968972556360667306704131896161348"
+      ],
+      "E": [
+        "-74753999128258671381932496680360687222393575519473804117258930754160324",
+        "-74753999128258671381932496680360687222393575511998404204463644159070687"
+      ],
+      "ticks": [
+        "-7475399912826",
+        "-7475399912825"
+      ],
+      "count": 26896,
+      "primitiveTerms": 107584,
+      "uniquePrimitives": 53956
+    }
+  ],
+  "controls": {
+    "results": {
+      "cusp": {
+        "pool": 12453,
+        "selectedTags": [
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "pair-cusp",
+          "pair-cusp",
+          "pair-cusp",
+          "pair-cusp",
+          "pair-cusp",
+          "nuclear-cusp",
+          "pair-cusp",
+          "pair-cusp",
+          "nuclear-cusp",
+          "nuclear-cusp",
+          "pair-cusp",
+          "pair-cusp",
+          "nuclear-cusp",
+          "nuclear-cusp",
+          "mutation",
+          "pair-cusp",
+          "mutation",
+          "nuclear-cusp",
+          "nuclear-cusp",
+          "pair-cusp",
+          "mutation",
+          "mutation",
+          "nuclear-cusp",
+          "nuclear-cusp",
+          "pair-cusp",
+          "pair-cusp",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "nuclear-cusp",
+          "nuclear-cusp",
+          "mutation",
+          "pair-cusp",
+          "mutation",
+          "mutation",
+          "nuclear-cusp",
+          "nuclear-cusp",
+          "nuclear-cusp",
+          "nuclear-cusp",
+          "nuclear-cusp",
+          "nuclear-cusp",
+          "mutation",
+          "pair-cusp"
+        ],
+        "added": {
+          "pair-cusp": 15,
+          "nuclear-cusp": 17,
+          "mutation": 12
+        }
+      },
+      "mutation": {
+        "pool": 12460,
+        "selectedTags": [
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "seed",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation",
+          "mutation"
+        ],
+        "added": {
+          "mutation": 44
+        }
+      }
+    },
+    "nested": [
+      {
+        "small": "seed120",
+        "big": "cusp125",
+        "prefix": true
+      },
+      {
+        "small": "cusp125",
+        "big": "cusp130",
+        "prefix": true
+      },
+      {
+        "small": "cusp130",
+        "big": "cusp164",
+        "prefix": true
+      },
+      {
+        "small": "seed120",
+        "big": "mutation130",
+        "prefix": true
+      },
+      {
+        "small": "mutation130",
+        "big": "mutation164",
+        "prefix": true
+      }
+    ],
+    "gaps": [
+      {
+        "old": "seed120",
+        "win": "cusp125",
+        "trialDifference12": [
+          "1982001240",
+          "1982001241"
+        ],
+        "upperEndpointDifference12": "1982001240"
+      },
+      {
+        "old": "seed120",
+        "win": "cusp130",
+        "trialDifference12": [
+          "2847504709",
+          "2847504710"
+        ],
+        "upperEndpointDifference12": "2847504709"
+      },
+      {
+        "old": "seed120",
+        "win": "cusp164",
+        "trialDifference12": [
+          "3550999346",
+          "3550999347"
+        ],
+        "upperEndpointDifference12": "3550999347"
+      },
+      {
+        "old": "seed120",
+        "win": "mutation130",
+        "trialDifference12": [
+          "884825748",
+          "884825749"
+        ],
+        "upperEndpointDifference12": "884825749"
+      },
+      {
+        "old": "seed120",
+        "win": "mutation164",
+        "trialDifference12": [
+          "1876380411",
+          "1876380412"
+        ],
+        "upperEndpointDifference12": "1876380412"
+      },
+      {
+        "old": "mutation130",
+        "win": "cusp130",
+        "trialDifference12": [
+          "1962678960",
+          "1962678961"
+        ],
+        "upperEndpointDifference12": "1962678960"
+      },
+      {
+        "old": "mutation164",
+        "win": "cusp164",
+        "trialDifference12": [
+          "1674618934",
+          "1674618935"
+        ],
+        "upperEndpointDifference12": "1674618935"
+      }
+    ],
+    "priorExact": true
+  },
+  "rankOneWitnesses": [
+    {
+      "k": 120,
+      "tag": "pair-cusp",
+      "seed": 46,
+      "indices": [
+        0,
+        5,
+        2
+      ],
+      "width": "1500000"
+    },
+    {
+      "k": 121,
+      "tag": "pair-cusp",
+      "seed": 5,
+      "indices": [
+        0,
+        5,
+        2
+      ],
+      "width": "500000"
+    },
+    {
+      "k": 122,
+      "tag": "pair-cusp",
+      "seed": 21,
+      "indices": [
+        0,
+        5,
+        2
+      ],
+      "width": "15000000"
+    },
+    {
+      "k": 123,
+      "tag": "pair-cusp",
+      "seed": 0,
+      "indices": [
+        0,
+        5,
+        2
+      ],
+      "width": "500000"
+    },
+    {
+      "k": 124,
+      "tag": "pair-cusp",
+      "seed": 0,
+      "indices": [
+        0,
+        5,
+        2
+      ],
+      "width": "1500000"
+    },
+    {
+      "k": 125,
+      "tag": "nuclear-cusp",
+      "seed": 75,
+      "indices": [
+        0
+      ],
+      "width": "1800000000"
+    },
+    {
+      "k": 126,
+      "tag": "pair-cusp",
+      "seed": 27,
+      "indices": [
+        0,
+        5,
+        2
+      ],
+      "width": "1500000"
+    },
+    {
+      "k": 127,
+      "tag": "pair-cusp",
+      "seed": 46,
+      "indices": [
+        0,
+        5,
+        2
+      ],
+      "width": "45000000"
+    },
+    {
+      "k": 128,
+      "tag": "nuclear-cusp",
+      "seed": 7,
+      "indices": [
+        0
+      ],
+      "width": "2000000"
+    },
+    {
+      "k": 129,
+      "tag": "nuclear-cusp",
+      "seed": 79,
+      "indices": [
+        5
+      ],
+      "width": "1800000000"
+    },
+    {
+      "k": 130,
+      "tag": "pair-cusp",
+      "seed": 27,
+      "indices": [
+        0,
+        5,
+        2
+      ],
+      "width": "5000000"
+    },
+    {
+      "k": 131,
+      "tag": "pair-cusp",
+      "seed": 6,
+      "indices": [
+        0,
+        5,
+        2
+      ],
+      "width": "500000"
+    },
+    {
+      "k": 132,
+      "tag": "nuclear-cusp",
+      "seed": 104,
+      "indices": [
+        0
+      ],
+      "width": "20000000"
+    },
+    {
+      "k": 133,
+      "tag": "nuclear-cusp",
+      "seed": 46,
+      "indices": [
+        0
+      ],
+      "width": "150000"
+    },
+    {
+      "k": 135,
+      "tag": "pair-cusp",
+      "seed": 70,
+      "indices": [
+        3,
+        5,
+        4
+      ],
+      "width": "5000000"
+    },
+    {
+      "k": 137,
+      "tag": "nuclear-cusp",
+      "seed": 5,
+      "indices": [
+        0
+      ],
+      "width": "150000"
+    },
+    {
+      "k": 138,
+      "tag": "nuclear-cusp",
+      "seed": 72,
+      "indices": [
+        5
+      ],
+      "width": "600000"
+    },
+    {
+      "k": 139,
+      "tag": "pair-cusp",
+      "seed": 46,
+      "indices": [
+        0,
+        5,
+        2
+      ],
+      "width": "135000000"
+    },
+    {
+      "k": 142,
+      "tag": "nuclear-cusp",
+      "seed": 29,
+      "indices": [
+        5
+      ],
+      "width": "600000"
+    },
+    {
+      "k": 143,
+      "tag": "nuclear-cusp",
+      "seed": 67,
+      "indices": [
+        0
+      ],
+      "width": "20000000"
+    },
+    {
+      "k": 144,
+      "tag": "pair-cusp",
+      "seed": 21,
+      "indices": [
+        0,
+        5,
+        2
+      ],
+      "width": "500000"
+    },
+    {
+      "k": 145,
+      "tag": "pair-cusp",
+      "seed": 7,
+      "indices": [
+        0,
+        3,
+        1
+      ],
+      "width": "150000"
+    },
+    {
+      "k": 150,
+      "tag": "nuclear-cusp",
+      "seed": 64,
+      "indices": [
+        5
+      ],
+      "width": "150000"
+    },
+    {
+      "k": 151,
+      "tag": "nuclear-cusp",
+      "seed": 37,
+      "indices": [
+        5
+      ],
+      "width": "600000"
+    },
+    {
+      "k": 153,
+      "tag": "pair-cusp",
+      "seed": 17,
+      "indices": [
+        0,
+        5,
+        2
+      ],
+      "width": "500000"
+    },
+    {
+      "k": 156,
+      "tag": "nuclear-cusp",
+      "seed": 17,
+      "indices": [
+        5
+      ],
+      "width": "6000000"
+    },
+    {
+      "k": 157,
+      "tag": "nuclear-cusp",
+      "seed": 36,
+      "indices": [
+        5
+      ],
+      "width": "180000000"
+    },
+    {
+      "k": 158,
+      "tag": "nuclear-cusp",
+      "seed": 70,
+      "indices": [
+        5
+      ],
+      "width": "20000000"
+    },
+    {
+      "k": 159,
+      "tag": "nuclear-cusp",
+      "seed": 8,
+      "indices": [
+        0
+      ],
+      "width": "600000"
+    },
+    {
+      "k": 160,
+      "tag": "nuclear-cusp",
+      "seed": 34,
+      "indices": [
+        0
+      ],
+      "width": "180000000"
+    },
+    {
+      "k": 161,
+      "tag": "nuclear-cusp",
+      "seed": 65,
+      "indices": [
+        5
+      ],
+      "width": "150000"
+    },
+    {
+      "k": 163,
+      "tag": "pair-cusp",
+      "seed": 11,
+      "indices": [
+        3,
+        5,
+        4
+      ],
+      "width": "150000"
+    }
+  ],
+  "verticalIonization12": [
+    "184298112577",
+    "524008813043"
+  ]
+}

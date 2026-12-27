@@ -1,0 +1,92 @@
+{
+  "status": "Independent FULL PASS, frozen unreferenced Git blobs only",
+  "instance": "Atom/Li_q0_s1_none",
+  "official": {
+    "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "pinLiveIdentical": true,
+    "source": "4278cc8deebf82cfbdc8415c3415318c885e08eb"
+  },
+  "registry": {
+    "lower": "a7d4917d976ed1c41abd8fd85eae1961324a5219",
+    "upper": "bd3634f270bbc5147de791f2b4d5a7ab8f37b828",
+    "L": "-7.803",
+    "oldU": "-7.455681657538"
+  },
+  "files": {
+    "README.md": {
+      "sha": "674f7bcbe78fcc5b67f6132360a8f6d5b9dad74b",
+      "characters": 5716
+    },
+    "verify.js": {
+      "sha": "6a4f5d9e929048511656f3771d8a217c8b2740b5",
+      "characters": 2785
+    },
+    "inputs.json": {
+      "sha": "32fa508125516fd835fe46de9dab55cc59e886b5",
+      "characters": 57653
+    },
+    "author-rows.json": {
+      "sha": "eefc443a755508643d559b3f685bb8b7ec6b6f06",
+      "characters": 5814
+    },
+    "proposal.js": {
+      "sha": "c59f5ce0fd1bfec5eb300f0570b4f9a26239d336",
+      "characters": 5197
+    },
+    "INDEPENDENT_AUDIT.md": {
+      "sha": "b8959bfeb7b393cd08a817fc34b6dd02b31c2490",
+      "characters": 7520
+    },
+    "alternate.js": {
+      "sha": "f91a652ba7caf862ba31570bb135d6f56fb8759e",
+      "characters": 7169
+    },
+    "independent-rows.json": {
+      "sha": "404f0b26d066c187f8204fa5536e0051b75faeea",
+      "characters": 9432
+    },
+    "Li.source.json": {
+      "sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+      "characters": 13497
+    },
+    "prior-inputs.json": {
+      "sha": "41b5455b2ab52494c4f1b90bdc6e66f03c9b673e",
+      "characters": 7784
+    },
+    "prior-rows.json": {
+      "sha": "53370917afc5ad404ef942ab63b6491bb3819827",
+      "characters": 2409
+    },
+    "prior-README.md": {
+      "sha": "ae67373d65ec5428ef5ff48c72f808e29f4721cc",
+      "characters": 5727
+    },
+    "prior-INDEPENDENT_AUDIT.md": {
+      "sha": "4856d065272792d68233ed62a497f15f1052360e",
+      "characters": 3442
+    },
+    "ion-inputs.json": {
+      "sha": "3d5d3d0eff4c236078f6c30081dbd1ef0ca4485a",
+      "characters": 991
+    },
+    "ion-rows.json": {
+      "sha": "3462c35e87ba1c28420b94036cad00ff5239a554",
+      "characters": 1131
+    }
+  },
+  "replay": {
+    "author": "node verify.js inputs.json",
+    "independent": "node alternate.js inputs.json author-rows.json prior-inputs.json",
+    "independentReadbackReplayed": true
+  },
+  "results": {
+    "newU": "-7.473523532413",
+    "truePriorRayleighGain": "[0.017841874875,0.017841874876]",
+    "matchedRank40Gain": "[0.000111295237,0.000111295238]",
+    "matchedRank80Gain": "[0.000278372952,0.000278372953]",
+    "nominalBestVMC": "-7.47807+/-0.00003 (stronger, not rigorous proof input)",
+    "verticalIonization": "[.180747113230,.524008813043]",
+    "scope": "Even L0 doublet sector upper by quartet exclusion; not actual ground L, no LiH binding or new lower"
+  }
+}

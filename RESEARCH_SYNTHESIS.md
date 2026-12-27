@@ -2902,3 +2902,7 @@ Actual H2 R=7/5 bohr, fixed1+1 M0 full continuum, nuclear+5/7 once, prior E0∈[
 ## Weighted joint overlap reserve beyond individual projection bounds (December 27)
 
 [tV64 exact overlap gain](research/certified-tV64-V2-joint-weighted-overlap-lower/independent/README.md): retaining correlations between low-rank correction vectors on overlapping cuts, rather than summing independent per-cut angles, raises the certified actual physical floor by7/6000/site. All25 local exact PSDs, 92 embedded vectors and full joint Gram pass λ288800 (reserve11200), even though prior staircase and isolated fixed-matrix cut controls were nonwins. Independent complete joint Gram and global normalization plus representative local replays/error guards passed. Closes 7.84% of prior certified interval, still far from printed MC band. This provides a transferable joint (not independent) covariance/Gram proof strategy.
+
+## Cusp-motivated proposal directions improve finite ECG support (December 27)
+
+[Li164 exact audit](research/certified-Li-164-cusp-targeted-ECG-refinement/INDEPENDENT_AUDIT.md): follow the earlier support-growth ablation with rank-one pair and nuclear precision increments. Same candidate-count mutation-only controls fail .002 Ha gain; targeted candidates produce true .003550999346 gain and ≥.001674618934 vs matched rank164. No enforced exact Kato cusp; proof is exact Rayleigh only. Nominal remains ~33 reported SE lower, so proximity to center is not agreement within error bars.

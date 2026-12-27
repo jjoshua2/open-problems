@@ -988,3 +988,11 @@ Actual neutral all-electron Atom/Li_q0_s1_none continuum. Adaptive ECG 120 basis
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Li_q0_s1_none | −7.473523532413 Ha | −7.473523532413 | Exact rational antisymmetric correlated Gaussian trial |
+
+## Li cusp-targeted rank164 exact continuum variational upper (December 27)
+
+Actual Atom/Li_q0_s1_none full all-electron continuum. Seed audited120 ECG and cusp-motivated positive rank-one pair/nuclear precision increments plus generic mutations (15 pair,17 nuclear,12 generic chosen); independent directed70-digit explicit four-term wedge, 117617 ordered pairs/470468 signed term usages, all selected tags and exact SPD intervals verified. U−7.477074531760 Ha, true gain [.003550999346,.003550999347] over prior120. Rank125 misses .002 gate; rank130/164 pass, mutation-only equal candidate-count controls fail. True matched mutation→cusp gains [.001962678960,.001962678961] rank130 and [.001674618934,.001674618935] rank164. This is candidate-selection efficiency in finite trials, not exact Kato cusp or physical assignment of parameter indices. Nominal VMC−7.47807±.00003 remains stronger: .000995468240 difference (~33 printed SE), stretch within .001 but no MC-band agreement. Prior global L−7.803 unchanged, vertical ionization [.184298112577,.524008813043] Ha; no ground L or LiH binding. [Independent FULL PASS](research/certified-Li-164-cusp-targeted-ECG-refinement/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Li_q0_s1_none | −7.477074531760 Ha | −7.477074531760 | Exact antisymmetric cusp-informed ECG trial |
