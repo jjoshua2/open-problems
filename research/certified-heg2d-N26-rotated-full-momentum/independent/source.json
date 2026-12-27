@@ -1,0 +1,31 @@
+{
+  "live": [
+    {
+      "path": "data/HEG2D/square_26_P_13_13_0.1.json",
+      "sha": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+      "match": true
+    },
+    {
+      "path": "data/HEG2D/square_26_P_13_13_0.5.json",
+      "sha": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+      "match": true
+    }
+  ],
+  "ledger": {
+    "L": {
+      "sha": "d947337f4592a98f5ba11803ed85f3646a79b809",
+      "rows": [
+        "HEG2D/square_26_P_13_13_0.1,116351/2600,116351/100,44.750384615384,1163.51,26,HEG2D-EXPANDED-DILATED-SCHUR,\"ready; original complete K57 continuum lower, independently exact full cross-Gram and H1 tail audited\",Planar N26 rs.1 expanded complete K57 full continuum Schur lower,8018,6,c0885286e3350103aa4498f34eb136720994d541,https://github.com/jjoshua2/open-problems/blob/8a1ae567690ca9ec54e5568c977162d428283fb2/CERTIFIED_LOWER_BOUNDS.md#L8018",
+        "HEG2D/square_26_P_13_13_0.5,1043/3125,27118/3125,0.33376,8.67776,26,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2016,4,c0885286e3350103aa4498f34eb136720994d541,https://github.com/jjoshua2/open-problems/blob/8a1ae567690ca9ec54e5568c977162d428283fb2/CERTIFIED_LOWER_BOUNDS.md#L2016"
+      ]
+    },
+    "U": {
+      "sha": "ea5ba7b3313ba9a75b6226a5f5fb17e5c59ad3dd",
+      "rows": [
+        "| HEG2D/square_26_P_13_13_0.1 | 1195507502998409/26000000000000 Ha/e | 1195.507502998409 Ha total | Directed exact bare plane-wave HF | First dedicated upper; nominal stronger | [Corrected independent FULL PASS](research/certified-HEG2D-square26-rs0.1-full-continuum-Schur/independent/README.md) |"
+      ]
+    }
+  },
+  "author": "b5ccf7b5da27a9227ea1c7f267c9f7752af9c1f0",
+  "source": "5d1ba57df9a942c180880e7e78731a2343665af8"
+}

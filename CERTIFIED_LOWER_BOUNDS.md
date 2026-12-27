@@ -8073,3 +8073,19 @@ Actual fixed9+9 periodic Γ, same donor rs2 L−6.618204, nonzero momentum floor
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | HEG2D/square_18_P_9_9_0.1 | 72169/1800 Ha/e | 72169/100 | HEG2D-ROTATED-RANK-ONE-SCHUR | ready; original full continuum weighted H1 residual and rotated complement, independently exact audited |
+
+## Planar N26 rotated full-momentum weighted residual continuum lower
+
+Actual fixed13+13 periodic Γ rs.1 donor .5 exact L8.67776. Named P0 49 q, weighted H1 residual and disjoint finite/far groups dynamic325, γ lower .573621392465514, normalized margin 1.263098809805213. Mandatory four complete nonzero-momentum K57 single classes dims4/2/2/2 and all absent momenta covered by Q≥58; positive four representative row margins, no P0 restriction. L1164.00 total +.49 vs1163.51, 10% target1166.265 above affine pole; U1195.507502998409 unchanged. No nominal agreement/phase. [Independent FULL PASS](research/certified-heg2d-N26-rotated-full-momentum/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_26_P_13_13_0.1 | 582/13 Ha/e | 1164 | HEG2D-ROTATED-FULL-MOMENTUM-SCHUR | ready; original full continuum weighted H1 rank-one rotation and mandatory all-momentum exact audit |
+
+## H2 R1.4 rank-three matrix inverse-Coulomb full continuum lower
+
+Same actual basis-none R=7/5 and prior literal prolate χ, EX4/EX5 exact independently, orthogonal frame degree2, strict frozen B and B S^-1 B−J SPD imply matrix sqrt Loewner upper. Full inverse form plus inherited evenization and projector norm loss; exact 3×3 principal minors and next-grid negatives, safety .001S control. L−1.252205096791 total +.013323646044 vs rank2, U−1.167527789212 unchanged and width .084677307579 vs .098000953623 (13.5954% narrower). Both material gates fail; still strict strongest. No true pair-distance/phase/full gap/MC. [Independent FULL PASS](research/certified-H2-R1.4-rank-three-inverse-Coulomb/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_2_O_R1.4_none | -1252205096791/2000000000000 Ha/e | -1252205096791/1000000000000 | H2-RANK3-MATRIX-INVERSE-COULOMB | ready; original full continuum lower, independent exact higher moments and rank-three Loewner proof, material gate nonwin |

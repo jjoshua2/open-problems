@@ -1,0 +1,14 @@
+{
+  "kind": "author rank2 matrix inverse-distance full continuum H2 lower",
+  "status": "await independent audit",
+  "files": {
+    "checker": "621442b0f2b3f10a7faac2e625fb1600eb05b249",
+    "rows": "274b594470ac27959a7ba052cfcb7b1f96498f90",
+    "source": "d4b47f6e0111af9d4af051149a4c927e6d494bb8",
+    "readme": "418a43557c3eab1ac30ad15359e19bb98aea8852"
+  },
+  "priorRows": "0254b6c07d4702f8033794771257a531b0500287",
+  "priorChecker": "6233c156e991609577311df4a3775b7c13e5783d",
+  "selectedLower": "-1.265528742835",
+  "priorLower": "-1.289700415399"
+}

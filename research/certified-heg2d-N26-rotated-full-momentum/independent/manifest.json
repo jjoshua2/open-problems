@@ -1,0 +1,37 @@
+{
+  "title": "Independent N26 rotated all-momentum lower",
+  "commit": "7ad387fd17e7b8234c5e5f68d288c2455b8279ca",
+  "tree": "6a158e05baf2008fd1623dd3752742eaf1900372",
+  "files": [
+    {
+      "path": "research/certified-heg2d-N26-rotated-full-momentum/independent/README.md",
+      "sha": "814be08b4ca0327f7afab690e554fab67d66574c",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-heg2d-N26-rotated-full-momentum/independent/checker.js",
+      "sha": "5b2d307214caa6cafce647593c4456133f23711b",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-heg2d-N26-rotated-full-momentum/independent/rows.json",
+      "sha": "bc220a1a7fac2d059a83f852e7819b3dc330d705",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-heg2d-N26-rotated-full-momentum/independent/source.json",
+      "sha": "bb4d9434894fda598667e2a8c118c2826247cc4b",
+      "mode": "100644",
+      "type": "blob"
+    }
+  ],
+  "shas": {
+    "README.md": "814be08b4ca0327f7afab690e554fab67d66574c",
+    "checker.js": "5b2d307214caa6cafce647593c4456133f23711b",
+    "rows.json": "bc220a1a7fac2d059a83f852e7819b3dc330d705",
+    "source.json": "bb4d9434894fda598667e2a8c118c2826247cc4b"
+  }
+}

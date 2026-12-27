@@ -1,0 +1,69 @@
+{
+  "official": [
+    {
+      "path": "data/HEG2D/square_26_P_13_13_0.1.json",
+      "pin": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+      "live": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 0.1,
+        "twist": "Gamma"
+      },
+      "N": 26,
+      "bc": "P",
+      "rows": [
+        {
+          "E": 1191.32,
+          "sigma": 0.26,
+          "method": "ph-AFQMC",
+          "dof": 26
+        },
+        {
+          "E": 1191.06,
+          "sigma": 0.26,
+          "method": "FN-DMC",
+          "dof": 26
+        }
+      ]
+    },
+    {
+      "path": "data/HEG2D/square_26_P_13_13_0.5.json",
+      "pin": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+      "live": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 0.5,
+        "twist": "Gamma"
+      },
+      "N": 26,
+      "bc": "P",
+      "rows": [
+        {
+          "E": 19.136,
+          "sigma": 0.0052,
+          "method": "ph-AFQMC",
+          "dof": 26
+        },
+        {
+          "E": 19.0476,
+          "sigma": 0.0208,
+          "method": "FN-DMC",
+          "dof": 26
+        }
+      ]
+    }
+  ],
+  "active": {
+    "sha": "d947337f4592a98f5ba11803ed85f3646a79b809",
+    "rows": [
+      "HEG2D/square_26_P_13_13_0.1,116351/2600,116351/100,44.750384615384,1163.51,26,HEG2D-EXPANDED-DILATED-SCHUR,\"ready; original complete K57 continuum lower, independently exact full cross-Gram and H1 tail audited\",Planar N26 rs.1 expanded complete K57 full continuum Schur lower,8018,6,c0885286e3350103aa4498f34eb136720994d541,https://github.com/jjoshua2/open-problems/blob/8a1ae567690ca9ec54e5568c977162d428283fb2/CERTIFIED_LOWER_BOUNDS.md#L8018",
+      "HEG2D/square_26_P_13_13_0.5,1043/3125,27118/3125,0.33376,8.67776,26,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2016,4,c0885286e3350103aa4498f34eb136720994d541,https://github.com/jjoshua2/open-problems/blob/8a1ae567690ca9ec54e5568c977162d428283fb2/CERTIFIED_LOWER_BOUNDS.md#L2016"
+    ]
+  },
+  "N18method": "241f0d64bbe4c13614aa49b40305ad0fe0305a70",
+  "N26predecessor": "26e52dbddc7c6b22ae89ac8a3df59a2c837e7ebf",
+  "N26scalarCorrected": "fa16c72b5018cb91c5f1887d6d6491cc9e8d9e91",
+  "Ewald": "65130eb4df234ff436ee130f9de4fcf60a24be66"
+}
