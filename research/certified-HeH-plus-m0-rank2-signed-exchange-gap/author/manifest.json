@@ -1,0 +1,23 @@
+{
+  "status": "Author exact material PASS competing singlet lower and full first gap; spin identity nonwin; peer pending",
+  "instance": "Molecule/HHe-R1.4632_q1_s0_none",
+  "files": {
+    "prereg.json": "94621796dd6332983f3e9af27b0776948e4d1373",
+    "verify.js": "986a1652819b640e85b3b8d7e72b05f5462db49b",
+    "inputs.json": "c82438ab31e63b973aa1aeefffea65ba6ba0b086",
+    "rows.json": "c7769eeea988e888ee283184034367cee042e75f",
+    "proposal.js": "47b3c37b5341c54dc3b93c27295399e75b5d16b0",
+    "proposal-output.json": "529ee18e25d9934a2af9fd808df69ccc7ffcedb4",
+    "prior-chi.json": "75df4dd8b3bf068cd3229d8f84a43260dd130cfa",
+    "prior-onebody.md": "07330de7738286cd1cd90fee720b8772e909bd56",
+    "prior-onebody-rows.json": "52773976dfac9bf68b593d35263fc161df455612",
+    "prior-axial-author.json": "958d96f4d7a1000ac8a1270a87e04f2b8f6f00a0",
+    "prior-axial-peer.json": "59678b5259d18acba00c5b8c36cd4098ad575f84",
+    "prior-excited-author.json": "93383680080223f8c02cb253aa65f97a1c4bf47c",
+    "prior-excited-peer.json": "c9e013360fdc19669ffc9ac3003c7cb50c682371",
+    "source.json": "80dbd1f82fbe095b13628496662aa42e34d954e2",
+    "registry-excerpt.json": "57155c8c2e58054b45530f15e3c4477b5ee69b09",
+    "AUTHOR.md": "99ce5bfb89983e855d30506b29a52540e1bbf3e7"
+  },
+  "readbackVerified": true
+}

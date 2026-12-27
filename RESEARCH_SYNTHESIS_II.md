@@ -236,3 +236,7 @@ Next true heldouts: different filling/geometry in coherent profile (with exact c
 ## O32 HH spin-window negative control becomes strong charge lower (December 27)
 
 [Independent FULL PASS](research/certified-HH-O32-spin-window-charge-transfer/independent/README.md): exact transferred local PH windows do not beat free+Pauli in high-spin exclusions (same ground S≤6; stronger free gap .756623620324). But reuse direct repulsive-window lower in full oscillator completion at p16 to yield D≥2.581248674646 versus free1.338457040311 (92.84% improvement). Distinguish failed primary and genuine secondary physical constraint; no new energy or phase. This is an example of salvaging an exact certified inequality by changing the observable, without posthoc claiming original target success.
+
+## Signed mixed-orbital exchange improves molecular competing-state lower (December 27)
+
+[Independent FULL PASS](research/certified-HeH-plus-m0-rank2-signed-exchange-gap/independent/README.md): material HeH⁺ m0 rank≤2/3 physical weighted graph domain, signed exchange and inverse-distance moment reserve give second singlet floor−2.289176327376 and triplet floor−2.313611272682. Both full first and lowest-triplet gap intervals [.659905696173,.953899820674] Ha, better prior lower, but actual first spin remains unresolved. No extra cap, matched control−2.423997081866 weaker and optimistic rank3 control still fails strict triplet-first; no ground endpoint. This improves within-sector state discrimination independently of lower energy records.

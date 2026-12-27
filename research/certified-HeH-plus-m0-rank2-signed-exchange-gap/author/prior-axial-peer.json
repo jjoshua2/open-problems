@@ -1,0 +1,27 @@
+{
+  "status": "Independent exact FULL PASS first orbital Sigma+ and lowest triplet Sigma+, first spin unresolved; H2 partial control",
+  "files": {
+    "INDEPENDENT.md": "55aa378e29ba4627f889a4e732fb4d636cc6b538",
+    "independent-spectral.js": "010ecdfab2e26e089dc323c62c054d31fd80bd0b",
+    "independent-spectral.json": "c8cf625ecf461b88b514bb5c32ea4e9e674e120d",
+    "independent-moments.js": "b450dc44c1097ad3309d1643c8fc95befa9f5a44",
+    "independent-moments.json": "52004648bd2a0e226f6a002fbc351ae7cc8bd0d0",
+    "comparison-source.json": "9b6983fa7e67d9b9350b48c2a2ed0b0201574110",
+    "author-manifest.json": "958d96f4d7a1000ac8a1270a87e04f2b8f6f00a0",
+    "author/prereg": "07911c90af699c33df910ebd2f1284600d8305d6",
+    "author/verify.js": "d048c152d6b9d5f30abde6598587acfb6646845e",
+    "author/inputs.json": "36b947ab91962e4f58cbd5239727d8f97a87787d",
+    "author/rows.json": "698515873f279fb442dc8679161eaea8f9097fae",
+    "author/proposal.js": "5d187e7202e1b35c428251ba73d02429b03da980",
+    "author/source.json": "0d01fd65834ab3533b5eb8977f94d7af62853b2c",
+    "author/prior-chi.json": "75df4dd8b3bf068cd3229d8f84a43260dd130cfa",
+    "author/prior-onebody.md": "07330de7738286cd1cd90fee720b8772e909bd56",
+    "author/prior-onebody-rows.json": "52773976dfac9bf68b593d35263fc161df455612",
+    "author/prior-HeH-triplet-peer.md": "35a8fa449a4faa5d21d0009a1a89af53399efb2f",
+    "author/prior-HeH-multilevel-peer.md": "9e20d957e4048feb02e2de07de9f1d30e5f77cd3",
+    "author/prior-H2-triplet-peer.md": "5d4e17995d0034631f0522d0a1a7c02232f410e6",
+    "author/prior-HeH-triplet-rows.json": "ff7c47e18e7eb7d8d3cd8deff60a87f1b186b99c",
+    "author/prior-H2-triplet-rows.json": "14710f3f824b12b0f29b54022909a21325d16f3b",
+    "author/AUTHOR.md": "9b354c79a905fff512391a181981906d3e8b6e24"
+  }
+}

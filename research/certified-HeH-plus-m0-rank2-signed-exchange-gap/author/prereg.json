@@ -1,0 +1,11 @@
+{
+  "instance": "Molecule/HHe-R1.4632_q1_s0_none",
+  "prior": {
+    "tripletU": "-2.178245659044",
+    "singletSecondU": "-2.000686213850",
+    "groundU": "-2.973516968855",
+    "barePole": "-2.741885859487"
+  },
+  "gate": "Material S0 second Sigma+ floor >= -2.59 Ha (>=.10 above conservative prior -2.69); stretch strictly greater than triplet U. If misses retain exact intermediate. No first spin claim otherwise.",
+  "design": "Fixed exact prolate m0 rank2 threshold -0.90, rank3 -0.65, radial first and second supersymmetric partners, angular Legendre tail rank. Fixed prior chi0 and m0 second/third 6 radial Laguerre×7 angular Legendre at p=1, orthogonalize against chi0/each other exactly. Compare rank1 scalar inverse-distance mixed singlet reserve and rank2 matrix on mixed 01/02 products; use exact fidelity/orthogonality and full complement. No cap growth, no numerical spectral lower."
+}
