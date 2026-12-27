@@ -1,0 +1,1 @@
+function globalPole(hf,rows){const T=10n**12n;return rows.map((v,i)=>{let h=hf.rows[i],r=BigInt(v.r10),klo=BigInt(h.Klo)*14n/(12n*10n**18n),Q=(10n-r)*klo*13n/10n+7105686000000n*10n/r,U=BigInt(v.U);return {r10:v.r10,Q:String(Q),gap:String(Q-U),used:i===0?"historical weaker than registered1615":"new all fixedN magnetic second pole",Kmin:12,Kperp:13,donor:"7.105686"}})}
