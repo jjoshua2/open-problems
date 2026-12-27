@@ -1,0 +1,66 @@
+{
+  "kind": "AP504 directional pair-relative full oscillator quantum constraints",
+  "preregister": "6e1268dbcb0d356fea0c151f42714ab61394e9cf",
+  "code": "19112a2e17bfff875a6fd55bf3a114c170448416",
+  "rows": "d3f432dc65dfbeb2562410411213da0a8fc0f732",
+  "note": "2f7d8a708194544891d7d951c4af1e755904eb9a",
+  "upperAuthor": "8667b5975a80626b12ea6779bf27f8b6d1313009",
+  "sources": [
+    {
+      "g": "0.353553",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "76981b491e187344d87b7f92e7bfd41369852693",
+      "params": {
+        "t": 1,
+        "U": 0.025,
+        "w": 0.5,
+        "g": 0.353553390593,
+        "spinless": false,
+        "N_up": 252,
+        "N_dn": 252
+      }
+    },
+    {
+      "g": "0.353553",
+      "ref": "main",
+      "sha": "76981b491e187344d87b7f92e7bfd41369852693",
+      "params": {
+        "t": 1,
+        "U": 0.025,
+        "w": 0.5,
+        "g": 0.353553390593,
+        "spinless": false,
+        "N_up": 252,
+        "N_dn": 252
+      }
+    },
+    {
+      "g": "0.524404",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "2b7bfefb0f1a2a1368e6c04ae9767014287288ca",
+      "params": {
+        "t": 1,
+        "U": 0.025,
+        "w": 0.5,
+        "g": 0.524404424085,
+        "spinless": false,
+        "N_up": 252,
+        "N_dn": 252
+      }
+    },
+    {
+      "g": "0.524404",
+      "ref": "main",
+      "sha": "2b7bfefb0f1a2a1368e6c04ae9767014287288ca",
+      "params": {
+        "t": 1,
+        "U": 0.025,
+        "w": 0.5,
+        "g": 0.524404424085,
+        "spinless": false,
+        "N_up": 252,
+        "N_dn": 252
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "O60 dilute Holstein directional weighted current budget independent FULL PASS",
+  "files": {
+    "independent/README.md": "f833728658f321208535f63994e5ec3f2f49b968",
+    "independent/replay.js": "5ce4474f2c16b8e694174a226368a0d11f3752f9",
+    "independent/receipt.json": "401d625e1b575d5d7fbe13c87cb6d16697ce0c05",
+    "author/manifest.json": "14074462052d709ebde9bea4eb6043c941fa793a",
+    "source/raw.json": "b7d9c07accedecb167efbbdb7db04c095251f6e1",
+    "prior/upper.md": "cf634a2f5e481534bae5152842f6b5bc78d28c25",
+    "author/kind": "O60 dilute Holstein weighted directional current budget",
+    "author/preregister": "f6cc4161481fbb21ecad4fccdcb5b966c544b882",
+    "author/code": "97ee5929b07693106b3ffcc642006f22f240df89",
+    "author/rows": "f193de458dfaae959d031230bcd8811fa8dcfd8f",
+    "author/note": "a3b435dc8efc00e286270a4cd277e5731180f5ae",
+    "author/priorUpper": "3bca78bd2e9fe52f0b52372801ae1ee45a415271",
+    "author/priorPeer": "554fa09584328ebf16dcffd173bb27f56e475386",
+    "author/directionalParent": "90b72c2f9d29d770488112ca92c08f184c189c20"
+  }
+}
