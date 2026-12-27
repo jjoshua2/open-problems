@@ -1,0 +1,102 @@
+{
+  "pin": "b0954f254e7a557ed473c7134f29aceeba9357fe",
+  "live": "b0954f254e7a557ed473c7134f29aceeba9357fe",
+  "params": {
+    "N_up": 7,
+    "N_dn": 7,
+    "rs": 0.1,
+    "twist": "Gamma"
+  },
+  "rows": [
+    {
+      "E": 1496.6011194,
+      "sigma": 0.0001,
+      "method": "CCSD",
+      "dof": 14
+    },
+    {
+      "E": 1496.5991194,
+      "sigma": 0.000196,
+      "method": "CCSDT",
+      "dof": 14
+    },
+    {
+      "E": 1496.63801941,
+      "sigma": null,
+      "method": "lmCCD",
+      "dof": 14
+    },
+    {
+      "E": 1496.60601941,
+      "sigma": null,
+      "method": "mCCD",
+      "dof": 14
+    },
+    {
+      "E": 1496.6020194,
+      "sigma": null,
+      "method": "CCD",
+      "dof": 14
+    },
+    {
+      "E": 1496.58701941,
+      "sigma": null,
+      "method": "rmCCD",
+      "dof": 14
+    },
+    {
+      "E": 1496.56601941,
+      "sigma": null,
+      "method": "rxmCCD",
+      "dof": 14
+    },
+    {
+      "E": 1496.6070194,
+      "sigma": null,
+      "method": "dRPA + SOSEX",
+      "dof": 14
+    },
+    {
+      "E": 1496.27001941,
+      "sigma": null,
+      "method": "dRPA",
+      "dof": 14
+    },
+    {
+      "E": 1496.6300194,
+      "sigma": null,
+      "method": "dRPA + SOSEX",
+      "dof": 14
+    },
+    {
+      "E": 1496.30401941,
+      "sigma": null,
+      "method": "dRPA",
+      "dof": 14
+    },
+    {
+      "E": 1496.60210067,
+      "sigma": null,
+      "method": "CCD",
+      "dof": 14
+    },
+    {
+      "E": 1497.01284124,
+      "sigma": 0.036534022,
+      "method": "VMC",
+      "dof": 14
+    }
+  ],
+  "lower": [
+    "HEG3D/sc_14_P_7_7_0.1,106037579/1000000,742263053/500000,106.037579,1484.526106,14,HEG3D-SIGNED-Q0-CAR,\"ready, stronger rigorous finite lower floor; independent replay\",Finite zero-mode Parseval refinement of signed HEG (2026-12-25 UTC),5609,6,2ba1a403305334e581f6d40d45dbc16ae8e71100,https://github.com/jjoshua2/open-problems/blob/bdb7edd1d34ff05a016d87f1a07ec46947512d80/CERTIFIED_LOWER_BOUNDS.md#L5609"
+  ],
+  "upper": [],
+  "prior": {
+    "manifest": "bdd5e54ece1a06d17b2c746b9b3c50d8f7135951",
+    "README": "33980675869219b37eb344908781a8fafa8527af",
+    "checker": "9603fbd5cf61d42121c5c648432e2de3d1d3ae95",
+    "V": "cf99c9f501f8d1634229452c3a908639ef7de058",
+    "Ewald": "84df2f2c1dede797d30e36ab9ca57daa38a5f512",
+    "lowerCSV": "e174dbe9eb22feae24d96b03268eae6fbead5e1a"
+  }
+}

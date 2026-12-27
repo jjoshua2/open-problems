@@ -492,3 +492,11 @@ Actual SC14 balanced7+7 Γ simple cubic continuum rs1/.5, source pin/live f573cf
 | Instance | Physical upper | QMBL storage total upper | Method | Comparison | Proof |
 |---|---:|---:|---|---|---|
 | HEG3D/sc_14_P_7_7_0.5 | 48056135338744/14000000000000 Ha/e =3.432581095625 outward | 48.056135338744 Ha total | Explicit 277 CID plus 1200 complete donor-selected quadruples, α1.079 frozen, exact continuum Rayleigh | First dedicated U, smaller matched support improvement, nominal stronger | [Independent exact proof](research/certified-HEG3D-SC14-equal-support-orbit-transfer/independent/README.md) |
+
+## SC14 rs.1 directed bare HF calibration
+
+Actual fixed7+7 SC Gamma periodic full continuum, complete P K≤13 145 determinants/39 momenta, all Q including infinite tail. Prior rs.5 independently audited geometry same; exact kinetic scale25 and entire neutral interaction scale5, all constants directed independently, every Schur Gram cross retained. All28 representative rows across7 targets exact match; E1496.433 passes minimum .000406692014; 1496.434 fails P0 margin−.000596035217 only this sufficient relaxation. No momentum restriction or finite basis lower. L1496.433 total (old1484.526106, gain11.906894); independently directed bare HF U1497.265019414522 total, width .832019414522. Printed VMC1497.01284124±.036534022 and CCSDT1496.5991194±.000196 not rigorous anchors, no error-band, nominal record, phase, TDL or VMC modification. [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-full-continuum-Feshbach-lower/independent/README.md). First dedicated U on current registry; uncorrelated closed-shell Rayleigh, not new HF theorem.
+
+| Instance | Physical upper | QMBL storage total upper | Method | Comparison | Proof |
+|---|---:|---:|---|---|---|
+| HEG3D/sc_14_P_7_7_0.1 | 1497265019414522/14000000000000 Ha/e | 1497.265019414522 Ha total | Directed exact bare plane-wave HF | First dedicated upper; nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-full-continuum-Feshbach-lower/independent/README.md) |

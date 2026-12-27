@@ -1,0 +1,5 @@
+# SC14 rs.1 full continuum Feshbach and bare HF interval
+
+Actual fixed7+7 SC Gamma periodic full continuum, complete P K≤13 145 determinants/39 momenta, all Q including infinite tail. Prior rs.5 independently audited geometry same; exact kinetic scale25 and entire neutral interaction scale5, all constants directed independently, every Schur Gram cross retained. All28 representative rows across7 targets exact match; E1496.433 passes minimum .000406692014; 1496.434 fails P0 margin−.000596035217 only this sufficient relaxation. No momentum restriction or finite basis lower. L1496.433 total (old1484.526106, gain11.906894); independently directed bare HF U1497.265019414522 total, width .832019414522. Printed VMC1497.01284124±.036534022 and CCSDT1496.5991194±.000196 not rigorous anchors, no error-band, nominal record, phase, TDL or VMC modification. 
+
+[Author](author/README.md) · [Independent audit](independent/README.md) · [Author checker](author/verify.js) · [Independent checker](independent/verify.js). Prior exact rs.5 proof [archive](../certified-HEG3D-SC14-rs0.5-full-continuum-Feshbach-lower).

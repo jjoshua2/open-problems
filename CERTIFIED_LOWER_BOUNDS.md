@@ -7933,3 +7933,11 @@ Actual HEG3D/sc_14_P_7_7_0.5, balanced7+7 Γ periodic cubic continuum rs=.5, sou
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | HEG3D/sc_14_P_7_7_0.5 | 23/7 Ha/e | 46 | HEG3D-SC14-FULL-FESHBACH | ready; original full continuum lower, independently audited finite Schur and infinite transfer tail |
+
+## SC14 rs.1 full continuum all-momentum Feshbach lower
+
+Actual fixed7+7 SC Gamma periodic full continuum, complete P K≤13 145 determinants/39 momenta, all Q including infinite tail. Prior rs.5 independently audited geometry same; exact kinetic scale25 and entire neutral interaction scale5, all constants directed independently, every Schur Gram cross retained. All28 representative rows across7 targets exact match; E1496.433 passes minimum .000406692014; 1496.434 fails P0 margin−.000596035217 only this sufficient relaxation. No momentum restriction or finite basis lower. L1496.433 total (old1484.526106, gain11.906894); independently directed bare HF U1497.265019414522 total, width .832019414522. Printed VMC1497.01284124±.036534022 and CCSDT1496.5991194±.000196 not rigorous anchors, no error-band, nominal record, phase, TDL or VMC modification. [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-full-continuum-Feshbach-lower/independent/README.md). Same 1655 active, 5583 histories.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_14_P_7_7_0.1 | 1496433/14000 Ha/e | 1496433/1000 | HEG3D-SC14-FULL-FESHBACH | ready; original full continuum lower, independent high-density transfer and infinite tail |
