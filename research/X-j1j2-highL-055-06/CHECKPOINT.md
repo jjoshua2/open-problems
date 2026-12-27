@@ -94,3 +94,23 @@ No POLY result yet. No packaging and no verifier run queued.
 
 ### Other rows
 No J1J2/square_400_P_0.55 or square_400_P_0.6 instance exists (only square_400_P_0.5). 196_P_0.55 and 256_P_0.55 left alone (open PRs #418 and #460).
+
+## Update 2026-12-27 02:30 ET (research only, own sampling)
+
+POLY screens, 32 chains x 80, seed 11. Chain-mean SE. Hill is k = sqrt(n).
+
+### J1J2/square_324_P_0.55 (listed -0.48557)
+- POLY 0.4: -0.483795(97), Hill 2.94 (1% 4.15). 18.3 SE above listed.
+- POLY 0.5: -0.484183(140), Hill 2.63 (1% 2.79). 9.9 SE above listed.
+- POLY 0.7: -0.484865(100), Hill 2.88 (1% 3.64). 7.0 SE above listed.
+- Undamped direct seeds remain -0.485811(62) Hill 1.55 and -0.485782(59) Hill 1.96.
+- POLY 0.4, 0.5 and 0.7 lift Hill above 2.2 but move the bulk energy above listed (median shifts too, not only the spikes). Not a winner.
+- Screens closer to 1 started after an OOM kill at 02:15 ET wiped the first launch: POLY 0.90 PID 431989, POLY 0.85 PID 432651. Still running at 02:30 ET.
+
+### J1J2/square_324_P_0.6 (listed -0.47652)
+- POLY 0.4: -0.475394(100), Hill 2.57 (1% 2.96). 11.2 SE above listed.
+- POLY 0.5: -0.475819(69), Hill 2.94 (1% 3.13). 10.1 SE above listed.
+- Undamped BCS two-step direct seeds remain -0.476900(60) Hill 1.68 and -0.476870(53) Hill 2.11.
+- POLY 0.85 screen running, PID 432650.
+
+No POLY setting yet keeps > 3 SE below listed and Hill > 2.2. No seed 22 confirmation, no packaging, no research-stable 2.6 verifier run queued.
