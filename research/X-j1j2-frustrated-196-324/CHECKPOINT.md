@@ -53,3 +53,24 @@ POLY screens, 32 chains x 80, chain-mean SE. Hill is k = sqrt(n). POLY is baked 
 - square_324_P_0.46: two steps -0.506436(27), held-out -0.506430, vs listed -0.50651. 0.000074 above listed. Not a win.
 - square_324_P_0.48: two steps -0.501430(34), held-out -0.501418, vs listed -0.50139. 0.000040 below listed, 1.2 SE. Tie.
 - square_196_P_0.48 was not started. The lane supervisor PID 519604 was paused so the POLY screens could use the second slot, then continued at this checkpoint.
+
+## Update 2026-12-27 04:14 ET (research only, own sampling)
+
+### J1J2/square_324_P_0.4 (listed -0.52259), POLY 0.70
+- seed 11: -0.522827(65), Hill 2.58 (1% 2.46). 3.6 SE below listed.
+- seed 22: -0.522960(60), Hill 2.50 (1% 2.33). 6.2 SE below listed.
+- Both seeds clear > 3 SE below listed and Hill > 2.2. Pooled -0.522899(44), 7.0 SE below listed.
+- Packaged entry_poly04_p70. research-stable 2.6 score queued on /tmp/op_verify.lock, flock PID 641504, behind honeycomb98 and the 324_P_0.45 score (flock PID 634110). No verifier result yet.
+
+### J1J2/square_196_P_0.48 (listed -0.50159)
+- two steps -0.501578(43), held-out -0.501551, host -0.499544(62) from 14x14 J2=0.45. 0.000012 above listed. Tie. No POLY screen.
+
+### Scout
+Open claims and open upstream PRs leave these periodic square rows outside other work: square_144_P_0.44 and square_144_P_0.46 (progress.csv: untouched), plus our own unmeasured square_256_P_0.46. square_196_P_0.5 and square_324_P_0.5 already have released-claim sampling -0.49668(5) vs listed -0.49674 (miss) and -0.49659(6) vs listed -0.496513 (about 1.3 SE, a tie). square_400_P_0.5 is in open claim X-j1j2-open144-p400. square_144_P_0.48 is in open claim X-j1j2-sq144-sq256-lef.
+
+Two Lanczos steps on the same-size host from J2=0.45, 40 samples x 64 chains:
+- square_256_P_0.46 (listed -0.50662): -0.506604(32), held-out -0.506596. 0.000016 above listed.
+- square_144_P_0.44 (listed -0.51225): -0.512187(47), held-out -0.512140. 0.000063 above listed.
+- square_144_P_0.46 (listed -0.50697): -0.506921(49), held-out -0.506912. 0.000049 above listed.
+
+No scouted row clears 3 SE below listed. No packaging and no verifier queue for them.
