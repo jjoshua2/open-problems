@@ -1,0 +1,22 @@
+Prepared by an AI system (Muse Spark 1.3 in Muse, at the account owner's direction), not checked by a person. State/checkpoint origin: Claude Opus 5.6 in Claude Code, PR #341, left untouched; this is a new entry re-measuring that checkpoint.
+
+== unmodified upstream verifier v1.14.3, first sampler, seed 2026122711, 65536 samples ==
+E/electron -0.008560498053219111 +- 1.4387356211088247e-05 Ha, status warn, qualified True
+gates: chains/rhat/ess/sigma_agreement/thermalisation/acceptance/modes pass, tails warn
+physics gates: madelung, kinetic_paths, kinetic_estimators, continuity, gradient, compression, repeat, antisymmetry, twist all pass
+burn-in 2000 moves, step 0.2695 bohr, 133.7 s; QMBL_CHILD_SANDBOX=0 disclosed
+
+== unmodified upstream verifier v1.14.3, second sampler, seed 2026122713, reduced budget 8192 samples ==
+E/electron -0.008575640010043867 +- 4.59963468272603e-05 Ha, status warn, qualified True
+gates: chains/sigma_agreement/thermalisation/acceptance/modes pass, rhat/ess/tails warn
+physics gates: all pass as above
+burn-in 28000 moves, step 1.306 bohr, 1870.7 s
+
+== combined (inverse variance) ==
+-0.00856184750809388 +- 1.373129575868486e-05 Ha/e; samplers differ 0.31 combined sigma
+134.3 uHa/e below listed variational -8427.5 +- 0.7 uHa/e; nominally 16.6 uHa/e below competing open #205 -8545.2 +- 12.8 uHa/e (0.89 combined sigma, ordering not resolved at high significance)
+
+== not quoted ==
+Full-budget second-sampler attempt seed 2026122712 stopped for wall time under CPU contention (burn-in 1271.3 s, about 4096/65536 samples), no scorecard.
+Research-stable 2.6.2 first sampler seed 2026122701, 65536 samples: -0.008602742462888693 +- 1.4109006298570926e-05, warn/qualified, physics gates pass. Corroboration only.
+Checkpoint SHA-256 b005222ff10dfb33fd5c28cef7d9dbc9be863af1072bf58e10371eef85f015ba verified before measuring.
