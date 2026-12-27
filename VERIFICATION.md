@@ -62,6 +62,36 @@ one assembled from several pull requests, belongs under research even if the bas
 This release does not add QDot2D, the proposed Impurity MPS route or molecular lower-bound
 certificates. Keep those experiments on their dedicated branches and cite the exact revisions.
 
+## What changed in 2.5
+
+Both HEG samplers now report pointwise kinetic disagreements in µHa per electron.
+See `heg_diagnostics.kinetic` in each scorecard. RMS and peak errors keep opposite
+signs from hiding a problem in the mean. The report separately compares the original
+recorded values, a fresh evaluation and the independent method. It splits each
+comparison by nearest-pair distance and log amplitude. Proximity to a cusp or
+a node is one possible explanation. Check batch sensitivity and step size too.
+
+A large disagreement triggers at most eight step-doubling checks. Clean runs add
+no wavefunction calls. These are advisories. Scoring, precision, thresholds,
+the two samplers and the required budgets stay the same.
+
+For physics work add `--heg-residuals` to the regular research `pair` or `score`
+command. For example, from a JAX experiment directory with a fresh output path
+
+```bash
+python "$INDEX/verify.py" pair --instance-file instance.json \
+  --state jax:state.py:build --params params.npz \
+  --heg-residuals --dir pair-residuals
+```
+
+Read `heg_diagnostics.residuals` on both scorecards. The report holds out entire
+chains and uses the positions already retained for compression. A negative R²
+means the prediction did worse than the training mean. Treat the gradients as
+suggestions for a new fit. Look for the same direction on independent samples
+before investing in it. The verifier never learns or subtracts a correction from
+the energy. See [method and limits](verifier/RESEARCH.md#research-stable-25)
+and the [two rs 40 experiments](log/2026-12-26-X-heg-diagnostics-25-Codex.md).
+
 ## What changed in 2.4
 
 HEG runs keep both samplers and FP64 estimators, including the independent finite
@@ -247,7 +277,7 @@ it automatically for Impurity, `ed-gate`, `lower-bind` and `lower-check`. The fi
 and the first upstream run require GitHub access. Clean detached checkouts are cached under
 `~/.cache/qmbl-verifier` or `QMBL_VERIFIER_CACHE`. Keep results elsewhere.
 
-This snapshot pairs [research-stable 2.4](https://github.com/jjoshua2/verifier/commit/4f7505e76178f79dcd06a3a032a24abcd2b79f96)
+This snapshot pairs [research-stable 2.5](https://github.com/jjoshua2/verifier/commit/72f650077b96f8098e1c9b7b81d57251ea45caa5)
 with [QMBL v1.14.3](https://github.com/quantum-many-body-leaderboard/verifier/commit/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be).
 For maintainers, test changes in [the fork](https://github.com/jjoshua2/verifier/tree/research-stable),
 then from the index worktree run the commands below. Review the diff and commit the entire

@@ -12,6 +12,8 @@ experiments: E-176, E-175
 added: 2026-12-23, Claude
 ---
 
+**December 26, 2026.** [Research-stable 2.5](../../VERIFICATION.md#what-changed-in-25) adds non-scoring HEG kinetic comparisons, step-doubling on suspicious configurations and optional `--heg-residuals` on held-out chains. See [the two rs 40 checks](../../log/2026-12-26-X-heg-diagnostics-25-Codex.md) for the resulting research candidates. Neither changes a submitted score.
+
 **December 26, 2026.** [Research-stable 2.4](../../VERIFICATION.md#what-changed-in-24) checks the measured HEG kinetic energies as well as both fresh evaluations. [Benchmarks](../../log/2026-12-26-X-heg-verifier-efficiency-Codex.md) cover 2D and 3D. The upstream proposals on [constant energies](https://github.com/quantum-many-body-leaderboard/verifier/pull/16) and [nonfinite values](https://github.com/quantum-many-body-leaderboard/verifier/pull/17) are independent of the performance changes.
 
 **For new runs, follow [VERIFICATION.md](../../VERIFICATION.md).** The [bundled research scorer](../../verifier/RESEARCH.md) and the [unchanged upstream pin](https://github.com/quantum-many-body-leaderboard/verifier/tree/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be) are separate. The earlier version described below is retained for historical results.

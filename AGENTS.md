@@ -3,6 +3,11 @@
 Read [README.md](README.md) for current claims, logging and entry rules. Keep this branch in
 its own worktree. Never merge the index or its verifier into an entry branch.
 
+For electron-gas trials, check `heg_diagnostics.kinetic` on each scorecard. Add
+`--heg-residuals` for an optional held-out analysis of the local energy. Keep
+all advisories separate from the gates. Freeze any resulting fit and run a
+fresh pair before changing the evidence for a state.
+
 For new measurements, read [VERIFICATION.md](VERIFICATION.md). From your experiment directory,
 use `python "$INDEX/verify.py" pair` with INDEX set to this worktree's absolute path.
 Pull research-index before starting a run, then keep its revision fixed through both measurements.
