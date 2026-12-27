@@ -1,0 +1,707 @@
+{
+  "result": [
+    {
+      "k": 3,
+      "twiceM": 11,
+      "local": [
+        {
+          "m": 1,
+          "cap": "4597062594620"
+        },
+        {
+          "m": 64,
+          "cap": "4398555897105"
+        }
+      ],
+      "checks": 1360,
+      "links": 11130,
+      "holeLinks": 60,
+      "cap": "7915501464705",
+      "gap": "2488300571865",
+      "hopcap": "3516945567600",
+      "dim": 12240,
+      "thermal": [
+        {
+          "T_milli": 10,
+          "Pupper12": "1",
+          "pass99": true
+        },
+        {
+          "T_milli": 15,
+          "Pupper12": "1",
+          "pass99": true
+        },
+        {
+          "T_milli": 20,
+          "Pupper12": "1",
+          "pass99": true
+        },
+        {
+          "T_milli": 25,
+          "Pupper12": "1",
+          "pass99": true
+        },
+        {
+          "T_milli": 30,
+          "Pupper12": "1",
+          "pass99": true
+        },
+        {
+          "T_milli": 35,
+          "Pupper12": "1",
+          "pass99": true
+        },
+        {
+          "T_milli": 40,
+          "Pupper12": "1",
+          "pass99": true
+        },
+        {
+          "T_milli": 50,
+          "Pupper12": "1",
+          "pass99": true
+        },
+        {
+          "T_milli": 60,
+          "Pupper12": "1",
+          "pass99": true
+        },
+        {
+          "T_milli": 75,
+          "Pupper12": "48",
+          "pass99": true
+        },
+        {
+          "T_milli": 100,
+          "Pupper12": "191087",
+          "pass99": true
+        },
+        {
+          "T_milli": 125,
+          "Pupper12": "27703059",
+          "pass99": true
+        },
+        {
+          "T_milli": 150,
+          "Pupper12": "763979048",
+          "pass99": true
+        },
+        {
+          "T_milli": 175,
+          "Pupper12": "8110953227",
+          "pass99": true
+        },
+        {
+          "T_milli": 200,
+          "Pupper12": "46131126157",
+          "pass99": false
+        },
+        {
+          "T_milli": 300,
+          "Pupper12": "753641559027",
+          "pass99": false
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "twiceM": 9,
+      "local": [
+        {
+          "m": 1,
+          "cap": "5741202129314"
+        },
+        {
+          "m": 64,
+          "cap": "5514224053973"
+        }
+      ],
+      "checks": 4760,
+      "links": 48230,
+      "holeLinks": 60,
+      "cap": "9046473029702",
+      "gap": "1357329006868",
+      "hopcap": "3532248975600",
+      "dim": 42840,
+      "thermal": [
+        {
+          "T_milli": 10,
+          "Pupper12": "1",
+          "pass99": true
+        },
+        {
+          "T_milli": 15,
+          "Pupper12": "1",
+          "pass99": true
+        },
+        {
+          "T_milli": 20,
+          "Pupper12": "1",
+          "pass99": true
+        },
+        {
+          "T_milli": 25,
+          "Pupper12": "1",
+          "pass99": true
+        },
+        {
+          "T_milli": 30,
+          "Pupper12": "1",
+          "pass99": true
+        },
+        {
+          "T_milli": 35,
+          "Pupper12": "1",
+          "pass99": true
+        },
+        {
+          "T_milli": 40,
+          "Pupper12": "79",
+          "pass99": true
+        },
+        {
+          "T_milli": 50,
+          "Pupper12": "69541",
+          "pass99": true
+        },
+        {
+          "T_milli": 60,
+          "Pupper12": "6414632",
+          "pass99": true
+        },
+        {
+          "T_milli": 75,
+          "Pupper12": "591360879",
+          "pass99": true
+        },
+        {
+          "T_milli": 100,
+          "Pupper12": "51756438829",
+          "pass99": false
+        },
+        {
+          "T_milli": 125,
+          "Pupper12": "451799021542",
+          "pass99": false
+        },
+        {
+          "T_milli": 150,
+          "Pupper12": "834293551296",
+          "pass99": false
+        },
+        {
+          "T_milli": 175,
+          "Pupper12": "948292578982",
+          "pass99": false
+        },
+        {
+          "T_milli": 200,
+          "Pupper12": "979738883607",
+          "pass99": false
+        },
+        {
+          "T_milli": 300,
+          "Pupper12": "997851420586",
+          "pass99": false
+        }
+      ]
+    },
+    {
+      "k": 5,
+      "twiceM": 7,
+      "local": [
+        {
+          "m": 1,
+          "cap": "6699691062137"
+        },
+        {
+          "m": 64,
+          "cap": "6467015177845"
+        }
+      ],
+      "checks": 12376,
+      "links": 144690,
+      "holeLinks": 60,
+      "cap": "10002343788370",
+      "gap": "401458248200",
+      "hopcap": "3535328610400",
+      "dim": 111384,
+      "thermal": [
+        {
+          "T_milli": 10,
+          "Pupper12": "1",
+          "pass99": true
+        },
+        {
+          "T_milli": 15,
+          "Pupper12": "265104",
+          "pass99": true
+        },
+        {
+          "T_milli": 20,
+          "Pupper12": "213390476",
+          "pass99": true
+        },
+        {
+          "T_milli": 25,
+          "Pupper12": "11686207413",
+          "pass99": false
+        },
+        {
+          "T_milli": 30,
+          "Pupper12": "146639781976",
+          "pass99": false
+        },
+        {
+          "T_milli": 35,
+          "Pupper12": "537554964538",
+          "pass99": false
+        },
+        {
+          "T_milli": 40,
+          "Pupper12": "829810206991",
+          "pass99": false
+        },
+        {
+          "T_milli": 50,
+          "Pupper12": "973183988511",
+          "pass99": false
+        },
+        {
+          "T_milli": 60,
+          "Pupper12": "992823692809",
+          "pass99": false
+        },
+        {
+          "T_milli": 75,
+          "Pupper12": "998107500090",
+          "pass99": false
+        },
+        {
+          "T_milli": 100,
+          "Pupper12": "999502867389",
+          "pass99": false
+        },
+        {
+          "T_milli": 125,
+          "Pupper12": "999777213311",
+          "pass99": false
+        },
+        {
+          "T_milli": 150,
+          "Pupper12": "999869544856",
+          "pass99": false
+        },
+        {
+          "T_milli": 175,
+          "Pupper12": "999910991693",
+          "pass99": false
+        },
+        {
+          "T_milli": 200,
+          "Pupper12": "999933180430",
+          "pass99": false
+        },
+        {
+          "T_milli": 300,
+          "Pupper12": "999965775851",
+          "pass99": false
+        }
+      ]
+    },
+    {
+      "k": 6,
+      "twiceM": 5,
+      "local": [
+        {
+          "m": 1,
+          "cap": "7456860547958"
+        },
+        {
+          "m": 64,
+          "cap": "7222900749063"
+        }
+      ],
+      "checks": 24752,
+      "links": 318318,
+      "holeLinks": 60,
+      "cap": "10758924092863",
+      "gap": "-355122056293",
+      "hopcap": "3536023343800",
+      "dim": 222768,
+      "thermal": [
+        {
+          "T_milli": 10,
+          "nonqualification": true
+        },
+        {
+          "T_milli": 15,
+          "nonqualification": true
+        },
+        {
+          "T_milli": 20,
+          "nonqualification": true
+        },
+        {
+          "T_milli": 25,
+          "nonqualification": true
+        },
+        {
+          "T_milli": 30,
+          "nonqualification": true
+        },
+        {
+          "T_milli": 35,
+          "nonqualification": true
+        },
+        {
+          "T_milli": 40,
+          "nonqualification": true
+        },
+        {
+          "T_milli": 50,
+          "nonqualification": true
+        },
+        {
+          "T_milli": 60,
+          "nonqualification": true
+        },
+        {
+          "T_milli": 75,
+          "nonqualification": true
+        },
+        {
+          "T_milli": 100,
+          "nonqualification": true
+        },
+        {
+          "T_milli": 125,
+          "nonqualification": true
+        },
+        {
+          "T_milli": 150,
+          "nonqualification": true
+        },
+        {
+          "T_milli": 175,
+          "nonqualification": true
+        },
+        {
+          "T_milli": 200,
+          "nonqualification": true
+        },
+        {
+          "T_milli": 300,
+          "nonqualification": true
+        }
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "k": 3,
+      "cap": "8664213562374",
+      "g": "1739588474196",
+      "rows": [
+        {
+          "t": 10,
+          "P": "1",
+          "pass": true
+        },
+        {
+          "t": 15,
+          "P": "1",
+          "pass": true
+        },
+        {
+          "t": 20,
+          "P": "1",
+          "pass": true
+        },
+        {
+          "t": 25,
+          "P": "1",
+          "pass": true
+        },
+        {
+          "t": 30,
+          "P": "1",
+          "pass": true
+        },
+        {
+          "t": 35,
+          "P": "1",
+          "pass": true
+        },
+        {
+          "t": 40,
+          "P": "1",
+          "pass": true
+        },
+        {
+          "t": 50,
+          "P": "10",
+          "pass": true
+        },
+        {
+          "t": 60,
+          "P": "3135",
+          "pass": true
+        },
+        {
+          "t": 75,
+          "P": "1034028",
+          "pass": true
+        },
+        {
+          "t": 100,
+          "P": "340954610",
+          "pass": true
+        },
+        {
+          "t": 125,
+          "P": "10940930182",
+          "pass": false
+        },
+        {
+          "t": 150,
+          "P": "101124515281",
+          "pass": false
+        },
+        {
+          "t": 175,
+          "P": "370973906949",
+          "pass": false
+        },
+        {
+          "t": 200,
+          "P": "671399626298",
+          "pass": false
+        },
+        {
+          "t": 300,
+          "P": "973758886090",
+          "pass": false
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "cap": "10414213562374",
+      "g": "-10411525804",
+      "rows": [
+        {
+          "t": 10,
+          "nonqual": true
+        },
+        {
+          "t": 15,
+          "nonqual": true
+        },
+        {
+          "t": 20,
+          "nonqual": true
+        },
+        {
+          "t": 25,
+          "nonqual": true
+        },
+        {
+          "t": 30,
+          "nonqual": true
+        },
+        {
+          "t": 35,
+          "nonqual": true
+        },
+        {
+          "t": 40,
+          "nonqual": true
+        },
+        {
+          "t": 50,
+          "nonqual": true
+        },
+        {
+          "t": 60,
+          "nonqual": true
+        },
+        {
+          "t": 75,
+          "nonqual": true
+        },
+        {
+          "t": 100,
+          "nonqual": true
+        },
+        {
+          "t": 125,
+          "nonqual": true
+        },
+        {
+          "t": 150,
+          "nonqual": true
+        },
+        {
+          "t": 175,
+          "nonqual": true
+        },
+        {
+          "t": 200,
+          "nonqual": true
+        },
+        {
+          "t": 300,
+          "nonqual": true
+        }
+      ]
+    },
+    {
+      "k": 5,
+      "cap": "12164213562374",
+      "g": "-1760411525804",
+      "rows": [
+        {
+          "t": 10,
+          "nonqual": true
+        },
+        {
+          "t": 15,
+          "nonqual": true
+        },
+        {
+          "t": 20,
+          "nonqual": true
+        },
+        {
+          "t": 25,
+          "nonqual": true
+        },
+        {
+          "t": 30,
+          "nonqual": true
+        },
+        {
+          "t": 35,
+          "nonqual": true
+        },
+        {
+          "t": 40,
+          "nonqual": true
+        },
+        {
+          "t": 50,
+          "nonqual": true
+        },
+        {
+          "t": 60,
+          "nonqual": true
+        },
+        {
+          "t": 75,
+          "nonqual": true
+        },
+        {
+          "t": 100,
+          "nonqual": true
+        },
+        {
+          "t": 125,
+          "nonqual": true
+        },
+        {
+          "t": 150,
+          "nonqual": true
+        },
+        {
+          "t": 175,
+          "nonqual": true
+        },
+        {
+          "t": 200,
+          "nonqual": true
+        },
+        {
+          "t": 300,
+          "nonqual": true
+        }
+      ]
+    },
+    {
+      "k": 6,
+      "cap": "13914213562374",
+      "g": "-3510411525804",
+      "rows": [
+        {
+          "t": 10,
+          "nonqual": true
+        },
+        {
+          "t": 15,
+          "nonqual": true
+        },
+        {
+          "t": 20,
+          "nonqual": true
+        },
+        {
+          "t": 25,
+          "nonqual": true
+        },
+        {
+          "t": 30,
+          "nonqual": true
+        },
+        {
+          "t": 35,
+          "nonqual": true
+        },
+        {
+          "t": 40,
+          "nonqual": true
+        },
+        {
+          "t": 50,
+          "nonqual": true
+        },
+        {
+          "t": 60,
+          "nonqual": true
+        },
+        {
+          "t": 75,
+          "nonqual": true
+        },
+        {
+          "t": 100,
+          "nonqual": true
+        },
+        {
+          "t": 125,
+          "nonqual": true
+        },
+        {
+          "t": 150,
+          "nonqual": true
+        },
+        {
+          "t": 175,
+          "nonqual": true
+        },
+        {
+          "t": 200,
+          "nonqual": true
+        },
+        {
+          "t": 300,
+          "nonqual": true
+        }
+      ]
+    }
+  ],
+  "wraps": 3,
+  "hopSigns": [
+    30,
+    30
+  ]
+}

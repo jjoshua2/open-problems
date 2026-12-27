@@ -1,0 +1,10 @@
+{
+  "scope": "B N3 symmetric capped Coulomb reserve with interval signed LDL",
+  "files": {
+    "source.json": "3b9c68057299ddf0c0bd367bc8541469a0f24c46",
+    "verify.js": "c77982ab83a18288108f3b585dfbdf0fe98cc3f1",
+    "rows.json": "01745700442f7393023acd7d777274878e5092ac",
+    "ccECP.dat": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+    "README.md": "55e600ef970a6d221967e250b8c1353e6840fb5a"
+  }
+}

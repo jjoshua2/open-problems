@@ -2801,3 +2801,17 @@ In exactly fixed M0 Gibbs, P(S≥m)=Z_m/Z_0, no full magnetic 2S+1 factor; groun
 | S≥6 | .150 | .008894932046 | .200 |
 
 Elementary M6 threshold .075, .100 fails. M4 all nonqualified. Continuous colder bound uses monotone analytic positive-gap comparison only, not actual probability monotonicity. No exact ground spin value, full excitation gap, ordinary full magnetic Gibbs, hole binding/pairing, phase/TDL or energy endpoint. [Independent FULL PASS](research/certified-tJ-AP3x6-h2-J05-high-spin-thermal/independent/README.md).
+
+### Actual odd AP3×6 one-hole t-J J=.5 spin and fixed M=+1/2 thermal tails
+
+Actual tJ/ladder-3x6_18_A_h1_J0.5, 17 electrons fixed9+8, projected t1,J=.5 NN subtraction, 30 bonds3 AP longitudinal wraps open width3. Prior exact U−10.403802036570 total, nominal ED−10.40757 stronger unused. All18 hole masks/two exchange-only orbit groups and60 CAR hop links (30 each sign,120 transitions across both spin types checked), all43248 local positive row tests/522368 directed exchange actions, exact spin-fiber norm comparison with signed hopping isometry and Marshall exchange cap; no scalar spectrum equality. Exact M7/2 floor−10.002343788370 gap .401458248200, excludes S≥7/2 ground in fixed M=+1/2, hence S≤5/2. M9/2 floor−9.046473029702 gap1.357329006868, M11/2−7.915501464705 gap2.488300571865; M5/2−10.758924092863 nonqual, no S≤3/2 inference. Elementary hopping/exchange gives negative margins for M9/2 and M7/2, rescued by conditional construction.
+
+Odd half-integer SU2 all multiplets contribute one state to M=+1/2; P(S≥m)=Z_m/Z_(1/2), not M0 or full magnetic ensemble. Positive gap guarantees ground complement ≥e^(−U/T), dim bad18 C(17,k), P≤B/(1+B). All64 primary+64 elementary rows independent exact rational 160-term Taylor reproduces all upper ticks. Continuous sufficient colder ranges, not actual thermal monotonicity.
+
+| Event | Continuous sufficient 0<T/t≤ | P upper at cap | Next test nonwin |
+|---|---:|---:|---|
+| S≥7/2 | .020 | .000213390476 | .025: .011686207413 |
+| S≥9/2 | .075 | .000591360879 | .100: .051756438829 |
+| S≥11/2 | .175 | .008110953227 | .200: .046131126157 |
+
+Elementary M11/2 .100 pass/.125 fail, all16 M5/2 nonqualified. No exact total S value, binding/SC/phase/TDL/full first excitation or energy change. [Independent FULL PASS](research/certified-tJ-AP3x6-h1-J05-odd-spin-thermal/independent/README.md).
