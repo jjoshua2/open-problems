@@ -220,3 +220,11 @@ Next true heldouts: different filling/geometry in coherent profile (with exact c
 ## Auxiliary inverse-compression resolves helium first-spin ordering without cap growth (December 27)
 
 [Independent FULL PASS](research/certified-He-first-spin-order-auxiliary-inverse-compression/independent/README.md): include bare excluded 1s1s as extra test vector in weighted Cauchy, then restrict coefficient z0=0; exact Schur block of inverse produces stronger reserve on codim1. Same n≤3 and full continuum, second singlet floor−2.173072949337 just .000784793823 above explicit lowest triplet U. Direct no-aux matches old floor; sqrt and tangent alternatives fail. Combined prior independent orbital result proves actual first ³S, E1=lowest triplet, gap [.719117517394,.729866931141] and competing second singlet gap≥.730651415483. At least magnetic triplet dimensionality, not radial multiplicity. This is a transferable precision mechanism for closely competing levels, no new ground endpoint.
+
+## P6 strong heldout distinguishes uniform and relative oscillator excitations (December 27)
+
+[Independent FULL PASS](research/certified-Holstein-P6-strong-k0-uniform-first/independent/README.md): P6 strong first k0 exactly uniform E0+1 (simple), relative next in [−1.99,−1.87] t, separation≥.010756231014. P4 g1/strong had relative first below uniform. Full oscillator Schur, two-dimensional minmax and exact coarse comparison nonwins; verified .12 width misses .025, no global first or phase inference. Demonstrates model-specific rather than universal oscillator hierarchy.
+
+## Weighted static-minority fiber floor transfers to open Hubbard chain (December 27)
+
+[Independent FULL PASS](research/certified-Hubbard-O24-static-minority-weighted-spin-separation/independent/INDEPENDENT.md): actual O24 N20 U8, free-majority exact Jacobi spectral sums + minority mask norm lump. S≥8 separation≥.788081705732 vs matched .501508794084 (+57.14%), not new qualitative spin exclusion. M7 weighted floor gains .558315 but an exact Rayleigh on comparison surrogate shows fixed comparison cannot close target; no claim physical obstruction or global lower. Separate true physical upper and surrogate upper. All rational Sturm endpoints and CAR links independently replayed.

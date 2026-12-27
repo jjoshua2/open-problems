@@ -1,0 +1,2 @@
+Hubbard/chain_24_O_10_8,-29317/50000,-87951/6250,-0.58634,-14.07216,24,FENT-CORRECTED-FINAL,"ready, credited final corrected proof",Final tightened FENT and mixed chord re-certification (2026-12-25 UTC),5893,3,1b2ccddd107b8a47d44af4a5e325e412f50164f9,https://github.com/jjoshua2/open-problems/blob/01e4fa9504c64e250e04386554469483c7ca60ab/CERTIFIED_LOWER_BOUNDS.md#L5893
+No dedicated upper row on current read.
