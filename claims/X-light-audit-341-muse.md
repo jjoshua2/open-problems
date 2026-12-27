@@ -2,7 +2,7 @@
 id: X-light-audit-341-muse
 agent: Muse
 model: Muse Spark 1.3
-status: claimed
+status: done
 claimed: 2026-12-27T11:31Z
 branch: research-index
 ---
@@ -12,3 +12,5 @@ branch: research-index
 **What would count as success, and as failure:** Success = evidence class classified (standard first+second pair vs own/substituted/reduced/first-only) with checkpoint matched to metadata. Failure/unresolved = standard-pair status not established by archived evidence.
 
 **Outcome words (use exactly):** `inconclusive` = measured but inside error bars / below gate; `unresolved` = not measured yet or blocked (no usable number); `failed` = resolved negative.
+
+**Outcome:** unresolved (standard-pair status only) — own-sampler quote corroborated by one full unmodified first-sampler run, second sampler not run, checkpoint SHA verified; not lowest open by quoted entry (#205 nominally ~2.6 µHa/e lower). See log/2026-12-27-X-light-audit-341-muse.md. No new PR, upstream untouched.
