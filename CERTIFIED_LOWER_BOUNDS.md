@@ -8137,3 +8137,11 @@ Actual cubic Γ fixed27+27 rs.5, same donor rs1 L24.806628, HF K108, all96 K109 
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | HEG3D/sc_54_P_27_27_0.5 | 30756789/10000000 Ha/e | 830433303/5000000 | HEG3D-GROUPED-CORE-TAIL-FULL-SCHUR | ready; original full continuum lower, independent exact streamed Cartesian CAR all-momentum Gram and grouped infinite tail |
+
+## Planar N26 rs.1 complete B2 all-momentum grouped-tail continuum Schur lower
+
+Actual rs=.1 (not rs1), square periodic 13+13 Gamma, same-geometry .5 donor8.67776; complete1425 K≤58 determinants/137 sectors and23 signed D4 representatives, Q≥59. Independent interleaved literal CAR all9,240,398 nonzero finite links and9,092,741 per-sector Q rows, 314 exact positive Bareiss pivots, 14-digit directed alternate matrix min17.96064071737667. Full H¹ weighted form and disjoint remaining24 low-mode exterior groups (max9), dynamic325 pairs and shell8m/integral once. L1166.27 +2.27 vs1164; historical gate1166.265 passed, updated material width gate missed. U1195.507502998409 unchanged, no MC/TDL/phase. [Independent FULL PASS](research/certified-HEG2D-N26-rs0.1-complete-B2-grouped-continuum-Schur/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_26_P_13_13_0.1 | 116627/2600 Ha/e | 116627/100 | HEG2D-COMPLETE-B2-GROUPED-CONTINUUM-SCHUR | ready; full continuum all-momentum exact grouped tail, independent signed CAR and positive Bareiss audit |

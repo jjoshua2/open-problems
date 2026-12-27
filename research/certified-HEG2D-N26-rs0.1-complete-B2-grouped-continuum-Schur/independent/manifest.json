@@ -1,0 +1,19 @@
+{
+  "status": "independent FULL PASS",
+  "author": "165e766d180333527158b6b932833177672ddeaf",
+  "files": {
+    "README.md": "c42b758ec5584e68e26b2143492ec2e3ff566a33",
+    "checker.js": "f30b5b61354b19a047e0eddf94d6aa0684e8fef1",
+    "source.json": "4800e68916cbf525f55f298e280818edfb964f55",
+    "rows-0.json": "13e227748daaf05fcc92fb5a1866ea989e0bb67d",
+    "rows-1.json": "929ed82fa7f392445735cd902b342d3e487842f0",
+    "rows-2.json": "454be2f2bb1520467a2510417302c8f8bba665ff",
+    "rows-3.json": "69ee4761edb174815e691edb3c1e2a89036512e9",
+    "rows-4.json": "a5d0d15a6b276208f75293a92bf8f043467db377",
+    "rows-5.json": "dc0148235bfeed9af1bab61f17a0044c35fab958"
+  },
+  "all23": true,
+  "links": 9240398,
+  "Q": 9092741,
+  "pivots": 314
+}
