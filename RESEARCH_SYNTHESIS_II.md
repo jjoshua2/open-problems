@@ -418,3 +418,7 @@ Next live heldouts: N42 M1 streamed full continuum (strict membership of child p
 ## AP16 staggered mass backbone versus strongest scalar class (December 27)
 
 [Independent FULL PASS](research/certified-Holstein-AP16-mass-backbone-coherent/independent/README.md): primary energy gain .149275 total, but matched best scalar-class excess only .005716 <.01. Mass0 nonlocal fails prior; optimized staggered electronic backbone accounts for most variational gain, not actual symmetry breaking. New U sharpens existing charge tangent proxies without new q. Nominal still stronger.
+
+## Fourth atom O validates fixed core-hole diagnostic despite total gain nonwin (December 27)
+
+[Independent FULL PASS](research/certified-O-Mg-donor-core-hole-heldout/peer/README.md): matched core advantage .011394957956 >.005 in fourth actual tested atom. Unlike near-tied earlier F/Ne selections, independently enclosed residual scores strictly separate selected and rejected groups across sizes in O. Nested total gain .042856932061 <.05, nominal gap .128793924034 unresolved; pure trial S1 does not establish actual ground spin. Preserve both predictive success and total accuracy nonwin; not universal law.

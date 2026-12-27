@@ -1,0 +1,31 @@
+{
+  "status": "AUTHOR exact PASS .02 energy gain, nominal error nonwin, matched tighter/diffuse and angular controls",
+  "instance": "Atom/Mg_q0_s0_none",
+  "files": {
+    "model.js": "1afd3e1357bf65baf51ca1e3b9b0e58441da1231",
+    "proposal.js": "4337b897ea61e08a733d90630cbb288b92da8559",
+    "exact-CI.js": "359fe7e2d113eda1bc410a46a942483bd58013b9",
+    "priorEmbedded.json": "43cc12be034e2c1424042311523a0d19ba230992",
+    "tightExtraS.json": "5466374fd26dce8d1f8190dad93b5deada2caefa",
+    "valenceExtraS.json": "80dc46b16011a6819eddde50cb52a4e942612f35",
+    "diffuseExtraS.json": "685d5e0971afe36b0f6ba9bc9bde49558819ad4b",
+    "diffuseAngularSameS.json": "0badc815906e321aa03502a53d949053c6a9e56c",
+    "prior-author.json": "330b147e732b271bb9461a4978245e16d32b2147",
+    "prior-projected.json": "8614bb3ca62caff8b3add89bda2ba5b7bc0604e5",
+    "source.json": "3e109e02a0aa556bd0e9cf980347934086ec1f31",
+    "upper-ledger.md": "53ada2f2066ba2361bdc4c0b4b7223e855fa2d16",
+    "prereg.json": "cd471925ba42143899a9e7f2a2cf05ef459c41ec",
+    "scope.js": "6672563410e8d5ab89203bbfd21caed1c10c1cc3",
+    "scope.json": "374cd880fb7c7d040a0f2ae7408417bd23bcf2bc",
+    "spin.js": "738e18a02705b9ab9dc21c902529d8d047b6095c",
+    "spin-proof.json": "915592601088cec2b47e50a03c1152c93ac3b368",
+    "spinProjected.json": "873a236fb479e3820ac11e492791aa7d2eb47ed5",
+    "verify.js": "48d20afa655ed26daf2aca428fc28edc0528e888",
+    "rows.json": "9f61e88cd4a9e54c2aca2f54fa1159b812f90ad4",
+    "comparisons.json": "bc8bb82dee1f1646666614ba4369ff7f28660a66",
+    "AUTHOR.md": "18856a524f9166d4ceaffafdd50dd675d6dee46c",
+    "prior-peer.json": "8b145f5c8d11df17dae10ab1b2cbcd469c313e02"
+  },
+  "priorArchive": "f1b0cdf664502d1d7468d7e01312de6664de5c70",
+  "supersedesManifest": "2d0527b0385d47985f8bb8e1a654a63ed4af3130"
+}

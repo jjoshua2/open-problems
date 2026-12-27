@@ -1428,3 +1428,12 @@ All24 exact conditional coherent trial energies,6 complete scalar-class controls
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_16_A_f8_w1_g1.5 | −22.228659804864 t | −22.228659804864 | Exact staggered mass Slater and conditional coherent response |
+
+## Actual O fixed donor core-hole heldout (December 27)
+
+Actual Atom/O_q0_s2_none and S1 spin-lowered M0 mirror Atom/O_q0_s0_none. Strongest embedded prior6993 pure S1 U−74.895338143904 byte-identical. Fixed Mg exponents3.6/7 scaled Z8/12→2.40/4.67, base7260 gain .020357708858 (nonmaterial). Matched equal7765-word one-core vs residual valence additions505 words/group quotas, U−74.927520193549/−74.916125235592, strict advantage [.011394957956,.011394957957] passes .005 predictive gate. Independent 2,667,852 forward pair visits, all5 exact signed energy receipts and4 pure S1 projections/spin-lowered mirrors, all133274 exact residual contributions and412 score interval groups, selected top strictly above rejected for every size (relative margins .2398/.0241/.0382), not just float replay. Nested+53 pair U−74.938195075966, total gain [.042856932061,.042856932062] <.05 fallback, not equal budget. Nominal LapNet deficit .128793924034, +2σ miss .128635924034. Existing bare 1s projector penalties unchanged, no actual core occupation/ground spin or lower change. [Independent FULL PASS](research/certified-O-Mg-donor-core-hole-heldout/peer/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/O_q0_s0_none | −74.938195075966 Ha | −74.938195075966 | Exact spin-lowered S1 nested core-pair CI |
+| Atom/O_q0_s2_none | −74.938195075966 Ha | −74.938195075966 | Exact pure S1 nested core-pair CI |
