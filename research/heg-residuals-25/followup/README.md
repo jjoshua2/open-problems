@@ -103,6 +103,61 @@ on [#51, collective](evidence/profile-510270.json) and
 correlation in this wavefunction. The band is indexed by the cell length,
 so a physical length scale needs tests at other particle numbers.
 
+## What transfers to other densities?
+
+The same Fourier basis helped at both new densities **after refitting**.
+Copying all coefficients gave a loss on each of the four first test runs.
+The parent state also changed, especially the square ansatz. These comparisons
+cannot isolate the effect of density.
+
+| Parent and target | Copied gain on first test | Copied gain on replication | One fitted scale on replication | Refitted gain on replication | Refitted direct check |
+|---|---:|---:|---:|---:|---:|
+| [#38 square, rₛ = 30](evidence/density-38.json) | −0.345 ± 0.026 | −0.327 ± 0.025 | +0.176 ± 0.009 | [0.518 ± 0.016](evidence/adapt-38.json) | 0.581 ± 0.076 |
+| [#50 cubic, rₛ = 60](evidence/density-50.json) | −0.127 ± 0.019 | −0.123 ± 0.015 | +0.0032 ± 0.0018 | [0.411 ± 0.023](evidence/adapt-50.json) | 0.473 ± 0.060 |
+
+Each cell has 196,608 draws for each stage. The first tests use the original
+coefficients and training centers at the new 2π/L, with the target parent
+and checkpoint. The direct local-energy losses on that stage were 0.060 ± 0.149
+and 0.084 ± 0.048. Those first direct checks are inconclusive. Signs,
+log amplitudes and kinetic energies of the [square parent](evidence/density-38-base.json),
+[copied square](evidence/density-38-full.json), [cubic parent](evidence/density-50-base.json)
+and [copied cubic](evidence/density-50-full.json) matched the independent checks.
+The largest discrepancy in the automatic derivative path was below
+10⁻¹⁵ Ha, and below 10⁻⁷ Ha on the finite-difference path, in total energy.
+
+We then used both first-test ensembles as training data, fitting the same
+second-order model with the same regularization as at rₛ = 40. The
+[plan](https://github.com/jjoshua2/open-problems/blob/a5baed1ebf10da9d2d5a247718189e0f79be74f7/research/heg-residuals-25/followup/plan-adapt.md)
+and [fits](https://github.com/jjoshua2/open-problems/tree/6af2f1b123a7c9fd0bd1d004f97d47d35283b9d9/research/heg-residuals-25/followup)
+precede the replication draws. Both move families favored the refits.
+The seed-level errors on the refitted gains are 0.020 and 0.013.
+The square [adapt30.py](adapt30.py) gained 0.423 ± 0.015 with pair terms
+alone. Adding triples and refitting gained another 0.095 ± 0.006.
+The cubic [adapt60.py](adapt60.py) gained 0.395 ± 0.022 with pairs
+and 0.015 ± 0.004 more with triples. The latter increment is inconclusive
+by the direct local-energy check (0.011 ± 0.012).
+Independent derivative checks of the refits are pending.
+
+In an exploratory comparison we held the old shape fixed and fitted
+only one scale α multiplying U, using the same first-stage training draws
+and α in [0, 1.5]. The fitted scale was [0.365 in 2D](evidence/scale-fit-38.json)
+and [0.124 in 3D](evidence/scale-fit-50.json). The full refit beat that
+single adjustment by [0.343 ± 0.014 in 2D](evidence/scale-38.json)
+and [0.407 ± 0.023 in 3D](evidence/scale-50.json). The 3D scale alone did
+not clear two errors. The relative strengths of the terms matter.
+
+### How much could a final scale adjustment buy?
+
+For the two original cells, [scale.py](scale.py) also checks the energy slope
+and curvature along the fitted log-amplitude correction on direct candidate
+samples. Local quadratic interpolation places the minimum near α = 1.046 in
+[2D](evidence/scale-39.json) and 1.094 in [3D](evidence/scale-51.json).
+The predicted extra gains are only 0.0015 and 0.0035 µHa/e. The 3D slope
+is within two errors of zero. Increasing the scale by 15% had no convincing
+benefit on any of the four cells. These estimates concern a single direction.
+They give no bound on errors in the nodes, missing correlations or distance
+to the exact ground state. No scale change was made to a measured state.
+
 ## Measurement limits
 
 For a real shift U in log amplitude the new density has relative weight
@@ -202,6 +257,21 @@ python followup/density.py 380301 380302 500301 500302 pool
 python followup/profile.py 380301 380302 500301 500302
 python followup/density.py check-38-base check-38-full
 python followup/density.py check-50-base check-50-full
+```
+
+To repeat the target-specific fits and exploratory scale checks, keep the
+first-stage parent samples above. Use this independent validation sequence.
+
+```bash
+python followup/adapt.py fit-38 fit-50
+python sample.py 38 380311 64 1536 21
+python sample.py 38 380312 64 1536 21 --one
+python sample.py 50 500311 64 1536 14
+python sample.py 50 500312 64 1536 14 --one
+python followup/adapt.py 380311 380312 pool-38 500311 500312 pool-50
+python followup/adapt.py check-38
+python followup/adapt.py check-50
+python followup/scale.py 39 51 38 50
 ```
 
 ## CPU performance and parity
