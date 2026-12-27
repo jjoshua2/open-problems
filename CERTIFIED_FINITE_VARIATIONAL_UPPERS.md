@@ -870,3 +870,11 @@ Actual Holstein/chain_4_P_e4_w4_g2, four periodic sites spinful fixed2+2, t=1,ω
 | Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
 |---|---:|---:|---|---|---|
 | Holstein/chain_4_P_e4_w4_g2 | −10.291705981569 t total | −10.291705981569 | Explicit signed M6 K0 trial and exact uniform coherent product | First dedicated U; reported CP-AFQMC1σ interval, nominal DMRG stronger | [Independent FULL PASS](research/certified-Holstein-P4-spinful-signed-full-oscillator-interval/independent/README.md) |
+
+## HeH+ multiple bound spin levels and improved continuum ground upper (December 27)
+
+Actual Molecule/HHe-R1.4632_q1_s0_none, full all-electron fixed-nuclei continuum, R=1829/1250 bohr, nuclear repulsion +2500/1829 Ha. Spatial exchange projected exact integer ECG spans; independent gradient integral reconstruction with 145-decimal directed arithmetic and Sylvester principal minors, all 26 G/H intersections and positive/negative gates. New singlet U−2.969861352255 Ha (lower Rayleigh tick −2.969861352256, not a lower bound on full ground), strict gain .001929884339 over prior U; prior full L−3.132145479718 unchanged. Nominal James–Coolidge−2.9787081 stronger. No record claim. [Independent FULL PASS](research/certified-HeH-plus-multiple-bound-singlet-triplet-levels/independent/README.md).
+
+| Instance | Physical upper | Storage total | Certificate | Status | Audit |
+|---|---:|---:|---|---|---|
+| Molecule/HHe-R1.4632_q1_s0_none | −2.969861352255 Ha | −2.969861352255 | Explicit normalized spatial-singlet ECG continuum Rayleigh | Strict active upper, nominal JC stronger | [Independent FULL PASS](research/certified-HeH-plus-multiple-bound-singlet-triplet-levels/independent/README.md) |
