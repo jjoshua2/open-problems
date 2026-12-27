@@ -8177,3 +8177,12 @@ Actual periodic 4×4 N16 spin-half J=1, QMBL raw Pauli Σσ·σ =4N times physic
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Heisenberg/square_16_P | -44913932833723/64000000000000 S·S | -44913932833723/1000000000000 (Pauli) | SQ16-MARSHALL-POSITIVE-EXACT-BRACKET | ED calibration; independent exact full positive row and variational audit |
+
+## Actual SC14 rs=.3/.4 direct density donor and scalar continuum Schur lower
+
+Same finite simple cubic Γ fixed7+7 periodic 3D neutral Coulomb. Exact direct .5 donor47.015 gives conservative148.104022882489/78.384725185696, independent all26/25 right donor scan confirms slightly sharper same .5 values; no pointwise max of noncommuting bounds. Scalar s2 lower−.804006, HF K12 unique, nonzero K≥13, P0 Q≥14. All78832 nonzero/1596 exact cancellations each, literal ordered CAR with both transfer assignments, dynamic91 pairs and full 3D shell24m²+2/integral tail. R5 .3 E149.2 passes, reweight by monotone exact Dold/Dnew at K14 gives E149.3 margin+.027029232933. .4 E79 fails−.118384626278; retain old weighted upper at78.85 (larger denominators) margin+.031615373722. New L149.3/78.85 gains3.186424/1.958108; first explicit HF U separately registered150.359892059073/80.076627068125. Nominal VMC and nonvariational dRPA distinct and stronger contextual estimates, no MC agreement/phase/TDL or leaderboard record. [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.3-rs0.4-density-scalar-Schur/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_14_P_7_7_0.3 | 1493/140 Ha/e | 1493/10 | HEG3D-SC14-DENSITY-SCALAR-REWEIGHT-SCHUR | ready; independent full continuum density donor and signed scalar Schur reweight |
+| HEG3D/sc_14_P_7_7_0.4 | 1577/280 Ha/e | 1577/20 | HEG3D-SC14-DENSITY-SCALAR-REWEIGHT-SCHUR | ready; independent full continuum density donor and signed scalar Schur reweight |

@@ -599,3 +599,10 @@ Actual H₂ R=7/5 continuum opposite1+1, fixed nuclei +1/R. Heldout same HeH gre
 | Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
 |---|---:|---:|---|---|---|
 | Heisenberg/square_16_P | -8982786566743/12800000000000 S·S/site | -8982786566743/200000000000 (Pauli total) | Explicit positive integer Marshall q inverse gauge Rayleigh on full Mz0 12870, weighted 107 rep quotient exact | First dedicated U, known numerical ED calibration, raw rigorous interval [−44.913932833723,−44.913932833715]; not new discovery | [Independent FULL PASS](research/certified-Heisenberg-square16-P-Marshall-exact-bracket/independent/README.md) |
+
+## Actual SC14 rs=.3/.4 first dedicated directed HF continuum upper anchors
+
+| Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
+|---|---:|---:|---|---|---|
+| HEG3D/sc_14_P_7_7_0.3 | 150359892059073/14000000000000 Ha/e | 150.359892059073 Ha total | Explicit closed-shell plane-wave HF K12 direct Ewald Rayleigh, independent directed exact arithmetic | First dedicated U; nominal VMC stronger, no record | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.3-rs0.4-density-scalar-Schur/independent/README.md) |
+| HEG3D/sc_14_P_7_7_0.4 | 80076627068125/14000000000000 Ha/e | 80.076627068125 Ha total | Explicit closed-shell plane-wave HF K12 direct Ewald Rayleigh, independent directed exact arithmetic | First dedicated U; nominal VMC stronger, no record | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.3-rs0.4-density-scalar-Schur/independent/README.md) |
