@@ -1,0 +1,3 @@
+loaded 916 params, missing 0
+eval order 0 c1 0 c2 0 n 4096 mean_per_site -0.64722286 se_block 0.00010415 se_iid 0.00008829 (block 256) hill 7.345 var 25.8624
+acc 0.2515

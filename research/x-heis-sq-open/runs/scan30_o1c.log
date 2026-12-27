@@ -1,0 +1,9 @@
+loaded 916 params, missing 0
+base mean per site -0.64791096 configs 128
+c1 -0.4 c2 0 E/site -0.64848972 ess 46.8
+c1 -0.3 c2 0 E/site -0.64951831 ess 49.1
+c1 -0.2 c2 0 E/site -0.65071788 ess 55.2
+c1 -0.15 c2 0 E/site -0.65118428 ess 62.2
+c1 -0.12 c2 0 E/site -0.65128188 ess 69.5
+c1 -0.1 c2 0 E/site -0.65120999 ess 76.4
+c1 -0.08 c2 0 E/site -0.65098425 ess 85.5

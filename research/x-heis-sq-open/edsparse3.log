@@ -1,0 +1,8 @@
+bonds 24 ED gs/site -0.5743254415745597
+base max diff 5.329070518200751e-15
+order 1 0.3 0 max diff 4.973799150320701e-14 sign mismatches 0
+order 1 -0.4 0 max diff 3.907985046680551e-14 sign mismatches 0
+order 2 0.2 0.05 max diff 1.1738165994756855e-11 sign mismatches 0
+order 2 -0.3 -0.02 max diff 3.419486915845482e-14 sign mismatches 0
+base var -0.5336600927325543
+peak rss MB 70.74609375
