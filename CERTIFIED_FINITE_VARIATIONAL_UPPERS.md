@@ -1378,3 +1378,11 @@ Actual Atom/Mg_q0_s0_none, prior exact pure S0 U−199.693467112172 unchanged un
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Mg_q0_s0_none | −199.720734689460 Ha | −199.720734689460 | Pure S0 nested core-pair angular CI |
+
+## Actual Ne heldout Mg radial/core correlation transfer (December 27)
+
+Actual Atom/Ne_q0_s0_none, prior exact U−128.628656349795, same original embedded H/N/E. No retuning: Mg s/p projected donor exponents3.6/7 scaled Z10/12→3.00/5.83; base2559 words, U−128.690380297896, gain .061723948100 passes .05 fallback. Equal 2863-word complete one-core-hole and residual-selected valence arms, full 4346-word candidate pool, all304 selected words and62 groups match, cutoff float ties and12 interior rank-order differences; no robust rank-gap or equal selection-cost claim. One-core U−128.701041568982 vs valence−128.690961156122, matched advantage .010080412860 > .005 predictive gate; nested +31 pair U−128.711137792566, total gain .082481442771 and increment .010096223584 (unequal support). Independent all5 exact rows537287 75-digit contractions/reverse and1049118 literal36-mode CAR, all trials S0 spin projection. Nominal deficit .226805207434, +2σ miss .226791207434. Prior saturated S5 exclusion margin≥.933360014788, no actual ground spin or core occupancy. [Independent FULL PASS](research/certified-Ne-Mg-donor-core-hole-heldout/independent/INDEPENDENT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Ne_q0_s0_none | −128.711137792566 Ha | −128.711137792566 | Pure S0 Mg radial donor and nested core-pair CI |

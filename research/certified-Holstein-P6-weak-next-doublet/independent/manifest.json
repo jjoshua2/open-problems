@@ -1,0 +1,28 @@
+{
+  "kind": "P6 weak Holstein next distinct doublet independent FULL PASS",
+  "files": {
+    "independent/README.md": "6cb5af705acc586a39e163e3355ea473067a835d",
+    "independent/replay.js": "74471f93196a154412339d373c2163f458b221a6",
+    "independent/receipt.json": "0188d6c5058b8e2304b265ad1bfb485b87ed18aa",
+    "author/manifest.json": "31f1e247d857f12edb4e6b7b290754f654b528bc",
+    "prior/independent.md": "fd58e54a486e600ea432e6113af8756a3e4fe2c5",
+    "author/kind": "P6 weak exact next doublet identity after uniform-control nonwin",
+    "author/preregister": "b774d1809e6e7ae3107d55e075041977ba632eac",
+    "author/rescue": "4096487b66d567ec2e86dc65528c195295cd3cd8",
+    "author/source": "2203bb05eb00f530bfc6ba2f35e94958c8e067b1",
+    "author/prior": "445a26eb129ff4f755691f1e2fd3c995fb819a8f",
+    "author/code": "9bdfea7b4f6bd8a23385c40ebadcfe0403122ecc",
+    "author/q": "ce65fb8905e471cbc45db1c9ad5a20477e7abf59",
+    "author/receipts": "292d75874a7cb0abc3a612b3109a150db0172f03",
+    "author/note": "3976839f113f741a8879da04cf4f34e1001a8dae",
+    "author/rows/2--1650000000000-0.json": "e17995bb6af99b5408d2193618f342387b604546",
+    "author/rows/3--1630000000000-0.json": "f269e3b47eb858f4cdaee3de9883d96910ca3209",
+    "author/rows/1--1630000000000-1.json": "98cac00a46ae41de6c85a264b2d15c4636d115fc",
+    "author/rows/2--1630000000000-1.json": "92bcbb0c33ba8b5eb91bbff3c61ec932196e31a3",
+    "independent/rows/2--1650000000000-0.json": "ec473529a62ddf421c5b0c35720affaa10c31497",
+    "independent/rows/3--1630000000000-0.json": "f63110e924ee877f7fa2578d1333f0a830a0d74a",
+    "independent/rows/1--1630000000000-1.json": "ba3b1ee3d35632f5adac5bc2ce6c1df1033f2088",
+    "independent/rows/2--1630000000000-1.json": "f773f44385eb8cff9f19a3d8af6aff13ce5dfaca"
+  },
+  "scope": "full oscillator finite next ±2 identity; original uniform target nonwin"
+}

@@ -1,0 +1,153 @@
+{
+  "model": "TFIsing",
+  "lattice": "chain",
+  "n_sites": 200,
+  "boundary": "O",
+  "params": {
+    "h": 1
+  },
+  "instance_id": "TFIsing/chain_200_O_1",
+  "rows": [
+    {
+      "energy": -254.2416,
+      "sigma": 0.0014,
+      "energy_variance": null,
+      "dof": 200,
+      "einf": 0,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "pRNN",
+      "method_detail": "GRU, Adam",
+      "method_as_published": "pRNN (GRU), Adam",
+      "family": "RNN",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Attar, Aboussalah & Hibat-Allah, Quantum Geometric Tensor Preconditioning for Stable Training of Recurrent Neural Quantum States, arXiv:2608.18065",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-11-26",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-26",
+        "method": "source text of arXiv:2608.18065 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-26)",
+        "reported_as": "-1.271208(7)",
+        "note": "Table 2, row '1D TFIM', column E_Adam/N; sources/2608.18065.html; version read: arXiv v1 (HTML, sources/2608.18065.html); no journal version (arXiv metadata, 2026-11-26) | Eq. (37): H = -J sum_{i=1}^{N-1} σ^z_i σ^z_{i+1} - h sum_i σ^x_i with Pauli matrices, open boundaries, J = 1 = h; N = 200 spins (Fig. 2 text); Table 2 columns E_Adam/N, E_minSR/N, E_ref/N.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-11-27",
+          "scope": "value",
+          "method": "arXiv:2608.18065v1 PDF (only version; no journal reference on the arXiv abstract page, 2026-11-27), pypdf plain and layout modes, Table II p. 22 and Table I p. 22; code github.com/werro40/RNN-Natural-Gradients (README.md, TFIM-1D.py, J1J2-2D.py, Configs/*.yaml, fetched 2026-11-27)",
+          "location": "Table II row '1D TFIM', column E_Adam/N",
+          "reported_as": "-1.271208(7)",
+          "conversion": "-1.271208 x 200 = -254.2416; 7e-6 x 200 = 0.0014",
+          "note": "Eq. (37) H = -J sum_{i=1}^{N-1} σz_i σz_{i+1} - h sum_i σx_i, Pauli matrices, OBC, J = 1 = h; Fig. 2 caption: 'TFIM Hamiltonian with open boundary conditions with 200 spins at the critical point h = J = 1'; identical to the QMBL TFIsing form (units.mjs line 169); E/N with E/N = energy / N; Table II caption 'Final energies ... evaluated at the end of training' (code TFIM-1D.py evaluates the final state with numsamples_final fresh exact autoregressive samples; error = sqrt(Var(e_loc))/sqrt(Ns), a standard error). pRNN GRU d_h = 32, Ns = 100 (Table I). Variational, 0.0436 above exact.",
+          "source_entry": "RP3-j1j2-hubbard-tfising#24 (qmbl-verify 2026-11-27)"
+        }
+      },
+      "artifacts": {
+        "code": "https://github.com/werro40/RNN-Natural-Gradients",
+        "read_from": {
+          "quote": "Our code is available at https://github.com/werro40/RNN-Natural-Gradients.",
+          "location": "arXiv:2608.18065 (sources/2608.18065.html line 1079), Code availability",
+          "checked_on": "2026-11-26",
+          "pass": "passes/code/code-links-2026-11-26.json"
+        }
+      }
+    },
+    {
+      "energy": -254.28508,
+      "sigma": 0.00006,
+      "energy_variance": null,
+      "dof": 200,
+      "einf": 0,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "pRNN",
+      "method_detail": "GRU, MinSR",
+      "method_as_published": "pRNN (GRU), minSR",
+      "family": "RNN",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Attar, Aboussalah & Hibat-Allah, Quantum Geometric Tensor Preconditioning for Stable Training of Recurrent Neural Quantum States, arXiv:2608.18065",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-11-26",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-26",
+        "method": "source text of arXiv:2608.18065 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-26)",
+        "reported_as": "-1.2714254(3)",
+        "note": "Table 2, row '1D TFIM', column E_minSR/N; sources/2608.18065.html; version read: arXiv v1 (HTML, sources/2608.18065.html); no journal version (arXiv metadata, 2026-11-26) | Eq. (37): H = -J sum_{i=1}^{N-1} σ^z_i σ^z_{i+1} - h sum_i σ^x_i with Pauli matrices, open boundaries, J = 1 = h; N = 200 spins (Fig. 2 text); Table 2 columns E_Adam/N, E_minSR/N, E_ref/N.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-11-27",
+          "scope": "value",
+          "method": "arXiv:2608.18065v1 PDF (only version; no journal reference on the arXiv abstract page, 2026-11-27), pypdf plain and layout modes, Table II p. 22 and Table I p. 22; code github.com/werro40/RNN-Natural-Gradients (README.md, TFIM-1D.py, J1J2-2D.py, Configs/*.yaml, fetched 2026-11-27)",
+          "location": "Table II row '1D TFIM', column E_minSR/N",
+          "reported_as": "-1.2714254(3)",
+          "conversion": "-1.2714254 x 200 = -254.28508; 3e-7 x 200 = 6e-5",
+          "note": "Eq. (37) H = -J sum_{i=1}^{N-1} σz_i σz_{i+1} - h sum_i σx_i, Pauli matrices, OBC, J = 1 = h; Fig. 2 caption: 'TFIM Hamiltonian with open boundary conditions with 200 spins at the critical point h = J = 1'; identical to the QMBL TFIsing form (units.mjs line 169); E/N with E/N = energy / N; Table II caption 'Final energies ... evaluated at the end of training' (code TFIM-1D.py evaluates the final state with numsamples_final fresh exact autoregressive samples; error = sqrt(Var(e_loc))/sqrt(Ns), a standard error). Record row: sits 1.0e-4 (1.7 sigma) above the exact free-fermion energy -254.2851815869 (closed form below), so it does not violate the bound; lattice, OBC, h, normalisation, class agree.",
+          "source_entry": "RP3-j1j2-hubbard-tfising#25 (qmbl-verify 2026-11-27)"
+        }
+      },
+      "artifacts": {
+        "code": "https://github.com/werro40/RNN-Natural-Gradients",
+        "read_from": {
+          "quote": "Our code is available at https://github.com/werro40/RNN-Natural-Gradients.",
+          "location": "arXiv:2608.18065 (sources/2608.18065.html line 1079), Code availability",
+          "checked_on": "2026-11-26",
+          "pass": "passes/code/code-links-2026-11-26.json"
+        }
+      }
+    },
+    {
+      "energy": -254.28518159,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 200,
+      "einf": 0,
+      "v_score": null,
+      "method": "Exact solution",
+      "ansatz": null,
+      "method_detail": "free fermions (Pfeuty 1970)",
+      "method_as_published": "free-fermion solution",
+      "family": "other",
+      "bound_type": "exact",
+      "bound_type_reason": "numerically exact reference as stated by the source (assigned during source reading)",
+      "reference": "Attar, Aboussalah & Hibat-Allah, Quantum Geometric Tensor Preconditioning for Stable Training of Recurrent Neural Quantum States, arXiv:2608.18065",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-11-26",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-26",
+        "method": "source text of arXiv:2608.18065 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-26)",
+        "reported_as": "-1.27142590795",
+        "note": "Table 2, row '1D TFIM', column E_ref/N, printed with the citation [61] (Pfeuty, Ann. Phys. 57, 79 (1970), the free-fermion solution of the chain); the N = 200 value is first printed here; sources/2608.18065.html; version read: arXiv v1 (HTML, sources/2608.18065.html); no journal version (arXiv metadata, 2026-11-26) | Eq. (37): H = -J sum_{i=1}^{N-1} σ^z_i σ^z_{i+1} - h sum_i σ^x_i with Pauli matrices, open boundaries, J = 1 = h; N = 200 spins (Fig. 2 text); Table 2 columns E_Adam/N, E_minSR/N, E_ref/N.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-11-27",
+          "scope": "value",
+          "method": "arXiv:2608.18065v1 PDF (only version; no journal reference on the arXiv abstract page, 2026-11-27), pypdf plain and layout modes, Table II p. 22 and Table I p. 22; code github.com/werro40/RNN-Natural-Gradients (README.md, TFIM-1D.py, J1J2-2D.py, Configs/*.yaml, fetched 2026-11-27)",
+          "location": "Table II row '1D TFIM', column E_ref/N, citation [61] (Pfeuty 1970)",
+          "reported_as": "-1.27142590795 [61]",
+          "conversion": "-1.27142590795 x 200 = -254.28518159; independent closed form for the critical open chain, E0 = 1 - 1/sin(pi/(2(2N+1))) (checked at N = 1: -1, N = 2: -sqrt5), N = 200: -254.2851815868726, i.e. -1.271425907934 per site, agrees with the printed value to 1e-12",
+          "note": "Eq. (37) H = -J sum_{i=1}^{N-1} σz_i σz_{i+1} - h sum_i σx_i, Pauli matrices, OBC, J = 1 = h; Fig. 2 caption: 'TFIM Hamiltonian with open boundary conditions with 200 spins at the critical point h = J = 1'; identical to the QMBL TFIsing form (units.mjs line 169); E/N with E/N = energy / N; Table II caption 'Final energies ... evaluated at the end of training' (code TFIM-1D.py evaluates the final state with numsamples_final fresh exact autoregressive samples; error = sqrt(Var(e_loc))/sqrt(Ns), a standard error). The paper evaluates the Pfeuty free-fermion solution at N = 200 itself (primary for this number); bound_type exact is right; no sigma applies.",
+          "source_entry": "RP3-j1j2-hubbard-tfising#26 (qmbl-verify 2026-11-27)"
+        }
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "checked_on": "2026-11-26",
+      "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+      "screened": [
+        "arXiv:2403.07795",
+        "arXiv:2608.18065",
+        "arXiv:2211.07749",
+        "arXiv:2110.06390",
+        "arXiv:2308.09664"
+      ],
+      "found": 1,
+      "note": "Only papers whose tables matched the instance by size were read; not a citation screen. Energies from: arXiv:2608.18065."
+    }
+  ]
+}

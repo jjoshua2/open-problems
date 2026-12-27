@@ -1,0 +1,22 @@
+{
+  "author": "c307792e70e770fd83275aaae53fbb8723748dd4",
+  "priorAuthor": "3fbdf686744d1fd9ec1b949d94b7ca2b02e7c81a",
+  "priorPeer": "ee97d605864a6fd73312638e2ae81b5764990017",
+  "mgS": "f90b8bcf710f226706ea2955247caaebd7967b8c",
+  "mgP": "a5e38a66f8fcab4cd67b4708a14586eb0da621a8",
+  "alternate.js": "7fcbc229dae8fbd152dbfd6c4b3f153295cf061c",
+  "rowReceipts": {
+    "anchor": "d3415e3ed3b7a3c50946022f70a4b94ce253954f",
+    "base-projected": "235bb7dead30c1fa536771a1690eb3ac2ae846b6",
+    "coreSingle-projected": "871da849196cbd4979a2fbf6ad5248c812d579ee",
+    "valenceMatched-projected": "dfc6d53878dc7ed18d699eeee08971336e0302c7",
+    "corePair-projected": "7d4f6678d7601a2d1c03a646578c71a79523e7b3"
+  },
+  "scope-selection-spin.js": "66351aa8ca301891dd8ef2de5b65715d49c10a19",
+  "selection-receipt.json": "bdf84805b1f50874cf4b2773083ece01df628730",
+  "scope-spin.json": "8e729ced77d7f0b647b467aa2992f208303cef32",
+  "comparisons.json": "1a7d9099134a76b5ce58289562cf4ea4a0783992",
+  "source.json": "a18952183be3be8ce4de7895d4095c9ac305f18d",
+  "registry.txt": "5fb33949bf4103765b6044c7e07525b39c6c34db",
+  "INDEPENDENT.md": "c7cd315dce2ec66b855e77cc8155c2ef272fb777"
+}

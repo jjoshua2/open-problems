@@ -1,0 +1,4 @@
+function literalControl(h2,par,T){let reps=Array.from({length:256},(_,i)=>i).filter(x=>!(x&1)).reverse(),ix=new Map(reps.map((x,i)=>[x,i])),N=128,M=Array.from({length:N},()=>Array(N).fill(0n)),rep=x=>x&1?255^x:x,sg=x=>x&1?par:1;
+for(let x=0;x<256;x++){let i=ix.get(rep(x)),a=sg(x),diag=0;for(let j=0;j<8;j++)diag+=((x>>j)^(x>>((j+1)%8)))&1?2:-2;M[i][i]+=BigInt(diag);for(let j=0;j<8;j++){let y=x^(1<<j),k=ix.get(rep(y));M[k][i]+=BigInt(-h2*a*sg(y))}}
+for(let i=0;i<N;i++)for(let j=0;j<N;j++)if(M[i][j]%2n||M[i][j]!==M[j][i])throw Error('quotient');for(let i=0;i<N;i++)for(let j=0;j<N;j++)M[i][j]=M[i][j]/2n*1000000n-(i===j?2n*T:0n);
+let p=1n,neg=0;for(let i=N-1;i>=0;i--){let d=M[i][i];if(!d)throw Error("zero pivot");if((d<0n)!==(p<0n))neg++;for(let j=0;j<i;j++)for(let k=0;k<=j;k++){let v=M[j][k]*d-M[j][i]*M[i][k];if(v%p)throw Error("division");M[j][k]=M[k][j]=v/p}p=d}return{neg,det:String(p)}}

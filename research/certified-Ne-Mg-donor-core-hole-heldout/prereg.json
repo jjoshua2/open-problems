@@ -1,0 +1,36 @@
+{
+  "instance": "Atom/Ne_q0_s0_none",
+  "priorAuthor": "3fbdf686744d1fd9ec1b949d94b7ca2b02e7c81a",
+  "priorPeer": "ee97d605864a6fd73312638e2ae81b5764990017",
+  "priorU": "-128.628656349795",
+  "ledger": "d5236debae04714411d1fa633fce6e288d7fba01",
+  "nominal": "-128.937943±.000007",
+  "primary": "+2σ edge -128.937929",
+  "fallback": "strict total gain >=.05 Ha",
+  "predictiveGate": "matched one-core vacancy arm advantage >=.005 Ha over residual-selected same-size frozen-core arm",
+  "dictionary": "strict Mg donor scale Z10/12 of tight extra s3.6→3.00, p7→5.83 rounded 0.01; orthogonal off existing radial same l, full s+p shell, total18. No retune; prior14 orbitals unchanged.",
+  "base": "prior2289 plus all270 new-shell frozen-f excitations distance<=2; 2559",
+  "arms": [
+    {
+      "name": "extendedBase",
+      "N": 2559
+    },
+    {
+      "name": "coreSingle",
+      "N": 2863,
+      "rule": "all304 one f vacancy and total distance<=2"
+    },
+    {
+      "name": "valenceMatch",
+      "N": 2863,
+      "rule": "all4346 omitted frozen-f cap3 candidate residual screen from exact projected extendedBase q, groups size2 choose17 and size6 choose45 by sum square residual, tie lower key"
+    },
+    {
+      "name": "corePair",
+      "N": 2894,
+      "rule": "nested coreSingle +all31 double f-vacancy distance<=2, not matched"
+    }
+  ],
+  "numeric": "same max8x22 Ritz initialized embedded prior/base as appropriate; integer q1e12 and exact S0; no additional exponent/support after outcomes",
+  "scope": "accuracy and matched transfer only, no actual spin or occupancy, no speed claim; base donor is combined s+p not isolated independent effects"
+}

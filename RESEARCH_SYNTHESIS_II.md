@@ -346,3 +346,15 @@ Next live heldouts: N42 M1 streamed full continuum (strict membership of child p
 ## P12 ordered thermal comparison: absolute success, material nonwin (December 27)
 
 [Independent FULL PASS](research/certified-Holstein-P12-thermal-ordered-projector/independent/INDEPENDENT.md): sorted branchwise minmax maximum across 10 comparator eigenvalue sequences, then baseline infinite tail, not pointwise sums or operator maximum. Fixed M0 ≥99% singlet through .0015 both strongest matched and new; odds gain1.459× <2, extension <10%. Reuse exact prior poles/relative mode but do not infer actual transition or full Gibbs ground mass.
+
+## Holstein P6 uniform-mode prediction fails, exact relative doublet rescue (December 27)
+
+[Independent FULL PASS](research/certified-Holstein-P6-weak-next-doublet/independent/README.md): true m2 Ritz U beats proposed uniform next by .172498, so do not infer uniform-mode order from its exact ω ladder alone. Separate full rank rescue proves relative ±2 next doublet [−1.65,−1.643975607889] with following separation≥.013975607889. Retain all negative factor controls and exact relative/uniform completeness.
+
+## Finite TFI physical parity removes false vacuum/zero-mode degeneracy (December 27)
+
+[Independent FULL PASS](research/certified-TFIsing-seven-chain-spectral-identities/independent/README.md): exact JW parity-aware rank and 12 independent literal parity inertia controls. All seven first simple odd; P32 h=.5 gap positive ~4.10e−11; P8 h2 unprojected wrong vacuum would miss 2 J. Use physical sector projection before interpreting quasiparticle multiplicity or tiny gaps. Standard solvable model, no phase inference.
+
+## Preregistered heldout Ne confirms Mg tight direction and core-hole diagnostic (December 27)
+
+[Independent FULL PASS](research/certified-Ne-Mg-donor-core-hole-heldout/independent/INDEPENDENT.md): fixed Z-scaled Mg donor s/p improves .061724 Ha; matched core-hole advantage .010080 Ha exceeds .005 prereg across a second actual atom. Nested pair total gain .082481 Ha and residual nominal deficit .226805. Predictive cross-atom transfer of missing core correlations now has independently verified heldout evidence; not universal exponent law or ranking robustness, no actual occupancy. Accuracy-first next genuinely unresolved atom rather than tuning this heldout.
