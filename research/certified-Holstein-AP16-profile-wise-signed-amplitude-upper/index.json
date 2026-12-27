@@ -1,0 +1,146 @@
+[
+  {
+    "name": "amplitudes-0.json",
+    "offset": 0,
+    "count": 5000,
+    "sha": "f3f82277d7b4dd8e5f3030113ce9b2e8999aa8b8"
+  },
+  {
+    "name": "amplitudes-5000.json",
+    "offset": 5000,
+    "count": 5000,
+    "sha": "35094cbee63ac984ef7a661a9d27c0a7ed3d5c8d"
+  },
+  {
+    "name": "amplitudes-10000.json",
+    "offset": 10000,
+    "count": 5000,
+    "sha": "cece57273eb60032bb9ad8fb3ef06ae2d3e7f28e"
+  },
+  {
+    "name": "amplitudes-15000.json",
+    "offset": 15000,
+    "count": 5000,
+    "sha": "73b096233f9824f93df6bc1b5745f657965fa22c"
+  },
+  {
+    "name": "amplitudes-20000.json",
+    "offset": 20000,
+    "count": 5000,
+    "sha": "bc793c7bc64067e4dbbb98b54fb43773f24f62cc"
+  },
+  {
+    "name": "amplitudes-25000.json",
+    "offset": 25000,
+    "count": 5000,
+    "sha": "d1b56adfe280aa052e1ef99cedad59e898f89c0e"
+  },
+  {
+    "name": "amplitudes-30000.json",
+    "offset": 30000,
+    "count": 5000,
+    "sha": "ffabe862ef69f45e917051d96d60eed5f3330330"
+  },
+  {
+    "name": "amplitudes-35000.json",
+    "offset": 35000,
+    "count": 5000,
+    "sha": "7efe5e78d9b904cf954d0c0032ee177eceed555f"
+  },
+  {
+    "name": "amplitudes-40000.json",
+    "offset": 40000,
+    "count": 5000,
+    "sha": "f52c981ffe5f1738ae5da180c2c9335125d7b276"
+  },
+  {
+    "name": "amplitudes-45000.json",
+    "offset": 45000,
+    "count": 5000,
+    "sha": "688ee22f34678823e8a01a5e6247f2b31a548c33"
+  },
+  {
+    "name": "amplitudes-50000.json",
+    "offset": 50000,
+    "count": 5000,
+    "sha": "4d871829354ae8ee80480456925be687569101f6"
+  },
+  {
+    "name": "amplitudes-55000.json",
+    "offset": 55000,
+    "count": 5000,
+    "sha": "36c6156a746d66e35bcedc3462064804c480d92a"
+  },
+  {
+    "name": "amplitudes-60000.json",
+    "offset": 60000,
+    "count": 5000,
+    "sha": "68b4d1d8acab8bb7d1585abb66dd4b8f7d53b745"
+  },
+  {
+    "name": "amplitudes-65000.json",
+    "offset": 65000,
+    "count": 5000,
+    "sha": "154e15cb20c0d4b17409d1c8da946a02a0a964ba"
+  },
+  {
+    "name": "amplitudes-70000.json",
+    "offset": 70000,
+    "count": 5000,
+    "sha": "afb3425ff5189e2898b55c5e35e894d914b829b8"
+  },
+  {
+    "name": "amplitudes-75000.json",
+    "offset": 75000,
+    "count": 5000,
+    "sha": "77c07f55a9ee014d34d3d77f7b6fb1bb0b2db16e"
+  },
+  {
+    "name": "amplitudes-80000.json",
+    "offset": 80000,
+    "count": 5000,
+    "sha": "dbeddf9c504ac5853b5d1eedd8e8892f74685451"
+  },
+  {
+    "name": "amplitudes-85000.json",
+    "offset": 85000,
+    "count": 5000,
+    "sha": "0ce2c40351b54b01e005e1ce72398f8aad17f632"
+  },
+  {
+    "name": "amplitudes-90000.json",
+    "offset": 90000,
+    "count": 5000,
+    "sha": "0ef926487b9fae6df00a06c2b7fa97a1ced140d0"
+  },
+  {
+    "name": "amplitudes-95000.json",
+    "offset": 95000,
+    "count": 5000,
+    "sha": "4d40c05d0f98b7e1bb0c5052709af50ca7bfef74"
+  },
+  {
+    "name": "amplitudes-100000.json",
+    "offset": 100000,
+    "count": 5000,
+    "sha": "46997787912e9825033d3c94b36f5862a6612fd0"
+  },
+  {
+    "name": "amplitudes-105000.json",
+    "offset": 105000,
+    "count": 5000,
+    "sha": "feb2bedfd81b55dc50e4ba03263e9f6bd7c9f264"
+  },
+  {
+    "name": "amplitudes-110000.json",
+    "offset": 110000,
+    "count": 5000,
+    "sha": "e823ca91a919bf83486d538780ae75318cf05e04"
+  },
+  {
+    "name": "amplitudes-115000.json",
+    "offset": 115000,
+    "count": 830,
+    "sha": "79fd3f4992f31609440dad6619413e1fcb44a3ba"
+  }
+]

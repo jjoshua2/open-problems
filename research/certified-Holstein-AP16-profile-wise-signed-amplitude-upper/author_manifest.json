@@ -1,0 +1,18 @@
+{
+  "title": "AP16 independent coherent-profile electronic amplitudes minor exact gain",
+  "status": "author exact, independent peer pending; predeclared target nonwin",
+  "commit": "ab3c32b2109782dba49f7e611b5b4403379e23a4",
+  "tree": "0c73babd63b576547057c9cd89c2dc3b12fca428",
+  "refs": {
+    "README.md": "d91bdcb92f870714e320ab38f3a8cd6c783cbdec",
+    "checker.js": "62150c5541748b5f58ca3ad67681fb10a07b2f3f",
+    "proposal.js": "80caf0ab29fa2a6ac9aac4014c0815250f639f78",
+    "index.json": "a4d2fecf2cf0c51ea6530de22543b5a2777f51c5",
+    "results.json": "614976d83d77abc51b281bff248e299a3ab56c96",
+    "proposal-summary.json": "1e3e624f319bc84489468b7d7396bfbdaa6324ec"
+  },
+  "witnessChunks": 24,
+  "witnessIntegers": 115830,
+  "priorAuthor": "3ddcb116686f125030767f80df1fae91230da742",
+  "lowerPeer": "4506cc724cd5cd9e446a67a765dd1ee6ea658058"
+}
