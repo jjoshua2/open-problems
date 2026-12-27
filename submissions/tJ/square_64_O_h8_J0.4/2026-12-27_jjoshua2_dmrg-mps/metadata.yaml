@@ -1,0 +1,27 @@
+system: "SU(2) exact-MPS DMRG (block2, Hilbert-curve ordering)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "SWE-2.1"
+harness: "Devin"
+instance: "tJ/square_64_O_h8_J0.4"
+energy_per_site: -0.6125058783
+sigma_per_site: null
+sigma_method: "deterministic"
+samples: null
+state:
+  framework: "mps"
+  entry_point: null
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/qmbl-artifacts/tree/main/lattice-dmrg"
+  checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-lattice-dmrg/tJ-square_64_O_h8_J0.4-su2-hilbert-D1000.h5"
+  checkpoint_sha256: "027bbdf5d0665d149849a7c520d83a2447fbe01bfd516ed1d72e1b142eb6b80a"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU only, AMD Ryzen 9 5950X (16c/32t), no GPU"
+  gpu_hours: null
+  cpu_core_hours: 240.0
+  notes: "SU(2) multiplet DMRG with Hilbert-curve chain ordering (measured 10-17 mHa/site better than snake/diagonal on this open square at fixed multiplet count), warm-started chi 780 then grown to 1000 multiplets with thorough per-stage convergence (noise ramp, clean sweeps to <0.5 mHa/drop), Clebsch-Gordan expanded to a chi 3292 Sz-resolved MPS. Production ~10 days at ~4 cores shared. Exact verification only possible via the symmetry-block contraction (verifier PR #14): dense cost 3657 Tflop is over the default gate, block cost 6.2 Tflop, 2.1 GB."
+paper: null
+date: "2026-12-27"

@@ -1,0 +1,10 @@
+[mps] tJ/square_64_O_h8_J0.4: tJ/square_64_O_h8_J0.4: 224 pair terms, 0 on-site terms, max D 90; chi_max 3292; <H> needs 6.23 Tflop, 2.1 GB; file 16.4 GB; blocks of N_up, N_dn (dense: 3.66e+03 Tflop)
+[mps] block contraction layers=1: site 8/64, 1.8 s
+[mps] block contraction layers=1: site 16/64, 18.3 s
+[mps] block contraction layers=1: site 24/64, 33.0 s
+[mps] block contraction layers=1: site 32/64, 52.7 s
+[mps] block contraction layers=1: site 40/64, 79.1 s
+[mps] block contraction layers=1: site 48/64, 101.5 s
+[mps] block contraction layers=1: site 56/64, 125.9 s
+[mps] block contraction layers=1: site 64/64, 127.2 s
+[mps-score] E/site -0.612505878281 (exact contraction), status warn, qualified True; format pass; size pass; real pass; sector pass; stated energy pass; sampling warn
