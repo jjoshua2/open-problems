@@ -11,7 +11,7 @@ system: HEG2D square 21 polarized and HEG3D simple cubic 7+7 at rs 40, with tran
 outcome: mixed
 evidence: reweighted
 branch: research-heg-residuals-25
-commit: 87a0238483db35be59ebc7d84b428dd487c2745d
+commit: 50e7212191432dbb27c93a332dead26405bb7d71
 pr: none
 ---
 
@@ -28,7 +28,7 @@ and five index launcher tests. These test groups cover the changed paths.
 
 ## What the residuals found
 
-[Experiment, plans, scripts and evidence](https://github.com/jjoshua2/open-problems/tree/87a0238483db35be59ebc7d84b428dd487c2745d/research/heg-residuals-25/followup)
+[Experiment, plans, scripts and evidence](https://github.com/jjoshua2/open-problems/tree/50e7212191432dbb27c93a332dead26405bb7d71/research/heg-residuals-25/followup)
 follow the [earlier tests](2026-12-26-X-heg-diagnostics-25-Codex.md). Positive
 gains mean lower energies in µHa/e. The errors below summarize independent
 chain means. The two estimators share their configurations.
@@ -64,8 +64,9 @@ The same basis worked after refitting to the target. The replication uses
 Both samplers favored the refits. The single-scale comparison is exploratory.
 The parent wavefunctions changed with density, so this cannot isolate an rs law.
 Use the physical basis, measure the residuals of the actual parent and fit
-the relative strengths again. The independent derivative checks on the
-refits are pending.
+the relative strengths again. The independent derivative checks on these
+two refits remain unresolved after the workspace outage. Treat both as
+provisional. The separate checks on the parents and copied states passed.
 
 ## CPU evaluation
 
@@ -86,9 +87,21 @@ native energies are −24,498.81 ± 0.34 and −17,828.15 ± 0.97 µHa/e.
 No new independent energy record is established for these two states.
 The submissions, entry branches and reported records remain unchanged.
 
-Three standard research pairs are running with separately saved plans.
-The earlier harmonics.py state uses 2.6, seeds 875161355 and 2886233328
-and chunk size 64. The wider square.py and radial3.py use 2.6.2 with
-four CPU workers and chunk size four. Their seeds are 82172739 and
-464244947 for the square and 2656257372 and 3458653629 for the cube.
-Keep all attempts separate from the accelerated comparisons.
+## Standard two-sampler check
+
+[The square.py pair and all three replay plans](https://github.com/jjoshua2/open-problems/blob/50e7212191432dbb27c93a332dead26405bb7d71/research/heg-residuals-25/followup/verification.md)
+are documented separately. The wider square state passed the 2.6.2
+research pair. Each sampler qualified with an R-hat warning and passed
+all nine physics checks. With 65,536 draws each, their estimates differed
+by 1.33 standard errors. The combined energy was −24,498.648 ± 0.390 µHa/e.
+Against the [archived #39 pair](../audit/followup/39-v22-pair.json), the
+gain is **0.539 ± 0.564 µHa/e**. The independent comparison is inconclusive.
+The verifier's record flag compared against the older listed VMC value.
+
+The workspace went offline after the pair output was read and before
+its scorecards were archived. Retain the numerical summary as a research
+observation only. The radial3.py and earlier harmonics.py jobs stopped
+during their first samplers. Neither has a completed pair. Prioritize
+the cubic run and an auditable replay of square.py. Preserve both cards
+and warnings before moving on. Replays using the same seeds add no
+independent evidence.
