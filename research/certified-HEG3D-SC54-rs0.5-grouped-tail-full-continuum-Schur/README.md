@@ -1,0 +1,3 @@
+# Actual SC54 rs.5 full continuum grouped-tail Schur lower
+
+[Author](author/README.md), [independent FULL PASS](independent/README.md). Actual cubic27+27 Γ, donor rs1 L24.806628, HF K108; all96 K109 single states/32 nonzero momentum sectors explicit and complete via signed cubic transitive rows, Q≥110. Independent exact streamed finite CAR Gram cross and disjoint far retained52-mode core grouping, dynamic1431 actual pairs, full infinite 3D tail. B0 control165.489534 passes; old global tail nonwin. L166.0866606 +.8671266 vs165.219534, both gates; U174.855666764754 unchanged. No MC agreement/phase/TDL.

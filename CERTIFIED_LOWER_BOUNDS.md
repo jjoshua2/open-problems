@@ -8129,3 +8129,11 @@ Actual Γ periodic cubic19+19 rs.5 same donor rs1 exact L17.279892. Unique HF K6
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | HEG3D/sc_38_P_19_19_0.5 | 582090805817/190000000000 Ha/e | 582090805817/5000000000 | HEG3D-SCALAR-HF-DONOR-SCHUR | ready; original full continuum lower, independent exact literal R5 CAR and all-momentum tail audit |
+
+## SC54 rs.5 complete nonzero K109 and grouped-tail full continuum Schur lower
+
+Actual cubic Γ fixed27+27 rs.5, same donor rs1 L24.806628, HF K108, all96 K109 single promotions/32 nonzero momenta complete signed cubic orbits, Q≥110. Full R5 streamed pair-core finite CAR Gram 4252/1063 cross intersections exact, all representative column links and disjoint retained52 low-mode far core classes, per-pair shell 24m²+2 and integral, actual1431 pairs no reuse count. Exact selected margins P0 1.200750200277, shape111 4.053646159558, shape311 4.351292005846, all orbit rows. L166.0866606 total +.8671266, both prereg gates, scalar B0 control lower165.489534 and old global-tail nonwins−42.332478406340/−9.839603671372 retained. U174.855666764754 unchanged, nominal CC/MC not proof, no phase/TDL. [Independent FULL PASS](research/certified-HEG3D-SC54-rs0.5-grouped-tail-full-continuum-Schur/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_54_P_27_27_0.5 | 30756789/10000000 Ha/e | 830433303/5000000 | HEG3D-GROUPED-CORE-TAIL-FULL-SCHUR | ready; original full continuum lower, independent exact streamed Cartesian CAR all-momentum Gram and grouped infinite tail |

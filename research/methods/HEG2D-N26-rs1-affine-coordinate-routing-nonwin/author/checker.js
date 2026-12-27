@@ -1,0 +1,11 @@
+function audit(donors){
+const D=10n**30n,assert=(x,m)=>{if(!x)throw Error(m)},gcd=(x,y)=>{if(x<0n)x=-x;while(y)[x,y]=[y,x%y];return x},R=(x,y=1n)=>{x=BigInt(x);y=BigInt(y);if(y<0n){x=-x;y=-y}let g=gcd(x,y);return[x/g,y/g]},A=(x,y)=>R(x[0]*y[1]+y[0]*x[1],x[1]*y[1]),M=(x,y)=>R(x[0]*y[0],x[1]*y[1]),Q=(x,y)=>R(x[0]*y[1],x[1]*y[0]),N=x=>[-x[0],x[1]],S=(x,y)=>A(x,N(y)),P=(x,n)=>R(x[0]**BigInt(n),x[1]**BigInt(n)),fl=x=>x[0]/x[1]-(x[0]<0n&&x[0]%x[1]?1n:0n),at=(k,n)=>{let r=R(0);for(let i=0;i<n;i++)r=A(r,R(i%2?-1:1,BigInt(2*i+1)*BigInt(k)**BigInt(2*i+1)));return r},pi=[A(M(R(16),at(5,40)),M(R(-4),at(239,41))),A(M(R(16),at(5,41)),M(R(-4),at(239,40)))],L=R(-10641228,1000000),nom=R(-50986,10000);
+const targets=[L,A(L,R(13,100)),A(L,M(R(1,10),S(nom,L)))],out=[];
+const choose=(n,k)=>{let a=1n;for(let j=1;j<=k;j++)a=a*BigInt(n-j+1)/BigInt(j);return a};
+function count(B){let Kmax=28+B,orbitalLimit=Kmax-24, // 12 smallest norm² sum24; actual occupied 13 sum28
+ hist=new Map,rr=Math.ceil(Math.sqrt(orbitalLimit));for(let x=-rr;x<=rr;x++)for(let y=-rr;y<=rr;y++){let e=x*x+y*y;if(e<=orbitalLimit)hist.set(e,(hist.get(e)||0)+1)}
+let a=Array.from({length:14},()=>Array(Kmax+1).fill(0n));a[0][0]=1n;for(let[e,m]of hist){let b=Array.from({length:14},()=>Array(Kmax+1).fill(0n));for(let j=0;j<=13;j++)for(let k=0;k<=Kmax;k++)if(a[j][k])for(let l=0;l<=m&&j+l<=13&&k+l*e<=Kmax;l++)b[j+l][k+l*e]+=a[j][k]*choose(m,l);a=b}let s=a[13].slice(28),all=0n,p0=0n;for(let e=0;e<=B;e++){if(2*e<=B)p0+=s[e];for(let t=0;t<=B-e;t++)all+=s[e]*s[t]}return {all:String(all),P0pairedLower:String(p0),single:s.map(String),orbitalLimit,spatialModes:[...hist.values()].reduce((a,b)=>a+b,0)}}
+for(let E of targets){let rows=[];for(let {s,l}of donors){let a=pi.map(p=>M(Q(p,R(13)),R(s-1,s))),b=M(R(s),R(...l.split('/'))),cut=a.map(x=>fl(Q(S(E,b),x)));assert(cut[0]===cut[1],'ambig');rows.push({s,l,a:a.map(x=>x.join('/')),b:b.join('/'),cut:String(cut[0]),B:Number(cut[0])-56})}let B=Math.min(...rows.map(x=>x.B));out.push({E:E.join('/'),rows,B,count:count(B)})}
+return {out,controls:[0,1,2].map(B=>({B,...count(B)}))};
+}
+console.log(JSON.stringify(audit([{"s":10,"l":"-122684991/47500000"},{"s":20,"l":"-3334019/2500000"},{"s":30,"l":"-4494737/5000000"},{"s":5,"l":"-114669529/23750000"},{"s":50,"l":"-272831/500000"}]),null,2));

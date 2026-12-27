@@ -1,0 +1,3 @@
+# Planar N26 actual rs1 affine-coordinate routing scoped nonwin
+
+[Author](author/README.md), [independent FULL PASS](independent/README.md). Actual rs1 (not earlier .1), exact active L−10.641228, selected donors s5/10/20/30/50, s2 absent. Current/material/10% target coordinate budgets13/14/16. Material E−10.511228 requires594,979,845 total below-pole coordinates and paired P0 lower11535; 10% nominal gate−10.0869652 requires2,331,898,829 and P0≥23343. Exact grouped hole-particle count and conjugate spin injection, all controls. Scope only chosen diagonal affine donor/fixed convex mix and explicit coordinate cuts; no residual proof or new lower, no arbitrary projection/solver impossibility, phase or MC agreement.
