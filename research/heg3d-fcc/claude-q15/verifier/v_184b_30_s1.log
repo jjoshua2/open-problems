@@ -1,0 +1,41 @@
+[heg] HEG3D/fcc_184_P_161_23_30: all-electron Gaussian Metropolis, 128 chains, 184 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 12.0 h; seed 1
+burn-in 3680 moves, step 0.6226, 40s
+4096 E -22574.7 +- 1.1 110s
+8192 E -22574.9 +- 0.8 179s
+12288 E -22575.6 +- 0.7 247s
+16384 E -22575.3 +- 0.6 318s
+20480 E -22575.2 +- 0.5 386s
+24576 E -22575.3 +- 0.5 456s
+28672 E -22575.1 +- 0.4 524s
+32768 E -22575.4 +- 0.4 594s
+36864 E -22575.6 +- 0.4 664s
+40960 E -22575.5 +- 0.4 734s
+45056 E -22575.6 +- 0.4 801s
+49152 E -22575.6 +- 0.3 869s
+53248 E -22575.5 +- 0.3 939s
+57344 E -22575.6 +- 0.3 1010s
+61440 E -22575.7 +- 0.3 1079s
+65536 E -22575.7 +- 0.3 1151s
+gate kinetic_paths 311s
+gate kinetic_estimators_gate 0s
+gate continuity_gates 32s
+gate compression_gate 239s
+gate state_gates 9s
+{'energy_per_site': -0.022575699351321765, 'sigma_per_site': 2.9307807926986967e-07, 'status': 'warn', 'qualified': True, 'margin_per_site': 0.00011489935132176317, 'z_vs_record': 198.2512626783005}
+chains pass None M = 128
+rhat warn None max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0118
+ess pass None ESS bulk 32339, tail 48930, IAT 1.95
+sigma_agreement pass None sigma max/min over (IAT, blocking, chain means) = 1.04
+thermalisation pass None Geweke z +1.66, halves z +1.17, MSER cut 0.0% (z +0.00)
+tails pass None Hill tail index 3.21 (sqrt-n 4.02, 0.1% 3.21)
+acceptance pass None mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0
+modes warn None high-log|psi| chains 0.078 at +1.32, weight 1.1
+madelung True 1.214306433183765e-17 xi -0.0105006507165801 (kappa 0.0158676) vs hf.mjs formula -0.0105006507165801
+kinetic_paths True 1.096491260688115e-05 reverse-over-reverse Hessian trace vs finite differences of psi on 32 samples: each within rtol 0.001 (largest 1.10e-05); mean 0.60577608 vs 0.60577629, gap 2.14e-07 (lim
+kinetic_estimators pass 0.19668711710528095 mean -1/2 (lap + grad^2) log psi 0.60909186 vs mean 1/2 |grad log psi|^2 0.60866079 (difference +4.31e-04 +- 2.19e-03)
+continuity True 3.947042692686864e-11 largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)
+gradient True 2.750086207684539 largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 48.36 bohr, times 48.36 bohr (max 1000)
+compression True 9.545259534524638 B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 9.55 (electr
+repeat True 1.3713126136727722e-15 log|psi| of 1024 samples asked again = the sampler's value (tol 1e-08)
+antisymmetry True 9.094947017729282e-13 log psi after swapping two electrons of the same spin = log psi + i pi (190 pairs)
+twist True 4.547473508864641e-13 log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k
