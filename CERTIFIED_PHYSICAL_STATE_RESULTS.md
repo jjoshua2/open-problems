@@ -2834,3 +2834,8 @@ Actual Molecule/HLi-R4.151_q0_s0_none, neutral fixed nuclei H0/Li R=4.151 bohr, 
 ### Further R4.151 held comparison update, 145 ECG
 
 [Author](research/certified-LiH-R4.151-145-shifted-ECG-refinement/README.md), [independent](research/certified-LiH-R4.151-145-shifted-ECG-refinement/independent/README.md). New conservative molecular U−7.981564419148 means sufficient actual neutral Li L>−7.481564419148 with H exact−.5 to certify this neutral separated energy comparison. Current independently exact Li L−7.803 insufficient; nominal Li≈−7.478 does not certify any lower. Prior 25 ECG obstruction was already removed for 115 ECG; historical trial comparisons and ionic-channel proof preserved, no actual neutral binding/nonbinding, chemistry, finite ionic population, phase or spin claim.
+
+
+### Further R4.151 held comparison update, 200 ECG
+
+[Author](research/certified-LiH-R4.151-200-shifted-ECG-scale-ladder/README.md), [independent](research/certified-LiH-R4.151-200-shifted-ECG-scale-ladder/independent/README.md). New conservative molecular U−7.992682587325 gives sufficient neutral-fragment comparison condition actual Li L>−7.492682587325 with H exact−.5. Actual independently exact Li L−7.803 remains too loose. This is not a physical Li floor, actual neutral binding or nonbinding, ionic population, reaction, phase or spin claim; prior specific ionic proof and historical held-U scopes remain valid.

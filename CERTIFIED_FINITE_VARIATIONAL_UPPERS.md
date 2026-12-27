@@ -833,4 +833,13 @@ Same actual full R¹² Coulomb continuum fixed2↑2↓ and reflected nuclei, rat
 
 | Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
 |---|---:|---:|---|---|---|
-| Molecule/HLi-R4.151_q0_s0_none | −7981564419148/4000000000000 Ha/e | −7981564419148/1000000000000 Ha total | Explicit 145 rational shifted ECG continuum Rayleigh, exact signed wedge | Strict material gain vs prior115; −8 milestone misses; nominal stronger | [Independent FULL PASS](research/certified-LiH-R4.151-145-shifted-ECG-refinement/independent/README.md) |
+| Molecule/HLi-R4.151_q0_s0_none historical | −7981564419148/4000000000000 Ha/e | −7981564419148/1000000000000 Ha total | Explicit 145 rational shifted ECG continuum Rayleigh, exact signed wedge | Strict material gain vs prior115; −8 milestone misses; nominal stronger | [Independent FULL PASS](research/certified-LiH-R4.151-145-shifted-ECG-refinement/independent/README.md) |
+
+
+## Actual LiH R4.151 bounded 200 shifted ECG scale-ladder, strict accuracy improvement but material nonwin
+
+Same full R¹² continuum fixed2↑2↓ with rational SPD axial ECG wedge, all exact 145 basis/q and directed contraction retained. Top24 exact norm-weighted primitives and 336 candidate radial-scale/center perturbations, 55 new matrices in 3 bounded batches (4core/14valence,9/9,19/0; no centers selected). Numerical residual ranking and eigensolver not proof premise or causal physics. Full 20100 signed triangle pairs/80400 primitives; 10585 prior pairs/27 chunks +9515 new pairs/20 chunks, independent 70-digit rational re-contraction, all 4 controls nested. Conservative author U163−7.987201362879,181−7.991198406712,200−7.992682587325, selected strict gain .011118168177 vs prior145. **Both predefined .015 gain or −8 milestone gates fail**; register strongest certified endpoint under accuracy-first policy, not material experiment pass or competition record. Independent tighter ticks retained on same state (200−7.992682587572), use conservative author U. Nominal VMC−8.047965±.000005 stronger by .055282412675 Ha, no MC matching. Actual L−10.509177429 unchanged. No actual ground equality, spin, phase, neutral binding or generic optimization claim.
+
+| Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
+|---|---:|---:|---|---|---|
+| Molecule/HLi-R4.151_q0_s0_none | −7992682587325/4000000000000 Ha/e | −7992682587325/1000000000000 Ha total | Explicit 200 rational shifted ECG continuum Rayleigh, exact signed wedge | Strongest certified active U; strict .011118 gain; BOTH prereg .015/−8 gates missed; nominal stronger | [Independent FULL PASS](research/certified-LiH-R4.151-200-shifted-ECG-scale-ladder/independent/README.md) |
