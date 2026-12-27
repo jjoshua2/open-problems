@@ -1,0 +1,6 @@
+{
+  "instance": "Molecule/HHe-R1.4632_q1_s0_none",
+  "prior": "d2593f7b84f0c871428bff46ee9bc7200e605201; h0=-2.713753, m0 rank below -1.395 <=1, U_T=-2.122377146862",
+  "gate": "Π full floor >= U_T+.02; Δ and axial reflection odd excluded vs U_T. If Π misses, report exact sector lower and only qualified exclusions; no first spin label.",
+  "method": "m1 weighted prolate factor thresholds -0.97 floor, rank below -0.70<=1 per sign; m2 threshold -.55. Fit finite m1 trial with fixed p1.02, 4 radial x5 angular monomials; exact q. Prior χ fixed, use rank-two product overlap and weighted inverse distance bound, optimal two-projector angle (not linear norm loss). Matched bare and linear loss. H2 control m1/m2 simple Barta threshold if tractable. No refit cap growth."
+}

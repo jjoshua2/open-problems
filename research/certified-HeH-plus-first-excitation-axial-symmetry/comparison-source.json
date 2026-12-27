@@ -1,0 +1,29 @@
+{
+  "polynomials": 10,
+  "allCoefficientsExact": true,
+  "moments": 8,
+  "allGapRows": 8,
+  "allAngleFields": 6,
+  "source": [
+    {
+      "path": "data/Molecule/HHe-R1.4632_q1_s0_none.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "d2593f7b84f0c871428bff46ee9bc7200e605201"
+    },
+    {
+      "path": "data/Molecule/HHe-R1.4632_q1_s0_none.json",
+      "ref": "main",
+      "sha": "d2593f7b84f0c871428bff46ee9bc7200e605201"
+    },
+    {
+      "path": "data/Hchain/chain_2_O_R1.4_none.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "e9c58cb7f331dda7cbec8119559f5a449a1b4a91"
+    },
+    {
+      "path": "data/Hchain/chain_2_O_R1.4_none.json",
+      "ref": "main",
+      "sha": "e9c58cb7f331dda7cbec8119559f5a449a1b4a91"
+    }
+  ]
+}
