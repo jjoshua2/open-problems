@@ -1,0 +1,218 @@
+{
+  "pin": "149a74c455ba3b2acbc3035bfc09d1c4c64f1eec",
+  "live": "149a74c455ba3b2acbc3035bfc09d1c4c64f1eec",
+  "params": {
+    "N_up": 7,
+    "N_dn": 7,
+    "rs": 0.5,
+    "twist": "Gamma"
+  },
+  "lower": [
+    "HEG3D/sc_14_P_7_7_0.5,3272909/1000000,22910363/500000,3.272909,45.820726,14,HEG3D-SIGNED-Q0-CAR,\"ready, stronger rigorous finite lower floor; independent replay\",Finite zero-mode Parseval refinement of signed HEG (2026-12-25 UTC),5613,6,2ba1a403305334e581f6d40d45dbc16ae8e71100,https://github.com/jjoshua2/open-problems/blob/bdb7edd1d34ff05a016d87f1a07ec46947512d80/CERTIFIED_LOWER_BOUNDS.md#L5613"
+  ],
+  "upper": [
+    "| HEG3D/sc_14_P_7_7_0.5 | 48056135338744/14000000000000 Ha/e =3.432581095625 outward | 48.056135338744 Ha total | Explicit 277 CID plus 1200 complete donor-selected quadruples, α1.079 frozen, exact continuum Rayleigh | First dedicated U, smaller matched support improvement, nominal stronger | [Independent exact proof](research/certified-HEG3D-SC14-equal-support-orbit-transfer/independent/README.md) |"
+  ],
+  "rows": [
+    {
+      "E": 47.77892,
+      "sigma": null,
+      "method": "CCD",
+      "dof": 14
+    },
+    {
+      "E": 47.77528,
+      "sigma": null,
+      "method": "DCD",
+      "dof": 14
+    },
+    {
+      "E": 47.77612,
+      "sigma": null,
+      "method": "TC-CCD",
+      "dof": 14
+    },
+    {
+      "E": 47.77416,
+      "sigma": null,
+      "method": "TC-DCD",
+      "dof": 14
+    },
+    {
+      "E": 47.782276,
+      "sigma": 0.00001,
+      "method": "VMC",
+      "dof": 14
+    },
+    {
+      "E": 47.780736,
+      "sigma": 0.00001,
+      "method": "FN-DMC",
+      "dof": 14
+    },
+    {
+      "E": 47.779566,
+      "sigma": 0.00006,
+      "method": "VMC",
+      "dof": 14
+    },
+    {
+      "E": 47.777576,
+      "sigma": 0.00006,
+      "method": "VMC",
+      "dof": 14
+    },
+    {
+      "E": 47.780206,
+      "sigma": 0.00007,
+      "method": "VMC",
+      "dof": 14
+    },
+    {
+      "E": 47.778896,
+      "sigma": 0.00006,
+      "method": "VMC",
+      "dof": 14
+    },
+    {
+      "E": 47.771616,
+      "sigma": 0.0003,
+      "method": "FCIQMC",
+      "dof": 14
+    },
+    {
+      "E": 47.772616,
+      "sigma": 0.0007,
+      "method": "FCIQMC",
+      "dof": 14
+    },
+    {
+      "E": 47.793074,
+      "sigma": 9.94e-7,
+      "method": "MP2",
+      "dof": 14
+    },
+    {
+      "E": 47.778816,
+      "sigma": 0.0001,
+      "method": "CCSD",
+      "dof": 14
+    },
+    {
+      "E": 47.772016,
+      "sigma": 0.000196,
+      "method": "CCSDT",
+      "dof": 14
+    },
+    {
+      "E": 47.775416,
+      "sigma": 0.0006,
+      "method": "ph-AFQMC",
+      "dof": 14
+    },
+    {
+      "E": 47.780016,
+      "sigma": 0.0000602,
+      "method": "CCSD",
+      "dof": 14
+    },
+    {
+      "E": 47.773946,
+      "sigma": 0.00007,
+      "method": "CCSDT",
+      "dof": 14
+    },
+    {
+      "E": 47.773866,
+      "sigma": 0.0000798,
+      "method": "CCSDTQ",
+      "dof": 14
+    },
+    {
+      "E": 47.773816,
+      "sigma": 0.0002,
+      "method": "CCSDTQ5",
+      "dof": 14
+    },
+    {
+      "E": 47.773846,
+      "sigma": 0.0000896,
+      "method": "FCIQMC",
+      "dof": 14
+    },
+    {
+      "E": 47.780036,
+      "sigma": 0.00007,
+      "method": "CCSD",
+      "dof": 14
+    },
+    {
+      "E": 47.896516,
+      "sigma": null,
+      "method": "lmCCD",
+      "dof": 14
+    },
+    {
+      "E": 47.799516,
+      "sigma": null,
+      "method": "mCCD",
+      "dof": 14
+    },
+    {
+      "E": 47.780516,
+      "sigma": null,
+      "method": "CCD",
+      "dof": 14
+    },
+    {
+      "E": 47.717516,
+      "sigma": null,
+      "method": "rmCCD",
+      "dof": 14
+    },
+    {
+      "E": 47.610516,
+      "sigma": null,
+      "method": "rxmCCD",
+      "dof": 14
+    },
+    {
+      "E": 47.791516,
+      "sigma": null,
+      "method": "dRPA + SOSEX",
+      "dof": 14
+    },
+    {
+      "E": 47.482516,
+      "sigma": null,
+      "method": "dRPA",
+      "dof": 14
+    },
+    {
+      "E": 47.866516,
+      "sigma": null,
+      "method": "dRPA + SOSEX",
+      "dof": 14
+    },
+    {
+      "E": 47.599516,
+      "sigma": null,
+      "method": "dRPA",
+      "dof": 14
+    },
+    {
+      "E": 47.773716,
+      "sigma": 0.000196,
+      "method": "Transcorrelated FCIQMC",
+      "dof": 14
+    },
+    {
+      "E": 47.78067412438616,
+      "sigma": null,
+      "method": "CCD",
+      "dof": 14
+    }
+  ],
+  "priorV": "cf99c9f501f8d1634229452c3a908639ef7de058",
+  "priorEwald": "84df2f2c1dede797d30e36ab9ca57daa38a5f512"
+}
