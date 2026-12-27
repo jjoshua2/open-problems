@@ -1,0 +1,18 @@
+function screen(old,cap=48){
+ const R=1.4632,pars=p=>{let[a,b,c,d,e]=p;return [a+b+e,c+d+e,-e,b*R,d*R,(b+d)*R*R]},Boys=t=>{if(t>40)return Math.sqrt(Math.PI/t)/2;let z=1,s=1;for(let k=1;k<200;k++){z*=2*t/(2*k+1);s+=z;if(k>t&&z<s*1e-16)break}return Math.exp(-t)*s},coul=(a,d)=>2*Math.sqrt(a/Math.PI)*Boys(a*d*d);
+ function elem(p,q){let[a,b,c,l,m,n]=pars(p),[A,B,C,L,M,N]=pars(q),aa=a+A,bb=b+B,cc=c+C,det=aa*bb-cc*cc,x=bb/det,y=aa/det,z=-cc/det,v=l+L,w=m+M,u=x*v+z*w,t=z*v+y*w,ss=Math.exp(v*u+w*t-n-N)/Math.pow(det,1.5),kin=3*(A+B)-3*((A*A+C*C)*x+(B*B+C*C)*y+2*C*(A+B)*z)-2*((A*u+C*t-L)**2+(C*u+B*t-M)**2),en=kin+2/R-2*coul(1/x,u)-coul(1/x,u-R)-2*coul(1/y,t)-coul(1/y,t-R)+coul(1/(x+y-2*z),u-t);return[ss,ss*en]}
+ const key=p=>p.join(','),set=new Map(old.basis.map(p=>[key(p),p]));function offer(p){let[a,b,c]=pars(p);if(a>0&&b>0&&a*b-c*c>0)set.set(key(p),p)}
+ for(let a of [.125,.25,.5,1,2,4,8,16,32,64])for(let c of [.125,.25,.5,1,2,4,8,16,32,64])for(let e of [-.1,0,.125,.25,.5,1,2,4,8]){offer([a,0,c,0,e]);if(a<=8&&c<=8){offer([a,0,0,c,e]);offer([0,a,c,0,e])}}
+ for(let a of [.25,.5,1,2,4])for(let f of [.125,.25,.5,.75])for(let e of [0,.25,1,2]){offer([a*(1-f),a*f,a*(1-f),a*f,e]);offer([a*(1-f),a*f,2*a,0,e]);offer([2*a,0,a*(1-f),a*f,e])}
+ let P=[...set.values()],ix=new Map(P.map((p,i)=>[key(p),i])),sel=old.basis.map(p=>ix.get(key(p))),d=P.map(p=>1/Math.sqrt(elem(p,p)[0])),diag=P.map((p,i)=>elem(p,p)[1]*d[i]*d[i]),G=[],H=[];
+ function append(i){let g=[],h=[];for(let j=0;j<P.length;j++){let[s,t]=elem(P[i],P[j]);g.push(s*d[i]*d[j]);h.push(t*d[i]*d[j])}G.push(g);H.push(h)}
+ for(let i of sel)append(i);let log=[],final;
+ function solve(){let N=sel.length,L=Array.from({length:N},()=>Array(N).fill(0));for(let i=0;i<N;i++)for(let j=0;j<=i;j++){let s=G[i][sel[j]];for(let k=0;k<j;k++)s-=L[i][k]*L[j][k];if(i===j&&s<1e-10)throw Error('conditioning '+s);L[i][j]=i===j?Math.sqrt(s):s/L[j][j]}
+ let W=Array.from({length:N},()=>Array(N).fill(0));for(let j=0;j<N;j++)for(let i=0;i<N;i++){let s=+(i===j);for(let k=0;k<i;k++)s-=L[i][k]*W[k][j];W[i][j]=s/L[i][i]}
+ let C=Array.from({length:N},(_,i)=>Array.from({length:N},(_,j)=>W[i].reduce((s,x,k)=>s+x*H[k][sel[j]],0))),A=C.map(x=>W.map(y=>x.reduce((s,v,i)=>s+v*y[i],0))),V=Array.from({length:N},(_,i)=>Array.from({length:N},(_,j)=>+(i===j)));
+ for(let z=0;z<50*N*N;z++){let m=0,p=0,q=1;for(let i=0;i<N;i++)for(let j=i+1;j<N;j++)if(Math.abs(A[i][j])>m){m=Math.abs(A[i][j]);p=i;q=j}if(m<1e-12)break;let t=.5*Math.atan2(2*A[p][q],A[q][q]-A[p][p]),c=Math.cos(t),s=Math.sin(t),a=A[p][p],b=A[q][q],d=A[p][q];for(let k=0;k<N;k++)if(k!==p&&k!==q){let x=A[k][p],y=A[k][q];A[k][p]=A[p][k]=c*x-s*y;A[k][q]=A[q][k]=s*x+c*y}A[p][p]=c*c*a+s*s*b-2*c*s*d;A[q][q]=s*s*a+c*c*b+2*c*s*d;A[p][q]=A[q][p]=0;for(let k=0;k<N;k++){let x=V[k][p],y=V[k][q];V[k][p]=c*x-s*y;V[k][q]=s*x+c*y}}
+ let k=A.map((a,i)=>a[i]).reduce((j,x,i)=>x<A[j][j]?i:j,0),v=Array.from({length:N},(_,i)=>W.reduce((s,x,j)=>s+x[i]*V[j][k],0)),E=A[k][k],coeff=v.map((x,i)=>x*d[sel[i]]),max=Math.max(...coeff.map(Math.abs));log.push({N,E,minPivot:Math.min(...L.map((x,i)=>x[i]**2)),last:P[sel[N-1]]});return{E,v,c:coeff.map(x=>Math.round(x/max*1e12)),W}}
+ while(true){let {E,v,c,W}=solve();final={E,basis:sel.map(i=>P[i]),q:c};if(sel.length===cap)break;let best=-1,score=0;for(let j=0;j<P.length;j++){if(sel.includes(j))continue;let r=0;for(let i=0;i<sel.length;i++)r+=(H[i][j]-E*G[i][j])*v[i];let s=0;for(let i=0;i<sel.length;i++){let x=0;for(let k=0;k<sel.length;k++)x+=W[i][k]*G[k][j];s+=x*x}let comp=1-s;if(comp<1e-7)continue;let c=r*r/comp/Math.max(.1,diag[j]-E);if(c>score){best=j;score=c}}if(best<0)throw Error('screen stop');sel.push(best);append(best)}
+ return{pool:P.length,log,final}}
+
+// Numerical proposal only; call screen(priorProposal,48)

@@ -532,3 +532,12 @@ Actual tV36 periodic6×6 fixed13 V=.1, inherited exact full ground unique moment
 | Instance | Physical upper | QMBL storage total upper | Method | Comparison | Proof |
 |---|---:|---:|---|---|---|
 | tV/square_36_P_13_0.1 | -4921301243817091639813288709/6480005566693023040153289040 | -4921301243817091639813288709/180000154630361751115369140 total | Exact normalized signed 2591-determinant Jacobi residual-selected momentum0 trial | Prior exact 543-mask trial historical; nominal ED still stronger | [Independent FULL PASS](research/certified-tV36-V0.1-residual-correction-full-Temple/independent/README.md) |
+
+## HeH+ R1.4632 richer continuum correlated Gaussian upper
+
+Actual HeH+ R=1829/1250 bohr full continuum, fixed opposite1+1 species, He at0/H atR, nuclear+2/R total. Prior exact 24 correlated Gaussian U−2.926270630543 independently audited historical comparator, first24 support unchanged and exact prior replay; new 48 frozen primitives all positive definite, signed integer q, numeric residual expansion proposal only. Independent 320-digit direct alternating Boys and gradient kinetic (vs author 180-digit positive expansion/ket Laplacian), all1176 new+300 prior full-space pair integrals, nested exact Norm/H/E intervals. Exact ray interval [−2.967931467917,−2.967931467916], outward U−2.967931467916 total/−1.483965733958 per e, strict .041660837627 gain, 100-digit precision nonwin retained. First dedicated active U, old exact comparator historical; with unchanged L−3.211448851273 width .243517383357 total. Nominal JC−2.9787081 stronger, no MC/phase/dissociation/exact ground claim, no finite-basis lower or new lower. [Independent FULL PASS](research/certified-HHe-R1.4632-richer-continuum-Gaussian-upper/independent/README.md).
+
+| Instance | Physical upper | QMBL storage total upper | Method | Comparison | Proof |
+|---|---:|---:|---|---|---|
+| Molecule/HHe-R1.4632_q1_s0_none historical | -2926270630543/2000000000000 Ha/e | -2926270630543/1000000000000 total | Prior 24 correlated Gaussian full continuum Rayleigh | Historical exact, not previously dedicated | [Prior exact proof](research/certified-two-electron-molecular-pair-avoidance/INDEPENDENT_AUDIT.md) |
+| Molecule/HHe-R1.4632_q1_s0_none | -2967931467916/2000000000000 Ha/e | -2967931467916/1000000000000 total | New 48 correlated Gaussian full continuum exact directed Rayleigh | Strict prior improvement; nominal JC stronger | [Independent FULL PASS](research/certified-HHe-R1.4632-richer-continuum-Gaussian-upper/independent/README.md) |
