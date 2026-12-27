@@ -1,0 +1,56 @@
+{
+  "checks": [
+    {
+      "k": "priorAnchor.json",
+      "census": 1,
+      "match": true
+    },
+    {
+      "k": "priorSP.json",
+      "census": 80,
+      "match": true
+    },
+    {
+      "k": "priorD.json",
+      "census": 1220,
+      "match": true
+    },
+    {
+      "k": "transferAnchor.json",
+      "census": 1,
+      "match": true
+    },
+    {
+      "k": "transferSP.json",
+      "census": 80,
+      "match": true
+    },
+    {
+      "k": "transferD.json",
+      "census": 1220,
+      "match": true
+    },
+    {
+      "k": "transferSingle.json",
+      "census": 10346,
+      "match": true
+    }
+  ],
+  "screen": {
+    "count": 25,
+    "unique": 25,
+    "best": {
+      "key": "s",
+      "exps": {
+        "s": 180,
+        "p": 260,
+        "d": 220
+      },
+      "E": -54.47337794211567,
+      "res": 9.113505596716671e-9,
+      "N": 1220
+    },
+    "othersWorse": true,
+    "scope": "author float records checked, eigensolver not independently rerun"
+  }
+}

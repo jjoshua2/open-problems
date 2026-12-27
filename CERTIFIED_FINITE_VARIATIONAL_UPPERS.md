@@ -1238,3 +1238,12 @@ Actual fixed16+16 open32, t=1,ω=.5, unshifted g n(b+b†). Exact integer Slater
 | HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.353553 | -48559953199801/32000000000000 t/site | -48559953199801/1000000000000 | Exact full oscillator nonlocal coherent Slater |
 | HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.524404 | -3690269379557/2000000000000 t/site | -59044310072912/1000000000000 | Exact full oscillator nonlocal coherent Slater |
 | HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.5 | -10859198090821/6400000000000 t/site | -54295990454105/1000000000000 | Exact full oscillator nonlocal coherent Slater |
+
+## Neutral N transferred angular virtual CI and exact S3/2 projection (December 27)
+
+Actual neutral all-electron N, fixed5+2 and4+3. Predeclared 14 orbital dictionary from C transferred radial seed, 9 bare screens and25 virtual proposals (initial virtual exponents win all24 alternatives, no posthoc tuner gain). Exact prior anchor U−54.159198223353, transferred bare−54.366596382025, matched SP80−54.411579160589 and D1220−54.473377942115 (true D increment .061798781525–.061798781526); prior radial D−54.314605450089, transferred radial D gain .158772492025–.158772492026. One-core-hole gain .009121671373–.009121671374; exact A=S−S+ projector gives S3/2 with S+ annihilation, S+S−=3q, lowering norm×3 and separately evaluated 18603-word Mz1/2 trial. **Exact U−54.482499613488 Ha** both fixed species, true gain [.323301390135,.323301390136], prereg .05 PASS. Independent 9 CI/3068288 triangular signed links, 18 H/E intersections, exact alterative integrals and support census. Nominal VMC stronger by .106400386512/.106529386512, no actual spin, phase or MC agreement. [Independent FULL PASS](research/certified-N-angular-virtual-spin-projected-CI/INDEPENDENT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/N_q0_s1_none | −54.482499613488 Ha | −54.482499613488 | Exact S3/2 projected and spin-lowered angular/virtual CI |
+| Atom/N_q0_s3_none | −54.482499613488 Ha | −54.482499613488 | Exact S3/2 projected angular/virtual CI |

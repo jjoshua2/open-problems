@@ -121,3 +121,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## Nonlocal coherent displacement profile scales nearly perfectly across three O32 HH couplings (December 27)
 
 [Independent FULL PASS](research/certified-HH-O32-nonlocal-coherent-Slater-coupling-transfer/independent/INDEPENDENT_AUDIT.md): fixed rational Slater backbone, full oscillator α=g/ω+Aρ and exact Wick/CAR overlap, convex lower for entire matched scalar local displacement class (not full H). Guaranteed dense class gains .0570/.1264/.1148 t; weak A scaled by g only captures ≥99.718576%/99.805267% of optimized gain with losses≤.000355788486/.000223525134. This is a finite heldout functional transfer, no universal coupling law, actual physical covariance or phase. Nominal DMRG still much stronger; three exact feasible new uppers.
+
+## Held-out N angular/virtual CI confirms strong radial transfer, feeds certified physical bounds (December 27)
+
+[Independent FULL PASS](research/certified-N-angular-virtual-spin-projected-CI/INDEPENDENT.md): exact U−54.482499613488 (gain≥.323301390135 Ha) passes .05. Transferred C radial and D support matched gains .158772492025/.061798781525, one-core-hole .009121671373. Initial virtual proposals best among25, no benefit of tuning here. Exact S3/2 projection and directly spin-lowered Mz1/2 trial exact. Strongest signed N penalties update d floor .722397→.743510; actual occupancy change/spin identity unknown, nominal VMC still .1065 Ha better. Reuse verified radial dictionary rather than overspend on parameter tuning.

@@ -1,0 +1,58 @@
+[
+  {
+    "a": "priorAnchor",
+    "b": "transferSingle-S32",
+    "gain": [
+      "323301390135",
+      "323301390136"
+    ]
+  },
+  {
+    "a": "priorAnchor",
+    "b": "transferAnchor",
+    "gain": [
+      "207398158672",
+      "207398158673"
+    ]
+  },
+  {
+    "a": "priorSP",
+    "b": "priorD",
+    "gain": [
+      "72295655221",
+      "72295655222"
+    ]
+  },
+  {
+    "a": "transferSP",
+    "b": "transferD",
+    "gain": [
+      "61798781525",
+      "61798781526"
+    ]
+  },
+  {
+    "a": "priorD",
+    "b": "transferD",
+    "gain": [
+      "158772492025",
+      "158772492026"
+    ]
+  },
+  {
+    "a": "transferD",
+    "b": "transferSingle-S32",
+    "gain": [
+      "9121671373",
+      "9121671374"
+    ]
+  },
+  {
+    "a": "transferSingle",
+    "b": "transferSingle-S32",
+    "gain": [
+      "0",
+      "1"
+    ]
+  }
+]

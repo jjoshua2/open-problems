@@ -1,0 +1,7 @@
+{
+  "sha": "fd928854586c988a781d55a40a9ac3408a8b2ffc",
+  "raw": [
+    "## Neutral N charge-scaled signed core penalty occupancy transfer (December 27)",
+    "Two exact fixed species sectors (4+3,5+2), full-continuum signed B0 pair reserve with separate positive penalties H−(245/16)(I−P2), H−(245/16)(2−n1)≥−58.41 and H−32P0≥−58.38. Existing U−54.159198223353 and exact unpenalized L−58.37. Named bare 1s double occupancy≥.722396618667 vs prior .470180394142 (gain .252216224525 in bound, not actual occupancy change), mean≥1.722396618667, empty≤.131900055521, core spin²≤.208202536000. Named spin scalar extends full fixed N via Mz1/2 coverage. Exact projection angle literal at least one opposite-spin pair within R3/14≥.003582717452 newly positive, R2/7≥.093823314738, R3/7≥.377829647985, R4/7≥.564247716993; fixed Mz only, not independence/natural orbitals. O literal penalties fail, scaled49/64 succeeds, adapted λ32 empty improves. Exact full independent all 392 positive blocks and negative controls; distinct penalties do not sum. S≥5/2−58.05 still 3.890801776646 below U, no new spin or phase. [Independent FULL PASS](research/certified-N-core-absence-signed-pair-penalty/independent/INDEPENDENT_AUDIT.md)."
+  ]
+}

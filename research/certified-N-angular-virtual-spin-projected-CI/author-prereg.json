@@ -1,0 +1,68 @@
+{
+  "instance": "Atom/N_q0_s3_none",
+  "heldoutFrom": "C/B angular CI",
+  "primaryTrueGainHa": 0.05,
+  "stretch": "strongest applicable nominal uncertainty",
+  "spinSector": "5up2down reflection xyz odd",
+  "dictionary": "14 spatial, fixed core and valence radial functions, one sv,pv,d radial",
+  "sourceSeedScale": {
+    "s": [
+      112,
+      117,
+      122
+    ],
+    "p": [
+      110,
+      120,
+      130
+    ]
+  },
+  "virtualInitial": {
+    "s": 180,
+    "p": 260,
+    "d": 220
+  },
+  "virtualCoordinateGrids": {
+    "s": [
+      50,
+      80,
+      120,
+      180,
+      240,
+      320,
+      500,
+      750,
+      1100
+    ],
+    "p": [
+      90,
+      130,
+      180,
+      220,
+      260,
+      320,
+      450,
+      700,
+      1100
+    ],
+    "d": [
+      100,
+      140,
+      180,
+      220,
+      260,
+      320,
+      400,
+      550,
+      850
+    ]
+  },
+  "virtualProposals": 25,
+  "cap": "one core hole only; no double-core-hole search",
+  "controls": [
+    "prior/simple SP,D",
+    "B/C transfer SP,D",
+    "one-core-hole",
+    "exact spin projection"
+  ]
+}
