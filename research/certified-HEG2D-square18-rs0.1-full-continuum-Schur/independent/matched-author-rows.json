@@ -1,0 +1,56 @@
+[
+  {
+    "i": 0,
+    "donor": 5,
+    "target": "692500000000000",
+    "match": true
+  },
+  {
+    "i": 1,
+    "donor": 10,
+    "target": "692500000000000",
+    "match": true
+  },
+  {
+    "i": 2,
+    "donor": 20,
+    "target": "692500000000000",
+    "match": true
+  },
+  {
+    "i": 3,
+    "donor": 5,
+    "target": "720000000000000",
+    "match": true
+  },
+  {
+    "i": 4,
+    "donor": 10,
+    "target": "720000000000000",
+    "match": true
+  },
+  {
+    "i": 5,
+    "donor": 20,
+    "target": "720000000000000",
+    "match": true
+  },
+  {
+    "i": 6,
+    "donor": 20,
+    "target": "721250000000000",
+    "match": true
+  },
+  {
+    "i": 7,
+    "donor": 20,
+    "target": "721300000000000",
+    "match": true
+  },
+  {
+    "i": 8,
+    "donor": 20,
+    "target": "721290000000000",
+    "match": true
+  }
+]

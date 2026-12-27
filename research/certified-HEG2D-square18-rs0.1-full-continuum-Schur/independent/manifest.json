@@ -1,0 +1,12 @@
+{
+  "title": "Independent planar square18 rs .1 full-continuum density-dilation Schur PASS",
+  "reviewer": "molecule_rdm",
+  "author": "906fa991c995f6121ca6b5e2cd05d1f460f411fb",
+  "files": {
+    "independent-literal-CAR.js": "720e60cae32e10a86e30074701de901565b49a03",
+    "independent-exact.json": "d1f853263bc44f2fced132c8a8825214473c48d8",
+    "matched-author-rows.json": "58501de72bc6e748ccc6f3ddc43342862c9fd0bf",
+    "actual-live-source.json": "8974c75ad3267d92c57bf300be1bcb255b192927",
+    "README.md": "34dba58514bcbe9423dfba5bfc709af7ec91b567"
+  }
+}

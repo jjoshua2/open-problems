@@ -7990,3 +7990,21 @@ Actual square26 Γ periodic fixed13+13 neutral planar 1/r full continuum. **Mand
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | HEG2D/square_26_P_13_13_0.1 | 14317/325 Ha/e | 28634/25 | HEG2D-CLOSED-SHELL-DILATED-SCHUR | ready; original corrected full continuum H1 form lower, independently exact audited |
+
+## Actual weak tV36 full exterior Temple lower
+
+Actual tV 6×6 P fixed13 V=.1/.01, unshifted W≥0. Unique free K−28 13 orbitals, full second pole≥−27; exact trial μ<−27 gives unique full ground and overlap with filled Φ hence momentum0; within that sector Φ-perp cost≥2 gives second pole≥−26 only there. Full literal ordered CAR H² residual all exterior (543 fixed integer masks,281970 distinct per-parent offdiag each,88604 touched,87839/87811 nonzero exterior); signed cross terms summed before square. New L/site −.7594612347702/−.7759279256176; exact prior U unchanged, widths total71.184255028279µ/.004970041959412µ,95.68%/99.6172% narrower. Full-sector −27 weaker valid comparator; truncated H² invalid apparent lower crosses nominal ED, omitted positive residual. Both nominal ED enclosed, no quoted σ, no ground equality, phase/TDL or new U. [Independent FULL PASS](research/certified-tV36-weak-full-exterior-Temple/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| tV/square_36_P_13_0.1 | -3797306173851/5000000000000 t/site | -34175755564659/1250000000000 | TV-WEAK-FULL-EXTERIOR-TEMPLE | ready; independently exact audited full sector lower and complete residual |
+| tV/square_36_P_13_0.01 | -484954953511/625000000000 t/site | -4364594581599/156250000000 | TV-WEAK-FULL-EXTERIOR-TEMPLE | ready; independently exact audited full sector lower and complete residual |
+
+
+## Actual planar N18 rs.1 full continuum density-dilation Schur lower
+
+Actual square18 Γ periodic fixed9+9 rs=.1, neutral planar 1/r. Same fractional coordinate dilation, one affine Q donor from independently registered rs2 L−6.618204; .5/1 valid controls. Unique complete P K24, all Q≥26, full H1 weighted Schur form (not HP in L2), literal ordered CAR 45824 distinct raw /45560 nonzero,264 exact zeros, all153 pairs in finite and infinite analytic tail. All9 exact rows, selected L721.29 total=24043/600 Ha/e, margin+.001151284891, next721.30 scoped fail−.009003073003. Gain36.306354 total vs684.983646, exact U722.497440170394 unchanged; width1.207440170394 total. Nominal FN-DMC722.34±.18, remaining L gap1.05 (~5.83 printed σ) not MC agreement. No momentum/truncation assumption/phase/TDL/new upper. N26 separate corrected proof, N18 tail153 both parts valid. [Independent FULL PASS](research/certified-HEG2D-square18-rs0.1-full-continuum-Schur/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_18_P_9_9_0.1 | 24043/600 Ha/e | 72129/100 | HEG2D-CLOSED-SHELL-DILATED-SCHUR | ready; independently exact audited full continuum H1 form |
