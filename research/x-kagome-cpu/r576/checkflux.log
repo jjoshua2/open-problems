@@ -1,0 +1,4 @@
+(0, 0) tri products {1} hex products {-1} loop products [1, 1] loops [32, 32]
+(0, 1) tri products {1} hex products {-1} loop products [1, -1] loops [32, 32]
+(1, 0) tri products {1} hex products {-1} loop products [-1, 1] loops [32, 32]
+(1, 1) tri products {1} hex products {-1} loop products [-1, -1] loops [32, 32]

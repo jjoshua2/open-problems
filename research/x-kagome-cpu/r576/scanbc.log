@@ -1,0 +1,4 @@
+bc 00 gap 0.006453 E_fs/site -0.442640 near0 6
+bc 01 gap 0.013881 E_fs/site -0.442673 near0 6
+bc 10 gap 0.048868 E_fs/site -0.442749 near0 7
+bc 11 gap 0.048796 E_fs/site -0.442725 near0 8

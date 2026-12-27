@@ -1,0 +1,13 @@
+import sys, time, json, numpy as np, pair, cell576
+bc = sys.argv[1]; seed = int(sys.argv[2])
+t0 = time.time()
+c = cell576.load(bc)
+x = np.load(f"start_{bc}_s{seed}.npy")
+x, o, a, xs = c.run(x, pair.HOST, 21 + seed, 8, 40, 2, 0, mode=0)
+m = float(o[..., 0].mean()); q = 1.5 * float(np.median(o[..., 1]))
+mu, se = pair.mean_se(o[..., 0] / c.N)
+print(bc, "seed", seed, "host", mu, se, "m", m, "q", q, "n", o[..., 0].size, "acc", a.mean(), time.time() - t0, flush=True)
+print("chain", np.round(o[..., 0].mean(1) / c.N, 6), flush=True)
+json.dump(dict(m=m, q=q), open(f"scan_{bc}_s{seed}.json", "w"))
+np.save(f"hoststart_{bc}_s{seed}.npy", x)
+np.savez(f"host_{bc}_s{seed}.npz", e=o[..., 0] / c.N, xs=xs)

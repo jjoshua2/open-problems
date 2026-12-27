@@ -1,0 +1,2 @@
+bc 00 loops [32, 32] tri 384 hex 192 gap 0.006453 E_fs/site -0.442640 zero-modes 0
+bc 01 loops [32, 32] tri 384 hex 192 gap 0.013881 E_fs/site -0.442673 zero-modes 0

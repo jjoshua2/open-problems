@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/workspace/hubbard/verifier-rs26/op_verify.py", line 569, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/workspace/hubbard/verifier-rs26/op_verify.py", line 544, in main
+    card = SC.evaluate(inst, model, variables, seed=a.seed, max_hours=a.max_hours, kernel=kernel,
+                       chunk_size=a.chunk_size, state_id=str(pathlib.Path(a.params or a.state)),
+                       min_samples=a.min_samples, sigma_target=a.sigma_target, second=a.second,
+                       spin_burn=a.spin_burn, spin_chains=a.spin_chains, spin_batch=a.spin_batch)
+  File "/workspace/hubbard/verifier-rs26/qrec_verify/score.py", line 644, in evaluate
+    system = system or Hm.build(inst)
+                       ~~~~~~~~^^^^^^
+  File "/workspace/hubbard/verifier-rs26/qrec_verify/hamiltonians.py", line 503, in build
+    sl = spin_lattice(inst, overrides)
+  File "/workspace/hubbard/verifier-rs26/qrec_verify/hamiltonians.py", line 315, in spin_lattice
+    kind, ext = I.frustrated_dims(inst)
+                ~~~~~~~~~~~~~~~~~^^^^^^
+  File "/workspace/hubbard/verifier-rs26/qrec_verify/instance.py", line 132, in frustrated_dims
+    raise ValueError(f"unsupported cluster: lattice {lat}, {n} sites")
+ValueError: unsupported cluster: lattice kagome-2r3x2r3-4x4, 576 sites
