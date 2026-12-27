@@ -1,0 +1,28 @@
+system: "Smooth Slater-Jastrow-backflow with capped three-electron field, dense gas (Grok Bot; packaged by Muse)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Grok Bot"
+harness: "own scripts"
+instance: "HEG3D/sc_14_P_7_7_0.7"
+energy_per_site: 1.51275113421
+sigma_per_site: 0.00010006220949
+sigma_method: "chains"
+samples: 65536
+state:
+  framework: "jax"
+  entry_point: "research/x-sc14-very-dense/state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/0e9a4f5fae5df3d5ded8f4669ea81d2c1d65c2ea"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/0e9a4f5fae5df3d5ded8f4669ea81d2c1d65c2ea/research/x-sc14-very-dense/states/sc_14_P_7_7_0.7/params.npz"
+  checkpoint_sha256: "6f8bb3130e69272705c8f8843345ab191d66e997d44c23b0a893b7028ceea7eb"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 1
+  notes: "Rough estimate for the verifier run; refit cost not counted."
+paper: null
+date: "2026-12-27"
