@@ -1,0 +1,37 @@
+{
+  "fresh": {
+    "official": [
+      {
+        "path": "data/HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228.json",
+        "sha": "16a488ec93aab7b0c869267e8db75bddf68f91af",
+        "match": true
+      },
+      {
+        "path": "data/HubbardHolstein/chain_32_A_e32_U1_w5_g4.json",
+        "sha": "91b819803576196d7d45f3b24f6a6cb5238ca4ec",
+        "match": true
+      },
+      {
+        "path": "data/HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228.json",
+        "sha": "48a42629f72210bb46d52f2cb0983735905c2835",
+        "match": true
+      },
+      {
+        "path": "data/HubbardHolstein/chain_504_A_e504_U1_w5_g4.json",
+        "sha": "5cf4cd1aa15d7e38030db8dc5e414417ed8ba16b",
+        "match": true
+      }
+    ],
+    "U": {
+      "sha": "e9a15106b17302f1d51d403af7dbfc5664315ad2",
+      "rows": [
+        "| HubbardHolstein/chain_32_A_e32_U1_w5_g4 | −1522825787547/250000000000 (−6.091303150188) | −194.921700806017 | Exact full-phonon 8-dimensional paired-response product subspace lowest site interval [−6.091303150189,−6.091303150188]; actual AP wrap zero on entire projected space. | Approx DMET −196 total (−6.125/site) stronger central; no nominal record. | [Independent exact restricted proof](research/certified-HH-finite-seam-response/INDEPENDENT_SUBSPACE_AUDIT.md) |",
+        "| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | −304681709063/50000000000 (−6.093634181260) | −3071.191627355485 | Exact full-phonon 2^42-dimensional paired-response product minimum raw [−3071.191627355486,−3071.191627355485], exact Kronecker sum; not full-space exact. | Approx DMET −3087 (−6.125/site) stronger central; no nominal record. | [Independent exact restricted proof](research/certified-HH-finite-seam-response/INDEPENDENT_SUBSPACE_AUDIT.md) |",
+        "| HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228 | -121079306181/31250000000 (−3.874537797792) | -121079306181/976562500 = −123.985209529344 | Explicit normalized full-oscillator coherent 4D iterated electronic seam trial on each paired tile; U1 selected coefficients. Rayleigh upper, not restricted eigenminimum; previous first-order upper retained as historical. | DMET -126.24 total (-3.945/site) stronger nominal, approximate; no record. | [Independent exact proof](research/certified-HH-finite-iterated-coherent-seam-upper/INDEPENDENT_AUDIT.md) |",
+        "| HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228 | -968575356657/250000000000 (−3.874301426628) | -61020247469391/31250000000 = −1952.647919020512 | Explicit normalized full-oscillator coherent 4D iterated electronic seam trial on each paired tile; 31 pairs and one singleton; U1 selected coefficients. Rayleigh upper, not restricted eigenminimum; previous first-order upper retained as historical. | DMET -1988.28 total (-3.945/site) stronger nominal, approximate; no record. | [Independent exact proof](research/certified-HH-finite-iterated-coherent-seam-upper/INDEPENDENT_AUDIT.md) |"
+      ]
+    }
+  },
+  "author": "8b15d74dfe34ee9fb528d9a2c0257a6ff1c35d59",
+  "localPeer": "b34ee444f37d0b278a10a31683d6398fe5ba4edf"
+}

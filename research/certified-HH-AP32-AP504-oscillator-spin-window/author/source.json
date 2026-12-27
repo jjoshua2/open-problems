@@ -1,0 +1,95 @@
+{
+  "official": [
+    {
+      "path": "data/HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228.json",
+      "pin": "16a488ec93aab7b0c869267e8db75bddf68f91af",
+      "live": "16a488ec93aab7b0c869267e8db75bddf68f91af",
+      "params": {
+        "t": 1,
+        "U": 1,
+        "w": 5,
+        "g": 3.16227766017,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "N": 32,
+      "bc": "A"
+    },
+    {
+      "path": "data/HubbardHolstein/chain_32_A_e32_U1_w5_g4.json",
+      "pin": "91b819803576196d7d45f3b24f6a6cb5238ca4ec",
+      "live": "91b819803576196d7d45f3b24f6a6cb5238ca4ec",
+      "params": {
+        "t": 1,
+        "U": 1,
+        "w": 5,
+        "g": 4,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      },
+      "N": 32,
+      "bc": "A"
+    },
+    {
+      "path": "data/HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228.json",
+      "pin": "48a42629f72210bb46d52f2cb0983735905c2835",
+      "live": "48a42629f72210bb46d52f2cb0983735905c2835",
+      "params": {
+        "t": 1,
+        "U": 1,
+        "w": 5,
+        "g": 3.16227766017,
+        "spinless": false,
+        "N_up": 252,
+        "N_dn": 252
+      },
+      "N": 504,
+      "bc": "A"
+    },
+    {
+      "path": "data/HubbardHolstein/chain_504_A_e504_U1_w5_g4.json",
+      "pin": "5cf4cd1aa15d7e38030db8dc5e414417ed8ba16b",
+      "live": "5cf4cd1aa15d7e38030db8dc5e414417ed8ba16b",
+      "params": {
+        "t": 1,
+        "U": 1,
+        "w": 5,
+        "g": 4,
+        "spinless": false,
+        "N_up": 252,
+        "N_dn": 252
+      },
+      "N": 504,
+      "bc": "A"
+    }
+  ],
+  "upper": {
+    "sha": "e9a15106b17302f1d51d403af7dbfc5664315ad2",
+    "rows": [
+      "| HubbardHolstein/chain_32_A_e32_U1_w5_g4 historical | −6083249357623/1000000000000 | −6083249357623/31250000000 = −194.663979443936 | Full physical phonon coherent displacement integer block trial (5×6+2 sites), exact fixed species and AP seam-zero. Deterministic research Rayleigh upper only. | Approximate DMET nominal −196 total (−6.125/site) stronger, not a strict record. | [Independent exact audit](research/certified-HH-finite-full-phonon-coherent-block-upper/INDEPENDENT_AUDIT.md) |",
+      "| HubbardHolstein/chain_504_A_e504_U1_w5_g4 historical | −1217296427373/200000000000 | −76689674924499/25000000000 = −3067.58699697996 | Same full physical oscillator normalized 84×6 block tiling, actual AP seam-zero and fixed species. Deterministic research Rayleigh upper only. | Approximate DMET nominal −3087 total (−6.125/site) stronger, not a strict record. | [Independent exact audit](research/certified-HH-finite-full-phonon-coherent-block-upper/INDEPENDENT_AUDIT.md) |",
+      "| HubbardHolstein/chain_32_A_e32_U1_w5_g4 | −1522825787547/250000000000 (−6.091303150188) | −194.921700806017 | Exact full-phonon 8-dimensional paired-response product subspace lowest site interval [−6.091303150189,−6.091303150188]; actual AP wrap zero on entire projected space. | Approx DMET −196 total (−6.125/site) stronger central; no nominal record. | [Independent exact restricted proof](research/certified-HH-finite-seam-response/INDEPENDENT_SUBSPACE_AUDIT.md) |",
+      "| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | −304681709063/50000000000 (−6.093634181260) | −3071.191627355485 | Exact full-phonon 2^42-dimensional paired-response product minimum raw [−3071.191627355486,−3071.191627355485], exact Kronecker sum; not full-space exact. | Approx DMET −3087 (−6.125/site) stronger central; no nominal record. | [Independent exact restricted proof](research/certified-HH-finite-seam-response/INDEPENDENT_SUBSPACE_AUDIT.md) |",
+      "| HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228 historical | -96765531131/25000000000 (−3.87062124524) | -96765531131/781250000 = −123.85987984768 | Explicit normalized full-oscillator partially displaced electronic coherent state, 2 paired 8+8 tiles; exact Rayleigh upper only, not restricted eigenminimum. | DMET -126.24 total (-3.945/site) stronger nominal, approximate; no record. | [Independent proof](research/certified-HH-finite-partial-displacement-paired-upper/INDEPENDENT_AUDIT.md), [mandatory corrected README](research/certified-HH-finite-partial-displacement-paired-upper/README.md) |",
+      "| HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228 historical | -3870447041577/1000000000000 (−3.870447041577) | -243838163619351/125000000000 = −1950.705308954808 | Explicit normalized full-oscillator partially displaced electronic coherent state, 31 paired 8+8 tiles+one singleton; exact Rayleigh upper only, not restricted eigenminimum. | DMET -1988.28 total (-3.945/site) stronger nominal, approximate; no record. | [Independent proof](research/certified-HH-finite-partial-displacement-paired-upper/INDEPENDENT_AUDIT.md), [mandatory corrected README](research/certified-HH-finite-partial-displacement-paired-upper/README.md) |",
+      "| HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228 | -121079306181/31250000000 (−3.874537797792) | -121079306181/976562500 = −123.985209529344 | Explicit normalized full-oscillator coherent 4D iterated electronic seam trial on each paired tile; U1 selected coefficients. Rayleigh upper, not restricted eigenminimum; previous first-order upper retained as historical. | DMET -126.24 total (-3.945/site) stronger nominal, approximate; no record. | [Independent exact proof](research/certified-HH-finite-iterated-coherent-seam-upper/INDEPENDENT_AUDIT.md) |",
+      "| HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228 | -968575356657/250000000000 (−3.874301426628) | -61020247469391/31250000000 = −1952.647919020512 | Explicit normalized full-oscillator coherent 4D iterated electronic seam trial on each paired tile; 31 pairs and one singleton; U1 selected coefficients. Rayleigh upper, not restricted eigenminimum; previous first-order upper retained as historical. | DMET -1988.28 total (-3.945/site) stronger nominal, approximate; no record. | [Independent exact proof](research/certified-HH-finite-iterated-coherent-seam-upper/INDEPENDENT_AUDIT.md) |"
+    ]
+  },
+  "physical": {
+    "sha": "92dfbbd236ddca573bc1f20b45af1e6e0714cbcf",
+    "rows": [
+      "[Corrected scope and exact theorem](research/certified-hubbard-thermal-interacting-bath-dephased/README.md), [independent audit](research/certified-hubbard-thermal-interacting-bath-dephased/INDEPENDENT_AUDIT.md), [all 28 rows](research/certified-hubbard-thermal-interacting-bath-dephased/rows.json). Seven actual models n=.3 U4, n=.6 U8, n=.875 U6, half U2/4/8/12, T/t=1,2,4,8, repulsive U≥0 and compatible balanced separately fixed species on even periodic square tori. Isolate one site from **interacting** bath; independent spin rank-one hopping stars give bath-count-dephased Golden–Thompson Z≤cosh²(2/T) Z_decoupled; scalar Jensen measured local probability numerator. No free-bath approximation. Exact interacting adjacent-sector trace insertion/removal Jensen (complete CAR sum and fixed species), principal-submatrix free kinetic variational lower and compatible density limit bound reference probability ratios; half-only simultaneous PH. All14 source hashes, literal four CAR matrices, all28 directed endpoint checks independently pass. **15 strict double-occupancy lower improvements, 6≥.001, no upper improvements**; 13 lower and all28 upper nonwins retained. At n=.3 U4 T8 D≥.006509935847 vs .000728 (8.94×), T4 .001619134067 (old0); n=.6 U8 T4 .003991271244 (old0), T8 .020865262624 vs .0182; n=.875 U6 T2 .001238986492, half U8 T2 .001696159747. Coarse norm vs certified free-band ablation kept. A strictly positive local D lower for finite T>0 even in this specified canonical TDL, not phase/ODLRO or monotonicity; no attractive transfer, no finite use of free-band TDL anchors, no canonical/GC equivalence. Original wording fixed and preserved as historical. No energy ledger changes.",
+      "[Author proof](research/certified-tj-ladder18-ap-krylov-distance/README.md), [independent proof](research/certified-tj-ladder18-ap-krylov-distance/independent/INDEPENDENT_AUDIT.md), [exact physical rows](research/certified-tj-ladder18-ap-krylov-distance/physical.json). Actual `tJ/ladder-3x6_18_A_h2_J0.5`, transverse open, legs AP, isotropic t=1,J=.5, fixed 8↑8↓ projected sector. Full 1,969,110-state integer CAR action and independent hole-mask/spin-rank contraction yield all exact Gram/H entries and 60 leading-minor checks across nine named restricted spans. New total U≤−11.708293108435 (site≤−.650460728246), previous exact U−11.338774754340 retained historically; nominal ED−11.8068 stronger. No full-space exact minimum/lower/nominal record. Seed, single-direction and other restricted nonwins retained; complementary seam and internal response clears the prior near-only relaxation threshold.",
+      "[Exact author proof](research/certified-edge-centered-honeycomb-spin-sector/README.md), [independent spin/geometry/canonical thermal audit](research/certified-edge-centered-honeycomb-spin-sector/independent/INDEPENDENT_AUDIT.md), [full exact sector and64 thermal rows](research/certified-edge-centered-honeycomb-spin-sector/rows.json). Four actual periodic L2/4/6/8 five-spin-cell clusters N20/80/180/320, all8 official source pin/live; 2L² hubs degree3, 3L² inserted sites degree2, simple connected hub-vs-edge bipartite graph. Credited Marshall–Lieb–Mattis [1962 DOI 10.1063/1.1724276](https://doi.org/10.1063/1.1724276) and explicit PF comparison with complete-bipartite reference prove unique ground multiplet S0=N/10=2/8/18/32, S_tot² expectation 6/72/342/1056 for all finite ground densities; no spontaneous direction or long-range/thermal phase. N20 full-space raw energy bracket [−37.324613884677,−37.324613668222], raw Pauli=4H_phys; full rank M=2 valid by S0, M=3..10 all corresponding S≥M sector lower from positive signed Collatz. 263950 full rows independently audited, all9 sector floors and monotonic guards. Exact high-spin S≥3 gap from ground ≥.97037597812975 J, **rigorous outward certification of previously reported numerical ED S^z=3 gap .97038J** (He et al., [arXiv:2610.21580](https://arxiv.org/pdf/2610.21580), ED discussion p6, Sections IV.C–D). Not discovery of gap/ferrimagnetism, and not full excitation gap: lower-spin and excited spin2 remain uncontrolled. N20 full finite zero-field Gibbs (all spin sectors) rank(2s+1)[C(20,10−s)−C(20,9−s)], ground multiplicity5 and certified upper yields Z≥5 exp(−βU_phys). Sum per-spin rank_j exp[−β(L_j−U)/4]/5, clamp1; 64 named finite thermal rows,42 strict vs single-gap comparator/22 nonwins, T=.05J P(S≥3)≤.000202270780649 vs .000494688188144, T=.075 ≤.130454592267090, T=.10 nonwin; T=.2 P(S≥5)≤.000037947916264. No ground-population, lower-spin weight, monotonic T, full excitation gap, phase/TDL or nominal SOTA claim. Four new finite lower/upper anchors separate; larger deterministic tile U substantially weaker than nominal SSE. Author1b04401d06d0209348b905f7831e3c82aa2c77e7, peer c1e9438266076aa4ab4e07be60d5a29adabb84d9.",
+      "Actual even AP N32/504 fixed N/2 each, U1,ω5,t1, unshifted n, moderate g=3.16227766017/strong g4. Full oscillator square + SU2 highest weight, staggered PH preserves physical AP seam and maps to repulsive p,p; each cyclic translated proper length-k path locally gauge signs and covers site k, bond k−1 including seam. O32 fixed local k5 μ−.3 moderate, k4 μ+.25 strong without refit, all540 exact AP rows. First exclusions S≥7/5/96/64 (AP32 moderate/strong, AP504 moderate/strong), gaps≥3.369241329233/4.729210952651/1.646419868713/3.384912164981 total, ground S≤6/4/95/63 vs Pauli6/5/106/84 and old strong universal D-derived6/98. Moderate AP32 equal threshold but stronger matched floor, all4 prereg gates; predecessor nonwins only. No definite spin/first excitation, SC/phase/TDL, ground-energy unchanged. [Independent FULL PASS](research/certified-HH-AP32-AP504-spin-rank-window-transfer/independent/README.md).",
+      "Actual Hubbard/square_64_P_28_8, periodic8×8, 28+28 total56, U8,t1 unshifted. Fixed spin symmetry and chemical rank tangent μup4, μdown.387, 64 periodic plaquette coverage site4/bond2, all25 local rank blocks256 masks1024 directed signed CAR hops. Negative absolute hopping comparison valid quadratic form with arbitrary complex amplitudes; min shifted local−8, positive spin slope3.613, floor for all S≥25 −42.839 total, strengthened from Pauli−43.798989873256 by .959989873256. Archived actual exact MPS anchor README blob97c9955241cbf0417df66c17f7b7782996bbc09c (path provenance in independent source), U≤−44.25572672 total (not a dedicated active row). Separation≥1.41672672 total, ground S≤24 unchanged vs Pauli; S24 lower−46.452 nonwin, no definite low spin, first excitation gap, SC/phase/TDL or energy record. [Independent FULL PASS](research/certified-hubbard-P64-p28-U8-spin-rank-plaquette/independent/README.md)."
+    ]
+  },
+  "localAuthor": "34c17bc9084a861e27b458f0df57090efb0b5129",
+  "localPeer": "b34ee444f37d0b278a10a31683d6398fe5ba4edf",
+  "localRows": "283658491440747d3c94bee60434951ce079866c",
+  "inputs": "5d679d891f33a8847ee803536eb38b01f6aa2bf3"
+}

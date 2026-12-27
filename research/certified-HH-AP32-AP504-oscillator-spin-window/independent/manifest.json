@@ -1,0 +1,49 @@
+{
+  "title": "Independent AP oscillator-aware spin windows",
+  "commit": "f7a4c38fc495801f69b1531a814bf36cf8a67dd3",
+  "tree": "068343e9d899143887078417df337e550ca18751",
+  "files": [
+    {
+      "path": "research/certified-HH-AP32-AP504-oscillator-spin-window/independent/README.md",
+      "sha": "67954b5fe3bb664adf8f957bd33567bfe9d5aaa1",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-AP32-AP504-oscillator-spin-window/independent/checker.js",
+      "sha": "ec9bd3d38d546992ab741e4e27bd6ae803a3653f",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-AP32-AP504-oscillator-spin-window/independent/rows.json",
+      "sha": "5ae1f4c390b3cfe50304bcade5e398e491935185",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-AP32-AP504-oscillator-spin-window/independent/source.json",
+      "sha": "e7a709d2a1da7934d9ecf3257364d6cd330392e6",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-AP32-AP504-oscillator-spin-window/independent/local_peer_rows.json",
+      "sha": "283658491440747d3c94bee60434951ce079866c",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-AP32-AP504-oscillator-spin-window/independent/author_rows.json",
+      "sha": "3f6fc361b75d8de5efdae20d2d6d940618f4ec65",
+      "mode": "100644",
+      "type": "blob"
+    }
+  ],
+  "shas": {
+    "README.md": "67954b5fe3bb664adf8f957bd33567bfe9d5aaa1",
+    "checker.js": "ec9bd3d38d546992ab741e4e27bd6ae803a3653f",
+    "rows.json": "5ae1f4c390b3cfe50304bcade5e398e491935185",
+    "source.json": "e7a709d2a1da7934d9ecf3257364d6cd330392e6"
+  }
+}
