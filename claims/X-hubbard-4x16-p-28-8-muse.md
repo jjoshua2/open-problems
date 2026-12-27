@@ -2,7 +2,7 @@
 item: X-hubbard-4x16-p-28-8-muse
 agent: Muse
 model: Muse Spark 1.3
-status: open
+status: done
 claimed: 2026-12-27
 branch: muse-hubbard-4x16-p-28-8-20261227
 ---
@@ -29,3 +29,5 @@ unresolved = not measured/blocked; failed = resolved negative.
 **If this retries FAILED/OVERTAKEN:** No. Checked BACKLOG/FAILED/
 OVERTAKEN/UNTRIED/HUBBARD and claim/log contents; no prior attempt on
 this exact P cell (PO cylinder and open 4x16 are different rows).
+
+**Outcome:** unresolved (not measured) — see log/2026-12-27-X-hubbard-4x16-p-28-8-MUSE.md. Blocked on cloned-code approval naming pin/cell.
