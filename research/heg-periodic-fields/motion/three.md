@@ -72,3 +72,12 @@ The ordinary direct summaries compare two scales on all draws. To see whether th
 source motion/env.sh
 research_cpu motion/stepcheck.py
 ~~~
+
+**Result.** [Step replay](data/stepPool.json) recovered all four unsplit jobs to the last recorded digit for every checked summary. All figures below are signed savings in µHa/e, at equal final twists.
+
+| Phase | .112 | .143 | Small minus large | Largest block SE for difference |
+|---|---:|---:|---:|---:|
+| Fluid | .252 ± .019 | .241 ± .027 | +.011 ± .033 | .031 |
+| Crystal | .206 ± .044 | .328 ± .038 | −.122 ± .058 | .068 |
+
+Both scales favor the full update. The crystal contrast is 2.10 chain errors and 1.79 maximum block errors. It has the same sign at both twists. For the increment over the scalar trial, the corresponding differences are +.001 ± .032 and −.135 ± .056. These post-hoc splits use only six chains per side per scale. The latter result warrants a matched replication before assigning a precise energy advantage to the change beyond the scalar. At small step, the fluid balance for Flex is +13.01 with descriptive SE 3.82. The fluid flagged kinetic residuals at [10](data/stepGt10.json) and [11](data/stepGt11.json) in different subsets. One crystal subset at [10](data/stepCt10.json) flagged a start split on the scalar gain. See also [crystal 11](data/stepCt11.json). This analysis used 485 seconds on four CPU threads with no new samples.

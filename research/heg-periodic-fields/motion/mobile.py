@@ -96,6 +96,8 @@ def report(y,n,r,seconds):
 def mobile(cfg, cached):
     n,r,t,m,count = (cfg[k] for k in ("n","rs","tw","chains","count"))
     name = f"mobile{n}r{r}b{cfg['rep']}t1{t}x{count}"
+    if cfg.get("paired"):
+        name = f"paired{cfg['seed']}b{cfg['burn']}"+name
     path = WORK/(name+".npz")
     s = Gas(n,t,"gasP",cfg["fit"],r)
     if cached or path.exists():

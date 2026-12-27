@@ -46,3 +46,5 @@ The separate 128 Refit partition gives E = −30956.363 ± .092 and B = +3.16 ±
 * Mobile E was −30969.137 ± .212 µHa/e. It differed from original by −.254 ± .243 and from guide by −.638 ± .277 (maximum block SE .310). Direct B was −1.62, descriptive only. The energy lag factors were 2.18–2.22, 133–166 effective draws per second, and the four jobs took 605 s at peak RSS 149,316 KiB.
 
 The test weakens the apparent agreement of the pilot. There are still few events. The difference could come from either sampler or finite sampling. Do not select the lowest arm as a variational improvement. Next, repeat **both** proposals independently with longer warm-up, compare the same bounded thresholds at each twist and preselect the number of chains. Keep the original 128 test distinct. Its improved visits also need independent confirmation.
+
+The [paired follow-up](tailpair.md) gives exact seeds and commands to run both arms on new chains with three times the earlier warm-up, at the two sizes above and on the altered Flex 128 determinant.

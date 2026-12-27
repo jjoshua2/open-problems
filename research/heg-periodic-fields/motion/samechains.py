@@ -11,6 +11,23 @@ from statistics import fmean
 import flex_result as fr
 
 
+def verify_json(archive, computed, path="root"):
+    """Permit only rounding in float reductions. Keep metadata and types exact."""
+    assert type(archive) is type(computed), path
+    if isinstance(archive, dict):
+        assert archive.keys() == computed.keys(), path
+        for key, val in archive.items():
+            verify_json(val, computed[key], f"{path}.{key}")
+    elif isinstance(archive, list):
+        assert len(archive) == len(computed), path
+        for i, (left, right) in enumerate(zip(archive, computed)):
+            verify_json(left, right, f"{path}[{i}]")
+    elif isinstance(archive, float):
+        assert abs(archive-computed) < 5.e-10, (path, archive, computed)
+    else:
+        assert archive == computed, (path, archive, computed)
+
+
 def cov(a, b):
     """One independent stratum, same leave-one-chain-out order in both lists."""
     n = len(a)
@@ -101,7 +118,7 @@ def build(with_mala=True):
     check()
     direct, _, bridge, info = fr.audit(include_mala=with_mala)
     original = fr.read("flex_result")
-    assert original == fr.digest_results()
+    verify_json(original, fr.digest_results())
     groups = dict(HMC=fr.PAIRS)
     if with_mala:
         groups.update(MALA=[(2,0),(2,1)], all=fr.PAIRS+[(2,0),(2,1)])
@@ -150,7 +167,7 @@ def main():
         for f, b in v.items():
             print(g, f, {k: [round(z,4) for z in row["gap"]] for k,row in b["both"].items()})
     if args.check:
-        assert fr.read("samechains") == result
+        verify_json(fr.read("samechains"), result)
     elif not args.hmc_only:
         with (fr.OUT/"samechains.json").open("x") as fp:
             json.dump(result, fp, indent=1, allow_nan=False)

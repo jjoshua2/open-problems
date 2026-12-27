@@ -45,12 +45,16 @@ def direct(n, r, t, model, sha, stage):
     return measure(s, name, cfg, x, y, old, True)
 
 
-def guide(n, r, t, model, sha, rep, count, cached):
+def guide(n, r, t, model, sha, rep, count, cached, *, burn=1376, paired_seed=None):
     # Same settings and streams as umbrella.run(..., fit=model, rep=rep).
     seed = 1650000 + 10000*rep + 2000*(n == 128) + 200*(r-30) + 100*t
-    sampler = dict(chains=12, count=count, burn=1376, steps=6, step=.096 if n == 64 else .081)
+    if paired_seed is not None:
+        seed = paired_seed
+    sampler = dict(chains=12, count=count, burn=burn, steps=6, step=.096 if n == 64 else .081)
     cfg = dict(n=n, rs=r, tw=t, fit=model, sha=sha, seed=seed, rep=rep, c=3*n, **sampler)
     name = f"guide{model}t1{t}s{rep}x{count}"
+    if paired_seed is not None:
+        name = f"paired{seed}b{burn}"+name
     path = WORK / (name + ".npz")
     s = Gas(n, t, "gasP", model, r)
     if path.exists() or cached:
@@ -77,7 +81,8 @@ def guide(n, r, t, model, sha, rep, count, cached):
 
 def measure(s, name, cfg, x, y, old, is_direct):
     n, r, count = cfg["n"], cfg["rs"], cfg["count"]
-    assert x.shape == (12,count,n,2) and y.shape == (12,count,8 if is_direct else 7)
+    width = 4 if cfg.get("target") == "direct" else 8
+    assert x.shape == (12,count,n,2) and y.shape == (12,count,width if is_direct else 7)
     assert x.dtype == y.dtype == np.float64 and np.isfinite(y).all()
     motion = _motion(x, name)
     assert motion == old["motion"] and motion["minFrequency"] > .3 and old["reversal"] < 1.e-6
