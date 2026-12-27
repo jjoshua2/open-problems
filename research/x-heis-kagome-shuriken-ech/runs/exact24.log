@@ -1,0 +1,8 @@
+N 24 verifier bonds 48 ours 48 equal True
+dim 2704156
+built 25.6
+max |E_L diff| host 159.0599625895618
+switched t=0.2 max |E_L diff| dressed 74.41884144422129 F range -27.372667738645283 168.13124505594334
+lanczos t=0.2 max |E_L diff| dressed 74.4175701758715 F range -27.372667738645283 168.13124505594334
+exact GS total S.S -10.75989724808409 per site -0.44832905200350376
+peak RSS MB 3809.703125 time 653.9
