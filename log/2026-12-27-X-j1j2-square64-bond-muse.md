@@ -48,3 +48,42 @@ alone took 60–100 min on 4 threads per 8x8 cell, this VM ~1.5 CPU):
    (disclose).
 4. If lower: NEW PR per cell only, disclose Claude-origin state/method +
    Muse preparation at owner direction, old PRs #228/#226/#473 untouched.
+
+## Approved run result (2026-12-27, Muse / Muse Spark 1.3) — unresolved
+
+Mark approved verbatim: "Approve cloned-code run: claude-cylinder-dmrg-20261224
+@7924f36 cylinder-dmrg/master8.sh J2=0.8 grow/alloc/export + verifier
+mps-score --variance no". master8.sh is not in the pinned tree; ran the
+pinned pipeline (cyl.py run / spec.py / alloc.py / cyl.py export / build.py)
+fresh in snake order (Q-19 seed states under /mnt/project-files not on this
+VM), block2 0.5.4.
+
+J2=0.8 growth (S.S per site): 400n x4 -> -0.504217713, 700 -> -0.504948193,
+1000 -> -0.505363367, 1100 -> -0.505473757. alloc.py at 1,945 Tflop target
+keeps all 1,100 multiplets (dropped 0, chi_max 4,816, cost 1,893 Tflop <
+2,000 limit). Export final sweeps (SW2=1, SW=1; first attempt died in a VM
+restart, rerun): two-site -129.4047246009113, one-site
+-129.4050968610488 total, i.e. -0.5054886596134619/site by block2 exact
+expectation — 27.2 µ/site below #228 (-0.5054614099), above the 1e-5/site
+stop gate. This is NOT a verifier energy and no win is claimed from it.
+
+Checkpoint built: J1J2-square_64_O_0.8-D1100.h5, 1,337,806,652 bytes,
+largest bond 4,804, sha256
+912d8e87a7c31ee718ccd76fc0783e4d8b33c85e47c785bf4412ecea1fd182aa, uploaded to
+https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-cylinder-dmrg/J1J2-square_64_O_0.8-D1100.h5
+(release digest matches).
+
+Blocker: unmodified verifier v1.14.3 `mps-score --seed 1 --variance no`
+OOM-killed on this 8 GB VM: "[mps] ... chi_max 4804; <H> needs 1.88e+03
+Tflop, 14.5 GB" (peak environment pair alone ~10.7 GB). #228's own run used
+a 16 GB machine, 100 min on 4 threads. No PR opened; #228/#226/#473
+untouched; J2=0.5/0.2 not started (same mps-score memory wall, and the
+J2=0.8 verifier gate is unmeasured).
+
+Exact retry: on a >=16 GB host, download the checkpoint above (verify
+sha256), run unmodified verifier v1.14.3 `op_verify.py mps-score
+--instance-file square_64_O_0.8.json --mps J1J2-square_64_O_0.8-D1100.h5
+--seed 1 --variance no`. If qualified (expect warn, sampling skipped) and
+below #228, open a NEW PR only, disclosing Claude-origin method/code
+(claude-cylinder-dmrg-20261224 @7924f36) + Muse preparation at owner
+direction. Then J2=0.5/0.2 same pipeline if worthwhile.
