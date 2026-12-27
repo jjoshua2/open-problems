@@ -1,0 +1,12 @@
+{
+  "title": "TFIsing independent exact row/parent-gap/small-Temple audit PASS (method only)",
+  "authors": [
+    "68ef8acba29a6406d5df303392304a87950cdd93",
+    "c06c7e31052d54255de2df65e2c4bacb2960e2fd",
+    "e7276306e6dd9afc68c8970bb2f43ac627e48a79"
+  ],
+  "README": "b8262e81eef5ea7c916de89e805be1d814092397",
+  "code": "c7d22e0e07b526c0b53ce6cf6293aafbf14c83bc",
+  "rows": "d75f1072cee5a96f81ae65d43c04b4b7c91c6565",
+  "source": "a106da087938674bed221bcb491dffaa8cdae0a8"
+}

@@ -1,0 +1,26 @@
+{
+  "title": "O121 direct Collatz orders4/5/6 exact obstruction and reweight nonwin",
+  "refs": {
+    "rowChecker": "c66d93985944efa9227d9f143af9e305b3ca4386",
+    "pats4": "c672483e48dd54ddb83d7380a31383e35ed85486",
+    "pats56": "62c52ecdd5f45714d3f913fdf885f1423e1b61f8",
+    "search56": "e7544bbb9d588ff7e1634f0e9fd4fd9f8eef621d",
+    "exact56": "66d6405af3af89b2bec513bba4aacdc0742e8431",
+    "smallMin": "d2c3fbb8886d95e5914b39557b3684dde5ee0855",
+    "parentGap": "21ab755c4ecd4cd6d9f39fb1493e252e00fec9c7",
+    "reweightScreen": "d1d0ad11544a607e8a1d8651e986b77f68fc53d9",
+    "reweightCode": "40185b7581389ab46b70374055ef30105a25158b",
+    "reweightSmall": "a9c0f96875bcd944f9414514ed403f39d7f703c6",
+    "residualNumeric": "cac12a8334628f854851f7410c1478da2ec52618",
+    "lowerRows": "e5a9b809924cec665292406c64abb2992ecec541",
+    "exact4": "2d0374cd3cdc590548af137906ca99721f72ad9d",
+    "conditionalCode": "6bace0b6991f255246ab3e6617f9c8ef38691a1a",
+    "conditionalSmall": "973e2f3e0597696af28b532448179bf2864aab98",
+    "K56meta": "5289d7a1e2c0da2940b6c58bf5c95e5921e1f252",
+    "K56": "3c2744c200fea317bd59045a5f26f8fed682fede",
+    "readme": "87e83c0366877b12e80dfd510ef01f3fea75ef27"
+  },
+  "prereg": "7f96008f6e7bd815aa82a93018b20992ba6214dd",
+  "prior": "4b27823ea88baa12bda29433765d5db4e0170106",
+  "status": "scoped exact counterexamples and local PSD method nonwin; no actual lower or physical gap"
+}

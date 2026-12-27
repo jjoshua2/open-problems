@@ -1,0 +1,14 @@
+{
+  "title": "Small exact parent-gap Temple comparison and actual missing pole",
+  "refs": {
+    "momCode": "62ffb6bd6743b418c720b974e34c5062e6535b4c",
+    "momSmall": "920527c67319cab67518fdcfd815d49e46a14e1b",
+    "actualMissing": "814680bff3d01c599892d63c8eea84c1a5a0266f",
+    "baseRow": "c66d93985944efa9227d9f143af9e305b3ca4386",
+    "recurrence": "d657b39924ea684ac236437c795efa8a5076db48",
+    "parent": "c06c7e31052d54255de2df65e2c4bacb2960e2fd",
+    "obstruction": "68ef8acba29a6406d5df303392304a87950cdd93",
+    "readme": "7a25127a88dbe7a3c45020b9647eb8f240ec6038"
+  },
+  "status": "small exact valid but weaker actual calibration; O121 conditional nonwin no new lower/physical gap"
+}

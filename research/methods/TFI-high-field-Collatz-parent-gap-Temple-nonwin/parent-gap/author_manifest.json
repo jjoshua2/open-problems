@@ -1,0 +1,9 @@
+{
+  "title": "Exact Dobrushin gap for O121 parent Hamiltonian only",
+  "readme": "953c43d2fc72587d6c79ac99d629439223efc151",
+  "rows": "21ab755c4ecd4cd6d9f39fb1493e252e00fec9c7",
+  "coefficients": "3c2744c200fea317bd59045a5f26f8fed682fede",
+  "recurrence": "d657b39924ea684ac236437c795efa8a5076db48",
+  "obstruction": "68ef8acba29a6406d5df303392304a87950cdd93",
+  "status": "parent H gap only; no physical gap/lower; independent review pending"
+}

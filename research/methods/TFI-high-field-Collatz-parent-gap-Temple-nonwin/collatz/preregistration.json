@@ -1,0 +1,9 @@
+{
+  "title": "High-field Collatz log-series cancellation lower screen",
+  "prior": "4b27823ea88baa12bda29433765d5db4e0170106",
+  "sources": [
+    "b639c373edcddfd66c67e82d04a02e5f3413774a",
+    "bb3dea3de1e1cd186aa0b25ae1dcc0061ee15191"
+  ],
+  "plan": "Use full finite-graph rational K_n, not sparse profile, positive q=expΣ K(t) z_A. Collatz min local E/h; compute exact polynomial of exp local in t through M≥4, combine global Walsh coefficients (orders≤4 cancel), bound remainder using scalar positive majorant a_n=2 sum|k_n| and rigorous exponential upper minus exact retained majorant. Lower via constant−global ℓ1−tail; test exact small L3/L4 known ED and numeric actual L11 h4/h3.5 vs active L. If weak, examine extending K to5/6 or cluster grouping/min-plus, only bounded. No asymptotic-only claim. No VM."
+}

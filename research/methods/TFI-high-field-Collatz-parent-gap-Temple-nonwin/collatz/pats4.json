@@ -1,0 +1,102 @@
+[
+  {
+    "h": 4,
+    "min": [
+      {
+        "name": "all",
+        "E": -4.122940320883501,
+        "mask": "0"
+      },
+      {
+        "name": "random4",
+        "E": -4.122271880192292,
+        "mask": "d95b6a5f9b36d6dfaf9fe38a8bc545"
+      },
+      {
+        "name": "random14",
+        "E": -4.121371586129989,
+        "mask": "a64a268968ad81a424e640da35814"
+      },
+      {
+        "name": "random9",
+        "E": -4.121333589818437,
+        "mask": "79ce596aeefca656b174ca26b024a4"
+      },
+      {
+        "name": "random23",
+        "E": -4.121317426031392,
+        "mask": "1375e3dae3f34acdeaef3acb84d05f6"
+      },
+      {
+        "name": "random8",
+        "E": -4.12111750161557,
+        "mask": "144c25ec704562374cc02a529a1490"
+      },
+      {
+        "name": "random27",
+        "E": -4.121084029163728,
+        "mask": "77bef7467772caaa9dc9b813f01081"
+      },
+      {
+        "name": "random28",
+        "E": -4.120990595405721,
+        "mask": "15f0e8c4cfd1b85f75a7a429e99d88d"
+      }
+    ],
+    "max": {
+      "name": "checker",
+      "E": -4.114598525033151,
+      "mask": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  },
+  {
+    "h": 3.5,
+    "min": [
+      {
+        "name": "all",
+        "E": -3.6441875826977745,
+        "mask": "0"
+      },
+      {
+        "name": "random4",
+        "E": -3.643613740773308,
+        "mask": "d95b6a5f9b36d6dfaf9fe38a8bc545"
+      },
+      {
+        "name": "random14",
+        "E": -3.6420057714623564,
+        "mask": "a64a268968ad81a424e640da35814"
+      },
+      {
+        "name": "random23",
+        "E": -3.6419883695038178,
+        "mask": "1375e3dae3f34acdeaef3acb84d05f6"
+      },
+      {
+        "name": "random9",
+        "E": -3.641929904373702,
+        "mask": "79ce596aeefca656b174ca26b024a4"
+      },
+      {
+        "name": "random8",
+        "E": -3.641576059861456,
+        "mask": "144c25ec704562374cc02a529a1490"
+      },
+      {
+        "name": "random27",
+        "E": -3.641501051122013,
+        "mask": "77bef7467772caaa9dc9b813f01081"
+      },
+      {
+        "name": "random22",
+        "E": -3.6413214168202637,
+        "mask": "ca9fb21dad5ad7365c54609a00258b"
+      }
+    ],
+    "max": {
+      "name": "checker",
+      "E": -3.630059291083192,
+      "mask": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  }
+]

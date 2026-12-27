@@ -1,0 +1,212 @@
+{
+  "sources": [
+    {
+      "id": "square_121_O_4",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+      "params": {
+        "h": 4
+      },
+      "rows": [
+        {
+          "method": "full update",
+          "energy": -498.59744,
+          "sigma": null
+        },
+        {
+          "method": "full update",
+          "energy": -498.60591,
+          "sigma": null
+        },
+        {
+          "method": "full update",
+          "energy": -498.60591,
+          "sigma": null
+        }
+      ]
+    },
+    {
+      "id": "square_121_O_4",
+      "ref": "live",
+      "sha": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+      "params": {
+        "h": 4
+      },
+      "rows": [
+        {
+          "method": "full update",
+          "energy": -498.59744,
+          "sigma": null
+        },
+        {
+          "method": "full update",
+          "energy": -498.60591,
+          "sigma": null
+        },
+        {
+          "method": "full update",
+          "energy": -498.60591,
+          "sigma": null
+        }
+      ]
+    },
+    {
+      "id": "square_121_O_3.5",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "bb3dea3de1e1cd186aa0b25ae1fcc0061ee15191",
+      "params": {
+        "h": 3.5
+      },
+      "rows": [
+        {
+          "method": "full update",
+          "energy": -440.55737,
+          "sigma": null
+        },
+        {
+          "method": "full update",
+          "energy": -440.58036,
+          "sigma": null
+        },
+        {
+          "method": "full update",
+          "energy": -440.58036,
+          "sigma": null
+        }
+      ]
+    },
+    {
+      "id": "square_121_O_3.5",
+      "ref": "live",
+      "sha": "bb3dea3de1e1cd186aa0b25ae1fcc0061ee15191",
+      "params": {
+        "h": 3.5
+      },
+      "rows": [
+        {
+          "method": "full update",
+          "energy": -440.55737,
+          "sigma": null
+        },
+        {
+          "method": "full update",
+          "energy": -440.58036,
+          "sigma": null
+        },
+        {
+          "method": "full update",
+          "energy": -440.58036,
+          "sigma": null
+        }
+      ]
+    },
+    {
+      "id": "square_16_O_3.5",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "5a0f1defe06af42cd70c2ec5cd0ec597f0e4dfb0",
+      "params": {
+        "h": 3.5
+      },
+      "rows": [
+        {
+          "method": "ED",
+          "energy": -57.824369776403735,
+          "sigma": null
+        },
+        {
+          "method": "DMRG",
+          "energy": -57.82436977,
+          "sigma": null
+        }
+      ]
+    },
+    {
+      "id": "square_16_O_3.5",
+      "ref": "live",
+      "sha": "5a0f1defe06af42cd70c2ec5cd0ec597f0e4dfb0",
+      "params": {
+        "h": 3.5
+      },
+      "rows": [
+        {
+          "method": "ED",
+          "energy": -57.824369776403735,
+          "sigma": null
+        },
+        {
+          "method": "DMRG",
+          "energy": -57.82436977,
+          "sigma": null
+        }
+      ]
+    },
+    {
+      "id": "square_9_O_0.5",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "3b87064dbf71e31b37a46212adcd33c3615f1dd4",
+      "params": {
+        "h": 0.5
+      },
+      "rows": [
+        {
+          "method": "ED",
+          "energy": -12.44916,
+          "sigma": null
+        },
+        {
+          "method": "PT2",
+          "energy": -12.4479,
+          "sigma": null
+        }
+      ]
+    },
+    {
+      "id": "square_9_O_0.5",
+      "ref": "live",
+      "sha": "3b87064dbf71e31b37a46212adcd33c3615f1dd4",
+      "params": {
+        "h": 0.5
+      },
+      "rows": [
+        {
+          "method": "ED",
+          "energy": -12.44916,
+          "sigma": null
+        },
+        {
+          "method": "PT2",
+          "energy": -12.4479,
+          "sigma": null
+        }
+      ]
+    },
+    {
+      "id": "square_9_O_4",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "missing": true
+    },
+    {
+      "id": "square_9_O_4",
+      "ref": "live",
+      "missing": true
+    },
+    {
+      "id": "square_9_O_3.5",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "missing": true
+    },
+    {
+      "id": "square_9_O_3.5",
+      "ref": "live",
+      "missing": true
+    }
+  ],
+  "ledger": {
+    "sha": "99cd3cd13377037fa1084f9d3d47f678361f81b0",
+    "lines": [
+      "TFIsing/square_121_O_3.5,-36434911/10000000,-4408624231/10000000,-3.6434911,-440.8624231,121,\"TFIS-RPC, interior: 4 x 6 torus\",ready,\"TFIS-RPC — mirror argument, exact small cells and sums of squares for 24 transverse-field Ising squares (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",3181,2,f8781dbb4fc545c5ed709f4abe35d70cec50f630,https://github.com/jjoshua2/open-problems/blob/39f7d03d9bd4606404428347a587bd3d3f0eac4e/CERTIFIED_LOWER_BOUNDS.md#L3181",
+      "TFIsing/square_121_O_4,-1288079/312500,-155857559/312500,-4.1218528,-498.7441888,121,\"TFIS-RPC, interior: 4 x 6 torus\",ready,\"TFIS-RPC — mirror argument, exact small cells and sums of squares for 24 transverse-field Ising squares (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",3182,2,f8781dbb4fc545c5ed709f4abe35d70cec50f630,https://github.com/jjoshua2/open-problems/blob/39f7d03d9bd4606404428347a587bd3d3f0eac4e/CERTIFIED_LOWER_BOUNDS.md#L3182",
+      "TFIsing/square_16_O_3.5,-17912688906362801531645957865078752500692692853901/4956440054773564263643816310987795100153716794256,-17912688906362801531645957865078752500692692853901/309777503423347766477738519436737193759607299641,-3.614023111025227,-57.82436977640363,16,TFIS-TEMPLE,exact-reference calibration with independent integer audit,TFIS-TEMPLE — archived trial variances and even excitation bounds (2026-12-26 UTC),7710,3,f8781dbb4fc545c5ed709f4abe35d70cec50f630,https://github.com/jjoshua2/open-problems/blob/39f7d03d9bd4606404428347a587bd3d3f0eac4e/CERTIFIED_LOWER_BOUNDS.md#L7710"
+    ]
+  }
+}
