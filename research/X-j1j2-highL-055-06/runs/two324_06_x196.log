@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/workspace/x_j1j2_highL_055_06/work/research/X-j1j2-highL-055-06/code/two.py", line 5, in <module>
+    L, M, b, J = cells.cell(name); N = L * M; z = np.load(host); c = pair.Cell(N, b, J, z["f"]); x = np.concatenate([z["x"]] * (C // len(z["x"]) + 1))[:C]; nr = second.near(c, -1)
+                                                                                                                                ~~^^~~~~~~~~~~~~
+ZeroDivisionError: integer division or modulo by zero
+exit 1 peak_rss_kb 55452

@@ -1,0 +1,9 @@
+sq-18x18-0.6 324 sites 650 parameters {'init': 'bcs', 'sym': '1', 'steps': '120', 'S': '2000', 'seed': '1'}
+  step 10: E/N -0.46818  var/N 0.0122  acc 0.118  223 s
+  step 20: E/N -0.47114  var/N 0.0110  acc 0.117  425 s
+  step 30: E/N -0.47192  var/N 0.0146  acc 0.115  646 s
+  step 40: E/N -0.47208  var/N 0.0140  acc 0.116  865 s
+  step 50: E/N -0.47228  var/N 0.0130  acc 0.117  1151 s
+  step 60: E/N -0.47230  var/N 0.0129  acc 0.115  1452 s
+  step 70: E/N -0.47227  var/N 0.0131  acc 0.116  1711 s
+  step 80: E/N -0.47244  var/N 0.0121  acc 0.116  1960 s
