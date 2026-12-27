@@ -2918,3 +2918,7 @@ Actual H2 R=7/5 bohr, fixed1+1 M0 full continuum, nuclear+5/7 once, prior E0∈[
 ## Cusp-targeted precision proposals generalize to four-electron Be (December 27)
 
 [Be158 exact audit](research/certified-Be-158-cusp-targeted-ECG/INDEPENDENT_AUDIT.md): Li-inspired pair/nuclear rank-one precision candidates transfer to Be's 128-term seed, with true ≥.021871060647 Ha improvement and matched equal-count mutation-only advantage ≥.008608938683 at158. Both gates pass; published nominal center still .019738 Ha lower. Independent literal 16 wedge terms and all candidate pool/control identities. Candidate search efficiency, not proof of exact cusp or spin ordering.
+
+## Adaptive rank support and local uniqueness from concavity (December 27)
+
+[P12 selected rank4](research/certified-Holstein-P12-warm-iterative-rank4-refinement/INDEPENDENT_AUDIT.md): warm rank3 and iterative omitted-residual group selection beat listed nominal SC-VAED by .0186196t while using 37.2% of cold rank4 reduced support. Cold run incomplete; optional .002 extra misses. [J1J2 uniqueness addendum](research/certified-J1J2-P16-finite-first-excitation-crossover/local-uniqueness-INDEPENDENT.md): an existence bracket plus strictly separated exterior secants of two concave fixed-sector minima proves exactly one root in the bracket without new diagonalization. Not arbitrary ordered eigenvalues or a bulk transition.

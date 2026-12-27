@@ -1,0 +1,159 @@
+{
+  "source": {
+    "file": "source.json",
+    "sha": "2348c933659dca22ddc45a0504273705883df334",
+    "officialPin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "livePinEqual": true
+  },
+  "prior": {
+    "rank3Manifest": "2b2baf31c42182504a0745119e574c3c64834870",
+    "rank3Independent": "69774020b07702a3229d0b181703daee2b82efc2",
+    "trialInterval": [
+      "-10760735160579",
+      "-10760735160578"
+    ],
+    "upperRegistry": "6827bf680d73b8b7768827d79bd7cc3487162fb0",
+    "priorLower": "-12",
+    "S2Floor": "-10.44"
+  },
+  "trials": {
+    "warm": {
+      "canonical": 335452,
+      "base64SHA256": "fc7bb415f567e13975ee06500bb6b2e1fe4b74cc5e3c8d4ab095407b1d2e3e4a",
+      "canonicalJSONSHA256": "b36ff0ccccc42f10c95c527c390d38f921ce8ebf75a3ee6bb1221dc21a861ecd",
+      "bytes": 286384,
+      "authorManifest": "03a748468200e2b36eb40383301f521ce598cfc0",
+      "chunks": [
+        {
+          "file": "author/warm/p12_warm_rank4_canonical_00_20261227.txt",
+          "sha": "59e6075781438553f8491f03c9842cdf3f2c8709",
+          "chars": 40000
+        },
+        {
+          "file": "author/warm/p12_warm_rank4_canonical_01_20261227.txt",
+          "sha": "83d2f3c3d5937211bdcaa50e839086617a1545bd",
+          "chars": 40000
+        },
+        {
+          "file": "author/warm/p12_warm_rank4_canonical_02_20261227.txt",
+          "sha": "e1a69bec2944f1699bf3707807fded5da7861686",
+          "chars": 40000
+        },
+        {
+          "file": "author/warm/p12_warm_rank4_canonical_03_20261227.txt",
+          "sha": "8a452cef1cd5aaf473e0bdee225f420599aaa2d2",
+          "chars": 40000
+        },
+        {
+          "file": "author/warm/p12_warm_rank4_canonical_04_20261227.txt",
+          "sha": "7fc2449fda041e641f544207e6193b130ee2a98f",
+          "chars": 40000
+        },
+        {
+          "file": "author/warm/p12_warm_rank4_canonical_05_20261227.txt",
+          "sha": "199d4b32ff5e27c17f16ff548f0e06cbaa633a5c",
+          "chars": 40000
+        },
+        {
+          "file": "author/warm/p12_warm_rank4_canonical_06_20261227.txt",
+          "sha": "daa98dbcbec082377e832b737684571b45f44d70",
+          "chars": 40000
+        },
+        {
+          "file": "author/warm/p12_warm_rank4_canonical_07_20261227.txt",
+          "sha": "f5e7baa04739c432e63b776f0b39f944e27c8503",
+          "chars": 40000
+        },
+        {
+          "file": "author/warm/p12_warm_rank4_canonical_08_20261227.txt",
+          "sha": "74c1e6aa6fe6b92bf90544fdba56710ac82b6989",
+          "chars": 40000
+        },
+        {
+          "file": "author/warm/p12_warm_rank4_canonical_09_20261227.txt",
+          "sha": "d6c95fab526a4320311b26c917e44a4100d577f2",
+          "chars": 21848
+        }
+      ]
+    },
+    "iter": {
+      "canonical": 335452,
+      "base64SHA256": "eea51e53f87279d7642bd27446d499352713d3a3f52901adff081f62f9dba80d",
+      "canonicalJSONSHA256": "159d5f04abda57b811048d481d8b0286aefd598440c00c5312f9796d47251dbb",
+      "bytes": 399937,
+      "authorManifest": "5d742725386837ee85f5dc14c6dc9478e1257902",
+      "chunks": [
+        {
+          "file": "author/iter/p12_iter_rank4_canonical_00_20261227.txt",
+          "sha": "a02a4509832e9816a175492f5c61225efbb26d0d",
+          "chars": 40000
+        },
+        {
+          "file": "author/iter/p12_iter_rank4_canonical_01_20261227.txt",
+          "sha": "147f37a224e4272ac5eb3d95888e85fee2f468b2",
+          "chars": 40000
+        },
+        {
+          "file": "author/iter/p12_iter_rank4_canonical_02_20261227.txt",
+          "sha": "aad8bc5fcc0cfdb356a85af8fc13d8c833002d18",
+          "chars": 40000
+        },
+        {
+          "file": "author/iter/p12_iter_rank4_canonical_03_20261227.txt",
+          "sha": "cd27aef59c2156a8e06e70c0ad9717ace4b57ad8",
+          "chars": 40000
+        },
+        {
+          "file": "author/iter/p12_iter_rank4_canonical_04_20261227.txt",
+          "sha": "49dea7cd56c0d3fc54999dfcaddb16917bcd2bdd",
+          "chars": 40000
+        },
+        {
+          "file": "author/iter/p12_iter_rank4_canonical_05_20261227.txt",
+          "sha": "611983805344d31fa87f6836d52022cbd0afc333",
+          "chars": 40000
+        },
+        {
+          "file": "author/iter/p12_iter_rank4_canonical_06_20261227.txt",
+          "sha": "d22e538938ada00e58be5c1db2a8822d2e9044b3",
+          "chars": 40000
+        },
+        {
+          "file": "author/iter/p12_iter_rank4_canonical_07_20261227.txt",
+          "sha": "04470f9c6ce46850646f7ab8420cf436c63604c1",
+          "chars": 40000
+        },
+        {
+          "file": "author/iter/p12_iter_rank4_canonical_08_20261227.txt",
+          "sha": "4047c1bc632a9ff0f8535bbd8e59424f3bcc3d26",
+          "chars": 40000
+        },
+        {
+          "file": "author/iter/p12_iter_rank4_canonical_09_20261227.txt",
+          "sha": "ecbf0f1611336bfbb68f0018ddea70131ab24f32",
+          "chars": 40000
+        },
+        {
+          "file": "author/iter/p12_iter_rank4_canonical_10_20261227.txt",
+          "sha": "f4186442795b681fae59869a000beee816a169e9",
+          "chars": 40000
+        },
+        {
+          "file": "author/iter/p12_iter_rank4_canonical_11_20261227.txt",
+          "sha": "6913fd4a04d98dd9ba9cbcc93c559aedbd88c3b8",
+          "chars": 40000
+        },
+        {
+          "file": "author/iter/p12_iter_rank4_canonical_12_20261227.txt",
+          "sha": "eef071a3e4c6cc02a43d6e2664fc24a113b7750d",
+          "chars": 40000
+        },
+        {
+          "file": "author/iter/p12_iter_rank4_canonical_13_20261227.txt",
+          "sha": "858d69bbf45543585b2ab698005e1b4d6e7d835d",
+          "chars": 13252
+        }
+      ]
+    }
+  }
+}

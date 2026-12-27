@@ -1028,3 +1028,11 @@ Actual tJ/square_16_O_h2_J0.4 and tJ/square_18_P_h2_J0.4 tilted periodic18, two 
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | tJ/square_18_P_h2_J0.4 | −10.771283800100 t total | −10.771283800100 | Signed projected full physical one-step residual trial |
+
+## P12 warm iterative displaced rank4 exact upper (December 27)
+
+Actual pinned Holstein/chain_12_P_e4_w1_g1 periodic spinful4 full oscillator. Warm-start rank3, choose omitted rank4 stabilizer groups by projected residual, 95% tail then second pass 95% remaining. Exact warm U−10.786677361091 and iterative U−10.788619603198. Independent alternate BFS signed expansion7,927,920 labels,335452 canonical,24 forced zeros, all 15,855,840 generator checks per state, exact full coherent submonomial lowering and Rayleigh integer groups pass. True total gain≥.027884442619 vs rank3; optional additional gain [.001942242106,.001942242108], misses .002 gate, cold rank4 incomplete not energy nonwin. Final 128058 reduced labels (37.2% of cold), projected omitted residual .147571→.016387→.001771 (not full variance). **Exact U below the listed nominal published SC-VAED−10.77 by .018619603198 t and hypothetical rounding edge−10.775 by .013619603198**. This is a deterministic full-oscillator variational result, not accepted official submission/leaderboard score or ground equality; published other stronger comparators not excluded if unavailable. Prior L−12, unique S0/K0 theorem unchanged, S2 separation≥.348619603198 using verified floor−10.44, no quantitative S1/global gap/phase. [Independent FULL PASS](research/certified-Holstein-P12-warm-iterative-rank4-refinement/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_12_P_e4_w1_g1 | −10.788619603198 t | −10.788619603198 | Exact signed residual-selected displaced rank4 full oscillator |
