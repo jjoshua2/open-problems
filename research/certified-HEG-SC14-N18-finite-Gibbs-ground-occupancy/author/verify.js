@@ -1,0 +1,17 @@
+function run(){
+const D=10n**80n,S=10n**12n,ce=(a,b)=>{if(b<=0n)throw Error('den');return a>=0n?(a+b-1n)/b:a/b},fl=(a,b)=>-ce(-a,b),assert=(v,m)=>{if(!v)throw Error(m)};
+function exneg(n,d){assert(n>=0n&&d>0n,'exp');let lo=fl(n*D,d),hi=ce(n*D,d),j=0;while(hi>D/2n){lo=fl(lo,2n);hi=ce(hi,2n);j++}let tl=D,tu=D,sl=D,su=D;for(let k=1;k<=100;k++){tl=fl(tl*lo,D*BigInt(k));tu=ce(tu*hi,D*BigInt(k));if(k%2){sl-=tu;su-=tl}else{sl+=tl;su+=tu}}let next=ce(tu*hi,101n*D);sl-=next;assert(sl>0n&&su<=D+1000n,'exp bounds');for(let k=0;k<j;k++){sl=fl(sl*sl,D);su=ce(su*su,D)}return [sl,su]}
+function choose(n,k){let r=1n;for(let i=1;i<=k;i++)r=r*BigInt(n-i+1)/BigInt(i);return r}
+function spatial(d,R){let a=[];for(let x=-R;x<=R;x++)for(let y=-R;y<=R;y++)for(let z=d===2?0:-R;z<=(d===2?0:R);z++)a.push({k:x*x+y*y+z*z,m:Math.max(Math.abs(x),Math.abs(y),Math.abs(z))});return a}
+function count(d,N,K0,f,B,full){let max=f+B,h=new Map;for(let x of spatial(d,Math.ceil(Math.sqrt(max))))if(x.k<=max)h.set(x.k,(h.get(x.k)||0)+(full?2:1));let rank=full?N:N/2,K=full?K0:K0/2,limit=K+B,a=Array.from({length:rank+1},()=>Array(limit+1).fill(0n));a[0][0]=1n;for(let [k,m]of h){let b=Array.from({length:rank+1},()=>Array(limit+1).fill(0n));for(let r=0;r<=rank;r++)for(let e=0;e<=limit;e++)if(a[r][e])for(let j=0;j<=m&&r+j<=rank&&e+j*k<=limit;j++)b[r+j][e+j*k]+=a[r][e]*choose(m,j);a=b}let z=a[rank].slice(K);if(full)return z;let s=Array(B+1).fill(0n);for(let i=0;i<=B;i++)for(let j=0;i+j<=B;j++)s[i+j]+=z[i]*z[j];return s}
+function tailAtQuarter(d,N,f){let H=1n; // exact rational hole factors numerator/denominator
+let hd=1n;let p=0n; // particle sum at quarter in units4^30
+let M=4n**30n;
+for(let {k}of spatial(d,3)){if(k<=f){let t=4n**BigInt(f-k);H*= (t+1n)**2n;hd*=t*t}else{let q=4n**BigInt(k-f);assert(M%q===0n,'particle denom');p+=2n*M/q}}
+let shell=d===3?24n*16n+2n:8n*4n; // tail m >=4 ratio <= 2*4^-9 < 1/2
+p+=4n*shell*M/(4n**BigInt(16-f)); // spin2 and geometric2
+let [elo,eh]=exneg(p,M);assert(elo>0n,'product');let prod=ce(H*D*D,hd*elo);return{prod,particleSum:[String(p),String(M)],holes:[String(H),String(hd)]}}
+let cases=[{id:'HEG3D/sc_14_P_7_7_0.1',d:3,N:14,K0:12,f:1,a:117695851114185n,b:71056860000000n,U:1496620532959661n,prior:1601102924484405n,new:1615000000000000n},{id:'HEG2D/square_18_P_9_9_0.1',d:2,N:18,K0:24,f:2,a:27925268031908n,b:12463830000000n,U:722497440170394n,prior:745000000000000n,oldPole:738520798829608n,new:765000000000000n}],B=24,out=[];
+for(let c of cases){let tail=tailAtQuarter(c.d,c.N,c.f);let modes=[];for(let full of [true,false]){let deg=count(c.d,c.N,c.K0,c.f,B,full);assert(deg[0]===1n,'unique HF');let rows=[];for(let T of [3,5,10]){let beta=BigInt(T)*S;assert(exneg(c.a,beta)[1]*4n<D,'q<1/4');let cut=c.a*BigInt(c.K0+B+1)+c.b-c.U,tailUpper=ce(tail.prod*4n**BigInt(B+1)*exneg(cut,beta)[1],D);for(let [tag,L]of [['prior',c.prior],['new',c.new]]){let finite=0n;for(let i=1;i<=B;i++){let e=c.a*BigInt(c.K0+i)+c.b;e=e>L?e:L;let gap=e-c.U;assert(gap>0n,'positive gap');finite+=deg[i]*exneg(gap,beta)[1]}let R=finite+tailUpper,exc=ce(R*S,D+R),ground=fl(D*S,D+R);rows.push({T,tag,finite:String(finite),tail:String(tailUpper),odds:String(R),exc:String(exc),ground:String(ground)})}}modes.push({full,deg:deg.map(String),rows})}out.push({id:c.id,B,tail:{prod:String(tail.prod),particleSum:tail.particleSum,holes:tail.holes},modes})}return{scale:String(D),out}}
+
+console.log(JSON.stringify(run(),null,2));
