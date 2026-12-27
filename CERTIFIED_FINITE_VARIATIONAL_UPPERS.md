@@ -886,3 +886,13 @@ Actual TFIsing square 441 open, h=4 Pauli convention. Exact 7×7 globally spin-i
 ## SC14 rs=.7 exact dilation upper (December 27)
 
 Actual HEG3D/sc_14_P_7_7_0.7. Reuse exact independently audited .6 normalized 17,213-determinant state; scale kinetic and Coulomb coefficients independently, yielding U7=21.216503409012 total Ha; per electron ≤1.515464529216. Exact expanded witness used for finite global gap, not a competitive Monte Carlo record (pending #600 has lower estimated expectation). [Independent FULL PASS](research/certified-HEG3D-SC14-rs07-direct-signed-Schur-gap/independent/README.md).
+
+## SC14 rs=.8/.9/1 fixed-state exact density dilation (December 27)
+
+Actual SC14 neutral periodic Gamma 7+7. Fixed independently audited .6 17,213-determinant state, exact kinetic/Coulomb density scaling, no optimization. .8/.9 first dedicated exact U and rs1 improvement .156976753787 Ha total vs prior active 8.215441096079. Nominal VMC stronger in every case; not record or agreement with MC error bars. [Independent FULL PASS](research/certified-HEG3D-SC14-rs08-direct-signed-Schur-transfer/independent/README.md).
+
+| Instance | Rigorous per-electron U (outward) | Exact total U (outward) | Method |
+|---|---:|---:|---|
+| HEG3D/sc_14_P_7_7_0.8 | 1.073312413807 | 15.026373793293 | Frozen rs.6 dilation; first dedicated U |
+| HEG3D/sc_14_P_7_7_0.9 | .779336136244 | 10.910705907407 | Frozen rs.6 dilation; first dedicated U |
+| HEG3D/sc_14_P_7_7_1 | .575604595878 | 8.058464342292 | Frozen rs.6 dilation; strict active U gain |

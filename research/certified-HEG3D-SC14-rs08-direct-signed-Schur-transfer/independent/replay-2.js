@@ -1,0 +1,3 @@
+const N6=BigInt(r.all.m.N),K6=BigInt(r.all.m.K),T6=F(K6*BigInt(c.k),N6),U6=BigInt(a.tight.new.find(x=>x.r==="0.6").total[1]);
+const N1=BigInt(b.N[0])*1000n**2n+BigInt(b.N[1])*1079n**2n,K1=BigInt(b.K[0])*1000n**2n+BigInt(b.K[1])*1079n**2n,T1=C(K1*C(130773167904674n,100n),N1),U1=BigInt(s.intervals.trials["1079"][1]);
+for(let r of [8n,9n,10n]){let u=C((6n*r*U6-6n*(r-6n)*T6),r*r),v=C(10n*r*U1+10n*(10n-r)*T1,r*r);console.log(r,u,v,u+5000000000n)}

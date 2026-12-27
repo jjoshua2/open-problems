@@ -1,0 +1,4 @@
+const D=10n**60n,T=10n**12n,F=(a,b)=>a/b-(a<0n&&a%b?1n:0n),C=(a,b)=>a/b+(a>0n&&a%b?1n:0n);
+function at(q,m){let a=0n,b=0n;for(let j=0;j<m;j++){let x=q**BigInt(2*j+1)*BigInt(2*j+1),n=(j%2?-D:D);a+=F(n,x);b+=C(n,x)}let rem=C(D,q**BigInt(2*m+1)*BigInt(2*m+1));return m%2?[a-rem,b]:[a,b+rem]}
+let [a,b]=at(5n,90),[c,d]=at(239n,30),pl=16n*a-4n*d,pu=16n*b-4n*c;function cubeFloor(n){let lo=0n,hi=10n*D;while(hi-lo>1n){let m=(lo+hi)/2n;if(m*m*m<=n)lo=m;else hi=m;}return lo}
+let Ll=cubeFloor(F(56n*pl*D*D,3n)),Lu=cubeFloor(C(56n*pu*D*D,3n))+1n;let k0l=F(200n*pl**2n*T,Lu**2n),k0u=C(200n*pu**2n*T,Ll**2n),v0l=F(10n*D*D*T,pu*Lu),v0u=C(10n*D*D*T,pl*Ll),sl=F(-70n*2837297480n*D*T,10n**9n*Ll);console.log({pl,pu,Ll,Lu,k0l,k0u,v0l,v0u,sl})
