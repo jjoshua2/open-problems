@@ -1,0 +1,27 @@
+{
+  "scale": "1000000000000",
+  "U0": "-8377513082233",
+  "L1": "-7390000000000",
+  "U1": "-7379211957736",
+  "U1pure": "-7379211957736",
+  "L2": "-7329000000000",
+  "gapLower": "987513082233",
+  "width": "10788042264",
+  "gapFromS1Upper": "50211957736",
+  "M1": {
+    "blocks": 18,
+    "entries": 1745755,
+    "weighted": 12,
+    "unweighted": 6,
+    "updates": 8455,
+    "allPass": true
+  },
+  "M2": {
+    "blocks": 18,
+    "entries": 851864,
+    "weighted": 13,
+    "unweighted": 5,
+    "updates": 2106,
+    "allPass": true
+  }
+}

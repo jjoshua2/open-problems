@@ -137,3 +137,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## Oxygen holds out strong N-scaled angular multizeta transfer (December 27)
 
 [Independent FULL PASS](research/certified-O-angular-virtual-spin-projected-CI/independent/README.md): fixed inherited N virtual scales and bounded radial seed transfer give exact O U−74.895338143904, strict gain≥.972539059420 Ha. Same-dictionary matched transfer D gain .571404973318 vs prior seed D; extra angular D vs same transferred SP adds .071691558929. No core-hole expansion or tuning, true S1 trial verified by exact projection/lowering. Existing signed core constraints tighten d .66314→.71177. Nominal VMC still ~.17165 Ha stronger, not actual spin or phase. Strong heldout evidence B/C/N/O radial/virtual scaling is useful without forcing universal law.
+
+## Weighted residual precision transfer succeeds at actual J1J2 .55 heldout (December 27)
+
+[Independent FULL PASS](research/certified-J1J2-P16-j055-weighted-spin-separation/independent/INDEPENDENT_AUDIT.md): fixed F64/F256 exact precision, all36 M1/M2 symmetry blocks pass without escalation, 25 weighted-only rescues/11 direct passes. Actual ground S0, lowest nonzero spin S1 now distinguished from S≥2 by .050211957736 J, spin excitation gap≥.987513082233 J. 2,597,619 independent residual entries and exact pure trial spin. No first global excitation vs singlet competitors yet, no universal precision/timing claim.

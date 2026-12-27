@@ -1,0 +1,209 @@
+{
+  "kind": "J1J2 P16 .5 exact spin separation weighted Schur residual",
+  "source": "1ff73f41356f5c219b2a0cd36ac0d89149e4df12",
+  "preregister": "1f032cd373203394ed1b9db9a3e1219539631a51",
+  "coarseManifest": "90b104203989d86144c6d5a674236b4107284b07",
+  "fallbackPreregister": "bb1b8d5b8828db60ab741862a824da39f6d680a9",
+  "code": "7ea0e0b4511481193827f366d35b6f5a1cff0e6f",
+  "q": "0f07e91e009c50efc2326ae0075459865f855535",
+  "fineRows": [
+    {
+      "i": 4,
+      "sha": "64ce8eb1c52060ad1039003fbe8189da6595e41a",
+      "n": 395,
+      "m": 790,
+      "pass": true,
+      "controls": [
+        {
+          "F": 128,
+          "min": "-22487182",
+          "entries": 312445,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-9296980662459632002064321601233751693",
+            "updates": 28793,
+            "sweeps": 37,
+            "maxQ": "1030932847668918964573911967927"
+          }
+        },
+        {
+          "F": 256,
+          "min": "-29957477",
+          "entries": 312445,
+          "unweighted": false,
+          "weighted": {
+            "pass": true,
+            "min": "73211",
+            "updates": 9416,
+            "sweeps": 27,
+            "maxQ": "2168332"
+          }
+        }
+      ]
+    },
+    {
+      "i": 5,
+      "sha": "f379047b3de29e876b6e999e174dce9edc6da7a3",
+      "n": 320,
+      "m": 640,
+      "pass": true,
+      "controls": [
+        {
+          "F": 128,
+          "min": "-12995513",
+          "entries": 205120,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-9066175507015899180497110818272233903",
+            "updates": 43962,
+            "sweeps": 69,
+            "maxQ": "1000969464534263576038846740802"
+          }
+        },
+        {
+          "F": 256,
+          "min": "6237425",
+          "entries": 205120,
+          "unweighted": true,
+          "weighted": null
+        }
+      ]
+    },
+    {
+      "i": 10,
+      "sha": "40d293ccdcc94c455ad689eedcd12812e79edca0",
+      "n": 375,
+      "m": 750,
+      "pass": true,
+      "controls": [
+        {
+          "F": 128,
+          "min": "-22334989",
+          "entries": 281625,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-6982600976927240990774863009308528642",
+            "updates": 29893,
+            "sweeps": 40,
+            "maxQ": "1069877088642463800777296975654"
+          }
+        },
+        {
+          "F": 256,
+          "min": "-28503286",
+          "entries": 281625,
+          "unweighted": false,
+          "weighted": {
+            "pass": true,
+            "min": "532241",
+            "updates": 921,
+            "sweeps": 9,
+            "maxQ": "1923982"
+          }
+        }
+      ]
+    },
+    {
+      "i": 11,
+      "sha": "db44552b725f7e326082e6f20598987a4564dd94",
+      "n": 340,
+      "m": 680,
+      "pass": true,
+      "controls": [
+        {
+          "F": 128,
+          "min": "-15873091",
+          "entries": 231540,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-10791843991668244287894688864211474825",
+            "updates": 37073,
+            "sweeps": 55,
+            "maxQ": "1016848791856950139334092462449"
+          }
+        },
+        {
+          "F": 256,
+          "min": "1476241",
+          "entries": 231540,
+          "unweighted": true,
+          "weighted": null
+        }
+      ]
+    },
+    {
+      "i": 12,
+      "sha": "bd5ae21158c2e8da47bc63f9975025456336f05f",
+      "n": 395,
+      "m": 790,
+      "pass": true,
+      "controls": [
+        {
+          "F": 128,
+          "min": "-21156372",
+          "entries": 312445,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-8231060012996700082235222188835316348",
+            "updates": 35632,
+            "sweeps": 46,
+            "maxQ": "1044969651965486946452109353154"
+          }
+        },
+        {
+          "F": 256,
+          "min": "-24125143",
+          "entries": 312445,
+          "unweighted": false,
+          "weighted": {
+            "pass": true,
+            "min": "204655",
+            "updates": 623,
+            "sweeps": 8,
+            "maxQ": "1785868"
+          }
+        }
+      ]
+    },
+    {
+      "i": 13,
+      "sha": "c4fa45d9b481a5c55a1db04dec57c98da3fe41ea",
+      "n": 320,
+      "m": 640,
+      "pass": true,
+      "controls": [
+        {
+          "F": 128,
+          "min": "-12952344",
+          "entries": 205120,
+          "unweighted": false,
+          "weighted": {
+            "pass": false,
+            "min": "-8134563620165293104004784279209904568",
+            "updates": 53506,
+            "sweeps": 84,
+            "maxQ": "1012375591512743997495731700355"
+          }
+        },
+        {
+          "F": 256,
+          "min": "8377620",
+          "entries": 205120,
+          "unweighted": true,
+          "weighted": null
+        }
+      ]
+    }
+  ],
+  "nextPureUnweighted": "b2655fc593a5439b4834f835002758b37fc9a4d6",
+  "literal": "0c95d95850139bdec4121c3966ff3e1f24967d65",
+  "pureCode": "38240f8931fe7d7b5af21017922280b6d3c1a6e0",
+  "pure": "ebfb7aabacbb0319c60edae4a1a5621a3e994055",
+  "summary": "fc99815cd123ea0873d935d43859a43d978e0e1a",
+  "note": "52e27c4ec10d0c3b8339899a2ee9a88721f14123"
+}
