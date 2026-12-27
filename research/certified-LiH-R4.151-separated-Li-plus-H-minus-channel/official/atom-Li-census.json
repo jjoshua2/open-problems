@@ -1,0 +1,73 @@
+{
+  "note": "Actual official data/Atom directory 114 entries each on main and fixed pin. All Li-prefixed files charge0; no Li+ matching all-electron N2 instance. Fragment proof only.",
+  "rows": [
+    {
+      "ref": "main",
+      "count": 114,
+      "Li": [
+        {
+          "name": "Li_q0_s1_augccpcv5z.json",
+          "sha": "8790e4c5c958c422c6dd85b3490a40483498118a"
+        },
+        {
+          "name": "Li_q0_s1_none.json",
+          "sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb"
+        },
+        {
+          "name": "Li_q0_s1_none_bfd.json",
+          "sha": "8fd7d8ed9e6e1aa90f0d4ba6069bd3ccb36b79b0"
+        },
+        {
+          "name": "Li_q0_s1_none_ccecp.json",
+          "sha": "c93ffd76a1e568fad24e16663a9b10374efadeb4"
+        },
+        {
+          "name": "Li_q0_s1_none_ecepp.json",
+          "sha": "9c89efeee4d1aadb946eb5588e9a3f7590aac1b0"
+        },
+        {
+          "name": "Li_q0_s1_none_eceppnocpp.json",
+          "sha": "35fb8fda1ae52bd9d3f3edf6362a574448cd6172"
+        },
+        {
+          "name": "Li_q0_s1_none_stu.json",
+          "sha": "5cf656d750cd9a15574b03819ff93eb8bde47c17"
+        }
+      ]
+    },
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "count": 114,
+      "Li": [
+        {
+          "name": "Li_q0_s1_augccpcv5z.json",
+          "sha": "8790e4c5c958c422c6dd85b3490a40483498118a"
+        },
+        {
+          "name": "Li_q0_s1_none.json",
+          "sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb"
+        },
+        {
+          "name": "Li_q0_s1_none_bfd.json",
+          "sha": "8fd7d8ed9e6e1aa90f0d4ba6069bd3ccb36b79b0"
+        },
+        {
+          "name": "Li_q0_s1_none_ccecp.json",
+          "sha": "c93ffd76a1e568fad24e16663a9b10374efadeb4"
+        },
+        {
+          "name": "Li_q0_s1_none_ecepp.json",
+          "sha": "9c89efeee4d1aadb946eb5588e9a3f7590aac1b0"
+        },
+        {
+          "name": "Li_q0_s1_none_eceppnocpp.json",
+          "sha": "35fb8fda1ae52bd9d3f3edf6362a574448cd6172"
+        },
+        {
+          "name": "Li_q0_s1_none_stu.json",
+          "sha": "5cf656d750cd9a15574b03819ff93eb8bde47c17"
+        }
+      ]
+    }
+  ]
+}
