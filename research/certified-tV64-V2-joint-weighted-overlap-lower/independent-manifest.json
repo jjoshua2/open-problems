@@ -1,0 +1,89 @@
+{
+  "description": "Independent tV64 weighted joint exact proof and representative local replay, source and author immutable manifest refs",
+  "files": [
+    {
+      "file": "independent/README.md",
+      "sha": "e09d8bfb7927bd9ea3fc5239029b881139138b05",
+      "chars": 21450,
+      "eq": true
+    },
+    {
+      "file": "independent/verify.js",
+      "sha": "1cb5cf86e50f5bfa2fcb131ef5fccba0f9511761",
+      "chars": 9479,
+      "eq": true
+    },
+    {
+      "file": "independent/joint-rank7.json",
+      "sha": "2dd57d10efa28ee6f795a1fedcd3869fa8b7826f",
+      "chars": 9417,
+      "eq": true
+    },
+    {
+      "file": "independent/joint-rank8.json",
+      "sha": "b27f7128a8bb76afcd8265f6f3718f8f453423ee",
+      "chars": 20143,
+      "eq": true
+    },
+    {
+      "file": "independent/joint-rank9.json",
+      "sha": "8ba7e60cdfe9fd9d471902c4d418d64d02dd2f8b",
+      "chars": 29683,
+      "eq": true
+    },
+    {
+      "file": "independent/joint-rank10.json",
+      "sha": "ceaa8cad634394ee21084739984340080e19925e",
+      "chars": 33288,
+      "eq": true
+    },
+    {
+      "file": "independent/local-block00.json",
+      "sha": "f0d9dc52c0526299380f662209098128d54f755a",
+      "chars": 30284,
+      "eq": true
+    },
+    {
+      "file": "independent/local-block02.json",
+      "sha": "78156a2153aecdbe4e7eb3153979c966bafee2f6",
+      "chars": 63502,
+      "eq": true
+    },
+    {
+      "file": "independent/local-block13.json",
+      "sha": "06232180e58adeed04ce68c1eb83b873dd46ac1c",
+      "chars": 83397,
+      "eq": true
+    },
+    {
+      "file": "independent/local-block15.json",
+      "sha": "b6a6087f54a86c4d37bc77d3a42a63fc2a69250f",
+      "chars": 49118,
+      "eq": true
+    },
+    {
+      "file": "independent/global-controls.json",
+      "sha": "ed307f78343943cafdf7e7c40718ef9fd56e84e6",
+      "chars": 6619,
+      "eq": true
+    },
+    {
+      "file": "author/package-manifest.json",
+      "sha": "a46781906b6dd3b6ea792b7332d94eeac50e29e0",
+      "chars": 3928,
+      "eq": true
+    },
+    {
+      "file": "source.json",
+      "sha": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7",
+      "chars": 25630,
+      "eq": true
+    },
+    {
+      "file": "prior-V2-fixed.json",
+      "sha": "d2daba68dbd6ac7fba3485423eec03b03606988c",
+      "chars": 15819,
+      "eq": true
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "coverage": {
+    "counts": {
+      "keys": 8128,
+      "nonzero": 256,
+      "hopping": 128,
+      "density": 128
+    },
+    "rank": [
+      {
+        "n": 0,
+        "lower": 9596000,
+        "reserve": 22133824,
+        "wit": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "n": 1,
+        "lower": 1764912,
+        "reserve": 14302736,
+        "wit": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "n": 2,
+        "lower": -5288404,
+        "reserve": 7249420,
+        "wit": [
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "n": 3,
+        "lower": -9391988,
+        "reserve": 3145836,
+        "wit": [
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "n": 4,
+        "lower": -11731700,
+        "reserve": 806124,
+        "wit": [
+          0,
+          4,
+          0
+        ]
+      },
+      {
+        "n": 5,
+        "lower": -12406858,
+        "reserve": 130966,
+        "wit": [
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "n": 6,
+        "lower": -12526622,
+        "reserve": 11202,
+        "wit": [
+          0,
+          6,
+          0
+        ]
+      },
+      {
+        "n": 7,
+        "lower": -12532814,
+        "reserve": 5010,
+        "wit": [
+          0,
+          7,
+          0
+        ]
+      },
+      {
+        "n": 8,
+        "lower": -12537824,
+        "reserve": 0,
+        "wit": [
+          0,
+          8,
+          0
+        ]
+      },
+      {
+        "n": 9,
+        "lower": -12537824,
+        "reserve": 0,
+        "wit": [
+          1,
+          7,
+          1
+        ]
+      },
+      {
+        "n": 10,
+        "lower": -12537824,
+        "reserve": 0,
+        "wit": [
+          2,
+          6,
+          2
+        ]
+      },
+      {
+        "n": 11,
+        "lower": -12537824,
+        "reserve": 0,
+        "wit": [
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "n": 12,
+        "lower": -12537824,
+        "reserve": 0,
+        "wit": [
+          4,
+          4,
+          4
+        ]
+      },
+      {
+        "n": 13,
+        "lower": -12532814,
+        "reserve": 5010,
+        "wit": [
+          4,
+          5,
+          4
+        ]
+      },
+      {
+        "n": 14,
+        "lower": -12526622,
+        "reserve": 11202,
+        "wit": [
+          4,
+          6,
+          4
+        ]
+      },
+      {
+        "n": 15,
+        "lower": -12406858,
+        "reserve": 130966,
+        "wit": [
+          4,
+          7,
+          4
+        ]
+      },
+      {
+        "n": 16,
+        "lower": -11731700,
+        "reserve": 806124,
+        "wit": [
+          4,
+          8,
+          4
+        ]
+      },
+      {
+        "n": 17,
+        "lower": -9391988,
+        "reserve": 3145836,
+        "wit": [
+          4,
+          9,
+          4
+        ]
+      },
+      {
+        "n": 18,
+        "lower": -5288404,
+        "reserve": 7249420,
+        "wit": [
+          4,
+          10,
+          4
+        ]
+      },
+      {
+        "n": 19,
+        "lower": 1764912,
+        "reserve": 14302736,
+        "wit": [
+          4,
+          11,
+          4
+        ]
+      },
+      {
+        "n": 20,
+        "lower": 9596000,
+        "reserve": 22133824,
+        "wit": [
+          4,
+          12,
+          4
+        ]
+      }
+    ],
+    "B": -6268912,
+    "reserve": 11200,
+    "target": -12526624,
+    "lower": [
+      -2926624,
+      9600000
+    ],
+    "gain": [
+      11200,
+      9600000
+    ],
+    "minInherited": 11202,
+    "localPairs": {
+      "single": 24,
+      "union": 31,
+      "overlap": 17
+    },
+    "sourceSemantics": "E=K+(V/4)Σzz+V N/2 after fixed half rank"
+  },
+  "stat": {
+    "count": 25,
+    "entries": 18576356,
+    "minMargin": 0.04934546876575041,
+    "byN": [
+      {
+        "n": 5,
+        "dim": 4368,
+        "cols": 3
+      },
+      {
+        "n": 6,
+        "dim": 8008,
+        "cols": 12
+      },
+      {
+        "n": 7,
+        "dim": 11440,
+        "cols": 21
+      },
+      {
+        "n": 8,
+        "dim": 12870,
+        "cols": 20
+      }
+    ]
+  },
+  "source": {
+    "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/tV/square_64_P_32_2.json",
+    "pinBlob": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7",
+    "mainBlob": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7"
+  },
+  "prior": {
+    "witnessBlob": "d2daba68dbd6ac7fba3485423eec03b03606988c",
+    "registryCSV": "11ad65fc0718834e84d8d671736cf708adb795ee",
+    "registryLine": "tV/square_64_P_32_2,-91807/300000,-183614/9375,-0.3060233333333333,-19.585493333333332,64,TV-QUARTIC-NULL-4X4,\"ready; strict improved exact lower, independently verified\",Exact finite spinless t–V translation-null four-mode lower improvements,7109,5,f677e2b65edc04160d0a0775c8f65fecd8ad5876,https://github.com/jjoshua2/open-problems/blob/425bc5cf9d8002966535d97c73b16699e3b8e260/CERTIFIED_LOWER_BOUNDS.md#L7109",
+    "lower": "-91807/300000",
+    "upper": "-145573223/500000000",
+    "overlapCeiling": "-0.302128720788",
+    "overlapMethod": "0caca89f536aacb8c2ecac449883c162a5018250",
+    "sharpCutObstruction": "190e30bba4621a9e717a834851760c428deeefd5",
+    "isolatedTwistShear": "d38f5c2e7f0c10f3b4667732945db99ad27168ad"
+  },
+  "final": {
+    "lambda": 288800,
+    "rawReserve": 11200,
+    "lower": "-91457/300000",
+    "total": "-182914/9375",
+    "gain": "7/6000",
+    "material": true,
+    "noUpperOrMCClaim": true
+  }
+}

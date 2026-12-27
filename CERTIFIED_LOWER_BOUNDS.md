@@ -8339,3 +8339,11 @@ Actual Atom/Mg_q0_s0_none_stu Z12 core10 two active, named scalar Stuttgart bare
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Atom/Mg_q0_s0_none_stu | -28597/31250 Ha total | -28597/31250 | MG-STU-SINGULAR-RADIAL-NEGATIVE-INDEX | ready; independently exact scalar Stuttgart ECP Hardy and radial ground floor |
+
+## tV64 V2 joint weighted overlap lower refinement (December 27)
+
+Actual tV/square_64_P_32_2 periodic untwisted 8×8 half-filled spinless t–V, V/t=2. Prior exact quartic translation-null 4×4 floor−91807/300000/site. New weighted joint low-rank lifts on overlapping 4×4 cuts in 4×5 cover preserve cross-cut covariance; all25 local PSD certificates, 18,576,356 exact/enclosed residual entries, valid signed CAR orbit dimensions 4368/8008/11440/12870. Full joint Gram all ranks7–10 and PH partners, 92 correction vectors, dimensions174/376/556/624, 1730 strict exact residual rows at λ288800, joint reserve11200; other full ranks reserve≥11202. Independent external literal CAR/symmetry/translation cover, all witness/error guards, representative local PSD alternate replays and complete independent signed split-limb joint Gram match. Final i12 witness identical to provisional joint input. Global translation 8128 keys→256 physical terms, normalization yields exact actual L−91457/300000 per site, total−182914/9375, strict gain7/6000/site. Scoped old staircase and isolated patch method nonwins retained; previous upper−145573223/500000000/site unchanged, certified interval width shrinks ~7.84%. Nominal CT-QMC−.292399967429±.00145625/site is still ~8.55 printed SE above new lower; no error-bar agreement, phase or exact equality. [Independent FULL PASS](research/certified-tV64-V2-joint-weighted-overlap-lower/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| tV/square_64_P_32_2 | -91457/300000 t/site | -182914/9375 | TV-V2-JOINT-WEIGHTED-OVERLAP | ready; independently exact local and joint Gram full finite lower |

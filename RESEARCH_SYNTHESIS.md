@@ -2898,3 +2898,7 @@ Actual H2 R=7/5 bohr, fixed1+1 M0 full continuum, nuclear+5/7 once, prior E0∈[
 ## Matched correlation ablations for continuum trial refinement (December 27)
 
 [Li 120 ECG audit](research/certified-Li-120-ECG-overlapping-correlations/INDEPENDENT_AUDIT.md): nested basis growth gives true gain .017841874875 Ha, but matched no-valence-offdiag greedy control captures most energy improvement. Explicit valence coupling only adds .000111295237 at40 and .000278372952 at80 conservatively. This identifies support breadth/core correlation as main driver in this protocol, not an optimized variational-family ceiling. Independent exact 70-digit overlap/kinetic/Coulomb contraction; nominal VMC remains stronger.
+
+## Weighted joint overlap reserve beyond individual projection bounds (December 27)
+
+[tV64 exact overlap gain](research/certified-tV64-V2-joint-weighted-overlap-lower/independent/README.md): retaining correlations between low-rank correction vectors on overlapping cuts, rather than summing independent per-cut angles, raises the certified actual physical floor by7/6000/site. All25 local exact PSDs, 92 embedded vectors and full joint Gram pass λ288800 (reserve11200), even though prior staircase and isolated fixed-matrix cut controls were nonwins. Independent complete joint Gram and global normalization plus representative local replays/error guards passed. Closes 7.84% of prior certified interval, still far from printed MC band. This provides a transferable joint (not independent) covariance/Gram proof strategy.
