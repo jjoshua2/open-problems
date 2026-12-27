@@ -1,0 +1,58 @@
+{
+  "LiPlusLower": "-367779350572514702715077457/50000000000000000000000000",
+  "LiPlusLower12": "-7355587011451",
+  "HMinusLower": "-5/8",
+  "ionicLower": "-399029350572514702715077457/50000000000000000000000000",
+  "ionicLower12": "-7980587011451",
+  "neutralLower": "-849/100",
+  "rows": [
+    {
+      "name": "actual R3.015 m6",
+      "R": "603/200",
+      "U": "-7981697916720",
+      "ionicGap": "1110905269",
+      "strict": true,
+      "neutralLowerGap": "-508302083280"
+    },
+    {
+      "name": "actual R3.015 m8",
+      "R": "603/200",
+      "U": "-7982912908695",
+      "ionicGap": "2325897244",
+      "strict": true,
+      "neutralLowerGap": "-507087091305"
+    },
+    {
+      "name": "actual R3.015 m10",
+      "R": "603/200",
+      "U": "-7987355425692",
+      "ionicGap": "6768414241",
+      "strict": true,
+      "neutralLowerGap": "-502644574308"
+    },
+    {
+      "name": "fixed shifted R2.815 m8",
+      "R": "563/200",
+      "U": "-7979554635672",
+      "ionicGap": "-1032375779",
+      "strict": false,
+      "neutralLowerGap": "-510445364328"
+    },
+    {
+      "name": "fixed shifted R4.151 m8",
+      "R": "4151/1000",
+      "U": "-7948349049728",
+      "ionicGap": "-32237961723",
+      "strict": false,
+      "neutralLowerGap": "-541650950272"
+    },
+    {
+      "name": "retuned R2.815 m10",
+      "R": "563/200",
+      "U": "-7984966048405",
+      "ionicGap": "4379036954",
+      "strict": true,
+      "neutralLowerGap": "-505033951595"
+    }
+  ]
+}

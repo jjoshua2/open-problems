@@ -816,3 +816,12 @@ Actual Atom/Li_q0_s1_none, Z3 neutral fixed 2↑1↓, basis none (distinct from 
 | Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
 |---|---:|---:|---|---|---|
 | Atom/Li_q0_s1_none | −7.455681657538 Ha total | −7.455681657538 Ha total | Explicit normalized 25 centered rational antisymmetrized ECG continuum trial | First dedicated U; strict over prior archived Slater | [Independent FULL PASS](research/certified-Atom-Li-all-electron-25-ECG-neutral-channel-obstruction/independent/README.md) |
+
+
+## Actual neutral LiH R4.151 full continuum 115 shifted ECG upper
+
+Actual Molecule/HLi-R4.151_q0_s0_none, all-electron fixed2↑2↓, basis none; H0/LiR reflected to Li0/HR, R4151/1000 bohr. Rational SPD 4×4 exponents with axial shifts, explicit spin-species wedge (1−P01)(1−P23)φ/2 and frozen integer q; full R¹² continuum, not restricted ground minimum or total-S purity. Exact displaced overlap det(S)^(-3/2)exp(bᵀS⁻¹b−c), common π⁶ cancels, kinetic trace plus displacement term, directed Boys F0 for all 8 nuclear and 6 unordered pair kernels, +3/R once. Independent alternate rational elimination/70-digit direct alternating Boys series vs author 38-digit positive transformed series; 6670 upper-triangle pairs/26680 primitives, all12 independent chunks and four prefix contractions exact. 11 ECG U−7.786534232738 nonwin,70−7.954495477108 misses old neutral-witness gate,101−7.967994349696 clears former gate but misses −7.97 milestone,115 author U−7.970612697637 passes, peer one tick tighter −7.970612697638 retained as alternate precision. Conservative gain .022263647909 total vs prior−7.948349049728. First dedicated actual upper, archived prior exact physical row remains historical. Official nominal VMC−8.047965±.000005 total stronger, not remeasured. No MC-band claim, neutral binding, phase or true ground energy. Lower unchanged.
+
+| Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
+|---|---:|---:|---|---|---|
+| Molecule/HLi-R4.151_q0_s0_none | −7970612697637/4000000000000 Ha/e | −7970612697637/1000000000000 Ha total | Explicit 115 rational shifted ECG spin-species wedge continuum Rayleigh | First dedicated U, strict material gain vs prior exact physical witness; nominal stronger | [Independent FULL PASS](research/certified-LiH-R4.151-115-shifted-ECG-continuum-upper/independent/README.md) |
