@@ -1,0 +1,9 @@
+function rows26(p,prod){
+let m=setup18(p),{sp,O,bits,bix,occ,par}=m,groups=p.groups.concat(prod.oldNew,prod.selected),states=[],which=[],phase=[],seen=new Set,K=[],sz=[];let qdist=(i,j)=>(sp[i][0]-sp[j][0])**2+(sp[i][1]-sp[j][1])**2,spin=i=>i>=O;
+for(let i=0;i<groups.length;i++){let g=groups[i],k=null;for(let [s,t]of g.st){let x=BigInt(s),a=occ(x),ki=a.reduce((s,j)=>s+sp[j][0]**2+sp[j][1]**2,0);if(k===null)k=ki;let rank=a.filter(j=>j%O>=13).length;if(seen.has(x)||a.length!==26||a.filter(spin).length!==13||a.reduce((s,j)=>[s[0]+sp[j][0],s[1]+sp[j][1]],[0,0]).some(Boolean)||ki!==k||rank!==(i===0?0:i<p.groups.length?2:g.rank??4))throw Error('sector');seen.add(x);states.push(x);which.push(i);phase.push(t)}sz.push(g.size);K.push(k)}
+let A=[],tested=0,connected=0,cancel=0;for(let i=0;i<groups.length;i++){let x=BigInt(groups[i].rep),a=occ(x),row=new Map;function add(j,m,v){if(!v)return;let z=j*1000+m;row.set(z,(row.get(z)||0)+v)}
+for(let t=0;t<a.length;t++)for(let z=t+1;z<a.length;z++)if(spin(a[t])===spin(a[z]))add(i,qdist(a[t],a[z]),-1);
+for(let j=0;j<states.length;j++){let y=states[j];if(y===x)continue;tested++;let u=x&~y,lo=u&-u,hi=u^lo;if(!hi){throw Error('single')}if(hi&(hi-1n))continue;let v=y&~x,l=v&-v,h=v^l;if(!h||(h&(h-1n)))throw Error('rank2');let a=bix.get(lo),b=bix.get(hi),c=bix.get(l),d=bix.get(h),p1=spin(a)===spin(c)&&spin(b)===spin(d)?qdist(c,a):0,p2=spin(a)===spin(d)&&spin(b)===spin(c)?qdist(c,b):0;if(p1===p2){cancel++;continue}let z=x,s=0;for(let bb of [lo,hi,h,l]){s^=par(z&(bb-1n));z^=bb}if(z!==y)throw Error('car');let w=(s?-1:1)*phase[j];add(which[j],p1,p1?w:0);add(which[j],p2,p2?-w:0);connected++}
+A.push([...row].filter(([k,v])=>v).sort((a,b)=>a[0]-b[0]))}
+let M=A.map(r=>new Map(r));for(let i=0;i<M.length;i++)for(let [z,v]of M[i]){let j=Math.floor(z/1000),m=z%1000;if(!m||v*sz[i]!==M[j].get(i*1000+m)*sz[j])throw Error('hermitian')}return {K,sz,A,tested,connected,cancel,states:states.length,orbits:groups.length}
+}
