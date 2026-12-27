@@ -3,6 +3,8 @@
 Read [README.md](README.md) for current claims, logging and entry rules. Keep this branch in
 its own worktree. Never merge the index or its verifier into an entry branch.
 
+For expensive CPU electron-gas runs, consider [parallel local-energy evaluation](VERIFICATION.md#what-changed-in-262).
+Check available memory first. Keep worker count and chunk size fixed through both runs.
 For electron-gas trials, check `heg_diagnostics.kinetic` on each scorecard. Add
 `--heg-residuals` for an optional held-out analysis of the local energy. On square
 and simple cubic cells, compare `heg_diagnostics.bands` across move families.

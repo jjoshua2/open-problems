@@ -62,6 +62,30 @@ one assembled from several pull requests, belongs under research even if the bas
 This release does not add QDot2D, the proposed Impurity MPS route or molecular lower-bound
 certificates. Keep those experiments on their dedicated branches and cite the exact revisions.
 
+## What changed in 2.6.2
+
+For a fresh CPU run on an expensive HEG state, try four workers with small
+chunks. Use the same settings for both samplers. The default is unchanged.
+
+```bash
+export JAX_PLATFORMS=cpu OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+python "$INDEX/verify.py" pair --instance-file instance.json \
+  --state jax:state.py:build --params params.npz \
+  --heg-workers 4 --chunk-size 4 --heg-residuals --dir new-cpu-pair
+```
+
+Each worker uses the existing local-energy calculation. The main thread
+collects results in order, runs all checks and updates the chains. The
+random stream and sample counts stay fixed. `--heg-workers` applies to
+research `score` and `pair`. Multiple workers require the CPU backend.
+Omit the option for upstream checks and on memory-limited machines.
+
+Inspect `research.heg_workers` and `heg_workers` on each scorecard. More
+workers use more memory and can contend with JAX's own threads. Compare
+time per progress block after compilation on your own hardware. Only the
+local-energy part can speed up. Budget for burn-in and final checks too.
+Keep any active pairs on their original pin.
+
 ## What changed in 2.6.1
 
 On square and simple cubic electron gases with 3–256 electrons, `--heg-residuals`
@@ -343,7 +367,7 @@ it automatically for Impurity, `ed-gate`, `lower-bind` and `lower-check`. The fi
 and the first upstream run require GitHub access. Clean detached checkouts are cached under
 `~/.cache/qmbl-verifier` or `QMBL_VERIFIER_CACHE`. Keep results elsewhere.
 
-This snapshot pairs [research-stable 2.6.1](https://github.com/jjoshua2/verifier/commit/5f3a27e68ebbe0c14becb8c9dae78904d83ebbf2)
+This snapshot pairs [research-stable 2.6.2](https://github.com/jjoshua2/verifier/commit/9d3ac1701450cee06016a8e7cb9c863ca7537dc0)
 with [QMBL v1.14.3](https://github.com/quantum-many-body-leaderboard/verifier/commit/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be).
 For maintainers, test changes in [the fork](https://github.com/jjoshua2/verifier/tree/research-stable),
 then from the index worktree run the commands below. Review the diff and commit the entire
