@@ -1004,3 +1004,11 @@ Actual neutral all-electron Atom/Be_q0_s0_none, four-electron continuum. 4×4 ce
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Be_q0_s0_none | −14.625750668321 Ha | −14.625750668321 | Exact full-continuum four-electron ECG union |
+
+## P12 full-oscillator signed displaced rank3 refinement (December 27)
+
+Actual pinned Holstein/chain_12_P_e4_w1_g1 periodic spinful4 full oscillator t=ω=g=1. Electron-conditioned displaced local rank3 standalone exact Rayleigh; 1,981,980 expanded signed coefficients, 83,863 canonical, 6 forced zeros, independent 3,963,960 signed generator checks and literal 31,680 CAR directed hops including seam. Alternate direct binomial derivative contraction and outward exp intervals match exact groups. U−10.760735160578 t, true gain≥.014451537183 vs prior rank2, both .01 and .01 nominal distance gates pass, published SC-VAED−10.77 stronger by .009264839422 (no sigma). Lower−12 unchanged; prior S0/K0 theorem retained. Using separately verified degree2 bound S2 floor−10.44 gives separation≥.320735160578 t; no quantitative global/S1 gap or phase. Official earlier live/pinned source archived; current live read unavailable (404), certificate tied to pinned geometry, not a new source assertion. [Independent FULL PASS](research/certified-Holstein-P12-signed-rank3-refinement/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_12_P_e4_w1_g1 | −10.760735160578 t | −10.760735160578 | Exact displaced rank3 signed periodic full oscillator |

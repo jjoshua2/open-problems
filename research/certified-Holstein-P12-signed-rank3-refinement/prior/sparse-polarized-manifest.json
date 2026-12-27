@@ -1,0 +1,107 @@
+{
+  "description": "Holstein generalized cone and full-oscillator degree2 polarized transfer, exact verified immutable author/independent proof and prior witness",
+  "files": [
+    {
+      "file": "README.md",
+      "sha": "c67294b9676fd95a4a07626667c0d58b8e86d21f",
+      "chars": 20627,
+      "eq": true
+    },
+    {
+      "file": "independent/README.md",
+      "sha": "b61bd61f10b913d4e42bd96f951f5f58c5468695",
+      "chars": 24132,
+      "eq": true
+    },
+    {
+      "file": "independent/verify.js",
+      "sha": "6b769d77275ac036cd8476e6978c7c37591d430b",
+      "chars": 2054,
+      "eq": true
+    },
+    {
+      "file": "independent/local-jacobi-rows.json",
+      "sha": "6b010e651d8e7675f8a4e3438b0f001767f6a1fb",
+      "chars": 8092,
+      "eq": true
+    },
+    {
+      "file": "independent/capacity-rows.json",
+      "sha": "de28ab410714982feb162e0fa5bae3e18859e8af",
+      "chars": 1686,
+      "eq": true
+    },
+    {
+      "file": "independent/repulsive-ID-census.json",
+      "sha": "c0497e2dead863f77a010db96a81ff2015a3f443",
+      "chars": 5550,
+      "eq": true
+    },
+    {
+      "file": "source/chain_16_P_e4_w1_g1.json",
+      "sha": "8a861a8f3092a487da99f16683114de14cd39429",
+      "chars": 3163,
+      "eq": true
+    },
+    {
+      "file": "source/chain_16_O_e4_w1_g1.json",
+      "sha": "543dfe6a073169ea8be5eb1a33f7ce38c38a0c22",
+      "chars": 3695,
+      "eq": true
+    },
+    {
+      "file": "source/chain_24_P_e4_w1_g1.json",
+      "sha": "be91a780bb18fd140a4632e87efeb332b872c57e",
+      "chars": 3163,
+      "eq": true
+    },
+    {
+      "file": "source/chain_24_O_e4_w1_g1.json",
+      "sha": "e0a95a29bea2fe513d5794ce95bbe96527ce4b23",
+      "chars": 3695,
+      "eq": true
+    },
+    {
+      "file": "source/chain_60_O_e4_w1_g1.json",
+      "sha": "b7d9c07accedecb167efbbdb7db04c095251f6e1",
+      "chars": 3695,
+      "eq": true
+    },
+    {
+      "file": "source/chain_504_A_e504_U1_w5_g4.json",
+      "sha": "5cf4cd1aa15d7e38030db8dc5e414417ed8ba16b",
+      "chars": 2941,
+      "eq": true
+    },
+    {
+      "file": "prior/O12-package-manifest.json",
+      "sha": "4a7331975b228aee821a2640cf24d4c24de1a164",
+      "chars": 3465,
+      "eq": true
+    },
+    {
+      "file": "prior/O12-independent-proof.md",
+      "sha": "2b8295317e87dc3cdccdcb7a6c58ccc03a4bf954",
+      "chars": 18742,
+      "eq": true
+    },
+    {
+      "file": "prior/O12-receipt.json",
+      "sha": "1181bf009df3cfefe366e40f402678ee09f1972a",
+      "chars": 2162,
+      "eq": true
+    },
+    {
+      "file": "prior/P12-cone-proof.md",
+      "sha": "f95f865cba425dcae6d00433a19bd408b94415f0",
+      "chars": 16297,
+      "eq": true
+    },
+    {
+      "file": "upper-registry-comparator.json",
+      "sha": "a9e4a38b70e23bd68d8ba0b8f60d7bf3c09f34d0",
+      "chars": 1084,
+      "eq": true
+    }
+  ]
+}
