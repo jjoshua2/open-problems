@@ -1,0 +1,6 @@
+sc7p_rs20_t.txt E -0.0322635 +- 0.0000006 var/N 0.00000 spread 0.190
+sc7p_rs20_t.txt E -0.0322654 +- 0.0000006 var/N 0.00000 spread 0.427
+sc7p_rs50_t.txt E -0.0146544 +- 0.0000003 var/N 0.00000 spread 2.812
+sc7p_rs50_t.txt E -0.0146551 +- 0.0000003 var/N 0.00000 spread 0.294
+sc7p_rs100_t.txt E -0.0077422 +- 0.0000002 var/N 0.00000 spread 0.299
+sc7p_rs100_t.txt E -0.0077421 +- 0.0000002 var/N 0.00000 spread 0.279
