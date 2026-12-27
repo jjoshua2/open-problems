@@ -896,3 +896,11 @@ Actual SC14 neutral periodic Gamma 7+7. Fixed independently audited .6 17,213-de
 | HEG3D/sc_14_P_7_7_0.8 | 1.073312413807 | 15.026373793293 | Frozen rs.6 dilation; first dedicated U |
 | HEG3D/sc_14_P_7_7_0.9 | .779336136244 | 10.910705907407 | Frozen rs.6 dilation; first dedicated U |
 | HEG3D/sc_14_P_7_7_1 | .575604595878 | 8.058464342292 | Frozen rs.6 dilation; strict active U gain |
+
+## AP8 spinless centered full-oscillator exact variational upper (December 27)
+
+Actual Holstein/chain_8_A_f4_w1_g1.5, anti-periodic 8-site spinless fixed4, t=ω=1,g=3/2, unshifted density. Unit Weyl displacement by3/4 each mode gives exact constant−9/2, signed centered couplings and all8 oscillator modes retained. M10 portable integer explicit physical trial, 192624 D8 orbit reps/3,063,060 full states; independently reproduced exact q SHA f3fb064913fc13dc066dc8b89786b7c147dd8d2c78ed834fcdf75dd158bc4423 and Hnum−44916695347883793825573159200 / den3944156901520249157621440960. Exact upper−11.388161391493 total t improves old−11.121378795152 by .266782596341; approx4.20 reported VMC standard errors below its center−11.3848±.0008, compatible with GFMC−11.388±.016. Not an overall nominal record or measurement discrepancy; lower−11.9855620344 unchanged, signed finite PSD unresolved. [Independent FULL PASS](research/certified-Holstein-AP8-centered-rank-variational-upper/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method | Audit |
+|---|---:|---:|---|---|
+| Holstein/chain_8_A_f4_w1_g1.5 | −11.388161391493 t total | −11.388161391493 | Explicit centered signed M10 D8 integer Rayleigh full oscillator | [Independent FULL PASS](research/certified-Holstein-AP8-centered-rank-variational-upper/independent/README.md) |

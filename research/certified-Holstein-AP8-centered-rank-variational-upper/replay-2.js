@@ -1,0 +1,1 @@
+{let b=ap8Build(10),a=ap8IntegerProposal(b,600);if(sha256Ascii(JSON.stringify(a.q))!=="f3fb064913fc13dc066dc8b89786b7c147dd8d2c78ed834fcdf75dd158bc4423")throw Error("M10 integer q hash");let e=ap8Exact(b,a.q);if(e.upper12!=="-11388161391493")throw Error("M10 integer Rayleigh");console.log(JSON.stringify(e));}
