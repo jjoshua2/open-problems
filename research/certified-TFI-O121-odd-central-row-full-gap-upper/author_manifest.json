@@ -1,0 +1,19 @@
+{
+  "title": "Actual O121 finite physical gap upper by exact odd central row",
+  "author": "molecule_rdm",
+  "files": {
+    "base-plan.js": "f8f97c72f3d2578c6b0a8df431eca5dc944f49c9",
+    "odd-insertion.js": "4b1470b058f3ceb43eea0a494a4a8ca7128fafbd",
+    "small-exact.json": "1a0c1c8478ddd3b9631c05511050f7636ed64060",
+    "literal-control.js": "986399c5d41002525d425bff4675880e2934fcd6",
+    "literal-control.json": "42bb05953a973e05a6b620c81c5d7eb2e3b5b835",
+    "actual.json": "12310220aef713cf3417eec4ae4f030ab6b1bdfe",
+    "prior-physical.json": "2c3811128fe5bfb1936eb3deb78bbd1c83b97151",
+    "prior-lower.json": "b7139170d9f4afda9264b16852e2e0670b69d72e",
+    "numeric-ed.js": "c478057e6f15a4f3bf07b37ba595ce8a583498d8",
+    "numeric-ed.json": "853261ddc1171b242c676d4fc18c9b9f05927152",
+    "fixed-ratios.json": "f838d2c1eac016da17dac0ae6c81f079e46e83bd",
+    "README.md": "b40b60ba9fca4041607e350ffc974403b1c4946d"
+  },
+  "priorActual": "abc17abad9ec3f7127146ecd3fd2db35cff5a9fe"
+}

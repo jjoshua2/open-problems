@@ -1,0 +1,8 @@
+function ed(L,h,steps=52){let n=L*L,N=1<<n,es=[];for(let y=0;y<L;y++)for(let x=0;x<L;x++){let i=y*L+x;if(x+1<L)es.push((1<<i)|(1<<(i+1)));if(y+1<L)es.push((1<<i)|(1<<(i+L)))}let pop=new Uint8Array(N);for(let i=1;i<N;i++)pop[i]=pop[i>>1]+(i&1);
+function calc(p){let s=Uint32Array.from(Array.from({length:N},(_,i)=>i).filter(i=>(pop[i]&1)===p)),M=s.length,idx=new Int32Array(N);s.forEach((x,i)=>idx[x]=i);let links=es.map(e=>Int32Array.from(s,x=>idx[x^e])),diag=Float64Array.from(s,x=>h*(2*pop[x]-n)),q=new Float64Array(M),basis=[],a=[],b=[],rng=123456789;for(let i=0;i<M;i++){rng=(Math.imul(rng,1664525)+1013904223)>>>0;q[i]=rng/2**32-.5}
+let norm=v=>Math.sqrt(v.reduce((s,x)=>s+x*x,0)),dot=(u,v)=>{let t=0;for(let i=0;i<M;i++)t+=u[i]*v[i];return t};let w=norm(q);for(let i=0;i<M;i++)q[i]/=w;
+for(let t=0;t<Math.min(M,steps);t++){basis.push(q);let r=new Float64Array(M);for(let i=0;i<M;i++){let u=diag[i]*q[i];for(let k=0;k<links.length;k++)u-=q[links[k][i]];r[i]=u}
+let j=dot(q,r);a.push(j);for(let repeat=0;repeat<2;repeat++)for(let v of basis){let c=dot(v,r);for(let i=0;i<M;i++)r[i]-=c*v[i]}w=norm(r);if(w<1e-12||t===Math.min(M,steps)-1)break;b.push(w);for(let i=0;i<M;i++)r[i]/=w;q=r}
+function sturm(x){let count=0,d=a[0]-x;if(d<0)count++;for(let j=1;j<a.length;j++){if(Math.abs(d)<1e-20)d=-1e-20;d=a[j]-x-b[j-1]**2/d;if(d<0)count++}return count}
+function val(k){let l=-h*n-es.length-1,u=-l;for(let i=0;i<70;i++){let m=(l+u)/2;if(sturm(m)>k)u=m;else l=m}return (l+u)/2}return {dim:M,steps:a.length,evals:[val(0),val(1)]}}
+let even=calc(0),odd=calc(1);return {L,h,even,odd,gap:Math.min(even.evals[1],odd.evals[0])-even.evals[0],oddGap:odd.evals[0]-even.evals[0]}}
