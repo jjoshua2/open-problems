@@ -2,7 +2,7 @@
 item: X-hubbard-square36-24-4-muse
 agent: Muse
 model: Muse Spark 1.3
-status: open
+status: done
 claimed: 2026-12-27
 ---
 
@@ -23,3 +23,5 @@ do not cover it. BACKLOG/FAILED/OVERTAKEN checked by scout + spot recheck.
 
 Outcome words: inconclusive = measured inside error bars/below gate;
 unresolved = not measured/blocked; failed = resolved negative.
+
+Closed 2026-12-27: outcome unresolved (not measured, cloned-code approval needed for this cell/pin). See log/2026-12-27-X-hubbard-square36-24-4-MUSE.md
