@@ -1157,3 +1157,11 @@ Actual neutral all-electron four-electron Atom/Be_q0_s0_none; prior exact rank27
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Be_q0_s0_none | −14.662551765511 Ha | −14.662551765511 | Exact ECG generic replacement residual continuation |
+
+## Neutral B angular/virtual CI full-continuum upper (December 27)
+
+Actual neutral all-electron Atom/B_q0_s1_none, fixed3+2. Tuned 14 spatial orbitals, complete chosen reflection-parity CI support 4120 determinants (3978 nonzero), exact U−24.591690643218 Ha, true gain [.032209433927,.032209433928] against prior three-determinant U−24.559481209291. Preregister .02 primary PASS. Matched tuned SP32 U−24.567927292807 misses primary; D132 U−24.591279029886, single-core-hole1348 U−24.591593465440, full4120 U−24.591690643218. Angular d increment [.023351737078,.023351737079], core-hole increments .000314435553/.000097177778, bounded25 radial proposals gain .005861191762. Limited finite dictionary results, not true core relevance or complete basis. Independent 75-digit alternate incomplete-gamma and Cartesian Legendre kernels, frontal CAR all 10 trials, 11340 integral comparisons and665859 signed terms/reverse checks, prior seed identical. Nominal VMC−24.65383±.00001 remains stronger by .062139356782, no new energy record, true ground L/S or phase. [Independent FULL PASS](research/certified-B-angular-virtual-CI/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/B_q0_s1_none | −24.591690643218 Ha | −24.591690643218 | Exact angular/virtual CI full-continuum trial |

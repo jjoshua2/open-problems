@@ -53,3 +53,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## Held-out N transfer tests charge-scaled positive local-observable penalties (December 27)
 
 [Independent FULL PASS](research/certified-N-core-absence-signed-pair-penalty/independent/INDEPENDENT_AUDIT.md): fixed O penalties20/40/20 fail directly on N, scaling λ by49/64 based on hydrogenic gaps succeeds with independently recomputed N B0 pair reserve. Global L improves .12 Ha to−58.37, named core d floor .47018→.72240 and R3/14 literal spatial event newly positive. Adapted empty penalty32 is stronger; absence/deficiency adapted16 underperform scaled245/16. No universal scaling law; physical validity from exact full-continuum checks and separate positive penalties, not a fitted energy predictor or actual occupancy change. Negative controls retained; no spin identity or phase.
+
+## Explicit angular virtuals materially improve B full-continuum accuracy (December 27)
+
+[Independent FULL PASS](research/certified-B-angular-virtual-CI/independent/INDEPENDENT_AUDIT.md): same tuned SP vs D support improves ≥.023351737078 Ha, while core-hole increments only .0003144/.0000972 within the restricted dictionary; full U−24.591690643218, +.032209433927 over qualified three-det. Bounded radial tuning contributes .005861191762. Stronger angular correlation passes material target, but nominal VMC still .06214 Ha better. Prior exact occupied-orbital seed and controls repeated; not a general core-correlation insignificance conclusion.
