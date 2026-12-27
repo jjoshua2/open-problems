@@ -1220,3 +1220,11 @@ Actual four-electron t=ω=g=1 source geometries, prior independently verified fi
 | Holstein/chain_24_O_e4_w1_g1 | −10.724125475292 t | −10.724125475292 | Exact 13-copy open full-oscillator translated trial |
 | Holstein/chain_60_O_e4_w1_g1 | −10.726816926308 t | −10.726816926308 | Exact 49-copy open full-oscillator translated trial |
 | Holstein/chain_24_P_e4_w1_g1 | −10.727128282185 t | −10.727128282185 | Exact 24-copy signed cyclic full-oscillator trial |
+
+## HeH+ matched excited-state ECG continuation and incidental stronger ground upper (December 27)
+
+Actual all-electron Molecule/HHe-R1.4632_q1_s0_none, R=1829/1250. Fixed +32 each to rank76 singlet and66 triplet, same candidates per arm; independent four dictionaries and128 decisions, eight saved-span rankings, all12 groups/60 G,H overlaps and20548 primitive contractions. Full 2D generalized minmax (not ground orthogonality) gives structured second-singlet U−2.000686213850 Ha, gain [.056009582268,.056009582270], random−1.991358556810; exact structured lowest-triplet U−2.178245659044, gain [.055868512181,.055868512183], random−2.177241114264. Both .02 targets pass; triplet mid-rank reversal retained. Incidental random normalized ground singlet U−2.973516968855, strict gain [.003655616599,.003655616601] vs prior−2.969861352255, nominal James–Coolidge−2.9787081 stronger, no MC/record. Current full ground L−3.132145479718 unchanged; no excitation spin ordering. [Independent FULL PASS](research/certified-HeH-plus-excited-upper-structured-control/INDEPENDENT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Molecule/HHe-R1.4632_q1_s0_none | -2973516968855/2000000000000 Ha/e | -2973516968855/1000000000000 Ha total | Explicit normalized spatial singlet ECG continuum trial |

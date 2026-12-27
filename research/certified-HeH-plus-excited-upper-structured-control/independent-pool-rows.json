@@ -1,0 +1,198 @@
+[
+  {
+    "tag": "1structured",
+    "n": 1044,
+    "attempts": {
+      "common": 437,
+      "structured": 611,
+      "random": 0
+    },
+    "counts": {
+      "seed": 44,
+      "common": 400,
+      "structured": 600
+    },
+    "screen": 1008,
+    "evals": 82440,
+    "gradEvals": 31486,
+    "chosen": {
+      "common": 17,
+      "structured": 15
+    },
+    "scoreChecks": [
+      {
+        "k": 44,
+        "eligible": 1000,
+        "chosen": {
+          "j": 229,
+          "score": 1.7729016162758011e+22
+        },
+        "runner": {
+          "j": 48,
+          "score": 1.6847119339947012e+22
+        },
+        "expected": 229
+      },
+      {
+        "k": 60,
+        "eligible": 984,
+        "chosen": {
+          "j": 437,
+          "score": 2.1143491030133488e+21
+        },
+        "runner": {
+          "j": 215,
+          "score": 1.6953615626581508e+21
+        },
+        "expected": 437
+      }
+    ]
+  },
+  {
+    "tag": "1random",
+    "n": 1044,
+    "attempts": {
+      "common": 437,
+      "structured": 0,
+      "random": 653
+    },
+    "counts": {
+      "seed": 44,
+      "common": 400,
+      "random": 600
+    },
+    "screen": 1020,
+    "evals": 82452,
+    "gradEvals": 31504,
+    "chosen": {
+      "random": 16,
+      "common": 16
+    },
+    "scoreChecks": [
+      {
+        "k": 44,
+        "eligible": 1000,
+        "chosen": {
+          "j": 860,
+          "score": 1.7817996102911857e+22
+        },
+        "runner": {
+          "j": 229,
+          "score": 1.7729016162758011e+22
+        },
+        "expected": 860
+      },
+      {
+        "k": 60,
+        "eligible": 984,
+        "chosen": {
+          "j": 258,
+          "score": 557142076001998800000
+        },
+        "runner": {
+          "j": 717,
+          "score": 499374580876937600000
+        },
+        "expected": 258
+      }
+    ]
+  },
+  {
+    "tag": "-1structured",
+    "n": 1034,
+    "attempts": {
+      "common": 430,
+      "structured": 613,
+      "random": 0
+    },
+    "counts": {
+      "seed": 34,
+      "common": 400,
+      "structured": 600
+    },
+    "screen": 1007,
+    "evals": 71319,
+    "gradEvals": 31504,
+    "chosen": {
+      "structured": 17,
+      "common": 15
+    },
+    "scoreChecks": [
+      {
+        "k": 34,
+        "eligible": 1000,
+        "chosen": {
+          "j": 836,
+          "score": 3.392368333881111e+21
+        },
+        "runner": {
+          "j": 151,
+          "score": 3.1170964720339014e+21
+        },
+        "expected": 836
+      },
+      {
+        "k": 50,
+        "eligible": 984,
+        "chosen": {
+          "j": 132,
+          "score": 1.291612051207316e+21
+        },
+        "runner": {
+          "j": 388,
+          "score": 1.2664368951216515e+21
+        },
+        "expected": 132
+      }
+    ]
+  },
+  {
+    "tag": "-1random",
+    "n": 1034,
+    "attempts": {
+      "common": 430,
+      "structured": 0,
+      "random": 653
+    },
+    "counts": {
+      "seed": 34,
+      "common": 400,
+      "random": 600
+    },
+    "screen": 1019,
+    "evals": 71331,
+    "gradEvals": 31504,
+    "chosen": {
+      "common": 18,
+      "random": 14
+    },
+    "scoreChecks": [
+      {
+        "k": 34,
+        "eligible": 1000,
+        "chosen": {
+          "j": 151,
+          "score": 3.1170964720339014e+21
+        },
+        "runner": {
+          "j": 425,
+          "score": 2.854748933204981e+21
+        },
+        "expected": 151
+      },
+      {
+        "k": 50,
+        "eligible": 984,
+        "chosen": {
+          "j": 93,
+          "score": 859617344553547600000
+        },
+        "runner": {
+          "j": 881,
+          "score": 750925270325238700000
+        },
+        "expected": 93
+      }
+    ]
+  }
+]

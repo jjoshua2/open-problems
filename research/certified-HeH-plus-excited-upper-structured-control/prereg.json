@@ -1,0 +1,6 @@
+{
+  "instance": "Molecule/HHe-R1.4632_q1_s0_none",
+  "prior": "3ffd2ca170ba7d335c507b7d6632f92af50025e7; triplet U=-2.122377146862, rank2 singlet gate=-1.944676",
+  "gate": "At least .02 Ha certified excited upper improvement in either spin sector; actual spin ordering only if rigorous competitor lower exceeds new upper; prior Sigma+ author pending review, method itself explicit invariance",
+  "design": "Fixed 32 new projected ECGs per spin, final ranks 66 triplet/76 singlet. Equal accepted candidate count: seed plus400 common random mutations; 600 additional structured core/outer and cusp-grid vs 600 additional random mutations; same seed and conventional residual selection, no cap growth. Triplet lowest Ritz; singlet second Ritz with full 2-vector minmax no assumed actual ground-state orthogonality. Exact 2x2 generalized minmax and 1D Rayleigh; prior span/control exact."
+}

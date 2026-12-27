@@ -1,0 +1,29 @@
+{
+  "status": "Author exact excited upper gains PASS; no first excited spin identity; peer pending",
+  "instance": "Molecule/HHe-R1.4632_q1_s0_none",
+  "files": {
+    "prereg.json": "c6e9609fc6014c3fa04ba5b0ac9e1c36af43ec16",
+    "proposal.js": "98a6dadaeaed682e4fdf12301a488b7cf8a44081",
+    "verify.js": "ce3486c9d04b3b2948ce2da8d173fa6ba2513762",
+    "inputs.json": "4e3a6b789e8d751e63b291d656e40ced701a9072",
+    "wide-initial-verifier.js": "fe1720256922defbe976f24caa966460e748565a",
+    "telemetry.json": "087f3bc75d288c14e25a61a8c6576d932403d532",
+    "gains.json": "41f15de24e047e7386b072453da8d889e70f3edf",
+    "prior-span-inputs.json": "3ffd2ca170ba7d335c507b7d6632f92af50025e7",
+    "prior-multilevel-peer.md": "9e20d957e4048feb02e2de07de9f1d30e5f77cd3",
+    "prior-axial-author.json": "958d96f4d7a1000ac8a1270a87e04f2b8f6f00a0",
+    "prior-axial-peer.json": "59678b5259d18acba00c5b8c36cd4098ad575f84",
+    "source.json": "0d01fd65834ab3533b5eb8977f94d7af62853b2c",
+    "prior-verifier.js": "9c41a71658d9d21ea8449e91d136fefa8ba3a990",
+    "singlet-structured-proposal.json": "a048e8aeb84c3f7d8c51329d7e92d63e41ad0918",
+    "singlet-structured-exact.json": "91397f76f5cef7dea4d8caf968d4306db228f86f",
+    "singlet-random-proposal.json": "b15c5f95a7cfd725d8c817718d69b6d691024193",
+    "singlet-random-exact.json": "328d3966097ceef650ea5743d2b152c20a247770",
+    "triplet-structured-proposal.json": "302479e83315a31ec3244f0af2be9646598e4fab",
+    "triplet-structured-exact.json": "4c7340a688fc45c870faa24e0a5ca7da2b542240",
+    "triplet-random-proposal.json": "cad97877e167acbc9d37388ce27634b0a53039fe",
+    "triplet-random-exact.json": "1e0c5a526709932e7bfc382832efbdc805dd7d16",
+    "AUTHOR.md": "07750e23677b9e27865954d88390a149530d88f5"
+  },
+  "readbackVerified": true
+}

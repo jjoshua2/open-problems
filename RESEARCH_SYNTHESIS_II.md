@@ -113,3 +113,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## Larger translated span with signed physical periodic orbit (December 27)
 
 [Independent FULL PASS](research/certified-Holstein-larger-span-cyclic-translated-upper/independent/INDEPENDENT_AUDIT.md): exact d5–10 cross contraction extends O16 to open13/49 and periodic24 copies; farther terms exactly zero by electronic support, full cyclic CAR/shifts verified. Additional .00809/.01078/.01110 t gains for O24/O60/P24, latter two material .01 pass; all .02 stretch miss. Cyclic trial is K0 only, not actual ground identity or TDL. Shows transferable finite variational coherent residual subspace without physical phonon truncation.
+
+## Structured core/diffuse ECG selection improves HeH+ excited trial uppers (December 27)
+
+[Independent FULL PASS](research/certified-HeH-plus-excited-upper-structured-control/INDEPENDENT.md): fixed +32 states each, matched random/structured pools; exact minmax second singlet upper improves .056009582268 and triplet .055868512181, final matched structured advantage .009327657039/.001004544779. Triplet intermediate rank reversal preserved. Incidental random ground improvement .003655616599. Strengthens prior rigorous Σ+ orbital margins without establishing first spin; conventional controls already recover much of gain. No assumed orthogonality or cross-sector ordering from uppers.
