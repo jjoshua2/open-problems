@@ -1,0 +1,16 @@
+{
+  "readme": "2de62b6f38a06c3902dc5d936c9f2ec9ab497fe9",
+  "poly": "2c182ddb0cb9c843dbc51cb5d1f45eb18a86d697",
+  "polyRows": "3dbc6f9c3a112436b174bacbc1a93538d72855fb",
+  "inputs": "68998bf07dbdabca7cca95fda769c4303c1f983d",
+  "code": "ed1f8ade81153f4808e74edb077d24da03c07454",
+  "rows": "64d765a29bc76a73805af8c9dca5a5430b04eb95",
+  "source": "8dcf01604684024425f25de1bc841f30a473b7dd",
+  "oddProposal": "6af9db2fb19ff005c0f084d82ba5ceff26770421",
+  "oddScreen": "c9966432de11ab5fe202aa2858aa0f6e2336a9ca",
+  "tripletTrial": "11b9c85ae7a89a754e490b326ddeb016ed0ee9ed",
+  "tripletChecker": "f7a9b91e12722ff2dda880866398dcbd2b10272e",
+  "tripletRows": "14710f3f824b12b0f29b54022909a21325d16f3b",
+  "prior48": "3cc2dfaaef1867ce40ef8388476456710d08c525",
+  "groundTrial": "51e202c431e84bdad29c2b27c2160c7ba66266b7"
+}
