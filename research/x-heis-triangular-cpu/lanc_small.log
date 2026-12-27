@@ -1,0 +1,20 @@
+== 3 4 O E0/site -0.472722 dim 924
+  E -0.465595  gauge pi ax 1 ay 1 gap 1.206  L1 -0.471877  L2 -0.472485
+  E -0.465595  gauge pi ax 1 ay -1 gap 1.206  L1 -0.471877  L2 -0.472485
+  E -0.465595  gauge pi ax -1 ay 1 gap 1.206  L1 -0.471877  L2 -0.472485
+  E -0.465595  gauge pi ax -1 ay -1 gap 1.206  L1 -0.471877  L2 -0.472485
+== 3 4 P E0/site -0.577568 dim 924
+  E -0.505398  gauge pi ax 1 ay -1 gap 0.846  L1 -0.530088  L2 -0.540275
+  E -0.490658  gauge 0 ax 1 ay -1 gap 0.346  L1 -0.531378  L2 -0.540539
+  E -0.488286  gauge pi ax -1 ay -1 gap 2.107  L1 -0.533167  L2 -0.543573
+  E -0.486571  gauge pi ax -1 ay 1 gap 0.110  L1 -0.549708  L2 -0.566429
+== 4 4 O E0/site -0.481853 dim 12870
+  E -0.471862  gauge pi ax 1 ay 1 gap 1.226  L1 -0.480004  L2 -0.481161
+  E -0.471862  gauge pi ax 1 ay -1 gap 1.226  L1 -0.480004  L2 -0.481161
+  E -0.471862  gauge pi ax -1 ay 1 gap 1.226  L1 -0.480004  L2 -0.481161
+  E -0.471862  gauge pi ax -1 ay -1 gap 1.226  L1 -0.480004  L2 -0.481161
+== 4 4 P E0/site -0.534720 dim 12870
+  E -0.521607  gauge pi ax 1 ay -1 gap 4.000  L1 -0.528610  L2 -0.530562
+  E -0.521607  gauge pi ax -1 ay -1 gap 4.000  L1 -0.528610  L2 -0.530562
+  E -0.521607  gauge pi ax -1 ay 1 gap 4.000  L1 -0.528610  L2 -0.530562
+  E -0.430505  gauge pi ax 1 ay 1 gap 0.000  L1 -0.471264  L2 -0.493886

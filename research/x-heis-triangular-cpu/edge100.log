@@ -1,0 +1,10 @@
+triangular_100_O mu_edge 0.0 gap 0.561 E -0.491736 +- 0.001115
+triangular_100_O mu_edge 0.3 gap 0.551 E -0.493413 +- 0.000833
+triangular_100_O mu_edge -0.3 gap 0.551 E -0.493365 +- 0.001092
+triangular_100_O mu_edge 0.8 gap 0.486 E -0.493202 +- 0.001164
+triangular_100_O mu_edge -0.8 gap 0.486 E -0.491802 +- 0.001464
+triangular_100_O mu_edge 1.5 gap 0.276 E -0.488706 +- 0.001032
+triangular_100_O mu_edge -1.5 gap 0.276 E -0.488349 +- 0.001112
+triangular_100_O sublattice field 0.2 gap 0.552 E -0.493458 +- 0.001360
+triangular_100_O sublattice field 0.5 gap 0.510 E -0.494598 +- 0.001814
+triangular_100_O sublattice field 1.0 gap 0.387 E -0.492893 +- 0.001067
