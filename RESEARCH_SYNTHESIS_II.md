@@ -334,3 +334,7 @@ Next live heldouts: N42 M1 streamed full continuum (strict membership of child p
 ## Periodic odd-cycle t-J: signed embedding and strongest matched norm-fiber control (December 27)
 
 [Independent FULL PASS](research/certified-tJ-P2x11-h2-J05-coupled-minority/independent/README.md): exact signed wedge handles odd-cycle hopping; coupled k3/k2 improve full per-hole fibers .142166/.110632 but elementary k4 bound already gives S≤5. Absolute graph is a modulus-vector quadratic bound, not an operator inequality at unchanged coefficients; full coupled same-geometry witness better quantitative poles without new spin cap. No nominal ED win, phase or actual spin inference.
+
+## J1J2 .5 full first-excitation transfer without cut repair (December 27)
+
+[Independent FULL PASS](research/certified-J1J2-P16-j05-full-first-excitation/independent/README.md): 39 exact blocks and pure spin lifts, unique singlets A1/B1, gap [.308923351394,.329014412563] J. First identity differs from .25; finite discrete coupling comparison only. Reusable fixed-rank positivity and explicit spin projection, new literal lower−2117/4000/site, no nominal energy win.

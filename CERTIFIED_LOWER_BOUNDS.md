@@ -8440,3 +8440,11 @@ Actual J1J2/square_16_P_0.25, periodic4×4 and physical S·S convention. Full M0
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | J1J2/square_16_P_0.25 | -4813/8000 J/site | -4813/125 | J1J2-P16-A1-TRIPLET-FULL-RANK | ready; strict independently verified full finite symmetry rank lower |
+
+## Actual J1J2 P16 j=.5 complete first singlet and ground lower (December 27)
+
+Actual J1J2/square_16_P_0.5 periodic4×4, physical spin J with raw Pauli total4×physical. Complete M0 12870 states/36 symmetry blocks, central199 split A1 107/B1 92, all39 fixed F64/F256 exact PASS, 1105577 residual entries (27 weighted,12 direct), independent full orbit and trial literal spin ladder checks. Unique pure S0 A1 k0 ground and S0 B1 k0 first; ground L−8.468/U−8.457923351394, first L−8.149/U−8.138985587437, next C2−8.128. Exact global lower −8.468/16=−2117/4000 J/site, storage total −33.872=−4234/125. Gap [.308923351394,.329014412563] J, next≥.010985587437. Prior S≥1 lower−7.603 implies≥.535985587437 above first; inherited not new. Prior upper unchanged, nominal ED slightly stronger. No phase, continuum coupling interpolation or TDL. [Independent FULL PASS](research/certified-J1J2-P16-j05-full-first-excitation/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| J1J2/square_16_P_0.5 | -2117/4000 J/site | -4234/125 | J1J2-P16-A1-B1-FULL-RANK | ready; strict independently verified full finite symmetry rank lower |

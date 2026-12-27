@@ -1,0 +1,10 @@
+{
+  "actual": "J1J2/square_16_P_0.5",
+  "priorPhysicalI": "9e629d16c1bc262f2d64bacedff3ce5b1563408d",
+  "priorPhysicalII": "57e51cfc9ce70b05ba0eb56e8e3cfd7324c40a2c",
+  "priorSpin": "global S0, S>=1 L=-7.603, U0=-8.457923351394",
+  "method": "full M0 36 blocks, central A1/B1 split, pure S0/S1 candidates, F64/F256 and .004J reserve fixed; no precision or cap growth",
+  "gate": "first identity and both intervals≤.03 J, strict gap and third separation≥.005; else rigorous scoped competing bounds",
+  "cutRule": "L0=floor1000(min(prior exact U0, projected E0)-.01),L1=floor1000(projected E1-.01),C2=ceil1000(projected E1+.01); require U0<L1 and next external Ritz−C2≥.005",
+  "source": "1ff73f41356f5c219b2a0cd36ac0d89149e4df12"
+}
