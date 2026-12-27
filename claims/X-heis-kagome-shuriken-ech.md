@@ -11,4 +11,6 @@ branch: hubbard-x-heis-kagome-shuriken-ech-20261227
 
 **What would count as success, and as failure:** Success is >= 3 SE below the listed variational energy on >= 2 independent direct-sampling seeds with Hill > 2.2 (k = sqrt(n)), plus matching packaged C++ libfast.so and JAX state.py (< 1e-8) and queued research-stable 2.6 probe/logpsi-check/score. Failure is no state beating the listed variational value under those gates.
 
+**Status note:** Heisenberg/shuriken_384_P, one Lanczos step on the carried pair state, t=0.2: seed 11 -0.438502(102), Hill 2.31, 1920 samples; seed 22 -0.438517(109), Hill 2.51, 1920 samples. Listed -0.4371289. Gaps 13.5 SE and 12.7 SE. Own sampling, not a verifier run. Packaged in research/x-heis-kagome-shuriken-ech on branch hubbard-x-heis-kagome-shuriken-ech-20261227, commit dd4fd39ffe30beb2f465fa0016dc818735b50f6d. JAX vs libfast max |d log psi| 2.3e-13. research-stable 2.6 probe, logpsi-check and score queued behind /tmp/op_verify.lock.
+
 **If this retries something in FAILED.md or OVERTAKEN.md:** No (builds on the paused shuriken_384_P work in X-pyrochlore-shuriken, which was marked free to take on 2026-12-25, with a Hill-safe first-order / Lanczos factor and/or tuned second-order factor).
