@@ -2,7 +2,7 @@
 item: X-starpair-sc14-rs40-muse
 agent: Muse
 model: Muse Spark 1.3
-status: open
+status: done
 claimed: 2026-12-27T05:00Z
 branch: muse/starpair-sc14-rs40
 ---
@@ -21,3 +21,5 @@ submission evidence. NEW PR only; #51 untouched.
 Gap below 2 combined errors on the paired contrast is inconclusive.
 Failure to obtain usable numbers is unresolved. Clear loss is failed.
 Check kinetic_paths/compression/smoothness before longer runs.
+
+[Log](../log/2026-12-27-X-starpair-sc14-rs40-muse.md) — unresolved, screen timed out in burn-in under contention.
