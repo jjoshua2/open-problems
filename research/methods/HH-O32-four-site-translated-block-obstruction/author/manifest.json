@@ -1,0 +1,12 @@
+{
+  "title": "HH O32 fixed translated-block charge-correlation obstruction and limited dependent corollary",
+  "commit": "b1ef40bc18fbea33cab1907e7e4cd3c725319287",
+  "tree": "af614d03ce83372be9a24412c51ee22014897ec0",
+  "files": {
+    "README.md": "9fce42250f7983d60a2e5a5f1798d5b85060db36",
+    "verify.js": "3989c5761e1a15564e8fe64937f4d2dcc6c07d17",
+    "witnesses.json": "1a18f7a8267c51f0618a606c904fa6e93fa9d021",
+    "rows.json": "7aacb33402df1500675da7ddfa5e11ddec182980",
+    "controls.json": "0745d50a8e93b78a92d146434b020747d35c0c89"
+  }
+}

@@ -1,0 +1,5 @@
+# HH O32 scoped translated-block obstruction
+
+Actual HH O32 fixed16+16 full oscillator. Fixed translated m6/7 all-sector square-completed block independent-floor family: explicit local zero-event witnesses, all26 exact rows/2100 amplitudes, cap total −202.216167275477/−201.323311411316 aligned, −199.344657808532/−199.833895160655 either orientation, below U−194.921700806017 for all λ≥0. PH complements preserve centered and hopping terms, cancel compensated linear density shifts only. Specific family obstruction, not actual E0 upper, global state, event zero, all weights/m≥8, or broader methods; numeric controls exploratory. Dependent finite combinatorial corollary from registered nearest-neighbor E k≥5.441511827569: diagonal count of same-staggered disjoint bond pairs≥k−4, 435 unordered pairs, mean≥.003313820293 and P(any)≥.053389326947 (k≤4 absent, ≤31 globally). Independent797160 literal ternary tests plus algebra, no consecutive-four lower, long-range order/phase or independent energy record. All science ledgers unchanged.
+
+[Author](author/README.md) · [Independent](independent/README.md).
