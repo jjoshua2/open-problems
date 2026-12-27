@@ -1,5 +1,7 @@
 # Three-wave tests at rs = 40
 
+**[Follow-up with wider 2D and 3D fits](followup/README.md)** reports paired gains of 0.787 ± 0.015 and 0.436 ± 0.014 µHa/e over the same two parents. It includes direct sampling, matched spin controls and the status of the separate harmonics.py verification. This page preserves the first experiment.
+
 These are paired research estimates on two specific finite cells. Lower energy is better.
 The difference is candidate minus its own frozen parent, in µHa per electron.
 The [original entries](inputs.json) have unchanged weights and source. Neither
