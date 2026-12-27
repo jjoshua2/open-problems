@@ -1,0 +1,120 @@
+{
+  "instance": "Holstein/chain_12_P_e4_w1_g1",
+  "source": "2348c933659dca22ddc45a0504273705883df334",
+  "status": "author exact, independent audit pending",
+  "upper": "-10.788619603198",
+  "previousWarm": "-10.786677361091",
+  "priorRank3": "-10.760735160578",
+  "nominal": "-10.77",
+  "primaryGain": "0.027884442620",
+  "optionalGain": "0.001942242107",
+  "optionalGate": "FAIL by 0.000057757893 (primary/stretch PASS)",
+  "firstWarmManifest": "03a748468200e2b36eb40383301f521ce598cfc0",
+  "rank3Manifest": "2b2baf31c42182504a0745119e574c3c64834870",
+  "scope": "full oscillator Rayleigh below listed nominal comparator; no lower change, ground equality or TDL claim",
+  "fullRowReplay": true,
+  "files": [
+    {
+      "name": "p12_iter_rank4_exact_refinement_20261227.md",
+      "sha": "65a014b730829f521ed760beb79db1f086d883ff",
+      "chars": 8931,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_warm_rank4_iterative_select_20261227.js",
+      "sha": "eaf29d818fcc00c30035e07a18bba5d4659bdc70",
+      "chars": 5817,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_iter_rank4_canonical_manifest_20261227.json",
+      "sha": "5c086ed29dd5d21503bb464c539d0281132e0dda",
+      "chars": 1660,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_iter_rank4_canonical_00_20261227.txt",
+      "sha": "a02a4509832e9816a175492f5c61225efbb26d0d",
+      "chars": 40000,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_iter_rank4_canonical_01_20261227.txt",
+      "sha": "147f37a224e4272ac5eb3d95888e85fee2f468b2",
+      "chars": 40000,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_iter_rank4_canonical_02_20261227.txt",
+      "sha": "aad8bc5fcc0cfdb356a85af8fc13d8c833002d18",
+      "chars": 40000,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_iter_rank4_canonical_03_20261227.txt",
+      "sha": "cd27aef59c2156a8e06e70c0ad9717ace4b57ad8",
+      "chars": 40000,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_iter_rank4_canonical_04_20261227.txt",
+      "sha": "49dea7cd56c0d3fc54999dfcaddb16917bcd2bdd",
+      "chars": 40000,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_iter_rank4_canonical_05_20261227.txt",
+      "sha": "611983805344d31fa87f6836d52022cbd0afc333",
+      "chars": 40000,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_iter_rank4_canonical_06_20261227.txt",
+      "sha": "d22e538938ada00e58be5c1db2a8822d2e9044b3",
+      "chars": 40000,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_iter_rank4_canonical_07_20261227.txt",
+      "sha": "04470f9c6ce46850646f7ab8420cf436c63604c1",
+      "chars": 40000,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_iter_rank4_canonical_08_20261227.txt",
+      "sha": "4047c1bc632a9ff0f8535bbd8e59424f3bcc3d26",
+      "chars": 40000,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_iter_rank4_canonical_09_20261227.txt",
+      "sha": "ecbf0f1611336bfbb68f0018ddea70131ab24f32",
+      "chars": 40000,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_iter_rank4_canonical_10_20261227.txt",
+      "sha": "f4186442795b681fae59869a000beee816a169e9",
+      "chars": 40000,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_iter_rank4_canonical_11_20261227.txt",
+      "sha": "6913fd4a04d98dd9ba9cbcc93c559aedbd88c3b8",
+      "chars": 40000,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_iter_rank4_canonical_12_20261227.txt",
+      "sha": "eef071a3e4c6cc02a43d6e2664fc24a113b7750d",
+      "chars": 40000,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_iter_rank4_canonical_13_20261227.txt",
+      "sha": "858d69bbf45543585b2ab698005e1b4d6e7d835d",
+      "chars": 13252,
+      "byteReadback": true
+    }
+  ]
+}

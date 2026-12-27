@@ -1,0 +1,109 @@
+{
+  "instance": "Holstein/chain_12_P_e4_w1_g1",
+  "status": "author exact, independent audit pending",
+  "competitorScope": "all S>=1, full physical oscillator Hilbert space",
+  "lower": "-10.766119603198",
+  "explicitU": "-10.788619603198",
+  "spinGapLower": "0.0225",
+  "priorFirstLower": "-10.779619603198",
+  "priorFirstGap": "0.009",
+  "primary": "PASS .005",
+  "stretch": "PASS .02",
+  "scope": "finite spin excitation separation only, no global singlet excitation gap, no energy endpoints/phase/TDL",
+  "qFirst": "52fe0a73b2ca1a2a87d0052737f990f7fa52a002",
+  "qFinal": "1da38ea683e0ff93898fda2b3992aa2440e57150",
+  "files": [
+    {
+      "name": "p12_S1_full_oscillator_gap_author_20261227.md",
+      "sha": "8d1084005ca2fd95ed4306e01b2f782a56683ab2",
+      "chars": 10414,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_S1_electron_relative_20261227.js",
+      "sha": "b9b76b83e8d64a198c003b8a6bd59866fd8c5748",
+      "chars": 1296,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_S1_electron_tail_knots_20261227.json",
+      "sha": "5051e34a0e60257142a754f20209a1ce0e5aecb8",
+      "chars": 16442,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_S1_rank_tail_nonuniform_20261227.js",
+      "sha": "9f8752c5ba77cb2e9e3f03f18c22e3e6c234701e",
+      "chars": 933,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_S1_coarse6_exact_rows_20261227.js",
+      "sha": "59c828dc2a7b24ad5cabc9482a15fccde8db7009",
+      "chars": 3366,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_S1_coarse6_decode_knots_20261227.js",
+      "sha": "4b64505ad319335aa73e28ff9349b41da9ba7f68",
+      "chars": 1110,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_S1_coarse6_reflection_CG_20261227.js",
+      "sha": "049b35ecfc5320e3523177526e0c6bf487da918f",
+      "chars": 3736,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_S1_coarse_numeric_20261227.js",
+      "sha": "938b325e37162a091fcabfff4fde4d92af685f9a",
+      "chars": 2529,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_S1_coarse6_exact_receipts_first_20261227.json",
+      "sha": "27e48db77512df2fbc243d4808033c2244f09079",
+      "chars": 25666,
+      "byteReadback": true
+    },
+    {
+      "name": "p12_S1_coarse6_exact_receipts_final_20261227.json",
+      "sha": "6f521c2e856b41db4365d96a90c6b15706d503c7",
+      "chars": 25685,
+      "byteReadback": true
+    },
+    {
+      "name": "first-q-manifest.json",
+      "sha": "52fe0a73b2ca1a2a87d0052737f990f7fa52a002",
+      "chars": 2650,
+      "readback": true
+    },
+    {
+      "name": "final-q-manifest.json",
+      "sha": "1da38ea683e0ff93898fda2b3992aa2440e57150",
+      "chars": 2651,
+      "readback": true
+    },
+    {
+      "name": "prior-U-author-manifest.json",
+      "sha": "5d742725386837ee85f5dc14c6dc9478e1257902",
+      "chars": 3734,
+      "readback": true
+    },
+    {
+      "name": "prior-U-independent-audit.md",
+      "sha": "c54d2296471ffd2fc00bb0aaecd3925ace6ed54e",
+      "chars": 20481,
+      "readback": true
+    },
+    {
+      "name": "source.json",
+      "sha": "2348c933659dca22ddc45a0504273705883df334",
+      "chars": 3163,
+      "byteReadback": true,
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "liveSame": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "files": {
+    "INDEPENDENT.md": "f95ef3cd24671fe9c4acabc631949f3fa3f5ae53",
+    "verify.js": "8d29fa40a652b4b10383880738f9a501ffeb6c2e",
+    "initial-rows.json": "2cbc24c87db9a825bbb0ed80b7403da8b02d44d8",
+    "final-rows.json": "ce2f4c7f8621cf7ef5326eec8011cee56f46692a",
+    "knots.json": "5051e34a0e60257142a754f20209a1ce0e5aecb8",
+    "initial-q-manifest.json": "52fe0a73b2ca1a2a87d0052737f990f7fa52a002",
+    "final-q-manifest.json": "1da38ea683e0ff93898fda2b3992aa2440e57150",
+    "source.json": "2348c933659dca22ddc45a0504273705883df334"
+  },
+  "prior": {
+    "source": "2348c933659dca22ddc45a0504273705883df334",
+    "Uarchive": "2c2c3b67e49b592374cfd0be81eae3f7ee059933",
+    "UpeerReceipts": "9c35fd3713c61616a1ac5d963b5eb0357e0a6b76",
+    "Uindependent": "c54d2296471ffd2fc00bb0aaecd3925ace6ed54e"
+  },
+  "qChunkRefs": "All 34 source chunks in original manifests fetched and checked exact length, decoded complete; no duplicate upload.",
+  "status": "independent FULL PASS S>=1 gap >=.0225 t, not global"
+}

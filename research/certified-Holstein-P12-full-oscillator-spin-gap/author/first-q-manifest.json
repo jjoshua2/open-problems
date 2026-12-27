@@ -1,0 +1,115 @@
+{
+  "M": 9,
+  "m": 6,
+  "K": 5005,
+  "canonicalCount": 551775,
+  "codec": "base64 zigzag LEB128 of successive q differences, initial previous=0",
+  "bytes": 988001,
+  "chars": 1317336,
+  "base64SHA256": "1e62920f5a00b7a914ed4011f0f2fab0418a9e241d4875e2a0c5d860b3d8d82e",
+  "canonicalJSONSHA256": "d95983001e846490cdf19bcebc12a271e44a955d5f80bf91ba16e87178c702c2",
+  "chunks": [
+    {
+      "i": 0,
+      "sha": "7e7c10ce808e11df4f0aa1b360d39f8d13ba9906",
+      "chars": 80000,
+      "byteReadback": true
+    },
+    {
+      "i": 1,
+      "sha": "5d4554ba0017c23372887acdcac426d44f1aa7f5",
+      "chars": 80000,
+      "byteReadback": true
+    },
+    {
+      "i": 2,
+      "sha": "171d1f809c1856ccba099d957707c3b89a73aa53",
+      "chars": 80000,
+      "byteReadback": true
+    },
+    {
+      "i": 3,
+      "sha": "a6a1c13f7cf74ea1cb65d10ad2d74eb606e6a317",
+      "chars": 80000,
+      "byteReadback": true
+    },
+    {
+      "i": 4,
+      "sha": "75ce378d6a297a9b8bf445046ac4056758f3924c",
+      "chars": 80000,
+      "byteReadback": true
+    },
+    {
+      "i": 5,
+      "sha": "4eb009fc4127ef0c51b672bf6770df5690ea3f68",
+      "chars": 80000,
+      "byteReadback": true
+    },
+    {
+      "i": 6,
+      "sha": "01dbb33b771ae362632465eb393ce04e48422005",
+      "chars": 80000,
+      "byteReadback": true
+    },
+    {
+      "i": 7,
+      "sha": "e1fab1ad6d863bf7cb2186362fc9eafd25145d52",
+      "chars": 80000,
+      "byteReadback": true
+    },
+    {
+      "i": 8,
+      "sha": "a699226604727b0b08052fe0879c2bbf64b860c8",
+      "chars": 80000,
+      "byteReadback": true
+    },
+    {
+      "i": 9,
+      "sha": "ed906cae66c93caba37c628c065bcf8811f64c47",
+      "chars": 80000,
+      "byteReadback": true
+    },
+    {
+      "i": 10,
+      "sha": "1cf44ad720584321bcfcfb8be150cba9ba0f8154",
+      "chars": 80000,
+      "byteReadback": true
+    },
+    {
+      "i": 11,
+      "sha": "cc505408fb0adb580a9b20f520f826778b48f725",
+      "chars": 80000,
+      "byteReadback": true
+    },
+    {
+      "i": 12,
+      "sha": "ffb3a9137533859a29f327e655a16ef2c32af1bb",
+      "chars": 80000,
+      "byteReadback": true
+    },
+    {
+      "i": 13,
+      "sha": "0a5c5c11d69e8fcede2aebd2881d179699a23771",
+      "chars": 80000,
+      "byteReadback": true
+    },
+    {
+      "i": 14,
+      "sha": "b08912c26448c2a1bbc5068d3ab866490bcc9352",
+      "chars": 80000,
+      "byteReadback": true
+    },
+    {
+      "i": 15,
+      "sha": "720cfcd75b065e77e7b0717cf8cb0b3ecf1ad86c",
+      "chars": 80000,
+      "byteReadback": true
+    },
+    {
+      "i": 16,
+      "sha": "f42bfbc14d5d98f317854fc1c7922f6a9ebd91b4",
+      "chars": 37336,
+      "byteReadback": true
+    }
+  ]
+}
