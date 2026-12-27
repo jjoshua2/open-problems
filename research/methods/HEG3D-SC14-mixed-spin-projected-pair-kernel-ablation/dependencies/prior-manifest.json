@@ -1,0 +1,14 @@
+{
+  "title": "SC14 100 product orbit + 27 connected rank3 larger bounded material-gate nonwin",
+  "files": {
+    "selection.js": "9eb462f93a3998d9161505c14bd410f61adc66bc",
+    "extension.js": "e7fcfd32ae4ab803348cb5e6b96143f8419842de",
+    "contract.js": "a2d719622c0752d06549e234d8397b4f5a7ceca5",
+    "q.json": "fff5b3354379c98852ff2e9c63fd44e273bdfffd",
+    "rows.json": "fc2b9707e8f39e9193d2a0cc45e6d5b187007431",
+    "constants.json": "70e8e64264ceed8314470f6bd3c3aedaea9f2b4e",
+    "matrix.json": "df0360aba85be6ba830498d5fccedf589f10a451",
+    "source.json": "3c8f2decb634e7aa64bebc2c9cf9bbec5334be42",
+    "README.md": "d0b5c14e08f2039ec5f656668fbbb6c1a5920b6f"
+  }
+}
