@@ -1,0 +1,13 @@
+{
+  "status": "INDEPENDENT FULL PASS scoped nonwin",
+  "author": "d77299320af0886e62ac4ebe25dbc53b49755397",
+  "files": {
+    "alternate": "8c8bb1ce8f3d0275a5e3dca699acfec48c4410e4",
+    "rows": "513fe362def06bf6ca63b8348deae2e13e5c0031",
+    "sources": "8de1a2d581b17d95c9e5e3ef45680cc518eafceb",
+    "readme": "2290a2cf1a1bde50481efd34f2bad70cfcd706e3"
+  },
+  "bound": "1.008428320101",
+  "idealNoError": "1.007341363368",
+  "coarse": "0.975077164576"
+}

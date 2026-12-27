@@ -1,0 +1,612 @@
+{
+  "actual": [
+    {
+      "id": "HEG2D/square_18_P_9_9_0.1",
+      "path": "data/HEG2D/square_18_P_9_9_0.1.json",
+      "sha": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 0.1,
+        "twist": "Gamma"
+      },
+      "n_sites": 18,
+      "boundary": "P",
+      "lattice": "square",
+      "model": "HEG2D",
+      "matching": true
+    },
+    {
+      "id": "HEG2D/square_18_P_9_9_0.5",
+      "path": "data/HEG2D/square_18_P_9_9_0.5.json",
+      "sha": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 0.5,
+        "twist": "Gamma"
+      },
+      "n_sites": 18,
+      "boundary": "P",
+      "lattice": "square",
+      "model": "HEG2D",
+      "matching": true
+    },
+    {
+      "id": "HEG2D/square_18_P_9_9_1",
+      "path": "data/HEG2D/square_18_P_9_9_1.json",
+      "sha": "92bb706e3759c0a8ea8c43cacee12f6b75795a92",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 1,
+        "twist": "Gamma"
+      },
+      "n_sites": 18,
+      "boundary": "P",
+      "lattice": "square",
+      "model": "HEG2D",
+      "matching": true
+    },
+    {
+      "id": "HEG2D/square_18_P_9_9_2",
+      "path": "data/HEG2D/square_18_P_9_9_2.json",
+      "sha": "4515097b80019c6b5c919581b0c463dadee2099c",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 2,
+        "twist": "Gamma"
+      },
+      "n_sites": 18,
+      "boundary": "P",
+      "lattice": "square",
+      "model": "HEG2D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_0.1",
+      "path": "data/HEG3D/sc_14_P_7_7_0.1.json",
+      "sha": "b0954f254e7a557ed473c7134f29aceeba9357fe",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.1,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_0.2",
+      "path": "data/HEG3D/sc_14_P_7_7_0.2.json",
+      "sha": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.2,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_0.3",
+      "path": "data/HEG3D/sc_14_P_7_7_0.3.json",
+      "sha": "3b9f96d7bfb15d0ae89cacbdab8ee874536213da",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.3,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_0.4",
+      "path": "data/HEG3D/sc_14_P_7_7_0.4.json",
+      "sha": "9ac604a4d7cb4289ec2d7ffe29528913beb2092d",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.4,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_0.5",
+      "path": "data/HEG3D/sc_14_P_7_7_0.5.json",
+      "sha": "149a74c455ba3b2acbc3035bfc09d1c4c64f1eec",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.5,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_0.6",
+      "path": "data/HEG3D/sc_14_P_7_7_0.6.json",
+      "sha": "08a58723325adeec67d3bf44093a9ee07e471318",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.6,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_0.7",
+      "path": "data/HEG3D/sc_14_P_7_7_0.7.json",
+      "sha": "57fdbe5da52df5508d9decec020197ff61e79925",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.7,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_0.8",
+      "path": "data/HEG3D/sc_14_P_7_7_0.8.json",
+      "sha": "b108c038badc5661a325b017167ead65e4dec4cf",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.8,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_0.9",
+      "path": "data/HEG3D/sc_14_P_7_7_0.9.json",
+      "sha": "16d15c4d2aac6cb81d762dbaebff47ea70fbb9a3",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.9,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_1",
+      "path": "data/HEG3D/sc_14_P_7_7_1.json",
+      "sha": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 1,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_10",
+      "path": "data/HEG3D/sc_14_P_7_7_10.json",
+      "sha": "3cd945a40fd84e3130b3f025b15f6fd1fc591a5b",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_100",
+      "path": "data/HEG3D/sc_14_P_7_7_100.json",
+      "sha": "f14d454ec9141662079478c7490b610568da005f",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 100,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_15",
+      "path": "data/HEG3D/sc_14_P_7_7_15.json",
+      "sha": "d52eb28037dfaa97871c89b7ea519378614b102e",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 15,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_2",
+      "path": "data/HEG3D/sc_14_P_7_7_2.json",
+      "sha": "52b1cd27e4ae0f99410365b7831873328eb585d9",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 2,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_20",
+      "path": "data/HEG3D/sc_14_P_7_7_20.json",
+      "sha": "a234ecb1727f8e84e82092ea29baaf3f1a754d62",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_3",
+      "path": "data/HEG3D/sc_14_P_7_7_3.json",
+      "sha": "f3ccd62ccffadd4ecc20026500d93d992afa0274",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 3,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_30",
+      "path": "data/HEG3D/sc_14_P_7_7_30.json",
+      "sha": "a4aded0a49d8e04a2787f31d9e249aa6d8e5a704",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_4",
+      "path": "data/HEG3D/sc_14_P_7_7_4.json",
+      "sha": "c7326eef430e911403904bb4dcc3e68e3c2f5a69",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 4,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_40",
+      "path": "data/HEG3D/sc_14_P_7_7_40.json",
+      "sha": "9cead4a4c9856dde010a85c0a688e1ae35d4c0a5",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 40,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_5",
+      "path": "data/HEG3D/sc_14_P_7_7_5.json",
+      "sha": "4f325694af52b122b1061776b91b9ed429b439cc",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 5,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_50",
+      "path": "data/HEG3D/sc_14_P_7_7_50.json",
+      "sha": "62767b7b1bedfeebbf6ffcbe9d4ff1f901f35cb1",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_6",
+      "path": "data/HEG3D/sc_14_P_7_7_6.json",
+      "sha": "34181b5ad9ac13228945afe43fb7498a1f98552d",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 6,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_60",
+      "path": "data/HEG3D/sc_14_P_7_7_60.json",
+      "sha": "a545e9611590d6f168dd75080fc6ed093246303c",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 60,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_7",
+      "path": "data/HEG3D/sc_14_P_7_7_7.json",
+      "sha": "dfd9b09357f1d9da338cbee17e8880d62581b194",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 7,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_70",
+      "path": "data/HEG3D/sc_14_P_7_7_70.json",
+      "sha": "eaf93d1bf32cf5c004055c7ffeea67083f22bd52",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 70,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_8",
+      "path": "data/HEG3D/sc_14_P_7_7_8.json",
+      "sha": "394924eb6d173f11720949183c92c907495f2e4a",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 8,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_80",
+      "path": "data/HEG3D/sc_14_P_7_7_80.json",
+      "sha": "17d1e1f5e0432e6c7f4398ebd0cd9593adef83e5",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 80,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_9",
+      "path": "data/HEG3D/sc_14_P_7_7_9.json",
+      "sha": "686138660589171819f87cdc43b88f6cccc18329",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 9,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_90",
+      "path": "data/HEG3D/sc_14_P_7_7_90.json",
+      "sha": "0fcfc2c7b1090281963411a49ba1d62c48429f90",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 90,
+        "twist": "Gamma"
+      },
+      "n_sites": 14,
+      "boundary": "P",
+      "lattice": "sc",
+      "model": "HEG3D",
+      "matching": true
+    }
+  ],
+  "lower": {
+    "sha": "41e69c6ba7f5c755cb66caf922aa05daf789b785",
+    "lines": [
+      "HEG2D/square_18_P_9_9_0.1,72169/1800,72169/100,40.093888888888,721.69,18,HEG2D-ROTATED-RANK-ONE-SCHUR,\"ready; original full continuum weighted H1 residual and rotated complement, independently exact audited\",Planar N18 rs.1 rotated rank-one weighted residual continuum lower,8075,7,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L8075",
+      "HEG2D/square_18_P_9_9_0.5,138487/1000000,1246383/500000,0.138487,2.492766,18,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2012,4,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L2012",
+      "HEG2D/square_18_P_9_9_1,-55851/125000,-502659/62500,-0.446808,-8.042544,18,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2013,4,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L2013",
+      "HEG2D/square_18_P_9_9_2,-183839/500000,-1654551/250000,-0.367678,-6.618204,18,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2014,4,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L2014",
+      "HEG3D/sc_14_P_7_7_0.1,149651/1400,149651/100,106.893571428571,1496.51,14,HEG3D-ROTATED-DENOMINATOR-REUSE,ready; original full continuum rank-one rotation and all-momentum weighted residual independently exact audited,SC14 rs.1 rotated rank-one full continuum lower,8115,9,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L8115",
+      "HEG3D/sc_14_P_7_7_0.2,1777/70,1777/5,25.385714285714,355.4,14,HEG3D-SC14-DILATED-Q-FESHBACH,\"ready; original full continuum lower, independent affine donor and infinite tail replay\",SC14 .1/.2 affine density-dilated full continuum Feshbach lower,7984,8,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L7984",
+      "HEG3D/sc_14_P_7_7_0.3,2609171/250000,18264197/125000,10.436684,146.113576,14,HEG3D-SIGNED-Q0-CAR,\"ready, stronger rigorous finite lower floor; independent replay\",Finite zero-mode Parseval refinement of signed HEG (2026-12-25 UTC),5611,6,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L5611",
+      "HEG3D/sc_14_P_7_7_0.4,2746139/500000,19222973/250000,5.492278,76.891892,14,HEG3D-SIGNED-Q0-CAR,\"ready, stronger rigorous finite lower floor; independent replay\",Finite zero-mode Parseval refinement of signed HEG (2026-12-25 UTC),5612,6,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L5612",
+      "HEG3D/sc_14_P_7_7_0.5,9403/2800,9403/200,3.358214285714,47.015,14,HEG3D-SC14-DILATED-Q-FESHBACH,\"ready; original full continuum lower, independent affine donor and infinite tail replay\",SC14 rs.5 affine density-dilated full continuum Feshbach lower,7967,8,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L7967",
+      "HEG3D/sc_14_P_7_7_0.6,420939/200000,2946573/100000,2.104695,29.46573,14,HEG3D-SIGNED-Q0-CAR,\"ready, stronger rigorous finite lower floor; independent replay\",Finite zero-mode Parseval refinement of signed HEG (2026-12-25 UTC),5614,6,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L5614",
+      "HEG3D/sc_14_P_7_7_0.7,1422761/1000000,9959327/500000,1.422761,19.918654,14,HEG3D-SIGNED-Q0-CAR,\"ready, stronger rigorous finite lower floor; independent replay\",Finite zero-mode Parseval refinement of signed HEG (2026-12-25 UTC),5615,6,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L5615",
+      "HEG3D/sc_14_P_7_7_0.8,993689/1000000,6955823/500000,0.993689,13.911646,14,HEG3D-SC-OPT-CHARGE,ready; exact optimized positive mixture,Dec 24: direct finite-cell optimization of radial charge weights,1784,4,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L1784",
+      "HEG3D/sc_14_P_7_7_0.9,88441/125000,619087/62500,0.707528,9.905392,14,HEG3D-SC-OPT-CHARGE,ready; exact optimized positive mixture,Dec 24: direct finite-cell optimization of radial charge weights,1785,4,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L1785",
+      "HEG3D/sc_14_P_7_7_1,507549/1000000,3552843/500000,0.507549,7.105686,14,HEG3D-SIGNED-Q0-CAR,\"ready, stronger rigorous finite lower floor; independent replay\",Finite zero-mode Parseval refinement of signed HEG (2026-12-25 UTC),5616,6,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L5616",
+      "HEG3D/sc_14_P_7_7_10,-2245253/32500000,-15716771/16250000,-0.06908470769230769,-0.9671859076923077,14,HEG-DENSITY-CONCAVITY-RECONCILE18,\"ready, exact finite chord independently audited; credited endpoints HEG3D-SIGNED-COMPACT-CAR + HEG-ZPF-STRICT-CHORD29\",Exact finite HEG scaled density-concavity reconciliation of active endpoint floors (2026-12-26 UTC),7368,7,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L7368",
+      "HEG3D/sc_14_P_7_7_100,-841093/100000000,-5887651/50000000,-0.00841093,-0.11775302,14,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6323,3,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L6323",
+      "HEG3D/sc_14_P_7_7_15,-807939/16250000,-5655573/8125000,-0.049719323076923075,-0.6960705230769231,14,HEG-ZPF-STRICT-CHORD29,\"ready, rigorous original chord with strict endpoints; independently verified\",HEG-ZPF-STRICT-CHORD29: dependent density-concavity restoration,6422,8,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L6422",
+      "HEG3D/sc_14_P_7_7_2,-57429/1000000,-402003/500000,-0.057429,-0.804006,14,HEG3D-SC-OPT-CHARGE,ready; exact optimized positive mixture,Dec 24: direct finite-cell optimization of radial charge weights,1787,4,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L1787",
+      "HEG3D/sc_14_P_7_7_20,-2513099/65000000,-17591693/32500000,-0.03866306153846154,-0.5412828615384615,14,HEG-ZPF-STRICT-CHORD29,\"ready, rigorous original chord with strict endpoints; independently verified\",HEG-ZPF-STRICT-CHORD29: dependent density-concavity restoration,6419,8,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L6419",
+      "HEG3D/sc_14_P_7_7_3,-113543/1000000,-794801/500000,-0.113543,-1.589602,14,HEG3D-SIGNED-Q0-CAR,\"ready, stronger rigorous finite lower floor; independent replay\",Finite zero-mode Parseval refinement of signed HEG (2026-12-25 UTC),5617,6,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L5617",
+      "HEG3D/sc_14_P_7_7_30,-2602381/97500000,-18216667/48750000,-0.02669108717948718,-0.37367522051282054,14,HEG-ZPF-STRICT-CHORD29,\"ready, rigorous original chord with strict endpoints; independently verified\",HEG-ZPF-STRICT-CHORD29: dependent density-concavity restoration,6430,10,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L6430",
+      "HEG3D/sc_14_P_7_7_4,-28709/250000,-200963/125000,-0.114836,-1.607704,14,HEG3D-SIGNED-COMPACT-CAR,\"ready, original rigorous finite lower floor; independent replay\",Signed compact Coulomb defect finite HEG transfer (2026-12-25 UTC),5593,6,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L5593",
+      "HEG3D/sc_14_P_7_7_40,-1323511/65000000,-9264577/32500000,-0.020361707692307694,-0.2850639076923077,14,HEG-DENSITY-CONCAVITY-RECONCILE18,\"ready, exact finite chord independently audited; credited endpoints HEG-ZPF-STRICT-CHORD29 + HEG3D-ZPF-STRICT-RS60\",Exact finite HEG scaled density-concavity reconciliation of active endpoint floors (2026-12-26 UTC),7361,9,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L7361",
+      "HEG3D/sc_14_P_7_7_5,-21313/200000,-149191/100000,-0.106565,-1.49191,14,HEG3D-SIGNED-COMPACT-CAR,\"ready, original rigorous finite lower floor; independent replay\",Signed compact Coulomb defect finite HEG transfer (2026-12-25 UTC),5594,5,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L5594",
+      "HEG3D/sc_14_P_7_7_50,-13369033/812500000,-93583231/406250000,-0.016454194461538462,-0.23035872246153846,14,HEG-DENSITY-CONCAVITY-RECONCILE18,\"ready, exact finite chord independently audited; credited endpoints HEG-ZPF-STRICT-CHORD29 + HEG3D-ZPF-STRICT-RS60\",Exact finite HEG scaled density-concavity reconciliation of active endpoint floors (2026-12-26 UTC),7371,4,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L7371",
+      "HEG3D/sc_14_P_7_7_6,-48629/500000,-340403/250000,-0.097258,-1.361612,14,HEG3D-SIGNED-COMPACT-CAR,\"ready, original rigorous finite lower floor; independent replay\",Signed compact Coulomb defect finite HEG transfer (2026-12-25 UTC),5595,6,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L5595",
+      "HEG3D/sc_14_P_7_7_60,-69017/5000000,-483119/2500000,-0.0138034,-0.1932476,14,HEG3D-ZPF-STRICT-RS60,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-RS60: independently re-certified dilute electron gas,6190,3,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L6190",
+      "HEG3D/sc_14_P_7_7_7,-44349/500000,-310443/250000,-0.088698,-1.241772,14,HEG3D-SIGNED-COMPACT-CAR,\"ready, original rigorous finite lower floor; independent replay\",Signed compact Coulomb defect finite HEG transfer (2026-12-25 UTC),5596,6,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L5596",
+      "HEG3D/sc_14_P_7_7_70,-1188941/100000000,-8322587/50000000,-0.01188941,-0.16645174,14,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6327,3,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L6327",
+      "HEG3D/sc_14_P_7_7_8,-16241/200000,-113687/100000,-0.081205,-1.13687,14,HEG3D-SIGNED-COMPACT-CAR,\"ready, original rigorous finite lower floor; independent replay\",Signed compact Coulomb defect finite HEG transfer (2026-12-25 UTC),5597,6,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L5597",
+      "HEG3D/sc_14_P_7_7_80,-104457/10000000,-731199/5000000,-0.0104457,-0.1462398,14,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6328,3,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L6328",
+      "HEG3D/sc_14_P_7_7_9,-74727/1000000,-523089/500000,-0.074727,-1.046178,14,HEG3D-SIGNED-COMPACT-CAR,\"ready, original rigorous finite lower floor; independent replay\",Signed compact Coulomb defect finite HEG transfer (2026-12-25 UTC),5598,6,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L5598",
+      "HEG3D/sc_14_P_7_7_90,-931739/100000000,-6522173/50000000,-0.00931739,-0.13044346,14,HEG3D-ZPF-STRICT-TRANSFER141,\"ready, original Claude witness; independently strict re-certified\",HEG3D-ZPF-STRICT-TRANSFER141: eleven additional density witnesses,6329,3,f388c38810c116ec75ed580b3e29f7017200613a,https://github.com/jjoshua2/open-problems/blob/793fb6cbe963f535f8ae514815ed9f39b64f9de7/CERTIFIED_LOWER_BOUNDS.md#L6329"
+    ]
+  },
+  "upper": {
+    "sha": "6ddb2f01c13df815134fd2e41514e925bcf69fff",
+    "lines": [
+      "| HEG2D/square_18_P_9_9_0.5 historical | 507557718481/1000000000000 = .507557718481 Ha/e | 9.136038932658 Ha (×18) | Explicit integer continuum Rayleigh state, 12001 old CID +256 residual-selected triples/quads; old exact same-trial lower .507763960053, strict gain ≥.000206241572 Ha/e. Independent tighter split .507557718348 upper separately reproduced. Fixed 9+9, zero momentum. | ph-AFQMC .5007±.0002 Ha/e; FN-DMC .5012±.0002, lower nominal; no record. | [Independent full literal CAR/Ewald proof](research/certified-heg2d-cid-residual-triples-quads/INDEPENDENT_AUDIT.md) |",
+      "| HEG2D/square_18_P_9_9_0.1 | 40138746676133/1000000000000 = 40.138746676133 Ha/e | 722.497440170394 Ha (×18) | Same 256 residual support transferred without reselection, exact new coefficients, old same-trial lower 40.138768618832, strict gain ≥.000021942699 Ha/e. Independent tighter split 40.138746675466 upper separately reproduced. | ph-AFQMC 40.14±.02 Ha/e; FN-DMC 40.13±.01 lower nominal; no statistical superiority or record. | [Independent full literal CAR/Ewald proof](research/certified-heg2d-cid-residual-triples-quads/INDEPENDENT_AUDIT.md) |",
+      "| HEG2D/square_18_P_9_9_0.5 | 507550624323/1000000000000 = .507550624323 Ha/e | 9.135911237814 Ha (×18) | Explicit integer continuum Rayleigh; 12001 old CID +268 fully orbit-completed determinant support in26 signed directions, contracted dimension27 (previous257); fixed9+9, zero momentum. Old component not symmetry-restored. Strict gain ≥0.000007093891 Ha/e over prior independently certified residual same-state lower. No restricted minimum claim. | ph-AFQMC .5007±.0002 Ha/e; FN-DMC .5012±.0002, lower nominal; no record. | [Independent full orbit/CAR/Ewald audit](research/certified-heg-orbit-compressed-cid/INDEPENDENT_AUDIT.md) |",
+      "Actual HEG3D/sc_14_P_7_7_1, simple cubic balanced7+7 Γ rs1, official pin/live f573cf8dcb51e77e695b67a794271d3669b7008b, continuum Hartree total/14 for Ha/e. Frozen19 spatial orbitals |n|²≤2 (38 spin), fixed sector zero momentum, reference |n|²≤1. All276 literal nonzero HF-connected doubles plus HF, exact signed literal CAR, momentum-pair denominator840. Explicit (1+T2+α T2²/2)|HF> from frozen CID q with both orders of disjoint excitations; 23376 compatible unordered pairs, 20136 generated quads and20130 nonzero (six exact cancellations), even raw numerator, not full exponential or selected spin eigenstate. Complete 20407 support diags and unordered nonzero Coulomb links3234 old-old/46728 old-new/419922 new-new, signed counts266918/202966 and both conjugate halves exactly once, norm/K/X independent. Independent fresh cubic neutral Ewald differentiation-free directed shell calculation and tail reproduces inherited ξ[-2.837297480,-2.837297479], all author directed intervals bit exact; no physical continuum cutoff assumption beyond explicit variational support. HF U8.491480604404, CID [8.229865306620,8.229865308423], 600triple+600quad residual control 1477 support and15348 links U8.225337484683 (fails .001/e target), α1 U8.215517852446, α1.079 selected [8.215441094276,8.215441096079] total (exact total/14=.5868172211485, conservative outward .586817221149/e); gain≥.014424210541 total/.001030300752 Ha/e from CID lower, target passes. Optional tighter independent scalar same-witness U8.215441095213 archived no new state, author conservative selected. Material gain but much larger support, not equal-cost/time or general superiority, no restricted eigenminimum/global lower. First dedicated exact upper registered, nominal VMC7.96391±.0000196 and FCIQMC7.958976±.0004 total stronger; separate user VMC submissions untouched; no nominal record, S², phase/TDL. Author d09d179dc42f0d26803833ee6eadc1bc8b99a2c8 peer detached422ee76d06c771eeaca3369612675feeb5375744 [independent exact proof and controls](research/certified-HEG3D-SC14-disconnected-quadruples/independent/README.md).",
+      "| HEG3D/sc_14_P_7_7_1 | 8215441096079/14000000000000 Ha/e = .586817221149 outward | 8.215441096079 Ha total | Explicit same CID plus disconnected T2²/2 coefficient product α1.079, exact continuum Rayleigh | First dedicated U, matched CID gain≥.001030300752/e, nominal stronger | [Independent exact proof](research/certified-HEG3D-SC14-disconnected-quadruples/independent/README.md) |",
+      "| HEG3D/sc_14_P_7_7_0.5 | 48056135338744/14000000000000 Ha/e =3.432581095625 outward | 48.056135338744 Ha total | Explicit 277 CID plus 1200 complete donor-selected quadruples, α1.079 frozen, exact continuum Rayleigh | First dedicated U, smaller matched support improvement, nominal stronger | [Independent exact proof](research/certified-HEG3D-SC14-equal-support-orbit-transfer/independent/README.md) |",
+      "| HEG3D/sc_14_P_7_7_0.1 historical | 1497265019414522/14000000000000 Ha/e | 1497.265019414522 Ha total | Directed exact bare plane-wave HF | First dedicated upper; nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-full-continuum-Feshbach-lower/independent/README.md) |",
+      "| HEG3D/sc_14_P_7_7_0.2 | 356313005993245/14000000000000 Ha/e | 356.313005993245 Ha total | Directed exact bare plane-wave HF | First dedicated upper; nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.2-full-continuum-Feshbach-lower/independent/README.md) |",
+      "| HEG3D/sc_14_P_7_7_0.1 historical | 748378533568177/7000000000000 Ha/e | 748378533568177/500000000000 Ha total | Exact 717 determinant signed cubic full continuum Rayleigh | Strict active U gain; CCSDT nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-signed-cubic-CI-upper/independent/README.md) |",
+      "| HEG3D/sc_14_P_7_7_0.1 historical | 213807232053591/2000000000000 Ha/e | 1496650624375137/1000000000000 Ha total | Exact 3045 determinant complete sphere CID signed continuum Rayleigh | Strict active U gain; CCSDT nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-complete-K6-CID-upper/independent/README.md) |",
+      "| HEG3D/sc_14_P_7_7_0.1 historical | 149665048486109/1400000000000 Ha/e | 149665048486109/100000000000 Ha total | Explicit 4245 determinant integer signed Rayleigh, whole target-orbit residual selection | Strict nonmaterial U gain; both material gates fail; CCSDT nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-orbit-folded-residual-CI/independent/README.md) |",
+      "| HEG3D/sc_14_P_7_7_0.1 historical | 213806310890091/2000000000000 Ha/e | 1496644176230637/1000000000000 Ha total | Exact 3681 determinant complete sphere signed continuum Rayleigh | Strict material by absolute .005 gate; alternate20% misses; CCSDT stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-complete-K8-CID-upper/independent/README.md) |",
+      "| HEG3D/sc_14_P_7_7_0.1 historical | 748313192059509/7000000000000 Ha/e | 748313192059509/500000000000 Ha total | Exact 6525 determinant complete sphere signed continuum Rayleigh | Strict material; CCSDT nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-complete-K10-CID-upper/independent/README.md) |",
+      "| HEG3D/sc_14_P_7_7_0.1 | 1496620532959661/14000000000000 Ha/e | 1496620532959661/1000000000000 Ha total | Exact 8333 determinant complete sphere signed continuum Rayleigh | Strict material, both gates narrow; CCSDT nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-complete-K12-CID-upper/independent/README.md) |"
+    ]
+  },
+  "physical": {
+    "sha": "1cfb1ebccd6574109b1c0df320cdb48b9c3ef999",
+    "lines": [
+      "- **Finite and thermodynamic canonical high-density 3D HEG thermal spin constraints:** 15 actual equal-spin SC cells, all 2,910 finite highest-weight spin cuts over 90 temperature endpoints and 42 TDL rows independently replayed, including prior audited uniform sector floors, exact CID trial uppers, infinite continuum free kinetic trace with rigorous geometric Gaussian tail/number-matching. No finite basis truncation or finite local-dimension entropy assumption. 75/90 endpoints some spin cut below 1%, 154 individual caps and20 cutoff temperatures improved. N14 r_s=.1, θ=kBT r_s²=.05, P(S≥1)≤.000015819453 (singlet ≥99.9984%) including smaller T. N14 r_s=.2 θ=.025 P(S≥1)≤.008757787034. TDL r<1, t=T/T_F, τ=t/(1−r), A=.24r/(1−r)+7.75τ²+7.29τ^(5/2); for p²>A, limsup (1/N)log P(S≥ceil(pN/2))≤−(p²−A)/(3τ); alternate B=.72r+7.75t²+7.29t^(5/2), choose valid stronger bound. E.g. r=.1,t=.05 p≥.237 exponentially suppressed, p≥.25 rate≥.03966/electron; r=.01,t=.025 p≥.091. Based on credited independent exact r_s=1 uniform spin-sector lower, DOS bound, highest-weight trace, compatible periodic balanced canonical limit. No exact phase, melting, Wigner or actual probability monotonicity claim. [Proof and independent audit](research/certified-heg-finite-thermal-spin-suppression).",
+      "**Independent PASS.** Fixed-density continuum periodic neutral HEG (physical Coulomb 1/r also in the 2D plane), scaled κ=r_s|q|, nonzero reciprocal q. Energy-weighted CAR matching retains kinetic particle-hole gap denominators; exact shell geometry regularizes Δ+τ before thermodynamic limit, then τ↓0, including arbitrarily small or large q. In compatible TDL ground-energy sequences, normalized charge and each Pauli spin intensity separately **B≤1.4 r_s/(1−r_s) in 3D (0<r_s<1), B≤6 r_s in 2D**; balanced fixed-species sequences also jointly obey same bound on charge+longitudinal spin intensity. Example 3D uniform r_s=.0001/.01/.1: .000138290082/.013967298192/.153640280110; 2D r_s=.01: .059540093245. Exact 364 wavevector/density and20 uniform evaluations, 64 strict 3D charge caps and63 2D same-slack comparator caps; inherited provisional rs1 LTS energy bracket [.50115,.61619] with credited detochenko upper, not accepted, prior planar smear and CID/HF exact energy inputs. No q=0 claim, no joint transverse symmetry assumption, no claim Bragg intensity exactly zero at fixed r_s, no Wigner phase or transition determination.",
+      "**Independent PASS.** In neutral periodic 3D continuum HEG, positive ball/sphere charge smear retains nonnegative compact real-space Coulomb defect, including correct self-image/background subtraction. For b<2a and scaled mean ordered neighbor count M_b=N^−1Σ_{i≠j}1{nearest-image distance≤b r_s}, V/N≥−C_a+(D_a(b)/2)M_b in scaled coordinates. With independently certified energy/kinetic slack, finite and compatible TDL ground-energy state caps: fraction with any neighbor ≤b r_s is bounded by M_b expectation (≥k neighbors by M_b/k), not microscopic geometry, Bragg order or phase. Actual **18 balanced SC Γ finite cells**, 126 exact local endpoints all improve default radius-one ball cap; 21 further strict localized-trial/chord gains, 2 finite same-sector chord gains. All18 b=.5 caps below1. N54 r_s50 M_.5≤.446930249374 (HF predecessor .826117052315), r_s100≤.313083922485. Exact variational BCC site trial within same SC cube N=2m³, disjoint compact radial orbitals, periodic same-subcell point Ewald and harmonic mean-value correction (1−1/N), improves explicit HF ceilings in actual N54 r_s20/50/100, r_s10/15 nonwins, not nominal MC record or energy-ledger change. **Ten TDL densities**, 70 exact endpoints,6 extra same-system chords; M_.5≤.835250234761 at r_s10, .448534107134 at50, .315082326141 at100, .227492481759 at200. Larger-radius/fraction-trivial caps retained. Prior audited rs1 bracket provisional and credited; no inference of Wigner crystal transition, density order or actual pair binding. Independent larger-cutoff rational Ewald (Mad upper −.895929255676568 vs retained author conservative −.895929255149), radial potential/kinetic integrals, full source and exact current60 lower anchor readbacks, all196 exact endpoint checks. [Proof and independent audit](research/certified-heg-low-density-close-neighbor).",
+      "[Exact proof and independent directed Ewald/Slater/cap audit](research/certified-heg2d-low-density-neighbor-caps/INDEPENDENT_AUDIT.md). 50 actual finite Gamma planar HEG rows, 350 radius endpoints, each normalized ordered close-neighbor count at half rs <1. Exact positive 3D radial smear restricted to planar dynamics with planar background πE(distance), independently optimized compact ball/sphere defect constants. 27 actual similarity-compatible localized compact trials, 25 strict deterministic HF upper wins (all weaker than nominal MC; incompatible23 HF-only); 175 improvements vs HF-derived cap and 5 same-geometry strict lower secant gains; all350 improved vs default smear. 18 compatible TDL rows separately, 17/18 localized HF upper wins, 119 cap improvements. Examples N113 polarized square rs75 M_.5≤.218674228952, N91 polarized triangular rs40≤.268421083673; TDL rs100 balanced/polarized .186899908317/.17721688492; rs200 .135398245713/.13048642257. **TDL first, then dilution:** limsup M_.5≤.01005452362 and M_1≤.063144972301, expected ordered local neighbor count (particle fraction with a neighbor bounded likewise). This is a local crowding/competing-class constraint, not zero contact, Wigner crystallization, Bragg order, phase, nominal MC record or finite-to-TDL extrapolation. No energy registry change.",
+      "## Balanced continuum HEG: local spin-number imbalance from Neumann kinetic bracketing",
+      "## Thermodynamic HEG fixed-density thermal response secants (off-leaderboard)",
+      "[Exact derivation and proof](research/methods/thermal-heg-pressure-response-secants/README.md) and [independent PASS](research/methods/thermal-heg-pressure-response-secants/INDEPENDENT_AUDIT.md). Balanced 3D periodic neutral canonical HEG, eight density calibrations, 35 exact free-energy anchors and 72 temperature/density response probes. Additional independently qualified isothermal witnesses at absolute T/Tref=23/45 and 68/45 transport separately to each fixed density; finite Gibbs concavity gives entropy and internal-energy secants with shared f(T) and correct liminf/sup, no differentiation of thermodynamic-limit free energy. **8 strict upper entropy and 8 upper internal-energy inequalities (same eight points); no strict lower or positive-entropy rescue**, 64 nonwins. Three initial apparent gains at rs1.8 removed by 11 adaptive exact elementary future-temperature controls. At rs3 and T/Tref=1/4, E/N upper .3341212858→.2982937383 Ha/e, scaled entropy Tref S/(Nk_B) upper 1.755774428→1.612464238. All 8 new caps beat every later-T secant using the exact ideal free energy minus the same Luo–Wei classical floor, certified by normalized canonical 600-shell ideal trials, positive energy/entropy margins. Does not compare all other interaction bounds. Same eight microscopic norm-only strict gains, larger benefit attributable to availability of additional temperature witnesses. rs2 transported witnesses do not improve responses in this screen. Independent alternate Decimal directed pressure, convex-hull LP, and exact shell trial checks reproduce all 35/72/8; prior stronger elementary and surface floors retained. No phase, Tc, entropy measurement, or official energy registry change.",
+      "## Thermal HEG coupling-direction potential-energy response (off-leaderboard)",
+      "## Finite planar HEG quantum kinetic constraint on commensurate square localization",
+      "## Actual finite 3D HEG: harmonic kinetic probability caps for partial fixed-aligned commensurate BCC occupancy",
+      "[Exact author proof](research/certified-heg2d-tagged-nearest-shell-broadening/README.md), [independent full H1, geometry and interval audit](research/certified-heg2d-tagged-nearest-shell-broadening/independent/INDEPENDENT_AUDIT.md), [all20 rows and controls](research/certified-heg2d-tagged-nearest-shell-broadening/rows.json). Actual fully polarized Γ periodic triangular HEG2D N16/N91 r_s30, same audited E≤U and Pauli K (U=r_s E/N already scaled, K=r_s² kinetic/site lower); neutral periodic Ewald and official Madelung-convention caveat preserved. No fixed pattern/orientation or translation premise. D_i nearest distinct-particle torus distance in r_s units, p mean fraction D_i<a, q mean fraction a≤D_i≤b, 0<a<b<half shortest period (all20 injectivity exact). Use radial h′=g≤0, g=−mr/2 inside a, g=(r²−b²)/(2r) inside shell, g=0 beyond b with m=(b²−a²)/a², G=(b²−a²)/(2a). h(D_i)=max over center branches; continuous gradient on radial breaks, nonnegative distributional singular contribution of max (logsumexp variance), ∆_i h(D_i)≥1_shell−m1_inner. Fubini, smooth periodic H¹ approximation, mixture Cauchy give q−mp≤G√(8T*(p+q)), T*=Σ||∇ψ||²/(2N). Positive-side only; no orientation/ground eigenstate assumption. Positive AIRR split K10 or tail3 separately: nearest ordered term once per tag, pc p+qc q+T*/r_s≤B=U+C, T*≥K on same budget, no second c subtraction or added duplicate reserves. Exact convex quadratic feasibility in p under fraction/Pauli budget, minimum by clamped vertex and endpoint; scaling preserves downward feasibility. Outward rational bisection. Markov gives unconditional probability of ≥η tagged fraction in shell ≤min(1,q_upper/η), no independence. 8/20 strict vs matched electro-only all trivial and all8 joint stronger than kinetic-only;12 broader widths≥.075 nonwins. At narrow halfwidths .025/.05, N16 oblique center1.72 q≤.375883090063/.721833545743; N91 oblique center1.77 ≤.375817900245/.722357508134. At triangular reference center1.90, N16 ≤.372647450050/.717947982225 and N91 ≤.373402590565/.719400268908. Thus quantum narrow spacing broadening without any preferred orientation or triangular over oblique preference; broader oblique patterns not excluded. Prior fixed-aligned reciprocal caps and far-distance ≥2 different observable, singular classical diagnostic separate, not kinetic-admissible premise or proof of these quantum caps. Independent alternate all80 ablation/endpoint checks, 240 scaled pairs and 80 positive weight guards, four source pin/live. Arbitrary finite-kinetic same-sector state with mean E≤U, no energy/phase/TDL or arbitrary pattern classification. Author 505865b770f374742813d81b0e0dadae4d8e6362, peer e58ada343c0bbc4dbfe6cda5e0bf7e2a7d000681."
+    ]
+  },
+  "planarCharge": {
+    "sha": "9def9be5bbf7774163ad03e2e9b5a82854eec06e",
+    "excerpt": "# Independent exact audit and tighter dilute planar first-shell coordination\n\n**PASS.** Author receipt 67af530100f8522dddeee0dd6f89d2288ad173b7. Attribution: Lluis Eriksson's AIRR ARR-2026-3P8GA555VQ9X2BB2, MIT companion c04174071c47d5078670d005a1bcfc8187beeadb. This is a refinement of the attributed class, not a priority or computation-of-exact-classical-optimum claim.\n\n## Proof and independent replay\n\nThe previous audited planar radial odd-Laguerre dual identity and Ewald normalization are unchanged (registry 4ba8bd280ae3fb5c377a3034976487e84c8b2ddb). In dimensionless density 1/pi, let H(y)=sum u_j L_(2j+1)(2y), w(r)=erfc(r)/r+exp(-r²)H(r²), f=1/r-w. The planar radial Fourier convention yields fhat(q)=pi*w(|q|/2). With C=f(0)=2/sqrt(pi)-sum u, integral w=pi C. After neutralizing background and self correction the periodic electrostatic lower is -C per particle, plus half the ordered nonnegative real-defect count weighted by w and half the matching both-sign reciprocal intensity. This uses all images and no independent per-observable energy budgets. Kinetic energy is nonnegative. The previously certified triangular trial upper has coefficient cstar=1.106102586708. Thus for ground or sufficiently near-ground sequences, thermodynamic limit first, dilution second, total normalized real+reciprocal reserve ≤2(C-cstar). A scaled near-ground error must vanish. No fixed-density tiny cap is asserted.\n\nExact globally nonnegative w is sufficient even with signed u. G(y)=erfc(sqrt y)+sqrt y exp(-y)H(y), derivative exp(-y)/sqrt y times [(1/2-y)H+yH'-1/sqrt(pi)]. G(0)=1,G(infty)=0; all possible extrema are enclosed if two directed exact rational versions of the derivative polynomial each have one root per disjoint interval, none elsewhere, and same sign on every gap. Independent recurrence for Laguerre coefficients, Machin rational pi and square roots, Sturm variations, and independent Bernstein convex hull on each interval replay all four witnesses/40 root brackets. At any root bracket, monotone scaled Mills F(y)=exp(y)erfc(sqrt y)/sqrt y, adjacent zero-tail exact integral-recursion continued fraction convergents 48/49 enclose F. Every bracket strictly positive, relative minima >9.9922e-7. Hence G≥0 worldwide. All 20 shifted H(35+t) polynomial coefficients positive for each candidate, hence nonnegative high-y tail; this is not sufficient by itself. All 24 proposed rounded vectors meet shifted-tail checks; only four have global certificates. All 20 previous failed K10/K12 vectors have strict exact counterexamples (F≤1/(sqrt(pi)y)); not merely optimizer tolerances.\n\nIndependent directed reciprocal exp Taylor and integral erfc series, or Mills enclosure, plus Bernstein polynomial interval bounds cover every point of all 24 radial windows. The same selected 3-contact core witness has C≤1.106103066708, previous 1.106103248757836; shared slack C-cstar is now 0.000000480000000 (~27.5% smaller), not four separate budgets. Exact caps for ordered pairs at ≤.5a/.95a/.97a/.976a/.98a are .000005407475/.003332138992/.010205312947/.016382912490/.023979113066, and closed intershell [1.15a,1.55a] cap .008556577387, where a=sqrt(2pi/sqrt(3))rs. A different gap witness is slightly sharper (.008554240734), but must not be combined with this witness's core allowance. All73 finite direct kinetic and same-geometry convex-action coupling floors rederived via exact independent shell occupancy and previous/current certified comparators: 0/73 gains, closest certified chord nonwin -.000199894638. No active energy ledger changes.\n\n## Geometry transfer (new physical result)\n\nReuse the independently audited Delaunay/Voronoi and angular penalty lemma (prior index c35e323496b0002432437d693c0341faac2e2cba, source independent 65a94e77405ec436b10cb0d25dc7b992d91559f1, audit f11a8f7500f1ee8ee513a1086d6c0729b1abb7e1). The retained core-free points have mutual separation >alpha a. The geometric bound uses the mean Voronoi area 2sqrt(3) in scaled units, tangent line dependency on mean degree ≤6, and exact angular integration to penalize too few near neighbors. The area penalty for at most k retained near neighbors is mu>0; the loss fraction from original core contamination is bounded by ordered count b, and from intershell contamination by ordered j. The same positive radial proof implies b/B+j/J≤1. Consequently each nonnegative penalty combination cb+dj≤max(cB,dJ), not a sum of separately spent maxima. Use the prior certified angular lemma exactly, with each witness's own pair of B,J throughout. Recompute 28 geometry and 616 mean rows with old B,J, reproducing old maxima. With all four revised witnesses, compute 112 geometry fractions and 2464 mean supporting-line rows twice, once using original exact arc Taylor and once independently with half-angle range reduction and directed square roots. The complete resulting JSONs are identical.\n\nThe strongest bounds below use witness zero-index 2, but different alpha as specified. A good point has zero original neig"
+  },
+  "cubicCharge": "cf99c9f501f8d1634229452c3a908639ef7de058",
+  "planarPrior": "906fa991c995f6121ca6b5e2cd05d1f460f411fb",
+  "cubicPrior": "912ae3af16314de487e8507472d0f6548e3ae4bb"
+}

@@ -1,0 +1,53 @@
+{
+  "fresh": [
+    {
+      "id": "HEG3D/sc_14_P_7_7_0.1",
+      "ref": "main",
+      "sha": "b0954f254e7a557ed473c7134f29aceeba9357fe"
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_0.1",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "b0954f254e7a557ed473c7134f29aceeba9357fe"
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_0.2",
+      "ref": "main",
+      "sha": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979"
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_0.2",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979"
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_1",
+      "ref": "main",
+      "sha": "f573cf8dcb51e77e695b67a794271d3669b7008b"
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_1",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "f573cf8dcb51e77e695b67a794271d3669b7008b"
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_2",
+      "ref": "main",
+      "sha": "52b1cd27e4ae0f99410365b7831873328eb585d9"
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_2",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "52b1cd27e4ae0f99410365b7831873328eb585d9"
+    }
+  ],
+  "ledgerSha": "cfd0e9ecfdfd603bdac28c355d72606563826e43",
+  "ledger": [
+    "HEG3D/sc_14_P_7_7_0.2,1777/70,1777/5,25.385714285714,355.4,14,HEG3D-SC14-DILATED-Q-FESHBACH,\"ready; original full continuum lower, independent affine donor and infinite tail replay\",SC14 .1/.2 affine density-dilated full continuum Feshbach lower,7984,8,709c58dedfdae0b7d7bb9e116e7aa73785bebafa,https://github.com/jjoshua2/open-problems/blob/d16f63bd41ba888719767c6560fc8e42458ef97a/CERTIFIED_LOWER_BOUNDS.md#L7984",
+    "HEG3D/sc_14_P_7_7_2,-57429/1000000,-402003/500000,-0.057429,-0.804006,14,HEG3D-SC-OPT-CHARGE,ready; exact optimized positive mixture,Dec 24: direct finite-cell optimization of radial charge weights,1787,4,709c58dedfdae0b7d7bb9e116e7aa73785bebafa,https://github.com/jjoshua2/open-problems/blob/d16f63bd41ba888719767c6560fc8e42458ef97a/CERTIFIED_LOWER_BOUNDS.md#L1787"
+  ],
+  "priorPeer": "7421b73c4ef19085574da8e376c0f9dff9f566d4",
+  "EwaldPeer": "912ae3af16314de487e8507472d0f6548e3ae4bb",
+  "densityPeer": "556a2ed087ff3453c12044bdb9b75be814aa6d93",
+  "densitySource": "47665255ad00f8d10717ed8271972c90fa8cf988"
+}

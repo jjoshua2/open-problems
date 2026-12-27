@@ -8145,3 +8145,19 @@ Actual rs=.1 (not rs1), square periodic 13+13 Gamma, same-geometry .5 donor8.677
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | HEG2D/square_26_P_13_13_0.1 | 116627/2600 Ha/e | 116627/100 | HEG2D-COMPLETE-B2-GROUPED-CONTINUUM-SCHUR | ready; full continuum all-momentum exact grouped tail, independent signed CAR and positive Bareiss audit |
+
+## Actual planar N18 rs=.5 scalar all-momentum continuum donor Schur lower
+
+Periodic square fixed9+9 Gamma rs=.5, exact same-geometry rs1 donor−8.042544. R12 complete K≤26/27 singles and all momentum sectors, literal independent exact all20 representative blocks, full signed finite Gram and dynamic153-pair weighted H¹ omitted tails. E2.582766 strict selected; R8 nonzero sector failure, stronger E3.1456494 nonzero passes but scalar and fixed rotated P0 insufficient. L+ .09 (=.005/e), 10% nominal gap gate fails. U9.135911237814 unchanged; no MC/TDL/phase. [Independent FULL PASS](research/certified-HEG2D-N18-rs0.5-scalar-all-momentum-Schur/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_18_P_9_9_0.5 | 430461/3000000 Ha/e | 1291383/500000 | HEG2D-N18-RS05-SCALAR-FULL-SCHUR | ready; original full-continuum independently audited all-momentum donor Schur |
+
+## Actual SC14 rs=.2 refined scalar full continuum lower for density response
+
+Periodic simple cubic balanced7+7 Gamma, same rs2 donor−.804006, H(.2)≥.9κK−8.04006. Unique K12 HF, nonzero momenta K≥13, P0 Q≥14. All91 pairs complete signed finite R5/R7 and integral m≥129, full continuum no cutoff. E355.406 R5/R7 pass; E355.410 R5 fails but R7 strict .021789584128658. L355.410 +.010 vs355.4, new physically motivated gate; U356.313005993245 unchanged. All-ground finite scaled response secants registered separately, no MC/phase/TDL. [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.2-refined-scalar-density-response/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_14_P_7_7_0.2 | 35541/1400 Ha/e | 35541/100 | HEG3D-SC14-RS02-REFINED-SCALAR-SCHUR | ready; full continuum lower independent R7 signed literal CAR, dynamic tail and density donor |

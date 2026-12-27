@@ -1,0 +1,11 @@
+function run(author,peer){
+const S=10n**12n,F=x=>BigInt(x),ce=(a,b)=>{if(a<0n||b<=0n)throw Error('ratio');return (a+b-1n)/b},assert=(v,m)=>{if(!v)throw Error(m)},old=745n*S,a=F(author.constants.a),b=F(author.constants.b),q27=27n*a+b,q28=28n*a+b,U=722497440170394n;
+assert(q27===F(peer.Qfloor)&&q28===F(peer.constants.P0floor),'poles');
+let src=author.rows.filter(x=>F(x.E)===old),out=[];
+for(let v of src){assert(v.B===2&&v.size===32&&v.nsectors===12,'retained');assert(v.rows.reduce((s,x)=>s+x.dim*x.count,0)===32&&v.rows.reduce((s,x)=>s+x.count,0)===12,'complete');for(let x of v.rows){let p=peer.rows.find(y=>y.E===v.E&&y.R===v.R&&y.shape===x.shape);for(let k of ['shape','count','dim','R','links','percol','diag','off','finiteGram','tail','tailTrace','margins','pass'])assert(JSON.stringify(x[k])===JSON.stringify(p[k]),'prior peer mismatch');assert(x.shape.split(',').map(Number).reduce((s,x)=>s+x,0)%2===0,'even momentum');assert(x.tail.reduce((s,x)=>s+F(x),0n)===F(x.tailTrace),'tail trace');for(let i=0;i<x.dim;i++)assert(F(x.diag[i])-old-F(x.off[i])-F(x.finiteGram[i])-F(x.tailTrace)===F(x.margins[i]),'old arithmetic')}
+for(let E of [755n*S,765n*S]){let num=q28-old,den=q28-E;assert(q27>E&&q28>E&&E>old,'Q poles');let rows=[];for(let x of v.rows){let tail=ce(F(x.tailTrace)*num,den),finite=x.finiteGram.map(y=>ce(F(y)*num,den)),margin=x.diag.map((y,i)=>F(y)-E-F(x.off[i])-finite[i]-tail);rows.push({shape:x.shape,dim:x.dim,count:x.count,finite:finite.map(String),tail:String(tail),margin:margin.map(String),pass:margin.every(y=>y>0n)})}
+out.push({R:v.R,E:String(E),ratio:[String(num),String(den)],allAbsentMargin:String(q27-E),P0Margin:String(q28-E),gap:String(E-U),rows,pass:rows.every(x=>x.pass)})}}
+return{q27:String(q27),q28:String(q28),U:String(U),out}}
+
+const fs=require('fs'),crypto=require('crypto');function read(p,sha){let b=fs.readFileSync(p);if(crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex')!==sha)throw Error('pinned input');return JSON.parse(b)}
+let a=read(process.argv[2],'2a16364845c5c03c28d9094e4e24bf0dc965bb43'),p=read(process.argv[3],'16e7cf5b31e1062769d602d1af329eb63590ed28');console.log(JSON.stringify(run(a,p),null,2));

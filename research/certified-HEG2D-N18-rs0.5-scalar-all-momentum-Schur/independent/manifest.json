@@ -1,0 +1,13 @@
+{
+  "status": "INDEPENDENT FULL PASS",
+  "author": "b90adbd3c986ccb1bd05ce09b5b654a422213285",
+  "files": {
+    "alternate": "8e6d07138c83493ba2e17a1d0074388dcc96381f",
+    "rows": "3fc891012912fff191a8eb72c3abe17c83830bbf",
+    "sources": "911e05102ae8b9f24685e092dc0e72cd86d14b20",
+    "readme": "97a310e3ace2d366d2e27ec9c44f95d81d9992a0"
+  },
+  "L": "2.582766",
+  "previous": "2.492766",
+  "gain": "0.09"
+}
