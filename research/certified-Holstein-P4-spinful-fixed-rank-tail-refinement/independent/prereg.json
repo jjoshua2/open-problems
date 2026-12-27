@@ -1,0 +1,1 @@
+{"target":"P4 spinful first gap lower from .088423942522; primary gain >=.0005, stretch .0010; fixed rank5 504 entries, same signed CAR and reverse Cholesky; improve diagonal Schur rank tail via recursive Young allocation; compare original rank5 tail at exact same threshold and no rank growth. Also evaluate ground K0 and triplet K0 if cheap, report separate."}

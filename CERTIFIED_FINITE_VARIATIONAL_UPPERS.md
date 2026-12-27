@@ -1394,3 +1394,37 @@ Actual Atom/F_q0_s1_none, 5+4 all-electron, prior exact U−99.498879650503 embe
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/F_q0_s1_none | −99.552358134953 Ha | −99.552358134953 | Pure spin-doublet fixed donor and nested core-pair CI |
+
+## Actual O51 spinless Holstein nonlocal conditional coherent uppers (December 27)
+
+Open51, fixed25 spinless, t=ω=1, actual g=.5 and1.5. First dedicated exact full-oscillator uppers in checked ledger. Free sine Slater and rounded density-conditioned nonlocal coherent response, independently exact five energies and both entire scalar same-backbone class controls. Weak U−36.110134614236, strict gain≥.039281819690 over class lower−36.070852794546, nominal DMRG stronger by.049864948764 (preregistered .05 accuracy distance passes). Strong g1.5 unchanged response scaled3, U−68.702819720569, same scalar-class gain≥.170666738119, nominal DMRG stronger2.159809154131 (nonwin). No refit strong, no nominal record or lower update. [Independent FULL PASS](research/certified-Holstein-O51-nonlocal-coherent-tracking/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_51_O_f25_w1_g0.5 | −36.110134614236 t | −36.110134614236 | Exact conditional coherent nonlocal trial |
+| Holstein/chain_51_O_f25_w1_g1.5 | −68.702819720569 t | −68.702819720569 | Exact scaled no-refit donor |
+
+## Actual three-electron QDot2D .25 correlated Jacobi continuum upper (December 27)
+
+Actual QDot2D/harmonic_3_O_2_1_w0.25, 2+1 fixed sector. Antisymmetric Jacobi ECG vector, exact 36 correlated directions vs equal36 diagonal, 16 common/simple controls. Independent gradient bilinear ECG/Laplace Coulomb all4 energy rows and16 simple screen. U2.042128294377288, equal36 diagonal U2.109315900311256, gain [.067187605933968,.067187605933969]. Stronger than printed projected CCSD center by .001959205622712, not accepted variational leaderboard comparison; first dedicated checked full continuum upper. Trial not asserted pure spin but sector comparison establishes actual ground doublet separately. [Independent FULL PASS](research/certified-QDot2D-N3-w025-ground-spin-ECG/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| QDot2D/harmonic_3_O_2_1_w0.25 | 2.042128294377288 Ha | 2.042128294377288 | Antisymmetric correlated Jacobi ECG |
+
+## Two further actual QDot2D three-electron heldout uppers (December 27)
+
+Literal ω=.28 and .444445, fixed prior36 correlation dictionary, no exponents/cap growth, donor and same-span refit, all8 exact energy rows. Refit U2.236379441068158 and3.251536957506436, matched gains .070228827781425/.081720340024807. Donor-only U2.236831436958784 and3.267747559696684, physical spin test already strict, donor .444445 projected accuracy nonwin. .28 improves reported VMC center .003120558931842 but stronger projected FN-DMC +2σ edge miss .002279441068158; .444445 printed projected CC center beaten .002548310253564, numerical not leaderboard variational record. No ground orbital label or lower change. [Independent FULL PASS](research/certified-QDot2D-N3-heldout-w028-w0444445/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| QDot2D/harmonic_3_O_2_1_w0.28 | 2.236379441068158 Ha | 2.236379441068158 | Fixed-dictionary correlated ECG refit |
+| QDot2D/harmonic_3_O_2_1_w0.444445 | 3.251536957506436 Ha | 3.251536957506436 | Fixed-dictionary correlated ECG refit |
+
+## Actual AP16 spinless Holstein staggered variational backbone (December 27)
+
+All24 exact conditional coherent trial energies,6 complete scalar-class controls, fixed staggered masses0,.25,.5,1,2,4. Best m1 full U−22.228659804864 vs prior−22.079384508195, endpoint gain .149275296669, strict true interval [.149275296668,.149275296670], .05 gate pass. Mass0 nonlocal U−22.054967117750 fails old prior; strongest fixed-grid scalar class lower−22.222943531552, gain only .005716273312 (<.01 matched material), lesser masses matched gains pass. Independent nested radical/Chebyshev,90000 scalar cells,6144 proposal coefficients,109824 literal CAR. Nominal VMC/GFMC stronger by .42734/.43534; actual spontaneous charge ordering not inferred from staggered trial. [Independent FULL PASS](research/certified-Holstein-AP16-mass-backbone-coherent/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_16_A_f8_w1_g1.5 | −22.228659804864 t | −22.228659804864 | Exact staggered mass Slater and conditional coherent response |

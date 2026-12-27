@@ -1,0 +1,20 @@
+[
+  {
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "27544f6a7001e886a08f24083e6f207b92fa376e",
+    "params": {
+      "omega": 0.25,
+      "N_up": 2,
+      "N_dn": 1
+    }
+  },
+  {
+    "ref": "main",
+    "sha": "27544f6a7001e886a08f24083e6f207b92fa376e",
+    "params": {
+      "omega": 0.25,
+      "N_up": 2,
+      "N_dn": 1
+    }
+  }
+]

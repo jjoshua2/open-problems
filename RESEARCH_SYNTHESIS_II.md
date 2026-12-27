@@ -402,3 +402,19 @@ Next live heldouts: N42 M1 streamed full continuum (strict membership of child p
 ## SC14 rs=.7 analytic reserve: another global-gap heldout (December 27)
 
 [Independent FULL PASS](research/certified-HEG3D-SC14-rs07-analytic-gap-transfer/peer/README.md): full .1→.2 Ha without rebuilding Q Gram; exact finite Aup and Loewner comparison, nontrivial K100 matrix rescue despite scalar/weighted failures, .3 conservative nonwin. Together with rs=.8 .005→.05 and N42 nonsinglet .005→1, reuse predicts meaningful exact gains when donor guard and full matrix reserve survive. Do not mistake comparison failure for physical gap upper.
+
+## O51 heldout exact nonlocal coherent and directional tracking transfer (December 27)
+
+[Independent FULL PASS](research/certified-Holstein-O51-nonlocal-coherent-tracking/independent/README.md): weak exact upper within .049865 nominal and >.039282 below matched scalar class; strong unchanged scale gains vs scalar but misses nominal. Finite staggered/long tracking residual ratio≥23.968/4.228 at both couplings via exact moment/current and cut-flip bond bounds. Directional dynamical contrast not phase or density law.
+
+## Three-electron QDot physics transfer with no-retune donor and refit (December 27)
+
+[Calibration](research/certified-QDot2D-N3-w025-ground-spin-ECG/independent/README.md) plus [two heldouts](research/certified-QDot2D-N3-heldout-w028-w0444445/independent/README.md): correlated Jacobi ECG true upper below Hall–Post saturated odd-pair floor, all ground S1/2 at .25/.28/.444445. Literal donor alone passes both heldout spin tests, refit matched energy gains≥.067 etc.; diagonal .444445 already separates quartet, .28 doesn't. Separate printed projected benchmarks from true accepted variational scores; .28 stronger projected target remains nonwin. Scope finite continuum spin only, no orbital label.
+
+## P4 fixed-rank directed tail recurrence: material pole gain small but verified (December 27)
+
+[Independent FULL PASS](research/certified-Holstein-P4-spinful-fixed-rank-tail-refinement/independent/INDEPENDENT.md): exact infinite scalar Schur reserve reduces boundary and improves physical singlet gap lower .000506899310 at no rank growth. Strongest old-tail control gains .000207936680, incremental .000298962630, .001 stretch nonwin. Distinguish total prereg gain from attributable method gain, preserve failed factors.
+
+## AP16 staggered mass backbone versus strongest scalar class (December 27)
+
+[Independent FULL PASS](research/certified-Holstein-AP16-mass-backbone-coherent/independent/README.md): primary energy gain .149275 total, but matched best scalar-class excess only .005716 <.01. Mass0 nonlocal fails prior; optimized staggered electronic backbone accounts for most variational gain, not actual symmetry breaking. New U sharpens existing charge tangent proxies without new q. Nominal still stronger.

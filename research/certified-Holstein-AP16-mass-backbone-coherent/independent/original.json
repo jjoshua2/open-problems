@@ -1,0 +1,10 @@
+{
+  "kind": "AP16 spinless fixed mass nonlocal coherent exact U gain",
+  "preregister": "6792dc4f402143f6ecf5fa3b727c70647fc75e10",
+  "source": "54f057a69cddb4f83335aaa892a93ed674f05012",
+  "prior": "research/certified-Holstein-AP16-profile-wise-signed-amplitude-upper/independent/README.md",
+  "code": "7f0b269685f80f648600a00a797c8ecd32cecb79",
+  "q": "a439ae8ad75a288d9e455de7d12faa7fb4d3016d",
+  "rows": "76f92a63c8d0092364c0d639b9f23aeff5bc8abe",
+  "note": "87df1c68864371a41aea62547bafd6a08f3bb6e9"
+}

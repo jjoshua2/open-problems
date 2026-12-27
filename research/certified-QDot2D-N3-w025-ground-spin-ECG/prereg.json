@@ -1,0 +1,14 @@
+{
+  "instance": "QDot2D/harmonic_3_O_2_1_w0.25",
+  "actual": "N3 fixed2+1, literal omega .25, all-electron planar trap",
+  "priorLower": "1.96385279",
+  "priorU": "no dedicated literal upper in checked current ledger",
+  "nominal": "CCSD 2.0440875 projected not rigorous variational upper, no sigma",
+  "primary": "full physical S>=3/2 exclusion by strict >=.001 Ha separation against explicit upper",
+  "accuracyTarget": "within .005 Ha of printed projected CCSD (numerical distance only, no MC agreement)",
+  "fallback": "strict matched correlated trial gain >=.01 Ha over equal-count diagonal-only, if spin nonwin",
+  "pair": "Hall-Post COM removed, exact pair m1 λ=3 lower from fixed prior20 Gaussian support, tangent n1 pole and Temple; free and tangent/optimized scalar pair controls, no new rank/cap after run",
+  "trial": "dimensionless X=sqrt(omega)(r1-r2), Y=sqrt(omega)((r1+r2)/2-r3), relative G=diag(1,3/4), trap diag(1/4,1/3), λ=2; antisym across up pair X→−X. Basis x_+ symmetric ±c Gaussian and y_+ antisymmetric ±c for c>0, fixed rational exponents; 36 directions each arm as below",
+  "support": "common 16 diagonal x directions a∈{.10,.20,.35,.55}, b∈{.15,.30,.50,.80}; correlated add 20 directions from 10 predetermined (a,b,c) pairs both x-even/y-odd; (a,b)∈{(.10,.15),(.10,.30),(.20,.15),(.20,.30),(.20,.50),(.35,.30),(.35,.50),(.35,.80),(.55,.50),(.55,.80)}, c=.05 for low a=.10 or b=.15, .10 otherwise; matched diagonal-only add20 x directions a∈{.14,.27,.43,.70},b∈{.10,.22,.40,.65,1.0}; same36 directions; common16 and one simple diagonal reference controls. Fixed exact rational Rayleigh, numerical normalized Gram cutoff1e-12 and integer q max1e12; no extra exponents or support.",
+  "scope": "trial Mz1/2, Lz+1 by polynomial; no actual orbital ground label unless independent competitors proven; SU2 S3/2 saturated Hall-Post full continuum, no finite basis lower. Hosted only no registry."
+}

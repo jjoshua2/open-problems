@@ -157,3 +157,23 @@ Actual Holstein/chain_8_A_f4_w1_g1.5 spinless AP8 fixed4, t=ω=1,g=1.5. Prior U�
 ## Actual SC14 rs=.7 analytic Schur reserve doubles prior full gap (December 27)
 
 Actual HEG3D/sc_14_P_7_7_0.7, inherited unique S0/P0, prior full gap≥.1 Ha and exact U21.216503409012. Reuse prior R4 complete continuum tail and exact finite Aup (2714-tick coefficient slack), independent K13 census and 88 signed internal CAR entries, tighter alternate Aup gives same outcomes. All12 W, scalar/plain/weighted q and forward/reverse Bareiss checks; primary .2 and fallback .15 K100 signed exact matrix rescue, .125 ordinary/scalar pass. Stretch .3 conservative W K100 nonpositive even alternate ordering and sharper Aup despite positive D guard, not physical gap upper. **E1≥21.416503409012, global first distinct gap≥.2 Ha**, twice prior. No first excitation identity, change in ground energy, phase or TDL. [Independent FULL PASS](research/certified-HEG3D-SC14-rs07-analytic-gap-transfer/peer/README.md).
+
+## O51 rigorous directional lattice-tracking residual contrast (December 27)
+
+Actual two O51 spinless fixed25 couplings g=.5/1.5, upper trials from independent full oscillator energies. Independent all18 directional endpoints, open signed-bond gauge, uniform-orthogonal normalized staggered and long cosine, exact current and Frobenius matched controls. Staggered residual lower .003577098868/.005680082045, long-mode upper .000149243432/.001343190882, ratio≥23.968216/4.228797 weak/strong for arbitrary ground states. Strict finite directional contrast, not ordering across couplings, magnitude of actual charge/CDW, phase, TDL. [Independent FULL PASS](research/certified-Holstein-O51-nonlocal-coherent-tracking/independent/README.md).
+
+## Actual QDot2D three-electron .25, all grounds spin doublet (December 27)
+
+Full continuum Hall–Post pair splitting plus COM reserve; every S3/2 state has odd pair angular wave, exact odd m1 radial Temple and independent Laguerre inverse compression, all243+1025+205 grid rows, exact400×2 action/gradient variance. Quartet lower2.073016349574035 vs actual 2.042128294377288 feasible upper ⇒ **all ground S=1/2**, S3/2 separated≥.030888055196747 Ha. Scalar reserve already .005756266425577, pure tangent/diagonal controls nonwin, equal36 correlated U essential against strongest pair floor. No orbital uniqueness, L, global first gap, phase or new global lower. [Independent FULL PASS](research/certified-QDot2D-N3-w025-ground-spin-ECG/independent/README.md).
+
+## Two actual N3 QDot heldouts retain doublet with literal unchanged donor (December 27)
+
+Literal ω=.28 and .444445. Refit exact U2.236379441068158/3.251536957506436; quartet floors2.276392075773553/3.351785174262842, separations≥.040012634705395/.100248216756406. Even unchanged prior .25 donor coefficients and fixed pair donor give gaps .039470597658267/.080433690674939, all grounds S1/2; scalar reserve also passes each. Equal diagonal .28 fails, .444445 passes (no universal need for correlation); actual comparative accuracy in upper ledger. No orbital uniqueness/angular momentum, global first gap, phase or new lower. [Independent FULL PASS](research/certified-QDot2D-N3-heldout-w028-w0444445/independent/README.md).
+
+## P4 spinful Holstein fixed-rank tail improves first distinct gap (December 27)
+
+Actual spinful P4 ω4,g2 prior unique K0 ground and Kπ first singlet unchanged. Fixed504 rank5, exact directed infinite scalar Schur recurrence reduces boundary4.8→4.386898491, full form and monotone lower threshold. Independent 42 proposals,2268 recurrence steps,25 floating failures and17 exact PSD strict,1,551,060 exact integer factor dots, literal CAR. **First gap [.088930841832,.091458234465] t**, lower gain .000506899310 vs prior .088423942522 passes .0005; strongest tested old-tail gain .000207936680, new incremental .000298962630, .001 stretch nonwin. Optional M1 old tail stronger by its own route, not attributed new. No energy or phase. [Independent FULL PASS](research/certified-Holstein-P4-spinful-fixed-rank-tail-refinement/independent/INDEPENDENT.md).
+
+## AP16 stronger exact energy tightens prior charge proxies (December 27)
+
+New exact U−22.228659804864, old independently audited tangent floors unchanged. Perfect alternation event probability≤.781522148870 vs prior .80018; mean defects≥.564454509931 (prior .52714), occupied adjacent pair mean≥.282227254965. These are finite-state constraints, not actual order or phase or orbital expectation of trial. [Independent FULL PASS](research/certified-Holstein-AP16-mass-backbone-coherent/independent/README.md).

@@ -1,0 +1,86 @@
+{
+  "status": "AUTHOR exact two heldout S3/2 exclusions PASS donor-only and refit, matched .01 gain PASS, .28 projected accuracy NONWIN/.444445 numerical accuracy PASS",
+  "files": {
+    "prereg.json": "ebc00e798a3f0c1db916c02cf7cbec07d1bc7d8c",
+    "ECG-verify.js": "150c740e2965e37c5c278fb774fc2d406c95bfdb",
+    "proposal.js": "481a9176d2d330c9637ef3ee409aff88025fa469",
+    "inputs.json": "d10b4ae0678dbe336af96994b3dbb7feae21677c",
+    "rows.json": "c750dc61d64e0ce26a44a6d837a9709faa6a7f97",
+    "pair-verify.js": "91f88d81baa0d191db6a0de5d503f151e4831626",
+    "pair-inputs.json": "47559d1c9117bccc417c786996a3ab802b2676b0",
+    "pair-rows.json": "c21122780cb74d33e0dbca0ef13c1251bc6bedec",
+    "comparisons.json": "6f6ebef39fcfe712ee7cdd93a99bf5729e91e6d6",
+    "source-receipt.json": "3c0f54c99b226d93ba4b0ad8dace0f65ec611402",
+    "source-028.json": "168bd1f8022dfc3d24c6d3b4f17c855a33a78eac",
+    "source-0444445.json": "26458c49d65b292ee3d36161c95946705406d585",
+    "ledger-extract.json": "deea2573225c22ba4b9d8f8008f8b18a8f9bffb4",
+    "donor-author.json": "21c49767f5fdf4174e87e0ee81af78710548be00",
+    "AUTHOR.md": "d58c2b47146adba281e04b372fc618e0aa1e4cd1",
+    "donor-peer.json": "cd7ab48b989f3eeee3e902c0ff843a00c1820ae1",
+    "donor-peer.md": "9c92d3fc0a87641d573209875c71dec986826787"
+  },
+  "donorPeerStatus": "independent FULL PASS now frozen; no inherited physical energy premise",
+  "source": [
+    {
+      "w": "0.28",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "168bd1f8022dfc3d24c6d3b4f17c855a33a78eac",
+      "params": {
+        "omega": 0.28,
+        "N_up": 2,
+        "N_dn": 1
+      }
+    },
+    {
+      "w": "0.28",
+      "ref": "main",
+      "sha": "168bd1f8022dfc3d24c6d3b4f17c855a33a78eac",
+      "params": {
+        "omega": 0.28,
+        "N_up": 2,
+        "N_dn": 1
+      }
+    },
+    {
+      "w": "0.444445",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "26458c49d65b292ee3d36161c95946705406d585",
+      "params": {
+        "omega": 0.444445,
+        "N_up": 2,
+        "N_dn": 1
+      }
+    },
+    {
+      "w": "0.444445",
+      "ref": "main",
+      "sha": "26458c49d65b292ee3d36161c95946705406d585",
+      "params": {
+        "omega": 0.444445,
+        "N_up": 2,
+        "N_dn": 1
+      }
+    }
+  ],
+  "ledger": {
+    "upper": "e0111825396df3ce77b4290b989f6b357237e8d5",
+    "lower": "054a225f947c7b83b6dc70c707ac6344a0d75cf0",
+    "rows": [
+      {
+        "id": "QDot2D/harmonic_3_O_2_1_w0.28",
+        "U": [],
+        "L": [
+          "QDot2D/harmonic_3_O_2_1_w0.28,10748053/5000000,10748053/5000000,2.1496106,2.1496106,1,QD-SPIN-CLUSTER,\"ready, exact independent replay\",Spin-dependent quantum-dot cluster allocation (2026-12-25 UTC),5748,3,801428dde757cb5bd3b1853774d125cf86c27dd3,https://github.com/jjoshua2/open-problems/blob/5f1aa7e30e40e4ff582048d5ea97f73d751f15c5/CERTIFIED_LOWER_BOUNDS.md#L5748"
+        ]
+      },
+      {
+        "id": "QDot2D/harmonic_3_O_2_1_w0.444445",
+        "U": [],
+        "L": [
+          "QDot2D/harmonic_3_O_2_1_w0.444445,1559755369/500000000,1559755369/500000000,3.119510738,3.119510738,1,QD-SPIN-CLUSTER,\"ready, exact independent replay\",Spin-dependent quantum-dot cluster allocation (2026-12-25 UTC),5749,3,801428dde757cb5bd3b1853774d125cf86c27dd3,https://github.com/jjoshua2/open-problems/blob/5f1aa7e30e40e4ff582048d5ea97f73d751f15c5/CERTIFIED_LOWER_BOUNDS.md#L5749"
+        ]
+      }
+    ]
+  },
+  "supersedesManifest": "c87413a4cf01f3bf2c23d9fc06f24ee3f445b2bb"
+}

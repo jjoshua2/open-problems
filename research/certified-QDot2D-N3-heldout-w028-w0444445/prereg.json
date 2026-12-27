@@ -1,0 +1,26 @@
+{
+  "instances": [
+    "QDot2D/harmonic_3_O_2_1_w0.28",
+    "QDot2D/harmonic_3_O_2_1_w0.444445"
+  ],
+  "literalOmega": [
+    ".28",
+    ".444445"
+  ],
+  "priorDonor": "21c49767f5fdf4174e87e0ee81af78710548be00 author exact, peer pending separate",
+  "checkedPriorU": "no dedicated literal U on ledger e0111825396df3ce77b4290b989f6b357237e8d5",
+  "priorLower": [
+    "2.1496106",
+    "3.119510738"
+  ],
+  "primary": "every ground S=1/2 via S3/2 full Hall-Post separation >=.001 Ha each",
+  "accuracy": [
+    ".28 actual FN-DMC projected2.2339±.0001, target U<=2.2341 (+2sigma upper edge), also compare VMC2.2395±.0001 (variational reported)",
+    "literal .444445 projected CCSD3.25408526776, target within .005 numeric only"
+  ],
+  "fallback": "fixed matched36 correlated vs diagonal strict gain>=.01 Ha at each; explicit strict donor-only physical success or nonwin",
+  "trial": "literal .25 donor fixed prior36 correlated and36 diagonal directions; common16 embedded. Unchanged rational A, no exponent tuning/cap. Evaluate literal donor q and fixed-span refit each correlated/diagonal with equal Gram criterion and same q rounding. Only prior matched36 and literal donor36 controls; no new directions.",
+  "pair": "same fixed20 radial basis; effective w=4omega/9 exactly, λ_pair=(3/2)/sqrt(omega); literal .25 pair fit q evaluated without refit then same fixed-span numerical Ritz and full exact Temple; fixed tangent and scalar reserve controls inherited, no cap growth.",
+  "scope": "actual Mz1/2 trial Lz+1, no actual ground L/spin except strictly excluded quartet; no nominal projected agreement/exact ground claim; no public/registry/VM.",
+  "supersedes": "632e452d5bcab3fe6e79c3653b248477c71817a8"
+}

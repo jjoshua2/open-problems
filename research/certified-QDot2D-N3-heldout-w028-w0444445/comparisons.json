@@ -1,0 +1,58 @@
+[
+  {
+    "w": "0.28",
+    "spinFloor": "2276392075773553",
+    "spinGap": "40012634705395",
+    "literalDonorSpinFloor": "2276302034617051",
+    "literalDonorSpinGap": "39470597658267",
+    "scalarFloor": "2244401649128950",
+    "scalarFitGap": "8022208060792",
+    "scalarDonorGap": "7570212170166",
+    "tangentFloor": "2133944574259191",
+    "tangentFitGap": "-102434866808967",
+    "fitDiagSpinGap": "-30216193076030",
+    "matchedRefitGain": [
+      "70228827781425",
+      "70228827781426"
+    ],
+    "matchedDonorGain": [
+      "70306818858201",
+      "70306818858202"
+    ],
+    "refitGain": [
+      "451995890626",
+      "451995890627"
+    ],
+    "nominalDiff": "-2479441068158",
+    "accuracyEdgeMiss": "2279441068158",
+    "VMCgain": "3120558931842"
+  },
+  {
+    "w": "0.444445",
+    "spinFloor": "3351785174262842",
+    "spinGap": "100248216756406",
+    "literalDonorSpinFloor": "3348181250371623",
+    "literalDonorSpinGap": "80433690674939",
+    "scalarFloor": "3286071745974079",
+    "scalarFitGap": "34534788467643",
+    "scalarDonorGap": "18324186277395",
+    "tangentFloor": "3160497226631191",
+    "tangentFitGap": "-91039730875245",
+    "fitDiagSpinGap": "18527876731598",
+    "matchedRefitGain": [
+      "81720340024807",
+      "81720340024808"
+    ],
+    "matchedDonorGain": [
+      "83836229927044",
+      "83836229927045"
+    ],
+    "refitGain": [
+      "16210602190248",
+      "16210602190249"
+    ],
+    "nominalDiff": "2548310253564",
+    "accuracyEdgeMiss": "-7548310253564",
+    "VMCgain": null
+  }
+]

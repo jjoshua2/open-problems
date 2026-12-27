@@ -1,0 +1,20 @@
+{
+  "upper": "e0111825396df3ce77b4290b989f6b357237e8d5",
+  "lower": "054a225f947c7b83b6dc70c707ac6344a0d75cf0",
+  "rows": [
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w0.28",
+      "U": [],
+      "L": [
+        "QDot2D/harmonic_3_O_2_1_w0.28,10748053/5000000,10748053/5000000,2.1496106,2.1496106,1,QD-SPIN-CLUSTER,\"ready, exact independent replay\",Spin-dependent quantum-dot cluster allocation (2026-12-25 UTC),5748,3,801428dde757cb5bd3b1853774d125cf86c27dd3,https://github.com/jjoshua2/open-problems/blob/5f1aa7e30e40e4ff582048d5ea97f73d751f15c5/CERTIFIED_LOWER_BOUNDS.md#L5748"
+      ]
+    },
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w0.444445",
+      "U": [],
+      "L": [
+        "QDot2D/harmonic_3_O_2_1_w0.444445,1559755369/500000000,1559755369/500000000,3.119510738,3.119510738,1,QD-SPIN-CLUSTER,\"ready, exact independent replay\",Spin-dependent quantum-dot cluster allocation (2026-12-25 UTC),5749,3,801428dde757cb5bd3b1853774d125cf86c27dd3,https://github.com/jjoshua2/open-problems/blob/5f1aa7e30e40e4ff582048d5ea97f73d751f15c5/CERTIFIED_LOWER_BOUNDS.md#L5749"
+      ]
+    }
+  ]
+}

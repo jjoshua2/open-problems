@@ -1,0 +1,16 @@
+{
+  "status": "INDEPENDENT FULL PASS first gap lower gain .000506899310; strongest old matched and stretch nonwins scoped",
+  "files": {
+    "independent.js": "469c2654a0cdc4d5f91419925e1513ed2c504a99",
+    "all-rows.json": "99a1aba0f4fef02443d7d059d2ff9cf40d588b69",
+    "summary.json": "347eaeff4a1588faffaf17a1fe7c65a62bdac053",
+    "source-receipt.json": "72f6403dc89db7ab1e8dac6eb2035acefbb519d3",
+    "author-manifest.json": "c1f53f7eb5de7b7f838658c9e04fe14924840596",
+    "author-rows.json": "d3a480666a422484ad9a0a9b699feaf22b6b385d",
+    "prereg.json": "a3eceb93fc471455e9667e9f69986d3380c6f402",
+    "source.json": "df64642fe15619252f1adb2942a7502f4156b4dc",
+    "prior-spectroscopy-peer.md": "e4b2a65d63cae29296efdc942d8992be5db724a2",
+    "prior-ground-peer.md": "0ef3a24f8fd832509989dcf3ba7ef7cb635c8d41",
+    "INDEPENDENT.md": "201e48d5fe63abb128b2c6eb1f22d415288a1717"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "upper": "e0111825396df3ce77b4290b989f6b357237e8d5",
+  "lower": "054a225f947c7b83b6dc70c707ac6344a0d75cf0",
+  "upperMatches": [],
+  "lowerMatch": [
+    "QDot2D/harmonic_3_O_2_1_w0.25,196385279/100000000,196385279/100000000,1.96385279,1.96385279,1,QD-SPIN-CLUSTER,\"ready, exact independent replay\",Spin-dependent quantum-dot cluster allocation (2026-12-25 UTC),5747,3,801428dde757cb5bd3b1853774d125cf86c27dd3,https://github.com/jjoshua2/open-problems/blob/5f1aa7e30e40e4ff582048d5ea97f73d751f15c5/CERTIFIED_LOWER_BOUNDS.md#L5747"
+  ]
+}

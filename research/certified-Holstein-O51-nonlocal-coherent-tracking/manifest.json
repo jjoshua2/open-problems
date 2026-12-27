@@ -1,0 +1,59 @@
+{
+  "kind": "O51 spinless nonlocal conditional coherent exact U and directional tracking contrast",
+  "preregister": "0cf630e19bc90b3d2554855ba00f04d3350a1305",
+  "directionalPrereg": "2bde077f56cd33124755772b0699fb43c03c1922",
+  "source": [
+    {
+      "g": "0.5",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "ac9e36d23ac422d69e61af9e6862004a3d9a71f9",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 0.5,
+        "spinless": true,
+        "N": 25
+      }
+    },
+    {
+      "g": "0.5",
+      "ref": "main",
+      "sha": "ac9e36d23ac422d69e61af9e6862004a3d9a71f9",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 0.5,
+        "spinless": true,
+        "N": 25
+      }
+    },
+    {
+      "g": "1.5",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "5308af412ce57553604e935e14050183869bfd18",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1.5,
+        "spinless": true,
+        "N": 25
+      }
+    },
+    {
+      "g": "1.5",
+      "ref": "main",
+      "sha": "5308af412ce57553604e935e14050183869bfd18",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1.5,
+        "spinless": true,
+        "N": 25
+      }
+    }
+  ],
+  "code": "170daf8c8e1dafe14534bc32759e8f9ec2333985",
+  "q": "33fc627ec7a9513d10af6054a437dc6cd92bb087",
+  "rows": "01c61ff43e47e20961451605cd2ec7ca63d396a4",
+  "note": "79f4622642c2da4596f7ce7a19f192cf9098bd1f"
+}
