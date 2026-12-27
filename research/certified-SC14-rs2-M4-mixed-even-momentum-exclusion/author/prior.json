@@ -1,0 +1,40 @@
+{
+  "kind": "SC14 rs2 M4 conditional consolidated author",
+  "primary": "cb3cc127019774af18a660c2daee9bcb0040e180",
+  "oddRadius9": "84424e1bd507c5ac4c61a37bf85951f0777f1aec",
+  "oddRadius5": "4a092e21d8d4558870d40ae70a8d4a9ef0d3dbb9",
+  "source": "52b1cd27e4ae0f99410365b7831873328eb585d9",
+  "priorS5": "a62b553f65bce6eb198648553e785f9ca7c4fcb5",
+  "target": "-0.065446117124",
+  "U": "-0.070446117124",
+  "scope": {
+    "even": "all |P|²>=28",
+    "odd": "all |P|²>=5",
+    "remainingEven": "|P|²<=26, includes K16/K18 mixed; no certificate",
+    "remainingOdd": [
+      {
+        "rep": "1,1,1",
+        "norm2": 3,
+        "n": 2010
+      },
+      {
+        "rep": "1,0,0",
+        "norm2": 1,
+        "n": 2674
+      }
+    ],
+    "conditional": "all S>=4 in certified momentum domains ≥ E0+.005 total Ha; prior S<=4 remains, if S4 ground its momentum is unresolved remaining domain; no S<=3, actual S4 existence, global gap or phase"
+  },
+  "totalReps": 43,
+  "totalColumns": 6645,
+  "oddReps": 22,
+  "oddColumns": 5165,
+  "evenReps": 21,
+  "evenColumns": 1480,
+  "nonwins": [
+    "raw-affine D18 below target for K16 complement",
+    "R4 low-child completeness invalid for norm4 parent sectors",
+    "unweighted 311/300/221/210 negative, weighted all rescued"
+  ],
+  "noFurtherGrowth": true
+}

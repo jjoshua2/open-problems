@@ -264,3 +264,7 @@ Next true heldouts: different filling/geometry in coherent profile (with exact c
 ## Directional current-norm transfer adapted to dilute O60 particle budget (December 27)
 
 [Independent FULL PASS](research/certified-Holstein-O60-dilute-directional-weighted-current-budget/independent/README.md): replace extensive current norm by exact local weighted density budget 2 N_outer+7.25 N_inner, sum using fixed N=4 gives M37 vs strongest uniform46.6274. Every-ground selected bond-relative phonon mean R≥.000063455291 vs .000032177043, +97.2%; exact 2/7 neighbor PSD attempt fails. This adapts AP504 directional pull-through to very dilute open geometry without translation invariance; no phase or energy endpoint. Physical certificate gain, not equality or actual mean ordering.
+
+## Mixed-shell SC14 rs2 direct weighted Schur repair extends bounded momentum exclusion (December 27)
+
+[Independent FULL PASS](research/certified-SC14-rs2-M4-mixed-even-momentum-exclusion/independent/README.md): retain mixed K16 and K18 columns with K20 continuum guard; three newly checked even reps510/431/422 pass after sparse positive q repair, ordinary nonwins. Prior conditional even exclusion threshold |P|²≥28→≥24; odd≥5 unchanged. Actual S4 possible only low momentum, no S≤3. Full matrix replay 2189 rows/381884 offweights, not just checked saved q. Larger332 encountered resource reset, no rounding, physical or algebraic verdict. Preserve scope and use block-streamed computation or stronger analytic reserve only when independently checked.
