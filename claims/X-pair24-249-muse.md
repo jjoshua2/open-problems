@@ -2,7 +2,7 @@
 item: X-pair24-249-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-26T19:45Z
 branch: none yet (new PR only if pair passes)
 ---
