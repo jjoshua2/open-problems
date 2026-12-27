@@ -1,0 +1,113 @@
+{
+  "description": "Mg fixed d5 no-refit ccECP/BFD reverse transfer exact and independent proof",
+  "files": [
+    {
+      "file": "README.md",
+      "sha": "8b129d13ef0a2978479549c032595b8984454fe0",
+      "chars": 6181,
+      "eq": true
+    },
+    {
+      "file": "verify.js",
+      "sha": "54408ad8a66f6f15288a06dc91774c116a21f6bf",
+      "chars": 44703,
+      "eq": true
+    },
+    {
+      "file": "rows.json",
+      "sha": "4a0669e6886b89930b2c1b2dca41c228b8a0a30d",
+      "chars": 2123,
+      "eq": true
+    },
+    {
+      "file": "source.json",
+      "sha": "f1ebb3b39eaca300bcf44b54d04ae503b86d4c85",
+      "chars": 1037,
+      "eq": true
+    },
+    {
+      "file": "q-fine.json",
+      "sha": "75c337f6a66645c07f813d7ca45132cf4dfcb94c",
+      "chars": 173055,
+      "eq": true
+    },
+    {
+      "file": "source/ccECP.dat",
+      "sha": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+      "chars": 8306,
+      "eq": true
+    },
+    {
+      "file": "source/bfd_pp.dat",
+      "sha": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+      "chars": 12151,
+      "eq": true
+    },
+    {
+      "file": "source/stuttgart_dz.dat",
+      "sha": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+      "chars": 70653,
+      "eq": true
+    },
+    {
+      "file": "source/Mg_q0_s0_none_ccecp.json",
+      "sha": "22f0a8edc55482830b9ad652c262da1202093dcc",
+      "chars": 2275,
+      "eq": true
+    },
+    {
+      "file": "source/Mg_q0_s0_none_bfd.json",
+      "sha": "84413f258362a281b08a8388bbe913e65557f781",
+      "chars": 2275,
+      "eq": true
+    },
+    {
+      "file": "source/Mg_q0_s0_none_stu.json",
+      "sha": "fb2d51bd43d0813b9c10323f6a5abf28a9acf169",
+      "chars": 2340,
+      "eq": true
+    },
+    {
+      "file": "ccECP-rows.json",
+      "sha": "0fab5026c287eb1e8f3a5c1459da681b87e6e675",
+      "chars": 41105,
+      "eq": true
+    },
+    {
+      "file": "BFD-rows.json",
+      "sha": "70a45eb3345fde901c18f313cdaf0c423d891bbd",
+      "chars": 44067,
+      "eq": true
+    },
+    {
+      "file": "STU-rows.json",
+      "sha": "901c876c774db6180e95d881f44a83437532cfdf",
+      "chars": 46122,
+      "eq": true
+    },
+    {
+      "file": "prior/STU-package-manifest.json",
+      "sha": "890ba0b6cebf33349132b4d9c37c75a34a0d13c7",
+      "chars": 1563,
+      "eq": true
+    },
+    {
+      "file": "independent/README.md",
+      "sha": "e47924d39f9293a15689af203b751da44e3e7a86",
+      "chars": 21942,
+      "eq": true
+    },
+    {
+      "file": "independent/verify.js",
+      "sha": "aabb0e2537806859fe936da9b266b8f66b016e6d",
+      "chars": 9034,
+      "eq": true
+    },
+    {
+      "file": "independent/rows.json",
+      "sha": "cf446fea271eeb8f1d1f86b90b5988c99d1dcaac",
+      "chars": 7155,
+      "eq": true
+    }
+  ]
+}

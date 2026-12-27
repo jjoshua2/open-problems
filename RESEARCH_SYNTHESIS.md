@@ -2890,3 +2890,7 @@ Actual H2 R=7/5 bohr, fixed1+1 M0 full continuum, nuclear+5/7 once, prior E0∈[
 ## Finite first-level crossing via isolated spectral families (December 27)
 
 [Exact J1J2 crossing](research/certified-J1J2-P16-finite-first-excitation-crossover/INDEPENDENT_AUDIT.md): complete midpoint signed spectral count plus exact Casimir and perturbation bounds isolates three invariant symmetry families throughout a wider interval, so independent narrow sector-minimum inertia proves actual first excitation crossing, not just two competing trial levels. Tight auxiliary crossing bracket width1e−10, triplet ππ A1 vs k0 B1 singlet; no unique root/TDL claim. Reusable method: expensive full-space count once with margin, then inexpensive exact block endpoint bisection. This extends earlier .4/.6 heldout proof quantitatively.
+
+## Cross-pseudopotential radial-only transfer (December 27)
+
+[Fixed Mg d5 contraction](research/certified-Mg-scalar-ECP-p-contraction-reverse-transfer/independent/README.md): the STU p-only rescue transferred unchanged to ccECP and BFD, independently exact. ccECP prior even-triplet nonwin becomes strict ion margin .000676701581 (not .001 target) and adds 9 bound vectors; BFD sharpens prior even-triplet U by a true ≥.005891348838 Ha. All three named scalar operators kept literal, and ground q/mixing unchanged. Reusable held-out tradeoff: one-electron localization gain and exchange outweigh higher direct repulsion, not proof of ground-state ordering or all-electron equivalence.

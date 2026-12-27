@@ -1,0 +1,27 @@
+{
+  "official": {
+    "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "pinLiveIdentical": true,
+    "ccECP": "22f0a8edc55482830b9ad652c262da1202093dcc",
+    "BFD": "84413f258362a281b08a8388bbe913e65557f781",
+    "STU": "fb2d51bd43d0813b9c10323f6a5abf28a9acf169"
+  },
+  "coefficientPins": {
+    "ccECP": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+    "BFD": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+    "STU": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157"
+  },
+  "priorCode": {
+    "ccECP": "8661ddb024f6b5b87bab2495894e8979d219d2bb",
+    "BFD": "8835acda99fc0c56355daf6ad3136ae546783f34",
+    "STU": "71bd808e327f391053f1b71e5047a37304cc555a"
+  },
+  "priorRows": {
+    "ccECP": "0fab5026c287eb1e8f3a5c1459da681b87e6e675",
+    "BFD": "70a45eb3345fde901c18f313cdaf0c423d891bbd",
+    "STU": "901c876c774db6180e95d881f44a83437532cfdf"
+  },
+  "registerPhysical": "4af9304a6a51957a62014b8ed4a7281926554ae2",
+  "q": "75c337f6a66645c07f813d7ca45132cf4dfcb94c"
+}

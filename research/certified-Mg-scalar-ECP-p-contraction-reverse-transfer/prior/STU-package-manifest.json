@@ -1,0 +1,65 @@
+{
+  "description": "Mg STU full singular radial proof and independently rebuilt rank/upper gates, exact bytes",
+  "files": [
+    {
+      "file": "README.md",
+      "sha": "20d827aa74502643130f1653172cf69c6f66ddc7",
+      "chars": 9996,
+      "eq": true
+    },
+    {
+      "file": "verify.js",
+      "sha": "71bd808e327f391053f1b71e5047a37304cc555a",
+      "chars": 14572,
+      "eq": true
+    },
+    {
+      "file": "rows.json",
+      "sha": "901c876c774db6180e95d881f44a83437532cfdf",
+      "chars": 46122,
+      "eq": true
+    },
+    {
+      "file": "q-fine.json",
+      "sha": "75c337f6a66645c07f813d7ca45132cf4dfcb94c",
+      "chars": 173055,
+      "eq": true
+    },
+    {
+      "file": "stuttgart_dz.dat",
+      "sha": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+      "chars": 70653,
+      "eq": true
+    },
+    {
+      "file": "Mg.source.json",
+      "sha": "fb2d51bd43d0813b9c10323f6a5abf28a9acf169",
+      "chars": 2340,
+      "eq": true
+    },
+    {
+      "file": "independent/README.md",
+      "sha": "b0bdddadd2a0654422eb5441c578c557a3742281",
+      "chars": 19250,
+      "eq": true
+    },
+    {
+      "file": "independent/verify.js",
+      "sha": "8752643c7c20db1d249c3145650ab87e6630772f",
+      "chars": 6564,
+      "eq": true
+    },
+    {
+      "file": "independent/radial-gates.json",
+      "sha": "86b3f75f15ae271d4dbab364917c3851807dc3e2",
+      "chars": 25328,
+      "eq": true
+    },
+    {
+      "file": "independent/upper-rows.json",
+      "sha": "9a2a2972854afeb339d2da1b0cb3220c922f5b21",
+      "chars": 3313,
+      "eq": true
+    }
+  ]
+}

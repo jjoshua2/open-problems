@@ -1,0 +1,86 @@
+[
+  {
+    "model": "cc",
+    "groundU": "-808768295698",
+    "baseline": {
+      "pUpper": "-362547339381",
+      "Jpp": "206756837363",
+      "F2lo": "110579390451",
+      "tripletPP": "-540453719489",
+      "ionL": "-544788000000",
+      "margin": "-4334280511"
+    },
+    "contractD5": {
+      "pUpper": "-377263415710",
+      "Jpp": "234162197915",
+      "F2lo": "125500340381",
+      "tripletPP": "-545464701581",
+      "ionL": "-544788000000",
+      "margin": "676701581"
+    },
+    "gain": "5010982092",
+    "materialGain": true,
+    "bound": true,
+    "tradeoff": {
+      "twoOnebodyGain": "29432152658",
+      "directIncrease": "27405360552",
+      "quadrupoleExchangeGain": "2984189986"
+    }
+  },
+  {
+    "model": "bfd",
+    "groundU": "-801186639651",
+    "baseline": {
+      "pUpper": "-364369300476",
+      "Jpp": "206756837363",
+      "F2lo": "110579390451",
+      "tripletPP": "-544097641679",
+      "ionL": "-541661000000",
+      "margin": "2436641679"
+    },
+    "contractD5": {
+      "pUpper": "-379551607081",
+      "Jpp": "234162197915",
+      "F2lo": "125500340381",
+      "tripletPP": "-550041084323",
+      "ionL": "-541661000000",
+      "margin": "8380084323"
+    },
+    "gain": "5943442644",
+    "materialGain": true,
+    "bound": true,
+    "tradeoff": {
+      "twoOnebodyGain": "30364613210",
+      "directIncrease": "27405360552",
+      "quadrupoleExchangeGain": "2984189986"
+    }
+  },
+  {
+    "model": "stu",
+    "groundU": "-800697122385",
+    "baseline": {
+      "pUpper": "-363110382179",
+      "Jpp": "206756837363",
+      "F2lo": "110579390451",
+      "tripletPP": "-541579805085",
+      "ionL": "-542176000000",
+      "margin": "-596194915"
+    },
+    "contractD5": {
+      "pUpper": "-378101622879",
+      "Jpp": "234162197915",
+      "F2lo": "125500340381",
+      "tripletPP": "-547141115919",
+      "ionL": "-542176000000",
+      "margin": "4965115919"
+    },
+    "gain": "5561310834",
+    "materialGain": true,
+    "bound": true,
+    "tradeoff": {
+      "twoOnebodyGain": "29982481400",
+      "directIncrease": "27405360552",
+      "quadrupoleExchangeGain": "2984189986"
+    }
+  }
+]
