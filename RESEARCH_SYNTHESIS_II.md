@@ -57,3 +57,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## Explicit angular virtuals materially improve B full-continuum accuracy (December 27)
 
 [Independent FULL PASS](research/certified-B-angular-virtual-CI/independent/INDEPENDENT_AUDIT.md): same tuned SP vs D support improves ≥.023351737078 Ha, while core-hole increments only .0003144/.0000972 within the restricted dictionary; full U−24.591690643218, +.032209433927 over qualified three-det. Bounded radial tuning contributes .005861191762. Stronger angular correlation passes material target, but nominal VMC still .06214 Ha better. Prior exact occupied-orbital seed and controls repeated; not a general core-correlation insignificance conclusion.
+
+## Periodic-to-open Holstein sparse positive witness repair (December 27)
+
+[Independent FULL PASS](research/certified-Holstein-O12-full-oscillator-spin-gap/independent/INDEPENDENT_AUDIT.md): 3.54% of periodic starting q coefficients repaired by sparse asynchronous integer queue, yielding actual O12 S≥1 floor−10.68345 and rigorous physical spin gap≥.005000489320 relative to existing U. Independent full 13.2M expanded rows, open CAR/signs, complete infinite tail. Initial unpatched 68752 negatives and centered controls fail, exact fallback weaker. Warm witness transfer demonstrably viable without truncating the physical oscillators; no unsupported wall-clock or ground phase inference.
