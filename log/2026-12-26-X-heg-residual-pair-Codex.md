@@ -7,11 +7,11 @@ kind: check
 core_hours: unknown
 gain: paired 0.787 ± 0.015 µHa/e over 39 and 0.436 ± 0.014 over 51
 date: 2026-12-26
-system: HEG2D square 21 polarized and HEG3D simple cubic 7+7 at rs 40
+system: HEG2D square 21 polarized and HEG3D simple cubic 7+7 at rs 40, with transfers to 30 and 60
 outcome: mixed
 evidence: reweighted
 branch: research-heg-residuals-25
-commit: 07b194463b21b465ef0ff95c30f2e31ee83d6104
+commit: 87a0238483db35be59ebc7d84b428dd487c2745d
 pr: none
 ---
 
@@ -28,7 +28,7 @@ and five index launcher tests. These test groups cover the changed paths.
 
 ## What the residuals found
 
-[Experiment, plans, scripts and evidence](https://github.com/jjoshua2/open-problems/tree/07b194463b21b465ef0ff95c30f2e31ee83d6104/research/heg-residuals-25/followup)
+[Experiment, plans, scripts and evidence](https://github.com/jjoshua2/open-problems/tree/87a0238483db35be59ebc7d84b428dd487c2745d/research/heg-residuals-25/followup)
 follow the [earlier tests](2026-12-26-X-heg-diagnostics-25-Codex.md). Positive
 gains mean lower energies in µHa/e. The errors below summarize independent
 chain means. The two estimators share their configurations.
@@ -50,6 +50,33 @@ gave 0.0723 ± 0.0029 for the opposite-spin component near |h| = 5
 The earlier discrepancy between estimators did not replicate. This describes
 residual correlation in a finite cell with fixed nodes. No phase claim follows.
 
+## Transfer tests
+
+On two different parents the copied coefficients **increased** energy.
+The same basis worked after refitting to the target. The replication uses
+196,608 new draws per cell. Positive gains correspond to lower energy.
+
+| Cell | Copied gain on replication | One fitted scale | Refitted gain | Direct check of refit |
+|---|---:|---:|---:|---:|
+| Square 21, rs 30, #38 | −0.327 ± 0.025 | 0.176 ± 0.009 | 0.518 ± 0.016 | 0.581 ± 0.076 |
+| Cubic 7+7, rs 60, #50 | −0.123 ± 0.015 | 0.003 ± 0.002 | 0.411 ± 0.023 | 0.473 ± 0.060 |
+
+Both samplers favored the refits. The single-scale comparison is exploratory.
+The parent wavefunctions changed with density, so this cannot isolate an rs law.
+Use the physical basis, measure the residuals of the actual parent and fit
+the relative strengths again. The independent derivative checks on the
+refits are pending.
+
+## CPU evaluation
+
+[Version 2.6.2](https://github.com/jjoshua2/verifier/commit/9d3ac1701450cee06016a8e7cb9c863ca7537dc0)
+adds optional `--heg-workers 4`. Median warm times on 128 positions with
+chunk size four went from 34.90 to 13.04 seconds on square.py and 18.69 to
+6.67 seconds on radial3.py. These measure local-energy evaluation only, on
+a shared CPU. The two control runs also matched with four workers, including
+the original warnings. The worker release passed 153 targeted tests and
+five launcher tests. Use a smaller worker count if tight on memory.
+
 ## Evidence and limits
 
 These are accelerated research contrasts with the original checkpoints
@@ -59,4 +86,9 @@ native energies are −24,498.81 ± 0.34 and −17,828.15 ± 0.97 µHa/e.
 No new independent energy record is established for these two states.
 The submissions, entry branches and reported records remain unchanged.
 
-The separate standard 2.6 pair for the earlier harmonics.py candidate is in progress. Its plan fixes seeds 875161355 and 2886233328, 128 chains, 65,536 samples per measurement and chunk size 64. Preserve this attempt and its original verifier pin. The wider square.py and radial3.py states each require a new pair.
+Three standard research pairs are running with separately saved plans.
+The earlier harmonics.py state uses 2.6, seeds 875161355 and 2886233328
+and chunk size 64. The wider square.py and radial3.py use 2.6.2 with
+four CPU workers and chunk size four. Their seeds are 82172739 and
+464244947 for the square and 2656257372 and 3458653629 for the cube.
+Keep all attempts separate from the accelerated comparisons.
