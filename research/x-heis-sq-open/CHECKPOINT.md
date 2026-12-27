@@ -30,3 +30,21 @@ PID 3970832 running: order-2 scan on 48 configs at c1 -0.12, c2 0 (timing + cons
 ## Not done
 No row beats its target yet. No packaging, no verifier run. Larger rows not started.
 Next: finish the 2-step scan; if 2-step stays above -0.655, the two-body Jastrow host is the limit, so a stronger host (projected pair / determinant) is needed before Lanczos.
+
+## Update 2026-12-26 23:57 EST
+
+Listed rows are minGRU VMC from arXiv:2605.13807 (3 layers, d_h=256, C4v), reported as -0.655241(4) on 30x30. They follow e ~= -0.669437 + c_edge * 4/L with c_edge rising slowly from 0.1065 (L=30) to 0.1101 (L=52). These are variational upper bounds, so the exact energies are lower by an unknown amount.
+
+2-step scan PID 3970832 still running after ~21 min, no output yet (order-2 local energy is cubic in the bond count).
+
+Plaquette CPS (2x2, 144 params) + local 3x3 RBM on top of the frozen Jastrow:
+- zero-initialized RBM stays at zero because tanh(0)=0 (gradient vanishes). Plaquette-only SR stayed near -0.648.
+- NF=4, RR=1, random RBM init, SR: training energy near -0.6497 to -0.6502 around step 103. Not independently evaluated. Still above -0.655241.
+- Zero extra parameters reproduce the Jastrow log psi and local energy exactly. With random extra parameters, local energy matches explicit neighbor amplitude ratios to ~2e-9.
+
+Projected Fermi sea (open-boundary sine orbitals, lowest N/2) times Marshall:
+- local energy matches explicit neighbor ratios to ~1e-12 on nonsingular 6x6 configs, after fixing column-order permutation signs.
+- 4x4 exact energy -0.11756 per site; sampled 4x4 -0.1190(43), 6x6 -0.1098(63). The diagonal part alone is -0.11756 on 4x4, so this host is poor.
+- 30x30 with the Jastrow: -0.2592(33), acceptance 0.029. Not useful as a host.
+
+No row has beaten its target. No packaging or verifier run.
