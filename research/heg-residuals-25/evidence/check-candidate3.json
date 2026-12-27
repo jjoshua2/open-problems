@@ -1,0 +1,14 @@
+{
+  "configurations": 32,
+  "max_errors": {
+    "value": 1.0625181290357943e-17,
+    "gradient": 3.7947076036992655e-19,
+    "laplacian": 2.710505431213761e-19
+  },
+  "sign_unchanged": true,
+  "translation": true,
+  "permutation": true,
+  "reflection": true,
+  "axis_exchange": true,
+  "periodic": true
+}
