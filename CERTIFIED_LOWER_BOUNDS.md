@@ -8323,3 +8323,11 @@ Actual Holstein/chain_30_P_f1_w0.5_g1.28452, exact g=1.28452325787, t=1,ω=.5 sp
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Holstein/chain_30_P_f1_w0.5_g1.28452 | -3655255847101/1000000000000 t total | -3655255847101/1000000000000 | HOLSTEIN-P30-STRICT-RESIDUAL-TEMPLE | ready; independently exact full oscillator Temple floor, numerically dominated by historical allowance-based bound |
+
+## Mg BFD held-out scalar ECP radial spectroscopy (December 27)
+
+Actual Atom/Mg_q0_s0_none_bfd Z12 core10, two active electrons, named scalar BFD semilocal ECP; no all-electron or SOC. Frozen ccECP q/mixing and ground t6/excited t7 cutoff transfer without refit. Independent alternate 78 signed selected/next radial rank counts and all12 upper fields match. Exact ground interval [−.914118,−.801186639651] Ha; lower gain≥.148118304680 over prior−1.062236304680, first dedicated U; nominal VMC−.81974 stronger no sigma. Unique scalar even S0, first gap [.025396639651,.212572341074] Ha, no first spin identity. Bare ion floor−.541661; odd triplet/singlet P and transferred previously nonwinning even p-p triplet U−.544097641679, strict .002436641679 margin. ≥22 bound physical vectors including degeneracy, ≥10 M0, not distinct energies. Vertical ionization [.259525639651,.383787508164] Ha. STU not run. [Independent FULL PASS](research/certified-Mg-BFD-heldout-radial-spectroscopy/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Mg_q0_s0_none_bfd | -457059/500000 Ha total | -457059/500000 | MG-BFD-HELDOUT-RADIAL-NEGATIVE-INDEX | ready; independently exact scalar ECP radial ground floor held-out transfer |

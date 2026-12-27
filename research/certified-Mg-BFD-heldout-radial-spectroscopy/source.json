@@ -1,0 +1,37 @@
+{
+  "official": {
+    "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Atom/Mg_q0_s0_none_bfd.json",
+    "sha": "84413f258362a281b08a8388bbe913e65557f781",
+    "pinLiveIdentical": true
+  },
+  "ecp": {
+    "repo": "pyscf/pyscf",
+    "path": "pyscf/gto/basis/bfd_pp.dat",
+    "refs": [
+      "v2.3.0",
+      "v2.11.0"
+    ],
+    "sha": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+    "bothIdentical": true
+  },
+  "priorDonor": {
+    "q": "75c337f6a66645c07f813d7ca45132cf4dfcb94c",
+    "code": "8661ddb024f6b5b87bab2495894e8979d219d2bb",
+    "README": "db846067f789350faad589f1e5dadf547e8959f2",
+    "peer": "330ea388b109f215990d87f205bce529144c1954",
+    "priorBFDLowerArchive": "4ca80f0e0a8e5814744a75f4c93b86114db94134"
+  },
+  "registry": {
+    "lower": "a23497ca6ea127c2166eff5e55e4ebd5c0558656",
+    "physical": "7ec7152801c9f56feb9fc758b1b4d09f3d1ae86c",
+    "upper": "5d03496cad14e6587f9766a9bde11be34af8a0b0",
+    "oldL": "-12493979843985951438393212719/11761958981196355824000000000",
+    "nominal": "-0.81974 VMC, no sigma"
+  },
+  "notTestedSTU": {
+    "officialSHA": "fb2d51bd43d0813b9c10323f6a5abf28a9acf169",
+    "scope": "Actual Z12 core10 scalar STU with CPP omitted; not evaluated, no nonwin or transfer inference."
+  }
+}

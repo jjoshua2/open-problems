@@ -1,0 +1,41 @@
+{
+  "status": "Independent FULL PASS",
+  "groundL": "-.914118",
+  "groundU": "-.801186639651",
+  "gap": [
+    ".025396639651",
+    ".212572341074"
+  ],
+  "groundGainLower12": "148118304680",
+  "boundStateCountLowerFull": 22,
+  "boundStateCountLowerM0": 10,
+  "tripletPPEvenMargin": ".002436641679",
+  "firstExcitationSpin": "UNRESOLVED",
+  "files": {
+    "AUTHOR.md": "6fe975b87fce4bacaaa8aa786ba69049819ff4a7",
+    "verify.js": "8835acda99fc0c56355daf6ad3136ae546783f34",
+    "rows.json": "70a45eb3345fde901c18f313cdaf0c423d891bbd",
+    "source.json": "8ada34179bf8a785cbb1cf91d0035b8ada577b44",
+    "q-fine.json": "75c337f6a66645c07f813d7ca45132cf4dfcb94c",
+    "bfd_pp.dat": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+    "Mg.source.json": "84413f258362a281b08a8388bbe913e65557f781",
+    "INDEPENDENT_AUDIT.md": "9225263d45950ff56eb8a8ba6055001bb319835f",
+    "independent.js": "116979e9f2dc984a3e0bb54077774f8baa5178f8",
+    "independent-rows.json": "eb336a46fcb8fc5b359d12684d09a1a949486c42"
+  },
+  "priorDonor": {
+    "q": "75c337f6a66645c07f813d7ca45132cf4dfcb94c",
+    "code": "8661ddb024f6b5b87bab2495894e8979d219d2bb",
+    "README": "db846067f789350faad589f1e5dadf547e8959f2",
+    "peer": "330ea388b109f215990d87f205bce529144c1954",
+    "priorBFDLowerArchive": "4ca80f0e0a8e5814744a75f4c93b86114db94134"
+  },
+  "registry": {
+    "lower": "a23497ca6ea127c2166eff5e55e4ebd5c0558656",
+    "physical": "7ec7152801c9f56feb9fc758b1b4d09f3d1ae86c",
+    "upper": "5d03496cad14e6587f9766a9bde11be34af8a0b0",
+    "oldL": "-12493979843985951438393212719/11761958981196355824000000000",
+    "nominal": "-0.81974 VMC, no sigma"
+  },
+  "readbackVerified": true
+}

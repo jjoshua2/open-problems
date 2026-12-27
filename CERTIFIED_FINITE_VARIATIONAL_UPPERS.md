@@ -936,3 +936,11 @@ Actual Holstein/chain_12_O_e4_w1_g1. Prior independently exact 4D coherent resid
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_12_O_e4_w1_g1 | −10.688450489320 t total | −10.688450489320 | Exact mixed coherent residual and displaced local rank2 trial |
+
+## Mg BFD held-out scalar ECP radial spectroscopy (December 27)
+
+Actual Atom/Mg_q0_s0_none_bfd Z12 core10, two active electrons, named scalar BFD semilocal ECP; no all-electron or SOC. Frozen ccECP q/mixing and ground t6/excited t7 cutoff transfer without refit. Independent alternate 78 signed selected/next radial rank counts and all12 upper fields match. Exact ground interval [−.914118,−.801186639651] Ha; lower gain≥.148118304680 over prior−1.062236304680, first dedicated U; nominal VMC−.81974 stronger no sigma. Unique scalar even S0, first gap [.025396639651,.212572341074] Ha, no first spin identity. Bare ion floor−.541661; odd triplet/singlet P and transferred previously nonwinning even p-p triplet U−.544097641679, strict .002436641679 margin. ≥22 bound physical vectors including degeneracy, ≥10 M0, not distinct energies. Vertical ionization [.259525639651,.383787508164] Ha. STU not run. [Independent FULL PASS](research/certified-Mg-BFD-heldout-radial-spectroscopy/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Mg_q0_s0_none_bfd | −.801186639651 Ha total | −.801186639651 | Exact transferred scalar ECP radial trial |
