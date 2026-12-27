@@ -1068,3 +1068,11 @@ Actual neutral all-electron four-electron Atom/Be_q0_s0_none; nested exact rank2
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Be_q0_s0_none | −14.660067269015 Ha | −14.660067269015 | Exact four-electron ECG residual-selected descendant trial |
+
+## SC14 rs2 retuned transfer exact upper (December 27)
+
+Actual HEG3D/sc_14_P_7_7_2, balanced7+7 cubic Γ periodic continuum, same independently audited 304-orbit/17213 determinant support from rs.6. Exact fixed-dilation control [.066597478799,.066597478802] Ha total; retuned q interval [−.039990794295,−.039990794292], true gain≥.106588273091 total. First dedicated upper in checked registry, nominal FCIQMC−.122155 remains stronger. Independent 75-digit Rayleigh contractions, exact moments and source match. No new unrestricted lower or phase. [Independent FULL PASS](research/certified-SC14-rs2-retuned-upper-spin-parity/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| HEG3D/sc_14_P_7_7_2 | −9997698573/3500000000000 Ha/e | −.039990794292 Ha total | Retuned signed continuum CI transfer |

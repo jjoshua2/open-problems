@@ -1,0 +1,13 @@
+{
+  "status": "Independent all-odd collective PASS; sub-material",
+  "authorManifest": "057cce2a7ed278923ffc7acc6f03c1eb258e914c",
+  "mainPeer": "2b7c44ea5b6cafe46da19c1baa9bb32077d9d205",
+  "files": {
+    "alternate.js": "789ab7a1bc07a65a2655b77b42206d0bdb16b4ac",
+    "rows-100.json": "fe0d3ac9501ca406cc711229dfcfe8c23b9d6fe7",
+    "rows-111.json": "226a1fa571804eb940bf9a93d68477f54a874ac0",
+    "rows-210.json": "f5c428624d565acb355aea53dbaa44022bc0f72d",
+    "INDEPENDENT_AUDIT.md": "46e32ed4567e864b97ac6e62e064768ef0078bd8"
+  },
+  "readbackVerified": true
+}

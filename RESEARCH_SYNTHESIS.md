@@ -2946,3 +2946,7 @@ Actual H2 R=7/5 bohr, fixed1+1 M0 full continuum, nuclear+5/7 once, prior E0∈[
 ## Residual descendants over literal donor union (December 27)
 
 [Be274 exact matched refinement](research/certified-Be-274-residual-descendant-refinement/INDEPENDENT.md) improves ≥.003280277363 Ha while union-only gains .001663464316 (primary nonwin). Both equal-budget enriched descendants pass, share prefix268 and select no literal donor in hybrid; ~19.6 µHa matched difference cannot establish donor causation. Retain negative/direct controls and nominal stretch failure; search descendants, not just union growth.
+
+## SC14 collective donor transfer to rs2: partial spin/odd constraints (December 27)
+
+[Actual rs2 peer proof](research/certified-SC14-rs2-retuned-upper-spin-parity/independent/INDEPENDENT_AUDIT.md): retuning same rs.6 support lowers U by at least .106588273091 total; donor positivity excludes S≥6 and S≥5 odd. [Balanced odd collective](research/certified-SC14-rs2-retuned-upper-spin-parity/odd-independent/INDEPENDENT_AUDIT.md) repairs simple floor−.78 to−.76, but misses material .1 and global threshold; guard failure at common full even/odd sector shows density transfer limits. No singlet or phase claim, stronger nominal FCIQMC retained.

@@ -1,0 +1,161 @@
+{
+  "description": "SC14 rs1 full odd global closure via collective donor positivity; author exact pass independent pending",
+  "files": [
+    {
+      "file": "README.md",
+      "sha": "8bcf6099852e8512e727e6c0b0bf1a0603a05e9a",
+      "chars": 6771,
+      "eq": true
+    },
+    {
+      "file": "verify.js",
+      "sha": "793fd544ce4dbb5b4f12c10cb5bbbdd2a53e85bd",
+      "chars": 12799,
+      "eq": true
+    },
+    {
+      "file": "controls/mixtures-numeric.json",
+      "sha": "09fc4c29c793dde09eff640a832d8557e8010e99",
+      "chars": 9407,
+      "eq": true
+    },
+    {
+      "file": "rows/100.00.txt",
+      "sha": "7159d3a9afbbf8f667ec36b0e40962ff3992752c",
+      "chars": 80000,
+      "eq": true
+    },
+    {
+      "file": "rows/100.01.txt",
+      "sha": "a87afbbaf17b7ddc1e085b24bd718887e4017e6d",
+      "chars": 80000,
+      "eq": true
+    },
+    {
+      "file": "rows/100.02.txt",
+      "sha": "9f3ff556235cc31d23a220dacb897d0f9e8b64d4",
+      "chars": 80000,
+      "eq": true
+    },
+    {
+      "file": "rows/100.03.txt",
+      "sha": "d4d8981d6068db4122a5e74247692e7f57f9a2ee",
+      "chars": 80000,
+      "eq": true
+    },
+    {
+      "file": "rows/100.04.txt",
+      "sha": "a88ab466682611560ab66736fb7fcc7517a210cf",
+      "chars": 80000,
+      "eq": true
+    },
+    {
+      "file": "rows/100.05.txt",
+      "sha": "8133e4b19ce4f910066eab0a2e35ae39fb64d799",
+      "chars": 7922,
+      "eq": true
+    },
+    {
+      "file": "parents/100.00.txt",
+      "sha": "5a969f64d76b57e47145ffde36d3a04c928446a3",
+      "chars": 80000,
+      "eq": true
+    },
+    {
+      "file": "parents/100.01.txt",
+      "sha": "2ad7f67017b6b738a8e609a243505cd7b82c1cb4",
+      "chars": 80000,
+      "eq": true
+    },
+    {
+      "file": "parents/100.02.txt",
+      "sha": "27930f9e3cd18354d9c53a917b4c55f597f76ddf",
+      "chars": 80000,
+      "eq": true
+    },
+    {
+      "file": "parents/100.03.txt",
+      "sha": "874198579fc40ae3f5277d1dd0a34dcc2e6e1675",
+      "chars": 24021,
+      "eq": true
+    },
+    {
+      "file": "rows/111.00.txt",
+      "sha": "9562fd918c58b1896fb2895dc750ea684354288e",
+      "chars": 80000,
+      "eq": true
+    },
+    {
+      "file": "rows/111.01.txt",
+      "sha": "6c453fe2ca7a8c9cec0a5304e83ed6dd1be38707",
+      "chars": 80000,
+      "eq": true
+    },
+    {
+      "file": "rows/111.02.txt",
+      "sha": "e848caa0ea63f1c484c4653f049e7a03ed531423",
+      "chars": 80000,
+      "eq": true
+    },
+    {
+      "file": "rows/111.03.txt",
+      "sha": "77c213801b0426b09f2cc3dc6d23165db1ae8761",
+      "chars": 2282,
+      "eq": true
+    },
+    {
+      "file": "parents/111.00.txt",
+      "sha": "dbbd8887c4334aae90685506d57e2b51cea59b45",
+      "chars": 80000,
+      "eq": true
+    },
+    {
+      "file": "parents/111.01.txt",
+      "sha": "a3c4c2c14e3b583219ecfc1308436eb0921fb34c",
+      "chars": 80000,
+      "eq": true
+    },
+    {
+      "file": "parents/111.02.txt",
+      "sha": "6d5d120a9ecbc57aac6a0e1df91135d5b9284908",
+      "chars": 43643,
+      "eq": true
+    },
+    {
+      "file": "rows/210.00.txt",
+      "sha": "f2ed3ff7d282c89b3f82ed4035100943fb5cea22",
+      "chars": 39387,
+      "eq": true
+    },
+    {
+      "file": "parents/210.00.txt",
+      "sha": "e669ae58ee5ac9adf642b88e6cf24785d34471e9",
+      "chars": 73999,
+      "eq": true
+    },
+    {
+      "file": "assemble.json",
+      "sha": "cd136b3f630d2b79b6ef9b18d9fd086266212382",
+      "chars": 622,
+      "eq": true
+    },
+    {
+      "file": "source/sc14_rs1.json",
+      "sha": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+      "chars": 294846,
+      "existing": true
+    },
+    {
+      "file": "source/sc14_rs3.json",
+      "sha": "f3ccd62ccffadd4ecc20026500d93d992afa0274",
+      "chars": 48733,
+      "existing": true
+    },
+    {
+      "file": "prior/donor-positive-8Ha-package.json",
+      "sha": "5155ffb37086570b7be72b6e5bf8a742a3f840e8",
+      "chars": 1304,
+      "existing": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "description": "SC14 rs2 odd collective exact transfer -0.76 (sub-material), author audit pending",
+  "files": {
+    "README.md": "d0cbf0c5aa38c4accf2331f8dfdf90a60cf2288d",
+    "verify.js": "78120d4c571d3286f6fe189896cfcc41a1adfa76",
+    "rows-100.json": "498b18926081d201aa9b864a82808f51754a4d01",
+    "rows-111.json": "f43b591f3200a48ea8e9e484bc0c878ba2c0ebb1",
+    "rows-210.json": "8cfabe08ccab25719163a5337a574252e197d4e7",
+    "source/rs2.json": "52b1cd27e4ae0f99410365b7831873328eb585d9",
+    "source/rs3.json": "f3ccd62ccffadd4ecc20026500d93d992afa0274",
+    "prior/rs1-manifest.json": "2b8e369aa947d6e657b3427af85e2e38267d9220",
+    "prior/rs2-main-manifest.json": "719c9fcd4ee8cb15a2b9917878f72f1c10a26c65"
+  }
+}
