@@ -1,0 +1,48 @@
+{
+  "instance": "Atom/Mg_q0_s0_none",
+  "heldoutFrom": "Na/Ne/F/O/N/C/B angular CI",
+  "primaryTrueGainHa": 0.05,
+  "comparator": "best exact simple bare in prespecified 27 grid; no prior literal all-electron Mg U found in checked register",
+  "stretch": "nominal VMC uncertainty",
+  "spinSector": "6up6down all reflections even; f2g2px2py2pz2sv2 reference",
+  "dictionary": "14 spatial; sv occupied as third-shell s direction",
+  "simpleGrid": {
+    "a": [
+      1140,
+      1170,
+      1200
+    ],
+    "b": [
+      400,
+      440,
+      480
+    ],
+    "c": [
+      360,
+      390,
+      420
+    ]
+  },
+  "transferScale": {
+    "numerator": 12,
+    "denominator": 11
+  },
+  "fixedDiffuse": {
+    "s": 60,
+    "p": 458,
+    "d": 371
+  },
+  "literalTightDonor": {
+    "s": 305,
+    "p": 458,
+    "d": 371
+  },
+  "virtualProposals": 0,
+  "cap": "frozen core, spatial occupation substitution distance≤3",
+  "controls": [
+    "simple SP,D",
+    "strict Na core scaled donor SP,D",
+    "literal tight donor bare",
+    "exact singlet projection"
+  ]
+}

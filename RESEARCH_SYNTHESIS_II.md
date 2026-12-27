@@ -228,3 +228,7 @@ Next true heldouts: different filling/geometry in coherent profile (with exact c
 ## Weighted static-minority fiber floor transfers to open Hubbard chain (December 27)
 
 [Independent FULL PASS](research/certified-Hubbard-O24-static-minority-weighted-spin-separation/independent/INDEPENDENT.md): actual O24 N20 U8, free-majority exact Jacobi spectral sums + minority mask norm lump. S≥8 separation≥.788081705732 vs matched .501508794084 (+57.14%), not new qualitative spin exclusion. M7 weighted floor gains .558315 but an exact Rayleigh on comparison surrogate shows fixed comparison cannot close target; no claim physical obstruction or global lower. Separate true physical upper and surrogate upper. All rational Sturm endpoints and CAR links independently replayed.
+
+## Mg heldout confirms third-shell valence transfer diagnostic, saturated spin fails (December 27)
+
+[Independent FULL PASS](research/certified-Mg-all-electron-third-shell-angular-CI-heldout/independent/README.md): actual all-electron Mg, strict Na 12/11 core donor and same fixed spatial cap3. Diffuse s=.60 versus literal tight s3.05 on same core gains≥23.000198646391 Ha for bare trial; same D donor gain .846981001513 and transferred SP→D .081231111974, U−199.409785887089. Strong restricted-family necessity of diffuse valence, no universal law; nominal LAVA still .643804112911 stronger. Saturated S6 elementary lower−200 fails by .590214112911, preserve as nonwin (different from Ne/Na). No actual ground spin inference.
