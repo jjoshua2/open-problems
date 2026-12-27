@@ -1,0 +1,15 @@
+{
+  "title": "Exact finite Holstein first-doublet density spectral weight and static susceptibility",
+  "author": "molecule_rdm",
+  "files": {
+    "verify.js": "708149d08f86e39fe9234f865e10173caaf41b01",
+    "inputs.json": "57aded9294fd6c19acbc5393f78e2b3eedf6f99c",
+    "rows.json": "231407d439e0abdb04603c7c90e17bccb2ef6529",
+    "actual-sources.json": "a1980dd323eb513d1102b980544200b5e50faef3",
+    "active-energy.json": "55691494e43b976da1479319718994dbada57064",
+    "active-physical.json": "8be626ca21341e1be368168a3c7a9304a5542c84",
+    "README.md": "c31efc098634d8007a0c4be3d82b4fb9362402d4"
+  },
+  "supersedes": "fbc155ec82c1d9fa9d177f601537a98106189fc2",
+  "correction": "Reporting threshold clarified as descriptive, no mathematical or numeric change."
+}

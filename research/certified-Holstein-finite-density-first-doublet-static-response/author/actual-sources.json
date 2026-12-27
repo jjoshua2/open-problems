@@ -1,0 +1,182 @@
+[
+  {
+    "id": "chain_30_P_f1_w0.5_g0.994987",
+    "sha": "721e7e12b5b3b8f672b50be1acd572a0edd172cf",
+    "pin": "721e7e12b5b3b8f672b50be1acd572a0edd172cf",
+    "match": true,
+    "params": {
+      "t": 1,
+      "w": 0.5,
+      "g": 0.994987437107,
+      "spinless": true,
+      "N": 1
+    },
+    "N": 30,
+    "bc": "P"
+  },
+  {
+    "id": "chain_32_P_f1_w1_g1.41421",
+    "sha": "8bbdf9fedc1efae9c53a6d88d768ab4a0f677a2f",
+    "pin": "8bbdf9fedc1efae9c53a6d88d768ab4a0f677a2f",
+    "match": true,
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1.41421356237,
+      "spinless": true,
+      "N": 1
+    },
+    "N": 32,
+    "bc": "P"
+  },
+  {
+    "id": "chain_16_P_f1_w1_g1.41421",
+    "sha": "ba61f7c81b89a5332b0a6ad41ded476cc966e032",
+    "pin": "ba61f7c81b89a5332b0a6ad41ded476cc966e032",
+    "match": true,
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1.41421356237,
+      "spinless": true,
+      "N": 1
+    },
+    "N": 16,
+    "bc": "P"
+  },
+  {
+    "id": "chain_16_P_f1_w1_g1",
+    "sha": "11fd82cf955f61914c65ccc7a851215e6e2353bf",
+    "pin": "11fd82cf955f61914c65ccc7a851215e6e2353bf",
+    "match": true,
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1,
+      "spinless": true,
+      "N": 1
+    },
+    "N": 16,
+    "bc": "P"
+  },
+  {
+    "id": "chain_32_P_f1_w1_g1",
+    "sha": "bb72ccec29c94cce9107571d2d9d605d0137133f",
+    "pin": "bb72ccec29c94cce9107571d2d9d605d0137133f",
+    "match": true,
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1,
+      "spinless": true,
+      "N": 1
+    },
+    "N": 32,
+    "bc": "P"
+  },
+  {
+    "id": "chain_30_P_f1_w0.5_g0.574456",
+    "sha": "caf6361bd378f9deec1e542ddff41c82a7719987",
+    "pin": "caf6361bd378f9deec1e542ddff41c82a7719987",
+    "match": true,
+    "params": {
+      "t": 1,
+      "w": 0.5,
+      "g": 0.574456264654,
+      "spinless": true,
+      "N": 1
+    },
+    "N": 30,
+    "bc": "P"
+  },
+  {
+    "id": "chain_30_P_f1_w0.5_g0.812404",
+    "sha": "996d5c9277cca241ca996f0cfa5672ea8a51f7f7",
+    "pin": "996d5c9277cca241ca996f0cfa5672ea8a51f7f7",
+    "match": true,
+    "params": {
+      "t": 1,
+      "w": 0.5,
+      "g": 0.812403840464,
+      "spinless": true,
+      "N": 1
+    },
+    "N": 30,
+    "bc": "P"
+  },
+  {
+    "id": "chain_6_P_f1_w1_g1",
+    "sha": "2203bb05eb00f530bfc6ba2f35e94958c8e067b1",
+    "pin": "2203bb05eb00f530bfc6ba2f35e94958c8e067b1",
+    "match": true,
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1,
+      "spinless": true,
+      "N": 1
+    },
+    "N": 6,
+    "bc": "P"
+  },
+  {
+    "id": "chain_6_P_f1_w1_g1.41421",
+    "sha": "66acfa604f05e249be83d4c342102dda6b96bf38",
+    "pin": "66acfa604f05e249be83d4c342102dda6b96bf38",
+    "match": true,
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1.41421356237,
+      "spinless": true,
+      "N": 1
+    },
+    "N": 6,
+    "bc": "P"
+  },
+  {
+    "id": "chain_4_P_f1_w0.5_g0.707107",
+    "sha": "30382a9e17562e63e2690b9c879a99bda0dee96a",
+    "pin": "30382a9e17562e63e2690b9c879a99bda0dee96a",
+    "match": true,
+    "params": {
+      "t": 1,
+      "w": 0.5,
+      "g": 0.707106781187,
+      "spinless": true,
+      "N": 1
+    },
+    "N": 4,
+    "bc": "P"
+  },
+  {
+    "id": "chain_4_P_f1_w0.5_g1",
+    "sha": "0c023d04bb49a9becc0aad0fce24beb39926854a",
+    "pin": "0c023d04bb49a9becc0aad0fce24beb39926854a",
+    "match": true,
+    "params": {
+      "t": 1,
+      "w": 0.5,
+      "g": 1,
+      "spinless": true,
+      "N": 1
+    },
+    "N": 4,
+    "bc": "P"
+  },
+  {
+    "id": "chain_4_P_f1_w0.5_g1.09545",
+    "sha": "314948f1554d83d6a3cc3f5b98c69438064d42ea",
+    "pin": "314948f1554d83d6a3cc3f5b98c69438064d42ea",
+    "match": true,
+    "params": {
+      "t": 1,
+      "w": 0.5,
+      "g": 1.09544511501,
+      "spinless": true,
+      "N": 1
+    },
+    "N": 4,
+    "bc": "P"
+  }
+]

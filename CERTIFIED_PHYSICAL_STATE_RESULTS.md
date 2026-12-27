@@ -2532,3 +2532,24 @@ Actual TFIsing/chain_8_P_2, seven actual source IDs, eight beta rows for this on
 ## Finite-beta square TFI integrated static longitudinal response
 
 Nine actual finite open Pauli TFI square IDs L11/L21 h2,3,3.5,4 and L12 h4, zero-source uniform longitudinal χ_i=Σ_j∫_0^β⟨Zi(0)Zj(τ)⟩dτ, χ/site=mean χ_i; Duhamel response not equal-time fluctuation. Exact compact finite time-cycle retained reversal and square-return mass, all endpoint lengths including final. Directed graph nonnegative four-hop matrix M=Cβ⁴ Wback/192−squareMass Wsq, Cβ=(1−e^(−2hβ))/h; strict row contraction and 64 terms + geometric tail. All72 rows independently replayed,48 valid/24 criterion nonwins; 12 strict vs classical lower,7/33 average and24/99 named same-method finite constructive upper comparisons; old stronger bounds retained. h4 uniform finite square χ≤4096/751 all β; sharper actual O121/O144/O441 mean≤2.683615172/2.847433877/3.785880796 all β, ground finite static limit too. Continuous fixed0<T≤2 strict vs classical lower, O441 separate T1.75 split, at T2 caps2.221311456/2.332492585/2.939419468. h2 T≥5.4/h3≥3.9/h3.5≥2.8 scalar sufficient gates and preceding tenth nonwins are not critical fields or T; prior stronger Simon–Lieb disorder h≥3.37 and prior boundary static rows preserved, new T3/T3.5/L12 comparisons not claimed prior. Compatible fixed-β local-limit integrated nonnegative correlations only via Fatou, not infinite pressure derivative/all states, phase/gap/energy. Literal 4096 classical configurations,6947 paths/source, square excluded mass663/128 and exact symbolic limits verified. [Independent exact proof](research/certified-tfi-finite-beta-square-static-susceptibility/independent/README.md).
+
+## Finite one-electron Holstein first-doublet density spectral weight and normalized static response
+
+Actual 12 finite periodic one-electron spinless Holstein t1 full oscillator, same independently certified unique k0 ground/exact first twofold ±1 and sector second poles. Unit complex density Fourier mode ρ± (no 1/√N); normalized real C/S=(ρ+±ρ−)/√2 with i for S, both unit excitation measure. F=2(1−cos(2π/N)) Re⟨G,R G⟩, four exact same-state shift overlaps plus k0 trace-distance correction≤2√((U−L)/min(P0−U,ω)), other eight T≤1. Outside first support≥B=P1−U, weight≥max(0,(B−F_U)/(B−dL)); χ finite zero-T static derivative=2∫x^-1 dμ, upper2/dL, max Jensen and forbidden-window secant lower. All12 exact independent rows, seven long W>.5 strict vs Markov, four shift and four secant improvements, three long secant nonwins/five small zero-weight nonwins retained; no actual zero activity inference. Descriptive reporting cutoff not prereg optimization. No transport/Drude/mass/phase/bulk/macroscopic/finite-T or energy change.
+
+| Actual ID | First weight lower | χ lower (1/t) | χ upper (1/t) |
+|---|---:|---:|---:|
+| Holstein/chain_30_P_f1_w0.5_g0.994987 | 0.849297356528 | 114.869461565714 | 172.265288544359 |
+| Holstein/chain_32_P_f1_w1_g1.41421 | 0.969573991538 | 67.930278825550 | 111.913706474522 |
+| Holstein/chain_16_P_f1_w1_g1.41421 | 0.833903800660 | 17.144569796305 | 33.044411176433 |
+| Holstein/chain_16_P_f1_w1_g1 | 0.536288688429 | 15.561779166674 | 23.580293527923 |
+| Holstein/chain_32_P_f1_w1_g1 | 0.889819871254 | 52.043434459284 | 76.785780993362 |
+| Holstein/chain_30_P_f1_w0.5_g0.574456 | 0.939104421791 | 45.761565483247 | 63.173147394546 |
+| Holstein/chain_30_P_f1_w0.5_g0.812404 | 0.894976753830 | 45.761565483247 | 93.230139999040 |
+| Holstein/chain_6_P_f1_w1_g1 | 0.000000000000 | 2.000000000000 | 3.646456602347 |
+| Holstein/chain_6_P_f1_w1_g1.41421 | 0.000000000000 | 2.000000000000 | 5.956702557567 |
+| Holstein/chain_4_P_f1_w0.5_g0.707107 | 0.000000000000 | 1.000000000000 | 5.507232419028 |
+| Holstein/chain_4_P_f1_w0.5_g1 | 0.000000000000 | 1.000000000000 | 9.883912287881 |
+| Holstein/chain_4_P_f1_w0.5_g1.09545 | 0.000000000000 | 1.000000000000 | 15.735424160733 |
+
+[Independent FULL PASS](research/certified-Holstein-finite-density-first-doublet-static-response/independent/README.md).
