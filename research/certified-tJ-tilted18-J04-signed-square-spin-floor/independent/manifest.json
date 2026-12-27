@@ -1,0 +1,27 @@
+{
+  "kind": "tilted18 tJ J=.4 signed-square full independent PASS, no spin cap gain",
+  "files": {
+    "independent/README.md": "1655345f0bb91f8971ac9849fb6da028802a4c05",
+    "independent/replay.js": "4e078ace6eb9692bc372a0333085a85ea92c783d",
+    "independent/receipt.json": "e90b826be633eccec5c0ac435b041f6efd38ac63",
+    "author/manifest.json": "484795ba3b8f59e6c8dbb348da269411a0e72116",
+    "prior/upper.md": "8c8ddd8aaeb4aae235e44cb2c6d0b8ac1e66b5ed",
+    "author/pre": "2d20436b91dd15b232a578b6b75c3e7e2aea7d52",
+    "author/prior": "63de48850b53273ed2aa820f998a4dd9fca62ba5",
+    "author/source": "cc58a1dbffce2c7043861c76b64671eee173afac",
+    "author/code": "dd5de05567b822f65c64254bfa61a71755afe893",
+    "author/m5/0.json": "6398af66011af91504ced10d2c0bdd373af568a0",
+    "author/m5/15000.json": "7a2537bfc290f4b8466edbfd0f6de1bf68916a09",
+    "author/m5/30000.json": "f0e1049ed3f71043fd39c276d215722e991debb0",
+    "author/m5/45000.json": "4c93c29a9c8433c96a9ada8dc1f87b3a74a95371",
+    "author/m5/60000.json": "298176aae3ed89ac5d5b833e96ff244638545f13",
+    "author/m5/75000.json": "2b2b17845cd3dfa1aa62b4b4b3ed4cc04fcf07b0",
+    "author/m6/0.json": "d96a399b03c02fc55f9c89f6d052093ccfa82f11",
+    "author/m6/15000.json": "f276a3f0f43138a0ae2db2cab49a5e1f98c73090",
+    "author/m5rows": "05dfeeda9100e8f0ba4fdd7db078a0828f7a98f7",
+    "author/m6rows": "7ed9535c5f2a76679e810b85a4a1f1558a996db0",
+    "author/note": "20c5a497fcf79ec4778fcb985fc7c2c02c6ade90",
+    "independent/m5.json": "7c63c7484e43edbe4548b425024ba5c4f39820c8",
+    "independent/m6.json": "45a2f0b116ba1040c96d9e34d39efc38ed00ce0d"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "sourcePin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "rawSourceSHAs": {
+    "16": "d78b7184f03b8068222ccfb2b53df470ba17c26e",
+    "18": "cc58a1dbffce2c7043861c76b64671eee173afac"
+  },
+  "reassemble": "Concatenate each listed chunk in order, no separators; all chunks byte readback verified.",
+  "arithmeticGuard": "Every local spin q<=1e10, each edge contributes at most 2q and graph ≤36 edges, hence each spin row <7.2e11 exact safe integer before BigInt. Global seed≤1000, product≤1e6, 36 bonds each local absolute row norm≤5, H5ψ abs≤1.8e8 and H5²ψ abs≤3.24e10, all integer operations safe before BigInt contractions. Distinct-site hole hop is norm1. Stronger heldout additive cap nonwin as author notes.",
+  "files": {
+    "AUTHOR.md": [
+      {
+        "name": "AUTHOR.md",
+        "sha": "4fcd894a3ff30ba3a30410d206d49243056c004d",
+        "chars": 5296
+      }
+    ],
+    "verify.js": [
+      {
+        "name": "verify.js",
+        "sha": "9304959d6dbc741577b6dbe3596997c1bcfa65c0",
+        "chars": 9044
+      }
+    ],
+    "rows.json": [
+      {
+        "name": "rows.json.part00",
+        "sha": "88e40c809d627b6909a7da05009ea8cfa45d7051",
+        "chars": 40000
+      },
+      {
+        "name": "rows.json.part01",
+        "sha": "80c9e8041120465cb9489d68b212ef1983f1a494",
+        "chars": 27629
+      }
+    ],
+    "seed.json": [
+      {
+        "name": "seed.json",
+        "sha": "53b5ce24df0d1c996cbfdb645a635e22a4ad0276",
+        "chars": 6141
+      }
+    ],
+    "weights16.json": [
+      {
+        "name": "weights16.json.part00",
+        "sha": "27b350bec74e481c5da3aa5ae90f06d0c0a27549",
+        "chars": 40000
+      },
+      {
+        "name": "weights16.json.part01",
+        "sha": "9a121cc92800af813ee54ac0d87b354926d4f3ba",
+        "chars": 40000
+      },
+      {
+        "name": "weights16.json.part02",
+        "sha": "afaf8e12589c49122f0735cc9f317b347de51ab6",
+        "chars": 40000
+      },
+      {
+        "name": "weights16.json.part03",
+        "sha": "94af9a1fb35139738c4ef3895559c0de892e5ea1",
+        "chars": 40000
+      },
+      {
+        "name": "weights16.json.part04",
+        "sha": "54f9cb0f57112229a5ed0c6e65860a7fa715b15e",
+        "chars": 40000
+      },
+      {
+        "name": "weights16.json.part05",
+        "sha": "23a47e4f209c37ecf5e4b5a32a9997efd2014bbb",
+        "chars": 40000
+      },
+      {
+        "name": "weights16.json.part06",
+        "sha": "c129ce847202eeeec7265d8cf12fad2fefd46cb8",
+        "chars": 40000
+      },
+      {
+        "name": "weights16.json.part07",
+        "sha": "814ec1769dabc1015b1e00121e5aeea879fed1ab",
+        "chars": 40000
+      },
+      {
+        "name": "weights16.json.part08",
+        "sha": "6823093b3e8f3ccd7848c306b94e92f16b3b44c9",
+        "chars": 40000
+      },
+      {
+        "name": "weights16.json.part09",
+        "sha": "2e68171ef95d98d48e27d8b03a02c4d8c71ce3c4",
+        "chars": 40000
+      },
+      {
+        "name": "weights16.json.part10",
+        "sha": "5848e77daca324054d85f5408a80df05be08cd2b",
+        "chars": 40000
+      },
+      {
+        "name": "weights16.json.part11",
+        "sha": "a8ae3416ca70eb95190c733cf40c3c3d7d0d4d66",
+        "chars": 21742
+      }
+    ],
+    "weights18.json": [
+      {
+        "name": "weights18.json.part00",
+        "sha": "ce94362c8b64363ab81abb4a67feecdf1c22722f",
+        "chars": 40000
+      },
+      {
+        "name": "weights18.json.part01",
+        "sha": "87dbadd099691aec83f057b28226f6c9b75229b3",
+        "chars": 40000
+      },
+      {
+        "name": "weights18.json.part02",
+        "sha": "846bafd287995a74dd564225423ce58d70eb9615",
+        "chars": 40000
+      },
+      {
+        "name": "weights18.json.part03",
+        "sha": "fbf8b4a833789405123af2407fea42ae1f2fa4bd",
+        "chars": 40000
+      },
+      {
+        "name": "weights18.json.part04",
+        "sha": "fc6f2d72023e7ccead55c622438d5941305d5dbe",
+        "chars": 40000
+      },
+      {
+        "name": "weights18.json.part05",
+        "sha": "0f75962adad454c1dd36a23649c92f26879ce9ed",
+        "chars": 7491
+      }
+    ],
+    "source16.json": [
+      {
+        "name": "source16.json",
+        "sha": "d78b7184f03b8068222ccfb2b53df470ba17c26e",
+        "chars": 11712
+      }
+    ],
+    "source18.json": [
+      {
+        "name": "source18.json.part00",
+        "sha": "e0376ceaee3bd2b448a4c808ac74ee5b34f8455c",
+        "chars": 40000
+      },
+      {
+        "name": "source18.json.part01",
+        "sha": "4a8853743c6ca6e98729be29d40a50db79888ce0",
+        "chars": 7396
+      }
+    ]
+  }
+}
