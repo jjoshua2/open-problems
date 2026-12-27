@@ -1,0 +1,4 @@
+function contract(e,q){q=q.map(BigInt);let N=0n,K=0n,X=0n;for(let i=0;i<q.length;i++){let wi=BigInt(e.sz[i]);N+=wi*q[i]**2n;K+=wi*q[i]**2n*BigInt(e.K[i]);for(let j=0;j<q.length;j++)X+=wi*q[i]*q[j]*BigInt(e.A[i][j])}return {N:String(N),K:String(K),X:String(X)}}
+function interval(m,p,D){const floor=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),ceil=(a,b)=>-floor(-a,b);let N=BigInt(m.N),K=BigInt(m.K),X=BigInt(m.X),kl=BigInt(p.k),ku=BigInt(p.ku),vl=BigInt(p.vl),vu=BigInt(p.vu),sl=BigInt(p.self),su=BigInt(p.su);let lo=kl*K*D+(X>=0n?vl:vu)*X+sl*N*D,hi=ku*K*D+(X>=0n?vu:vl)*X+su*N*D;return [String(floor(lo,N*D)),String(ceil(hi,N*D))]}
+
+function rows(e,opt,old,constants){return opt.map((z,i)=>{let d=old[i].q.length,out={r10:z.r10};for(let n of [0,1,5,25]){let q=old[i].q.concat(z.q.slice(d).map((v,j)=>j<n?v:"0")),m=contract(e,q);out["fixed"+n]={m,E:interval(m,constants[i],BigInt(e.D))}}let m=contract(e,z.q);out.retuned={m,E:interval(m,constants[i],BigInt(e.D))};return out})}

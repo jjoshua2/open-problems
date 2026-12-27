@@ -1,0 +1,14 @@
+{
+  "title": "SC14 .3/.4 fixed disconnected rank4 orbit transfer exact new uppers",
+  "files": {
+    "selection.js": "e757a31541731473a3a46e2c1e16864742b1e62c",
+    "extension.js": "5e820e959dcc14530a6d6f52df64df939abad283",
+    "contract.js": "bcdd1890c7dc06aa8301ca099da3b52686bcf27b",
+    "groups.json": "c41b00b82c34eae1889bafbccf8b4da10c16f60c",
+    "coefficients.json": "123c5d34d2b033bd297b92d9d3728212696a31ff",
+    "matrix.json": "87cbf7604555a4f36f02dcb681906236de050b29",
+    "rows.json": "1d1e2ebbd458aae092826c7c22b911c8c836b68e",
+    "constants.json": "93cbe8a8ac640f9d320ec6c7aadff4d1bcc9b4b9",
+    "README.md": "ad93948425501c3e91434a018d391384bd8238e4"
+  }
+}

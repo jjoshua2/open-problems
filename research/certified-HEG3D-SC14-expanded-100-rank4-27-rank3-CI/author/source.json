@@ -1,0 +1,382 @@
+[
+  {
+    "path": "data/HEG3D/sc_14_P_7_7_0.2.json",
+    "sha": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.2,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "sc",
+    "boundary": "P",
+    "rows": [
+      {
+        "method": "lmCCD",
+        "energy": 355.73400599,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "mCCD",
+        "energy": 355.679005989,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "CCD",
+        "energy": 355.670005989,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "extrapolated"
+      },
+      {
+        "method": "rmCCD",
+        "energy": 355.641005989,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "rxmCCD",
+        "energy": 355.600005989,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "dRPA + SOSEX",
+        "energy": 355.67800599,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "dRPA",
+        "energy": 355.350005989,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "dRPA + SOSEX",
+        "energy": 355.719005989,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "dRPA",
+        "energy": 355.411005989,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "VMC",
+        "energy": 355.75437758,
+        "sigma": 0.0096814634,
+        "reevaluated": {
+          "energy": 355.725629277,
+          "sigma": 0.0249228049821,
+          "seed": [
+            2004896168,
+            321395573
+          ],
+          "command": "python op_verify.py score --instance-file sc_14_P_7_7_0.2.json --state jax:state3d.py:build --seed <seed> (open-problems maintainer/remeasure.sh, twice)",
+          "verifier": "op-verify 1 (qrec_verify v1.11)",
+          "gpu_hours": 0.02
+        },
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "path": "data/HEG3D/sc_14_P_7_7_0.3.json",
+    "sha": "3b9f96d7bfb15d0ae89cacbdab8ee874536213da",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.3,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "sc",
+    "boundary": "P",
+    "rows": [
+      {
+        "method": "lmCCD",
+        "energy": 149.821892056,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "mCCD",
+        "energy": 149.748892056,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "CCD",
+        "energy": 149.735892057,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "extrapolated"
+      },
+      {
+        "method": "rmCCD",
+        "energy": 149.694892056,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "rxmCCD",
+        "energy": 149.631892056,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "dRPA + SOSEX",
+        "energy": 149.745892057,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "dRPA",
+        "energy": 149.424892056,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "dRPA + SOSEX",
+        "energy": 149.800892056,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "dRPA",
+        "energy": 149.507892057,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "VMC",
+        "energy": 149.77403056,
+        "sigma": 0.0047520998,
+        "reevaluated": {
+          "energy": 149.772518916,
+          "sigma": 0.0110871097554,
+          "seed": [
+            130476627,
+            1384142838
+          ],
+          "command": "python op_verify.py score --instance-file sc_14_P_7_7_0.3.json --state jax:state3d.py:build --seed <seed> (open-problems maintainer/remeasure.sh, twice)",
+          "verifier": "op-verify 1 (qrec_verify v1.11)",
+          "gpu_hours": 0.02
+        },
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "path": "data/HEG3D/sc_14_P_7_7_0.4.json",
+    "sha": "9ac604a4d7cb4289ec2d7ffe29528913beb2092d",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.4,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "sc",
+    "boundary": "P",
+    "rows": [
+      {
+        "method": "lmCCD",
+        "energy": 79.5736270659,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "mCCD",
+        "energy": 79.487627066,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "CCD",
+        "energy": 79.4716270659,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "extrapolated"
+      },
+      {
+        "method": "rmCCD",
+        "energy": 79.418627066,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "rxmCCD",
+        "energy": 79.333627066,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "dRPA + SOSEX",
+        "energy": 79.481627066,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "dRPA",
+        "energy": 79.166627066,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "dRPA + SOSEX",
+        "energy": 79.5486270659,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "dRPA",
+        "energy": 79.2686270659,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "VMC",
+        "energy": 79.54833138,
+        "sigma": 0.0182502194,
+        "reevaluated": {
+          "energy": 79.5456654735,
+          "sigma": 0.0146105172322,
+          "seed": [
+            89049611,
+            4206681316
+          ],
+          "command": "python op_verify.py score --instance-file sc_14_P_7_7_0.4.json --state jax:state3d.py:build --seed <seed> (open-problems maintainer/remeasure.sh, twice)",
+          "verifier": "op-verify 1 (qrec_verify v1.11)",
+          "gpu_hours": 0.02
+        },
+        "bound_type": "variational"
+      }
+    ]
+  },
+  {
+    "path": "data/HEG3D/sc_14_P_7_7_0.6.json",
+    "sha": "08a58723325adeec67d3bf44093a9ee07e471318",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.6,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "sc",
+    "boundary": "P",
+    "rows": [
+      {
+        "method": "lmCCD",
+        "energy": 31.1438900598,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "mCCD",
+        "energy": 31.0398900599,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "CCD",
+        "energy": 31.0168900598,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "extrapolated"
+      },
+      {
+        "method": "rmCCD",
+        "energy": 30.9458900598,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "rxmCCD",
+        "energy": 30.8148900598,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "dRPA + SOSEX",
+        "energy": 31.0278900599,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "dRPA",
+        "energy": 30.7238900598,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "dRPA + SOSEX",
+        "energy": 31.1108900599,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "dRPA",
+        "energy": 30.8538900599,
+        "sigma": null,
+        "reevaluated": null,
+        "bound_type": "approximate"
+      },
+      {
+        "method": "VMC",
+        "energy": 31.05382378,
+        "sigma": 0.0022619548,
+        "reevaluated": {
+          "energy": 31.058980075,
+          "sigma": 0.00637267460068,
+          "seed": [
+            2688540754,
+            2604171494
+          ],
+          "command": "python op_verify.py score --instance-file sc_14_P_7_7_0.6.json --state jax:state3d.py:build --seed <seed> (open-problems maintainer/remeasure.sh, twice)",
+          "verifier": "op-verify 1 (qrec_verify v1.11)",
+          "gpu_hours": 0.02
+        },
+        "bound_type": "variational"
+      }
+    ]
+  }
+]

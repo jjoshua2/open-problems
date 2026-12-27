@@ -1,0 +1,22 @@
+{
+  "status": "INDEPENDENT FULL PASS material strict trial improvement",
+  "author": "6e39ed20f8019b51c9f80523b1a5b64ccf5c152d",
+  "files": {
+    "alternate": "6b3b133202e8439913f322af84a874c39dbb5b55",
+    "rows": "fc199ce22c84ce278053351f6ea1f71aab193375",
+    "sources": "e8896e1b18f5d084b6e92c13b8e209bf21db001d",
+    "readme": "f9830e29189f8bbceb601ddb8ad8d422dcacba66"
+  },
+  "Uauthor": [
+    "149.757487531894",
+    "79.494764885911"
+  ],
+  "Utight": [
+    "149.757487528988",
+    "79.494764883743"
+  ],
+  "trueGainLower": [
+    "0.000964824334",
+    "0.001512317379"
+  ]
+}
