@@ -25,3 +25,29 @@ Energies per site, S.S units. Hill = verifier Hill tail index of the local energ
 
 ## Not done
 No packaging, no verifier runs queued yet.
+
+## Update 2026-12-26 23:40 ET (research only, own sampling)
+
+Box load average about 25-40 on 8 cores, so jobs run slowly.
+
+### J1J2/square_196_P_0.55 (listed -0.48581), committed two-step state, direct
+- seed 11: -0.486079(41), Hill 2.57
+- seed 22: -0.485799(259), Hill 1.24 (chain 15 tail spikes)
+- seed 33: -0.485928(240), Hill 1.39 (chain 15 has 11 samples above -0.45; without it -0.486165)
+- seed 44: -0.485998(82), Hill 1.76
+- Only seed 11 is clean. Not confirmed on 2 seeds with Hill > 2. Not packaged. One-step not yet tried on this row.
+
+### J1J2/square_256_P_0.55 (listed -0.48565), committed two-step state, direct
+- seed 11: -0.484890(1019), Hill 0.75. Chain 29 stays in a bad region for its last 30 samples (block means -0.378, -0.267). Without chain 29: -0.485907. Above listed.
+- seed 22 running (PID 3840331).
+- 16x16_0.52 skipped: watcher runs/skip052.sh stops lane bash 3615437 once both 16x16_0.55 seeds finish (PR #413 already covers 256_P_0.52).
+
+### J1J2/square_324_P_0.55 (listed -0.48557)
+- two-step seed 11 still running (PID 3615455, started 22:27).
+- one-step fit on the committed host: code/one.py, PID 3791528, no result yet. Output runs/one324_055.npz.
+
+### J1J2/square_324_P_0.6 (listed -0.47652)
+- BCS host seed 1, 120 steps: measured host -0.472816(131). Two-step fit running (PID 3965451), output runs/two324_06_bcs.npz. Then run one-step on this host.
+- from-0.55 host, 40 steps: step 20 -0.47207. PID 3654057. two.py follows automatically.
+
+No packaging and no verifier runs queued.
