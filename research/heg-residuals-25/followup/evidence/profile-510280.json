@@ -1,0 +1,85 @@
+{
+  "diagnostic_only": true,
+  "train_chains": 32,
+  "test_chains": 32,
+  "draws_per_chain": 1024,
+  "units": "microhartree/electron per training SD of log amplitude",
+  "h_unit_inverse_bohr": 0.04043098562746674,
+  "gradients": {
+    "same_h3.5": {
+      "train": -2.33348061686001,
+      "train_chain_se": 3.049317746341177,
+      "test": -6.000856320920131,
+      "test_chain_se": 3.1604772800671386
+    },
+    "same_h4": {
+      "train": -8.144123429952785,
+      "train_chain_se": 2.9246928543082453,
+      "test": -4.4902883281441515,
+      "test_chain_se": 3.7540588605575316
+    },
+    "same_h4.5": {
+      "train": -0.7210812709048039,
+      "train_chain_se": 3.279944832072647,
+      "test": 3.6136252754310814,
+      "test_chain_se": 3.102464284308892
+    },
+    "same_h5": {
+      "train": 2.413768149405342,
+      "train_chain_se": 2.8242478507967124,
+      "test": 1.020210143610718,
+      "test_chain_se": 3.2116309175979265
+    },
+    "same_h5.5": {
+      "train": -3.9243455766848316,
+      "train_chain_se": 2.5644053854861335,
+      "test": 0.5604571404380538,
+      "test_chain_se": 2.951162902219126
+    },
+    "opposite_h3.5": {
+      "train": 1.823492399223589,
+      "train_chain_se": 2.1528124126178945,
+      "test": -0.07550803662250155,
+      "test_chain_se": 2.6679045440527283
+    },
+    "opposite_h4": {
+      "train": -3.612083043274336,
+      "train_chain_se": 3.329882086071102,
+      "test": 1.6317012358835281,
+      "test_chain_se": 2.645973074125285
+    },
+    "opposite_h4.5": {
+      "train": 1.1048928204428503,
+      "train_chain_se": 2.001044715457009,
+      "test": 5.283320480199877,
+      "test_chain_se": 2.626308459078671
+    },
+    "opposite_h5": {
+      "train": 0.8619770751427742,
+      "train_chain_se": 2.5177786693520945,
+      "test": -2.1191345479332253,
+      "test_chain_se": 3.2591734516886786
+    },
+    "opposite_h5.5": {
+      "train": -1.162510391528669,
+      "train_chain_se": 2.4101548634126533,
+      "test": -2.4961128930489407,
+      "test_chain_se": 2.8950448496607937
+    },
+    "cubic_charge_466": {
+      "train": -3.0201401506516596,
+      "train_chain_se": 3.2908442004372773,
+      "test": -2.6642856803734536,
+      "test_chain_se": 2.878277732169256
+    },
+    "cubic_charge_888": {
+      "train": -2.5941809597972982,
+      "train_chain_se": 2.97809047064509,
+      "test": -2.268042661600875,
+      "test_chain_se": 2.330343330995576
+    }
+  },
+  "seed": 510280,
+  "cpu_seconds": 1.7113838670000003,
+  "positions": 65536
+}
