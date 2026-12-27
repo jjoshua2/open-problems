@@ -1,0 +1,19 @@
+{
+  "title": "Exact finite-beta square TFI static susceptibility and truncated square-return mass",
+  "author": "molecule_rdm",
+  "files": {
+    "square-thermal.js": "9a6f31121f32f98e5f57dcc5b93cf7ed196e0c75",
+    "classical-comparator.js": "92a7258646dd5203766eecfd5dd2d9b08d55c697",
+    "uniform-limit.js": "cfae92135abafbbf8041d6a7af39a9858641c3ad",
+    "uniform-limit.json": "7c26ff1095bbcaf5ea56d4275a5f85074ca167cc",
+    "threshold-gate.js": "97c3ae7d1fead3106e6533b239cc665292ffbc86",
+    "thresholds.json": "0b38bfca440570ba82c26268b6bd2cd7744bc01b",
+    "cutoff-T1.75.json": "f15d7153e4c741cf8db14173841f6b76d3233d0a",
+    "literal-square.js": "607aeebf88a95a30a636dfefabe832153d92afb2",
+    "literal-square.json": "27ac6cd3901fe5fd63f710b9252652f543cb9e2f",
+    "actual-sources.json": "97b8727f3a388951a036824a63b8e2b20ffeb17b",
+    "rows-index.json": "a0d57c9b1b78b3403ecc3d499aa0715943c1d05d",
+    "README.md": "8a6b4c0edfb6766dd86e6a068b17ec548871cb48"
+  },
+  "priorCommit": "7a82884226bea64215c5a3a576a9a306dbfecfc9"
+}
