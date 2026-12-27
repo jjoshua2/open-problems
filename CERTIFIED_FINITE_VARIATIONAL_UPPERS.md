@@ -1330,3 +1330,11 @@ Actual Atom/Mg_q0_s0_none Z=N12 fixed6+6 all-electron (not ECP). Prior exact U�
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Mg_q0_s0_none | −199.579797485447 Ha | −199.579797485447 | Pure S0 angular CI with tight additional orthogonal s radial direction |
+
+## Actual J1J2 P16 j=.8 explicit singlet A1 ground trial (December 27)
+
+Exact normalized physical U−10.035580926978 J total, raw Pauli−40.142323707912. Independent pure spin and exact norm/H, nominal ED−40.1494467 remains stronger. Ground label from full separate rank proof. [Independent FULL PASS](research/certified-J1J2-P16-j08-full-first-excitation/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| J1J2/square_16_P_0.8 | -10035580926978/16000000000000 J/site | -40142323707912/1000000000000 | Exact finite pure S0 A1 Rayleigh trial |
