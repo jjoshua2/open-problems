@@ -5,7 +5,7 @@ date: 2026-12-27
 system: J1-J2 square 8x8, periodic, J2 = 0.6
 kind: analysis
 outcome: mixed
-evidence: own sampling, independent common A1/A2/A3/A4 scoring, documented idea coding
+evidence: own sampling, independent common X1/X2/X3/X4R scoring, documented idea coding
 ---
 
 # Astra vs Opus J1–J2: idea diversity and seeded cross-agent continuation
