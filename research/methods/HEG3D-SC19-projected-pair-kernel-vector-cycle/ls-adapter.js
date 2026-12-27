@@ -1,0 +1,1 @@
+function ls3(p,graph){let selected=p.newO.map((g,i)=>({...g,rep:String(i),size:g.o.length,group:1,p1:g.p,p2:g.q,sign:g.s})),ls=graph({selected});return {weights:p.newO.map((g,i)=>({...g,w:ls.ls[i].w})),residuals:ls.residuals.filter(z=>z.species===1),components:ls.components.filter(z=>z.species===1)}}

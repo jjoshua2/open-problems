@@ -1,0 +1,1 @@
+function pair3(p){const C=10n**12n;let naive=[],corr=[];for(let g of p.newO){let a=BigInt(g.p),b=BigInt(g.q),num=-BigInt(g.s)*(b*b-a*a)*C,den=a*a*b*b;naive.push({...g,w:String(num/(2n*den))});corr.push({...g,w:String(num/(4n*den))})}return {naive,corr}}
