@@ -882,3 +882,7 @@ Actual Molecule/HHe-R1.4632_q1_s0_none, full all-electron fixed-nuclei continuum
 ## O441 h4 compatible nine-tile exact trial (December 27)
 
 Actual TFIsing square 441 open, h=4 Pauli convention. Exact 7×7 globally spin-inversion-symmetric weighted NN Jastrow product across nine tiles, intertile ZZ expectation zero; independent one-site frontier method and all49 hole partitions reproduced. Total U−1812.433242689721, approximately −4.10982594714/site. First dedicated exact upper, nominal PEPS−1819.98054 stronger. [Independent FULL PASS](research/methods/TFI-nested-Hamming-rank-transfer/independent/README.md).
+
+## SC14 rs=.7 exact dilation upper (December 27)
+
+Actual HEG3D/sc_14_P_7_7_0.7. Reuse exact independently audited .6 normalized 17,213-determinant state; scale kinetic and Coulomb coefficients independently, yielding U7=21.216503409012 total Ha; per electron ≤1.515464529216. Exact expanded witness used for finite global gap, not a competitive Monte Carlo record (pending #600 has lower estimated expectation). [Independent FULL PASS](research/certified-HEG3D-SC14-rs07-direct-signed-Schur-gap/independent/README.md).
