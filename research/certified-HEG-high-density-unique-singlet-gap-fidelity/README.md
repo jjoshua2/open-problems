@@ -1,0 +1,3 @@
+# Actual high-density finite HEG unique full-magnetic singlet ground, global gap and overlap
+
+[Author](author/README.md), [mandatory prior comparison addendum](author/mandatory-prior-comparator.md), [independent FULL PASS](independent/README.md). SC14/N18 actual finite periodic Γ rs.1, independently exact same-geometry affine donor + unique closed-shell HF codim1. Gap≥104.482391524744/16.023358659247 total, squared HF fidelity≥.992363886663/.818583812125 and exact correlated trial fidelity≥.998523150786/.952026034024. Full magnetic fixed-total SU2 spectrum via M=0 irreps, no bulk/phase. SC14 S0 and momentum0 were previously certified, new combined uniqueness/global gaps/fidelity; N18 previous S≤1. N26/N42 scoped donor floor nonwins. No ground energy update.
