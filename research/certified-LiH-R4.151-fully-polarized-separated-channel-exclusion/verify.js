@@ -1,0 +1,8 @@
+function verify(input){
+const gcd=(a,b)=>b?gcd(b,a%b):(a<0n?-a:a),Q=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let g=gcd(a,b);return[a/g,b/g]},A=(a,b)=>Q(a[0]*b[1]+a[1]*b[0],a[1]*b[1]),N=a=>[-a[0],a[1]],M=(a,b)=>Q(a[0]*b[0],a[1]*b[1]),D=(a,b)=>Q(a[0]*b[1],a[1]*b[0]),C=(a,b)=>a[0]*b[1]-a[1]*b[0],S=(a,b)=>A(a,N(b)),fmt=a=>a.join('/'),P=s=>Q(...s.split('/')),min=(a,b)=>C(a,b)<0n?a:b;
+if(input.R!=='4151/1000'||input.ZLi!==3||input.ZH!==1||input.N!==4)throw Error('source geometry');let R=P(input.R),U=P(input.U),pi=Q(22,7),ims=D(M(Q(18),M(pi,pi)),M(R,R)),rows=[];
+function atom(Z,n){if(n===0)return Q(0);if(n<0||n>4)throw Error('rank');return Q(-Z*Z*(n+3),8)}
+for(let a=0;a<=4;a++)for(let b=0;b<=4-a;b++){let ext=4-a-b,E=A(atom(3,a),atom(1,b)),remote=D(Q(2*a+6*b+12*ext-3),R),finite=S(S(E,remote),ims);rows.push({Li:a,H:b,escape:ext,LiFloor:fmt(atom(3,a)),HFloor:fmt(atom(1,b)),asym:fmt(E),gap:fmt(S(E,U)),finite:fmt(finite),finiteGap:fmt(S(finite,U))})}
+let floor=rows.map(x=>P(x.asym)).reduce(min),finite=rows.map(x=>P(x.finite)).reduce(min),neutral=rows.find(x=>x.Li===3&&x.H===1),wCoverCeiling=S(Q(-63,8),D(Q(5),R));return {rows,asymFloor:fmt(floor),asymGap:fmt(S(floor,U)),passGate:C(S(floor,U),Q(1,10))>=0n,neutralGap:neutral.gap,finiteFloor:fmt(finite),finiteGap:fmt(S(finite,U)),finiteQualifies:C(finite,U)>0n,halfspaceFormulaCeiling:fmt(wCoverCeiling),halfspaceFormulaFails:C(wCoverCeiling,U)<0n}
+}
+const fs=require('fs');console.log(JSON.stringify(verify(JSON.parse(fs.readFileSync(process.argv[2],'utf8'))),null,2));

@@ -1,0 +1,7 @@
+function audit(i,e){const Rn=4151n,Rd=1000n,N=4n,Uden=1000000000000n,Un=-7992682587325n;const gcd=(a,b)=>b?gcd(b,a%b):a<0n?-a:a,fmt=(a,b)=>{let g=gcd(a,b);return (a/g)+"/"+(b/g)},d=8n*49n*Rn*Rn,asym=[],finite=[],rows=[];if(i.R!=="4151/1000"||i.ZLi!==3||i.ZH!==1||i.N!==4||i.U!==Un+"/"+Uden)throw Error("source");
+let atoms=(Z,n)=>{let one=[-4n*Z*Z,...Array(4).fill(-Z*Z)];return one.slice(0,n).reduce((s,v)=>s+v,0n)};
+for(let a=0;a<=4;a++)for(let b=0;b<=4-a;b++){let c=4-a-b,L=atoms(3n,a),H=atoms(1n,b),at=L+H,F=at*49n*Rn*Rn-BigInt(2*a+6*b+12*c-3)*Rd*8n*49n*Rn-18n*484n*Rd*Rd*8n;asym.push(at);finite.push(F);rows.push({Li:a,H:b,escape:c,LiFloor:fmt(L,8n),HFloor:fmt(H,8n),asym:fmt(at,8n),gap:fmt(at*Uden-8n*Un,8n*Uden),finite:fmt(F,d),finiteGap:fmt(F*Uden-d*Un,d*Uden)})}
+let min=a=>a.reduce((x,y)=>x<y?x:y),at=min(asym),f=min(finite),neutral=rows.find(r=>r.Li===3&&r.H===1&&r.escape===0),half=-63n*Rn-40n*Rd;
+const o={rows,asymFloor:fmt(at,8n),asymGap:fmt(at*Uden-8n*Un,8n*Uden),passGate:(at*Uden-8n*Un)*10n>=8n*Uden,neutralGap:neutral.gap,finiteFloor:fmt(f,d),finiteGap:fmt(f*Uden-d*Un,d*Uden),finiteQualifies:f*Uden>d*Un,halfspaceFormulaCeiling:fmt(half,8n*Rn),halfspaceFormulaFails:half*Uden<8n*Rn*Un};if(JSON.stringify(o)!==JSON.stringify(e))throw Error("row mismatch");return o
+}
+if(typeof require!=="undefined"&&require.main===module){const fs=require("fs");console.log(JSON.stringify(audit(...process.argv.slice(2).map(s=>JSON.parse(fs.readFileSync(s,"utf8")))),null,2))}
