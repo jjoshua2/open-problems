@@ -1,0 +1,44 @@
+{
+  "official": {
+    "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "pinLiveIdentical": true,
+    "files": [
+      {
+        "R": 10,
+        "path": "data/Hchain/chain_2_O_R10_none.json",
+        "sha": "dafe8d464b069e7c3624cac6dd84a3ca989df737"
+      },
+      {
+        "R": 15,
+        "path": "data/Hchain/chain_2_O_R15_none.json",
+        "sha": "77e250eba936ea906cee3f46def79357d632c21e"
+      }
+    ]
+  },
+  "registry": {
+    "physical": "9121a1d30ce8eb52d3dcd6ae839f4a7c7272fecf",
+    "lower": "8b12cd106bac991a66b90c3c6e5af5c1b8adad79",
+    "upper": "1e48dea21dcfac77349114f22a82578e631bef4c",
+    "priorBothEvenAudit": "5b39cdb05e4f10fb43ea9ce2aaeb7e828a515616",
+    "priorOneBodyR10": "967ee76d9737059c07e2441f50127fd745a8b894",
+    "priorOneBodyR15": "8859884c2803bcac983f366511a6fc4891c709cc"
+  },
+  "anchors": {
+    "R10": {
+      "L": "-200009180063/200000000000",
+      "U": "-1000008108208777/1000000000000000",
+      "h0": "-60059/100000",
+      "h1": "-3/10",
+      "rankBelowh1": 2
+    },
+    "R15": {
+      "L": "-250000177773/250000000000",
+      "U": "-1000000625101506/1000000000000000",
+      "h0": "-567/1000",
+      "h1": "-3/10",
+      "rankBelowh1": 2
+    }
+  },
+  "scope": "Prior full one-body rank proof inherited, not newly replayed; actual raw source, prior registered audit and fresh current exact total endpoints verified."
+}

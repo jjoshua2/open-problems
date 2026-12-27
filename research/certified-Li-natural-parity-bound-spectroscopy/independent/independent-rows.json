@@ -1,0 +1,182 @@
+{
+  "norm": "798100090577301173/52488",
+  "H": "-69712362307463223905/629856",
+  "E": "-69712362307463223905/9577201086927614076",
+  "tailUpperTick": "369154",
+  "coreUpperTick": "-7278990258985",
+  "allBins": 3072,
+  "annuli": [
+    {
+      "L": 0,
+      "R": 6,
+      "W": 7.5,
+      "kineticTick": [
+        "88888888888",
+        "88888888889"
+      ],
+      "potentialUpperTick": "-104681855382",
+      "valenceUpperTick": "-15792966493",
+      "totalUpperTick": "-7294783225478",
+      "marginLowerTick": "2006806295"
+    },
+    {
+      "L": 0,
+      "R": 13.5,
+      "W": 11.5,
+      "kineticTick": [
+        "37807183364",
+        "37807183365"
+      ],
+      "potentialUpperTick": "-52567765964",
+      "valenceUpperTick": "-14760582599",
+      "totalUpperTick": "-7293750841584",
+      "marginLowerTick": "974422401"
+    },
+    {
+      "L": 0,
+      "R": 25,
+      "W": 18.2,
+      "kineticTick": [
+        "15094795314",
+        "15094795315"
+      ],
+      "potentialUpperTick": "-29599684442",
+      "valenceUpperTick": "-14504889127",
+      "totalUpperTick": "-7293495148112",
+      "marginLowerTick": "718728929"
+    },
+    {
+      "L": 1,
+      "R": 6,
+      "W": 8.1,
+      "kineticTick": [
+        "76207895137",
+        "76207895138"
+      ],
+      "potentialUpperTick": "-91154555568",
+      "valenceUpperTick": "-14946660430",
+      "totalUpperTick": "-7293936919415",
+      "marginLowerTick": "1160500232"
+    },
+    {
+      "L": 1,
+      "R": 14.1,
+      "W": 12.4,
+      "kineticTick": [
+        "32518210197",
+        "32518210198"
+      ],
+      "potentialUpperTick": "-47354965658",
+      "valenceUpperTick": "-14836755460",
+      "totalUpperTick": "-7293827014445",
+      "marginLowerTick": "1050595262"
+    },
+    {
+      "L": 1,
+      "R": 26.5,
+      "W": 20.1,
+      "kineticTick": [
+        "12375931288",
+        "12375931289"
+      ],
+      "potentialUpperTick": "-26860501085",
+      "valenceUpperTick": "-14484569796",
+      "totalUpperTick": "-7293474828781",
+      "marginLowerTick": "698409598"
+    },
+    {
+      "L": 2,
+      "R": 6,
+      "W": 9.8,
+      "kineticTick": [
+        "52061640982",
+        "52061640983"
+      ],
+      "potentialUpperTick": "-66799280634",
+      "valenceUpperTick": "-14737639651",
+      "totalUpperTick": "-7293727898636",
+      "marginLowerTick": "951479453"
+    },
+    {
+      "L": 2,
+      "R": 15.8,
+      "W": 14.6,
+      "kineticTick": [
+        "23456558453",
+        "23456558454"
+      ],
+      "potentialUpperTick": "-38011595151",
+      "valenceUpperTick": "-14555036697",
+      "totalUpperTick": "-7293545295682",
+      "marginLowerTick": "768876499"
+    },
+    {
+      "L": 2,
+      "R": 30.4,
+      "W": 26.7,
+      "kineticTick": [
+        "7013704779",
+        "7013704780"
+      ],
+      "potentialUpperTick": "-21513411624",
+      "valenceUpperTick": "-14499706844",
+      "totalUpperTick": "-7293489965829",
+      "marginLowerTick": "713546646"
+    },
+    {
+      "L": 3,
+      "R": 6,
+      "W": 14.1,
+      "kineticTick": [
+        "25149640360",
+        "25149640361"
+      ],
+      "potentialUpperTick": "-39625909059",
+      "valenceUpperTick": "-14476268698",
+      "totalUpperTick": "-7293466527683",
+      "marginLowerTick": "690108500"
+    },
+    {
+      "L": 3,
+      "R": 20.1,
+      "W": 20.3,
+      "kineticTick": [
+        "12133271858",
+        "12133271859"
+      ],
+      "potentialUpperTick": "-26689437485",
+      "valenceUpperTick": "-14556165626",
+      "totalUpperTick": "-7293546424611",
+      "marginLowerTick": "770005428"
+    },
+    {
+      "L": 4,
+      "R": 6,
+      "W": 26.6,
+      "kineticTick": [
+        "7066538526",
+        "7066538527"
+      ],
+      "potentialUpperTick": "-21562592088",
+      "valenceUpperTick": "-14496053561",
+      "totalUpperTick": "-7293486312546",
+      "marginLowerTick": "709893363"
+    }
+  ],
+  "L5": {
+    "uncutNorm": "763683267916800/1",
+    "lossUpper": "96889010407/13",
+    "cutoffCostUpperTick": "4879689",
+    "valenceUpperTick": "-13884009199",
+    "totalUpperTick": "-7292874268184",
+    "marginLowerTick": "97849001"
+  },
+  "L6": {
+    "valenceEnergy": "-1/98",
+    "combinedUpperTick": "-7289194340617",
+    "nonwin": true
+  },
+  "RadialMultiplets": 13,
+  "FixedMS": 61,
+  "FullStates": 122
+}
