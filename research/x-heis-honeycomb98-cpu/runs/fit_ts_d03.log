@@ -1,0 +1,33 @@
+honeycomb 7x7 J2=0.2 99 parameters {'sym': 'ts', 'seed': '3', 'steps': '300', 'S': '2000', 'delta': '0.3'}
+  step 10: E/N -0.48970  var/N 0.0845  acc 0.114  3 s
+  step 20: E/N -0.52679  var/N 0.0264  acc 0.111  6 s
+  step 30: E/N -0.52861  var/N 0.0266  acc 0.113  9 s
+  step 40: E/N -0.52915  var/N 0.0245  acc 0.112  12 s
+  step 50: E/N -0.52902  var/N 0.0230  acc 0.113  16 s
+  step 60: E/N -0.52900  var/N 0.0197  acc 0.115  20 s
+  step 70: E/N -0.52904  var/N 0.0273  acc 0.112  24 s
+  step 80: E/N -0.52874  var/N 0.0217  acc 0.113  27 s
+  step 90: E/N -0.52907  var/N 0.0271  acc 0.114  33 s
+  step 100: E/N -0.52903  var/N 0.0261  acc 0.113  39 s
+  step 110: E/N -0.52934  var/N 0.0275  acc 0.113  44 s
+  step 120: E/N -0.52912  var/N 0.0245  acc 0.115  51 s
+  step 130: E/N -0.52943  var/N 0.0266  acc 0.111  56 s
+  step 140: E/N -0.52927  var/N 0.0290  acc 0.113  62 s
+  step 150: E/N -0.52962  var/N 0.0250  acc 0.113  66 s
+  step 160: E/N -0.52923  var/N 0.0302  acc 0.114  72 s
+  step 170: E/N -0.52935  var/N 0.0280  acc 0.115  76 s
+  step 180: E/N -0.52961  var/N 0.0294  acc 0.116  79 s
+  step 190: E/N -0.52974  var/N 0.0282  acc 0.113  82 s
+  step 200: E/N -0.52950  var/N 0.0249  acc 0.113  86 s
+  step 210: E/N -0.52952  var/N 0.0290  acc 0.115  89 s
+  step 220: E/N -0.52967  var/N 0.0283  acc 0.114  105 s
+  step 230: E/N -0.52955  var/N 0.0271  acc 0.112  132 s
+  step 240: E/N -0.52925  var/N 0.0251  acc 0.114  142 s
+  step 250: E/N -0.52960  var/N 0.0252  acc 0.114  172 s
+  step 260: E/N -0.52969  var/N 0.0283  acc 0.112  207 s
+  step 270: E/N -0.52993  var/N 0.0307  acc 0.113  210 s
+  step 280: E/N -0.52971  var/N 0.0265  acc 0.113  213 s
+  step 290: E/N -0.52941  var/N 0.0298  acc 0.114  216 s
+  step 300: E/N -0.52901  var/N 0.0257  acc 0.113  220 s
+measured E/N -0.529748(0.000439) var/N 0.0279
+exit 0 peak_rss_kb 53972
