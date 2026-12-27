@@ -11,7 +11,7 @@ class Par51(ctypes.Structure):
 
 
 def prepare(inst, params, state):
-    assert inst["instance_id"] == "HEG3D/sc_14_P_7_7_40"
+    assert inst["instance_id"] in ("HEG3D/sc_14_P_7_7_40", "HEG3D/sc_14_P_7_7_60")
     old, _ = parmodes.modes3(None, inst, params)
     p = Par51()
     ctypes.memmove(ctypes.byref(p), ctypes.byref(old), ctypes.sizeof(old))

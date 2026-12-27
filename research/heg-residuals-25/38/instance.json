@@ -1,0 +1,14 @@
+{
+  "instance_id": "HEG2D/square_21_P_21_0_30",
+  "model": "HEG2D",
+  "lattice": "square",
+  "n_sites": 21,
+  "boundary": "P",
+  "params": {
+    "N_up": 21,
+    "N_dn": 0,
+    "rs": 30,
+    "twist": "Gamma"
+  },
+  "rows": []
+}

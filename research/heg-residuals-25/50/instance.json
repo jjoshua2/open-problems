@@ -1,0 +1,14 @@
+{
+  "instance_id": "HEG3D/sc_14_P_7_7_60",
+  "model": "HEG3D",
+  "lattice": "sc",
+  "n_sites": 14,
+  "boundary": "P",
+  "params": {
+    "N_up": 7,
+    "N_dn": 7,
+    "rs": 60,
+    "twist": "Gamma"
+  },
+  "rows": []
+}

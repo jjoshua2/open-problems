@@ -7,6 +7,8 @@ import subprocess
 from urllib.request import urlopen
 
 source = json.loads(Path("inputs.json").read_text())
+if "--density" in sys.argv:
+    source.extend(json.loads(Path("followup/density-inputs.json").read_text()))
 for item in source:
     p = Path(item["path"])
     if "commit" not in item and "--screens" not in sys.argv:

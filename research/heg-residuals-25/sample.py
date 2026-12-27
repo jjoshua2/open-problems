@@ -1,5 +1,5 @@
 """Generate research ensembles for residual tests. Run each PR in a fresh process.
-Uses only the two reviewed, SHA-pinned state modules. Never a verifier score."""
+Uses only reviewed, SHA-pinned state modules. Never a verifier score."""
 import sys, json, hashlib, time
 from pathlib import Path
 import numpy as np
@@ -19,6 +19,9 @@ p_files = {39: ("c66b5f4bf509cf570346433c9820421f4e29cfb898f08f67ae1f9022968e3a9
                 "0a550cabaf710bfa0c143a06fbcbc1ce41919ed92eb5d995a9c5d70ad4c72b83"),
            51: ("b8724732e5c92b88d6f43679e9be127ac74e4df1d0433131996437cbe23f8978",
                 "2c1fcb182196e1e482e865620157895e7946731906a55af6ded4f195f2540ca1")}
+if pr in (38,50):
+    pins = {v['path']:v['sha256'] for v in json.loads(Path("followup/density-inputs.json").read_text())}
+    p_files[pr] = (pins[f"{pr}/params.npz"], pins[f"{pr}/state.py"])
 for f, h in zip(("params.npz", "state.py"), p_files[pr]):
     assert hashlib.sha256((d/f).read_bytes()).hexdigest() == h
 inst = json.loads((d/"instance.json").read_text())
@@ -34,7 +37,7 @@ def log(*args):
 
 if not use_jax:
     import par
-    if pr == 39:
+    if pr in (38,39):
         P = par.Par()
         lib = par.sjb(P, inst, params)
     else:
@@ -119,7 +122,7 @@ def batch(fn, m):
 v = np.concatenate([np.asarray(a) for a in batch(pot, 64)])
 log('ewald', v.mean()/n)
 out = []
-m = 256 if pr==39 else 16
+m = 256 if pr in (38,39) else 16
 for i, z in enumerate(batch(kinetic, m)):
     out.append(tuple(np.asarray(b) for b in z))
     if i*m%4096==0:
