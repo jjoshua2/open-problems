@@ -8016,3 +8016,11 @@ Actual square26 Γ periodic fixed13+13 full continuum planar 1/r, expanded compl
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | HEG2D/square_26_P_13_13_0.1 | 116351/2600 Ha/e | 116351/100 | HEG2D-EXPANDED-DILATED-SCHUR | ready; original complete K57 continuum lower, independently exact full cross-Gram and H1 tail audited |
+
+## tV36 V.1 exact residual-selected complete exterior Temple refinement
+
+Actual tV36 periodic6×6 fixed13 V=.1, inherited exact full ground unique momentum0 and sector second pole−26, full-sector −27 weaker. Frozen top2048 exterior score selection and equal support2591 Jacobi/ordinary; all exact signed CAR, full H² includes 1,375,894 directed links and604241 targets for each, no pruned exterior. New Jacobi L/site−.7594605556477 and exact U/site−4921301243817091639813288709/6480005566693023040153289040 (total approximately−27.34053897855365), both improve immediately prior active. Full total interval width41.02476353935783µ vs71.1842550282789µ,42.3682% shrink FAILS50% prereg, nominal ED gap52.4334% shrink PASSES25% gate; exact prior active baseline, not old Feshbach width. Nominal ED−27.340544159534836 inside with no σ, not premise or exact equality. Ordinary same support weaker but both endpoints strict, invalid omitted exterior positive norm control retained, no general Jacobi superiority, phase/TDL or official record. [Independent FULL PASS](research/certified-tV36-V0.1-residual-correction-full-Temple/independent/README.md). Same 1655 active, 5595 histories.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| tV/square_36_P_13_0.1 | -7594605556477/10000000000000 t/site | -68351450008293/2500000000000 | TV-RESIDUAL-SELECTED-FULL-TEMPLE | ready; original strict finite lower, independently audited complete exterior and momentum pole |

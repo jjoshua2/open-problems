@@ -1,0 +1,43 @@
+{
+  "actual": {
+    "sha": "2ab81796d94c0d8c975be742a800fea9dc7d5f11",
+    "pin": "2ab81796d94c0d8c975be742a800fea9dc7d5f11",
+    "match": true,
+    "N": 36,
+    "bc": "P",
+    "params": {
+      "Nf": 13,
+      "V": 0.1
+    },
+    "nominal": [
+      {
+        "E": -27.340544159534836,
+        "sigma": null,
+        "reference": "Autoregressive neural Slater-Jastrow ansatz for variational Monte Carlo simulation, SciPost Phys. 14, 171 (2023), arXiv:2210.05871 (Table 3, row 'Lancos ED (QuSpin)', V/t = 0.1: -27.34054415, the stored energy to eight decimals; the stored digits are Imelda Romero's QuSpin Lanczos, uploaded to VarBench by Dian Wu, 0cd8268, 2022-12-23) [code](https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_0.1/ed_lattice_symmetries.sh)",
+        "verified": {
+          "checked_on": "2026-09-29",
+          "scope": "value",
+          "method": "source text of arXiv:2210.05871v4 (Table 3, row 'Lancos ED (QuSpin)', V/t = 0.1) read against the stored value",
+          "location": "arXiv:2210.05871v4 Table 3 (sources/2210.05871.txt:1752), column V/t = 0.1",
+          "reported_as": "-27.34054415 (Table 3, 'Lancos ED (QuSpin)', V/t = 0.1; the stored value starts with these digits)",
+          "conversion": "none (the printed total; the stored value starts with the printed digits)",
+          "note": "H = -t sum_<ij> (c+c + h.c.) + V sum n_i n_j, t = 1, V = 0.1, 13 spinless fermions on the 6x6 torus (72 bonds). ed_fsym.py (fermionic symmetric basis: translations x C4v, sign sigma(g, rep) in the table; validated on the 4x4 torus, N_f = 5, against the stored values at V = 0.01, 0.1, 1, 10 with all 16 momenta). Ground state in the sectors computed: Gamma B1, -27.340544159534655 (true residual 4.34e-10, sector dimension 8026392 of C(36,13) = 2.31e9). Sectors computed (Lanczos to 1e-9 with second pass): Gamma {C2:-1,sigma_axis(j->-j):1,sigma_axis(i->-i):-1} -25.33734222; Gamma A1 -25.34737826; Gamma A2 -25.34701972; Gamma B1 -27.34054416; Gamma B2 -25.34518435; M {C2:1,sigma_axis(j->-j):1,sigma_axis(i->-i):1} -25.35163254; M {C2:-1,sigma_axis(j->-j):1,sigma_axis(i->-i):-1} -25.36281841; M {C2:1,sigma_axis(j->-j):-1,sigma_axis(i->-i):-1} -25.34692205. |E - stored| = 1.81e-13 (relative 6.63e-15). Second determination: the stored value is VarBench's own ED (lattice-symmetries, a different code and basis). Also read by VB4-tfising-tv#42 (scope config: ed_lattice_symmetries.sh: python3 ed_ls.py --ham tv --boundary peri --ham_dim 2 --L 6 --V 0.1 --Nf 13; arXiv:2210.05871v4 p. 32 Table 3).",
+          "source_entry": "VB4-tfising-tv#42, VE-exact-recompute#163 (qmbl-verify 2026-09-29)",
+          "secondary_of": null
+        }
+      }
+    ]
+  },
+  "lower": {
+    "sha": "b047fa8f72d03bf3aed233cbb47b85c8d2d2730f",
+    "rows": [
+      "tV/square_36_P_13_0.1,-3797306173851/5000000000000,-34175755564659/1250000000000,-0.7594612347702,-27.3406044517272,36,TV-WEAK-FULL-EXTERIOR-TEMPLE,ready; independently exact audited full sector lower and complete residual,Actual weak tV36 full exterior Temple lower,8000,3,54708e8fd1edb4caa2b6363b299cbcbcf020f345,https://github.com/jjoshua2/open-problems/blob/3b36a361c8cab0959ae9c0419a75690f9af9fa13/CERTIFIED_LOWER_BOUNDS.md#L8000"
+    ]
+  },
+  "upper": {
+    "sha": "1564c41e00241c8bc498958a214cf3db1c4cfda5",
+    "rows": [
+      "| tV/square_36_P_13_0.1 | −3075809975062689461/4049999976920513265 ≈ −.75945925742978/site | −12303239900250757844/449999997435612585 total | Explicit normalized 543-determinant momentum CI Rayleigh, exact CAR; below prior exact Slater −82/3 total; no restricted min. | Nominal ED −27.340544159534836 stronger; no record. | [Independent exact proof](research/certified-spinless-tv-nonhalf-ci-matching/INDEPENDENT_AUDIT.md) |"
+    ]
+  }
+}

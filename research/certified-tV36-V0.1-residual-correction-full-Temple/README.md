@@ -1,0 +1,5 @@
+# tV36 V=.1 exact residual-selected full Temple interval
+
+Actual tV36 periodic6×6 fixed13 V=.1, inherited exact full ground unique momentum0 and sector second pole−26, full-sector −27 weaker. Frozen top2048 exterior score selection and equal support2591 Jacobi/ordinary; all exact signed CAR, full H² includes 1,375,894 directed links and604241 targets for each, no pruned exterior. New Jacobi L/site−.7594605556477 and exact U/site−4921301243817091639813288709/6480005566693023040153289040 (total approximately−27.34053897855365), both improve immediately prior active. Full total interval width41.02476353935783µ vs71.1842550282789µ,42.3682% shrink FAILS50% prereg, nominal ED gap52.4334% shrink PASSES25% gate; exact prior active baseline, not old Feshbach width. Nominal ED−27.340544159534836 inside with no σ, not premise or exact equality. Ordinary same support weaker but both endpoints strict, invalid omitted exterior positive norm control retained, no general Jacobi superiority, phase/TDL or official record.
+
+[Author](author/README.md) · [Independent audit](independent/README.md) · [Prior exact Temple](../certified-tV36-weak-full-exterior-Temple).

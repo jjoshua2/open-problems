@@ -1,0 +1,16 @@
+{
+  "title": "Independent tV36 .1 residual-correction exact full exterior Temple PASS",
+  "reviewer": "molecule_rdm",
+  "author": "2a5b0f22bb46c9b750844306fc37a49ba0c9e4a9",
+  "files": {
+    "independent-literal-CAR.js": "25ea650be3d9491cf671f6c85b2e9d09ce92b6d4",
+    "jacobi-exact.json": "8c865e5c493230a97c90a004ab63c236cb09cde8",
+    "ordinary-exact.json": "fb8676cde8b9dfb896577fbc43824e4f3ced3637",
+    "independent-Gram.json": "c79da804cece7256ab2664afe0ca0098c7c6dca4",
+    "matched-author.json": "7e3207e60f6c1eeb9a93030cc038e52ccf8d992b",
+    "actual-source-and-active.json": "47595da3b44b994b512c7e91062661436db08ce8",
+    "exact-primary-gates.json": "0d6d18bb1824fe9e8a702aa1d99ad1010b0f9b08",
+    "prior-selection-exact-summary.json": "9d49bd9f68629494334e87a843a93124fa333afb",
+    "README.md": "33e1022a8f26db8fb8ce8a697086bc3982f0001b"
+  }
+}

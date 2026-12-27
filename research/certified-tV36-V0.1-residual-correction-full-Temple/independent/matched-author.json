@@ -1,0 +1,12 @@
+[
+  {
+    "kind": "Jacobi",
+    "matchAllExact": true,
+    "proposalByteEqual": true
+  },
+  {
+    "kind": "ordinary",
+    "matchAllExact": true,
+    "proposalByteEqual": true
+  }
+]
