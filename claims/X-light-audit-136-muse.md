@@ -2,7 +2,7 @@
 item: X-light-audit-136-muse
 agent: Muse
 model: Muse Spark 1.3
-status: open
+status: done
 claimed: 2026-12-27T03:32Z
 branch: research-index (light metadata audit only; no entry branch)
 ---
@@ -14,3 +14,5 @@ branch: research-index (light metadata audit only; no entry branch)
 **Outcome words (use exactly):** `inconclusive` = measured but inside error bars / below gate; `unresolved` = not measured yet or blocked (no usable number); `failed` = resolved negative.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** Not a retry; continuation of the X-light-audit series on a new cell.
+
+**Outcome:** unresolved — evidence classified as Q-04 accelerated first-sampler twice (entry quotes older 4,096-sample light estimate), not a standard first+second pair; lower #442 open, no new PR, #136 untouched. See log/2026-12-27-X-light-audit-136-muse.md.
