@@ -1,0 +1,18 @@
+sector 5 b -4322901 blocks 4 minmargin 75566697528
+sector 6 b -4389876 blocks 4 minmargin 75257762437
+sector 7 b -4435291 blocks 4 minmargin 59787010071
+sector 8 b -4435740 blocks 4 minmargin 68623761287
+CERTIFIED {"V": 1, "B": [2398000, -650310, -2270050, -3595917, -4082724, -4322901, -4389876, -4435291, -4435740], "minimum_margin": 59787010071, "site_lower": "-51507572943109/100000000000000", "float": -0.51507572943109, "seconds": 27.068368877000466, "rss": 655804}
+
+sector 4 b -5865850 blocks 4 minmargin 56102744013
+sector 5 b -6203429 blocks 4 minmargin 47796526786
+sector 6 b -6263311 blocks 4 minmargin 40720561311
+sector 7 b -6266407 blocks 4 minmargin 32988667877
+sector 8 b -6268912 blocks 4 minmargin 32410252534
+CERTIFIED {"V": 2, "B": [4798000, 882456, -2644202, -4695994, -5865850, -6203429, -6263311, -6266407, -6268912], "minimum_margin": 32410252534, "site_lower": "-91807/300000", "float": -0.3060233333333333, "seconds": 27.913564652997593, "rss": 678540}
+
+sector 5 b -8963743 blocks 4 minmargin 28452523075
+sector 6 b -10412284 blocks 4 minmargin 17534290589
+sector 7 b -10431007 blocks 4 minmargin 10198785529
+sector 8 b -10449311 blocks 4 minmargin 8210363416
+CERTIFIED {"V": 4, "B": [9598000, 3605245, -2754439, -5327823, -7538898, -8963743, -10412284, -10431007, -10449311], "minimum_margin": 8210363416, "site_lower": "-849311/4800000", "float": -0.17693979166666668, "seconds": 20.748463980999077, "rss": 617440}

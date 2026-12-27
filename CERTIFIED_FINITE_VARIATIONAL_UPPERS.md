@@ -1132,3 +1132,11 @@ Actual balanced 7+7 cubic Γ continuum HEG3D/sc_14_P_7_7_2; exact prior437 orbit
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | HEG3D/sc_14_P_7_7_2 | -17611529281/3500000000000 Ha/e | -.070446117124 Ha total | Exact signed iterative selected CI 949 orbits |
+
+## Li494 conventional accuracy continuation reaches selected 2σ upper edge (December 27)
+
+Actual neutral all-electron Atom/Li_q0_s1_none, exact ECG454 prior U−7.478001829626, ordinary residual selector with deterministic proposal pool7545. Preregistered checkpoints474/494/514, stop at first checkpoint numerical≤−7.4780125 then exact test. Rank474 exact U−7.478008162966 misses selected edge; rank494 exact [−7.478013890312,−7.478013890311], true gain [12.060684,12.060685] µHa, primary selected U≤−7.47801 passes by3.890311µHa. Cap514 not run. Excited Pfaffian printed −7.47807±.00003; exact feasible upper is ~1.8703 reportedσ above center. More precise listed Psiformer/FermiNet +2σ edges remain 45.109689/39.109689µHa stronger; not agreement with best tighter references or a ground-energy interval contained in MC band. Independent all3 ticks/9 interval intersections,244530 exact primitive evaluations, pool7545 and29 selected rank-one witnesses, full ranking at454/474 and checkpoints match. Successful runtime172.854s excludes unmeasured earlier failed checkpoint restart, not full compute or controlled timing comparison. Existing unrestricted L−7.803 unchanged. No actual spin/phase. [Independent FULL PASS](research/certified-Li-494-conventional-selected-2sigma/INDEPENDENT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Li_q0_s1_none | −7.478013890311 Ha | −7.478013890311 | Exact ECG conventional residual continuation |

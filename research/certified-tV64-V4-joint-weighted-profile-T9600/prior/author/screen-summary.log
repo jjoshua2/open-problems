@@ -1,0 +1,17 @@
+<stdin>:56: FutureWarning: Input has data type int64, but the output has been cast to float64.  In the future, the output data type will match the input. To avoid this warning, set the `dtype` parameter to `None` to have the output dtype match the input, or set it to the desired output data type.
+matrices done
+V 1 base [(np.float64(-11.26548426531241), np.float64(-0.5046534607773607)), (np.float64(-11.502767525426071), np.float64(-0.5244270657868326)), (np.float64(-11.558389503475968), np.float64(-0.529062230624324))]
+selected 63 quartic grad [0.99546267 0.54924329 0.39966807 0.3984954 ]
+OPT 1 -0.5149129916093302 34 True
+
+OPT 2 -0.30925962697533804 27 True
+V 4 base [(np.float64(-26.075082379107574), np.float64(-0.17292353159229767)), (np.float64(-26.10725849291834), np.float64(-0.17560487440986172)), (np.float64(-26.135109614219086), np.float64(-0.17792580118492385))]
+selected 39 quartic grad [1.87813529 1.76210081 1.76161353 1.68807464]
+
+OPT 4 -0.1765231207466269 5 True
+
+OPT 2 -0.30576135678615324 70 False
+V 4 base [(np.float64(-26.075082379107606), np.float64(-0.17292353159230034)), (np.float64(-26.107258492918465), np.float64(-0.17560487440987194)), (np.float64(-26.13510961421912), np.float64(-0.17792580118492696))]
+selected 63 quartic grad [1.87813529 1.76210081 1.76161353 1.68807464]
+
+V4 refined screen interrupted deliberately after bounded CPU; no output certificate.

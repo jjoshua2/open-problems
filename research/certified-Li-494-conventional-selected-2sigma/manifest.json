@@ -1,0 +1,26 @@
+{
+  "status": "INDEPENDENT FULL PASS selected 2sigma upper target; narrower bands nonwins",
+  "instance": "Atom/Li_q0_s1_none",
+  "files": {
+    "proposal.js": "841a8645958c2ca276659ee39b1163f5a4b6fc04",
+    "verify.js": "a9c4836d9174239d9783f2e000a24f350fd590f6",
+    "proposal-final.json": "6e41f2bfb667d13f6988216c844cbbcb08dd50da",
+    "checkpoint474.json": "e0edc60e68158220798064e7e16b67a0439e546f",
+    "checkpoint494.json": "805dac0cb154b1965096d566327806d2eb41fec7",
+    "rank-pool-telemetry.json": "fd9c5be296b1acefe27b434ef2e00217c7e6ff4d",
+    "inputs.json": "83f60fb4aa1277d9ec6c084ed8cbee0d9a2dd607",
+    "rows.json": "9d5856cbdf3dfe48d5da3c7b7ec525e64eca8efe",
+    "prior-454-inputs.json": "5514a6c9dec96634d48206b53803eb0c1ea173e0",
+    "prior-454-author-manifest.json": "cbd12f7b9739ec42328d840834921570d79030ab",
+    "prior-454-peer-manifest.json": "9e1e3ebc7f8a8b57f5186130d928b6102fdf8b08",
+    "Li.source.json": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+    "prior-lower.csv": "1e6631be22d315ddfe30721e4a3deee3a28bceb3",
+    "AUTHOR.md": "1377a91a32fc2839705404f50623361a3525f73c",
+    "author-manifest.json": "21da605d6722b5006171c6245410f54e3751fdab",
+    "INDEPENDENT-energy.js": "37f7136a8d79813cc03969728dee3beadf2f1ff3",
+    "INDEPENDENT-proposal.js": "3d55c0f66f3c9b030c8d609423165ac8295cc431",
+    "independent-energy-rows.json": "8b754effe63751d4d9367270661b681d8118613d",
+    "independent-pool-score-rows.json": "99bf6c0d0e8156b5a5ca7a9ce860ff7251e71eaa",
+    "INDEPENDENT.md": "22f7c305467198f55be4c9fdfb219ddf20ea76ba"
+  }
+}

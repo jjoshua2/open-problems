@@ -8355,3 +8355,11 @@ Actual tV/square_64_P_32_2 half-filled spinless t–V V/t=2, periodic 8×8. Join
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | tV/square_64_P_32_2 | -91307/300000 t/site | -182614/9375 | TV-V2-JOINT-WEIGHTED-PROFILE | ready; independently exact local and representative weighted joint audit full finite lower |
+
+## tV64 V4 joint weighted profile T9600 lower transfer (December 27)
+
+Actual tV/square_64_P_32_4, fixed32 spinless periodic8×8 V/t=4, original independently audited gauge and source pin/live. Transfer same rank-dependent joint weighted local overlap method from V2, uniform δ6/7/8=500000, prior rank≤5 inherited, all preregistered cheap n8/9/10 T12000 reflection± pass then actual exact T9600. Lower profiles δ100/150k and δ300k material/heavy gate nonwins retained. All20 new local exact PSD and independent alternate signed CAR/strict PSD replays,17,382,092 triangular entries,156 physical columns, all q interfaces and original gauge unchanged. Complete weighted joint ranks n8–10 both reflection halves plus outside rank/PH guards, exact k236/580/772, 3176 strict rows. Independent representative 125 author and153 extra A/C samples, all D/LCM/norm/census/sign checks; full author Gram, not duplicate independent full heavy contraction. Exact normalized actual lower −844511/4800000 per site, total−844511/75000, strict gain1/1000 over −849311/4800000. Nominal CT-QMC two-sigma lower edge−.158165697045 remains .017774094622/site higher. Previous exact U unchanged, no MC agreement, phase or ground equality. [Independent FULL PASS](research/certified-tV64-V4-joint-weighted-profile-T9600/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| tV/square_64_P_32_4 | -844511/4800000 t/site | -844511/75000 | TV-V4-JOINT-WEIGHTED-PROFILE | ready; independently exact local and representative weighted joint full finite lower |

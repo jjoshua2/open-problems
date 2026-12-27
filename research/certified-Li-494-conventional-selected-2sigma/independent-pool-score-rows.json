@@ -1,0 +1,220 @@
+{
+  "pool": {
+    "N": 7545,
+    "screen": 7091,
+    "counts": {
+      "seed": 454,
+      "pair": 2698,
+      "nuclear": 3598,
+      "mutation": 795
+    },
+    "evals": 3742240,
+    "opp": 282860,
+    "structuredCount": 6750,
+    "rawStructured": 6298,
+    "sourceIds": [
+      374,
+      375,
+      376,
+      377,
+      378,
+      379,
+      380,
+      381,
+      382,
+      383,
+      384,
+      385,
+      386,
+      387,
+      388,
+      389,
+      390,
+      391,
+      392,
+      393,
+      394,
+      395,
+      396,
+      397,
+      398,
+      399,
+      400,
+      401,
+      402,
+      403,
+      404,
+      405,
+      406,
+      407,
+      408,
+      409,
+      410,
+      411,
+      412,
+      413,
+      414,
+      415,
+      416,
+      417,
+      418,
+      419,
+      420,
+      421,
+      422,
+      423,
+      424,
+      425,
+      426,
+      427,
+      428,
+      429,
+      430,
+      431,
+      432,
+      433,
+      434,
+      435,
+      436,
+      437,
+      438,
+      439,
+      440,
+      441,
+      442,
+      443,
+      444,
+      445,
+      446,
+      447,
+      448,
+      449,
+      450,
+      451,
+      452,
+      453,
+      123,
+      121,
+      302,
+      136,
+      126,
+      124,
+      0,
+      137,
+      161,
+      65,
+      156,
+      194,
+      176,
+      287,
+      174,
+      185,
+      88,
+      232,
+      1,
+      133
+    ],
+    "records": [
+      {
+        "mode": "conv",
+        "evals": 3742240,
+        "gradEvals": 264268,
+        "changed": 0,
+        "selectedCounts": {
+          "nuclear": 24,
+          "mutation": 11,
+          "pair": 5
+        },
+        "checkpoints": 2,
+        "scoreFormula": 0
+      }
+    ]
+  },
+  "witnesses": {
+    "witnesses": 29,
+    "checkpoints": [
+      {
+        "rank": 474,
+        "E": -7.478008162966286,
+        "gate": false
+      },
+      {
+        "rank": 494,
+        "E": -7.478013890310863,
+        "gate": true
+      }
+    ],
+    "rows": [
+      {
+        "energy": -7.478059,
+        "sigma": 0.000003,
+        "method": "VMC",
+        "ansatz": "FermiNet",
+        "upper2sigma": -7.478053
+      },
+      {
+        "energy": -7.478059,
+        "sigma": 0.000003,
+        "method": "VMC",
+        "ansatz": "FermiNet",
+        "upper2sigma": -7.478053
+      },
+      {
+        "energy": -7.478065,
+        "sigma": 0.000003,
+        "method": "VMC",
+        "ansatz": "Psiformer",
+        "upper2sigma": -7.478059
+      },
+      {
+        "energy": -7.47807,
+        "sigma": 0.00003,
+        "method": "VMC",
+        "ansatz": "Excited Pfaffian",
+        "upper2sigma": -7.478009999999999
+      }
+    ],
+    "checks": [
+      {
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb"
+      },
+      {
+        "ref": "main",
+        "sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb"
+      }
+    ]
+  },
+  "scores": [
+    {
+      "rank": 454,
+      "eligible": 6642,
+      "base": 5026,
+      "score": 0.000004108866794201922,
+      "next": 5025,
+      "nextScore": 0.0000033644195013012856,
+      "expected": {
+        "rank": 455,
+        "next": 5026,
+        "baseScore": 0.0000041088667941927705,
+        "chosenTag": "nuclear"
+      },
+      "matches": true
+    },
+    {
+      "rank": 474,
+      "eligible": 6606,
+      "base": 7141,
+      "score": 0.000001416210841927195,
+      "next": 6268,
+      "nextScore": 0.000001228713295829421,
+      "expected": {
+        "rank": 475,
+        "next": 7141,
+        "baseScore": 0.000001416210842173594,
+        "chosenTag": "mutation"
+      },
+      "matches": true
+    }
+  ]
+}
