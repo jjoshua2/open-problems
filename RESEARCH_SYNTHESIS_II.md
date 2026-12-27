@@ -358,3 +358,15 @@ Next live heldouts: N42 M1 streamed full continuum (strict membership of child p
 ## Preregistered heldout Ne confirms Mg tight direction and core-hole diagnostic (December 27)
 
 [Independent FULL PASS](research/certified-Ne-Mg-donor-core-hole-heldout/independent/INDEPENDENT.md): fixed Z-scaled Mg donor s/p improves .061724 Ha; matched core-hole advantage .010080 Ha exceeds .005 prereg across a second actual atom. Nested pair total gain .082481 Ha and residual nominal deficit .226805. Predictive cross-atom transfer of missing core correlations now has independently verified heldout evidence; not universal exponent law or ranking robustness, no actual occupancy. Accuracy-first next genuinely unresolved atom rather than tuning this heldout.
+
+## Analytic Schur reserve avoids regenerating the infinite residual Gram (December 27)
+
+[Independent FULL PASS](research/certified-HEG2D-N42-rs01-M1-analytic-pole-reuse/independent/README.md): old certified M≤A−C, D≥d>δ and Aup≥A give W=dM−δAup−δ(d−δ)I as sufficient exact new-pole criterion. Requires true operator interval and positive donor guard; preserves complete weighted infinite-tail proof, handles absent retained sectors separately. N42 1 Ha nonsinglet separation vs .005 with all48/144 comparisons; scalar control fails four odd sectors while matrix weighted repair passes. Only21040 internal links rebuilt, no wall-speed claim. Useful transferable refactor when a full expensive certificate has reserve, not use Gersh margin as actual spectral gap.
+
+## Heldout N18 streaming preserves exact matrix and improves affine spin cap (December 27)
+
+[Independent FULL PASS](research/certified-HEG2D-N18-rs05-M4-streamed-spin-exclusion/independent/INDEPENDENT.md): alternate intrinsic partition 18 classes, both same-matrix controls 4.24×/4.52× fewer simultaneous child keys, all32 exact blocks. Strongest rs2 affine M4 nonwin, now all ground S≤3, no actual spin identity. A distinct cell transfer of N42 method.
+
+## P4 thermal proof targets real eigenstates rather than only spin sector (December 27)
+
+[Independent FULL PASS](research/certified-Holstein-P4-spinful-thermal-two-state/peer/README.md): validated two actual physical states incl uniform-mode vacuum, rest pole plus sorted comparator trace and exact oscillator tails. ≥99% pair population through .023 vs .019 and positive first-state lower across .018–.023, remaining-state odds gain4.49×. Different from mere singlet-sector population; no all-M, unique thermal ensemble outside fixed M0, actual monotonicity or Tc inference.

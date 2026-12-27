@@ -1,0 +1,10 @@
+{
+  "kind": "P4 spinful exact finite canonical low two-state thermal activation",
+  "preregister": "9bf7c06ffb19dcb8dc5ddcf3663820c0789c9ed4",
+  "source": "df64642fe15619252f1adb2942a7502f4156b4dc",
+  "code": "8efbaf24d368bbdcf19383d20e482a0359f9f09b",
+  "electronic": "481290be86e9f97c7293853c62b67043132138a2",
+  "rows": "6832cebdf0c2f616abfe0aee7e20977a57008533",
+  "note": "2f03cda635c159e7153c599f8577674e6ef1a8a0",
+  "prior": "research/certified-Holstein-P4-spinful-full-oscillator-spectroscopy/independent/README.md"
+}

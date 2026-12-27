@@ -1,0 +1,123 @@
+{
+  "status": "INDEPENDENT FULL PASS complete N18 M4 streamed exact Schur",
+  "files": {
+    "independent.js": "f0d3617384c9523e3d2fdb531f3dfdee4038175b",
+    "census.json": "7300800ca7238fc7d7f4ff527eddd075668bbe6d",
+    "constants-affine.json": "8ae26e3e4acc299eb1df1f1dc4941946f51fefc5",
+    "all-rows.json": "d2779dd1a711003f1f6ed57c1cdc08820c06e537",
+    "aggregate.json": "4f699da9b1bcf254bab1feddc59fcd232251d3ff",
+    "unstream-controls.json": "1d2e7b731358700a84bae2af3a76fb8c28bba0b8",
+    "source-receipt.json": "383a0c2d793c496163fbefa1afd51ded5fec0333",
+    "author-manifest.json": "bdd7ef83d0663549ab4e781bd4dadacea5e1082f",
+    "author-census.json": "e892350bdac8600c3449a4c8d47d56b889b80ffb",
+    "author-constants.json": "5019a63086e6eeaefc62a716ea78bf211401c676",
+    "author-prereg.json": "1d1a7e90427d7ccefcd00ab7e40b95da1659eb1c",
+    "upper-ledger.md": "ea86d0028cd12f0f949af343034dcf7ba988abd0",
+    "lower-ledger.csv": "25dddf7354a45172a5ac9ab9e9850759df73ea79",
+    "prior-Ewald-peer.md": "65130eb4df234ff436ee130f9de4fcf60a24be66",
+    "prior-stream-peer.json": "620ab77460738c3ff20a2a8238c3710b04bc20bd",
+    "INDEPENDENT.md": "64ac0f4b5f2a2e2e1a762fb5644e675ab3fca13d"
+  },
+  "authorRows": {
+    "0,0": "e0b5a503ab781dfb4d51524122944b7f85fbe392",
+    "2,1": "dff8e30bf0e868da35ac26b912482765a911f11e",
+    "1,0": "c2b4cdb06728027b4822189f7cc5cc805ee9dd99",
+    "3,1": "8ddc3be6182c696f4304700b2b6152b7efe4bff4",
+    "2,0": "d72b19a61189eebfc5a5693e8e6b4ad605ed637c",
+    "1,1": "9799e16f1538b239f2c2044985a77037b21c627e",
+    "3,0": "a366f426737da14f0b254aa9c0de291b6754cd57",
+    "4,1": "96ededa31db3180e3589d4e34fb8e33e007290be",
+    "3,2": "60bcaa8b224600154d10cedc7cc5f37e163d4bb8",
+    "6,2": "f7c0038767f154966da91e4786254bd770a22804",
+    "5,3": "dc13dd250560a26301301f2029858f9ee9acf17e",
+    "5,1": "f093cc041ad04931e49d55adf531d0264565a6b3",
+    "4,2": "f55300f088ea284ae48bb0c6a60f285b8e3f2deb",
+    "6,0": "5168482efe90011ded5ea8d8aabe75953bd9e6ac",
+    "4,0": "5d056563e28c974a652ea8ab2e503bfef6ca21b7",
+    "3,3": "2997b334849fed5256b567d0141eecb7e6ca5113",
+    "2,2": "5d066f1eec10135465808b126c89b7afcb05ce26",
+    "4,4": "954192ebcd328c397913922d126176fdba8a5ffc",
+    "7,2": "c6787c7762e6784010808fc825cd5063afbffd98",
+    "7,0": "9448b11797112e965c3cebdfcbe48b5b81f7a19e",
+    "6,1": "89f3ef8e510647e682ec4be5d3f5bc21dd75871c",
+    "5,4": "d3c5170edc22036f8e7f46bbccc16e2980a832f7",
+    "5,2": "33fdf4f5308b73f6cae4c2d28f2d5d40ce63bfe8",
+    "5,0": "e95b7fc57d7fb369181f7e77abe5f17f99de113f",
+    "4,3": "e58334b24021e625addb095278039c52796f0c49",
+    "6,3": "e1419c4e26a82721e2d6428d1a018f918580cb15",
+    "5,5": "bc9d7791fd4db461c43d2ae7517201920e787eeb",
+    "8,3": "45402ab6eb3fd7b03a9961211ca7c4536e869b4b",
+    "7,4": "32f2d14451682d30c1f4134167a5332b615293df",
+    "8,1": "f5b13b0b50a35bf02a3ced85421ffdecd430af68",
+    "7,6": "660cde8f64e633655a2a8cd43c3748dd4e2bd85a",
+    "6,5": "4b205acf49e57beb5559fec97bbfd72fe79e7a06"
+  },
+  "source": [
+    {
+      "rs": 0.5,
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 0.5,
+        "twist": "Gamma"
+      }
+    },
+    {
+      "rs": 0.5,
+      "ref": "main",
+      "sha": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 0.5,
+        "twist": "Gamma"
+      }
+    },
+    {
+      "rs": 1,
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "92bb706e3759c0a8ea8c43cacee12f6b75795a92",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 1,
+        "twist": "Gamma"
+      }
+    },
+    {
+      "rs": 1,
+      "ref": "main",
+      "sha": "92bb706e3759c0a8ea8c43cacee12f6b75795a92",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 1,
+        "twist": "Gamma"
+      }
+    },
+    {
+      "rs": 2,
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "4515097b80019c6b5c919581b0c463dadee2099c",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 2,
+        "twist": "Gamma"
+      }
+    },
+    {
+      "rs": 2,
+      "ref": "main",
+      "sha": "4515097b80019c6b5c919581b0c463dadee2099c",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 2,
+        "twist": "Gamma"
+      }
+    }
+  ]
+}
