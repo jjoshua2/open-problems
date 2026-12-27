@@ -1,0 +1,31 @@
+{
+  "title": "Independent exact signed momentum-resolved N18 K28 audit",
+  "commit": "bbb1610a2db156524b4405b1e3e53ead7d3b8506",
+  "tree": "5997e3d31fc11d3e3c18c94f06de5cd3ce2970b7",
+  "files": [
+    {
+      "path": "research/certified-heg2d-n18-signed-k28-schur/independent/README.md",
+      "sha": "58d4eea5843a071643d1be977d0f99684665efa3",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-heg2d-n18-signed-k28-schur/independent/checker.js",
+      "sha": "8575b6766c7b67c13841e050d2d6e8790813a6a9",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-heg2d-n18-signed-k28-schur/independent/rows.json",
+      "sha": "44bd8e3de7fe8b9613888e09c27f00b5550e30b9",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-heg2d-n18-signed-k28-schur/independent/source.json",
+      "sha": "c429353631a1cf7c3ea87a1721d894a41f121044",
+      "mode": "100644",
+      "type": "blob"
+    }
+  ]
+}

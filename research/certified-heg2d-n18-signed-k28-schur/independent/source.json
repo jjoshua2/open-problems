@@ -1,0 +1,32 @@
+{
+  "sources": [
+    {
+      "path": "data/HEG2D/square_18_P_9_9_0.1.json",
+      "sha": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+      "expected": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+      "match": true
+    },
+    {
+      "path": "data/HEG2D/square_18_P_9_9_0.5.json",
+      "sha": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9",
+      "expected": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9",
+      "match": true
+    },
+    {
+      "path": "data/HEG2D/square_18_P_9_9_1.json",
+      "sha": "92bb706e3759c0a8ea8c43cacee12f6b75795a92",
+      "expected": "92bb706e3759c0a8ea8c43cacee12f6b75795a92",
+      "match": true
+    },
+    {
+      "path": "data/HEG2D/square_18_P_9_9_2.json",
+      "sha": "4515097b80019c6b5c919581b0c463dadee2099c",
+      "expected": "4515097b80019c6b5c919581b0c463dadee2099c",
+      "match": true
+    }
+  ],
+  "author": "018d44aafe32ca6ce514e7fbb8ef40652dd155bd",
+  "authorSource": "1162eb13767b6484e835d05aab013b9b1070f060",
+  "prior": "906fa991c995f6121ca6b5e2cd05d1f460f411fb",
+  "priorPeer": "65130eb4df234ff436ee130f9de4fcf60a24be66"
+}

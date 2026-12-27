@@ -8024,3 +8024,11 @@ Actual tV36 periodic6×6 fixed13 V=.1, inherited exact full ground unique moment
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | tV/square_36_P_13_0.1 | -7594605556477/10000000000000 t/site | -68351450008293/2500000000000 | TV-RESIDUAL-SELECTED-FULL-TEMPLE | ready; original strict finite lower, independently audited complete exterior and momentum pole |
+
+## Planar N18 rs.1 signed P0 K28 complete continuum Schur lower
+
+Actual N18 rs=.1 square Γ periodic fixed9+9 full continuum, active L721.29. Same noncircular rs2 donor −6.618204 exact. All nonzero momentum sectors wholly Q with K≥26 and affine floor >729.828570485166 (> both gates). Complete P0 K≤28 uniquely HF+32 zero-momentum doubles, K parity even and no P0 singles; Q_P0 K≥30. Five signed D4×species-exchange orbits1/8/8/8/8, all330 independent signed H/G intervals contained and1584 covariance checks. Finite R20 signed Gram cross terms combined before abs of H_PP−G, exact positive weighted orbit rows; infinite 153 pair tail both parts and Cauchy offdiag controls, H1 form no HP L². Selected L721.49 total=72149/1800 Ha/e, +.20 total meets material gate, HF rep normalized margin+.0146942947139 (independent tighter+.0146943882218), all others>16. Existing U722.497440170394 unchanged; width1.007440170394 total. Nominal FN-DMC722.34±.18 still .85 above L (~4.72 printed σ), no MC agreement. Absolute Gram row control fails; optimistic signed finite trial positive inconclusive; fixed donor2 K28 principal negative at721.98 (author−.227861293227, independent−.227861314954600 even omit entire tail) rules out only selected 2σ gate within fixed relaxation, not actual H or larger P/other Q. No actual ground momentum assumption, phase, TDL or nominal record. [Independent FULL PASS](research/certified-heg2d-n18-signed-k28-schur/independent/README.md). Same 1655 active, 5596 histories.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_18_P_9_9_0.1 | 72149/1800 Ha/e | 72149/100 | HEG2D-N18-SIGNED-K28-SCHUR | ready; original full continuum lower, independently exact signed Gram and H1 tail audited |
