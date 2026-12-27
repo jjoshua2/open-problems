@@ -89,3 +89,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## Be474 fewer full solves loses accuracy and measured gain/time (December 27)
 
 [Independent FULL PASS](research/certified-Be-474-block4-matched-control-nonwin/independent/INDEPENDENT_AUDIT.md): same8650 candidate pool and 4,117,340 wedge calls, block4 cuts full solves121→31 and wall ~25%, but exact gain .00088532 vs conventional .00171573 Ha. Same wall ordinary434 beats block474 by .00045895; gain/time ratio .68866. Large in-block residual up to .3900; both accuracy prereg gates fail. Keep conventional exact upper improvement, no general optimizer timing claim or evidence that stale residual improves accuracy.
+
+## SC14 rs2 high-momentum diagnostic expands to complete M5 spin exclusion (December 27)
+
+[Independent FULL PASS](research/certified-SC14-rs2-M5-even-spin-exclusion/independent/INDEPENDENT.md): sparse packed signed Schur streaming enabled all25 cubic reps, including P0 dim1728; exact full-K18 and higher continuum guard, combined prior odd bound. Ground S≤4, S≥5 separation≥.005 Ha total. Primary high |P|²≥16 passed before broader stretch; dense/memory proposal nonwins, independent alternate displacement construction all rep minima and row census. Distinct from true S0/P0 determination, illustrates sparse child streaming as transferable tool for unresolved spin-sector constraints without physical truncation.

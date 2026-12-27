@@ -1,0 +1,62 @@
+{
+  "n": 6684,
+  "cmp": 6253,
+  "counts": {
+    "lowChildren": 5988060,
+    "lowLinks": 8714045,
+    "highLinks": 202700448,
+    "inside": 161002,
+    "groups": 540441,
+    "groupPairs": 697837,
+    "car": 8875047,
+    "nonzero": 1032826
+  },
+  "details": [
+    {
+      "sh": "4,0,0",
+      "n": 152,
+      "same": true
+    },
+    {
+      "sh": "3,2,1",
+      "n": 202,
+      "same": true
+    },
+    {
+      "sh": "2,2,2",
+      "n": 279,
+      "same": true
+    },
+    {
+      "sh": "3,1,0",
+      "n": 386,
+      "same": true
+    },
+    {
+      "sh": "2,2,0",
+      "n": 532,
+      "same": true
+    },
+    {
+      "sh": "2,1,1",
+      "n": 715,
+      "same": true
+    },
+    {
+      "sh": "2,0,0",
+      "n": 974,
+      "same": true
+    },
+    {
+      "sh": "1,1,0",
+      "n": 1285,
+      "same": true
+    },
+    {
+      "sh": "0,0,0",
+      "n": 1728,
+      "same": true
+    }
+  ],
+  "all25": true
+}
