@@ -1,0 +1,105 @@
+{
+  "repo": "jjoshua2/open-problems",
+  "instance": "tJ/square_18_P_h2_J0.4",
+  "status": "FULL PASS",
+  "sourcePin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "files": [
+    {
+      "path": "author-manifest.json",
+      "sha": "5c52adf655e7e9b609776a90f63b7e8f5b2b456c",
+      "chars": 400,
+      "verifiedReadback": true
+    },
+    {
+      "path": "AUTHOR.md",
+      "sha": "e2e33ea32aef28ce51f351a4f68d9ba5cca8ae94",
+      "chars": 3655,
+      "verifiedReadback": true
+    },
+    {
+      "path": "verify.js",
+      "sha": "49dd3a936a1b6054c264015efab5f798dcd698b2",
+      "chars": 2886,
+      "verifiedReadback": true
+    },
+    {
+      "path": "rows.json",
+      "sha": "bc6a75b9948ad3a9739a84da0fee5a96423f0ed3",
+      "chars": 909,
+      "verifiedReadback": true
+    },
+    {
+      "path": "seed-rounded.json",
+      "sha": "5ee3763a44db43960a36f9511ab1745df2fb906d",
+      "chars": 2457,
+      "verifiedReadback": true
+    },
+    {
+      "path": "seed.json",
+      "sha": "53b5ce24df0d1c996cbfdb645a635e22a4ad0276",
+      "chars": 6141,
+      "verifiedReadback": true
+    },
+    {
+      "path": "actual-source.json",
+      "sha": "cc58a1dbffce2c7043861c76b64671eee173afac",
+      "chars": 47396,
+      "verifiedReadback": true
+    },
+    {
+      "path": "prior-author-manifest.json",
+      "sha": "63de48850b53273ed2aa820f998a4dd9fca62ba5",
+      "chars": 4534,
+      "verifiedReadback": true
+    },
+    {
+      "path": "prior-audited-manifest.json",
+      "sha": "cd18b07de12f14dfe01fd8e45574971ab4883355",
+      "chars": 7589,
+      "verifiedReadback": true
+    },
+    {
+      "path": "prior-independent-rows.json",
+      "sha": "592498096aa3cd8f3563a3757473af90b42c25f9",
+      "chars": 3619,
+      "verifiedReadback": true
+    },
+    {
+      "path": "independent/README.md",
+      "sha": "1018312bc1e642bcdaa4b7715a29b62317c52691",
+      "chars": 4343,
+      "verifiedReadback": true
+    },
+    {
+      "path": "independent/independent.js",
+      "sha": "58b6c377ef534d7022fe1bd376b7fb0e36db0bed",
+      "chars": 6474,
+      "verifiedReadback": true
+    },
+    {
+      "path": "independent/rows.json",
+      "sha": "8577bf1a1df34c8ce21ecf0ce1b7b56213962712",
+      "chars": 2407,
+      "verifiedReadback": true
+    }
+  ],
+  "reproduce": {
+    "author": "node verify.js ./seed-rounded.json",
+    "independent": "node independent/independent.js seed.json seed-rounded.json rows.json"
+  },
+  "results": {
+    "degree3U": "-11.173790022230",
+    "truePriorGain": [
+      ".402506222129",
+      ".402506222130"
+    ],
+    "rootScanCounts": [
+      71,
+      2556,
+      62196
+    ],
+    "Sge6Margin": ".755977422230",
+    "Sge5Nonwin": "-.402883577770",
+    "scope": "Exact upper, prior spin S≤5 cap unchanged, no phase/nominal record"
+  }
+}

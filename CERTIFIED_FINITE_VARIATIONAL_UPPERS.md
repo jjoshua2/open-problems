@@ -1036,3 +1036,11 @@ Actual pinned Holstein/chain_12_P_e4_w1_g1 periodic spinful4 full oscillator. Wa
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_12_P_e4_w1_g1 | −10.788619603198 t | −10.788619603198 | Exact signed residual-selected displaced rank4 full oscillator |
+
+## Tilted18 tJ signed full physical degree3 Krylov upper (December 27)
+
+Actual tJ/square_18_P_h2_J0.4 tilted18 periodic two holes, complete valid fixed M0 1,969,110 combinadic basis, independent alternate dense site-interleaved literal CAR and exact integer μ0..7 all match. Previous degree1 U−10.771283800100, degree2 U−11.017440767942, degree3 integer-root polynomial U−11.173790022230 total t, true gain [.402506222129,.402506222130]. Exact rational scan within stated finite root family71/2556/62196 tuples; not universal optimizer. Existing S≥6 floor−10.4178126 gives separation≥.755977422230; cap S≤5 unchanged, S≥5 floor−11.5766736 nonwin. Nominal ED−11.86272 stronger. Sparse Map resource limit and dense combinadic exact recurrence improvement preserved. No actual spin, first-excitation, phase, binding or lower improvement. [Independent FULL PASS](research/certified-tJ18-signed-degree3-krylov-refinement/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| tJ/square_18_P_h2_J0.4 | −11.173790022230 t total | −11.173790022230 | Exact signed full-space integer Krylov Rayleigh degree3 |
