@@ -1,0 +1,28 @@
+{
+  "fresh": {
+    "sha": "e9c58cb7f331dda7cbec8119559f5a449a1b4a91",
+    "params": {
+      "N_up": 1,
+      "N_dn": 1,
+      "R": 1.4,
+      "basis": "none"
+    }
+  },
+  "ledger": {
+    "L": {
+      "sha": "6d942452b30cdb779afe4e8c81e6a88fdbc1532a",
+      "rows": [
+        "Hchain/chain_2_O_R1.4_none,-1252205096791/2000000000000,-1252205096791/1000000000000,-0.6261025483955,-1.252205096791,2,H2-RANK3-MATRIX-INVERSE-COULOMB,\"ready; original full continuum lower, independent exact higher moments and rank-three Loewner proof, material gate nonwin\",H2 R1.4 rank-three matrix inverse-Coulomb full continuum lower,8091,6,33364e134aec8ea984cd3cc9432f2bf06a253ca9,https://github.com/jjoshua2/open-problems/blob/3142b542c7712ce82adf1ae1525d1be1c4067116/CERTIFIED_LOWER_BOUNDS.md#L8091"
+      ]
+    },
+    "U": {
+      "sha": "e9a15106b17302f1d51d403af7dbfc5664315ad2",
+      "rows": [
+        "| Hchain/chain_2_O_R1.4_none historical | -577550824283/1000000000000 Ha/e | -577550824283/500000000000 Ha total | Existing explicit correlated 24-Gaussian trial with directed continuum integrals | First dedicated archival proof; nominal stronger | [Prior exact Gaussian audit](research/certified-two-electron-molecular-pair-avoidance/INDEPENDENT_AUDIT.md) |",
+        "| Hchain/chain_2_O_R1.4_none | -1167527789212/2000000000000 Ha/e | -1167527789212/1000000000000 total | Exact 48 correlated Gaussian full continuum Rayleigh | Strict prior U gain; nominal JC stronger | [Independent FULL PASS](research/certified-H2-R1.4-correlated-48-gaussian-upper/independent/README.md) |"
+      ]
+    }
+  },
+  "author": "99a14a92f75c23824088840653ff0a94eff4d724",
+  "priorRank3": "28434b133b04531f74fb84dd500f449b99cf4350"
+}

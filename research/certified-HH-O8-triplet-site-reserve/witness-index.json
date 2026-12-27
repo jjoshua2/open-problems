@@ -1,0 +1,58 @@
+{
+  "prior": [
+    {
+      "name": "old-q-0.json",
+      "sha": "4c5bd73d10cffdbd206d0b6a6d0b3fd3c940dcaa",
+      "count": 1800
+    },
+    {
+      "name": "old-q-1.json",
+      "sha": "e752b607b27cd4ab8e2402feeb2df6e98a53c5d7",
+      "count": 1336
+    }
+  ],
+  "entries": [
+    {
+      "family": "pair",
+      "gb": 4,
+      "name": "q-pair-4.json",
+      "sha": "6340b0ab7259cde68038959b4df5b508d8ed4bb9",
+      "count": 3136
+    },
+    {
+      "family": "pair",
+      "gb": 2,
+      "name": "q-pair-2.json",
+      "sha": "daaea979dd59a703c09ab606b11f6a564cf87ac1",
+      "count": 3136
+    },
+    {
+      "family": "pair",
+      "gb": 1,
+      "name": "q-pair-1.json",
+      "sha": "4cd7d6b2228ae8e3d962a961a1198f69b829172b",
+      "count": 3136
+    },
+    {
+      "family": "single",
+      "gb": 4,
+      "name": "q-single-4.json",
+      "sha": "ba98688dac8a06953e1680fe6507bd5310045d5b",
+      "count": 3136
+    },
+    {
+      "family": "single",
+      "gb": 2,
+      "name": "q-single-2.json",
+      "sha": "d8fcf83445843290f848e811d098f8c23a4e7739",
+      "count": 3136
+    },
+    {
+      "family": "single",
+      "gb": 1,
+      "name": "q-single-1.json",
+      "sha": "180372ffa63bab5f046e2e238424521e0153d6e0",
+      "count": 3136
+    }
+  ]
+}

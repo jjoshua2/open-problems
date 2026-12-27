@@ -1,0 +1,3 @@
+# Planar N18 fixed69 rotated-trial scoped 2σ obstruction and125 nonwin
+
+[Author](author/README.md), [independent FULL PASS](independent/README.md). Actual target721.98, old named69-vector exact finite residual lower2501461051123473156 scaled, optimistic Hhi−EN−Wfinite=−147812711100136468 even γ1 and outside/far omitted. Only this fixed-trial selected γD criterion cannot pass; not actual spectrum or general trial impossibility. New explicit125 R10 full certificate nonwin margin−.323593730092499 and zero-far upper calculation−.0875648706952; no R20 or stronger method exclusion. Active L721.69 unchanged. No energy/phase/MC.

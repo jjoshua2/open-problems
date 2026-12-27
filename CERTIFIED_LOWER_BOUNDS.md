@@ -8089,3 +8089,11 @@ Same actual basis-none R=7/5 and prior literal prolate χ, EX4/EX5 exact indepen
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Hchain/chain_2_O_R1.4_none | -1252205096791/2000000000000 Ha/e | -1252205096791/1000000000000 | H2-RANK3-MATRIX-INVERSE-COULOMB | ready; original full continuum lower, independent exact higher moments and rank-three Loewner proof, material gate nonwin |
+
+## H2 R1.4 rank-four matrix inverse-Coulomb continuum lower
+
+Same actual full fixed1+1 R=7/5, literal prior prolate χ, independent EX6/7 and prior moments, orthogonal degree3 frame. Exact 4×4 Sylvester B≻0 and B S^-1 B−J≻0 imply matrix sqrt Loewner upper on distance; full Coulomb form lower via inverse, fixed projector loss and exact complement, adjacent-grid fail and .001S sensitivity. L−1.246761728470 total +.005443368321 vs rank3, U−1.167527789212 unchanged width .079233939258, 6.43% narrower; material +.008/10% gates fail, strict strongest only. No true pair-distance, binding, phase or full excitation gap. [Independent FULL PASS](research/certified-H2-R1.4-rank4-inverse-Coulomb/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_2_O_R1.4_none | -1246761728470/2000000000000 Ha/e | -1246761728470/1000000000000 | H2-RANK4-MATRIX-INVERSE-COULOMB | ready; original full continuum lower, independently audited exact rank-four moment and Loewner proof, material gate nonwin |

@@ -1,0 +1,98 @@
+{
+  "title": "HH O8 triplet site-specific coherent reserve full oscillator",
+  "commit": "2e864bfddf3f3f9c069fdf4101d98f48222454ce",
+  "tree": "68c26f04e0ecd83a353b12e2e15cfaa229dfa661",
+  "files": [
+    {
+      "path": "research/certified-HH-O8-triplet-site-reserve/q-pair-4.json",
+      "sha": "6340b0ab7259cde68038959b4df5b508d8ed4bb9",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-triplet-site-reserve/q-pair-2.json",
+      "sha": "daaea979dd59a703c09ab606b11f6a564cf87ac1",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-triplet-site-reserve/q-pair-1.json",
+      "sha": "4cd7d6b2228ae8e3d962a961a1198f69b829172b",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-triplet-site-reserve/q-single-4.json",
+      "sha": "ba98688dac8a06953e1680fe6507bd5310045d5b",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-triplet-site-reserve/q-single-2.json",
+      "sha": "d8fcf83445843290f848e811d098f8c23a4e7739",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-triplet-site-reserve/q-single-1.json",
+      "sha": "180372ffa63bab5f046e2e238424521e0153d6e0",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-triplet-site-reserve/old-q-0.json",
+      "sha": "4c5bd73d10cffdbd206d0b6a6d0b3fd3c940dcaa",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-triplet-site-reserve/old-q-1.json",
+      "sha": "e752b607b27cd4ab8e2402feeb2df6e98a53c5d7",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-triplet-site-reserve/witness-index.json",
+      "sha": "3881a002744ba5c9fa07753c22ac3bac8ca421f8",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-triplet-site-reserve/README.md",
+      "sha": "de9abdd2694be64032f56e217982b3fdc0226d1a",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-triplet-site-reserve/checker.js",
+      "sha": "6d91e4993392e26179d70f8b80bbadd0f51618b7",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-triplet-site-reserve/rows.json",
+      "sha": "455944ca8f2d4dee1e664857ae9d1367b1fe1eab",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-triplet-site-reserve/source.json",
+      "sha": "ca046fa8de3a02630a8454bad7c2130f01557a85",
+      "mode": "100644",
+      "type": "blob"
+    }
+  ],
+  "shas": {
+    "q-pair-4.json": "6340b0ab7259cde68038959b4df5b508d8ed4bb9",
+    "q-pair-2.json": "daaea979dd59a703c09ab606b11f6a564cf87ac1",
+    "q-pair-1.json": "4cd7d6b2228ae8e3d962a961a1198f69b829172b",
+    "q-single-4.json": "ba98688dac8a06953e1680fe6507bd5310045d5b",
+    "q-single-2.json": "d8fcf83445843290f848e811d098f8c23a4e7739",
+    "q-single-1.json": "180372ffa63bab5f046e2e238424521e0153d6e0",
+    "witness-index.json": "3881a002744ba5c9fa07753c22ac3bac8ca421f8",
+    "README.md": "de9abdd2694be64032f56e217982b3fdc0226d1a",
+    "checker.js": "6d91e4993392e26179d70f8b80bbadd0f51618b7",
+    "rows.json": "455944ca8f2d4dee1e664857ae9d1367b1fe1eab",
+    "source.json": "ca046fa8de3a02630a8454bad7c2130f01557a85"
+  }
+}

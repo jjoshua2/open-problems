@@ -1,0 +1,49 @@
+{
+  "title": "Independent H2 rank4 continuum inverse metric",
+  "commit": "280d7c26fcfb857e9f9d84b8282d170dea4c5163",
+  "tree": "5ed3f3de14b57c90f75c4e98d7e92e545d3b874b",
+  "files": [
+    {
+      "path": "research/certified-H2-R1.4-rank4-inverse-Coulomb/independent/README.md",
+      "sha": "d2b1ddce6d936d34057a9faa0e394054e5e70c2e",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-H2-R1.4-rank4-inverse-Coulomb/independent/checker.js",
+      "sha": "91c6b48055957216b3544325136c3f4f9bc1f005",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-H2-R1.4-rank4-inverse-Coulomb/independent/rows.json",
+      "sha": "16277e1604dce178308aff31d2e31522bcc99020",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-H2-R1.4-rank4-inverse-Coulomb/independent/source.json",
+      "sha": "73f7b7bbd56a435088dd9516eb1f66e3d30d7d20",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-H2-R1.4-rank4-inverse-Coulomb/independent/prior_moments.json",
+      "sha": "0254b6c07d4702f8033794771257a531b0500287",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-H2-R1.4-rank4-inverse-Coulomb/independent/author_rows.json",
+      "sha": "abe69e43d27872ce528a0ce4202e4093bb46d7b3",
+      "mode": "100644",
+      "type": "blob"
+    }
+  ],
+  "shas": {
+    "README.md": "d2b1ddce6d936d34057a9faa0e394054e5e70c2e",
+    "checker.js": "91c6b48055957216b3544325136c3f4f9bc1f005",
+    "rows.json": "16277e1604dce178308aff31d2e31522bcc99020",
+    "source.json": "73f7b7bbd56a435088dd9516eb1f66e3d30d7d20"
+  }
+}
