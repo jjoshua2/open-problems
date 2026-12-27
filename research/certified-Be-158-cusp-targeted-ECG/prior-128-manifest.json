@@ -1,0 +1,129 @@
+{
+  "kind": "immutable author+independent exact verified proof package",
+  "repo": "jjoshua2/open-problems",
+  "instance": "Atom/Be_q0_s0_none",
+  "sourceOfficialRef": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "status": "independent FULL PASS",
+  "files": [
+    {
+      "path": "README.md",
+      "sha": "19f5f5449c267fc17a3ed1f3e755f016bd61294e",
+      "characters": 7653,
+      "verifiedReadback": true
+    },
+    {
+      "path": "verify.js",
+      "sha": "ee91591c6b327ccb3c5730beca98f8dfe47e14a9",
+      "characters": 4755,
+      "verifiedReadback": true
+    },
+    {
+      "path": "inputs.json",
+      "sha": "ddce7fc60ce4f8ff442951c195f2ce60b1a36a84",
+      "characters": 168807,
+      "verifiedReadback": true
+    },
+    {
+      "path": "rows.json",
+      "sha": "51e1cb1e3da66b47bf6b90307a77a49c11b77ba4",
+      "characters": 16161,
+      "verifiedReadback": true
+    },
+    {
+      "path": "proposal.js",
+      "sha": "40b60681bce41cd90e75b7473db17b22f07f705c",
+      "characters": 5795,
+      "verifiedReadback": true
+    },
+    {
+      "path": "union-proposal.js",
+      "sha": "a8ba52f5f4a89e2479ccff789a3781532eaf3f83",
+      "characters": 4142,
+      "verifiedReadback": true
+    },
+    {
+      "path": "source.json",
+      "sha": "275b08d4702d53951a1e2581d372f7e766408775",
+      "characters": 1224,
+      "verifiedReadback": true
+    },
+    {
+      "path": "actual-Be.source.json",
+      "sha": "4bdab68a8d3378cd5ef9a2879a1d1b88a42c529b",
+      "characters": 35450,
+      "verifiedReadback": true
+    },
+    {
+      "path": "anchors/prior-CI-README.md",
+      "sha": "2bdc90099557b268f7072c6e8fe073b9de5bc96c",
+      "characters": 8296,
+      "verifiedReadback": true
+    },
+    {
+      "path": "anchors/prior-CI-audit.md",
+      "sha": "7befdd59e6a667a6c97ecadac5c8f7b3b1a2e262",
+      "characters": 8809,
+      "verifiedReadback": true
+    },
+    {
+      "path": "anchors/prior-CI-rows.json",
+      "sha": "b3fed6365f07a5cf009e297a2442ecc7f366c2ff",
+      "characters": 52547,
+      "verifiedReadback": true
+    },
+    {
+      "path": "anchors/prior-upper-ledger.md",
+      "sha": "791741b00baae5c76277db459cad81bc0092644b",
+      "characters": 295014,
+      "verifiedReadback": true
+    },
+    {
+      "path": "anchors/prior-lower-ledger.csv",
+      "sha": "1e6631be22d315ddfe30721e4a3deee3a28bceb3",
+      "characters": 808554,
+      "verifiedReadback": true
+    },
+    {
+      "path": "independent/README.md",
+      "sha": "e52bd60463788b33fb13862c028c8863d95109f6",
+      "characters": 5982,
+      "verifiedReadback": true
+    },
+    {
+      "path": "independent/independent.js",
+      "sha": "4876b79f4cff3fa8e4e1bf4573e021b74fb93629",
+      "characters": 7320,
+      "verifiedReadback": true
+    },
+    {
+      "path": "independent/rows.json",
+      "sha": "769cfdf4323d3ece7c5cd856acc8fa17503ed97f",
+      "characters": 17829,
+      "verifiedReadback": true
+    }
+  ],
+  "reproduce": {
+    "author": "node verify.js inputs.json",
+    "independent": "node independent/independent.js inputs.json"
+  },
+  "results": {
+    "bestU": "-14.625750668321",
+    "truePriorGain": [
+      "0.046512698151",
+      "0.046512698152"
+    ],
+    "trueUnionGain": [
+      "0.005353648033",
+      "0.005353648034"
+    ],
+    "matchedFullMinusRestricted80": [
+      "0.014703804141",
+      "0.014703804142"
+    ],
+    "restrictedU": "-14.620397020287",
+    "fullU": "-14.605693216146",
+    "target": "-14.599237970169",
+    "lowerUnchanged": "-15.3",
+    "scope": "Explicit full-continuum upper only. All matched nonwins preserved, no ground spin or phase claim."
+  }
+}

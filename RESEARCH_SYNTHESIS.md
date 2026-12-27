@@ -2914,3 +2914,7 @@ Actual H2 R=7/5 bohr, fixed1+1 M0 full continuum, nuclear+5/7 once, prior E0∈[
 ## Full magnetization competitors and gauge-sector spectral counting (December 27)
 
 [N26 streamed signed spectator proof](research/certified-HEG2D-N26-rs01-M1-global-singlet/INDEPENDENT_AUDIT.md) closes all M1 sectors (K57–59,44 D4 reps) via low-child literal map and high–high core kernel, 613 mixed exact pivots plus grouped tails; existing U implies every ground singlet, no global momentum/gap. [Kitaev24 two geometries](research/certified-Kitaev24-physical-first-spectrum/INDEPENDENT_AUDIT.md) transfers level-count/gap logic to exact physical gauge parity and characteristic polynomial root occupations: 2^24 each, unique flux-free Wilson change vs threefold four-vortex first excitation, distinct finite geometry degeneracies. Independent exact characteristic/Sturm and parity replays; finite only.
+
+## Cusp-targeted precision proposals generalize to four-electron Be (December 27)
+
+[Be158 exact audit](research/certified-Be-158-cusp-targeted-ECG/INDEPENDENT_AUDIT.md): Li-inspired pair/nuclear rank-one precision candidates transfer to Be's 128-term seed, with true ≥.021871060647 Ha improvement and matched equal-count mutation-only advantage ≥.008608938683 at158. Both gates pass; published nominal center still .019738 Ha lower. Independent literal 16 wedge terms and all candidate pool/control identities. Candidate search efficiency, not proof of exact cusp or spin ordering.

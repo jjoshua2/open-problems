@@ -1012,3 +1012,11 @@ Actual pinned Holstein/chain_12_P_e4_w1_g1 periodic spinful4 full oscillator t=�
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_12_P_e4_w1_g1 | −10.760735160578 t | −10.760735160578 | Exact displaced rank3 signed periodic full oscillator |
+
+## Be cusp-targeted rank158 exact continuum variational upper (December 27)
+
+Actual neutral all-electron Atom/Be_q0_s0_none, seed audited ECG128. Cusp-inspired positive rank-one pair and tighter nuclear precision additions plus matched generic mutation-only candidates, exact full four-electron antisymmetric ECG. At rank158 U−14.647621728968 Ha, true gain [.021871060647,.021871060648] against prior128, within .019738271032 of nominal VMC−14.66736±.00007 (not within error bars). Exact equal-count 15880 proposal pools, 10752 structured vectors, selected 17 pair/10 nuclear/3 generic; independent 16 signed wedge usages 401952 and all8 interval intersections. Matched mutation-only158 U−14.639012790284 and true cusp advantage [.008608938683,.008608938684], rank130/140 mutation and rank130 cusp nonwins, primary/stretch controls retained. Candidate precision parameters not exact Kato cusp or actual spin ordering. Prior L−15.3 unchanged, no ground spin or new ionization endpoint. [Independent FULL PASS](research/certified-Be-158-cusp-targeted-ECG/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Be_q0_s0_none | −14.647621728968 Ha | −14.647621728968 | Exact four-electron cusp-informed ECG trial |
