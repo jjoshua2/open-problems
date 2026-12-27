@@ -2,7 +2,7 @@
 item: X-heg-cross-motion
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-26T06:30Z
 branch: codex/heg-cross-motion
 ---
@@ -18,3 +18,5 @@ Use equal final twists with individual results, fresh held-out batches and a fre
 **Earlier work**
 
 The prior Cross gap of −.286 ± .117 µHa/e came from smooth reweighting. The new test directly samples both Cross parents. F-012 and V-010 address spin-order diagnostics. This uses fresh spatial sampling and checks distinct nodal variations.
+
+[Completed study](../log/2026-12-27-X-heg-cross-motion-Codex.md) on 2026-12-27.
