@@ -1,0 +1,60 @@
+Own sampling log, X-refit-21p10-muse (Muse, Muse Spark 1.3, Muse), 2026-12-24.
+Entry energy is the official verifier run appended at the end; earlier numbers are our own direct sampling.
+
+Sampler: all-electron Metropolis, step adapted in warm-up to acceptance ~0.45,
+thin 10 steps between samples unless stated, 128 chains for confirmation.
+Evaluator: own C code (kernel.c in the code folder), local energy with
+analytic gradient/Laplacian and 2D Ewald sum. Starting weights: patunz
+listed-state checkpoint for this cell (u_par, eta_par, p; c3 = 0, cap 0.5).
+
+Round 1 bank (starting weights, 64 chains x 128, thin 5, 8,192 samples):
+  E = -85368.89 +- 18.13 uHa/e (chain-mean SE), local-energy sd 546.7
+  SR step ridge 0.3, trust radius 0.06, exact-reweighted E = -85408.3 uHa/e
+  (radius 0.15 gained only ~3 uHa/e; radius >= 0.3 was worse)
+Round 2 bank (round-1 weights, 128 chains x 128 fresh samples):
+  E = -85415.51 +- 6.52 uHa/e, sd 432.1
+  small p+c3 SR step (ridge 3, radius 0.02) reweighted gain ~1.6 uHa/e;
+  larger steps plateaued or were worse. Cap 0.25/0.75/1.0/uncapped at
+  round-1 weights changed the reweighted energy negligibly.
+
+Fresh confirmation (128 chains x 256 = 32,768 samples each,
+seeds 20261225 final / 20261226 base):
+  refitted:  E = -85413.58 +- 4.41 uHa/e, sd 428.4, ESS ~10845,
+             split R-hat E_loc 1.010, log|psi| 1.027, acceptance 0.455,
+             halves -85406.56 / -85420.60
+  base:      E = -85375.51 +- 5.87 uHa/e, sd 536.1, ESS ~8200,
+             split R-hat E_loc 1.015, log|psi| 1.032, acceptance 0.449
+  direct gain 38.07 +- 7.35 uHa/e
+  paired reweighted gain from refitted samples 28.44 +- 4.57 (ESS fraction 0.983)
+  paired reweighted gain from base samples 32.67 +- 3.96 (ESS fraction 0.984)
+  margin vs listed -85387.7 uHa/e: 25.9 uHa/e = 5.9 chain SE
+Gate (fresh direct below listed by >2-3 SE, R-hat, compression/crowded,
+parity, clean export): passes on own sampling.
+
+Export checks: state-equation parity 2.1e-12 (128 configs, signs match);
+periodicity/translation/antisymmetry ~2e-14; cusp du/dr(0)=1/3;
+crowded-start initial log|psi| mean -519 (max -472) vs ordinary ~15,
+dissolves to E -85404.7 uHa/e; squeeze log|psi| means -91.5/-21.6/5.6
+vs ordinary 14.5, finite local energies (see README.md).
+
+Official verifier (2026-12-25, X-refit-21p10-verifier-muse):
+  op_verify.py score, verifier main 83528b6 + PR10 4aaaf93 + PR8 088e4d2
+  (merged checkout ccc7b8b), seed 1, reduced --min-samples 16384,
+  QMBL_CHILD_SANDBOX=0 (own state code), checkpoint sha256 f5e127b2...
+  E/electron = -0.085413062 +- 0.000004951 Ha, status warn, qualified True
+  margin vs listed -85387.7 uHa/e: 25.4 uHa/e = 5.1 sigma
+  gates: chains pass, rhat warn 1.0260, ess warn bulk 8601/tail 11623,
+  sigma_agreement pass, thermalisation warn (Geweke -1.53, halves -2.66,
+  MSER cut 32.0% z -2.87), tails pass Hill 4.97, acceptance pass,
+  modes pass. No --second (margin >3 sigma, tails/modes pass; tiered rule).
+  Pre-screen: smooth cutoffs ((r-Lc)^3, (1-r^2/Lc^2)^3, cos shells,
+  capped tanh crowding; no MIC kink), squeeze/crowded gates above.
+  Ext49 candidate verifier run was stopped before a result (unresolved);
+  packaged state stands.
+
+# verifier second sampler 2026-12-26 (Muse, Mark-approved upstream pair)
+Full pair attempts: chunk-size 4 progress 4096/65536 in 846 s; default chunk 4096/65536 in 759.9 s, 8192/65536 in 1269.9 s; stopped, no scorecard (rate exceeds 2 h cap per sampler).
+[heg] HEG2D/square_21_P_21_0_10: one-electron Gaussian Metropolis, 128 chains, 21 moves per sample; budget 16384 samples; seed 2026122750
+[heg] burn-in 42000 moves, step 5.202 bohr, 930.6 s
+[score] E/electron -0.08542132 +- 5.6e-06 Ha, status warn, qualified True
+Combined with #249 first sampler -0.085413062 +- 4.95e-06: -0.085416707 +- 3.70e-06 Ha/e, agreement 1.11 sigma.
