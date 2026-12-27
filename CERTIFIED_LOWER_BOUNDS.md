@@ -7982,3 +7982,11 @@ Actual fixed7+7 SC14 Γ cubic neutral continuum rs=.1/.2. Same complete P145/39 
 |---|---:|---:|---|---|
 | HEG3D/sc_14_P_7_7_0.1 | 748233/7000 Ha/e | 748233/500 | HEG3D-SC14-DILATED-Q-FESHBACH | ready; original full continuum lower, independent affine donor and infinite tail replay |
 | HEG3D/sc_14_P_7_7_0.2 | 1777/70 Ha/e | 1777/5 | HEG3D-SC14-DILATED-Q-FESHBACH | ready; original full continuum lower, independent affine donor and infinite tail replay |
+
+## HEG2D square26 rs.1 corrected full continuum density-donor Schur lower
+
+Actual square26 Γ periodic fixed13+13 neutral planar 1/r full continuum. **Mandatory erratum**: original author checker analytic m≥129 tail incorrectly used153 occupied pairs (N18) rather than325; invalid as written, explicitly retained superseded and never registered. Corrected exact full independent literal replay all6 rows, dynamically counted325 (156 same+169 opposite),92024 nonzero unique CAR children and556 fixed zeros, corrected selected tail .853956261956 and margin41.992220384869. N18 multiplier153 and SC14 91 checked valid both parts. Unique closed P K56, global Q≥57, nonzero children K≥58, weighted H1 form Schur (no claim HP∈L2), donated full affine floor from larger rs=.5 L8.67776, no noncommuting max. Exact L1145.36 total=14317/325 Ha/e, old1131.319878, +14.040122. Global Qfloor1145.362838489908 limits this proof, next1145.37 scoped nonwin. Donor rs1 small pass/20% gate nonwin. N18 .5 donor2 Q pole [.754320331111,.754320331112] below prior2.492766, proof nonwin only. Independent directed bare HF U1195.507502998409 total first dedicated, no correlated solve. Nominal FN-DMC1191.06±.26/ph-AFQMC1191.32±.26 not exact anchors, no MC agreement, phase or TDL claim. [Corrected independent FULL PASS](research/certified-HEG2D-square26-rs0.1-full-continuum-Schur/independent/README.md). Same 1655 active, 5590 histories.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_26_P_13_13_0.1 | 14317/325 Ha/e | 28634/25 | HEG2D-CLOSED-SHELL-DILATED-SCHUR | ready; original corrected full continuum H1 form lower, independently exact audited |
