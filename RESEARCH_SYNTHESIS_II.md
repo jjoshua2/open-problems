@@ -149,3 +149,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## Exact symmetry split rescues first-excitation rank proof in frustrated J1J2 .55 (December 27)
 
 [Independent FULL PASS](research/certified-J1J2-P16-j055-full-first-excitation/independent/INDEPENDENT_AUDIT.md): original joint199 rank2 positivity fails even weighted, split using commuting diagonal swap into A1 107/B1 92, independent exact full M0 count and rank1 lifts succeeds at same F64/256 precision. Unique ground A1 singlet and first B1 singlet, both k0; full gap .163513082233–.184151222860 J. Shows why complete spatial symmetry can rescue a certificate without increasing arithmetic scale. No claim about thermodynamic phase or actual crossing.
+
+## O-derived angular CI transfer to held-out fluorine (December 27)
+
+[Independent FULL PASS](research/certified-F-angular-CI-spin-projected-heldout/independent/README.md): fixed14 dictionary cap3 spatial substitution (2161 determinants vs full frozen-core parity25620), exact transferred seed and matched D U−99.498879650503, gain .774372073468 vs simple bare, .452626977226 vs simple same D and .077667491479 from transferred SP→D. No tuning, exact pure S1/2 trial mirror. Elementary saturated all-up lower−99 now proves S≤7/2. Nominal still .23468 stronger; scope matched bare gain, not previous record or actual ground spin.

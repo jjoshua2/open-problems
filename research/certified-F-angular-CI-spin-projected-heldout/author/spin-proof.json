@@ -1,0 +1,10 @@
+{
+  "rawNorm": "999999999999290567874821",
+  "rawPlusNorm": "330",
+  "projectedNorm": "74649599999947041175622636513280",
+  "projectedPlusNorm": "0",
+  "loweredNorm": "74649599999947041175622636513280",
+  "loweredWords": 2078,
+  "projectedWords": 2078,
+  "spinRaiseAfterLowering": "q exact"
+}

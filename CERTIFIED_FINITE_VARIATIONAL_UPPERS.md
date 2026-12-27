@@ -1273,3 +1273,11 @@ Exact explicit finite spin ground trial U−8.457923351394 physical J total at .
 |---|---:|---:|---|
 | J1J2/square_16_P_0.5 | -8457923351394/16000000000000 J/site | -33831693405576/1000000000000 | Exact finite explicit singlet Rayleigh trial |
 | J1J2/square_16_P_0.55 | -8377513082233/16000000000000 J/site | -33510052328932/1000000000000 | Exact finite explicit singlet Rayleigh trial |
+
+## Neutral F held-out angular CI pure doublet exact continuum upper (December 27)
+
+Actual Atom/F_q0_s1_none neutral 5↑4↓. Fixed14 spatial dictionary; complete spin-independent spatial occupation substitution cap3 from f²g²p_x²p_y²p_z, frozen core, fixed inherited O virtual exps (no tuning/core hole). Independent full frozen-core parity25620 census, cap2161 D/211 SP/1 bare, 27 exact simple and9 exact O-transfer bare radial controls. Simple bare−98.724507577034, SP−98.959905138889/D−99.046252673277; transfer bare−99.334842533871, SP−99.421212159024/D−99.498879650503. Exact pure S1/2 projection (A=S−S+, factorized polynomial) and direct mirrored Mz−1/2 trial yield same energy, only one catalog row. True gain [.774372073468,.774372073469] vs matched bare, matched D radial transfer [.452626977226,.452626977227], transferred D vs SP [.077667491479,.077667491480]; .05 primary PASS. Independently all8 continuum rows,320316 visits,300748 nonzero, exact seed grids and ladder. First dedicated F upper in checked registry, not proof of no prior worldwide upper. Nominal LapNet−99.733559 stronger by .234679349497 and Psiformer +2σ edge .234440349497 stronger. No actual ground spin/phase or record. [Independent FULL PASS](research/certified-F-angular-CI-spin-projected-heldout/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/F_q0_s1_none | −99.498879650503 Ha | −99.498879650503 | Exact pure S1/2 multizeta angular CI, bounded frozen-core spatial support |
