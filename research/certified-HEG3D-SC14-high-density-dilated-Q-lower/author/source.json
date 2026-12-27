@@ -1,0 +1,1103 @@
+{
+  "official": [
+    {
+      "path": "data/HEG3D/sc_14_P_7_7_0.1.json",
+      "pin": "b0954f254e7a557ed473c7134f29aceeba9357fe",
+      "live": "b0954f254e7a557ed473c7134f29aceeba9357fe",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.1,
+        "twist": "Gamma"
+      },
+      "N": 14,
+      "bc": "P",
+      "lattice": "sc",
+      "rows": [
+        {
+          "E": 1496.6011194,
+          "sigma": 0.0001,
+          "method": "CCSD",
+          "dof": 14
+        },
+        {
+          "E": 1496.5991194,
+          "sigma": 0.000196,
+          "method": "CCSDT",
+          "dof": 14
+        },
+        {
+          "E": 1496.63801941,
+          "sigma": null,
+          "method": "lmCCD",
+          "dof": 14
+        },
+        {
+          "E": 1496.60601941,
+          "sigma": null,
+          "method": "mCCD",
+          "dof": 14
+        },
+        {
+          "E": 1496.6020194,
+          "sigma": null,
+          "method": "CCD",
+          "dof": 14
+        },
+        {
+          "E": 1496.58701941,
+          "sigma": null,
+          "method": "rmCCD",
+          "dof": 14
+        },
+        {
+          "E": 1496.56601941,
+          "sigma": null,
+          "method": "rxmCCD",
+          "dof": 14
+        },
+        {
+          "E": 1496.6070194,
+          "sigma": null,
+          "method": "dRPA + SOSEX",
+          "dof": 14
+        },
+        {
+          "E": 1496.27001941,
+          "sigma": null,
+          "method": "dRPA",
+          "dof": 14
+        },
+        {
+          "E": 1496.6300194,
+          "sigma": null,
+          "method": "dRPA + SOSEX",
+          "dof": 14
+        },
+        {
+          "E": 1496.30401941,
+          "sigma": null,
+          "method": "dRPA",
+          "dof": 14
+        },
+        {
+          "E": 1496.60210067,
+          "sigma": null,
+          "method": "CCD",
+          "dof": 14
+        },
+        {
+          "E": 1497.01284124,
+          "sigma": 0.036534022,
+          "method": "VMC",
+          "dof": 14
+        }
+      ]
+    },
+    {
+      "path": "data/HEG3D/sc_14_P_7_7_0.2.json",
+      "pin": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+      "live": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.2,
+        "twist": "Gamma"
+      },
+      "N": 14,
+      "bc": "P",
+      "lattice": "sc",
+      "rows": [
+        {
+          "E": 355.73400599,
+          "sigma": null,
+          "method": "lmCCD",
+          "dof": 14
+        },
+        {
+          "E": 355.679005989,
+          "sigma": null,
+          "method": "mCCD",
+          "dof": 14
+        },
+        {
+          "E": 355.670005989,
+          "sigma": null,
+          "method": "CCD",
+          "dof": 14
+        },
+        {
+          "E": 355.641005989,
+          "sigma": null,
+          "method": "rmCCD",
+          "dof": 14
+        },
+        {
+          "E": 355.600005989,
+          "sigma": null,
+          "method": "rxmCCD",
+          "dof": 14
+        },
+        {
+          "E": 355.67800599,
+          "sigma": null,
+          "method": "dRPA + SOSEX",
+          "dof": 14
+        },
+        {
+          "E": 355.350005989,
+          "sigma": null,
+          "method": "dRPA",
+          "dof": 14
+        },
+        {
+          "E": 355.719005989,
+          "sigma": null,
+          "method": "dRPA + SOSEX",
+          "dof": 14
+        },
+        {
+          "E": 355.411005989,
+          "sigma": null,
+          "method": "dRPA",
+          "dof": 14
+        },
+        {
+          "E": 355.75437758,
+          "sigma": 0.0096814634,
+          "method": "VMC",
+          "dof": 14
+        }
+      ]
+    },
+    {
+      "path": "data/HEG3D/sc_14_P_7_7_0.5.json",
+      "pin": "149a74c455ba3b2acbc3035bfc09d1c4c64f1eec",
+      "live": "149a74c455ba3b2acbc3035bfc09d1c4c64f1eec",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.5,
+        "twist": "Gamma"
+      },
+      "N": 14,
+      "bc": "P",
+      "lattice": "sc",
+      "rows": [
+        {
+          "E": 47.77892,
+          "sigma": null,
+          "method": "CCD",
+          "dof": 14
+        },
+        {
+          "E": 47.77528,
+          "sigma": null,
+          "method": "DCD",
+          "dof": 14
+        },
+        {
+          "E": 47.77612,
+          "sigma": null,
+          "method": "TC-CCD",
+          "dof": 14
+        },
+        {
+          "E": 47.77416,
+          "sigma": null,
+          "method": "TC-DCD",
+          "dof": 14
+        },
+        {
+          "E": 47.782276,
+          "sigma": 0.00001,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": 47.780736,
+          "sigma": 0.00001,
+          "method": "FN-DMC",
+          "dof": 14
+        },
+        {
+          "E": 47.779566,
+          "sigma": 0.00006,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": 47.777576,
+          "sigma": 0.00006,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": 47.780206,
+          "sigma": 0.00007,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": 47.778896,
+          "sigma": 0.00006,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": 47.771616,
+          "sigma": 0.0003,
+          "method": "FCIQMC",
+          "dof": 14
+        },
+        {
+          "E": 47.772616,
+          "sigma": 0.0007,
+          "method": "FCIQMC",
+          "dof": 14
+        },
+        {
+          "E": 47.793074,
+          "sigma": 9.94e-7,
+          "method": "MP2",
+          "dof": 14
+        },
+        {
+          "E": 47.778816,
+          "sigma": 0.0001,
+          "method": "CCSD",
+          "dof": 14
+        },
+        {
+          "E": 47.772016,
+          "sigma": 0.000196,
+          "method": "CCSDT",
+          "dof": 14
+        },
+        {
+          "E": 47.775416,
+          "sigma": 0.0006,
+          "method": "ph-AFQMC",
+          "dof": 14
+        },
+        {
+          "E": 47.780016,
+          "sigma": 0.0000602,
+          "method": "CCSD",
+          "dof": 14
+        },
+        {
+          "E": 47.773946,
+          "sigma": 0.00007,
+          "method": "CCSDT",
+          "dof": 14
+        },
+        {
+          "E": 47.773866,
+          "sigma": 0.0000798,
+          "method": "CCSDTQ",
+          "dof": 14
+        },
+        {
+          "E": 47.773816,
+          "sigma": 0.0002,
+          "method": "CCSDTQ5",
+          "dof": 14
+        },
+        {
+          "E": 47.773846,
+          "sigma": 0.0000896,
+          "method": "FCIQMC",
+          "dof": 14
+        },
+        {
+          "E": 47.780036,
+          "sigma": 0.00007,
+          "method": "CCSD",
+          "dof": 14
+        },
+        {
+          "E": 47.896516,
+          "sigma": null,
+          "method": "lmCCD",
+          "dof": 14
+        },
+        {
+          "E": 47.799516,
+          "sigma": null,
+          "method": "mCCD",
+          "dof": 14
+        },
+        {
+          "E": 47.780516,
+          "sigma": null,
+          "method": "CCD",
+          "dof": 14
+        },
+        {
+          "E": 47.717516,
+          "sigma": null,
+          "method": "rmCCD",
+          "dof": 14
+        },
+        {
+          "E": 47.610516,
+          "sigma": null,
+          "method": "rxmCCD",
+          "dof": 14
+        },
+        {
+          "E": 47.791516,
+          "sigma": null,
+          "method": "dRPA + SOSEX",
+          "dof": 14
+        },
+        {
+          "E": 47.482516,
+          "sigma": null,
+          "method": "dRPA",
+          "dof": 14
+        },
+        {
+          "E": 47.866516,
+          "sigma": null,
+          "method": "dRPA + SOSEX",
+          "dof": 14
+        },
+        {
+          "E": 47.599516,
+          "sigma": null,
+          "method": "dRPA",
+          "dof": 14
+        },
+        {
+          "E": 47.773716,
+          "sigma": 0.000196,
+          "method": "Transcorrelated FCIQMC",
+          "dof": 14
+        },
+        {
+          "E": 47.78067412438616,
+          "sigma": null,
+          "method": "CCD",
+          "dof": 14
+        }
+      ]
+    },
+    {
+      "path": "data/HEG3D/sc_14_P_7_7_1.json",
+      "pin": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+      "live": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 1,
+        "twist": "Gamma"
+      },
+      "N": 14,
+      "bc": "P",
+      "lattice": "sc",
+      "rows": [
+        {
+          "E": 7.965384,
+          "sigma": 0.000063,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": 7.96551,
+          "sigma": 0.00007,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": 7.96824,
+          "sigma": 0.00007,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": 7.96565,
+          "sigma": 0.00007,
+          "method": "FN-DMC",
+          "dof": 14
+        },
+        {
+          "E": 7.965538,
+          "sigma": 0.000084,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": 7.96621,
+          "sigma": 0.00002,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": 7.96622,
+          "sigma": 0.00006,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": 7.96571,
+          "sigma": 0.00005,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": 7.96570000001,
+          "sigma": 0.00007,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": 7.96391,
+          "sigma": 0.00002,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": 7.96391,
+          "sigma": 0.0000196,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": 7.9765,
+          "sigma": null,
+          "method": "CCD",
+          "dof": 14
+        },
+        {
+          "E": 7.96726,
+          "sigma": null,
+          "method": "DCD",
+          "dof": 14
+        },
+        {
+          "E": 7.96474,
+          "sigma": null,
+          "method": "TC-CCD",
+          "dof": 14
+        },
+        {
+          "E": 7.96026,
+          "sigma": null,
+          "method": "TC-DCD",
+          "dof": 14
+        },
+        {
+          "E": 7.966076,
+          "sigma": 0.0001,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": 7.966076,
+          "sigma": 0.0001,
+          "method": "FN-DMC",
+          "dof": 14
+        },
+        {
+          "E": 7.965796,
+          "sigma": 0.00003,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": 7.964656,
+          "sigma": 0.00003,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": 7.966376,
+          "sigma": 0.00003,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": 7.965896,
+          "sigma": 0.00003,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": 7.958976,
+          "sigma": 0.0004,
+          "method": "FCIQMC",
+          "dof": 14
+        },
+        {
+          "E": 7.959876,
+          "sigma": 0.0004,
+          "method": "FCIQMC",
+          "dof": 14
+        },
+        {
+          "E": 7.992138,
+          "sigma": 0.00000196,
+          "method": "MP2",
+          "dof": 14
+        },
+        {
+          "E": 7.975976,
+          "sigma": 0.000294,
+          "method": "CCSD",
+          "dof": 14
+        },
+        {
+          "E": 7.959776,
+          "sigma": 0.000294,
+          "method": "CCSDT",
+          "dof": 14
+        },
+        {
+          "E": 7.961676,
+          "sigma": 0.0008,
+          "method": "ph-AFQMC",
+          "dof": 14
+        },
+        {
+          "E": 7.976976,
+          "sigma": 0.0000896,
+          "method": "CCSD",
+          "dof": 14
+        },
+        {
+          "E": 7.960776,
+          "sigma": 0.000196,
+          "method": "CCSDT",
+          "dof": 14
+        },
+        {
+          "E": 7.960376,
+          "sigma": 0.000196,
+          "method": "CCSDTQ",
+          "dof": 14
+        },
+        {
+          "E": 7.960376,
+          "sigma": 0.0002,
+          "method": "CCSDTQ5",
+          "dof": 14
+        },
+        {
+          "E": 7.960176,
+          "sigma": 0.000196,
+          "method": "FCIQMC",
+          "dof": 14
+        },
+        {
+          "E": 8.128476,
+          "sigma": null,
+          "method": "lmCCD",
+          "dof": 14
+        },
+        {
+          "E": 8.007476,
+          "sigma": null,
+          "method": "mCCD",
+          "dof": 14
+        },
+        {
+          "E": 7.977476,
+          "sigma": null,
+          "method": "CCD",
+          "dof": 14
+        },
+        {
+          "E": 7.878476,
+          "sigma": null,
+          "method": "rmCCD",
+          "dof": 14
+        },
+        {
+          "E": 7.650476,
+          "sigma": null,
+          "method": "rxmCCD",
+          "dof": 14
+        },
+        {
+          "E": 7.982476,
+          "sigma": null,
+          "method": "dRPA + SOSEX",
+          "dof": 14
+        },
+        {
+          "E": 7.697476,
+          "sigma": null,
+          "method": "dRPA",
+          "dof": 14
+        },
+        {
+          "E": 8.085476,
+          "sigma": null,
+          "method": "dRPA + SOSEX",
+          "dof": 14
+        },
+        {
+          "E": 7.862476,
+          "sigma": null,
+          "method": "dRPA",
+          "dof": 14
+        },
+        {
+          "E": 7.960576,
+          "sigma": 0.000196,
+          "method": "Transcorrelated FCIQMC",
+          "dof": 14
+        }
+      ]
+    },
+    {
+      "path": "data/HEG3D/sc_14_P_7_7_2.json",
+      "pin": "52b1cd27e4ae0f99410365b7831873328eb585d9",
+      "live": "52b1cd27e4ae0f99410365b7831873328eb585d9",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 2,
+        "twist": "Gamma"
+      },
+      "N": 14,
+      "bc": "P",
+      "lattice": "sc",
+      "rows": [
+        {
+          "E": -0.116662,
+          "sigma": 0.000035,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": -0.116634,
+          "sigma": 0.000035,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": -0.114856,
+          "sigma": 0.000035,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": -0.11655,
+          "sigma": 0.00007,
+          "method": "FN-DMC",
+          "dof": 14
+        },
+        {
+          "E": -0.117474,
+          "sigma": 0.000014,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": -0.116131,
+          "sigma": 0.000006,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": -0.11614,
+          "sigma": 0.00001,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": -0.116588,
+          "sigma": 0.000006,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": -0.11659,
+          "sigma": 0.00002,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": -0.117827,
+          "sigma": 0.000005,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": -0.11783,
+          "sigma": 0.00001,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": -0.08722,
+          "sigma": null,
+          "method": "CCD",
+          "dof": 14
+        },
+        {
+          "E": -0.10472,
+          "sigma": null,
+          "method": "DCD",
+          "dof": 14
+        },
+        {
+          "E": -0.09898,
+          "sigma": null,
+          "method": "TC-CCD",
+          "dof": 14
+        },
+        {
+          "E": -0.112,
+          "sigma": null,
+          "method": "TC-DCD",
+          "dof": 14
+        },
+        {
+          "E": -0.114455,
+          "sigma": 0.003,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": -0.115955,
+          "sigma": 0.0003,
+          "method": "FN-DMC",
+          "dof": 14
+        },
+        {
+          "E": -0.116265,
+          "sigma": 0.00001,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": -0.117985,
+          "sigma": 0.00001,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": -0.115875,
+          "sigma": 0.00001,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": -0.116215,
+          "sigma": 0.00001,
+          "method": "VMC",
+          "dof": 14
+        },
+        {
+          "E": -0.122155,
+          "sigma": 0.0004,
+          "method": "FCIQMC",
+          "dof": 14
+        },
+        {
+          "E": -0.121455,
+          "sigma": 0.001,
+          "method": "FCIQMC",
+          "dof": 14
+        },
+        {
+          "E": -0.076403,
+          "sigma": 0.00000196,
+          "method": "MP2",
+          "dof": 14
+        },
+        {
+          "E": -0.086855,
+          "sigma": 0.0001,
+          "method": "CCSD",
+          "dof": 14
+        },
+        {
+          "E": -0.112855,
+          "sigma": 0.000406,
+          "method": "CCSDT",
+          "dof": 14
+        },
+        {
+          "E": -0.119455,
+          "sigma": 0.0009,
+          "method": "ph-AFQMC",
+          "dof": 14
+        },
+        {
+          "E": -0.087055,
+          "sigma": 0.000994,
+          "method": "CCSD",
+          "dof": 14
+        },
+        {
+          "E": -0.118155,
+          "sigma": 0.000994,
+          "method": "CCSDT",
+          "dof": 14
+        },
+        {
+          "E": -0.120655,
+          "sigma": 0.000994,
+          "method": "CCSDTQ",
+          "dof": 14
+        },
+        {
+          "E": -0.120855,
+          "sigma": 0.000994,
+          "method": "CCSDTQ5",
+          "dof": 14
+        },
+        {
+          "E": 0.072545,
+          "sigma": null,
+          "method": "lmCCD",
+          "dof": 14
+        },
+        {
+          "E": -0.086455,
+          "sigma": null,
+          "method": "CCD",
+          "dof": 14
+        },
+        {
+          "E": -0.214455,
+          "sigma": null,
+          "method": "rmCCD",
+          "dof": 14
+        },
+        {
+          "E": -0.670455,
+          "sigma": null,
+          "method": "rxmCCD",
+          "dof": 14
+        },
+        {
+          "E": -0.100455,
+          "sigma": null,
+          "method": "dRPA + SOSEX",
+          "dof": 14
+        },
+        {
+          "E": -0.350455,
+          "sigma": null,
+          "method": "dRPA",
+          "dof": 14
+        },
+        {
+          "E": 0.021545,
+          "sigma": null,
+          "method": "dRPA + SOSEX",
+          "dof": 14
+        },
+        {
+          "E": -0.151455,
+          "sigma": null,
+          "method": "dRPA",
+          "dof": 14
+        },
+        {
+          "E": -0.121455,
+          "sigma": 0.000294,
+          "method": "Transcorrelated FCIQMC",
+          "dof": 14
+        }
+      ]
+    }
+  ],
+  "prior": {
+    "sha": "2c321b7a10cdd4df5da9cd840a71f4bee50037f0",
+    "rows": [
+      "HEG3D/sc_14_P_7_7_0.1,1496433/14000,1496433/1000,106.888071428571,1496.433,14,HEG3D-SC14-FULL-FESHBACH,\"ready; original full continuum lower, independent high-density transfer and infinite tail\",SC14 rs.1 full continuum all-momentum Feshbach lower,7943,7,e78ce40ecd1e4277270f37c0d2232ab04e66b2a0,https://github.com/jjoshua2/open-problems/blob/5c12acf28e87372f67e4fa17dcadc73f6fe521d2/CERTIFIED_LOWER_BOUNDS.md#L7943",
+      "HEG3D/sc_14_P_7_7_0.2,71061/2800,71061/200,25.378928571428,355.305,14,HEG3D-SC14-FULL-FESHBACH,\"ready; original full continuum lower, independent high-density transfer and infinite tail\",SC14 rs.2 full continuum all-momentum Feshbach lower,7951,7,e78ce40ecd1e4277270f37c0d2232ab04e66b2a0,https://github.com/jjoshua2/open-problems/blob/5c12acf28e87372f67e4fa17dcadc73f6fe521d2/CERTIFIED_LOWER_BOUNDS.md#L7951",
+      "HEG3D/sc_14_P_7_7_0.5,23/7,46,3.285714285714,46,14,HEG3D-SC14-FULL-FESHBACH,\"ready; original full continuum lower, independently audited finite Schur and infinite transfer tail\",SC14 rs.5 full continuum all-momentum Feshbach lower,7935,7,e78ce40ecd1e4277270f37c0d2232ab04e66b2a0,https://github.com/jjoshua2/open-problems/blob/5c12acf28e87372f67e4fa17dcadc73f6fe521d2/CERTIFIED_LOWER_BOUNDS.md#L7935",
+      "HEG3D/sc_14_P_7_7_1,507549/1000000,3552843/500000,0.507549,7.105686,14,HEG3D-SIGNED-Q0-CAR,\"ready, stronger rigorous finite lower floor; independent replay\",Finite zero-mode Parseval refinement of signed HEG (2026-12-25 UTC),5616,6,e78ce40ecd1e4277270f37c0d2232ab04e66b2a0,https://github.com/jjoshua2/open-problems/blob/5c12acf28e87372f67e4fa17dcadc73f6fe521d2/CERTIFIED_LOWER_BOUNDS.md#L5616",
+      "HEG3D/sc_14_P_7_7_2,-57429/1000000,-402003/500000,-0.057429,-0.804006,14,HEG3D-SC-OPT-CHARGE,ready; exact optimized positive mixture,Dec 24: direct finite-cell optimization of radial charge weights,1787,4,e78ce40ecd1e4277270f37c0d2232ab04e66b2a0,https://github.com/jjoshua2/open-problems/blob/5c12acf28e87372f67e4fa17dcadc73f6fe521d2/CERTIFIED_LOWER_BOUNDS.md#L1787"
+    ]
+  },
+  "source1": {
+    "pin": "b0954f254e7a557ed473c7134f29aceeba9357fe",
+    "live": "b0954f254e7a557ed473c7134f29aceeba9357fe",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.1,
+      "twist": "Gamma"
+    },
+    "rows": [
+      {
+        "E": 1496.6011194,
+        "sigma": 0.0001,
+        "method": "CCSD",
+        "dof": 14
+      },
+      {
+        "E": 1496.5991194,
+        "sigma": 0.000196,
+        "method": "CCSDT",
+        "dof": 14
+      },
+      {
+        "E": 1496.63801941,
+        "sigma": null,
+        "method": "lmCCD",
+        "dof": 14
+      },
+      {
+        "E": 1496.60601941,
+        "sigma": null,
+        "method": "mCCD",
+        "dof": 14
+      },
+      {
+        "E": 1496.6020194,
+        "sigma": null,
+        "method": "CCD",
+        "dof": 14
+      },
+      {
+        "E": 1496.58701941,
+        "sigma": null,
+        "method": "rmCCD",
+        "dof": 14
+      },
+      {
+        "E": 1496.56601941,
+        "sigma": null,
+        "method": "rxmCCD",
+        "dof": 14
+      },
+      {
+        "E": 1496.6070194,
+        "sigma": null,
+        "method": "dRPA + SOSEX",
+        "dof": 14
+      },
+      {
+        "E": 1496.27001941,
+        "sigma": null,
+        "method": "dRPA",
+        "dof": 14
+      },
+      {
+        "E": 1496.6300194,
+        "sigma": null,
+        "method": "dRPA + SOSEX",
+        "dof": 14
+      },
+      {
+        "E": 1496.30401941,
+        "sigma": null,
+        "method": "dRPA",
+        "dof": 14
+      },
+      {
+        "E": 1496.60210067,
+        "sigma": null,
+        "method": "CCD",
+        "dof": 14
+      },
+      {
+        "E": 1497.01284124,
+        "sigma": 0.036534022,
+        "method": "VMC",
+        "dof": 14
+      }
+    ],
+    "lower": [
+      "HEG3D/sc_14_P_7_7_0.1,106037579/1000000,742263053/500000,106.037579,1484.526106,14,HEG3D-SIGNED-Q0-CAR,\"ready, stronger rigorous finite lower floor; independent replay\",Finite zero-mode Parseval refinement of signed HEG (2026-12-25 UTC),5609,6,2ba1a403305334e581f6d40d45dbc16ae8e71100,https://github.com/jjoshua2/open-problems/blob/bdb7edd1d34ff05a016d87f1a07ec46947512d80/CERTIFIED_LOWER_BOUNDS.md#L5609"
+    ],
+    "upper": []
+  },
+  "source2": {
+    "pin": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+    "live": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.2,
+      "twist": "Gamma"
+    },
+    "rows": [
+      {
+        "E": 355.73400599,
+        "sigma": null,
+        "method": "lmCCD",
+        "dof": 14
+      },
+      {
+        "E": 355.679005989,
+        "sigma": null,
+        "method": "mCCD",
+        "dof": 14
+      },
+      {
+        "E": 355.670005989,
+        "sigma": null,
+        "method": "CCD",
+        "dof": 14
+      },
+      {
+        "E": 355.641005989,
+        "sigma": null,
+        "method": "rmCCD",
+        "dof": 14
+      },
+      {
+        "E": 355.600005989,
+        "sigma": null,
+        "method": "rxmCCD",
+        "dof": 14
+      },
+      {
+        "E": 355.67800599,
+        "sigma": null,
+        "method": "dRPA + SOSEX",
+        "dof": 14
+      },
+      {
+        "E": 355.350005989,
+        "sigma": null,
+        "method": "dRPA",
+        "dof": 14
+      },
+      {
+        "E": 355.719005989,
+        "sigma": null,
+        "method": "dRPA + SOSEX",
+        "dof": 14
+      },
+      {
+        "E": 355.411005989,
+        "sigma": null,
+        "method": "dRPA",
+        "dof": 14
+      },
+      {
+        "E": 355.75437758,
+        "sigma": 0.0096814634,
+        "method": "VMC",
+        "dof": 14
+      }
+    ],
+    "lower": [
+      "HEG3D/sc_14_P_7_7_0.2,24995967/1000000,174971769/500000,24.995967,349.943538,14,HEG3D-SIGNED-Q0-CAR,\"ready, stronger rigorous finite lower floor; independent replay\",Finite zero-mode Parseval refinement of signed HEG (2026-12-25 UTC),5610,6,b86a1c6dfc1191d9265c5c2457372c316be068f3,https://github.com/jjoshua2/open-problems/blob/4c05a0d65bffdc76f1a865aaf5294b02c73d156c/CERTIFIED_LOWER_BOUNDS.md#L5610"
+    ],
+    "lowerCSV": "1d77dcaf1ee5e6dd1dbb03e032a0900fceb3d209",
+    "upper": []
+  },
+  "selectedAuthor": "aa5fb07475d1eb9643614a4c9a686569839e1408",
+  "base1": "87177ec666d57c060909def772a5b7b538ac4856",
+  "base2": "06457b93d0d482497f76037d6b7f811e55f566d8",
+  "upperRegister": {
+    "sha": "04f1bcf5fa1d6c8ef5ecc4fd57cd048e4b0c9315",
+    "rows": [
+      "| HEG3D/sc_14_P_7_7_0.1 | 1497265019414522/14000000000000 Ha/e | 1497.265019414522 Ha total | Directed exact bare plane-wave HF | First dedicated upper; nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-full-continuum-Feshbach-lower/independent/README.md) |",
+      "| HEG3D/sc_14_P_7_7_0.2 | 356313005993245/14000000000000 Ha/e | 356.313005993245 Ha total | Directed exact bare plane-wave HF | First dedicated upper; nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.2-full-continuum-Feshbach-lower/independent/README.md) |"
+    ]
+  }
+}

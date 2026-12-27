@@ -1,0 +1,5 @@
+# SC14 two heldout high-density affine Q bounds
+
+Actual fixed7+7 SC14 Γ cubic neutral continuum rs=.1/.2. Same complete P145/39 momentum sectors, all48 cubic symmetries, literal finite CAR/absolute Gram preserving cross terms and complete infinite tail. Exact affine density dilation H(r)≥aK+b from independently registered larger-rs donor; old rs=.5 L46 control, not recent47.015, rs1 L7.105686 and selected rs2 L−.804006. Noncircular, one donor entire proof, no pointwise max. All40 exact rows; .1 gate1496.461 donor .5/1 nonwins, rs2 passes, L1496.466 min+.000325447850, next1496.467 scoped fail; .2 gate355.333 .5 nonwin, rs1/2 pass, L355.400 min+.009344931118, next355.410 scoped fail. New exact total lower gains .033/.095 (> .028 material gate), native per-e +.002357142857/.006785714286; HF U1497.265019414522/356.313005993245 unchanged. Neither exact interval within reported MC uncertainty; no nominal record, truncation, P0 assumption, phase/TDL or optimal donor claim.
+
+[Author](author/README.md) · [Independent audit](independent/README.md) · [Prior dilation](../certified-HEG3D-SC14-rs0.5-density-dilated-Q-lower).

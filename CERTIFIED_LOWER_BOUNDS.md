@@ -7973,3 +7973,12 @@ Actual HeH+ R=1829/1250 bohr, fixed opposite spin1+1 full continuum, charges2 an
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Molecule/HHe-R1.4632_q1_s0_none | -3211448851273/2000000000000 Ha/e | -3211448851273/1000000000000 | HHE-RECENTERED-INVERSE-DISTANCE | ready; original full continuum lower, independent exact asymmetric moment and projector replay |
+
+## SC14 .1/.2 affine density-dilated full continuum Feshbach lower
+
+Actual fixed7+7 SC14 Γ cubic neutral continuum rs=.1/.2. Same complete P145/39 momentum sectors, all48 cubic symmetries, literal finite CAR/absolute Gram preserving cross terms and complete infinite tail. Exact affine density dilation H(r)≥aK+b from independently registered larger-rs donor; old rs=.5 L46 control, not recent47.015, rs1 L7.105686 and selected rs2 L−.804006. Noncircular, one donor entire proof, no pointwise max. All40 exact rows; .1 gate1496.461 donor .5/1 nonwins, rs2 passes, L1496.466 min+.000325447850, next1496.467 scoped fail; .2 gate355.333 .5 nonwin, rs1/2 pass, L355.400 min+.009344931118, next355.410 scoped fail. New exact total lower gains .033/.095 (> .028 material gate), native per-e +.002357142857/.006785714286; HF U1497.265019414522/356.313005993245 unchanged. Neither exact interval within reported MC uncertainty; no nominal record, truncation, P0 assumption, phase/TDL or optimal donor claim. [Independent FULL PASS](research/certified-HEG3D-SC14-high-density-dilated-Q-lower/independent/README.md). Same 1655 active, 5589 histories.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_14_P_7_7_0.1 | 748233/7000 Ha/e | 748233/500 | HEG3D-SC14-DILATED-Q-FESHBACH | ready; original full continuum lower, independent affine donor and infinite tail replay |
+| HEG3D/sc_14_P_7_7_0.2 | 1777/70 Ha/e | 1777/5 | HEG3D-SC14-DILATED-Q-FESHBACH | ready; original full continuum lower, independent affine donor and infinite tail replay |
