@@ -1,0 +1,12 @@
+{
+  "author": "ec8b1d218843ba3e2a1b09d440adfcb3ff7e5fd2",
+  "status": "independent FULL PASS",
+  "files": {
+    "README": "4bfc701a693ba5a823c24d49a5b51c36a5fbf8d1",
+    "checker": "212cdab917736129d1a01b8741f4cc0bd2842e7f",
+    "heldout": "0df82be53736381e5ac76edb17143e98acadcd95",
+    "primary": "2ba0ff74f62760aa42dd06326391882509aff347",
+    "source": "971479f812a4936d9c4bd6b66bbf8ff5b61ed62d"
+  },
+  "selectedUpper": "1496.650484861090"
+}

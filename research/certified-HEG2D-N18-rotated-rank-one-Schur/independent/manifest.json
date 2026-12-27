@@ -1,0 +1,10 @@
+{
+  "author": "241f0d64bbe4c13614aa49b40305ad0fe0305a70",
+  "status": "independent FULL PASS",
+  "files": {
+    "checker": "863480d7f6baa6b2b769cad577f8fb83dba6a9b4",
+    "rows": "f50cd535a17a7f8deacc64837af04d81fcb50771",
+    "source": "c78c6da10a22f329d2f2b82e9c2cf58147e97d0b",
+    "audit": "e2ada5c7def9ba47e67f23cba80fa461f9ce87b4"
+  }
+}

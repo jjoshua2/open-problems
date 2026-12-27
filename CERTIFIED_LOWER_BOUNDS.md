@@ -8065,3 +8065,11 @@ Actual fixed 1+1 full continuum R=1829/1250, nuclear+2500/1829. Fixed H2 frame t
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Molecule/HHe-R1.4632_q1_s0_none | -3158207030903/2000000000000 Ha/e | -3158207030903/1000000000000 | HHE-RANK2-MATRIX-INVERSE-DISTANCE | ready; original full continuum lower, independent exact asymmetric moment and Loewner projector proof |
+
+## Planar N18 rs.1 rotated rank-one weighted residual continuum lower
+
+Actual fixed9+9 periodic Γ, same donor rs2 L−6.618204, nonzero momentum floor729.828570485166. Named 69-vector v (HF+32 K28 doubles+36 K30 opposite-spin transfer), eliminate negative HF coefficient on v⊥ by exact weighted Cauchy, γ≥.998695481130. Positive  H1 form, full weighted residual distinct rank≤2 finite exact map, higher rank finite disjoint missing-HF orbital keys, far disjoint retained16-lower-orbital keys, dynamic153 pairs each column, R20/infinite shell integral all exact. Selected margin+.018091811381 normalized, L721.69 total +.20 vs721.49, exact U722.497440170394 unchanged; global/partial/R10 nonwins. Nominal FN-DMC722.34±.18 still .65 above L, no 2σ/phase claim. [Independent FULL PASS](research/certified-HEG2D-N18-rotated-rank-one-Schur/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_18_P_9_9_0.1 | 72169/1800 Ha/e | 72169/100 | HEG2D-ROTATED-RANK-ONE-SCHUR | ready; original full continuum weighted H1 residual and rotated complement, independently exact audited |

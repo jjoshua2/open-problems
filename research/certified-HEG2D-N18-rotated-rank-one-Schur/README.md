@@ -1,0 +1,3 @@
+# Planar N18 rotated rank-one full continuum Schur lower
+
+[Author](author/README.md), [independent FULL PASS](independent/README.md). Actual rs.1 fixed9+9, donor rs2. Finite 69-coefficient smooth v rotates away single negative affine donor mode, weighted diagonal form coercivity γ and complete residual cross (H1 form, not Hv in L2), distinct finite rank≤2, exact missing-HF orbital class and far retained-low-orbital class. Dynamic153 pair, R20 with exact infinite tail. L721.69 total vs721.49, U722.497440170394 unchanged. Global/root-only and R10 nonwins, no general failure, nominal722.34±.18 gap .65/no MC agreement.

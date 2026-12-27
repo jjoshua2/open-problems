@@ -1,0 +1,3 @@
+# Actual SC14 exact orbit-folded residual CI selection
+
+[Author](author/README.md), [independent FULL PASS](independent/README.md). Exact signed orbit fold over 72 parents/37988 target orbits and 185 null orbit IDs, 3,412,425 nonzero raw target masks, 144 valid-zero masks, not complete null-mask count. Independent heldout raw 22512 exact incl270 null cancellations. Same whole1200 target selection, min kinetic gap4 so ordinary/Jacobi equal; 4245 explicit support/96 orbits all four exact contractions. U1496.650484861090 total vs1496.650624375137; strict nonmaterial .000139514047, both gates fail, L1496.466 unchanged. Method avoids previous 1.5M unpartitioned map cap; counts not elapsed speed. No phase/record.

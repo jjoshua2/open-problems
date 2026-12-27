@@ -1,0 +1,68 @@
+{
+  "official": [
+    {
+      "path": "data/HEG2D/square_18_P_9_9_0.1.json",
+      "pin": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+      "live": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 0.1,
+        "twist": "Gamma"
+      },
+      "N": 18,
+      "bc": "P",
+      "rows": [
+        {
+          "E": 722.52,
+          "sigma": 0.36,
+          "method": "ph-AFQMC",
+          "dof": 18
+        },
+        {
+          "E": 722.34,
+          "sigma": 0.18,
+          "method": "FN-DMC",
+          "dof": 18
+        }
+      ]
+    },
+    {
+      "path": "data/HEG2D/square_18_P_9_9_2.json",
+      "pin": "4515097b80019c6b5c919581b0c463dadee2099c",
+      "live": "4515097b80019c6b5c919581b0c463dadee2099c",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 2,
+        "twist": "Gamma"
+      },
+      "N": 18,
+      "bc": "P",
+      "rows": [
+        {
+          "E": -4.851,
+          "sigma": 0.0018,
+          "method": "ph-AFQMC",
+          "dof": 18
+        },
+        {
+          "E": -4.8906,
+          "sigma": 0.0018,
+          "method": "FN-DMC",
+          "dof": 18
+        }
+      ]
+    }
+  ],
+  "active": {
+    "sha": "bff64106655e765174ac8ad57c45ba29ae8f4af2",
+    "rows": [
+      "HEG2D/square_18_P_9_9_0.1,72149/1800,72149/100,40.082777777777,721.49,18,HEG2D-N18-SIGNED-K28-SCHUR,\"ready; original full continuum lower, independently exact signed Gram and H1 tail audited\",Planar N18 rs.1 signed P0 K28 complete continuum Schur lower,8034,6,b74c1d0e7fc0d6d2f7e89a7ae495cea4c9f7f3ee,https://github.com/jjoshua2/open-problems/blob/4c4c2fe8567d6822d496bf7dad4acfe3d9ba1e0c/CERTIFIED_LOWER_BOUNDS.md#L8034",
+      "HEG2D/square_18_P_9_9_2,-183839/500000,-1654551/250000,-0.367678,-6.618204,18,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2014,4,b74c1d0e7fc0d6d2f7e89a7ae495cea4c9f7f3ee,https://github.com/jjoshua2/open-problems/blob/4c4c2fe8567d6822d496bf7dad4acfe3d9ba1e0c/CERTIFIED_LOWER_BOUNDS.md#L2014"
+    ]
+  },
+  "prior": "018d44aafe32ca6ce514e7fbb8ef40652dd155bd",
+  "priorPlanar": "906fa991c995f6121ca6b5e2cd05d1f460f411fb",
+  "Ewald": "65130eb4df234ff436ee130f9de4fcf60a24be66"
+}

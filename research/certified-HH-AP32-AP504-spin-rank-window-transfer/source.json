@@ -1,0 +1,227 @@
+{
+  "sources": [
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228",
+      "sha": "16a488ec93aab7b0c869267e8db75bddf68f91af",
+      "pin": "16a488ec93aab7b0c869267e8db75bddf68f91af",
+      "data": {
+        "model": "HubbardHolstein",
+        "lattice": "chain",
+        "n_sites": 32,
+        "boundary": "A",
+        "params": {
+          "t": 1,
+          "U": 1,
+          "w": 5,
+          "g": 3.16227766017,
+          "spinless": false,
+          "N_up": 16,
+          "N_dn": 16
+        },
+        "instance_id": "HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228",
+        "rows": [
+          {
+            "energy": -126.24,
+            "sigma": null,
+            "energy_variance": null,
+            "dof": 32,
+            "einf": null,
+            "v_score": null,
+            "method": "DMET",
+            "ansatz": null,
+            "method_detail": "2-site impurity cluster, exact-diagonalization solver, phonon cutoff 8",
+            "method_as_published": "DMET (2-site cluster), 8 phonons",
+            "family": "other",
+            "bound_type": "approximate",
+            "bound_type_reason": "built on a fixed approximation (RPA, MP2, channel-truncated CC, or a transcorrelated Hamiltonian with its three-body term dropped); error of unknown sign (RULES.md 4; assigned during source reading)",
+            "reference": "Sandhoefer & Chan, Density matrix embedding theory for interacting electron-phonon systems, Phys. Rev. B 94, 085115 (2016), doi:10.1103/PhysRevB.94.085115, arXiv:1602.04195",
+            "peer_reviewed": true,
+            "source": "sweep-allresults-2026-11-26",
+            "provenance": "primary",
+            "verified": {
+              "checked_on": "2026-11-26",
+              "method": "source text of arXiv:1602.04195 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; first reading (2026-11-16), full reading of the paper and of Ref. 22 (2026-11-25)",
+              "reported_as": "-3.945",
+              "note": "Table I, ω = 5, λ = 4, U = 1, column DMET Energy (32) (line 260); version read: the journal text (PRB 94, 085115, same Table I) and the arXiv text (sources/1602.04195.txt), 2026-11-25 | Eq. (1), lines 44-50: H = sum_<ij>,s t c+_is c_js + U sum n_i,up n_i,dn + w0 sum a+_i a_i + g sum n_i (a+_i + a_i), coupling to n_i, no zero-point term; lambda = 2 g^2 / w0 and all units t = 1 (line 190), so g = sqrt(lambda w0 / 2). Table I (lines 247-266): energies per site, phmax = 8; DMRG with open, DMET with antiperiodic boundaries and a 2-site impurity cluster (lines 193-197), DMET also on 504 sites (lines 210-212). Implied, not stated (RULES.md 8): (1) half filling. The g = 0, U -> infinity limit is called a Mott insulator (lines 206-209), and the DMRG reference energies are Fehske and Jeckelmann's (lines 186-187, 342), whose study of this chain is 'Metallicity in the half-filled Holstein-Hubbard model' (Ref. 22, EPL 84, 57001, energies 'at half-filling with Ne=N'). (2) the energy zero of Eq. (1), not of the shifted Eq. (2), which drops a constant of lambda/2 per site at half filling (3.2 at lambda = 6.4): the DMET and DMRG columns differ by 0.3 to 5.6 %, so they share one zero, and Fehske and Jeckelmann's Hamiltonian (EPL Eq. (1)) couples to n_i with no shift. No conversion.",
+              "secondary_of": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "HubbardHolstein/chain_32_A_e32_U1_w5_g4",
+      "sha": "91b819803576196d7d45f3b24f6a6cb5238ca4ec",
+      "pin": "91b819803576196d7d45f3b24f6a6cb5238ca4ec",
+      "data": {
+        "model": "HubbardHolstein",
+        "lattice": "chain",
+        "n_sites": 32,
+        "boundary": "A",
+        "params": {
+          "t": 1,
+          "U": 1,
+          "w": 5,
+          "g": 4,
+          "spinless": false,
+          "N_up": 16,
+          "N_dn": 16
+        },
+        "instance_id": "HubbardHolstein/chain_32_A_e32_U1_w5_g4",
+        "rows": [
+          {
+            "energy": -196,
+            "sigma": null,
+            "energy_variance": null,
+            "dof": 32,
+            "einf": null,
+            "v_score": null,
+            "method": "DMET",
+            "ansatz": null,
+            "method_detail": "2-site impurity cluster, exact-diagonalization solver, phonon cutoff 8",
+            "method_as_published": "DMET (2-site cluster), 8 phonons",
+            "family": "other",
+            "bound_type": "approximate",
+            "bound_type_reason": "built on a fixed approximation (RPA, MP2, channel-truncated CC, or a transcorrelated Hamiltonian with its three-body term dropped); error of unknown sign (RULES.md 4; assigned during source reading)",
+            "reference": "Sandhoefer & Chan, Density matrix embedding theory for interacting electron-phonon systems, Phys. Rev. B 94, 085115 (2016), doi:10.1103/PhysRevB.94.085115, arXiv:1602.04195",
+            "peer_reviewed": true,
+            "source": "sweep-allresults-2026-11-26",
+            "provenance": "primary",
+            "verified": {
+              "checked_on": "2026-11-26",
+              "method": "source text of arXiv:1602.04195 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; first reading (2026-11-16), full reading of the paper and of Ref. 22 (2026-11-25)",
+              "reported_as": "-6.125",
+              "note": "Table I, ω = 5, λ = 6.4, U = 1, column DMET Energy (32) (line 259); version read: the journal text (PRB 94, 085115, same Table I) and the arXiv text (sources/1602.04195.txt), 2026-11-25 | Eq. (1), lines 44-50: H = sum_<ij>,s t c+_is c_js + U sum n_i,up n_i,dn + w0 sum a+_i a_i + g sum n_i (a+_i + a_i), coupling to n_i, no zero-point term; lambda = 2 g^2 / w0 and all units t = 1 (line 190), so g = sqrt(lambda w0 / 2). Table I (lines 247-266): energies per site, phmax = 8; DMRG with open, DMET with antiperiodic boundaries and a 2-site impurity cluster (lines 193-197), DMET also on 504 sites (lines 210-212). Implied, not stated (RULES.md 8): (1) half filling. The g = 0, U -> infinity limit is called a Mott insulator (lines 206-209), and the DMRG reference energies are Fehske and Jeckelmann's (lines 186-187, 342), whose study of this chain is 'Metallicity in the half-filled Holstein-Hubbard model' (Ref. 22, EPL 84, 57001, energies 'at half-filling with Ne=N'). (2) the energy zero of Eq. (1), not of the shifted Eq. (2), which drops a constant of lambda/2 per site at half filling (3.2 at lambda = 6.4): the DMET and DMRG columns differ by 0.3 to 5.6 %, so they share one zero, and Fehske and Jeckelmann's Hamiltonian (EPL Eq. (1)) couples to n_i with no shift. No conversion.",
+              "secondary_of": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228",
+      "sha": "48a42629f72210bb46d52f2cb0983735905c2835",
+      "pin": "48a42629f72210bb46d52f2cb0983735905c2835",
+      "data": {
+        "model": "HubbardHolstein",
+        "lattice": "chain",
+        "n_sites": 504,
+        "boundary": "A",
+        "params": {
+          "t": 1,
+          "U": 1,
+          "w": 5,
+          "g": 3.16227766017,
+          "spinless": false,
+          "N_up": 252,
+          "N_dn": 252
+        },
+        "instance_id": "HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228",
+        "rows": [
+          {
+            "energy": -1988.28,
+            "sigma": null,
+            "energy_variance": null,
+            "dof": 504,
+            "einf": null,
+            "v_score": null,
+            "method": "DMET",
+            "ansatz": null,
+            "method_detail": "2-site impurity cluster, exact-diagonalization solver, phonon cutoff 8",
+            "method_as_published": "DMET (2-site cluster), 8 phonons",
+            "family": "other",
+            "bound_type": "approximate",
+            "bound_type_reason": "built on a fixed approximation (RPA, MP2, channel-truncated CC, or a transcorrelated Hamiltonian with its three-body term dropped); error of unknown sign (RULES.md 4; assigned during source reading)",
+            "reference": "Sandhoefer & Chan, Density matrix embedding theory for interacting electron-phonon systems, Phys. Rev. B 94, 085115 (2016), doi:10.1103/PhysRevB.94.085115, arXiv:1602.04195",
+            "peer_reviewed": true,
+            "source": "sweep-allresults-2026-11-26",
+            "provenance": "primary",
+            "verified": {
+              "checked_on": "2026-11-26",
+              "method": "source text of arXiv:1602.04195 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; first reading (2026-11-16), full reading of the paper and of Ref. 22 (2026-11-25)",
+              "reported_as": "-3.945",
+              "note": "Table I, ω = 5, λ = 4, U = 1, column DMET Energy (504) (line 260); version read: the journal text (PRB 94, 085115, same Table I) and the arXiv text (sources/1602.04195.txt), 2026-11-25 | Eq. (1), lines 44-50: H = sum_<ij>,s t c+_is c_js + U sum n_i,up n_i,dn + w0 sum a+_i a_i + g sum n_i (a+_i + a_i), coupling to n_i, no zero-point term; lambda = 2 g^2 / w0 and all units t = 1 (line 190), so g = sqrt(lambda w0 / 2). Table I (lines 247-266): energies per site, phmax = 8; DMRG with open, DMET with antiperiodic boundaries and a 2-site impurity cluster (lines 193-197), DMET also on 504 sites (lines 210-212). Implied, not stated (RULES.md 8): (1) half filling. The g = 0, U -> infinity limit is called a Mott insulator (lines 206-209), and the DMRG reference energies are Fehske and Jeckelmann's (lines 186-187, 342), whose study of this chain is 'Metallicity in the half-filled Holstein-Hubbard model' (Ref. 22, EPL 84, 57001, energies 'at half-filling with Ne=N'). (2) the energy zero of Eq. (1), not of the shifted Eq. (2), which drops a constant of lambda/2 per site at half filling (3.2 at lambda = 6.4): the DMET and DMRG columns differ by 0.3 to 5.6 %, so they share one zero, and Fehske and Jeckelmann's Hamiltonian (EPL Eq. (1)) couples to n_i with no shift. No conversion.",
+              "secondary_of": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "HubbardHolstein/chain_504_A_e504_U1_w5_g4",
+      "sha": "5cf4cd1aa15d7e38030db8dc5e414417ed8ba16b",
+      "pin": "5cf4cd1aa15d7e38030db8dc5e414417ed8ba16b",
+      "data": {
+        "model": "HubbardHolstein",
+        "lattice": "chain",
+        "n_sites": 504,
+        "boundary": "A",
+        "params": {
+          "t": 1,
+          "U": 1,
+          "w": 5,
+          "g": 4,
+          "spinless": false,
+          "N_up": 252,
+          "N_dn": 252
+        },
+        "instance_id": "HubbardHolstein/chain_504_A_e504_U1_w5_g4",
+        "rows": [
+          {
+            "energy": -3087,
+            "sigma": null,
+            "energy_variance": null,
+            "dof": 504,
+            "einf": null,
+            "v_score": null,
+            "method": "DMET",
+            "ansatz": null,
+            "method_detail": "2-site impurity cluster, exact-diagonalization solver, phonon cutoff 8",
+            "method_as_published": "DMET (2-site cluster), 8 phonons",
+            "family": "other",
+            "bound_type": "approximate",
+            "bound_type_reason": "built on a fixed approximation (RPA, MP2, channel-truncated CC, or a transcorrelated Hamiltonian with its three-body term dropped); error of unknown sign (RULES.md 4; assigned during source reading)",
+            "reference": "Sandhoefer & Chan, Density matrix embedding theory for interacting electron-phonon systems, Phys. Rev. B 94, 085115 (2016), doi:10.1103/PhysRevB.94.085115, arXiv:1602.04195",
+            "peer_reviewed": true,
+            "source": "sweep-allresults-2026-11-26",
+            "provenance": "primary",
+            "verified": {
+              "checked_on": "2026-11-26",
+              "method": "source text of arXiv:1602.04195 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; first reading (2026-11-16), full reading of the paper and of Ref. 22 (2026-11-25)",
+              "reported_as": "-6.125",
+              "note": "Table I, ω = 5, λ = 6.4, U = 1, column DMET Energy (504) (line 259); version read: the journal text (PRB 94, 085115, same Table I) and the arXiv text (sources/1602.04195.txt), 2026-11-25 | Eq. (1), lines 44-50: H = sum_<ij>,s t c+_is c_js + U sum n_i,up n_i,dn + w0 sum a+_i a_i + g sum n_i (a+_i + a_i), coupling to n_i, no zero-point term; lambda = 2 g^2 / w0 and all units t = 1 (line 190), so g = sqrt(lambda w0 / 2). Table I (lines 247-266): energies per site, phmax = 8; DMRG with open, DMET with antiperiodic boundaries and a 2-site impurity cluster (lines 193-197), DMET also on 504 sites (lines 210-212). Implied, not stated (RULES.md 8): (1) half filling. The g = 0, U -> infinity limit is called a Mott insulator (lines 206-209), and the DMRG reference energies are Fehske and Jeckelmann's (lines 186-187, 342), whose study of this chain is 'Metallicity in the half-filled Holstein-Hubbard model' (Ref. 22, EPL 84, 57001, energies 'at half-filling with Ne=N'). (2) the energy zero of Eq. (1), not of the shifted Eq. (2), which drops a constant of lambda/2 per site at half filling (3.2 at lambda = 6.4): the DMET and DMRG columns differ by 0.3 to 5.6 %, so they share one zero, and Fehske and Jeckelmann's Hamiltonian (EPL Eq. (1)) couples to n_i with no shift. No conversion.",
+              "secondary_of": null
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "active": {
+    "L": {
+      "sha": "bff64106655e765174ac8ad57c45ba29ae8f4af2",
+      "rows": [
+        "HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228,-103000000000102500044289/25000000000000000000000,-103000000000102500044289/781250000000000000000,-4.1200000000041001,-131.8400000001312001,32,HH4-SAME-G-UNIFORM-HOLDOUT,ready; exact independent prospective uniform-profile full oscillator transfer,\"Actual finite same-g HH4 uniform profile prospective transfer (U1 success, U2 scoped nonwin)\",7803,7,b74c1d0e7fc0d6d2f7e89a7ae495cea4c9f7f3ee,https://github.com/jjoshua2/open-problems/blob/4c4c2fe8567d6822d496bf7dad4acfe3d9ba1e0c/CERTIFIED_LOWER_BOUNDS.md#L7803",
+        "HubbardHolstein/chain_32_A_e32_U1_w5_g4,-6189/1000,-24756/125,-6.189,-198.048,32,HH-FOUR-SITE-POSITIVE-SOURCE-TAIL,ready; strict independently audited full oscillator translated finite lower,Actual finite strong Hubbard–Holstein translated four-site full-oscillator lower improvements,7729,7,b74c1d0e7fc0d6d2f7e89a7ae495cea4c9f7f3ee,https://github.com/jjoshua2/open-problems/blob/4c4c2fe8567d6822d496bf7dad4acfe3d9ba1e0c/CERTIFIED_LOWER_BOUNDS.md#L7729",
+        "HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228,-103000000000102500044289/25000000000000000000000,-6489000000006457502790207/3125000000000000000000,-4.1200000000041001,-2076.4800000020664009,504,HH4-SAME-G-UNIFORM-HOLDOUT,ready; exact independent prospective uniform-profile full oscillator transfer,\"Actual finite same-g HH4 uniform profile prospective transfer (U1 success, U2 scoped nonwin)\",7805,7,b74c1d0e7fc0d6d2f7e89a7ae495cea4c9f7f3ee,https://github.com/jjoshua2/open-problems/blob/4c4c2fe8567d6822d496bf7dad4acfe3d9ba1e0c/CERTIFIED_LOWER_BOUNDS.md#L7805",
+        "HubbardHolstein/chain_504_A_e504_U1_w5_g4,-6189/1000,-389907/125,-6.189,-3119.256,504,HH-FOUR-SITE-POSITIVE-SOURCE-TAIL,ready; strict independently audited full oscillator translated finite lower,Actual finite strong Hubbard–Holstein translated four-site full-oscillator lower improvements,7731,7,b74c1d0e7fc0d6d2f7e89a7ae495cea4c9f7f3ee,https://github.com/jjoshua2/open-problems/blob/4c4c2fe8567d6822d496bf7dad4acfe3d9ba1e0c/CERTIFIED_LOWER_BOUNDS.md#L7731"
+      ]
+    },
+    "U": {
+      "sha": "8a71ebf505c43419bb96fb79a1a1ab62104efaaa",
+      "rows": [
+        "| HubbardHolstein/chain_32_A_e32_U1_w5_g4 historical | −6083249357623/1000000000000 | −6083249357623/31250000000 = −194.663979443936 | Full physical phonon coherent displacement integer block trial (5×6+2 sites), exact fixed species and AP seam-zero. Deterministic research Rayleigh upper only. | Approximate DMET nominal −196 total (−6.125/site) stronger, not a strict record. | [Independent exact audit](research/certified-HH-finite-full-phonon-coherent-block-upper/INDEPENDENT_AUDIT.md) |",
+        "| HubbardHolstein/chain_504_A_e504_U1_w5_g4 historical | −1217296427373/200000000000 | −76689674924499/25000000000 = −3067.58699697996 | Same full physical oscillator normalized 84×6 block tiling, actual AP seam-zero and fixed species. Deterministic research Rayleigh upper only. | Approximate DMET nominal −3087 total (−6.125/site) stronger, not a strict record. | [Independent exact audit](research/certified-HH-finite-full-phonon-coherent-block-upper/INDEPENDENT_AUDIT.md) |",
+        "| HubbardHolstein/chain_32_A_e32_U1_w5_g4 | −1522825787547/250000000000 (−6.091303150188) | −194.921700806017 | Exact full-phonon 8-dimensional paired-response product subspace lowest site interval [−6.091303150189,−6.091303150188]; actual AP wrap zero on entire projected space. | Approx DMET −196 total (−6.125/site) stronger central; no nominal record. | [Independent exact restricted proof](research/certified-HH-finite-seam-response/INDEPENDENT_SUBSPACE_AUDIT.md) |",
+        "| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | −304681709063/50000000000 (−6.093634181260) | −3071.191627355485 | Exact full-phonon 2^42-dimensional paired-response product minimum raw [−3071.191627355486,−3071.191627355485], exact Kronecker sum; not full-space exact. | Approx DMET −3087 (−6.125/site) stronger central; no nominal record. | [Independent exact restricted proof](research/certified-HH-finite-seam-response/INDEPENDENT_SUBSPACE_AUDIT.md) |",
+        "| HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228 historical | -96765531131/25000000000 (−3.87062124524) | -96765531131/781250000 = −123.85987984768 | Explicit normalized full-oscillator partially displaced electronic coherent state, 2 paired 8+8 tiles; exact Rayleigh upper only, not restricted eigenminimum. | DMET -126.24 total (-3.945/site) stronger nominal, approximate; no record. | [Independent proof](research/certified-HH-finite-partial-displacement-paired-upper/INDEPENDENT_AUDIT.md), [mandatory corrected README](research/certified-HH-finite-partial-displacement-paired-upper/README.md) |",
+        "| HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228 historical | -3870447041577/1000000000000 (−3.870447041577) | -243838163619351/125000000000 = −1950.705308954808 | Explicit normalized full-oscillator partially displaced electronic coherent state, 31 paired 8+8 tiles+one singleton; exact Rayleigh upper only, not restricted eigenminimum. | DMET -1988.28 total (-3.945/site) stronger nominal, approximate; no record. | [Independent proof](research/certified-HH-finite-partial-displacement-paired-upper/INDEPENDENT_AUDIT.md), [mandatory corrected README](research/certified-HH-finite-partial-displacement-paired-upper/README.md) |",
+        "| HubbardHolstein/chain_32_A_e32_U1_w5_g3.16228 | -121079306181/31250000000 (−3.874537797792) | -121079306181/976562500 = −123.985209529344 | Explicit normalized full-oscillator coherent 4D iterated electronic seam trial on each paired tile; U1 selected coefficients. Rayleigh upper, not restricted eigenminimum; previous first-order upper retained as historical. | DMET -126.24 total (-3.945/site) stronger nominal, approximate; no record. | [Independent exact proof](research/certified-HH-finite-iterated-coherent-seam-upper/INDEPENDENT_AUDIT.md) |",
+        "| HubbardHolstein/chain_504_A_e504_U1_w5_g3.16228 | -968575356657/250000000000 (−3.874301426628) | -61020247469391/31250000000 = −1952.647919020512 | Explicit normalized full-oscillator coherent 4D iterated electronic seam trial on each paired tile; 31 pairs and one singleton; U1 selected coefficients. Rayleigh upper, not restricted eigenminimum; previous first-order upper retained as historical. | DMET -1988.28 total (-3.945/site) stronger nominal, approximate; no record. | [Independent exact proof](research/certified-HH-finite-iterated-coherent-seam-upper/INDEPENDENT_AUDIT.md) |"
+      ]
+    },
+    "phys": "bb8ceb701f4744e2534320276561c23c917e7ffe"
+  },
+  "O32author": "ef1f516ebd3a5a24ac5dd6f79ee30863168029be",
+  "groundD": "research/certified-HH-finite-strong-ground-observables/INDEPENDENT_AUDIT.md"
+}

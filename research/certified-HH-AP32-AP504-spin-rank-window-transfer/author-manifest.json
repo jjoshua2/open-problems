@@ -1,0 +1,56 @@
+{
+  "title": "Exact AP32/AP504 spin-rank-window transfer",
+  "commit": "36a466319ca87f90276e88d6e88af7f68f3cc11b",
+  "tree": "d73f77fa1dd14f7be10135cced106e80fb63306d",
+  "files": [
+    {
+      "path": "research/certified-HH-AP32-AP504-spin-rank-window-transfer/README.md",
+      "sha": "bb37ada3d43b2ed31f8730f02d5d230c8628eb56",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-AP32-AP504-spin-rank-window-transfer/checker.js",
+      "sha": "ec9b803e3371fb5515f8f4e78a56f9a290859f8e",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-AP32-AP504-spin-rank-window-transfer/specs.json",
+      "sha": "43dc41efe8bc9b9715f60778215309754245e022",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-AP32-AP504-spin-rank-window-transfer/rows.json",
+      "sha": "6046e99a7c2505a948911d8909a35a0935523dc5",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-AP32-AP504-spin-rank-window-transfer/source.json",
+      "sha": "752a352716c2c1965bb860c4eeff52ba532d2978",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-AP32-AP504-spin-rank-window-transfer/O32_inputs.json",
+      "sha": "5a61d5b88bb69bb68af18a0c6cf6e35b68d5460a",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-AP32-AP504-spin-rank-window-transfer/O32_donors.json",
+      "sha": "7fc1b1a8973692c88f3a8ddc177ff16b017617fc",
+      "mode": "100644",
+      "type": "blob"
+    }
+  ],
+  "shas": {
+    "README.md": "bb37ada3d43b2ed31f8730f02d5d230c8628eb56",
+    "checker.js": "ec9b803e3371fb5515f8f4e78a56f9a290859f8e",
+    "specs.json": "43dc41efe8bc9b9715f60778215309754245e022",
+    "rows.json": "6046e99a7c2505a948911d8909a35a0935523dc5",
+    "source.json": "752a352716c2c1965bb860c4eeff52ba532d2978"
+  }
+}
