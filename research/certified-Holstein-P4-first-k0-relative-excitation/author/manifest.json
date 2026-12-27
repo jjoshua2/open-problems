@@ -1,0 +1,140 @@
+{
+  "kind": "Holstein P4 g1 strong new first k0 relative excitation",
+  "sources": [
+    "0c023d04bb49a9becc0aad0fce24beb39926854a",
+    "314948f1554d83d6a3cc3f5b98c69438064d42ea"
+  ],
+  "priorAudit": "5f3f146facfae978c5343d4cb8ae065313de5de9",
+  "priorCode": "05b610e8b1508558150abe040922d62e0c286e91",
+  "preregister": "8376436c01387b6635517826f80050c29c6218f2",
+  "code": "66ed01f6878054ace673e6e3e3e125b6ecfb77a4",
+  "q": "6d732bb09a45ec2c819f814a8d3cfdccb18ed754",
+  "summary": "a435b210aa1ca4681fde38b375a0fb81a81d72a4",
+  "note": "2ff9421d94b22be2ac589686b72f56e5c1d07c80",
+  "rows": [
+    {
+      "G": "1000000000000",
+      "label": "lower",
+      "cut": "-2370041000000",
+      "sha": "d7793bfffa49f5d0f61ccf62cea77705bd34315c",
+      "pass": true,
+      "ritz": true,
+      "controls": [
+        {
+          "F": 262144,
+          "pass": true,
+          "unweighted": false,
+          "min": "-38674473766193657907350503161856",
+          "weightedMin": "360268124207844421464171216896",
+          "updates": 9419,
+          "sweeps": 49,
+          "comparisonQuadratic": "2878568485537371102418391731836275624507342848",
+          "entries": 103740
+        }
+      ]
+    },
+    {
+      "G": "1000000000000",
+      "label": "secondPole",
+      "cut": "-2361040000000",
+      "sha": "af6af9c1ea15c2e21c61d10cccc259c8fa0c381c",
+      "pass": true,
+      "ritz": true,
+      "controls": [
+        {
+          "F": 262144,
+          "pass": false,
+          "unweighted": false,
+          "min": "-56816451624867729035090253053952",
+          "weightedMin": "-28572762022997488751014169163386982600534952561868812884901888",
+          "updates": 17087,
+          "sweeps": 38,
+          "comparisonQuadratic": "-2676689667530802900599466740137289167431289306562673913285027763611028424836467825784676941824",
+          "entries": 103740
+        },
+        {
+          "F": 524288,
+          "pass": true,
+          "unweighted": false,
+          "min": "-39426390099381729836361012215808",
+          "weightedMin": "585021857000875814257799725056",
+          "updates": 17380,
+          "sweeps": 64,
+          "comparisonQuadratic": "2226385688152444410192760683443562542094352384",
+          "entries": 103740
+        }
+      ]
+    },
+    {
+      "G": "1095445115010",
+      "label": "lower",
+      "cut": "-2682282000000",
+      "sha": "4bf27f3ab9d81b21823b09f9913c0d9f2d2ef68b",
+      "pass": true,
+      "ritz": true,
+      "controls": [
+        {
+          "F": 262144,
+          "pass": false,
+          "unweighted": false,
+          "min": "-43046806229789115395916938870784",
+          "weightedMin": "-15194090565406807626410561997105924536309639358320766691049472",
+          "updates": 42730,
+          "sweeps": 95,
+          "comparisonQuadratic": "-1293473175824979163182072959825703146349755486242387683323863305021584692521295852053265907712",
+          "entries": 103740
+        },
+        {
+          "F": 524288,
+          "pass": true,
+          "unweighted": false,
+          "min": "-8762269631036070236759774986240",
+          "weightedMin": "12444811404595735576320675938304",
+          "updates": 36,
+          "sweeps": 4,
+          "comparisonQuadratic": "24728854762205408877753248807716852059043004416",
+          "entries": 103740
+        }
+      ]
+    },
+    {
+      "G": "1095445115010",
+      "label": "secondPole",
+      "cut": "-2673281000000",
+      "sha": "8633f4e9ef29e6394474f423805f55ca5e76793c",
+      "pass": true,
+      "ritz": true,
+      "controls": [
+        {
+          "F": 262144,
+          "pass": false,
+          "unweighted": false,
+          "min": "-61920669667893444451484949282816",
+          "weightedMin": "-34354767962892099042287723411626957919402564188846073655066624",
+          "updates": 14954,
+          "sweeps": 33,
+          "comparisonQuadratic": "-2954123773012353612208199846106826263314114644666452680016656503548403724002614838820226465792",
+          "entries": 103740
+        },
+        {
+          "F": 524288,
+          "pass": false,
+          "unweighted": false,
+          "min": "-50387000444129456048523727339520",
+          "weightedMin": "-238345497410373508608819001623844373921792",
+          "updates": 45328,
+          "sweeps": 100,
+          "comparisonQuadratic": "-614150538453447943889145419815623552351428426575380480",
+          "entries": 103740
+        },
+        {
+          "F": 1048576,
+          "pass": true,
+          "unweighted": true,
+          "min": "201420119112877173970963647168512",
+          "entries": 103740
+        }
+      ]
+    }
+  ]
+}

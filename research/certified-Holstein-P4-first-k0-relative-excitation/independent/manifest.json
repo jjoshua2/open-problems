@@ -1,0 +1,38 @@
+{
+  "kind": "independent exact PASS",
+  "author": "bf08403150ac2a6d2199f1474a9ad16297314b93",
+  "code": "131abc8fc2ce11a045e71fea97fd2a58e11f6d25",
+  "rows": "96133c553b326d730ef7de168e6b54c88fcdb05c",
+  "readme": "ea140656447054b6d8fa422adab32de4a44b68b4",
+  "prior": "5f3f146facfae978c5343d4cb8ae065313de5de9",
+  "sources": [
+    {
+      "path": "data/Holstein/chain_4_P_f1_w0.5_g1.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "0c023d04bb49a9becc0aad0fce24beb39926854a",
+      "match": true,
+      "expected": "0c023d04bb49a9becc0aad0fce24beb39926854a"
+    },
+    {
+      "path": "data/Holstein/chain_4_P_f1_w0.5_g1.json",
+      "ref": "main",
+      "sha": "0c023d04bb49a9becc0aad0fce24beb39926854a",
+      "match": true,
+      "expected": "0c023d04bb49a9becc0aad0fce24beb39926854a"
+    },
+    {
+      "path": "data/Holstein/chain_4_P_f1_w0.5_g1.09545.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "314948f1554d83d6a3cc3f5b98c69438064d42ea",
+      "match": true,
+      "expected": "314948f1554d83d6a3cc3f5b98c69438064d42ea"
+    },
+    {
+      "path": "data/Holstein/chain_4_P_f1_w0.5_g1.09545.json",
+      "ref": "main",
+      "sha": "314948f1554d83d6a3cc3f5b98c69438064d42ea",
+      "match": true,
+      "expected": "314948f1554d83d6a3cc3f5b98c69438064d42ea"
+    }
+  ]
+}
