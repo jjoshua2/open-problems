@@ -1,0 +1,38 @@
+{
+  "kind": "O32 weak HH clipped norm-lump structural nonwin",
+  "source": [
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "c32e2651876d950a2e362249c714b62b59b9ba28",
+      "params": {
+        "t": 1,
+        "U": 0.025,
+        "w": 0.5,
+        "g": 0.353553390593,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      }
+    },
+    {
+      "ref": "main",
+      "sha": "c32e2651876d950a2e362249c714b62b59b9ba28",
+      "params": {
+        "t": 1,
+        "U": 0.025,
+        "w": 0.5,
+        "g": 0.353553390593,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      }
+    }
+  ],
+  "preregister": "e2e96cd2d59a28dda7af1526067688fb1e81f1ab",
+  "code": "54c1c0728db4e2a109b1b7c9503133c145284a74",
+  "rows": "c40ee8a1a08d6450b54a129f077d2bf7c098cd5c",
+  "static": "a75ac50cb371881dfc416573495718efa9aea0f2",
+  "note": "6c55bfd161aa7f0160494759b2c7fb6a17819a42",
+  "priorLower": "-52.666432",
+  "priorUpper": "-48.559953199801"
+}
