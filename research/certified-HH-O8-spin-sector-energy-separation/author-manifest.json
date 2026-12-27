@@ -1,0 +1,92 @@
+{
+  "title": "Actual finite HH O8 exact spin-sector separation",
+  "commit": "ff965f05a7dc79a68094451856815433abdccb4d",
+  "tree": "ad0aa9017cdd4ec912221d97fbfb02f07da4d1d5",
+  "files": [
+    {
+      "path": "research/certified-HH-O8-spin-sector-energy-separation/q-m0-0.json",
+      "sha": "b546483db6d31dfe76136db7e0610c1dd0a46067",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-spin-sector-energy-separation/q-m0-1800.json",
+      "sha": "0a4c0931bc97fcf90f6840e7e2fed9ed1a8fa3bf",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-spin-sector-energy-separation/q-m0-3600.json",
+      "sha": "4dcd8d64215d33f69412034bf855671c19e6a3b8",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-spin-sector-energy-separation/q-m1-0.json",
+      "sha": "4c5bd73d10cffdbd206d0b6a6d0b3fd3c940dcaa",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-spin-sector-energy-separation/q-m1-1800.json",
+      "sha": "e752b607b27cd4ab8e2402feeb2df6e98a53c5d7",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-spin-sector-energy-separation/q-m2-0.json",
+      "sha": "e9b043e10eec73f1359f3f0ac762af7c1c7a0c94",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-spin-sector-energy-separation/q-m3-0.json",
+      "sha": "f66b2b0e492b51ef8bba8b556f461139dca06e87",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-spin-sector-energy-separation/q-m4-0.json",
+      "sha": "384d6a64c51f4d34609289e8a9c821ae235c7f65",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-spin-sector-energy-separation/witness-index.json",
+      "sha": "9331bbf06f4609c6cd4204ce9ace7a12ce056a2a",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-spin-sector-energy-separation/README.md",
+      "sha": "494353fba8932625385b618c534cfccc5a2b526c",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-spin-sector-energy-separation/checker.js",
+      "sha": "27fd45a989014f53790fd9996417f206f96e8057",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-spin-sector-energy-separation/rows.json",
+      "sha": "162354ef9fe9cef13e9a5e0dbccb1a46e48811eb",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-spin-sector-energy-separation/source.json",
+      "sha": "7aa24835092c3612940607f8fc5d03546099fd1b",
+      "mode": "100644",
+      "type": "blob"
+    }
+  ],
+  "shas": {
+    "README": "494353fba8932625385b618c534cfccc5a2b526c",
+    "checker": "27fd45a989014f53790fd9996417f206f96e8057",
+    "rows": "162354ef9fe9cef13e9a5e0dbccb1a46e48811eb",
+    "source": "7aa24835092c3612940607f8fc5d03546099fd1b",
+    "index": "9331bbf06f4609c6cd4204ce9ace7a12ce056a2a"
+  }
+}

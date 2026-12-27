@@ -1,0 +1,3 @@
+# Finite Holstein first-doublet static lattice displacement response
+
+Actual P30 ω.5,g=.994987437107 and P32 ω1,g=1.41421356237, same prior unique ground and first ±1 doublet. Real f=√2cos/sin, Σf²=N, X=Σf(b+b†), Weyl displacement exact χX=2N/ω+(2g/ω)²χC. First level d<ω matrix element frequency factor1/(1−d²/ω²); density-accessible residual pole only, oscillator resonances not divided. Shares of total static χX in doublet ≥.920835967501 and .889921764300, total χX [1939.53,2848.69] and [607.44,959.31], bare120/64 included. No independent displacement-accessible pole assumption or unweighted displacement mass/charge fraction, finite zero-T static derivative not transport/phase/TDL. [Independent exact proof](independent/README.md).

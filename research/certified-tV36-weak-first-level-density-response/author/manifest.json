@@ -1,0 +1,22 @@
+{
+  "status": "author freeze; independent review pending",
+  "files": {
+    "README.md": "dfc1a7998b1e90daa6ad24f4cfa621becc881dda",
+    "response.js": "940e351eed11e7d7761836b37d96aa0024c73b0d",
+    "exc-trials.json": "7d34cbb9bd29262d44bda1c2304c4e53699ca8da",
+    "rows.json": "28aa37d5e7c5547fc4abe8ec6f5960b5b9dff11a",
+    "ground-recheck.json": "78ecbe7c96192248e13fa7ff4f3d3aafe55f9f4a",
+    "source.json": "8c729265108ffc7d53ba9d4f7a67f6095bee9470",
+    "live-ledger.json": "51ee6b6953efbf8b5aebd8baeafac4ea3ef1a661"
+  },
+  "dependencies": {
+    "registered": "d384d3111528dcf44b15f6d733d4a91d29435ecc",
+    "matrix": "2dfd98c4b5a82bbcc28f40fa5086227bdcf9b4bd",
+    "rows": "70f9fc877e547c019c00ab6374f427de02b02ef8",
+    "identity": "f78be5f6683b7a7e9bff54a9dfc635cd9185ab02",
+    "calc": "bfdf792344a3e8bc32dab5f030ebc1c9e3570648",
+    "groundV01": "023111f9777c949dc452c3d4e8f15cf91e4a8ece",
+    "groundV001": "84ccc91f19a3443c05872ad18f8847335befeb3d",
+    "groundV001Index": 0
+  }
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "m": 0,
+    "start": 0,
+    "count": 1800,
+    "name": "q-m0-0.json",
+    "sha": "b546483db6d31dfe76136db7e0610c1dd0a46067"
+  },
+  {
+    "m": 0,
+    "start": 1800,
+    "count": 1800,
+    "name": "q-m0-1800.json",
+    "sha": "0a4c0931bc97fcf90f6840e7e2fed9ed1a8fa3bf"
+  },
+  {
+    "m": 0,
+    "start": 3600,
+    "count": 1300,
+    "name": "q-m0-3600.json",
+    "sha": "4dcd8d64215d33f69412034bf855671c19e6a3b8"
+  },
+  {
+    "m": 1,
+    "start": 0,
+    "count": 1800,
+    "name": "q-m1-0.json",
+    "sha": "4c5bd73d10cffdbd206d0b6a6d0b3fd3c940dcaa"
+  },
+  {
+    "m": 1,
+    "start": 1800,
+    "count": 1336,
+    "name": "q-m1-1800.json",
+    "sha": "e752b607b27cd4ab8e2402feeb2df6e98a53c5d7"
+  },
+  {
+    "m": 2,
+    "start": 0,
+    "count": 784,
+    "name": "q-m2-0.json",
+    "sha": "e9b043e10eec73f1359f3f0ac762af7c1c7a0c94"
+  },
+  {
+    "m": 3,
+    "start": 0,
+    "count": 64,
+    "name": "q-m3-0.json",
+    "sha": "f66b2b0e492b51ef8bba8b556f461139dca06e87"
+  },
+  {
+    "m": 4,
+    "start": 0,
+    "count": 1,
+    "name": "q-m4-0.json",
+    "sha": "384d6a64c51f4d34609289e8a9c821ae235c7f65"
+  }
+]
