@@ -1338,3 +1338,11 @@ Exact normalized physical U−10.035580926978 J total, raw Pauli−40.1423237079
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | J1J2/square_16_P_0.8 | -10035580926978/16000000000000 J/site | -40142323707912/1000000000000 | Exact finite pure S0 A1 Rayleigh trial |
+
+## Actual Mg all-electron accuracy-first extra tight projected p shell (December 27)
+
+Actual Atom/Mg_q0_s0_none, fixed6+6. Prior U−199.579797485447 pure singlet and exact original q embedded unchanged (H/N/E bytes match author and prior independent peer). Add full projected real p shell off occupied and prior p radial, tight exponent7.0 vs diffuse1.2 fixed. Equal tiered4989 determinants, prior4680 cap3 +309 new shell substitutions≤2, full18 cap3 11213 not run; independently complete parity4789456. All4 exact 75-digit rows/855645 contractions, 1675412 literal 36-mode CAR signs, exact S+S− alternate coefficient map4559 and both ladders zero. **Pure S0 feasible U−199.661500466339 Ha**, strict gain [.081702980891,.081702980892]; diffuse U−199.594011402812 gain [.014213917364,.014213917365] misses .02 material gate, matched tight advantage [.067489063527,.067489063528]. Nominal LAVA remains stronger .392089533661, +2σ edge .392069533661; saturation−200 nonwin. No actual ground spin, orbital/core allocation or lower change. [Independent FULL PASS](research/certified-Mg-extra-projected-p-shell-accuracy/independent/INDEPENDENT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Mg_q0_s0_none | −199.661500466339 Ha | −199.661500466339 | Pure S0 tiered angular CI with additional tight projected p shell |

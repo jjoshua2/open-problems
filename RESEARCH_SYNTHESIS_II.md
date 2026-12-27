@@ -280,3 +280,11 @@ Next true heldouts: different filling/geometry in coherent profile (with exact c
 ## Heldout J1J2 .8 fixed-precision cut repair and finite gap nonmonotonicity (December 27)
 
 [Independent FULL PASS](research/certified-J1J2-P16-j08-full-first-excitation/independent/README.md): reuse .55/.65 symmetry split and weighted residual, original L0 factor proposal failed, separately predeclared cut-only repair succeeds same scale. Full39 blocks exact, unique S0 A1/B1 first states; physical gap [.238580926978,.259162002613] vs .65 [.064119585108,.085820977410] and .55 [.163513082233,.184151222860]. For these discrete finite cells gap decreases then increases, no extrapolated transition or universal continuous law. New literal ground lower−5023/8000 per site, nominal ED stronger. Fixed precision and explicit failed control make this a meaningful transfer.
+
+## Further Mg matched tight projected p shell improves residual all-electron accuracy (December 27)
+
+[Independent FULL PASS](research/certified-Mg-extra-projected-p-shell-accuracy/independent/INDEPENDENT.md): add equal full radial p shell in tiered4989 support, tight7.0 wins .081702980891 vs diffuse1.2 gain .014213917364 (<.02 gate), exact prior embedding. Earlier diffuse valence occupancy essential but now tight s/p correlation variants help more than tested diffuse controls; actual Mg exact U−199.661500466339, nominal deficit .392089533661. No universal core allocation, spin inference or true error estimate. 
+
+## N42 continuum signed Schur closure transfers beyond N26 (December 27)
+
+[Independent FULL PASS](research/certified-HEG2D-N42-rs01-M2-spin-exclusion/independent/README.md): full M2 42 reps, exact signed child joins with R9 tail, all ordinary comparisons positive. Actual N42 ground S≤1 vs prior S≤2, nonzero S≥2 separation≥.005 Ha. Full continuum and same donor proof, no S0/S1 ordering. This is a genuine heldout high-density spin cap improvement, not proof of bulk phase or new energy. Further M1 requires separate larger complete census, avoid extrapolating from M2.

@@ -1,0 +1,19 @@
+{
+  "instance": "Atom/Mg_q0_s0_none",
+  "prior": "f90b8bcf710f226706ea2955247caaebd7967b8c U−199.579797485447",
+  "primaryTrueGainHa": 0.02,
+  "stretch": "best nominal LAVA−200.05359±.00001",
+  "dictionary": "preserve all 15 prior orbitals plus full extra p shell projected off h/pv",
+  "fixedPrior": {
+    "s": 60,
+    "p": 458,
+    "d": 371,
+    "sx": 360
+  },
+  "extraP": [
+    120,
+    700
+  ],
+  "cap": "prior all 4680 cap3 words + new p-shell words only total substitution≤2, spin invariant, equal tiered support",
+  "noFurtherRetune": true
+}

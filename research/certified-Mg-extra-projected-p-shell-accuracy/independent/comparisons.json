@@ -1,0 +1,34 @@
+[
+  {
+    "a": "priorEmbedded",
+    "b": "tightExtraP-S0",
+    "gain": [
+      "81702980891",
+      "81702980892"
+    ]
+  },
+  {
+    "a": "priorEmbedded",
+    "b": "diffuseExtraP",
+    "gain": [
+      "14213917364",
+      "14213917365"
+    ]
+  },
+  {
+    "a": "diffuseExtraP",
+    "b": "tightExtraP-S0",
+    "gain": [
+      "67489063527",
+      "67489063528"
+    ]
+  },
+  {
+    "a": "tightExtraP",
+    "b": "tightExtraP-S0",
+    "gain": [
+      "0",
+      "1"
+    ]
+  }
+]

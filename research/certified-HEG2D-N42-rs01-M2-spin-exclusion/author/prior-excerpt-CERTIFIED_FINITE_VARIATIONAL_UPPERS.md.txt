@@ -1,0 +1,2 @@
+## N42 planar rs.1 directed bare HF calibration
+| HEG2D/square_42_P_21_21_0.1 | 1777051892005316/42000000000000 Ha/e | 1777.051892005316 Ha total | Directed exact bare plane-wave HF | First dedicated U; nominal stronger | [Independent proof](research/certified-heg2d-n42-density-transferred-scalar-schur/independent/README.md) |
