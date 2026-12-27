@@ -1,0 +1,4 @@
+/workspace/x_j1j2_open144_p400/poly/measure_poly.py:15: RuntimeWarning: divide by zero encountered in scalar divide
+  return 1 / np.mean(np.log(y[:k] / y[k]))
+sqo-12x12-0.3 POLY 0.5 seed 11 E/N -0.477099(0.061115) | stored -0.538112(0.000147) random -0.416085(0.122237) | halves -0.477203(0.061118) -0.476995(0.061112) | hill(sqrt n) inf hill(1%) inf | var/N 16.6750 acc 0.120 51 s
+exit 0 peak_rss_kb 37480

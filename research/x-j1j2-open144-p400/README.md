@@ -57,3 +57,24 @@ A short scan looked low, but those runs were not equilibrated. Longer runs (burn
 On 24 samples of the small diagonal Jastrow host, E_L/site mean -0.536311. No two-step measurement of a Jastrow state was finished: W at the neighbours of each neighbour is too slow in the Python path, and the host gain is small.
 
 20x20 training still running: step 70 E/N -0.49234. No fit400.npz yet.
+
+## Update 2026-12-27 02:16 ET (research only, own sampling)
+
+### J1J2/square_400_P_0.5
+
+Listed values in `qmbl/data/J1J2/square_400_P_0.5.json`, per site, S.S units: best row -0.49684 (ViT, arXiv:2602.02665, sigma 0.016 total); the CNN-MPS row used earlier is -0.4967987. No entry on upstream/main and no open upstream PR for this row.
+
+The 20x20 SR training finished (runs/fit400.log, runs/fit400.npz): step 120 E/N -0.49257, measured host -0.492613(92). A fresh host measurement inside two.py gave -0.492635(56).
+
+Two Lanczos steps on the trained host: started 01:37 ET, killed by a box-wide OOM at about 02:14 ET before saving (the fit writes only at the end). Restarted 02:15 ET. No two-step result on the trained host yet. The BCS-host two-step remains -0.495022(167) reweighted, held-out -0.494640, above both listed rows.
+
+POLY screens (polynomial branch weight 0.3, 0.5, 1.0) on the BCS-host two-step state, seed 11, 32 chains x 40: started, no result yet; the first launch was also killed by the same OOM and was restarted.
+
+### J1J2/square_144_O_0.3 (listed -0.5388425)
+
+POLY = 0.5 on the trained open two-step state, seed 11, 32 chains x 60 (runs/poly/openO_p0.5_s11):
+- Chain 25 (random start) is frozen on one configuration, local energy +1.41746 per site, the same frozen chain seen in the undamped seed 11.
+- Without chain 25: -0.538214(97), Hill (sqrt n) 3.04, Hill (1%) 3.05. This is 0.000628 above listed, 6.5 SE above. Stored half -0.538112(147), random half without chain 25 -0.538322(124).
+- POLY 0.5 raises the Hill index but loses about 0.0007 per site against the undamped pool -0.538883(22). Not a win.
+
+No row passes > 3 SE below listed on 2 seeds with Hill > 2.2. Nothing packaged, no verifier run queued.
