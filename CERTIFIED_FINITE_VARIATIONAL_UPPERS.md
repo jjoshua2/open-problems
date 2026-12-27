@@ -790,7 +790,7 @@ Be U−.961890477396, L−1.121892 unchanged, exact bracket width .160001522604 
 | Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
 |---|---:|---:|---|---|---|
 | Atom/Be_q0_s0_none_ccecp historical | −.961890477396 Ha total | −.961890477396 Ha total | Explicit normalized fixed 1+1 continuum s spatial product, full Coulomb pair bound | First dedicated U; .05 nominal target, no sigma | [Independent FULL PASS](research/certified-Atom-Be-scalar-ccECP-radial-product-continuum-upper/independent/README.md) |
-| Atom/Mg_q0_s0_none_ccecp | −.788393920397 Ha total | −.788393920397 Ha total | Explicit same algorithm heldout separately proposed normed s product | First dedicated U; .05 nominal target, no sigma | [Independent FULL PASS](research/certified-Atom-Mg-scalar-ccECP-radial-product-continuum-upper/independent/README.md) |
+| Atom/Mg_q0_s0_none_ccecp historical | −.788393920397 Ha total | −.788393920397 Ha total | Explicit same algorithm heldout separately proposed normed s product | First dedicated U; .05 nominal target, no sigma | [Independent FULL PASS](research/certified-Atom-Mg-scalar-ccECP-radial-product-continuum-upper/independent/README.md) |
 
 ## Actual Be scalar ccECP full continuum two-direction angular upper
 
@@ -799,3 +799,11 @@ Actual fixed 1+1 Z4/core2, basis none. Frozen prior exact radial s product, dete
 | Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
 |---|---:|---:|---|---|---|
 | Atom/Be_q0_s0_none_ccecp | −.982534938166 Ha total | −.982534938166 Ha total | Explicit fixed1+1 s-s plus scalar p-p cosγ continuum Rayleigh | Strict active U material improvement; nominal stronger, no sigma | [Independent FULL PASS](research/certified-Atom-Be-scalar-ccECP-two-direction-angular-correlation-upper/independent/README.md) |
+
+## Actual Mg scalar ccECP two-direction angular heldout transfer
+
+Actual Z12 core10 isolated fixed1+1 basis none. Frozen exact s radial product and p_i=floor(r_i s_i), endpoint zero and compact H¹; symmetric spatial s-s plus η p-p cosγ times antisymmetric spin singlet, admissible fixed sector only. Mg literal distinct p semilocal corrections and s corrections included, no Be-local-only assumption; c12.097075 actual not2A. Gram diag1,1/3, central one-body cross zero; exact Legendre Coulomb Hsp=V1/3 and Hpp=(2t_p+V0)/3+2V2/15, all radial first-cell analytic, remaining endpoint multipoles/convex reciprocal and centrifugal chord. Negative η takes positive cross lower, diagonals upper. All12 exact controls; η0 old U−.788393920397, heldout unchanged Be η−.376702 U−.808495517303 gain .020101596906 (~98.66% of selected gain); one bounded coefficient η−.427300 U−.808768295698 strict gain .020374375301 (58.10% nominal gap closure), retune adds .000272778395 only. Current L−.918612 unchanged, exact bracket width .109843704302; nominal VMC−.82346 no sigma stronger by .014691704302. No physical optimum or exact ground spin, phase/MC claim.
+
+| Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
+|---|---:|---:|---|---|---|
+| Atom/Mg_q0_s0_none_ccecp | −.808768295698 Ha total | −.808768295698 Ha total | Explicit normalized 1+1 s-s plus scalar p-p angular continuum Rayleigh | Strict active U material gain; frozen donor successful, nominal stronger | [Independent FULL PASS](research/certified-Atom-Mg-scalar-ccECP-two-direction-angular-correlation-upper/independent/README.md) |
