@@ -1,0 +1,1 @@
+Mandatory AP8 prose correction only: initial endpoint x=2 negativity assertion false; for all cutoffs M≤10 use the necessary tail condition at fixed r=11, which is negative as shown in corrected README. AP8 scoped nonwin remains exact. No changes whatsoever P4 numerical or exact artifacts, controls, source, factors or claims.
