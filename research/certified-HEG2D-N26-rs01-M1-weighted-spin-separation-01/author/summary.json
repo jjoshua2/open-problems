@@ -1,0 +1,53 @@
+{
+  "total": {
+    "columns": 1370,
+    "sectors": 289,
+    "states": 8512,
+    "links": 5050107,
+    "highLinks": 35058224,
+    "children": 4670996,
+    "cores": 439993,
+    "corePairs": 451643,
+    "inner": 12172
+  },
+  "gaps": [
+    {
+      "sh": "4,1",
+      "weightedMinNum": "2010649537932",
+      "weightedMinDen": "1181694000000000000",
+      "weightedMinApprox": 0.0000017014976279239803,
+      "updates": 1
+    },
+    {
+      "sh": "3,2",
+      "weightedMinNum": "9812828579039",
+      "weightedMinDen": "1211743000000000000",
+      "weightedMinApprox": 0.000008098110390601802,
+      "updates": 1
+    },
+    {
+      "sh": "2,1",
+      "weightedMinNum": "6217799755698",
+      "weightedMinDen": "1189603000000000000",
+      "weightedMinApprox": 0.000005226785537442323,
+      "updates": 1
+    },
+    {
+      "sh": "1,0",
+      "weightedMinNum": "5016974778934",
+      "weightedMinDen": "1308669000000000000",
+      "weightedMinApprox": 0.000003833646841893557,
+      "updates": 5
+    }
+  ],
+  "guard": {
+    "E": "1191449434813977",
+    "U": "1191349434813977",
+    "gap": "100000000000",
+    "D60": "11912037280663",
+    "D61": "31244915148907"
+  },
+  "allPass": true,
+  "weighted": 4,
+  "updates": 8
+}

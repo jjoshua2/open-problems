@@ -196,3 +196,7 @@ Next true heldouts: different filling/geometry in coherent profile (with exact c
 ## J1J2 .65 fixed-precision held-out complete rank proof (December 27)
 
 [Independent FULL PASS](research/certified-J1J2-P16-j065-full-first-excitation/INDEPENDENT.md): reused full M0 A1/B1 split and exact positive row weighting from .55; same F64/F256 across39 blocks,27 weighted-only rescues and12 direct, independent fine comparison control. Actual .65 unique S0 A1 ground and S0 B1 first, both k0, gap [.064119585108,.085820977410] J, next spacing≥.010179022590. New literal exact ground lower−8641/16000 J/site. Compared .55 interval [.163513082233,.184151222860] on same finite size, .65 gap demonstrably smaller; no monotonic coupling law or thermodynamic phase inference. 
+
+## Direct weighted repair transfers to continuum planar HEG N26 (December 27)
+
+[Independent FULL PASS](research/certified-HEG2D-N26-rs01-M1-weighted-spin-separation-01/independent/README.md): actual N26 rs=.1 full M1 spin gap prior .005 → ≥.1 Ha (20×); complete44 signed Schur sectors with full high-momentum tail. Four previously hard mixed-sector blocks fail unweighted but direct weighted repair succeeds with1/1/1/5 exact updates, no factorization fallback. Independent alternate CAR and AM–GM tails reproduce strict result. All ground S0, sufficient spin-only field |h|≤.099999999999, not uniqueness or overall first gap. Practical reason to attempt direct sparse comparison repair before dense factorization, but no universal timing or physical phase claim.

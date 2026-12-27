@@ -1,0 +1,640 @@
+{
+  "kind": "HEG2D N26 rs.1 new M1 weighted comparison spin floor",
+  "source": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+  "donor": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+  "prior": "fc520328a0e59a04791bf1a457bd3eb0494e846e",
+  "anchors": "4fc7cf695c2ce3829b3b5984c65a13f607e12215",
+  "originalCode": "8fb55e71bf12aaca83f395582df22347631fd649",
+  "preregister": "704568c8bbcecf33d88ac66da8d398c71474f859",
+  "code": "2a45dd0460820bf0a92b644df4b953d6129d8281",
+  "summary": "7cb322e19ea08a74ac46079be5f1ae7228a222f4",
+  "note": "43270908f5978354bfbda1fc3dec11b48948de2f",
+  "mixed": [
+    {
+      "sh": "4,1",
+      "n": 111,
+      "sha": "9194019355203022866b027be62b7233f787a666",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": false,
+        "min": "-3009942423287",
+        "weightedMin": "2010649537932",
+        "updates": 1,
+        "sweeps": 2,
+        "comparisonQuadratic": "6882268150979996248967016808"
+      },
+      "controls": []
+    },
+    {
+      "sh": "3,2",
+      "n": 128,
+      "sha": "efbdd8f68eb23cdd8ba55060c26344e1feaaf956",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": false,
+        "min": "-3478817175418",
+        "weightedMin": "9812828579039",
+        "updates": 1,
+        "sweeps": 2,
+        "comparisonQuadratic": "7901466705687288228237454977"
+      },
+      "controls": []
+    },
+    {
+      "sh": "2,1",
+      "n": 170,
+      "sha": "7e7bc240eddd3a98556fc8915edc8108f8730ef5",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": false,
+        "min": "-3103257061935",
+        "weightedMin": "6217799755698",
+        "updates": 1,
+        "sweeps": 2,
+        "comparisonQuadratic": "10544621128712084425274607894"
+      },
+      "controls": []
+    },
+    {
+      "sh": "1,0",
+      "n": 204,
+      "sha": "c66212543a38b79410ffd1f20c26122fa9206389",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": false,
+        "min": "-4993973800454",
+        "weightedMin": "5016974778934",
+        "updates": 5,
+        "sweeps": 4,
+        "comparisonQuadratic": "12468235616323731739301557692"
+      },
+      "controls": []
+    }
+  ],
+  "rest": [
+    {
+      "typ": "even",
+      "sh": "6,4",
+      "n": 1,
+      "count": 8,
+      "sha": "cf90076e884c95a017e9eee249aa20fc49fa192b",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "41763725675491"
+      },
+      "controls": []
+    },
+    {
+      "typ": "even",
+      "sh": "6,2",
+      "n": 4,
+      "count": 8,
+      "sha": "9d49730cc08e9201a2b0f75125fc3ba8543aaa8b",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "40660761144350"
+      },
+      "controls": []
+    },
+    {
+      "typ": "even",
+      "sh": "5,5",
+      "n": 4,
+      "count": 4,
+      "sha": "28075b7898973342159277ad7ae0a95b88e307e8",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "40573179065218"
+      },
+      "controls": []
+    },
+    {
+      "typ": "even",
+      "sh": "5,1",
+      "n": 9,
+      "count": 8,
+      "sha": "30435194adace7e79ac6406668377976656271dd",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "39435712240575"
+      },
+      "controls": []
+    },
+    {
+      "typ": "even",
+      "sh": "5,3",
+      "n": 5,
+      "count": 8,
+      "sha": "fda829429e9962a595b284422cdd6b28b75676c2",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "40823596357669"
+      },
+      "controls": []
+    },
+    {
+      "typ": "even",
+      "sh": "3,1",
+      "n": 18,
+      "count": 8,
+      "sha": "b233c14f2e2459d1685ac50cc097f68b2b5626cf",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "39475660130754"
+      },
+      "controls": []
+    },
+    {
+      "typ": "even",
+      "sh": "4,2",
+      "n": 8,
+      "count": 8,
+      "sha": "59891c0471e62c30796942b33093fd0685dfcd61",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "40164444867804"
+      },
+      "controls": []
+    },
+    {
+      "typ": "even",
+      "sh": "2,2",
+      "n": 24,
+      "count": 4,
+      "sha": "ad24183c6002a3d39fd4edc4cf7b91dcfcae15e9",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "36414132485114"
+      },
+      "controls": []
+    },
+    {
+      "typ": "even",
+      "sh": "6,0",
+      "n": 3,
+      "count": 4,
+      "sha": "bb44394d666764b9df9af30e72cf4ec0290fc96c",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "41630100013033"
+      },
+      "controls": []
+    },
+    {
+      "typ": "even",
+      "sh": "3,3",
+      "n": 14,
+      "count": 4,
+      "sha": "9fc3928e3b7bce4a2095538c44fbc01c949c0482",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "39276122154913"
+      },
+      "controls": []
+    },
+    {
+      "typ": "even",
+      "sh": "2,0",
+      "n": 19,
+      "count": 4,
+      "sha": "713e8d199b1a397e5bd3c92b69ebcfbf5e32449b",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "39960621114483"
+      },
+      "controls": []
+    },
+    {
+      "typ": "even",
+      "sh": "4,0",
+      "n": 12,
+      "count": 4,
+      "sha": "735bb2d9fa520d7f148bd7392d035959a2b4df14",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "38968461470218"
+      },
+      "controls": []
+    },
+    {
+      "typ": "even",
+      "sh": "1,1",
+      "n": 26,
+      "count": 4,
+      "sha": "5129018e3949de62a2f5d980ba9e91f62ebb00d3",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "38834140084388"
+      },
+      "controls": []
+    },
+    {
+      "typ": "even",
+      "sh": "0,0",
+      "n": 36,
+      "count": 1,
+      "sha": "6d231ebd0398082808aba866380196c873e6cb20",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "37051909906353"
+      },
+      "controls": []
+    },
+    {
+      "typ": "even",
+      "sh": "8,0",
+      "n": 1,
+      "count": 4,
+      "sha": "a4262dc0df6fe4cdefefffc279de0663bd117feb",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "41459051874446"
+      },
+      "controls": []
+    },
+    {
+      "typ": "even",
+      "sh": "7,3",
+      "n": 1,
+      "count": 8,
+      "sha": "5216818723e51c3966153fde759c58b56e23d7de",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "41327218092629"
+      },
+      "controls": []
+    },
+    {
+      "typ": "even",
+      "sh": "7,1",
+      "n": 1,
+      "count": 8,
+      "sha": "5939eb6494a8a781b4078aa6ce20a1eda6bad68d",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "41602009401656"
+      },
+      "controls": []
+    },
+    {
+      "typ": "even",
+      "sh": "4,4",
+      "n": 2,
+      "count": 4,
+      "sha": "112ed8136b3fb9f116063a6486bcd2639772cc95",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "41618058662074"
+      },
+      "controls": []
+    },
+    {
+      "typ": "highodd",
+      "sh": "8,1",
+      "n": 10,
+      "count": 8,
+      "sha": "9d96e825950103518e78e396745c703e04c4afa3",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "64920329123174"
+      },
+      "controls": []
+    },
+    {
+      "typ": "highodd",
+      "sh": "7,4",
+      "n": 12,
+      "count": 8,
+      "sha": "29b38f1822de861a58bd1a48d78272f7e3b7f424",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "64878735839494"
+      },
+      "controls": []
+    },
+    {
+      "typ": "highodd",
+      "sh": "7,0",
+      "n": 22,
+      "count": 4,
+      "sha": "0f38c486f02c0a81f5cf1beb660c60bd8aa2a7ae",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "64525473356250"
+      },
+      "controls": []
+    },
+    {
+      "typ": "highodd",
+      "sh": "5,4",
+      "n": 40,
+      "count": 8,
+      "sha": "c172bf8acb6e4827fe12f3545e4eba6ec7c558d2",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "62047963403547"
+      },
+      "controls": []
+    },
+    {
+      "typ": "highodd",
+      "sh": "5,0",
+      "n": 76,
+      "count": 4,
+      "sha": "c3040348797a3772580a435d27c3ac3dd948e088",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "60687116597296"
+      },
+      "controls": []
+    },
+    {
+      "typ": "highodd",
+      "sh": "4,3",
+      "n": 72,
+      "count": 8,
+      "sha": "db6bd98c31c7465ecd64b47f959e7da4a73f1549",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "62105260968972"
+      },
+      "controls": []
+    },
+    {
+      "typ": "highodd",
+      "sh": "7,2",
+      "n": 26,
+      "count": 8,
+      "sha": "85eb301c76c977c359445cfb2bb2bed12442d333",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "62913592705323"
+      },
+      "controls": []
+    },
+    {
+      "typ": "highodd",
+      "sh": "5,2",
+      "n": 56,
+      "count": 8,
+      "sha": "3694ba3335ef2eb2b86fde9abaf58232d1173e9d",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "63225304415780"
+      },
+      "controls": []
+    },
+    {
+      "typ": "highodd",
+      "sh": "6,1",
+      "n": 44,
+      "count": 8,
+      "sha": "ace7275e0d426f1ac191c10c37cc069f286bbb69",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "61893880937626"
+      },
+      "controls": []
+    },
+    {
+      "typ": "highodd",
+      "sh": "3,0",
+      "n": 134,
+      "count": 4,
+      "sha": "f01e84970c8bf3870933dc26e727291d3da90b96",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "60917581577545"
+      },
+      "controls": []
+    },
+    {
+      "typ": "highodd",
+      "sh": "6,3",
+      "n": 31,
+      "count": 8,
+      "sha": "ab016415f388b2e211cbe8b9f90e50dd8d94289d",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "62194241599496"
+      },
+      "controls": []
+    },
+    {
+      "typ": "highodd",
+      "sh": "6,5",
+      "n": 14,
+      "count": 8,
+      "sha": "b38d136ba141800544df5a1251334bbe8b57ee1b",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "64990158354194"
+      },
+      "controls": []
+    },
+    {
+      "typ": "highodd",
+      "sh": "10,3",
+      "n": 1,
+      "count": 8,
+      "sha": "01211f7bf688a6896b624414a34c045efa01fdc9",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "66891524977316"
+      },
+      "controls": []
+    },
+    {
+      "typ": "highodd",
+      "sh": "10,1",
+      "n": 1,
+      "count": 8,
+      "sha": "ec7f87b745cb6ae77a3d6d208875116f31e3a6d6",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "67048346726258"
+      },
+      "controls": []
+    },
+    {
+      "typ": "highodd",
+      "sh": "9,4",
+      "n": 4,
+      "count": 8,
+      "sha": "6aa9af4918292e4845df6ae686f4e8d79dac53c8",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "65585249936795"
+      },
+      "controls": []
+    },
+    {
+      "typ": "highodd",
+      "sh": "9,0",
+      "n": 8,
+      "count": 4,
+      "sha": "f41f8645b61ecdebc1faed67bc5f8258a83b10c5",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "64021749534901"
+      },
+      "controls": []
+    },
+    {
+      "typ": "highodd",
+      "sh": "9,6",
+      "n": 1,
+      "count": 8,
+      "sha": "1c65fa1a0e9b37662c2a08049135b32ef24b8faa",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "66789896801409"
+      },
+      "controls": []
+    },
+    {
+      "typ": "highodd",
+      "sh": "8,7",
+      "n": 1,
+      "count": 8,
+      "sha": "179808d59d85390f9de12a98712b98991e6a1f01",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "66748501853497"
+      },
+      "controls": []
+    },
+    {
+      "typ": "highodd",
+      "sh": "8,3",
+      "n": 6,
+      "count": 8,
+      "sha": "00a87cbb6987ed0ecc41c04551bcc3dd3068e73f",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "64922757689098"
+      },
+      "controls": []
+    },
+    {
+      "typ": "highodd",
+      "sh": "7,6",
+      "n": 5,
+      "count": 8,
+      "sha": "7297bca884c0d1a27549bc98c3dab08cdfe56270",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "65734613135525"
+      },
+      "controls": []
+    },
+    {
+      "typ": "highodd",
+      "sh": "9,2",
+      "n": 3,
+      "count": 8,
+      "sha": "8c566c88b73c578caa4aa514098b03da852af14e",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "66556109618090"
+      },
+      "controls": []
+    },
+    {
+      "typ": "highodd",
+      "sh": "8,5",
+      "n": 2,
+      "count": 8,
+      "sha": "b16a15e724256fdc84b66a48e401bc69c987381d",
+      "pass": true,
+      "direct": {
+        "pass": true,
+        "unweighted": true,
+        "min": "67033062108358"
+      },
+      "controls": []
+    }
+  ]
+}

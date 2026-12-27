@@ -3220,3 +3220,7 @@ Actual tV/square_16_P_5_0.01, periodic spinless4×4, 4368 CAR states, 16×273 mo
 ## Actual J1J2 periodic P16 j=.65 unique first B1 singlet and full gap (December 27)
 
 Actual 4×4 J2/J1=.65, full M0 12870/36 blocks, central199 split A1 107/B1 92. Exact L0 −8.641, L1 −8.566, C2 −8.545 J, explicit pure S0 trials U0−8.630119585108/U1−8.555179022590. Independently all39 blocks/1105577 exact residual entries, 27 weighted-only and12 direct, alternate pure-spin and symmetry orbit construction, exact 199 lift rounds. Every integer spin irrep contributes one M0 component. Unique full ground S0 A1 k0 and unique first S0 B1 k0; ground interval [−8.641000000000,−8.630119585108], first [−8.566000000000,−8.555179022590], full gap **[.064119585108,.085820977410] J**, next spacing≥.010179022590. Scope only finite system, no physical phase/TDL or coupling crossing inference. [Independent FULL PASS](research/certified-J1J2-P16-j065-full-first-excitation/INDEPENDENT.md).
+
+## Continued register
+
+New independently verified results continue in [Certified Physical-State Results, volume II](CERTIFIED_PHYSICAL_STATE_RESULTS_II.md). This volume remains an immutable historical register except corrections.
