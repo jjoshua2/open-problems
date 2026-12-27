@@ -1,0 +1,33 @@
+{
+ "instance_id": "HEG3D/sc_14_P_7_7_40",
+ "instance_sha256": "88a0bcf0ccf258131b953ca69711125f43f7cbe83c9615593cbd3f25e8093801",
+ "verifier": "research-stable 2.6 (based on QMBL v1.14.3)",
+ "diagnostic_only": true,
+ "qualified": false,
+ "seed": 510264,
+ "checks": [
+  {
+   "name": "repeat",
+   "pass": true
+  },
+  {
+   "name": "antisymmetry",
+   "value": 2.2382096176443156e-13,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (20 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 1.5987211554602254e-13,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "n_inputs": 8,
+ "n_finite": 8,
+ "state_hash": "603884097b55cd7e",
+ "route": "HEG3D",
+ "scope": "fixed inputs, repeatability and the checks listed below",
+ "pass": true,
+ "wall_s": 16.888203069000156
+}

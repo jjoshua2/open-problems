@@ -47,12 +47,14 @@ def parent():
     return par.Kern(lib,params,42)
 
 
-def sample(seed):
+def sample(seed, *, seeds=SEEDS, log_fn=log_tilt, parts_fn=None):
     path = Path(f'39/{seed}.npz')
     if path.exists():
         raise FileExistsError(path)
-    assert seed in SEEDS
-    one = seed==SEEDS[-1]
+    assert seed in seeds
+    one = seed==seeds[-1]
+    if parts_fn is None:
+        parts_fn = lambda x: tilt(x,SPEC)
     chains,draws,thin = 64,1536,21
     rng = np.random.default_rng(seed)
     kernel = parent()
@@ -63,9 +65,9 @@ def sample(seed):
         print(round(time.perf_counter()-tic,1), *msg,flush=True)
     x = rng.uniform(0,L,size=(chains,42))
     def amplitude(y):
-        return kernel.logpsi(y)[1]+log_tilt(y)
+        return kernel.logpsi(y)[1]+log_fn(y)
     la = amplitude(x)
-    np.testing.assert_allclose(log_tilt(x),tilt(x,SPEC)[0],rtol=0,atol=1e-12)
+    np.testing.assert_allclose(log_fn(x),parts_fn(x)[0],rtol=0,atol=1e-12)
     step = (1 if one else .3)*C.spacing(cell)
     def sweep(k):
         nonlocal x, la
@@ -111,7 +113,7 @@ def sample(seed):
         g = np.empty_like(x)
         kernel.l.lapl(x,len(x),a,b,c,g.ctypes.data)
         sign = kernel.logpsi(x)[0]
-        u,du,lu = tilt(x,SPEC)
+        u,du,lu = parts_fn(x)
         cost = .5*(du*du).sum(1)
         shift = -.5*lu-(g*du).sum(1)-cost
         rows.append((sign,a+u,-.5*(b+c)+shift,g+du,u,cost,shift))

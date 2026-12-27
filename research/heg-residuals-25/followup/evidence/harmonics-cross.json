@@ -1,0 +1,24 @@
+{
+  "state_sha256": "273344f58c68d7d8bcb613e86f10b8edd17a934a9dbe09f41a37822297aa3125",
+  "seeds": [
+    390260,
+    390261
+  ],
+  "positions": 256,
+  "chunk": 8,
+  "units": "atomic units for total energy and gradient terms",
+  "log_max": 4.263256414560601e-14,
+  "phase_max": 1.2246467991473532e-16,
+  "revrev": {
+    "kinetic_max": 1.457167719820518e-16,
+    "kinetic_rms": 4.572985411142231e-17,
+    "energy_max": 1.1102230246251565e-16,
+    "gradient_energy_max": 4.3021142204224816e-16
+  },
+  "fdpsi": {
+    "kinetic_max": 1.4632533917174895e-08,
+    "kinetic_rms": 5.205332688702667e-09,
+    "energy_max": 1.4632533851255403e-08,
+    "gradient_energy_max": 4.3021142204224816e-16
+  }
+}
