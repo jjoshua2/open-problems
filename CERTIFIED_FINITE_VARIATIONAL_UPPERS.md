@@ -1210,3 +1210,13 @@ Actual Holstein/chain_16_O_e4_w1_g1, four spinful electrons, t=ω=g=1, no oscill
 | Holstein/chain_24_P_e4_w1_g1 | −10.716032505595 t | −10.716032505595 | Exact O16 translated full trial, exterior vacuum |
 | Holstein/chain_24_O_e4_w1_g1 | −10.716032505595 t | −10.716032505595 | Exact O16 translated full trial, exterior vacuum |
 | Holstein/chain_60_O_e4_w1_g1 | −10.716032505595 t | −10.716032505595 | Exact O16 translated full trial, exterior vacuum |
+
+## Holstein O24/O60 open translated span and P24 cyclic trial exact uppers (December 27)
+
+Actual four-electron t=ω=g=1 source geometries, prior independently verified five-translate O16 U−10.716032505595 exterior-vacuum for all3. Fixed open span13/49 and periodic full24 signed cyclic translations. Exact d5..10 group SHA256 cross matches, d11/12 zero and all farther open d vanish by support. Periodic physical CAR translation wrap counts signs, all1650 T powers/6050 CAR covariance/286 negative wraps and all d0..12 seam hops zero, Hermitian negative d via reverse; equal all24 trial T-invariant K0 (trial only). Independent all16 directed endpoints and 50-digit interval nesting. O24 U−10.724125475292 (true additional≥.008092969696, .01 primary nonwin), O60 U−10.726816926308 (≥.010784420712 PASS), P24 U−10.727128282185 (≥.011095776589 PASS). All .02 stretch nonwins, nominal DMRG stronger, no physical ground momentum, new lower, TDL or phase. [Independent FULL PASS](research/certified-Holstein-larger-span-cyclic-translated-upper/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_24_O_e4_w1_g1 | −10.724125475292 t | −10.724125475292 | Exact 13-copy open full-oscillator translated trial |
+| Holstein/chain_60_O_e4_w1_g1 | −10.726816926308 t | −10.726816926308 | Exact 49-copy open full-oscillator translated trial |
+| Holstein/chain_24_P_e4_w1_g1 | −10.727128282185 t | −10.727128282185 | Exact 24-copy signed cyclic full-oscillator trial |

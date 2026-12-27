@@ -109,3 +109,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## Overlapping translations of a full oscillator trial improve open Holstein O16 and three held-outs (December 27)
 
 [Independent FULL PASS](research/certified-Holstein-O16-translated-O12-coherent-CI-upper/independent/INDEPENDENT_AUDIT.md): five overlapping O12 coherent/residual/rank2 translations lower exact O16 upper to−10.716032505595 (gain≥.027582016274 t), passing both material gates. Independence alternate polynomial derivative cross contractions and all d1 139 group hashes, d2–4 full hashes, untruncated physical trial. Exterior-vacuum embedding transfers identical energy to actual P24/O24/O60 and all prior active uppers improve. Nominal DMRG still stronger, no lower, TDL or phase claim.
+
+## Larger translated span with signed physical periodic orbit (December 27)
+
+[Independent FULL PASS](research/certified-Holstein-larger-span-cyclic-translated-upper/independent/INDEPENDENT_AUDIT.md): exact d5–10 cross contraction extends O16 to open13/49 and periodic24 copies; farther terms exactly zero by electronic support, full cyclic CAR/shifts verified. Additional .00809/.01078/.01110 t gains for O24/O60/P24, latter two material .01 pass; all .02 stretch miss. Cyclic trial is K0 only, not actual ground identity or TDL. Shows transferable finite variational coherent residual subspace without physical phonon truncation.
