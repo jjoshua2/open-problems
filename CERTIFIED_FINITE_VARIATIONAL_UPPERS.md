@@ -1165,3 +1165,11 @@ Actual neutral all-electron Atom/B_q0_s1_none, fixed3+2. Tuned 14 spatial orbita
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/B_q0_s1_none | −24.591690643218 Ha | −24.591690643218 | Exact angular/virtual CI full-continuum trial |
+
+## Li594 exponent-conditioned vs fixed-grid exact controlled continuation (December 27)
+
+Actual neutral all-electron Atom/Li_q0_s1_none, prior exact ECG494 U−7.478013890311. Fixed preregistered594 cap; both arms same core common pool5513, 8000 attempted each; accepted8462/8463, identical 793 mutations. Exact exponent-conditioned U−7.478032911605 Ha, true gain [19.021294,19.021295] µHa; fixed U−7.478032472286, gain [18.581974,18.581975]. Both miss preregistered fallback20µHa and tighter FermiNet/Psiformer +2σ targets by20.088395/26.088395 µHa for best conditioned. Matched advantage shrinks rank534 1.113489→564 .690450→594 .439319 µHa. Exact selected22 relative directions vs14 control extras, no speed claim because conditioned interrupted/restarted; original and resumed534 same basis prefix but q differs, independent exact original witness checked. Independent all7/21 ticks/intersections,462330 primitive calculations,164 structured selected SPD witnesses, all200 decision mappings and six full re-rankings. No cap growth, nominal VMC stronger, L−7.803 unchanged, no phase or true-ground agreement. [Independent FULL PASS](research/certified-Li-594-exponent-conditioned-control-nonwin/INDEPENDENT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Li_q0_s1_none | −7.478032911605 Ha | −7.478032911605 | Exact exponent-conditioned ECG rank594 |

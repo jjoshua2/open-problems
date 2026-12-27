@@ -1,0 +1,29 @@
+{
+  "status": "Exact author complete, primary/stretch/fallback nonwins, peer pending",
+  "instance": "Atom/Li_q0_s1_none",
+  "files": {
+    "prereg.json": "00f1730a658c8a8dd1fed0b9aa3d2149461d7599",
+    "proposal.js": "912c7d76bd168be6572c58901a8809c243a0a151",
+    "resume.js": "38f1ecded0938ce81e7dab3e4e330dd07ada6478",
+    "inputs.json": "49af0a7dadd15a47e38ef491db9804e4091a6afd",
+    "verify.js": "4733090f32cc5886ebf50c3e5837304a6dea0820",
+    "rows.json": "6c148b983951242860250a5787d584692538a8ae",
+    "telemetry.json": "047f6fa5b10ca9275e7732776aa4896a7f4e96b7",
+    "conditioned-final.json": "8a50ee421522a6c65869f76b417f73148d0e1148",
+    "fixed-final.json": "653b143fd5586cf1208bb813ab9f9a5d6c43e3e2",
+    "prior494.json": "21da605d6722b5006171c6245410f54e3751fdab",
+    "prior494-inputs.json": "83f60fb4aa1277d9ec6c084ed8cbee0d9a2dd607",
+    "source.json": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+    "prior-lower.csv": "1e6631be22d315ddfe30721e4a3deee3a28bceb3",
+    "cond534.json": "2a62c5d77aac00c31270aeed4e7a01e9245db42e",
+    "cond564.json": "6c1d17c70d7ab0f78369e43eb25a708f452aacb4",
+    "cond594.json": "6f65618078c9600af73e53bbd34dde1dd6249408",
+    "fixed534.json": "b9adc1cec222e2f9fcabc87cb55e69f68a66c572",
+    "fixed564.json": "032fb6019250ee875d8605d5679cc8e47851d35b",
+    "fixed594.json": "30f813e48f7971265d8fe7b6ae7456822d5716e5",
+    "cond534-resumed.json": "f86dd83ac6cbb4186e135d28a44120f86d228746",
+    "AUTHOR.md": "27bc2ae00a56384c62088342b03209b19533b36a",
+    "prior494-peer-manifest.json": "8969a202b5b0ea022e42adc144be2779bf8de99c"
+  },
+  "readbackVerified": true
+}

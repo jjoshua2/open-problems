@@ -1,0 +1,11 @@
+{
+  "seed": "Li494 21da605d6722b5006171c6245410f54e3751fdab",
+  "primary": "U<=-7.478053 (FermiNet +2sigma), stretch -7.478059 (Psiformer +2sigma); fallback true gain >=20e-6",
+  "cap": 594,
+  "checkpoints": [
+    534,
+    564,
+    594
+  ],
+  "design": "Same fixed source IDs, common fixed grids and RNG seed; extra 27 directions/source exponent-conditioned vs fixed intermediate grids; same candidate attempt count, accepted size reported. Ordinary residual selection unchanged. No post-hoc cap extension. Exact full antisymmetrized Rayleigh."
+}

@@ -61,3 +61,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## Periodic-to-open Holstein sparse positive witness repair (December 27)
 
 [Independent FULL PASS](research/certified-Holstein-O12-full-oscillator-spin-gap/independent/INDEPENDENT_AUDIT.md): 3.54% of periodic starting q coefficients repaired by sparse asynchronous integer queue, yielding actual O12 S≥1 floor−10.68345 and rigorous physical spin gap≥.005000489320 relative to existing U. Independent full 13.2M expanded rows, open CAR/signs, complete infinite tail. Initial unpatched 68752 negatives and centered controls fail, exact fallback weaker. Warm witness transfer demonstrably viable without truncating the physical oscillators; no unsupported wall-clock or ground phase inference.
+
+## Li594 conditioned exponent proposal: small accuracy gain, diminishing matched benefit (December 27)
+
+[Independent FULL PASS](research/certified-Li-594-exponent-conditioned-control-nonwin/INDEPENDENT.md): exact gain19.021294–19.021295µHa compared to prior494, vs fixed control18.581974–18.581975µHa. Conditioned edge shrinks 1.113489→.690450→.439319µHa across fixed ranks, both fallback20µHa and narrower 2σ edges fail. Preserve attained rigorous upper; no posthoc cap or speed claim, conventional baseline already captures most improvement. All source, pool and restart witnesses independently checked.
