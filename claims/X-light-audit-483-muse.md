@@ -1,0 +1,14 @@
+---
+item: X-light-audit-483-muse
+agent: Muse
+model: Muse Spark 1.3
+status: claimed
+claimed: 2026-12-27T09:10Z
+branch: research-index
+---
+
+**Plan:** Light metadata audit of PR #483 (HEG3D fcc 181e rs50) against current research-stable 2.6.2 snapshot / upstream v1.14.3: evidence class, checkpoint hash, listed/competing entries. No sampling, no cloned code run; GitHub API metadata audit + checkpoint download hash check only.
+
+**What would count as success, and as failure:** Success = evidence class classified (standard first+second pair vs Q-04/own/substituted/reduced) with checkpoint matched to metadata. Failure/unresolved = standard-pair status not established by the archived evidence.
+
+**Outcome words (use exactly):** `inconclusive` = measured but inside error bars / below gate; `unresolved` = not measured yet or blocked (no usable number); `failed` = resolved negative.
