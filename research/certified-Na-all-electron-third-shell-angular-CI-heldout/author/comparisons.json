@@ -1,0 +1,58 @@
+[
+  {
+    "a": "simpleAnchor",
+    "b": "transferD-Shalf",
+    "gain": [
+      "1062360194768",
+      "1062360194769"
+    ]
+  },
+  {
+    "a": "simpleAnchor",
+    "b": "transferAnchor",
+    "gain": [
+      "702260095098",
+      "702260095099"
+    ]
+  },
+  {
+    "a": "simpleSP",
+    "b": "simpleD",
+    "gain": [
+      "86355451037",
+      "86355451038"
+    ]
+  },
+  {
+    "a": "transferSP",
+    "b": "transferD",
+    "gain": [
+      "81486566429",
+      "81486566430"
+    ]
+  },
+  {
+    "a": "simpleD",
+    "b": "transferD",
+    "gain": [
+      "793526310922",
+      "793526310923"
+    ]
+  },
+  {
+    "a": "tightDonorAnchor",
+    "b": "transferAnchor",
+    "gain": [
+      "9824743944743",
+      "9824743944744"
+    ]
+  },
+  {
+    "a": "transferD",
+    "b": "transferD-Shalf",
+    "gain": [
+      "0",
+      "1"
+    ]
+  }
+]

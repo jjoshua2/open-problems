@@ -1306,3 +1306,11 @@ Exact ground trial U−8.630119585108 physical J total, source Pauli total−34.
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | J1J2/square_16_P_0.65 | -8630119585108/16000000000000 J/site | -34520478340432/1000000000000 | Exact finite pure S0 A1 Rayleigh trial |
+
+## Actual all-electron Na angular CI and fixed diffuse third-shell control (December 27)
+
+Actual Atom/Na_q0_s1_none, Z=N11 fixed6+5, all-electron (not ECP). Strict Ne 11/10 donor core exponent and power coefficient transfer, no refit; fixed diffuse valence s=.55 vs literal tight donor s2.80 bare control. Fourteen orbitals and fixed spatial cap3, full parity115236, D3677/SP211/bare1 exact; 27 simple core grid. Independent alternate 75-digit incomplete-gamma and signed wedge all38 rows/557554 contractions, exact spin projection and explicit lowered M−1/2 mirror 3438 words (both pure doublet). Simple bare/SP/D−160.732552199922/−160.915030632730/−161.001386083768; strict donor−161.434812295021/−161.713425828262/−161.794912394691. **U−161.794912394691 Ha**. Matched simple bare gain [1.062360194768,1.062360194769], same D transfer [.793526310922,.793526310923], donor SP→D [.081486566429,.081486566430]. Tight s2.80 bare−151.610068350278: diffuse control gain [9.824743944743,9.824743944744] only within fixed family. First dedicated checked literal upper (not prior worldwide record); nominal LAVA still .460177605309 Ha stronger. No actual ground doublet identity, L or global lower. [Independent FULL PASS](research/certified-Na-all-electron-third-shell-angular-CI-heldout/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Na_q0_s1_none | −161.794912394691 Ha | −161.794912394691 | Exact pure doublet angular multizeta CI with fixed diffuse third-shell valence |

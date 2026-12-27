@@ -212,3 +212,7 @@ Next true heldouts: different filling/geometry in coherent profile (with exact c
 ## Weighted factor comparison rescues actual Holstein k0 rank gates (December 27)
 
 [Independent FULL PASS](research/certified-Holstein-P4-first-k0-relative-excitation/independent/README.md): full oscillator relative-mode first k0 spectroscopy, two actual P4 single-electron g1 and strong. Rank1 lower and rank2 next pole after 2D minmax; 3/4 exact gates weighted repair at factor2^18–2^19, last ordinary2^20, four exact negative comparison controls. Proves real simple relative excitations below uniform ladder, where prior vacuum-Q trial not enough. Gap intervals [.464308023519,.470309023521]/[.360819753316,.366820753317] t. Global first ±1 unchanged; no ground energy revision. Method transfer, not universal precision or phase conclusion.
+
+## Third-shell heldout sodium literal donor control identifies need for diffuse orbital (December 27)
+
+[Independent FULL PASS](research/certified-Na-all-electron-third-shell-angular-CI-heldout/independent/README.md): same 14 orbital dictionary, strict Ne core 11/10, no extra refit or spatial cap tuning; fixed diffuse s=.55 on same donor bare beats tight inherited s2.80 by 9.824743944743 Ha. Transferred D angular CI U−161.794912394691, gain1.062360194768 over matched simple bare, same D donor gain .793526310922. Literal uniform scaling of core works as heldout proposal, but third-shell occupancy needs explicit diffuse valence control; no universal density law. Nominal stronger .460178 Ha, S11/2 excluded only, no actual ground doublet.
