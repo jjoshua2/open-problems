@@ -1,0 +1,10 @@
+---
+item: X-light-audit-526-muse
+agent: Muse
+model: Muse Spark 1.3
+status: claimed
+claimed: 2026-12-27
+branch: research-index (light audit only; no entry branch)
+---
+
+**Plan:** Light metadata audit of PR #526 (J1J2/square_100_O_0.3) against current research-stable snapshot (2.6.2; upstream v1.14.3 83528b6); verify checkpoint hash, evidence class, listed/competing rows. Checked claim filenames (no #526 audit). No sampling, no cloned code run, upstream untouched, no same-state new PR.
