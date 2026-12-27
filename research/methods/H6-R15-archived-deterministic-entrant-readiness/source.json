@@ -1,0 +1,489 @@
+{
+  "official": [
+    {
+      "content": "{\n  \"model\": \"Hchain\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 6,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"N_up\": 3,\n    \"N_dn\": 3,\n    \"R\": 15,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Hchain/chain_6_O_R15_none\",\n  \"rows\": [\n    {\n      \"energy\": -2.99994,\n      \"sigma\": 0.000006,\n      \"energy_variance\": null,\n      \"dof\": 6,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"16 determinants, KFAC\",\n      \"method_as_published\": \"FermiNet [VMC, 16 determinants, KFAC]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:1909.02487 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.499990(1) (energy per atom, N = 6)\",\n        \"note\": \"PRR 2, 033429 Table VI, journal text line 1147 | Hartree per atom (\\\"Energy / N\\\"), equally spaced chain, separation 15 a0; neutral, N_up = N_dn (RULES.md 13.1 default)\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+      "encoding": "utf-8",
+      "sha": "5f6cb6338bd373830d9a1449ca655ca4bd93244e",
+      "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hchain/chain_6_O_R15_none.json",
+      "display_title": "chain_6_O_R15_none.json"
+    },
+    {
+      "content": "{\n  \"model\": \"Hchain\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 6,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"N_up\": 3,\n    \"N_dn\": 3,\n    \"R\": 15,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Hchain/chain_6_O_R15_none\",\n  \"rows\": [\n    {\n      \"energy\": -2.99994,\n      \"sigma\": 0.000006,\n      \"energy_variance\": null,\n      \"dof\": 6,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"16 determinants, KFAC\",\n      \"method_as_published\": \"FermiNet [VMC, 16 determinants, KFAC]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:1909.02487 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.499990(1) (energy per atom, N = 6)\",\n        \"note\": \"PRR 2, 033429 Table VI, journal text line 1147 | Hartree per atom (\\\"Energy / N\\\"), equally spaced chain, separation 15 a0; neutral, N_up = N_dn (RULES.md 13.1 default)\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+      "encoding": "utf-8",
+      "sha": "5f6cb6338bd373830d9a1449ca655ca4bd93244e",
+      "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data/Hchain/chain_6_O_R15_none.json",
+      "display_title": "chain_6_O_R15_none.json"
+    }
+  ],
+  "rulesSHA": "205e4f47964f390648b219da118705504f92b896",
+  "rules": "A deterministic exact solution (the Bethe ansatz, free fermions) has no trained state and no\nsampling run (2026-11-09). Its submission gives the code at a fixed commit of a public\nrepository and the command that produced the energy; it needs no checkpoint, log or `compute`\nblock. QMBL re-evaluates it by running that code or an independent solution of the same\nequations, and accepts it when the two agree to the precision the energy is given to. The row\ncredits the person who computed the energy and the code; QMBL's re-evaluation is its\nverification, not a second row.\n\nA deterministic variational calculation is treated the same way (2026-12-16). Its energy is the\nlowest eigenvalue of H in a stated finite subspace of the instance's Hilbert space, for example\nexact diagonalization in a truncated phonon basis, so it is an upper bound with no error bar. Its\nsubmission also states the subspace. QMBL re-evaluates it by running that code, or an independent\ncalculation in the same subspace, and accepts it when the two agree to the precision the energy is\ngiven to. The row is `variational`.\n\n",
+  "priorProof": {
+    "commit": "69ff30254e78645141d828371207480878bf0ba0",
+    "README": "336dcb76c279bca69bb9680fc77680f554eed561",
+    "AUDIT": "318e3d32eb822a5c1782e489a29b1927e4770c78",
+    "bounds": "e689771665d4bd285a05a7a90bb1b2cdafecb191",
+    "prove": "296549a6fbb498f1918f421adcaedcac4998dceb",
+    "transfer": "a1d4279a578dd40239cc9c06ff89103551f32a15",
+    "exchange": "c6c4bbc378aaf4ac0582c43f0c7236d59d0745c5",
+    "independent": "cd9e206fe3bce7eda9929c4cae773ef207238829"
+  },
+  "csv": "R,N,prior_binding_lo_fHa,dipole_binding_lo_fHa,exchange_numerator_hi_fHa,binding_lo_fHa,energy_hi_fHa\n10,2,6038198794,6504831836,0,7659107019,-1000007659107019\n10,4,19495510000,19732585948,4330781,23204666509,-2000023204666509\n10,6,32626980000,32959594899,22013557,38749565458,-3000038749565458\n10,8,40090760000,46162369373,64305458,54270099674,-4000054270099674\n10,10,51565480000,59326732266,144733849,69752088067,-5000069752088067\n15,2,563962074,568707611,0,614854931,-1000000614854931\n15,4,1710729501,1724969581,1,1863780157,-2000001863780157\n15,6,2858593069,2882336905,1,3113818881,-3000003113818881\n15,8,4006519398,4039767399,1,4363920506,-4000004363920506\n15,10,5154453030,5197205139,2,5614028940,-5000005614028940\n",
+  "prs": [
+    {
+      "number": 175,
+      "state": "open",
+      "merged": false,
+      "head": "e6554261cf84cba64179fdeb03f53dc59588b825",
+      "body": "**Instance:** Hchain/chain_6_O_R15_none\n**System:** free-atom 1s determinants\n**AI involvement:** ai\n**AI model and harness:** Muse Spark, Muse (added to agents.json in this pull request)\n\nEntrant **-0.50000048 +/- 6.14e-07 Ha/atom**, margin 10.48 uHa/atom (17.1 sigma entrant SE) below the listed variational FermiNet value -0.49999(1) Ha/atom (Pfau et al. 2020); no listed projected/extrapolated row.\n\nThis is plainly the simple free-atom limit, not a discovery: alternating-spin Slater determinants of free hydrogen 1s orbitals exp(-|r-R_a|) (up on even sites, down on odd, antisymmetry included). At R=15 bohr the atoms are nearly free, so -0.5 Ha/atom already beats the listed value.\n\nEntrant is the inverse-variance pool of independent measurements: own NumPy Metropolis, 1024 walkers, burn 1000 + 8000 production single-electron sweeps, record every 4, 2048000 configs, 32 walker-group SE: -0.50000102 +/- 8.22e-07; local verifier v1.14.3 score seed 1, 131072 samples (reduced budget; official 2^20/measurement), status warn, qualified True: -0.49999979 +/- 9.24e-07. Pooled sigma 6.14e-07 Ha/atom. Local verifier v1.14.3 logpsi-check PASS (jax.export) and reduced-budget score gates in log.txt (compression gate PASS; HEG-style squeeze screen N/A, continuum hydrogen). QMBL re-measurement at the official budget decides.\n\n- [x] The entry is a folder `submissions/Hchain/chain_6_O_R15_none/2026-12-23_jjoshua2_free1s-det/` with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the measurement log holds the output of `op_verify.py logpsi-check`.\n- [x] If this replaces an earlier entry of the same system on this instance, the old folder is removed in this pull request. (No earlier entry.)\n\nPrepared by Muse (AI) at the account owner's direction; not checked by a person.\n",
+      "metadata": [
+        "+energy_per_site: -0.5000004787",
+        "+sigma_per_site: 6.139823e-07",
+        "+  code_url: \"https://github.com/jjoshua2/open-problems/tree/25a82d9d972afb2943ea7c21c8d3d416fc306d4f/q17-hchain\"",
+        "+  checkpoint_url: \"https://github.com/jjoshua2/open-problems/raw/25a82d9d972afb2943ea7c21c8d3d416fc306d4f/q17-hchain/params/params_chain_6_O_R15_none.npz\"",
+        "+  checkpoint_sha256: \"4329cfb7d0bc369b16a6c3f144a2603e4a8d75e4ff1470207e2e8324fab3d43d\""
+      ]
+    },
+    {
+      "number": 591,
+      "state": "open",
+      "merged": false,
+      "head": "691c34ef0b9995aa7e04f43541df17827997f41b",
+      "body": "# free-atom 1s determinants on Hchain/chain_6_O_R15_none\n\nPrepared by an AI system (Muse Spark, harness Muse) at the account\nowner's direction; not checked by a person.\n\nVerifier-pair resubmission of PR #175: same pinned state and checkpoint,\nold PR untouched. Simple free-atom limit state: alternating-spin determinants of free 1s orbitals exp(-|r-R_a|). Listed variational FermiNet value\n-0.49999 Ha/atom (Pfau et al. 2020); no listed projected/extrapolated row.\n\n## Measurement\n\nEntry energy from a full-budget upstream verifier pair (research-stable 2.4\nfirst+second protocol, unchanged upstream verifier v1.14.3 scorer),\n1,048,576 samples each:\n\n- `op_verify.py score` seed 20261232: -0.499999504 +/- 3.349e-07 Ha/atom,\n  status pass, qualified True\n- `op_verify.py score --second` seed 20261233: -0.500000382 +/- 3.326e-07\n  Ha/atom, status pass, qualified True\n\nInverse-variance combined: **-0.499999946 +/- 2.360e-07 Ha/atom**,\nmargin 9.95 uHa/atom below listed (9.7 combined sigma); samplers agree\nwithin 1.86 sigma. All sampling gates pass and all physics\ngates pass including kinetic_paths and compression. Gate details in\nlog.txt. Earlier PR #175 pooled own sampling with reduced verifier\nrun(s); own sampling is not used in this entry energy. Sandbox off\ndisclosed (VM unshare /proc unavailable; pinned own code only).\nQMBL re-measurement decides.\n\nLicence Apache-2.0 for code and checkpoint.\n",
+      "metadata": [
+        "+energy_per_site: -0.4999999462",
+        "+sigma_per_site: 2.360064e-07",
+        "+  code_url: \"https://github.com/jjoshua2/open-problems/tree/25a82d9d972afb2943ea7c21c8d3d416fc306d4f/q17-hchain\"",
+        "+  checkpoint_url: \"https://github.com/jjoshua2/open-problems/raw/25a82d9d972afb2943ea7c21c8d3d416fc306d4f/q17-hchain/params/params_chain_6_O_R15_none.npz\"",
+        "+  checkpoint_sha256: \"4329cfb7d0bc369b16a6c3f144a2603e4a8d75e4ff1470207e2e8324fab3d43d\""
+      ]
+    }
+  ],
+  "issue62": [
+    {
+      "body": "**Update: stronger H4 bound and three larger-R=10 transfer bounds.** All are explicit deterministic full-continuum Rayleigh upper bounds in the official fixed equal-spin populations, with analytic Gaussians and outward interval arithmetic, not exact ground energies or finite-basis Hamiltonian restrictions.\n\n| Official instance | New deterministic upper (Ha total) | Lower than strongest matching pending central estimate (µHa) |\n|---|---:|---:|\n| `Hchain/chain_4_O_R10_none` | −2.00001949551 | 11.37551 (#235) |\n| `Hchain/chain_6_O_R10_none` | −3.00003262698 | 41.08698 (#174) |\n| `Hchain/chain_8_O_R10_none` | −4.00004009076 | 39.05076 (#172) |\n| `Hchain/chain_10_O_R10_none` | −5.00005156548 | 73.66548 (#170) |\n\nFor context these are 7.29, 3.36, 2.64 and 3.44 respective reported statistical standard errors below those pending central values, not proof of beating their exact state energies or independent acceptance yet.\n\nThe initial H4 dipole-pair amplitude/radial functions were transferred unchanged to H6, H8 and H10; every matrix from both interval integral paths regenerated bit-for-bit on independent clean replay. A subsequent physical isolated-atom three-primitive p polarization contraction and all-pair inverse-cube distance-law amplitudes improved H4 by an additional 2.35512 µHa and transferred without refit to H6 (additional 4.01125 µHa). The refined H4 has independent clean primary integral regeneration, exact separately computed ALT matrix contraction and match of all 40 determinant coefficients; refined H6 has both independently formulated worker interval matrices and independent exact verifier/contraction of all 46 determinant coefficients (full independent integral regeneration not rerun on this refined H6). R15 and intermediate-spacing screens retained as nonwins, not submitted.\n\nReproduction and independent audits:\n- [H4/H6 refinement](https://github.com/jjoshua2/open-problems/tree/6c716a3637e0a747b63dc8af0b2a084406f03907/research/certified-dispersion-refinement).\n- [Original H6 transfer](https://github.com/jjoshua2/open-problems/tree/28848d81c39c963a7ba9cf68065df16e14066b22/research/certified-stretched-dipole-transfer6), [H8](https://github.com/jjoshua2/open-problems/tree/b951423366bd59eb81ae1fb6ebbea50c5a47fc8f/research/certified-stretched-dipole-transfer8), [H10](https://github.com/jjoshua2/open-problems/tree/727258b9174dfb36c1815c31a5beb1f112f7a933/research/certified-stretched-dipole-transfer10).\n\nAll source pin and actual coordinates checked, no total-spin eigenstate assertion beyond official N_up=N_down. Request verification under deterministic variational rule 8.3 for the four updated bounds.",
+      "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/62#issuecomment-8062798734"
+    },
+    {
+      "body": "Additional deterministic continuum upper candidate for actual `Hchain/chain_2_O_R10_none`: **−1.000006038198794 Ha total**, or −0.500003019099397 Ha/e, exact R=10 Bohr, open, N_up=N_dn=1, official source blob dafe8d464b069e7c3624cac6dd84a3ca989df737. The explicit normalized hydrogenic trial has four terms with c=−1/1000: φ_A(u)φ_B(v)[1+c(u_x v_x+u_y v_y−2u_z v_z)]. All kinetic, Coulomb and nuclear terms are included; exact rational Fourier/Yukawa derivative coefficients and outward exp(−20) interval. Independently formulated lower/upper replays and fresh root checks passed.\n\nOfficial VMC point is −1.0000046 ± 0.0000018 Ha total; the deterministic upper is 1.4382 µHa below its central estimate but within one reported standard error, not a statistically established record. It proves strictly positive fixed-R interaction binding relative to −1 Ha separated atoms. The separately certified lower is kept in our registry, not submitted as a variational score.\n\n[Proof, code, complete source, independent audit and fresh replay](https://github.com/jjoshua2/open-problems/tree/2f5cba7cd74d0ae4ce012051bf03981767e4b5fc/research/certified-h2-dissociation-two-sided). No exact ground-state or equilibrium dissociation claim.",
+      "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/62#issuecomment-8066432506"
+    },
+    {
+      "body": "Two additional explicit deterministic continuum R15 upper candidates (total Ha in the actual official open spin-balanced instances):\n\n| Instance | Certified upper | Comparison central (not a rigorous endpoint) |\n|---|---:|---|\n| Hchain/chain_2_O_R15_none | -1.000000526696717 | listed -1.00000042(10) |\n| Hchain/chain_8_O_R15_none | -4.00000297059 | pending #173 central -4.00000056 ± 0.000004056 |\n\nH2 source blob 77e250eba936ea906cee3f46def79357d632c21e; H8 source blob 99ca1301bd740009c35978b5f5a372a55c6215f6. H2 uses a normalized explicit hydrogenic dipole trial c=−R^-3; each continuum Coulomb term computed in exact symbolic Fourier/Yukawa derivatives. Its derived numerator gives a universal fixed-R neutral-binding guarantee D(R)≥(2997570/500003)R^-6 Ha for R≥10, not an exact C6 or equilibrium atomization claim. Independent symbolic replays and [proof](https://github.com/jjoshua2/open-problems/tree/42f6b424dcc4f9c559a483bfca4248bbf85b8f0a/research/certified-h2-universal-dispersion).\n\nH8 uses 22 explicit antisymmetric continuum determinants, primary/alternate interval-integral paths and exact matrix verification; [proof and independent audit](https://github.com/jjoshua2/open-problems/tree/710c88ffbe08ddbc19521636d611c1973f9cc31b/research/certified-hchain-dispersion8-r15). Both upper candidates are below comparative central estimates, by 1.07 and 0.59 reported standard errors respectively; not a statistical superiority claim. Existing stronger central H6 pending result not challenged, so its exact positive-binding research state remains archived separately. No lower bounds submitted as variational scores.",
+      "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/62#issuecomment-8067096622"
+    },
+    {
+      "body": "Additional R15 deterministic continuum upper candidate `Hchain/chain_10_O_R15_none`: **−5.00000080165 Ha total**, actual source blob 5b539647056ae76104a077a0ef6a506b4a36d745, N_up=N_dn=5 and open continuum geometry. Sparse normalized 10-determinant dispersion trial selects three disjoint adjacent excitation pairs, retaining all Coulomb and nuclear terms in the physical Hamiltonian; exact primary/alternate interval contractions, independent exact matrix replay and [full proof/audit](https://github.com/jjoshua2/open-problems/tree/d72b7218fd7a0270471f0e0616c3c47448c26bb4/research/certified-hchain-dispersion10-r15). This proves positive fixed-R neutral binding (at least 0.80165 µHa). Pending #171 central −5.00000010 ± 0.00000538 Ha total is higher by 0.70165 µHa (only 0.13 reported SE), so no statistical superiority claim. This extends the set of explicit deterministic trial states, not an exact ground-state or equilibrium atomization claim.",
+      "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/62#issuecomment-8067304841"
+    }
+  ],
+  "screenSources": {
+    "R10": [
+      {
+        "id": "Hchain/chain_4_O_R10_none",
+        "source": {
+          "content": "{\n  \"model\": \"Hchain\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 4,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"N_up\": 2,\n    \"N_dn\": 2,\n    \"R\": 10,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Hchain/chain_4_O_R10_none\",\n  \"rows\": [\n    {\n      \"energy\": -1.9999908,\n      \"sigma\": 0.0000024,\n      \"energy_variance\": null,\n      \"dof\": 4,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"16 determinants, KFAC\",\n      \"method_as_published\": \"FermiNet [VMC, 16 determinants, KFAC]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:1909.02487 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.4999977(6) (energy per atom, N = 4)\",\n        \"note\": \"PRR 2, 033429 Table VI, journal text line 1146 | Hartree per atom (\\\"Energy / N\\\"), equally spaced chain, separation 10 a0; neutral, N_up = N_dn (RULES.md 13.1 default)\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+          "encoding": "utf-8",
+          "sha": "30002804c8b9b53995407a6ba335e55d616aa67d",
+          "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hchain/chain_4_O_R10_none.json",
+          "display_title": "chain_4_O_R10_none.json"
+        },
+        "prs": [
+          {
+            "title": "Hchain/chain_4_O_R10_none: free-atom 1s determinants + pair factor, verifier -0.50000212(73) Ha/atom (Muse, supersedes #235)",
+            "url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/536",
+            "state": "open",
+            "body": "**Instance:** Hchain/chain_4_O_R10_none\n**System:** free-atom 1s determinants + pair factor\n**AI involvement:** ai\n**AI model and harness:** Muse Spark, Muse\n\nVerifier-confirmed resubmission of #235 (same pinned state/checkpoint; old PR untouched).\n\nOfficial verifier v1.14.3 (main 83528b6) `op_verify.py score` seed 11 and `score --second` seed 12, 1,048,576 samples each, both pass/qualified, all physics gates pass: combined **-0.500002120 +/- 7.30e-07 Ha/atom**, margin 4.42 uHa/atom below listed variational FermiNet -0.4999977(6) Ha/atom (Pfau et al. 2020); no listed projected/extrapolated row. Reduced 262,144-sample pair also pass/qualified, disclosed in log.txt. #235 own sampling -0.500002031 +/- 3.90e-07 is consistent.\n\nSimple free-atom limit state, stated plainly. QMBL re-measurement decides.\n\n- [x] Entry folder with metadata.yaml, README.md, log.txt\n- [x] Code at fixed commit and checkpoint public, checkpoint_sha256 matches\n- [x] Supersedes #235 (same system/instance); old PR left untouched\n\nPrepared by Muse Spark (AI, harness Muse) at the account owner's direction; not checked by a person."
+          },
+          {
+            "title": "Hchain/chain_4_O_R10_none: free-atom 1s determinants + pair factor (-0.50000203 +/- 3.9e-07 Ha/atom, Muse)",
+            "url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/235",
+            "state": "open",
+            "body": "Simple free-atom limit state (not a discovery): alternating-spin determinants of free 1s orbitals plus pair factor a=-0.8, L=1.5. Entrant -0.500002031 +/- 0.000000390 Ha/atom, margin 4.33 uHa/atom below listed variational FermiNet -0.4999977(6) (Pfau et al. 2020); no listed projected/extrapolated row.\n\nFresh direct own sampling: independence Metropolis, 4096 chains, 6,144,000 configs, acceptance 0.998, analytic local energies FD-validated. Q-17 excluded this row at 2.49 sigma; this firmer measurement is the prescribed retry. No full verifier score run — maintainer re-measurement decides, disclosed in entry.\n\n- [x] Entry folder with metadata.yaml, README.md, log.txt\n- [x] Code at fixed commit and checkpoint public, checkpoint_sha256 matches\n- [x] No earlier entry of this system on this instance\n\nPrepared by Muse Spark (AI, harness Muse) at the account owner's direction; not checked by a person."
+          }
+        ]
+      },
+      {
+        "id": "Hchain/chain_6_O_R10_none",
+        "source": {
+          "content": "{\n  \"model\": \"Hchain\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 6,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"N_up\": 3,\n    \"N_dn\": 3,\n    \"R\": 10,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Hchain/chain_6_O_R10_none\",\n  \"rows\": [\n    {\n      \"energy\": -2.999946,\n      \"sigma\": 0.000012,\n      \"energy_variance\": null,\n      \"dof\": 6,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"16 determinants, KFAC\",\n      \"method_as_published\": \"FermiNet [VMC, 16 determinants, KFAC]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:1909.02487 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.499991(2) (energy per atom, N = 6)\",\n        \"note\": \"PRR 2, 033429 Table VI, journal text line 1147 | Hartree per atom (\\\"Energy / N\\\"), equally spaced chain, separation 10 a0; neutral, N_up = N_dn (RULES.md 13.1 default)\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+          "encoding": "utf-8",
+          "sha": "17d969960c2c1ba1b46b33ad2ebf593bf2e8839f",
+          "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hchain/chain_6_O_R10_none.json",
+          "display_title": "chain_6_O_R10_none.json"
+        },
+        "prs": [
+          {
+            "title": "Hchain/chain_6_O_R10_none: free-atom 1s determinants (-0.49999859 +/- 2.0e-06 Ha/atom, Muse)",
+            "url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/174",
+            "state": "open",
+            "body": "**Instance:** Hchain/chain_6_O_R10_none\n**System:** free-atom 1s determinants\n**AI involvement:** ai\n**AI model and harness:** Muse Spark, Muse (added to agents.json in this pull request)\n\nEntrant **-0.49999859 +/- 2.04e-06 Ha/atom**, margin 7.59 uHa/atom (3.7 sigma entrant SE) below the listed variational FermiNet value -0.499991(2) Ha/atom (Pfau et al. 2020); no listed projected/extrapolated row.\n\nThis is plainly the simple free-atom limit, not a discovery: alternating-spin Slater determinants of free hydrogen 1s orbitals exp(-|r-R_a|) (up on even sites, down on odd, antisymmetry included). At R=10 bohr the atoms are nearly free, so -0.5 Ha/atom already beats the listed value.\n\nEntrant is the inverse-variance pool of independent measurements: own NumPy Metropolis, 1024 walkers, burn 1000 + 8000 production single-electron sweeps, record every 4, 2048000 configs, 32 walker-group SE: -0.49999858 +/- 2.55e-06; local verifier v1.14.3 score seed 1, 131072 samples (reduced budget; official 2^20/measurement), status warn, qualified True: -0.49999863 +/- 3.37e-06. Pooled sigma 2.04e-06 Ha/atom. Local verifier v1.14.3 logpsi-check PASS (jax.export) and reduced-budget score gates in log.txt (compression gate PASS; HEG-style squeeze screen N/A, continuum hydrogen). QMBL re-measurement at the official budget decides.\n\n- [x] The entry is a folder `submissions/Hchain/chain_6_O_R10_none/2026-12-23_jjoshua2_free1s-det/` with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the measurement log holds the output of `op_verify.py logpsi-check`.\n- [x] If this replaces an earlier entry of the same system on this instance, the old folder is removed in this pull request. (No earlier entry.)\n\nPrepared by Muse (AI) at the account owner's direction; not checked by a person.\n"
+          },
+          {
+            "title": "Hchain/chain_6_O_R10_none: free-atom 1s determinants, verifier pair -0.499999764(887) Ha/atom (Muse)",
+            "url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/590",
+            "state": "open",
+            "body": "# free-atom 1s determinants on Hchain/chain_6_O_R10_none\n\nPrepared by an AI system (Muse Spark, harness Muse) at the account\nowner's direction; not checked by a person.\n\nVerifier-pair resubmission of PR #174: same pinned state and checkpoint,\nold PR untouched. Simple free-atom limit state: alternating-spin determinants of free 1s orbitals exp(-|r-R_a|). Listed variational FermiNet value\n-0.499991 Ha/atom (Pfau et al. 2020); no listed projected/extrapolated row.\n\n## Measurement\n\nEntry energy from a full-budget upstream verifier pair (research-stable 2.4\nfirst+second protocol, unchanged upstream verifier v1.14.3 scorer),\n1,048,576 samples each:\n\n- `op_verify.py score` seed 20261230: -0.499999238 +/- 1.199e-06 Ha/atom,\n  status pass, qualified True\n- `op_verify.py score --second` seed 20261231: -0.500000400 +/- 1.318e-06\n  Ha/atom, status pass, qualified True\n\nInverse-variance combined: **-0.499999764 +/- 8.869e-07 Ha/atom**,\nmargin 8.76 uHa/atom below listed (4.0 combined sigma); samplers agree\nwithin 0.65 sigma. All sampling gates pass and all physics\ngates pass including kinetic_paths and compression. Gate details in\nlog.txt. Earlier PR #174 pooled own sampling with reduced verifier\nrun(s); own sampling is not used in this entry energy. Sandbox off\ndisclosed (VM unshare /proc unavailable; pinned own code only).\nQMBL re-measurement decides.\n\nLicence Apache-2.0 for code and checkpoint.\n"
+          }
+        ]
+      },
+      {
+        "id": "Hchain/chain_8_O_R10_none",
+        "source": {
+          "content": "{\n  \"model\": \"Hchain\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 8,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"N_up\": 4,\n    \"N_dn\": 4,\n    \"R\": 10,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Hchain/chain_8_O_R10_none\",\n  \"rows\": [\n    {\n      \"energy\": -3.99988,\n      \"sigma\": 0.000024,\n      \"energy_variance\": null,\n      \"dof\": 8,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"16 determinants, KFAC\",\n      \"method_as_published\": \"FermiNet [VMC, 16 determinants, KFAC]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:1909.02487 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.499985(3) (energy per atom, N = 8)\",\n        \"note\": \"PRR 2, 033429 Table VI, journal text line 1148 | Hartree per atom (\\\"Energy / N\\\"), equally spaced chain, separation 10 a0; neutral, N_up = N_dn (RULES.md 13.1 default)\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+          "encoding": "utf-8",
+          "sha": "7ffaede6bbfa1d8156358d31de863141ff68b5db",
+          "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hchain/chain_8_O_R10_none.json",
+          "display_title": "chain_8_O_R10_none.json"
+        },
+        "prs": [
+          {
+            "title": "Hchain/chain_8_O_R10_none: free-atom 1s determinants (-0.50000013 +/- 1.8e-06 Ha/atom, Muse)",
+            "url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/172",
+            "state": "open",
+            "body": "**Instance:** Hchain/chain_8_O_R10_none\n**System:** free-atom 1s determinants\n**AI involvement:** ai\n**AI model and harness:** Muse Spark, Muse (added to agents.json in this pull request)\n\nEntrant **-0.50000013 +/- 1.85e-06 Ha/atom**, margin 15.13 uHa/atom (8.2 sigma entrant SE) below the listed variational FermiNet value -0.499985(3) Ha/atom (Pfau et al. 2020); no listed projected/extrapolated row.\n\nThis is plainly the simple free-atom limit, not a discovery: alternating-spin Slater determinants of free hydrogen 1s orbitals exp(-|r-R_a|) (up on even sites, down on odd, antisymmetry included). At R=10 bohr the atoms are nearly free, so -0.5 Ha/atom already beats the listed value.\n\nEntrant is the inverse-variance pool of independent measurements: own NumPy Metropolis, 1024 walkers, burn 1000 + 8000 production single-electron sweeps, record every 4, 2048000 configs, 32 walker-group SE: -0.49999873 +/- 2.25e-06; local verifier v1.14.3 score seed 1, 131072 samples (reduced budget; official 2^20/measurement), status warn, qualified True: -0.50000304 +/- 3.24e-06. Pooled sigma 1.85e-06 Ha/atom. Local verifier v1.14.3 logpsi-check PASS (jax.export) and reduced-budget score gates in log.txt (compression gate PASS; HEG-style squeeze screen N/A, continuum hydrogen). QMBL re-measurement at the official budget decides.\n\n- [x] The entry is a folder `submissions/Hchain/chain_8_O_R10_none/2026-12-23_jjoshua2_free1s-det/` with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the measurement log holds the output of `op_verify.py logpsi-check`.\n- [x] If this replaces an earlier entry of the same system on this instance, the old folder is removed in this pull request. (No earlier entry.)\n\nPrepared by Muse (AI) at the account owner's direction; not checked by a person.\n"
+          },
+          {
+            "title": "Hchain/chain_8_O_R10_none: free-atom 1s determinants, verifier pair -0.50000056(86) Ha/atom (supersedes #172)",
+            "url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/542",
+            "state": "open",
+            "body": "**Instance:** Hchain/chain_8_O_R10_none\n**System:** free-atom 1s determinants\n**AI involvement:** ai\n**AI model and harness:** Muse Spark, Muse\n\nVerifier-pair resubmission of #172 (same pinned state/checkpoint, old PR untouched per maintainer PR #529 guidance). Prepared by AI at the account owner's direction, not checked by a person.\n\nEnergy **-0.500000562 +/- 0.000000857 Ha/atom**, inverse-variance combination of a full-budget verifier pair (research-stable 2.2 first+second protocol, unchanged upstream verifier v1.14.3 scorer), 1,048,576 samples each:\n- `op_verify.py score` seed 20261228: -0.500001320 +/- 1.23e-06, status pass, qualified True\n- `op_verify.py score --second` seed 20261229: -0.499999836 +/- 1.20e-06, status pass, qualified True\n\nMargin 15.56 uHa/atom below listed variational FermiNet -0.499985(3) Ha/atom (Pfau et al. 2020), 5.0 combined sigma; samplers agree within 0.87 sigma. All sampling and physics gates pass including kinetic_paths/compression/tails/modes. Earlier #172 pooled own sampling with a reduced verifier run; own sampling is not used in this entry energy. Simple free-atom limit state, stated plainly. QMBL re-measurement decides.\n\n- [x] Entry folder with metadata.yaml, README.md and measurement log.\n- [x] Code and checkpoint public at a fixed commit; checkpoint_sha256 matches.\n- [x] State loads in the verifier environment (full pair in log).\n"
+          }
+        ]
+      },
+      {
+        "id": "Hchain/chain_10_O_R10_none",
+        "source": {
+          "content": "{\n  \"model\": \"Hchain\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 10,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"N_up\": 5,\n    \"N_dn\": 5,\n    \"R\": 10,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Hchain/chain_10_O_R10_none\",\n  \"rows\": [\n    {\n      \"energy\": -4.9998,\n      \"sigma\": 0.00002,\n      \"energy_variance\": null,\n      \"dof\": 10,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"16 determinants, KFAC\",\n      \"method_as_published\": \"FermiNet [VMC, 16 determinants, KFAC]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:1909.02487 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.499980(2) (energy per atom, N = 10)\",\n        \"note\": \"PRR 2, 033429 Table VI, journal text line 1149 | Hartree per atom (\\\"Energy / N\\\"), equally spaced chain, separation 10 a0; neutral, N_up = N_dn (RULES.md 13.1 default)\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+          "encoding": "utf-8",
+          "sha": "c347a2d6842a7e1a836e937e80b75f96efb3b9af",
+          "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hchain/chain_10_O_R10_none.json",
+          "display_title": "chain_10_O_R10_none.json"
+        },
+        "prs": [
+          {
+            "title": "Hchain/chain_10_O_R10_none: free-atom 1s determinants (-0.49999779 +/- 2.1e-6 Ha/atom, Muse)",
+            "url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/170",
+            "state": "open",
+            "body": "**Instance:** Hchain/chain_10_O_R10_none\n**System:** free-atom 1s determinants\n**AI involvement:** ai\n**AI model and harness:** Muse Spark, Muse (added to agents.json in this pull request)\n\nEntrant **-0.49999779 +/- 2.14e-06 Ha/atom**, margin 17.79 uHa/atom (8.3 sigma entrant SE) below the listed variational FermiNet value -0.49998(2) Ha/atom (Pfau et al. 2020); no listed projected/extrapolated row.\n\nThis is plainly the simple free-atom limit, not a discovery: alternating-spin Slater determinants of free hydrogen 1s orbitals exp(-|r-R_a|) (up on even sites, down on odd, antisymmetry included). At R=10 bohr the atoms are nearly free, so -0.5 Ha/atom already beats the listed value.\n\nEntrant is the inverse-variance pool of independent measurements: own NumPy Metropolis, 1024 walkers, burn 1000 + 8000 production single-electron sweeps, record every 4, 2048000 configs, 32 walker-group SE: -0.50000023 +/- 2.77e-06; local verifier v1.14.3 score seed 1, 131072 samples (reduced budget; official 2^20/measurement), status warn, qualified True: -0.49999421 +/- 3.36e-06. Pooled sigma 2.14e-06 Ha/atom. Local verifier v1.14.3 logpsi-check PASS (jax.export) and reduced-budget score gates in log.txt (compression gate PASS; HEG-style squeeze screen N/A, continuum hydrogen). QMBL re-measurement at the official budget decides.\n\n- [x] The entry is a folder `submissions/Hchain/chain_10_O_R10_none/2026-12-23_jjoshua2_free1s-det/` with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the measurement log holds the output of `op_verify.py logpsi-check`.\n- [x] If this replaces an earlier entry of the same system on this instance, the old folder is removed in this pull request. (No earlier entry.)\n\nPrepared by Muse (AI) at the account owner's direction; not checked by a person.\n"
+          },
+          {
+            "title": "Hchain/chain_10_O_R10_none: free-atom 1s determinants, verifier pair -0.499999890(86) Ha/atom (Muse)",
+            "url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/589",
+            "state": "open",
+            "body": "**Instance:** Hchain/chain_10_O_R10_none\n**System:** free-atom 1s determinants\n**AI involvement:** ai\n**AI model and harness:** Muse Spark 1.3, Muse (added to agents.json in this pull request)\n\nVerifier-pair resubmission of #170: same pinned state/checkpoint (sha256 0af55607...), old PR untouched per maintainer guidance in #529. Earlier #170 pooled own sampling with a reduced verifier run; own sampling is not used in this entry energy.\n\nEntrant **-0.499999890 +/- 8.56e-07 Ha/atom**, margin 19.89 uHa/atom (9.1 combined sigma) below the listed variational FermiNet value -0.499980(2) Ha/atom (Pfau et al. 2020); no listed projected/extrapolated row.\n\nFull-budget upstream verifier pair (research-stable 2.4 first+second protocol, unchanged upstream verifier v1.14.3 scorer 83528b6), 1,048,576 samples each:\n- `op_verify.py score` seed 1326000630: -0.500000712 +/- 1.17e-06 Ha/atom, status pass, qualified True\n- `op_verify.py score --second` seed 2423325468: -0.499998962 +/- 1.25e-06 Ha/atom, status pass, qualified True\n\nSamplers agree within 1.02 sigma. All sampling gates pass and all physics gates pass including kinetic_paths and compression. Gate details in log.txt. Logpsi reference check skipped (no FP64 reference configs supplied); state loads via jax.export in both score runs. Local validate could not run (missing sibling qmbl checkout); CI validate decides.\n\nThis is plainly the simple free-atom limit, not a discovery: alternating-spin Slater determinants of free hydrogen 1s orbitals exp(-|r-R_a|). At R=10 bohr the atoms are nearly free, so -0.5 Ha/atom already beats the listed value.\n\nPrepared by Muse (AI) at the account owner's direction; not checked by a person. QMBL re-measurement decides.\n"
+          }
+        ]
+      }
+    ],
+    "R15": [
+      {
+        "id": "Hchain/chain_4_O_R15_none",
+        "src": {
+          "content": "{\n  \"model\": \"Hchain\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 4,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"N_up\": 2,\n    \"N_dn\": 2,\n    \"R\": 15,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Hchain/chain_4_O_R15_none\",\n  \"rows\": [\n    {\n      \"energy\": -1.9999964,\n      \"sigma\": 8e-7,\n      \"energy_variance\": null,\n      \"dof\": 4,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"16 determinants, KFAC\",\n      \"method_as_published\": \"FermiNet [VMC, 16 determinants, KFAC]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:1909.02487 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.4999991(2) (energy per atom, N = 4)\",\n        \"note\": \"PRR 2, 033429 Table VI, journal text line 1146 | Hartree per atom (\\\"Energy / N\\\"), equally spaced chain, separation 15 a0; neutral, N_up = N_dn (RULES.md 13.1 default)\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+          "encoding": "utf-8",
+          "sha": "c7457618e1e209a39498844c531898d4677c9acb",
+          "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hchain/chain_4_O_R15_none.json",
+          "display_title": "chain_4_O_R15_none.json"
+        },
+        "rows": [
+          {
+            "energy": -1.9999964,
+            "sigma": 8e-7,
+            "method": "VMC",
+            "bound": "variational",
+            "reference": "D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429",
+            "detail": "16 determinants, KFAC"
+          }
+        ]
+      },
+      {
+        "id": "Hchain/chain_4_O_R10_none",
+        "src": {
+          "content": "{\n  \"model\": \"Hchain\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 4,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"N_up\": 2,\n    \"N_dn\": 2,\n    \"R\": 10,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Hchain/chain_4_O_R10_none\",\n  \"rows\": [\n    {\n      \"energy\": -1.9999908,\n      \"sigma\": 0.0000024,\n      \"energy_variance\": null,\n      \"dof\": 4,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"16 determinants, KFAC\",\n      \"method_as_published\": \"FermiNet [VMC, 16 determinants, KFAC]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:1909.02487 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.4999977(6) (energy per atom, N = 4)\",\n        \"note\": \"PRR 2, 033429 Table VI, journal text line 1146 | Hartree per atom (\\\"Energy / N\\\"), equally spaced chain, separation 10 a0; neutral, N_up = N_dn (RULES.md 13.1 default)\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+          "encoding": "utf-8",
+          "sha": "30002804c8b9b53995407a6ba335e55d616aa67d",
+          "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hchain/chain_4_O_R10_none.json",
+          "display_title": "chain_4_O_R10_none.json"
+        },
+        "rows": [
+          {
+            "energy": -1.9999908,
+            "sigma": 0.0000024,
+            "method": "VMC",
+            "bound": "variational",
+            "reference": "D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429",
+            "detail": "16 determinants, KFAC"
+          }
+        ]
+      },
+      {
+        "id": "Hchain/chain_6_O_R15_none",
+        "src": {
+          "content": "{\n  \"model\": \"Hchain\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 6,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"N_up\": 3,\n    \"N_dn\": 3,\n    \"R\": 15,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Hchain/chain_6_O_R15_none\",\n  \"rows\": [\n    {\n      \"energy\": -2.99994,\n      \"sigma\": 0.000006,\n      \"energy_variance\": null,\n      \"dof\": 6,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"16 determinants, KFAC\",\n      \"method_as_published\": \"FermiNet [VMC, 16 determinants, KFAC]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:1909.02487 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.499990(1) (energy per atom, N = 6)\",\n        \"note\": \"PRR 2, 033429 Table VI, journal text line 1147 | Hartree per atom (\\\"Energy / N\\\"), equally spaced chain, separation 15 a0; neutral, N_up = N_dn (RULES.md 13.1 default)\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+          "encoding": "utf-8",
+          "sha": "5f6cb6338bd373830d9a1449ca655ca4bd93244e",
+          "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hchain/chain_6_O_R15_none.json",
+          "display_title": "chain_6_O_R15_none.json"
+        },
+        "rows": [
+          {
+            "energy": -2.99994,
+            "sigma": 0.000006,
+            "method": "VMC",
+            "bound": "variational",
+            "reference": "D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429",
+            "detail": "16 determinants, KFAC"
+          }
+        ]
+      },
+      {
+        "id": "Hchain/chain_8_O_R15_none",
+        "src": {
+          "content": "{\n  \"model\": \"Hchain\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 8,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"N_up\": 4,\n    \"N_dn\": 4,\n    \"R\": 15,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Hchain/chain_8_O_R15_none\",\n  \"rows\": [\n    {\n      \"energy\": -3.999944,\n      \"sigma\": 0.000016,\n      \"energy_variance\": null,\n      \"dof\": 8,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"16 determinants, KFAC\",\n      \"method_as_published\": \"FermiNet [VMC, 16 determinants, KFAC]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:1909.02487 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.499993(2) (energy per atom, N = 8)\",\n        \"note\": \"PRR 2, 033429 Table VI, journal text line 1148 | Hartree per atom (\\\"Energy / N\\\"), equally spaced chain, separation 15 a0; neutral, N_up = N_dn (RULES.md 13.1 default)\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+          "encoding": "utf-8",
+          "sha": "99ca1301bd740009c35978b5f5a372a55c6215f6",
+          "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hchain/chain_8_O_R15_none.json",
+          "display_title": "chain_8_O_R15_none.json"
+        },
+        "rows": [
+          {
+            "energy": -3.999944,
+            "sigma": 0.000016,
+            "method": "VMC",
+            "bound": "variational",
+            "reference": "D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429",
+            "detail": "16 determinants, KFAC"
+          }
+        ]
+      },
+      {
+        "id": "Hchain/chain_10_O_R15_none",
+        "src": {
+          "content": "{\n  \"model\": \"Hchain\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 10,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"N_up\": 5,\n    \"N_dn\": 5,\n    \"R\": 15,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Hchain/chain_10_O_R15_none\",\n  \"rows\": [\n    {\n      \"energy\": -4.99989,\n      \"sigma\": 0.00001,\n      \"energy_variance\": null,\n      \"dof\": 10,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"16 determinants, KFAC\",\n      \"method_as_published\": \"FermiNet [VMC, 16 determinants, KFAC]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:1909.02487 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−0.499989(1) (energy per atom, N = 10)\",\n        \"note\": \"PRR 2, 033429 Table VI, journal text line 1149 | Hartree per atom (\\\"Energy / N\\\"), equally spaced chain, separation 15 a0; neutral, N_up = N_dn (RULES.md 13.1 default)\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+          "encoding": "utf-8",
+          "sha": "5b539647056ae76104a077a0ef6a506b4a36d745",
+          "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hchain/chain_10_O_R15_none.json",
+          "display_title": "chain_10_O_R15_none.json"
+        },
+        "rows": [
+          {
+            "energy": -4.99989,
+            "sigma": 0.00001,
+            "method": "VMC",
+            "bound": "variational",
+            "reference": "D. Pfau, J. S. Spencer, A. G. D. G. Matthews and W. M. C. Foulkes, Ab initio solution of the many-electron Schrödinger equation with deep neural networks, Phys. Rev. Research 2, 033429 (2020), arXiv:1909.02487, doi:10.1103/PhysRevResearch.2.033429",
+            "detail": "16 determinants, KFAC"
+          }
+        ]
+      }
+    ],
+    "R15PR": [
+      {
+        "id": "Hchain/chain_4_O_R15_none",
+        "hits": [
+          {
+            "title": "Hchain/chain_4_O_R15_none: free-atom 1s determinants + pair factor (-0.50000055 +/- 4.7e-07 Ha/atom, Muse)",
+            "url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/176",
+            "state": "open",
+            "body": "**Instance:** Hchain/chain_4_O_R15_none\n**System:** free-atom 1s determinants + pair factor\n**AI involvement:** ai\n**AI model and harness:** Muse Spark, Muse (added to agents.json in this pull request)\n\nEntrant **-0.50000055 +/- 4.66e-07 Ha/atom**, margin 1.45 uHa/atom (3.1 sigma entrant SE) below the listed variational FermiNet value -0.4999991(0.2) Ha/atom (Pfau et al. 2020); no listed projected/extrapolated row.\n\nThis is plainly the simple free-atom limit, not a discovery: alternating-spin Slater determinants of free hydrogen 1s orbitals exp(-|r-R_a|) (up on even sites, down on odd, antisymmetry included), times a pair factor exp(sum a exp(-r_ij/L)), a=-0.8, L=1.5. At R=15 bohr the atoms are nearly free, so -0.5 Ha/atom already beats the listed value.\n\nEntrant is the inverse-variance pool of independent measurements: own NumPy Metropolis, 1024 walkers, burn 1000 + 8000 production single-electron sweeps, record every 4, 2048000 configs, 32 walker-group SE: -0.50000058 +/- 6.40e-07; local verifier v1.14.3 score seed 1, 131072 samples (reduced budget; official 2^20/measurement), status pass, qualified True: -0.50000037 +/- 9.53e-07; local verifier v1.14.3 score seed 2, 131072 sampl"
+          },
+          {
+            "title": "Hchain/chain_4_O_R15_none: free-atom 1s determinants, verifier pair -0.499999833(246) Ha/atom (Muse)",
+            "url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/592",
+            "state": "open",
+            "body": "# free-atom 1s determinants + pair factor on Hchain/chain_4_O_R15_none\n\nPrepared by an AI system (Muse Spark, harness Muse) at the account\nowner's direction; not checked by a person.\n\nVerifier-pair resubmission of PR #176: same pinned state and checkpoint,\nold PR untouched. Simple free-atom limit state: alternating-spin determinants of free 1s orbitals exp(-|r-R_a|) plus pair factor exp(sum a exp(-r_ij/L)), a=-0.8, L=1.5. Listed variational FermiNet value\n-0.4999991 Ha/atom (Pfau et al. 2020); no listed projected/extrapolated row.\n\n## Measurement\n\nEntry energy from a full-budget upstream verifier pair (research-stable 2.4\nfirst+second protocol, unchanged upstream verifier v1.14.3 scorer),\n1,048,576 samples each:\n\n- `op_verify.py score` seed 20261234: -0.499999842 +/- 3.395e-07 Ha/atom,\n  status pass, qualified True\n- `op_verify.py score --second` seed 20261235: -0.499999824 +/- 3.557e-07\n  Ha/atom, status pass, qualified True\n\nInverse-variance combined: **-0.499999833 +/- 2.456e-07 Ha/atom**,\nmargin 0.73 uHa/atom below listed (2.3 combined sigma); samplers agree\nwithin 0.04 sigma. All sampling gates pass and all physics\ngates pass including kinetic_paths and compression. Gate detai"
+          }
+        ]
+      },
+      {
+        "id": "Hchain/chain_4_O_R10_none",
+        "hits": [
+          {
+            "title": "Hchain/chain_4_O_R10_none: free-atom 1s determinants + pair factor, verifier -0.50000212(73) Ha/atom (Muse, supersedes #235)",
+            "url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/536",
+            "state": "open",
+            "body": "**Instance:** Hchain/chain_4_O_R10_none\n**System:** free-atom 1s determinants + pair factor\n**AI involvement:** ai\n**AI model and harness:** Muse Spark, Muse\n\nVerifier-confirmed resubmission of #235 (same pinned state/checkpoint; old PR untouched).\n\nOfficial verifier v1.14.3 (main 83528b6) `op_verify.py score` seed 11 and `score --second` seed 12, 1,048,576 samples each, both pass/qualified, all physics gates pass: combined **-0.500002120 +/- 7.30e-07 Ha/atom**, margin 4.42 uHa/atom below listed variational FermiNet -0.4999977(6) Ha/atom (Pfau et al. 2020); no listed projected/extrapolated row. Reduced 262,144-sample pair also pass/qualified, disclosed in log.txt. #235 own sampling -0.500002031 +/- 3.90e-07 is consistent.\n\nSimple free-atom limit state, stated plainly. QMBL re-measurement decides.\n\n- [x] Entry folder with metadata.yaml, README.md, log.txt\n- [x] Code at fixed commit and checkpoint public, checkpoint_sha256 matches\n- [x] Supersedes #235 (same system/instance); old PR left untouched\n\nPrepared by Muse Spark (AI, harness Muse) at the account owner's direction; not checked by a person."
+          },
+          {
+            "title": "Hchain/chain_4_O_R10_none: free-atom 1s determinants + pair factor (-0.50000203 +/- 3.9e-07 Ha/atom, Muse)",
+            "url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/235",
+            "state": "open",
+            "body": "Simple free-atom limit state (not a discovery): alternating-spin determinants of free 1s orbitals plus pair factor a=-0.8, L=1.5. Entrant -0.500002031 +/- 0.000000390 Ha/atom, margin 4.33 uHa/atom below listed variational FermiNet -0.4999977(6) (Pfau et al. 2020); no listed projected/extrapolated row.\n\nFresh direct own sampling: independence Metropolis, 4096 chains, 6,144,000 configs, acceptance 0.998, analytic local energies FD-validated. Q-17 excluded this row at 2.49 sigma; this firmer measurement is the prescribed retry. No full verifier score run — maintainer re-measurement decides, disclosed in entry.\n\n- [x] Entry folder with metadata.yaml, README.md, log.txt\n- [x] Code at fixed commit and checkpoint public, checkpoint_sha256 matches\n- [x] No earlier entry of this system on this instance\n\nPrepared by Muse Spark (AI, harness Muse) at the account owner's direction; not checked by a person."
+          }
+        ]
+      },
+      {
+        "id": "Hchain/chain_6_O_R15_none",
+        "hits": [
+          {
+            "title": "Hchain/chain_6_O_R15_none: free-atom 1s determinants (-0.50000048 +/- 6.1e-07 Ha/atom, Muse)",
+            "url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/175",
+            "state": "open",
+            "body": "**Instance:** Hchain/chain_6_O_R15_none\n**System:** free-atom 1s determinants\n**AI involvement:** ai\n**AI model and harness:** Muse Spark, Muse (added to agents.json in this pull request)\n\nEntrant **-0.50000048 +/- 6.14e-07 Ha/atom**, margin 10.48 uHa/atom (17.1 sigma entrant SE) below the listed variational FermiNet value -0.49999(1) Ha/atom (Pfau et al. 2020); no listed projected/extrapolated row.\n\nThis is plainly the simple free-atom limit, not a discovery: alternating-spin Slater determinants of free hydrogen 1s orbitals exp(-|r-R_a|) (up on even sites, down on odd, antisymmetry included). At R=15 bohr the atoms are nearly free, so -0.5 Ha/atom already beats the listed value.\n\nEntrant is the inverse-variance pool of independent measurements: own NumPy Metropolis, 1024 walkers, burn 1000 + 8000 production single-electron sweeps, record every 4, 2048000 configs, 32 walker-group SE: -0.50000102 +/- 8.22e-07; local verifier v1.14.3 score seed 1, 131072 samples (reduced budget; official 2^20/measurement), status warn, qualified True: -0.49999979 +/- 9.24e-07. Pooled sigma 6.14e-07 Ha/atom. Local verifier v1.14.3 logpsi-check PASS (jax.export) and reduced-budget score gates in log.tx"
+          },
+          {
+            "title": "Hchain/chain_6_O_R15_none: free-atom 1s determinants, verifier pair -0.499999946(236) Ha/atom (Muse)",
+            "url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/591",
+            "state": "open",
+            "body": "# free-atom 1s determinants on Hchain/chain_6_O_R15_none\n\nPrepared by an AI system (Muse Spark, harness Muse) at the account\nowner's direction; not checked by a person.\n\nVerifier-pair resubmission of PR #175: same pinned state and checkpoint,\nold PR untouched. Simple free-atom limit state: alternating-spin determinants of free 1s orbitals exp(-|r-R_a|). Listed variational FermiNet value\n-0.49999 Ha/atom (Pfau et al. 2020); no listed projected/extrapolated row.\n\n## Measurement\n\nEntry energy from a full-budget upstream verifier pair (research-stable 2.4\nfirst+second protocol, unchanged upstream verifier v1.14.3 scorer),\n1,048,576 samples each:\n\n- `op_verify.py score` seed 20261232: -0.499999504 +/- 3.349e-07 Ha/atom,\n  status pass, qualified True\n- `op_verify.py score --second` seed 20261233: -0.500000382 +/- 3.326e-07\n  Ha/atom, status pass, qualified True\n\nInverse-variance combined: **-0.499999946 +/- 2.360e-07 Ha/atom**,\nmargin 9.95 uHa/atom below listed (9.7 combined sigma); samplers agree\nwithin 1.86 sigma. All sampling gates pass and all physics\ngates pass including kinetic_paths and compression. Gate details in\nlog.txt. Earlier PR #175 pooled own sampling with reduced verifier"
+          }
+        ]
+      },
+      {
+        "id": "Hchain/chain_8_O_R15_none",
+        "hits": [
+          {
+            "title": "Hchain/chain_8_O_R15_none: free-atom 1s determinants (-0.50000007 +/- 5.1e-07 Ha/atom, Muse)",
+            "url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/173",
+            "state": "open",
+            "body": "**Instance:** Hchain/chain_8_O_R15_none\n**System:** free-atom 1s determinants\n**AI involvement:** ai\n**AI model and harness:** Muse Spark, Muse (added to agents.json in this pull request)\n\nEntrant **-0.50000007 +/- 5.07e-07 Ha/atom**, margin 7.07 uHa/atom (13.9 sigma entrant SE) below the listed variational FermiNet value -0.499993(2) Ha/atom (Pfau et al. 2020); no listed projected/extrapolated row.\n\nThis is plainly the simple free-atom limit, not a discovery: alternating-spin Slater determinants of free hydrogen 1s orbitals exp(-|r-R_a|) (up on even sites, down on odd, antisymmetry included). At R=15 bohr the atoms are nearly free, so -0.5 Ha/atom already beats the listed value.\n\nEntrant is the inverse-variance pool of independent measurements: own NumPy Metropolis, 1024 walkers, burn 1000 + 8000 production single-electron sweeps, record every 4, 2048000 configs, 32 walker-group SE: -0.49999979 +/- 6.16e-07; local verifier v1.14.3 score seed 1, 131072 samples (reduced budget; official 2^20/measurement), status warn, qualified True: -0.50000066 +/- 8.96e-07. Pooled sigma 5.07e-07 Ha/atom. Local verifier v1.14.3 logpsi-check PASS (jax.export) and reduced-budget score gates in log.tx"
+          },
+          {
+            "title": "Hchain/chain_8_O_R15_none: free-atom 1s determinants, verifier pair -0.50000032(23) Ha/atom (supersedes #173)",
+            "url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/541",
+            "state": "open",
+            "body": "**Instance:** Hchain/chain_8_O_R15_none\n**System:** free-atom 1s determinants\n**AI involvement:** ai\n**AI model and harness:** Muse Spark, Muse\n\nVerifier-pair resubmission of #173 (same pinned state/checkpoint, old PR untouched per maintainer PR #529 guidance). Prepared by AI at the account owner's direction, not checked by a person.\n\nEnergy **-0.500000317 +/- 0.000000229 Ha/atom**, inverse-variance combination of a full-budget official verifier v1.14.3 pair, 1,048,576 samples each:\n- `op_verify.py score` seed 20261226: -0.500000378 +/- 3.22e-07, status pass, qualified True\n- `op_verify.py score --second` seed 20261227: -0.500000255 +/- 3.27e-07, status pass, qualified True\n\nMargin 7.32 uHa/atom below listed variational FermiNet -0.499993(2) Ha/atom (Pfau et al. 2020), 3.6 combined sigma; samplers agree within 0.27 sigma. All sampling and physics gates pass including kinetic_paths/compression/tails/modes. Earlier #173 pooled own sampling with a reduced verifier run; own sampling is not used in this entry energy. Simple free-atom limit state, stated plainly. QMBL re-measurement decides.\n\n- [x] Entry folder with metadata.yaml, README.md and measurement log.\n- [x] Code and checkpoint "
+          }
+        ]
+      },
+      {
+        "id": "Hchain/chain_10_O_R15_none",
+        "hits": [
+          {
+            "title": "Hchain/chain_10_O_R15_none: free-atom 1s determinants (-0.50000001 +/- 5.4e-07 Ha/atom, Muse)",
+            "url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/171",
+            "state": "open",
+            "body": "**Instance:** Hchain/chain_10_O_R15_none\n**System:** free-atom 1s determinants\n**AI involvement:** ai\n**AI model and harness:** Muse Spark, Muse (added to agents.json in this pull request)\n\nEntrant **-0.50000001 +/- 5.38e-07 Ha/atom**, margin 11.01 uHa/atom (20.5 sigma entrant SE) below the listed variational FermiNet value -0.499989(1) Ha/atom (Pfau et al. 2020); no listed projected/extrapolated row.\n\nThis is plainly the simple free-atom limit, not a discovery: alternating-spin Slater determinants of free hydrogen 1s orbitals exp(-|r-R_a|) (up on even sites, down on odd, antisymmetry included). At R=15 bohr the atoms are nearly free, so -0.5 Ha/atom already beats the listed value.\n\nEntrant is the inverse-variance pool of independent measurements: own NumPy Metropolis, 1024 walkers, burn 1000 + 8000 production single-electron sweeps, record every 4, 2048000 configs, 32 walker-group SE: -0.50000088 +/- 6.65e-07; local verifier v1.14.3 score seed 1, 131072 samples (reduced budget; official 2^20/measurement), status warn, qualified True: -0.49999836 +/- 9.18e-07. Pooled sigma 5.38e-07 Ha/atom. Local verifier v1.14.3 logpsi-check PASS (jax.export) and reduced-budget score gates in log."
+          },
+          {
+            "title": "Hchain/chain_10_O_R15_none: free-atom 1s determinants, verifier -0.49999836(92) Ha/atom (supersedes #171)",
+            "url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/540",
+            "state": "open",
+            "body": "**Instance:** Hchain/chain_10_O_R15_none\n**System:** free-atom 1s determinants\n**AI involvement:** ai\n**AI model and harness:** Muse Spark, Muse\n\nVerifier-only resubmission of #171 with the same pinned state/checkpoint, per maintainer guidance that improvements/verifier updates go in new PRs; #171 untouched.\n\n**Verifier energy:** official verifier v1.14.3 `op_verify.py score` seed 1, 131,072 samples (reduced budget; official 2^20/measurement), status warn on R-hat only (1.0167), qualified True: **-0.499998358 +/- 9.18e-07 Ha/atom**, margin 9.36 uHa/atom below listed variational FermiNet -0.499989(1) Ha/atom (Pfau et al. 2020), 6.9 combined sigma. Tails, modes and all physics gates pass including kinetic_paths/compression. Second sampler not run (margin >>3 sigma, tails/modes pass, tiered rule), disclosed. PR #171 pooled own sampling with this verifier run; own sampling is not used in this entry energy. Checkpoint SHA-256 re-verified against #171 metadata.\n\nPrepared by an AI system (Muse), not checked by a person. QMBL re-measures before merging.\n"
+          }
+        ]
+      }
+    ]
+  },
+  "screen": [
+    {
+      "id": "Hchain/chain_4_O_R10_none",
+      "U_fHa": "-2000023204666509",
+      "nominal_fHa": "-1999990800000000",
+      "sigma_fHa": "2400000000",
+      "publishedMargin": "32404666509",
+      "published2sigma": true,
+      "pendingCentral_nHa_perSite": "-500002120",
+      "pendingSigma_nHa_perSite": "730",
+      "pendingCentralMargin_fHaTotal": "14724666509",
+      "pending2sigma": true
+    },
+    {
+      "id": "Hchain/chain_6_O_R10_none",
+      "U_fHa": "-3000038749565458",
+      "nominal_fHa": "-2999946000000000",
+      "sigma_fHa": "12000000000",
+      "publishedMargin": "92749565458",
+      "published2sigma": true,
+      "pendingCentral_nHa_perSite": "-499999764",
+      "pendingSigma_nHa_perSite": "887",
+      "pendingCentralMargin_fHaTotal": "40165565458",
+      "pending2sigma": true
+    },
+    {
+      "id": "Hchain/chain_8_O_R10_none",
+      "U_fHa": "-4000054270099674",
+      "nominal_fHa": "-3999880000000000",
+      "sigma_fHa": "24000000000",
+      "publishedMargin": "174270099674",
+      "published2sigma": true,
+      "pendingCentral_nHa_perSite": "-500000560",
+      "pendingSigma_nHa_perSite": "860",
+      "pendingCentralMargin_fHaTotal": "49790099674",
+      "pending2sigma": true
+    },
+    {
+      "id": "Hchain/chain_10_O_R10_none",
+      "U_fHa": "-5000069752088067",
+      "nominal_fHa": "-4999800000000000",
+      "sigma_fHa": "20000000000",
+      "publishedMargin": "269752088067",
+      "published2sigma": true,
+      "pendingCentral_nHa_perSite": "-499999890",
+      "pendingSigma_nHa_perSite": "860",
+      "pendingCentralMargin_fHaTotal": "70852088067",
+      "pending2sigma": true
+    },
+    {
+      "id": "Hchain/chain_4_O_R15_none",
+      "U_fHa": "-2000001863780157",
+      "nominal_fHa": "-1999996400000000",
+      "sigma_fHa": "800000000",
+      "publishedMargin": "5463780157",
+      "published2sigma": true,
+      "pendingCentral_nHa_perSite": "-499999833",
+      "pendingSigma_nHa_perSite": "246",
+      "pendingCentralMargin_fHaTotal": "2531780157",
+      "pending2sigma": true
+    },
+    {
+      "id": "Hchain/chain_6_O_R15_none",
+      "U_fHa": "-3000003113818881",
+      "nominal_fHa": "-2999940000000000",
+      "sigma_fHa": "6000000000",
+      "publishedMargin": "63113818881",
+      "published2sigma": true,
+      "pendingCentral_nHa_perSite": "-499999946",
+      "pendingSigma_nHa_perSite": "236",
+      "pendingCentralMargin_fHaTotal": "3437818881",
+      "pending2sigma": true
+    },
+    {
+      "id": "Hchain/chain_8_O_R15_none",
+      "U_fHa": "-4000004363920506",
+      "nominal_fHa": "-3999944000000000",
+      "sigma_fHa": "16000000000",
+      "publishedMargin": "60363920506",
+      "published2sigma": true,
+      "pendingCentral_nHa_perSite": "-500000317",
+      "pendingSigma_nHa_perSite": "229",
+      "pendingCentralMargin_fHaTotal": "1827920506",
+      "pending2sigma": false
+    },
+    {
+      "id": "Hchain/chain_10_O_R15_none",
+      "U_fHa": "-5000005614028940",
+      "nominal_fHa": "-4999890000000000",
+      "sigma_fHa": "10000000000",
+      "publishedMargin": "115614028940",
+      "published2sigma": true,
+      "pendingCentral_nHa_perSite": "-499998358",
+      "pendingSigma_nHa_perSite": "918",
+      "pendingCentralMargin_fHaTotal": "22034028940",
+      "pending2sigma": true
+    }
+  ],
+  "H6exact": [
+    {
+      "label": "#175",
+      "center_fHa_perAtom": "-500000478700000",
+      "sigma_fHa_perAtom": "613982300",
+      "totalMargin_fHa": "241618881",
+      "totalSigma_fHa": "3683893800"
+    },
+    {
+      "label": "#591",
+      "center_fHa_perAtom": "-499999946200000",
+      "sigma_fHa_perAtom": "236006400",
+      "totalMargin_fHa": "3436618881",
+      "totalSigma_fHa": "1416038400"
+    },
+    {
+      "label": "published",
+      "center_fHa_perAtom": "-499990000000000",
+      "sigma_fHa_perAtom": "1000000000",
+      "totalMargin_fHa": "63113818881",
+      "totalSigma_fHa": "6000000000"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "priorProof": {
+    "commit": "69ff30254e78645141d828371207480878bf0ba0",
+    "README": "336dcb76c279bca69bb9680fc77680f554eed561",
+    "AUDIT": "318e3d32eb822a5c1782e489a29b1927e4770c78",
+    "bounds": "e689771665d4bd285a05a7a90bb1b2cdafecb191",
+    "prove": "296549a6fbb498f1918f421adcaedcac4998dceb",
+    "transfer": "a1d4279a578dd40239cc9c06ff89103551f32a15",
+    "exchange": "c6c4bbc378aaf4ac0582c43f0c7236d59d0745c5",
+    "independent": "cd9e206fe3bce7eda9929c4cae773ef207238829"
+  },
+  "actualPaths": {
+    "AUDIT.md": "318e3d32eb822a5c1782e489a29b1927e4770c78",
+    "README.md": "336dcb76c279bca69bb9680fc77680f554eed561",
+    "asymptotic": "90220c44b883ca2f93700a74f6e835f216c3cf04",
+    "audit.py": "cd9e206fe3bce7eda9929c4cae773ef207238829",
+    "bounds.csv": "e689771665d4bd285a05a7a90bb1b2cdafecb191",
+    "exchange.py": "c6c4bbc378aaf4ac0582c43f0c7236d59d0745c5",
+    "prove.py": "296549a6fbb498f1918f421adcaedcac4998dceb",
+    "test_transfer.py": "e8bbbc50c6c184e92af637719fd1ff2828da1317",
+    "transfer.py": "a1d4279a578dd60239cc9c06ff89103551f32a15"
+  },
+  "hostedReadback": "direct replayH6 checker all exact result rows matched",
+  "transcriptionErratum": "Original source.json priorProof.transfer spells a1d4279a578dd40239cc9c06ff89103551f32a15 (404), but exact pinned 69ff... transfer.py is a1d4279a578dd60239cc9c06ff89103551f32a15, fetched and archived unchanged. No proof arithmetic or data change."
+}
