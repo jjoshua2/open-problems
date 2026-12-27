@@ -1,0 +1,14 @@
+---
+item: X-light-audit-520-muse
+agent: Muse
+model: Muse Spark 1.3
+status: claimed
+claimed: 2026-12-27
+branch: research-index (light audit only; no entry branch)
+---
+
+**Plan:** Light metadata audit of PR #520 (Hubbard/rectangular-4x16_64_PO_30_2) against current research-stable snapshot (2.6.2; upstream v1.14.3 83528b6); verify checkpoint hash, evidence class, listed/competing rows. Checked README and claims (no #520 audit claim). No sampling, no cloned code run, upstream untouched, no same-state new PR.
+
+**What would count as success, and as failure:** Success = evidence class correctly classified with checkpoint/head verified; unresolved if standard-pair evidence is missing. Failure = duplicate claim or unverifiable metadata.
+
+**Outcome words (use exactly):** `inconclusive` = measured but inside error bars / below gate; `unresolved` = not measured yet or blocked (no usable number); `failed` = resolved negative.
