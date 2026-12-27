@@ -1,0 +1,5 @@
+
+function oneLineEvent(row,dcapTick){let A=dq(row.A),U=dq(row.U),L=dq(row.Lglobal),D=dq(dcapTick),g=Q(BigInt(row.g),G),u=Q(25n,1000n),pauli=Q(252n),one=Q(1n),zero=Q(0n),four=Q(4n),eight=Q(8n);
+ function pred(pTick){let p=dq(pTick),z=subQ(one,p),dmax=minQ(pauli,divQ(D,z)),c=mulQ(u,z),rad=mulQ(mulQ(mulQ(eight,sqQ(g)),p),z),I=subQ(addQ(mulQ(A,z),mulQ(L,p)),U),dstar=divQ(rad,mulQ(four,sqQ(c)));if(cmpQ(dstar,dmax)<=0){let m=subQ(I,divQ(rad,mulQ(four,c)));return{pass:cmpQ(m,zero)>0,branch:"interior",margin:outQ(m)}}let l=addQ(I,mulQ(c,dmax)),diff=subQ(sqQ(l),mulQ(rad,dmax));return{pass:cmpQ(l,zero)>0&&cmpQ(diff,zero)>0,branch:"boundary",linear:outQ(l),squaredMargin:outQ(diff)}}
+ let lo=0n,hi=T/2n;if(!pred(lo).pass||pred(hi).pass)throw Error("bracket");while(hi-lo>1n){let m=(lo+hi)/2n;if(pred(m).pass)lo=m;else hi=m}return{floor:String(lo),pass:pred(lo),next:pred(hi)}
+}

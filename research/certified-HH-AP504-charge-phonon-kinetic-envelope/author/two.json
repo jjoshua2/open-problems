@@ -1,0 +1,23 @@
+
+function boundsPhononTwoLine(row,dcapTick){
+ let A=dq(row.A),U=dq(row.U),L=dq(row.Lglobal),D=dq(dcapTick),g=Q(BigInt(row.g),G),w=Q(1n,2n),u=Q(25n,1000n),pauli=Q(252n),two=Q(2n),eight=Q(8n),four=Q(4n),one=Q(1n),zero=Q(0n),V=Q(BigInt(row.V)),B=subQ(dq(row.lambda),dq(row.constUpper)),cross=divQ(subQ(A,B),negQ(V));
+ if(cmpQ(cross,zero)<=0||cmpQ(cross,pauli)>=0)throw Error("cross");
+ function minAffine(intercept,c,radScale,lo,hi){if(cmpQ(lo,hi)>0)return{pass:true,empty:true};let dstar=divQ(radScale,mulQ(four,sqQ(c))); // minimize c*d-sqrt(radScale*d)
+ if(cmpQ(dstar,lo)>=0&&cmpQ(dstar,hi)<=0){let margin=subQ(intercept,divQ(radScale,mulQ(four,c)));return{pass:cmpQ(margin,zero)>0,branch:"interior",margin:outQ(margin),dstar:outQ(dstar)}}
+ let d=cmpQ(dstar,lo)<0?lo:hi,linear=addQ(intercept,mulQ(c,d)),rad=mulQ(radScale,d),diff=subQ(sqQ(linear),rad);return{pass:cmpQ(linear,zero)>0&&cmpQ(diff,zero)>0,branch:"boundary",d:outQ(d),linear:outQ(linear),squaredMargin:outQ(diff)}}
+ function mean(rTick){let r=dq(rTick),rad=mulQ(mulQ(eight,sqQ(g)),r),a=minAffine(subQ(addQ(A,mulQ(w,r)),U),u,rad,zero,minQ(cross,D)),b=minAffine(subQ(addQ(B,mulQ(w,r)),U),subQ(u,V),rad,cross,D);return{pass:a.pass&&b.pass,a,b}}
+ function event(pTick){let p=dq(pTick),z=subQ(one,p),Dmax=minQ(pauli,divQ(D,z)),rad=mulQ(mulQ(mulQ(eight,sqQ(g)),p),z),a=minAffine(subQ(addQ(mulQ(A,z),mulQ(L,p)),U),mulQ(u,z),rad,zero,minQ(cross,Dmax)),b=minAffine(subQ(addQ(mulQ(B,z),mulQ(L,p)),U),mulQ(subQ(u,V),z),rad,cross,Dmax);return{pass:a.pass&&b.pass,a,b}}
+ // For mean, demonstrate E lower decreasing on [0,r0] for minimizing electron d via branch slopes.
+ // Branch endpoints d fixed: derivative w−sqrt(radCoeff*d)/(2 sqrt(r)), decreasing while r<2g²d/w².
+ // At d=0 no source; E=A+w*r>U always. Interior stationary gives slope w−2g²/c,
+ // positive on steep second line, which may allow a minimum at r interior; handle direct monotonic bound by dropping omega*r.
+ function meanSafe(rTick){let r=dq(rTick),rad=mulQ(mulQ(eight,sqQ(g)),r),a=minAffine(subQ(A,U),u,rad,zero,minQ(cross,D)),b=minAffine(subQ(B,U),subQ(u,V),rad,cross,D);return{pass:a.pass&&b.pass,a,b}}
+ // This conservative mean bound is monotone in r by dropping +w r; stronger optional retain oscillator using direct branch stationary proof separately.
+ function search(fun,hi){let lo=0n;if(!fun(lo).pass||fun(hi).pass)throw Error("bracket");while(hi-lo>1n){let m=(hi+lo)/2n;if(fun(m).pass)lo=m;else hi=m}return{floor:String(lo),pass:fun(lo),next:fun(hi)}}
+ 
+ function meanAll(rTick){let r=dq(rTick),d0=divQ(mulQ(sqQ(w),r),mulQ(two,sqQ(g))),rad=mulQ(mulQ(eight,sqQ(g)),r),lines=[{I:subQ(A,U),c:u,lo:zero,hi:minQ(cross,D)},{I:subQ(B,U),c:subQ(u,V),lo:cross,hi:D}],parts=[];
+ for(let x of lines){let lowHi=minQ(x.hi,d0);if(cmpQ(x.lo,lowHi)<=0){let c=subQ(x.c,divQ(mulQ(two,sqQ(g)),w)),d=cmpQ(c,zero)>=0?x.lo:lowHi,m=addQ(x.I,mulQ(c,d));parts.push({pass:cmpQ(m,zero)>0,branch:"r interior",d:outQ(d),margin:outQ(m)})}
+ let highLo=cmpQ(x.lo,d0)>=0?x.lo:d0;parts.push(minAffine(addQ(x.I,mulQ(w,r)),x.c,rad,highLo,x.hi))}
+ return{pass:parts.every(x=>x.pass),parts}}
+ return{cross:outQ(cross),meanSafe:search(meanSafe,100n*T),event:search(event,T/2n),mean:search(meanAll,100n*T)}
+}

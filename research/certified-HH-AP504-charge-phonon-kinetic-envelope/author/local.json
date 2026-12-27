@@ -1,0 +1,3 @@
+
+function localCentered(k,up,dn,V,steps=1000){let b=electron(k,up,dn),t=k/(k-1),N=b.N,x=new Float64Array(N).fill(1/Math.sqrt(N)),y=new Float64Array(N),shift=20+Math.abs(V)*k;for(let z=0;z<steps;z++){let norm=0;for(let i=0;i<N;i++){let v=(shift-V*b.D[i])*x[i];for(let j of b.adj[i])v+=t*x[j];y[i]=v;norm+=v*v}norm=Math.sqrt(norm);for(let i=0;i<N;i++)x[i]=y[i]/norm}
+ let e=0,lo=Infinity;for(let i=0;i<N;i++){let v=V*b.D[i]*x[i];for(let j of b.adj[i])v-=t*x[j];e+=x[i]*v;lo=Math.min(lo,v/x[i])}let shiftN=-V*(up+dn)/2+V*k/4;return{b,x,e:e+shiftN,lo:lo+shiftN}}

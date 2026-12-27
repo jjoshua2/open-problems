@@ -1,0 +1,14 @@
+
+const T=1000000000000n,G=T;
+function Q(a,b=1n){if(b<=0n)throw Error("den");return[a,b]}function addQ(a,b){return Q(a[0]*b[1]+b[0]*a[1],a[1]*b[1])}function negQ(a){return[-a[0],a[1]]}function subQ(a,b){return addQ(a,negQ(b))}function mulQ(a,b){return Q(a[0]*b[0],a[1]*b[1])}function divQ(a,b){return Q(a[0]*b[1],a[1]*b[0])}function cmpQ(a,b){let v=a[0]*b[1]-b[0]*a[1];return v<0n?-1:v>0n?1:0}function minQ(a,b){return cmpQ(a,b)<=0?a:b}function dq(x){return Q(BigInt(x),T)}function sqQ(a){return mulQ(a,a)}function outQ(a){return a.map(String)}
+function boundsPhonon(row,dcapTick){
+ let A=dq(row.A),U=dq(row.U),L=dq(row.Lglobal),D=dq(dcapTick),g=Q(BigInt(row.g),G),w=Q(1n,2n),u=Q(25n,1000n),pauli=Q(252n),two=Q(2n),eight=Q(8n),one=Q(1n),zero=Q(0n);
+ function mean(rTick){let r=dq(rTick),dstar=divQ(mulQ(mulQ(two,sqQ(g)),r),sqQ(u));let linear=subQ(addQ(A,mulQ(w,r)),U);
+ if(cmpQ(dstar,D)<=0){let slope=subQ(w,divQ(mulQ(two,sqQ(g)),u));if(cmpQ(slope,zero)>=0)throw Error("slope");let margin=addQ(subQ(A,U),mulQ(slope,r));return {pass:cmpQ(margin,zero)>0,branch:"interior",margin:outQ(margin)}}
+ linear=addQ(linear,mulQ(u,D));let rad=mulQ(mulQ(mulQ(eight,sqQ(g)),D),r),diff=subQ(sqQ(linear),rad),decrease=cmpQ(mulQ(sqQ(w),r),mulQ(mulQ(two,sqQ(g)),D))<0;
+ return{pass:cmpQ(linear,zero)>0&&cmpQ(diff,zero)>0&&decrease,branch:"cap",linear:outQ(linear),squaredMargin:outQ(diff),decrease}
+ }
+ function event(pTick){let p=dq(pTick);if(cmpQ(p,Q(1n,2n))>0)throw Error("range");let l=subQ(addQ(mulQ(A,subQ(one,p)),mulQ(L,p)),U),cap=minQ(D,mulQ(pauli,subQ(one,p))),rad=mulQ(mulQ(mulQ(eight,sqQ(g)),cap),p),diff=subQ(sqQ(l),rad);return{pass:cmpQ(l,zero)>0&&cmpQ(diff,zero)>0,linear:outQ(l),squaredMargin:outQ(diff),cap:outQ(cap)}}
+ function search(fun,hi){let lo=0n;if(!fun(lo).pass||fun(hi).pass)throw Error("bracket");while(hi-lo>1n){let m=(hi+lo)/2n;if(fun(m).pass)lo=m;else hi=m}return{floor:String(lo),pass:fun(lo),next:fun(hi)}}
+ return{dcap:String(dcapTick),mean:search(mean,100n*T),event:search(event,T/2n)}
+}

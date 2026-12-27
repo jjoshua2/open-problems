@@ -1,0 +1,33 @@
+{
+  "status": "Independent exact PASS AP504 finite transfer and O60 scoped nonwin",
+  "instances": [
+    "HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.353553",
+    "HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.524404",
+    "Holstein/chain_60_O_e4_w1_g1"
+  ],
+  "files": {
+    "author-manifest.json": "8667b5975a80626b12ea6779bf27f8b6d1313009",
+    "alternate.js": "f3e580d7905b0b0dd2b56fe175a3602c240a6738",
+    "alternate-rows.json": "cd284dbcaf2be7f361d31becdb724d50e21aa041",
+    "fresh-source.json": "68a042fab96f25e81b97b93401370fb3aa01cfd8",
+    "registry-excerpt.json": "b479f60a4f3217cdc2bddd787d5248e13183af4d",
+    "prior-O32-peer.json": "c3621d7833dbdbe88aeba1587ceb934aaab6f715",
+    "prior-O32-peer.md": "0e096b455e77920028596ce1934cc5cf7ac26258",
+    "prior-O32-author-rows.json": "631f5e0f826071b48912cd27ddf93832bb89f625",
+    "prior-O60-peer.md": "ec921e677664cec04213b86f95444ccbe820c1dc",
+    "donor.json": "57ab57d699f58a0a861147c74e4e3f4967eab89d",
+    "ap-exact.json": "08f99c1f84f6015c39a3ae5946e569036bb03a23",
+    "ap-projector.json": "0366b2b41984f32017fc0c9e7edae493a48b503e",
+    "ap-gains.json": "ecf05bf05346dd5f344af6b219d48517934c989b",
+    "dilute-projector.json": "65017f7ff009f35af697df09fc5846675e849dd7",
+    "dilute-exact.json": "0a95cc57f65755bc75e5c18b7b9e2f55662d9c15",
+    "dilute-proposal.json": "f9adea695456d5e33060c459b0a7b31f402ade3c",
+    "ap-numeric.json": "5f86a08a0ad74b34028785e8466b7eb1d6d5c14a",
+    "author-note.md": "c1a85a57d00e51b9af5af0929455d285029565cc",
+    "author-AP-code.js": "093ea0a72ed33654b11e83a39c3dae9bf63d7cfa",
+    "author-dilute-code.js": "b58736b286271c74553e5372717a7ced8f5dce80",
+    "author-proposal.js": "83306d532230ddaf05c954efe672e3bfbc891c2b",
+    "INDEPENDENT.md": "3cc3ad0b5cf1043ce64440b0047bd19f721fd07d"
+  },
+  "readbackVerified": true
+}
