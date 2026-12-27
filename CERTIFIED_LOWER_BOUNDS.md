@@ -8372,3 +8372,12 @@ Actual neutral all-electron oxygen Z=N=8, fixed Mz0 and1 (4+4,5+3). Independentl
 |---|---:|---:|---|---|
 | Atom/O_q0_s0_none | -4033/50 Ha | -4033/50 | ATOM-O-CORE-PENALTY | ready; independently verified full continuum global lower |
 | Atom/O_q0_s2_none | -4033/50 Ha | -4033/50 | ATOM-O-CORE-PENALTY | ready; independently verified full continuum fixed species lower |
+
+## Neutral N signed core penalty full-continuum lower transfer (December 27)
+
+Actual neutral all-electron N, Z=N=7, fixed Mz1/2 and3/2 (4+3,5+2), source pins/live byte match. Transfer independently audited N n3 B0 inverse-pair reserve (all exterior n≥4 and continuum), all core CAR blocks exact; unscaled O penalties fail, scaling by (7/8)^2 succeeds as a tested heuristic, not universal theorem. Unpenalized H≥−58.37 both fixed sectors, Mz1/2 contains all half-integer spin irreps and H is scalar: global fixed-N lower **−5837/100 Ha**, +.12 over −58.49. Separately H−(245/16)(I−P2), H−(245/16)(2−n1)≥−58.41, H−32P0≥−58.38; nonnegative penalties may not be summed. Independent 13 paired positive/negative and two spin controls, 392 positive blocks, 13372 pivots, 452352 checks. Existing exact U−54.159198223353 unchanged; nominal VMC stronger. S≥5/2 lower−58.05 still below U, no new exclusion, phase or ground identity. [Independent FULL PASS](research/certified-N-core-absence-signed-pair-penalty/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/N_q0_s1_none | -5837/100 Ha | -5837/100 | ATOM-N-CORE-PENALTY | ready; independently verified full continuum global lower |
+| Atom/N_q0_s3_none | -5837/100 Ha | -5837/100 | ATOM-N-CORE-PENALTY | ready; independently verified full continuum fixed species lower |
