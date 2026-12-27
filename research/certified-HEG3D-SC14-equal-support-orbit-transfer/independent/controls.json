@@ -1,0 +1,14 @@
+[
+  {
+    "name": "asymmetric CID single coefficient",
+    "rejected": "image amplitude"
+  },
+  {
+    "name": "drop one complete frozen orbit",
+    "rejected": "fixed support"
+  },
+  {
+    "name": "unsupported density",
+    "rejected": "density"
+  }
+]
