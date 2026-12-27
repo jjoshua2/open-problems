@@ -1092,3 +1092,19 @@ Actual HEG3D/sc_14_P_7_7_2, full continuum signed Rayleigh. Prior retuned U−.0
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | HEG3D/sc_14_P_7_7_2 | -456918241/112000000000 Ha/e | -.057114780125 Ha total | Exact signed selected continuum CI 437 orbits |
+
+## Li374 projected coefficient-curvature exact upper with matched heldout pool (December 27)
+
+Actual neutral all-electron Atom/Li_q0_s1_none, exact rank344 prior. Pilot fixed top64 projected coefficient curvature rescoring vs conventional residual/diagonal with equal4688 accepted candidates/1762344 wedge calls, rank374 U−7.477938762751, true matched gain [13.233739,13.233740] µHa (+51.6% gain). Heldout seed97531 changes generic draws only; same structured pool3701, 4697 candidates,1765728 wedge evaluations each; curvature U−7.477942437654, gain [42.538318,42.538319]µHa from seed, matched [13.082168,13.082169]µHa (+44.4% gain), target−7.47793 at364 vs baseline374 fails. Pilot/heldout exact 14 ticks,42 interval intersections, six full recomputed candidate-ranking checkpoints, all60 decision scores/tags; unsaved optimizer path not replayed. Wall69.003/92.264s and71.696/92.319s (curvature more expensive); one-run gain/time ~12–13% indicative, not speed guarantee. Nominal VMC−7.47807±.00003 remains .000127562346 (~4.25σ) stronger; no MC-band, energy equality, actual spin or lower change. [Independent FULL PASS](research/certified-Li-374-coefficient-curvature/independent/INDEPENDENT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Li_q0_s1_none | −7.477942437654 Ha | −7.477942437654 | Exact ECG coefficient-curvature-selected trial |
+
+## Neutral B explicit Slater upper for spin separation (December 27)
+
+Actual neutral all-electron Atom/B_q0_s1_none (fixed3↑2↓); normalized 1s-like f,g orthogonal s orbitals and p_x h, screened exponents selected among1287 exact radial grid trials. Exact S=1/2 L=1 trial U≤−24.450086403034 Ha; nominal HF−24.53316 and VMC−24.65383±.00001 stronger. First dedicated trial row in checked registry, not energy record or actual ground spin. Independently exact alternate incomplete-gamma radial and angular integrals; [peer audit](research/certified-B-saturated-spin-exclusion/independent/INDEPENDENT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/B_q0_s1_none | −24.450086403034 Ha | −24.450086403034 | Exact screened Slater trial for spin-sector comparison |

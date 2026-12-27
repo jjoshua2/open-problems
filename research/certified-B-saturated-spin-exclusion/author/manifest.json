@@ -1,0 +1,29 @@
+{
+  "status": "AUTHOR exact PASS saturated exclusion, quartet material floor only",
+  "instance": "Atom/B_q0_s1_none",
+  "files": {
+    "split-trial.js": "c909ab757cee07150f7c5d7e7d8a4ef9869a1a9e",
+    "split-rows.json": "461711879db4beb5dfa6e320991a29be2002a32a",
+    "B.source.json": "3f13f499f3d10f9e66395ea714a5172eaa5b1bbc",
+    "n4-verify.js": "c46ced5bd6efaeb9c304f3f58b87413cd32c4877",
+    "n4-rows.json": "45a1d7dfe46767bcbc21299fb158b2a42f1a60b8",
+    "n4-weights-manifest.json": "b003222cb5f5bebe56f165322f11a429b62dd346",
+    "n4-pair.json": "3394041f4c45023671763e9975b1c3ffc912a9b6",
+    "prior-pair.json": "a6d14710c6ee50034a9ee3c74d308ad7af301168",
+    "balance.json": "c88c658db8f0f7058abd1c76f238f6a14db8c147",
+    "completion-witness.json": "f70ac4efa016b3487b9c78d8aa7d83a7819ab52f",
+    "obstruction.js": "a6e3ee6fafc7e1df065340e6a7527dcc1a45f00f",
+    "obstruction.json": "73c466a826e9ae269d4df11c1e1fee6af5a16e2d",
+    "prior-lower.csv": "1e6631be22d315ddfe30721e4a3deee3a28bceb3",
+    "weights0.json": "2fa1de2baae07840efbbcc8f3b373fb12e8db330",
+    "weights1.json": "399bf87fa0bcc5fbfe5cadd6a752d96dbec5f831",
+    "weights2.json": "9aa709b44e920f64dc96093db160a3dfcc74644a",
+    "weights3.json": "90267352b3aaca577fa8ec2d6f669b1db4853b14",
+    "weights4.json": "272fd1490775150ca6263b7445310aa3bbd956eb",
+    "weights5.json": "be06f392a7cfe9ee01adc13ecea07625be1c456d",
+    "weights6.json": "30d14a4da783a33b7ccc4aac11b835f13262b39e",
+    "weights7.json": "de96334059f50413990bb1154f39c5563e009a1d",
+    "n4-portable-weights-manifest.json": "35264b18a0c521cd18b4aa99f641f8052f159657",
+    "AUTHOR.md": "f4f0d4d6bf831b3256504e271f7172b45053454f"
+  }
+}

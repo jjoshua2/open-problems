@@ -1,0 +1,15 @@
+{
+  "files": {
+    "INDEPENDENT.md": "bbaa04bc0bdc03733d1d6e44a26ce91384b22771",
+    "verify-peer.js": "1b59acbc4ddefbff9fd5c49568c85ed2f017fa57",
+    "rows.part00": "a7b7331824ca1b2b4e2f526f09949678fcc86394",
+    "rows.part01": "b9e57b8d3095cfbb7fa09dfbb5e9af96280a3aa5",
+    "rows.part02": "e67322a62021b8334dd5731a2b6670513b9e7cab",
+    "rows.part03": "598064009d7ecb5edd24007c4b6c2a15c58d8af1"
+  },
+  "author": "5eb1ef9558dd7de439e46cc9c370ed74270589b3",
+  "source": "3f13f499f3d10f9e66395ea714a5172eaa5b1bbc",
+  "priorLowerCSV": "1e6631be22d315ddfe30721e4a3deee3a28bceb3",
+  "assemble": "concatenate rows.part* with no separators; author files by manifest",
+  "status": "Independent FULL PASS; U, saturated exclusion and quartet conditional floor; no global floor or exact ground spin"
+}

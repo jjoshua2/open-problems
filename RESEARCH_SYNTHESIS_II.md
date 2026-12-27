@@ -13,3 +13,11 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## SC14 rs2 actual selected-CI residual improvement (December 27)
 
 [Exact matched-support audit](research/certified-SC14-rs2-selected-residual-CI/independent/INDEPENDENT_AUDIT.md) shows an actual ≥.017123985830 Ha gain. EN wins equal orbit count slightly but adds312 determinants; posthoc conventional matched physical count beats EN by≥.000190098892, so not evidence for denominator superiority or equal wall. Stronger ansatz support improves exact result, nominal FCIQMC still lower. Prefer conventional residual selection as matched control.
+
+## Projected coefficient curvature helps exact Li residual selection (December 27)
+
+[Li374 matched pilot and generic-pool heldout](research/certified-Li-374-coefficient-curvature/independent/INDEPENDENT.md): use cached H/S columns to rescore top64 via projected coefficient Hessian and analytic 2×2 Ritz prediction, no new primitive integrals. +13.233739µHa/+13.082168µHa over conventional, both ~44–52% relative gain but 29–34% more time; gain/time ~12–13% indicative single timings, not general speed. Heldout changes only generic draws, same structured support. Exact full continuum U−7.477942437654, nominal gap ~4.25σ. No learned nuclear Hessian or broad VMC claim; cheap analytical curvature worth only if stronger final verified energy.
+
+## B saturation from combined shell-radius reserve (December 27)
+
+[B independent proof](research/certified-B-saturated-spin-exclusion/independent/INDEPENDENT.md) extends full continuum shell/Pauli and signed pair completion to neutral B. S5/2 excluded by≥4.560105174718 Ha; S≥3/2 floor adds .1 Ha against previous full lower but no separation. An explicit surrogate diagonal identifies why further unchanged-matrix optimization cannot prove the quartet gap. New physical exclusion, not energy record or ground doublet proof.

@@ -1,0 +1,35 @@
+{
+  "samePool": true,
+  "N": 4688,
+  "canonicalDistinct": 4688,
+  "opportunities": 129885,
+  "base": {
+    "evals": 1762344,
+    "gradEvals": 122375,
+    "rankingMs": 5493,
+    "wallMs": 69003,
+    "selectedCounts": {
+      "nuclear": 18,
+      "pair": 6,
+      "mutation": 6
+    }
+  },
+  "curv": {
+    "evals": 1762344,
+    "gradEvals": 122516,
+    "curvatureEvals": 1920,
+    "fallbacks": 0,
+    "rankingMs": 29876,
+    "wallMs": 92264,
+    "selectedCounts": {
+      "nuclear": 15,
+      "pair": 11,
+      "mutation": 4
+    },
+    "changedRanks": 30,
+    "curvatureRange": [
+      13.248211758190148,
+      1387.4926543544134
+    ]
+  }
+}

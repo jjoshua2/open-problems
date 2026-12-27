@@ -1,0 +1,48 @@
+{
+  "status": "INDEPENDENT FULL PASS pilot and heldout",
+  "instance": "Atom/Li_q0_s1_none",
+  "authorManifests": [
+    "3e565fc2e4cfcb1a7726a14c3f4525ad5e38a42c",
+    "db2d97cee7ab2776fa7b9a633faa1082e5e03702"
+  ],
+  "authorPilotFiles": {
+    "proposal.js": "4ff80720e33b493ba792dcc68e6b726d1bf6b89d",
+    "proposal-baseline.json": "f7ff809bd5280ce32142092a057e68078a5cd76b",
+    "proposal-curvature.json": "36e79229a3a62f49d5d9ca3c04880cedf8dbe8d2",
+    "pool-telemetry.json": "5178612df64109b6068f53789fc771e900ed35b6",
+    "verify.js": "1585670bf3626f9bcc1821c247bd913470471edc",
+    "inputs.json": "af6df6f3eb65a4d3f1c12cb7b94bf8feb52a8959",
+    "rows.json": "1f2a37913e21e569469f2a9285c0273aeb13cf53",
+    "prior-344-inputs.json": "f35e875ce28e1cf8e2a997a7d95176afcff79c4c",
+    "prior-344-author-manifest.json": "7339e3a39e6e4d755e41e6505db3f5449876924f",
+    "prior-344-independent-manifest.json": "ed67d541a7f2cf12708afb7b29079c5e56795f8e",
+    "Li.source.json": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+    "prior-lower.csv": "1e6631be22d315ddfe30721e4a3deee3a28bceb3",
+    "AUTHOR.md": "01c436b87a889d8ef8017b19bc56745a0759ec91"
+  },
+  "authorHeldoutFiles": {
+    "proposal.js": "4ff80720e33b493ba792dcc68e6b726d1bf6b89d",
+    "verify.js": "1585670bf3626f9bcc1821c247bd913470471edc",
+    "proposal-baseline.json": "49810e5269106b2936cd4d6d9b9ff8d8e74b66af",
+    "proposal-curvature.json": "52a233067dab93800517749814786f11784e1131",
+    "pool-telemetry.json": "2873a2225779f200df7efbd073a8104bb4deb236",
+    "inputs.json": "ca874d06240f9d0b99d87c1138db14e1d7682799",
+    "rows.json": "97e64b6890e7806ad3631982cf4d992ea318f9a1",
+    "prior-344-inputs.json": "f35e875ce28e1cf8e2a997a7d95176afcff79c4c",
+    "prior-344-independent-manifest.json": "ed67d541a7f2cf12708afb7b29079c5e56795f8e",
+    "pilot-manifest.json": "3e565fc2e4cfcb1a7726a14c3f4525ad5e38a42c",
+    "Li.source.json": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+    "prior-lower.csv": "1e6631be22d315ddfe30721e4a3deee3a28bceb3",
+    "AUTHOR.md": "cb84819cf796b4e8334882323d2e94b617e7e444"
+  },
+  "independentFiles": {
+    "independent-energy.js": "5a55c5e1205555130007aa2f3c9e5990a1123d23",
+    "independent-proposal.js": "3a789d5b12fb0d14da80b8604cd7f51438c5bb33",
+    "pilot-energy-rows.json": "a3dd59f4e134690a2a3fb1b44836d234dc655a89",
+    "heldout-energy-rows.json": "e527ee01478add44735e878130346b33f2ea4972",
+    "main-pool-score-rows.json": "6b43c2a295b63765f18ced394675c5bd1bd0072f",
+    "hold-pool-score-rows.json": "7a1e604b382fc29e6abb0310f5a8e7d213ceff5a",
+    "cross-source.json": "bfe379b6257e99ef5c632c8af5032b5faee27fea",
+    "INDEPENDENT.md": "fa72050c88c3a2227100b902a77ada63c2641d08"
+  }
+}

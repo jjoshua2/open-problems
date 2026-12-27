@@ -1,0 +1,17 @@
+{
+  "delta": [
+    "3674902",
+    "3674903"
+  ],
+  "checks": [
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb"
+    },
+    {
+      "ref": "main",
+      "sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb"
+    }
+  ],
+  "same": true
+}

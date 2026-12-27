@@ -1,0 +1,20 @@
+{
+  "status": "Author pilot exact PASS, peer pending",
+  "instance": "Atom/Li_q0_s1_none",
+  "files": {
+    "proposal.js": "4ff80720e33b493ba792dcc68e6b726d1bf6b89d",
+    "proposal-baseline.json": "f7ff809bd5280ce32142092a057e68078a5cd76b",
+    "proposal-curvature.json": "36e79229a3a62f49d5d9ca3c04880cedf8dbe8d2",
+    "pool-telemetry.json": "5178612df64109b6068f53789fc771e900ed35b6",
+    "verify.js": "1585670bf3626f9bcc1821c247bd913470471edc",
+    "inputs.json": "af6df6f3eb65a4d3f1c12cb7b94bf8feb52a8959",
+    "rows.json": "1f2a37913e21e569469f2a9285c0273aeb13cf53",
+    "prior-344-inputs.json": "f35e875ce28e1cf8e2a997a7d95176afcff79c4c",
+    "prior-344-author-manifest.json": "7339e3a39e6e4d755e41e6505db3f5449876924f",
+    "prior-344-independent-manifest.json": "ed67d541a7f2cf12708afb7b29079c5e56795f8e",
+    "Li.source.json": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+    "prior-lower.csv": "1e6631be22d315ddfe30721e4a3deee3a28bceb3",
+    "AUTHOR.md": "01c436b87a889d8ef8017b19bc56745a0759ec91"
+  },
+  "readbackVerified": true
+}
