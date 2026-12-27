@@ -1,0 +1,144 @@
+{
+  "repo": "jjoshua2/open-problems",
+  "instance": "Atom/Be_q0_s0_none",
+  "status": "FULL PASS",
+  "sourceCommit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "files": [
+    {
+      "path": "verify.js",
+      "sha": "4f9effd9f65ab93e4b1d6a4fdf4a33953aa70dae",
+      "chars": 4586,
+      "verifiedReadback": true
+    },
+    {
+      "path": "inputs.json",
+      "sha": "1e2c3fa45dd2c508d0de416ca2005b1e05321b61",
+      "chars": 268994,
+      "verifiedReadback": true
+    },
+    {
+      "path": "rows.json",
+      "sha": "48bacccf5bc472331a6f86f5e5e53cc6776df1ef",
+      "chars": 6277,
+      "verifiedReadback": true
+    },
+    {
+      "path": "proposal.js",
+      "sha": "f71f994540914c9f6e01857abdb54c503aac8515",
+      "chars": 8194,
+      "verifiedReadback": true
+    },
+    {
+      "path": "proposal-cusp.json",
+      "sha": "aab99e251f27758cd36e2305e5e4a09d00bdc1c7",
+      "chars": 296886,
+      "verifiedReadback": true
+    },
+    {
+      "path": "proposal-mutation.json",
+      "sha": "a7b84ebd048ee1fcfa332bf2ac5133aa6c18f0e3",
+      "chars": 300134,
+      "verifiedReadback": true
+    },
+    {
+      "path": "selected-rank-one.json",
+      "sha": "69780cab6571b15c41fb6a71a5303d0b2ad4ed8e",
+      "chars": 7347,
+      "verifiedReadback": true
+    },
+    {
+      "path": "actual-Be.source.json",
+      "sha": "4bdab68a8d3378cd5ef9a2879a1d1b88a42c529b",
+      "chars": 35450,
+      "verifiedReadback": true
+    },
+    {
+      "path": "prior-158-inputs.json",
+      "sha": "dafa0756295ec1039107e4c49e88939b8bc914fa",
+      "chars": 225102,
+      "verifiedReadback": true
+    },
+    {
+      "path": "prior-158-rows.json",
+      "sha": "c03db8162a4a3e12c95ccdc4fcbf969084ef0af0",
+      "chars": 7054,
+      "verifiedReadback": true
+    },
+    {
+      "path": "prior-158-AUTHOR.md",
+      "sha": "f856829029623e070dd305ca1a1efed94f3f88e4",
+      "chars": 5711,
+      "verifiedReadback": true
+    },
+    {
+      "path": "prior-158-INDEPENDENT.md",
+      "sha": "ecfd63d5a7006ec2426db90c6ba7d15e7ec6ca18",
+      "chars": 5352,
+      "verifiedReadback": true
+    },
+    {
+      "path": "prior-158-manifest.json",
+      "sha": "ac435862346b47c049fd11eb76eab374fa1df978",
+      "chars": 1427,
+      "verifiedReadback": true
+    },
+    {
+      "path": "prior-lower.csv",
+      "sha": "1e6631be22d315ddfe30721e4a3deee3a28bceb3",
+      "chars": 808554,
+      "verifiedReadback": true
+    },
+    {
+      "path": "AUTHOR.md",
+      "sha": "073a5254675411ce898cb38c3a6a496fc9cfec5f",
+      "chars": 5515,
+      "verifiedReadback": true
+    },
+    {
+      "path": "author-manifest.json",
+      "sha": "0e7969c255f7c0f27d151e7ffd5888c492810783",
+      "chars": 1238,
+      "verifiedReadback": true
+    },
+    {
+      "path": "independent/README.md",
+      "sha": "fb228e9c645b075cd1ea86179d7741d19801fab6",
+      "chars": 5563,
+      "verifiedReadback": true
+    },
+    {
+      "path": "independent/independent.js",
+      "sha": "c444a9095a49633a49366689ed820f3b8af2985d",
+      "chars": 9695,
+      "verifiedReadback": true
+    },
+    {
+      "path": "independent/rows.json",
+      "sha": "47bb435a8e298edcc63537a12e88a799feeed348",
+      "chars": 7410,
+      "verifiedReadback": true
+    }
+  ],
+  "reproduce": {
+    "author": "node verify.js inputs.json",
+    "independent": "node independent/independent.js inputs.json prior-158-inputs.json rows.json proposal-cusp.json proposal-mutation.json selected-rank-one.json"
+  },
+  "results": {
+    "U": "-14.656786991651",
+    "trueGain": [
+      ".009165262683",
+      ".009165262684"
+    ],
+    "primary": "pass",
+    "stretch": "nonwin",
+    "matchedDifference218": [
+      ".000918479697",
+      ".000918479698"
+    ],
+    "matchedDifference178": [
+      "-.000642885247",
+      "-.000642885246"
+    ],
+    "scope": "Explicit upper only, no ground spin/lower or MC-band agreement."
+  }
+}

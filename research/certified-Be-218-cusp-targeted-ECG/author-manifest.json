@@ -1,0 +1,23 @@
+{
+  "status": "AUTHOR exact pass, independent audit pending",
+  "instance": "Atom/Be_q0_s0_none",
+  "sourceCommit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "files": {
+    "verify.js": "4f9effd9f65ab93e4b1d6a4fdf4a33953aa70dae",
+    "inputs.json": "1e2c3fa45dd2c508d0de416ca2005b1e05321b61",
+    "rows.json": "48bacccf5bc472331a6f86f5e5e53cc6776df1ef",
+    "proposal.js": "f71f994540914c9f6e01857abdb54c503aac8515",
+    "proposal-cusp.json": "aab99e251f27758cd36e2305e5e4a09d00bdc1c7",
+    "proposal-mutation.json": "a7b84ebd048ee1fcfa332bf2ac5133aa6c18f0e3",
+    "selected-rank-one.json": "69780cab6571b15c41fb6a71a5303d0b2ad4ed8e",
+    "actual-Be.source.json": "4bdab68a8d3378cd5ef9a2879a1d1b88a42c529b",
+    "prior-158-inputs.json": "dafa0756295ec1039107e4c49e88939b8bc914fa",
+    "prior-158-rows.json": "c03db8162a4a3e12c95ccdc4fcbf969084ef0af0",
+    "prior-158-AUTHOR.md": "f856829029623e070dd305ca1a1efed94f3f88e4",
+    "prior-158-INDEPENDENT.md": "ecfd63d5a7006ec2426db90c6ba7d15e7ec6ca18",
+    "prior-158-manifest.json": "ac435862346b47c049fd11eb76eab374fa1df978",
+    "prior-lower.csv": "1e6631be22d315ddfe30721e4a3deee3a28bceb3",
+    "AUTHOR.md": "073a5254675411ce898cb38c3a6a496fc9cfec5f"
+  },
+  "readbackVerified": true
+}

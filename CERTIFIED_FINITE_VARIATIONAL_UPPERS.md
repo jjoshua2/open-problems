@@ -1052,3 +1052,11 @@ Actual neutral all-electron Atom/Li_q0_s1_none, previous exact rank164 ECG seed.
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Li_q0_s1_none | −7.477575825472 Ha | −7.477575825472 | Exact three-electron cusp-informed ECG trial |
+
+## Be218 cusp-targeted exact variational upper (December 27)
+
+Actual four-electron neutral all-electron Atom/Be_q0_s0_none; exact antisymmetric ECG nested rank218 from audited rank158. U−14.656786991651 Ha, true gain [.009165262683,.009165262684] over rank158, primary .005 passes. Matched mutation-only rank218 U−14.655868511953 also passes, cusp advantage [.000918479697,.000918479698]; rank178 mutation instead wins [.000642885246,.000642885247], rank198 cusp recovers. Same 18058 accepted candidates per arm; 46 nuclear+9 opposite-spin pair and5 generic selected. Alternate independent full16 wedge and 140724 exact primitive integrations/21 interval intersections and all7 energy ticks, 55 rank-one updates pass. Nominal VMC−14.66736±.00007 remains .010573008349 Ha stronger, stretch .01 misses .000573008349; not within error bars. Prior rigorous L unchanged, no actual spin, cusp satisfaction, or binding/phase claim. [Independent FULL PASS](research/certified-Be-218-cusp-targeted-ECG/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Be_q0_s0_none | −14.656786991651 Ha | −14.656786991651 | Exact four-electron cusp-informed ECG trial |
