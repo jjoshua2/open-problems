@@ -1,0 +1,87 @@
+at/0006353",
+      "peer_reviewed": false,
+      "venue_type": "proceedings",
+      "source": "sweep-allresults-2026-10-22",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-22",
+        "method": "source text of arXiv:cond-mat/0006353 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; first reading and an adversarial second reading (2026-10-22)",
+        "reported_as": "-0.65904",
+        "note": "Table 1.2, L = 18, N = 16, J = 0.4, Δ_BCS = 0.55, p = 7 (line 304); variance: column ΔE_p x L^2 = 0.0001 of the same row, the variance of the total H in units of t^2 (ΔE_p = (⟨H^2⟩ - ⟨H⟩^2)/L^2, line 222); version read: arXiv text (sources/cond-mat-0006353.txt); the journal version was not reached from this session (the publisher returned 403), to be read on the verification pass (RULES.md 8) | Eq. (1.1): H = J sum (S_i.S_j - n_i n_j / 4) - t sum c~+c~, t = 1; Tables 1.1 and 1.2 print E0/L, L = 18, N = 16, J = 0.4. QMBL's diagonalization of the periodic 18-site cluster gives -0.6590431107 per site, the printed exact -0.65904.",
+        "secondary_of": null
+      },
+      "corrections": [
+        {
+          "field": "sampled",
+          "to": false,
+          "reported_as": "Table 1.2 caption: 'obtained applying exactly p Lanczos steps on the variational wavefunction of Eq. (1.3)'",
+          "location": "arXiv Table 1.2 = journal Table 2, row N = 16, Delta_BCS = 0.55, p = 7",
+          "version_read": "journal version (Springer/Kluwer 2001, NATO Science Series II vol. 15, pp. 173-185, publisher PDF via ETH access, pypdf layout mode on the publisher's OCR text layer: sources/tj18-dl/springer-978-94-010-0771-9_18.pdf) and arXiv:cond-mat/0006353v1 (only version; pypdf layout mode, sources/tj18-dl/layout.txt)",
+          "conversion": "none",
+          "checked_on": "2026-10-24",
+          "reason": "Deterministic: the energy of p Lanczos steps applied exactly, or of the exact ground state, carries no statistical error, and the method string matches none of isSampled's deterministic markers, so the row would read as a sampled energy without an error bar. The generator's reading already states sampled: false; the loader does not carry the field, so it is stated here (ruled 2026-10-24).",
+          "source_entry": "tjP4-10-1007-978-94-010-0771-9-18#20 (qmbl-verify 2026-10-23); ruled 2026-10-24",
+          "from": true
+        }
+      ],
+      "sampled": false
+    },
+    {
+      "energy": -11.86272,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 16,
+      "einf": null,
+      "v_score": null,
+      "method": "ED",
+      "ansatz": null,
+      "method_detail": "Lanczos",
+      "method_as_published": "exact (p = ∞)",
+      "family": "other",
+      "bound_type": "exact",
+      "bound_type_reason": "numerically exact reference as stated by the source (assigned during source reading)",
+      "reference": "Becca, Capriotti & Sorella, Stability of d-wave superconductivity in the t-J model, in Open Problems in Strongly Correlated Electron Systems, Proceedings of the NATO Advanced Research Workshop (Bled, 2000), NATO Science Series II vol. 15, pp. 173-185 (Springer, 2001), doi:10.1007/978-94-010-0771-9_18, arXiv:cond-mat/0006353",
+      "peer_reviewed": false,
+      "venue_type": "proceedings",
+      "source": "sweep-allresults-2026-10-22",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-22",
+        "method": "source text of arXiv:cond-mat/0006353 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; first reading and an adversarial second reading (2026-10-22)",
+        "reported_as": "-0.65904",
+        "note": "Table 1.2, L = 18, N = 16, J = 0.4, p = ∞ (the exact ground state) (line 305); version read: arXiv text (sources/cond-mat-0006353.txt); the journal version was not reached from this session (the publisher returned 403), to be read on the verification pass (RULES.md 8) | Eq. (1.1): H = J sum (S_i.S_j - n_i n_j / 4) - t sum c~+c~, t = 1; Tables 1.1 and 1.2 print E0/L, L = 18, N = 16, J = 0.4. QMBL's diagonalization of the periodic 18-site cluster gives -0.6590431107 per site, the printed exact -0.65904.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-23",
+          "scope": "value",
+          "method": "independent exact diagonalization written for this check (checks/tj-exact-recompute-2026-10/tjk.c: C/OpenMP, basis adapted to lattice translations and point-group operations with 1D characters, Lanczos to |dE| < 1e-13 per step; clusters and sectors from gen.py), run 2026-10-23; validated against a brute-force full-space ED (bf.py) on 12 small clusters (agreement to 1e-10)",
+          "location": "Table 1.2, L = 18, N = 16, J = 0.4, p = ∞ (the exact ground state) (line 305)",
+          "reported_as": "-0.65904",
+          "conversion": "E = -11.8627759930 (t = 1); printed form E0/L, p = infinity: -0.65904 vs printed -0.65904",
+          "note": "18-site square-shaped periodic cluster, edge vectors (3, 3) and (-3, 3); full space and all momentum x C4 sectors; full space at this electron number (ground state), best sector sq18P_h2_J0.4_full, dim 1969110; 27 s wall on 16 threads over all sectors; QMBL's earlier ED (checks/tj-ed-2026-10/) gave -11.8627759930, difference -3.1e-11",
+          "source_entry": "tjE-exact-recompute#7 (qmbl-verify 2026-10-23)"
+        }
+      },
+      "corrections": [
+        {
+          "field": "sampled",
+          "to": false,
+          "reported_as": "Table 1.2: p = infinity, variance 0.0, Z_p = 1.0000 (Lanczos to convergence, exact)",
+          "location": "arXiv Table 1.2 = journal Table 2, row N = 16, Delta_BCS = 0.55, p = infinity (OCR of the journal scan reads '00'), Z_p = 1.0000, Delta E_p x L^2 = 0.0",
+          "version_read": "journal version (Springer/Kluwer 2001, NATO Science Series II vol. 15, pp. 173-185, publisher PDF via ETH access, pypdf layout mode on the publisher's OCR text layer: sources/tj18-dl/springer-978-94-010-0771-9_18.pdf) and arXiv:cond-mat/0006353v1 (only version; pypdf layout mode, sources/tj18-dl/layout.txt)",
+          "conversion": "none",
+          "checked_on": "2026-10-24",
+          "reason": "Deterministic: the energy of p Lanczos steps applied exactly, or of the exact ground state, carries no statistical error, and the method string matches none of isSampled's deterministic markers, so the row would read as a sampled energy without an error bar. The generator's reading already states sampled: false; the loader does not carry the field, so it is stated here (ruled 2026-10-24).",
+          "source_entry": "tjP4-10-1007-978-94-010-0771-9-18#22 (qmbl-verify 2026-10-23); ruled 2026-10-24",
+          "from": true
+        }
+      ],
+      "sampled": false
+    }
+  ],
+  "not_printed": {
+    "kind": "cluster",
+    "fact": "the shape and boundary of the 18-site cluster",
+    "note": "Becca, Capriotti & Sorella (arXiv:cond-mat/0006353) call it 'a small 18-site cluster, where exact results are available' and cite no source for it. The standard 18-site cluster of this literature is the periodic sqrt(18) x sqrt(18) square of Poilblanc, Schulz & Ziman (Phys. Rev. B 46, 6435), but nothing printed ties the paper to it (read 2026-12-01)."
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "repo": "jjoshua2/open-problems",
+  "kind": "independent exact audit and complete author proof package",
+  "status": "FULL PASS",
+  "files": [
+    {
+      "name": "author_manifest",
+      "sha": "63de48850b53273ed2aa820f998a4dd9fca62ba5",
+      "chars": 4534,
+      "readbackVerified": true
+    },
+    {
+      "name": "independent_readme",
+      "sha": "84831b768ee81e79ca4c758ca6a658f4201c978d",
+      "chars": 8140,
+      "readbackVerified": true
+    },
+    {
+      "name": "independent_code",
+      "sha": "08577b9cbc16c69021aedc89c60406978c99f59b",
+      "chars": 8828,
+      "readbackVerified": true
+    },
+    {
+      "name": "independent_rows",
+      "sha": "592498096aa3cd8f3563a3757473af90b42c25f9",
+      "chars": 3619,
+      "readbackVerified": true
+    },
+    {
+      "name": "actual16",
+      "sha": "d78b7184f03b8068222ccfb2b53df470ba17c26e",
+      "chars": 11712,
+      "readbackVerified": true
+    },
+    {
+      "name": "actual18",
+      "sha": "cc58a1dbffce2c7043861c76b64671eee173afac",
+      "chars": 47396,
+      "readbackVerified": true
+    },
+    {
+      "name": "prior_distance",
+      "sha": "6a0be368c3151e0f51386b2cf992cc7cc0762110",
+      "chars": 6417,
+      "readbackVerified": true
+    },
+    {
+      "name": "prior_compact",
+      "sha": "8c19c1cb4a8b6eaf62d5e48039b31054dfcd638e",
+      "chars": 698,
+      "readbackVerified": true
+    },
+    {
+      "name": "checked_upper_ledger",
+      "sha": "537889fde0f28d8a8b2e0af1c4ac78d55ef4edaa",
+      "chars": 298961,
+      "readbackVerified": true
+    },
+    {
+      "name": "AUTHOR.md",
+      "sha": "4fcd894a3ff30ba3a30410d206d49243056c004d",
+      "chars": 5296,
+      "logicalFile": "AUTHOR.md",
+      "readbackVerified": true
+    },
+    {
+      "name": "verify.js",
+      "sha": "9304959d6dbc741577b6dbe3596997c1bcfa65c0",
+      "chars": 9044,
+      "logicalFile": "verify.js",
+      "readbackVerified": true
+    },
+    {
+      "name": "rows.json.part00",
+      "sha": "88e40c809d627b6909a7da05009ea8cfa45d7051",
+      "chars": 40000,
+      "logicalFile": "rows.json",
+      "readbackVerified": true
+    },
+    {
+      "name": "rows.json.part01",
+      "sha": "80c9e8041120465cb9489d68b212ef1983f1a494",
+      "chars": 27629,
+      "logicalFile": "rows.json",
+      "readbackVerified": true
+    },
+    {
+      "name": "seed.json",
+      "sha": "53b5ce24df0d1c996cbfdb645a635e22a4ad0276",
+      "chars": 6141,
+      "logicalFile": "seed.json",
+      "readbackVerified": true
+    },
+    {
+      "name": "weights16.json.part00",
+      "sha": "27b350bec74e481c5da3aa5ae90f06d0c0a27549",
+      "chars": 40000,
+      "logicalFile": "weights16.json",
+      "readbackVerified": true
+    },
+    {
+      "name": "weights16.json.part01",
+      "sha": "9a121cc92800af813ee54ac0d87b354926d4f3ba",
+      "chars": 40000,
+      "logicalFile": "weights16.json",
+      "readbackVerified": true
+    },
+    {
+      "name": "weights16.json.part02",
+      "sha": "afaf8e12589c49122f0735cc9f317b347de51ab6",
+      "chars": 40000,
+      "logicalFile": "weights16.json",
+      "readbackVerified": true
+    },
+    {
+      "name": "weights16.json.part03",
+      "sha": "94af9a1fb35139738c4ef3895559c0de892e5ea1",
+      "chars": 40000,
+      "logicalFile": "weights16.json",
+      "readbackVerified": true
+    },
+    {
+      "name": "weights16.json.part04",
+      "sha": "54f9cb0f57112229a5ed0c6e65860a7fa715b15e",
+      "chars": 40000,
+      "logicalFile": "weights16.json",
+      "readbackVerified": true
+    },
+    {
+      "name": "weights16.json.part05",
+      "sha": "23a47e4f209c37ecf5e4b5a32a9997efd2014bbb",
+      "chars": 40000,
+      "logicalFile": "weights16.json",
+      "readbackVerified": true
+    },
+    {
+      "name": "weights16.json.part06",
+      "sha": "c129ce847202eeeec7265d8cf12fad2fefd46cb8",
+      "chars": 40000,
+      "logicalFile": "weights16.json",
+      "readbackVerified": true
+    },
+    {
+      "name": "weights16.json.part07",
+      "sha": "814ec1769dabc1015b1e00121e5aeea879fed1ab",
+      "chars": 40000,
+      "logicalFile": "weights16.json",
+      "readbackVerified": true
+    },
+    {
+      "name": "weights16.json.part08",
+      "sha": "6823093b3e8f3ccd7848c306b94e92f16b3b44c9",
+      "chars": 40000,
+      "logicalFile": "weights16.json",
+      "readbackVerified": true
+    },
+    {
+      "name": "weights16.json.part09",
+      "sha": "2e68171ef95d98d48e27d8b03a02c4d8c71ce3c4",
+      "chars": 40000,
+      "logicalFile": "weights16.json",
+      "readbackVerified": true
+    },
+    {
+      "name": "weights16.json.part10",
+      "sha": "5848e77daca324054d85f5408a80df05be08cd2b",
+      "chars": 40000,
+      "logicalFile": "weights16.json",
+      "readbackVerified": true
+    },
+    {
+      "name": "weights16.json.part11",
+      "sha": "a8ae3416ca70eb95190c733cf40c3c3d7d0d4d66",
+      "chars": 21742,
+      "logicalFile": "weights16.json",
+      "readbackVerified": true
+    },
+    {
+      "name": "weights18.json.part00",
+      "sha": "ce94362c8b64363ab81abb4a67feecdf1c22722f",
+      "chars": 40000,
+      "logicalFile": "weights18.json",
+      "readbackVerified": true
+    },
+    {
+      "name": "weights18.json.part01",
+      "sha": "87dbadd099691aec83f057b28226f6c9b75229b3",
+      "chars": 40000,
+      "logicalFile": "weights18.json",
+      "readbackVerified": true
+    },
+    {
+      "name": "weights18.json.part02",
+      "sha": "846bafd287995a74dd564225423ce58d70eb9615",
+      "chars": 40000,
+      "logicalFile": "weights18.json",
+      "readbackVerified": true
+    },
+    {
+      "name": "weights18.json.part03",
+      "sha": "fbf8b4a833789405123af2407fea42ae1f2fa4bd",
+      "chars": 40000,
+      "logicalFile": "weights18.json",
+      "readbackVerified": true
+    },
+    {
+      "name": "weights18.json.part04",
+      "sha": "fc6f2d72023e7ccead55c622438d5941305d5dbe",
+      "chars": 40000,
+      "logicalFile": "weights18.json",
+      "readbackVerified": true
+    },
+    {
+      "name": "weights18.json.part05",
+      "sha": "0f75962adad454c1dd36a23649c92f26879ce9ed",
+      "chars": 7491,
+      "logicalFile": "weights18.json",
+      "readbackVerified": true
+    },
+    {
+      "name": "source16.json",
+      "sha": "d78b7184f03b8068222ccfb2b53df470ba17c26e",
+      "chars": 11712,
+      "logicalFile": "source16.json",
+      "readbackVerified": true
+    },
+    {
+      "name": "source18.json.part00",
+      "sha": "e0376ceaee3bd2b448a4c808ac74ee5b34f8455c",
+      "chars": 40000,
+      "logicalFile": "source18.json",
+      "readbackVerified": true
+    },
+    {
+      "name": "source18.json.part01",
+      "sha": "4a8853743c6ca6e98729be29d40a50db79888ce0",
+      "chars": 7396,
+      "logicalFile": "source18.json",
+      "readbackVerified": true
+    }
+  ],
+  "sourcePin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "reassemble": "Concatenate each listed chunk in order, no separators; all chunks byte readback verified.",
+  "reproduce": {
+    "author": "See author AUTHOR.md and verify.js from reassembled chunks.",
+    "independent": "node independent.js author-directory caps; node independent.js author-directory seam"
+  },
+  "results": {
+    "primary": {
+      "instance": "tJ/square_16_O_h2_J0.4",
+      "spinCap": 3,
+      "strictGap": "0.033574307962",
+      "strongerControl": "one unit improvement over additive"
+    },
+    "holdout": {
+      "instance": "tJ/square_18_P_h2_J0.4",
+      "spinCap": 5,
+      "strictGap": "0.353471200100",
+      "U": "-10.771283800100",
+      "strongerControl": "additive cap nonwin, improves margin .1463806"
+    },
+    "scope": "Upper bound on ground-state spin only. No ordering, phase, binding or nominal record."
+  }
+}

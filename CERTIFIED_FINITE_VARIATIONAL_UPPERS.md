@@ -1020,3 +1020,11 @@ Actual neutral all-electron Atom/Be_q0_s0_none, seed audited ECG128. Cusp-inspir
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Be_q0_s0_none | −14.647621728968 Ha | −14.647621728968 | Exact four-electron cusp-informed ECG trial |
+
+## Tilted18 tJ exact signed residual upper (December 27)
+
+Actual tJ/square_16_O_h2_J0.4 and tJ/square_18_P_h2_J0.4 tilted periodic18, two holes, signed projected t–J. Exact minority-spin-conditioned exchange and hole-position spectral envelope, independent all local cap/adjacent/additive rows and alternate graph/CAR. Primary actual S≥4 floor−8.9961756 vs prior U−9.0297499, strict separation≥.033574307962 total, hence S≤3 vs stronger additive S≤4. Adjacent S≥3 gate nonwin. Heldout exact signed seam residual trial U−10.771283800100 total, full fixed M0 dense 1,969,110 allowed states and exact moments independently replay; first dedicated rigorous variational upper in checked ledger, nominal ED−11.86272 stronger. S≥6 floor−10.4178126 separation≥.353471200100, S≤5; same stronger additive spin cap, improves separation by .1463806, no cap gain vs stronger control. S≥5 floor−11.5766736 nonwin. No actual ground spin, first-excitation identity, pairing, phase or thermodynamic claim. [Independent FULL PASS](research/certified-tJ16-18-minority-hole-fiber-spin-cap/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| tJ/square_18_P_h2_J0.4 | −10.771283800100 t total | −10.771283800100 | Signed projected full physical one-step residual trial |
