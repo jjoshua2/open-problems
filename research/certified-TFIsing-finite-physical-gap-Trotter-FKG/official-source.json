@@ -1,0 +1,77 @@
+[
+  {
+    "id": "square_121_O_4",
+    "live": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+    "pin": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+    "same": true,
+    "n": 121,
+    "h": 4,
+    "boundary": "O",
+    "cluster": "11 x 11 square lattice, open boundaries in both directions (arXiv:1405.3259: 'the two-dimensional square lattice geometry with open boundary conditions and size N = L × L considered throughout this work', Ising runs 'only for the two system sizes 11 × 11 and 21 × 21')",
+    "best": -498.60591
+  },
+  {
+    "id": "square_441_O_4",
+    "live": "2bdf9cc66b49ffe74f2db9f97170eb1ba0ee3373",
+    "pin": "2bdf9cc66b49ffe74f2db9f97170eb1ba0ee3373",
+    "same": true,
+    "n": 441,
+    "h": 4,
+    "boundary": "O",
+    "cluster": "21 x 21 square lattice, open boundaries in both directions (arXiv:1405.3259: 'the two-dimensional square lattice geometry with open boundary conditions and size N = L × L considered throughout this work', Ising runs 'only for the two system sizes 11 × 11 and 21 × 21')",
+    "best": -1819.98054
+  },
+  {
+    "id": "square_144_O_4",
+    "live": "d89bed65ba94c10ec92ac820be2d2ab533ff59b3",
+    "pin": "d89bed65ba94c10ec92ac820be2d2ab533ff59b3",
+    "same": true,
+    "n": 144,
+    "h": 4,
+    "boundary": "O",
+    "best": -593.53892352
+  },
+  {
+    "id": "square_16_O_3.5",
+    "live": "5a0f1defe06af42cd70c2ec5cd0ec597f0e4dfb0",
+    "pin": "5a0f1defe06af42cd70c2ec5cd0ec597f0e4dfb0",
+    "same": true,
+    "n": 16,
+    "h": 3.5,
+    "boundary": "O",
+    "cluster": "4 x 4 square lattice, open boundaries in both directions (arXiv:2510.20063: 'a two-dimensional square lattice of side length Lx = Ly (L = Lx^2 total sites) with open boundary conditions', Table 2: 'the 4×4 TFI model')",
+    "best": -57.824369776403735
+  },
+  {
+    "id": "square_9_O_0.5",
+    "live": "3b87064dbf71e31b37a46212adcd33c3615f1dd4",
+    "pin": "3b87064dbf71e31b37a46212adcd33c3615f1dd4",
+    "same": true,
+    "n": 9,
+    "h": 0.5,
+    "boundary": "O",
+    "cluster": "3 x 3 square lattice, open boundaries in both directions (arXiv:2611.32388, App. D c: Eq. (D5) on the square lattice, Eq. (D6) counts the open-boundary coordinations, 'On 3 x 3, the same expression gives ...')",
+    "best": -12.44916
+  },
+  {
+    "id": "square_64_O_3",
+    "live": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+    "pin": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+    "same": true,
+    "n": 64,
+    "h": 3,
+    "boundary": "O",
+    "best": -202.5077
+  },
+  {
+    "id": "square_121_O_3.5",
+    "live": "bb3dea3de1e1cd186aa0b25ae1fcc0061ee15191",
+    "pin": "bb3dea3de1e1cd186aa0b25ae1fcc0061ee15191",
+    "same": true,
+    "n": 121,
+    "h": 3.5,
+    "boundary": "O",
+    "cluster": "11 x 11 square lattice, open boundaries in both directions (arXiv:1405.3259: 'the two-dimensional square lattice geometry with open boundary conditions and size N = L × L considered throughout this work', Ising runs 'only for the two system sizes 11 × 11 and 21 × 21')",
+    "best": -440.58036
+  }
+]

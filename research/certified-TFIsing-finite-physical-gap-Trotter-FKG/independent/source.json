@@ -1,0 +1,154 @@
+{
+  "sources": [
+    {
+      "id": "square_121_O_4",
+      "pin": {
+        "sha": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+        "n": 121,
+        "h": 4,
+        "boundary": "O",
+        "best": -498.60591
+      },
+      "live": {
+        "sha": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+        "n": 121,
+        "h": 4,
+        "boundary": "O",
+        "best": -498.60591
+      }
+    },
+    {
+      "id": "square_441_O_4",
+      "pin": {
+        "sha": "2bdf9cc66b49ffe74f2db9f97170eb1ba0ee3373",
+        "n": 441,
+        "h": 4,
+        "boundary": "O",
+        "best": -1819.98054
+      },
+      "live": {
+        "sha": "2bdf9cc66b49ffe74f2db9f97170eb1ba0ee3373",
+        "n": 441,
+        "h": 4,
+        "boundary": "O",
+        "best": -1819.98054
+      }
+    },
+    {
+      "id": "square_144_O_4",
+      "pin": {
+        "sha": "d89bed65ba94c10ec92ac820be2d2ab533ff59b3",
+        "n": 144,
+        "h": 4,
+        "boundary": "O",
+        "best": -593.53892352
+      },
+      "live": {
+        "sha": "d89bed65ba94c10ec92ac820be2d2ab533ff59b3",
+        "n": 144,
+        "h": 4,
+        "boundary": "O",
+        "best": -593.53892352
+      }
+    },
+    {
+      "id": "square_16_O_3.5",
+      "pin": {
+        "sha": "5a0f1defe06af42cd70c2ec5cd0ec597f0e4dfb0",
+        "n": 16,
+        "h": 3.5,
+        "boundary": "O",
+        "best": -57.824369776403735
+      },
+      "live": {
+        "sha": "5a0f1defe06af42cd70c2ec5cd0ec597f0e4dfb0",
+        "n": 16,
+        "h": 3.5,
+        "boundary": "O",
+        "best": -57.824369776403735
+      }
+    },
+    {
+      "id": "square_9_O_0.5",
+      "pin": {
+        "sha": "3b87064dbf71e31b37a46212adcd33c3615f1dd4",
+        "n": 9,
+        "h": 0.5,
+        "boundary": "O",
+        "best": -12.44916
+      },
+      "live": {
+        "sha": "3b87064dbf71e31b37a46212adcd33c3615f1dd4",
+        "n": 9,
+        "h": 0.5,
+        "boundary": "O",
+        "best": -12.44916
+      }
+    },
+    {
+      "id": "square_64_O_3",
+      "pin": {
+        "sha": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+        "n": 64,
+        "h": 3,
+        "boundary": "O",
+        "best": -202.5077
+      },
+      "live": {
+        "sha": "5127dd95ef41072cbc31c09ef174b7ed650f3f31",
+        "n": 64,
+        "h": 3,
+        "boundary": "O",
+        "best": -202.5077
+      }
+    },
+    {
+      "id": "square_121_O_3.5",
+      "pin": {
+        "sha": "bb3dea3de1e1cd186aa0b25ae1fcc0061ee15191",
+        "n": 121,
+        "h": 3.5,
+        "boundary": "O",
+        "best": -440.58036
+      },
+      "live": {
+        "sha": "bb3dea3de1e1cd186aa0b25ae1fcc0061ee15191",
+        "n": 121,
+        "h": 3.5,
+        "boundary": "O",
+        "best": -440.58036
+      }
+    }
+  ],
+  "ledgers": {
+    "BEST_CERTIFIED_LOWER_BOUNDS.csv": {
+      "sha": "99cd3cd13377037fa1084f9d3d47f678361f81b0",
+      "rows": [
+        "TFIsing/square_121_O_3.5,-36434911/10000000,-4408624231/10000000,-3.6434911,-440.8624231,121,\"TFIS-RPC, interior: 4 x 6 torus\",ready,\"TFIS-RPC — mirror argument, exact small cells and sums of squares for 24 transverse-field Ising squares (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",3181,2,f8781dbb4fc545c5ed709f4abe35d70cec50f630,https://github.com/jjoshua2/open-problems/blob/39f7d03d9bd4606404428347a587bd3d3f0eac4e/CERTIFIED_LOWER_BOUNDS.md#L3181",
+        "TFIsing/square_121_O_4,-1288079/312500,-155857559/312500,-4.1218528,-498.7441888,121,\"TFIS-RPC, interior: 4 x 6 torus\",ready,\"TFIS-RPC — mirror argument, exact small cells and sums of squares for 24 transverse-field Ising squares (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",3182,2,f8781dbb4fc545c5ed709f4abe35d70cec50f630,https://github.com/jjoshua2/open-problems/blob/39f7d03d9bd4606404428347a587bd3d3f0eac4e/CERTIFIED_LOWER_BOUNDS.md#L3182",
+        "TFIsing/square_144_O_4,-5153803/1250000,-46384227/78125,-4.1230424,-593.7181056,144,TFIS-RPC-OMITTED-O144,ready; credited Claude and original independent audit; exact new recombination independently verified,Credited finite TFI reflection-positive omitted O144 geometry transfer,7752,2,f8781dbb4fc545c5ed709f4abe35d70cec50f630,https://github.com/jjoshua2/open-problems/blob/39f7d03d9bd4606404428347a587bd3d3f0eac4e/CERTIFIED_LOWER_BOUNDS.md#L7752",
+        "TFIsing/square_16_O_3.5,-17912688906362801531645957865078752500692692853901/4956440054773564263643816310987795100153716794256,-17912688906362801531645957865078752500692692853901/309777503423347766477738519436737193759607299641,-3.614023111025227,-57.82436977640363,16,TFIS-TEMPLE,exact-reference calibration with independent integer audit,TFIS-TEMPLE — archived trial variances and even excitation bounds (2026-12-26 UTC),7710,3,f8781dbb4fc545c5ed709f4abe35d70cec50f630,https://github.com/jjoshua2/open-problems/blob/39f7d03d9bd4606404428347a587bd3d3f0eac4e/CERTIFIED_LOWER_BOUNDS.md#L7710",
+        "TFIsing/square_441_O_4,-5160909/1250000,-2275960869/1250000,-4.1287272,-1820.7686952,441,\"TFIS-RPC, interior: 4 x 6 torus\",ready,\"TFIS-RPC — mirror argument, exact small cells and sums of squares for 24 transverse-field Ising squares (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",3194,2,f8781dbb4fc545c5ed709f4abe35d70cec50f630,https://github.com/jjoshua2/open-problems/blob/39f7d03d9bd4606404428347a587bd3d3f0eac4e/CERTIFIED_LOWER_BOUNDS.md#L3194",
+        "TFIsing/square_64_O_3,-15834371/5000000,-15834371/78125,-3.1668742,-202.6799488,64,\"TFIS-RPC, interior: 8 x 8 torus\",ready,\"TFIS-RPC — mirror argument, exact small cells and sums of squares for 24 transverse-field Ising squares (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",3171,2,f8781dbb4fc545c5ed709f4abe35d70cec50f630,https://github.com/jjoshua2/open-problems/blob/39f7d03d9bd4606404428347a587bd3d3f0eac4e/CERTIFIED_LOWER_BOUNDS.md#L3171",
+        "TFIsing/square_9_O_0.5,-61886474683278045895355958289447953137456128013/44740138117733220263849297060668806455995218030,-61886474683278045895355958289447953137456128013/4971126457525913362649921895629867383999468670,-1.383242817007503,-12.44918535306752,9,TFIS-TEMPLE,exact-reference calibration with independent integer audit,TFIS-TEMPLE — archived trial variances and even excitation bounds (2026-12-26 UTC),7706,3,f8781dbb4fc545c5ed709f4abe35d70cec50f630,https://github.com/jjoshua2/open-problems/blob/39f7d03d9bd4606404428347a587bd3d3f0eac4e/CERTIFIED_LOWER_BOUNDS.md#L7706"
+      ]
+    },
+    "CERTIFIED_FINITE_VARIATIONAL_UPPERS.md": {
+      "sha": "1d64ffe95f2a783807db147796d0b2c38f6b6740",
+      "rows": [
+        "| TFIsing/square_64_O_3 historical | −316260338897/100000000000 = −3.16260338897/site | −316260338897/1562500000 = −202.40661689408 total | Explicit positive NN+diagonal+axial2 Jastrow trial on literal full 8×8 open finite graph, exact 4+4 half-seam independent integer norm, physical NN and all10 hole-orbit X. Weights13/11,34/33,50/49, gain .00653232192/site vs matched NN-only 6/5 reference −3.15607106705; seven exact control trials, not global optimum/no finite-to-TDL transfer. | Nominal DMRG −202.5077 total (−3.1641828125/site) stronger; not a record. | [Independent exact finite Rayleigh audit](research/certified-tfising-finite-pair-jastrow/INDEPENDENT_AUDIT.md) |",
+        "| TFIsing/square_64_O_3 historical | −3163568496937/1000000000000 = −3.163568496937/site (outward) | −3163568496937/15625000000 = −202.468383803968 total | Explicit positive full-space pair product ratios13/11,34/33,50/49,85/84 (NN,diag,axial2,knight). Author outward−3.163568459271 valid, independent same-state exact limb directed bracket approx[−3.1635685345031033,−3.1635684969374385] permits stronger rounding only. Literal O64 H112 NN and64 fields, exact all11 partitions; material gain .000957435141/site original vs stronger marked−3.16261102413, tighter additional .000000037666. No retuning/ground lower. | Reported VMC−202.4597±.0074 total, U inside reported2σ per site [−3.1636640625,−3.1632015625], ~1.17349σ below center; nominal DMRG−202.5077 (−3.1641828125/site) stronger, not MC record or contradiction. | [Author and full independent limb audit](research/certified-TFI-O64-knight-pair-directed-upper/INDEPENDENT_AUDIT.md) |",
+        "| TFIsing/square_64_O_3 historical | −3163680417092/1000000000000 = −3.163680417092/site (outward) | −3163680417092/15625000000 = −202.475546693888 total (outward) | Explicit full-space connected T parity-amplitude trial, all geometry D4, NN481/406, diag1132/1097, axial2 1442/1415, plaquette782/783, knight1003/992, diamond1, T1021/1023. Author U−3.163680372626 valid; independent tighter same-state limb bracket [−3.163680427188848,−3.1636804170923214], all11 partitions exact, improvement .000111920155/site vs prior knight. No ground L or optimizer optimum. | VMC −202.4597±.0074 total, below printed VMC lower2σ by .000016354592/site: ground energy therefore below that reported VMC band, not a contradiction to trial-energy error bars. Nominal DMRG −3.1641828125/site stronger by .000502395408, no overall nominal record. | [Author and exact independent proof](research/certified-TFI-O64-connected-T-motif-directed-upper/INDEPENDENT_AUDIT.md) |",
+        "| TFIsing/square_64_O_3 historical | −3163703068649/1000000000000 = −3.163703068649/site (outward) | −202.476996393536 total (outward) | Explicit full-space L/S connected tetromino parity trial extending T; all D4, width17. Author U−3.163703021771 valid; independent same-state tighter interval [−3.1637030786700593,−3.163703068649212], all11 partitions exact. Strict 22.651557µ/site vs prior T but misses predeclared30µ material gate; superseded by diagonal2. | VMC −202.4597±.0074 total; below printed lower2σ for ground, no statistical contradiction; nominal DMRG−3.1641828125 stronger. | [Independent proof and controls](research/certified-TFI-O64-LS-tetromino-directed-upper/INDEPENDENT_AUDIT.md) |",
+        "| TFIsing/square_64_O_3 historical | −3163800866238/1000000000000 = −3.163800866238/site (outward) | −202.483255439232 total (outward) | Explicit full-space positive D4 parity trial with long diagonal pair (2,2), 72 such amplitude factors not H bonds, width18; author U−3.163800819117 valid, peer tighter same-state interval [−3.1638008774366702,−3.1638008662384609], all11 partitions exact. Gain97.797589µ/site over L/S, clears predeclared30µ material gate. No full optimizer or ground L. | Reported VMC−202.4597±.0074 total: U below even printed lower3σ (ansatz trial means need not enclose ground); nominal DMRG−3.1641828125 stronger by .000381946262/site, no statistical contradiction or overall nominal record. | [Author and independent exact proof](research/certified-TFI-O64-diagonal2-directed-upper/INDEPENDENT_AUDIT.md) |",
+        "| TFIsing/square_64_O_3 | −3163943367389/1000000000000 = −3.163943367389/site (outward) | −202.492375512896 total (outward) | Same full-space positive D2 parity trial adding horizontal d23H/axial4H/near14H 60/32/56 factors, width19, not extra H bonds or rotated partners. Fixed prior twelve ratios, new1851/1847,4999/4993,784/783; selected L6 transfer no actual refit. Author U−3.163943318013 valid; peer same-state tighter exact bracket [−3.1639433826330653,−3.1639433673896063], all17 partitions exact. Strict gain34.433375µ/site vs prior D2 exceeds30µ gate. No D4 projection, ground L or optimizer optimum. | Nominal DMRG−3.1641828125/site stronger by .000239445111; VMC center−3.1634328125/site σ=.000115625, deterministic U below reported interval is not statistical contradiction or overall nominal record. | [Author and independent exact proof](research/certified-TFI-O64-D2-width19-horizontal-range4-directed-upper/independent/INDEPENDENT_AUDIT.md) |",
+        "| TFIsing/square_64_O_3 historical | −3163908934014/1000000000000 = −3.163908934014/site (outward) | −202.490171776896 total (outward) | Explicit full-space D2 (separate horizontal/vertical reflections, not D4), width18 positive parity trial, adds horizontal-only axial3/near13 40/70 amplitude factors not H bonds. All16 D2 hole orbits ×4 and norm17 exact partitions. Author U−3.163908878611 valid; peer same-state tighter bracket [−3.1639089471982245,−3.1639089340142064]. Gain108.067776µ/site vs diagonal2, material. No rotational projection, ground L or optimizer optimum. | Nominal DMRG −3.1641828125/site stronger by .000273878486; VMC−202.4597±.0074 total, U ~4.12σ below center of estimated trial energy, not a statistical contradiction or overall nominal record. | [Author and independent exact proof](research/certified-TFI-O64-D2-horizontal-range3-directed-upper/INDEPENDENT_AUDIT.md) |",
+        "| TFIsing/square_144_O_4 | -2060075601651/500000000000 Pauli/site (outward) | -593301773275613/1000000000000 total (outward) | Explicit positive integer nearest+diagonal bond product on literal 12×12 O, width13 exact column elimination, all D4 holes and aligned moment, first dedicated exact finite U; prior physical-only matching trial −1036/257/site preserved; not eigenminimum. | Nominal VMC stronger; no record. | [Independent exact audit](research/certified-TFI-O144-width13-entropy-witness/independent/INDEPENDENT_AUDIT.md) |",
+        "| TFIsing/square_121_O_4 | −4120423175162/1000000000000 = −4.120423175162/site | −498.571204194602 total (outward) | Exact positive D2 sparse bulk k4 [2,3,7,8] with same 15 frozen ratios as k2, independent directed streaming enclosure (h3.5 heldout no refit) | Strict gain 76.842340µ/site vs prior k2; nominal PEPS stronger, not record | [Independent exact proof](research/certified-TFI-O121-bulk-k4-checkpointed-frontier-upper/h4/independent/README.md) |",
+        "| TFIsing/square_121_O_4 historical | −4120346332822/1000000000000 = −4.120346332822/site | −498.561906271462 total (outward) | Exact D2 sparse k2 frontier positive trial, independent limb proof | First dedicated U, nominal PEPS stronger; matched simple improvement≥.0012471664938/site | [Independent exact proof](research/certified-TFI-O121-sparse-frontier-prefix-suffix-upper/independent/INDEPENDENT_AUDIT.md) |",
+        "| TFIsing/square_121_O_3.5 | −3640580613693/1000000000000 = −3.640580613693/site | −440.510254256853 total (outward) | Exact positive D2 sparse bulk k4 [2,3,7,8] with same 15 frozen ratios as k2, independent directed streaming enclosure (h3.5 heldout no refit) | Strict gain 144.144756µ/site vs prior k2; nominal PEPS stronger, not record | [Independent exact proof](research/certified-TFI-O121-bulk-k4-checkpointed-frontier-upper/h3.5/independent/README.md) |",
+        "| TFIsing/square_121_O_3.5 historical | −3640436468937/1000000000000 = −3.640436468937/site | −440.492812741377 total (outward) | Exact D2 sparse k2 frontier positive trial, independent limb proof | First dedicated U, nominal PEPS stronger; matched simple improvement≥.0009704921944/site | [Independent exact proof](research/certified-TFI-O121-sparse-frontier-prefix-suffix-upper/independent/INDEPENDENT_AUDIT.md) |"
+      ]
+    }
+  }
+}

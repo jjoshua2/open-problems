@@ -1,0 +1,12 @@
+{
+  "vertices": 6,
+  "edges": 9,
+  "edgeSubsets": 512,
+  "spinMasks": 64,
+  "monomialChecks": 64,
+  "pathPairs": 15,
+  "paths": 129,
+  "covChecks": 18,
+  "Z": "682560",
+  "HTZ": "10665"
+}

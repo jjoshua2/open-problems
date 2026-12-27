@@ -1,0 +1,7 @@
+function torusControl(){let S=2,K=3,N=S*K,E=[];for(let t=0;t<K;t++){E.push([2*t,2*t+1,1n,5n]);for(let i=0;i<S;i++)E.push([2*t+i,2*((t+1)%K)+i,1n,2n])}let W=Array(1<<N).fill(0n),P=Array(1<<N).fill(0n),Z=0n;for(let m=0;m<(1<<E.length);m++){let boundary=0,w=1n;for(let e=0;e<E.length;e++){let [a,b,n,d]=E[e];if(m>>e&1){boundary^=(1<<a)|(1<<b);w*=n}else w*=d}W[boundary]+=w}
+for(let s=0;s<(1<<N);s++){let w=1n;for(let[a,b,n,d]of E)w*=((s>>a^s>>b)&1)?d-n:d+n;Z+=w;for(let m=0;m<(1<<N);m++){let sign=1;for(let x=s&m;x;x&=x-1)sign=-sign;P[m]+=BigInt(sign)*w}}
+if(P.some((x,m)=>x*W[0]!==W[m]*Z))throw Error("high temp trace");
+let adj=Array.from({length:N},()=>[]),D=E.reduce((p,e)=>p*e[3],1n);for(let[a,b,n,d]of E){adj[a].push([b,n,d]);adj[b].push([a,n,d])}
+let checks=0,paths=0,covChecks=0;for(let a=0;a<N;a++)for(let b=a+1;b<N;b++){let sum=0n;function dfs(i,seen,num,den){if(i===b){sum+=num*(D/den);paths++;return}for(let[j,n,d]of adj[i])if(!(seen>>j&1))dfs(j,seen|1<<j,num*n,den*d)}dfs(a,1<<a,1n,1n);if(W[(1<<a)|(1<<b)]*D>sum*W[0])throw Error("path");checks++}
+for(let t=1;t<K;t++)for(let a=1;a<4;a++)for(let b=1;b<4;b++){let f=a,g=b<<(2*t),cv=P[f^g]*Z-P[f]*P[g],bound=0n;for(let i=0;i<2;i++)if(a>>i&1)for(let j=0;j<2;j++)if(b>>j&1)bound+=P[(1<<i)|(1<<(2*t+j))]*Z;if(cv<0n)cv=-cv;if(cv>bound)throw Error("FKG");covChecks++}
+return {vertices:N,edges:E.length,edgeSubsets:1<<E.length,spinMasks:1<<N,monomialChecks:1<<N,pathPairs:checks,paths,covChecks,Z:String(Z),HTZ:String(W[0])}}

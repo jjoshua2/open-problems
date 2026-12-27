@@ -1,0 +1,32 @@
+[
+  {
+    "L": 11,
+    "prior": "-498.7441888",
+    "upper": "-498.571204194602",
+    "muLo": "-498.571204349724",
+    "gap": "1.476735285000",
+    "pole": "-497.267453515000",
+    "poleMargin": "1.303750679602",
+    "sufficientVarianceStrictlyBelow": "0.225528594607"
+  },
+  {
+    "L": 12,
+    "prior": "-593.7181056",
+    "upper": "-593.301773275613",
+    "muLo": null,
+    "gap": "1.363716862000",
+    "pole": "-592.354388738000",
+    "poleMargin": "0.947384537613",
+    "sufficientVarianceStrictlyBelow": null
+  },
+  {
+    "L": 21,
+    "prior": "-1820.7686952",
+    "upper": null,
+    "muLo": null,
+    "gap": "0.807110718000",
+    "pole": "-1819.961584482000",
+    "poleMargin": null,
+    "sufficientVarianceStrictlyBelow": null
+  }
+]

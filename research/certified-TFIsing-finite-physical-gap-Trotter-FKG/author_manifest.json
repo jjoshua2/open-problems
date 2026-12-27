@@ -1,0 +1,18 @@
+{
+  "title": "Actual finite physical TFIsing full gap via Trotter paths and FKG",
+  "author": "molecule_rdm",
+  "files": {
+    "exact-radius.js": "27b9e2f87921a40ef1c258c070f9ca3a9f0aecc1",
+    "exact-radii.json": "b120ae95afe78ccc0e9193712236e16d6253d710",
+    "literal-trotter-control.js": "66921662317b67d35549a469e8e1f49c664c5011",
+    "literal-trotter-control.json": "437a8a7a34ebcad59b4d2b1551f35dd6981fcc08",
+    "numeric-ed-control.js": "c478057e6f15a4f3bf07b37ba595ce8a583498d8",
+    "numeric-ed-control.json": "e67cfa00571de882d99a9488131a29a5f098e3b2",
+    "official-source.json": "424acd48cd84f8e265641c23f997294841bf4395",
+    "prior-lower.json": "d6075dd4953757f01f5f7b6228eb60a350be1753",
+    "prior-upper.json": "33d8ff1b508028c141ebba97ff7b1a09042cd64a",
+    "physical-prior-snapshot.txt": "b2f14ff88c78c1cbb70f3a2c44f8abf8407d0dde",
+    "README.md": "1227182065d5bb0758c6da45315a2166564c4e67",
+    "pole-thresholds.json": "678497bcf3f68193598bf71d3fc774603abeea73"
+  }
+}
