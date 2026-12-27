@@ -145,3 +145,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## Weighted absolute residual precision rescue at frustrated J1J2 .5 (December 27)
 
 [Independent FULL PASS](research/certified-J1J2-P16-j05-weighted-spin-separation/INDEPENDENT.md): exact M1 full symmetry certificate with 12 weighted-only rescued blocks, 6 ordinary, and retained lower-precision/next-unweighted nonwins; ground S0 and all S≥1 separated≥.854923351394 J. Exact separate pure S1 trial brackets S1 and nonzero-spin infimum with .010231786629 width, not actual equality/full first excitation. Distinct sign-frustrated spin model transfer of diagonal weighting, no universal time claim.
+
+## Exact symmetry split rescues first-excitation rank proof in frustrated J1J2 .55 (December 27)
+
+[Independent FULL PASS](research/certified-J1J2-P16-j055-full-first-excitation/independent/INDEPENDENT_AUDIT.md): original joint199 rank2 positivity fails even weighted, split using commuting diagonal swap into A1 107/B1 92, independent exact full M0 count and rank1 lifts succeeds at same F64/256 precision. Unique ground A1 singlet and first B1 singlet, both k0; full gap .163513082233–.184151222860 J. Shows why complete spatial symmetry can rescue a certificate without increasing arithmetic scale. No claim about thermodynamic phase or actual crossing.

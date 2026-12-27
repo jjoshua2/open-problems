@@ -1,0 +1,598 @@
+{
+  "kind": "J1J2 P16 .55 fixed weighted precision and S1 separation",
+  "source": "eb29e0fec54e52b23b789d5a58da52f2e6093906",
+  "prior": "ff96241b3d08acbc55fae78d8ba4b4cb88484509",
+  "preregister": "63d666cd5f65cf35ac37ec8710cbc4370ca61bc5",
+  "code": "1cd1fba8d8ff95bea00065e5041390e6da160b6c",
+  "q": "4e54b251d6296c6c5d9dff33ba0430808ff706ea",
+  "pureCode": "68834749fcc649b0fed6a49f1b6acd85aca8b2bd",
+  "literal": "514cc5aec10f3b5fea94d6d094be28b79172fb36",
+  "summary": "3089241310760eb23fda6dcd3215cdbafc8cda32",
+  "note": "0d4d7d374757f48185b628cdf62f09c696c1a7ab",
+  "M1": [
+    {
+      "i": 0,
+      "sha": "dcbae3f5d1c93627f093d04c41b2d2089b9f90cf",
+      "n": 225,
+      "m": 225,
+      "pass": true,
+      "F": 64,
+      "min": "-2669518",
+      "entries": 25425,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "8308",
+        "updates": 623,
+        "sweeps": 12,
+        "maxQ": "2512062"
+      }
+    },
+    {
+      "i": 1,
+      "sha": "9e9cb7ef8fe5aec4b3582d72d99c0c0432c7e03e",
+      "n": 170,
+      "m": 170,
+      "pass": true,
+      "F": 64,
+      "min": "-341301",
+      "entries": 14535,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "829135",
+        "updates": 13,
+        "sweeps": 4,
+        "maxQ": "1084252"
+      }
+    },
+    {
+      "i": 2,
+      "sha": "b5d32426fa4432ca0cd4dc69ac844280e7486e1c",
+      "n": 170,
+      "m": 170,
+      "pass": true,
+      "F": 64,
+      "min": "-376481",
+      "entries": 14535,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "910512",
+        "updates": 7,
+        "sweeps": 4,
+        "maxQ": "1089090"
+      }
+    },
+    {
+      "i": 3,
+      "sha": "3ce5e512fa67d9802d3961b00c5e1179c30b7370",
+      "n": 150,
+      "m": 150,
+      "pass": true,
+      "F": 64,
+      "min": "238369",
+      "entries": 11325,
+      "unweighted": true,
+      "weighted": null
+    },
+    {
+      "i": 4,
+      "sha": "d2a16bbe27c0395aa25b1c2084f39ffa7b0782fb",
+      "n": 395,
+      "m": 790,
+      "pass": true,
+      "F": 256,
+      "min": "-27575368",
+      "entries": 312445,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "116556",
+        "updates": 5272,
+        "sweeps": 21,
+        "maxQ": "2015602"
+      }
+    },
+    {
+      "i": 5,
+      "sha": "6fa884068ffc2968ef38948b7035d4985ad88b4d",
+      "n": 320,
+      "m": 640,
+      "pass": true,
+      "F": 256,
+      "min": "7218971",
+      "entries": 205120,
+      "unweighted": true,
+      "weighted": null
+    },
+    {
+      "i": 6,
+      "sha": "ae3c1e8260aeaea0d9c912373b55df0042d9664a",
+      "n": 225,
+      "m": 225,
+      "pass": true,
+      "F": 64,
+      "min": "-2733168",
+      "entries": 25425,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "67937",
+        "updates": 567,
+        "sweeps": 11,
+        "maxQ": "2554543"
+      }
+    },
+    {
+      "i": 7,
+      "sha": "ab3698aaa4412b1f34578c76eb3131a1fa5a2e5e",
+      "n": 170,
+      "m": 170,
+      "pass": true,
+      "F": 64,
+      "min": "-473884",
+      "entries": 14535,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "31146",
+        "updates": 46,
+        "sweeps": 6,
+        "maxQ": "1118961"
+      }
+    },
+    {
+      "i": 8,
+      "sha": "d28c6913c845eb56cba1ef49a730ba6c34ee6000",
+      "n": 170,
+      "m": 170,
+      "pass": true,
+      "F": 64,
+      "min": "-118969",
+      "entries": 14535,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "280345",
+        "updates": 7,
+        "sweeps": 4,
+        "maxQ": "1028446"
+      }
+    },
+    {
+      "i": 9,
+      "sha": "5eb9234878157a8b31649f91cd06e3878c7410bb",
+      "n": 150,
+      "m": 150,
+      "pass": true,
+      "F": 64,
+      "min": "206925",
+      "entries": 11325,
+      "unweighted": true,
+      "weighted": null
+    },
+    {
+      "i": 10,
+      "sha": "d1c9811412347fde30250ef0940fc65238ba7bad",
+      "n": 375,
+      "m": 750,
+      "pass": true,
+      "F": 256,
+      "min": "-27798000",
+      "entries": 281625,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "542476",
+        "updates": 728,
+        "sweeps": 9,
+        "maxQ": "1895972"
+      }
+    },
+    {
+      "i": 11,
+      "sha": "1cf3615fb6246eff3d64579c7d5a78c0e575f507",
+      "n": 340,
+      "m": 680,
+      "pass": true,
+      "F": 256,
+      "min": "3921209",
+      "entries": 231540,
+      "unweighted": true,
+      "weighted": null
+    },
+    {
+      "i": 12,
+      "sha": "5bae144c120a36f208ef42b4693960ede58256ac",
+      "n": 395,
+      "m": 790,
+      "pass": true,
+      "F": 256,
+      "min": "-23704730",
+      "entries": 312445,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "255207",
+        "updates": 622,
+        "sweeps": 8,
+        "maxQ": "1773026"
+      }
+    },
+    {
+      "i": 13,
+      "sha": "95ca3129971e1060ab5cd35e0bde47d1ee0ca88d",
+      "n": 320,
+      "m": 640,
+      "pass": true,
+      "F": 256,
+      "min": "9052971",
+      "entries": 205120,
+      "unweighted": true,
+      "weighted": null
+    },
+    {
+      "i": 14,
+      "sha": "510f1e657990e811fd248ac271d1b326508ba4eb",
+      "n": 225,
+      "m": 225,
+      "pass": true,
+      "F": 64,
+      "min": "-2799998",
+      "entries": 25425,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "12562",
+        "updates": 535,
+        "sweeps": 11,
+        "maxQ": "2519835"
+      }
+    },
+    {
+      "i": 15,
+      "sha": "2788fa320902f41c0b1b2cb679076f6d33613832",
+      "n": 170,
+      "m": 170,
+      "pass": true,
+      "F": 64,
+      "min": "-616178",
+      "entries": 14535,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "183829",
+        "updates": 34,
+        "sweeps": 5,
+        "maxQ": "1150848"
+      }
+    },
+    {
+      "i": 16,
+      "sha": "fe44a112e422bc297557973b0f28887017a7c135",
+      "n": 170,
+      "m": 170,
+      "pass": true,
+      "F": 64,
+      "min": "-494429",
+      "entries": 14535,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "1443392",
+        "updates": 1,
+        "sweeps": 2,
+        "maxQ": "1118732"
+      }
+    },
+    {
+      "i": 17,
+      "sha": "9345158781374d8c34b5401a8f66b33afeb40592",
+      "n": 150,
+      "m": 150,
+      "pass": true,
+      "F": 64,
+      "min": "226164",
+      "entries": 11325,
+      "unweighted": true,
+      "weighted": null
+    }
+  ],
+  "M2": [
+    {
+      "i": 0,
+      "sha": "b55658198ea3d54e1acf8cbfc179e53f2d8c4581",
+      "n": 186,
+      "m": 186,
+      "pass": true,
+      "F": 64,
+      "min": "-2873618",
+      "entries": 17391,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "29569",
+        "updates": 927,
+        "sweeps": 15,
+        "maxQ": "4173731"
+      }
+    },
+    {
+      "i": 1,
+      "sha": "2497de0ee9ba6f1ce3d1e36e6161b3a5985bd64f",
+      "n": 110,
+      "m": 110,
+      "pass": true,
+      "F": 64,
+      "min": "11089",
+      "entries": 6105,
+      "unweighted": true,
+      "weighted": null
+    },
+    {
+      "i": 2,
+      "sha": "72285ffb53fec538a17b6d39a4e68f10d93c2bee",
+      "n": 110,
+      "m": 110,
+      "pass": true,
+      "F": 64,
+      "min": "-418560",
+      "entries": 6105,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "1200876",
+        "updates": 1,
+        "sweeps": 2,
+        "maxQ": "1198796"
+      }
+    },
+    {
+      "i": 3,
+      "sha": "23131249ddb5e7b4298d25490ac4f0ecde9010a9",
+      "n": 105,
+      "m": 105,
+      "pass": true,
+      "F": 64,
+      "min": "1332082",
+      "entries": 5565,
+      "unweighted": true,
+      "weighted": null
+    },
+    {
+      "i": 4,
+      "sha": "b8ad42f99e08fde67fed04fe8485428600ea969d",
+      "n": 275,
+      "m": 550,
+      "pass": true,
+      "F": 256,
+      "min": "-22139644",
+      "entries": 151525,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "340533",
+        "updates": 485,
+        "sweeps": 8,
+        "maxQ": "2378226"
+      }
+    },
+    {
+      "i": 5,
+      "sha": "580314b410143edef5d6c3d626a76158c5d1e63d",
+      "n": 222,
+      "m": 444,
+      "pass": true,
+      "F": 256,
+      "min": "-3969850",
+      "entries": 98790,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "158512",
+        "updates": 15,
+        "sweeps": 4,
+        "maxQ": "1119268"
+      }
+    },
+    {
+      "i": 6,
+      "sha": "5f17671372d36c0901316a1a5583d9f30ce9ac36",
+      "n": 165,
+      "m": 165,
+      "pass": true,
+      "F": 64,
+      "min": "-2176492",
+      "entries": 13695,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "133698",
+        "updates": 190,
+        "sweeps": 9,
+        "maxQ": "3286250"
+      }
+    },
+    {
+      "i": 7,
+      "sha": "b461577443c82bcf7845cd81083dde9c32cdca3d",
+      "n": 131,
+      "m": 131,
+      "pass": true,
+      "F": 64,
+      "min": "-625558",
+      "entries": 8646,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "92608",
+        "updates": 17,
+        "sweeps": 4,
+        "maxQ": "1299956"
+      }
+    },
+    {
+      "i": 8,
+      "sha": "d86d988777c01c0f7f246a6a1a901c7e99ea3278",
+      "n": 117,
+      "m": 117,
+      "pass": true,
+      "F": 64,
+      "min": "-596409",
+      "entries": 6903,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "304134",
+        "updates": 1,
+        "sweeps": 2,
+        "maxQ": "1286602"
+      }
+    },
+    {
+      "i": 9,
+      "sha": "f398ccb017ae0e3df864ec9c8b589d90e1b14b30",
+      "n": 98,
+      "m": 98,
+      "pass": true,
+      "F": 64,
+      "min": "1281557",
+      "entries": 4851,
+      "unweighted": true,
+      "weighted": null
+    },
+    {
+      "i": 10,
+      "sha": "44133f291f559cbafad0252dc5b97c8f1a510732",
+      "n": 263,
+      "m": 526,
+      "pass": true,
+      "F": 256,
+      "min": "-18777737",
+      "entries": 138601,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "831015",
+        "updates": 157,
+        "sweeps": 6,
+        "maxQ": "2132493"
+      }
+    },
+    {
+      "i": 11,
+      "sha": "9fabca994670b1d066557bb5bcead13e5353d402",
+      "n": 234,
+      "m": 468,
+      "pass": true,
+      "F": 256,
+      "min": "3594391",
+      "entries": 109746,
+      "unweighted": true,
+      "weighted": null
+    },
+    {
+      "i": 12,
+      "sha": "41f75fc9d157189c181a2aedc1358c53a9ebaea9",
+      "n": 275,
+      "m": 550,
+      "pass": true,
+      "F": 256,
+      "min": "-25846389",
+      "entries": 151525,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "922440",
+        "updates": 148,
+        "sweeps": 6,
+        "maxQ": "2568873"
+      }
+    },
+    {
+      "i": 13,
+      "sha": "66f8028afb88bbf877fd50b513fa1f200ecd53a5",
+      "n": 222,
+      "m": 444,
+      "pass": true,
+      "F": 256,
+      "min": "-2802655",
+      "entries": 98790,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "217452",
+        "updates": 11,
+        "sweeps": 4,
+        "maxQ": "1083879"
+      }
+    },
+    {
+      "i": 14,
+      "sha": "25f7b1899581648e86b234679cd21ea630b2bb67",
+      "n": 158,
+      "m": 158,
+      "pass": true,
+      "F": 64,
+      "min": "-2371774",
+      "entries": 12561,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "93258",
+        "updates": 122,
+        "sweeps": 7,
+        "maxQ": "3501379"
+      }
+    },
+    {
+      "i": 15,
+      "sha": "c63deb915c6e1333cf341396a42b19e704efee19",
+      "n": 124,
+      "m": 124,
+      "pass": true,
+      "F": 64,
+      "min": "-701947",
+      "entries": 7750,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "215960",
+        "updates": 17,
+        "sweeps": 5,
+        "maxQ": "1341404"
+      }
+    },
+    {
+      "i": 16,
+      "sha": "6455480040859e92866b552c863368070354174f",
+      "n": 124,
+      "m": 124,
+      "pass": true,
+      "F": 64,
+      "min": "-1207492",
+      "entries": 7750,
+      "unweighted": false,
+      "weighted": {
+        "pass": true,
+        "min": "963485",
+        "updates": 15,
+        "sweeps": 4,
+        "maxQ": "1594277"
+      }
+    },
+    {
+      "i": 17,
+      "sha": "070a7cc56dd5e42ec4e7ca7b90936edaffcde2dc",
+      "n": 105,
+      "m": 105,
+      "pass": true,
+      "F": 64,
+      "min": "1333186",
+      "entries": 5565,
+      "unweighted": true,
+      "weighted": null
+    }
+  ]
+}

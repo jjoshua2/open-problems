@@ -8408,3 +8408,11 @@ Actual edge-centered honeycomb periodic L4/L6/L8 N80/180/320. Source raw pins/li
 | Heisenberg/edge-centered-honeycomb-4x4_80_P | -100036651/210326400 J/site | -100036651/657270 | ECH-SIX-HUB-WEIGHTED-COVER | ready; independently verified full finite weighted positive-row lower |
 | Heisenberg/edge-centered-honeycomb-6x6_180_P | -100036651/210326400 J/site | -100036651/292120 | ECH-SIX-HUB-WEIGHTED-COVER | ready; independently verified full finite weighted positive-row lower |
 | Heisenberg/edge-centered-honeycomb-8x8_320_P | -100036651/210326400 J/site | -200073302/328635 | ECH-SIX-HUB-WEIGHTED-COVER | ready; independently verified full finite weighted positive-row lower |
+
+## Actual J1J2 P16 j=.55 complete first-excitation and ground lower (December 27)
+
+Actual J1J2/square_16_P_0.55 periodic4×4, source Pauli total4× physical J1. Complete M0 12870 states,36 symmetry blocks, momentum stars disjoint. At C2−8.193 physical J all35 ordinary blocks PD, central199 exact symmetry split A1 dim107/B1 dim92 (joint rank2 weighted nonwin retained), rank1 lifts each and further B-L1 rank0 C=−8.214, A-L0 rank0 C=−8.388. Explicit exact pure S0 trials and integer lifts, full rank-count minmax, all39 final blocks and1105577 residual entries independently reproduced, 27 weighted-only rescues,12 direct, no F64/F256 precision growth. Every integer spin multiplet represented in M0. Exact lower ground −8.388 physical total =−2097/4000 J/site, storage Pauli total−4194/125. U−8.377513082233 physical total; nominal ED raw−33.51008 stronger. New literal ground lower row after checked absence, unique ground S0/A1/k0 and first S0/B1/k0, global finite gap [.163513082233,.184151222860] J; no thermodynamic or nominal record. [Independent FULL PASS](research/certified-J1J2-P16-j055-full-first-excitation/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| J1J2/square_16_P_0.55 | -2097/4000 J/site | -4194/125 | J1J2-P16-A1-B1-FULL-RANK | ready; strict independently verified full finite symmetry rank lower |

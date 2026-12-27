@@ -1264,3 +1264,12 @@ Actual neutral all-electron oxygen fixed5+3 and4+4. Prior U−73.922799084484 re
 |---|---:|---:|---|
 | Atom/O_q0_s0_none | −74.895338143904 Ha | −74.895338143904 | Exact S1 projected and spin-lowered angular multizeta CI |
 | Atom/O_q0_s2_none | −74.895338143904 Ha | −74.895338143904 | Exact S1 projected angular multizeta CI |
+
+## Actual J1J2 P16 .5 and .55 explicit singlet trial ground uppers (December 27)
+
+Exact explicit finite spin ground trial U−8.457923351394 physical J total at .5 [independent spin proof](research/certified-J1J2-P16-j05-weighted-spin-separation/INDEPENDENT.md) and U−8.377513082233 physical J total at .55 [Independent FULL PASS](research/certified-J1J2-P16-j055-full-first-excitation/independent/INDEPENDENT_AUDIT.md). Divide by16 for site physical and multiply by4 for official total Pauli; retained as rigorous feasible upper, nominal .55 ED raw−33.51008 stronger. In .55 ground identity separately proven via all M0 counts, not by trial alone; .5 ground singlet but uniqueness unknown. No new nominal record.
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| J1J2/square_16_P_0.5 | -8457923351394/16000000000000 J/site | -33831693405576/1000000000000 | Exact finite explicit singlet Rayleigh trial |
+| J1J2/square_16_P_0.55 | -8377513082233/16000000000000 J/site | -33510052328932/1000000000000 | Exact finite explicit singlet Rayleigh trial |
