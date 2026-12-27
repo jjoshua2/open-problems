@@ -48,3 +48,30 @@ Projected Fermi sea (open-boundary sine orbitals, lowest N/2) times Marshall:
 - 30x30 with the Jastrow: -0.2592(33), acceptance 0.029. Not useful as a host.
 
 No row has beaten its target. No packaging or verifier run.
+
+## Update 2026-12-27 00:40 EST — projected d-wave BCS
+
+Bare Fermi sea PID 4047783 had already finished: 30x30 -0.13521910 +/- 0.00231436, Hill 3.927. Fermi sea + Jastrow: -0.25920595 +/- 0.00330464.
+
+2-step Lanczos scan PID 3970832 still running after about 64 min. runs/scan30_o2time.log still only says "loaded 916 params, missing 0". No 2-step energy yet. RSS about 13 MB.
+
+RBM+Jastrow SR finished. Last training energies stay near -0.6497 to -0.6503 (step 119: -0.6497180). It did not reach -0.651, so the conditional 1-step Lanczos on the trained RBM was not run. These are training energies, not an independent evaluation.
+
+Projected d-wave BCS construction:
+- The signed determinant det f[up, down] from the open-boundary d-wave BCS pair function does not obey the Marshall sign rule. On 4x4 its exchange contribution cancels, and the energy is about -0.188 per site (ED ground state -0.57432544).
+- Replacing the determinant sign by the Marshall sign, psi = |det f[up, down]| * (-1)^{down spins on sublattice A}, restores the exchange energy.
+- 4x4 exact, |det| * Marshall, mode-basis d-wave, no staggered field:
+  - d=0.2: -0.56534010
+  - d=0.4: -0.56577432
+  - d=3.0: -0.56664077
+- Nearest-neighbor plus next-nearest spin Jastrow on the 4x4 d=0.4 state improves only to -0.567004 (v_NN=0.05, v_NNN=0.05).
+- Exact one-step Lanczos on the 4x4 d=0.4 |det|*Marshall state: best near coefficient a=-0.30, E/site -0.572876, versus ED -0.574325.
+- Staggered Neel field through the BdG inverse was ill-conditioned (u has exact zero singular values) and, after the absolute-value/Marshall fix, was worse than the unstaggered d-wave state on 4x4 (about -0.18 to -0.33).
+
+C++ sampler pairmat.cpp evaluates |det f| * Marshall * spin Jastrow. On 4x4, exact enumeration matches the Python energy to about 1e-12, and the updated local energy matches explicit neighbor ratios to about 1e-10.
+
+30x30 square_900_O, d-wave d=0.4, |det| * Marshall, no Jastrow:
+- 16 samples, seed 5, short burn: -0.65469687 +/- 0.00956875, Hill 1.320, acceptance 0.0457. Too few samples; one local energy is -0.7666. Not a reliable estimate.
+- 512 samples, 8 chains, seed 21: -0.62431847 +/- 0.00138280 (block SE), iid SE 0.00049013, Hill 2.388, variance 99.63, acceptance 0.0139.
+
+The 512-sample result is 0.031 above the target -0.655241 and worse than the trained spin Jastrow (-0.6473). AF-BCS + trained Jastrow on 30x30 and 1-step Lanczos on that state were not finished. No second seed. No row beats its target. No packaging and no research-stable 2.6 verifier run. 36x36 not started.

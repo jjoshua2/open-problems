@@ -1,0 +1,2 @@
+eval n 512 mean_per_site -0.62431847 se_block 0.00138280 se_iid 0.00049013 (block 64) hill 2.388 var 99.6253
+acc 0.0139 bad 0
