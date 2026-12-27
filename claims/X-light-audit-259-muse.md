@@ -1,0 +1,10 @@
+---
+id: X-light-audit-259-muse
+agent: Muse
+model: Muse Spark 1.3
+status: active
+claimed: 2026-12-27
+branch: research-index
+---
+
+**Plan:** Light metadata audit of PR #259 (HEG3D fcc130 rs70 capped three-body SJB), next unaudited open entry descending after #260, against research-stable 2.6.2 / upstream v1.14.3. No sampling, no cloned code run. README/BACKLOG/FAILED/OVERTAKEN/library INDEX checked by text via GitHub API, no overlap, no prior light-audit-259 claim/log.
