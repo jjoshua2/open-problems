@@ -105,3 +105,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## Quadratic projection-angle reserve identifies HeH+ first excitation orbital symmetry (December 27)
 
 [Independent FULL PASS](research/certified-HeH-plus-first-excitation-axial-symmetry/INDEPENDENT.md): weighted supersymmetric one-body signed-m rank bound, exact inverse-distance reserve and two-product rank2 complement yield Π floor−2.070558188836, excludes relative to exact bound triplet U−2.122377146862 by .051818958026. Higher axial and Σ− sectors separately excluded; actual first excitation and lowest triplet both Σ+ orbital, spin unresolved. Quadratic angle improves matched linear loss .011967670651, bare Π nonwin. Heldout H2 only reflection-odd excluded, Π/Δ failures preserved. Full continuum, no finite-basis phase inference.
+
+## Overlapping translations of a full oscillator trial improve open Holstein O16 and three held-outs (December 27)
+
+[Independent FULL PASS](research/certified-Holstein-O16-translated-O12-coherent-CI-upper/independent/INDEPENDENT_AUDIT.md): five overlapping O12 coherent/residual/rank2 translations lower exact O16 upper to−10.716032505595 (gain≥.027582016274 t), passing both material gates. Independence alternate polynomial derivative cross contractions and all d1 139 group hashes, d2–4 full hashes, untruncated physical trial. Exterior-vacuum embedding transfers identical energy to actual P24/O24/O60 and all prior active uppers improve. Nominal DMRG still stronger, no lower, TDL or phase claim.

@@ -1199,3 +1199,14 @@ Actual neutral all-electron carbon, fixed4+2 and3+3. Transfer B multizeta seed v
 |---|---:|---:|---|
 | Atom/C_q0_s0_none | −37.764670832505 Ha | −37.764670832505 | Exact S1 projected and spin-lowered angular/virtual CI |
 | Atom/C_q0_s2_none | −37.764670832505 Ha | −37.764670832505 | Exact S1 projected angular/virtual CI |
+
+## Holstein O16 five overlapping translated O12 full-oscillator variational upper (December 27)
+
+Actual Holstein/chain_16_O_e4_w1_g1, four spinful electrons, t=ω=g=1, no oscillator truncation; prior exact padded O12 trial U−10.688450489320. Five O12 coherent/residual/rank2 translations with fixed integer weights, full polynomial cross norm and H for displacements0..4 via exact directed exponential bounds and CAR. Independent alternate displaced-annihilator bilinear, d1 all139 frozen group hashes/25511+71043 groups, 769500 onsite and5712000 hop comps,22000 directed crossing hops; d2–4 all group hashes, 50-digit nested bounds, d0 independent prior scale. Exact [−10.716032505596,−10.716032505595], true gain≥.027582016274 from previous exact outward endpoint, .01 and .02 targets pass. Same physical trial exterior vacuum embedded into actual P24/O24/O60, zero omitted cross-seam expectation, all four previous active exact U−10.688450489320 verified. No transfer to P16. Nominal O16 DMRG−10.797 stronger .080967494405, other nominal comparators retained. No new lower, exact ground/phase or TDL. [Independent FULL PASS](research/certified-Holstein-O16-translated-O12-coherent-CI-upper/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_16_O_e4_w1_g1 | −10.716032505595 t | −10.716032505595 | Exact full-oscillator translated coherent-residual trial |
+| Holstein/chain_24_P_e4_w1_g1 | −10.716032505595 t | −10.716032505595 | Exact O16 translated full trial, exterior vacuum |
+| Holstein/chain_24_O_e4_w1_g1 | −10.716032505595 t | −10.716032505595 | Exact O16 translated full trial, exterior vacuum |
+| Holstein/chain_60_O_e4_w1_g1 | −10.716032505595 t | −10.716032505595 | Exact O16 translated full trial, exterior vacuum |
