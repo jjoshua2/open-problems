@@ -1,0 +1,5 @@
+# SC14 rs=.5 full continuum density-transported Q bound
+
+Actual SC14 rs=.5 Γ cubic periodic fixed7+7, full continuum. Same geometry unitary dilation H(r)=(s/r)H(s)+(1−r/s)k(r)K, exact full donor rs2 L−.804006 yields Q≥3.923195037139 K−3.216024, K14 floor51.708706519946; rs1 donor L7.105686 valid control, no pointwise max across noncommuting bounds. Same complete P145/39 momenta, all cubic orbits and literal finite CAR/absolute Gram cross terms and infinite transfer tail with new affine denominator. All28 independent exact rows, E47.015 strict min .000420460060; E47.02 P0 sufficient nonwin−.005590727802; both donors46.07 pass. New L47.015 total=9403/2800 Ha/e, +1.015 total/.0725 per e over46, U48.056135338744 unchanged, width1.041135338744. Nominal FCIQMC47.771616±.0003 and VMC47.777576±.00006 remain stronger than this floor and not exact anchors; gap to first printed center .756616, not within MC uncertainty. No P0 assumption, physics cutoff, phase, TDL or nominal record.
+
+[Author](author/README.md) · [Independent audit](independent/README.md) · [Prior full continuum proof](../certified-HEG3D-SC14-rs0.5-full-continuum-Feshbach-lower).

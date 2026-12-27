@@ -7957,3 +7957,11 @@ Actual H₂ R=7/5 bohr continuum opposite spin1+1, fixed nuclei +5/7 total. Inhe
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Hchain/chain_2_O_R1.4_none | -1289700415399/2000000000000 Ha/e | -1289700415399/1000000000000 | H2-INVERSE-DISTANCE-PROJECTOR | ready; original full continuum lower, independent exact moment and projector replay |
+
+## SC14 rs.5 affine density-dilated full continuum Feshbach lower
+
+Actual SC14 rs=.5 Γ cubic periodic fixed7+7, full continuum. Same geometry unitary dilation H(r)=(s/r)H(s)+(1−r/s)k(r)K, exact full donor rs2 L−.804006 yields Q≥3.923195037139 K−3.216024, K14 floor51.708706519946; rs1 donor L7.105686 valid control, no pointwise max across noncommuting bounds. Same complete P145/39 momenta, all cubic orbits and literal finite CAR/absolute Gram cross terms and infinite transfer tail with new affine denominator. All28 independent exact rows, E47.015 strict min .000420460060; E47.02 P0 sufficient nonwin−.005590727802; both donors46.07 pass. New L47.015 total=9403/2800 Ha/e, +1.015 total/.0725 per e over46, U48.056135338744 unchanged, width1.041135338744. Nominal FCIQMC47.771616±.0003 and VMC47.777576±.00006 remain stronger than this floor and not exact anchors; gap to first printed center .756616, not within MC uncertainty. No P0 assumption, physics cutoff, phase, TDL or nominal record. [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.5-density-dilated-Q-lower/independent/README.md). Same 1655 active, 5586 histories.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_14_P_7_7_0.5 | 9403/2800 Ha/e | 9403/200 | HEG3D-SC14-DILATED-Q-FESHBACH | ready; original full continuum lower, independent affine donor and infinite tail replay |
