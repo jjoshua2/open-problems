@@ -1,0 +1,11 @@
+{
+  "kind": "AP8 staggered charge tangent plus dynamical oscillator tracking constraint",
+  "prereg": "cbd47c35f903c02e11f3f835dfc87b0b59e764b2",
+  "directionalPrereg": "ca2a898018ce0f249c2a34745989b9cc159182a7",
+  "source": "050366553bf46df294ff7cc8c4b03c5c10ea1b43",
+  "upperPeer": "ed9600d68fe23dd15549e53fc458fe0486c1bfd7",
+  "donor": "4a442212e1cb767525d85108cbae1fbbadd1c08a",
+  "code": "3e54852daac009ea45dfdc4da3833a1e98ffa12b",
+  "rows": "93853ca07877f425bf6a95e0ffab07b894702e70",
+  "note": "1fde8880f69bf49d7c72b641340b5e1a2060c57d"
+}

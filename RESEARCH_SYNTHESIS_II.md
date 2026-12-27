@@ -394,3 +394,7 @@ Next live heldouts: N42 M1 streamed full continuum (strict membership of child p
 ## N26 full M0 rank-one exclusion turns a spin gap into a global spectral gap (December 27)
 
 [Independent FULL PASS](research/certified-HEG2D-N26-rs01-M0-codim1-global-gap/independent/README.md): exact remove pure S0 P0 HF vector from finite P only, independently recompute restricted signed Schur and full Q tail; true codim-one form≥U+.1 certifies λ1≥U+.1, unique ground has nonzero projection on that symmetry direction, SU2 all irreps represented. Thus global first distinct gap .1 and unique S0/P0, not just nonsinglet gap. Never infer actual overlap weight or excited-state label.
+
+## Exact current norm sharpens dynamical phonon-tracking witness (December 27)
+
+[Independent FULL PASS](research/certified-Holstein-AP8-staggered-tracking/independent/README.md): distinguish signed AP one-body seam from many-body CAR simplification. Fixed-filling exterior spectral norm yields exact M2 from J0 polynomial. For spectral μ of H−E on bounded Qψ, V=∫μ,F=∫sμ,M2=∫s²μ, weak pull-through gives R=g²∫[s/(1+s)]²μ≥g²F²/(V+2F+M2). Jensen on normalized s dμ/F bounds bare occupation deficit ≥F²/(F+M2)+F³/(F+M2)² times g². AP8 residual gain14.14% vs Frobenius, bare oscillator cap3.80318; M² small gain nonmaterial, free fluctuation comparison nonwin. Preserve source gauge and actual fixed geometry; no order or phase claim.
