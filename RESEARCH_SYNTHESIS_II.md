@@ -29,3 +29,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## Same-orbital configuration mixing materially improves B (December 27)
 
 [B multizeta exact peer](research/certified-B-multizeta-three-determinant-CI/independent/INDEPENDENT_AUDIT.md): optimized radial Slaters alone miss printed HF−24.53316 even larger support, while two connected pair excitations on same orbitals add≥.030478509178 Ha improvement and beat HF nominal. One-pair control also gains; second pair adds≥.014143547490. True total gain≥.109394806256, no nominal VMC agreement or actual spin. Prefer structured correlation/determinant changes over more radial support alone.
+
+## Curvature accuracy continuation loses gain/time at larger rank; ordinary CI residual reuse (December 27)
+
+[Li454 exact matched comparison](research/certified-Li-454-curvature-accuracy-continuation/INDEPENDENT.md) curvature gains59.39µHa vs conventional46.62µHa with same expensive integral budget, but time339 vs240s makes gain/sec ~9.9% worse. This reverses smaller pilot gain/time finding; both fall within fallback, 2σ primary narrowly misses by8.17µHa. Next accuracy-first conventional continuation, no retroactive cap. [Iterative SC14 rs2](research/certified-SC14-rs2-iterative-selected-CI/independent/INDEPENDENT_AUDIT.md) finds ≥.013331336996 Ha gain after wider excitation pool, predeclared .02 nonwin, one diagonal-response update captures ~94%, no high-rank5/6 among top512 despite large pool. Greater conventional support is actionable; nominal reference still stronger, not new record.

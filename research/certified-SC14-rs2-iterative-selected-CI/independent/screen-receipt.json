@@ -1,0 +1,28 @@
+{
+  "stats": {
+    "oldLinks": 46787,
+    "outsideLinks": 3317836,
+    "nullLinks": 2622,
+    "candidateLinks": 376410,
+    "canonicalCalls": 328305,
+    "groups": 134023,
+    "zero": 236,
+    "valid": 133787,
+    "queried": 328305,
+    "nullOrbits": 935,
+    "pairs": 1826,
+    "rankCounts": {
+      "3": 1808,
+      "4": 21538,
+      "5": 63971,
+      "6": 46470
+    }
+  },
+  "checks": 2048,
+  "cacheStats": {
+    "hits": 476083,
+    "misses": 184623
+  },
+  "actions": 3364623,
+  "selectedMatch": true
+}

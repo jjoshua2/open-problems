@@ -1116,3 +1116,19 @@ Actual neutral all-electron Atom/B_q0_s1_none, full continuum. Multi-zeta orthog
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/B_q0_s1_none | −24.559481209291 Ha | −24.559481209291 | Exact multi-zeta three-determinant CI |
+
+## Li454 curvature accuracy continuation and time nonwin (December 27)
+
+Actual neutral all-electron Atom/Li_q0_s1_none, exact antisymmetric ECG seed374 U−7.477942437654. Same9114 accepted proposal pool, cap454, fixed top64 curvature and conventional control. Exact curvature U−7.478001829626 Ha, true gain [.000059391972,.000059391973] from seed, fallback≥.00004 passes; baseline U−7.477989056292 gain [.000046618638,.000046618639] also passes. Matched curvature advantage [.000012773333,.000012773334] (~27.4% greater fixed-rank improvement). Equal4,155,894 wedge evaluations, observed wall339s vs240s (+41.4%), gain/sec~9.9% worse; explicit time nonwin, no general timing claim. Preregistered 2σ edge−7.47801 remains 8.170374µHa stronger; nominal−7.47807±.00003 gap .000068170374 (~2.272σ). No posthoc cap, no MC-band/true-ground/phase claim. Independent all7 trial intervals/21 intersections, 131 rank-one selected witnesses, all saved spans/pool/ranking and fresh source match. [Independent FULL PASS](research/certified-Li-454-curvature-accuracy-continuation/INDEPENDENT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Li_q0_s1_none | −7.478001829626 Ha | −7.478001829626 | Exact curvature-selected full-continuum ECG |
+
+## SC14 rs2 iterative residual-selected CI upper (December 27)
+
+Actual balanced 7+7 cubic Γ continuum HEG3D/sc_14_P_7_7_2; exact prior437 orbits 28277 dets U−.057114780125. Wider K≤22 rank3–6 exact candidate screen, 133787 nonzero orbits, selected top512 all rank3/4 (165/347), no rank5/6 despite 63971/46470 nonzero in pool; K22 count83. Predeclared384 U−.068231416153, stretch512 U−.070446117124, true gain [.013331336996,.013331337002] total, .02 target NONWIN. 949 orbits/74501 determinants; same-support frozen old plus one diagonal-response U−.069640438396, gain≥.012525658268 (~94%), full retune incremental≥.000805678725. Exact no-new-amplitude controls retained. Independent alternate 16,970,304 signed CAR actions/2048 full phase spot checks, all7 outward Rayleigh endpoints and matrices. Nominal FCIQMC−.122155 stronger .051708882876, no error-band, phase or unrestricted lower changes. [Independent FULL PASS](research/certified-SC14-rs2-iterative-selected-CI/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| HEG3D/sc_14_P_7_7_2 | -17611529281/3500000000000 Ha/e | -.070446117124 Ha total | Exact signed iterative selected CI 949 orbits |

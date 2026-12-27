@@ -1,0 +1,60 @@
+{
+  "budget": 384,
+  "parts": [
+    {
+      "i": 0,
+      "sha": "64e2fcd8e88df5a5c688a4d4d137bdd9910c5a4c",
+      "chars": 100000
+    },
+    {
+      "i": 1,
+      "sha": "a5499b215c221140d40a39656b242960da55dec1",
+      "chars": 100000
+    },
+    {
+      "i": 2,
+      "sha": "81e065bd8049d4a91ca31bb2bd3c200e1671ef91",
+      "chars": 100000
+    },
+    {
+      "i": 3,
+      "sha": "c6d7836d7de55e467cf1d68c5f515d1bff4080bc",
+      "chars": 100000
+    },
+    {
+      "i": 4,
+      "sha": "00360bb3fe08724a11576395c1d6c107de735ee7",
+      "chars": 100000
+    },
+    {
+      "i": 5,
+      "sha": "732206a822cd6c47f676a25d700b1ca893b10424",
+      "chars": 100000
+    },
+    {
+      "i": 6,
+      "sha": "41f0c95c1f9b07f35fc7d77a855dd522577a2947",
+      "chars": 100000
+    },
+    {
+      "i": 7,
+      "sha": "9feb6b4229ccd1698d2b77f6acf2de1bf755ee9c",
+      "chars": 100000
+    },
+    {
+      "i": 8,
+      "sha": "482a883a88e9b2681cecd9a87e467c7bcf3cf99b",
+      "chars": 100000
+    },
+    {
+      "i": 9,
+      "sha": "3d2d52b30c12a703219865e6fedbe552fa299e5b",
+      "chars": 100000
+    },
+    {
+      "i": 10,
+      "sha": "612cb17375ae3f246a87afad5c55f659f8af384a",
+      "chars": 87029
+    }
+  ]
+}

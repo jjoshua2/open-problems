@@ -1,0 +1,20 @@
+{
+  "status": "Author heldout pool exact PASS, independent audit pending",
+  "instance": "Atom/Li_q0_s1_none",
+  "files": {
+    "proposal.js": "4ff80720e33b493ba792dcc68e6b726d1bf6b89d",
+    "verify.js": "1585670bf3626f9bcc1821c247bd913470471edc",
+    "proposal-baseline.json": "49810e5269106b2936cd4d6d9b9ff8d8e74b66af",
+    "proposal-curvature.json": "52a233067dab93800517749814786f11784e1131",
+    "pool-telemetry.json": "2873a2225779f200df7efbd073a8104bb4deb236",
+    "inputs.json": "ca874d06240f9d0b99d87c1138db14e1d7682799",
+    "rows.json": "97e64b6890e7806ad3631982cf4d992ea318f9a1",
+    "prior-344-inputs.json": "f35e875ce28e1cf8e2a997a7d95176afcff79c4c",
+    "prior-344-independent-manifest.json": "ed67d541a7f2cf12708afb7b29079c5e56795f8e",
+    "pilot-manifest.json": "3e565fc2e4cfcb1a7726a14c3f4525ad5e38a42c",
+    "Li.source.json": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+    "prior-lower.csv": "1e6631be22d315ddfe30721e4a3deee3a28bceb3",
+    "AUTHOR.md": "cb84819cf796b4e8334882323d2e94b617e7e444"
+  },
+  "readbackVerified": true
+}

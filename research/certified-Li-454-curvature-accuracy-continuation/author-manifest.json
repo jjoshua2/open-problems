@@ -1,0 +1,24 @@
+{
+  "status": "Author exact fallback PASS; primary and time nonwins; peer pending",
+  "instance": "Atom/Li_q0_s1_none",
+  "files": {
+    "proposal.js": "c1665412e75fbd669ecf080b9181d06874e4e282",
+    "verify.js": "fcaa3c240489140d48892b098822d9939632361b",
+    "proposal-baseline.json": "aebd85cc4b39249016e0d240e09dea6882937774",
+    "proposal-curvature.json": "9264caf3c8c0abdef38c34c36f2d18b01ba92cae",
+    "checkpoint-base394.json": "83aae65663ef9d69fbaaaf06eb65b6e4eb244007",
+    "checkpoint-base424.json": "305a08ac24ebce078e2d34724afa6389b1dae01b",
+    "checkpoint-curv394.json": "d3b06b6b9d48bac015b1a1055536ce8b836195a0",
+    "checkpoint-curv424.json": "0f3e8ce409150ef2a8449018bcb26b4361871057",
+    "rank-pool-telemetry.json": "d1abfd5062aab6d169c94986808d16443a96531b",
+    "inputs.json": "5514a6c9dec96634d48206b53803eb0c1ea173e0",
+    "rows.json": "827b6769ef2b4e05cb188cbde3d0bbd8cb74a0bc",
+    "prior-374-inputs.json": "ca874d06240f9d0b99d87c1138db14e1d7682799",
+    "prior-374-author-manifest.json": "db2d97cee7ab2776fa7b9a633faa1082e5e03702",
+    "prior-374-peer-manifest.json": "079eb863254d8e54a88e8cf2cdc913c151262b1b",
+    "Li.source.json": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+    "prior-lower.csv": "1e6631be22d315ddfe30721e4a3deee3a28bceb3",
+    "AUTHOR.md": "34974b0d5daa82ac36a442cdcc00350b269eb531"
+  },
+  "readbackVerified": true
+}
