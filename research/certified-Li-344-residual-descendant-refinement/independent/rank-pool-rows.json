@@ -1,0 +1,1536 @@
+{
+  "donorCount": 56,
+  "structuredKeys": 7255,
+  "resumePoolIdentical": true,
+  "resumePrefix274": true,
+  "allRoundedRowsMatch": true,
+  "results": [
+    {
+      "mode": "cusp",
+      "N": 10308,
+      "counts": {
+        "seed": 224,
+        "prior-mutation": 56,
+        "pair-cusp": 3623,
+        "nuclear-cusp": 3614,
+        "mutation": 2791
+      },
+      "selected": [
+        {
+          "rank": 225,
+          "tag": "mutation"
+        },
+        {
+          "rank": 226,
+          "tag": "mutation"
+        },
+        {
+          "rank": 227,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 228,
+          "tag": "nuclear-cusp",
+          "seed": 215,
+          "i": 0,
+          "b": "120000000"
+        },
+        {
+          "rank": 229,
+          "tag": "mutation"
+        },
+        {
+          "rank": 230,
+          "tag": "nuclear-cusp",
+          "seed": 193,
+          "i": 0,
+          "b": "200000"
+        },
+        {
+          "rank": 231,
+          "tag": "nuclear-cusp",
+          "seed": 177,
+          "i": 0,
+          "b": "10000000"
+        },
+        {
+          "rank": 232,
+          "tag": "nuclear-cusp",
+          "seed": 143,
+          "i": 0,
+          "b": "35000000"
+        },
+        {
+          "rank": 233,
+          "tag": "nuclear-cusp",
+          "seed": 176,
+          "i": 0,
+          "b": "200000"
+        },
+        {
+          "rank": 234,
+          "tag": "pair-cusp",
+          "seed": 215,
+          "i": 0,
+          "j": 2,
+          "b": "200000"
+        },
+        {
+          "rank": 235,
+          "tag": "mutation"
+        },
+        {
+          "rank": 236,
+          "tag": "mutation"
+        },
+        {
+          "rank": 237,
+          "tag": "pair-cusp",
+          "seed": 121,
+          "i": 0,
+          "j": 2,
+          "b": "20000000"
+        },
+        {
+          "rank": 238,
+          "tag": "pair-cusp",
+          "seed": 183,
+          "i": 0,
+          "j": 2,
+          "b": "25000"
+        },
+        {
+          "rank": 239,
+          "tag": "pair-cusp",
+          "seed": 177,
+          "i": 0,
+          "j": 2,
+          "b": "600000"
+        },
+        {
+          "rank": 240,
+          "tag": "pair-cusp",
+          "seed": 197,
+          "i": 0,
+          "j": 2,
+          "b": "75000"
+        },
+        {
+          "rank": 241,
+          "tag": "nuclear-cusp",
+          "seed": 155,
+          "i": 0,
+          "b": "800000"
+        },
+        {
+          "rank": 242,
+          "tag": "nuclear-cusp",
+          "seed": 200,
+          "i": 2,
+          "b": "200000"
+        },
+        {
+          "rank": 243,
+          "tag": "nuclear-cusp",
+          "seed": 221,
+          "i": 0,
+          "b": "10000000"
+        },
+        {
+          "rank": 244,
+          "tag": "nuclear-cusp",
+          "seed": 221,
+          "i": 2,
+          "b": "10000000"
+        },
+        {
+          "rank": 245,
+          "tag": "nuclear-cusp",
+          "seed": 216,
+          "i": 2,
+          "b": "50000"
+        },
+        {
+          "rank": 246,
+          "tag": "pair-cusp",
+          "seed": 217,
+          "i": 0,
+          "j": 2,
+          "b": "2000000"
+        },
+        {
+          "rank": 247,
+          "tag": "pair-cusp",
+          "seed": 175,
+          "i": 1,
+          "j": 2,
+          "b": "20000000"
+        },
+        {
+          "rank": 248,
+          "tag": "nuclear-cusp",
+          "seed": 161,
+          "i": 1,
+          "b": "10000000"
+        },
+        {
+          "rank": 249,
+          "tag": "mutation"
+        },
+        {
+          "rank": 250,
+          "tag": "nuclear-cusp",
+          "seed": 166,
+          "i": 1,
+          "b": "400000000"
+        },
+        {
+          "rank": 251,
+          "tag": "pair-cusp",
+          "seed": 144,
+          "i": 0,
+          "j": 2,
+          "b": "800000000"
+        },
+        {
+          "rank": 252,
+          "tag": "pair-cusp",
+          "seed": 144,
+          "i": 0,
+          "j": 2,
+          "b": "6000000"
+        },
+        {
+          "rank": 253,
+          "tag": "nuclear-cusp",
+          "seed": 195,
+          "i": 0,
+          "b": "1400000000"
+        },
+        {
+          "rank": 254,
+          "tag": "nuclear-cusp",
+          "seed": 153,
+          "i": 0,
+          "b": "1400000000"
+        },
+        {
+          "rank": 255,
+          "tag": "nuclear-cusp",
+          "seed": 177,
+          "i": 0,
+          "b": "3000000"
+        },
+        {
+          "rank": 256,
+          "tag": "nuclear-cusp",
+          "seed": 215,
+          "i": 2,
+          "b": "800000"
+        },
+        {
+          "rank": 257,
+          "tag": "nuclear-cusp",
+          "seed": 141,
+          "i": 0,
+          "b": "3000000"
+        },
+        {
+          "rank": 258,
+          "tag": "nuclear-cusp",
+          "seed": 218,
+          "i": 0,
+          "b": "3000000"
+        },
+        {
+          "rank": 259,
+          "tag": "mutation"
+        },
+        {
+          "rank": 260,
+          "tag": "mutation"
+        },
+        {
+          "rank": 261,
+          "tag": "nuclear-cusp",
+          "seed": 203,
+          "i": 1,
+          "b": "50000"
+        },
+        {
+          "rank": 262,
+          "tag": "mutation"
+        },
+        {
+          "rank": 263,
+          "tag": "pair-cusp",
+          "seed": 209,
+          "i": 0,
+          "j": 1,
+          "b": "200000"
+        },
+        {
+          "rank": 264,
+          "tag": "nuclear-cusp",
+          "seed": 119,
+          "i": 2,
+          "b": "10000000"
+        },
+        {
+          "rank": 265,
+          "tag": "nuclear-cusp",
+          "seed": 218,
+          "i": 2,
+          "b": "10000000"
+        },
+        {
+          "rank": 266,
+          "tag": "nuclear-cusp",
+          "seed": 119,
+          "i": 2,
+          "b": "800000"
+        },
+        {
+          "rank": 267,
+          "tag": "mutation"
+        },
+        {
+          "rank": 268,
+          "tag": "nuclear-cusp",
+          "seed": 175,
+          "i": 2,
+          "b": "800000"
+        },
+        {
+          "rank": 269,
+          "tag": "nuclear-cusp",
+          "seed": 133,
+          "i": 0,
+          "b": "3000000"
+        },
+        {
+          "rank": 270,
+          "tag": "mutation"
+        },
+        {
+          "rank": 271,
+          "tag": "mutation"
+        },
+        {
+          "rank": 272,
+          "tag": "pair-cusp",
+          "seed": 180,
+          "i": 0,
+          "j": 1,
+          "b": "2000000"
+        },
+        {
+          "rank": 273,
+          "tag": "nuclear-cusp",
+          "seed": 218,
+          "i": 0,
+          "b": "10000000"
+        },
+        {
+          "rank": 274,
+          "tag": "nuclear-cusp",
+          "seed": 220,
+          "i": 0,
+          "b": "10000000"
+        },
+        {
+          "rank": 275,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 276,
+          "tag": "pair-cusp",
+          "seed": 177,
+          "i": 0,
+          "j": 2,
+          "b": "2000000"
+        },
+        {
+          "rank": 277,
+          "tag": "nuclear-cusp",
+          "seed": 197,
+          "i": 2,
+          "b": "3000000"
+        },
+        {
+          "rank": 278,
+          "tag": "nuclear-cusp",
+          "seed": 197,
+          "i": 2,
+          "b": "200000"
+        },
+        {
+          "rank": 279,
+          "tag": "nuclear-cusp",
+          "seed": 136,
+          "i": 1,
+          "b": "3000000"
+        },
+        {
+          "rank": 280,
+          "tag": "pair-cusp",
+          "seed": 215,
+          "i": 1,
+          "j": 2,
+          "b": "2000000"
+        },
+        {
+          "rank": 281,
+          "tag": "pair-cusp",
+          "seed": 179,
+          "i": 0,
+          "j": 2,
+          "b": "600000"
+        },
+        {
+          "rank": 282,
+          "tag": "nuclear-cusp",
+          "seed": 161,
+          "i": 2,
+          "b": "3000000"
+        },
+        {
+          "rank": 283,
+          "tag": "nuclear-cusp",
+          "seed": 157,
+          "i": 2,
+          "b": "7200000000"
+        },
+        {
+          "rank": 284,
+          "tag": "pair-cusp",
+          "seed": 194,
+          "i": 0,
+          "j": 1,
+          "b": "75000"
+        },
+        {
+          "rank": 285,
+          "tag": "pair-cusp",
+          "seed": 217,
+          "i": 0,
+          "j": 1,
+          "b": "200000"
+        },
+        {
+          "rank": 286,
+          "tag": "nuclear-cusp",
+          "seed": 220,
+          "i": 1,
+          "b": "50000"
+        },
+        {
+          "rank": 287,
+          "tag": "nuclear-cusp",
+          "seed": 141,
+          "i": 2,
+          "b": "800000"
+        },
+        {
+          "rank": 288,
+          "tag": "nuclear-cusp",
+          "seed": 194,
+          "i": 2,
+          "b": "50000"
+        },
+        {
+          "rank": 289,
+          "tag": "pair-cusp",
+          "seed": 147,
+          "i": 0,
+          "j": 1,
+          "b": "2000000"
+        },
+        {
+          "rank": 290,
+          "tag": "pair-cusp",
+          "seed": 218,
+          "i": 1,
+          "j": 2,
+          "b": "600000"
+        },
+        {
+          "rank": 291,
+          "tag": "pair-cusp",
+          "seed": 223,
+          "i": 0,
+          "j": 2,
+          "b": "2000000"
+        },
+        {
+          "rank": 292,
+          "tag": "pair-cusp",
+          "seed": 223,
+          "i": 0,
+          "j": 2,
+          "b": "75000"
+        },
+        {
+          "rank": 293,
+          "tag": "mutation"
+        },
+        {
+          "rank": 294,
+          "tag": "mutation"
+        },
+        {
+          "rank": 295,
+          "tag": "pair-cusp",
+          "seed": 186,
+          "i": 0,
+          "j": 2,
+          "b": "6000000"
+        },
+        {
+          "rank": 296,
+          "tag": "nuclear-cusp",
+          "seed": 217,
+          "i": 1,
+          "b": "35000000"
+        },
+        {
+          "rank": 297,
+          "tag": "nuclear-cusp",
+          "seed": 143,
+          "i": 0,
+          "b": "10000000"
+        },
+        {
+          "rank": 298,
+          "tag": "pair-cusp",
+          "seed": 196,
+          "i": 0,
+          "j": 2,
+          "b": "20000000"
+        },
+        {
+          "rank": 299,
+          "tag": "nuclear-cusp",
+          "seed": 172,
+          "i": 0,
+          "b": "120000000"
+        },
+        {
+          "rank": 300,
+          "tag": "pair-cusp",
+          "seed": 130,
+          "i": 0,
+          "j": 2,
+          "b": "20000000"
+        },
+        {
+          "rank": 301,
+          "tag": "pair-cusp",
+          "seed": 186,
+          "i": 0,
+          "j": 2,
+          "b": "25000"
+        },
+        {
+          "rank": 302,
+          "tag": "mutation"
+        },
+        {
+          "rank": 303,
+          "tag": "nuclear-cusp",
+          "seed": 136,
+          "i": 2,
+          "b": "50000"
+        },
+        {
+          "rank": 304,
+          "tag": "pair-cusp",
+          "seed": 177,
+          "i": 0,
+          "j": 2,
+          "b": "200000"
+        },
+        {
+          "rank": 305,
+          "tag": "mutation"
+        },
+        {
+          "rank": 306,
+          "tag": "nuclear-cusp",
+          "seed": 202,
+          "i": 0,
+          "b": "3000000"
+        },
+        {
+          "rank": 307,
+          "tag": "mutation"
+        },
+        {
+          "rank": 308,
+          "tag": "nuclear-cusp",
+          "seed": 132,
+          "i": 1,
+          "b": "50000"
+        },
+        {
+          "rank": 309,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 310,
+          "tag": "pair-cusp",
+          "seed": 221,
+          "i": 0,
+          "j": 1,
+          "b": "600000"
+        },
+        {
+          "rank": 311,
+          "tag": "pair-cusp",
+          "seed": 203,
+          "i": 0,
+          "j": 1,
+          "b": "75000"
+        },
+        {
+          "rank": 312,
+          "tag": "mutation"
+        },
+        {
+          "rank": 313,
+          "tag": "mutation"
+        },
+        {
+          "rank": 314,
+          "tag": "nuclear-cusp",
+          "seed": 197,
+          "i": 0,
+          "b": "400000000"
+        },
+        {
+          "rank": 315,
+          "tag": "nuclear-cusp",
+          "seed": 143,
+          "i": 0,
+          "b": "120000000"
+        },
+        {
+          "rank": 316,
+          "tag": "nuclear-cusp",
+          "seed": 166,
+          "i": 0,
+          "b": "400000000"
+        },
+        {
+          "rank": 317,
+          "tag": "nuclear-cusp",
+          "seed": 128,
+          "i": 2,
+          "b": "10000000"
+        },
+        {
+          "rank": 318,
+          "tag": "nuclear-cusp",
+          "seed": 220,
+          "i": 0,
+          "b": "800000"
+        },
+        {
+          "rank": 319,
+          "tag": "mutation"
+        },
+        {
+          "rank": 320,
+          "tag": "nuclear-cusp",
+          "seed": 128,
+          "i": 2,
+          "b": "800000"
+        },
+        {
+          "rank": 321,
+          "tag": "mutation"
+        },
+        {
+          "rank": 322,
+          "tag": "mutation"
+        },
+        {
+          "rank": 323,
+          "tag": "nuclear-cusp",
+          "seed": 203,
+          "i": 2,
+          "b": "400000000"
+        },
+        {
+          "rank": 324,
+          "tag": "nuclear-cusp",
+          "seed": 200,
+          "i": 2,
+          "b": "120000000"
+        },
+        {
+          "rank": 325,
+          "tag": "pair-cusp",
+          "seed": 188,
+          "i": 1,
+          "j": 2,
+          "b": "75000"
+        },
+        {
+          "rank": 326,
+          "tag": "pair-cusp",
+          "seed": 124,
+          "i": 0,
+          "j": 1,
+          "b": "200000"
+        },
+        {
+          "rank": 327,
+          "tag": "mutation"
+        },
+        {
+          "rank": 328,
+          "tag": "nuclear-cusp",
+          "seed": 155,
+          "i": 0,
+          "b": "10000000"
+        },
+        {
+          "rank": 329,
+          "tag": "pair-cusp",
+          "seed": 171,
+          "i": 0,
+          "j": 1,
+          "b": "75000"
+        },
+        {
+          "rank": 330,
+          "tag": "nuclear-cusp",
+          "seed": 199,
+          "i": 2,
+          "b": "200000"
+        },
+        {
+          "rank": 331,
+          "tag": "pair-cusp",
+          "seed": 189,
+          "i": 0,
+          "j": 1,
+          "b": "200000"
+        },
+        {
+          "rank": 332,
+          "tag": "nuclear-cusp",
+          "seed": 200,
+          "i": 1,
+          "b": "10000000"
+        },
+        {
+          "rank": 333,
+          "tag": "mutation"
+        },
+        {
+          "rank": 334,
+          "tag": "nuclear-cusp",
+          "seed": 117,
+          "i": 0,
+          "b": "800000"
+        },
+        {
+          "rank": 335,
+          "tag": "mutation"
+        },
+        {
+          "rank": 336,
+          "tag": "mutation"
+        },
+        {
+          "rank": 337,
+          "tag": "mutation"
+        },
+        {
+          "rank": 338,
+          "tag": "nuclear-cusp",
+          "seed": 131,
+          "i": 2,
+          "b": "10000000"
+        },
+        {
+          "rank": 339,
+          "tag": "mutation"
+        },
+        {
+          "rank": 340,
+          "tag": "nuclear-cusp",
+          "seed": 169,
+          "i": 0,
+          "b": "1400000000"
+        },
+        {
+          "rank": 341,
+          "tag": "nuclear-cusp",
+          "seed": 178,
+          "i": 2,
+          "b": "200000"
+        },
+        {
+          "rank": 342,
+          "tag": "nuclear-cusp",
+          "seed": 210,
+          "i": 0,
+          "b": "800000"
+        },
+        {
+          "rank": 343,
+          "tag": "nuclear-cusp",
+          "seed": 170,
+          "i": 2,
+          "b": "7200000000"
+        },
+        {
+          "rank": 344,
+          "tag": "nuclear-cusp",
+          "seed": 170,
+          "i": 2,
+          "b": "1400000000"
+        }
+      ],
+      "selectedCounts": {
+        "mutation": 28,
+        "prior-mutation": 3,
+        "nuclear-cusp": 58,
+        "pair-cusp": 31
+      }
+    },
+    {
+      "mode": "mutation",
+      "N": 10308,
+      "counts": {
+        "seed": 224,
+        "mutation": 10084
+      },
+      "selected": [
+        {
+          "rank": 225,
+          "tag": "mutation"
+        },
+        {
+          "rank": 226,
+          "tag": "mutation"
+        },
+        {
+          "rank": 227,
+          "tag": "mutation"
+        },
+        {
+          "rank": 228,
+          "tag": "mutation"
+        },
+        {
+          "rank": 229,
+          "tag": "mutation"
+        },
+        {
+          "rank": 230,
+          "tag": "mutation"
+        },
+        {
+          "rank": 231,
+          "tag": "mutation"
+        },
+        {
+          "rank": 232,
+          "tag": "mutation"
+        },
+        {
+          "rank": 233,
+          "tag": "mutation"
+        },
+        {
+          "rank": 234,
+          "tag": "mutation"
+        },
+        {
+          "rank": 235,
+          "tag": "mutation"
+        },
+        {
+          "rank": 236,
+          "tag": "mutation"
+        },
+        {
+          "rank": 237,
+          "tag": "mutation"
+        },
+        {
+          "rank": 238,
+          "tag": "mutation"
+        },
+        {
+          "rank": 239,
+          "tag": "mutation"
+        },
+        {
+          "rank": 240,
+          "tag": "mutation"
+        },
+        {
+          "rank": 241,
+          "tag": "mutation"
+        },
+        {
+          "rank": 242,
+          "tag": "mutation"
+        },
+        {
+          "rank": 243,
+          "tag": "mutation"
+        },
+        {
+          "rank": 244,
+          "tag": "mutation"
+        },
+        {
+          "rank": 245,
+          "tag": "mutation"
+        },
+        {
+          "rank": 246,
+          "tag": "mutation"
+        },
+        {
+          "rank": 247,
+          "tag": "mutation"
+        },
+        {
+          "rank": 248,
+          "tag": "mutation"
+        },
+        {
+          "rank": 249,
+          "tag": "mutation"
+        },
+        {
+          "rank": 250,
+          "tag": "mutation"
+        },
+        {
+          "rank": 251,
+          "tag": "mutation"
+        },
+        {
+          "rank": 252,
+          "tag": "mutation"
+        },
+        {
+          "rank": 253,
+          "tag": "mutation"
+        },
+        {
+          "rank": 254,
+          "tag": "mutation"
+        },
+        {
+          "rank": 255,
+          "tag": "mutation"
+        },
+        {
+          "rank": 256,
+          "tag": "mutation"
+        },
+        {
+          "rank": 257,
+          "tag": "mutation"
+        },
+        {
+          "rank": 258,
+          "tag": "mutation"
+        },
+        {
+          "rank": 259,
+          "tag": "mutation"
+        },
+        {
+          "rank": 260,
+          "tag": "mutation"
+        },
+        {
+          "rank": 261,
+          "tag": "mutation"
+        },
+        {
+          "rank": 262,
+          "tag": "mutation"
+        },
+        {
+          "rank": 263,
+          "tag": "mutation"
+        },
+        {
+          "rank": 264,
+          "tag": "mutation"
+        },
+        {
+          "rank": 265,
+          "tag": "mutation"
+        },
+        {
+          "rank": 266,
+          "tag": "mutation"
+        },
+        {
+          "rank": 267,
+          "tag": "mutation"
+        },
+        {
+          "rank": 268,
+          "tag": "mutation"
+        },
+        {
+          "rank": 269,
+          "tag": "mutation"
+        },
+        {
+          "rank": 270,
+          "tag": "mutation"
+        },
+        {
+          "rank": 271,
+          "tag": "mutation"
+        },
+        {
+          "rank": 272,
+          "tag": "mutation"
+        },
+        {
+          "rank": 273,
+          "tag": "mutation"
+        },
+        {
+          "rank": 274,
+          "tag": "mutation"
+        },
+        {
+          "rank": 275,
+          "tag": "mutation"
+        },
+        {
+          "rank": 276,
+          "tag": "mutation"
+        },
+        {
+          "rank": 277,
+          "tag": "mutation"
+        },
+        {
+          "rank": 278,
+          "tag": "mutation"
+        },
+        {
+          "rank": 279,
+          "tag": "mutation"
+        },
+        {
+          "rank": 280,
+          "tag": "mutation"
+        },
+        {
+          "rank": 281,
+          "tag": "mutation"
+        },
+        {
+          "rank": 282,
+          "tag": "mutation"
+        },
+        {
+          "rank": 283,
+          "tag": "mutation"
+        },
+        {
+          "rank": 284,
+          "tag": "mutation"
+        },
+        {
+          "rank": 285,
+          "tag": "mutation"
+        },
+        {
+          "rank": 286,
+          "tag": "mutation"
+        },
+        {
+          "rank": 287,
+          "tag": "mutation"
+        },
+        {
+          "rank": 288,
+          "tag": "mutation"
+        },
+        {
+          "rank": 289,
+          "tag": "mutation"
+        },
+        {
+          "rank": 290,
+          "tag": "mutation"
+        },
+        {
+          "rank": 291,
+          "tag": "mutation"
+        },
+        {
+          "rank": 292,
+          "tag": "mutation"
+        },
+        {
+          "rank": 293,
+          "tag": "mutation"
+        },
+        {
+          "rank": 294,
+          "tag": "mutation"
+        },
+        {
+          "rank": 295,
+          "tag": "mutation"
+        },
+        {
+          "rank": 296,
+          "tag": "mutation"
+        },
+        {
+          "rank": 297,
+          "tag": "mutation"
+        },
+        {
+          "rank": 298,
+          "tag": "mutation"
+        },
+        {
+          "rank": 299,
+          "tag": "mutation"
+        },
+        {
+          "rank": 300,
+          "tag": "mutation"
+        },
+        {
+          "rank": 301,
+          "tag": "mutation"
+        },
+        {
+          "rank": 302,
+          "tag": "mutation"
+        },
+        {
+          "rank": 303,
+          "tag": "mutation"
+        },
+        {
+          "rank": 304,
+          "tag": "mutation"
+        },
+        {
+          "rank": 305,
+          "tag": "mutation"
+        },
+        {
+          "rank": 306,
+          "tag": "mutation"
+        },
+        {
+          "rank": 307,
+          "tag": "mutation"
+        },
+        {
+          "rank": 308,
+          "tag": "mutation"
+        },
+        {
+          "rank": 309,
+          "tag": "mutation"
+        },
+        {
+          "rank": 310,
+          "tag": "mutation"
+        },
+        {
+          "rank": 311,
+          "tag": "mutation"
+        },
+        {
+          "rank": 312,
+          "tag": "mutation"
+        },
+        {
+          "rank": 313,
+          "tag": "mutation"
+        },
+        {
+          "rank": 314,
+          "tag": "mutation"
+        },
+        {
+          "rank": 315,
+          "tag": "mutation"
+        },
+        {
+          "rank": 316,
+          "tag": "mutation"
+        },
+        {
+          "rank": 317,
+          "tag": "mutation"
+        },
+        {
+          "rank": 318,
+          "tag": "mutation"
+        },
+        {
+          "rank": 319,
+          "tag": "mutation"
+        },
+        {
+          "rank": 320,
+          "tag": "mutation"
+        },
+        {
+          "rank": 321,
+          "tag": "mutation"
+        },
+        {
+          "rank": 322,
+          "tag": "mutation"
+        },
+        {
+          "rank": 323,
+          "tag": "mutation"
+        },
+        {
+          "rank": 324,
+          "tag": "mutation"
+        },
+        {
+          "rank": 325,
+          "tag": "mutation"
+        },
+        {
+          "rank": 326,
+          "tag": "mutation"
+        },
+        {
+          "rank": 327,
+          "tag": "mutation"
+        },
+        {
+          "rank": 328,
+          "tag": "mutation"
+        },
+        {
+          "rank": 329,
+          "tag": "mutation"
+        },
+        {
+          "rank": 330,
+          "tag": "mutation"
+        },
+        {
+          "rank": 331,
+          "tag": "mutation"
+        },
+        {
+          "rank": 332,
+          "tag": "mutation"
+        },
+        {
+          "rank": 333,
+          "tag": "mutation"
+        },
+        {
+          "rank": 334,
+          "tag": "mutation"
+        },
+        {
+          "rank": 335,
+          "tag": "mutation"
+        },
+        {
+          "rank": 336,
+          "tag": "mutation"
+        },
+        {
+          "rank": 337,
+          "tag": "mutation"
+        },
+        {
+          "rank": 338,
+          "tag": "mutation"
+        },
+        {
+          "rank": 339,
+          "tag": "mutation"
+        },
+        {
+          "rank": 340,
+          "tag": "mutation"
+        },
+        {
+          "rank": 341,
+          "tag": "mutation"
+        },
+        {
+          "rank": 342,
+          "tag": "mutation"
+        },
+        {
+          "rank": 343,
+          "tag": "mutation"
+        },
+        {
+          "rank": 344,
+          "tag": "mutation"
+        }
+      ],
+      "selectedCounts": {
+        "mutation": 120
+      }
+    },
+    {
+      "mode": "union",
+      "N": 280,
+      "counts": {
+        "seed": 224,
+        "prior-mutation": 56
+      },
+      "selected": [
+        {
+          "rank": 225,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 226,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 227,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 228,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 229,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 230,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 231,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 232,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 233,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 234,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 235,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 236,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 237,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 238,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 239,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 240,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 241,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 242,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 243,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 244,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 245,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 246,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 247,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 248,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 249,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 250,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 251,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 252,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 253,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 254,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 255,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 256,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 257,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 258,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 259,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 260,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 261,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 262,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 263,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 264,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 265,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 266,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 267,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 268,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 269,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 270,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 271,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 272,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 273,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 274,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 275,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 276,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 277,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 278,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 279,
+          "tag": "prior-mutation"
+        },
+        {
+          "rank": 280,
+          "tag": "prior-mutation"
+        }
+      ],
+      "selectedCounts": {
+        "prior-mutation": 56
+      }
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "repo": "jjoshua2/open-problems",
+  "instance": "Atom/Li_q0_s1_none",
+  "status": "FULL PASS",
+  "sourceCommit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "files": [
+    {
+      "path": "verify.js",
+      "sha": "4c12da6d8a01cfe4866d1b19d6429faaa43f4af4",
+      "chars": 3836,
+      "verifiedReadback": true
+    },
+    {
+      "path": "inputs.json",
+      "sha": "795739f4be2384c9f8034a7da3f931212d4c7f51",
+      "chars": 193740,
+      "verifiedReadback": true
+    },
+    {
+      "path": "rows.json",
+      "sha": "97e01b4a59ab8b5705becc19f8d642565f8c49a5",
+      "chars": 5876,
+      "verifiedReadback": true
+    },
+    {
+      "path": "proposal.js",
+      "sha": "936926c2c16e45e57384bd7dfdbf8598904a5418",
+      "chars": 8172,
+      "verifiedReadback": true
+    },
+    {
+      "path": "proposal-cusp.json",
+      "sha": "38afa05a1d11576e87452936349ec33d634a15a1",
+      "chars": 305543,
+      "verifiedReadback": true
+    },
+    {
+      "path": "proposal-mutation.json",
+      "sha": "a8d81d4bdcaa19e9f689a8a8ab336c999d520c72",
+      "chars": 307798,
+      "verifiedReadback": true
+    },
+    {
+      "path": "selected-rank-one.json",
+      "sha": "08c9a6f1c8de359092a46c50f6031044c9057986",
+      "chars": 6853,
+      "verifiedReadback": true
+    },
+    {
+      "path": "actual-Li.source.json",
+      "sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+      "chars": 13497,
+      "verifiedReadback": true
+    },
+    {
+      "path": "prior-164-inputs.json",
+      "sha": "511622ae98285801a934d18620b2f0988969f21e",
+      "chars": 117008,
+      "verifiedReadback": true
+    },
+    {
+      "path": "prior-164-rows.json",
+      "sha": "573025433acdc610f09c34f045cf61ec741f7eb0",
+      "chars": 4992,
+      "verifiedReadback": true
+    },
+    {
+      "path": "prior-164-AUTHOR.md",
+      "sha": "b1b9489eb4de276504ea0ae9496b8c9d4dd2a683",
+      "chars": 5775,
+      "verifiedReadback": true
+    },
+    {
+      "path": "prior-164-INDEPENDENT.md",
+      "sha": "40d59872388aa563646b99e4931a4ed72ff20752",
+      "chars": 7222,
+      "verifiedReadback": true
+    },
+    {
+      "path": "prior-164-manifest.json",
+      "sha": "fefbd1bf0c009574e6aff044df69af38b02281fa",
+      "chars": 3073,
+      "verifiedReadback": true
+    },
+    {
+      "path": "prior-lower.csv",
+      "sha": "1e6631be22d315ddfe30721e4a3deee3a28bceb3",
+      "chars": 808554,
+      "verifiedReadback": true
+    },
+    {
+      "path": "AUTHOR.md",
+      "sha": "eaffa31299386b1a6e796d5288e488a446d21120",
+      "chars": 5740,
+      "verifiedReadback": true
+    },
+    {
+      "path": "author-manifest.json",
+      "sha": "cc0ed6d8d847ae4843032b045074fac65ddf3195",
+      "chars": 1238,
+      "verifiedReadback": true
+    },
+    {
+      "path": "independent/README.md",
+      "sha": "2d26383161dd2594815cc277b2331b6242520190",
+      "chars": 5427,
+      "verifiedReadback": true
+    },
+    {
+      "path": "independent/independent.js",
+      "sha": "eff79d1de55cf50ab18182e8ec1598fd1e019f1c",
+      "chars": 8442,
+      "verifiedReadback": true
+    },
+    {
+      "path": "independent/rows.json",
+      "sha": "670d96b9b78ab3ba0d51cd88a880a23dbbadc334",
+      "chars": 7264,
+      "verifiedReadback": true
+    }
+  ],
+  "reproduce": {
+    "author": "node verify.js inputs.json",
+    "independent": "node independent/independent.js inputs.json prior-164-inputs.json rows.json proposal-cusp.json proposal-mutation.json selected-rank-one.json"
+  },
+  "results": {
+    "U": "-7.477575825472",
+    "trueGain": [
+      ".000501293712",
+      ".000501293713"
+    ],
+    "primary": "pass",
+    "stretch": "nonwin",
+    "matchedDifference224": [
+      ".000049858547",
+      ".000049858548"
+    ],
+    "scope": "Explicit upper, no ground spin, lower or MC-band agreement."
+  }
+}

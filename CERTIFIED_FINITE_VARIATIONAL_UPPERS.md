@@ -1076,3 +1076,11 @@ Actual HEG3D/sc_14_P_7_7_2, balanced7+7 cubic Γ periodic continuum, same indepe
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | HEG3D/sc_14_P_7_7_2 | −9997698573/3500000000000 Ha/e | −.039990794292 Ha total | Retuned signed continuum CI transfer |
+
+## Li344 exact residual descendant refinement (December 27)
+
+Actual neutral all-electron Atom/Li_q0_s1_none, exact antisymmetric three-electron ECG. Hybrid U−7.477899899336 Ha, true gain [.000324073863,.000324073864] over rank224 primary .0002 passes. Equal-budget mutation344−7.477863089192 also passes, hybrid gain [.000036810143,.000036810144] over matched control; union280−7.477670566453 primary nonwin. Both 10308 accepted proposals; 56 unique prior donors, 7255 structured keys, only3 literal donor selected (31 pair,58 nuclear,28 generic), no isolated causal donor advantage. Independent exact 12 trial enclosures,89 rank-one witnesses,632080 signed wedge uses,212074 unique primitives, exact resumed rank274 prefix and pool regenerated. Nominal VMC−7.47807±.00003 remains .000170100664 Ha stronger (~5.67σ), within2σ stretch fails. Prior L unchanged, no actual ground-spin/cusp/phase. [Independent FULL PASS](research/certified-Li-344-residual-descendant-refinement/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Li_q0_s1_none | −7.477899899336 Ha | −7.477899899336 | Exact three-electron ECG residual-descendant trial |

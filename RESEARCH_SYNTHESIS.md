@@ -2950,3 +2950,7 @@ Actual H2 R=7/5 bohr, fixed1+1 M0 full continuum, nuclear+5/7 once, prior E0∈[
 ## SC14 collective donor transfer to rs2: partial spin/odd constraints (December 27)
 
 [Actual rs2 peer proof](research/certified-SC14-rs2-retuned-upper-spin-parity/independent/INDEPENDENT_AUDIT.md): retuning same rs.6 support lowers U by at least .106588273091 total; donor positivity excludes S≥6 and S≥5 odd. [Balanced odd collective](research/certified-SC14-rs2-retuned-upper-spin-parity/odd-independent/INDEPENDENT_AUDIT.md) repairs simple floor−.78 to−.76, but misses material .1 and global threshold; guard failure at common full even/odd sector shows density transfer limits. No singlet or phase claim, stronger nominal FCIQMC retained.
+
+## Li344 residual continuation and matched control (December 27)
+
+[Exact Li peer](research/certified-Li-344-residual-descendant-refinement/independent/INDEPENDENT_AUDIT.md): hybrid primary gain≥.000324073863, matched mutation also passes, only .000036810143 advantage. Literal union nonwin, three chosen donors not causal proof; independent exact resume/pool receipts. Remaining nominal gap ~5.67 printed σ, 2σ stretch fails. Preserve accuracy-first continuation and comparison to strong baseline.
