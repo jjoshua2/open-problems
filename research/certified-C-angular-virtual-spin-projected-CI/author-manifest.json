@@ -1,0 +1,42 @@
+{
+  "status": "AUTHOR exact PASS primary .03, nominal stretch nonwin, pure S1 transfer Mz0/Mz1",
+  "instance": [
+    "Atom/C_q0_s0_none",
+    "Atom/C_q0_s2_none"
+  ],
+  "files": {
+    "model.js": "ae4cdf3a812d9b0e6829d241f496c3a3c012bb03",
+    "proposal.js": "d4e6fa6335ce2ce2b49179c7f8839a507ad42167",
+    "exact-CI.js": "99b3e5bc9f29625b42b49b3123771efb4a247d03",
+    "prior-seed.json": "2494a720bf8fcdb7520ddd8886c67416d757f483",
+    "seed-screen.json": "9ea10c34c04d241c9b41ad0aec5d204d03e153ad",
+    "virtual-screen.json": "0908ba40ef2e3a456f7c86117ab9a819ea568ad4",
+    "base-rows.json": "b705388fa742e1412a902b4b9b0c3a7a69a5414c",
+    "transferSingle.json": "db05452b33e52cc302c7cb39e4be486797b77a56",
+    "priorAnchor.json": "bea6ccb6b7821180d9a4ddaeca67ed6cb29f7440",
+    "priorSP.json": "16d2781dfbe971f3dd2b7867e0757e026935db3e",
+    "priorD.json": "21ad5c0deede7870947478c0bffcb668485d371f",
+    "transferAnchor.json": "07f3452f38a2be5585f2b80650550ae8271df044",
+    "transferMinimal.json": "ed98e37bf9644b070bb13dde34386a3eb6bc0e22",
+    "transferSPbase.json": "5cd52afc506c10d4dafc42ab7c3b8880d85f4036",
+    "transferDbase.json": "f38110fd2a081ba013560ec607ecb1a9668d1379",
+    "transferSPtuned.json": "dc7530e35286c11452183a644c78cd8f13e65e42",
+    "transferDtuned.json": "973ee8eddb96e3c1d3f225f494568a226dc8a44f",
+    "source-Mz0.json": "bc028efd7fa619def6b9ab50753871f9b0e30a92",
+    "source-Mz1.json": "036532dba6774a629054bb2096428c24d860a43b",
+    "prior-C-trial.json": "19ec45fb5eec066c5cdc6151d6b0672d7fb0bb1f",
+    "prior-C-author.json": "98ff2f5c37f92f5cc359f4ac3ccdb00b8e54d868",
+    "prior-C-peer.md": "87e1570257d41096d18dd5237887e5ad0ee12833",
+    "prior-upper-ledger.md": "853698bdbfaa4506c03fbfb3d99d79c474f9e0c4",
+    "B-author.json": "67e6d8c7043929a4b308bd368ec3e2c5160fa248",
+    "B-peer.json": "dc866eb7c96c9b1ff09c42ad72dd8cb5daae6365",
+    "spin.js": "b75726780b271b784abb252c0948712269bd3b0f",
+    "spin-proof.json": "2be740bc32850a23d4199a123cfa2f484fcca8c8",
+    "spinProjected.json": "703120f58c008d1ae2b6399f15aac77fe875b059",
+    "spinLowered.json": "8757e30d213452f7a241875c025ad0de28541073",
+    "verify.js": "205175e9faecdbc11c2221034f41e8209d6f85b8",
+    "rows.json": "72c1c2ded2ff19cd50616b1a484710076bd1704b",
+    "comparisons.json": "f6c86fa192868325924e386997ac74b9c09bb543",
+    "AUTHOR.md": "b1f92d8d10b90cd58690a4c917da338604dc8ebc"
+  }
+}

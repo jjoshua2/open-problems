@@ -1,0 +1,74 @@
+[
+  {
+    "a": "priorAnchor",
+    "b": "transferSingle-S1",
+    "gain": [
+      "235145060176",
+      "235145060177"
+    ]
+  },
+  {
+    "a": "priorAnchor",
+    "b": "transferAnchor",
+    "gain": [
+      "149987666339",
+      "149987666340"
+    ]
+  },
+  {
+    "a": "priorSP",
+    "b": "priorD",
+    "gain": [
+      "53631713830",
+      "53631713831"
+    ]
+  },
+  {
+    "a": "transferSPtuned",
+    "b": "transferDtuned",
+    "gain": [
+      "44814945806",
+      "44814945807"
+    ]
+  },
+  {
+    "a": "transferDbase",
+    "b": "transferDtuned",
+    "gain": [
+      "4955076986",
+      "4955076987"
+    ]
+  },
+  {
+    "a": "priorD",
+    "b": "transferDtuned",
+    "gain": [
+      "104954215502",
+      "104954215503"
+    ]
+  },
+  {
+    "a": "transferDtuned",
+    "b": "transferSingle-S1",
+    "gain": [
+      "4329443698",
+      "4329443699"
+    ]
+  },
+  {
+    "a": "transferAnchor",
+    "b": "transferMinimal",
+    "gain": [
+      "17135202478",
+      "17135202479"
+    ]
+  },
+  {
+    "a": "transferSingle",
+    "b": "transferSingle-S1",
+    "gain": [
+      "0",
+      "1"
+    ]
+  }
+]

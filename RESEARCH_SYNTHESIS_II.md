@@ -97,3 +97,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## Six-hub edge-centered honeycomb cover: held-out large finite energy transfer (December 27)
 
 [Independent FULL PASS](research/certified-ECH-19spin-six-hub-weighted-cover/independent/INDEPENDENT_AUDIT.md): new 19-spin double-extended star weighted positive row proof improves three actual N80/180/320 lattices by .000565103 J/site over 5-hub, above material .0005 target. Uniform fails, transferred prior weights near gate, 10 bounded gradient steps yield fixed exact weight vector. Independent complete 92378-row quotient and alternate ordered embedding cover; L2 all alias, not eligible. Nominal energy bands still stronger; no TDL extrapolation or phase claim.
+
+## Strong held-out transfer B angular virtuals and multizeta seed to neutral C (December 27)
+
+[Independent FULL PASS](research/certified-C-angular-virtual-spin-projected-CI/independent/INDEPENDENT_AUDIT.md): new exact U−37.764670832505, improves prior .235145060176 Ha, >.03 gate. Matched same tuned D vs SP gain .044814945806, transferred radial (D−37.760341388807 vs prior-radial D−37.655387173304) major additional benefit, bounded core-hole adds .004329443698. Literal exact S1 projection/lowering proves both sectors admissible. Existing signed core penalties now yield global d floor .736148518444 vs .715246735318; shows energy improvement feeds physical constraints, not actual occupation change. Nominal VMC still .08 Ha stronger; no ground spin or phase.

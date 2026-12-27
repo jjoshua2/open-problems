@@ -1190,3 +1190,12 @@ Actual all-electron Be fixed2+2, exact prior generic354 U−14.662551765511. Pre
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Be_q0_s0_none | −14.664267495756 Ha | −14.664267495756 | Exact conventional residual ECG rank474 |
+
+## Neutral C transferred angular virtual CI and exact S1 spin projection (December 27)
+
+Actual neutral all-electron carbon, fixed4+2 and3+3. Transfer B multizeta seed via prereg 9 radial screens/25 virtual grid proposals. 14-spatial matched same tuned SP56 U−37.715526443001 and D471 U−37.760341388807, true d support increment [.044814945806,.044814945807]; original radial tuned D−37.655387173304, transferred bare determinant−37.679513438668. One-core-hole4447 exact improvement [.004329443698,.004329443699]. Exact S1 projection A=S−S+, polynomial A²−14A+40, independent S+ annihilation, S+S−=2q, lowered norm×2 and literal direct 5940-word Mz0 Rayleigh matches. **U−37.764670832505 Ha** both fixed species, true gain [.235145060176,.235145060177] vs prior −37.529525772329, material .03 PASS. Independent 75-digit alternate integrals 22680 comparisons, 12 trial/940677 signed terms and explicit CAR ladder. Nominal VMC remains stronger .080109167495/.080140167495, no ground spin, L or MC agreement. [Independent FULL PASS](research/certified-C-angular-virtual-spin-projected-CI/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/C_q0_s0_none | −37.764670832505 Ha | −37.764670832505 | Exact S1 projected and spin-lowered angular/virtual CI |
+| Atom/C_q0_s2_none | −37.764670832505 Ha | −37.764670832505 | Exact S1 projected angular/virtual CI |
