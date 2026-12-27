@@ -1,0 +1,12 @@
+sq-10x10-1 100 sites 200 parameters {'start': '../runs/pair1_stripe.npz', 'sup': '2x1', 'bc': '-1,-1', 'stripe': '1', 'stag': '0.3', 'steps': '100', 'S': '2000', 'seed': '2'}
+  step 10: E/N -0.66311  var/N 0.0468  acc 0.030  3 s
+  step 20: E/N -0.67859  var/N 0.0391  acc 0.038  5 s
+  step 30: E/N -0.67924  var/N 0.0387  acc 0.040  8 s
+  step 40: E/N -0.67964  var/N 0.0428  acc 0.037  11 s
+  step 50: E/N -0.67939  var/N 0.0369  acc 0.039  13 s
+  step 60: E/N -0.67959  var/N 0.0380  acc 0.038  16 s
+  step 70: E/N -0.67961  var/N 0.0432  acc 0.040  19 s
+  step 80: E/N -0.67974  var/N 0.0424  acc 0.040  22 s
+  step 90: E/N -0.68032  var/N 0.0411  acc 0.038  25 s
+  step 100: E/N -0.67996  var/N 0.0366  acc 0.039  28 s
+measured E/N -0.680366(0.000436) var/N 0.0479
