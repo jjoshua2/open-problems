@@ -8032,3 +8032,20 @@ Actual N18 rs=.1 square Γ periodic fixed9+9 full continuum, active L721.29. Sam
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | HEG2D/square_18_P_9_9_0.1 | 72149/1800 Ha/e | 72149/100 | HEG2D-N18-SIGNED-K28-SCHUR | ready; original full continuum lower, independently exact signed Gram and H1 tail audited |
+
+## Planar N42 rs.1 scalar full continuum Schur lower
+
+Actual square42 Γ P21+21 rs=.1 full continuum neutral planar 1/r. Unique closed shell P K136, Q≥139 all momenta, nonzero children≥142. Exact same geometry rs.5 donor L8.88993, rs1 control L−18.330144, rs5 exact−23261343/2968750. Dynamic861 occupied pairs explicit and analytic tails; literal227496 nonzero children/1132 zeros, weighted H1 form not HP L². Both .5/1 small gate pass, only .5 material20% gate; rs5 Q insufficient. Exact L1707.99 total=56933/1400 Ha/e vs1680.379092 gain27.610908. Selected Qfloor1707.997759900825, next1708 fails scoped. Conservative directed same-state HF U1777.051892005316 total first dedicated (independent tighter1777.051892004844194 enclosed, author conservative used). Nominal FN-DMC1771.14±.42 stronger, not MC agreement; no phase/TDL. [Independent FULL PASS](research/certified-heg2d-n42-density-transferred-scalar-schur/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_42_P_21_21_0.1 | 56933/1400 Ha/e | 170799/100 | HEG2D-CLOSED-SHELL-DILATED-SCHUR | ready; original full continuum lower, independent exact H1 form and scalar finite/infinite tail audited (historical predecessor) |
+
+
+## Planar N42 rs.1 expanded complete K139 full continuum Schur lower
+
+Same actual and donor rs=.5 L8.88993; complete P K≤139, one HF K136 plus64 singles K139, no137/138, P65/25 momenta, all D4 sectors, Q≥140, global floor1719.965731914500. Five representative signed literal finite cross Gram and absolute row/tail trace (861 dynamic both tail parts), R10/R8 separated sectors; full H1 weighted form, no physical truncation or P0 assumption. Both gate1708.99 and selected1719.96 all5 rows independently exact, P0 min43.564920986869, next1719.97 Q insufficient. L1719.96 total=14333/350 Ha/e, +11.97 vs scalar1707.99 (>1 gate), +39.580908 vs old1680.379092, 18.95% remaining nominal gap shrink below alternate20%; same HF U1777.051892005316. FN-DMC nominal1771.14±.42 remains51.18 above L, no MC agreement, phase/TDL/new U. Scalar predecessor and all controls preserved. [Independent FULL PASS](research/certified-heg2d-n42-expanded-k139-schur/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_42_P_21_21_0.1 | 14333/350 Ha/e | 42999/25 | HEG2D-EXPANDED-DILATED-SCHUR | ready; original full continuum lower, independent exact H1 form and complete K139 cross-Gram audited  |

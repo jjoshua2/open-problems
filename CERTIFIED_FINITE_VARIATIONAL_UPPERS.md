@@ -541,3 +541,11 @@ Actual HeH+ R=1829/1250 bohr full continuum, fixed opposite1+1 species, He at0/H
 |---|---:|---:|---|---|---|
 | Molecule/HHe-R1.4632_q1_s0_none historical | -2926270630543/2000000000000 Ha/e | -2926270630543/1000000000000 total | Prior 24 correlated Gaussian full continuum Rayleigh | Historical exact, not previously dedicated | [Prior exact proof](research/certified-two-electron-molecular-pair-avoidance/INDEPENDENT_AUDIT.md) |
 | Molecule/HHe-R1.4632_q1_s0_none | -2967931467916/2000000000000 Ha/e | -2967931467916/1000000000000 total | New 48 correlated Gaussian full continuum exact directed Rayleigh | Strict prior improvement; nominal JC stronger | [Independent FULL PASS](research/certified-HHe-R1.4632-richer-continuum-Gaussian-upper/independent/README.md) |
+
+## N42 planar rs.1 directed bare HF calibration
+
+Actual square42 Γ P21+21 rs=.1 full continuum neutral planar 1/r. Unique closed shell P K136, Q≥139 all momenta, nonzero children≥142. Exact same geometry rs.5 donor L8.88993, rs1 control L−18.330144, rs5 exact−23261343/2968750. Dynamic861 occupied pairs explicit and analytic tails; literal227496 nonzero children/1132 zeros, weighted H1 form not HP L². Both .5/1 small gate pass, only .5 material20% gate; rs5 Q insufficient. Exact L1707.99 total=56933/1400 Ha/e vs1680.379092 gain27.610908. Selected Qfloor1707.997759900825, next1708 fails scoped. Conservative directed same-state HF U1777.051892005316 total first dedicated (independent tighter1777.051892004844194 enclosed, author conservative used). Nominal FN-DMC1771.14±.42 stronger, not MC agreement; no phase/TDL. [Independent FULL PASS](research/certified-heg2d-n42-density-transferred-scalar-schur/independent/README.md). No new upper from expanded proof.
+
+| Instance | Physical upper | QMBL storage total upper | Method | Comparison | Proof |
+|---|---:|---:|---|---|---|
+| HEG2D/square_42_P_21_21_0.1 | 1777051892005316/42000000000000 Ha/e | 1777.051892005316 Ha total | Directed exact bare plane-wave HF | First dedicated U; nominal stronger | [Independent proof](research/certified-heg2d-n42-density-transferred-scalar-schur/independent/README.md) |

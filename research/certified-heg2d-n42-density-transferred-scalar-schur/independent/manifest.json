@@ -1,0 +1,31 @@
+{
+  "title": "Independent exact planar N42 scalar Schur",
+  "commit": "0814a374d92de10f26261f5635e7d0016e5d390a",
+  "tree": "f4b6494222f2965e67c1ccbe49f1b8f62820feca",
+  "files": [
+    {
+      "path": "research/certified-heg2d-n42-density-transferred-scalar-schur/independent/README.md",
+      "sha": "a33eceedb901a736e7072a4ca28812d5bb4d6878",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-heg2d-n42-density-transferred-scalar-schur/independent/checker.js",
+      "sha": "c4cd71bb7ac50e8da22b171ef1a8fbc1c5c3f533",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-heg2d-n42-density-transferred-scalar-schur/independent/rows.json",
+      "sha": "b56ecf7e6f05580c3e9fc2b2aa4630cd5aa92409",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-heg2d-n42-density-transferred-scalar-schur/independent/source.json",
+      "sha": "4aa5908e73a264a803d8874aaf011cfedb2eb06a",
+      "mode": "100644",
+      "type": "blob"
+    }
+  ]
+}
