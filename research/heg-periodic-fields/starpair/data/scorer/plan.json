@@ -1,0 +1,43 @@
+{
+  "seeds": [
+    520230101,
+    520230102
+  ],
+  "instance_id": "HEG3D/sc_14_P_7_7_30",
+  "inputs": [
+    "--state",
+    "jax:starpair/state14.py:build",
+    "--params",
+    "shells/star14_30.npz",
+    "--chunk-size",
+    "16"
+  ],
+  "provenance": {
+    "instance_sha256": "47c3753f3bc23976f42537420aad8a53a8b9d42c7f7cbbb8f3e6e39ad460f958",
+    "verifier_sha256": "5b4c9567948585cd50097d771b58386a4c2242844010d910bfd62d0afa63c72a",
+    "verifier_commit": "93bfcc4760c29f6d48468a032815febfd22f6ccd",
+    "dependencies": {
+      "python": "3.13.15",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": "3.16.0"
+    },
+    "framework": "jax",
+    "entry_point": "build",
+    "state_file_sha256": "ec743919579babc92a1b9f5bbbfa05ba5102944615cf3f930abfbe944085ed4a",
+    "checkpoint_sha256": "0777049c362fc3a17d795402c34f347e6fba4c6be3f38002aa9a1ff466db1fa0",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+  },
+  "instance_file": "starpair/data/sc_14_P_7_7_30.json",
+  "reference_file": "starpair/data/reference14.npz",
+  "reference_sha256": "1919ef847fb1dc127e41f91e3603dcf7117885b0fa628d19b106a06a251661b2",
+  "mode": "research",
+  "max_hours": 4
+}

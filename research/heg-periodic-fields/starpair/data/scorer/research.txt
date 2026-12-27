@@ -1,0 +1,26 @@
+[heg] HEG3D/sc_14_P_7_7_30: all-electron Gaussian Metropolis, 128 chains, 14 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 4.0 h; seed 520230101
+[heg] burn-in 2000 moves, step 2.394 bohr, 278.8 s
+Traceback (most recent call last):
+  File "/tmp/heg-cap-index/verifier/op_verify.py", line 533, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/tmp/heg-cap-index/verifier/op_verify.py", line 493, in main
+    card = ev(inst, model, variables, seed=a.seed, max_hours=a.max_hours,
+              min_samples=a.min_samples, state_id=str(pathlib.Path(a.params or a.state)), second=a.second,
+              chunk=a.chunk_size or 64,    # (v1.14.2) --chunk-size bounds the local-energy batches here too
+              **({"refresh_burnin": True} if a.heg_burnin_refresh else {}))
+  File "/tmp/heg-cap-index/verifier/qrec_verify/continuum.py", line 793, in evaluate
+    ser = collect(model, variables, cell, seed=seed, n_chains=cfg["n_chains"], n_burn=cfg["n_burn"],
+                  thin=cfg["thin"], block=cfg["block"], min_samples=budget, max_seconds=max_hours * 3600,
+                  method=method, target_acc=cfg["target_acc"], log=log, moves=moves, chunk=chunk,
+                  burn_paths=cfg["burn_paths"], refresh_burnin=refresh_burnin)
+  File "/tmp/heg-cap-index/verifier/qrec_verify/continuum.py", line 734, in collect
+    e, tl, tg = eval_e(xs.reshape(-1, n * dim))
+                ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/heg-cap-index/verifier/qrec_verify/continuum.py", line 705, in eval_e
+    out = [tuple(np.asarray(a) for a in eloc(xs[i:i + chunk])) for i in range(0, len(xs), chunk)]
+           ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/heg-cap-index/verifier/qrec_verify/continuum.py", line 705, in <genexpr>
+    out = [tuple(np.asarray(a) for a in eloc(xs[i:i + chunk])) for i in range(0, len(xs), chunk)]
+                 ~~~~~~~~~~^^^
+KeyboardInterrupt

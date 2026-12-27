@@ -1,0 +1,5 @@
+# Reduced verifier run schedule
+
+After stopping the 65,536-draw research pair for time during its first leg, I used the tiered procedure in [VERIFICATION.md](https://github.com/jjoshua2/open-problems/blob/83200af54/VERIFICATION.md). I kept the [original inputs and seeds](plan.md) fixed. The 8,192-draw unchanged upstream screen took 67 minutes. All physics gates passed, but split R-hat 1.0849 failed. Increase the sampling and check an independent move set.
+
+As of 23:22 UTC on Dec 26 the unchanged upstream alternate run has finished 28,000 burn-in moves in 4,926 seconds. No score is available yet. Its declared budget is 49,152 samples, 4 hours. If the timer caps this job before that budget, run one fixed extension of **the same first stream** with the same seed 520230201 to 32,768 draws, allowing six hours on this CPU. This includes the original 8,192 as a prefix. Keep the shorter failure and the entire alternate run. Never average short with long or count them as independent. If any substantive physics gate fails, investigate first. Do not reroll. A qualified reduced score would remain a single local measurement, outside the full-pair column.

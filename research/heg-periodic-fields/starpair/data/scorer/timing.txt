@@ -1,0 +1,18 @@
+work/starpair/research.time
+	User time (seconds): 10781.13
+	System time (seconds): 208.16
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:13:19
+	Maximum resident set size (kbytes): 1831776
+	Exit status: 1
+work/starpair/reduced/time.txt
+	User time (seconds): 10583.28
+	System time (seconds): 206.13
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:07:14
+	Maximum resident set size (kbytes): 2540804
+	Exit status: 0
+work/starpair/second/time.txt
+	User time (seconds): 33623.49
+	System time (seconds): 277.81
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:10:00
+	Maximum resident set size (kbytes): 2737772
+	Exit status: 0
