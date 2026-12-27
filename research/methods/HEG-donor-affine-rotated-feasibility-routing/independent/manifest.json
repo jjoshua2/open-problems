@@ -1,0 +1,15 @@
+{
+  "author": "03a497d65064803872f9742885f6a3888e1c1eac",
+  "status": "independent PASS method-only",
+  "checker": "caf5f4546152ef664c6f2d8b8458ab9aa0a64184",
+  "readme": "c2fb2630b3f2aeb6db3042fffd5c3bf1279b7f4c",
+  "rows": "66cd91e5e93c262455df0c82f7a84c1663b4de4f",
+  "source": "2068b685cc2dcd6ce64030619638a356a12352cb",
+  "inputs": {
+    "source": "64f89c38c7840b675bba29105db1ea750d1599db",
+    "checker": "12ee381ebc9d615f17ee89f7ab1024f11c9c7c48",
+    "rows": "0d33f0689dda6ca457da9b0d09c330140bb0c1b5",
+    "README": "a3f00715224b1bd223327ace3ab8ec97b7d36ee3",
+    "disposition": "author screening, no lower claim; independent review required; selected donors only"
+  }
+}

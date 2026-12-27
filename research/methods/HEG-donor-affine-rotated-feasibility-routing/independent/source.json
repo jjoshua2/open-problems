@@ -1,0 +1,2933 @@
+{
+  "fresh": [
+    {
+      "id": "HEG2D/square_18_P_9_9_0.1",
+      "expected": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+      "sha": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 9,
+          "N_dn": 9,
+          "rs": 0.1,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": 722.52,
+            "sigma": 0.36,
+            "method": "ph-AFQMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": 722.34,
+            "sigma": 0.18,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_18_P_9_9_0.5",
+      "expected": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9",
+      "sha": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 9,
+          "N_dn": 9,
+          "rs": 0.5,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": 9.0126,
+            "sigma": 0.0036,
+            "method": "ph-AFQMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": 9.0216,
+            "sigma": 0.0036,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_18_P_9_9_1",
+      "expected": "92bb706e3759c0a8ea8c43cacee12f6b75795a92",
+      "sha": "92bb706e3759c0a8ea8c43cacee12f6b75795a92",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 9,
+          "N_dn": 9,
+          "rs": 1,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -4.6116,
+            "sigma": 0.0018,
+            "method": "ph-AFQMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": -4.644,
+            "sigma": 0.0018,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_0.1",
+      "expected": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+      "sha": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 13,
+          "N_dn": 13,
+          "rs": 0.1,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": 1191.32,
+            "sigma": 0.26,
+            "method": "ph-AFQMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": 1191.06,
+            "sigma": 0.26,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_0.5",
+      "expected": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+      "sha": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 13,
+          "N_dn": 13,
+          "rs": 0.5,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": 19.136,
+            "sigma": 0.0052,
+            "method": "ph-AFQMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": 19.0476,
+            "sigma": 0.0208,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_1",
+      "expected": "df2c31e05d4915ee3729e5b9c10d43edb33ce3a0",
+      "sha": "df2c31e05d4915ee3729e5b9c10d43edb33ce3a0",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 13,
+          "N_dn": 13,
+          "rs": 1,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -4.81,
+            "sigma": 0.013,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -5.0986,
+            "sigma": 0.0026,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": -4.9946,
+            "sigma": 0.0026,
+            "method": "ph-AFQMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": -4.8022,
+            "sigma": 0.0052,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -4.797,
+            "sigma": 0.0065,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -4.9959,
+            "sigma": 0.0065,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -5.044,
+            "sigma": 0.0169,
+            "method": "VMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": -5.083,
+            "sigma": 0.0156,
+            "method": "VMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": -5.09793492,
+            "sigma": 0.000299,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_0.1",
+      "expected": "b6c7e08cbbee52124dca78e393c2152e0f5cc7b4",
+      "sha": "b6c7e08cbbee52124dca78e393c2152e0f5cc7b4",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 21,
+          "N_dn": 21,
+          "rs": 0.1,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": 1771.56,
+            "sigma": 0.42,
+            "method": "ph-AFQMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": 1771.14,
+            "sigma": 0.42,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_0.5",
+      "expected": "d9b0e18bfefd6558d8e0bc9a55dffcef4bb002dd",
+      "sha": "d9b0e18bfefd6558d8e0bc9a55dffcef4bb002dd",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 21,
+          "N_dn": 21,
+          "rs": 0.5,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": 25.2084,
+            "sigma": 0.0042,
+            "method": "ph-AFQMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": 24.8724,
+            "sigma": 0.0378,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_1",
+      "expected": "8e8869f48ba7bfc80a562cbcf36b4d395190ff6a",
+      "sha": "8e8869f48ba7bfc80a562cbcf36b4d395190ff6a",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 21,
+          "N_dn": 21,
+          "rs": 1,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -9.3471,
+            "sigma": 0.0147,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -9.5886,
+            "sigma": 0.0042,
+            "method": "ph-AFQMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": -9.6978,
+            "sigma": 0.0084,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": -9.3009,
+            "sigma": 0.0063,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -9.68563764,
+            "sigma": 0.0004834158,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_0.1",
+      "expected": null,
+      "sha": null,
+      "absent": true,
+      "actual": null
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_0.5",
+      "expected": null,
+      "sha": null,
+      "absent": true,
+      "actual": null
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_1",
+      "expected": "2a2484eb7fcecdb57d68cf96199edb127533cb25",
+      "sha": "2a2484eb7fcecdb57d68cf96199edb127533cb25",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 29,
+          "N_dn": 29,
+          "rs": 1,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -11.3245,
+            "sigma": 0.0087,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -11.8668,
+            "sigma": 0.0174,
+            "method": "FN-GFMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": -11.2491,
+            "sigma": 0.0058,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -11.2926,
+            "sigma": 0.0145,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -11.6696,
+            "sigma": 0.0145,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -11.6841,
+            "sigma": 0.0145,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -11.7247,
+            "sigma": 0.0145,
+            "method": "FN-GFMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": -11.8523,
+            "sigma": 0.0058,
+            "method": "FN-GFMC",
+            "bound_type": "projected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_34_P_17_17_0.1",
+      "expected": null,
+      "sha": null,
+      "absent": true,
+      "actual": null
+    },
+    {
+      "id": "HEG2D/square_34_P_17_17_0.5",
+      "expected": null,
+      "sha": null,
+      "absent": true,
+      "actual": null
+    },
+    {
+      "id": "HEG2D/square_34_P_17_17_1",
+      "expected": null,
+      "sha": null,
+      "absent": true,
+      "actual": null
+    },
+    {
+      "id": "HEG2D/square_74_P_37_37_0.1",
+      "expected": null,
+      "sha": null,
+      "absent": true,
+      "actual": null
+    },
+    {
+      "id": "HEG2D/square_74_P_37_37_0.5",
+      "expected": null,
+      "sha": null,
+      "absent": true,
+      "actual": null
+    },
+    {
+      "id": "HEG2D/square_74_P_37_37_1",
+      "expected": "cebe3a2786820a3826c005e5c50a41e151626313",
+      "sha": "cebe3a2786820a3826c005e5c50a41e151626313",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 37,
+          "N_dn": 37,
+          "rs": 1,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -15.3772,
+            "sigma": 0.0296,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -15.318,
+            "sigma": 0.0111,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_0.1",
+      "expected": "b0954f254e7a557ed473c7134f29aceeba9357fe",
+      "sha": "b0954f254e7a557ed473c7134f29aceeba9357fe",
+      "absent": false,
+      "actual": {
+        "model": "HEG3D",
+        "lattice": "sc",
+        "boundary": "P",
+        "params": {
+          "N_up": 7,
+          "N_dn": 7,
+          "rs": 0.1,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": 1496.6011194,
+            "sigma": 0.0001,
+            "method": "CCSD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 1496.5991194,
+            "sigma": 0.000196,
+            "method": "CCSDT",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 1496.63801941,
+            "sigma": null,
+            "method": "lmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 1496.60601941,
+            "sigma": null,
+            "method": "mCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 1496.6020194,
+            "sigma": null,
+            "method": "CCD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 1496.58701941,
+            "sigma": null,
+            "method": "rmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 1496.56601941,
+            "sigma": null,
+            "method": "rxmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 1496.6070194,
+            "sigma": null,
+            "method": "dRPA + SOSEX",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 1496.27001941,
+            "sigma": null,
+            "method": "dRPA",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 1496.6300194,
+            "sigma": null,
+            "method": "dRPA + SOSEX",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 1496.30401941,
+            "sigma": null,
+            "method": "dRPA",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 1496.60210067,
+            "sigma": null,
+            "method": "CCD",
+            "bound_type": "projected"
+          },
+          {
+            "energy": 1497.01284124,
+            "sigma": 0.036534022,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_0.5",
+      "expected": "149a74c455ba3b2acbc3035bfc09d1c4c64f1eec",
+      "sha": "149a74c455ba3b2acbc3035bfc09d1c4c64f1eec",
+      "absent": false,
+      "actual": {
+        "model": "HEG3D",
+        "lattice": "sc",
+        "boundary": "P",
+        "params": {
+          "N_up": 7,
+          "N_dn": 7,
+          "rs": 0.5,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": 47.77892,
+            "sigma": null,
+            "method": "CCD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 47.77528,
+            "sigma": null,
+            "method": "DCD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 47.77612,
+            "sigma": null,
+            "method": "TC-CCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 47.77416,
+            "sigma": null,
+            "method": "TC-DCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 47.782276,
+            "sigma": 0.00001,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 47.780736,
+            "sigma": 0.00001,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": 47.779566,
+            "sigma": 0.00006,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 47.777576,
+            "sigma": 0.00006,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 47.780206,
+            "sigma": 0.00007,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 47.778896,
+            "sigma": 0.00006,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 47.771616,
+            "sigma": 0.0003,
+            "method": "FCIQMC",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 47.772616,
+            "sigma": 0.0007,
+            "method": "FCIQMC",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 47.793074,
+            "sigma": 9.94e-7,
+            "method": "MP2",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 47.778816,
+            "sigma": 0.0001,
+            "method": "CCSD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 47.772016,
+            "sigma": 0.000196,
+            "method": "CCSDT",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 47.775416,
+            "sigma": 0.0006,
+            "method": "ph-AFQMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": 47.780016,
+            "sigma": 0.0000602,
+            "method": "CCSD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 47.773946,
+            "sigma": 0.00007,
+            "method": "CCSDT",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 47.773866,
+            "sigma": 0.0000798,
+            "method": "CCSDTQ",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 47.773816,
+            "sigma": 0.0002,
+            "method": "CCSDTQ5",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 47.773846,
+            "sigma": 0.0000896,
+            "method": "FCIQMC",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 47.780036,
+            "sigma": 0.00007,
+            "method": "CCSD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 47.896516,
+            "sigma": null,
+            "method": "lmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 47.799516,
+            "sigma": null,
+            "method": "mCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 47.780516,
+            "sigma": null,
+            "method": "CCD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 47.717516,
+            "sigma": null,
+            "method": "rmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 47.610516,
+            "sigma": null,
+            "method": "rxmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 47.791516,
+            "sigma": null,
+            "method": "dRPA + SOSEX",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 47.482516,
+            "sigma": null,
+            "method": "dRPA",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 47.866516,
+            "sigma": null,
+            "method": "dRPA + SOSEX",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 47.599516,
+            "sigma": null,
+            "method": "dRPA",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 47.773716,
+            "sigma": 0.000196,
+            "method": "Transcorrelated FCIQMC",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 47.78067412438616,
+            "sigma": null,
+            "method": "CCD",
+            "bound_type": "projected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_1",
+      "expected": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+      "sha": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+      "absent": false,
+      "actual": {
+        "model": "HEG3D",
+        "lattice": "sc",
+        "boundary": "P",
+        "params": {
+          "N_up": 7,
+          "N_dn": 7,
+          "rs": 1,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": 7.965384,
+            "sigma": 0.000063,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 7.96551,
+            "sigma": 0.00007,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 7.96824,
+            "sigma": 0.00007,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 7.96565,
+            "sigma": 0.00007,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": 7.965538,
+            "sigma": 0.000084,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 7.96621,
+            "sigma": 0.00002,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 7.96622,
+            "sigma": 0.00006,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 7.96571,
+            "sigma": 0.00005,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 7.96570000001,
+            "sigma": 0.00007,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 7.96391,
+            "sigma": 0.00002,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 7.96391,
+            "sigma": 0.0000196,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 7.9765,
+            "sigma": null,
+            "method": "CCD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 7.96726,
+            "sigma": null,
+            "method": "DCD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 7.96474,
+            "sigma": null,
+            "method": "TC-CCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 7.96026,
+            "sigma": null,
+            "method": "TC-DCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 7.966076,
+            "sigma": 0.0001,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 7.966076,
+            "sigma": 0.0001,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": 7.965796,
+            "sigma": 0.00003,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 7.964656,
+            "sigma": 0.00003,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 7.966376,
+            "sigma": 0.00003,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 7.965896,
+            "sigma": 0.00003,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 7.958976,
+            "sigma": 0.0004,
+            "method": "FCIQMC",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 7.959876,
+            "sigma": 0.0004,
+            "method": "FCIQMC",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 7.992138,
+            "sigma": 0.00000196,
+            "method": "MP2",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 7.975976,
+            "sigma": 0.000294,
+            "method": "CCSD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 7.959776,
+            "sigma": 0.000294,
+            "method": "CCSDT",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 7.961676,
+            "sigma": 0.0008,
+            "method": "ph-AFQMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": 7.976976,
+            "sigma": 0.0000896,
+            "method": "CCSD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 7.960776,
+            "sigma": 0.000196,
+            "method": "CCSDT",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 7.960376,
+            "sigma": 0.000196,
+            "method": "CCSDTQ",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 7.960376,
+            "sigma": 0.0002,
+            "method": "CCSDTQ5",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 7.960176,
+            "sigma": 0.000196,
+            "method": "FCIQMC",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 8.128476,
+            "sigma": null,
+            "method": "lmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 8.007476,
+            "sigma": null,
+            "method": "mCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 7.977476,
+            "sigma": null,
+            "method": "CCD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 7.878476,
+            "sigma": null,
+            "method": "rmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 7.650476,
+            "sigma": null,
+            "method": "rxmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 7.982476,
+            "sigma": null,
+            "method": "dRPA + SOSEX",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 7.697476,
+            "sigma": null,
+            "method": "dRPA",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 8.085476,
+            "sigma": null,
+            "method": "dRPA + SOSEX",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 7.862476,
+            "sigma": null,
+            "method": "dRPA",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 7.960576,
+            "sigma": 0.000196,
+            "method": "Transcorrelated FCIQMC",
+            "bound_type": "approximate"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG3D/sc_38_P_19_19_0.1",
+      "expected": null,
+      "sha": null,
+      "absent": true,
+      "actual": null
+    },
+    {
+      "id": "HEG3D/sc_38_P_19_19_0.5",
+      "expected": "958e0778fb46340b4f68eed79a87c615bcf3fb39",
+      "sha": "958e0778fb46340b4f68eed79a87c615bcf3fb39",
+      "absent": false,
+      "actual": {
+        "model": "HEG3D",
+        "lattice": "sc",
+        "boundary": "P",
+        "params": {
+          "N_up": 19,
+          "N_dn": 19,
+          "rs": 0.5,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": 121.862739634,
+            "sigma": 0.001,
+            "method": "FCIQMC",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 121.906829933,
+            "sigma": null,
+            "method": "CCD",
+            "bound_type": "projected"
+          },
+          {
+            "energy": 121.95818344,
+            "sigma": 0.0053311758,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG3D/sc_38_P_19_19_1",
+      "expected": "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e",
+      "sha": "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e",
+      "absent": false,
+      "actual": {
+        "model": "HEG3D",
+        "lattice": "sc",
+        "boundary": "P",
+        "params": {
+          "N_up": 19,
+          "N_dn": 19,
+          "rs": 1,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": 19.9416301332,
+            "sigma": 0.001,
+            "method": "FCIQMC",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 19.98536204,
+            "sigma": 0.0015129738,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG3D/sc_54_P_27_27_0.1",
+      "expected": null,
+      "sha": null,
+      "absent": true,
+      "actual": null
+    },
+    {
+      "id": "HEG3D/sc_54_P_27_27_0.5",
+      "expected": "cb30c75bcb38f5a0353596738b0e998b9c04738a",
+      "sha": "cb30c75bcb38f5a0353596738b0e998b9c04738a",
+      "absent": false,
+      "actual": {
+        "model": "HEG3D",
+        "lattice": "sc",
+        "boundary": "P",
+        "params": {
+          "N_up": 27,
+          "N_dn": 27,
+          "rs": 0.5,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": 173.946204,
+            "sigma": 0.000108,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 173.8908,
+            "sigma": 0.0108,
+            "method": "FCIQMC",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 176.3586,
+            "sigma": 0.0378,
+            "method": "HF",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 174.0744,
+            "sigma": 0.0108,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 174.0123,
+            "sigma": 0.00486,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": 174.0582,
+            "sigma": 0.0108,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 173.95128,
+            "sigma": 0.00378,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 173.94048,
+            "sigma": 0.00216,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": 173.92266,
+            "sigma": null,
+            "method": "CCD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 173.90808,
+            "sigma": null,
+            "method": "DCD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 173.92158,
+            "sigma": null,
+            "method": "TC-CCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 173.91834,
+            "sigma": null,
+            "method": "TC-DCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 173.892790783,
+            "sigma": 0.007,
+            "method": "FCIQMC",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 173.92698,
+            "sigma": 0.00108,
+            "method": "ph-AFQMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": 174.289790783,
+            "sigma": null,
+            "method": "lmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 174.143790783,
+            "sigma": null,
+            "method": "lmrCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 173.933790783,
+            "sigma": null,
+            "method": "mCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 173.955790783,
+            "sigma": null,
+            "method": "CCD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 173.707790783,
+            "sigma": null,
+            "method": "rmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 173.442790783,
+            "sigma": null,
+            "method": "rxmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 173.902790783,
+            "sigma": 0.001026,
+            "method": "Transcorrelated FCIQMC",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 173.943193898,
+            "sigma": null,
+            "method": "CCD",
+            "bound_type": "projected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG3D/sc_54_P_27_27_1",
+      "expected": "43bea6682384b769de8256c0a2d05d6f93fb3bda",
+      "sha": "43bea6682384b769de8256c0a2d05d6f93fb3bda",
+      "absent": false,
+      "actual": {
+        "model": "HEG3D",
+        "lattice": "sc",
+        "boundary": "P",
+        "params": {
+          "N_up": 27,
+          "N_dn": 27,
+          "rs": 1,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": 28.60542,
+            "sigma": 0.00054,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 28.67076,
+            "sigma": 0.00108,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": 28.621026,
+            "sigma": 0.000054,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 28.62,
+            "sigma": 0.0162,
+            "method": "FCIQMC",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 30.7206,
+            "sigma": 0.0216,
+            "method": "HF",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 28.73394,
+            "sigma": 0.00378,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 28.66806,
+            "sigma": 0.00486,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": 28.7145,
+            "sigma": 0.00378,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 28.62486,
+            "sigma": 0.00162,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 28.61406,
+            "sigma": 0.00216,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": 28.8063,
+            "sigma": 0.0162,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 28.7901,
+            "sigma": 0.0135,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 28.6659,
+            "sigma": 0.0108,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 28.6551,
+            "sigma": 0.0108,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 28.6713,
+            "sigma": 0.0108,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": 28.6227,
+            "sigma": 0.0054,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": 28.65726,
+            "sigma": null,
+            "method": "CCD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 28.62054,
+            "sigma": null,
+            "method": "DCD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 28.61028,
+            "sigma": null,
+            "method": "TC-CCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 28.60272,
+            "sigma": null,
+            "method": "TC-DCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 28.6152153878,
+            "sigma": 0.003,
+            "method": "FCIQMC",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 28.60218,
+            "sigma": 0.00108,
+            "method": "ph-AFQMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": 29.1392153878,
+            "sigma": null,
+            "method": "lmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 28.9402153878,
+            "sigma": null,
+            "method": "lmrCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 28.6842153878,
+            "sigma": null,
+            "method": "mCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 28.6872153878,
+            "sigma": null,
+            "method": "CCD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 28.3162153878,
+            "sigma": null,
+            "method": "rmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 27.7982153878,
+            "sigma": null,
+            "method": "rxmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 28.6052153878,
+            "sigma": 0.001998,
+            "method": "Transcorrelated FCIQMC",
+            "bound_type": "approximate"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG3D/sc_66_P_33_33_0.1",
+      "expected": null,
+      "sha": null,
+      "absent": true,
+      "actual": null
+    },
+    {
+      "id": "HEG3D/sc_66_P_33_33_0.5",
+      "expected": null,
+      "sha": null,
+      "absent": true,
+      "actual": null
+    },
+    {
+      "id": "HEG3D/sc_66_P_33_33_1",
+      "expected": "a535f932edc7eabbcee0aa2fa051f9c70d4f16cd",
+      "sha": "a535f932edc7eabbcee0aa2fa051f9c70d4f16cd",
+      "absent": false,
+      "actual": {
+        "model": "HEG3D",
+        "lattice": "sc",
+        "boundary": "P",
+        "params": {
+          "N_up": 33,
+          "N_dn": 33,
+          "rs": 1,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": 37.9368,
+            "sigma": 0.0165,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 37.81107,
+            "sigma": 0.00231,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": 37.82097,
+            "sigma": 0.00198,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_18_P_9_9_2",
+      "expected": "4515097b80019c6b5c919581b0c463dadee2099c",
+      "sha": "4515097b80019c6b5c919581b0c463dadee2099c",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 9,
+          "N_dn": 9,
+          "rs": 2,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -4.851,
+            "sigma": 0.0018,
+            "method": "ph-AFQMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": -4.8906,
+            "sigma": 0.0018,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_10",
+      "expected": "3ea01be8a59db8607d8f4b8aa51ab4b952954ef3",
+      "sha": "3ea01be8a59db8607d8f4b8aa51ab4b952954ef3",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 13,
+          "N_dn": 13,
+          "rs": 10,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -2.19258,
+            "sigma": 0.00065,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -2.1905,
+            "sigma": 0.00026,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -2.2187425,
+            "sigma": 0.000037453,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_20",
+      "expected": "731501e899288e1c099dce92fcd99dc29b94060e",
+      "sha": "731501e899288e1c099dce92fcd99dc29b94060e",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 13,
+          "N_dn": 13,
+          "rs": 20,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -1.19249,
+            "sigma": 0.00026,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -1.19236,
+            "sigma": 0.00013,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -1.20209232,
+            "sigma": 0.0000169806,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_10",
+      "expected": "780270566dbec89e4e863f4925f97b37a77ddedc",
+      "sha": "780270566dbec89e4e863f4925f97b37a77ddedc",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 21,
+          "N_dn": 21,
+          "rs": 10,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -3.54879,
+            "sigma": 0.00105,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -3.54879,
+            "sigma": 0.00042,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -3.5885871,
+            "sigma": 0.0000349482,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_20",
+      "expected": "aef1e82372c4c8507c8901c78278c4b43df738c1",
+      "sha": "aef1e82372c4c8507c8901c78278c4b43df738c1",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 21,
+          "N_dn": 21,
+          "rs": 20,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -1.92696,
+            "sigma": 0.00042,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -1.92759,
+            "sigma": 0.00021,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -1.94188302,
+            "sigma": 0.0000194964,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_20",
+      "expected": "23275df08acc34f1ef88ab9d32e7388360fc1eae",
+      "sha": "23275df08acc34f1ef88ab9d32e7388360fc1eae",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 29,
+          "N_dn": 29,
+          "rs": 20,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -2.65785,
+            "sigma": 0.00116,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -2.68917,
+            "sigma": 0.00058,
+            "method": "FN-GFMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": -2.65756,
+            "sigma": 0.00029,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -2.66655,
+            "sigma": 0.00058,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -2.66771,
+            "sigma": 0.00058,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -2.67525,
+            "sigma": 0.00058,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -2.68192,
+            "sigma": 0.00029,
+            "method": "FN-GFMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": -2.68685,
+            "sigma": 0.00029,
+            "method": "FN-GFMC",
+            "bound_type": "projected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_10",
+      "expected": "43ce19b0a875361a449203814ea4385307943c37",
+      "sha": "43ce19b0a875361a449203814ea4385307943c37",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 29,
+          "N_dn": 29,
+          "rs": 10,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -4.88679,
+            "sigma": 0.00145,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -4.96045,
+            "sigma": 0.00232,
+            "method": "FN-GFMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": -4.88273,
+            "sigma": 0.00058,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -4.89955,
+            "sigma": 0.00058,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -4.91898,
+            "sigma": 0.00058,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -4.93,
+            "sigma": 0.00058,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -4.94073,
+            "sigma": 0.00058,
+            "method": "FN-GFMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": -4.95494,
+            "sigma": 0.00029,
+            "method": "FN-GFMC",
+            "bound_type": "projected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_30",
+      "expected": "17474644dbe10fcc3afc21365514318495c91ce3",
+      "sha": "17474644dbe10fcc3afc21365514318495c91ce3",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 29,
+          "N_dn": 29,
+          "rs": 30,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -1.835961,
+            "sigma": 0.000174,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -1.854086,
+            "sigma": 0.000203,
+            "method": "FN-GFMC",
+            "bound_type": "projected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_5",
+      "expected": "9df0dab4bf52b50c73c1fe3f5507b445eed15198",
+      "sha": "9df0dab4bf52b50c73c1fe3f5507b445eed15198",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 29,
+          "N_dn": 29,
+          "rs": 5,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -8.526,
+            "sigma": 0.0087,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -8.6942,
+            "sigma": 0.0029,
+            "method": "FN-GFMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": -8.5144,
+            "sigma": 0.0029,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -8.5463,
+            "sigma": 0.0029,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -8.6188,
+            "sigma": 0.0058,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -8.6304,
+            "sigma": 0.0029,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -8.642,
+            "sigma": 0.0029,
+            "method": "FN-GFMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": -8.6739,
+            "sigma": 0.0029,
+            "method": "FN-GFMC",
+            "bound_type": "projected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_58_P_29_29_50",
+      "expected": "a5f6e79b8c78685a424344d36093f058e02b7a28",
+      "sha": "a5f6e79b8c78685a424344d36093f058e02b7a28",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 29,
+          "N_dn": 29,
+          "rs": 50,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -1.139729,
+            "sigma": 0.000145,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -1.146225,
+            "sigma": 0.000174,
+            "method": "FN-GFMC",
+            "bound_type": "projected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_74_P_37_37_10",
+      "expected": "3a32f8869c291e51d9ed26ac124baead52edca5f",
+      "sha": "3a32f8869c291e51d9ed26ac124baead52edca5f",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 37,
+          "N_dn": 37,
+          "rs": 10,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -6.23746,
+            "sigma": 0.00148,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -6.23635,
+            "sigma": 0.00074,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_74_P_37_37_20",
+      "expected": "2303bc30be118ecc7d0401022742a81d018b8b03",
+      "sha": "2303bc30be118ecc7d0401022742a81d018b8b03",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 37,
+          "N_dn": 37,
+          "rs": 20,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -3.39253,
+            "sigma": 0.00037,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -3.39216,
+            "sigma": 0.00037,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_74_P_37_37_30",
+      "expected": "761e032e24a72f38a11309d52ded84e316c71bec",
+      "sha": "761e032e24a72f38a11309d52ded84e316c71bec",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 37,
+          "N_dn": 37,
+          "rs": 30,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -2.342988,
+            "sigma": 0.000296,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_74_P_37_37_5",
+      "expected": "f4ba5217cd7f33de9b740b61f54e40c9311f3f72",
+      "sha": "f4ba5217cd7f33de9b740b61f54e40c9311f3f72",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 37,
+          "N_dn": 37,
+          "rs": 5,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -10.9039,
+            "sigma": 0.0037,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -10.8965,
+            "sigma": 0.0037,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_0.2",
+      "expected": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+      "sha": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+      "absent": false,
+      "actual": {
+        "model": "HEG3D",
+        "lattice": "sc",
+        "boundary": "P",
+        "params": {
+          "N_up": 7,
+          "N_dn": 7,
+          "rs": 0.2,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": 355.73400599,
+            "sigma": null,
+            "method": "lmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 355.679005989,
+            "sigma": null,
+            "method": "mCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 355.670005989,
+            "sigma": null,
+            "method": "CCD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 355.641005989,
+            "sigma": null,
+            "method": "rmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 355.600005989,
+            "sigma": null,
+            "method": "rxmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 355.67800599,
+            "sigma": null,
+            "method": "dRPA + SOSEX",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 355.350005989,
+            "sigma": null,
+            "method": "dRPA",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 355.719005989,
+            "sigma": null,
+            "method": "dRPA + SOSEX",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 355.411005989,
+            "sigma": null,
+            "method": "dRPA",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 355.75437758,
+            "sigma": 0.0096814634,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_0.3",
+      "expected": "3b9f96d7bfb15d0ae89cacbdab8ee874536213da",
+      "sha": "3b9f96d7bfb15d0ae89cacbdab8ee874536213da",
+      "absent": false,
+      "actual": {
+        "model": "HEG3D",
+        "lattice": "sc",
+        "boundary": "P",
+        "params": {
+          "N_up": 7,
+          "N_dn": 7,
+          "rs": 0.3,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": 149.821892056,
+            "sigma": null,
+            "method": "lmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 149.748892056,
+            "sigma": null,
+            "method": "mCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 149.735892057,
+            "sigma": null,
+            "method": "CCD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 149.694892056,
+            "sigma": null,
+            "method": "rmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 149.631892056,
+            "sigma": null,
+            "method": "rxmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 149.745892057,
+            "sigma": null,
+            "method": "dRPA + SOSEX",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 149.424892056,
+            "sigma": null,
+            "method": "dRPA",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 149.800892056,
+            "sigma": null,
+            "method": "dRPA + SOSEX",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 149.507892057,
+            "sigma": null,
+            "method": "dRPA",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 149.77403056,
+            "sigma": 0.0047520998,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_0.4",
+      "expected": "9ac604a4d7cb4289ec2d7ffe29528913beb2092d",
+      "sha": "9ac604a4d7cb4289ec2d7ffe29528913beb2092d",
+      "absent": false,
+      "actual": {
+        "model": "HEG3D",
+        "lattice": "sc",
+        "boundary": "P",
+        "params": {
+          "N_up": 7,
+          "N_dn": 7,
+          "rs": 0.4,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": 79.5736270659,
+            "sigma": null,
+            "method": "lmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 79.487627066,
+            "sigma": null,
+            "method": "mCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 79.4716270659,
+            "sigma": null,
+            "method": "CCD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": 79.418627066,
+            "sigma": null,
+            "method": "rmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 79.333627066,
+            "sigma": null,
+            "method": "rxmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 79.481627066,
+            "sigma": null,
+            "method": "dRPA + SOSEX",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 79.166627066,
+            "sigma": null,
+            "method": "dRPA",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 79.5486270659,
+            "sigma": null,
+            "method": "dRPA + SOSEX",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 79.2686270659,
+            "sigma": null,
+            "method": "dRPA",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": 79.54833138,
+            "sigma": 0.0182502194,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG3D/sc_38_P_19_19_2",
+      "expected": "33e12f5e1a4764732a2f37246bb1ec2c089e02ff",
+      "sha": "33e12f5e1a4764732a2f37246bb1ec2c089e02ff",
+      "absent": false,
+      "actual": {
+        "model": "HEG3D",
+        "lattice": "sc",
+        "boundary": "P",
+        "params": {
+          "N_up": 19,
+          "N_dn": 19,
+          "rs": 2,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -0.540244854422,
+            "sigma": 0.002,
+            "method": "FCIQMC",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": -0.58425304,
+            "sigma": 0.0007359004,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG3D/sc_54_P_27_27_2",
+      "expected": "da39069267431ea6f9abeef229d2b5f685d7f64f",
+      "sha": "da39069267431ea6f9abeef229d2b5f685d7f64f",
+      "absent": false,
+      "actual": {
+        "model": "HEG3D",
+        "lattice": "sc",
+        "boundary": "P",
+        "params": {
+          "N_up": 27,
+          "N_dn": 27,
+          "rs": 2,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -0.758484,
+            "sigma": 0.000432,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -0.7506,
+            "sigma": 0.00054,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -0.71604,
+            "sigma": 0.00108,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": -0.74736,
+            "sigma": 0.000054,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 1.0044,
+            "sigma": 0.0108,
+            "method": "HF",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -0.67284,
+            "sigma": 0.00162,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -0.70794,
+            "sigma": 0.00108,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": -0.67608,
+            "sigma": 0.00162,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -0.74628,
+            "sigma": 0.00108,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -0.754164,
+            "sigma": 0.000486,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": -0.62748,
+            "sigma": null,
+            "method": "CCD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": -0.69444,
+            "sigma": null,
+            "method": "DCD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": -0.71496,
+            "sigma": null,
+            "method": "TC-CCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": -0.74466,
+            "sigma": null,
+            "method": "TC-DCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": -0.77166,
+            "sigma": 0.00162,
+            "method": "ph-AFQMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": -0.105562307048,
+            "sigma": null,
+            "method": "lmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": -0.317562307046,
+            "sigma": null,
+            "method": "lmrCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": -0.578562307049,
+            "sigma": null,
+            "method": "mCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": -0.606562307048,
+            "sigma": null,
+            "method": "CCD",
+            "bound_type": "extrapolated"
+          },
+          {
+            "energy": -1.06356230705,
+            "sigma": null,
+            "method": "rmCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": -1.96356230705,
+            "sigma": null,
+            "method": "rxmCCD",
+            "bound_type": "approximate"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG3D/sc_54_P_27_27_3",
+      "expected": "e8ac303453f552a938ea640d9ac2e155db4220ff",
+      "sha": "e8ac303453f552a938ea640d9ac2e155db4220ff",
+      "absent": false,
+      "actual": {
+        "model": "HEG3D",
+        "lattice": "sc",
+        "boundary": "P",
+        "params": {
+          "N_up": 27,
+          "N_dn": 27,
+          "rs": 3,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -3.81363487158,
+            "sigma": null,
+            "method": "mCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": -4.03922052,
+            "sigma": 0.0004052592,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG3D/sc_54_P_27_27_4",
+      "expected": "9b99950b43b7483a1bb3588c46c244b623fb3554",
+      "sha": "9b99950b43b7483a1bb3588c46c244b623fb3554",
+      "absent": false,
+      "actual": {
+        "model": "HEG3D",
+        "lattice": "sc",
+        "boundary": "P",
+        "params": {
+          "N_up": 27,
+          "N_dn": 27,
+          "rs": 4,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -4.18032365376,
+            "sigma": null,
+            "method": "mCCD",
+            "bound_type": "approximate"
+          },
+          {
+            "energy": -4.43517012,
+            "sigma": 0.0002415636,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG3D/sc_66_P_33_33_2",
+      "expected": "6bc5692d5ef10e509a64ae91a681121b953beaab",
+      "sha": "6bc5692d5ef10e509a64ae91a681121b953beaab",
+      "absent": false,
+      "actual": {
+        "model": "HEG3D",
+        "lattice": "sc",
+        "boundary": "P",
+        "params": {
+          "N_up": 33,
+          "N_dn": 33,
+          "rs": 2,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -0.13728,
+            "sigma": 0.00264,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": -0.133188,
+            "sigma": 0.000198,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG3D/sc_66_P_33_33_5",
+      "expected": "1e2e2530915dbd547c0b9f3360b91d9fc89b5c8f",
+      "sha": "1e2e2530915dbd547c0b9f3360b91d9fc89b5c8f",
+      "absent": false,
+      "actual": {
+        "model": "HEG3D",
+        "lattice": "sc",
+        "boundary": "P",
+        "params": {
+          "N_up": 33,
+          "N_dn": 33,
+          "rs": 5,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -5.00478,
+            "sigma": 0.00132,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -5.060616,
+            "sigma": 0.000132,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": -5.059857,
+            "sigma": 0.000198,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG3D/sc_66_P_33_33_10",
+      "expected": "8dcd005a412e5c9bf300f409f41ec4680e125460",
+      "sha": "8dcd005a412e5c9bf300f409f41ec4680e125460",
+      "absent": false,
+      "actual": {
+        "model": "HEG3D",
+        "lattice": "sc",
+        "boundary": "P",
+        "params": {
+          "N_up": 33,
+          "N_dn": 33,
+          "rs": 10,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -3.51021,
+            "sigma": 0.00066,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -3.546048,
+            "sigma": 0.000231,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": -3.545619,
+            "sigma": 0.000099,
+            "method": "FN-DMC",
+            "bound_type": "projected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG3D/sc_66_P_33_33_20",
+      "expected": "31fc108f6bd86faba05f0a726fb29a1dc1430f20",
+      "sha": "31fc108f6bd86faba05f0a726fb29a1dc1430f20",
+      "absent": false,
+      "actual": {
+        "model": "HEG3D",
+        "lattice": "sc",
+        "boundary": "P",
+        "params": {
+          "N_up": 33,
+          "N_dn": 33,
+          "rs": 20,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -2.07999,
+            "sigma": 0.00033,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG3D/sc_114_P_57_57_0.5",
+      "expected": "fefc731ab5505bcd1aa9a99d0190f701ea45f564",
+      "sha": "fefc731ab5505bcd1aa9a99d0190f701ea45f564",
+      "absent": false,
+      "actual": {
+        "model": "HEG3D",
+        "lattice": "sc",
+        "boundary": "P",
+        "params": {
+          "N_up": 57,
+          "N_dn": 57,
+          "rs": 0.5,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": 397.23642,
+            "sigma": 0.00912,
+            "method": "ph-AFQMC",
+            "bound_type": "projected"
+          },
+          {
+            "energy": 397.397593992,
+            "sigma": null,
+            "method": "CCD",
+            "bound_type": "projected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG3D/sc_114_P_57_57_1",
+      "expected": "58f9a9ebcf95cad018f08f8714c6eb452812a334",
+      "sha": "58f9a9ebcf95cad018f08f8714c6eb452812a334",
+      "absent": false,
+      "actual": {
+        "model": "HEG3D",
+        "lattice": "sc",
+        "boundary": "P",
+        "params": {
+          "N_up": 57,
+          "N_dn": 57,
+          "rs": 1,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": 68.8503,
+            "sigma": 0.0285,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": 68.25978,
+            "sigma": 0.00684,
+            "method": "ph-AFQMC",
+            "bound_type": "projected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG3D/sc_114_P_57_57_2",
+      "expected": "89d97ae82f70ac64a3549e15a856dbcd5498ffb4",
+      "sha": "89d97ae82f70ac64a3549e15a856dbcd5498ffb4",
+      "absent": false,
+      "actual": {
+        "model": "HEG3D",
+        "lattice": "sc",
+        "boundary": "P",
+        "params": {
+          "N_up": 57,
+          "N_dn": 57,
+          "rs": 2,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": 0.55518,
+            "sigma": 0.00684,
+            "method": "ph-AFQMC",
+            "bound_type": "projected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG3D/sc_114_P_57_57_5",
+      "expected": "54c9e385671896e5c76e92bc3b5ead582ec3a1e5",
+      "sha": "54c9e385671896e5c76e92bc3b5ead582ec3a1e5",
+      "absent": false,
+      "actual": {
+        "model": "HEG3D",
+        "lattice": "sc",
+        "boundary": "P",
+        "params": {
+          "N_up": 57,
+          "N_dn": 57,
+          "rs": 5,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -8.47419,
+            "sigma": 0.00171,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG3D/sc_114_P_57_57_10",
+      "expected": "28afe067409f92e36db8c76e9706d2e1ab040ba3",
+      "sha": "28afe067409f92e36db8c76e9706d2e1ab040ba3",
+      "absent": false,
+      "actual": {
+        "model": "HEG3D",
+        "lattice": "sc",
+        "boundary": "P",
+        "params": {
+          "N_up": 57,
+          "N_dn": 57,
+          "rs": 10,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -6.01464,
+            "sigma": 0.00114,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_5",
+      "expected": "4fc3a9d8aa3db793e70dc1c4b1114f55f7878ab8",
+      "sha": "4fc3a9d8aa3db793e70dc1c4b1114f55f7878ab8",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 13,
+          "N_dn": 13,
+          "rs": 5,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -3.8181,
+            "sigma": 0.0013,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -3.8155,
+            "sigma": 0.0013,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -3.88664432,
+            "sigma": 0.0000765336,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_5",
+      "expected": "48a4f84b8bee4260d1f4c1b421356e172f94687a",
+      "sha": "48a4f84b8bee4260d1f4c1b421356e172f94687a",
+      "absent": false,
+      "actual": {
+        "model": "HEG2D",
+        "lattice": "square",
+        "boundary": "P",
+        "params": {
+          "N_up": 21,
+          "N_dn": 21,
+          "rs": 5,
+          "twist": "Gamma"
+        },
+        "rows": [
+          {
+            "energy": -6.216,
+            "sigma": 0.0021,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -6.216,
+            "sigma": 0.0021,
+            "method": "VMC",
+            "bound_type": "variational"
+          },
+          {
+            "energy": -6.28466958,
+            "sigma": 0.0001652574,
+            "method": "VMC",
+            "bound_type": "variational"
+          }
+        ]
+      }
+    }
+  ],
+  "ledger": {
+    "bad": [],
+    "ledgerRows": 87
+  },
+  "ledgerSha": "9295f694e814d91605d93feb0b781da3d8eae798"
+}
