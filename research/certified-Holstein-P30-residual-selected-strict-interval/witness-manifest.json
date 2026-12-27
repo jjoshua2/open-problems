@@ -1,0 +1,592 @@
+{
+  "encoding": "UTF8 JSON arrays of decimal strings, no whitespace; selection is pair arrays. Concatenate parsed chunks in start order, then hash JSON.stringify(reconstructedArray) as ASCII SHA256. SHA field is actual Git blob SHA1 of raw chunk bytes.",
+  "groups": {
+    "q": {
+      "count": 530921,
+      "sha256": "f2235543a6107b3b02e9d4c0131e883103f2f3f0daf3abcdb6acd0e09ed3a7af",
+      "chunks": [
+        {
+          "name": "witness/q-000.json",
+          "start": 0,
+          "end": 30000,
+          "sha": "9b058ce73db296f28cea2ad316d8215e3391a11b",
+          "bytes": 581524,
+          "verified": true
+        },
+        {
+          "name": "witness/q-001.json",
+          "start": 30000,
+          "end": 60000,
+          "sha": "42efda2b9b80ff68dd149dd5f1c9974f304ace62",
+          "bytes": 544419,
+          "verified": true
+        },
+        {
+          "name": "witness/q-002.json",
+          "start": 60000,
+          "end": 90000,
+          "sha": "c3009269b0d6b691f8a8f817e214c1fd3264f002",
+          "bytes": 542437,
+          "verified": true
+        },
+        {
+          "name": "witness/q-003.json",
+          "start": 90000,
+          "end": 120000,
+          "sha": "59daa451cc49d31a5dfac576224500ceca6e430b",
+          "bytes": 507187,
+          "verified": true
+        },
+        {
+          "name": "witness/q-004.json",
+          "start": 120000,
+          "end": 150000,
+          "sha": "e62f4f04ef1d8d6c1a6bb1961ddcb45555837203",
+          "bytes": 511504,
+          "verified": true
+        },
+        {
+          "name": "witness/q-005.json",
+          "start": 150000,
+          "end": 180000,
+          "sha": "248338ea5b151a35112714e9264d8495007c16d8",
+          "bytes": 526064,
+          "verified": true
+        },
+        {
+          "name": "witness/q-006.json",
+          "start": 180000,
+          "end": 210000,
+          "sha": "8f9a8985d8818258dfb6af6240fa30fb2451ea0b",
+          "bytes": 567017,
+          "verified": true
+        },
+        {
+          "name": "witness/q-007.json",
+          "start": 210000,
+          "end": 240000,
+          "sha": "22d177dc13a8cc6cf13d8c9c1b9eb165542c2f7b",
+          "bytes": 563214,
+          "verified": true
+        },
+        {
+          "name": "witness/q-008.json",
+          "start": 240000,
+          "end": 270000,
+          "sha": "8abba1647a9f1c23807f1d6ad35acf3c8e41937d",
+          "bytes": 524270,
+          "verified": true
+        },
+        {
+          "name": "witness/q-009.json",
+          "start": 270000,
+          "end": 300000,
+          "sha": "3fd09c2f88aa31cc72d28bde15d4910a2b2dce80",
+          "bytes": 544048,
+          "verified": true
+        },
+        {
+          "name": "witness/q-010.json",
+          "start": 300000,
+          "end": 330000,
+          "sha": "4cc07774f710ee315592b26b3978a1cb06061333",
+          "bytes": 538857,
+          "verified": true
+        },
+        {
+          "name": "witness/q-011.json",
+          "start": 330000,
+          "end": 360000,
+          "sha": "4550a563f72d558814fd9ca824b07bee18d69156",
+          "bytes": 507986,
+          "verified": true
+        },
+        {
+          "name": "witness/q-012.json",
+          "start": 360000,
+          "end": 390000,
+          "sha": "e2d73ed96467dfa84d635dacc7cdcdaef0e09765",
+          "bytes": 501125,
+          "verified": true
+        },
+        {
+          "name": "witness/q-013.json",
+          "start": 390000,
+          "end": 420000,
+          "sha": "4541a35652779bd11fe210c873bc3ff7669e655f",
+          "bytes": 570032,
+          "verified": true
+        },
+        {
+          "name": "witness/q-014.json",
+          "start": 420000,
+          "end": 450000,
+          "sha": "294dea3cf4f93006b5819047364e3cf4016b39d1",
+          "bytes": 503345,
+          "verified": true
+        },
+        {
+          "name": "witness/q-015.json",
+          "start": 450000,
+          "end": 480000,
+          "sha": "fb6b5dce7a0ca9e850f0dade0098951cc58faf65",
+          "bytes": 499280,
+          "verified": true
+        },
+        {
+          "name": "witness/q-016.json",
+          "start": 480000,
+          "end": 510000,
+          "sha": "a421d23d05bd446962d83e53f7f631ceaec0ce64",
+          "bytes": 495748,
+          "verified": true
+        },
+        {
+          "name": "witness/q-017.json",
+          "start": 510000,
+          "end": 530921,
+          "sha": "eaa1088d55746b9840f54e58b51fd7f189fdbfb9",
+          "bytes": 343843,
+          "verified": true
+        }
+      ]
+    },
+    "selection": {
+      "count": 350000,
+      "sha256": "32fcaae2fbbfca08362654ba88e955d2f58fbcc25515b47e45ed1f43c5699c28",
+      "chunks": [
+        {
+          "name": "witness/selection-000.json",
+          "start": 0,
+          "end": 8000,
+          "sha": "e38886ceb426a9c7cd637705814f95ad9a6935a0",
+          "bytes": 592488,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-001.json",
+          "start": 8000,
+          "end": 16000,
+          "sha": "302e35cf85807989bcd81501c904036b0fbe2669",
+          "bytes": 602209,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-002.json",
+          "start": 16000,
+          "end": 24000,
+          "sha": "524ca413e37120c7009837e5da014f5b88f98f24",
+          "bytes": 605476,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-003.json",
+          "start": 24000,
+          "end": 32000,
+          "sha": "00a53f8488507cbe2c66a620cef07d3314130b3e",
+          "bytes": 601959,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-004.json",
+          "start": 32000,
+          "end": 40000,
+          "sha": "254133187f274c85ea803747a9739f1d6d2ed845",
+          "bytes": 600733,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-005.json",
+          "start": 40000,
+          "end": 48000,
+          "sha": "1bd83aec7616022dbe5b7827e9e5c19c4434f761",
+          "bytes": 595969,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-006.json",
+          "start": 48000,
+          "end": 56000,
+          "sha": "ba15e7f984e9b3100e7d1a3a980675a411d9947b",
+          "bytes": 609021,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-007.json",
+          "start": 56000,
+          "end": 64000,
+          "sha": "9ec43601be4c59a1ed18904bf53125c6c82e9f3a",
+          "bytes": 612145,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-008.json",
+          "start": 64000,
+          "end": 72000,
+          "sha": "0e896800cfdf27c2f8971b83f60208e46a83edf1",
+          "bytes": 608043,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-009.json",
+          "start": 72000,
+          "end": 80000,
+          "sha": "970d331566b4d7f9efdd7d2046b11186bef318f6",
+          "bytes": 600284,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-010.json",
+          "start": 80000,
+          "end": 88000,
+          "sha": "231986b87ba6f7890ebaf30cbf223dda751051ca",
+          "bytes": 599545,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-011.json",
+          "start": 88000,
+          "end": 96000,
+          "sha": "6d11a01e64f9364b4a82584085da95fa7d6ce2d9",
+          "bytes": 597659,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-012.json",
+          "start": 96000,
+          "end": 104000,
+          "sha": "3c64a5a4ea437cd938f22e35162c81cc2ec87b5e",
+          "bytes": 600885,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-013.json",
+          "start": 104000,
+          "end": 112000,
+          "sha": "d422b1502e52d16c21c6870c40d103f4e95f57f3",
+          "bytes": 589876,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-014.json",
+          "start": 112000,
+          "end": 120000,
+          "sha": "6e41bea64aa55017c57c8aa14b7c210635b21a8a",
+          "bytes": 607418,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-015.json",
+          "start": 120000,
+          "end": 128000,
+          "sha": "b6a9c5dd79114adedbcafe2343bb06fd1820f9e6",
+          "bytes": 614759,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-016.json",
+          "start": 128000,
+          "end": 136000,
+          "sha": "6730dc16f16c46d81e59b53ce89cc4aa11a17c3c",
+          "bytes": 626290,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-017.json",
+          "start": 136000,
+          "end": 144000,
+          "sha": "fe0c60e3742dec9889a2f2f423e0d97ef1b078e5",
+          "bytes": 628178,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-018.json",
+          "start": 144000,
+          "end": 152000,
+          "sha": "5e2f7cb7bd9b2429a15b77031c01441cbb28bda6",
+          "bytes": 600710,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-019.json",
+          "start": 152000,
+          "end": 160000,
+          "sha": "073965243293152ae4d4dfd188cfe1d1f157d37a",
+          "bytes": 600557,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-020.json",
+          "start": 160000,
+          "end": 168000,
+          "sha": "3a6a7d8a1c905eedd32d5814f53fb230851b3d55",
+          "bytes": 600437,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-021.json",
+          "start": 168000,
+          "end": 176000,
+          "sha": "85f614a558c45cfe884da4c330e3389943d2d7c8",
+          "bytes": 598953,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-022.json",
+          "start": 176000,
+          "end": 184000,
+          "sha": "beafd13396118812bda2d683d1e353f5dbaed902",
+          "bytes": 597196,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-023.json",
+          "start": 184000,
+          "end": 192000,
+          "sha": "2329a30f0adb922ceb20f73ec7fe7e8f6165fa53",
+          "bytes": 595511,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-024.json",
+          "start": 192000,
+          "end": 200000,
+          "sha": "804070f0fb8bdb5b56c5619c109dff90cdbfd739",
+          "bytes": 594968,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-025.json",
+          "start": 200000,
+          "end": 208000,
+          "sha": "7b04dc54e0370a7b2d1fdfe7d7aedea2b54205e2",
+          "bytes": 597222,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-026.json",
+          "start": 208000,
+          "end": 216000,
+          "sha": "8458c5ed30e7d1dd0b12df8a159df987f1d66b70",
+          "bytes": 595263,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-027.json",
+          "start": 216000,
+          "end": 224000,
+          "sha": "eef7bf2cf04bb520c7a50b4e8c940c484df8bcdd",
+          "bytes": 615684,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-028.json",
+          "start": 224000,
+          "end": 232000,
+          "sha": "4a7a8cac9d581342b1b6264f471b32455bda5ddd",
+          "bytes": 623033,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-029.json",
+          "start": 232000,
+          "end": 240000,
+          "sha": "9582310a6b8d376e05af280ec872307e058720ef",
+          "bytes": 653068,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-030.json",
+          "start": 240000,
+          "end": 248000,
+          "sha": "f9213ace5826e3814c7e49146dc84e7ffee3423f",
+          "bytes": 613677,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-031.json",
+          "start": 248000,
+          "end": 256000,
+          "sha": "543b2c3ce0365c2d4871d9b9ca74990ba04eb904",
+          "bytes": 599928,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-032.json",
+          "start": 256000,
+          "end": 264000,
+          "sha": "34f26997e2239f295d94d4cef53571287669b30a",
+          "bytes": 599715,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-033.json",
+          "start": 264000,
+          "end": 272000,
+          "sha": "afd1a4f9968176113b787df0453347b2d1a973fe",
+          "bytes": 602160,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-034.json",
+          "start": 272000,
+          "end": 280000,
+          "sha": "297205d8873bc0f5cc4c11460e6548eb86a5c9f9",
+          "bytes": 604112,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-035.json",
+          "start": 280000,
+          "end": 288000,
+          "sha": "2460f4352ff34dd3947c3f1b5e72e6f4d64be3c3",
+          "bytes": 599344,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-036.json",
+          "start": 288000,
+          "end": 296000,
+          "sha": "d8583478614b2b2c24cc261b066038ca68703c08",
+          "bytes": 599511,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-037.json",
+          "start": 296000,
+          "end": 304000,
+          "sha": "2270b810918c505a937a90483b75cca01c7efab2",
+          "bytes": 595921,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-038.json",
+          "start": 304000,
+          "end": 312000,
+          "sha": "f163f94b56c348ae1f284ec57aada67e93d987b3",
+          "bytes": 597353,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-039.json",
+          "start": 312000,
+          "end": 320000,
+          "sha": "42d9f6947c4849b1c5538c524055c14e8be5a162",
+          "bytes": 597978,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-040.json",
+          "start": 320000,
+          "end": 328000,
+          "sha": "5d347ad54f6aad9f7ed373dabe86890c426d2829",
+          "bytes": 599805,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-041.json",
+          "start": 328000,
+          "end": 336000,
+          "sha": "21966417d6203aad8de675109d9df7a9f50290e6",
+          "bytes": 595549,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-042.json",
+          "start": 336000,
+          "end": 344000,
+          "sha": "502c675b53ca20c14f072cba132bc0a33e190143",
+          "bytes": 596869,
+          "verified": true
+        },
+        {
+          "name": "witness/selection-043.json",
+          "start": 344000,
+          "end": 350000,
+          "sha": "e4b533558b711e8f62f8aeef1c99df956cd8c469",
+          "bytes": 446007,
+          "verified": true
+        }
+      ]
+    },
+    "pole-coarse": {
+      "count": 33648,
+      "sha256": "54769ab63e4ace1ab59118b7ff4f664a183cd387d36b446d840f21d25150ccb5",
+      "chunks": [
+        {
+          "name": "witness/pole-coarse-000.json",
+          "start": 0,
+          "end": 18000,
+          "sha": "f5a7dc3ed8172f212cd6d2dfcea48336c7289570",
+          "bytes": 561704,
+          "verified": true
+        },
+        {
+          "name": "witness/pole-coarse-001.json",
+          "start": 18000,
+          "end": 33648,
+          "sha": "12ff77f3fbf907836166cd19d714caa8eecc6769",
+          "bytes": 483674,
+          "verified": true
+        }
+      ]
+    },
+    "pole-fine": {
+      "count": 33648,
+      "sha256": "b1416441d9d94a118d8abe26e617101ee703f4de61538f8008cffb262e964d15",
+      "chunks": [
+        {
+          "name": "witness/pole-fine-000.json",
+          "start": 0,
+          "end": 18000,
+          "sha": "7ffde9c3b78c9d77fb1a7ee51efa8ed65f862350",
+          "bytes": 561704,
+          "verified": true
+        },
+        {
+          "name": "witness/pole-fine-001.json",
+          "start": 18000,
+          "end": 33648,
+          "sha": "db70e4ab6fccb7f8d7e4f1faabebabb7b6d1caa3",
+          "bytes": 483674,
+          "verified": true
+        }
+      ]
+    }
+  },
+  "stages": [
+    {
+      "gen": 17,
+      "rows": 180921,
+      "qHash": "c4a70eb4d8913ea161310272c1a2c370baf6473bf2f71181e1266e1e66cb34f6"
+    },
+    {
+      "stage": 1,
+      "added": 40000,
+      "rows": 220921,
+      "qHash": "5cba64ab3c7cb0b473002c82357aa479354fc09702aa9e23befcb3e932cb4081",
+      "selectionHash": "c053051ea21578e634706837e3c1ca3e0792a4b8da1b591fa5c17399a7428fa9"
+    },
+    {
+      "stage": 2,
+      "added": 70000,
+      "rows": 290921,
+      "qHash": "46ad208c74bf547995667c997b25fb65c114e7856e0a04c3f3ebee9a209d0948",
+      "selectionHash": "e817733589cac2f753e767f84e63e1b6756a1076b9a71e93fbfff546c048ef18"
+    },
+    {
+      "stage": 3,
+      "added": 100000,
+      "rows": 390921,
+      "qHash": "546f7497bd2b4e4437b308aba1be0a7800c9297d6f6388c41d9d3682631a206a",
+      "selectionHash": "60fd45176dedf34f84bc027dddf9cb5bb97a8be955b2ac81a3fdd0ab2a7bf0ff"
+    },
+    {
+      "stage": 4,
+      "added": 140000,
+      "rows": 530921,
+      "qHash": "f2235543a6107b3b02e9d4c0131e883103f2f3f0daf3abcdb6acd0e09ed3a7af",
+      "selectionHash": "32fcaae2fbbfca08362654ba88e955d2f58fbcc25515b47e45ed1f43c5699c28"
+    }
+  ]
+}

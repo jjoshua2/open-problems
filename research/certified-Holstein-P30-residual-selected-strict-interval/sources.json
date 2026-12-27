@@ -1,0 +1,15 @@
+{
+  "repository": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+  "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "path": "data/Holstein/chain_30_P_f1_w0.5_g1.28452.json",
+  "pinnedBlob": "7d95514dfc51341a65eaeafd14f1514bd7219156",
+  "mainBlob": "7d95514dfc51341a65eaeafd14f1514bd7219156",
+  "rawCopy": "source.json",
+  "boundRegistryBlob": "b239e5de4f9f13a1aaf8eaf15bb7db1df1045934",
+  "bestLowerCSVBlob": "8b12cd106bac991a66b90c3c6e5af5c1b8adad79",
+  "allowanceRow": "Holstein/chain_30_P_f1_w0.5_g1.28452,-18271330749/5000000000,-18271330749/5000000000,-3.6542661498,-3.6542661498,1,HOL-C,ready double precision with allowance",
+  "priorAdjacentIndependent": {
+    "path": "research/certified-Holstein-P30-adjacent-coupling-CF-Temple/INDEPENDENT_AUDIT.md",
+    "blob": "50fbdab52f27abaa4bc22a67a7552b78bce458d7"
+  }
+}

@@ -912,3 +912,11 @@ Actual Holstein/chain_12_O_e4_w1_g1, open 12 sites, 2+2, t=ω=g=1, full oscillat
 | Instance | Physical upper | Storage total upper | Method | Audit |
 |---|---:|---:|---|---|
 | Holstein/chain_12_O_e4_w1_g1 | −10.665625388792 t total | −10.665625388792 | Exact coherent residual full oscillator | [Independent FULL PASS](research/certified-Holstein-O12-coherent-residual-spin/INDEPENDENT_AUDIT.md) |
+
+## P30 strong Holstein exact residual-selected upper (December 27)
+
+Actual Holstein/chain_30_P_f1_w0.5_g1.28452, exact g=1.28452325787, t=1,ω=.5 spinless N=1, periodic 30-site full oscillator. Residual-selected 530921 retained and 508044 exterior orbits; independent outgoing full H² partition, two exact pole checks, all final exact moments/hashes pass. Strict energy [−3.655255847101,−3.654256624079] total t, width .000999223022. Prior allowance-based −3.6542661498 remains separately registered and numerically stronger, not superseded or mislabeled as this strict exact proof. U within 1.981195 µt of numerical ED−3.6542586052738435 (no sigma); no ED record. Unique k0 ground, global gap [.000140927909,.044999223022] t and vacuum probability≥.010962990613. No phase or exact ground equality. [Independent FULL PASS](research/certified-Holstein-P30-residual-selected-strict-interval/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_30_P_f1_w0.5_g1.28452 | −3.654256624079 t total | −3.654256624079 | Exact adaptive residual full oscillator Rayleigh |
