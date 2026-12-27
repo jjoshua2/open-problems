@@ -1,0 +1,3 @@
+J1J2/square_144_O_0.3 J1 264 264 True J2 242 242 True couplings 1.0 0.3
+sqo-12x12-0.3 n 16 max|dE| col0 150.25795694577494 col2 7.958078640513122e-13 ours/site 0.4750424651220169 ver/site -0.5349303161167932 probe cols [ 64.87742346  -1.         -77.00936246   1.        ]
+J1J2/square_400_P_0.5 J1 800 800 True J2 800 800 True couplings 1.0 0.5

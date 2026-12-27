@@ -1,0 +1,9 @@
+sqo-12x12-0.3 144 sites 2664 parameters {'start': '/workspace/x_j1j2_open144_p400/runs/fitO_a.npz', 'steps': '60', 'S': '3000', 'seed': '2', 'rate': '0.03'}
+  step 10: E/N -0.53611  var/N 0.0081  acc 0.136  31 s
+  step 20: E/N -0.53596  var/N 0.0081  acc 0.136  62 s
+  step 30: E/N -0.53606  var/N 0.0081  acc 0.136  97 s
+  step 40: E/N -0.53602  var/N 0.0076  acc 0.136  128 s
+  step 50: E/N -0.53600  var/N 0.0061  acc 0.135  160 s
+  step 60: E/N -0.53597  var/N 0.0074  acc 0.136  193 s
+measured E/N -0.535920(0.000127) var/N 0.0066
+exit 0 peak_rss_kb 406452

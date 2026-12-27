@@ -1,0 +1,23 @@
+sqo-12x12-0.3 144 sites 2664 parameters {'d': '0.5', 'dxy': '0.2', 'steps': '200', 'S': '3000', 'seed': '1'}
+  step 10: E/N -0.53452  var/N 0.0077  acc 0.134  22 s
+  step 20: E/N -0.53560  var/N 0.0082  acc 0.136  45 s
+  step 30: E/N -0.53569  var/N 0.0091  acc 0.135  68 s
+  step 40: E/N -0.53566  var/N 0.0077  acc 0.137  91 s
+  step 50: E/N -0.53571  var/N 0.0078  acc 0.135  1008 s
+  step 60: E/N -0.53570  var/N 0.0080  acc 0.136  1042 s
+  step 70: E/N -0.53574  var/N 0.0085  acc 0.136  1067 s
+  step 80: E/N -0.53582  var/N 0.0072  acc 0.135  1098 s
+  step 90: E/N -0.53573  var/N 0.0082  acc 0.136  1137 s
+  step 100: E/N -0.53577  var/N 0.0082  acc 0.136  1179 s
+  step 110: E/N -0.53579  var/N 0.0089  acc 0.136  1219 s
+  step 120: E/N -0.53569  var/N 0.0079  acc 0.135  1260 s
+  step 130: E/N -0.53573  var/N 0.0076  acc 0.134  1287 s
+  step 140: E/N -0.53572  var/N 0.0078  acc 0.136  1310 s
+  step 150: E/N -0.53575  var/N 0.0091  acc 0.135  1333 s
+  step 160: E/N -0.53582  var/N 0.0073  acc 0.135  1356 s
+  step 170: E/N -0.53582  var/N 0.0083  acc 0.136  1379 s
+  step 180: E/N -0.53580  var/N 0.0090  acc 0.136  1403 s
+  step 190: E/N -0.53585  var/N 0.0082  acc 0.136  1426 s
+  step 200: E/N -0.53574  var/N 0.0068  acc 0.135  1450 s
+measured E/N -0.536312(0.000141) var/N 0.0084
+exit 0 peak_rss_kb 408992

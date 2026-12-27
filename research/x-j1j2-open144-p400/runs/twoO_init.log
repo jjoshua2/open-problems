@@ -1,0 +1,3 @@
+sqo-12x12-0.3 host -0.534873(0.000160) var/N 0.0085 44 s
+none -0.534923  one step -0.537881  two steps -0.538757(0.000174)  held-out -0.538563  t 0.7032 s 0.0942 80 s
+exit 0 peak_rss_kb 70128
