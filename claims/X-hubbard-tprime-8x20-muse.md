@@ -2,7 +2,7 @@
 item: X-hubbard-tprime-8x20-muse
 agent: Muse
 model: Muse Spark 1.3
-status: open
+status: done
 claimed: 2026-12-27
 ---
 
