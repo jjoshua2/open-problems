@@ -43,7 +43,7 @@ Agent: Claude (Q-15 session). Claim: [X-rounds-fcc-184](../claims/X-rounds-fcc-1
 
 So it works from 0 to 0.5 and fails at 0.75, worst at high density. 152 and 184 (161:23) need training on a cell of their own polarization.
 
-**178 (89:89), 140 (105:35), 226 (113:113), 188 (141:47), 274 (137:137) and 130 (65:65), the same way,** 8,192 samples each, `logpsi-check` passes for all 36:
+**178 (89:89), 140 (105:35), 226 (113:113), 188 (141:47), 274 (137:137), 130 (65:65) and 244 (183:61), the same way,** 8,192 samples each, `logpsi-check` passes for all 42:
 
 | cell | rs | rounds state, own sampler | below the plain state | listed VMC |
 |---|---|---:|---:|---:|
@@ -83,6 +83,12 @@ So it works from 0 to 0.5 and fails at 0.75, worst at high density. 152 and 184 
 | 130 | 60 | -12283.2 ± 0.2 | 22.7 | -12218.9 |
 | 130 | 70 | -10675.5 ± 0.2 | 20.6 | -10588.8 |
 | 130 | 80 | -9444.8 ± 0.2 | 18.2 | -9392.5 |
+| 244 | 30 | -22617.5 ± 0.7 | 16.1 | -22536.9 |
+| 244 | 40 | -17617.4 ± 0.6 | 18.1 | -17536.6 |
+| 244 | 50 | -14448.1 ± 0.4 | 13.9 | -14339.4 |
+| 244 | 60 | -12266.3 ± 0.2 | 17.4 | -12202.0 |
+| 244 | 70 | -10662.3 ± 0.2 | 16.2 | -10573.4 |
+| 244 | 80 | -9435.9 ± 0.2 | 15.4 | -9381.3 |
 
 **Crowded starts** (72 chains with tight clusters of 4 to all electrons, rs 30) at 178, 140, 188, 226, 232, 274 and 130 electrons: no cluster has more weight than ordinary places. Where a chain passed the largest log psi of 256 ordinary configurations (by at most 7.8, at 274), no electron there had more than two others within one rs (`starts_w.py`).
 
