@@ -46,3 +46,7 @@ research-stable 2.4 probe / logpsi-check / score: not run yet; the verifier slot
 Pool: -0.4540224(209), 3.91 SE below LatticeViT. Seed 66 stored-start half -0.453878(58) vs random-start half -0.454063(43). Not packaged; the packaged state is the tsp one.
 
 Verifier checks queued behind /tmp/op_verify.lock (verify_hc.sh): probe C++, logpsi-check C++, probe JAX, score C++ seed 1, 8192 samples.
+
+## Wrap-up 2026-12-26 21:08 ET
+
+research-stable 2.4 probe, logpsi-check and score have not run. `verify_hc.sh` is still queued on /tmp/op_verify.lock behind the square_256_P_0.6 and square_196_P_0.6 scores. Its outputs will be in `/workspace/x_j1j2_honeycomb98/entry_hc/rs24/`. No sampling jobs of this line are running. Claim `claims/X-j1j2-honeycomb98-cpu.md` was pushed to fork research-index as 13447886 from a temporary clone, so `/workspace/hubbard/research-index` was not touched.
