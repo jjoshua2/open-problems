@@ -422,3 +422,11 @@ Next live heldouts: N42 M1 streamed full continuum (strict membership of child p
 ## Fourth atom O validates fixed core-hole diagnostic despite total gain nonwin (December 27)
 
 [Independent FULL PASS](research/certified-O-Mg-donor-core-hole-heldout/peer/README.md): matched core advantage .011394957956 >.005 in fourth actual tested atom. Unlike near-tied earlier F/Ne selections, independently enclosed residual scores strictly separate selected and rejected groups across sizes in O. Nested total gain .042856932061 <.05, nominal gap .128793924034 unresolved; pure trial S1 does not establish actual ground spin. Preserve both predictive success and total accuracy nonwin; not universal law.
+
+## P4 third pole: stronger threshold wins, proposed new tail does not
+
+[Independent FULL PASS](research/certified-Holstein-P4-third-counted-pole/peer/README.md): all32 fixed-rank certificates pass both old and new tails; physical third pole improves E2−E1≥.102044, but strongest old tail at same threshold nearly identical, new differential4.735703e−6 below material. Do not credit new kernel when stronger matched comparator succeeds; preserve attribution and nonwin.
+
+## Open Hubbard four-site exact full fixed-N spin/η/reflection spectrum
+
+[Independent FULL PASS](research/certified-Hubbard-O4-complete-fixed-N-spectrum/independent/README.md): literal CAR, exact joint Casimir nullspaces and polynomial product with unsplit M0 matrix, rational Sturm counts all33 energy levels and full70 magnetic states. Exact cross-label coincidences demonstrate why numeric near-degenerate counting is insufficient. Distinguish neutral η-sector excitation from addition/removal charge gap. Standard tiny-system ED calibration, no novel energy or phase claim.
