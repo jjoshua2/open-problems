@@ -1,0 +1,17 @@
+{
+  "pin": "66acfa604f05e249be83d4c342102dda6b96bf38",
+  "live": "66acfa604f05e249be83d4c342102dda6b96bf38",
+  "actual": {
+    "t": 1,
+    "w": 1,
+    "g": 1.41421356237,
+    "spinless": true,
+    "N": 1
+  },
+  "lower": [
+    "Holstein/chain_6_P_f1_w1_g1.41421,-3000756231017/1000000000000,-3000756231017/1000000000000,-3.000756231017,-3.000756231017,1,HOL-P6-FOURIER-ZERO-EXACT-TAIL,\"ready; exact independent full-oscillator precision upgrade, known ED calibration\",Exact finite P6 Holstein full-oscillator precision calibration,7823,2,f8781dbb4fc545c5ed709f4abe35d70cec50f630,https://github.com/jjoshua2/open-problems/blob/39f7d03d9bd4606404428347a587bd3d3f0eac4e/CERTIFIED_LOWER_BOUNDS.md#L7823"
+  ],
+  "upper": [
+    "| Holstein/chain_6_P_f1_w1_g1.41421 | -3.000756231014 t total/electron | -3.000756231014 | Full-space exact interval [-3.000756231017,-3.000756231014] via Fourier zero oscillator displacement, relative-frame modulus and positive Schur-tail exact rows, first dedicated U. | Listed numerical ED −3.000756231014699 (reevaluated −3.000756231014691) inside interval; not novel numerical record. | [Exact author and independent proof](research/certified-Holstein-P6-full-oscillator-intervals/INDEPENDENT_AUDIT.md) |"
+  ]
+}

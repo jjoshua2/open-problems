@@ -1,0 +1,11 @@
+{
+  "title": "Strong P6 direct Fourier spectral proof and boundary-resolvent rescue",
+  "files": {
+    "inputs.json": "de69cc2316699b51f4b73025aaaf2816f418e9b6",
+    "verify.js": "70c90d7ef72df0ae024ceb0e0ceabe834c099396",
+    "rows.json": "1056766141d202d2e7a510ce14c521a8263a7029",
+    "source.json": "0d0a82233a1acf9f5e4f543bc0b10616a3699c06",
+    "proposal.js": "7130928699753af3410563df19c8fba9dc52a692",
+    "README.md": "ae484ae8aaf64149c17db706df629cc6f72bf09a"
+  }
+}

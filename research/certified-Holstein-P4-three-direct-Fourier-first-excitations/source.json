@@ -1,0 +1,56 @@
+[
+  {
+    "id": "chain_4_P_f1_w0.5_g0.707107",
+    "pin": "30382a9e17562e63e2690b9c879a99bda0dee96a",
+    "live": "30382a9e17562e63e2690b9c879a99bda0dee96a",
+    "actual": {
+      "t": 1,
+      "w": 0.5,
+      "g": 0.707106781187,
+      "spinless": true,
+      "N": 1
+    },
+    "lower": [
+      "Holstein/chain_4_P_f1_w0.5_g0.707107,-1196079407571/500000000000,-1196079407571/500000000000,-2.392158815142,-2.392158815142,1,HOL-P4-WEAK-STRONG-EXACT-TAIL,\"ready; exact independent full-oscillator precision upgrade, known ED calibration\",Actual P4 weak/strong Holstein full oscillator precision calibration transfer,7813,2,f8781dbb4fc545c5ed709f4abe35d70cec50f630,https://github.com/jjoshua2/open-problems/blob/39f7d03d9bd4606404428347a587bd3d3f0eac4e/CERTIFIED_LOWER_BOUNDS.md#L7813"
+    ],
+    "upper": [
+      "| Holstein/chain_4_P_f1_w0.5_g0.707107 | -2.392158815141 t total/electron | -2.392158815141 | Full-oscillator exact interval [-2.392158815142,-2.392158815141] using relative-frame modulus and Schur-tail weighted positive row plus exact physical Rayleigh, first dedicated U. | Known Grok/QMBL issue19 reevaluated numerical ED −2.3921588151412956 inside, earlier HF−2.3808 weaker; not a new numerical record. | [Independent exact proof](research/certified-Holstein-P4-weak-strong-full-oscillator-intervals/INDEPENDENT_AUDIT.md) |"
+    ]
+  },
+  {
+    "id": "chain_4_P_f1_w0.5_g1",
+    "pin": "0c023d04bb49a9becc0aad0fce24beb39926854a",
+    "live": "0c023d04bb49a9becc0aad0fce24beb39926854a",
+    "actual": {
+      "t": 1,
+      "w": 0.5,
+      "g": 1,
+      "spinless": true,
+      "N": 1
+    },
+    "lower": [
+      "Holstein/chain_4_P_f1_w0.5_g1,-2834349023521/1000000000000,-2834349023521/1000000000000,-2.834349023521,-2.834349023521,1,HOL-P4-EXACT-OSCILLATOR-TAIL,\"ready; exact independent full-oscillator precision upgrade, known ED calibration\",Actual finite one-electron Holstein P4 full-oscillator precision upgrade,7795,2,f8781dbb4fc545c5ed709f4abe35d70cec50f630,https://github.com/jjoshua2/open-problems/blob/39f7d03d9bd4606404428347a587bd3d3f0eac4e/CERTIFIED_LOWER_BOUNDS.md#L7795"
+    ],
+    "upper": [
+      "| Holstein/chain_4_P_f1_w0.5_g1 | −2834349023519/1000000000000 t total/electron | −2834349023519/1000000000000 | Full-oscillator lower/upper interval [−2.834349023521,−2.834349023519], exact finite Rayleigh upper and positive weighted Schur-tail proof, all58905 rows; first dedicated U, native total/electron dof1 not per site. | Published ED−2.8343, Grok/QMBL issue19 reevaluated ED−2.834349023519828 inside; VMC−2.796±.001 ~38σ variational bias, not a sampling contradiction. No novel energy vs ED. | [Author+independent](research/certified-Holstein-P4-one-electron-full-oscillator-interval/INDEPENDENT_AUDIT.md) |"
+    ]
+  },
+  {
+    "id": "chain_4_P_f1_w0.5_g1.09545",
+    "pin": "314948f1554d83d6a3cc3f5b98c69438064d42ea",
+    "live": "314948f1554d83d6a3cc3f5b98c69438064d42ea",
+    "actual": {
+      "t": 1,
+      "w": 0.5,
+      "g": 1.09544511501,
+      "spinless": true,
+      "N": 1
+    },
+    "lower": [
+      "Holstein/chain_4_P_f1_w0.5_g1.09545,-3043101753317/1000000000000,-3043101753317/1000000000000,-3.043101753317,-3.043101753317,1,HOL-P4-WEAK-STRONG-EXACT-TAIL,\"ready; exact independent full-oscillator precision upgrade, known ED calibration\",Actual P4 weak/strong Holstein full oscillator precision calibration transfer,7814,2,f8781dbb4fc545c5ed709f4abe35d70cec50f630,https://github.com/jjoshua2/open-problems/blob/39f7d03d9bd4606404428347a587bd3d3f0eac4e/CERTIFIED_LOWER_BOUNDS.md#L7814"
+    ],
+    "upper": [
+      "| Holstein/chain_4_P_f1_w0.5_g1.09545 | -3.043101753316 t total/electron | -3.043101753316 | Full-oscillator exact interval [-3.043101753317,-3.043101753316] using relative-frame modulus and Schur-tail weighted positive row plus exact physical Rayleigh, first dedicated U. | Known Grok/QMBL issue19 reevaluated numerical ED −3.043101753316443 inside, earlier HF−2.9435 weaker; not a new numerical record. | [Independent exact proof](research/certified-Holstein-P4-weak-strong-full-oscillator-intervals/INDEPENDENT_AUDIT.md) |"
+    ]
+  }
+]
