@@ -515,7 +515,7 @@ The earlier independently audited close-pair proof already supplied U−1.155101
 
 | Instance | Physical upper | QMBL storage total upper | Method | Comparison | Proof |
 |---|---:|---:|---|---|---|
-| Hchain/chain_2_O_R1.4_none | -577550824283/1000000000000 Ha/e | -577550824283/500000000000 Ha total | Existing explicit correlated 24-Gaussian trial with directed continuum integrals | First dedicated archival proof; nominal stronger | [Prior exact Gaussian audit](research/certified-two-electron-molecular-pair-avoidance/INDEPENDENT_AUDIT.md) |
+| Hchain/chain_2_O_R1.4_none historical | -577550824283/1000000000000 Ha/e | -577550824283/500000000000 Ha total | Existing explicit correlated 24-Gaussian trial with directed continuum integrals | First dedicated archival proof; nominal stronger | [Prior exact Gaussian audit](research/certified-two-electron-molecular-pair-avoidance/INDEPENDENT_AUDIT.md) |
 
 ## N26 planar rs.1 directed bare HF calibration
 
@@ -549,3 +549,11 @@ Actual square42 Γ P21+21 rs=.1 full continuum neutral planar 1/r. Unique closed
 | Instance | Physical upper | QMBL storage total upper | Method | Comparison | Proof |
 |---|---:|---:|---|---|---|
 | HEG2D/square_42_P_21_21_0.1 | 1777051892005316/42000000000000 Ha/e | 1777.051892005316 Ha total | Directed exact bare plane-wave HF | First dedicated U; nominal stronger | [Independent proof](research/certified-heg2d-n42-density-transferred-scalar-schur/independent/README.md) |
+
+## H2 R1.4 heldout richer continuum correlated Gaussian upper
+
+Actual H₂ R=7/5 continuum opposite1+1, fixed nuclei +1/R. Heldout same HeH greedy residual-selection cap48 and homonuclear candidate-pool closure (not imposed trial symmetry), prior exact24 basis and integer coefficients retained. Full 320-digit independent direct alternating Boys/gradient kinetic, all1176+300 pair integrals, exact nested N/H/E; positive definite primitive matrices and full H1 continuum Rayleigh. New exact interval [−1.167527789213,−1.167527789212], U−1.167527789212 total/per e−.583763894606, gain .012426140646 vs prior−1.155101648566, passes .005/20% nominal gap material gate (64.14% gap closure to printed JC), unchanged L−1.289700415399. Width .122172626187 total. Nominal JC−1.17447552 stronger, no MC/phase/exact ground/spin parity or lower update. [Independent FULL PASS](research/certified-H2-R1.4-correlated-48-gaussian-upper/independent/README.md).
+
+| Instance | Physical upper | QMBL storage total upper | Method | Comparison | Proof |
+|---|---:|---:|---|---|---|
+| Hchain/chain_2_O_R1.4_none | -1167527789212/2000000000000 Ha/e | -1167527789212/1000000000000 total | Exact 48 correlated Gaussian full continuum Rayleigh | Strict prior U gain; nominal JC stronger | [Independent FULL PASS](research/certified-H2-R1.4-correlated-48-gaussian-upper/independent/README.md) |

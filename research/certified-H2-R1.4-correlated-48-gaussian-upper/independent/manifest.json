@@ -1,0 +1,49 @@
+{
+  "title": "Independent exact H2 R1.4 continuum correlated upper",
+  "commit": "28eac0b81bb323fe3622a9b7f5e180deddfafbfb",
+  "tree": "6b16faa98e67a7fc0482e335b5b765338d27ccad",
+  "files": [
+    {
+      "path": "research/certified-H2-R1.4-correlated-48-gaussian-upper/independent/README.md",
+      "sha": "c652dccb099484f1cad6c0bf7ffe40c0d00a7b25",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-H2-R1.4-correlated-48-gaussian-upper/independent/checker.js",
+      "sha": "82856ed40c9d0cd56d418f1273479945f27e921b",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-H2-R1.4-correlated-48-gaussian-upper/independent/rows.json",
+      "sha": "a752121a0b0a82b7a41ea49a0565817918e74c5b",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-H2-R1.4-correlated-48-gaussian-upper/independent/source.json",
+      "sha": "d73a9bce090cd21fe0cec434489f3e9c917361d5",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-H2-R1.4-correlated-48-gaussian-upper/independent/inputs.json",
+      "sha": "3cc2dfaaef1867ce40ef8388476456710d08c525",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-H2-R1.4-correlated-48-gaussian-upper/independent/prior.json",
+      "sha": "d01983456675c5a6f892089b28965dafd9366e72",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-H2-R1.4-correlated-48-gaussian-upper/independent/author_rows.json",
+      "sha": "c3c414272143d893bece5cff3900a67c6106ff3d",
+      "mode": "100644",
+      "type": "blob"
+    }
+  ]
+}

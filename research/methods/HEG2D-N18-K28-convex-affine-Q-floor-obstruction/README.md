@@ -1,0 +1,5 @@
+# N18 fixed-K28 convex affine Q floor obstruction
+
+Actual planar N18 rs=.1 fixed9+9 square Γ, current L721.49/U722.497440170394 total unchanged. Fixed complete P0 K28 rank33 and target721.98 (nominal2σ gate only). Three valid affine dilation donors plus exact auxiliary projected 3D unit-ball positive electrostatic comparison on physical 2D plane: lens density A=6/5, B=36/35, λ27/25, neutral full V≥−200. Donor2 dominates .5/1 on Q K≥30. Convex mix consolidated to donor2/classical, inverse correction F(t) convex for positive denominators, exact lower derivative F′(0)≥.122331624960; all45528 distinct R10 Q children, finite F(0)≥2.991240655856, optimistic HF margin≤−.227861293227 even omit all positive tails. Thus no convex mixture of these four named floors passes fixed P0 K28 selected 721.98 gate; not arbitrary pointwise maxima, other Q forms/larger P, actual energy upper/lower or MC confidence. Independent exact projected-ball neutral self/background and derivative controls, no phase/energy change.
+
+[Author](author/README.md) · [Independent](independent/README.md).

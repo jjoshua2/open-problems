@@ -1,0 +1,27 @@
+{
+  "src": {
+    "live": "e9c58cb7f331dda7cbec8119559f5a449a1b4a91",
+    "params": {
+      "N_up": 1,
+      "N_dn": 1,
+      "R": 1.4,
+      "basis": "none"
+    },
+    "L": {
+      "sha": "2f99d517d2d1c5ce0f6490fc376ee200ee659a78",
+      "rows": [
+        "Hchain/chain_2_O_R1.4_none,-1289700415399/2000000000000,-1289700415399/1000000000000,-0.6448502076995,-1.289700415399,2,H2-INVERSE-DISTANCE-PROJECTOR,\"ready; original full continuum lower, independent exact moment and projector replay\",H2 R1.4 full continuum inverse-distance projector lower,7959,4,849a8e2f5e90ae75c3cfacf471b56b7bef379573,https://github.com/jjoshua2/open-problems/blob/636aa84634bda0d23c3535bd30e17bcd1746ddbd/CERTIFIED_LOWER_BOUNDS.md#L7959"
+      ]
+    },
+    "U": {
+      "sha": "484dce740ee66dffe56ff344cb000e1ee7c9dbe6",
+      "rows": [
+        "| Hchain/chain_2_O_R1.4_none | -577550824283/1000000000000 Ha/e | -577550824283/500000000000 Ha total | Existing explicit correlated 24-Gaussian trial with directed continuum integrals | First dedicated archival proof; nominal stronger | [Prior exact Gaussian audit](research/certified-two-electron-molecular-pair-avoidance/INDEPENDENT_AUDIT.md) |"
+      ]
+    }
+  },
+  "author": "32bdb2c73cc57256d1ce9dd1371bd7de21f9d2d3",
+  "prior": "d01983456675c5a6f892089b28965dafd9366e72",
+  "source": "914f26d805696e18051960c4fc1ed68a48bb7f57",
+  "base": "029c7c82c099c5184d3b45ef7ede142d32d9cf77"
+}

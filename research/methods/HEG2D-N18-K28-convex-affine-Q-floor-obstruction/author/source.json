@@ -1,0 +1,128 @@
+{
+  "prior": "018d44aafe32ca6ce514e7fbb8ef40652dd155bd",
+  "lower": {
+    "sha": "a4ea64a51beea8024390df21daaf63982d51da1a",
+    "rows": [
+      "HEG2D/square_18_P_9_9_0.1,24043/600,72129/100,40.071666666666,721.29,18,HEG2D-CLOSED-SHELL-DILATED-SCHUR,ready; independently exact audited full continuum H1 form,Actual planar N18 rs.1 full continuum density-dilation Schur lower,8010,5,99f4008578a3e8faa7f9368fe33f938d68753644,https://github.com/jjoshua2/open-problems/blob/f6931618d5c4f4bc0d6468b96316f5f44885bbf4/CERTIFIED_LOWER_BOUNDS.md#L8010",
+      "HEG2D/square_18_P_9_9_0.5,138487/1000000,1246383/500000,0.138487,2.492766,18,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2012,4,99f4008578a3e8faa7f9368fe33f938d68753644,https://github.com/jjoshua2/open-problems/blob/f6931618d5c4f4bc0d6468b96316f5f44885bbf4/CERTIFIED_LOWER_BOUNDS.md#L2012",
+      "HEG2D/square_18_P_9_9_1,-55851/125000,-502659/62500,-0.446808,-8.042544,18,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2013,4,99f4008578a3e8faa7f9368fe33f938d68753644,https://github.com/jjoshua2/open-problems/blob/f6931618d5c4f4bc0d6468b96316f5f44885bbf4/CERTIFIED_LOWER_BOUNDS.md#L2013",
+      "HEG2D/square_18_P_9_9_2,-183839/500000,-1654551/250000,-0.367678,-6.618204,18,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2014,4,99f4008578a3e8faa7f9368fe33f938d68753644,https://github.com/jjoshua2/open-problems/blob/f6931618d5c4f4bc0d6468b96316f5f44885bbf4/CERTIFIED_LOWER_BOUNDS.md#L2014"
+    ]
+  },
+  "official": [
+    {
+      "path": "data/HEG2D/square_18_P_9_9_0.1.json",
+      "pin": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+      "live": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 0.1,
+        "twist": "Gamma"
+      },
+      "N": 18,
+      "bc": "P",
+      "lattice": "square",
+      "rows": [
+        {
+          "E": 722.52,
+          "sigma": 0.36,
+          "method": "ph-AFQMC",
+          "dof": 18
+        },
+        {
+          "E": 722.34,
+          "sigma": 0.18,
+          "method": "FN-DMC",
+          "dof": 18
+        }
+      ]
+    },
+    {
+      "path": "data/HEG2D/square_18_P_9_9_0.5.json",
+      "pin": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9",
+      "live": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 0.5,
+        "twist": "Gamma"
+      },
+      "N": 18,
+      "bc": "P",
+      "lattice": "square",
+      "rows": [
+        {
+          "E": 9.0126,
+          "sigma": 0.0036,
+          "method": "ph-AFQMC",
+          "dof": 18
+        },
+        {
+          "E": 9.0216,
+          "sigma": 0.0036,
+          "method": "FN-DMC",
+          "dof": 18
+        }
+      ]
+    },
+    {
+      "path": "data/HEG2D/square_18_P_9_9_1.json",
+      "pin": "92bb706e3759c0a8ea8c43cacee12f6b75795a92",
+      "live": "92bb706e3759c0a8ea8c43cacee12f6b75795a92",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 1,
+        "twist": "Gamma"
+      },
+      "N": 18,
+      "bc": "P",
+      "lattice": "square",
+      "rows": [
+        {
+          "E": -4.6116,
+          "sigma": 0.0018,
+          "method": "ph-AFQMC",
+          "dof": 18
+        },
+        {
+          "E": -4.644,
+          "sigma": 0.0018,
+          "method": "FN-DMC",
+          "dof": 18
+        }
+      ]
+    },
+    {
+      "path": "data/HEG2D/square_18_P_9_9_2.json",
+      "pin": "4515097b80019c6b5c919581b0c463dadee2099c",
+      "live": "4515097b80019c6b5c919581b0c463dadee2099c",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 2,
+        "twist": "Gamma"
+      },
+      "N": 18,
+      "bc": "P",
+      "lattice": "square",
+      "rows": [
+        {
+          "E": -4.851,
+          "sigma": 0.0018,
+          "method": "ph-AFQMC",
+          "dof": 18
+        },
+        {
+          "E": -4.8906,
+          "sigma": 0.0018,
+          "method": "FN-DMC",
+          "dof": 18
+        }
+      ]
+    }
+  ],
+  "ballProof": "75bf2b88bc6e6ba54a39113ab6326ceaf075ca30",
+  "projectionProof": "research/certified-heg2d-compact-projected-ball/README.md"
+}
