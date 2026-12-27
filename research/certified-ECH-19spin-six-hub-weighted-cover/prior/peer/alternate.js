@@ -1,0 +1,20 @@
+function altWeighted(inp,exp){
+const assert=(x,m)=>{if(!x)throw Error(m)},pop=m=>{let z=0;for(;m;m&=m-1)z++;return z},key=(a,b)=>[Math.min(a,b),Math.max(a,b)].join(','),ceil=(a,b)=>a>=0n?(a+b-1n)/b:a/b,floor=(a,b)=>-ceil(-a,b),S=10n**12n;
+function local(g,w,q,old,nh){let n=g.n,edge=new Map(g.edges.map(([a,b,t])=>[key(a,b),t]));assert(g.edges.every(([a,b])=>a<nh&&b>=nh||b<nh&&a>=nh),'bipartite');
+let id=Array.from({length:n},(_,i)=>i),group=[id],seen=new Set([id.join()]);for(let h of group)for(let p of g.gens){assert(p.every((x,i)=>(x<nh)===(i<nh))&&new Set(p).size===n,'perm');assert(g.edges.every(([a,b,t])=>edge.get(key(p[a],p[b]))===t),'edge types');let z=h.map(i=>p[i]),k=z.join();if(!seen.has(k)){seen.add(k);group.push(z);}}
+let full=new Map,hub=(1<<nh)-1;for(let i=0;i<g.reps.length;i++){let m=g.reps[i],O=new Set;for(let p of group){let x=0;for(let s=0;s<n;s++)if(m>>s&1)x|=1<<p[s];O.add(x);}assert(O.size===g.mult[i]&&Math.min(...O)===m,'orbit');for(let x of O){assert(!full.has(x)&&pop(x)===Math.floor(n/2),'rank');let v=BigInt(q[i]);assert(v>0n,'q');full.set(x,pop(x&hub)%2?-v:v)}}
+let lo=null,hi=null,E=0n,norm=0n,count=0;for(let m=(1<<n)-1;m>=0;m--)if(pop(m)===Math.floor(n/2)){let v=full.get(m);assert(v!==undefined,'missing');let y=0n;for(let [a,b,t] of g.edges){let z=BigInt(w[t]);if(((m>>a)^(m>>b))&1)y+=z*(-v+2n*full.get(m^(1<<a)^(1<<b)));else y+=z*v}
+let s=v<0n?[-y,-v]:[y,v];if(!lo||s[0]*lo[1]<lo[0]*s[1])lo=s;if(!hi||s[0]*hi[1]>hi[0]*s[1])hi=s;E+=v*y;norm+=v*v;count++}
+assert(count===old.states&&count===full.size&&norm===BigInt(old.norm)&&E===BigInt(old.energy),'literal rows');for(let [r,z] of [[lo,old.rawRatio],[hi,old.rawMax]])assert(r[0]*BigInt(z[1])===r[1]*BigInt(z[0]),'ratio');assert(String(floor(lo[0]*S,lo[1]*BigInt(old.divisor)))===old.siteLower&&String(ceil(E*S,norm*BigInt(old.divisor)))===old.siteRayUpper,'round');
+return{group:group.length,states:count,orbits:g.reps.length,lo:lo.map(String),hi:hi.map(String),norm:String(norm),energy:String(E),site:old.siteLower,divisor:old.divisor};}
+let locals=[local(inp.g4,inp.w4,inp.q4,exp.exact[0],4),local(inp.g5,inp.w5,inp.q5,exp.exact[1],5),local(inp.g5,Array(7).fill(1000),inp.q5uniform,exp.uniform,5)];
+function geom(L,kind,w){let n=5*L*L,site=(x,y,t)=>5*(((x+L)%L)*L+(y+L)%L)+t,hub=[],nbr=new Map,cnt=new Map;
+for(let x=0;x<L;x++)for(let y=0;y<L;y++)for(let t of [0,1]){let h=site(x,y,t);hub.push(h);let arr=[];for(let e=0;e<3;e++){let dx=e===1?1:0,dy=e===2?1:0;let s=t===0?site(x,y,e+2):site(x+dx,y+dy,e+2),b=t===0?site(x-dx,y-dy,1):site(x+dx,y+dy,0);arr.push({b,s});cnt.set(key(h,s),Array(w.length).fill(0));}nbr.set(h,arr);}
+assert(cnt.size===6*L*L,'geometry');let copies=0,alias=0;
+for(let h of hub){let near=nbr.get(h).map(z=>z.b);let embeddings=kind===4?[[h,...near]]:near.flatMap(b=>nbr.get(b).filter(z=>z.b!==h).map(z=>[h,b,...near.filter(v=>v!==b),z.b]));
+for(let V of embeddings){let set=new Set(V),ext=new Set(),patch=[];if(set.size!==kind){alias++;continue}
+for(let [i,v] of V.entries())for(let {b,s} of nbr.get(v)){ext.add(s);let inside=set.has(b),t=kind===4?(i===0?0:inside?1:2):(i===0?0:i===1?(inside?1:2):i===4?(inside?5:6):(inside?3:4));patch.push([v,s,t]);}
+if(ext.size+set.size!==(kind===4?13:16)){alias++;continue;}copies++;for(let [v,s,t] of patch)cnt.get(key(v,s))[t]++}}
+if(kind===5&&L===2){assert(alias>0,'missing alias');return {L,kind,fail:'tree alias',alias,copies}}
+assert(alias===0,'unexpected alias');let inc=kind===4?[1,1,2]:[6,4,2,4,8,2,4];for(let v of cnt.values())assert(v.join()===inc.join(),'incidence');let m=inc.reduce((s,x,i)=>s+x*w[i],0);assert(copies===(kind===4?2:12)*L*L,'copies');let div=4*5*L*L*m/copies;assert(div===(kind===4?40000:50000),'divisor');return{L,kind,N:n,copies,inc,m,div,physical:cnt.size}}
+let covers=[];for(let L of [2,4,6,8])for(let k of [4,5])covers.push(geom(L,k,k===4?inp.w4:inp.w5));return {locals,covers};}
