@@ -1,4 +1,4 @@
-"""Two-sided comparisons of pinned HMC banks. See motion/bridge.md."""
+"""Two-sided pinned comparisons. HMC by default, optional checked Langevin inputs for three.py. See motion/bridge.md."""
 
 import argparse
 import hashlib
@@ -245,10 +245,16 @@ def audit(s, x, y, seed, default):
     return ans
 
 
-def read_bank(key, d, s, per, seed, default):
-    require(d["name"]==key and d["valid"] and not d.get("mala",False)
-            and d.get("algorithm","HMC")=="HMC" and d["rev"] < 1.e-6,
-            "requires valid direct HMC metadata")
+def read_bank(key, d, s, per, seed, default, *, mala=False):
+    require(d["name"] == key and d["valid"], "requires valid direct bank")
+    if mala:
+        require(d["algorithm"]=="MALA" and d["mala"] is True and d["rev"] is None
+                and d["logRamp"] and d["thin"]==7 and d["burn"]==4096
+                and d["step"]==[.112,.143] and d["jitter"]==0.
+                and d["chainCount"]==12, "wrong Langevin protocol")
+    else:
+        require(not d.get("mala",False) and d.get("algorithm","HMC")=="HMC"
+                and d["rev"] < 1.e-6, "requires valid direct HMC metadata")
     require(s.spin==d["spin"] and s.tw==d["tw"] and s.rs==d["rs"] and s.n==d["n"]
             and s.n in (64,128) and not s.domain and s.elastic is None,
             "unsupported trial, spin domain or elastic field")

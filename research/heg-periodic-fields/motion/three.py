@@ -278,6 +278,7 @@ def run(phase,rep,t,per,chunk,reuse):
                hashes={k:digest(k) for k in tags+keys},
                inputs=[Path("work/day",k+".npz").stat().st_mtime_ns for k in keys],
                code=hashlib.sha256(Path(__file__).read_bytes()).hexdigest())
+    cfg["bridgeSHA256"]=hashlib.sha256(Path(br.__file__).read_bytes()).hexdigest()
     path = OUT/(label+".json")
     if reuse and path.exists():
         old = json.loads(path.read_text())
@@ -286,7 +287,7 @@ def run(phase,rep,t,per,chunk,reuse):
     parts,records = [],[]
     for i,k in enumerate(keys):
         now = time.monotonic()
-        x,y,info = br.read_bank(k,meta[i],states[i],per,seed+i,True)
+        x,y,info = br.read_bank(k,meta[i],states[i],per,seed+i,True,mala=rep==2)
         rows,checks = collect(states,env,i,x,y,seed+i,chunk)
         info.update(checks=checks,seconds=time.monotonic()-now)
         print(k,round(info["seconds"],2),"s",flush=True)
@@ -378,7 +379,7 @@ def test():
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--rep",type=int,choices=(0,1),nargs="+",default=[0])
+    ap.add_argument("--rep",type=int,choices=(0,1,2),nargs="+",default=[0])
     ap.add_argument("--phase",choices=("G","C"))
     ap.add_argument("--tw",type=int,choices=(0,1))
     ap.add_argument("--per",type=int,default=8192)

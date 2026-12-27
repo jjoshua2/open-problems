@@ -47,3 +47,15 @@ The test includes the bridge torus, a periodic positive multiplier with known en
 Files under motion/data are threeCheck, three{phase}{repeat}t1{tw}p{per} and threePool summaries, all JSON. Analysis seeds begin at 47100000 with offsets for source, purpose, twist, phase and repeat. --per is the number per chain, selected systematically with random offsets for subsets. Subsets and full runs on a bank are dependent. The pool uses equal independent job weights within phase and reports results by twist and repeat. Treat any flagged job as a diagnostic before interpretation.
 
 Budget per full pair of 12 × 8192 banks on four low-priority threads is roughly 5–25 minutes and under 2 GiB, an estimate pending timing. Gas uses two full endpoint calls, two scalar calls and one common density call per chunk. Crystal uses four full calls and two additional midpoint calls. Check actual seconds and peakKiB per job, including the bank audit. Peak RSS is a process high-water mark.
+
+### Third repeat using independent Langevin chains
+
+After the two HMC repeats, use the same frozen whole and scalar updates on fresh A2 at 128/31. Compare A2 with X5 through the same symmetric sampler mixture. Both banks use crowded and dispersed starts and two fixed Langevin scales. No HMC integrator check applies to MALA. The added branch checks the actual kernel metadata including null reversal diagnostic, ramp, scales, burn, stride and chain count. Every retained position still has the pinned squared density as its target. Keep the two arms equally represented in each bridge. Correctness of this identity does not guarantee mixing.
+
+~~~bash
+source motion/env.sh
+research_cpu motion/panel.py A2 --cell 128 31 --model 'mx{p}flex' --count 2048
+research_cpu motion/three.py --rep 2 --per 1024
+~~~
+
+Preselect both full gains and both gains over the scalar control. Require positive full gains by three chain and block errors to call independent confirmation. Report both twist signs, step, time and start warnings. Keep this repeat separate. The earlier X5-based indirect estimates and the new signed repeat share X5. Do not add them as independent. The original HMC files predate the explicit bridge digest in the cache key. Use a fresh export for replay.
