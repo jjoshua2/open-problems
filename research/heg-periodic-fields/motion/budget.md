@@ -11,3 +11,7 @@ Use the remaining four-core allowance sequentially. The priority is independent 
 ## 64/30 independent repeat
 
 The 64/30 conventional R0+R1 projection failed overlap. Neither arm is retrained. Measure both final twists on R2 using the crowded-start Langevin sampler at the two previously fixed scales, with 12 chains × 8192. Primary for this follow-up is the bounded gap, checked against the original bounded result, also reporting the conventional gap. Preserve R0+R1, the frozen forecasts and the original outlier exactly. Agreement within two joint errors with both twist signs aligned supports replication. Insufficient precision on R2 alone remains inconclusive. Do not replace this batch or add it to the old forecasts.
+
+## Independent 64/31 tail check
+
+The first Mobile pair increased observed tail visits and agreed with the gradient guide. If ten or more minutes are available after the X5–A2 test, repeat the 64/31 Mobile design with disjoint seeds 2 and 3 and the same count. No change to step sizes, selection threshold or models. Compare equal-twist $P(q>30N)$ with the guide and the original direct chain occupancy, reporting if agreement with the guide fails at two combined errors. This tests Mobile separately. The guide and original chains are shared between these contrasts. Preserve direct energy and unbounded B diagnostics regardless of sign.
