@@ -1,0 +1,40 @@
+ss-16x16-0.8 samples 1280 host (np.float64(-0.4409782201911172), np.float64(-0.4409782201911172), np.float64(0.00028342591921546917), np.float64(1.0))
+nn -0.06 unweighted -0.465026 reweighted -0.435521(0.001985) ess 0.009
+nn -0.04 unweighted -0.451533 reweighted -0.436852(0.001072) ess 0.043
+nn -0.03 unweighted -0.446902 reweighted -0.438618(0.000702) ess 0.123
+nn -0.02 unweighted -0.443618 reweighted -0.440237(0.000444) ess 0.349
+nn -0.01 unweighted -0.441649 reweighted -0.441164(0.000314) ess 0.753
+nn 0.01 unweighted -0.441598 reweighted -0.439334(0.000319) ess 0.745
+nn 0.02 unweighted -0.443514 reweighted -0.435914(0.000556) ess 0.310
+nn 0.03 unweighted -0.446743 reweighted -0.430550(0.001054) ess 0.091
+nn 0.04 unweighted -0.451317 reweighted -0.423777(0.001566) ess 0.029
+nn 0.06 unweighted -0.464682 reweighted -0.411660(0.002325) ess 0.007
+diag -0.03 unweighted -0.449435 reweighted -0.431169(0.000995) ess 0.076
+diag -0.015 unweighted -0.443020 reweighted -0.437330(0.000386) ess 0.422
+diag 0.015 unweighted -0.443240 reweighted -0.440917(0.000539) ess 0.320
+diag 0.03 unweighted -0.449881 reweighted -0.438199(0.001157) ess 0.023
+axial2 -0.03 unweighted -0.448184 reweighted -0.430682(0.000865) ess 0.037
+axial2 -0.015 unweighted -0.442709 reweighted -0.437623(0.000364) ess 0.418
+axial2 0.015 unweighted -0.442941 reweighted -0.441651(0.000495) ess 0.308
+axial2 0.03 unweighted -0.448657 reweighted -0.439529(0.001004) ess 0.022
+nn -0.03 diag -0.02 unweighted -0.442040 reweighted -0.440036(0.000289) ess 0.724
+nn -0.03 diag -0.01 unweighted -0.443503 reweighted -0.439891(0.000373) ess 0.435
+nn -0.03 diag 0.01 unweighted -0.452285 reweighted -0.436976(0.001218) ess 0.026
+nn -0.03 diag 0.02 unweighted -0.459732 reweighted -0.436299(0.001813) ess 0.007
+nn -0.02 diag -0.02 unweighted -0.441619 reweighted -0.439738(0.000267) ess 0.745
+nn -0.02 diag -0.01 unweighted -0.441661 reweighted -0.440729(0.000278) ess 0.798
+nn -0.02 diag 0.01 unweighted -0.447518 reweighted -0.438688(0.000844) ess 0.074
+nn -0.02 diag 0.02 unweighted -0.453419 reweighted -0.436969(0.001365) ess 0.015
+nn -0.01 diag -0.02 unweighted -0.442491 reweighted -0.438238(0.000323) ess 0.512
+nn -0.01 diag -0.01 unweighted -0.441115 reweighted -0.440494(0.000254) ess 0.926
+nn -0.01 diag 0.01 unweighted -0.444103 reweighted -0.440345(0.000568) ess 0.236
+nn -0.01 diag 0.02 unweighted -0.448510 reweighted -0.438545(0.000998) ess 0.042
+nn 0.01 diag -0.02 unweighted -0.448161 reweighted -0.431346(0.000962) ess 0.096
+nn 0.01 diag -0.01 unweighted -0.443904 reweighted -0.435856(0.000519) ess 0.301
+nn 0.01 diag 0.01 unweighted -0.441209 reweighted -0.441142(0.000363) ess 0.922
+nn 0.01 diag 0.02 unweighted -0.442732 reweighted -0.441183(0.000540) ess 0.409
+nn 0.02 diag -0.02 unweighted -0.453013 reweighted -0.426296(0.001441) ess 0.039
+nn 0.02 diag -0.01 unweighted -0.447265 reweighted -0.431191(0.000978) ess 0.104
+nn 0.02 diag 0.01 unweighted -0.441704 reweighted -0.439359(0.000406) ess 0.709
+nn 0.02 diag 0.02 unweighted -0.441808 reweighted -0.440949(0.000489) ess 0.719
+exit 0 peak_rss_kb 107072

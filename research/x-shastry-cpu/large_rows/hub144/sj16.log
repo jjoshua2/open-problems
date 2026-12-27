@@ -1,0 +1,10 @@
+ss-16x16-0.8 host -0.441579(0.000269) samples 1280 acc 0.136 22s
+  it 1: E/N -0.441579 ess 1.000 max|v| 0.0083 380s
+  it 5: E/N -0.474443 ess 0.001 max|v| 0.0719 381s
+  it 10: E/N -4.185304 ess 0.001 max|v| 0.0881 382s
+  it 15: E/N -1776.859404 ess 0.001 max|v| 0.1095 383s
+  it 20: E/N -1776.859404 ess 0.001 max|v| 0.1095 384s
+  it 25: E/N -1776.859405 ess 0.001 max|v| 0.1095 385s
+final reweighted E/N -1776.859405 chain-se 90.183249 ess 0.001
+v=0 energy/N -0.441579 vs host -0.441579
+exit 0 peak_rss_kb 524004
