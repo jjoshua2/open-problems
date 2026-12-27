@@ -878,3 +878,7 @@ Actual Molecule/HHe-R1.4632_q1_s0_none, full all-electron fixed-nuclei continuum
 | Instance | Physical upper | Storage total | Certificate | Status | Audit |
 |---|---:|---:|---|---|---|
 | Molecule/HHe-R1.4632_q1_s0_none | −2.969861352255 Ha | −2.969861352255 | Explicit normalized spatial-singlet ECG continuum Rayleigh | Strict active upper, nominal JC stronger | [Independent FULL PASS](research/certified-HeH-plus-multiple-bound-singlet-triplet-levels/independent/README.md) |
+
+## O441 h4 compatible nine-tile exact trial (December 27)
+
+Actual TFIsing square 441 open, h=4 Pauli convention. Exact 7×7 globally spin-inversion-symmetric weighted NN Jastrow product across nine tiles, intertile ZZ expectation zero; independent one-site frontier method and all49 hole partitions reproduced. Total U−1812.433242689721, approximately −4.10982594714/site. First dedicated exact upper, nominal PEPS−1819.98054 stronger. [Independent FULL PASS](research/methods/TFI-nested-Hamming-rank-transfer/independent/README.md).
