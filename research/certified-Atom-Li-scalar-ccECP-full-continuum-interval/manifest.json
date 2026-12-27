@@ -1,0 +1,14 @@
+{
+  "title": "Actual Li scalar ccECP full continuum sub-microhartree interval",
+  "status": "author pending independent audit",
+  "files": {
+    "source.json": "ad40a96ea16a2c31469b83ba0b0787b388adbfb5",
+    "ccECP.dat": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+    "q-coarse.json": "fbed23324a23b830a7e2dffcfdf7beae3a6d5c3e",
+    "q-fine.json": "7e8b547cbf70ba960a9dc8eeb5deffd30b239449",
+    "README.md": "b95a820ab8da0bf61660fdaa605124f27d5f795d",
+    "verify.js": "f55bbc51991ca121ea2704a499bbf70994a551ed",
+    "proposal.js": "4496bdb4642db5272f5ef23f8598c38a2fa06328",
+    "rows.json": "bab5ad4ffab5dacf3d8119035b3a27f00e30bf34"
+  }
+}

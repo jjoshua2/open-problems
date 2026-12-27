@@ -1,0 +1,41 @@
+{
+  "actual": "Hubbard/square_64_P_28_8",
+  "fresh": {
+    "pin": "d89ea4d6063f459e5d64b66eaa7623a83a7a942a",
+    "live": "d89ea4d6063f459e5d64b66eaa7623a83a7a942a",
+    "equal": true,
+    "params": {
+      "Nf": 28,
+      "U": 8
+    },
+    "n": 64,
+    "model": "Hubbard",
+    "lattice": "square"
+  },
+  "priorLocalAuthor": "79fe22179628fc4842f6c88a9c161e89033f782c",
+  "priorLocalPeer": "c910422f82e00bdcae5ca4fbc5cca51c416902f6",
+  "priorMPS": "97c9955241cbf0417df66c17f7b7782996bbc09c",
+  "rawPerSite": [
+    "-114141224512199350492128259279228735742138770627422635890576",
+    "165064248401255327915637966472243907267303558389028381484869"
+  ],
+  "U": "-44255726720000",
+  "localFormula": "-256+4(28+m)+.387(28-m) total",
+  "Ts": [
+    "5000000000",
+    "10000000000",
+    "15000000000",
+    "20000000000",
+    "25000000000",
+    "30000000000",
+    "40000000000",
+    "50000000000",
+    "75000000000",
+    "100000000000",
+    "150000000000",
+    "200000000000",
+    "250000000000",
+    "500000000000"
+  ],
+  "gate": "actual fixed M0 P(S>=25)<=.01 continuously through T>=.025, strengthen free and local dimension controls, preserve m24 nonqualification"
+}

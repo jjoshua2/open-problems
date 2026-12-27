@@ -1,0 +1,9 @@
+{
+  "title": "Actual P64 p28 U8 ordinary spin thermal spectrum clipping",
+  "files": {
+    "source.json": "6d92e9a793ddab22fc96f07c6836aad9137f1626",
+    "verify.js": "ed186508ff5d0ecc9cedefde7ba57b1bfd5b081b",
+    "rows.json": "791a1c96d66e8ce7004e0bf334742fe3c32c5ba8",
+    "README.md": "b5fd4bae32a1feb8cd3e1431ca8edb4f0e59cc00"
+  }
+}

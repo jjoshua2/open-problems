@@ -8244,3 +8244,11 @@ Actual finite10 orbitals/spin U4 e_d−2, real identical spin binary64 star, no 
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Impurity/SB-DMFT-MT-HF_9 | -23300947155760/1000000000000 | -23300947155760/1000000000000 | IMPURITY-MT-HF9-ALL-FOCK-EXACT-BRACKET | ED calibration; independently exact full-Fock lower via 121 rank sectors and separate positive q charge trials |
+
+## Actual Li scalar ccECP full continuum radial exact interval (known one-valence calibration)
+
+Actual Atom/Li_q0_s1_none_ccecp, isolated Z3 core2, basis none, one valence spin-up. Exact archival PySCF v2.3/v2.11 ccECP parameter file and independent gzip extraction; full radial angular decomposition, Neumann split R40 with exact far tail, cell interpolation outward curvature, nodal Schur completion and directed LDL. All fine6200 pivots positive at L−.196853000000, coarse3100 controls and l≥1 floor−.15, next−.1968528 fails row5671 (scoped nonwin). Trial exact U−.196852638265, width .361735µHa; old L−.197359 +.000506, known quoted CCSD(T)/CBS−.19685279(1) contained. No finite-basis restriction on lower, no all-electron Li or SOC interpretation. [Independent FULL PASS](research/certified-Atom-Li-scalar-ccECP-full-continuum-interval/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Li_q0_s1_none_ccecp | -196853/1000000 Ha total | -196853/1000000 | ATOM-LI-SCALAR-CCECP-RADIAL-SCHUR | ready; independently exact full continuum one-valence calibrated lower; all angular channels and tail | 

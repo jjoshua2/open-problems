@@ -2775,3 +2775,16 @@ Actual same physical finite U2.3,J.4 eV 3-band no-SOC sources and robust ordered
 | TB19 grand joint box | abs μ≤.02 | .020 | .998108037081 | .025: .989717642757 |
 
 All72 exact rows and naive/rank/common comparator controls. TB9 naive/rank sufficient .010/.010/.005 in canonical/grand0/grand±.02 respectively, common same-target negative gaps −.057039935331/−.097615032727/−.137615032727 nonqualified, not physical instability. TB19 canonical naive/rank .010/.015, common trace .100 lower .991665895891, highest grid only (no maximum assertion); grand0 naive/rank .002 and common trace .005; grand±.02 naive/rank .001 and common trace .002. All next-grid nonwins are lower-bound failures, not actual occupancy failures. No actual Tc, total-S, local Hund or valence, transport, continuum/TDL/phase or new energy. Existing stronger lower/upper and prior ground-support constraints unchanged. [Independent FULL PASS](research/certified-TB-DMFT9-TB-DMFT19-canonical-grand-Gibbs-support/independent/README.md).
+
+### Actual P64 p28 U8 physical-spin thermal tail in fixed M0
+
+Hubbard/square_64_P_28_8, actual 8×8 P, N28+28 total56, U8 unshifted t1. Prior exact same-sector archived MPS U≤−44.25572672 total, local plaquette tangent L_m=−256+4(28+m)+.387(28−m) with L25−42.839>U implies S≤24 ground support, not singlet. For exact SU2 and fixed M0 Gibbs, P(S≥m)=Z_(28+m,28−m)/Z_(28,28); no 2S+1 magnetic factor, not full magnetic ensemble and not η spin. Positive complementary trace≥exp(−U/T) yields B/(1+B) upper; eigenvalue-wise clip ordered free kinetic a+b√2 lower with scalar L_m via minimax, NOT noncommuting operator max. Literal periodic dispersion and free histogram 1381/1099/845/619/391 bins, m25 three clipped bins444 det, m24 ten bins but all14 nonqualified. All70 rows and alternate directed exponent controls280 tighter, same displayed P.
+
+| Physical event | Continuous sufficient 0<T/t≤ | Upper probability at cap | Next grid |
+|---|---:|---:|---|
+| S≥25 | .100 | .000409775767 | .150: .058821748937 proof nonwin |
+| S≥26 | .500 highest tested | .004260350844 | Unrun |
+| S≥27 | .500 highest tested | .000000009999 | Unrun |
+| S≥28 | .500 highest tested | .000000000001 | Unrun |
+
+For m25 ≥99% complementary support through .100 vs local dimension .030, free dimension .010, free trace .050. At .025 ≤1e−12, .050 ≤2.27e−10 vs free .003867981243. For m26–28 free trace already stronger than local, no added clip gain; highest tested not temperature maximum. No actual monotonicity/transition, ground spin assignment, transport, phase, TDL or energy change. [Independent FULL PASS](research/certified-Hubbard-P64-p28-U8-fixed-M0-high-spin-thermal/independent/README.md).
