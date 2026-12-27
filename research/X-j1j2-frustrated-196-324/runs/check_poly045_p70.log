@@ -1,0 +1,4 @@
+init 0
+configs 16 max |dre| 2.98001623377786e-11 max sign 0.0
+chain of 200 exchanges: median, largest difference 1.290345608140342e-11 1.6919095457978983e-07 sign differences 0
+peak_rss_kb 453468
