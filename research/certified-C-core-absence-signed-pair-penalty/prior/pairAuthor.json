@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "scope": "actual ten all-electron full continuum atomic lower improvements, 157 Fock blocks/3025 positive outward integer LDL pivots; 4 negative controls, exact full n3 distance and core block reserve, no global record",
+  "files": {
+    "verify.js": "54199417070d5f278d28f110b564ef8b9e4da29d",
+    "pair.json": "a6d14710c6ee50034a9ee3c74d308ad7af301168",
+    "pair_block_bounds.json": "1ae2dd9264e74d4eea1860d0ff9146042fe6ff4e",
+    "exact_rows.json": "9d4de28096b47881d4f06a032ee5087ac8664279",
+    "negative_rows.json": "e29319c5595126eb1efc8bef637ca530f18f59cd",
+    "official_sources.json": "e0cb9e3ddf05c3a0eb64a2af8c8709d1523aac16",
+    "comparators.json": "0172af1972bcf7e6b7559bb4ed4a563fa87fe81b",
+    "screen.js": "d32b832609be8aa3cf2f6312d79d2d90ad7e58bc",
+    "numerical_screen.json": "0c7bcf807c4e2008d36d525dcebb264618dadc41",
+    "README.md": "2a350424d52489e3d6b800d03dcd5020f5745ffb",
+    "LICENSE.source": "b4ef87f2b60a214ca3eb2819f899940fb1ef0c2b"
+  }
+}

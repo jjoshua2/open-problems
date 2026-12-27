@@ -1,0 +1,12 @@
+{
+  "exactMinima": 235,
+  "pivots": 8428,
+  "metric": 297073,
+  "positiveAll": 7,
+  "negativePaired": 7,
+  "negativeS2": true,
+  "physicalExactFields": 19,
+  "spatialFloor12": 15,
+  "S2GateExact": true,
+  "scope": "all independently reconstructed positive and upper-negative, exact minima author match; independent factor scale1e13"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "author exact hosted pending independent",
+  "files": {
+    "README.md": "d4996f3513f113fa5f0fda0c1a80456322fc0dee",
+    "verify.js": "79b9d27aa6a662f73e02badd425e7bff9e1744f2",
+    "rows.json": "19ec45fb5eec066c5cdc6151d6b0672d7fb0bb1f",
+    "source-readbacks.json": "28923c7b8fcbafb063c1312687220057be71474a",
+    "anchors.json": "2761c18274eb01f4bb1a0de8298aabd490f1ac93"
+  },
+  "scope": "Actual C neutral Mz1 and C+ Mz1/2, split 1s/2s/2p compressed distance, exact Slater upper, named core occupancy and saturated-spin exclusion, no energy/phase",
+  "dependencies": {
+    "previousTwoShell": "9c2063e5346937d78db4240af65e3c4a5235ca90"
+  }
+}

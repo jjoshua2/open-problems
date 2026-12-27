@@ -1173,3 +1173,12 @@ Actual neutral all-electron Atom/Li_q0_s1_none, prior exact ECG494 U−7.4780138
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Li_q0_s1_none | −7.478032911605 Ha | −7.478032911605 | Exact exponent-conditioned ECG rank594 |
+
+## Neutral C archival S1 Slater trial and exact spin-lowered transfer (December 27)
+
+Actual neutral all-electron carbon Z6, prior independently audited explicit S1 trial and now separate exact highest-weight and spin-lowering verification. U−37.529525772329 Ha, admissible in fixed Mz1 4+2 and Mz0 3+3, not new improved trial energy. Nominal VMC−37.84478±.00002/−37.844811 stronger. No ground S1 claim. [Independent FULL PASS](research/certified-C-core-absence-signed-pair-penalty/INDEPENDENT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/C_q0_s0_none | −37.529525772329 Ha | −37.529525772329 | Exact spin-lowered prior S1 Slater trial |
+| Atom/C_q0_s2_none | −37.529525772329 Ha | −37.529525772329 | Exact prior S1 highest-weight Slater trial |

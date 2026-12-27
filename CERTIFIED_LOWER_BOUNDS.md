@@ -8381,3 +8381,12 @@ Actual neutral all-electron N, Z=N=7, fixed Mz1/2 and3/2 (4+3,5+2), source pins/
 |---|---:|---:|---|---|
 | Atom/N_q0_s1_none | -5837/100 Ha | -5837/100 | ATOM-N-CORE-PENALTY | ready; independently verified full continuum global lower |
 | Atom/N_q0_s3_none | -5837/100 Ha | -5837/100 | ATOM-N-CORE-PENALTY | ready; independently verified full continuum fixed species lower |
+
+## Neutral C charge-scaled signed core penalty full-continuum lower transfer (December 27)
+
+Actual neutral carbon Z=N=6 fixed Mz0 and1, all-electron full continuum. Existing independently certified recipient B1 inverse-pair n3 reserve, exact pair erasure and all omitted n≥4/continuum. Donor O20/40/20 unscaled exact negative controls; fixed scale9/16 yields separately H−(45/4)(I−P2),H−(45/4)(2−n1)≥−40.733 and H−(45/2)P0≥−40.4621. Unpenalized **−201301/5000 Ha =−40.4602**, strict +.0198 over−40.48 but narrowly misses .02 material threshold; −40.46 fixed surrogate strict upper-matrix negative pivots, not physical obstruction. Mz0 includes all integer spin irreps, global scalar. All 235 positive blocks 8428 pivots 297073 checks and seven paired exact negative controls/S2 gate. Fresh official pin/live both sources matched by peer. Prior S1 trial U−37.529525772329 spin lowered into Mz0; stronger nominal VMC retained. S≥2 trial floor −40.1934 below U, S3 floor−29.2082 improves exclusion, no new energy record or actual ground spin. [Independent FULL PASS](research/certified-C-core-absence-signed-pair-penalty/INDEPENDENT.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/C_q0_s0_none | -201301/5000 Ha | -201301/5000 | ATOM-C-CORE-PENALTY | ready; independently verified full continuum global lower |
+| Atom/C_q0_s2_none | -201301/5000 Ha | -201301/5000 | ATOM-C-CORE-PENALTY | ready; independently verified full continuum fixed species lower |

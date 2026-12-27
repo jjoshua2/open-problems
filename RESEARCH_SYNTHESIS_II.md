@@ -65,3 +65,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## Li594 conditioned exponent proposal: small accuracy gain, diminishing matched benefit (December 27)
 
 [Independent FULL PASS](research/certified-Li-594-exponent-conditioned-control-nonwin/INDEPENDENT.md): exact gain19.021294–19.021295µHa compared to prior494, vs fixed control18.581974–18.581975µHa. Conditioned edge shrinks 1.113489→.690450→.439319µHa across fixed ranks, both fallback20µHa and narrower 2σ edges fail. Preserve attained rigorous upper; no posthoc cap or speed claim, conventional baseline already captures most improvement. All source, pool and restart witnesses independently checked.
+
+## Third heldout positive core penalty transfer to C (December 27)
+
+[Independent FULL PASS](research/certified-C-core-absence-signed-pair-penalty/INDEPENDENT.md): O fixed λ20/40/20 fail, hydrogenic Z² scaled9/16 on qualified C B1 surrogate yields d≥.71525 vs prior Mz1 .46160, and newly global scalar constraint using exact spin-lowered existing U. N B0 and O B2 distinct recipient pair masks successfully transfer without refitting the penalty beyond charge scaling; this is evidence for a practical heuristic only, not universal scaling law. Global lower strict+.0198 narrowly misses .02 gate; exact fixed surrogate negative controls prove limit of this specific method. S3 separation strengthens; S0/1/2 remain unresolved.
