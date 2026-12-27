@@ -5,6 +5,12 @@ import base64, json, subprocess, sys, urllib.parse as U
 R = "jjoshua2/open-problems"; UP = "quantum-many-body-leaderboard/open-problems"; name = sys.argv[1]; dry = "--dry" in sys.argv; op = "--open" in sys.argv
 E = json.loads(r"""[
  {
+  "branch": "submit-heg3d-fcc-184-161-23-rs30-capped-sjb-20261227",
+  "meta": "submissions/HEG3D/fcc_184_P_161_23_30/2026-12-27_jjoshua2_capped-three-body-sjb/metadata.yaml",
+  "title": "HEG3D fcc, 184 electrons (161 up, 23 down), rs 30: capped three-body Slater-Jastrow-backflow",
+  "body": "**Instance:** HEG3D/fcc_184_P_161_23_30\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.02257584 \u00b1 0.00000022 hartree per electron. The listed value is -0.0224608(5), VMC (SJ) of Azadi and Drummond (2022), so this is 115.0 microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n"
+ },
+ {
   "branch": "submit-heg3d-fcc-184-161-23-rs50-capped-sjb-20261227",
   "meta": "submissions/HEG3D/fcc_184_P_161_23_50/2026-12-27_jjoshua2_capped-three-body-sjb/metadata.yaml",
   "title": "HEG3D fcc, 184 electrons (161 up, 23 down), rs 50: capped three-body Slater-Jastrow-backflow",
