@@ -2519,3 +2519,12 @@ Actual TFIsing/square_121_O_4 11×11 open,121 spins220 physical NN h4 Pauli, pin
 |---|---|---|
 | TFIsing/square_121_O_4 | Full finite physical gap E1−E0 (J total) | [2.268119811,5.946856465658] |
 | TFIsing/square_121_O_4 | Actual explicit odd central-row Rayleigh interval (J total; not eigenvalue) | [−492.797332581169,−492.797332334342] |
+
+## Actual HH O32 finite opposite-charge nearest-neighbor ground expectation
+
+Actual HubbardHolstein/chain_32_O_e32_U1_w5_g4 open fixed16+16, full oscillator, unshifted n. Completion of square and centered electron C with weighted m6 clipped windows, λ=9/8, all local populations exact, H+λA≥−188.8 total. With pinned U−194.921700806017 the uniform random bond occupation (2,0)/(0,2) probability≥.175532639599, expected count≥5.441511827569 over31, for arbitrary mixed grounds. Not deterministic integer count or each bond, no CDW/Mott/sign/thermal/phase/TDL. m4 λ1 .115078904651 and m6 λ1 .163222797405, λ.5 raw−.149621157823 nonwin. All16720 local rows and25 unique chunks independently checked, all controls. Energy unchanged. [Independent exact proof](research/certified-HH-O32-opposite-charge-nearest-neighbor/independent/README.md).
+
+
+## Finite degree-two TFI integrated longitudinal susceptibility
+
+Actual TFIsing/chain_8_P_2, seven actual source IDs, eight beta rows for this one case. Zero-source per-site static longitudinal Duhamel χ, full finite Gibbs; spatial degree≤2, time ring truncated signed lengths and retained disjoint4-hop reversal pattern. C=(1−exp(−2hβ))/h, B=2C, R=(2030/192)C^4, χ≤C(1+B+B²+B³)/(1−R) if strict R<1; at h2 all β>0 uniform χ≤3072/521. Eight β8,4,2,1,.5,.25,.125,.0625 path caps 5.896353167/5.896346338/5.876056576/4.944672761/2.234084217/.807125409/.321681147/.141897205; first four strict vs classical comparator and βN, four nonwins retain stronger classical. Continuous fixed 0<T≤1 strict comparison, no actual susceptibility monotonic claim. Finite static ground response follows β∞; fixed β compatible local-limit integrated correlations by Fatou, not pressure differentiability/all states or phase/gap/critical claim. h1/.5 sufficient all-temperature criterion nonwins, not divergence. Exact finite controls and independent 50-digit arithmetic. [Independent exact proof](research/certified-TFIsing-chain-integrated-longitudinal-susceptibility/independent/README.md).

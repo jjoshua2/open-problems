@@ -1,0 +1,5 @@
+# Finite degree-two TFI integrated longitudinal susceptibility
+
+Actual TFIsing/chain_8_P_2, seven actual source IDs, eight beta rows for this one case. Zero-source per-site static longitudinal Duhamel χ, full finite Gibbs; spatial degree≤2, time ring truncated signed lengths and retained disjoint4-hop reversal pattern. C=(1−exp(−2hβ))/h, B=2C, R=(2030/192)C^4, χ≤C(1+B+B²+B³)/(1−R) if strict R<1; at h2 all β>0 uniform χ≤3072/521. Eight β8,4,2,1,.5,.25,.125,.0625 path caps 5.896353167/5.896346338/5.876056576/4.944672761/2.234084217/.807125409/.321681147/.141897205; first four strict vs classical comparator and βN, four nonwins retain stronger classical. Continuous fixed 0<T≤1 strict comparison, no actual susceptibility monotonic claim. Finite static ground response follows β∞; fixed β compatible local-limit integrated correlations by Fatou, not pressure differentiability/all states or phase/gap/critical claim. h1/.5 sufficient all-temperature criterion nonwins, not divergence. Exact finite controls and independent 50-digit arithmetic.
+
+[Author](author/README.md) · [Independent audit](independent/README.md).

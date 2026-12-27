@@ -1,0 +1,320 @@
+[
+  {
+    "id": "6-1-2",
+    "m": 6,
+    "lambda": [
+      1,
+      2
+    ],
+    "cases": [
+      {
+        "n": 1,
+        "chunks": [
+          {
+            "path": "6-1-2-n1-0.json",
+            "sha": "eb2af5256688fd3a99a0f334557b9da03fc29a98",
+            "offset": 0,
+            "count": 4
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "chunks": [
+          {
+            "path": "6-1-2-n2-0.json",
+            "sha": "cf0b1c21042b3f2e578ec536b9a0e05a07a13d0b",
+            "offset": 0,
+            "count": 16
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "chunks": [
+          {
+            "path": "6-1-2-n3-0.json",
+            "sha": "52a19d4398d3b71a485f81ab237a7f7041b6316c",
+            "offset": 0,
+            "count": 64
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "chunks": [
+          {
+            "path": "6-1-2-n4-0.json",
+            "sha": "edf1e4aaf0e53ffd64180ec2af256df18032b6e7",
+            "offset": 0,
+            "count": 256
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "chunks": [
+          {
+            "path": "6-1-2-n5-0.json",
+            "sha": "e176dafda3e61fb897d87d24d313495ba3d1c5ea",
+            "offset": 0,
+            "count": 1024
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "chunks": [
+          {
+            "path": "6-1-2-n6-0.json",
+            "sha": "d29962efeb04f74ef5d134c0a0854cb9a35b55e8",
+            "offset": 0,
+            "count": 2000
+          },
+          {
+            "path": "6-1-2-n6-2000.json",
+            "sha": "0ea635646cdbaed7ff7163b90b7523f3e531dc66",
+            "offset": 2000,
+            "count": 2000
+          },
+          {
+            "path": "6-1-2-n6-4000.json",
+            "sha": "598872e5c769af10d550fbdaf15ca911582cb1c9",
+            "offset": 4000,
+            "count": 96
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6-1-1",
+    "m": 6,
+    "lambda": [
+      1,
+      1
+    ],
+    "cases": [
+      {
+        "n": 1,
+        "chunks": [
+          {
+            "path": "6-1-1-n1-0.json",
+            "sha": "eb2af5256688fd3a99a0f334557b9da03fc29a98",
+            "offset": 0,
+            "count": 4
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "chunks": [
+          {
+            "path": "6-1-1-n2-0.json",
+            "sha": "49844c0b87cd1fa044fd25b63b42070f36c2a84f",
+            "offset": 0,
+            "count": 16
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "chunks": [
+          {
+            "path": "6-1-1-n3-0.json",
+            "sha": "df16bcbafb79179d3fa12c4c629fd62cbeef6c99",
+            "offset": 0,
+            "count": 64
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "chunks": [
+          {
+            "path": "6-1-1-n4-0.json",
+            "sha": "28d1a501a8bcefb685346bbf101802cd25b8134d",
+            "offset": 0,
+            "count": 256
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "chunks": [
+          {
+            "path": "6-1-1-n5-0.json",
+            "sha": "a23f7792f8cc9f64190b9dcd3e19cc9197a06fa4",
+            "offset": 0,
+            "count": 1024
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "chunks": [
+          {
+            "path": "6-1-1-n6-0.json",
+            "sha": "6d84780ac7b49a081f7c834ae6c4e18348ab5570",
+            "offset": 0,
+            "count": 2000
+          },
+          {
+            "path": "6-1-1-n6-2000.json",
+            "sha": "5a2f2c80a3acc25e06d209a35d2cd82c04d02ba0",
+            "offset": 2000,
+            "count": 2000
+          },
+          {
+            "path": "6-1-1-n6-4000.json",
+            "sha": "b16ea294ed383f6a0ace7e6fcc8556d92f742a4e",
+            "offset": 4000,
+            "count": 96
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4-1-1",
+    "m": 4,
+    "lambda": [
+      1,
+      1
+    ],
+    "cases": [
+      {
+        "n": 1,
+        "chunks": [
+          {
+            "path": "4-1-1-n1-0.json",
+            "sha": "eb2af5256688fd3a99a0f334557b9da03fc29a98",
+            "offset": 0,
+            "count": 4
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "chunks": [
+          {
+            "path": "4-1-1-n2-0.json",
+            "sha": "0870bb8690ae0b1660d2c7e7c204acd159adece9",
+            "offset": 0,
+            "count": 16
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "chunks": [
+          {
+            "path": "4-1-1-n3-0.json",
+            "sha": "952fdd501b750b2cf6455d45eea627726f849c18",
+            "offset": 0,
+            "count": 64
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "chunks": [
+          {
+            "path": "4-1-1-n4-0.json",
+            "sha": "7d7738f111af732ffe55d852f41aff80e25efa51",
+            "offset": 0,
+            "count": 256
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6-9-8",
+    "m": 6,
+    "lambda": [
+      9,
+      8
+    ],
+    "cases": [
+      {
+        "n": 1,
+        "chunks": [
+          {
+            "path": "6-9-8-n1-0.json",
+            "sha": "eb2af5256688fd3a99a0f334557b9da03fc29a98",
+            "offset": 0,
+            "count": 4
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "chunks": [
+          {
+            "path": "6-9-8-n2-0.json",
+            "sha": "c9565c38712397dcb80d97a7b649569c5616c7b6",
+            "offset": 0,
+            "count": 16
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "chunks": [
+          {
+            "path": "6-9-8-n3-0.json",
+            "sha": "37e33fb47173f203173efdb5e41a7b1a6326f59a",
+            "offset": 0,
+            "count": 64
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "chunks": [
+          {
+            "path": "6-9-8-n4-0.json",
+            "sha": "3344e9f0a0e6131b0c5a71401441a75ba2402791",
+            "offset": 0,
+            "count": 256
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "chunks": [
+          {
+            "path": "6-9-8-n5-0.json",
+            "sha": "6022a03882bb272e2e7f93d6564183e456fd82ae",
+            "offset": 0,
+            "count": 1024
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "chunks": [
+          {
+            "path": "6-9-8-n6-0.json",
+            "sha": "a3738c28f62a02b7bbc543b2d8a334d10445eabc",
+            "offset": 0,
+            "count": 2000
+          },
+          {
+            "path": "6-9-8-n6-2000.json",
+            "sha": "18240feeabec2bedb81ef21d480b1cc0c8f34946",
+            "offset": 2000,
+            "count": 2000
+          },
+          {
+            "path": "6-9-8-n6-4000.json",
+            "sha": "e788d9f7ed3e847cca82e992c75f891d359774bb",
+            "offset": 4000,
+            "count": 96
+          }
+        ]
+      }
+    ]
+  }
+]

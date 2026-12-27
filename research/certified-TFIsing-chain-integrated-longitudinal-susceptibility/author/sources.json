@@ -1,0 +1,72 @@
+[
+  {
+    "id": "chain_8_P_2",
+    "sha": "7c840e3e3037e1aaa10371ccca0a49b051cac4ac",
+    "pin": "7c840e3e3037e1aaa10371ccca0a49b051cac4ac",
+    "match": true,
+    "N": 8,
+    "h": 2,
+    "bc": "P",
+    "source": "Total energy, H = - sum_i Z_i Z_{i+1} - h sum_i X_i (Pauli) on the periodic 8-site chain (8 bonds), h = 2; scipy eigsh over the full space of 256 states. E/N = -2.127270559."
+  },
+  {
+    "id": "chain_8_P_0.5",
+    "sha": "ff052fdf24c6206db80b10e0d409d2cc6c977ff5",
+    "pin": "ff052fdf24c6206db80b10e0d409d2cc6c977ff5",
+    "match": true,
+    "N": 8,
+    "h": 0.5,
+    "bc": "P",
+    "source": "Total energy, H = - sum_i Z_i Z_{i+1} - h sum_i X_i (Pauli) on the periodic 8-site chain (8 bonds), h = 0.5; scipy eigsh over the full space of 256 states. E/N = -1.063635279."
+  },
+  {
+    "id": "chain_10_O_1",
+    "sha": "8fcaee5631b01b641812728017de234ddbdebbdc",
+    "pin": "8fcaee5631b01b641812728017de234ddbdebbdc",
+    "match": true,
+    "N": 10,
+    "h": 1,
+    "bc": "O",
+    "source": "|reproduced - stored| = 2.66e-14 (relative 2.15e-15); within 1e-9 relative. Sector none, dimension 1024, 81 Lanczos steps (the file states no residual). The stored value is the source's own ED (varbench@2024-10-22), so two codes agree; a third code, E1's node Lanczos (qmbl-runs/qmbl-verify/out/E1-exact-recompute/results/TFIsing__chain_10_O_1.json), gives -12.381489999654757 (3.55e-15 from the cost run). Also read by VB4-tfising-tv#3 (scope value: ed.py lines 7-10; vmc.py lines 20-51, 73-78)."
+  },
+  {
+    "id": "chain_10_P_1",
+    "sha": "517f3246dedb5f7fe1c5571d24c9477d768a1d38",
+    "pin": "517f3246dedb5f7fe1c5571d24c9477d768a1d38",
+    "match": true,
+    "N": 10,
+    "h": 1,
+    "bc": "P",
+    "source": "Real recomputation (code and output file). |E - stored| = 0 (relative 0). Second determination: E1's ED -12.784906442999334 (residual 7.90e-12) and closed form -12.784906442999322 agree to 1.24e-14; the stored value is VarBench's exact solution. Also read by VB4-tfising-tv#0 (scope value: exact_ising_1d.py: energy = sum_{i<L} -sqrt(1 + Gamma^2 + 2 Gamma cos(pi (2i+1)/L)))."
+  },
+  {
+    "id": "chain_200_O_1",
+    "sha": "4a0c0a12901060c587057188c433f87afd9c832f",
+    "pin": "4a0c0a12901060c587057188c433f87afd9c832f",
+    "match": true,
+    "N": 200,
+    "h": 1,
+    "bc": "O",
+    "source": "Table 2, row '1D TFIM', column E_Adam/N; sources/2608.18065.html; version read: arXiv v1 (HTML, sources/2608.18065.html); no journal version (arXiv metadata, 2026-11-26) | Eq. (37): H = -J sum_{i=1}^{N-1} σ^z_i σ^z_{i+1} - h sum_i σ^x_i with Pauli matrices, open boundaries, J = 1 = h; N = 200 spins (Fig. 2 text); Table 2 columns E_Adam/N, E_minSR/N, E_ref/N."
+  },
+  {
+    "id": "chain_32_P_0.5",
+    "sha": "e87d09dcc0b0b6561f41242c122cd73c4b34ef39",
+    "pin": "e87d09dcc0b0b6561f41242c122cd73c4b34ef39",
+    "match": true,
+    "N": 32,
+    "h": 0.5,
+    "bc": "P",
+    "source": "Real recomputation (code and output file). |E - stored| = 0 (relative 0). Second determination: the closed form matches E1's ED at N = 16, 18, 20 (h = 0.5, 1) to < 4e-12; the stored value is VarBench's exact solution. Also read by VB4-tfising-tv#1 (scope value: exact_ising_1d.py: energy = sum_{i<L} -sqrt(1 + Gamma^2 + 2 Gamma cos(pi (2i+1)/L)))."
+  },
+  {
+    "id": "chain_32_P_1",
+    "sha": "3129ebbadc679638c90d35173fd3b16c396e03f8",
+    "pin": "3129ebbadc679638c90d35173fd3b16c396e03f8",
+    "match": true,
+    "N": 32,
+    "h": 1,
+    "bc": "P",
+    "source": "Real recomputation (code and output file). |E - stored| = 0 (relative 0). Second determination: the closed form matches E1's ED at N = 16, 18, 20 (h = 0.5, 1) to < 4e-12; the stored value is VarBench's exact solution. Also read by VB4-tfising-tv#2 (scope value: exact_ising_1d.py: energy = sum_{i<L} -sqrt(1 + Gamma^2 + 2 Gamma cos(pi (2i+1)/L)))."
+  }
+]

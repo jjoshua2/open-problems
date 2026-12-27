@@ -1,0 +1,72 @@
+[
+  {
+    "path": "data/TFIsing/chain_8_P_2.json",
+    "pin": "7c840e3e3037e1aaa10371ccca0a49b051cac4ac",
+    "live": "7c840e3e3037e1aaa10371ccca0a49b051cac4ac",
+    "params": {
+      "h": 2
+    },
+    "N": 8,
+    "boundary": "P"
+  },
+  {
+    "path": "data/TFIsing/chain_8_P_0.5.json",
+    "pin": "ff052fdf24c6206db80b10e0d409d2cc6c977ff5",
+    "live": "ff052fdf24c6206db80b10e0d409d2cc6c977ff5",
+    "params": {
+      "h": 0.5
+    },
+    "N": 8,
+    "boundary": "P"
+  },
+  {
+    "path": "data/TFIsing/chain_10_O_1.json",
+    "pin": "8fcaee5631b01b641812728017de234ddbdebbdc",
+    "live": "8fcaee5631b01b641812728017de234ddbdebbdc",
+    "params": {
+      "h": 1
+    },
+    "N": 10,
+    "boundary": "O"
+  },
+  {
+    "path": "data/TFIsing/chain_10_P_1.json",
+    "pin": "517f3246dedb5f7fe1c5571d24c9477d768a1d38",
+    "live": "517f3246dedb5f7fe1c5571d24c9477d768a1d38",
+    "params": {
+      "h": 1
+    },
+    "N": 10,
+    "boundary": "P"
+  },
+  {
+    "path": "data/TFIsing/chain_200_O_1.json",
+    "pin": "4a0c0a12901060c587057188c433f87afd9c832f",
+    "live": "4a0c0a12901060c587057188c433f87afd9c832f",
+    "params": {
+      "h": 1
+    },
+    "N": 200,
+    "boundary": "O"
+  },
+  {
+    "path": "data/TFIsing/chain_32_P_0.5.json",
+    "pin": "e87d09dcc0b0b6561f41242c122cd73c4b34ef39",
+    "live": "e87d09dcc0b0b6561f41242c122cd73c4b34ef39",
+    "params": {
+      "h": 0.5
+    },
+    "N": 32,
+    "boundary": "P"
+  },
+  {
+    "path": "data/TFIsing/chain_32_P_1.json",
+    "pin": "3129ebbadc679638c90d35173fd3b16c396e03f8",
+    "live": "3129ebbadc679638c90d35173fd3b16c396e03f8",
+    "params": {
+      "h": 1
+    },
+    "N": 32,
+    "boundary": "P"
+  }
+]

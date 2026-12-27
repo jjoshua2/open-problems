@@ -1,0 +1,13 @@
+function verifyCase(m,ln,ld,packs){const S=10n**12n,dn=BigInt(20*m*ld),fl=(a,b)=>a<0n?-((-a+b-1n)/b):a/b;let rows=[]; const pop=x=>{let c=0;while(x){x&=x-1;c++}return c};
+for(let n=1;n<=m;n++){let size=1<<(2*n),mask=(1<<n)-1,q=packs[n-1].map(BigInt);if(q.length!==size||q.some(x=>x<=0n))throw Error("positive witness");let L=null,hops=0,sec=new Set(),minBySector=new Map;
+for(let x=0;x<size;x++){let u=x&mask,d=x>>n,nu=pop(u),nd=pop(d),dbl=pop(u&d),key=nu*(n+1)+nd;sec.add(key);let C=0,nh=0n;
+for(let j=0;j<n-1;j++){let a=(u>>j&1)+(d>>j&1),b=(u>>(j+1)&1)+(d>>(j+1)&1);if((a===2&&b===0)||(a===0&&b===2))C++;for(let s=0;s<2;s++)if(((x>>(j+n*s))^(x>>(j+1+n*s)))&1){let i=j+n*s,from=x&(1<<i)?i:i+1,to=from===i?i+1:i,removed=x^(1<<from),sign=(-1)**(pop(x&((1<<from)-1))+pop(removed&((1<<to)-1)));if(sign!==1)throw Error("CAR");let y=removed^(1<<to);if(pop(y&mask)!==nu||pop(y>>n)!==nd)throw Error("sector");nh+=q[y];hops++;}}
+let diag=-27n*BigInt(m-1)*BigInt(4*dbl-2*(nu+nd)+n)*BigInt(ld)+20n*BigInt(m*ln*C);
+let l=fl(S*(diag*q[x]-dn*nh),dn*q[x]);if(L===null||l<L)L=l;if(!minBySector.has(key)||l<minBySector.get(key))minBySector.set(key,l);}
+if(sec.size!==(n+1)**2)throw Error("all sectors");rows.push({n,dim:size,sectors:sec.size,hops,floor:String(L),minWitness:String(q.reduce((a,b)=>a<b?a:b))});}
+const sites=Array(32).fill(0),bonds=Array(31).fill(0),mult=Array(m+1).fill(0);for(let start=1-m;start<32;start++){let a=Math.max(start,0),b=Math.min(start+m,32);if(b<=a)throw Error("empty window");mult[b-a]++;for(let j=a;j<b;j++)sites[j]++;for(let j=a;j<b-1;j++)bonds[j]++;}if(sites.some(x=>x!==m)||bonds.some(x=>x!==m-1)||mult[m]!==33-m||mult.slice(1,m).some(x=>x!==2))throw Error("window coverage");
+const lowerNum=-145600000000000n*BigInt(m-1)+BigInt(33-m)*BigInt(rows[m-1].floor)+2n*rows.slice(0,m-1).reduce((s,x)=>s+BigInt(x.floor),0n);
+const U=-194921700806017n,mean=fl((lowerNum-U*BigInt(m-1))*BigInt(ld),BigInt((m-1)*31*ln));
+return {m,lambda:[ln,ld],patchRows:rows,fullEnergyLower12:String(fl(lowerNum,BigInt(m-1))),fullEnergyLowerRational12:[String(lowerNum),String(m-1)],meanLower12:String(mean)};
+}
+const fs=require('node:fs'),crypto=require('node:crypto');const ix=JSON.parse(fs.readFileSync(process.argv[2]||'index.json'));function load(c){let q=[];for(let z of c.chunks){if(q.length!==z.offset)throw Error('offset');let b=fs.readFileSync(z.path);if(crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex')!==z.sha)throw Error('pin');let y=JSON.parse(b);if(y.length!==z.count)throw Error('count');q.push(...y)}return q}console.log(JSON.stringify(ix.map(r=>({...verifyCase(r.m,...r.lambda,r.cases.map(load)),id:r.id})),null,2));

@@ -1,0 +1,13 @@
+{
+  "title": "Exact all-temperature finite chain static longitudinal susceptibility transfer",
+  "author": "molecule_rdm",
+  "files": {
+    "chain-bound.js": "b74e95cb0ffbd03ea8fe6c29aa48910ca6231f2e",
+    "finite-literal.js": "97246aa2a9679a4deb34409200c6b614b1aee578",
+    "finite-literal.json": "d93365a249c74e5226fbc12f2f5c17b2b8442501",
+    "sources.json": "7ead965ceedf465506aa4f3d84e7bd38fb05678b",
+    "rows-index.json": "a90cb5148e744d4f1bd34381de7d0c20bc7ebd64",
+    "README.md": "3cbd446eba050d705e36dc260de7e393560e14fa"
+  },
+  "priorCommit": "7a82884226bea64215c5a3a576a9a306dbfecfc9"
+}
