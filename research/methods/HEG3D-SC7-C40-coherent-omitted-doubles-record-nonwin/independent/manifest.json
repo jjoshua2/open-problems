@@ -1,0 +1,11 @@
+{
+  "title": "SC7 C40 independent FULL PASS record-gate nonwin",
+  "author": "7827cf142b7af7746ef288e38a6bdcd04a252ed1",
+  "prior": "de50a4056abb45b26e1784142cba5a380af6c976",
+  "files": {
+    "checker": "10f487850eb5b6583a7f6ba7073733c52e245834",
+    "rows": "6afc0bc7eb6a4125a755f6d83ae28d37b948e8e9",
+    "source": "b5365f30cfb8dd81caa363bc23cb3f5c4b821b45",
+    "README": "cd96804841e90f4f60e4add35e299c7a3f9cacd9"
+  }
+}
