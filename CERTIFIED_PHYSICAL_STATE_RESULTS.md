@@ -2482,3 +2482,20 @@ Actual O121 h4 current L−498.7441888, U−498.571204194602 gives E1≥−496.4
 | TFIsing/square_16_O_3.5 | 2.504423140 calibration | — |
 | All nonempty finite simple graphs maxdegree4 h4 | 1.709997302 | — |
 | Finite square subgraphs h4 | 1.731584731 | — |
+
+## Four-step TFI spatial equal-time longitudinal decay, finite normalized magnetization caps, and sub-h4 finite gap gates
+
+Actual finite Pauli ferromagnetic H=−ΣNN ZZ−hΣX,J1, simple open subgraphs of integer square (including disconnected, not wrapped P), unique zero-source ground, all <Z_i>=0. Prior exact four-step simple spacetime block/forbidden mass and FKG/positive Walsh span registered7a82884226bea64215c5a3a576a9a306dbfecfc9. Independent spatial derivative: telescope α^(eps_x dx+eps_y dy), α5/4, signs toward endpoint, nonnegative open graph walks subset of infinite square. Strict tilted row at s=0 verified (7166241792/7864320000<1) and one-step B=41/40, prefactor (1+B+B²+B³)/(1−R)=2090029547520000/44677005312000<47. Take small strict temporal s>0 by continuity, δ→0 at fixed β, β→∞ at fixed s (winding at t0 factor→1), only then s↓0, no unbounded winding factor. Thus equal-time 0≤<Z_iZ_j>≤min(1,47(4/5)^d) at h4, Manhattan d in underlying lattice, zero-source compatible local weak-* limit pair correlations same and distance decay excludes persistent longitudinal two-point order in those limits, not all infinite states/boundary conditions, field susceptibility, static response, phase or transition. Independent exact256 displacement walk classifications and associated row40140/49152=3345/4096. Normalized Mz=(Σ Zi)/N, mean zero, full pair sum with finite literal open-square M4 walks, v=(I+A/4+(A/4)^2+(A/4)^3)1≤4. Exact15 integer partial-sum iterations (16 terms) plus uniform geometric tail bound includes diagonal safely; caps O121 .095492 (220 bonds23220 4-walks), O144 .084670 (264/28360), O441 .035713 (840/97660), stronger than 16384/(751N) generic. Actual source fresh pin/live, normalization is normalized total magnetization squared, not per-site charge or Duhamel susceptibility. Four-step uniform open-square full physical gap sufficient condition exact row<1: h3.81 gap≥.328, h3.82≥.503,h3.85≥.832,h3.90≥1.200 total J, fields theorem examples not claimed actual official rows. At s0 row3345/(16h^4), positive criterion h>(3345/16)^(1/4)≈3.80249836, h3.5 criterion nonwin only, not gapless. No new energy/critical field/bulk phase; finite uniform gap or compatible local form only. Independent reviewer molecule_rdm manifest f3a3940f5abaf650f91fd421eb4493ff7f021625 [proof and exact controls](research/certified-TFIsing-four-step-spatial-correlation-sub-h4/README.md), derivative of prior registered four-step bound, no claimed literature novelty.
+
+| Actual finite instance | ⟨Mz²⟩ upper (zero-source normalized Mz) |
+|---|---:|
+| TFIsing/square_121_O_4 | .095492 |
+| TFIsing/square_144_O_4 | .084670 |
+| TFIsing/square_441_O_4 | .035713 |
+
+| Finite open square subgraph h | Uniform full finite gap (J total) lower |
+|---|---:|
+| 3.81 | .328 |
+| 3.82 | .503 |
+| 3.85 | .832 |
+| 3.90 | 1.200 |

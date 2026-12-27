@@ -1,0 +1,38 @@
+[
+  {
+    "id": "TFIsing/square_121_O_4",
+    "L": 11,
+    "sha": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+    "pin": "b639c373edcddfd66c67e82d04a02e5f3413774a",
+    "match": true,
+    "n": 121,
+    "h": 4,
+    "boundary": "O",
+    "cluster": "11 x 11 square lattice, open boundaries in both directions (arXiv:1405.3259: 'the two-dimensional square lattice geometry with open boundary conditions and size N = L × L considered throughout this work', Ising runs 'only for the two system sizes 11 × 11 and 21 × 21')",
+    "source": "Lubasch, Cirac & Bañuls, Algorithms for finite projected entangled pair states, Phys. Rev. B 90, 064425 (2014), doi:10.1103/PhysRevB.90.064425, arXiv:1405.3259"
+  },
+  {
+    "id": "TFIsing/square_144_O_4",
+    "L": 12,
+    "sha": "d89bed65ba94c10ec92ac820be2d2ab533ff59b3",
+    "pin": "d89bed65ba94c10ec92ac820be2d2ab533ff59b3",
+    "match": true,
+    "n": 144,
+    "h": 4,
+    "boundary": "O",
+    "cluster": null,
+    "source": "H. L. Dao, Two-dimensional Hyperbolic RNN Neural Quantum State, arXiv:2606.25600 (v1, 2026-06-24; v2, 2026-10-10)"
+  },
+  {
+    "id": "TFIsing/square_441_O_4",
+    "L": 21,
+    "sha": "2bdf9cc66b49ffe74f2db9f97170eb1ba0ee3373",
+    "pin": "2bdf9cc66b49ffe74f2db9f97170eb1ba0ee3373",
+    "match": true,
+    "n": 441,
+    "h": 4,
+    "boundary": "O",
+    "cluster": "21 x 21 square lattice, open boundaries in both directions (arXiv:1405.3259: 'the two-dimensional square lattice geometry with open boundary conditions and size N = L × L considered throughout this work', Ising runs 'only for the two system sizes 11 × 11 and 21 × 21')",
+    "source": "Lubasch, Cirac & Bañuls, Algorithms for finite projected entangled pair states, Phys. Rev. B 90, 064425 (2014), doi:10.1103/PhysRevB.90.064425, arXiv:1405.3259"
+  }
+]

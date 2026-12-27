@@ -1,0 +1,13 @@
+{
+  "title": "Independent exact four-step spatial correlation derivative and sub-h4 gate audit",
+  "reviewer": "molecule_rdm",
+  "files": {
+    "independent-spatial.js": "dc39c3eab572cb08a436756df9bd99a1a1aed2a7",
+    "exact-displacements-and-finite.json": "ab36d38e8b40f4898c5e49d2b990799f86e50623",
+    "independent-gates.js": "2a63d9a45332127291f1b7c97a62f4ce6843e580",
+    "exact-gates.json": "b4b794b229849f256d0957e3fc04f8b2095c87e6",
+    "actual-sources.json": "9ac44d5e9786b1fac450233f47427d4a2fa33dc7",
+    "README.md": "96ef473cb7af468f0b069d692d93f604ab48425c"
+  },
+  "priorCommit": "7a82884226bea64215c5a3a576a9a306dbfecfc9"
+}
