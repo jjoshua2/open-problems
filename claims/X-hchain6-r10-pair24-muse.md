@@ -2,7 +2,7 @@
 item: X-hchain6-r10-pair24-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: claimed
+status: done
 claimed: 2026-12-26T19:20Z
 branch: new PR only; #174 untouched
 ---
