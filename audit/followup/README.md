@@ -194,7 +194,7 @@ The initial seed 602 replay was killed after 24,576 samples during memory pressu
 
 ### Checking the independent QMBL proposal
 
-The [archived input to this comparison](proposal_85.json) comes from [the #528 proposal](https://github.com/quantum-many-body-leaderboard/open-problems/pull/528) at `b27040f56418b01ebed576565530a0c29e447d1c`. Its Git blob is `b7f61205559685d4b4dfe0e46ec2f40cd13bd5e6`. It uses a different pair of first-sampler seeds on the same #85 checkpoint and state fingerprint `ecfd1bf158bc4733`. The [proposal replay comparison](proposal_lattice.csv) and [raw checks](proposal_lattice.json) have separate columns in the queue. These rows are pending until the respective runs finish. The two original submission seeds above cannot establish the warm-up used by the QMBL remeasurement.
+The [archived input to this comparison](proposal_85.json) comes from [the #528 proposal](https://github.com/quantum-many-body-leaderboard/open-problems/pull/528) at `b27040f56418b01ebed576565530a0c29e447d1c`. Its Git blob is `b7f61205559685d4b4dfe0e46ec2f40cd13bd5e6`. It uses a different pair of first-sampler seeds on the same #85 checkpoint and state fingerprint `ecfd1bf158bc4733`. The [proposal replay comparison](proposal_lattice.csv) and [raw checks](proposal_lattice.json) have separate columns in the queue. The replay of proposal seed 1612415308 with one sweep matches both the proposed energy and uncertainty exactly. Keep the other comparisons open until both seeds finish. The original submission and the proposed QMBL remeasurement are separate experiments.
 
 ```bash
 for BURN in 1 256
@@ -291,6 +291,18 @@ For a separate follow-up on #344 we fixed 16 new chains, seeds 82410344 and 8241
 
 The [replay](../../library/spin_replay.py) evaluates every draw of the two first 64-draw windows with the packaged JAX state and the verifier Hamiltonian. It omits zero matrix elements, checks the reduced sum against the generic padded estimator on five configurations including both failures and restores duplicates before averaging. It preserves the sampled states, so this checks local energies only. The sampler transitions and all the other windows remain outside this check.
 
+**[All 2,048 local energies were recomputed](344-replay.json).** The [short](344-window-16.csv) and [long](344-window-4096.csv) samples include 2,032 distinct spin patterns. Ten of 1,024 early draws and zero of 1,024 late draws were outside tolerance. The ten early discrepancies occurred on five chains within the first 18 draws. The largest individual change was 1.02e−6 per site. Replacing the local energies shifted the short and long means by only −3.34e−9 and −8.25e−11 per site.
+
+Each row stores a 128-bit hexadecimal mask with site zero at the most significant bit, one for spin up, plus C++ and JAX totals. Divide the totals by 512 to get spin-dot-spin energy per site. The JAX means were −0.48171636 after 16 sweeps and −0.49289823 after 4,096 sweeps. These are matched short windows. The post hoc split shows when the difference occurred.
+
+| Draws, counting from one | Short minus long, per site | Positive chain differences |
+|---|---:|---:|
+| First 32 | +0.022650 ± 0.007616 | 10/16 |
+| Last 32 | −0.000286 ± 0.000377 | 7/16 |
+| All 64 | +0.011182 ± 0.003770 | 11/16 |
+
+The errors are standard errors across 16 paired chain means. Dropping any single chain would leave a positive full-window contrast between +0.00925 and +0.01205. All chains were retained. This supports sensitivity to initialization with this sampler even after recomputing its energies. It cannot estimate the bias in an archived NetKet submission or determine a safe shorter warm-up.
+
 For a separate [arithmetic test](../../library/spin_precision.py), use the two saved configurations. Recalculate the determinant for each connected configuration in double and extended precision, then reverse both orbital lists. Reversing both lists preserves the algebraic determinant. Any dependence on this choice measures sensitivity to rounding. The test uses the pinned coupling matrix and the formula in the submitted state. A six-spin unit test compares its component moments with explicit evaluation of the Hamiltonian and its square. This check needs a NumPy build with extra precision in `longdouble`.
 
 [Precision results](344-precision.json) show the absolute change in Pauli totals under that reversal. The condition number is the largest infinity-norm condition number of the component pair matrices across the input and all connected states.
@@ -303,6 +315,11 @@ For a separate [arithmetic test](../../library/spin_precision.py), use the two s
 The two extended-precision evaluations agree near −186.95232820 and −165.86843950. On these draws the C++ totals differ from their midpoints by +1.06e−5 and +9.81e−6. The JAX differences are −7.00e−5 and +4.18e−5. This supports rounding sensitivity in the projected state. It does not identify which arithmetic operation accounts for each discrepancy or bound the true error. Keep the original tolerance and the failed check.
 
 ```bash
+# Verify the archived spins and energies, and recalculate the table locally.
+python "$INDEX/library/spin_replay.py" --check-archive
+# Re-evaluate the archived configurations with the packaged JAX state.
+python "$INDEX/library/spin_replay.py" --saved --dir checks/344-saved
+# Or sample afresh. Keep this command separate from the offline checks.
 # Expect a nonzero exit if an endpoint misses tolerance. Keep both sample directories.
 python "$INDEX/library/spin_sensitivity.py" 344 --profile --first-seed 82410344 --dir profile/344
 # Run separately on the saved samples.

@@ -144,6 +144,33 @@ class Checkpoints(unittest.TestCase):
 
 @unittest.skipUnless(importlib.util.find_spec("numpy"), "requires numpy")
 class Tuning(unittest.TestCase):
+    def test_saved_profile_and_draw_integrity(self):
+        import shutil
+        import tempfile
+        from spin_replay import saved_windows, summarize
+        folder = recheck.Q04.parent
+        pin = recheck.checkpoint(344)
+        windows, replay = saved_windows(folder, pin)
+        result = summarize(replay)
+        self.assertEqual(result["paired_windows"][-1]["positive"], 11)
+        self.assertAlmostEqual(result["min_without_one_chain"], .00924586277)
+        self.assertEqual(windows[0][0].shape, (16, 64, 128))
+        with tempfile.TemporaryDirectory() as tmp:
+            dest = Path(tmp)
+            for filename in ("344-replay.json", "344-window-16.csv", "344-window-4096.csv"):
+                shutil.copyfile(folder / filename, dest / filename)
+            source = dest / "344-window-16.csv"
+            lines = source.read_text().splitlines()
+            altered = lines.copy()
+            altered[1] = altered[1].rsplit(",", 1)[0] + ",0"
+            source.write_text("\n".join(altered))
+            with self.assertRaisesRegex(ValueError, "digest"):
+                saved_windows(dest, pin)
+            lines[1] = lines[2]
+            source.write_text("\n".join(lines))
+            with self.assertRaisesRegex(ValueError, "out-of-order"):
+                saved_windows(dest, pin)
+
     def test_component_against_enumerated_hamiltonian(self):
         from itertools import combinations
         import numpy as np
