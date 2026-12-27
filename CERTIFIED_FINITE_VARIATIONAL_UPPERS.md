@@ -928,3 +928,11 @@ Actual Atom/Be_q0_s0_none all-electron continuum Z4. Independent exact signed 4�
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Be_q0_s0_none | −14.579237970169 Ha total | −14.579237970169 | Exact scalar singlet CI full continuum |
+
+## O12 displaced rank2 coherent residual upper improvement (December 27)
+
+Actual Holstein/chain_12_O_e4_w1_g1. Prior independently exact 4D coherent residual mixed with electron-conditioned local displaced rank2 polynomial, 396396 coefficients compressed to 100779 canonical values, exact full oscillator moments and independent derivative contraction group hashes. New U−10.688450489320 t total, true guaranteed gain≥.022825100527 against prior U−10.665625388792. Standalone rank2 control U−10.667104170940; multiple profile and rank1 controls fail .02 gate. Nominal DMRG−10.782 stronger by .093549510680, stretch failed, prior lower−11.9956975309 retained. Unique singlet prior proof unchanged. Independently directed Machin-pi/cosine completed-square S2 floor−10.345946675964, separation≥.342503813356 t; S1 quantitative and global gap unresolved. [Independent FULL PASS](research/certified-Holstein-O12-displaced-rank2-residual-refinement/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_12_O_e4_w1_g1 | −10.688450489320 t total | −10.688450489320 | Exact mixed coherent residual and displaced local rank2 trial |

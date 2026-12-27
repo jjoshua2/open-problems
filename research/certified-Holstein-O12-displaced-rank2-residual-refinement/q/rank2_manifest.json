@@ -1,0 +1,1 @@
+{"codec":"signed zigzag LEB128 then base64, concatenate chunks","canonicalCount":100779,"noExceptions":true,"bytes":307290,"b64":409720,"sha":"fe00f739c0d69c31c094fe6b735192c25e6f7eb82533e52184d37a58da3243b8","chunks":11}

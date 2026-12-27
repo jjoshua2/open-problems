@@ -1,0 +1,140 @@
+{
+  "description": "O12 author and independent frozen immutable artifacts; all exact byte readback",
+  "files": [
+    {
+      "file": "README.md",
+      "sha": "14bad6a4a8a747fd8690b422ee9ba5079ccea9ba",
+      "eq": true
+    },
+    {
+      "file": "independent/README.md",
+      "sha": "2b8295317e87dc3cdccdcb7a6c58ccc03a4bf954",
+      "eq": true
+    },
+    {
+      "file": "replay/multiprofile.js",
+      "sha": "6d78478de2cf1a156c15ec72474d3295cd63a5b8",
+      "eq": true
+    },
+    {
+      "file": "replay/displaced_twophonon_proposal.js",
+      "sha": "39fd71495b1a39c7bde8b2e61f8f577afa239d3c",
+      "eq": true
+    },
+    {
+      "file": "replay/displaced_twophonon_exact.js",
+      "sha": "591eccbb2c31c65b594bc4d93082c224be22745a",
+      "eq": true
+    },
+    {
+      "file": "replay/mixed_rank2_exact.js",
+      "sha": "b26a990fbf770212fc96f49969984c5272ce92e5",
+      "eq": true
+    },
+    {
+      "file": "replay/canonical_decode.js",
+      "sha": "48e29112fc02e8fa21b93311f82417c3de99c677",
+      "eq": true
+    },
+    {
+      "file": "q/rank2_manifest.json",
+      "sha": "7b7f10a45f68e8803742ebef329f056f3f051206",
+      "eq": true
+    },
+    {
+      "file": "independent/verify.js",
+      "sha": "a7fcde5048b1b5d2d7835883a00cef2b234d4006",
+      "eq": true
+    },
+    {
+      "file": "q/rank2_00.txt",
+      "sha": "abaa56334344f816153a518e29beb987901d425e",
+      "eq": true
+    },
+    {
+      "file": "q/rank2_01.txt",
+      "sha": "56db16c3a6a870f67b0cd996afe60abf20b1fc14",
+      "eq": true
+    },
+    {
+      "file": "q/rank2_02.txt",
+      "sha": "0c53bf87820c6ab6141a2a8ec2e288e5fa7a0637",
+      "eq": true
+    },
+    {
+      "file": "q/rank2_03.txt",
+      "sha": "9cfba16f37a010c9e83e303aabc08a645caecaea",
+      "eq": true
+    },
+    {
+      "file": "q/rank2_04.txt",
+      "sha": "3285f7a9e6acf738dcd8a3274bf834137cb03f45",
+      "eq": true
+    },
+    {
+      "file": "q/rank2_05.txt",
+      "sha": "d5e7a6f71efea74e1e548f04c0d4758ada0fa962",
+      "eq": true
+    },
+    {
+      "file": "q/rank2_06.txt",
+      "sha": "e46faa6633dbbdc465a3a5a58d23f3ca2e5b83c6",
+      "eq": true
+    },
+    {
+      "file": "q/rank2_07.txt",
+      "sha": "dbd45ef3cd4d952b31d8f7666f0575389c8c36d8",
+      "eq": true
+    },
+    {
+      "file": "q/rank2_08.txt",
+      "sha": "b7387ac83842b4db9e5a9d9ee6cccb7c3dcaec4d",
+      "eq": true
+    },
+    {
+      "file": "q/rank2_09.txt",
+      "sha": "d555f0360a26c69d1915325d076378061551b1b7",
+      "eq": true
+    },
+    {
+      "file": "q/rank2_10.txt",
+      "sha": "68826fca8ff965c31969a9a5e9773e439e9047a8",
+      "eq": true
+    },
+    {
+      "file": "q/old_0_0.json",
+      "sha": "97d4234f4c4ada6a533edde86dbc4b3b3e40ae01",
+      "eq": true
+    },
+    {
+      "file": "q/old_0_1.json",
+      "sha": "898713e4ec2924671f764f0c9ec5c8fb12e42a21",
+      "eq": true
+    },
+    {
+      "file": "q/old_1_0.json",
+      "sha": "4fbd53c9609d24e437519ff7bbbaac3f03c24013",
+      "eq": true
+    },
+    {
+      "file": "q/old_1_1.json",
+      "sha": "290f0033eb822239fc46ed950fc09c64e1158838",
+      "eq": true
+    },
+    {
+      "file": "source/chain_12_O_e4_w1_g1.json",
+      "sha": "7fdfe02a257a455c948356521a94597d23d79205",
+      "eq": true
+    },
+    {
+      "file": "prior/INDEPENDENT_AUDIT.md",
+      "sha": "dcbf07f6ffdde325672547b16713389e6c878c75",
+      "eq": true
+    },
+    {
+      "file": "independent/receipt.json",
+      "sha": "1181bf009df3cfefe366e40f402678ee09f1972a",
+      "eq": true
+    }
+  ]
+}
