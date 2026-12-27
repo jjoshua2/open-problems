@@ -1,0 +1,265 @@
+{
+  "pin": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+  "live": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+  "params": {
+    "N_up": 7,
+    "N_dn": 7,
+    "rs": 1,
+    "twist": "Gamma"
+  },
+  "rows": [
+    {
+      "E": 7.965384,
+      "sigma": 0.000063,
+      "method": "VMC",
+      "dof": 14
+    },
+    {
+      "E": 7.96551,
+      "sigma": 0.00007,
+      "method": "VMC",
+      "dof": 14
+    },
+    {
+      "E": 7.96824,
+      "sigma": 0.00007,
+      "method": "VMC",
+      "dof": 14
+    },
+    {
+      "E": 7.96565,
+      "sigma": 0.00007,
+      "method": "FN-DMC",
+      "dof": 14
+    },
+    {
+      "E": 7.965538,
+      "sigma": 0.000084,
+      "method": "VMC",
+      "dof": 14
+    },
+    {
+      "E": 7.96621,
+      "sigma": 0.00002,
+      "method": "VMC",
+      "dof": 14
+    },
+    {
+      "E": 7.96622,
+      "sigma": 0.00006,
+      "method": "VMC",
+      "dof": 14
+    },
+    {
+      "E": 7.96571,
+      "sigma": 0.00005,
+      "method": "VMC",
+      "dof": 14
+    },
+    {
+      "E": 7.96570000001,
+      "sigma": 0.00007,
+      "method": "VMC",
+      "dof": 14
+    },
+    {
+      "E": 7.96391,
+      "sigma": 0.00002,
+      "method": "VMC",
+      "dof": 14
+    },
+    {
+      "E": 7.96391,
+      "sigma": 0.0000196,
+      "method": "VMC",
+      "dof": 14
+    },
+    {
+      "E": 7.9765,
+      "sigma": null,
+      "method": "CCD",
+      "dof": 14
+    },
+    {
+      "E": 7.96726,
+      "sigma": null,
+      "method": "DCD",
+      "dof": 14
+    },
+    {
+      "E": 7.96474,
+      "sigma": null,
+      "method": "TC-CCD",
+      "dof": 14
+    },
+    {
+      "E": 7.96026,
+      "sigma": null,
+      "method": "TC-DCD",
+      "dof": 14
+    },
+    {
+      "E": 7.966076,
+      "sigma": 0.0001,
+      "method": "VMC",
+      "dof": 14
+    },
+    {
+      "E": 7.966076,
+      "sigma": 0.0001,
+      "method": "FN-DMC",
+      "dof": 14
+    },
+    {
+      "E": 7.965796,
+      "sigma": 0.00003,
+      "method": "VMC",
+      "dof": 14
+    },
+    {
+      "E": 7.964656,
+      "sigma": 0.00003,
+      "method": "VMC",
+      "dof": 14
+    },
+    {
+      "E": 7.966376,
+      "sigma": 0.00003,
+      "method": "VMC",
+      "dof": 14
+    },
+    {
+      "E": 7.965896,
+      "sigma": 0.00003,
+      "method": "VMC",
+      "dof": 14
+    },
+    {
+      "E": 7.958976,
+      "sigma": 0.0004,
+      "method": "FCIQMC",
+      "dof": 14
+    },
+    {
+      "E": 7.959876,
+      "sigma": 0.0004,
+      "method": "FCIQMC",
+      "dof": 14
+    },
+    {
+      "E": 7.992138,
+      "sigma": 0.00000196,
+      "method": "MP2",
+      "dof": 14
+    },
+    {
+      "E": 7.975976,
+      "sigma": 0.000294,
+      "method": "CCSD",
+      "dof": 14
+    },
+    {
+      "E": 7.959776,
+      "sigma": 0.000294,
+      "method": "CCSDT",
+      "dof": 14
+    },
+    {
+      "E": 7.961676,
+      "sigma": 0.0008,
+      "method": "ph-AFQMC",
+      "dof": 14
+    },
+    {
+      "E": 7.976976,
+      "sigma": 0.0000896,
+      "method": "CCSD",
+      "dof": 14
+    },
+    {
+      "E": 7.960776,
+      "sigma": 0.000196,
+      "method": "CCSDT",
+      "dof": 14
+    },
+    {
+      "E": 7.960376,
+      "sigma": 0.000196,
+      "method": "CCSDTQ",
+      "dof": 14
+    },
+    {
+      "E": 7.960376,
+      "sigma": 0.0002,
+      "method": "CCSDTQ5",
+      "dof": 14
+    },
+    {
+      "E": 7.960176,
+      "sigma": 0.000196,
+      "method": "FCIQMC",
+      "dof": 14
+    },
+    {
+      "E": 8.128476,
+      "sigma": null,
+      "method": "lmCCD",
+      "dof": 14
+    },
+    {
+      "E": 8.007476,
+      "sigma": null,
+      "method": "mCCD",
+      "dof": 14
+    },
+    {
+      "E": 7.977476,
+      "sigma": null,
+      "method": "CCD",
+      "dof": 14
+    },
+    {
+      "E": 7.878476,
+      "sigma": null,
+      "method": "rmCCD",
+      "dof": 14
+    },
+    {
+      "E": 7.650476,
+      "sigma": null,
+      "method": "rxmCCD",
+      "dof": 14
+    },
+    {
+      "E": 7.982476,
+      "sigma": null,
+      "method": "dRPA + SOSEX",
+      "dof": 14
+    },
+    {
+      "E": 7.697476,
+      "sigma": null,
+      "method": "dRPA",
+      "dof": 14
+    },
+    {
+      "E": 8.085476,
+      "sigma": null,
+      "method": "dRPA + SOSEX",
+      "dof": 14
+    },
+    {
+      "E": 7.862476,
+      "sigma": null,
+      "method": "dRPA",
+      "dof": 14
+    },
+    {
+      "E": 7.960576,
+      "sigma": 0.000196,
+      "method": "Transcorrelated FCIQMC",
+      "dof": 14
+    }
+  ],
+  "existingExactUpper": "No dedicated SC14 row in current CERTIFIED_FINITE_VARIATIONAL_UPPERS.md"
+}

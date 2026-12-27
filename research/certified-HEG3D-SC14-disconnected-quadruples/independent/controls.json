@@ -1,0 +1,14 @@
+[
+  {
+    "name": "omitted double",
+    "rejected": "CID exact support"
+  },
+  {
+    "name": "duplicate CID determinant",
+    "rejected": "CID exact support"
+  },
+  {
+    "name": "zero HF",
+    "rejected": "CID exact support"
+  }
+]

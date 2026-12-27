@@ -1,0 +1,11 @@
+{
+  "title": "SC14 rs1 exact disconnected quadruple CID transfer",
+  "files": {
+    "verify.js": "4bb47ad518ba5786538c056e4d4eff4ca5b3907f",
+    "input.json": "a1c8bf52e6cc2549ac869b2306bbf92e38fd6b25",
+    "rows.json": "a7fba15a57435a0401c4f4082d95ec32e24abfed",
+    "source.json": "024d846874be4f0f0f5cb9703fda97d1bc9cc9bd",
+    "proposal-summary.json": "6216184e772287535923f25b45f9426fd3b3723c",
+    "README.md": "7ed43affb50c65213864f5d20fb86f20f5d13675"
+  }
+}
