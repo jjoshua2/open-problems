@@ -29,6 +29,8 @@ Every ± below is one Monte Carlo SE conditional on the trial. Job-level chain d
 
 **Failure at 64/30.** Conventional $\Delta=+2.622±3.678$. The [single influential row](data/outlier_mxC64r30R111.json) was crystal R1 twist 11, chain 2, step 5621. Its weight was −6035, with a nearly singular midpoint and well matched endpoints of opposite sign. The weight ESS fraction fell to .00238. The [independent Torch replay](outlier.md) reproduced it. Omitting that one row would move the pooled gap by −3.649. All rows were kept. Mixing uniform endpoint shifts into the joint proposal bounds the absolute signed integrand weight by $1/.35$ before normalization. This is the same wavefunction measured on the same physical draws, with another auxiliary random stream.
 
+**Independent 64/30 repeat.** [R2](data/gap64r30R2.json) used crowded and dispersed Langevin starts with two step sizes, retaining 393,216 new draws. The bounded gap −1.049 ± .303 (largest block SE .328) agrees with the earlier −.941 ± .226. Twists 10 and 11 gave −.819 ± .421 and −1.279 ± .435. Conventional projection on this repeat gave −1.339 ± .381. This confirms the finite-cell sign while preserving the initial failure. The forecast uses R0 and R1 alone.
+
 ## What transfers?
 
 For a fixed scaled wavefunction pair, $Q(r)=r^2\Delta(r)$ is affine in $r=r_s$. With reoptimization that becomes a hypothesis. The [endpoint forecasts](forecast.md) and [bounded sensitivity](forecast_bound.md) were fixed before the new interior measurements. Earlier estimates using other fits were known. The linear Q interpolation has bounded residuals −.019 ± .251, −.318 ± .222, −.044 ± .176 and +.006 ± .156 in order 64/31, 64/32, 128/31, 128/32. The [joint check](data/residualsR0R1.json) gives $\chi^2=2.28$ on four residuals. Log-density interpolation gives 3.05. Frozen endpoint tangents also fit. These correlated comparisons cannot select one law. Conventional fits involving the bad 64/30 endpoint have poor leverage.
@@ -61,8 +63,25 @@ The [Gaussian calculation](gainlaw.md) gives $10^6 d a/(4Nr_s^2)$ µHa/e in the 
 | Scalar only | .145 ± .003 | .148 ± .004 |
 | Full minus scalar saving | .079 ± .009 | .176 ± .020 |
 
-[Direct A0 and A1](data/gap128r31A0A1.json) gave −30957.177 ± .231 and −30956.675 ± .165, gap −.502 ± .284. [Independent baselines plus the paired changes](data/flex_result.json) yield −.600 ± .195 from X5 or −.365 ± .161 from the guided baseline. They share the same gain samples. The X5 maximum block SE is .211. The two direct repeats and the signed comparisons have individual kinetic, time and start flags. The full gain beyond the scalar includes compensation and step size differences. A pure nodal effect cannot be isolated from this contrast.
+[Direct A0 and A1](data/gap128r31A0A1.json) gave −30957.177 ± .231 and −30956.675 ± .165, gap −.502 ± .284. [Independent baselines plus the paired changes](data/flex_result.json) yield −.600 ± .195 from X5 or −.365 ± .161 from the guided baseline. They share the same gain samples. The X5 conservative block SE envelope is .211, combining separate maxima on different block grids. The two direct repeats and the signed comparisons have individual kinetic, time and start flags. The full gain beyond the scalar includes compensation and step size differences. A pure nodal effect cannot be isolated from this contrast.
+
+## What changes across sizes?
+
+Power at a reciprocal vector alone can include a stripe or independent waves. [The structural test](star.md) uses a closed triangle of first-star wavevectors. Remove all equal-label contractions from the real part of the product of its three density amplitudes, divide by $N(N-1)(N-2)$ for unnormalized amplitudes, then subtract a tilted reference with matched mean squared wave number. A translation cancels in the product. The [finite-shell free exchange control](starpool.md) gives zero difference on these cells.
+
+The table gives the dimensionless triplet contrast times $10^3$. Use the bounded crystal integrals throughout. Errors and both twists are in [sizecheck.json](data/sizecheck.json). For two independent sizes define the descriptive exponent $p=\log_2(A_{64}/A_{128})$ for positive contrast $A$. Propagate the two chain errors through the logarithm. This is a finite difference over one size doubling.
+
+| $r_s$ | Fluid 64 | Fluid 128 | Fluid $p$ | Crystal 64 | Crystal 128 | Crystal $p$ |
+|---:|---:|---:|---:|---:|---:|---:|
+|30|.195|.036|2.43 ± .10|15.88|14.08|.173 ± .005|
+|31|.206|.044|2.24 ± .10|17.30|15.55|.154 ± .005|
+|32|.206|.038|2.45 ± .09|18.35|16.63|.142 ± .004|
+|33|.226|.045|2.34 ± .08|19.58|17.83|.135 ± .004|
+
+At 31 the fluid power $S(G)/N$ falls from .02400 to .01171 while the crystal goes from .08127 to .06955. A much stronger contrast appears in three-wave locking. [Cross at 128/31](data/starpool128r31X0X1X2X3X4X5.json) shows the same separation with another fit. Structural warnings include start splits and sensitivity to shifts. See the individual cards. The frozen lattice axes, tilted wavevector choices and filled shells can bias finite-size scaling. Both signatures persist within their respective trial families across the energy crossing. The energy reversal is compatible with competition between those two families. These measurements alone provide no evidence for a third phase. The two spins were never allowed to compete within this panel. The [earlier bond tests](../grid/order.md) and [spin diagnostics](../winding/README.md) address other observables.
+
+Run the [small reduction](sizecheck.py) after the eight R0/R1 pools. It verifies the membership and draw counts against the energy measurements, along with the two-twist means and jackknife errors. The compact output keeps separate twists, free controls, block envelopes and warnings.
 
 ## Three dimensions
 
-Separate endpoints matter. The [14-electron submission](../starpair/README.md) is a simple cubic fixed-population state. The [earlier independent BCC54 singlet check](../day/README.md) gave −8466.874 ± .304 at 90, Gamma and zero momentum. Against the two historical trials that is a gain of 15.924 ± .619, remaining −3.925 ± .408, fraction 1.327 ± .042. For $f=(A-C)/(A-B)$ with $A$ old singlet, $B$ two-sublattice and $C$ new, propagate the joint covariance against $(1-f,f,-1)/(A-B)$, using independent trial errors here. This comparison includes unequal optimization. Releasing the old zeros and adding strong scalar correlations both mattered. The earlier BCC result was recovered from archived checks. It was not sampled again in this panel.
+Separate endpoints matter. The [14-electron submission](../starpair/README.md) is a simple cubic fixed-population state. The [earlier independent BCC54 singlet check](../day/README.md) gave −8466.874 ± .304 at 90, Gamma and zero momentum. Against the two historical trials that is [a gain of 15.925](../day/data/comparison.json) ± .619, remaining −3.925 ± .408, fraction 1.327 ± .042. For $f=(A-C)/(A-B)$ with $A$ old singlet, $B$ two-sublattice and $C$ new, propagate the joint covariance against $(1-f,f,-1)/(A-B)$, using independent trial errors here. This comparison includes unequal optimization. Releasing the old zeros and adding strong scalar correlations both mattered. The earlier BCC result was recovered from archived checks. It was not sampled again in this panel.

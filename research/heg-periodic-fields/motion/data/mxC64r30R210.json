@@ -1,0 +1,30 @@
+{
+ "cfg": {
+  "name": "mxC64r30R210",
+  "fit": "mxC64r30Refit",
+  "n": 64,
+  "rs": 30,
+  "tw": 0,
+  "spin": "polar",
+  "chains": 12,
+  "seed": 31720010,
+  "burn": 4096,
+  "count": 8192,
+  "step": [
+   0.112,
+   0.143
+  ],
+  "jitter": 0.0,
+  "leaps": 7,
+  "sha": "77b2f7f953be49b550c1de5d0d6a4fd104b32511d7faba8f8770256a6eac71ba"
+ },
+ "maxPinnedError": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "seconds": 477.3655786931049,
+ "peakKiB": 274756,
+ "shiftSeed": 38820010,
+ "status": "complete"
+}

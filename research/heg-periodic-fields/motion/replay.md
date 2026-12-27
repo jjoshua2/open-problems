@@ -18,7 +18,7 @@ cd "$scratch"
 pwd
 scores=(motion/data/transfer*R0R1.json)
 if (( ${#scores[@]} == 8 )); then
-    nice -n 16 python3 motion/panel_summary.py --out "$scratch/reduced"
+    nice -n 16 python3 motion/panel_summary.py --out reduced
 else
     echo "Partial archive. Run R sampling and transfer scoring below for this panel."
 fi
@@ -86,7 +86,7 @@ research_cpu motion/refitguide.py --cell 64 31 --rep 21 22 --count 4096
 research_cpu motion/mobile.py --cell 64 31 --rep 0 1 --count 4096
 research_cpu motion/refitguide.py --cell 128 31 --rep 21 22 --count 4096
 research_cpu motion/mobile.py --cell 128 31 --rep 0 1 --count 4096
-OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1 research_cpu motion/outlier.py mxC64r30R111
+OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1 research_cpu motion/outlier.py mxC64r30R111  # add --no-oracle if Torch is absent
 ```
 
 The first [transfer test](transfer_motion.md) scores seven targets. The second checks the source. D and Transfer are signed changes on the same Refit draws. Their gains do not have the uncertainty of independent absolute energies. With both R and X available also run `research_cpu motion/projection_transfer.py --panel` then `research_cpu motion/gainlaw.py`.
@@ -134,3 +134,19 @@ nice -n 4 bash motion/refits.sh
 **Resume carefully.** Keep pinned NPZs in `work/day`, bounded shifts in `work/grid`, crystal guide banks in `work/motion` and all matching metadata together. Direct and panel jobs reuse matching files. Re-running a readout can change timing fields and invalidate frozen hashes. Crystal guide manifests require the saved coordinates. Bridge reuse checks input times, script and metadata hashes but misses changes to native libraries. Forecasts, fitted models, transfer scores and the panel reduction reject existing output paths. After interruption inspect the manifests, preserve failed files and select only missing cells or start another fresh export. Never remove live banks to bypass a guard.
 
 This command order was reconstructed from scripts and saved records. It has not been executed end to end. Platform-dependent roundoff can change trajectories. Check both time and start splits, charge motion, signed normalization and kinetic balance before interpreting small differences.
+
+## Later direct repeats and structural measurements
+
+From the same disposable export with completed R0,R1 banks, use the following. The 64/30 follow-up has a separate result so the forecast and original failed estimate stay intact. Repeat 2 for Flex uses X5 and A2, independently of the HMC bridge. Keep the separate three-state summaries.
+
+~~~bash
+research_cpu motion/panel.py R2 --cell 64 30
+for r in 31 30 33 32; do
+  for n in 64 128; do
+    research_cpu motion/starpool.py --generate --n "$n" --rs "$r" R0 R1
+  done
+done
+research_cpu motion/sizecheck.py
+research_cpu motion/panel.py A2 --cell 128 31 --model 'mx{p}flex' --count 2048
+research_cpu motion/three.py --rep 2 --per 1024
+~~~

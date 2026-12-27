@@ -38,8 +38,8 @@ Each chain deletion, start parity split and time split re-solves BAR, with sourc
 source motion/env.sh
 research_cpu motion/three.py --test
 research_cpu motion/three.py --rep 0 --phase C --tw 0 --per 32
-research_cpu motion/three.py --rep 0 --per 8192
-research_cpu motion/three.py --rep 0 1 --per 8192 --reuse
+research_cpu motion/three.py --rep 0 --per 1024
+research_cpu motion/three.py --rep 0 1 --per 1024 --reuse
 ```
 
 The test includes the bridge torus, a periodic positive multiplier with known energy, comparison of Cross and Flex against bridge statistics, covariance identities and a finite difference of the signed Amp influence. Production requires built day kernels including scalar and scalarcap, the frozen day fits and local HMC banks. Omit --reuse to recompute. Reuse checks input modification times, model and bank metadata hashes, and this script's hash. Rerun after any dependency or native build change.
