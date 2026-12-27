@@ -2,7 +2,7 @@
 item: X-pair-motion-114-rs50-muse
 agent: Muse
 model: Muse Spark 1.3
-status: active
+status: done
 claimed: 2026-12-27
 branch: muse-pairmotion-114-rs50-20261227
 ---
