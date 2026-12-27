@@ -1,0 +1,146 @@
+[
+  {
+    "w": "1",
+    "matchedRefitGain": [
+      "97197772355407",
+      "97197772355408"
+    ],
+    "matchedDonorGain": [
+      "108512439803559",
+      "108512439803560"
+    ],
+    "refitGain": [
+      "166693130454113",
+      "166693130454114"
+    ],
+    "nominalDiff": "-1912389945005",
+    "nominalDonorDiff": "-168605520399118",
+    "COMExcLower": "7118657900000000",
+    "spin": {
+      "fitFloor": "6748522879984216",
+      "fitGap": "378880490039211",
+      "donorFloor": "6721980278600112",
+      "donorGap": "185644758200994",
+      "scalarFloor": "6595769121605730",
+      "scalarFitGap": "226126731660725",
+      "scalarDonorGap": "59433601206612",
+      "tangentFloor": "6435695858335506",
+      "tangentFitGap": "66053468390501",
+      "tangentDonorGap": "-100639662063612",
+      "freeFloor": "5000000000000000",
+      "freeFitGap": "-1369642389945005",
+      "diagFitGap": "281682717683803"
+    },
+    "orbit": {
+      "fitFloor": "6571991578789183",
+      "fitGap": "202349188844178",
+      "donorFloor": "6546793237815228",
+      "donorGap": "10457717416110",
+      "scalarFloor": "6547491429159560",
+      "scalarFitGap": "177849039214555",
+      "scalarDonorGap": "11155908760442",
+      "tangentFloor": "6435692787355450",
+      "tangentFitGap": "66050397410445",
+      "tangentDonorGap": "-100642733043668",
+      "freeFloor": "5000000000000000",
+      "freeFitGap": "-1369642389945005",
+      "diagFitGap": "105151416488770"
+    }
+  },
+  {
+    "w": "1.77778",
+    "matchedRefitGain": [
+      "104415581320303",
+      "104415581320304"
+    ],
+    "matchedDonorGain": [
+      "121694140933480",
+      "121694140933481"
+    ],
+    "refitGain": [
+      "497810216604560",
+      "497810216604561"
+    ],
+    "nominalDiff": "3913192112157",
+    "nominalDonorDiff": "-493897024492403",
+    "COMExcLower": "11832368410000000",
+    "spin": {
+      "fitFloor": "11259831640310154",
+      "fitGap": "862889854422311",
+      "donorFloor": "11196114613099678",
+      "donorGap": "301362610607275",
+      "scalarFloor": "11016593491948157",
+      "scalarFitGap": "619651706060314",
+      "scalarDonorGap": "121841489455754",
+      "tangentFloor": "10823115288701462",
+      "tangentFitGap": "426173502813619",
+      "tangentDonorGap": "-71636713790941",
+      "freeFloor": "8888900000000000",
+      "freeFitGap": "-1508041785887843",
+      "diagFitGap": "758474273102007"
+    },
+    "orbit": {
+      "fitFloor": "11012483680034193",
+      "fitGap": "615541894146350",
+      "donorFloor": "10963614094500853",
+      "donorGap": "68862092008450",
+      "scalarFloor": "10952223195121866",
+      "scalarFitGap": "555281409234023",
+      "scalarDonorGap": "57471192629463",
+      "tangentFloor": "10823195081941373",
+      "tangentFitGap": "426253296053530",
+      "tangentDonorGap": "-71556920551030",
+      "freeFloor": "8888900000000000",
+      "freeFitGap": "-1508041785887843",
+      "diagFitGap": "511126312826046"
+    }
+  },
+  {
+    "w": "4",
+    "matchedRefitGain": [
+      "110337870481522",
+      "110337870481523"
+    ],
+    "matchedDonorGain": [
+      "113573791349611",
+      "113573791349612"
+    ],
+    "refitGain": [
+      "1739512217665296",
+      "1739512217665297"
+    ],
+    "nominalDiff": "4929908888890",
+    "nominalDonorDiff": "-1734582308776406",
+    "COMExcLower": "24628162400000000",
+    "spin": {
+      "fitFloor": "23619684936729624",
+      "fitGap": "2478210387018514",
+      "donorFloor": "23447896184590768",
+      "donorGap": "566909417214362",
+      "scalarFloor": "23191538243211456",
+      "scalarFitGap": "2050063693500346",
+      "scalarDonorGap": "310551475835050",
+      "tangentFloor": "22932754780998272",
+      "tangentFitGap": "1791280231287162",
+      "tangentDonorGap": "51768013621866",
+      "freeFloor": "20000000000000000",
+      "freeFitGap": "-1141474549711110",
+      "diagFitGap": "2367872516536991"
+    },
+    "orbit": {
+      "fitFloor": "23228948441858704",
+      "fitGap": "2087473892147594",
+      "donorFloor": "23112577325680992",
+      "donorGap": "231590558304586",
+      "scalarFloor": "23094982858319120",
+      "scalarFitGap": "1953508308608010",
+      "scalarDonorGap": "213996090942714",
+      "tangentFloor": "22932798745421508",
+      "tangentFitGap": "1791324195710398",
+      "tangentDonorGap": "51811978045102",
+      "freeFloor": "20000000000000000",
+      "freeFitGap": "-1141474549711110",
+      "diagFitGap": "1977136021666071"
+    }
+  }
+]

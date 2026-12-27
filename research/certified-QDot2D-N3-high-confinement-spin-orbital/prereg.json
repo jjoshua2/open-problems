@@ -1,0 +1,29 @@
+{
+  "instances": [
+    "QDot2D/harmonic_3_O_2_1_w1",
+    "QDot2D/harmonic_3_O_2_1_w1.77778",
+    "QDot2D/harmonic_3_O_2_1_w4"
+  ],
+  "literalOmega": [
+    "1",
+    "1.77778",
+    "4"
+  ],
+  "priorU": "none dedicated literal in checked ledger91e914bfe593f2ee9249e202ca18576e83031c00",
+  "priorL": [
+    "6.1186579",
+    "10.05458841",
+    "20.6281624"
+  ],
+  "nominalProjectedCCSD": [
+    "6.36773",
+    "10.400854978",
+    "21.1464044586"
+  ],
+  "primary": "strict full S3/2 exclusion and relative COM0 ground |Lz|1 orbital support by ≥.001 Ha each; no exact multiplicity/uniqueness absent proof",
+  "accuracy": "fit U within .005 Ha printed projected CCSD at each (numeric only, no sigma); matched fixed36 correlated vs diagonal gain≥.01 fallback",
+  "trial": "literal independently audited .25 donor coefficient vectors, exact same fixed36 correlated/diagonal Jacobi ECG directions no exponents/cap change; donor-only and fixed-span refit exact; same normalized Gram cutoff1e-12/q integer",
+  "spin": "same full Hall-Post odd pair effective w=4ω/9 (λ1.5/sqrtω), fixed20 Gaussian basis donor/refit and scalar/tangent controls",
+  "orbital": "exact COM separation; mass-normalized Jacobi 4D hyperradius ρ, K≥2 for all Lz other than ±1 by harmonic polynomial rotation weights and up antisym K0 exclusion. Jensen Σ 1/pair≥3sqrt2/ρ; 4D radial K2 unitarily maps to 2D m3 with same Coulomb strength λ=3sqrt2/sqrtω, synthetic w=ω/18. Fixed β .10.. .50, θ j/4 grid, n0 radial inverse-reserve (gamma ratio 6/(105sqrtπ/16)), tangent x0 i/40 i80..160 and free controls. Fixed20 m3 refit and literal prior m1 q multiplied by x² control, exact Rayleigh/Temple using n1 tangent. No new radial/ECG direction/cap; if fail retain strongest control and no spin/orbital inference.",
+  "scope": "for orbital positive proof full ground angular support ±1 with at least2 Mz and4 full magnetic×angular independent states by reflection/SU2, not exact dimension; no excited identity/phase/TDL. Hosted only no VM/registry."
+}

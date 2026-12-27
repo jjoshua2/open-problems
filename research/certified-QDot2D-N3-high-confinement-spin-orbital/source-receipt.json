@@ -1,0 +1,62 @@
+[
+  {
+    "w": "1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "555d05a12c9cb1cac8bb316d95cc5485481be51b",
+    "params": {
+      "omega": 1,
+      "N_up": 2,
+      "N_dn": 1
+    }
+  },
+  {
+    "w": "1",
+    "ref": "main",
+    "sha": "555d05a12c9cb1cac8bb316d95cc5485481be51b",
+    "params": {
+      "omega": 1,
+      "N_up": 2,
+      "N_dn": 1
+    }
+  },
+  {
+    "w": "1.77778",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "d30fd919b330b4b3ab070ab9411db6d32c36b903",
+    "params": {
+      "omega": 1.77778,
+      "N_up": 2,
+      "N_dn": 1
+    }
+  },
+  {
+    "w": "1.77778",
+    "ref": "main",
+    "sha": "d30fd919b330b4b3ab070ab9411db6d32c36b903",
+    "params": {
+      "omega": 1.77778,
+      "N_up": 2,
+      "N_dn": 1
+    }
+  },
+  {
+    "w": "4",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "c36a58b43fec4994acc7cd16bd095f590249dbaa",
+    "params": {
+      "omega": 4,
+      "N_up": 2,
+      "N_dn": 1
+    }
+  },
+  {
+    "w": "4",
+    "ref": "main",
+    "sha": "c36a58b43fec4994acc7cd16bd095f590249dbaa",
+    "params": {
+      "omega": 4,
+      "N_up": 2,
+      "N_dn": 1
+    }
+  }
+]

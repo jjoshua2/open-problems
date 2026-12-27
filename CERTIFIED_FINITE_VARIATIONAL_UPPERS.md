@@ -1454,3 +1454,13 @@ Actual literal g1.62480768093/1.51986841536 at ω=.5. Frozen 117-profile bank an
 |---|---:|---:|---|
 | Holstein/chain_30_P_f1_w0.5_g1.62481 | −5.480847075424 t | −5.480847075424 | Fixed coherent bank coefficient refit |
 | Holstein/chain_30_P_f1_w0.5_g1.51987 | −4.852535415645 t | −4.852535415645 | Fixed coherent bank coefficient refit |
+
+## Actual QDot2D N3 three high-confinement full continuum uppers (December 27)
+
+Literal ω1,1.77778,4, fixed prior .25 36 correlated/36 diagonal dictionary and unchanged donor coefficients plus same-span refit. Independently all12 ECG exact N/H0 and directed 110-digit Coulomb interval,27,384 primitive visits,24 ticks and9 gain intervals. Feasible U6.369642389945005/10.396941785887843/21.141474549711110 Ha; matched correlated refit gains .097197772355407/.104415581320303/.110337870481522. Printed projected CC nominal distances .001912389945005 above/.003913192112157 below/.004929908888890 below meet .005 numerical target all3; unchanged donor fails accuracy targets all3. Exact full continuum uppers (dedicated entries absent in checked prior), nominal CC not an accepted variational record. Actual ground spin/orbital constraints independently established separately. [Independent FULL PASS](research/certified-QDot2D-N3-high-confinement-spin-orbital/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| QDot2D/harmonic_3_O_2_1_w1 | 6.369642389945005 Ha | 6.369642389945005 | Fixed-dictionary antisymmetric correlated ECG refit |
+| QDot2D/harmonic_3_O_2_1_w1.77778 | 10.396941785887843 Ha | 10.396941785887843 | Fixed-dictionary antisymmetric correlated ECG refit |
+| QDot2D/harmonic_3_O_2_1_w4 | 21.141474549711110 Ha | 21.141474549711110 | Fixed-dictionary antisymmetric correlated ECG refit |

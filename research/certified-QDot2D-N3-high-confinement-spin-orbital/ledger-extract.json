@@ -1,0 +1,27 @@
+{
+  "upper": "91e914bfe593f2ee9249e202ca18576e83031c00",
+  "lower": "054a225f947c7b83b6dc70c707ac6344a0d75cf0",
+  "rows": [
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w1",
+      "U": [],
+      "L": [
+        "QDot2D/harmonic_3_O_2_1_w1,61186579/10000000,61186579/10000000,6.1186579,6.1186579,1,QD3-HOPF-BARTA,\"ready, exact independent replay\",Three-electron quantum-dot hyperangular plus radial lower bounds (2026-12-25 UTC),5711,2,801428dde757cb5bd3b1853774d125cf86c27dd3,https://github.com/jjoshua2/open-problems/blob/5f1aa7e30e40e4ff582048d5ea97f73d751f15c5/CERTIFIED_LOWER_BOUNDS.md#L5711"
+      ]
+    },
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w1.77778",
+      "U": [],
+      "L": [
+        "QDot2D/harmonic_3_O_2_1_w1.77778,1005458841/100000000,1005458841/100000000,10.05458841,10.05458841,1,QD3-HOPF-BARTA,\"ready, exact independent replay\",Three-electron quantum-dot hyperangular plus radial lower bounds (2026-12-25 UTC),5712,2,801428dde757cb5bd3b1853774d125cf86c27dd3,https://github.com/jjoshua2/open-problems/blob/5f1aa7e30e40e4ff582048d5ea97f73d751f15c5/CERTIFIED_LOWER_BOUNDS.md#L5712"
+      ]
+    },
+    {
+      "id": "QDot2D/harmonic_3_O_2_1_w4",
+      "U": [],
+      "L": [
+        "QDot2D/harmonic_3_O_2_1_w4,25785203/1250000,25785203/1250000,20.6281624,20.6281624,1,QD3-HOPF-BARTA,\"ready, exact independent replay\",Three-electron quantum-dot hyperangular plus radial lower bounds (2026-12-25 UTC),5713,2,801428dde757cb5bd3b1853774d125cf86c27dd3,https://github.com/jjoshua2/open-problems/blob/5f1aa7e30e40e4ff582048d5ea97f73d751f15c5/CERTIFIED_LOWER_BOUNDS.md#L5713"
+      ]
+    }
+  ]
+}
