@@ -1,0 +1,14 @@
+{
+  "active": {
+    "sha": "993963318a4c6b80569d5a72a462b0b529848209",
+    "rows": [
+      "HEG2D/square_42_P_21_21_0.1,14333/350,42999/25,40.951428571428,1719.96,42,HEG2D-EXPANDED-DILATED-SCHUR,\"ready; original full continuum lower, independent exact H1 form and complete K139 cross-Gram audited\",Planar N42 rs.1 expanded complete K139 full continuum Schur lower,8051,6,75503a3a33cc638bfc67f9e445b6c8b833db4d61,https://github.com/jjoshua2/open-problems/blob/38ec0ca30bd820c8136fb95038867b21d4c7e585/CERTIFIED_LOWER_BOUNDS.md#L8051",
+      "HEG2D/square_42_P_21_21_0.5,42333/200000,888993/100000,0.211665,8.88993,42,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2039,4,75503a3a33cc638bfc67f9e445b6c8b833db4d61,https://github.com/jjoshua2/open-problems/blob/38ec0ca30bd820c8136fb95038867b21d4c7e585/CERTIFIED_LOWER_BOUNDS.md#L2039"
+    ]
+  },
+  "prior": "2500aa9eb00b14bcda6769a65be1eaa24a1d9a38",
+  "priorSource": "c1eb0be399c8c2cedf3b4d40bb6699085ed2dc5d",
+  "rotated": "241f0d64bbe4c13614aa49b40305ad0fe0305a70",
+  "N26rotated": "b5ccf7b5da27a9227ea1c7f267c9f7752af9c1f0",
+  "Ewald": "65130eb4df234ff436ee130f9de4fcf60a24be66"
+}

@@ -1,0 +1,41 @@
+{
+  "fresh": {
+    "official": [
+      {
+        "id": "HEG3D/sc_14_P_7_7_0.1",
+        "sha": "b0954f254e7a557ed473c7134f29aceeba9357fe",
+        "params": {
+          "N_up": 7,
+          "N_dn": 7,
+          "rs": 0.1,
+          "twist": "Gamma"
+        }
+      },
+      {
+        "id": "HEG3D/sc_14_P_7_7_2",
+        "sha": "52b1cd27e4ae0f99410365b7831873328eb585d9",
+        "params": {
+          "N_up": 7,
+          "N_dn": 7,
+          "rs": 2,
+          "twist": "Gamma"
+        }
+      }
+    ],
+    "L": {
+      "sha": "6d942452b30cdb779afe4e8c81e6a88fdbc1532a",
+      "rows": [
+        "HEG3D/sc_14_P_7_7_0.1,748233/7000,748233/500,106.890428571428,1496.466,14,HEG3D-SC14-DILATED-Q-FESHBACH,\"ready; original full continuum lower, independent affine donor and infinite tail replay\",SC14 .1/.2 affine density-dilated full continuum Feshbach lower,7983,8,33364e134aec8ea984cd3cc9432f2bf06a253ca9,https://github.com/jjoshua2/open-problems/blob/3142b542c7712ce82adf1ae1525d1be1c4067116/CERTIFIED_LOWER_BOUNDS.md#L7983",
+        "HEG3D/sc_14_P_7_7_2,-57429/1000000,-402003/500000,-0.057429,-0.804006,14,HEG3D-SC-OPT-CHARGE,ready; exact optimized positive mixture,Dec 24: direct finite-cell optimization of radial charge weights,1787,4,33364e134aec8ea984cd3cc9432f2bf06a253ca9,https://github.com/jjoshua2/open-problems/blob/3142b542c7712ce82adf1ae1525d1be1c4067116/CERTIFIED_LOWER_BOUNDS.md#L1787"
+      ]
+    },
+    "U": {
+      "sha": "e9a15106b17302f1d51d403af7dbfc5664315ad2",
+      "rows": [
+        "| HEG3D/sc_14_P_7_7_0.1 | 748313192059509/7000000000000 Ha/e | 748313192059509/500000000000 Ha total | Exact 6525 determinant complete sphere signed continuum Rayleigh | Strict material; CCSDT nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-complete-K10-CID-upper/independent/README.md) |"
+      ]
+    }
+  },
+  "author": "2da09d2b11acdf8790abd727d0ccb8c087bb3c66",
+  "priorScalar": "912ae3af16314de487e8507472d0f6548e3ae4bb"
+}

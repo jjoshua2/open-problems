@@ -1,0 +1,32 @@
+{
+  "sources": [
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U1_w5_g3.16228",
+      "sha": "c57e252f4d23aaf5f1b2c008565b864437d6c69e",
+      "params": {
+        "t": 1,
+        "U": 1,
+        "w": 5,
+        "g": 3.16227766017,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      }
+    },
+    {
+      "id": "HubbardHolstein/chain_32_O_e32_U1_w5_g4",
+      "sha": "712430641e6a15c56936cb05b802fc0ff97984e5",
+      "params": {
+        "t": 1,
+        "U": 1,
+        "w": 5,
+        "g": 4,
+        "spinless": false,
+        "N_up": 16,
+        "N_dn": 16
+      }
+    }
+  ],
+  "prior": "ef1f516ebd3a5a24ac5dd6f79ee30863168029be",
+  "singleSite": "e8cb4b62f351b4b76d79a3cc8a2a4bba9c5d1e14"
+}

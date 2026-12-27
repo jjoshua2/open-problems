@@ -1,0 +1,37 @@
+{
+  "title": "Independent SC14 rotated full-continuum lower",
+  "commit": "599325cfeee1d23733dfebdff05db912d6d10378",
+  "tree": "5abaa36886aa1c67348d733ebcfa9f026cc7454c",
+  "files": [
+    {
+      "path": "research/certified-HEG3D-SC14-rotated-full-continuum/independent/README.md",
+      "sha": "8cfe6f69ecbe6d9690e09bfb3be115506ca07c8b",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HEG3D-SC14-rotated-full-continuum/independent/checker.js",
+      "sha": "302d6cc2779e13f9f903c0b26e3d2de888096fe0",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HEG3D-SC14-rotated-full-continuum/independent/rows.json",
+      "sha": "a5c18cc1e285f3884bb127be68d3d30b9a53efe4",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HEG3D-SC14-rotated-full-continuum/independent/source.json",
+      "sha": "6c6bbd248c7b4f9c58e48c7ccf477f475dd83f60",
+      "mode": "100644",
+      "type": "blob"
+    }
+  ],
+  "shas": {
+    "README.md": "8cfe6f69ecbe6d9690e09bfb3be115506ca07c8b",
+    "checker.js": "302d6cc2779e13f9f903c0b26e3d2de888096fe0",
+    "rows.json": "a5c18cc1e285f3884bb127be68d3d30b9a53efe4",
+    "source.json": "6c6bbd248c7b4f9c58e48c7ccf477f475dd83f60"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "title": "O32 HH spin-window single-site oscillator reserve",
+  "commit": "17ad1877cc260a5b8c7166893845fcc0a8efed2b",
+  "tree": "8304015698c75d56d13204420cdfd1d492292d57",
+  "files": [
+    {
+      "path": "research/certified-HH-O32-spin-window-single-site-oscillator-reserve/README.md",
+      "sha": "828e58f1a5aee55b2011c9334c223c0edd78d462",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O32-spin-window-single-site-oscillator-reserve/checker.js",
+      "sha": "48bc63617d20d1ae15f565db30978498604c03fc",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O32-spin-window-single-site-oscillator-reserve/inputs.json",
+      "sha": "5d679d891f33a8847ee803536eb38b01f6aa2bf3",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O32-spin-window-single-site-oscillator-reserve/rows.json",
+      "sha": "ffaf93713f7af15325438615a68f0217c4684e63",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O32-spin-window-single-site-oscillator-reserve/source.json",
+      "sha": "692d73a712ea7a00f4443358ce881525610b6cd2",
+      "mode": "100644",
+      "type": "blob"
+    }
+  ],
+  "shas": {
+    "README.md": "828e58f1a5aee55b2011c9334c223c0edd78d462",
+    "checker.js": "48bc63617d20d1ae15f565db30978498604c03fc",
+    "inputs.json": "5d679d891f33a8847ee803536eb38b01f6aa2bf3",
+    "rows.json": "ffaf93713f7af15325438615a68f0217c4684e63",
+    "source.json": "692d73a712ea7a00f4443358ce881525610b6cd2"
+  }
+}

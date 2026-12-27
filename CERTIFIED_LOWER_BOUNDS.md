@@ -8097,3 +8097,19 @@ Same actual full fixed1+1 R=7/5, literal prior prolate χ, independent EX6/7 and
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Hchain/chain_2_O_R1.4_none | -1246761728470/2000000000000 Ha/e | -1246761728470/1000000000000 | H2-RANK4-MATRIX-INVERSE-COULOMB | ready; original full continuum lower, independently audited exact rank-four moment and Loewner proof, material gate nonwin |
+
+## Planar N42 rs.1 rotated and denominator-reweighted full continuum lower
+
+Actual square42 P21+21 Γ, donor rs.5 L8.88993. Complete nonzero K139/K140 singles64+96 in52 sectors, nine D4 representatives, all other sectors K≥141. P0 explicit17 vector K136 HF+16 K142 transfers; weighted H1 residual finite signed and disjoint high-rank/far groups, dynamic861 pairs. E1 exact 3,851,592 non-HF directed sides; full nonzero finite Gram and tails, all28 reweighted margins independent. For larger E ratio D1/D2 decreasing in K, maxima verified at K141/K142, separate negative HF loss scaling; no new contractions or speed promise. E2=1725.10 L total +5.14 vs1719.96, P0 normalized margin35.437544490602 and min nonzero12.990312220701. HF U1777.051892005316 unchanged; nominal FN-DMC1771.14±.42 still far, no MC agreement/phase. [Independent FULL PASS](research/certified-HEG2D-N42-rotated-denominator-reuse/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_42_P_21_21_0.1 | 17251/420 Ha/e | 17251/10 | HEG2D-ROTATED-DENOMINATOR-REUSE | ready; original full continuum H1 rotated residual and all-momentum denominator reuse independently exact audited |
+
+## SC14 rs.1 rotated rank-one full continuum lower
+
+Actual cubic P7+7 Γ neutral, same donor rs2 L−.804006. HF K12, P0 rest K≥14, nonzero momentum floor a13+b>1598, all sectors covered. 97 literal q smooth v, full weighted H1 rank-one rotation, signed finite R5 rank≤2, disjoint higher rank HF-hole groups and far retained12 low orbital groups, dynamic91 pair shell24m²+2 and far m^-4 integral. E1=1496.469, exact denominator ratio reuse D1/D2 and separate HF γ; E2=1496.510 normalized positive .005559394037334568, .525 nonqualifying. L1496.510 gain .044, separate K12 U1496.620532959661 gives width .110532959661; no true E0 equality or MC/CCSDT/phase. [Independent FULL PASS](research/certified-HEG3D-SC14-rotated-full-continuum/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_14_P_7_7_0.1 | 149651/1400 Ha/e | 149651/100 | HEG3D-ROTATED-DENOMINATOR-REUSE | ready; original full continuum rank-one rotation and all-momentum weighted residual independently exact audited |
