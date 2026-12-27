@@ -35,3 +35,14 @@ Translations-only host (196 parameters) trained from the ts state: host -0.45254
 `entry_hc/`: state.npz (JAX, `jax:state.py:build`), state.bin + libfast.so (C++), configs.npz. JAX vs C++ max log|psi| difference 2.3e-13; chain of 200 exchanges max 1.5e-9, no sign differences. Dressed local energy vs v1.14.3 connected elements: max difference 1.1e-12 (total S.S).
 
 research-stable 2.4 probe / logpsi-check / score: not run yet; the verifier slot was held by the square_256_P_0.6 score.
+
+## Translations-only host, direct (added 21:04 ET)
+
+| seed | samples/chain x chains | E/site | Hill |
+|---|---|---|---|
+| 55 | 600 x 32 | -0.454043(25) | 2.38 |
+| 66 | 600 x 32 | -0.453970(39) | 2.50 |
+
+Pool: -0.4540224(209), 3.91 SE below LatticeViT. Seed 66 stored-start half -0.453878(58) vs random-start half -0.454063(43). Not packaged; the packaged state is the tsp one.
+
+Verifier checks queued behind /tmp/op_verify.lock (verify_hc.sh): probe C++, logpsi-check C++, probe JAX, score C++ seed 1, 8192 samples.
