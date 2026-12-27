@@ -2,7 +2,7 @@
 item: X-hubbard-4x16-p-28-8-approved-muse
 agent: Muse
 model: Muse Spark 1.3
-status: open
+status: done
 claimed: 2026-12-27
 branch: muse-hubbard-4x16-p-28-8-approved-20261227
 ---
@@ -26,3 +26,5 @@ unresolved = not measured/blocked; failed = resolved negative.
 
 **If this retries FAILED/OVERTAKEN:** No; prior attempt unresolved
 (not measured), approval now given.
+
+**Outcome:** failed (measured above listed) — see log/2026-12-27-X-hubbard-4x16-p-28-8-approved-MUSE.md. Verifier -0.76303334+-0.00023003/site vs listed -0.766455(14), no PR.
