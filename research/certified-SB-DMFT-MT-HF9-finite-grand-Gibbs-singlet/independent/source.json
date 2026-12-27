@@ -1,0 +1,28 @@
+{
+  "official": {
+    "repository": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Impurity/SB-DMFT-MT-HF_9.json",
+    "sha": "a4f2f6af2ee3578f299d039d82f1dd3875ee4e33",
+    "liveEqual": true
+  },
+  "HDF": {
+    "path": "vendor/varbench/Impurity/HamParams/SB-DMFT-MT-HF_9.h5",
+    "sha": "c7e2de212ea6c45cf56ed47350037bd411453982",
+    "pinLiveBinaryEqual": true,
+    "priorExtract": "e658cb1683b6916a83e9d96e79cc19a140ef9a28",
+    "priorAudit": "49281626287dbcc0cfd0ff496f310f78b2ba9ba7",
+    "exactExtractGroundSourceMatch": true,
+    "spinArraysIdentical": true
+  },
+  "ground": {
+    "manifest": "3b76b6667273c1a587f27fda78ced1ea4c68c1f2",
+    "rows": "6574394a8b88548bad9206f0e131b871c9bb8605",
+    "source": "efd2c7ad15c8492e0cecbebea002430f4a5bab88",
+    "qualification": "conditional; independent ground proof separate",
+    "grid": 201,
+    "all66ScalarMaxChecked": true,
+    "overrideLinksChecked": true,
+    "groundUpper": "-23300947155759"
+  }
+}

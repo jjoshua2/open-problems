@@ -1,0 +1,13 @@
+{
+  "title": "Independent MT-HF finite thermal clipping conditional PASS",
+  "author": "83441a494664619ead731bec382ee8c6f6a93f6f",
+  "groundDependency": "3b76b6667273c1a587f27fda78ced1ea4c68c1f2",
+  "qualified": "thermal proof PASS conditional on independent ground",
+  "files": {
+    "peer.js": "f8d111081bc814ef6188a08fa37e8033c74180ba",
+    "author-exact-replay.json": "8ad40c7e8815c0de4981e2dabac3bf5a977fc7cf",
+    "alternate-60digit.json": "146c1cce40f5f8062c3e0596e644ba8abb88b59a",
+    "source.json": "363f26985cb6dd5ccae16c2f230ee9d18cd7249d",
+    "AUDIT.md": "b0ab0b64810d9b8ea76e2bf5691db48c36679eb4"
+  }
+}

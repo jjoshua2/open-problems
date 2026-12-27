@@ -8236,3 +8236,11 @@ Actual 19+0 cubic periodic Γ rs1, exact same-geometry rs2 donor L1.237736 and o
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | HEG3D/sc_19_P_19_0_1 | 191/190 Ha/e | 191/10 | HEG3D-SC19-POLARIZED-COMPLETE-K31-SCHUR | ready; fixed19+0 full continuum all-momentum lower, independently exact signed CAR and dynamic pair-tail |
+
+## Actual SB-DMFT-MT-HF9 unrestricted finite-Fock exact bracket (known ED calibration)
+
+Actual finite10 orbitals/spin U4 e_d−2, real identical spin binary64 star, no extra μ or PH identity. Independent exact primitive full Gram-Schmidt, all10 α/9 β² directed, 201 shifts×10 actual unrounded inertia checks, max of valid scalar rank floors excludes116 rivals; both remaining (4,5),(5,6) and swaps separately exact q (26 chunks,31878 balanced and52920 each mixed,1672272 full directed CAR incidences), first50 mixed nonwins preserved, no near-PH transfer. Exact all121 ordered ranks, each120 competing gaps≥.212320295324. Unique full ground N10 S0 and interval [−23.300947155760,−23.300947155759], L+.113421568240 over prior all-Fock L−23.414368724. Known fixed5+5 ED/DMRG contained, no sigma or nominal numerical discovery; first dedicated U elsewhere. No same-rank first gap, continuum or phase. [Independent FULL PASS](research/certified-SB-DMFT-MT-HF9-unrestricted-Fock-singlet-charge-doublets/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Impurity/SB-DMFT-MT-HF_9 | -23300947155760/1000000000000 | -23300947155760/1000000000000 | IMPURITY-MT-HF9-ALL-FOCK-EXACT-BRACKET | ED calibration; independently exact full-Fock lower via 121 rank sectors and separate positive q charge trials |

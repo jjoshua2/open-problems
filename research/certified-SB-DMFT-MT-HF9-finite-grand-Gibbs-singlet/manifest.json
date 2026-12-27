@@ -1,0 +1,10 @@
+{
+  "title": "Actual MT-HF9 finite grand thermal spectral clipping",
+  "groundDependency": "3b76b6667273c1a587f27fda78ced1ea4c68c1f2",
+  "files": {
+    "source.json": "5c867b083aa673ea926ebfa6566f3cc92abb506f",
+    "verify.js": "51cc06c162fd8b7df5610c5882a58531732d7d77",
+    "rows.json": "5cfb6238c4a54a2b77389b277774f0445e1c541f",
+    "README.md": "49fcb87061ff6aa4643e4ba1af69001a5d3b115f"
+  }
+}

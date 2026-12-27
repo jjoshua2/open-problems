@@ -1,0 +1,64 @@
+{
+  "actual": "SB-DMFT-MT-HF_9",
+  "official": {
+    "pin": "a4f2f6af2ee3578f299d039d82f1dd3875ee4e33",
+    "live": "a4f2f6af2ee3578f299d039d82f1dd3875ee4e33",
+    "equal": true,
+    "rows": [
+      {
+        "method": "DMRG",
+        "energy": -23.300947155759438,
+        "sigma": null
+      },
+      {
+        "method": "ED",
+        "energy": -23.300947155759474,
+        "sigma": null
+      }
+    ],
+    "sector": {
+      "conserved": "N_up = 5, N_dn = 5 (10 sites per spin)",
+      "dimension": 63504,
+      "nonzeros": 698282,
+      "lattice_symmetries": "none"
+    }
+  },
+  "groundAuthor": "3b76b6667273c1a587f27fda78ced1ea4c68c1f2",
+  "groundRows": "6574394a8b88548bad9206f0e131b871c9bb8605",
+  "groundSource": "efd2c7ad15c8492e0cecbebea002430f4a5bab88",
+  "qualification": "ground independent audit required",
+  "thermalMethod": "25033f085136468ed63c4a2b372cbb3a74ce4319",
+  "methodErratum": "a53ce73be6195b0526296d8b665cf5b310e0cadb",
+  "U": "-23300947155759",
+  "N0": 10,
+  "mu": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "-100000000000",
+      "100000000000"
+    ],
+    [
+      "-150000000000",
+      "150000000000"
+    ]
+  ],
+  "Ts": [
+    "1000000000",
+    "2000000000",
+    "5000000000",
+    "10000000000",
+    "15000000000",
+    "20000000000",
+    "25000000000",
+    "30000000000",
+    "40000000000",
+    "50000000000",
+    "60000000000",
+    "75000000000",
+    "100000000000"
+  ],
+  "gate": "joint P(N10,S0)>=.99 continuous positive T at μ=0 and uniform mu offsets .1/.15; compare naive/dim/trace/clipping"
+}
