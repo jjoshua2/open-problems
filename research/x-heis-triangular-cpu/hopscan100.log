@@ -1,0 +1,8 @@
+nnn bonds 225
+triangular_100_O t2 0.0 gap 0.561 E -0.494665 +- 0.001406
+triangular_100_O t2 0.1 gap 0.489 E -0.492800 +- 0.000854
+triangular_100_O t2 -0.1 gap 0.617 E -0.487193 +- 0.001234
+triangular_100_O t2 0.2 gap 0.414 E -0.482278 +- 0.001862
+triangular_100_O t2 -0.2 gap 0.639 E -0.483363 +- 0.001614
+triangular_100_O t2 0.4 gap 0.288 E -0.463256 +- 0.002693
+triangular_100_O t2 -0.4 gap 0.523 E -0.455729 +- 0.002558

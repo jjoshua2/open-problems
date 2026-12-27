@@ -57,3 +57,28 @@ Stable evaluation of two exact Lanczos steps, then a pair-function optimization 
 ## Two-step scan on triangular_100_O
 
 Neighbour entries whose stored W has |W| > 1e4 (about 0.3% of neighbour entries) were replaced by the one-step factor, because W loses its digits near zeros of psi. With that clipping, the best point on 320 base samples is c1 = 0.25, c2 = 0.005: -0.50483 +- 0.00092 per site. The clipping biases the estimate (checked on 4x4 open, where it shifts the energy by about 0.001), so this is only a scout. It remains about 0.010 above the listed -0.51477.
+
+## Later checkpoint, 2026-12-27 00:55 ET
+
+Unrestricted pair-function optimization by minSR (sample-space stochastic reconfiguration, so the N^2 x N^2 matrix is never formed) on triangular_100_O, starting from the Dirac pair function. Peak RSS about 0.47 GB.
+
+Measured after the first 60 steps, direct sampling, 16 chains, 960 samples per seed:
+
+| seed | E/site | SE |
+|---|---:|---:|
+| 11 | -0.500590 | 0.000430 |
+| 23 | -0.501125 | 0.000728 |
+
+The continuation stayed near -0.501 to -0.502 through step 127.
+
+On the seed-11 samples of that optimized state (960 samples):
+- one Lanczos step from sampled moments: -0.508217, c1 = 0.0220
+- clipped two-step scan (neighbour |W| > 1e4 replaced by the one-step factor): best -0.508427 +- 0.000732 at c1 = 0.25, c2 = 0.005
+
+Both remain above the listed -0.51477. Hill indices were not computed.
+
+Next-nearest hopping t2 added to the Dirac hopping on 100_O made the energy worse for every t2 tried (t2 = 0: -0.4947(14); |t2| = 0.1 to 0.4: -0.4928 to -0.4557).
+
+The same minSR fit on triangular_196_O peaked at about 1.21 GB RSS and was stopped after 7 steps (about -0.499). A subspace test on small clusters was stopped because it reached about 1.7 GB RSS.
+
+No row beaten. Nothing packaged. No verifier run.
