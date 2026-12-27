@@ -1,0 +1,7 @@
+step 10: E/N -1.00886 var/N 0.0568 acc 0.348 168s
+step 20: E/N -1.01177 var/N 0.0537 acc 0.338 332s
+step 30: E/N -1.01189 var/N 0.0600 acc 0.331 473s
+step 40: E/N -1.01234 var/N 0.0650 acc 0.332 643s
+step 50: E/N -1.01225 var/N 0.0616 acc 0.332 844s
+step 60: E/N -1.01227 var/N 0.0596 acc 0.332 1033s
+measured host E/N -1.012794(0.000670) var/N 0.0620

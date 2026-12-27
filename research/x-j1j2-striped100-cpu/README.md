@@ -18,3 +18,22 @@ J2 = 0.7, 0.8, 1.2, 1.5 and the square_64 rows were not run.
 
 ## Next step
 Fix the two-step assembly (check symmetry of <B_k H B_l>), then measure the corrected state directly on two seeds with the Hill index, then sweep the other J2 values.
+
+## Checkpoint 2026-12-26 22:39 ET
+
+**Bug fixed.** The two-step assembly evaluated neighbour configurations with W switched off, so W at the neighbours was 0 and the 3x3 matrix was not symmetric. Neighbours are now evaluated with W.
+
+**Exact check, 4x4, J2 = 1, sparse Hamiltonian, 12,870 configurations.** Engine E_L matches exact to 3.6e-14, engine W to 1.9e-12. Assembled H is symmetric to 7.4e-16 relative, and assembled H and S match the exact Krylov matrices to 1.1e-15 and 0. Per site: exact ground -0.76846814, host -0.54110822, one step -0.67169899, two steps -0.71821971 (assembled and exact equal).
+
+**J1J2/square_100_P_1 (listed -0.6967).** Corrected two Lanczos steps, reweighted: -0.694850(0.000358), t 0.2886, s 0.01694. That is 0.00185 above the listed value, about 5 jackknife SE, so not a win on the reweighted estimate. Direct measurements on seeds 101 and 202 were still running at this checkpoint. C4 sum psi_(pi,0) + psi_(0,pi) test still running, and it printed a divide-by-zero warning where the sum vanishes, so it is not trusted yet.
+
+**Other rows, striped-Marshall Jastrow host only (measured, 32 chains):**
+
+| row | listed | host |
+|---|---|---|
+| square_100_P_0.7 | -0.519035 | -0.512974(0.000364) |
+| square_100_P_0.8 | -0.57413 | -0.566556(0.000509) |
+| square_100_P_1.2 | -0.82565 | -0.816753(0.000589) |
+| square_100_P_1.5 | -1.02371 | -1.012794(0.000670) |
+
+Two Lanczos steps on these four hosts were still running. No row beaten, nothing packaged, no verifier run.

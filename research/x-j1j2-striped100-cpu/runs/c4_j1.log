@@ -1,0 +1,2 @@
+/workspace/x_j1j2_striped100/code/c4.py:42: RuntimeWarning: invalid value encountered in divide
+  res[c][anti] += h * (num / den).real

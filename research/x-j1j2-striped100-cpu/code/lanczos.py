@@ -22,7 +22,7 @@ def tables(X):
         Xn[msk, b, bi[b]] = -X[msk, bi[b]]; Xn[msk, b, bj[b]] = -X[msk, bj[b]]
     flat = Xn.reshape(-1, N); on = np.empty((len(flat), 4))
     for k in range(0, len(flat), 2000):
-        on[k:k+2000], _ = jm.evaluate(flat[k:k+2000], False)
+        on[k:k+2000], _ = jm.evaluate(flat[k:k+2000], True)
     on = on.reshape(S, NB, 4)
     return o, r, on, anti
 o, r, on, anti = tables(X)

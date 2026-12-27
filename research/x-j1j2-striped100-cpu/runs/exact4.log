@@ -1,0 +1,5 @@
+H symmetric 0.0
+engine E max diff 3.55e-14  engine W max diff 1.93e-12
+exact H sym rel 8.40e-16   assembled H sym rel 7.35e-16
+assembled vs exact: H rel 1.12e-15  S rel 0.00e+00
+E0/N -0.76846814  host -0.54110822  one -0.67169899  two exact -0.71821971  two assembled -0.71821971
