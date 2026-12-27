@@ -1,0 +1,99 @@
+{
+  "officialCommit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "sources": [
+    {
+      "w": "0.1",
+      "path": "data/QDot2D/harmonic_2_O_1_1_w0.1.json",
+      "sha": "bb4dbb602299340aaaabd928f282e507b51bad74",
+      "same": true,
+      "params": {
+        "omega": 0.1,
+        "N_up": 1,
+        "N_dn": 1
+      },
+      "instance": "QDot2D/harmonic_2_O_1_1_w0.1",
+      "n_sites": 2
+    },
+    {
+      "w": "0.28",
+      "path": "data/QDot2D/harmonic_2_O_1_1_w0.28.json",
+      "sha": "fd595227c84392fd11e815d22a3b1c53adf329d2",
+      "same": true,
+      "params": {
+        "omega": 0.28,
+        "N_up": 1,
+        "N_dn": 1
+      },
+      "instance": "QDot2D/harmonic_2_O_1_1_w0.28",
+      "n_sites": 2
+    },
+    {
+      "w": "0.5",
+      "path": "data/QDot2D/harmonic_2_O_1_1_w0.5.json",
+      "sha": "e6230402955a609cb19550636f356a923b7fabc0",
+      "same": true,
+      "params": {
+        "omega": 0.5,
+        "N_up": 1,
+        "N_dn": 1
+      },
+      "instance": "QDot2D/harmonic_2_O_1_1_w0.5",
+      "n_sites": 2
+    },
+    {
+      "w": "1",
+      "path": "data/QDot2D/harmonic_2_O_1_1_w1.json",
+      "sha": "6ad033ddf2847e528e806f8d5d89f62dff9de09f",
+      "same": true,
+      "params": {
+        "omega": 1,
+        "N_up": 1,
+        "N_dn": 1
+      },
+      "instance": "QDot2D/harmonic_2_O_1_1_w1",
+      "n_sites": 2
+    },
+    {
+      "w": "0.01",
+      "path": "data/QDot2D/harmonic_2_O_1_1_w0.01.json",
+      "sha": "e113c7317bbe54744b2072b4420424aa37d5a7c8",
+      "same": true,
+      "params": {
+        "omega": 0.01,
+        "N_up": 1,
+        "N_dn": 1
+      },
+      "instance": "QDot2D/harmonic_2_O_1_1_w0.01",
+      "n_sites": 2
+    }
+  ],
+  "physicalRegister": "320eb9100e689462970951f9b72d1bcbc347849d",
+  "ledger": {
+    "U": [
+      "| QDot2D/harmonic_2_O_1_1_w0.01 | 73835040776368150413884672233354027012685433/1000000000000000000000000000000000000000000000 Ha total | 73835040776368150413884672233354027012685433/1000000000000000000000000000000000000000000000 Ha total | Credited prior independently audited radial degree48 continuum Rayleigh, fresh exact independent direct differentiated-pair moments; archival outward 45-digit endpoint, no new state solve. | Reported FN-DMC .073839±.000002 Ha; both inside2σ, outside1σ. | [Independent archival audit](research/certified-He-QDot2-archival-upper-reconciliation/independent/INDEPENDENT_AUDIT.md) |",
+      "| QDot2D/harmonic_2_O_1_1_w0.015625 | 103406699319859260655022787613038275867649719/1000000000000000000000000000000000000000000000 Ha total | 103406699319859260655022787613038275867649719/1000000000000000000000000000000000000000000000 Ha total | Credited prior independently audited radial degree48 continuum Rayleigh, fresh exact independent direct differentiated-pair moments; archival outward 45-digit endpoint, no new state solve. | Reported FCI .103407640625 Ha, no sigma; non-MC comparator. | [Independent archival audit](research/certified-He-QDot2-archival-upper-reconciliation/independent/INDEPENDENT_AUDIT.md) |",
+      "| QDot2D/harmonic_2_O_1_1_w0.0277778 | 80336541746442265270238145815403337946625393/500000000000000000000000000000000000000000000 Ha total | 80336541746442265270238145815403337946625393/500000000000000000000000000000000000000000000 Ha total | Credited prior independently audited radial degree48 continuum Rayleigh, fresh exact independent direct differentiated-pair moments, source-frequency transfer valid by monotonic trap; archival outward 45-digit endpoint, no new state solve. | Reported FCI .16068475 Ha, no sigma; non-MC comparator. | [Independent archival audit](research/certified-He-QDot2-archival-upper-reconciliation/independent/INDEPENDENT_AUDIT.md) |",
+      "| QDot2D/harmonic_2_O_1_1_w0.1 | 11019797200351799957670934602368849325460097/25000000000000000000000000000000000000000000 Ha total | 11019797200351799957670934602368849325460097/25000000000000000000000000000000000000000000 Ha total | Credited prior independently audited radial degree48 continuum Rayleigh, fresh exact independent direct differentiated-pair moments; archival outward 45-digit endpoint, no new state solve. | Reported FN-DMC .44079±.00001 Ha; both inside1σ and2σ. | [Independent archival audit](research/certified-He-QDot2-archival-upper-reconciliation/independent/INDEPENDENT_AUDIT.md) |",
+      "| QDot2D/harmonic_2_O_1_1_w0.166667 | 2/3 Ha total | 2/3 Ha total | Analytic source ω=1/6 total2/3, also upper for slightly smaller literal metadata; calibration only, not equality at smaller ω. Old rounded archive preserved. | Reported Analytic source-exact ω1/6 calibration 2/3; VMC .6671±.00001 Ha not band-matched; no frontier claim. | [Independent archival audit](research/certified-He-QDot2-archival-upper-reconciliation/independent/INDEPENDENT_AUDIT.md) |",
+      "| QDot2D/harmonic_2_O_1_1_w0.25 | 930140579828899408121403515428819835440419731/1000000000000000000000000000000000000000000000 Ha total | 930140579828899408121403515428819835440419731/1000000000000000000000000000000000000000000000 Ha total | Credited prior independently audited radial degree48 continuum Rayleigh, fresh exact independent direct differentiated-pair moments; archival outward 45-digit endpoint, no new state solve. | Reported FCI .93233075 Ha, no sigma; non-MC comparator. | [Independent archival audit](research/certified-He-QDot2-archival-upper-reconciliation/independent/INDEPENDENT_AUDIT.md) |",
+      "| QDot2D/harmonic_2_O_1_1_w0.28 | 1021644013600517173386193645947431506664493033/1000000000000000000000000000000000000000000000 Ha total | 1021644013600517173386193645947431506664493033/1000000000000000000000000000000000000000000000 Ha total | Credited prior independently audited radial degree48 continuum Rayleigh, fresh exact independent direct differentiated-pair moments; archival outward 45-digit endpoint, no new state solve. | Reported FN-DMC1.02164±.00001 Ha; both inside1σ and2σ. | [Independent archival audit](research/certified-He-QDot2-archival-upper-reconciliation/independent/INDEPENDENT_AUDIT.md) |"
+    ],
+    "L": [
+      "QDot2D/harmonic_2_O_1_1_w0.01,9229380097046018801735584029169253376585679/125000000000000000000000000000000000000000000,9229380097046018801735584029169253376585679/125000000000000000000000000000000000000000000,0.07383504077636815,0.07383504077636815,1,QD2-RADIAL-TEMPLE,\"ready, exact independent replay\",Two-electron quantum-dot rigorous radial Temple intervals (2026-12-25 UTC),5722,2,b239e5de4f9f13a1aaf8eaf15bb7db1df1045934,https://github.com/jjoshua2/open-problems/blob/a3542cb7422360576769858ee0031028941331d3/CERTIFIED_LOWER_BOUNDS.md#L5722",
+      "QDot2D/harmonic_2_O_1_1_w0.015625,51703349659929630327511393806519137933824859/500000000000000000000000000000000000000000000,51703349659929630327511393806519137933824859/500000000000000000000000000000000000000000000,0.10340669931985925,0.10340669931985925,1,QD2-RADIAL-TEMPLE,\"ready, exact independent replay\",Two-electron quantum-dot rigorous radial Temple intervals (2026-12-25 UTC),5723,2,b239e5de4f9f13a1aaf8eaf15bb7db1df1045934,https://github.com/jjoshua2/open-problems/blob/a3542cb7422360576769858ee0031028941331d3/CERTIFIED_LOWER_BOUNDS.md#L5723",
+      "QDot2D/harmonic_2_O_1_1_w0.0277778,160673083492884522596629235140153318482043691/1000000000000000000000000000000000000000000000,160673083492884522596629235140153318482043691/1000000000000000000000000000000000000000000000,0.16067308349288453,0.16067308349288453,1,QD2-RADIAL-TEMPLE,\"ready, exact independent replay\",Two-electron quantum-dot rigorous radial Temple intervals (2026-12-25 UTC),5724,2,b239e5de4f9f13a1aaf8eaf15bb7db1df1045934,https://github.com/jjoshua2/open-problems/blob/a3542cb7422360576769858ee0031028941331d3/CERTIFIED_LOWER_BOUNDS.md#L5724",
+      "QDot2D/harmonic_2_O_1_1_w0.1,440791888014071998306837384094753973018403879/1000000000000000000000000000000000000000000000,440791888014071998306837384094753973018403879/1000000000000000000000000000000000000000000000,0.440791888014072,0.440791888014072,1,QD2-RADIAL-TEMPLE,\"ready, exact independent replay\",Two-electron quantum-dot rigorous radial Temple intervals (2026-12-25 UTC),5725,2,b239e5de4f9f13a1aaf8eaf15bb7db1df1045934,https://github.com/jjoshua2/open-problems/blob/a3542cb7422360576769858ee0031028941331d3/CERTIFIED_LOWER_BOUNDS.md#L5725",
+      "QDot2D/harmonic_2_O_1_1_w0.166667,666666666666666644899111863556287909955704029/1000000000000000000000000000000000000000000000,666666666666666644899111863556287909955704029/1000000000000000000000000000000000000000000000,0.6666666666666667,0.6666666666666667,1,QD2-RADIAL-TEMPLE,\"ready, exact independent replay\",Two-electron quantum-dot rigorous radial Temple intervals (2026-12-25 UTC),5726,2,b239e5de4f9f13a1aaf8eaf15bb7db1df1045934,https://github.com/jjoshua2/open-problems/blob/a3542cb7422360576769858ee0031028941331d3/CERTIFIED_LOWER_BOUNDS.md#L5726",
+      "QDot2D/harmonic_2_O_1_1_w0.25,93014057982889940812140351542881983544041973/100000000000000000000000000000000000000000000,93014057982889940812140351542881983544041973/100000000000000000000000000000000000000000000,0.9301405798288993,0.9301405798288993,1,QD2-RADIAL-TEMPLE,\"ready, exact independent replay\",Two-electron quantum-dot rigorous radial Temple intervals (2026-12-25 UTC),5727,2,b239e5de4f9f13a1aaf8eaf15bb7db1df1045934,https://github.com/jjoshua2/open-problems/blob/a3542cb7422360576769858ee0031028941331d3/CERTIFIED_LOWER_BOUNDS.md#L5727",
+      "QDot2D/harmonic_2_O_1_1_w0.28,127705501700064646673274205743428938333061629/125000000000000000000000000000000000000000000,127705501700064646673274205743428938333061629/125000000000000000000000000000000000000000000,1.0216440136005172,1.0216440136005172,1,QD2-RADIAL-TEMPLE,\"ready, exact independent replay\",Two-electron quantum-dot rigorous radial Temple intervals (2026-12-25 UTC),5728,2,b239e5de4f9f13a1aaf8eaf15bb7db1df1045934,https://github.com/jjoshua2/open-problems/blob/a3542cb7422360576769858ee0031028941331d3/CERTIFIED_LOWER_BOUNDS.md#L5728",
+      "QDot2D/harmonic_2_O_1_1_w0.5,1659772149994297/1000000000000000,1659772149994297/1000000000000000,1.659772149994297,1.659772149994297,1,QD2-RADIAL-TEMPLE,exact-reference calibration; first active coverage; independently audited continuum interval,Two actual finite planar two-electron quantum-dot exact-reference calibrations,7698,1,b239e5de4f9f13a1aaf8eaf15bb7db1df1045934,https://github.com/jjoshua2/open-problems/blob/a3542cb7422360576769858ee0031028941331d3/CERTIFIED_LOWER_BOUNDS.md#L7698",
+      "QDot2D/harmonic_2_O_1_1_w1,3,3,3,3,1,QD2-EXACT-HOOKE-REFERENCE,known exact-reference calibration; first active coverage; independently audited analytic continuum proof,Two actual finite planar two-electron quantum-dot exact-reference calibrations,7699,1,b239e5de4f9f13a1aaf8eaf15bb7db1df1045934,https://github.com/jjoshua2/open-problems/blob/a3542cb7422360576769858ee0031028941331d3/CERTIFIED_LOWER_BOUNDS.md#L7699"
+    ],
+    "USHA": "1e48dea21dcfac77349114f22a82578e631bef4c",
+    "LSHA": "8b12cd106bac991a66b90c3c6e5af5c1b8adad79"
+  },
+  "priorExactArchiveAudit": "9b10c22ce68fec883124695fbdebac64c1f8845e",
+  "priorReferenceCalibrationAuthor": "13e0e4bd5494daa8fccfbf68eadc9d8166209ef0",
+  "priorReferenceCalibrationPeer": "3f1f30c3c7ef6c5341aa6c059b91369f21678aa2",
+  "priorEntropyAudit": "1dfd4c7055a64b4b0753793fabc07927c76cb88a"
+}
