@@ -1,0 +1,12 @@
+{
+  "title": "HH4 full electronic-resolved conditional phonon Q gap obstruction",
+  "commit": "3272f43e6e033a5b664f02291d4c1729fadebb45",
+  "tree": "bfb763e58bad47d64410f69a2213079ee478f91a",
+  "files": {
+    "README.md": "f5f5ae37479fb1eef72db3a0f3acfd81808fb7f9",
+    "verify.js": "057345f81e1de25769b956ed56766d8ac216ff37",
+    "witnesses.json": "54de380d6380c56592dd710615aad05980613a7c",
+    "rows.json": "49bdf63f69dbac0e28300317fbe7d44dea7a9e3f",
+    "source.json": "c09b2b3ec1628bead9c63b49e4c4e084aa4db6c6"
+  }
+}

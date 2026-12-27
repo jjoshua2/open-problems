@@ -1,0 +1,12 @@
+{
+  "title": "Independent HH4 electronic-resolved Q-gap surrogate nonwin PASS",
+  "reviewer": "molecule_rdm",
+  "author": "771b8d9c1d7bbf3cde671f0bddbb99c4e57dc69e",
+  "files": {
+    "independent-explicit-Q-site-major.js": "432c7b4511e3dc28134e39be28fec8011d655b9e",
+    "independent-exact.json": "51243a31c566103ab4f8f4b1f961178b5aa34186",
+    "matched-author.json": "a4257372c413590764d4488ee76b8a3ff360b5d5",
+    "actual-source-and-active.json": "4f4d458aac7ae204a12277ed67aa21a3fb295960",
+    "README.md": "12811242e30fa44b933f1d62d64d78fade03d363"
+  }
+}

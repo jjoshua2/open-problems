@@ -1,0 +1,20 @@
+function exactJoint(row){
+const N=36,K=row.p?5:1,dim=N*K,Wnum=row.W.map(x=>Math.round(x*20)),Dnum=row.delta.map(x=>Math.round(x*40)),wInt=-279,S=10n**42n,scale=10n**12n,fl=(a,b)=>a<0n?-((-a+b-1n)/b):a/b,ce=(a,b)=>-fl(-a,b);
+const pop=x=>{let c=0;for(;x;x&=x-1)c++;return c};let states=[],masks=[];for(let x=0;x<16;x++)if(pop(x)===2)masks.push(x);for(let a of masks)for(let b of masks)states.push(a*16+b);let ix=new Map(states.map((x,i)=>[x,i])),C=states.map(x=>Array.from({length:4},(_,j)=>(x>>(j+4)&1)+(x>>j&1))),A=states.map(()=>[]);for(let [i,x]of states.entries())for(let j=0;j<3;j++)for(let h=0;h<2;h++){let a=j+h*4;if(((x>>a)^(x>>(a+1)))&1){let f=x&(1<<a)?a:a+1,t=f===a?a+1:a,y=x^(1<<f),sgn=(-1)**(pop(x&((1<<f)-1))+pop(y&((1<<t)-1)));if(sgn!==1)throw Error("CAR");let k=ix.get(y^(1<<t));if(k===undefined)throw Error("sector");A[i].push(k);}}
+if(states.some((x,i)=>x!==row.states[i]))throw Error("states");let q=row.q.map(BigInt),u0=row.u0.map(a=>a.map(BigInt));if(q.length!==dim||u0.length!==N||u0.some(r=>r.length!==dim))throw Error("dim");
+const O=Array.from({length:dim},(_,a)=>Array.from({length:dim},(_,b)=>{let i=Math.floor(a/K),j=Math.floor(b/K),m=a%K-1,n=b%K-1,d=C[i].map((x,k)=>x-C[j][k]),e=d.reduce((s,x)=>s+x*x,0),v;if(m<0&&n<0)v=25;else if(m===n)v=25-16*d[m]*d[m];else if(m<0)v=-20*d[n];else if(n<0)v=20*d[m];else v=-16*d[m]*d[n];return[e,BigInt(v)]}));
+const make=()=>new Map,put=(a,k,v)=>{if(v)a.set(k,(a.get(k)||0n)+v)},plus=(a,b,s=1n)=>{for(let [k,v]of b)put(a,k,s*v);return a},times=(a,b,s=1n,shift=0)=>{let p=make();for(let [i,x]of a)for(let [j,y]of b)put(p,i+j+shift,s*x*y);return p},single=(e,c)=>new Map([[e,c]]);
+// projected coefficient blocks r[x][a]= <ψ_xa,u0_x> numerator polynomial divided by25.
+let Ou=Array.from({length:N},(_,x)=>Array.from({length:dim},(_,a)=>{let p=make();for(let b=0;b<dim;b++){let [e,c]=O[a][b];put(p,e,c*u0[x][b]);}return p;}));
+let R=Array.from({length:N},(_,x)=>Ou[x].slice(x*K,(x+1)*K));
+function gram(x,y){let p=make();for(let a=0;a<dim;a++)plus(p,Ou[y][a],625n*u0[x][a]);for(let a=0;a<K;a++){plus(p,times(R[x][a],Ou[y][x*K+a]),-25n);plus(p,times(R[y][a],Ou[x][y*K+a]),-25n);for(let b=0;b<K;b++){let [e,c]=O[x*K+a][y*K+b];plus(p,times(R[x][a],R[y][b],c,e));}}return p;} // denominator25³
+function cross(x,y){let p=make();for(let b=0;b<K;b++){let j=y*K+b;plus(p,Ou[x][j],625n*q[j]);for(let a=0;a<K;a++){let [e,c]=O[j][x*K+a];for(let [k,v]of R[x][a])put(p,k+e,-25n*q[j]*c*v);}}return p;} // <p_y, Q_x u0_x> denominator25³
+let Pnorm=q.reduce((s,v)=>s+v*v,0n),normQ=make(),poly=make();let gapInt=250n*BigInt(Math.min(...Wnum))*BigInt(row.p+1),common=46875000n; // 15625*3000
+for(let i=0;i<N;i++){let D=BigInt(C[i].reduce((s,x,j)=>s+(x===1?Dnum[j]:0),0))*25n,diag=D+gapInt-BigInt(wInt),g=gram(i,i);plus(normQ,g);plus(poly,g,3n*diag);
+for(let a=0;a<K;a++){let j=i*K+a,energy=D+(a?250n*BigInt(Wnum[a-1]):0n)-BigInt(wInt);put(poly,0,3n*15625n*energy*q[j]*q[j]);for(let k of A[i])for(let b=0;b<K;b++){let [e,c]=O[j][k*K+b];put(poly,e,-625000n*q[j]*q[k*K+b]*c);}}
+for(let j of A[i]){plus(poly,gram(i,j),-1000n);plus(poly,cross(i,j),-2000n);}}
+let tl=S,tu=S,l=0n,u=0n,even;for(let i=0;i<=81;i++){if(i){tl=fl(tl*8n,25n*BigInt(i));tu=ce(tu*8n,25n*BigInt(i))}if(i%2){l-=tu;u-=tl}else{l+=tl;u+=tu}if(i===80)even=u;}let powers=[[S,S]];for(let k=1;k<=64;k++)powers.push([fl(powers.at(-1)[0]*l,S),ce(powers.at(-1)[1]*even,S)]);
+function evaluate(p){let lo=0n,hi=0n;for(let [k,v]of p){let[a,b]=powers[k];lo+=v*(v>=0n?a:b);hi+=v*(v>=0n?b:a);}return [lo,hi];}
+let [lo,hi]=evaluate(poly),[nl,nh]=evaluate(normQ);if(hi>=0n||nl<0n)throw Error("no negative surrogate / Q norm");return {mode:row.p,dim,edges:A.reduce((s,r)=>s+r.length,0),Pnorm:String(Pnorm),Qnorm12:[String(fl(nl*scale,15625n*S)),String(ce(nh*scale,15625n*S))],rayOverPnorm12:[String(fl(lo*scale,common*S*Pnorm)),String(ce(hi*scale,common*S*Pnorm))],poly:[...poly].sort((a,b)=>a[0]-b[0]).map(([k,v])=>[k,String(v)])};
+}
+const fs=require('node:fs');let x=JSON.parse(fs.readFileSync(process.argv[2]||'witnesses.json'));console.log(JSON.stringify(x.map(exactJoint),null,2));

@@ -1,0 +1,12 @@
+[
+  {
+    "mode": 0,
+    "allExact": true,
+    "reserveExact": true
+  },
+  {
+    "mode": 1,
+    "allExact": true,
+    "reserveExact": true
+  }
+]
