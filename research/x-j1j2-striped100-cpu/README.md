@@ -37,3 +37,23 @@ Fix the two-step assembly (check symmetry of <B_k H B_l>), then measure the corr
 | square_100_P_1.5 | -1.02371 | -1.012794(0.000670) |
 
 Two Lanczos steps on these four hosts were still running. No row beaten, nothing packaged, no verifier run.
+
+## Checkpoint 2026-12-26 22:56 ET
+
+Two exact Lanczos steps on the striped-Marshall Jastrow, reweighted (32 chains). None is below its listed value.
+
+| row | listed | host | one step | two steps |
+|---|---|---|---|---|
+| square_100_P_0.7 | -0.519035 | -0.512061 | -0.516621 | -0.517010(0.000354) |
+| square_100_P_0.8 | -0.57413 | -0.568679 | -0.572153 | -0.572574(0.000260) |
+| square_100_P_1 | -0.6967 | -0.688581 | -0.693737 | -0.694850(0.000358) |
+| square_100_P_1.2 | -0.82565 | -0.817460 | -0.822184 | -0.823448(0.000435) |
+| square_100_P_1.5 | -1.02371 | -1.012607 | -1.018456 | -1.020204(0.000432) |
+
+Direct measurements of the J2 = 1 two-step state, seeds 101 and 202, were still running (about 19 min of CPU each under a load average near 20).
+
+**C4 sum.** The first c4.py was wrong because libjas keeps one global lattice and Jastrow, so both orientations were the same state. Fixed by activating each orientation before evaluating it. At J2 = 1, reweighted: from samples of the column state, column -0.690141, row -0.692776, sum+ -0.690719, sum- -0.691319; from samples of the row state, column -0.686066, row -0.691278, sum+ -0.688341, sum- -0.690395. The median |psi_row/psi_col| is 0.14 and 8.0, so the two orientations overlap little and the reweighted sums are not reliable. No gain over the single orientation.
+
+**Striped AFBCS pair state, J2 = 1.** BdG with a striped field h (-1)^x and singlet pairing (code/afbcs.py). Best untrained start -0.635(3). Trained by SR with supercell 2x1, 120 steps: -0.673174(0.000264), above the Jastrow host -0.6886 and above the earlier striped pair state -0.681874(0.000386). Not pursued to Lanczos steps.
+
+No row beaten, nothing packaged, no verifier run.

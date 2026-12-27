@@ -1,0 +1,14 @@
+sq-10x10-1 100 sites 200 parameters {'start': '../runs/afbcs1_start.npz', 'sup': '2x1', 'bc': '-1,-1', 'stripe': '1', 'stag': '0', 'steps': '120', 'S': '2000', 'seed': '3'}
+  step 10: E/N -0.58138  var/N 0.1244  acc 0.035  8 s
+  step 20: E/N -0.66460  var/N 0.0256  acc 0.040  16 s
+  step 30: E/N -0.67159  var/N 0.0179  acc 0.037  19 s
+  step 40: E/N -0.67196  var/N 0.0146  acc 0.035  24 s
+  step 50: E/N -0.67210  var/N 0.0151  acc 0.036  29 s
+  step 60: E/N -0.67199  var/N 0.0148  acc 0.038  35 s
+  step 70: E/N -0.67211  var/N 0.0145  acc 0.036  43 s
+  step 80: E/N -0.67211  var/N 0.0126  acc 0.035  49 s
+  step 90: E/N -0.67211  var/N 0.0147  acc 0.035  54 s
+  step 100: E/N -0.67205  var/N 0.0136  acc 0.035  58 s
+  step 110: E/N -0.67207  var/N 0.0128  acc 0.034  65 s
+  step 120: E/N -0.67199  var/N 0.0155  acc 0.036  73 s
+measured E/N -0.673174(0.000264) var/N 0.0217

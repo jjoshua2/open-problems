@@ -1,0 +1,2 @@
+sampled col  col -0.690141  row -0.692776  sum+1 -0.690719  sum-1 -0.691319 median |psi_r/psi_c| 0.144  frac |rel| in [0.5,2] 0.138
+sampled row  col -0.686066  row -0.691278  sum+1 -0.688341  sum-1 -0.690395 median |psi_r/psi_c| 7.98  frac |rel| in [0.5,2] 0.163
