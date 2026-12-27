@@ -1,0 +1,28 @@
+{
+  "kind": "Heisenberg P16 finite S1 spectrum and exact sparse repair transfer",
+  "source": "52e3c122b6fdb41246c9b3ac104805b7b53b9f3c",
+  "donor": "fa4d98ff149fe60ac04089516d49f4611046326a",
+  "preregister": "c329e3ab5df61098dee8675c38c3046f9d5547d7",
+  "stretch": "db4efbe929a073a908b6d05049081d1138c34c63",
+  "note": "3b2c7ab3054f866133f4c77c5f29434c97cd89ef",
+  "endpoints": {
+    "L": "-42599539490656",
+    "U": "-42599539490653",
+    "gapL": "2314393343059",
+    "gapU": "2314393343070",
+    "scale": "1000000000000"
+  },
+  "files": {
+    "hscode": "e303fded042507a897dfe0f3f14ed3e3955a5675",
+    "hs2code": "8d094752cbea8309ee98283f3ccc9354eeff73fd",
+    "hsrefinecode": "006e3e21db92fa00ad2c573b93491757b3b9ace4",
+    "hsresult": "d6d7d4e7318e4ab20a989cbb6e56a6324bb28b90",
+    "hs2result": "945a2df2c78c0c6395e5aa988ba7fcaa6b0d6647",
+    "hsrefineresult": "68fbb7838e5262fe8e3a6ad06d09dbdde2933a9d",
+    "hswarmq": "21919d1703cd302e632f82e6d6a5c458d0778ccc",
+    "hscoldq": "559d032df2c7939c2331659a3d1ed8949ef9e5b5",
+    "hs2warmq": "77ad01850081de7e5a3124c54ae12ebf102fef75",
+    "hs2coldq": "5faf98ea786f4a291fa257245e21094a1fd14a01",
+    "hsrefineq": "bfa1a4e82d36fb5820ed0644e1e9b5b315bf7a47"
+  }
+}
