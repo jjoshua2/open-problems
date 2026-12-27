@@ -1,0 +1,74 @@
+{
+  "officialCommit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "official": [
+    {
+      "path": "data/Atom/Li_q0_s1_none.json",
+      "sha": "4278cc8deebf82cfbdc8415c3415318c885e08eb",
+      "same": true,
+      "data": {
+        "element": "Li",
+        "Z": 3,
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 1,
+        "basis": "none"
+      },
+      "instance": "Atom/Li_q0_s1_none"
+    },
+    {
+      "path": "data/Molecule/HLi-R4.151_q0_s0_none.json",
+      "sha": "906cd54b0b2bd4d18f0bb3c036781ede4e20d474",
+      "same": true,
+      "data": {
+        "formula": "HLi",
+        "name": "Lithium hydride",
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 2,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "Li",
+            "r": [
+              0,
+              0,
+              4.151
+            ]
+          }
+        ],
+        "geometry_source": "Nat. Commun. 15, 5214, Supplementary Data Tables (Lithium hydride), bond length 4.151 a0 as printed"
+      },
+      "instance": "Molecule/HLi-R4.151_q0_s0_none"
+    }
+  ],
+  "registry": {
+    "U": [
+      "| Atom/Li_q0_s1_none_ccecp | −.196852638265 Ha total | −.196852638265 Ha total | Explicit integer radial H¹ Rayleigh with exact directed potential interpolation | First dedicated U; known one-electron calibration | [Independent FULL PASS](research/certified-Atom-Li-scalar-ccECP-full-continuum-interval/independent/README.md) |",
+      "Actual Atom/Li_q0_s1_none, Z3 neutral fixed 2↑1↓, basis none (distinct from Li scalar ccECP), full labeled R⁹ Coulomb form, total Ha both conventions. Explicit rational SPD centered Gaussian A matrices and signed normalized wedge (φ_A−P01φ_A)/√2, isometric same-species antisymmetry, not total-S purity. Primitive common π^(9/2) cancels, det(A+B)^(-3/2), kinetic 3 Tr(A(A+B)^(-1)B), all three nuclear and all three unordered pair inverse distances from isotropic Gaussian marginals. Independent 60-digit rational Gauss-Jordan and four explicit wedge primitives vs author 45-digit adjugate/swap reduction; all121/441/625 ordered pairs and norm/H/E enclosures agree. Old exact rational Slater −4338456506107853/586214787013600≤−7.400796776569 historical in [prior physical proof](research/certified-lithium-spin-resolved-pair-avoidance/INDEPENDENT_AUDIT.md), not previously dedicated. 11 ECG U−7.391366364210 nonwin; 21 ECG U−7.451343932673 strict neutral-channel obstruction but .005 safety gate fails; selected25 U−7.455681657538, gain .054884880969 versus old rounded U (≥.054884880968 vs exact old quotient). Active L−7.803 unchanged, interval width .347318342462 total Ha. Nominal VMC−7.47807±.00003 stronger; no nominal or MC-band claim, no restricted eigenminimum, actual spin or phase.",
+      "| Atom/Li_q0_s1_none | −7.455681657538 Ha total | −7.455681657538 Ha total | Explicit normalized 25 centered rational antisymmetrized ECG continuum trial | First dedicated U; strict over prior archived Slater | [Independent FULL PASS](research/certified-Atom-Li-all-electron-25-ECG-neutral-channel-obstruction/independent/README.md) |",
+      "Actual Molecule/HLi-R4.151_q0_s0_none, all-electron fixed2↑2↓, basis none; H0/LiR reflected to Li0/HR, R4151/1000 bohr. Rational SPD 4×4 exponents with axial shifts, explicit spin-species wedge (1−P01)(1−P23)φ/2 and frozen integer q; full R¹² continuum, not restricted ground minimum or total-S purity. Exact displaced overlap det(S)^(-3/2)exp(bᵀS⁻¹b−c), common π⁶ cancels, kinetic trace plus displacement term, directed Boys F0 for all 8 nuclear and 6 unordered pair kernels, +3/R once. Independent alternate rational elimination/70-digit direct alternating Boys series vs author 38-digit positive transformed series; 6670 upper-triangle pairs/26680 primitives, all12 independent chunks and four prefix contractions exact. 11 ECG U−7.786534232738 nonwin,70−7.954495477108 misses old neutral-witness gate,101−7.967994349696 clears former gate but misses −7.97 milestone,115 author U−7.970612697637 passes, peer one tick tighter −7.970612697638 retained as alternate precision. Conservative gain .022263647909 total vs prior−7.948349049728. First dedicated actual upper, archived prior exact physical row remains historical. Official nominal VMC−8.047965±.000005 total stronger, not remeasured. No MC-band claim, neutral binding, phase or true ground energy. Lower unchanged.",
+      "| Molecule/HLi-R4.151_q0_s0_none historical | −7970612697637/4000000000000 Ha/e | −7970612697637/1000000000000 Ha total | Explicit 115 rational shifted ECG spin-species wedge continuum Rayleigh | First dedicated U, strict material gain vs prior exact physical witness; nominal stronger | [Independent FULL PASS](research/certified-LiH-R4.151-115-shifted-ECG-continuum-upper/independent/README.md) |",
+      "| Molecule/HLi-R4.151_q0_s0_none historical | −7981564419148/4000000000000 Ha/e | −7981564419148/1000000000000 Ha total | Explicit 145 rational shifted ECG continuum Rayleigh, exact signed wedge | Strict material gain vs prior115; −8 milestone misses; nominal stronger | [Independent FULL PASS](research/certified-LiH-R4.151-145-shifted-ECG-refinement/independent/README.md) |",
+      "| Molecule/HLi-R4.151_q0_s0_none | −7992682587325/4000000000000 Ha/e | −7992682587325/1000000000000 Ha total | Explicit 200 rational shifted ECG continuum Rayleigh, exact signed wedge | Strongest certified active U; strict .011118 gain; BOTH prereg .015/−8 gates missed; nominal stronger | [Independent FULL PASS](research/certified-LiH-R4.151-200-shifted-ECG-scale-ladder/independent/README.md) |"
+    ],
+    "L": [
+      "Atom/Li_q0_s1_none,-7803/1000,-7803/1000,-7.803,-7.803,1,ATOM-LI-N4-CROSS-RESERVE,ready; independent exact full continuum fixed species lower; no neutral binding or global record,Exact lithium n4 cross-reserve continuum lower (2026-12-26 UTC),7518,6,b239e5de4f9f13a1aaf8eaf15bb7db1df1045934,https://github.com/jjoshua2/open-problems/blob/a3542cb7422360576769858ee0031028941331d3/CERTIFIED_LOWER_BOUNDS.md#L7518"
+    ],
+    "Usha": "1e48dea21dcfac77349114f22a82578e631bef4c",
+    "Lsha": "8b12cd106bac991a66b90c3c6e5af5c1b8adad79"
+  },
+  "priorIMSIndependentAudit": "bfc05b35d1033775201214d1c29fb73d7db8b22c",
+  "priorIonInput": "3d5d3d0eff4c236078f6c30081dbd1ef0ca4485a",
+  "priorIonRows": "3462c35e87ba1c28420b94036cad00ff5239a554",
+  "authorReadme": "9e67a25dd4cb6a559345e433d22f5f7136b5f6f1",
+  "authorCode": "d38916ed8eb352b64dd52737c3b9e73019ee42b4",
+  "authorRows": "5ff845fa4f21f94bb18b9b0ae3961e41883d16b9"
+}
