@@ -1,0 +1,53 @@
+{
+  "description": "SC14 rs1 donor-positive signed odd floor 8 Ha: exact author matrices and controls, audit pending",
+  "files": [
+    {
+      "file": "README.md",
+      "sha": "4c4240eed1ffaa34ebf7f9e13015afa9567be7be",
+      "chars": 6497,
+      "eq": true
+    },
+    {
+      "file": "verify.js",
+      "sha": "6198b545b9783c0b518c5a73be6044be71446d75",
+      "chars": 15772,
+      "eq": true
+    },
+    {
+      "file": "rows.json",
+      "sha": "4d77b3fe170409461d7328f6d3a806bb68b6157b",
+      "chars": 80149,
+      "eq": true
+    },
+    {
+      "file": "mixed-nonwin.js",
+      "sha": "a49991a1f46af5b0fd1217ed486570ffba548dea",
+      "chars": 17738,
+      "eq": true
+    },
+    {
+      "file": "coverage-census.js",
+      "sha": "519c387441d9a5f1bcb8e82cadb3f013b53e1aa6",
+      "chars": 699,
+      "eq": true
+    },
+    {
+      "file": "source/sc_14_P_7_7_1.json",
+      "sha": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+      "chars": 294846,
+      "existing": true
+    },
+    {
+      "file": "source/sc_14_P_7_7_3.json",
+      "sha": "f3ccd62ccffadd4ecc20026500d93d992afa0274",
+      "chars": 48733,
+      "existing": true
+    },
+    {
+      "file": "source/sc_14_P_7_7_2.json",
+      "sha": "52b1cd27e4ae0f99410365b7831873328eb585d9",
+      "chars": 282057,
+      "existing": true
+    }
+  ]
+}

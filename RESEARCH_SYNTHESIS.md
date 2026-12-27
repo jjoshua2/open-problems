@@ -2926,3 +2926,7 @@ Actual H2 R=7/5 bohr, fixed1+1 M0 full continuum, nuclear+5/7 once, prior E0∈[
 ## Cusp-directed ECG continuation with shrinking marginal gains (December 27)
 
 [Li224 matched exact audit](research/certified-Li-224-cusp-targeted-ECG/independent/README.md): targeted precision directions continue to improve the rank164 seed, but the equal-budget mutation-only control is now within .000049858548 Ha. Nested support still yields a true ≥.000501293712 Ha gain; the remaining nominal gap is ~16.47 printed SE. Preserve matched control and failed stretch rather than extrapolating early-stage gains or claiming approximate or exact cusp satisfaction.
+
+## Collective continuum donor positivity closes previously unresolved odd sectors (December 27)
+
+[SC14 rs1 full global proof](research/certified-SC14-rs1-collective-global-singlet-gap/SC14_rs1_collective_global_independent_20261227.md) strengthens odd-only floor8.0 (primary nonwin) to E8.063464342292, with three collective mixed coupling spans of ranks4/12/16 and exact donor-positive residual form A²−cA−cG. Independent full low-child interference and high-spectator/tail Gram replays plus 128+32 minors pass. Prior even pole and existing U now imply unique global S0/P0 and gap≥.005 Ha. Transfer opportunity: choose collective signed weighted mixtures to maximize Schur reserve, not individual donor floors or independent angle estimates; preserve intermediate nonwins. Finite continuum proof, not new energy or thermodynamic phase.

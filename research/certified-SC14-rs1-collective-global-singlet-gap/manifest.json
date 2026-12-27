@@ -1,0 +1,303 @@
+{
+  "instance": "HEG3D/sc_14_P_7_7_1",
+  "status": "independent FULL PASS",
+  "oddLower": "8.063464342292",
+  "evenSameThreshold": "8.063464342292",
+  "explicitU": "8.058464342292",
+  "globalGround": "unique S=0, P=0, full continuum fixed N14",
+  "physicalGapLower": "0.005",
+  "scope": "actual finite continuum full global state/gap; no energy endpoint change, no thermodynamic limit/phase/MC record",
+  "authorManifest": "2b8e369aa947d6e657b3427af85e2e38267d9220",
+  "priorEvenAudit": "08ea234f29d023f3b4962b5c5b9420a8e9920704",
+  "priorOddAudit": "56e9e401d4558d06d7d09c70d7efc36fbc02b4aa",
+  "sources": [
+    {
+      "rs": 1,
+      "sha": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "liveSame": true,
+      "byteReadback": true
+    },
+    {
+      "rs": 3,
+      "sha": "f3ccd62ccffadd4ecc20026500d93d992afa0274",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "liveSame": true,
+      "byteReadback": true
+    }
+  ],
+  "counts": {
+    "support": 3648,
+    "collective": 32,
+    "highLinks": 139891258,
+    "lowChildren": 4839112,
+    "lowLinks": 6875900,
+    "groups": 291617,
+    "groupPairs": 386012,
+    "internal": 104624,
+    "authorPositiveMinors": 128,
+    "independentTighterPositiveMinors": 32,
+    "divisions": 4880,
+    "lowBucketsPerSector": 12
+  },
+  "files": [
+    {
+      "name": "SC14_rs1_collective_global_independent_20261227.md",
+      "sha": "7025cd827e4dc16161dd2a761032c329c3832077",
+      "chars": 16064,
+      "byteReadback": true
+    },
+    {
+      "name": "SC14_rs1_collective_independent_staged_20261227.js",
+      "sha": "2ae8c589898f7ba6045a681f82f50568da88c14f",
+      "chars": 7636,
+      "byteReadback": true
+    },
+    {
+      "name": "SC14_rs1_collective_independent_low_batch_20261227.js",
+      "sha": "67554ab3a895a427e0b0549eeab2770834e52260",
+      "chars": 7659,
+      "byteReadback": true
+    },
+    {
+      "name": "SC14_rs1_collective_independent_cert_20261227.js",
+      "sha": "ec5eb1362cc19668f488e7fd86d3c2076d36f412",
+      "chars": 3507,
+      "byteReadback": true
+    },
+    {
+      "name": "SC14_rs1_collective_ind_high_210_20261227.json",
+      "sha": "4c458a0c9af0cf5cead8ceb8504af514f165772e",
+      "chars": 1501,
+      "byteReadback": true
+    },
+    {
+      "name": "SC14_rs1_collective_ind_combined_210_20261227.json",
+      "sha": "fc9d4bb1994fac5637919cd1aaed1790cfe9c04c",
+      "chars": 4865,
+      "byteReadback": true
+    },
+    {
+      "name": "SC14_rs1_collective_ind_high_111_20261227.json",
+      "sha": "95b6c64169460a50f967d4b628c96af4734b3cc4",
+      "chars": 11284,
+      "byteReadback": true
+    },
+    {
+      "name": "SC14_rs1_collective_ind_combined_111_20261227.json",
+      "sha": "57d8700fe7f2ccf29a4e79ecf6e29d79f01fd84e",
+      "chars": 28859,
+      "byteReadback": true
+    },
+    {
+      "name": "SC14_rs1_collective_ind_high_100_20261227.json",
+      "sha": "1c726a124351e93d5f2af1e3527e9f4071daaa05",
+      "chars": 20022,
+      "byteReadback": true
+    },
+    {
+      "name": "SC14_rs1_collective_ind_combined_100_20261227.json",
+      "sha": "5cb332636327d85215c8722ba63ef44507d6e6bc",
+      "chars": 49004,
+      "byteReadback": true
+    },
+    {
+      "name": "SC14_rs1_collective_ind_low_210_all12.json",
+      "sha": "7b1c699fec237b2a505ea3fc3bfcda9b0159fdd8",
+      "chars": 12349,
+      "byteReadback": true
+    },
+    {
+      "name": "SC14_rs1_collective_ind_low_111_all12.json",
+      "sha": "d5172c2b1fc5f713d625f408b16ec1ff921fea15",
+      "chars": 90340,
+      "byteReadback": true
+    },
+    {
+      "name": "SC14_rs1_collective_ind_low_100_all12.json",
+      "sha": "1db2d656f7b8933e8b620e8d4e49b9477b33378e",
+      "chars": 159612,
+      "byteReadback": true
+    },
+    {
+      "name": "author/README.md",
+      "sha": "8bcf6099852e8512e727e6c0b0bf1a0603a05e9a",
+      "chars": 6771,
+      "readback": true
+    },
+    {
+      "name": "author/verify.js",
+      "sha": "793fd544ce4dbb5b4f12c10cb5bbbdd2a53e85bd",
+      "chars": 12799,
+      "readback": true
+    },
+    {
+      "name": "author/controls/mixtures-numeric.json",
+      "sha": "09fc4c29c793dde09eff640a832d8557e8010e99",
+      "chars": 9407,
+      "readback": true
+    },
+    {
+      "name": "author/rows/100.00.txt",
+      "sha": "7159d3a9afbbf8f667ec36b0e40962ff3992752c",
+      "chars": 80000,
+      "readback": true
+    },
+    {
+      "name": "author/rows/100.01.txt",
+      "sha": "a87afbbaf17b7ddc1e085b24bd718887e4017e6d",
+      "chars": 80000,
+      "readback": true
+    },
+    {
+      "name": "author/rows/100.02.txt",
+      "sha": "9f3ff556235cc31d23a220dacb897d0f9e8b64d4",
+      "chars": 80000,
+      "readback": true
+    },
+    {
+      "name": "author/rows/100.03.txt",
+      "sha": "d4d8981d6068db4122a5e74247692e7f57f9a2ee",
+      "chars": 80000,
+      "readback": true
+    },
+    {
+      "name": "author/rows/100.04.txt",
+      "sha": "a88ab466682611560ab66736fb7fcc7517a210cf",
+      "chars": 80000,
+      "readback": true
+    },
+    {
+      "name": "author/rows/100.05.txt",
+      "sha": "8133e4b19ce4f910066eab0a2e35ae39fb64d799",
+      "chars": 7922,
+      "readback": true
+    },
+    {
+      "name": "author/parents/100.00.txt",
+      "sha": "5a969f64d76b57e47145ffde36d3a04c928446a3",
+      "chars": 80000,
+      "readback": true
+    },
+    {
+      "name": "author/parents/100.01.txt",
+      "sha": "2ad7f67017b6b738a8e609a243505cd7b82c1cb4",
+      "chars": 80000,
+      "readback": true
+    },
+    {
+      "name": "author/parents/100.02.txt",
+      "sha": "27930f9e3cd18354d9c53a917b4c55f597f76ddf",
+      "chars": 80000,
+      "readback": true
+    },
+    {
+      "name": "author/parents/100.03.txt",
+      "sha": "874198579fc40ae3f5277d1dd0a34dcc2e6e1675",
+      "chars": 24021,
+      "readback": true
+    },
+    {
+      "name": "author/rows/111.00.txt",
+      "sha": "9562fd918c58b1896fb2895dc750ea684354288e",
+      "chars": 80000,
+      "readback": true
+    },
+    {
+      "name": "author/rows/111.01.txt",
+      "sha": "6c453fe2ca7a8c9cec0a5304e83ed6dd1be38707",
+      "chars": 80000,
+      "readback": true
+    },
+    {
+      "name": "author/rows/111.02.txt",
+      "sha": "e848caa0ea63f1c484c4653f049e7a03ed531423",
+      "chars": 80000,
+      "readback": true
+    },
+    {
+      "name": "author/rows/111.03.txt",
+      "sha": "77c213801b0426b09f2cc3dc6d23165db1ae8761",
+      "chars": 2282,
+      "readback": true
+    },
+    {
+      "name": "author/parents/111.00.txt",
+      "sha": "dbbd8887c4334aae90685506d57e2b51cea59b45",
+      "chars": 80000,
+      "readback": true
+    },
+    {
+      "name": "author/parents/111.01.txt",
+      "sha": "a3c4c2c14e3b583219ecfc1308436eb0921fb34c",
+      "chars": 80000,
+      "readback": true
+    },
+    {
+      "name": "author/parents/111.02.txt",
+      "sha": "6d5d120a9ecbc57aac6a0e1df91135d5b9284908",
+      "chars": 43643,
+      "readback": true
+    },
+    {
+      "name": "author/rows/210.00.txt",
+      "sha": "f2ed3ff7d282c89b3f82ed4035100943fb5cea22",
+      "chars": 39387,
+      "readback": true
+    },
+    {
+      "name": "author/parents/210.00.txt",
+      "sha": "e669ae58ee5ac9adf642b88e6cf24785d34471e9",
+      "chars": 73999,
+      "readback": true
+    },
+    {
+      "name": "author/assemble.json",
+      "sha": "cd136b3f630d2b79b6ef9b18d9fd086266212382",
+      "chars": 622,
+      "readback": true
+    },
+    {
+      "name": "author/source/sc14_rs1.json",
+      "sha": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+      "chars": 294846,
+      "readback": true
+    },
+    {
+      "name": "author/source/sc14_rs3.json",
+      "sha": "f3ccd62ccffadd4ecc20026500d93d992afa0274",
+      "chars": 48733,
+      "readback": true
+    },
+    {
+      "name": "author/prior/donor-positive-8Ha-package.json",
+      "sha": "5155ffb37086570b7be72b6e5bf8a742a3f840e8",
+      "chars": 1304,
+      "readback": true
+    },
+    {
+      "name": "prior/odd8-independent-manifest.json",
+      "sha": "56e9e401d4558d06d7d09c70d7efc36fbc02b4aa",
+      "chars": 5279,
+      "readback": true
+    },
+    {
+      "name": "prior/even-independent-audit.md",
+      "sha": "08ea234f29d023f3b4962b5c5b9420a8e9920704",
+      "chars": 16613,
+      "readback": true
+    },
+    {
+      "name": "prior/even-manifest.json",
+      "sha": "29b137c9939e6b615bc8f4fde54b65cc5f9b53c0",
+      "chars": 2442,
+      "readback": true
+    },
+    {
+      "name": "prior/donor-lower-ledger.md",
+      "sha": "add9119a7d80b1e2aeafc5538f1e93389ece4c37",
+      "chars": 1626462,
+      "readback": true
+    }
+  ]
+}

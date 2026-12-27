@@ -1,0 +1,208 @@
+{
+  "instance": "HEG3D/sc_14_P_7_7_1",
+  "status": "independent FULL PASS",
+  "oddLower": "8.000000000000",
+  "priorOdd": "7.745563077272",
+  "gain": ".254436922728",
+  "primary": "FAIL at8.063464342292",
+  "scope": "all-odd full continuum lower only; no global identity/gap/lower/upper change",
+  "authorManifest": "5155ffb37086570b7be72b6e5bf8a742a3f840e8",
+  "priorEvenAudit": "08ea234f29d023f3b4962b5c5b9420a8e9920704",
+  "priorDonorRegistry": "add9119a7d80b1e2aeafc5538f1e93389ece4c37",
+  "sourcePins": [
+    {
+      "rs": 1,
+      "sha": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+      "live": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+      "same": true,
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 1,
+        "twist": "Gamma"
+      },
+      "geometry": [
+        14,
+        "P",
+        "sc",
+        "HEG3D/sc_14_P_7_7_1"
+      ]
+    },
+    {
+      "rs": 2,
+      "sha": "52b1cd27e4ae0f99410365b7831873328eb585d9",
+      "live": "52b1cd27e4ae0f99410365b7831873328eb585d9",
+      "same": true,
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 2,
+        "twist": "Gamma"
+      },
+      "geometry": [
+        14,
+        "P",
+        "sc",
+        "HEG3D/sc_14_P_7_7_2"
+      ]
+    },
+    {
+      "rs": 3,
+      "sha": "f3ccd62ccffadd4ecc20026500d93d992afa0274",
+      "live": "f3ccd62ccffadd4ecc20026500d93d992afa0274",
+      "same": true,
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 3,
+        "twist": "Gamma"
+      },
+      "geometry": [
+        14,
+        "P",
+        "sc",
+        "HEG3D/sc_14_P_7_7_3"
+      ]
+    },
+    {
+      "rs": 4,
+      "sha": "c7326eef430e911403904bb4dcc3e68e3c2f5a69",
+      "live": "c7326eef430e911403904bb4dcc3e68e3c2f5a69",
+      "same": true,
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 4,
+        "twist": "Gamma"
+      },
+      "geometry": [
+        14,
+        "P",
+        "sc",
+        "HEG3D/sc_14_P_7_7_4"
+      ]
+    },
+    {
+      "rs": 5,
+      "sha": "4f325694af52b122b1061776b91b9ed429b439cc",
+      "live": "4f325694af52b122b1061776b91b9ed429b439cc",
+      "same": true,
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 5,
+        "twist": "Gamma"
+      },
+      "geometry": [
+        14,
+        "P",
+        "sc",
+        "HEG3D/sc_14_P_7_7_5"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "name": "SC14_rs1_donor_positive_odd_independent_20261227.md",
+      "sha": "2abb4c60e5b4afa7326d2649667c3e49e81f9efe",
+      "chars": 17534,
+      "byteReadback": true
+    },
+    {
+      "name": "SC14_rs1_donor_positive_odd_independent_rows_20261227.json",
+      "sha": "e33e4d3afdf8891608e0006df9db34c4bd6466c1",
+      "chars": 25405,
+      "byteReadback": true
+    },
+    {
+      "name": "SC14_rs1_donor_positive_odd_independent_gram_20261227.js",
+      "sha": "920d991fb0b4ce9dc57ec51ada578218bad24b05",
+      "chars": 5848,
+      "byteReadback": true
+    },
+    {
+      "name": "SC14_rs1_donor_positive_odd_independent_cert_20261227.js",
+      "sha": "f7dd6b93ec6c5fe063af5f2c9ebc1b7e3add743b",
+      "chars": 1638,
+      "byteReadback": true
+    },
+    {
+      "name": "SC14_rs1_odd_ind_primary_secondary_20261227.json",
+      "sha": "6e2a4d7c6c6ef39e25fe83cccf98162449d21261",
+      "chars": 1290,
+      "byteReadback": true
+    },
+    {
+      "name": "SC14_rs1_odd_ind_mixed_select_20261227.js",
+      "sha": "a77734e0bb5215fe9eab16c23c58e04ec6dcb612",
+      "chars": 2395,
+      "byteReadback": true
+    },
+    {
+      "name": "SC14_rs1_odd_ind_mixed_gram_20261227.js",
+      "sha": "de59829534779bc0b5c486fef50b28868d227cfa",
+      "chars": 5971,
+      "byteReadback": true
+    },
+    {
+      "name": "SC14_rs1_odd_ind_mixed_cert_20261227.js",
+      "sha": "02ac33b59c631700a6290d3105df22a4b14c8d4b",
+      "chars": 3897,
+      "byteReadback": true
+    },
+    {
+      "name": "SC14_rs1_odd_ind_mixed_controls_20261227.json",
+      "sha": "88fd747c05de8f2011af0cafaa2ceddb63f9dfb7",
+      "chars": 1950,
+      "byteReadback": true
+    },
+    {
+      "name": "author/README.md",
+      "sha": "4c4240eed1ffaa34ebf7f9e13015afa9567be7be",
+      "chars": 6497,
+      "readback": true
+    },
+    {
+      "name": "author/verify.js",
+      "sha": "6198b545b9783c0b518c5a73be6044be71446d75",
+      "chars": 15772,
+      "readback": true
+    },
+    {
+      "name": "author/rows.json",
+      "sha": "4d77b3fe170409461d7328f6d3a806bb68b6157b",
+      "chars": 80149,
+      "readback": true
+    },
+    {
+      "name": "author/mixed-nonwin.js",
+      "sha": "a49991a1f46af5b0fd1217ed486570ffba548dea",
+      "chars": 17738,
+      "readback": true
+    },
+    {
+      "name": "author/coverage-census.js",
+      "sha": "519c387441d9a5f1bcb8e82cadb3f013b53e1aa6",
+      "chars": 699,
+      "readback": true
+    },
+    {
+      "name": "author/source/sc_14_P_7_7_1.json",
+      "sha": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+      "chars": 294846,
+      "readback": true
+    },
+    {
+      "name": "author/source/sc_14_P_7_7_3.json",
+      "sha": "f3ccd62ccffadd4ecc20026500d93d992afa0274",
+      "chars": 48733,
+      "readback": true
+    },
+    {
+      "name": "author/source/sc_14_P_7_7_2.json",
+      "sha": "52b1cd27e4ae0f99410365b7831873328eb585d9",
+      "chars": 282057,
+      "readback": true
+    }
+  ]
+}
