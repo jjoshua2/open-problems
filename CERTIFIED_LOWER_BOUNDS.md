@@ -8251,4 +8251,16 @@ Actual Atom/Li_q0_s1_none_ccecp, isolated Z3 core2, basis none, one valence spin
 
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
-| Atom/Li_q0_s1_none_ccecp | -196853/1000000 Ha total | -196853/1000000 | ATOM-LI-SCALAR-CCECP-RADIAL-SCHUR | ready; independently exact full continuum one-valence calibrated lower; all angular channels and tail | 
+| Atom/Li_q0_s1_none_ccecp | -196853/1000000 Ha total | -196853/1000000 | ATOM-LI-SCALAR-CCECP-RADIAL-SCHUR | ready; independently exact full continuum one-valence calibrated lower; all angular channels and tail |
+
+## Actual Na, Be and Mg scalar ccECP full continuum radial/two-valence interacting lower
+
+Exact common independently audited ccECP.dat, source isolated scalar Z11/4/12 cores10/2/10, fixed 1+0 or 1+1, basis none. Na separate s,p,d gates and all higher centrifugal, R40 Neumann split/tail, 3100/6200 cells and curvature-enclosed nodal Schur directed LDL. New Na exact continuum fine [−.186206271000,−.186205915031] total Ha, width .355969µHa; old L−.186692 gain .000485729. Coarse−.186207, next coarse−.1862067 and fine−.186206270 nonwins retained. Nominal VMC−.18618 no sigma, no sampler or uncertainty claim. [Na independent FULL PASS](research/certified-Atom-Na-scalar-ccECP-full-continuum-interval/independent/README.md).
+
+Be/Mg interacting two-valence: pointwise Coulomb lower 1/|x−y|≥f_t(r)+f_t(s), f_t(r)=max(−1/t,1/t−r/t²), reciprocal tangent when both uncapped; if one capped sum≤0. Thus full interacting H≥(h+f_t)(1)+(h+f_t)(2) as forms, no product-state/independent-particle claim; kink2t on grid. Exact all angular gates and full radial tail, Be unique explicit s, Mg explicit s,p and local d higher, literal Mg c12.097075 not2A. Be fine t5 L−1.121892 vs old exact−1.2765683213345789, gain .154676321334579; Mg fixed Be donor t5 −.928436 already material, same frozen t2..8 grid fine t6−.918612 vs old−1.067142899055269, gain .148530899055269. All Be8 and Mg9 selected/next-gate controls archived; earlier t nonwins and angular checks retained. Neither new two-body U; nominal VMC−1.01011/−.82346 no sigma, no error band or pure spin/phase. [Be independent FULL PASS](research/certified-Atom-Be-scalar-ccECP-two-valence-Coulomb-tangent/independent/README.md), [Mg independent FULL PASS](research/certified-Atom-Mg-scalar-ccECP-two-valence-Coulomb-tangent/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Na_q0_s1_none_ccecp | -186206271/1000000000 Ha total | -186206271/1000000000 | ATOM-NA-SCALAR-CCECP-RADIAL-SCHUR | ready; independently exact full continuum one-valence lower, all angular channels and tail |
+| Atom/Be_q0_s0_none_ccecp | -1121892/1000000 Ha total | -1121892/1000000 | ATOM-BE-SCALAR-CCECP-PAIR-RESERVE | ready; independently exact interacting continuum fixed 1+1 lower with capped Coulomb tangent |
+| Atom/Mg_q0_s0_none_ccecp | -918612/1000000 Ha total | -918612/1000000 | ATOM-MG-SCALAR-CCECP-PAIR-RESERVE | ready; independently exact interacting continuum fixed 1+1 lower, heldout donor and bounded t refit |

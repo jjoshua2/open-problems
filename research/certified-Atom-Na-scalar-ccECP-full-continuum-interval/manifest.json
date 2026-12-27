@@ -1,0 +1,13 @@
+{
+  "scope": "Na one-valence scalar ccECP exact continuum author",
+  "files": {
+    "source.json": "832922eaab7d49131a3211d7e557bc208d5af52d",
+    "verify.js": "31549040c16bc63d2e9a1a2ec100fc866c001101",
+    "proposal.js": "8d20a91f24416140e578fcf319f0648c641f1eb4",
+    "q-coarse.json": "6e7a49cf54cffc8a5a1528049282e2b0676010c3",
+    "q-fine.json": "433511248d33eb747c90f2da4843ba0ab381d310",
+    "rows.json": "65f8daba37dc33bd0817911695c55409bc7df19d",
+    "ccECP.dat": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+    "README.md": "1d8e20b1905039941241e2cd61f4af02daea345b"
+  }
+}

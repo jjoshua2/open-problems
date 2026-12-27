@@ -1,0 +1,212 @@
+{
+  "official": [
+    {
+      "content": "{\n  \"model\": \"Atom\",\n  \"lattice\": \"atom\",\n  \"n_sites\": 1,\n  \"boundary\": \"O\",\n  \"n_electrons\": 2,\n  \"params\": {\n    \"element\": \"Be\",\n    \"Z\": 4,\n    \"charge\": 0,\n    \"N_up\": 1,\n    \"N_dn\": 1,\n    \"basis\": \"none\",\n    \"variant\": \"ccECP (Annaberdiyev et al.), from PySCF\",\n    \"core_electrons\": 2\n  },\n  \"instance_id\": \"Atom/Be_q0_s0_none_ccecp\",\n  \"rows\": [\n    {\n      \"energy\": -1.01011,\n      \"sigma\": null,\n      \"energy_variance\": null,\n      \"dof\": 2,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"\\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP ccECP\",\n      \"method_as_published\": \"FermiNet [VMC, \\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP ccECP]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−1.010 11 (Table X, column ccECP)\",\n        \"note\": \"J. Chem. Phys. 160, 204109 Table X (Appendix F), journal text line 1109; same digits in the arXiv text | Hartree, valence energy with ccECP (2 core electrons, 2 electrons treated); spin sector not printed; filed on the ground-state term N_up - N_dn = 0 (the paper compares with Chakravorty-type exact ground-state energies); no error bar printed | reader confidence medium\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+      "encoding": "utf-8",
+      "sha": "f60072e0f22b829b4e0fa3af348e4b956a4abbb8",
+      "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Atom/Be_q0_s0_none_ccecp.json",
+      "display_title": "Be_q0_s0_none_ccecp.json"
+    },
+    {
+      "content": "{\n  \"model\": \"Atom\",\n  \"lattice\": \"atom\",\n  \"n_sites\": 1,\n  \"boundary\": \"O\",\n  \"n_electrons\": 2,\n  \"params\": {\n    \"element\": \"Be\",\n    \"Z\": 4,\n    \"charge\": 0,\n    \"N_up\": 1,\n    \"N_dn\": 1,\n    \"basis\": \"none\",\n    \"variant\": \"ccECP (Annaberdiyev et al.), from PySCF\",\n    \"core_electrons\": 2\n  },\n  \"instance_id\": \"Atom/Be_q0_s0_none_ccecp\",\n  \"rows\": [\n    {\n      \"energy\": -1.01011,\n      \"sigma\": null,\n      \"energy_variance\": null,\n      \"dof\": 2,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"FermiNet\",\n      \"method_detail\": \"\\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP ccECP\",\n      \"method_as_published\": \"FermiNet [VMC, \\\"modified FermiNet\\\" (a recent FermiNet version, Sec. III), isotropic envelope, training iterations as in Appendix A, ECP ccECP]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−1.010 11 (Table X, column ccECP)\",\n        \"note\": \"J. Chem. Phys. 160, 204109 Table X (Appendix F), journal text line 1109; same digits in the arXiv text | Hartree, valence energy with ccECP (2 core electrons, 2 electrons treated); spin sector not printed; filed on the ground-state term N_up - N_dn = 0 (the paper compares with Chakravorty-type exact ground-state energies); no error bar printed | reader confidence medium\",\n        \"secondary_of\": null\n      }\n    }\n  ]\n}\n",
+      "encoding": "utf-8",
+      "sha": "f60072e0f22b829b4e0fa3af348e4b956a4abbb8",
+      "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data/Atom/Be_q0_s0_none_ccecp.json",
+      "display_title": "Be_q0_s0_none_ccecp.json"
+    }
+  ],
+  "catalog": [
+    {
+      "id": "Atom/Al_q0_s1_none_ccecp",
+      "N": 3,
+      "Z": 13,
+      "core": 10,
+      "sha": "c4aaa4f93f81d667b54125c546bcd5986d2706f4"
+    },
+    {
+      "id": "Atom/B_q0_s1_none_ccecp",
+      "N": 3,
+      "Z": 5,
+      "core": 2,
+      "sha": "b4300fb853c7819fbcafea06fc2d24ebf425939a"
+    },
+    {
+      "id": "Atom/Be_q0_s0_none_ccecp",
+      "N": 2,
+      "Z": 4,
+      "core": 2,
+      "sha": "f60072e0f22b829b4e0fa3af348e4b956a4abbb8"
+    },
+    {
+      "id": "Atom/C_q0_s2_none_ccecp",
+      "N": 4,
+      "Z": 6,
+      "core": 2,
+      "sha": "abe154dce0c438523852401c459b667eae6a86bb"
+    },
+    {
+      "id": "Atom/Cl_q0_s1_none_ccecp",
+      "N": 7,
+      "Z": 17,
+      "core": 10,
+      "sha": "f8caa9b6bc6e450f822f5e4c3540913d0a9483fd"
+    },
+    {
+      "id": "Atom/Co_q0_s3_none_ccecp",
+      "N": 17,
+      "Z": 27,
+      "core": 10,
+      "sha": "4a491d97f833cb2a2ffbddf63da4c528bddf9fda"
+    },
+    {
+      "id": "Atom/Cr_q0_s6_none_ccecp",
+      "N": 14,
+      "Z": 24,
+      "core": 10,
+      "sha": "d276b5ae4cfd2be74d55b8b92351d5348e044093"
+    },
+    {
+      "id": "Atom/Cu_q0_s1_none_ccecp",
+      "N": 19,
+      "Z": 29,
+      "core": 10,
+      "sha": "5a6789fd8fa3691799db267f2c002d5b94221421"
+    },
+    {
+      "id": "Atom/F_q0_s1_none_ccecp",
+      "N": 7,
+      "Z": 9,
+      "core": 2,
+      "sha": "af3876ee42f987a76a4b92591b60ba959f239b34"
+    },
+    {
+      "id": "Atom/Fe_q0_s4_none_ccecp",
+      "N": 16,
+      "Z": 26,
+      "core": 10,
+      "sha": "54430925c625f3942c30a618d5d953b866222db4"
+    },
+    {
+      "id": "Atom/Ga_q0_s1_none_ccecp",
+      "N": 3,
+      "Z": 31,
+      "core": 28,
+      "sha": "2bde47ca3177f9acdf2f19f99269c71a0c0b38cb"
+    },
+    {
+      "id": "Atom/Kr_q0_s0_none_ccecp",
+      "N": 8,
+      "Z": 36,
+      "core": 28,
+      "sha": "ff8ccca9d816f1ad7391e526b072785fe90a99c3"
+    },
+    {
+      "id": "Atom/Li_q0_s1_none_ccecp",
+      "N": 1,
+      "Z": 3,
+      "core": 2,
+      "sha": "c93ffd76a1e568fad24e16663a9b10374efadeb4"
+    },
+    {
+      "id": "Atom/Mg_q0_s0_none_ccecp",
+      "N": 2,
+      "Z": 12,
+      "core": 10,
+      "sha": "22f0a8edc55482830b9ad652c262da1202093dcc"
+    },
+    {
+      "id": "Atom/Mn_q0_s5_none_ccecp",
+      "N": 15,
+      "Z": 25,
+      "core": 10,
+      "sha": "f7dc9f4cab044ce6efa3680c7d325e98b9d62fd0"
+    },
+    {
+      "id": "Atom/N_q0_s3_none_ccecp",
+      "N": 5,
+      "Z": 7,
+      "core": 2,
+      "sha": "a3f4ab83d62f0ef549bd2f329b4354360410beaa"
+    },
+    {
+      "id": "Atom/Na_q0_s1_none_ccecp",
+      "N": 1,
+      "Z": 11,
+      "core": 10,
+      "sha": "0f5e5d9c1ce8fb0b79c6f262798f3dc2568a385d"
+    },
+    {
+      "id": "Atom/Ne_q0_s0_none_ccecp",
+      "N": 8,
+      "Z": 10,
+      "core": 2,
+      "sha": "4d6aa679c666e3721f3b9447b75084d3df5d8f4a"
+    },
+    {
+      "id": "Atom/Ni_q0_s2_none_ccecp",
+      "N": 18,
+      "Z": 28,
+      "core": 10,
+      "sha": "e6850904a58c5315a42d8365434b64985d4b6fc6"
+    },
+    {
+      "id": "Atom/O_q0_s2_none_ccecp",
+      "N": 6,
+      "Z": 8,
+      "core": 2,
+      "sha": "f85cb011903d9cf0698a3479001e1c59fa250aee"
+    },
+    {
+      "id": "Atom/P_q0_s3_none_ccecp",
+      "N": 5,
+      "Z": 15,
+      "core": 10,
+      "sha": "7329804721e5fb89512125eea033aadf6f0458ec"
+    },
+    {
+      "id": "Atom/S_q0_s2_none_ccecp",
+      "N": 6,
+      "Z": 16,
+      "core": 10,
+      "sha": "9926c22c1a2cf75a011397d299d5a07483d39a60"
+    },
+    {
+      "id": "Atom/Sc_q0_s1_none_ccecp",
+      "N": 11,
+      "Z": 21,
+      "core": 10,
+      "sha": "2e6407730aa75ba0d64bebd16d993260c76537b8"
+    },
+    {
+      "id": "Atom/Si_q0_s2_none_ccecp",
+      "N": 4,
+      "Z": 14,
+      "core": 10,
+      "sha": "040b232ac515fe17bf2a37211bac6dbd58ff7929"
+    },
+    {
+      "id": "Atom/Ti_q0_s2_none_ccecp",
+      "N": 12,
+      "Z": 22,
+      "core": 10,
+      "sha": "acda2d9a9bfa5100cbaeeb976d61e6e84cde1a31"
+    },
+    {
+      "id": "Atom/V_q0_s3_none_ccecp",
+      "N": 13,
+      "Z": 23,
+      "core": 10,
+      "sha": "2a451942eff52a9db8703833b3db5b527f5bc080"
+    },
+    {
+      "id": "Atom/Zn_q0_s0_none_ccecp",
+      "N": 20,
+      "Z": 30,
+      "core": 10,
+      "sha": "3ea6064662fc902114040411b5df44e74ac7ff61"
+    }
+  ],
+  "prior": "Atom/Be_q0_s0_none_ccecp,-16320591556773920407816717/12784738023039517200000000,-16320591556773920407816717/12784738023039517200000000,-1.2765683213345789,-1.2765683213345789,1,ATOM-SCALAR-ECP-SCREEN,\"ready, first coverage; pinned standard scalar ECP only; independent audit\",First scalar ccECP/BFD atomic and molecular certificate coverage (2026-12-25 UTC),5095,1,7d32ad67a7c5b71f4f8f69a7c621d70748ee30f2,https://github.com/jjoshua2/open-problems/blob/a7035d73658491914d6a95feb50e2c19598ea711/CERTIFIED_LOWER_BOUNDS.md#L5095",
+  "coefficientBlob": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+  "section": "Be nelec 2\nBe ul\n1 17.94900205362972 2\n3 24.13200289331664 35.89800410725944\n2 20.13800265282147 -12.77499846818315\n2 4.333170937885760 -2.96001382478467\nBe s\n2 2.487403700772570 12.66391859014478"
+}

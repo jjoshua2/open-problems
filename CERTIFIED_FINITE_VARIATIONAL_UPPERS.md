@@ -750,3 +750,11 @@ Primary .1 underlying trial directed interval [1191.349434785208,1191.3494348139
 |---|---:|---:|---|---|---|
 | HEG2D/square_26_P_13_13_0.1 | 1191349434813977/26000000000000 Ha/e | 1191.349434813977 Ha total | Exact normalized 39069 determinant signed five coherent high-shell directions | Strict active U, primary target passes; upper only within reported projected FN-DMC 2σ | [Independent FULL PASS](research/certified-HEG2D-N26-coherent-high-shell-missing-double-directions/independent/README.md) |
 | HEG2D/square_26_P_13_13_0.5 | 19769206909583/26000000000000 Ha/e | 19.769206909583 Ha total | Exact identical added support heldout separately refit | Strict active U, material gain; nominal stronger | [Independent FULL PASS](research/certified-HEG2D-N26-coherent-high-shell-missing-double-directions/independent/README.md) |
+
+## Actual Na scalar ccECP first dedicated full continuum explicit upper
+
+Actual isolated Z11 core10, one valence spin-up, basis none. Independently audited literal scalar ccECP and all angular channels, integer fine s radial piecewise-linear q with origin/R40 zero, extended by zero. Exact kinetic, norm and directed affine curvature potential integration; coarse comparison U−.186205280971, fine exact U−.186205915031. Full continuum E interval [−.186206271000,−.186205915031] total Ha width .355969µHa. U25.915031µHa below reported VMC nominal−.18618 with no sigma, no uncertainty or sampling inference, no CC/CBS comparator in row. No other atom U inferred.
+
+| Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
+|---|---:|---:|---|---|---|
+| Atom/Na_q0_s1_none_ccecp | −.186205915031 Ha total | −.186205915031 Ha total | Explicit integer radial H¹ Rayleigh with directed affine potential enclosure | First dedicated U; no reported VMC sigma | [Independent FULL PASS](research/certified-Atom-Na-scalar-ccECP-full-continuum-interval/independent/README.md) |
