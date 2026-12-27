@@ -12,8 +12,8 @@
    "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
    "energy": "-0.02257397",
    "sha256": "b222c895e458e7892c9b773038a76c25fdbb3eff4cce6b05109269d12fbd57ac",
-   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/069543798f526e2a3ddf32cbdaa1271a6cf447d2/research/heg3d-fcc/claude-q15/entries/fcc_152_P_133_19_30/params.npz",
-   "code": "https://github.com/jjoshua2/open-problems/tree/069543798f526e2a3ddf32cbdaa1271a6cf447d2/research/heg3d-fcc/claude-q15/entries/fcc_152_P_133_19_30"
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/b396ce9fed85870f26c39893111121869aa13929/research/heg3d-fcc/claude-q15/entries/fcc_152_P_133_19_30/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/b396ce9fed85870f26c39893111121869aa13929/research/heg3d-fcc/claude-q15/entries/fcc_152_P_133_19_30"
   },
   {
    "group": "fcc",
@@ -25,8 +25,21 @@
    "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
    "energy": "-0.01443656",
    "sha256": "c0efba67b9c07ad4d5ecc92341e7a06660f21e2d97e936514f7f6e71dab918b6",
-   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/069543798f526e2a3ddf32cbdaa1271a6cf447d2/research/heg3d-fcc/claude-q15/entries/fcc_152_P_133_19_50/params.npz",
-   "code": "https://github.com/jjoshua2/open-problems/tree/069543798f526e2a3ddf32cbdaa1271a6cf447d2/research/heg3d-fcc/claude-q15/entries/fcc_152_P_133_19_50"
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/b396ce9fed85870f26c39893111121869aa13929/research/heg3d-fcc/claude-q15/entries/fcc_152_P_133_19_50/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/b396ce9fed85870f26c39893111121869aa13929/research/heg3d-fcc/claude-q15/entries/fcc_152_P_133_19_50"
+  },
+  {
+   "group": "fcc",
+   "branch": "submit-heg3d-fcc-152-133-19-rs70-capped-sjb-20261227",
+   "meta": "submissions/HEG3D/fcc_152_P_133_19_70/2026-12-27_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 152 electrons (133 up, 19 down), rs 70: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_152_P_133_19_70\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.01065157 ± 0.00000011 hartree per electron. The listed value is -0.0105960(2), VMC (SJ) of Azadi and Drummond (2022), so this is 55.6 microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_152_P_133_19_70",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.01065157",
+   "sha256": "d07206a5334e067294e9529c7c008417849c2a0df02e525a714786b374acf966",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/b396ce9fed85870f26c39893111121869aa13929/research/heg3d-fcc/claude-q15/entries/fcc_152_P_133_19_70/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/b396ce9fed85870f26c39893111121869aa13929/research/heg3d-fcc/claude-q15/entries/fcc_152_P_133_19_70"
   },
   {
    "group": "fcc",
@@ -38,8 +51,8 @@
    "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
    "energy": "-0.02255261",
    "sha256": "e8b0d1d80412d9a4424b18d4fb87a2793330ef193e43f365555217ebc0cdd631",
-   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/069543798f526e2a3ddf32cbdaa1271a6cf447d2/research/heg3d-fcc/claude-q15/entries/fcc_216_P_189_27_30/params.npz",
-   "code": "https://github.com/jjoshua2/open-problems/tree/069543798f526e2a3ddf32cbdaa1271a6cf447d2/research/heg3d-fcc/claude-q15/entries/fcc_216_P_189_27_30"
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/b396ce9fed85870f26c39893111121869aa13929/research/heg3d-fcc/claude-q15/entries/fcc_216_P_189_27_30/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/b396ce9fed85870f26c39893111121869aa13929/research/heg3d-fcc/claude-q15/entries/fcc_216_P_189_27_30"
   },
   {
    "group": "fcc",
@@ -51,8 +64,8 @@
    "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
    "energy": "-0.01442669",
    "sha256": "d804079c6eacdfba97a0d5c26f6a4810a0d819480639d34ed523cbb7211184ab",
-   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/069543798f526e2a3ddf32cbdaa1271a6cf447d2/research/heg3d-fcc/claude-q15/entries/fcc_216_P_189_27_50/params.npz",
-   "code": "https://github.com/jjoshua2/open-problems/tree/069543798f526e2a3ddf32cbdaa1271a6cf447d2/research/heg3d-fcc/claude-q15/entries/fcc_216_P_189_27_50"
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/b396ce9fed85870f26c39893111121869aa13929/research/heg3d-fcc/claude-q15/entries/fcc_216_P_189_27_50/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/b396ce9fed85870f26c39893111121869aa13929/research/heg3d-fcc/claude-q15/entries/fcc_216_P_189_27_50"
   },
   {
    "group": "fcc",
@@ -64,8 +77,8 @@
    "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
    "energy": "-0.02257584",
    "sha256": "928ce3ddcf6329d945f5a21c555ae6ff13e3c65898b84e974f80d55a7d797398",
-   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/069543798f526e2a3ddf32cbdaa1271a6cf447d2/research/heg3d-fcc/claude-q15/entries/fcc_184_P_161_23_30/params.npz",
-   "code": "https://github.com/jjoshua2/open-problems/tree/069543798f526e2a3ddf32cbdaa1271a6cf447d2/research/heg3d-fcc/claude-q15/entries/fcc_184_P_161_23_30"
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/b396ce9fed85870f26c39893111121869aa13929/research/heg3d-fcc/claude-q15/entries/fcc_184_P_161_23_30/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/b396ce9fed85870f26c39893111121869aa13929/research/heg3d-fcc/claude-q15/entries/fcc_184_P_161_23_30"
   },
   {
    "group": "fcc",
@@ -77,8 +90,8 @@
    "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
    "energy": "-0.01443600",
    "sha256": "6f70f4f0cc2a32733cb1ae1f8d0411a75171007f0c4724ec0ddf0425c47bea7f",
-   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/069543798f526e2a3ddf32cbdaa1271a6cf447d2/research/heg3d-fcc/claude-q15/entries/fcc_184_P_161_23_50/params.npz",
-   "code": "https://github.com/jjoshua2/open-problems/tree/069543798f526e2a3ddf32cbdaa1271a6cf447d2/research/heg3d-fcc/claude-q15/entries/fcc_184_P_161_23_50"
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/b396ce9fed85870f26c39893111121869aa13929/research/heg3d-fcc/claude-q15/entries/fcc_184_P_161_23_50/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/b396ce9fed85870f26c39893111121869aa13929/research/heg3d-fcc/claude-q15/entries/fcc_184_P_161_23_50"
   },
   {
    "group": "fcc",
@@ -90,8 +103,8 @@
    "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
    "energy": "-0.02260102",
    "sha256": "9bbee9d3e1a55962eeee6901479f443df10e3697bb5ba1247cfcf94f56675baf",
-   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/069543798f526e2a3ddf32cbdaa1271a6cf447d2/research/heg3d-fcc/claude-q15/entries/fcc_244_P_183_61_30/params.npz",
-   "code": "https://github.com/jjoshua2/open-problems/tree/069543798f526e2a3ddf32cbdaa1271a6cf447d2/research/heg3d-fcc/claude-q15/entries/fcc_244_P_183_61_30"
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/b396ce9fed85870f26c39893111121869aa13929/research/heg3d-fcc/claude-q15/entries/fcc_244_P_183_61_30/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/b396ce9fed85870f26c39893111121869aa13929/research/heg3d-fcc/claude-q15/entries/fcc_244_P_183_61_30"
   },
   {
    "group": "fcc",
@@ -103,8 +116,8 @@
    "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
    "energy": "-0.01443404",
    "sha256": "2b0dce7360c99c3c539388926e87bfffc091f892de803aa43553aa784e9116ff",
-   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/069543798f526e2a3ddf32cbdaa1271a6cf447d2/research/heg3d-fcc/claude-q15/entries/fcc_244_P_183_61_50/params.npz",
-   "code": "https://github.com/jjoshua2/open-problems/tree/069543798f526e2a3ddf32cbdaa1271a6cf447d2/research/heg3d-fcc/claude-q15/entries/fcc_244_P_183_61_50"
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/b396ce9fed85870f26c39893111121869aa13929/research/heg3d-fcc/claude-q15/entries/fcc_244_P_183_61_50/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/b396ce9fed85870f26c39893111121869aa13929/research/heg3d-fcc/claude-q15/entries/fcc_244_P_183_61_50"
   }
  ],
  "pages": [],
