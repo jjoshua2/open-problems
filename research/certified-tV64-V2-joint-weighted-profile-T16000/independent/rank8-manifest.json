@@ -1,0 +1,22 @@
+{
+  "status": "rank8 all10 blocks independent PASS",
+  "i15to18": {
+    "code": "102207178be576acd8d00702ffb20eea1e8aaee0",
+    "receipts": [
+      "79e57d01e1b8564089176dd68c68a77958b26c28",
+      "768332f41e858d57677296771fb3551471101ad5",
+      "14ef7945bc720e7a1cdb6528d481532ffa313371",
+      "0088d04c79a52578e056047b6f4df079f6d37aeb"
+    ],
+    "minMargin": 95.31753990146535,
+    "entries": 1283936
+  },
+  "i19to24": {
+    "manifest": "06af609d0d69b4bd4b1df2be2692b2bbb823cf41",
+    "code": "d5020f81fcde26d2e10d4d078048567cccb306bd",
+    "README": "77d4457a361861dd7b56e6a8c02dc84c6c522f8d",
+    "minMargin": 93.61044088592826
+  },
+  "completeRank8": 12870,
+  "method": "alternate literal CAR and exact split-limb, all full blocks, independent of holstein_gap author"
+}

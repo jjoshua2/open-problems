@@ -1,0 +1,116 @@
+{
+  "files": {
+    "INDEPENDENT.md": "731fba3c1cd3145fdfef67245d4f36ed0d1c6548",
+    "verify-audit.js": "e70dcde0ef7caa17b3e24214f51239e407ba037c",
+    "rank7-CAR.js": "34fe21793e4c2b1fd01a2ee6ab40b4caaeb9e051",
+    "independent-rows.json": "ace92b137b9081c2f1493a9fccee5c319fbc96ea",
+    "rank7-local-receipts.json": "aef698a90f2b786843feaac30d1df8a95d782fa3"
+  },
+  "authorJoint": "560d49a40085a8551cf1ef2fab77240f6ed90d27",
+  "source": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7",
+  "gauge": "d2daba68dbd6ac7fba3485423eec03b03606988c",
+  "proposal": "09f5a39c6f01f4306204ab4453a0ba06a1544557",
+  "local": [
+    {
+      "i": 0,
+      "sha": "17e48bd80f4bb2edd1f55ee14c7dbbca398cd81c"
+    },
+    {
+      "i": 1,
+      "sha": "f4009e3f1c60dabd1324f1fe0b8693c1c3750176"
+    },
+    {
+      "i": 2,
+      "sha": "b6c87e58df03bfb92d2c113261003b323179f0d7"
+    },
+    {
+      "i": 3,
+      "sha": "5dceaac72c72d8753185afbd91bf126c9f67cc67"
+    },
+    {
+      "i": 4,
+      "sha": "05269f2bf8faab4bb5f8610a24fdf918c1603405"
+    },
+    {
+      "i": 5,
+      "sha": "bd978f1fd078c0cb3f5cfa0160f402935950a6bb"
+    },
+    {
+      "i": 6,
+      "sha": "d8613f3311d20693d88668040a2b5932a3fa02ad"
+    },
+    {
+      "i": 7,
+      "sha": "17b408fc5966e4b06a25614a1341c6c40a147a42"
+    },
+    {
+      "i": 8,
+      "sha": "68517739cd20d897c076e11425aa3fa2d2e12f94"
+    },
+    {
+      "i": 9,
+      "sha": "2164ea55cb6d870dd8adc5ed46add72d2710b310"
+    },
+    {
+      "i": 10,
+      "sha": "4a566e72f53d4a97b94e575ee6bdc255b0109b1c"
+    },
+    {
+      "i": 11,
+      "sha": "ad1a62bb3d0fa898ae70d619dc20f06700c7cd4d"
+    },
+    {
+      "i": 12,
+      "sha": "afdbfe59262f21382701a52e195d1cd3a9e4fc9e"
+    },
+    {
+      "i": 13,
+      "sha": "125d5cfa64bff9a538f74211c7cc14324cf4fecb"
+    },
+    {
+      "i": 14,
+      "sha": "25aae9acc6d7fc17b0b861c182240b299f49c641"
+    },
+    {
+      "i": 15,
+      "sha": "329c5c4267245e4d78fee435e0788a74a378c2e0"
+    },
+    {
+      "i": 16,
+      "sha": "0b382423408f8c80d2669a9e501013b60d4d83d4"
+    },
+    {
+      "i": 17,
+      "sha": "2630cd44a4ca7d182d393790a9987e23e01bbe4f"
+    },
+    {
+      "i": 18,
+      "sha": "c2b1cfec1ceca9fef9e3c29aadef3b317617b21d"
+    },
+    {
+      "i": 19,
+      "sha": "d2d5ea6beb9f7b444a629febf2c39206c5bb98e4"
+    },
+    {
+      "i": 20,
+      "sha": "71e0c8b80e138da316425bfe336d54209c751c65"
+    },
+    {
+      "i": 21,
+      "sha": "ceacb7be6749e07f110b61dfcc9d018b0399d8a1"
+    },
+    {
+      "i": 22,
+      "sha": "618f5813f0781da7bbe13be5f40e0809c1e69403"
+    },
+    {
+      "i": 23,
+      "sha": "80559d71c706e01eeccfa9139d86506581430c26"
+    },
+    {
+      "i": 24,
+      "sha": "6498c16e5cae74dcb105834a26d7ce1aa72d782d"
+    }
+  ],
+  "status": "independent representative joint audit PASS; local rank7 author support exact PASS; full heavy joint author receipts verified interface"
+}

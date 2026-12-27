@@ -1,0 +1,906 @@
+{
+  "keys": 8128,
+  "nonzero": 256,
+  "groups": 127,
+  "rows": [
+    {
+      "orbit": "K:0,1:",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 24,
+      "coefficient": 9600000
+    },
+    {
+      "orbit": "K:0,56:",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 24,
+      "coefficient": 9600000
+    },
+    {
+      "orbit": "K:0,1:2,3",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:8,16",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:2,8",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:8,57",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:2,10",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:8,9",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:8,9",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 16,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:1,57",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 16,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:8,16",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:57,58",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:9,10",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:1,9",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:9,17",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:1,2",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:16,17",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 12,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:2,58",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 12,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:2,7",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:8,48",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:7,15",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:48,49",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:7,8",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 4,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:48,57",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 4,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:7,9",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:1,48",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:2,9",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 4,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:1,8",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 4,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:8,15",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:49,57",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:9,15",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:1,49",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:8,10",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:9,57",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:8,17",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 6,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:2,57",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 6,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:9,16",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 6,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:1,58",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 6,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:57,63",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:8,56",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:7,63",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 16,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:56,57",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 16,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:1,63",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:9,56",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:15,63",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:56,58",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:8,63",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:2,56",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:7,15",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:57,58",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:6,7",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:40,48",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:62,63",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:48,56",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:6,62",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 12,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:48,49",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 12,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:7,62",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 6,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:48,57",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 6,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:7,57",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:8,57",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:6,7",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:49,57",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:8,15",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:2,58",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:56,63",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:55,63",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:57,63",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:7,55",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:7,63",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:48,55",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:9,57",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:1,7",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:7,57",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:7,48",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:48,63",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 4,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:7,56",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 4,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:6,63",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 6,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:49,56",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 6,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,56:7,8",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 4,
+      "coefficient": 0
+    },
+    {
+      "orbit": "K:0,1:2,57",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 4,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 24,
+      "coefficient": 4800000
+    },
+    {
+      "orbit": "Z::0,56",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 24,
+      "coefficient": 4800000
+    },
+    {
+      "orbit": "Z::0,1,2,3",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,40,48,56",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,2,8",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,8,16",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,2,9",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,8,56",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,2,10",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,48,56",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,56,57",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 18,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,8,10",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 12,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,8,17",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 12,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,56,63",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 12,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,9,56",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 12,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,9,16",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 12,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,56,58",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 12,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,9,17",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,2,56",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,16,17",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 12,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,2,56,58",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 12,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,2",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 16,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,16",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 16,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,57,63",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 12,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,48,57",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 12,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,3",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,24",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,63",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 18,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,10",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 12,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,17",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 12,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,11",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 6,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,25",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 6,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,18",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,57,58",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 12,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,8,57",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 12,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,9,15",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 12,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,49,56",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 12,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,15",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 18,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,23",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 12,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,14",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 12,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,31",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 6,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,13",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 6,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,9,57",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,2,57",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,49,57",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,1,2,58",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 10,
+      "coefficient": 0
+    },
+    {
+      "orbit": "Z::0,22",
+      "size": 64,
+      "stabilizer": 1,
+      "sourceTerms": 8,
+      "coefficient": 0
+    }
+  ],
+  "normalization": {
+    "sourceRank": 32,
+    "sites": 64,
+    "degree": 4,
+    "V": 2,
+    "centeredConstantPerSite": "1",
+    "singleA": 128,
+    "overlapA": 128,
+    "den": 9600000
+  }
+}

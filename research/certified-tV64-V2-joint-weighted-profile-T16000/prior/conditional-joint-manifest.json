@@ -1,0 +1,22 @@
+{
+  "status": "weighted joint exact PASS all ranks; local i12 PSD/final match pending, no global lower claim yet",
+  "files": {
+    "README.md": "5f0278b25bc357b2f7068420ac969a5cb8f09a01",
+    "verify-joint.js": "272b44c255eea3da4bf68a57c41cdf9a24ac0b85",
+    "joint/n6.json": "da98c9718baa9f38e44945f03af5203e44676a7f",
+    "joint/n7.json": "8b8ead74b5f7d799598671b12c2db50536246683",
+    "joint/n8.json": "f0029b46127accbacaae63be3dc36b141d241c71",
+    "joint/n9.json": "6b6c030e13a7b9dbe4b6372a2377bd476586e544",
+    "joint/n10.json": "77aa12aaa426ca850ea6d10697517b412fe9809b",
+    "joint/samples-n6-9.json": "7d56a9c095ebaa0f309ecf402c7656e48a2328cc",
+    "joint/samples-n10.json": "c0b06668a38d9c37a61d6e2d3a8a86656a15f70c",
+    "joint/provisional-q-receipt.json": "b5835aebee16c072b6ce0714ab364557b1219eeb",
+    "joint/local-q-match-partial.json": "f9fa16cd2004f46cfe617718c3de2642d7c96a00",
+    "prior/manifest.json": "a46781906b6dd3b6ea792b7332d94eeac50e29e0",
+    "proposal-manifest.json": "09f5a39c6f01f4306204ab4453a0ba06a1544557",
+    "proposal/wrapper.js": "ef5012bfcba6fa4c495672006a0716d553cee052",
+    "local/provisional-block12.json": "55f61b471792a48bf66a291bd0488582a96f305e",
+    "prior-V2-fixed.json": "d2daba68dbd6ac7fba3485423eec03b03606988c",
+    "source.json": "e2c4d7e68908aeef8d2e51fa43793d8177e270d7"
+  }
+}

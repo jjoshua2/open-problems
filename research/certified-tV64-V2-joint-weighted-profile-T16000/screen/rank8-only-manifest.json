@@ -1,0 +1,11 @@
+{
+  "status": "bounded numerical nonwin",
+  "parent": "a46781906b6dd3b6ea792b7332d94eeac50e29e0",
+  "code": "6210df27d2e649f17b27e82ee3bfdfb3c924864e",
+  "receipts": "21a968190085e591284ce5a35c3aec2b95609d32",
+  "note": "bd4dd123886f9f39354d5e1c5a20fbbc3779a3a9",
+  "dependencies": [
+    "96692c1b9486c60e3b68eda7d3a1b752dba3885b",
+    "45947404ef449465893d47136b4581311b2d8a1d"
+  ]
+}

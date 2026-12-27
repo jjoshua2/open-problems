@@ -8347,3 +8347,11 @@ Actual tV/square_64_P_32_2 periodic untwisted 8×8 half-filled spinless t–V, V
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | tV/square_64_P_32_2 | -91457/300000 t/site | -182914/9375 | TV-V2-JOINT-WEIGHTED-OVERLAP | ready; independently exact local and joint Gram full finite lower |
+
+## tV64 V2 joint rank-dependent weighted profile T16000 lower refinement (December 27)
+
+Actual tV/square_64_P_32_2 half-filled spinless t–V V/t=2, periodic 8×8. Joint weighted rank profile δ5/6/7/8=(150000,350000,350000,400000) passes all preregistered cheap n6–10 T18000 then exact T16000. All25 local exact PSD, 18,576,356 directed triangle entries,297 correction columns; unchanged 5 old rank5 witnesses, all20 new q exact final/provisional match. Independent alternate literal signed CAR and exact signed group contractions all20 new local blocks, including heavy i12 dim2860 reverse interval factor, min strict5.988579617419418. Exact weighted joint all five n6–10 reflection±, sizes42/203/553/982/1186, all5932 strict directed residual rows with outside rank/PH guards; independent exact representative arithmetic 80 weighted Gram samples, all297 expanded norms, 3,293,758 phase and594966 reflection sign checks, independent complete global coverage/normalization (8128 keys→256 physical terms). Full author Gram and positivity, peer representative joint validation not redundant full heavy replay. Exact actual L−91307/300000 per site, total−182614/9375, strict improvement1/2000/site over −91457/300000. Registered upper−145573223/500000000 unchanged. Nominal CT-QMC−.292399967429±.00145625/site stronger; lower remains .009044199237683/site below nominal two-sigma lower edge. Bounded rank8-only and weaker joint profile screens retained, no phase/energy equality. [Independent FULL PASS](research/certified-tV64-V2-joint-weighted-profile-T16000/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| tV/square_64_P_32_2 | -91307/300000 t/site | -182614/9375 | TV-V2-JOINT-WEIGHTED-PROFILE | ready; independently exact local and representative weighted joint audit full finite lower |

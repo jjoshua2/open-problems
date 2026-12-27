@@ -1,0 +1,7 @@
+
+function orbitCoverage(w){let groups=new Map,sorted=a=>a.slice().sort((a,b)=>a-b),key=(k,h,z)=>k+":"+sorted(h).join(",")+":"+sorted(z).join(","),shift=(p,x,y)=>((p%8+x)&7)+8*((Math.floor(p/8)+y)&7),orb=(k,h,z)=>{let a=[];for(let y=0;y<8;y++)for(let x=0;x<8;x++)a.push(key(k,h.map(p=>shift(p,x,y)),z.map(p=>shift(p,x,y))));a.sort();return{canonical:a[0],size:new Set(a).size}};
+ for(let [k,h,z,c] of w.coeff)for(let o=0;o<2;o++){let map=p=>o?Math.floor(p/4)+8*(p%4):p%4+8*Math.floor(p/4),r=orb(k,h.map(map),z.map(map)),g=groups.get(r.canonical)||{size:r.size,sum:0,terms:0};if(g.size!==r.size)throw Error("orbit");g.sum+=c;g.terms++;groups.set(r.canonical,g)}
+ let hNN=new Map,dNN=new Map;for(let p of [1,8]){let a=orb("K",[0,p],[]),b=orb("Z",[],[0,p]);hNN.set(a.canonical,4*w.Q*w.alpha);dNN.set(b.canonical,w.Q*w.V*w.q)}
+ let keys=0,nonzero=0,rows=[];for(let [k,g]of groups){let st=64/g.size;if(!Number.isInteger(st))throw Error("stabilizer");let v=g.sum*st,ex=hNN.get(k)??dNN.get(k)??0;if(v!==ex)throw Error("orbit coeff "+k);keys+=g.size;if(v)nonzero+=g.size;rows.push({orbit:k,size:g.size,stabilizer:st,sourceTerms:g.terms,coefficient:v})}
+ if(keys!==8128||nonzero!==256||rows.filter(r=>r.coefficient).length!==4)throw Error("coverage");return{keys,nonzero,groups:rows.length,rows,normalization:{sourceRank:32,sites:64,degree:4,V:2,centeredConstantPerSite:"1",singleA:128,overlapA:128,den:4*w.q*w.Q}}
+}
