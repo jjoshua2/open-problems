@@ -1,0 +1,17 @@
+
+const F=10n**45n,T=10n**12n,AS=1000000n;
+function fd(a,b){return a/b-(a<0n&&a%b?1n:0n)}function cd(a,b){return-fd(-a,b)}
+function machinPi(){function atan(q){let lo=0n,hi=0n;for(let k=0;k<80;k++){let d=BigInt(2*k+1)*q**BigInt(2*k+1),a=fd(F,d),b=cd(F,d);if(k&1){lo-=b;hi-=a}else{lo+=a;hi+=b}}hi+=cd(F,161n*q**161n);return[lo,hi]}let a=atan(5n),b=atan(239n);return[16n*a[0]-4n*b[1],16n*a[1]-4n*b[0]]}
+function sinPoint(x,N){let lo=0n,hi=0n,p=x,den=1n,fac=1n;for(let k=0;k<=N;k++){if(k){p*=x*x;den*=F*F;fac*=BigInt(2*k)*BigInt(2*k+1)}let d=den*fac,a=fd(p,d),b=cd(p,d);if(k&1){lo-=b;hi-=a}else{lo+=a;hi+=b}}return[lo,hi]}
+function apProjector(L,R){let pi=machinPi(),p=[],c=[],sins=[];for(let r=0;r<=2*R;r++){if(!r){p.push([F/2n,F/2n]);c.push([F/2n,F/2n]);continue}if(r%2===0){p.push([0n,0n]);c.push([0n,0n]);continue}let a=fd(BigInt(r)*pi[0],BigInt(L)),b=cd(BigInt(r)*pi[1],BigInt(L));if(2n*b>=pi[0])throw Error("sin monotonic range");let sl=sinPoint(a,41)[0],su=sinPoint(b,40)[1];if(sl<=0n)throw Error("sin sign");let lo=fd(F*F,BigInt(L)*su),hi=cd(F*F,BigInt(L)*sl),sg=r%4===1?1:-1;p.push(sg===1?[lo,hi]:[-hi,-lo]);c.push([-cd(2n*hi*hi,F),-fd(2n*lo*lo,F)]);sins.push({r,sl:String(sl),su:String(su)})}
+ return{L,R,pi:pi.map(String),p,c,sins}
+}
+function expRat(a,b){let fac=[1n],pow=[1n];for(let k=1;k<=31;k++){fac.push(fac[k-1]*BigInt(k));pow.push(pow[k-1]*b)}function v(N){let z=0n,w=1n;for(let k=0;k<=N;k++){z+=(k&1?-1n:1n)*w*pow[N-k]*(fac[N]/fac[k]);w*=a}return[z,fac[N]*pow[N]]}let[x,y]=v(31),[u,d]=v(30);if(x<=0n)throw Error("exp lower");return[fd(x*F,y),cd(u*F,d)]}
+function apExact(s,q,U_num,U_den,g_num,g_den,w_num=1n,w_den=2n){const L=BigInt(s.L),R=q.length-1,A=r=>Math.abs(r)<=R?BigInt(q[Math.abs(r)]):0n,iv=(a,b)=>[fd(a*T,b),cd(a*T,b)],mulBound=(z,c)=>z>=0n?[z*c[0],z*c[1]]:[z*c[1],z*c[0]],plus=(a,b)=>[a[0]+b[0],a[1]+b[1]];let z=0n,ph=[0n,0n],lin=[0n,0n];for(let r=-R;r<=R+1;r++)z+=(A(r)-A(r-1))**2n;for(let r=-R;r<=R;r++){lin=plus(lin,mulBound(A(r),s.c[Math.abs(r)]));for(let d=-R;d<=R;d++)ph=plus(ph,mulBound(A(r)*A(d),s.c[Math.abs(r-d)]))}
+ let e=expRat(z,2n*AS*AS),p=s.p[1],components={kin:[fd(-4n*L*p[1]*e[1]*T,F*F),cd(-4n*L*p[0]*e[0]*T,F*F)],ph:[fd(L*w_num*ph[0]*T,w_den*AS*AS*F),cd(L*w_num*ph[1]*T,w_den*AS*AS*F)],lin:[fd(-2n*L*g_num*lin[1]*T,g_den*AS*F),cd(-2n*L*g_num*lin[0]*T,g_den*AS*F)],U:iv(L*U_num,4n*U_den),uniform:iv(-L*g_num*g_num*w_den,g_den*g_den*w_num)};let total=Object.values(components).reduce(plus,[0n,0n]);return{q,interval:total.map(String),components:Object.fromEntries(Object.entries(components).map(([k,v])=>[k,v.map(String)])),z:String(z),exp:e.map(String),ph:ph.map(String),lin:lin.map(String)}}
+function apScalarLower(s,a,U_num,U_den,g_num,g_den,w_num=1n,w_den=2n){let L=BigInt(s.L),C=L/2n,K=s.p[1].map(x=>4n*L*x),[emin]=expRat(g_num*g_num*w_den*w_den,g_den*g_den*w_num*w_num);
+ // For a>=.5 and <=g/ω, derivative lower Ksum exp(-g²/w²)+ω C−2g C.
+ let od=F*F*w_den*g_den,ol=K[0]*emin*w_den*g_den +w_num*C*F*F*g_den-2n*g_num*C*F*F*w_den;if(ol<=0n)throw Error("outside bracket");
+ let [el,eh]=expRat(a*a,AS*AS),den=F*F*AS*w_den*g_den,base=2n*w_num*C*a*F*F*g_den-2n*g_num*C*F*F*AS*w_den,dl=2n*K[0]*a*el*w_den*g_den+base,du=2n*K[1]*a*eh*w_den*g_den+base,max=[dl,du].map(x=>x<0n?-x:x).reduce((a,b)=>a>b?a:b),loss=cd(max*max*w_den*T,4n*w_num*C*den*den),v=apExact(s,[Number(a)],U_num,U_den,g_num,g_den,w_num,w_den);
+ return{lower:String(BigInt(v.interval[0])-loss),control:v.interval,lossTicks:String(loss),outsideDerivativeLower:String(fd(ol*T,od)),derivativeTicks:[String(fd(dl*T,den)),String(cd(du*T,den))]}
+}

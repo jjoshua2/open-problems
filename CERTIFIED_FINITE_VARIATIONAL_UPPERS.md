@@ -1281,3 +1281,12 @@ Actual Atom/F_q0_s1_none neutral 5↑4↓. Fixed14 spatial dictionary; complete 
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/F_q0_s1_none | −99.498879650503 Ha | −99.498879650503 | Exact pure S1/2 multizeta angular CI, bounded frozen-core spatial support |
+
+## Actual HH AP504 half-filled radius-eight coherent profile size/boundary transfer (December 27)
+
+Actual HubbardHolstein chain504 antiperiodic half-filled252+252, U=.025 ω=.5 g=.353553390593 /.524404424085, t=1. Analytic finite twisted Slater projector, directed π/sine and exp, exact 504-bond CAR seam sign, full oscillator trial. Central-row O32 weak radius8 profile averaged and scaled by g no retune, independently alternate full504-ring kernel autocorrelation. Exact transferred U−775.388858189212/−939.737808169197, rigorous matched scalar-class gain .422944312574/.929916763714. Limited fixed radius8 retune U−775.507523066985/−940.005414112718, gains .541609190347/1.197522707235, transfer retains ≥78.090313%/77.653372%. All material class gains pass, nominal DMET−778.68/−950.544 stronger. First dedicated checked exact uppers for these literal IDs, not worldwide record. Exact independent source and incumbent checks. Distinct dilute O60 transfer nonwin: worse than matched explicit local trial by≥.100600886069 and weaker than existing actual U, no new O60 energy row. No TDL/actual ground state or global lower from scalar-class floor. [Independent FULL PASS](research/certified-HH-AP504-radius8-coherent-transfer/INDEPENDENT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.353553 | -51700501537799/33600000000000 t/site | -775507523066985/1000000000000 | Exact finite AP radius-eight coherent Slater retuned |
+| HubbardHolstein/chain_504_A_e504_U0.025_w0.5_g0.524404 | -470002707056359/252000000000000 t/site | -940005414112718/1000000000000 | Exact finite AP radius-eight coherent Slater retuned |
