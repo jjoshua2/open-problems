@@ -980,3 +980,11 @@ Actual Atom/Mg_q0_s0_none_stu Z12 core10 two active, named scalar Stuttgart bare
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Mg_q0_s0_none_stu | −.800697122385 Ha total | −.800697122385 | Exact transferred scalar STU radial trial |
+
+## Li 120 ECG exact continuum upper (December 27)
+
+Actual neutral all-electron Atom/Li_q0_s1_none continuum. Adaptive ECG 120 basis exact SPD and antisymmetrized rational Rayleigh, independent 70-digit radial/Laplacian/Coulomb reconstruction all 31925 ordered pairs, 127700 wedge terms, exact interval agreement. U−7.473523532413 Ha, true improvement [.017841874875,.017841874876] vs prior25 U−7.455681657538. 30/40/80 nested and matched no-valence-offdiag controls retained: direct valence-coupling finite-trial gains [.000111295237,.000111295238] rank40 and [.000278372952,.000278372953] rank80; most gain already with broader radial/core support, not optimizer minima. Previous global L−7.803 unchanged; nominal VMC−7.47807±.00003 stronger, not record/interval agreement. Quartet floor−6.75 gives even L0 doublet sector upper, no actual ground L identity. Vertical ionization [.180747113230,.524008813043] Ha via independent ionic endpoints. No LiH binding or new neutral lower. [Independent FULL PASS](research/certified-Li-120-ECG-overlapping-correlations/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Li_q0_s1_none | −7.473523532413 Ha | −7.473523532413 | Exact rational antisymmetric correlated Gaussian trial |

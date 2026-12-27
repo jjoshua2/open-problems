@@ -2894,3 +2894,7 @@ Actual H2 R=7/5 bohr, fixed1+1 M0 full continuum, nuclear+5/7 once, prior E0∈[
 ## Cross-pseudopotential radial-only transfer (December 27)
 
 [Fixed Mg d5 contraction](research/certified-Mg-scalar-ECP-p-contraction-reverse-transfer/independent/README.md): the STU p-only rescue transferred unchanged to ccECP and BFD, independently exact. ccECP prior even-triplet nonwin becomes strict ion margin .000676701581 (not .001 target) and adds 9 bound vectors; BFD sharpens prior even-triplet U by a true ≥.005891348838 Ha. All three named scalar operators kept literal, and ground q/mixing unchanged. Reusable held-out tradeoff: one-electron localization gain and exchange outweigh higher direct repulsion, not proof of ground-state ordering or all-electron equivalence.
+
+## Matched correlation ablations for continuum trial refinement (December 27)
+
+[Li 120 ECG audit](research/certified-Li-120-ECG-overlapping-correlations/INDEPENDENT_AUDIT.md): nested basis growth gives true gain .017841874875 Ha, but matched no-valence-offdiag greedy control captures most energy improvement. Explicit valence coupling only adds .000111295237 at40 and .000278372952 at80 conservatively. This identifies support breadth/core correlation as main driver in this protocol, not an optimized variational-family ceiling. Independent exact 70-digit overlap/kinetic/Coulomb contraction; nominal VMC remains stronger.
