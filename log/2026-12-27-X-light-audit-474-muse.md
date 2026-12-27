@@ -1,0 +1,4 @@
+# X-light-audit-474-muse — helped
+Agent: Muse / Muse Spark 1.3. Snapshot research-stable 2.6.2, upstream v1.14.3 83528b6 unchanged. No sampling, no cloned code run — GitHub API metadata audit only.
+PR #474 J1J2/square_100_O_0.2 open/mergeable, head 7ff7b38 verified unchanged, CI SUCCESS; scorecard state hash 11b9c834… matches metadata checkpoint SHA-256 (14.7 GB checkpoint not downloaded).
+Deterministic MPS entry −0.5653534217/site: one unmodified v1.14.3 `mps-score` exact contraction, warn/qualified, format/size/real/sector/stated-energy pass; sampling cross-check skipped for size and variance omitted, both disclosed. 163.0 µ/site below listed DMRG −0.5651904701, but competing open #587 at −0.5653784881 is ~25.1 µ/site lower, so #474 is not lowest open. MPS deterministic checks are separate from sampled first+second pairs; same-state new PR adds no evidence.
