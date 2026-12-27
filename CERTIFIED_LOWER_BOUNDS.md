@@ -8057,3 +8057,11 @@ Fixed inherited prolate one-body parity and exact moment witness, full evenizati
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Hchain/chain_2_O_R1.4_none | -1265528742835/2000000000000 Ha/e | -1265528742835/1000000000000 | H2-RANK2-MATRIX-INVERSE-DISTANCE | ready; original full continuum lower, independent exact moment and matrix Loewner projector proof |
+
+## Heldout HeH+ R1.4632 rank-two matrix inverse-distance full continuum lower
+
+Actual fixed 1+1 full continuum R=1829/1250, nuclear+2500/1829. Fixed H2 frame transfer no refit, inherited asymmetric prolate moments with centered odd EX³ terms, full spectral one-body premise without parity. Rank-two Cauchy and matrix-sqrt Loewner inverse reserve, projector loss and exact generalized PSD plus complement. L−3.158207030903 total, gain .053241820370; U−2.967931467916 unchanged; width .190275562987 vs .243517383357 (21.86366% narrower), both preregistered gates; scalar tangent control−3.318357282304 nonwin. Nominal JC−2.9787081 stronger, no true pair-distance/phase/full gap/nominal record. [Independent FULL PASS](research/certified-HHe-R1.4632-rank-two-matrix-inverse-distance/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/HHe-R1.4632_q1_s0_none | -3158207030903/2000000000000 Ha/e | -3158207030903/1000000000000 | HHE-RANK2-MATRIX-INVERSE-DISTANCE | ready; original full continuum lower, independent exact asymmetric moment and Loewner projector proof |

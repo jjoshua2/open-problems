@@ -1,0 +1,28 @@
+{
+  "source": {
+    "official": "e42abdcb54ce5d181de605346083d15165b73c1d",
+    "params": {
+      "t": 1,
+      "U": 8,
+      "w": 0.25,
+      "g": 0.5,
+      "spinless": false,
+      "N_up": 4,
+      "N_dn": 4
+    },
+    "L": {
+      "sha": "bff64106655e765174ac8ad57c45ba29ae8f4af2",
+      "rows": [
+        "HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5,-2759408798641/2000000000000,-2759408798641/250000000000,-1.3797043993205,-11.037635194564,8,HH-O8-WEIGHTED-COHERENT-KERNEL,\"ready; original full oscillator lower, independently audited weighted coherent-kernel edge reserve\",HH O8 weighted coherent-kernel edge lower full oscillator,7892,6,b74c1d0e7fc0d6d2f7e89a7ae495cea4c9f7f3ee,https://github.com/jjoshua2/open-problems/blob/4c4c2fe8567d6822d496bf7dad4acfe3d9ba1e0c/CERTIFIED_LOWER_BOUNDS.md#L7892"
+      ]
+    },
+    "U": {
+      "sha": "8a71ebf505c43419bb96fb79a1a1ab62104efaaa",
+      "rows": [
+        "| HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | -1.304601310940 | -10.436810487520 | Exact normalized full-space shifted oscillator trial, fixed electronic4+4 plus generated two-phonon response | First dedicated U, BE2/3 approximate unknown sign, no record | [Independent proof](research/certified-HH-O8-full-oscillator-energy-nonuniform-phonon/independent/INDEPENDENT_AUDIT.md) |"
+      ]
+    }
+  },
+  "author": "179d508efd6d1a50ac4855d99e2e908792fd73c8",
+  "spinPeer": "29f05e4a27990a7531872368e9e0e0cd0860b1f0"
+}

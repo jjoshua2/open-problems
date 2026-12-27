@@ -1,0 +1,64 @@
+{
+  "title": "Independent exact HH O8 thermal spin tails",
+  "commit": "0cab63d66a857cd3ec753a523d8c1520ca566493",
+  "tree": "2d33ff46c7ce4d48dbdad4efa9cb6917ff3806b9",
+  "files": [
+    {
+      "path": "research/certified-HH-O8-thermal-spin-tail/independent/README.md",
+      "sha": "1e44f863c6d6dc48aa2b9e467fca1039c668b0d0",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-thermal-spin-tail/independent/checker.js",
+      "sha": "3910416206aa3e84f17df432136c156cf98c5f65",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-thermal-spin-tail/independent/source.json",
+      "sha": "49afd66a7efa9844c284c91235fef3af6d614d87",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-thermal-spin-tail/independent/rows-0.json",
+      "sha": "18cbc849f96beadcf3ce8850a99127f73644620c",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-thermal-spin-tail/independent/rows-20.json",
+      "sha": "864eb14b59be902e702c66b9fccea5ff93b9ad32",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-thermal-spin-tail/independent/rows-40.json",
+      "sha": "9fc587440d841f907107fddf4503db2c6e364e81",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-thermal-spin-tail/independent/controls.json",
+      "sha": "5b2f60a93792566c3da7416cd3a5450ea6922c9c",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-HH-O8-thermal-spin-tail/independent/author_rows.json",
+      "sha": "37d2c84bf5c7237dcff749e6c9e99ba4e3625c53",
+      "mode": "100644",
+      "type": "blob"
+    }
+  ],
+  "shas": {
+    "README.md": "1e44f863c6d6dc48aa2b9e467fca1039c668b0d0",
+    "checker.js": "3910416206aa3e84f17df432136c156cf98c5f65",
+    "source.json": "49afd66a7efa9844c284c91235fef3af6d614d87",
+    "rows-0.json": "18cbc849f96beadcf3ce8850a99127f73644620c",
+    "rows-20.json": "864eb14b59be902e702c66b9fccea5ff93b9ad32",
+    "rows-40.json": "9fc587440d841f907107fddf4503db2c6e364e81",
+    "controls.json": "5b2f60a93792566c3da7416cd3a5450ea6922c9c"
+  }
+}

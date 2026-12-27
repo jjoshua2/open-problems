@@ -1,0 +1,16 @@
+{
+  "status": "author freeze; independent audit pending",
+  "files": {
+    "README": "429562db34434083936ef8fa53e5c09ac9723918",
+    "checker": "2c8b50d892df29b223630f0c3bf2a5904085f4c6",
+    "rows": "37d2c84bf5c7237dcff749e6c9e99ba4e3625c53",
+    "source": "f728729f02d14082a618dc12c710a4777f65c9e5",
+    "oldPhysical": "039f839d28db76588e273afd89b18e9df9e09c60"
+  },
+  "sourceSpinAuthor": "b29788ef23b5a475e316e50accae08013f95a77e",
+  "sourceSpinPeer": "29f05e4a27990a7531872368e9e0e0cd0860b1f0",
+  "preverificationGates": {
+    "S2": "T=1/40 cap<=.1",
+    "S3": "T=1/10 cap<=.1"
+  }
+}

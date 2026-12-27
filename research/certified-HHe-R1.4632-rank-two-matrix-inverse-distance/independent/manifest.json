@@ -1,0 +1,14 @@
+{
+  "author": "d8de8802489e0b33df69b63d2c709a97bb141155",
+  "status": "FULL PASS",
+  "files": {
+    "README": "0d0be9014ab4857fcecde7bc5e9699a86f480ef1",
+    "checker": "51de0489b88f40e524e65ad0a752b224aa868f55",
+    "rows": "49c74b7c5b29e6e51ccfa169e8a76dbab4506368",
+    "source": "7c958015da0ceab8ab174bc7a1dad91213a6c96e",
+    "priorRows": "75df4dd8b3bf068cd3229d8f84a43260dd130cfa"
+  },
+  "selected": "-3.158207030903",
+  "control": "-3.318357282304",
+  "activeU": "-2.967931467916"
+}

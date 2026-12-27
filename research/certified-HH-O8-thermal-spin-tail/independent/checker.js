@@ -1,0 +1,19 @@
+
+function check(input){
+const P=10n**128n,D=10n**12n,U=-10436810487520n,L=[-11103864104744n,-10867726304291n,-10172757281178n,-9166716211707n,-8000000000000n],ceil=(a,b)=>(a+b-1n)/b,mul=(a,b)=>[a[0]*b[0]/P,ceil(a[1]*b[1],P)],add=(a,b)=>[a[0]+b[0],a[1]+b[1]],sub=(a,b)=>[a[0]-b[1],a[1]-b[0]],scale=(a,n)=>a.map(x=>x*n),pop=x=>x.toString(2).replace(/0/g,'').length;
+function expNeg(n,d){if(n<0n||d<=0n)throw Error('exponent');let k=0;while(2n*n>d){d*=2n;k++}let x=[n*P/d,ceil(n*P,d)],a=[P,P],s=[P,P];for(let i=1n;i<=120n;i++){a=mul(a,x);a=[a[0]/i,ceil(a[1],i)];s=i%2n?sub(s,a):add(s,a)}let b=mul(a,x),next=ceil(b[1],121n);s[0]-=next;if(s[0]<0n)throw Error('negative initial exp');for(let i=0;i<k;i++)s=mul(s,s);return s}
+function power(a,n){let r=[P,P];for(let j=0;j<n;j++)r=mul(r,a);return r}
+function capped(a,b){let x=b[1]>0n?a[0]*P/b[1]:0n,y=b[0]>0n?ceil(a[1]*P,b[0]):P;return [x>P?P:x,y>P?P:y]}
+function prob(a,b){let l=a[0]*P/(a[0]+b[1]),h=ceil(a[1]*P,a[1]+b[0]);return[l,h]}
+function fmt(x){let y=ceil(x*D,P);return String(y/D)+'.'+String(y%D).padStart(12,'0')}
+let ds=[],ts=[];for(let m=0;m<=4;m++){let A=[...Array(256).keys()].filter(x=>pop(x)===4+m),B=[...Array(256).keys()].filter(x=>pop(x)===4-m),t=0n;for(let a of A)for(let b of B)t+=BigInt(pop(a&b));ds.push(BigInt(A.length*B.length));ts.push(t)}ds.push(0n);ts.push(0n);let g=ds.slice(0,5).map((a,i)=>a-ds[i+1]),tr=ts.slice(0,5).map((a,i)=>a-ts[i+1]),Ebar=g.map((a,i)=>[8n*tr[i]-8n*a,a]);if(g.reduce((a,b)=>a+b,0n)!==4900n||tr.reduce((a,b)=>a+b,0n)!==9800n)throw Error('census');
+for(let m of [2,3,4])for(let i=0;i<m;i++)for(let j=m;j<5;j++)if(Ebar[i][0]*D<=L[j]*Ebar[i][1])throw Error('hot sign');
+function calculate(T,m){
+let[a,b]=T.split('/').map(BigInt),osc=expNeg(b,4n*a),p=sub([P,P],osc),p7=power(p,7),p8=power(p,8),e=L.slice(m).map(x=>expNeg((x-U)*b,D*a)),N=e.reduce((z,x,i)=>add(z,scale(x,g[m+i])),[0n,0n]);
+let J=[0n,0n];for(let i=0;i<m;i++){let[n,d]=Ebar[i],v=n*D-U*d;if(v<0n)throw Error('J scale');J=add(J,scale(expNeg(v*b,d*D*a),g[i]))}
+let generic=capped(scale(e[0],ds[0]),p8),sect=capped(scale(e[0],ds[m]),p8),same=prob(scale(e[0],ds[m]),p7),ground=prob(N,p7),jensen=prob(N,J),best=[ground[0]<jensen[0]?ground[0]:jensen[0],ground[1]<jensen[1]?ground[1]:jensen[1]],exact=[generic,sect,same,ground,jensen,best];return {T,m,osc,p7,p8,N,J,exact,format:exact.map(x=>fmt(x[1]))}}
+let rows=input.rows.map(x=>calculate(x.T,x.m)),thresholds=input.thresholds.map(x=>({m:x.m,pass:calculate(x.pass.T,x.m),fail:calculate(x.fail.T,x.m)})),hot=input.hot.map(x=>({m:x.m,pass:calculate(x.pass.T,x.m),fail:calculate(x.fail.T,x.m)}));for(let x of thresholds){if(x.pass.exact[3][1]*10n>P||x.fail.exact[3][0]*10n<=P)throw Error('cold threshold');}for(let x of hot){if(x.pass.exact[4][1]*10n>P||x.fail.exact[4][0]*10n<=P)throw Error('hot threshold')}
+let pairs=rows.map((x,i)=>[x,input.rows[i]]).concat(thresholds.flatMap((x,i)=>[[x.pass,input.thresholds[i].pass],[x.fail,input.thresholds[i].fail]]),hot.flatMap((x,i)=>[[x.pass,input.hot[i].pass],[x.fail,input.hot[i].fail]]));let checked=0,roundSame=0;for(let[x,y]of pairs){for(let k=0;k<6;k++){let author=BigInt(y.exact[k])*10n**32n;if(x.exact[k][1]>author)throw Error('author bound containment '+x.T+' '+x.m+' '+k);checked++;let name=['generic','sectorRank','sameRank','ground','jensen','best'][k];if(x.format[k]===y[name])roundSame++}}
+return JSON.parse(JSON.stringify({scale:P,g,tr,Ebar,rows,thresholds,hot,checked,roundSame,hotM2Limit:'784/4900'},(_,x)=>typeof x==='bigint'?String(x):x));
+}
+const fs=require('fs'),arg=JSON.parse(fs.readFileSync(process.argv[2],'utf8')),r=check(arg);if(r.checked!==420||r.roundSame!==420)throw Error('coverage');console.log(JSON.stringify(r,null,2));

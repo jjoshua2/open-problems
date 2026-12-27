@@ -1,0 +1,3 @@
+# HeH+ R1.4632 heldout full continuum rank-two matrix inverse-distance lower
+
+[Author exact proof](author/README.md), [independent FULL PASS](independent/README.md). Actual full fixed1+1 asymmetric HeH+, no parity simplification. Fixed rank-two frame from H2, same independently verified prolate trial, centered asymmetric odd moments retained. L−3.158207030903 total, gain .053241820370, unchanged U−2.967931467916, width .190275562987 vs .243517383357 (21.86366% narrower). Both gates pass; scalar tangent-rank2 control−3.318357282304 nonwin. No true pair-distance, charge assignment, gap, phase or nominal energy conclusion.

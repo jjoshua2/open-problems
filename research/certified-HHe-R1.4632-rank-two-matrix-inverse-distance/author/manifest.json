@@ -1,0 +1,14 @@
+{
+  "kind": "author heldout rank2 matrix inverse-distance full continuum HeH lower",
+  "status": "await independent audit",
+  "files": {
+    "checker": "25e0c7ca49145b91e8ff9c996a807ce71cfd0400",
+    "rows": "73e55693bf389414826a75645bdec456bc5b100c",
+    "source": "c7bf63a9f12dc37e71e9ea104d314b2281c75e00",
+    "readme": "d50c2f5b1dd90a14f49c163f713c4f2cf46ea9d0"
+  },
+  "priorRows": "75df4dd8b3bf068cd3229d8f84a43260dd130cfa",
+  "priorChecker": "593595920c5a89a528b56acf842be7c77b2fd879",
+  "selectedLower": "-3.158207030903",
+  "priorLower": "-3.211448851273"
+}
