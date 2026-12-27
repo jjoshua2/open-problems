@@ -7949,3 +7949,11 @@ Actual SC14 Γ periodic cube fixed7+7, complete P K≤13 145 determinants/39 mom
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | HEG3D/sc_14_P_7_7_0.2 | 71061/2800 Ha/e | 71061/200 | HEG3D-SC14-FULL-FESHBACH | ready; original full continuum lower, independent high-density transfer and infinite tail |
+
+## H2 R1.4 full continuum inverse-distance projector lower
+
+Actual H₂ R=7/5 bohr continuum opposite spin1+1, fixed nuclei +5/7 total. Inherited exact one-body h0−1.2842693 and global rank≤1 below−.615; even-only complement≥−.5, simultaneous midpoint inversion evenization preserves inf via kinetic norm contraction. Weighted inverse-distance projector from explicit even χχ and exact trial moments, sharp fixed r2 tangent correction and two-projection determinant. Exact L−1.289700415399 total (per e−.6448502076995), old−1.435569536961, gain.145869121562. RMS−1.318396014454 and unrestricted−1.289702621120 controls, all exact four determinant endpoints; even sector second pole only, no full excitation gap. Existing separately audited 24-term continuum Gaussian U−1.155101648566 total now first dedicated archival entry, no new U solve; interval width .134598766833 total, nominal James–Coolidge−1.17447552/VMC−1.17446±.00001 stronger and not exact anchors. No finite-basis, phase or MC alignment. [Independent exact proof](research/certified-H2-R1.4-inverse-distance-projector/independent/README.md). [Prior exact Gaussian audit](research/certified-two-electron-molecular-pair-avoidance/INDEPENDENT_AUDIT.md). Same 1655 active, 5585 histories.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_2_O_R1.4_none | -1289700415399/2000000000000 Ha/e | -1289700415399/1000000000000 | H2-INVERSE-DISTANCE-PROJECTOR | ready; original full continuum lower, independent exact moment and projector replay |

@@ -508,3 +508,11 @@ Actual SC14 Γ periodic cube fixed7+7, complete P K≤13 145 determinants/39 mom
 | Instance | Physical upper | QMBL storage total upper | Method | Comparison | Proof |
 |---|---:|---:|---|---|---|
 | HEG3D/sc_14_P_7_7_0.2 | 356313005993245/14000000000000 Ha/e | 356.313005993245 Ha total | Directed exact bare plane-wave HF | First dedicated upper; nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.2-full-continuum-Feshbach-lower/independent/README.md) |
+
+## H2 R1.4 archival Gaussian upper reconciliation
+
+The earlier independently audited close-pair proof already supplied U−1.155101648566 total. First dedicated index row, not new trial or record; independent ordered576 matrix terms, directed Boys interval, norm and full continuum Rayleigh already verified. Source e9c58cb7f331dda7cbec8119559f5a449a1b4a91, prior audit c8e04522a4113b01a1e7be8a5dabd979242385c6, original rows66b5ea0ef55d63c9f3b30d025d97b889868ec949. Nominal stronger; no duplication.
+
+| Instance | Physical upper | QMBL storage total upper | Method | Comparison | Proof |
+|---|---:|---:|---|---|---|
+| Hchain/chain_2_O_R1.4_none | -577550824283/1000000000000 Ha/e | -577550824283/500000000000 Ha total | Existing explicit correlated 24-Gaussian trial with directed continuum integrals | First dedicated archival proof; nominal stronger | [Prior exact Gaussian audit](research/certified-two-electron-molecular-pair-avoidance/INDEPENDENT_AUDIT.md) |

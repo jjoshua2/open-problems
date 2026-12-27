@@ -1,0 +1,97 @@
+{
+  "official": {
+    "content": "{\n  \"model\": \"Hchain\",\n  \"lattice\": \"chain\",\n  \"n_sites\": 2,\n  \"boundary\": \"O\",\n  \"params\": {\n    \"N_up\": 1,\n    \"N_dn\": 1,\n    \"R\": 1.4,\n    \"basis\": \"none\"\n  },\n  \"instance_id\": \"Hchain/chain_2_O_R1.4_none\",\n  \"rows\": [\n    {\n      \"energy\": -1.17446,\n      \"sigma\": 0.00001,\n      \"energy_variance\": null,\n      \"dof\": 2,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"VMC\",\n      \"ansatz\": \"PauliNet\",\n      \"method_detail\": \"deep Jastrow factor on the Hartree-Fock determinant (node-less ground state)\",\n      \"method_as_published\": \"PauliNet [VMC, deep Jastrow factor on the Hartree-Fock determinant (node-less ground state)]\",\n      \"family\": \"other NQS\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"Z. Schätzle, J. Hermann & F. Noé, Convergence to the fixed-node limit in deep variational Monte Carlo, J. Chem. Phys. 154, 124108 (2021), arXiv:2010.05316, doi:10.1063/5.0032836\",\n      \"peer_reviewed\": true,\n      \"source\": \"track3-2026-11-12\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-11-12\",\n        \"method\": \"source text of arXiv:2010.05316 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading\",\n        \"reported_as\": \"−1.17 446(1) (total, H2 at d = 1.4)\",\n        \"note\": \"J. Chem. Phys. 154, 124108 Table I, journal text line 345; same digits in the arXiv text | Hartree, total energy; d = 1.4 read as bohr (Table I gives no unit; its exact reference −1.174 474 820 is the H2 energy at R = 1.4 bohr); H2 stays on Hchain (ruling of 2026-11-11)\",\n        \"secondary_of\": null\n      }\n    },\n    {\n      \"energy\": -1.17447552,\n      \"sigma\": null,\n      \"energy_variance\": null,\n      \"dof\": 2,\n      \"einf\": null,\n      \"v_score\": null,\n      \"method\": \"James–Coolidge\",\n      \"ansatz\": null,\n      \"method_detail\": \"138 terms, ω = 6\",\n      \"method_as_published\": \"James–Coolidge [138 terms, ω = 6]\",\n      \"family\": \"other\",\n      \"bound_type\": \"variational\",\n      \"bound_type_reason\": \"the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)\",\n      \"reference\": \"Olevano & Trevisanutto, Exact natural orbitals and occupations of He, H2 and HeH+ from Hylleraas-like wave functions, arXiv:2612.17078 (2026)\",\n      \"peer_reviewed\": false,\n      \"source\": \"track3-2026-12-15\",\n      \"provenance\": \"primary\",\n      \"verified\": {\n        \"checked_on\": \"2026-12-15\",\n        \"method\": \"source text of arXiv:2612.17078 read locally (the arXiv PDF's layout text, sources/2612.17078.txt; the generator finds every value again on its line), no LLM transcription of numbers; the qmbl-watch daily reader and the weekly review grouping (2026-12-15), then a reading of the cited passage, the Hamiltonian, boundary and cluster (or geometry, basis and charge) in the paper's text (2026-12-15)\",\n        \"reported_as\": \"−1.17447552\",\n        \"note\": \"App. A 1 b (p. 5): 'For H2 we used a JC wave function at omega = 6 with 138 terms, providing at R = 1.4 bohr proton distance a ground state energy of E0 = -1.17447552 Ha, exact up to 2.0 x 10^-7 Ha [21]'; p. 1 prints the same value with digit groups; sources/2612.17078.txt line 328; version read: arXiv v1 text (sources/2612.17078.txt), the only version; arXiv lists no journal reference (2026-12-15) | App. A 1: 'the (singlet) ground state total energy and wave function of the helium atom, the H2 hydrogen molecule and the HeH+ dimer', Hylleraas-like (James-Coolidge) wave functions in elliptic confocal coordinates with the interelectronic distance, no basis set; energies in Ha; non-relativistic, fixed nuclei ('Starting from Hylleraas-like exact solutions for the non-relativistic ground state wave function', p. 1); 'exact up to' an error stated against the literature value of each system; H2 at R = 1.4 bohr, singlet (N_up = N_dn = 1), the instance's protons and spacing\",\n        \"secondary_of\": null\n      },\n      \"sampled\": false,\n      \"corrections\": [\n        {\n          \"field\": \"sampled\",\n          \"to\": false,\n          \"reported_as\": \"−1.17447552\",\n          \"location\": \"App. A 1 b (p. 5): 'For H2 we used a JC wave function at omega = 6 with 138 terms, providing at R = 1.4 bohr proton distance a ground state energy of E0 = -1.17447552 Ha, exact up to 2.0 x 10^-7 Ha [21]'; p. 1 prints the same value with digit groups; sources/2612.17078.txt line 328; version read: arXiv v1 text (sources/2612.17078.txt), the only version; arXiv lists no journal reference (2026-12-15)\",\n          \"checked_on\": \"2026-12-15\",\n          \"reason\": \"Deterministic, not a Monte Carlo estimate, as the track-3 reader recorded it (pass row `sampled`); the method string alone reads the other way (units.mjs, isSampled).\",\n          \"source_entry\": \"passes/track3/sweep-rows-2026-12-15-hydrogen.json\"\n        }\n      ]\n    }\n  ]\n}\n",
+    "encoding": "utf-8",
+    "sha": "e9c58cb7f331dda7cbec8119559f5a449a1b4a91",
+    "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Hchain/chain_2_O_R1.4_none.json",
+    "display_title": "chain_2_O_R1.4_none.json"
+  },
+  "ledger": {
+    "L": [
+      "Hchain/chain_2_O_R1.4_none,-1435569536961/2000000000000,-1435569536961/1000000000000,-0.7177847684805,-1.435569536961,2,MOLECULE-TWO-CENTER-PROJECTOR,\"ready, original stronger continuum floor; independent exact replay\",Two-center continuum spectral projector and positive pair kernel (3 stronger floors; 2026-12-25),5926,3,b86a1c6dfc1191d9265c5c2457372c316be068f3,https://github.com/jjoshua2/open-problems/blob/4c05a0d65bffdc76f1a865aaf5294b02c73d156c/CERTIFIED_LOWER_BOUNDS.md#L5926",
+      "Hchain/chain_2_O_R10_none,-200009180063/400000000000,-200009180063/200000000000,-0.5000229501575,-1.000045900315,2,H2-R10-FULL-RESIDUAL-CROSS-TEMPLE,\"ready; original continuum lower, independently audited exact signed full residual cross and projected Temple\",H2 R10 full continuum signed residual cross Temple refinement,7927,8,b86a1c6dfc1191d9265c5c2457372c316be068f3,https://github.com/jjoshua2/open-problems/blob/4c05a0d65bffdc76f1a865aaf5294b02c73d156c/CERTIFIED_LOWER_BOUNDS.md#L7927",
+      "Hchain/chain_2_O_R15_none,-250000177773/500000000000,-250000177773/250000000000,-0.500000355546,-1.000000711092,2,H2-33D-PROJECTED-TEMPLE,\"ready; original full continuum lower, independently audited projected residual and singular-tail Temple\",H2 R15 full 33D projected continuum Temple refinement,7876,7,b86a1c6dfc1191d9265c5c2457372c316be068f3,https://github.com/jjoshua2/open-problems/blob/4c05a0d65bffdc76f1a865aaf5294b02c73d156c/CERTIFIED_LOWER_BOUNDS.md#L7876"
+    ],
+    "U": [
+      "| Hchain/chain_2_O_R15_none historical | -1000000563962074/2000000000000000 | -1000000563962074/1000000000000000 | Alternating spin supports and compact all-pair dipoles. Fixed neutral binding ≥ 0.563962074 µHa total. | Earlier deterministic upper −1.000000526696717 Ha total. | [Proof and independent replay](https://github.com/jjoshua2/open-problems/tree/aaa7a053ae7fd2d29294c77ce70920a92644d5b4/research/hchain-spin-support) |",
+      "| Hchain/chain_2_O_R10_none | -1000008108208777/2000000000000000 | -1000008108208777/1000000000000000 | Actual full continuum unprojected 33D explicit 479 monomial trial, independent exact Fourier and direct Rayleigh | Prior U−1.000007659107019 total historical; new U inside literal VMC lower2σ edge by .091791µ but full interval still far wider than reported σ; no statistical contradiction or exact ground | [Independent exact proof](research/certified-H2-R10-projected-Temple-far-cross-continuum/independent/intermediate/INDEPENDENT_AUDIT.md) |",
+      "| Hchain/chain_2_O_R10_none historical | -1000007659107019/2000000000000000 | -1000007659107019/1000000000000000 | Uncut atomic tails with dipole and quadrupole response. Fixed neutral binding ≥ 7.659107019 µHa total. | Previous deterministic guarantee 6.038198794 µHa total. | [Proof and independent replay](https://github.com/jjoshua2/open-problems/tree/69ff30254e78645141d828371207480878bf0ba0/research/hchain-full-dispersion) |",
+      "| Hchain/chain_2_O_R15_none | -1000000625101506/2000000000000000 | -1000000625101506/1000000000000000 | Full continuum fixed opposite-spin explicit 33D polynomial times two uncut 1s orbitals; 479 monomials, 561 exact Gram/H cells and full direct norm/Rayleigh checked. | Prior deterministic U−1.000000614854931 total historical; gain 10.246575 nHa. Below literal printed VMC 2σ edge by only 5.101506 nHa, inside rounding ambiguity ±30 nHa; no robust statistical exclusion or record. | [Independent exact proof](research/certified-H2-R15-full-dispersion-33D-upper/independent/INDEPENDENT_AUDIT.md) |",
+      "| Hchain/chain_2_O_R15_none historical | -1000000614854931/2000000000000000 | -1000000614854931/1000000000000000 | Uncut atomic tails with dipole and quadrupole response. Fixed neutral binding ≥ 0.614854931 µHa total. | Previous deterministic guarantee 0.563962074 µHa total. | [Proof and independent replay](https://github.com/jjoshua2/open-problems/tree/69ff30254e78645141d828371207480878bf0ba0/research/hchain-full-dispersion) |"
+    ]
+  },
+  "prior": [
+    {
+      "id": "Molecule/HHe-R1.4632_q1_s0_none",
+      "source_sha": "d2593f7b84f0c871428bff46ee9bc7200e605201",
+      "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "N": 2,
+      "spins": [
+        1,
+        1
+      ],
+      "basis": "none",
+      "R": "1829/1250",
+      "Za": 2,
+      "Zb": 1,
+      "lower_total": "-3369107317073/1000000000000",
+      "lower_per_electron": "-3369107317073/2000000000000",
+      "old_lower_total": "-15749259954468569752628789/3901889102400000000000000",
+      "old_lower_per_electron": "-15749259954468569752628789/7803778204800000000000000",
+      "old_source": "https://github.com/jjoshua2/open-problems/blob/7cdf001e3307e03445d12e03de9bc962480821b6/CERTIFIED_LOWER_BOUNDS.md#L5629",
+      "gain_total": "2603376829165329587353589/3901889102400000000000000",
+      "one_body_ground_lower": "-2713753/1000000",
+      "one_body_rank_threshold": "-279/200",
+      "rank_one_body": 1,
+      "method": "orientation-positive-pair projector"
+    },
+    {
+      "id": "Hchain/chain_2_O_R1.4_none",
+      "source_sha": "e9c58cb7f331dda7cbec8119559f5a449a1b4a91",
+      "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "N": 2,
+      "spins": [
+        1,
+        1
+      ],
+      "basis": "none",
+      "R": "7/5",
+      "Za": 1,
+      "Zb": 1,
+      "lower_total": "-1435569536961/1000000000000",
+      "lower_per_electron": "-1435569536961/2000000000000",
+      "old_lower_total": "-1399559839959505499/784000000000000000",
+      "old_lower_per_electron": "-1399559839959505499/1568000000000000000",
+      "old_source": "https://github.com/jjoshua2/open-problems/blob/7cdf001e3307e03445d12e03de9bc962480821b6/CERTIFIED_LOWER_BOUNDS.md#L5627",
+      "gain_total": "274073322982081499/784000000000000000",
+      "one_body_ground_lower": "-12842693/10000000",
+      "one_body_rank_threshold": "-123/200",
+      "rank_one_body": 1,
+      "method": "orientation-positive-pair projector"
+    },
+    {
+      "id": "Hchain/chain_2_O_R10_none",
+      "source_sha": "dafe8d464b069e7c3624cac6dd84a3ca989df737",
+      "source_commit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "N": 2,
+      "spins": [
+        1,
+        1
+      ],
+      "basis": "none",
+      "R": "10",
+      "Za": 1,
+      "Zb": 1,
+      "lower_total": "-1017452070053/1000000000000",
+      "lower_per_electron": "-1017452070053/2000000000000",
+      "old_lower_total": "-119046737583790278961/100000000000000000000",
+      "old_lower_per_electron": "-119046737583790278961/200000000000000000000",
+      "old_source": "https://github.com/jjoshua2/open-problems/blob/7cdf001e3307e03445d12e03de9bc962480821b6/CERTIFIED_LOWER_BOUNDS.md#L5628",
+      "gain_total": "17301530578490278961/100000000000000000000",
+      "one_body_ground_lower": "-60059/100000",
+      "one_body_rank_threshold": "-3/10",
+      "rank_one_body": 2,
+      "method": "rank4 parity positive-pair projector"
+    }
+  ]
+}
