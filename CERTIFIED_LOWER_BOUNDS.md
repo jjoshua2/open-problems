@@ -8398,3 +8398,13 @@ Actual tV/square_64_P_32_1 periodic8×8 fixed32 spinless V=t=1, official source 
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | tV/square_64_P_32_1 | -1216548933174571772731/2400000000000000000000 t/site | -1216548933174571772731/37500000000000000000 | TV-V1-FOURIER-JOINT-WEIGHTED | ready; full independent exact signed local joint Fourier lower |
+
+## Edge-centered honeycomb weighted six-hub 19-spin cover (December 27)
+
+Actual edge-centered honeycomb periodic L4/L6/L8 N80/180/320. Source raw pins/live all four including L2 verified in peer and source receipt. Current strongest 5-hub tree exact prior−8946751059/18788162500/site. Distinct 6-hub double-extended star 19 spins/18 incidence bonds, complete fixed Mz1/2 Marshall graph and symmetry quotient, uniform control nonwin, transferred weights near material gate; bounded10 projected-gradient steps and frozen integer weights[1780,1716,1361,955,866,492,822,469]. Exact full92378 rows,18664 orbits, independent union-find369512 permutation maps,875160 flips/1662804 diagonals. Raw positive row min−5001832550/175272, /60000 yields physical **−100036651/210326400 J/site**, gain22330869918701/39516465812400000 (~.000565103) > prereg .0005. Independent all ordered embeddings48L² twice original cover, exact bond incidences and multiplicity72000 for original, L4/6/8 original384/864/1536; L2 aliases all192 ordered and explicitly excluded. Nominal lower2σ gaps .010895746459/.010775746459/.010815746459 respectively. No physical phase/TDL, actual gap or MC agreement. [Independent FULL PASS](research/certified-ECH-19spin-six-hub-weighted-cover/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/edge-centered-honeycomb-4x4_80_P | -100036651/210326400 J/site | -100036651/657270 | ECH-SIX-HUB-WEIGHTED-COVER | ready; independently verified full finite weighted positive-row lower |
+| Heisenberg/edge-centered-honeycomb-6x6_180_P | -100036651/210326400 J/site | -100036651/292120 | ECH-SIX-HUB-WEIGHTED-COVER | ready; independently verified full finite weighted positive-row lower |
+| Heisenberg/edge-centered-honeycomb-8x8_320_P | -100036651/210326400 J/site | -200073302/328635 | ECH-SIX-HUB-WEIGHTED-COVER | ready; independently verified full finite weighted positive-row lower |

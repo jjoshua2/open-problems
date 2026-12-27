@@ -93,3 +93,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## SC14 rs2 high-momentum diagnostic expands to complete M5 spin exclusion (December 27)
 
 [Independent FULL PASS](research/certified-SC14-rs2-M5-even-spin-exclusion/independent/INDEPENDENT.md): sparse packed signed Schur streaming enabled all25 cubic reps, including P0 dim1728; exact full-K18 and higher continuum guard, combined prior odd bound. Ground S≤4, S≥5 separation≥.005 Ha total. Primary high |P|²≥16 passed before broader stretch; dense/memory proposal nonwins, independent alternate displacement construction all rep minima and row census. Distinct from true S0/P0 determination, illustrates sparse child streaming as transferable tool for unresolved spin-sector constraints without physical truncation.
+
+## Six-hub edge-centered honeycomb cover: held-out large finite energy transfer (December 27)
+
+[Independent FULL PASS](research/certified-ECH-19spin-six-hub-weighted-cover/independent/INDEPENDENT_AUDIT.md): new 19-spin double-extended star weighted positive row proof improves three actual N80/180/320 lattices by .000565103 J/site over 5-hub, above material .0005 target. Uniform fails, transferred prior weights near gate, 10 bounded gradient steps yield fixed exact weight vector. Independent complete 92378-row quotient and alternate ordered embedding cover; L2 all alias, not eligible. Nominal energy bands still stronger; no TDL extrapolation or phase claim.

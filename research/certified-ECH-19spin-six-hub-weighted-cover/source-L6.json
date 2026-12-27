@@ -1,0 +1,37 @@
+{
+  "model": "Heisenberg",
+  "lattice": "edge-centered-honeycomb-6x6",
+  "n_sites": 180,
+  "boundary": "P",
+  "params": {},
+  "cluster": "rhombic torus of 6 x 6 five-site primitive cells of the edge-centered honeycomb lattice (the honeycomb lattice with one more site on every bond: two threefold hub sites and three twofold edge sites per cell, Eq. (1)), edge vectors 6 a1 and 6 a2. Defined by arXiv:2610.21580, Sec. II: 'The primitive vectors have equal length and enclose an angle of 120 degrees. A periodic L x L cluster contains N = 5L^2 sites and Nb = 6L^2 bonds'",
+  "instance_id": "Heisenberg/edge-centered-honeycomb-6x6_180_P",
+  "rows": [
+    {
+      "energy": -334.5624,
+      "sigma": 0.0648,
+      "energy_variance": null,
+      "dof": 180,
+      "einf": 0,
+      "v_score": null,
+      "method": "SSE QMC",
+      "ansatz": null,
+      "method_detail": "βJ = 2L², preliminary run (32 bins of 500 sweeps)",
+      "method_as_published": "SSE QMC, βJ = 2L², preliminary run (32 bins of 500 sweeps)",
+      "family": "other",
+      "bound_type": "exact",
+      "bound_type_reason": "sign-problem-free SSE QMC (Sec. II: 'a Marshall sign rotation renders all local matrix elements nonnegative, so that SSE operator strings carry positive weights') at betaJ = 2L^2, which the source chose to approach the ground state: 'for L >= 4, the energy changes only slightly between the two largest ratios' of betaJ/L^2 (Sec. III C, Fig. 3(a)); exact within its error bar (RULES.md 4). Table I is labelled a preliminary run; the main runs (L = 4 to 16, same betaJ) are shown only in Fig. 3(b) (assigned during source reading)",
+      "reference": "He, Zhao, Di, Zhang, Wu & Li, Flat-band ferrimagnetism in the edge-centered honeycomb antiferromagnet: From harmonic flat magnon to broad continuum, arXiv:2610.21580 (2026)",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-12-15",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-12-15",
+        "method": "source text of arXiv:2610.21580 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; the qmbl-watch daily reader and the weekly review grouping (2026-12-15), then a reading of the cited passage, the Hamiltonian, boundary and cluster (or geometry, basis and charge) in the paper's text (2026-12-15)",
+        "reported_as": "−0.46467(9)",
+        "note": "Table I (p. 6), row L = 6, column E/(NJ); sources/2610.21580.txt line 505; version read: arXiv v1 text (sources/2610.21580.txt), the only version; arXiv lists no journal reference (2026-12-15) | Sec. II, Eq. (4): H_H = J sum_<ij> S_i.S_j, J > 0, S = 1/2, 'Both sums run over the six nearest-neighbor bonds per unit cell, and J sets the energy scale. Same-sublattice exchange, anisotropy, Dzyaloshinskii-Moriya interactions, interlayer coupling, and external fields are absent' (spin operators, J = 1); Table I prints E/(NJ), the energy per site; Sec. III D prints the L = 2 total E0/J",
+        "secondary_of": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "official": [
+    {
+      "L": 2,
+      "N": 20,
+      "path": "data/Heisenberg/edge-centered-honeycomb-2x2_20_P.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "28392b9b6f21a16f6f405d88c76b4da23dcb4e5e",
+      "rows": [
+        {
+          "method": "ED",
+          "energy": -37.3246,
+          "sigma": null
+        }
+      ]
+    },
+    {
+      "L": 4,
+      "N": 80,
+      "path": "data/Heisenberg/edge-centered-honeycomb-4x4_80_P.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "fd8eecd5fc6cb8130ea349bfce3172316e6e1223",
+      "rows": [
+        {
+          "method": "SSE QMC",
+          "energy": -148.5792,
+          "sigma": 0.0672
+        }
+      ]
+    },
+    {
+      "L": 6,
+      "N": 180,
+      "path": "data/Heisenberg/edge-centered-honeycomb-6x6_180_P.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "22c781ab0ef64923bcc665586669fa66e63b7109",
+      "rows": [
+        {
+          "method": "SSE QMC",
+          "energy": -334.5624,
+          "sigma": 0.0648
+        }
+      ]
+    },
+    {
+      "L": 8,
+      "N": 320,
+      "path": "data/Heisenberg/edge-centered-honeycomb-8x8_320_P.json",
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "fa4caacebe65fc3dd3536555eaefab9d02b82e50",
+      "rows": [
+        {
+          "method": "SSE QMC",
+          "energy": -594.7776,
+          "sigma": 0.0896
+        }
+      ]
+    }
+  ],
+  "active": {
+    "sha": "910cfc06a5dde2b3fed74bf582db2b86562aefaa",
+    "rows": [
+      "Heisenberg/edge-centered-honeycomb-2x2_20_P,-1733559701/3715638600,-3467119402/92890965,-0.4665576735584564,-37.32461388467652,80,ECH-EXACT-SPIN-COLLATZ,ready; independently audited full-space finite spin-sector bracket,Actual finite edge-centered honeycomb spin-sector and hub-star lower certificates,7667,1,82b76f62c493ca9af757e772bafbb2a1cc86036c,https://github.com/jjoshua2/open-problems/blob/e05268a89ce216d0d74b29160384e57b44454c3a/CERTIFIED_LOWER_BOUNDS.md#L7667",
+      "Heisenberg/edge-centered-honeycomb-4x4_80_P,-8946751059/18788162500,-143148016944/939408125,-0.4761908493712464,-152.38107179879884,320,ECH-WEIGHTED-HUB-TREE,ready; strict independently audited finite weighted positive-row cover lower,Actual finite edge-centered honeycomb weighted hub-tree lower improvements,7719,2,82b76f62c493ca9af757e772bafbb2a1cc86036c,https://github.com/jjoshua2/open-problems/blob/e05268a89ce216d0d74b29160384e57b44454c3a/CERTIFIED_LOWER_BOUNDS.md#L7719",
+      "Heisenberg/edge-centered-honeycomb-6x6_180_P,-8946751059/18788162500,-322083038124/939408125,-0.4761908493712464,-342.8574115472974,720,ECH-WEIGHTED-HUB-TREE,ready; strict independently audited finite weighted positive-row cover lower,Actual finite edge-centered honeycomb weighted hub-tree lower improvements,7720,2,82b76f62c493ca9af757e772bafbb2a1cc86036c,https://github.com/jjoshua2/open-problems/blob/e05268a89ce216d0d74b29160384e57b44454c3a/CERTIFIED_LOWER_BOUNDS.md#L7720",
+      "Heisenberg/edge-centered-honeycomb-8x8_320_P,-8946751059/18788162500,-572592067776/939408125,-0.4761908493712464,-609.5242871951954,1280,ECH-WEIGHTED-HUB-TREE,ready; strict independently audited finite weighted positive-row cover lower,Actual finite edge-centered honeycomb weighted hub-tree lower improvements,7721,2,82b76f62c493ca9af757e772bafbb2a1cc86036c,https://github.com/jjoshua2/open-problems/blob/e05268a89ce216d0d74b29160384e57b44454c3a/CERTIFIED_LOWER_BOUNDS.md#L7721"
+    ]
+  },
+  "priorAuthor": "8f94d68e7075cec9df64317c910ed16ec27f644c",
+  "priorPeer": "cff3e2228f5661e07966a8d4ba050260e3b8a4ee"
+}

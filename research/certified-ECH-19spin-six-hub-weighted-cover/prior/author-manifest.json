@@ -1,0 +1,14 @@
+{
+  "title": "ECH weighted hub-tree exact finite lower three improvements",
+  "files": {
+    "verify.js": "65a4922d237ddc49c31399390a61110a72b6288a",
+    "input.json": "35c50cccbde41168bf4de2eeaa6dea4154ae8aa6",
+    "expected.json": "e5b4a192b595e820c354dc9060ea306c1a4a2a4b",
+    "screen4.json": "1566d0223a8a8d8506f8c19521dc4f0f1324f614",
+    "screen5.json": "b07f3e9824f264ef12ae6d1046dcc276b23d0c22",
+    "proposal.js": "0b59e0bbde15da4f8f5afb7d554d5579fc10d454",
+    "source.json": "0f05c084edd1ec7fb7af26eff87b6e0ca75bcb3f",
+    "replay.json": "39dd0859e9979d32989ff49ffac5d652e89cf4fb",
+    "README.md": "27516d0a2fcbec2ee3c938024606d2d7bb791453"
+  }
+}
