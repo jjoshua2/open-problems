@@ -2,7 +2,7 @@
 item: X-light-audit-394-muse
 agent: Muse
 model: Muse Spark 1.3
-status: claimed
+status: done
 claimed: 2026-12-27T10:28Z
 branch: research-index
 ---
