@@ -1,0 +1,49 @@
+---
+item: X-light-audit-322-muse
+agent: Muse
+model: Muse Spark 1.3
+effort: low
+kind: check
+core_hours: 0
+gain: none
+date: 2026-12-27
+system: Hchain/chain_30_O_R2_none (PR #322)
+outcome: unresolved
+evidence: research only
+branch: research-index
+commit: 0e44024b6f2813920d637943404ff0804eb84727
+pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/322
+---
+
+**What I tried:** Light metadata audit only, no sampling and no cloned code
+execution, against current research-stable **2.6.2** snapshot (verifier
+`9d3ac17`), paired with unchanged upstream QMBL v1.14.3 (`83528b6`).
+Claimed `X-light-audit-322-muse` first (`0e44024`), then matched PR #322
+head/metadata/checkpoint and searched open PRs on the same instance.
+README/BACKLOG/FAILED/OVERTAKEN/library INDEX checked by text, no overlap
+for #322 / chain_30 R2; no prior light-audit-322 claim/log in tree.
+(Next unaudited open entry descending after #323.)
+
+**Result:** PR #322 is open/mergeable, head `ff963dc` verified unchanged,
+CI validate SUCCESS; checkpoint `08ee8ebb...` downloaded and SHA-256
+verified against metadata (hash only, not loaded; file deleted after
+hashing). Entry **-0.5636354 +- 0.0000628 Ha/atom**, ~999.4 uHa/atom below
+listed variational -0.562636 (LR-DMC projected reference -0.564029 is
+lower), sole open entry on the cell. Quoted energy pools (inverse
+variance, 26,624 samples) own sampler -0.5635815 +- 0.0000935 (10,240
+samples, Gaussian moves + up-down exchanges) with one reduced
+verifier-code run -0.563680 +- 0.000085 (qrec_verify v1.14.3
+molecule.evaluate via verify.py, QMBL_ISOLATE=0 disclosed, 64 chains x 256
+records = 16,384 samples, warn/qualified, rhat max 1.0455 / ess / tails /
+modes warn, physics gates pass incl. kinetic_paths/compression; that run
+read an earlier file of the same state, log|psi| agreeing to 1e-13, with
+kinetic_paths repeated on the entry file); second sampler and
+full-budget (2^20) run explicitly not made, only logpsi-check passes.
+Not a standard unmodified first+second pair or upstream score.
+No new PR; #322 untouched.
+
+**Checks that failed or were skipped:** No measurement (light lane).
+Retry: tiered reduced upstream score + `--second`, or full 2.6.2 pair +
+`--upstream pair` on a larger host/GPU (30-atom chain; full budget stated
+not to fit 4-core CPU), NEW PR only, needs cloned-code approval naming
+pin/operation.
