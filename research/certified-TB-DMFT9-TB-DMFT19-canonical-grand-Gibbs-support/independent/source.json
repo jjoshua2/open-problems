@@ -1,0 +1,149 @@
+{
+  "author": "fc71933d8f99935d642cdc4c379db3fe3fa84f94",
+  "source": {
+    "priorAuthor": "d71980d001a725ae0ab4466ca88d5cac43b9d543",
+    "priorPeer": "70aa031cd1d322b5cb51c45616293d63d0ec2d53",
+    "priorRegistry": "580476f7339dab6150bf6fac2d82617abd336d5d",
+    "rankRows": "f142ff4229c3f80406565b0ff5c7b514e31c93ae",
+    "freshMetadata": [
+      {
+        "id": "TB-DMFT_9",
+        "path": "data/Impurity/TB-DMFT_9.json",
+        "pin": "f8b901bf6fcdaeb8e4757c2bdd97243d41f992c2",
+        "live": "f8b901bf6fcdaeb8e4757c2bdd97243d41f992c2",
+        "equal": true
+      },
+      {
+        "id": "TB-DMFT_19",
+        "path": "data/Impurity/TB-DMFT_19.json",
+        "pin": "2a186b79dc8a9d4bf219ff6123c36dd14149c750",
+        "live": "2a186b79dc8a9d4bf219ff6123c36dd14149c750",
+        "equal": true
+      }
+    ],
+    "inheritedRawHDF": [
+      {
+        "id": "TB-DMFT_9",
+        "path": "data/Impurity/TB-DMFT_9.json",
+        "pin": "f8b901bf6fcdaeb8e4757c2bdd97243d41f992c2",
+        "live": "f8b901bf6fcdaeb8e4757c2bdd97243d41f992c2",
+        "equal": true,
+        "len": 74436
+      },
+      {
+        "id": "TB-DMFT_9",
+        "path": "vendor/varbench/Impurity/HamParams/TB-DMFT_9.h5",
+        "pin": "6e739253ba79cd73e4a9e7d49056d23d4fe4d83f",
+        "live": "6e739253ba79cd73e4a9e7d49056d23d4fe4d83f",
+        "equal": true,
+        "len": 367509
+      },
+      {
+        "id": "TB-DMFT_19",
+        "path": "data/Impurity/TB-DMFT_19.json",
+        "pin": "2a186b79dc8a9d4bf219ff6123c36dd14149c750",
+        "live": "2a186b79dc8a9d4bf219ff6123c36dd14149c750",
+        "equal": true,
+        "len": 74526
+      },
+      {
+        "id": "TB-DMFT_19",
+        "path": "vendor/varbench/Impurity/HamParams/TB-DMFT_19.h5",
+        "pin": "35e82a35b607e9630926dc07e8d9d70ec9b6779a",
+        "live": "35e82a35b607e9630926dc07e8d9d70ec9b6779a",
+        "equal": true,
+        "len": 723078
+      }
+    ],
+    "Ts": [
+      "1000000000",
+      "2000000000",
+      "5000000000",
+      "10000000000",
+      "15000000000",
+      "20000000000",
+      "25000000000",
+      "30000000000",
+      "40000000000",
+      "50000000000",
+      "75000000000",
+      "100000000000"
+    ],
+    "grandWindows": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "-20000000000",
+        "20000000000"
+      ]
+    ],
+    "gate": "both actual canonical and grand support P>=.99 continuous T at least .005/.01 eV, uniform nonzero mu .02 if shifted gap positive; compare same target common shift, naive dimension and rank trace"
+  },
+  "priorPeerRows": "9516a14c9f95fc80c3b14da8cf54e74e201791c3",
+  "freshOfficialAndRaw": [
+    {
+      "id": "TB-DMFT_9",
+      "path": "data/Impurity/TB-DMFT_9.json",
+      "pin": "f8b901bf6fcdaeb8e4757c2bdd97243d41f992c2",
+      "live": "f8b901bf6fcdaeb8e4757c2bdd97243d41f992c2",
+      "equal": true,
+      "len": 74436
+    },
+    {
+      "id": "TB-DMFT_9",
+      "path": "vendor/varbench/Impurity/HamParams/TB-DMFT_9.h5",
+      "pin": "6e739253ba79cd73e4a9e7d49056d23d4fe4d83f",
+      "live": "6e739253ba79cd73e4a9e7d49056d23d4fe4d83f",
+      "equal": true,
+      "len": 367509
+    },
+    {
+      "id": "TB-DMFT_19",
+      "path": "data/Impurity/TB-DMFT_19.json",
+      "pin": "2a186b79dc8a9d4bf219ff6123c36dd14149c750",
+      "live": "2a186b79dc8a9d4bf219ff6123c36dd14149c750",
+      "equal": true,
+      "len": 74526
+    },
+    {
+      "id": "TB-DMFT_19",
+      "path": "vendor/varbench/Impurity/HamParams/TB-DMFT_19.h5",
+      "pin": "35e82a35b607e9630926dc07e8d9d70ec9b6779a",
+      "live": "35e82a35b607e9630926dc07e8d9d70ec9b6779a",
+      "equal": true,
+      "len": 723078
+    }
+  ],
+  "verifiedFreshRawHash": [
+    {
+      "sha": "6e739253ba79cd73e4a9e7d49056d23d4fe4d83f",
+      "length": 271112
+    },
+    {
+      "sha": "35e82a35b607e9630926dc07e8d9d70ec9b6779a",
+      "length": 533416
+    }
+  ],
+  "registeredRows": "f142ff4229c3f80406565b0ff5c7b514e31c93ae",
+  "priorWitnessRanks": [
+    [
+      7,
+      6,
+      6,
+      7,
+      6,
+      6
+    ],
+    [
+      13,
+      13,
+      13,
+      13,
+      13,
+      13
+    ]
+  ],
+  "priorUpperPeer": "4f035b97c81ec55c4b4a1520fe032dc0aaff3ef3"
+}

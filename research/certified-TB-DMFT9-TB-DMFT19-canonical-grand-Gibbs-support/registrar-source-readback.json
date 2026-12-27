@@ -1,0 +1,23 @@
+{
+  "officialPinned": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "pinLiveEqual": [
+    [
+      "data/Impurity/TB-DMFT_9.json",
+      "f8b901bf6fcdaeb8e4757c2bdd97243d41f992c2"
+    ],
+    [
+      "vendor/varbench/Impurity/HamParams/TB-DMFT_9.h5",
+      "6e739253ba79cd73e4a9e7d49056d23d4fe4d83f"
+    ],
+    [
+      "data/Impurity/TB-DMFT_19.json",
+      "2a186b79dc8a9d4bf219ff6123c36dd14149c750"
+    ],
+    [
+      "vendor/varbench/Impurity/HamParams/TB-DMFT_19.h5",
+      "35e82a35b607e9630926dc07e8d9d70ec9b6779a"
+    ]
+  ],
+  "priorRankArchive": "research/certified-TB-DMFT9-TB-DMFT19-noSOC-charge-Mz-support",
+  "registryBase": "8d788cad91424ee3109da5db622ec0755c33b08e"
+}

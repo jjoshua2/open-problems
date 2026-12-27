@@ -1,0 +1,9 @@
+{
+  "title": "TB9/TB19 global charge-Mz thermal trace DP",
+  "files": {
+    "source.json": "653e8dc8778a7167b5078546b0ebe71336f46dfe",
+    "verify.js": "7d48509d5aa73b2c5cb6bc4579fcf99bc6be828c",
+    "rows.json": "4796eb2be7bfa8a3e0025c01dcd72db468584877",
+    "README.md": "db54c6954e2ff5a52947da3a9e4ae68051cb3f10"
+  }
+}
