@@ -1,0 +1,21 @@
+{
+  "title": "Honeycomb J1J2 L7 fixed gauge small-torus ceiling",
+  "status": "author exact method obstruction pending independent",
+  "files": {
+    "README.md": "499af2de324866cf8c09e20550440eba47e8beeb",
+    "verify.js": "34880d9f5816d4aa9451aa248859f71dfe10a479",
+    "proposal.js": "e15b89d9bf767ade4b84f27e7ece96b9e35d8448",
+    "source.json": "cc8eab43e35b1dc5c603440a4a4b6f912e07e979",
+    "rows.json": "71ee352abb032dd90c333f99fd4ea4d1568b381c",
+    "local.json": "ebb1a2589dba1c538fd853c861f35a7373e772ac",
+    "q00.json": "916341a8407e16cd4925f6a66f24e7c5918960b5",
+    "q01.json": "23e730580f263551f7c3ec9cc3a0371e34572fbf",
+    "q02.json": "22d709acf1cf1af3b3d77c721fbe6794a86067b4",
+    "q03.json": "db894f0ff03aa2bac27995a4320b004ab498dc53",
+    "q04.json": "1005303c9a52bd82a766ae3e825c728f33be46ef",
+    "q05.json": "e954732ecd442bbfbe5fc494b16402b9a8d7f401",
+    "q06.json": "5dcc5eec89abb7e2e97187855957981ba5b03cdb",
+    "q07.json": "71c3833e6d4e3496db923c16030f5c53562899d1",
+    "q08.json": "f5228d4183e0b8df63fc1cc9e28c23f9424720ac"
+  }
+}
