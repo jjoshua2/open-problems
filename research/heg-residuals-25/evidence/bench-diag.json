@@ -1,0 +1,22 @@
+{
+  "39": {
+    "default": {
+      "repetitions": 25,
+      "median_cpu_ms": 3.3507269999999423
+    },
+    "optional": {
+      "repetitions": 5,
+      "median_cpu_ms": 305.1533019999999
+    }
+  },
+  "51": {
+    "default": {
+      "repetitions": 25,
+      "median_cpu_ms": 3.0009090000002736
+    },
+    "optional": {
+      "repetitions": 5,
+      "median_cpu_ms": 311.1838819999999
+    }
+  }
+}

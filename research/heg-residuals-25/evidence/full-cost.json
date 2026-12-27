@@ -1,0 +1,7 @@
+{
+  "units": "CPU ms per 64 configurations",
+  "parent": 13.999962999999948,
+  "direct": 15.593548499999832,
+  "max_log_error": 1.7763568394002505e-15,
+  "harmonics": 14.902441125000054
+}

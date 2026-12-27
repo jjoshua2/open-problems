@@ -8,9 +8,14 @@ d = Path(sys.argv[1]).resolve()
 inst=json.loads((d/"qmbl.json").read_text())
 seed = int(sys.argv[1])*10000+250
 module = d/"state.py"
-if len(sys.argv)>2:
+if sys.argv[2:] == ["harmonics"] and d.name=="39":
+    module = Path("harmonics.py").resolve()
+    seed = 390257
+elif sys.argv[2:] == ["candidate"] and d.name=="39":
     module = Path("candidate.py").resolve()
     seed = 390255
+elif sys.argv[2:]:
+    raise ValueError("For the 2D candidate use 39 candidate or 39 harmonics")
 state = EX.load_state("jax:"+str(module)+":build",str(d/"params.npz"),inst)
 try:
     card = C.evaluate(inst,state.model,state.variables,seed=seed,chunk=4,min_samples=256,n_chains=16,
