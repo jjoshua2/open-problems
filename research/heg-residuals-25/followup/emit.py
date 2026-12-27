@@ -27,9 +27,10 @@ def compile_terms(model):
     return float(const),weights.tolist(),tri,scale
 
 
-def emit(name, target):
+def emit(name, target, model=None):
     base = Path('harmonics.py').read_text().split('# Fixed-node experiment')[0]
-    model = json.loads(Path('followup/models.json').read_text())['models'][name]
+    if model is None:
+        model = json.loads(Path('followup/models.json').read_text())['models'][name]
     constant, w, tri, scale = compile_terms(model)
     rows = ',\n    '.join(map(str,w))
     triples = ',\n    '.join(map(str,tri))

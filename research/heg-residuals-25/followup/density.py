@@ -77,19 +77,25 @@ def evaluate(seed):
     print(seed,out['shifts']['total']['gradient_cost']['delta'],flush=True)
 
 
-def check(pr,full):
+def check(pr,full,*,adapted=False):
     import jax
     jax.config.update('jax_enable_x64',True)
     from qrec_verify import continuum as C, external as EX, molecule as M
     inst,spec,factor = setup(pr)
     cell = C.cell_from_instance(inst)
     module = {38:'square30',50:'radial60'}[pr]
+    seeds = GROUPS[pr]
+    if adapted:
+        assert full
+        spec = json.loads((ROOT/f'adapt-{pr}.json').read_text())['models']['full']
+        module = {38:'adapt30',50:'adapt60'}[pr]
+        seeds = tuple(s+10 for s in seeds)
     source = ROOT/(module+'.py') if full else Path(f'{pr}/state.py')
     params = Path(f'{pr}/params.npz')
     def data(seed):
         with np.load(f'{pr}/{seed}.npz') as z:
             return [C.spread_pick(z[name].reshape(64,1536,-1),128) for name in ('x','sign','logabs','t','g')]
-    x,sign,la,t,g = map(np.concatenate,zip(*(data(s) for s in GROUPS[pr])))
+    x,sign,la,t,g = map(np.concatenate,zip(*(data(s) for s in seeds)))
     sign,la,t = sign.ravel(),la.ravel(),t.ravel()
     if full:
         for ix,u,du,lu in tilt(pr,x,spec,factor):
@@ -97,7 +103,7 @@ def check(pr,full):
             t[ix] -= .5*lu+np.sum((g[ix]+.5*du)*du,axis=1)
             g[ix] += du
     chunk = 8
-    record = dict(instance=inst['instance_id'],seeds=GROUPS[pr],positions=len(x),chunk=chunk,
+    record = dict(instance=inst['instance_id'],seeds=seeds,positions=len(x),chunk=chunk,
                   state_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),
                   params_sha256=hashlib.sha256(params.read_bytes()).hexdigest())
     st = EX.load_state(f'jax:{source.resolve()}:build',str(params.resolve()),inst)
@@ -120,7 +126,7 @@ def check(pr,full):
             assert diff.max()<(1e-9 if method=='revrev' else 1e-5) and record[method]['grad_error']<1e-8
     finally:
         st.close()
-    save(f'density-{pr}-'+('full' if full else 'base'),record)
+    save(f'adapt-{pr}-check' if adapted else f'density-{pr}-'+('full' if full else 'base'),record)
 
 
 if __name__=='__main__':

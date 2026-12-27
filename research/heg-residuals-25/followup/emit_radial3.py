@@ -4,9 +4,11 @@ import numpy as np
 from transfer3 import MODEL,P,NAMES
 import json
 
-data = json.loads(MODEL.read_text())
+import sys
+adapted = '--adapt' in sys.argv
+data = json.loads((Path('followup/adapt-50.json') if adapted else MODEL).read_text())
 assert NAMES==data['features']
-model = data['models']['both']
+model = data['models']['full' if adapted else 'both']
 a,b,*coef = model['coef']
 mu = model['center']
 src = Path('followup/cubic.py').read_text()
@@ -48,4 +50,8 @@ src = src.replace('    def bisp8(pos):',f'''    # Compress all sign reflections 
         return (power*grid).sum()
 
     def bisp8(pos):''')
-Path('followup/radial3.py').write_text(src)
+if adapted:
+    src = src.replace('7_7_40','7_7_60').replace('rs=40','rs=60')
+    Path('followup/adapt60.py').write_text(src)
+else:
+    Path('followup/radial3.py').write_text(src)
