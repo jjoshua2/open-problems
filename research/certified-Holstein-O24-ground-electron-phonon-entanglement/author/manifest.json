@@ -1,0 +1,37 @@
+{
+  "kind": "O24 actual pure ground electron–phonon Schmidt entanglement",
+  "preregister": "b0e669354b56f7dc19337db84374062bf25f57ad",
+  "source": [
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "e0a95a29bea2fe513d5794ce95bbe96527ce4b23",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1,
+        "spinless": false,
+        "N_up": 2,
+        "N_dn": 2
+      }
+    },
+    {
+      "ref": "main",
+      "sha": "e0a95a29bea2fe513d5794ce95bbe96527ce4b23",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1,
+        "spinless": false,
+        "N_up": 2,
+        "N_dn": 2
+      }
+    }
+  ],
+  "code": "ea8a2e1deaf3272092ab1974c248dec12292b778",
+  "rows": "749602e1b8cf61237a29e509ed31785b498816fb",
+  "note": "9d4d5814dc30f90329fb6d3821aa9a9f62975446",
+  "upper": "3bca78bd2e9fe52f0b52372801ae1ee45a415271",
+  "upperPeer": "554fa09584328ebf16dcffd173bb27f56e475386",
+  "uniqueness": "b61bd61f10b913d4e42bd96f951f5f58c5468695",
+  "weightedDependency": "14074462052d709ebde9bea4eb6043c941fa793a"
+}

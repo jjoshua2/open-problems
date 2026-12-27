@@ -1,0 +1,36 @@
+{
+  "kind": "O60 dilute Holstein weighted directional current budget",
+  "preregister": "f6cc4161481fbb21ecad4fccdcb5b966c544b882",
+  "source": [
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "b7d9c07accedecb167efbbdb7db04c095251f6e1",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1,
+        "spinless": false,
+        "N_up": 2,
+        "N_dn": 2
+      }
+    },
+    {
+      "ref": "main",
+      "sha": "b7d9c07accedecb167efbbdb7db04c095251f6e1",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1,
+        "spinless": false,
+        "N_up": 2,
+        "N_dn": 2
+      }
+    }
+  ],
+  "code": "97ee5929b07693106b3ffcc642006f22f240df89",
+  "rows": "f193de458dfaae959d031230bcd8811fa8dcfd8f",
+  "note": "a3b435dc8efc00e286270a4cd277e5731180f5ae",
+  "priorUpper": "3bca78bd2e9fe52f0b52372801ae1ee45a415271",
+  "priorPeer": "554fa09584328ebf16dcffd173bb27f56e475386",
+  "directionalParent": "90b72c2f9d29d770488112ca92c08f184c189c20"
+}
