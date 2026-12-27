@@ -1,0 +1,14 @@
+{
+  "status": "INDEPENDENT FULL PASS fixed 5+5 only",
+  "author": "20d2e6c941b20ccf4372954404226078b40b4530",
+  "files": {
+    "README.md": "fdfefff604fee3b0961a736c5b29472ca942cf0d",
+    "alternate.js": "1ca8f377fab518420516234e4ed445ba8adb44b8",
+    "rows.json": "e3516bb5a117c0d54c58f0aa78e2df80c6c55602",
+    "raw-source-replay.js": "27a67abe1feab4389a849e87be873d004eb47e6e",
+    "raw-receipt.json": "884d6c3318bd99a1dfffbf215b6ce3bf5d5c5944",
+    "official-ed-construction.py": "24b2c8a51b2eb9643411d9bf6b49b4cdbf50119e"
+  },
+  "L": "-10.487128484703",
+  "U": "-10.487128484702"
+}

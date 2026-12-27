@@ -507,7 +507,7 @@ Actual SC14 Γ periodic cube fixed7+7, complete P K≤13 145 determinants/39 mom
 
 | Instance | Physical upper | QMBL storage total upper | Method | Comparison | Proof |
 |---|---:|---:|---|---|---|
-| HEG3D/sc_14_P_7_7_0.2 | 356313005993245/14000000000000 Ha/e | 356.313005993245 Ha total | Directed exact bare plane-wave HF | First dedicated upper; nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.2-full-continuum-Feshbach-lower/independent/README.md) |
+| HEG3D/sc_14_P_7_7_0.2 historical | 356313005993245/14000000000000 Ha/e | 356.313005993245 Ha total | Directed exact bare plane-wave HF | First dedicated upper; nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.2-full-continuum-Feshbach-lower/independent/README.md) |
 
 ## H2 R1.4 archival Gaussian upper reconciliation
 
@@ -592,7 +592,7 @@ Actual H₂ R=7/5 continuum opposite1+1, fixed nuclei +1/R. Heldout same HeH gre
 
 | Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
 |---|---:|---:|---|---|---|
-| HEG3D/sc_14_P_7_7_0.1 | 1496620532959661/14000000000000 Ha/e | 1496620532959661/1000000000000 Ha total | Exact 8333 determinant complete sphere signed continuum Rayleigh | Strict material, both gates narrow; CCSDT nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-complete-K12-CID-upper/independent/README.md) |
+| HEG3D/sc_14_P_7_7_0.1 historical | 1496620532959661/14000000000000 Ha/e | 1496620532959661/1000000000000 Ha total | Exact 8333 determinant complete sphere signed continuum Rayleigh | Strict material, both gates narrow; CCSDT nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-complete-K12-CID-upper/independent/README.md) |
 
 ## Heisenberg square16 P exact positive Marshall calibration
 
@@ -604,5 +604,23 @@ Actual H₂ R=7/5 continuum opposite1+1, fixed nuclei +1/R. Heldout same HeH gre
 
 | Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
 |---|---:|---:|---|---|---|
-| HEG3D/sc_14_P_7_7_0.3 | 150359892059073/14000000000000 Ha/e | 150.359892059073 Ha total | Explicit closed-shell plane-wave HF K12 direct Ewald Rayleigh, independent directed exact arithmetic | First dedicated U; nominal VMC stronger, no record | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.3-rs0.4-density-scalar-Schur/independent/README.md) |
-| HEG3D/sc_14_P_7_7_0.4 | 80076627068125/14000000000000 Ha/e | 80.076627068125 Ha total | Explicit closed-shell plane-wave HF K12 direct Ewald Rayleigh, independent directed exact arithmetic | First dedicated U; nominal VMC stronger, no record | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.3-rs0.4-density-scalar-Schur/independent/README.md) |
+| HEG3D/sc_14_P_7_7_0.3 historical | 150359892059073/14000000000000 Ha/e | 150.359892059073 Ha total | Explicit closed-shell plane-wave HF K12 direct Ewald Rayleigh, independent directed exact arithmetic | First dedicated U; nominal VMC stronger, no record | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.3-rs0.4-density-scalar-Schur/independent/README.md) |
+| HEG3D/sc_14_P_7_7_0.4 historical | 80076627068125/14000000000000 Ha/e | 80.076627068125 Ha total | Explicit closed-shell plane-wave HF K12 direct Ewald Rayleigh, independent directed exact arithmetic | First dedicated U; nominal VMC stronger, no record | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.3-rs0.4-density-scalar-Schur/independent/README.md) |
+
+## Recovered historical SC14 five density continuum CID exact upper states (#44)
+
+Original Dec23 complete rank-two 8645 support archived in cd961a412b0406faf655975f13634465ac720e96, previously reported upstream issue #44 (not a new submission, record or optimized state). Two independent old replays match all five integer N/K/X and tight directed Ewald intervals; new .3/.4 reconstruction gives same displayed intervals, no preferred replacement or material improvement. Earlier dedicated rows above retained as historical.
+
+| Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
+|---|---:|---:|---|---|---|
+| HEG3D/sc_14_P_7_7_0.1 | 1496620532951029/14000000000000 Ha/e | 1496.620532951029 Ha total | Original explicit 8645 determinant continuum CID, independently re-certified tight directed Ewald | Recovered stronger historical upper #44; previous dedicated U retains history, no new state/record | [Independent](research/certified-HEG3D-SC14-historical-five-CID-reconciliation/independent/README.md) |
+| HEG3D/sc_14_P_7_7_0.2 | 71138016808167/2800000000000 Ha/e | 355.690084040835 Ha total | Original explicit 8645 determinant continuum CID, independently re-certified tight directed Ewald | Recovered stronger historical upper #44; previous dedicated U retains history, no new state/record | [Independent](research/certified-HEG3D-SC14-historical-five-CID-reconciliation/independent/README.md) |
+| HEG3D/sc_14_P_7_7_0.3 | 149758452353337/14000000000000 Ha/e | 149.758452353337 Ha total | Original explicit 8645 determinant continuum CID, independently re-certified tight directed Ewald | Recovered stronger historical upper #44; previous dedicated U retains history, no new state/record | [Independent](research/certified-HEG3D-SC14-historical-five-CID-reconciliation/independent/README.md) |
+| HEG3D/sc_14_P_7_7_0.4 | 39748138600567/7000000000000 Ha/e | 79.496277201134 Ha total | Original explicit 8645 determinant continuum CID, independently re-certified tight directed Ewald | Recovered stronger historical upper #44; previous dedicated U retains history, no new state/record | [Independent](research/certified-HEG3D-SC14-historical-five-CID-reconciliation/independent/README.md) |
+| HEG3D/sc_14_P_7_7_0.6 | 3104873512221/1400000000000 Ha/e | 31.048735122210 Ha total | Original explicit 8645 determinant continuum CID, independently re-certified tight directed Ewald | Recovered stronger historical upper #44; first dedicated recovered row, no new state/record | [Independent](research/certified-HEG3D-SC14-historical-five-CID-reconciliation/independent/README.md) |
+
+## SB-IMP_9 actual fixed 5+5 exact-reference calibration upper
+
+| Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
+|---|---:|---:|---|---|---|
+| Impurity/SB-IMP_9 | -5243564242351/500000000000 total | -10.487128484702 total | Explicit inverse exact bath unitary and alternating chain sign gauge 63504-state fixed5+5 positive integer Rayleigh | First dedicated known ED calibration, upper valid in stated 5+5 and variationally also all Fock; fixed-sector lower separately, old all-Fock lower unchanged, no grand ground identification | [Independent FULL PASS](research/certified-SB-IMP9-fixed-5plus5-exact-calibration/independent/README.md) |

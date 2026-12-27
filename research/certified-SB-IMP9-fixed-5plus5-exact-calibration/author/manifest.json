@@ -1,0 +1,20 @@
+{
+  "title": "SB-IMP_9 exact fixed-rank chain Collatz",
+  "files": {
+    "source.json": "69ec804545b8c93f5f432f7218f5f7d3dd3a2bb0",
+    "verify.js": "5db772080a2ffde46752b15af6eedc6f2b0066b0",
+    "rows.json": "49f11534758cc35b16786aad1ce544c7e01f3524",
+    "q00.json": "751d44a62e447963831d783430594947aa6c8b88",
+    "q01.json": "2dae80705f519c69afac4797c5d90b376e0fbb72",
+    "q02.json": "11e8d7a0817ce77db2b7a51e45fbb7037f342fae",
+    "q03.json": "5473ea713e9fb4bac0df23656fad3ddeae46b9a7",
+    "q04.json": "f8f6b0e7cdadb2b4cc82d949fea15db169734684",
+    "q05.json": "67e247dd83869ddd2ad63853c0c04e3f3cd28195",
+    "q06.json": "ee263cf1fb6562f5b366f42bce67c4d75202bc9b",
+    "q07.json": "295ada4c9dca56ee70ee7b3524a404d39716bebf",
+    "q08.json": "373ce2eadd3866aeaaee34adef03ded2f1bc61e1",
+    "q09.json": "e01ae36cc77aed1ec9de61b3de5b97eb2b1f85f9",
+    "q10.json": "2fcc0922076a381ae315b242331a4c65f25c7951",
+    "README.md": "fa3e4a13e555f3b023d5371f4a4a9e521b7c5c72"
+  }
+}

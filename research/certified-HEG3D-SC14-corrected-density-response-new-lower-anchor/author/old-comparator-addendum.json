@@ -1,0 +1,72 @@
+{
+  "author": "1a7971dc0ee5e0c3acd1305f2d9e9e0cec8e48a8",
+  "actual": "HEG3D/sc_14_P_7_7_0.2",
+  "officialSHA": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+  "previousActiveExactU": "356.313005993245",
+  "candidateExactU": "355.835010608971",
+  "gain": "0.477995384274",
+  "lower": "355.41",
+  "nominal": [
+    {
+      "method": "lmCCD",
+      "energy": 355.73400599,
+      "sigma": null,
+      "bound_type": "approximate"
+    },
+    {
+      "method": "mCCD",
+      "energy": 355.679005989,
+      "sigma": null,
+      "bound_type": "approximate"
+    },
+    {
+      "method": "CCD",
+      "energy": 355.670005989,
+      "sigma": null,
+      "bound_type": "extrapolated"
+    },
+    {
+      "method": "rmCCD",
+      "energy": 355.641005989,
+      "sigma": null,
+      "bound_type": "approximate"
+    },
+    {
+      "method": "rxmCCD",
+      "energy": 355.600005989,
+      "sigma": null,
+      "bound_type": "approximate"
+    },
+    {
+      "method": "dRPA + SOSEX",
+      "energy": 355.67800599,
+      "sigma": null,
+      "bound_type": "approximate"
+    },
+    {
+      "method": "dRPA",
+      "energy": 355.350005989,
+      "sigma": null,
+      "bound_type": "approximate"
+    },
+    {
+      "method": "dRPA + SOSEX",
+      "energy": 355.719005989,
+      "sigma": null,
+      "bound_type": "approximate"
+    },
+    {
+      "method": "dRPA",
+      "energy": 355.411005989,
+      "sigma": null,
+      "bound_type": "approximate"
+    },
+    {
+      "method": "VMC",
+      "energy": 355.75437758,
+      "sigma": 0.0096814634,
+      "bound_type": "variational"
+    }
+  ],
+  "scope": "Official nominal VMC 355.75437758 ± .0096814634 total Ha is lower; deterministic candidate does not beat it or claim statistical agreement. dRPA/CCD values not rigorous. Dedicated active register .2 listed only bare HF; no stronger compatible exact archived U found in checked upper register. .3/.4 fixed transfers are historical comparators if independently certified optimized U is stronger. No pair separation material gain."
+}
