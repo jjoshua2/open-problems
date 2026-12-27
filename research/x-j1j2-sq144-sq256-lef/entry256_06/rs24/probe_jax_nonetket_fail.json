@@ -1,0 +1,12 @@
+{
+ "instance_id": "J1J2/square_256_P_0.6",
+ "instance_sha256": "9f0382bba0c494c4cc6f329a8cfeef239a0e714141c5a937491cf81a4d56e5ea",
+ "verifier": "research-stable 2.4 (based on QMBL v1.14.3)",
+ "diagnostic_only": true,
+ "qualified": false,
+ "seed": 1,
+ "checks": [],
+ "error": "RuntimeError: state child: Traceback (most recent call last):\n  File \"/workspace/hubbard/research-index/verifier/qrec_verify/hostproc.py\", line 69, in main\n    serve_export(target, params, init, out)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/hubbard/research-index/verifier/qrec_verify/isolate.py\", line 414, in serve_export\n    native = SC.default_sampler(Hm.build(inst), inst).dtype\n                                ~~~~~~~~^^^^^^\n  File \"/workspace/hubbard/research-index/verifier/qrec_verify/hamiltonians.py\", line 521, in build\n    hi, H, g = j1j2(lx, ly, J2, axes=axes)\n               ~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/hubbard/research-index/verifier/qrec_verify/hamiltonians.py\", line 360, in j1j2\n    import netket as nk\nModuleNotFoundError: No module named 'netket'\n",
+ "pass": false,
+ "wall_s": 1.459287368983496
+}

@@ -1,0 +1,4 @@
+One research score. 'qualified' applies to the requested budget. Save the card with --out and report actual n_samples. Use pair for a full check.
+[score] J1J2/square_256_P_0.6: PT exchange J1+J2 bonds, 256 chains x 16 replicas; budget 8192 samples; cap 8.0 h; seed 1
+[score] streaming connected configurations through the NetKet kernel
+exit 143 peak_rss_kb 1852
