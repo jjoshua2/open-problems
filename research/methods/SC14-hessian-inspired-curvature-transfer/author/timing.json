@@ -1,0 +1,248 @@
+{
+  "out": [
+    {
+      "rep": 0,
+      "teacher": 235,
+      "rows": [
+        {
+          "r": 0.6,
+          "method": "diag",
+          "total": 153,
+          "step": 3,
+          "elapsed": 44,
+          "mv": 6,
+          "lineE": 4
+        },
+        {
+          "r": 0.6,
+          "method": "sr",
+          "total": 226,
+          "step": 18,
+          "elapsed": 202,
+          "mv": 36,
+          "lineE": 18
+        },
+        {
+          "r": 0.6,
+          "method": "distill",
+          "total": 321,
+          "step": 2,
+          "elapsed": 101,
+          "mv": 4,
+          "lineE": 2
+        },
+        {
+          "r": 0.6,
+          "method": "newton",
+          "total": 987,
+          "step": 2,
+          "elapsed": 630,
+          "mv": 4,
+          "lineE": 3
+        },
+        {
+          "r": 2,
+          "method": "diag",
+          "total": 189,
+          "step": 4,
+          "elapsed": 39,
+          "mv": 8,
+          "lineE": 5
+        },
+        {
+          "r": 2,
+          "method": "sr",
+          "total": 209,
+          "step": 13,
+          "elapsed": 135,
+          "mv": 26,
+          "lineE": 13
+        },
+        {
+          "r": 2,
+          "method": "distill",
+          "total": 422,
+          "step": 2,
+          "elapsed": 66,
+          "mv": 4,
+          "lineE": 3
+        },
+        {
+          "r": 2,
+          "method": "newton",
+          "total": 1259,
+          "step": 2,
+          "elapsed": 611,
+          "mv": 4,
+          "lineE": 3
+        }
+      ]
+    },
+    {
+      "rep": 1,
+      "teacher": 258,
+      "rows": [
+        {
+          "r": 0.6,
+          "method": "diag",
+          "total": 121,
+          "step": 3,
+          "elapsed": 33,
+          "mv": 6,
+          "lineE": 4
+        },
+        {
+          "r": 0.6,
+          "method": "sr",
+          "total": 209,
+          "step": 18,
+          "elapsed": 184,
+          "mv": 36,
+          "lineE": 18
+        },
+        {
+          "r": 0.6,
+          "method": "distill",
+          "total": 247,
+          "step": 2,
+          "elapsed": 60,
+          "mv": 4,
+          "lineE": 2
+        },
+        {
+          "r": 0.6,
+          "method": "newton",
+          "total": 907,
+          "step": 2,
+          "elapsed": 602,
+          "mv": 4,
+          "lineE": 3
+        },
+        {
+          "r": 2,
+          "method": "diag",
+          "total": 210,
+          "step": 4,
+          "elapsed": 39,
+          "mv": 8,
+          "lineE": 5
+        },
+        {
+          "r": 2,
+          "method": "sr",
+          "total": 178,
+          "step": 13,
+          "elapsed": 116,
+          "mv": 26,
+          "lineE": 13
+        },
+        {
+          "r": 2,
+          "method": "distill",
+          "total": 412,
+          "step": 2,
+          "elapsed": 59,
+          "mv": 4,
+          "lineE": 3
+        },
+        {
+          "r": 2,
+          "method": "newton",
+          "total": 1155,
+          "step": 2,
+          "elapsed": 583,
+          "mv": 4,
+          "lineE": 3
+        }
+      ]
+    },
+    {
+      "rep": 2,
+      "teacher": 254,
+      "rows": [
+        {
+          "r": 0.6,
+          "method": "diag",
+          "total": 127,
+          "step": 3,
+          "elapsed": 33,
+          "mv": 6,
+          "lineE": 4
+        },
+        {
+          "r": 0.6,
+          "method": "sr",
+          "total": 227,
+          "step": 18,
+          "elapsed": 208,
+          "mv": 36,
+          "lineE": 18
+        },
+        {
+          "r": 0.6,
+          "method": "distill",
+          "total": 241,
+          "step": 2,
+          "elapsed": 65,
+          "mv": 4,
+          "lineE": 2
+        },
+        {
+          "r": 0.6,
+          "method": "newton",
+          "total": 834,
+          "step": 2,
+          "elapsed": 540,
+          "mv": 4,
+          "lineE": 3
+        },
+        {
+          "r": 2,
+          "method": "diag",
+          "total": 204,
+          "step": 4,
+          "elapsed": 44,
+          "mv": 8,
+          "lineE": 5
+        },
+        {
+          "r": 2,
+          "method": "sr",
+          "total": 213,
+          "step": 13,
+          "elapsed": 132,
+          "mv": 26,
+          "lineE": 13
+        },
+        {
+          "r": 2,
+          "method": "distill",
+          "total": 507,
+          "step": 2,
+          "elapsed": 95,
+          "mv": 4,
+          "lineE": 3
+        },
+        {
+          "r": 2,
+          "method": "newton",
+          "total": 1347,
+          "step": 2,
+          "elapsed": 619,
+          "mv": 4,
+          "lineE": 3
+        }
+      ]
+    }
+  ],
+  "med": {
+    "0.6:diag": 33,
+    "0.6:sr": 202,
+    "0.6:distill": 65,
+    "0.6:newton": 602,
+    "2:diag": 39,
+    "2:sr": 132,
+    "2:distill": 66,
+    "2:newton": 611
+  }
+}

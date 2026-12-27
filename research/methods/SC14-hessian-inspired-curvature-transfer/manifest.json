@@ -1,0 +1,19 @@
+{
+  "files": {
+    "INDEPENDENT.md": "a22e75dc66543fc98763adefcef9271cf7ebf89a",
+    "verify-peer.js": "c5af9ad83fd5449ccb09c50eb0151e15a53ae68d",
+    "rows.part00": "569e03b8463cdbe63b0a2769e74fc3c424cb65ec",
+    "rows.part01": "f026dfd77d986dd7f370d6d44e1844e9d7eb7a2b"
+  },
+  "author": "996ad54039ec1995967d4c9fe3897f57804cc47f",
+  "additionalInputs": {
+    "prior/primary.json": "27efdae4d1bbbbab5bc2790aca142515beba1bae",
+    "prior/rs2-U-rows.json": "6439715c4e210a091517ccc411852c195b79edba"
+  },
+  "priorIndependent": {
+    "expanded": "07f0e7f26e8a2f9e5191871698efb990579098a3",
+    "rs2": "b1a3f267a7431730f5c70f1e14618c6fce0183b4"
+  },
+  "assemble": "concatenate rows.part* without separators; author results parts likewise",
+  "status": "Independent exact FULL PASS all104 intervals; evaluation-count gate passes, equal10 and final/timing nonwins; no production SR or speedup claim"
+}

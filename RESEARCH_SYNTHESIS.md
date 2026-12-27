@@ -2954,3 +2954,6 @@ Actual H2 R=7/5 bohr, fixed1+1 M0 full continuum, nuclear+5/7 once, prior E0∈[
 ## Li344 residual continuation and matched control (December 27)
 
 [Exact Li peer](research/certified-Li-344-residual-descendant-refinement/independent/INDEPENDENT_AUDIT.md): hybrid primary gain≥.000324073863, matched mutation also passes, only .000036810143 advantage. Literal union nonwin, three chosen donors not causal proof; independent exact resume/pool receipts. Remaining nominal gap ~5.67 printed σ, 2σ stretch fails. Preserve accuracy-first continuation and comparison to strong baseline.
+
+
+**Continued research synthesis:** [RESEARCH_SYNTHESIS_II.md](RESEARCH_SYNTHESIS_II.md), starting with the Hessian-inspired electronic parameter transfer pilot.

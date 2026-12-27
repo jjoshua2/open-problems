@@ -1,0 +1,49 @@
+{
+  "parts": [
+    {
+      "i": 0,
+      "sha": "d303c11709d4c42fe1324f14f927f31734a1dc15",
+      "chars": 100000
+    },
+    {
+      "i": 1,
+      "sha": "88a65ca6d5e1c15aedd0cfe5a5cda71d4efe5e7c",
+      "chars": 100000
+    },
+    {
+      "i": 2,
+      "sha": "344760d4766aec3bdeda8c891338a12e5308b14e",
+      "chars": 100000
+    },
+    {
+      "i": 3,
+      "sha": "25b7e7b6a180fa523e040fc5362762e1e11deeb2",
+      "chars": 100000
+    },
+    {
+      "i": 4,
+      "sha": "e097940e39490ddba5fc3c962e35fb3c21c4fe99",
+      "chars": 100000
+    },
+    {
+      "i": 5,
+      "sha": "af5f3a71c35ba15990b11b2a42afa3f23c7b862e",
+      "chars": 100000
+    },
+    {
+      "i": 6,
+      "sha": "06def7d8bdbb3bfd9643954f68cdbaf9b59d2294",
+      "chars": 100000
+    },
+    {
+      "i": 7,
+      "sha": "036140a64630eb56f2a83415aad4d483affd3c39",
+      "chars": 100000
+    },
+    {
+      "i": 8,
+      "sha": "64683e97096672c5c2b4c6ee7088b6bfb1de1682",
+      "chars": 9484
+    }
+  ]
+}
