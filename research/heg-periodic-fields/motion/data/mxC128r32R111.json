@@ -1,0 +1,27 @@
+{
+ "cfg": {
+  "name": "mxC128r32R111",
+  "fit": "mxC128r32Refit",
+  "n": 128,
+  "rs": 32,
+  "tw": 1,
+  "spin": "polar",
+  "chains": 12,
+  "seed": 31711211,
+  "burn": 1920,
+  "count": 8192,
+  "step": 0.091,
+  "jitter": 0.19,
+  "leaps": 7,
+  "sha": "a0ebcad8700e8e2568609bd4a848a300dcbb6cb3bb629077e1620824f391c553"
+ },
+ "maxPinnedError": [
+  0.0,
+  0.0,
+  3.637978807091713e-12
+ ],
+ "seconds": 1386.6438647860195,
+ "peakKiB": 492104,
+ "shiftSeed": 38811211,
+ "status": "complete"
+}

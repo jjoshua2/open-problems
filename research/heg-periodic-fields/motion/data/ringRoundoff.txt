@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "/tmp/heg-grid/research/heg-periodic-fields/motion/projection_transfer.py", line 116, in <module>
+    out=dict(control=ring(),cross=panel(128,31,['X'+str(i) for i in range(6)]))
+  File "/tmp/heg-grid/research/heg-periodic-fields/motion/projection_transfer.py", line 25, in ring
+    np.testing.assert_allclose(haar(v*f),v*pf,atol=2e-15)
+  File "/home/josh/.local/lib/python3.10/site-packages/numpy/testing/_private/utils.py", line 1504, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/usr/lib/python3.10/contextlib.py", line 79, in inner
+    return func(*args, **kwds)
+  File "/home/josh/.local/lib/python3.10/site-packages/numpy/testing/_private/utils.py", line 797, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-07, atol=2e-15
+
+Mismatched elements: 2 / 256 (0.781%)
+Max absolute difference: 2.13099357e-15
+Max relative difference: 2.20834259
+ x: array([[ 1.000000e+00,  7.071068e-01, -7.398964e-17, -7.071068e-01,
+        -1.000000e+00, -7.071068e-01,  1.147663e-18,  7.071068e-01,
+         1.000000e+00,  7.071068e-01,  1.147663e-18, -7.071068e-01,...
+ y: array([[ 1.000000e+00,  7.071068e-01,  6.123234e-17, -7.071068e-01,
+        -1.000000e+00, -7.071068e-01, -1.836970e-16,  7.071068e-01,
+         1.000000e+00,  7.071068e-01,  3.061617e-16, -7.071068e-01,...

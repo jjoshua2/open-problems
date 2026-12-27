@@ -1,0 +1,27 @@
+{
+ "cfg": {
+  "name": "mxC64r31R010",
+  "fit": "mxC64r31Refit",
+  "n": 64,
+  "rs": 31,
+  "tw": 0,
+  "spin": "polar",
+  "chains": 12,
+  "seed": 31700110,
+  "burn": 1920,
+  "count": 8192,
+  "step": 0.10904,
+  "jitter": 0.19,
+  "leaps": 6,
+  "sha": "1743b3897051f4366a07d6fc9094226aa5696d7ebdbee90b72aba6f9d65f1864"
+ },
+ "maxPinnedError": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "seconds": 469.1267899690429,
+ "peakKiB": 269964,
+ "shiftSeed": 38800110,
+ "status": "complete"
+}

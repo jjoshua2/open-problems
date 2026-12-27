@@ -1,0 +1,26 @@
+{
+ "cfg": {
+  "name": "mxG128r32R110",
+  "fit": "mxG128r32Refit",
+  "n": 128,
+  "rs": 32,
+  "tw": 0,
+  "spin": "gasP",
+  "chains": 12,
+  "seed": 31711200,
+  "burn": 1920,
+  "count": 8192,
+  "step": 0.079,
+  "jitter": 0.19,
+  "leaps": 7,
+  "sha": "140f2affb3d74ff8619c4097c776fd747168e7c8c44e275fd6956351d15fa759"
+ },
+ "maxPinnedError": [
+  0.0,
+  0.0,
+  3.637978807091713e-12
+ ],
+ "seconds": 941.4395904770354,
+ "peakKiB": 492104,
+ "status": "complete"
+}

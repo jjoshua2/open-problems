@@ -1,0 +1,26 @@
+{
+ "cfg": {
+  "name": "mxG64r32R011",
+  "fit": "mxG64r32Refit",
+  "n": 64,
+  "rs": 32,
+  "tw": 1,
+  "spin": "gasP",
+  "chains": 12,
+  "seed": 31700201,
+  "burn": 1920,
+  "count": 8192,
+  "step": 0.09512,
+  "jitter": 0.19,
+  "leaps": 6,
+  "sha": "c7e6366f529a744ee1bb433a707ceeefb8f7a37aac44a164613888e4d025136c"
+ },
+ "maxPinnedError": [
+  0.0,
+  0.0,
+  3.637978807091713e-12
+ ],
+ "seconds": 282.6322660599835,
+ "peakKiB": 269964,
+ "status": "complete"
+}

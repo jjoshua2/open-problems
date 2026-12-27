@@ -1,0 +1,27 @@
+{
+ "cfg": {
+  "name": "mxC64r32R110",
+  "fit": "mxC64r32Refit",
+  "n": 64,
+  "rs": 32,
+  "tw": 0,
+  "spin": "polar",
+  "chains": 12,
+  "seed": 31710210,
+  "burn": 1920,
+  "count": 8192,
+  "step": 0.10555999999999999,
+  "jitter": 0.19,
+  "leaps": 7,
+  "sha": "70b565c40e9e06449767c345ed4a216a7eac0611f8a511378041dcabb7ba34bb"
+ },
+ "maxPinnedError": [
+  0.0,
+  0.0,
+  3.637978807091713e-12
+ ],
+ "seconds": 508.54359773686156,
+ "peakKiB": 269964,
+ "shiftSeed": 38810210,
+ "status": "complete"
+}
