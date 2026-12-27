@@ -1,0 +1,121 @@
+{
+  "base": "7643cf9e9fd2a1bebef7d8d772bd528d15633ab1",
+  "ledger": "3bf4dc634c5591e2e8cc5771b61fbf209bed8450",
+  "upper": "6ddb2f01c13df815134fd2e41514e925bcf69fff",
+  "receipts": [
+    {
+      "id": "HEG2D/square_26_P_13_13_0.1",
+      "sha": [
+        "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+        "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26"
+      ]
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_0.5",
+      "sha": [
+        "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+        "4ad1a6fb677b907a1aa2a83a41480c017eed3e37"
+      ]
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_1",
+      "sha": [
+        "df2c31e05d4915ee3729e5b9c10d43edb33ce3a0",
+        "df2c31e05d4915ee3729e5b9c10d43edb33ce3a0"
+      ]
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_10",
+      "sha": [
+        "3ea01be8a59db8607d8f4b8aa51ab4b952954ef3",
+        "3ea01be8a59db8607d8f4b8aa51ab4b952954ef3"
+      ]
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_20",
+      "sha": [
+        "731501e899288e1c099dce92fcd99dc29b94060e",
+        "731501e899288e1c099dce92fcd99dc29b94060e"
+      ]
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_30",
+      "sha": [
+        "3f9dacb43df49aaaa803d382a4cf3699ab04e725",
+        "3f9dacb43df49aaaa803d382a4cf3699ab04e725"
+      ]
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_5",
+      "sha": [
+        "4fc3a9d8aa3db793e70dc1c4b1114f55f7878ab8",
+        "4fc3a9d8aa3db793e70dc1c4b1114f55f7878ab8"
+      ]
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_50",
+      "sha": [
+        "cdaf14faa55f8b86c6c5a7c5fb27fd16d58d6b43",
+        "cdaf14faa55f8b86c6c5a7c5fb27fd16d58d6b43"
+      ]
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_0.1",
+      "sha": [
+        "b6c7e08cbbee52124dca78e393c2152e0f5cc7b4",
+        "b6c7e08cbbee52124dca78e393c2152e0f5cc7b4"
+      ]
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_0.5",
+      "sha": [
+        "d9b0e18bfefd6558d8e0bc9a55dffcef4bb002dd",
+        "d9b0e18bfefd6558d8e0bc9a55dffcef4bb002dd"
+      ]
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_1",
+      "sha": [
+        "8e8869f48ba7bfc80a562cbcf36b4d395190ff6a",
+        "8e8869f48ba7bfc80a562cbcf36b4d395190ff6a"
+      ]
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_10",
+      "sha": [
+        "780270566dbec89e4e863f4925f97b37a77ddedc",
+        "780270566dbec89e4e863f4925f97b37a77ddedc"
+      ]
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_20",
+      "sha": [
+        "aef1e82372c4c8507c8901c78278c4b43df738c1",
+        "aef1e82372c4c8507c8901c78278c4b43df738c1"
+      ]
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_30",
+      "sha": [
+        "7617bbd11638d3a4585af254895abe0b97d8c3f2",
+        "7617bbd11638d3a4585af254895abe0b97d8c3f2"
+      ]
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_5",
+      "sha": [
+        "48a4f84b8bee4260d1f4c1b421356e172f94687a",
+        "48a4f84b8bee4260d1f4c1b421356e172f94687a"
+      ]
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_50",
+      "sha": [
+        "7baedacd380dbd181494aa354459d123a2d30898",
+        "7baedacd380dbd181494aa354459d123a2d30898"
+      ]
+    }
+  ],
+  "prior": "1054ffbe530ac934b7180b9e1d077805daf3b096",
+  "charge": "9def9be5bbf7774163ad03e2e9b5a82854eec06e"
+}

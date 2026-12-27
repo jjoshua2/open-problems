@@ -1,0 +1,15 @@
+{
+  "status": "INDEPENDENT FULL PASS calibration",
+  "author": "2c692de62a4488a3037e66c4b6fc406814d9caf3",
+  "files": {
+    "alternate": "396fe2b212ead73120feff237292d87875d04e90",
+    "rows": "d91f3835a60040465094c0e8abc78aa228652479",
+    "sources": "b93481a8a9063dc118b195c52d397ec55ad35ff8",
+    "readme": "e900ddb111084f93f4746ceb5e3536da0acf1a61"
+  },
+  "L": "-44.913932833723",
+  "U": "-44.913932833715",
+  "width": "0.000000000008",
+  "withinSSE1Sigma": true,
+  "withinFNGFMC1SigmaConditionalSourceAttribution": true
+}

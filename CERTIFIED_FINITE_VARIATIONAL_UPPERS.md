@@ -593,3 +593,9 @@ Actual H₂ R=7/5 continuum opposite1+1, fixed nuclei +1/R. Heldout same HeH gre
 | Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
 |---|---:|---:|---|---|---|
 | HEG3D/sc_14_P_7_7_0.1 | 1496620532959661/14000000000000 Ha/e | 1496620532959661/1000000000000 Ha total | Exact 8333 determinant complete sphere signed continuum Rayleigh | Strict material, both gates narrow; CCSDT nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-complete-K12-CID-upper/independent/README.md) |
+
+## Heisenberg square16 P exact positive Marshall calibration
+
+| Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
+|---|---:|---:|---|---|---|
+| Heisenberg/square_16_P | -8982786566743/12800000000000 S·S/site | -8982786566743/200000000000 (Pauli total) | Explicit positive integer Marshall q inverse gauge Rayleigh on full Mz0 12870, weighted 107 rep quotient exact | First dedicated U, known numerical ED calibration, raw rigorous interval [−44.913932833723,−44.913932833715]; not new discovery | [Independent FULL PASS](research/certified-Heisenberg-square16-P-Marshall-exact-bracket/independent/README.md) |

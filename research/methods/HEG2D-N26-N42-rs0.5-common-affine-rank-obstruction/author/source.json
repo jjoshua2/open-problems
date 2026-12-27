@@ -1,0 +1,520 @@
+{
+  "official": [
+    {
+      "id": "HEG2D/square_26_P_13_13_0.1",
+      "path": "data/HEG2D/square_26_P_13_13_0.1.json",
+      "sha": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 26,
+      "boundary": "P",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 0.1,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "E": 1191.32,
+          "sigma": 0.26,
+          "method": "ph-AFQMC"
+        },
+        {
+          "E": 1191.06,
+          "sigma": 0.26,
+          "method": "FN-DMC"
+        }
+      ]
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_0.5",
+      "path": "data/HEG2D/square_26_P_13_13_0.5.json",
+      "sha": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 26,
+      "boundary": "P",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 0.5,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "E": 19.136,
+          "sigma": 0.0052,
+          "method": "ph-AFQMC"
+        },
+        {
+          "E": 19.0476,
+          "sigma": 0.0208,
+          "method": "FN-DMC"
+        }
+      ]
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_1",
+      "path": "data/HEG2D/square_26_P_13_13_1.json",
+      "sha": "df2c31e05d4915ee3729e5b9c10d43edb33ce3a0",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 26,
+      "boundary": "P",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 1,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "E": -4.81,
+          "sigma": 0.013,
+          "method": "VMC"
+        },
+        {
+          "E": -5.0986,
+          "sigma": 0.0026,
+          "method": "FN-DMC"
+        },
+        {
+          "E": -4.9946,
+          "sigma": 0.0026,
+          "method": "ph-AFQMC"
+        },
+        {
+          "E": -4.8022,
+          "sigma": 0.0052,
+          "method": "VMC"
+        },
+        {
+          "E": -4.797,
+          "sigma": 0.0065,
+          "method": "VMC"
+        },
+        {
+          "E": -4.9959,
+          "sigma": 0.0065,
+          "method": "VMC"
+        },
+        {
+          "E": -5.044,
+          "sigma": 0.0169,
+          "method": "VMC"
+        },
+        {
+          "E": -5.083,
+          "sigma": 0.0156,
+          "method": "VMC"
+        },
+        {
+          "E": -5.09793492,
+          "sigma": 0.000299,
+          "method": "VMC"
+        }
+      ]
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_10",
+      "path": "data/HEG2D/square_26_P_13_13_10.json",
+      "sha": "3ea01be8a59db8607d8f4b8aa51ab4b952954ef3",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 26,
+      "boundary": "P",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "E": -2.19258,
+          "sigma": 0.00065,
+          "method": "VMC"
+        },
+        {
+          "E": -2.1905,
+          "sigma": 0.00026,
+          "method": "VMC"
+        },
+        {
+          "E": -2.2187425,
+          "sigma": 0.000037453,
+          "method": "VMC"
+        }
+      ]
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_20",
+      "path": "data/HEG2D/square_26_P_13_13_20.json",
+      "sha": "731501e899288e1c099dce92fcd99dc29b94060e",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 26,
+      "boundary": "P",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "E": -1.19249,
+          "sigma": 0.00026,
+          "method": "VMC"
+        },
+        {
+          "E": -1.19236,
+          "sigma": 0.00013,
+          "method": "VMC"
+        },
+        {
+          "E": -1.20209232,
+          "sigma": 0.0000169806,
+          "method": "VMC"
+        }
+      ]
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_30",
+      "path": "data/HEG2D/square_26_P_13_13_30.json",
+      "sha": "3f9dacb43df49aaaa803d382a4cf3699ab04e725",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 26,
+      "boundary": "P",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "E": -0.82303,
+          "sigma": 0.00026,
+          "method": "VMC"
+        },
+        {
+          "E": -0.82809688,
+          "sigma": 0.000010608,
+          "method": "VMC"
+        }
+      ]
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_5",
+      "path": "data/HEG2D/square_26_P_13_13_5.json",
+      "sha": "4fc3a9d8aa3db793e70dc1c4b1114f55f7878ab8",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 26,
+      "boundary": "P",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 5,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "E": -3.8181,
+          "sigma": 0.0013,
+          "method": "VMC"
+        },
+        {
+          "E": -3.8155,
+          "sigma": 0.0013,
+          "method": "VMC"
+        },
+        {
+          "E": -3.88664432,
+          "sigma": 0.0000765336,
+          "method": "VMC"
+        }
+      ]
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_50",
+      "path": "data/HEG2D/square_26_P_13_13_50.json",
+      "sha": "cdaf14faa55f8b86c6c5a7c5fb27fd16d58d6b43",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 26,
+      "boundary": "P",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "E": -0.511134,
+          "sigma": 0.000104,
+          "method": "VMC"
+        }
+      ]
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_0.1",
+      "path": "data/HEG2D/square_42_P_21_21_0.1.json",
+      "sha": "b6c7e08cbbee52124dca78e393c2152e0f5cc7b4",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 42,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 0.1,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "E": 1771.56,
+          "sigma": 0.42,
+          "method": "ph-AFQMC"
+        },
+        {
+          "E": 1771.14,
+          "sigma": 0.42,
+          "method": "FN-DMC"
+        }
+      ]
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_0.5",
+      "path": "data/HEG2D/square_42_P_21_21_0.5.json",
+      "sha": "d9b0e18bfefd6558d8e0bc9a55dffcef4bb002dd",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 42,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 0.5,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "E": 25.2084,
+          "sigma": 0.0042,
+          "method": "ph-AFQMC"
+        },
+        {
+          "E": 24.8724,
+          "sigma": 0.0378,
+          "method": "FN-DMC"
+        }
+      ]
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_1",
+      "path": "data/HEG2D/square_42_P_21_21_1.json",
+      "sha": "8e8869f48ba7bfc80a562cbcf36b4d395190ff6a",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 42,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 1,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "E": -9.3471,
+          "sigma": 0.0147,
+          "method": "VMC"
+        },
+        {
+          "E": -9.5886,
+          "sigma": 0.0042,
+          "method": "ph-AFQMC"
+        },
+        {
+          "E": -9.6978,
+          "sigma": 0.0084,
+          "method": "FN-DMC"
+        },
+        {
+          "E": -9.3009,
+          "sigma": 0.0063,
+          "method": "VMC"
+        },
+        {
+          "E": -9.68563764,
+          "sigma": 0.0004834158,
+          "method": "VMC"
+        }
+      ]
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_10",
+      "path": "data/HEG2D/square_42_P_21_21_10.json",
+      "sha": "780270566dbec89e4e863f4925f97b37a77ddedc",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 42,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 10,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "E": -3.54879,
+          "sigma": 0.00105,
+          "method": "VMC"
+        },
+        {
+          "E": -3.54879,
+          "sigma": 0.00042,
+          "method": "VMC"
+        },
+        {
+          "E": -3.5885871,
+          "sigma": 0.0000349482,
+          "method": "VMC"
+        }
+      ]
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_20",
+      "path": "data/HEG2D/square_42_P_21_21_20.json",
+      "sha": "aef1e82372c4c8507c8901c78278c4b43df738c1",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 42,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 20,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "E": -1.92696,
+          "sigma": 0.00042,
+          "method": "VMC"
+        },
+        {
+          "E": -1.92759,
+          "sigma": 0.00021,
+          "method": "VMC"
+        },
+        {
+          "E": -1.94188302,
+          "sigma": 0.0000194964,
+          "method": "VMC"
+        }
+      ]
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_30",
+      "path": "data/HEG2D/square_42_P_21_21_30.json",
+      "sha": "7617bbd11638d3a4585af254895abe0b97d8c3f2",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 42,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 30,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "E": -1.33035,
+          "sigma": 0.00021,
+          "method": "VMC"
+        },
+        {
+          "E": -1.33731948,
+          "sigma": 0.0000155106,
+          "method": "VMC"
+        }
+      ]
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_5",
+      "path": "data/HEG2D/square_42_P_21_21_5.json",
+      "sha": "48a4f84b8bee4260d1f4c1b421356e172f94687a",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 42,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 5,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "E": -6.216,
+          "sigma": 0.0021,
+          "method": "VMC"
+        },
+        {
+          "E": -6.216,
+          "sigma": 0.0021,
+          "method": "VMC"
+        },
+        {
+          "E": -6.28466958,
+          "sigma": 0.0001652574,
+          "method": "VMC"
+        }
+      ]
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_50",
+      "path": "data/HEG2D/square_42_P_21_21_50.json",
+      "sha": "7baedacd380dbd181494aa354459d123a2d30898",
+      "model": "HEG2D",
+      "lattice": "square",
+      "n_sites": 42,
+      "boundary": "P",
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 50,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "E": -0.825468,
+          "sigma": 0.000126,
+          "method": "VMC"
+        }
+      ]
+    }
+  ],
+  "currentHigh": {
+    "sha": "3bf4dc634c5591e2e8cc5771b61fbf209bed8450",
+    "lines": [
+      "HEG2D/square_18_P_9_9_0.1,72169/1800,72169/100,40.093888888888,721.69,18,HEG2D-ROTATED-RANK-ONE-SCHUR,\"ready; original full continuum weighted H1 residual and rotated complement, independently exact audited\",Planar N18 rs.1 rotated rank-one weighted residual continuum lower,8075,7,1c95d68b05995962941b720434b7d0c0a18718e7,https://github.com/jjoshua2/open-problems/blob/daa5c1ab8115da32c09ea0f990c20a9b75a2cafe/CERTIFIED_LOWER_BOUNDS.md#L8075",
+      "HEG2D/square_18_P_9_9_0.5,143487/1000000,1291383/500000,0.143487,2.582766,18,HEG2D-N18-RS05-SCALAR-FULL-SCHUR,ready; original full-continuum independently audited all-momentum donor Schur,Actual planar N18 rs=.5 scalar all-momentum continuum donor Schur lower,8155,5,1c95d68b05995962941b720434b7d0c0a18718e7,https://github.com/jjoshua2/open-problems/blob/daa5c1ab8115da32c09ea0f990c20a9b75a2cafe/CERTIFIED_LOWER_BOUNDS.md#L8155",
+      "HEG2D/square_26_P_13_13_0.1,116627/2600,116627/100,44.856538461538,1166.27,26,HEG2D-COMPLETE-B2-GROUPED-CONTINUUM-SCHUR,\"ready; full continuum all-momentum exact grouped tail, independent signed CAR and positive Bareiss audit\",Planar N26 rs.1 complete B2 all-momentum grouped-tail continuum Schur lower,8147,8,1c95d68b05995962941b720434b7d0c0a18718e7,https://github.com/jjoshua2/open-problems/blob/daa5c1ab8115da32c09ea0f990c20a9b75a2cafe/CERTIFIED_LOWER_BOUNDS.md#L8147",
+      "HEG2D/square_26_P_13_13_0.5,1043/3125,27118/3125,0.33376,8.67776,26,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2016,4,1c95d68b05995962941b720434b7d0c0a18718e7,https://github.com/jjoshua2/open-problems/blob/daa5c1ab8115da32c09ea0f990c20a9b75a2cafe/CERTIFIED_LOWER_BOUNDS.md#L2016",
+      "HEG2D/square_42_P_21_21_0.1,72071/1750,216213/125,41.183428571428,1729.704,42,HEG2D-N42-GROUPED-DIRECT-REWEIGHT-SCHUR,ready; independently exact all-momentum signed rotated H1 and grouped direct nonzero Schur full continuum lower,Actual planar N42 rs=.1 grouped-tail direct nonzero and rotated P0 reweight continuum lower,8171,8,1c95d68b05995962941b720434b7d0c0a18718e7,https://github.com/jjoshua2/open-problems/blob/daa5c1ab8115da32c09ea0f990c20a9b75a2cafe/CERTIFIED_LOWER_BOUNDS.md#L8171",
+      "HEG2D/square_42_P_21_21_0.5,42333/200000,888993/100000,0.211665,8.88993,42,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2039,4,1c95d68b05995962941b720434b7d0c0a18718e7,https://github.com/jjoshua2/open-problems/blob/daa5c1ab8115da32c09ea0f990c20a9b75a2cafe/CERTIFIED_LOWER_BOUNDS.md#L2039"
+    ]
+  },
+  "priorArchive": "1054ffbe530ac934b7180b9e1d077805daf3b096",
+  "planarCharge": "9def9be5bbf7774163ad03e2e9b5a82854eec06e",
+  "priorShape": "d6dd1bf41e6e52a128bfa69d2417417ae7a68c81"
+}

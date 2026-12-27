@@ -1,0 +1,23 @@
+function run(){
+const D=10n**100n,S=10n**12n,ceil=(a,b)=>{if(b<=0n)throw Error('den');return a>=0n?(a+b-1n)/b:a/b},floor=(a,b)=>-ceil(-a,b),assert=(v,m)=>{if(!v)throw Error(m)};
+function expneg(n,d){assert(n>=0n&&d>0n,'negative exponent');let lo=floor(n*D,d),hi=ceil(n*D,d),j=0;while(hi>D/2n){lo=floor(lo,2n);hi=ceil(hi,2n);j++}let a=D,b=D,x=D,y=D;for(let k=1;k<=124;k++){a=floor(a*lo,D*BigInt(k));b=ceil(b*hi,D*BigInt(k));if(k%2){x-=b;y-=a}else{x+=a;y+=b}}x-=ceil(b*hi,125n*D);assert(x>0n,'Taylor');for(let k=0;k<j;k++){x=floor(x*x,D);y=ceil(y*y,D)}return[x,y]}
+let spatial=[];for(let x=-6;x<=6;x++)for(let y=-6;y<=6;y++)spatial.push(x*x+y*y);spatial.sort((a,b)=>a-b);let choose=(n,k)=>{let r=1n;for(let i=1;i<=k;i++)r=r*BigInt(n-i+1)/BigInt(i);return r},cache=new Map,B=8;
+function one(n){if(cache.has(n))return cache.get(n);if(!n){let r={n,K:0,f:0,counts:[1n,...Array(B).fill(0n)],prod:D};cache.set(n,r);return r}
+let occ=spatial.slice(0,n),K=occ.reduce((s,x)=>s+x,0),f=occ.at(-1),hist=new Map;
+for(let x of spatial)if(x<=f+B)hist.set(x,(hist.get(x)||0)+1);assert(f+B<49,'cube completeness');let lim=K+B,A=Array.from({length:n+1},()=>Array(lim+1).fill(0n));A[0][0]=1n;for(let[k,m]of hist){let C=Array.from({length:n+1},()=>Array(lim+1).fill(0n));for(let j=0;j<=n;j++)for(let e=0;e<=lim;e++)if(A[j][e])for(let r=0;r<=m&&j+r<=n&&e+r*k<=lim;r++)C[j+r][e+r*k]+=A[j][e]*choose(m,r);A=C}
+let counts=A[n].slice(K),hp=1n,hd=1n;for(let k of occ){let a=4n**BigInt(f-k);hp*=a+1n;hd*=a}let Q=4n**60n,particle=0n; // exact cube radius 6 particle census, remove occupied multiset
+let rem=new Map;for(let k of occ)rem.set(k,(rem.get(k)||0)+1);for(let k of spatial){let t=rem.get(k)||0;if(t){rem.set(k,t-1);continue}assert(k>=f,'particle cost');let d=BigInt(k-f);if(d<=60n)particle+=Q/(4n**d);else particle+=1n} // upward rounding for exponent beyond 60
+// omitted m>=7 shell8m, orbital energy>=m², ratio <1/2
+particle+=ceil(2n*56n*Q,4n**BigInt(49-f));
+let el=expneg(particle,Q)[0];assert(el>0n,'particle product');let prod=ceil(hp*D*D,hd*el),r={n,K,f,counts,prod,particle:String(particle),holes:[String(hp),String(hd)]};cache.set(n,r);return r}
+let cases=[{id:'HEG2D/square_26_P_13_13_0.1',N:26,s:4,a:19332877868244n,b:43388800000000n,U:1195507502998409n,h:S},{id:'HEG2D/square_42_P_21_21_0.1',N:42,s:3,a:11967972013675n,b:44449650000000n,U:1777051892005316n,h:S/2n}];
+cases.push({...cases[0],s:3,sectorPole:1200000000000000n});function atanLow(k,n){let l=0n,h=0n;for(let j=0;j<n;j++){let den=BigInt(2*j+1)*BigInt(k)**BigInt(2*j+1),a=D/den,b=ceil(D,den);if(j%2){l-=b;h-=a}else{l+=a;h+=b}}return l}let piLow=4n*(atanLow(2,200)+atanLow(3,200));let out=[];
+for(let c of cases){assert(c.a*BigInt(c.N)*D<=160n*piLow*S,'a outward');let M=c.N/2,sp=[];for(let m=c.s;m<=M;m++){let x=one(M+m),y=one(M-m),K=x.K+y.K,counts=Array(B+1).fill(0n);for(let i=0;i<=B;i++)for(let j=0;i+j<=B;j++)counts[i+j]+=x.counts[i]*y.counts[j];let prod=ceil(x.prod*y.prod,D);sp.push({m,K,deg:counts,prod})}
+let rows=[];for(let h of [0n,c.h])for(let t of [5n,10n,25n,50n,100n]){let temp=t*S/100n;assert(expneg(c.a,temp)[1]*4n<D,'q0');
+function odds(z,mag){let base=c.a*BigInt(z.K)+c.b,shift=c.U+h*BigInt(mag),pole=c.sectorPole||0n;let x=0n;for(let i=0;i<=B;i++){let en=base+c.a*BigInt(i);en=en>pole?en:pole;assert(en>shift,'sector ground gap');x+=z.deg[i]*expneg(en-shift,temp)[1]}let gapTail=base+c.a*BigInt(B+1)-shift;assert(gapTail>0n,'tail gap');let tail=ceil(z.prod*4n**BigInt(B+1)*expneg(gapTail,temp)[1],D);return{x,tail,total:x+tail}}
+let N=0n,naive=0n,unionExact=0n,traceTail=0n,terms=[];for(let z of sp){let mags=z.m===c.s?Array.from({length:2*z.m+1},(_,i)=>i-z.m):[-z.m,z.m],subtotal=0n,tt=0n;for(let m of mags){let x=odds(z,m);subtotal+=x.total;tt+=x.tail}N+=subtotal;traceTail+=tt;naive+=BigInt(2*z.m+1)*odds(z,z.m).total;let un=0n;for(let m=-z.m;m<=z.m;m++)un+=odds(z,m).total;unionExact+=un;terms.push({m:z.m,subtotal:String(subtotal),tail:String(tt),unionExact:String(un)})}
+rows.push({h:String(h),T:String(temp),odds:String(N),tail:String(traceTail),naive:String(naive),unionExact:String(unionExact),cap:String(ceil(N*S,D+N)),naiveCap:String(ceil(naive*S,D+naive)),terms})}
+out.push({id:c.id,N:c.N,s:c.s,sectorPole:String(c.sectorPole||0n),a:String(c.a),b:String(c.b),U:String(c.U),B,spins:sp.map(z=>({m:z.m,K:z.K,deg:z.deg.map(String),prod:String(z.prod)})),rows})}
+return{scale:String(D),out,one:[...cache.values()].map(z=>({...z,counts:z.counts.map(String),prod:String(z.prod)}))}}
+
+console.log(JSON.stringify(run(),null,2));

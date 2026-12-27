@@ -8169,3 +8169,11 @@ Periodic square 21+21 Gamma, .5 donor8.88993, K136 HF, complete K139/140 singles
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | HEG2D/square_42_P_21_21_0.1 | 216213/5250 Ha/e | 216213/125 | HEG2D-N42-GROUPED-DIRECT-REWEIGHT-SCHUR | ready; independently exact all-momentum signed rotated H1 and grouped direct nonzero Schur full continuum lower |
+
+## Actual Heisenberg square16 P rigorous known-ED Marshall calibration
+
+Actual periodic 4×4 N16 spin-half J=1, QMBL raw Pauli Σσ·σ =4N times physical S·S per site. Complete Mz0 rank8 12870, SU2 integer-spin multiplets all represented, literal32 wrapped bipartite bonds, Marshall diagonal gauge all219648 directed flips exact positive q local min lower and Rayleigh upper, 107 symmetry/complement reps, all1850 representative visits and weighted Hermiticity exact vs full. New raw L−44.913932833723 vs−44.93788, U−44.913932833715, width8e−12 raw =1.25e−13 physical/site. First dedicated exact U elsewhere, known numerical ED not new discovery. SSE −44.913728±.000448 both endpoints within1σ, FN-GFMC −44.91456±.00064 likewise conditional on inferred periodic source, VMC −44.9024±.0064 only2σ. All exact q controls incl zero rejection and +1% defect fail. [Independent FULL PASS](research/certified-Heisenberg-square16-P-Marshall-exact-bracket/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/square_16_P | -44913932833723/64000000000000 S·S | -44913932833723/1000000000000 (Pauli) | SQ16-MARSHALL-POSITIVE-EXACT-BRACKET | ED calibration; independent exact full positive row and variational audit |

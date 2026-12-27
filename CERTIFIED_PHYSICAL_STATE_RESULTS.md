@@ -2674,3 +2674,17 @@ Actual HEG3D/sc_14_P_7_7_0.1 and HEG2D/square_18_P_9_9_0.1, Γ periodic full con
 | N18 | 10 | .189005506166 | weak, 99% nonwin |
 
 SC14 T3 both display caps saturate, raw bound odds improve≥102×; all separately computed balanced results archived, notably SC14 T5 excitation≤.000000007518 hence same balanced spin≥1 event (prior spin-only .000015819453), N18 T5 ground≥.979085996653/T10≥.326422161103. N18 T5 full & balanced 99% nonwin retained. For smaller positive T each certified cap also valid since every excitation exponent gap positive; not actual monotonicity of other observables, phase/transition, exact spectrum or TDL. Full and balanced Gibbs ensembles kept distinct (full spin multiplicities explicit). No ground-energy update. [Independent FULL PASS](research/certified-HEG-SC14-N18-finite-Gibbs-ground-occupancy/independent/README.md).
+
+## Actual N26/N42 finite full fixed-N spin-only Zeeman Gibbs tails
+
+Actual planar square Γ periodic rs=.1 full magnetic canonical fixed-total N26/42, same .5 donor8.67776/8.88993, unchanged M0 trial U1195.507502998409/1777.051892005316. H_h=H−hS_z only, no orbital coupling. SU2 integer spins, multiplet trace z_S=Z_S−Z_{S+1}≥0. Exact numerator for S≥s telescopes to w_s Z_s+Σ_{S>s}(w_S−w_{S−1})Z_S, w_S=Σ exp(βhm), differences ±S; no approximate subtraction. Ordered spin-sector minmax with affine donor and validated N26 M3 pole1200 (max not sum) and true ground in complement from positive shifted gap vs M0 U. Independent hole/particle rank-matched DP all B8 kinetic excess plus positive infinite tail shell8m, no finite trace cutoff. Complement trace≥e^-βU ⇒ normalized event cap Rbar/(1+Rbar). All30 exact displayed caps and infinite tails, fixed h and T≤ endpoints because shifted gap positive.
+
+| Actual finite model/event | h (Ha per S_z unit) | T (Ha) | Cap | max-weight comparator |
+|---|---:|---:|---:|---:|
+| N26 S≥4 | 1 | .25 | .000014390964 | .000127132119 |
+| N26 S≥4 | 1 | .5 | .035093018133 | .220592248037 |
+| N26 S≥3 | 1 | .1 | .000073859020 | .000516760672 |
+| N42 S≥3 | .5 | .05 | .000000002890 | archived |
+| N42 S≥3 | .5 | .1 | .000809250092 | .005599606689 |
+
+1% nonwins N26 S≥4 T1 .701212400596, N26 S≥3 T.25 .368228958375, N42 T.25 .632337708112. Zero field no material >2× gain; exact-weight non-telescoping union vs telescope ≤1.008593 raw odds ratio selected nonzero field. **Main gain exact magnetic weights, not telescoping alone.** No actual temperature monotonicity or field crossover, spin assignment, ordinary orbital magnetic response or phase/Tc/TDL, no energy update. [Independent FULL PASS](research/certified-HEG2D-N26-N42-finite-Zeeman-Gibbs-spin-tails/independent/README.md).
