@@ -1,0 +1,26 @@
+[
+  {
+    "name": "seam twist omitted",
+    "rejected": "CAR"
+  },
+  {
+    "name": "donor delta changed",
+    "rejected": "donor delta"
+  },
+  {
+    "name": "donor q zero",
+    "rejected": "donor q/edges"
+  },
+  {
+    "name": "tangent witness zero",
+    "rejected": "tangent witness"
+  },
+  {
+    "name": "row chunk truncated",
+    "rejected": "chunk index"
+  },
+  {
+    "name": "event silently renamed",
+    "rejected": "event"
+  }
+]

@@ -1,0 +1,345 @@
+[
+  {
+    "L": 6,
+    "N": 3,
+    "boundary": "P",
+    "Lbound": "-9013141571100",
+    "Ubound": "-8407219040940",
+    "donorQ": [
+      {
+        "name": "6-donorQ-0.json",
+        "sha": "80fda317575b8020a9da95fdf5e4ade7728cc150",
+        "offset": 0,
+        "count": 20
+      }
+    ],
+    "delta": [
+      {
+        "name": "6-delta-0.json",
+        "sha": "13dbbff549d47ae96b0d8257477b75a81a6dcd14",
+        "offset": 0,
+        "count": 36
+      }
+    ],
+    "rows": [
+      {
+        "alpha": 0,
+        "event": "mean",
+        "lam": 4,
+        "q": [
+          {
+            "name": "6-0-mean-4-0.json",
+            "sha": "b0a4b5b6d9c35d2f8dfb5e25063be39588e93b69",
+            "offset": 0,
+            "count": 20
+          }
+        ]
+      },
+      {
+        "alpha": 2,
+        "event": "near",
+        "lam": 8,
+        "q": [
+          {
+            "name": "6-2-near-8-0.json",
+            "sha": "c8bc176c444848783944a1871529b2e445c4294b",
+            "offset": 0,
+            "count": 20
+          }
+        ]
+      },
+      {
+        "alpha": 0,
+        "event": "perfect",
+        "lam": 8,
+        "q": [
+          {
+            "name": "6-0-perfect-8-0.json",
+            "sha": "bf16f0cc5c3722e340e8a0529066a8abbcd6fd82",
+            "offset": 0,
+            "count": 20
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "L": 8,
+    "N": 4,
+    "boundary": "A",
+    "Lbound": "-11985562034400",
+    "Ubound": "-11121378795152",
+    "donorQ": [
+      {
+        "name": "8-donorQ-0.json",
+        "sha": "b95d5e93f0947f31c9ef59f1946a496ddf04400a",
+        "offset": 0,
+        "count": 70
+      }
+    ],
+    "delta": [
+      {
+        "name": "8-delta-0.json",
+        "sha": "848f096e9b0f79801924db158592e664c305add5",
+        "offset": 0,
+        "count": 160
+      }
+    ],
+    "rows": [
+      {
+        "alpha": 0,
+        "event": "perfect",
+        "lam": 8,
+        "q": [
+          {
+            "name": "8-0-perfect-8-0.json",
+            "sha": "f23df446591ef440514c453ef8904ed6cc3796dd",
+            "offset": 0,
+            "count": 70
+          }
+        ]
+      },
+      {
+        "alpha": 0,
+        "event": "mean",
+        "lam": 4,
+        "q": [
+          {
+            "name": "8-0-mean-4-0.json",
+            "sha": "b87f255b81a860a0a05b407e567f03e1eb1c5199",
+            "offset": 0,
+            "count": 70
+          }
+        ]
+      },
+      {
+        "alpha": 2,
+        "event": "near",
+        "lam": 8,
+        "q": [
+          {
+            "name": "8-2-near-8-0.json",
+            "sha": "279dd275aae66f112feb7a33168fd02ee8090bfb",
+            "offset": 0,
+            "count": 70
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "L": 16,
+    "N": 8,
+    "boundary": "A",
+    "Lbound": "-23979930097600",
+    "Ubound": "-22079384508195",
+    "donorQ": [
+      {
+        "name": "16-donorQ-0.json",
+        "sha": "cfb975e44945ae653b5feb64affa2cc23a46993a",
+        "offset": 0,
+        "count": 6000
+      },
+      {
+        "name": "16-donorQ-6000.json",
+        "sha": "fb1868afa1498a3ff30b5b7cf5d330393c6e6145",
+        "offset": 6000,
+        "count": 6000
+      },
+      {
+        "name": "16-donorQ-12000.json",
+        "sha": "4c371b938998512ec4f3f95d3ed5be73d41fa59b",
+        "offset": 12000,
+        "count": 870
+      }
+    ],
+    "delta": [
+      {
+        "name": "16-delta-0.json",
+        "sha": "4ed3d443d8fbe910d04a6e74591612358e9ab58f",
+        "offset": 0,
+        "count": 6000
+      },
+      {
+        "name": "16-delta-6000.json",
+        "sha": "bb155592d3110b5c49025da1d7182a4b03d51c7a",
+        "offset": 6000,
+        "count": 6000
+      },
+      {
+        "name": "16-delta-12000.json",
+        "sha": "10c7d383d78721be52f39fe5750cc2cf9e95ad12",
+        "offset": 12000,
+        "count": 6000
+      },
+      {
+        "name": "16-delta-18000.json",
+        "sha": "2e1ab3abb3548df7ba9377ffa97cf67dd917d35a",
+        "offset": 18000,
+        "count": 6000
+      },
+      {
+        "name": "16-delta-24000.json",
+        "sha": "60c0f59ae56f1f3e044399af08fa425eae02f87e",
+        "offset": 24000,
+        "count": 6000
+      },
+      {
+        "name": "16-delta-30000.json",
+        "sha": "46d72952db0f58a9b08263e9b159664d5898b431",
+        "offset": 30000,
+        "count": 6000
+      },
+      {
+        "name": "16-delta-36000.json",
+        "sha": "90b5116af4ed128d472661d2a45b8950ce93c5da",
+        "offset": 36000,
+        "count": 6000
+      },
+      {
+        "name": "16-delta-42000.json",
+        "sha": "82a64219e7d248f2511454093119dd72f520d15b",
+        "offset": 42000,
+        "count": 6000
+      },
+      {
+        "name": "16-delta-48000.json",
+        "sha": "5ae7f5269a67b1e9571b8791490ee06d8334df96",
+        "offset": 48000,
+        "count": 6000
+      },
+      {
+        "name": "16-delta-54000.json",
+        "sha": "58e0e8b3c5d4a93b0d2b3e06a799ca9261ed9409",
+        "offset": 54000,
+        "count": 912
+      }
+    ],
+    "rows": [
+      {
+        "alpha": 1,
+        "event": "perfect",
+        "lam": 8,
+        "q": [
+          {
+            "name": "16-1-perfect-8-0.json",
+            "sha": "c2f7a219861d1b636b5fe298d19fabe4bf2f4137",
+            "offset": 0,
+            "count": 4000
+          },
+          {
+            "name": "16-1-perfect-8-4000.json",
+            "sha": "125a7a46cfcc0da334140eab01b6c92496e4972d",
+            "offset": 4000,
+            "count": 4000
+          },
+          {
+            "name": "16-1-perfect-8-8000.json",
+            "sha": "1756ba2b44660730c202b8b5e990c7cd66568b04",
+            "offset": 8000,
+            "count": 4000
+          },
+          {
+            "name": "16-1-perfect-8-12000.json",
+            "sha": "322b1fc2d3923e3434c148166e215a6d74cb7348",
+            "offset": 12000,
+            "count": 870
+          }
+        ]
+      },
+      {
+        "alpha": 0,
+        "event": "mean",
+        "lam": 4,
+        "q": [
+          {
+            "name": "16-0-mean-4-0.json",
+            "sha": "e42203c2a83bd417595dc82e6842753c463ed63b",
+            "offset": 0,
+            "count": 4000
+          },
+          {
+            "name": "16-0-mean-4-4000.json",
+            "sha": "efe8cf4e676223e1b50db2dfa58f48a898c72e36",
+            "offset": 4000,
+            "count": 4000
+          },
+          {
+            "name": "16-0-mean-4-8000.json",
+            "sha": "12fc892732909415dfb5ae0869f27b95ee3e5289",
+            "offset": 8000,
+            "count": 4000
+          },
+          {
+            "name": "16-0-mean-4-12000.json",
+            "sha": "8df48707ca2c8c78fef1193357666d641811ef63",
+            "offset": 12000,
+            "count": 870
+          }
+        ]
+      },
+      {
+        "alpha": 2,
+        "event": "near",
+        "lam": 8,
+        "q": [
+          {
+            "name": "16-2-near-8-0.json",
+            "sha": "bcbbdf4e97ebfc22a195846210b36475e0dbaa7d",
+            "offset": 0,
+            "count": 4000
+          },
+          {
+            "name": "16-2-near-8-4000.json",
+            "sha": "7dac58e6b61066cc170a8a4266ef011696ce337d",
+            "offset": 4000,
+            "count": 4000
+          },
+          {
+            "name": "16-2-near-8-8000.json",
+            "sha": "6504c3edf5736a0da281adcdc421d1a84663747e",
+            "offset": 8000,
+            "count": 4000
+          },
+          {
+            "name": "16-2-near-8-12000.json",
+            "sha": "3072b4f7adb18c3a8bacde7ee29683c1d8554c73",
+            "offset": 12000,
+            "count": 870
+          }
+        ]
+      },
+      {
+        "alpha": 0,
+        "event": "perfect",
+        "lam": 8,
+        "q": [
+          {
+            "name": "16-0-perfect-8-0.json",
+            "sha": "82163b967a1a6e61e2878970ab6d568925a475af",
+            "offset": 0,
+            "count": 4000
+          },
+          {
+            "name": "16-0-perfect-8-4000.json",
+            "sha": "b213335a69f47e1cb3f3c1fbb4a3cac424090efc",
+            "offset": 4000,
+            "count": 4000
+          },
+          {
+            "name": "16-0-perfect-8-8000.json",
+            "sha": "9af5e5a3514e3d8fa48d878a482ed6bdd869cc43",
+            "offset": 8000,
+            "count": 4000
+          },
+          {
+            "name": "16-0-perfect-8-12000.json",
+            "sha": "89922686ba6f936ff9c28ff87dcc4625a5176f96",
+            "offset": 12000,
+            "count": 870
+          }
+        ]
+      }
+    ]
+  }
+]

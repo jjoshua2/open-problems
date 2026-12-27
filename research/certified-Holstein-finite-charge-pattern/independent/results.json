@@ -1,0 +1,120 @@
+[
+  {
+    "L": 6,
+    "states": 20,
+    "edges": 36,
+    "seam": 6,
+    "idealCross": 12,
+    "blockP": "904361",
+    "priorFails": true,
+    "base": "-4000000000001",
+    "results": [
+      {
+        "event": "mean",
+        "alpha": 0,
+        "lam": 4,
+        "floor": "-7636514732733",
+        "bound": "192676077051"
+      },
+      {
+        "event": "near",
+        "alpha": 2,
+        "lam": 8,
+        "floor": "-16908761161404",
+        "bound": "1062692765058"
+      },
+      {
+        "event": "perfect",
+        "alpha": 0,
+        "lam": 8,
+        "floor": "-15648979485567",
+        "bound": "905220055579"
+      }
+    ],
+    "p": "904361000000",
+    "mean": "192676077051",
+    "bondFraction": "32112679508",
+    "occupiedPairCount": "96338038525"
+  },
+  {
+    "L": 8,
+    "states": 70,
+    "edges": 160,
+    "seam": 20,
+    "idealCross": 16,
+    "blockP": "887697",
+    "priorFails": true,
+    "base": "-5226251859506",
+    "results": [
+      {
+        "event": "perfect",
+        "alpha": 0,
+        "lam": 8,
+        "floor": "-18103194897058",
+        "bound": "872727012739"
+      },
+      {
+        "event": "mean",
+        "alpha": 0,
+        "lam": 4,
+        "floor": "-10044063029120",
+        "bound": "269328941508"
+      },
+      {
+        "event": "near",
+        "alpha": 2,
+        "lam": 8,
+        "floor": "-19663594574781",
+        "bound": "1067776972454"
+      }
+    ],
+    "p": "872727012739",
+    "mean": "269328941508",
+    "bondFraction": "33666117688",
+    "occupiedPairCount": "134664470754"
+  },
+  {
+    "L": 16,
+    "states": 12870,
+    "edges": 54912,
+    "seam": 3432,
+    "idealCross": 32,
+    "blockP": "825534",
+    "priorFails": true,
+    "base": "-10251661791054",
+    "results": [
+      {
+        "event": "perfect",
+        "alpha": 1,
+        "lam": 8,
+        "floor": "-28480836995822",
+        "bound": "800181560954"
+      },
+      {
+        "event": "mean",
+        "alpha": 0,
+        "lam": 4,
+        "floor": "-19970841765139",
+        "bound": "527135685764"
+      },
+      {
+        "event": "near",
+        "alpha": 2,
+        "lam": 8,
+        "floor": "-30513642404017",
+        "bound": "1054282236978"
+      },
+      {
+        "event": "perfect",
+        "alpha": 0,
+        "lam": 8,
+        "floor": "-28759007634656",
+        "bound": "834952890808"
+      }
+    ],
+    "p": "800181560954",
+    "mean": "527135685764",
+    "bondFraction": "32945980360",
+    "occupiedPairCount": "263567842882"
+  }
+]

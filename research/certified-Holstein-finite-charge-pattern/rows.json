@@ -1,0 +1,153 @@
+[
+  {
+    "L": 6,
+    "states": 20,
+    "edges": 36,
+    "defectHistogram": {
+      "0": 2,
+      "2": 12,
+      "4": 6
+    },
+    "base": "-4000000000001",
+    "block": {
+      "pUpper": "904361",
+      "scale": "1000000",
+      "nextFails": true,
+      "defectLower12": "191278000000"
+    },
+    "rows": [
+      {
+        "alpha": 0,
+        "event": "mean",
+        "lam": 4,
+        "floor": "-7636514732733",
+        "bound": "192676077051"
+      },
+      {
+        "alpha": 2,
+        "event": "near",
+        "lam": 8,
+        "floor": "-16908761161404",
+        "bound": "1062692765058"
+      },
+      {
+        "alpha": 0,
+        "event": "perfect",
+        "lam": 8,
+        "floor": "-15648979485567",
+        "bound": "905220055579"
+      }
+    ],
+    "best": {
+      "pUpper12": "904361000000",
+      "meanDefectLower12": "192676077051",
+      "bondFractionLower12": "32112679508",
+      "adjacentOccupiedPairMeanLower12": "96338038525"
+    }
+  },
+  {
+    "L": 8,
+    "states": 70,
+    "edges": 160,
+    "defectHistogram": {
+      "0": 2,
+      "2": 24,
+      "4": 36,
+      "6": 8
+    },
+    "base": "-5226251859506",
+    "block": {
+      "pUpper": "887697",
+      "scale": "1000000",
+      "nextFails": true,
+      "defectLower12": "224606000000"
+    },
+    "rows": [
+      {
+        "alpha": 0,
+        "event": "perfect",
+        "lam": 8,
+        "floor": "-18103194897058",
+        "bound": "872727012739"
+      },
+      {
+        "alpha": 0,
+        "event": "mean",
+        "lam": 4,
+        "floor": "-10044063029120",
+        "bound": "269328941508"
+      },
+      {
+        "alpha": 2,
+        "event": "near",
+        "lam": 8,
+        "floor": "-19663594574781",
+        "bound": "1067776972454"
+      }
+    ],
+    "best": {
+      "pUpper12": "872727012739",
+      "meanDefectLower12": "269328941508",
+      "bondFractionLower12": "33666117688",
+      "adjacentOccupiedPairMeanLower12": "134664470754"
+    }
+  },
+  {
+    "L": 16,
+    "states": 12870,
+    "edges": 54912,
+    "defectHistogram": {
+      "0": 2,
+      "2": 112,
+      "4": 1176,
+      "6": 3920,
+      "8": 4900,
+      "10": 2352,
+      "12": 392,
+      "14": 16
+    },
+    "base": "-10251661791054",
+    "block": {
+      "pUpper": "825534",
+      "scale": "1000000",
+      "nextFails": true,
+      "defectLower12": "348932000000"
+    },
+    "rows": [
+      {
+        "alpha": 1,
+        "event": "perfect",
+        "lam": 8,
+        "floor": "-28480836995822",
+        "bound": "800181560954"
+      },
+      {
+        "alpha": 0,
+        "event": "mean",
+        "lam": 4,
+        "floor": "-19970841765139",
+        "bound": "527135685764"
+      },
+      {
+        "alpha": 2,
+        "event": "near",
+        "lam": 8,
+        "floor": "-30513642404017",
+        "bound": "1054282236978"
+      },
+      {
+        "alpha": 0,
+        "event": "perfect",
+        "lam": 8,
+        "floor": "-28759007634656",
+        "bound": "834952890808"
+      }
+    ],
+    "best": {
+      "pUpper12": "800181560954",
+      "meanDefectLower12": "527135685764",
+      "bondFractionLower12": "32945980360",
+      "adjacentOccupiedPairMeanLower12": "263567842882"
+    }
+  }
+]

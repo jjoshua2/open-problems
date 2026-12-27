@@ -1,0 +1,62 @@
+{
+  "actual": [
+    {
+      "id": "chain_6_P_f3_w1_g1.5",
+      "pin": "331226c334a704341beebb4e10f3acb8eef4ec42",
+      "live": "331226c334a704341beebb4e10f3acb8eef4ec42",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1.5,
+        "spinless": true,
+        "N": 3
+      },
+      "lower": [
+        "Holstein/chain_6_P_f3_w1_g1.5,-90131415711/10000000000,-90131415711/10000000000,-9.0131415711,-9.0131415711,1,HOL-RELATIVE-OSCILLATOR-EDGE-SCHUR,\"ready; original full oscillator lower, independently audited capacity and infinite Jacobi Schur\",Actual O12 P6 AP8 Holstein full relative oscillator edge Schur lower transfers,7910,2,2ba1a403305334e581f6d40d45dbc16ae8e71100,https://github.com/jjoshua2/open-problems/blob/bdb7edd1d34ff05a016d87f1a07ec46947512d80/CERTIFIED_LOWER_BOUNDS.md#L7910"
+      ],
+      "upper": [
+        "| Holstein/chain_6_P_f3_w1_g1.5 | -8.407219040940 t total | -8.407219040940 | Exact full coherent-state nine-profile signed Rayleigh | First dedicated U, inherited L -9.0131415711 unchanged; nominal stronger | [Independent proof](research/certified-Holstein-P6-AP8-coherent-profile-heldout/independent/INDEPENDENT_AUDIT.md) |"
+      ]
+    },
+    {
+      "id": "chain_8_A_f4_w1_g1.5",
+      "pin": "050366553bf46df294ff7cc8c4b03c5c10ea1b43",
+      "live": "050366553bf46df294ff7cc8c4b03c5c10ea1b43",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1.5,
+        "spinless": true,
+        "N": 4
+      },
+      "lower": [
+        "Holstein/chain_8_A_f4_w1_g1.5,-14981952543/1250000000,-14981952543/1250000000,-11.9855620344,-11.9855620344,1,HOL-RELATIVE-OSCILLATOR-EDGE-SCHUR,\"ready; original full oscillator lower, independently audited capacity and infinite Jacobi Schur\",Actual O12 P6 AP8 Holstein full relative oscillator edge Schur lower transfers,7911,2,2ba1a403305334e581f6d40d45dbc16ae8e71100,https://github.com/jjoshua2/open-problems/blob/bdb7edd1d34ff05a016d87f1a07ec46947512d80/CERTIFIED_LOWER_BOUNDS.md#L7911"
+      ],
+      "upper": [
+        "| Holstein/chain_8_A_f4_w1_g1.5 | -11.121378795152 t total | -11.121378795152 | Exact full coherent-state nine-profile signed Rayleigh | First dedicated U, inherited L -11.9855620344 unchanged; nominal stronger | [Independent proof](research/certified-Holstein-P6-AP8-coherent-profile-heldout/independent/INDEPENDENT_AUDIT.md) |"
+      ]
+    },
+    {
+      "id": "chain_16_A_f8_w1_g1.5",
+      "pin": "54f057a69cddb4f83335aaa892a93ed674f05012",
+      "live": "54f057a69cddb4f83335aaa892a93ed674f05012",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1.5,
+        "spinless": true,
+        "N": 8
+      },
+      "lower": [
+        "Holstein/chain_16_A_f8_w1_g1.5,-14987456311/625000000,-14987456311/625000000,-23.9799300976,-23.9799300976,1,HOL-RELATIVE-OSCILLATOR-EDGE-SCHUR,\"ready; original full oscillator lower, independently audited capacity and both Jacobi parity tails\",Actual AP16 full relative oscillator edge Schur heldout lower,7919,2,2ba1a403305334e581f6d40d45dbc16ae8e71100,https://github.com/jjoshua2/open-problems/blob/bdb7edd1d34ff05a016d87f1a07ec46947512d80/CERTIFIED_LOWER_BOUNDS.md#L7919"
+      ],
+      "upper": [
+        "| Holstein/chain_16_A_f8_w1_g1.5 | -22.079384508195 t total | -22.079384508195 | Exact full-space signed profile-wise coherent Rayleigh | Strict own U gain .009171622287, .05 target fails, nominal stronger | [Independent proof](research/certified-Holstein-AP16-profile-wise-signed-amplitude-upper/independent/INDEPENDENT_AUDIT.md) |"
+      ]
+    }
+  ],
+  "donor68": "6e4374678bafff9ba67ae98784120bae96c9483f",
+  "donor68inputs": "15862bf3cc5b0e115199963444cadf6532f845c3",
+  "donor16": "b0682464227af89aeb29809a1f982b203ed46cd1",
+  "donor16index": "71155852c3d86170dadeefd5b241761e84199a67"
+}
