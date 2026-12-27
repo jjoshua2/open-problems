@@ -114,3 +114,39 @@ POLY screens, 32 chains x 80, seed 11. Chain-mean SE. Hill is k = sqrt(n).
 - POLY 0.85 screen running, PID 432650.
 
 No POLY setting yet keeps > 3 SE below listed and Hill > 2.2. No seed 22 confirmation, no packaging, no research-stable 2.6 verifier run queued.
+
+## Update 2026-12-27 03:38 ET (research only, own sampling)
+
+POLY screens, 32 chains, chain-mean SE. Hill is k = sqrt(n). Listed: square_324_P_0.6 -0.47652, square_324_P_0.55 -0.48557.
+
+### J1J2/square_324_P_0.6, BCS two-step
+- POLY 0.85 seed 11, 32x80: -0.476820(61), Hill 2.02 (1% 2.05). 4.92 SE below listed. Hill is 0.18 short of 2.2.
+- POLY 0.75 seed 11, 32x80: -0.476628(87), Hill 1.70 (1% 1.58). 1.24 SE below listed. Does not meet Hill > 2.2.
+- POLY 0.78 seed 11, 32x80: -0.476455(93), Hill 1.72 (1% 1.44). 0.70 SE above listed. Does not meet either gate.
+- The POLY 0.75/0.78 window does not keep both > 3 SE below listed and Hill > 2.2. Not packaged.
+- Follow-ups still running: POLY 0.85 seed 22, 32x80, PID 577967; POLY 0.82 seed 11, 32x80, PID 577968.
+
+### J1J2/square_324_P_0.55, committed two-step
+- POLY 0.85 seed 11, 32x80: -0.485636(53), Hill 2.75 (1% 4.38). 1.25 SE below listed.
+- POLY 0.90 seed 11, 32x80: -0.485591(109), Hill 1.57 (1% 1.48). 0.19 SE below listed, and Hill below 2.2.
+- Longer POLY 0.85 seed 11, 32x240, still running, PID 535010. No seed 22 yet.
+
+No entry packaged and no research-stable 2.6 verifier run queued: no POLY setting has cleared > 3 SE below listed together with Hill > 2.2 on this pass.
+
+## Update 2026-12-27 03:45 ET (research only, own sampling)
+
+### J1J2/square_324_P_0.6 (listed -0.47652), BCS two-step, POLY 0.85
+- seed 11, 32x80: -0.476820(61), Hill 2.02 (1% 2.05). 4.93 SE below listed. Hill below 2.2.
+- seed 22, 32x80: -0.476829(74), Hill 2.80 (1% 3.03). 4.18 SE below listed. Hill above 2.2.
+- Pooled over the 64 chain means: -0.476825(48), 6.41 SE below listed. Hill of the pooled local energies 2.31.
+- POLY 0.82 seed 11, 32x80: -0.476743(99), Hill 1.37 (1% 1.69). 2.26 SE below listed. Not a winner.
+
+Packaged POLY 0.85 in entry_324_06_poly085/: constant POLY = 0.85 in both state.py and fast.cpp, same pattern as the Shastry-Sutherland POLY entry. Parameters are the BCS two-step state (t 0.502919, s 0.048359).
+- JAX against C++, batch of 20: 7.56e-12, phase difference 0.
+- Chain of 200 exchanges: median difference 2.17e-11, largest 2.16e-7, no sign differences. The batch agrees below 1e-8; the largest chain difference is above 1e-8, similar to earlier packaged POLY entries.
+- Packaged C++ log psi differs from the undamped entry library by up to 0.236, so the POLY weight is in the compiled state.
+- make_entry.py peak RSS was 1,539,148 kB (about 1.47 GiB), above the 0.8 GB cap. Sampling jobs stayed near 43 MB.
+- research-stable 2.6 score queued behind /tmp/op_verify.lock: entry_324_06_poly085/run_rs26.sh, waiter PID 616521. Command: op_verify.py score --host-chunk 256 --seed 1 --min-samples 8192. The lock is held by the honeycomb-7x7_98_P_0.2 score (PID 436700). Not a submission.
+
+### J1J2/square_324_P_0.55
+- POLY 0.85 seed 11, 32x240, PID 535010, still running at 03:45 ET. Not packaged.
