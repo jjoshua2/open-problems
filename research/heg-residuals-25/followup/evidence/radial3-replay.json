@@ -1,0 +1,432 @@
+{
+  "diagnostic_only": true,
+  "qualified": false,
+  "seeds": [
+    510280,
+    510281
+  ],
+  "instance_id": "HEG3D/sc_14_P_7_7_40",
+  "source_sha256": "fd507a20ec0e0d74ed62ea089f582b5920c8e378bed59b1facd877f6f24f76bf",
+  "checkpoint_sha256": "b8724732e5c92b88d6f43679e9be127ac74e4df1d0433131996437cbe23f8978",
+  "archive_shape": [
+    128,
+    1024
+  ],
+  "sampler": "pooled independent native collective and single",
+  "scope": "HEG physics replay, spread checks and residuals. No score or qualification.",
+  "checks": [
+    {
+      "name": "spread_replay",
+      "positions": 4096,
+      "log_error": 5.1514348342607263e-14,
+      "phase_error": 1.2246467991473532e-16,
+      "pass": true
+    },
+    {
+      "name": "madelung",
+      "value": 3.469446951953614e-18,
+      "pass": true,
+      "detail": "xi -0.0182574169000949 (kappa 0.0257392) vs hf.mjs formula -0.0182574169000949"
+    },
+    {
+      "name": "kinetic_estimators",
+      "value": 1.1048062449510854,
+      "pass": true,
+      "status": "pass",
+      "detail": "mean -1/2 (lap + grad^2) log psi 0.02756426 vs mean 1/2 |grad log psi|^2 0.02775014 (difference -1.86e-04 +- 1.68e-04)"
+    },
+    {
+      "name": "antisymmetry",
+      "value": 3.019806626980426e-14,
+      "pass": true,
+      "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (20 pairs)"
+    },
+    {
+      "name": "twist",
+      "value": 1.0658141036401503e-14,
+      "pass": true,
+      "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+    },
+    {
+      "name": "kinetic_paths",
+      "value": 4.5932837762843737e-07,
+      "pass": true,
+      "mean_gap": 6.907318120252803e-11,
+      "mean_limit": 2.3816408118388143e-06,
+      "detail": "reverse-over-reverse Hessian trace vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 4.59e-07); mean 0.02735238 vs 0.02735238, gap 6.91e-11 (limit 2.38e-06: 0.1 of the error bar 1.38e-05); recorded vs independent path: largest 4.59e-07, mean gap 6.91e-11",
+      "recorded_max_diff": 4.5932837733006493e-07,
+      "recorded_mean_gap": 6.907318467197499e-11
+    },
+    {
+      "name": "continuity",
+      "value": 1.0693446128584583e-11,
+      "pass": true,
+      "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+    },
+    {
+      "name": "gradient",
+      "value": 2.8163910388062354,
+      "pass": true,
+      "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 64.48 bohr, times 64.48 bohr (max 1000)"
+    },
+    {
+      "name": "compression",
+      "value": 6.403279962078198,
+      "pass": true,
+      "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 6.4 (electron 7 to 1 x 0.5)"
+    }
+  ],
+  "diagnostics": {
+    "diagnostic_only": true,
+    "methods": [
+      "revrev",
+      "fdpsi"
+    ],
+    "kinetic": {
+      "units": "microhartree/electron",
+      "comparisons": {
+        "fresh_vs_independent": {
+          "n": 256,
+          "rms": 0.003109111848547839,
+          "mean_real": 4.933798465712482e-06,
+          "max_abs": 0.03280916983060267,
+          "p95": 0.0012174061430326813
+        },
+        "recorded_vs_independent": {
+          "n": 256,
+          "rms": 0.0031091118475981166,
+          "mean_real": 4.933799083622983e-06,
+          "max_abs": 0.032809169809290356,
+          "p95": 0.001217406143900043
+        },
+        "recorded_vs_fresh": {
+          "n": 256,
+          "rms": 6.566687760597611e-12,
+          "mean_real": 6.179105350220121e-13,
+          "max_abs": 2.8003393255054173e-11,
+          "p95": 1.2948471659969739e-11
+        }
+      },
+      "strata": {
+        "closest_pair_bohr": {
+          "median": 38.03738673712678,
+          "low": {
+            "fresh_vs_independent": {
+              "n": 128,
+              "rms": 0.004276432425093919,
+              "mean_real": -0.00026062475024055847,
+              "max_abs": 0.03280916983060267,
+              "p95": 0.0013135450312768652
+            },
+            "recorded_vs_independent": {
+              "n": 128,
+              "rms": 0.004276432423662555,
+              "mean_real": -0.00026062474912671014,
+              "max_abs": 0.032809169809290356,
+              "p95": 0.0013135450398637464
+            },
+            "recorded_vs_fresh": {
+              "n": 128,
+              "rms": 7.441858077466547e-12,
+              "mean_real": 1.1138483256394053e-12,
+              "max_abs": 2.8003393255054173e-11,
+              "p95": 1.4413693453071578e-11
+            }
+          },
+          "high": {
+            "fresh_vs_independent": {
+              "n": 128,
+              "rms": 0.00102238871627501,
+              "mean_real": 0.00027049234717198343,
+              "max_abs": 0.010061794215766268,
+              "p95": 0.0010677741644988085
+            },
+            "recorded_vs_independent": {
+              "n": 128,
+              "rms": 0.0010223887164858365,
+              "mean_real": 0.0002704923472939562,
+              "max_abs": 0.010061794216757538,
+              "p95": 0.0010677741624914856
+            },
+            "recorded_vs_fresh": {
+              "n": 128,
+              "rms": 5.555314990638322e-12,
+              "mean_real": 1.2197274440461945e-13,
+              "max_abs": 1.2886517250113425e-11,
+              "p95": 1.1312875239763034e-11
+            }
+          }
+        },
+        "logabs": {
+          "median": 9.334219486541468,
+          "low": {
+            "fresh_vs_independent": {
+              "n": 128,
+              "rms": 0.003316394289929701,
+              "mean_real": -6.552000886349393e-05,
+              "max_abs": 0.03280916983060267,
+              "p95": 0.0011464075326811968
+            },
+            "recorded_vs_independent": {
+              "n": 128,
+              "rms": 0.00331639428792019,
+              "mean_real": -6.552000760831213e-05,
+              "max_abs": 0.032809169809290356,
+              "p95": 0.0011464075330157508
+            },
+            "recorded_vs_fresh": {
+              "n": 128,
+              "rms": 7.572888838055166e-12,
+              "mean_real": 1.2551818231241225e-12,
+              "max_abs": 2.8003393255054173e-11,
+              "p95": 1.4125605447239716e-11
+            }
+          },
+          "high": {
+            "fresh_vs_independent": {
+              "n": 128,
+              "rms": 0.0028869849128949038,
+              "mean_real": 7.53876057949189e-05,
+              "max_abs": 0.030465732274244574,
+              "p95": 0.0012295851966316407
+            },
+            "recorded_vs_independent": {
+              "n": 128,
+              "rms": 0.0028869849131577196,
+              "mean_real": 7.538760577555807e-05,
+              "max_abs": 0.03046573227672275,
+              "p95": 0.0012295851988867812
+            },
+            "recorded_vs_fresh": {
+              "n": 128,
+              "rms": 5.375326123764437e-12,
+              "mean_real": -1.936075308009835e-14,
+              "max_abs": 1.5364693644366008e-11,
+              "p95": 9.739233229412641e-12
+            }
+          }
+        }
+      },
+      "rms_alert": {
+        "fresh_vs_independent": 0.25,
+        "recorded_vs_independent": 0.25,
+        "recorded_vs_fresh": 0.05
+      },
+      "peak_multiplier": 4,
+      "alerts": [],
+      "followup": {
+        "n": 0
+      }
+    },
+    "residuals": {
+      "train_chains": 64,
+      "test_chains": 64,
+      "draws_per_chain": 32,
+      "baseline": "training mean",
+      "models": {
+        "charge": {
+          "heldout_r2": -0.000183879722095881,
+          "rank": 4
+        },
+        "charge_spin": {
+          "heldout_r2": -0.003395043771399875,
+          "rank": 8
+        },
+        "all": {
+          "heldout_r2": -0.0024840156597190077,
+          "rank": 9
+        },
+        "extended": {
+          "heldout_r2": -0.016261158801457176,
+          "rank": 27
+        }
+      },
+      "shell_k2": [
+        0.0016346645988084226,
+        0.0032693291976168453,
+        0.004903993796425268,
+        0.0065386583952336905,
+        0.008173322994042113,
+        0.009807987592850535,
+        0.013077316790467381,
+        0.014711981389275805,
+        0.01634664598808423,
+        0.017981310586892653,
+        0.019615975185701073,
+        0.021250639784509494,
+        0.02288530438331792
+      ],
+      "gradient_units": "microhartree/electron per training SD of log amplitude",
+      "gradients": {
+        "charge_1": {
+          "train": -8.756639595036008,
+          "test": -10.881861764989049,
+          "train_chain_se": 13.421032089313771,
+          "test_chain_se": 10.95091662613682
+        },
+        "charge_2": {
+          "train": -0.9196764136554221,
+          "test": -2.669090083844003,
+          "train_chain_se": 11.527582000983386,
+          "test_chain_se": 11.330359788247828
+        },
+        "charge_3": {
+          "train": -10.945866731681702,
+          "test": -0.8809639568274916,
+          "train_chain_se": 11.755045000796148,
+          "test_chain_se": 12.619354478846512
+        },
+        "charge_4": {
+          "train": -5.296077295521043,
+          "test": 3.2494320184086556,
+          "train_chain_se": 10.10857689549357,
+          "test_chain_se": 11.271730552895525
+        },
+        "charge_5": {
+          "train": 3.1666108716083063,
+          "test": 14.579564172175608,
+          "train_chain_se": 8.546736242081648,
+          "test_chain_se": 11.185640592326362
+        },
+        "charge_6": {
+          "train": 9.4337366141103,
+          "test": -18.08721291761675,
+          "train_chain_se": 11.846595290143684,
+          "test_chain_se": 11.10941677217847
+        },
+        "charge_7": {
+          "train": -13.94244675306615,
+          "test": -7.553528533478306,
+          "train_chain_se": 9.54318392748668,
+          "test_chain_se": 12.238616835213458
+        },
+        "charge_8": {
+          "train": 7.804631534527095,
+          "test": -7.577743213802277,
+          "train_chain_se": 11.697187231528728,
+          "test_chain_se": 10.477541722890738
+        },
+        "charge_9": {
+          "train": 12.84280210551755,
+          "test": -1.810758834127796,
+          "train_chain_se": 11.116151804895404,
+          "test_chain_se": 10.84355591653142
+        },
+        "charge_10": {
+          "train": -22.343720236778207,
+          "test": 4.616233896101867,
+          "train_chain_se": 10.922944881923765,
+          "test_chain_se": 9.954013806234391
+        },
+        "charge_11": {
+          "train": -8.368494923197828,
+          "test": 5.727124458285942,
+          "train_chain_se": 11.21343158780224,
+          "test_chain_se": 12.169009512878961
+        },
+        "charge_12": {
+          "train": 14.687826171584211,
+          "test": 0.9039948308213642,
+          "train_chain_se": 10.340264505224523,
+          "test_chain_se": 10.328466832934135
+        },
+        "charge_13": {
+          "train": -2.1387503885236656,
+          "test": 9.769293231890606,
+          "train_chain_se": 11.426244923541363,
+          "test_chain_se": 11.071301328483539
+        },
+        "spin_1": {
+          "train": 4.129931734999344,
+          "test": 18.426071880169413,
+          "train_chain_se": 10.397859208549571,
+          "test_chain_se": 8.812917159294793
+        },
+        "spin_2": {
+          "train": -5.542008897180061,
+          "test": -5.741585379718438,
+          "train_chain_se": 11.38516334031045,
+          "test_chain_se": 11.612280643218247
+        },
+        "spin_3": {
+          "train": 4.898960369414246,
+          "test": -9.48761982489422,
+          "train_chain_se": 10.359090045637192,
+          "test_chain_se": 9.52031598822267
+        },
+        "spin_4": {
+          "train": 17.339569010346715,
+          "test": -13.030680775561482,
+          "train_chain_se": 11.576899801591914,
+          "test_chain_se": 13.214149881649158
+        },
+        "spin_5": {
+          "train": 2.4932791759875688,
+          "test": 2.375971610470396,
+          "train_chain_se": 10.311375460625893,
+          "test_chain_se": 9.20930791212112
+        },
+        "spin_6": {
+          "train": -6.044898829342988,
+          "test": 0.9463983436085197,
+          "train_chain_se": 9.305079761198561,
+          "test_chain_se": 12.082579008170066
+        },
+        "spin_7": {
+          "train": -11.56410813380692,
+          "test": 5.091240532355224,
+          "train_chain_se": 12.087408323875602,
+          "test_chain_se": 10.90774739420191
+        },
+        "spin_8": {
+          "train": -3.762102755823706,
+          "test": -6.283880103487645,
+          "train_chain_se": 11.288911494347122,
+          "test_chain_se": 10.548549971268047
+        },
+        "spin_9": {
+          "train": 7.818078750336145,
+          "test": -11.894999407699181,
+          "train_chain_se": 8.761735713947973,
+          "test_chain_se": 12.021318701846674
+        },
+        "spin_10": {
+          "train": 0.8063803439027484,
+          "test": 3.538014343485048,
+          "train_chain_se": 11.048247814350272,
+          "test_chain_se": 9.436478290210053
+        },
+        "spin_11": {
+          "train": -16.03313537124764,
+          "test": 21.1119767703576,
+          "train_chain_se": 10.291974893066799,
+          "test_chain_se": 9.205488773628847
+        },
+        "spin_12": {
+          "train": 0.09928934826337121,
+          "test": 0.6662392930307794,
+          "train_chain_se": 11.273110677892179,
+          "test_chain_se": 10.802639146501534
+        },
+        "spin_13": {
+          "train": -0.3234037398093435,
+          "test": 18.053288651540953,
+          "train_chain_se": 10.958341434156312,
+          "test_chain_se": 11.820526277557917
+        },
+        "closest_pair_rs": {
+          "train": 9.257333853590042,
+          "test": 24.404089739951342,
+          "train_chain_se": 11.638364985159535,
+          "test_chain_se": 11.28494090077964
+        }
+      }
+    }
+  },
+  "energy_rhat": {
+    "rhat": 1.0011383828942795,
+    "rhat_bulk": 1.0011383828942795,
+    "rhat_folded": 1.0002721913470656
+  },
+  "all_checks": true
+}
