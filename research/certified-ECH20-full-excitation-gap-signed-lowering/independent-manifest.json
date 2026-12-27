@@ -1,0 +1,22 @@
+{
+  "status": "Independent exact PASS full finite physical gap; no first spin label",
+  "instance": "Heisenberg/edge-centered-honeycomb-2x2_20_P",
+  "files": {
+    "author-manifest.json": "3a6883828f64dbcffd9cf11fc38a76ff09e3e7be",
+    "alternate.js": "1fc55bc0cfdb821f328b2600d27c42a6b2c89e8c",
+    "alternate-rows.json": "9240f328f0e7455ff176e343fe58398de53475df",
+    "source-fresh.json": "60372edb989112e5f9ba893adef560d3c73f9545",
+    "donor.json": "5a0136dd531a978b8f707ef3f25d3533639d8590",
+    "priorRows.json": "3ec60098126fbcd3770fb629dadd9e395aae2e87",
+    "sourcePins.json": "0d7b0a5476ede4032fbf6b0a907b7e234bef40ce",
+    "author-note.md": "ac469418cdf1cab48e74092af260343d5b8ac40f",
+    "preregister.md": "3f871589c651a99a9d90ec50a21d0cfe99900abd",
+    "replay.js": "058d9d3cfca76bd227cbc1ca0f67547fe81e138f",
+    "transfer.json": "fc361faae772a82b3377d1bb984193d3979d97a6",
+    "q.json": "4ef6827e8409397fdd664c5719f5ba224e517355",
+    "trees.json": "5c70a072b6b25367fa098623ad5f395b08c75551",
+    "full.json": "716d7b283fd682e10bdcfc7e5212e1658b603766",
+    "INDEPENDENT.md": "264561607710c873d46e3d714c313f82684a8328"
+  },
+  "readbackVerified": true
+}
