@@ -920,3 +920,11 @@ Actual Holstein/chain_30_P_f1_w0.5_g1.28452, exact g=1.28452325787, t=1,ω=.5 sp
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_30_P_f1_w0.5_g1.28452 | −3.654256624079 t total | −3.654256624079 | Exact adaptive residual full oscillator Rayleigh |
+
+## Neutral Be rotational scalar singlet CI exact upper (December 27)
+
+Actual Atom/Be_q0_s0_none all-electron continuum Z4. Independent exact signed 4×4 CI of closed core plus s² and scalar p² valence, U−14.579237970169 Ha total (≥.050540121867 improvement vs prior exact singlet trial−14.528697848302). First dedicated register row; nominal FermiNet stronger. No full lower change or actual ground spin. [Independent FULL PASS](research/certified-Be-scalar-CI-spin-parity/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Be_q0_s0_none | −14.579237970169 Ha total | −14.579237970169 | Exact scalar singlet CI full continuum |

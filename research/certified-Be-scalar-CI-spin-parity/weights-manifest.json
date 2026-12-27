@@ -1,0 +1,42 @@
+{
+  "files": [
+    "weights-1.json",
+    "weights-2.json",
+    "weights-3.json",
+    "weights-4.json",
+    "weights-5.json",
+    "weights-6.json"
+  ],
+  "blobs": [
+    {
+      "name": "weights-1.json",
+      "sha": "dbd38ba6ceb8c37277617981d4172b9f144bbdb3",
+      "length": 30923
+    },
+    {
+      "name": "weights-2.json",
+      "sha": "ea8f22096c9b568763fcf07cae8fd972223a63d4",
+      "length": 28856
+    },
+    {
+      "name": "weights-3.json",
+      "sha": "09e7ad973716a7d3d813e8575594c5202c17fe56",
+      "length": 30355
+    },
+    {
+      "name": "weights-4.json",
+      "sha": "6dd060c7eddd8fd2ed9dd0b511b9e7ce721fd25f",
+      "length": 30653
+    },
+    {
+      "name": "weights-5.json",
+      "sha": "1d9e1adbf164b1d5914445027c1eba0a27e2b0b0",
+      "length": 30527
+    },
+    {
+      "name": "weights-6.json",
+      "sha": "88389f3b3aa4abcaffdbd72ed6c7324857016fa8",
+      "length": 15271
+    }
+  ]
+}

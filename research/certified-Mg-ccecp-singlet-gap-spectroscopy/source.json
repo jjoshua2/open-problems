@@ -1,0 +1,29 @@
+{
+  "official": {
+    "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Atom/Mg_q0_s0_none_ccecp.json",
+    "sha": "22f0a8edc55482830b9ad652c262da1202093dcc",
+    "pinLiveIdentical": true
+  },
+  "ecp": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+  "priorQ": "75c337f6a66645c07f813d7ca45132cf4dfcb94c",
+  "registry": {
+    "physical": "20509fb502253ff36794faebc1262085a5074a26",
+    "lower": "8b12cd106bac991a66b90c3c6e5af5c1b8adad79",
+    "upper": "7fea8d7e4ebcff5db54c8a800865e8264dfcf432",
+    "L": "-229653/250000",
+    "U": "-808768295698/1000000000000"
+  },
+  "priorProofs": {
+    "MgLower": "80a15aef7cbb9fcd338555ded16f1f8d30ea93ec",
+    "MgLowerAudit": "911e1fc48f04dd94ed24e6f45df04bb04d1afa17",
+    "MgLowerCode": "e768cc7c376970aa98f3459c3b1d6bd3a949cc9e",
+    "BInertiaCode": "c77982ab83a18288108f3b585dfbdf0fe98cc3f1",
+    "BInertiaAudit": "a42dece07b473516281f05abaa00081127f0ce50",
+    "MgAngular": "da4a8d6aa0088b7b09fb9553462adae663a5925c",
+    "MgAngularAudit": "c678d2f7cf39f2bca7744a24834062e83bd19c17",
+    "MgAngularRows": "5c4b425f4d676288bc39f97f549cbc1855bdec91"
+  },
+  "knownNominalVMC": "-0.82346, no sigma, not proof input"
+}
