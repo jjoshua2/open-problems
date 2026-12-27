@@ -2,7 +2,7 @@
 item: X-heg91-gamma
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-26T15:36Z
 branch: codex/heg-cross-motion
 ---
@@ -18,3 +18,5 @@ Target −24442.02 ± .08 µHa/e subject to a live check. Aim for more than thre
 **Prior art**
 
 The completed X-triangular-gas-2d tried a liquid about 3.7 above the target. Try a commensurate crystal with moving nodes. No competing PR found at reservation.
+
+[Completed study](../log/2026-12-27-X-heg91-gamma-Codex.md) on 2026-12-27.

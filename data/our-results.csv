@@ -71,7 +71,7 @@ HEG2D/square_90_P_45_45_30,entered,-0.031905,7.4e-07,sampling,152,log/2026-12-24
 HEG2D/triangular_169_P_169_0_30,started,,,,,claims/X-triangular-gas-2d.md
 HEG2D/triangular_16_P_16_0_30,not submitted,-0.0318788,8.8e-06,sampling,,log/2026-12-24-X-tri16-rs30-muse.md
 HEG2D/triangular_91_P_91_0_30,started,,,,,claims/X-triangular-gas-2d.md
-HEG2D/triangular_91_P_91_0_40,started,,,,,claims/X-triangular-gas-2d.md
+HEG2D/triangular_91_P_91_0_40,not submitted,-0.024430104,2.35e-7,sampling,,log/2026-12-27-X-heg91-gamma-Codex.md
 HEG3D/bcc_216_P_108_108_100,started,,,,,claims/X-gas-crystals-3d.md
 HEG3D/bcc_216_P_108_108_125,started,,,,,claims/X-gas-crystals-3d.md
 HEG3D/bcc_216_P_108_108_80,started,,,,,claims/X-gas-crystals-3d.md
@@ -237,7 +237,7 @@ HEG3D/sc_14_P_7_7_15,not submitted,-0.040587992,6.842e-05,sampling,,log/2026-12-
 HEG3D/sc_14_P_7_7_2,entered,-0.0085426,5.1e-06,short run,341,entry text of #341
 HEG3D/sc_14_P_7_7_20,entered,-0.032490732,1.144e-05,sampling,251,log/2026-12-24-X-sc14-rs20-100-muse-MUSE.md
 HEG3D/sc_14_P_7_7_3,entered,-0.07429423,3e-06,short run,328,entry text of #328
-HEG3D/sc_14_P_7_7_30,entered,-0.02297627,1.28e-06,accelerated,52,log/2026-12-23-Q-04-full-checks-Claude.md
+HEG3D/sc_14_P_7_7_30,entered,-0.02297792151170248,2.959670837519727e-06,short run,593,log/2026-12-27-X-heg14-star-pair-Codex.md
 HEG3D/sc_14_P_7_7_4,entered,-0.08283437,2.37e-06,short run,329,entry text of #329
 HEG3D/sc_14_P_7_7_40,entered,-0.0178306319,9.75248311e-07,passed,51,log/2026-12-23-Q-04-3d14-rs40-Claude.md
 HEG3D/sc_14_P_7_7_5,entered,-0.079932,2.8e-06,short run,342,entry text of #342

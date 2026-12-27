@@ -397,7 +397,7 @@ HEG2D/square_90_P_45_45_30,HEG2D,entered,True,-0.0317373,2.0000000000000002e-07,
 HEG2D/triangular_16_P_16_0_30,HEG2D,progress,True,-0.031990687,3e-09,-0.0318788,8.8e-06,-0.3497,False,sampling,,log/2026-12-24-X-tri16-rs30-muse.md,
 HEG2D/triangular_169_P_169_0_30,HEG2D,progress,True,-0.03192077,3e-08,,,,,,,claims/X-triangular-gas-2d.md,
 HEG2D/triangular_91_P_91_0_30,HEG2D,progress,True,-0.031942895799999996,1.2169999999999998e-07,,,,,,,claims/X-triangular-gas-2d.md,
-HEG2D/triangular_91_P_91_0_40,HEG2D,progress,True,-0.0244420227,7.906e-08,,,,,,,claims/X-triangular-gas-2d.md,
+HEG2D/triangular_91_P_91_0_40,HEG2D,progress,True,-0.0244420227,7.906e-08,-0.024430104,2.35e-07,-0.04876,False,sampling,,log/2026-12-27-X-heg91-gamma-Codex.md,
 HEG3D/bcc_216_P_108_108_100,HEG3D,progress,True,-0.00765917,9e-08,,,,,,,claims/X-gas-crystals-3d.md,
 HEG3D/bcc_216_P_108_108_125,HEG3D,progress,True,-0.006235030000000001,4e-08,,,,,,,claims/X-gas-crystals-3d.md,
 HEG3D/bcc_216_P_108_108_80,HEG3D,progress,True,-0.0093763,1e-07,,,,,,,claims/X-gas-crystals-3d.md,
@@ -584,7 +584,7 @@ HEG3D/sc_14_P_7_7_15,HEG3D,progress,True,-0.04086192857142857,1.4285714285714285
 HEG3D/sc_14_P_7_7_2,HEG3D,entered,True,-0.008427500000000001,7.142857142857143e-07,-0.0085426,5.1e-06,1.366,True,short run,341,entry text of #341,
 HEG3D/sc_14_P_7_7_20,HEG3D,entered,True,-0.0324553,2e-07,-0.032490732,1.144e-05,0.1092,True,sampling,251,log/2026-12-24-X-sc14-rs20-100-muse-MUSE.md,
 HEG3D/sc_14_P_7_7_3,HEG3D,entered,True,-0.07338895999999999,1.3898399999999999e-05,-0.07429423,3e-06,1.234,True,short run,328,entry text of #328,patunz
-HEG3D/sc_14_P_7_7_30,HEG3D,entered,True,-0.02288344,6.797999999999999e-07,-0.02297627,1.28e-06,0.4057,True,accelerated,52,log/2026-12-23-Q-04-full-checks-Claude.md,patunz
+HEG3D/sc_14_P_7_7_30,HEG3D,entered,True,-0.02288344,6.797999999999999e-07,-0.02297792151170248,2.959670837519727e-06,0.4129,True,short run,593,log/2026-12-27-X-heg14-star-pair-Codex.md,patunz
 HEG3D/sc_14_P_7_7_4,HEG3D,entered,True,-0.08206512,1.02359e-05,-0.08283437,2.37e-06,0.9374,True,short run,329,entry text of #329,patunz
 HEG3D/sc_14_P_7_7_40,HEG3D,passed,True,-0.01774251,5.653999999999999e-07,-0.0178306319,9.75248311e-07,0.4967,True,passed,51,log/2026-12-23-Q-04-3d14-rs40-Claude.md,patunz
 HEG3D/sc_14_P_7_7_5,HEG3D,entered,True,-0.079863,2.1428571428571428e-07,-0.079932,2.8e-06,0.0864,True,short run,342,entry text of #342,

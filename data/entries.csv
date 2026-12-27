@@ -346,3 +346,4 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 397,jjoshua2,Hchain/chain_102_O_R1.8_sto6g,-0.540618359,7.29e-07,full x2,,,log/2026-12-24-X-hchain-mps-long-Claude.md,
 398,jjoshua2,Hchain/chain_102_O_R2.8_sto6g,-0.505570445,2.21e-07,full x2,,,log/2026-12-24-X-hchain-mps-long-Claude.md,
 399,jjoshua2,Hubbard/rectangular-6x48_288_P_126_8,-0.758245,0.000018,full x2,,,log/2026-12-24-X-hubbard-response-6x48-CLAUDE.md,the runs used the warm-up fix
+593,jjoshua2,HEG3D/sc_14_P_7_7_30,-0.02297792151170248,2.959670837519727e-06,short run,,,log/2026-12-27-X-heg14-star-pair-Codex.md,"One reduced upstream alternate run qualified with a log-amplitude R-hat warning. The 8192-draw first screen failed R-hat. Paired research gain over #52 is 3.81 ± .21 µHa/e."

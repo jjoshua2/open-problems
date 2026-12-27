@@ -32,9 +32,9 @@ What the official data does contain from this account is exact rows, submitted t
 
 <!-- BEGIN RESULTS (made by library/results.py, don't edit below) -->
 
-## Evidence behind the 294 open entries
+## Evidence behind the 295 open entries
 
-One pull request can hold several cells: 284 pull requests cover 267 cells.
+One pull request can hold several cells: 285 pull requests cover 267 cells.
 
 | Evidence | Entries |
 |---|---:|
@@ -49,7 +49,7 @@ One pull request can hold several cells: 284 pull requests cover 267 cells.
 | one full verifier run by us | 21 |
 | one full-budget run with our own fast code for the state | 4 |
 | two full verifier runs by us that disagree | 2 |
-| one short verifier run by us, or our sampling pooled with one | 21 |
+| one short verifier run by us, or our sampling pooled with one | 22 |
 | our own sampling, no verifier run | 58 |
 
 ([#88](https://github.com/quantum-many-body-leaderboard/open-problems/pull/88) is a schema change, not an entry.)
@@ -149,7 +149,7 @@ HEG energies are in µHa per electron, with rs the last number in the name. Othe
 | sc_14_P_7_7_8 | -63483.0 ± 4.6 | -63901.7 ± 1.3 | [#332](https://github.com/quantum-many-body-leaderboard/open-problems/pull/332) | 87.4 | one full verifier run by us | [log](log/2026-12-24-X-pair-lifts-3d-CLAUDE.md) |
 | sc_14_P_7_7_9 | -58937.0 ± 3.5 | -59310.8 ± 1.2 | [#333](https://github.com/quantum-many-body-leaderboard/open-problems/pull/333) | 101.7 | one full verifier run by us | [log](log/2026-12-24-X-pair-lifts-3d-CLAUDE.md) |
 | sc_14_P_7_7_20 | -32455.3 ± 0.2 | -32490.7 ± 11.4 | [#251](https://github.com/quantum-many-body-leaderboard/open-problems/pull/251) | 3.1 | our own sampling, no verifier run | [log](log/2026-12-24-X-sc14-rs20-100-muse-MUSE.md) |
-| sc_14_P_7_7_30 | -22883.4 ± 0.7 | -22986.5 ± 8.5 | [#52](https://github.com/quantum-many-body-leaderboard/open-problems/pull/52) | 64.1 | two accelerated runs with the first sampler, second sampler required by the archived checks: **-22976.3 ± 1.3** · [scorecards](audit/followup/accelerated.csv) | [log](log/2026-12-24-X-q02-direct-3d14-rs30-Hubbard.md); our direct sampling agrees, -22978.7 ± 4.7 ([log](log/2026-12-24-X-q02-direct-3d14-rs30-Hubbard.md)) |
+| sc_14_P_7_7_30 | -22883.4 ± 0.7 | -22977.9 ± 3.0 | [#593](https://github.com/quantum-many-body-leaderboard/open-problems/pull/593) | 31.1 | one short verifier run by us, or our sampling pooled with one | [log](log/2026-12-27-X-heg14-star-pair-Codex.md); One reduced upstream alternate run qualified with a log-amplitude R-hat warning. The 8192-draw first screen failed R-hat. Paired research gain over #52 is 3.81 ± .21 µHa/e.; [#52](https://github.com/quantum-many-body-leaderboard/open-problems/pull/52) also open, at -22976.3 ± 1.3 |
 | sc_14_P_7_7_40 | -17742.5 ± 0.6 | -17830.6 ± 1.0 | [#51](https://github.com/quantum-many-body-leaderboard/open-problems/pull/51) | 78.2 | two full verifier runs by us, both passed | [log](log/2026-12-23-Q-04-3d14-rs40-Claude.md); run the verifier's second sampler before a public claim |
 | sc_14_P_7_7_50 | -14626.3 ± 0.1 | -14628.6 ± 1.2 | [#223](https://github.com/quantum-many-body-leaderboard/open-problems/pull/223) | 1.8 | our own sampling, no verifier run | [log](log/2026-12-23-X-firm-sc14-rs50-223-MUSE.md); 1.8 standard errors below the listed value, which is not enough. The entry says that no value is listed, but there is one, from Pescia and others (2024). Eight seeds give -14628.56 ± 1.25 ([log](log/2026-12-23-X-firm-sc14-rs50-223-MUSE.md)) |
 | sc_14_P_7_7_60 | -12207.9 ± 0.4 | -12382.1 ± 0.5 | [#50](https://github.com/quantum-many-body-leaderboard/open-problems/pull/50) | 287.4 | two full verifier runs by us, both passed | [log](log/2026-12-23-Q-04-3d14-rs60-Claude.md); run the verifier's second sampler before a public claim |
@@ -272,8 +272,8 @@ HEG energies are in µHa per electron, with rs the last number in the name. Othe
 
 | System | To beat | Live entry | PR | Margin | Evidence | Log, better states, rivals, warnings |
 |---|---:|---:|---|---:|---|---|
-| rectangular-4x8_32_O_h4_J0.4 | -0.5921438541 | -0.5922910583 | [#335](https://github.com/quantum-many-body-leaderboard/open-problems/pull/335) | below | tensor network or exact, no sampling error | [log](log/2026-12-24-X-tj-rectangular-4x8-6x8-dmrg-Devin.md) |
-| rectangular-6x8_48_O_h6_J0.4 | -0.6062777596 | -0.607526557 | [#334](https://github.com/quantum-many-body-leaderboard/open-problems/pull/334) | below | tensor network or exact, no sampling error | [log](log/2026-12-24-X-tj-rectangular-4x8-6x8-dmrg-Devin.md) |
+| rectangular-4x8_32_O_h4_J0.4 | -0.5921438541 | -0.5922910583 | [#335](https://github.com/quantum-many-body-leaderboard/open-problems/pull/335) | below | tensor network or exact, no sampling error | [log](log/2026-12-24-X-tj-rectangular-4x8-6x8-dmrg-Devin.md); passes research-stable 2.2 verify.py pair, zero warnings, block contraction (2026-12-26) |
+| rectangular-6x8_48_O_h6_J0.4 | -0.6062777596 | -0.607526557 | [#334](https://github.com/quantum-many-body-leaderboard/open-problems/pull/334) | below | tensor network or exact, no sampling error | [log](log/2026-12-24-X-tj-rectangular-4x8-6x8-dmrg-Devin.md); passes research-stable 2.2 verify.py pair, zero warnings, 2.95 Tflop per measurement by block contraction (2026-12-26) |
 | square_64_P_h8_J0.4 | -0.663367 ± 0.000056 | -0.66554 ± 0.00013 | [#109](https://github.com/quantum-many-body-leaderboard/open-problems/pull/109) | 15.9 | our own sampling, no verifier run | [log](log/2026-12-23-Q-08-CLAUDE.md); the submitted estimate used its own sampler with 400 warm-up steps. A future verifier run needs the warm-up fix |
 
 ### Heisenberg

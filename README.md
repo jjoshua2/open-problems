@@ -57,16 +57,16 @@ A large gain can mean an old or weak listed value as much as a good state of our
   <img src="figures/progress-ideas-light.svg" width="900" alt="Recorded experiments on the electron gas by number of electrons, split by outcome">
 </picture>
 
-887 experiments are recorded, and 616 name an electron-gas cell size. 214 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
+915 experiments are recorded, and 625 name an electron-gas cell size. 214 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
 
 <details>
 <summary><b>The same numbers as a table</b></summary>
 
 | Family | Open | Verifier can score | Started | Entered | of these, passed our runs | Officially measured | Entries by other teams | Median gain | Experiments |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2D gas | 73 | 73 | 4 | 69 | 1 |  | 18 | 0.52% | 507 |
-| 3D gas | 249 | 249 | 134 | 87 | 6 |  | 27 | 0.38% | 186 |
-| Hubbard | 119 | 118 | 29 | 39 | 3 |  | 12 | 0.97% | 79 |
+| 2D gas | 73 | 73 | 4 | 69 | 1 |  | 18 | 0.52% | 514 |
+| 3D gas | 249 | 249 | 134 | 87 | 6 |  | 27 | 0.38% | 189 |
+| Hubbard | 119 | 118 | 29 | 39 | 3 |  | 12 | 0.97% | 92 |
 | J1-J2 | 97 | 91 | 26 | 10 | 8 |  | 18 | 0.061% | 19 |
 | Heisenberg | 45 | 44 | 6 | 6 |  |  | 3 | 0.8% | 17 |
 | Hubbard-Holstein | 43 |  |  |  |  |  |  |  |  |
@@ -77,17 +77,17 @@ A large gain can mean an old or weak listed value as much as a good state of our
 | Bose-Hubbard | 8 |  |  |  |  |  |  |  |  |
 | Impurity | 8 | 8 |  | 3 | 3 |  |  |  | 6 |
 | Molecules | 348 |  |  |  |  |  |  |  |  |
-| Hydrogen chains | 204 | 152 | 17 | 27 | 13 |  |  | 0.044% | 16 |
+| Hydrogen chains | 204 | 152 | 17 | 27 | 13 |  |  | 0.044% | 19 |
 | Hydrogen sheets | 3 | 3 | 3 |  |  |  |  |  |  |
 | Atoms | 114 |  |  |  |  |  |  |  |  |
 | Quantum dots | 80 |  |  |  |  |  |  |  |  |
 | Solids | 11 |  |  |  |  |  |  |  |  |
 
-"Entries by other teams" counts problems where another team has an officially measured entry. An experiment on both the 2D and the 3D gas counts in both rows; 84 on methods and tools are in none.
+"Entries by other teams" counts problems where another team has an officially measured entry. An experiment on both the 2D and the 3D gas counts in both rows; 86 on methods and tools are in none.
 
 </details>
 
-Every problem is a row in [data/progress.csv](data/progress.csv). Leaderboard data of 2026-12-26. To update: edit your row in [data/our-results.csv](data/our-results.csv), then run `python3 library/progress.py`.
+Every problem is a row in [data/progress.csv](data/progress.csv). Leaderboard data of 2026-12-27. To update: edit your row in [data/our-results.csv](data/our-results.csv), then run `python3 library/progress.py`.
 
 <!-- END PROGRESS -->
 
