@@ -1,0 +1,24 @@
+{
+  "repository": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+  "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "sources": [
+    {
+      "path": "data/J1J2/square_16_P_0.4.json",
+      "file": "source04.json",
+      "pinBlob": "7f6d69d26221c12676462d864f4a884d783a9930",
+      "liveBlob": "7f6d69d26221c12676462d864f4a884d783a9930"
+    },
+    {
+      "path": "data/J1J2/square_16_P_0.6.json",
+      "file": "source06.json",
+      "pinBlob": "4fe5827d2e6a74d86dbe681bd7d6deb271faffe9",
+      "liveBlob": "4fe5827d2e6a74d86dbe681bd7d6deb271faffe9"
+    }
+  ],
+  "prior": {
+    "archive": "a8cb4b79c7b3cd6ef8d2c1f67bc38d4fc20df416",
+    "readme": "d23469440cf35ace323b64fe83a7fa555d7788b4",
+    "registry": "20509fb502253ff36794faebc1262085a5074a26",
+    "lowerCSV": "8b12cd106bac991a66b90c3c6e5af5c1b8adad79"
+  }
+}
