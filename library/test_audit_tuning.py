@@ -17,6 +17,22 @@ def read(path):
 
 
 class Checkpoints(unittest.TestCase):
+    def test_optional_spin_batch_keeps_all_chains(self):
+        import contextlib
+        import io
+        with patch.object(recheck, "inputs", return_value=[]), patch.object(recheck.subprocess, "call") as run:
+            recheck.main(["344", "--spin-batch", "32", "--chunk-size", "64", "--dir", "no-run"])
+            cmd = run.call_args.args[0]
+            self.assertEqual(cmd[cmd.index("--spin-batch")+1], "32")
+            self.assertEqual(cmd[cmd.index("--chunk-size")+1], "64")
+            self.assertNotIn("--spin-chains", cmd)
+            self.assertNotIn("--spin-burn", cmd)
+            for args in (["344", "--spin-batch", "0"], ["39", "--spin-batch", "32"],
+                         ["85", "--spin-batch", "32", "--replay-pair"]):
+                with self.assertRaises(SystemExit), contextlib.redirect_stderr(io.StringIO()):
+                    recheck.main(args + ["--dir", "no-run"])
+            run.assert_called_once()
+
     def test_replays_keep_the_old_scorer_and_settings(self):
         import shlex
         import audit_queue

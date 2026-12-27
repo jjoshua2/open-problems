@@ -195,6 +195,7 @@ def main(argv=None):
     ap.add_argument("--replay-pair", action="store_true",
                     help="Replay the archived 2.2 pair with its original scorer and settings (#39, #64, #85)")
     ap.add_argument("--chunk-size", type=int, help="Local-energy batch size. Keep the original seeds if retrying after an allocation failure.")
+    ap.add_argument("--spin-batch", type=int, help="Limit spin proposals per model call, keeping all chains and replicas")
     ap.add_argument("--max-hours", type=float)
     a = ap.parse_args(argv)
     if a.chunk_size is not None and a.chunk_size < 1:
@@ -209,6 +210,10 @@ def main(argv=None):
         ap.error(str(e))
     if not a.prepare and not a.dir:
         ap.error("Supply a new --dir or use --prepare")
+    if a.spin_batch is not None and (a.spin_batch < 1 or a.replay_pair or row["framework"] not in ("jax", "flax")
+                                    or row["instance"].split("/")[0] not in
+                                    ("Heisenberg", "J1J2", "TFIsing", "ShastrySutherland")):
+        ap.error("--spin-batch requires a positive size and a fresh JAX or Flax spin pair")
     runner = [sys.executable, str(ROOT / "verify.py"), "pair"]
     if a.replay_pair:
         try:
@@ -239,6 +244,8 @@ def main(argv=None):
     cmd = [*runner, *args, "--dir", str(a.dir), "--max-hours", str(a.max_hours)]
     if a.chunk_size or row["framework"] == "python" or a.pr == 85:
         cmd.extend(["--chunk-size", str(a.chunk_size or (4096 if a.pr == 85 else 8192))])
+    if a.spin_batch is not None:
+        cmd.extend(["--spin-batch", str(a.spin_batch)])
     if row["framework"] == "python":
         cmd.extend(["--host-chunk", "65536"])
     if a.seeds is not None:

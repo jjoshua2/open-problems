@@ -62,6 +62,47 @@ one assembled from several pull requests, belongs under research even if the bas
 This release does not add QDot2D, the proposed Impurity MPS route or molecular lower-bound
 certificates. Keep those experiments on their dedicated branches and cite the exact revisions.
 
+## What changed in 2.6
+
+If a large JAX or Flax spin state runs out of memory during sampling, try
+`--spin-batch 32`. It works with `score`, `pair` and `library/recheck.py`.
+The default stays unchanged. The first spin sampler can ask the state for 4,096
+configurations at once even with `--chunk-size 4`. The new option splits that call.
+It keeps the 256 chains with 16 replicas, the 1,024 alternate chains, the
+4,096 warm-up sweeps per chain and the full sample budgets. The first Ising
+sampler's description now correctly says single flips.
+
+Check the cost first. This command loads the pinned #344 state, compiles the
+large call, executes the bounded one and compares 32 positions with individual
+evaluations. It uses the full verifier checkout cached by the launcher.
+
+```bash
+D="$(python "$INDEX/library/recheck.py" 344 --prepare)"
+FULL="$(python "$INDEX/verify.py" --full --path)"
+python "$FULL/tests/bench_spin_batch.py" "$D" --batch 32 --seed 82420344
+```
+
+Adding `--sweep` runs one full tempering sweep and checks all physical chains.
+On large CPU cases even one sweep can be expensive. This benchmark produces
+no energy. On the audit CPU, a single #344 sweep took about 87 minutes
+including compilation. Use a smaller state to test the full path. For example, on
+an eight-site exact control, choose a new output directory and run
+
+```bash
+python "$INDEX/library/recheck.py" 67 --spin-batch 32 --dir runs/67-batched
+```
+
+The time limit applies separately to each sampler. Budget for the actual device.
+The generic local-energy comparison still uses up to 64 configurations per call.
+The [technical notes](verifier/RESEARCH.md#research-stable-26) explain the limits.
+Record `research.spin_batch` and check `kernel_checks[].spin_batch` for each block.
+These compare the actual sampler log probabilities and retained amplitudes with
+single-configuration evaluations. Never combine settings or pins. Keep the same
+seeds when retrying a failed allocation and include earlier attempts in the log.
+To replay [2.5](https://github.com/jjoshua2/verifier/commit/72f650077b96f8098e1c9b7b81d57251ea45caa5)
+or [2.4](https://github.com/jjoshua2/verifier/commit/4f7505e76178f79dcd06a3a032a24abcd2b79f96),
+use the original verifier commit and dependencies.
+
 ## What changed in 2.5
 
 Both HEG samplers now report pointwise kinetic disagreements in µHa per electron.
@@ -277,7 +318,7 @@ it automatically for Impurity, `ed-gate`, `lower-bind` and `lower-check`. The fi
 and the first upstream run require GitHub access. Clean detached checkouts are cached under
 `~/.cache/qmbl-verifier` or `QMBL_VERIFIER_CACHE`. Keep results elsewhere.
 
-This snapshot pairs [research-stable 2.5](https://github.com/jjoshua2/verifier/commit/72f650077b96f8098e1c9b7b81d57251ea45caa5)
+This snapshot pairs [research-stable 2.6](https://github.com/jjoshua2/verifier/commit/401432872cd9e4d9f1a6654582cfa901fca30089)
 with [QMBL v1.14.3](https://github.com/quantum-many-body-leaderboard/verifier/commit/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be).
 For maintainers, test changes in [the fork](https://github.com/jjoshua2/verifier/tree/research-stable),
 then from the index worktree run the commands below. Review the diff and commit the entire

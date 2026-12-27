@@ -13,6 +13,8 @@ use `python "$INDEX/verify.py" pair` with INDEX set to this worktree's absolute 
 Pull research-index before starting a run, then keep its revision fixed through both measurements.
 Check `--pins`, use the current instance and checkpoint, and keep each run directory.
 The bundled verifier is a tested snapshot. Make scorer changes in jjoshua2/verifier first.
+For a large JAX or Flax spin state, see the [spin batching instructions](VERIFICATION.md#what-changed-in-26)
+before reducing the chain count. Record the batch size and inspect the probability checks.
 
 Before reusing a reported energy, check [the verifier audit](VERIFIER_AUDIT.md) by PR and
 checkpoint SHA-256. The [status table](audit/status.csv) lists the protocol and warnings.
