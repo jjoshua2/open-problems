@@ -1,0 +1,3 @@
+# Scope and replay layout
+
+Both planar and the SC19 source matrices are now independently qualified and registered; the author's earlier conditional SC19 reference is superseded by peer 6069daa5b045fdf64ca0382e9329e710cdafacf8 and research-index 5a687f6d3bd81df8e0e9bb97d776693a8ce2b279. Original author bytes unchanged. Method only; all six exact scalar trial uppers weaker than active refitted winners. Run the original author replay from this directory; SHA-named inputs are exact aliases of the named files for independent checker. To run independent checker, keep the working directory here and invoke node independent/checker.js. All necessary provenance files included; original hosted mathematical peer audit used, no claim a Node subprocess is executed.

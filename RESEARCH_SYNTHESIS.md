@@ -2536,3 +2536,20 @@ Initial25 product orbits selected from unchanged rs1 signed T2² shell2 amplitud
 ### Odd projected t-J spin-fiber thermal transfer
 
 [Actual AP3×6 h1 proof](research/certified-tJ-AP3x6-h1-J05-odd-spin-thermal/README.md), [independent full CAR/thermal replay](research/certified-tJ-AP3x6-h1-J05-odd-spin-thermal/independent/README.md). Transfer h2 conditional exchange caps plus unsigned hole-block comparison to 17-electron odd sector; actual AP signs only affect hopping bijective block norm. Literal 43248 exchange rows, M7/2 positive gap .401458248200 against actual archived U, S≤5/2. SU2 trace ratio now minimum M=+1/2 (not M0, no full magnetic 2S+1 factor); all128 directed controls, continuous T≤.020/.075/.175 for S≥7/2,9/2,11/2 with P upper<.01. Elementary first two nonqual, last .100 only; next-grid failures and M5/2 nonqualification preserved. No actual S identity, energy, binding, phase/Tc or thermal monotonicity claim.
+
+### Six-case coherent high-shell zero-new-fit amplitude and one-moment scalar synthesis
+
+[Author exact method](research/methods/HEG-six-case-coherent-high-shell-zero-new-fit-moment-scalar/README.md), [independent FULL PASS](research/methods/HEG-six-case-coherent-high-shell-zero-new-fit-moment-scalar/independent/README.md), [all gain-recovery intervals](research/methods/HEG-six-case-coherent-high-shell-zero-new-fit-moment-scalar/summary.json). Actual six registered finite cases: planar N18/N26 rs.5/.1 and polarized cubic SC19 rs1/2. No new support or fitting per added group. Literal signed HF amplitude times v/t for each fixed weighted missing-double group, v/t=rs√N/(2π^(3/2)) in2D, rs(4πN/3)^(1/3)/(2π³) in3D, shell kernels inverse √m and inverse m respectively. Actual internal projected HF coefficients negative in planar, not absolute; exact old ratios unchanged, integer truncation defines explicit trial only.
+
+Let old o and appended raw b have disjoint support, norms No,Nb; normalized Rayleigh Eo,Eb,E± of o,b,o±b. B=(No+Nb)(E+−E−)/4 and D=Nb Eb. Positive D−EoNb and negative B give directed **linearized** t=−B/(D−EoNb), chosen deterministic interval midpoint and applied to b; no target fitted new q or claims of exact two-vector minimizer (quadratic stationarity term omitted). Exact full contractions and normalized ratios independently verified against prior source moments. Guaranteed minimum fraction of full archived fit gain recovered, with all rounding outward (percent):
+
+| actual model/density | raw analytic | one moment scalar |
+|---|---:|---:|
+| N18 .5 | 92.4510 | 99.9141 |
+| N18 .1 | 99.7147 | 99.9942 |
+| N26 .5 | 92.4840 | 99.9801 |
+| N26 .1 | 99.7348 | 99.9990 |
+| SC19 rs1 | 98.5558 | 99.8780 |
+| SC19 rs2 | 93.1827 | 99.4469 |
+
+Max scalar lag≤.000162686588 Ha total (SC19 rs2). Donor fitted linear heldout minima96.9601/96.9336/97.9536%, raw already beats fitted donor on both high-density planar .1. All six raw/scalar gains strictly improve old; active exact full-fit stronger, fixed-fit near-overlap intervals not superiority. Retrospective method transfer on frozen independently qualified source matrices, no universal analytic law, exact optimizer, new scientific endpoint, timing, sampling, or MC agreement beyond prior.
