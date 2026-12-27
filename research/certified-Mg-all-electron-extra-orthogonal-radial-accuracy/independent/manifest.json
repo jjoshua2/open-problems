@@ -1,0 +1,20 @@
+{
+  "author": "f90b8bcf710f226706ea2955247caaebd7967b8c",
+  "priorPeer": "8b145f5c8d11df17dae10ab1b2cbcd469c313e02",
+  "priorArchive": "f1b0cdf664502d1d7468d7e01312de6664de5c70",
+  "alternate.js": "103761886a25f528070ad3b89a09eff50c250707",
+  "rowReceipts": {
+    "priorEmbedded.json": "cd1b5f06fbc56525b8c7903d2070094c2014b5de",
+    "tightExtraS.json": "832d6a1883314876223260dea944e41fa35d5aa7",
+    "spinProjected.json": "286b1eff98088964812f7ba48975dec0a48cfbc9",
+    "valenceExtraS.json": "7816ceacc174df7a5144b6074e19a97f3c78219a",
+    "diffuseExtraS.json": "c706cae84c556dce93332e4242a3517b2e44299d",
+    "diffuseAngularSameS.json": "17e2ee69ec3c16f6374ec6cc151110cac77fa94f"
+  },
+  "scope-spin.js": "c44e96ee4998219ca7061500cb652ab718fb4bbe",
+  "scope-spin.json": "bca95eb8de0b1483347593df71f244254917bda8",
+  "comparisons.json": "bc8bb82dee1f1646666614ba4369ff7f28660a66",
+  "source.json": "60ba3929626251957961e71a7438202b6fa4686a",
+  "registry.txt": "96bddb063471aec052054aa5573521805f39ff73",
+  "INDEPENDENT.md": "e984c2a54b951ec1f871342de9d4c7bc3502d74f"
+}

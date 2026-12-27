@@ -1,0 +1,66 @@
+[
+  {
+    "a": "priorEmbedded",
+    "b": "tightExtraS-S0",
+    "gain": [
+      "170011598358",
+      "170011598359"
+    ]
+  },
+  {
+    "a": "priorEmbedded",
+    "b": "valenceExtraS",
+    "gain": [
+      "85597740549",
+      "85597740550"
+    ]
+  },
+  {
+    "a": "priorEmbedded",
+    "b": "diffuseExtraS",
+    "gain": [
+      "20545891423",
+      "20545891424"
+    ]
+  },
+  {
+    "a": "priorEmbedded",
+    "b": "diffuseAngularSameS",
+    "gain": [
+      "-386061255531",
+      "-386061255530"
+    ]
+  },
+  {
+    "a": "valenceExtraS",
+    "b": "tightExtraS-S0",
+    "gain": [
+      "84413857808",
+      "84413857809"
+    ]
+  },
+  {
+    "a": "diffuseExtraS",
+    "b": "tightExtraS-S0",
+    "gain": [
+      "149465706934",
+      "149465706935"
+    ]
+  },
+  {
+    "a": "diffuseAngularSameS",
+    "b": "tightExtraS-S0",
+    "gain": [
+      "556072853888",
+      "556072853889"
+    ]
+  },
+  {
+    "a": "tightExtraS",
+    "b": "tightExtraS-S0",
+    "gain": [
+      "0",
+      "1"
+    ]
+  }
+]

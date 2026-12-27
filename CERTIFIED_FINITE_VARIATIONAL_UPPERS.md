@@ -1322,3 +1322,11 @@ Actual Atom/Mg_q0_s0_none Z=N12 fixed6+6, genuine all-electron (not ECP). Fixed 
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Mg_q0_s0_none | −199.409785887089 Ha | −199.409785887089 | Exact pure S0 angular CI, diffuse valence occupation with fixed spatial support |
+
+## Actual all-electron Mg accuracy-first extra orthogonal s radial direction (December 27)
+
+Actual Atom/Mg_q0_s0_none Z=N12 fixed6+6 all-electron (not ECP). Prior exact U−199.409785887089 independently certified and same q embedded into augmented support with exact original H/N/E. One additional orthogonal s radial direction, total15 spatial functions, same fixed excitation cap3, complete parity501992 and identical 4680 determinant supports for four matched candidates. Tight exponent3.6 vs valence1.2 and diffuse.25, one equal-support diffuse angular replacement pv.9/d.8, no further tuning. Independent 75-digit alternate integrals all6 rows/1082642 signed contractions and reverse checks, all8 true comparisons, exact S+S− projection 4262 nonzero coefficient words and both ladders zero. **Exact pure S0 feasible U−199.579797485447 Ha**, strict gain [.170011598358,.170011598359] (material .02 pass). Valence and diffuse extra s gains≥.085597740549/.020545891423; tight wins. Equal-budget diffuse angular replacement U−199.023724631559, loses .386061255530 vs prior. Nominal LAVA still .473792514553 stronger, +2σ edge .473772514553 stronger, accuracy stretch nonwin; saturated Pauli floor−200 still lower than new U, no actual spin or physical core/valence occupation inference. [Independent FULL PASS](research/certified-Mg-all-electron-extra-orthogonal-radial-accuracy/independent/INDEPENDENT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Mg_q0_s0_none | −199.579797485447 Ha | −199.579797485447 | Pure S0 angular CI with tight additional orthogonal s radial direction |

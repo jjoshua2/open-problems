@@ -1,0 +1,24 @@
+{
+  "instance": "Atom/Mg_q0_s0_none",
+  "prior": "330b147e732b271bb9461a4978245e16d32b2147; prior exact U−199.409785887089",
+  "primaryTrueGainHa": 0.02,
+  "stretch": "best nominal LAVA −200.05359±.00001",
+  "dictionary": "same 14 core/valence functions plus extra s radial orthogonal to f,g,sv",
+  "cap": "same frozen 1s pair, all-even reflection, spin-invariant spatial count distance≤3; complete 15-orbital cap",
+  "fixedDonor": {
+    "s": 60,
+    "p": 458,
+    "d": 371
+  },
+  "extraS": [
+    360,
+    120,
+    25
+  ],
+  "angularReplacement": {
+    "p": 90,
+    "d": 80,
+    "sameExtraS": "best of three"
+  },
+  "noFurtherRetune": true
+}
