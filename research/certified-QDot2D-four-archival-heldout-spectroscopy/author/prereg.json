@@ -1,0 +1,19 @@
+{
+  "instances": [
+    "QDot2D/harmonic_2_O_1_1_w0.015625",
+    "QDot2D/harmonic_2_O_1_1_w0.0277778",
+    "QDot2D/harmonic_2_O_1_1_w0.166667",
+    "QDot2D/harmonic_2_O_1_1_w0.25"
+  ],
+  "literalOmega": [
+    "0.015625",
+    "0.027777777777777776",
+    "0.16666666666666666",
+    "0.25"
+  ],
+  "prior": "9b10c22ce68fec883124695fbdebac64c1f8845e archival ground intervals; first/second distinct known five other frequencies, peers441b5abdffcbfd26d0d39d11e7a0df8c8ac6a82f and0b53cd3a2eac200eb1e32bfa76371dcf4ba1f4a0, no prior identity claim these four checked registry",
+  "gate": "identify first and second distinct eigenenergies with spin/angular and multiplicity (not ground update); each strict competitor margin >=1e-4 Ha; retain nonwins",
+  "controls": "same fixed β k/100 k10..50, θj/4 j0..4 oscillator Coulomb reserve with theta0 tangent, no-aux and excluded n0 auxiliary; first tangent at x0=i/40 i80..160 (select best B0/B1 independently before exact trial). Bare free oscillator radial control. No new lower method/cap after run.",
+  "trials": "same prior20 dimensionless Gaussian exponents; refit each m1,m2 on fixed finite support via normalized Gram eigenbasis cutoff1e-12 and numerical Jacobi Ritz; q rounded maxabs1e12. Also literal nearest frequency donor q as unchanged control for m1,m2; use exact Rayleigh and Temple for m1, m2 if admissible; no new basis or cap. No exact source rational alias approximation.",
+  "resource": "hosted only; no registry"
+}

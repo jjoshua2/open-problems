@@ -1,0 +1,48 @@
+{
+  "model": "QDot2D",
+  "lattice": "harmonic",
+  "n_sites": 2,
+  "boundary": "O",
+  "params": {
+    "omega": 0.027777777777777776,
+    "N_up": 1,
+    "N_dn": 1
+  },
+  "instance_id": "QDot2D/harmonic_2_O_1_1_w0.0277778",
+  "rows": [
+    {
+      "energy": 0.16068475,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 2,
+      "einf": null,
+      "v_score": null,
+      "method": "FCI",
+      "ansatz": null,
+      "method_detail": "CCSD = full CI for two electrons, harmonic-oscillator basis, R = 5 major shells",
+      "method_as_published": "CCSD, harmonic-oscillator basis, R = 5 major shells (full CI for two electrons)",
+      "family": "other",
+      "bound_type": "variational",
+      "bound_type_reason": "for two electrons CCSD is the full configuration interaction in the basis, a variational bound",
+      "reference": "Waltersson, Wesslén & Lindroth, Performance of the coupled-cluster singles and doubles method applied to two-dimensional quantum dots, Phys. Rev. B 87, 035112 (2013), doi:10.1103/PhysRevB.87.035112, arXiv:1004.4081",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-11-29",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-29",
+        "method": "arXiv:1004.4081: the publisher PDF's text layer (Phys. Rev. B 87, 035112; not committed), line 303; single reading (2026-11-29), checked against an independent reader's list",
+        "reported_as": "5.784 651",
+        "note": "Table I, N = 2, ħω = 0.329 366 8 meV, R = 5, column CCSD (This work); printed 5.784 651 in units of ħω, times ω = 1/λ² with λ = 6 (Sec. IV.A); no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = ħω/11.857 20 meV to the printed digits (at most 6; ruled 2026-11-29); Tables I and II in units of ħω (scale = 1/ω), Tables III and IV in a.u.*.",
+        "secondary_of": null
+      },
+      "normalised": {
+        "factor": 36,
+        "source_couplings": {
+          "omega": 0.027777777777777776,
+          "energy_unit": "ħω"
+        },
+        "note": "the source's Hamiltonian is 36 times the instance's; its printed energy (reported_as) is divided by 36"
+      }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "status": "AUTHOR four first triplet identities PASS, three second orbital PASS, all second singlet, weak orbital NONWIN",
+  "files": {
+    "prereg.json": "2e8584f848bcca007f06f6717ebd827391c8db8d",
+    "verify.js": "a5c4c6f5727ffe6784bd723e89b1411ee1101285",
+    "proposal.js": "995610717e14c9afd6d750111a0cbd6a3c81165e",
+    "inputs.json": "8ff9a04be329239ef20329b5d7b26f625f601623",
+    "rows.json": "c1569597bd91e8aaebdc91ebeeb5041f788eada8",
+    "source-receipt.json": "846d5feb8ed4d5b2f723f7e07b837acc1b46bdf6",
+    "ground-ledger-extract.json": "082b09ce5be83ad8b209ee65381aa4ecd3a044c3",
+    "prior-ground-peer.md": "9b10c22ce68fec883124695fbdebac64c1f8845e",
+    "prior-first-peer.md": "441b5abdffcbfd26d0d39d11e7a0df8c8ac6a82f",
+    "prior-second-peer.json": "0b53cd3a2eac200eb1e32bfa76371dcf4ba1f4a0",
+    "prior-inputs.json": "3e3fb5b75e1cb9d0626ca9d5c85a43d6799a716d",
+    "AUTHOR.md": "72307e54974e4a200faa40e14e6fc62b4e1cd86b"
+  },
+  "sources": [
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w0.015625",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "383be47db1ae8d72004ae8d567b14c28a3a82920",
+      "w": "0.015625"
+    },
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w0.015625",
+      "ref": "main",
+      "sha": "383be47db1ae8d72004ae8d567b14c28a3a82920",
+      "w": "0.015625"
+    },
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w0.0277778",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "bd8b882721940b450ad587f304043e5d40a186d5",
+      "w": "0.027777777777777776"
+    },
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w0.0277778",
+      "ref": "main",
+      "sha": "bd8b882721940b450ad587f304043e5d40a186d5",
+      "w": "0.027777777777777776"
+    },
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w0.166667",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "d0afda5ce7a9bbaa34d54bbace6443a057a745cd",
+      "w": "0.16666666666666666"
+    },
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w0.166667",
+      "ref": "main",
+      "sha": "d0afda5ce7a9bbaa34d54bbace6443a057a745cd",
+      "w": "0.16666666666666666"
+    },
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w0.25",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "985588e5c086a0df0b13444ff6cb3ef5eea17c7a",
+      "w": "0.25"
+    },
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w0.25",
+      "ref": "main",
+      "sha": "985588e5c086a0df0b13444ff6cb3ef5eea17c7a",
+      "w": "0.25"
+    }
+  ],
+  "ledger": {
+    "upper": "d8369d1ee43b7946433509c09b7347a73eee6fa2",
+    "lower": "054a225f947c7b83b6dc70c707ac6344a0d75cf0"
+  }
+}

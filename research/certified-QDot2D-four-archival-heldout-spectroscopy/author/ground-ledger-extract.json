@@ -1,0 +1,26 @@
+{
+  "upper": "d8369d1ee43b7946433509c09b7347a73eee6fa2",
+  "lower": "054a225f947c7b83b6dc70c707ac6344a0d75cf0",
+  "arr": [
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w0.015625",
+      "up": "| QDot2D/harmonic_2_O_1_1_w0.015625 | 103406699319859260655022787613038275867649719/1000000000000000000000000000000000000000000000 Ha total | 103406699319859260655022787613038275867649719/1000000000000000000000000000000000000000000000 Ha total | Credited prior independently audited radial degree48 continuum Rayleigh, fresh exact independent direct differentiated-pair moments; archival outward 45-digit endpoint, no new state solve. | Reported FCI .103407640625 Ha, no sigma; non-MC comparator. | [Independent archival audit](research/certified-He-QDot2-archival-upper-reconciliation/independent/INDEPENDENT_AUDIT.md) |",
+      "lo": "QDot2D/harmonic_2_O_1_1_w0.015625,51703349659929630327511393806519137933824859/500000000000000000000000000000000000000000000,51703349659929630327511393806519137933824859/500000000000000000000000000000000000000000000,0.10340669931985925,0.10340669931985925,1,QD2-RADIAL-TEMPLE,\"ready, exact independent replay\",Two-electron quantum-dot rigorous radial Temple intervals (2026-12-25 UTC),5723,2,801428dde757cb5bd3b1853774d125cf86c27dd3,https://github.com/jjoshua2/open-problems/blob/5f1aa7e30e40e4ff582048d5ea97f73d751f15c5/CERTIFIED_LOWER_BOUNDS.md#L5723"
+    },
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w0.0277778",
+      "up": "| QDot2D/harmonic_2_O_1_1_w0.0277778 | 80336541746442265270238145815403337946625393/500000000000000000000000000000000000000000000 Ha total | 80336541746442265270238145815403337946625393/500000000000000000000000000000000000000000000 Ha total | Credited prior independently audited radial degree48 continuum Rayleigh, fresh exact independent direct differentiated-pair moments, source-frequency transfer valid by monotonic trap; archival outward 45-digit endpoint, no new state solve. | Reported FCI .16068475 Ha, no sigma; non-MC comparator. | [Independent archival audit](research/certified-He-QDot2-archival-upper-reconciliation/independent/INDEPENDENT_AUDIT.md) |",
+      "lo": "QDot2D/harmonic_2_O_1_1_w0.0277778,160673083492884522596629235140153318482043691/1000000000000000000000000000000000000000000000,160673083492884522596629235140153318482043691/1000000000000000000000000000000000000000000000,0.16067308349288453,0.16067308349288453,1,QD2-RADIAL-TEMPLE,\"ready, exact independent replay\",Two-electron quantum-dot rigorous radial Temple intervals (2026-12-25 UTC),5724,2,801428dde757cb5bd3b1853774d125cf86c27dd3,https://github.com/jjoshua2/open-problems/blob/5f1aa7e30e40e4ff582048d5ea97f73d751f15c5/CERTIFIED_LOWER_BOUNDS.md#L5724"
+    },
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w0.166667",
+      "up": "| QDot2D/harmonic_2_O_1_1_w0.166667 | 2/3 Ha total | 2/3 Ha total | Analytic source ω=1/6 total2/3, also upper for slightly smaller literal metadata; calibration only, not equality at smaller ω. Old rounded archive preserved. | Reported Analytic source-exact ω1/6 calibration 2/3; VMC .6671±.00001 Ha not band-matched; no frontier claim. | [Independent archival audit](research/certified-He-QDot2-archival-upper-reconciliation/independent/INDEPENDENT_AUDIT.md) |",
+      "lo": "QDot2D/harmonic_2_O_1_1_w0.166667,666666666666666644899111863556287909955704029/1000000000000000000000000000000000000000000000,666666666666666644899111863556287909955704029/1000000000000000000000000000000000000000000000,0.6666666666666667,0.6666666666666667,1,QD2-RADIAL-TEMPLE,\"ready, exact independent replay\",Two-electron quantum-dot rigorous radial Temple intervals (2026-12-25 UTC),5726,2,801428dde757cb5bd3b1853774d125cf86c27dd3,https://github.com/jjoshua2/open-problems/blob/5f1aa7e30e40e4ff582048d5ea97f73d751f15c5/CERTIFIED_LOWER_BOUNDS.md#L5726"
+    },
+    {
+      "id": "QDot2D/harmonic_2_O_1_1_w0.25",
+      "up": "| QDot2D/harmonic_2_O_1_1_w0.25 | 930140579828899408121403515428819835440419731/1000000000000000000000000000000000000000000000 Ha total | 930140579828899408121403515428819835440419731/1000000000000000000000000000000000000000000000 Ha total | Credited prior independently audited radial degree48 continuum Rayleigh, fresh exact independent direct differentiated-pair moments; archival outward 45-digit endpoint, no new state solve. | Reported FCI .93233075 Ha, no sigma; non-MC comparator. | [Independent archival audit](research/certified-He-QDot2-archival-upper-reconciliation/independent/INDEPENDENT_AUDIT.md) |",
+      "lo": "QDot2D/harmonic_2_O_1_1_w0.25,93014057982889940812140351542881983544041973/100000000000000000000000000000000000000000000,93014057982889940812140351542881983544041973/100000000000000000000000000000000000000000000,0.9301405798288993,0.9301405798288993,1,QD2-RADIAL-TEMPLE,\"ready, exact independent replay\",Two-electron quantum-dot rigorous radial Temple intervals (2026-12-25 UTC),5727,2,801428dde757cb5bd3b1853774d125cf86c27dd3,https://github.com/jjoshua2/open-problems/blob/5f1aa7e30e40e4ff582048d5ea97f73d751f15c5/CERTIFIED_LOWER_BOUNDS.md#L5727"
+    }
+  ]
+}

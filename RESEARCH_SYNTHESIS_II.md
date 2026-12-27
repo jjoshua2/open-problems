@@ -386,3 +386,11 @@ Next live heldouts: N42 M1 streamed full continuum (strict membership of child p
 ## Heisenberg full rank rescue distinguishes first excitation from nonzero-spin floor (December 27)
 
 [Independent FULL PASS](research/certified-Heisenberg-P16-full-first-triplet/independent/README.md): same fixed F64 exchange-resolved A1/B1 split rescues unsplit 199 block after original/fallback negative comparison controls, full first triplet ππ A1 and next separation≥.249885 J. Prior spin-only gap now rigorous global first gap .5785983 J, no ground energy change or TDL extrapolation.
+
+## QDot archived-frequency heldout spectroscopy: retain weak orbital nonwin (December 27)
+
+[Independent FULL PASS](research/certified-QDot2D-four-archival-heldout-spectroscopy/peer/README.md): all four first triplets, all second singlets, three exact second orbital IDs. Weak .015625 unresolved radial vs |m|2 because competitor lower misses by .000027684; retain both possibilities including degenerate tie. .027777... requires joint fixed-refit+aux reserve whereas donor and noaux fail. Real literal ω not rounded slug; no continuous crossover.
+
+## N26 full M0 rank-one exclusion turns a spin gap into a global spectral gap (December 27)
+
+[Independent FULL PASS](research/certified-HEG2D-N26-rs01-M0-codim1-global-gap/independent/README.md): exact remove pure S0 P0 HF vector from finite P only, independently recompute restricted signed Schur and full Q tail; true codim-one form≥U+.1 certifies λ1≥U+.1, unique ground has nonzero projection on that symmetry direction, SU2 all irreps represented. Thus global first distinct gap .1 and unique S0/P0, not just nonsinglet gap. Never infer actual overlap weight or excited-state label.
