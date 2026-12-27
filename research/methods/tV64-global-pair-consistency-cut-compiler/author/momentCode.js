@@ -1,0 +1,9 @@
+function moments(C){let full=(1<<20)-1,pc=new Uint8Array(1<<20);for(let i=1;i<pc.length;i++)pc[i]=pc[i>>1]+(i&1);let q2=Array(1<<20).fill(0n),seen=new Uint8Array(1<<20),norm=0n;
+function reflect(m,axis){let n=0,inv=0,prev=[];for(let i=0;i<20;i++)if(m&(1<<i)){let j=axis===0?i^3:4*(4-(i>>2))+i%4;for(let k of prev)if(k>j)inv++;prev.push(j);n|=1<<j;}return [n,(-1)**inv]}
+function orbit(m){let out=[[m,1]];for(let a=0;a<3;a++){let next=out.map(([n,s])=>{if(a===2)return [full^n,s*(-1)**pc[n&0x0f0f0]];let [v,e]=reflect(n,a);return [v,s*e*(a===0?-1:1)]});out.push(...next)}return out}
+let support=0;for(let [m,c] of C){let w=BigInt(c)**2n;for(let [n,s] of orbit(m)){if(!seen[n]){seen[n]=1;q2[n]=w;norm+=w;support++}else if(q2[n]!==w)throw Error("orbit weight")}}
+for(let bit=1;bit<q2.length;bit*=2)for(let i=0;i<q2.length;i+=2*bit)for(let j=i;j<i+bit;j++){let a=q2[j],b=q2[j+bit];q2[j]=a+b;q2[j+bit]=a-b}
+if(q2[0]!==norm)throw Error("norm");let maps=new Map();for(let i=0;i<20;i++)for(let j=i+1;j<20;j++){let dx=Math.abs(i%4-j%4),dy=Math.abs((i>>2)-(j>>2)),k=[dx,dy].sort((a,b)=>b-a).join(","),v=q2[(1<<i)|(1<<j)],a=maps.get(k)||{v:0n,n:0,pairs:[]};a.v+=v;a.n++;a.pairs.push([i,j,String(v)]);maps.set(k,a)}
+let mult=new Map;for(let a=0;a<8;a++)for(let b=0;b<8;b++){if(!a&&!b)continue;let k=[Math.min(a,8-a),Math.min(b,8-b)].sort((a,b)=>b-a).join(",");mult.set(k,(mult.get(k)||0)+1)}
+let rows=[...maps].map(([k,a])=>({k,n:a.n,m:mult.get(k),numerator:String(a.v),denominator:String(norm*BigInt(a.n)),staggered:(k.split(",").map(Number).reduce((a,b)=>a+b)%2?-a.v:a.v).toString(),pairs:a.pairs}));return {support,norm:String(norm),rows}
+}

@@ -1,0 +1,11 @@
+{
+  "author": "18ba3aff60fdd96f56d6fa853c2f7f0b1fb6fc29",
+  "status": "independent FULL PASS method-only diagnostic",
+  "files": {
+    "checker": "573e6208ef16d4ff695b12b3ede048a8a02a882c",
+    "rows": "bf9ef64189647a9b8f85bac0f7dda2a6940abc57",
+    "source": "4468cc8bafe28f8ce4cf7d00d500d0e36c32a90e",
+    "audit": "d5c9715f932c55e2f9dce6fb81b1a694d97b62dd"
+  },
+  "priorChecker": "031e51347adfb684bf0468684212e1eaed6bd98d"
+}
