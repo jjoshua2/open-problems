@@ -2910,3 +2910,7 @@ Actual H2 R=7/5 bohr, fixed1+1 M0 full continuum, nuclear+5/7 once, prior E0∈[
 ## Matched larger-freedom ECG search nonwin, union rescue (December 27)
 
 [Be exact four-electron ECG](research/certified-Be-128-ECG-matched-union/independent/README.md): matched 3000-proposal pool and rank80, restricted no core-valence offdiag improves ~.014704 Ha vs full greedy search. This does not establish restricted variational-class dominance. Posthoc union of supports adds strict ≥.005353648033 Ha vs restricted trial and ≥.046512698151 vs old CI. Reuse validated proposal dictionaries rather than discarding weaker branches entirely; exact 16-wedge audit, preserve selection nonwins and nominal stronger.
+
+## Full magnetization competitors and gauge-sector spectral counting (December 27)
+
+[N26 streamed signed spectator proof](research/certified-HEG2D-N26-rs01-M1-global-singlet/INDEPENDENT_AUDIT.md) closes all M1 sectors (K57–59,44 D4 reps) via low-child literal map and high–high core kernel, 613 mixed exact pivots plus grouped tails; existing U implies every ground singlet, no global momentum/gap. [Kitaev24 two geometries](research/certified-Kitaev24-physical-first-spectrum/INDEPENDENT_AUDIT.md) transfers level-count/gap logic to exact physical gauge parity and characteristic polynomial root occupations: 2^24 each, unique flux-free Wilson change vs threefold four-vortex first excitation, distinct finite geometry degeneracies. Independent exact characteristic/Sturm and parity replays; finite only.

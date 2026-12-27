@@ -1,0 +1,28 @@
+{
+  "status": "Independent FULL PASS",
+  "files": {
+    "author/matrices/even.json": "b2863d1dfe09cf5745bb1500b54287332e109b5f",
+    "author/matrices/highodd.json": "bbf6578738a5f43301158554fa763168015b180d",
+    "author/matrices/mixed-41.json": "ac704eb83362717d335c8733df97642f0ac9c3b8",
+    "author/matrices/mixed-32.json": "f557a582e91e1a0bda067048054c6e047637e5aa",
+    "author/matrices/mixed-21.json": "5f12016674a37c890d5cdc5b2876519d9dbf1bb2",
+    "author/matrices/mixed-10.json": "2c515fc3ee5b34a0f47565848ac00e22617eb086",
+    "author/verify.js": "8fb55e71bf12aaca83f395582df22347631fd649",
+    "author/README.md": "b5049ee165f25a6d6d3fcf2e96932e226243d165",
+    "source/square_26_P_13_13_0.1.json": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+    "source/square_26_P_13_13_0.5.json": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+    "author/MANIFEST.json": "70d6d1fffc3ef61762676fee4f6b3ce5cf4f6284",
+    "peer/mixed-41.json": "c4251a38dd453456ed9d8a45bec36416f87e8b89",
+    "peer/mixed-32.json": "99c8b63bbcd29e2c7c3421fc420bdbe3fc0168ff",
+    "peer/mixed-21.json": "1d79286e1eceb2e4aecd88ba2e51f5fde8439113",
+    "peer/mixed-10.json": "b83002dc145da2fa1696e87f246c822f409d94af",
+    "INDEPENDENT_AUDIT.md": "a5e96a2f64b5838310a72350454f3887d870af3b",
+    "verify-peer.js": "f9afbc5aebac73de0c1630bec6f677876c3f8584",
+    "anchors.json": "4fc7cf695c2ce3829b3b5984c65a13f607e12215",
+    "peer/even.json": "dcf1a29cd46802ae9987739577f2caffd21abab6",
+    "peer/highodd.json": "892de139607741fd3923ca966caf767be3852dc0",
+    "prior/upper-independent.md": "d9e958de1000e4aa59a2eaa6415489ed997206c0",
+    "prior/M2-independent.md": "1677813685c8f9ec2b60fbd1a1af8ad896d737dd",
+    "README.md": "fc520328a0e59a04791bf1a457bd3eb0494e846e"
+  }
+}

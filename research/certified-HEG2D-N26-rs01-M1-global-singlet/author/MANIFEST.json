@@ -1,0 +1,70 @@
+{
+  "description": "N26 M1 complete author exact mixed-shell Schur; independent audit pending, no refs",
+  "files": [
+    {
+      "file": "matrices/even.json",
+      "sha": "b2863d1dfe09cf5745bb1500b54287332e109b5f",
+      "chars": 58417,
+      "fnv64": "141a74139587380b",
+      "eq": true
+    },
+    {
+      "file": "matrices/highodd.json",
+      "sha": "bbf6578738a5f43301158554fa763168015b180d",
+      "chars": 344781,
+      "fnv64": "546a4b97d3190f7",
+      "eq": true
+    },
+    {
+      "file": "matrices/mixed-41.json",
+      "sha": "ac704eb83362717d335c8733df97642f0ac9c3b8",
+      "chars": 191393,
+      "fnv64": "704247f726e815f2",
+      "eq": true
+    },
+    {
+      "file": "matrices/mixed-32.json",
+      "sha": "f557a582e91e1a0bda067048054c6e047637e5aa",
+      "chars": 248005,
+      "fnv64": "30619b2967790c30",
+      "eq": true
+    },
+    {
+      "file": "matrices/mixed-21.json",
+      "sha": "5f12016674a37c890d5cdc5b2876519d9dbf1bb2",
+      "chars": 413043,
+      "fnv64": "a78d53689b3f5f94",
+      "eq": true
+    },
+    {
+      "file": "matrices/mixed-10.json",
+      "sha": "2c515fc3ee5b34a0f47565848ac00e22617eb086",
+      "chars": 587509,
+      "fnv64": "7880206557ce56ee",
+      "eq": true
+    },
+    {
+      "file": "verify.js",
+      "sha": "8fb55e71bf12aaca83f395582df22347631fd649",
+      "chars": 8393,
+      "fnv64": "eda44a8a4db05be7",
+      "eq": true
+    },
+    {
+      "file": "README.md",
+      "sha": "b5049ee165f25a6d6d3fcf2e96932e226243d165",
+      "chars": 19415,
+      "eq": true
+    },
+    {
+      "file": "source/square_26_P_13_13_0.1.json",
+      "sha": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+      "eq": true
+    },
+    {
+      "file": "source/square_26_P_13_13_0.5.json",
+      "sha": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+      "eq": true
+    }
+  ]
+}

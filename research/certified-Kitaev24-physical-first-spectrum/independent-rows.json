@@ -1,0 +1,773 @@
+{
+  "source": [
+    {
+      "name": "honeycomb-3x4_24_P_K-1.source.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "b42a0bb7eb48e92fc933a87725505d604d0f6776",
+      "bytes": true,
+      "err": false
+    },
+    {
+      "name": "honeycomb-3x4_24_P_K-1.source.json",
+      "ref": "main",
+      "sha": "b42a0bb7eb48e92fc933a87725505d604d0f6776",
+      "bytes": true,
+      "err": false
+    },
+    {
+      "name": "honeycomb-hex24_24_P_K-1.source.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "ba50e288afd8d18e956873a3d472b2d5419b5f49",
+      "bytes": true,
+      "err": false
+    },
+    {
+      "name": "honeycomb-hex24_24_P_K-1.source.json",
+      "ref": "main",
+      "sha": "ba50e288afd8d18e956873a3d472b2d5419b5f49",
+      "bytes": true,
+      "err": false
+    }
+  ],
+  "rect": {
+    "kind": "rect",
+    "polyChecks": 16384,
+    "rootChecks": 6360,
+    "allModes": 5364,
+    "allDim": 16777216,
+    "singular": 0,
+    "rank": 11,
+    "inv": 1683,
+    "cv": {
+      "bonds": 36,
+      "faces": 12,
+      "siteChecks": 24,
+      "gaugeFlips": 864,
+      "physicalCommutators": 864
+    },
+    "figureIsomorphism": null,
+    "zeros": [
+      [
+        0,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        1984,
+        [
+          1,
+          -1
+        ]
+      ],
+      [
+        5002,
+        [
+          -1,
+          1
+        ]
+      ],
+      [
+        5194,
+        [
+          -1,
+          -1
+        ]
+      ]
+    ],
+    "choices": [
+      {
+        "gi": 445,
+        "sig": "0,0,0,0",
+        "lo": "-190917853236",
+        "hi": "-190917853208",
+        "deg": 1,
+        "classes": [
+          {
+            "mask": 5002,
+            "flux": 0,
+            "det": -91,
+            "vortices": 0,
+            "wilson": [
+              -1,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "gi": 446,
+        "sig": "0,0,0,0,0",
+        "lo": "-189869990568",
+        "hi": "-189869990544",
+        "deg": 1,
+        "classes": [
+          {
+            "mask": 5194,
+            "flux": 0,
+            "det": 73,
+            "vortices": 0,
+            "wilson": [
+              -1,
+              -1
+            ]
+          }
+        ]
+      },
+      {
+        "gi": 64,
+        "sig": "0,0,0,0,0,0,0,0,0,0",
+        "lo": "-188220365147",
+        "hi": "-188220365120",
+        "deg": 12,
+        "classes": [
+          {
+            "mask": 107,
+            "flux": 2049,
+            "det": 47,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "mask": 138,
+            "flux": 514,
+            "det": 47,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              1
+            ]
+          },
+          {
+            "mask": 2152,
+            "flux": 12,
+            "det": -47,
+            "vortices": 2,
+            "wilson": [
+              1,
+              -1
+            ]
+          },
+          {
+            "mask": 4106,
+            "flux": 1088,
+            "det": 47,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              1
+            ]
+          },
+          {
+            "mask": 4610,
+            "flux": 136,
+            "det": 47,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              1
+            ]
+          },
+          {
+            "mask": 4938,
+            "flux": 768,
+            "det": -47,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "mask": 5009,
+            "flux": 17,
+            "det": -47,
+            "vortices": 2,
+            "wilson": [
+              1,
+              1
+            ]
+          },
+          {
+            "mask": 5070,
+            "flux": 96,
+            "det": -47,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "mask": 5124,
+            "flux": 34,
+            "det": 47,
+            "vortices": 2,
+            "wilson": [
+              1,
+              1
+            ]
+          },
+          {
+            "mask": 5146,
+            "flux": 272,
+            "det": 47,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              1
+            ]
+          },
+          {
+            "mask": 5546,
+            "flux": 2176,
+            "det": 47,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              1
+            ]
+          },
+          {
+            "mask": 8106,
+            "flux": 1028,
+            "det": 47,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "remaining": 822440
+  },
+  "hex": {
+    "kind": "hex",
+    "polyChecks": 16384,
+    "rootChecks": 1948,
+    "allModes": 1488,
+    "allDim": 16777216,
+    "singular": 5423,
+    "rank": 11,
+    "inv": 1742,
+    "cv": {
+      "bonds": 36,
+      "faces": 12,
+      "siteChecks": 24,
+      "gaugeFlips": 864,
+      "physicalCommutators": 864
+    },
+    "figureIsomorphism": [
+      0,
+      20,
+      8,
+      19,
+      5,
+      17,
+      12,
+      1,
+      21,
+      9,
+      15,
+      3,
+      14,
+      2,
+      13,
+      7,
+      18,
+      4,
+      16,
+      10,
+      22,
+      11,
+      23,
+      6
+    ],
+    "zeros": [
+      [
+        0,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        860,
+        [
+          -1,
+          -1
+        ]
+      ],
+      [
+        2110,
+        [
+          1,
+          -1
+        ]
+      ],
+      [
+        2914,
+        [
+          -1,
+          1
+        ]
+      ]
+    ],
+    "choices": [
+      {
+        "gi": 107,
+        "sig": "0,0,0,0,0",
+        "lo": "-190571934360",
+        "hi": "-190571934334",
+        "deg": 3,
+        "classes": [
+          {
+            "mask": 860,
+            "flux": 0,
+            "det": 80,
+            "vortices": 0,
+            "wilson": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "mask": 2110,
+            "flux": 0,
+            "det": 80,
+            "vortices": 0,
+            "wilson": [
+              1,
+              -1
+            ]
+          },
+          {
+            "mask": 2914,
+            "flux": 0,
+            "det": 80,
+            "vortices": 0,
+            "wilson": [
+              -1,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "gi": 121,
+        "sig": "0,0,0",
+        "lo": "-189233534120",
+        "hi": "-189233534100",
+        "deg": 3,
+        "classes": [
+          {
+            "mask": 2988,
+            "flux": 2322,
+            "det": -64,
+            "vortices": 4,
+            "wilson": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "mask": 3418,
+            "flux": 612,
+            "det": -64,
+            "vortices": 4,
+            "wilson": [
+              -1,
+              1
+            ]
+          },
+          {
+            "mask": 7039,
+            "flux": 1161,
+            "det": -64,
+            "vortices": 4,
+            "wilson": [
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "gi": 16,
+        "sig": "0,0,0,0,0,0,0,0,0,0,0,0",
+        "lo": "-188528800136",
+        "hi": "-188528800109",
+        "deg": 36,
+        "classes": [
+          {
+            "mask": 31,
+            "flux": 9,
+            "det": -48,
+            "vortices": 2,
+            "wilson": [
+              1,
+              -1
+            ]
+          },
+          {
+            "mask": 94,
+            "flux": 18,
+            "det": -48,
+            "vortices": 2,
+            "wilson": [
+              1,
+              -1
+            ]
+          },
+          {
+            "mask": 572,
+            "flux": 576,
+            "det": -48,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "mask": 850,
+            "flux": 258,
+            "det": -48,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              1
+            ]
+          },
+          {
+            "mask": 863,
+            "flux": 129,
+            "det": 48,
+            "vortices": 2,
+            "wilson": [
+              1,
+              -1
+            ]
+          },
+          {
+            "mask": 868,
+            "flux": 516,
+            "det": -48,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "mask": 924,
+            "flux": 2064,
+            "det": 48,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "mask": 972,
+            "flux": 2304,
+            "det": 48,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "mask": 1372,
+            "flux": 96,
+            "det": 48,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "mask": 1880,
+            "flux": 36,
+            "det": 48,
+            "vortices": 2,
+            "wilson": [
+              1,
+              1
+            ]
+          },
+          {
+            "mask": 2082,
+            "flux": 136,
+            "det": -48,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              1
+            ]
+          },
+          {
+            "mask": 2158,
+            "flux": 272,
+            "det": 48,
+            "vortices": 2,
+            "wilson": [
+              1,
+              -1
+            ]
+          },
+          {
+            "mask": 2208,
+            "flux": 2050,
+            "det": -48,
+            "vortices": 2,
+            "wilson": [
+              1,
+              1
+            ]
+          },
+          {
+            "mask": 2222,
+            "flux": 2304,
+            "det": 48,
+            "vortices": 2,
+            "wilson": [
+              1,
+              -1
+            ]
+          },
+          {
+            "mask": 2398,
+            "flux": 576,
+            "det": -48,
+            "vortices": 2,
+            "wilson": [
+              1,
+              -1
+            ]
+          },
+          {
+            "mask": 2406,
+            "flux": 68,
+            "det": 48,
+            "vortices": 2,
+            "wilson": [
+              1,
+              -1
+            ]
+          },
+          {
+            "mask": 2618,
+            "flux": 68,
+            "det": 48,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              1
+            ]
+          },
+          {
+            "mask": 2866,
+            "flux": 272,
+            "det": 48,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              1
+            ]
+          },
+          {
+            "mask": 2876,
+            "flux": 18,
+            "det": -48,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "mask": 2906,
+            "flux": 516,
+            "det": -48,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              1
+            ]
+          },
+          {
+            "mask": 2913,
+            "flux": 129,
+            "det": 48,
+            "vortices": 2,
+            "wilson": [
+              1,
+              1
+            ]
+          },
+          {
+            "mask": 2924,
+            "flux": 258,
+            "det": -48,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "mask": 2941,
+            "flux": 9,
+            "det": -48,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "mask": 2942,
+            "flux": 136,
+            "det": -48,
+            "vortices": 2,
+            "wilson": [
+              1,
+              -1
+            ]
+          },
+          {
+            "mask": 2978,
+            "flux": 2064,
+            "det": 48,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              1
+            ]
+          },
+          {
+            "mask": 3068,
+            "flux": 2050,
+            "det": -48,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "mask": 3074,
+            "flux": 544,
+            "det": -48,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              1
+            ]
+          },
+          {
+            "mask": 3130,
+            "flux": 36,
+            "det": 48,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              1
+            ]
+          },
+          {
+            "mask": 3426,
+            "flux": 96,
+            "det": 48,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              1
+            ]
+          },
+          {
+            "mask": 3934,
+            "flux": 544,
+            "det": -48,
+            "vortices": 2,
+            "wilson": [
+              1,
+              -1
+            ]
+          },
+          {
+            "mask": 4930,
+            "flux": 1032,
+            "det": -48,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "mask": 4958,
+            "flux": 1152,
+            "det": 48,
+            "vortices": 2,
+            "wilson": [
+              1,
+              1
+            ]
+          },
+          {
+            "mask": 6204,
+            "flux": 1152,
+            "det": 48,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              1
+            ]
+          },
+          {
+            "mask": 6207,
+            "flux": 1025,
+            "det": 48,
+            "vortices": 2,
+            "wilson": [
+              1,
+              1
+            ]
+          },
+          {
+            "mask": 7011,
+            "flux": 1025,
+            "det": 48,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "mask": 7036,
+            "flux": 1032,
+            "det": -48,
+            "vortices": 2,
+            "wilson": [
+              -1,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "remaining": 172646
+  }
+}
