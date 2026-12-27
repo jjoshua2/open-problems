@@ -1,0 +1,42 @@
+{
+  "fresh": [
+    {
+      "path": "data/Impurity/TB-DMFT-SOC_9.json",
+      "sha": "c8420561c03e02e15c824549ab6a9b8e6b662326",
+      "equal": true,
+      "encoding": "utf-8"
+    },
+    {
+      "path": "vendor/varbench/Impurity/HamParams/TB-DMFT-SOC_9.h5",
+      "sha": "c5369f3de487744133a7018d2590eac3394e59e1",
+      "equal": true,
+      "encoding": "base64"
+    },
+    {
+      "path": "data/Impurity/TB-DMFT-SOC_19.json",
+      "sha": "f5907c770509113db997bf64313a8a563e8e21d3",
+      "equal": true,
+      "encoding": "utf-8"
+    },
+    {
+      "path": "vendor/varbench/Impurity/HamParams/TB-DMFT-SOC_19.h5",
+      "sha": "1739aa57cbfdb07c932e9bfd34fc7071df84469a",
+      "equal": true,
+      "encoding": "base64"
+    }
+  ],
+  "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "vendorREADME": "1c32d415f014e02c105ff0b9a3fe573286744a92",
+  "priorRawExtract": "80f68039433acaba1867da3bcedc09d5864a695d",
+  "exactExtractMatch": true,
+  "priorConditional": "bebac3e0f3f5b7e6904bd627abd21630fb259a80",
+  "scripts": {
+    "repo": "varbench/methods",
+    "commit": "ed31bb0",
+    "SOC9": "cbe0c7cdd4609cad105437f5a04bf137cadb4efb",
+    "SOC19": "a2acae324c7227b046bfbb10bae8147d20781b63",
+    "programREADME": "41873bf96b3de963c49beebbd28195801496b96b",
+    "loader": "programs/Impurity/forkTPS.src.zip",
+    "result": "Transport closed"
+  }
+}

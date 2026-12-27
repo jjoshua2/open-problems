@@ -1,0 +1,11 @@
+{
+  "title": "Independent conditional SOC model and loader obstruction PASS",
+  "author": "389cb858fc736229a048883041659fa3609bf030",
+  "status": "conditional family PASS only, actual QMBL not qualified",
+  "files": {
+    "peer.js": "faf6bda939f703954e853ae88edeff835f588527",
+    "rows.json": "56e432144f873c250b65827edf7790d3eb0e1a60",
+    "source.json": "9b1a7f09a2b608684aee7f88364f33b768cb0037",
+    "AUDIT.md": "a356c389704c7a99b86dd133f2ddda5b384360e7"
+  }
+}

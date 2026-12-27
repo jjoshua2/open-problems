@@ -1,0 +1,14 @@
+{
+  "title": "Honeycomb .2 elongated three-hex HNF compatibility and exact selected nonwins",
+  "status": "author method diagnostic pending independent",
+  "files": {
+    "geometry": "0b56e90a6a16b3edf809a96d57dbff2230bfc701",
+    "geometryRows": "014bc7c11a5bfcab9418787e7bfa79d35fdd62b7",
+    "q": "f39e839b51d874162cdf6db5c96f96ee12bb5999",
+    "controls": "0c30dcea7e7e51569bb3bc49945e63cab132e809",
+    "verify": "2508de1cf05200acf16125df7becc437dc62fe31",
+    "readme": "ef2261b62dd9d00740137486e67f3ba52ccc760e",
+    "source": "793718c4736debceada8dcd78a47fd315b4683c8",
+    "proposalCheckpoint": "2fd8f08ed30c10cebb8ae80a2c88c3c287d45d02"
+  }
+}

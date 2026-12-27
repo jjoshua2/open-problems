@@ -1,0 +1,334 @@
+{
+  "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "SB": [
+    {
+      "x": "SB-IMP_9",
+      "sha": "dcc75664a28b5f3d1ff70a1b9cc855bd51936f9b",
+      "instance": "Impurity/SB-IMP_9",
+      "rows": [
+        {
+          "E": -10.487128484702616,
+          "dof": 10,
+          "method": "DMRG"
+        },
+        {
+          "E": -10.487128484702636,
+          "dof": 10,
+          "method": "ED"
+        }
+      ],
+      "ed": {
+        "conserved": "N_up = 5, N_dn = 5 (10 sites per spin)",
+        "dimension": 63504,
+        "nonzeros": 698544,
+        "lattice_symmetries": "none"
+      },
+      "live": "dcc75664a28b5f3d1ff70a1b9cc855bd51936f9b",
+      "script": "0dbfcb6dfb53c124c102d61474ea9fc3a4bc8bf6",
+      "parameters": [
+        "Nbath=9",
+        "U=2.0",
+        "Filling=1.0",
+        "    print(\"------ calculating Nb=\", Nbath, \", bond=\", bond)",
+        "    Hint = ftps.solver_core.HInt(u=U, j=0, up=0, dd=True)",
+        "    if abs(U-8.0) < 0.1 and Filling==1.0:",
+        "            Nb=Nbath+1",
+        "            Nb=Nbath,"
+      ]
+    },
+    {
+      "x": "SB-DMFT-MT-HF_9",
+      "sha": "a4f2f6af2ee3578f299d039d82f1dd3875ee4e33",
+      "instance": "Impurity/SB-DMFT-MT-HF_9",
+      "rows": [
+        {
+          "E": -23.300947155759438,
+          "dof": 10,
+          "method": "DMRG"
+        },
+        {
+          "E": -23.300947155759474,
+          "dof": 10,
+          "method": "ED"
+        }
+      ],
+      "ed": {
+        "conserved": "N_up = 5, N_dn = 5 (10 sites per spin)",
+        "dimension": 63504,
+        "nonzeros": 698282,
+        "lattice_symmetries": "none"
+      },
+      "live": "a4f2f6af2ee3578f299d039d82f1dd3875ee4e33",
+      "script": "e2252a956a4ab91c95faf822a30bceb7a4e41ccf",
+      "parameters": [
+        "Nbath=9",
+        "U=4.0",
+        "Filling=1.0",
+        "    print(\"------ calculating Nb=\", Nbath, \", bond=\", bond)",
+        "    Hint = ftps.solver_core.HInt(u=U, j=0, up=0, dd=True)",
+        "    if abs(U-8.0) < 0.1 and Filling==1.0:",
+        "            Nb=Nbath+1",
+        "            Nb=Nbath,"
+      ]
+    },
+    {
+      "x": "SB-DMFT-MT-AHF_9",
+      "sha": "13e898f5f2271eac830b5fb100b2805034462882",
+      "instance": "Impurity/SB-DMFT-MT-AHF_9",
+      "rows": [
+        {
+          "E": -13.889324869492123,
+          "dof": 8,
+          "method": "DMRG"
+        },
+        {
+          "E": -13.889324869492144,
+          "dof": 8,
+          "method": "ED"
+        }
+      ],
+      "ed": {
+        "conserved": "N_up = 4, N_dn = 4 (10 sites per spin)",
+        "dimension": 44100,
+        "nonzeros": 467460,
+        "lattice_symmetries": "none"
+      },
+      "live": "13e898f5f2271eac830b5fb100b2805034462882",
+      "script": "6d35ccf6a21781e528fbfbe62c034137bd922f31",
+      "parameters": [
+        "Nbath=9",
+        "U=4.0",
+        "Filling=0.8",
+        "    print(\"------ calculating Nb=\", Nbath, \", bond=\", bond)",
+        "    Hint = ftps.solver_core.HInt(u=U, j=0, up=0, dd=True)",
+        "    if abs(U-8.0) < 0.1 and Filling==1.0:",
+        "            Nb=Nbath+1",
+        "            Nb=Nbath,"
+      ]
+    },
+    {
+      "x": "SB-DMFT-MI-HF_10",
+      "sha": "4606311d4a84c978d6b4f357f44afc3da46e48e2",
+      "instance": "Impurity/SB-DMFT-MI-HF_10",
+      "rows": [
+        {
+          "E": -34.58052046520677,
+          "dof": 11,
+          "method": "DMRG"
+        },
+        {
+          "E": -34.58052046520682,
+          "dof": 11,
+          "method": "ED"
+        }
+      ],
+      "ed": {
+        "conserved": "N_up = 6, N_dn = 5 (11 sites per spin)",
+        "dimension": 213444,
+        "nonzeros": 2541924,
+        "lattice_symmetries": "none"
+      },
+      "live": "4606311d4a84c978d6b4f357f44afc3da46e48e2",
+      "script": "8baff5d6d18ecd569b75d022ab9e0760c5d406b9",
+      "parameters": [
+        "Nbath=9",
+        "U=8.0",
+        "Filling=1.0",
+        "    print(\"------ calculating Nb=\", Nbath, \", bond=\", bond)",
+        "    Hint = ftps.solver_core.HInt(u=U, j=0, up=0, dd=True)",
+        "    if abs(U-8.0) < 0.1 and Filling==1.0:",
+        "            Nb=Nbath+1",
+        "            Nb=Nbath,"
+      ]
+    }
+  ],
+  "TB": [
+    {
+      "name": "TB-DMFT_9",
+      "sha": "f8b901bf6fcdaeb8e4757c2bdd97243d41f992c2",
+      "live": "f8b901bf6fcdaeb8e4757c2bdd97243d41f992c2",
+      "rows": [
+        [
+          -112.90428524361056,
+          "DMRG",
+          38
+        ],
+        [
+          -112.90428524365805,
+          "DMRG",
+          38
+        ],
+        [
+          -112.90428524370733,
+          "DMRG",
+          38
+        ]
+      ]
+    },
+    {
+      "name": "TB-DMFT-SOC_9",
+      "sha": "c8420561c03e02e15c824549ab6a9b8e6b662326",
+      "live": "c8420561c03e02e15c824549ab6a9b8e6b662326",
+      "rows": [
+        [
+          -112.87177033416906,
+          "DMRG",
+          36
+        ],
+        [
+          -112.87177033607618,
+          "DMRG",
+          36
+        ],
+        [
+          -112.87177033736539,
+          "DMRG",
+          36
+        ]
+      ]
+    },
+    {
+      "name": "TB-DMFT_19",
+      "sha": "2a186b79dc8a9d4bf219ff6123c36dd14149c750",
+      "live": "2a186b79dc8a9d4bf219ff6123c36dd14149c750",
+      "rows": [
+        [
+          -224.33607130144975,
+          "DMRG",
+          78
+        ],
+        [
+          -224.33607130341224,
+          "DMRG",
+          78
+        ],
+        [
+          -224.33607130480158,
+          "DMRG",
+          78
+        ]
+      ]
+    },
+    {
+      "name": "TB-DMFT-SOC_19",
+      "sha": "f5907c770509113db997bf64313a8a563e8e21d3",
+      "live": "f5907c770509113db997bf64313a8a563e8e21d3",
+      "rows": [
+        [
+          -219.7669109204618,
+          "DMRG",
+          72
+        ],
+        [
+          -219.76691095981835,
+          "DMRG",
+          72
+        ],
+        [
+          -219.76691098485568,
+          "DMRG",
+          72
+        ]
+      ]
+    }
+  ],
+  "HDF": [
+    {
+      "x": "SB-IMP_9",
+      "pin": "eb7fc74c2f2517ebec02574e3d6b1d5ad278a437",
+      "live": "eb7fc74c2f2517ebec02574e3d6b1d5ad278a437"
+    },
+    {
+      "x": "SB-DMFT-MT-HF_9",
+      "pin": "c7e2de212ea6c45cf56ed47350037bd411453982",
+      "live": "c7e2de212ea6c45cf56ed47350037bd411453982"
+    },
+    {
+      "x": "SB-DMFT-MT-AHF_9",
+      "pin": "5872399b3d63cd8bcf329699cf305317edde346b",
+      "live": "5872399b3d63cd8bcf329699cf305317edde346b"
+    },
+    {
+      "x": "SB-DMFT-MI_9",
+      "pin": "faf312225c778ba1fa077f9274d56aaa9f3dd2b2",
+      "live": "faf312225c778ba1fa077f9274d56aaa9f3dd2b2"
+    },
+    {
+      "x": "TB-DMFT_9",
+      "pin": "6e739253ba79cd73e4a9e7d49056d23d4fe4d83f",
+      "live": "6e739253ba79cd73e4a9e7d49056d23d4fe4d83f"
+    },
+    {
+      "x": "TB-DMFT_19",
+      "pin": "35e82a35b607e9630926dc07e8d9d70ec9b6779a",
+      "live": "35e82a35b607e9630926dc07e8d9d70ec9b6779a"
+    },
+    {
+      "x": "TB-DMFT-SOC_9",
+      "pin": "c5369f3de487744133a7018d2590eac3394e59e1",
+      "live": "c5369f3de487744133a7018d2590eac3394e59e1"
+    },
+    {
+      "x": "TB-DMFT-SOC_19",
+      "pin": "1739aa57cbfdb07c932e9bfd34fc7071df84469a",
+      "live": "1739aa57cbfdb07c932e9bfd34fc7071df84469a"
+    }
+  ],
+  "source": {
+    "readme": "1c32d415f014e02c105ff0b9a3fe573286744a92",
+    "live": "1c32d415f014e02c105ff0b9a3fe573286744a92",
+    "ts": [
+      {
+        "x": "TB-DMFT_9",
+        "sha": "ba3265931548ef9b199a0e3dad32ec4526e3c24c",
+        "line": [
+          "Nbath = 9",
+          "U = 2.3",
+          "J = 0.4",
+          "Up = U - 2.0 * J",
+          "withSOC = False",
+          "    Hint = ftps.solver_core.HInt(u=U, j=J, up=Up, dd=False)"
+        ]
+      },
+      {
+        "x": "TB-DMFT_19",
+        "sha": "90202e5234b04c10ba392e33dee1021fbd06d776",
+        "line": [
+          "Nbath = 19",
+          "U = 2.3",
+          "J = 0.4",
+          "Up = U - 2.0 * J",
+          "withSOC = False",
+          "    Hint = ftps.solver_core.HInt(u=U, j=J, up=Up, dd=False)"
+        ]
+      },
+      {
+        "x": "TB-DMFT-SOC_9",
+        "sha": "cbe0c7cdd4609cad105437f5a04bf137cadb4efb",
+        "line": [
+          "Nbath = 9",
+          "U = 2.3",
+          "J = 0.4",
+          "Up = U - 2.0 * J",
+          "withSOC = True",
+          "    Hint = ftps.solver_core.HInt(u=U, j=J, up=Up, dd=False)"
+        ]
+      },
+      {
+        "x": "TB-DMFT-SOC_19",
+        "sha": "a2acae324c7227b046bfbb10bae8147d20781b63",
+        "line": [
+          "Nbath = 19",
+          "U = 2.3",
+          "J = 0.4",
+          "Up = U - 2.0 * J",
+          "withSOC = True",
+          "    Hint = ftps.solver_core.HInt(u=U, j=J, up=Up, dd=False)"
+        ]
+      }
+    ]
+  },
+  "SBcode": "34b5697f91a104e35f71dad6a7d152779586326a",
+  "TBcode": "80f68039433acaba1867da3bcedc09d5864a695d",
+  "parser": "cda55fdfd49f12121b2166fb407c21f76dc41330"
+}

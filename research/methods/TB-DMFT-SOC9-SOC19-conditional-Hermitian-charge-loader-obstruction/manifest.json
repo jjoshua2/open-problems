@@ -1,0 +1,10 @@
+{
+  "title": "Conditional SOC Hermitian-part charge support and unresolved loader obstruction",
+  "status": "conditional only — not actual QMBL physical/energy qualification",
+  "files": {
+    "source.json": "0928bcc06feb1248a219627cee76ee2b76fca20b",
+    "verify.js": "a406553863d0b4d90ae5a71e3cefb268f0c85dac",
+    "rows.json": "4f41348ed7efb3a1e5304ddd46c43531d30160a1",
+    "README.md": "18e91867a511b5696eaa4a0c66565ace31a9f8c7"
+  }
+}
