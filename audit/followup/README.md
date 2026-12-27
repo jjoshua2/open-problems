@@ -14,6 +14,21 @@ Use the [recheck queue](queue.csv) for the exact command, code revision, SHA-256
 
 Rebuild the checklist offline with `python "$INDEX/library/audit_queue.py" > queue.csv`. It checks input hashes, sampler identities, outcomes and the recorded build for the archived attempts. It cannot authenticate third-party artifacts or replace a run of the scorer.
 
+## Where another pair matters most
+
+For work on the lowest reported energy, first check whether another open entry on the same instance already uses different weights. For an audit of the original measurement, keep the original weights regardless. The [same-cell comparison](same_cell.csv) separates those goals. It joins the 43 outstanding checkpoints to the 502-entry inventory at #593. We checked both PR heads, metadata blobs, instance IDs and checkpoint hashes for every match.
+
+**Twelve of the 19 remaining HEG checkpoints have a different open state reporting lower energy.** All twelve alternatives use iterated backflow. Their reported advantage ranges from 14.59 to 131.46 µHa/e. The smallest gap relative to the two quoted errors in quadrature is 2.87 on #252 versus #447. The methods and budgets differ, and some uncertainties may be unreliable. These are comparisons of submission metadata. They do not verify the other state, establish significance or clear any original checkpoint.
+
+| Purpose | Suggested first checks |
+|---|---|
+| Cover HEG cells without a different open checkpoint in this inventory | #114, #115, #141, #151, #158, #249 and #336. Start with the small 21-electron #249 for a lower-cost trial. Check #158 and #336 for large flows. |
+| Explain discrepant HEG seeds | #98 still needs an independent second sampler, even though #438 reports 90.77 µHa/e lower for that cell. |
+| Resolve lattice uncertainty | #344 for slow starts, #413 and #414 for tails, #253 for the Hubbard warm-up difference. No other open checkpoint with a different weight hash was found on any of these 24 flagged lattice instances. |
+| Reconcile the proposed measurement for closed #85 | Use the [exact expectation](#pr-85-384-site-hubbard) and ask for a counted-sweep remeasurement of just this state in [#528](#checking-the-independent-qmbl-proposal). |
+
+The duplicate reports #535, #537 and #538 do not add distinct weights. Recheck the live PR and benchmark before scheduling work. The [queue](queue.csv) deliberately retains all 43 outstanding checkpoints.
+
 ## Full research pairs
 
 Each result below used the submitted state through [research-stable 2.2](https://github.com/jjoshua2/verifier/commit/93bfcc4760c29f6d48468a032815febfd22f6ccd) with both sampler variants. Only #39 is in the set of 44 flagged open checkpoints. The remaining 43 include 19 HEG, 18 spin and six Hubbard states. The older [status snapshot](../status.csv) predates these rechecks.
@@ -405,6 +420,31 @@ python "$INDEX/library/spin_sensitivity.py" 344 --profile --first-seed 82410344 
 python "$INDEX/library/spin_replay.py" profile/344 --dir checks/344-jax
 # Uses only the archived failing inputs and the pinned checkpoint.
 python "$INDEX/library/spin_precision.py"
+```
+
+## Spin batching on research-stable 2.6
+
+The first spin sampler can ask for 256 × 16 wavefunction evaluations at once. The [batching option](../../VERIFICATION.md#what-changed-in-26) splits that call into groups of 32 for these experiments. Smaller local-energy chunks alone do not split the proposal calls. The sampling counts and proposal rules are unchanged.
+
+We compiled both proposal sizes and ran the bounded call. At 32 fixed positions per state, we compared its log amplitudes and wrapped phases against individual evaluations. We also ran **one complete parallel-tempering sweep** from a fresh start, including all 4,096 replicas and all site proposals. We checked the final physical replica on every chain against an individual evaluation. [Inputs and measurements](spin_batches.json) include the seeds, weight hashes and software versions. See the [benchmark code](https://github.com/jjoshua2/verifier/blob/401432872cd9e4d9f1a6654582cfa901fca30089/tests/bench_spin_batch.py).
+
+| Checkpoint | Sites | Full call, MB | Batches of 32, MB | One sweep and compilation | Physical chains checked |
+|---|---:|---:|---:|---:|---:|
+| #183 | 64 | 208.24 | 1.90 | 37.4 s | 256 |
+| #343 | 216 | 8,416.07 | 62.86 | 79.1 min | 256 |
+| #344 | 128 | 23,657.25 | 184.86 | 86.8 min | 256 |
+
+All 768 physical-chain checks and 96 fixed-position checks passed. The largest absolute error was 1.42e−14 (rounded). The memory columns use decimal MB of temporary buffers estimated by XLA for **one wavefunction call**. They omit compiler memory, sampler state, local energies and other processes. The large call was compiled only. Times came from two logical CPUs per job under shared load and include compilation. These measurements used the prerelease implementation. The #344 run began before the change to the Ising log description. The benchmark code and Heisenberg sampling path match the released version.
+
+Even with this reduction, the full run on a large checkpoint can cost more than the available CPU time. A sweep is not an energy measurement. None of the three counts as completing 4,096 warm-up sweeps or as a second-sampler check. Run the [full protocol](queue.csv) on suitable hardware. Record any batch selection, check both scorecards and keep the seeds if retrying a failed allocation.
+
+To reproduce one benchmark in a clean environment, use the index with verifier 2.6 and FP64. The `--full` launcher retrieves a pinned copy on demand.
+
+```bash
+PR=343
+D="$(python "$INDEX/library/recheck.py" "$PR" --prepare)"
+FULL="$(python "$INDEX/verify.py" --full --path)"
+python "$FULL/tests/bench_spin_batch.py" "$D" --batch 32 --seed "$((82420000 + PR))" --sweep
 ```
 
 ## Exact Ising energies and sampling verdicts

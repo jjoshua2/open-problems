@@ -20,6 +20,7 @@ Start with the [findings and commands](../VERIFIER_AUDIT.md). This directory is 
 | [spin.csv](spin.csv) | Independent sampling checks with real warm-up. Standard errors are from between-chain variation. |
 | [hubbard.csv](hubbard.csv) | Independent checks with 256 warm-up sweeps. The ratio estimate on #254 uses all target log amplitudes and local energies from the bundled verifier. |
 | [Retained HEG checks](followup/README.md#kinetic-energy-on-saved-samples) | Saved configurations and independent kinetic-energy comparisons on 26 susceptible checkpoints. |
+| [Spin memory checks](followup/README.md#spin-batching-on-research-stable-26) | Single tempering sweeps and all physical-chain checks on #183, #343 and #344. No energies. |
 | [Ising controls](followup/README.md#exact-ising-energies-and-sampling-verdicts) | Full 2.6 runs, an unbatched comparison on #68 and exact enumeration of both states and the second sampler. |
 | [runs/](runs/) | Pair plans and outputs, including the initial #67 refusal, single-card flags before the fix, and separate independent diagnostics. |
 

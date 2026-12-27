@@ -17,6 +17,38 @@ def read(path):
 
 
 class Checkpoints(unittest.TestCase):
+    def test_distinct_open_weights_for_the_same_instance(self):
+        import math
+        root = recheck.Q04.parent
+        scope = {(row["pr"], row["instance"]): row for name in
+                 (root.parent / "scope.csv", root / "scope_delta.csv") for row in read(name)}
+        self.assertEqual(len(scope), 502)
+        pending = [r for r in read(root / "queue.csv")
+                   if r["group"] == "original open" and r["research_pair_passed"] == "False"]
+        self.assertEqual(len(pending), 43)
+        pairs = {(q["pr"], r["pr"], q["instance"]) for q in pending for r in scope.values()
+                 if r["instance"] == q["instance"] and r["pr_status"] == "open"
+                 and q["pr"] != r["pr"] and q["checkpoint_sha256"] != r["weights_sha256"]}
+        table = read(root / "same_cell.csv")
+        self.assertEqual(len(table), len(pairs))
+        self.assertEqual(len(pairs), 12)
+        self.assertEqual({(r["pr"], r["other_pr"], r["instance"]) for r in table}, pairs)
+        for r in table:
+            self.assertEqual(r["claim_ready"], "False")
+            for prefix in ("", "other_"):
+                pin = scope[r[prefix + "pr"], r["instance"]]
+                self.assertEqual(r[prefix + "checkpoint_sha256"], pin["weights_sha256"])
+                self.assertEqual(r[prefix + "head"], pin["head"])
+                self.assertRegex(r[prefix + "metadata_blob"], "^[0-9a-f]{40}$")
+                self.assertIn("/blob/" + pin["head"] + "/submissions/" + pin["instance"] + "/",
+                              r[prefix + "metadata"])
+            delta = float(r["reported_ha_e"]) - float(r["other_reported_ha_e"])
+            scale = math.hypot(float(r["sigma_ha_e"]), float(r["other_sigma_ha_e"]))
+            self.assertGreater(delta, 0)
+            self.assertAlmostEqual(delta*1e6, float(r["original_minus_other_uha_e"]), places=7)
+            self.assertAlmostEqual(scale*1e6, float(r["quadrature_uha_e"]), places=7)
+            self.assertAlmostEqual(delta/scale, float(r["difference_over_quadrature"]), delta=5.1e-6)
+
     def test_optional_spin_batch_keeps_all_chains(self):
         import contextlib
         import io

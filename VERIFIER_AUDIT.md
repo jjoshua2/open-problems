@@ -2,6 +2,8 @@
 
 **December 26 follow-up.** [Changes through #593, evidence corrections and new checks](audit/followup/README.md) supersede the dated inventory below. The [full #39 pair](audit/followup/39-v22-pair.json) passed. **43 of the 44 originally flagged open checkpoints still need standard pairs.** We found 36 successful entries labeled as ordinary verifier pairs whose values match two accelerated first-sampler cards. Six other full spin pairs used a shortened warm-up. The [map](README.md) now counts 49 cells in its passed category, down from 81, without changing the energies. See [accelerated evidence](audit/followup/accelerated.csv) and [changed measurements](audit/followup/updates.csv) and [resubmissions](audit/followup/resubmissions.csv) before quoting a result.
 
+[Experiment log](log/2026-12-26-X-verifier-pairs-Codex.md) · [Which pairs to run first](audit/followup/README.md#where-another-pair-matters-most) · [Spin batching tests](audit/followup/README.md#spin-batching-on-research-stable-26)
+
 **[Recheck queue with one command per checkpoint](audit/followup/queue.csv).** This covers the flagged states and accelerated scorecards together. Use the checksums to distinguish submissions from earlier versions.
 
 **Use −0.024498109 ± 0.000000408 Ha/e for research on the audited #39 state.** Both independent samplers passed with 65,536 samples each in [research-stable 2.2](audit/followup/README.md#full-research-pairs). The second warned on R-hat. This result agrees with the archived accelerated estimate and the current submission. It supersedes the smaller diagnostics for these weights.
@@ -265,7 +267,13 @@ The initial #39 CPU screen reached 8,192 draws in about 48 minutes. A separate a
 
 All 18 spin states have independent diagnostics. All still need standard pairs.
 
+For prioritization, see [which cells have other open weights](audit/followup/README.md#where-another-pair-matters-most). Twelve of the 19 remaining HEG checkpoints have another open entry reporting a lower energy. The seven with no distinct open alternative in this snapshot are #114, #115, #141, #151, #158, #249 and #336. This comparison uses reported estimates only.
+
 ## Verifier regression tests
+
+[Research-stable 2.6](https://github.com/jjoshua2/verifier/commit/401432872cd9e4d9f1a6654582cfa901fca30089) passed 166 selected verifier tests on Linux CPU, FP64, Python 3.13.5, JAX 0.8.3 and NetKet 3.23.0. This included a full two-sampler Hubbard reference, checks for a short or missing warm-up, 13 spin batching tests and the 2.5 HEG diagnostics. Both optional chemistry tests skipped in the first pass were run separately with PySCF 2.15.0 and passed. Deprecation warnings remain in Equinox and the vendored forward Laplacian code. This was a targeted suite.
+
+The spin sampler comparison exceeded its 18-minute test limit on the CPU. The [revised test](https://github.com/jjoshua2/verifier/blob/401432872cd9e4d9f1a6654582cfa901fca30089/tests/test_second.py) permits 90 minutes per sampler and explicitly requires 4,096 warm-up sweeps and at least 16,384 retained draws. The production caps, seeds and numerical assertions stayed fixed. An early negative test stopped at the local-energy check. Using the actual second estimator let the test reach the new probability check, which rejected a batch-dependent state as intended. The [index](VERIFICATION.md) passed 55 offline tests and the check of 55 accelerated labels. The [three single sweeps](audit/followup/README.md#spin-batching-on-research-stable-26) and [full controls](audit/followup/README.md#exact-ising-energies-and-sampling-verdicts) are separate from these counts.
 
 The [2.2 follow-up](audit/followup/README.md) passed 83 selected verifier tests, including the full small Hubbard pair, and 46 index tests. The index tests also passed with the 2.4 bundle. The index checks include rejection of incomplete or inconsistent replay evidence, endpoint failures, and direct enumeration of a six-spin Hamiltonian for the independent #344 arithmetic check. The production measurements above are separate from the tests.
 

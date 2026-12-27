@@ -14,6 +14,29 @@ VERSION = "401432872cd9e4d9f1a6654582cfa901fca30089"
 
 
 class SpinBatches(unittest.TestCase):
+    def test_large_sweeps_are_diagnostics(self):
+        report = json.loads((HERE / "spin_batches.json").read_text())
+        self.assertTrue(report["diagnostic_only"])
+        self.assertFalse(report["claim_ready"])
+        self.assertEqual(set(report["cases"]), {"183", "343", "344"})
+        for pr, sites in ((183, 64), (343, 216), (344, 128)):
+            case = report["cases"][str(pr)]
+            pin = recheck.checkpoint(pr)
+            self.assertEqual(case["instance"], pin["instance"])
+            self.assertEqual(case["files"], {"state.py": pin["state_sha256"],
+                            "params.npz": pin["weights_sha256"], "instance.json": pin["instance_sha256"]})
+            self.assertTrue(case["diagnostic_only"])
+            self.assertFalse(case["claim_ready"])
+            self.assertNotIn("energy_per_site", case)
+            self.assertEqual(case["seed"], 82420000 + pr)
+            self.assertEqual([case[k] for k in ("chains", "replicas", "proposals", "batch", "checked",
+                                                "sweeps", "sweep_size")], [256, 16, 4096, 32, 32, 1, sites])
+            self.assertTrue(0 < case["bounded_temporary_bytes"] < case["full_temporary_bytes"])
+            sweep = case["sweep_check"]
+            self.assertEqual((sweep["batch"], sweep["n"], sweep["pass"]), (32, 256, True))
+            for measurement in (case, sweep):
+                self.assertTrue(0 <= measurement["max_diff"] <= 1e-8)
+
     def test_full_controls_and_independent_periodic_chain_energy(self):
         for pr, h in ((67, 2), (68, 0.5)):
             pin = recheck.checkpoint(pr)
