@@ -1362,3 +1362,11 @@ Exact normalized physical U−9.615272027316 J total, raw Pauli−38.46108810926
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | J1J2/square_16_P_0.25 | -9615272027316/16000000000000 J/site | -38461088109264/1000000000000 | Exact finite pure S0 A1 Rayleigh trial |
+
+## Actual P2×11 t-J two-hole projected signed wedge upper (December 27)
+
+Independently exact signed tile wavefunctions on lengths5+6, fixed tile occupations and opposite spins, all44 local contractions and CAR embedding, cut hopping and exchange flip expectations zero by tile charges; diagonal cut retained. Physical U−12.215204563316, nominal ED−12.99978 stronger by .784575436684. Full fixed20 trial, no spin or momentum label. [Independent FULL PASS](research/certified-tJ-P2x11-h2-J05-coupled-minority/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| tJ/ladder-2x11_22_P_h2_J0.5 | −12.215204563316 t total | −12.215204563316 | Exact fermionic tile wedge Rayleigh |

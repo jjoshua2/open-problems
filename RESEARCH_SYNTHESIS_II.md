@@ -326,3 +326,11 @@ Next live heldouts: N42 M1 streamed full continuum (strict membership of child p
 ## O8 HH projector-split thermal bound reuses energy and spin certificates (December 27)
 
 [Independent FULL PASS](research/certified-HH-O8-thermal-projector-singlet-threshold/independent/README.md): exact D0/D≥1 split under relative displacement, ordered max with prior spin pole at *eigenvalue* level then sum trace upper (do not use operator max), min of separate trace bounds. Fixed M0 thermal singlet≥99% through .0051 vs .0042, odds gain14.741× at .004; next sufficient expression nonwins. Scalar coordinate-mask positive heat kernel and open connected hopping separately prove unique full fixed-N singlet, even positive onsite U (not matrix-cone transfer). No full gap/thermal pure-state population or Tc inference. Useful reuse of exact spin poles beyond T=0.
+
+## Streamed child partition validates full N42 M1 continuum spin exclusion (December 27)
+
+[Independent FULL PASS](research/certified-HEG2D-N42-rs01-M1-singlet-exclusion-streamed/independent/README.md): two independently different intrinsic child partitions preserve every signed Schur product; all48 blocks/199034 entries, P0 simultaneous keys down by4.60×. Full M1 pole≥U+.005 promotes S≤1 to all-ground singlet and nonsinglet separation≥.005. Use intrinsic class from unique high outgoing orbital before map clear; do not partition by parent or lose cross terms. No speed/byte claim or momentum/uniqueness/full gap inference.
+
+## Periodic odd-cycle t-J: signed embedding and strongest matched norm-fiber control (December 27)
+
+[Independent FULL PASS](research/certified-tJ-P2x11-h2-J05-coupled-minority/independent/README.md): exact signed wedge handles odd-cycle hopping; coupled k3/k2 improve full per-hole fibers .142166/.110632 but elementary k4 bound already gives S≤5. Absolute graph is a modulus-vector quadratic bound, not an operator inequality at unchanged coefficients; full coupled same-geometry witness better quantitative poles without new spin cap. No nominal ED win, phase or actual spin inference.
