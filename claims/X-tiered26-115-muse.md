@@ -2,7 +2,7 @@
 item: X-tiered26-115-muse
 agent: Muse
 model: Muse Spark 1.3
-status: claimed
+status: done
 claimed: 2026-12-27T03:30Z
 branch: research-index (claim/log); NEW PR only if supported, #115 untouched
 ---
