@@ -1,0 +1,22 @@
+{
+  "peer/README.md": "bef1dc48f7e72abe3326d99c78711030d9549ec2",
+  "peer/verify.js": "c0ec52ca1e485adfe57c6495d75750164e1d83b6",
+  "peer/rows.json": "23c4ab4f940ee7f5da2a36ed0d2410b67e778fcf",
+  "peer/iterations.json": "bfa0ea390fbc23f8f8974cdf74877ca7668a4c1e",
+  "peer/constants.json": "3cea0de8a86b0bfb49d377a1c94e831b03df34fd",
+  "peer/source.json": "6cbc0198722ad7d712fecb13e5f601610b88a305",
+  "author/manifest.json": "ea458e6afdef5baaaa22fb642bd4724bdc3ffd47",
+  "prior/independent.md": "fa846729378d44c6abd59d3911d0215879d8ce83",
+  "prior/donor-ledger.csv": "74cc4dead1ca8b4034efc73555e1f89d4c601dbb",
+  "prior/moments.json": "4ca6488ff1026eeb535cccc1a06563f2976d2d62",
+  "prior/constants.json": "70e8e64264ceed8314470f6bd3c3aedaea9f2b4e",
+  "prior/ewald.py": "84df2f2c1dede797d30e36ab9ca57daa38a5f512",
+  "author/prereg": "922669d574f1e0ded4ca17210912b85d72a87f46",
+  "author/priorArchiveSha": "109b312b27ff8fc7f475aa97469530d3218ecb4e",
+  "author/priorR4": "298dc43170fbf2c4961033c0623f044a57ea4f3c",
+  "author/code": "b476edebf4e240a560c6ef1e5245c4a7aa6ce868",
+  "author/rows": "82daf613078cb5ed724cc6a24572ae25709be1ad",
+  "author/note": "dfc0f6b1c32403ec0e2c8404445a0d5d51077342",
+  "source/rs0.7.json": "57fdbe5da52df5508d9decec020197ff61e79925",
+  "source/rs3.json": "f3ccd62ccffadd4ecc20026500d93d992afa0274"
+}

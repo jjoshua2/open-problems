@@ -398,3 +398,7 @@ Next live heldouts: N42 M1 streamed full continuum (strict membership of child p
 ## Exact current norm sharpens dynamical phonon-tracking witness (December 27)
 
 [Independent FULL PASS](research/certified-Holstein-AP8-staggered-tracking/independent/README.md): distinguish signed AP one-body seam from many-body CAR simplification. Fixed-filling exterior spectral norm yields exact M2 from J0 polynomial. For spectral μ of H−E on bounded Qψ, V=∫μ,F=∫sμ,M2=∫s²μ, weak pull-through gives R=g²∫[s/(1+s)]²μ≥g²F²/(V+2F+M2). Jensen on normalized s dμ/F bounds bare occupation deficit ≥F²/(F+M2)+F³/(F+M2)² times g². AP8 residual gain14.14% vs Frobenius, bare oscillator cap3.80318; M² small gain nonmaterial, free fluctuation comparison nonwin. Preserve source gauge and actual fixed geometry; no order or phase claim.
+
+## SC14 rs=.7 analytic reserve: another global-gap heldout (December 27)
+
+[Independent FULL PASS](research/certified-HEG3D-SC14-rs07-analytic-gap-transfer/peer/README.md): full .1→.2 Ha without rebuilding Q Gram; exact finite Aup and Loewner comparison, nontrivial K100 matrix rescue despite scalar/weighted failures, .3 conservative nonwin. Together with rs=.8 .005→.05 and N42 nonsinglet .005→1, reuse predicts meaningful exact gains when donor guard and full matrix reserve survive. Do not mistake comparison failure for physical gap upper.
