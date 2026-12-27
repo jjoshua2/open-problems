@@ -1,0 +1,9 @@
+function audit(expected){let g=316227766017n,B=100000000000n,g2=g*g,Ad=5n*B*B,actual=[],sectors=[],counts=[],checks=[];
+for(let L of [32n,504n])for(let U of [1n,2n]){let e=N=>-g2*N*N,second=e(L+1n)+e(L-1n)-2n*e(L),chargeGapContribution=[String(second),String(Ad*L)],uniformE=[String(e(L)/L),String(Ad)],uniformNph=[String(g2*L),String(25n*B*B)],atomicTheta=[String(U*Ad-4n*g2),String(2n*Ad)],s=U===1n?"17/20":"4/5";actual.push({L:String(L),U:String(U),uniformE,uniformNph,chargeGapContribution,atomicTheta,s})}
+const pop=m=>{let n=0;for(let i=0;i<4;i++)n+=m>>i&1;return n};let maxima=new Map,words=0;for(let a=0;a<16;a++)for(let b=0;b<16;b++){let u=pop(a),d=pop(b),n=u+d,maxD=pop(a&b),q=0;for(let j=0;j<4;j++){let x=(a>>j&1)+(b>>j&1);q+=(4*x-n)**2}if(q%4)throw Error("metric");let v=q/4,k=u+","+d,old=maxima.get(k)||{maxDouble:0,v:0,words:0};old.maxDouble=Math.max(old.maxDouble,maxD);old.v=Math.max(old.v,v);old.words++;maxima.set(k,old);words++}
+for(let u=0;u<=4;u++)for(let d=0;d<=4;d++){let a=maxima.get(u+","+d),v=BigInt(a.v),N=u+d;sectors.push({u,d,N,maxDouble:a.maxDouble,relativeDensityNormSq:[String(v),"4"],relativeBetaSq:[String(v*g2),String(64n*B*B)]});checks.push({u,d,words:a.words,v:a.v,maxDouble:a.maxDouble})}
+function ncomp(m,k){let n=0n;function rec(i,left){if(i===k){n++;return}for(let x=0;x<=left;x++)rec(i+1,left-x)}rec(0,m);return n}
+for(let M of [6,8]){let full=ncomp(M,4),rel=ncomp(M,3),elec=BigInt(maxima.get("2,2").words);counts.push({M:String(M),full:String(elec*full),relative:String(elec*rel),ratio:[String(full),String(rel)]})}
+const o={actual,counts,sectors};if(JSON.stringify(o)!==JSON.stringify(expected))throw Error("exact output");return {rows:o,checks,words}
+}
+if(typeof require!=="undefined"&&require.main===module){const fs=require("fs");console.log(JSON.stringify(audit(JSON.parse(fs.readFileSync(process.argv[2],"utf8"))),null,2))}
