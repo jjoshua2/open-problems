@@ -11,7 +11,7 @@ system: HEG2D/square_21_P_21_0_40 and HEG3D/sc_14_P_7_7_40
 outcome: mixed
 evidence: reweighted
 branch: research-heg-residuals-25
-commit: 920946c3af18d5c9252d85ce30d1a6041f07d6ba
+commit: 809b0719e74d992357af650fd624a54896a3a578
 pr: none
 ---
 
@@ -19,7 +19,7 @@ pr: none
 
 **Use [research-stable 2.5](https://github.com/jjoshua2/verifier/commit/72f650077b96f8098e1c9b7b81d57251ea45caa5)** for new research pairs.
 The [command guide](../VERIFICATION.md#what-changed-in-25) and the
-[research experiment](https://github.com/jjoshua2/open-problems/tree/920946c3af18d5c9252d85ce30d1a6041f07d6ba/research/heg-residuals-25)
+[research experiment](https://github.com/jjoshua2/open-problems/tree/809b0719e74d992357af650fd624a54896a3a578/research/heg-residuals-25)
 include the evidence, limitations and exact inputs. No entry changed. No absolute record
 is inferred from a paired improvement.
 
@@ -27,7 +27,11 @@ is inferred from a paired improvement.
 
 A regression injects alternating ±1 µHa/e into recorded kinetic energies.
 Their mean shift cancels and the existing gate passes. The advisory reports
-1 µHa/e RMS and follows up on eight positions. Both ordinary kinetic checks
+1 µHa/e RMS and follows up on eight positions. Replaying that injection on the
+[2D](https://github.com/jjoshua2/open-problems/blob/809b0719e74d992357af650fd624a54896a3a578/research/heg-residuals-25/evidence/390251-injection.json)
+and [3D](https://github.com/jjoshua2/open-problems/blob/809b0719e74d992357af650fd624a54896a3a578/research/heg-residuals-25/evidence/510253-injection.json)
+kinetic vectors gave the same result. Neither unaltered case triggered a
+follow-up. Both ordinary kinetic checks
 still run. The new diagnostics cannot override a pass or a failure.
 
 For the 10-electron 2D Slater control, two 65,536-sample runs with seeds 5 and 6,
@@ -35,10 +39,10 @@ For the 10-electron 2D Slater control, two 65,536-sample runs with seeds 5 and 6
 of all eight arrays retained by 2.4. Energy, uncertainty, status and all gates
 matched. The only changed existing scorecard field was wall time. Both runs kept
 the tail warning and had no new kinetic alert. See the
-[control hashes](https://github.com/jjoshua2/open-problems/blob/920946c3af18d5c9252d85ce30d1a6041f07d6ba/research/heg-residuals-25/evidence/control.json).
+[control hashes](https://github.com/jjoshua2/open-problems/blob/809b0719e74d992357af650fd624a54896a3a578/research/heg-residuals-25/evidence/control.json).
 Tests passed for 105 targeted verifier cases, 24 continuum cases and five launcher
 cases. One additional opt-in full-pair test was skipped. The QMBL pin is unchanged.
-The [diagnostic-only timings](https://github.com/jjoshua2/open-problems/blob/920946c3af18d5c9252d85ce30d1a6041f07d6ba/research/heg-residuals-25/evidence/bench-diag.json)
+The [diagnostic-only timings](https://github.com/jjoshua2/open-problems/blob/809b0719e74d992357af650fd624a54896a3a578/research/heg-residuals-25/evidence/bench-diag.json)
 were 3.35 and 3.00 ms median CPU time for a clean 256-position report. Including
 residuals on 2,048 retained draws took 305 and 311 ms. These exclude sampling
 and the two required kinetic evaluations.
@@ -48,7 +52,7 @@ and the two required kinetic evaluations.
 I selected the indexed submissions [#39](https://github.com/quantum-many-body-leaderboard/open-problems/pull/39)
 and [#51](https://github.com/quantum-many-body-leaderboard/open-problems/pull/51) to compare
 a polarized 2D and a balanced 3D state at the same rs. The
-[inputs](https://github.com/jjoshua2/open-problems/blob/920946c3af18d5c9252d85ce30d1a6041f07d6ba/research/heg-residuals-25/inputs.json)
+[inputs](https://github.com/jjoshua2/open-problems/blob/809b0719e74d992357af650fd624a54896a3a578/research/heg-residuals-25/inputs.json)
 pin both modules and checkpoints. #39 uses the capped refit starting with
 `c66b5f4b`. #51 uses `b8724732`. These are specific submitted baselines.
 An older energy with the same PR number can refer to another state.
@@ -63,11 +67,12 @@ always runs the packaged module. The accelerated ensembles are separate.
 Integration screens used 16 chains × 16 samples, 2,000 burn moves, 21 or 14 moves
 per draw and chunk size 4. Both parents (390250 and 510250) passed nine physics
 checks but **failed R-hat** and warned on chain count, ESS and modes.
-The new 2D and 3D candidates passed the separate fixed-input probe (390256 and
-510258). The 2D harmonic implementation also passed 390256. Short diagnostic runs
-of the 2D candidates (390255 and 390257) are separate from the gain calculations.
-See the [experiment branch](https://github.com/jjoshua2/open-problems/tree/research-heg-residuals-25/research/heg-residuals-25)
-for their status.
+The candidates passed the separate fixed-input probe (390256 and 510258).
+The recommended [2D harmonic implementation](https://github.com/jjoshua2/open-problems/blob/809b0719e74d992357af650fd624a54896a3a578/research/heg-residuals-25/harmonics.py)
+passed the probe and all nine physics checks on seed 390257, but failed R-hat
+at 256 draws with the same three warnings as the parents. The direct-form
+390255 run was stopped for cost after 22 minutes, and its same-seed repeat
+was stopped during burn-in. Neither produced a scorecard.
 The short runs cannot qualify the entries. The 2D parent screen preceded the final
 optional triad column. The fixed-position reports use the released code.
 
@@ -81,7 +86,7 @@ The corresponding determinant-21 control did little after the same adjustment.
 The charge-wave pattern is a finite-cell hypothesis. Test it at neighboring densities
 and in a different cell shape before drawing a conclusion about crystalline order.
 
-The [2D candidate](https://github.com/jjoshua2/open-problems/blob/920946c3af18d5c9252d85ce30d1a6041f07d6ba/research/heg-residuals-25/candidate.py)
+The [2D candidate](https://github.com/jjoshua2/open-problems/blob/809b0719e74d992357af650fd624a54896a3a578/research/heg-residuals-25/candidate.py)
 keeps the original nodes, parameters and exchange signs. Its smooth bounded
 correction uses six powers plus the distinct-particle triple. Fit and selection
 used 390251 and 390252. Here and below, a positive gain means a lower candidate
@@ -98,16 +103,20 @@ The capped seven-term refit gained 0.147 ± 0.009 over the original six-term fit
 The cap and coefficients also changed. The next priority is a fresh full pair
 for this candidate, followed by the separate unchanged upstream check.
 
-An [equivalent implementation](https://github.com/jjoshua2/open-problems/blob/920946c3af18d5c9252d85ce30d1a6041f07d6ba/research/heg-residuals-25/harmonics.py)
+An [equivalent implementation](https://github.com/jjoshua2/open-problems/blob/809b0719e74d992357af650fd624a54896a3a578/research/heg-residuals-25/harmonics.py)
 computes higher harmonics from two fundamental phases per electron. It made
 the correction about three times faster and the full log-amplitude call
 about 4% faster in a warmed CPU microbenchmark. No end-to-end speedup
-is established. The parameter files for the parent and candidate are identical.
+is established. On the verifier's isolated export path, the same 64 batches of
+16 positions took a median 7.739 seconds for the direct implementation and
+0.332 for the recurrence. The largest complex log-wavefunction difference
+was 7.11e−15. Use **harmonics.py with the original #39 params.npz** for
+the next full pair. The parameter files for the parent and candidate are identical.
 Record the state source hash too. Keep implementations separate within a pair.
 
 In 3D, the simple spin-shell proposal failed to replicate. Two charge triples
 and one charge-spin-spin triple repeated across discovery seeds 510253 and 510254.
-The [3D candidate](https://github.com/jjoshua2/open-problems/blob/920946c3af18d5c9252d85ce30d1a6041f07d6ba/research/heg-residuals-25/candidate3.py)
+The [3D candidate](https://github.com/jjoshua2/open-problems/blob/809b0719e74d992357af650fd624a54896a3a578/research/heg-residuals-25/candidate3.py)
 gave gains of −0.034 ± 0.049, +0.074 ± 0.022, +0.029 ± 0.035 and +0.122 ± 0.031 on
 510251, 510255, 510256 and 510257 respectively. The last two were follow-ups to
 the first disagreement. The shorter 510251 trajectory used JAX moves. Its dense
@@ -122,7 +131,7 @@ before a larger fit. No 3D record claim.
 
 All quoted errors use independent chains as the units of replication. The
 experiments use self-normalized ratios with common parent configurations.
-The [per-seed files](https://github.com/jjoshua2/open-problems/tree/920946c3af18d5c9252d85ce30d1a6041f07d6ba/research/heg-residuals-25/evidence)
+The [per-seed files](https://github.com/jjoshua2/open-problems/tree/809b0719e74d992357af650fd624a54896a3a578/research/heg-residuals-25/evidence)
 include weights, overlap, time splits, chain diagnostics, failed screens and
 derivative checks. These comparisons neither replace a full verifier pair
 nor change the evidence level of any submission.
