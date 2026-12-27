@@ -74,3 +74,20 @@ Two Lanczos steps on the same-size host from J2=0.45, 40 samples x 64 chains:
 - square_144_P_0.46 (listed -0.50697): -0.506921(49), held-out -0.506912. 0.000049 above listed.
 
 No scouted row clears 3 SE below listed. No packaging and no verifier queue for them.
+
+## Update 2026-12-27 04:31 ET (research only, own sampling)
+
+Availability, read only: no open upstream PR names square_324_P_0.44, square_256_P_0.44 or square_196_P_0.44 (489 open PRs checked). square_324_P_0.44 and square_256_P_0.44 are in our open claim X-j1j2-frustrated-196-324. square_196_P_0.44 is not in another open claim; the sq144-sq256-lef branch measured it earlier and our claim records that as a tie.
+
+The earlier checkpoint table says these two-step values are "below" listed, but the saved logs are above listed:
+- square_324_P_0.44 (listed -0.511790): two steps -0.511772(32), 0.000018 above listed.
+- square_256_P_0.44 (listed -0.511880): two steps -0.511827(40), 0.000053 above listed.
+- square_196_P_0.44 (listed -0.512000): two steps -0.512036(44), 0.000036 below listed, 0.8 SE. The other run of that row is -0.511988(41), above listed.
+
+### J1J2/square_324_P_0.44, POLY 0.70 on the saved two-step state runs/two_324_044.npz, 32 chains x 80
+- seed 11: -0.511595(45), Hill 2.18 (1% 2.16). 0.000195 above listed.
+- seed 22: -0.511535(33), Hill 3.29 (1% 3.53). 0.000255 above listed.
+- Neither seed is below listed. Not packaged, not queued.
+
+### square_256_P_0.44 and square_196_P_0.44
+Neither two-step result beats listed by > 3 SE, so no POLY seeds, no packaging, no verifier queue.
