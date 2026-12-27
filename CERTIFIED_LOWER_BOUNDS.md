@@ -8416,3 +8416,11 @@ Actual J1J2/square_16_P_0.55 periodic4×4, source Pauli total4× physical J1. Co
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | J1J2/square_16_P_0.55 | -2097/4000 J/site | -4194/125 | J1J2-P16-A1-B1-FULL-RANK | ready; strict independently verified full finite symmetry rank lower |
+
+## Actual J1J2 P16 j=.65 complete first-excitation and ground lower (December 27)
+
+Actual J1J2/square_16_P_0.65 periodic4×4, source Pauli total4×physical spin J. Complete M0 12870 states,36 momentum-star symmetry blocks; split central199 into A1 107/B1 92; strict exact L0−8.641/L1−8.566/C2−8.545 at fixed F64/F256, rank1 complements and exact pure S0 trials. Independently all39 blocks/1105577 residual entries and 27 weighted-only rescues, alternate explicit group orbit enumeration, direct spin exchange, 199 nearest-integer rank lifts, full fine unweighted control. Exact lower −8.641 physical total =−8641/16000 J/site, storage Pauli total−8641/250. Explicit upper −8.630119585108 physical total. Raw upper−34.520478340432 within displayed ED rounding, not nominal record. Unique S0 A1 ground and S0 B1 first, both k0; full gap [.064119585108,.085820977410] J, next≥.010179022590. No TDL or crossing/phase claim. [Independent FULL PASS](research/certified-J1J2-P16-j065-full-first-excitation/INDEPENDENT.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| J1J2/square_16_P_0.65 | -8641/16000 J/site | -8641/250 | J1J2-P16-A1-B1-FULL-RANK | ready; strict independently verified full finite symmetry rank lower |

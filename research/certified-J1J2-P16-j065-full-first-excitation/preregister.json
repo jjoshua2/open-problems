@@ -1,0 +1,8 @@
+{
+  "actual": "J1J2/square_16_P_0.65",
+  "priorPhysical": "202a87bb3b82418c6eea62e60f0bd43dd0145ca1",
+  "method": "full M0 36 blocks, split central swap, fixed F64/F256 and reserve .004 J; only numerical screen before selecting cuts",
+  "gate": "prove full spin/orbital first identity with ground/first intervals <=.03 J each, or scoped competitor separation >=.02 J. If near degeneracy or no exact proof retain nonwin; no precision growth",
+  "cutRule": "L0=floor(1000*(ground Ritz-.01)), L1=floor(1000*(first Ritz-.01)), C2=ceil(1000*(first Ritz+.01)); only attempt if Ritz next level C2 gap >=.005; may certify only symmetry competitor separation if too close",
+  "source": "dc27aaf73dee69f84b819bb577a9b1a6793eb393"
+}

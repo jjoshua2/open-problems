@@ -192,3 +192,7 @@ Next true heldouts: different filling/geometry in coherent profile (with exact c
 ## AP504 dimerized determinant fixed-kernel negative control (December 27)
 
 [Independent FULL PASS](research/certified-HH-AP504-dimer-fixed-kernel-negative-control/independent/README.md): actual uniform HubbardHolstein AP504 U=.025 ω=.5 g=.524404424085, prior fixed radius8 kernel and AP projector, no simultaneous kernel retune. Dimer proposal d=.02/.05/.1/.2 strictly worse than uniform by≥.549112077321/2.499732953329/7.445570814711/20.587519339475 t, d0 reproduces U−940.005414112718. Matched scalar local classes nevertheless gain from same fixed nonlocal kernel at each d. Strong negative for this restricted perturbation, no exclusion of physical symmetry breaking or new endpoint. Preserve the uniform exact upper.
+
+## J1J2 .65 fixed-precision held-out complete rank proof (December 27)
+
+[Independent FULL PASS](research/certified-J1J2-P16-j065-full-first-excitation/INDEPENDENT.md): reused full M0 A1/B1 split and exact positive row weighting from .55; same F64/F256 across39 blocks,27 weighted-only rescues and12 direct, independent fine comparison control. Actual .65 unique S0 A1 ground and S0 B1 first, both k0, gap [.064119585108,.085820977410] J, next spacing≥.010179022590. New literal exact ground lower−8641/16000 J/site. Compared .55 interval [.163513082233,.184151222860] on same finite size, .65 gap demonstrably smaller; no monotonic coupling law or thermodynamic phase inference. 

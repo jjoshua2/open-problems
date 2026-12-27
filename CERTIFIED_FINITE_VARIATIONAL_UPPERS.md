@@ -1298,3 +1298,11 @@ Actual Atom/Ne_q0_s0_none, Z=N10 fixed5+5. Fixed fourteen spatial orbital dictio
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Ne_q0_s0_none | −128.628656349795 Ha | −128.628656349795 | Exact pure S0 angular multizeta CI with bounded spatial support |
+
+## Actual J1J2 P16 j=.65 explicit pure singlet ground trial (December 27)
+
+Exact ground trial U−8.630119585108 physical J total, source Pauli total−34.520478340432 within displayed ED rounding. Independent exact norm, Hamiltonian, spin ladders and A1 character checks; no nominal new record. Ground identity from separate full rank proof. [Independent FULL PASS](research/certified-J1J2-P16-j065-full-first-excitation/INDEPENDENT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| J1J2/square_16_P_0.65 | -8630119585108/16000000000000 J/site | -34520478340432/1000000000000 | Exact finite pure S0 A1 Rayleigh trial |

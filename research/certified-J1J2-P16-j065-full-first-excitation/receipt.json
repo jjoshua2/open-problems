@@ -1,0 +1,418 @@
+{
+  "rows": [
+    {
+      "id": "C2-1",
+      "sha": "302debd24a51407f8a578f853b32109c7c977f6a",
+      "pass": true,
+      "m": 75,
+      "cut": -8545,
+      "min": "1777627",
+      "weighted": null,
+      "entries": 2850
+    },
+    {
+      "id": "C2-2",
+      "sha": "5fb2f3a7d2de579bb64fd2cbc7a022fc6914aa21",
+      "pass": true,
+      "m": 75,
+      "cut": -8545,
+      "min": "1515734",
+      "weighted": null,
+      "entries": 2850
+    },
+    {
+      "id": "C2-3",
+      "sha": "24d605b2b47b31c0ea6248b6c42b7bc67f311ca4",
+      "pass": true,
+      "m": 92,
+      "cut": -8545,
+      "min": "-1106355",
+      "weighted": "649924",
+      "entries": 4278
+    },
+    {
+      "id": "C2-4",
+      "sha": "1f3348ef19b65834edcb0f2a26b1439c4f96bbac",
+      "pass": true,
+      "m": 84,
+      "cut": -8545,
+      "min": "1490325",
+      "weighted": null,
+      "entries": 3570
+    },
+    {
+      "id": "C2-5",
+      "sha": "40948997c7ba71fc3a20dd8fa3cb041cf03cfa88",
+      "pass": true,
+      "m": 108,
+      "cut": -8545,
+      "min": "-1134985",
+      "weighted": "793696",
+      "entries": 5886
+    },
+    {
+      "id": "C2-6",
+      "sha": "f8ffe1fca1f8ed787c4dbf90ebebed8124f3e980",
+      "pass": true,
+      "m": 108,
+      "cut": -8545,
+      "min": "-810308",
+      "weighted": "696112",
+      "entries": 5886
+    },
+    {
+      "id": "C2-7",
+      "sha": "d97e95f2060d37aa075facf3749a34f22a0345ae",
+      "pass": true,
+      "m": 81,
+      "cut": -8545,
+      "min": "1374541",
+      "weighted": null,
+      "entries": 3321
+    },
+    {
+      "id": "C2-8",
+      "sha": "f67555e6ce9a3d05bd5d4edee56cd65ce57bb8f7",
+      "pass": true,
+      "m": 412,
+      "cut": -8545,
+      "min": "-23151537",
+      "weighted": "16135137",
+      "entries": 85078
+    },
+    {
+      "id": "C2-9",
+      "sha": "e4a14974d2bf0a4c5696ca4afdec976bbf35a1cc",
+      "pass": true,
+      "m": 372,
+      "cut": -8545,
+      "min": "-9243347",
+      "weighted": "9897650",
+      "entries": 69378
+    },
+    {
+      "id": "C2-10",
+      "sha": "d271b96acf1bbdc5b1f39835ad178c36f8f34e88",
+      "pass": true,
+      "m": 460,
+      "cut": -8545,
+      "min": "-24180418",
+      "weighted": "1349676",
+      "entries": 106030
+    },
+    {
+      "id": "C2-11",
+      "sha": "b154f4a4aeb51ef5f37545e22d88fb66f6447ba2",
+      "pass": true,
+      "m": 356,
+      "cut": -8545,
+      "min": "-4306269",
+      "weighted": "3466926",
+      "entries": 63546
+    },
+    {
+      "id": "C2-12",
+      "sha": "f3e842b89b56c4130ce8009dc07e0ce632a54eb7",
+      "pass": true,
+      "m": 131,
+      "cut": -8545,
+      "min": "-2012406",
+      "weighted": "260322",
+      "entries": 8646
+    },
+    {
+      "id": "C2-13",
+      "sha": "f4c3b3fb2aa2f53c31a16f33c2b9cb9f9ee7c9ae",
+      "pass": true,
+      "m": 132,
+      "cut": -8545,
+      "min": "-2367732",
+      "weighted": "9668",
+      "entries": 8778
+    },
+    {
+      "id": "C2-14",
+      "sha": "fd4039afb1b0355c7a373a04c1eea0b8b6e2c856",
+      "pass": true,
+      "m": 94,
+      "cut": -8545,
+      "min": "292727",
+      "weighted": null,
+      "entries": 4465
+    },
+    {
+      "id": "C2-15",
+      "sha": "1c8b459613038ae4d01a204ee8ef917fedde5b55",
+      "pass": true,
+      "m": 73,
+      "cut": -8545,
+      "min": "5520820",
+      "weighted": null,
+      "entries": 2701
+    },
+    {
+      "id": "C2-16",
+      "sha": "b7eeff8b082509b8d58b534419437743118bb7f0",
+      "pass": true,
+      "m": 122,
+      "cut": -8545,
+      "min": "-1375842",
+      "weighted": "43707",
+      "entries": 7503
+    },
+    {
+      "id": "C2-17",
+      "sha": "72cfb3ee7239e02eaea8ae2e56a9ebf655bc2046",
+      "pass": true,
+      "m": 75,
+      "cut": -8545,
+      "min": "5194159",
+      "weighted": null,
+      "entries": 2850
+    },
+    {
+      "id": "C2-18",
+      "sha": "c1935593cf5bb32b696e52511737c5f4f68ecaeb",
+      "pass": true,
+      "m": 97,
+      "cut": -8545,
+      "min": "-520897",
+      "weighted": "1381250",
+      "entries": 4753
+    },
+    {
+      "id": "C2-19",
+      "sha": "eb8d95fe0ea63d216b91b8b0225a2f0975344fa0",
+      "pass": true,
+      "m": 92,
+      "cut": -8545,
+      "min": "-1039807",
+      "weighted": "330339",
+      "entries": 4278
+    },
+    {
+      "id": "C2-20",
+      "sha": "cecce7d918078825c7fae34eec474f69f000ebb5",
+      "pass": true,
+      "m": 408,
+      "cut": -8545,
+      "min": "18439638",
+      "weighted": null,
+      "entries": 83436
+    },
+    {
+      "id": "C2-21",
+      "sha": "47f56813c1a76bd2a8df6e38aaf5b02c51fc3661",
+      "pass": true,
+      "m": 376,
+      "cut": -8545,
+      "min": "-9105038",
+      "weighted": "474954",
+      "entries": 70876
+    },
+    {
+      "id": "C2-22",
+      "sha": "91c6921b9897ebb2768370736cf16f3d2adb138b",
+      "pass": true,
+      "m": 428,
+      "cut": -8545,
+      "min": "-27215973",
+      "weighted": "874050",
+      "entries": 91806
+    },
+    {
+      "id": "C2-23",
+      "sha": "e2242c3e61bec19280e05363caed07d0fdadaf8c",
+      "pass": true,
+      "m": 388,
+      "cut": -8545,
+      "min": "20802212",
+      "weighted": null,
+      "entries": 75466
+    },
+    {
+      "id": "C2-24",
+      "sha": "41deceb30b55f25d034258063cde54d38939a15a",
+      "pass": true,
+      "m": 412,
+      "cut": -8545,
+      "min": "-4067609",
+      "weighted": "5100880",
+      "entries": 85078
+    },
+    {
+      "id": "C2-25",
+      "sha": "c6be858915acb679bd69f87bd451455585076a31",
+      "pass": true,
+      "m": 372,
+      "cut": -8545,
+      "min": "-1911760",
+      "weighted": "4480535",
+      "entries": 69378
+    },
+    {
+      "id": "C2-26",
+      "sha": "b202437ed071078836d7389d1110293912d17a86",
+      "pass": true,
+      "m": 460,
+      "cut": -8545,
+      "min": "-18189253",
+      "weighted": "1624427",
+      "entries": 106030
+    },
+    {
+      "id": "C2-27",
+      "sha": "4efd8bccddd9f459ea84f571dcfbab3f8ee95967",
+      "pass": true,
+      "m": 356,
+      "cut": -8545,
+      "min": "19814870",
+      "weighted": null,
+      "entries": 63546
+    },
+    {
+      "id": "C2-28",
+      "sha": "922c3a456247568d3d5806e21c38acfaa10d0c86",
+      "pass": true,
+      "m": 112,
+      "cut": -8545,
+      "min": "-976467",
+      "weighted": "724892",
+      "entries": 6328
+    },
+    {
+      "id": "C2-29",
+      "sha": "c759e373b26261a3111387f5e3f7d6d767f01e70",
+      "pass": true,
+      "m": 113,
+      "cut": -8545,
+      "min": "-1421004",
+      "weighted": "632755",
+      "entries": 6441
+    },
+    {
+      "id": "C2-30",
+      "sha": "7cd3ecb192d1aa2d5fa7d35921a41313670aa69b",
+      "pass": true,
+      "m": 113,
+      "cut": -8545,
+      "min": "-1591562",
+      "weighted": "345418",
+      "entries": 6441
+    },
+    {
+      "id": "C2-31",
+      "sha": "43a4e6efa25bfffd3c13dfc81a6bbeff42205749",
+      "pass": true,
+      "m": 92,
+      "cut": -8545,
+      "min": "-393740",
+      "weighted": "922913",
+      "entries": 4278
+    },
+    {
+      "id": "C2-32",
+      "sha": "29845c67d6b84496099222d18112d78fbcb624f6",
+      "pass": true,
+      "m": 133,
+      "cut": -8545,
+      "min": "-2170884",
+      "weighted": "216050",
+      "entries": 8911
+    },
+    {
+      "id": "C2-33",
+      "sha": "27df5797078c403817270dcb2c434af455d664f5",
+      "pass": true,
+      "m": 86,
+      "cut": -8545,
+      "min": "-915279",
+      "weighted": "225010",
+      "entries": 3741
+    },
+    {
+      "id": "C2-34",
+      "sha": "0840cfd708068089a42d207589351fad22e5a15b",
+      "pass": true,
+      "m": 86,
+      "cut": -8545,
+      "min": "1099805",
+      "weighted": null,
+      "entries": 3741
+    },
+    {
+      "id": "C2-35",
+      "sha": "38fc9c2934f80cdf977a14684ccd6ec0ff498d05",
+      "pass": true,
+      "m": 81,
+      "cut": -8545,
+      "min": "1215423",
+      "weighted": null,
+      "entries": 3321
+    },
+    {
+      "id": "A-C2",
+      "sha": "392cff58faa36b8effe364d9072418c80be9c26e",
+      "pass": true,
+      "m": 107,
+      "cut": -8545,
+      "min": "-3685224",
+      "weighted": "48562",
+      "entries": 5778
+    },
+    {
+      "id": "B-C2",
+      "sha": "d683f11625525fa49fde42cdd64939f4482befc4",
+      "pass": true,
+      "m": 92,
+      "cut": -8545,
+      "min": "-2223701",
+      "weighted": "216601",
+      "entries": 4278
+    },
+    {
+      "id": "B-L1",
+      "sha": "186e96bc7fafef5127967fd5ba73f9716cd2e89f",
+      "pass": true,
+      "m": 92,
+      "cut": -8566,
+      "min": "-316792",
+      "weighted": "194068",
+      "entries": 4278
+    },
+    {
+      "id": "A-L0",
+      "sha": "997c625df7b6f1734218873f2b166a021b9a75ea",
+      "pass": true,
+      "m": 107,
+      "cut": -8641,
+      "min": "-701615",
+      "weighted": "33340",
+      "entries": 5778
+    }
+  ],
+  "counts": {
+    "entries": 1105577,
+    "weighted": 27,
+    "direct": 12
+  },
+  "phys": {
+    "L0": "-8641000000000",
+    "U0": "-8630119585108",
+    "L1": "-8566000000000",
+    "U1": "-8555179022590",
+    "C2": "-8545000000000",
+    "gap": [
+      "64119585108",
+      "85820977410"
+    ],
+    "next": "10179022590",
+    "width0": "10880414892",
+    "width1": "10820977410",
+    "rawU": "-34520478340432",
+    "rawL": "-34564000000000",
+    "siteL": "-8641/16000",
+    "nominalRoundedED": "-34.5204783",
+    "nominalDifferenceTicks": "40432"
+  }
+}
