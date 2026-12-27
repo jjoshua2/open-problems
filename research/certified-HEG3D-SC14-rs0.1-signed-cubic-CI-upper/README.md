@@ -1,0 +1,3 @@
+# Actual simple cubic SC14 rs.1 signed-orbit full continuum CI upper
+
+[Author exact](author/README.md) and [independent FULL PASS](independent/README.md). Actual balanced7+7, rs=.1 periodic Γ full continuum, explicit signed 717 integer coefficients in complete HF-connected doubles within 33 spatial-orbital cut; no support optimization claim. U1496.757067136354 total vs old HF1497.265019414522, fixed donor transfer and same-support reopt controls retained. L1496.466 unchanged, current rigorous width .291067136354. Cubic character signed 96 actions, all CAR and scalar interval checks; no lower, phase, nominal record or MC agreement. Published nominal CCSDT stronger, printed VMC center weaker.

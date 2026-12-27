@@ -8049,3 +8049,11 @@ Same actual and donor rs=.5 L8.88993; complete P K≤139, one HF K136 plus64 sin
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | HEG2D/square_42_P_21_21_0.1 | 14333/350 Ha/e | 42999/25 | HEG2D-EXPANDED-DILATED-SCHUR | ready; original full continuum lower, independent exact H1 form and complete K139 cross-Gram audited  |
+
+## Actual H2 R1.4 rank-two matrix inverse-distance full continuum lower
+
+Fixed inherited prolate one-body parity and exact moment witness, full evenization transfers to all labelled opposite-spin H1 test functions. Weighted Cauchy yields rank-two full Coulomb form lower, matrix square-root compression Loewner upper on distance, exact projector loss and generalized two-by-two PSD with complement G. L−1.265528742835 total (+.024171672564), U−1.167527789212 unchanged, interval .098000953623 (19.78485% narrower; misses alternate20%), fixed tangent-rank2 lower−1.295864698506 nonwin. No actual pair-distance/phase or all-parity gap claim. [Independent FULL PASS](research/certified-H2-R1.4-rank-two-matrix-inverse-distance/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_2_O_R1.4_none | -1265528742835/2000000000000 Ha/e | -1265528742835/1000000000000 | H2-RANK2-MATRIX-INVERSE-DISTANCE | ready; original full continuum lower, independent exact moment and matrix Loewner projector proof |

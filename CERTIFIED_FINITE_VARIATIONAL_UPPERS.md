@@ -499,7 +499,7 @@ Actual fixed7+7 SC Gamma periodic full continuum, complete P K≤13 145 determin
 
 | Instance | Physical upper | QMBL storage total upper | Method | Comparison | Proof |
 |---|---:|---:|---|---|---|
-| HEG3D/sc_14_P_7_7_0.1 | 1497265019414522/14000000000000 Ha/e | 1497.265019414522 Ha total | Directed exact bare plane-wave HF | First dedicated upper; nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-full-continuum-Feshbach-lower/independent/README.md) |
+| HEG3D/sc_14_P_7_7_0.1 historical | 1497265019414522/14000000000000 Ha/e | 1497.265019414522 Ha total | Directed exact bare plane-wave HF | First dedicated upper; nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-full-continuum-Feshbach-lower/independent/README.md) |
 
 ## SC14 rs.2 directed bare HF calibration
 
@@ -557,3 +557,9 @@ Actual H₂ R=7/5 continuum opposite1+1, fixed nuclei +1/R. Heldout same HeH gre
 | Instance | Physical upper | QMBL storage total upper | Method | Comparison | Proof |
 |---|---:|---:|---|---|---|
 | Hchain/chain_2_O_R1.4_none | -1167527789212/2000000000000 Ha/e | -1167527789212/1000000000000 total | Exact 48 correlated Gaussian full continuum Rayleigh | Strict prior U gain; nominal JC stronger | [Independent FULL PASS](research/certified-H2-R1.4-correlated-48-gaussian-upper/independent/README.md) |
+
+## Actual SC14 rs.1 signed cubic CI full continuum upper
+
+| Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
+|---|---:|---:|---|---|---|
+| HEG3D/sc_14_P_7_7_0.1 | 748378533568177/7000000000000 Ha/e | 748378533568177/500000000000 Ha total | Exact 717 determinant signed cubic full continuum Rayleigh | Strict active U gain; CCSDT nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-signed-cubic-CI-upper/independent/README.md) |

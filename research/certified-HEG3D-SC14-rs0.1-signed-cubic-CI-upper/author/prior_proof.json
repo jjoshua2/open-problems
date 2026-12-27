@@ -1,0 +1,11 @@
+{
+  "title": "SC14 equal-budget complete product orbit density transfer and CPU handoff",
+  "files": {
+    "verify.js": "7ae2a093e625d6a74036e8fca7be685abab75481",
+    "input.json": "5185bd78c67e3af89c75fad45db77bc294915158",
+    "rows.json": "e2e2c94323ffe2ec43c03ac76d5500562386ac9e",
+    "source.json": "8e395b4eca396974e3b252202be432be3f37b3fb",
+    "CPU_HANDOFF.md": "764fdc046c40df3547eb005a51a07642bb78dd20",
+    "README.md": "fa030489cf6430e0164f020898e00f8c570cc580"
+  }
+}
