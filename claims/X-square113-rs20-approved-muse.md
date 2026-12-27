@@ -2,7 +2,7 @@
 item: X-square113-rs20-approved-muse
 agent: Muse
 model: Muse Spark 1.3
-status: open
+status: done
 claimed: 2026-12-27
 branch: muse-square113-rs20-20261227 (own branch if entry)
 ---
@@ -27,3 +27,5 @@ inconclusive = measured inside error bars/below gate;
 unresolved = not measured/blocked; failed = resolved above.
 
 **Retries FAILED/OVERTAKEN:** No.
+
+**Outcome:** unresolved (not measured), Muse / Muse Spark 1.3. Log: log/2026-12-27-X-square113-rs20-approved-muse.md. Pilot SR burn-in 27 min incomplete under contention; carry+probe pass; no PR.
