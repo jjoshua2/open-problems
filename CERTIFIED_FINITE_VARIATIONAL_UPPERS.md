@@ -904,3 +904,11 @@ Actual Holstein/chain_8_A_f4_w1_g1.5, anti-periodic 8-site spinless fixed4, t=ω
 | Instance | Physical upper | Storage total upper | Method | Audit |
 |---|---:|---:|---|---|
 | Holstein/chain_8_A_f4_w1_g1.5 | −11.388161391493 t total | −11.388161391493 | Explicit centered signed M10 D8 integer Rayleigh full oscillator | [Independent FULL PASS](research/certified-Holstein-AP8-centered-rank-variational-upper/independent/README.md) |
+
+## O12 spinful four-electron Holstein coherent residual exact upper (December 27)
+
+Actual Holstein/chain_12_O_e4_w1_g1, open 12 sites, 2+2, t=ω=g=1, full oscillator support. Exact 4-dimensional coherent profile plus Hψ trial, independent alternate coherent contraction. Certified U−10.665625388792 t total, first dedicated U in checked register. Guaranteed relative control gains ≥.276108565015 and ≥.091678455583 total. Published DMRG−10.782 stronger (no sigma), not overall record; exact prior lower−11.9956975309 retained. [Independent FULL PASS](research/certified-Holstein-O12-coherent-residual-spin/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical upper | Storage total upper | Method | Audit |
+|---|---:|---:|---|---|
+| Holstein/chain_12_O_e4_w1_g1 | −10.665625388792 t total | −10.665625388792 | Exact coherent residual full oscillator | [Independent FULL PASS](research/certified-Holstein-O12-coherent-residual-spin/INDEPENDENT_AUDIT.md) |

@@ -1,0 +1,26 @@
+{
+  "status": "Independent FULL PASS; author preserved, independent corrections in INDEPENDENT_AUDIT.md",
+  "sourceCommit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "priorLowerCSV": "8b12cd106bac991a66b90c3c6e5af5c1b8adad79",
+  "strongerIndependentS2Floor": "-10.345946678323",
+  "strongerIndependentS2Gap": "0.319678710469",
+  "certifiedGainOverSingle": ".276108565015",
+  "certifiedGainOverSingleResidual": ".091678455583",
+  "files": {
+    "AUTHOR.md": "538b8d3261ee205b07bad66a1c083d564230e7bf",
+    "INDEPENDENT_AUDIT.md": "dcbf07f6ffdde325672547b16713389e6c878c75",
+    "o12_coherent_residual_replay_20261227.js": "1f20f13c470dc4f9f80929b394fcda2fd1734a5a",
+    "o12_spin_completed_square_20261227.js": "c484da24d66d5d628b685d3c06cf5d4f183c8027",
+    "o12_coherent_q_0_0_20261227.json": "97d4234f4c4ada6a533edde86dbc4b3b3e40ae01",
+    "o12_coherent_q_0_1_20261227.json": "898713e4ec2924671f764f0c9ec5c8fb12e42a21",
+    "o12_coherent_q_1_0_20261227.json": "4fbd53c9609d24e437519ff7bbbaac3f03c24013",
+    "o12_coherent_q_1_1_20261227.json": "290f0033eb822239fc46ed950fc09c64e1158838",
+    "O12_coherent_residual_independent_replay_20261227.js": "a40a365d7a0d7378e7af0247f99386a1177fdfc7",
+    "O12_spin_q_3_author_20261227.json": "b463c9aa6452bfe5d8e79773dea946609bf71adb",
+    "O12_spin_q_3_alternate_20261227.json": "71b8147a24cdf5b9f93a4c9f525dd98e736f2cdb",
+    "O12_spin_q_4_author_20261227.json": "b9a77752e6883e1d78a572490de724d416b0ef4f",
+    "O12_spin_q_4_alternate_20261227.json": "1cd45a7262c29951787d19a18c3982032ba64a19",
+    "independent-rows.json": "08640a8dc1203331c21a04e0aa7ba3b2ca7a23fc",
+    "official-source.json": "7fdfe02a257a455c948356521a94597d23d79205"
+  }
+}
