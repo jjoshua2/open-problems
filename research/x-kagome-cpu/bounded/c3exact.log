@@ -1,0 +1,12 @@
+2 perm ok True fixed 0
+ bonds preserved True
+8 perm ok True fixed 0
+ bonds preserved True
+corr psi0 psi1 0.31976849784920364
+max |psi1/psi0| sample [ 0.      1.7071  0.      1.     -1.7071  0.         nan  0.    ]
+E psi -0.43066108530197944
+E rot -0.43066108530197916
+signs 1 1 E -0.43944268201899545 norm 12123683.618150018
+signs 1 -1 E -0.4245615392923133 norm 5818208.9885911085
+signs -1 1 E -0.4245615392923132 norm 5818208.988591109
+signs -1 -1 E -0.4245615392923134 norm 5818208.9885911085

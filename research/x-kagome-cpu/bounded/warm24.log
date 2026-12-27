@@ -1,0 +1,7 @@
+gap 0.2135545687317939
+2.0 E/N [-4.059505e+02  9.974700e+01 -3.265000e-01 -8.454000e-01] 0.212
+1.0 E/N [-0.411  -0.4446 -0.4129 -0.4071] 0.183
+0.4 E/N [-0.4253 -0.426  -0.4212 -0.425 ] 0.162
+0.1 E/N [-0.4273 -0.4324 -0.4335 -0.4262] 0.159
+/workspace/x_kagome_cpu/bounded/kagome_start.py:10: RuntimeWarning: overflow encountered in exp
+  e,v=np.linalg.eigh(h); mu=(e[N//2-1]+e[N//2])/2; n=1/(1+np.exp((e-mu)/T)); return pair.Cell(N,np.stack([c.bi,c.bj],1),1.,(v*n)@v.T*N/2)

@@ -1,0 +1,7 @@
+L8 seed11 old t=0.3 c=0.0 E/N -0.433275 (0.000193) acc 0.141 hill 2.80 n 480 46.5s
+L8 seed11 tanh t=0.3 c=0.05 E/N -0.427116 (0.000889) acc 0.135 hill 3.51 n 480 66.3s
+L8 seed11 tanh t=0.3 c=0.03 E/N -0.431299 (0.000683) acc 0.142 hill 1.55 n 480 36.5s
+L8 seed11 tanh t=0.3 c=0.01 E/N -0.431459 (0.000248) acc 0.147 hill 3.26 n 480 77.8s
+L8 seed11 tanh t=0.3 c=0.2 E/N -0.313525 (0.038107) acc 0.059 hill 1.40 n 480 73.5s
+L8 seed11 lan t=0.3 c=0.0 E/N -0.433626 (0.000370) acc 0.141 hill 2.58 n 480 15.5s
+L8 seed11 lan t=0.2 c=0.0 E/N -0.432906 (0.000299) acc 0.147 hill 2.36 n 480 12.1s
