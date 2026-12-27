@@ -1386,3 +1386,11 @@ Actual Atom/Ne_q0_s0_none, prior exact U−128.628656349795, same original embed
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Ne_q0_s0_none | −128.711137792566 Ha | −128.711137792566 | Pure S0 Mg radial donor and nested core-pair CI |
+
+## Actual F heldout fixed Mg donor and core correlation (December 27)
+
+Actual Atom/F_q0_s1_none, 5+4 all-electron, prior exact U−99.498879650503 embedded unchanged. Fixed Mg exponents3.6/7 scaled Z9/12→2.70/5.25; old2161/base2465, gain .032412065312 <.05. Matched 2894-word one-core and valence arms, +429 words, 3953 candidate pool with148190 residual links, same66 groups/429 selected words independently; near-tied interior rank differences, no robust margin or equal selection-cost claim. Core increment .010552054365 vs val .000562700941, advantage [.009989353423,.009989353424] passes .005 predictive gate; nested +42 pair at2936 pure S1/2 U−99.552358134953, total gain [.053478484449,.053478484450] passes .05, unequal support. Alternate 75-digit exact all5 rows555591 visits/521464 nonzero and pure doublet projection, exact mirror and ladder return. Nominal LapNet deficit .181200865047, +2σ Psiformer miss .180961865047. Prior saturated S9/2 exclusion margin≥.552358134953, no actual ground spin or core occupation. [Independent FULL PASS](research/certified-F-Mg-donor-core-hole-heldout/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/F_q0_s1_none | −99.552358134953 Ha | −99.552358134953 | Pure spin-doublet fixed donor and nested core-pair CI |

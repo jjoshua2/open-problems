@@ -1,0 +1,28 @@
+{
+  "actual": "Atom/F_q0_s1_none, Z=N9,5up4down",
+  "priorAuthor": "9be3ee228315b7a16e9a412f896a1738a7606aae",
+  "priorPeer": "research/certified-F-angular-CI-spin-projected-heldout/independent/README.md",
+  "priorU": "-99.498879650503",
+  "nominal": "LapNet -99.733559 no sigma; Psiformer -99.73338±.00003",
+  "primary": "Psiformer +2sigma edge -99.73332",
+  "fallback": "true gain >=.05 Ha",
+  "predictive": "matched one-core advantage >=.005 Ha",
+  "donor": "Mg tight sx3.6,px7.0 times Z9/12 exactly sx2.70,px5.25, orthogonal off original occupied/virtual same-l, combined s+p, no further retune",
+  "scope": {
+    "old": 2161,
+    "base": 2465,
+    "oneCoreNew": 429,
+    "valencePool": 3953,
+    "matchedGroups": {
+      "3": 33,
+      "10": 33
+    },
+    "matchedN": 2894,
+    "pairNew": 42,
+    "pairN": 2936,
+    "pairScope": "nested pair addition separate not equal budget; no further cap"
+  },
+  "spin": "exact S1/2 projection in fixed Mz1/2, spatial occupation closure; no ground spin inference",
+  "numeric": "same fixed max8 cycles×22 Ritz, q rounded 1e12; prior projected seed then donor base projected seed, complete exact65-digit Rayleigh and literal split CAR; residual selection all 3953 candidates, select 33 groups each size3 and10, tie ascending packed key; no tuning/cap creep",
+  "noRegistry": true
+}

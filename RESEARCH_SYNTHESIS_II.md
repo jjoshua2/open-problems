@@ -378,3 +378,11 @@ Next live heldouts: N42 M1 streamed full continuum (strict membership of child p
 ## O16 thermal max-spin comparison: odds gain but narrow absolute nonwin (December 27)
 
 [Independent FULL PASS](research/certified-Holstein-O16-polarized-thermal/independent/README.md): fixed M0 trace of maximal spin via fully polarized representation, ordered projector-split exact comparator plus full tail. P(S2)≤.01 through .0247 vs .0228, .025 odds gain2.544× but absolute .025 fails. More restrictive empty-endpoint subset gives negligible additional gain. Preserve both material and absolute outcomes; no Tc or actual S0/S1 population.
+
+## F holds out Mg/Ne diagnostic a third time, nominal accuracy unresolved (December 27)
+
+[Independent FULL PASS](research/certified-F-Mg-donor-core-hole-heldout/independent/README.md): fixed Z-scaled Mg donor and complete equal2894 support core arm beats matched residual-valence by .009989353423 Ha, predictive .005 gate passes in a doublet atom. Base gain misses .05, nested pair unequal support passes .053478484449 total. Across Mg/Ne/F the exact matched advantage is positive at each tested case; no universal law, rank robustness or actual ground/core occupancy inference.
+
+## Heisenberg full rank rescue distinguishes first excitation from nonzero-spin floor (December 27)
+
+[Independent FULL PASS](research/certified-Heisenberg-P16-full-first-triplet/independent/README.md): same fixed F64 exchange-resolved A1/B1 split rescues unsplit 199 block after original/fallback negative comparison controls, full first triplet ππ A1 and next separation≥.249885 J. Prior spin-only gap now rigorous global first gap .5785983 J, no ground energy change or TDL extrapolation.
