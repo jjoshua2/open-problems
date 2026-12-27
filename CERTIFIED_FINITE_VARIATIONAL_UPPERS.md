@@ -824,4 +824,13 @@ Actual Molecule/HLi-R4.151_q0_s0_none, all-electron fixed2↑2↓, basis none; H
 
 | Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
 |---|---:|---:|---|---|---|
-| Molecule/HLi-R4.151_q0_s0_none | −7970612697637/4000000000000 Ha/e | −7970612697637/1000000000000 Ha total | Explicit 115 rational shifted ECG spin-species wedge continuum Rayleigh | First dedicated U, strict material gain vs prior exact physical witness; nominal stronger | [Independent FULL PASS](research/certified-LiH-R4.151-115-shifted-ECG-continuum-upper/independent/README.md) |
+| Molecule/HLi-R4.151_q0_s0_none historical | −7970612697637/4000000000000 Ha/e | −7970612697637/1000000000000 Ha total | Explicit 115 rational shifted ECG spin-species wedge continuum Rayleigh | First dedicated U, strict material gain vs prior exact physical witness; nominal stronger | [Independent FULL PASS](research/certified-LiH-R4.151-115-shifted-ECG-continuum-upper/independent/README.md) |
+
+
+## Actual LiH R4.151 bounded 145 shifted ECG continuation
+
+Same actual full R¹² Coulomb continuum fixed2↑2↓ and reflected nuclei, rational SPD axial ECG wedge; inherited prior115 basis and integer q exact. Top32 norm-weighted primitives, at most seven physically motivated intercenter/valence/core variants each (224 proposal variants), 30 new states in 3 bounded batches, numeric proposal only not proof premise. Independent confirmed all30 membership, full signed exact upper triangle: 6670 old pairs/12 immutable chunks +3915 new pairs/15 new chunks →10585 pairs,42340 primitives, same exact continuum kinetic, all8 nuclear/6 pair integrals and +3/R. Original115 reproducible byte-exact contraction; 125 U−7.976925755745 gain .006313058108,135 U−7.979505487508 gain .008892789871 both prereg .01 nonwins,145 U−7.981564419148 gain .010951721511 passes gain, misses −8 milestone. Alternate peer tighter U−7.981564419167 retained, author conservative active. Nominal VMC−8.047965±.000005 stronger by .066400580852 (no MC matching/record). Molecular L−10.509177429 unchanged. No actual ground equality, spin/phase or neutral binding.
+
+| Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
+|---|---:|---:|---|---|---|
+| Molecule/HLi-R4.151_q0_s0_none | −7981564419148/4000000000000 Ha/e | −7981564419148/1000000000000 Ha total | Explicit 145 rational shifted ECG continuum Rayleigh, exact signed wedge | Strict material gain vs prior115; −8 milestone misses; nominal stronger | [Independent FULL PASS](research/certified-LiH-R4.151-145-shifted-ECG-refinement/independent/README.md) |

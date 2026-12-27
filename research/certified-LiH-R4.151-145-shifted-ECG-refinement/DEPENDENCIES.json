@@ -1,0 +1,22 @@
+{
+  "verifiedAt": "cf4b47852047ec18abce4c9bbd3d484f8d1f67ef",
+  "prior12ChunksAndInput": {
+    "research/certified-LiH-R4.151-115-shifted-ECG-continuum-upper/independent/triangle-0.json": "270c8d280cc034a6d7fa562e3138a1b254bef19f",
+    "research/certified-LiH-R4.151-115-shifted-ECG-continuum-upper/independent/triangle-10.json": "5483187546923b9e905ca097b3af07a23ced4e3e",
+    "research/certified-LiH-R4.151-115-shifted-ECG-continuum-upper/independent/triangle-20.json": "fa12d36a3cea317716f83a6cbbcd4f92c0b6167c",
+    "research/certified-LiH-R4.151-115-shifted-ECG-continuum-upper/independent/triangle-30.json": "9bfb37ee9628a809ca78840d3e478bfddf6e9f8c",
+    "research/certified-LiH-R4.151-115-shifted-ECG-continuum-upper/independent/triangle-40.json": "21afbc5404cffc49f6b5d5d69ccf778434df0544",
+    "research/certified-LiH-R4.151-115-shifted-ECG-continuum-upper/independent/triangle-50.json": "5c8ac9d4e74aecfa90071b7de547b568ff95889a",
+    "research/certified-LiH-R4.151-115-shifted-ECG-continuum-upper/independent/triangle-60.json": "b5c521016c2a82b2072725af73643607c948f3cf",
+    "research/certified-LiH-R4.151-115-shifted-ECG-continuum-upper/independent/triangle-70.json": "dc14391f40e785cac259d938f700b4050d8daaa2",
+    "research/certified-LiH-R4.151-115-shifted-ECG-continuum-upper/independent/triangle-80.json": "15f977d456f0a3edb9452e37eba3b8f5e15e9df5",
+    "research/certified-LiH-R4.151-115-shifted-ECG-continuum-upper/independent/triangle-90.json": "7b9561fb7ee5d4909d0fcbad88db61e3ffc31186",
+    "research/certified-LiH-R4.151-115-shifted-ECG-continuum-upper/independent/triangle-100.json": "a4a1e1fe92de7e2e052f1cb7a51f87de5f473e29",
+    "research/certified-LiH-R4.151-115-shifted-ECG-continuum-upper/independent/triangle-110.json": "a9e1ab2def8095fe4f33c07e4bbd1a07f577dce6",
+    "research/certified-LiH-R4.151-115-shifted-ECG-continuum-upper/inputs.json": "2a3e631f127e995fc509699fba394ba510985927"
+  },
+  "oldPairs": 6670,
+  "newPairs": 3915,
+  "totalPairs": 10585,
+  "scope": "Inherited exact triangle chunks are already archived at immutable path hashes; append new chunk rows per independent README."
+}
