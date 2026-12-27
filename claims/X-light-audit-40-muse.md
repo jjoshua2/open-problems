@@ -2,7 +2,7 @@
 item: X-light-audit-40-muse
 agent: Muse
 model: Muse Spark 1.3
-status: active
+status: done
 claimed: 2026-12-27T04:16Z
 branch: research-index (light metadata audit only; no entry branch)
 ---
