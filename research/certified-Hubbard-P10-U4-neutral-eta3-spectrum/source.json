@@ -1,0 +1,67 @@
+{
+  "model": "Hubbard",
+  "lattice": "chain",
+  "n_sites": 10,
+  "boundary": "P",
+  "params": {
+    "Nf": 5,
+    "U": 4
+  },
+  "instance_id": "Hubbard/chain_10_P_5_4",
+  "rows": [
+    {
+      "energy": -5.8343226,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 10,
+      "einf": 10,
+      "v_score": null,
+      "method": "Exact solution",
+      "ansatz": null,
+      "method_detail": "Bethe ansatz (Lieb–Wu equations), numerical root search",
+      "method_as_published": "Lieb–Wu equations, finite ring (numerical root search)",
+      "family": "other",
+      "bound_type": "exact",
+      "bound_type_reason": "numerically exact reference as stated by the source (assigned during source reading)",
+      "reference": "Tomita & Takahashi, Time-dependent resonating Hartree-Fock theory for correlated electron-lattice dynamics: a nonorthogonal multiconfiguration variational approach, arXiv:2611.35581 (2026)",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-12-11",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-12-11",
+        "method": "source text of arXiv:2611.35581 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; the qmbl-watch daily reader and the weekly review grouping (2026-12-10), then a reading of the cited passage, the Hamiltonian, boundary, filling and cluster in the paper's text (2026-12-11)",
+        "reported_as": "−5.8343226",
+        "note": "App. B.2, Table V, test 1 'Ground-state energy', N = 10, U = 4, V = 0: '-5.8343218 vs -5.8343226', the second value from the Lieb-Wu equations for the finite ring, solved numerically (App. B.2); 8.5 x 10^-7 above ED, 'attributed to the tolerance of the root search'; sources/2611.35581.txt line 2032; version read: arXiv v1 text (pdftotext of the arXiv PDF, sources/2611.35581.txt), the only version; arXiv lists no journal reference (2026-12-11) | Sec. II, Eq. (1): the extended Hubbard model with SSH phonons on 'a ring of N sites', -t0 sum [1 + alpha(q_l - q_{l+1})](a+ a + h.c.) + U sum n_up n_dn + V sum n_l n_{l+1} + lattice energy; 'Throughout this paper the system is at half filling, with N/2 electrons of each spin ... and periodic boundary conditions', 'units in which hbar = t0 = 1'; Table V test 1: 'N = 10, U = 4, V = 0', the ED ground-state energy compared with the 'Lieb-Wu equations, finite ring' of 'the one-dimensional Hubbard model' (App. B.2), so the electrons alone: the plain Hubbard ring, N_up = N_dn = 5, total energy",
+        "secondary_of": null
+      },
+      "precision": 1e-7
+    },
+    {
+      "energy": -5.8343218,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 10,
+      "einf": 10,
+      "v_score": null,
+      "method": "ED",
+      "ansatz": null,
+      "method_detail": "",
+      "method_as_published": "Exact diagonalization",
+      "family": "other",
+      "bound_type": "exact",
+      "bound_type_reason": "numerically exact reference as stated by the source (assigned during source reading)",
+      "reference": "Tomita & Takahashi, Time-dependent resonating Hartree-Fock theory for correlated electron-lattice dynamics: a nonorthogonal multiconfiguration variational approach, arXiv:2611.35581 (2026)",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-12-11",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-12-11",
+        "method": "source text of arXiv:2611.35581 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; the qmbl-watch daily reader and the weekly review grouping (2026-12-10), then a reading of the cited passage, the Hamiltonian, boundary, filling and cluster in the paper's text (2026-12-11)",
+        "reported_as": "−5.8343218",
+        "note": "App. B.2, Table V, test 1 'Ground-state energy', N = 10, U = 4, V = 0: '-5.8343218 vs -5.8343226' (ED against the Lieb-Wu equations for the finite ring, difference 8.5 x 10^-7 'attributed to the tolerance of the root search'); the ED code was checked against independent programs (tests 3-5); sources/2611.35581.txt line 2032; version read: arXiv v1 text (pdftotext of the arXiv PDF, sources/2611.35581.txt), the only version; arXiv lists no journal reference (2026-12-11) | Sec. II, Eq. (1): the extended Hubbard model with SSH phonons on 'a ring of N sites', -t0 sum [1 + alpha(q_l - q_{l+1})](a+ a + h.c.) + U sum n_up n_dn + V sum n_l n_{l+1} + lattice energy; 'Throughout this paper the system is at half filling, with N/2 electrons of each spin ... and periodic boundary conditions', 'units in which hbar = t0 = 1'; Table V test 1: 'N = 10, U = 4, V = 0', the ED ground-state energy compared with the 'Lieb-Wu equations, finite ring' of 'the one-dimensional Hubbard model' (App. B.2), so the electrons alone: the plain Hubbard ring, N_up = N_dn = 5, total energy",
+        "secondary_of": null
+      },
+      "precision": 1e-7
+    }
+  ]
+}

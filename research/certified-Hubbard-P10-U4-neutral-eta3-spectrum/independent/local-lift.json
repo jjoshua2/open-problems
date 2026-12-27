@@ -1,0 +1,38 @@
+{
+  "local": {
+    "hop": true,
+    "onsite": true,
+    "etaSU2": true,
+    "spinPlus": true,
+    "spinMinus": true,
+    "translation": true
+  },
+  "lifts": [
+    {
+      "up": 3,
+      "dn": 1,
+      "power": 3,
+      "oldSupport": 1200,
+      "newSupport": 19740,
+      "commChecks": 19740,
+      "translationChecks": 19740,
+      "Nold": "233533752742784422050",
+      "Hold": "-1541612277305827569000",
+      "Nnew": "168144301974804783903000",
+      "Hnew": "907770784037461557264000"
+    },
+    {
+      "up": 1,
+      "dn": 1,
+      "power": 4,
+      "oldSupport": 100,
+      "newSupport": 6552,
+      "commChecks": 6552,
+      "translationChecks": 6552,
+      "Nold": "59043173891989886080",
+      "Hold": "-228036684850307663040",
+      "Nnew": "2380620771325032206745600",
+      "Hnew": "28895493208036110334156800"
+    }
+  ]
+}

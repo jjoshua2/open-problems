@@ -485,3 +485,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## t–J O16 M3 coupled quantitative pole, comparator obstruction only (December 27)
 
 [Independent FULL PASS](research/certified-tJ-O16-h2-J04-M3-quantitative-floor/independent/INDEPENDENT.md): material .2171 sector floor gain with all signed edges verified, same-q signed-square improvement negligible 4.8e−8. Still .4323 below target and no extra spin exclusion. Exact absolute surrogate Rayleigh shows that fixed comparison cannot cross U, never physical no-go. Strongest live prior verified.
+
+## P10 η ladder: neutral spectral bijection, not a Rayleigh map on arbitrary trial
+
+[Independent FULL PASS](research/certified-Hubbard-P10-U4-neutral-eta3-spectrum/independent/INDEPENDENT.md): same Hamiltonian η ladder from auxiliary N4/N2 spectra into neutral N10 plus 3U/4U energy shift and momentum phase. Exact rank/spin count discovers η3 S1 triplet, contrary to predeclared singlet hope; preserves nonwin. Tiny higher-η admixture in a trial does not invalidate a variational bound on auxiliary ground or spectral bijection, but it means its lifted Rayleigh should not be equated with U+3U. Neutral high-η gap is not charge addition/removal. Good exact reusable symmetry reduction across sectors.
