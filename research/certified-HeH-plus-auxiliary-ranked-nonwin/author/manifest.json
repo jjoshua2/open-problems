@@ -1,0 +1,16 @@
+{
+  "prereg": "0c6fec4089e28e0b0a249547145a898ecf872817",
+  "priorAuthor": "47a01abc49cd2e0e2a038ed4bf1eb7c4d0ce089a",
+  "priorPeer": "e2d9091cf72ac87840d726d03d91b4b2e38a4c70",
+  "priorArchive": "075a2a66a064e2c9daf83db182724d65c8cfd661",
+  "priorRows": "c7769eeea988e888ee283184034367cee042e75f",
+  "priorInputs": "c82438ab31e63b973aa1aeefffea65ba6ba0b086",
+  "verify-rank.js": "5a557c9aa7ecfade6ab6bcb9bf1792d033b6ec63",
+  "rank-rows.json": "3e6648d9b4a7d3e9588081df20eba70f04ad248a",
+  "rank-proposals.json": "4cb95fc56ba5aa81f90c70f42501cb3dddf2e0fb",
+  "verify-reserve.js": "286e6049bda7022b32fb23c21ceffdc41a1292a1",
+  "reserve-rows.json": "c20ebcdfddcf7af0081dc277d6c2fa129a2d1d64",
+  "registry.txt": "d576ee42a5211cb1be4cfdd2bd78bd9a5230164b",
+  "source.json": "d2593f7b84f0c871428bff46ee9bc7200e605201",
+  "README.md": "dc8806c313f19ce0a5978f4a1c44332b261bed20"
+}

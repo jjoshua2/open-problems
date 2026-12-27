@@ -1346,3 +1346,11 @@ Actual Atom/Mg_q0_s0_none, fixed6+6. Prior U−199.579797485447 pure singlet and
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Mg_q0_s0_none | −199.661500466339 Ha | −199.661500466339 | Pure S0 tiered angular CI with additional tight projected p shell |
+
+## Actual Mg added projected d shell at equal tiered cap, material fallback only (December 27)
+
+Actual Atom/Mg_q0_s0_none fixed6+6 all-electron. Exact prior U−199.661500466339 embedded unchanged. Fixed23 spatial dictionary, complete equal tiered5660 determinant support prior4989+671 newly admitted at total substitutions≤2, no retuning or cap expansion beyond prereg. Tight added projected d ζ7.0 vs diffuse ζ1.2. Independent alternate75-digit all4 integral rows,1043727 pair visits and2047568 literal46-mode CAR checks, prior H/N/E and scope/spin exact. Tight pure S0 U−199.693467112172, strict gain [.031966645833,.031966645834] passes .02 fallback; diffuse U−199.665816982173 gain [.004316515834,.004316515835] fails fallback; matched tight advantage [.027650129998,.027650129999]. Primary within nominal LAVA +2σ fails (respective tight deficit .360122887828/+.2σ edge miss .360102887828), saturated S6 lower−200 still below U, no actual ground spin or core occupation. [Independent FULL PASS](research/certified-Mg-extra-projected-d-shell-accuracy/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Mg_q0_s0_none | −199.693467112172 Ha | −199.693467112172 | Exact pure S0 tiered CI, projected tight d shell |

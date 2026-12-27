@@ -1,0 +1,17 @@
+{
+  "tightGain": [
+    "31966645833",
+    "31966645834"
+  ],
+  "diffuseGain": [
+    "4316515834",
+    "4316515835"
+  ],
+  "matchedGain": [
+    "27650129998",
+    "27650129999"
+  ],
+  "nominalDeficitTicks": "360122887828",
+  "twoSigmaMissTicks": "360102887828",
+  "samePriorHN": true
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "HeH+ m0 rank2/3 signed exchange first/triplet gap independent FULL PASS",
+  "files": {
+    "independent/README.md": "1491f746076ea49cc75efa9b95c1368876a6c3b4",
+    "independent/spectral.js": "f677343c07ef4adce3e39a66d95ca72ae365a597",
+    "independent/spectral.json": "8b0ad1922d11ada5093da3ab14cf9ff79615db04",
+    "independent/moments.js": "fb7e4fa9be17dfa86789b57cf65eb62eb9f4ea48",
+    "independent/moments.json": "352c486f3e83bb27cf121106b71118453212578a",
+    "independent/bounds.js": "27b5e4421230c0e3c241543d3d81bd18d1fadc19",
+    "independent/bounds.json": "607c9acaa12da1ab809d1927ac2ddec8102aeb42",
+    "author/manifest.json": "47a01abc49cd2e0e2a038ed4bf1eb7c4d0ce089a",
+    "source/raw.json": "d2593f7b84f0c871428bff46ee9bc7200e605201",
+    "prior/peer-spectral.js": "010ecdfab2e26e089dc323c62c054d31fd80bd0b",
+    "prior/peer-moments.js": "b450dc44c1097ad3309d1643c8fc95befa9f5a44",
+    "author/prereg.json": "94621796dd6332983f3e9af27b0776948e4d1373",
+    "author/verify.js": "986a1652819b640e85b3b8d7e72b05f5462db49b",
+    "author/inputs.json": "c82438ab31e63b973aa1aeefffea65ba6ba0b086",
+    "author/rows.json": "c7769eeea988e888ee283184034367cee042e75f",
+    "author/proposal.js": "47b3c37b5341c54dc3b93c27295399e75b5d16b0",
+    "author/proposal-output.json": "529ee18e25d9934a2af9fd808df69ccc7ffcedb4",
+    "author/prior-chi.json": "75df4dd8b3bf068cd3229d8f84a43260dd130cfa",
+    "author/prior-onebody.md": "07330de7738286cd1cd90fee720b8772e909bd56",
+    "author/prior-onebody-rows.json": "52773976dfac9bf68b593d35263fc161df455612",
+    "author/prior-axial-author.json": "958d96f4d7a1000ac8a1270a87e04f2b8f6f00a0",
+    "author/prior-axial-peer.json": "59678b5259d18acba00c5b8c36cd4098ad575f84",
+    "author/prior-excited-author.json": "93383680080223f8c02cb253aa65f97a1c4bf47c",
+    "author/prior-excited-peer.json": "c9e013360fdc19669ffc9ac3003c7cb50c682371",
+    "author/source.json": "80dbd1f82fbe095b13628496662aa42e34d954e2",
+    "author/registry-excerpt.json": "57155c8c2e58054b45530f15e3c4477b5ee69b09",
+    "author/AUTHOR.md": "99ce5bfb89983e855d30506b29a52540e1bbf3e7"
+  },
+  "scope": "material S0 second and first/triplet gap; spin ordering nonwin"
+}

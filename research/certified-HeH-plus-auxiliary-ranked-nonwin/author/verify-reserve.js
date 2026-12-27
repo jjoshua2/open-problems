@@ -1,0 +1,22 @@
+const gcd=(a,b)=>{a=a<0n?-a:a;b=b<0n?-b:b;while(b){let t=a%b;a=b;b=t}return a||1n};function R(a,b=1n){a=BigInt(a);b=BigInt(b);if(b===0n)throw Error("zero");if(b<0n){a=-a;b=-b}let g=gcd(a,b);return[a/g,b/g]}const parse=x=>{let p=String(x).split("/");return R(p[0],p[1]||1)},add=(a,b)=>R(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),neg=a=>[-a[0],a[1]],sub=(a,b)=>add(a,neg(b)),mul=(a,b)=>R(a[0]*b[0],a[1]*b[1]),div=(a,b)=>R(a[0]*b[1],a[1]*b[0]),cmp=(a,b)=>a[0]*b[1]-a[1]*b[0],num=a=>Number(a[0])/Number(a[1]),str=a=>a.join("/"),z=R(0),one=R(1),pow=(a,n)=>{let x=one;for(let i=0;i<n;i++)x=mul(x,a);return x},fact=n=>{let x=1n;for(let i=2;i<=n;i++)x*=BigInt(i);return x},choose=(n,k)=>fact(n)/(fact(k)*fact(n-k));
+
+function experiment(prior){
+let M=prior.orbs.M.map(r=>r.map(x=>Object.fromEntries(Object.entries(x).map(([k,v])=>[k,parse(v)])))),N=M.map((r,i)=>r[i].N),G=[mul(N[0],N[0]),mul(R(2),mul(N[0],N[1])),mul(R(2),mul(N[0],N[2]))],J=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>{if(i===0&&j===0)return sub(mul(R(2),mul(N[0],M[0][0].R2)),mul(R(2),pow(M[0][0].Z,2)));if(i===0||j===0){let k=Math.max(i,j);return mul(R(2),sub(mul(N[0],M[0][k].R2),mul(R(2),mul(M[0][0].Z,M[0][k].Z))))}return mul(R(2),sub(sub(add(mul(M[0][0].R2,M[i][j].N),mul(N[0],M[i][j].R2)),mul(R(2),mul(M[0][0].Z,M[i][j].Z))),mul(R(2),mul(M[0][j].Z,M[i][0].Z))))}));
+const sum=a=>a.reduce(add,z),mm=(a,b)=>a.map(r=>b[0].map((_,j)=>sum(r.map((v,k)=>mul(v,b[k][j]))))),inv=a=>{let n=a.length,x=a.map((r,i)=>[...r,...r.map((_,j)=>R(i===j?1:0))]);for(let i=0;i<n;i++){let d=x[i][i];if(!d[0])throw Error('inverse');x[i]=x[i].map(v=>div(v,d));for(let j=0;j<n;j++)if(j!==i){let c=x[j][i];x[j]=x[j].map((v,k)=>sub(v,mul(c,x[i][k])))}}return x.map(r=>r.slice(n))};
+let h0=R(-2713753,1000000),h1=R(-279,200),h2=R(-9,10),h3=R(-65,100),nuc=R(2500,1829),base=add(add(h0,h1),nuc),delta=sub(h2,h1),eps0=parse(prior.orbs.eps[0]),f0=pow(sub(one,eps0),2),f1=parse(prior.orbs.f[0]),f2=parse(prior.orbs.f[1]),e00=sub(one,f0),S=10n**12n,fl=x=>{let n=x[0]*S;return n/x[1]-(n<0n&&n%x[1]?1n:0n)},ss=x=>{let s=10n**40n,t=x[0]*s*s/x[1],lo=0n,hi=1n<<BigInt(Math.ceil(t.toString(2).length/2)+1);while(hi-lo>1n){let m=(lo+hi)/2n;if(m*m<=t)lo=m;else hi=m}return R(lo+1n,s)},loFloor=R(-4),target=R(-2178245659044n,S);
+function matrixCap(n,aux,method){let g=aux?G.slice(0,n+1):G.slice(1,n+1),j=aux?J.slice(0,n+1).map(r=>r.slice(0,n+1)):J.slice(1,n+1).map(r=>r.slice(1,n+1)),A=j.map((r,i)=>r.map(v=>div(v,g[i]))),B;
+if(method==='tangent2')B=j.map((r,i)=>r.map((v,k)=>div(add(v,i===k?mul(R(4),g[i]):z),R(4))));
+else{let trace=sum(A.map((r,i)=>r[i]));if(cmp(trace,R(16))>=0n)throw Error('Newton trace');let X=A.map((r,i)=>r.map((_,k)=>R(i===k?4:0)));for(let k=0;k<3;k++){let Y=mm(A,inv(X));X=X.map((r,i)=>r.map((v,j)=>div(add(v,Y[i][j]),R(2))))}B=X.map((r,i)=>r.map(v=>mul(g[i],v)))}
+for(let i=0;i<B.length;i++)for(let k=0;k<i;k++)if(cmp(B[i][k],B[k][i])!==0n)throw Error('symmetry');
+let K=aux?B.slice(1).map((r,i)=>r.slice(1).map((v,k)=>sub(v,div(mul(B[i+1][0],B[0][k+1]),B[0][0])))):B;
+return{B,K}}
+function angle(w){let penalty=mul(sub(h2,h0),e00),L0=sub(base,penalty),max=cmp(delta,mul(w,f1))<0n?delta:mul(w,f1),lo=0n,hi=fl(max)+1n;function pass(t){return cmp(t,max)<=0n&&cmp(mul(t,sub(add(delta,w),t)),mul(mul(delta,w),f1))<=0n}while(hi-lo>1n){let m=(hi+lo)/2n;if(pass(R(m,S)))lo=m;else hi=m}return{floor12:String(fl(add(L0,R(lo,S)))),reserve12:String(lo),nextFail:!pass(R(lo+1n,S)),penalty:str(penalty),w:str(w)}}
+let rows=[];for(let n of [1,2])for(let aux of [false,true])for(let method of ['tangent2','newton3']){let {B,K}=matrixCap(n,aux,method),V=inv(K),rec={n,aux,method,B:B.map(r=>r.map(str)),K:K.map(r=>r.map(str)),V:V.map(r=>r.map(str))};
+if(n===1)Object.assign(rec,angle(mul(G[1],V[0][0])));
+else{let d0=sub(h3,h0),d1=sub(h3,h1),d2=sub(h3,h2),error=add(mul(d0,e00),add(mul(d1,ss(sub(one,f1))),mul(d2,ss(sub(one,f2))))),b0=sub(add(add(h0,h3),nuc),error),G1=G[1],G2=G[2],W11=mul(G1,V[0][0]),W22=mul(G2,V[1][1]),W12sq=mul(mul(G1,G2),pow(V[0][1],2));
+function pass(t){let x=add(sub(sub(b0,t),d1),W11),y=add(sub(sub(b0,t),d2),W22);return cmp(t,b0)<=0n&&x[0]>0n&&sub(mul(x,y),W12sq)[0]>0n}
+let lo=-4n*S,hi=-1n*S;if(!pass(R(lo,S)))throw Error('start');while(hi-lo>1n){let m=(lo+hi)/2n;if(pass(R(m,S)))lo=m;else hi=m}Object.assign(rec,{floor12:String(lo),nextFail:!pass(R(lo+1n,S)),projectorLoss:str(error),complement:str(b0)})}
+rows.push(rec)}
+return{G:G.map(str),J:J.map(r=>r.map(str)),rows}}
+
+if(typeof module!=='undefined')module.exports=experiment;

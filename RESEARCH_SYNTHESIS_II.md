@@ -310,3 +310,11 @@ The following comparisons are independently verified under their stated finite/m
 5. **Accuracy-first variational expansion.** Measure embedded prior H/N, fix equal admissible support and candidate exponents, compare true gain vs strongest exact prior, and maintain nominal error deficit separately. The Mg sequence −199.409785887089→−199.579797485447→−199.661500466339 is a genuine verified progress curve, but still .392089533661 Ha from nominal. Tight s then p beat matched diffuse choices, so a bounded extra d/mixed correlation control is sensible; no claim universal optimal exponents or that bare diffuse direction was unnecessary.
 
 Next live heldouts: N42 M1 streamed full continuum (strict membership of child partitions and same-residue control), fixed equal-budget Mg next shell, and different unresolved spectral/charge/entanglement cases. None of the still-running author outputs are counted as independent evidence. Track whether these improve the strongest applicable bound rather than only a weak comparison. No public issue bumps, no claims from arithmetic precision alone.
+
+## HeH⁺ auxiliary inverse continuation: small gain, no material spin resolution (December 27)
+
+[Independent FULL PASS](research/certified-HeH-plus-auxiliary-ranked-nonwin/independent/README.md): −.85 rank threshold fails true complement; use previous −.9 domain. Exact auxiliary Q00 and Newton reserve gains .003319272976 Ha vs strongest singlet floor, <.02 gate, still .107611395356 below triplet upper. Same-noaux/rank2 controls preserved. This is a small scoped strengthening, not general spin-order success; full/triplet gap unchanged.
+
+## Mg tight d extension shows diminishing accuracy-first returns (December 27)
+
+[Independent FULL PASS](research/certified-Mg-extra-projected-d-shell-accuracy/independent/README.md): equal5660 tier supports tight d7.0 vs diffuse1.2 improve .031966645833/.004316515834, only tight fallback passes; nominal remaining deficit .360122887828. Together with prior s .1700116 and p .0817030, tested successive tight increments shrink while remaining far from nominal uncertainties. The next higher-value test should seek missing core/valence configuration correlations rather than assume repeated orbital shell enlargement closes the gap. No universal exponent law, actual occupancy, spin or phase claim.

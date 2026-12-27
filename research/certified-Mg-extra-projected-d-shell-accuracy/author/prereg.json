@@ -1,0 +1,14 @@
+{
+  "instance": "Atom/Mg_q0_s0_none",
+  "prior": "fe7c6d0469cbdab8092f77060147c6a60208256f",
+  "archive": "b47b8c3e6001cc6f88eb9814f7ccdb65f1b56aa2",
+  "priorU": "-199.661500466339",
+  "nominal": "-200.05359 ± .00001",
+  "targetUpper": "-200.05357",
+  "nominalDeficit": ".392089533661",
+  "primary": "reach quoted +2 sigma edge",
+  "fallback": "strict gain .02 Ha",
+  "proposal": "single complete extra radial d shell, orthogonal to existing d3.71, tight exponent7.0 (same successful extra p exponent), matched diffuse1.2, no retuning other orbitals",
+  "scope": "23 spatial; retain entire prior 4989 tiered scope, add only new d-shell states with total substitution distance <=2 from closed reference; exact same dimensions for both arms. Prior pure S0 embedding, explicit S0 projection on tight candidate.",
+  "cap": "one numerical Ritz per arm, same iteration budget; exact directed Rayleigh; no added exponents or configurations after results; no ground spin claim"
+}
