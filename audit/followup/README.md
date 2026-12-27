@@ -92,7 +92,7 @@ python "$INDEX/library/fcc_cap_check.py" 544 --dir checks/fcc-544
 
 The matching rule for the December 24 tables uses the same PR and instance and checks both energy and error at the printed Q-04 precision. It found 36 successful combinations counted as ordinary verifier passes plus one already labeled failed. Six of those 36 returned `claim_ready: false` because the result lay below a projected or extrapolated estimate and the second sampler was missing. These were #19, #52, #66, #110, #115 and #133. The progress map used 26 of the 36. For the other ten, another PR supplied the displayed state. We also removed the passed label from six spin results with short warm-up and flagged five additional lattice rows that already had weaker evidence.
 
-**#115 has conflicting descriptions.** Its [updated metadata](https://github.com/quantum-many-body-leaderboard/open-problems/pull/115/files) describes an unmodified scorer. Both [seed 2348977193](../../data/Q-04-57p40/score_2348977193.json) and [seed 3798032450](../../data/Q-04-57p40/score_3798032450.json) name the C++ evaluator for moves and kinetic energy. The seeds and combined energy match. Use the accelerated label for this number. The evaluator field identifies the method. It does not identify the binary revision.
+**#115 has conflicting descriptions.** Its [updated metadata](https://github.com/quantum-many-body-leaderboard/open-problems/pull/115/files) describes an unmodified scorer. Both [seed 2348977193](../../data/Q-04-57p40/score_2348977193.json) and [seed 3798032450](../../data/Q-04-57p40/score_3798032450.json) name the C++ evaluator for moves and kinetic energy. The seeds and combined energy match. Use the accelerated label for this number. The evaluator field identifies the method. It does not identify the binary revision. The [retained replays](#do-the-retained-energies-reproduce) with the corrected implementation now reproduce both #115 energies exactly, including the archived tuning steps.
 
 Run the offline check before refreshing the index. It exits nonzero if either table credits a matching accelerated estimate or a known affected lattice measurement as a full verifier pass. It also checks for matching estimates in the same cell under another PR number, falling back to the submission when both full columns are empty. A match across PRs requires review. It cannot determine the origin of arbitrary third-party measurements.
 
@@ -156,7 +156,16 @@ python "$INDEX/library/replay_tuning.py" 39 --old --dir checks/39-old
 
 The [retained sample comparisons](production.csv) test the entire historical first sampler, including how it moved after warm-up. The [per-seed records](production.json) include hashes of all positions and energies, per-block means, attempted and accepted moves, the Ewald check and the historical stopping point. Each replay uses 128 chains with 512 retained draws each, the historical move count and a pinned evaluator for both moves and kinetic energy. The research verifier supplies the Ewald operator and error estimator. The rerun must repeat the warm-up trajectory from the separate step test. The queue's `fixed_estimate_matches` and `old_estimate_matches` count seeds where energy per electron, uncertainty per electron and total variance all match to 1e−12 absolute tolerance in their respective units.
 
-For the first nine completed corrected replays (#39, #40, #48, #66, #77, #130, #133, #137 and #249), all 18 energies matched to within 1.39e−17 Ha per electron. Seventeen matched exactly. The largest uncertainty discrepancy was 5.43e−20 Ha per electron or less. On the four matching old-build test cases (#39 and #249, two seeds each), none reproduced the archive. The set of complete replays favors the smaller, cheaper cells.
+**All 24 corrected-kernel replays matched the archived estimates.** We replayed 1,572,864 retained configurations across 12 checkpoints. Twenty-three energies matched exactly. For #77 seed 1266086287 the difference was −1.39e−17 Ha per electron. The largest absolute discrepancies in the reported uncertainty and total variance were 5.43e−20 Ha per electron and 8.68e−19 Ha², respectively. None of the four old-build comparisons on #39 and #249 reproduced the archive.
+
+| Scope at first scan | PRs with both retained runs reproduced |
+|---|---|
+| Open capped Slater–Jastrow states with Q-04 cards | #39, #48, #66, #74, #77, #133, #137, #249 |
+| Open capped flow | #115 |
+| Closed | #181 |
+| Earlier checkpoint | #40, #130 |
+
+This set favors smaller cells. Of the 21 susceptible states with archived paired step sizes, nine still have only warm-up reproductions and fixed or sampled evaluator checks in this comparison. They are #63, #93, #96, #98, #114, #116, #139, #141 and #151. This distinction particularly matters for #98, where the two historical seed estimates disagree.
 
 **#39 reproduces with the corrected kernel.** Both corrected energies match the archive exactly. The largest absolute error in the uncertainty is 7.1e−21 Ha per electron. The old build would have changed both energies on these seeds. It also changed the uncertainty and the variance. The archive is consistent with the correction even though this checkpoint is susceptible to the old code.
 
