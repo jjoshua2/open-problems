@@ -38,3 +38,22 @@ Trained pool of seeds 11 (frozen chain removed), 22 and 33: -0.538907(37), 0.000
 ## Next step
 
 Finish the 20x20 training, apply two Lanczos steps, and measure with two direct seeds. For the open 12x12 row, pool the longer seeds; the present gap is only about 0.00006 per site, so a >3 SE win needs either a smaller error or a better state (the frozen chain also needs a guard).
+
+## Update 2026-12-26 22:39 ET
+
+Longer direct seeds of the trained open two-step state (500 samples x 32 chains), no frozen chain:
+- seed 44: -0.538834(41), Hill 2.58. Stored half -0.538833(70), random half -0.538835(47).
+- seed 55: -0.538898(35), Hill 1.88. Stored half -0.538924(46), random half -0.538871(54).
+
+Pool of seeds 44 and 55: -0.538871(27), 1.05 SE below listed -0.5388425.
+Pool of seeds 11 (frozen chain 25 removed), 22, 33, 44 and 55: -0.538883(22), 0.000041 below listed, 1.86 SE. Not a >3 SE win. Seed 55 Hill 1.88 is below 2.2.
+
+Open-boundary spin Jastrow on the trained pair host, classes: nearest-neighbour edge, diagonal edge, nearest-neighbour bulk, diagonal bulk.
+A short scan looked low, but those runs were not equilibrated. Longer runs (burn 40, 30 samples):
+- v = 0: -0.535456(352), last half -0.535852.
+- diagonal Jastrow (0, 0.01, 0, 0.015): -0.536507(396), last half -0.537302.
+- nearest-neighbour Jastrow (-0.01, 0, -0.01, 0): -0.537370(445).
+- larger diagonal Jastrow (0, 0.04, 0, 0.06): drifted to about -0.515 to -0.521, worse than the host.
+On 24 samples of the small diagonal Jastrow host, E_L/site mean -0.536311. No two-step measurement of a Jastrow state was finished: W at the neighbours of each neighbour is too slow in the Python path, and the host gain is small.
+
+20x20 training still running: step 70 E/N -0.49234. No fit400.npz yet.
