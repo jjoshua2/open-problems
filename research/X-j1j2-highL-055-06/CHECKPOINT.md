@@ -51,3 +51,22 @@ Box load average about 25-40 on 8 cores, so jobs run slowly.
 - from-0.55 host, 40 steps: step 20 -0.47207. PID 3654057. two.py follows automatically.
 
 No packaging and no verifier runs queued.
+
+## Update 2026-12-27 00:15 ET (research only, own sampling)
+
+### J1J2/square_324_P_0.55 (listed -0.48557)
+- Committed two-step state, direct seed 11: -0.485811(62), Hill 1.55, no frozen chains. 0.000241 below listed, 3.9 SE, but Hill < 2. Chains 4, 19, 21, 25 have 1-3 samples above -0.45.
+- seed 22 running (PID 4119286).
+- One-step fit on the same host (runs/one324_055.npz): -0.485189(103), held-out -0.485175, t 0.2534. Above listed, so not measured directly.
+
+### J1J2/square_324_P_0.6 (listed -0.47652)
+- BCS host -0.472816(131). Two-step (runs/two324_06_bcs.npz): -0.476790(83), held-out -0.476767, t 0.5029 s 0.0484. Reweighted, 3.3 SE below listed.
+- One-step on BCS host (runs/one324_06_bcs.npz): -0.475365(141), held-out -0.475356. Above listed.
+- Direct two-step seeds 11 and 22 running (PIDs 4129421, 4129419).
+- from-0.55 host, 40 steps: measured host -0.471996(128). Two-step fit running (PID 4120587), output runs/two324_06_from055.npz.
+
+### J1J2/square_256_P_0.55 (listed -0.48565)
+- seed 22: -0.485958(40), Hill 2.00. Seed 11 was -0.484890(1019), Hill 0.75, pulled up by chain 29.
+- The skip watcher stopped the lane, but 16x16_0.52 seed 11 and seed 22 had already started (about 00:01). Both were killed within about 4 minutes, with no result. No 0.52 process remains.
+
+No packaging and no verifier runs queued.
