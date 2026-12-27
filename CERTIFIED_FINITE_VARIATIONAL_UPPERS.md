@@ -960,3 +960,15 @@ Actual Holstein/chain_12_P_e4_w1_g1 periodic signed 2+2 full oscillator. Displac
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_12_P_e4_w1_g1 | −10.746283623394 t total | −10.746283623394 | Signed displaced rank2 plus coherent residual full oscillator |
+
+## Five larger neutral spinful Holstein chain variational upper transfers (December 27)
+
+Five actual Holstein chains P16/O16/P24/O24/O60, N4 fixed2+2, t=ω=g=1,U=0. Independent full finite strict matrix-cone positivity same nonzero local density real-hopping assumptions as P12: unique singlet all five, periodic P16/P24 K0 by invariant paired sum. General proof extends to bare U_i≤0 bounded Schur CP Dyson expansion, not U>0; exact two-mask negative determinant for isolated positive-U multiplier, no full theorem impossibility. All 43 actual HH catalogue U>0 disallow automatic extension even if static U_eff<0. Embedded prior O12 full oscillator coherent rank2 trial U−10.688450489320 (vacuum outside; crossing hops expectation zero), first dedicated U for each in checked register, all published nominal comparators stronger. Existing L−12 each unchanged. Independent 512527 spinless configurations/3808336 directed hops and 54 exact local Jacobi both-parity Schur pivots, degree≤2 polarization floor−10.44 with δ=.195 (.19 predeclared passes, .2 nonwin); all five S2 separation≥.248450489320 t. Also same floor transfers to P12 with latest U, S2 separation≥.306283623394 t. No numerical global/S1 gap, TDL or phase claim. [Independent FULL PASS](research/certified-Holstein-spin-cone-degree2-polarized-transfer/independent/README.md).
+
+| Instance | Exact physical upper total | Storage total | Published nominal |
+|---|---:|---:|---:|
+| Holstein/chain_16_P_e4_w1_g1 | −10.688450489320 t | −10.688450489320 | −10.81 |
+| Holstein/chain_16_O_e4_w1_g1 | −10.688450489320 t | −10.688450489320 | −10.797 |
+| Holstein/chain_24_P_e4_w1_g1 | −10.688450489320 t | −10.688450489320 | −10.83 |
+| Holstein/chain_24_O_e4_w1_g1 | −10.688450489320 t | −10.688450489320 | −10.828 |
+| Holstein/chain_60_O_e4_w1_g1 | −10.688450489320 t | −10.688450489320 | −10.846 |

@@ -1,0 +1,44 @@
+{
+  "registryBlob": "a718d88ac15b6079fb2f82d0d4788f4065f9ee88",
+  "ids": [
+    "Holstein/chain_16_P_e4_w1_g1",
+    "Holstein/chain_16_O_e4_w1_g1",
+    "Holstein/chain_24_P_e4_w1_g1",
+    "Holstein/chain_24_O_e4_w1_g1",
+    "Holstein/chain_60_O_e4_w1_g1"
+  ],
+  "absent": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "qualification": "First dedicated rigorous upper in checked finite variational registry only; nominal published comparator stronger, no absolute literature first.",
+  "priorU": "-10.688450489320",
+  "allS2Floor": "-10.44",
+  "allS2Gap": "0.248450489320",
+  "lower": "-12",
+  "comparators": [
+    {
+      "id": "data/Holstein/chain_16_P_e4_w1_g1.json",
+      "nominal": -10.81
+    },
+    {
+      "id": "data/Holstein/chain_16_O_e4_w1_g1.json",
+      "nominal": -10.797
+    },
+    {
+      "id": "data/Holstein/chain_24_P_e4_w1_g1.json",
+      "nominal": -10.83
+    },
+    {
+      "id": "data/Holstein/chain_24_O_e4_w1_g1.json",
+      "nominal": -10.828
+    },
+    {
+      "id": "data/Holstein/chain_60_O_e4_w1_g1.json",
+      "nominal": -10.846
+    }
+  ]
+}
