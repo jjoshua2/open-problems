@@ -8289,3 +8289,12 @@ Actual Holstein/chain_4_A_f2_w1_g1.5, AP4 fixed2 spinless, t=ω=1,g=3/2, unshift
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Holstein/chain_4_A_f2_w1_g1.5 | -5825950300000/1000000000000 t total | -5825950300000/1000000000000 | HOLSTEIN-AP4-F2-FULL-OSCILLATOR-SCHUR | ready; independently exact full oscillator fixed2 AP lower, VMC1σ/GFMC2σ calibration, no new ED record |
+
+
+## Actual P6 three-electron Holstein full oscillator precision interval
+
+Actual Holstein/chain_6_P_f3_w1_g1.5, P6 fixed3 spinless, t=ω=1,g=3/2, unshifted density n and no zero point. Official centered source shift −3.375 already applied. All literal CAR periodic seam signs negative for odd N=3; full electronic hopping floor−4 via degree positive vector. Total oscillator rank r, H_rr≥(r−4)I and ||B_r||²≤(27/4)(r+1) by occupied-mask normalized creation direction. For tail r≥17 take d_r=r−5, decreasing ratio guard 1−L−(27/4)(r+1)/(r−4)≥0; retain d17=12 and subtract 459/48 only at rank16 for lower. Full form-core extension, not a truncated lower. Joint D6 spatial permutations yield 125847 positive orbit rows covering all1492260 Fock states through M16, with all13 q chunks. Positive row congruence on entire expanded matrix, not a spatial symmetry assumption; physical Rayleigh uses q/√Πn! and exact metric M!/Πn! without boundary shift. Interval [−8.584636000000,−8.583800140734] total t, width .000835859266; gains L .4285055711 and U .176581099794 vs prior −9.0131415711 and −8.407219040940. Both endpoints within GFMC−8.583±.006 1σ, below listed VMC−8.5794±.0012 2σ band [−8.5818,−8.577]; comparison of different variational states, not a sampling-error claim or new absolute record. Same witness next L−8.584635635000 rejects all125847 rows/1492260 expanded, wrong AP seam/zero or omitted q/M8 tail controls; not general impossibility. No phase/TDL/gap or ground equality. Native storage and physical registry total t; per-site divide by6, per-particle by3. [Independent FULL PASS](research/certified-Holstein-P6-spinless-three-electron-full-oscillator-interval/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_6_P_f3_w1_g1.5 | -8584636000000/1000000000000 t total | -8584636000000/1000000000000 | HOLSTEIN-P6-F3-FULL-OSCILLATOR-SCHUR | ready; independently exact full oscillator fixed3 periodic lower, GFMC1σ; no ground equality |
