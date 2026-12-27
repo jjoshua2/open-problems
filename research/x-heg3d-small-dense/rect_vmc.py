@@ -19,7 +19,8 @@ def lp(x):  # x (chains, N, 3)
     return jax.vmap(lambda y: R.logabs_phase(C, P, y)[0])(x)
 def lpc(y):
     a, b = R.logabs_phase(C, P, y); return a + 1j * b
-ke_lap = ct.kinetic_fn(lambda z: lpc(z.reshape(36, 3)), 108, 'fwdlap')
+LAP = os.environ.get('LAP', '1') == '1'
+ke_lap = ct.kinetic_fn(lambda z: lpc(z.reshape(36, 3)), 108, 'fwdlap') if LAP else None
 def one(y):
     a, b = R.logabs_phase(C, P, y)
     return a, b
@@ -28,8 +29,14 @@ def egrad(y):
     gb = jax.grad(lambda w: R.logabs_phase(C, P, w)[1])(y)
     return 0.5 * (jnp.sum(ga * ga) + jnp.sum(gb * gb))
 def eloc(y):
-    return (ke_lap(y.reshape(-1)).real + Vf(y.reshape(-1))) / 36, (egrad(y) + Vf(y.reshape(-1))) / 36
-lpj = jax.jit(lp); elocj = jax.jit(jax.vmap(eloc))
+    tg = (egrad(y) + Vf(y.reshape(-1))) / 36
+    tl = (ke_lap(y.reshape(-1)).real + Vf(y.reshape(-1))) / 36 if LAP else tg
+    return tl, tg
+lpj = jax.jit(lp); CH = int(os.environ.get('CHUNK', 4))
+_el = jax.jit(jax.vmap(eloc))
+def elocj(xx):
+    o = [_el(xx[i:i+CH]) for i in range(0, len(xx), CH)]
+    return jnp.concatenate([a for a, b in o]), jnp.concatenate([b for a, b in o])
 burn = int(os.environ.get("BURN", 80)); thin = int(os.environ.get("THIN", 4)); step = float(os.environ.get("STEP", 0.5 * rs))
 rng = np.random.default_rng(seed)
 if start.startswith("crowd"):

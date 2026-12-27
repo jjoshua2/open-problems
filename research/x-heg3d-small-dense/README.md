@@ -54,3 +54,34 @@ rs5 not touched (effort-trial reservation).
 2. If sc7 stays ~4-6 uHa/e above listed, try like-spin excitations / CI times Jastrow, or accept failure.
 3. Train rect rs10 (rect_sjb.py) with SR; leave rs5 until X-effort-trial closes.
 4. Crowded 0.3/0.15 checks and flock /tmp/op_verify.lock verify.py probe + score only for candidates >3 SE below listed.
+
+## Checkpoint 2026-12-26 20:55 ET (research only)
+
+RAM rule during this stretch: every process strictly under 1.0 GB RSS. Protected job PID 3299286 (`J1J2/square_256_P_0.6` op_verify) was still running. No verify.py / op_verify call was started here.
+
+### Wide 290-parameter sc_7, independent engine VMC, 200,000 samples
+`runs/indep_sc7_wide.txt` finished (DONE):
+- rs20: -0.0322643(7), -0.0322639(8); listed -0.03226895. About 4.6-5.0 uHa/e above.
+- rs50: -0.0146549(3), -0.0146550(3); listed -0.01466089. About 6.0 uHa/e above.
+- rs100: -0.0077424(2), -0.0077424(2); listed -0.007746545. About 4.1 uHa/e above.
+None beats listed. No crowded-start checks.
+
+### CI x Jastrow, sc_7 rs20
+`ci/ci_rs20_t.npz`, 8 SR rounds, Kci=190. Independent `ci/vmc5.py`, 64 chains, CHUNK=4, seed 11, 2560 samples:
+-32230.74 +- 7.05 uHa/e, R-hat 0.995 / 1.006, acceptance 0.569.
+Listed -32268.95 uHa/e. About 38 uHa/e above. Training-batch plateau was -32230 to -32241 uHa/e. Not a candidate.
+rs50 and rs100 CI training were not started (earlier large-memory starts were killed; logs empty).
+
+### rect-3x3x2_36 rs10
+`runs/rect10_sr2.npz` is SR round 1 after ESCALE=1e6. Training line: start batch -37965.9 +- 604.0 uHa/e, reweighted trial -42642.4 uHa/e, accepted scale 1.0. Saved |u| and |fq| reached about 20.8 and 20.9.
+Independent gradient-estimator VMC, 32 chains x 10 draws = 320 samples, seed 3, LAP=0 CHUNK=2:
+- with BFCAP=1.0: +0.216273 +- 0.010429 Ha/e, R-hat E 1.38, logpsi 1.99
+- default BFCAP=0: +0.210853 +- 0.009476 Ha/e, R-hat E 1.39, logpsi 2.02
+The accepted SR step did not produce a lower-energy state. Do not resume MORE=1 from this checkpoint as if it improved the start (-0.0375 Ha/e Laplacian, -0.0389 gradient). Listed -0.05373964.
+`rect_vmc.py` now supports LAP=0 (gradient estimator only) and CHUNK, which kept RSS near 0.8-0.9 GB. `rect_sr.py` now defaults to the gradient kinetic estimator (LAP=1 restores fwdlap). fwdlap on 108 coordinates previously grew past 1.7 GB and to ~3.2 GB.
+
+### Next
+1. Do not treat rect10_sr2 as an improvement. Restart rect rs10 SR from `states/rect10_start.npz` with gradient kinetic, small CAP, CHUNK small, chains small, RSS < 1.0 GB, and independently check any accepted step.
+2. CI x Jastrow rs50/rs100 only one low-memory job at a time (CHUNK=8 CHAINS=64), then independent vmc5. rs20 CI is already ~38 uHa/e above listed.
+3. sc14 rs10 skipped (#456). rect36 rs5 skipped (X-effort-trial). Do not touch rect36 rs 30/50/80/100.
+4. No candidate >3 SE below listed, so no crowded checks and no research-stable 2.4 probe/score.
