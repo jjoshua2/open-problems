@@ -1,0 +1,39 @@
+{
+  "status": "Independent FULL PASS, even momentum singlet and global S<=1 only",
+  "officialCommit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "sourcePinAndLiveMatch": true,
+  "globalSpin2GapLower": "0.005",
+  "globalSpin3GapLower": "0.250046448168",
+  "oddLower": "7.745563077272",
+  "globalIdentity": "UNRESOLVED",
+  "globalGroundLower": "7.105686 unchanged",
+  "files": {
+    "AUTHOR.md": "8173c130477f51ea63948596315eeee9503f5eb5",
+    "INDEPENDENT_AUDIT.md": "08ea234f29d023f3b4962b5c5b9420a8e9920704",
+    "SC14_rs1_even_spin_cap_independent_replay_20261227.js": "5ddfbfd84476099ebde076da3c752ac27f1055eb",
+    "SC14_rs1_even_spin_cap_independent_rows_000_20261227.json": "428b33f69cfce54f2b690ffc1eaeaf3c3ce0826d",
+    "SC14_rs1_even_spin_cap_independent_rows_110_20261227.json": "2f7aad70af2cc546e2827d228447c58e9186b065",
+    "SC14_rs1_even_spin_cap_independent_controls_20261227.json": "4d847e98ec7014027601f9e34a7410f2e1680cd2",
+    "SC14_rs1_even_000_R4_exact_rows_20261227.json": "e7e1bc03a4b3a811e26fb83254655b8f60a97412",
+    "SC14_rs1_even_110_R4_exact_rows_20261227.json": "36d3fea726e1130aedc3a119535cfb410239dc9c",
+    "source-rs0.6.json": "08a58723325adeec67d3bf44093a9ee07e471318",
+    "source-rs0.9.json": "16d15c4d2aac6cb81d762dbaebff47ea70fbb9a3",
+    "source-rs1.json": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+    "source-rs2.json": "52b1cd27e4ae0f99410365b7831873328eb585d9",
+    "source-rs3.json": "f3ccd62ccffadd4ecc20026500d93d992afa0274",
+    "source-rs4.json": "c7326eef430e911403904bb4dcc3e68e3c2f5a69",
+    "source-rs5.json": "4f325694af52b122b1061776b91b9ed429b439cc"
+  },
+  "priorAnchors": {
+    "prior-rs09-even-independent-audit.md": "92a143dc2abdbfd64b1c057a9ac4f3df072abf2f",
+    "prior-rs09-odd-independent-audit.md": "928fd6c1624297a07f449293c1326123698e79d3",
+    "prior-rs09-odd-independent-checker.js": "f430664c27bf6390c29e87deee4b7548f3f120e8",
+    "prior-rs09-odd-independent-receipt.json": "ffea981943613a776e4019c53479cf6e26f98c91",
+    "prior-rs06-variational-witness.json": "4ca6488ff1026eeb535cccc1a06563f2976d2d62",
+    "prior-kinetic-Ewald-constants.json": "70e8e64264ceed8314470f6bd3c3aedaea9f2b4e",
+    "prior-rs2-charge-registry.json": "a2dc0e59f78f2b97bd2acbcc8285f5479100398d",
+    "prior-exact-lower-ledger.csv": "8b12cd106bac991a66b90c3c6e5af5c1b8adad79",
+    "prior-rs08-independent-audit.md": "b3d491c87e0c51d886ae34e270dd514d5181cead"
+  },
+  "readbackVerified": true
+}

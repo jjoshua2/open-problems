@@ -1,0 +1,765 @@
+{
+  "odd": [
+    {
+      "label": "main",
+      "rows": [
+        {
+          "sh": "2,1,0",
+          "n": 34,
+          "neg": 2,
+          "minDiag": "-2253288173764085",
+          "minGersh": "-4028113861704436",
+          "selection": {
+            "avail": 498,
+            "N": 32,
+            "boundary": [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ]
+          },
+          "pivotCount": 34,
+          "pivotFNV": "c4af18024483ab9f",
+          "matrixFNV": "a1621d86d130db98"
+        },
+        {
+          "sh": "1,1,1",
+          "n": 102,
+          "neg": 6,
+          "minDiag": "-2241765463181400",
+          "minGersh": "-4823609768120592",
+          "selection": {
+            "avail": 1370,
+            "N": 96,
+            "boundary": [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ]
+          },
+          "pivotCount": 102,
+          "pivotFNV": "d46aac859713e061",
+          "matrixFNV": "8d69f4fde405e79c"
+        },
+        {
+          "sh": "1,0,0",
+          "n": 136,
+          "neg": 8,
+          "minDiag": "-1990056957252090",
+          "minGersh": "-4266794072576195",
+          "selection": {
+            "avail": 1764,
+            "N": 128,
+            "boundary": [
+              [
+                "13",
+                "9"
+              ],
+              [
+                "13",
+                "9"
+              ]
+            ]
+          },
+          "pivotCount": 136,
+          "pivotFNV": "32456044a3c18451",
+          "matrixFNV": "1d63e7ec6308730b"
+        }
+      ]
+    },
+    {
+      "label": "plain75",
+      "rows": [
+        {
+          "sh": "2,1,0",
+          "n": 2,
+          "neg": 0,
+          "minDiag": "583870731872376822",
+          "minGersh": "582682564035954010",
+          "selection": null,
+          "pivotCount": 2,
+          "pivotFNV": "50513f603010f03d",
+          "matrixFNV": "70e2812961f3bff9"
+        },
+        {
+          "sh": "1,1,1",
+          "n": 6,
+          "neg": 0,
+          "minDiag": "575666756842122365",
+          "minGersh": "471437221453277459",
+          "selection": null,
+          "pivotCount": 6,
+          "pivotFNV": "26168f6a1aaae64b",
+          "matrixFNV": "fb479e3890686a6f"
+        },
+        {
+          "sh": "1,0,0",
+          "n": 8,
+          "neg": 0,
+          "minDiag": "585005477697267122",
+          "minGersh": "474906791588866649",
+          "selection": null,
+          "pivotCount": 8,
+          "pivotFNV": "753acee4c7505f42",
+          "matrixFNV": "648d4af131d1f82d"
+        }
+      ]
+    },
+    {
+      "label": "plain78",
+      "rows": [
+        {
+          "sh": "2,1,0",
+          "n": 2,
+          "neg": 2,
+          "minDiag": "-405603904940055423",
+          "minGersh": "-412387831906446057",
+          "selection": null,
+          "pivotCount": 2,
+          "pivotFNV": "a851a1303b97944e",
+          "matrixFNV": "2c3446a9b80bf365"
+        },
+        {
+          "sh": "1,1,1",
+          "n": 6,
+          "neg": 6,
+          "minDiag": "-426656317860081548",
+          "minGersh": "-537914980966006310",
+          "selection": null,
+          "pivotCount": 6,
+          "pivotFNV": "2b787becbfc23c18",
+          "matrixFNV": "ee84b4ba0f59d0cd"
+        },
+        {
+          "sh": "1,0,0",
+          "n": 8,
+          "neg": 8,
+          "minDiag": "-440355087181541736",
+          "minGersh": "-634604110653829684",
+          "selection": null,
+          "pivotCount": 8,
+          "pivotFNV": "e16178e0256d82c8",
+          "matrixFNV": "75a56bc0863d0665"
+        }
+      ]
+    },
+    {
+      "label": "plain79",
+      "rows": [
+        {
+          "sh": "2,1,0",
+          "n": 2,
+          "neg": 2,
+          "minDiag": "-944238520758918097",
+          "minGersh": "-956276547012472445",
+          "selection": null,
+          "pivotCount": 2,
+          "pivotFNV": "aae497376ded1eed",
+          "matrixFNV": "29f2c73b320c8acd"
+        },
+        {
+          "sh": "1,1,1",
+          "n": 6,
+          "neg": 6,
+          "minDiag": "-973974661674072995",
+          "minGersh": "-1092202695246604121",
+          "selection": null,
+          "pivotCount": 6,
+          "pivotFNV": "1e7a846034394c42",
+          "matrixFNV": "decfa30fad9d6b59"
+        },
+        {
+          "sh": "1,0,0",
+          "n": 8,
+          "neg": 8,
+          "minDiag": "-1002610457299064492",
+          "minGersh": "-1280638493512271104",
+          "selection": null,
+          "pivotCount": 8,
+          "pivotFNV": "ff76490ad40fbdec",
+          "matrixFNV": "11fa5150d2bda445"
+        }
+      ]
+    },
+    {
+      "label": "mixed78",
+      "rows": [
+        {
+          "sh": "2,1,0",
+          "n": 34,
+          "neg": 2,
+          "minDiag": "-259765062115284",
+          "minGersh": "-545329561431913",
+          "selection": {
+            "avail": 498,
+            "N": 32,
+            "boundary": [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ]
+          },
+          "pivotCount": 34,
+          "pivotFNV": "2be14f2aa19fae1c",
+          "matrixFNV": "d7a5f31dc3e92161"
+        },
+        {
+          "sh": "1,1,1",
+          "n": 102,
+          "neg": 6,
+          "minDiag": "-247842616163736",
+          "minGersh": "-1279896527344282",
+          "selection": {
+            "avail": 1370,
+            "N": 96,
+            "boundary": [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ]
+          },
+          "pivotCount": 102,
+          "pivotFNV": "9d63a0c99caf3e51",
+          "matrixFNV": "65dffcca6d569a8"
+        },
+        {
+          "sh": "1,0,0",
+          "n": 136,
+          "neg": 7,
+          "minDiag": "-103079962172818",
+          "minGersh": "-2277965198619542",
+          "selection": {
+            "avail": 1764,
+            "N": 128,
+            "boundary": [
+              [
+                "13",
+                "9"
+              ],
+              [
+                "13",
+                "9"
+              ]
+            ]
+          },
+          "pivotCount": 136,
+          "pivotFNV": "eab86f07636cfc15",
+          "matrixFNV": "75ff5892fcc8fd09"
+        }
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "label": "20",
+      "rows": [
+        {
+          "sh": "2,1,0",
+          "n": 34,
+          "neg": 2,
+          "minDiag": "-647956260513246",
+          "minGersh": "-1083786166253601",
+          "selection": {
+            "avail": 498,
+            "N": 32,
+            "boundary": [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ]
+          },
+          "pivotCount": 34,
+          "pivotFNV": "7bdbeecc97d404ca",
+          "matrixFNV": "fe5accc3d5bc9c51"
+        },
+        {
+          "sh": "1,1,1",
+          "n": 102,
+          "neg": 6,
+          "minDiag": "-641003974945412",
+          "minGersh": "-1788928525042639",
+          "selection": {
+            "avail": 1370,
+            "N": 96,
+            "boundary": [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ]
+          },
+          "pivotCount": 102,
+          "pivotFNV": "c6df091fbea7b549",
+          "matrixFNV": "3cf21a2b21e831dc"
+        },
+        {
+          "sh": "1,0,0",
+          "n": 136,
+          "neg": 8,
+          "minDiag": "-488145856766119",
+          "minGersh": "-2450371214377188",
+          "selection": {
+            "avail": 1764,
+            "N": 128,
+            "boundary": [
+              [
+                "13",
+                "9"
+              ],
+              [
+                "13",
+                "9"
+              ]
+            ]
+          },
+          "pivotCount": 136,
+          "pivotFNV": "405d17c44bf0d707",
+          "matrixFNV": "3edfe9619d14e955"
+        }
+      ]
+    },
+    {
+      "label": "30",
+      "rows": [
+        {
+          "sh": "2,1,0",
+          "n": 34,
+          "neg": 1,
+          "minDiag": "-82202682951786",
+          "minGersh": "-367257657174069",
+          "selection": {
+            "avail": 498,
+            "N": 32,
+            "boundary": [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ]
+          },
+          "pivotCount": 34,
+          "pivotFNV": "57840843f4e0b72b",
+          "matrixFNV": "d8cb2d359d1f4912"
+        },
+        {
+          "sh": "1,1,1",
+          "n": 102,
+          "neg": 5,
+          "minDiag": "-74224588106566",
+          "minGersh": "-1033530969862955",
+          "selection": {
+            "avail": 1370,
+            "N": 96,
+            "boundary": [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ]
+          },
+          "pivotCount": 102,
+          "pivotFNV": "a1caade6fab9e8fb",
+          "matrixFNV": "233b943e6e9616a2"
+        },
+        {
+          "sh": "1,0,0",
+          "n": 136,
+          "neg": 2,
+          "minDiag": "60250523995746",
+          "minGersh": "-2162265118805281",
+          "selection": {
+            "avail": 1764,
+            "N": 128,
+            "boundary": [
+              [
+                "13",
+                "9"
+              ],
+              [
+                "13",
+                "9"
+              ]
+            ]
+          },
+          "pivotCount": 136,
+          "pivotFNV": "81dca1705f456466",
+          "matrixFNV": "cdf837a55317665b"
+        }
+      ]
+    },
+    {
+      "label": "40",
+      "rows": [
+        {
+          "sh": "2,1,0",
+          "n": 34,
+          "neg": 1,
+          "minDiag": "-92652251675109",
+          "minGersh": "-384034424374318",
+          "selection": {
+            "avail": 498,
+            "N": 32,
+            "boundary": [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ]
+          },
+          "pivotCount": 34,
+          "pivotFNV": "b59a7e6a5c78358d",
+          "matrixFNV": "8a6b9e23b6f58193"
+        },
+        {
+          "sh": "1,1,1",
+          "n": 102,
+          "neg": 5,
+          "minDiag": "-84310706078843",
+          "minGersh": "-1085159230671546",
+          "selection": {
+            "avail": 1370,
+            "N": 96,
+            "boundary": [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ]
+          },
+          "pivotCount": 102,
+          "pivotFNV": "127d42815865cfd",
+          "matrixFNV": "a24bb3d5d19dcc59"
+        },
+        {
+          "sh": "1,0,0",
+          "n": 136,
+          "neg": 2,
+          "minDiag": "55883319792744",
+          "minGersh": "-2193235884961587",
+          "selection": {
+            "avail": 1764,
+            "N": 128,
+            "boundary": [
+              [
+                "13",
+                "9"
+              ],
+              [
+                "13",
+                "9"
+              ]
+            ]
+          },
+          "pivotCount": 136,
+          "pivotFNV": "43352cd4a8215c22",
+          "matrixFNV": "43be3b17eb4b12b3"
+        }
+      ]
+    },
+    {
+      "label": "50",
+      "rows": [
+        {
+          "sh": "2,1,0",
+          "n": 34,
+          "neg": 2,
+          "minDiag": "-212705448019932",
+          "minGersh": "-523893443918649",
+          "selection": {
+            "avail": 498,
+            "N": 32,
+            "boundary": [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ]
+          },
+          "pivotCount": 34,
+          "pivotFNV": "6afce88cd131b57b",
+          "matrixFNV": "9b642b58611e6aa8"
+        },
+        {
+          "sh": "1,1,1",
+          "n": 102,
+          "neg": 6,
+          "minDiag": "-204214084811540",
+          "minGersh": "-1284219910551789",
+          "selection": {
+            "avail": 1370,
+            "N": 96,
+            "boundary": [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ]
+          },
+          "pivotCount": 102,
+          "pivotFNV": "4115e1371a721ffc",
+          "matrixFNV": "65bbd32fc09b6d8b"
+        },
+        {
+          "sh": "1,0,0",
+          "n": 136,
+          "neg": 6,
+          "minDiag": "-54041789779719",
+          "minGersh": "-2284209329977054",
+          "selection": {
+            "avail": 1764,
+            "N": 128,
+            "boundary": [
+              [
+                "13",
+                "9"
+              ],
+              [
+                "13",
+                "9"
+              ]
+            ]
+          },
+          "pivotCount": 136,
+          "pivotFNV": "e8c302fbbd69e551",
+          "matrixFNV": "e69692f193b72f1d"
+        }
+      ]
+    },
+    {
+      "label": "SC09extra1094",
+      "rows": [
+        {
+          "sh": "2,1,0",
+          "n": 34,
+          "neg": 0,
+          "minDiag": "14689469667917",
+          "minGersh": "-349187748421418",
+          "selection": {
+            "avail": 498,
+            "N": 32,
+            "boundary": [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ]
+          },
+          "pivotCount": 34,
+          "pivotFNV": "608a435d0d7475a3",
+          "matrixFNV": "91f4b8c49c3e8882"
+        },
+        {
+          "sh": "1,1,1",
+          "n": 102,
+          "neg": 1,
+          "minDiag": "27748726244880",
+          "minGersh": "-969134036069667",
+          "selection": {
+            "avail": 1370,
+            "N": 96,
+            "boundary": [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ]
+          },
+          "pivotCount": 102,
+          "pivotFNV": "24a1dc128fc74601",
+          "matrixFNV": "d32b9f30737452c0"
+        },
+        {
+          "sh": "1,0,0",
+          "n": 136,
+          "neg": 0,
+          "minDiag": "167158909036042",
+          "minGersh": "-2439074533789869",
+          "selection": {
+            "avail": 1764,
+            "N": 128,
+            "boundary": [
+              [
+                "13",
+                "9"
+              ],
+              [
+                "13",
+                "9"
+              ]
+            ]
+          },
+          "pivotCount": 136,
+          "pivotFNV": "81bf538c71ceff52",
+          "matrixFNV": "8d6e30d5e1cff275"
+        }
+      ]
+    }
+  ],
+  "aux95": [
+    {
+      "sh": "2,1,0",
+      "n": 34,
+      "neg": 2,
+      "minDiag": "-183813082907408",
+      "minGersh": "-487791041158383",
+      "selection": {
+        "avail": 498,
+        "N": 32,
+        "boundary": [
+          [
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "1"
+          ]
+        ]
+      },
+      "pivotCount": 34,
+      "pivotFNV": "a7e3b875fe416f29",
+      "matrixFNV": "790ecab7b2bfcbcc"
+    },
+    {
+      "sh": "1,1,1",
+      "n": 102,
+      "neg": 6,
+      "minDiag": "-171342763262396",
+      "minGersh": "-1190287011252540",
+      "selection": {
+        "avail": 1370,
+        "N": 96,
+        "boundary": [
+          [
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "1"
+          ]
+        ]
+      },
+      "pivotCount": 102,
+      "pivotFNV": "eca9bdd77bf3cedb",
+      "matrixFNV": "36c85f87157edd97"
+    },
+    {
+      "sh": "1,0,0",
+      "n": 136,
+      "neg": 6,
+      "minDiag": "-26733692739772",
+      "minGersh": "-2394411596374530",
+      "selection": {
+        "avail": 1764,
+        "N": 128,
+        "boundary": [
+          [
+            "13",
+            "9"
+          ],
+          [
+            "13",
+            "9"
+          ]
+        ]
+      },
+      "pivotCount": 136,
+      "pivotFNV": "dce14d46ad6bf8dd",
+      "matrixFNV": "990c2506ddd79a73"
+    }
+  ],
+  "HF": [
+    {
+      "E": "7400000000000",
+      "negDiag": "-438016416540826790",
+      "exact": {
+        "pass": true,
+        "neg": 1,
+        "min": "837029376714669732435481839057518656181184",
+        "den": "1208925819614629174706176000000000000000000"
+      }
+    },
+    {
+      "E": "7500000000000",
+      "negDiag": "-593887232405714241",
+      "exact": {
+        "pass": true,
+        "neg": 1,
+        "min": "1048484081339008959935335007497546968263960",
+        "den": "1208925819614629174706176000000000000000000"
+      }
+    },
+    {
+      "E": "7740000000000",
+      "negDiag": "-1001060866891147782",
+      "exact": {
+        "pass": true,
+        "neg": 1,
+        "min": "1641177194707864001033094724557364537410364",
+        "den": "1208925819614629174706176000000000000000000"
+      }
+    }
+  ]
+}
