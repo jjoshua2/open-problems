@@ -1,0 +1,13 @@
+{
+  "scope": "Mg full two-valence continuum radial product upper",
+  "files": {
+    "source.json": "6173c380be18164a565e3ec201e2137573bf17a1",
+    "verify.js": "13736962b723a0854814943d5aaa43c64743ae1c",
+    "proposal.js": "bbbe9fb2768c15274fb841e4d940a67badb4606a",
+    "rows.json": "9321afbf80d643ec534b328f6b34491e8dec7383",
+    "q-coarse.json": "16524c79c95e7af6f19eb0f7bb62dfef4fec6d58",
+    "q-fine.json": "75c337f6a66645c07f813d7ca45132cf4dfcb94c",
+    "ccECP.dat": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+    "README.md": "50de8fcd0ff730653416112d69626b76fc4252be"
+  }
+}

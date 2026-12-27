@@ -1,0 +1,13 @@
+{
+  "scope": "Be full two-valence continuum radial product upper",
+  "files": {
+    "source.json": "a168131f963172f01a6706c2bd1826c971ea4d15",
+    "verify.js": "514bc8e2593181a5f5289f8ef08a1a274ca0851d",
+    "proposal.js": "bbbe9fb2768c15274fb841e4d940a67badb4606a",
+    "rows.json": "00acc3cb35fc8f5d3de3cd3546e1f1faa7704bc9",
+    "q-coarse.json": "da57b1d427c21815ad2c677779336626c99a01e0",
+    "q-fine.json": "fd052073a88a0728294ba5cc2f08f793fda1fe55",
+    "ccECP.dat": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+    "README.md": "4ff55553bca69f4271495fa28dca926a498c0165"
+  }
+}

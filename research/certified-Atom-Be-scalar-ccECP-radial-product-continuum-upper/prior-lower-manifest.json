@@ -1,0 +1,10 @@
+{
+  "scope": "Be two-valence scalar ccECP interacting separable lower",
+  "files": {
+    "source.json": "b1e1859958ef142b159491f336746fe304ae7eec",
+    "verify.js": "635960c7586d9a5707135868cf3ce98695371a77",
+    "rows.json": "21320b52684e824ee1dfe8569ba16bd5d74aef99",
+    "ccECP.dat": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+    "README.md": "7f3c1bc423e686632d7764fa337a76a0a21871f7"
+  }
+}
