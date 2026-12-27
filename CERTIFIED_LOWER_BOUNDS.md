@@ -8220,3 +8220,11 @@ Same cubic Γ periodic fixed7+0, donor10 L−.441175 for P0 and donor5 L−.5795
 |---|---:|---:|---|---|
 | HEG3D/sc_7_P_7_0_1 | 783/700 Ha/e | 783/100 | HEG3D-SC7-POLARIZED-ROTATED-RANK1-SCHUR | ready; fixed7+0 independent all-momentum full continuum weighted rotated Schur |
 | HEG3D/sc_7_P_7_0_2 | 73/700 Ha/e | 73/100 | HEG3D-SC7-POLARIZED-ROTATED-RANK1-SCHUR | ready; fixed7+0 independent all-momentum full continuum weighted rotated Schur |
+
+## Actual SC7 rs2 fixed polarized complete nonzero K7 and rotated P0 full continuum lower
+
+Periodic simple cubic Γ fixed7+0; donor10−.441175, unique K6 HF. All72 K7 determinants in38 nonzero momentum sectors (6×4,8×3,24×1), complete exact direct basis and all remaining Q K≥9 by parity; other nonzero sectors K≥8. Full R5 nonzero Gram at .78/.95 exact 810960 parent links/777098 distinct sector children per gate, dynamic1512 pair tails, omitted PSD matrix bounded by trace including all cross terms. Both strict min .424335713205316/.238171607993254; .95 selected, D8 .165556428817480 positive. Separate P0 at .75 prior37-state K8/R7 fails−.002826477027716178, fixed97 K≤10 projection of same signed prior upper q R5 passes+.009643186854150273, γ=.959237766168436, 1073394 signed finite links/826444 children,2037 pair tails in1587 disjoint core groups. Prior donor5 D7 negative−.019083124838527 not needed after exact nonzero gate. L.75 total (+.02 vs active .73, +.08 vs historical .67), no finite basis cutoff, H¹ weighted form; U updated separately. All ground P0 finite restriction (physical registry), no same-P0 first gap/uniqueness/phase/TDL/MC. [Independent FULL PASS](research/certified-HEG3D-SC7-rs2-momentum-exclusion-rotated/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_7_P_7_0_2 | 3/28 Ha/e | 3/4 | HEG3D-SC7-RS2-COMPLETE-NONZERO-ROTATED-P0 | ready; fixed7+0 independently exact all-momentum full continuum lower, weighted Schur and disjoint tail |

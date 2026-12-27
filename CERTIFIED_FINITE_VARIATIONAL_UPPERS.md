@@ -657,11 +657,22 @@ Same fixed7+0 cubic Γ, unchanged rs1 support selection and heldout rs2 same sup
 
 | Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
 |---|---:|---:|---|---|---|
-| HEG3D/sc_7_P_7_0_1 | 1.120389782596 Ha/e | 7.842728478172 Ha total | Explicit 8428 determinant signed polarized rank4 CI continuum Rayleigh | Strict active U gain; same fixed 7+0, material pass, nominal stronger; no record | [Independent FULL PASS](research/certified-HEG3D-SC7-polarized-rank4-orbit-transfer/independent/README.md) |
-| HEG3D/sc_7_P_7_0_2 | .110897821348 Ha/e | .776284749436 Ha total | Explicit same fixed-support 8428 determinant signed polarized rank4 CI continuum Rayleigh | Strict active U gain; heldout rs2 coefficient refit, material pass, nominal stronger; no record | [Independent FULL PASS](research/certified-HEG3D-SC7-polarized-rank4-orbit-transfer/independent/README.md) |
+| HEG3D/sc_7_P_7_0_1 historical | 1.120389782596 Ha/e | 7.842728478172 Ha total | Explicit 8428 determinant signed polarized rank4 CI continuum Rayleigh | Strict active U gain; same fixed 7+0, material pass, nominal stronger; no record | [Independent FULL PASS](research/certified-HEG3D-SC7-polarized-rank4-orbit-transfer/independent/README.md) |
+| HEG3D/sc_7_P_7_0_2 historical | .110897821348 Ha/e | .776284749436 Ha total | Explicit same fixed-support 8428 determinant signed polarized rank4 CI continuum Rayleigh | Strict active U gain; heldout rs2 coefficient refit, material pass, nominal stronger; no record | [Independent FULL PASS](research/certified-HEG3D-SC7-polarized-rank4-orbit-transfer/independent/README.md) |
 
 ## Actual asymmetric SB-DMFT-MT-AHF9 exact all-Fock bracket, first dedicated upper
 
 | Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
 |---|---:|---:|---|---|---|
 | Impurity/SB-DMFT-MT-AHF_9 | -13889324869492/1000000000000 total | -13.889324869492 total | Explicit positive 44,100-state balanced (4,4) physical Rayleigh, bath-only inverse unitary; all120 other ranks excluded independently | Known ED calibration; first dedicated exact U; full all-Fock bracket, no numerical novelty | [Independent FULL PASS](research/certified-SB-DMFT-MT-AHF9-unrestricted-Fock-charge-doublets/independent/INDEPENDENT_AUDIT.md) |
+
+## Actual SC7 polarized bounded expanded 300 rank4 and 64 next triple orbit upper
+
+Same rs1-selected fixed support heldout rs2 refit only, prior100 prefix exact. 300 intermediate 16492 determinants/432 dirs, exact U/e1.120386654806/.110888508564, total7.842706583642/.776219559948, both 15µ gate nonwins. Final19240 determinants/496 dirs (1+1824+5424+11991), independent literal product 757710 nonzero/16599 signed orbits, 38325 prior core memberships and all128 triple order positions exact rational score; final independent shared-core 212642 buckets/404040 memberships,47151 representative candidate visits vs author's 9543040,33751 nonzero offdiag,2984 exact equal-transfer zeros, all246016 exact matrix entries including prior blocks and all16 Rayleigh controls. Counts not elapsed time; trial support finite but no lower or exact restricted optimum. Final intervals per e [1.120383671718,1.120383671882]/[.110879663287,.110879663369]; true strict gains at least6.110551/18.157897µHa/e vs old100 true lower, rs1 material nonwin, rs2 passes15µ, neither within2σ of nominal VMC1.1203575±.0000035/.110850±.000001. Historical numerical cut9 not certified; no new phase/TDL/record, postfit ablations not separate optimizations. Total endpoints safe multiply7; same fixed7+0, separate new rs2 lower .75. 
+
+| Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
+|---|---:|---:|---|---|---|
+| HEG3D/sc_7_P_7_0_1 historical | 1.120386654806 Ha/e | 7.842706583642 Ha total | Explicit intermediate 16492 determinants/432 signed dirs | Strict but intermediate 15µ gate nonwin | [Independent FULL PASS](research/certified-HEG3D-SC7-polarized-expanded-300-rank4-64-triples/independent/README.md) |
+| HEG3D/sc_7_P_7_0_2 historical | .110888508564 Ha/e | .776219559948 Ha total | Explicit intermediate same-support Rayleigh | Strict but intermediate 15µ gate nonwin | [Independent FULL PASS](research/certified-HEG3D-SC7-polarized-expanded-300-rank4-64-triples/independent/README.md) |
+| HEG3D/sc_7_P_7_0_1 | 1.120383671882 Ha/e | 7.842685703174 Ha total | Explicit final 19240 determinant signed continuum CI Rayleigh | Strict active U gain; rs1 material nonwin, nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC7-polarized-expanded-300-rank4-64-triples/independent/README.md) |
+| HEG3D/sc_7_P_7_0_2 | .110879663369 Ha/e | .776157643583 Ha total | Explicit identical fixed-support Rayleigh with heldout coefficient refit | Strict active U gain; rs2 15µ pass, nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC7-polarized-expanded-300-rank4-64-triples/independent/README.md) |

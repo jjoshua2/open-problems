@@ -1,0 +1,32 @@
+[
+  {
+    "id": "sc_7_P_7_0_1",
+    "pin": "0af3a90d457381eec694cb4f99f8217d96bcd5f7",
+    "live": "0af3a90d457381eec694cb4f99f8217d96bcd5f7",
+    "equal": true,
+    "model": "HEG3D",
+    "lattice": "sc",
+    "n": 7,
+    "params": {
+      "N_up": 7,
+      "N_dn": 0,
+      "rs": 1,
+      "twist": "Gamma"
+    }
+  },
+  {
+    "id": "sc_7_P_7_0_2",
+    "pin": "babd564ed9693fb056c719834bd6912af5836128",
+    "live": "babd564ed9693fb056c719834bd6912af5836128",
+    "equal": true,
+    "model": "HEG3D",
+    "lattice": "sc",
+    "n": 7,
+    "params": {
+      "N_up": 7,
+      "N_dn": 0,
+      "rs": 2,
+      "twist": "Gamma"
+    }
+  }
+]

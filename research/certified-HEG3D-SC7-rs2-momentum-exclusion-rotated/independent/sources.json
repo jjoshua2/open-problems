@@ -1,0 +1,74 @@
+{
+  "fresh": [
+    {
+      "rs": 1,
+      "ref": "main",
+      "sha": "0af3a90d457381eec694cb4f99f8217d96bcd5f7",
+      "match": true
+    },
+    {
+      "rs": 1,
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "0af3a90d457381eec694cb4f99f8217d96bcd5f7",
+      "match": true
+    },
+    {
+      "rs": 2,
+      "ref": "main",
+      "sha": "babd564ed9693fb056c719834bd6912af5836128",
+      "match": true
+    },
+    {
+      "rs": 2,
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "babd564ed9693fb056c719834bd6912af5836128",
+      "match": true
+    },
+    {
+      "rs": 5,
+      "ref": "main",
+      "sha": "7281610e9f0168998426801a48de50049e4de4f5",
+      "match": true
+    },
+    {
+      "rs": 5,
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "7281610e9f0168998426801a48de50049e4de4f5",
+      "match": true
+    },
+    {
+      "rs": 10,
+      "ref": "main",
+      "sha": "69bda748296291f7f710169c38b860875aa3b747",
+      "match": true
+    },
+    {
+      "rs": 10,
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "69bda748296291f7f710169c38b860875aa3b747",
+      "match": true
+    }
+  ],
+  "registry": [
+    {
+      "path": "BEST_CERTIFIED_LOWER_BOUNDS.csv",
+      "sha": "83688128d3ba04a1f6d53cb286c043856374104f",
+      "lines": [
+        "HEG3D/sc_7_P_7_0_1,783/700,783/100,1.118571428571,7.83,7,HEG3D-SC7-POLARIZED-ROTATED-RANK1-SCHUR,ready; fixed7+0 independent all-momentum full continuum weighted rotated Schur,Actual SC7 rs1/2 fixed polarized rotated rank-one full continuum Schur lower,8221,7,676e85060e2bbeb623c807d42dc66f6c01350c61,https://github.com/jjoshua2/open-problems/blob/77b36ce81a2a18c839f12d99ec02aef4bc691a0c/CERTIFIED_LOWER_BOUNDS.md#L8221",
+        "HEG3D/sc_7_P_7_0_10,-2521/40000,-17647/40000,-0.063025,-0.441175,7,HEG3D-SIGNED-COMPACT-CAR,\"ready, original rigorous finite lower floor; independent replay\",Signed compact Coulomb defect finite HEG transfer (2026-12-25 UTC),5600,5,676e85060e2bbeb623c807d42dc66f6c01350c61,https://github.com/jjoshua2/open-problems/blob/77b36ce81a2a18c839f12d99ec02aef4bc691a0c/CERTIFIED_LOWER_BOUNDS.md#L5600",
+        "HEG3D/sc_7_P_7_0_2,73/700,73/100,0.104285714286,0.73,7,HEG3D-SC7-POLARIZED-ROTATED-RANK1-SCHUR,ready; fixed7+0 independent all-momentum full continuum weighted rotated Schur,Actual SC7 rs1/2 fixed polarized rotated rank-one full continuum Schur lower,8222,6,676e85060e2bbeb623c807d42dc66f6c01350c61,https://github.com/jjoshua2/open-problems/blob/77b36ce81a2a18c839f12d99ec02aef4bc691a0c/CERTIFIED_LOWER_BOUNDS.md#L8222",
+        "HEG3D/sc_7_P_7_0_5,-82787/1000000,-579509/1000000,-0.082787,-0.579509,7,HEG3D-SC-OPT-CHARGE,ready; exact optimized positive mixture,Dec 24: direct finite-cell optimization of radial charge weights,1802,3,676e85060e2bbeb623c807d42dc66f6c01350c61,https://github.com/jjoshua2/open-problems/blob/77b36ce81a2a18c839f12d99ec02aef4bc691a0c/CERTIFIED_LOWER_BOUNDS.md#L1802"
+      ]
+    },
+    {
+      "path": "CERTIFIED_FINITE_VARIATIONAL_UPPERS.md",
+      "sha": "97a9df0600a15ebcf785b38221cccccc6270a8ba",
+      "lines": [
+        "| HEG3D/sc_7_P_7_0_1 historical | 8753433997/7812500000 Ha/e (outward) | 61274037979/7812500000 Ha total (outward) | Explicit polarized SC7 P Gamma zero-momentum C14 CID plus 64 selected cubic-reference-character triple orbits, exact integer q and signed pair contractions; same rs1-selected support, separate coefficient retune at rs1. First dedicated exact finite U, strict vs independently evaluated HF 1.131261916704. | Nominal VMC 1.1203575 Ha/e stronger; no record. | [Independent exact audit](research/certified-HEG3D-SC7-CID-triple-density-transfer/independent/INDEPENDENT_AUDIT.md) |",
+        "| HEG3D/sc_7_P_7_0_2 historical | 111039644167/1000000000000 Ha/e (outward) | 777277509169/1000000000000 Ha total (outward) | Explicit polarized SC7 P Gamma zero-momentum C14 CID plus 64 selected cubic-reference-character triple orbits, exact integer q and signed pair contractions; same rs1-selected support, separate coefficient retune at rs2. First dedicated exact finite U, strict vs independently evaluated HF .120796391993. | Nominal VMC .110850 Ha/e stronger; historical numerical cut9 FCI .110958650 also stronger; no record. | [Independent exact audit](research/certified-HEG3D-SC7-CID-triple-density-transfer/independent/INDEPENDENT_AUDIT.md) |",
+        "| HEG3D/sc_7_P_7_0_1 | 1.120389782596 Ha/e | 7.842728478172 Ha total | Explicit 8428 determinant signed polarized rank4 CI continuum Rayleigh | Strict active U gain; same fixed 7+0, material pass, nominal stronger; no record | [Independent FULL PASS](research/certified-HEG3D-SC7-polarized-rank4-orbit-transfer/independent/README.md) |",
+        "| HEG3D/sc_7_P_7_0_2 | .110897821348 Ha/e | .776284749436 Ha total | Explicit same fixed-support 8428 determinant signed polarized rank4 CI continuum Rayleigh | Strict active U gain; heldout rs2 coefficient refit, material pass, nominal stronger; no record | [Independent FULL PASS](research/certified-HEG3D-SC7-polarized-rank4-orbit-transfer/independent/README.md) |"
+      ]
+    }
+  ]
+}

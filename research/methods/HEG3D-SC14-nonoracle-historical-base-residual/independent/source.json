@@ -1,0 +1,62 @@
+[
+  {
+    "id": "sc_14_P_7_7_0.2",
+    "pin": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+    "live": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+    "equal": true,
+    "model": "HEG3D",
+    "lattice": "sc",
+    "n": 14,
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.2,
+      "twist": "Gamma"
+    }
+  },
+  {
+    "id": "sc_14_P_7_7_0.3",
+    "pin": "3b9f96d7bfb15d0ae89cacbdab8ee874536213da",
+    "live": "3b9f96d7bfb15d0ae89cacbdab8ee874536213da",
+    "equal": true,
+    "model": "HEG3D",
+    "lattice": "sc",
+    "n": 14,
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.3,
+      "twist": "Gamma"
+    }
+  },
+  {
+    "id": "sc_14_P_7_7_0.4",
+    "pin": "9ac604a4d7cb4289ec2d7ffe29528913beb2092d",
+    "live": "9ac604a4d7cb4289ec2d7ffe29528913beb2092d",
+    "equal": true,
+    "model": "HEG3D",
+    "lattice": "sc",
+    "n": 14,
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.4,
+      "twist": "Gamma"
+    }
+  },
+  {
+    "id": "sc_14_P_7_7_0.6",
+    "pin": "08a58723325adeec67d3bf44093a9ee07e471318",
+    "live": "08a58723325adeec67d3bf44093a9ee07e471318",
+    "equal": true,
+    "model": "HEG3D",
+    "lattice": "sc",
+    "n": 14,
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.6,
+      "twist": "Gamma"
+    }
+  }
+]

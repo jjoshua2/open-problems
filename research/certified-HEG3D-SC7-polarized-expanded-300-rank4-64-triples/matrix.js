@@ -1,0 +1,9 @@
+function matr(x,full=false){
+let {orbits,k}=x,D=orbits.length,Q=(a,b)=>k[a].reduce((s,v,i)=>s+(v-k[b][i])**2,0),kn=k.map(a=>a.reduce((s,v)=>s+v*v,0)),W=orbits.map(o=>o.length),T=orbits.map(o=>o[0].a.reduce((s,i)=>s+kn[i],0)*o.length),M=Array.from({length:D},()=>Array.from({length:D},()=>new Map)),bits=orbits.map(o=>o.map(d=>({...d,b:d.a.reduce((s,i)=>s|(1n<<BigInt(i)),0n)})));
+let tested=0,connected=0;
+function entry(a,b){tested++;let X=a.b^b.b,count=0;for(let v=X;v&&count<5;v&=v-1n)count++;if(count===0){let d=new Map;for(let i=0;i<a.a.length;i++)for(let j=i+1;j<a.a.length;j++){let m=Q(a.a[i],a.a[j]);d.set(m,(d.get(m)||0)-1);}return d;}if(count!==4)return null;let rem=a.a.filter(i=>!(b.b&(1n<<BigInt(i)))),add=b.a.filter(i=>!(a.b&(1n<<BigInt(i))));if(rem.length!==2||add.length!==2)throw Error('diff');let [i,j]=rem,[u,v]=add,p=Q(u,i),r=Q(u,j);if(p===r)return null;
+if(k[i].some((z,t)=>z+k[j][t]!==k[u][t]+k[v][t]))throw Error('mom');let s=a.a.slice(),sg=1;for(let z of [i,j]){let q=s.indexOf(z);if(q<0)throw Error();sg*=q%2?-1:1;s.splice(q,1);}for(let z of [v,u]){let q=s.filter(i=>i<z).length;sg*=q%2?-1:1;s.splice(q,0,z);}if(String(s)!==String(b.a))throw Error('CAR');connected++;return new Map([[p,sg],[r,-sg]]);
+}
+for(let i=0;i<D;i++)for(let j=0;j<D;j++){let R=M[i][j];for(let a of full?bits[i]:bits[i].slice(0,1))for(let b of bits[j]){let d=entry(a,b);if(d)for(let [m,z]of d)R.set(m,(R.get(m)||0)+z*a.sg*b.sg*(full?1:W[i]));}for(let [m,z]of R)if(!z)R.delete(m);}
+for(let i=0;i<D;i++)for(let j=0;j<D;j++)if([...M[i][j]].some(([m,z])=>M[j][i].get(m)!==z)||M[i][j].size!==M[j][i].size)throw Error('matrix symmetry');return {W,T,M:M.map(r=>r.map(x=>Object.fromEntries([...x].sort((a,b)=>a[0]-b[0])))),tested,connected};
+}
