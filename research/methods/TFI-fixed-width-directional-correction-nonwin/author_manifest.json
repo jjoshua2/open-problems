@@ -1,0 +1,15 @@
+{
+  "author": "molecule_rdm",
+  "title": "Fixed-width vertical missing-column NN correction nonwin",
+  "files": {
+    "modified-exact.js": "8e1bf51bf56a6cfd5627f57803f46035c1aee0b3",
+    "fixed-ratios.json": "f838d2c1eac016da17dac0ae6c81f079e46e83bd",
+    "eligibility.js": "2012642edb81887f407c55d6a45cc38da7ab1b9e",
+    "calibration.json": "505a834b6109ddc57be9e8105467339cfe3b18d1",
+    "literal-L4.json": "3859c058f8957784276916741d144a1b78d2e5d5",
+    "mc-control.js": "7b68443aba5d26568d75ac81befea51e32e31bdb",
+    "mc-control.json": "95e01073aa5c314fc6eb825466e8fadcd25011c3",
+    "geometry.json": "7a1e339c84a97fdfa06c940732ee7167b5cbe8ba",
+    "README.md": "681e2b19c0a98ac9031ff0c6b2dfc2bfc0652fcd"
+  }
+}
