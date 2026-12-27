@@ -59,3 +59,7 @@ research_cpu motion/three.py --rep 2 --per 1024
 ~~~
 
 Preselect both full gains and both gains over the scalar control. Require positive full gains by three chain and block errors to call independent confirmation. Report both twist signs, step, time and start warnings. Keep this repeat separate. The earlier X5-based indirect estimates and the new signed repeat share X5. Do not add them as independent. The original HMC files predate the explicit bridge digest in the cache key. Use a fresh export for replay.
+
+### Additional joint error calculation
+
+The HMC runs are known. During A2 sampling, fix a post-hoc sensitivity analysis using only X3–5 and A0–2. Within each matching repeat and twist, compare the complete A bank with the complete X bank minus the signed bridge gain. Estimate their difference and a 4:1 weighted energy (X minus gain to A, by bank length). No tuning of weights. Delete the very same chain from the signed ratio and the two-state comparison, using saved per-chain sums and re-solved bridge deletions. Report conventional and bounded, HMC and MALA separately, equal job averages, and a triangle bound on the reported block errors. Keep this out of the primary decision and separate from all previous indirect estimates. All numerical gains remain conditional on the fit.
