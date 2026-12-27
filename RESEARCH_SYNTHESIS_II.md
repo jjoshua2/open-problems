@@ -129,3 +129,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## Sparse positive weighted residual repairs rescue failing signed continuum Schur comparisons (December 27)
 
 [Independent FULL PASS](research/certified-SC14-rs2-M4-conditional-weighted-momentum-exclusion/README.md): actual M4 SC14 rs2, odd311/300/221/210 signed unweighted Gersh failures, exact positive diagonal row weighting with just4/45/11/349 coordinate updates solves, complete 43 reps/6645 margins and literal alternate CAR independent. High even requires R6 rather than R4, omitted tail remains rigorous. Conditional S≥4 separation at odd≥5/even≥28 only, not global spin tightening. Primary and each bounded radius extension prereg separately; low momentum resource nonwins retained, transferable sparse repair across Holstein/Heisenberg/fermionic signed Schur without assuming physical sign positivity.
+
+## HH O32 fixed conditional coherent isometry paired CI continuation (December 27)
+
+[Independent FULL PASS](research/certified-HH-O32-SCF-65CI-matched-nonwin/independent/INDEPENDENT_AUDIT.md): joint A/Slater optimization negligible .00195 t improvement; fixed65 determinant CI yields strict new upper−59.071617119300, true gain≥.027307046383 total, below .05 gate. Nonlocal CI improvement .02535 vs matched local .00468 (~5.41×), equal support size, no general timing/physical ground covariance inference. Exact untruncated coherent isometry and Wick/CAR contraction; nominal DMRG still1.02438 stronger.

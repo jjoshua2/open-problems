@@ -1247,3 +1247,11 @@ Actual neutral all-electron N, fixed5+2 and4+3. Predeclared 14 orbital dictionar
 |---|---:|---:|---|
 | Atom/N_q0_s1_none | −54.482499613488 Ha | −54.482499613488 | Exact S3/2 projected and spin-lowered angular/virtual CI |
 | Atom/N_q0_s3_none | −54.482499613488 Ha | −54.482499613488 | Exact S3/2 projected angular/virtual CI |
+
+## HH O32 fixed-budget joint SCF and 65-determinant correlated coherent-isometry upper (December 27)
+
+Actual HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.524404, prior exact dense conditional coherent Slater U−59.044310072912. Same fixed25 SCF steps local/frozen transfer/refit, free/staggered seeds; best exact nonlocal ref−59.046262492111. Fixed 65 electronic determinants (reference+64 opposite-spin doubles) in exact normalized coherent isometry, sparse residual rank selection, matched local control. Independently all6 exact SCF,186 exponential factors,1024 orbital squared intervals and occupied/virtual exact orthogonality, 4290 exact CI triangles,10 endpoints,128 unique double excitations, both65536 candidate scores. Best exact full oscillator U−59.071617119300, true gain≥.027307046383 total t (.05 prereg NONWIN); matched local U−58.922569055392, additional gains ≥.025354627185/.004683487382 (~5.41×) vs respective refs. Nominal DMRG−60.096 stronger by1.024382880700. No cap growth, no actual physical lower, ground-state identity or phase. [Independent FULL PASS](research/certified-HH-O32-SCF-65CI-matched-nonwin/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.524404 | -590716171193/320000000000 t/site | -590716171193/10000000000 | Exact 65 electronic determinant coherent-isometry trial |

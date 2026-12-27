@@ -1,0 +1,20 @@
+function auditCI(orb,Aint,states,controls){
+const L=32,S=10n**6n,gd=10n**12n,g=524404424085n,U=25n,F=10n**40n,T=10n**12n,abs=x=>x<0n?-x:x,fd=(a,b)=>a/b-(a<0n&&a%b?1n:0n),cd=(a,b)=>-fd(-a,b),dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0n),zero=[0n,0n],add=(a,b)=>[a[0]+b[0],a[1]+b[1]],neg=a=>[-a[1],-a[0]],sub=(a,b)=>add(a,neg(b)),mat=(n,m,f)=>Array.from({length:n},(_,i)=>Array.from({length:m},(_,j)=>f(i,j))),isqrt=x=>{if(x<2n)return x;let a=1n<<BigInt(Math.ceil(x.toString(2).length/2));while(true){let b=(a+x/a)/2n;if(b>=a)return a;a=b}},rat=(a,b)=>[fd(a*F,b),cd(a*F,b)];
+let V=orb.V.map(r=>r.map(BigInt)),norm=V.map(v=>dot(v,v));for(let i=0;i<L;i++)for(let j=0;j<L;j++)if(dot(V[i],V[j])!==(i===j?BigInt(orb.norm[i]):0n))throw Error("ortho");
+function radical(a,b,d){if(d<=0n||b<=0n)throw Error("radical");let z=isqrt((abs(a)*F)**2n/(b*b*d)),eq=z*z*b*b*d===a*a*F*F;return a<0n?[-z-(eq?0n:1n),-z]:[z,z+(eq?0n:1n)]}
+let X=Aint.map(r=>r.map(BigInt)),MD=2n*S*S*gd,M=mat(L,L,(i,j)=>gd*X.reduce((a,r)=>a+r[i]*r[j],0n)-2n*g*S*(X[i][j]+X[j][i])),WD=1000n*MD,W=mat(L,L,(i,j)=>2000n*M[i][j]+(i===j?U*MD:0n)),hdiag=M.map((r,i)=>r[i]-2n*r.reduce((a,b)=>a+b,0n)),constant=add(rat(M.flat().reduce((a,b)=>a+b,0n),MD),rat(-64n*g*g,gd*gd));
+function ex(a,b){if(a<0n||a>2n*b)throw Error("exp range");let k=60n,fac=1n;for(let i=1n;i<=k;i++)fac*=i;let den=fac*b**k,sum=0n,ap=1n,f=1n;for(let i=0n;i<=k;i++){sum+=ap*(fac/f)*b**(k-i);ap*=a;f*=i+1n}let rn=ap*(k+2n)*b,rd=f*b**(k+1n)*((k+2n)*b-a);return[fd(F*den*rd,sum*rd+rn*den),cd(F*den,sum)]}
+let K=Array.from({length:L-1},(_,i)=>neg(ex(X.reduce((z,r)=>z+(r[i]-r[i+1])**2n,0n),2n*S*S))),dens=new Map,wd=new Map,one=new Map,two=new Map;
+function denskey(a,b){a%=32;b%=32;let key=Math.min(a,b)*32+Math.max(a,b);if(!dens.has(key))dens.set(key,V[a].map((x,i)=>x*V[b][i]));return key}
+function h(a,b){if((a>>5)!==(b>>5))return zero;let key=denskey(a,b);if(!one.has(key)){a%=32;b%=32;let z=dot(dens.get(key),hdiag)*F,lo=z,hi=z;for(let j=0;j<L-1;j++){let s=(V[a][j]*V[b][j+1]+V[a][j+1]*V[b][j])*MD;lo+=s*K[j][s>=0n?0:1];hi+=s*K[j][s>=0n?1:0]}let d=norm[a]*norm[b];one.set(key,[radical(lo,MD*F,d)[0],radical(hi,MD*F,d)[1]])}return one.get(key)}
+function I(a,b,c,d){if((a>>5)!==(b>>5)||(c>>5)!==(d>>5))return zero;let j=denskey(a,b),k=denskey(c,d);if(j>k)[j,k]=[k,j];let key=j*1024+k;if(!two.has(key)){if(!wd.has(j)){let v=dens.get(j);wd.set(j,W.map(r=>dot(r,v)))}let v=dot(wd.get(j),dens.get(k)),den=norm[a%32]*norm[b%32]*norm[c%32]*norm[d%32];two.set(key,radical(v,WD,den))}return two.get(key)}
+let J=(a,b,c,d)=>sub(I(a,c,b,d),I(a,d,b,c)),mask=o=>o.reduce((a,b)=>a|(1n<<BigInt(b)),0n),pc=x=>{let n=0;while(x){x&=x-1n;n++}return n};
+function sign(from,rem,create,target){let w=mask(from),s=1;for(let n of [...rem,...create]){let bit=1n<<BigInt(n);if(pc(w&(bit-1n))%2)s=-s;w^=bit}if(w!==mask(target))throw Error("CAR mask");return s}
+let words=states.map(x=>x.occ);for(let o of words)if(o.length!==32||o.filter(x=>x<32).length!==16||o.some((x,i)=>x<0||x>=64||(i&&x<=o[i-1])))throw Error("word");if(new Set(words.map(o=>mask(o))).size!==words.length)throw Error("duplicate");
+let ranks=[0,0,0,0,0],H=words.map((a,i)=>words.slice(0,i+1).map(b=>{let p=a.filter(x=>!b.includes(x)),r=b.filter(x=>!a.includes(x)),c=a.filter(x=>b.includes(x)),n=p.length; ranks[n]++;if(n>2)return zero;let v=zero;if(n===0){v=constant;for(let p of a)v=add(v,h(p,p));for(let j=0;j<a.length;j++)for(let k=0;k<j;k++)v=add(v,J(a[k],a[j],a[k],a[j]));return v}
+if(n===1){v=h(p[0],r[0]);for(let k of c)v=add(v,J(p[0],k,r[0],k))}
+else v=J(p[0],p[1],r[0],r[1]);return sign(b,r,p.slice().reverse(),a)>0?v:neg(v)}));
+let out=controls.map(c=>{let q=c.q.map(BigInt),n=q.reduce((s,x)=>s+x*x,0n),lo=0n,hi=0n;for(let i=0;i<q.length;i++)for(let j=0;j<=i;j++){let z=q[i]*q[j]*(i===j?1n:2n),a=H[i][j];lo+=z*a[z>=0n?0:1];hi+=z*a[z>=0n?1:0]}return{k:c.k,norm:String(n),interval:[String(fd(lo*T,F*n)),String(cd(hi*T,F*n))]}});
+return{out,ranks,one:one.size,two:two.size,dens:dens.size,H:H.map(r=>r.map(a=>a.map(String))),F:String(F)}
+}
+module.exports=auditCI;
