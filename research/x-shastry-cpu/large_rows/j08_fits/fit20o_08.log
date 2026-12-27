@@ -1,0 +1,2 @@
+sso-20x20-0.8 400 sites 808 parameters {'init': 'neel', 'sym': '1', 'steps': '400', 'S': '2000', 'seed': '1'}
+  step 10: E/N -0.32328  var/N 0.1328  acc 0.147  567 s

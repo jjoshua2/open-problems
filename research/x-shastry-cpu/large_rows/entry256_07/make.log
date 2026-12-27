@@ -1,0 +1,4 @@
+init 0
+ss-16x16-0.7 JAX against C++ batch: 2.94903657049872e-10 phase 0.0
+chain of 200 exchanges: median, largest difference 1.3412915222943411e-09 3.142740254702403e-06 sign differences 0
+exit 0 peak_rss_kb 1216920

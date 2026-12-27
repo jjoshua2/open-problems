@@ -1,0 +1,8 @@
+ss-16x16-0.8 256 sites 520 parameters {'init': 'neel', 'sym': '1', 'steps': '400', 'S': '2000', 'seed': '1'}
+  step 10: E/N -0.35331  var/N 0.1079  acc 0.146  179 s
+  step 20: E/N -0.41278  var/N 0.0480  acc 0.144  331 s
+  step 30: E/N -0.43102  var/N 0.0317  acc 0.143  469 s
+  step 40: E/N -0.43600  var/N 0.0351  acc 0.144  608 s
+  step 50: E/N -0.43726  var/N 0.0262  acc 0.143  751 s
+  step 60: E/N -0.43779  var/N 0.0308  acc 0.144  970 s
+  step 70: E/N -0.43807  var/N 0.0286  acc 0.143  1640 s

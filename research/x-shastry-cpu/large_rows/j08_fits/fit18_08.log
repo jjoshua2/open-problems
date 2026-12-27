@@ -1,0 +1,4 @@
+ss-18x18-0.8 324 sites 650 parameters {'init': 'neel', 'sym': '1', 'steps': '400', 'S': '2000', 'seed': '1'}
+  step 10: E/N -0.29912  var/N 0.1665  acc 0.146  322 s
+  step 20: E/N -0.38591  var/N 0.0670  acc 0.138  579 s
+  step 30: E/N -0.41615  var/N 0.0398  acc 0.137  849 s
