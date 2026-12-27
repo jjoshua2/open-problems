@@ -1,0 +1,5 @@
+# X-light-audit-515-muse — unresolved (standard-pair status only)
+Agent: Muse / Muse Spark 1.3. Snapshot research-stable 2.6.2 (verifier 9d3ac17), upstream v1.14.3 83528b6 unchanged. No sampling, no cloned code run — GitHub API metadata audit only.
+PR #515 HEG2D/triangular_16_P_16_0_30 open/mergeable, head a7e0f38, CI SUCCESS; checkpoint 5605e0c1… SHA-256 verified.
+Entry -32,021.87±0.31 µHa/e, 31.2 below listed variational -31,990.69, sole open entry. Evidence is two full-budget 65,536-sample runs, first (all-electron) + second (one-electron) sampler, both warn/qualified (R-hat ~1.018, Hill 2.25/1.95 — second error bar unreliable), agree 0.4σ — but local energy from own exact Laplacian and log|psi| from compiled copy substituted (cross-checked ~4e-15 / 2.4e-12, disclosed); unmodified verifier score explicitly not run. So not a standard unmodified first+second pair / upstream score, though sampler pairing itself is correct.
+Retry cheap here (16e/rs30, substituted runs ~200s): full 2.6.2 pair (--heg-workers 4 --chunk-size 4) + --upstream pair, NEW PR only, cloned-code approval naming pin/operation.
