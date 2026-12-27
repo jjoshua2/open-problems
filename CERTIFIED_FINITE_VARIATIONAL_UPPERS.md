@@ -574,4 +574,10 @@ Actual H₂ R=7/5 continuum opposite1+1, fixed nuclei +1/R. Heldout same HeH gre
 
 | Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
 |---|---:|---:|---|---|---|
-| HEG3D/sc_14_P_7_7_0.1 | 149665048486109/1400000000000 Ha/e | 149665048486109/100000000000 Ha total | Explicit 4245 determinant integer signed Rayleigh, whole target-orbit residual selection | Strict nonmaterial U gain; both material gates fail; CCSDT nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-orbit-folded-residual-CI/independent/README.md) |
+| HEG3D/sc_14_P_7_7_0.1 historical | 149665048486109/1400000000000 Ha/e | 149665048486109/100000000000 Ha total | Explicit 4245 determinant integer signed Rayleigh, whole target-orbit residual selection | Strict nonmaterial U gain; both material gates fail; CCSDT nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-orbit-folded-residual-CI/independent/README.md) |
+
+## SC14 rs.1 complete K≤8 orbital-sphere continuum CID upper
+
+| Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
+|---|---:|---:|---|---|---|
+| HEG3D/sc_14_P_7_7_0.1 | 213806310890091/2000000000000 Ha/e | 1496644176230637/1000000000000 Ha total | Exact 3681 determinant complete sphere signed continuum Rayleigh | Strict material by absolute .005 gate; alternate20% misses; CCSDT stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-complete-K8-CID-upper/independent/README.md) |

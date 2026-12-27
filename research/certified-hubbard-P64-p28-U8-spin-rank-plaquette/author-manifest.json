@@ -1,0 +1,37 @@
+{
+  "title": "Actual doped repulsive Hubbard spin rank tangent",
+  "commit": "9f2df1cd6e219279aeadaa28b8bb8bc446dba052",
+  "tree": "a8fe3ade923fdb331b8660a88450bf8f84b33715",
+  "files": [
+    {
+      "path": "research/certified-hubbard-P64-p28-U8-spin-rank-plaquette/README.md",
+      "sha": "1cbb0c26dca039ae13135f8023dbb7048b3a91da",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-hubbard-P64-p28-U8-spin-rank-plaquette/checker.js",
+      "sha": "186b035c1c2f6c8c7bea66bf19e09691e0f0ccff",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-hubbard-P64-p28-U8-spin-rank-plaquette/rows.json",
+      "sha": "8d52d7cdd18f1e99c1e0ff622457cc5c60ca920b",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "research/certified-hubbard-P64-p28-U8-spin-rank-plaquette/source.json",
+      "sha": "6c01653f7f41b981992273d81bfed37d7b95a598",
+      "mode": "100644",
+      "type": "blob"
+    }
+  ],
+  "shas": {
+    "README.md": "1cbb0c26dca039ae13135f8023dbb7048b3a91da",
+    "checker.js": "186b035c1c2f6c8c7bea66bf19e09691e0f0ccff",
+    "rows.json": "8d52d7cdd18f1e99c1e0ff622457cc5c60ca920b",
+    "source.json": "6c01653f7f41b981992273d81bfed37d7b95a598"
+  }
+}
