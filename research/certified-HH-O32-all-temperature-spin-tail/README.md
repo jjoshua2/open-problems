@@ -1,0 +1,3 @@
+# Actual finite HH O32 all-temperature spin-tail certificates
+
+[Author](author/README.md), [independent FULL PASS](independent/README.md). Actual two O32 fixed16+16 spinful full oscillator cases U1,ω5,g literal3.16227766017/4,t1. Retain complete displaced oscillator trace and uniform ladder cold; Peierls/Jensen fixed-spin multiplicity hot. Combined split bounds all T>0: S≥13 ≤.003281108481/.000473214177 and S≥14 ≤.000000489503/.000000082730 moderate/strong. Other threshold and all controls archived. Two hot m16 predecessor nonwins at .27/.42 are fixed precision artifact (author upper1 valid; peer higher precision already ≤.1), not optimal analytic threshold or actual physical transition. No actual monotonicity, phase/TDL or energy claim.

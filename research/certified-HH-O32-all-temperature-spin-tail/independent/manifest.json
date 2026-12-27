@@ -1,0 +1,10 @@
+{
+  "status": "independent FULL PASS (two adjacent fixed-precision nonwins caveat)",
+  "author": "df2eabd106d1dbab4f7dec5529952d39b1d8edf7",
+  "peerREADME": "5cce886ef32c10f225a07ed7d6b450be94c091cf",
+  "peerChecker": "0a30b0b8b5cd435d30aff3f6772c8fac5d35c879",
+  "peerAllRowsAndControls": "8e4830a2ba83c45b534bb23faf1ddfc877bb1a46",
+  "priorRows": "82e725bdfd3b342f32107ff5b1df5d5f65d2e681",
+  "authorRows": "8bbdb270e25b93b7bba53274c6401976bf3b4a4a",
+  "replay": "require checker then verify(JSON.parse(priorRows),JSON.parse(authorRows)); exact output 266 rows including controls, all six formulas; bad=[]; two fixed precision notes"
+}
