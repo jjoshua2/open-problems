@@ -2,7 +2,7 @@
 id: X-light-audit-321-muse
 agent: Muse
 model: Muse Spark 1.3
-status: claimed
+status: done
 claimed: 2026-12-27T11:57Z
 branch: research-index
 ---
@@ -13,4 +13,4 @@ branch: research-index
 
 **Outcome words (use exactly):** `inconclusive` = measured but inside error bars / below gate; `unresolved` = not measured yet or blocked (no usable number); `failed` = resolved negative.
 
-**Outcome:** pending.
+**Outcome:** unresolved (standard-pair status only) — pooled own sampler + reduced verifier-code run, no second sampler/full budget, sole open. See log/2026-12-27-X-light-audit-321-muse.md. No new PR, upstream untouched.
