@@ -1,0 +1,7 @@
+"""confirm.py BASE TAG LAM.npy SIGN: energy of the samples in $OUT/TAG, and the paired change when SIGN * LAM is added, by reweighting. SIGN -1 on directly sampled dressed states gives back the bare one."""
+import glob; from ext import *
+base, tag, fn, sg = sys.argv[1:5]; OUT = os.environ.get("OUT", "/home/claude/n10/big"); lat, st, _ = load(base); g = geom(lat); xs = spec(lat); K1 = len(g["names"]); lam = float(sg) * np.load(fn)[None]; fs = sorted(glob.glob(f"{OUT}/{tag}/[0-9]*.npz"), key=lambda f: int(os.path.basename(f)[:-4])); es, el, lw = [], [], []
+for f in fs:
+    d = np.load(f); cf, rt = d["conf"], d["rt"]; p = hopptr(lat, cf); O2, _, J = xcall(lat, xs, cf, rt, lam[:, K1:], p); J = J + hopj(lat, g, st.U, cf, lam[:, :K1], p); hv = hopterms(lat, cf, rt); es.append(d["e"]); el.append(st.U * (cf == 3).sum(1) + np.add.reduceat(hv * np.exp(J[:, 0].astype(float)), p[:-1])); lw.append(2 * (d["O"] @ lam[0, :K1] + O2 @ lam[0, K1:]))
+e, el, lw = map(np.concatenate, (es, el, lw)); L = lat.L; ch = np.tile(np.arange(64), len(e) // 64); w = np.exp(lw - lw.mean()); w /= w.mean(); E1 = (w * el).mean(); cm = lambda v: np.array([v[ch == c].mean() for c in range(64)]); se = lambda v: v.std(ddof=1) / 8
+r = cm(w * (el - E1) - (e - e.mean())); print("%s %d samples: E/site %.5f (%.5f)  var/L %.4f; with factor x %s: %.5f (%.5f), change %.2f (%.2f) e-5, overlap %.3f" % (tag, len(e), e.mean() / L, se(cm(e)) / L, e.var() / L, sg, E1 / L, se(cm(w * (el - E1))) / L, 1e5 * (E1 - e.mean()) / L, 1e5 * se(r) / L, 1 / (w ** 2).mean()))

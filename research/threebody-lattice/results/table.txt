@@ -1,0 +1,35 @@
+res/4x4_5_A1_U8_v3.jsonl
+  J              left 0.17657 t (1.01% of E)  removes, % of that: HEG 0.00  HSS 1.15  E 1.94  M 7.41  Q 1.29  E+M+Q 7.64
+  J+DH           left 0.17358 t (0.99% of E)  removes, % of that: E 1.50  M 6.09  Q 1.17
+  J+BF1          left 0.03290 t (0.19% of E)  removes, % of that: HEG 0.00  HSS 0.10  E 0.35  M 1.25  Q 0.16  E+M+Q 1.29
+  J+DH+BF1       left 0.03282 t (0.19% of E)  removes, % of that: E 0.26  M 1.12  Q 0.17
+  J+DH+BF1+BF2   left 0.02834 t (0.16% of E)  removes, % of that: E 1.06  M 0.80  Q 0.36
+res/4x4_6_A1_U8_v3.jsonl
+  J              left 0.48890 t (3.28% of E)  removes, % of that: HEG 0.01  HSS 0.30  E 1.72  M 6.41  Q 1.73  E+M+Q 6.98
+  J+DH           left 0.47179 t (3.16% of E)  removes, % of that: E 0.97  M 3.62  Q 1.29
+  J+BF1          left 0.09998 t (0.67% of E)  removes, % of that: HEG 0.00  HSS 0.85  E 1.36  M 2.35  Q 0.26  E+M+Q 2.65
+  J+DH+BF1       left 0.09942 t (0.67% of E)  removes, % of that: E 1.15  M 2.03  Q 0.31
+res/r10_4_B1_U4_v3.jsonl
+  J              left 0.11237 t (1.14% of E)  removes, % of that: HEG 0.09  HSS 0.17  E 2.45  M 4.54  Q 1.20  E+M+Q 5.62
+  J+DH           left 0.10739 t (1.09% of E)  removes, % of that: E 1.93  M 3.09  Q 1.46
+  J+BF1          left 0.01192 t (0.12% of E)  removes, % of that: HEG 0.31  HSS 0.11  E 2.66  M 11.47  Q 5.27  E+M+Q 15.30
+  J+DH+BF1       left 0.01095 t (0.11% of E)  removes, % of that: E 3.89  M 4.68  Q 4.35
+  J+DH+BF1+BF2   left 0.00713 t (0.07% of E)  removes, % of that: E 1.89  M 6.13  Q 3.26
+res/r10_4_B1_U8_v3.jsonl
+  J              left 0.25061 t (3.09% of E)  removes, % of that: HEG 0.05  HSS 0.28  E 1.48  M 4.51  Q 0.65  E+M+Q 4.73
+  J+DH           left 0.23841 t (2.94% of E)  removes, % of that: E 0.92  M 2.34  Q 0.37
+  J+BF1          left 0.03496 t (0.43% of E)  removes, % of that: HEG 0.00  HSS 0.16  E 1.84  M 6.64  Q 3.09  E+M+Q 9.14
+  J+DH+BF1       left 0.03361 t (0.41% of E)  removes, % of that: E 2.50  M 5.18  Q 2.53
+  J+DH+BF1+BF2   left 0.02360 t (0.29% of E)  removes, % of that: E 2.24  M 2.36  Q 3.59
+res/r10_5_A1_U8_v3.jsonl
+  J              left 0.39933 t (7.82% of E)  removes, % of that: HEG 0.00  HSS 2.31  E 6.00  M 18.16  Q 4.31  E+M+Q 18.31
+  J+DH           left 0.36602 t (7.17% of E)  removes, % of that: E 5.90  M 13.28  Q 4.75
+  J+BF1          left 0.09545 t (1.87% of E)  removes, % of that: HEG 0.00  HSS 0.76  E 0.99  M 6.97  Q 0.63  E+M+Q 7.21
+  J+DH+BF1       left 0.09441 t (1.85% of E)  removes, % of that: E 1.15  M 6.41  Q 0.57
+  J+DH+BF1+BF2   left 0.08609 t (1.69% of E)  removes, % of that: E 3.18  M 6.30  Q 0.29
+res/r18_5_A1_U8_v3.jsonl
+  J              left 0.30900 t (1.64% of E)  removes, % of that: HEG 0.42  HSS 0.03  E 4.90  M 2.11  Q 1.64  E+M+Q 6.18
+  J+DH           left 0.30542 t (1.63% of E)  removes, % of that: E 4.00  M 1.12  Q 2.10
+  J+BF1          left 0.11027 t (0.59% of E)  removes, % of that: HEG 0.01  HSS 0.63  E 0.76  M 1.88  Q 1.00  E+M+Q 2.60
+  J+DH+BF1       left 0.11012 t (0.59% of E)  removes, % of that: E 0.77  M 1.83  Q 0.97
+  J+DH+BF1+BF2   left 0.08282 t (0.44% of E)  removes, % of that: E 3.53  M 3.22  Q 2.59
