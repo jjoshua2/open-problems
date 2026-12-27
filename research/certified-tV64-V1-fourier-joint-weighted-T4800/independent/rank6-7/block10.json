@@ -1,0 +1,27 @@
+{
+  "witness": "463d967680ffa67c7abca8431084fe63de027c8d",
+  "gauge": "df31522099a3e4a0c154bc98594c8c3579a3f0a7",
+  "i": 10,
+  "n": 7,
+  "chars": {
+    "x": -1,
+    "y": -1,
+    "s": -1
+  },
+  "p": {
+    "pass": true,
+    "n": 1435,
+    "entries": 1030330,
+    "maxH": 54232,
+    "maxL": 65535,
+    "marginNum": "1807723238508329321889792",
+    "marginDen": "18889465931478580854784",
+    "marginApprox": 95.70007140836242
+  },
+  "dim": 1435,
+  "rank": 0,
+  "orbitWords": 11440,
+  "symChecks": 1187472,
+  "links": 387160,
+  "method": "literal sequential CAR, explicit signed group projection, exact split limbs"
+}

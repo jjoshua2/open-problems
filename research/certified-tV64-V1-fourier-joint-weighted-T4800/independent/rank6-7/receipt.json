@@ -1,0 +1,230 @@
+{
+  "gauge": "df31522099a3e4a0c154bc98594c8c3579a3f0a7",
+  "map": "f47e6b2a7787d471524ec5b24d3233b090769933",
+  "author": "99f0f6ef9c67b932400ef591d771109818464ead",
+  "source": "2919bbe903a11aeb476472fb01b064872364beb3",
+  "cut": -4442452,
+  "scale": 262144,
+  "rows": [
+    {
+      "receipt": "2b6158a2b278861b35a72f5910176c63bc788acd",
+      "witness": "5d91c8e2c03010a029389c3293dc5e26a66be5ab",
+      "gauge": "df31522099a3e4a0c154bc98594c8c3579a3f0a7",
+      "i": 5,
+      "n": 6,
+      "chars": {
+        "x": -1,
+        "y": -1,
+        "s": -1
+      },
+      "p": {
+        "pass": true,
+        "n": 992,
+        "entries": 492528,
+        "maxH": 55232,
+        "maxL": 65535,
+        "marginNum": "1829997919059597064142848",
+        "marginDen": "18889465931478580854784",
+        "marginApprox": 96.87928317814294
+      },
+      "dim": 992,
+      "rank": 0,
+      "orbitWords": 8008,
+      "symChecks": 792792,
+      "links": 249192,
+      "method": "literal sequential CAR, explicit signed group projection, exact split limbs"
+    },
+    {
+      "receipt": "4d114d5f2eef03c9004ce264f782bc42b61fc421",
+      "witness": "8e11537aa7a1f1fe82936319fe98870caf5d8ff2",
+      "gauge": "df31522099a3e4a0c154bc98594c8c3579a3f0a7",
+      "i": 6,
+      "n": 6,
+      "chars": {
+        "x": -1,
+        "y": -1,
+        "s": 1
+      },
+      "p": {
+        "pass": true,
+        "n": 1024,
+        "entries": 524800,
+        "maxH": 55232,
+        "maxL": 65535,
+        "marginNum": "1830592571291361827880960",
+        "marginDen": "18889465931478580854784",
+        "marginApprox": 96.91076380517188
+      },
+      "dim": 1024,
+      "rank": 0,
+      "orbitWords": 8008,
+      "symChecks": 792792,
+      "links": 257512,
+      "method": "literal sequential CAR, explicit signed group projection, exact split limbs"
+    },
+    {
+      "receipt": "2abdf5ebfb18800d9218ada4c21fbc441daa6c7b",
+      "witness": "d0d8451f58c89faba1e117bba9b4f9e474e62fdf",
+      "gauge": "df31522099a3e4a0c154bc98594c8c3579a3f0a7",
+      "i": 8,
+      "n": 6,
+      "chars": {
+        "x": 1,
+        "y": 1,
+        "s": -1
+      },
+      "p": {
+        "pass": true,
+        "n": 964,
+        "entries": 465130,
+        "maxH": 55232,
+        "maxL": 65535,
+        "marginNum": "1833767876357730452111360",
+        "marginDen": "18889465931478580854784",
+        "marginApprox": 97.07886305572174
+      },
+      "dim": 964,
+      "rank": 0,
+      "orbitWords": 8008,
+      "symChecks": 792792,
+      "links": 242744,
+      "method": "literal sequential CAR, explicit signed group projection, exact split limbs"
+    },
+    {
+      "receipt": "a1ad4f0e4e8a4ff832bb843d7e12225a4bce229b",
+      "witness": "b93f38789930d07cda2416c2b336124ea313f609",
+      "gauge": "df31522099a3e4a0c154bc98594c8c3579a3f0a7",
+      "i": 9,
+      "n": 6,
+      "chars": {
+        "x": 1,
+        "y": 1,
+        "s": 1
+      },
+      "p": {
+        "pass": true,
+        "n": 996,
+        "entries": 496506,
+        "maxH": 55232,
+        "maxL": 65535,
+        "marginNum": "1827048599583193223397376",
+        "marginDen": "18889465931478580854784",
+        "marginApprox": 96.72314750511214
+      },
+      "dim": 996,
+      "rank": 1,
+      "orbitWords": 8008,
+      "symChecks": 792792,
+      "links": 250936,
+      "method": "literal sequential CAR, explicit signed group projection, exact split limbs"
+    },
+    {
+      "receipt": "55b380df01e764fa982e84c6b6ab191c242ff6bc",
+      "witness": "463d967680ffa67c7abca8431084fe63de027c8d",
+      "i": 10,
+      "n": 7,
+      "chars": {
+        "x": -1,
+        "y": -1,
+        "s": -1
+      },
+      "p": {
+        "pass": true,
+        "n": 1435,
+        "entries": 1030330,
+        "maxH": 54232,
+        "maxL": 65535,
+        "marginNum": "1807723238508329321889792",
+        "marginDen": "18889465931478580854784",
+        "marginApprox": 95.70007140836242
+      },
+      "dim": 1435,
+      "rank": 0,
+      "orbitWords": 11440,
+      "symChecks": 1187472,
+      "links": 387160,
+      "method": "literal sequential CAR, explicit signed group projection, exact split limbs"
+    },
+    {
+      "receipt": "1a0513fd0170a6564834cddd5860f53672d7fc7e",
+      "witness": "11ce5224769450ec6d45add6a3ff0d433946b7f2",
+      "i": 11,
+      "n": 7,
+      "chars": {
+        "x": -1,
+        "y": -1,
+        "s": 1
+      },
+      "p": {
+        "pass": true,
+        "n": 1425,
+        "entries": 1016025,
+        "maxH": 54231,
+        "maxL": 65535,
+        "marginNum": "1802128653481383917780992",
+        "marginDen": "18889465931478580854784",
+        "marginApprox": 95.40389654311002
+      },
+      "dim": 1425,
+      "rank": 2,
+      "orbitWords": 11440,
+      "symChecks": 1187472,
+      "links": 384464,
+      "method": "literal sequential CAR, explicit signed group projection, exact split limbs"
+    },
+    {
+      "receipt": "bfd4f12aad2e75b22d5d7fe8b8f61990165ad66d",
+      "witness": "a6f0b229d16cf72e0a9bc76a353afe13f22f1b92",
+      "i": 13,
+      "n": 7,
+      "chars": {
+        "x": 1,
+        "y": 1,
+        "s": -1
+      },
+      "p": {
+        "pass": true,
+        "n": 1435,
+        "entries": 1030330,
+        "maxH": 57520,
+        "maxL": 65535,
+        "marginNum": "1806865837926261729525760",
+        "marginDen": "18889465931478580854784",
+        "marginApprox": 95.65468099948703
+      },
+      "dim": 1435,
+      "rank": 0,
+      "orbitWords": 11440,
+      "symChecks": 1187472,
+      "links": 387160,
+      "method": "literal sequential CAR, explicit signed group projection, exact split limbs"
+    },
+    {
+      "receipt": "bf78ee77fa440c3fea22f7f668bd906fbe802799",
+      "witness": "b7bfe19be35e37be91f622f511141b0e66686dd3",
+      "i": 14,
+      "n": 7,
+      "chars": {
+        "x": 1,
+        "y": 1,
+        "s": 1
+      },
+      "p": {
+        "pass": true,
+        "n": 1425,
+        "entries": 1016025,
+        "maxH": 57521,
+        "maxL": 65535,
+        "marginNum": "1799038347598049897873408",
+        "marginDen": "18889465931478580854784",
+        "marginApprox": 95.24029711184266
+      },
+      "dim": 1425,
+      "rank": 1,
+      "orbitWords": 11440,
+      "symChecks": 1187472,
+      "links": 384464,
+      "method": "literal sequential CAR, explicit signed group projection, exact split limbs"
+    }
+  ]
+}

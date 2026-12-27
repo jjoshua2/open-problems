@@ -1,0 +1,181 @@
+{
+  "kind": "tV64 V1 independent exact local rank8 subset",
+  "gauge": "df31522099a3e4a0c154bc98594c8c3579a3f0a7",
+  "source": "2919bbe903a11aeb476472fb01b064872364beb3",
+  "authorMap": "f47e6b2a7787d471524ec5b24d3233b090769933",
+  "code": "df026fcbdb5dc112bbd8e6832005e51d53890b56",
+  "note": "06c3f3f3f0596949153feffde069ce21a875121d",
+  "entries": 2624452,
+  "weighted": 202316,
+  "margin": 96.15198692162448,
+  "rows": [
+    {
+      "i": 15,
+      "sha": "81e2a2253fbecef17fc6bc54ce8c48d14f218374",
+      "p": {
+        "pass": true,
+        "n": 844,
+        "entries": 356590,
+        "maxH": 75250,
+        "maxL": 65535,
+        "marginNum": "1816413967373865274310656",
+        "marginDen": "18889465931478580854784",
+        "marginApprox": 96.1601547636601
+      },
+      "method": "literal creation/annihilation CAR, exact two-limb dot F2^19 reserve100",
+      "dim": 844,
+      "rank": 1,
+      "weighted": 26553,
+      "physicalRows": 12870,
+      "physicalNnz": 452122,
+      "physicalSymmetryChecks": 1808488
+    },
+    {
+      "i": 16,
+      "sha": "b8d623254f0aab152127535673fa35eaa036edb2",
+      "p": {
+        "pass": true,
+        "n": 780,
+        "entries": 304590,
+        "maxH": 75251,
+        "maxL": 65535,
+        "marginNum": "1821827800722923451318272",
+        "marginDen": "18889465931478580854784",
+        "marginApprox": 96.44676071475988
+      },
+      "method": "literal creation/annihilation CAR, exact two-limb dot F2^19 reserve100",
+      "dim": 780,
+      "rank": 1,
+      "weighted": 24389,
+      "physicalRows": 12870,
+      "physicalNnz": 452122,
+      "physicalSymmetryChecks": 1808488
+    },
+    {
+      "i": 17,
+      "sha": "d789b35d1920c22afe0e160aa3ceaaab70f1ca3e",
+      "p": {
+        "pass": true,
+        "n": 820,
+        "entries": 336610,
+        "maxH": 75367,
+        "maxL": 65535,
+        "marginNum": "1818755738756478287216640",
+        "marginDen": "18889465931478580854784",
+        "marginApprox": 96.28412710841076
+      },
+      "method": "literal creation/annihilation CAR, exact two-limb dot F2^19 reserve100",
+      "dim": 820,
+      "rank": 2,
+      "weighted": 25750,
+      "physicalRows": 12870,
+      "physicalNnz": 452122,
+      "physicalSymmetryChecks": 1808488
+    },
+    {
+      "i": 18,
+      "sha": "793b5dd7d52a8418ddf317d3bdd25e4434e358ab",
+      "p": {
+        "pass": true,
+        "n": 756,
+        "entries": 286146,
+        "maxH": 75368,
+        "maxL": 65535,
+        "marginNum": "1827538475831998174724096",
+        "marginDen": "18889465931478580854784",
+        "marginApprox": 96.74908133778808
+      },
+      "method": "literal creation/annihilation CAR, exact two-limb dot F2^19 reserve100",
+      "dim": 756,
+      "rank": 0,
+      "weighted": 23590,
+      "physicalRows": 12870,
+      "physicalNnz": 452122,
+      "physicalSymmetryChecks": 1808488
+    },
+    {
+      "i": 21,
+      "sha": "bb939dcfb186a226664de57b3fb158e09bd8a007",
+      "p": {
+        "pass": true,
+        "n": 796,
+        "entries": 317206,
+        "maxH": 75251,
+        "maxL": 65535,
+        "marginNum": "1826023722760386595782656",
+        "marginDen": "18889465931478580854784",
+        "marginApprox": 96.66889097787498
+      },
+      "method": "literal creation/annihilation CAR, exact two-limb dot F2^19 reserve100",
+      "dim": 796,
+      "rank": 0,
+      "weighted": 24833,
+      "physicalRows": 12870,
+      "physicalNnz": 452122,
+      "physicalSymmetryChecks": 1808488
+    },
+    {
+      "i": 22,
+      "sha": "93e400fe400ccc0664ae8a61989a2380e5385ed2",
+      "p": {
+        "pass": true,
+        "n": 860,
+        "entries": 370230,
+        "maxH": 75250,
+        "maxL": 65535,
+        "marginNum": "1816259681199999762300928",
+        "marginDen": "18889465931478580854784",
+        "marginApprox": 96.15198692162448
+      },
+      "method": "literal creation/annihilation CAR, exact two-limb dot F2^19 reserve100",
+      "dim": 860,
+      "rank": 1,
+      "weighted": 26932,
+      "physicalRows": 12870,
+      "physicalNnz": 452122,
+      "physicalSymmetryChecks": 1808488
+    },
+    {
+      "i": 23,
+      "sha": "fe66000d0d7402f75c6daf8aa865d69548258bb0",
+      "p": {
+        "pass": true,
+        "n": 775,
+        "entries": 300700,
+        "maxH": 75368,
+        "maxL": 65535,
+        "marginNum": "1827334689518206350000128",
+        "marginDen": "18889465931478580854784",
+        "marginApprox": 96.73829298016426
+      },
+      "method": "literal creation/annihilation CAR, exact two-limb dot F2^19 reserve100",
+      "dim": 775,
+      "rank": 0,
+      "weighted": 24087,
+      "physicalRows": 12870,
+      "physicalNnz": 452122,
+      "physicalSymmetryChecks": 1808488
+    },
+    {
+      "i": 24,
+      "sha": "26764c81080600a48940106084f60877b66c2acf",
+      "p": {
+        "pass": true,
+        "n": 839,
+        "entries": 352380,
+        "maxH": 75367,
+        "maxL": 65535,
+        "marginNum": "1816552030844375573463040",
+        "marginDen": "18889465931478580854784",
+        "marginApprox": 96.16746378293101
+      },
+      "method": "literal creation/annihilation CAR, exact two-limb dot F2^19 reserve100",
+      "dim": 839,
+      "rank": 2,
+      "weighted": 26182,
+      "physicalRows": 12870,
+      "physicalNnz": 452122,
+      "physicalSymmetryChecks": 1808488
+    }
+  ]
+}

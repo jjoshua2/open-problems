@@ -1,0 +1,19 @@
+{
+  "scope": "actual finite V1 only; author independent audit pending",
+  "files": {
+    "verify.py": "6c7233c408a9659e813217b3bf92c62213696f3a",
+    "witness.json": "4ca00762f4c4344cbda7d1b98e468d70a879e7ac",
+    "screen-double-hop.py": "ab4d4f2da626c2ee3dbb800c3586bb2390673139",
+    "screen-long-kinetic.py": "99a4bd25e6e9ec57a38e82c53ff492413003f0fd",
+    "screen-long-output.log": "d1601e5d2c18cb522cc6d13dc612830345a5a107",
+    "source-readback.json": "780a25030f431ad179ad23a13b1272d95d5008df",
+    "fixed-proof.log": "44706e4499f73f2e5f359a6dddf17320e1b58910",
+    "long-only.json": "df31522099a3e4a0c154bc98594c8c3579a3f0a7",
+    "long-only-fixed.log": "d006d417e275f7f4458d79b894443e7c9297e933",
+    "ablation.py": "68a89c568ff2c8c39bb5753c3dcaea0af8523a76",
+    "ablation.log": "bacfe718e59aa6ebdcf9076f31848d0951cd5730",
+    "double-hop-only-screen-summary.log": "28008f3f184b47b6cdadfd15ee3a71b7cd694baf",
+    "README.md": "1676f3093f996ce001f0f435b79fcd02f5555882"
+  },
+  "primary": "-1217748933174571772731/2400000000000000000000"
+}

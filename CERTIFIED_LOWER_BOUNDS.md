@@ -8390,3 +8390,11 @@ Actual neutral carbon Z=N=6 fixed Mz0 and1, all-electron full continuum. Existin
 |---|---:|---:|---|---|
 | Atom/C_q0_s0_none | -202301/5000 Ha | -202301/5000 | ATOM-C-CORE-PENALTY | ready; independently verified full continuum global lower |
 | Atom/C_q0_s2_none | -202301/5000 Ha | -202301/5000 | ATOM-C-CORE-PENALTY | ready; independently verified full continuum fixed species lower |
+
+## tV64 V1 strongest Fourier gauge weighted joint overlap (December 27)
+
+Actual tV/square_64_P_32_1 periodic8×8 fixed32 spinless V=t=1, official source pin/live. Strongest prior Fourier-compensated gauge unchanged (663 K/Z terms, no KK), generalized translated residual exact all8768 keys/896 nonzero,64 momenta and directed sqrt2. First δ6–8=100k passes each n8/9/10 reflection± cheapT6000, exact T4800, higher δ not joint tested; large-cut residual failures retained. All20 signed local PSD independent exact complete 17382092 triangle entries, all q equal final proposals,35 physical correction columns. Exact joint complete six reflection halves n8–10, 628 strict residual rows, outside rank/PH guards; independent full exact all A/C entries and D/LCM/census/normalization, not merely representative. Residual unchanged, exact physical normalized **−1216548933174571772731/2400000000000000000000 t/site**, total −1216548933174571772731/37500000000000000000, exact gain 1/2000 per site over prior. Nominal CT-QMC lower2σ edge−.4613742495011292 still .045521139321609/site stronger. No MC agreement, upper, ground spin, phase or TDL. [Independent FULL PASS](research/certified-tV64-V1-fourier-joint-weighted-T4800/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| tV/square_64_P_32_1 | -1216548933174571772731/2400000000000000000000 t/site | -1216548933174571772731/37500000000000000000 | TV-V1-FOURIER-JOINT-WEIGHTED | ready; full independent exact signed local joint Fourier lower |

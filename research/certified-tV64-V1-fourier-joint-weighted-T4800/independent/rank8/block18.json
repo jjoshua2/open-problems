@@ -1,0 +1,33 @@
+{
+  "witness": "f2539fd2cc8ecf41b6b4bb266f340ebfeb9701bd",
+  "author": {
+    "i": 18,
+    "sha": "f2539fd2cc8ecf41b6b4bb266f340ebfeb9701bd",
+    "n": 8,
+    "dim": 756,
+    "rank": 0,
+    "entries": 286146,
+    "margin": 8.381044157443284,
+    "cut": -4442452,
+    "method": "IEEE754 forward-dot outward integer error",
+    "reserve": 10
+  },
+  "i": 18,
+  "p": {
+    "pass": true,
+    "n": 756,
+    "entries": 286146,
+    "maxH": 75368,
+    "maxL": 65535,
+    "marginNum": "1827538475831998174724096",
+    "marginDen": "18889465931478580854784",
+    "marginApprox": 96.74908133778808
+  },
+  "method": "literal creation/annihilation CAR, exact two-limb dot F2^19 reserve100",
+  "dim": 756,
+  "rank": 0,
+  "weighted": 23590,
+  "physicalRows": 12870,
+  "physicalNnz": 452122,
+  "physicalSymmetryChecks": 1808488
+}

@@ -81,3 +81,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## Signed physical lowering and graph-path full-gap certificate transfer (December 27)
 
 [Independent FULL PASS](research/certified-ECH20-full-excitation-gap-signed-lowering/INDEPENDENT.md): actual ECH20 ferrimagnetic spin2 donor transferred to M0 using physical lowering plus Marshall signs; uniform100 quotient refinements produce exact positive witness; cold/unsigned controls fail 25496/92414 rows. Eight exact weighted BFS paths yield full finite excitation gap≥.000875139462 J, including lower and same-spin excitations beyond known S≥3 gap. Independent all184756 rows/2333760 directed flips and PF overlap spin proof. Not measured gap or TDL phase, distinct from staggered raising in P16 singlet.
+
+## Signed joint weighted transfer to strongest Fourier-compensated V1 gauge (December 27)
+
+[Independent FULL PASS](research/certified-tV64-V1-fourier-joint-weighted-T4800/README.md): reuse exact V1 optimum prior Fourier compensation, generalized doubled overlap residual unchanged. Rank-dependent δ100k joint T4800 yields exact +.0005/site, all20 local and full six weighted joint halves independently rechecked every A/C entry (not sampled). Prior V2/V4 transfer to distinct weak coupling works without reverting to translation-null gauge; nominal lower2σ gap .04552/site still appreciable. Preserve high-cut local residual nonwins, no universal profile or phase claim.
