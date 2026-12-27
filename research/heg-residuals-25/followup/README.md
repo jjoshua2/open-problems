@@ -129,13 +129,14 @@ replay checks passed on each pooled set. These diagnostic files have
 −24,498.813 ± 0.343 and −17,828.152 ± 0.970 µHa/e. They do not establish
 new absolute energy records. Keep the entry branches and result rows unchanged.
 
-## Full research pair
+## Full research pairs
 
 The [reserved seeds and input hashes](pair39/plan.json) are for the **earlier**
 harmonics.py state. Its standard two-sampler check started on
 [research-stable 2.6](https://github.com/jjoshua2/verifier/commit/401432872cd9e4d9f1a6654582cfa901fca30089).
-The pair is in progress. The two wider states require their own measurements.
-Only the organizers can report official energies.
+The [square](pair-square/plan.json) and [cubic](pair-radial3/plan.json)
+runs use the 2.6.2 pin, four CPU workers and chunk size four. All three
+pairs are in progress. Only the organizers can report official energies.
 
 ## Reproduction
 
@@ -201,4 +202,41 @@ python followup/density.py 380301 380302 500301 500302 pool
 python followup/profile.py 380301 380302 500301 500302
 python followup/density.py check-38-base check-38-full
 python followup/density.py check-50-base check-50-full
+```
+
+## CPU performance and parity
+
+The [2.6.2 snapshot](https://github.com/jjoshua2/open-problems/commit/0b3c3461204f497d108d68b07ee429789c6c20da)
+adds optional concurrent local-energy evaluation on a single CPU backend.
+It still uses the isolated JAX state and the same derivative paths for
+every configuration. Each timing is the median of three warm passes over
+128 positions with chunk size four, on four logical CPUs. Timing is
+machine-specific, especially with other jobs in flight.
+
+| Exported state | Serial | Four workers | Wall-time ratio |
+|---|---:|---:|---:|
+| [square.py](evidence/cpu-square-revrev.json) | 34.90 s | 13.04 s | 2.68× |
+| [radial3.py](evidence/cpu-radial3-revrev.json) | 18.69 s | 6.67 s | 2.80× |
+
+The serial baseline here uses synchronous dispatch and the same chunks
+as the threaded version. The outputs matched byte for byte. These ratios
+apply only to the timed local-energy step with reverse-mode differentiation.
+They exclude compilation, burn-in, proposals and final checks. Concurrent
+workers need more memory. A separate test using multiple logical JAX devices
+differed by 1.1 × 10⁻¹⁶ and failed the byte comparison. That approach was
+discarded. A separate derivative timing sweep stopped under memory pressure
+after two batch sizes on the square. No derivative change shipped.
+
+The [collective](evidence/workers-0.json) and [single-electron](evidence/workers-1.json)
+Slater controls at 65,536 draws each matched their archived hashes,
+warnings, gates, energies and uncertainties. For these two controls we
+also compared the default arrays with four workers plus the new diagnostics.
+The current launcher and research tests passed, including the full Hubbard pair.
+
+```bash
+# In the parent directory, switch INDEX to the pinned 2.6.2 worktree.
+export PYTHONPATH="$INDEX/verifier:$PWD/fast/kernels:$PWD"
+taskset -c 0-3 python followup/bench_threads.py square 4 revrev
+taskset -c 0-3 python followup/bench_threads.py radial3 4 revrev
+taskset -c 0-3 python followup/parity.py 0 1 --workers 4
 ```

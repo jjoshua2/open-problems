@@ -1,0 +1,45 @@
+{
+  "seeds": [
+    82172739,
+    464244947
+  ],
+  "instance_id": "HEG2D/square_21_P_21_0_40",
+  "inputs": [
+    "--state",
+    "jax:followup/square.py:build",
+    "--params",
+    "39/params.npz",
+    "--chunk-size",
+    "4"
+  ],
+  "provenance": {
+    "instance_sha256": "eb14a3087bbd7b62caad828bbf79be9329b3b008c261b8d5b459f38641c7b441",
+    "verifier_sha256": "788dfa1a25e77868ee690a127df7287891d3b83e8b9776e90597176b61c39fac",
+    "verifier_commit": "9d3ac1701450cee06016a8e7cb9c863ca7537dc0",
+    "dependencies": {
+      "python": "3.13.5",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": "3.16.0"
+    },
+    "heg_workers": 4,
+    "framework": "jax",
+    "entry_point": "build",
+    "state_file_sha256": "178bcd3cd5c834734a0d1fe91b7086f5be68e3c2407f27e23425ce4784882e8c",
+    "checkpoint_sha256": "c66b5f4bf509cf570346433c9820421f4e29cfb898f08f67ae1f9022968e3a94",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+  },
+  "instance_file": "39/current.json",
+  "reference_file": null,
+  "reference_sha256": null,
+  "mode": "research",
+  "max_hours": 24.0,
+  "heg_residuals": true
+}

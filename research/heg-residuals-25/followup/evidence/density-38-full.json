@@ -1,0 +1,23 @@
+{
+  "instance": "HEG2D/square_21_P_21_0_30",
+  "seeds": [
+    380301,
+    380302
+  ],
+  "positions": 256,
+  "chunk": 8,
+  "state_sha256": "66f96c411bc5cf6d479093b6b41b0ec7598b66e5fc3a9be2d2ed956a5bd24e7c",
+  "params_sha256": "197f11496c7b29db6b1ce499db988120b8cc73a3ad6916aca1d8c516d0380d9c",
+  "log_error": 3.019806626980426e-14,
+  "phase_error": 1.2246467991473532e-16,
+  "revrev": {
+    "max_total_hartree": 3.469446951953614e-16,
+    "rms_total_hartree": 1.0187158362438427e-16,
+    "grad_error": 3.3306690738754696e-16
+  },
+  "fdpsi": {
+    "max_total_hartree": 2.5469882723727633e-08,
+    "rms_total_hartree": 7.916134536598175e-09,
+    "grad_error": 3.3306690738754696e-16
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "instance": "HEG3D/sc_14_P_7_7_60",
+  "seeds": [
+    500301,
+    500302
+  ],
+  "positions": 256,
+  "chunk": 8,
+  "state_sha256": "1e41ddee9332bd304ee150e83cb344f9686f9329ca7e64bfc28fbe3d6c9d7a46",
+  "params_sha256": "59f7bcb7c007e65d79bdafeffcd82bfa644bfd9e789ef998c4de7b15b7ca6d6b",
+  "log_error": 9.414691248821327e-14,
+  "phase_error": 1.2246467991473532e-16,
+  "revrev": {
+    "max_total_hartree": 1.726049858596923e-16,
+    "rms_total_hartree": 4.5498026257187895e-17,
+    "grad_error": 1.8735013540549517e-16
+  },
+  "fdpsi": {
+    "max_total_hartree": 5.099135618608086e-08,
+    "rms_total_hartree": 9.609552996598998e-09,
+    "grad_error": 1.8735013540549517e-16
+  }
+}

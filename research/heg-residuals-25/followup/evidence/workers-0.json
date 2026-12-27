@@ -1,0 +1,279 @@
+{
+  "status": "warn",
+  "qualified": true,
+  "physics_gates": [
+    {
+      "name": "madelung",
+      "value": 0.0,
+      "pass": true,
+      "detail": "xi -0.0695855670316015 (kappa 0.071365) vs hf.mjs formula -0.0695855670316015"
+    },
+    {
+      "name": "kinetic_paths",
+      "value": 5.5665146357386364e-09,
+      "pass": true,
+      "mean_gap": 1.3394578501912946e-10,
+      "mean_limit": 0.0001966741958279499,
+      "detail": "forward Laplacian vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 5.57e-09); mean 0.05026548 vs 0.05026548, gap 1.34e-10 (limit 1.97e-04: 0.1 of the error bar 1.96e-03); recorded vs independent path: largest 5.57e-09, mean gap 1.34e-10",
+      "recorded_max_diff": 5.5665146357386364e-09,
+      "recorded_mean_gap": 1.3394578501912946e-10
+    },
+    {
+      "name": "kinetic_estimators",
+      "value": 0.8899414639340028,
+      "pass": true,
+      "status": "pass",
+      "detail": "mean -1/2 (lap + grad^2) log psi 0.05026548 vs mean 1/2 |grad log psi|^2 0.04931566 (difference +9.50e-04 +- 1.07e-03)"
+    },
+    {
+      "name": "continuity",
+      "value": 4.895861494411123e-12,
+      "pass": true,
+      "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+    },
+    {
+      "name": "gradient",
+      "value": 1.2020169634104974,
+      "pass": true,
+      "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 17.72 bohr, times 17.72 bohr (max 1000)"
+    },
+    {
+      "name": "compression",
+      "value": 3.6217676726837524,
+      "pass": true,
+      "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 3.62 (electron 7 to 8 x 0.5)"
+    },
+    {
+      "name": "repeat",
+      "value": 0.0,
+      "pass": true,
+      "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+    },
+    {
+      "name": "antisymmetry",
+      "value": 8.881784197001252e-16,
+      "pass": true,
+      "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (16 pairs)"
+    },
+    {
+      "name": "twist",
+      "value": 1.7763568394002505e-15,
+      "pass": true,
+      "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+    }
+  ],
+  "energy_per_site": -0.058166929710655,
+  "sigma_per_site": 0.0001956741958279499,
+  "n_samples": 65536,
+  "stop": "budget",
+  "step_bohr": 2.6220209682463267,
+  "variant": "first",
+  "n_burn": 2000,
+  "version": "research-stable 2.6.2 (based on QMBL v1.14.3)",
+  "seed": 5,
+  "same_with_and_without": true,
+  "hash_match_against": "4f7505e76178f79dcd06a3a032a24abcd2b79f96",
+  "arrays": {
+    "e_loc": "224c5fe7f6e86743507b2461a46f2e0de38fa4e81717ea74acacd30890ba2b14",
+    "t_lap": "a6e342aa95c10abd5fdcbc53e0e3b46808001e5a4f28da608a400cc7ddbb98f2",
+    "t_grad": "c095e1b3dd555d6a1b660bb405233d1a5fc7947528788a813f48e171063b2a02",
+    "logabs": "527165dfdfc517bc832ac68ec5024c927e9ba01ec027241d947a29fdfabbc164",
+    "acc": "cb7dda0b80d8e50b3c3949340e35e560e8ed78ddebac8c698b8ec48cbd736f6e",
+    "gate_samples": "5549fd2dc4bc9dd004710fcff0979d5fde3d69239a0efa6d08c171d763df6840",
+    "compression_samples": "3e20bd785a77f78c99070615d91f2eeb46cc5d2258e96f52b57ae7b2b5f5a02a",
+    "compression_t_lap": "b942c2fe62a4f9f819b6cb7e9505d405e474e1677a862d2ccce150e196beb20c",
+    "compression_logabs": "560581da501ce1c1af4f5de5a93dd1437dbe77daeeb11b4b65265e8944879b69",
+    "compression_e": "7c79f51e65d79d3904011e9378623804c5a3be09e11c5e8f5de5b0e5eaca8ee3"
+  },
+  "bands": {
+    "diagnostic_only": true,
+    "train_chains": 64,
+    "test_chains": 64,
+    "draws_per_chain": 512,
+    "units": "microhartree/electron per training SD of log amplitude",
+    "h_unit_inverse_bohr": 0.11209982432795858,
+    "gradients": {
+      "same_h6": {
+        "train": -186.83897132233557,
+        "train_chain_se": 453.5415095845368,
+        "test": 325.65189983357243,
+        "test_chain_se": 479.1223715432074
+      },
+      "same_h6.5": {
+        "train": 81.51057596186091,
+        "train_chain_se": 565.0252185893199,
+        "test": -343.75681244665253,
+        "test_chain_se": 530.1514974061776
+      },
+      "same_h7": {
+        "train": 532.674231119935,
+        "train_chain_se": 618.2174866051075,
+        "test": -251.92492030510928,
+        "test_chain_se": 642.0570901772583
+      },
+      "same_h7.5": {
+        "train": -441.5647118687998,
+        "train_chain_se": 530.4219209802886,
+        "test": 865.1565830339971,
+        "test_chain_se": 612.3912098392777
+      },
+      "same_h8": {
+        "train": -167.98991782821517,
+        "train_chain_se": 474.4151326818851,
+        "test": 625.5132862236409,
+        "test_chain_se": 557.4289086960131
+      },
+      "same_h8.5": {
+        "train": 321.45078962355933,
+        "train_chain_se": 500.84019994235786,
+        "test": -1079.0457323060234,
+        "test_chain_se": 551.6025518425508
+      },
+      "same_h9": {
+        "train": -523.2232609124129,
+        "train_chain_se": 453.29466304830055,
+        "test": -116.40227922480665,
+        "test_chain_se": 524.564794240464
+      },
+      "same_h9.5": {
+        "train": -153.6574588117602,
+        "train_chain_se": 518.9700432121317,
+        "test": -1055.9822004967261,
+        "test_chain_se": 556.1227862730457
+      },
+      "same_h10": {
+        "train": -590.8606776217215,
+        "train_chain_se": 621.9824548075442,
+        "test": 622.3180286866732,
+        "test_chain_se": 527.569663767121
+      },
+      "same_h10.5": {
+        "train": -124.87862927348962,
+        "train_chain_se": 536.6849174310601,
+        "test": 112.72098001042775,
+        "test_chain_se": 479.38934974246257
+      },
+      "same_h11": {
+        "train": -40.060168084868664,
+        "train_chain_se": 441.6149297720533,
+        "test": 318.27970056142135,
+        "test_chain_se": 578.4191866478417
+      },
+      "same_h11.5": {
+        "train": -543.9325349122258,
+        "train_chain_se": 492.04194363208785,
+        "test": 201.72116154782523,
+        "test_chain_se": 451.1886575550121
+      },
+      "same_h12": {
+        "train": -6.52962398300518,
+        "train_chain_se": 533.9420046931624,
+        "test": -53.57033043906374,
+        "test_chain_se": 528.72212819705
+      },
+      "same_h12.5": {
+        "train": 862.0206870409587,
+        "train_chain_se": 453.935264189448,
+        "test": 244.72784741702097,
+        "test_chain_se": 627.285422204865
+      },
+      "opposite_h6": {
+        "train": 12312.73005047241,
+        "train_chain_se": 486.27663824820047,
+        "test": 12479.178730368776,
+        "test_chain_se": 657.9764107712031
+      },
+      "opposite_h6.5": {
+        "train": 14654.915219044537,
+        "train_chain_se": 721.9786155700031,
+        "test": 14135.340570970555,
+        "test_chain_se": 679.5507483221801
+      },
+      "opposite_h7": {
+        "train": 14881.867637068417,
+        "train_chain_se": 717.3676121796965,
+        "test": 14428.889439255134,
+        "test_chain_se": 695.4782076465344
+      },
+      "opposite_h7.5": {
+        "train": 13590.115492768595,
+        "train_chain_se": 726.5637802525448,
+        "test": 14487.520788247923,
+        "test_chain_se": 913.1400349334446
+      },
+      "opposite_h8": {
+        "train": 13209.032180923452,
+        "train_chain_se": 756.3817137538396,
+        "test": 13238.473270368184,
+        "test_chain_se": 727.9182544064313
+      },
+      "opposite_h8.5": {
+        "train": 12089.782163795564,
+        "train_chain_se": 585.7450777247293,
+        "test": 11105.831541585861,
+        "test_chain_se": 637.7042765588534
+      },
+      "opposite_h9": {
+        "train": 11813.791220600893,
+        "train_chain_se": 658.8045831529852,
+        "test": 11365.93065369526,
+        "test_chain_se": 708.3367865746336
+      },
+      "opposite_h9.5": {
+        "train": 10148.083713766991,
+        "train_chain_se": 737.7866147241707,
+        "test": 9900.754955366758,
+        "test_chain_se": 634.5191368694129
+      },
+      "opposite_h10": {
+        "train": 11996.758811803284,
+        "train_chain_se": 821.3160577844073,
+        "test": 11517.080930917922,
+        "test_chain_se": 778.528260997477
+      },
+      "opposite_h10.5": {
+        "train": 11588.535328872273,
+        "train_chain_se": 871.1116723356766,
+        "test": 10615.963346203229,
+        "test_chain_se": 681.5399144771201
+      },
+      "opposite_h11": {
+        "train": 12292.268242221824,
+        "train_chain_se": 991.1691637766686,
+        "test": 10628.304071007131,
+        "test_chain_se": 788.4844670541156
+      },
+      "opposite_h11.5": {
+        "train": 9957.592800368287,
+        "train_chain_se": 790.0330900850604,
+        "test": 8904.471277243712,
+        "test_chain_se": 619.4245650406943
+      },
+      "opposite_h12": {
+        "train": 11242.75452409605,
+        "train_chain_se": 819.6331051871338,
+        "test": 9566.417638053636,
+        "test_chain_se": 630.251486775873
+      },
+      "opposite_h12.5": {
+        "train": 9854.865614895649,
+        "train_chain_se": 804.379795079409,
+        "test": 8703.926964920487,
+        "test_chain_se": 779.6022818541358
+      },
+      "triad_8_8_10_10": {
+        "train": 249.1376683464556,
+        "train_chain_se": 746.2428044478175,
+        "test": -978.7525184562968,
+        "test_chain_se": 671.7381462981532
+      },
+      "triad_12_13_13_16": {
+        "train": -767.7168348219866,
+        "train_chain_se": 454.1842007978731,
+        "test": -568.6503759355948,
+        "test_chain_se": 523.3941365346893
+      }
+    }
+  },
+  "heg_workers": 4
+}
