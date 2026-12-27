@@ -1,0 +1,117 @@
+{
+  "anchors": {
+    "lowerSha": "b0245685a8ebc5ef3be124940dd0acfcd81dae69",
+    "lower": [
+      "HEG2D/square_18_P_9_9_0.5,138487/1000000,1246383/500000,0.138487,2.492766,18,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2012,4,bc7ffb9733d7189eef253cf79ec7c54fdcedb481,https://github.com/jjoshua2/open-problems/blob/b394d42f5aea65ed178a986dd433e72462e4cc54/CERTIFIED_LOWER_BOUNDS.md#L2012",
+      "HEG2D/square_18_P_9_9_1,-55851/125000,-502659/62500,-0.446808,-8.042544,18,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2013,4,bc7ffb9733d7189eef253cf79ec7c54fdcedb481,https://github.com/jjoshua2/open-problems/blob/b394d42f5aea65ed178a986dd433e72462e4cc54/CERTIFIED_LOWER_BOUNDS.md#L2013",
+      "HEG2D/square_26_P_13_13_0.5,1043/3125,27118/3125,0.33376,8.67776,26,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2016,4,bc7ffb9733d7189eef253cf79ec7c54fdcedb481,https://github.com/jjoshua2/open-problems/blob/b394d42f5aea65ed178a986dd433e72462e4cc54/CERTIFIED_LOWER_BOUNDS.md#L2016",
+      "HEG2D/square_26_P_13_13_1,-204639/500000,-2660307/250000,-0.409278,-10.641228,26,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2042,4,bc7ffb9733d7189eef253cf79ec7c54fdcedb481,https://github.com/jjoshua2/open-problems/blob/b394d42f5aea65ed178a986dd433e72462e4cc54/CERTIFIED_LOWER_BOUNDS.md#L2042",
+      "HEG2D/square_42_P_21_21_0.5,42333/200000,888993/100000,0.211665,8.88993,42,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2039,4,bc7ffb9733d7189eef253cf79ec7c54fdcedb481,https://github.com/jjoshua2/open-problems/blob/b394d42f5aea65ed178a986dd433e72462e4cc54/CERTIFIED_LOWER_BOUNDS.md#L2039",
+      "HEG2D/square_42_P_21_21_1,-27277/62500,-572817/31250,-0.436432,-18.330144,42,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2040,4,bc7ffb9733d7189eef253cf79ec7c54fdcedb481,https://github.com/jjoshua2/open-problems/blob/b394d42f5aea65ed178a986dd433e72462e4cc54/CERTIFIED_LOWER_BOUNDS.md#L2040",
+      "HEG3D/sc_14_P_7_7_0.5,9403/2800,9403/200,3.358214285714,47.015,14,HEG3D-SC14-DILATED-Q-FESHBACH,\"ready; original full continuum lower, independent affine donor and infinite tail replay\",SC14 rs.5 affine density-dilated full continuum Feshbach lower,7967,8,bc7ffb9733d7189eef253cf79ec7c54fdcedb481,https://github.com/jjoshua2/open-problems/blob/b394d42f5aea65ed178a986dd433e72462e4cc54/CERTIFIED_LOWER_BOUNDS.md#L7967",
+      "HEG3D/sc_14_P_7_7_1,507549/1000000,3552843/500000,0.507549,7.105686,14,HEG3D-SIGNED-Q0-CAR,\"ready, stronger rigorous finite lower floor; independent replay\",Finite zero-mode Parseval refinement of signed HEG (2026-12-25 UTC),5616,6,bc7ffb9733d7189eef253cf79ec7c54fdcedb481,https://github.com/jjoshua2/open-problems/blob/b394d42f5aea65ed178a986dd433e72462e4cc54/CERTIFIED_LOWER_BOUNDS.md#L5616"
+    ],
+    "upperSha": "6ddb2f01c13df815134fd2e41514e925bcf69fff",
+    "upper": [
+      "| HEG2D/square_18_P_9_9_0.1 | 40138746676133/1000000000000 = 40.138746676133 Ha/e | 722.497440170394 Ha (×18) | Same 256 residual support transferred without reselection, exact new coefficients, old same-trial lower 40.138768618832, strict gain ≥.000021942699 Ha/e. Independent tighter split 40.138746675466 upper separately reproduced. | ph-AFQMC 40.14±.02 Ha/e; FN-DMC 40.13±.01 lower nominal; no statistical superiority or record. | [Independent full literal CAR/Ewald proof](research/certified-heg2d-cid-residual-triples-quads/INDEPENDENT_AUDIT.md) |",
+      "| HEG2D/square_26_P_13_13_0.1 | 1195507502998409/26000000000000 Ha/e | 1195.507502998409 Ha total | Directed exact bare plane-wave HF | First dedicated upper; nominal stronger | [Corrected independent FULL PASS](research/certified-HEG2D-square26-rs0.1-full-continuum-Schur/independent/README.md) |",
+      "| HEG2D/square_42_P_21_21_0.1 | 1777051892005316/42000000000000 Ha/e | 1777.051892005316 Ha total | Directed exact bare plane-wave HF | First dedicated U; nominal stronger | [Independent proof](research/certified-heg2d-n42-density-transferred-scalar-schur/independent/README.md) |",
+      "| HEG3D/sc_14_P_7_7_0.1 | 1496620532959661/14000000000000 Ha/e | 1496620532959661/1000000000000 Ha total | Exact 8333 determinant complete sphere signed continuum Rayleigh | Strict material, both gates narrow; CCSDT nominal stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.1-complete-K12-CID-upper/independent/README.md) |"
+    ]
+  },
+  "fresh": [
+    {
+      "id": "HEG2D/square_26_P_13_13_0.1",
+      "sha": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+      "geometry": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 0.1,
+        "twist": "Gamma"
+      },
+      "N": 26
+    },
+    {
+      "id": "HEG2D/square_26_P_13_13_0.5",
+      "sha": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+      "geometry": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 0.5,
+        "twist": "Gamma"
+      },
+      "N": 26
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_0.1",
+      "sha": "b6c7e08cbbee52124dca78e393c2152e0f5cc7b4",
+      "geometry": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 0.1,
+        "twist": "Gamma"
+      },
+      "N": 42
+    },
+    {
+      "id": "HEG2D/square_42_P_21_21_0.5",
+      "sha": "d9b0e18bfefd6558d8e0bc9a55dffcef4bb002dd",
+      "geometry": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 0.5,
+        "twist": "Gamma"
+      },
+      "N": 42
+    },
+    {
+      "id": "HEG2D/square_18_P_9_9_0.1",
+      "sha": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+      "geometry": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 0.1,
+        "twist": "Gamma"
+      },
+      "N": 18
+    },
+    {
+      "id": "HEG2D/square_18_P_9_9_0.5",
+      "sha": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9",
+      "geometry": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 0.5,
+        "twist": "Gamma"
+      },
+      "N": 18
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_0.1",
+      "sha": "b0954f254e7a557ed473c7134f29aceeba9357fe",
+      "geometry": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.1,
+        "twist": "Gamma"
+      },
+      "N": 14
+    },
+    {
+      "id": "HEG3D/sc_14_P_7_7_1",
+      "sha": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+      "geometry": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 1,
+        "twist": "Gamma"
+      },
+      "N": 14
+    }
+  ],
+  "priorCombinedProof": "81b18797d50bb0b57c04c6f9527fa1b1150d584e",
+  "priorRegistry": "f5ca7921d27baba21c6422941e3ca065bfabd9cb",
+  "olderCalibration": "d148a9e76ef74b3d3d48c22bbb30de3390499666",
+  "olderCID": "1054ffbe530ac934b7180b9e1d077805daf3b096",
+  "priorPlanarPotential": "556a2ed087ff3453c12044bdb9b75be814aa6d93"
+}

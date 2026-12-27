@@ -8161,3 +8161,11 @@ Periodic simple cubic balanced7+7 Gamma, same rs2 donor−.804006, H(.2)≥.9κK
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | HEG3D/sc_14_P_7_7_0.2 | 35541/1400 Ha/e | 35541/100 | HEG3D-SC14-RS02-REFINED-SCALAR-SCHUR | ready; full continuum lower independent R7 signed literal CAR, dynamic tail and density donor |
+
+## Actual planar N42 rs=.1 grouped-tail direct nonzero and rotated P0 reweight continuum lower
+
+Periodic square 21+21 Gamma, .5 donor8.88993, K136 HF, complete K139/140 singles160/52 nonzero sectors, 9 D4 reps and30 representative columns. Same fixed independently audited 17-vector P0 prior E1=1720.26, all30 prior tuples verified (older prose28 corrected), exact pointwise denominator reweight and gamma loss yields positive normalized +25.485020418755838; coarse nonzero reweight fails, so independently direct all30 at new E with grouped low40 spectator cores and complete cross terms:4,846,612 finite directed Q links,22,464 literal cross magnitudes, dynamic861 pairs and weighted H¹ tail, min73.582928658602. All Q D141=2.229703928175/P0 D142=14.197675941850>0. New L1729.704 +4.604 total, exactly10% remaining nominal FN-DMC gap, not agreement. U1777.051892005316 unchanged, no TDL/phase. [Independent FULL PASS](research/certified-HEG2D-N42-rs0.1-grouped-tail-direct-reweight-Schur/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_42_P_21_21_0.1 | 216213/5250 Ha/e | 216213/125 | HEG2D-N42-GROUPED-DIRECT-REWEIGHT-SCHUR | ready; independently exact all-momentum signed rotated H1 and grouped direct nonzero Schur full continuum lower |
