@@ -1,0 +1,10 @@
+{
+  "status": "FULL PASS corrected immutable package",
+  "author": "a53ce73be6195b0526296d8b665cf5b310e0cadb",
+  "original": "25033f085136468ed63c4a2b372cbb3a74ce4319",
+  "authorErratum": "3c4774ef16cc81f84ddd850ae159b83cc5b94c6c",
+  "priorAudit": "4f4c463dbfe5b1c876e17a4f969280140e6ead13",
+  "receipt": "dfa18b756aa4cb50d7efd4267ed524adad8fff5c",
+  "checker": "e23164c67a4d25ce47d22eaafe3b33e20316375f",
+  "rows": "f33eca4eba5bf65b454aa755231d6482726e9a70"
+}

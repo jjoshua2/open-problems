@@ -1,0 +1,11 @@
+{
+  "title": "Finite grand charge and singlet thermal occupancy via eigenvalue clipping",
+  "files": {
+    "source.json": "350dd384c8cde6f29af80055f27df59cc5f38be6",
+    "verify.js": "49c1a192951c92f7e33939d1421d93ccd08c694e",
+    "rows.json": "1a32a01ed78989d3365df2ffd4cee1108a107da0",
+    "README.md": "0dc9998611e3fb713457014d96fa8adb659dcb7d",
+    "ERRATUM.md": "3c4774ef16cc81f84ddd850ae159b83cc5b94c6c"
+  },
+  "corrects": "25033f085136468ed63c4a2b372cbb3a74ce4319"
+}

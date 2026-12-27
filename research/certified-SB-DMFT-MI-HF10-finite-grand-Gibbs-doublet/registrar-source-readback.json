@@ -1,0 +1,30 @@
+{
+  "officialPinned": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "liveMatches": [
+    [
+      "data/Impurity/SB-IMP_9.json",
+      "dcc75664a28b5f3d1ff70a1b9cc855bd51936f9b"
+    ],
+    [
+      "data/Impurity/SB-DMFT-MT-AHF_9.json",
+      "13e898f5f2271eac830b5fb100b2805034462882"
+    ],
+    [
+      "data/Impurity/SB-DMFT-MI-HF_10.json",
+      "4606311d4a84c978d6b4f357f44afc3da46e48e2"
+    ],
+    [
+      "vendor/varbench/Impurity/HamParams/SB-IMP_9.h5",
+      "eb7fc74c2f2517ebec02574e3d6b1d5ad278a437"
+    ],
+    [
+      "vendor/varbench/Impurity/HamParams/SB-DMFT-MT-AHF_9.h5",
+      "5872399b3d63cd8bcf329699cf305317edde346b"
+    ],
+    [
+      "vendor/varbench/Impurity/HamParams/SB-DMFT-MI_9.h5",
+      "faf312225c778ba1fa077f9274d56aaa9f3dd2b2"
+    ]
+  ],
+  "registryBase": "bfe51699c3ad4df48820d1fb2afa49f3311ffc97"
+}

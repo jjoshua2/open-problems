@@ -1,0 +1,76 @@
+{
+  "fresh": [
+    {
+      "id": "SB-IMP_9",
+      "pin": "dcc75664a28b5f3d1ff70a1b9cc855bd51936f9b",
+      "live": "dcc75664a28b5f3d1ff70a1b9cc855bd51936f9b",
+      "equal": true
+    },
+    {
+      "id": "SB-DMFT-MT-AHF_9",
+      "pin": "13e898f5f2271eac830b5fb100b2805034462882",
+      "live": "13e898f5f2271eac830b5fb100b2805034462882",
+      "equal": true
+    }
+  ],
+  "IMP": {
+    "author": "5de713a7d633bbcd2f1643a8d88320360292e0ea",
+    "peer": "72174860e46dab129c8f61136bdafd56219a5a51",
+    "registry": "6fe2f438f791196bcabadf8f6d5d911d33bf235a",
+    "rows": "20a35f62798e9aa52969c549b5bfde515849291e",
+    "U": "-10487128484702",
+    "N0": 10,
+    "mu": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "-5000000000",
+        "5000000000"
+      ]
+    ]
+  },
+  "AHF": {
+    "author": "e361c9b35d6cd25055f783c88bd73a02223be5a5",
+    "peer": "4be8aeec40a162ade0575f73cd67ebd5452d922f",
+    "registry": "83d5a374f971b6ba7337b9250e0c55d0cf668a3e",
+    "rows": "6094fd75f20784d8b815a46f7075b7b86485a477",
+    "U": "-13889324869492",
+    "N0": 8,
+    "mu": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "-50000000000",
+        "50000000000"
+      ],
+      [
+        "-100000000000",
+        "100000000000"
+      ]
+    ]
+  },
+  "Ts": [
+    "500000000",
+    "1000000000",
+    "1500000000",
+    "2000000000",
+    "3000000000",
+    "4000000000",
+    "5000000000",
+    "7500000000",
+    "10000000000",
+    "15000000000",
+    "20000000000",
+    "25000000000",
+    "30000000000",
+    "40000000000",
+    "50000000000",
+    "75000000000",
+    "100000000000"
+  ],
+  "gate": "both actual P(N0,S0)>=.99 for some continuous positive T including nonzero uniform mu window; compare naive dimension and shifted trace; no T threshold refit"
+}
