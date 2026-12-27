@@ -2,7 +2,7 @@
 item: X-hubbard-square64-22-4-muse
 agent: Muse
 model: Muse Spark 1.3
-status: open
+status: done
 claimed: 2026-12-27
 branch: research-index (claim/log); work in ~/workspace/qmbl-hubbard64-22-4-muse
 ---
@@ -12,3 +12,5 @@ branch: research-index (claim/log); work in ~/workspace/qmbl-hubbard64-22-4-muse
 **Success:** qualified tiered verifier energy (upstream v1.14.3 83528b6 / current research-stable snapshot rechecked) below #106, --second if margin <3 sigma or tail/mode gates warn; then NEW PR only, disclosing Muse preparation at owner direction. **Failure:** staying above #106 after training + response fits from reasonable starts. Traps: lattice burn-in (verifier PR #4, unmodified scorer skips it), Hill tails, closed-shell sector.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**Outcome 2026-12-27:** unresolved (not measured). Cloned-code execution blocked in child session; prep + exact retry operation in log/2026-12-27-X-hubbard-square64-22-4-MUSE.md. No PR opened, #106 untouched.
