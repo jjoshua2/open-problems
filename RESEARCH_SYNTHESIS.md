@@ -2886,3 +2886,7 @@ Actual H2 R=7/5 bohr, fixed1+1 M0 full continuum, nuclear+5/7 once, prior E0∈[
 ## Little-group and rank-two transfer under frustration (December 27)
 
 [J1J2 square16 exact spectral transfer](research/certified-J1J2-P16-first-excitation-symmetry-transfer/INDEPENDENT_AUDIT.md): tV signed-sector spectral counting generalizes with exact Casimir and exchange parity rather than spinflip alone. .4 triplet (π,π) A1, held-out .6 simple k0 B1 singlet; both gap width <.000005J. Same coarse k0 even-spin-inversion ground/first at .6 requires rank-two lift; exact Gram and Casimir permit final finer irrep distinction. All 76 independent PSDs pass. A generic rank-one lift fails by exact 2D span below next pole, not a universal obstruction to finer symmetry. No phase inference.
+
+## Finite first-level crossing via isolated spectral families (December 27)
+
+[Exact J1J2 crossing](research/certified-J1J2-P16-finite-first-excitation-crossover/INDEPENDENT_AUDIT.md): complete midpoint signed spectral count plus exact Casimir and perturbation bounds isolates three invariant symmetry families throughout a wider interval, so independent narrow sector-minimum inertia proves actual first excitation crossing, not just two competing trial levels. Tight auxiliary crossing bracket width1e−10, triplet ππ A1 vs k0 B1 singlet; no unique root/TDL claim. Reusable method: expensive full-space count once with margin, then inexpensive exact block endpoint bisection. This extends earlier .4/.6 heldout proof quantitatively.

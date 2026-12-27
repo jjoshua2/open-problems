@@ -1,0 +1,214 @@
+{
+  "title": "Actual finite 4x4 periodic J1-J2 first-excitation crossover, auxiliary coupling family",
+  "model": {
+    "sites": 16,
+    "boundary": "P",
+    "spin": "1/2",
+    "J1": 1,
+    "convention": "total physical S_i·S_j; official Pauli totals divided by 4"
+  },
+  "crossing": {
+    "openBracket": [
+      "0.4078012574",
+      "0.4078012575"
+    ],
+    "width": "0.0000000001",
+    "leftLower": "S=1, momentum (π,π), A1",
+    "rightLower": "S=0, momentum (0,0), B1",
+    "ground": "unique S=0, momentum (0,0), A1",
+    "leftStrictGap": "514/1000000000000",
+    "rightStrictGap": "85/1000000000000",
+    "scope": "at least one actual finite first-excitation switch in auxiliary coupling bracket; no unique root/count, no bulk phase or TDL, no new official instance IDs"
+  },
+  "audit": {
+    "status": "FULL PASS",
+    "fullM0Dim": 12870,
+    "blocks": 36,
+    "midpointPSD": 38,
+    "midpointResidualEntries": 1134176,
+    "endpointInertia": 28,
+    "endpointExactDivisions": 3120168,
+    "allExactByteReadback": true
+  },
+  "files": [
+    {
+      "name": "AUTHOR.md",
+      "sha": "053939e6f9b8382a9fe422602bae6c04d4849534",
+      "chars": 8588,
+      "byteReadback": true
+    },
+    {
+      "name": "endpoint-wide.json",
+      "sha": "89041267506369f114c121caed2d1362b57a1d39",
+      "chars": 22533,
+      "byteReadback": true
+    },
+    {
+      "name": "endpoint-narrow.json",
+      "sha": "a9131255f46d76c5c345cbe9d40a77b64c0aab65",
+      "chars": 15029,
+      "byteReadback": true
+    },
+    {
+      "name": "endpoint-tight.json",
+      "sha": "372216a853e8a7184f03e7f522b3ae74c3052e2c",
+      "chars": 19395,
+      "byteReadback": true
+    },
+    {
+      "name": "midpoint-rows.json",
+      "sha": "5b136083ae2d4c490ebc4566b453c5b8495fffa6",
+      "chars": 28916,
+      "byteReadback": true
+    },
+    {
+      "name": "author-replay.js",
+      "sha": "aeaa4c19813e779cedebdb8e105fea26274d374b",
+      "chars": 13885,
+      "byteReadback": true
+    },
+    {
+      "name": "pure-spin-q.json",
+      "sha": "fcf7b49a0be33b62b66b97e9024e41a59d7b898f",
+      "chars": 7295,
+      "byteReadback": true
+    },
+    {
+      "name": "INDEPENDENT_AUDIT.md",
+      "sha": "5d894b3f7b36ef594afd2ef9f90931ec1c3250b3",
+      "chars": 9100,
+      "byteReadback": true
+    },
+    {
+      "name": "independent-rows.json",
+      "sha": "4c8feb78673cce26e0301446a743ba1ab8eb6264",
+      "chars": 17084,
+      "byteReadback": true
+    },
+    {
+      "name": "independent-build.js",
+      "sha": "f594012a0f37dc6fee03593badf96c2f6e4af276",
+      "chars": 4478,
+      "byteReadback": true
+    },
+    {
+      "name": "independent-psd.js",
+      "sha": "0a36cc8c14f26015dd026107c8708cafd73e68dc",
+      "chars": 2296,
+      "byteReadback": true
+    },
+    {
+      "name": "independent-endpoint.js",
+      "sha": "ee920406e09f186fec2e2fadfb87c653e05154b2",
+      "chars": 974,
+      "byteReadback": true
+    },
+    {
+      "name": "prior/AUTHOR.md",
+      "sha": "e4d07bd0500962e94e72bb12e1f53bd2e1413c09",
+      "chars": 10807,
+      "byteReadback": true,
+      "commit": "35f749f45a6219c9f545bdabb79194dd71d41edf"
+    },
+    {
+      "name": "prior/INDEPENDENT_AUDIT.md",
+      "sha": "bf0e71ed4023a337e83d274d0e6ad349ad1312f3",
+      "chars": 37778,
+      "byteReadback": true,
+      "commit": "35f749f45a6219c9f545bdabb79194dd71d41edf"
+    },
+    {
+      "name": "prior/README.md",
+      "sha": "20a3f9e496eb2dc83b0ca50d199414e42ffef1c8",
+      "chars": 1447,
+      "byteReadback": true,
+      "commit": "35f749f45a6219c9f545bdabb79194dd71d41edf"
+    },
+    {
+      "name": "prior/author-replay.js",
+      "sha": "09b0a3c2399ca139787efff0a0d7dcd6e487405e",
+      "chars": 13674,
+      "byteReadback": true,
+      "commit": "35f749f45a6219c9f545bdabb79194dd71d41edf"
+    },
+    {
+      "name": "prior/independent-receipts.json",
+      "sha": "fcc4fcf0c718a508810eb18d706a1771f4d4118c",
+      "chars": 37531,
+      "byteReadback": true,
+      "commit": "35f749f45a6219c9f545bdabb79194dd71d41edf"
+    },
+    {
+      "name": "prior/prior-ground-README.md",
+      "sha": "d23469440cf35ace323b64fe83a7fa555d7788b4",
+      "chars": 2226,
+      "byteReadback": true,
+      "commit": "35f749f45a6219c9f545bdabb79194dd71d41edf"
+    },
+    {
+      "name": "prior/rows04.json",
+      "sha": "5b8d92f40c6a460076546845b99a8c767b2d6bb3",
+      "chars": 21783,
+      "byteReadback": true,
+      "commit": "35f749f45a6219c9f545bdabb79194dd71d41edf"
+    },
+    {
+      "name": "prior/rows06.json",
+      "sha": "556ac3ac1ad325533a6b0b4df9045a00dc15baca",
+      "chars": 23585,
+      "byteReadback": true,
+      "commit": "35f749f45a6219c9f545bdabb79194dd71d41edf"
+    },
+    {
+      "name": "prior/source04.json",
+      "sha": "7f6d69d26221c12676462d864f4a884d783a9930",
+      "chars": 23637,
+      "byteReadback": true,
+      "commit": "35f749f45a6219c9f545bdabb79194dd71d41edf"
+    },
+    {
+      "name": "prior/source06.json",
+      "sha": "4fe5827d2e6a74d86dbe681bd7d6deb271faffe9",
+      "chars": 28612,
+      "byteReadback": true,
+      "commit": "35f749f45a6219c9f545bdabb79194dd71d41edf"
+    },
+    {
+      "name": "prior/sources.json",
+      "sha": "258fd446943faf79a3f68f0e1160aeaf9f5dff12",
+      "chars": 836,
+      "byteReadback": true,
+      "commit": "35f749f45a6219c9f545bdabb79194dd71d41edf"
+    },
+    {
+      "name": "prior/sources_controls.md",
+      "sha": "78d186293180365aeacc69e721217b1647ae749e",
+      "chars": 17936,
+      "byteReadback": true,
+      "commit": "35f749f45a6219c9f545bdabb79194dd71d41edf"
+    },
+    {
+      "name": "prior/verify-peer.js",
+      "sha": "916c97fc96a2c7deb1b71577408ec379eca3a34e",
+      "chars": 10137,
+      "byteReadback": true,
+      "commit": "35f749f45a6219c9f545bdabb79194dd71d41edf"
+    },
+    {
+      "name": "official/square_16_P_0.4.json",
+      "sha": "7f6d69d26221c12676462d864f4a884d783a9930",
+      "chars": 23637,
+      "byteReadback": true,
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "liveSame": true
+    },
+    {
+      "name": "official/square_16_P_0.6.json",
+      "sha": "4fe5827d2e6a74d86dbe681bd7d6deb271faffe9",
+      "chars": 28612,
+      "byteReadback": true,
+      "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "liveSame": true
+    }
+  ]
+}

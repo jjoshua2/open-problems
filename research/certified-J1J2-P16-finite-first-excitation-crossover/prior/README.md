@@ -1,0 +1,7 @@
+# Exact finite square16 J1–J2 first-excitation identity
+Actual 4×4 periodic spin-½ J1=1, J2=.4 and .6. Physical total S·S energies (raw QMBL Pauli values /4).
+- .4: ground unique S0 k0 A1; first exactly S1 at (π,π), axial even/exchange even (A1), three full degenerate vectors. Gap [0.716162363210,0.716165745910].
+- .6: ground unique S0 k0 A1; first simple S0 k0 B1, axial even/exchange odd. Refined gap [0.108904152240,0.108907599321] (initial conservative upper .108909000000 remains). Two-dimensional pure singlet span and rank-two exact exclusion required in actual coarse symmetry block. One-direction rank lift there cannot resolve two below gate.
+Both physical gaps and exact separation margins pass; no numerical ED record, TDL/phase or crossing-location claim. Older six-coupling rigorous ground/gap proof credited; no improvement of its intervals claimed.
+
+Run node verify-peer.js (separate independent literal geometry, orbit BFS, 76 exact positive Gram residual checks, Casimir and scalar arithmetic) or node author-replay.js (author's full exact replay and full-coordinate matrix/action control). Both use frozen q from rows04/06.json. See AUTHOR.md, INDEPENDENT_AUDIT.md, sources_controls.md and independent-receipts.json. Exact author thresholds preserved, including stronger scoped nonwins. source04/06.json immutable official files; sources.json records pin and prior provenance. No registry/public edits performed in packaging.
