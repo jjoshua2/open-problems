@@ -1,0 +1,101 @@
+{
+  "block": [
+    {
+      "event": "mott",
+      "states": 70,
+      "links": 560,
+      "maxOut": 14,
+      "maxIn": 2,
+      "norm2": "28",
+      "cap": "950864",
+      "priorFails": true
+    },
+    {
+      "event": "cdw",
+      "states": 2,
+      "links": 28,
+      "maxOut": 14,
+      "maxIn": 1,
+      "norm2": "14",
+      "cap": "108196",
+      "priorFails": true
+    }
+  ],
+  "tangents": {
+    "crossNorm2Upper6": "20499731",
+    "singleBlockCap6": "934632",
+    "precedingCrossFails": true,
+    "rows": [
+      {
+        "name": "mott--1-8-0",
+        "event": "mott",
+        "sign": -1,
+        "lambda": 8,
+        "alpha": 0,
+        "floor": "-17472952992478",
+        "bound": "879517813120",
+        "minP": "167573189677"
+      },
+      {
+        "name": "mott-1-4-0",
+        "event": "mott",
+        "sign": 1,
+        "lambda": 4,
+        "alpha": 0,
+        "floor": "-9169175708426",
+        "bound": "316908694773",
+        "minP": "2477272108815735"
+      },
+      {
+        "name": "cdw--1-16-0",
+        "event": "cdw",
+        "sign": -1,
+        "lambda": 16,
+        "alpha": 0,
+        "floor": "-11104093167641",
+        "bound": "41705167508",
+        "minP": "104798726983426"
+      },
+      {
+        "name": "mott-1-1-0",
+        "event": "mott",
+        "sign": 1,
+        "lambda": 1,
+        "alpha": 0,
+        "floor": "-10509532777887",
+        "bound": "-72722290367",
+        "minP": "241998803380800"
+      },
+      {
+        "name": "mott-1-4-1",
+        "event": "mott",
+        "sign": 1,
+        "lambda": 4,
+        "alpha": 1,
+        "floor": "-9597367416553",
+        "bound": "209860767741",
+        "minP": "19908865839999792"
+      },
+      {
+        "name": "mott--1-4-1",
+        "event": "mott",
+        "sign": -1,
+        "lambda": 4,
+        "alpha": 1,
+        "floor": "-14240725468896",
+        "bound": "950978745344",
+        "minP": "151604397682"
+      },
+      {
+        "name": "cdw--1-16-1",
+        "event": "cdw",
+        "sign": -1,
+        "lambda": 16,
+        "alpha": 1,
+        "floor": "-13705723483328",
+        "bound": "204307062238",
+        "minP": "6069697753101"
+      }
+    ]
+  }
+}

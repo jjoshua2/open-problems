@@ -1,0 +1,204 @@
+{
+  "states": 4900,
+  "edges": 39200,
+  "minQ6Margin": "71627746486066",
+  "Vmin": "40648790822",
+  "Vmax": "121380414076",
+  "rows": [
+    {
+      "name": "mott--1-8-0",
+      "floor": "-17472952992478",
+      "bound": "879517813120",
+      "minP": "167573189677",
+      "site": 69
+    },
+    {
+      "name": "mott-1-4-0",
+      "floor": "-9169175708426",
+      "bound": "316908694773",
+      "minP": "2477272108815735",
+      "site": 0
+    },
+    {
+      "name": "cdw--1-16-0",
+      "floor": "-11104093167641",
+      "bound": "41705167508",
+      "minP": "104798726983426",
+      "site": 955
+    },
+    {
+      "name": "mott-1-1-0",
+      "floor": "-10509532777887",
+      "bound": "-72722290367",
+      "minP": "241998803380800",
+      "site": 0
+    },
+    {
+      "name": "mott-1-4-1",
+      "floor": "-9597367416553",
+      "bound": "209860767741",
+      "minP": "19908865839999792",
+      "site": 0
+    },
+    {
+      "name": "mott--1-4-1",
+      "floor": "-14240725468896",
+      "bound": "950978745344",
+      "minP": "151604397682",
+      "site": 69
+    },
+    {
+      "name": "cdw--1-16-1",
+      "floor": "-13705723483328",
+      "bound": "204307062238",
+      "minP": "6069697753101",
+      "site": 0
+    }
+  ],
+  "block": [
+    {
+      "event": "single",
+      "states": 70,
+      "links": 560,
+      "maxOut": 14,
+      "maxIn": 2,
+      "norm2": "28",
+      "cap": "950864",
+      "priorFails": true
+    },
+    {
+      "event": "single-gram",
+      "norm2": "20499731",
+      "cap": "934632",
+      "priorFails": true
+    },
+    {
+      "event": "alt",
+      "states": 2,
+      "links": 28,
+      "maxOut": 14,
+      "maxIn": 1,
+      "norm2": "14",
+      "cap": "108196",
+      "priorFails": true
+    }
+  ],
+  "chunks": [
+    {
+      "sha": "7287c0d3419e1a1208a2fac9878551eec5e05f49",
+      "count": 3000,
+      "start": 0,
+      "bytes": 74102,
+      "verified": true
+    },
+    {
+      "sha": "96891dccaf724b624316947673711306d0baa344",
+      "count": 1900,
+      "start": 3000,
+      "bytes": 46696,
+      "verified": true
+    },
+    {
+      "sha": "ba06ed28cc7376edd86b6a0899c37d5aefc15d4c",
+      "count": 2450,
+      "start": 0,
+      "bytes": 57674,
+      "verified": true
+    },
+    {
+      "sha": "d5d743601074e19f5942eefc04ed915ba311d127",
+      "count": 2450,
+      "start": 2450,
+      "bytes": 57674,
+      "verified": true
+    },
+    {
+      "sha": "4e9546e09aa110a59ddde3a5ee9595cc5236b6b7",
+      "count": 2450,
+      "start": 0,
+      "bytes": 61901,
+      "verified": true
+    },
+    {
+      "sha": "67d437fafa92eae08352f301142b54f40de41fc7",
+      "count": 2450,
+      "start": 2450,
+      "bytes": 61901,
+      "verified": true
+    },
+    {
+      "sha": "7049ed6c42e87c83dda2fb26e3628186192167a6",
+      "count": 2450,
+      "start": 0,
+      "bytes": 60402,
+      "verified": true
+    },
+    {
+      "sha": "d85579a00148d89c1998b35ff68dfd65f37c8f3f",
+      "count": 2450,
+      "start": 2450,
+      "bytes": 60402,
+      "verified": true
+    },
+    {
+      "sha": "9d36d958799b5dabfd905e96ccd2a709cd24a150",
+      "count": 2450,
+      "start": 0,
+      "bytes": 60745,
+      "verified": true
+    },
+    {
+      "sha": "07c8b144aad38294087da046eec5b8539b784bd5",
+      "count": 2450,
+      "start": 2450,
+      "bytes": 60745,
+      "verified": true
+    },
+    {
+      "sha": "e6a9948201b11e5281ce47a06d5b52898cb9417c",
+      "count": 2450,
+      "start": 0,
+      "bytes": 63016,
+      "verified": true
+    },
+    {
+      "sha": "6538a55c0474fd23fc3fee3821a590bc5554bd6b",
+      "count": 2450,
+      "start": 2450,
+      "bytes": 63016,
+      "verified": true
+    },
+    {
+      "sha": "bc4ea5717bf6192ce72ffbf3203b3442f654e070",
+      "count": 2450,
+      "start": 0,
+      "bytes": 57662,
+      "verified": true
+    },
+    {
+      "sha": "0047650f68eaaa25d2ebd3a06150ca5be3b80146",
+      "count": 2450,
+      "start": 2450,
+      "bytes": 57662,
+      "verified": true
+    },
+    {
+      "sha": "744ba666de50333ae18bb1146ff64f300e078f17",
+      "count": 2450,
+      "start": 0,
+      "bytes": 54972,
+      "verified": true
+    },
+    {
+      "sha": "e4ebd3e898527cfdcef2c0fdcd8f9238ae9c6302",
+      "count": 2450,
+      "start": 2450,
+      "bytes": 54972,
+      "verified": true
+    }
+  ],
+  "contrast": {
+    "singleMinusAlt": "275203527265",
+    "neither": "78777019372"
+  }
+}

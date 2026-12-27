@@ -2499,3 +2499,14 @@ Actual finite Pauli ferromagnetic H=−ΣNN ZZ−hΣX,J1, simple open subgraphs 
 | 3.82 | .503 |
 | 3.85 | .832 |
 | 3.90 | 1.200 |
+
+## Actual HH O8 perfect singly occupied vs alternating charge mask contrast
+
+Actual HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 open O8 fixed4+4, t1,U8,ω1/4,g1/2 unshifted n,no zero point, official pin/live e42abdcb54ce5d181de605346083d15165b73c1d. Existing exact interval [−11.037635194564,−10.436810487520] total unchanged; nominal BE2/3 approximate unknown sign. Complete squares H≥−8+T+6D doublons, full oscillator no cutoff. Literal spin-major CAR 4900 states/39200 directed/19600 unordered physical hopping−1. P_S all sites exactly singly occupied (70 masks), P_A exactly two alternating doublon/empty patterns (2 masks), disjoint projectors tensor full oscillator. Independently audited retained coherent refinement separate (not pointwise dominance assumed): H≥−8+.5 H_e6+.5 L6+V, L6−3.103863037102, original q6 and all39200 directed endpoint floors exact, overlap e^-4<1/50, weighted oscillator allocations sum once. Seven exact bounded charge tangents H±λP using bare or coherent forms, all7×4900 directed positive witness rows, sign+ lower (floor−U)/λ, sign− upper (U−floor)/λ; chosen post numerical proposal no optimizer optimum. Bare strongest P_S≥.316908694773 λ4, ≤.879517813120 λ8, P_A≤.041705167508 λ16. Thus p_single−p_alt≥.275203527265 and p(neither)≥.078777019372 by orthogonality. λ1 lower negative nonwin and coherent selected weaker, no all-grid/whole-family impossibility. Independent block controls: PTP=0, PHP floors−8/16, QHQ≥global L; QHP=QTP, exact cross 70/560 max14×2 and2/28 max14×1, norm²≤28/exact14, sharpened P_S via positive70-vector B†B row ceiling20.499731; Cauchy square positivity grid gives P_S<.950864/<.934632, P_A<.108196, weaker than tangents (previous steps fail). All ground mixtures via linearity/purification. Perfect occupancy events only, no general Mott/CDW or oscillator separability, phase/thermal/TDL/energy claim. Prior nonuniform oscillator physical result separate. Author484ca8ae3f7f735daafa00ba828ffef865972d5a detached0bf9f7637a412ec6ebffa29280e9cfa97c10b79f, independent eddbc5b07742d168802cd11e7c2a34e11cd13749, all16 chunks and exact original donor. [Independent full proof](research/certified-HH-O8-finite-charge-projector-contrast/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Ground physical occupancy observable | Certified bound |
+|---|---|---:|
+| HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | Probability all sites singly occupied | [.316908694773,.879517813120] |
+| HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | Probability either perfect doublon/empty alternation | ≤.041705167508 |
+| HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | p_single−p_alt | ≥.275203527265 |
+| HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | p(neither) | ≥.078777019372 |

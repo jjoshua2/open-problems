@@ -1,0 +1,29 @@
+{
+  "title": "Actual HH O8 exact finite charge-projector contrast",
+  "status": "author exact, peer pending",
+  "commit": "0bf9f7637a412ec6ebffa29280e9cfa97c10b79f",
+  "tree": "d212e939ba145b1600bd834be17f5dfe65b1b9d3",
+  "files": {
+    "mott--1-8-0-0.json": "ba06ed28cc7376edd86b6a0899c37d5aefc15d4c",
+    "mott--1-8-0-2450.json": "d5d743601074e19f5942eefc04ed915ba311d127",
+    "mott-1-4-0-0.json": "4e9546e09aa110a59ddde3a5ee9595cc5236b6b7",
+    "mott-1-4-0-2450.json": "67d437fafa92eae08352f301142b54f40de41fc7",
+    "cdw--1-16-0-0.json": "7049ed6c42e87c83dda2fb26e3628186192167a6",
+    "cdw--1-16-0-2450.json": "d85579a00148d89c1998b35ff68dfd65f37c8f3f",
+    "mott-1-1-0-0.json": "9d36d958799b5dabfd905e96ccd2a709cd24a150",
+    "mott-1-1-0-2450.json": "07c8b144aad38294087da046eec5b8539b784bd5",
+    "mott-1-4-1-0.json": "e6a9948201b11e5281ce47a06d5b52898cb9417c",
+    "mott-1-4-1-2450.json": "6538a55c0474fd23fc3fee3821a590bc5554bd6b",
+    "mott--1-4-1-0.json": "bc4ea5717bf6192ce72ffbf3203b3442f654e070",
+    "mott--1-4-1-2450.json": "0047650f68eaaa25d2ebd3a06150ca5be3b80146",
+    "cdw--1-16-1-0.json": "744ba666de50333ae18bb1146ff64f300e078f17",
+    "cdw--1-16-1-2450.json": "e4ebd3e898527cfdcef2c0fdcd8f9238ae9c6302",
+    "q6-0.json": "7287c0d3419e1a1208a2fac9878551eec5e05f49",
+    "q6-3000.json": "96891dccaf724b624316947673711306d0baa344",
+    "README.md": "e6cb0d485695ec1b1d007619c1b1c2274791468a",
+    "verify.js": "7153fcf1021140b00a890646858441a399f02620",
+    "index.json": "d599eca80f2bff4ca7367da01a98823f3dfdc5fa",
+    "rows.json": "e53eeadf39eb77421b4054bbf2aca47ef04bca0a",
+    "source.json": "30bc83d3d9e54d0ef1dc2de74dea8fea1c9f60c1"
+  }
+}
