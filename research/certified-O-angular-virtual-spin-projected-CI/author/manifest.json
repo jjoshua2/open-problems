@@ -1,0 +1,40 @@
+{
+  "status": "AUTHOR exact PASS primary .05, nominal stretch nonwin, pure S1 trial Mz1/Mz0",
+  "instance": [
+    "Atom/O_q0_s0_none",
+    "Atom/O_q0_s2_none"
+  ],
+  "files": {
+    "model.js": "81d13c214e8e74146c5be790e0e5d8b4cd104281",
+    "proposal.js": "f7ed07db54ed674bddacc65f72b7f2343c371a97",
+    "exact-CI.js": "5d8b9935910d9afc9e24ec9aabf12fb525a7c1f6",
+    "seed-screen.json": "3cef94be1e127992845accd66f07ac18159d8906",
+    "prior-seed.json": "d8c8b3faf502755a142d5169188f0f042be48279",
+    "prior-rows.json": "c3844bada398b47ac579b5db7b60ef8af910e757",
+    "transfer-rows.json": "2d82a94a60419bf24e157f9dcae624a965448f50",
+    "priorAnchor.json": "9f61b2ac74deb906227c72036362a912d9df9b5c",
+    "priorSP.json": "5d700585ea9553bd8561b1f68e28dffaef3cdff2",
+    "priorD.json": "9519f486348068f3beca0700c3562d91b6ae1180",
+    "transferAnchor.json": "740d41f231febfdfabfd03fdab25c8ebefe6eb69",
+    "transferSP.json": "6761329b750794aa0ec5a136b11a470b792e80ef",
+    "transferD.json": "8892087019b2e9e439171d3b2b36474d83ce37f4",
+    "source-Mz0.json": "0b692c6889a04953649e52570b34149bb7dd80f2",
+    "source-Mz1.json": "ce5dd9744d545b9dda543c4dd56d6a19c6ff9966",
+    "prior-O-signed-author.json": "69cd6b648746050fc73d98d07274ee8fc3302b5d",
+    "prior-O-signed-peer.json": "1eeae483ee523737200d6e456914f3fc513c59a4",
+    "prior-O-exact-rows.json": "9b8c5e3d05ab73c7e52e79d442c0d8ccfc796025",
+    "prior-O-upper-author.json": "2fbcb366c57b1edabf96a7e183f9b4d4e2a33aad",
+    "prior-O-upper-peer.md": "2360f4019bc4bf2f10286d19cc5635ef2149c12b",
+    "prior-upper-ledger.md": "09dadea96a0644e18fe5ed17b7b9317ffc877b2f",
+    "N-author.json": "964086de7d00c2d40ae9031c21db0656914b8d61",
+    "prereg.json": "e07c24e88639f01aa4b1bc4084cadfedcc31e682",
+    "spin.js": "e60d63fb70372259cb10c5833221e6d216b700d7",
+    "spin-proof.json": "2a39b580e630c6e94ae7e1edd76f8b0fdb4ca85b",
+    "spinProjected.json": "740275fd7353e604923cce1aad97a37d2cffb784",
+    "spinLowered.json": "97f539fd37813015811e236246af969046e43689",
+    "verify.js": "a62eaf183a09aa5a830d7b18348afbfeec4ff669",
+    "rows.json": "342990cf59d9712a2002a28dccdff1195ed5355c",
+    "comparisons.json": "f4031b0b3747df2dc803804ff98a58d28ff41bee",
+    "AUTHOR.md": "22cc1e442be250631a66ae98d7cd3b083c8b1cb6"
+  }
+}

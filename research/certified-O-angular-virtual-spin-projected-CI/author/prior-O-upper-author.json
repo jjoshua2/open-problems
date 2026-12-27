@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "scope": "actual four N/O continuum fixed Mz physical only; hosted exact, pending peer",
+  "files": {
+    "verify.js": "21d9f1cdbbdaceb52d0d4bf5c50e218e48635cc2",
+    "exact_rows.json": "9b8c5e3d05ab73c7e52e79d442c0d8ccfc796025",
+    "official_sources.json": "49a22bb8d43f3b8151d09f3943ec97241a374a09",
+    "prior_anchors.json": "69a4c16e93b3936ff9946166cadacbe9009f6533",
+    "README.md": "7e26b702f7e7b3e2dab0e5f23bf94e2a5c41d62c",
+    "LICENSE.source": "b4ef87f2b60a214ca3eb2819f899940fb1ef0c2b"
+  }
+}

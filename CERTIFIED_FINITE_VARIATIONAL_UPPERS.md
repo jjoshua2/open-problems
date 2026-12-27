@@ -1255,3 +1255,12 @@ Actual HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.524404, prior exact dense c
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.524404 | -590716171193/320000000000 t/site | -590716171193/10000000000 | Exact 65 electronic determinant coherent-isometry trial |
+
+## Neutral O held-out angular multizeta and spin-projected CI exact upper (December 27)
+
+Actual neutral all-electron oxygen fixed5+3 and4+4. Prior U−73.922799084484 reproduced exact rational anchor. Fixed14 spatial dictionary N→O radial transfer 9 bare screened seeds; virtual exponents2.05/3/2.5 fixed, no tuning or core-hole expansion. Transferred bare−74.755861219598, prior matched SP248−74.238272619167/D6993−74.323933170585 and transfer SP248−74.823646584975/D6993−74.895338143904. Exact matched D gain [.071691558929,.071691558930] and transferred prior-radial D improvement [.571404973318,.571404973319]. Exact S1 projection using A=S−S+ polynomial and literal spin ladder, direct projected 6931 and lowered10062 nonzero maps, both exact U−74.895338143904 Ha. True gain [.972539059420,.972539059421], primary .05 PASS. Independent all8 energy rows, all9 exact radial seed controls, complete support census and spin-ladder maps. Nominal VMC still stronger ~.17165 Ha, tighter Mz0 +2σ miss .171492856096; no actual ground spin/phase or record. [Independent FULL PASS](research/certified-O-angular-virtual-spin-projected-CI/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/O_q0_s0_none | −74.895338143904 Ha | −74.895338143904 | Exact S1 projected and spin-lowered angular multizeta CI |
+| Atom/O_q0_s2_none | −74.895338143904 Ha | −74.895338143904 | Exact S1 projected angular multizeta CI |

@@ -133,3 +133,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## HH O32 fixed conditional coherent isometry paired CI continuation (December 27)
 
 [Independent FULL PASS](research/certified-HH-O32-SCF-65CI-matched-nonwin/independent/INDEPENDENT_AUDIT.md): joint A/Slater optimization negligible .00195 t improvement; fixed65 determinant CI yields strict new upper−59.071617119300, true gain≥.027307046383 total, below .05 gate. Nonlocal CI improvement .02535 vs matched local .00468 (~5.41×), equal support size, no general timing/physical ground covariance inference. Exact untruncated coherent isometry and Wick/CAR contraction; nominal DMRG still1.02438 stronger.
+
+## Oxygen holds out strong N-scaled angular multizeta transfer (December 27)
+
+[Independent FULL PASS](research/certified-O-angular-virtual-spin-projected-CI/independent/README.md): fixed inherited N virtual scales and bounded radial seed transfer give exact O U−74.895338143904, strict gain≥.972539059420 Ha. Same-dictionary matched transfer D gain .571404973318 vs prior seed D; extra angular D vs same transferred SP adds .071691558929. No core-hole expansion or tuning, true S1 trial verified by exact projection/lowering. Existing signed core constraints tighten d .66314→.71177. Nominal VMC still ~.17165 Ha stronger, not actual spin or phase. Strong heldout evidence B/C/N/O radial/virtual scaling is useful without forcing universal law.
