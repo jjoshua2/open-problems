@@ -1,0 +1,36 @@
+{
+  "method": "conventional",
+  "budget": 128,
+  "parts": [
+    {
+      "i": 0,
+      "sha": "9459a194876098589fc3dc225d66c560c7c8c53d",
+      "chars": 100000
+    },
+    {
+      "i": 1,
+      "sha": "6bacfc457dfb5557aaf2ea3f990820a48aba419a",
+      "chars": 100000
+    },
+    {
+      "i": 2,
+      "sha": "17202c0b4c529d6fe86d291ffd5e1a2cc052aa62",
+      "chars": 100000
+    },
+    {
+      "i": 3,
+      "sha": "cf46e303f1c4113245cf69c2f5299f414f3fc561",
+      "chars": 100000
+    },
+    {
+      "i": 4,
+      "sha": "0ac611beb0738b8ca97d4c868909992e0af4f538",
+      "chars": 100000
+    },
+    {
+      "i": 5,
+      "sha": "a497a61730414b2b6ff9ac0871ca289461859e42",
+      "chars": 10911
+    }
+  ]
+}

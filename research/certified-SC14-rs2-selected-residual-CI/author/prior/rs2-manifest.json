@@ -1,0 +1,77 @@
+{
+  "description": "SC14 rs2 heldout high-spin sector and explicit upper author proof; audit pending",
+  "files": [
+    {
+      "file": "spin-verify.js",
+      "sha": "62c2287019fbabb4c9fe199dc6075ade8b14a0f7",
+      "chars": 17233
+    },
+    {
+      "file": "spin-rows.json",
+      "sha": "7f64b27a157ffe5b598208e0ec227b263a83f4ee",
+      "chars": 87559
+    },
+    {
+      "file": "README.md",
+      "sha": "703108a71483d14a2c97999bca5ec0397ea6c56c",
+      "chars": 6478
+    },
+    {
+      "file": "donor-table.json",
+      "sha": "dadb3a2e8284ec8bcdefcc3cb0103e6a67822782",
+      "chars": 6184
+    },
+    {
+      "file": "fixed-dilation.json",
+      "sha": "792486f24715a6c00433e16254199924b1bc87cb",
+      "chars": 682
+    },
+    {
+      "file": "odd-780-rows.json",
+      "sha": "305d51dcf6b85c1391bf1873ec094b61c879536d",
+      "chars": 14230
+    },
+    {
+      "file": "U-verify.js",
+      "sha": "f7a2e6d9f0410a764d29893f60f062d506c4be6f",
+      "chars": 13224,
+      "existing": true
+    },
+    {
+      "file": "U-rows.json",
+      "sha": "6439715c4e210a091517ccc411852c195b79edba",
+      "chars": 6155,
+      "existing": true
+    },
+    {
+      "file": "prior/matrix.json",
+      "sha": "df0360aba85be6ba830498d5fccedf589f10a451",
+      "chars": 2193028,
+      "existing": true
+    },
+    {
+      "file": "prior/q.json",
+      "sha": "fff5b3354379c98852ff2e9c63fd44e273bdfffd",
+      "chars": 23467,
+      "existing": true
+    },
+    {
+      "file": "prior/alternate.js",
+      "sha": "50970ae2b8652cfb13ae4c20bc1cf2794ea27629",
+      "chars": 12925,
+      "existing": true
+    },
+    {
+      "file": "source/sc14_rs2.json",
+      "sha": "52b1cd27e4ae0f99410365b7831873328eb585d9",
+      "chars": 282057,
+      "existing": true
+    },
+    {
+      "file": "prior/donor-registry.csv",
+      "sha": "1e6631be22d315ddfe30721e4a3deee3a28bceb3",
+      "chars": 808554,
+      "existing": true
+    }
+  ]
+}

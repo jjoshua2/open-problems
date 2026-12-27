@@ -1,0 +1,21 @@
+{
+  "stats": {
+    "oldLinks": 39054,
+    "outsideLinks": 2295817,
+    "nullLinks": 1104,
+    "candidateLinks": 57694,
+    "groups": 7798,
+    "zero": 10,
+    "valid": 7788,
+    "states": 720632,
+    "pairs": 1535,
+    "rankCounts": {
+      "3": 847,
+      "4": 6941
+    }
+  },
+  "matchedTop256": true,
+  "carActions": 2334871,
+  "oldOrbits": 304,
+  "oldStates": 17213
+}

@@ -1084,3 +1084,11 @@ Actual neutral all-electron Atom/Li_q0_s1_none, exact antisymmetric three-electr
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Li_q0_s1_none | −7.477899899336 Ha | −7.477899899336 | Exact three-electron ECG residual-descendant trial |
+
+## SC14 rs2 signed residual selected-CI exact upper (December 27)
+
+Actual HEG3D/sc_14_P_7_7_2, full continuum signed Rayleigh. Prior retuned U−.039990794292, 304 orbits; exact residual screen sphere179, 7798 candidate orbits,7788 nonzero, both rankings verified. Equal128 new orbit control conventional432 U−.056870981435, EN432 U−.056924681230, EN selected312 more determinants. Posthoc conventional435 U−.057049365254 with28205 dets and matched437 U−.057114780125 with28277 dets beats EN by ≥.000190098892 Ha with five more orbit directions (not matched runtime). True gain prior→matched [.017123985830,.017123985836] Ha total, material .01 passes. Independent literal 15,703,493 CAR actions and all 5 exact intervals, full weighted Hermiticity and sparse matrices; source live/pin. Listed nominal FCIQMC−.122155 stronger, no error-band, ground-state/phase or global lower. [Independent FULL PASS](research/certified-SC14-rs2-selected-residual-CI/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| HEG3D/sc_14_P_7_7_2 | -456918241/112000000000 Ha/e | -.057114780125 Ha total | Exact signed selected continuum CI 437 orbits |

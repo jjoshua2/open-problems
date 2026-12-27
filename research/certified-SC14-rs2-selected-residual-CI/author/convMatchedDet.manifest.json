@@ -1,0 +1,36 @@
+{
+  "method": "convMatchedDet",
+  "budget": 133,
+  "parts": [
+    {
+      "i": 0,
+      "sha": "9994b2aca971d228e472a304516b038c938ed109",
+      "chars": 100000
+    },
+    {
+      "i": 1,
+      "sha": "500c965775498fae07d1b30c9168dd54dded5714",
+      "chars": 100000
+    },
+    {
+      "i": 2,
+      "sha": "9d9864170c81ca04138309f5eac9a68e120f3b26",
+      "chars": 100000
+    },
+    {
+      "i": 3,
+      "sha": "284eb6e8006035d57fe955254b500b600744e435",
+      "chars": 100000
+    },
+    {
+      "i": 4,
+      "sha": "900dc0fb22ad76c6108648a0f89ff0ea90e1ff00",
+      "chars": 100000
+    },
+    {
+      "i": 5,
+      "sha": "1cf2670bd036f9b745a369a0f0d27d7cff306860",
+      "chars": 24584
+    }
+  ]
+}

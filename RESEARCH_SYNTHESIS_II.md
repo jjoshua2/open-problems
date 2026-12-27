@@ -9,3 +9,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## Rank-dependent signed Gram profile passes after rank8-only nonwins (December 27)
 
 [tV64 joint T16000 exact proof](research/certified-tV64-V2-joint-weighted-profile-T16000/README.md): simultaneously raising rank6/7/8 local lift profile, rather than rank8 alone, lets all cheap n6–10 screens pass and produces actual lower gain .0005/site. 25 exact local PSD,297 columns, five complete joint signed blocks,5932 positive residual rows. Independent all20 new local blocks and representative joint arithmetic, all normalization/coverage verified. Retain failed rank8-only and lower profile screens; high-order correction usefulness depends on joint geometry, not individual Ritz residual. Still outside MC two-sigma. No phase claim.
+
+## SC14 rs2 actual selected-CI residual improvement (December 27)
+
+[Exact matched-support audit](research/certified-SC14-rs2-selected-residual-CI/independent/INDEPENDENT_AUDIT.md) shows an actual ≥.017123985830 Ha gain. EN wins equal orbit count slightly but adds312 determinants; posthoc conventional matched physical count beats EN by≥.000190098892, so not evidence for denominator superiority or equal wall. Stronger ansatz support improves exact result, nominal FCIQMC still lower. Prefer conventional residual selection as matched control.
