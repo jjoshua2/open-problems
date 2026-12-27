@@ -1,0 +1,61 @@
+{
+  "description": "P12 exact signed coherent upper and strict spin-reflection positivity, including independent fixed-time projector proof, all blobs byte-readback verified",
+  "files": [
+    {
+      "file": "README.md",
+      "sha": "1b83d9f98f77f7aa97948db5a15039d234c24c98",
+      "eq": true
+    },
+    {
+      "file": "verify.js",
+      "sha": "91e29d79306487224d7672b0e0663aaa9bb660d9",
+      "eq": true
+    },
+    {
+      "file": "independent/README.md",
+      "sha": "f95f865cba425dcae6d00433a19bd408b94415f0",
+      "eq": true
+    },
+    {
+      "file": "independent/verify.js",
+      "sha": "7d433a78db1bbce3ce0cdef761f8929690f9975c",
+      "eq": true
+    },
+    {
+      "file": "q/profile_0_0.json",
+      "sha": "e7f922062682276f8cb953178340b9be8b6e33f5",
+      "chars": 24983,
+      "eq": true
+    },
+    {
+      "file": "q/profile_0_1.json",
+      "sha": "93cc5a3c597784e1d070ef9a832fe74d1f7b70da",
+      "chars": 25138,
+      "eq": true
+    },
+    {
+      "file": "q/profile_1_0.json",
+      "sha": "bc11f78325db005a99f9c9e4f0dc6ee18f23ba88",
+      "chars": 24268,
+      "eq": true
+    },
+    {
+      "file": "q/profile_1_1.json",
+      "sha": "59eabb1e4a9f34cb331ff9243b40c6608f483964",
+      "chars": 24431,
+      "eq": true
+    },
+    {
+      "file": "source/chain_12_P_e4_w1_g1.json",
+      "sha": "2348c933659dca22ddc45a0504273705883df334",
+      "chars": 3163,
+      "eq": true
+    },
+    {
+      "file": "independent/receipt.json",
+      "sha": "9f55630390326699081959f969e4733264937afe",
+      "chars": 1791,
+      "eq": true
+    }
+  ]
+}

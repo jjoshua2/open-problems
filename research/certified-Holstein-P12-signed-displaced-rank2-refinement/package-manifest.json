@@ -1,0 +1,133 @@
+{
+  "description": "Separate P12 displaced rank2 refinement exact payload and independent verification; base proof retained",
+  "files": [
+    {
+      "file": "README.md",
+      "sha": "c853f380b39e146d9c7b98158eee188fab78057b",
+      "chars": 4744,
+      "eq": true
+    },
+    {
+      "file": "independent/README.md",
+      "sha": "e0efaae466b05e09f6d3420cd3dbed1f4e5c69d4",
+      "chars": 15645,
+      "eq": true
+    },
+    {
+      "file": "independent/verify.js",
+      "sha": "6e5d0a572219ba74e5b60fbe8049d69c8ab57aec",
+      "chars": 8520,
+      "eq": true
+    },
+    {
+      "file": "replay/rank2_exact.js",
+      "sha": "2591d369fd987af93bda28f88cc06c5e776d2916",
+      "chars": 5631,
+      "eq": true
+    },
+    {
+      "file": "replay/rank2_symmetry.js",
+      "sha": "ac4fde018a52d8073be525cbdb0262d8b8f3a2b6",
+      "chars": 1281,
+      "eq": true
+    },
+    {
+      "file": "replay/rank2_proposal.js",
+      "sha": "a3f8edc39fee6ce142b97aa185f5a824d03e9f20",
+      "chars": 3613,
+      "eq": true
+    },
+    {
+      "file": "replay/rank2_mix_numeric.js",
+      "sha": "7d2b6dc5d59e25ed69d77a2351a2b48ab4a211f2",
+      "chars": 2302,
+      "eq": true
+    },
+    {
+      "file": "q/canonical_0.json",
+      "sha": "770479eb55af996ea980aac92c2dbbc9e86687fa",
+      "chars": 38619,
+      "eq": true
+    },
+    {
+      "file": "q/canonical_1.json",
+      "sha": "c3db3b6cc04fe8253b68879ca889b0ba346b6e61",
+      "chars": 39740,
+      "eq": true
+    },
+    {
+      "file": "q/canonical_2.json",
+      "sha": "93df4da7d409ffa38a1bc0d0098f8afe64eefed5",
+      "chars": 40974,
+      "eq": true
+    },
+    {
+      "file": "q/canonical_3.json",
+      "sha": "028b5845d7c704e90616cd944c080f2abf6b5afb",
+      "chars": 42018,
+      "eq": true
+    },
+    {
+      "file": "replay/coherent_residual.js",
+      "sha": "91e29d79306487224d7672b0e0663aaa9bb660d9",
+      "chars": 7887,
+      "eq": true,
+      "existing": true
+    },
+    {
+      "file": "q/profile_0_0.json",
+      "sha": "e7f922062682276f8cb953178340b9be8b6e33f5",
+      "chars": 24983,
+      "eq": true,
+      "existing": true
+    },
+    {
+      "file": "q/profile_0_1.json",
+      "sha": "93cc5a3c597784e1d070ef9a832fe74d1f7b70da",
+      "chars": 25138,
+      "eq": true,
+      "existing": true
+    },
+    {
+      "file": "q/profile_1_0.json",
+      "sha": "bc11f78325db005a99f9c9e4f0dc6ee18f23ba88",
+      "chars": 24268,
+      "eq": true,
+      "existing": true
+    },
+    {
+      "file": "q/profile_1_1.json",
+      "sha": "59eabb1e4a9f34cb331ff9243b40c6608f483964",
+      "chars": 24431,
+      "eq": true,
+      "existing": true
+    },
+    {
+      "file": "source/chain_12_P_e4_w1_g1.json",
+      "sha": "2348c933659dca22ddc45a0504273705883df334",
+      "chars": 3163,
+      "eq": true,
+      "existing": true
+    },
+    {
+      "file": "prior/package-manifest.json",
+      "sha": "93895327621e8c098e8ce03e4e886f36e696d816",
+      "chars": 1561,
+      "eq": true,
+      "existing": true
+    },
+    {
+      "file": "prior/INDEPENDENT_AUDIT.md",
+      "sha": "f95f865cba425dcae6d00433a19bd408b94415f0",
+      "chars": 16297,
+      "eq": true,
+      "existing": true
+    },
+    {
+      "file": "independent/receipt.json",
+      "sha": "03012a2950eca27e7db0d00f9c18641261334cae",
+      "chars": 1236,
+      "eq": true
+    }
+  ]
+}

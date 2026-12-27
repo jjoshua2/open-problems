@@ -952,3 +952,11 @@ Actual Holstein/chain_12_P_e4_w1_g1, periodic spinful 4 fixed2+2, t=ω=g=1 U=0, 
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_12_P_e4_w1_g1 | −10.733175471403 t total | −10.733175471403 | Exact signed coherent full oscillator residual Rayleigh |
+
+## P12 signed displaced rank2 exact variational upper refinement (December 27)
+
+Actual Holstein/chain_12_P_e4_w1_g1 periodic signed 2+2 full oscillator. Displaced local rank2 polynomial mixed into prior 4D coherent residual, all 396396 q from 16796 signed orbit reps, 6 conflicting stabilizer labels zero, independent literal seam CAR and 792792 q symmetry checks, exact derivative moment group hashes match. Exact U−10.746283623394 t total, true gain≥.013108151990 over base, standalone rank2 U−10.727600956579 worse; nominal SC-VAED−10.77 stronger by .023716376606, stretch within .02 fails. Prior L−12 and unique S0/K0 theorem unchanged; S2 separation≥.282182008256 from existing analytic floor, no numerical global/S1 gap. [Independent FULL PASS](research/certified-Holstein-P12-signed-displaced-rank2-refinement/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_12_P_e4_w1_g1 | −10.746283623394 t total | −10.746283623394 | Signed displaced rank2 plus coherent residual full oscillator |
