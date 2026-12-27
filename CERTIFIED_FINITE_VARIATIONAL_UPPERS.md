@@ -944,3 +944,11 @@ Actual Atom/Mg_q0_s0_none_bfd Z12 core10, two active electrons, named scalar BFD
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Mg_q0_s0_none_bfd | −.801186639651 Ha total | −.801186639651 | Exact transferred scalar ECP radial trial |
+
+## P12 periodic signed full-oscillator coherent residual upper (December 27)
+
+Actual Holstein/chain_12_P_e4_w1_g1, periodic spinful 4 fixed2+2, t=ω=g=1 U=0, full oscillator. Two-profile exact coherent residual with literal positive seam signs, 15,840 undirected electronic hops (1320 seam), exact norm/H group counts independently reproduced. U−10.733175471403 t total, prior L−12 unchanged; nominal SC-VAED−10.77 stronger by .036824528597. Exact polarized S2 completed-square floor−10.464101615138 ⇒ separation≥.269073856265. Independent matrix-cone Feynman–Kac strict positivity improvement using connected real hopping and nonzero local density couplings at all sites, finite U=0, controls at fixed time and positive trace overlap with paired singlet/translation-invariant vacuum. Unique full fixed-N singlet, K0 despite seam signs, qualitative positive gap by compact resolvent; no numerical S1/global gap. Scope finite real hopping Holstein model with stated assumptions, not arbitrary spinful interactions/complex hopping/TDL. [Independent FULL PASS](research/certified-Holstein-P12-signed-coherent-spin-reflection/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_12_P_e4_w1_g1 | −10.733175471403 t total | −10.733175471403 | Exact signed coherent full oscillator residual Rayleigh |

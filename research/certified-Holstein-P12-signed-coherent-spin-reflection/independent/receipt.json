@@ -1,0 +1,50 @@
+{
+  "source": {
+    "path": "data/Holstein/chain_12_P_e4_w1_g1.json",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "2348c933659dca22ddc45a0504273705883df334",
+    "eq": true,
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1,
+      "spinless": false,
+      "N_up": 2,
+      "N_dn": 2
+    },
+    "lowerRow": "Holstein/chain_12_P_e4_w1_g1,-12,-12,-12,-12,1,HOL-WEIGHTED-TRIMER-TAIL,ready; strict independently verified full-phonon weighted local lower,Seven actual finite four-electron Holstein weighted full-phonon trimer lower bounds,7208,2,9927f3cfa07674c9380fcd9ef8ada5c5aa97d89e,https://github.com/jjoshua2/open-problems/blob/bd701bbe47951b4b74448285454f99a9603574f5/CERTIFIED_LOWER_BOUNDS.md#L7208",
+    "lowerBlob": "a23497ca6ea127c2166eff5e55e4ebd5c0558656"
+  },
+  "cert": {
+    "interval": [
+      "-10733175471404",
+      "-10733175471403"
+    ],
+    "norm": [
+      "9999970677999121362766029899589521608548480686731332154994824496488964083723220500403462400000",
+      "9999970677999121362766029899589521608548480686947279699905522025069380983128410257453600256000"
+    ],
+    "ham": [
+      "-107331439995859357536052929219035285281962617315367489474498616347814895363763741893502068963093760000",
+      "-107331439995859357536052929219035285281962617314228566517603723580236327519525850378173992796934400000"
+    ],
+    "maxE": 5090000,
+    "scale": "100000000000000000000000000000000000000000000000000"
+  },
+  "counts": {
+    "onsite": 642636,
+    "hops": 4544640,
+    "pairs": 5187276
+  },
+  "qFNV": [
+    "5576edd8f586ee67",
+    "223b50ae11e0b6eb"
+  ],
+  "groupFNV": [
+    "90cfad38fd329522",
+    "a173817a2278343e"
+  ],
+  "spin2Floor": "-10.464101615138",
+  "spin2Gap": "0.269073856265",
+  "ground": "unique fixed-N S0/P0; qualitative gap only"
+}
