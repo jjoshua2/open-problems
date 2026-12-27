@@ -1,0 +1,9 @@
+{
+  "title": "Actual TB9/TB19 robust global charge and magnetization support",
+  "files": {
+    "source.json": "bb2c42e4237418c639148821e42cae8b1d1e6813",
+    "verify.js": "8fa249b1657700d5218af8941cde4926a38cc271",
+    "rows.json": "f142ff4229c3f80406565b0ff5c7b514e31c93ae",
+    "README.md": "d0953fb91d915dc490589f276613e561c93e635e"
+  }
+}
