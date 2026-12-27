@@ -469,3 +469,19 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 1. Reuse strongest active matrices on previously unresolved global/sector distinctions; stop if exact guard fails and preserve signed negative quadratics. Test N42 M0 independently of its M1 result, no gap inference without whole complement. Any P6 next-pole method test must compare against the currently archived ±2 lower−1.65; the corrected −1.7 nofit witness only benchmarks construction and is not a new endpoint.
 2. Test heldout coefficient-only refit versus literal donor, with the same underlying state family and a distinct actual system. Register precision and physical-state gates separately. Compare exact trial to reliable uncertainty when available, not equate a nominal numerical ED or projected CC center with rigorous ground truth.
 3. For each proof compare actual strongest prior, same-budget controls and all failed stretch proposals. If a newer method increases a pole by merely 4.7e−6 while old method passes same material threshold (P4 third pole), credit the higher tested threshold, not the revised tail. Avoid padded count or decimal polishing when an unresolved physical state is available. Continue independently verifying/archiving all lanes; do not amend already-understood public issues.
+
+## P10 high-spin momentum resolved; QDot4 primary nonwins preserved (December 27)
+
+[Hubbard P10](research/certified-Hubbard-P10-U4-high-spin-spectrum/independent/README.md): complete M3/M4 signed translation yields pure S3 π lowest high-spin branch and S≥3 gap from ground, not global first; original precision independently passes. [QDot4](research/certified-QDot2D-N4-Mz1-w028-angular-bound/independent/README.md): matched correlated gain .0329108, principal S2/L0 and accuracy gates fail, separate virial high-|L| only gives Mz1 |L|≤4, not unrestricted ground. Scope partial physical state and retain nonwins.
+
+## Boron factorial radial transfer: exact interaction not physical decomposition
+
+[Independent FULL PASS](research/certified-B-Mg-radial-factorial-heldout/peer/README.md): same four supports, tight vs diffuse matched gain .0175730, total .0181512 <.02, interaction .000880834 favorable finite variational contrast only. Distinguish robust matched gain from nominal energy deficit .0439881.
+
+## P6 corrected frozen-witness method benchmark (December 27)
+
+[Independent FULL PASS](research/certified-Holstein-P6-frozen-q-tail-method-only/independent/README.md): all36 controls/46320 rows, new tail at −1.7 passes unchanged q while old fails489/495/495 rows; both after2000 reoptimization steps pass, −1.5 all selected fail. Same actual instance already has stronger archived next ±2 [−1.65,−1.643975607889] and subsequent≥−1.63, so no active physical gain. Correction pinned in both author and peer. Witness reuse is the only demonstrated benefit, not a measured speedup or optimized endpoint advantage.
+
+## t–J O16 M3 coupled quantitative pole, comparator obstruction only (December 27)
+
+[Independent FULL PASS](research/certified-tJ-O16-h2-J04-M3-quantitative-floor/independent/INDEPENDENT.md): material .2171 sector floor gain with all signed edges verified, same-q signed-square improvement negligible 4.8e−8. Still .4323 below target and no extra spin exclusion. Exact absolute surrogate Rayleigh shows that fixed comparison cannot cross U, never physical no-go. Strongest live prior verified.

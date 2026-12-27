@@ -1,0 +1,24 @@
+[
+  {
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "d78b7184f03b8068222ccfb2b53df470ba17c26e",
+    "params": {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 7,
+      "N_dn": 7,
+      "nn_term": true
+    }
+  },
+  {
+    "ref": "main",
+    "sha": "d78b7184f03b8068222ccfb2b53df470ba17c26e",
+    "params": {
+      "t": 1,
+      "J": 0.4,
+      "N_up": 7,
+      "N_dn": 7,
+      "nn_term": true
+    }
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "status": "AUTHOR exact S3/2 exclusion PASS, first dedicated checked continuum U and matched .01 gain PASS",
+  "instance": "QDot2D/harmonic_3_O_2_1_w0.25",
+  "files": {
+    "prereg.json": "f0a2139eb7b3e011340ea9b1368688a0560c0dec",
+    "proposal.js": "1addda6e872e7e6e9d78ef42f777853aa3bea862",
+    "verify-ECG.js": "3c281a5e32d77985e68f086d62bcc18ba8103451",
+    "inputs.json": "1f62a7d4e60adb0ef0d5ca06be7b3e19b15a144e",
+    "rows.json": "129babae70ded2c4140b6655f7060f786f9c6b51",
+    "simple-screen.json": "e040cf5e5d41b8ddc665f0e9f549b62f0191965c",
+    "pair-verify.js": "cbfa61d623786556e16d9d3160feca3ab3c76084",
+    "pair-input.json": "24a325241348b1ed525106d5b108fecc46f82d78",
+    "pair-rows.json": "632e2856e43003c05e7e2939b618b9aba652ba75",
+    "comparisons.json": "f139cc7f9fc1aa92472e70a202c01bcdd46ee220",
+    "source.json": "27544f6a7001e886a08f24083e6f207b92fa376e",
+    "source-receipt.json": "d6321c2f0e52d3cdd6fcfa91452c07fd86970eaf",
+    "ledger-extract.json": "65ec28fa272632ceaf91077c1a45360def4d215e",
+    "prior-pair-peer.md": "441b5abdffcbfd26d0d39d11e7a0df8c8ac6a82f",
+    "prior-pair-inputs.json": "3e3fb5b75e1cb9d0626ca9d5c85a43d6799a716d",
+    "AUTHOR.md": "a8dbfb72cdfae4fd293c59d8bb2fb19eca003c81"
+  },
+  "ledger": {
+    "upper": "e0111825396df3ce77b4290b989f6b357237e8d5",
+    "lower": "054a225f947c7b83b6dc70c707ac6344a0d75cf0",
+    "upperMatches": [],
+    "lowerMatch": [
+      "QDot2D/harmonic_3_O_2_1_w0.25,196385279/100000000,196385279/100000000,1.96385279,1.96385279,1,QD-SPIN-CLUSTER,\"ready, exact independent replay\",Spin-dependent quantum-dot cluster allocation (2026-12-25 UTC),5747,3,801428dde757cb5bd3b1853774d125cf86c27dd3,https://github.com/jjoshua2/open-problems/blob/5f1aa7e30e40e4ff582048d5ea97f73d751f15c5/CERTIFIED_LOWER_BOUNDS.md#L5747"
+    ]
+  },
+  "source": [
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "27544f6a7001e886a08f24083e6f207b92fa376e",
+      "params": {
+        "omega": 0.25,
+        "N_up": 2,
+        "N_dn": 1
+      }
+    },
+    {
+      "ref": "main",
+      "sha": "27544f6a7001e886a08f24083e6f207b92fa376e",
+      "params": {
+        "omega": 0.25,
+        "N_up": 2,
+        "N_dn": 1
+      }
+    }
+  ]
+}

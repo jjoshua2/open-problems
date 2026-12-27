@@ -1464,3 +1464,27 @@ Literal ω1,1.77778,4, fixed prior .25 36 correlated/36 diagonal dictionary and 
 | QDot2D/harmonic_3_O_2_1_w1 | 6.369642389945005 Ha | 6.369642389945005 | Fixed-dictionary antisymmetric correlated ECG refit |
 | QDot2D/harmonic_3_O_2_1_w1.77778 | 10.396941785887843 Ha | 10.396941785887843 | Fixed-dictionary antisymmetric correlated ECG refit |
 | QDot2D/harmonic_3_O_2_1_w4 | 21.141474549711110 Ha | 21.141474549711110 | Fixed-dictionary antisymmetric correlated ECG refit |
+
+## Actual P10 half-filled Hubbard explicit dimer upper for sector proof (December 27)
+
+Actual Hubbard/chain_10_P_5_4, t=1,U=4; independent exact five open-dimer wedge/product-trial upper−4.142135623730. No stronger dedicated certified upper in checked registry; nominal Bethe numerical result−5.8343226 much stronger. Purpose is rigorous full fixed-N upper for S≥3 exclusion, not a competitive energy. [Independent FULL PASS](research/certified-Hubbard-P10-U4-high-spin-spectrum/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Hubbard/chain_10_P_5_4 | −4.142135623730 t | −4.142135623730 | Exact five-dimer product upper |
+
+## Actual four-electron QDot2D .28 fixed Mz1 correlated area ECG upper (December 27)
+
+Actual QDot2D/harmonic_4_O_3_1_w0.28, 3+1, fixed32 three-up antisymmetric Jacobi area correlated vs diagonal support, independent14464 primitive visits, exact N/H0 and nested110-digit Coulomb all6 endpoints. Exact U3.790348189942261 Ha, equal32 diagonal U3.823258975697900, gain [.032910785755639,.032910785755640] passes .01 fallback. Misses projected FN-DMC +2σ edge by .075648189942261 and reported VMC center .070948189942261. No S1/S2 order or unrestricted ground-spin inference from Mz1 trial; dedicated fixed-Mz1 U. [Independent FULL PASS](research/certified-QDot2D-N4-Mz1-w028-angular-bound/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| QDot2D/harmonic_4_O_3_1_w0.28 | 3.790348189942261 Ha | 3.790348189942261 | Fixed Mz1 antisymmetric correlated area ECG |
+
+## Actual boron matched tight/valence radial factorial heldout (December 27)
+
+Actual Atom/B_q0_s1_none, prior4120 pure S1/2 trial projected at unchanged energy−24.591690643218. Fixed Mg scaled tight s1.50/p2.92 vs control .50/.50, all four identical5898-word supports (4120+202+1576), no retuning. TT exact U−24.609841852622, VV−24.592268821372, TV−24.600088991688, VT−24.601140848472. Matched TT over VV [.017573031250,.017573031251] >.005, total [.018151209403,.018151209404] <.02 fallback; favorable factorial interaction [.000880833833,.000880833834] finite-trial contrast only, not physical decomposition. All7 exact alternate75-digit rows and2,808,155 literal CAR visits, pure doublet/ladder mirror. Nominal best center deficit .043988147378, +2σ miss .043968147378; no actual ground spin. [Independent FULL PASS](research/certified-B-Mg-radial-factorial-heldout/peer/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/B_q0_s1_none | −24.609841852622 Ha | −24.609841852622 | Pure S1/2 fixed tight radial factorial |

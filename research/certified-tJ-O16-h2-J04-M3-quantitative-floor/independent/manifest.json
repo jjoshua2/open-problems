@@ -1,0 +1,73 @@
+{
+  "status": "INDEPENDENT FULL PASS M3 lower improvement .217105751959; spin cap unchanged and absolute comparator scoped",
+  "files": {
+    "independent.js": "98e63bb058826be24bef31eac9f43ed54adb2acf",
+    "rows.json": "b314316d1431a8466140c6fc771b1f9e6f19e4c0",
+    "proposal-check.json": "24c640ae16e474998f8e86080389d38a2d31d1a0",
+    "comparisons.json": "6b8a4337804596143bb27e23a89270bea48c950e",
+    "source-receipt.json": "fd730acfe40343ee84a51e9465b64f08ea251908",
+    "author-manifest.json": "ab2005f60f048c02c7c6771e3abdd0ea55c431ce",
+    "source.json": "d78b7184f03b8068222ccfb2b53df470ba17c26e",
+    "prereg.txt": "ffa5d4ad464f260e3628812646574f2a96db5a58",
+    "prior-author.json": "63de48850b53273ed2aa820f998a4dd9fca62ba5",
+    "prior-peer.json": "cd18b07de12f14dfe01fd8e45574971ab4883355",
+    "prior-distance.md": "6a0be368c3151e0f51386b2cf992cc7cc0762110",
+    "physical-I.md": "9e629d16c1bc262f2d64bacedff3ce5b1563408d",
+    "physical-II.md": "81b7d15ffa3fba793c1a270dd0a89faf1e8a4bd9",
+    "INDEPENDENT.md": "f4276d903657719507f52bf4fb0aa27d79101d9f"
+  },
+  "chunks": [
+    {
+      "i": 0,
+      "sha": "d777b141181930d7404c330195a98df8f5154aba"
+    },
+    {
+      "i": 10000,
+      "sha": "24b6c6d9f88b963ef82a5605e9f3758c7681642e"
+    },
+    {
+      "i": 20000,
+      "sha": "60cdc1f4a96fcafdb06520b12edd74e54d2693fe"
+    },
+    {
+      "i": 30000,
+      "sha": "f672baccfebc753f1feb6440b174fb4dc2eca135"
+    },
+    {
+      "i": 40000,
+      "sha": "ce500b9b615ce24a6f6182402dccd4960df382c1"
+    },
+    {
+      "i": 50000,
+      "sha": "65153378bea61441d9ad72878a9bca43cb32d767"
+    },
+    {
+      "i": 60000,
+      "sha": "501ec0085019385f7d70cb6232bdc8e389bb1162"
+    },
+    {
+      "i": 70000,
+      "sha": "89e5731a6ab56b6f9a5d3f9962edf05b10a17f65"
+    },
+    {
+      "i": 80000,
+      "sha": "349abfc9c3e0bc9fd81e6b47173608f180fecccc"
+    },
+    {
+      "i": 90000,
+      "sha": "d838da8f8ff6b8a85cb6a325c294290bc7f084d3"
+    },
+    {
+      "i": 100000,
+      "sha": "8da20d3fbae6d6d44ea3e8e813f3230a45ba2be1"
+    },
+    {
+      "i": 110000,
+      "sha": "8c5a1db160b09e3ecfbe906e50fa3e0aafa090f0"
+    },
+    {
+      "i": 120000,
+      "sha": "7b916248280a0b8d131345ac378d0fab6c9b0bf2"
+    }
+  ]
+}

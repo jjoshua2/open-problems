@@ -1,0 +1,45 @@
+{
+  "prereg": "19706a9b6b31d69cd85d238c5a9891d1912b6b00",
+  "priorAuthor": "67e6d8c7043929a4b308bd368ec3e2c5160fa248",
+  "priorInput": "0ebd876630fbba78aaffebbc945617a4a2d1dc4a",
+  "priorSeed": "3e760243afbd633504482726296fda749ef29be1",
+  "priorPeer": "526f253c39fbea1ce82bcebca425b3024d29e869",
+  "mgS": "f90b8bcf710f226706ea2955247caaebd7967b8c",
+  "mgP": "a5e38a66f8fcab4cd67b4708a14586eb0da621a8",
+  "source": "3f13f499f3d10f9e66395ea714a5172eaa5b1bbc",
+  "sourceCheck": "3a4513997c6562bc9867d97f80e4958b03de62c4",
+  "model": "d808feb88af188340d7ce0f29aaf9c1ec817be0f",
+  "anchor": "a2742aa07a549908f15840fa96aea61e42d74405",
+  "scope": "542f9f0ba67acdd4c9d7e54517ba9afbdf56037b",
+  "comparisons": "3c6754e93d97bb65d15b089837ef198e0136a56f",
+  "TT": {
+    "input": "ceb5f54c929803b46b61bdbfd6cf0be04a4ea7e4",
+    "projected": "2aadfcd67834893eb7103f72b4c17c338a8f9d12",
+    "proof": "24eacf525ccccfee8d9a6ad80ceb16af0ac4a695",
+    "receipt": "3ce625380e463b98ecbc939388f2becfcd78bedd",
+    "proposal": "33bdf5e7829859a403cab2e092dc9c4279be1a22",
+    "rawReceipt": "3480306a3ddfbff85dc1af74577e06800a103637"
+  },
+  "VV": {
+    "input": "56c23a46b0efe44d2aa6db7714d4ebee8a6f27b4",
+    "projected": "33bc3a718223097b8f8bad511644d06c2e75988d",
+    "proof": "c0c41504575839e827238dc3072ddbe81588980f",
+    "receipt": "c27a6ef78c40059b79cfb0ef1757a2714d13b209",
+    "proposal": "c6304e82f64a3a3f2ed8bafda12ee641b6ff72f9"
+  },
+  "TV": {
+    "input": "4b8d1273c7894ac5b1571d9ff3223927c0e30d36",
+    "projected": "273225b432b20843c1b506f25dd2ebc831d1e25d",
+    "proof": "d60164cc07f7d90a11a4110970d6623bcc4a378d",
+    "receipt": "21358a13382259d11e7559212278abdeb9883128",
+    "proposal": "bced690a7c5c31994919270963a5135a7533907b"
+  },
+  "VT": {
+    "input": "808b1fa4b083de8331298a9eacd6f8501db0337b",
+    "projected": "5ab08434782f5bdc17b68ec7f9d9ed2076370a34",
+    "proof": "87454a9f628de620c53862e8378151a492d52471",
+    "receipt": "e694922cfafdc1b96c5594050edb8b2f4bc691e2",
+    "proposal": "118715e795190580339a93747742e50d6c13a570"
+  },
+  "note": "751850e04a0454ab4177ba1b44af537ff8b77308"
+}

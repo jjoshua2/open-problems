@@ -1,0 +1,13 @@
+{
+  "instance": "QDot2D/harmonic_4_O_3_1_w0.28",
+  "literalOmega": ".28",
+  "priorLower": "3.53625649",
+  "priorU": "none dedicated literal in upper ledger91e914bfe593f2ee9249e202ca18576e83031c00",
+  "scope": "actual Mz=1, identify lowest spin S1 versus S2 only; no claim unrestricted ground vs S0, no 2+2 source assumed",
+  "primary": "S2 exclusion and/or Lz=0 orbital ground support in actual Mz1 by >=.001 Ha; retain nonwins",
+  "accuracy": "U<=3.7147 reported projected FN-DMC3.7145±.0001 edge; separately compare reported VMC3.7194±.0001. Projected not rigorous.",
+  "fallback": "strict matched correlated vs diagonal gain >=.01 Ha; first dedicated upper",
+  "trial": "Jacobi X=r1−r2,Y=(r1+r2)/2−r3,Z=(r1+r2+r3)/3−r4 scaled sqrtω. Polynomial oriented area XxYy−XyYx, antisymmetric up3, Lz0; Gaussian symmetrize over up S3. Common16 up-invariant diagonal A=diag(a,4a/3,b), a=.12,.22,.36,.55 b=.18,.32,.55,.85. Correlated add16: 8 A=(diag(a,4a/3,b), XZ offdiag c), a=.16,.30 b=.25,.50 c=.06,.13; 8 joint anisotropic A diag(a,ra,b), a=.20,.38 r=2/3,2 b=.25,.50 XZ c=.09 for a=.20 else .12. Matched diagonal add16 a=.17,.30,.45,.65 b=.22,.40,.65,1.0. Same32 directions; numerical Ritz normalized Gram cutoff1e-12 and integer q1e12; no cap/exponent retune.",
+  "lower": "S2 Hall-Post all odd pair λ2/sqrtω (synthetic w=ω/4=.07), fixed prior20 Gauss fit/donor, tangent and scalar reserve. Independent 6D hyperangular K>=4 all-up by noninteracting oscillator Pauli floor8ω, K>=3 for L≠0 Mz1 by unique free oscillator K2 up triple ground L0; Jensen pair sum >=6sqrt3/ρ (sum squares=2ρ²), maps to 2D m6/m5, synthetic w=ω/108=7/2700. Fixed20 Gauss m5,m6 Ritz/donor q from .25 pair, tangent i/40 i80..240, β/θ scalar n0 controls, exact Temple. Use max of valid S2 bounds; no additional angular/pair method after outcome.",
+  "scopeExtra": "COM exact ground. No exact orbital/spin multiplicity if no spectral proof; no unrestricted (S0) exclusion, no global ground/phase/TDL claim. Hosted only no VM/registry."
+}
