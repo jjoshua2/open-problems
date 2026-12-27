@@ -1,0 +1,5 @@
+# Actual SC14 rs=.2 full continuum interval
+
+Actual SC14 Γ periodic cube fixed7+7, complete P K≤13 145 determinants/39 momenta; Q K≥14 entire continuum. Exact rs=.5 density transfer k×25/4, Coulomb×5/2; all20 representative rows independent literal CAR/Gram/infinite tail exact matches. E355.305 passes min .000448682793, next355.306 P0 margin−.000569170772 fails only this sufficient relaxation. Exact L355.305 total vs349.943538 (+5.361462), first dedicated bare HF U356.313005993245 total, width1.008005993245. Printed VMC355.75437758±.0096814634/CCD355.670005989 not exact anchors, no MC error-band claim. Deeper combinatorial K14 count7284/201 momenta/P0=276; no deeper proof run; 18,375,903 naive loop envelope not time. No momentum restriction, finite basis lower, phase/TDL or nominal record.
+
+[Author](author/README.md) · [Independent audit](independent/README.md) · [Independent checker](independent/verify.js) · [Prior full continuum proof](../certified-HEG3D-SC14-rs0.5-full-continuum-Feshbach-lower).

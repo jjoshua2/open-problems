@@ -1,0 +1,83 @@
+{
+  "pin": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+  "live": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+  "params": {
+    "N_up": 7,
+    "N_dn": 7,
+    "rs": 0.2,
+    "twist": "Gamma"
+  },
+  "rows": [
+    {
+      "E": 355.73400599,
+      "sigma": null,
+      "method": "lmCCD",
+      "dof": 14
+    },
+    {
+      "E": 355.679005989,
+      "sigma": null,
+      "method": "mCCD",
+      "dof": 14
+    },
+    {
+      "E": 355.670005989,
+      "sigma": null,
+      "method": "CCD",
+      "dof": 14
+    },
+    {
+      "E": 355.641005989,
+      "sigma": null,
+      "method": "rmCCD",
+      "dof": 14
+    },
+    {
+      "E": 355.600005989,
+      "sigma": null,
+      "method": "rxmCCD",
+      "dof": 14
+    },
+    {
+      "E": 355.67800599,
+      "sigma": null,
+      "method": "dRPA + SOSEX",
+      "dof": 14
+    },
+    {
+      "E": 355.350005989,
+      "sigma": null,
+      "method": "dRPA",
+      "dof": 14
+    },
+    {
+      "E": 355.719005989,
+      "sigma": null,
+      "method": "dRPA + SOSEX",
+      "dof": 14
+    },
+    {
+      "E": 355.411005989,
+      "sigma": null,
+      "method": "dRPA",
+      "dof": 14
+    },
+    {
+      "E": 355.75437758,
+      "sigma": 0.0096814634,
+      "method": "VMC",
+      "dof": 14
+    }
+  ],
+  "lower": [
+    "HEG3D/sc_14_P_7_7_0.2,24995967/1000000,174971769/500000,24.995967,349.943538,14,HEG3D-SIGNED-Q0-CAR,\"ready, stronger rigorous finite lower floor; independent replay\",Finite zero-mode Parseval refinement of signed HEG (2026-12-25 UTC),5610,6,b86a1c6dfc1191d9265c5c2457372c316be068f3,https://github.com/jjoshua2/open-problems/blob/4c05a0d65bffdc76f1a865aaf5294b02c73d156c/CERTIFIED_LOWER_BOUNDS.md#L5610"
+  ],
+  "lowerCSV": "1d77dcaf1ee5e6dd1dbb03e032a0900fceb3d209",
+  "upper": [],
+  "prior": {
+    "manifest": "bdd5e54ece1a06d17b2c746b9b3c50d8f7135951",
+    "heldout1": "87177ec666d57c060909def772a5b7b538ac4856",
+    "V": "cf99c9f501f8d1634229452c3a908639ef7de058",
+    "Ewald": "84df2f2c1dede797d30e36ab9ca57daa38a5f512"
+  }
+}
