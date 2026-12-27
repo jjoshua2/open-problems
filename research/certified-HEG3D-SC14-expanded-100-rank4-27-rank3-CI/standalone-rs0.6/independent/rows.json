@@ -1,0 +1,99 @@
+{
+  "package": "f05514fac0ee61af28ae636a5da4116283d35759",
+  "corePeer": "ceea5df6d1ca67f6434ac5c94d048ac49e13f337",
+  "coreByteEqualAfterRemovingCLIAndTrailingWhitespace": true,
+  "hashes": {
+    "q.json": {
+      "bytes": 23467,
+      "sha": "fff5b3354379c98852ff2e9c63fd44e273bdfffd",
+      "match": true
+    },
+    "old-constants.json": {
+      "bytes": 512,
+      "sha": "93cbe8a8ac640f9d320ec6c7aadff4d1bcc9b4b9",
+      "match": true
+    },
+    "prior-small.json": {
+      "bytes": 89132,
+      "sha": "5185bd78c67e3af89c75fad45db77bc294915158",
+      "match": true
+    },
+    "rows.json": {
+      "bytes": 6470,
+      "sha": "fc2b9707e8f39e9193d2a0cc45e6d5b187007431",
+      "match": true
+    },
+    "cid.json": {
+      "bytes": 1061397,
+      "sha": "27efdae4d1bbbbab5bc2790aca142515beba1bae",
+      "match": true
+    },
+    "constants.json": {
+      "bytes": 886,
+      "sha": "70e8e64264ceed8314470f6bd3c3aedaea9f2b4e",
+      "match": true
+    },
+    "source.json": {
+      "bytes": 32226,
+      "sha": "08a58723325adeec67d3bf44093a9ee07e471318",
+      "match": true
+    },
+    "matrix.json": {
+      "bytes": 2193028,
+      "sha": "df0360aba85be6ba830498d5fccedf589f10a451",
+      "match": true
+    },
+    "replay.js": {
+      "bytes": 14529,
+      "sha": "75dc04741991feb72acb30356f02dde2e923b84b",
+      "match": true
+    },
+    "README.md": {
+      "bytes": 2230,
+      "sha": "e5053919e9d5f74fbd3b1684b4898f89d5ab9f40",
+      "match": true
+    }
+  },
+  "freshSources": [
+    {
+      "ref": "main",
+      "sha": "08a58723325adeec67d3bf44093a9ee07e471318",
+      "byteEqual": true
+    },
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "08a58723325adeec67d3bf44093a9ee07e471318",
+      "byteEqual": true
+    }
+  ],
+  "hostedWrapper": {
+    "output": {
+      "instance": "HEG3D/sc_14_P_7_7_0.6",
+      "states": 17213,
+      "orbits": 304,
+      "matrixEntries": 92416,
+      "allNonzeroRepresentativeTransitions": 39358,
+      "exactMoments": {
+        "N": "1043177817425054333457294",
+        "K": "12643977891931902500362596",
+        "X": "-15106990566351837682514031314843770421691658968"
+      },
+      "energyTotalHaTimes1e12": [
+        "31042483647558",
+        "31042483647566"
+      ],
+      "upperHaPerElectronTimes1e12": "2217320260541",
+      "scope": "explicit finite-support continuum Rayleigh upper; not an exact restricted minimum or ground energy"
+    },
+    "calls": [
+      "node:fs",
+      "node:crypto",
+      "node:path",
+      "node:fs",
+      "node:crypto",
+      "node:path"
+    ],
+    "elapsedHostedMs": 6682,
+    "mutation": "Error: immutable mismatch q.json 4609504d87d739f6ba7ecb4354998542a672db05"
+  }
+}
