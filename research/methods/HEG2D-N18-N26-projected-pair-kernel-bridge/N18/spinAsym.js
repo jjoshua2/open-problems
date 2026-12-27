@@ -1,0 +1,1 @@
+function spinAsym(w){const S=10n**18n,C=10n**12n,root=n=>{let l=0n,h=1n<<BigInt(Math.ceil(n.toString(2).length/2)+1);while(h-l>1n){let m=(l+h)/2n;if(m*m<=n)l=m;else h=m}return l};return w.selected.map(g=>{let u=m=>m?S*S/(root(BigInt(m)*S*S)*BigInt((g.group%2?6:2)*m)):0n;return {...g,w:String(-BigInt(g.sign)*(u(g.p1)-u(g.p2))*C/S)}})}

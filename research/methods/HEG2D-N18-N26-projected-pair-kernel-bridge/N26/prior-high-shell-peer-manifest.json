@@ -1,0 +1,12 @@
+{
+  "status": "independent FULL PASS",
+  "author": "14aae5ebef6920b872d946316f50e412b6e03f15",
+  "checker": "25af691bdd2247081ea443f12a4d13fb7db3c340",
+  "rows": "7a6a40546fdcf4900a4b67959a0d454859a3223c",
+  "source": "5eb38cc2a6e155ae9bf0d53d30d1c1eb5bcd1552",
+  "readme": "d9e958de1000e4aa59a2eaa6415489ed997206c0",
+  "supportChecker": "7d7b6ec1f92964da679f1a715fcabe4a2a5753ba",
+  "supportResult": "a76adbf637954e06c11c3d2469e34d8be1658e9b",
+  "matrixChecker": "39760588e822d6b7c7006aad1b8105573c28a43d",
+  "matrixSummary": "bf78a2035abe761651d98d957835a235f87a6228"
+}
