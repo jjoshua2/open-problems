@@ -1,0 +1,9 @@
+const X=10n**45n,G=172336879396n,D=32n*10n**22n;
+function floor(a,b){return a>=0n?a/b:-((-a+b-1n)/b)}function ceil(a,b){return -floor(-a,b)}
+function exp(x){let n=G*G*BigInt(x),d=D,k=0;while(2n*n>d){d*=2n;k++}let lo=X,hi=X,tl=X,th=X;for(let j=1n;j<=80n;j++){tl=floor(tl*n,d*j);th=ceil(th*n,d*j);if(j%2n){lo-=th;hi-=tl}else{lo+=tl;hi+=th}}lo-=ceil(th*n,d*81n);for(let j=0;j<k;j++){lo=floor(lo*lo,X);hi=ceil(hi*hi,X)}return [lo,hi]}
+const cache=new Map();function ex(d){if(!cache.has(d))cache.set(d,exp(d));return cache.get(d)}
+function add(a,c,b){if(c>=0n){a[0]+=c*b[0];a[1]+=c*b[1]}else{a[0]+=c*b[1];a[1]+=c*b[0]}}
+function one(row){let {p,q}=row,n=p.length,Q=q.map(BigInt),S=[0n,0n],H=[0n,0n],ss=0;
+for(let i=0;i<n;i++)for(let j=0;j<n;j++){let a=p[i],b=p[j],t=[0,0,0],ab=0;for(let k=0;k<30;k++){ab+=a[k]*b[k];for(let h=0;h<3;h++)t[h]+=(a[k]-b[(k+h-1+30)%30])**2;}let c=Q[i]*Q[j],h=G*G*BigInt(ab-8*(a[0]+b[0]));add(S,c,ex(t[1]));add(H,c*h,ex(t[1]));add(H,-D*c,ex(t[0]));add(H,-D*c,ex(t[2]));ss++;}
+if(S[0]<=0n||H[1]>=0n)throw Error("sign");let tick=10n**12n;return {n,ss,S:S.map(String),H:H.map(String),L:String(floor(H[0]*tick,D*S[0])),U:String(ceil(H[1]*tick,D*S[1]))};}
+return {rows:rows.map(one),exp:[...cache].map(([d,v])=>[d,...v.map(String)]),scale:String(X),den:String(D)};

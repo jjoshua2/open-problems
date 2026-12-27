@@ -1437,3 +1437,20 @@ Actual Atom/O_q0_s2_none and S1 spin-lowered M0 mirror Atom/O_q0_s0_none. Strong
 |---|---:|---:|---|
 | Atom/O_q0_s0_none | −74.938195075966 Ha | −74.938195075966 | Exact spin-lowered S1 nested core-pair CI |
 | Atom/O_q0_s2_none | −74.938195075966 Ha | −74.938195075966 | Exact pure S1 nested core-pair CI |
+
+## Actual P30 strong one-electron full coherent cloud bank (December 27)
+
+Actual Holstein/chain_30_P_f1_w0.5_g1.72337 literal g1.72336879396. Finite K0 normalized translated coherent translates in full infinite oscillator, exact profile bank1/17/117 of rational weights support length≤3 sum8. Independent all13979 ordered coherent contractions,54 exponential enclosures and proposal replay. Exact feasible U−6.117030937880, stronger numerical reevaluated Gen35 ED−6.1170650599993825 differs by34.122119µt: within .01 accuracy gate, not rigorous ground interval or nominal ED record. Beats best listed MLP point−6.1169863475 by44.59038µt (no sigma). Matched two-site U−6.115322452105, additional strict gain≥.001708485774 <.01 secondary; onsite−5.940013855150. No prior dedicated exact U in checked ledger; legacy L−6.117068175 allowance unchanged, no phase or ground momentum assertion. [Independent FULL PASS](research/certified-Holstein-P30-strong-coherent-bank/peer/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_30_P_f1_w0.5_g1.72337 | −6.117030937880 t | −6.117030937880 | Exact translated rational coherent bank |
+
+## Two heldout P30 couplings: fixed coherent bank, coefficient refit required (December 27)
+
+Actual literal g1.62480768093/1.51986841536 at ω=.5. Frozen 117-profile bank and same-coefficient donor U−5.478115904171/−4.839664272491, misses .001 numerical ED accuracy by being .002776621283985/.012958926154849 above ED, while matched nofit two-site gains≥.002386417109/.003141866346 >.001. Fixed bank coefficient-only refit U−5.480847075424/−4.852535415645, exact nominal ED distance .000045450030985/.000087783000849 t, near best numerical, .001 gate passes. Best listed MLP point centers beaten .000396375424/.000175615645 (no uncertainty, no overall record). Full independent profile sets1/17/117, 28228 triangular/55916 ordered contractions,108 exp and12 aggregate intervals, all24 exact ticks. No profile expansion, no new rigorous lower or ground equality. [Independent FULL PASS](research/certified-Holstein-P30-strong-coherent-two-heldout/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_30_P_f1_w0.5_g1.62481 | −5.480847075424 t | −5.480847075424 | Fixed coherent bank coefficient refit |
+| Holstein/chain_30_P_f1_w0.5_g1.51987 | −4.852535415645 t | −4.852535415645 | Fixed coherent bank coefficient refit |

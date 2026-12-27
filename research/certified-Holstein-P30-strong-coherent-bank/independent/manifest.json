@@ -1,0 +1,17 @@
+{
+  "peer/README.md": "01069820cdf1261171cf7d1607646f3f73da5e4c",
+  "peer/verify.js": "b2cfbec738b624073df41007d335422df273b00e",
+  "peer/rows.json": "34be01b675fdbb318608541a91348827666459d4",
+  "peer/proposal-replay.json": "e1da44e53c9fd84b4e5ecc1f92c448dbbe75c52b",
+  "peer/source-check.json": "967edd11b68ef6bc14fee7c366bb4d7e1ae00594",
+  "author/manifest.json": "9fe8fc1139e647a6691f56de8105a757ada406c1",
+  "prior/lower-ledger.csv": "054a225f947c7b83b6dc70c707ac6344a0d75cf0",
+  "prior/upper-ledger.md": "91e914bfe593f2ee9249e202ca18576e83031c00",
+  "author/prereg": "503d0a7c0a7730677301e6efe85586d9854705dc",
+  "author/README": "425e52c4fe9aae4162aa2ac78ce2514f3e931e64",
+  "author/proposal_code": "754b3787a6173e9d2b8bf7ab6753491e0d71e8eb",
+  "author/exact_code": "4c9a70eab363a784e474ffbd3ecc4030a45fa582",
+  "author/q": "827177ca6adae948946864aa52f28d16743e4f19",
+  "author/rows": "8d4806820c8c6ad17620f47bdd2efc5a5c170c18",
+  "author/source": "304881443701f879e250de3a3b92cbef201d135a"
+}
