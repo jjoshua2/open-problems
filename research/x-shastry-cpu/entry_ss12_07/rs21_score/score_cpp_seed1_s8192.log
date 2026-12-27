@@ -1,1 +1,27 @@
 One research score. 'qualified' applies to the requested budget. Save the card with --out and report actual n_samples. Use pair for a full check.
+Traceback (most recent call last):
+  File "/workspace/hubbard/research-index/verifier/qrec_verify/hostproc.py", line 91, in main
+    write_frame(out, r.tobytes())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/workspace/hubbard/research-index/verifier/qrec_verify/isolate.py", line 127, in write_frame
+    f.write(struct.pack("<q", -len(b) if err else len(b)) + b)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/hubbard/research-index/verifier/qrec_verify/hostproc.py", line 97, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/workspace/hubbard/research-index/verifier/qrec_verify/hostproc.py", line 93, in main
+    write_frame(out, traceback.format_exc().encode(), err=True)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/hubbard/research-index/verifier/qrec_verify/isolate.py", line 128, in write_frame
+    f.flush()
+    ~~~~~~~^^
+BrokenPipeError: [Errno 32] Broken pipe
+Exception ignored in: <_io.BufferedWriter name=6>
+BrokenPipeError: [Errno 32] Broken pipe
