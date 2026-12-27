@@ -1,0 +1,118 @@
+{
+  "format": "Concatenate parts in numeric order per shape; exact original JSON",
+  "originalManifest": [
+    {
+      "shape": "2,1,0",
+      "n": 26083,
+      "fnv64": "f59d310ba2f6609a"
+    },
+    {
+      "shape": "1,1,1",
+      "n": 205788,
+      "fnv64": "d4d51889adb0938"
+    },
+    {
+      "shape": "1,0,0",
+      "n": 344764,
+      "fnv64": "8e1e0907e28f07eb"
+    }
+  ],
+  "files": [
+    {
+      "file": "matrices/210.part1.json",
+      "sha": "280304663e06cd8561c5e51dfcf14ddc04f4f7f5",
+      "chars": 26083,
+      "eq": true
+    },
+    {
+      "file": "matrices/111.part1.json",
+      "sha": "89f76ba9aa28690aeccb6a76a07485409e62e495",
+      "chars": 40000,
+      "eq": true
+    },
+    {
+      "file": "matrices/111.part2.json",
+      "sha": "63fa89f6221cae3d00ec88801810badff940886a",
+      "chars": 40000,
+      "eq": true
+    },
+    {
+      "file": "matrices/111.part3.json",
+      "sha": "2280361913373162de21bcbebc40f58630076738",
+      "chars": 40000,
+      "eq": true
+    },
+    {
+      "file": "matrices/111.part4.json",
+      "sha": "340ab5286dd9b7f2b85860e71ab9a535afb43637",
+      "chars": 40000,
+      "eq": true
+    },
+    {
+      "file": "matrices/111.part5.json",
+      "sha": "9f40b29bed2096fa63e97423969958a33094c83c",
+      "chars": 40000,
+      "eq": true
+    },
+    {
+      "file": "matrices/111.part6.json",
+      "sha": "d06401e5985230e587ea77c334ea46106dc4a292",
+      "chars": 5788,
+      "eq": true
+    },
+    {
+      "file": "matrices/100.part1.json",
+      "sha": "81b7f34936701dd64352dc44ddb343a64a98d44c",
+      "chars": 40000,
+      "eq": true
+    },
+    {
+      "file": "matrices/100.part2.json",
+      "sha": "881b6e391ee984b1a23b1eb698cdc5ba4208349e",
+      "chars": 40000,
+      "eq": true
+    },
+    {
+      "file": "matrices/100.part3.json",
+      "sha": "425f2899dd5cdf38e98622c4a4eb24cc5f04b97f",
+      "chars": 40000,
+      "eq": true
+    },
+    {
+      "file": "matrices/100.part4.json",
+      "sha": "09047b9b43f62e67b385617cd9ebb9add8d52c57",
+      "chars": 40000,
+      "eq": true
+    },
+    {
+      "file": "matrices/100.part5.json",
+      "sha": "972606a1d952cc1d13b8c0f0a71e87244a0b0abd",
+      "chars": 40000,
+      "eq": true
+    },
+    {
+      "file": "matrices/100.part6.json",
+      "sha": "7a94f45d611ca07696859207a5835cd004a59bb1",
+      "chars": 40000,
+      "eq": true
+    },
+    {
+      "file": "matrices/100.part7.json",
+      "sha": "e6285a435a462c34baefb1a4a304ba2168b8badf",
+      "chars": 40000,
+      "eq": true
+    },
+    {
+      "file": "matrices/100.part8.json",
+      "sha": "18f079a6f8575ef440b362d55fb7025cdc8fe7fd",
+      "chars": 40000,
+      "eq": true
+    },
+    {
+      "file": "matrices/100.part9.json",
+      "sha": "92416f64636d542651711476dceeb1d0e18ff71c",
+      "chars": 24764,
+      "eq": true
+    }
+  ]
+}
