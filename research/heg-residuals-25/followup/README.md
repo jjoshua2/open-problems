@@ -136,7 +136,9 @@ alone. Adding triples and refitting gained another 0.095 ± 0.006.
 The cubic [adapt60.py](adapt60.py) gained 0.395 ± 0.022 with pairs
 and 0.015 ± 0.004 more with triples. The latter increment is inconclusive
 by the direct local-energy check (0.011 ± 0.012).
-Independent derivative checks of the refits are pending.
+The separate derivative checks of the two refits remain unresolved after
+the workspace outage. Treat both refits as provisional. The parent and
+copied-state checks above completed.
 
 In an exploratory comparison we held the old shape fixed and fitted
 only one scale α multiplying U, using the same first-stage training draws
@@ -186,12 +188,14 @@ new absolute energy records. Keep the entry branches and result rows unchanged.
 
 ## Full research pairs
 
-The [reserved seeds and input hashes](pair39/plan.json) are for the **earlier**
-harmonics.py state. Its standard two-sampler check started on
-[research-stable 2.6](https://github.com/jjoshua2/verifier/commit/401432872cd9e4d9f1a6654582cfa901fca30089).
-The [square](pair-square/plan.json) and [cubic](pair-radial3/plan.json)
-runs use the 2.6.2 pin, four CPU workers and chunk size four. All three
-pairs are in progress. Only the organizers can report official energies.
+The [two-sampler check of square.py](verification.md) passed with an
+R-hat warning on each sampler. Its energy of −24,498.648 ± 0.390 µHa/e
+is lower than the archived #39 pair by 0.539 ± 0.564 µHa/e. The difference
+is inconclusive. The workspace went offline before the raw cards could be
+archived, interrupting the radial3.py and earlier harmonics.py runs.
+The [verification notes](verification.md#replaying-the-recorded-plans)
+preserve all three plans and replay instructions. Only the organizers
+can report official energies.
 
 ## Reproduction
 
