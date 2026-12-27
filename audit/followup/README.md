@@ -30,7 +30,7 @@ The pair is 0.714 µHa/e above the submitted estimate, just 0.62 combined errors
 
 ## Which numbers changed
 
-[PR changes](updates.csv) and [scope changes](scope_delta.csv) extend the [original scope](../scope.csv) through upstream PR #588. Replace on the key `pr,instance` and retain rows absent from the delta. This covers 488 PRs from jjoshua2, including the schema PR #88 and 497 energy entries. At the scan, 439 entries were open and 58 were closed, including merges. The historical [RESULTS table](../../RESULTS.md) still refers to the December 24 inventory. Its labels have been corrected separately.
+[PR changes](updates.csv) and [scope changes](scope_delta.csv) extend the [original scope](../scope.csv) through upstream PR #592. Replace on the key `pr,instance` and retain rows absent from the delta. This covers 492 PRs from jjoshua2, including the schema PR #88 and 501 energy entries. At the scan, 443 entries were open and 58 were closed, including merges. The historical [RESULTS table](../../RESULTS.md) still refers to the December 24 inventory. Its labels have been corrected separately.
 
 - 25 PRs changed their reported numbers without changing anything under `state`, including the entry point, source URL and weight hash. Nineteen use both seeds and the exact energy and error of a Q-04 combination. Another five match the rounded values. The remaining PR, #22, cites a reduced 32,768-sample score. Eight of the 19 exact matches are in the original flagged set. They are #48, #66, #74, #77, #115, #116, #133 and #137. Retain the old estimates when analyzing why numbers changed. The two largest shifts among those eight were +2.01 combined reported errors for #137 and +1.99 for #115. The comparison uses quadrature for scale and assumes no covariance.
 - #16, #50, #52, #65, #68 and the eight #86 entries were merged. #85 was closed without a merge. #527 and #530–534 added six HEG3D states, outside the two defects. The original 44 open checkpoints remain in scope.
@@ -54,14 +54,15 @@ We checked the [eight resubmissions](resubmissions.csv) against the metadata blo
 
 The first three PRs mention both official verifier runs and a fast kernel. The cards identify a C++ evaluator. Treat these as accelerated results subject to the same checks as their predecessors. None adds a new checkpoint to the 44. The queue lists the later numbers under `also_reported_by`. For these three the recheck command accepts either PR number and selects the same archived weights. For other diagnostic tools use the earlier number. All four hydrogen chains are outside the two defects.
 
-### Recent 3D and MPS entries
+### Recent 3D, MPS and hydrogen entries
 
-The [45 later entries](latest_entries.csv) have metadata at the listed PR heads. We checked the Git blob ID for each metadata file. The energy, samples and method describe the submitted evidence.
+The [49 later entries](latest_entries.csv) have metadata at the listed PR heads. We checked the Git blob ID for each metadata file. The energy, samples and method describe the submitted evidence.
 
 - #543 and #544 use a capped term in separate face-centered cubic 3D kernels. Each reports 65,536 samples per sampler and a 32-sample kinetic path comparison. Keep them labeled accelerated. See the [3D checks](#fcc-kernel-checks).
 - #545–586 each report 8,192 draws from an independent HEG3D sampler. They are outside the old 2D kernel comparison and lattice warm-up defect. No independent score was attempted here.
 - #587 reports deterministic MPS contraction, with a skipped sampling cross-check at this size. The energy itself does not use the lattice warm-up.
 - #588 updated the upstream measurement script. It contributed no submission.
+- #589–592 report new measurements for the continuum hydrogen checkpoints of #170, #174, #175 and #176 respectively. We checked the instance and full checkpoint hash for each resubmission. Each reports 1,048,576 samples per sampler. These states use neither the lattice warm-up nor the old 2D electron-gas kernel. We did not independently reproduce those four scores.
 
 ## FCC kernel checks
 
@@ -154,7 +155,7 @@ python "$INDEX/library/replay_tuning.py" 39 --old --dir checks/39-old
 
 The [retained sample comparisons](production.csv) test the entire historical first sampler, including how it moved after warm-up. The [per-seed records](production.json) include hashes of all positions and energies, per-block means, attempted and accepted moves, the Ewald check and the historical stopping point. Each replay uses 128 chains with 512 retained draws each, the historical move count and a pinned evaluator for both moves and kinetic energy. The research verifier supplies the Ewald operator and error estimator. The rerun must repeat the warm-up trajectory from the separate step test. The queue's `fixed_estimate_matches` and `old_estimate_matches` count seeds where energy per electron, uncertainty per electron and total variance all match to 1e−12 absolute tolerance in their respective units.
 
-For the first seven completed corrected replays (#39, #40, #48, #66, #130, #137 and #249), all 14 energies match exactly. The largest uncertainty discrepancy was 5.43e−20 Ha per electron or less. On the four matching old-build test cases (#39 and #249, two seeds each), none reproduced the archive. The set of complete replays favors the smaller, cheaper cells.
+For the first eight completed corrected replays (#39, #40, #48, #66, #130, #133, #137 and #249), all 16 energies match exactly. The largest uncertainty discrepancy was 5.43e−20 Ha per electron or less. On the four matching old-build test cases (#39 and #249, two seeds each), none reproduced the archive. The set of complete replays favors the smaller, cheaper cells.
 
 **#39 reproduces with the corrected kernel.** Both corrected energies match the archive exactly. The largest absolute error in the uncertainty is 7.1e−21 Ha per electron. The old build would have changed both energies on these seeds. It also changed the uncertainty and the variance. The archive is consistent with the correction even though this checkpoint is susceptible to the old code.
 
@@ -228,6 +229,8 @@ The initial seed 602 replay was killed after 24,576 samples during memory pressu
 
 The [archived input to this comparison](proposal_85.json) comes from [the #528 proposal](https://github.com/quantum-many-body-leaderboard/open-problems/pull/528) at `b27040f56418b01ebed576565530a0c29e447d1c`. Its Git blob is `b7f61205559685d4b4dfe0e46ec2f40cd13bd5e6`. It uses a different pair of first-sampler seeds on the same #85 checkpoint and state fingerprint `ecfd1bf158bc4733`. The [proposal replay comparison](proposal_lattice.csv) and [raw checks](proposal_lattice.json) have separate columns in the queue. **Both proposal seeds reproduced the proposed energies and uncertainties exactly with a single warm-up sweep.** Both replayed measurements passed the statistical gates. The original submission and the proposed QMBL remeasurement are separate experiments. Matching four separate 131,072-sample runs across the two sources is strong evidence for the same short warm-up on #85. Keep the two sets of seeds separate and ask for a corrected remeasurement before relying on the proposed result. No other entry inherits this finding just because it appears in #528.
 
+The first long replay with 256 actual sweeps per chain gave −0.19917665 ± 0.00023318 per site on seed 1612415308. The shift from the archived −0.19910351 was −0.00007314 per site. A change of this size does not show a statistically resolved bias. Compare the per-seed values and actual sweep counts before using the #85 measurement.
+
 ```bash
 for BURN in 1 256
 do
@@ -290,6 +293,8 @@ python "$INDEX/library/test_gutzwiller_reference.py"
 On #449 the short estimate exceeded the long one by 0.000236 ± 0.000306 per site. On #450 the difference was +0.000096 ± 0.000155. The estimates after 256 sweeps were −1.077576 ± 0.000189 and −1.297680 ± 0.000067. These are consistent with the respective submissions at the scale of these diagnostics. Neither resolves a warm-up effect.
 
 On #254 the short estimate was lower by 0.000765 ± 0.000933 per site. The longer estimate was −0.66895 ± 0.00048. The weight effective sample sizes were 243 and 242 out of 256, before allowing for autocorrelation.
+
+On the 512-site #318 checkpoint, short minus long was +0.000312 ± 0.000315 per site. The 256-sweep estimate was −0.739572 ± 0.000259. All six matched comparisons completed. Five had a higher energy after the shorter warm-up. Each of the six longer estimates fell within 1.29 combined errors of the corresponding submission, adding the two uncertainties in quadrature. These checks are too small to confirm the reported precision or to infer how many sweeps the original code ran.
 
 For #451 the short-minus-long result was +0.000601 ± 0.000475 per site. The estimate after 256 sweeps was −0.928776 ± 0.000213.
 
