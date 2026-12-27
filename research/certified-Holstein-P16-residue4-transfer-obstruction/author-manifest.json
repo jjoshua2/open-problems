@@ -1,0 +1,80 @@
+{
+  "kind": "P16 heldout exact surrogate obstruction",
+  "preregister": "2ded3964b998e44539fcfaf3caf689665db5f8fe",
+  "source": "8a861a8f3092a487da99f16683114de14cd39429",
+  "code": "75f195020f86476cdb8c5d4c032e8edf03311d8e",
+  "receipt": "7896c897e22e241a18375dc98dacdb9445592c3a",
+  "note": "c30a434ca2192fbfb7a4cec22479de5b98428541",
+  "chunks": [
+    {
+      "start": 0,
+      "count": 20000,
+      "sha": "3b837d7ce6fbf8dd12c5fbc6bc502d568334cdee"
+    },
+    {
+      "start": 20000,
+      "count": 20000,
+      "sha": "4dad2773ecbaa42dfa6ec52b4f18b08d16847d1c"
+    },
+    {
+      "start": 40000,
+      "count": 20000,
+      "sha": "b231ce150f6ee9b74b5056e3c30584556727d177"
+    },
+    {
+      "start": 60000,
+      "count": 20000,
+      "sha": "1f63f58135fa89588c4963b3226aa1d09d354513"
+    },
+    {
+      "start": 80000,
+      "count": 20000,
+      "sha": "6b4dadd324b2adc780eb3850662697f6d45d3c5b"
+    },
+    {
+      "start": 100000,
+      "count": 20000,
+      "sha": "66f81fde4acd3ecc12938e35eee2bffd57d335c1"
+    },
+    {
+      "start": 120000,
+      "count": 20000,
+      "sha": "b70595d1fbeeb57c3b1128ca28a2b1c199a72b82"
+    },
+    {
+      "start": 140000,
+      "count": 20000,
+      "sha": "b6e1d2bd041a30005f9b5da33747460fbbfc9cd4"
+    },
+    {
+      "start": 160000,
+      "count": 20000,
+      "sha": "e198073172d89831bf0782ae8803d04bc56c4228"
+    },
+    {
+      "start": 180000,
+      "count": 20000,
+      "sha": "6f9219394e08293e09345a41403dc7c5a37a88d4"
+    },
+    {
+      "start": 200000,
+      "count": 20000,
+      "sha": "29c6b9023334e2332547a9caf0838c23f328ba02"
+    },
+    {
+      "start": 220000,
+      "count": 20000,
+      "sha": "6c5d9b2fa7327d30aeb57b9f730e7994b4e0da5e"
+    },
+    {
+      "start": 240000,
+      "count": 20000,
+      "sha": "0d563e24c3429334a1d4431736321fde9fdd344a"
+    },
+    {
+      "start": 260000,
+      "count": 17200,
+      "sha": "5aff28ca488f3c014e61c59fee17a64294d4643d"
+    }
+  ]
+}
