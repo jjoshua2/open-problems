@@ -1,0 +1,7 @@
+(1, 1, 1) tetras 8 kind counts {np.float64(-1.0): 4, np.float64(1.0): 4}
+(2, 2, 2) tetras 64 kind counts {np.float64(-1.0): 24, np.float64(1.0): 40}
+(2, 2, 2) uniform (0, 0, 0) gap 0.0275 E/N -0.05530 (0.00890) n 24 9s
+(2, 2, 2) uniform (1, 1, 0) gap 0.0802 E/N -0.04594 (0.01033) n 24 9s
+(2, 2, 2) uniform (1, 0, 0) gap 0.0275 E/N -0.05980 (0.01128) n 24 8s
+(2, 2, 2) uniform (1, 1, 1) gap 0.0320 E/N -0.06399 (0.00909) n 24 9s
+(2, 2, 2) staggered (0, 0, 0) gap 0.1499 E/N -0.03529 (0.01319) n 24 8s

@@ -1,0 +1,15 @@
+(1, 1, 1) tetras 8 kind counts {np.float64(-1.0): 4, np.float64(1.0): 4}
+(2, 2, 2) tetras 64 kind counts {np.float64(-1.0): 24, np.float64(1.0): 40}
+/workspace/x_pyrochlore_1024/run/chiral32.py:57: RuntimeWarning: Mean of empty slice
+  return np.nanmean(Es)/N, np.nanstd(Es)/np.sqrt(np.sum(~np.isnan(Es)))/N*np.sqrt(len(Es))/np.sqrt(len(Es)), np.mean(np.isnan(Es))
+/workspace/hubbard/venv/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1998: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+(2, 2, 2) zero (0, 0, 0) gap 0.0000 E/N nan nan 1.000 7s
+(2, 2, 2) zero (1, 1, 0) gap 0.5858 E/N nan nan 1.000 7s
+(2, 2, 2) zero (1, 0, 0) gap 0.3045 E/N nan nan 1.000 7s
+(2, 2, 2) uniform (0, 0, 0) gap 0.0275 E/N nan nan 1.000 7s
+(2, 2, 2) uniform (1, 1, 0) gap 0.0802 E/N nan nan 1.000 7s
+(2, 2, 2) uniform (1, 0, 0) gap 0.0275 E/N nan nan 1.000 7s
+(2, 2, 2) staggered (0, 0, 0) gap 0.1499 E/N nan nan 1.000 7s
+(2, 2, 2) staggered (1, 1, 0) gap 0.0806 E/N nan nan 1.000 7s
+(2, 2, 2) staggered (1, 0, 0) gap 0.1499 E/N nan nan 1.000 7s

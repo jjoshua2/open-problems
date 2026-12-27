@@ -1,0 +1,2 @@
+avg eig -95..16.4 zeros 0
+avg host (np.float64(-0.27779069239812093), np.float64(0.0026227149186562205)) acc 0.141 nan 0 87s
