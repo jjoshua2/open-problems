@@ -20,3 +20,20 @@ On Cross the pilot energy discrepancy lay mostly in the smooth core (+.317 ± .1
 **A bounded countercheck.** [Refit 64](refitguide.md) gave direct and guide Z of 2.45425 and 2.46213. For $q>30N$ the raw counts were 53/393216 direct and 824/196608 guided. The direct-minus-guide B contribution from this region alone was +12.12, close to the full +12.05. After reweighting, the physical probability difference was $(−2.07±.49)\times10^{-4}$, maximum block SE $.52\times10^{-4}$. The indicator is bounded, but sparse clustered visits can still underestimate errors. One chain supplied 12 of 13 visits in R0 twist 11. Guide twist 10 gave B of −9.32 ± 3.83 with maximum block SE 4.75. Repeat with more independent starts and a second proposal, tracking tail entries and residence times. The energy difference had lag SE .251.
 
 **Cross 128 fluid minus projected crystal.** [Direct X0–5](data/gap128r31X0X1X2X3X4X5.json) gave −.483 ± .078. [Guide 11–12](data/summary_guide11_12_crystalGuide0_1.json) gave −.746 ± .154 and [13–14](data/summary_guide13_14_crystalGuide0_1.json) gave −.466 ± .159. Both reuse [crystal guide](crystalguide.md) 0–1. The latter twist gaps were −.547 ± .222 and −.384 ± .229. The signs support a finite-cell fluid advantage. The two guided gaps are correlated, and this test cannot establish a melting boundary.
+
+## A second direct sampler at both sizes
+
+After seeing the 64/31 discrepancy we changed the proposal. [Mobile](mobile.md) keeps the target exactly proportional to $|\psi|^2$, with a tapered force in a reversible proposal and an extra symmetric Gaussian Metropolis move. The [original](refitguide.md) gradient guide samples a different law and corrects it by weights. Each new method uses two batches per twist of 12 × 4096. R0 and R1 have twice as many draws. The threshold $q>30N$ and frozen Refit models were unchanged. These are post-hoc checks.
+
+| N | Method | $10^4 P(q>30N)$ | Entries / visits on direct chains | Longest run | E | B |
+|---:|---|---:|---:|---:|---:|---:|
+| [64](data/mobile64r31b0_1x4096.json) | Original | 1.35 ± .41 | 19 / 53 | 12 | −30968.883 ± .121 | +7.69 |
+| 64 | Mobile | 2.95 ± .42 | 44 / 58 | 4 | −30968.845 ± .240 | −3.57 |
+| 64 | Guide | 3.42 ± .26 | | | −30968.499 ± .178 | −4.35 ± 2.94 |
+| [128](data/mobile128r31b0_1x4096.json) | Original | 1.68 ± .93 | 5 / 66 | 27 | −30956.387 ± .105 | +9.13 |
+| 128 | Mobile | 2.59 ± .50 | 37 / 51 | 4 | −30956.476 ± .165 | +3.00 |
+| 128 | [Guide](data/refitGuide128r31s21_22x4096.json) | 2.47 ± .26 | | | −30956.151 ± .152 | +3.40 ± 2.06 |
+
+**At 128 the original 393,216 draws included just five entries.** On four shared cores Mobile saw 37 entries in 1,746 s versus five in 3,831 s, about 16 times the observed entry rate per second. This ratio has a very noisy denominator. Entry counts measure mobility, not independent samples. The bounded probability agrees with the guide at both sizes. Mobile minus original energy was +.038 ± .269 at 64 and −.089 ± .196 at 128. These estimates cannot exclude shifts comparable to the 128/31 Refit gap.
+
+The separate 128 Refit partition gives E = −30956.363 ± .092 and B = +3.16 ± 1.74. Its time contrast in E is +.369 ± .153. Integration by parts is consistent with the partition at both sizes within two chain errors. This weakens the case for an evaluator error. Sparse visits, directional differences, time splits, and the marginal 128 balance still require care. Keep the guide for quantitative balance tests, Mobile for a direct check of support, and report both. Extend this test to the changed Flex determinants before assigning them the same accuracy.
