@@ -1228,3 +1228,13 @@ Actual all-electron Molecule/HHe-R1.4632_q1_s0_none, R=1829/1250. Fixed +32 each
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Molecule/HHe-R1.4632_q1_s0_none | -2973516968855/2000000000000 Ha/e | -2973516968855/1000000000000 Ha total | Explicit normalized spatial singlet ECG continuum trial |
+
+## Three actual O32 Hubbard–Holstein nonlocal coherent Slater full oscillator uppers (December 27)
+
+Actual fixed16+16 open32, t=1,ω=.5, unshifted g n(b+b†). Exact integer Slater orbitals, positive Gram/projector, normalized conditional coherent amplitudes α_i=g/ω+ΣA_ij(n_j−1), full oscillator without cutoff. Exact Wick/CAR hopping expectation times exp(−||A_col_i−A_col_j||²/2), exact rational covariance/phonon terms. Same 32×16 electronic determinant matched uniform, scalar local, band1/2/3, dense. Exact local-class convex lower for all scalar aI with this determinant (not global physical lower) yields guaranteed gains .057041780993/.126424504785/.114785943176 t total. Dense exact U−48.559953199801/−59.044310072912/−54.295990454105. Independently all20 intervals/620 exponential enclosures, exact projector/Wick/local class and fixed2048 scaled-coefficient rounding. Weak A scaled only by g ratio, no refit, heldout U−59.043954284431/−54.295766928975 retains ≥99.718576%/99.805267% of achieved dense gains. All three >.01 material class gain; nominal DMRG stronger by .688046800199/1.051689927088/.808009545895, all .02 stretch fail. First dedicated exact uppers for these actual IDs from current registry; no actual covariance, ground phase, TDL or new physical lower. [Independent FULL PASS](research/certified-HH-O32-nonlocal-coherent-Slater-coupling-transfer/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.353553 | -48559953199801/32000000000000 t/site | -48559953199801/1000000000000 | Exact full oscillator nonlocal coherent Slater |
+| HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.524404 | -3690269379557/2000000000000 t/site | -59044310072912/1000000000000 | Exact full oscillator nonlocal coherent Slater |
+| HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.5 | -10859198090821/6400000000000 t/site | -54295990454105/1000000000000 | Exact full oscillator nonlocal coherent Slater |

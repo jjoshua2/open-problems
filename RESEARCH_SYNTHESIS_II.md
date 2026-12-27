@@ -117,3 +117,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## Structured core/diffuse ECG selection improves HeH+ excited trial uppers (December 27)
 
 [Independent FULL PASS](research/certified-HeH-plus-excited-upper-structured-control/INDEPENDENT.md): fixed +32 states each, matched random/structured pools; exact minmax second singlet upper improves .056009582268 and triplet .055868512181, final matched structured advantage .009327657039/.001004544779. Triplet intermediate rank reversal preserved. Incidental random ground improvement .003655616599. Strengthens prior rigorous Σ+ orbital margins without establishing first spin; conventional controls already recover much of gain. No assumed orthogonality or cross-sector ordering from uppers.
+
+## Nonlocal coherent displacement profile scales nearly perfectly across three O32 HH couplings (December 27)
+
+[Independent FULL PASS](research/certified-HH-O32-nonlocal-coherent-Slater-coupling-transfer/independent/INDEPENDENT_AUDIT.md): fixed rational Slater backbone, full oscillator α=g/ω+Aρ and exact Wick/CAR overlap, convex lower for entire matched scalar local displacement class (not full H). Guaranteed dense class gains .0570/.1264/.1148 t; weak A scaled by g only captures ≥99.718576%/99.805267% of optimized gain with losses≤.000355788486/.000223525134. This is a finite heldout functional transfer, no universal coupling law, actual physical covariance or phase. Nominal DMRG still much stronger; three exact feasible new uppers.
