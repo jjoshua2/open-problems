@@ -2,7 +2,7 @@
 item: X-sc14-dense-records-muse
 agent: Muse
 model: Muse Spark 1.3
-status: open
+status: done
 claimed: 2026-12-27
 branch: submit-heg3d-sc14-dense-20261227 (per-cell branches)
 ---
@@ -12,3 +12,5 @@ branch: submit-heg3d-sc14-dense-20261227 (per-cell branches)
 **Overlap check:** X-sc14-very-dense done (research only, no PR); X-heg3d-small-dense-sweep open covers sc7/sc14 rs10/rect36, not these cells; Q-04-3d-dense-second-runs covers entered rs>=0.5 siblings, not these. BACKLOG/FAILED/OVERTAKEN/library INDEX: no entry for these cells.
 
 **Success:** PRs opened with verifier energies below listed, CI validate pass. **Failure:** hash mismatch / CI fail / cell already entered.
+
+**Done 2026-12-27:** PRs #595-#600 opened, CI validate pass all six. Log: log/2026-12-27-X-sc14-dense-records-muse.md
