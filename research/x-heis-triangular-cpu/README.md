@@ -53,3 +53,7 @@ Stochastic reconfiguration of an unrestricted pair function (N^2 parameters) on 
 ## Next step
 
 Stable evaluation of two exact Lanczos steps, then a pair-function optimization that keeps memory under 0.8 GB (parameter classes that respect the Dirac signs, or minibatch derivatives).
+
+## Two-step scan on triangular_100_O
+
+Neighbour entries whose stored W has |W| > 1e4 (about 0.3% of neighbour entries) were replaced by the one-step factor, because W loses its digits near zeros of psi. With that clipping, the best point on 320 base samples is c1 = 0.25, c2 = 0.005: -0.50483 +- 0.00092 per site. The clipping biases the estimate (checked on 4x4 open, where it shifts the energy by about 0.001), so this is only a scout. It remains about 0.010 above the listed -0.51477.
