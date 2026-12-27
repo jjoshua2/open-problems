@@ -1,0 +1,22 @@
+{
+  "author": "molecule_rdm",
+  "title": "Fixed O121 variance nonwin and exact width18 pair insertion handoff",
+  "files": {
+    "old-geometry.js": "e6a3f20ffed9ef8e38d7e75d25411099d5521c91",
+    "fixed-ratios.json": "f838d2c1eac016da17dac0ae6c81f079e46e83bd",
+    "degree1-upper.js": "48131758979cb830a26d45cda5bdcb05a78951c7",
+    "degree1-result.json": "6a036d60185683ac8439267fb86dd730053babd5",
+    "degree2-upper.js": "f80e0463994c1a693bf16fb25f307a34658231c0",
+    "degree2-result.json": "a30b9cd7b20f196ae9be44514d20462a9e56c1b5",
+    "literal-moments.js": "655a7ce5e757baede9e572efe48979a9b7ff629c",
+    "literal-moments.json": "07416423a9f3e8d50aeca42b37b9f42a33ff4dba",
+    "frontier-complexity.js": "4239ca337c25664c7d5585215609fac9a5eed885",
+    "frontier-complexity.json": "bc1dcab9e144d3a4cc8852d307ca8e9dacd1cdad",
+    "mean-reconstruction.json": "6536e6bf59cc0be50caf57f190918cc94d14af27",
+    "mc-diagnostic.js": "adec8926821004e885537d380b5369a39c5e749b",
+    "mc-diagnostic.json": "7e4512d04f030421f08824f39ef5e9c61a8a4698",
+    "README.md": "790f0b0d47a73a4c7ed0384e75199088621b7151"
+  },
+  "priorActual": "abc17abad9ec3f7127146ecd3fd2db35cff5a9fe",
+  "pendingPhysicalGap": "64a14de1fc981b26b062ffc4e12967d14bf7d8d2"
+}
