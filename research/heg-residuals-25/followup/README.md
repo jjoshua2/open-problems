@@ -105,6 +105,13 @@ so a physical length scale needs tests at other particle numbers.
 
 ## What transfers to other densities?
 
+A [comparison of the archived slopes](bands.md) identifies the same
+opposite-spin direction on both cubic parents. Increasing the coefficient
+near |h| = 4 and reducing it near |h| = 5 predicts lower energy in each
+sampler at both densities. The square's best two bands at 40 give no
+clear benefit at 30. These slopes motivate a one-parameter experiment.
+All measured gains below use the full corrections or their stated subsets.
+
 The same Fourier basis helped at both new densities **after refitting**.
 Copying all coefficients gave a loss on each of the four first test runs.
 The parent state also changed, especially the square ansatz. These comparisons
@@ -138,7 +145,8 @@ and 0.015 ± 0.004 more with triples. The latter increment is inconclusive
 by the direct local-energy check (0.011 ± 0.012).
 The separate derivative checks of the two refits remain unresolved after
 the workspace outage. Treat both refits as provisional. The parent and
-copied-state checks above completed.
+copied-state checks above completed. A separate [coefficient audit](bands.md#reproduction-and-export-checks)
+matched both refits to their exported source.
 
 In an exploratory comparison we held the old shape fixed and fitted
 only one scale α multiplying U, using the same first-stage training draws
