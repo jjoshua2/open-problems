@@ -2788,3 +2788,16 @@ Hubbard/square_64_P_28_8, actual 8×8 P, N28+28 total56, U8 unshifted t1. Prior 
 | S≥28 | .500 highest tested | .000000000001 | Unrun |
 
 For m25 ≥99% complementary support through .100 vs local dimension .030, free dimension .010, free trace .050. At .025 ≤1e−12, .050 ≤2.27e−10 vs free .003867981243. For m26–28 free trace already stronger than local, no added clip gain; highest tested not temperature maximum. No actual monotonicity/transition, ground spin assignment, transport, phase, TDL or energy change. [Independent FULL PASS](research/certified-Hubbard-P64-p28-U8-fixed-M0-high-spin-thermal/independent/README.md).
+
+### Actual projected AP3×6 two-hole t-J J=.5 physical high-spin sector and fixed M0 thermal tail
+
+Actual tJ/ladder-3x6_18_A_h2_J0.5, 30 bonds,3 AP hopping wraps along legs, open width3, 16 electrons fixed 8+8, t=1,J=.5 NN subtraction. Prior independently exact integer variational U−11.708293108435 total, nominal ED−11.8068 stronger unused. All153 hole masks,14 exchange-only symmetry reps,960 directed physical CAR hopping links (624 negative/336 positive), each block norm1 from spin-fiber bijection. Marshall conjugate occupied exchange to negative signless exclusion form, exact positive row quotients for all42 caps (35000 local rows/308602 directed exchange links), then apply Cauchy to full spin-hole norms and scalar hole adjacency comparison. No actual signed spectrum equivalence. M5 (3 minority) rigorous floor−10.740451841961, gap to U≥.967841266474, implies S≤4 all fixed M0 ground states by spin-independent AP SU2 multiplet identity; M6 floor−9.528602828397 gap2.179690280038, M4 floor−11.779101214264 nonqualification (not evidence S≥4). Elementary M5 control fails, M6 gap1.379865983687.
+
+In exactly fixed M0 Gibbs, P(S≥m)=Z_m/Z_0, no full magnetic 2S+1 factor; ground complement Z0−Zm≥exp(−U/T), excited trace≤153 C(16,8−m)exp(−L_m/T); directed upper B/(1+B). All33+33 primary/elementary controls, independent 70-digit exponential matches all66 displayed probabilities.
+
+| Event | Continuous sufficient 0<T/t≤ | Upper probability | Next test nonwin |
+|---|---:|---:|---|
+| S≥5 | .060 | .008389802786 | .065: .028429377445 |
+| S≥6 | .150 | .008894932046 | .200 |
+
+Elementary M6 threshold .075, .100 fails. M4 all nonqualified. Continuous colder bound uses monotone analytic positive-gap comparison only, not actual probability monotonicity. No exact ground spin value, full excitation gap, ordinary full magnetic Gibbs, hole binding/pairing, phase/TDL or energy endpoint. [Independent FULL PASS](research/certified-tJ-AP3x6-h2-J05-high-spin-thermal/independent/README.md).
