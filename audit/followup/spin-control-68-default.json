@@ -1,0 +1,506 @@
+{
+  "first.json": {
+    "instance_id": "TFIsing/chain_8_P_0.5",
+    "state": "$WORK/cache/68/aa35d5ff6bf53b68fbb31bd455aae6f8d4bb8d7846f0b56f83ba551a88297449/params.msgpack",
+    "sampler": "PT single flips, 256 chains x 16 replicas",
+    "energy_total": -8.509082235140276,
+    "sigma_total": 0.0,
+    "energy_per_site": -1.0636352793925345,
+    "sigma_per_site": 0.0,
+    "variance_total": 0.0,
+    "v_score": 0.0,
+    "einf": 0.0,
+    "dof": 8,
+    "status": "warn",
+    "gates": [
+      {
+        "name": "chains",
+        "status": "pass",
+        "detail": "M = 256"
+      },
+      {
+        "name": "eigenstate",
+        "status": "pass",
+        "detail": "sampled local energy constant to 7.8e-13"
+      },
+      {
+        "name": "rhat",
+        "status": "warn",
+        "detail": "max split R-hat (log|psi|) = 1.0165"
+      },
+      {
+        "name": "acceptance",
+        "status": "pass",
+        "detail": "mean 0.3248, chain min 0.2148, last/first 0.97, frozen chains 0"
+      },
+      {
+        "name": "modes",
+        "status": "pass",
+        "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+      }
+    ],
+    "values": {
+      "logabs_rhat": 1.0165308516473799,
+      "logabs_rhat_bulk": 1.0165308516473799,
+      "logabs_rhat_folded": 1.0125165212967708,
+      "acceptance_mean": 0.32476806640625,
+      "acceptance_chain_min": 0.21484375,
+      "acceptance_last_over_first": 0.9726715002788623,
+      "chains_frozen_last_quarter": 0,
+      "high_chain_fraction": 0.0,
+      "high_chain_delta_logabs": 0.0,
+      "mode_weight": 0.0,
+      "logabs_chain_median_spread": 7.024214543349672e-12,
+      "local_energy_spread": 7.815970093361102e-13
+    },
+    "n_chains": 256,
+    "n_steps": 256,
+    "n_samples": 65536,
+    "imag_max": 0.0,
+    "wall_s": 48.27023376299621,
+    "device": "TFRT_CPU_0",
+    "netket": "3.23.0",
+    "jax": "0.8.3",
+    "seed": 19396801,
+    "n_burn": 4096,
+    "record": {
+      "energy_total": -8.509082235140285,
+      "sigma_total": null,
+      "energy_per_site": -1.0636352793925357,
+      "method": "ED",
+      "bound_type": "exact",
+      "reference": "jjoshua2, https://github.com/jjoshua2/quantum-many-body-leaderboard @ bc8530a3 (exact diagonalization, folder exact-chain-2026-12-17; unpublished, QMBL pull request #30)"
+    },
+    "margin_per_site": -1.1102230246251565e-15,
+    "z_vs_record": null,
+    "beats_qmbl_bar": false,
+    "beats_project_bar": false,
+    "exact_check": {
+      "reference_total": -8.509082235140285,
+      "difference_total": 8.881784197001252e-15,
+      "allowance_total": 2.842170943040401e-14,
+      "rule": "16 ulp",
+      "below": false
+    },
+    "state_hash": "0916e561c1077b72",
+    "stop": "budget",
+    "kernel_checks": [
+      {
+        "n": 32,
+        "max_abs_diff": 3.552713678800501e-15,
+        "max_rel": 4.1752019555396085e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 0"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 1.7763568394002505e-15,
+        "max_rel": 2.087600977769806e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 1"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 3.552713678800501e-15,
+        "max_rel": 4.1752019555396085e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 2"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 3.552713678800501e-15,
+        "max_rel": 4.1752019555396085e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 3"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 3.552713678800501e-15,
+        "max_rel": 4.1752019555396085e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 4"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 3.552713678800501e-15,
+        "max_rel": 4.1752019555396085e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 5"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 3.552713678800501e-15,
+        "max_rel": 4.1752019555396085e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 6"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 3.552713678800501e-15,
+        "max_rel": 4.1752019555396085e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 7"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 3.552713678800501e-15,
+        "max_rel": 4.1752019555396085e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 8"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 3.552713678800501e-15,
+        "max_rel": 4.1752019555396085e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 9"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 3.552713678800501e-15,
+        "max_rel": 4.1752019555396085e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 10"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 3.552713678800501e-15,
+        "max_rel": 4.1752019555396085e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 11"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 3.552713678800501e-15,
+        "max_rel": 4.1752019555396085e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 12"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 3.552713678800501e-15,
+        "max_rel": 4.1752019555396085e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 13"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 3.552713678800501e-15,
+        "max_rel": 4.1752019555396085e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 14"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 3.552713678800501e-15,
+        "max_rel": 4.1752019555396085e-16,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 15"
+      }
+    ],
+    "repeat_check": {
+      "n": 736,
+      "max_diff": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    "local_energy": "netket generic, cross-checked",
+    "variant": "first",
+    "budget_samples": 65536,
+    "sigma_target_per_site": null,
+    "qualified": true,
+    "__METRIC__": -1.0636352793925345,
+    "scorer": "qrec_verify.score v1.12",
+    "verifier": "research-stable 2.6 (based on QMBL v1.14.3)",
+    "research": {
+      "instance_sha256": "58d3a1aef2faf1587f318cc859d22a7e5a4a972bf61db8887b654a1b0c73a078",
+      "verifier_sha256": "666b908c1f36b3c1559a1340d29c18b39faa02bc1dd624cca4713aadd3cf7c1b",
+      "verifier_commit": "401432872cd9e4d9f1a6654582cfa901fca30089",
+      "dependencies": {
+        "python": "3.13.5",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "netket": "3.23.0",
+        "jax": "0.8.3",
+        "jaxlib": "0.8.3",
+        "flax": "0.12.6",
+        "h5py": "3.16.0"
+      },
+      "framework": "flax",
+      "entry_point": "build_model",
+      "state_file_sha256": "db1df44eb98f9dab8a0abb7230558d40a5a42ac7c93bac29d97cac02218a8794",
+      "checkpoint_sha256": "aa35d5ff6bf53b68fbb31bd455aae6f8d4bb8d7846f0b56f83ba551a88297449",
+      "kernel_sha256": null,
+      "refresh": false,
+      "spin_burn": null,
+      "spin_chains": null
+    },
+    "full_budget": true,
+    "evidence": "research",
+    "state_spec": "flax:$WORK/cache/68/aa35d5ff6bf53b68fbb31bd455aae6f8d4bb8d7846f0b56f83ba551a88297449/state.py:build_model",
+    "state_framework": "flax",
+    "isolation": {
+      "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+      "transport": "jax.export (StableHLO), symbolic batch",
+      "variables_from": "the parameter file, read by the scorer"
+    }
+  },
+  "first.log": "[score] TFIsing/chain_8_P_0.5: PT single flips, 256 chains x 16 replicas; budget 65536 samples; cap 4.0 h; seed 19396801\n[score] burn-in 256/4096 sweeps per chain, 0.1 min\n[score] burn-in 512/4096 sweeps per chain, 0.1 min\n[score] burn-in 768/4096 sweeps per chain, 0.2 min\n[score] burn-in 1024/4096 sweeps per chain, 0.2 min\n[score] burn-in 1280/4096 sweeps per chain, 0.2 min\n[score] burn-in 1536/4096 sweeps per chain, 0.3 min\n[score] burn-in 1792/4096 sweeps per chain, 0.3 min\n[score] burn-in 2048/4096 sweeps per chain, 0.4 min\n[score] burn-in 2304/4096 sweeps per chain, 0.4 min\n[score] burn-in 2560/4096 sweeps per chain, 0.4 min\n[score] burn-in 2816/4096 sweeps per chain, 0.5 min\n[score] burn-in 3072/4096 sweeps per chain, 0.5 min\n[score] burn-in 3328/4096 sweeps per chain, 0.5 min\n[score] burn-in 3584/4096 sweeps per chain, 0.6 min\n[score] burn-in 3840/4096 sweeps per chain, 0.6 min\n[score] burn-in 4096/4096 sweeps per chain, 0.6 min\n[score] local-energy check (block 0): max |dE| 3.55e-15, pass True\n[score] 16384 samples, 0.7 min, E_total -8.509082, sigma_total 1.96e-16\n[score] 32768 samples, 0.8 min, E_total -8.509082, sigma_total 1.55e-16\n[score] 49152 samples, 0.8 min, E_total -8.509082, sigma_total 1.22e-16\n[score] 65536 samples, 0.8 min, E_total -8.509082, sigma_total 1.1e-16\n[score] research E/site -1.06363528 +- 0, status warn, qualified True, 65536 samples, 0.01 h\n",
+  "first.progress": "65536 65536 48.2\n",
+  "plan.json": {
+    "seeds": [
+      19396801,
+      19396802
+    ],
+    "instance_id": "TFIsing/chain_8_P_0.5",
+    "inputs": [
+      "--state",
+      "flax:$WORK/cache/68/aa35d5ff6bf53b68fbb31bd455aae6f8d4bb8d7846f0b56f83ba551a88297449/state.py:build_model",
+      "--params",
+      "$WORK/cache/68/aa35d5ff6bf53b68fbb31bd455aae6f8d4bb8d7846f0b56f83ba551a88297449/params.msgpack"
+    ],
+    "provenance": {
+      "instance_sha256": "58d3a1aef2faf1587f318cc859d22a7e5a4a972bf61db8887b654a1b0c73a078",
+      "verifier_sha256": "666b908c1f36b3c1559a1340d29c18b39faa02bc1dd624cca4713aadd3cf7c1b",
+      "verifier_commit": "401432872cd9e4d9f1a6654582cfa901fca30089",
+      "dependencies": {
+        "python": "3.13.5",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "netket": "3.23.0",
+        "jax": "0.8.3",
+        "jaxlib": "0.8.3",
+        "flax": "0.12.6",
+        "h5py": "3.16.0"
+      },
+      "framework": "flax",
+      "entry_point": "build_model",
+      "state_file_sha256": "db1df44eb98f9dab8a0abb7230558d40a5a42ac7c93bac29d97cac02218a8794",
+      "checkpoint_sha256": "aa35d5ff6bf53b68fbb31bd455aae6f8d4bb8d7846f0b56f83ba551a88297449",
+      "kernel_sha256": null,
+      "refresh": false,
+      "spin_burn": null,
+      "spin_chains": null
+    },
+    "instance_file": "$WORK/cache/68/aa35d5ff6bf53b68fbb31bd455aae6f8d4bb8d7846f0b56f83ba551a88297449/instance.json",
+    "reference_file": null,
+    "reference_sha256": null,
+    "mode": "research",
+    "max_hours": 4.0
+  },
+  "second.json": {
+    "instance_id": "TFIsing/chain_8_P_0.5",
+    "state": "$WORK/cache/68/aa35d5ff6bf53b68fbb31bd455aae6f8d4bb8d7846f0b56f83ba551a88297449/params.msgpack",
+    "sampler": "second sampler: Metropolis single flips, 1024 chains, no tempering",
+    "energy_total": -8.509082235140276,
+    "sigma_total": 0.0,
+    "energy_per_site": -1.0636352793925345,
+    "sigma_per_site": 0.0,
+    "variance_total": 0.0,
+    "v_score": 0.0,
+    "einf": 0.0,
+    "dof": 8,
+    "status": "fail",
+    "gates": [
+      {
+        "name": "zero_mean",
+        "status": "pass",
+        "detail": "Hermitian sampler control -9.58e-04 per site, z -0.49"
+      },
+      {
+        "name": "chains",
+        "status": "pass",
+        "detail": "M = 1024"
+      },
+      {
+        "name": "eigenstate",
+        "status": "pass",
+        "detail": "sampled local energy constant to 7.4e-13"
+      },
+      {
+        "name": "rhat",
+        "status": "fail",
+        "detail": "max split R-hat (log|psi|) = 1.3295"
+      },
+      {
+        "name": "acceptance",
+        "status": "fail",
+        "detail": "mean 0.1622, chain min 0.0000, last/first 1.09, frozen chains 200"
+      },
+      {
+        "name": "modes",
+        "status": "pass",
+        "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+      }
+    ],
+    "values": {
+      "zero_mean_z": -0.48742090253182946,
+      "zero_mean_mean": -0.0076676443199687975,
+      "zero_mean_se": 0.015731053551746452,
+      "logabs_rhat": 1.3295168808193292,
+      "logabs_rhat_bulk": 1.3295168808193292,
+      "logabs_rhat_folded": 1.2488254319194874,
+      "acceptance_mean": 0.16217041015625,
+      "acceptance_chain_min": 0.0,
+      "acceptance_last_over_first": 1.0909090909090908,
+      "chains_frozen_last_quarter": 200,
+      "high_chain_fraction": 0.0,
+      "high_chain_delta_logabs": 0.0,
+      "mode_weight": 0.0,
+      "logabs_chain_median_spread": 7.024214543349672e-12,
+      "local_energy_spread": 7.442935157087049e-13
+    },
+    "n_chains": 1024,
+    "n_steps": 64,
+    "n_samples": 65536,
+    "imag_max": 0.0,
+    "wall_s": 15.449052258998563,
+    "device": "TFRT_CPU_0",
+    "netket": "3.23.0",
+    "jax": "0.8.3",
+    "seed": 19396802,
+    "n_burn": 4096,
+    "record": {
+      "energy_total": -8.509082235140285,
+      "sigma_total": null,
+      "energy_per_site": -1.0636352793925357,
+      "method": "ED",
+      "bound_type": "exact",
+      "reference": "jjoshua2, https://github.com/jjoshua2/quantum-many-body-leaderboard @ bc8530a3 (exact diagonalization, folder exact-chain-2026-12-17; unpublished, QMBL pull request #30)"
+    },
+    "margin_per_site": -1.1102230246251565e-15,
+    "z_vs_record": null,
+    "beats_qmbl_bar": false,
+    "beats_project_bar": false,
+    "exact_check": {
+      "reference_total": -8.509082235140285,
+      "difference_total": 8.881784197001252e-15,
+      "allowance_total": 2.842170943040401e-14,
+      "rule": "16 ulp",
+      "below": false
+    },
+    "state_hash": "0916e561c1077b72",
+    "stop": "budget",
+    "kernel_checks": [
+      {
+        "n": 32,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 0"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 1"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 2"
+      },
+      {
+        "n": 4,
+        "max_abs_diff": 0.0,
+        "max_rel": 0.0,
+        "rtol": 1e-07,
+        "pass": true,
+        "when": "block 3"
+      }
+    ],
+    "repeat_check": {
+      "n": 48,
+      "max_diff": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    "local_energy": "verifier's own estimator over the connected elements (compiled), cross-checked against the unchunked one",
+    "variant": "second",
+    "budget_samples": 65536,
+    "sigma_target_per_site": null,
+    "qualified": false,
+    "__METRIC__": -1.0636352793925345,
+    "scorer": "qrec_verify.score v1.12",
+    "verifier": "research-stable 2.6 (based on QMBL v1.14.3)",
+    "research": {
+      "instance_sha256": "58d3a1aef2faf1587f318cc859d22a7e5a4a972bf61db8887b654a1b0c73a078",
+      "verifier_sha256": "666b908c1f36b3c1559a1340d29c18b39faa02bc1dd624cca4713aadd3cf7c1b",
+      "verifier_commit": "401432872cd9e4d9f1a6654582cfa901fca30089",
+      "dependencies": {
+        "python": "3.13.5",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "netket": "3.23.0",
+        "jax": "0.8.3",
+        "jaxlib": "0.8.3",
+        "flax": "0.12.6",
+        "h5py": "3.16.0"
+      },
+      "framework": "flax",
+      "entry_point": "build_model",
+      "state_file_sha256": "db1df44eb98f9dab8a0abb7230558d40a5a42ac7c93bac29d97cac02218a8794",
+      "checkpoint_sha256": "aa35d5ff6bf53b68fbb31bd455aae6f8d4bb8d7846f0b56f83ba551a88297449",
+      "kernel_sha256": null,
+      "refresh": false,
+      "spin_burn": null,
+      "spin_chains": null
+    },
+    "full_budget": true,
+    "evidence": "research",
+    "state_spec": "flax:$WORK/cache/68/aa35d5ff6bf53b68fbb31bd455aae6f8d4bb8d7846f0b56f83ba551a88297449/state.py:build_model",
+    "state_framework": "flax",
+    "isolation": {
+      "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+      "transport": "jax.export (StableHLO), symbolic batch",
+      "variables_from": "the parameter file, read by the scorer"
+    }
+  },
+  "second.log": "[score] TFIsing/chain_8_P_0.5: second sampler: Metropolis single flips, 1024 chains, no tempering; budget 65536 samples; cap 4.0 h; seed 19396802\n[score] burn-in 256/4096 sweeps per chain, 0.0 min\n[score] burn-in 512/4096 sweeps per chain, 0.0 min\n[score] burn-in 768/4096 sweeps per chain, 0.0 min\n[score] burn-in 1024/4096 sweeps per chain, 0.1 min\n[score] burn-in 1280/4096 sweeps per chain, 0.1 min\n[score] burn-in 1536/4096 sweeps per chain, 0.1 min\n[score] burn-in 1792/4096 sweeps per chain, 0.1 min\n[score] burn-in 2048/4096 sweeps per chain, 0.1 min\n[score] burn-in 2304/4096 sweeps per chain, 0.1 min\n[score] burn-in 2560/4096 sweeps per chain, 0.1 min\n[score] burn-in 2816/4096 sweeps per chain, 0.1 min\n[score] burn-in 3072/4096 sweeps per chain, 0.1 min\n[score] burn-in 3328/4096 sweeps per chain, 0.1 min\n[score] burn-in 3584/4096 sweeps per chain, 0.1 min\n[score] burn-in 3840/4096 sweeps per chain, 0.1 min\n[score] burn-in 4096/4096 sweeps per chain, 0.1 min\n[score] local-energy check (block 0): max |dE| 0.00e+00, pass True\n[score] 65536 samples, 0.3 min, E_total -8.509082, sigma_total 5.66e-16\n[score] research E/site -1.06363528 +- 0, status fail, qualified False, 65536 samples, 0.00 h\n",
+  "second.progress": "65536 65536 15.4\n",
+  "summary.json": {
+    "mode": "research",
+    "passed": false,
+    "failed_stage": "second",
+    "returncode": 3,
+    "problems": [
+      "incomplete or unqualified score",
+      "second: unqualified score",
+      "second: missing, malformed or failed checks in gates",
+      "second: failed check in gates"
+    ],
+    "log": "second.log",
+    "score": "second.json",
+    "failed_checks": [
+      "rhat",
+      "acceptance"
+    ],
+    "stop": "budget",
+    "n_samples": 65536,
+    "last_progress": "65536 65536 15.4"
+  },
+  "exit_code": 1,
+  "status": "failed"
+}

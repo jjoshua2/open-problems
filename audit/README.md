@@ -19,6 +19,8 @@ Start with the [findings and commands](../VERIFIER_AUDIT.md). This directory is 
 | [spin_blocks.csv](spin_blocks.csv) | Standard errors at several block widths in retained draws, the between-chain error and the shift computed both ways. The largest error is a sensitivity scale only. |
 | [spin.csv](spin.csv) | Independent sampling checks with real warm-up. Standard errors are from between-chain variation. |
 | [hubbard.csv](hubbard.csv) | Independent checks with 256 warm-up sweeps. The ratio estimate on #254 uses all target log amplitudes and local energies from the bundled verifier. |
+| [Retained HEG checks](followup/README.md#kinetic-energy-on-saved-samples) | Saved configurations and independent kinetic-energy comparisons on 26 susceptible checkpoints. |
+| [Ising controls](followup/README.md#exact-ising-energies-and-sampling-verdicts) | Full 2.6 runs, an unbatched comparison on #68 and exact enumeration of both states and the second sampler. |
 | [runs/](runs/) | Pair plans and outputs, including the initial #67 refusal, single-card flags before the fix, and separate independent diagnostics. |
 
 ## Reproduce a result

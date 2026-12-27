@@ -183,6 +183,26 @@ python "$INDEX/library/replay_tuning.py" 39 --production --dir checks/39-retaine
 python "$INDEX/library/replay_tuning.py" 39 --old --production --dir checks/39-retained-old
 ```
 
+### Kinetic energy on saved samples
+
+**104 of 104 saved kinetic energies agreed with independent differentiation. A clean corrected build reproduced all 104 exactly. The old build missed all 104.** [Summary by checkpoint](sampled_kinetic.csv) · [raw comparisons](sampled_kinetic.json) · [positions and recorded kinetic values](heg_positions/) · [replay script](../../library/audit_sampled_kinetic.py).
+
+The [26 diagnostics](sampled_heg.json) used research-stable 2.2 for the warm-up rule, Hamiltonian and amplitude comparisons. We checked the recorded kinetic energies on a subset of those same draws using [research-stable 2.5](https://github.com/jjoshua2/verifier/commit/72f650077b96f8098e1c9b7b81d57251ea45caa5) with FP64 JAX 0.8.3. These checks cover 20 originally open states, two closed ones and four superseded Q-04 checkpoints. For #40, #93, #130 and #139 the replay selects the earlier weights by hash.
+
+For each checkpoint we verified the digest of the original 256 positions, then selected four distinct draws in order. We took the first draw, the remaining draw with the closest electron pair, the remaining draw with the lowest log amplitude and the remaining draw with the largest absolute recorded kinetic energy. Ties went to the earliest index. Selection did not use the old build's errors. Each fixture preserves the zero-based indices, coordinates and total kinetic energies. These deliberately challenging positions cannot give a representative mean energy shift.
+
+- We rebuilt both C++ evaluators from [pinned sources](../sources.json) in separate processes. The reference used the packaged state and reverse-mode Hessian for eight checkpoints, directional derivatives for seven and implicit inverse-map derivatives for 11 [reviewed flows](../../library/kinetic_trace.py). The latter two methods sum one coordinate at a time to bound memory.
+- The tolerance for a total kinetic energy was `1e-7 Ha + 1e-7 × |reference|`. The largest absolute corrected error was 3.32e−12 Ha on #96. The pointwise advisory issued no alerts. The largest old error was 0.334 Ha total on the **earlier** #139 state. On #98, old errors on individual draws ranged from −30.48 to +58.46 µHa/e. The old kernel changes sampling probabilities as well, so these numbers cannot correct an archived estimate.
+- The comparison answers whether the evaluator handles the supplied positions. Evidence about historical builds comes from [warm-up trajectories](#which-kernel-fits-the-historical-runs) and [retained replays](#do-the-retained-energies-reproduce). Neither exercise supplies a second sampler.
+
+To run the same test on one checkpoint, use the fixture in the index. This requires the verifier environment and a C++20 compiler. The command checks the archived and rebuilt corrected energies against the reference. It reports old-build disagreements as controls. The JSON records the verifier revision. For an exact software replay, use the original 2.5 runtime under the same index scripts.
+
+```bash
+python "$INDEX/library/audit_sampled_kinetic.py" 98 --out kinetic-98.json
+```
+
+To regenerate the selected points from a retained `samples.npz`, add `--extract path/to/samples.npz` and choose a new output. The digest must match the original complete array. A different chain trajectory needs a separate study.
+
 ## Testing the lattice warm-up
 
 The [sampler probe](../../library/burn_probe.py) counts proposed moves on a small spin state, dividing by chain count and moves per sweep. It initializes the state with no default discard, just like the lattice scorer. It tests both the [v1.11 discard argument](https://github.com/quantum-many-body-leaderboard/verifier/blob/8462983568a1e942031f80d1514c51275f896991/qrec_verify/score.py) and the explicit draw used now. Run the probe in each environment. Both [recorded runs](burn_probe.json) used JAX 0.8.3.
@@ -385,6 +405,38 @@ python "$INDEX/library/spin_sensitivity.py" 344 --profile --first-seed 82410344 
 python "$INDEX/library/spin_replay.py" profile/344 --dir checks/344-jax
 # Uses only the archived failing inputs and the pinned checkpoint.
 python "$INDEX/library/spin_precision.py"
+```
+
+## Exact Ising energies and sampling verdicts
+
+**Use #67 to confirm a passing pair. Use #68 to check that a correct energy can still fail the sampler checks.** The two controls are independent of the 44 flagged checkpoints. Both used [research-stable 2.6](https://github.com/jjoshua2/verifier/commit/401432872cd9e4d9f1a6654582cfa901fca30089), the [original #67](../runs/67-strict.json) and [#68](../runs/68-strict.json) seeds, 4,096 real warm-up sweeps per chain and 65,536 draws per sampler. These repetitions add no independent seeds. The first sampler has 256 chains with 16 temperatures and the second has 1,024 chains. No separate reference configuration file was used.
+
+| Checkpoint | Energy per site on each sampler | Verdict | Log-amplitude split R-hat on the second sampler |
+|---|---:|---|---:|
+| [#67 with batches of 32](spin-control-67.json) | −2.127270558785069 | Passed both, no warnings | 1.00618 |
+| [#68 with batches of 32](spin-control-68.json) | −1.0636352793925345 | First warned, second failed | 1.32952 |
+| [#68 without batching](spin-control-68-default.json) | −1.0636352793925345 | First warned, second failed | 1.32952 |
+
+Each batched pair checked 92 physical chains across 16 first-sampler blocks and 44 across four second-sampler blocks, counting repeated selections. All differences from individual log-amplitude and phase evaluations were zero. Replaying #68 without batching gave identical energies, uncertainties, gate decisions and diagnostic values. The first sampler warned at R-hat 1.01653. The second sampler failed both R-hat and mobility. Neither failed attempt issued a combined energy. [Version 2.3](../../VERIFICATION.md#what-changed-in-23) restored checks for mixing even when the sampled local energy is constant. The earlier pass on 2.1 skipped those diagnostics.
+
+### Why #68 fails
+
+The [enumeration](../../library/exact_ising_mixing.py) compares the packaged Flax outputs to the checkpoint table on all 256 basis states, constructs the full periodic Ising Hamiltonian and checks its smallest eigenvalue and the norm of the eigenvector residual. Those residuals were 1.12e−14 on [#67](spin-exact-67.json) and 7.36e−15 on [#68](spin-exact-68.json). Use this deterministic evidence for the energies.
+
+For the **second sampler only**, we also built the exact single-flip Metropolis matrix at the stored squared amplitudes. Eight uniformly chosen proposals make one sweep. The scorecard counts changes between successive sweep endpoints. An accepted move followed by a reversal can leave the same endpoint. If $P$ denotes the one-sweep transition matrix and $p$ the normalized probabilities, the probability under stationarity of no endpoint change for 16 sweeps is $\sum_i p_i P_{ii}^{16}$. The final quarter contains exactly 16 such transitions here.
+
+- On #68 the two aligned states carry 87.28% of the probability. The prediction is **226.24 out of 1,024** stationary independent chains with no endpoint change in that window. The central 95% binomial interval is 200–253. The observed 200 is consistent with slow dynamics even after equilibration. The relaxation time from the second eigenvalue is about 795 sweeps. Only 64 draws were retained per chain.
+- On #67 the aligned states carry 6.03% of the probability. The predicted count is below 1e−11 chains, and the relaxation time is 1.81 sweeps.
+- The two aligned log amplitudes on #68 differ by just 7.02e−12. Ranking distinguishes them because they have different floating-point values. The exact stationary covariance of the population rank scores predicts a bulk split R-hat near 1.334 in the many-chain limit for 64 draws. The raw log amplitudes give about 1.020. These figures explain sensitivity to ranks. They cannot establish equilibration of observed chains or justify weakening either gate.
+
+Reproduce with a fresh directory for each control. The #68 pair commands are expected to return nonzero. Run them separately and keep their summaries.
+
+```bash
+python "$INDEX/library/recheck.py" 67 --seeds 19396701 19396702 --spin-batch 32 --dir checks/67
+python "$INDEX/library/recheck.py" 68 --seeds 19396801 19396802 --spin-batch 32 --dir checks/68-batched
+python "$INDEX/library/recheck.py" 68 --seeds 19396801 19396802 --dir checks/68-default
+python "$INDEX/library/exact_ising_mixing.py" 67 --out exact-67.json
+python "$INDEX/library/exact_ising_mixing.py" 68 --out exact-68.json
 ```
 
 ## New runs

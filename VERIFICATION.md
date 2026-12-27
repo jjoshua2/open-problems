@@ -92,6 +92,10 @@ an eight-site exact control, choose a new output directory and run
 python "$INDEX/library/recheck.py" 67 --spin-batch 32 --dir runs/67-batched
 ```
 
+For [fixed-seed regression checks](audit/followup/README.md#exact-ising-energies-and-sampling-verdicts),
+expect #67 to pass. On #68 the second sampler fails mixing with and without batching.
+An independent enumeration confirms both energies. Keep the failed pair on record.
+
 The time limit applies separately to each sampler. Budget for the actual device.
 The generic local-energy comparison still uses up to 64 configurations per call.
 The [technical notes](verifier/RESEARCH.md#research-stable-26) explain the limits.
