@@ -1,6 +1,6 @@
 # The polarized fluid and crystal near melting
 
-**At 128 electrons and $r_s=31$ the answer depends on how the two trial states are optimized.** The directly sampled Cross fluid beats its projected crystal by **0.483 ± 0.078 µHa/e**. With one equally budgeted new Fourier step on each historical parent the margin is **0.180 ± 0.137**. Allowing new backflow and localization changes improves both Cross states and favors the crystal by an additional **0.100 ± 0.023** relative to the fluid. The absolute Flex difference needs more precision. None of these results identifies a new phase.
+**At 128 electrons and $r_s=31$ the answer depends on how the two trial states are optimized.** The directly sampled Cross fluid beats its projected crystal by **0.483 ± 0.078 µHa/e**. With one equally budgeted new Fourier step on each historical parent the margin is **0.180 ± 0.137**. Allowing new backflow and localization changes improves both Cross states. The crystal gained an extra **0.100 ± 0.023** compared with the fluid on HMC and **0.020 ± 0.034** on Langevin. Direct Flex energies need more precision. None of these results identifies a new phase.
 
 [CPU replay](replay.md) · [Primary plan](plan.md) · [Extensions](extension.md) · [Budgets and failed check](budget.md) · [Kinetic balance](kinetic-results.md) · [All absolute Refit energies, diagnostics and costs](data/panelR0R1.md) · [Earlier density grid](../grid/README.md)
 
@@ -64,6 +64,19 @@ The [Gaussian calculation](gainlaw.md) gives $10^6 d a/(4Nr_s^2)$ µHa/e in the 
 | Full minus scalar saving | .079 ± .009 | .176 ± .020 |
 
 [Direct A0 and A1](data/gap128r31A0A1.json) gave −30957.177 ± .231 and −30956.675 ± .165, gap −.502 ± .284. [Independent baselines plus the paired changes](data/flex_result.json) yield −.600 ± .195 from X5 or −.365 ± .161 from the guided baseline. They share the same gain samples. The X5 conservative block SE envelope is .211, combining separate maxima on different block grids. The two direct repeats and the signed comparisons have individual kinetic, time and start flags. The full gain beyond the scalar includes compensation and step size differences. A pure nodal effect cannot be isolated from this contrast.
+
+### Independent confirmation of lower variational energies
+
+The [Langevin experiment](three.md) used X5 and fresh A2 with 12 disjoint chains per bank per phase and twist. This repeats the HMC comparison on a different sampler. Both equal-twist gains exceed three chain and block errors. The increment over the scalar control also clears those thresholds in both phases when averaged over twists. The crystal increment at twist 11 alone is unresolved.
+
+| Signed savings over Cross | Twist 10 | Twist 11 | Mean | Max block SE | Scalar only | Beyond scalar |
+|---|---:|---:|---:|---:|---:|---:|
+| [Fluid](data/threePoolGr2t01p1024.json) | .266 ± .018 | .227 ± .027 | .247 ± .016 | .015 | .145 ± .005 | .102 ± .015 |
+| [Crystal](data/threePoolCr2t01p1024.json) | .330 ± .039 | .203 ± .044 | .267 ± .029 | .034 | .144 ± .005 | .123 ± .029 |
+
+[A2](data/gap128r31A2.json) gave −30956.399 ± .390 and −30956.670 ± .347. The direct gap was **+.271 ± .522**, or +.136 ± .532 with bounded shifts. Direct gaps at 10 and 11 were +.342 ± .794 and +.200 ± .679. No direct start, step or time test triggered the reporting threshold. The signed bridge flagged kinetic balance for the fluid at twist 11 and a time split in balance for the crystal at twist 10. Paired energy gains had no such flags. The minimum overlap was .997, minimum signed weight ESS fraction .594 and largest relative weight 47. A2 took 1,157 s for 98,304 retained draws. Re-evaluating both signed endpoints and Amp took another 509 s. Peak RSS was 390,864 KiB. Direct integrated autocorrelation factors in energy ranged from 2.12 to 2.18, with 32–51 effective draws per second. Raw variances, acceptance and splits are in the linked job cards.
+
+[Using the shared chains once](samechains.md) gives an exploratory Flex gap of −.383 ± .105 using equal repeats and original counts to weight the direct and corrected estimators. The envelope over block errors is .120. Direct A0–2 alone give −.244 ± .257. The post-hoc analysis supports a fluid advantage for this fitted pair, while a new independent direct comparison is still needed. The earlier X5 indirect estimate shares data with this analysis and with the Langevin confirmation.
 
 ## What changes across sizes?
 

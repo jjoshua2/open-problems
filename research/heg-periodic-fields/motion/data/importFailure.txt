@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "motion/three.py", line 13, in <module>
+    import bridge as br
+  File "bridge.py", line 2, in <module>
+    from direct import *
+  File "direct.py", line 1, in <module>
+    from validate import *
+  File "validate.py", line 2, in <module>
+    from theory import *
+  File "theory.py", line 1, in <module>
+    from sampler import *
+  File "sampler.py", line 2, in <module>
+    lib=ct.CDLL('./gas.so')
+  File "/usr/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: ./gas.so: cannot open shared object file: No such file or directory

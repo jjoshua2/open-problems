@@ -149,4 +149,11 @@ done
 research_cpu motion/sizecheck.py
 research_cpu motion/panel.py A2 --cell 128 31 --model 'mx{p}flex' --count 2048
 research_cpu motion/three.py --rep 2 --per 1024
+research_cpu motion/stepcheck.py
 ~~~
+
+## Additional low-cost checks
+
+From the original export before moving any archived files, check the [covariance reduction](samechains.md) directly with `nice -n 19 python3 -BS motion/samechains.py --check`. This consumes only committed JSON and source files. After a full sampling replay, run `research_cpu motion/samechains.py` without the comparison flag. It requires the guide summaries, the HMC reduction and the third Langevin pair. It writes a new summary and refuses to overwrite one already present.
+
+[Import failure preserved](data/importFailure.txt). A one-line test using `python3 -c 'import three'` from the research root resolved the old top-level bridge.py before motion/bridge.py and tried to load gas.so. The stand-alone script invocation `research_cpu motion/three.py --test` in the Flex recipe searches the intended directory first. The control passed with the corrected import path. The problem occurred before any sampling in the test command.

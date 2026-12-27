@@ -60,8 +60,10 @@ def match(a, b):
                                   for x, y in zip(a, b)), (a, b)
 
 
-def audit():
+def audit(*, include_mala=False):
     """Register original paths once. Verify every intentional bridge alias."""
+    flex_stages = A + (["A2"] if include_mala else [])
+    test_pairs = [(i, t) for i in range(len(flex_stages)) for t in (0, 1)]
     direct, guide, bridge, warnings, checks = {}, {}, {}, {}, {}
     streams, ids = set(), set()
 
@@ -82,14 +84,14 @@ def audit():
             m = read("mx"+p+suffix, DAY)
             assert m["kind"] == kind and m["parent"] == cross and m["parentSHA256"] == digest(cross)
             assert sorted(m["train"]) == sorted(key(p, s, t) for s in X[:3] for t in range(2))
-        for s in X+A:
+        for s in X+flex_stages:
             for t in range(2):
                 k = key(p, s, t)
                 z, d = read("stats_"+k), read(k, DAY)
                 fit = cross if s in X else "mx"+p+"flex"
                 assert z["model"] == d["fit"] == fit and z["modelSHA256"] == digest(fit)
                 assert (d["n"], d["rs"], d["tw"]) == (128, 31, t)
-                assert bool(d.get("mala")) == (s in ("X2", "X5"))
+                assert bool(d.get("mala")) == (s in ("X2", "X5", "A2"))
                 seeds = [d["seed"]+i for i in ((0, 5000000, 7100000) if p == "C" else (0,))]
                 assert z["streams"] == seeds
                 job(z, k, 8192 if s in X else 2048, seeds)
@@ -112,13 +114,13 @@ def audit():
             guide[p, i, t] = z
         assert sorted(g["jobs"]) == sorted(guide[p, i, t]["key"] for i, t in PAIRS)
         warnings[GUIDES[p]] = g.get("flags", {})
-        for i, t in PAIRS:
+        for i, t in test_pairs:
             label = f"three{p}{i}t1{t}p1024"
             z = read(label)
             c = z["cfg"]
             assert z["label"] == label and z["gains"] == GAINS
             assert (c["phase"], c["rep"], c["tw"], c["per"]) == (p, i, t, 1024)
-            keys = [key(p, s, t) for s in (X[i+3], A[i])]
+            keys = [key(p, s, t) for s in (X[i+3], flex_stages[i])]
             assert len(z["sources"]) == 2 and c["keys"] == keys
             assert c["streams"] == [s for k in keys for s in direct[k]["streams"]]
             assert c["hashes"] == {k: digest(k) for k in [cross, "mx"+p+"flex", "mx"+p+"amp", *keys]}
@@ -136,7 +138,13 @@ def audit():
             checks[label]["endpointFlips"] = [q["endpointFlips"] for q in d["source"]]
             if z["flags"]:
                 warnings[label] = z["flags"]
-    assert len({z["cfg"]["code"] for z in bridge.values()}) == 1
+    # HMC runs predate the MALA addition and explicit bridge digest.
+    assert len({z["cfg"]["code"] for (_, i, _), z in bridge.items() if i < 2}) == 1
+    if include_mala:
+        group = [z["cfg"] for (_, i, _), z in bridge.items() if i == 2]
+        for artifact, field in (("three.py", "code"), ("bridge.py", "bridgeSHA256")):
+            expected = sha256(Path(__file__).with_name(artifact).read_bytes()).hexdigest()
+            assert all(c[field] == expected for c in group)
     return direct, guide, bridge, dict(uniqueStreams=len(streams), uniqueChains=len(ids),
                                       bridgeChecks=checks, warnings=warnings)
 

@@ -63,3 +63,12 @@ Preselect both full gains and both gains over the scalar control. Require positi
 ### Additional joint error calculation
 
 The HMC runs are known. During A2 sampling, fix a post-hoc sensitivity analysis using only X3–5 and A0–2. Within each matching repeat and twist, compare the complete A bank with the complete X bank minus the signed bridge gain. Estimate their difference and a 4:1 weighted energy (X minus gain to A, by bank length). No tuning of weights. Delete the very same chain from the signed ratio and the two-state comparison, using saved per-chain sums and re-solved bridge deletions. Report conventional and bounded, HMC and MALA separately, equal job averages, and a triangle bound on the reported block errors. Keep this out of the primary decision and separate from all previous indirect estimates. All numerical gains remain conditional on the fit.
+
+### Split the signed Langevin repeat by proposal scale
+
+The ordinary direct summaries compare two scales on all draws. To see whether the **signed savings** depend on scale, use the same X5/A2 draws. Replay the thinned signed estimates, compare the saved means, start and time differences and block errors to tolerance 1e-6, then resolve the relative normalization in each subset. In grid/mala.py the chain index modulo four selects .112 for residues 0 and 1, .143 for 2 and 3. Each side has six chains at each scale, split evenly over the two starts. Subtract large-step from small-step results and combine independent errors. Apply equal twist weights. The diagnostic reuses the original samples and adds no independent evidence.
+
+~~~bash
+source motion/env.sh
+research_cpu motion/stepcheck.py
+~~~
