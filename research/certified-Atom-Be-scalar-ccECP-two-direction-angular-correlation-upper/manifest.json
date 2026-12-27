@@ -1,0 +1,12 @@
+{
+  "scope": "Be s-s plus rotational scalar p-p continuum angular correlation exact upper",
+  "files": {
+    "source.json": "626eba93fdf517269cb309dfe62faff52f6d9780",
+    "verify.js": "7eaba8c1e564a50dbd3a9eb15171370feaa5f17d",
+    "rows.json": "80372b8f504e555e702381495afbdbe079a7eec4",
+    "p.json": "f0519c8552313c6643ae7e2c14a439c11796002f",
+    "ccECP.dat": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+    "q-fine.json": "fd052073a88a0728294ba5cc2f08f793fda1fe55",
+    "README.md": "9adeae10f9f480e65974b4eec13912492557e3de"
+  }
+}
