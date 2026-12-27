@@ -807,3 +807,12 @@ Actual Z12 core10 isolated fixed1+1 basis none. Frozen exact s radial product an
 | Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
 |---|---:|---:|---|---|---|
 | Atom/Mg_q0_s0_none_ccecp | −.808768295698 Ha total | −.808768295698 Ha total | Explicit normalized 1+1 s-s plus scalar p-p angular continuum Rayleigh | Strict active U material gain; frozen donor successful, nominal stronger | [Independent FULL PASS](research/certified-Atom-Mg-scalar-ccECP-two-direction-angular-correlation-upper/independent/README.md) |
+
+
+## Actual neutral all-electron Li — antisymmetrized three-electron ECG upper
+
+Actual Atom/Li_q0_s1_none, Z3 neutral fixed 2↑1↓, basis none (distinct from Li scalar ccECP), full labeled R⁹ Coulomb form, total Ha both conventions. Explicit rational SPD centered Gaussian A matrices and signed normalized wedge (φ_A−P01φ_A)/√2, isometric same-species antisymmetry, not total-S purity. Primitive common π^(9/2) cancels, det(A+B)^(-3/2), kinetic 3 Tr(A(A+B)^(-1)B), all three nuclear and all three unordered pair inverse distances from isotropic Gaussian marginals. Independent 60-digit rational Gauss-Jordan and four explicit wedge primitives vs author 45-digit adjugate/swap reduction; all121/441/625 ordered pairs and norm/H/E enclosures agree. Old exact rational Slater −4338456506107853/586214787013600≤−7.400796776569 historical in [prior physical proof](research/certified-lithium-spin-resolved-pair-avoidance/INDEPENDENT_AUDIT.md), not previously dedicated. 11 ECG U−7.391366364210 nonwin; 21 ECG U−7.451343932673 strict neutral-channel obstruction but .005 safety gate fails; selected25 U−7.455681657538, gain .054884880969 versus old rounded U (≥.054884880968 vs exact old quotient). Active L−7.803 unchanged, interval width .347318342462 total Ha. Nominal VMC−7.47807±.00003 stronger; no nominal or MC-band claim, no restricted eigenminimum, actual spin or phase.
+
+| Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
+|---|---:|---:|---|---|---|
+| Atom/Li_q0_s1_none | −7.455681657538 Ha total | −7.455681657538 Ha total | Explicit normalized 25 centered rational antisymmetrized ECG continuum trial | First dedicated U; strict over prior archived Slater | [Independent FULL PASS](research/certified-Atom-Li-all-electron-25-ECG-neutral-channel-obstruction/independent/README.md) |
