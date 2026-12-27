@@ -1,0 +1,37 @@
+{
+  "uniform": {
+    "path": "research/methods/HubbardHolstein-fixed-charge-uniform-mode-factorization/independent/README.md",
+    "sha": "9a106592ff6a39497485b343c0d47a9d6071805f",
+    "commit": "b3f0cf8f5d245012d81ced0193d615f1677a7aaf"
+  },
+  "signed": {
+    "path": "research/certified-Holstein-P4-spinful-signed-full-oscillator-interval/independent/README.md",
+    "sha": "0ef3a24f8fd832509989dcf3ba7ef7cb635c8d41",
+    "commit": "b3f0cf8f5d245012d81ced0193d615f1677a7aaf"
+  },
+  "obstruction": {
+    "path": "research/methods/Holstein-AP8-relative-mode-scalar-tail-obstruction/independent/README.md",
+    "sha": "1f386a523d149e03a057c56c9a67010d735955de",
+    "commit": "b3f0cf8f5d245012d81ced0193d615f1677a7aaf"
+  },
+  "graph": {
+    "path": "research/certified-Holstein-AP4-spinless-full-oscillator-gap/independent/README.md",
+    "sha": "e329ff059296425f8d78b7f165efe25561b2f6ed",
+    "commit": "b3f0cf8f5d245012d81ced0193d615f1677a7aaf"
+  },
+  "donor": {
+    "path": "research/certified-HEG3D-SC14-rs05-rs06-rank2-full-N-gap-donor-rescue/independent/README.md",
+    "sha": "1c3380ab177b40ca738643070a79c2292bed8bd3",
+    "commit": "b3f0cf8f5d245012d81ced0193d615f1677a7aaf"
+  },
+  "sc7": {
+    "path": "research/certified-HEG3D-SC7-polarized-rank2-all-momentum-gap/independent/README.md",
+    "sha": "291d0e49968bf2701ab9c5dbef218af79a61471a",
+    "commit": "b3f0cf8f5d245012d81ced0193d615f1677a7aaf"
+  },
+  "sc19": {
+    "path": "research/certified-HEG3D-SC19-polarized-unconditional-HF-depletion/independent/README.md",
+    "sha": "b328a36bdf9070369374f352877aa44ce5ba30b1",
+    "commit": "b3f0cf8f5d245012d81ced0193d615f1677a7aaf"
+  }
+}
