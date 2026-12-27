@@ -1,0 +1,34 @@
+{
+  "official": {
+    "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Atom/Be_q0_s0_none.json",
+    "sha": "4bdab68a8d3378cd5ef9a2879a1d1b88a42c529b",
+    "pinLiveIdentical": true
+  },
+  "registry": {
+    "upper": "791741b00baae5c76277db459cad81bc0092644b",
+    "lower": "1e6631be22d315ddfe30721e4a3deee3a28bceb3",
+    "priorU": "-14.579237970169",
+    "priorRayleigh": "-3699612280842062848598366957790300047926098269/253758961093285553359784392248480353852038400",
+    "L": "-15.3",
+    "priorCI": "2bdc90099557b268f7072c6e8fe073b9de5bc96c",
+    "priorCIAudit": "7befdd59e6a667a6c97ecadac5c8f7b3b1a2e262",
+    "priorCIRows": "b3fed6365f07a5cf009e297a2442ecc7f366c2ff",
+    "Sge1floor": "-15.2461"
+  },
+  "nominal": {
+    "bestVMC": "-14.66736 +/- 0.00007",
+    "FermiNet": "-14.66733 +/- 0.00003",
+    "scope": "stronger published nominal centers, not rigorous bounds"
+  },
+  "proposal": {
+    "seed": 924163,
+    "fullCandidates": 3000,
+    "restrictedCandidates": 3000,
+    "fullAndRestrictedRank": 80,
+    "unionCanonicalCount": 128,
+    "unionAccepted": 128,
+    "unionSelection": "posthoc, no new candidate search"
+  }
+}

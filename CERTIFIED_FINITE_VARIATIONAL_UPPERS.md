@@ -996,3 +996,11 @@ Actual Atom/Li_q0_s1_none full all-electron continuum. Seed audited120 ECG and c
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Li_q0_s1_none | −7.477074531760 Ha | −7.477074531760 | Exact antisymmetric cusp-informed ECG trial |
+
+## Be exact correlated Gaussian 128-support union (December 27)
+
+Actual neutral all-electron Atom/Be_q0_s0_none, four-electron continuum. 4×4 centered ECG signed two-up/two-down wedge, exact six repulsions and SPD, independent 65-digit exact Gauss-Jordan/ket Laplacian and literal16 wedge contractions all19 energy intervals match. Matched 3000-candidate finite greedy searches: full80 U−14.605693216146 vs restricted80 (no explicit core-valence offdiag, retained core-core/valence-valence) U−14.620397020287, restricted true advantage [.014703804141,.014703804142]. Posthoc union of fixed supports exact 128 unique matrices (32 duplicates), no new candidate generation, U−14.625750668321; true gain [.046512698151,.046512698152] against prior CI, extra [.005353648033,.005353648034] vs restricted80. Finite search efficiency, not universal dominance of restricted correlation class or actual ground L/spin. Nominal VMC−14.66736±.00007 stronger, L−15.3 unchanged. [Independent FULL PASS](research/certified-Be-128-ECG-matched-union/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Be_q0_s0_none | −14.625750668321 Ha | −14.625750668321 | Exact full-continuum four-electron ECG union |

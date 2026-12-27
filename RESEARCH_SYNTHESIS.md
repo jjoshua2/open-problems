@@ -2906,3 +2906,7 @@ Actual H2 R=7/5 bohr, fixed1+1 M0 full continuum, nuclear+5/7 once, prior E0∈[
 ## Cusp-motivated proposal directions improve finite ECG support (December 27)
 
 [Li164 exact audit](research/certified-Li-164-cusp-targeted-ECG-refinement/INDEPENDENT_AUDIT.md): follow the earlier support-growth ablation with rank-one pair and nuclear precision increments. Same candidate-count mutation-only controls fail .002 Ha gain; targeted candidates produce true .003550999346 gain and ≥.001674618934 vs matched rank164. No enforced exact Kato cusp; proof is exact Rayleigh only. Nominal remains ~33 reported SE lower, so proximity to center is not agreement within error bars.
+
+## Matched larger-freedom ECG search nonwin, union rescue (December 27)
+
+[Be exact four-electron ECG](research/certified-Be-128-ECG-matched-union/independent/README.md): matched 3000-proposal pool and rank80, restricted no core-valence offdiag improves ~.014704 Ha vs full greedy search. This does not establish restricted variational-class dominance. Posthoc union of supports adds strict ≥.005353648033 Ha vs restricted trial and ≥.046512698151 vs old CI. Reuse validated proposal dictionaries rather than discarding weaker branches entirely; exact 16-wedge audit, preserve selection nonwins and nominal stronger.
