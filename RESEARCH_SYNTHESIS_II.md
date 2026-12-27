@@ -200,3 +200,7 @@ Next true heldouts: different filling/geometry in coherent profile (with exact c
 ## Direct weighted repair transfers to continuum planar HEG N26 (December 27)
 
 [Independent FULL PASS](research/certified-HEG2D-N26-rs01-M1-weighted-spin-separation-01/independent/README.md): actual N26 rs=.1 full M1 spin gap prior .005 → ≥.1 Ha (20×); complete44 signed Schur sectors with full high-momentum tail. Four previously hard mixed-sector blocks fail unweighted but direct weighted repair succeeds with1/1/1/5 exact updates, no factorization fallback. Independent alternate CAR and AM–GM tails reproduce strict result. All ground S0, sufficient spin-only field |h|≤.099999999999, not uniqueness or overall first gap. Practical reason to attempt direct sparse comparison repair before dense factorization, but no universal timing or physical phase claim.
+
+## Direct distance inverse reserve transfers to helium full spectral comparison (December 27)
+
+[Independent FULL PASS](research/certified-He-first-excitation-orbital-gap-r12-reserve/independent/README.md): exact hydrogenic low-rank compression plus positive inverse-order r12 reserve gives first-gap lower .403724364820→.719117517394 Ha and proves L0 even for actual first and lowest triplet. Squared-distance matched control .017554811428 weaker; n2 tail alone fails spin separation. Remaining competing ^1S floor misses strict first-spin ordering by .006951395676, no claimed equality of first and triplet. Independent alternative integrals/20 rational gates. Strong rigorous transfer without changing ground endpoints.
