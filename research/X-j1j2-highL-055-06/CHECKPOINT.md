@@ -70,3 +70,27 @@ No packaging and no verifier runs queued.
 - The skip watcher stopped the lane, but 16x16_0.52 seed 11 and seed 22 had already started (about 00:01). Both were killed within about 4 minutes, with no result. No 0.52 process remains.
 
 No packaging and no verifier runs queued.
+
+## Update 2026-12-27 01:35 ET (research only, own sampling)
+
+### J1J2/square_324_P_0.6 (listed -0.47652)
+- from-0.55 two-step (runs/two324_06_from055.npz): -0.476581(111), held-out -0.476572, t 0.5166 s 0.0520. Shallower than the BCS two-step -0.476790(83), and only 0.5 SE below listed. Not used.
+- BCS two-step, direct, 32 chains x 200:
+  - seed 11: -0.476900(60), Hill 1.68 (1% Hill 1.55). 6.3 SE below listed.
+  - seed 22: -0.476870(53), Hill 2.11 (1% Hill 2.01). 6.6 SE below listed.
+- Both seeds clear > 3 SE below listed, but Hill is below 2.2 on both. Not packaged.
+
+### J1J2/square_324_P_0.55 (listed -0.48557)
+- Committed two-step, direct:
+  - seed 11: -0.485811(62), Hill 1.55. 3.9 SE below listed.
+  - seed 22: -0.485782(59), Hill 1.96 (1% Hill 1.94). 3.6 SE below listed. Chain 17 mean -0.484139.
+- Both seeds clear > 3 SE below listed, but Hill is below 2.2 on both. Not packaged.
+
+### Hill fix in progress
+POLY weights the polynomial branch, copied from the Shastry-Sutherland fix (code/poly/). Screens, 32 chains x 80, seed 11:
+- 324_P_0.55 POLY 0.5 PID 116878, POLY 0.4 PID 116879, POLY 0.7 PID 248611.
+- 324_P_0.6 BCS two-step POLY 0.5 PID 248609, POLY 0.4 PID 248610.
+No POLY result yet. No packaging and no verifier run queued.
+
+### Other rows
+No J1J2/square_400_P_0.55 or square_400_P_0.6 instance exists (only square_400_P_0.5). 196_P_0.55 and 256_P_0.55 left alone (open PRs #418 and #460).
