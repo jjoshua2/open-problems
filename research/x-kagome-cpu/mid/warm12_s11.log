@@ -1,0 +1,8 @@
+2.0 E/N [-0.442  -0.3828 -0.5335 -0.3936] 0.191
+1.0 E/N [-0.4004 -0.4076 -0.4036 -0.4203] 0.175
+0.4 E/N [-0.4304 -0.428  -0.4364 -0.4254] 0.165
+0.1 E/N [-0.4398 -0.4272 -0.4264 -0.4308] 0.159
+/workspace/x_kagome_cpu/mid/kagome_start.py:10: RuntimeWarning: overflow encountered in exp
+  e,v=np.linalg.eigh(h); mu=(e[N//2-1]+e[N//2])/2; n=1/(1+np.exp((e-mu)/T)); return pair.Cell(N,np.stack([c.bi,c.bj],1),1.,(v*n)@v.T*N/2)
+0.001 E/N [-0.4236 -0.4391 -0.4369 -0.4242] 0.158
+12 seed 11 Dirac -0.4299594103246535 0.0006492639664596469 acc 0.1616215574548908 time 5.178851127624512
