@@ -1,0 +1,16 @@
+{
+  "verifiedAt": "83986b48c96a2b565a4f84b97037f85b9c7111e1",
+  "existingExactSourcePaths": {
+    "research/methods/HEG3D-SC14-mixed-spin-projected-pair-kernel-ablation/dependencies/base.json": "27efdae4d1bbbbab5bc2790aca142515beba1bae",
+    "research/methods/HEG3D-SC14-mixed-spin-projected-pair-kernel-ablation/dependencies/expanded.json": "df0360aba85be6ba830498d5fccedf589f10a451",
+    "research/methods/HEG3D-SC14-mixed-spin-projected-pair-kernel-ablation/dependencies/q.json": "fff5b3354379c98852ff2e9c63fd44e273bdfffd",
+    "research/methods/HEG3D-SC14-mixed-spin-projected-pair-kernel-ablation/dependencies/constants.json": "70e8e64264ceed8314470f6bd3c3aedaea9f2b4e",
+    "research/methods/HEG3D-SC14-mixed-spin-projected-pair-kernel-ablation/dependencies/contract.js": "a2d719622c0752d06549e234d8397b4f5a7ceca5"
+  },
+  "diagnosticDonors": {
+    "N18": "cdf141fb1a835fa72fdaf2f0e8d0f64b2388cc75",
+    "N26": "14aae5ebef6920b872d946316f50e412b6e03f15",
+    "SC19": "4b16566e43602715286bc5ee9ab6d7b6989ad141"
+  },
+  "scope": "Inherited exact matrices/q/interval code already archived at paths above, not duplicated."
+}
