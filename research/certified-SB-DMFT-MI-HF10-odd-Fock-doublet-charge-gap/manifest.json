@@ -1,0 +1,28 @@
+{
+  "title": "actual SB-DMFT-MI-HF_10 odd ground doublet and finite charge gap",
+  "files": {
+    "q55_00.json": "4e763b91032ee2784e1301e338d9afe23bee963b",
+    "q55_01.json": "d85eecbd5b107b041e813730bc5e1c485c11f23d",
+    "q55_02.json": "b905d71e285e230d7f742930981bf6117777ae1d",
+    "q55_03.json": "a333bcabfac6c612dac7d4546919eb03585a5964",
+    "q55_04.json": "ba58fd84d40c3c2657dbc98c6cc9c40a81c00297",
+    "q55_05.json": "34972d4ddacbe98d9622fe0e5f2bef34f8dbf3fc",
+    "q55_06.json": "db5b88abf5657e9ca707cde4cadf5db8aa51cab6",
+    "q55_07.json": "5e496d20f6924481a038478c5047e9713960595a",
+    "q55_08.json": "1eee7344d469d1bf0d8c36e8c67bb85444315268",
+    "q55_09.json": "8c962a55b2132dd22046473f5b56f646569c9905",
+    "q55_10.json": "f7191a1142a6468b97e1adf5cee2683a548ab34e",
+    "q55_11.json": "3a3b57a0b101c9438c5b3825fcc84bbee9301172",
+    "q55_12.json": "88e21594486b60b9b7e1f8ef6cbdf1a7e1887625",
+    "q55_13.json": "f4c7321242953d9a1eccbb906a38e15ee653bdbf",
+    "q55_14.json": "dfd40178be5d48f8207f81a6e55400f48fc45c50",
+    "q55_15.json": "c7d8d92c57ca840b344248d1fcf5bc591a001c9a",
+    "q55_16.json": "475f61a890dbbeeca41dfbf7f6d10f1120611503",
+    "q55_17.json": "eb315bb05ed007746dbb647c0f31ff69abb5239e",
+    "source.json": "41a26706786092d1dddf563cd5b3959ada3ffeb3",
+    "verify.js": "b0eabf798ce4d7f5800f8c1dd7046e503f0288c9",
+    "rows.json": "a914b7a8e5ce4a34e99e31b9bcc292c55b85872d",
+    "proposal.json": "2e46e465eb805738718146f13baef3b4f798e599",
+    "README.md": "ed91f7732ed9ef3b1c2f61df0e3cfb3fd2e5099e"
+  }
+}

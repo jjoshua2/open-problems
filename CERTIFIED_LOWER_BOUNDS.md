@@ -8228,3 +8228,11 @@ Periodic simple cubic Γ fixed7+0; donor10−.441175, unique K6 HF. All72 K7 det
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | HEG3D/sc_7_P_7_0_2 | 3/28 Ha/e | 3/4 | HEG3D-SC7-RS2-COMPLETE-NONZERO-ROTATED-P0 | ready; fixed7+0 independently exact all-momentum full continuum lower, weighted Schur and disjoint tail |
+
+## Actual SC19 polarized rs1 complete low-kinetic momentum and full continuum Schur lower
+
+Actual 19+0 cubic periodic Γ rs1, exact same-geometry rs2 donor L1.237736 and operator identity H(1)=2H(2)+T(1)/2 after uniform density scaling identification, hence H(1)≥2L(2)+T(1)/2. Unique K30 HF, all96 K31 determinants in54 actual nonzero momentum sectors (001 six×4;012 24×2;122 24×1), independent complete signed 144 cubic maps across three reps; other K≥32, K31-sector Q K≥33. D32=.445002798472480, D33=.978425635924745 positive and D31 fails; full 595741 signed R5 links/591775 distinct block Q and1197 pair tails (7×171), min margins .945968730757172/1.230837662149031/1.345335436618110. P0 R5 nonwin−.072538340822577, R7 pass+.021168016517013,236448 links/171 tails. Pair-specific d Manhattan distance actual max5 for nonzero K31,4 for HF; invalid exploratory max2 excluded (fixed4 also unsafe nonzero), correct dynamic finite/integral H¹ bound, omitted PSD Gram trace retains cross effects. L19.10 total +.367045= .0193181578947/e. New independent U separately registered; nonzero floor below U so no momentum-ground exclusion, no spin-unrestricted, phase/TDL or MC agreement. [Independent FULL PASS](research/certified-HEG3D-SC19-polarized-rs1-all-momentum-Schur/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_19_P_19_0_1 | 191/190 Ha/e | 191/10 | HEG3D-SC19-POLARIZED-COMPLETE-K31-SCHUR | ready; fixed19+0 full continuum all-momentum lower, independently exact signed CAR and dynamic pair-tail |

@@ -1,0 +1,50 @@
+{
+  "fresh": [
+    {
+      "path": "data/HEG3D/sc_19_P_19_0_1.json",
+      "ref": "main",
+      "sha": "7efe06a657e8276fd5dd2387319606efb2918572",
+      "match": true
+    },
+    {
+      "path": "data/HEG3D/sc_19_P_19_0_1.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "7efe06a657e8276fd5dd2387319606efb2918572",
+      "match": true
+    },
+    {
+      "path": "data/HEG3D/sc_19_P_19_0_2.json",
+      "ref": "main",
+      "sha": "d14dedfa59613ec983a4a93537324eb3eabb5354",
+      "match": true
+    },
+    {
+      "path": "data/HEG3D/sc_19_P_19_0_2.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "d14dedfa59613ec983a4a93537324eb3eabb5354",
+      "match": true
+    }
+  ],
+  "registry": [
+    {
+      "path": "BEST_CERTIFIED_LOWER_BOUNDS.csv",
+      "sha": "2c6aa773d63e0718894374d8bb494ce1c0e1faaa",
+      "lines": [
+        "HEG3D/sc_19_P_19_0_1,197189/200000,3746591/200000,0.985945,18.732955,19,HEG3D-SIGNED-Q0-LARGE,\"ready, exact independent replay\",Larger finite HEG signed radial charge and zero-mode bounds (2026-12-25 UTC),5693,4,529d779f7c3e80fb75c74d8745f61ffacd7b7a6a,https://github.com/jjoshua2/open-problems/blob/78514a4e6c434e9a5332acc50cea0166780137b4/CERTIFIED_LOWER_BOUNDS.md#L5693",
+        "HEG3D/sc_19_P_19_0_2,8143/125000,154717/125000,0.065144,1.237736,19,HEG3D-SC-OPT-CHARGE-LARGE,ready; exact optimized positive mixture,\"Dec 24: optimized charge weights, remaining cubic sizes through 246 electrons\",1936,4,529d779f7c3e80fb75c74d8745f61ffacd7b7a6a,https://github.com/jjoshua2/open-problems/blob/78514a4e6c434e9a5332acc50cea0166780137b4/CERTIFIED_LOWER_BOUNDS.md#L1936"
+      ]
+    },
+    {
+      "path": "CERTIFIED_FINITE_VARIATIONAL_UPPERS.md",
+      "sha": "9b92ea087a0ee727824460fb394b0d2d7bebe6b0",
+      "lines": []
+    },
+    {
+      "path": "research/methods/HEG3D-SC19-density-rank-transfer-holdout/independent/INDEPENDENT_AUDIT.md",
+      "sha": "f69c8829325e52f7599460f9416a82386eb04da2",
+      "lines": [
+        "HF1.061408845811/.109581130180, C6 CID1.048905447437/.099577101213, C6+C4 triples1.048892269421/.099555962626; strict lower-endpoint-vs-upper gains >=.000013177899/.000021138528. All q integer, no convergence/eigenminimum/finiteness inference. Transfer ratios exact proportional, doubles scale rs ratio and triples square ratio, common denominators. 1→2 same q .100930787391, all-linear .100151335217, rank order .100146876407, retune .099555962626; 2→1 same q1.053131907381, all-linear1.049416091258, rank order1.049413362834, retune1.048892269421. Conservative rank-over-linear ≥4.458751µ/2.728307µ; retune much stronger, residual ≈.591/.521 mHa, rank benefit minor. Basic scale dominates. Heldout confirms direction SC7 both ways, not universal law or guarantee, no spin-sector/geometry/TDL or phase."
+      ]
+    }
+  ]
+}
