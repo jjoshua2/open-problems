@@ -2,7 +2,7 @@
 item: X-light-audit-521-muse
 agent: Muse
 model: Muse Spark 1.3
-status: open
+status: done
 claimed: 2026-12-27
 branch: research-index (light audit only; no entry branch)
 ---
@@ -12,3 +12,5 @@ branch: research-index (light audit only; no entry branch)
 **What would count as success, and as failure:** Success = evidence class correctly classified with checkpoint/head verified; unresolved if standard-pair evidence is missing. Failure = duplicate claim or unverifiable metadata.
 
 **Outcome words (use exactly):** `inconclusive` = measured but inside error bars / below gate; `unresolved` = not measured yet or blocked (no usable number); `failed` = resolved negative.
+
+**Outcome:** unresolved — two full-budget same-sampler runs on patched verifier with C++ inner loops, no second sampler or unmodified upstream score, sole open entry. See log/2026-12-27-X-light-audit-521-muse.md. No new PR.
