@@ -1,0 +1,23 @@
+function optimizeB(mode='full'){
+const Z=5,ss=[[0,4.7],[0,1.6],[1,1.6],...[.8,1.2,2.4,3.5,7,10].map(a=>[0,a])],pp=[[1,1.2],...[.7,1.8,2.8,4.5,7].map(a=>[1,a])],s=mode==='p-only'||mode==='seed'?ss.slice(0,3):ss,p=mode==='s-only'||mode==='seed'?pp.slice(0,1):pp,ns=s.length,np=p.length;
+const fac=n=>{let f=1;for(let k=2;k<=n;k++)f*=k;return f},inte=(n,a)=>fac(n)/a**(n+1),dot=(a,b)=>a.reduce((z,v,i)=>z+v*b[i],0),mat=(n,m,f)=>Array.from({length:n},(_,i)=>Float64Array.from({length:m},(_,j)=>f(i,j))),norm=(a,b)=>inte(a[0]+b[0]+2,a[1]+b[1]),scale=a=>Math.sqrt(norm(a,a)),prod=(a,b)=>[a[0]+b[0],a[1]+b[1]],dr=a=>[[a[0]-1,a[1],a[0]],[a[0],a[1],-a[1]]].filter(x=>x[2]!==0),one=(a,b,l)=>{let k=0;for(let x of dr(a))for(let y of dr(b))k+=x[2]*y[2]*norm(x,y);return(.5*(k+l*(l+1)*inte(a[0]+b[0],a[1]+b[1]))-Z*inte(a[0]+b[0]+1,a[1]+b[1]))/(scale(a)*scale(b))};
+function ordered(a,b,l){let m=b[0]+1-l,z=0;if(m<0)throw Error('negative');for(let k=0;k<=m;k++)z+=fac(m)/(fac(k)*fac(m-k))*inte(a[0]+2+l+k,a[1]+b[1])*inte(m-k,b[1]);return z}
+function radial(a,b,l=0){return ordered(a,b,l)+ordered(b,a,l)}
+function eri(a,b,c,d,l=0){return radial(prod(a,b),prod(c,d),l)/(scale(a)*scale(b)*scale(c)*scale(d))}
+const os=mat(ns,ns,(i,j)=>norm(s[i],s[j])/(scale(s[i])*scale(s[j]))),op=mat(np,np,(i,j)=>norm(p[i],p[j])/(scale(p[i])*scale(p[j]))),hs=mat(ns,ns,(i,j)=>one(s[i],s[j],0)),hp=mat(np,np,(i,j)=>one(p[i],p[j],1));
+const ps=Array.from({length:ns},(_,i)=>Array.from({length:ns},(_,j)=>mat(ns,ns,(k,l)=>2*eri(s[i],s[j],s[k],s[l])-eri(s[i],s[k],s[j],s[l])))),cross=Array.from({length:ns},(_,i)=>Array.from({length:ns},(_,j)=>mat(np,np,(a,b)=>2*eri(s[i],s[j],p[a],p[b])-eri(s[i],p[a],s[j],p[b],1)/3)));
+function chol(A){let n=A.length,L=mat(n,n,()=>0);for(let i=0;i<n;i++)for(let j=0;j<=i;j++){let z=A[i][j];for(let k=0;k<j;k++)z-=L[i][k]*L[j][k];if(i===j){if(z<1e-10)throw Error('small G '+z);L[i][j]=Math.sqrt(z)}else L[i][j]=z/L[j][j]}return L}
+let Ls=chol(os),Lp=chol(op);
+function lower(L,b){let n=b.length,x=new Float64Array(n);for(let i=0;i<n;i++){let z=b[i];for(let j=0;j<i;j++)z-=L[i][j]*x[j];x[i]=z/L[i][i]}return x}
+function upper(L,b){let n=b.length,x=new Float64Array(n);for(let i=n-1;i>=0;i--){let z=b[i];for(let j=i+1;j<n;j++)z-=L[j][i]*x[j];x[i]=z/L[i][i]}return x}
+function trans(L,b){return Float64Array.from({length:b.length},(_,i)=>{let z=0;for(let j=i;j<b.length;j++)z+=L[j][i]*b[j];return z})}
+function orth(V){let out=[];for(let a0 of V){let a=Float64Array.from(a0);for(let b of out){let z=dot(a,b);for(let i=0;i<a.length;i++)a[i]-=z*b[i]}let z=Math.sqrt(dot(a,a));if(z<1e-13)throw Error('lin dep');for(let i=0;i<a.length;i++)a[i]/=z;out.push(a)}return out}
+function calc(V,W){let C=V.map(x=>upper(Ls,x)),D=upper(Lp,W),P=mat(ns,ns,(i,j)=>C[0][i]*C[0][j]+C[1][i]*C[1][j]),Q=mat(np,np,(i,j)=>D[i]*D[j]),Fs=mat(ns,ns,(i,j)=>hs[i][j]),Fp=mat(np,np,(i,j)=>hp[i][j]),E=0;
+for(let i=0;i<ns;i++)for(let j=0;j<ns;j++){let z=0,v=0;for(let k=0;k<ns;k++)for(let l=0;l<ns;l++)z+=P[k][l]*ps[i][j][k][l];for(let a=0;a<np;a++)for(let b=0;b<np;b++){let t=cross[i][j][a][b];v+=Q[a][b]*t;Fp[a][b]+=P[i][j]*t}Fs[i][j]+=z+.5*v;E+=P[i][j]*(2*hs[i][j]+z+v)}
+for(let a=0;a<np;a++)for(let b=0;b<np;b++)E+=Q[a][b]*hp[a][b];let gV=C.map(c=>lower(Ls,Fs.map(r=>dot(r,c)))),gW=lower(Lp,Fp.map(r=>dot(r,D)));for(let g of gV)for(let v of V){let z=dot(g,v);for(let i=0;i<g.length;i++)g[i]-=z*v[i]}let z=dot(gW,W);for(let i=0;i<gW.length;i++)gW[i]-=z*W[i];return{E,C,D,gV,gW,res:Math.sqrt(gV.reduce((z,g)=>z+dot(g,g),0)+dot(gW,gW))}
+}
+let f=new Float64Array(ns),g=new Float64Array(ns),h=new Float64Array(np);f[0]=scale(s[0]);g[1]=scale(s[1]);g[2]=-(4.7+1.6)/3*scale(s[2]);h[0]=scale(p[0]);let V=orth([trans(Ls,f),trans(Ls,g)]),W=orth([trans(Lp,h)])[0],r=calc(V,W),initial=r.E,step=.08,trace=[];
+for(let it=0;it<5000;it++){if(r.res<1e-8)break;let accepted=false;for(let k=0;k<20;k++){let v=orth(V.map((x,j)=>Float64Array.from(x,(z,i)=>z-step*r.gV[j][i]))),w=orth([Float64Array.from(W,(z,i)=>z-step*r.gW[i])])[0],q=calc(v,w);if(q.E<r.E-1e-14){V=v;W=w;r=q;step=Math.min(.5,step*1.2);accepted=true;break}step*=.5}if(!accepted)break;if(it%100===0)trace.push({it,E:r.E,res:r.res,step})}
+return{mode,s,p,initial,E:r.E,res:r.res,trace,f:Array.from(r.C[0],(v,i)=>v/scale(s[i])),g:Array.from(r.C[1],(v,i)=>v/scale(s[i])),h:Array.from(r.D,(v,i)=>v/scale(p[i])),gramMin:[Math.min(...Ls.map((a,i)=>a[i])),Math.min(...Lp.map((a,i)=>a[i]))]}}
+
+if(typeof require!=='undefined')console.log(JSON.stringify(optimizeB(process.argv[2]||'full'),null,2))

@@ -1,0 +1,19 @@
+{
+  "status": "AUTHOR exact PASS primary and printed-HF stretch",
+  "instance": "Atom/B_q0_s1_none",
+  "files": {
+    "verify.js": "b9345fa9390611438ec3c580b29d12c1c85440be",
+    "inputs.json": "53e64efbc6c57c58638f0a5c9c36bd62bbfaf657",
+    "rows.json": "985fc675c752f08703d241191e6a0ec2da33c825",
+    "comparison.json": "183cf5cedbcd9a9ddc57b380c631be463f67748a",
+    "proposal-restricted.js": "ac6bc7323724492a6c50c88fd5795c0f4d283205",
+    "proposal-unrestricted.js": "c6523904fbb80cac4185acd92202de59c0fab1a4",
+    "proposal-large.js": "d992ad41e3a7cfcedf3d6ecbe020495f094db7b6",
+    "proposal-receipts.json": "d7237f8c0456d2eb9b5cf3cc8c112f468cae77e4",
+    "B.source.json": "3f13f499f3d10f9e66395ea714a5172eaa5b1bbc",
+    "prior-B-spin-author.json": "5eb1ef9558dd7de439e46cc9c370ed74270589b3",
+    "prior-B-spin-rows.json": "461711879db4beb5dfa6e320991a29be2002a32a",
+    "prior-lower.csv": "1e6631be22d315ddfe30721e4a3deee3a28bceb3",
+    "AUTHOR.md": "e022478d1e498a7c0134e828e01b5ac140967e95"
+  }
+}

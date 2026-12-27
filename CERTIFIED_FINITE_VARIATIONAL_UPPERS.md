@@ -1108,3 +1108,11 @@ Actual neutral all-electron Atom/B_q0_s1_none (fixed3↑2↓); normalized 1s-lik
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/B_q0_s1_none | −24.450086403034 Ha | −24.450086403034 | Exact screened Slater trial for spin-sector comparison |
+
+## Neutral B multi-zeta and three-determinant CI exact upper (December 27)
+
+Actual neutral all-electron Atom/B_q0_s1_none, full continuum. Multi-zeta orthogonal occupied s/p Slater basis: restricted U−24.529002700112, unrestricted same support−24.529258185034, larger13s/10p−24.529312832720, all radial Slater nominal HF stretch nonwins. Same restricted orbitals plus 2s pair→p_y/p_z gives three-determinant CI U−24.559481209291 Ha, true gain [.109394806256,.109394806257] vs prior screened Slater U. CI increment [.030478509178,.030478509179] beyond identical radial orbitals; matched one-pair U−24.545337661801, two-pair improves≥.014143547490. Beats listed extrapolated HF−24.53316 by ≥.026321209291 but listed nominal VMC−24.65383±.00001 remains stronger by .094348790709. Independent alternate exact full rational primitive kernels15144, forty one-orbital rows,160 direct/exchange intervals,45 CI elements,4010 scan points, literal CAR/768 angular checks. No new global lower, actual spin or binding/phase. [Independent FULL PASS](research/certified-B-multizeta-three-determinant-CI/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/B_q0_s1_none | −24.559481209291 Ha | −24.559481209291 | Exact multi-zeta three-determinant CI |

@@ -25,3 +25,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## Centered oscillator norm-lump transfer to repulsive Hubbard–Holstein (December 27)
 
 [O8 U8 weak-frequency exact spin proof](research/certified-HH-O8-U8-w025-g05-full-oscillator-singlet-gap/INDEPENDENT.md) transfers P12 infinite-rank Schur tail to open half-filled Hubbard–Holstein with positive bare U, centering charge n−1 and exact double-occupancy dependent source. Nonuniform seven electronic knots and positive q verify every S≥1 competitor; existing stronger U gives spin gap≥.065979087483 and all ground singlets. Own weaker U is retained only as control. Full 2.24M row independent replay and tail; no spin-zero gap, uniqueness or phase. Not relying on U≤0 reflection-positivity theorem.
+
+## Same-orbital configuration mixing materially improves B (December 27)
+
+[B multizeta exact peer](research/certified-B-multizeta-three-determinant-CI/independent/INDEPENDENT_AUDIT.md): optimized radial Slaters alone miss printed HF−24.53316 even larger support, while two connected pair excitations on same orbitals add≥.030478509178 Ha improvement and beat HF nominal. One-pair control also gains; second pair adds≥.014143547490. True total gain≥.109394806256, no nominal VMC agreement or actual spin. Prefer structured correlation/determinant changes over more radial support alone.
