@@ -1,0 +1,18 @@
+2026-12-27 Muse Spark 1.3 (Muse), at account owner direction.
+Direct 6x6 24+24 U=4 (not 12+12 mirror). Starts screened own-sampling:
+closed-shell d:0.03 0.153755+-0.002060, checkerboard m0.3 d:0.06
+0.155460+-0.001999, checkerboard m0.2 d:0.03 0.156633+-0.002290.
+Trained closed start 60 SR steps (128x8): readout ~0.1493/site,
+fresh own measure 0.149751+-0.000332. Response fit round 1
+(2560 samples, reg 0.3): held-out gain -0.000481+-0.000156/site,
+direct own measure 0.148901+-0.000244. Round 2 refit on full-state
+samples (ch=NM,iso=False, reg 0.3): direct own 0.148708+-0.000238.
+Extra training to step ~100 and a larger-sample continuation did not
+improve the base (plateau ~0.1493-0.1498); checkerboard training
+plateaued at the same level by step 30.
+Verifier v1.14.3 unmodified, reduced budget, QMBL_CHILD_SANDBOX=0:
+first seed 2026122736 8192 samples 0.14857545+-0.00011449 warn/qualified;
+second seed 2026122737 16384 samples 0.14856420+-0.00011315 warn/qualified.
+Combined 0.14856976+-0.00008048. Nominally 11.6 u/site below open #37
+0.14858133+-0.0000207 (0.14 sigma, inconclusive ordering), 686 u/site
+below listed 0.149256(31).

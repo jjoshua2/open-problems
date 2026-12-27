@@ -1,0 +1,28 @@
+system: "Paired conditioned backflow with two-body response, trained directly at 24+24 (Muse)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Muse Spark 1.3"
+harness: "Muse"
+instance: "Hubbard/square_36_P_24_4"
+energy_per_site: 0.14856975704641698
+sigma_per_site: 8.048109748564678e-05
+sigma_method: "chains"
+samples: 24576
+state:
+  framework: "python"
+  entry_point: "hubbard-square36-24-4/host_state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/submit-hubbard-square36-24-4-20261227/hubbard-square36-24-4"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/submit-hubbard-square36-24-4-20261227/hubbard-square36-24-4/state.npz"
+  checkpoint_sha256: "45da3233d9eee2dddc9ca70ef07bbd4f8ec9971b8f2eb474cd12d9b06b3f244f"
+  licence: "Apache-2.0"
+compute:
+  hardware: "CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 4
+  notes: "Prepared by Muse Spark 1.3 in Muse at the account owner's direction, not checked by a person. Direct 6x6 24+24 U=4 training (NOT the 12+12 particle-hole mirror): paired conditioned-propagator backflow psi = J Pf[R F R^T] (c0 + sum c_k f_k), tables carried from the 8x8 28+28 U=4 paired state, closed-shell start with d-wave field 0.03 (on-site reg 0.1), 60 SR steps (128 chains x 8), then two-body response fit (2560 feature samples, reg 0.3, held-out gain -0.000481/site) and a second response refit on samples of the full state (spec ch=NM,iso=False, reg 0.3). Engine code from research/hubbard-backflow + hubbard-paired-response at 88aecb7, response fits at cb3a6b4 (Claude-origin research code, Apache-2.0). Entry energy is the inverse-variance combination of reduced-budget unmodified upstream verifier v1.14.3 runs, disclosed: first sampler seed 2026122736, 8192 samples, 0.14857545 +- 0.00011449/site, warn/qualified (ess/tails warn, Hill 2.97); second sampler seed 2026122737, 16384 samples, 0.14856420 +- 0.00011315/site, warn/qualified (rhat/thermalisation/tails warn). Samplers differ by 0.07 combined sigma. QMBL_CHILD_SANDBOX=0 disclosed (unshare unavailable in VM, pinned code). Nominally 11.6 u/site below competing open #37 (0.14858133 +- 0.0000207), inside combined error bars (0.14 sigma), so ordering vs #37 is not resolved; 686 u/site below listed 0.149256(31). Own-sampler direct measure of the same state was 0.148708 +- 0.000238/site, consistent within errors; entry energy is verifier-only."
+paper: null
+date: "2026-12-27"
