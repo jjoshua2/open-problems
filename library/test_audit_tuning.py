@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import sys
 import unittest
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import recheck
@@ -16,6 +17,42 @@ def read(path):
 
 
 class Checkpoints(unittest.TestCase):
+    def test_replays_keep_the_old_scorer_and_settings(self):
+        import shlex
+        import audit_queue
+        sys.path.insert(0, str(recheck.ROOT))
+        import verify
+        rows = {int(r["pr"]): r for r in audit_queue.checklist()}
+        for n in (39, 64, 85):
+            cmd = shlex.split(rows[n]["replay_research_pair"])
+            self.assertIn("--replay-pair", cmd)
+            self.assertNotIn("--replay-pair", rows[n]["reproduce"])
+            seeds, chunk, hours = recheck.replay_settings(recheck.checkpoint(n))
+            self.assertEqual(list(map(int, cmd[cmd.index("--seeds")+1:][:2])), seeds)
+            self.assertEqual(int(cmd[cmd.index("--chunk-size")+1]), chunk)
+            self.assertEqual(float(cmd[cmd.index("--max-hours")+1]), hours)
+        with patch.object(verify, "bundle_revision", return_value="a"*40), \
+                patch.object(verify, "checkout", return_value=Path("/old")) as fetch:
+            self.assertEqual(recheck.replay_runner(), [sys.executable, "/old/run_pair.py"])
+            fetch.assert_called_once_with("jjoshua2/verifier", recheck.PAIR_REVISION)
+        with patch.object(verify, "bundle_revision", return_value=recheck.PAIR_REVISION), \
+                patch.object(verify, "checkout") as fetch:
+            self.assertEqual(recheck.replay_runner()[1], str(verify.BUNDLE / "run_pair.py"))
+            fetch.assert_not_called()
+
+    def test_replay_rejects_changed_stream_and_inputs(self):
+        import contextlib
+        import io
+        for extra in (["--seeds", "1", "2"], ["--chunk-size", "1"], ["--max-hours", "3"]):
+            with self.assertRaises(SystemExit), contextlib.redirect_stderr(io.StringIO()), \
+                    patch.object(recheck, "replay_runner", side_effect=AssertionError):
+                recheck.main(["39", "--dir", "no-run", "--replay-pair", *extra])
+        with self.assertRaises(ValueError):
+            recheck.replay_settings(recheck.checkpoint(98))
+        for key in ("weights_sha256", "state_sha256", "entry", "framework", "instance"):
+            with self.assertRaises(ValueError):
+                recheck.replay_settings(dict(recheck.checkpoint(39), **{key: "different"}))
+
     def test_proposal_and_submission_use_distinct_streams(self):
         import audit_queue as q
         from replay_lattice import reference

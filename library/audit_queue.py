@@ -15,7 +15,7 @@ INSTANCES = {
     "64": "7dc43e319b4b41ab5d8bd755e66d0c4bbece9cd4a1d52fd90e57ca33acb5cc66",
     "85": "713b88d1ce27b649a7360b66a9d7c6159be11a41f8f5207bb1118f223adff8ee",
 }
-CURRENT = "93bfcc4760c29f6d48468a032815febfd22f6ccd"
+CURRENT = recheck.PAIR_REVISION
 RELEASES = {
     "71ff5a2be62c46ebd2417a82a247acbdadc0601e": "13434c3e47a47ce415d9933d37781e3e5d14bba1034919fb7c2db4df95ef5e39",
     CURRENT: "5b4c9567948585cd50097d771b58386a4c2242844010d910bfd62d0afa63c72a",
@@ -138,7 +138,8 @@ def research_result(row, files):
         require(chunk > 0 and 0 < hours < math.inf and
                 all(type(x) is int and 0 <= x < 2**32 for x in (a, b)), f"Invalid settings for #{n}")
         flags = f" --chunk-size {chunk} --max-hours {hours:g}"
-        replay = base + flags + f" --seeds {a} {b}" + output + "-replay"
+        require(recheck.replay_settings(row) == ([a, b], chunk, hours), f"Wrong replay settings on #{n}")
+        replay = base + " --replay-pair" + flags + f" --seeds {a} {b}" + output + "-replay"
         result = result or {}
     return dict(pair_attempts="|".join(p.name for p in files), outcomes="|".join(attempts),
                 research_pair_passed=bool(result), research_pair_file=name,

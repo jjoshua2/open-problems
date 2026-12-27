@@ -6,7 +6,7 @@ Use the [agent commands](../../VERIFICATION.md) and [checkpoint audit](../../VER
 
 Use the [recheck queue](queue.csv) for the exact command, code revision, SHA-256, archived seed matches and research pair outcomes. The 86 rows comprise the 44 originally flagged open checkpoints, four closed ones, four earlier capped states and 34 other accelerated combinations. This is an inventory of evidence. Only the first group describes the size of the original open issue. The other accelerated entries are included for provenance, even when the two bugs have no known effect.
 
-- The `reproduce` command measures the pinned checkpoint on fresh seeds. For a technical retry or a same-seed comparison, use `replay_research_pair` where present. It preserves the 2.2 seeds, chunk size and time limit per sampler. Check `research_pair_file` and inspect the plan, progress and warnings. Replaying a seed cannot add independent evidence.
+- The `reproduce` command measures the pinned checkpoint on fresh seeds. For a technical retry or a same-seed comparison, use `replay_research_pair` where present. Its `--replay-pair` option uses the pinned 2.2 runner and scorer even from a newer index, and preserves the seeds, chunk size and time limit per sampler. The first use may need Git access. It rejects changed settings or a different checkpoint. Match the saved dependencies for numerical comparisons. Check `research_pair_file` and inspect the plan, progress and warnings. Replaying a seed cannot add independent evidence.
 - Only a passing 2.2 pair fills `research_energy` and `research_sigma`. They are per site for the lattice and per electron for HEG. The warning column names the sampler and gate. Check `unreliable_sigma_seeds` separately before interpreting a quoted error.
 - If `superseded` is true the command selects the earlier Q-04 weights. Inspect the PR before starting a new measurement. Choose a new output directory if one already exists. Keep the exact seeds on a retry after an allocation failure.
 - A blank step or estimate comparison means the two-seed comparison is incomplete or absent. For the closed lattice tests, `one_sweep_matches` and `full_warmup_matches` count matches to the archived energy and uncertainty at that warm-up length. Both seeds must finish for a count to appear. A zero means neither seed matched. `q04_would_continue` counts the seeds where the newer rule would still be warming up at the archived step.
@@ -30,11 +30,11 @@ The pair is 0.714 µHa/e above the submitted estimate, just 0.62 combined errors
 
 ## Which numbers changed
 
-[PR changes](updates.csv) and [scope changes](scope_delta.csv) extend the [original scope](../scope.csv) through upstream PR #542. Replace on the key `pr,instance` and retain rows absent from the delta. This covers 443 PRs from jjoshua2, including the schema PR #88 and 452 energy entries. At the scan, 397 entries were open and 55 were closed, including merges. The historical [RESULTS table](../../RESULTS.md) still refers to the December 24 inventory. Its labels have been corrected separately.
+[PR changes](updates.csv) and [scope changes](scope_delta.csv) extend the [original scope](../scope.csv) through upstream PR #588. Replace on the key `pr,instance` and retain rows absent from the delta. This covers 488 PRs from jjoshua2, including the schema PR #88 and 497 energy entries. At the scan, 439 entries were open and 58 were closed, including merges. The historical [RESULTS table](../../RESULTS.md) still refers to the December 24 inventory. Its labels have been corrected separately.
 
 - 25 PRs changed their reported numbers without changing anything under `state`, including the entry point, source URL and weight hash. Nineteen use both seeds and the exact energy and error of a Q-04 combination. Another five match the rounded values. The remaining PR, #22, cites a reduced 32,768-sample score. Eight of the 19 exact matches are in the original flagged set. They are #48, #66, #74, #77, #115, #116, #133 and #137. Retain the old estimates when analyzing why numbers changed. The two largest shifts among those eight were +2.01 combined reported errors for #137 and +1.99 for #115. The comparison uses quadrature for scale and assumes no covariance.
-- #16, #68 and the eight #86 entries were merged. #85 was closed without a merge. #527 and #530–534 added six HEG3D states, outside the two defects. The original 44 open checkpoints remain in scope.
-- [QMBL PR #528](https://github.com/quantum-many-body-leaderboard/open-problems/pull/528) proposed results for 11 entries, including #85. The [measurement comparison](qmbl_528.csv) records the files at [b27040f](https://github.com/quantum-many-body-leaderboard/open-problems/tree/b27040f56418b01ebed576565530a0c29e447d1c), with each result's Git blob ID. All 11 match the PR code and checkpoint URLs and reported numbers. The proposal uses two `first` measurements of each state with v1.14.1. The [upstream scorer](https://github.com/quantum-many-body-leaderboard/verifier/blob/9e6849c0638d764c1d3d62969756640047bfc997/qrec_verify/score.py) had the susceptible discard call and its requirements pinned NetKet 3.22.4. The result JSON does not establish the effective warm-up at the runtime site. This caveat concerns the two lattice entries. #68 has an independent exact check and #85 has the sampling-free reference below.
+- #16, #50, #52, #65, #68 and the eight #86 entries were merged. #85 was closed without a merge. #527 and #530–534 added six HEG3D states, outside the two defects. The original 44 open checkpoints remain in scope.
+- [QMBL PR #528](https://github.com/quantum-many-body-leaderboard/open-problems/pull/528) proposed results for 11 entries, including #85. The [measurement comparison](qmbl_528.csv) records the files at [b27040f](https://github.com/quantum-many-body-leaderboard/open-problems/tree/b27040f56418b01ebed576565530a0c29e447d1c), with each result's Git blob ID. All 11 match the PR code and checkpoint URLs and reported numbers. The proposal uses two `first` measurements of each state with v1.14.1. The [upstream scorer](https://github.com/quantum-many-body-leaderboard/verifier/blob/9e6849c0638d764c1d3d62969756640047bfc997/qrec_verify/score.py) had the susceptible discard call and its requirements pinned NetKet 3.22.4. The result JSON omits the effective warm-up. The [#85 seed replays](#checking-the-independent-qmbl-proposal) match one sweep exactly. #68 has an independent exact check. The other nine entries are HEG and outside the lattice discard bug.
 - Publication was pending at this snapshot. Follow [the maintainer proposal](https://github.com/quantum-many-body-leaderboard/open-problems/pull/529) to keep PRs fixed once measurement begins. Record follow-up checks in the index. Use a new PR for an improved state.
 
 ### Same weights, new PR numbers
@@ -53,6 +53,36 @@ We checked the [eight resubmissions](resubmissions.csv) against the metadata blo
 | #172 | [#542](https://github.com/quantum-many-body-leaderboard/open-problems/pull/542) | Hydrogen chain, reports first and second at full budget |
 
 The first three PRs mention both official verifier runs and a fast kernel. The cards identify a C++ evaluator. Treat these as accelerated results subject to the same checks as their predecessors. None adds a new checkpoint to the 44. The queue lists the later numbers under `also_reported_by`. For these three the recheck command accepts either PR number and selects the same archived weights. For other diagnostic tools use the earlier number. All four hydrogen chains are outside the two defects.
+
+### Recent 3D and MPS entries
+
+The [45 later entries](latest_entries.csv) have metadata at the listed PR heads. We checked the Git blob ID for each metadata file. The energy, samples and method describe the submitted evidence.
+
+- #543 and #544 use a capped term in separate face-centered cubic 3D kernels. Each reports 65,536 samples per sampler and a 32-sample kinetic path comparison. Keep them labeled accelerated. See the [3D checks](#fcc-kernel-checks).
+- #545–586 each report 8,192 draws from an independent HEG3D sampler. They are outside the old 2D kernel comparison and lattice warm-up defect. No independent score was attempted here.
+- #587 reports deterministic MPS contraction, with a skipped sampling cross-check at this size. The energy itself does not use the lattice warm-up.
+- #588 updated the upstream measurement script. It contributed no submission.
+
+## FCC kernel checks
+
+We compared the [two separate 3D kernels](fcc_inputs.json) with their submitted FP64 JAX functions using the same positions. Both passed on four uniform configurations and two with twelve like-spin electrons clustered in the central tenth of the primitive cell along each axis. Each comparison includes log amplitudes from the three C++ paths, all gradient components and total kinetic energy from the JAX Hessian diagonal. See [the measured differences](fcc_checks.json).
+
+| PR | Electrons | Largest absolute log error | Largest absolute gradient error | Largest absolute total kinetic error (Ha) | Log change when cap is raised |
+|---|---:|---:|---:|---:|---:|
+| #543 | 169 | 1.60e−12 | 3.45e−13 | 2.59e−13 | +12.93 to +292.62 |
+| #544 | 274 | 1.55e−11 | 3.77e−13 | 1.48e−13 | +7.56 to +125.62 |
+
+The errors shown are upper bounds rounded up. The log tolerance was 1e−7. The gradient and kinetic comparisons allowed 1e−7 plus 1e−7 times the absolute reference value. Raising the cap from 2 to 1e8 in both implementations changed the log amplitudes by different amounts at different positions. The two implementations then agreed within 8.19e−12 on the modified state. These points would detect an omitted cap. A pilot traced kinetic energies on positions 0 and 4. The repeats used the same positions and returned the same energies, so we count each configuration once.
+
+Both sources produced a g++ warning about the range of the `memset` length. The helper restricts the layouts and particle counts before calling the kernels. The two kernels differ from the old 2D code. We found no evidence of its cap defect here. These checks cover the rebuilt FP64 calculation only. They do not test phases, #544's mixed-precision acceptance path, the historical binaries, sampling or convergence.
+
+For a fresh diagnostic use Linux with AVX-512, g++ and the NumPy wheel's ILP64 OpenBLAS. We used research-stable 2.2, FP64 JAX 0.8.3 and one OpenMP and OpenBLAS thread. The script reads the four pinned files per checkpoint and records the actual verifier revision. It compiles the reviewed C++ and runs the pinned state source directly.
+
+```bash
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+python "$INDEX/library/fcc_cap_check.py" 543 --dir checks/fcc-543
+python "$INDEX/library/fcc_cap_check.py" 544 --dir checks/fcc-544
+```
 
 ## Accelerated evidence
 
@@ -190,11 +220,13 @@ done
 
 The mean of the last 63 blocks is lower than the full estimate by 0.40 and 0.41 of the respective reported standard errors. These subsets overlap the full series. They illustrate the influence of the first block. Neither is a corrected score.
 
+With 256 actual sweeps the same seeds gave −0.19903765 ± 0.00026424 and −0.19892433 ± 0.00025007. Neither reproduced the archive. The long-minus-short changes were −0.00014290 and +0.00001484. The sign can differ even on the same checkpoint. These paired comparisons identify the short sampling path without establishing a common bias.
+
 The initial seed 602 replay was killed after 24,576 samples during memory pressure. The initial #85 windows used a local-energy batch of 8,192. The helper now defaults to 4,096 on this state. Only completed windows are in the table. Use PR 85 and seeds 601 and 602 for the analogous 131,072-sample Hubbard comparison. The old [#85 submission](https://github.com/quantum-many-body-leaderboard/open-problems/pull/85/files) reports two separate estimates. Keep them distinct from the fresh pair and the exact value below.
 
 ### Checking the independent QMBL proposal
 
-The [archived input to this comparison](proposal_85.json) comes from [the #528 proposal](https://github.com/quantum-many-body-leaderboard/open-problems/pull/528) at `b27040f56418b01ebed576565530a0c29e447d1c`. Its Git blob is `b7f61205559685d4b4dfe0e46ec2f40cd13bd5e6`. It uses a different pair of first-sampler seeds on the same #85 checkpoint and state fingerprint `ecfd1bf158bc4733`. The [proposal replay comparison](proposal_lattice.csv) and [raw checks](proposal_lattice.json) have separate columns in the queue. The replay of proposal seed 1612415308 with one sweep matches both the proposed energy and uncertainty exactly. Keep the other comparisons open until both seeds finish. The original submission and the proposed QMBL remeasurement are separate experiments.
+The [archived input to this comparison](proposal_85.json) comes from [the #528 proposal](https://github.com/quantum-many-body-leaderboard/open-problems/pull/528) at `b27040f56418b01ebed576565530a0c29e447d1c`. Its Git blob is `b7f61205559685d4b4dfe0e46ec2f40cd13bd5e6`. It uses a different pair of first-sampler seeds on the same #85 checkpoint and state fingerprint `ecfd1bf158bc4733`. The [proposal replay comparison](proposal_lattice.csv) and [raw checks](proposal_lattice.json) have separate columns in the queue. **Both proposal seeds reproduced the proposed energies and uncertainties exactly with a single warm-up sweep.** Both replayed measurements passed the statistical gates. The original submission and the proposed QMBL remeasurement are separate experiments. Matching four separate 131,072-sample runs across the two sources is strong evidence for the same short warm-up on #85. Keep the two sets of seeds separate and ask for a corrected remeasurement before relying on the proposed result. No other entry inherits this finding just because it appears in #528.
 
 ```bash
 for BURN in 1 256
@@ -259,6 +291,8 @@ On #449 the short estimate exceeded the long one by 0.000236 ± 0.000306 per sit
 
 On #254 the short estimate was lower by 0.000765 ± 0.000933 per site. The longer estimate was −0.66895 ± 0.00048. The weight effective sample sizes were 243 and 242 out of 256, before allowing for autocorrelation.
 
+For #451 the short-minus-long result was +0.000601 ± 0.000475 per site. The estimate after 256 sweeps was −0.928776 ± 0.000213.
+
 On #253 increasing warm-up from 1 to 256 sweeps lowered the estimate by 0.00364 ± 0.00183 per site. The longer estimate of −0.76511 ± 0.00044 is consistent with the submitted −0.765174 ± 0.000079. The short diagnostic cannot validate the smaller submitted uncertainty. The initial #253 attempt stopped during resource contention before it produced estimates. We kept the same seeds.
 
 ```bash
@@ -269,9 +303,12 @@ python "$INDEX/library/hubbard_sensitivity.py" 253 --contrast --dir checks/253-w
 
 The [repeat table](spin_repeats.csv) and [per-chain results](spin_repeats.json) use two new seeds per checkpoint, `82400000 + PR` and the next integer. Each repeat uses the chain count from its [initial comparison](../warmup_contrast.csv), 512 retained draws after 4,096 sweeps and 64 draws after 16 sweeps from the same starts. We compare just the first 64 draws in each window. The longer energy uses all 512 per chain. The independent samplers use staged acceptance. The verifier checks the packaged local energy on the first and last configuration of each chain in each series. Keep these separate from the NetKet screens below.
 
+All 18 repeats finished. The energy after the shorter warm-up was higher on 12 of 18 checkpoints, compared with 14 of 18 initially. The signs changed on #343 and #429. The 16 other signs agreed, including #417, whose repeat here gave −0.000433 ± 0.000211 per site. An [earlier, separately selected repeat](../runs/417-contrast.json) on #417 gave the opposite sign. The short diagnostic is useful for choosing reruns. It cannot supply a general correction to the archived energies.
+
 For each long run the table reports the standard error across chain means and the maximum of that and the nonoverlapping block errors. Neither establishes the precision of the submission. To show how sensitive an estimate is to one draw, the table includes the largest fraction of the centered sum of squares attributable to one observation and the largest change in the mean if a single draw were omitted. No draws are removed.
 
 - **#343 changed direction.** The initial short-minus-long estimate was +0.003340 ± 0.001325 per site. This repeat gave −0.000423 ± 0.000729. Keep the short-warm-up warning. The initial seven positive Heisenberg results do not imply a shift of known sign on every run.
+- **#414 has a large single-draw contribution.** The repeat changed by +0.000756 ± 0.000269 per site. One observation contributed 48.5% of the long series' centered sum of squares. Dropping it would move the mean by 0.000067, almost twice the submitted uncertainty. It is included in all the estimates.
 - **#413 deserves a longer run.** The initial difference was +0.000101 ± 0.000115. This repeat gave +0.000241 ± 0.000078 per site. It has just four chains, and there are many comparisons. The long energy of −0.492160 ± 0.000041 is close to the submitted −0.492156 ± 0.000015. The archived estimate carried a tail warning.
 - **#429 also changed direction.** The initial +0.01020 became −0.00146 ± 0.00147. A single draw contributed 24.2% of the long series' centered sum of squares. This checkpoint warrants another look at tails along with the warm-up.
 - **#344 had one slow start.** The four differences were +0.18428, +0.01754, −0.00057 and −0.00199 per site. The first chain stayed at its initial retained configuration for 11 draws. Its first 64 averaged −0.30896 compared with −0.49324 after 4,096 sweeps. All four differences together gave +0.04982 ± 0.04504. The long series gave −0.4929251 with an error scale of 0.0001091. Using chain means alone would have given 0.0000404. One draw accounts for 11.4% of the long series' centered sum of squares.
@@ -349,4 +386,4 @@ do
 done
 ```
 
-For #245, #246, #325, #343, #344 and #429 the planned diagnostic budget is four chains with 256 samples total, chunk size 128 and seed `98600001 + 100 × PR`. The initial #344 short window was killed before it issued a score. The long attempt was interrupted to reduce memory use. Record both cards even when they fail. The score command returns 3 on a failed check. Run a full `pair` before using an estimate as evidence of precision.
+The direct NetKet windows completed on #183, #245, #246 and #325. The latter three used four chains with 256 samples total, chunk size 128 and seed `98600001 + 100 × PR`. The initial #344 short window was killed before it issued a score. The long attempt was interrupted to reduce memory use. The planned direct NetKet windows for #343 and #429 were not run. All three have separate independent repeats above. Record both cards even when they fail. The score command returns 3 on a failed check. Run a full `pair` before using an estimate as evidence of precision.

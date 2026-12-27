@@ -13,9 +13,20 @@ misclassified archived cards before updating the results table. Keep entries fix
 measurement starts. See [QMBL's proposed guidance](https://github.com/quantum-many-body-leaderboard/open-problems/pull/529).
 The archived runner verifies the state, parameters and instance against recorded SHA-256
 hashes. A PR number alone can refer to several different states.
-For a same-seed replay of an archived 2.2 pair, copy `replay_research_pair` from the
-[queue](audit/followup/queue.csv) at the original pin. Use `reproduce` for a new pair with
-fresh seeds. The queue records the smaller batch and longer time limit used on #39.
+For a fresh measurement, use `reproduce` from the [queue](audit/followup/queue.csv).
+This uses the current bundle. To reproduce one of the three archived 2.2 pairs
+(#39, #64, #85), use `replay_research_pair` or the shorter form below.
+
+```bash
+python "$INDEX/library/recheck.py" 39 --replay-pair --dir runs/39-replay
+```
+
+The replay loads the original seeds, batch size and time limit from the saved plan.
+It fetches the pinned verifier into the usual cache if necessary. No second branch
+needs maintenance. Use `--replay-pair --prepare` to fetch without measuring.
+For an exact comparison, match the recorded dependencies and hardware too.
+Replaying the same seeds adds no independent measurement.
+
 For the archived accelerated Q-04 scorecards use `python "$INDEX/library/recheck.py" PR --q04 --dir NEW`.
 For the later submission snapshot omit `--q04`. The [resubmissions](audit/followup/resubmissions.csv)
 #535, #537 and #538 quote accelerated runs from #151, #114 and #141 respectively.

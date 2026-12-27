@@ -1,0 +1,38 @@
+{
+  "543": {
+    "params.npz": [
+      "https://raw.githubusercontent.com/jjoshua2/open-problems/b77f6f88419f15aa206b70e81ae89740ec3b7f67/research/heg3d-fcc/claude-q15-checks/entries/fcc_169_P_169_0_50/params.npz",
+      "7833bf68209784a81578eacdff6c75cd3013921060e6ef4fe7a0962b7b0540f3"
+    ],
+    "instance.json": [
+      "https://raw.githubusercontent.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data/HEG3D/fcc_169_P_169_0_50.json",
+      "f90eeafd6c5816568462c6ee827fe3686aef05ff37f884f86429ef22274d8c02"
+    ],
+    "state.py": [
+      "https://raw.githubusercontent.com/jjoshua2/open-problems/b77f6f88419f15aa206b70e81ae89740ec3b7f67/research/heg3d-fcc/claude-q15-checks/entries/fcc_169_P_169_0_50/state.py",
+      "f57904a45547d6970ca49a37ef92b1808339f8e48b7555dfa1fad9712f490e6d"
+    ],
+    "sjb_lu.cpp": [
+      "https://raw.githubusercontent.com/jjoshua2/open-problems/b77f6f88419f15aa206b70e81ae89740ec3b7f67/research/heg3d-fcc/claude-q15-checks/sjb_lu.cpp",
+      "fb0027f2b901ea81c1345c190296cc10af07db39730d8228a50fa11936a5d575"
+    ]
+  },
+  "544": {
+    "params.npz": [
+      "https://raw.githubusercontent.com/jjoshua2/open-problems/60d5c402e8359e33faa14f134dbed0f943dc5252/research/heg3d-fcc/claude-q15-checks-232-274/entries/fcc_274_P_137_137_30/params.npz",
+      "4a46b537517d57f04ac1a36c6c868533740bdcb5e949d538e42b5e1bc152f8f2"
+    ],
+    "instance.json": [
+      "https://raw.githubusercontent.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data/HEG3D/fcc_274_P_137_137_30.json",
+      "8ef9b8aa3644d6690e3ef7b85a3ac20aa090c0f6fbc673ae7e4dbba036721ceb"
+    ],
+    "state.py": [
+      "https://raw.githubusercontent.com/jjoshua2/open-problems/60d5c402e8359e33faa14f134dbed0f943dc5252/research/heg3d-fcc/claude-q15-checks-232-274/entries/fcc_274_P_137_137_30/state.py",
+      "f57904a45547d6970ca49a37ef92b1808339f8e48b7555dfa1fad9712f490e6d"
+    ],
+    "sjb_lf2.cpp": [
+      "https://raw.githubusercontent.com/jjoshua2/open-problems/60d5c402e8359e33faa14f134dbed0f943dc5252/research/heg3d-fcc/claude-q15-checks-232-274/sjb_lf2.cpp",
+      "e41ad48e2e2969507c8375e49aacc7cb9e53e365d650133159dc0cd351072b00"
+    ]
+  }
+}
