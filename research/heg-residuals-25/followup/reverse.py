@@ -47,23 +47,25 @@ def parent():
     return par.Kern(lib,params,42)
 
 
-def sample(seed, *, seeds=SEEDS, log_fn=log_tilt, parts_fn=None):
-    path = Path(f'39/{seed}.npz')
+def sample(seed, *, seeds=SEEDS, log_fn=log_tilt, parts_fn=None,
+           pr=39, load_parent=parent, inst=INST, length=L, draws=1536):
+    path = Path(f'{pr}/{seed}.npz')
     if path.exists():
         raise FileExistsError(path)
     assert seed in seeds
     one = seed==seeds[-1]
     if parts_fn is None:
         parts_fn = lambda x: tilt(x,SPEC)
-    chains,draws,thin = 64,1536,21
+    n,dim = (21,2) if pr==39 else (14,3)
+    chains,thin = 64,n
     rng = np.random.default_rng(seed)
-    kernel = parent()
-    cell = C.cell_from_instance(INST)
-    np.testing.assert_allclose(cell.A, np.eye(2)*L)
+    kernel = load_parent()
+    cell = C.cell_from_instance(inst)
+    np.testing.assert_allclose(cell.A, np.eye(dim)*length)
     tic = time.perf_counter()
     def log(*msg):
         print(round(time.perf_counter()-tic,1), *msg,flush=True)
-    x = rng.uniform(0,L,size=(chains,42))
+    x = rng.uniform(0,length,size=(chains,42))
     def amplitude(y):
         return kernel.logpsi(y)[1]+log_fn(y)
     la = amplitude(x)
@@ -74,19 +76,19 @@ def sample(seed, *, seeds=SEEDS, log_fn=log_tilt, parts_fn=None):
         total = 0
         for _ in range(k):
             if one:
-                ii = 2*rng.integers(21,size=(chains,1))+np.arange(2)
+                ii = dim*rng.integers(n,size=(chains,1))+np.arange(dim)
                 y = x.copy()
-                y[np.arange(chains)[:,None],ii] += step*rng.normal(size=(chains,2))
+                y[np.arange(chains)[:,None],ii] += step*rng.normal(size=(chains,dim))
             else:
                 y = x+step*rng.normal(size=x.shape)
-            y -= L*np.floor(y/L)
+            y -= length*np.floor(y/length)
             lb = amplitude(y)
             assert np.isfinite(lb).all()
             ok = np.log(rng.random(chains)) < 2*(lb-la)
             x[ok],la[ok] = y[ok],lb[ok]
             total += ok.sum()
         return total/(k*chains)
-    factor = 21 if one else 1
+    factor = n if one else 1
     done = 0
     while done<C.burn_moves(cell,step,2000*factor,4*factor):
         step *= np.exp(sweep(50)-.5)
@@ -102,13 +104,14 @@ def sample(seed, *, seeds=SEEDS, log_fn=log_tilt, parts_fn=None):
         if (t+1)%256==0:
             log('draw',t+1,np.mean(rates))
     ew = C.Ewald.build(cell.A)
-    pot = jax.jit(jax.vmap(ew.energy_fn(21)))
+    pot = jax.jit(jax.vmap(ew.energy_fn(n)))
     flat = xx.reshape(-1,42)
     v = np.concatenate([np.asarray(pot(flat[i:i+64])) for i in range(0,len(flat),64)])
-    log('potential',v.mean()/21)
+    log('potential',v.mean()/n)
     rows = []
-    for i in range(0,len(flat),256):
-        x = flat[i:i+256]
+    batch = 256 if pr==39 else 64
+    for i in range(0,len(flat),batch):
+        x = flat[i:i+batch]
         a,b,c = np.empty((3,len(x)))
         g = np.empty_like(x)
         kernel.l.lapl(x,len(x),a,b,c,g.ctypes.data)
@@ -122,18 +125,20 @@ def sample(seed, *, seeds=SEEDS, log_fn=log_tilt, parts_fn=None):
     np.testing.assert_allclose(pred,logs.ravel(),rtol=0,atol=1e-8)
     e = (t+v).reshape(shape)
     assert np.isfinite(e).all()
+    fields = dict(g=g.reshape(xx.shape)) if pr==39 else dict(g2=(g*g).sum(1).reshape(shape))
     np.savez(path,x=xx,logabs=logs,step=step,acc=np.mean(rates),burn=done,one=one,thin=thin,
-             sign=sign.reshape(shape),t=t.reshape(shape),e=e,g=g.reshape(xx.shape),
+             sign=sign.reshape(shape),t=t.reshape(shape),e=e,**fields,
              u=u.reshape(shape),cost=cost.reshape(shape),shift=shift.reshape(shape))
-    log('research only',seed,e.mean()*SCALE)
+    log('research only',seed,e.mean()*1e6/n)
 
 
-def assess(seed):
-    z = np.load(f'39/{seed}.npz')
-    e = z['e']*SCALE
+def assess(seed, pr=39):
+    scale = 1e6/(21 if pr==39 else 14)
+    z = np.load(f'{pr}/{seed}.npz')
+    e = z['e']*scale
     # Starting from corrected psi, multiplying by exp(-U) gives the parent.
     # Gradient cost is even under U -> -U, direct local shift simply reverses.
-    out = compare(e,dict(original=(-z['u'],SCALE*z['cost'],-SCALE*z['shift'])),
+    out = compare(e,dict(original=(-z['u'],scale*z['cost'],-scale*z['shift'])),
                   {'candidate_minus_original':('parent','original')})
     out.update(seed=seed,variant='single' if bool(z['one']) else 'collective',
                draws=e.shape[1],chains=len(e),burn=int(z['burn']),acceptance=float(z['acc']),

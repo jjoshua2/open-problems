@@ -13,7 +13,8 @@ import basis2
 
 OUT = Path('followup/evidence')
 ROOT = Path('followup')
-MODELS = {'harmonics':(39,Path('harmonics.py')), 'square':(39,ROOT/'square.py'), 'cubic':(51,ROOT/'cubic.py')}
+MODELS = {'harmonics':(39,Path('harmonics.py')), 'square':(39,ROOT/'square.py'), 'cubic':(51,ROOT/'cubic.py'),
+          'radial3':(51,ROOT/'radial3.py')}
 
 
 def reference(name,pr):
@@ -37,6 +38,10 @@ def reference(name,pr):
         spec['coefficients'][2] = 0.
         spec['center'] = np.dot(subset['centers'],spec['coefficients'])
         du,dg,dl = closure3.tilt(xs,spec)
+    elif name=='radial3':
+        from transfer3 import MODEL, features
+        fit = json.loads(MODEL.read_text())['models']['both']
+        du,dg,dl = basis2.changes(*features(xs),fit)
     else:
         du,dg,dl = np.zeros(len(xs)),np.zeros_like(xs),np.zeros(len(xs))
     shift = -.5*dl-((g+.5*dg)*dg).sum(1)
