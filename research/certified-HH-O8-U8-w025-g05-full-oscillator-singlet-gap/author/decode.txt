@@ -1,0 +1,8 @@
+
+function decodeO8(s,b,c){
+ const chars="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/",map=new Map([...chars].map((x,i)=>[x,i])),bytes=[];for(let i=0;i<s.length;i+=4){let z=map.get(s[i])*262144+map.get(s[i+1])*4096+(map.get(s[i+2])||0)*64+(map.get(s[i+3])||0);bytes.push(z>>16&255);if(s[i+2]!=="=")bytes.push(z>>8&255);if(s[i+3]!=="=")bytes.push(z&255)}
+ let canonical=[],x=0,shift=1,prev=0;for(let z of bytes){x+=(z&127)*shift;if(z&128)shift*=128;else{prev+=x%2?-(x+1)/2:x/2;canonical.push(prev);x=0;shift=1}}if(shift!==1)throw Error("codec");
+ let iu=new Map(b.up.map((v,i)=>[v,i])),id=new Map(b.dn.map((v,i)=>[v,i])),rev=m=>{let z=0;for(let j=0;j<8;j++)z|=(m>>j&1)<<(7-j);return z},idx=new Map(c.counts.map((v,i)=>[v.join(","),i])),rr=c.counts.map(v=>idx.get(v.slice().reverse().join(","))),q=new Int32Array(b.N*c.K);let z=0;
+ for(let i=0;i<b.N;i++){let u=b.up[Math.floor(i/b.dn.length)],d=b.dn[i%b.dn.length],ph=iu.get(d^255)*b.dn.length+id.get(u^255),ri=iu.get(rev(u))*b.dn.length+id.get(rev(d)),pr=iu.get(rev(d^255))*b.dn.length+id.get(rev(u^255));for(let a=0;a<c.K;a++){let j=i*c.K+a,canon=Math.min(j,ph*c.K+a,ri*c.K+rr[a],pr*c.K+rr[a]);q[j]=canon===j?canonical[z++]:q[canon]}}
+ if(z!==canonical.length||q.some(v=>v<=0))throw Error("canonical");return {q,canonical:z,bytes:bytes.length}
+}

@@ -21,3 +21,7 @@ User-linked [Burger et al. arXiv:2612.36853](https://arxiv.org/abs/2612.36853) p
 ## B saturation from combined shell-radius reserve (December 27)
 
 [B independent proof](research/certified-B-saturated-spin-exclusion/independent/INDEPENDENT.md) extends full continuum shell/Pauli and signed pair completion to neutral B. S5/2 excluded by≥4.560105174718 Ha; S≥3/2 floor adds .1 Ha against previous full lower but no separation. An explicit surrogate diagonal identifies why further unchanged-matrix optimization cannot prove the quartet gap. New physical exclusion, not energy record or ground doublet proof.
+
+## Centered oscillator norm-lump transfer to repulsive Hubbard–Holstein (December 27)
+
+[O8 U8 weak-frequency exact spin proof](research/certified-HH-O8-U8-w025-g05-full-oscillator-singlet-gap/INDEPENDENT.md) transfers P12 infinite-rank Schur tail to open half-filled Hubbard–Holstein with positive bare U, centering charge n−1 and exact double-occupancy dependent source. Nonuniform seven electronic knots and positive q verify every S≥1 competitor; existing stronger U gives spin gap≥.065979087483 and all ground singlets. Own weaker U is retained only as control. Full 2.24M row independent replay and tail; no spin-zero gap, uniqueness or phase. Not relying on U≤0 reflection-positivity theorem.

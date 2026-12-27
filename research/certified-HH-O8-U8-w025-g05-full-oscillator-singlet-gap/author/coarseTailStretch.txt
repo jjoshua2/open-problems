@@ -1,0 +1,28 @@
+
+function floorDiv(a,b){let z=a/b;return a<0n&&a%b?z-1n:z}
+const S=1000000000000n;
+function lambdaBound(u,k){if(u<=0n)return BigInt(k[0].lo)+3n*u;for(let j=1;j<k.length;j++)if(u<=BigInt(k[j].u)*S){let a=k[j-1],b=k[j],den=BigInt(b.u-a.u)*S;return floorDiv(BigInt(a.lo)*(BigInt(b.u)*S-u)+BigInt(b.lo)*(u-BigInt(a.u)*S),den)}return BigInt(k.at(-1).lo)}
+function ceilDiv(a,b){return -floorDiv(-a,b)}
+function tailO8(E,M,k,eps=10n**6n){let d=25n*S-S,rows=[],z=ceilDiv(101n*S*S,d+S/4n),u=8n*S-ceilDiv(z*(S/2n+eps),S); // affine d_r=.25r-.5 all r>=100
+ let g=-E-8n*S+lambdaBound(u,k)+S;if(g<=0n)throw Error("affine tail");
+ for(let r=99;r>=M+1;r--){let z=ceilDiv(BigInt(r+1)*S*S,d),u=8n*S-ceilDiv(z*(S/2n+eps),S);d=BigInt(r)*S/4n-E-8n*S+lambdaBound(u,k);rows.push({r,z:String(z),u:String(u),d:String(d)});if(d<=0n)return{pass:false,r,rows}}
+ let zM=ceilDiv(BigInt(M+1)*S*S,d);return {pass:true,zM:String(zM),guard:String(g),rows}
+}
+function coarse(b,G,M){
+ let counts=[],ranks=[],fact=[],idx=new Map,base=M+1,fac=[1];for(let i=1;i<=M;i++)fac.push(fac.at(-1)*i);
+ function rec(c,r,key,f){if(c.length===G){idx.set(key,counts.length);counts.push(c);ranks.push(r);fact.push(f);return}let p=base**c.length;for(let v=0;v<=M-r;v++)rec(c.concat(v),r+v,key+p*v,f*fac[v])}rec([],0,0,1);
+ let K=counts.length,raise=new Int32Array(K*G).fill(-1),lower=new Int32Array(K*G).fill(-1),ar=new Float64Array(K*G),al=new Float64Array(K*G);
+ for(let a=0;a<K;a++){let c=counts[a],key=c.reduce((z,x,j)=>z+x*base**j,0);for(let j=0;j<G;j++){let p=base**j;if(ranks[a]<M){raise[a*G+j]=idx.get(key+p);ar[a*G+j]=Math.sqrt(c[j]+1)}if(c[j]){lower[a*G+j]=idx.get(key-p);al[a*G+j]=Math.sqrt(c[j])}}}
+ let g=new Int32Array(b.N*G),n2=new Int32Array(b.N*G);let maxEx=0n;for(let i=0;i<b.N;i++){let a=b.up[Math.floor(i/b.dn.length)],d=b.dn[i%b.dn.length];for(let j=0;j<8;j++){let rho=(a>>j&1)+(d>>j&1)-1;n2[i*G+j%G]+=rho*rho}let sq=0n;for(let j=0;j<G;j++){let z=n2[i*G+j],v=Math.ceil(5e5*Math.sqrt(z));if(BigInt(v)**2n<BigInt(z)*250000000000n)throw Error("sqrt under");g[i*G+j]=v;sq+=BigInt(v)**2n}let excess=sq-BigInt(b.D[i])*500000000000n;if(excess>maxEx)maxEx=excess;if(sq>BigInt(b.D[i])*500001000000n)throw Error("eps");}
+ return {G,M,counts,ranks,fact,K,raise,lower,ar,al,g,n2,maxEx:String(maxEx)}
+}
+function cgO8(b,c,E,zM,steps=60,x0){
+ let {G,M,K,raise,lower,ar,al,g,ranks}=c,N=b.N*K,guess=x0??new Float64Array(N),res=new Float64Array(N),p=new Float64Array(N),y=new Float64Array(N),diag=new Float64Array(N);
+ let z=Number(zM)/1e12;
+ for(let i=0;i<b.N;i++){let d=b.D[i],v=8*d-E-8;for(let a=0;a<K;a++)diag[i*K+a]=v+.25*ranks[a]-(ranks[a]===M?z*.500001*d:0)}
+ function mv(x,y){for(let i=0;i<b.N;i++){let off=i*K,jj=off;let ga=Array.from(g.slice(i*G,i*G+G),v=>v/1e6),adj=b.adj[i].map(j=>j*K);for(let a=0;a<K;a++,jj++){let v=diag[jj]*x[jj];for(let k of adj)v-=x[k+a];for(let j=0;j<G;j++){let r=raise[a*G+j],l=lower[a*G+j],w=ga[j];if(!w)continue;if(r>=0)v-=w*ar[a*G+j]*x[off+r];if(l>=0)v-=w*al[a*G+j]*x[off+l]}y[jj]=v}}}
+ mv(guess,y);let rz=0;for(let i=0;i<N;i++){res[i]=1-y[i];p[i]=res[i]/diag[i];rz+=res[i]*p[i]}
+ let trace=[];for(let t=0;t<steps;t++){mv(p,y);let py=0;for(let i=0;i<N;i++)py+=p[i]*y[i];if(py<=0)return{pass:false,t,trace,reason:"nonpositive curvature"};let alpha=rz/py,nrz=0,maxerr=0,minX=Infinity;for(let i=0;i<N;i++){guess[i]+=alpha*p[i];res[i]-=alpha*y[i];nrz+=res[i]**2/diag[i];maxerr=Math.max(maxerr,Math.abs(res[i]));minX=Math.min(minX,guess[i])}
+ let v=nrz/rz;for(let i=0;i<N;i++)p[i]=res[i]/diag[i]+v*p[i];rz=nrz;if(t%10===9){trace.push({t:t+1,maxerr,minX});if(typeof notify==="function")notify({G,M,E,t:t+1,maxerr,minX})}if(maxerr<.2&&minX>0)return{pass:true,t:t+1,maxerr,minX,trace,x:guess}}
+ return{pass:false,t:steps,trace,x:guess,reason:"incomplete"}
+}
