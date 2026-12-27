@@ -1,0 +1,847 @@
+{
+  "vertices": [
+    [
+      [
+        "-309119",
+        "2000000"
+      ],
+      [
+        "-487183",
+        "5000000"
+      ]
+    ],
+    [
+      [
+        "-1500943",
+        "10000000"
+      ],
+      [
+        "-1500943",
+        "10000000"
+      ]
+    ],
+    [
+      [
+        "-2519961",
+        "20000000"
+      ],
+      [
+        "-3662419",
+        "20000000"
+      ]
+    ],
+    [
+      [
+        "-571229",
+        "20000000"
+      ],
+      [
+        "-5611151",
+        "20000000"
+      ]
+    ],
+    [
+      [
+        "0",
+        "1"
+      ],
+      [
+        "-1500943",
+        "5000000"
+      ]
+    ],
+    [
+      [
+        "571229",
+        "20000000"
+      ],
+      [
+        "-5611151",
+        "20000000"
+      ]
+    ],
+    [
+      [
+        "2519961",
+        "20000000"
+      ],
+      [
+        "-3662419",
+        "20000000"
+      ]
+    ],
+    [
+      [
+        "1500943",
+        "10000000"
+      ],
+      [
+        "-1500943",
+        "10000000"
+      ]
+    ],
+    [
+      [
+        "309119",
+        "2000000"
+      ],
+      [
+        "-487183",
+        "5000000"
+      ]
+    ],
+    [
+      [
+        "309119",
+        "2000000"
+      ],
+      [
+        "487183",
+        "5000000"
+      ]
+    ],
+    [
+      [
+        "1500943",
+        "10000000"
+      ],
+      [
+        "1500943",
+        "10000000"
+      ]
+    ],
+    [
+      [
+        "2519961",
+        "20000000"
+      ],
+      [
+        "3662419",
+        "20000000"
+      ]
+    ],
+    [
+      [
+        "571229",
+        "20000000"
+      ],
+      [
+        "5611151",
+        "20000000"
+      ]
+    ],
+    [
+      [
+        "0",
+        "1"
+      ],
+      [
+        "1500943",
+        "5000000"
+      ]
+    ],
+    [
+      [
+        "-571229",
+        "20000000"
+      ],
+      [
+        "5611151",
+        "20000000"
+      ]
+    ],
+    [
+      [
+        "-2519961",
+        "20000000"
+      ],
+      [
+        "3662419",
+        "20000000"
+      ]
+    ],
+    [
+      [
+        "-1500943",
+        "10000000"
+      ],
+      [
+        "1500943",
+        "10000000"
+      ]
+    ],
+    [
+      [
+        "-309119",
+        "2000000"
+      ],
+      [
+        "487183",
+        "5000000"
+      ]
+    ]
+  ],
+  "ellipseVertices": 798,
+  "checks": [
+    {
+      "neighbor": 0,
+      "vertex": 0,
+      "polygon": 125,
+      "twiceAreaFloor": "250125612722704698"
+    },
+    {
+      "neighbor": 0,
+      "vertex": 1,
+      "polygon": 112,
+      "twiceAreaFloor": "250125366665718230"
+    },
+    {
+      "neighbor": 0,
+      "vertex": 2,
+      "polygon": 93,
+      "twiceAreaFloor": "266465751307714862"
+    },
+    {
+      "neighbor": 0,
+      "vertex": 3,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 0,
+      "vertex": 4,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 0,
+      "vertex": 5,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 0,
+      "vertex": 6,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 0,
+      "vertex": 7,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 0,
+      "vertex": 8,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 0,
+      "vertex": 9,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 0,
+      "vertex": 10,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 0,
+      "vertex": 11,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 0,
+      "vertex": 12,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 0,
+      "vertex": 13,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 0,
+      "vertex": 14,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 0,
+      "vertex": 15,
+      "polygon": 93,
+      "twiceAreaFloor": "266465751307714862"
+    },
+    {
+      "neighbor": 0,
+      "vertex": 16,
+      "polygon": 112,
+      "twiceAreaFloor": "250125366665718230"
+    },
+    {
+      "neighbor": 0,
+      "vertex": 17,
+      "polygon": 125,
+      "twiceAreaFloor": "250125612722704698"
+    },
+    {
+      "neighbor": 1,
+      "vertex": 0,
+      "polygon": 54,
+      "twiceAreaFloor": "266463576470965725"
+    },
+    {
+      "neighbor": 1,
+      "vertex": 1,
+      "polygon": 57,
+      "twiceAreaFloor": "250122562724770072"
+    },
+    {
+      "neighbor": 1,
+      "vertex": 2,
+      "polygon": 55,
+      "twiceAreaFloor": "250122371115200189"
+    },
+    {
+      "neighbor": 1,
+      "vertex": 3,
+      "polygon": 53,
+      "twiceAreaFloor": "250121821436031568"
+    },
+    {
+      "neighbor": 1,
+      "vertex": 4,
+      "polygon": 53,
+      "twiceAreaFloor": "250121668188788584"
+    },
+    {
+      "neighbor": 1,
+      "vertex": 5,
+      "polygon": 50,
+      "twiceAreaFloor": "266462621056543191"
+    },
+    {
+      "neighbor": 1,
+      "vertex": 6,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 1,
+      "vertex": 7,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 1,
+      "vertex": 8,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 1,
+      "vertex": 9,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 1,
+      "vertex": 10,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 1,
+      "vertex": 11,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 1,
+      "vertex": 12,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 1,
+      "vertex": 13,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 1,
+      "vertex": 14,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 1,
+      "vertex": 15,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 1,
+      "vertex": 16,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 1,
+      "vertex": 17,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 2,
+      "vertex": 0,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 2,
+      "vertex": 1,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 2,
+      "vertex": 2,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 2,
+      "vertex": 3,
+      "polygon": 50,
+      "twiceAreaFloor": "266462621056543191"
+    },
+    {
+      "neighbor": 2,
+      "vertex": 4,
+      "polygon": 53,
+      "twiceAreaFloor": "250121668188788584"
+    },
+    {
+      "neighbor": 2,
+      "vertex": 5,
+      "polygon": 53,
+      "twiceAreaFloor": "250121821436031568"
+    },
+    {
+      "neighbor": 2,
+      "vertex": 6,
+      "polygon": 55,
+      "twiceAreaFloor": "250122371115200189"
+    },
+    {
+      "neighbor": 2,
+      "vertex": 7,
+      "polygon": 57,
+      "twiceAreaFloor": "250122562724770072"
+    },
+    {
+      "neighbor": 2,
+      "vertex": 8,
+      "polygon": 54,
+      "twiceAreaFloor": "266463576470965725"
+    },
+    {
+      "neighbor": 2,
+      "vertex": 9,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 2,
+      "vertex": 10,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 2,
+      "vertex": 11,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 2,
+      "vertex": 12,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 2,
+      "vertex": 13,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 2,
+      "vertex": 14,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 2,
+      "vertex": 15,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 2,
+      "vertex": 16,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 2,
+      "vertex": 17,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 3,
+      "vertex": 0,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 3,
+      "vertex": 1,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 3,
+      "vertex": 2,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 3,
+      "vertex": 3,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 3,
+      "vertex": 4,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 3,
+      "vertex": 5,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 3,
+      "vertex": 6,
+      "polygon": 93,
+      "twiceAreaFloor": "266465751307714862"
+    },
+    {
+      "neighbor": 3,
+      "vertex": 7,
+      "polygon": 112,
+      "twiceAreaFloor": "250125366665718230"
+    },
+    {
+      "neighbor": 3,
+      "vertex": 8,
+      "polygon": 125,
+      "twiceAreaFloor": "250125612722704698"
+    },
+    {
+      "neighbor": 3,
+      "vertex": 9,
+      "polygon": 125,
+      "twiceAreaFloor": "250125612722704698"
+    },
+    {
+      "neighbor": 3,
+      "vertex": 10,
+      "polygon": 112,
+      "twiceAreaFloor": "250125366665718230"
+    },
+    {
+      "neighbor": 3,
+      "vertex": 11,
+      "polygon": 93,
+      "twiceAreaFloor": "266465751307714862"
+    },
+    {
+      "neighbor": 3,
+      "vertex": 12,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 3,
+      "vertex": 13,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 3,
+      "vertex": 14,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 3,
+      "vertex": 15,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 3,
+      "vertex": 16,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 3,
+      "vertex": 17,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 4,
+      "vertex": 0,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 4,
+      "vertex": 1,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 4,
+      "vertex": 2,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 4,
+      "vertex": 3,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 4,
+      "vertex": 4,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 4,
+      "vertex": 5,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 4,
+      "vertex": 6,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 4,
+      "vertex": 7,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 4,
+      "vertex": 8,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 4,
+      "vertex": 9,
+      "polygon": 54,
+      "twiceAreaFloor": "266463576470965725"
+    },
+    {
+      "neighbor": 4,
+      "vertex": 10,
+      "polygon": 57,
+      "twiceAreaFloor": "250122562724770072"
+    },
+    {
+      "neighbor": 4,
+      "vertex": 11,
+      "polygon": 55,
+      "twiceAreaFloor": "250122371115200189"
+    },
+    {
+      "neighbor": 4,
+      "vertex": 12,
+      "polygon": 53,
+      "twiceAreaFloor": "250121821436031568"
+    },
+    {
+      "neighbor": 4,
+      "vertex": 13,
+      "polygon": 53,
+      "twiceAreaFloor": "250121668188788584"
+    },
+    {
+      "neighbor": 4,
+      "vertex": 14,
+      "polygon": 50,
+      "twiceAreaFloor": "266462621056543191"
+    },
+    {
+      "neighbor": 4,
+      "vertex": 15,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 4,
+      "vertex": 16,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 4,
+      "vertex": 17,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 5,
+      "vertex": 0,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 5,
+      "vertex": 1,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 5,
+      "vertex": 2,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 5,
+      "vertex": 3,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 5,
+      "vertex": 4,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 5,
+      "vertex": 5,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 5,
+      "vertex": 6,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 5,
+      "vertex": 7,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 5,
+      "vertex": 8,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 5,
+      "vertex": 9,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 5,
+      "vertex": 10,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 5,
+      "vertex": 11,
+      "polygon": 18,
+      "twiceAreaFloor": "283602886406040000"
+    },
+    {
+      "neighbor": 5,
+      "vertex": 12,
+      "polygon": 50,
+      "twiceAreaFloor": "266462621056543191"
+    },
+    {
+      "neighbor": 5,
+      "vertex": 13,
+      "polygon": 53,
+      "twiceAreaFloor": "250121668188788584"
+    },
+    {
+      "neighbor": 5,
+      "vertex": 14,
+      "polygon": 53,
+      "twiceAreaFloor": "250121821436031568"
+    },
+    {
+      "neighbor": 5,
+      "vertex": 15,
+      "polygon": 55,
+      "twiceAreaFloor": "250122371115200189"
+    },
+    {
+      "neighbor": 5,
+      "vertex": 16,
+      "polygon": 57,
+      "twiceAreaFloor": "250122562724770072"
+    },
+    {
+      "neighbor": 5,
+      "vertex": 17,
+      "polygon": 54,
+      "twiceAreaFloor": "266463576470965725"
+    }
+  ],
+  "minTwiceAxialFloor": "250121668188788584",
+  "areaLower": [
+    "433223437376865959503820771300168",
+    "2000000000000000000000000000000000"
+  ],
+  "logInterval": [
+    "693147180559945309417232121458176568075437660",
+    "693147180559945309417232121458176568075500344",
+    "1000000000000000000000000000000000000000000000"
+  ],
+  "strict": true,
+  "negativeControl": true
+}

@@ -1,0 +1,21 @@
+{
+  "id": "gilbert-disk-model-critical-density",
+  "title": "Critical density of the Gilbert disk model (continuum percolation in the plane)",
+  "statement": "Let $X_\\lambda$ be a Poisson point process of intensity $\\lambda$ in $\\mathbb R^2$ and join two points when their distance is at most 1 (equivalently, place disks of radius $1/2$ at the points and join overlapping disks). Let $\\theta(\\lambda)$ be the probability that the origin, added to $X_\\lambda$, lies in an infinite component; $\\theta$ is nondecreasing in $\\lambda$. The critical density is\n$$\\lambda_c=\\inf\\{\\lambda\\gt0:\\ \\theta(\\lambda)\\gt0\\},$$\nand $\\pi\\lambda_c$ is the critical mean degree. This is the standard model of continuum percolation (Gilbert 1961), used for wireless networks, composite conductors and overlapping-particle media; $\\pi\\lambda_c/4$ is the critical area fraction $\\eta_c$ of the disks.\n\n**Question.** Determine $\\lambda_c$. The checkable form is a rigorous enclosure with rational endpoints; progress means a lower end above $0.7698$ or an upper end below $3.372$.",
+  "why_open": "Numerical value (not a bound): $\\eta_c=1.12808737(6)$ (Mertens and Moore, arXiv 1209.4936), i.e. $\\lambda_c=4\\eta_c/\\pi\\approx1.43632$ and critical mean degree about $4.5123$. Balister, Bollobás and Walters (Random Structures Algorithms 26, 2005) reduce the problem to a finite one and, with Monte Carlo evaluation, show that the critical mean degree lies in $[4.508,4.515]$ with 99.99% confidence; this is a statistical statement, not a proof. Fully rigorous analytic bounds are much weaker: Kong and Yeh (arXiv math/0610751, v3 April 2007, connection radius 1 as here) prove $\\lambda_c\\ge0.7698$ ($=4/(3\\sqrt3)$), and quote the earlier analytic bounds $0.696\\lt\\lambda_c\\lt3.372$ from earlier work (their refs. [6, 7]); an intermediate version (v2) claimed $0.833$, but the final version reverts to $0.7698$, so $0.833$ is not used. We found no later rigorous improvement of either end in the arXiv listings or the literature searched (2007-2026). The Balister-Bollobás-Walters reduction shows that a rigorous bound would follow from a certified (non-random) bound on a finite-box crossing probability, which is the natural target for a certified computation; the integrals over Poisson configurations are what makes it hard.",
+  "references": [
+    "https://arxiv.org/abs/math/0610751",
+    "https://digitalcommons.memphis.edu/facpubs/4433",
+    "https://arxiv.org/abs/1209.4936",
+    "https://www.cambridge.org/core/books/percolation/continuum-percolation/0F75E22A649978DE4DEBC6245F20348C"
+  ],
+  "fields": [
+    "Statistical Mechanics",
+    "Mathematical Physics",
+    "Soft Matter & Biophysics"
+  ],
+  "verify": "certified",
+  "verify_note": "run.py prints [a, b] in exact rationals; every probability in the finite criterion must be bounded rigorously (e.g. by coupling with a discretised lattice model whose crossing probabilities are computed exactly or by interval arithmetic), never estimated by sampling. README.md proves the finite criterion. Progress: a above 0.7698 or b below 3.372; reaching the Monte Carlo window rigorously would be a major result.",
+  "quantity": "$\\lambda_c$, the critical intensity of the planar Poisson random geometric graph with connection distance 1, as defined in the statement; dimensionless (points per unit area with unit connection distance). Output a closed interval with rational endpoints that provably contains it; one-sided claims may use $0.7698$ below (Kong and Yeh) or $3.372$ above.",
+  "proposer": "GuillaumeBAUD-coder"
+}
