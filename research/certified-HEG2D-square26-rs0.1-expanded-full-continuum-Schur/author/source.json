@@ -1,0 +1,154 @@
+{
+  "originalCorrected": "fa16c72b5018cb91c5f1887d6d6491cc9e8d9e91",
+  "originalSource": "ed03c9f2cd39bed15b88e1bf50d2b0d7b79d9c98",
+  "official": [
+    {
+      "path": "data/HEG2D/square_26_P_13_13_0.1.json",
+      "pin": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+      "live": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 0.1,
+        "twist": "Gamma"
+      },
+      "N": 26,
+      "bc": "P",
+      "lattice": "square",
+      "rows": [
+        {
+          "E": 1191.32,
+          "sigma": 0.26,
+          "method": "ph-AFQMC",
+          "dof": 26
+        },
+        {
+          "E": 1191.06,
+          "sigma": 0.26,
+          "method": "FN-DMC",
+          "dof": 26
+        }
+      ]
+    },
+    {
+      "path": "data/HEG2D/square_26_P_13_13_0.5.json",
+      "pin": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+      "live": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 0.5,
+        "twist": "Gamma"
+      },
+      "N": 26,
+      "bc": "P",
+      "lattice": "square",
+      "rows": [
+        {
+          "E": 19.136,
+          "sigma": 0.0052,
+          "method": "ph-AFQMC",
+          "dof": 26
+        },
+        {
+          "E": 19.0476,
+          "sigma": 0.0208,
+          "method": "FN-DMC",
+          "dof": 26
+        }
+      ]
+    },
+    {
+      "path": "data/HEG2D/square_26_P_13_13_1.json",
+      "pin": "df2c31e05d4915ee3729e5b9c10d43edb33ce3a0",
+      "live": "df2c31e05d4915ee3729e5b9c10d43edb33ce3a0",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 1,
+        "twist": "Gamma"
+      },
+      "N": 26,
+      "bc": "P",
+      "lattice": "square",
+      "rows": [
+        {
+          "E": -4.81,
+          "sigma": 0.013,
+          "method": "VMC",
+          "dof": 26
+        },
+        {
+          "E": -5.0986,
+          "sigma": 0.0026,
+          "method": "FN-DMC",
+          "dof": 26
+        },
+        {
+          "E": -4.9946,
+          "sigma": 0.0026,
+          "method": "ph-AFQMC",
+          "dof": 26
+        },
+        {
+          "E": -4.8022,
+          "sigma": 0.0052,
+          "method": "VMC",
+          "dof": 26
+        },
+        {
+          "E": -4.797,
+          "sigma": 0.0065,
+          "method": "VMC",
+          "dof": 26
+        },
+        {
+          "E": -4.9959,
+          "sigma": 0.0065,
+          "method": "VMC",
+          "dof": 26
+        },
+        {
+          "E": -5.044,
+          "sigma": 0.0169,
+          "method": "VMC",
+          "dof": 26
+        },
+        {
+          "E": -5.083,
+          "sigma": 0.0156,
+          "method": "VMC",
+          "dof": 26
+        },
+        {
+          "E": -5.09793492,
+          "sigma": 0.000299,
+          "method": "VMC",
+          "dof": 26
+        }
+      ]
+    },
+    {
+      "path": "data/HEG2D/square_26_P_13_13_2.json",
+      "absent": true
+    }
+  ],
+  "prior": {
+    "lowerCSV": "ea0cc732452dfc2a89fd678cf24783774af77c51",
+    "lower": [
+      "HEG2D/square_18_P_9_9_0.5,138487/1000000,1246383/500000,0.138487,2.492766,18,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2012,4,156b9febfb10d80baef8904d17cbb4672d26fb9c,https://github.com/jjoshua2/open-problems/blob/2d2c4fba98bfe7093618d55850437594a0ffef14/CERTIFIED_LOWER_BOUNDS.md#L2012",
+      "HEG2D/square_18_P_9_9_2,-183839/500000,-1654551/250000,-0.367678,-6.618204,18,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2014,4,156b9febfb10d80baef8904d17cbb4672d26fb9c,https://github.com/jjoshua2/open-problems/blob/2d2c4fba98bfe7093618d55850437594a0ffef14/CERTIFIED_LOWER_BOUNDS.md#L2014",
+      "HEG2D/square_26_P_13_13_0.1,43512303/1000000,565659939/500000,43.512303,1131.319878,26,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2015,4,156b9febfb10d80baef8904d17cbb4672d26fb9c,https://github.com/jjoshua2/open-problems/blob/2d2c4fba98bfe7093618d55850437594a0ffef14/CERTIFIED_LOWER_BOUNDS.md#L2015",
+      "HEG2D/square_26_P_13_13_0.5,1043/3125,27118/3125,0.33376,8.67776,26,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2016,4,156b9febfb10d80baef8904d17cbb4672d26fb9c,https://github.com/jjoshua2/open-problems/blob/2d2c4fba98bfe7093618d55850437594a0ffef14/CERTIFIED_LOWER_BOUNDS.md#L2016",
+      "HEG2D/square_26_P_13_13_1,-204639/500000,-2660307/250000,-0.409278,-10.641228,26,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2042,4,156b9febfb10d80baef8904d17cbb4672d26fb9c,https://github.com/jjoshua2/open-problems/blob/2d2c4fba98bfe7093618d55850437594a0ffef14/CERTIFIED_LOWER_BOUNDS.md#L2042"
+    ],
+    "upper": {
+      "sha": "04f1bcf5fa1d6c8ef5ecc4fd57cd048e4b0c9315",
+      "rows": [
+        "| HEG2D/square_18_P_9_9_0.5 historical | 507557718481/1000000000000 = .507557718481 Ha/e | 9.136038932658 Ha (×18) | Explicit integer continuum Rayleigh state, 12001 old CID +256 residual-selected triples/quads; old exact same-trial lower .507763960053, strict gain ≥.000206241572 Ha/e. Independent tighter split .507557718348 upper separately reproduced. Fixed 9+9, zero momentum. | ph-AFQMC .5007±.0002 Ha/e; FN-DMC .5012±.0002, lower nominal; no record. | [Independent full literal CAR/Ewald proof](research/certified-heg2d-cid-residual-triples-quads/INDEPENDENT_AUDIT.md) |",
+        "| HEG2D/square_18_P_9_9_0.5 | 507550624323/1000000000000 = .507550624323 Ha/e | 9.135911237814 Ha (×18) | Explicit integer continuum Rayleigh; 12001 old CID +268 fully orbit-completed determinant support in26 signed directions, contracted dimension27 (previous257); fixed9+9, zero momentum. Old component not symmetry-restored. Strict gain ≥0.000007093891 Ha/e over prior independently certified residual same-state lower. No restricted minimum claim. | ph-AFQMC .5007±.0002 Ha/e; FN-DMC .5012±.0002, lower nominal; no record. | [Independent full orbit/CAR/Ewald audit](research/certified-heg-orbit-compressed-cid/INDEPENDENT_AUDIT.md) |"
+      ]
+    }
+  },
+  "Ewald": "65130eb4df234ff436ee130f9de4fcf60a24be66"
+}

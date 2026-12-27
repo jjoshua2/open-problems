@@ -8008,3 +8008,11 @@ Actual square18 Γ periodic fixed9+9 rs=.1, neutral planar 1/r. Same fractional 
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | HEG2D/square_18_P_9_9_0.1 | 24043/600 Ha/e | 72129/100 | HEG2D-CLOSED-SHELL-DILATED-SCHUR | ready; independently exact audited full continuum H1 form |
+
+## Planar N26 rs.1 expanded complete K57 full continuum Schur lower
+
+Actual square26 Γ periodic fixed13+13 full continuum planar 1/r, expanded complete P K≤57 with65 determinants/29 momenta (one K56,64 singles), Q≥58 all other sectors. Same exact noncircular rs=.5 donor8.67776 yields affine floor aK+b, a=19.332877868244,b=43.3888, global Qfloor1164.695716358152. Independent all35 representative rows, literal signed CAR and positive cross Gram finite/infinite, dynamic325 occupied pairs in BOTH explicit and integral tails; scalar predecessor mandatory153→325 erratum retained. H1 weighted form, no HP L2, no physical cutoff or P0 ground assumption. Exact L1163.51 total=116351/2600 Ha/e, gain18.15 total/.698076923077/e vs corrected scalar1145.36; selected P0 margin+.114353180116, next1163.52 fails scoped−.102762520485, 1164.69 P0 fail despite positive Q, 1164.70 Q gate fail. Unchanged HF U1195.507502998409; nominal FN-DMC1191.06±.26 remains27.55 total above L, not MC agreement. No actual phase/TDL/exact ground or nominal record. [Independent FULL PASS](research/certified-HEG2D-square26-rs0.1-expanded-full-continuum-Schur/independent/README.md). Same 1655 active, 5594 histories.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_26_P_13_13_0.1 | 116351/2600 Ha/e | 116351/100 | HEG2D-EXPANDED-DILATED-SCHUR | ready; original complete K57 continuum lower, independently exact full cross-Gram and H1 tail audited |
