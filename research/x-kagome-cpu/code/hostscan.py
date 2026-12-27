@@ -1,0 +1,16 @@
+import sys, time, json, numpy as np, pair, second
+L=int(sys.argv[1])
+t0=time.time()
+c=pair.dirac(L,L)
+x=np.load(f'start{L}.npy')
+C=len(x)
+x,o,a,xs=c.run(x,pair.HOST,21,20,40,2,0,mode=0)
+m=float(o[...,0].mean()); q=1.5*float(np.median(o[...,1]))
+print('host', pair.mean_se(o[...,0]/c.N), 'm', m, 'q', q, time.time()-t0, flush=True)
+X=xs.reshape(-1,c.N)
+nr=second.near(c,-1)
+sub=X[::max(1,len(X)//240)]
+T=second.table2(c,nr,sub)
+w=float(np.median(T[:,-1,2])); k=4*float(np.median(np.abs(T[:,-1,2]-w)))
+print('tables', sub.shape, 'w', w, 'k', k, time.time()-t0, flush=True)
+json.dump(dict(m=m,q=q,w=w,k=k), open(f'scan{L}.json','w'), indent=1)
