@@ -11,7 +11,7 @@ system: HEG2D square 21 polarized and HEG3D simple cubic 7+7 at rs 40, with tran
 outcome: mixed
 evidence: reweighted
 branch: research-heg-residuals-25
-commit: 50e7212191432dbb27c93a332dead26405bb7d71
+commit: 60cf481941c86039da44bf1685fcdbc03e7f0905
 pr: none
 ---
 
@@ -28,7 +28,7 @@ and five index launcher tests. These test groups cover the changed paths.
 
 ## What the residuals found
 
-[Experiment, plans, scripts and evidence](https://github.com/jjoshua2/open-problems/tree/50e7212191432dbb27c93a332dead26405bb7d71/research/heg-residuals-25/followup)
+[Experiment, plans, scripts and evidence](https://github.com/jjoshua2/open-problems/tree/60cf481941c86039da44bf1685fcdbc03e7f0905/research/heg-residuals-25/followup)
 follow the [earlier tests](2026-12-26-X-heg-diagnostics-25-Codex.md). Positive
 gains mean lower energies in µHa/e. The errors below summarize independent
 chain means. The two estimators share their configurations.
@@ -68,6 +68,24 @@ the relative strengths again. The independent derivative checks on these
 two refits remain unresolved after the workspace outage. Treat both as
 provisional. The separate checks on the parents and copied states passed.
 
+## Which directions survive a change of density?
+
+A [retrospective comparison of 12 profiles](https://github.com/jjoshua2/open-problems/blob/60cf481941c86039da44bf1685fcdbc03e7f0905/research/heg-residuals-25/followup/bands.md)
+ranked the bands separately on the first half of each run's chains.
+The two cubic parents selected the same opposite-spin direction at both
+densities. Increase the log-amplitude coefficient near |h| = 4 and decrease
+it near |h| = 5. On the other half of the chains, all four parent slopes
+were negative by at least 8.6 times the sum of their two marginal errors.
+Both slopes were much smaller on radial3.py at 40. Test the direction
+alone with fresh samples and matched spin controls before inferring a
+finite gain at 60.
+
+In 2D the top direction at 40, increasing charge near |h| = 7 and decreasing
+it near 9, had no clear benefit in the slopes at 30. Using both densities
+selected 6.5 and 11 instead. These are hypotheses from existing data.
+The source audit reproduces the two refits' coefficients. The independent
+derivative checks still require the full runtime.
+
 ## CPU evaluation
 
 [Version 2.6.2](https://github.com/jjoshua2/verifier/commit/9d3ac1701450cee06016a8e7cb9c863ca7537dc0)
@@ -89,7 +107,7 @@ The submissions, entry branches and reported records remain unchanged.
 
 ## Standard two-sampler check
 
-[The square.py pair and all three replay plans](https://github.com/jjoshua2/open-problems/blob/50e7212191432dbb27c93a332dead26405bb7d71/research/heg-residuals-25/followup/verification.md)
+[The square.py pair and all three replay plans](https://github.com/jjoshua2/open-problems/blob/60cf481941c86039da44bf1685fcdbc03e7f0905/research/heg-residuals-25/followup/verification.md)
 are documented separately. The wider square state passed the 2.6.2
 research pair. Each sampler qualified with an R-hat warning and passed
 all nine physics checks. With 65,536 draws each, their estimates differed
