@@ -1,0 +1,11 @@
+{
+  "kind": "HH O8 exact low-temperature singlet population projector split",
+  "preregister": "f7e1ad78e6fcdb26b8e819d3222dce3ffe170657",
+  "code": "0471d7db6a2527bfffa186e496318e092efd9b3c",
+  "q": "4148ec3fcdbfb08c4a12bd692bd79623d0d7552f",
+  "rows": "23d13a38e49ca59b57a9c033774672cf577725b1",
+  "note": "e1d78a4b4dac14e719e2173c53517998fad32de4",
+  "source": "e42abdcb54ce5d181de605346083d15165b73c1d",
+  "spinPeer": "8f25d73f3956f81191980ea29fd8712628d18441",
+  "priorThermal": "179d508efd6d1a50ac4855d99e2e908792fd73c8"
+}

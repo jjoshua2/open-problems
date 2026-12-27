@@ -1,0 +1,8 @@
+{
+  "actual": "J1J2/square_16_P_0.25",
+  "priorPhysical": "9e629d16c1bc262f2d64bacedff3ce5b1563408d",
+  "method": "full M0 36 blocks, ground central split if warranted, pure spin projection candidate per S0 or S1 only, fixed F64/F256 reserve .004; one rank0 L0 cut selected from exact projected trial (prior .8 repair); all same q weighted bound",
+  "gate": "prove unique G and first full spin/orbit identity with intervals≤.03 J each, first and third strict separation≥.005 J, else competitor separation≥.02 or scoped nonwin",
+  "cutRule": "L0=floor1000(projected E0−.01),L1=floor1000(projected E1−.01),C2=ceil1000(projected E1+.01); require U0<L1 and next external Ritz−C2≥.005, no scan/precision growth",
+  "source": "d6af44077920bd1be191b65eacc8102465d30916"
+}

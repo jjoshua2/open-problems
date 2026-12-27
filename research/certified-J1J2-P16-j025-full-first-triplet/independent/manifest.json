@@ -1,0 +1,25 @@
+{
+  "author": "c5d81afdc76cbaae7b406f98f2f182a6451fdb75",
+  "alternate.js": "9921a7c4bf443abf97423a693b057b8868faab94",
+  "trial": "bab157baaac08a5a603ca62b50ea1de7a0b9158f",
+  "rows": [
+    "19ddf53ab4e8ca5df5369b207c2110dd970673c1",
+    "0308a7ae28165b95fb03517dea733271efc2a7f6",
+    "a5e7ea90d502e8e0cdbc997a2eeb7af6e8a4a01c",
+    "fcb7ca129268e8380a71eaca661a453c3904e89c",
+    "4247915bf4e44176fc52eca4dca4968a31f8ac1f",
+    "ec06a5a8698e965f08a9e0c10d842f80b6b55648",
+    "bb5e73dcbc4f93c714314ae5a7ca8df4fa631e48",
+    "e50015f55b080fa6ce04d1a2b33c4b373cf6b1e5"
+  ],
+  "count": {
+    "entries": 1110210,
+    "weighted": 27,
+    "direct": 12
+  },
+  "census.json": "3948dc78842b1ce117cbc4024e1a11ca7aed34ba",
+  "physical.json": "6c33a67002a3d2b26ced0c9eaac02dffc24ed251",
+  "source.json": "03ed5890edfb31131990603ce24e17e13fd17c66",
+  "registry-check.json": "40cc4adccf3b7caae4729e8c38584db846bc85f4",
+  "INDEPENDENT.md": "c41d04d227deb20a14d439ec8eadfa6988142f41"
+}

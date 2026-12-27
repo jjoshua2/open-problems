@@ -8432,3 +8432,11 @@ Actual J1J2/square_16_P_0.8 periodic4×4, raw Pauli total4×physical J. Full M0 
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | J1J2/square_16_P_0.8 | -5023/8000 J/site | -5023/125 | J1J2-P16-A1-B1-FULL-RANK | ready; strict independently verified full finite symmetry rank lower |
+
+## Actual J1J2 P16 j=.25 complete first triplet and ground lower (December 27)
+
+Actual J1J2/square_16_P_0.25, periodic4×4 and physical S·S convention. Full M0 12870,36 blocks, A/B split and T triplet block133, full exact39 positivity checks/1110210 triangle entries (27 weighted/12 direct), independent literal eigenstate spin projection and all16 momentum symmetry census. Ground L−9.626 J physical total=−4813/8000/site, raw Pauli total−4813/125; exact upper−9.615272027316, nominal ED within displayed rounding not record. Unique S0 A1 k0 ground and first spatially simple S1 A1 k=(π,π), exactly one M0/two ladder components physical dim3; full gap [.616272027316,.637110957116] J, next distinct≥.010889042884. No phase/TDL. New literal lower after checked absence. [Independent FULL PASS](research/certified-J1J2-P16-j025-full-first-triplet/independent/INDEPENDENT.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| J1J2/square_16_P_0.25 | -4813/8000 J/site | -4813/125 | J1J2-P16-A1-TRIPLET-FULL-RANK | ready; strict independently verified full finite symmetry rank lower |

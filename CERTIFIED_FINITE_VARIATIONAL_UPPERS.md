@@ -1354,3 +1354,11 @@ Actual Atom/Mg_q0_s0_none fixed6+6 all-electron. Exact prior U−199.66150046633
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Mg_q0_s0_none | −199.693467112172 Ha | −199.693467112172 | Exact pure S0 tiered CI, projected tight d shell |
+
+## Actual J1J2 P16 j=.25 exact pure singlet trial (December 27)
+
+Exact normalized physical U−9.615272027316 J total, raw Pauli−38.461088109264 (nominal ED within shown rounding). Independent true S0 projection and exact symmetry; ground label from full rank proof. [Independent FULL PASS](research/certified-J1J2-P16-j025-full-first-triplet/independent/INDEPENDENT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| J1J2/square_16_P_0.25 | -9615272027316/16000000000000 J/site | -38461088109264/1000000000000 | Exact finite pure S0 A1 Rayleigh trial |

@@ -318,3 +318,11 @@ Next live heldouts: N42 M1 streamed full continuum (strict membership of child p
 ## Mg tight d extension shows diminishing accuracy-first returns (December 27)
 
 [Independent FULL PASS](research/certified-Mg-extra-projected-d-shell-accuracy/independent/README.md): equal5660 tier supports tight d7.0 vs diffuse1.2 improve .031966645833/.004316515834, only tight fallback passes; nominal remaining deficit .360122887828. Together with prior s .1700116 and p .0817030, tested successive tight increments shrink while remaining far from nominal uncertainties. The next higher-value test should seek missing core/valence configuration correlations rather than assume repeated orbital shell enlargement closes the gap. No universal exponent law, actual occupancy, spin or phase claim.
+
+## Lower-frustration J1J2 .25 heldout first triplet versus higher-coupling singlets (December 27)
+
+[Independent FULL PASS](research/certified-J1J2-P16-j025-full-first-triplet/independent/INDEPENDENT.md): fixed F64/F256 full39 blocks, unique S0 A1 ground, first spatially simple S1 A1 ππ triplet (physical3), gap [.616272027316,.637110957116] J. At .55/.65/.8 first singlet, so discrete finite identities differ; no crossing location or phase claim without rigorous path. New exact literal lower−4813/8000 per site.
+
+## O8 HH projector-split thermal bound reuses energy and spin certificates (December 27)
+
+[Independent FULL PASS](research/certified-HH-O8-thermal-projector-singlet-threshold/independent/README.md): exact D0/D≥1 split under relative displacement, ordered max with prior spin pole at *eigenvalue* level then sum trace upper (do not use operator max), min of separate trace bounds. Fixed M0 thermal singlet≥99% through .0051 vs .0042, odds gain14.741× at .004; next sufficient expression nonwins. Scalar coordinate-mask positive heat kernel and open connected hopping separately prove unique full fixed-N singlet, even positive onsite U (not matrix-cone transfer). No full gap/thermal pure-state population or Tc inference. Useful reuse of exact spin poles beyond T=0.
