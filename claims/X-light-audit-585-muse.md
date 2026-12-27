@@ -2,7 +2,7 @@
 item: X-light-audit-585-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: open
+status: done
 claimed: 2026-12-27T06:55Z
 branch: research-index (metadata audit only; no entry branch)
 ---
@@ -14,3 +14,5 @@ branch: research-index (metadata audit only; no entry branch)
 **Outcome words (use exactly):** `inconclusive` = measured but inside error bars / below gate; `unresolved` = not measured yet or blocked (no usable number); `failed` = resolved negative.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. Sibling #586 was light-audited separately; this claim is only #585 and avoids duplicating that work.
+
+**Outcome:** unresolved (standard-pair evidence not measured); log/2026-12-27-X-light-audit-585-muse.md. Tagged Muse / Muse Spark 1.3.
