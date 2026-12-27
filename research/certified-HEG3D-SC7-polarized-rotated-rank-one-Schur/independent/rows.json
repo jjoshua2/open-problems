@@ -1,0 +1,208 @@
+{
+  "support": {
+    "directions": 68,
+    "states": 1993,
+    "retained": 37
+  },
+  "rows": [
+    {
+      "r": 1,
+      "R": 5,
+      "finite": 418614,
+      "children": 342190,
+      "groups": 639,
+      "pairs": 777,
+      "peak": 652,
+      "small": 6472,
+      "k": "2075894643010930",
+      "ku": "2075894643010931",
+      "v": "103225717647649",
+      "vu": "103225717647650",
+      "self": "-3220406542268545",
+      "su": "-3220406541133518",
+      "a": "1868305178709837",
+      "b": "-4411750000000000",
+      "Et": "7820000000000000",
+      "D0": "-1021918927740978",
+      "D7": "907465000861208",
+      "D8": "2714691429678696",
+      "res": "4468737483595481572328340223446423",
+      "loss": "3349453284564",
+      "tail": "352346693451439959961709230238280",
+      "Hlo": "785161559587706819588215044701198328",
+      "Hhi": "785161559700860803302527976948189360",
+      "N": "99690186570022937160",
+      "gamma": "996577130290919",
+      "margin": "746657812083751833332676697544268",
+      "normalized": 0.007489782472814364
+    },
+    {
+      "r": 2,
+      "R": 5,
+      "finite": 418614,
+      "children": 342190,
+      "groups": 639,
+      "pairs": 777,
+      "peak": 652,
+      "small": 6472,
+      "k": "518973660752732",
+      "ku": "518973660752733",
+      "v": "51612858823824",
+      "vu": "51612858823825",
+      "self": "-1610203271134273",
+      "su": "-1610203270566759",
+      "a": "415178928602185",
+      "b": "-2205875000000000",
+      "Et": "720000000000000",
+      "D0": "-434801428386890",
+      "D7": "10916875161473",
+      "D8": "395556428817480",
+      "res": "5503893121675084580186989580322948",
+      "loss": "75338072117184",
+      "tail": "443887282790792587694703893992935",
+      "Hlo": "79818801541587604306446431142552278",
+      "Hhi": "79818801597732960561873903593509623",
+      "N": "98926627076200951813",
+      "gamma": "967242898631533",
+      "margin": "2442419323252248790948490481759916",
+      "normalized": 0.024689200424986773
+    },
+    {
+      "r": 1,
+      "R": 7,
+      "finite": 1128720,
+      "children": 925948,
+      "groups": 639,
+      "pairs": 777,
+      "peak": 1674,
+      "small": 6472,
+      "k": "2075894643010930",
+      "ku": "2075894643010931",
+      "v": "103225717647649",
+      "vu": "103225717647650",
+      "self": "-3220406542268545",
+      "su": "-3220406541133518",
+      "a": "1868305178709837",
+      "b": "-4411750000000000",
+      "Et": "7830000000000000",
+      "D0": "-1031918927740978",
+      "D7": "897465000861208",
+      "D8": "2704691429678696",
+      "res": "4476233837630019640920618584528502",
+      "loss": "3361837149312",
+      "tail": "49769566732168121868809040656301",
+      "Hlo": "785161559587706819588215044701198328",
+      "Hhi": "785161559700860803302527976948189360",
+      "N": "99690186570022937160",
+      "gamma": "996530856613642",
+      "margin": "45639325414135462243194650783328",
+      "normalized": 0.000457811616011754
+    },
+    {
+      "r": 2,
+      "R": 7,
+      "finite": 1128720,
+      "children": 925948,
+      "groups": 639,
+      "pairs": 777,
+      "peak": 1674,
+      "small": 6472,
+      "k": "518973660752732",
+      "ku": "518973660752733",
+      "v": "51612858823824",
+      "vu": "51612858823825",
+      "self": "-1610203271134273",
+      "su": "-1610203270566759",
+      "a": "415178928602185",
+      "b": "-2205875000000000",
+      "Et": "730000000000000",
+      "D0": "-444801428386890",
+      "D7": "916875161473",
+      "D8": "385556428817480",
+      "res": "5542439801866217415725307814154724",
+      "loss": "77292081089292",
+      "tail": "62533813742785824143631186076959",
+      "Hlo": "79818801541587604306446431142552278",
+      "Hhi": "79818801597732960561873903593509623",
+      "N": "98926627076200951813",
+      "gamma": "965620371928487",
+      "margin": "1797832535163824598657758815491500",
+      "normalized": 0.018173393638287034
+    }
+  ],
+  "exactAllFieldsMatch": true,
+  "sources": {
+    "fresh": [
+      {
+        "rs": 1,
+        "ref": "main",
+        "sha": "0af3a90d457381eec694cb4f99f8217d96bcd5f7",
+        "match": true
+      },
+      {
+        "rs": 1,
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "0af3a90d457381eec694cb4f99f8217d96bcd5f7",
+        "match": true
+      },
+      {
+        "rs": 2,
+        "ref": "main",
+        "sha": "babd564ed9693fb056c719834bd6912af5836128",
+        "match": true
+      },
+      {
+        "rs": 2,
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "babd564ed9693fb056c719834bd6912af5836128",
+        "match": true
+      },
+      {
+        "rs": 5,
+        "ref": "main",
+        "sha": "7281610e9f0168998426801a48de50049e4de4f5",
+        "match": true
+      },
+      {
+        "rs": 5,
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "7281610e9f0168998426801a48de50049e4de4f5",
+        "match": true
+      },
+      {
+        "rs": 10,
+        "ref": "main",
+        "sha": "69bda748296291f7f710169c38b860875aa3b747",
+        "match": true
+      },
+      {
+        "rs": 10,
+        "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "sha": "69bda748296291f7f710169c38b860875aa3b747",
+        "match": true
+      }
+    ],
+    "registry": [
+      {
+        "path": "BEST_CERTIFIED_LOWER_BOUNDS.csv",
+        "sha": "50f8bd7ae37d5c8f532a91e4ec5197d7b3d8d93c",
+        "lines": [
+          "HEG3D/sc_7_P_7_0_1,779/700,779/100,1.112857142857,7.79,7,HEG3D-SC7-POLARIZED-SCALAR-DENSITY-SCHUR,\"ready; fixed 7+0 full continuum polarized lower, independent exact signed CAR and dynamic21 tail\",Actual SC7 rs1/2 fixed polarized scalar full continuum density Schur lower,8204,6,65217c3ab85653513550d43924559524263eb07b,https://github.com/jjoshua2/open-problems/blob/27c62ddd5e616345359cd54641b8f3ede7463dbd/CERTIFIED_LOWER_BOUNDS.md#L8204",
+          "HEG3D/sc_7_P_7_0_10,-2521/40000,-17647/40000,-0.063025,-0.441175,7,HEG3D-SIGNED-COMPACT-CAR,\"ready, original rigorous finite lower floor; independent replay\",Signed compact Coulomb defect finite HEG transfer (2026-12-25 UTC),5600,5,65217c3ab85653513550d43924559524263eb07b,https://github.com/jjoshua2/open-problems/blob/27c62ddd5e616345359cd54641b8f3ede7463dbd/CERTIFIED_LOWER_BOUNDS.md#L5600",
+          "HEG3D/sc_7_P_7_0_2,67/700,67/100,0.095714285714,0.67,7,HEG3D-SC7-POLARIZED-SCALAR-DENSITY-SCHUR,\"ready; fixed 7+0 full continuum polarized lower, independent exact signed CAR and dynamic21 tail\",Actual SC7 rs1/2 fixed polarized scalar full continuum density Schur lower,8205,5,65217c3ab85653513550d43924559524263eb07b,https://github.com/jjoshua2/open-problems/blob/27c62ddd5e616345359cd54641b8f3ede7463dbd/CERTIFIED_LOWER_BOUNDS.md#L8205",
+          "HEG3D/sc_7_P_7_0_5,-82787/1000000,-579509/1000000,-0.082787,-0.579509,7,HEG3D-SC-OPT-CHARGE,ready; exact optimized positive mixture,Dec 24: direct finite-cell optimization of radial charge weights,1802,3,65217c3ab85653513550d43924559524263eb07b,https://github.com/jjoshua2/open-problems/blob/27c62ddd5e616345359cd54641b8f3ede7463dbd/CERTIFIED_LOWER_BOUNDS.md#L1802"
+        ]
+      },
+      {
+        "path": "CERTIFIED_FINITE_VARIATIONAL_UPPERS.md",
+        "sha": "ca0394c14ed2c9a3a4052b0a1142a51d24e4f73b",
+        "lines": [
+          "| HEG3D/sc_7_P_7_0_1 historical | 8753433997/7812500000 Ha/e (outward) | 61274037979/7812500000 Ha total (outward) | Explicit polarized SC7 P Gamma zero-momentum C14 CID plus 64 selected cubic-reference-character triple orbits, exact integer q and signed pair contractions; same rs1-selected support, separate coefficient retune at rs1. First dedicated exact finite U, strict vs independently evaluated HF 1.131261916704. | Nominal VMC 1.1203575 Ha/e stronger; no record. | [Independent exact audit](research/certified-HEG3D-SC7-CID-triple-density-transfer/independent/INDEPENDENT_AUDIT.md) |",
+          "| HEG3D/sc_7_P_7_0_2 historical | 111039644167/1000000000000 Ha/e (outward) | 777277509169/1000000000000 Ha total (outward) | Explicit polarized SC7 P Gamma zero-momentum C14 CID plus 64 selected cubic-reference-character triple orbits, exact integer q and signed pair contractions; same rs1-selected support, separate coefficient retune at rs2. First dedicated exact finite U, strict vs independently evaluated HF .120796391993. | Nominal VMC .110850 Ha/e stronger; historical numerical cut9 FCI .110958650 also stronger; no record. | [Independent exact audit](research/certified-HEG3D-SC7-CID-triple-density-transfer/independent/INDEPENDENT_AUDIT.md) |",
+          "| HEG3D/sc_7_P_7_0_1 | 1.120389782596 Ha/e | 7.842728478172 Ha total | Explicit 8428 determinant signed polarized rank4 CI continuum Rayleigh | Strict active U gain; same fixed 7+0, material pass, nominal stronger; no record | [Independent FULL PASS](research/certified-HEG3D-SC7-polarized-rank4-orbit-transfer/independent/README.md) |",
+          "| HEG3D/sc_7_P_7_0_2 | .110897821348 Ha/e | .776284749436 Ha total | Explicit same fixed-support 8428 determinant signed polarized rank4 CI continuum Rayleigh | Strict active U gain; heldout rs2 coefficient refit, material pass, nominal stronger; no record | [Independent FULL PASS](research/certified-HEG3D-SC7-polarized-rank4-orbit-transfer/independent/README.md) |"
+        ]
+      }
+    ]
+  }
+}

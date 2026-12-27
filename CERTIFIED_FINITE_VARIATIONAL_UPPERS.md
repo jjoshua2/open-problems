@@ -659,3 +659,9 @@ Same fixed7+0 cubic Γ, unchanged rs1 support selection and heldout rs2 same sup
 |---|---:|---:|---|---|---|
 | HEG3D/sc_7_P_7_0_1 | 1.120389782596 Ha/e | 7.842728478172 Ha total | Explicit 8428 determinant signed polarized rank4 CI continuum Rayleigh | Strict active U gain; same fixed 7+0, material pass, nominal stronger; no record | [Independent FULL PASS](research/certified-HEG3D-SC7-polarized-rank4-orbit-transfer/independent/README.md) |
 | HEG3D/sc_7_P_7_0_2 | .110897821348 Ha/e | .776284749436 Ha total | Explicit same fixed-support 8428 determinant signed polarized rank4 CI continuum Rayleigh | Strict active U gain; heldout rs2 coefficient refit, material pass, nominal stronger; no record | [Independent FULL PASS](research/certified-HEG3D-SC7-polarized-rank4-orbit-transfer/independent/README.md) |
+
+## Actual asymmetric SB-DMFT-MT-AHF9 exact all-Fock bracket, first dedicated upper
+
+| Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
+|---|---:|---:|---|---|---|
+| Impurity/SB-DMFT-MT-AHF_9 | -13889324869492/1000000000000 total | -13.889324869492 total | Explicit positive 44,100-state balanced (4,4) physical Rayleigh, bath-only inverse unitary; all120 other ranks excluded independently | Known ED calibration; first dedicated exact U; full all-Fock bracket, no numerical novelty | [Independent FULL PASS](research/certified-SB-DMFT-MT-AHF9-unrestricted-Fock-charge-doublets/independent/INDEPENDENT_AUDIT.md) |

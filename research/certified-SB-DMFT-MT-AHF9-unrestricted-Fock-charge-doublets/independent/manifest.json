@@ -1,0 +1,11 @@
+{
+  "title": "Independent FULL PASS asymmetric SB-DMFT-MT-AHF_9 all Fock and adjacent charge exact",
+  "author": "e361c9b35d6cd25055f783c88bd73a02223be5a5",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "b8f91c055480c3c07782414e46a24835942c8374",
+    "peer-alternate.js": "5aaa5f93fdd41917dd3456ff435b7f7da27c1f73",
+    "peer-results.json": "1cfbbd320693498d35e0ca641fcf8dfbc58a8b75",
+    "peer-raw-hdf.js": "7afca7701e991afed95121870858abad8397f7fe",
+    "peer-source-receipt.json": "71ea599019b5ba588afa60675e37ae067d86dc82"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "title": "SB-DMFT-MT-AHF_9 exact all Fock and adjacent charge doublets",
+  "files": {
+    "q44_00.json": "bd848111e34461e67395747e71003f074c67904a",
+    "q44_01.json": "dcb6ea584d6c31fe994ab2654901cf85d4fa88cb",
+    "q44_02.json": "6bef05b5d751c226886189cd0ed75750a727fe70",
+    "q44_03.json": "5c65cdb5d6536a0d87c0a89687b8548eac26c240",
+    "q44_04.json": "bce682a3eae1759134f2e736dc068dcabecd625f",
+    "q44_05.json": "a73b4b8b2b3bc8b20b4dc37b828d18ee7edbd4aa",
+    "q44_06.json": "b0f0a6388acc67acc4eb9a7002673bb3e609ff1a",
+    "q44_07.json": "590b4855de33099c25e5d1577109d14d11922db7",
+    "q34_00.json": "ff0191832e0c3f1f5f0eff5731fd40ddc1b5653e",
+    "q34_01.json": "5cd77131854e884f8746f8719820a324fb4ab91f",
+    "q34_02.json": "2bb4375e0970311c75d89a761dfc7ec26ce29c71",
+    "q34_03.json": "c81a69c5a3338edfec8dbca696adb9c9ea43d683",
+    "q34_04.json": "a40af1cf7d07ec47b8cd9571144d23517777fb28",
+    "q45_00.json": "0c92df769b17079442748e0f28dce0eb5e16b06e",
+    "q45_01.json": "91a0258344acf4d92382a07868f26e135806eca9",
+    "q45_02.json": "2085739b72a94c9c3b008e3207227fb470ee226f",
+    "q45_03.json": "54ff7b20d781e14bbec8e46d60eceace39f6e3ca",
+    "q45_04.json": "c33b18e4405285545f649b7a9636ab0e71703382",
+    "q45_05.json": "3e565b5fe846b64b8e2d3e09034cba61cb332932",
+    "q45_06.json": "8773f6cb19c2fc8a6329ddc9348af7216eb4fb02",
+    "q45_07.json": "141fdb5bc6447fdac51b5d838aef1782dd1aefef",
+    "q45_08.json": "912c6dca14c3752f2b15c54e5c3ca78c538b6cea",
+    "source.json": "9f47cd22910e944a250a9ba5880cfb82dc105daf",
+    "verify.js": "878f43088f8f58cb3a37403728b3ec353f21a9fc",
+    "rows.json": "6094fd75f20784d8b815a46f7075b7b86485a477",
+    "README.md": "a167e37dad907fd7f534ff2c61639300cb2c0118"
+  }
+}

@@ -8203,3 +8203,20 @@ Periodic cubic Gamma fixed7↑0↓, donor10 L−.441175, other donors2/5 control
 |---|---:|---:|---|---|
 | HEG3D/sc_7_P_7_0_1 | 779/700 Ha/e | 779/100 | HEG3D-SC7-POLARIZED-SCALAR-DENSITY-SCHUR | ready; fixed 7+0 full continuum polarized lower, independent exact signed CAR and dynamic21 tail |
 | HEG3D/sc_7_P_7_0_2 | 67/700 Ha/e | 67/100 | HEG3D-SC7-POLARIZED-SCALAR-DENSITY-SCHUR | ready; fixed 7+0 full continuum polarized lower, independent exact signed CAR and dynamic21 tail |
+
+## Actual asymmetric SB-DMFT-MT-AHF9 unrestricted finite-Fock exact bracket (known ED calibration)
+
+Official finite 10 modes/spin real binary64 star, U4, e_d−.8163280668802149, no added chemical potential/PH relation. Independent raw HDF all18 bath eps/V and both impurity values, full primitive Gram-Schmidt, 201 shifts×10 eigen brackets and all66 unordered rank floors. Scalar116 competing ordered ranks pass, all4 remaining two mixed pairs and swaps exact positive directed q, 100275 integers/22 chunks, full1168776 literal CAR incidences. Exact global interval [−13.889324869493,−13.889324869492], L+.051745071507 vs old all-Fock−13.941069941, unique N8 S0 and every other rank excluded. Known ED/DMRG fixed4+4 no sigma; first dedicated exact U separately registered, no intrasection first gap/continuum/phase/new record. [Independent FULL PASS](research/certified-SB-DMFT-MT-AHF9-unrestricted-Fock-charge-doublets/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Impurity/SB-DMFT-MT-AHF_9 | -13889324869493/1000000000000 | -13889324869493/1000000000000 | IMPURITY-ASYMMETRIC-ALL-FOCK-EXACT-BRACKET | ED calibration; independently exact global full-Fock lower, all rank exclusion and mixed positive row proofs |
+
+## Actual SC7 rs1/2 fixed polarized rotated rank-one full continuum Schur lower
+
+Same cubic Γ periodic fixed7+0, donor10 L−.441175 for P0 and donor5 L−.579509 all other momenta; unique K6 HF and complement K≥8 at P0, K≥7 otherwise. Frozen37-state K≤8 projection of audited prior CI q at each density, no coefficient optimization; 1+24+12 signed support. Independent directed Machin π, all R5/R7 signed finite contributions418614/1128720, all342190/925948 distinct children, 777 pair-tail bounds (37×21) in639 disjoint high spectator groups, exact triangle-before-squaring within groups and weighted H¹ not H². Selected R7 E7.83/.73 positive normalized margins .000457811616011754/.018173393638287034 and all nonzero D7=.897465000861208/.000916875161473; R5 E7.82/.72 strict too. L7.83/.73 gains .04/.06 total, prior U7.842728478172/.776284749436 unchanged, widths .012728478172/.046284749436; nominal VMC still far, no unrestricted spin/MC agreement/TDL/phase. All four predeclared gates, K10 contingency unrun. [Independent FULL PASS](research/certified-HEG3D-SC7-polarized-rotated-rank-one-Schur/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_7_P_7_0_1 | 783/700 Ha/e | 783/100 | HEG3D-SC7-POLARIZED-ROTATED-RANK1-SCHUR | ready; fixed7+0 independent all-momentum full continuum weighted rotated Schur |
+| HEG3D/sc_7_P_7_0_2 | 73/700 Ha/e | 73/100 | HEG3D-SC7-POLARIZED-ROTATED-RANK1-SCHUR | ready; fixed7+0 independent all-momentum full continuum weighted rotated Schur |
