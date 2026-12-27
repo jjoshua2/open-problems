@@ -1140,3 +1140,12 @@ Actual neutral all-electron Atom/Li_q0_s1_none, exact ECG454 prior U−7.4780018
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Li_q0_s1_none | −7.478013890311 Ha | −7.478013890311 | Exact ECG conventional residual continuation |
+
+## Neutral N exact screened Slater upper and spin-lowering transfer (December 27)
+
+Actual all-electron neutral N Z7, fixed4+3 or5+2. Exact orthogonal radial 1s/2s and distinct real p orbitals,7 electrons, 1s²2s²p_x↑p_y↑p_z↑. Alternate independent exact 1183 rational exponent grid, all norms/direct/exchange and best/top5/control fractions. Pure S3/2 trial, exact spin lowering admissible in Mz1/2, same U−54.159198223353 Ha; prior explicit U−54.02953020, endpoint improves .129668023353 (not nominal record). Listed VMC−54.58890±.00002 and −54.589029 stronger; nonvariational UCCSD(T) not upper. No actual ground spin or energy-band agreement. [Independent FULL PASS](research/certified-N-n3-shell-radius-transfer/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/N_q0_s1_none | −54.159198223353 Ha | −54.159198223353 | Exact screened Slater S3/2 spin-lowered trial |
+| Atom/N_q0_s3_none | −54.159198223353 Ha | −54.159198223353 | Exact screened Slater S3/2 highest-weight trial |

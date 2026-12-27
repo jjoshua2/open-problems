@@ -1,0 +1,92 @@
+{
+  "description": "Independent FULL PASS nitrogen n3 shell radius physical reserve, exact alternate Slater and count/spatial proof",
+  "files": [
+    {
+      "file": "independent/README.md",
+      "sha": "253c03736123ce1d0a985d01f1c67ea591c2c4d9",
+      "chars": 6692
+    },
+    {
+      "file": "independent/verify.js",
+      "sha": "2f61d3441567e29741e35eac9c7483190d26cb36",
+      "chars": 10057
+    },
+    {
+      "file": "independent/receipt.json",
+      "sha": "9cfddb551fe4bfb6f2ebe6568ce8c9ed8e69352a",
+      "chars": 16886
+    },
+    {
+      "file": "author/README.md",
+      "sha": "83c4bd595e762a06e498d8bb93b7fdf6b5291d2d",
+      "chars": 5557,
+      "existing": true
+    },
+    {
+      "file": "author/verify.js",
+      "sha": "867de08847194527ba5871a37cd717c3325f71ec",
+      "chars": 10617,
+      "existing": true
+    },
+    {
+      "file": "author/summary.json",
+      "sha": "c686bd98b9056d9fc1fba8e522cfa7f0ec48386f",
+      "chars": 46456,
+      "existing": true
+    },
+    {
+      "file": "author/preregister.md",
+      "sha": "a654cd22d975548b0472f572acee3b0f1515b847",
+      "chars": 1522,
+      "existing": true
+    },
+    {
+      "file": "author/N_s1.source.json",
+      "sha": "9cdd0baf363188c8ccfa90eade78df95155d9c5d",
+      "chars": 9016,
+      "existing": true
+    },
+    {
+      "file": "author/N_s3.source.json",
+      "sha": "a101ca287b8f545f29e0f286d471831bdaa185bd",
+      "chars": 43310,
+      "existing": true
+    },
+    {
+      "file": "author/prior_n2_README.md",
+      "sha": "7e26b702f7e7b3e2dab0e5f23bf94e2a5c41d62c",
+      "chars": 7156,
+      "existing": true
+    },
+    {
+      "file": "author/source_and_anchors.json",
+      "sha": "0c6c7dcdbfebe2c0417b815a9c7f44e632a276f5",
+      "chars": 743,
+      "existing": true
+    },
+    {
+      "file": "author/manifest.json",
+      "sha": "5e11c86fae323b18ff314ae566e73c31595446c8",
+      "chars": 548,
+      "existing": true
+    },
+    {
+      "file": "prior/physical.md",
+      "sha": "3940be33bf25ed8c29b908200dd3ee0bc8f55402",
+      "chars": 954216,
+      "existing": true
+    },
+    {
+      "file": "prior/lower.csv",
+      "sha": "f63dba8f5be7d359d2078cf41de7dc7f98683329",
+      "chars": 808601,
+      "existing": true
+    },
+    {
+      "file": "prior/upper.md",
+      "sha": "8d487a6b4a2d09a694636073c2c54b1db57645f4",
+      "chars": 313337,
+      "existing": true
+    }
+  ]
+}
