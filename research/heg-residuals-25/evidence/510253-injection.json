@@ -1,0 +1,335 @@
+{
+  "0.0": {
+    "gate": {
+      "name": "kinetic_paths",
+      "value": 1.257601209975201e-07,
+      "pass": true,
+      "mean_gap": 3.706468958142306e-09,
+      "mean_limit": 2.0000000000000003e-06,
+      "detail": "reverse-over-reverse Hessian trace vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 1.26e-07); mean 0.02735825 vs 0.02735824, gap 3.71e-09 (limit 2.00e-06: 0.1 of the error bar 1.00e-05); recorded vs independent path: largest 1.26e-07, mean gap 3.71e-09",
+      "recorded_max_diff": 1.2576012107384793e-07,
+      "recorded_mean_gap": 3.706468954672859e-09
+    },
+    "diagnostics": {
+      "units": "microhartree/electron",
+      "comparisons": {
+        "fresh_vs_independent": {
+          "n": 256,
+          "rms": 0.0007635397455336874,
+          "mean_real": 0.0002647477825835707,
+          "max_abs": 0.00898286578553715,
+          "p95": 0.0010292980078444533
+        },
+        "recorded_vs_independent": {
+          "n": 256,
+          "rms": 0.0007635397460520879,
+          "mean_real": 0.00026474778252258435,
+          "max_abs": 0.008982865790989138,
+          "p95": 0.0010292980071010004
+        },
+        "recorded_vs_fresh": {
+          "n": 256,
+          "rms": 6.9261421197839265e-12,
+          "mean_real": -6.09863722023097e-14,
+          "max_abs": 5.5511151231257833e-11,
+          "p95": 1.1895246692412393e-11
+        }
+      },
+      "strata": {
+        "closest_pair_bohr": {
+          "median": 37.38019648077982,
+          "low": {
+            "fresh_vs_independent": {
+              "n": 128,
+              "rms": 0.0004885298791253604,
+              "mean_real": 0.00027566509246357393,
+              "max_abs": 0.0015260882327184605,
+              "p95": 0.0009861795146841866
+            },
+            "recorded_vs_independent": {
+              "n": 128,
+              "rms": 0.0004885298795782323,
+              "mean_real": 0.0002756650924751904,
+              "max_abs": 0.0015260882294968311,
+              "p95": 0.0009861795179801612
+            },
+            "recorded_vs_fresh": {
+              "n": 128,
+              "rms": 6.182882489257414e-12,
+              "mean_real": 1.161645184805899e-14,
+              "max_abs": 1.4869058365515492e-11,
+              "p95": 1.1895246692412393e-11
+            }
+          },
+          "high": {
+            "fresh_vs_independent": {
+              "n": 128,
+              "rms": 0.0009629768653612906,
+              "mean_real": 0.00025383047270356756,
+              "max_abs": 0.00898286578553715,
+              "p95": 0.0010738198440559837
+            },
+            "recorded_vs_independent": {
+              "n": 128,
+              "rms": 0.0009629768659536176,
+              "mean_real": 0.00025383047256997835,
+              "max_abs": 0.008982865790989138,
+              "p95": 0.0010738198439320748
+            },
+            "recorded_vs_fresh": {
+              "n": 128,
+              "rms": 7.597029251682791e-12,
+              "mean_real": -1.3358919625267824e-13,
+              "max_abs": 5.5511151231257833e-11,
+              "p95": 1.180851051861355e-11
+            }
+          }
+        },
+        "logabs": {
+          "median": 9.585801696243498,
+          "low": {
+            "fresh_vs_independent": {
+              "n": 128,
+              "rms": 0.0004973847928181053,
+              "mean_real": 0.00028540652060994674,
+              "max_abs": 0.0015260882327184605,
+              "p95": 0.0010221192877013208
+            },
+            "recorded_vs_independent": {
+              "n": 128,
+              "rms": 0.0004973847930044689,
+              "mean_real": 0.00028540652016852163,
+              "max_abs": 0.0015260882294968311,
+              "p95": 0.001022119284120356
+            },
+            "recorded_vs_fresh": {
+              "n": 128,
+              "rms": 7.562372606870698e-12,
+              "mean_real": -4.4142517022624113e-13,
+              "max_abs": 5.5511151231257833e-11,
+              "p95": 1.090397613471136e-11
+            }
+          },
+          "high": {
+            "fresh_vs_independent": {
+              "n": 128,
+              "rms": 0.0009584332287084932,
+              "mean_real": 0.00024408904455719467,
+              "max_abs": 0.00898286578553715,
+              "p95": 0.001020738536601308
+            },
+            "recorded_vs_independent": {
+              "n": 128,
+              "rms": 0.0009584332294377503,
+              "mean_real": 0.00024408904487664712,
+              "max_abs": 0.008982865790989138,
+              "p95": 0.0010207385425489315
+            },
+            "recorded_vs_fresh": {
+              "n": 128,
+              "rms": 6.2252236812617125e-12,
+              "mean_real": 3.1945242582162194e-13,
+              "max_abs": 1.5860328923216523e-11,
+              "p95": 1.2539572554918056e-11
+            }
+          }
+        }
+      },
+      "rms_alert": {
+        "fresh_vs_independent": 0.25,
+        "recorded_vs_independent": 0.25,
+        "recorded_vs_fresh": 0.05
+      },
+      "peak_multiplier": 4,
+      "alerts": [],
+      "followup": {
+        "n": 0
+      }
+    }
+  },
+  "1.0": {
+    "gate": {
+      "name": "kinetic_paths",
+      "value": 1.257601209975201e-07,
+      "pass": true,
+      "mean_gap": 3.706468958142306e-09,
+      "mean_limit": 2.0000000000000003e-06,
+      "detail": "reverse-over-reverse Hessian trace vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 1.26e-07); mean 0.02735825 vs 0.02735824, gap 3.71e-09 (limit 2.00e-06: 0.1 of the error bar 1.00e-05); recorded vs independent path: largest 1.40e-05, mean gap 3.71e-09",
+      "recorded_max_diff": 1.4019597950033769e-05,
+      "recorded_mean_gap": 3.706468954672859e-09
+    },
+    "diagnostics": {
+      "units": "microhartree/electron",
+      "comparisons": {
+        "fresh_vs_independent": {
+          "n": 256,
+          "rms": 0.0007635397455336874,
+          "mean_real": 0.0002647477825835707,
+          "max_abs": 0.00898286578553715,
+          "p95": 0.0010292980078444533
+        },
+        "recorded_vs_independent": {
+          "n": 256,
+          "rms": 0.9999232880155166,
+          "mean_real": 0.0002647477825225564,
+          "max_abs": 1.0013998535738406,
+          "p95": 1.0008586770110766
+        },
+        "recorded_vs_fresh": {
+          "n": 256,
+          "rms": 0.999999999999216,
+          "mean_real": -6.099287741534454e-14,
+          "max_abs": 1.0000000000148779,
+          "p95": 1.0000000000084965
+        }
+      },
+      "strata": {
+        "closest_pair_bohr": {
+          "median": 37.38019648077982,
+          "low": {
+            "fresh_vs_independent": {
+              "n": 128,
+              "rms": 0.0004885298791253604,
+              "mean_real": 0.00027566509246357393,
+              "max_abs": 0.0015260882327184605,
+              "p95": 0.0009861795146841866
+            },
+            "recorded_vs_independent": {
+              "n": 128,
+              "rms": 0.9999476086990596,
+              "mean_real": 0.0002756650924751261,
+              "max_abs": 1.0013998535738406,
+              "p95": 1.0007161268103841
+            },
+            "recorded_vs_fresh": {
+              "n": 128,
+              "rms": 0.999999999999455,
+              "mean_real": 1.156713613781335e-14,
+              "max_abs": 1.0000000000148779,
+              "p95": 1.000000000009426
+            }
+          },
+          "high": {
+            "fresh_vs_independent": {
+              "n": 128,
+              "rms": 0.0009629768653612906,
+              "mean_real": 0.00025383047270356756,
+              "max_abs": 0.00898286578553715,
+              "p95": 0.0010738198440559837
+            },
+            "recorded_vs_independent": {
+              "n": 128,
+              "rms": 0.9998989667404182,
+              "mean_real": 0.0002538304725699797,
+              "max_abs": 1.0011315678466253,
+              "p95": 1.0009295406425571
+            },
+            "recorded_vs_fresh": {
+              "n": 128,
+              "rms": 0.9999999999989769,
+              "mean_real": -1.3358758543802196e-13,
+              "max_abs": 1.0000000000119043,
+              "p95": 1.0000000000077656
+            }
+          }
+        },
+        "logabs": {
+          "median": 9.585801696243498,
+          "low": {
+            "fresh_vs_independent": {
+              "n": 128,
+              "rms": 0.0004973847928181053,
+              "mean_real": 0.00028540652060994674,
+              "max_abs": 0.0015260882327184605,
+              "p95": 0.0010221192877013208
+            },
+            "recorded_vs_independent": {
+              "n": 128,
+              "rms": 0.9999618855088562,
+              "mean_real": -0.015339593479831689,
+              "max_abs": 1.0013998535738406,
+              "p95": 1.0008161660148405
+            },
+            "recorded_vs_fresh": {
+              "n": 128,
+              "rms": 0.9999999999993543,
+              "mean_real": -0.01562500000044161,
+              "max_abs": 1.0000000000148779,
+              "p95": 1.0000000000089924
+            }
+          },
+          "high": {
+            "fresh_vs_independent": {
+              "n": 128,
+              "rms": 0.0009584332287084932,
+              "mean_real": 0.00024408904455719467,
+              "max_abs": 0.00898286578553715,
+              "p95": 0.001020738536601308
+            },
+            "recorded_vs_independent": {
+              "n": 128,
+              "rms": 0.9998846890322386,
+              "mean_real": 0.015869089044876786,
+              "max_abs": 1.0011126176240337,
+              "p95": 1.0008694807477518
+            },
+            "recorded_vs_fresh": {
+              "n": 128,
+              "rms": 0.9999999999990776,
+              "mean_real": 0.01562500000031959,
+              "max_abs": 1.0000000000141345,
+              "p95": 1.000000000007939
+            }
+          }
+        }
+      },
+      "rms_alert": {
+        "fresh_vs_independent": 0.25,
+        "recorded_vs_independent": 0.25,
+        "recorded_vs_fresh": 0.05
+      },
+      "peak_multiplier": 4,
+      "alerts": [
+        "recorded_vs_independent",
+        "recorded_vs_fresh"
+      ],
+      "followup": {
+        "n": 8,
+        "indices": [
+          43,
+          120,
+          15,
+          189,
+          25,
+          173,
+          119,
+          212
+        ],
+        "method": "fdpsi_2h",
+        "comparisons": {
+          "recorded": {
+            "n": 8,
+            "rms": 1.0004909110242644,
+            "mean_real": 0.5016157501247832,
+            "max_abs": 1.0024126720854392,
+            "p95": 1.0022727154435036
+          },
+          "fresh": {
+            "n": 8,
+            "rms": 0.0018043924522963399,
+            "mean_real": 0.001615750118397406,
+            "max_abs": 0.0024126720715524274,
+            "p95": 0.002359592420721499
+          },
+          "independent": {
+            "n": 8,
+            "rms": 0.0012430914567596004,
+            "mean_real": 0.0011176214284238564,
+            "max_abs": 0.0016965523950973618,
+            "p95": 0.0016558864975382839
+          }
+        }
+      }
+    }
+  }
+}
