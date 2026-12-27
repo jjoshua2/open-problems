@@ -13,3 +13,9 @@
 - two Lanczos steps on continuation host: -0.477002(101), held-out -0.476523, t 0.4542 s 0.0366 (two196_06.npz).
 - two Lanczos steps on seed-1 host: -0.477092(172), held-out -0.476613, t 0.5348 s 0.0471 (two196_06a.npz).
 - Direct measure2.py of two196_06.npz, 32 chains x 200, seeds 11 and 22: running since 19:57 ET (PIDs 3272840, 3272844).
+
+## Update 2026-12-26 20:10 ET
+- Direct measure2.py of two196_06.npz (32 chains x 200): seed 11 -0.477001(58), seed 22 -0.477063(56). Inverse-variance pool -0.477033(40) per site, 0.000253 below listed -0.47678, 6.28 SE. Our own sampling.
+- Packaged in entry196_06/ (state.npz JAX, state.bin C++, configs.npz, state.py). JAX against C++ 1.3e-11 on 20 configurations; chain of 200 exchanges max 4.0e-8, no sign differences. Peak RSS 878 MB.
+- entry196_06 probe (C++, JAX) and logpsi-check queued behind /tmp/op_verify.lock (check196.sh).
+- 16x16 C++ seed-1 score (PID 3238441) still running, no scorecard.
