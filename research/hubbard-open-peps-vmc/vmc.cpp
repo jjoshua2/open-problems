@@ -494,6 +494,61 @@ static void setup_lattice() {
     build_pairs();
 }
 
+
+// ---- one-step Lanczos: psi1(x) = (1 + alpha * E_loc(x)) psi(x) ----
+static dbl mult_factor(dbl alpha, dbl E) { return 1.0 + alpha * E; }
+static bool metropolis_l(const Params& P, Walker& w, vector<dbl>& u, dbl alpha) {
+    int s, i, j;
+    {
+        int b = rnd64() % bonds.size();
+        s = rnd64() & 1;
+        int a = bonds[b].first, c = bonds[b].second;
+        if (w.occ[s][a] == w.occ[s][c]) return false;
+        i = w.occ[s][a] ? a : c; j = w.occ[s][a] ? c : a;
+    }
+    int p = w.col[s][i];
+    dbl r = det_ratio(P, w, s, p, j, u);
+    if (r == 0 || !isfinite(r)) return false;
+    dbl dj = jastrow_delta(P, w, s, i, j);
+    dbl E0; local_energy(P, w, E0, nullptr, u);
+    Walker w2 = w;
+    apply_move(P, w2, s, p, i, j, r, u, dj);
+    refresh(P, w2);
+    dbl E1; local_energy(P, w2, E1, nullptr, u);
+    dbl f0 = mult_factor(alpha, E0), f1 = mult_factor(alpha, E1);
+    if (f1 == 0) return false;
+    dbl logr = 2 * (log(fabs(r)) + dj + log(fabs(f1)) - log(fabs(f0)));
+    if (logr >= 0 || urand() < exp(logr)) { w = w2; return true; }
+    return false;
+}
+// local energy of psi1 at w: diagonal + sum_y H_xy psi(y)/psi(x) * f(y)/f(x)
+static void local_energy_l(const Params& P, Walker& w, dbl alpha, dbl& E1out, vector<dbl>& u) {
+    dbl nd = 0;
+    for (int i = 0; i < Ns; i++) nd += w.occ[0][i] * w.occ[1][i];
+    dbl E0; local_energy(P, w, E0, nullptr, u);
+    dbl f0 = mult_factor(alpha, E0);
+    dbl acc = Uhub * nd;
+    for (auto [a, b] : bonds) {
+        for (int s = 0; s < 2; s++) {
+            int from = -1, to = -1;
+            if (w.occ[s][a] && !w.occ[s][b]) { from = a; to = b; }
+            else if (w.occ[s][b] && !w.occ[s][a]) { from = b; to = a; }
+            else continue;
+            int p = w.col[s][from];
+            dbl r = det_ratio(P, w, s, p, to, u);
+            if (r == 0) continue;
+            dbl dj = jastrow_delta(P, w, s, from, to);
+            dbl ratio = r * exp(dj);
+            Walker w2 = w;
+            apply_move(P, w2, s, p, from, to, r, u, dj);
+            refresh(P, w2);
+            dbl Ey; local_energy(P, w2, Ey, nullptr, u);
+            acc += -ratio * mult_factor(alpha, Ey) / f0;
+        }
+    }
+    E1out = acc;
+}
+
 int main(int argc, char** argv) {
     string mode = argc > 1 ? argv[1] : "help";
     map<string, string> opt;
@@ -653,6 +708,26 @@ int main(int argc, char** argv) {
             }
         }
         fclose(f);
+        return 0;
+    }
+
+    if (mode == "lanczos") {
+        vector<dbl> u;
+        dbl alpha = getd("alpha", 0.0);
+        int therm = geti("therm", 100), nsamp = geti("samples", 200), between = geti("between", 2);
+        for (int t = 0; t < therm; t++) for (auto& w : ws) for (int k = 0; k < Ns; k++) metropolis_l(P, w, u, alpha);
+        vector<dbl> es;
+        for (int it = 0; it < nsamp; it++) {
+            for (int b = 0; b < between; b++) for (auto& w : ws) for (int k = 0; k < Ns; k++) metropolis_l(P, w, u, alpha);
+            for (auto& w : ws) { dbl E; local_energy_l(P, w, alpha, E, u); es.push_back(E); }
+        }
+        dbl mean = 0; for (dbl e : es) mean += e; mean /= es.size();
+        int nb = 40; int bl = es.size() / nb;
+        vector<dbl> bm(nb, 0);
+        for (int b = 0; b < nb; b++) { for (int i = 0; i < bl; i++) bm[b] += es[b * bl + i]; bm[b] /= bl; }
+        dbl mm = 0; for (dbl x : bm) mm += x; mm /= nb;
+        dbl bvar = 0; for (dbl x : bm) bvar += (x - mm) * (x - mm); bvar /= (nb - 1);
+        printf("lanczos alpha %.5f E/site %.8f err %.8f n %ld\n", alpha, mean / Ns, sqrt(bvar / nb) / Ns, (long)es.size());
         return 0;
     }
     fprintf(stderr, "modes: mf eval check sr\n");

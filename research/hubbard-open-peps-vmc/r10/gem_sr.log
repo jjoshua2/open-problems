@@ -1,0 +1,10 @@
+step 0 E/site -0.65178090 stderr_naive 0.00138210 var 0.15648 lr 0.0200
+step 1 E/site -0.65153250 stderr_naive 0.00140379 var 0.16143 lr 0.0200
+step 2 E/site -0.65380908 stderr_naive 0.00134243 var 0.14763 lr 0.0200
+step 3 E/site -0.65018423 stderr_naive 0.00131399 var 0.14144 lr 0.0200
+step 4 E/site -0.65266129 stderr_naive 0.00127955 var 0.13412 lr 0.0200
+step 5 E/site -0.65013452 stderr_naive 0.00140406 var 0.16149 lr 0.0200
+step 6 E/site -0.65418164 stderr_naive 0.00138831 var 0.15789 lr 0.0200
+step 7 E/site -0.65199643 stderr_naive 0.00139218 var 0.15877 lr 0.0200
+step 8 E/site -0.64905335 stderr_naive 0.00158329 var 0.20536 lr 0.0200
+step 9 E/site -0.64740982 stderr_naive 0.00163505 var 0.21900 lr 0.0200
