@@ -1,0 +1,3 @@
+hc-7x7-0.2 host -0.452381(0.000074) var/N 0.0041 2 s
+none -0.452507  one step -0.453700  two steps -0.453980(0.000054)  held-out -0.453957  t 0.7091 s 0.0873 41 s
+exit 0 peak_rss_kb 93060
