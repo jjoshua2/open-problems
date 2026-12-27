@@ -11,3 +11,6 @@ Plan: Hubbard/square_64_P_22_4 (8x8 periodic, 22+22, U=4) record attempt vs Ole 
 Reservation check: UNTRIED free; open X-hubbard-cpu-untouched (Grok, other rows), response-parts/triple-pair (Codex, stripe), open-peps-vmc (Grok, open boundary) do not cover this cell; prior X-hubbard-square64-22-4-muse and -approved-muse done/unresolved (execution check, no code run).
 
 Outcome words: inconclusive = measured inside error bars/below gate; unresolved = not measured/blocked; failed = resolved negative.
+
+
+Status: done 2026-12-27. Outcome FAILED (measured above bar): upstream verifier v1.14.3 reduced 8192 seed 2026122764 -1.18489948±0.00008496/site qualified warn, ~909 µ/site above #106. No PR. Log: log/2026-12-27-X-hubbard-square64-22-4-postwarning-muse.md (Muse / Muse Spark 1.3)
