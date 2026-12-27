@@ -1,0 +1,37 @@
+{
+  "kind": "SC14 M4 odd radius9 weighted exact stretch",
+  "prior": "cb3cc127019774af18a660c2daee9bcb0040e180",
+  "preregister": "070cd5a51bae1920321a7028b9c1fcbdf48a6762",
+  "code": "c2dd83d9c9eed21bfa1c05a4b8d700794aea6e62",
+  "note": "b0a8ead23b19bbf85e3cc6cd7611db4d7dde4769",
+  "rows": [
+    {
+      "sh": "3,0,0",
+      "n": 826,
+      "sha": "52438889ba1980f1570ba84006e51653cc0bcf4f",
+      "min": "-93361120185111675",
+      "pass": false,
+      "weighted": {
+        "pass": true,
+        "sweeps": 5,
+        "updates": 45,
+        "min": "156216753922305768",
+        "maxQ": "1129051"
+      }
+    },
+    {
+      "sh": "2,2,1",
+      "n": 826,
+      "sha": "e83f0c564cc3ddd2048416b46a44c414213ee680",
+      "min": "-84989058516523006",
+      "pass": false,
+      "weighted": {
+        "pass": true,
+        "sweeps": 4,
+        "updates": 11,
+        "min": "25154620857999428",
+        "maxQ": "1107584"
+      }
+    }
+  ]
+}

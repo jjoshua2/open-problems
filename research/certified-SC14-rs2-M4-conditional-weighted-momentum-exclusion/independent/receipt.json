@@ -1,0 +1,401 @@
+{
+  "rows": [
+    {
+      "K": 17,
+      "sh": "4,4,3",
+      "n": 1,
+      "sha": "1e363e49e019a6cefd123b2a5609838b6ab258bf",
+      "author": "298b6cbbfd08dbbe92f1aed10cc5abf4b21bb4b7",
+      "min": "871140469647401396",
+      "weighted": null
+    },
+    {
+      "K": 17,
+      "sh": "6,2,1",
+      "n": 1,
+      "sha": "982924f5dae7c5de0e416452939ab60024e4a252",
+      "author": "edb59f02f6efe1d961bf5e9d7586169e5cfa0d5a",
+      "min": "875278880469358888",
+      "weighted": null
+    },
+    {
+      "K": 17,
+      "sh": "5,4,0",
+      "n": 1,
+      "sha": "b2e0fbc50aa864b01d85a2add259b64ac823a27f",
+      "author": "4b822b7c9a7f88df2f63ffb6be509de951a712ea",
+      "min": "896001091049284773",
+      "weighted": null
+    },
+    {
+      "K": 18,
+      "sh": "6,4,2",
+      "n": 1,
+      "sha": "167a3b3b3bf5e0c3cf91d27ee53bf15767eddf71",
+      "author": "77291775ce0df3505c6c640bd67a875caa892961",
+      "min": "1509470474005331480",
+      "weighted": null
+    },
+    {
+      "K": 18,
+      "sh": "7,2,1",
+      "n": 2,
+      "sha": "be04f9dda9886c39a7975a54fdf8f018769197a7",
+      "author": "185f8ba25b55c9eb4a9400725d713ca1cb3c2967",
+      "min": "1485753956714460768",
+      "weighted": null
+    },
+    {
+      "K": 18,
+      "sh": "6,3,3",
+      "n": 2,
+      "sha": "6555d346a2fed5148ffc45c3bb7b671f5b588be5",
+      "author": "1d7e05be27ad4343b4ef92cbb1d66db8fcad9f21",
+      "min": "1480354217691331439",
+      "weighted": null
+    },
+    {
+      "K": 18,
+      "sh": "5,5,2",
+      "n": 2,
+      "sha": "45f9610a06265a2b6a3f7e8a90eceb29ddc6e87f",
+      "author": "9fbf13e089a8aaa92e82afa203a23f5bc551fbdd",
+      "min": "1502997173052239613",
+      "weighted": null
+    },
+    {
+      "K": 17,
+      "sh": "6,1,0",
+      "n": 3,
+      "sha": "4e7b2dd656500189dd24bf2ef955b84ada850510",
+      "author": "71bb1a3929212f5266b118c8ae71890193aadfed",
+      "min": "760289080848557122",
+      "weighted": null
+    },
+    {
+      "K": 18,
+      "sh": "7,1,0",
+      "n": 4,
+      "sha": "7dd2d4e102ddbb66513e05dc750013f793345e22",
+      "author": "a49956a56a0b169cbeffe8c7196f5ea1ff3dac1f",
+      "min": "1470291436671872332",
+      "weighted": null
+    },
+    {
+      "K": 18,
+      "sh": "6,4,0",
+      "n": 4,
+      "sha": "1e33c85f3835022ee5b28f412a388afa5fd98bc5",
+      "author": "a65c648558b4296d8d786fad478437b02866d55d",
+      "min": "1474527004706009949",
+      "weighted": null
+    },
+    {
+      "K": 17,
+      "sh": "5,3,1",
+      "n": 5,
+      "sha": "c17c1060e38dcaee8de973ad0affcde43737a0dc",
+      "author": "a67a8371dfaf47d234ff8c4e1ce3c93624b5e1de",
+      "min": "806495357792692361",
+      "weighted": null
+    },
+    {
+      "K": 18,
+      "sh": "5,4,3",
+      "n": 6,
+      "sha": "69d81940dfe40e796e8c797faf94a1fea51afd34",
+      "author": "f35730b1f4ca050f48f9ba605317f90c9c6a044b",
+      "min": "1420295914570176883",
+      "weighted": null
+    },
+    {
+      "K": 18,
+      "sh": "5,5,0",
+      "n": 6,
+      "sha": "f57a1f32d6ad9d09aa446b60c0b2b03c66bb9434",
+      "author": "dd191c31dfb68e6aeff647b9f635d8e4238e56d8",
+      "min": "1451526430851457043",
+      "weighted": null
+    },
+    {
+      "K": 17,
+      "sh": "5,2,2",
+      "n": 9,
+      "sha": "c8dc3d21a866bcd959f8ec398ebcacbadb84268b",
+      "author": "fdf09b7252fd2b0f27b2e69f08836c8a94fa967a",
+      "min": "763131395028646594",
+      "weighted": null
+    },
+    {
+      "K": 17,
+      "sh": "4,4,1",
+      "n": 10,
+      "sha": "20fb2cebf1674d99fbe0833347b4ff97c0aaaac7",
+      "author": "b8af793dcd745a5c2ae71edf8c80ba5eb24dc00f",
+      "min": "761800514859797493",
+      "weighted": null
+    },
+    {
+      "K": 18,
+      "sh": "4,4,4",
+      "n": 10,
+      "sha": "0e1f91ed53038f41c9cf227e988b63816944f662",
+      "author": "94e4f9f2d8f1ba85a3ff5c8f6b16e3cee3486a76",
+      "min": "1399039622999744204",
+      "weighted": null
+    },
+    {
+      "K": 18,
+      "sh": "6,3,1",
+      "n": 14,
+      "sha": "07d1adb999e29e54a9ba8b3823261f0cb0517053",
+      "author": "06a9846d302486abcb52c1aef2e72ef87dfb8a08",
+      "min": "1386879419358839566",
+      "weighted": null
+    },
+    {
+      "K": 17,
+      "sh": "5,2,0",
+      "n": 22,
+      "sha": "f47489e1466ded43be3a4a73dc06ed293d9c662b",
+      "author": "ded3c5a6edee5983b7e2de2c08cb6e5850a7b872",
+      "min": "673449283829792867",
+      "weighted": null
+    },
+    {
+      "K": 17,
+      "sh": "4,3,2",
+      "n": 23,
+      "sha": "8d2b16118f6bdfc1db114ff78eadab32b5a67966",
+      "author": "066b65d3b126e1439b646dd0c96a0dc52789e57d",
+      "min": "660705264258423120",
+      "weighted": null
+    },
+    {
+      "K": 18,
+      "sh": "6,2,2",
+      "n": 23,
+      "sha": "9149ae5db55d5d36c5caea0b913b3f46968884c5",
+      "author": "2772084b82c97378ae06b21e200aa5dba0c37aef",
+      "min": "1291644453081510497",
+      "weighted": null
+    },
+    {
+      "K": 17,
+      "sh": "3,3,3",
+      "n": 30,
+      "sha": "16815cfb33a1e95f723a0ab37fea147f219eafc7",
+      "author": "fb5559adf9f7eb733f453cdda55f26869f5a1cf9",
+      "min": "663761600159929135",
+      "weighted": null
+    },
+    {
+      "K": 17,
+      "sh": "5,1,1",
+      "n": 35,
+      "sha": "5ba9db62774fad8150dc791a509e296e8b965b30",
+      "author": "0240ea0c4ee3d67eb44b77c37ab57167b5038b10",
+      "min": "607182262619196635",
+      "weighted": null
+    },
+    {
+      "K": 18,
+      "sh": "5,4,1",
+      "n": 38,
+      "sha": "430860d24752150cd54bc83827a9491b8af80d08",
+      "author": "fb27859c0cf016116d14f09778abd5db23417cb8",
+      "min": "1278544762574462829",
+      "weighted": null
+    },
+    {
+      "K": 17,
+      "sh": "5,0,0",
+      "n": 50,
+      "sha": "31d2b4df051aa5a4e5d654998d2caa9a58450b0a",
+      "author": "b7eeca5cb50646d74c05ee78030e219611e59159",
+      "min": "534468435750886084",
+      "weighted": null
+    },
+    {
+      "K": 18,
+      "sh": "6,2,0",
+      "n": 51,
+      "sha": "9ad18dc4761d85c8d74439a27f81f4b4b3c0813f",
+      "author": "5a690987e7bf504cebfe88d8c59edca66f18f6fa",
+      "min": "1243440380114135268",
+      "weighted": null
+    },
+    {
+      "K": 17,
+      "sh": "4,3,0",
+      "n": 54,
+      "sha": "c35d98af7fa48cd79cc4e3db49af66cc2c1a9282",
+      "author": "f83f043b9878ccc6fc1f9c7a81cf6fd513a2c2b7",
+      "min": "554082933685751311",
+      "weighted": null
+    },
+    {
+      "K": 18,
+      "sh": "6,1,1",
+      "n": 71,
+      "sha": "c225aa30992f75d0f7b86ffe8dfe489d55d62d86",
+      "author": "2845a8cfcbd1941ebbd451c73b790cf474658a6c",
+      "min": "1195378367256078254",
+      "weighted": null
+    },
+    {
+      "K": 18,
+      "sh": "5,3,2",
+      "n": 83,
+      "sha": "b1614e2c934abbb13c795a2755aa5618a902a3dd",
+      "author": "b5bce6dd808658ac43cf116dda304467919e1ca4",
+      "min": "1245262758003077810",
+      "weighted": null
+    },
+    {
+      "K": 18,
+      "sh": "6,0,0",
+      "n": 106,
+      "sha": "4cbd29a0afd9d599bcb6a58d88294fd16bc48aef",
+      "author": "6b10a99062460a47d1c6f637ad9212039c505843",
+      "min": "1141149547627921645",
+      "weighted": null
+    },
+    {
+      "K": 17,
+      "sh": "4,2,1",
+      "n": 112,
+      "sha": "2c402623f9bfb327e20e592309047999f6b66d89",
+      "author": "f74a151f89e00cba9e3acf36911bf408e7154184",
+      "min": "389562159324483356",
+      "weighted": null
+    },
+    {
+      "K": 18,
+      "sh": "4,4,2",
+      "n": 124,
+      "sha": "5537f056fbcb926287676a059cc02c1eaa56ef71",
+      "author": "7df5017377c98737b16383e40987985b4d51b686",
+      "min": "1105118175273740318",
+      "weighted": null
+    },
+    {
+      "K": 17,
+      "sh": "3,3,1",
+      "n": 156,
+      "sha": "8ede9b04beaa27d1bce3c7e068267ba3d36464c6",
+      "author": "544c818d0f7659653df80c4c5cbc93aca3110f6d",
+      "min": "308425271459528035",
+      "weighted": null
+    },
+    {
+      "K": 18,
+      "sh": "4,3,3",
+      "n": 169,
+      "sha": "9bc2e116b051b1b149f68ba3cb019774e6788244",
+      "author": "04699eb13f62cb004fc7ad7a6bb4a66b19535601",
+      "min": "1139726752441871724",
+      "weighted": null
+    },
+    {
+      "K": 18,
+      "sh": "5,3,0",
+      "n": 172,
+      "sha": "5c001fb951cdfa3f2c77887ce7d4b5910e2a12b3",
+      "author": "50acf84b3a8c2f1eaacdaea105a74654c28ecd75",
+      "min": "1137321852401641018",
+      "weighted": null
+    },
+    {
+      "K": 17,
+      "sh": "4,1,0",
+      "n": 226,
+      "sha": "38a7379c2a7ea742602dfd0d2bf06524be45fb4c",
+      "author": "63c0b32067e797815dd722330d2be2408736b607",
+      "min": "80478641566121368",
+      "weighted": null
+    },
+    {
+      "K": 17,
+      "sh": "3,2,2",
+      "n": 226,
+      "sha": "ad2dfbeb165c9ead33c53c963c89a5b732cd2acf",
+      "author": "1a5824b2e07551af9f133850f15d07d843e14176",
+      "min": "193638029849217967",
+      "weighted": null
+    },
+    {
+      "K": 18,
+      "sh": "4,4,0",
+      "n": 254,
+      "sha": "6ed95fc9d64623f125a56b3e297057482ad0d20a",
+      "author": "2cc95dd538037556ed5935c00e7bc4e3eb48fa00",
+      "min": "895459538317348012",
+      "weighted": null
+    },
+    {
+      "K": 18,
+      "sh": "5,2,1",
+      "n": 338,
+      "sha": "fdfb172a8356318d4cb20170cc6d6194248658db",
+      "author": "6b5d4a105e23c97cfa44f3dbc83d940dfd7edad3",
+      "min": "905641718029318672",
+      "weighted": null
+    },
+    {
+      "K": 17,
+      "sh": "3,2,0",
+      "n": 443,
+      "sha": "9b73c04f5c1ec659d4c093b4b7b6817a930e9bcc",
+      "author": "0cf1d7b686977d44bd533627d0d70eb4b25da71c",
+      "min": "41013331487595524",
+      "weighted": null
+    },
+    {
+      "K": 17,
+      "sh": "3,1,1",
+      "n": 601,
+      "sha": "21905f92f2944903aba150b1214e26e872b52f79",
+      "author": "450c64458b7a6b91dc2da475b889b4482701f102",
+      "min": "-40165429560040449",
+      "weighted": "31612645591064778"
+    },
+    {
+      "K": 17,
+      "sh": "3,0,0",
+      "n": 826,
+      "sha": "a55ce800ba7cb4ac5dea1fe107063490d7bb5142",
+      "author": "52438889ba1980f1570ba84006e51653cc0bcf4f",
+      "min": "-93361120185111675",
+      "weighted": "156216753922305768"
+    },
+    {
+      "K": 17,
+      "sh": "2,2,1",
+      "n": 826,
+      "sha": "be1093809a89c42e2277ff052fa42299e3bc1705",
+      "author": "e83f0c564cc3ddd2048416b46a44c414213ee680",
+      "min": "-84989058516523006",
+      "weighted": "25154620857999428"
+    },
+    {
+      "K": 17,
+      "sh": "2,1,0",
+      "n": 1505,
+      "sha": "eeb01ea0a8c2f02e299738b1cbf182d5bc48e051",
+      "author": "23f14e089d0b7172c41f45bf0dac9c0e2e0b4b0d",
+      "min": "-167781387557292346",
+      "weighted": "16053983155312230"
+    }
+  ],
+  "sum": {
+    "lowChildren": 16281254,
+    "lowLinks": 19949953,
+    "highLinks": 306478809,
+    "inside": 150640,
+    "groups": 542996,
+    "groupPairs": 686396,
+    "car": 20100593,
+    "nonzero": 872330
+  }
+}
