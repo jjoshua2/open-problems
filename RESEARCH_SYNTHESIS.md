@@ -2553,3 +2553,7 @@ Let old o and appended raw b have disjoint support, norms No,Nb; normalized Rayl
 | SC19 rs2 | 93.1827 | 99.4469 |
 
 Max scalar lag≤.000162686588 Ha total (SC19 rs2). Donor fitted linear heldout minima96.9601/96.9336/97.9536%, raw already beats fitted donor on both high-density planar .1. All six raw/scalar gains strictly improve old; active exact full-fit stronger, fixed-fit near-overlap intervals not superiority. Retrospective method transfer on frozen independently qualified source matrices, no universal analytic law, exact optimizer, new scientific endpoint, timing, sampling, or MC agreement beyond prior.
+
+### Al heldout Pauli-inertia transfer: refit reserve needed
+
+[Exact Al full continuum](research/certified-Atom-Al-scalar-ccECP-three-valence-Pauli-inertia/README.md), [independent64 signed inertia checks](research/certified-Atom-Al-scalar-ccECP-three-valence-Pauli-inertia/independent/README.md). Transfer B sum-of-capped-pair-reserves plus rank≤1 Pauli proof to Al, explicit s,p and local d/higher instead of B's sole s, so check p/d zero-index gates and s at-most-one. Frozen B t4 and no-Pauli3E1 both fail old actual floor. Same bounded t2..8 grid fine t6 L−2.260542, +.1019373416581724 total (23.97% nominal gap), both material gates pass; t5 misses .10 narrowly though20% passes. All32 selected and32 adjacent nonwins/Neumann tail retained. Illustrates method transfers with parameter refit, not frozen t universality or independence of electrons; no eigenvalue identity, no U/uncertainty or phase.

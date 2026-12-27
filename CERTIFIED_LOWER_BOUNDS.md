@@ -8272,3 +8272,11 @@ Actual isolated Atom/B_q0_s1_none_ccecp, Z5 core2, 2up+1down fixed sector, basis
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Atom/B_q0_s1_none_ccecp | -3079087/1000000 Ha total | -3079087/1000000 | ATOM-B-SCALAR-CCECP-PAULI-INERTIA | ready; independently exact full continuum fixed 2+1 lower; strict active nonmaterial gain, both gates missed |
+
+## Actual Al scalar ccECP three-valence full continuum Pauli rank transfer
+
+Actual isolated Z13 core10, fixed 2up+1down, basis none. B symmetric Pauli rank method with explicit distinct s,p and higher local d, all three angular gates and Neumann tail R40, no finite orbital truncation. Sum each pair capped tangent once H≥Σ(h+2f_t); full one-body floor E1 and spatial rank≤1 below E2 give H≥2E1+E2 by same-spin antisymmetry, not exact orbital occupation. Signed LDL finite lower nodal inertia bounds continuum negative spectral index via injective nodal trace; all32 selected +32 adjacent controls nonstraddling, s/p/d 0→1, s1 1→2. B frozen t4−2.439926 fails old, direct3E1−2.478216 fails; bounded t2..8 and fine t6 selected E1−.826072,E2−.608398, exact full L−2.260542 total vs exact old−2.3624793416581724, strict gain .1019373416581724 and23.97% nominal gap, both material gates pass. t5−2.262516 clears20% but misses .10; all negative controls preserved, no asymmetric or continuous t optimization. Nominal VMC−1.93727 no sigma, no new U or statistical error/phase/spin identity. [Independent FULL PASS](research/certified-Atom-Al-scalar-ccECP-three-valence-Pauli-inertia/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Al_q0_s1_none_ccecp | -2260542/1000000 Ha total | -2260542/1000000 | ATOM-AL-SCALAR-CCECP-PAULI-INERTIA | ready; independently exact full continuum fixed 2+1 Pauli lower, strict material improvement |

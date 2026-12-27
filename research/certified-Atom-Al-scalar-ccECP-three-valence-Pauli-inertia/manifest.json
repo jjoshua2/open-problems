@@ -1,0 +1,10 @@
+{
+  "scope": "Al three-valence capped Coulomb reserve Pauli rank heldout",
+  "files": {
+    "source.json": "36aa1beb533cc2f1db9aa344217e1ec0f546c0bb",
+    "verify.js": "93a619e2747377b5484fbef5679869386a90c2c9",
+    "rows.json": "1d7c461525782a059ed77f6cad6ce538a759b4a5",
+    "ccECP.dat": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+    "README.md": "02ca549ec0c6b183d6bb58fe7be09888c1587daa"
+  }
+}
