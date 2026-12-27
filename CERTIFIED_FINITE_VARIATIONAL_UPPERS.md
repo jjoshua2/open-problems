@@ -1060,3 +1060,11 @@ Actual four-electron neutral all-electron Atom/Be_q0_s0_none; exact antisymmetri
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Be_q0_s0_none | −14.656786991651 Ha | −14.656786991651 | Exact four-electron cusp-informed ECG trial |
+
+## Be274 residual descendant exact variational upper (December 27)
+
+Actual neutral all-electron four-electron Atom/Be_q0_s0_none; nested exact rank218 seed with matched union-only and equal-budget rank274 residual enriched descendants/literal donor ablation. U−14.660067269015 Ha, true gain [.003280277363,.003280277364]; primary .003 passes. Union274−14.658450455967 gain≥.001663464316 primary nonwin, ablation274−14.660047649965 gain≥.003260658313 passes. Both equal8666 accepted candidates, exact identical q and basis at238/258, shared prefix268. Hybrid selects zero literal donors and 17 donor-descendant witnesses shared by ablation; tiny difference [.000019619049,.000019619050] is not causal literal donor benefit. Prior rank178 reversal retained; nominal VMC−14.66736±.00007 remains .007292730985 Ha stronger, .003 stretch nonwin. Independent alternate exact ten intervals, 30 G/H/E intersections, 1,044,528 explicit signed wedge terms and 261132 primitive integrations. No new global lower, actual ground-spin, binding, phase or error-band agreement. [Independent FULL PASS](research/certified-Be-274-residual-descendant-refinement/INDEPENDENT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Be_q0_s0_none | −14.660067269015 Ha | −14.660067269015 | Exact four-electron ECG residual-selected descendant trial |

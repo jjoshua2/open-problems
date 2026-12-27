@@ -2942,3 +2942,7 @@ Actual H2 R=7/5 bohr, fixed1+1 M0 full continuum, nuclear+5/7 once, prior E0∈[
 ## Collective signed Gram transfer to J1J2 finite-chain ground diagnostics (December 27)
 
 [Equal-budget exact transfer](research/certified-J1J2-chain100-joint-signed-Gram-diagnostic/independent/README.md): smooth rank8 overlapping patches with frozen weights at .4 and heldout .6 improve matched M-resolved independent-angle floors by .0014549375/.001859375/site, but both lose to existing active floors. Absolute-Gram control much weaker, demonstrating cancellation value; rank1 best-absolute gate nonwin. Existing U and joint Gram yield rigorously bounded W diagnostic and lower specified q-range projector occupancy, not projector upper or phase. All local PSD, cross-sector-zero and independent literal Gram checks pass. Preserve nonrecord and compare same support budget.
+
+## Residual descendants over literal donor union (December 27)
+
+[Be274 exact matched refinement](research/certified-Be-274-residual-descendant-refinement/INDEPENDENT.md) improves ≥.003280277363 Ha while union-only gains .001663464316 (primary nonwin). Both equal-budget enriched descendants pass, share prefix268 and select no literal donor in hybrid; ~19.6 µHa matched difference cannot establish donor causation. Retain negative/direct controls and nominal stretch failure; search descendants, not just union growth.
