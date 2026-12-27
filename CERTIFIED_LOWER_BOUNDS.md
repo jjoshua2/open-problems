@@ -8307,3 +8307,11 @@ Actual Holstein/chain_4_P_e4_w4_g2, four periodic sites spinful fixed2+2, t=1,ω
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Holstein/chain_4_P_e4_w4_g2 | -10294/1000 t total | -10294/1000 | HOLSTEIN-P4-SPINFUL-SIGNED-FULL-OSCILLATOR-SCHUR | ready; independently exact full oscillator signed fixed2+2 periodic lower, CP-AFQMC1σ reported, no ground equality |
+
+## Signed spinful P4 full-oscillator spectroscopy – reverse-factor lower refinement (December 27)
+
+Actual Holstein/chain_4_P_e4_w4_g2, t=1,ω=4,g=2, fixed2+2 periodic, unshifted density. Independent signed CAR and exact integer reverse-order factor residual in K0 strengthens full relative lower to −6.293286019729; independent excited sector pole excludes all lower competing K, and uniform oscillator exact floor−4. Thus full physical L−10.293286019729, strict +.000713980271 vs prior−10.294000000000. Existing full ground U−10.291705981569 unchanged. Infinite oscillator tail retained, no truncation lower; neither numerical record nor phase. [Independent FULL PASS](research/certified-Holstein-P4-spinful-full-oscillator-spectroscopy/independent/README.md).
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_4_P_e4_w4_g2 | -10293286019729/1000000000000 t total | -10293286019729/1000000000000 | HOLSTEIN-P4-SPINFUL-SPECTROSCOPY-REVERSE-PSD | ready; independently exact reverse-factor full oscillator lower, not ground equality |

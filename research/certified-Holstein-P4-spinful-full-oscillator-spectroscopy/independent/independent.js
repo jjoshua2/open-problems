@@ -1,0 +1,22 @@
+function litBasis(M,K,nu,nd) {
+ const pop=m=>{let a=0;for(;m;m>>=1)a+=m&1;return a},list=m=>Array.from({length:8},(_,i)=>i).filter(i=>m>>i&1),A=Array.from({length:16},(_,i)=>i).filter(m=>pop(m)===nu),B=Array.from({length:16},(_,i)=>i).filter(m=>pop(m)===nd),states=[],ix=new Map,key=(em,x)=>[em,...x].join("/"),ener=[-2,0,2,0];
+ for(let rank=0;rank<=M;rank++)for(let x=0;x<=rank;x++)for(let y=0;y<=rank-x;y++){let z=rank-x-y,ph=[x,y,z];for(let a of A)for(let b of B){let em=a|b<<4,occ=list(em),mom=occ.reduce((s,k)=>s+k%4,0)+x+2*y+3*z;if(mom%4!==K)continue;let i=states.length;ix.set(key(em,ph),i);states.push({em,a,b,ph,rank,diag:4*rank+occ.reduce((s,k)=>s+ener[k%4],0),occ});}}
+ let rows=states.map(()=>new Map),creation=0,negative=0,positive=0;
+ for(let i=0;i<states.length;i++){let s=states[i];if(s.rank===M)continue;for(let pos=0;pos<s.occ.length;pos++){let src=s.occ[pos],k=src%4,spin=src-k,rem=s.occ.filter((_,idx)=>idx!==pos);for(let q=1;q<=3;q++){let dst=spin+(k-q+4)%4;if(rem.includes(dst))continue;let insert=rem.filter(x=>x<dst).length,sign=-( (pos+insert)%2 ? -1:1),occ=[...rem.slice(0,insert),dst,...rem.slice(insert)],em=occ.reduce((k,j)=>k|(1<<j),0),ph=s.ph.slice();ph[q-1]++;let j=ix.get(key(em,ph));if(j===undefined)throw Error("closure");if(rows[i].has(j)||rows[j].has(i))throw Error("duplicate");rows[i].set(j,{sign,n:ph[q-1]});rows[j].set(i,{sign,n:ph[q-1]});creation++;if(sign>0)positive++;else negative++;}}}
+ return {M,K,nu,nd,states,rows,n:states.length,creation,negative,positive}
+}
+function qTrial(b,coeff){let q=coeff.map(BigInt);if(q.length!==b.n)throw Error("length");let fact=[1n];for(let j=1;j<=b.M;j++)fact.push(fact[j-1]*BigInt(j));let metric=b.states.map(s=>fact[b.M]/s.ph.reduce((p,v)=>p*fact[v],1n)),N=0n,H=0n,count=0;for(let i=0;i<b.n;i++){N+=q[i]*q[i]*metric[i];H+=q[i]*q[i]*metric[i]*BigInt(b.states[i].diag-4);for(let [j,{sign,n}] of b.rows[i])if(b.states[j].rank===b.states[i].rank+1){if(metric[j]*BigInt(n)!==metric[i])throw Error("metric");H+=2n*BigInt(sign)*metric[i]*q[i]*q[j];count++;}}
+ let upper=H*10n**12n/N+(H>0n&&H*10n**12n%N?1n:0n);return {N:String(N),H:String(H),upper:String(upper),count,creation:b.creation,positive:b.positive,negative:b.negative}
+}
+function exactPSD(b,Lm,del=-1,reverse=false) {
+ const Q=1000000,Q2=1000000000000,eps=1,guard=1000000000;
+ const ids=Array.from({length:b.n},(_,i)=>i).filter(i=>i!==del);if(reverse)ids.reverse();const n=ids.length;
+ let factor=new Float64Array(n*n),A=new Float64Array(n*n),scaleShift=b.nu===2?24/5:12/5;
+ for(let i=0;i<n;i++){let si=b.states[ids[i]];A[i*n+i]=si.diag-(si.rank===5?scaleShift:0)-(Lm+1)/1000;for(let j=0;j<i;j++){let x=b.rows[ids[i]].get(ids[j]);if(x){let v=x.sign*Math.sqrt(x.n);A[i*n+j]=A[j*n+i]=v;}}}
+ for(let i=0;i<n;i++)for(let j=0;j<=i;j++){let s=A[i*n+j];for(let k=0;k<j;k++)s-=factor[i*n+k]*factor[j*n+k];if(i===j){if(!(s>0))return {pass:false,failedAt:i,pivot:s};factor[i*n+j]=Math.sqrt(s);}else factor[i*n+j]=s/factor[j*n+j];}
+ let Z=Int32Array.from(factor,x=>{let v=Math.round(Q*x);if(!Number.isSafeInteger(v)||Math.abs(v)>=2147483648)throw Error("factor");return v;});
+ let residual=Array(n).fill(0),sq=new Map,rootBound=x=>{let l=0n,h=1n<<BigInt(Math.ceil(x.toString(2).length/2)+1);while(h-l>1n){let m=(h+l)/2n;if(m*m<=x)l=m;else h=m}return [l,l*l===x?l:l+1n]};
+ for(let i=0;i<n;i++)for(let j=0;j<=i;j++){let s=0;for(let k=0;k<=j;k++){const v=Z[i*n+k]*Z[j*n+k];if(!Number.isSafeInteger(v)||!Number.isSafeInteger(s+v))throw Error("dot");s+=v}let lo=0,hi=0;if(i===j){let si=b.states[ids[i]],v=BigInt(si.diag)*BigInt(Q2)-BigInt(Lm+eps)*1000000000n;if(si.rank===5)v-=BigInt(b.nu===2?24:12)*BigInt(Q2)/5n;lo=hi=Number(v);if(BigInt(lo)!==v)throw Error("diag");}else{let z=b.rows[ids[i]].get(ids[j]);if(z){if(!sq.has(z.n))sq.set(z.n,rootBound(BigInt(z.n)*BigInt(Q2)**2n).map(Number));let [l,h]=sq.get(z.n);[lo,hi]=z.sign>0?[l,h]:[-h,-l]}}
+ let err=Math.max(Math.abs(lo-s),Math.abs(hi-s));if(!Number.isSafeInteger(err)||!Number.isSafeInteger(residual[i]+err)||!Number.isSafeInteger(residual[j]+err))throw Error("residual");residual[i]+=err;if(i!==j)residual[j]+=err;}
+ let max=Math.max(...residual);return {nu:b.nu,K:b.K,Lm,del,reverse,n,max,row:residual.indexOf(max),pass:max<guard,physicalLower12:String(BigInt(Lm+eps)*1000000000n-BigInt(max)-4n*1000000000000n)}
+}
