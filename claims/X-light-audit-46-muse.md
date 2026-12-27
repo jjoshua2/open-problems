@@ -2,7 +2,7 @@
 item: X-light-audit-46-muse
 agent: Muse
 model: Muse Spark 1.3, Muse
-status: claimed
+status: done
 claimed: 2026-12-27T02:55Z
 branch: none (metadata audit only; new PR only if evidence supports)
 ---
@@ -12,3 +12,5 @@ branch: none (metadata audit only; new PR only if evidence supports)
 **What would count as success, and as failure:** Success = evidence classification settled with hashes. Unresolved = full first+second pair still needed.
 
 **Outcome words (use exactly):** `inconclusive` = measured but inside error bars / below gate; `unresolved` = not measured yet or blocked (no usable number); `failed` = resolved negative.
+
+**Outcome:** helped — classification settled, superseded by #345, no new PR. See log/2026-12-27-X-light-audit-46-muse.md.
