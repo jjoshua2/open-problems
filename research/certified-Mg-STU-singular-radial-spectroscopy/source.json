@@ -1,0 +1,32 @@
+{
+  "official": {
+    "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Atom/Mg_q0_s0_none_stu.json",
+    "sha": "fb2d51bd43d0813b9c10323f6a5abf28a9acf169",
+    "pinLiveIdentical": true
+  },
+  "ecp": {
+    "repo": "pyscf/pyscf",
+    "path": "pyscf/gto/basis/stuttgart_dz.dat",
+    "refs": [
+      "v2.3.0",
+      "v2.11.0"
+    ],
+    "sha": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+    "bothIdentical": true
+  },
+  "priorDonor": {
+    "q": "75c337f6a66645c07f813d7ca45132cf4dfcb94c",
+    "ccECPCode": "8661ddb024f6b5b87bab2495894e8979d219d2bb",
+    "ccECPAudit": "330ea388b109f215990d87f205bce529144c1954",
+    "BFDCode": "8835acda99fc0c56355daf6ad3136ae546783f34"
+  },
+  "registry": {
+    "lower": "11ad65fc0718834e84d8d671736cf708adb795ee",
+    "upper": "a718d88ac15b6079fb2f82d0d4788f4065f9ee88",
+    "physical": "9c4398e6e6e3aac8a5a4735aff83c111ecd7525b",
+    "oldL": "-388867662766832113453487373/365927612748331070080000000",
+    "nominalVMC": "-0.82068, no sigma"
+  }
+}

@@ -8331,3 +8331,11 @@ Actual Atom/Mg_q0_s0_none_bfd Z12 core10, two active electrons, named scalar BFD
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Atom/Mg_q0_s0_none_bfd | -457059/500000 Ha total | -457059/500000 | MG-BFD-HELDOUT-RADIAL-NEGATIVE-INDEX | ready; independently exact scalar ECP radial ground floor held-out transfer |
+
+## Mg STU singular-origin scalar ECP held-out spectroscopy (December 27)
+
+Actual Atom/Mg_q0_s0_none_stu Z12 core10 two active, named scalar Stuttgart bare −2/r singular origin (ul zero), literal s/p positive, d negative; no all-electron, CPP or SOC. Exact first-cell Hardy kinetic-share, concave Coulomb secants/tangents and d correction, all78 selected/next negative-index gates independently reproduced. Fixed ccECP q/mixing; t6 L−.915104, gain≥.147586131106 over prior−1.062690131106; t7 second pole−.776398, U−.800697122385 first dedicated, unique even scalar singlet, gap [.024299122385,.215000294459]. Bare ion L−.542176/U−.530147456748, vertical [.258521122385,.384956543252]. Odd triplet/singlet P bound. Uncontracted donor even p-p triplet U−.541579805085 nonwin; bounded p-only transforms d20/10/5/2 contractions/expansions, d5 selected U−.547141115919, strict ion margin .004965115919, independent lower on old trial yields true improvement≥.005509580189. Ground q/mix unchanged. ≥22 bound physical vectors counting degeneracy, not first excitation spin or exact count/ordering. [Independent FULL PASS](research/certified-Mg-STU-singular-radial-spectroscopy/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Mg_q0_s0_none_stu | -28597/31250 Ha total | -28597/31250 | MG-STU-SINGULAR-RADIAL-NEGATIVE-INDEX | ready; independently exact scalar Stuttgart ECP Hardy and radial ground floor |
