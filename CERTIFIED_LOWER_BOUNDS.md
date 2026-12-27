@@ -8121,3 +8121,11 @@ Actual full fixed1+1 HeH+ R1829/1250, nuclear+2500/1829, prior literal χ no inv
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Molecule/HHe-R1.4632_q1_s0_none | -3132145479718/2000000000000 Ha/e | -3132145479718/1000000000000 | HHE-RANK3-MATRIX-INVERSE-COULOMB | ready; original full continuum lower and independently exact asymmetric moment/Loewner proof |
+
+## SC38 rs.5 scalar HF full continuum Schur lower
+
+Actual Γ periodic cubic19+19 rs.5 same donor rs1 exact L17.279892. Unique HF K60; lowest nonzero sector K≥61 gives strict affine margin .134243527492848405, P0 Q≥62 margin1.478384850294370510. Exact full Schur form weighted residual R5 544852 physical nonzero CAR children,7536 direct/exchange cancellations,703 pairs in finite/infinite 3D shell tail with integral onset and both transfer orders. At E116.4181611634 surplus .877672676344540927 exact directed, L116.4181611634 total +.6049531634 vs115.813208, both prereg gates; U122.348651205874 unchanged. Author R7 control not independently rerun, selected R5 sufficient. Nominal FCIQMC121.862739634±.001 extrapolated not bound, no MC agreement/phase/TDL. [Independent PASS](research/certified-HEG3D-SC38-rs0.5-scalar-full-continuum-Schur/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_38_P_19_19_0.5 | 582090805817/190000000000 Ha/e | 582090805817/5000000000 | HEG3D-SCALAR-HF-DONOR-SCHUR | ready; original full continuum lower, independent exact literal R5 CAR and all-momentum tail audit |

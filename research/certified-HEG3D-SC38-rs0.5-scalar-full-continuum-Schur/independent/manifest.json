@@ -1,0 +1,14 @@
+{
+  "author": "e1d1a680ebfb126e13415ca65ecabb20ede6d58c",
+  "status": "independent PASS",
+  "checker": "5fbb7ed6586ea59dc118db315ae83808ffc9e0c2",
+  "readme": "39c329c10b6e765c0cfbbdbf02c56962091e89a5",
+  "rows": "67074d9679d4b560b2576297e1df202fcbd92918",
+  "source": "129076097d59e45fb8e87c8bb25415d2dd9cf453",
+  "sourceAuthor": {
+    "checker": "3a4cf7b15c0d70ee69cf87b2979950d913e76148",
+    "rows": "866b4aa3488305009c57a89a0523e5a7cd45cd72",
+    "source": "6a66a280934a54488b1a7c89e999710938508fba",
+    "README": "2cdf9de8006482febbe864ebe4deab8e69d98736"
+  }
+}

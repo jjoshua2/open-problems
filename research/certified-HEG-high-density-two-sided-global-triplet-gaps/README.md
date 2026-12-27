@@ -1,0 +1,3 @@
+# Finite high-density SC14 and planar N18 two-sided first-excitation and lowest-triplet gap
+
+[Author](author/README.md), [independent FULL PASS](independent/README.md). Actual rs.1 finite Γ closed shells with prior full unique S0/Γ ground and rigorous global second poles. Complete named lowest-kinetic single PH supports, signed fixed analytic uniform triplet q and exact full Fock ladder. Global gap and separate min-triplet gap both enclosed SC14 [104.482391524744,130.244612519055], N18 [16.023358659247,72.636631497302] total Ha. No first-excitation spin/momentum identity. Both exact gain over single PH pass .1, only SC14 width gate pass. All numerical proposals weaker and exact controls. No energy/phase/TDL.
