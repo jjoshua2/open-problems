@@ -7965,3 +7965,11 @@ Actual SC14 rs=.5 Γ cubic periodic fixed7+7, full continuum. Same geometry unit
 | Instance | Physical lower | QMBL storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | HEG3D/sc_14_P_7_7_0.5 | 9403/2800 Ha/e | 9403/200 | HEG3D-SC14-DILATED-Q-FESHBACH | ready; original full continuum lower, independent affine donor and infinite tail replay |
+
+## HeH+ R1.4632 recentered inverse-distance projector lower
+
+Actual HeH+ R=1829/1250 bohr, fixed opposite spin1+1 full continuum, charges2 and1, nuclear +2/R Ha total. Inherited independent one-body full spectral rank h0−2.713753 and h1−1.395. Explicit exact normalized asymmetric prolate 28-term χ; no inversion shortcut. Recenter both independent named trial positions by axial mean, exact third tensor and A_z correction terms retained in EX³. Weighted inverse-distance rank-one operator and fixed r2 sharpened tangent mean bound1.1775902730458, reciprocal c=.849191796917, exact determinant neighboring grids. New L−3.211448851273 total/per e−1.6057244256365, old−3.369107317073 (+.157658465800). Centered RMS−3.250984434915 strict, uncentered−3.388160232847 nonwin. No new upper; nominal James–Coolidge−2.9787081 stronger, no MC claim. No actual interacting pair distance, localization, true first gap, phase, finite-basis or energy record. [Independent FULL PASS](research/certified-HHe-recentered-inverse-distance/independent/README.md). Same 1655 active, 5587 histories.
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/HHe-R1.4632_q1_s0_none | -3211448851273/2000000000000 Ha/e | -3211448851273/1000000000000 | HHE-RECENTERED-INVERSE-DISTANCE | ready; original full continuum lower, independent exact asymmetric moment and projector replay |

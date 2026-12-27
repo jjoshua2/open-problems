@@ -1,0 +1,5 @@
+# HeH+ full continuum recentered inverse-distance lower
+
+Actual HeH+ R=1829/1250 bohr, fixed opposite spin1+1 full continuum, charges2 and1, nuclear +2/R Ha total. Inherited independent one-body full spectral rank h0−2.713753 and h1−1.395. Explicit exact normalized asymmetric prolate 28-term χ; no inversion shortcut. Recenter both independent named trial positions by axial mean, exact third tensor and A_z correction terms retained in EX³. Weighted inverse-distance rank-one operator and fixed r2 sharpened tangent mean bound1.1775902730458, reciprocal c=.849191796917, exact determinant neighboring grids. New L−3.211448851273 total/per e−1.6057244256365, old−3.369107317073 (+.157658465800). Centered RMS−3.250984434915 strict, uncentered−3.388160232847 nonwin. No new upper; nominal James–Coolidge−2.9787081 stronger, no MC claim. No actual interacting pair distance, localization, true first gap, phase, finite-basis or energy record.
+
+[Author](author/README.md) · [Independent](independent/README.md) detached01bae0f5caf097cd30eabd366073def6d7a01f7d.
