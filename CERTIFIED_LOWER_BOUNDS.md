@@ -8186,3 +8186,20 @@ Same finite simple cubic Γ fixed7+7 periodic 3D neutral Coulomb. Exact direct .
 |---|---:|---:|---|---|
 | HEG3D/sc_14_P_7_7_0.3 | 1493/140 Ha/e | 1493/10 | HEG3D-SC14-DENSITY-SCALAR-REWEIGHT-SCHUR | ready; independent full continuum density donor and signed scalar Schur reweight |
 | HEG3D/sc_14_P_7_7_0.4 | 1577/280 Ha/e | 1577/20 | HEG3D-SC14-DENSITY-SCALAR-REWEIGHT-SCHUR | ready; independent full continuum density donor and signed scalar Schur reweight |
+
+## SB-IMP_9 actual unrestricted finite-Fock exact bracket (known ED calibration)
+
+Same official finite 10 modes/species real binary64 star, U2, e_imp−1. Prior qualified fixed5+5 bracket [−10.487128484703,−10.487128484702] plus all120 other ordered ranks now excluded. Independent101 shifts ×10 eigenvalue bounds of exact physical one-body inertia, scalar all114 competitors passed, six mixed-rank scalar nonwins upgraded by exact compact q (4,5)/(4,6) and spin-swap/near-PH transfer (conservative 1e−12 bath asymmetry, no exact PH assumption). All 941976 directed links and exact row bounds. Worst other rank−10.464628604930, separation≥.022499879772, full-sector lower now rigorously inherits exact fixed bracket, same U. Prior all-Fock L−10.639742733 retained, known ED/DMRG fixed-sector no sigma. No same5+5 first gap/continuum/phase/record. [Independent FULL PASS](research/certified-SB-IMP9-unrestricted-Fock-spin-charge-exclusion/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Impurity/SB-IMP_9 | -10487128484703/1000000000000 | -10487128484703/1000000000000 | IMPURITY-ALL-FOCK-RANK-EXACT-BRACKET | ED calibration; independently certified unrestricted all-Fock lower via full rank exclusion and exact fixed-sector predecessor |
+
+## Actual SC7 rs1/2 fixed polarized scalar full continuum density Schur lower
+
+Periodic cubic Gamma fixed7↑0↓, donor10 L−.441175, other donors2/5 controls. Unique free filled K6 HF, all other K≥7, P0 Q≥8 parity; no spin-unrestricted extension. Independent R7/R12 full literal CAR and dynamic21 pairs, antisym omitted direct/exchange upper counted twice explicitly, 3D shell24m²+2 and weighted full infinite H¹ tail. All11 exact pass/fail: donor5 +.005/e passes, E7.75 donor2/.65 donor5 nonwins retained, final R12 E7.79/.67 positive .009755031793777942/.006566542637400377, D7 .876386250968860778/.030377500215302392 positive. L gains .270572/.068462 total, prior U and new upper tracked separately; nominal VMC stronger, no MC agreement/phase/TDL. [Independent FULL PASS](research/certified-HEG3D-SC7-polarized-scalar-density-Schur/independent/README.md).
+
+| Instance | Physical lower | QMBL storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_7_P_7_0_1 | 779/700 Ha/e | 779/100 | HEG3D-SC7-POLARIZED-SCALAR-DENSITY-SCHUR | ready; fixed 7+0 full continuum polarized lower, independent exact signed CAR and dynamic21 tail |
+| HEG3D/sc_7_P_7_0_2 | 67/700 Ha/e | 67/100 | HEG3D-SC7-POLARIZED-SCALAR-DENSITY-SCHUR | ready; fixed 7+0 full continuum polarized lower, independent exact signed CAR and dynamic21 tail |

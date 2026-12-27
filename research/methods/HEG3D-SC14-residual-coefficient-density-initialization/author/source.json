@@ -1,0 +1,84 @@
+{
+  "author": {
+    "title": "SC14 100 product orbit + 27 connected rank3 larger bounded material-gate nonwin",
+    "files": {
+      "selection.js": "9eb462f93a3998d9161505c14bd410f61adc66bc",
+      "extension.js": "e7fcfd32ae4ab803348cb5e6b96143f8419842de",
+      "contract.js": "a2d719622c0752d06549e234d8397b4f5a7ceca5",
+      "q.json": "fff5b3354379c98852ff2e9c63fd44e273bdfffd",
+      "rows.json": "fc2b9707e8f39e9193d2a0cc45e6d5b187007431",
+      "constants.json": "70e8e64264ceed8314470f6bd3c3aedaea9f2b4e",
+      "matrix.json": "df0360aba85be6ba830498d5fccedf589f10a451",
+      "source.json": "3c8f2decb634e7aa64bebc2c9cf9bbec5334be42",
+      "README.md": "d0b5c14e08f2039ec5f656668fbbb6c1a5920b6f"
+    }
+  },
+  "peer": {
+    "status": "INDEPENDENT FULL PASS strict trial gains, material gate nonwins",
+    "author": "5b8b3131ffd821502682572afab132e3face2a22",
+    "files": {
+      "alternate": "50970ae2b8652cfb13ae4c20bc1cf2794ea27629",
+      "rows": "4ca6488ff1026eeb535cccc1a06563f2976d2d62",
+      "sources": "d7447c89cb0b1971d26976b3865287046efbcf95",
+      "readme": "07f0e7f26e8a2f9e5191871698efb990579098a3"
+    },
+    "Utight": [
+      {
+        "r": "0.2",
+        "total": [
+          "355688927058243",
+          "355688927058265"
+        ],
+        "perElectron": [
+          "254063519327",
+          "254063519328"
+        ]
+      },
+      {
+        "r": "0.3",
+        "total": [
+          "149756153062957",
+          "149756153062972"
+        ],
+        "perElectron": [
+          "106968680759",
+          "106968680760"
+        ]
+      },
+      {
+        "r": "0.4",
+        "total": [
+          "79492678531523",
+          "79492678531535"
+        ],
+        "perElectron": [
+          "56780484665",
+          "56780484666"
+        ]
+      },
+      {
+        "r": "0.6",
+        "total": [
+          "31042483647558",
+          "31042483647566"
+        ],
+        "perElectron": [
+          "22173202605",
+          "22173202606"
+        ]
+      }
+    ],
+    "trueGainLower": [
+      "0.001156982548",
+      "0.002299290350",
+      "0.003598669587",
+      "0.006251474636"
+    ]
+  },
+  "inputs": {
+    "matrix": "df0360aba85be6ba830498d5fccedf589f10a451",
+    "q": "fff5b3354379c98852ff2e9c63fd44e273bdfffd",
+    "constants": "70e8e64264ceed8314470f6bd3c3aedaea9f2b4e",
+    "rows": "fc2b9707e8f39e9193d2a0cc45e6d5b187007431"
+  }
+}

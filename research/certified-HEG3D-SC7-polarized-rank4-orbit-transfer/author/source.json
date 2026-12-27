@@ -1,0 +1,96 @@
+[
+  {
+    "path": "data/HEG3D/sc_7_P_7_0_1.json",
+    "sha": "0af3a90d457381eec694cb4f99f8217d96bcd5f7",
+    "params": {
+      "N_up": 7,
+      "N_dn": 0,
+      "rs": 1,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "sc",
+    "boundary": "P",
+    "rows": [
+      {
+        "method": "VMC",
+        "energy": 7.8427475,
+        "sigma": 0.0000245,
+        "reevaluated": null,
+        "bound_type": "variational",
+        "reference": "M. Wilson, S. Moroni, M. Holzmann, N. Gao, F. Wudarski, T. Vegge & A. Bhowmik, Neural network ansatz for periodic wave functions and the homogeneous electron gas, Phys. Rev. B 107, 235139 (2023), arXiv:2202.04622, doi:10.1103/PhysRevB.107.235139"
+      },
+      {
+        "method": "VMC",
+        "energy": 7.8425025,
+        "sigma": 0.0000245,
+        "reevaluated": null,
+        "bound_type": "variational",
+        "reference": "M. Wilson, S. Moroni, M. Holzmann, N. Gao, F. Wudarski, T. Vegge & A. Bhowmik, Neural network ansatz for periodic wave functions and the homogeneous electron gas, Phys. Rev. B 107, 235139 (2023), arXiv:2202.04622, doi:10.1103/PhysRevB.107.235139"
+      },
+      {
+        "method": "VMC",
+        "energy": 7.84294,
+        "sigma": 0.00007,
+        "reevaluated": null,
+        "bound_type": "variational",
+        "reference": "M. Wilson, S. Moroni, M. Holzmann, N. Gao, F. Wudarski, T. Vegge & A. Bhowmik, Neural network ansatz for periodic wave functions and the homogeneous electron gas, Phys. Rev. B 107, 235139 (2023), arXiv:2202.04622, doi:10.1103/PhysRevB.107.235139"
+      },
+      {
+        "method": "FN-DMC",
+        "energy": 7.8428,
+        "sigma": 0.000035,
+        "reevaluated": null,
+        "bound_type": "projected",
+        "reference": "M. Wilson, S. Moroni, M. Holzmann, N. Gao, F. Wudarski, T. Vegge & A. Bhowmik, Neural network ansatz for periodic wave functions and the homogeneous electron gas, Phys. Rev. B 107, 235139 (2023), arXiv:2202.04622, doi:10.1103/PhysRevB.107.235139"
+      }
+    ]
+  },
+  {
+    "path": "data/HEG3D/sc_7_P_7_0_2.json",
+    "sha": "babd564ed9693fb056c719834bd6912af5836128",
+    "params": {
+      "N_up": 7,
+      "N_dn": 0,
+      "rs": 2,
+      "twist": "Gamma"
+    },
+    "model": "HEG3D",
+    "lattice": "sc",
+    "boundary": "P",
+    "rows": [
+      {
+        "method": "VMC",
+        "energy": 0.776181,
+        "sigma": 0.0000175,
+        "reevaluated": null,
+        "bound_type": "variational",
+        "reference": "M. Wilson, S. Moroni, M. Holzmann, N. Gao, F. Wudarski, T. Vegge & A. Bhowmik, Neural network ansatz for periodic wave functions and the homogeneous electron gas, Phys. Rev. B 107, 235139 (2023), arXiv:2202.04622, doi:10.1103/PhysRevB.107.235139"
+      },
+      {
+        "method": "VMC",
+        "energy": 0.77595,
+        "sigma": 0.000007,
+        "reevaluated": null,
+        "bound_type": "variational",
+        "reference": "M. Wilson, S. Moroni, M. Holzmann, N. Gao, F. Wudarski, T. Vegge & A. Bhowmik, Neural network ansatz for periodic wave functions and the homogeneous electron gas, Phys. Rev. B 107, 235139 (2023), arXiv:2202.04622, doi:10.1103/PhysRevB.107.235139"
+      },
+      {
+        "method": "VMC",
+        "energy": 0.7763105,
+        "sigma": 0.0000105,
+        "reevaluated": null,
+        "bound_type": "variational",
+        "reference": "M. Wilson, S. Moroni, M. Holzmann, N. Gao, F. Wudarski, T. Vegge & A. Bhowmik, Neural network ansatz for periodic wave functions and the homogeneous electron gas, Phys. Rev. B 107, 235139 (2023), arXiv:2202.04622, doi:10.1103/PhysRevB.107.235139"
+      },
+      {
+        "method": "FN-DMC",
+        "energy": 0.776153,
+        "sigma": 0.000014,
+        "reevaluated": null,
+        "bound_type": "projected",
+        "reference": "M. Wilson, S. Moroni, M. Holzmann, N. Gao, F. Wudarski, T. Vegge & A. Bhowmik, Neural network ansatz for periodic wave functions and the homogeneous electron gas, Phys. Rev. B 107, 235139 (2023), arXiv:2202.04622, doi:10.1103/PhysRevB.107.235139"
+      }
+    ]
+  }
+]

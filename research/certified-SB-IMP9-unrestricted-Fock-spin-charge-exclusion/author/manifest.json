@@ -1,0 +1,27 @@
+{
+  "title": "SB-IMP_9 all Fock ground charge and spin exclusion",
+  "predecessor": "20d2e6c941b20ccf4372954404226078b40b4530",
+  "files": {
+    "q45_00.json": "4c62d93324eaaf8df6e04c6ed671c68311b02641",
+    "q45_01.json": "cf12cf3e9e8fff37ff7e22a057a8d365192a0dbd",
+    "q45_02.json": "b2a6d6244d8161e3d90daabd7eabc5c7dbf45ccc",
+    "q45_03.json": "701e1664941c58d055134e46072377c13fb4e9ee",
+    "q45_04.json": "3f91b869de0c2e69b9d3618e9403d3b0acc7c0d8",
+    "q45_05.json": "68487df9c0cdca20d82aaf570efa803bebcf980e",
+    "q45_06.json": "0353832114936a8bbbc3210c0634cbdf5385db03",
+    "q45_07.json": "57f3329f05c658cedec882a11ec205dc2ba882d5",
+    "q45_08.json": "79a2eb7307c68c699be5ee2b60f0d1999eaaaf03",
+    "q46_00.json": "35d708bc4aa047bc1e6b56fa3d24171cc15227a9",
+    "q46_01.json": "0265caed03cab376ec6d4dbb729a50c180cd5506",
+    "q46_02.json": "f0c9cd42cec210432c4eddfe0ab4477aa13dec79",
+    "q46_03.json": "a99f30ab9d2f98c1b07b6856066273187c902166",
+    "q46_04.json": "383eee9891e80ba0afd1d0040e6fda1bf9cbad10",
+    "q46_05.json": "95ae27300882e69f46df73bf0a6bfb82c93a4918",
+    "q46_06.json": "4802346c0ab4fd9d0ad34fe716b249b345a0dcb1",
+    "q46_07.json": "cc42461bacd67feedc0c07c2d35b369c5debdb33",
+    "source.json": "69ec804545b8c93f5f432f7218f5f7d3dd3a2bb0",
+    "verify.js": "6081b55e409bab30d85db8847dc02ef595552ce0",
+    "rows.json": "20a35f62798e9aa52969c549b5bfde515849291e",
+    "README.md": "919e28752517cf64f0a876ace8a54bf5cd9f9b94"
+  }
+}

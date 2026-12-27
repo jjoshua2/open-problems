@@ -358,8 +358,8 @@ Do not use a certified upper as an exact floor or infer an actual physical phase
 
 | Instance | Physical upper | QMBL storage upper | Witness | Comparator | Proof |
 |---|---:|---:|---|---|---|
-| HEG3D/sc_7_P_7_0_1 | 8753433997/7812500000 Ha/e (outward) | 61274037979/7812500000 Ha total (outward) | Explicit polarized SC7 P Gamma zero-momentum C14 CID plus 64 selected cubic-reference-character triple orbits, exact integer q and signed pair contractions; same rs1-selected support, separate coefficient retune at rs1. First dedicated exact finite U, strict vs independently evaluated HF 1.131261916704. | Nominal VMC 1.1203575 Ha/e stronger; no record. | [Independent exact audit](research/certified-HEG3D-SC7-CID-triple-density-transfer/independent/INDEPENDENT_AUDIT.md) |
-| HEG3D/sc_7_P_7_0_2 | 111039644167/1000000000000 Ha/e (outward) | 777277509169/1000000000000 Ha total (outward) | Explicit polarized SC7 P Gamma zero-momentum C14 CID plus 64 selected cubic-reference-character triple orbits, exact integer q and signed pair contractions; same rs1-selected support, separate coefficient retune at rs2. First dedicated exact finite U, strict vs independently evaluated HF .120796391993. | Nominal VMC .110850 Ha/e stronger; historical numerical cut9 FCI .110958650 also stronger; no record. | [Independent exact audit](research/certified-HEG3D-SC7-CID-triple-density-transfer/independent/INDEPENDENT_AUDIT.md) |
+| HEG3D/sc_7_P_7_0_1 historical | 8753433997/7812500000 Ha/e (outward) | 61274037979/7812500000 Ha total (outward) | Explicit polarized SC7 P Gamma zero-momentum C14 CID plus 64 selected cubic-reference-character triple orbits, exact integer q and signed pair contractions; same rs1-selected support, separate coefficient retune at rs1. First dedicated exact finite U, strict vs independently evaluated HF 1.131261916704. | Nominal VMC 1.1203575 Ha/e stronger; no record. | [Independent exact audit](research/certified-HEG3D-SC7-CID-triple-density-transfer/independent/INDEPENDENT_AUDIT.md) |
+| HEG3D/sc_7_P_7_0_2 historical | 111039644167/1000000000000 Ha/e (outward) | 777277509169/1000000000000 Ha total (outward) | Explicit polarized SC7 P Gamma zero-momentum C14 CID plus 64 selected cubic-reference-character triple orbits, exact integer q and signed pair contractions; same rs1-selected support, separate coefficient retune at rs2. First dedicated exact finite U, strict vs independently evaluated HF .120796391993. | Nominal VMC .110850 Ha/e stronger; historical numerical cut9 FCI .110958650 also stronger; no record. | [Independent exact audit](research/certified-HEG3D-SC7-CID-triple-density-transfer/independent/INDEPENDENT_AUDIT.md) |
 
 ## Actual finite O144 TFIsing exact width-13 positive NN+diagonal Rayleigh trials
 
@@ -623,7 +623,7 @@ Original Dec23 complete rank-two 8645 support archived in cd961a412b0406faf65597
 
 | Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
 |---|---:|---:|---|---|---|
-| Impurity/SB-IMP_9 | -5243564242351/500000000000 total | -10.487128484702 total | Explicit inverse exact bath unitary and alternating chain sign gauge 63504-state fixed5+5 positive integer Rayleigh | First dedicated known ED calibration, upper valid in stated 5+5 and variationally also all Fock; fixed-sector lower separately, old all-Fock lower unchanged, no grand ground identification | [Independent FULL PASS](research/certified-SB-IMP9-fixed-5plus5-exact-calibration/independent/README.md) |
+| Impurity/SB-IMP_9 historical | -5243564242351/500000000000 total | -10.487128484702 total | Explicit inverse exact bath unitary and alternating chain sign gauge 63504-state fixed5+5 positive integer Rayleigh | First dedicated known ED calibration, upper valid in stated 5+5 and variationally also all Fock; fixed-sector lower separately, old all-Fock lower unchanged, no grand ground identification | [Independent FULL PASS](research/certified-SB-IMP9-fixed-5plus5-exact-calibration/independent/README.md) |
 
 ## SC14 rs=.3/.4 transferred 25 complete disconnected rank4 orbit extension (nested history)
 
@@ -644,3 +644,18 @@ Same unchanged historical rs1 support ranking, first100 product orbits6768 state
 | HEG3D/sc_14_P_7_7_0.3 | 37439038265743/3500000000000 Ha/e | 149.756153062972 Ha total | Explicit 17213 determinant signed continuum CI Rayleigh, independently exact 304 orbit Gram | Strict U gain but .01 Ha material gate nonwin; no official record | [Independent FULL PASS](research/certified-HEG3D-SC14-expanded-100-rank4-27-rank3-CI/independent/README.md) |
 | HEG3D/sc_14_P_7_7_0.4 | 15898535706307/2800000000000 Ha/e | 79.492678531535 Ha total | Explicit 17213 determinant signed continuum CI Rayleigh, independently exact 304 orbit Gram | Strict U gain but .01 Ha material gate nonwin; no official record | [Independent FULL PASS](research/certified-HEG3D-SC14-expanded-100-rank4-27-rank3-CI/independent/README.md) |
 | HEG3D/sc_14_P_7_7_0.6 | 15521241823783/7000000000000 Ha/e | 31.042483647566 Ha total | Explicit 17213 determinant signed continuum CI Rayleigh, independently exact 304 orbit Gram | Strict U gain but .01 Ha material gate nonwin; no official record | [Independent FULL PASS](research/certified-HEG3D-SC14-expanded-100-rank4-27-rank3-CI/independent/README.md) |
+
+## SB-IMP_9 unrestricted all-Fock bracket, same previously active exact upper
+
+| Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
+|---|---:|---:|---|---|---|
+| Impurity/SB-IMP_9 | -5243564242351/500000000000 total | -10.487128484702 total | Same explicit exact inverse bath unitary fixed5+5 Rayleigh; all120 other ranks now excluded | Known ED calibration; unchanged numerical upper, new unrestricted all-Fock lower and unique S0 N10 ground, no same-sector first gap | [Independent FULL PASS](research/certified-SB-IMP9-unrestricted-Fock-spin-charge-exclusion/independent/README.md) |
+
+## Actual SC7 polarized rs1/2 transferred 100 complete disconnected rank4 orbits
+
+Same fixed7+0 cubic Γ, unchanged rs1 support selection and heldout rs2 same support retune, complete literal8428 determinants/232 signed dirs. Independent 778656 compatible pairs,757710 nonzero products/16599 orbits, top100 signed3927 rank4 states, all53824 matrix entries and16 exact controls. Exact per-e U1.120389782596/.110897821348, total safe exact multiply7. True witness gains49.768857/141.822737 µHa/e vs old intervals, both initial 10µ gate pass. Nominal VMC stronger; numerical cut9 separate (not rigorous), fixed-coefficient postfit and cross-density controls retained.
+
+| Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
+|---|---:|---:|---|---|---|
+| HEG3D/sc_7_P_7_0_1 | 1.120389782596 Ha/e | 7.842728478172 Ha total | Explicit 8428 determinant signed polarized rank4 CI continuum Rayleigh | Strict active U gain; same fixed 7+0, material pass, nominal stronger; no record | [Independent FULL PASS](research/certified-HEG3D-SC7-polarized-rank4-orbit-transfer/independent/README.md) |
+| HEG3D/sc_7_P_7_0_2 | .110897821348 Ha/e | .776284749436 Ha total | Explicit same fixed-support 8428 determinant signed polarized rank4 CI continuum Rayleigh | Strict active U gain; heldout rs2 coefficient refit, material pass, nominal stronger; no record | [Independent FULL PASS](research/certified-HEG3D-SC7-polarized-rank4-orbit-transfer/independent/README.md) |

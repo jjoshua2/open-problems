@@ -1,0 +1,10 @@
+{
+  "status": "independent FULL PASS with directed negative-control correction and oracle-base scope",
+  "author": "698c3d4dd2968c609bd01af6108d299ab34fa8f8",
+  "files": {
+    "README.md": "bf0288ea3ae6a4d447ed6cd7c0476cb4c003e6a8",
+    "alternate.js": "601b3f7f21df3f93022416dc3e2cbd0274a63322",
+    "rows.json": "09b37061148d52c2e6de7d38a94ed446229c5f14",
+    "source.json": "844907f3598fae7ca1f59639a8d5330bc8142df3"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "title": "SC7 polarized disconnected rank4 orbit transfer actual rs1 and rs2",
+  "files": {
+    "buildCID.js": "1826a005ade32a5bdefe9db1c6835d48e69060b2",
+    "buildTriples.js": "dfee1604e28621154f5aa8deb52002f07cd11f54",
+    "priorSelection.json": "a59e98eb9049d3d16c4d19902cd3990c89caffa8",
+    "priorRows.json": "e3b8ee23ff0f556fe8209bd34c31bf46a82067df",
+    "matrix.js": "e87df4417fd145a1ac9593e419aab31eca760be6",
+    "exact.js": "d13fb5658165670ba8cf2fa2b65863ec24d53a29",
+    "product.js": "27e38cc57a788da9ec2441686069c1fe1e81f050",
+    "selected.json": "d25a1a9f798c5f4a39036f3846026047f17c456d",
+    "matrix.json": "181bd1c73d3ddfb855dd13131dec99cc8476a9a0",
+    "q.json": "6885b233cfd2de3f41605f63382386d1d4c21c90",
+    "controls.js": "39fbf4d9a56e5f0e7249ad4376c68f2a9b240a63",
+    "rows.json": "f9a6a1960d449dc8797167c96a7cbbb840893be9",
+    "source.json": "3822cfc5024facf9b87816b97eb44eaaac50ae35",
+    "replay.js": "8a68aedb132e5fd8ad777b806048242cb9406d84",
+    "README.md": "2e5c55e563ba3a4b9314da488d308852a3bfa019"
+  }
+}
