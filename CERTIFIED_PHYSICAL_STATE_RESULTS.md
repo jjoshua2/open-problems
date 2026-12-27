@@ -2865,3 +2865,17 @@ Fixed-M_z=0 finite canonical Gibbs only, P(S≥m)=Z_m/Z_0 by SU2 one state per w
 | .2 | .980749169721721096 | [.003074072322343994,.019250830278278904] | .016176757955934910 |
 
 Both rank2 lower >.0001 prereg, no finite orbital cutoff, no single determinant exactness. HF overlap² upper .999165008801699111/.996875381480155855 and expected outside count≥.001669982396601778/.006249237039688290; no specific orbital population. Opposite-spin channel .1≥.000031547371967237, .2 opposite and both same-spin lower0 nonwins; no pairing order. Full fixed-N magnetic extension via SU2 integer-spin M0, not arbitrary grand-canonical or size. K≥13 on full-N HF-perp, minmax at .2 λ1≥375.538666552147, hence unique finite full-N global singlet P=0 ground and gap≥19.849739493882 Ha. .1 same-affine pole1601.102924484674 is weaker than already registered λ1≥1615, preserved nonwin, no downgrade of prior gap. No first excited identity/multiplicity, TDL or phase, no energy endpoint changed.
+
+
+## SC14 actual rs=.3/.4 heldout full-N magnetic gap, unique singlet P0 and rank2 support
+
+[Author](research/certified-HEG3D-SC14-rs03-rs04-heldout-rank2-full-N-gap/README.md), [independent FULL PASS](research/certified-HEG3D-SC14-rs03-rs04-heldout-rank2-full-N-gap/independent/README.md), [exact two heldout rows](research/certified-HEG3D-SC14-rs03-rs04-heldout-rank2-full-N-gap/rows.json), [prior rs.1/.2 method](research/certified-HEG3D-SC14-true-ground-rank2-support-full-N-gap/README.md). Actual full continuum 3D finite cubic SC Γ N14, balanced7+7, rs=.3/.4 predeclared same frozen R24 HF column and same rs1 donor L7.105686, no donor/shell retune. Current energies L149.3/78.85 and U149.756153062972/79.492678531535 Ha total. Earlier momentum constraints retained nonzero candidates; P0 is **newly proved**, not assumed. Full fixed-N donor extends via SU2 even integer spin representations containing M0, affine H(r)=(1−r)T(r)+H(1)/r≥aK+b0, all magnetic sectors and momenta. Unique free closed-shell HF at K12; HF-perp K≥13, codim-one minmax gives ordered λ1≥155.911823103612/81.516134353527 >U and unique full-N ground, overlap with S0/P0 HF nonzero implies actual S0 P0. Finite gaps ≥6.155670040640/2.023455821992 Ha. No first excited spin/momentum/identity/multiplicity, no GC or other N.
+
+Only after global result use P0 HF-perp K≥14 by integer parity. Same positive compressed A resolvent spectral inequality A⁻²≤A⁻¹/g as prior, exact 3D Coulomb L² operator domain and complete signed R24+infinite tail HF-column B (reused no new enumeration), exact direct HF and scale, Cauchy eigen-row into rank2. No 2D transfer.
+
+| rs | Actual ground HF overlap² interval | Actual rank2 probability interval | rank ≥3 upper |
+|---|---:|---:|---:|
+| .3 | [.939040447847632675,.993443062501729500] | [.006197868561666208,.060959552152367325] | .054761683590701117 |
+| .4 | [.849568857974826728,.989142122769140728] | [.009325772451412350,.150431142025173272] | .141105369573760922 |
+
+Both heldout rank2 lower ≥.0001 target and finite gap positive without retuning; improved HF lower relative simpler pole .839697456746992034/.539923010071376014. Outside-filled shell expected electron count lower .013113874996541000/.021715754461718544, no specific orbital population. Both same/opposite spin separate channel lower0 at both densities (all4 nonwins), not actual absence. Prior .1/.2 preserved, no inference actual density monotonicity from separate endpoints, pairing/spin order, TDL/phase or energy endpoint.
