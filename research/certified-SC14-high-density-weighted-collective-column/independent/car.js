@@ -1,0 +1,8 @@
+function car(){
+const ks=[];for(let x=-1;x<=1;x++)for(let y=-1;y<=1;y++)for(let z=-1;z<=1;z++)if(x*x+y*y+z*z<=1)ks.push([x,y,z]);let norm=a=>a.reduce((s,x)=>s+x*x,0),id=(a,sp)=>sp*343+(a[0]+3)*49+(a[1]+3)*7+a[2]+3,occ=[];for(let sp=0;sp<2;sp++)for(let a of ks)occ.push({a,sp,k:id(a,sp)});occ.sort((a,b)=>a.k-b.k);let hf=occ.map(a=>a.k),n=0,same=0,zero=0,signs=[0,0];
+function apply(v,k,cre){let j=v.findIndex(x=>x>=k);if(j<0)j=v.length;if(cre){if(v[j]===k)return null;return {v:[...v.slice(0,j),k,...v.slice(j)],sg:j%2?-1:1}}if(v[j]!==k)return null;return{v:[...v.slice(0,j),...v.slice(j+1)],sg:j%2?-1:1}}
+function transfer(a,b,p,r){let v=hf,sg=1;for(let [k,create]of [[a,false],[b,false],[r,true],[p,true]]){let z=apply(v,k,create);if(!z)return null;v=z.v;sg*=z.sg}return{v,sg}}
+for(let i=0;i<occ.length;i++)for(let j=i+1;j<occ.length;j++)for(let x=-2;x<=2;x++)for(let y=-2;y<=2;y++)for(let z=-2;z<=2;z++){let a=occ[i],b=occ[j],p=a.a.map((v,k)=>v+[x,y,z][k]),r=b.a.map((v,k)=>v-[x,y,z][k]);if(norm(p)<=1||norm(r)<=1)continue;let P=id(p,a.sp),R=id(r,b.sp);if(P===R)continue;let t=transfer(a.k,b.k,P,R);if(!t||t.v.length!==14||t.v.filter(x=>!hf.includes(x)).length!==2)throw Error("CAR");n++;signs[t.sg===1?0:1]++;
+if(a.sp===b.sp){let u=transfer(a.k,b.k,R,P);if(!u||u.sg!==-t.sg||u.v.join()!=t.v.join())throw Error("exchange sign");let d=x*x+y*y+z*z,e=norm(r.map((v,k)=>v-a.a[k]));if(!d||!e)throw Error("zero transfer");if(d===e)zero++;same++}}
+return{n,same,zero,signs}
+}return car;
