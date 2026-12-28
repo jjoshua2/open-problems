@@ -1,0 +1,12 @@
+function check(){
+const pc=x=>{let n=0;for(;x;x&=x-1)n++;return n},lad=(w,i,create)=>{if(Boolean(w>>i&1)===create)return null;return[w^(1<<i),pc(w&((1<<i)-1))%2?-1:1]},hop=(w,i,j)=>{let a=lad(w,j,false);if(!a)return null;let b=lad(a[0],i,true);return b?[b[0],a[1]*b[1]]:null};
+let M=[new Int32Array(256),new Int32Array(256)];for(let s=0;s<2;s++)for(let w=0;w<16;w++)for(let [i,j]of[[2*s,2*s+1],[2*s+1,2*s]]){let x=hop(w,i,j);if(x)M[s][x[0]*16+w]+=x[1]}
+let mul=(a,b)=>{let c=new Int32Array(256);for(let i=0;i<16;i++)for(let j=0;j<16;j++)for(let k=0;k<16;k++)c[i*16+j]+=a[i*16+k]*b[k*16+j];return c},eq=(a,b)=>a.every((v,i)=>v===b[i]),Id=Int32Array.from({length:256},(_,i)=>Number(Math.floor(i/16)===i%16));let D=M.map(x=>mul(x,x));for(let s=0;s<2;s++)for(let w=0;w<16;w++)for(let z=0;z<16;z++)if(D[s][z*16+w]!==Number(w===z&&((w>>(2*s)&1)!==(w>>(2*s+1)&1))))throw Error("B square");if(!eq(mul(M[0],M[1]),mul(M[1],M[0])))throw Error("commute");
+let powers=M.map(x=>{let a=[Id];for(let i=0;i<4;i++)a.push(mul(a.at(-1),x));return a}),diag=0;for(let i=0;i<=4;i++)for(let j=0;j<=4;j++){let a=mul(powers[0][i],powers[1][j]);for(let w=0;w<16;w++){let v=i%2||j%2?0:(i?D[0][w*16+w]:1)*(j?D[1][w*16+w]:1);if(a[w*16+w]!==v)throw Error("power");diag++}}
+let hist=[0,0,0],poly=[[0,0,0],[0,0,0],[0,0,0]],weight=(u,d)=>u===d?[0,1]:[1,-1];for(let w=0;w<16;w++){let u=w&1,v=w>>2&1,up=w>>1&1,vp=w>>3&1,a=weight(u,v),b=weight(up,vp),p=[a[0]*b[0],a[0]*b[1]+a[1]*b[0],a[1]*b[1]],x=Number(u!==up),y=Number(v!==vp);for(let k=0;k<3;k++){poly[0][k]+=p[k];poly[1][k]+=(x+y)*p[k];poly[2][k]+=x*y*p[k]}}
+if(JSON.stringify(poly)!=="[[4,0,0],[4,0,0],[2,-4,4]]")throw Error("mgf");
+let n=8,p=4,edges=[];for(let y=0;y<2;y++)for(let x=0;x<4;x++){let i=x+4*y;edges.push([i,(x+1)%4+4*y]);if(y===0)edges.push([i,i+4])}let masks=Array.from({length:256},(_,i)=>i).filter(w=>pc(w)===p),counts=Array.from({length:5},()=>[0,0,0]),links=0;
+for(let u of masks)for(let d of masks){let c=pc(u&d),w=u|(d<<8),a=[0,0,0];for(let [i,j]of edges)for(let sp of [0,1])for(let [k,l]of[[i,j],[j,i]]){let z=hop(w,k+8*sp,l+8*sp);if(!z)continue;links++;let c2=pc((z[0]&255)&(z[0]>>8)),delta=c2-c;if(Math.abs(delta)>1)throw Error("rank");a[delta+1]++;let rev=hop(z[0],l+8*sp,k+8*sp);if(!rev||rev[0]!==w||rev[1]!==z[1])throw Error("hermitian")}
+if(a[0]>6*c||a[1]>6*c||a[2]>6*(p-c))throw Error("count");for(let k=0;k<3;k++)counts[c][k]=Math.max(counts[c][k],a[k])}
+return{localWords:16,projectorMatrixEntries:512,commute:256,powers:diag,poly,toyWords:masks.length**2,toyLinks:links,toyMaxByD:counts}
+}return check;

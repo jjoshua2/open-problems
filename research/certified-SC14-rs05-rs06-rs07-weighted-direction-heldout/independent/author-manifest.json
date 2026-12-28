@@ -1,0 +1,12 @@
+{
+  "scope": "author exact partial; prereg primary nonwin",
+  "preregister": "6ce08de8f74bfc7b3262c2ac0e08533d35f86a67",
+  "note": "0bddc533801e24d57666b4224524ceaa19186864",
+  "source": "8a8b471c94b96822961bcf191afb9ed0b76d5cd4",
+  "code": "975fa714e43c8f6adbdd1cd9c94d73da37b43ea2",
+  "rows": "f1ab0c66ec7ab3734304498842b2183b420350cc",
+  "hist": "2cb6dcdf7b93ec587c192c35f1057e2b06de902e",
+  "prior": "b5462e3494c3435a8868161a51953fc6e0582ebe",
+  "lower": "296aadffa485e2030c3db43c623f54985be23e31",
+  "upper": "1ed214494a18b29aabdca5392a83ebe55fc9b76a"
+}

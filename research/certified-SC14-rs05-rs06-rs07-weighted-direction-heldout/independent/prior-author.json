@@ -1,0 +1,17 @@
+{
+  "pre": "af9604c4334e0f05647894120de935391c751e7f",
+  "pre2": "567d1f9534ab052e9f8c9a9fcb6973d51212cfd5",
+  "note": "779a0c5847a0182f1129625caf780b462d4762c1",
+  "hs": "2cb6dcdf7b93ec587c192c35f1057e2b06de902e",
+  "code": "e83873dc33c79d3fcd5cee7bd6da19282bbd43de",
+  "hcode": "ed49355d98ac1382627e8dc420481607b2577618",
+  "rows": "91ab516f1d8da054cd6ff2d9e6fd77b127d8aecf",
+  "src": "a6faeebe8070c75c91a111797476d3d648decdd8",
+  "prior": {
+    "ground02": "5088fd87d68812bb4402b2fd3b8c5749940b87ad",
+    "ground34": "d28c12e0d51f37b837b980ab5d53611d2c87586b",
+    "constants": "b1a3f267a7431730f5c70f1e14618c6fce0183b4",
+    "lower": "296aadffa485e2030c3db43c623f54985be23e31",
+    "upper": "1ed214494a18b29aabdca5392a83ebe55fc9b76a"
+  }
+}

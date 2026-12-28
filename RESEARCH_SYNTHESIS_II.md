@@ -913,3 +913,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Two optical moments tighten actual scalar ECP static response
 
 [Independent Li/Na PASS](research/certified-Li-Na-ECP-two-moment-static-polarizability/independent/README.md): combine exact nonlocal fsum, zeroth dipole moment and first-line weights with shared-dependent spectral inverse-gap convex bounds. Width reductions43–53% vs strongest f-only split; moment-only upper strongest, first-line upper dual NONWIN, NaBFD material upper gain misses. Named Li actual static response strictly lower than both Na, Na overlap; not generic elemental law or finite-field measurement.
+
+## Local SO4 spectrum and MGF sharpen actual spatial bounds beyond Pinsker
+
+[Independent Hubbard PASS](research/certified-Hubbard-local-spatial-entropy-NN-MI/independent/README.md): exact local D interval sets entropy, MGF witness gives stronger neighbor mutual information lower than simple hopping Pinsker on five finite systems. High-U material .05 failure retained, no sum/depth/phase. [Heldout SC14 weighted metric](research/certified-SC14-rs05-rs06-rs07-weighted-direction-heldout/independent/README.md): matched scalar improvement still grows at .5/.6/.7 but absolute alignment primary fails and ordinary nonwins. Same energy-metric method is not universal large angle certificate; endpoint monotonicity checked, no optimizer claim.
