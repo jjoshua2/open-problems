@@ -1978,3 +1978,11 @@ Actual exchange-odd fixed2↑1↓ seed26→38 exponent matrices, full uniform de
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | QDot2D/harmonic_3_O_2_1_w0.25 | 2.038908092529639 effective Ha | 2.038908092529639 | Exact angular-complete 426-dimensional curvature-selected finite minimum |
+
+## Actual Holstein P30 g.1.14891 local degree2 conditional correction material nonwin (December 28)
+
+Frozen strongest previous weighted retained-residual ψ U−3.151576101252 (812 nonzero physical charts), fixed original200 profiles and homogeneous degree2 local radius2,194 nonempty/1958 terms per arm. Equal-cost ordinary vs fixed mismatch+locality weight, full correction H action400 profiles/8751 terms, no rank sweep. Weighted U **−3.151580913576 t** gain≥4.812323µ; ordinary U−3.151578203908 gain≥2.102655µ; both5µ material NONWIN despite matched weighted advantage≥2.709667µ. Exact2×2 interval Sylvester at locked target precludes reaching5µ with any mixing in either separate fixed two-dimensional span; each finite minimum bracket width1e−12. Printed finite ED deficit213.441989601µ, 2.205% closure vs25% stretch NONWIN. Independent alternate string multiplicity action and distinct-mode binomial jets, all1,157,686 pair contractions/2840 grouped fields, independent130-digit directed exponentials408 arguments, all12 entries/ticks and strict Gram/PSD. No general impossibility, new lower or physical squeezing/phase. [Independent FULL PASS](research/Holstein-P30-g114891-local-quadratic-material-nonwin/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_30_P_f1_w0.5_g1.14891 | −3.151580913576 t | −3.151580913576 | Exact weighted local quadratic conditional correction, material nonwin |

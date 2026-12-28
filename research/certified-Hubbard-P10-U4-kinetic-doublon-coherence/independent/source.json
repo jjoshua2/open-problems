@@ -1,0 +1,1 @@
+{"path":"data/Hubbard/chain_10_P_5_4.json","sha":"d43c4917b733caa9803f026733c8a85cb911d4e2","model":"Hubbard","lattice":"chain","n_sites":10,"boundary":"P","params":{"Nf":5,"U":4},"instance_id":"Hubbard/chain_10_P_5_4"}

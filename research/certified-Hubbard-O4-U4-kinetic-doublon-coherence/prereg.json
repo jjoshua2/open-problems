@@ -1,0 +1,8 @@
+{
+  "actual": "Hubbard/chain_4_O_2_4",
+  "prior": "310b42c6c480f6b082c7a2fb5c11aa269783892e",
+  "peer": "b953f1db2f1adf7aba7f482c72efc156b96a5e3a",
+  "control": "same O4 2+2 t1, U0 analytic free off-list only; no claim second actual source or continuous coupling trend",
+  "observable": "P no doublons (at half filling all single), Q≥1; Kcross=PKQ+QKP, PKP=0, cross=2Ep exact eigenidentity. Complete CAR36 words, all directed hops. Actual ground from prior unique full spectrum and q residual, sharp trace distance for operator expectation; compare projected identity with sharp projector angle and both prior energy interval and tighter same-ray Temple interval (used only locally). U0 exact golden-ratio Slater control; true ground eigen checked.",
+  "gates": "actual U4 cross negative and fraction≥.5 of negative K; actual exceeds U0 control by ≥.1. Secondary identity interval width ≥20% smaller than direct sharp trace fidelity. No causal/phase, no claims on other finite U or energy endpoint registration."
+}

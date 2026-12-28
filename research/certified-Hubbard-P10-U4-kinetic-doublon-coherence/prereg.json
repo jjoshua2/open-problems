@@ -1,0 +1,12 @@
+{
+  "actual": "Hubbard/chain_10_P_5_4",
+  "source": "d43c4917b733caa9803f026733c8a85cb911d4e2",
+  "prior": "1775bd82989e90b16c70f3c26497c73d4aadea23",
+  "peer": "8ed973d508ca891f31ffc8e436860be53db471e0",
+  "q": "f41ef04d43cc756aab2fca495b165e42af396b40",
+  "certificate": "c6e92712bc324eabf91a29d0c6f0843f3679d343",
+  "temple": "5ad073a5cb475980c32303c500597f06f33f1b55",
+  "donor": "ecb6f1f5526dd6fe3604767eceb43e06aac43b35",
+  "scope": "fixed P10 5+5 periodic t1 U4 true unique full ground. P=D0 Q=D≥1, PKP=0 and cross=2Ep. Complete signed CAR and full ground residual; direct sharp pure trace metric using cross norm certified by fixed 32 power iterations on exact B B^T row-ratio (positive integers), same energy/fidelity. U0 same geometry analytical closed-shell off-list free control using full Vandermonde squared weights over252 per species, normalize exactly. No O4 numerical extrapolation.",
+  "gates": "cross negative and fraction≥.25, exceeds free control by ≥.1. Secondary identity/direct width ≥20% improvement; preserve stronger direct if identity nonwin. Separate geometry and actual U4 vs analytic U0 calibration only; no coupling trend/phase. Fixed no refit."
+}

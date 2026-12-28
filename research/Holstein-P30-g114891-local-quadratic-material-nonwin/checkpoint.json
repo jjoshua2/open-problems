@@ -1,0 +1,83 @@
+{
+  "pre": "bf628fc30a50b44d14f59d948cbcade3da1a41f8",
+  "build": "04f57b9102a3936e696e4557c2729a87d346912f",
+  "group": "a2d5b32dc1893746b58d2bf21887d31755ca17cf",
+  "ordinary": [
+    {
+      "sha": "0d8498f3bbbacfba273a3da6409d56ffadb9b80b",
+      "length": 39000
+    },
+    {
+      "sha": "40d7cf290b5f56302b6acd00f737578e492cef01",
+      "length": 39000
+    },
+    {
+      "sha": "83eb72451d735a7e30ade49f3481a6d8ed2f8c1c",
+      "length": 39000
+    },
+    {
+      "sha": "3d6fc04c371604a333147ccf4a1f3194af69eb0d",
+      "length": 39000
+    },
+    {
+      "sha": "53cab6613cbe7cf4c20fd982f32b382480e7929f",
+      "length": 39000
+    },
+    {
+      "sha": "8aef1750effeffcc46216704a9ff1f8464badc15",
+      "length": 39000
+    },
+    {
+      "sha": "81423262d829a5458df6b71102af0ec817c983bb",
+      "length": 39000
+    },
+    {
+      "sha": "d6bb26e2536a74c550f862596a61163dafc6c57a",
+      "length": 39000
+    },
+    {
+      "sha": "8003495057ef615dac3a7840649de10bedd3e53f",
+      "length": 39000
+    },
+    {
+      "sha": "6fdf30831750594e49bd149a7eec1a8185935dca",
+      "length": 39000
+    },
+    {
+      "sha": "3e3575a06171f3ecc30f29a8e5675bdd9a249ffe",
+      "length": 39000
+    },
+    {
+      "sha": "0996161779f9a95b418e81dbc5bd8bca9b6b9d95",
+      "length": 39000
+    },
+    {
+      "sha": "b9556ad65806f6c4bb498a536eb32c79fe729036",
+      "length": 12699
+    }
+  ],
+  "counts": {
+    "psi": [
+      812,
+      8281
+    ],
+    "ordinary": [
+      194,
+      1958
+    ],
+    "weighted": [
+      194,
+      1958
+    ],
+    "Hord": [
+      400,
+      8751
+    ],
+    "Hweight": [
+      400,
+      8751
+    ],
+    "wmin": "215517",
+    "wmax": "1000000"
+  }
+}

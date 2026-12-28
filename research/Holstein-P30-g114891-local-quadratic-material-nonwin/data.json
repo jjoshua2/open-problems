@@ -1,0 +1,74 @@
+{
+  "checkpoint": "0aab0e4e412a505a87c3eef8b28acc89f64efe79",
+  "weighted": [
+    {
+      "sha": "4eb4c69cbb6572017079ddda1a108fcb793de902",
+      "length": 39000
+    },
+    {
+      "sha": "b195acc681dd6ffdae6daef9da2e429fd4b0bbc1",
+      "length": 39000
+    },
+    {
+      "sha": "cbdbe3432d86b411db7dcb18901256293947b2b9",
+      "length": 39000
+    },
+    {
+      "sha": "676d33b479af4d2f4827f928676da22059b7ac17",
+      "length": 39000
+    },
+    {
+      "sha": "8491787fa05a79120a18164733f8b198561ff990",
+      "length": 39000
+    },
+    {
+      "sha": "207f1d524eb81c5d283906c84d9f9c5c9fc486e7",
+      "length": 39000
+    },
+    {
+      "sha": "5383653d452b677571d8e47d521e6cff74a99dbd",
+      "length": 39000
+    },
+    {
+      "sha": "0db785b6a6fb645d4e13ddaed7eacc46e03b678e",
+      "length": 39000
+    },
+    {
+      "sha": "d2b89962f56315ebf533576673c6f93f92e27dd7",
+      "length": 39000
+    },
+    {
+      "sha": "903ed97006637c7c333e8b21441340c54c3e9fa2",
+      "length": 39000
+    },
+    {
+      "sha": "4eaa5e20af3a08ca91972fe4151834a168463e70",
+      "length": 39000
+    },
+    {
+      "sha": "7d23e69315129c2b4e96c3a4088eca35ae2a1135",
+      "length": 39000
+    },
+    {
+      "sha": "1f97a55886e1ce7ba233c4d3556af94f664569dc",
+      "length": 24395
+    }
+  ],
+  "fit": "3475d2685b04b2cc43ef2f14396d3af493adb369",
+  "gatesCode": "12a0bf9ba94dfeae9e7f9f3164ececd142ac175c",
+  "exact": [
+    {
+      "sha": "905f3f41530ad7da3829de34b3d84112488304af",
+      "length": 39000
+    },
+    {
+      "sha": "5226ec7b9190b895f931c1f0e2106d7ff8acead0",
+      "length": 39000
+    },
+    {
+      "sha": "8752cef8e77d4e864e511c54a3feb651848770e0",
+      "length": 23377
+    }
+  ],
+  "gates": "407d34a089b095ed9fea7c3da7d4e1025ade6a26"
+}
