@@ -1,0 +1,22 @@
+{
+  "title": "Actual R10 full continuum H2 compact dipole triplet heldout material nonwin",
+  "prelock": "332f27500ec923951390d48a3ef29a3d483299d9",
+  "files": {
+    "README.md": "b8126663cf0d1aa90a791ce3cd48a6362a477c8f",
+    "verify.js": "61c971b3b045a574a1270ada6d53bb2bb543e0ff",
+    "rows.json": "662791de7f43256a13fe6ce63ce69c56dfbf28b4",
+    "source.json": "dafe8d464b069e7c3624cac6dd84a3ca989df737"
+  },
+  "parentR15": "102b62c4b6a6f146236cad969298aab37cb3c85a",
+  "priorFirstTriplet": "4485e8de665858d2fffeec8970d8d07df71564a9",
+  "results": {
+    "Utrip": "-0.999998898704587",
+    "previousU": "-0.999998443107",
+    "gainMicroHa": "0.455597587",
+    "gapUpperMicroHa": "47.001610413",
+    "binding": false,
+    "materialGap": false,
+    "controlShiftFemtoHa": "1962002906"
+  },
+  "scope": "fixed analytic R scaling, no refit; material nonwin, no active claim recommended"
+}
