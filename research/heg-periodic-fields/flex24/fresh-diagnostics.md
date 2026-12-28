@@ -44,3 +44,20 @@ The even and odd start groups are broad and narrow in HMC, crowded and dispersed
 | 32 crystal | .07595 ± .00033 | .00985 ± .00002 | .000528 ± .000007 | .000090 ± .000001 | .01256 ± .00014 |
 
 The first four columns are charge powers $S(q)/N$. Both twists separate the 32 states at the star, with .01159 and .01241 for G versus .07561 and .07629 for C. The two states are close at small q. Over the 5.6–6.4 shell the connected disjoint real-space bond harmonic m=2 is −.000115 ± .000020 in G and −.000124 ± .000022 in C at 32. On the outer 7.8–9.2 shell the m=6 connected correlations are −.000016 ± .000067 and +.000734 ± .000083. The corresponding 31 outer values are +.000076 ± .000062 and +.000807 ± .000093. The latter contrast is consistent with persistent crystal alignment on the finite torus. There is no independent spin signature in this fully polarized sector. Compare [definitions](../grid/order.md), [all shells and twists](data/onpath.json) and [the R size comparison](grid.md).
+
+## Do repeated samples explain the Langevin warning?
+
+[Run-length diagnostic](wideholds.py) · [Observations, deletion errors and step splits](data/wideholds.json). Post hoc on the fluid trajectories. The threshold is squared log gradient per particle above 30 in the **new** state. Count adjacent exactly equal high-gradient values within each saved chain as a single visit for this diagnostic only. This is a proxy for a rejected sequence. Neither the energy nor the probability estimator drops repeats. The guide counts are raw before weighting. Its probabilities below include the correction.
+
+| $r_s$ | Sampler | Saved above 30 | Distinct runs | Chains hit, out of 48 | Longest run | $10^4 P$ |
+|---:|---|---:|---:|---:|---:|---:|
+|31|Direct HMC|46|34|27|4|2.340 ± .452|
+|31|Guided HMC|492|257|48|9|1.924 ± .210|
+|31|MALA|20|9|8|8|1.017 ± .483|
+|32|Direct HMC|54|31|23|7|2.747 ± .602|
+|32|Guided HMC|514|265|48|8|2.345 ± .259|
+|32|MALA|29|8|7|16|1.475 ± .852|
+
+At 32 twist 10 the five high-gradient MALA samples came in four runs on three chains out of 24. MALA minus guide occupancy in units of $10^{-4}$ is **−1.889 ± .514** (max block .484). At 11, 24 MALA samples came in just four runs. A single run contributes 16 of them. This is evidence against relying on MALA for a tail diagnostic at this budget. The four MALA runs at 10 are too few to take that nominal significance literally.
+
+For a fixed center $E_*=-30065$ at 32, measure the contribution of $1_{q/N>30}(E-E_*)$. At twist 10 it differs by −.008 ± .008 µHa/e between MALA and guide. At 11 the difference is −.121 ± .102. At 31 the analogous calculation around −30963 gives −.001 ± .015 pooled. The observed severe imbalance in B is much more sensitive to the tail. At 31 the MALA minus guide difference in the above-threshold portion of B alone is +7.25 µHa/e. Its direct second moment need not exist. The missing **unobserved** tail and any broader path bias cannot be bounded by these diagnostics. Guided-only results and a second independent parent law are important sensitivity tests.

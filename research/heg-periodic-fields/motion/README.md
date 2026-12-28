@@ -1,5 +1,7 @@
 # The polarized fluid and crystal near melting
 
+**Follow-up.** The [fresh Flex comparison, long kinetic tests and new angular amplitudes](../flex24/README.md) now have separate results. The historical estimates below are retained for comparison.
+
 **At 128 electrons and $r_s=31$ the answer depends on how the two trial states are optimized.** The directly sampled Cross fluid beats its projected crystal by **0.483 ± 0.078 µHa/e**. With one equally budgeted new Fourier step on each historical parent the margin is **0.180 ± 0.137**. Allowing new backflow and localization changes improves both Cross states. The crystal gained an extra **0.100 ± 0.023** compared with the fluid on HMC and **0.020 ± 0.034** on Langevin. Direct Flex energies need more precision. None of these results identifies a new phase.
 
 [CPU replay](replay.md) · [Primary plan](plan.md) · [Extensions](extension.md) · [Budgets and failed check](budget.md) · [Kinetic balance](kinetic-results.md) · [All absolute Refit energies, diagnostics and costs](data/panelR0R1.md) · [Earlier density grid](../grid/README.md)
