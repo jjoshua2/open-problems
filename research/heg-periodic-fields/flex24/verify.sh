@@ -11,7 +11,7 @@ done
 cp flex24/{*.cpp,*.py} "$tmp/flex24/"
 for card in flex24/data/*.json; do
     case "$card" in
-        */angularPool.json|*/fullPool*.json|*/overlap.json|*/carried.json|*/wideScore.json|*/widePool*.json|*/wideGrid.json|*/rs32Pool*.json)
+        */angularPool.json|*/fullPool*.json|*/overlap.json|*/carried.json|*/wideScore.json|*/widePool*.json|*/wideGrid.json|*/rs32Pool*.json|*/verified.json|*/innerPool.json|*/innerGrid*.json)
             ln -s "$root/$card" "$tmp/reference/" ;;
         *) ln -s "$root/$card" "$tmp/flex24/data/" ;;
     esac
@@ -44,6 +44,11 @@ for p in reference/rs32Pool*.json; do
     args=()
     for ((i=0;i<${#ids};i++)); do args+=("${ids:i:1}"); done
     run_heg flex24/at32.py pool "${args[@]}"
+done
+if [[ -f reference/verified.json ]]; then run_heg flex24/finalcheck.py --save flex24/data/verified.json; fi
+if [[ -f reference/innerPool.json ]]; then run_heg flex24/innerscore.py pool; fi
+for n in 64 128; do
+    if [[ -f reference/innerGrid$n.json ]]; then run_heg flex24/innergrid.py pool "$n"; fi
 done
 heg_cpu python3 - <<'PY'
 from pathlib import Path
