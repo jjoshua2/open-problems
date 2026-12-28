@@ -1,0 +1,202 @@
+{
+  "model": "Hubbard",
+  "lattice": "square",
+  "n_sites": 144,
+  "boundary": "P",
+  "params": {
+    "Nf": 63,
+    "U": -8
+  },
+  "instance_id": "Hubbard/square_144_P_63_-8",
+  "rows": [
+    {
+      "energy": -578.0304,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 126,
+      "einf": -220.5,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "SCALE",
+      "method_detail": "1 conv layer",
+      "method_as_published": "SCALE (1 conv layer), no symmetry projection",
+      "family": "CNN / ResNet",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Y. Gu, Z. Han, W. Li, Z. Xiao, T. Xiang, M. Qin, L. Wang & D. Lv, Pareto Frontier of Neural Quantum States: Scalable, Affordable, and Accurate Convolutional Backflow for Strongly Correlated Lattice Fermions, PRX Intelligence 1, 023001 (2026), arXiv:2604.25775, doi:10.1103/2kq2-5g5q",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-22",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-22",
+        "method": "source text of arXiv:2604.25775 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-4.0141",
+        "note": "Table IV (App. D, attractive Hubbard, t'=0, delta=1/8, PBC); columns 8x8 U=-2 | 8x8 U=-8 | 12x12 U=-2 | 12x12 U=-8; row SCALE, column 12x12 U=-8; sources/2604.25775.txt line 760; version read: arXiv v1 (sources/2604.25775.txt); APS copy not reached (403, 2026-10-16) | Eq. (8): H = -t sum_<ij> - t' sum_<<ij>> + U sum n_up n_dn, t = 1, U = 8, doping 1/8 (Sec. III), periodic unless the column says OBC; energies per site. Pinning fields only in pre-training (App. C).",
+        "secondary_of": null
+      },
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "LaQX",
+            "version": null,
+            "url": "https://github.com/bytedance/laqx"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "The NQS calculations use the LaQX codebase [48].",
+          "location": "PRX Intelligence 1, 023001 journal PDF (journals.aps.org/prxintelligence/pdf/10.1103/2kq2-5g5q), Data Availability; ref. [48] LAQX, https://github.com/bytedance/laqx (the arXiv text, sources/2604.25775.txt, has no such statement)",
+          "checked_on": "2026-10-23",
+          "pass": "passes/code/libraries-2026-10-23.json"
+        }
+      }
+    },
+    {
+      "energy": -578.2752,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 126,
+      "einf": -220.5,
+      "v_score": null,
+      "method": "FN-GFMC",
+      "ansatz": "SCALE",
+      "method_detail": "1 conv layer",
+      "method_as_published": "SCALE (1 conv layer) trial state + fixed-node GFMC",
+      "family": "AFQMC / GFMC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "Y. Gu, Z. Han, W. Li, Z. Xiao, T. Xiang, M. Qin, L. Wang & D. Lv, Pareto Frontier of Neural Quantum States: Scalable, Affordable, and Accurate Convolutional Backflow for Strongly Correlated Lattice Fermions, PRX Intelligence 1, 023001 (2026), arXiv:2604.25775, doi:10.1103/2kq2-5g5q",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-22",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-22",
+        "method": "source text of arXiv:2604.25775 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-4.0158",
+        "note": "Table IV (App. D, attractive Hubbard, t'=0, delta=1/8, PBC); columns 8x8 U=-2 | 8x8 U=-8 | 12x12 U=-2 | 12x12 U=-8; row SCALE+GFMC, column 12x12 U=-8; sources/2604.25775.txt line 761; version read: arXiv v1 (sources/2604.25775.txt); APS copy not reached (403, 2026-10-16) | Eq. (8): H = -t sum_<ij> - t' sum_<<ij>> + U sum n_up n_dn, t = 1, U = 8, doping 1/8 (Sec. III), periodic unless the column says OBC; energies per site. Pinning fields only in pre-training (App. C).",
+        "secondary_of": null
+      }
+    },
+    {
+      "energy": -578.2896,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 126,
+      "einf": -220.5,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "ACE",
+      "method_detail": "16 conv layers",
+      "method_as_published": "ACE (16 conv layers), no symmetry projection",
+      "family": "CNN / ResNet",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Y. Gu, Z. Han, W. Li, Z. Xiao, T. Xiang, M. Qin, L. Wang & D. Lv, Pareto Frontier of Neural Quantum States: Scalable, Affordable, and Accurate Convolutional Backflow for Strongly Correlated Lattice Fermions, PRX Intelligence 1, 023001 (2026), arXiv:2604.25775, doi:10.1103/2kq2-5g5q",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-22",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-22",
+        "method": "source text of arXiv:2604.25775 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-4.0159",
+        "note": "Table IV (App. D, attractive Hubbard, t'=0, delta=1/8, PBC); columns 8x8 U=-2 | 8x8 U=-8 | 12x12 U=-2 | 12x12 U=-8; row ACE, column 12x12 U=-8; sources/2604.25775.txt line 762; version read: arXiv v1 (sources/2604.25775.txt); APS copy not reached (403, 2026-10-16) | Eq. (8): H = -t sum_<ij> - t' sum_<<ij>> + U sum n_up n_dn, t = 1, U = 8, doping 1/8 (Sec. III), periodic unless the column says OBC; energies per site. Pinning fields only in pre-training (App. C).",
+        "secondary_of": null
+      },
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "LaQX",
+            "version": null,
+            "url": "https://github.com/bytedance/laqx"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "The NQS calculations use the LaQX codebase [48].",
+          "location": "PRX Intelligence 1, 023001 journal PDF (journals.aps.org/prxintelligence/pdf/10.1103/2kq2-5g5q), Data Availability; ref. [48] LAQX, https://github.com/bytedance/laqx (the arXiv text, sources/2604.25775.txt, has no such statement)",
+          "checked_on": "2026-10-23",
+          "pass": "passes/code/libraries-2026-10-23.json"
+        }
+      }
+    },
+    {
+      "energy": -578.3184,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 126,
+      "einf": -220.5,
+      "v_score": null,
+      "method": "FN-GFMC",
+      "ansatz": "ACE",
+      "method_detail": "",
+      "method_as_published": "ACE+GFMC (GFMC projection on the ACE trial state)",
+      "family": "AFQMC / GFMC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "Y. Gu, Z. Han, W. Li, Z. Xiao, T. Xiang, M. Qin, L. Wang & D. Lv, Pareto Frontier of Neural Quantum States: Scalable, Affordable, and Accurate Convolutional Backflow for Strongly Correlated Lattice Fermions, PRX Intelligence 1, 023001 (2026), arXiv:2604.25775, doi:10.1103/2kq2-5g5q",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-22",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-22",
+        "method": "source text of arXiv:2604.25775 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-4.0161",
+        "note": "Table IV (App. D, attractive Hubbard, t'=0, delta=1/8, PBC); columns 8x8 U=-2 | 8x8 U=-8 | 12x12 U=-2 | 12x12 U=-8; row ACE+GFMC, column 12x12 U=-8; sources/2604.25775.txt line 763; version read: arXiv v1 (sources/2604.25775.txt); APS copy not reached (403, 2026-10-16) | Eq. (8): H = -t sum_<ij> - t' sum_<<ij>> + U sum n_up n_dn, t = 1, U = 8, doping 1/8 (Sec. III), periodic unless the column says OBC; energies per site. Pinning fields only in pre-training (App. C).",
+        "secondary_of": null
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "checked_on": "2026-11-26",
+      "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+      "screened": [
+        "arXiv:2611.26604",
+        "arXiv:2611.16430",
+        "arXiv:2506.08329",
+        "arXiv:2602.02665"
+      ],
+      "found": 0,
+      "note": "Only papers whose tables matched the instance by size were read; not a citation screen."
+    }
+  ],
+  "url": "https://qmbl.org/i/Hubbard/square_144_P_63_-8/",
+  "per_site_divisor": 144,
+  "per_site_label": "E/site",
+  "best": {
+    "exact": null,
+    "variational": {
+      "energy": -578.2896,
+      "sigma": null,
+      "method": "VMC",
+      "ansatz": "ACE",
+      "method_detail": "16 conv layers",
+      "reference": "Y. Gu, Z. Han, W. Li, Z. Xiao, T. Xiang, M. Qin, L. Wang & D. Lv, Pareto Frontier of Neural Quantum States: Scalable, Affordable, and Accurate Convolutional Backflow for Strongly Correlated Lattice Fermions, PRX Intelligence 1, 023001 (2026), arXiv:2604.25775, doi:10.1103/2kq2-5g5q",
+      "bound_type": "variational",
+      "energy_per_site": -4.015899999999999
+    },
+    "projected": {
+      "energy": -578.3184,
+      "sigma": null,
+      "method": "FN-GFMC",
+      "ansatz": "ACE",
+      "method_detail": "",
+      "reference": "Y. Gu, Z. Han, W. Li, Z. Xiao, T. Xiang, M. Qin, L. Wang & D. Lv, Pareto Frontier of Neural Quantum States: Scalable, Affordable, and Accurate Convolutional Backflow for Strongly Correlated Lattice Fermions, PRX Intelligence 1, 023001 (2026), arXiv:2604.25775, doi:10.1103/2kq2-5g5q",
+      "bound_type": "projected",
+      "energy_per_site": -4.0161
+    },
+    "extrapolated": null,
+    "approximate": null,
+    "below_exact": []
+  },
+  "no_best_reason": null,
+  "record": {
+    "energy": -578.3184,
+    "sigma": null,
+    "method": "FN-GFMC",
+    "ansatz": "ACE",
+    "method_detail": "",
+    "reference": "Y. Gu, Z. Han, W. Li, Z. Xiao, T. Xiang, M. Qin, L. Wang & D. Lv, Pareto Frontier of Neural Quantum States: Scalable, Affordable, and Accurate Convolutional Backflow for Strongly Correlated Lattice Fermions, PRX Intelligence 1, 023001 (2026), arXiv:2604.25775, doi:10.1103/2kq2-5g5q",
+    "bound_type": "projected",
+    "energy_per_site": -4.0161
+  },
+  "no_record_reason": null
+}
