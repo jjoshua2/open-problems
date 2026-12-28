@@ -2190,3 +2190,12 @@ Actual Molecule/H4-g83eb24_q0_s0_none rectangular four proton coordinates (0,0,0
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Molecule/H4-g83eb24_q0_s0_none | −2.082996598751 Ha | −2.082996598751 | Exact full-continuum fixed polarized orbital CI variational upper |
+
+
+## Actual pyrochlore48 complementary resonance vs ordinary intergroup residual (December 28)
+
+Actual Heisenberg/pyrochlore-2x2x3_48_P periodic primitive 48 spin-half,144 edges,24 tetra. Exact previous paired seam trial U−.489161506591/site. Untouched20-spin group and corrected14+14 group with16 cross physical bonds; literal ordinary H_AB local residual vs eight fixed disjoint cross-bond product resonance terms on four 2+2 tetra. No fit, both same 2D rank and common moment bank, not full global H residual or equal measured cost. All 48 exterior bonds zero exactly by Mz0/complement and unchanged outer tensor; full physical energy, raw Pauli total÷192 per site. Independent full Pauli direct gather, reversed ZX convention, all6,017,108 exact term products and85928 local cache each, all18 G/H moments and prior exact norm/H match. Prelocked moment-only predictor confirms ordinary rank but overlap-only also agrees, no added ranking advantage. Exact ordinary **U−.491927488521/site** (raw−94.450077796149 rounded separately), strict improvement≥.002765981929/site and closes≥18.812856% of gap to stronger nominal external merged PR143 −.5038641220384056±.000015434674072041137/site (tail/mixing warnings, not independently rescored), 10% primary PASS. Resonance U−.489162102648 gain≥.000000596057/site, primary/complementary NONWIN, loses≥.002765385870/site. Point predictor errors≤.001165% resonance/4.477674% ordinary both pass. No claim true spin order, generic resonance impossibility, full-space lower, equal wall/time/predicted speed, or new leaderboard record. [Independent FULL PASS](research/certified-pyrochlore48-intergroup-residual-matched-resonance/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Heisenberg/pyrochlore-2x2x3_48_P | −.491927488521 J/site (outward) | −94.450077796149 Pauli total (outward) | Exact ordinary intergroup residual finite-span Rayleigh upper |

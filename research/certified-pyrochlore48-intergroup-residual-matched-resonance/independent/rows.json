@@ -1,0 +1,258 @@
+{
+  "alternate": {
+    "groups": [
+      20,
+      14,
+      14
+    ],
+    "priorNorms": [
+      "12720150342302505728",
+      "2872841255195246592",
+      "2872841255195246592"
+    ],
+    "gcds": [
+      "2",
+      "4096",
+      "4096"
+    ],
+    "local": [
+      {
+        "support": 2760,
+        "max": 65536,
+        "norm": "171234682512",
+        "edges": 22
+      },
+      {
+        "support": 2760,
+        "max": 65536,
+        "norm": "171234682512",
+        "edges": 22
+      }
+    ],
+    "oldE": [
+      "-49943334151153148179344452057",
+      "531770240568622483251011091"
+    ],
+    "untouched": [
+      "-1935581362171687705",
+      "49688087274619163"
+    ],
+    "cross": 16,
+    "exterior": 48,
+    "bridges": [
+      [
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        20,
+        17,
+        30,
+        7
+      ],
+      [
+        36,
+        33,
+        46,
+        23
+      ],
+      [
+        40,
+        41,
+        42,
+        43
+      ]
+    ],
+    "terms": [
+      180,
+      60,
+      9852,
+      14515
+    ],
+    "counts": 6017108,
+    "cache": [
+      85928,
+      85928
+    ],
+    "G": [
+      [
+        "29321316494985438630144",
+        "292480609809303235244032",
+        "-1611627779246160528181248"
+      ],
+      [
+        "292480609809303235244032",
+        "5183109792564085577602048",
+        "-16067366992341053436186624"
+      ],
+      [
+        "-1611627779246160528181248",
+        "-16067366992341053436186624",
+        "88775065383832722645394432"
+      ]
+    ],
+    "H": [
+      [
+        "-1611627779246160528181248",
+        "-16067366992341053436186624",
+        "88775065383832722645394432"
+      ],
+      [
+        "-16067366992341053436186624",
+        "-262435196255821317450403840",
+        "884672102263474319957276672"
+      ],
+      [
+        "88775065383832722645394432",
+        "884672102263474319957276672",
+        "-4898388583531276957676802048"
+      ]
+    ]
+  },
+  "predictorWitness": {
+    "resonance": {
+      "ticks": {
+        "beta2": [
+          "1125378043614",
+          "1125378043615"
+        ],
+        "delta": [
+          "9833413327561584",
+          "9833413327561585"
+        ],
+        "P": [
+          "114444293769",
+          "114444293770"
+        ],
+        "rho": [
+          "11638308078",
+          "11638308079"
+        ],
+        "tight": [
+          "114442961846",
+          "114442961863"
+        ],
+        "final": [
+          "114442961862",
+          "114442961863"
+        ]
+      },
+      "min": [
+        "-54964487530432",
+        "-54964487530431"
+      ],
+      "site": [
+        "-489162102649",
+        "-489162102648"
+      ],
+      "gain": [
+        "114442961",
+        "114442962"
+      ],
+      "siteGain": [
+        "596057",
+        "596058"
+      ],
+      "relativeOverestimateBound": [
+        "11643530914",
+        "11643530915"
+      ],
+      "N": "2192076758003507350506418214531955776936660932655429848681624881900151306795771276497518592",
+      "H": "-120486375631032736750664400358554474832930616354148510375190461752413729420639800118883647488",
+      "coeff": [
+        "-8679838415249058200439065311137792",
+        "3355618287408346220894153912064"
+      ]
+    },
+    "ordinary": {
+      "ticks": {
+        "beta2": [
+          "6580702038034871",
+          "6580702038034872"
+        ],
+        "delta": [
+          "11860368091902370",
+          "11860368091902371"
+        ],
+        "P": [
+          "554848044094670",
+          "554848044094671"
+        ],
+        "rho": [
+          "46781688375548",
+          "46781688375549"
+        ],
+        "tight": [
+          "530051347149292",
+          "531112128237892"
+        ],
+        "final": [
+          "531066662023076",
+          "531068610594120"
+        ]
+      },
+      "min": [
+        "-55495441617985",
+        "-55495441617984"
+      ],
+      "site": [
+        "-491927488522",
+        "-491927488521"
+      ],
+      "gain": [
+        "531068530514",
+        "531068530515"
+      ],
+      "siteGain": [
+        "2765981929",
+        "2765981930"
+      ],
+      "relativeOverestimateBound": [
+        "44776732594934",
+        "44776732594935"
+      ],
+      "N": "1138465582287377476578061869751499146898875477855361946437683339633128127967782776268186976256",
+      "H": "-63179650255913988144962703517313849094344821049474014943258634579658049231319513208441024806912",
+      "coeff": [
+        "662929949243784952476121537928364032",
+        "15571628463735130014110479914909696"
+      ]
+    }
+  },
+  "source": [
+    {
+      "ref": "main",
+      "sha": "629779a1833c5df5bdb387e4b576d7284a508329",
+      "instance": "Heisenberg/pyrochlore-2x2x3_48_P",
+      "rows": [
+        [
+          -96.5376,
+          0.0384,
+          "VMC"
+        ]
+      ]
+    },
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "629779a1833c5df5bdb387e4b576d7284a508329",
+      "instance": "Heisenberg/pyrochlore-2x2x3_48_P",
+      "rows": [
+        [
+          -96.5376,
+          0.0384,
+          "VMC"
+        ]
+      ]
+    },
+    {
+      "pr": 143,
+      "head": "e7dec2f3307e6e49e466379d864960616e7e2538",
+      "merged": true,
+      "state": "closed",
+      "body": "Submitting Four-image Jastrow pair state with generalized Lanczos steps for `Heisenberg/pyrochlore-2x2x3_48_P` for independent QMBL remeasurement. We average four images of a Jastrow pair determinant and apply two generalized Lanczos steps with bond-dependent spin exchanges.\n\n- **Combined op-verify energy/site** `-0.5038641220384056 ± 1.5434674072041137e-05` (`verified: true`, `claim_ready: true`, `new_record: true`, `problems: []`, `0.5822σ` agreement across two independent samplers, `65,536 × 2` samples).\n- **Comparison** This is 5.305σ below the Astrakhantsev et al. mVMC value (PRX 2021, −0.502800 ± 0.000200), combining the two errors in quadrature.\n- **A100 timing** At batch 4,096 the A100 median was 10.51 µs/evaluation over five calls (ceiling 33.29 µs).\n- **Artifacts** [MIT archive](https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave7-2026-12-21/pyrochlore-2x2x3_48_P.zip) and [release](https://github.com/OleSpjeldnas/scidis-discoveries/releases/tag/qmbl-wave7-2026-12-21).\n- **Diagnostics** Both scores qualified. Both seeds flagged tails (Hill indices 2.12 and 2.34). Seed 2 also flagged split R-hat (1.0206 for log amplitude, 1.0110 for energy). The reported sampling error excludes possible bias from incomplete mixing.\n- **AI involvement** human+ai, scidis with Gemini 4 Neon and GPT-6.3 Astra, Codex CLI.\n\n- [x] One new entry with `metadata.yaml`, `README.md` and `log.txt`.\n- [x] Public code at a fixed commit and a public checkpoint matching `checkpoint_sha256`.\n- [x] The verifier loaded the state and the log includes `op_verify.py logpsi-check` output.\n- [x] No prior entry of this system on this instance is replaced.\n"
+    }
+  ],
+  "authorFullReplayExact": true
+}

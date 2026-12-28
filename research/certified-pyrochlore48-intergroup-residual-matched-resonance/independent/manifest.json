@@ -1,0 +1,11 @@
+{
+  "author": "d0b6487fa685521fd1ca11f24a38f8ea5c4d1b70",
+  "lock": "ce8be1bdcb32bf1718a5e58775a80eae6f4178b9",
+  "prediction": "9f77686fdca2f4c22912b1f993e4b483512d050c",
+  "files": {
+    "README.md": "b40b99e20e999eb0603e37ea56a58dc7872f72bd",
+    "alternate.js": "5a91ea6d7712469636aa2364baba5276d7b95e4c",
+    "rows.json": "13ffcf1f6e3b4e3cf419e244cba90b4a74140b81"
+  },
+  "scope": "Independent complete physical Pauli moments, prediction and exact restricted witness PASS; ordinary material pass, complementary nonwin"
+}

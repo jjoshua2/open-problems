@@ -1,0 +1,15 @@
+{
+  "lock": "ce8be1bdcb32bf1718a5e58775a80eae6f4178b9",
+  "predictionReceipt": "9f77686fdca2f4c22912b1f993e4b483512d050c",
+  "priorWitness": "54a38b55bfc10182efcaf92e215c9e8643627072",
+  "priorRows": "db511af06ee09bf4affaef4c6cfc97829ab7cc2a",
+  "README.md": "1bead74d97b1e4579e6646ce7049cd4c5135ec02",
+  "moments.js": "d2ab8ad6183750fc85ac2fd75e90f60beb2a67ce",
+  "predictor.js": "84a59b11916f2b5cce006aebf9b714f87ee4160d",
+  "solve.js": "4b7042fb52da1700cfb8013bc9b2335b82e978a7",
+  "source.json": "5f471dead6b24c1fb7b09d493b7980f6f658fc33",
+  "result.json": "2b32392755d971f5c89517ed3913d9394e2fd598",
+  "moments.json": "775aea3e7a8c86a64c4e7988a281be6df45ec0d0",
+  "physical-witness.js": "01a6168883a685cdffd13cf65f90f8b2b47a53bb",
+  "supersedes": "d981162d46ef57d7606757c5fe70d6c00cd55abf (adds exact witness replay only; no changed result)"
+}
