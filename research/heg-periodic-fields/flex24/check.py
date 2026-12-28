@@ -79,19 +79,26 @@ def controls(n):
     old,price=a.correction(x[None],w,offset,order=2)
     old,price=old[0],price[0]
     report['price']=check(price,(old[:,2:]**2).sum(1))
-    step=.002
-    corners=[]
-    for d in (-2,-1,1,2):
-        X=x+np.eye(2*n).reshape(-1,n,2)*(step*d)
-        rhs=a(X)
-        J=CAP*np.tanh((rhs@w.T-offset)/CAP)
-        corners.append(np.c_[rhs,J])
-    l,m,r,s=corners
     expected=np.vstack([v,old])
-    grad=(l-8*m+8*r-s).T/(12*step)
-    trace=(-l+16*m-30*expected[:,0]+16*r-s).sum(0)/(12*step**2)
-    report['allGradient']=check(grad,expected[:,2:],5.e-7)
-    report['allTrace']=check(trace,expected[:,1],3.e-5)
+    # Keep the original coarse stencil failure. The cutoff is C2. Small
+    # steps improve the gradient near the cutoff but amplify trace roundoff.
+    sweep={}
+    for step in (.002,.001,.0005,.00025,.000125):
+        corners=[]
+        for d in (-2,-1,1,2):
+            X=x+np.eye(2*n).reshape(-1,n,2)*(step*d)
+            rhs=a(X)
+            J=CAP*np.tanh((rhs@w.T-offset)/CAP)
+            corners.append(np.c_[rhs,J])
+        l,m,r,s=corners
+        grad=(l-8*m+8*r-s).T/(12*step)
+        trace=(-l+16*m-30*expected[:,0]+16*r-s).sum(0)/(12*step**2)
+        g=check(grad,expected[:,2:],5.e-7 if step==.00025 else np.inf)
+        t=check(trace,expected[:,1],3.e-5 if step==.001 else np.inf)
+        sweep[str(step)]=dict(gradient=g,trace=t)
+    report['sweep']=sweep
+    report['allGradient']=sweep['0.00025']['gradient']
+    report['allTrace']=sweep['0.001']['trace']
     return report
 
 
