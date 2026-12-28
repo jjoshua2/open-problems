@@ -1,0 +1,102 @@
+{
+  "source": [
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g0.574456",
+      "ref": "main",
+      "sha": "caf6361bd378f9deec1e542ddff41c82a7719987",
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 0.574456264654,
+        "spinless": true,
+        "N": 1
+      }
+    },
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g0.574456",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "caf6361bd378f9deec1e542ddff41c82a7719987",
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 0.574456264654,
+        "spinless": true,
+        "N": 1
+      }
+    },
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g0.812404",
+      "ref": "main",
+      "sha": "996d5c9277cca241ca996f0cfa5672ea8a51f7f7",
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 0.812403840464,
+        "spinless": true,
+        "N": 1
+      }
+    },
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g0.812404",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "996d5c9277cca241ca996f0cfa5672ea8a51f7f7",
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 0.812403840464,
+        "spinless": true,
+        "N": 1
+      }
+    },
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g0.994987",
+      "ref": "main",
+      "sha": "721e7e12b5b3b8f672b50be1acd572a0edd172cf",
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 0.994987437107,
+        "spinless": true,
+        "N": 1
+      }
+    },
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g0.994987",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "721e7e12b5b3b8f672b50be1acd572a0edd172cf",
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 0.994987437107,
+        "spinless": true,
+        "N": 1
+      }
+    }
+  ],
+  "prior": {
+    "README.md": "c8e434a9680067b5a9354e52d868ba2e8272f09a",
+    "checker.js": "b26ce444265e2ddad61222c66670a438f7d88a65",
+    "receipt.json": "b5cd50c734f61b166c2f536a189e397460cd57aa",
+    "author": "687761b3566cb658293f28330e9d4b51da870f5f"
+  },
+  "cases": [
+    [
+      ".574456264654",
+      "-2.229469405724",
+      "-2.229469402103",
+      "-2.106806276593"
+    ],
+    [
+      ".812403840464",
+      "-2.483334051369",
+      "-2.483334033753",
+      "-2.393213194745"
+    ],
+    [
+      ".994987437107",
+      "-2.777270576150",
+      "-2.777270256437",
+      "-2.723213194745"
+    ]
+  ]
+}

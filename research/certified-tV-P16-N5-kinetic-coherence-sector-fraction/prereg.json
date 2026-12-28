@@ -1,0 +1,8 @@
+{
+  "case": "actual tV/square_16_P_5_10 with same geometry V=.1 heldout matched contrast",
+  "prior": "fc235161d6253696080ecf6c191a456ed96fcc0c",
+  "peer": "e931aeeb25d11c25db9ebf9dab8a9c2cb4f76a0e",
+  "fixed": "exact previous real-space q, gap/fidelity; no refit; P=W0 independent-set projector Q=I−P. Resolve K_PP, K_QQ, K_cross=P K Q+Q K P. Bounded P and ||K||≤12. Compare standard sharp pure-state trace distance error for signed K components (operator spectral range≤24), and exact eigen identity cross=2(E p−K_PP), using same fidelity and E interval (report both; raw coefficient not physical).",
+  "gates": "strong V10 cross contribution negative, ≥25% of −<K>; cross fraction at least .10 larger than weak V=.1. Secondary: normalized projected energy contribution identity reduces standard direct cross interval width ≥20% or explain nonwin; no generic perturbative/phase claim. All signed hop partitions exact, full ground fidelity only.",
+  "scope": "finite fixed5 P4×4, no thermodynamic monotonicity, no virtual excitation causality; cross hopping includes all W0↔W>0, not W-changing within Q."
+}

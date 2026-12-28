@@ -1,0 +1,27 @@
+{
+  "kind": "actual P30 bounded local-phonon-filter separability trace witness",
+  "priorSepAuthor": "687761b3566cb658293f28330e9d4b51da870f5f",
+  "priorSepPeer": "7e5a897934b023a746b1c25514c159c81fa43819",
+  "cases": [
+    [
+      ".574456264654",
+      "-2.229469405724",
+      "-2.229469402103",
+      "-2.106806276593"
+    ],
+    [
+      ".812403840464",
+      "-2.483334051369",
+      "-2.483334033753",
+      "-2.393213194745"
+    ],
+    [
+      ".994987437107",
+      "-2.777270576150",
+      "-2.777270256437",
+      "-2.723213194745"
+    ]
+  ],
+  "primary": "all3 true-ground trace distance from global electron/all phonon closed separable class >=.0001",
+  "matched": "same maximum shell support 2M for sharp cut, M in fixed [8,16,32,64,128], plus separately labeled sharp large cut control [512,2048,8192,32768]; taper f=1 n<=M, linear slope -1/M until2M then zero. No filter optimization or tuning. Compare strongest matched sharp and separately stronger original ordinary class floor if eligible; weak free-square floor nonwin. Exact finite bounded witness W=F(H−L_sep)F, local filter preserves separable cone; ground Tr W via double commutator, shell norms and exact number expectation bound C=4(U+2+4g²) from CS+complete scalar square; probability 1−C/M and boundary error≤g C/M^(5/2); sharp error≤g C/(2√m). Spectral oscillation W range using full L and support upper. D≥−Tr W/range. Require strict class distance without any entropy/Schmidt estimate, no energy/phase/TDL. Exact rational/outward root 40 digits."
+}

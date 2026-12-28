@@ -1,0 +1,12 @@
+{
+  "kind": "P30 actual bounded tapered local phonon filter trace distance",
+  "lock": "4f870ec23182ced425475d113cb46cd4f1c6f367",
+  "priorAuthor": "687761b3566cb658293f28330e9d4b51da870f5f",
+  "priorPeer": "7e5a897934b023a746b1c25514c159c81fa43819",
+  "files": {
+    "code": "e5497e1b4c10a1c1fd4651f94b98315a1e0d3685",
+    "note": "42862feff83ab00c1156628cdf104a797b3cbe2a",
+    "rows": "3e46cf526bb11ff82f667321d6e8ea2571fcae85",
+    "source": "5b90e3b1c88f62cc245a8f571c3b6e133918e090"
+  }
+}

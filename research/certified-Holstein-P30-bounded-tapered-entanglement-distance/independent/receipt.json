@@ -1,0 +1,228 @@
+{
+  "source": [
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g0.574456",
+      "sha": "caf6361bd378f9deec1e542ddff41c82a7719987",
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 0.574456264654,
+        "spinless": true,
+        "N": 1
+      },
+      "equal": true
+    },
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g0.812404",
+      "sha": "996d5c9277cca241ca996f0cfa5672ea8a51f7f7",
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 0.812403840464,
+        "spinless": true,
+        "N": 1
+      },
+      "equal": true
+    },
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g0.994987",
+      "sha": "721e7e12b5b3b8f672b50be1acd572a0edd172cf",
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 0.994987437107,
+        "spinless": true,
+        "N": 1
+      },
+      "equal": true
+    }
+  ],
+  "result": {
+    "count": 126,
+    "out": [
+      {
+        "g": ".574456264654",
+        "C": "68158162368619122434929/15625000000000000000000",
+        "inactive": 14,
+        "best": {
+          "refined_taper": {
+            "m": 16,
+            "cap": "32",
+            "tick12": "3246474182",
+            "pass": true
+          },
+          "refined_sharp": {
+            "m": 256,
+            "cap": "256",
+            "tick12": "280677161",
+            "pass": true
+          },
+          "refined_sharpLarge": {
+            "m": 512,
+            "cap": "512",
+            "tick12": "231453667",
+            "pass": true
+          },
+          "ordinary_taper": {
+            "m": 16,
+            "cap": "32",
+            "tick12": "3246474182",
+            "pass": true
+          },
+          "ordinary_sharp": {
+            "m": 256,
+            "cap": "256",
+            "tick12": "280677161",
+            "pass": true
+          },
+          "ordinary_sharpLarge": {
+            "m": 512,
+            "cap": "512",
+            "tick12": "231453667",
+            "pass": true
+          },
+          "crude_taper": {
+            "m": 8,
+            "cap": "16",
+            "tick12": "0",
+            "pass": false
+          },
+          "crude_sharp": {
+            "m": 16,
+            "cap": "16",
+            "tick12": "0",
+            "pass": false
+          },
+          "crude_sharpLarge": {
+            "m": 512,
+            "cap": "512",
+            "tick12": "0",
+            "pass": false
+          }
+        }
+      },
+      {
+        "g": ".812403840464",
+        "C": "2106119107665649858341/244140625000000000000",
+        "inactive": 14,
+        "best": {
+          "refined_taper": {
+            "m": 32,
+            "cap": "64",
+            "tick12": "1305851914",
+            "pass": true
+          },
+          "refined_sharp": {
+            "m": 16,
+            "cap": "16",
+            "tick12": "0",
+            "pass": false
+          },
+          "refined_sharpLarge": {
+            "m": 8192,
+            "cap": "8192",
+            "tick12": "12079922",
+            "pass": false
+          },
+          "ordinary_taper": {
+            "m": 32,
+            "cap": "64",
+            "tick12": "1239729236",
+            "pass": true
+          },
+          "ordinary_sharp": {
+            "m": 16,
+            "cap": "16",
+            "tick12": "0",
+            "pass": false
+          },
+          "ordinary_sharpLarge": {
+            "m": 8192,
+            "cap": "8192",
+            "tick12": "11026433",
+            "pass": false
+          },
+          "crude_taper": {
+            "m": 8,
+            "cap": "16",
+            "tick12": "0",
+            "pass": false
+          },
+          "crude_sharp": {
+            "m": 16,
+            "cap": "16",
+            "tick12": "0",
+            "pass": false
+          },
+          "crude_sharpLarge": {
+            "m": 512,
+            "cap": "512",
+            "tick12": "0",
+            "pass": false
+          }
+        }
+      },
+      {
+        "g": ".994987437107",
+        "C": "795682435891506280529449/62500000000000000000000",
+        "inactive": 28,
+        "best": {
+          "refined_taper": {
+            "m": 32,
+            "cap": "64",
+            "tick12": "576202210",
+            "pass": true
+          },
+          "refined_sharp": {
+            "m": 16,
+            "cap": "16",
+            "tick12": "0",
+            "pass": false
+          },
+          "refined_sharpLarge": {
+            "m": 32768,
+            "cap": "32768",
+            "tick12": "1137249",
+            "pass": false
+          },
+          "ordinary_taper": {
+            "m": 8,
+            "cap": "16",
+            "tick12": "0",
+            "pass": false
+          },
+          "ordinary_sharp": {
+            "m": 16,
+            "cap": "16",
+            "tick12": "0",
+            "pass": false
+          },
+          "ordinary_sharpLarge": {
+            "m": 512,
+            "cap": "512",
+            "tick12": "0",
+            "pass": false
+          },
+          "crude_taper": {
+            "m": 8,
+            "cap": "16",
+            "tick12": "0",
+            "pass": false
+          },
+          "crude_sharp": {
+            "m": 16,
+            "cap": "16",
+            "tick12": "0",
+            "pass": false
+          },
+          "crude_sharpLarge": {
+            "m": 512,
+            "cap": "512",
+            "tick12": "0",
+            "pass": false
+          }
+        }
+      }
+    ]
+  }
+}
