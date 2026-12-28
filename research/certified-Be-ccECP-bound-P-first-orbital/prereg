@@ -1,0 +1,17 @@
+{
+  "instance": "Atom/Be_q0_s0_none_ccecp",
+  "source": "f60072e0f22b829b4e0fa3af348e4b956a4abbb8",
+  "table": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+  "priorAuthor": "19c6985f91b10fd2a50880eaf015b0025257987c",
+  "priorPeer": "251ff623465c7103522d67c8042a2129cfba5910",
+  "priorS": "5e1ab40e12dbc1096f7c04fea606b5fe225282eb",
+  "priorP": "1c2d79181697222023c3140142ffa56e90618e9f",
+  "auxSUpper": "-.564479763680",
+  "auxPUpper": "-.422270979798",
+  "auxSLower": "-.564483",
+  "groundU": "-.982534938166",
+  "priorTripletLower": "-.964953",
+  "priorSingletP": "-.930786",
+  "priorOther": "-.884483",
+  "fixed": "Frozen same 6200-cell compact s/p q, no refit. Physical bare h expectation upper from certified auxiliary k=h+f6 upper minus exact piecewise affine f6 expectation. Ion threshold lower a−1/6 (global k lower). Build exact sym/antisym sp with l1 odd, J direct 1/max, K exchange (1/3)rmin/rmax², exact cell mass and outward endpoint kernels with analytic first-cell r=0 treatment, O(n) cumulative. Both q nonnegative checked. Primary ^3P bound by>=.03 Ha below exact ion lower; secondary ^1P bound by>=.03, matched omit K (triplet direct only), exchange advantage>=.01 if possible. Additional predeclared actual first/lowest-triplet L1 order only if triplet U<prior other-sector floor−.884483; and first spin only if triplet U<all competing rigorous singlet floors including remaining sectors. Otherwise nonwins. Exact upper on physical named trial, no nominal record/actual first spin inferred from comparing trial uppers. Full HVZ for scalar semilocal ECP short-range plus −2/r, compact angular projector control. No refit/grid growth."
+}

@@ -1,0 +1,19 @@
+{
+  "status": "AUTHOR actual Be ccECP bound P triplet/singlet, first and lowest triplet L1 odd PASS, first spin NONWIN",
+  "files": {
+    "AUTHOR.md": "9839404034198536dc3c5a54f9b7dd41e14c1680",
+    "checker.js": "870d55cf17e7d364fde6925f52216c3fb0dbd024",
+    "rows.json": "b94cd581b88ce55c96733914d0b1e38241b8f782",
+    "prior-ledger.json": "bf4c07fb4f05667feeca39c3bb6870f312fc6395",
+    "source-receipt.json": "9652276b3f985bc539dc5db4ca2f5ae79fc557e8",
+    "prereg": "990f4856bdce969d6ca88a689e741464522d380e",
+    "s-q.json": "5e1ab40e12dbc1096f7c04fea606b5fe225282eb",
+    "p.json": "1c2d79181697222023c3140142ffa56e90618e9f"
+  },
+  "prior": {
+    "author": "19c6985f91b10fd2a50880eaf015b0025257987c",
+    "peer": "251ff623465c7103522d67c8042a2129cfba5910",
+    "source": "f60072e0f22b829b4e0fa3af348e4b956a4abbb8",
+    "table": "47de56dd165149bedb1a3bd5a1eef1a93139b889"
+  }
+}
