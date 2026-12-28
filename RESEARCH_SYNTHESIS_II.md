@@ -553,3 +553,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## From eigenspace certificates to exact finite magnetic susceptibility
 
 [Independent FULL PASS](research/certified-TFI-O16-h1-h3-magnetic-response/independent/README.md): same prior vectors, exact H² residual and same-parity next pole bound true eigenvector errors and observable transitions. Odd deletion strengthens counted E2 floor; first pole accounts for >98.85%/96.72% of equal-time weight at h1/h3. Better response upper separates first pole and remainder rather than treating all weight as first. Large finite susceptibility is not spontaneous magnetization (ground one-point exactly zero) or a phase proof.
+
+## Even parity certifies partial momentum identity without overclaiming global rank
+
+[Independent FULL PASS](research/certified-HEG2D-N42-rs01-M0-even-momentum-partial/independent/README.md): all 49 primary and four fallback Schur matrices regenerated independently with alternate canonical children and intrinsic buckets, rather than relying on receipts; all even sectors strict at U+.1 with P0 HF codim-one. Four odd stars and spin-even compressed fallback nonwins remain. Thus within-even unique S0 P0 and gap≥.1, but global S0 may lie in unresolved odd sector. No global first gap or unique global momentum inference. Useful partial proof and explicit remaining targets.
