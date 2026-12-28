@@ -561,3 +561,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Open-chain spin ordering: positivity upgrades high-spin exclusions into actual ground identity
 
 [Independent FULL PASS](research/certified-HubbardHolstein-O32-all-spin-ordering/independent/README.md): full unbounded oscillator, finite connected signed-electron graph and shifted Mehler kernels yield sector positivity independently of oscillator cutoff. A pure highest-weight occupation has positive overlap so each open fixed-M minimum is exactly S=M, strict spin ordering. AP seam sign sensitive to species parity; even M proof gives unique S0, not full odd-to-even order. General known-type proof, qualitative identity independent of weak variational accuracy; preserve exact energy controls showing Slater beats local clusters. No first-excitation label or thermodynamic phase.
+
+## Two-electron QDot: qualitative excitation identity transfers more easily than precision
+
+[Independent FULL PASS](research/certified-QDot2D-N2-four-heldout-first-excitation/independent/README.md): four literal heldout ω preserve first m±1 triplet with even fixed donor coefficients; refitting necessary at two weakest confinements to meet width targets. Full radial moment and angular competitor proof transfers without assuming rationalized frequency or treating free Coulomb-drop as adequate. Preserve all donor precision failures, distinguish physical identity and accuracy.
