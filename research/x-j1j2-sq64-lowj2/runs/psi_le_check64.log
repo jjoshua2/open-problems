@@ -1,0 +1,3 @@
+sq-8x8-0.1 n_cfg 8 bonds 256 max|E_L_Psi(C++ POLY=.85) - E_L_Psi(JAX on rs2.6 bonds)| 3.30e-12 E_L/N sample -0.621334
+sq-8x8-0.2 n_cfg 8 bonds 256 max|E_L_Psi(C++ POLY=.85) - E_L_Psi(JAX on rs2.6 bonds)| 8.60e-13 E_L/N sample -0.593538
+sq-8x8-0.3 n_cfg 8 bonds 256 max|E_L_Psi(C++ POLY=.85) - E_L_Psi(JAX on rs2.6 bonds)| 5.54e-13 E_L/N sample -0.556213

@@ -1,0 +1,16 @@
+sq-8x8-0.1 32 pair parameters; largest change of f from averaging 1.3322676295501878e-15
+  step 1: E/N -0.626426(0.000820) var/N 0.0440 last 5 -0.626426 tw [  0.509 -39.058  31.703   0.048   0.   ] acc 0.094 sample 4 s total 6 s
+  step 2: E/N -0.631751(0.000956) var/N 0.0600 last 5 -0.629089 tw [  0.539 -38.758  34.688   0.054   0.   ] acc 0.091 sample 9 s total 10 s
+  step 3: E/N -0.629304(0.000489) var/N 0.0157 last 5 -0.629160 tw [  0.539 -38.879  37.955   0.049   0.   ] acc 0.094 sample 13 s total 14 s
+  step 4: E/N -0.625034(0.001084) var/N 0.0771 last 5 -0.628129 tw [  0.545 -38.956  34.688   0.049   0.   ] acc 0.091 sample 17 s total 17 s
+  step 5: E/N -0.629779(0.000472) var/N 0.0146 last 5 -0.628459 tw [  0.575 -38.656  37.955   0.055   0.   ] acc 0.090 sample 21 s total 21 s
+  step 6: E/N -0.628301(0.000479) var/N 0.0151 last 5 -0.628834 tw [  0.579 -38.665  41.529   0.055   0.   ] acc 0.088 sample 24 s total 25 s
+  step 7: E/N -0.628543(0.000432) var/N 0.0122 last 5 -0.628192 tw [  0.579 -38.627  37.955   0.054   0.   ] acc 0.093 sample 28 s total 29 s
+  step 8: E/N -0.629724(0.000393) var/N 0.0101 last 5 -0.628276 tw [  0.577 -38.63   34.688   0.055   0.   ] acc 0.094 sample 32 s total 32 s
+  step 9: E/N -0.629318(0.000417) var/N 0.0114 last 5 -0.629133 tw [  0.579 -38.619  37.955   0.054   0.   ] acc 0.098 sample 36 s total 36 s
+  step 10: E/N -0.629920(0.000442) var/N 0.0128 last 5 -0.629161 tw [  0.578 -38.619  41.529   0.054   0.   ] acc 0.092 sample 40 s total 40 s
+  step 11: E/N -0.630677(0.000427) var/N 0.0120 last 5 -0.629636 tw [  0.579 -38.623  45.44    0.055   0.   ] acc 0.094 sample 44 s total 44 s
+  step 12: E/N -0.630433(0.000455) var/N 0.0135 last 5 -0.630015 tw [  0.58  -38.611  41.529   0.054   0.   ] acc 0.089 sample 48 s total 48 s
+  step 13: E/N -0.630446(0.000450) var/N 0.0133 last 5 -0.630159 tw [  0.579 -38.619  37.955   0.055   0.   ] acc 0.094 sample 51 s total 52 s
+  step 14: E/N -0.628792(0.000461) var/N 0.0139 last 5 -0.630054 tw [  0.581 -38.686  34.688   0.055   0.   ] acc 0.092 sample 55 s total 55 s
+  step 15: E/N -0.630290(0.000465) var/N 0.0142 last 5 -0.630128 tw [  0.611 -38.474  37.955   0.061   0.   ] acc 0.093 sample 59 s total 59 s

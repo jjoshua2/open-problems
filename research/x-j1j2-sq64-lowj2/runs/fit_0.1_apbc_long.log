@@ -1,0 +1,6 @@
+sq-8x8-0.1 64 sites 32 parameters {'init': 'bcs', 'sup': '1x1', 'sym': '1', 'bc': '-1,-1', 'steps': '400', 'S': '3000', 'chains': '32', 'seed': '7', 'log': '100', 'start': '../runs/fit_0.1_bc-1-1.npz'}
+  step 100: E/N -0.60949  var/N 0.0430  acc 0.132  15 s
+  step 200: E/N -0.60945  var/N 0.0487  acc 0.132  30 s
+  step 300: E/N -0.60963  var/N 0.0473  acc 0.131  46 s
+  step 400: E/N -0.60939  var/N 0.0478  acc 0.130  62 s
+measured E/N -0.610377(0.000745) var/N 0.0669

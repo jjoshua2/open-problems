@@ -1,0 +1,4 @@
+sq-8x8-0.1 64 sites 128 parameters {'init': 'bcs', 'sup': '2x2', 'sym': '1', 'bc': '-1,-1', 'steps': '200', 'S': '3000', 'chains': '32', 'seed': '42', 'log': '100'}
+  step 100: E/N -0.60898  var/N 0.0429  acc 0.129  19 s
+  step 200: E/N -0.60945  var/N 0.0381  acc 0.131  36 s
+measured E/N -0.609788(0.000604) var/N 0.0445

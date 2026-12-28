@@ -1,0 +1,3 @@
+J1J2/square_64_P_0.1 sq-8x8-0.1 J1 128 128 True J2 128 128 True J2 values [np.float64(0.1)] verifier J2 0.1
+J1J2/square_64_P_0.2 sq-8x8-0.2 J1 128 128 True J2 128 128 True J2 values [np.float64(0.2)] verifier J2 0.2
+J1J2/square_64_P_0.3 sq-8x8-0.3 J1 128 128 True J2 128 128 True J2 values [np.float64(0.3)] verifier J2 0.3
