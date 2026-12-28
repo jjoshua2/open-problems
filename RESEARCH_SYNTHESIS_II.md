@@ -917,3 +917,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Local SO4 spectrum and MGF sharpen actual spatial bounds beyond Pinsker
 
 [Independent Hubbard PASS](research/certified-Hubbard-local-spatial-entropy-NN-MI/independent/README.md): exact local D interval sets entropy, MGF witness gives stronger neighbor mutual information lower than simple hopping Pinsker on five finite systems. High-U material .05 failure retained, no sum/depth/phase. [Heldout SC14 weighted metric](research/certified-SC14-rs05-rs06-rs07-weighted-direction-heldout/independent/README.md): matched scalar improvement still grows at .5/.6/.7 but absolute alignment primary fails and ordinary nonwins. Same energy-metric method is not universal large angle certificate; endpoint monotonicity checked, no optimizer claim.
+
+## Direct unbounded quadratic operator certifies genuine relative phonon squeezing
+
+[Spinful P4 independent PASS](research/certified-Holstein-P4-spinful-true-relative-phonon-squeezing/independent/README.md): improved full oscillator Temple witness supports true-ground momentum variance below vacuum across all three real relative modes. Direct centered quadrature avoids independent moment interval subtraction that misses .49 material gate, number alone insufficient. Actual density-phonon sign fixed by official +g convention. No generic Gaussian/minimum-uncertainty or phase claim.
