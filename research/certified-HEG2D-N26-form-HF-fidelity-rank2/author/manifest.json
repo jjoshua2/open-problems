@@ -1,0 +1,19 @@
+{
+  "prereg": "0323ec016dce0e2b1e191bbf63bee2ab2f63ae38",
+  "note": "fa0553bf076c2c81d13d363e08dcc1b7b84fa816",
+  "hf": "93bd60f36365fea2f71a14f4a0b8d14f98cc44d3",
+  "rank2": "9e02f20c63f67d5e0249824dda85f129d8ce4018",
+  "endpoints": "ca9e15a92e7cbd0f605965abbeb429dc64901184",
+  "rows": "0d90122413e18e27d3d34fd4cc6ede7a2ef20a01",
+  "prior": {
+    "author": "97d61af89f1e1f6f85d750095c24369b6343344e",
+    "peer": "4e7d0cf096141daf00c369f1c2690918dedb89fa",
+    "oldPeer": "7080b35e95d55fd9048068c6297fa9d3b01dffb7",
+    "lower": "c71e6e83b82af8fa73d920832df65cd7803c1060",
+    "upper": "ceb4ffd528053a657a67006da713942d9656d869"
+  },
+  "source": {
+    "actual": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+    "donor": "4ad1a6fb677b907a1aa2a83a41480c017eed3e37"
+  }
+}

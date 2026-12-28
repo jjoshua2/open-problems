@@ -769,3 +769,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Heldout full oscillator charge-gap algebra retains weak pair-binding negative control
 
 [AP4 spinless independent PASS](research/certified-Holstein-AP4-spinless-finite-charge-pair/independent/README.md): same-boundary exact PH and N1 spectral proof yield positive B but <.00141, failing .05 material gate, distinct from strong spinful P4 (different model). Higher cutoff and static nonwins preserved; finite pairing indicator alone not superconductivity.
+
+## Weak form and exchange cancellation bypass divergent 2D coupling norm
+
+[N26 independent PASS](research/certified-HEG2D-N26-form-HF-fidelity-rank2/independent/README.md): for ψ=cΦ+χ, weak eigen equation gives ⟨χ,(H−e)χ⟩=p(HF−e), hence p≥(Q−e)/(Q+HF−2e) whenever a form-domain Q floor on Φ⊥ exceeds e. Does not assume HΦ∈L². For planar Coulomb, unweighted opposite-spin HF column diverges; use kinetic-weighted dual norm with explicit infinite tail, and same-spin exchange difference bound to strengthen the residual. 4.57× stronger fidelity lower certificate, rigorous nonzero rank-two probability; finite cut and generic tail nonwins preserved. No energy or ground-phase change.

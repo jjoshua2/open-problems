@@ -1,0 +1,7 @@
+function endpoints(H,ranks){const S=10n**24n,fl=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),ce=(a,b)=>-fl(-a,b),root=n=>{if(n<2n)return n;let x=1n<<BigInt(Math.ceil(n.toString(2).length/2));for(;;){let y=(x+n/x)/2n;if(y>=x)return x;x=y}},sqrtLo=x=>root(x*S),sqrtHi=x=>{if(x<0n)throw Error('negative sqrt');let n=x*S,z=root(n);return z*z===n?z:z+1n},mulLo=(a,b)=>fl(a*b,S),mulHi=(a,b)=>ce(a*b,S);
+let [hL,hU]=H.map(BigInt),L=116627n*S/100n,Q=1199349434813977n*10n**12n,U=1191349434813977n*10n**12n,a=19332877868244n*10n**12n,b=433888n*S/10000n;
+let p=fl((Q-L)*S,Q+hU-2n*L),spec=fl((Q-hU)*S,Q-L),ratio=fl(p*S,spec+1n),K=ce((U-b)*S,a)-56n*S,delta=hL-U,sig=mulLo(delta,sqrtLo(p)),sigStrong=mulLo(delta,sqrtLo(fl((Q-U)*S,Q-U+delta)));
+let out={p,spec,ratio,K,delta,sig,sigStrong};for(let rr of ranks){let B=BigInt(rr.B),values={};for(let [name,t] of [["signed",rr.tail],["generic",rr.tailGeneric]]){let tailAmp=sqrtHi(mulHi(BigInt(t),K)),x=sig-tailAmp,y=sigStrong-tailAmp;
+let P=x>0n?fl(x*x,B):0n,PS=y>0n?fl(y*y,B):0n;values[name]={tailAmp:String(tailAmp),P:String(P),PStrong:String(PS),HFcap:String(S-PS),meanOutside:String(2n*PS)}}
+out["R"+rr.R]=values;}return JSON.parse(JSON.stringify(out,(k,v)=>typeof v==="bigint"?String(v):v))}
+return endpoints;

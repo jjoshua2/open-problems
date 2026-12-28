@@ -1,0 +1,4 @@
+function hf(){
+let S=10n**24n,lo=[24166097335306101834324184n,1106466806106075423424421n,-56101677711383649526521560n],hi=[24166097335306101834332062n,1106466806106075423424602n,-56101677682615512567754420n];let fl=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),ce=(a,b)=>-fl(-a,b),sqrt=n=>{let x=1n<<BigInt(Math.ceil(n.toString(2).length/2));for(;;){let y=(x+n/x)/2n;if(y>=x)return x;x=y}},inv=d=>{let a=sqrt(S*S/BigInt(d));return[a,a+1n]},mul=(a,b)=>[fl(a[0]*b[0],S),ce(a[1]*b[1],S)];let k=[];for(let x=-2;x<=2;x++)for(let y=-2;y<=2;y++)if(x*x+y*y<=4)k.push([x,y]);let hfL=56n*lo[0]+lo[2],hfU=56n*hi[0]+hi[2],hist={};for(let i=0;i<13;i++)for(let j=0;j<i;j++){let d=(k[i][0]-k[j][0])**2+(k[i][1]-k[j][1])**2;hist[d]=(hist[d]??0)+2;let v=mul([lo[1],hi[1]],inv(d));hfL-=2n*v[1];hfU-=2n*v[0]}return{H:[hfL,hfU].map(String),hist,ks:k}
+}
+return hf;
