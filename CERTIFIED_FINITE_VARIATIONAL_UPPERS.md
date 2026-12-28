@@ -2217,3 +2217,12 @@ Actual Hchain/chain_4_O_R10_none, open four protons spaced 10 bohr, neutral 2+2,
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Hchain/chain_4_O_R10_none | −2.000023208939516 Ha total | −2.000023208939516 | Exact 55D restricted eigencertificate, all exchange intervals |
+
+
+## Held-out Hchain H6 R10: 136D deterministic full-matrix exchange transfer (December 28)
+
+Actual Hchain/chain_6_O_R10_none, six open protons 10 bohr apart, neutral 3+3 full all-electron continuum nuclear repulsion, same strong 136 assignments and frozen q; no refit. Independent exact H4-transferred Fourier/prolate derivation, all 35 nonidentity S3×S3 permutations, 652120 directional visits, 9316×3 direct H/Gram/shift interval checks, 272 strict positive pivots. Positive factorization divides chosen upper mass constants, not actual overlaps; all physical exchange retained. Restricted lowest **(−3.000038773726,−3.000038771223650] Ha total**, width≤2.502350 nHa, nearest eight decimals −3.00003877, null sigma. Same q upper gains≥21.658192 nHa over prior due tighter envelope. Certified upper below official FermiNet nominal −2.999946±.000012 by 15.461870608 µHa/atom, and queued #590 nominal −.4999997639±.0000008868588/atom by6.697970608 µHa/atom; center comparison only, no global physical lower, optimized state, sampler, acceptance or existing PR changes. [Independent FULL PASS](research/qmbl-Hchain-H6-R10-deterministic-rank136/audit/README.md).
+
+| Actual instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Hchain/chain_6_O_R10_none | −3.000038771223650 Ha | −3.000038771223650 | Exact full 136D restricted eigencertificate |
