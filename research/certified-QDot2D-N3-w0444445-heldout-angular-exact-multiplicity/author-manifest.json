@@ -1,0 +1,36 @@
+{
+  "status": "heldout author angular identity and exact multiplicity PASS; independent review pending",
+  "prelock": "99a1c41eae9d41b129a5c24a2bb634e43186f58a",
+  "priorLowSpectrumPeer": "1d6dad7db456f1727ad3aa2a00dbb9713e15487a",
+  "strongUpperPeer": "968e24e248a2a3904b9398825935c303198d881d",
+  "priorL0Peer": "8f16d99d5e590d719a6b37fa881dac78e1943b3b",
+  "priorL2Peer": "866f5427bd39e58560551c60d1bc6118bc5572c4",
+  "priorCountPeer": "293842403790f68adb93f2d96ce185686928f2ea",
+  "files": [
+    {
+      "name": "verify.js",
+      "sha": "850995e3116a218fc6880c3fb67836d21143285f",
+      "chars": 5725
+    },
+    {
+      "name": "radial-input.json",
+      "sha": "a36872df5ff38b1d0c87dad6392258b7101f7dab",
+      "chars": 590
+    },
+    {
+      "name": "rows.json",
+      "sha": "be34d522529ff6e04c52fc921bcf89b13d0b40fa",
+      "chars": 12659
+    },
+    {
+      "name": "official-source.json",
+      "sha": "26458c49d65b292ee3d36161c95946705406d585",
+      "chars": 2413
+    },
+    {
+      "name": "README.md",
+      "sha": "2c6dd30e21718227d6dd4d4158bfb68586c6fd4a",
+      "chars": 6470
+    }
+  ]
+}
