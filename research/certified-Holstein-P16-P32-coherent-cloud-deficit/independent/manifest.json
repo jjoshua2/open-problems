@@ -1,0 +1,16 @@
+{
+  "author": "b4c06e15db538ba2514ba80b291807383f363baf",
+  "note": "de9821cf40198e628bd7bb4be6f12d5890b709b4",
+  "osc": "d7687ba555e60f8f8393c98e67291e55aa075470",
+  "bounds": "ba13cfd36696fd67c413ece555d3af00facba0db",
+  "rows": "a5f87479b3689fb9d5d6f81021e1726028e5aecc",
+  "src": "48d2ac22dafed646ca8ec28b4d0c5817813f8ae7",
+  "pins": {
+    "P16weak": "f1ecb9b65ffa4fefcaa472deb2638a99005ac0cc",
+    "P32weak": "036c430d4daa2d760e1a96c3a47ebe6795cab07b",
+    "P16strong": "645fe0e7201f66ebcc51d54b652a46840780b601",
+    "P32strong": "317631347d393dd56b375991dcf98791e7b2eb54"
+  },
+  "prior": "7ddc00d6174cfe414bc236b0209f20a474a8afba",
+  "registry": "3296900ba2844129976bbc57c92c28a33cf5aaa1"
+}

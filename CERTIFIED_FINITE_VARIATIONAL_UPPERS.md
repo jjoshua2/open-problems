@@ -1678,3 +1678,11 @@ BFD optimized U−.992441008115 Ha, unchanged STU donor U−.992440940007, stric
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Be_q0_s0_none_bfd | −.992441008115 Ha | −.992441008115 | Fixed donor two-direction separated radial scale |
+
+## Actual Na Stuttgart scalar one-active exact upper (December 27)
+
+U−.182126898578 Ha with fixed20 proposal refit; unretuned BFD donor U−.182109560133. Printed nominal−.18210 no σ, not record. [Independent FULL PASS](research/certified-Na-Stuttgart-singular-spectral-optical/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Na_q0_s1_none_stu | −.182126898578 Ha | −.182126898578 | Exact scalar radial trial |

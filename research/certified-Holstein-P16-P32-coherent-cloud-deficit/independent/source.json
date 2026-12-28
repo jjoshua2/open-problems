@@ -1,0 +1,98 @@
+[
+  {
+    "path": "data/Holstein/chain_16_P_f1_w1_g1.json",
+    "ref": "main",
+    "sha": "11fd82cf955f61914c65ccc7a851215e6e2353bf",
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1,
+      "spinless": true,
+      "N": 1
+    }
+  },
+  {
+    "path": "data/Holstein/chain_16_P_f1_w1_g1.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "11fd82cf955f61914c65ccc7a851215e6e2353bf",
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1,
+      "spinless": true,
+      "N": 1
+    }
+  },
+  {
+    "path": "data/Holstein/chain_32_P_f1_w1_g1.json",
+    "ref": "main",
+    "sha": "bb72ccec29c94cce9107571d2d9d605d0137133f",
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1,
+      "spinless": true,
+      "N": 1
+    }
+  },
+  {
+    "path": "data/Holstein/chain_32_P_f1_w1_g1.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "bb72ccec29c94cce9107571d2d9d605d0137133f",
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1,
+      "spinless": true,
+      "N": 1
+    }
+  },
+  {
+    "path": "data/Holstein/chain_16_P_f1_w1_g1.41421.json",
+    "ref": "main",
+    "sha": "ba61f7c81b89a5332b0a6ad41ded476cc966e032",
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1.41421356237,
+      "spinless": true,
+      "N": 1
+    }
+  },
+  {
+    "path": "data/Holstein/chain_16_P_f1_w1_g1.41421.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "ba61f7c81b89a5332b0a6ad41ded476cc966e032",
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1.41421356237,
+      "spinless": true,
+      "N": 1
+    }
+  },
+  {
+    "path": "data/Holstein/chain_32_P_f1_w1_g1.41421.json",
+    "ref": "main",
+    "sha": "8bbdf9fedc1efae9c53a6d88d768ab4a0f677a2f",
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1.41421356237,
+      "spinless": true,
+      "N": 1
+    }
+  },
+  {
+    "path": "data/Holstein/chain_32_P_f1_w1_g1.41421.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "8bbdf9fedc1efae9c53a6d88d768ab4a0f677a2f",
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1.41421356237,
+      "spinless": true,
+      "N": 1
+    }
+  }
+]

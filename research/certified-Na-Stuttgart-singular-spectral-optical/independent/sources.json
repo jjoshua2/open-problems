@@ -1,0 +1,33 @@
+{
+  "receipts": [
+    {
+      "ref": "main",
+      "sha": "19fb53976f711bee3c895888747a866ad9d6368f"
+    },
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "19fb53976f711bee3c895888747a866ad9d6368f"
+    },
+    {
+      "ref": "v2.3.0",
+      "sha": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+      "equal": true
+    },
+    {
+      "ref": "v2.11.0",
+      "sha": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+      "equal": true
+    }
+  ],
+  "sec": "Na nelec 10\nNa ul\n2 1.000000000 0.000000000\nNa S\n2 1.378000000 10.839000000\nNa P\n2 0.663900000 2.303000000\nNa D\n2 0.924900000 -1.777000000",
+  "lower": [
+    "Atom/Na_q0_s1_none_stu,-91731/500000,-91731/500000,-0.183462,-0.183462,1,ATOM-STU-ECP-RESERVE,\"ready, first coverage; exact scalar CPP-free operational scope\",Stuttgart scalar atomic first-coverage floors (2026-12-25 UTC),5283,1,6b2bb945315242ea4e0c92a038994e2ea4ea8992,https://github.com/jjoshua2/open-problems/blob/d7ee17b8699c879e121283a746907ac8c874df10/CERTIFIED_LOWER_BOUNDS.md#L5283"
+  ],
+  "upper": [],
+  "lsha": "81e6c38db5196398523854724d9fe21c54e36900",
+  "usha": "d7c7e6874f362a0dd03cea91ba4a0b1459a9ee56",
+  "restored": [
+    "19fb53976f711bee3c895888747a866ad9d6368f",
+    "4a1e22edcfccd10c93e54e7f7931cb1c2fbd0850"
+  ]
+}

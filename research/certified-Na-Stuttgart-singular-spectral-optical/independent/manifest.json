@@ -1,0 +1,27 @@
+{
+  "author": "d5b7be091b7711e518670fa62c3788dd9a0a946a",
+  "files": {
+    "README.md": "52d26e23c9a573b03697b3cbfa4a04a2a60a1d24",
+    "peer.js": "5be56f91aa75675e0fd4c45c1378345e837f6644",
+    "radial.json": "aa681bda52a9077c42604ec40c5ae43fb4a6138a",
+    "observable.json": "9874b132cd9492cb140bbf787d0e964a8e90d6a2",
+    "sources.json": "4573457cd546ce6e07d621f69cf04a4fe117c926",
+    "summary.json": "6f194060f85ff78062ea55e4d3c508bbb0bfd2b7"
+  },
+  "anchors": {
+    "files": {
+      "source.json": "19fb53976f711bee3c895888747a866ad9d6368f",
+      "stuttgart_dz.dat": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+      "donor-inputs.json": "4a1e22edcfccd10c93e54e7f7931cb2fbd0850",
+      "donor-peer.json": "e583cc882cf77f9260faa22f4a44e9801e655f63",
+      "Li-STU-optical-peer.json": "23f003376be26921d6b652244d191d429efa9eac",
+      "Na-BFD-optical-author.json": "5a79e74971a80d4f5b24a310fd0c2b14995db0e8",
+      "prior.csv": "fea0dd69b9c80b9703e4e6f9f494362e0eaf523e",
+      "inputs.json": "000f2cd993ddc2848e5191690e1e6be36c7c3d0c",
+      "rows.json": "cfdafaaad7c8b849ea5be9c7bd862cb7ef4ed01c",
+      "verify.js": "971ea714aff880b6775a1a31298e7e601719babb",
+      "README.md": "417749b8a4f7eda8265e58f961c4491664d95ee2"
+    },
+    "scope": "author, independent audit pending"
+  }
+}

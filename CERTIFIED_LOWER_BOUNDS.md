@@ -8496,3 +8496,11 @@ Full one-active scalar BFD, all angular channels, exact hybrid centrifugal lower
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Atom/Li_q0_s1_none_bfd | -196327/1000000 Ha | -196327/1000000 | ATOM-LI-BFD-HYBRID-SPECTRAL | ready; independently exact full scalar ECP lower |
+
+## Actual Na Stuttgart one-active scalar ECP radial spectral lower (December 27)
+
+Actual CPP-free scalar one-active Stuttgart with attractive d correction and l≥3 explicitly guarded. Full continuum signed radial inertia L−.182128 U−.182126898578, width1.101422µHa, prior L−.183462 improves .001334 Ha. [Independent FULL PASS](research/certified-Na-Stuttgart-singular-spectral-optical/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Na_q0_s1_none_stu | -22766/125000 Ha | -22766/125000 | ATOM-NA-STU-RADIAL-SPECTRAL | ready; independently exact full scalar ECP lower |

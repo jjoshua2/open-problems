@@ -1,0 +1,14 @@
+{
+  "status": "author frozen independent pending; all prereg gates pass",
+  "prereg": "a85854f9e41d806697dabb7c8c337b45a923c3a6",
+  "prior": "46a22a845388539ba465e85003daf837e1e607e5",
+  "checker": "d7f20cc1c4f78dfe112902be4b7acd54139b9fdd",
+  "rows": "a5f87479b3689fb9d5d6f81021e1726028e5aecc",
+  "note": "f6ddb873a1cc5e8453333c47da6a98bafcc9ef2b",
+  "specs": "59cf9a94381e06cbfa7447026ba03e6cfec80ad3",
+  "source": "8bec3c7b0764cc8b5c8359b9d79d4e252ded768b",
+  "index": [
+    "2fb2cd1ad5d16dc6ad12a770cd21e9c5c4a85998",
+    "18b23e76f5932852e30f17c6d0e7a1c0f2ce024f"
+  ]
+}

@@ -817,3 +817,11 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Conditional Temple precision thresholds from independently known finite poles
 
 [SC14 heldout independent PASS](research/certified-SC14-rs08-rs09-rs1-conditional-Temple-rank2/independent/README.md): exact form-pole rank2 rescue transfers from actual Schur pole and SU2; for a qualified true energy mean and physical second moment, Temple+gap yields explicit variance target for reaching reference error bars. Bounds conditional, not using Monte Carlo SE as variance or treating nominal FCIQMC extrapolated mean as exact. Tightest FermiNet target narrow nonwin at σ=.002 Ha, preserve controls.
+
+## Singular d-channel radial/optical donor transfer requires refitting but not cap growth
+
+[Na Stuttgart independent PASS](research/certified-Na-Stuttgart-singular-spectral-optical/independent/README.md): fixed mesh and 20-step proposal, hybrid p lower >46× sharper and physical f width passes, donor radial and ordinary angular controls fail, while safe tail exponent transfer works. Explicit negative d and l≥3 guard; no universality of radial coefficients.
+
+## Optimal coherent displacement leaves rigorous nonclassical conditional phonon residual
+
+[P16/P32 independent PASS](research/certified-Holstein-P16-P32-coherent-cloud-deficit/independent/README.md): same full oscillator proven ground witnesses, exact weighted annihilator moments and form fidelity give strictly positive displacement-minimized mean phonon residual. This excludes arbitrary coherent conditional pure cloud, not proof of squeezing or mixed laboratory state properties. Both sizes strong-coupling residual higher than weak, no general monotonic/phase claim.

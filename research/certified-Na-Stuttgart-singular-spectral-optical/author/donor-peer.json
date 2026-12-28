@@ -1,0 +1,22 @@
+{
+  "author": "63f4b3c2039353b4a8ccc3a52e56999cb66b86e3",
+  "files": {
+    "README.md": "61971664d141cc9e863992024aeb0fc2ddeadd48",
+    "peer.js": "b9419fa243459b0aba293889b204b7fcaccf9786",
+    "rows.json": "a1384e04613dcfafda2b4b4d6cac505f9b69d713",
+    "sources.json": "61e01e551890538ebb06b2706c3d6e8204d61c18",
+    "summary.json": "a3d158a8531b6d7a380cbc7e8f0d9c03fe09ffc3"
+  },
+  "anchors": {
+    "files": {
+      "source.json": "7d228a359b9da4c47ce4ee1db4dd05092d81f21b",
+      "bfd_pp.dat": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+      "prior.csv": "cd864d01c84c060118943a897c2afe72ccc5c18d",
+      "inputs.json": "4a1e22edcfccd10c93e54e7f7931cb1c2fbd0850",
+      "rows.json": "d48c2de51b8b9fe68f8af343b270f4b392ab37c7",
+      "verify.js": "d75e8bb69cb72272c59ea247c1a02611b9ac0d21",
+      "README.md": "848f5dade20476ce11ec45933daa47a7ff071a44"
+    },
+    "scope": "author, independent audit pending"
+  }
+}
