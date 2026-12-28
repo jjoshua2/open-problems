@@ -1,0 +1,14 @@
+{
+  "status": "independent PASS six actual finite Holstein all-momentum gaps and 24 bare event intervals",
+  "author": "364aeedf6e7024b5f8d252e9d964c99094f3dcb5",
+  "commit": "3e3f5111ed463ad228b31d6ff469142638751892",
+  "refs": {
+    "audit": "b4ed74cf48cf93f5a1d12df79b452ec88c880dd0",
+    "alternate": "50c0f93472d2fade1c8b117010c99e50ab000d56",
+    "rows": "95d5dc5e1bc1df3c9fc0c392987b62ed7a5ab574",
+    "sources": "c5719efcaddcd5ed3cfa38eb3388d65b258a10a6"
+  },
+  "qChunks": 99,
+  "qCount": 391741,
+  "peer": "united_atom_audit"
+}

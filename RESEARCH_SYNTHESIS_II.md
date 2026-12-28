@@ -657,3 +657,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Neutral optical versus charged gap: exact algebra identifies finite pair-binding correction
 
 [Independent FULL PASS](research/certified-Hubbard-O4-U4-charged-plateau/independent/README.md): auxiliary particle-count sectors share one actual Hamiltonian. Full CAR and particle-hole symmetry yield grand-canonical plateau and negative finite pairing diagnostic; exact η-ladder identifies optical-charge gap difference rather than equating optical onset with addition/removal energy. Positive local boundary spectral overlap proves actual first addition/removal visibility. Preserve endpoint degeneracy and local scope, no superconductivity/TDL inference.
+
+## Translation-overlap certificates quantify true electron–phonon entanglement without finite Fock truncation
+
+[Independent FULL PASS](research/certified-Holstein-P16-P32-electron-phonon-Schmidt/independent/README.md): momentum Schmidt probabilities are Fourier transform of exact electron-relative phonon cloud translations, full oscillator prior fidelity controls all 96 bands and purity. Deficits from maximal Schmidt probability yield separable-closure trace distance lower (not equality), stronger than NN-only witness. Coupling contrast holds at two named finite sizes, not thermal/spatial entropy or phase. Reuse exact prior q chunks and residual proof rather than recompute them unnecessarily.
