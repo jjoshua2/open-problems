@@ -1946,3 +1946,19 @@ Locked prior rank104 dictionary, fixed same-pair precision update versus metric-
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | QDot2D/harmonic_4_O_3_1_w0.28 | 3.717302228568332 effective Ha | 3.717302228568332 | Exact rank128 ordinary pair-conditioned comparison, material nonwin |
+
+## Actual SC14 rs=.6 fixed high-shell exterior doubles heldout material nonwin (December 28)
+
+Same fixed cutoff25 support as .2/.3 (old17213+new19932 words,643 signed orbits, all114921 geometry entries), density-specific frozen .6 q and one Jacobi residual vs HF-only, no refitting/cutoff growth. Independent occupied-pair momentum partner generation/explicit exchange, all135165 candidates/382 cancels/134783 links,339 density contractions and both q,9 moments and6 coarse ticks. Original U31.032725983123 (gain [.009757664435,.009757667493]), matched HF U31.032984169978 (gain [.009499477580,.009499480638]); both .01 material NONWIN even upper gain below target. Independent tighter prior70-digit Ewald constants with same frozen q and exact denominator yields residual [31.032725981654,31.032725981662], true gain [.009757665896,.009757665912], HF [31.032984168509,31.032984168517], same nonwin. Adopt stronger outward U31.032725981662. Existing L unchanged, original interval width .636534011987→.626776347544 (~1.53%); nominal prior remeasured VMC central/SE comparison ~4.12σ below center not actual ground agreement or record. No new ground lower/spin/phase. [Independent FULL PASS](research/certified-HEG3D-SC14-rs06-high-shell-material-nonwin/independent/INDEPENDENT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| HEG3D/sc_14_P_7_7_0.6 | 31032725981662/14000000000000 Ha/e | 31.032725981662 Ha total | Same-q independent tight Ewald full variational Rayleigh, material NONWIN |
+
+## Actual Holstein O12 fixed conditional electronic reweight, restricted-span obstruction (December 28)
+
+Exact prior mixed rank2 coherent residual physical conditional phonon vectors frozen at all4356 electronic configs. Same64 matvec ordinary line and effective Lanczos weights, no new phonon shape/rank. Prior U−10.688450489320, ordinary U−10.689382986407, Lanczos U **−10.689383680565 t** strict gain≥.000933191244, matched advantage .000000694158 only, .01 and nominal DMRG stretch NONWIN. Exact weighted diagonal dominance of interval matrix at original target−10.698450489320 and separate diagnostic−10.69 proves entire complex scalar conditional reweight min ∈(−10.69,−10.689383680565], max gain <.001549510680; no electronic fitting alone within this fixed class can satisfy .01. Independent alternate both-displaced-annihilator bilinear all628936 onsite/4122360 hopping contractions,4356 diagonals+14520 edges,36665 exponent groups,40digit exact and50digit nested bounds,8712 strict dominance rows, all weights and frozen rays. Need different conditional phonon vectors, not more iterations on electronic weights. No full-H lower or general basis impossibility. [Independent FULL PASS](research/certified-Holstein-O12-fixed-conditional-electronic-reweight/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_12_O_e4_w1_g1 | −10.689383680565 t | −10.689383680565 | Exact conditional electronic Lanczos reweight, material nonwin |

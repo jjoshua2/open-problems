@@ -1,0 +1,1 @@
+{"path":"data/Holstein/chain_4_P_e4_w4_g2.json","sha":"df64642fe15619252f1adb2942a7502f4156b4dc","model":"Holstein","lattice":"chain","n_sites":4,"boundary":"P","params":{"t":1,"w":4,"g":2,"spinless":false,"N_up":2,"N_dn":2},"instance_id":"Holstein/chain_4_P_e4_w4_g2"}

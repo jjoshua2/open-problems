@@ -1,0 +1,1 @@
+{"path":"data/HEG3D/sc_14_P_7_7_0.6.json","sha":"08a58723325adeec67d3bf44093a9ee07e471318","model":"HEG3D","lattice":"sc","n_sites":14,"boundary":"P","params":{"N_up":7,"N_dn":7,"rs":0.6,"twist":"Gamma"},"instance_id":"HEG3D/sc_14_P_7_7_0.6"}

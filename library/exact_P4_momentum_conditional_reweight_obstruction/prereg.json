@@ -1,0 +1,10 @@
+{
+  "id": "Holstein/chain_4_P_e4_w4_g2",
+  "source": "df64642fe15619252f1adb2942a7502f4156b4dc",
+  "donor": "b2e4a9ea579e1dfa5e544eecef6088da63f56f08",
+  "prior": "6e4dfcac9139e9bda57d45bb8ae8cdc537aca251",
+  "q": "f306616dcf12dc5c30f60f95f058306425899699",
+  "scope": "fixed M10 q split by each electronic momentum determinant (36, discard identically zero only), independent reweight all resulting conditional phonon vectors; K0 physical trial, uniform displaced oscillator vacuum unchanged; no profile shape/rank/cutoff change",
+  "gate": "strict ≥5e-6 t gain relative to actual prior U−10.291988626865; exact finite-span lower at U−5µ proves impossibility if PSD; secondary ≥1µ advantage over matched diagonal Jacobi correction of projected residual, frozen rational 1e12 coefficient scale; old q and coarse old M6 are not record comparators",
+  "controls": "unweighted all-ones q reconstruction, matched one-step ordinary residual versus Jacobi, exact normalized norm/H, finite positive shifted LDL; actual prior ground interval unchanged unless strict stronger U audited"
+}

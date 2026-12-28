@@ -1,0 +1,13 @@
+{
+  "files": {
+    "weights-0-0.json": "b95d2f83d43a4205860a76468b88194ab65dafc6",
+    "weights-0-1.json": "362efce7e6ff0950018cb0e8c9cb1ae4d0e441f5",
+    "weights-1-0.json": "c3e26af7596cd6465773ac8d86c8dc0ddc11fe5b",
+    "weights-1-1.json": "134ef4e01e611f1a7b8b4dce7a08c9ab3e978816",
+    "checker.js": "655efa2398599b25e8ecb9a0c50cced534cd875a",
+    "receipt.json": "35875b7753cd47a48bbe338d2dd3188ef9d68191",
+    "README.md": "cbd96a6476cee32f4b2dec78d65982025b673e86"
+  },
+  "priorManifest": "4a7331975b228aee821a2640cf24d4c24de1a164",
+  "source": "7fdfe02a257a455c948356521a94597d23d79205"
+}
