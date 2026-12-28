@@ -8464,3 +8464,19 @@ Actual two-active CPP-free scalar semilocal Stuttgart, source literal s positive
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Atom/Be_q0_s0_none_stu | -282399/250000 Ha | -282399/250000 | ATOM-BE-STU-RADIAL-PAIR-RESERVE | ready; independently exact full scalar ECP lower |
+
+## Actual Be BFD scalar ECP radial pair reserve ground lower (December 27)
+
+Full BFD scalar two-electron radial reserve with source angular channels and independent 38 inertia checks. L−1.128844, U−.980670648140, gain≥.152910953370 over active lower. Ground spin/gap not proved. [Independent FULL PASS](research/certified-Be-BFD-radial-spectral/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Be_q0_s0_none_bfd | -282211/250000 Ha | -282211/250000 | ATOM-BE-BFD-RADIAL-PAIR-RESERVE | ready; independently exact full scalar ECP lower |
+
+## Actual Na BFD one-active scalar ECP ground and first spectral interval (December 27)
+
+Actual Na one-active BFD scalar, all angular channels, exact radial signed inertia and full tail: L−.182145 U−.182143766105 Ha, width1.233895µHa, lower gain457µHa. [Independent FULL PASS](research/certified-Na-BFD-one-active-spectral/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Na_q0_s1_none_bfd | -36429/200000 Ha | -36429/200000 | ATOM-NA-BFD-RADIAL-SPECTRAL | ready; independently exact full scalar ECP lower |

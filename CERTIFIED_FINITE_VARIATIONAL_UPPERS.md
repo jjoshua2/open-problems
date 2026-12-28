@@ -1637,3 +1637,12 @@ First dedicated U−.982144051072 Ha, nominal deficit .028805948928 passes .05; 
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Be_q0_s0_none_stu | −.982144051072 Ha | −.982144051072 | Exact two-direction radial angular trial |
+
+## Actual Be and Na BFD scalar ECP exact upper witnesses (December 27)
+
+Be fixed donor projected radial angular U−.980670648140, printed nominal deficit .029019351860; Na exact one-active U−.182143766105, nominal rounded −.18210 is above by .000043766105, no σ/official record. [Be independent](research/certified-Be-BFD-radial-spectral/independent/README.md), [Na independent](research/certified-Na-BFD-one-active-spectral/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Be_q0_s0_none_bfd | −.980670648140 Ha | −.980670648140 | Exact two-direction donor radial angular |
+| Atom/Na_q0_s1_none_bfd | −.182143766105 Ha | −.182143766105 | Exact one-active scalar radial |

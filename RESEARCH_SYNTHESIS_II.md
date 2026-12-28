@@ -737,3 +737,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Held-out finite magnetic/bond response reversal and finite charge gap
 
 [Independent PASS](research/certified-J1J2-P16-j04-j06-heldout-response/independent/README.md): prior independently certified states and frozen response residuals give sharp reversal near finite J1J2 .4/.6, with both opposite forbidden channels exactly dark and direct lower beating all same-q Jensen controls. [P6 charge gap](research/certified-Holstein-P6-spinless-finite-charge-gap/independent/README.md): same-H periodic auxiliary sectors and exact particle-hole transfer turn infinite oscillator Schur floors into positive finite charge gap; lower rank and full square nonwins preserved. No phase assertion.
+
+## BFD heldout radial transfer: two-active versus one-active
+
+[Be BFD](research/certified-Be-BFD-radial-spectral/independent/README.md) transfers pair reserve and fixed radial donor, significant lower improvement but unresolved uniqueness. [Na BFD](research/certified-Na-BFD-one-active-spectral/independent/README.md) one-active all-channel inertia and exact variational construction closes to 1.24µHa and identifies first ^2P; source angular guards required, no extension to many-electron spin identity. Keep floating p diagnostic erratum separate from exact upper.

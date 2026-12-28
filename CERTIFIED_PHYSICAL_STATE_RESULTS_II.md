@@ -425,3 +425,9 @@ Exact frozen q, full words and inverse completion-square response, physical stag
 ## Actual spinless P6 Holstein finite charge gap (December 27)
 
 Full infinite oscillator auxiliary N2 all six momentum sectors via conjugate symmetry and exact Schur tail, E2[−6,−5.883572106275]t, exact particle-hole E4=E2−4.5 at the same periodic boundary (not even-N official AP convention). Prior N3 unchanged. Δ=E4+E2−2E3 **[.667600281468,.902127787450] t**, both .1 lower and .25 width gates pass; M5 .0676 and full-square controls nonwin. No actual momentum, grand canonical half-filling plateau, pair binding, phase or thermodynamic inference. [Independent FULL PASS](research/certified-Holstein-P6-spinless-finite-charge-gap/independent/README.md).
+
+## Actual Be and Na BFD scalar ECP spectroscopy (December 27)
+
+Be removal interval [.314780648140,.477240570142] Ha and ≥13 discrete physical eigenvectors (7 M0), even scalar and odd singlet/triplet P; not distinct energies, no ground spin or exact first gap; pole deficit .006124351860, even pp ion nonwin. [Independent PASS](research/certified-Be-BFD-radial-spectral/independent/README.md).
+
+Na ground ^2S unique fixed spin/full2, first distinct ^2P [−.109493,−.109468823432] Ha, orbital3/full6, gap [.072650766105,.072676176568], next separation≥.039244823432; removal [.182143766105,.182145]. Exact 20 signed inertia endpoints and 4 variational ticks. Author floating p diagnostic omitted centrifugal; exact upper12 and verified physical endpoints correct. No SOC/CPP/all electron or novel MC result. [Independent PASS](research/certified-Na-BFD-one-active-spectral/independent/README.md).

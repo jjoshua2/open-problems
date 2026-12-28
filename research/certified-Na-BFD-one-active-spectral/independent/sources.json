@@ -1,0 +1,35 @@
+{
+  "receipts": [
+    {
+      "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+      "ref": "main",
+      "sha": "7d228a359b9da4c47ce4ee1db4dd05092d81f21b",
+      "equal": true
+    },
+    {
+      "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "7d228a359b9da4c47ce4ee1db4dd05092d81f21b",
+      "equal": true
+    },
+    {
+      "repo": "pyscf/pyscf",
+      "ref": "v2.3.0",
+      "sha": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+      "equal": true
+    },
+    {
+      "repo": "pyscf/pyscf",
+      "ref": "v2.11.0",
+      "sha": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+      "equal": true
+    }
+  ],
+  "sec": "Na nelec 10\nNa ul\n1 5.358387170 1.000000000\n2 1.605076730 -2.077647890\n3 3.679189750 5.358387170\nNa s\n2 1.323893670 10.696402340\nNa p\n2 1.140520200 10.112388530",
+  "lower": [
+    "Atom/Na_q0_s1_none_bfd,-91301/500000,-91301/500000,-0.182602,-0.182602,1,ATOM-SCALAR-ECP-SCREEN,\"ready, first coverage; pinned standard scalar ECP only; independent audit\",First scalar ccECP/BFD atomic and molecular certificate coverage (2026-12-25 UTC),5108,1,77cf07b98543ef8e6d8540ad1d7e20f853a36a70,https://github.com/jjoshua2/open-problems/blob/1a9f6ed5330fc63dbe9492234c0d59c47311eaa2/CERTIFIED_LOWER_BOUNDS.md#L5108"
+  ],
+  "upper": [],
+  "lsha": "d7ccc1137336e36a72d1254921253038ea892868",
+  "usha": "7044b07ec2d3b596f5ce2c144fd796687e51ed45"
+}
