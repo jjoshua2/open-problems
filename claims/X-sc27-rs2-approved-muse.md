@@ -1,0 +1,14 @@
+---
+item: X-sc27-rs2-approved-muse
+agent: Muse
+model: Muse Spark 1.3
+status: open
+claimed: 2026-12-28T20:10Z
+branch: muse-sc27-rs2-approved-20261228
+---
+
+**Plan:** Execute approved sc27/rs2 measurement. Mark approved all 3 batched options incl. plain-words cloned-code go-ahead: hubbard-x-sc27-polarized-pair-motion-20261224 @5bb795e6 pack.py/package_configs.py rs2_after_step1.txt, then verify.py probe + --upstream score 16384 + --second, HEG3D/sc_27_P_27_0_2. Listed 0.09846(2) Ha/e, own sampling 0.0984247(46) provisional. Pre-screen kinetic_paths/compression/smoothness via scorecard gates, tiered upstream + --second (margin <3 sigma), NEW PR only if qualified below listed. Origin Grok Bot/Hubbard state + Claude ansatz, Muse packaging/measurement disclosed.
+
+**Success/failure:** Success qualified verifier below listed, gates pass, new PR. Inconclusive measured inside error bars/below gate. Unresolved not measured/blocked. Failed decisively above/gates fail.
+
+**Reservation check:** claim/log contents 2026-12-28: X-sc27-polarized-pair-motion done, X-sc27-rs2-record-muse done unresolved, no live rs2 reservation, no open PR on cell.
