@@ -8660,3 +8660,12 @@ Actual SC14 balanced high-density rs=.1 prior unique S0/P0 global identity. Cubi
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | HEG3D/sc_14_P_7_7_0.1 | 21379/200 Ha/e | 149653/100 | HEG3D-SC14-CUBIC96-DONOR3-REFIT | ready; independently exact full continuum donor3 cubic reserve lower |
+
+## Actual Be STU/BFD fixed-grid nested inverse-fidelity holdout (December 27)
+
+Strict actual heldouts separate qualified Be STU/BFD direct inverse histograms and Mg grid unchanged (13 t values). Independently all40 endpoint/control rows ×13 (520 exact rational comparisons), fresh8 sources, alternate36-digit min(binary,TV,nested) matches. STU λ.060078→L−1.069518 gain .000617; BFD λ.059886→L−1.068958 gain .000859. Both t32 fidelity penalty reductions48.368998697%/49.680759690%, both predeclared material gain≥.0001 and penalty≥10% pass. Adjacent ticks fail, capped/radial nonwins; nominal deficits .058568/.059268 still >.05. Existing U unchanged, no new q/grid/cells or universal superiority. [Independent FULL PASS](research/certified-Be-nested-inverse-fidelity-heldout/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Be_q0_s0_none_stu | -534759/500000 Ha | -534759/500000 | ATOM-BE-NESTED-INVERSE-FIDELITY-RESERVE | ready; independently exact full scalar ECP nested inverse-fidelity lower |
+| Atom/Be_q0_s0_none_bfd | -534479/500000 Ha | -534479/500000 | ATOM-BE-NESTED-INVERSE-FIDELITY-RESERVE | ready; independently exact full scalar ECP nested inverse-fidelity lower |

@@ -1,0 +1,18 @@
+{
+  "kind": "author full Coulomb positive radial supersolution method-family obstruction",
+  "status": "await independent audit; no new lower",
+  "files": {
+    "prereg": "86844c8005571c1047dd17e987eba3df96bcd29c",
+    "checker": "e1d81a3265e59a7b8ff99b6b14a45f218d2d8426",
+    "rows": "fcece541dbad83f64be8e8d75d8437c7e46121a0",
+    "source": "315d81679e34b44f9d5ad70911c4266df8b907dc",
+    "readme": "f8651a3bee76547aee95e7d933666941de5dd41f"
+  },
+  "prior": {
+    "rank4": "5d442d614bbfbaa723a838fce9568af516ccc508",
+    "rank5Pending": "eea7446d3e40eca685f81c2df9a7054d73fbeee4",
+    "priorInput": "0254b6c07d4702f8033794771257a531b0500287",
+    "activeLowerLedger": "d49bd8f5a2ae21e19a91c1598a1846c048746fc1",
+    "activeUpperLedger": "d64defd41e1f3d8795c0e8635095d37c18ab1716"
+  }
+}

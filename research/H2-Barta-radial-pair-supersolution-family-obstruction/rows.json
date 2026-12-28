@@ -1,0 +1,194 @@
+{
+  "exactIonOracle": {
+    "Echi": "-606980439711344440690080/472627216456433830863757",
+    "cap": "-572879790669563924703865/472627216456433830863757",
+    "capUpper": "-1212117649433",
+    "nominalMiss": "37642129433",
+    "vmc2SigmaMiss": "37637649433"
+  },
+  "fixedChi": {
+    "P0": "1371048915/16",
+    "Pt": "87607782/5",
+    "Peta2": "304300059/16",
+    "P3": "14826672/125",
+    "alpha": "12/7",
+    "hMid": "-5725698296/4478759789",
+    "cap": "-5817101557/4478759789",
+    "capUpper": "-1298819724890",
+    "missOld": "52057996420",
+    "missPending": "62020454338"
+  },
+  "units": "outward ticks 1e-12",
+  "base": "-55/49",
+  "rows": [
+    {
+      "z": "1/4",
+      "cap": "-3569/3136",
+      "outwardUpper": "-1138073979591",
+      "cannotReach": {
+        "old": false,
+        "pending": false,
+        "goal": false,
+        "JC": false,
+        "siglo": false,
+        "U": false
+      }
+    },
+    {
+      "z": "1/2",
+      "cap": "-929/784",
+      "outwardUpper": "-1184948979591",
+      "cannotReach": {
+        "old": false,
+        "pending": false,
+        "goal": false,
+        "JC": true,
+        "siglo": true,
+        "U": true
+      }
+    },
+    {
+      "z": "2/3",
+      "cap": "-544/441",
+      "outwardUpper": "-1233560090702",
+      "cannotReach": {
+        "old": false,
+        "pending": false,
+        "goal": true,
+        "JC": true,
+        "siglo": true,
+        "U": true
+      }
+    },
+    {
+      "z": "7/10",
+      "cap": "-24401/19600",
+      "outwardUpper": "-1244948979591",
+      "cannotReach": {
+        "old": false,
+        "pending": true,
+        "goal": true,
+        "JC": true,
+        "siglo": true,
+        "U": true
+      }
+    },
+    {
+      "z": "3/4",
+      "cap": "-3961/3136",
+      "outwardUpper": "-1263073979591",
+      "cannotReach": {
+        "old": true,
+        "pending": true,
+        "goal": true,
+        "JC": true,
+        "siglo": true,
+        "U": true
+      }
+    },
+    {
+      "z": "1/1",
+      "cap": "-269/196",
+      "outwardUpper": "-1372448979591",
+      "cannotReach": {
+        "old": true,
+        "pending": true,
+        "goal": true,
+        "JC": true,
+        "siglo": true,
+        "U": true
+      }
+    },
+    {
+      "z": "7/6",
+      "cap": "-10321/7056",
+      "outwardUpper": "-1462726757369",
+      "cannotReach": {
+        "old": true,
+        "pending": true,
+        "goal": true,
+        "JC": true,
+        "siglo": true,
+        "U": true
+      }
+    },
+    {
+      "z": "3/2",
+      "cap": "-1321/784",
+      "outwardUpper": "-1684948979591",
+      "cannotReach": {
+        "old": true,
+        "pending": true,
+        "goal": true,
+        "JC": true,
+        "siglo": true,
+        "U": true
+      }
+    }
+  ],
+  "thresholds": {
+    "old": {
+      "L": "-124676172847/100000000000",
+      "maxMinZ2": "609132469503/1225000000000",
+      "maxMinZBracket": [
+        "705160262289",
+        "705160262290"
+      ],
+      "maxMidpointVarianceWithZeroMinZ": "609132469503/2450000000000"
+    },
+    "pending": {
+      "L": "-154599908819/125000000000",
+      "maxMinZ2": "700395532131/1531250000000",
+      "maxMinZBracket": [
+        "676314397185",
+        "676314397186"
+      ],
+      "maxMidpointVarianceWithZeroMinZ": "700395532131/3062500000000"
+    },
+    "goal": {
+      "L": "-153599908819/125000000000",
+      "maxMinZ2": "651395532131/1531250000000",
+      "maxMinZBracket": [
+        "652227846569",
+        "652227846570"
+      ],
+      "maxMidpointVarianceWithZeroMinZ": "651395532131/3062500000000"
+    },
+    "JC": {
+      "L": "-917559/781250",
+      "maxMinZ2": "3983282/19140625",
+      "maxMinZBracket": [
+        "456186542581",
+        "456186542582"
+      ],
+      "maxMidpointVarianceWithZeroMinZ": "1991641/19140625"
+    },
+    "siglo": {
+      "L": "-14681/12500",
+      "maxMinZ2": "31869/153125",
+      "maxMinZBracket": [
+        "456206183246",
+        "456206183247"
+      ],
+      "maxMidpointVarianceWithZeroMinZ": "31869/306250"
+    },
+    "U": {
+      "L": "-293137486509/250000000000",
+      "maxMinZ2": "613736838941/3062500000000",
+      "maxMinZBracket": [
+        "447664903445",
+        "447664903446"
+      ],
+      "maxMidpointVarianceWithZeroMinZ": "613736838941/6125000000000"
+    }
+  },
+  "expUpper": "43717616956885853227/8537068224000000000",
+  "expGuard": "7504792387114146773/8537068224000000000",
+  "singleCuspCap": "-503/336",
+  "singleCuspCapUpper": "-1497023809523",
+  "singleLoose": "-41/28",
+  "twoCenterCap": "-43/28",
+  "twoCenterCapUpper": "-1535714285714",
+  "nominalUpperGap": "481393491/250000000000",
+  "newLowerNominalGap": "7790468819/125000000000"
+}
