@@ -1,0 +1,11 @@
+function build(R){
+let enc=(x,y,z,s)=>(x+7)*225+(y+7)*15+z+7+s*3375,dec=i=>{let s=Math.floor(i/3375),v=i%3375;return [Math.floor(v/225)-7,Math.floor(v/15)%15-7,v%15-7,s]},d=(a,b)=>(a[0]-b[0])**2+(a[1]-b[1])**2+(a[2]-b[2])**2,pc=[[-1,0,0],[0,-1,0],[0,0,-1],[0,0,0],[0,0,1],[0,1,0],[1,0,0]],HF=pc.flatMap(a=>[0,1].map(s=>enc(...a,s))).sort((a,b)=>a-b),key=x=>x.join(","),hk=key(HF);
+function excite(o,i,j,p,r){let a=o.slice();a.splice(j,1);a.splice(i,1);let z=a.findIndex(x=>x>r);if(z<0)z=a.length;a.splice(z,0,r);let y=a.findIndex(x=>x>p);if(y<0)y=a.length;a.splice(y,0,p);return [a,(i+j-1+z+y)%2?-1:1]}
+let v=new Map;for(let a of [[0,1,0],[0,-1,0],[0,0,1],[0,0,-1]])for(let b of [[0,1,0],[0,-1,0],[0,0,1],[0,0,-1]]){let [o,s]=excite(HF,HF.indexOf(enc(...a,0)),HF.indexOf(enc(...b,1)),enc(1,a[1],a[2],0),enc(-1,b[1],b[2],1));v.set(key(o),s)}
+let f=new Map,c=new Map,parents=new Map,tailGroups=new Map,links=0;function add(m,k,x){m.set(k,(m.get(k)||0)+x)}
+function column(o,m,coeff,tail){let set=new Set(o),coords=o.map(dec),K=coords.reduce((s,a)=>s+d(a,[0,0,0]),0),ex=0;for(let i=0;i<14;i++)for(let j=i+1;j<14;j++)if(coords[i][3]===coords[j][3])ex-=1/d(coords[i],coords[j]);if(tail)parents.set(key(o),{K,ex,coeff});
+for(let i=0;i<14;i++)for(let j=i+1;j<14;j++){let a=coords[i],b=coords[j],same=a[3]===b[3];if(tail){let t=o.filter((_,k)=>k!==i&&k!==j);let kk=key(t)+"|"+a[3]+b[3];add(tailGroups,kk,same?Math.sqrt(2):1)}for(let x=-R;x<=R;x++)for(let y=-R;y<=R;y++)for(let z=-R;z<=R;z++){let p=[x,y,z,a[3]],r=[a[0]+b[0]-x,a[1]+b[1]-y,a[2]+b[2]-z,b[3]];if(r.slice(0,3).some(t=>Math.abs(t)>R))continue;let pp=enc(...p),rr=enc(...r);if((same&&pp>=rr)||set.has(pp)||set.has(rr))continue;let D=d(a,p),E=d(a,r),amp=same?1/D-1/E:1/D;if(!amp)continue;let [u,s]=excite(o,i,j,pp,rr);add(m,key(u),coeff*s*amp);links++}}
+}
+column(HF,f,1,false);for(let[k,s]of v)column(k.split(",").map(Number),c,s,true);let G01=c.get(hk);c.delete(hk);let G11=0;for(let[k,s]of v)G11+=s*(c.get(k)||0);let groups=Array.from(tailGroups.values()).reduce((a,b)=>a+b*b,0);let rows=[];for(let[k,x]of c){let K=k.split(",").map(Number).map(dec).reduce((s,a)=>s+d(a,[0,0,0]),0);rows.push([K,x,f.get(k)||0,v.get(k)||0,parents.get(k)?.ex||0])}
+return {v:Array.from(v),G01,G11,groups,rows,fcount:f.size,ccount:c.size,links,parentCount:parents.size}
+}

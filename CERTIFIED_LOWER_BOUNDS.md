@@ -8542,3 +8542,12 @@ Actual SC14 rs=.8/.9 and rs1 heldout, fixed donor1/3, same full signed R24 histo
 |---|---:|---:|---|---|
 | HEG3D/sc_14_P_7_7_0.8 | 14194513478377/14000000000000 Ha/e | 14194513478377/1000000000000 | HEG3D-SC14-DONOR-POSITIVE-RANK1-RESERVE | ready; independently exact full continuum donor reserve heldout lower |
 | HEG3D/sc_14_P_7_7_0.9 | 2501941927897/3500000000000 Ha/e | 2501941927897/250000000000 | HEG3D-SC14-DONOR-POSITIVE-RANK1-RESERVE | ready; independently exact full continuum donor reserve heldout lower |
+
+## Actual SC14 rs=.4/.9 fixed two-column donor positivity reserve (December 27)
+
+Actual balanced 7+7 SC14 rs=.4/.9, prior actual S0/P0 even+odd closure. Fixed 16 signed K14 opposite-spin doubles, complete finite second column and rigorous full exterior positivity penalty, independent reversed literal CAR loops 692228 nonzero links,47 groups, exact spectator multiplicity 1552. New .4 total L79.089165438728 (+.01) primary passes margin .006922475364586917; .9+.01 nonwin, fixed .001 fallback L10.008767711588 passes margin .006240873754751988. Matched rank-one controls negative, no retune or cap expansion. U unchanged, no near-MC accuracy or phase claim. Prior full rank-one/histogram assets pinned by author and peer manifests. [Independent FULL PASS](research/certified-SC14-two-column-donor-positive-reserve/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_14_P_7_7_0.4 | 9886145679841/1750000000000 Ha/e | 9886145679841/125000000000 | HEG3D-SC14-FIXED-TWO-COLUMN-DONOR-RESERVE | ready; independently exact full continuum two-column donor reserve lower |
+| HEG3D/sc_14_P_7_7_0.9 | 2502191927897/3500000000000 Ha/e | 2502191927897/250000000000 | HEG3D-SC14-FIXED-TWO-COLUMN-DONOR-RESERVE | ready; independently exact full continuum two-column donor reserve lower |

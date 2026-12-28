@@ -1,0 +1,16 @@
+{
+  "scope": "author exact primary .4 fallback .9 independent peer pending",
+  "pre": "f600dea99b5646bb09365687c2ca1d3e1934615a",
+  "proposal": "e69a561243f6a870f7a919c2a192324d7c8a157a",
+  "note": "defa01696ea0e5914bd18e76b89b06e364e3acf8",
+  "build": "71b502264563556361bd6f076c3a11301d2c6bc4",
+  "aggregate": "a4711a3d95e91d00934ea3601d8e2b365597f10f",
+  "verify": "7a7c8db14c389c96f3461ec020c6229b1cb92589",
+  "rows": "02327c70906492435a0d83623b6a02463dd14cf4",
+  "screen": "c1029ea898b7b38721bad6087f474506913a4bcc",
+  "hist": "2cb6dcdf7b93ec587c192c35f1057e2b06de902e",
+  "prior": "2d1aca0c584b8905067bf83ba730c2fe04215906",
+  "priorPeer": "4cbaeaca961154d856edf39cf2af67a61ae3016a",
+  "heldout": "bdf4533cbc9f861012316ef1969ccabbed1f5ba7",
+  "lower": "6dd5209e2fa2f0acf21848fe70052c34fe9b617f"
+}
