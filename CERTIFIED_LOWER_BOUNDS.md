@@ -8677,3 +8677,19 @@ Actual Be ccECP two-active scalar with literal s-only correction, independent fu
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Atom/Be_q0_s0_none_ccecp | -534761/500000 Ha | -534761/500000 | ATOM-BE-CCECP-ANGULAR-DIRECT-INVERSE-RESERVE | ready; independently exact full scalar ECP direct-inverse residue lower |
+
+## Actual Hubbard–Holstein O8 U8 global M0 norm-lumped full oscillator lower (December 27)
+
+Actual O8 4+4 U8 ω=.25 g=.5; SU2 balanced M0 contains all full fixed-N spin irreps, full infinite oscillator shift/Young/norm-lump form. Exact G1/M8 row witness and electronic knots, separate prelocked grid and12 bisection gates. L−10.635674015784 gain .401961178780 vs prior−11.037635194564, U unchanged−10.436810487520 width .198863528264 (66.9% reduction). All .025/.05/.1/.2/.3/.4 pass; eight full passing states 352800 rows independently exact, final44100 rows min927.387995052064...,4900 configurations/39200 swaps, all seven knot floors,23 complete infinite-tail packets (91 pivots, affine guard .012026045693), alternate24-digit tighter. Locked bisection2 successes/10 curvature or q-range heuristic failures, G2/M9 .45 curvature nonwin, G4 unrun; failed sufficient witnesses do not imply negative physical spectrum. Prior spin gap unchanged, no new U or state/phase claim. [Independent FULL PASS](research/certified-HH-O8-U8-global-M0-norm-lump-lower/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | -1329459251973/1000000000000 t/site | -1329459251973/125000000000 | HH-O8-U8-GLOBAL-M0-NORM-LUMP | ready; independently exact full infinite-oscillator norm-lumped lower |
+
+## Actual Be ccECP fixed-grid nested inverse-fidelity heldout (December 27)
+
+Strict fourth actual test of same Mg 13-point nested inverse grid, previously independently audited Be ccECP histogram and q unchanged. Independent260 rational K/b values and20 aggregate/control rows match. λ .060122 min passes .999992926815; binary alone1.005704114102 fails; next1.000001340468 fails. L−1.068844 gain .000678 vs −1.069522; frozen-base fidelity penalty reduced49.0922163519% at t32. Both .0001 gain/10% prereg gates pass, cap/radial controls weaker. Nominal deficit .058734 still >.05, U unchanged−.982534938166, no new q/cell or interacting ground identity. [Independent FULL PASS](research/certified-Be-ccECP-nested-inverse-fidelity-heldout/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Be_q0_s0_none_ccecp | -267211/250000 Ha | -267211/250000 | ATOM-BE-CCECP-NESTED-INVERSE-FIDELITY-RESERVE | ready; independently exact full scalar ECP nested inverse-fidelity lower |

@@ -1734,3 +1734,11 @@ One-electron actual periodic30, t=1 ω=.5, g literal1.51986841536, frozen existi
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_30_P_f1_w0.5_g1.51987 | −4.852618639671 t | −4.852618639671 | Full-domain actual Hψ/H²ψ Krylov heldout |
+
+## Actual t-V square36 periodic Nf13 V/t1 signed Jacobi/residual-selected upper (December 27)
+
+Literal tV/square_36_P_13_1, signed full finite CAR exterior census 4308047 nonzero rows in16 buckets; exact top16384 response support, total68803 masks and5085982 directed links. Independent alternate pair momentum buckets and undirected BigInt edge Gram/H all18 exact entries, global tie/next row and 3 Rayleigh rays. Prior exact U−22.072390260901 t, ordinary response−22.073551144899, Jacobi−22.073603505170, shared rank3 selected−22.073603528715, gain≥.001213267813605 t (material .00025 passes), rank3 over Jacobi only ~.0235µt nonmaterial. ED deficit .003768829 and VMC 2σ proximity nonwins; stronger DMRG remains. No record, lower or phase. [Independent FULL PASS](research/certified-tV36-P13-V1-signed-Jacobi-residual-upper/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| tV/square_36_P_13_1 | −22.073603528715 t | −22.073603528715 | Fixed exact signed Jacobi response and shared rank3 Rayleigh |

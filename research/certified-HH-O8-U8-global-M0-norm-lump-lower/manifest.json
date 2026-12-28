@@ -1,0 +1,32 @@
+{
+  "scope": "author actual full oscillator M0 material lower pass, independent pending",
+  "files": {
+    "electronic-rows.js": "6bedd29370b35c639d76ec09771591a54c4280f2",
+    "tail.js": "ce9ef71afca51689a938cffb6058c4903458825c",
+    "knot-proposal.js": "83e584b07238c10eecc09c70f7f687046c443864",
+    "CG-proposal.js": "c5db2124003080db13f59b01f8dd301e399b67f9",
+    "knot0.json": "831b39d883f4b1d1933dd5dfee999e28444c0b44",
+    "knot2.json": "dd36c887e7a55a22842dc6a4eb11721595273e8e",
+    "knot4.json": "7711ec7524d64b042f1060dba88e7f55608ba448",
+    "knot5.json": "4667965fd409c08675727e87a2c08c35e8fd6013",
+    "knot6.json": "33654de5ec353f5b7383762c0b2f1a2e63ea29a6",
+    "knot7.json": "1fa101950455ec0a76954facc3c828a0aba5fd33",
+    "knot8.json": "5d2d519bd068d33160ffc531eb3681c6434907df",
+    "q-primary.json": "90e0692e904ddd7aa843697b40fc1e5a7f26b7f9",
+    "q-stretch.json": "4078df1d3aa69b3d745f9533846fbd3bf216ffab",
+    "q-grid0.1.json": "4fade4300357a7ae14c723e68a0115a90244ef45",
+    "q-grid0.2.json": "88ca8bbec16fc067cf2f88e19f1a9d3138b23d0e",
+    "q-grid0.3.json": "61a4f83348c46415049799eaaa9d9da2fefc3d6c",
+    "q-grid0.4.json": "66c0cee3148dbbbbb555fc75c8afbe129542e0b9",
+    "q-bis6.json": "6cd41225250e4fcc49e2e0e9c835a704dc0410c6",
+    "q-bis8.json": "1b45f70a6d849f28ccadd4ec65c32b03fc2a994a",
+    "rows.json": "ced600245ba59fde42ca7d96b4895411f2d71e38",
+    "README.md": "6f68bae8c21290dfd5c968af6dc4ad72602b22d8",
+    "prereg.md": "c45c05e9e657851d18654b186ee6b80f903ed5ce",
+    "prereg-grid.md": "336a11fd16a116c5e89bcf1b20c8b5c4d1ca03c3",
+    "prereg-bisect.md": "cb41f0260897fd0df1f730691aa40fd33acb380c",
+    "prereg-G2.md": "c42f238409016607635ad69734d3ac690a95de67"
+  },
+  "priorSpinPeer": "8f25d73f3956f81191980ea29fd8712628d18441",
+  "activeLower": "5f78c369b0b754ec507c2ddb948f957650344ef3"
+}
