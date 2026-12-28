@@ -1,0 +1,10 @@
+{
+  "author": "19c8e90506d75055818226a12636a65c2339241c",
+  "status": "independent full pass",
+  "note": "b7e6f6d31224159f73d8898c4f3bdcccbd4b7c54",
+  "checker": "fea3056a3209dc95bb0559750cda89121004b5e3",
+  "rows": "628c1636a1ffd690bd3f9f4decc866fd1299e7ce",
+  "sources": "d3e423728f3e81239b851ff75c27e868c498883d",
+  "comparison": "dff65929f040bf73f4cb74f30a902fbaaa729e86",
+  "concurrentPeer": "4dd402acf6be769c9386c64c1b10088b32d8d80c"
+}

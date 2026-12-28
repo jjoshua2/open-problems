@@ -1,0 +1,17 @@
+{
+  "README.md": "892d866e547f09a1295155afd2dc35db5810cdf7",
+  "prereg.md": "0f3a11cb0d0e6103e640444c5c4ee24628eb9ac7",
+  "verify.js": "36081604e626b7dff954a3e2494816523c31a88e",
+  "m0-q.json": "6b8711c92734400fbbb12927d627c1cd99bb1426",
+  "rows.json": "09a92faec9c0ebd7f49914a6313793910fcee06b",
+  "sources.json": "f7fb139a1d50da7226457bfc6b24332c9df18c50",
+  "first-inputs.json": "3e3fb5b75e1cb9d0626ca9d5c85a43d6799a716d",
+  "first-rows.json": "beae270bc33c6a82ec6938909022f6d0e4c03d98",
+  "first-peer.md": "441b5abdffcbfd26d0d39d11e7a0df8c8ac6a82f",
+  "ground-peer.md": "9b10c22ce68fec883124695fbdebac64c1f8845e",
+  "calibration-peer.json": "3f1f30c3c7ef6c5341aa6c059b91369f21678aa2",
+  "comparison.md": "87a89fd44671d5ae69f1213ddb4894d0985b79c7",
+  "comparison.json": "dff65929f040bf73f4cb74f30a902fbaaa729e86",
+  "concurrent-author.json": "49d71c2fb313b8fe523830d8b909a466187d5a90",
+  "original-author.json": "f13eab3a6efd60f8dbae0d80c028c7b29402df90"
+}
