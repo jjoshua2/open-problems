@@ -1,0 +1,35 @@
+{
+  "scope": "exact gain predictor and source-grounded tV transfer; existing q only, independent review pending",
+  "prereg": "5b6ed6a0a470c9c31cda0d3b494ab9562d625617",
+  "note": "01d6cdb800729df33604f8b522ed91f5d0e374e4",
+  "code": "d39e70c253729246bd06a87f7feb31a3a6b95468",
+  "rows": "7a95def64f1b6d299aa6e8249351045a40524e51",
+  "p30": [
+    {
+      "peer": "a17ac6f666719e078359c95d51939ef9d8292e28",
+      "moment": "53cf609793b4fbc48a26479af125e54d77f33c65",
+      "ritz": "e2c0b0ff432ebfc4b572b35d1a44772570300545",
+      "raw": "44444153395551b3aba6102916b86f111c31d1af",
+      "rawExp": "a5072bd3bb075e01bb811487431ed1b029b324ef"
+    },
+    {
+      "peer": "5f662f85143367e77702fc1b3d1064d18a9d26b9",
+      "moment": "ce6b31027e9f40fbb8c880dee6de580f1f6c2273",
+      "ritz": "102afceeedb6ae6f91e97b0ab44287d4adc790e4",
+      "raw": "03ebb38fd01bf777b27b972d0637bdbd59a213ac",
+      "rawExp": "a40ca1d161dce290744cb6453e419f02f9c9ad9c"
+    },
+    {
+      "peer": "a2a31f8bee0abc0f65220083a5aae9568670f3c0",
+      "moment": "04a0c728a09ac890a97737459a948a5d84c7af89",
+      "ritz": "6bbb5ccf3badf27022500cc16192969d52fc1149",
+      "raw": "d3b6c611f3b7f0e30f76c17c5118b72fb344a694",
+      "rawExp": "65d834a1377f210f4afb8c3d91f89f81dbd97868"
+    }
+  ],
+  "tv": {
+    "peer": "b4abef5045288d44c21a0777a38cfddd463542de",
+    "mat": "da6dba72a71e0641a41d5f739279a7e6354fbb57"
+  },
+  "previous": "674baaceb486a7bf1bfd3d9a0cef5db958fb52c8"
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "p": "data/Holstein/chain_30_P_f1_w0.5_g1.72337.json",
+    "sha": "304881443701f879e250de3a3b92cbef201d135a",
+    "prior": "3a91c407189c7e7106a0634a7851be50e6a7f03b"
+  },
+  {
+    "p": "data/Holstein/chain_30_P_f1_w0.5_g1.51987.json",
+    "sha": "d389c5cfa8dd1b0ccc5d93f7e1e6f3ddf5fb699b",
+    "prior": "b12420140ab2e2d92256ebcf3c32da69e1b0bb68"
+  },
+  {
+    "p": "data/Holstein/chain_30_P_f1_w0.5_g1.40712.json",
+    "sha": "5b4c2eef4e5b3ea1f0dbb55de7b5e9233acb0e36",
+    "prior": "d2e7709e2337acb7bf247473443e0c27f0638080"
+  },
+  {
+    "p": "data/tV/square_36_P_13_1.json",
+    "sha": "17bd519728e14eca7ae6cf91fcd2ab32a85875ac",
+    "prior": "9407830d8e367e60b24bc971c08da2dddce5439a"
+  }
+]
