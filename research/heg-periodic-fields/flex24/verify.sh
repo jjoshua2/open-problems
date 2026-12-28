@@ -11,7 +11,7 @@ done
 cp flex24/{*.cpp,*.py} "$tmp/flex24/"
 for card in flex24/data/*.json; do
     case "$card" in
-        */angularPool.json|*/fullPool*.json|*/overlap.json|*/carried.json|*/wideScore.json|*/widePool*.json|*/wideGrid.json)
+        */angularPool.json|*/fullPool*.json|*/overlap.json|*/carried.json|*/wideScore.json|*/widePool*.json|*/wideGrid.json|*/rs32Pool*.json)
             ln -s "$root/$card" "$tmp/reference/" ;;
         *) ln -s "$root/$card" "$tmp/flex24/data/" ;;
     esac
@@ -36,6 +36,15 @@ if [[ -f reference/widePool345.json ]]; then
     run_heg flex24/widerun.py pool 0 1 2 3 4 5
 fi
 if [[ -f reference/wideGrid.json ]]; then run_heg flex24/widecarry.py pool; fi
+for p in reference/rs32Pool*.json; do
+    [[ -f "$p" ]] || continue
+    ids=${p#reference/rs32Pool}
+    ids=${ids%.json}
+    [[ "$ids" =~ ^[0-5]+$ ]]
+    args=()
+    for ((i=0;i<${#ids};i++)); do args+=("${ids:i:1}"); done
+    run_heg flex24/at32.py pool "${args[@]}"
+done
 heg_cpu python3 - <<'PY'
 from pathlib import Path
 import json
