@@ -2267,3 +2267,12 @@ Actual Holstein/chain_6_P_f3_w1_g1.5, periodic6, N3, ω=t=1, g=1.5, exact center
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_6_P_f3_w1_g1.5 | −8.584287186261 t | −8.584287186261 | Exact full rank16 finite-space eigenminimum upper |
+
+
+## Actual AP4 Holstein N2 full-oscillator held-out physical upper refinement (December 28)
+
+Same actual periodic-twist AP4 spinless N2 g1.5 full oscillator M18, exact new effective-positive q evaluated with original physical H without tail penalty, all43890 physical rows and signed CAR including AP seam. Independent exact unshifted Rayleigh U−5.825950150819 t, improves prior−5.825950135565 by15.254×10^-9 t. Separate new rigorous physical lower−5.825950263766 gives combined width112.947×10^-9 t (31.31% closure), lower-specific 25% gate NONWIN retained. No exact eigenvalue or new MC/ED record, no rank fit/scan, full physical variational upper. [Independent FULL PASS](research/certified-Holstein-AP4-N2-g1p5-full-oscillator-Riccati-BdagB/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_4_A_f2_w1_g1.5 | −5.825950150819 t | −5.825950150819 | Exact unshifted full physical Rayleigh of fixed M18 positive effective q |
