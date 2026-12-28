@@ -1,0 +1,34 @@
+{
+  "author": "56867238bce7e6ebfaf1c96a89ea085dd7b62747",
+  "files": {
+    "README.md": "35686da0b336a2c6017161f733332780fee3c7a1",
+    "peer.js": "5936e9015c9fd876f5582ccdcf13882d283afd33",
+    "peer-rows.json": "22bad6b35f2316260a34a9ea710630b6b0451066",
+    "source.json": "52e3c122b6fdb41246c9b3ac104805b7b53b9f3c"
+  },
+  "prior": {
+    "donor": "fa4d98ff149fe60ac04089516d49f4611046326a",
+    "firstPeer": "13d2c5eee206e302dcedf3650417f78d1e4e5845",
+    "firstNote": "b4ba35ebc9b60283a605ff676dd89b7223707748",
+    "priorHistRows": "c9299cf9e5a062bf91ae8ef22d8f537f608d00cb",
+    "allCuts": "35e50041b0fc4cbdf6811c41b508c8e0d03ad585"
+  },
+  "source": {
+    "main": "52e3c122b6fdb41246c9b3ac104805b7b53b9f3c",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Heisenberg/square_16_P.json"
+  },
+  "status": "FULL PASS, no scope corrections; independent full rows equal",
+  "checks": {
+    "pairChecks": 120,
+    "auto": 384,
+    "autoChecks": 46080,
+    "gramChecks": 256,
+    "covEntries": 256,
+    "rawWalsh": 16,
+    "fullScatter": 411840,
+    "denom": "28021351622955429415644439195895829809633728",
+    "varianceNumerator": "28857769966709256893616472762905853824",
+    "independentRootStrict": true
+  }
+}
