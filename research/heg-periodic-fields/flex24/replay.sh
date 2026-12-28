@@ -27,5 +27,15 @@ case "${1:-}" in
         run_heg flex24/score.py pool ;;
     other)
         for name in refit64 flex128 refit128; do run_heg flex24/other.py "$name"; done ;;
-    *) echo 'Choose fresh, controls, audit, train, score or other' >&2; exit 1 ;;
+    actual)
+        run_heg flex24/actual.py
+        run_heg flex24/full.py smoke 0 1 ;;
+    full)
+        run_heg flex24/full.py run 0 1
+        run_heg flex24/full.py pool 0 1 ;;
+    repeat)
+        run_heg flex24/full.py run 2 3
+        run_heg flex24/full.py pool 2 3
+        run_heg flex24/full.py pool 0 1 2 3 ;;
+    *) echo 'Choose fresh, controls, audit, train, score, other, actual, full or repeat' >&2; exit 1 ;;
 esac
