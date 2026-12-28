@@ -1,0 +1,35 @@
+function alternate(){
+const N=16,pop=x=>{let t=0;while(x){t++;x&=x-1}return t},occ=x=>Array.from({length:16},(_,i)=>i).filter(i=>x>>i&1),add=(a,b)=>((a%4+b%4)%4)+4*((a>>2)+(b>>2)%4)%16,neg=x=>(4-x%4)%4+4*((4-(x>>2))%4),sum=x=>occ(x).reduce((a,b)=>add(a,b),0),w=[4,2,0,2,2,0,-2,0,0,-2,-4,-2,2,0,-2,0],word=Array.from({length:16},()=>[]);
+for(let x=0;x<65536;x++)if(pop(x)===5)word[sum(x)].push(x);let blocks=word.map(words=>({words,K:words.map(x=>-occ(x).reduce((a,b)=>a+w[b],0)),W:words.map(()=>new Int16Array(words.length))})),actions=0,nonzero=0;
+const op=(x,j,cre)=>{if(Boolean(x>>j&1)===cre)return null;return [x^(1<<j),pop(x&((1<<j)-1))%2?-1:1]};
+for(let k=0;k<16;k++){let B=blocks[k],map=new Map(B.words.map((x,i)=>[x,i]));for(let i=0;i<B.words.length;i++){let x=B.words[i];for(let p of occ(x))for(let q of occ(x)){if(p===q)continue;let [u,s]=op(x,p,false),[v,t]=op(u,q,false);for(let r=0;r<16;r++){let a=add(p,r),b=add(q,neg(r)),bb=op(v,b,true);if(!bb)continue;let aa=op(bb[0],a,true);if(!aa)continue;let j=map.get(aa[0]);if(j===undefined)throw Error("lost momentum");B.W[j][i]+=s*t*bb[1]*aa[1]*w[r];actions++}}}for(let i=0;i<B.words.length;i++)for(let j=0;j<B.words.length;j++){if(B.W[i][j]%2)throw Error("1/2");B.W[i][j]/=2;if(B.W[i][j])nonzero++}for(let i=0;i<B.words.length;i++)for(let j=0;j<B.words.length;j++)if(B.W[i][j]!==B.W[j][i])throw Error("sym")}
+let d4=0,stars=[],wHist=Array(6).fill(0);for(let k=0;k<16;k++){let set=new Set;for(let r=0;r<4;r++)for(let f=0;f<2;f++){let perm=Array.from({length:16},(_,i)=>{let x=i%4,y=i>>2;if(f)y=-y;for(let j=0;j<r;j++)[x,y]=[-y,x];return (x+8)%4+4*((y+8)%4)}),J=blocks[perm[k]],B=blocks[k],index=new Map(J.words.map((x,i)=>[x,i])),m=B.words.map(x=>{let z=0,sg=1;for(let p of occ(x)){let a=perm[p];if(pop(z&~((1<<(a+1))-1))%2)sg=-sg;z|=1<<a}return[index.get(z),sg]});set.add(perm[k]);for(let i=0;i<B.words.length;i++){let [a,s]=m[i];if(B.K[i]!==J.K[a])throw Error("K");for(let j=0;j<B.words.length;j++){let [b,t]=m[j];if(B.W[i][j]!==s*t*J.W[a][b])throw Error("W");d4++}}}stars.push([...set].sort((a,b)=>a-b))}
+let bonds=[];for(let i=0;i<16;i++){bonds.push([i,add(i,1)]);bonds.push([i,add(i,4)])}for(let x=0;x<65536;x++)if(pop(x)===5){let z=0;for(let [i,j]of bonds)z+=(x>>i&1)*(x>>j&1);if(z>5)throw Error("Wmax");wHist[z]++}
+return{blocks,actions,nonzero,d4,stars,wHist}}
+
+function reverse(B,E,q=null){
+let n=B.words.length,F=2**34,S=BigInt(F),D=16000000n,Q=q?q.map(BigInt):null,N=Q?Q.reduce((a,b)=>a+b*b,0n):1n,den=D*N,A=(i,j)=>(BigInt(10*B.W[i][j])*1000000n+(i===j?BigInt(16*(B.K[i]*1000000-E)):0n))*N+(Q?32n*D*Q[i]*Q[j]:0n);
+let L=Array.from({length:n},()=>new Float64Array(n));for(let i=n-1;i>=0;i--)for(let j=n-1;j>=i;j--){let v=Number(A(i,j))/Number(den)-(i===j?5e-7:0);for(let k=j+1;k<n;k++)v-=L[i][k]*L[j][k];if(i===j){if(!(v>0))throw Error("reverse proposal");L[i][j]=Math.sqrt(v)}else L[i][j]=v/L[j][j]}
+let z=L.map(r=>Array.from(r,v=>Math.round(v*F))),hi=z.map(r=>r.map(v=>Math.floor(v/131072))),lo=z.map((r,i)=>r.map((v,j)=>v-hi[i][j]*131072)),mh=Math.max(...hi.map(r=>Math.max(...r.map(Math.abs)))),ml=Math.max(...lo.map(r=>Math.max(...r))),bounds=[n*mh*mh,2*n*mh*ml,n*ml*ml];if(bounds.some(x=>x>=2**52))throw Error("limb cap");if(z.some(r=>r.some(v=>!Number.isSafeInteger(v))))throw Error("round");
+let rows=Array(n).fill(0n),diag=Array(n).fill(0n),entries=0;
+for(let i=0;i<n;i++)for(let j=i;j<n;j++){let a=0,b=0,c=0;for(let k=j;k<n;k++){a+=hi[i][k]*hi[j][k];b+=hi[i][k]*lo[j][k]+lo[i][k]*hi[j][k];c+=lo[i][k]*lo[j][k]}if(![a,b,c].every(Number.isSafeInteger))throw Error("limb");let prod=(BigInt(a)<<34n)+(BigInt(b)<<17n)+BigInt(c),v=A(i,j)*S*S-prod*den;if(i===j)diag[i]=v;else{let t=v<0n?-v:v;rows[i]+=t;rows[j]+=t}entries++}
+let m=diag.map((v,i)=>v-rows[i]),min=m.reduce((a,b)=>a<b?a:b);if(min<=0n)throw Error("strict");return {E,rank:q?1:0,entries,rows:m.map(String),min:String(min),den:String(den*S*S),margin:Number(min)/Number(den*S*S),mh,ml,bounds}}
+function ray(B,q){let N=0n,H=0n;for(let i=0;i<q.length;i++){let a=BigInt(q[i]);N+=a*a;H+=16n*BigInt(B.K[i])*a*a+10n*BigInt(B.W[i][i])*a*a;for(let j=0;j<i;j++)H+=20n*BigInt(B.W[i][j])*a*BigInt(q[j])}return{N:String(N),H:String(H),den:String(16n*N)}}
+
+function exactInertia(block,V10,eTicks) {
+ const n=block.st.length,den=16000000n,diag=block.T,W=block.W,vt=BigInt(V10),et=BigInt(eTicks);
+ // A=H-E in integer units 16e6; W is 16W, V=V10/10
+ let A=Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>100000n*vt*BigInt(W[i][j])+(i===j?den*BigInt(diag[i])-16n*et:0n)));
+ let M=A.map(r=>Float64Array.from(r,x=>Number(x)/Number(den))),L=Array.from({length:n},()=>new Float64Array(n)),p=Array.from({length:n},(_,i)=>i),pmin=Infinity;
+ // symmetric diagonal pivoting; update Schur M, retain preceding L rows
+ for(let i=0;i<n;i++){let j=i;for(let k=i+1;k<n;k++)if(Math.abs(M[k][k])>Math.abs(M[j][j]))j=k;if(j!==i){[M[i],M[j]]=[M[j],M[i]];for(let k=0;k<n;k++){let t=M[k][i];M[k][i]=M[k][j];M[k][j]=t}[L[i],L[j]]=[L[j],L[i]];[p[i],p[j]]=[p[j],p[i]]}
+ let d=M[i][i];pmin=Math.min(pmin,Math.abs(d));if(!Number.isFinite(d)||d===0)throw Error('proposal zero');L[i][i]=1;for(let j=i+1;j<n;j++)L[j][i]=M[j][i]/d;for(let j=i+1;j<n;j++)for(let k=j;k<n;k++){M[k][j]-=L[j][i]*L[k][i]*d;M[j][k]=M[k][j]}}
+ // B=L^-1 triangular, exact verifier only uses rounded B with nonzero diagonal.
+ let scale=2**40,Q=BigInt(scale),Binv=Array.from({length:n},()=>new Float64Array(n)),B=Array.from({length:n},()=>Array(n).fill(0n));for(let i=0;i<n;i++){Binv[i][i]=1;B[i][i]=Q;for(let j=0;j<i;j++){let z=0;for(let k=j;k<i;k++)z+=L[i][k]*Binv[k][j];Binv[i][j]=-z;let q=Math.round(-z*scale);if(!Number.isSafeInteger(q))throw Error('proposal overflow');B[i][j]=BigInt(q)}}
+ let AP=Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>A[p[i]][p[j]])),cols=Array.from({length:n},(_,j)=>AP.map((r,i)=>[i,r[j]]).filter(x=>x[1]!==0n));
+ let BA=Array.from({length:n},()=>Array(n).fill(0n));for(let i=0;i<n;i++)for(let j=0;j<n;j++){let z=0n;for(let [k,a] of cols[j])if(k<=i)z+=B[i][k]*a;BA[i][j]=z}
+ let radii=Array(n).fill(0n),d=Array(n).fill(0n),abs=x=>x<0n?-x:x;for(let i=0;i<n;i++)for(let j=0;j<=i;j++){let z=0n;for(let k=0;k<=j;k++)z+=BA[i][k]*B[j][k];if(i===j)d[i]=z;else{radii[i]+=abs(z);radii[j]+=abs(z)}}
+ let margins=d.map((x,i)=>abs(x)-radii[i]),min=margins.reduce((a,b)=>a<b?a:b),neg=d.filter(x=>x<0n).length;return {n,neg,pass:min>0n,min:String(min),den:String(den*Q*Q),pmin,signs:d.map(x=>x<0n?'-':'+').join(''),maxB:String(B.flat().map(abs).reduce((a,b)=>a>b?a:b))};
+}
+
+function replay(num,primary,third){let a=alternate(),res=[];for(let [key,c] of [["primary",primary],["third",third]]){let rows=c.certs.map(t=>({k:t.k,reverse:reverse(a.blocks[t.k],t.E,t.rank?num.rows[t.k].q[0]:null),inertia:exactInertia({st:a.blocks[t.k].words,T:a.blocks[t.k].K,W:a.blocks[t.k].W},100,t.E)}));res.push({key,rows,winner:ray(a.blocks[key==="primary"?6:1],num.rows[key==="primary"?6:1].q[0])})}return{a,res}}

@@ -1,0 +1,1 @@
+After primary exact second pass, using already observed numeric third candidate k1−3.221251..., separate post-screen pre-verification gate uses same fixed rounding L=−3.221253,G=−3.216250, exact all six rank lifts, width≤.005 and next sep≥.005; rank one k0/k10/k6/k1. New third identity only if all pass; old primary preserved. No claim blind prereg of numeric selection.

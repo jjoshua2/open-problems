@@ -545,3 +545,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Hubbard–Holstein: charge and spin exclusion improve even when nominal energy gate fails
 
 [Independent FULL PASS](research/certified-HubbardHolstein-O32-U5-w5-charge-spin/independent/README.md): exact conditional coherent O8 vs O4 trial improves energy1.145978861889 t but remains3.900828094545 above nominal DMRG. Square completion and Pauli kinetic floor improve rigorous double-occupancy cap by1.982369075373, still >free mean8. High-spin floor excludes S≥13, one sector better than matched Slater. Stronger preregistered gates fail. Preserve full oscillator scope and avoid phase/actual spin claims from these inequalities alone.
+
+## Independent unlifted inertia validates ordered excitation multiplets
+
+[Independent FULL PASS](research/certified-tV-P16-N5-V10-second-third-excitation/independent/README.md): second and third actual V10 P16 N5 levels each precisely fourfold from D4 momentum stars. Both rank uplift positivity and alternate direct exact unlifted inertia prove all cut counts, rather than assuming proposed eigenvectors exact. Exact gaps establish narrow finite-coupling persistence. Third arm explicitly post-screen pre-verification; no blind selection or phase claims. Ground/first anchors unchanged.
