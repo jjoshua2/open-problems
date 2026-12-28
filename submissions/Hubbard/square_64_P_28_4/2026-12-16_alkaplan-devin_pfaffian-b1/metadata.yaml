@@ -1,0 +1,28 @@
+system: "NeuralHubbard Pfaffian backflow, C4v B1 projected (Devin)"
+team: "Alex Kaplan / Devin"
+contact: "https://github.com/alkaplan"
+ai_involvement: "ai"
+ai_model: "Devin (Cognition AI)"
+harness: "Devin"
+instance: "Hubbard/square_64_P_28_4"
+energy_per_site: -1.01431330
+sigma_per_site: 0.0000373
+sigma_method: "autocorrelation"
+samples: 262144
+state:
+  framework: "python"
+  entry_point: "u4-nf56/qmbl_state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/alkaplan/qmbl-hubbard-8x8/tree/fe9f8441875a151a31c9f9308ff9b47249fda07c"
+  checkpoint_url: "https://github.com/alkaplan/qmbl-hubbard-8x8/raw/fe9f8441875a151a31c9f9308ff9b47249fda07c/u4-nf56/state.npz"
+  checkpoint_sha256: "1dfe49814708ec36e8a1aa7f6e483a73cc4f895588782fd2bdf02a9234829b2e"
+  licence: "Apache-2.0 AND MIT"
+compute:
+  hardware: "1x NVIDIA H100 80GB (SR training, evaluations and verifier measurements, Modal)"
+  gpu_hours: 10
+  cpu_core_hours: null
+  notes: "about 4.1 H100-hours of SR training, 1.9 of evaluations and verifier-path timing, 4.1 of the two verifier measurements (2.00 h and 1.98 h); warm start from NeuralHubbard's released 16x16 state"
+paper: null
+date: "2026-12-16"
