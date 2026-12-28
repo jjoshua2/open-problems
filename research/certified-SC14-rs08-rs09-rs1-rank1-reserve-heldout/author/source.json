@@ -1,0 +1,30 @@
+[
+  {
+    "v": "0.8",
+    "path": "data/HEG3D/sc_14_P_7_7_0.8.json",
+    "pin": "b108c038badc5661a325b017167ead65e4dec4cf",
+    "live": "b108c038badc5661a325b017167ead65e4dec4cf",
+    "match": true
+  },
+  {
+    "v": "0.9",
+    "path": "data/HEG3D/sc_14_P_7_7_0.9.json",
+    "pin": "16d15c4d2aac6cb81d762dbaebff47ea70fbb9a3",
+    "live": "16d15c4d2aac6cb81d762dbaebff47ea70fbb9a3",
+    "match": true
+  },
+  {
+    "v": "1",
+    "path": "data/HEG3D/sc_14_P_7_7_1.json",
+    "pin": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+    "live": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+    "match": true
+  },
+  {
+    "v": "3",
+    "path": "data/HEG3D/sc_14_P_7_7_3.json",
+    "pin": "f3ccd62ccffadd4ecc20026500d93d992afa0274",
+    "live": "f3ccd62ccffadd4ecc20026500d93d992afa0274",
+    "match": true
+  }
+]

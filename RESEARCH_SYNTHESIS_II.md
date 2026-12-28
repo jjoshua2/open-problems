@@ -933,3 +933,11 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Short molecule directional poles and symmetry projection tighten response but remain coarse
 
 [H2 R1.4 independent PASS](research/certified-H2-R1.4-directional-dipole-response/independent/README.md): fixed projected q and odd singlet rank-one reserve/Π pole give substantially tighter global-gap TRK caps, still far from precise physical α; transverse staged cubic lower narrowly fails .001, longitudinal passes. Auxiliary trial not a new energy; no ordering. Keep this distinct from stretched R10/R15.
+
+## Rank-one donor reserve heldout lower transfer and explicit rs1 nonwin
+
+[SC14 independent heldout PASS](research/certified-SC14-rs08-rs09-rs1-rank1-reserve-heldout/independent/README.md): fixed existing donors and same signed tail transfer .8/.9, rs1 admissibility/material nonwins and near-MC nonwins retained. Prior sector ground identity essential, no universal outside-sector floor.
+
+## Radial natural-orbital compression adds to disjoint angular entanglement bound
+
+[He independent PASS](research/certified-He-radial-natural-orbital-fragmentation/independent/README.md): exact fixed l0 projected symmetric kernel determinants plus true norm fidelity prove second radial occupation and entropy lower increase without refitting. Combine disjoint angular weight only once. Rank-one and high-degree pair nonwins, no exact rank or general wavefunction complexity.

@@ -8533,3 +8533,12 @@ Actual 3D SC14 7+7 Γ cells at .2/.3/.4/.5/.6/.7. Prior independently certified 
 | HEG3D/sc_14_P_7_7_0.5 | 11819157972231/3500000000000 Ha/e | 11819157972231/250000000000 | HEG3D-SC14-DONOR-POSITIVE-RANK1-RESERVE | ready; independently exact full continuum donor reserve lower |
 | HEG3D/sc_14_P_7_7_0.6 | 4343707090797/2000000000000 Ha/e | 30405949635579/1000000000000 | HEG3D-SC14-DONOR-POSITIVE-RANK1-RESERVE | ready; independently exact full continuum donor reserve lower |
 | HEG3D/sc_14_P_7_7_0.7 | 285659871/195312500 Ha/e | 1999619097/97656250 | HEG3D-SC14-DONOR-POSITIVE-RANK1-RESERVE | ready; independently exact full continuum donor reserve lower |
+
+## Actual SC14 rs=.8/.9 heldout donor-positive rank-one reserve lower (December 27)
+
+Actual SC14 rs=.8/.9 and rs1 heldout, fixed donor1/3, same full signed R24 histogram and infinite tail. Prior actual global P0 identity required. Retain exact HF donor-positive rank-one block reserve and Sherman–Morrison compression, .8 total14.194513478377 (+.282867478377), .9 total10.007767711588 (+.102375711588), both chosen donor1 and all matched reserve-free fail. rs1 donor1 a0 invalid tail, donor3 strict no gate, no lower update; near-MC precision nonwin all. Independent4018 exact fields and prior actual source/poles. No upper/gap/phase changes. [Independent FULL PASS](research/certified-SC14-rs08-rs09-rs1-rank1-reserve-heldout/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_14_P_7_7_0.8 | 14194513478377/14000000000000 Ha/e | 14194513478377/1000000000000 | HEG3D-SC14-DONOR-POSITIVE-RANK1-RESERVE | ready; independently exact full continuum donor reserve heldout lower |
+| HEG3D/sc_14_P_7_7_0.9 | 2501941927897/3500000000000 Ha/e | 2501941927897/250000000000 | HEG3D-SC14-DONOR-POSITIVE-RANK1-RESERVE | ready; independently exact full continuum donor reserve heldout lower |
