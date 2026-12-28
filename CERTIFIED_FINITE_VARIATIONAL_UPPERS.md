@@ -1842,3 +1842,11 @@ Complete X-rank≤6 and fixed disjoint-bond rank8 trial. Independent 288 D4/tran
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | TFIsing/square_36_P_3 | −114.937385982135 Pauli total | −114.937385982135 | Exact X-rank8 matching Rayleigh (material nonwin) |
+
+## Actual HH O32 U=.4 full-oscillator displaced phonon pair rank2 (December 28)
+
+Same frozen electronic Slater B and nonlocal coherent A. Fixed symmetric rational conditional pair Q from quadratic part of hopping Hψ projected onto common displaced pair tensor; no statement of full residual norm. Full Fock-space displacement D(α_x) pair polynomial, literal Weyl cross/self overlap identities and onsite cross zero. Independent exact rational projector inverse all16 minors, independent 16-term synthetic displacement and onsite checks, all93 signed hopping contractions and60digit interval intersections, three fixed 2D rays. Full U−54.380540200330, strict gain≥.078192265015 over prior mixed65 U−54.302347935314, locked .02 material PASS. Base Slater U−54.295990454106, own pair gain≥.084549746223; full-diagonal Q control−54.365496968252 (full Q advantage≥.015043232077), local A pair−54.273471187628 (own gain≥.092266676701 larger than full own, but worse overall), same-rank electronic top1−54.297399864176. Nominal printed DMRG−55.104 deficit .723459799670 >.02 stretch NONWIN, no σ. No actual ground squeezing/covariance, global lower, phase or official record. [Independent FULL PASS](research/certified-HH-O32-U04-displaced-phonon-pair/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.5 | −54.380540200330/32 t/site | −54.380540200330 | Exact conditional displaced quadratic phonon pair rank2 |
