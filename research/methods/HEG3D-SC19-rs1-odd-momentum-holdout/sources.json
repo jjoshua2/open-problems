@@ -1,0 +1,46 @@
+[
+  {
+    "d": 1,
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "7efe06a657e8276fd5dd2387319606efb2918572",
+    "params": {
+      "N_up": 19,
+      "N_dn": 0,
+      "rs": 1,
+      "twist": "Gamma"
+    }
+  },
+  {
+    "d": 1,
+    "ref": "main",
+    "sha": "7efe06a657e8276fd5dd2387319606efb2918572",
+    "params": {
+      "N_up": 19,
+      "N_dn": 0,
+      "rs": 1,
+      "twist": "Gamma"
+    }
+  },
+  {
+    "d": 2,
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "d14dedfa59613ec983a4a93537324eb3eabb5354",
+    "params": {
+      "N_up": 19,
+      "N_dn": 0,
+      "rs": 2,
+      "twist": "Gamma"
+    }
+  },
+  {
+    "d": 2,
+    "ref": "main",
+    "sha": "d14dedfa59613ec983a4a93537324eb3eabb5354",
+    "params": {
+      "N_up": 19,
+      "N_dn": 0,
+      "rs": 2,
+      "twist": "Gamma"
+    }
+  }
+]

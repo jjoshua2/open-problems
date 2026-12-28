@@ -1,0 +1,17 @@
+{
+  "lock": "b64955a629ec720f6b1569651795dbf124ff6dcc",
+  "checker": "3c2c06117a4c67f99452c4230a92e3bc3b89fdb1",
+  "parts": [
+    {
+      "k": "n",
+      "sha": "6d05a483885f1e81f29a79c87a0105534b0ea3e1"
+    },
+    {
+      "k": "group",
+      "sha": "9a59198396be2377064ae03014e5a0bd35172f8a"
+    }
+  ],
+  "src": "b76af00d7c9d4f3a251b7af0d1cc6ce71e9bb5c9",
+  "note": "528c387d21f8231de3f11f1012f5ccbc875010ac",
+  "prior": "66cfc3e839b934bcd064c69673326dc0f8d7db8b"
+}
