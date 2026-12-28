@@ -8619,3 +8619,11 @@ Same true auxiliary q and full positive unbounded angular pair residue W from cl
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Atom/Mg_q0_s0_none_ccecp | -435441/500000 Ha | -435441/500000 | ATOM-MG-ANGULAR-DIRECT-INVERSE-RESERVE | ready; independently exact full scalar ECP direct-inverse residue lower |
+
+## Actual SC14 rs1 third signed direction and matched cubic96 endpoint (December 27)
+
+Actual rs1 global S0/P0. Fixed third cubic orbit72 body-diagonal doubles, signed 3-column cross Gram and full tails. L7.302965528051 (+.05 vs active), but BOTH literal prior cubic96 and re-solved96 matched controls attain same highest locked endpoint. Third direction margin improvement is a method superiority NONWIN; +.10/.15 all fail. Independent literal72 CAR and signed48 symmetry,1,059,368 links/all47 cross groups, spectator9624/7080/cross480, all12 exact24/alternate36 digit gates. Coherent interference: finite weighted Coulomb-only C96 norm² ratio over incoherent six copies of C16 lies[1.444181331411182,1.444181331555142] at old active L+.01; overlap with HF 6× exactly, not general scaling law. U8.058464342292 unchanged; nominal FCIQMC deficit .656010471949, no MC precision or phase. [Independent FULL PASS](research/certified-SC14-rs1-third-column-coherent-orbit/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_14_P_7_7_1 | 7302965528051/14000000000000 Ha/e | 7302965528051/1000000000000 | HEG3D-SC14-CUBIC96-MATCHED-EXTENDED-ENDPOINT | ready; independently exact full continuum matched cubic96 lower, third-direction superiority nonwin |

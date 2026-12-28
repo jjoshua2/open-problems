@@ -1,0 +1,15 @@
+{
+  "scope": "author exact +.05 floor; triple advantage nonwin on fixed gates",
+  "pre": "379973308cda784531070b5bcf289f6124196dae",
+  "proposal": "53173599179aec71d4aadae841daed5c290609d5",
+  "note": "eeb536207cccd518d3db0f25b51bb379d2f40596",
+  "build": "027118bb09ce90c5bfd77548898abf37813724e8",
+  "aggregate": "21d3cd5930fbec74394b2af33aef68563b2a3ccb",
+  "verify": "0a35586d1aad085f3db987e081330d3be176e979",
+  "rows": "b79187e2743da80092d93704c0f14d41f9e22d84",
+  "priorCubic": "7637d0775a358bc624ef7840d557832ae18177c7",
+  "priorCubicAggregate": "ab496dccd3b7a1b20a09d2e7c18f6c4d28837775",
+  "hist": "2cb6dcdf7b93ec587c192c35f1057e2b06de902e",
+  "lower": "caba4da84f0c968a8c70f5ed9f1f0bb8c44a3edf",
+  "priorGlobal": "7025cd827e4dc16161dd2a761032c329c3832077"
+}
