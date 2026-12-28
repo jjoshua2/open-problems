@@ -1,0 +1,11 @@
+{
+  "author": "7697e749d5479dc16ae0b3c5e5ddd946818ca232",
+  "prior": "8ed973d508ca891f31ffc8e436860be53db471e0",
+  "source": "d43c4917b733caa9803f026733c8a85cb911d4e2",
+  "inputWeights": "see author manifest exact chunks",
+  "files": {
+    "README.md": "063a7600e35e16e1f18b9cadd0b6c60d808fa46e",
+    "verify.js": "fddb58ee422b089f2adb02a710e328b5e70118c1",
+    "rows.json": "28a9709e2085fd776168c7349d0dd4a004d03bc4"
+  }
+}

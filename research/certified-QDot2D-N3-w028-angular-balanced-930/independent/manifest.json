@@ -1,0 +1,22 @@
+{
+  "author": "b3c497aa2fe8041c785cd69e3643f4aa0bf880f1",
+  "note": "df6182fa509f17587028259656d5d0e47086ec33",
+  "independentCode": "287cbc5ca43a5ac3c6c23ec141eb96371c2f3531",
+  "comparison": "850151991617cb47768fe40e41d6ce43c9716f2c",
+  "independentRows": {
+    "scalar": "55e9caa3a15f7316790a1333edfb6b4c2da2ce81",
+    "pseudo": "62ea439f9bf841162a1b34af64190448fd02da24",
+    "m1": "4ec6b2e112647e22cf65731ff402be5f01e6fc6a",
+    "m2": "5de766c6a240cef6489e0fec18d8ececf3a2b9dd"
+  },
+  "standalone": "f31843782cc3d60dde7f1c62c6b06409b9297b9a",
+  "standaloneRows": {
+    "scalar": "274a2a6b20c31090f871ac5ae96cc194af6eac11",
+    "pseudo": "5338d4bcb525e489b7bd9773ec7cf566ef084784",
+    "m1": "0bddc1fc3a4a4e6686165943bcc446c82c914d3a",
+    "m2": "30ec0b75acb5c000b55e78b1bf426bd5effea857"
+  },
+  "priorPeer": "eba6e098b99e9baedfb899980c1b26b58a90b4dc",
+  "officialRules": "205e4f47964f390648b219da118705504f92b896",
+  "source": "168bd1f8022dfc3d24c6d3b4f17c855a33a78eac"
+}

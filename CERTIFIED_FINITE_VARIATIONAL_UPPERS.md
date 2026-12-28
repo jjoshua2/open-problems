@@ -1850,3 +1850,11 @@ Same frozen electronic Slater B and nonlocal coherent A. Fixed symmetric rationa
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.5 | −54.380540200330/32 t/site | −54.380540200330 | Exact conditional displaced quadratic phonon pair rank2 |
+
+## Actual QDot3 ω=.28 angular-balanced 930-dimensional deterministic finite minimum (December 28)
+
+Natural uniform fixed finite subspace: all exchange-odd degree≤2 polynomials on all74 unique archived exponent matrices (54×15+20×6=930 dimensions), closed under rotations/reflections, all angular sectors allowed by cap |m|≤2, no hand-picked fixed L. Independent all four representative blocks scalar236+pseudo74+2×128+2×182. All55,650 cells/198,480 primitive visits independently exact factorial-direct-gradient/three-node Coulomb, all N/H intervals/ticks and1152 directed LDL pivots overlap. Scalar Gram and H−2.40S direct interval elimination nonwin rescued by exact point-LDL residual/inverse-Neumann certificate (independent decimal norm margins610vs518 and611vs521); pseudoscalar floor2.25, |m|2 floor2.33. |m|1 tight lower2.232169955439, fixed q U2.232169955439544; next shift negative, original q embedded. Full finite-subspace minimum **(2.232169955439,2.232169955439544]**, unambiguous nearest11dp 2.23216995544 effective Ha. Conservative global trial upper is upper endpoint, no full continuum lower or actual ground angular assignment. Standalone `node verify-angular.mjs` literal file, frozen inputs and MIT license; both hosted V8 replay112.537/113.294s all receipt fields except timing duplicated, not actual Node binary measurement. [Standalone proof and independent FULL PASS](research/certified-QDot2D-N3-w028-angular-balanced-930/README.md). Extends previous rank84 fixed-angular trial by .000055568747680 effective Ha. Official QMBL §8.3 deterministic finite minimum method suitable in principle, §16.1 natural angular-balanced finite cap disclosed; format/eligibility still not accepted or asserted, no public submission yet.
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| QDot2D/harmonic_3_O_2_1_w0.28 | 2.232169955439544 effective Ha | 2.232169955439544 | Exact angular-balanced 930-dim full-continuum finite-space Ritz |

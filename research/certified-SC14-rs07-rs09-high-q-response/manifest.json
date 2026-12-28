@@ -1,0 +1,21 @@
+{
+  "files": {
+    "README.md": "efe3426ceff4ffbd799096df945e3704cc936b6a",
+    "verify.js": "b6fd773f5730ea8deaf35c9a68f96ff754dd9bf5",
+    "rows.json": "c2c2c51765f3d06669646261c4f7e541b35575fa"
+  },
+  "prior": {
+    "source": {
+      "1": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+      "3": "f3ccd62ccffadd4ecc20026500d93d992afa0274",
+      "0.7": "57fdbe5da52df5508d9decec020197ff61e79925",
+      "0.9": "16d15c4d2aac6cb81d762dbaebff47ea70fbb9a3"
+    },
+    "officialPin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "lower": "ff7ff8bf38d61c1f438acb3c682b3b90735afb73",
+    "upper": "b0b697bd20dc1ec9e1a1f1a6884e287e038828dc",
+    "gap07": "bef1dc48f7e72abe3326d99c78711030d9549ec2",
+    "gap09": "928fd6c1624297a07f449293c1326123698e79d3",
+    "even09": "92a143dc2abdbfd64b1c057a9ac4f3df072abf2f"
+  }
+}
