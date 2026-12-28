@@ -1,0 +1,14 @@
+{
+  "sha": "22f0a8edc55482830b9ad652c262da1202093dcc",
+  "match": true,
+  "meta": {
+    "element": "Mg",
+    "Z": 12,
+    "charge": 0,
+    "N_up": 1,
+    "N_dn": 1,
+    "basis": "none",
+    "variant": "ccECP (Annaberdiyev et al.), from PySCF",
+    "core_electrons": 10
+  }
+}
