@@ -1,0 +1,35 @@
+{
+  "receipt": [
+    {
+      "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+      "ref": "main",
+      "sha": "299a70949f871934eeba39807163141a1d59bf76",
+      "equal": true
+    },
+    {
+      "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "299a70949f871934eeba39807163141a1d59bf76",
+      "equal": true
+    },
+    {
+      "repo": "pyscf/pyscf",
+      "ref": "v2.3.0",
+      "sha": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+      "equal": true
+    },
+    {
+      "repo": "pyscf/pyscf",
+      "ref": "v2.11.0",
+      "sha": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+      "equal": true
+    }
+  ],
+  "sec": "Be nelec 2\nBe ul\n1 4.586860010 2.000000000\n2 2.104019640 -8.125991460\n3 2.293717780 9.173720030\nBe s\n2 2.717239880 14.904998100",
+  "donorEqual": {
+    "s": true,
+    "p": true,
+    "commonS": true,
+    "commonP": true
+  }
+}

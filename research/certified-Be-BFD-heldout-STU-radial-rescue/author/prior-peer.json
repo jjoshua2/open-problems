@@ -1,0 +1,27 @@
+{
+  "author": "a94adc28ca902d21377427526a72ed981ec9232e",
+  "note": "8ba9fd57c1fa6a5730db54125f49d1261933aa61",
+  "lowerCode": "30a1104f50546314c9d2ee7b275dc8e61493181d",
+  "upperCode": "89d807c2299582d3fbd8428489440f5407cdec4c",
+  "rows": "43e3bacd7d3fe71b03c2b60b276ee5bd515226a9",
+  "source": {
+    "official": "299a70949f871934eeba39807163141a1d59bf76",
+    "pyscf": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+    "officialRefs": [
+      "main",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16"
+    ],
+    "pyscfRefs": [
+      "v2.3.0",
+      "v2.11.0"
+    ]
+  },
+  "prior": {
+    "BeDonor": "acb6dd9a91eaf1994aec68ea7d2d9771ae740769",
+    "BePeer": "38ecc8523917376334fd3b542e7643686a9b429a",
+    "MgDonor": "854a81a0baa4dfea69346a48b9313fb84728c706",
+    "MgPeer": "9225263d45950ff56eb8a8ba6055001bb319835f",
+    "lower": "d7ccc1137336e36a72d1254921253038ea892868",
+    "upper": "e5d452ea03929ea70fc00099e3884265437c73ed"
+  }
+}

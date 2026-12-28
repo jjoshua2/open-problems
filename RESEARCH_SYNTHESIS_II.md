@@ -777,3 +777,11 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Held-out weak-form fidelity and SU2 spin-resolved rescue
 
 [N18 independent PASS](research/certified-HEG2D-N18-form-HF-fidelity-spin-resolved-rank2/independent/README.md): use stronger same-momentum HF-complement floor instead of global pole; gains .14134 over historical and .001673 over matched same-Q ordinary certificate. Direct spin-resolved tail subtraction fails, but projecting a singlet onto fixed rank2 preserves SU2 isotropy: at most 2/3 of its outside rank-two weight has two same-spin particles, so opposite-spin weight is at least P2/3. This is an exact symmetry rescue, not an assumed pair spin or physical orbital occupation. Negative controls preserved.
+
+## Completely unchanged Stuttgart donor transfers ground identity to BFD
+
+[Independent heldout PASS](research/certified-Be-BFD-heldout-STU-radial-rescue/independent/README.md): common vs separate 25-candidate grids as before, same optimum scales, old η unchanged within .068108µHa upper of refit. Both prove unique even singlet from independent existing pole, no new lower and nominal accuracy nonwin. Distinct Stuttgart/BFD Hamiltonians, concrete transfer of ansatz not assumed equality.
+
+## Unbounded quadrupole response from coercive cutoff and exact ground form
+
+[QDot2 independent PASS](research/certified-QDot2-internal-quadrupole-response/independent/README.md): fixed cusp state and m±2 coercivity permit full quadrupole response without assuming fourth moment; oriented L² lower, circular fsum and exact form-radius upper, five finite cases exceed free4, one weak precision nonwin. Internal/COM normalization separate; reusable proof for polynomial moments with suitable form coercivity.

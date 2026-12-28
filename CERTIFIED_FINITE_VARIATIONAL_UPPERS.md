@@ -1670,3 +1670,11 @@ U−.993984351154 Ha, improves previous exact upper by .011840300082 (endpoint d
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Be_q0_s0_none_stu | −.993984351154 Ha | −.993984351154 | Fixed donor separate radial scaling |
+
+## Actual Be BFD heldout fixed radial scaling (December 27)
+
+BFD optimized U−.992441008115 Ha, unchanged STU donor U−.992440940007, strict endpoints below prior pole; nominal accuracy target remains unmet. [Independent FULL PASS](research/certified-Be-BFD-heldout-STU-radial-rescue/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Be_q0_s0_none_bfd | −.992441008115 Ha | −.992441008115 | Fixed donor two-direction separated radial scale |

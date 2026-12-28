@@ -1,0 +1,22 @@
+{
+  "files": {
+    "author-manifest.json": "934a31fa100714c3136865d4afc0f7e8a39e9447",
+    "author-rows.json": "d668522a269a89d182961922956205e3c7d3c9fe",
+    "prereg.json": "c8bed9929ff69abd6663fe2dea5b10daa8f0dbd7",
+    "weak-lock.json": "be865d9ccf25103fd97061012f614a621da9c5c6",
+    "ground-q.json": "6b8711c92734400fbbb12927d627c1cd99bb1426",
+    "first-inputs.json": "3e3fb5b75e1cb9d0626ca9d5c85a43d6799a716d",
+    "second-summary.json": "1297ce736951df33ddf0711ebb7de12cce111d91",
+    "sources.json": "c18b9de4fa85de93dc9b05073ef85411d479ae3f",
+    "weak-physics.json": "dfc8b5b66154ece82b6b16d1390fba18368d3b9a",
+    "weak-peer.json": "0b53cd3a2eac200eb1e32bfa76371dcf4ba1f4a0",
+    "second-peer.json": "036a9e39b0b243e4de0d495edadd263115c5ca1d",
+    "ground-peer.md": "b7e6f6d31224159f73d8898c4f3bdcccbd4b7c54",
+    "first-peer.md": "441b5abdffcbfd26d0d39d11e7a0df8c8ac6a82f",
+    "peer-rows.json": "5837599cf68d1bba7dbc69eb629f6c62f0bfaad2",
+    "peer.js": "b8f7536e6d55472c89f95f7a64e938454e17a0de",
+    "README.md": "5c7c7566fbf640b79704bbc281612c61fa3533e8"
+  },
+  "author": "934a31fa100714c3136865d4afc0f7e8a39e9447",
+  "status": "independent FULL PASS"
+}

@@ -1,0 +1,17 @@
+{
+  "files": {
+    "source.json": "299a70949f871934eeba39807163141a1d59bf76",
+    "bfd_pp.dat": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+    "q.json": "fd052073a88a0728294ba5cc2f08f793fda1fe55",
+    "prior-author.json": "a94adc28ca902d21377427526a72ed981ec9232e",
+    "prior-rows.json": "782ab49a0287913e65c868ff7c6c75619a8da502",
+    "prior-peer.json": "9c486d1ba555d2e332a06334e417d3405b303e02",
+    "STU-donor-author.json": "be6c429b8816a640f65bb5064385fc3f30db00a0",
+    "STU-donor-peer.json": "3212a2c96118d55201324671b3f0f6a8b03dda83",
+    "rows.json": "32c78e265372930b792d461b1824ee301d2b826c",
+    "profiles.json": "92687a70771b67cd3e289a37c26cdb94ba804a4e",
+    "verify.js": "47dbea612ed22178684b9d9ba7dbee0245bc2e0f",
+    "README.md": "00f14207b253b8bebcbedd827dc7aee583b9d5ab"
+  },
+  "scope": "author, independent audit pending"
+}

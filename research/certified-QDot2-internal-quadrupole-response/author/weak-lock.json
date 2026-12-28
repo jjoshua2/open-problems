@@ -1,0 +1,9 @@
+{
+  "prereg": "c8bed9929ff69abd6663fe2dea5b10daa8f0dbd7",
+  "weakPrior": "0b53cd3a2eac200eb1e32bfa76371dcf4ba1f4a0",
+  "weakPhysics": "dfc8b5b66154ece82b6b16d1390fba18368d3b9a",
+  "weakGroundSecondPole": "m0 relative B0=7.41 from total .0841 at omega=.01",
+  "allOtherB0": "strongest already audited second summary best[0:true]",
+  "source": "prior ground exact L/U and physical m2 lower; no refit or energy change",
+  "precision": "100 digits directed interval moment calculation"
+}
