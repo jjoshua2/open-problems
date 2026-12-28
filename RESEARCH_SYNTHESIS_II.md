@@ -541,3 +541,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Six-electron QDot weaker confinement: bounds transfer, uniqueness and accuracy do not
 
 [Independent FULL PASS](research/certified-QDot2D-N6-w4-w1-reserve-spin-angular/independent/README.md): heldout ω4/1 oscillator reserve and CI reproduce exact angular caps, S≤2 only at ω4. Unlike ω100, rank-one comparison not adequate for actual ground identity. Larger CI improves over smaller but nominal accuracy not reached; weaker synthetic radial coefficient independently clarified as valid monotone comparison, inferior to direct reserve. No general strong-confinement extrapolation.
+
+## Hubbard–Holstein: charge and spin exclusion improve even when nominal energy gate fails
+
+[Independent FULL PASS](research/certified-HubbardHolstein-O32-U5-w5-charge-spin/independent/README.md): exact conditional coherent O8 vs O4 trial improves energy1.145978861889 t but remains3.900828094545 above nominal DMRG. Square completion and Pauli kinetic floor improve rigorous double-occupancy cap by1.982369075373, still >free mean8. High-spin floor excludes S≥13, one sector better than matched Slater. Stronger preregistered gates fail. Preserve full oscillator scope and avoid phase/actual spin claims from these inequalities alone.

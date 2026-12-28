@@ -1557,3 +1557,11 @@ Matched proposed promotion rank610 vs118 gains .228771552581/.125046993160 Ha; e
 |---|---:|---:|---|
 | QDot2D/harmonic_6_O_3_3_w4 | 62.430223142768 Ha | 62.430223142768 | Exact harmonic CI |
 | QDot2D/harmonic_6_O_3_3_w1 | 20.505417453253 Ha | 20.505417453253 | Exact scaled harmonic CI |
+
+## Actual O32 repulsive antiadiabatic Hubbard–Holstein exact coherent cluster upper (December 27)
+
+Literal U5 w5 g2.2360679775, no finite phonon truncation. Full conditional coherent local shifts multiply each hop by exp(−(ag/w)²); four exact cluster q arrays and matched Slater controls independently regenerated. O8 matched gain≥1.145978861889 over O4, nominal DMRG deficit3.900828094545, primary nonwin. Ground lower−54.081472 unchanged. [Independent FULL PASS](research/certified-HubbardHolstein-O32-U5-w5-charge-spin/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| HubbardHolstein/chain_32_O_e32_U5_w5_g2.23607 | −46.723171905455 t | −46.723171905455 | Exact conditional coherent O8 tile product |
