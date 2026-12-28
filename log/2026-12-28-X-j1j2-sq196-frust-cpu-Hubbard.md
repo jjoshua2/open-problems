@@ -28,3 +28,6 @@ pr: none
   - Seed 22: `-0.596640(119778)` (stored `-0.476825(123)`, random `-0.716455(239555)`, var/N 155.7; random-start chain hit a near-node of the 2-step Lanczos polynomial with raw local-energy spike to `-5866.4/site`).
 
 **Outcome & next step:** Marked `inconclusive` and nothing packaged. `0.44`, `0.46`, `0.48` sit right at the 2022-2023 CNN listed values with no >3 SE margin. `J1J2/square_196_P_0.6` clearly has ~290-440 µ/site of real variational headroom below `-0.476780`, and is a strong next target once the 2-step Lanczos polynomial near-node tail is regularized (e.g., smaller `POLY`, nonzero denominator floor `w > 0`, or `tanh`-capped Lanczos factor, plus completing `refit2.py` from `two_0.6_bc11.npz`).
+
+
+**Follow-up (X-j1j2-sq196-06-tailsafe, commit b9a55124c8cb70bab2ff854e853edef1a0736845):** On `J1J2/square_196_P_0.6` only, a floor `c > 0`, lower POLY, and a tanh-capped Lanczos factor were screened from `two_0.6_bc11.npz` and `refit_0.6_bc11.npz`. The floor and the tanh caps lost the headroom. POLY 0.70 was the cleanest, pooled -0.476846(53) against listed -0.476780 (1.24 SE), but seeds 33 and 44 had Hill < 2. Outcome inconclusive; no rehearsal, nothing packaged. Details in `log/2026-12-28-X-j1j2-sq196-06-tailsafe-Hubbard.md`.
