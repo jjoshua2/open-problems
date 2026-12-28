@@ -1364,3 +1364,8 @@ Actual N3 QDot ω=.28 and literal .444445 full ground angular/spin/count proofs 
 ## AP16 fixed phonon electronic residual follow-up: exact but negligible material gain (December 28)
 
 [Actual strong AP16 Holstein g1.5](research/certified-Holstein-AP16-g1p5-fixed-phonon-electronic-residual/independent/README.md) retains strongest common-quadratic conditional coherent Slater frame, computes exact finite electronic compression T=V†HV and one residual direction vs matched conventional. Gain .006950931283 t =1.93569% remaining nominal deficit (<25% NONWIN); advantage .001145918663 (<.01 NONWIN). Full oscillator physics retained, exact matched rank minima, no unprojected residual or universal limitation. This nonwin suggests fixed phonon frame electronic reweighting is not a useful next accuracy route versus changing conditional electron–phonon correlations. No repeat optimization of same rank family.
+
+
+## Use the same uncut strongest electron-pair trial to tighten a distinct excited triplet (December 28)
+
+[Actual H2 R15](research/certified-H2-R15-uncut-triplet-first-gap-upper/independent/README.md) physical antisymmetrization ψ−Sψ of unchanged strongest 479-term q, proved IS parity and explicit S1 spin state, nine absolute prolate cross bounds including all Coulomb tails. Signed Rayleigh upper improves triplet57.029873 nHa, first gap upper139.646687→82.616814 nHa (40.84% PASS), no new ground endpoint. Absolute cross envelope still cannot prove numeric >0 gap lower: even lower endpoint of *trial mean* lies below stronger ground U. This is a distinct positive excited-state transfer, not triplet lower, no sign assumption, no extra fit or shell tuning.
