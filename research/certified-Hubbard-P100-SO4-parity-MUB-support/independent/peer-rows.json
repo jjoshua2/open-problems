@@ -1,0 +1,99 @@
+{
+  "control": {
+    "checks": 4096,
+    "nonzero": 1024,
+    "phase": 1024,
+    "parity": 1024,
+    "cas": 1536,
+    "comm": 1024,
+    "edges": 200,
+    "wrap": 20,
+    "rotBlocks": 16,
+    "rotationChecks": 12288,
+    "crossChecks": 4096,
+    "zeroCrossParityPerAxis": 61440,
+    "mixed": {
+      "words": [
+        [
+          101,
+          1
+        ],
+        [
+          169,
+          1
+        ],
+        [
+          86,
+          1
+        ],
+        [
+          154,
+          1
+        ]
+      ],
+      "ladderNorms": {
+        "Sp": 0,
+        "Sm": 0,
+        "Ep": 0,
+        "Em": 0
+      },
+      "entropyBits": 2
+    },
+    "brokenEta": {
+      "word": [
+        [
+          51,
+          1
+        ]
+      ],
+      "ladderNorms": {
+        "Sp": 0,
+        "Sm": 0,
+        "Ep": 2,
+        "Em": 2
+      },
+      "entropyBits": 0
+    },
+    "brokenSpin": {
+      "word": [
+        [
+          195,
+          1
+        ]
+      ],
+      "ladderNorms": {
+        "Sp": 2,
+        "Sm": 2,
+        "Ep": 0,
+        "Em": 0
+      },
+      "entropyBits": 0
+    }
+  },
+  "rows": [
+    {
+      "N": 64,
+      "dimension": "4294967296",
+      "coherenceBits": "32",
+      "perSite": "1/2",
+      "pair90": "3435973837",
+      "triple90": "3650722202",
+      "ratioOldFloor": "33568",
+      "pairPrevGate": false,
+      "triplePrevGate": false,
+      "oldSpinOnlyTriple": "108755"
+    },
+    {
+      "N": 100,
+      "dimension": "1125899906842624",
+      "coherenceBits": "50",
+      "perSite": "1/2",
+      "pair90": "900719925474100",
+      "triple90": "957014920816231",
+      "ratioOldFloor": "8799732617",
+      "pairPrevGate": true,
+      "triplePrevGate": true,
+      "oldSpinOnlyTriple": "108755"
+    }
+  ]
+}

@@ -877,3 +877,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Charge-conditioned spin MUB converts symmetry and doublon tail into site-basis support floor
 
 [Hubbard P64 independent PASS](research/certified-Hubbard-P64-site-Fock-support-coherence/independent/README.md): conditional spin singlet gives mutually unbiased basis entropy, two and three projection Gram controlling exact site-Fock support at target fidelity, with inherited doublon tails. Distinguish site-basis sparsity from general orbital/NN complexity; local MI does not sum to extensive species entropy. Postscreen3-axis improvement labeled separately, recursive-specific nonwin preserved.
+
+## Simultaneous spin+eta local parity turns all sites into mutually unbiased qubits
+
+[Actual P100 independent PASS](research/certified-Hubbard-P100-SO4-parity-MUB-support/independent/README.md): previous spin-only charge-conditioned method loses sites that are empty/doubly occupied and uses doublon tails. Project parity instead; each site is an effective spin or staggered-eta qubit, and true joint singlet symmetry rotates both. MUB entropy and exact projector-overlap support bounds use every site, no energy/tail needed. On P100 U8 ≥50 bits and ≥9.57014920816231×10^14 physical site-basis determinants for .9 squared fidelity, even on prior P64 calibration 3,650,722,202 vs old108,755 lower. Broken symmetry nonwins and exact physical phases mandatory. A basis-specific exact representation lower, explicitly not generic simulation complexity or neural/tensor/orbital support.

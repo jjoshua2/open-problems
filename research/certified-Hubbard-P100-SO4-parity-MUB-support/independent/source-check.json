@@ -1,0 +1,50 @@
+[
+  {
+    "n": 100,
+    "ref": "main",
+    "path": "data/Hubbard/square_100_P_50_8.json",
+    "sha": "29dd0f507018e8768be9d37cad9b10a8a5cf1480",
+    "id": "Hubbard/square_100_P_50_8",
+    "params": {
+      "Nf": 50,
+      "U": 8
+    },
+    "anchorMatch": true
+  },
+  {
+    "n": 100,
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Hubbard/square_100_P_50_8.json",
+    "sha": "29dd0f507018e8768be9d37cad9b10a8a5cf1480",
+    "id": "Hubbard/square_100_P_50_8",
+    "params": {
+      "Nf": 50,
+      "U": 8
+    },
+    "anchorMatch": true
+  },
+  {
+    "n": 64,
+    "ref": "main",
+    "path": "data/Hubbard/square_64_P_32_8.json",
+    "sha": "425c403f9a7c1cfe184165b65de4efe920916ccd",
+    "id": "Hubbard/square_64_P_32_8",
+    "params": {
+      "Nf": 32,
+      "U": 8
+    },
+    "anchorMatch": true
+  },
+  {
+    "n": 64,
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Hubbard/square_64_P_32_8.json",
+    "sha": "425c403f9a7c1cfe184165b65de4efe920916ccd",
+    "id": "Hubbard/square_64_P_32_8",
+    "params": {
+      "Nf": 32,
+      "U": 8
+    },
+    "anchorMatch": true
+  }
+]
