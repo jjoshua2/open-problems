@@ -1,0 +1,5 @@
+sq-10x10-0.6 100 sites 400 parameters {'init': 'bcs', 'sup': '2x2', 'sym': '0', 'bc': '1,-1', 'steps': '150', 'S': '3000', 'chains': '32', 'seed': '33', 'log': '50'}
+  step 50: E/N -0.47111  var/N 0.0109  acc 0.120  28 s
+  step 100: E/N -0.47235  var/N 0.0109  acc 0.117  55 s
+  step 150: E/N -0.47251  var/N 0.0116  acc 0.118  82 s
+measured E/N -0.472567(0.000196) var/N 0.0111

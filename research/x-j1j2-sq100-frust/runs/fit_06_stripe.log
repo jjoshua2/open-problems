@@ -1,0 +1,5 @@
+sq-10x10-0.6 100 sites 200 parameters {'start': '../runs/fit_06_bcs.npz', 'sup': '2x1', 'stripe': '1', 'stag': '0.15', 'sym': '0', 'bc': '1,-1', 'steps': '150', 'S': '3000', 'chains': '32', 'seed': '34', 'log': '50'}
+  step 50: E/N -0.45307  var/N 0.0273  acc 0.116  26 s
+  step 100: E/N -0.46291  var/N 0.0307  acc 0.120  52 s
+  step 150: E/N -0.46329  var/N 0.0294  acc 0.119  77 s
+measured E/N -0.463795(0.000305) var/N 0.0326
