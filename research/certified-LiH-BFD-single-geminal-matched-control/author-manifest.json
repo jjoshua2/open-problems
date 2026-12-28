@@ -1,0 +1,35 @@
+{
+  "lock": "ab8ac1fe8b4303326619830d3f0aa6d7d67353ec",
+  "files": {
+    "README.md": "8bc9595f23715dfe6a9778e210d9dd4c8465ba23",
+    "verify.js": "f7a1751827d8546ba29a5bac9b0de9b230b93d53",
+    "rows.json": "4c65dccfe7655e8fbace4eee31dc351f2fd1a66b",
+    "source.json": "c68c64c4e1228559ba065d94cf64d75415ba4c9f"
+  },
+  "parent": {
+    "author": "285234edf4295a02660769271b4710fc937d40ef",
+    "rows": "94176ba6ad476ced364b434a9d96254f5483b6ed",
+    "code": "cb1520f0bbe7c75f25ebb6a843cfb660e32ec89c",
+    "activeUpper": "29a42c7390b4c9a1ed089ce1a328b7dcfca9a4a5"
+  },
+  "source": {
+    "official": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "path": "data/Molecule/HLi-R3.01392_q0_s0_none_bfd.json",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "blob": "c68c64c4e1228559ba065d94cf64d75415ba4c9f",
+    "pyscf": "606657eb3e5aa186e2431bdcedb6f04866d1739e"
+  },
+  "comparison": {
+    "U_gem": "-.782001916138",
+    "U_control": "-.777364514664",
+    "strictGain": ".004679760237",
+    "controlGain": ".000042358763",
+    "matchedAdvantage": ".004637401473",
+    "nominal": "-.78819",
+    "nominalDeficit": ".006188083862",
+    "primary": true,
+    "stretch": false,
+    "matched": true
+  },
+  "scope": "Full actual scalar molecular exact single correlated direction with equal rank control; primary and matched PASS; .005 stretch NONWIN; independent audit pending, no refs"
+}

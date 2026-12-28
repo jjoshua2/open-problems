@@ -2100,3 +2100,12 @@ Actual neutral two-active NaH BFD R=3.566669087504098 bohr, Na core10 and H all-
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Molecule/HNa-R3.56667_q0_s0_none_bfd | −.742607978979 Ha | −.742607978979 | Exact full scalar semilocal s+p molecular continuum CI upper |
+
+
+## Actual LiH BFD single explicitly correlated geminal compared with equal-rank control (December 28)
+
+Actual neutral LiH-BFD two-active at inherited fixed R3.013924196068817, frozen 325 symmetric product basis/parent ray, add one prelocked sym covalent ECG e^{−.08|x|²−.36|y−R|²−.125|x−y|²} or one matched uncoupled Gaussian preserving diagonal quadratic/linear parameters, same rank326 and fixed proposal solve. All full local, kinetic, Coulomb and s nonlocal angular projector included; eight correlated self/exchange projections with rigorous 8×4096 positive interval panels, analytic spectator reduction and radial tails. **U−.782001916138 Ha**, feasible trial raw energy enclosure [−.782003692769,−.782001916138], width≤1.776630707439839µHa limited by fixed projector quadrature. Strict gain≥.004679760237 Ha vs prior−.777322155900, closure≥43.060612518355% of nominal deficit to printed VMC−.78819 no sigma, 25% primary PASS. Remaining .006188083862 >.005 stretch NONWIN by .001188083862 (scope feasible upper only, not exact-span or physical impossibility). Matched uncoupled U−.777364514664 gain≥.000042358763; strict matched advantage≥.004637401473>.001 PASS. Independent alternate ket-Laplacian kinetic, ordered coefficient contraction,60-digit interval Boys and exp, full2624 new primitives/5240 analytic projector cross, 652 extension row G/H intervals nested and old52975 ERIs q replay. No further optimization, omitted nonlocal term, global ground lower, exact optimum or accepted record. [Independent FULL PASS with .005 stretch NONWIN](research/certified-LiH-BFD-single-geminal-matched-control/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Molecule/HLi-R3.01392_q0_s0_none_bfd | −.782001916138 Ha | −.782001916138 | Exact full scalar nonlocal continuum one-geminal variational upper |

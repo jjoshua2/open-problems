@@ -1,0 +1,14 @@
+{
+  "peer": "00a7e64311982817306c6b1f42b20b2ead71c183",
+  "widthScale": "1000000000000000000000000000000000000000000000000000000000000",
+  "gemRawE": [
+    "-782003692768949130246479659935989701330266543931618933149171",
+    "-782001916138241690407802390468595161256446636096790038106467"
+  ],
+  "widthNumerator": "1776630707439838677269467394540073819907834828895042704",
+  "widthOutwardMicroHa": "1.776630707439839",
+  "roundedBracketWidthMicroHa": "1.776631",
+  "cause": "fixed outward 8 × 4096 whole-panel nonlocal projector quadrature dominates width; independent interval nested and agrees author outward 1e-12 ticks",
+  "stretchMissHa": ".001188083862",
+  "status": "primary and matched PASS; .005 nominal feasible-U stretch NONWIN, no exact span/physical impossibility claim"
+}

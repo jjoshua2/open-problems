@@ -1,0 +1,33 @@
+{
+  "status": "independent FULL PASS / primary matched PASS / stretch NONWIN",
+  "author": "08f720ec705aa8f6255206698b40c60eb9565636",
+  "prelock": "ab8ac1fe8b4303326619830d3f0aa6d7d67353ec",
+  "parentPeer": "f21c1482c8385e8329c6607263e7531fa890365d",
+  "files": {
+    "README.md": "55f42f09fa702d0d2fbc1c1441ad8d8af1741342",
+    "audit.js": "951bbeb89cba837abe7dc5c51644b0eb54c5cf0a",
+    "rows.json": [
+      {
+        "sha": "21e43fb3daf59b19e9a27538f9248ed2e20387bf",
+        "length": 39000
+      },
+      {
+        "sha": "a2abb41deeeb3b72607855d101c05b1c9c3d7e22",
+        "length": 39000
+      },
+      {
+        "sha": "3462010d66cb43f10c7ed00bf4beccdc2b1af64a",
+        "length": 39000
+      },
+      {
+        "sha": "5c53a9368c47ddb8f7026b84cf6e3652999a02be",
+        "length": 39000
+      },
+      {
+        "sha": "b152398845231dedab52cad21f742f7399b5fb6e",
+        "length": 21453
+      }
+    ],
+    "source.json": "9b55d83d8cc76a29ef8d348e34191b7b7302db17"
+  }
+}
