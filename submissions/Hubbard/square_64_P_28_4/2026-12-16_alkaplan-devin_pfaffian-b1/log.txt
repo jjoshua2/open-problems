@@ -1,0 +1,146 @@
+== op_verify.py score, seed 1 (first sampler) ==
+[score] Hubbard/square_64_P_28_4: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 1
+[score] burn-in 256/256 sweeps per chain, 0.1 min
+[score] local-energy check (block 0): max |dE| 1.42e-14, pass True
+[score] 8192 samples, 7.7 min, E_total -64.928358, sigma_total 0.0173
+[score] 16384 samples, 15.2 min, E_total -64.932220, sigma_total 0.00968
+[score] 24576 samples, 22.7 min, E_total -64.921488, sigma_total 0.00951
+[score] 32768 samples, 30.1 min, E_total -64.923370, sigma_total 0.00642
+[score] 40960 samples, 37.6 min, E_total -64.922493, sigma_total 0.00665
+[score] 49152 samples, 45.1 min, E_total -64.920629, sigma_total 0.00666
+[score] 57344 samples, 52.6 min, E_total -64.919091, sigma_total 0.00672
+[score] 65536 samples, 60.1 min, E_total -64.915124, sigma_total 0.00461
+[score] 73728 samples, 67.6 min, E_total -64.914522, sigma_total 0.00462
+[score] 81920 samples, 75.1 min, E_total -64.916588, sigma_total 0.00455
+[score] 90112 samples, 82.7 min, E_total -64.917088, sigma_total 0.00455
+[score] 98304 samples, 90.2 min, E_total -64.916153, sigma_total 0.00449
+[score] 106496 samples, 97.7 min, E_total -64.916009, sigma_total 0.00456
+[score] 114688 samples, 105.2 min, E_total -64.914987, sigma_total 0.00452
+[score] 122880 samples, 112.7 min, E_total -64.916445, sigma_total 0.00449
+[score] 131072 samples, 120.2 min, E_total -64.916265, sigma_total 0.00326
+[score] E/site -1.01431663 +- 5.1e-05, status warn, qualified True, 131072 samples, 2.00 h
+ls_host: L=8 nup=28 U=4.0 alpha=0.0 chunk=1024
+
+== op_verify.py score --second, seed 2 ==
+[score] Hubbard/square_64_P_28_4: second sampler: hop (graph distance <= 2) 0.50 + site exchange 0.50, 128 chains; budget 131072 samples; cap 8.0 h; seed 2
+[score] burn-in 256/256 sweeps per chain, 0.1 min
+[score] local-energy check (block 0): max |dE| 0.00e+00, pass True
+[score] 16384 samples, 15.0 min, E_total -64.920004, sigma_total 0.00889
+[score] 32768 samples, 29.8 min, E_total -64.920493, sigma_total 0.00657
+[score] 49152 samples, 44.6 min, E_total -64.921332, sigma_total 0.0061
+[score] 65536 samples, 59.4 min, E_total -64.918134, sigma_total 0.0048
+[score] 81920 samples, 74.2 min, E_total -64.917126, sigma_total 0.0043
+[score] 98304 samples, 89.0 min, E_total -64.916048, sigma_total 0.00427
+[score] 114688 samples, 103.8 min, E_total -64.914425, sigma_total 0.00421
+[score] 131072 samples, 118.7 min, E_total -64.915804, sigma_total 0.0035
+[score] E/site -1.01430944 +- 5.5e-05, status warn, qualified True, 131072 samples, 1.98 h
+ls_host: L=8 nup=28 U=4.0 alpha=0.0 chunk=1024
+
+== op_verify.py combine ==
+{
+ "instance_id": "Hubbard/square_64_P_28_4",
+ "verifier": "op-verify 1 (qrec_verify v1.12)",
+ "measurements": [
+  {
+   "seed": 1,
+   "energy_per_site": -1.014316634248473,
+   "sigma_per_site": 5.0901492879683945e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 7211.421911179,
+   "state_hash": "3e48411b9884eeea",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.12)"
+  },
+  {
+   "seed": 2,
+   "energy_per_site": -1.0143094439180103,
+   "sigma_per_site": 5.4728063059442015e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 7119.26742662,
+   "state_hash": "3e48411b9884eeea",
+   "variant": "second",
+   "verifier": "op-verify 1 (qrec_verify v1.12)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "agreement_sigmas": 0.09620410617726344,
+ "energy_per_site": -1.0143132992210688,
+ "sigma_per_site": 3.7272228156479574e-05,
+ "energy_total": -64.9160511501484,
+ "sigma_total": 0.0023854226020146928,
+ "target": {
+  "energy_per_site": -1.01391,
+  "sigma_per_site": 8e-05,
+  "method": "VAFQMC",
+  "reference": "Levy, Morales & Zhang, Automatic Order Detection and Restoration Through Systematically Improvable Variational Wave Functions, Phys. Rev. Research 6, 013237 (2024), arXiv:2308.08594"
+ },
+ "gap": -0.00039776629194774926,
+ "new_record": true,
+ "below_estimates": [
+  {
+   "energy_per_site": -1.008640625,
+   "bound_type": "projected",
+   "method": "FN-GFMC"
+  },
+  {
+   "energy_per_site": -1.007577,
+   "bound_type": "extrapolated",
+   "method": "vDBF"
+  },
+  {
+   "energy_per_site": -1.011519,
+   "bound_type": "extrapolated",
+   "method": "vDBF"
+  },
+  {
+   "energy_per_site": -1.012138,
+   "bound_type": "extrapolated",
+   "method": "vDBF"
+  },
+  {
+   "energy_per_site": -1.013027,
+   "bound_type": "extrapolated",
+   "method": "vDBF"
+  }
+ ],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}
+== op_verify.py logpsi-check (python:u4-nf56/qmbl_state.py:build) ==
+{
+ "n": 48,
+ "max_abs_dlog_abs": 2.886579864025407e-12,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+== gates (from the score cards) ==
+seed 1: status warn, qualified True, state_hash 3e48411b9884eeea, wall 2.00 h
+  chains           pass  M = 64
+  rhat             pass  max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0014
+  ess              pass  ESS bulk 128412, tail 120784, IAT 1.02
+  sigma_agreement  pass  sigma max/min over (IAT, blocking, chain means) = 1.06
+  thermalisation   pass  Geweke z -0.56, halves z +0.36, MSER cut 0.0% (z +0.00)
+  tails            warn  Hill tail index 2.41 (sqrt-n 2.58, 0.1% 2.41)
+  acceptance       pass  mean 0.9995, chain min 0.9995, last/first 1.00, frozen chains 0
+  modes            pass  high-log|psi| chains 0.000 at +0.00, weight 0
+seed 2 --second: status warn, qualified True, state_hash 3e48411b9884eeea, wall 1.98 h
+  chains           pass  M = 128
+  rhat             pass  max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0045
+  ess              pass  ESS bulk 131367, tail 124495, IAT 1.00
+  sigma_agreement  pass  sigma max/min over (IAT, blocking, chain means) = 1.15
+  thermalisation   pass  Geweke z -0.35, halves z -0.71, MSER cut 0.0% (z +0.00)
+  tails            warn  Hill tail index 2.77 (sqrt-n 2.77, 0.1% 2.83)
+  acceptance       pass  mean 0.9990, chain min 0.9990, last/first 1.00, frozen chains 0
+  modes            pass  high-log|psi| chains 0.000 at +0.00, weight 0

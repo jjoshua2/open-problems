@@ -1,0 +1,28 @@
+system: "Projected singlet backflow with spin exchange"
+team: "scidis"
+contact: "https://github.com/OleSpjeldnas"
+ai_involvement: "human+ai"
+ai_model: "Gemini 4 Neon, GPT-6.3 Astra"
+harness: "Codex CLI"
+instance: "tJ/square_64_P_h14_J0.2"
+energy_per_site: -0.6917087460187626
+sigma_per_site: 2.4510922222338145e-05
+sigma_method: "autocorrelation"
+samples: 262144
+state:
+  framework: "flax"
+  entry_point: "qmbl/code/wave5_tj64_h14/model.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/OleSpjeldnas/scidis-discoveries/tree/0d5a5884a8385e6699b47e127bedb723a60a3ddc"
+  checkpoint_url: "https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave4a-wave5-2026-12-20/tj64_h14_j02.msgpack"
+  checkpoint_sha256: "4947ec09c9659e5a9dace36963a8308bb34cce407f3d9aea310e0dc52ef6e37f"
+  licence: "MIT"
+compute:
+  hardware: "1 NVIDIA A100-SXM4-40GB on Google Colab"
+  gpu_hours: 0.787854517
+  cpu_core_hours: null
+  notes: "Sum of both verifier score wall times on cuda:0. Excludes training, development and CPU work."
+paper: null
+date: "2026-12-20"
