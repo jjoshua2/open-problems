@@ -2029,3 +2029,12 @@ Frozen latest weighted local quadratic ray U−3.151580913576, 812 charts/9011 m
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_30_P_f1_w0.5_g1.14891 | −3.151644479074 t | −3.151644479074 | Exact full-domain rank2 Krylov variational upper |
+
+
+## Actual Li BFD scalar ECP C1 spline Temple interval: strict upper improvement, material width nonwin (December 28)
+
+Same frozen 6201 radial q,4 potential-integration subcells/cell, full compact C1 H-domain trial. Exact U **−.196325903332730 Ha** (gain .260009730µHa over prior−.196325643323), new rigorous L−.196326851752386 and width.948419656µHa (30.1% lower,50% target NONWIN). Matched same-quadrature linear hat U−.196325892746477 already gains .249423154µ; extra cubic gain .010586253µ, mostly quadrature. Independent all24800 cells, exact residual/Temple and full source; no accepted record or new state. [Independent FULL PASS](research/certified-Li-BFD-C1-spline-Temple-interval/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Li_q0_s1_none_bfd | −.196325903332730 Ha | −.196325903332730 | Exact full scalar C1 spline radial variational upper |

@@ -8701,3 +8701,12 @@ Literal actual SC27 P 27+0 fixed fully polarized sector, existing Ewald anchor a
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | HEG3D/sc_27_P_27_0_1 | 2957/3000 Ha/e | 26613/1000 | HEG3D-SC27-FIXED-POLARIZED-DONOR-SCHUR | ready; independently exact full continuum fixed saturated sector lower |
+
+
+## Actual Li BFD scalar ECP C1 spline Temple interval tightening (December 28)
+
+Full one-active scalar BFD Li, prior exact S ground and second radial pole−.073792, unchanged 6201 radial source nodes and fixed q, C1 cubic compact reconstruction no refit or mesh sweep. Exact H-domain via matched first derivative and endpoint q/q' zero, full half-line Temple residual checked; fixed4 potential-integration subcells per cell (24800). New **L−.196326851752386 Ha**, U−.196325903332730, interval width .948419656µHa vs old1.356677µHa (30.1% reduction, predeclared50% primary NONWIN). Strict lower improvement .148247614µHa, upper .260009730µHa (secondary PASS). Same matched linear hat with identical quadrature U−.196325892746477, .249423154µ gain, cubic adds .010586253µ upper gain only; most upper benefit from tighter potential integration while C1 enables residual lower. Independent literal ECP both PySCF tags, full S and radial pole, alternate44digit exp/binomial bilinear all24800 subcells and6 cubic/4 hat plus4 endpoint intervals nest, positive Temple denominator. Printed nominal−.19631 weaker; no leaderboard claim, new spin/orbital, SOC/all-electron or phase. [Independent FULL PASS on strict endpoints and scoped primary NONWIN](research/certified-Li-BFD-C1-spline-Temple-interval/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Li_q0_s1_none_bfd | -98163425876193/500000000000000 Ha | -98163425876193/500000000000000 | ATOM-LI-BFD-C1-TEMPLE-RESIDUAL | ready; independently exact full scalar ECP Temple lower |

@@ -1,0 +1,30 @@
+{
+  "prelock": "4c4d8e6d17504ada645dc01093fb7ead2c757ce4",
+  "files": {
+    "README.md": "439f7d959fc3e19f0e26fc7ca713260f88c2ce44",
+    "verify.js": "71809e1e59eaf030afabc4f069fd251ef010ec27",
+    "rows.json": "ec3fee0df6b276ac2f7fe62cd4af685fa4db2228",
+    "source.json": "8fd7d8ed9e6e1aa90f0d4ba6069bd3ccb36b79b0"
+  },
+  "prior": {
+    "inputs": "84dbdd4403a110d05c5399e9d10cb7a61efbf05a",
+    "author": "ceaff6c123c9557ade967c717b0139ef48eb263a",
+    "peer": "da2fad4230d1654c70e90bc4ba4051c7973873cb",
+    "potentialTable": "606657eb3e5aa186e2431bdcedb6f04866d1739e"
+  },
+  "results": {
+    "prior": [
+      "-.196327",
+      "-.196325643323"
+    ],
+    "selected": [
+      "-.196326851752386",
+      "-.196325903332730"
+    ],
+    "primary": false,
+    "secondary": true,
+    "matchedHatUpper": "-.196325892746477",
+    "widthReduction": "30.1 percent"
+  },
+  "scope": "Full stated scalar continuum, no variational q fit or mesh sweep; primary nonwin; secondary strict upper gain, no accepted record"
+}

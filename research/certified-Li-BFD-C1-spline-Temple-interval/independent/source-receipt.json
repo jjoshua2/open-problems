@@ -1,0 +1,18 @@
+[
+  {
+    "sha": "8fd7d8ed9e6e1aa90f0d4ba6069bd3ccb36b79b0",
+    "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Atom/Li_q0_s1_none_bfd.json"
+  },
+  {
+    "sha": "8fd7d8ed9e6e1aa90f0d4ba6069bd3ccb36b79b0",
+    "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data/Atom/Li_q0_s1_none_bfd.json"
+  },
+  {
+    "sha": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+    "display_url": "https://github.com/pyscf/pyscf/blob/v2.3.0/pyscf/gto/basis/bfd_pp.dat"
+  },
+  {
+    "sha": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+    "display_url": "https://github.com/pyscf/pyscf/blob/v2.11.0/pyscf/gto/basis/bfd_pp.dat"
+  }
+]
