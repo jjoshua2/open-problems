@@ -957,3 +957,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Fixed two-vector continuum minmax transfers second radial-level identity across ECPs
 
 [Na Stuttgart/BFD independent heldout PASS](research/certified-Na-STU-BFD-second-radial-S-heldout/independent/README.md): fixed ccECP protocol, no cap growth, both second radial S width1–2µHa and complete channel ranks. Named second-gap ordering differs from absolute excited eigenvalue ordering; forbidden electric S→S separation not optical intensity. No new ground bounds or general all-electron spectroscopy.
+
+## Fixed convex mixing of donor-positive rank-one forms: exact heldout nonwin
+
+[Independent full audit](research/SC14-convex-donor-reserve-mixing-nonwin/independent/README.md): convex combination of two already certified inequalities retains rank-one coefficient θ/z1+(1−θ)/z3 rather than inverse of mixed positive z, exact harmonic advantage over raw mixed reserve all81 positivity/tail guards. Nevertheless across nine cells and27 mixtures (θ=1/4,1/2,3/4), no .001/.01/.05 material lower gate passes. Closest .4 θ=.75 margin−.000721 at L+.001, rs1 a1=0 permissible only combined positive a, no retuning or endpoint update. Negative result separate from valid individual donor-positive reserve. No optimizer or MC claim.
