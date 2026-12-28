@@ -1,0 +1,19 @@
+{
+  "title": "Actual strong-g P16/P32 full oscillator by shared auxiliary M4 pole",
+  "author": "united_atom_audit",
+  "scope": "exact author; independent peer pending",
+  "refs": {
+    "README": "5754165609df985e55bfa1e8aaa6a398f32fb388",
+    "fold": "6dfd500947102a736f3268505975dea7cfedd055",
+    "fold_rows": "b74d73df5a34ca3e699e3b265f5aa7e2efbdde53",
+    "moments": "7cf5a18de8d052774bb2b19af32f741965ce6c01",
+    "moment_rows": "d2d0eecb055fad40b5579b926e415372bfd3e345",
+    "source": "d167ef9d2c868ca81535f2fe9ea56e0b2a6dce29",
+    "index": "18b23e76f5932852e30f17c6d0e7a1c0f2ce024f",
+    "controls": "3ce866c984f23e0e2141e224213600256725ac63"
+  },
+  "chunks": 18,
+  "integers": 93332,
+  "priorQuotient": "f5eb1b70ca11f1722f9e13889fca91c29bf36497",
+  "priorBrightNonwin": "4ab7091867a84788d493690c5cb3460a6c8b0841"
+}

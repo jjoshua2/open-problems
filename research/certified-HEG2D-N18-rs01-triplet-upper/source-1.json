@@ -1,0 +1,67 @@
+{
+  "model": "HEG2D",
+  "lattice": "square",
+  "n_sites": 18,
+  "boundary": "P",
+  "params": {
+    "N_up": 9,
+    "N_dn": 9,
+    "rs": 0.5,
+    "twist": "Gamma"
+  },
+  "instance_id": "HEG2D/square_18_P_9_9_0.5",
+  "rows": [
+    {
+      "energy": 9.0126,
+      "sigma": 0.0036,
+      "energy_variance": null,
+      "dof": 18,
+      "einf": null,
+      "v_score": null,
+      "method": "ph-AFQMC",
+      "ansatz": "HF",
+      "method_detail": "plane-wave basis, M up to 300",
+      "method_as_published": "phaseless AFQMC, plane-wave basis up to M=300",
+      "family": "AFQMC / GFMC",
+      "bound_type": "projected",
+      "bound_type_reason": "phaseless AFQMC from a Hartree-Fock trial determinant in a plane-wave basis of up to M = 300 (Secs. II.B, II.D, III): the phaseless and real-local-energy approximations make it no bound (assigned during source reading)",
+      "reference": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-12-09",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-12-09",
+        "method": "source text of arXiv:1509.01219 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading after a full read of the paper (2026-12-09)",
+        "reported_as": "0.5007(2)",
+        "note": "Table I, row N = 18, rs = 0.5, column eps0/N (AF); Sec. III: imaginary time steps 0.003, 0.004, 0.006, 0.008 Ha^-1 at rs = 0.1, 0.5, 1, 2; 'the number of plane-waves ... has been raised up to M = 300 according to the number of particles and to the strength of the interaction. For all calculations, it was verified that decreasing the time step and increasing the number of plane-waves had a negligible effect on the ground state energy'; sources/1509.01219.txt line 432; version read: arXiv v1 text (sources/1509.01219.txt, the only arXiv version), end to end; the same table is printed as Table 7.1 of M. Motta's PhD thesis (Università degli Studi di Milano, 2015, doi:10.13130/motta-mario_phd2015-11-27, read over the ETH VPN 2026-12-08) with the same digits; the journal PDF (pubs.aip.org) was not reached | Sec. II.A: 'N particles moving inside a square region R of surface Omega = L^2, employing periodic boundary conditions (PBC) ... in conjunction with an Ewald summation procedure', 'energies are measured in Hartree units', Omega/N = pi rs^2 (Eq. 4); plane waves on k in (2pi/L) Z^2 (Eq. 2: Gamma, no twist); 'The ground-state energy per particle of the system is obtained adding, to the mean value of (1), the corrective constant term xi' (Eq. 3, the Madelung term); Sec. III: 'paramagnetic systems of N = 18, 26, 42 electrons' (N/2 + N/2, closed shells at Gamma); Table I caption: 'energies are measured in EHa', column eps0/N. QMBL's HF check (checks/heg-hf/hf.mjs 2 square, Gamma, 2026-12-09): E_HF/N = 40.2635 (N = 18, rs = 0.1), 0.6060 (18, 0.5), -0.1624 (18, 1), -0.1976 (18, 2), 45.9811 (26, 0.1), 0.8682 (26, 0.5), 42.3108 (42, 0.1), 0.7115 (42, 0.5), all closed shells; every AFQMC and FN value lies 0.07 to 0.16 below its HF energy, and without the Madelung term the rs = 0.1 values would sit about 2 to 2.6 higher",
+        "secondary_of": null
+      }
+    },
+    {
+      "energy": 9.0216,
+      "sigma": 0.0036,
+      "energy_variance": null,
+      "dof": 18,
+      "einf": null,
+      "v_score": null,
+      "method": "FN-DMC",
+      "ansatz": "SJB",
+      "method_detail": "optimised by the linear method",
+      "method_as_published": "fixed-node DMC with backflow nodal structure optimized by the Linear Method",
+      "family": "DMC",
+      "bound_type": "projected",
+      "bound_type_reason": "fixed-node diffusion Monte Carlo with an optimised backflow nodal structure (Sec. III): a projection on a trial state, not a strict variational bound (assigned during source reading)",
+      "reference": "Motta, Galli, Moroni & Vitali, Imaginary time density-density correlations for two-dimensional electron gases at high density, J. Chem. Phys. 143, 164108 (2015), doi:10.1063/1.4934666, arXiv:1509.01219",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-12-09",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-12-09",
+        "method": "source text of arXiv:1509.01219 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading after a full read of the paper (2026-12-09)",
+        "reported_as": "0.5012(2)",
+        "note": "Table I, row N = 18, rs = 0.5, column eps0/N (FN); Sec. III: 'Diffusion Quantum Monte Carlo (DMC) calculation, with a nodal structure encompassing backflow correlations, optimized by means of the Linear Method'; sources/1509.01219.txt line 432; version read: arXiv v1 text (sources/1509.01219.txt, the only arXiv version), end to end; the same table is printed as Table 7.1 of M. Motta's PhD thesis (Università degli Studi di Milano, 2015, doi:10.13130/motta-mario_phd2015-11-27, read over the ETH VPN 2026-12-08) with the same digits; the journal PDF (pubs.aip.org) was not reached | Sec. II.A: 'N particles moving inside a square region R of surface Omega = L^2, employing periodic boundary conditions (PBC) ... in conjunction with an Ewald summation procedure', 'energies are measured in Hartree units', Omega/N = pi rs^2 (Eq. 4); plane waves on k in (2pi/L) Z^2 (Eq. 2: Gamma, no twist); 'The ground-state energy per particle of the system is obtained adding, to the mean value of (1), the corrective constant term xi' (Eq. 3, the Madelung term); Sec. III: 'paramagnetic systems of N = 18, 26, 42 electrons' (N/2 + N/2, closed shells at Gamma); Table I caption: 'energies are measured in EHa', column eps0/N. QMBL's HF check (checks/heg-hf/hf.mjs 2 square, Gamma, 2026-12-09): E_HF/N = 40.2635 (N = 18, rs = 0.1), 0.6060 (18, 0.5), -0.1624 (18, 1), -0.1976 (18, 2), 45.9811 (26, 0.1), 0.8682 (26, 0.5), 42.3108 (42, 0.1), 0.7115 (42, 0.5), all closed shells; every AFQMC and FN value lies 0.07 to 0.16 below its HF energy, and without the Madelung term the rs = 0.1 values would sit about 2 to 2.6 higher",
+        "secondary_of": null
+      }
+    }
+  ]
+}

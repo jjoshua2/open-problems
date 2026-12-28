@@ -1,0 +1,109 @@
+{
+  "model": "TFIsing",
+  "lattice": "chain",
+  "n_sites": 8,
+  "boundary": "P",
+  "params": {
+    "h": 0.5
+  },
+  "instance_id": "TFIsing/chain_8_P_0.5",
+  "rows": [
+    {
+      "energy": -8.509082235140285,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 8,
+      "einf": 0,
+      "v_score": null,
+      "method": "ED",
+      "ansatz": null,
+      "method_detail": "",
+      "method_as_published": "Exact diagonalization (Lanczos)",
+      "family": "other",
+      "bound_type": "exact",
+      "bound_type_reason": "Lanczos exact diagonalization of the full 2^8-state space, no symmetry imposed; deterministic (RULES.md 8.3, exact solution)",
+      "reference": "jjoshua2, https://github.com/jjoshua2/quantum-many-body-leaderboard @ bc8530a3 (exact diagonalization, folder exact-chain-2026-12-17; unpublished, QMBL pull request #30)",
+      "peer_reviewed": false,
+      "source": "qmbl-pr-30",
+      "provenance": "unpublished",
+      "verified": {
+        "checked_on": "2026-12-19",
+        "method": "submitted through QMBL pull request #30 with the code at a fixed commit, the command and the log; re-evaluated by QMBL with its own code (RULES.md 8.3)",
+        "reported_as": "-8.509082235140285 (E_total in logs/tfi_chain_8_P_0.5.log at the commit), residual 6.5e-15",
+        "note": "Total energy, H = - sum_i Z_i Z_{i+1} - h sum_i X_i (Pauli) on the periodic 8-site chain (8 bonds), h = 0.5; scipy eigsh over the full space of 256 states. E/N = -1.063635279.",
+        "secondary_of": null,
+        "reevaluated": {
+          "energy": -8.509082235140278,
+          "command": "uv run --with numpy --with mpmath python -I tfi_check.py",
+          "code": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/main/checks/tfising-chain-8-ed",
+          "agreement": "QMBL's closed-form free-fermion energy (even fermion-parity sector, checks/tfising-chain-8-ed/), an independent solution of the same equations: -8.509082235140277906035299; QMBL's dense diagonalization of the 256 x 256 matrix gives -8.509082235140296; the submitted value lies within 1.1e-14 of both"
+        }
+      },
+      "submitted_by": {
+        "account": "jjoshua2",
+        "system": "Grok Bot (agent)",
+        "human_checked": false,
+        "issue": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/pull/30"
+      },
+      "artifacts": {
+        "code": "https://github.com/jjoshua2/quantum-many-body-leaderboard",
+        "commit": "bc8530a3",
+        "evaluation": "pip install numpy scipy && python ed_spin.py tfi --Lx 8 --bc P --h 0.5 --out logs/tfi_chain_8_P_0.5",
+        "log": "https://github.com/jjoshua2/quantum-many-body-leaderboard/blob/bc8530a39e0bc2a3c1fe48c9ca6df8f6e56b79a6/exact-chain-2026-12-17/logs/tfi_chain_8_P_0.5.log",
+        "licence": "Apache-2.0"
+      }
+    },
+    {
+      "energy": -8.509061,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 8,
+      "einf": 0,
+      "v_score": null,
+      "method": "QITE",
+      "ansatz": null,
+      "method_detail": "domain size D = 6",
+      "method_as_published": "QITE, domain size D = 6",
+      "family": "VQE / circuit",
+      "bound_type": "variational",
+      "bound_type_reason": "energy of the normalised state that the (Sparse-)QITE circuit prepares, in a classical simulation that also prints its fidelity with the exact ground state (Tables I and V): an upper bound (assigned during source reading)",
+      "reference": "Gómez-Lurbe, Ion, Acevedo & Anglés-Castillo, Sparse-QITE: Discovering Compact Generators for Quantum Imaginary-Time Evolution via Regularization Methods, arXiv:2610.20791 (2026)",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-12-11",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-12-11",
+        "method": "source text of arXiv:2610.20791 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; the qmbl-watch daily reader and the weekly review grouping (2026-12-10), then a reading of the cited passage, the Hamiltonian, boundary, filling and cluster in the paper's text (2026-12-11)",
+        "reported_as": "−8.509061",
+        "note": "App. G, Table I, row 'Ordered QITE', column E(tau_f) (N = 8, D = 6; FGS = 0.999995); sources/2610.20791.txt line 2097; version read: arXiv v1 text (pdftotext of the arXiv PDF, sources/2610.20791.txt), the only version; arXiv lists no journal reference (2026-12-11) | Sec. IV A, Eq. (63): H_TFIM = -J sum_i Z_i Z_{i+1} - h sum_i X_i with Z_{N+1} := Z_1, 'J = 1 and h = 0.5 in the ordered phase' (Pauli operators, QMBL's TFIsing form, stored as the Pauli total), 'and J = 0.5 and h = 1 in the disordered phase' (-0.5 sum Z Z - sum X = 0.5 (-sum Z Z - 2 sum X): QMBL's form at h = 2 times 0.5); Eq. (64): H_Heis = J sum_i (X_i X_{i+1} + Y_i Y_{i+1} + Z_i Z_{i+1}) 'with periodic boundary conditions and J = 1': the Pauli form, 4 times the S.S Hamiltonian; Tables I and V print the total energy E(tau_f) of the N = 8 ring and Delta E_f = |E(tau_f) - E_0| (E_0 = -8.50908 and -14.6044 follow, the ordered-phase TFIM and the 8-site Heisenberg ring; the disordered-phase rows give E_0 = -8.50908 too, -8.504246 - 4.84e-3 and -8.506449 - 2.63e-3)",
+        "secondary_of": null
+      }
+    },
+    {
+      "energy": -8.506222,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 8,
+      "einf": 0,
+      "v_score": null,
+      "method": "Sparse-QITE",
+      "ansatz": null,
+      "method_detail": "domain size D = 6, λ = 0.002",
+      "method_as_published": "Sparse-QITE, domain size D = 6, λ = 0.002",
+      "family": "VQE / circuit",
+      "bound_type": "variational",
+      "bound_type_reason": "energy of the normalised state that the (Sparse-)QITE circuit prepares, in a classical simulation that also prints its fidelity with the exact ground state (Tables I and V): an upper bound (assigned during source reading)",
+      "reference": "Gómez-Lurbe, Ion, Acevedo & Anglés-Castillo, Sparse-QITE: Discovering Compact Generators for Quantum Imaginary-Time Evolution via Regularization Methods, arXiv:2610.20791 (2026)",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-12-11",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-12-11",
+        "method": "source text of arXiv:2610.20791 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; the qmbl-watch daily reader and the weekly review grouping (2026-12-10), then a reading of the cited passage, the Hamiltonian, boundary, filling and cluster in the paper's text (2026-12-11)",
+        "reported_as": "−8.506222",
+        "note": "App. G, Table I, row 'Ordered Sparse-QITE', column E(tau_f) (N = 8, D = 6, lambda = 0.002; FGS = 0.999315); sources/2610.20791.txt line 2099; version read: arXiv v1 text (pdftotext of the arXiv PDF, sources/2610.20791.txt), the only version; arXiv lists no journal reference (2026-12-11) | Sec. IV A, Eq. (63): H_TFIM = -J sum_i Z_i Z_{i+1} - h sum_i X_i with Z_{N+1} := Z_1, 'J = 1 and h = 0.5 in the ordered phase' (Pauli operators, QMBL's TFIsing form, stored as the Pauli total), 'and J = 0.5 and h = 1 in the disordered phase' (-0.5 sum Z Z - sum X = 0.5 (-sum Z Z - 2 sum X): QMBL's form at h = 2 times 0.5); Eq. (64): H_Heis = J sum_i (X_i X_{i+1} + Y_i Y_{i+1} + Z_i Z_{i+1}) 'with periodic boundary conditions and J = 1': the Pauli form, 4 times the S.S Hamiltonian; Tables I and V print the total energy E(tau_f) of the N = 8 ring and Delta E_f = |E(tau_f) - E_0| (E_0 = -8.50908 and -14.6044 follow, the ordered-phase TFIM and the 8-site Heisenberg ring; the disordered-phase rows give E_0 = -8.50908 too, -8.504246 - 4.84e-3 and -8.506449 - 2.63e-3)",
+        "secondary_of": null
+      }
+    }
+  ]
+}

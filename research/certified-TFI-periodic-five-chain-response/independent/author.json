@@ -1,0 +1,17 @@
+{
+  "README.md": "c55cfb90596d5a7cd455952ad8605a35b1da007b",
+  "preregister.md": "5e802c36fb73d0660c340fa236e9186f19f9482c",
+  "verify.js": "baf6bdaf7617e2cf338500d12161c029cfff3f0e",
+  "correlations.json": "c250a7d80e2098d5a9cc818064ab977362b9baae",
+  "literal-P8.json": "4be09a35016e772d302c19df526aa648b6e8bad4",
+  "longitudinal.json": "6803139d998557828dda8cac152e5365e65e2e20",
+  "summary.json": "f5a20acddb9d393b21ff20a64369ca4b969c65e7",
+  "prior/seven-author.json": "67f9ff745e7ca6824913bb2ee50caf16b7ddf4a6",
+  "prior/seven-peer.json": "e6f873311cac94e754f8ad6c08ed09144f441242",
+  "prior/selected-rows.json": "c35366a26d8151cef9408b38a4f2cec809396986",
+  "source/TFIsing-chain_8_P_0.5.json": "ff052fdf24c6206db80b10e0d409d2cc6c977ff5",
+  "source/TFIsing-chain_8_P_2.json": "7c840e3e3037e1aaa10371ccca0a49b051cac4ac",
+  "source/TFIsing-chain_10_P_1.json": "517f3246dedb5f7fe1c5571d24c9477d768a1d38",
+  "source/TFIsing-chain_32_P_0.5.json": "e87d09dcc0b0b6561f41242c122cd73c4b34ef39",
+  "source/TFIsing-chain_32_P_1.json": "3129ebbadc679638c90d35173fd3b16c396e03f8"
+}

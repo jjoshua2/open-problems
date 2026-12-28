@@ -1,0 +1,17 @@
+{
+  "title": "P16/P32 full oscillator bright-dark excited pole and Temple",
+  "author": "united_atom_audit",
+  "status": "author exact, peer pending",
+  "refs": {
+    "README": "45d4cc2a616fec7f1d5bfa47b1431cb2d42439d8",
+    "pole": "9065597b53a852134d5c81e471334882b319d3b3",
+    "pole_rows": "977a4919aaeb073302d0d18192f1be5c7e92d71c",
+    "moments": "84c270a11b5f96d49b2846eb32e786cc68e2bd1c",
+    "moment_rows": "67bb2ae75bf9ce5d0f6bee19552d18edda04ccd0",
+    "source": "a6e3b77750450ca035e887a8f12101ffb77d570b",
+    "index": "2fb2cd1ad5d16dc6ad12a770cd21e9c5c4a85998",
+    "controls": "1f11be7c49843f5ebcede585e806d1646740e684"
+  },
+  "chunks": 76,
+  "integers": 182654
+}

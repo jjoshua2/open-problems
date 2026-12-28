@@ -1,0 +1,30 @@
+# Actual finite periodic TFI chain longitudinal correlations and channel-resolved response
+Five actual periodic Pauli TFIsing H=−Σ Zi Zi+1−hΣ Xi, N=8 h.5/2, N10 h1, N32 h.5/1. Official pin/live source5 pairs byte-identical, prior exact seven-chain author67f9ff745e7ca6824913bb2ee50caf16b7ddf4a6 independently audited e6f873311cac94e754f8ad6c08ed09144f441242 proves unique even parity ground, simple odd first and exact odd-next and even-next bounds; all five exact prior rows included. No energy/gap modification. Prereg 5e802c36fb73d0660c340fa236e9186f19f9482c. No new fit except independent literal exact P8 q check.
+   
+## Exact analytic finite Gaussian ground
+Rotate standard σ^x=Z,σ^z=X (and σ^y=−Y). Jordan–Wigner even G=∏X sector uses anti-periodic k=(2j+1)π/N. Prior exact rank comparison establishes this sector contains actual unique ground; all k paired, no unpaired zero, BCS vacuum even. Standard JW/Bogoliubov diagonalization H=Σ_k 2ε_k(γ†γ−1/2), ε=√(1+h²−2h cos k). Real Bogoliubov angle θ_k with cosθ=(h−cos k)/ε, sinθ=sin k/ε; ground paired sector (cosθ/2 and phase sinθ/2), transverse mX=−E0'/N=Σ(h−cos k)/(N ε), χ_X/site=Σ sin²k/(N ε³). Fidelity susceptibility convention |〈g(h)|g(h+δ)〉|=1−χ_F δ²/2+o(δ²) is ∑_{k>0}(θ'_k)^2/4=∑_{k>0} sin²k/(4 ε⁴). Parity-even transverse field cannot couple to odd first even if gap tiny. No energy derivative across hidden crossing; unique ground for h>0 by positive PF.
+   
+For A_j=c†_j+c_j, B_j=c†_j−c_j, pair covariance 〈B_i A_j〉=G_{j−i}=Σ[cos((j−i−1)k)−h cos((j−i)k)]/(N ε). Same-type off-diagonal covariances vanish, A²=1,B²=−1. JW strings cancel between sites: physical Zi Zi+r = B_i A_i+1 B_i+1 A_i+2 ... B_i+r−1 A_i+r (standard rotation), Gaussian Wick gives determinant [G_{j−i+1}]_{i,j=0}^{r−1}. Formula sign fixed at h0 where G1=1 and rest0 for relevant r; G0=−mX; derivative identity C1=average(1−h cos k)/ε. Periodic translation and reflection gives C_(N−r)=C_r. Unique even ground 〈Z〉=0; uniform fluctuation W=〈(Σ Zi/N)^2〉=(1+2Σ_{r=1}^{N/2−1} C_r+C_(N/2))/N. 
+   
+## Directed arithmetic and controls
+Use Machin arctan rational bounds and alternating cosine through 100 terms at 60-digit integer fixed scale, exact signed interval multiply/divide and square root. Reduce cos args mod2π; sin²=1−cos², no sin sign needed. All ε>0; all Toeplitz determinant pivots strictly nonzero under signed interval elimination, recorded complete. Widths ≤2 ticks at 1e−18 (prereg1e−6 pass). All source/gap identities inherited. 
+Independent literal physical Z-basis P8 all256 words: 1000 shifted power steps, integer1e14, exact symmetrize with global flip, H2=2H literal diagonal ±2 bond and −h2 bit flip; exact norm/H/H² retained. Residual angle using prior even next lower (q exactly even), norm errors ≤2.39836e−13/4.5122e−14, all ZZ r0..4 and Mx exact interval contain JW results. Free h0 even cat gives all ZZ=1, Mx=0; product h∞ gives off-site ZZ=0, Mx=1, W=1/N. Post-result exact duality check h↔1/h in AP momentum sums: E(h)=h E(1/h), mX(h)=C1(1/h), χ_X(h)=h^-3χ_X(1/h), χ_F(h)=h^-4χ_F(1/h). Literal P8 fields match. At h1, θ'^2=cot²(k/2)/4, sum over all k cot²=N(N−1) (log derivative of product sin identity yields sum csc²=N²); half positive k, factor1/16 -> χ_F=N(N−1)/32. Exact N10 2.8125 and N32 31 match directed sums. 
+   
+## Exact finite correlations and transverse response
+Table representative numeric displays; exact every r in rows:
+N8 h.5: C4 .929583527667971617+, W .939548356922053453+, mX .260061913291873701+, χ_X/site .574477451949310796+, χ_F .715711062998682796+.
+N8 h2: C4 .036072277061326407+, W .232265470036739545+, mX .933604322746597887+, χ_X/site .071809681493663849+, χ_F .044731941437417674+.
+N10 h1: C5 .482400042724945365+, W .585310258401981405+, mX .639245322149966154+, χ_X/site .894792080113055618+, χ_F=2.8125.
+N32 h.5: C16 .930604859035004515+, W .933028359718948080+, mX .258657904651946330+, χ_X/site .555866200416597598+, χ_F 2.666666723166902832+.
+N32 h1: C16 .361008795554816436+, W .440794853462634866+, mX .636875507721753550+, χ_X/site1.266022961381212112+, χ_F=31.
+All material prereg gates pass; N32 same-size fluctuation drop≥.492233506256313213, critical-field finite χ_F/site growth N32/N10 =31/32 ÷ (2.8125/10)=31/9>3.44 (exact finite formula, no scaling exponent). N32 h.5 even-field response<.556 despite tiny actual odd gap, as parity dictates. 
+   
+## Post-result analytic longitudinal response and odd first pole population
+Not an extra pre-screen gate; exact corollary from prior odd spectral ranks and new W,mX. A=Σ Zi/N maps even ground to odd only. First odd unique ground excitation weight p=|〈1|A|0〉|²; all odd others gap≥B from prior oddNext (not merely second global). Finite exact energy-weighted sum m1=1/2〈[A,[H,A]]〉=2h mX/N because ZZ commutes A and Pauli [Z,[−hX,Z]]=4hX. Thus m1≥g1L p+B(W−p) implies p≥(B W_L−m1_U)/(B−g1L). Divide by W_U for fraction. For physical perturb −fΣZi, response per site χ_Z=2NΣ weights/gap, lower 2N p_L/g1U and upper2N W_U/g1L. Independent Cauchy lower2N W_L²/m1_U (stronger only N8 h2; keep matched lower), no unsupported first eigenspace overlap. All odd spectrum included by exact prior finite rank.
+   
+N8 h.5 odd first fraction≥.986601256228959130, χ_Z/site [10187.436128953890469229,10325.788726331914235062]; N8 h2 fraction≥.992750750379764930, χ_Z/site [1.849083077513730973,1.855422548014509324] (Cauchy lower).
+N10 h1 fraction≥.950628807427331561, response [70.698948646639645363,74.370719774388963543].
+N32 h.5 fraction≥.995748552457824620, χ_Z/site [1450015367184.165940003190905853,1456206352100.708207764394604911] (prior odd gap≈4.10064239425e−11); even transverse response .5558662.
+N32 h1 fraction≥.894903847557026934, χ_Z/site [514.204352288922481042,574.591732611983519500].
+   
+Strong finite parity-sensitive response and fluctuation contrast; actual one-point longitudinal magnetization exactly zero in unique even ground, no spontaneous symmetry breaking assertion, no thermodynamic extrapolation, critical exponent, phase or TDL. No new ground energy, no spectral rank updates. Independent peer required. Hosted only no VM/ref/index changes.

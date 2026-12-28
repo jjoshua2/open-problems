@@ -1,0 +1,19 @@
+{
+  "status": "author freeze awaiting independent peer",
+  "priorUnique": "e9cb30bbb29a8a06121f8146a6a7ed260f24c21b",
+  "files": {
+    "checker": "d9ed579d1e72b367d310f204f1cd8de8d28b436d",
+    "rows": "c834378f82a6e2e4a221e3d2ee6d2f61d0b0e22f",
+    "numericalControl": "90e34237fd894f7892faf93a1dc35b710ef729fc",
+    "sources": "975e04c1536632da136f19f9aadb2610d966a92c",
+    "readme": "e647585e24fcd730d8a5f980db8155c5889be7f2"
+  },
+  "SC14": [
+    "104482391524744",
+    "130244612519055"
+  ],
+  "N18": [
+    "16023358659247",
+    "72636631497302"
+  ]
+}
