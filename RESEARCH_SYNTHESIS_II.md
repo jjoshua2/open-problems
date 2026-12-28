@@ -1424,3 +1424,8 @@ Actual N3 QDot ω=.28 and literal .444445 full ground angular/spin/count proofs 
 ## Open-shell heldout Hubbard P16 N8 U2: state constraints, Schur transfer nonwin (December 28)
 
 [Independent full physical spin/momentum audit](research/certified-Hubbard-P16-N8-U2-open-shell-spin-momentum/independent/README.md): nested pure S1 K0 Slater upper−18.125, M2 kinetic floor−18 excludes all S≥2 by≥.125t. Fixed E−18.075 free excludes9 M0/11 M1 sectors; all twelve nonempty M0/M1 low blocks fail both scalar and weighted Schur sufficient conditions despite exact full couplings, unlike prior P16 N10 closed-shell transfer. Ground singlet/triplet ordering unresolved; identified exact allowed joint candidates, no general failure theorem. Preserve nonwin, no retuning.
+
+
+## Mg Stuttgart literal negative d-channel radial transfer unlocks orbital union (December 28)
+
+[Independent scalar Mg STU orbital restriction](research/certified-Mg-STU-first-triplet-orbital-union/independent/README.md): same t7/6200 graded half-line proof, exact singular Hardy/Neumann terms and actual negative d Gaussian, l≥3 larger centrifugal no negative correction. Four fixed inertia gates pass including old right-constant at−.241. Full L≥2 bound−.699969 clears ^3P trial upper−.700103705541 by .000134705541 Ha; d−.245 physical nonwin, no tangent superiority. Together L1 even and L0 odd excluded; first distinct excitation and lowest triplet each have support {L0 even,L1 odd}. No precise L or spin identity, no new energy/gap, no refit. Useful model-specific physical discrimination even when matched older method suffices.
