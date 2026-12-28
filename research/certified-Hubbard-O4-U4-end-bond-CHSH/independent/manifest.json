@@ -1,0 +1,17 @@
+{
+  "status": "independent FULL PASS; unconditional corollary posthoc",
+  "author": "7dfffbb903cd83ad5049e271c435445a9b27dd70",
+  "prelock": "4422a59ac982823719ffee1c5fb397066d4e8ddb",
+  "groundMoments": "37ea104986c1288a0931a4e6594d1539e854e8c4",
+  "spectrum": "100c07fcc32650faf4c2c8c9c727f23c79794692",
+  "priorResponsePeer": "48602fb6409ec805ed6808b6a00465e6faafe077",
+  "priorSpectrumPeer": "25ef22f2c9f111bd9a009fb5c83262d38b2991b3",
+  "source": "0d713d3b25f9aafa592043e042b0e6a2fa8b64b5",
+  "authorRows": "09c284375fa49b11748e9832b48910b6f06bcdea",
+  "files": {
+    "code": "b0fd650ab91e6d1feaef09324da7693a8b895029",
+    "rows": "f24fcc15ba155325f21ea1e9f50127bd16f14e1f",
+    "note": "bb488e1a2ad6db336d830b2889b3b8554d6d1add",
+    "source": "58b6d3ce766c66ef1890c19026fb60fe60b1fe0b"
+  }
+}
