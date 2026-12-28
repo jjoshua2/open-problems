@@ -533,3 +533,11 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## P10 M2: physical signed cluster-product reuse converts a sector result into a new spin cap
 
 [Independent FULL PASS](research/certified-Hubbard-P10-U4-M2-ground-spin-cap/independent/README.md): odd species counts make periodic M2 physical graph stoquastic, complete positive-vector interval and exact weighted tree gap strengthen high-spin sector. Simple five-dimer trial misses exclusion; reuse two exact O4 cluster energies plus O2 and rigorous signed product with fixed cluster particle numbers, cross hopping zero, U−4.734717742114. Ground S≤1 now, not actual spin identity. Useful cross-size transfer of strong small-cluster energy and finite sector lower, not spontaneous order or global gap.
+
+## P14 N8: small-cluster variational upper and charge-residual transfer carve out high spin
+
+[Independent FULL PASS](research/certified-Hubbard-P14-N8-high-spin-four-U/independent/README.md): global signed positive witnesses use odd species counts and translation reduction without changing physical connectivity. Matched O7 product sufficient for three couplings, fails at U10. No-doublon charge trial plus fixed negative one-doublon residual rescues U10, exact .781566337545 t relative to charge-only state. All four ground S≤2; not actual spin identification. Negative controls retained.
+
+## Six-electron QDot weaker confinement: bounds transfer, uniqueness and accuracy do not
+
+[Independent FULL PASS](research/certified-QDot2D-N6-w4-w1-reserve-spin-angular/independent/README.md): heldout ω4/1 oscillator reserve and CI reproduce exact angular caps, S≤2 only at ω4. Unlike ω100, rank-one comparison not adequate for actual ground identity. Larger CI improves over smaller but nominal accuracy not reached; weaker synthetic radial coefficient independently clarified as valid monotone comparison, inferior to direct reserve. No general strong-confinement extrapolation.

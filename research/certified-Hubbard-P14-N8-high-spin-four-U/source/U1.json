@@ -1,0 +1,284 @@
+{
+  "model": "Hubbard",
+  "lattice": "chain",
+  "n_sites": 14,
+  "boundary": "P",
+  "params": {
+    "Nf": 4,
+    "U": 1
+  },
+  "instance_id": "Hubbard/chain_14_P_4_1",
+  "rows": [
+    {
+      "energy": -12.762822785869506,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 8,
+      "einf": 1.142857142857143,
+      "v_score": null,
+      "method": "ED",
+      "ansatz": null,
+      "method_detail": "",
+      "method_as_published": "Exact diagonalization",
+      "family": "other",
+      "bound_type": "exact",
+      "bound_type_reason": "exact diagonalization|ex",
+      "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/Hubbard/chain_14_P_4_1/ed_netket.sh)",
+      "source": "varbench@2024-10-22",
+      "provenance": "imported",
+      "baseline": true,
+      "verified": {
+        "checked_on": "2026-09-29",
+        "scope": "value",
+        "method": "QMBL ED cost run checks/cost/ed/results/Hubbard--chain_14_P_4_1.json (checks/cost/ed/run_ed.py: NetKet 3.22.4 operator, sparse CSR built in blocks, SciPy eigsh/ARPACK k=1 SA; commit 716e043); results file read locally, no rerun",
+        "location": "checks/cost/ed/results/Hubbard--chain_14_P_4_1.json: fields energy, stored_exact, relative_difference, reproduces_stored",
+        "reported_as": "energy -12.762822785869522 (stored_exact -12.762822785869506, relative_difference 1.25e-15, reproduces_stored true)",
+        "conversion": "none: the cost run works in the stored convention (Pauli totals for spin models, totals for fermions and impurity)",
+        "note": "|reproduced - stored| = 1.60e-14 (relative 1.25e-15); within 1e-9 relative. Sector N_up = N_dn = 4, dimension 1002001, 161 Lanczos steps (the file states no residual). The stored value is the source's own ED (varbench@2024-10-22), so two codes agree; a third code, E1's node Lanczos (qmbl-runs/qmbl-verify/out/E1-exact-recompute/results/Hubbard__chain_14_P_4_1.json), gives -12.762822785871055 (1.53e-12 from the cost run). Also read by VB2-varbench-code-hubbard#1 (scope value: VarBench Hubbard/chain_14_P_4_1.md row 'Exact diagonalization'; checks/hubbard-u-labels/ed_results.jsonl job {lattice: chain, L: 14, n: 4, U: 1}).",
+        "source_entry": "VB2-varbench-code-hubbard#1, VE-exact-recompute#6 (qmbl-verify 2026-09-29)",
+        "secondary_of": null
+      },
+      "artifacts": {
+        "code": "https://github.com/varbench/methods/blob/main/scripts/Hubbard/chain_14_P_4_1/ed_netket.sh",
+        "script": "scripts/Hubbard/chain_14_P_4_1/ed_netket.sh",
+        "read_from": {
+          "quote": "VarBench README.md: \"`Reference`: the literature reference and the code repository to reproduce the result.\" | Reference cell: [code](https://github.com/varbench/methods/blob/main/scripts/Hubbard/chain_14_P_4_1/ed_netket.sh)",
+          "location": "VarBench table vendor/varbench/Hubbard/chain_14_P_4_1.md, Reference column (VarBench 390a21e); README.md defines the column",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/code-links-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -12.76281,
+      "sigma": null,
+      "energy_variance": 0.000004643,
+      "dof": 8,
+      "einf": 1.142857142857143,
+      "v_score": 1.920901127895089e-7,
+      "method": "DMRG",
+      "ansatz": null,
+      "method_detail": "",
+      "method_as_published": "DMRG (MaxBondDim = 1550, Extrap Energy = -12.762823 +/- 2.e-6)",
+      "family": "tensor network",
+      "bound_type": "variational",
+      "bound_type_reason": "vmc|\\brbm\\b|\\brnn\\b|jast",
+      "reference": "[code](https://github.com/varbench/methods/blob/main/programs/dmrg_itensors_hubbard/chain_14_P_4_1.jl)",
+      "source": "varbench@2024-10-22",
+      "provenance": "imported",
+      "baseline": true,
+      "compute": {
+        "parameters": null,
+        "gpu_hours": null,
+        "device": null,
+        "n_devices": null,
+        "samples": null,
+        "wall_clock": null,
+        "cpu_core_hours": null,
+        "bond_dimension": 1550,
+        "iterations": 12,
+        "sweep_schedule": {
+          "code": "ITensors.jl 0.6.16",
+          "eigensolver_applications": 3,
+          "eigensolver_source": "ITensors.jl 0.6.16 dmrg(): eigsolve_krylovdim = 3, eigsolve_maxiter = 1 (defaults, not overridden)",
+          "maxdim": [
+            4,
+            8,
+            16,
+            32,
+            64,
+            128,
+            200,
+            300,
+            500,
+            700,
+            1000,
+            1550
+          ],
+          "start": "product state",
+          "cutoff": null,
+          "variance_after": [
+            12
+          ],
+          "lattice": {
+            "order": "chain",
+            "n_sites": 14,
+            "periodic": true,
+            "site_dimension": 4,
+            "operators_per_bond": 4
+          }
+        },
+        "reported_as": "method string: \"DMRG (MaxBondDim = 1550, Extrap Energy = -12.762823 +/- 2.e-6)\" || programs/dmrg_itensors_hubbard/chain_14_P_4_1.jl: \"dims = [4,8,16,32,64,128,200,300,500,700,1000,1550]\" || \"sweeps = Sweeps(length(dims)); setmaxdim!(sweeps,dims...); E,ψ = dmrg(H,ψ,sweeps); var = inner(H,ψ,H,ψ) - E^2\" || README: \"Requires Julia 1.10.4 and ITensors 0.6.16\"",
+        "source": "run script, VarBench methods repository at ed31bb0: https://github.com/varbench/methods/blob/ed31bb0f7949cce5be9274bfa67a2d5e7d4383cc/programs/dmrg_itensors_hubbard/chain_14_P_4_1.jl (compute pass 2026-09-23)",
+        "scope": "row",
+        "confidence": "medium",
+        "note": "Sweep schedule, eigensolver setting and lattice order read from the run script; 12 sweeps, maximum bond dimension 1550. No time is recorded anywhere in the repository."
+      },
+      "verified": {
+        "checked_on": "2026-09-29",
+        "scope": "config",
+        "method": "run script read in full: programs/dmrg_itensors_hubbard/chain_14_P_4_1.jl (varbench/methods@ed31bb0); same physics in MaxSilvester/Hubbard-and-Heisenberg-codes@b5c28f3 hubbard_chain_14_P_4_1.jl; VarBench history (git clone of github.com/varbench/varbench, partial, read with git log --follow; old names normalised); energy compared with the QMBL full-space recompute",
+        "location": "let block: 'N = 14', 'periodic = true', 'U = 1', spins = [Emp,Emp,Up,Dn,Up,Dn,Emp,Emp,Up,Dn,Up,Dn,Emp,Emp] (4 up, 4 down, conserve_qns=true), 'dims = [4,...,1000,1550]' (12 sweeps), 'E,ψ = dmrg(H,ψ,sweeps)', 'var = inner(H,ψ,H,ψ) - E^2'",
+        "reported_as": "-12.76281 | | 4.643e-6 | DMRG(MaxBondDim = 1550, Extrap Energy = -12.762823 +/- 2.e-6) (VarBench upload c3fe8ad/de21ea7/8712df3 (Silvester, 2022-09-09; the extrapolation text was edited from -12.7628238567016 +/- 2.3e-6 to -12.762823 +/- 2.e-6, the energy never changed))",
+        "conversion": "none (total energy). E - E0(U = 1) = 1.3e-5 (E0 = -12.762822785869497); variance 0.000004643 is Var(H) of the final MPS",
+        "note": "H = -t sum (Cdag C + h.c.) + U Nupdn with t = 1 on a 14-site ring with the [1,N] bond (ITensors OpSum, automatic fermion signs, so fermionic PBC), N_up = N_dn = 4: the instance. The energy is the reached variational energy after the last sweep at maxdim 1550 ('~1500' in the string), above the exact energy by 1.3e-5, consistent with its variance: Temple check (E - E0 <= Var/(E1 - E), E1 = -12.709836203145427 the next level, eigsh lowest): E - E0 = 1.3e-5 vs bound 8.8e-5, consistent. bound_type variational is right; the extrapolated value in the method string is a separate row (answers the M8/M6 flags; the tiny V-score is genuine 1D convergence). No output log exists in either repository, so the number itself is not located independently (scope config).",
+        "source_entry": "VB2-varbench-code-hubbard#9 (qmbl-verify 2026-09-29)",
+        "secondary_of": null
+      },
+      "artifacts": {
+        "code": "https://github.com/varbench/methods/blob/main/programs/dmrg_itensors_hubbard/chain_14_P_4_1.jl",
+        "script": "programs/dmrg_itensors_hubbard/chain_14_P_4_1.jl",
+        "read_from": {
+          "quote": "VarBench README.md: \"`Reference`: the literature reference and the code repository to reproduce the result.\" | Reference cell: [code](https://github.com/varbench/methods/blob/main/programs/dmrg_itensors_hubbard/chain_14_P_4_1.jl)",
+          "location": "VarBench table vendor/varbench/Hubbard/chain_14_P_4_1.md, Reference column (VarBench 390a21e); README.md defines the column",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/code-links-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -12.762823,
+      "sigma": 0.000002,
+      "energy_variance": null,
+      "dof": 8,
+      "einf": 1.142857142857143,
+      "v_score": null,
+      "method": "DMRG",
+      "ansatz": null,
+      "method_detail": "extrapolated: truncation error → 0",
+      "method_as_published": "DMRG (MaxBondDim = 1550, Extrap Energy = -12.762823 +/- 2.e-6)",
+      "family": "tensor network",
+      "bound_type": "extrapolated",
+      "bound_type_reason": "the truncation-error extrapolation printed inside the method string of the DMRG row at the stated bond dimension; carried as its own row (2026-09-17)",
+      "reference": "[code](https://github.com/varbench/methods/blob/main/programs/dmrg_itensors_hubbard/chain_14_P_4_1.jl)",
+      "source": "varbench@2024-10-22",
+      "provenance": "imported",
+      "baseline": true,
+      "compute": {
+        "parameters": null,
+        "gpu_hours": null,
+        "device": null,
+        "n_devices": null,
+        "samples": null,
+        "wall_clock": null,
+        "cpu_core_hours": null,
+        "bond_dimension": null,
+        "iterations": 12,
+        "sweep_schedule": {
+          "code": "ITensors.jl 0.6.16",
+          "eigensolver_applications": 3,
+          "eigensolver_source": "ITensors.jl 0.6.16 dmrg(): eigsolve_krylovdim = 3, eigsolve_maxiter = 1 (defaults, not overridden)",
+          "maxdim": [
+            4,
+            8,
+            16,
+            32,
+            64,
+            128,
+            200,
+            300,
+            500,
+            700,
+            1000,
+            1550
+          ],
+          "start": "product state",
+          "cutoff": null,
+          "variance_after": [
+            12
+          ],
+          "lattice": {
+            "order": "chain",
+            "n_sites": 14,
+            "periodic": true,
+            "site_dimension": 4,
+            "operators_per_bond": 4
+          }
+        },
+        "reported_as": "method string: \"DMRG (MaxBondDim = 1550, Extrap Energy = -12.762823 +/- 2.e-6)\" || programs/dmrg_itensors_hubbard/chain_14_P_4_1.jl: \"dims = [4,8,16,32,64,128,200,300,500,700,1000,1550]\" || \"sweeps = Sweeps(length(dims)); setmaxdim!(sweeps,dims...); E,ψ = dmrg(H,ψ,sweeps); var = inner(H,ψ,H,ψ) - E^2\" || README: \"Requires Julia 1.10.4 and ITensors 0.6.16\"",
+        "source": "run script, VarBench methods repository at ed31bb0: https://github.com/varbench/methods/blob/ed31bb0f7949cce5be9274bfa67a2d5e7d4383cc/programs/dmrg_itensors_hubbard/chain_14_P_4_1.jl (compute pass 2026-09-23)",
+        "scope": "row",
+        "confidence": "medium",
+        "note": "Sweep schedule, eigensolver setting and lattice order read from the run script; 12 sweeps, maximum bond dimension 1550. No time is recorded anywhere in the repository."
+      },
+      "verified": {
+        "checked_on": "2026-09-29",
+        "scope": "config",
+        "method": "VarBench method string (Silvester upload, 2022-09-09) + run script programs/dmrg_itensors_hubbard/chain_14_P_4_1.jl (varbench/methods@ed31bb0) read in full + QMBL full-space recompute",
+        "location": "VarBench Hubbard/chain_14_P_4_1.md, Method column of the DMRG row",
+        "reported_as": "Extrap Energy = -12.762823 +/- 2.e-6 (first uploaded as -12.7628238567016 +/- 2.3e-6, commit c3fe8ad, rounded the same day)",
+        "conversion": "none (total). (E_extrap - E0)/sigma = -0.11 with E0 = -12.762822785869497",
+        "note": "Transcribed correctly from the uploader's method string; bound_type extrapolated is right. Answer to the M6 flag: the sigma is the uploader's +/- on the extrapolation, not a statistical error; neither run script contains extrapolation code (they print E and var after the last sweep), and neither the extrapolation variable nor the meaning of +/- is stated anywhere (the VarBench paper, arXiv:2302.04919v2 S3.B.1, says only 'protocols for extrapolating the truncation error to zero can give greatly improved energy estimates and approximate errors on those estimates' and that VarBench itself 'forgo[es] extrapolations'). method_detail 'truncation error -> 0' is therefore an inference. Against the exact energy the value is within its +/-.",
+        "source_entry": "VB2-varbench-code-hubbard#17 (qmbl-verify 2026-09-29)",
+        "secondary_of": null
+      },
+      "artifacts": {
+        "code": "https://github.com/varbench/methods/blob/main/programs/dmrg_itensors_hubbard/chain_14_P_4_1.jl",
+        "script": "programs/dmrg_itensors_hubbard/chain_14_P_4_1.jl",
+        "read_from": {
+          "quote": "VarBench README.md: \"`Reference`: the literature reference and the code repository to reproduce the result.\" | Reference cell: [code](https://github.com/varbench/methods/blob/main/programs/dmrg_itensors_hubbard/chain_14_P_4_1.jl)",
+          "location": "VarBench table vendor/varbench/Hubbard/chain_14_P_4_1.md, Reference column (VarBench 390a21e); README.md defines the column",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/code-links-2026-10-22.json"
+        }
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "checked_on": "2026-09-15",
+      "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+      "screened": [
+        "arXiv:2502.17144"
+      ],
+      "found": 0,
+      "note": "Only papers whose tables matched the instance by size were read; not a citation screen."
+    },
+    {
+      "checked_on": "2026-11-26",
+      "method": "citation screen of the seed papers of the arXiv:2302.04919 benchmark instances, restricted to citing works dated 2024 or later whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened_count": 61,
+      "found": 0,
+      "note": "116 citing works, 116 on arXiv, 115 fetched; 61 read in full, 54 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+    },
+    {
+      "checked_on": "2026-11-29",
+      "method": "citation screen of the seed papers of the multi-2302_04919 instances, restricted to citing works dated before 2024 whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened": [
+        "arXiv:2303.06672",
+        "arXiv:2303.14108",
+        "arXiv:2210.05871",
+        "arXiv:2306.16877",
+        "arXiv:2308.07669"
+      ],
+      "found": 0,
+      "note": "10 citing works, 10 on arXiv, 10 fetched; 5 read in full, 5 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+    }
+  ],
+  "qmbl_ed_cost": {
+    "core_hours": 0.01818,
+    "wall_clock": "00:01:05",
+    "cores": 1,
+    "cpu": "AMD EPYC 7H12 64-Core Processor",
+    "energy": -12.762822785869522,
+    "reproduces": {
+      "energy": -12.762822785869506,
+      "method": "Exact diagonalization",
+      "relative_difference": 1.25e-15
+    },
+    "sector": {
+      "conserved": "N_up = N_dn = 4",
+      "dimension": 1002001,
+      "nonzeros": 13124111,
+      "lattice_symmetries": "none"
+    },
+    "lanczos_steps": 161,
+    "peak_memory_gb": 2.47,
+    "code": "NetKet 3.22.4 (sparse matrix) and SciPy 1.18.1 eigsh (ARPACK Lanczos)",
+    "note": "Measured by QMBL, not reported: wall-clock from process start to the eigenvalue on 1 core (imports 8 s, Hamiltonian 0 s, sparse matrix 47 s, Lanczos 10 s); core_hours = wall-clock x cores. Process CPU time 93 % of wall-clock x cores, core clock 2.71 GHz on average, node load 1359.9 of 128 CPUs.",
+    "script": "checks/cost/ed/run_ed.py",
+    "results_file": "checks/cost/ed/results/Hubbard--chain_14_P_4_1.json",
+    "commit": "716e043",
+    "measured_on": "2026-09-24"
+  }
+}

@@ -1537,3 +1537,23 @@ Actual Hubbard/chain_10_P_5_4, explicit physical product O4+O4+O2 at fixed clust
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Hubbard/chain_10_P_5_4 | −4.734717742114 t | −4.734717742114 | Exact O4+O4+O2 cluster product |
+
+## P14 N8 Hubbard four-U trial upper comparison (December 27)
+
+Exact signed O7+O7 products and separate fixed charge residual q1=10q0−P_D1 Hq0 for U10 with 44,814 words. Useful spin-sector exclusion, no nominal ED record. [Independent FULL PASS](research/certified-Hubbard-P14-N8-high-spin-four-U/independent/README.md).
+
+| Coupling U/t | Physical total upper | Method |
+|---|---:|---|
+| 1 | −11.981328383718 t | O7+O7 fixed particle cluster product |
+| 2.7825594 | −10.763961961773 t | O7+O7 fixed particle cluster product |
+| 4.64158882 | −10.039161754527 t | O7+O7 fixed particle cluster product |
+| 10 | −9.544138872615 t | No-doublon charge trial + fixed one-doublon residual |
+
+## Actual QDot2D N6 ω4 and 1 exact CI upper (December 27)
+
+Matched proposed promotion rank610 vs118 gains .228771552581/.125046993160 Ha; equal rank confinement scaling .046228518550 at ω1, below .1. Both primary nominal accuracy targets nonwins, no new lower. [Independent FULL PASS](research/certified-QDot2D-N6-w4-w1-reserve-spin-angular/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| QDot2D/harmonic_6_O_3_3_w4 | 62.430223142768 Ha | 62.430223142768 | Exact harmonic CI |
+| QDot2D/harmonic_6_O_3_3_w1 | 20.505417453253 Ha | 20.505417453253 | Exact scaled harmonic CI |
