@@ -91,12 +91,13 @@ def fit():
         assert not any(x['same']['w'][597:]+x['short']['w'][:597]+x['short']['w'][1194:]+x['joint']['w'][1194:])
 
 
-def tally(reps):
+def tally(reps,seen=None):
     tag=''.join(map(str,reps))
     d=read(D/f'direct{tag}.json')
     for f,h in d['files'].items():
         assert digest(f)==h,f
-    seen=set()
+    if seen is None:
+        seen=set()
     def add(item):
         assert item not in seen,item
         seen.add(item)

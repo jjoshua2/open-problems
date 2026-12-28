@@ -30,8 +30,13 @@ class Wave(State):
             assert variant=='ritz'
             self.W,self.h=W,h
             model=DIR/'ritzFit.json'
-            assert read(model)['script']==sha(Path('range12/ritz.py'))
-            self.cmix=np.array(read(model)['jobs'][p]['full']['c'])
+            from ritz import bounds
+            chosen=read(model)
+            assert chosen['script']==sha(Path('range12/ritz.py'))
+            for z in chosen['jobs'][p]['rows']:
+                assert z['source']==sha(DIR/('contrast'+z['key']+'.json'))
+            self.cmix=np.array(chosen['jobs'][p]['full']['c'])
+            assert bounds(self.cmix)[0]>.25-1.e-10
             self.models.append(sha(model))
 
     def logratio(self,x):
@@ -148,6 +153,7 @@ def run(n,p,t,i,variant,smoke):
 
 
 def summarize(n,variant,reps):
+    assert len(reps)==len(set(reps)) and all(0<=i<=9 for i in reps)
     guard([0,1])
     jobs={}
     ids=[]
@@ -160,8 +166,14 @@ def summarize(n,variant,reps):
         ids.extend(d['motion']['chainIDs']+[c['seed']]+([c['shift']] if p=='C' else []))
         jobs[i,p,t]=d
     assert len(set(ids))==len(ids)
-    for orig in Path('flex24/data').glob('newInner7[0-9]*.json'):
-        j=read(orig)
+    from ledger import tally
+    old=set()
+    tally([0,1],old)
+    assert not old.intersection(ids)
+    for ext in DIR.glob(f'{variant}*r?1?.json'):
+        j=read(ext)
+        if j['cfg']['n']==n and j['cfg']['rep'] in reps:
+            continue
         assert not set(ids).intersection(j['motion']['chainIDs']+[j['cfg']['seed'],j['cfg']['shift']])
     panels={}
     both=[0,1]

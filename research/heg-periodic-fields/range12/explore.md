@@ -1,0 +1,13 @@
+# Extra transfer tests
+
+We saw the first set at 32 before designing these tests. On 128/31 Mixed's uncapped SD is .10745 on G and .06247 on C, so the .08 limit shrinks only G (factor .74457). The bounded linear-combination fit reached its positivity boundary in both phases. A cheap control uses the four capped logs V directly.
+
+* Check the direction before SD shrinkage. Divide both raw coefficients and offset by Mixed's **actual rate** before applying the cap. The C rate is one, so this exactly reproduces Mixed there.
+* Fit a scale on Mixed alone, then allow all four components. Minimize the equal mean of separate job ratios (each twist and dynamics). Impose $\|c\|_1\le2$, so $\exp(c^T V)$ stays between $\exp(-.9)$ and $\exp(.9)$ everywhere. With $P=c^TMc$, $M_{ij}=K\nabla V_i\cdot\nabla V_j$, use energy $A=E_W+P$ and weight $w_c=w_W\exp(2c^TV)$. The derivative of each ratio is $2\langle Mc+(A-\langle A\rangle_c)V\rangle_c$. Use the signed weights. Check by finite differences and start at Mixed and zero. The two nonlinear multiplier families have different bounds.
+* Fit only on panels 3–5 at 128/31, report leave-one-dynamics-out performance there. Freeze the coefficients before the second set of comparisons at 32 and transfer unchanged to both sizes. Report all comparisons, including those with Ritz and the unshrunk control. These are exploratory paired estimates.
+
+## Does this change order beyond the local cutoffs?
+
+Use one midpoint observation per 16 successive retained samples in each repeat at both 32 cells. No fit. Measure the signed expectation in Wide, Short and Mixed on the same frames. For an observable O, moving from Short to Wide changes its mean by $\operatorname{cov}_w(O,e^{-2U})/\langle e^{-2U}\rangle_w$. Use the exact squared ratio for Mixed too. Keep all common chain deletions.
+
+Write the normalized Bragg power of the first reciprocal star as the self part $1/N$ plus the sum over unordered pairs of $2\overline{\cos(G\cdot r_{ij})}/N^2$. Split this sum at 1.44, 2 and 3.4 ideal spacings, using centered fractional representatives. Check against the stored Fourier power. The last bin is the remainder of the torus. Compare the first star with a rotated star at 30° in annuli .75–1.25 and 2.1–3.4 spacings. These fit inside both centered cells. Form the difference of the star means and divide by the total signed pair count in the annulus. Rotation preserves the isotropic pair contribution. The rotated star is only used inside a full disk, since it does not belong to the reciprocal mesh. Include minimum, fixed quarter-star and nearby off-star responses. A change in alignment along a fixed axis is not a measurement of spontaneous symmetry breaking.
