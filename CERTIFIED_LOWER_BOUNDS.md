@@ -8512,3 +8512,11 @@ Exact scalar one-active ccECP full radial L−.186207 U−.186205915030, width1.
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Atom/Na_q0_s1_none_ccecp | -186207/1000000 Ha | -186207/1000000 | ATOM-NA-CCECP-RADIAL-SPECTRAL | ready; independently exact full scalar ECP lower |
+
+## Actual spinful P4 Holstein M10 full ground Temple interval (December 27)
+
+Actual Holstein/chain_4_P_e4_w4_g2, P4 fixed2+2, g2 ω4 t1 U0 unshifted density. Prior full unique S0 K0, frozen warm100 M10 chart and full M11 leakage, exact H² Temple with prior K0 codim1 pole (weaker −10.150), L−10.291999438226, gain .001286581503. U−10.291988626865 width .000010811361 total; nominal rounded DMRG−10.292 within printed rounding but lower nominal, not official record. [Independent FULL PASS](research/certified-Holstein-P4-spinful-M10-Temple-spatial/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_4_P_e4_w4_g2 | -5145999719113/500000000000 t | -5145999719113/500000000000 | HOLSTEIN-P4-SPINFUL-M10-TEMPLE | ready; independently exact full oscillator ground lower |

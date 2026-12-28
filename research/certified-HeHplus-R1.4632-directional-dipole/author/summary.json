@@ -1,0 +1,20 @@
+{
+  "transverse": {
+    "lower": "3134753773",
+    "upper": "2427670340146",
+    "lambda": "4/1",
+    "globalGainPpm": "463856"
+  },
+  "longitudinal": {
+    "lower": "782764896",
+    "upper": "4172272298083",
+    "k": 3,
+    "globalGainPpm": "78566"
+  },
+  "globalUpper": "4528023037491",
+  "kappa": [
+    "8550335653788216118",
+    "11599518000000000000"
+  ],
+  "materialLowerBoth": false
+}

@@ -905,3 +905,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Source-pinned support scaling theorem across all existing simultaneous singlets
 
 [Independent census PASS](research/certified-Hubbard-SO4-site-Fock-scalability-census/independent/README.md): one parity-MUB symmetry theorem transfers to all61 previously certified half-filled square Hubbard cases under actual signed geometry; seven sizes, site-basis support floor grows exponentially, reaches2.8924e38 at256. This is representation-specific, not an obstruction to compact neural/orbital/tensor models, and not61 new energy or state results. Prior calibration lower ratios reported, not actual ratios.
+
+## Full-oscillator warm trial improves energy fidelity and enables local spatial observables
+
+[Spinful P4 independent PASS](research/certified-Holstein-P4-spinful-M10-Temple-spatial/independent/README.md): M10 integer trial exact M11 leakage and prior K0 second pole give narrow Temple energy, strong enough for joint local site oscillator+electron entropy after exact Fourier and local Weyl. Adjacent precision and joint histogram magnitude fail, centered purity refinement helps one cut. No nominal record, no physical phase. [HeH+ independent PASS](research/certified-HeHplus-R1.4632-directional-dipole/independent/README.md): direction-specific symmetry poles and exact exterior decay tighten molecular response upper even when lower material gates fail, no directional ordering.

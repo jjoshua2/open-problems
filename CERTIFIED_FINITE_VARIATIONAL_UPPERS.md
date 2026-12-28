@@ -1694,3 +1694,11 @@ U−.186205915030 Ha; prior nominal rounded −.18618, no σ/official record. [I
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Na_q0_s1_none_ccecp | −.186205915030 Ha | −.186205915030 | Exact scalar radial trial |
+
+## Actual spinful P4 Holstein M10 full oscillator warm trial (December 27)
+
+U−10.291988626865 t total improves earlier −10.291705981569 by .000282645296; full residual and Temple bracket complement, no nominal record. [Independent FULL PASS](research/certified-Holstein-P4-spinful-M10-Temple-spatial/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_4_P_e4_w4_g2 | −10.291988626865 t | −10.291988626865 | Exact M10 full physical factorial Ritz |
