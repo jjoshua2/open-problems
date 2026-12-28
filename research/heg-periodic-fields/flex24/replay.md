@@ -115,6 +115,7 @@ The sampling used one numerical process at a time, four physical cores, nice +19
 | Shorter-range fit on Wide | 2 min on three cores | 398 MiB |
 | Shorter-range scores on 36 Wide jobs | 14 min 19 s on three cores | 218 MiB |
 | Two ranges on 64/32 R0 and R1 | 13 min 13 s on one core | 272 MiB |
+| Two ranges on 128/32 R0 and R1 | 9 min 18 s on three to four cores | 369 MiB |
 | Eight combined sampler smoke tests | 104 s on one core | 90 MiB |
 
 Allow roughly 1–2 h for the **proposed** direct plus guided pair at 64 and 2–4 h at 128 per repetition on these four physical cores, with at least 1 GiB RAM and 2 GiB free disk per pair for paths. This extrapolates from the previous one-range, 128-electron jobs (about 470–502 s sampling plus 116–226 s for scoring each) and the second round of derivatives. Actual production cost for the new evaluator is unmeasured. Check a first job before scheduling further repeats. Production seeds are 70,000,000 + 1,000 × rep + 100 × [128] + 10 × [crystal] + 2 × [twist 11] + [guided]. The shift seed adds 200,000. Smoke seeds add 1,000,000.

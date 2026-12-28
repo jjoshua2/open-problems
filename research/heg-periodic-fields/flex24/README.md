@@ -33,8 +33,17 @@ Wide adds 597 real, rotation-invariant local products of charge moments up to fo
 
 ## Kinetic balance
 
-At $r_s=31$ the longer [disjoint Mobile and guide tests](../motion/data/tail_summary.md) used 393,216 retained observations **per trial and sampler**. For Refit64, Refit128 and Flex128, the two-law [normalization bridge](kinetic.md) gives $B=T-K|\nabla_X\log|\Psi||^2$ of +.88 ± 1.72, +.04 ± 1.43 and −.97 ± 1.34 µHa/e. Zero was never imposed. The pooled high-gradient contrasts are below two errors, with warnings at Refit64 twist 11 and Flex128 twist 10. For Wide, the guide uses a different gradient from the physical trial. [Accounting for that distinction](fresh-diagnostics.md) gives +1.09 ± 1.70 at 31 and +1.67 ± 1.52 at 32. The raw direct estimator has a severe nodal tail. These checks do not prove equilibration.
+At $r_s=31$ the longer [disjoint Mobile and guide tests](../motion/data/tail_summary.md) used 393,216 retained observations **per trial and sampler**. Set $K=500000/(N r_s^2)$ in µHa/e. For Refit64, Refit128 and Flex128, the two-law [normalization bridge](kinetic.md) gives $B=T-K|\nabla_X\log|\Psi||^2$ of +.88 ± 1.72, +.04 ± 1.43 and −.97 ± 1.34 µHa/e. Zero was never imposed. The pooled high-gradient contrasts are below two errors, with warnings at Refit64 twist 11 and Flex128 twist 10.
+
+For Wide, the guide uses a different gradient from the physical trial. [Accounting for that distinction](fresh-diagnostics.md) gives +1.09 ± 1.70 at 31 and +1.67 ± 1.52 at 32. The raw direct estimator has a severe nodal tail. The MALA match to the guided tail rate at 32 fails at twist 10, with only four distinct high-gradient runs. These checks do not prove equilibration.
 
 ## Evidence boundary
 
 [Independent reduction](finalcheck.py) checks all chain ratios and source identities for the 48 Wide jobs. [Signed endpoint stencils](at32-results.md) probe the largest raw crystal observations. [Archive verification](verify.sh) needs no simulation paths. The errors here are conditional Monte Carlo errors. They exclude optimization, sampling bias and finite-size uncertainty. There is no research-stable or QMBL score for these custom studies. No entry branch changed.
+
+## Next experiments, in order
+
+1. [Run the two-range sampler](replay.md#next-independent-run) twice per size at 32. Keep the two phases, both twists and direct and guided results separate. Compare their local gaps with the independent parent-law estimates in [the second fit](inner-results.md). Keep the ordinary local energies primary. If kinetic or common-law checks fail, add guided paths before deciding the ordering.
+2. Fit the same second step at s = 1 with exactly the same number of parameters and force and metric budgets. Compare both corrections on new independent draws. This isolates shortening the range from adding a second round of optimization.
+3. For the fluid add an independent gradient guide on the full two-range state. Compare the preselected tail probabilities with the parent guide and direct HMC. Keep the twist 10 test separate. Report distinct visits, time spent above threshold and the longest hold. At fixed wall time compare a Gaussian interleaving step to smaller Langevin steps.
+4. Before a melting extrapolation, repeat on more sizes with multiple twists, independent determinant changes and matching spin sectors. Retain charge at fixed wavevector and the disjoint orientational statistics. A 3D carry needs spherical harmonics and volume-scaled centering. No 3D transfer of these coefficients has been tested.
