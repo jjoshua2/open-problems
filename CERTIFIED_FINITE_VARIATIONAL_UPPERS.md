@@ -2170,3 +2170,14 @@ Actual Hubbard/chain_14_P_4_1 periodic14 fixed N8, t=U=1, catalog M0 4+4, no par
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Hubbard/chain_14_P_4_1 | −12.630281579225 t | −12.630281579225 | Exact Fourier Slater spin-triplet M0-lowered variational upper |
+
+
+## Actual QDot N4 ω=.28 deterministic rank140 restricted lowest eigenvalue (December 28)
+
+Actual QDot2D/harmonic_4_O_3_1_w0.28 (Nup3,Ndn1, total effective Ha), fixed 140-dimensional full-continuum antisymmetric L0 Gaussian polynomial subspace. Exact **restricted lowest eigenvalue [3.714488555990679,3.714488556990680]**, witness [3.714488556990679,3.714488556990680]. Eight-decimal deterministic value3.71448856, sigma null. Full 9870 triangular rows/43161 primitives and 280 positive exact interval Gram/shifted pivots; independent alternate exact rational five-node Coulomb Beta quadrature, reverse Wick, direct Schur elimination and full author standalone replay. Corrected original published N4 nominal ground L0 S1 supports angular match; no independent full L ground or exact total spin. Best listed VMC3.7194±.0001, strict feasible upper .004911443009320 below its center; projected FN-DMC3.7145±.0001 separate. Public fixed packet with explicit Apache-2.0 license and self-contained CommonJS no reference-energy input; `node verify.js basis.json` derives both endpoints and rounded value. Actual deterministic finite-subspace result matches §8.3 mathematical requirement, maintainer §8.4 review still pending, no global lower, true ground equality or accepted record. [Reproduction and independent audit](research/qmbl-QDot2D-N4-w028-deterministic-rank140/README.md).
+
+This qualifies the existing feasible upper, not a new state or material improvement to that upper.
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| QDot2D/harmonic_4_O_3_1_w0.28 | 3.714488556990680 effective Ha | 3.714488556990680 | Exact restricted minimum enclosure and feasible wavefunction upper |

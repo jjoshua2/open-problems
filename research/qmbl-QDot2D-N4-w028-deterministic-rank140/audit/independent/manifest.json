@@ -1,0 +1,12 @@
+{
+  "author": "ae5c8015f7f58dfc447c3d00c7ccf4b9a6e8b207",
+  "source": "d48f26710805c00d7bc0c21ed1c2e00cc5f6b262",
+  "rule": "205e4f47964f390648b219da118705504f92b896",
+  "files": {
+    "README.md": "c74885b38c0db2e566e0f6f3c513a580db6e94e3",
+    "alternate.js": "71a6996434ff13837be623ddc718b0e0e8f5f40d",
+    "alternate-receipt.json": "2caa83186053765d6ffedd9033a1754093d16693",
+    "checks.json": "78516408d1f89c1ddda1ad158155836aef6ab979"
+  },
+  "scope": "Independent full exact restricted finite variational eigenvalue PASS; public commit/license and maintainer review pending"
+}

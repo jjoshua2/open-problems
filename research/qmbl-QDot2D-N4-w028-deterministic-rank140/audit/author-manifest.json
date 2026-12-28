@@ -1,0 +1,34 @@
+{
+  "status": "AUTHOR restricted-minimum proof; independent peer and submission pending",
+  "priorAuthor": "e4e68e9066e27f545a559007b30e8108bafdaf63",
+  "priorPeerKernel": "afb8fb59f53d569ab1f0a973382a721c4c8a4303",
+  "priorPeerReceipt": "01fd0373a487fc4bcd0602831b145dc76baddc69",
+  "rule": "205e4f47964f390648b219da118705504f92b896",
+  "files": [
+    {
+      "name": "verify.js",
+      "sha": "f0a456d0aa1498bea2f0d0f412347eadc47e1ee7",
+      "chars": 8331
+    },
+    {
+      "name": "basis.json",
+      "sha": "7a590346e8398a04196a3c949a841fb04ebbcf62",
+      "chars": 23375
+    },
+    {
+      "name": "receipt.json",
+      "sha": "64db287a1171936ed0805bf929bd35656e359b18",
+      "chars": 81651
+    },
+    {
+      "name": "official-source.json",
+      "sha": "d48f26710805c00d7bc0c21ed1c2e00cc5f6b262",
+      "chars": 25409
+    },
+    {
+      "name": "README.md",
+      "sha": "75e72fa647347c0c3e718e550ca951fe43e5cb4d",
+      "chars": 6661
+    }
+  ]
+}

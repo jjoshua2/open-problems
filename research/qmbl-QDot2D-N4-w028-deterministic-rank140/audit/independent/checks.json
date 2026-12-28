@@ -1,0 +1,201 @@
+{
+  "authorByteIdentical": true,
+  "priorBasisQ": true,
+  "source": [
+    {
+      "ref": "main",
+      "sha": "d48f26710805c00d7bc0c21ed1c2e00cc5f6b262",
+      "params": {
+        "omega": 0.28,
+        "N_up": 3,
+        "N_dn": 1
+      },
+      "rows": [
+        [
+          3.7194,
+          0.0001,
+          "VMC",
+          "variational"
+        ],
+        [
+          3.7145,
+          0.0001,
+          "FN-DMC",
+          "projected"
+        ],
+        [
+          3.72652,
+          null,
+          "CCSD",
+          "projected"
+        ],
+        [
+          3.72439,
+          null,
+          "CCSD",
+          "projected"
+        ],
+        [
+          3.7221,
+          null,
+          "CCSD",
+          "projected"
+        ],
+        [
+          3.72207,
+          null,
+          "CCSD",
+          "projected"
+        ],
+        [
+          3.7214,
+          null,
+          "CCSD",
+          "projected"
+        ],
+        [
+          3.72089,
+          null,
+          "CCSD",
+          "projected"
+        ],
+        [
+          3.7205,
+          null,
+          "CCSD",
+          "projected"
+        ],
+        [
+          3.72018,
+          null,
+          "CCSD",
+          "projected"
+        ],
+        [
+          3.71991,
+          null,
+          "CCSD",
+          "projected"
+        ],
+        [
+          3.71969,
+          null,
+          "CCSD",
+          "projected"
+        ],
+        [
+          3.7195,
+          null,
+          "CCSD",
+          "projected"
+        ]
+      ]
+    },
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "d48f26710805c00d7bc0c21ed1c2e00cc5f6b262",
+      "params": {
+        "omega": 0.28,
+        "N_up": 3,
+        "N_dn": 1
+      },
+      "rows": [
+        [
+          3.7194,
+          0.0001,
+          "VMC",
+          "variational"
+        ],
+        [
+          3.7145,
+          0.0001,
+          "FN-DMC",
+          "projected"
+        ],
+        [
+          3.72652,
+          null,
+          "CCSD",
+          "projected"
+        ],
+        [
+          3.72439,
+          null,
+          "CCSD",
+          "projected"
+        ],
+        [
+          3.7221,
+          null,
+          "CCSD",
+          "projected"
+        ],
+        [
+          3.72207,
+          null,
+          "CCSD",
+          "projected"
+        ],
+        [
+          3.7214,
+          null,
+          "CCSD",
+          "projected"
+        ],
+        [
+          3.72089,
+          null,
+          "CCSD",
+          "projected"
+        ],
+        [
+          3.7205,
+          null,
+          "CCSD",
+          "projected"
+        ],
+        [
+          3.72018,
+          null,
+          "CCSD",
+          "projected"
+        ],
+        [
+          3.71991,
+          null,
+          "CCSD",
+          "projected"
+        ],
+        [
+          3.71969,
+          null,
+          "CCSD",
+          "projected"
+        ],
+        [
+          3.7195,
+          null,
+          "CCSD",
+          "projected"
+        ]
+      ]
+    }
+  ],
+  "rule": "205e4f47964f390648b219da118705504f92b896",
+  "authorCounts": {
+    "primitives": 43161,
+    "rows": 9870
+  },
+  "altCounts": {
+    "primitives": 43161,
+    "rows": 9870
+  },
+  "authorAltMomentsIdentical": true,
+  "all280PivotIntervalsOverlap": true,
+  "allPositive": true,
+  "restricted": [
+    "3714488555990679",
+    "3714488556990680"
+  ],
+  "energy": "3.71448856"
+}
