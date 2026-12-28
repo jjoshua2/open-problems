@@ -1,0 +1,7 @@
+function fullResidual(q){
+let pc=x=>x.toString(2).replaceAll("0","").length,m=Array.from({length:16},(_,i)=>i).filter(x=>pc(x)===2),words=m.flatMap(u=>m.map(d=>u+16*d)),occ=w=>Array.from({length:8},(_,i)=>i).filter(i=>w>>i&1),f=[1n];for(let i=1;i<=11;i++)f.push(f[i-1]*BigInt(i));let all=[],map=new Map,key=(w,p)=>w+":"+p.join(",");for(let r=0;r<=11;r++)for(let a=0;a<=r;a++)for(let b=0;b<=r-a;b++){let p=[a,b,r-a-b];for(let w of words){let k=occ(w).reduce((s,x)=>s+x%4,0);if((k+a+2*b+3*p[2])%4)continue;let x=all.length<q.length?BigInt(q[all.length]):0n,row={w,p,r,x,K:occ(w).reduce((s,x)=>s+[-2,0,2,0][x%4],0)};all.push(row);map.set(key(w,p),x)}}
+let Z=0n,H=0n,K=0n,leak=0n,edges=0;
+for(let {w,p,r,x,K:ke}of all){let h=BigInt(ke+4*r-4)*x;for(let k of occ(w))for(let b=1;b<=3;b++)for(let d of [1,-1]){let pp=p.slice();pp[b-1]+=d;if(pp[b-1]<0||r+d>11)continue;let j=k-k%4+(k%4-d*b+4)%4;if(w>>j&1)continue;let y=w^(1<<k),sg=(pc(w&((1<<k)-1))+pc(y&((1<<j)-1)))%2?-1n:1n;let x1=map.get(key(y|(1<<j),pp));if(x1===undefined)throw Error("state");h-=sg*x1*(d===-1?BigInt(p[b-1]):1n);if(d===1)edges++}
+let W=f[11]/p.reduce((a,x)=>a*f[x],1n);Z+=W*x*x;H+=W*x*h;K+=W*h*h;if(r===11)leak+=W*h*h}
+return JSON.parse(JSON.stringify({n:q.length,full:all.length,edges,Z,H,K,leak,V:Z*K-H*H},(_,x)=>typeof x==="bigint"?String(x):x))
+}

@@ -1,0 +1,12 @@
+function alternate(q){
+let f=[1n];for(let i=1;i<=11;i++)f.push(f[i-1]*BigInt(i));let pop=n=>n.toString(2).replaceAll("0","").length,ms=Array.from({length:16},(_,i)=>i).filter(i=>pop(i)===2),words=ms.flatMap(u=>ms.map(d=>u+16*d)),ix=new Map(words.map((w,i)=>[w,i])),P=words.map(w=>(w&15)===(15^(w>>4))), occ=w=>Array.from({length:8},(_,i)=>i).filter(i=>w>>i&1),T=words.map(()=>words.map(()=>0n)),links=[0,0,0];
+for(let [j,w]of words.entries())for(let sp=0;sp<2;sp++)for(let x=0;x<4;x++)for(let y of [(x+1)%4,(x+3)%4]){let a=x+4*sp,b=y+4*sp;if(!(w>>a&1)||w>>b&1)continue;let v=w^(1<<a),k=ix.get(v|(1<<b)),sign=(pop(w&((1<<a)-1))+pop(v&((1<<b)-1)))%2?1n:-1n;T[k][j]+=sign;links[P[k]&&P[j]?0:P[k]||P[j]?1:2]++}
+let phase=[[1n,0n],[0n,1n],[-1n,0n],[0n,-1n]],F=words.map(w=>{let o=occ(w),out=words.map(()=>[0n,0n]);for(let a=0;a<4;a++)for(let b=0;b<4;b++)for(let c=0;c<4;c++)for(let d=0;d<4;d++){if(a===b||c===d)continue;let p=(a*o[0]+b*o[1]+c*(o[2]-4)+d*(o[3]-4))%4,s=(a>b?-1n:1n)*(c>d?-1n:1n),j=ix.get((1<<a)+(1<<b)+(1<<(c+4))+(1<<(d+4)));out[j][0]+=s*phase[p][0];out[j][1]+=s*phase[p][1]}return out});
+let B=P.flatMap((p,i)=>p?[i]:[]),Q=P.flatMap((p,i)=>p?[]:[i]),BB=B.map(i=>B.map(j=>Q.reduce((s,k)=>s+T[i][k]*T[j][k],0n)));
+let det=A=>{if(A.length===0)return 1n;return A[0].reduce((s,x,j)=>s+(j%2?-1n:1n)*x*det(A.slice(1).map(r=>r.filter((_,k)=>k!==j))),0n)},coeff=[1n];for(let n=1;n<=6;n++){let v=0n;for(let m=1;m<64;m++)if(pop(m)===n){let a=Array.from({length:6},(_,i)=>i).filter(i=>m>>i&1);v+=det(a.map(i=>a.map(j=>BB[i][j])))}coeff.push(n%2?-v:v)}
+let Z=0n,Z0=0n,Pn=0n,PN=0n,PN2=0n,Kall=0n,Kcross=0n,Kmom=0n,at=0,tuples=0;
+for(let r=0;r<=10;r++)for(let a=0;a<=r;a++)for(let b=0;b<=r-a;b++){let c=r-a-b,W=f[11]/(f[a]*f[b]*f[c]),z=words.map(()=>[0n,0n]);for(let [j,w]of words.entries()){let o=occ(w);if((a+2*b+3*c+o.reduce((s,x)=>s+x%4,0))%4)continue;let v=BigInt(q[at++]);Z0+=W*v*v;Kmom+=W*v*v*BigInt(o.reduce((s,x)=>s+[-2,0,2,0][x%4],0));for(let i=0;i<36;i++){z[i][0]+=v*F[j][i][0];z[i][1]+=v*F[j][i][1]}}
+for(let i=0;i<36;i++){let n=W*(z[i][0]**2n+z[i][1]**2n);Z+=n;if(P[i]){Pn+=n;PN+=BigInt(r)*n;PN2+=BigInt(r*r)*n}for(let j=i+1;j<36;j++)if(T[i][j]){let h=2n*W*T[i][j]*(z[i][0]*z[j][0]+z[i][1]*z[j][1]);Kall+=h;if(P[i]!==P[j])Kcross+=h}}
+tuples++}if(Z!==256n*Z0||Kall!==256n*Kmom||at!==q.length)throw Error("norm");
+return JSON.parse(JSON.stringify({Z,Z0,Pn,PN,PN2,Kall,Kcross,tuples,at,links,BB,coeff},(_,x)=>typeof x==="bigint"?String(x):x))
+}
