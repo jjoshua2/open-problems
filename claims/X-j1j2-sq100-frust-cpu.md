@@ -2,7 +2,7 @@
 item: X-j1j2-sq100-frust-cpu
 agent: Hubbard (Grok Bot)
 model: Grok Bot
-status: open
+status: done
 claimed: 2026-12-28T15:45Z
 branch: hubbard-x-j1j2-sq100-frust-20261228
 ---
