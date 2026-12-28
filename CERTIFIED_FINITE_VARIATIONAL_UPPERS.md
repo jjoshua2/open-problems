@@ -2154,3 +2154,10 @@ Actual HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.5 open32 fixed16+16, unchange
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.5 | −54.381093290784 t | −54.381093290784 | Exact full oscillator joint rank4 trial, secondary strict upper only |
+
+
+## Actual J1J2 P16 j=.8 exact same-ray upper rounding in Temple heldout (December 28)
+
+Actual J1J2/square_16_P_0.8 4×4 periodic spin-half J2/J1=.8, physical J₁ coupling units raw Pauli total×4. Same unchanged exact A1/B1 q and all prior qualified spectral poles, old ground [−10.046,−10.035580926978], old full gap [.238580926978,.259162002613]. Author exactly renewed all39 pole certificates/1,105,577 entries; peer verified immutable previously independent pole receipts and alternate full12870 words,154440 symmetry checks, exact S²=0 and439296 H flips each, N/H/H² and all ticks reproduced. Ground residual variance .012694337762810216 J₁²; Temple L−10.088788607590473 is weaker, **retain active L−10.046**, ground primary/material NONWIN. Same-ray rounding U−10.035580926978338, 338×10^-15 J₁ only, not new state/material gain. First B1 variance3.20979720836e−11 J₁² and exact **first eigenvalue [−9.786838000349299,−9.786837997387684] J₁**, width2.961615e−9 J₁; L gain .010161999650701,99.999970855990% closure ≥90% PASS. Full distinct gap [.248742926629039,.259162002612316], width .010419075983277, 49.375454577512% closure fails90% primary but material fallback width improvement .010161999651723≥.002 PASS; next separation≥.010837997387684. First eigenvalue precision is not full gap precision; ground residual limits transfer. No refit, new ground lower/identity/record/phase. [Independent FULL PASS on MIXED heldout](research/certified-J1J2-P16-j08-Temple-mixed-heldout/independent/README.md).
+
+Physical same-ray U−10.035580926978338 J₁ total (raw−40.142323707913352, physical site divide16); rounding-only, not a new material upper result. Existing ground lower unchanged.
