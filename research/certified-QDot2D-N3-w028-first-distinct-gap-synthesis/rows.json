@@ -1,0 +1,44 @@
+{
+  "energyInterval": [
+    "2.233640844191121",
+    "2.283659702368745"
+  ],
+  "gapInterval": [
+    "0.001470888751577",
+    "0.134049102368745"
+  ],
+  "lowerSector": "L0 odd COM0",
+  "upperTrial": "pseudo",
+  "priorGapUpper": "0.245176656593482",
+  "upperGain": "0.111127554224737",
+  "angularExcluded": [
+    {
+      "id": "COM excited",
+      "margin": "0.145950897631255"
+    },
+    {
+      "id": "|L|>=3 COM0",
+      "margin": "0.113922714728506"
+    },
+    {
+      "id": "other |L|1 COM0",
+      "margin": "0.050198138598784"
+    }
+  ],
+  "angularUnresolved": [
+    {
+      "id": "|L|=2 COM0",
+      "slack": "0.032356863842131"
+    },
+    {
+      "id": "L0 even COM0",
+      "slack": "0.013615045388493"
+    },
+    {
+      "id": "L0 odd COM0",
+      "slack": "0.050018858177624"
+    }
+  ],
+  "quartetExcluded": false,
+  "quartetFloorBelowUpper": "0.007267626595192"
+}

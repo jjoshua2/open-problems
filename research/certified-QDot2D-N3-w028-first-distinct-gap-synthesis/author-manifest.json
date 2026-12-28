@@ -1,0 +1,37 @@
+{
+  "status": "author first-distinct gap synthesis; independent review pending",
+  "prelock": "3a5d4dc5ba17d5784426fdc6e5b38acea4ed5f3d",
+  "priorGroundMultiplicityPeer": "293842403790f68adb93f2d96ce185686928f2ea",
+  "priorAngularPeer": "8f16d99d5e590d719a6b37fa881dac78e1943b3b",
+  "priorL2Peer": "866f5427bd39e58560551c60d1bc6118bc5572c4",
+  "priorAngularBalancedPeer": "724a5092f91e776157cfa21e8e667917e6fa23ea",
+  "priorLowSpectrumPeer": "1d6dad7db456f1727ad3aa2a00dbb9713e15487a",
+  "priorGroundLowerLedger": "93f8f73335882f96daae1c6da5f7d65f3971964d",
+  "files": [
+    {
+      "name": "verify.js",
+      "sha": "103a9997b85d2790096bb629881076c6cd392853",
+      "chars": 1305
+    },
+    {
+      "name": "inputs.json",
+      "sha": "73cb8a9ceaec539aca16c41105ff6d0d78fe34e1",
+      "chars": 1517
+    },
+    {
+      "name": "rows.json",
+      "sha": "55c57c88147f0dc6356fd6156e259427dbe66ea9",
+      "chars": 875
+    },
+    {
+      "name": "official-source.json",
+      "sha": "168bd1f8022dfc3d24c6d3b4f17c855a33a78eac",
+      "chars": 29067
+    },
+    {
+      "name": "README.md",
+      "sha": "41a49a6933e5062ecd6e61c0c837cdecc42f14ad",
+      "chars": 4679
+    }
+  ]
+}

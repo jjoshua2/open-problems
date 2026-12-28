@@ -1,0 +1,63 @@
+{
+  "ground": {
+    "L": "2.1496106",
+    "U": "2.232169955439544",
+    "fixedDimension": 2,
+    "fullDimension": 4
+  },
+  "floors": [
+    {
+      "id": "COM excited",
+      "value": "2.4296106",
+      "proof": "1d6dad7db456f1727ad3aa2a00dbb9713e15487a"
+    },
+    {
+      "id": "|L|>=3 COM0",
+      "value": "2.397582417097251",
+      "proof": "1d6dad7db456f1727ad3aa2a00dbb9713e15487a"
+    },
+    {
+      "id": "|L|=2 COM0",
+      "value": "2.251302838526614",
+      "proof": "866f5427bd39e58560551c60d1bc6118bc5572c4"
+    },
+    {
+      "id": "L0 even COM0",
+      "value": "2.270044656980252",
+      "proof": "8f16d99d5e590d719a6b37fa881dac78e1943b3b"
+    },
+    {
+      "id": "L0 odd COM0",
+      "value": "2.233640844191121",
+      "proof": "8f16d99d5e590d719a6b37fa881dac78e1943b3b"
+    },
+    {
+      "id": "other |L|1 COM0",
+      "value": "2.333857840967529",
+      "proof": "293842403790f68adb93f2d96ce185686928f2ea"
+    }
+  ],
+  "trials": [
+    {
+      "id": "scalar",
+      "value": "2.456918057187335",
+      "proof": "724a5092f91e776157cfa21e8e667917e6fa23ea"
+    },
+    {
+      "id": "pseudo",
+      "value": "2.283659702368745",
+      "proof": "724a5092f91e776157cfa21e8e667917e6fa23ea"
+    },
+    {
+      "id": "tensor",
+      "value": "2.352999246213224",
+      "proof": "724a5092f91e776157cfa21e8e667917e6fa23ea"
+    },
+    {
+      "id": "quartet",
+      "value": "2.394787256593482",
+      "proof": "1d6dad7db456f1727ad3aa2a00dbb9713e15487a"
+    }
+  ],
+  "spinQuartetFloor": "2.276392075773553"
+}

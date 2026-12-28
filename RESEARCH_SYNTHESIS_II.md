@@ -1339,3 +1339,8 @@ H4/H6/H8/H10 all independently qualified, frozen original strong q, finite ranks
 ## Turning angular and spin selection into exact physical multiplicity (December 28)
 
 [Actual QDot N3 ω=.28](research/certified-QDot2D-N3-w028-exact-ground-multiplicity/independent/README.md) combines prior rigorous full L=±1 and S1/2 identity with a rank-one per angular sign comparator using full isotropic Jensen Coulomb reserve. A fixed m2 oscillator second pole2.333857840967529 H* plus complete K≥3 and COM-excited floors yields strict physical codimension-one lower > strongest ground U. Exactly one per sign via min–max plus reflection existence, exactly2 fixed M and exactly4 full spin ground dimensions. This is count from full-domain positivity and symmetries, not finite-space degeneracy/nominal ED; reusable where comparator rank and all omitted sectors rigorously controlled. No new ground-energy endpoint or first-excitation identity.
+
+
+## Combine full physical angular counts and independent orthogonal trial for first-distinct gap (December 28)
+
+[QDot N3 ω=.28](research/certified-QDot2D-N3-w028-first-distinct-gap-synthesis/independent/README.md) uses exact ground multiplicity and all competing physical sector floors, plus existing independently audited L0 odd feasible Rayleigh trial automatically orthogonal to the entire L±1 ground. Full gap [.001470888751577,.134049102368745] H*, old upper .245176656593482 tightened ≥45.32%, positive quantitative lower now known. First COM0 and L∈{0,±2}; cannot yet identify weight/spin/parity. No new state fit or use of restricted finite lower as physical.
