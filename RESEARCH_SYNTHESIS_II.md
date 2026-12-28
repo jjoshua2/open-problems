@@ -589,3 +589,11 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Heldout hidden Q4 transfer resolves much smaller splitting
 
 [Independent FULL PASS](research/certified-tV-P16-N5-V01-hidden-Q4-transfer/independent/README.md): donor graph bit permutation fixed from V1 predicts two exact 8-fold levels at actual V=.1, spectral separation near1e−4 t. Same exact q and cut threshold; original factor precision fails 7/16, fixed higher precision resolves all without altering gates. Alternate unlifted inertia certifies counts and exact full overlap establishes common energies. This is a genuine heldout transfer, distinct from indiscriminate symmetry assumptions.
+
+## Charged continuum binding proof scales across actual larger hydrogen chains
+
+[Independent FULL PASS](research/certified-Hchain-N6-N8-N10-charged-HVZ/independent/README.md): simple H4 local witness does not transfer all R10; stronger audited local floor rescues all six. General compatible-core spin-resolved induction proves sector Rydberg existence independent of stronger numeric global discreteness gate; at least two adjacent spin series global, not all sectors automatically. Preserve exact donor scope and missing historical certificate caveat. No ground-spin claim or new neutral energy.
+
+## Exact charge response distinguishes nearest-neighbor avoidance and checkerboard occupancy
+
+[Independent FULL PASS](research/certified-tV-P16-N5-V01-V10-charge-response/independent/README.md): weak vs strong repulsion raises no-neighbor and same-sublattice probabilities by different amounts; strong independent sets still often span both sublattices. Exact f-sum/response pole and dark-momentum selection give >9.558× susceptibility contrast. This extends physical diagnostic method from spin to fermionic charge without inferring thermodynamic charge order from finite fluctuations.

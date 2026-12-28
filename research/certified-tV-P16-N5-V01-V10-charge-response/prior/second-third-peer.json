@@ -1,0 +1,19 @@
+{
+  "README.md": "071eff8a94f12b9cada6edf263fb73f54dd000fc",
+  "verify.js": "20f0997f595962824b9624fa17d076571699f982",
+  "reverse-rows.json": "7f214e0fccbe7bc98134056582ab9b7f69d9e6b4",
+  "inertia-rows.json": "466b885ab4ca0f80b7624577318caa74997f6076",
+  "prior/independent.md": "5ad0a192d98301ba1b22c116041fa756301b3097",
+  "prior/ground-anchors.json": "c779c30c5b12c477ee15d9386982abcc4aeebc03",
+  "author/manifest.json": "7d17b621894d7bcb43ee340b9af8ee71a8c19ed0",
+  "author/prereg": "084472f0bb6aeb750408bf306f386a9384717632",
+  "author/build": "24428529481b83209530a53a07f2012745362f76",
+  "author/numeric": "bd3e7a4ec27e96985b241b7a005ad6f76e1b1f9c",
+  "author/psd": "e095a789dbbedd8a6ae070dc9506e1a79db278cc",
+  "author/primary": "fbef6cdd8a6a1aafbab5e9eeb196a3e82c1bfd64",
+  "author/primaryManifest": "c173db2de88c8aa37428c7fb7ba2066e059089e4",
+  "author/thirdPre": "20b0bced8a716efcfbcce118333fc93a253c6bc6",
+  "author/third": "7787c3def416f0aaf91b75241a783c9876be7673",
+  "author/source": "d5ff2ebe8f4a3e9a245d8536eb05fc0325fc3f7c",
+  "author/note": "eed86b9fd8ff8ca09f8488b388d93425257a760c"
+}
