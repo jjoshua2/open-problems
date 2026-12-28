@@ -1782,3 +1782,11 @@ Actual tJ/square_18_P_h2_J0.4, projected 8+8, periodic tilted NN, t1 J2/5, same 
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | tJ/square_18_P_h2_J0.4 | −11.457818937327 t | −11.457818937327 | Fixed exact signed rank7 rounded integer residual Rayleigh |
+
+## Actual tilted18 t-J rank-ten exact integer residual upper and spin exclusion (December 28)
+
+Same fixed tile seed, exact H5 action and integer residual rounding, rank7 old G/H, six recurrence and all five q/N/E endpoints reproduced exactly. Full 1,969,110 signed states, 44,478,720 per action; peer alternate source-scatter ten full actions 444,787,200 contributions, all55 G+55 H cells, nine recurrences, ten positive Bareiss Gram pivots, exact all eight last fixed rays. Rank10 U−11.577448139512, gain≥.119629202185 t vs rank7, material .10 PASS. Rank8/9 nonwins, printed ED −11.86272 deficit≤.285271860488 still >.10 NONWIN. Existing audited M5 convex row cap 57883368/10^6 on −5H, 85,680 local rows, gives full S≥5 lower−11.5766736. Rank10 U strictly below by≥.000774539512: stronger actual global spin cap S≤4, no ordering among S0..4. No global energy optimum, new lower endpoint or phase/official record. [Independent FULL PASS](research/certified-tJ18-rank10-integer-residual-spin-exclusion/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| tJ/square_18_P_h2_J0.4 | −11.577448139512 t | −11.577448139512 | Fixed exact signed rank10 rounded integer residual Rayleigh |

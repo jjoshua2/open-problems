@@ -1,0 +1,12 @@
+function symmetry(data){
+let O=data.orb,N=O.length,map=new Map(O.map((v,i)=>[v.join(','),i])),q=new Map(data.states.map((w,i)=>[BigInt(w),BigInt(data.q[i])])),ids=w=>{let a=[];while(w){let b=w&-w;a.push(b.toString(2).length-1);w-=b}return a},occ=[...q.keys()].map(ids),bits=Array.from({length:2*N},(_,i)=>1n<<BigInt(i)),P=[[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]],rows=[];
+for(let p of P)for(let s=0;s<8;s++){let perm=O.map(v=>map.get(p.map((j,k)=>v[j]*((s>>k&1)?-1:1)).join(','))),trans=a=>{let mask=0n,sign=1;for(let i of a){let j=perm[i%N]+(i>=N?N:0);if(j===undefined)throw Error('perm');let r=mask>>BigInt(j+1);while(r){r&=r-1n;sign=-sign}mask|=bits[j]}return[mask,sign]},[hf,ch]=trans(occ[0]);if(hf!==BigInt(data.states[0]))throw Error('HF');for(let i=0;i<occ.length;i++){let [w,sg]=trans(occ[i]);if(q.get(w)!==BigInt(data.q[i])*BigInt(ch*sg))throw Error('sym');}rows.push({p,s,ch})}
+return {rows,checks:rows.length*occ.length}}
+function covariance(data,Q,P){
+let O=data.orb,N=O.length,orbit=[],lookup=new Map(),key=(s,v)=>s+':'+v.join(','),add=(s,v)=>{let k=key(s,v);if(!lookup.has(k)){lookup.set(k,orbit.length);orbit.push({s,v})}},shift=(v,w)=>v.map((a,j)=>a+w[j]),qp=shift(Q,P);for(let s=0;s<2;s++)for(let v of O)add(s,v);for(let s=0;s<2;s++)for(let v of O)for(let p of [Q,P,qp])add(s,shift(v,p));
+let bits=orbit.map((_,i)=>1n<<BigInt(i)),ids=w=>{let a=[];while(w){let b=w&-w;a.push(b.toString(2).length-1);w-=b}return a},maps=d=>orbit.map(({s,v})=>lookup.get(key(s,shift(v,d)))),A=maps(Q),B=maps(P),first=new Map(),second=new Map(),Nq=0n,links1=0,links2=0;
+function hops(w,dir,fn){let a=ids(w);for(let i=0;i<a.length;i++){let j=a[i],k=dir[j];if(k===undefined)throw Error('orb');if(w&bits[k])continue;let sign=1n;for(let h of a)if(h>Math.min(j,k)&&h<Math.max(j,k))sign=-sign;fn(w^bits[j]^bits[k],sgn(orbit[j].s),sign)}}
+function sgn(s){return s?-1n:1n}for(let i=0;i<data.states.length;i++){let w=BigInt(data.states[i]),q=BigInt(data.q[i]);Nq+=q*q;hops(w,A,(z,s,sg)=>{let v=first.get(z)||[0n,0n];v[0]+=q*sg;v[1]+=q*sg*s;first.set(z,v);links1++})}
+let means=[0n,0n];for(let [w,v] of first){means[0]+=v[0]*v[0];means[1]+=v[1]*v[1];hops(w,B,(z,s,sg)=>{let v2=second.get(z)||[0n,0n,0n,0n],a=v[0]*sg,b=v[1]*sg;v2[0]+=a;v2[1]+=b*s;v2[2]+=b;v2[3]+=a*s;second.set(z,v2);links2++})}
+let n=[0n,0n,0n,0n];for(let v of second.values())for(let i=0;i<4;i++)n[i]+=v[i]*v[i];return {Q,P,N:String(Nq),means:means.map(String),links:[links1,links2],keys:[first.size,second.size],norms:n.map(String),cov:[n[0],n[1],n[0]+n[1]-n[2]-n[3]].map(String)}
+}

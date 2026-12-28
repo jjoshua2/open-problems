@@ -1,0 +1,13 @@
+{
+  "prereg": "62e37476ce95d7e5ee438739241f39fa43a6a212",
+  "prior": "43ac2be4eab0e753f526cd048183279571155b21",
+  "priorBounds": "e20536d8dffaa35ad198f99a082d37112d5c4b4c",
+  "q": "27efdae4d1bbbbab5bc2790aca142515beba1bae",
+  "priorQ": "8cde473e45dd71fad2eccb19f2e93263416125d5",
+  "source": "b0954f254e7a557ed473c7134f29aceeba9357fe",
+  "priorPole": "0da41b33c2c9b984522201f41fc525ddf9b68449",
+  "verify.js": "67b7ebb9473d8332c360b2232eb7233e97357abb",
+  "classes.json": "70119561d36ef96e7ffdc6f7dbc68085d7a30abb",
+  "bounds.json": "19465290c7bc582f23f04a6a48f97b83434ab2f5",
+  "README.md": "0bf1fb9057222cc77ef2f1c7dabb57abb8b2d77e"
+}
