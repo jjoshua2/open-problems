@@ -1,0 +1,16 @@
+{
+  "status": "independent FULL PASS valid trial gain, material/matched and nominal NONWIN",
+  "author": "2de75b36e2ef4a862d4117c2d7558ea8969a2bb9",
+  "priorPeerNote": "424c0da9229ae371f5999b79fae7dabed9abe9f8",
+  "prelock": "fa09b02adf8a19302ca8f81bdf8ee07f8b181319",
+  "baseMat": "ab65db764f6b7fed8f29686744a79fb1186e8840",
+  "priorQ": "b23772d18191fa5253ef00ea980fa3234b297621",
+  "authorReceipt": "f080e10f90de8bc236d85fc0860626c921d65445",
+  "source": "0fbd021258afdc873e9f9d4df87c49328f60b9d6",
+  "files": {
+    "README.md": "60106c2c861cc221785132e8c0cc361d89fa5159",
+    "alternate.js": "9bd4dc579f857e054d235c6e9d7cbb1d208b9903",
+    "rows.json": "a61b850c987fbb900b4ded6bc268c290f764b3d6",
+    "source-receipt.json": "9506984ae84a6aa49d1886903783371d32c07f7e"
+  }
+}

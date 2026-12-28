@@ -2011,3 +2011,12 @@ Real angular weight-one covariant Re(X_-Y_+²) is exchange-odd under the two up-
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | QDot2D/harmonic_3_O_2_1_w1 | 6.367524553834417 effective Ha | 6.367524553834417 | Exact full-continuum spectator cubic angular ECG rank48 |
+
+
+## Actual N6 QDot2D ω100: rank738 fixed fourth-shell/connected triple pool material nonwin (December 28)
+
+Actual fixed3+3, full continuum Cartesian Hermite determinants and exact Coulomb matrix elements, old rank610 U1119.978664725566. Frozen pool 1155 shell4 singles/doubles and2716 within-old-shell triple promotions, fixed top128 normalized correlated residual vs matched HF-only. 3871 pool and619360 candidate-reference contractions; both choose exclusively shell4 (123/128 overlap), HF triple couplings zero, correlated 688 nonzero but none selected. Both rank738 and1200 identical proposal iterations, exact rounded q and full Rayleigh. Correlated **U1119.893332241495 effective Ha**, true gain [.085332484070,.085332484072]; HF matched U1119.893937668365 gain≥.084727057200; extra≥.000605426869. Both .1 material, .025 matched and nominal projected CCSD1119.79 (no σ) NONWIN; nominal deficit shrinks ~45.2%, still .103332241495; older looser1119.89 misses .003332241495. Exact independent alternate Fourier all7260 integrals/CAR,12058 old entries, all3871 ranks/619360 terms and256 positions, byte-identical rounded q and112digit directed Rayleigh. No additional sweep, no full-space lower (prior1112.9), actual ground identity prior independent unchanged, no accepted record or speed claim. [Independent FULL PASS on qualified upper/nonwin](research/certified-QDot2D-N6-w100-rank738-fourth-shell-material-nonwin/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| QDot2D/harmonic_6_O_3_3_w100 | 1119.893332241495 effective Ha | 1119.893332241495 | Exact rank738 fixed shell4/connected triple-pool material nonwin |
