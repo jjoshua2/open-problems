@@ -1,0 +1,16 @@
+{
+  "kind": "Actual N6 w100 below-COM first excitation author",
+  "prereg": "46b167ce3023424b14750edaacdd4b5b6651214c",
+  "source": "0fbd021258afdc873e9f9d4df87c49328f60b9d6",
+  "prior": "bd99506299ddea05ae3b6bd2d9d20a5d11023277",
+  "priorIntegrals": "c5bfd6910c02576d5e31918b3af46890091e14a2",
+  "priorResults": "79f7c9ab5069deb75472866e9b6b2de1056ed7ba",
+  "priorU": "3ccfb6fb565252d97167e5d392e01878602ec3f3",
+  "priorL": "ff7ff8bf38d61c1f438acb3c682b3b90735afb73",
+  "checker.js": "83c41349573be7bf591ca3ea940e26f3d92fdf22",
+  "raw-q.json": "cdcb62ecd457aa3dc2e7474a7b654c21781955d3",
+  "projected-q.json": "37e41e85b8f6f73805447c3d9d669814de0ff91a",
+  "rows.json": "e618a31865fb871756f76e90e9f82e9f9b6f3131",
+  "proposal.js": "421866f13889042114fb9d584696074639e3fec7",
+  "README.md": "df6da5bbb85e8dd9ecb75f2e20e1d776e90395ec"
+}

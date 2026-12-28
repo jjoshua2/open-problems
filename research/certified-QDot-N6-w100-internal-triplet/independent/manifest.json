@@ -1,0 +1,15 @@
+{
+  "author": "7851d75c0f0becdab0f4c6193e74a3eaa8bcde35",
+  "priorPeer": "424c0da9229ae371f5999b79fae7dabed9abe9f8",
+  "source": "0fbd021258afdc873e9f9d4df87c49328f60b9d6",
+  "inputs": {
+    "prior-integrals.json": "c5bfd6910c02576d5e31918b3af46890091e14a2",
+    "raw-q.json": "cdcb62ecd457aa3dc2e7474a7b654c21781955d3",
+    "projected-q.json": "37e41e85b8f6f73805447c3d9d669814de0ff91a"
+  },
+  "files": {
+    "README.md": "e47ff979986ebda48b5c4481c194f056d40df4dd",
+    "verify.js": "e6212375e4a31693ca7663dd2b78878043954974",
+    "rows.json": "030a6a60d9235683dcfa0a4401908ec13687152d"
+  }
+}
