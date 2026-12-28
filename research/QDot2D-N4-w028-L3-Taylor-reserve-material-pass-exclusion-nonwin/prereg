@@ -1,0 +1,11 @@
+{
+  "instance": "QDot2D/harmonic_4_O_3_1_w0.28",
+  "source": "d48f26710805c00d7bc0c21ed1c2e00cc5f6b262",
+  "U": "3.717694130885998",
+  "priorUpperPeer": "641ba27bdcd2f9e94d32a8add3b4deabcc7f82a3",
+  "priorAngularPeer": "7c900a028b677d9eec4846d58617e068cadf8f83",
+  "priorL4Peer": "f9fdfd70c40c82bb860bbb11d822b7b32668c3c2",
+  "priorM5E": "11.465695766485468",
+  "priorM5Physical": "3.490394814615931",
+  "fixed": "L=±3 COM0, K3 holomorphic relative rank1 P=X(X²−4Y²), K>=5 angular gap24. Degrees M=8,12 only; positive binomial polynomial F_M(y)=sum_{k=0}^M binom(2k,k)/4^k (1−y)^k. Prior geom constant Cg=6√3+3/16; true Coulomb>=Cg+(ΣF_M−Cg)_+. Exact angular expectation and variance of ΣF_M, multivariate rational Gaussian norms; positive part 1-Lipschitz variance upper, mean lower=max(0,EP_M−Cg). Complete-square angular bound with β²=1/ω and c=β²(var+mu_lower²/4)/24, radial comparison using same e5 geom lower. Primary strict sector floor>U; secondary ≥.04 Ha improvement over geom m5. Compare both degrees and bare/geom/no-complement-penalty diagnostics. No refit/rank extension, no actual L from L0 trial, no S assumptions. If primary fails retain nonwin, no higher degree sweep."
+}

@@ -1,0 +1,20 @@
+{
+  "author": "4455008ea0cf3c4b0c20104af2592de7ced337a6",
+  "note": "dbbf8d1641781fbc4c6bedfc66cba62c20e11a87",
+  "prereg": "e35ec05d84e6da4651f3dd41c35968805f582d0f",
+  "code": "6bf8567f0cff681b0a8c9b1059f1546f531d512f",
+  "rows": "2dfa053062d2ae539c86176c177cd6e911405649",
+  "gates": "edcdf4205ecdfee742daa63ad805d699a19bec76",
+  "source": "9ea57eca9fa0ddad6942bc70cceed9aa8b86267b",
+  "priorAuthor": "3e27aed6ced324527c424d9c7348803431bdf08a",
+  "priorPeer": "f88c6e60ef579b6574ba1d5e0e8881288d5f7346",
+  "seed": "6393ffbd1cb23ffd88864314ec48d8089d4bdbe3",
+  "selection": "bde29206846fccf04f69e0b8a345e5bef741e50e",
+  "fit": "78b71025df8b8591ebbdb90cfaaf0c2454e1de75",
+  "earlierPeerCAR": "658f4b031039e74ca21f08ee670159f77c02293b",
+  "peer": {
+    "code": "c0f386072eb85445e8014a392138d5f61f428b5f",
+    "rows": "4d2f7ea1da8540f1f38b1de5900b41c363ce72e3",
+    "note": "363e495ba0bd8198862f57e3f4e1df40f93099a6"
+  }
+}

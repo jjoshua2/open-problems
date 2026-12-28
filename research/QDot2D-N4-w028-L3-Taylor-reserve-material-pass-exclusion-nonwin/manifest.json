@@ -1,0 +1,19 @@
+{
+  "status": "AUTHOR L3 competing floor material secondary PASS strict exclusion NONWIN",
+  "files": {
+    "AUTHOR.md": "1851d5ece609ab8232893c4aa59024a3d673ea5a",
+    "checker.js": "af45f3f6d8ac0e55f661d7f0197adba148733acf",
+    "outcomes.json": "6f25baacd37344eba47f3428a52baebbff9a3e33",
+    "prior-ledger.json": "3aec7c1e5202fbe86a415a846e606bf5b3b313aa",
+    "prereg": "87a3292330198f7aa2b8c1ced217adbed2c197b1",
+    "full-moment-rows": [
+      "aaaaf65cdc3c7e681aaa4572ee0ca8c43e21e69b"
+    ]
+  },
+  "prior": {
+    "source": "d48f26710805c00d7bc0c21ed1c2e00cc5f6b262",
+    "upperPeer": "641ba27bdcd2f9e94d32a8add3b4deabcc7f82a3",
+    "angularPeer": "7c900a028b677d9eec4846d58617e068cadf8f83",
+    "L4Peer": "f9fdfd70c40c82bb860bbb11d822b7b32668c3c2"
+  }
+}

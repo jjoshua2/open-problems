@@ -1914,3 +1914,11 @@ Full oscillator fixed rank4 prior q, H−μ action proposal restricted to origin
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_30_P_f1_w0.5_g1.14891 | −3.151576101252 t | −3.151576101252 | Exact weighted retained-profile residual 2D Rayleigh |
+
+## Actual tV36 P13 V1 retained weighted residual cross-family material nonwin (December 28)
+
+Fixed latest rank4 q, exact unchanged101571-mask union, retain only on-support residual direction and same integer scaling for three candidates. Ordinary U−22.074737485653 gains≥9.128900µt; free-kinetic mismatch weighted U−22.074738337041 gains≥9.980288µt; conventional Jacobi U **−22.074738347849 t** gains≥9.991096µt. All .0001 material NONWIN, weighted advantage ordinary .851387µ but loses Jacobi≥.010807µ, .00002 matched fail; ED proximity .001 fails, VMC1σ already satisfied nominally. Independent split16 popcounts, literal occupancy-index CAR all7,973,020 directed and3,986,510 unordered, earlier seed5,085,982, old N/H and three matrices, six ticks and frozen q byte replay. Strict exact physical Rayleigh gains but no full residual norm, speed or class impossibility. [Independent FULL PASS of nonwins](research/tV36-P13-V1-weighted-retained-residual-material-nonwin/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| tV square36 periodic N13 V1 | −22.074738347849 t | −22.074738347849 | Exact conventional Jacobi retained residual, material nonwin |
