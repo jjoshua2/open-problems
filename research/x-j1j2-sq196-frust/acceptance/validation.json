@@ -1,0 +1,48 @@
+{
+  "diagnostics": {
+    "hold-57013": {
+      "passed": true,
+      "gap_in_chain_se": 8.951183464998781,
+      "gap_in_max_se": 6.540848449586274,
+      "min_subgroup_hill": 2.1526099769844675,
+      "largest_variance_share": 0.05780434938181078,
+      "max_single_draw_contribution_per_site": 5.7538161064097866e-06,
+      "max_chain_contribution_per_site": 7.812611793889838e-06
+    },
+    "hold-81233": {
+      "passed": true,
+      "gap_in_chain_se": 8.871682566283747,
+      "gap_in_max_se": 7.736103211341993,
+      "min_subgroup_hill": 2.3216638138512384,
+      "largest_variance_share": 0.11407906984315619,
+      "max_single_draw_contribution_per_site": 8.170057155292236e-06,
+      "max_chain_contribution_per_site": 9.221396738889366e-06
+    },
+    "direct-94567": {
+      "passed": true,
+      "gap_in_chain_se": 8.396315618073858,
+      "gap_in_max_se": 5.91904525439262,
+      "min_subgroup_hill": 2.167746690336932,
+      "largest_variance_share": 0.15565550524253685,
+      "max_single_draw_contribution_per_site": 1.0493968516928404e-05,
+      "max_chain_contribution_per_site": 1.1824765047316555e-05
+    }
+  },
+  "mixed": {
+    "all": {
+      "energy": -0.4770063962018946,
+      "chain_se": 1.800213305085734e-05,
+      "variance_per_site": 0.002788672406543091,
+      "hill_sqrt": 2.284764373087164,
+      "hill_pct1": 2.3647020929991993
+    },
+    "sigma": 2.291859312803061e-05,
+    "sigma_iat": 1.8343450638083395e-05,
+    "sigma_block": 2.291859312803061e-05,
+    "between_seed_z": 0.8726367001220243,
+    "gap_vs_listed": 0.00022639620189462972,
+    "gap_vs_prior": 0.00016039620189461923
+  },
+  "mixed_minus_direct_chain_z": -0.7071208875704716,
+  "vs_index_approx_z": 2.7777568327366153
+}

@@ -63,9 +63,10 @@ def compare(x,y):
 
 
 if __name__=='__main__':
-    runs={Path(f).stem:row(f) for f in sys.argv[1:]}
+    inputs={Path(f).stem:f for f in sys.argv[1:]}
+    runs={name:row(f) for name,f in inputs.items()}
     out=dict(runs=runs)
     if all('hold-'+str(s) in runs for s in (57013,81233)):
-        x,y=[np.load(runs['hold-'+str(s)]['run']['out'])['o'][...,4]/196 for s in (57013,81233)]
+        x,y=[np.load(inputs['hold-'+str(s)])['o'][...,4]/196 for s in (57013,81233)]
         out['holdout']=compare(x,y)
     print(json.dumps(out,allow_nan=False,indent=2,default=lambda v:v.item()))

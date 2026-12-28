@@ -1,0 +1,13 @@
+{
+  "out/direct-94567.npz": {
+    "n": 24576,
+    "max_abs_dlog_abs": 1.3427083445094468e-07,
+    "max_abs_dphase": 0.0,
+    "p999": 1.3142908983354552e-11,
+    "above_tolerance": 0,
+    "worst_chain_draw": [
+      22,
+      100
+    ]
+  }
+}

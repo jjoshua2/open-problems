@@ -1,0 +1,64 @@
+{
+  "direct-94567.npz": [
+    {
+      "chain": 0,
+      "draw": 1,
+      "recorded": -0.4773118434603454,
+      "rebuilt": -0.47731184346509375,
+      "difference": -4.748368365170563e-12,
+      "host_difference": -4.773959005888173e-15,
+      "factor_difference": -4.479749904362507e-12,
+      "max_scaled_ratio_error": 2.993291097814225e-13
+    },
+    {
+      "chain": 22,
+      "draw": 100,
+      "recorded": -0.48526927131800446,
+      "rebuilt": -0.48526926010023164,
+      "difference": 1.1217772821758842e-08,
+      "host_difference": -3.7668706909244065e-07,
+      "factor_difference": -0.0017391173023497686,
+      "max_scaled_ratio_error": 2.6947462338525024e-06
+    },
+    {
+      "chain": 32,
+      "draw": 1,
+      "recorded": -0.48156664594138093,
+      "rebuilt": -0.4815666459413213,
+      "difference": 5.96189764223709e-14,
+      "host_difference": 1.8984813721090177e-14,
+      "factor_difference": 4.660716257376407e-12,
+      "max_scaled_ratio_error": 8.454035542062324e-13
+    },
+    {
+      "chain": 37,
+      "draw": 267,
+      "recorded": -0.2190851790858839,
+      "rebuilt": -0.2190851790841893,
+      "difference": 1.6945889136366077e-12,
+      "host_difference": -1.6153745008296028e-14,
+      "factor_difference": -1.326094789533272e-11,
+      "max_scaled_ratio_error": 3.1066462654850062e-12
+    },
+    {
+      "chain": 51,
+      "draw": 375,
+      "recorded": -0.5185925942458571,
+      "rebuilt": -0.5185925942433688,
+      "difference": 2.4883428650923634e-12,
+      "host_difference": 5.1958437552457326e-14,
+      "factor_difference": 1.722666453929378e-11,
+      "max_scaled_ratio_error": 1.2737033650012108e-12
+    },
+    {
+      "chain": 54,
+      "draw": 86,
+      "recorded": -0.4773417872648513,
+      "rebuilt": -0.47734178731735466,
+      "difference": -5.250333501294335e-11,
+      "host_difference": -1.559863349598345e-14,
+      "factor_difference": -9.763037600585278e-12,
+      "max_scaled_ratio_error": 3.004818616147986e-13
+    }
+  ]
+}
