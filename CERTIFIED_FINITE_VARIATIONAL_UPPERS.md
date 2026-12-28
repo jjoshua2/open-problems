@@ -1766,3 +1766,11 @@ Periodic30 one-electron ω=.5 g1.62480768093 t1, original frozen117 q prior U−
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_30_P_f1_w0.5_g1.62481 | −5.480889843574 t | −5.480889843574 | Full-domain rank4 oscillator Krylov strict heldout |
+
+## Actual neutral-donor to all-electron C⁺ screened radial transfer (December 28)
+
+Actual Atom/C_q1_s1_none Z6 N5, fixed 14-orbital B donor; compare uniform 6/5 exponents with core 6/5 and valence/virtual 4/3 effective-charge scaling and identical 4120 support. Exact radial/multipole Coulomb integrals and projected pure S1/2 integer trial. Screened U−37.348125843535 Ha vs strongest checked prior exact Slater −37.205417797316, gain≥.142708046218 (locked .10 PASS); uniform U−37.331529496811, matched advantage≥.016596346723 (locked .005 PASS). Independent alternate incomplete-gamma radial, Cartesian Legendre,75-digit orthogonalization, all105 h/5565 ERI each arm, all1,209,589 signed pairs and12 controls reproduced; every frozen q spin raising exact zero. Optimizer history not separately verified; actual q physical certificate intact. Nominal VMC+2σ/FN-DMC+2σ deficits .082464156465/.082614156465 Ha both nonwins. Existing saturated S5/2 cap margin≥7.896815036222, S≤3/2 unchanged, quartet floor still insufficient, no actual doublet ground or ionization/phase claim. No official record. [Independent FULL PASS](research/certified-Cplus-screened-radial-transfer/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/C_q1_s1_none | −37.348125843535 Ha | −37.348125843535 | Full-Coulomb pure-doublet screened radial matched transfer |
