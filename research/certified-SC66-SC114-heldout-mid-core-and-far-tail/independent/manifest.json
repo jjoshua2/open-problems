@@ -1,0 +1,15 @@
+{
+  "scope": "independent FULL PASS primary nonwins, fallback SC114 .5",
+  "author": "644647394d70cdcb156e933d0340d37a04efbdde",
+  "files": {
+    "README.md": "1bb96f089d18f526e0622fd52e4964d4ea5ddeb7",
+    "verify.js": "7c081e64b828025650108991b756d3329ea81368",
+    "rows.json": "dcece825c0fb8785feeb6d0b85aa071fb1c4a0c4",
+    "kinetic.js": "2810cbeae506045ff2a7f0f1c7aa6d814f433548",
+    "kinetic.json": "9ff37bd56bec1adc1711256ba23b0253a2a02198",
+    "source.json": "f77a2e28ad43a1243a6b12ff2a2a63ae8c943314"
+  },
+  "priorSpinPeer": "4eb9160f6790da618f9adac31d36def05a6d633b",
+  "priorCorePeer": "a149d882ccf48eca0f2c834756efea1c4937c847",
+  "LWPeer": "cf99c9f501f8d1634229452c3a908639ef7de058"
+}
