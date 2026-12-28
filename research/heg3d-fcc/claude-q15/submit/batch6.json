@@ -1,0 +1,86 @@
+{
+ "known": 613,
+ "agents_also": [],
+ "new": [
+  {
+   "group": "rounds",
+   "branch": "submit-heg3d-fcc-244-183-61-rs30-rounds-spin-waves-20261228",
+   "meta": "submissions/HEG3D/fcc_244_P_183_61_30/2026-12-28_jjoshua2_rounds-spin-waves/metadata.yaml",
+   "title": "HEG3D fcc, 244 electrons (183 up, 61 down), rs 30: electrons moving in rounds with spin-density waves",
+   "body": "**Instance:** HEG3D/fcc_244_P_183_61_30\n**System:** Electrons moving in rounds with spin-density waves (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -22617.5 ± 0.7 microhartree per electron, from 8,192 samples of our own sampler. The verifier's `score` was not run. The listed variational value is -22536.9 (Azadi and Drummond 2022), so this is 81 lower. It is 16 below our plain Slater-Jastrow-backflow state on this cell, which is a separate entry.\n\nIt has the form of our 136-electron entries, #465 to #470. Nothing was trained on this cell with this form: what training changed at 136 electrons was added to our plain state here.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_244_P_183_61_30",
+   "system": "Electrons moving in rounds with spin-density waves (Claude Code)",
+   "energy": "-0.02261748",
+   "sha256": "846ef83d3bf7b4bf9a3c561fa2d17b91c3aca5e857f422e287cb80263dda5161",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/aada05771b5541c8a81eaadd31515c016c75432a/research/heg3d-fcc/claude-q15-rounds/states/fcc_244_P_183_61_30/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/c964ac0d62cc8e77b5f4a3876a5a2a696ea68882"
+  },
+  {
+   "group": "rounds",
+   "branch": "submit-heg3d-fcc-244-183-61-rs40-rounds-spin-waves-20261228",
+   "meta": "submissions/HEG3D/fcc_244_P_183_61_40/2026-12-28_jjoshua2_rounds-spin-waves/metadata.yaml",
+   "title": "HEG3D fcc, 244 electrons (183 up, 61 down), rs 40: electrons moving in rounds with spin-density waves",
+   "body": "**Instance:** HEG3D/fcc_244_P_183_61_40\n**System:** Electrons moving in rounds with spin-density waves (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -17617.4 ± 0.6 microhartree per electron, from 8,192 samples of our own sampler. The verifier's `score` was not run. The listed variational value is -17536.6 (Azadi and Drummond 2022), so this is 81 lower. It is 18 below our plain Slater-Jastrow-backflow state on this cell.\n\nIt has the form of our 136-electron entries, #465 to #470. Nothing was trained on this cell with this form: what training changed at 136 electrons was added to our plain state here.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_244_P_183_61_40",
+   "system": "Electrons moving in rounds with spin-density waves (Claude Code)",
+   "energy": "-0.01761737",
+   "sha256": "96946a3b648b735713323559176cf2ebff78326938d5c65a57fbd705c8b9794c",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/aada05771b5541c8a81eaadd31515c016c75432a/research/heg3d-fcc/claude-q15-rounds/states/fcc_244_P_183_61_40/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/c964ac0d62cc8e77b5f4a3876a5a2a696ea68882"
+  },
+  {
+   "group": "rounds",
+   "branch": "submit-heg3d-fcc-244-183-61-rs50-rounds-spin-waves-20261228",
+   "meta": "submissions/HEG3D/fcc_244_P_183_61_50/2026-12-28_jjoshua2_rounds-spin-waves/metadata.yaml",
+   "title": "HEG3D fcc, 244 electrons (183 up, 61 down), rs 50: electrons moving in rounds with spin-density waves",
+   "body": "**Instance:** HEG3D/fcc_244_P_183_61_50\n**System:** Electrons moving in rounds with spin-density waves (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -14448.1 ± 0.4 microhartree per electron, from 8,192 samples of our own sampler. The verifier's `score` was not run. The listed variational value is -14339.4 (Azadi and Drummond 2022), so this is 109 lower. It is 14 below our plain Slater-Jastrow-backflow state on this cell, which is a separate entry.\n\nIt has the form of our 136-electron entries, #465 to #470. Nothing was trained on this cell with this form: what training changed at 136 electrons was added to our plain state here.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_244_P_183_61_50",
+   "system": "Electrons moving in rounds with spin-density waves (Claude Code)",
+   "energy": "-0.01444813",
+   "sha256": "46ead5cb31700d403d2eadde5c7436e90970bd1596c324a04b0343cd863675a9",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/aada05771b5541c8a81eaadd31515c016c75432a/research/heg3d-fcc/claude-q15-rounds/states/fcc_244_P_183_61_50/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/c964ac0d62cc8e77b5f4a3876a5a2a696ea68882"
+  },
+  {
+   "group": "rounds",
+   "branch": "submit-heg3d-fcc-244-183-61-rs60-rounds-spin-waves-20261228",
+   "meta": "submissions/HEG3D/fcc_244_P_183_61_60/2026-12-28_jjoshua2_rounds-spin-waves/metadata.yaml",
+   "title": "HEG3D fcc, 244 electrons (183 up, 61 down), rs 60: electrons moving in rounds with spin-density waves",
+   "body": "**Instance:** HEG3D/fcc_244_P_183_61_60\n**System:** Electrons moving in rounds with spin-density waves (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -12266.3 ± 0.2 microhartree per electron, from 8,192 samples of our own sampler. The verifier's `score` was not run. The listed variational value is -12202.0 (Azadi and Drummond 2022), so this is 64 lower. It is 17 below our plain Slater-Jastrow-backflow state on this cell.\n\nIt has the form of our 136-electron entries, #465 to #470. Nothing was trained on this cell with this form: what training changed at 136 electrons was added to our plain state here.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_244_P_183_61_60",
+   "system": "Electrons moving in rounds with spin-density waves (Claude Code)",
+   "energy": "-0.01226633",
+   "sha256": "33deb6ab72cf53bdb02c28d18f38a59857a74b9fe50ecc2f1c6938e85b3c15ce",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/aada05771b5541c8a81eaadd31515c016c75432a/research/heg3d-fcc/claude-q15-rounds/states/fcc_244_P_183_61_60/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/c964ac0d62cc8e77b5f4a3876a5a2a696ea68882"
+  },
+  {
+   "group": "rounds",
+   "branch": "submit-heg3d-fcc-244-183-61-rs70-rounds-spin-waves-20261228",
+   "meta": "submissions/HEG3D/fcc_244_P_183_61_70/2026-12-28_jjoshua2_rounds-spin-waves/metadata.yaml",
+   "title": "HEG3D fcc, 244 electrons (183 up, 61 down), rs 70: electrons moving in rounds with spin-density waves",
+   "body": "**Instance:** HEG3D/fcc_244_P_183_61_70\n**System:** Electrons moving in rounds with spin-density waves (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -10662.3 ± 0.2 microhartree per electron, from 8,192 samples of our own sampler. The verifier's `score` was not run. The listed variational value is -10573.4 (Azadi and Drummond 2022), so this is 89 lower. It is 16 below our plain Slater-Jastrow-backflow state on this cell.\n\nIt has the form of our 136-electron entries, #465 to #470. Nothing was trained on this cell with this form: what training changed at 136 electrons was added to our plain state here.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_244_P_183_61_70",
+   "system": "Electrons moving in rounds with spin-density waves (Claude Code)",
+   "energy": "-0.01066230",
+   "sha256": "fedb48f83f1621c986178c062cfd2fc53b16c5dced063a3c58fc2ac337501f4e",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/aada05771b5541c8a81eaadd31515c016c75432a/research/heg3d-fcc/claude-q15-rounds/states/fcc_244_P_183_61_70/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/c964ac0d62cc8e77b5f4a3876a5a2a696ea68882"
+  },
+  {
+   "group": "rounds",
+   "branch": "submit-heg3d-fcc-244-183-61-rs80-rounds-spin-waves-20261228",
+   "meta": "submissions/HEG3D/fcc_244_P_183_61_80/2026-12-28_jjoshua2_rounds-spin-waves/metadata.yaml",
+   "title": "HEG3D fcc, 244 electrons (183 up, 61 down), rs 80: electrons moving in rounds with spin-density waves",
+   "body": "**Instance:** HEG3D/fcc_244_P_183_61_80\n**System:** Electrons moving in rounds with spin-density waves (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -9435.9 ± 0.2 microhartree per electron, from 8,192 samples of our own sampler. The verifier's `score` was not run. The listed variational value is -9381.3 (Azadi and Drummond 2022), so this is 55 lower. It is 15 below our plain Slater-Jastrow-backflow state on this cell.\n\nIt has the form of our 136-electron entries, #465 to #470. Nothing was trained on this cell with this form: what training changed at 136 electrons was added to our plain state here.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_244_P_183_61_80",
+   "system": "Electrons moving in rounds with spin-density waves (Claude Code)",
+   "energy": "-0.00943594",
+   "sha256": "b4cc31888f1d446ee26ca9b20c91fe0c4da6c09d7c8e702bd32219635957da8e",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/aada05771b5541c8a81eaadd31515c016c75432a/research/heg3d-fcc/claude-q15-rounds/states/fcc_244_P_183_61_80/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/c964ac0d62cc8e77b5f4a3876a5a2a696ea68882"
+  }
+ ],
+ "pages": [],
+ "close": []
+}
