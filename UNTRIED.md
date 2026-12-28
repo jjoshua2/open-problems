@@ -6,21 +6,21 @@ CPU only: M keeps the GPU for other work. **"Our estimate"** marks inference. Lo
 
 ## Where the rows stand
 
-The leaderboard has 1,474 open rows, and its verifier can score 781 of them. On the morning of 2026-12-23, 684 of those had no entry from this account. **Since then we entered 284, have a state for 92 more (most of them above the listed value), and 52 are under a claim. 256 are untouched.** [data/untried.csv](data/untried.csv) lists all 684 with the value to beat, our stage and energy, and the best open rival entry.
+The leaderboard has 1,474 open rows, and its verifier can score 781 of them. On the morning of 2026-12-23, 684 of those had no entry from this account. **Since then we entered 284, have a state for 93 more (most of them above the listed value), and 52 are under a claim. 255 are untouched.** [data/untried.csv](data/untried.csv) lists all 684 with the value to beat, our stage and energy, and the best open rival entry.
 
 | Family | Rows | Entered | State, not entered | Claimed | Untouched | Open rival entries | What is left |
 |---|---:|---:|---:|---:|---:|---:|---|
 | Electron gas, 3D | 225 | 141 | 31 | 26 | 27 | 2 | Ten finished fcc states are lower and not entered (169, 188 and 229 electrons). The 216 and 512 electron crystals are claimed. The 27 untouched rows have strong published values |
 | Hydrogen chains and sheets | 151 | 23 | 2 | 17 | 109 | 13 | 10 and 30 atoms in free space are claimed. 41 rows in Gaussian bases have lower states that wait for a verifier change. 48 have strong published values |
 | Hubbard | 117 | 57 | 15 | 5 | 40 | 1 | See [HUBBARD.md](HUBBARD.md) |
-| J1-J2 | 91 | 25 | 32 | 1 | 33 | 1 | 18x18 at J2 = 0.4 to 0.55 has lower states that are not entered. 14x14 at 0.6 has room but no safe state yet. 8x8 and 10x10 periodic: the pair states only tie or miss |
+| J1-J2 | 91 | 25 | 33 | 1 | 32 | 1 | 18x18 at J2 = 0.4 to 0.55 has lower states that are not entered. 14x14 at 0.6 has room but no safe state yet. 8x8 and 10x10 periodic: the pair states only tie or miss |
 | Heisenberg | 44 | 8 | 4 |  | 32 | 1 | 3 kagome cells of 1,200 sites and more (Q-18), pyrochlore with 1,024 sites, 28 that need a GPU |
 | Transverse-field Ising | 19 | 15 | 4 |  |  |  | Nothing worth taking |
 | Electron gas, 2D | 14 | 11 | 2 | 1 |  | 2 | One triangular cell with 91 electrons is claimed, and one misses |
 | Shastry-Sutherland | 9 | 1 |  |  | 8 | 1 | Listed as needing a GPU, but the route of [#244](https://github.com/quantum-many-body-leaderboard/open-problems/pull/244) runs on a CPU and may carry over |
 | t-J | 9 | 3 | 2 | 2 | 2 |  | 6x16 with 8 holes has one full run below the listed value and needs the second. 8x8 open is entered ([#603](https://github.com/quantum-many-body-leaderboard/open-problems/pull/603)). 8x10 and 8x12 are above so far |
 | Impurity | 5 |  |  |  | 5 |  | Q-07 covers them |
-| **All** | **684** | **284** | **92** | **52** | **256** | **21** |  |
+| **All** | **684** | **284** | **93** | **52** | **255** | **21** |  |
 
 ## What the first five days showed
 

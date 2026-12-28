@@ -25,7 +25,7 @@ Brought up to date on 2026-12-28 with every log written by then. Newer results a
 
 ## December 28 inventory
 
-- **875 experiments are recorded:** 241 failed, 138 helped but have been overtaken or built into something better, and 496 others. Each is one row of [data/experiments.jsonl](data/experiments.jsonl), and similar logs share a row. The progress section below counts the same rows, plus any log that has none yet. (It once showed 915, because it counted 153 logs one by one.)
+- **876 experiments are recorded:** 242 failed, 138 helped but have been overtaken or built into something better, and 496 others. Each is one row of [data/experiments.jsonl](data/experiments.jsonl), and similar logs share a row. The progress section below counts the same rows, plus any log that has none yet. (It once showed 915, because it counted 153 logs one by one.)
 - **525 pull requests with entries went upstream:** 474 are open, 6 are merged and 45 were closed. The open ones hold 477 entries on 379 leaderboard problems. ([#88](https://github.com/quantum-many-body-leaderboard/open-problems/pull/88), a schema change, is open too.)
 - **13 of our results are officially measured,** and four of them were new records: 21 electrons in 2D at rs 75, and 14 electrons in 3D at rs 30, 60 and 90. See [RESULTS.md](RESULTS.md#measured-officially).
 - **How well the open entries are checked** is counted in [RESULTS.md](RESULTS.md): 37 have two full runs of the unmodified verifier, 35 are exact or tensor networks, and 106 rest on our own sampling. Those labels describe the recorded evidence. Check the [current protocol](VERIFICATION.md) before making a claim. Muse read the text and metadata of 402 entries on Dec 26 and 27: [data/entry-audits.csv](data/entry-audits.csv).
@@ -35,11 +35,11 @@ Brought up to date on 2026-12-28 with every log written by then. Newer results a
 
 ## How far along is every open problem
 
-The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **381**, of which **12** are officially measured, and have started **145** more.
+The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **381**, of which **12** are officially measured, and have started **146** more.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/progress-map-dark.svg">
-  <img src="figures/progress-map-light.svg" width="900" alt="One square per open problem. 381 have an entry from us, 145 are started.">
+  <img src="figures/progress-map-light.svg" width="900" alt="One square per open problem. 381 have an entry from us, 146 are started.">
 </picture>
 
 - **235 of the 381 entries are electron-gas cells.** Molecules, atoms and quantum dots are mostly outside what the verifier can score today.
@@ -58,7 +58,7 @@ A large gain can mean an old or weak listed value as much as a good state of our
   <img src="figures/progress-ideas-light.svg" width="900" alt="Recorded experiments on the electron gas by number of electrons, split by outcome">
 </picture>
 
-875 experiments are recorded, and 593 name an electron-gas cell size. 209 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
+876 experiments are recorded, and 593 name an electron-gas cell size. 209 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
 
 <details>
 <summary><b>The same numbers as a table</b></summary>
@@ -68,7 +68,7 @@ A large gain can mean an old or weak listed value as much as a good state of our
 | 2D gas | 73 | 73 | 3 | 70 |  | 9 | 18 | 0.5% | 483 |
 | 3D gas | 249 | 249 | 57 | 165 | 3 | 3 | 27 | 0.52% | 174 |
 | Hubbard | 119 | 118 | 20 | 58 | 7 |  | 16 | 0.64% | 85 |
-| J1-J2 | 97 | 91 | 33 | 25 | 14 |  | 18 | 0.053% | 29 |
+| J1-J2 | 97 | 91 | 34 | 25 | 14 |  | 18 | 0.053% | 30 |
 | Heisenberg | 45 | 44 | 4 | 8 |  |  | 3 | 0.8% | 22 |
 | Hubbard-Holstein | 43 |  |  |  |  |  |  |  |  |
 | Holstein | 29 |  |  |  |  |  |  |  | 4 |

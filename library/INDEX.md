@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-165 papers and other teams' entries, 216 formulas, 164 pieces of code, 73 ideas.
+166 papers and other teams' entries, 216 formulas, 164 pieces of code, 73 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -836,6 +836,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Zero-Variance Principle for Monte Carlo Algorithms](papers/assaraf-1999.md) | 1999 | Hubbard, HEG2D | none | no, method paper | abstract |
 | [Variational benchmarks for quantum many-body problems (VarBench)](papers/wu-2024.md) | 2024 | Hubbard, J1J2, Heisenberg, Impurity, TFIsing, tV | variational, projected, exact | yes for the impurity cells; the leaderboard took over these instances and their conventions | part |
 | [Pareto Frontier of Neural Quantum States: Scalable, Affordable, and Accurate Convolutional Backflow for Strongly Correlated Lattice Fermions](papers/gu-ace-scale-2026.md) | 2026 | Hubbard, tJ | variational, projected | Hubbard yes, except the rows marked GFMC, which are projected; t-J no | part |
+| [Simulating Electron-Phonon Coupled Systems with Neural Quantum States](papers/blasek-2026-electron-phonon-nqs.md) | 2026 | HubbardHolstein, Hubbard | variational | unknown, the abstract gives no energies | abstract |
 | [Fork tensor-product states: efficient multiorbital real-time DMFT solver](papers/bauernfeind-2017.md) | 2017 | Impurity | none | no: it lists no ground-state energy of an impurity instance | part |
 | [Vision Transformer Neural Quantum States for Impurity Models](papers/cao-2024-impurity-transformer.md) | 2024 | Impurity | variational | no, a different bath and geometry from the listed impurity cells | part |
 | [Variational wave functions for frustrated magnetic models](papers/becca-2009.md) | 2009 | J1J2 | variational, exact | yes: S.S per site on the same 6x6 cell | part |

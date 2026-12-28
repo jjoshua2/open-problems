@@ -43,3 +43,10 @@ To correct an entry, edit it and add a dated line under **Changes** at its end.
 - **Your own words, and a link.** Don't copy a paper's text, tables or PDF here: this repository is public.
 - **Link to other people's code, don't copy it.** Name the author and the licence. If there is no licence file, say so, because then it can't be reused without asking.
 - **Pin code to a commit,** never to a branch name alone.
+
+## Papers waiting to be read
+
+Noted on 2026-12-28. Both seem to fit, but their pages couldn't be loaded that day, so only the titles are known.
+
+- [GPU Infrastructure for Variational Monte Carlo of Tensor Network States](https://arxiv.org/abs/2612.36677) (December 2026)
+- [Spectral regularized density matrix downfolding: one-band model for the hydrogen chain](https://arxiv.org/abs/2612.36012) (December 2026)

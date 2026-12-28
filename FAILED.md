@@ -2,13 +2,13 @@
 
 Brought up to date on 2026-12-28 with every log written by then. Rows whose source is in `log/` come from there. Proofs of energy floors and of physical states have their own pages, starting with [CERTIFIED_LOWER_BOUNDS.md](CERTIFIED_LOWER_BOUNDS.md).
 
-241 ideas that raised the energy, gave nothing, or were rejected by their own test. Search this page before you start something. Numbers and signs are copied from the source. "µHa/e" is a millionth of a hartree per electron. Each source link points at a fixed commit, so it keeps working if the file changes later.
+242 ideas that raised the energy, gave nothing, or were rejected by their own test. Search this page before you start something. Numbers and signs are copied from the source. "µHa/e" is a millionth of a hartree per electron. Each source link points at a fixed commit, so it keeps working if the file changes later.
 
 "Retry?" repeats what the source says. An empty cell means the source says nothing about retrying, not that it is hopeless.
 
 **Before you retry one**, say in your claim what is different this time.
 
-Electron gas, 2D 126, Electron gas, 3D 29, Electron gas, both dimensions 23, Hubbard 27, t-J 6, J1-J2 9, Heisenberg 4, Transverse-field Ising 3, Impurity 1, Hydrogen chains 3, Methods 8, Tooling 2.
+Electron gas, 2D 126, Electron gas, 3D 29, Electron gas, both dimensions 23, Hubbard 27, t-J 6, J1-J2 10, Heisenberg 4, Transverse-field Ising 3, Impurity 1, Hydrogen chains 3, Methods 8, Tooling 2.
 
 ## Electron gas, 2D
 
@@ -259,6 +259,7 @@ Electron gas, 2D 126, Electron gas, 3D 29, Electron gas, both dimensions 23, Hub
 | F-235 | Use trained pair states with two Lanczos steps. | 12x12 periodic, J2 = 0.44 and 0.46 | Both end above the listed values: -0.512087(20) against -0.51225, and -0.506642(35) against -0.50697. |  |  | [X-j1j2-sq144-frust-044-046](log/2026-12-28-X-j1j2-sq144-frust-044-046-Hubbard.md) |
 | F-236 | Use pair states with two Lanczos steps. | 8x8 periodic, J2 = 0.1, 0.2 and 0.3 | All end above the listed networks: -0.629691(128), -0.592751(101) and -0.557410(43) per site, by 0.003402, 0.001757 and 0.000885. |  |  | [X-j1j2-sq64-lowj2-cpu](log/2026-12-28-X-j1j2-sq64-lowj2-cpu-Hubbard.md)<br>[X-j1j2-square64p-lowj2](log/2026-12-28-X-j1j2-square64p-lowj2-muse.md) |
 | F-237 | Try striped pair states, then a striped sign rule with a complex network. | 8x8 periodic, J2 = 0.65 to 1 | At J2 = 0.65 the network has -0.494288(86) per site, 0.004024 above listed; one Lanczos step brings -0.496866(565). The other four rows also end above. | The striped pair state sits in the wrong sign sector. |  | [X-j1j2-sq64-striped-cpu](log/2026-12-28-X-j1j2-sq64-striped-cpu-Hubbard.md) |
+| F-242 | Use a pair state with two Lanczos steps. | 10x10 periodic, J2 = 0.1 | -0.626411(158) per site after two steps, against -0.631365 listed. | The listed values at low J2 are strong, and the pair state has too much variance. | A stronger base state, not more training of the pairs. J2 = 0.2 and 0.3 were not run. | [X-j1j2-square100-lowj2-approved](log/2026-12-28-X-j1j2-square100-lowj2-approved-MUSE.md) |
 
 ## Heisenberg
 

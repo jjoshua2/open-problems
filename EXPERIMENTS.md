@@ -6,7 +6,7 @@ Brought up to date on 2026-12-28 with every log written by then. Rows whose sour
 
 Electron gas, 2D 211, Electron gas, 3D 68, Electron gas, both dimensions 18, Hubbard 53, t-J 11, J1-J2 18, Heisenberg 17, Transverse-field Ising 7, Holstein 4, Impurity 5, Hydrogen chains 14, Methods 47, Tooling 23.
 
-Failed ideas are in [FAILED.md](FAILED.md), and overtaken ones in [OVERTAKEN.md](OVERTAKEN.md). All 875 are in [data/experiments.jsonl](data/experiments.jsonl) for searching. New results go in [log/](log/), so read that folder too.
+Failed ideas are in [FAILED.md](FAILED.md), and overtaken ones in [OVERTAKEN.md](OVERTAKEN.md). All 876 are in [data/experiments.jsonl](data/experiments.jsonl) for searching. New results go in [log/](log/), so read that folder too.
 
 ## Electron gas, 2D
 

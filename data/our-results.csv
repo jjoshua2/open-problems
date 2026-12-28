@@ -442,6 +442,7 @@ J1J2/square_100_O_0.5,entered,-0.4862478939,,deterministic,524,log/2026-12-25-X-
 J1J2/square_100_O_0.6,entered,-0.4679519003,,deterministic,288,entry text of #288
 J1J2/square_100_O_0.7,entered,-0.4750915666,,deterministic,289,entry text of #289
 J1J2/square_100_O_0.8,entered,-0.5179382415,,deterministic,290,entry text of #290
+J1J2/square_100_P_0.1,not submitted,-0.626411,0.000158,sampling,,log/2026-12-28-X-j1j2-square100-lowj2-approved-MUSE.md
 J1J2/square_100_P_0.4,not submitted,-0.524092,0.000029,sampling,,log/2026-12-27-X-j1j2-square100-04-approved-MUSE.md
 J1J2/square_100_P_0.44,not submitted,-0.512679,0.000021,sampling,,log/2026-12-28-X-j1j2-sq100-frust-cpu-Hubbard.md
 J1J2/square_100_P_0.45,not submitted,-0.509997,0.000028,sampling,,log/2026-12-25-X-j1j2-tri100-sq100-vmc-Hubbard.md
