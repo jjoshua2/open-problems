@@ -1324,3 +1324,8 @@ H4/H6/H8/H10 all independently qualified, frozen original strong q, finite ranks
 ## Continuum angular shape reserve transfer, not finite-basis exclusion (December 28)
 
 [Actual N3 QDot ω=.28](research/certified-QDot2D-N3-w028-physical-L2-shape-Schur/independent/README.md): combine global fifth-order Coulomb shape inequality, exact rank-one low-angular harmonic moments/variance, and a full positive angular-complement Schur bound for each radius; transfers fixed radial Temple proof without refit. Physically valid whole |L|2 lower2.251302838526614 exceeds strongest feasible upper by .019132883087070 H*, while p=0 control2.196931649758036 fails. Angular cap sharpened to support {0,±1}; no actual ground L, spin or new energy lower. This is reusable full-angular reserve only with proven low-rank harmonic moments and complete complement kinetic gap; no finite Ritz lower substituted.
+
+
+## Full angular identity on N3 QDot via unchanged shape-Schur transfer to reflection parities (December 28)
+
+[Independent L0 two-parity proof](research/certified-QDot2D-N3-w028-physical-ground-angular-pair/independent/README.md) transfers the .57 global shape reserve from actual |L|2 to fixed L0 scalar and pseudoscalar rank-one K2 means/variances, same radial q and pole. Both full physical parity floors beat strongest actual U, even by .037874701540708 H*, odd by .001470888751577 (narrow but locked gate passes). Combined prior COM and all |L|≥2 exclusions, exact reflection ensures actual ground support |L|1 with both ±L sectors occupied, at least two orthogonal fixed-population states. This is a definite angular identity rather than numerical finite-space selection, not exact degeneracy or spin, new ground energy, or phase. No further fit or threshold scan.
