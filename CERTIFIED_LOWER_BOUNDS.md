@@ -8561,3 +8561,29 @@ Actual SC14 7+7 rs=.8/.9/1 with prior true global S0/P0 identity, including rs1 
 | HEG3D/sc_14_P_7_7_0.8 | 2848412786661/2800000000000 Ha/e | 2848412786661/200000000000 | HEG3D-SC14-DONOR2-RANK1-RESERVE | ready; independently exact full continuum donor2 rank-one reserve lower |
 | HEG3D/sc_14_P_7_7_0.9 | 628476735067/875000000000 Ha/e | 628476735067/62500000000 | HEG3D-SC14-DONOR2-RANK1-RESERVE | ready; independently exact full continuum donor2 rank-one reserve lower |
 | HEG3D/sc_14_P_7_7_1 | 1021852218293/2000000000000 Ha/e | 7152965528051/1000000000000 | HEG3D-SC14-DONOR2-RANK1-RESERVE | ready; independently exact full continuum donor2 rank-one reserve lower |
+
+## Actual Be Stuttgart and BFD angular clipped pair-residue lower (December 27)
+
+Actual scalar two-active Be Stuttgart/BFD, fixed prior radial split and true auxiliary onebody spectral projector with exact auxiliary q fidelity (NOT interacting fidelity). Full-domain positive clipped Coulomb residue with cap .1, 160 radial bins and16 angular bins, independently ordered409600 cells each model, 8 t6 gates/49600 strict pivots each, all12 closed quadratic inverse-chord endpoints exact. Stuttgart L−1.085861152305, gain .043734847695, U unchanged−.993984351154 width .091876801151 (32.25% reduction); BFD L−1.085292942551 gain .043551057449, U unchanged−.992441008115 width .092851934436 (31.93% reduction). Both .02 primary pass; radial-only controls .006936366557/.006859111940 fail, angular TV comparable, larger caps weaker. Nominal VMC no sigma, gaps .074911152305/.075602942551 miss .05 stretch; no exact actual model ordering, new U, energy record or phase. [STU independent FULL PASS](research/certified-Be-STU-angular-clipped-pair-residue/independent/README.md), [BFD independent FULL PASS](research/certified-Be-BFD-angular-clipped-pair-residue/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Be_q0_s0_none_stu | -217172230461/200000000000 Ha | -217172230461/200000000000 | ATOM-BE-ANGULAR-CLIPPED-PAIR-RESERVE | ready; independently exact full scalar ECP angular clipped residue lower |
+| Atom/Be_q0_s0_none_bfd | -1085292942551/1000000000000 Ha | -1085292942551/1000000000000 | ATOM-BE-ANGULAR-CLIPPED-PAIR-RESERVE | ready; independently exact full scalar ECP angular clipped residue lower |
+
+## Actual SC14 rs1 cubic-complete 96 signed second-column donor reserve (December 27)
+
+Actual balanced rs1 SC14, prior global S0/P0 full odd closure. Fixed all96 opposite K14 unit-transfer signed doubles (six cubic rotations of previous16); exact finite signed Gram and full exterior positivity, independently literal96 CAR and48×96 signed symmetry,692228 links/47 groups, spectator square sum9624 and full R24 65227 rows. L7.252965528051 total at prelocked +.10 (gain .100000000000 over current donor2), strict margin .148810151953073. Matched16/rank1 fail. Original +.01/.001 and new .10 pass; +.20/.30 nonwins. U unchanged8.058464342292, remaining nominal FCIQMC gap .706010471949, no near-MC accuracy or phase. [Independent FULL PASS](research/certified-SC14-rs1-cubic96-donor-reserve/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_14_P_7_7_1 | 7252965528051/14000000000000 Ha/e | 7252965528051/1000000000000 | HEG3D-SC14-CUBIC96-DONOR-RESERVE | ready; independently exact full continuum cubic-complete donor reserve lower |
+
+## Actual SC14 rs=.8/.9 cubic96 literal no-refit heldout reserve (December 27)
+
+Both actual global P0 ground cells, frozen rs1 signed cubic96 aggregate and full tail unchanged. Literal no-refit parent y=(404363,11059)/1e6 passes .05 and .20 stretch both, new total L14.442063933305/10.255627761072 (gain .20 each over current donor2). No-refit margins .026150897908142/.021630903689556; refit same highest gate with .9 weaker margin. Matched16 fails .05 onward; rank1 all fail; .30 nonwins. Independent all36 exact rows plus alternate36-digit scalar and full tail; 6 source pin/live, parent audited. Exact widths .584309859988/.655078146335 far from MC uncertainty, no new U or phase. [Independent FULL PASS](research/certified-SC14-rs08-rs09-cubic96-no-refit/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_14_P_7_7_0.8 | 2888412786661/2800000000000 Ha/e | 2888412786661/200000000000 | HEG3D-SC14-CUBIC96-DONOR-RESERVE | ready; independently exact full continuum cubic-complete donor reserve lower |
+| HEG3D/sc_14_P_7_7_0.9 | 640976735067/875000000000 Ha/e | 640976735067/62500000000 | HEG3D-SC14-CUBIC96-DONOR-RESERVE | ready; independently exact full continuum cubic-complete donor reserve lower |

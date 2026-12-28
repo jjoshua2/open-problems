@@ -1,0 +1,34 @@
+[
+  {
+    "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "path": "data/Atom/Be_q0_s0_none_bfd.json",
+    "ref": "main",
+    "sha": "299a70949f871934eeba39807163141a1d59bf76",
+    "fresh": "299a70949f871934eeba39807163141a1d59bf76",
+    "match": true
+  },
+  {
+    "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "path": "data/Atom/Be_q0_s0_none_bfd.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "299a70949f871934eeba39807163141a1d59bf76",
+    "fresh": "299a70949f871934eeba39807163141a1d59bf76",
+    "match": true
+  },
+  {
+    "repo": "pyscf/pyscf",
+    "path": "pyscf/gto/basis/bfd_pp.dat",
+    "ref": "v2.3.0",
+    "sha": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+    "fresh": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+    "match": true
+  },
+  {
+    "repo": "pyscf/pyscf",
+    "path": "pyscf/gto/basis/bfd_pp.dat",
+    "ref": "v2.11.0",
+    "sha": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+    "fresh": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+    "match": true
+  }
+]

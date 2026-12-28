@@ -1,0 +1,25 @@
+{
+  "status": "independent FULL PASS",
+  "author": "7637d0775a358bc624ef7840d557832ae18177c7",
+  "files": {
+    "pre": "b68b04bcf3f945a2d07b2aa19efb80f28bc66a2b",
+    "stage": "80a0a9f38e39c619d29576feb1c9467c8d676cc2",
+    "controlProposal": "2354a05baa5b0e680be148d9fba81c47d283c49f",
+    "note": "138137ce4be7a1350763ab450c03ec332018074f",
+    "build": "e81ddae3cc75a62fa30b0ce779291d54817087c4",
+    "aggregate": "ab496dccd3b7a1b20a09d2e7c18f6c4d28837775",
+    "verify": "ba74c125e63e55274308a9e76e80f6acf1ab43db",
+    "rows": "6b77c72c865eb8ea6bd7b9d934333a6ef12d7981",
+    "prior16": "a4711a3d95e91d00934ea3601d8e2b365597f10f",
+    "priorRank1": "d5868547078d02167ef072c666a22b142f102325",
+    "priorGlobal": "7025cd827e4dc16161dd2a761032c329c3832077",
+    "hist": "2cb6dcdf7b93ec587c192c35f1057e2b06de902e",
+    "source": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+    "donorSource": "52b1cd27e4ae0f99410365b7831873328eb585d9",
+    "independent.md": "03f3cbe7e59f52acabc66f3179d31564e472f7a2",
+    "independent.js": "3ea4935a9fea2c8ff94b344883c0d1ba753debc9",
+    "independent-rows.json": "3e9cf71eb4499960d9e0d66d17ff6ffc87a57ec8",
+    "independent-aggregate.json": "a18aedc423f77549d6edf888ca9c2c644d739439",
+    "fresh-source-reads.json": "8e573c9e2b9e724e53e799b312f7f358a6110d66"
+  }
+}

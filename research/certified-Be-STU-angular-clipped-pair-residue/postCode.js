@@ -1,0 +1,10 @@
+function post(qU,rem){
+const T=10n**12n,S=10n**18n,gcd=(a,b)=>{a=a<0n?-a:a;while(b)[a,b]=[b,a%b];return a},R=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let g=gcd(a,b);return[a/g,b/g]},add=(a,b)=>R(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),sub=(a,b)=>add(a,[-b[0],b[1]]),mul=(a,b)=>R(a[0]*b[0],a[1]*b[1]),div=(a,b)=>R(a[0]*b[1],a[1]*b[0]),sq=a=>mul(a,a),fl=(n,d)=>n>=0n?n/d:-((-n+d-1n)/d),ce=(n,d)=>-fl(-n,d),lo=a=>fl(a[0]*T,a[1]),up=a=>ce(a[0]*T,a[1]),cmp=(a,b)=>a[0]*b[1]-a[1]*b[0],max=(a,b)=>cmp(a,b)>=0n?a:b;
+function isqrt(n){if(n<2n)return n;let x=1n<<BigInt(Math.ceil(n.toString(2).length/2)),y;while((y=(x+n/x)>>1n)<x)x=y;return x}const sqrtlo=a=>R(isqrt(a[0]*S*S/a[1]),S),sqrtup=a=>{let x=isqrt(a[0]*S*S/a[1]);return R(x*x*a[1]===a[0]*S*S?x:x+1n,S)};
+const a=R(-564798,1000000),c=R(-422940,1000000),Delta=sub(c,a),u=R(qU,T),eps=div(sub(u,a),Delta),one=R(1),zero=R(0),prodLoss=sub(one,sq(sub(one,eps))),dist=sqrtup(prodLoss),L0=mul(R(2),a);
+if(cmp(eps,zero)<0n||cmp(eps,one)>=0n)throw Error("fidelity");
+let rows=[];for(let mode of ["angular","radial"])for(let j=0;j<3;j++){let C=R(rem.caps[j],T),p=div(R(rem[mode][j],T),C),hell=sq(max(zero,sub(sqrtlo(mul(p,sub(one,prodLoss))),sqrtup(mul(sub(one,p),prodLoss))))),tv=max(zero,sub(p,dist));
+for(let [name,eff]of [["hell",hell],["tv",tv]]){let m=mul(C,eff),lo0=0n,hi0=lo(Delta);while(hi0-lo0>1n){let k=(lo0+hi0)/2n,l=R(k,T),s=sub(Delta,l);let test=mul(Delta,add(div(sub(one,eff),s),div(eff,add(s,C))));if(cmp(test,one)<=0n)lo0=k;else hi0=k}
+rows.push({mode,C:C.join("/"),name,pq:String(lo(p)),pg:String(lo(eff)),m:String(lo(m)),gain:String(lo0),lower:String(lo(add(L0,R(lo0,T)))),next:String(hi0)})}}
+return{a:a.join("/"),c:c.join("/"),Delta:Delta.join("/"),qU:String(qU),epsUp:String(up(eps)),prodLossUp:String(up(prodLoss)),distUp:String(up(dist)),rows}}
+return post;
