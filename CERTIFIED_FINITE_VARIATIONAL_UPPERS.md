@@ -2002,3 +2002,12 @@ Distinct S3-alternating L0 pseudoscalar polynomial P4=(3|X|²−4|Y|²)(X×Z)−
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | QDot2D/harmonic_4_O_3_1_w0.28 | 3.714488556990680 effective Ha | 3.714488556990680 | Exact full-continuum non-area quartic nodal ECG rank140 |
+
+
+## Actual QDot2D N3 ω1 spectator-coupled cubic angular covariant: distinct heldout transfer (December 28)
+
+Real angular weight-one covariant Re(X_-Y_+²) is exchange-odd under the two up-electron exchange; same-degree matched radial Xx(3|X|²+4|Y|²), 26 frozen unique exponent parents, 12 additions per arm, both rank48. Exact full continuum trial **U6.367524553834417 effective Ha**, prior U6.369642389945005, strict gain≥.002117836110587. Matched radial U6.367866272361321, cubic extra≥.000341718526903; all primary, matched and nominal stretch gates PASS. Below printed projected CCSD6.36773 by .000205446165583 (no σ), not a certified exact ground comparison or accepted record. Independent alternate125-digit combinatorial moments/literal beta polynomial integration, 1686 final pairs/3762 primitive visits, all9 contracted intervals, half-complex old ticks, all 36+48+48 strict Gram shifts; full original proposal replay byte-identical 3030 pairs/6611 primitive/246 scores each. Distinct N3 covariant, not universal N4 nodal polynomial or proof of common node removal; prior Y odd difference exists. Actual spin S1/2, |L|1, COM0 previously qualified separately; lower6.1186579 unchanged, width .248866653834417. [Independent FULL PASS](research/certified-QDot2D-N3-w1-spectator-cubic-rank48/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| QDot2D/harmonic_3_O_2_1_w1 | 6.367524553834417 effective Ha | 6.367524553834417 | Exact full-continuum spectator cubic angular ECG rank48 |

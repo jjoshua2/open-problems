@@ -1,0 +1,113 @@
+{
+  "status": "AUTHOR exact three high-frequency spin and orbital exclusions PASS literal donor and refit, matched/accuracy gates PASS refit, donor accuracy NONWIN",
+  "files": {
+    "prereg.json": "541ca9478a5672545b68a55cd4bdd3df18b2216a",
+    "ECG-verify.js": "150c740e2965e37c5c278fb774fc2d406c95bfdb",
+    "proposal.js": "481a9176d2d330c9637ef3ee409aff88025fa469",
+    "inputs.json": "9129014d64cd86dc3e3f3695643112fc0f961944",
+    "rows.json": "4aec3532cd3e1d920e9eddb750ad4be24e2227a1",
+    "radial-verify.js": "0885500d856910e72fb3ee9fc5cad9d472146dee",
+    "radial-proposal.js": "995610717e14c9afd6d750111a0cbd6a3c81165e",
+    "radial-inputs.json": "6d2ad5eb1049cf3004be414638355b7dd70de166",
+    "radial-rows.json": "53f45825c83b84ed4612602bf5e97b38e79defdb",
+    "comparisons.json": "88908b065718e2b4b54dea8fd7da476c2ac32025",
+    "source-receipt.json": "7e3529162f36c8caf44b1585794ae58760b5b46f",
+    "source-1.json": "555d05a12c9cb1cac8bb316d95cc5485481be51b",
+    "source-177778.json": "d30fd919b330b4b3ab070ab9411db6d32c36b903",
+    "source-4.json": "c36a58b43fec4994acc7cd16bd095f590249dbaa",
+    "ledger-extract.json": "59d338d1109e7d6177ae45fd856af01a650e7a6d",
+    "donor-author.json": "21c49767f5fdf4174e87e0ee81af78710548be00",
+    "donor-peer.json": "cd7ab48b989f3eeee3e902c0ff843a00c1820ae1",
+    "donor-peer.md": "9c92d3fc0a87641d573209875c71dec986826787",
+    "AUTHOR.md": "850e77ecea31b45f9304fdf4d3ba043cc6290369"
+  },
+  "source": [
+    {
+      "w": "1",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "555d05a12c9cb1cac8bb316d95cc5485481be51b",
+      "params": {
+        "omega": 1,
+        "N_up": 2,
+        "N_dn": 1
+      }
+    },
+    {
+      "w": "1",
+      "ref": "main",
+      "sha": "555d05a12c9cb1cac8bb316d95cc5485481be51b",
+      "params": {
+        "omega": 1,
+        "N_up": 2,
+        "N_dn": 1
+      }
+    },
+    {
+      "w": "1.77778",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "d30fd919b330b4b3ab070ab9411db6d32c36b903",
+      "params": {
+        "omega": 1.77778,
+        "N_up": 2,
+        "N_dn": 1
+      }
+    },
+    {
+      "w": "1.77778",
+      "ref": "main",
+      "sha": "d30fd919b330b4b3ab070ab9411db6d32c36b903",
+      "params": {
+        "omega": 1.77778,
+        "N_up": 2,
+        "N_dn": 1
+      }
+    },
+    {
+      "w": "4",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "c36a58b43fec4994acc7cd16bd095f590249dbaa",
+      "params": {
+        "omega": 4,
+        "N_up": 2,
+        "N_dn": 1
+      }
+    },
+    {
+      "w": "4",
+      "ref": "main",
+      "sha": "c36a58b43fec4994acc7cd16bd095f590249dbaa",
+      "params": {
+        "omega": 4,
+        "N_up": 2,
+        "N_dn": 1
+      }
+    }
+  ],
+  "ledger": {
+    "upper": "91e914bfe593f2ee9249e202ca18576e83031c00",
+    "lower": "054a225f947c7b83b6dc70c707ac6344a0d75cf0",
+    "rows": [
+      {
+        "id": "QDot2D/harmonic_3_O_2_1_w1",
+        "U": [],
+        "L": [
+          "QDot2D/harmonic_3_O_2_1_w1,61186579/10000000,61186579/10000000,6.1186579,6.1186579,1,QD3-HOPF-BARTA,\"ready, exact independent replay\",Three-electron quantum-dot hyperangular plus radial lower bounds (2026-12-25 UTC),5711,2,801428dde757cb5bd3b1853774d125cf86c27dd3,https://github.com/jjoshua2/open-problems/blob/5f1aa7e30e40e4ff582048d5ea97f73d751f15c5/CERTIFIED_LOWER_BOUNDS.md#L5711"
+        ]
+      },
+      {
+        "id": "QDot2D/harmonic_3_O_2_1_w1.77778",
+        "U": [],
+        "L": [
+          "QDot2D/harmonic_3_O_2_1_w1.77778,1005458841/100000000,1005458841/100000000,10.05458841,10.05458841,1,QD3-HOPF-BARTA,\"ready, exact independent replay\",Three-electron quantum-dot hyperangular plus radial lower bounds (2026-12-25 UTC),5712,2,801428dde757cb5bd3b1853774d125cf86c27dd3,https://github.com/jjoshua2/open-problems/blob/5f1aa7e30e40e4ff582048d5ea97f73d751f15c5/CERTIFIED_LOWER_BOUNDS.md#L5712"
+        ]
+      },
+      {
+        "id": "QDot2D/harmonic_3_O_2_1_w4",
+        "U": [],
+        "L": [
+          "QDot2D/harmonic_3_O_2_1_w4,25785203/1250000,25785203/1250000,20.6281624,20.6281624,1,QD3-HOPF-BARTA,\"ready, exact independent replay\",Three-electron quantum-dot hyperangular plus radial lower bounds (2026-12-25 UTC),5713,2,801428dde757cb5bd3b1853774d125cf86c27dd3,https://github.com/jjoshua2/open-problems/blob/5f1aa7e30e40e4ff582048d5ea97f73d751f15c5/CERTIFIED_LOWER_BOUNDS.md#L5713"
+        ]
+      }
+    ]
+  }
+}

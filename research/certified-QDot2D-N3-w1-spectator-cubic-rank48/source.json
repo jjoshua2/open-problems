@@ -1,0 +1,66 @@
+{
+  "model": "QDot2D",
+  "lattice": "harmonic",
+  "n_sites": 3,
+  "boundary": "O",
+  "params": {
+    "omega": 1,
+    "N_up": 2,
+    "N_dn": 1
+  },
+  "instance_id": "QDot2D/harmonic_3_O_2_1_w1",
+  "rows": [
+    {
+      "energy": 6.36773,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 3,
+      "einf": null,
+      "v_score": null,
+      "method": "CCSD",
+      "ansatz": null,
+      "method_detail": "harmonic-oscillator basis, R = 10 major shells",
+      "method_as_published": "CCSD, harmonic-oscillator basis, R = 10 major shells",
+      "family": "FCIQMC / CC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "Waltersson, Wesslén & Lindroth, Performance of the coupled-cluster singles and doubles method applied to two-dimensional quantum dots, Phys. Rev. B 87, 035112 (2013), doi:10.1103/PhysRevB.87.035112, arXiv:1004.4081",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-11-29",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-29",
+        "method": "arXiv:1004.4081: the publisher PDF's text layer (Phys. Rev. B 87, 035112; not committed), line 305; single reading (2026-11-29), checked against an independent reader's list",
+        "reported_as": "6.367 73",
+        "note": "Table I, N = 3, ħω = 11.857 20 meV, R = 10, column CCSD (This work); no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = ħω/11.857 20 meV to the printed digits (at most 6; ruled 2026-11-29); Tables I and II in units of ħω (scale = 1/ω), Tables III and IV in a.u.*.",
+        "secondary_of": null
+      }
+    },
+    {
+      "energy": 6.37292,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 3,
+      "einf": null,
+      "v_score": null,
+      "method": "CCSD",
+      "ansatz": null,
+      "method_detail": "harmonic-oscillator basis, R = 7 major shells",
+      "method_as_published": "CCSD, harmonic-oscillator basis, R = 7 major shells",
+      "family": "FCIQMC / CC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "Waltersson, Wesslén & Lindroth, Performance of the coupled-cluster singles and doubles method applied to two-dimensional quantum dots, Phys. Rev. B 87, 035112 (2013), doi:10.1103/PhysRevB.87.035112, arXiv:1004.4081",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-11-29",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-29",
+        "method": "arXiv:1004.4081: the publisher PDF's text layer (Phys. Rev. B 87, 035112; not committed), line 337; single reading (2026-11-29), checked against an independent reader's list",
+        "reported_as": "6.372 92",
+        "note": "Table II, N = 3, |11>, ħω = 11.857 20 meV, column CCSD; no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = ħω/11.857 20 meV to the printed digits (at most 6; ruled 2026-11-29); Tables I and II in units of ħω (scale = 1/ω), Tables III and IV in a.u.*.",
+        "secondary_of": null
+      }
+    }
+  ]
+}
