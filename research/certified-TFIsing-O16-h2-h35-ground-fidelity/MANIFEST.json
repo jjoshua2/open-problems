@@ -1,0 +1,12 @@
+{
+  "status": "physical fidelity primary PASS, comparator relative NONWIN",
+  "prelock": "64e2e0d3f3e8186974dc62e0d1d4e1459aa2afbd",
+  "q": [
+    "38268c5c8789dcc1485ee3fb1b6f0b933a64e246",
+    "68ebdcc2b787341ed35ca5092308a42a532da5b6"
+  ],
+  "prior": "4a3c383e3d564aec0674d993244f8d3d125e7c8f",
+  "code": "320b07665eb09e777ed9b076653d831370913f13",
+  "rows": "e429f1d20f4200320a1fa6f04712cf14107c4ec6",
+  "note": "356f927f75a354cf26182fccdc3a4b6b47716952"
+}

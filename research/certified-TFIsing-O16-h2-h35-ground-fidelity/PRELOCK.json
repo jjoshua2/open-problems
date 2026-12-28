@@ -1,0 +1,19 @@
+{
+  "index": "fad8aad0701aa63644ce147b26f8f7cd61580a72",
+  "pair": [
+    "TFIsing/square_16_O_2",
+    "TFIsing/square_16_O_3.5"
+  ],
+  "source": [
+    "60b40c9f58619446d48152b51bc38084f00dd2e7",
+    "5a0f1defe06af42cd70c2ec5cd0ec597f0e4dfb0"
+  ],
+  "prior": "4a3c383e3d564aec0674d993244f8d3d125e7c8f",
+  "q": [
+    "38268c5c8789dcc1485ee3fb1b6f0b933a64e246",
+    "68ebdcc2b787341ed35ca5092308a42a532da5b6"
+  ],
+  "geometry": "4x4 O 24 bonds Pauli J=1 exact full even A1 ground",
+  "candidate": "expand frozen positive q each all32768 even masks, exact N,H,H² and overlap. Full even second pole from prior codim1 deletion; excited probability <=variance/(pole−Rayleigh)^2, norm error <=sqrt(2p); Lipschitz overlap, square exact directed. Compare matched same overlap using energy+global gap only angles from strongest already independently qualified old exact ground lower and global gap. Additionally cross Rayleigh control lower only if useful, no new optimizer.",
+  "gates": "true squared overlap interval width≤1e-5 and upper<.99, lower≥.5 stretch, candidate width at least 2× narrower than energy+gap-only angle comparator. All exact source and full domains, no phase interpretation. Preserve nonwin."
+}

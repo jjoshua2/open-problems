@@ -1,0 +1,13 @@
+function peer(chunks){
+let q=chunks.map(s=>JSON.parse(s).q),bonds=[],pc=w=>{let n=0;for(;w;w&=w-1)n++;return n},trans=(w,op)=>{let m=0;for(let i=0;i<16;i++)if(w&(1<<i)){let x=i%4,y=i>>2;let j=op===0?4*x+3-y:4*y+3-x;m|=1<<j}return m};
+for(let y=0;y<4;y++)for(let x=0;x<4;x++){let j=4*y+x;if(x<3)bonds.push((1<<j)+(1<<(j+1)));if(y<3)bonds.push((1<<j)+(1<<(j+4)))}
+let owner=new Int32Array(65536).fill(-1),orb=[],hist={};for(let w=0;w<65536;w++)if(owner[w]<0){let i=orb.length,a=[w];owner[w]=i;for(let j=0;j<a.length;j++)for(let op of [0,1]){let t=trans(a[j],op);if(owner[t]<0){owner[t]=i;a.push(t)}else if(owner[t]!==i)throw Error('orbit')}orb.push(a);hist[a.length]=(hist[a.length]||0)+1}
+let full=q.map(a=>Array.from(owner,i=>{if(!Number.isSafeInteger(a[i]))throw Error('q precision');return BigInt(a[i])})),data=[];
+for(let [i,v]of full.entries()){let h2=i?7:4,Hv=Array(65536).fill(0n),N=0n,H=0n,H2=0n,X=0n,rows=0;for(let w=0;w<65536;w++){let n=pc(w),a=v[w];if(n%2){if(a)throw Error('odd');continue}if(a<=0n)throw Error('nonpositive');let x=BigInt(16-2*n);Hv[w]-=BigInt(h2)*x*a;for(let b of bonds)Hv[w^b]-=2n*a;N+=a*a;X+=x*a*a;rows++}for(let w=0;w<65536;w++){if(pc(w)%2&&Hv[w])throw Error('odd residual');H+=v[w]*Hv[w];H2+=Hv[w]*Hv[w]}data.push({N,H,H2,X,rows,V:N*H2-H*H})}
+let O=full[0].reduce((s,x,i)=>s+x*full[1][i],0n);
+let S=10n**40n,U=10n**15n,T=10n**12n,root=n=>{if(!n)return 0n;let x=1n<<BigInt(Math.ceil(n.toString(2).length/2));for(;;){let y=(x+n/x)/2n;if(y>=x)return x;x=y}},ratRoot=(a,b)=>{let f=root(a*S*S/b);return [f,f*f*b===a*S*S?f:f+1n]},prior=[[-529311905073599964589528413015247162000726532072n,14741084119238074232330648592640363454428593691n,-34582715283076n,385921219898n],[-17912688906362801531645957865078752500692692853901n,309777503423347766477738519436737193759607299641n,-50468740081122n,3440352905442n]];
+let errors=data.map((d,i)=>{let [ln,ld,b,gap]=prior[i],den=2n*d.N*b-d.H*T,pNum=d.V*T*T,pDen=den*den,en=(d.H*ld-2n*d.N*ln)*T,ed=2n*d.N*ld*gap;if(den<=0n||en<0n)throw Error('prior');return {err:ratRoot(2n*pNum,pDen)[1],errE:ratRoot(2n*en,ed)[1],prob:[pNum,pDen],energyProb:[en,ed]}})
+let sa=ratRoot(O*O,data[0].N*data[1].N),interval=err=>{let a=sa[0]-err,b=sa[1]+err;if(a<0n)a=0n;if(b>S)b=S;return [a*a*U/(S*S),(b*b*U+S*S-1n)/(S*S)]},candidate=interval(errors[0].err+errors[1].err),control=interval(errors[0].errE+errors[1].errE);
+return JSON.parse(JSON.stringify({orbits:orb.length,hist,bonds:bonds.length,states:data.map((d,i)=>({...d,...errors[i]})),O,overlapAmp:sa,candidate,control,width:candidate[1]-candidate[0],controlWidth:control[1]-control[0]},(_,x)=>typeof x==='bigint'?String(x):x))
+}
+// peer([rawGroundChunkH2,rawGroundChunkH35]); each raw JSON string.

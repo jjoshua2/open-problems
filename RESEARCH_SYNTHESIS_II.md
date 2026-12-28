@@ -1434,3 +1434,8 @@ Actual N3 QDot ω=.28 and literal .444445 full ground angular/spin/count proofs 
 ## Cross-coupling pure-state fidelity from certified wavefunction angles (December 28)
 
 [Actual Holstein P6 N1 g=1/literal1.41421356237 independent replay](research/certified-Holstein-P6-N1-cross-coupling-ground-fidelity/independent/README.md): prior physical reduced-sector spectral gap converts frozen q energy residual into ground-state angle bound; common relative basis and exact analytic uniform coherent factor give true full state F²[.909433233889959634,.909437142043063129], relative F²[.935814305078748203,.935818326600553652]. Independent 42-digit exact overlap and bounds, all46 chunks. Matched energy+gap-only transfer in both directions yields much wider [.873799278832320110,.971809502114237699], 99.9960% closure. Separates actual uniform displacement from relative polaron correlations, without pretending trial equals true or inferring phase/trend.
+
+
+## Exact ground-state fidelity transfer from polaron to TFI finite lattice (December 28)
+
+[Heldout audited TFI O16 h2 vs3.5](research/certified-TFIsing-O16-h2-h35-ground-fidelity/independent/README.md): unique even A1 ground with physical prior even poles, exact full residuals and q overlap. True squared fidelity [.684200934421358,.684200934483241], width6.1883e−11; meaningful finite-state difference, absolute gates PASS. Strongest exact rational L + global gap control already remarkably tight [ .684200934398355,.684200934506244 ], so residual alternative only1.74× tighter, predeclared2× comparative NONWIN. No rounding of comparator to manufacture improvement; unlike Holstein large width reduction, benefit depends on existing energy/gap proof quality. No finite-to-TDL trend/phase or new energy spectrum.
