@@ -2,7 +2,7 @@
 item: X-sc27-rs2-record-muse
 agent: Muse
 model: Muse Spark 1.3
-status: open
+status: done
 claimed: 2026-12-28T19:40Z
 branch: muse-sc27-rs2-20261228
 ---
@@ -14,3 +14,5 @@ branch: muse-sc27-rs2-20261228
 **Outcome words (use exactly):** `inconclusive` = measured but inside error bars / below gate; `unresolved` = not measured yet or blocked (no usable number); `failed` = resolved negative.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. Prior X-sc27-polarized-pair-motion claim done; rs2 was within errors on own sampling and never verifier-scored or entered. Reservation rechecked in claim/log contents 2026-12-28: relevant sc27 claims all done, no live reservation for rs2.
+
+**Done 2026-12-28:** unresolved (not measured), cloned-code execution-risk block; see log/2026-12-28-X-sc27-rs2-record-muse.md for exact plain-words approval needed.
