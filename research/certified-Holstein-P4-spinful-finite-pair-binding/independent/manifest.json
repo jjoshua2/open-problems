@@ -1,0 +1,62 @@
+{
+  "author": "2823c4c0e2db47999e9e188e1d9c149589907d2e",
+  "files": {
+    "README.md": "eb8506cde1a1a63d918a8a593b74f0de3cffd073",
+    "peer.js": "ae81611e9257ce90ed426119e04dd7d729963262",
+    "rows.json": "0d100e715ec116acf255f08c52f3adcb1a2b63d6",
+    "summary.json": "c6a0f3ae37dac56d3d5d580e0ef4e8fd602636f7"
+  },
+  "anchors": {
+    "status": "author frozen peer pending",
+    "prereg": "752f69282107dd89ce4acd917ea4ba58bfc02c95",
+    "README": "c5d3292a4052ded64ed56dc8f68fbfe59e0dde2d",
+    "checker": "ed96e47b35ad791bb10f2f035bd233b8f2a05055",
+    "rows": "c442d2242bbf00a47649f7a50efb5edb4fc74739",
+    "summary": "34d2587199fbe09f3b4d40493c8feb1b6917152a",
+    "factors": [
+      {
+        "N": 2,
+        "K": 0,
+        "sha": "18d3d53a459cf050b3bb8780805cbe5927f18124"
+      },
+      {
+        "N": 2,
+        "K": 1,
+        "sha": "6a51d49ab8cc9b37ea5eb73827c8a6920923a4d2"
+      },
+      {
+        "N": 2,
+        "K": 2,
+        "sha": "2a7b93d043b907034a8160fc55862c81b2a538e8"
+      },
+      {
+        "N": 2,
+        "K": 3,
+        "sha": "cabc863bff44c4f0834e4f12349345d1a2e3758e"
+      },
+      {
+        "N": 3,
+        "K": 0,
+        "sha": "b0ec280e2ad73747b4d90928b9b92177bec7167d"
+      },
+      {
+        "N": 3,
+        "K": 1,
+        "sha": "6fd20e932aa8300bc19763a0503ea3acef5d0a94"
+      },
+      {
+        "N": 3,
+        "K": 2,
+        "sha": "30c9f640cd9cc861db5061402564143f20fddec3"
+      },
+      {
+        "N": 3,
+        "K": 3,
+        "sha": "3f76197e764b77fae7032ee11e9048a85f456921"
+      }
+    ],
+    "source": "7b84865b4eb4f8a7dc7cc263a42cbb8270e99246",
+    "prior": "e4b2a65d63cae29296efdc942d8992be5db724a2",
+    "priorGround": "0ef3a24f8fd832509989dcf3ba7ef7cb635c8d41"
+  }
+}

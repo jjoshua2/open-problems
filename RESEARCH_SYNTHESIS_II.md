@@ -717,3 +717,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Exact inverse completion-square response remains precise beyond small algebraic spectra
 
 [Independent FULL PASS](research/certified-Hubbard-P10-U4-neutral-staggered-response/independent/README.md): P10 ground fidelity and full signed CAR allow rigorous neutral susceptibility to 1.3e−7/4.5e−9 interval width using frozen response vectors, exact residual bounds and source error. Raw ratio72.088; even physical S_z normalization retains >18.02, compare matched Jensen and universal gap controls. Transfer from O4 spectral-projector/resolvent verification into larger graph without exact all-spectrum diagonalization, not a first-level or phase claim.
+
+## Positive finite pair binding in Holstein versus negative finite Hubbard calibration
+
+[Independent FULL PASS](research/certified-Holstein-P4-spinful-finite-pair-binding/independent/README.md): full infinite oscillator charged auxiliary sectors and exact PH displacement give finite single/pair charge gaps and strictly positive two-particle binding. Contrast actual O4 U4 Hubbard negative diagnostic as a separate Hamiltonian, not matched coupling or phase transition. Strict full-square controls fail, exact Schur improves. This is finite energetic pairing only, not coherent superconducting response or a grand-canonical plateau.
