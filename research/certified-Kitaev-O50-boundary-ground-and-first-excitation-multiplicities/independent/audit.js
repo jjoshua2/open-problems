@@ -1,0 +1,29 @@
+function audit(ref){
+const n=25,L=5,idx=(x,y)=>x*L+y,coords=Array.from({length:n},(_,i)=>[Math.floor(i/L),i%L]),E=[];
+for(let [c,dx,dy]of [[2,0,0],[1,0,-1],[0,-1,0]])for(let [x,y]of coords.slice().reverse()){let a=x+dx,b=y+dy;if(a>=0&&b>=0&&a<L&&b<L)E.push([idx(x,y),n+idx(a,b),c])}
+if(E.length!==65||new Set(E.map(e=>e.slice(0,2).join())).size!==65)throw Error("edges");let adj=Array.from({length:50},()=>[]);E.forEach(([a,b],j)=>{adj[a].push(j);adj[b].push(j)});const other=(j,a)=>E[j][0]+E[j][1]-a;
+let q=[0],seen=new Set(q),tree=[];for(let a of q)for(let j of adj[a]){let b=other(j,a);if(!seen.has(b)){seen.add(b);q.push(b);tree.push(j)}}if(seen.size!==50||tree.length!==49)throw Error("connectivity");
+let faces=[];for(let a=0;a<n;a++){let x=a,walk=[];for(let c of [0,1,2,0,1,2]){let j=adj[x].find(j=>E[j][2]===c);if(j===undefined){x=-1;break}walk.push(j);x=other(j,x)}if(x===a&&new Set(walk).size===6)faces.push(walk)}if(faces.length!==16)throw Error("faces");
+let piv=new Map;for(let w of faces){let x=w.reduce((p,j)=>p^(1n<<BigInt(j)),0n);while(x){let b=x.toString(2).length-1;if(piv.has(b))x^=piv.get(b);else{piv.set(b,x);break}}}if(piv.size!==16||E.length-tree.length!==16)throw Error("unique flux-free");
+let used=new Set;for(let[a,b,c]of E){for(let k of[4*a+c,4*b+c]){if(used.has(k))throw Error("used dup");used.add(k)}}let dangling=Array.from({length:200},(_,i)=>i).filter(i=>i%4!==3&&!used.has(i)),dp=[];for(let i=0;i<dangling.length;i+=2)dp.push(dangling.slice(i,i+2));
+if(dangling.length!==20||used.size!==130)throw Error("dangling");
+const pop=x=>{let k=0;while(x){x&=x-1n;k++}return k},phase=(p=0)=>[p,0n],gen=i=>[0,1n<<BigInt(i)],mul=(a,b)=>{let inv=0,x=b[1];while(x){let t=x&-x;inv+=pop(a[1]&~(2n*t-1n));x-=t}return[(a[0]+b[0]+2*inv)%4,a[1]^b[1]]},word=(ids,p=0)=>ids.reduce((a,i)=>mul(a,gen(i)),phase(p)),eq=(a,b)=>a[0]===b[0]&&a[1]===b[1],prod=a=>a.reduce(mul,phase()),U=j=>{let[a,b,c]=E[j];return word([4*a+c,4*b+c],1)},D=i=>word([4*i,4*i+1,4*i+2,4*i+3]),sigma=(i,c)=>word([4*i+c,4*i+3],1),matter=i=>word([4*i+3,4*(n+i)+3],1),dang=i=>word(dp[i],1);
+for(let[a,b,c]of E){let j=E.findIndex(e=>e[0]===a&&e[1]===b&&e[2]===c);if(!eq(mul(sigma(a,c),sigma(b,c)),mul(phase(2),mul(U(j),word([4*a+3,4*b+3],1)))))throw Error("bond")}
+for(let i=0;i<50;i++){if(!eq(mul(D(i),D(i)),phase())||!eq(mul(sigma(i,0),sigma(i,1)),mul(phase(1),mul(sigma(i,2),D(i)))))throw Error("pauli");for(let j=0;j<E.length;j++){let v=E[j].slice(0,2).includes(i)?mul(phase(2),U(j)):U(j);if(!eq(mul(mul(D(i),U(j)),D(i)),v))throw Error("gauge");}}
+for(let f of faces){let s=new Map;for(let j of f){let[a,b,c]=E[j];for(let x of[a,b]){if(!s.has(x))s.set(x,[]);s.get(x).push(c)}}let W=prod([...s].map(([i,c])=>sigma(i,[0,1,2].find(x=>!c.includes(x))))),dd=prod([...s.keys()].map(D));if(!eq(mul(W,dd),prod(f.map(U))))throw Error("plaquette")}
+let allD=prod(Array.from({length:50},(_,i)=>D(i))),complete=prod([...E.map((_,j)=>U(j)),...dp.map((_,i)=>dang(i)),...coords.map((_,i)=>matter(i))]);if(!eq(allD,mul(phase(2),complete))||pop(complete[1])!==200)throw Error("global sign");
+// Dangling bilinears commute with each gauge and every actual matter hopping term (all disjoint even Clifford).
+for(let i=0;i<dp.length;i++)for(let [j,[a,b,c]]of E.entries()){let d=dang(i),m=word([4*a+3,4*b+3],1);if(!eq(mul(d,U(j)),mul(U(j),d))||!eq(mul(d,m),mul(m,d)))throw Error("dangling commutation")}
+let B=Array.from({length:n},()=>Array(n).fill(0n));for(let[a,b]of E)B[a][b-n]=1n;if(B.some((r,i)=>r[i]!==1n||r.slice(i+1).some(x=>x)))throw Error("det1");
+let C=B.map(a=>B.map(b=>a.reduce((p,v,j)=>p+v*b[j],0n))),S=10n**14n;
+const gcd=(a,b)=>{a=a<0n?-a:a;b=b<0n?-b:b;while(b){let t=a%b;a=b;b=t}return a},rat=(a,b=1n)=>{if(b<0n){a=-a;b=-b}if(!b)throw Error("zero quotient");let g=gcd(a,b);return[a/g,b/g]},sub=(a,b)=>rat(a[0]*b[1]-b[0]*a[1],a[1]*b[1]),mulQ=(a,b)=>rat(a[0]*b[0],a[1]*b[1]),div=(a,b)=>rat(a[0]*b[1],a[1]*b[0]);
+function inertia(t){let a=C.map((r,i)=>r.map((v,j)=>rat(S*v-(i===j?t:0n)))),d=[],pivots=[],pr=rat(1n),neg=0;for(let k=0;k<n;k++){let z=a[k][k];if(!z[0])throw Error("zero principal pivot");d.push(z);if(z[0]<0n)neg++;pr=mulQ(pr,z);if(pr[1]!==1n)throw Error("det principal");pivots.push(pr[0]);for(let i=k+1;i<n;i++)for(let j=i;j<n;j++){a[i][j]=sub(a[i][j],div(mulQ(a[i][k],a[j][k]),z));a[j][i]=a[i][j]}}return{neg,pivots,d}}
+let check=[];for(let [key,r]of [["lambdaMin",ref.lambdaMin],["lambdaSecond",ref.lambdaSecond]]){let lo=BigInt(r.lo),hi=BigInt(r.hi),low=inertia(lo),high=inertia(hi);if(hi-lo!==1n||low.neg!==r.lowInertia.neg||high.neg!==r.highInertia.neg||high.neg!==low.neg+1||low.pivots.map(String).join()!==r.lowInertia.pivots.join()||high.pivots.map(String).join()!==r.highInertia.pivots.join())throw Error("inertia "+key);check.push({lo,hi,low,high})}
+if(check[0].low.neg!==0||check[1].low.neg!==1||check[1].lo<=check[0].hi)throw Error("simple");
+const F=10n**55n,sqrt=x=>{let l=0n,h=1n<<BigInt(Math.ceil(x.toString(2).length/2)+1);while(h-l>1n){let m=(l+h)/2n;if(m*m<=x)l=m;else h=m}return[l,l*l===x?l:h]},s=check.map(r=>[sqrt(r.lo*F*F/S)[0],sqrt(r.hi*F*F/S)[1]]);
+for(let [i,k]of ["sMin","sSecond"].entries()){let a=ref[k].map(BigInt);if(s[i][0]<a[0]*10n**15n||s[i][1]>a[1]*10n**15n)throw Error("sqrt nesting")}
+let gap=s[0].map(x=>2n*x),physical=[gap[0]/4n,(gap[1]+3n)/4n],wrong=[2n*(s[0][0]+s[1][0]),2n*(s[0][1]+s[1][1])],vortex=880793n*10n**48n;
+let nG=122613928872807892095793n,dG=3434448351397208743288n,nV=4667883n,dV=131072n,nD=nG*dV-nV*dG,dD=dG*dV;
+if(nD*10000000n<880793n*dD||gap[1]>=vortex||gap[0]<=0n||gap[1]-gap[0]>F/100000000n||wrong[0]<=vortex)throw Error("gates");
+return JSON.parse(JSON.stringify({scale:F,edges:E.length,tRank:tree.length,faceRank:piv.size,dangling,globalSign:-1,detB:1,check,s,gap,physical,wrong,vortex,priorVortexExact:[nD,dD],groundMultiplicity:2n**9n,firstMultiplicity:2n**9n,gaugeClasses:2n**16n,dimPerClass:2n**34n,physicalHilbert:2n**50n},(_,x)=>typeof x==="bigint"?String(x):x))
+}
