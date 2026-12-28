@@ -47,7 +47,7 @@ How to add an entry: [README.md](README.md).
 | [Smooth cap for the positive squared-displacement Jastrow term](formulas/capped-displacement-square.md) | ours | derived | HEG2D | E-049, E-050, E-089, E-090, V-053, F-095 |
 | [One response direction for all charge-shell changes](formulas/charge-shell-response-row.md) | ours | derived | HEG2D | E-069, E-070, E-085, F-076 |
 | [Carry a fitted charge Jastrow to another particle number](formulas/charge-transfer-across-size.md) | ours | mismatch | HEG2D | V-057, V-058, F-066, F-069, F-070, E-059 … |
-| [cluster_cover_entropy_independent_audit](formulas/cluster_cover_entropy_independent_audit.md) |  |  |  |  |
+| [Independent audit of the cluster-cover entropy bound](formulas/cluster_cover_entropy_independent_audit.md) | ours | checked | Hubbard, method |  |
 | [Oscillator price of the motion, amplitude and their interaction](formulas/collective-oscillator-costs.md) | ours | derived | HEG2D | E-063, E-070, E-085, F-072, F-074, F-079 |
 | [Exact singlet projection of a collinear Slater determinant](formulas/collinear-singlet-pencil.md) | ours | derived | HEG2D, HEG3D | Q-06 |
 | [How two verifier runs become one entry](formulas/combining-two-measurements.md) | standard | checked | all | E-137, E-138 |
@@ -86,7 +86,7 @@ How to add an entry: [README.md](README.md).
 | [Starting charge shells: RPA minus what the state already has](formulas/finite-shell-jastrow-start.md) | ours | derived | HEG2D | V-065, V-066, E-082, F-090 |
 | [Leading finite-size corrections for the 2D electron gas](formulas/finite-size-2d-long-wave.md) | paper | mismatch | HEG2D |  |
 | [Spin peak and cost of a winding singlet at fixed wavevector](formulas/fixed-q-spin-winding.md) | ours | derived | HEG2D | O-03, V-001, F-109 |
-| [fixed-sector-cluster-cover-entropy](formulas/fixed-sector-cluster-cover-entropy.md) |  |  |  |  |
+| [Fixed-sector cluster-cover entropy bound](formulas/fixed-sector-cluster-cover-entropy.md) | ours | checked | Hubbard, method |  |
 | [Extend amplitude and kinetic prices to longer flows from two fitted lengths](formulas/flow-length-continuation.md) | ours | derived | HEG2D | E-074, E-075, E-076, E-077 |
 | [Probe noise of the flow determinant grows linearly in N at fixed step strength](formulas/flow-probe-noise-scaling.md) | ours | derived | HEG2D | E-166, O-46 |
 | [Determinant of one flow step from local blocks and one positive random probe](formulas/flow-volume-local-blocks.md) | ours | derived | HEG2D | E-166 |
@@ -198,7 +198,7 @@ How to add an entry: [README.md](README.md).
 | [Energy of a total-spin singlet built on a polarized state](formulas/singlet-projection-energy.md) | ours | derived | HEG2D, HEG3D | V-001, E-148, E-147, E-146, E-006, V-072 … |
 | [The 36-parameter Slater-Jastrow-backflow base state, term by term](formulas/sjb-base-state.md) | standard | checked | HEG2D, HEG3D | V-023, V-067, V-071, E-114, F-034, F-095 |
 | [Soft upper limit on a logarithmic amplitude gate](formulas/smooth-ceiling-on-scalar-gate.md) | ours | derived | HEG2D | Q-06 |
-| [Smooth periodic pair distance for Jastrow/backflow terms, and the MIC kink trap](formulas/smooth-periodic-pair-distance.md) | ours | derived | HEG3D, HEG2D | X-refit-sc19-rs50-muse |
+| [Smooth periodic pair distance for Jastrow/backflow terms, and the MIC kink trap](formulas/smooth-periodic-pair-distance.md) | ours | derived | HEG3D, HEG2D | F-219 |
 | [Null models for a suspected transition: cube rule, covariance transfer and cumulants](formulas/smooth-response-null-models.md) | ours | derived | HEG2D | V-008, V-005, V-006, E-011, V-003, E-004 … |
 | [Three-electron angular features in 3D from solid harmonics](formulas/solid-harmonic-three-body-3d.md) | ours | checked | HEG3D | E-112, F-130 |
 | [Interpolation weight between P+Q and spectral outer amplitudes](formulas/spectral-interpolation-weight.md) | ours | derived | HEG2D | O-16, V-052, F-060, E-051 |

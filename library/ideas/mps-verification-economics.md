@@ -2,8 +2,8 @@
 title: exact-MPS verification is hundreds of times cheaper than the dense cost model suggests
 state: works
 models: tJ, Hubbard, J1J2, Heisenberg, TFIsing
-formulas: variance-power-extrapolation
-code: verifier-mps-symmetry-blocks
+formulas: mps-variance-power-law
+code: mps-symmetry-blocks
 experiments: E-241
 carries_to: Hubbard, J1J2, Heisenberg, TFIsing
 carry_tried: yes

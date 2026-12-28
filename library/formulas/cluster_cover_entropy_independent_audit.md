@@ -1,3 +1,14 @@
+---
+title: Independent audit of the cluster-cover entropy bound
+origin: ours
+models: Hubbard, method
+status: checked
+checked_how: 226 exact replays and three planted faults, by the audit on this page
+carries_to: tJ, HubbardHolstein
+carry_tried: partly
+added: 2026-12-25, header added by the index on 2026-12-28
+---
+
 # Independent cluster-cover entropy theorem audit (PASS; proposed follow-on remains untested)
 
 Pinned author theorem 41eb4e517e7d5410e980eb4bff303cc378982592 and BigInt checker b1e66f972323dfe7d0321e8c60934f4aee151a7a.

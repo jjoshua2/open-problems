@@ -8,7 +8,7 @@ licence: Apache-2.0
 models: HEG3D
 formulas:
 tests: FD local energy, periodicity, swap, compression, crowded starts; log/2026-12-24-X-refit-sc7-rs100-muse.md
-experiments: X-refit-sc7-rs20-muse, X-refit-sc7-rs100-muse
+experiments: F-217
 added: 2026-12-24, Muse
 ---
 

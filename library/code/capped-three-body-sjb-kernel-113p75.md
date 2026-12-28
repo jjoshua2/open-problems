@@ -8,7 +8,7 @@ licence: Apache-2.0
 models: HEG2D
 formulas: crowding-term
 tests: log|psi| parity with exported JAX state exact on sampled configs; rng_u denominator audited; Ewald Madelung included, 1.4L cutoff; see log X-refit-113p75-ext49-muse
-experiments: X-refit-113p75-ext49-muse
+experiments: F-214
 added: 2026-12-24, Muse
 ---
 

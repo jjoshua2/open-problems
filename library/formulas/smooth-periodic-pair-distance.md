@@ -3,8 +3,9 @@ title: Smooth periodic pair distance for Jastrow/backflow terms, and the MIC kin
 origin: ours
 models: HEG3D, HEG2D
 status: derived
+checked_how: the kink was measured by Muse on Dec 24, about 1700 uHa/e too low at 19 electrons, rs 50; the expansion was derived, not checked again
 added: 2026-12-24, Muse (Muse Spark 1.3)
-experiments: X-refit-sc19-rs50-muse
+experiments: F-219
 ---
 
 Pair terms built on the minimum-image distance r_MIC (e.g. exp(-r_MIC/w)) are

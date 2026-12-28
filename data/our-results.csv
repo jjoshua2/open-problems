@@ -366,6 +366,7 @@ Hubbard/rectangular-4x16_64_PO_30_2,entered,-1.2201876833,0.0000127784,sampling,
 Hubbard/rectangular-4x16_64_PO_30_8,entered,-0.6380015172,0.0000073966,sampling,522,log/2026-12-24-X-hubbard-strips-sampled-Claude.md
 Hubbard/rectangular-4x16_64_PO_32_2,entered,-1.1712795130,0.0000076639,sampling,521,log/2026-12-24-X-hubbard-strips-sampled-Claude.md
 Hubbard/rectangular-4x16_64_PO_32_8,not submitted,-0.514414,,deterministic,,log/2026-12-24-X-hubbard-strips-dmrg-Claude.md
+Hubbard/rectangular-4x16_64_P_28_8,not submitted,-0.76303334,0.00023003,short run,,log/2026-12-27-X-hubbard-4x16-p-28-8-approved-MUSE.md
 Hubbard/rectangular-4x24_96_P_40_4,entered,-1.083196,0.000060,short run,422,log/2026-12-24-X-hubbard-4x24-sixth-holes-CLAUDE.md
 Hubbard/rectangular-6x16_96_P_42_8,entered,-0.760047,2.4e-05,passed,225,log/2026-12-25-X-hubbard-stripe-shift-sum-CLAUDE.md
 Hubbard/rectangular-6x32_192_P_84_8,entered,-0.758635,2e-05,passed,287,entry text of #287
@@ -398,7 +399,7 @@ Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2,entered,-0.747142,0.000180,short run
 Hubbard/rectangular-8x16_128_P_56_8,entered,-0.759058,3.7e-05,short run,313,entry text of #313
 Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2,entered,-0.743581,8.7e-05,short run,316,entry text of #316
 Hubbard/rectangular-8x18_144_P_63_8_t12_-0.2,started,,,,,claims/X-hubbard-tprime-0.2-cells.md
-Hubbard/rectangular-8x20_160_P_70_8_t12_-0.2,started,,,,,claims/X-hubbard-tprime-0.2-cells.md
+Hubbard/rectangular-8x20_160_P_70_8_t12_-0.2,not submitted,-0.740494,0.000812,sampling,,log/2026-12-27-X-hubbard-tprime-8x20-approved-MUSE.md
 Hubbard/rectangular-8x24_192_P_84_8,entered,-0.757417,7.6e-05,short run,314,entry text of #314
 Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2,entered,-0.74322,6e-05,short run,317,entry text of #317
 Hubbard/rectangular-8x32_256_P_112_8,entered,-0.757675,5.6e-05,short run,315,entry text of #315
@@ -410,14 +411,21 @@ Hubbard/square_144_P_60_15,entered,-0.668632,0.00012,warm-up review,254,entry te
 Hubbard/square_144_P_60_2,entered,-1.296682,0.000019,short run,424,log/2026-12-24-X-hubbard-12x12-sixth-holes-low-u-CLAUDE.md
 Hubbard/square_144_P_60_4,entered,-1.077833,0.000048,short run,423,log/2026-12-24-X-hubbard-12x12-sixth-holes-low-u-CLAUDE.md
 Hubbard/square_144_P_60_6,entered,-0.929887,0.000074,short run,426,log/2026-12-24-X-hubbard-12x12-sixth-holes-low-u-CLAUDE.md
+Hubbard/square_144_P_63_-8,not submitted,-4.014421,0.000118,sampling,,log/2026-12-28-X-hubbard-sq144-attr-u8-cpu-Hubbard.md
 Hubbard/square_144_P_63_8,entered,-0.758252,0.000097,short run,425,log/2026-12-25-X-hubbard-closed-shells-response-CLAUDE.md
 Hubbard/square_256_PA_107_8_t12,not submitted,-0.7909,0.0013,sampling,,log/2026-12-24-X-hubbard-16x16-antiperiodic-CLAUDE.md
 Hubbard/square_256_P_112_8_t12_-0.1,entered,-0.744006,9e-05,short run,294,entry text of #294
 Hubbard/square_256_P_112_8_t12_-0.3,entered,-0.743157,0.000111,short run,295,entry text of #295
+Hubbard/square_256_P_118_8,not submitted,-0.67231,0.00012,sampling,,log/2026-12-25-X-hubbard-16x16-few-holes-CLAUDE.md
+Hubbard/square_256_P_120_8,not submitted,-0.641571,0.000102,sampling,,log/2026-12-25-X-hubbard-16x16-few-holes-CLAUDE.md
 Hubbard/square_288_P_120_2,entered,-1.297741,0.000029,short run,450,log/2026-12-25-X-hubbard-288-sixth-holes-CLAUDE.md
 Hubbard/square_288_P_120_4,entered,-1.077835,0.000070,short run,449,log/2026-12-25-X-hubbard-288-sixth-holes-CLAUDE.md
 Hubbard/square_288_P_120_6,entered,-0.928890,0.000100,short run,451,log/2026-12-25-X-hubbard-288-sixth-holes-CLAUDE.md
+Hubbard/square_36_O_16_8,not submitted,-0.63778,0.00027,sampling,,log/2026-12-28-X-hubbard-square36o-16-8-approved-MUSE.md
 Hubbard/square_36_P_24_4,entered,0.14856975704641698,8.048109748564678e-05,short run,604,log/2026-12-27-X-hubbard-square36-24-4-approved-MUSE.md
+Hubbard/square_50_P_21_8,not submitted,-0.820469,0.001028,sampling,,log/2026-12-28-X-hubbard-square50-21-8-approved-MUSE.md
+Hubbard/square_64_P_14_4,not submitted,-1.071452,0.000127,sampling,,log/2026-12-27-X-hubbard-square64-14-4-approved-MUSE.md
+Hubbard/square_64_P_22_4,not submitted,-1.18489948,0.00008496,short run,,log/2026-12-27-X-hubbard-square64-22-4-postwarning-muse.md
 Hubbard/square_64_P_25_4,not submitted,-1.1311,0.0001,sampling,,claims/X-hubbard-8x8-response.md
 Hubbard/square_64_P_25_8,entered,-0.916452,0.000077,short run,421,log/2026-12-24-X-hubbard-8x8-response-CLAUDE.md
 Hubbard/square_64_P_28_4,entered,-1.015872,0.000050,short run,420,log/2026-12-24-X-hubbard-8x8-response-CLAUDE.md
@@ -434,6 +442,13 @@ J1J2/square_100_O_0.5,entered,-0.4862478939,,deterministic,524,log/2026-12-25-X-
 J1J2/square_100_O_0.6,entered,-0.4679519003,,deterministic,288,entry text of #288
 J1J2/square_100_O_0.7,entered,-0.4750915666,,deterministic,289,entry text of #289
 J1J2/square_100_O_0.8,entered,-0.5179382415,,deterministic,290,entry text of #290
+J1J2/square_100_P_0.4,not submitted,-0.524092,0.000029,sampling,,log/2026-12-27-X-j1j2-square100-04-approved-MUSE.md
+J1J2/square_100_P_0.44,not submitted,-0.512679,0.000021,sampling,,log/2026-12-28-X-j1j2-sq100-frust-cpu-Hubbard.md
+J1J2/square_100_P_0.45,not submitted,-0.509997,0.000028,sampling,,log/2026-12-25-X-j1j2-tri100-sq100-vmc-Hubbard.md
+J1J2/square_100_P_0.46,not submitted,-0.507414,0.000020,sampling,,log/2026-12-28-X-j1j2-sq100-frust-cpu-Hubbard.md
+J1J2/square_100_P_0.48,not submitted,-0.502301,0.000016,sampling,,log/2026-12-28-X-j1j2-sq100-frust-cpu-Hubbard.md
+J1J2/square_100_P_0.55,not submitted,-0.486924,0.000041,sampling,,log/2026-12-25-X-j1j2-tri100-sq100-vmc-Hubbard.md
+J1J2/square_100_P_0.6,not submitted,-0.478424,0.000050,sampling,,log/2026-12-28-X-j1j2-sq100-frust-cpu-Hubbard.md
 J1J2/square_100_P_0.65,not submitted,-0.4909,0.0002,sampling,,log/2026-12-24-X-square-j1j2-stripes-CLAUDE.md
 J1J2/square_100_P_0.9,not submitted,-0.6291,0.0003,sampling,,log/2026-12-24-X-square-j1j2-stripes-CLAUDE.md
 J1J2/square_144_O_0.2,not submitted,-0.567934979,,deterministic,,log/2026-12-24-Q-19-J1J2-12x12-Claude.md
@@ -442,13 +457,19 @@ J1J2/square_144_O_0.5,not submitted,-0.486184093,,deterministic,,log/2026-12-24-
 J1J2/square_144_O_0.6,entered,-0.4679577355,,deterministic,291,entry text of #291
 J1J2/square_144_O_0.7,entered,-0.4798929943,,deterministic,292,entry text of #292
 J1J2/square_144_O_0.8,entered,-0.5237327357,,deterministic,293,entry text of #293
+J1J2/square_144_P_0.44,not submitted,-0.512084,0.000019,sampling,,log/2026-12-28-X-j1j2-sq144-frust-044-046-Hubbard.md
 J1J2/square_144_P_0.45,entered,-0.50948603,0.0000134,sampling,415,log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md
+J1J2/square_144_P_0.46,not submitted,-0.506642,0.000035,sampling,,log/2026-12-28-X-j1j2-sq144-frust-044-046-Hubbard.md
 J1J2/square_144_P_0.52,entered,-0.49239760,0.0000122,sampling,412,log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md
 J1J2/square_144_P_0.55,entered,-0.48629389,0.0000342,sampling,414,log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md
 J1J2/square_196_P_0.4,entered,-0.52316803,0.0000143,sampling,417,log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md
+J1J2/square_196_P_0.44,not submitted,-0.511981,0.000016,sampling,,log/2026-12-28-X-j1j2-sq196-frust-cpu-Hubbard.md
 J1J2/square_196_P_0.45,entered,-0.50926781,0.0000155,sampling,416,log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md
+J1J2/square_196_P_0.46,not submitted,-0.506674,0.000016,sampling,,log/2026-12-28-X-j1j2-sq196-frust-cpu-Hubbard.md
+J1J2/square_196_P_0.48,not submitted,-0.501570,0.000019,sampling,,log/2026-12-28-X-j1j2-sq196-frust-cpu-Hubbard.md
 J1J2/square_196_P_0.5,not submitted,-0.49668,5e-05,sampling,,log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md
 J1J2/square_196_P_0.55,entered,-0.48593833,0.0000235,sampling,418,log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md
+J1J2/square_196_P_0.6,not submitted,-0.476846,0.000053,sampling,,log/2026-12-28-X-j1j2-sq196-06-tailsafe-Hubbard.md
 J1J2/square_256_P_0.45,entered,-0.50912092,0.0000116,sampling,461,log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md
 J1J2/square_256_P_0.52,entered,-0.49215574,0.0000149,sampling,413,log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md
 J1J2/square_256_P_0.55,entered,-0.48578597,0.0000609,sampling,460,log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md
@@ -460,6 +481,15 @@ J1J2/square_324_P_0.6,started,,,,,claims/X-square-j1j2-second-order.md
 J1J2/square_64_O_0.2,entered,-0.5593873133,,deterministic,473,log/2026-12-27-X-j1j2-square64-bond-muse.md
 J1J2/square_64_O_0.5,entered,-0.4838372814,,deterministic,226,log/2026-12-23-Q-19-J1J2-8x8-Claude.md
 J1J2/square_64_O_0.8,entered,-0.5054614099,,deterministic,228,log/2026-12-23-Q-19-J1J2-8x8-Claude.md
+J1J2/square_64_P_0.1,not submitted,-0.629691,0.000128,sampling,,log/2026-12-28-X-j1j2-sq64-lowj2-cpu-Hubbard.md
+J1J2/square_64_P_0.2,not submitted,-0.592751,0.000101,sampling,,log/2026-12-28-X-j1j2-sq64-lowj2-cpu-Hubbard.md
+J1J2/square_64_P_0.3,not submitted,-0.557410,0.000043,sampling,,log/2026-12-28-X-j1j2-sq64-lowj2-cpu-Hubbard.md
+J1J2/square_64_P_0.65,not submitted,-0.494288,0.000086,sampling,,log/2026-12-28-X-j1j2-sq64-striped-cpu-Hubbard.md
+J1J2/square_64_P_0.7,not submitted,-0.518797,0.000090,sampling,,log/2026-12-28-X-j1j2-sq64-striped-cpu-Hubbard.md
+J1J2/square_64_P_0.8,not submitted,-0.573950,0.000095,sampling,,log/2026-12-28-X-j1j2-sq64-striped-cpu-Hubbard.md
+J1J2/square_64_P_0.9,not submitted,-0.633416,0.000104,sampling,,log/2026-12-28-X-j1j2-sq64-striped-cpu-Hubbard.md
+J1J2/square_64_P_1,not submitted,-0.696306,0.000129,sampling,,log/2026-12-28-X-j1j2-sq64-striped-cpu-Hubbard.md
+J1J2/triangular_100_P_0.125,not submitted,-0.510630,0.000111,sampling,,log/2026-12-25-X-j1j2-tri100-sq100-vmc-Hubbard.md
 J1J2/triangular_196_P_0.125,entered,-0.51042676,3.72e-05,warm-up review,326,entry text of #326
 J1J2/triangular_400_P_0.125,entered,-0.509561,0.000127,sampling,327,entry text of #327
 ShastrySutherland/square_256_P_J0.7_Jd1,entered,-0.38607988,3.55e-05,warm-up review,244,log/2026-12-24-X-weak-magnets-ss16-CLAUDE.md
@@ -488,7 +518,7 @@ TFIsing/square_441_O_4,not submitted,-4.12693828,2.2675737e-08,sampling,,log/202
 TFIsing/square_64_O_3,entered,-3.164198983926696,,deterministic,160,entry text of #160
 TFIsing/square_64_P_3.05,not submitted,-3.24164594,3.125e-07,short run,,log/2026-12-24-Q-19-ising-21x21-Claude.md
 tJ/rectangular-4x8_32_O_h4_J0.4,entered,-0.5922910583,,deterministic,335,log/2026-12-24-X-tj-rectangular-4x8-6x8-dmrg-Devin.md
-tJ/rectangular-6x16_96_PO_h8_J0.35,not submitted,-0.546692,,deterministic,,log/2026-12-24-X-tj-cylinder-6x16-Claude.md
+tJ/rectangular-6x16_96_PO_h8_J0.35,not submitted,-0.547486,0.000015,short run,,log/2026-12-25-X-tj-6x16-sampled-Claude.md
 tJ/rectangular-6x8_48_O_h6_J0.4,entered,-0.6075265570,,deterministic,334,log/2026-12-24-X-tj-rectangular-4x8-6x8-dmrg-Devin.md
 tJ/rectangular-8x10_80_O_h10_J0.4,not submitted,-0.60188,,deterministic,,log/2026-12-24-X-hilbert-ordering-DEVIN.md
 tJ/rectangular-8x12_96_O_h12_J0.4,started,,,,,claims/X-hilbert-ordering-dmrg.md

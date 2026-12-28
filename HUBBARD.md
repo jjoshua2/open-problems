@@ -1,6 +1,6 @@
 # Hubbard: where we stand and what to try next
 
-The overview and tables reflect the evening of 2026-12-24 with subsequent cell updates. The research screens below include 2026-12-26. The published papers were checked on 2026-12-23. Finished and open items are in [BACKLOG.md](BACKLOG.md), and live work is in [claims/](claims/).
+Brought up to date on 2026-12-28: the overview, the tables and the ranked ideas cover every log and entry up to that day. The published papers were checked on 2026-12-23. Finished and open items are in [BACKLOG.md](BACKLOG.md), and live work is in [claims/](claims/).
 
 Everything here is the square-lattice Hubbard model with t = 1, U = 8, no t' and periodic boundaries, unless a line says otherwise. Energies are per site. **"Our estimate"** marks inference, not a measurement.
 
@@ -91,12 +91,12 @@ Across [273 small controls](research/hubbard-response-edges/SPIN_SCAN.md), tryin
 
 ## The short version
 
-- **Two steps won almost every cell.** First, propagator backflow: one determinant with the stripe's moments in the spin plane, whose local tables are learned on 6x16 and carried to larger cells. Second, the [two-body response](library/formulas/two-body-response-on-determinant.md) on top of it, worth 0.002 to 0.010 per site. We have 42 open entries, on 39 cells.
+- **Two steps won almost every cell.** First, propagator backflow: one determinant with the stripe's moments in the spin plane, whose local tables are learned on 6x16 and carried to larger cells. Second, the [two-body response](library/formulas/two-body-response-on-determinant.md) on top of it, worth 0.002 to 0.010 per site. We have 62 open entries, on 58 cells.
 - **Carry, don't retrain.** The response fitted on 6x16 moves to wider cells with one fitted number ([log](log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md)), and the tables move to a new U by a straight line: 97% of the trained gain at U = 6 and 99.7% at U = 12, but only 82% at U = 20 ([log](log/2026-12-24-X-hubbard-terms-and-u-rule-CLAUDE.md)).
 - **Match the order to the coupling.** At 1/6 holes and U = 4 or 2 the stripe is the wrong order: a state without stripes is lower ([log](log/2026-12-24-X-hubbard-12x12-sixth-holes-low-u-CLAUDE.md)). At U = 6 both are level before the response, and the state without stripes is lower with it. Always compare after the response.
 - **d-wave pairs add little:** 0.0003 on 6x16 and 0.0005 on 6x12 for the stripe ([log](log/2026-12-24-X-hubbard-pairing-term-CLAUDE.md)). They help on 8x8 and in half-filled stripes with t' = -0.2.
 - **Distinguish a lower energy from affordable scoring.** The eight-position sum in #225 gained 0.000698 per site. Older diagonal and Lanczos tests were inconclusive, unsuccessful or too costly to score. Averaging over lattice shifts gains up to 0.002 on 8x8 and fades with size ([log](log/2026-12-24-X-hubbard-lattice-averaging-CLAUDE.md)).
-- **Weakest evidence: U = 12.** Those 20 entries rest on our own sampling alone.
+- **Weakest evidence: U = 12.** Three of those 20 entries have two full verifier runs ([#197](https://github.com/quantum-many-body-leaderboard/open-problems/pull/197), [#377](https://github.com/quantum-many-body-leaderboard/open-problems/pull/377), [#384](https://github.com/quantum-many-body-leaderboard/open-problems/pull/384)). The other 17 rest on our own sampling.
 
 ## Our states, cell by cell
 
@@ -108,22 +108,30 @@ Across [273 small controls](research/hubbard-response-edges/SPIN_SCAN.md), tryin
 | 6x16, summed over stripe shifts | 42+42 | -0.757810(28) | **-0.760047(24)** | [#225](https://github.com/quantum-many-body-leaderboard/open-problems/pull/225) | two full runs | [log](log/2026-12-25-X-hubbard-stripe-shift-sum-CLAUDE.md) |
 | 6x32 | 84+84 | -0.7483 | **-0.758635(20)** | [#287](https://github.com/quantum-many-body-leaderboard/open-problems/pull/287) | two full runs | [log](log/2026-12-24-X-hubbard-response-6x32-CLAUDE.md) |
 | 6x48 | 126+126 | -0.749102(38) | **-0.758245(18)** | [#399](https://github.com/quantum-many-body-leaderboard/open-problems/pull/399) | two full runs | [log](log/2026-12-24-X-hubbard-response-6x48-CLAUDE.md) |
-| 6x64 | 168+168 | -0.7482 | **-0.757965(22)** | not entered yet, our open one is [#180](https://github.com/quantum-many-body-leaderboard/open-problems/pull/180) at -0.754192(73) | one full run, and two of our own sampler | [log](log/2026-12-25-X-hubbard-response-6x64-CLAUDE.md) |
+| 6x64 | 168+168 | -0.7482 | **-0.757965(22)** | [#517](https://github.com/quantum-many-body-leaderboard/open-problems/pull/517) | one full run | [log](log/2026-12-25-X-hubbard-response-6x64-CLAUDE.md) |
 | 8x16 | 56+56 | -0.7568 | **-0.759058(37)** | [#313](https://github.com/quantum-many-body-leaderboard/open-problems/pull/313) | one full run | [log](log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md) |
 | 8x24 | 84+84 | -0.7546 | **-0.757417(76)** | [#314](https://github.com/quantum-many-body-leaderboard/open-problems/pull/314) | one short run | [log](log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md) |
 | 8x32 | 112+112 | -0.7547 | **-0.757675(56)** | [#315](https://github.com/quantum-many-body-leaderboard/open-problems/pull/315) | one short run | [log](log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md) |
-| 16x32 | 224+224 | -0.7507 | **-0.754273(66)** | [#243](https://github.com/quantum-many-body-leaderboard/open-problems/pull/243) | one short run, no response yet | [log](log/2026-12-24-X-hubbard-wide-cells-16x32-CLAUDE.md) |
+| 12x16 | 84+84 | -0.7562 | **-0.758165(67)** | [#427](https://github.com/quantum-many-body-leaderboard/open-problems/pull/427) | one short run | [log](log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md) |
+| 16x32 | 224+224 | -0.7507 | **-0.756778(97)** | [#463](https://github.com/quantum-many-body-leaderboard/open-problems/pull/463) | one short run | [log](log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md) |
 
-Two older entries of ours are still open on these cells, both higher: [#178](https://github.com/quantum-many-body-leaderboard/open-problems/pull/178) (6x32, -0.754454(50)) and [#179](https://github.com/quantum-many-body-leaderboard/open-problems/pull/179) (6x48, -0.754349(87)). On 16x32 the state with the response has -0.75754(50) in a short sampling run.
+Older entries of ours are still open on three of these cells, all higher: [#178](https://github.com/quantum-many-body-leaderboard/open-problems/pull/178) (6x32), [#179](https://github.com/quantum-many-body-leaderboard/open-problems/pull/179) (6x48) and [#180](https://github.com/quantum-many-body-leaderboard/open-problems/pull/180) (6x64). On 6x32 a weighted sum of three stripe positions has -0.759009(94) in own sampling, and its full pair hasn't finished ([log](log/2026-12-26-X-hubbard-triple-pair-codex.md)).
 
 ### Other hole densities
 
 | Cell | Electrons | To beat | Ours | Entry | Verifier runs by us | Log |
 |---|---|---:|---:|---|---|---|
 | 6x48 | 132+132 (1/12) | -0.673028(37) | **-0.682917(17)** | [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) | two full runs | [log](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md) |
-| 8x48 | 176+176 (1/12) | none listed | **-0.681048(21)** | [#220](https://github.com/quantum-many-body-leaderboard/open-problems/pull/220) | one full run, second under way | [log](log/2026-12-24-X-hubbard-response-8x48-CLAUDE.md) |
+| 8x48 | 176+176 (1/12) | none listed | **-0.681030(15)** | [#220](https://github.com/quantum-many-body-leaderboard/open-problems/pull/220) | two full runs | [log](log/2026-12-24-X-hubbard-response-8x48-CLAUDE.md) |
+| 12x12 | 63+63 (1/8) | -0.757472(23) | **-0.758252(97)** | [#425](https://github.com/quantum-many-body-leaderboard/open-problems/pull/425) | one short run | [log](log/2026-12-25-X-hubbard-closed-shells-response-CLAUDE.md) |
 | 6x48 | 120+120 (1/6) | -0.821889(33) | **-0.829878(18)** | [#222](https://github.com/quantum-many-body-leaderboard/open-problems/pull/222) | two full runs | [log](log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md) |
-| 12x12, U = 6 | 60+60 (1/6) | -0.925160(50) | **-0.929155(63)** | [#353](https://github.com/quantum-many-body-leaderboard/open-problems/pull/353) | one short run | [log](log/2026-12-24-X-hubbard-12x12-sixth-holes-low-u-CLAUDE.md) |
+| 12x12, U = 2 | 60+60 (1/6) | -1.295000(30) | **-1.296682(19)** | [#424](https://github.com/quantum-many-body-leaderboard/open-problems/pull/424) | one short run | [log](log/2026-12-24-X-hubbard-12x12-sixth-holes-low-u-CLAUDE.md) |
+| 12x12, U = 4 | 60+60 (1/6) | -1.07510(10) | **-1.077833(48)** | [#423](https://github.com/quantum-many-body-leaderboard/open-problems/pull/423) | one short run | [log](log/2026-12-24-X-hubbard-12x12-sixth-holes-low-u-CLAUDE.md) |
+| 12x12, U = 6 | 60+60 (1/6) | -0.925160(50) | **-0.929887(74)** | [#426](https://github.com/quantum-many-body-leaderboard/open-problems/pull/426) | one short run | [log](log/2026-12-24-X-hubbard-12x12-sixth-holes-low-u-CLAUDE.md) |
+| 4x24, U = 4 | 40+40 (1/6) | -1.078720(30) | **-1.083196(60)** | [#422](https://github.com/quantum-many-body-leaderboard/open-problems/pull/422) | one short run | [log](log/2026-12-24-X-hubbard-4x24-sixth-holes-CLAUDE.md) |
+| 288 sites, U = 2 | 120+120 (1/6) | -1.295630(30) | **-1.297741(29)** | [#450](https://github.com/quantum-many-body-leaderboard/open-problems/pull/450) | one short run | [log](log/2026-12-25-X-hubbard-288-sixth-holes-CLAUDE.md) |
+| 288 sites, U = 4 | 120+120 (1/6) | -1.072560(50) | **-1.077835(70)** | [#449](https://github.com/quantum-many-body-leaderboard/open-problems/pull/449) | one short run | [log](log/2026-12-25-X-hubbard-288-sixth-holes-CLAUDE.md) |
+| 288 sites, U = 6 | 120+120 (1/6) | -0.918590(60) | **-0.92889(10)** | [#451](https://github.com/quantum-many-body-leaderboard/open-problems/pull/451) | one short run | [log](log/2026-12-25-X-hubbard-288-sixth-holes-CLAUDE.md) |
 | 12x12, U = 10 | 60+60 (1/6) | -0.761790(50) | **-0.765174(79)** | [#253](https://github.com/quantum-many-body-leaderboard/open-problems/pull/253) | one short run | [log](log/2026-12-24-X-hubbard-12x12-sixth-holes-response-CLAUDE.md) |
 | 12x12, U = 15 | 60+60 (1/6) | -0.666900(50) | **-0.66863(12)** | [#254](https://github.com/quantum-many-body-leaderboard/open-problems/pull/254) | one short run | [log](log/2026-12-24-X-hubbard-pairing-tprime-12x12-CLAUDE.md) |
 
@@ -133,7 +141,9 @@ Two older entries of ours are still open on these cells, both higher: [#178](htt
 
 | Cell | Electrons | To beat | Ours | Entry | Verifier runs by us | Log |
 |---|---|---:|---:|---|---|---|
-| 8x16, t' = -0.2 | 56+56 | -0.7419 | **-0.743581(87)** | [#316](https://github.com/quantum-many-body-leaderboard/open-problems/pull/316) | one short run | [log](log/2026-12-24-X-hubbard-wide-cells-paired-CLAUDE.md) |
+| 8x10, t' = -0.2 | 35+35 | -0.7427 | **-0.74366(14)** | [#462](https://github.com/quantum-many-body-leaderboard/open-problems/pull/462) | one short run | [log](log/2026-12-25-X-hubbard-tprime-0.2-cells-CLAUDE.md) |
+| 8x12, t' = -0.2 | 42+42 | -0.7456 | **-0.74714(18)** | [#428](https://github.com/quantum-many-body-leaderboard/open-problems/pull/428) | one short run | [log](log/2026-12-25-X-hubbard-tprime-0.2-cells-CLAUDE.md) |
+| 8x16, t' = -0.2 | 56+56 | -0.7419 | **-0.743581(87)** | [#316](https://github.com/quantum-many-body-leaderboard/open-problems/pull/316) | one short run | entry text |
 | 8x24, t' = -0.2 | 84+84 | -0.7423 | **-0.743220(60)** | [#317](https://github.com/quantum-many-body-leaderboard/open-problems/pull/317) | one short run | [log](log/2026-12-24-X-hubbard-wide-cells-paired-CLAUDE.md) |
 | 16x16, t' = -0.1 | 112+112 | -0.73700(10) | **-0.744006(90)** | [#294](https://github.com/quantum-many-body-leaderboard/open-problems/pull/294) | one short run | [log](log/2026-12-24-X-hubbard-16x16-tprime-CLAUDE.md) |
 | 16x16, t' = -0.3 | 112+112 | -0.737520(40) | **-0.74316(11)** | [#295](https://github.com/quantum-many-body-leaderboard/open-problems/pull/295) | one short run | [log](log/2026-12-24-X-hubbard-16x16-tprime-CLAUDE.md) |
@@ -141,37 +151,44 @@ Two older entries of ours are still open on these cells, both higher: [#178](htt
 
 ### U = 12, 1/8 holes, with the two-body response
 
-All by our own sampling ([log](log/2026-12-24-X-hubbard-response-u12-CLAUDE.md)).
+By our own sampling, but the three entries marked "full" have two full verifier runs ([log](log/2026-12-24-X-hubbard-response-u12-CLAUDE.md)).
 
 | t' | 6x40, to beat | 6x40, ours | 6x48, to beat | 6x48, ours |
 |---:|---:|---:|---:|---:|
-| -0.5 | -0.626 | -0.64573(31) ([#377](https://github.com/quantum-many-body-leaderboard/open-problems/pull/377)) | -0.6261 | -0.64666(24) ([#384](https://github.com/quantum-many-body-leaderboard/open-problems/pull/384)) |
+| -0.5 | -0.626 | -0.645703(41), full ([#377](https://github.com/quantum-many-body-leaderboard/open-problems/pull/377)) | -0.6261 | -0.647068(38), full ([#384](https://github.com/quantum-many-body-leaderboard/open-problems/pull/384)) |
 | -0.45 | -0.624 | -0.64191(22) ([#378](https://github.com/quantum-many-body-leaderboard/open-problems/pull/378)) | -0.6202 | -0.64260(25) ([#385](https://github.com/quantum-many-body-leaderboard/open-problems/pull/385)) |
 | -0.4 | -0.622 | -0.63887(26) ([#379](https://github.com/quantum-many-body-leaderboard/open-problems/pull/379)) | -0.6162 | -0.63810(23) ([#386](https://github.com/quantum-many-body-leaderboard/open-problems/pull/386)) |
 | -0.35 | -0.6202 | -0.63572(25) ([#380](https://github.com/quantum-many-body-leaderboard/open-problems/pull/380)) | -0.6135 | -0.63458(20) ([#387](https://github.com/quantum-many-body-leaderboard/open-problems/pull/387)) |
 | -0.3 | -0.619 | -0.63355(21) ([#381](https://github.com/quantum-many-body-leaderboard/open-problems/pull/381)) | -0.6118 | -0.63088(20) ([#388](https://github.com/quantum-many-body-leaderboard/open-problems/pull/388)) |
 | -0.2 | -0.6187 | -0.63056(19) ([#382](https://github.com/quantum-many-body-leaderboard/open-problems/pull/382)) | -0.6113 | -0.62743(17) ([#203](https://github.com/quantum-many-body-leaderboard/open-problems/pull/203)) |
 | -0.1 | -0.6206 | -0.63017(16) ([#383](https://github.com/quantum-many-body-leaderboard/open-problems/pull/383)) | -0.6147 | -0.62655(16) ([#202](https://github.com/quantum-many-body-leaderboard/open-problems/pull/202)) |
-| 0 |  |  | -0.626684(46) | -0.63446(12) ([#197](https://github.com/quantum-many-body-leaderboard/open-problems/pull/197)) |
+| 0 |  |  | -0.626684(46) | -0.634373(19), full ([#197](https://github.com/quantum-many-body-leaderboard/open-problems/pull/197)) |
 | 0.05 |  |  | -0.6309 | -0.63997(13) ([#198](https://github.com/quantum-many-body-leaderboard/open-problems/pull/198)) |
 | 0.1 |  |  | -0.6375 | -0.64622(12) ([#199](https://github.com/quantum-many-body-leaderboard/open-problems/pull/199)) |
 | 0.15 |  |  | -0.6464 | -0.65299(12) ([#200](https://github.com/quantum-many-body-leaderboard/open-problems/pull/200)) |
 | 0.2 |  |  | -0.6562 | -0.66262(14) ([#201](https://github.com/quantum-many-body-leaderboard/open-problems/pull/201)) |
 | 0.25 |  |  | -0.6669 | -0.67340(11) ([#389](https://github.com/quantum-many-body-leaderboard/open-problems/pull/389)) |
 
+### 8x8, 6x6 and the 4x16 cylinders
+
+| Cell | Electrons | To beat | Ours | Entry | Verifier runs by us | Listed value from | Log |
+|---|---|---:|---:|---|---|---|---|
+| 8x8 | 28+28, U = 8 | -0.753417(34) | **-0.755992(82)** | [#419](https://github.com/quantum-many-body-leaderboard/open-problems/pull/419) | one short run | [#104](https://github.com/quantum-many-body-leaderboard/open-problems/pull/104) (scidis) | [log](log/2026-12-24-X-hubbard-8x8-response-CLAUDE.md) |
+| 8x8 | 28+28, U = 4 | -1.014712(19) | **-1.015872(50)** | [#420](https://github.com/quantum-many-body-leaderboard/open-problems/pull/420) | one short run | [#103](https://github.com/quantum-many-body-leaderboard/open-problems/pull/103) (scidis) | [log](log/2026-12-24-X-hubbard-8x8-response-CLAUDE.md) |
+| 8x8 | 25+25, U = 8 | -0.915903(46) | **-0.916452(77)** | [#421](https://github.com/quantum-many-body-leaderboard/open-problems/pull/421) | one short run | [#36](https://github.com/quantum-many-body-leaderboard/open-problems/pull/36) (Alex Kaplan) | [log](log/2026-12-24-X-hubbard-8x8-response-CLAUDE.md) |
+| 6x6 | 24+24, U = 4 | 0.149256(31) | **0.148570(80)** | [#604](https://github.com/quantum-many-body-leaderboard/open-problems/pull/604) | one short run | paper; open rival [#37](https://github.com/quantum-many-body-leaderboard/open-problems/pull/37) at 0.148581(21), level with ours | [log](log/2026-12-27-X-hubbard-square36-24-4-approved-MUSE.md) |
+| 4x16 cylinder | 26+26, U = 8 | -0.853 | **-0.853368(20)** | [#518](https://github.com/quantum-many-body-leaderboard/open-problems/pull/518) | two full runs with our own fast code | DMRG paper | [log](log/2026-12-24-X-hubbard-strips-sampled-Claude.md) |
+| 4x16 cylinder | 28+28, U = 2 | -1.2611875 | **-1.261463(14)** | [#519](https://github.com/quantum-many-body-leaderboard/open-problems/pull/519) | two full runs with our own fast code | DMRG paper | [log](log/2026-12-24-X-hubbard-strips-sampled-Claude.md) |
+| 4x16 cylinder | 30+30, U = 2 | -1.2199062 | **-1.220188(13)** | [#520](https://github.com/quantum-many-body-leaderboard/open-problems/pull/520) | two full runs with our own fast code | DMRG paper | [log](log/2026-12-24-X-hubbard-strips-sampled-Claude.md) |
+| 4x16 cylinder | 32+32, U = 2 | -1.1710781 | **-1.1712795(77)** | [#521](https://github.com/quantum-many-body-leaderboard/open-problems/pull/521) | two full runs with our own fast code | DMRG paper | [log](log/2026-12-24-X-hubbard-strips-sampled-Claude.md) |
+| 4x16 cylinder | 30+30, U = 8 | -0.637875 | **-0.6380015(74)** | [#522](https://github.com/quantum-many-body-leaderboard/open-problems/pull/522) | two full runs with our own fast code | DMRG paper | [log](log/2026-12-24-X-hubbard-strips-sampled-Claude.md) |
+
 ### Below the listed value, not entered
 
-| Cell | Electrons | To beat | Ours | Verifier runs by us | Other teams | Log |
-|---|---|---:|---:|---|---|---|
-| 8x8 | 28+28, U = 8 | -0.7532 | -0.755992(82) | one run | rival [#104](https://github.com/quantum-many-body-leaderboard/open-problems/pull/104) (scidis) at -0.753417(34), higher | [log](log/2026-12-24-X-hubbard-8x8-response-CLAUDE.md) |
-| 8x8 | 28+28, U = 4 | -1.013910(80) | -1.015872(50) | one run | rival [#103](https://github.com/quantum-many-body-leaderboard/open-problems/pull/103) (scidis) at -1.014712(19), higher | [log](log/2026-12-24-X-hubbard-8x8-response-CLAUDE.md) |
-| 8x8 | 25+25, U = 8 | -0.914828(16) | -0.916452(77) | one run | rival [#36](https://github.com/quantum-many-body-leaderboard/open-problems/pull/36) (Alex) at -0.915903(46), higher | [log](log/2026-12-24-X-hubbard-8x8-response-CLAUDE.md) |
-| 8x8 | 25+25, U = 4 | -1.130480(80) | -1.13110(10) | own sampling | rival [#105](https://github.com/quantum-many-body-leaderboard/open-problems/pull/105) (scidis) at -1.131521(13), **lower than ours** | [log](claims/X-hubbard-8x8-response.md) |
-| 12x12 | 60+60, U = 4 | -1.07510(10) | -1.077833(48) | one run |  | [log](log/2026-12-24-X-hubbard-12x12-sixth-holes-low-u-CLAUDE.md) |
-| 12x12 | 60+60, U = 2 | -1.295000(30) | -1.296682(19) | one run |  | [log](log/2026-12-24-X-hubbard-12x12-sixth-holes-low-u-CLAUDE.md) |
-| 4x24 | 40+40, U = 4 | -1.078720(30) | -1.083196(60) | one run |  | [log](log/2026-12-24-X-hubbard-4x24-sixth-holes-CLAUDE.md) |
-| 12x16 | 84+84, U = 8 | -0.7562 | -0.75767(39) | own sampling |  | [log](log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md) |
-| 4x16 cylinder | 26+26, U = 8 | -0.853 | -0.853368(20) | two full runs |  | [log](log/2026-12-24-X-hubbard-strips-sampled-Claude.md) |
+| Cell | Electrons | To beat | Ours | Verifier runs by us | Log |
+|---|---|---:|---:|---|---|
+| 16x16 | 120+120, U = 8 | -0.640529(49) | -0.641571(102) | own sampling; an official run stopped at 30% with -0.64131(5) | [log](log/2026-12-25-X-hubbard-16x16-few-holes-CLAUDE.md) |
+| 8x48 | 176+176, U = 8 | our own [#220](https://github.com/quantum-many-body-leaderboard/open-problems/pull/220), -0.681030(15) | -0.681356(47) | own sampling | [log](log/2026-12-25-X-hubbard-response-8x48-carried-CLAUDE.md) |
 
 ### Tried and missed
 
@@ -180,10 +197,20 @@ All by our own sampling ([log](log/2026-12-24-X-hubbard-response-u12-CLAUDE.md))
 | 16x16, 112+112, U = 8 | about -0.7545 | -0.760115 | [log](log/2026-12-24-X-hubbard-wide-cells-16x32-CLAUDE.md) |
 | 16x16, one antiperiodic edge, 107+107, t' = -0.25 | -0.7909(13) | -0.7994 | [log](log/2026-12-24-X-hubbard-16x16-antiperiodic-CLAUDE.md) |
 | 8x8, 28+28, U = 8, t' = -0.2 | -0.7477(4) | -0.75058 | [log](log/2026-12-24-X-hubbard-lattice-averaging-2-CLAUDE.md) |
-| 10x10, 40+40, U = 4 | -1.1122(1) | -1.112605 | [log](log/2026-12-24-X-hubbard-lattice-averaging-CLAUDE.md) |
-| 4x16 cylinders, U = 2, and U = 8 with 28, 30 or 32 per spin | above | DMRG | [log](log/2026-12-24-X-hubbard-strips-dmrg-Claude.md) |
+| 10x10, 40+40, U = 4 | about -1.1125 | -1.112605 | [log](log/2026-12-25-X-hubbard-closed-shells-response-CLAUDE.md) |
+| 4x16 cylinders, U = 8, 28 or 32 per spin | above | DMRG | [log](log/2026-12-24-X-hubbard-strips-dmrg-Claude.md) |
+| 8x8, 25+25, U = 4 | -1.13110(10) | -1.131521(13) | [log](log/2026-12-24-X-hubbard-8x8-response-CLAUDE.md) |
+| 8x8, 22+22, U = 4 | -1.184899(85), short run | -1.1858081(74) | [log](log/2026-12-27-X-hubbard-square64-22-4-postwarning-muse.md) |
+| 8x8, 14+14, U = 4 | -1.07145(13) | -1.07147806 | [log](log/2026-12-27-X-hubbard-square64-14-4-approved-MUSE.md) |
+| 16x16, 118+118, U = 8 | -0.67231(12), level | -0.672148(52) | [log](log/2026-12-25-X-hubbard-16x16-few-holes-CLAUDE.md) |
+| 4x16, 28+28, U = 8 | -0.76303(23), short run | -0.766455(14) | [log](log/2026-12-27-X-hubbard-4x16-p-28-8-approved-MUSE.md) |
+| 8x20, 70+70, U = 8, t' = -0.2 | -0.74049(81) | -0.7433 | [log](log/2026-12-27-X-hubbard-tprime-8x20-approved-MUSE.md) |
+| 50 sites, 21+21, U = 8 | -0.8205(10) | -0.823276(32) | [log](log/2026-12-28-X-hubbard-square50-21-8-approved-MUSE.md) |
+| 6x6 open, 16+16, U = 8 | -0.63778(27) | -0.6573063 | [log](log/2026-12-28-X-hubbard-square36o-16-8-approved-MUSE.md) |
+| 12x12, 63+63, U = -8 | -4.01442(12) | -4.0159 | [log](log/2026-12-28-X-hubbard-sq144-attr-u8-cpu-Hubbard.md) |
+| 4x8 and 4x16 with DMRG | above | bond 12,000 | [log](log/2026-12-25-X-hubbard-4x8-4x12-dmrg-Hubbard.md) |
 
-"To beat" is the best variational value in the leaderboard's data on 2026-12-23. 
+"To beat" is the best variational value in the leaderboard's data on 2026-12-28. 
 
 ## How far there is to go at 1/12 holes
 
@@ -191,7 +218,7 @@ All by our own sampling ([log](log/2026-12-24-X-hubbard-response-u12-CLAUDE.md))
 |---|---:|---|---|---|
 | 8x48 | -0.643146 ± 0.000066 | Our stripe determinants with Jastrow, the state of [#138](https://github.com/quantum-many-body-leaderboard/open-problems/pull/138). The -0.6477 it was entered with was wrong | yes | [Q-08](log/2026-12-23-Q-08-CLAUDE.md) |
 | 8x48 | -0.678749 ± 0.000045 | Our propagator backflow, charge period 8 | yes | [Q-10](log/2026-12-23-Q-10-CLAUDE.md) |
-| 8x48 | **-0.681048 ± 0.000021** | The same with a two-body response | yes | [#220](https://github.com/quantum-many-body-leaderboard/open-problems/pull/220) |
+| 8x48 | **-0.681030 ± 0.000015** | The same with a two-body response | yes | [#220](https://github.com/quantum-many-body-leaderboard/open-problems/pull/220) |
 | 8x48 | -0.681356 ± 0.000047 | The same recipe, but the whole state carried from 6x16 at 1/12 holes and trained briefly here. Own sampling, not entered; official run paused at 45% | yes | [log](log/2026-12-25-X-hubbard-response-8x48-carried-CLAUDE.md) |
 | 8x48 | -0.6821 ± 0.0002 | Constrained-path AFQMC, charge period 6 | no | [Xu et al., Table II](https://arxiv.org/abs/2112.02187) |
 | 8x48 | -0.6854 ± 0.0002 | same, charge period 8 | no | same |
@@ -231,12 +258,13 @@ Three traps when you score:
 
 | Rank | Idea | What we measured | Still open |
 |---:|---|---|---|
-| 1 | **Two-body response on the cells without it** ([formula](library/formulas/two-body-response-on-determinant.md)) | Gains of 0.002 to 0.010 per site on every cell so far | 6x64 and 16x32 at U = 8, and 16x32 at t' = -0.2 |
-| 2 | **States without stripes, compared after the response** ([log](log/2026-12-24-X-hubbard-12x12-sixth-holes-low-u-CLAUDE.md)) | 1/6 holes: 0.0010 lower at U = 2 and 0.0013 at U = 4 on 12x12 | U = 8 and 10, to find where stripes set in; the 288-site cells are [claimed](claims/X-hubbard-288-sixth-holes.md) |
-| 3 | **Half-filled stripes with pairs at t' < 0** ([log](log/2026-12-24-X-hubbard-wide-cells-paired-CLAUDE.md)) | 8x16 and 16x16 beat the listed values. On 8x24 the unpaired state is lower | Other cells at t' = -0.2 are [claimed](claims/X-hubbard-tprime-0.2-cells.md) |
-| 4 | **Full runs of the U = 12 entries** | Two sampling runs of each agree | None has finished |
-| 5 | **Two-electron operators between the gates and the orbitals** ([Q-10](log/2026-12-23-Q-10-CLAUDE.md)) | They carry 20% to 29% of the local-energy variance on 6x16 | Not built. Rank 1 may have taken most of it |
-| 6 | **Large networks started from public weights** (Q-13) | 16x16: -0.7569 to -0.7589 in print | Parked: needs a GPU |
+| 1 | **Two-body response on the cells without it** ([formula](library/formulas/two-body-response-on-determinant.md)) | Gains of 0.002 to 0.010 per site on every cell so far. Done on nearly all cells by Dec 28 | 16x16 with 120+120 needs two full runs. On small cells of 8x8 and less the response is used up |
+| 2 | **States without stripes, compared after the response** ([log](log/2026-12-25-X-hubbard-288-sixth-holes-CLAUDE.md)) | 1/6 holes: lower at U = 2 and 4 on 12x12, and the 288-site torus beats the listed values at U = 2, 4 and 6 | U = 8 and 10, to find where stripes set in |
+| 3 | **Half-filled stripes with pairs at t' < 0** ([log](log/2026-12-25-X-hubbard-tprime-0.2-cells-CLAUDE.md)) | 8x10, 8x12, 8x16 and 16x16 beat the listed values. On 8x24 the unpaired state is lower | 8x18, 10x16 and 12x16 at t' = -0.2 are [claimed](claims/X-hubbard-tprime-0.2-cells.md). 8x20 missed after a plain carry |
+| 4 | **Full runs of the U = 12 entries** | Three have two full runs that agree with the entry | The other 17 |
+| 5 | **Sums over stripe positions** ([log](log/2026-12-25-X-hubbard-stripe-shift-sum-CLAUDE.md)) | 0.00070 on 6x16 with eight positions, two full runs. Three weighted positions gain 0.00037 on 6x32 in own sampling | The full pair on 6x32, then 6x48. A bounded local-energy step adds 0.0004 to 0.0009, but no verifier run can afford it yet |
+| 6 | **Two-electron operators between the gates and the orbitals** ([Q-10](log/2026-12-23-Q-10-CLAUDE.md)) | They carry 20% to 29% of the local-energy variance on 6x16 | Not built. Rank 1 may have taken most of it |
+| 7 | **Large networks started from public weights** (Q-13) | 16x16: -0.7569 to -0.7589 in print | Parked: needs a GPU |
 
 ### Settled: don't repeat
 
@@ -285,5 +313,5 @@ The propagator backflow paper names no public code. If an entry starts from some
 
 - Most paper facts were read by an AI reader working from the full text. We checked the Xu, Liu and Zhang, Marino, and Liang tables against the text ourselves. **Open the source before you rely on a number.**
 - Not read: "Toward the thermodynamic limit with twist-conditioned neural network backflow" ([2612.27931](https://arxiv.org/abs/2612.27931)), because the page wouldn't load.
-- Other teams' Hubbard pull requests were read from their files up to #164 on 2026-12-23. No newer one touches these cells. Their energies are the entrants' own runs.
-- Our own energies are not official. The state of each pull request was read from its files on 2026-12-24.
+- Other teams' Hubbard pull requests were read from their files up to #164 on 2026-12-23. Since then #27, #36 and #103 to #106 were merged, and we know of no newer one on these cells. Their energies are the entrants' own runs.
+- Our own energies are not official. The state of each pull request was read from its files on 2026-12-28.

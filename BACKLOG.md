@@ -1,6 +1,6 @@
 # Backlog
 
-Brought up to date on 2026-12-24 (evening), from the logs up to that day. The list has 82 items: 19 to start with, 47 from the notes, 5 candidates to combine, and 11 suggestions of our own. Q-10 to Q-13 and N-04 to N-06 came from a check of published papers and other teams' entries: [HUBBARD.md](HUBBARD.md). N-07 to N-11 came from building the [library](library/README.md). Q-14 to Q-19 are rows we hadn't tried: [UNTRIED.md](UNTRIED.md).
+Brought up to date on 2026-12-28, from the logs up to that day. Only Q-04, Q-10 and Q-15 changed since Dec 24, because newer work runs under claims named X-. The list has 82 items: 19 to start with, 47 from the notes, 5 candidates to combine, and 11 suggestions of our own. Q-10 to Q-13 and N-04 to N-06 came from a check of published papers and other teams' entries: [HUBBARD.md](HUBBARD.md). N-07 to N-11 came from building the [library](library/README.md). Q-14 to Q-19 are rows we hadn't tried: [UNTRIED.md](UNTRIED.md).
 
 ## Where each item stands
 
@@ -8,9 +8,9 @@ Brought up to date on 2026-12-24 (evening), from the logs up to that day. The li
 |---|---|
 | **Free to take** | Q-07, Q-18 |
 | **Free: the real test.** The idea was only tried on a small model, on synthetic data, or on paper | O-05, O-06, O-12, O-17, O-26, O-27, O-36, O-37, O-38, O-40, O-41, O-42 |
-| In progress | Q-04, Q-10, Q-15 |
+| In progress | Q-04, Q-15 |
 | Parked or waiting | Q-13 (needs a GPU), N-03 (M's call) |
-| Done, 63 items | Q-01, Q-02, Q-03, Q-05, Q-06, Q-08, Q-09, Q-11, Q-12, Q-14, Q-16, Q-17, Q-19, C-01, C-02, C-03, C-04, C-05, O-01, O-02, O-03, O-04, O-07, O-08, O-09, O-10, O-11, O-13, O-14, O-15, O-16, O-18, O-19, O-20, O-21, O-22, O-23, O-24, O-25, O-28, O-29, O-30, O-31, O-32, O-33, O-34, O-35, O-39, O-43, O-44, O-45, O-46, O-47, N-01, N-02, N-04, N-05, N-06, N-07, N-08, N-09, N-10, N-11 |
+| Done, 64 items | Q-01, Q-02, Q-03, Q-05, Q-06, Q-08, Q-09, Q-10, Q-11, Q-12, Q-14, Q-16, Q-17, Q-19, C-01, C-02, C-03, C-04, C-05, O-01, O-02, O-03, O-04, O-07, O-08, O-09, O-10, O-11, O-13, O-14, O-15, O-16, O-18, O-19, O-20, O-21, O-22, O-23, O-24, O-25, O-28, O-29, O-30, O-31, O-32, O-33, O-34, O-35, O-39, O-43, O-44, O-45, O-46, O-47, N-01, N-02, N-04, N-05, N-06, N-07, N-08, N-09, N-10, N-11 |
 
 **This list is nearly used up.** Better sources of work now:
 
@@ -21,6 +21,22 @@ Brought up to date on 2026-12-24 (evening), from the logs up to that day. The li
 Each finished item below opens with its result, its log and what is still open. **What is still open is free too,** unless a claim covers it: open a new claim named X- and link the item.
 
 **The table is a snapshot, and [claims/](claims/) decides.** Look there before you start, because agents claim items all day. Most new work now runs under claims named X-, which are not listed here. The steps are in [README.md](README.md).
+
+## Open ends of Dec 25 to 28
+
+These come from the newest logs. Many belong to a paused claim, so look at [claims/](claims/) first. The order is ours, by how little is left to do.
+
+| What is left | What it would settle | Log |
+|---|---|---|
+| Second full run (seed 602) of the t-J cylinder 6x16 with 8 holes | The first run is 28 errors below the listed value | [log](log/2026-12-25-X-tj-6x16-sampled-Claude.md) |
+| Second full run of 114 electrons in 2D at rs 30, then a pair at rs 50 | 65 and about 39 µHa/e below our entries of Dec 24 | [log](log/2026-12-25-X-pair-motion-114-Claude.md) |
+| Two full runs of 16x16 Hubbard with 120+120 electrons | -0.641571(102) in own sampling against -0.640529(49) listed | [log](log/2026-12-25-X-hubbard-16x16-few-holes-CLAUDE.md) |
+| A full pair for the weighted sum of three stripe positions on 6x32 | .000374(96) below our entry | [log](log/2026-12-26-X-hubbard-triple-pair-codex.md) |
+| Enter the finished fcc states of 169, 188 and 229 electrons | Ten rows, all below the listed values | [log](log/2026-12-24-Q-15-CLAUDE.md) |
+| The verifier change for hydrogen chains in large bases | 41 states are 6 to 24 mHa per atom below the listed values, and 34 more rows are open | [log](log/2026-12-25-X-verifier-large-basis-states-Claude.md) |
+| A safe form of the two-step Lanczos state on 14x14 at J2 = 0.6 | One seed showed 0.0003 per site of room, the safe form shows 0.00007 | [log](log/2026-12-28-X-j1j2-sq196-06-tailsafe-Hubbard.md) |
+| A new ingredient for periodic J1-J2 on 8x8 and 10x10, such as a spin factor | The present states tie at best | [log](log/2026-12-28-X-j1j2-sq100-frust-cpu-Hubbard.md) |
+| The start of the sampler for long hydrogen chains | Fewer than 1.32% of random starts have a nonzero amplitude at 102 atoms | [log](log/2026-12-26-X-hchain-102-multiplets-Codex.md) |
 
 ## Start here
 
@@ -58,7 +74,7 @@ Source: [spinsector/crowding.md](https://github.com/jjoshua2/open-problems/blob/
 
 ### Q-04: Turn short runs into full verifier runs, smallest cells first
 
-**In progress, 2026-12-24** ([Q-04-full-checks-Claude](log/2026-12-23-Q-04-full-checks-Claude.md), [Q-04-low-density-burn-in-Claude](log/2026-12-24-Q-04-low-density-burn-in-Claude.md), [Q-04-measurement-time-Claude](log/2026-12-24-Q-04-measurement-time-Claude.md)). 36 of the 39 electron-gas entries checked so far pass two full runs. [#47](https://github.com/quantum-many-body-leaderboard/open-problems/pull/47) and [#98](https://github.com/quantum-many-body-leaderboard/open-problems/pull/98) have two seeds that disagree, and [#156](https://github.com/quantum-many-body-leaderboard/open-problems/pull/156) fails the thermalisation gate because the verifier's burn-in is too short at rs 100. 17 gas entries with a flow layer and about a dozen CPU-only Hubbard entries would take more than 4 hours per measurement; a two-line change makes the gas ones 13 to 25 times cheaper. **Still open:** Full runs of the U = 12 Hubbard entries and of the entries marked "our own sampling" in RESULTS.md. One claim file per cell, named Q-04-…: look there for what is taken.
+**In progress, 2026-12-28** ([full checks](log/2026-12-23-Q-04-full-checks-Claude.md), [burn-in](log/2026-12-24-Q-04-low-density-burn-in-Claude.md), [measurement time](log/2026-12-24-Q-04-measurement-time-Claude.md)). By Dec 28, 37 of our 477 open entries have two full runs of the unmodified verifier, 141 have two full runs with our own fast code for the state, 31 have two accelerated runs with the first sampler, 62 have one full run and 106 rest on our own sampling (the counts are in [RESULTS.md](RESULTS.md)). Thirteen results are measured officially. **Still open:** A standard pair for 43 checkpoints that the [verifier audit](VERIFIER_AUDIT.md) flags, the 17 U = 12 Hubbard entries, and the fcc entries of Dec 25 that rest on own sampling. One claim file per cell, named Q-04-…. Most tries on a 16 GB machine failed for lack of memory or time ([FAILED.md](FAILED.md), [EXPERIMENTS.md](EXPERIMENTS.md)).
 
 78 of the 93 open entries have either one short verifier run that failed its convergence check, or no verifier run at all. The 21-electron rs 75 state ([#16](https://github.com/quantum-many-body-leaderboard/open-problems/pull/16)) passed two full runs on December 19, which shows the route works.
 
@@ -120,7 +136,7 @@ Source: [tracker/physics.md](https://github.com/jjoshua2/open-problems/blob/5b2a
 
 ### Q-10: Add backflow to the 8x48 Hubbard stripe state
 
-**Done in substance, claim still open, 2026-12-24** ([Q-10-CLAUDE](log/2026-12-23-Q-10-CLAUDE.md), [X-hubbard-response-8x48-CLAUDE](log/2026-12-24-X-hubbard-response-8x48-CLAUDE.md)). -0.678749 ± 0.000045 per site with propagator backflow, then -0.681048 ± 0.000021 with the two-body response of N-04, in one full verifier run. Entered as [#220](https://github.com/quantum-many-body-leaderboard/open-problems/pull/220). **Still open:** The second full run.
+**Done, 2026-12-28** ([Q-10-CLAUDE](log/2026-12-23-Q-10-CLAUDE.md), [response](log/2026-12-24-X-hubbard-response-8x48-CLAUDE.md)). -0.678749 ± 0.000045 per site with propagator backflow, then -0.681030 ± 0.000015 with the two-body response of N-04, from two full verifier runs. Entered as [#220](https://github.com/quantum-many-body-leaderboard/open-problems/pull/220). **Still open:** A state carried from 6x16 is 0.00033 ± 0.00005 lower in our own sampling and needs its full runs ([log](log/2026-12-25-X-hubbard-response-8x48-carried-CLAUDE.md)).
 
 Our state in [#138](https://github.com/quantum-many-body-leaderboard/open-problems/pull/138) has no backflow and sits at -0.6477 per site. On the 6x48 cell at the same filling, stripe states with nearest-neighbour backflow reach -0.67269 (published) and -0.67303 ([#30](https://github.com/quantum-many-body-leaderboard/open-problems/pull/30), the entrant's own verifier run). Our estimate for 8x48 is -0.672 to -0.674.
 
@@ -174,7 +190,7 @@ Source: [UNTRIED.md](UNTRIED.md); [kwon-1998](library/papers/kwon-1998.md)
 
 ### Q-15: Enter the fcc electron fluids, 130 to 274 electrons, 3D
 
-**In progress, 2026-12-24** ([Q-15-CLAUDE](log/2026-12-24-Q-15-CLAUDE.md), [X-q15-checks-137-178-CLAUDE](log/2026-12-24-X-q15-checks-137-178-CLAUDE.md), [X-q15-checks-140-CLAUDE](log/2026-12-24-X-q15-checks-140-CLAUDE.md)). The capped state lies below the 2022 value in all 82 cells finished so far, from 130 to 274 electrons. 31 are entered, [#255](https://github.com/quantum-many-body-leaderboard/open-problems/pull/255) to [#268](https://github.com/quantum-many-body-leaderboard/open-problems/pull/268) and [#360](https://github.com/quantum-many-body-leaderboard/open-problems/pull/360) to [#376](https://github.com/quantum-many-body-leaderboard/open-problems/pull/376). **Still open:** 169 electrons at the denser cells; 152, 184 (161 up, 23 down), 216 and 244 electrons; and full checks of most cells from 181 to 274 electrons.
+**In progress, 2026-12-28** ([Q-15-CLAUDE](log/2026-12-24-Q-15-CLAUDE.md), [checks 181](log/2026-12-25-X-q15-checks-181-CLAUDE.md), [226](log/2026-12-25-X-q15-checks-226-CLAUDE.md), [232 and 274](log/2026-12-24-X-q15-checks-232-274-CLAUDE.md), [169](log/2026-12-25-X-q15-checks-169-CLAUDE.md)). The capped state lies below the 2022 value in all 82 cells finished, from 130 to 274 electrons, and a refit in rounds lowered most of them again ([log](log/2026-12-25-X-rounds-fcc-184-Claude.md)). About 100 entries are open, up to [#629](https://github.com/quantum-many-body-leaderboard/open-problems/pull/629). **Still open:** Full checks of the refitted states, which mostly rest on own sampling. Finished and not entered: 229 electrons at seven densities, 169 at rs 70 and 80, 188 at rs 100.
 
 111 rows with 2022 values. At rs 50 and 70 they have no backflow; at the other densities the balanced, polarized and three-to-one cells do ([log](log/2026-12-24-Q-15-CLAUDE.md)). They sit 26 to 136 µHa/e above diffusion Monte Carlo (median 60). Our estimate is that our state wins a third to two thirds of that. One state per cell should carry across rs 30 to 100, which is untested.
 

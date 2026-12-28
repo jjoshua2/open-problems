@@ -1,3 +1,14 @@
+---
+title: Fixed-sector cluster-cover entropy bound
+origin: ours
+models: Hubbard, method
+status: checked
+checked_how: independent audit in cluster_cover_entropy_independent_audit.md, plus 226 exact checks on small cells
+carries_to: tJ, HubbardHolstein
+carry_tried: partly
+added: 2026-12-25, header added by the index on 2026-12-28
+---
+
 # Fixed-sector cluster-cover entropy certificates
 
 ## Reusable theorem
