@@ -529,3 +529,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## N18 M3 conditional momentum exclusion avoids oversized central matrix
 
 [Independent FULL PASS](research/certified-HEG2D-N18-rs05-M3-conditional-momentum/independent/README.md): predeclared bounded reps, staged caps only on named added high momentum sectors; complete 33 exact and Q tail. Any S3 ground must have |P|²≤10, but S3 itself not excluded and no actual P0 claim. This is a useful partial-state refinement when full retained central block n728 exceeds resource guard; do not delete unattempted low sectors or claim global gap.
+
+## P10 M2: physical signed cluster-product reuse converts a sector result into a new spin cap
+
+[Independent FULL PASS](research/certified-Hubbard-P10-U4-M2-ground-spin-cap/independent/README.md): odd species counts make periodic M2 physical graph stoquastic, complete positive-vector interval and exact weighted tree gap strengthen high-spin sector. Simple five-dimer trial misses exclusion; reuse two exact O4 cluster energies plus O2 and rigorous signed product with fixed cluster particle numbers, cross hopping zero, U−4.734717742114. Ground S≤1 now, not actual spin identity. Useful cross-size transfer of strong small-cluster energy and finite sector lower, not spontaneous order or global gap.

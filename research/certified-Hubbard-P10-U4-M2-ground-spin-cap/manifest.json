@@ -1,0 +1,17 @@
+{
+  "README.md": "7a38ae62ac592ecddf4a097a6c3db7e30c4c8be0",
+  "preregister.md": "19fcea86a76d7bd0af59e5bcf5b55392544205c5",
+  "product-preregister.md": "08957af6175375de7582df9d14437856f4a913f0",
+  "verify.js": "ea9085555a0f3e6fe4aa7ba23fc73bcbd9953f9c",
+  "tree.js": "7d5015887ac41a0eee7e2af40155915c675a3792",
+  "trees.json": "e2dbe40460ee2828f528879178b7dbf78639487a",
+  "product.js": "3610ec358fbd51d6d5d87b339b405b2bb89f96f5",
+  "product.json": "fd4d802ee9be85fca1795325b810182aa3db6015",
+  "source.json": "d43c4917b733caa9803f026733c8a85cb911d4e2",
+  "prior/M3-peer.md": "8c01ea70c1fc6f131d45e2ecf39e3dee05e7696",
+  "prior/O4-peer.md": "25ef22f2c9f111bd9a009fb5c83262d38b2991b3",
+  "prior/O4-author.json": "9e99755495c7dc139e391ac38b7bae66fe27da4b",
+  "rows-300.json": "db64bebcbe9d030aabdba91675171d464d722f96",
+  "rows-1000.json": "b7442fe972c34b149390b29b78ca2e97a00ffc8c",
+  "rows-3000.json": "d1e7e186bbee5b70d6bdf91c9297ccbbfd9859f1"
+}

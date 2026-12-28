@@ -1529,3 +1529,11 @@ Actual Holstein/chain_30_P_f1_w0.5_g1.14891; prior exact U−3.145207885185. Fix
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_30_P_f1_w0.5_g1.14891 | −3.146940181179 t | −3.146940181179 | Conditional nearby coherent shift trial |
+
+## P10 Hubbard U4 improved exact cluster-product ground upper (December 27)
+
+Actual Hubbard/chain_10_P_5_4, explicit physical product O4+O4+O2 at fixed cluster balanced occupations, two exact certified O4 grounds U−1.953145308684 each plus exact O2 dimer normalized [[0,−2],[−2,4]]. Signed embedding and zero crossing hopping expectation checked independently on5184 words,51840 internal signs,15552 crossing hops outside support. Total physical U−4.734717742114 better than five-dimer U−4.142135623730; nominal Bethe numerical −5.8343226 remains stronger. Useful spin-cap comparison, no nominal energy record. [Independent FULL PASS](research/certified-Hubbard-P10-U4-M2-ground-spin-cap/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Hubbard/chain_10_P_5_4 | −4.734717742114 t | −4.734717742114 | Exact O4+O4+O2 cluster product |
