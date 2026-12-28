@@ -1,0 +1,9 @@
+function altSetup(){
+const S=10n**54n,fl=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),ce=(a,b)=>-fl(-a,b),add=(a,b)=>[a[0]+b[0],a[1]+b[1]],neg=a=>[-a[1],-a[0]],scale=(a,n,d=1n)=>n>=0n?[fl(a[0]*n,d),ce(a[1]*n,d)]:[fl(a[1]*n,d),ce(a[0]*n,d)],mul=(a,b)=>{let v=a.flatMap(x=>b.map(y=>x*y));return[fl(v.reduce((x,y)=>x<y?x:y),S),ce(v.reduce((x,y)=>x>y?x:y),S)]},I=n=>[BigInt(n)*S,BigInt(n)*S],ratio=(a,b)=>{if(b[0]<=0n)throw Error('den');let r=a.flatMap(x=>b.map(y=>[fl(x*S,y),ce(x*S,y)]));return[r.map(x=>x[0]).reduce((a,b)=>a<b?a:b),r.map(x=>x[1]).reduce((a,b)=>a>b?a:b)]};
+let pi=I(0);for(let k of [2n,3n]){let a=I(0);for(let j=0n;j<120n;j++){let d=(2n*j+1n)*k**(2n*j+1n),t=[fl(S,d),ce(S,d)];a=add(a,j%2n?neg(t):t)}a[1]+=ce(S,241n*k**241n);pi=add(pi,scale(a,4n))}
+function sa(x){let a=I(0),p=x,f=1n,d=1n;for(let j=0;j<48;j++){let t=[fl(p,d*f),ce(p,d*f)];a=add(a,j%2?neg(t):t);p*=x*x;d*=S*S;f*=BigInt((2*j+2)*(2*j+3))}a[1]+=ce(p,d*f);return a}
+let sin=[];for(let k=0;k<=26;k++){if(k===0)sin.push(I(0));else if(k===26)sin.push(I(1));else{let x=scale(pi,BigInt(k),52n);sin.push([sa(x[0])[0],sa(x[1])[1]])}}
+function sn(k){k=(k%104+104)%104;let sg=1n;if(k>52){sg=-1n;k-=52}if(k>26)k=52-k;return scale(sin[k],sg)}
+let L=51,P=Array.from({length:L},(_,i)=>Array.from({length:L},(_,j)=>{let a=I(0);for(let k=1;k<=25;k++)a=add(a,mul(sn(k*(i+1)),sn(k*(j+1))));return scale(a,1n,26n)})),mu=P.map((r,i)=>r[i]),C=P.map((r,i)=>r.map((p,j)=>add(i===j?mu[i]:I(0),neg(mul(p,p))))),mu2=mu.reduce((s,a)=>add(s,mul(a,a)),I(0));
+function exp(n,d){let t=I(1),sum=t.slice();for(let j=1n;j<=100n;j++){t=scale(t,n,d*j);sum=add(sum,t)}let next=scale(t,n,d*101n),rest=ce(next[1]*d*102n,d*102n-n);sum[1]+=rest;return ratio(I(1),sum)}
+return{S,fl,ce,add,neg,scale,mul,I,ratio,P,C,mu,mu2,exp,pi}}

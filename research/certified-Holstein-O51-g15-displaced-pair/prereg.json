@@ -1,0 +1,17 @@
+{
+  "case": "Holstein/chain_51_O_f25_w1_g1.5",
+  "source": "5308af412ce57553604e935e14050183869bfd18",
+  "donor": "ace41d4fa2e4746238e6cda04420d2d8b28192a5",
+  "donorQ": "33fc627ec7a9513d10af6054a437dc6cd92bb087",
+  "A": "frozen 3x nonlocal3 from donor",
+  "local": "frozen scalar alpha=.509742",
+  "g": 1.5,
+  "N": 25,
+  "w": 1,
+  "t": 1,
+  "priorU": "-68.702819720569",
+  "printedDMRG": "-70.8626288747",
+  "primaryGain": ".02",
+  "stretchDistance": ".05",
+  "protocol": "One actual strong heldout only. Same electron sine Slater, same projected common displaced pair source Q=sum_b 2 P_ij exp(-||delta||²/2) delta delta^T, normalize by maximum entry magnitude and round symmetrically to integer scale 1e6, one fixed 2D Rayleigh. Matched diagonal of Q; local fixed scalar A and independently same source Q; raw local/nonlocal base. No electronic/A retune, cap or rank escalation. Exact 36-digit directed interval, full oscillator Weyl overlap, single-species covariance and hopping. Scope trial upper, no squeezing/ground identity."
+}

@@ -1,0 +1,14 @@
+function altPair(s,donor,rows){
+const {S,fl,ce,add,scale,mul,I,ratio,P,C,mu2,exp}=s,L=51,B=1000000n,T=10n**12n;let out={},prop=0;
+for(let [label,data]of Object.entries(rows)){let A=label.startsWith('local')?Array.from({length:L},(_,i)=>Array.from({length:L},(_,j)=>i===j?509742n:0n)):donor.find(x=>x.label==='nonlocal3').Q.map(r=>r.map(x=>3n*BigInt(x))),Q=data.Q.map(r=>r.map(BigInt)),nq=0n;for(let i=0;i<L;i++)for(let j=i;j<L;j++){if(Q[i][j]!==Q[j][i])throw Error('sym');nq+=(i===j?2n:4n)*Q[i][j]**2n}
+let st=scale(mu2,-9n,4n);for(let k=0;k<L;k++){let r=A[k],ac=C.map(x=>x.reduce((s,c,i)=>add(s,scale(c,r[i])),I(0)));for(let j=0;j<L;j++)st=add(st,scale(ac[j],r[j],B*B));st=add(st,scale(ac[k],-3n,B))}
+let H=[st.slice(),I(0),add(scale(st,nq),I(2n*nq))],raw=Array.from({length:L},()=>Array.from({length:L},()=>I(0))),mom=[];
+for(let j=0;j<L-1;j++){let d=A.map(r=>r[j+1]-r[j]),d2=d.reduce((a,x)=>a+x*x,0n),v=Q.map(r=>r.reduce((a,x,i)=>a+x*d[i],0n)),p=d.reduce((a,x,i)=>a+x*v[i],0n),u=v.reduce((a,x)=>a+x*x,0n),W=0n;
+for(let a=0;a<L;a++){W+=Q[a][a]*(2n*Q[a][a]*B**4n-4n*d[a]*v[a]*B*B+p*d[a]*d[a]);for(let b=a+1;b<L;b++)W+=2n*Q[a][b]*(2n*Q[a][b]*B**4n-2n*(d[a]*v[b]+d[b]*v[a])*B*B+p*d[a]*d[b])}
+let E=exp(d2,2n*B*B),h0=scale(mul(P[j][j+1],E),-2n),h1=scale(h0,p,B*B),h2=scale(h0,W,B**4n);H=[add(H[0],h0),add(H[1],h1),add(H[2],h2)];let o=data.rows[j];if([d2,p,u,W].map(String).join()!==[o.d2,o.p,o.u,o.W].join())throw Error('Fock');
+if(label==='full'||label==='local')for(let i=0;i<L;i++)for(let k=0;k<L;k++)raw[i][k]=add(raw[i][k],scale(h0,-d[i]*d[k],B*B));mom.push({j,d2:String(d2),p:String(p),u:String(u),W:String(W),h0:h0.map(String),h1:h1.map(String),h2:h2.map(String)})}
+if(label==='full'||label==='local'){let mx=[0n,0n];for(let i=0;i<L;i++){mx[0]=mx[0]>raw[i][i][0]?mx[0]:raw[i][i][0];mx[1]=mx[1]>raw[i][i][1]?mx[1]:raw[i][i][1]}for(let i=0;i<L;i++)for(let j=0;j<L;j++){let a=scale(ratio(raw[i][j],mx),B);if(2n*a[0]<=(2n*Q[i][j]-1n)*S||2n*a[1]>=(2n*Q[i][j]+1n)*S)throw Error('Q round '+label+i+','+j);prop++}}
+else{let full=rows[label==='diag'?'full':'local'].Q;for(let i=0;i<L;i++)for(let j=0;j<L;j++)if(Q[i][j]!==BigInt(i===j?full[i][j]:0))throw Error('diag')}
+let q=data.q.map(BigInt),norm=q[0]**2n+q[1]**2n*nq,num=add(add(scale(H[0],q[0]**2n),scale(H[1],2n*q[0]*q[1])),scale(H[2],q[1]**2n)),tick=[fl(num[0]*T,S*norm),ce(num[1]*T,S*norm)].map(String),base=[fl(H[0][0]*T,S),ce(H[0][1]*T,S)].map(String);if(tick.join()!==data.E.join()||base.join()!==data.base.join()||String(norm)!==data.norm)throw Error('energy '+label);out[label]={normQ:String(nq),stat:st.map(String),H:H.map(x=>x.map(String)),norm:String(norm),num:num.map(String),tick,base,mom}}
+return{pi:s.pi.map(String),prop,out}
+}

@@ -1882,3 +1882,11 @@ Actual Hchain/chain_2_O_R1.40218_none, full two-electron total Ha incl. nuclear 
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Hchain/chain_2_O_R1.40218_none | −1.174194575865 Ha total | −1.174194575865 | Exact full-continuum exchange-even Gaussian rank119, material nonwin |
+
+## Actual spinless Holstein O51 strong g1.5 displaced quadratic phonon pair (December 28)
+
+Actual open51 f25 ω=t1 g1.5, prior exact nonlocal conditional coherent Slater U−68.702819720569, fixed local/nonlocal anchors, one prelocked rank2 quadratic displacement pair test. Full nonlocal pair U−69.129136288104, diagonal control−69.056978012955; matched local A pair **−69.218514028049 t** (own gain≥.711586169735), local diagonal−69.052257227431. Best actual exact U improvement≥.515694307479, material gate passes; matched local pair now beats nonlocal pair by≥.089377739944, controlled reversal in fixed tested class (not universal cloud superiority). Independent54digit sine/reciprocal exponential, unordered Fock monomial overlaps, all200 d²,p,u,W rows,612 directed interval checks and5202 Q nearest rounding entries match, full oscillator domain. Printed DMRG −70.8626288747 deficit1.644114846651 >.05 stretch NONWIN. No actual squeezing/covariance, true ground lower, phase or record. [Independent FULL PASS](research/certified-Holstein-O51-g15-displaced-pair/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_51_O_f25_w1_g1.5 | −69.218514028049 t | −69.218514028049 | Exact fixed local conditional displaced quadratic phonon pair |
