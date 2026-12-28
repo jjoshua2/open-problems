@@ -1,0 +1,5 @@
+function bounds(tilt,ang,ref){
+let Q=10n**12n,S=BigInt(ang.S),u=-808768295698n,p=-779283000000n,g=p-u,ceil=(a,b)=>(a+b-1n)/b;
+let f=[3n*S+2n*BigInt(ang.max),3n*S],fc=[3n*S+2n*BigInt(ang.crudeMax),3n*S],tc=[u+44056626000000n,Q];
+function v(t,F){let [a,b]=t,[f,d]=F;let vr=[3n*b,4n*a];return {Tupper:String(ceil(a*Q,b)),F:String(ceil(f*Q,d)),VarLower:String(vr[0]*Q/vr[1]),alphaLower:String(2n*d*vr[0]**2n*Q/(f*vr[1]**2n)),alphaUpper:String(ceil(2n*f*Q**3n,d*g*g))}}
+let out=tilt.map(z=>({t:z.t,k:z.k,...v([4n*(u-BigInt(z.lower)*10n**6n),Q*BigInt(4-z.k)],f)})),t=[4n*(u-BigInt(tilt[0].lower)*10n**6n),Q*BigInt(4-tilt[0].k)],crude=v(tc,fc),crudeT=v(tc,f),crudeF=v(t,fc),best=out[0],ratioFloor=(BigInt(best.alphaLower)*Q/BigInt(crude.alphaLower)).toString(),Fgain=((fc[0]*f[1]-f[0]*fc[1])*Q/(fc[0]*f[1])).toString();let r={t:out,best,crude,crudeT,crudeF,ratioFloor,Fgain};let errors=[],n=0;function check(a,b,k){if(typeof a==='object')for(let x in a)check(a[x],b[x],k+'/'+x);else{n++;if(a!==b)errors.push([k,a,b])}}check(r,ref,'');return {r,n,errors}}

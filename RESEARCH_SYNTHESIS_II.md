@@ -949,3 +949,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Exact attractive–repulsive PH maps all spatial reduced spectra and local correlation channels
 
 [Hubbard independent PASS](research/certified-Hubbard-matched-PH-spatial-entropy-pair/independent/README.md): transformation including arbitrary-cut fermion parity decomposes into local factors, so spatial entanglement spectra conserved despite swapped spin/η observables. Existing exact hopping and PD spin reflection positivity provide numerical finite pair/spin/covariance bounds for four actual matched cases; no SC/ODLRO or long-range claim, doped and unmatched twists excluded.
+
+## Rotational nonlocal fsum correction and kinetic tilt for two-active response lower
+
+[Mg ccECP independent PASS](research/certified-Mg-ccECP-two-active-static-dipole/independent/README.md): retain actual angular-projector commutator terms, isotropic Robertson and donor-positive tilted kinetic bounds. Both static lower gates pass with cap75% stronger than crude absolute angular sum; broad upper prevents spin/charge ordering. Full unbounded radial form, no bare TRK or refit.

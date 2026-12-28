@@ -1,0 +1,8 @@
+function post(screen,angular){
+const Q=10n**12n,S=BigInt(angular.S),gcd=(a,b)=>{a=a<0n?-a:a;while(b)[a,b]=[b,a%b];return a},R=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let g=gcd(a,b);return[a/g,b/g]},add=(a,b)=>R(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),sub=(a,b)=>add(a,[-b[0],b[1]]),mul=(a,b)=>R(a[0]*b[0],a[1]*b[1]),div=(a,b)=>R(a[0]*b[1],a[1]*b[0]),sq=a=>mul(a,a),cmp=(a,b)=>a[0]*b[1]-a[1]*b[0],fl=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),ce=(a,b)=>-fl(-a,b),lo=a=>String(fl(a[0]*Q,a[1])),up=a=>String(ce(a[0]*Q,a[1]));
+const U=R(-808768295698n,Q),P=R(-779283,1000000),Tcrude=add(U,R(44056626,1000000)),gamma=sub(P,U),kappa=sub(sub(sub(R(-544788,1000000),R(1,4)),R(18,10n**30n)),U),F=add(R(1),mul(R(2,3),R(angular.max,S))),Fc=add(R(1),mul(R(2,3),R(angular.crudeMax,S)));
+if(cmp(kappa,R(0))<=0n||cmp(gamma,R(0))<=0n)throw Error("guard");
+const make=(T,F)=>{let v=div(R(3),mul(R(4),T));return{T:T.map(String),Tupper:up(T),F:up(F),VarLower:lo(v),alphaLower:lo(div(mul(R(2),sq(v)),F)),alphaUpper:up(div(mul(R(2),F),sq(gamma)))}};
+let t=screen.map(x=>({t:x.t,k:x.k,...make(div(sub(U,R(x.lower,1000000)),R(4-x.k,4)),F)})),best=t.reduce((a,b)=>cmp(a.T.map(BigInt),b.T.map(BigInt))<=0n?a:b),T=best.T.map(BigInt),crude=make(Tcrude,Fc),crudeF=make(T,Fc),crudeT=make(Tcrude,F),ratio=div(R(best.alphaLower,Q),R(crude.alphaLower,Q));
+return{t,best,crude,crudeT,crudeF,ratioFloor:lo(ratio),Fgain:lo(div(sub(Fc,F),Fc)),kappa:kappa.map(String),gamma:gamma.map(String)}}
+return post;

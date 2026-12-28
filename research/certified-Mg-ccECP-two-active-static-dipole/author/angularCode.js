@@ -1,0 +1,12 @@
+function angularBound(){
+const S=10n**40n,T=10n**12n,fl=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),ce=(a,b)=>-fl(-a,b),min=(a,b)=>a<b?a:b,max=(a,b)=>a>b?a:b,abs=a=>a<0n?-a:a,plus=(a,b)=>[a[0]+b[0],a[1]+b[1]],mul=(a,b)=>{let p=[a[0]*b[0],a[0]*b[1],a[1]*b[0],a[1]*b[1]].sort((x,y)=>x<y?-1:x>y?1:0);return[fl(p[0],S),ce(p[3],S)]};
+function dec(v){let sg=v[0]==='-'?-1n:1n,[a,b='']=v.replace('-','').split('.');return sg*BigInt(a+b)*S/10n**BigInt(b.length)}
+function ep(n){if(n>=160n*S)return[0n,1n];let H=0,d=1n;while(n*8n>S*d){d*=2n;H++}let y=[fl(n,d),ce(n,d)],v=[S,S],sum=[S,S],hi=0n;for(let k=1;k<=33;k++){let p=mul(v,y);v=[fl(p[0],BigInt(k)),ce(p[1],BigInt(k))];if(k%2)sum=[sum[0]-v[1],sum[1]-v[0]];else sum=plus(sum,v);if(k===32)hi=sum[1]}let l=sum[0],u=hi;for(let k=0;k<H;k++){l=fl(l*l,S);u=ce(u*u,S)}return[l,u]}
+let prim=[["5.936017","6.428631"],["1.592891","14.195491"],["1.583969","3.315069"],["1.077297","4.403025"]].map(z=>z.map(dec)),weights=[[-1,-1,1,1],[1,1,-3,-3],[0,0,2,2]],den=[1n,3n,5n],nodes=[];for(let x=0;x<=160000;){nodes.push(x);if(x===160000)break;x+=x<16000?5:x<32000?10:x<64000?40:160}
+let tt=prim.map(([a,c])=>{let R=nodes.map(x=>BigInt(x)**2n*S/16000000n),X=R.map(z=>[fl(z*a,S),ce(z*a,S)]),v=X.map(([l,u],i)=>mul([R[i],R[i]],[ep(u)[0],ep(l)[1]])),critical=ce(ep(S)[1]*S,a);return{a,c,R,X,v,critical}});
+let out=[];for(let j=0;j<3;j++){let best=0n,where=-1,low=0n,crude=0n;for(let k=0;k<4;k++)crude+=ce(abs(BigInt(weights[j][k])*prim[k][1])*S,2n*prim[k][0]*den[j]);
+for(let i=0;i<nodes.length-1;i++){let W=[0n,0n];for(let k=0;k<4;k++){let z=tt[k],lo=min(z.v[i][0],z.v[i+1][0]),hi=max(z.v[i][1],z.v[i+1][1]);if(z.X[i][0]<=S&&z.X[i+1][1]>=S)hi=max(hi,z.critical);let w=BigInt(weights[j][k])*z.c;W=plus(W,mul([fl(w,den[j]),ce(w,den[j])],[lo,hi]))}if(W[1]>best){best=W[1];where=i;}low=min(low,W[0]);}
+// r≥40 all r²g decreasing (a*r²>1); absolute tail from r=40 exact.
+let tail=0n;for(let k=0;k<4;k++){let z=tt[k];if(z.X.at(-1)[0]<=S)throw Error("tail");tail+=ce(abs(BigInt(weights[j][k])*z.c)*z.v.at(-1)[1],den[j]*S)}best=max(best,tail);out.push({l:j,best:String(best),low:String(low),where,tail:String(tail),crude:String(crude)})}
+return {S:String(S),rows:out,max:String(out.reduce((z,r)=>max(z,BigInt(r.best)),0n)),crudeMax:String(out.reduce((z,r)=>max(z,BigInt(r.crude)),0n))};
+}return angularBound;
