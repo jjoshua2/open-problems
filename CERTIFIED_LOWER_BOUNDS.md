@@ -8719,3 +8719,12 @@ Literal heldout Na BFD one-active S ground transfer from the Li reconstruction; 
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Atom/Na_q0_s1_none_bfd | -182144981911579/1000000000000000 Ha | -182144981911579/1000000000000000 | ATOM-NA-BFD-C1-TEMPLE-RESIDUAL | ready; independently exact full scalar ECP Temple lower |
+
+
+## Actual J1J2 P16 j=.65 full residual Temple precision interval (December 28)
+
+Actual J1J2/square_16_P_0.65 periodic4×4 16 spin-half, J1=1,J2=13/20, physical total in J₁ exchange-coupling units (not SI joules), raw Pauli total=4×physical total, physical per site divide16. Strongest former L−8.641/U−8.630119585108. Reuse unchanged exact A1/B1 q, both pure S0 and exact orthogonal reducing sectors. Full12870 M0 words, exact H80 norm/first/second moments and439296 directed flips per trial; inherited global next-counted E1 pole−8.566 and B1 complement pole−8.545 independently rechecked, all39 exact rank/weighted pole certificates and1,105,577 matrix entries, full momentum-star M0 coverage implies full integer-spin spectrum. Exact Temple E≥μ−v/(P−μ) with positive denominators, directed ticks. **Physical total ground [−8.630119585108594,−8.630119585108587] J₁**, width 7×10^-15 J₁ vs old .010880414892, lower gain .010880414891406 and >99.999999999935% closure, primary PASS. Corresponding raw total [−34.520478340434376,−34.520478340434348], same-ray finer upper rounding only. Previously identified unique S0 B1 K0 first E1 [−8.555179022591013,−8.555179022590976] physical, actual full first gap **[.074940562517574,.074940562517618] J₁**, width44×10^-15 J₁ vs old .021701392302, secondary PASS. Next distinct separation≥.010179022590976. Independently all poles and exact eigenvector q moments cross, S+ and symmetry, no new q, state identity, experimental line, phase/TDL or accepted record. [Independent FULL PASS](research/certified-J1J2-P16-j065-Temple-high-precision-ground-gap/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| J1J2/square_16_P_0.65 | -4315059792554297/8000000000000000 J/site | -4315059792554297/125000000000000 | J1J2-P16-A1-B1-TEMPLE-RESIDUAL | ready; exact independently verified full finite Temple lower |
