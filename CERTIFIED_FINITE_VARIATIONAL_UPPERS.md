@@ -2208,3 +2208,12 @@ Actual Holstein/chain_16_A_f8_w1_g1.5, antiperiodic, fixed N8, t=ω=1, g=1.5. Pr
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_16_A_f8_w1_g1.5 | −22.296907498359 t | −22.296907498359 | Exact full-oscillator rank2 common quadratic residual minimum |
+
+
+## Hchain H4 R10: full 55D deterministic finite minimum with bounded all-exchange matrix (December 28)
+
+Actual Hchain/chain_4_O_R10_none, open four protons spaced 10 bohr, neutral 2+2, all-electron continuum with nuclear repulsion. Same 55 frozen assignments/local polynomial exponential orbitals and exact q as prior, no refit. Full direct H/S and each of 3 nonidentity same-spin permutations uniformly bounded by orbital-dependent prolate exchange masses, both orientations; 1540 each directH/Gram/Hshift nested independent alternate exact quadrature-free Fourier and prolate algebra, all110 strict positive pivots. **Restricted lowest eigenvalue (−2.000023210094,−2.000023208939516] Ha total**, width≤1.154484 nHa, unique 8-decimal rounding −2.00002321; q upper gains≥4.273007 nHa over old same ray bound from more precise matrix envelope. Actual FermiNet −1.9999908±.0000024 total, certified trial upper≥8.102234879 µHa/atom below central; queued #536 center−.5000021201320602±7.302951087e−7 /atom, certified upper≥3.682102818 µHa/atom lower by numerical center comparison only. No global continuum lower, new fitted wavefunction, measured sampler, exact unrestricted ground, accepted row or change to queued PR. [Independent FULL PASS](research/qmbl-Hchain-H4-R10-deterministic-rank55/audit/README.md); [standalone package](research/qmbl-Hchain-H4-R10-deterministic-rank55/SUBMISSION.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Hchain/chain_4_O_R10_none | −2.000023208939516 Ha total | −2.000023208939516 | Exact 55D restricted eigencertificate, all exchange intervals |
