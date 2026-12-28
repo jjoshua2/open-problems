@@ -1,0 +1,8 @@
+function endpoints18(H,rank){const S=10n**24n,fl=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),ce=(a,b)=>-fl(-a,b),root=n=>{if(n<0n)throw Error("negative root");if(n<2n)return n;let x=1n<<BigInt(Math.ceil(n.toString(2).length/2));for(;;){let y=(x+n/x)/2n;if(y>=x)return x;x=y}},sqrtLo=x=>root(x*S),sqrtHi=x=>{let n=x*S,z=root(n);return z*z===n?z:z+1n},mulLo=(a,b)=>fl(a*b,S),mulHi=(a,b)=>ce(a*b,S);
+let [hL,hU]=H.map(BigInt),L=72169n*S/100n,U=722474310045542n*10n**12n,a=27925268031908n*10n**12n,b=1291383n*S/100000n,Q=28n*a+b,Qg=770n*S;
+function pAt(q){let p=fl((q-L)*S,q+hU-2n*L),spec=fl((q-hU)*S,q-L);return{p,spec,gain:p-spec-1n}}
+let pc=pAt(Q),pg=pAt(Qg),p=pc.p,K=ce((U-b)*S,a)-24n*S,delta=hL-U,sig=mulLo(delta,sqrtLo(p)),sigStrong=mulLo(delta,sqrtLo(fl((Q-U)*S,Q-U+delta)));
+let out={Q,pc,pg,K,delta,sig,sigStrong,gainVsOld:p-818583812125n*10n**12n};for(let rr of rank){let B=BigInt(rr.B),values={};for(let [name,t] of [["signed",rr.tail],["generic",rr.tailGeneric]]){let tailAmp=sqrtHi(mulHi(BigInt(t),K)),x=sig-tailAmp,y=sigStrong-tailAmp;
+let P=x>0n?fl(x*x,B):0n,PS=y>0n?fl(y*y,B):0n;values[name]={tailAmp,P,PStrong:PS,HFcap:S-PS,meanOutside:2n*PS,opSU2:fl(PS,3n)}}
+let tailOpAllSame=BigInt(rr.tailOp)+BigInt(rr.Csame)+BigInt(rr.tailSame),amp=sqrtHi(mulHi(tailOpAllSame,K)),z=sigStrong-amp,Bop=BigInt(rr.Bop);values.directOpp={tailOpAllSame,amp,P:z>0n?fl(z*z,Bop):0n};out["R"+rr.R]=values;}return JSON.parse(JSON.stringify(out,(k,v)=>typeof v==="bigint"?String(v):v))}
+return endpoints18;

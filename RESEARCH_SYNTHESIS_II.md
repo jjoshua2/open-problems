@@ -773,3 +773,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Weak form and exchange cancellation bypass divergent 2D coupling norm
 
 [N26 independent PASS](research/certified-HEG2D-N26-form-HF-fidelity-rank2/independent/README.md): for ψ=cΦ+χ, weak eigen equation gives ⟨χ,(H−e)χ⟩=p(HF−e), hence p≥(Q−e)/(Q+HF−2e) whenever a form-domain Q floor on Φ⊥ exceeds e. Does not assume HΦ∈L². For planar Coulomb, unweighted opposite-spin HF column diverges; use kinetic-weighted dual norm with explicit infinite tail, and same-spin exchange difference bound to strengthen the residual. 4.57× stronger fidelity lower certificate, rigorous nonzero rank-two probability; finite cut and generic tail nonwins preserved. No energy or ground-phase change.
+
+## Held-out weak-form fidelity and SU2 spin-resolved rescue
+
+[N18 independent PASS](research/certified-HEG2D-N18-form-HF-fidelity-spin-resolved-rank2/independent/README.md): use stronger same-momentum HF-complement floor instead of global pole; gains .14134 over historical and .001673 over matched same-Q ordinary certificate. Direct spin-resolved tail subtraction fails, but projecting a singlet onto fixed rank2 preserves SU2 isotropy: at most 2/3 of its outside rank-two weight has two same-spin particles, so opposite-spin weight is at least P2/3. This is an exact symmetry rescue, not an assumed pair spin or physical orbital occupation. Negative controls preserved.

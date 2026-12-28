@@ -1,0 +1,19 @@
+{
+  "pre": "eea0a4a0eee17d816e84af3892a5c4eaaf2223f1",
+  "note": "84eab0af6042f477aee6186a73a25d2d8a3f927a",
+  "hf": "c3d9deb737f30a96f6f2a75d03ed9ae461ec2856",
+  "rank2": "b835052d6cdb427d172c6b6cde6904cdf31f4f81",
+  "endpoints": "b42a8f4a3ba4ccdd61d89237562b7cadc12db3a9",
+  "rows": "a8c79ae7b19385b6cf66a03ba76a27838153279e",
+  "donorAuthor": "b02cce48ee3d2f246ec98b94c70094ee3acfaa77",
+  "prior": {
+    "lower": "81e6c38db5196398523854724d9fe21c54e36900",
+    "upper": "ab4ca5b3c75637a2db3c4d31f0bfc64df8878b42",
+    "peer": "e58d7b8dc69fe11c8d54de43eb56023323cb621a",
+    "identity": "bf55794c3ec5485ba6d737960ac3bc3eb1b2abdd"
+  },
+  "source": {
+    "actual": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+    "donor": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9"
+  }
+}
