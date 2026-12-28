@@ -1,0 +1,18 @@
+{
+  "status": "AUTHOR fixed corrected radial N6 w4 material PASS primary S>=2/angular exclusion NONWIN",
+  "files": {
+    "AUTHOR.md": "e33f5c6927b75388c2e01096e087bf8de390e44f",
+    "inputs.json": "bc9db3fc0a37c23306b45afddfd98667acc9c1bf",
+    "source-prior.json": "c6819040423173cbfdd0ba0b474ac172696f7700",
+    "prereg": "4c41bf168de2022a1f51178a2d12f0ea235b9b62",
+    "verify.js": "3ba8a8129988a3fbf543acc770682aabd89e7e85",
+    "proposal.js": "995610717e14c9afd6d750111a0cbd6a3c81165e",
+    "full-rows": [
+      "1fdb55c1f548ae4b0146cd1ff0e03c5606d06d41",
+      "7e9d87834ba108de5dc112be5ef4cacc3d7c1c42",
+      "e7ebf2ef53240d9689b24335705492ad4de0ecd5",
+      "03ba018557b859e1e870cf93bed20df074e4de06"
+    ]
+  },
+  "prior": "b5b83e2e7979dcf9d096bb9fc2536516c5220b63"
+}

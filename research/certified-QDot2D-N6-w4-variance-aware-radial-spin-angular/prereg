@@ -1,0 +1,8 @@
+{
+  "instance": "QDot2D/harmonic_6_O_3_3_w4",
+  "source": "28cd04c4f0c7f2c582601d2b94654c3904981dec",
+  "priorTrial": "9d0f01ec6380c27a6d7dcdb7a2438f3674036ba8",
+  "priorBest": "62.368372115510568",
+  "U": "62.430223142768",
+  "fixed": "Separate rescue after fixed first trial nonwin. Same λ=3429/200, m10, 20 exact prior exponents, physical scale, exact fixed Temple second-pole grid. No basis change or new λ. Three numerical proposal methods only: A original prior direct-gradient fit with coefficient max1e15 instead1e12; B normalized matrices built from 105-digit ket-action exact interval N,H then symmetric generalized Rayleigh via same fixed eig cutoff; C same normalized exact N,H,H² matrices minimizing residual form H²−2zH+z²N with single z=1463/100 (close to previous fit), generalized eig identical; for B/C matched round max1e12 vs1e15, no other shift/quantization/refit. Coefficient safe integer. All exact frozen Rayleigh/residual/pole via prior verifier, select best prior or new proof, primary strict >U full S>=2/|L|>=6; secondary ≥.03Ha gain over initial. Record each negative, no proof from proposal. No additional cap/grid or interacting refit."
+}

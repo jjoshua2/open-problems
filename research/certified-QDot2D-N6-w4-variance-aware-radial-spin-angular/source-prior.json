@@ -1,0 +1,41 @@
+{
+  "src": [
+    {
+      "ref": "main",
+      "sha": "28cd04c4f0c7f2c582601d2b94654c3904981dec",
+      "params": {
+        "omega": 4,
+        "N_up": 3,
+        "N_dn": 3
+      }
+    },
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "28cd04c4f0c7f2c582601d2b94654c3904981dec",
+      "params": {
+        "omega": 4,
+        "N_up": 3,
+        "N_dn": 3
+      }
+    }
+  ],
+  "prior": {
+    "sha": "a73f5578e36f82a840a9e6a87c2d694a47d0495e",
+    "head": "# QDot2D N6 ω4/1 heldout exact CI and physical reserve — independent FULL PASS with radial-scaling clarification\nAuthor 4e889d14c9768600012e09c3f83f7acd38898fbd. Fresh source data/QDot2D/harmonic_6_O_3_3_w{4,1}.json pin8f93cdc52874c5da118c520485f6ce9b5d2eda16/main exact 28cd04c4f0c7f2c582601d2b94654c3904981dec/b000b60c5d8beaeac587e07835ce9e03eaffc7b2, literal Nup=Ndn3, 2D 1/r repulsion, isotropic harmonic ω. Prior active global lower58.75/18.423130244 from 054a225f947c7b83b6dc70c707ac6344a0d75cf0, no preceding dedicated U in 0c09db5275f9a1ccba0d4c0b37e741c8a2a15372. Prior ω100 exact independently audited bd99506299ddea05ae3b6bd2d9d20a5d11023277, peer note 424c0da9229ae371f5999b79fae7dabed9abe9f8; different instance not ordering premise. Full integer SU2 spin irreps all contain M0, so balanced variational U gives full fixed-N upper and comparison on all spin sectors legitimate.\nIndependent alternate exact Fourier Hermite Coulomb: H_a H_b=Σ_j2^j j! bin(a,j)bin(b,j)H_{a+b−2j}, Fourier density transform Hermite Gaussian (ik)^m e^-k²/4 and opposite sign in second factor, 1/r Fourier2π/|k|. Angular/radial moment df(p+q−1)df(p−1)df(q−1)/(2^((p+q)/2)((p+q)/2)!), odd vanish and phase exact. 10 spatial orbitals n≤3, unnormalized N=2^(nx+ny)nx!ny!; all1540 unique pair-pair Coulombs and full55×55 D1024 array exactly matches prior bank. Independently enumerate3+3 determinant cap2 total promotions from filled3 orbitals, full610, 118 restriction shell≤2, old order exactly. Literal directed pair annihilation and creation on ordered occupation lists, untouched spectator norms; all38614 contributing directed terms and 12058 lower-triangle entries match author matrix exactly. One-body independent Hermite coordinate recurrence yH_n=H_(n+1)/2+nH_(n−1): y² offdiag coefficient1/4 times high N, equivalent downward coefficient n(n−1) times low N; factor B=(ω²/α−α)/8, literal single CAR and spectator norms. All816 directed /408 lower single terms, exactly same B0 matrix. A=(α+ω²/α)/2*(shell+1). No finite physical oscillator cutoff.\nIndependent110-digit π via 4(atan1/2+atan1/3),300 terms directed remainder, Newton integer sqrt/cuberoot. All16 fits +2 seed exact N,A0,B0,V and lo/hi ticks match. All q safe integer, cap2 outside zero, positive norm, orthogonal wedge H¹ in full continuum, no numerical minimization claim. \nω4 best610 α/ω1 U62.430223142768, best118 α/ω3/4 U62.658994695350, true gain [.228771552581,.228771552583] passes secondary .1 but no equal-rank α gain. Printed projected CCSD62.2496131249 stronger, .1 nominal target62.3496131249 miss .080610017868. ω1 best610 α/ω3/4 U20.505417453253, best118 α/ω2/3 U20.630464446414, true gain [.125046993160,.125046993162] secondary .1 pass, donor same610 α/ω1 U20.551645971804, gain [.046228518550,.046228518552] fails .1. Stronge"
+  },
+  "ledger": {
+    "lower": [
+      "QDot2D/harmonic_4_O_3_1_w0.28,353625649/100000000,353625649/100000000,3.53625649,3.53625649,1,QD-SPIN-CLUSTER,\"ready, exact independent replay\",Spin-dependent quantum-dot cluster allocation (2026-12-25 UTC),5737,2,d818fded8c5053d446d98799d665a2fa7951936e,https://github.com/jjoshua2/open-problems/blob/061a0f8217d487f48f97c61b9a9c4fb8a0eb2a32/CERTIFIED_LOWER_BOUNDS.md#L5737",
+      "QDot2D/harmonic_6_O_3_3_w1,4605782561/250000000,4605782561/250000000,18.423130244,18.423130244,1,QD-SPIN-CLUSTER,\"ready, exact independent replay\",Spin-dependent quantum-dot cluster allocation (2026-12-25 UTC),5744,2,d818fded8c5053d446d98799d665a2fa7951936e,https://github.com/jjoshua2/open-problems/blob/061a0f8217d487f48f97c61b9a9c4fb8a0eb2a32/CERTIFIED_LOWER_BOUNDS.md#L5744",
+      "QDot2D/harmonic_6_O_3_3_w4,235/4,235/4,58.75,58.75,1,QD-EXACT-PAIR-PAIR-COVARIANCE,\"ready, original stronger continuum floor; independent exact replay\",Six-electron quantum-dot exact cross-pair covariance (2026-12-25),5980,3,d818fded8c5053d446d98799d665a2fa7951936e,https://github.com/jjoshua2/open-problems/blob/061a0f8217d487f48f97c61b9a9c4fb8a0eb2a32/CERTIFIED_LOWER_BOUNDS.md#L5980"
+    ],
+    "U": [
+      "| QDot2D/harmonic_6_O_3_3_w4 | 62.430223142768 Ha | 62.430223142768 | Exact harmonic CI |",
+      "| QDot2D/harmonic_6_O_3_3_w1 | 20.505417453253 Ha | 20.505417453253 | Exact scaled harmonic CI |"
+    ],
+    "sha": [
+      "ff7ff8bf38d61c1f438acb3c682b3b90735afb73",
+      "df334645e19c17bdfd8b37b25556ce1b94c30df6"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "instance": "QDot2D/harmonic_6_O_3_3_w4",
+  "source": "28cd04c4f0c7f2c582601d2b94654c3904981dec",
+  "priorAuthor": "4e889d14c9768600012e09c3f83f7acd38898fbd",
+  "priorPeer": "b5b83e2e7979dcf9d096bb9fc2536516c5220b63",
+  "priorU": "62.430223142768",
+  "priorL": "58.75",
+  "priorSge2": "61.226274127310",
+  "priorS3": "68.335979691138",
+  "priorRadInput": "54ddb11dfae2590e4a5ed479005fc50e1ec78df1",
+  "fixed": "N6 ω4. Correct intrinsic mass-scaled ρ²=2ωΣcentered r², y=d_dimless²/ρ² in[0,1], Σy=3, Σy²≥3/4 and tangent at1/5 ratio≥5; C≥15√5+.75. Fixed radial m10 because S≥2 or |L|≥6 COM0 K≥6. Compare corrected bare rational λ=16.77 and geometric rational λ=17.145, both rigorous lower. Fixed prior 20 exponents, old prior m10 fit q no-refit control and single new numeric proposeQD per λ, exact directed prior verifier Temple + fixed tangent and scalar grids. No additional exponents/cap/refits. Primary S≥2 full sector and |L|≥6 lower >U, secondary ≥.5Ha over prior same S≥2 ordinary floor. COM excited ≥prior L+ω=62.75 for any ground competitor; S>=2 own sector COM minimizer. No actual S0/L label, no ground endpoint. If no strict pass preserve nonwin."
+}

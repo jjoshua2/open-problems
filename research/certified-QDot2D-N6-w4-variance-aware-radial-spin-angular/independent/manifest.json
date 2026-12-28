@@ -1,0 +1,64 @@
+{
+  "author": [
+    "9d0f01ec6380c27a6d7dcdb7a2438f3674036ba8",
+    "814e79e7c3862837fc0201233ce24733796eda1f"
+  ],
+  "inputs": [
+    {
+      "status": "AUTHOR fixed corrected radial N6 w4 material PASS primary S>=2/angular exclusion NONWIN",
+      "files": {
+        "AUTHOR.md": "e33f5c6927b75388c2e01096e087bf8de390e44f",
+        "inputs.json": "bc9db3fc0a37c23306b45afddfd98667acc9c1bf",
+        "source-prior.json": "c6819040423173cbfdd0ba0b474ac172696f7700",
+        "prereg": "4c41bf168de2022a1f51178a2d12f0ea235b9b62",
+        "verify.js": "3ba8a8129988a3fbf543acc770682aabd89e7e85",
+        "proposal.js": "995610717e14c9afd6d750111a0cbd6a3c81165e",
+        "full-rows": [
+          "1fdb55c1f548ae4b0146cd1ff0e03c5606d06d41",
+          "7e9d87834ba108de5dc112be5ef4cacc3d7c1c42",
+          "e7ebf2ef53240d9689b24335705492ad4de0ecd5",
+          "03ba018557b859e1e870cf93bed20df074e4de06"
+        ]
+      },
+      "prior": "b5b83e2e7979dcf9d096bb9fc2536516c5220b63"
+    },
+    {
+      "status": "AUTHOR separately locked variance-aware rescue exact S>=2 and |L|>=6 exclusion PASS",
+      "files": {
+        "AUTHOR.md": "5750c375a9a54e9171c790795a75167379dca6c8",
+        "matrix-proposal.js": "6648b2afb176b082e96522878af6db16f33eb0a0",
+        "q.json": "d65aca6cd1cf5f368122fa8e0ba412b2d0d85306",
+        "source-prior.json": "c6819040423173cbfdd0ba0b474ac172696f7700",
+        "prereg": "84081a296cb24a9ada2b4bdb29ad9d7d6177f149",
+        "initial-inputs.json": "bc9db3fc0a37c23306b45afddfd98667acc9c1bf",
+        "verify.js": "3ba8a8129988a3fbf543acc770682aabd89e7e85",
+        "original-proposal.js": "995610717e14c9afd6d750111a0cbd6a3c81165e",
+        "compact-rows.json": "e3cc74b7372822a36a2071b9195b352f92ecf8ea",
+        "full-rows": [
+          "351cf4b1395a24edde4bf571515f12ab535d57d6",
+          "281d2812c6bdb38c580bbda54a716a57070f8277",
+          "a4b3e9b5b4faa82b32997ace8caee8243cc80c87",
+          "a4f6bf054ac137cb8034862d732e5bdf7e130d49",
+          "052e70ec9bdd48488b8cc9fb04a6a70e8a88d8c9",
+          "b504415d1b939f76bc31ae6284e1c71ef421c2ce",
+          "9d9528490e86f2d474f1a444031ce9ef12bbf2d3",
+          "ca48afb76ebe1c65c1f995b1bdd32c084259bea2",
+          "198041d78493fd749a7e2ce7c5c7f71d6d983474",
+          "64ba1b3747eda19a5c0b2b99eddd8503c086fdbf"
+        ]
+      },
+      "initial": "9d0f01ec6380c27a6d7dcdb7a2438f3674036ba8",
+      "prior": "b5b83e2e7979dcf9d096bb9fc2536516c5220b63"
+    }
+  ],
+  "peer": {
+    "code": "7cd3b9c6ae78c21d7fcd22c0715d5ff80d4d5ed6",
+    "note": "bee681e0dcff6bff8f01a063228164f0fb041bb3",
+    "rows": [
+      "6a15d18df8314c646a8cbc838e92091eb3e08d35",
+      "a15aca890ea0a033dc8cfaa21f017dcbe3445748",
+      "ec9410884d74e6faa3d4dbb9f875925c97eb2709",
+      "15c8828ab54e6a93661d85c05c76f2cc31f01365"
+    ]
+  }
+}
