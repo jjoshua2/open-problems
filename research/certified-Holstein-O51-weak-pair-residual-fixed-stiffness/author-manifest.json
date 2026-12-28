@@ -1,0 +1,24 @@
+{
+  "lock": "6b682201b3a19b28d92af36ed8111d52de1ccc41",
+  "authorInputs": {
+    "prior": "ace41d4fa2e4746238e6cda04420d2d8b28192a5",
+    "priorPeer": "df11acdee696880eff619d37dafe1e414730c2d1",
+    "index": "15375d3d8879caaf00bdb1756f5ba63e0ca33a35"
+  },
+  "README.md": "51f41da0a8ea6ae43f01f2d0c1ac5220f90e7cd8",
+  "prelock.txt": "45268c152a44ec2a330fb25e2ffeca429473b032",
+  "donor.js": "170daf8c8e1dafe14534bc32759e8f9ec2333985",
+  "weak-pair.js": "74843c82fe544df11ef4fbd09cc0d825b19cf7a8",
+  "source-receipt.json": "c53062156e22a468c434cb909d4fec5a058c1b8b",
+  "prior-q.json": "33fc627ec7a9513d10af6054a437dc6cd92bb087",
+  "cg.json": "66376a174b32d15358d91121cab6e38a240b01d0",
+  "raw/Q.json": "05d7837d7773f4134bbb796b11aaf74965e248d2",
+  "raw/rows.json": "4fde8bb2ca0a4811989f07aee86d90c04a9f3fa9",
+  "raw/summary.json": "328a7fdcae209dec68e01a7426f7644489b27c06",
+  "pre/Q.json": "a7cd9d2a4111a9c7d80b352ad0ab5bc19b5aa82e",
+  "pre/rows.json": "6fe2df8d78a562a05516d8844f2d3ab119e565f9",
+  "pre/summary.json": "a9f7b00173b5233fd65120b67fac7675eb4a8cce",
+  "diag/Q.json": "d941dda26ea1c7cd2aa40dba5bb2700a4df1e27a",
+  "diag/rows.json": "5fe61ab40a1950a31f94d40da219159689353033",
+  "diag/summary.json": "4dbf802b170c05a32334557c96103c9d9ea24e04"
+}

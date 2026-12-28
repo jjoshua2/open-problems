@@ -8710,3 +8710,12 @@ Full one-active scalar BFD Li, prior exact S ground and second radial pole−.07
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Atom/Li_q0_s1_none_bfd | -98163425876193/500000000000000 Ha | -98163425876193/500000000000000 | ATOM-LI-BFD-C1-TEMPLE-RESIDUAL | ready; independently exact full scalar ECP Temple lower |
+
+
+## Actual Na BFD scalar ECP C1 spline Temple interval tightening (December 28)
+
+Literal heldout Na BFD one-active S ground transfer from the Li reconstruction; no q fitting or sweep. Full half-line C1 H-domain residual, fixed 6201 nodes and four equal potential quadrature subcells; same-S next pole ≥−.070224 Ha, angular sector and tails independently checked. New [−.182144981911579,−.182143930639084] Ha, width1.051272495µHa vs1.233895µHa (14.80049% reduction, 50% primary NONWIN), strict lower gain .018088421µHa and upper .164534084µHa (secondary ≥.10µ PASS). Matched linear hat upper −.182143919108657 with same quadrature, cubic endpoint extra .011530427µ but intervals overlap and no proved mean ordering. Independent exact 50-digit alternating exponential, alternate derivative and subcell polynomial, all24800 subcells and 13 raw intervals nested. Printed nominal VMC−.1821 weaker with no sigma, no accepted leaderboard claim. [Independent FULL PASS with primary NONWIN](research/certified-Na-BFD-C1-spline-Temple-interval/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Na_q0_s1_none_bfd | -182144981911579/1000000000000000 Ha | -182144981911579/1000000000000000 | ATOM-NA-BFD-C1-TEMPLE-RESIDUAL | ready; independently exact full scalar ECP Temple lower |

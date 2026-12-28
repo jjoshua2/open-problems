@@ -1,0 +1,37 @@
+{
+  "author": "ff79f5fe69748324ec8331e7d80c130906752a75",
+  "files": {
+    "README.md": "51abac626d1ca1bbc41aa29e57f093d6fc06ac9a",
+    "peer.js": "5382c1d841ef10d7f687aa316d5b6778f5c24710",
+    "peer-rows.json": "d607d0033e4d45a5210e0914591156d5994f438e",
+    "source.json": "ac9e36d23ac422d69e61af9e6862004a3d9a71f9"
+  },
+  "prior": {
+    "author": "ace41d4fa2e4746238e6cda04420d2d8b28192a5",
+    "peer": "df11acdee696880eff619d37dafe1e414730c2d1",
+    "q": "33fc627ec7a9513d10af6054a437dc6cd92bb087",
+    "upperLedger": "15375d3d8879caaf00bdb1756f5ba63e0ca33a35"
+  },
+  "source": {
+    "main": "ac9e36d23ac422d69e61af9e6862004a3d9a71f9",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Holstein/chain_51_O_f25_w1_g0.5.json"
+  },
+  "status": "Independent FULL PASS, primary material nonwin, negligible preconditioner advantage",
+  "checks": {
+    "P": 2601,
+    "rows": 150,
+    "QMatched": 7803,
+    "cgIterations": 12,
+    "maxCGRel": 4.5852255213181486e-14
+  },
+  "comparison": {
+    "gain": "10425566193",
+    "deficit": "49864948764",
+    "closurePctTicks12": "20907604342164",
+    "ordinaryGain": "10424652696",
+    "diagGain": "8026546054",
+    "preAdv": "913496",
+    "primary": false
+  }
+}

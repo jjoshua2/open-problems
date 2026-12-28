@@ -2047,3 +2047,20 @@ From new independently qualified first full-domain rank2 ray only, no q or polyn
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_30_P_f1_w0.5_g1.14891 | −3.151673531682 t | −3.151673531682 | Exact second fixed full-domain restarted Krylov variational upper |
+
+
+## Actual Na BFD scalar ECP C1 spline Temple interval tightening (December 28)
+
+Exact upper −.182143930639084 Ha; strict .164534084µHa gain vs prior, primary width goal nonwin. Most change captured by matched same-grid hat integration; no mean ordering or new accepted record. [Independent proof](research/certified-Na-BFD-C1-spline-Temple-interval/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Na_q0_s1_none_bfd | −.182143930639084 Ha | −.182143930639084 | Exact full scalar C1 spline radial variational upper |
+
+## Actual O51 weak Holstein fixed pair residual with stiffness and matched controls (December 28)
+
+Full oscillator displacement normal-ordering and exact finite electronic sums, one prelocked pass. New U−36.120560180430 t, strict .010425566193 gain vs−36.110134614236; sole nominal DMRG−36.159999563 no sigma. Deficit closure≥20.907604342164% <25% primary NONWIN; remaining .039439382570. Same A/backbone ordinary U−36.120559266933 and diagonal U−36.118161160291; preconditioned gain beyond ordinary merely .000000913496 t. All three restricted span minima bracket width1e−12 (not global lower); no further sweep. Independent all150 oscillator overlaps, 7803 exact proposal entries, 12 CG steps and shifted PSD. [Independent FULL PASS, scoped primary nonwin](research/certified-Holstein-O51-weak-pair-residual-fixed-stiffness/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_51_O_f25_w1_g0.5 | −36.120560180430 t | −36.120560180430 | Exact fixed full-oscillator pair residual variational upper |
