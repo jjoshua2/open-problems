@@ -1,0 +1,30 @@
+{
+  "proof": "6c5b06fc2b69699689b639545e86418d15dc3a95",
+  "fidelityReceipt": "d12de3d19281d4a53db31c5bbd9fed8b13343496",
+  "roundingCode": "function bounds(flo,fhi,S=10n**18n){\n flo=BigInt(flo);fhi=BigInt(fhi);let root=(n,d)=>{let lo=0n,hi=500001n;while(hi-lo>1n){let m=(lo+hi)/2n;if(m*m*d<=n)lo=m;else hi=m}return lo};\n let a=(S-fhi)*500000n**2n,b=(S-flo)*500000n**2n,l=root(a,S),u=root(b,S);return {input:[String(flo),String(fhi)],scale:String(S),low:String(500000n+l),high:String(500000n+u+(u*u*S===b?0n:1n)),lowerCheck:(l*l*S<=a&&(l+1n)**2n*S>a),upperCheck:(u*u*S<=b&&(u+1n)**2n*S>b)};\n}",
+  "output": {
+    "all": {
+      "input": [
+        "909433233889959634",
+        "909437142043063129"
+      ],
+      "scale": "1000000000000000000",
+      "low": "650468",
+      "high": "650472",
+      "lowerCheck": true,
+      "upperCheck": true
+    },
+    "relative": {
+      "input": [
+        "935814305078748203",
+        "935818326600553652"
+      ],
+      "scale": "1000000000000000000",
+      "low": "626670",
+      "high": "626675",
+      "lowerCheck": true,
+      "upperCheck": true
+    }
+  },
+  "units": "success probability * 10^6 = percent * 10^4"
+}

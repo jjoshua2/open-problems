@@ -1444,3 +1444,8 @@ Actual N3 QDot ω=.28 and literal .444445 full ground angular/spin/count proofs 
 ## Mg STU d-angular regularity hypothesis reverses matched control (December 28)
 
 [Independent full-domain audit](research/certified-Mg-STU-ground-d-angular-matched/independent/README.md): same fixed s/p shape, one l2 even component screened rp/(1+r/5) versus borrowed p, rank3 and100 steps. Exact nonlocal d, kinetic and multipole bounds. Proposed screened U−.800907767004, simpler control−.801373625806 rigorously better≥.000257385184; strict conventional gain .000676503421, material25% gate nonwin both, nominal VMC gap .019306374194. Strong matched control matters, regular-origin motivation alone not causal benefit. No general impossibility, no sweep or phase claim.
+
+
+## Operational fidelity corollary: Holstein position-conditioned phonon information (December 28)
+
+[Exact conditional trace-distance check](research/certified-Holstein-P6-N1-cross-coupling-ground-fidelity/operational/README.md): two translation-invariant actual P6 polaron states have uniform electron position, hence position alone yields exactly50% equal-prior optimal discrimination. Keeping position and an ideal matched phonon measurement retains full pure-state optimum65.0468–65.0472%; relative-only phonons+position62.6670–62.6675%. The entire joint optimum survives this particular position dephasing because the equal-weight blocks are translations of the same pure pair. This does not imply position-discarded phonons or number measurements attain the optimum, nor any lab/phase claim. Derived from existing audited state fidelity via exact rounding; no new solve.
