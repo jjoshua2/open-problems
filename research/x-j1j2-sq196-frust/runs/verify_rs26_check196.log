@@ -1,0 +1,5 @@
+=== Cross-checking C++ libpair.so vs verifier-rs26 spin_lattice (14x14) ===
+sq-14x14-0.44: verifier_bonds=784, max|E_L_host(C++) - E_L_host(rs26)| = 2.20e-12
+sq-14x14-0.46: verifier_bonds=784, max|E_L_host(C++) - E_L_host(rs26)| = 3.95e-12
+sq-14x14-0.48: verifier_bonds=784, max|E_L_host(C++) - E_L_host(rs26)| = 2.13e-12
+sq-14x14-0.6: verifier_bonds=784, max|E_L_host(C++) - E_L_host(rs26)| = 7.56e-12
