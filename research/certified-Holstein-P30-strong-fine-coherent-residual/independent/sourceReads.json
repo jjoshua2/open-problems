@@ -1,0 +1,85 @@
+{
+  "sources": [
+    {
+      "ref": "main",
+      "sha": "304881443701f879e250de3a3b92cbef201d135a",
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 1.72336879396,
+        "spinless": true,
+        "N": 1
+      },
+      "rows": [
+        [
+          "VMC",
+          -6.10923128,
+          null
+        ],
+        [
+          "VMC",
+          -6.1169863475,
+          null
+        ],
+        [
+          "VMC",
+          -6.11647286,
+          null
+        ],
+        [
+          "VMC",
+          -6.11693533,
+          null
+        ],
+        [
+          "ED",
+          -6.117065059999372,
+          null
+        ]
+      ]
+    },
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "304881443701f879e250de3a3b92cbef201d135a",
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 1.72336879396,
+        "spinless": true,
+        "N": 1
+      },
+      "rows": [
+        [
+          "VMC",
+          -6.10923128,
+          null
+        ],
+        [
+          "VMC",
+          -6.1169863475,
+          null
+        ],
+        [
+          "VMC",
+          -6.11647286,
+          null
+        ],
+        [
+          "VMC",
+          -6.11693533,
+          null
+        ],
+        [
+          "ED",
+          -6.117065059999372,
+          null
+        ]
+      ]
+    }
+  ],
+  "ledgerSHA": "d64defd41e1f3d8795c0e8635095d37c18ab1716",
+  "lines": [
+    "Actual Holstein/chain_30_P_f1_w0.5_g1.72337 literal g1.72336879396. Finite K0 normalized translated coherent translates in full infinite oscillator, exact profile bank1/17/117 of rational weights support length≤3 sum8. Independent all13979 ordered coherent contractions,54 exponential enclosures and proposal replay. Exact feasible U−6.117030937880, stronger numerical reevaluated Gen35 ED−6.1170650599993825 differs by34.122119µt: within .01 accuracy gate, not rigorous ground interval or nominal ED record. Beats best listed MLP point−6.1169863475 by44.59038µt (no sigma). Matched two-site U−6.115322452105, additional strict gain≥.001708485774 <.01 secondary; onsite−5.940013855150. No prior dedicated exact U in checked ledger; legacy L−6.117068175 allowance unchanged, no phase or ground momentum assertion. [Independent FULL PASS](research/certified-Holstein-P30-strong-coherent-bank/peer/README.md).",
+    "| Holstein/chain_30_P_f1_w0.5_g1.72337 | −6.117030937880 t | −6.117030937880 | Exact translated rational coherent bank |"
+  ]
+}

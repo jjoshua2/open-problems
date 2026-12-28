@@ -1,0 +1,19 @@
+{
+  "lower": "-1236799270552",
+  "oldLower": "-1246761728470",
+  "upper": "-1172549946036",
+  "gain": "9962457918",
+  "width": "64249324516",
+  "oldWidth": "74211782434",
+  "widthClosurePpm": "134243",
+  "nominalLowerGap": "62323750552",
+  "nominalUpperGap": "1925573964",
+  "VMC2SigmaLowerGap": "62319270552",
+  "VMC2SigmaUpperGap": "1890053964",
+  "material": true,
+  "width20": false,
+  "nominal": false,
+  "units": "1e-12 Ha",
+  "rank4Gain": "6372423309",
+  "rank5CollapseGain": "2841456536"
+}

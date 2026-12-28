@@ -1,0 +1,24 @@
+{
+  "kind": "author exact H2 parity-aware additive full ground lower rank4/5",
+  "files": {
+    "prereg": "ec914f8df40a38d280bc37a087d7071e0d0f0841",
+    "momentGenerator": "1b43d26a81997bfab4209d9d9a00d8884fd36660",
+    "momentBank": "0c4440423add15297dbd552ffaaf6d254a83eacf",
+    "checker": "6c11d8be771eeef489ab40e5b28e5a1ef1a75afd",
+    "rows": "99aab21de16bf720dfcb9883b2c50b16b50edde9",
+    "summary": "f40696736ee810032b1905c3b7707c18749f7a1d",
+    "source": "315d81679e34b44f9d5ad70911c4266df8b907dc",
+    "readme": "ba26b2c81ae31de67d0da88e0ee1b84c45d2c616"
+  },
+  "prior": {
+    "input": "0254b6c07d4702f8033794771257a531b0500287",
+    "rows": "abe69e43d27872ce528a0ce4202e4093bb46d7b3",
+    "author": "99a14a92f75c23824088840653ff0a94eff4d724",
+    "peer": "5d442d614bbfbaa723a838fce9568af516ccc508",
+    "donorPeer": "a931d670e662d20ca5a876a3d1b013a2b03fa848",
+    "activeLowerLedger": "d49bd8f5a2ae21e19a91c1598a1846c048746fc1",
+    "activeUpperLedger": "d64defd41e1f3d8795c0e8635095d37c18ab1716",
+    "source": "e9c58cb7f331dda7cbec8119559f5a449a1b4a91"
+  },
+  "status": "await independent audit"
+}

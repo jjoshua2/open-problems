@@ -1,0 +1,20 @@
+function independentCheck(mom,rows){
+const gcd=(a,b)=>{if(a<0n)a=-a;while(b)[a,b]=[b,a%b];return a},R=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let g=gcd(a,b);return[a/g,b/g]},A=(a,b)=>R(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),N=a=>[-a[0],a[1]],D=(a,b)=>A(a,N(b)),M=(a,b)=>R(a[0]*b[0],a[1]*b[1]),Q=(a,b)=>R(a[0]*b[1],a[1]*b[0]),P=s=>R(...s.split("/")),fmt=x=>x.join("/"),sum=a=>a.reduce(A,R(0)),sq=a=>M(a,a),cmp=(a,b)=>a[0]*b[1]-b[0]*a[1],T=10n**12n,fl=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),root=n=>{if(n<2n)return n;let x=1n<<BigInt(Math.ceil(n.toString(2).length/2));for(;;){let y=(x+n/x)>>1n;if(y>=x)return x;x=y}},up=x=>{let z=root(x[0]*T*T/x[1]);return R(z*z*x[1]===x[0]*T*T?z:z+1n,T)},mat=(n,f)=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>f(i,j)));
+let EX=mom.EX.map(P),raw=mom.Qraw.map(a=>a.map(P)),pol=[],g=[];
+function det(a){let n=a.length,m=a.map(r=>r.slice()),d=R(1);for(let i=0;i<n;i++){let j=i;while(j<n&&!m[j][i][0])j++;if(j===n)return R(0);if(j!==i){[m[i],m[j]]=[m[j],m[i]];d=N(d)}let p=m[i][i];d=M(d,p);for(let j=i+1;j<n;j++){let z=Q(m[j][i],p);for(let k=i+1;k<n;k++)m[j][k]=D(m[j][k],M(z,m[i][k]))}}return d}
+const inner=(a,b,shift=0)=>sum(a.flatMap((x,i)=>b.map((y,j)=>M(M(x,y),EX[i+j+shift]))));
+for(let n=0;n<5;n++){let H=mat(n,(i,j)=>EX[i+j]),d=det(H),p=Array.from({length:n},(_,j)=>Q(det(H.map((r,i)=>r.map((v,k)=>k===j?N(EX[i+n]):v))),d));p.push(R(1));pol.push(p);g.push(inner(p,p));if(g.at(-1)[0]<=0n)throw Error("Gram")}
+let results=[];for(let r of rows){let n=r.n,s=g.slice(0,n),p=pol.slice(0,n),J=mat(n,(i,j)=>inner(p[i],p[j],1)),K=mat(n,(i,j)=>sum(p[i].flatMap((x,k)=>p[j].map((y,l)=>M(M(x,y),raw[k][l]))))),S0=mat(n,(i,j)=>R(i===0&&j===0?1:0)),S1=mat(n,(i,j)=>M(R(2),D(K[i][j],S0[i][j]))),S2=mat(n,(i,j)=>D(D(i===j?s[i]:R(0),S0[i][j]),S1[i][j]));
+function same(a,b){if(JSON.stringify(a.map(r=>r.map(fmt)))!==JSON.stringify(b))throw Error("matrix mismatch")}
+same(p,r.P);if(s.map(fmt).join()!==r.g.join())throw Error("diag");same(J,r.J);same(K,r.K);same(S1,r.S1);same(S2,r.S2);
+function minors(a){let n=a.length;return Array.from({length:n},(_,i)=>det(a.slice(n-i-1).map(x=>x.slice(n-i-1))))}
+let Schecks=[S1,S2].map(a=>{if(a[0].some(x=>x[0])||a.some(x=>x[0][0]))throw Error("null");let p=minors(a.slice(1).map(x=>x.slice(1)));if(p.some(x=>x[0]<=0n))throw Error("S pos");return p.map(fmt)});
+let gs=R(7842693,10000000),gu=R(6692693,10000000),h0=R(-12842693,10000000),base=A(M(R(2),h0),R(5,7)),eps=P(mom.eps),fidelity=P(mom.fidelity);let d=r.sqrtD.map(P),pr=r.sqrtProposal.map(x=>x.map(P));for(let i=0;i<n;i++){if(cmp(sq(d[i]),s[i])>0n||cmp(sq(A(d[i],R(1,10n**30n))),s[i])<=0n)throw Error("sqrt floor")}
+let cases=[];for(let x of r.rows){let B=x.B.map(a=>a.map(P)),slack=P(x.slack),calc=mat(n,(i,j)=>M(M(d[i],d[j]),A(pr[i][j],i===j?slack:R(0))));same(calc,x.B);let delta=mat(n,(i,j)=>D(sum(s.map((v,k)=>Q(M(B[i][k],B[k][j]),v))),J[i][j])),bmin=minors(B),dmin=minors(delta),jmin=minors(J);if([...bmin,...dmin,...jmin].some(z=>z[0]<=0n))throw Error("PSD");
+let rr=[];for(let y of x.res){let mode=y.mode,t=R(y.t,T),g1=mode==="unrestricted"?gu:gs,loss=mode==="collapsed"?M(gs,up(D(R(1),fidelity))):M(M(R(2),g1),up(mode==="unrestricted"?Q(M(eps,gs),gu):eps));if(fmt(loss)!==y.loss)throw Error("loss");
+function test(t){let u=D(g1,t),v=D(M(R(2),gu),t);if(u[0]<=0n||v[0]<=0n)throw Error("den");let H=mat(n,(i,j)=>A(B[i][j],mode==="collapsed"?Q(A(S1[i][j],S2[i][j]),u):A(Q(S1[i][j],u),Q(S2[i][j],v))));let dd=det(H),dd1=det(H.slice(1).map(r=>r.slice(1)));if(dd[0]<=0n||dd1[0]<=0n)throw Error("H PD");let val=Q(M(t,dd),dd1);return val}
+let l=test(t),u=test(A(t,R(1,T)));if(cmp(l,R(1))>0n||cmp(u,R(1))<=0n)throw Error("gate");let L=D(A(base,t),loss),tick=fl(L[0]*T,L[1]);if(String(tick)!==y.lower)throw Error("lower");let Scl=10n**60n;rr.push({mode,t:y.t,lower:y.lower,gate:[String(fl(l[0]*Scl,l[1])),String(-fl(-l[0]*Scl,l[1]))],next:[String(fl(u[0]*Scl,u[1])),String(-fl(-u[0]*Scl,u[1]))],loss:fmt(loss)})}
+cases.push({slack:x.slack,Bminors:bmin.map(fmt),deltaMinors:dmin.map(fmt),Jminors:jmin.map(fmt),rows:rr})}
+results.push({n,Schecks,cases})}
+return results
+}

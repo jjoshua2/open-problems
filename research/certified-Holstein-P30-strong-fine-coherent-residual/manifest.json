@@ -1,0 +1,13 @@
+{
+  "scope": "author exact small gain; planned accuracy gate nonwin, peer pending",
+  "files": {
+    "README.md": "71e0a0845552b64916ef534b55e3b84766d3d8cd",
+    "proposal.js": "128c868b51b9c30fbede56cee375e7f8dc45a493",
+    "verify.js": "1bd1b422d21c27a50940d289f2b0abbf5c406686",
+    "proposal.json": "0069c2067120dd730240606d33c07afd916e4413",
+    "rows.json": "590213165509083b3ad82463a98582b748598f15",
+    "source.json": "23240e3ba1c9fccc36ab4b1854aec812cccf7766",
+    "prereg.md": "6959c0ae88c011356f01172c953c4a54774fc9fa"
+  },
+  "prior": "01069820cdf1261171cf7d1607646f3f73da5e4c"
+}

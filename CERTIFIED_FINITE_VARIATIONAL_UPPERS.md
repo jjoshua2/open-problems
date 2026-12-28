@@ -1702,3 +1702,11 @@ U−10.291988626865 t total improves earlier −10.291705981569 by .000282645296
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_4_P_e4_w4_g2 | −10.291988626865 t | −10.291988626865 | Exact M10 full physical factorial Ritz |
+
+## Actual strong P30 fine coherent residual candidate (December 27)
+
+Holstein/chain_30_P_f1_w0.5_g1.72337 literal g1.72336879396; far selected120 vs matched near120 from same prior117, exact distinct coherent rank237 and all full-oscillator signed contractions independently reproduce. New strict U−6.117032911004 t (gain at least1.973123µt vs prior−6.117030937880), near−6.117031412673. Both planned material gain20µt and proximity5µt finite numerical ED−6.117065059999372 fail (remaining32.149µt); no new numerical record or lower. Preserve useful stronger rigorous upper separately from material nonwin. [Independent FULL PASS](research/certified-Holstein-P30-strong-fine-coherent-residual/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_30_P_f1_w0.5_g1.72337 | −6.117032911004 t | −6.117032911004 | Full coherent far-residual profile expansion; accuracy gate nonwin |

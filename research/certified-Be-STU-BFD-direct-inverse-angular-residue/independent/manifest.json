@@ -1,0 +1,27 @@
+{
+  "status": "independent FULL PASS",
+  "author": "96e96bd602b72dae3feec9f586b8b1b683403009",
+  "files": {
+    "prereg": "f5de6860bb9a0b6b1e0398ff4dd4a72614336e14",
+    "donorMgAuthor": "9657108a483b62930a8ecbb77378224e1b8998c9",
+    "priorSTUAuthor": "d5a006580425a3c133901ef081bc5b5160f36583",
+    "priorBFDAuthor": "d4993500bd3a09c5046c6023a9e8891f8475f2d4",
+    "priorSTURemainder": "b3fe0ca1cc0fbfeb1d2714908a84c398fdda7d9a",
+    "priorBFDRemainder": "e79498ac2d18fe25db7918b17094c21d1d8af71d",
+    "histCode": "ab37b019135b9341984c7aaabfe1007836a8c480",
+    "README": "9ef53d2d8c11a49d033bf945b5d59bba441f13f5",
+    "histRows": "3b8039da8493bbbcdfd73a9cdf35f23c5d7c4fed",
+    "postSTUCode": "d3414c82f131a6375564bc0f4cc8d781c5b8571d",
+    "postBFDCode": "8cd5c42972c20dd4482d373ee5f11908cc1d8277",
+    "postRows": "002d866b40e28afcf2a4f94f30d9e92b312d9178",
+    "independent.md": "b49cc6d497b00bb1ec7a0b78f0e5132d260e7663",
+    "independent.js": "a2bf527099cc691ad7ff505c3bfb339506ce025d",
+    "independent-hist.json": "ad6154bb79534bd407b1613ebca9a87ef22316f7",
+    "independent-inverse.json": "4f64f072a6680b6d566e214352b71140999e7041",
+    "sources-fresh.json": "2bc8a4a9a0ba8eca78ee040d84f9e8566cefe0fc",
+    "prior-STU-peer.json": "1ed541765d4c2a9cc8c18a5f6a15c29659bb462e",
+    "prior-BFD-peer.json": "034bb252e95550bbcbba26dc48738b22abb9c0c7",
+    "qSTU.json": "c432897a8fef67d7102cfa57274298515b22cda1",
+    "qBFD.json": "e28919e230ddab95ef68216e2e0ac5f02cfee811"
+  }
+}

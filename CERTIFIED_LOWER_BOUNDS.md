@@ -8627,3 +8627,36 @@ Actual rs1 global S0/P0. Fixed third cubic orbit72 body-diagonal doubles, signed
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | HEG3D/sc_14_P_7_7_1 | 7302965528051/14000000000000 Ha/e | 7302965528051/1000000000000 | HEG3D-SC14-CUBIC96-MATCHED-EXTENDED-ENDPOINT | ready; independently exact full continuum matched cubic96 lower, third-direction superiority nonwin |
+
+## Actual Be STU/BFD heldout unclipped angular direct-inverse refinement (December 27)
+
+Actual separate scalar Be STU/BFD, prior fixed own auxiliary q and clipped positive angular residue, Mg direct inverse theorem unchanged. Full positive unbounded W and bounded inverse/fidelity, fixed .001 histogram, separately independent polynomial hat masses all160×2, ordered409600 angular cells each, 584 angular positive bins,363 radial entries of which362 positive. All16 selected/adjacent inverse controls exact. STU L−1.070135 (+.015726152305), BFD L−1.069817 (+.015475942551), both .01 material pass. Nominal deficits .059185/.060127 both .05 stretch nonwins, U unchanged. Matched cap .1 direct inverse gains .005534152305/.005299942551 fail; radial weaker, angular TV near same. No interacting trial/auxiliary/grid change, model ordering, MC uncertainty or phase. [Independent FULL PASS](research/certified-Be-STU-BFD-direct-inverse-angular-residue/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Be_q0_s0_none_stu | -214027/200000 Ha | -214027/200000 | ATOM-BE-ANGULAR-DIRECT-INVERSE-RESERVE | ready; independently exact full scalar ECP direct-inverse residue lower |
+| Atom/Be_q0_s0_none_bfd | -1069817/1000000 Ha | -1069817/1000000 | ATOM-BE-ANGULAR-DIRECT-INVERSE-RESERVE | ready; independently exact full scalar ECP direct-inverse residue lower |
+
+## Actual Mg ccECP nested inverse-fidelity certificate (December 27)
+
+Actual unchanged Mg auxiliary q and histogram, reusable support-preserving nested inverse dual for 0≤E≤I and overlap²≥F: weighted Cauchy yields E_G≤t−F/⟨q,(t−E)^−1q⟩ for fixed t>1, histogram cell upper E bounds denominator above; no double-spent reserve. Fixed t grid, retain min(binary Hellinger, TV, nested), independent all195 exact calculations and alternate36-digit endpoints. λ .048301 passes .999994176717, next .048302 fails1.000002690005 (binary prior cannot lift). New L−.870311 gain .000571 over −.870882, both locked .0001 and10% fidelity penalty gates pass (penalty reduced50.3693% at t32); U unchanged−.808768295698. Synthetic concentrated/spread improvements, Bernoulli nested worse than binary by1.66% of penalty, no universal superiority. Capped/radial still weaker, no new q/cell, no speed or MC uncertainty claim. [Independent FULL PASS](library/nested_inverse_fidelity/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Mg_q0_s0_none_ccecp | -870311/1000000 Ha | -870311/1000000 | ATOM-MG-NESTED-INVERSE-FIDELITY-RESERVE | ready; independently exact full scalar ECP nested inverse-fidelity lower |
+
+## Actual H2 R1.4 inversion-even parity-aware additive rank-five lower (December 27)
+
+Actual Hchain R1.4 full Coulomb H2 inversion-even ground infimum. Single even excitations reserve G=.7842693, double odd+odd only 2g=1.3385386 (NOT 2G). Fixed rank5 additive complement and exact conditional Gram; independent xi-coordinate kinetic/prolate moments EX0..9/Qraw25, all6 raw SPD/Loewner and18 exact adjacent determinant-ratio gates. Selected L−1.236799270552 gain .009962457918 vs active −1.246761728470, .008 material pass; rank4−1.240389305161 misses, collapsed5−1.243920271934 and unrestricted additive−1.251740367462 weaker. Width .064249324516 (13.4243% closure misses20%), nominal James–Coolidge deficit .062323750552, no MC error match or new U. [Independent FULL PASS](research/certified-H2-R1.4-parity-additive-rank5-lower/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_2_O_R1.4_none | -154599908819/250000000000 Ha/e | -154599908819/125000000000 | H2-PARITY-ADDITIVE-RANK5-LOWER | ready; independently exact full Coulomb parity-aware additive complement lower |
+
+## Actual SC14 rs=.1 high-density cubic96 donor3 lower (December 27)
+
+Actual SC14 balanced high-density rs=.1 prior unique S0/P0 global identity. Cubic96 geometry transfers, donor3 fixed and one coefficient solve y=(16500,3094)/1e6, exact full R24 tail and signed Schur. New L1496.530000000000 (+.02), .01 primary/.02 stretch pass (margin .027174922985339516), matched16 only .01/rank1 .001, literal rs1 no-refit all fail, .05/.08 nonwins. U1496.620532951029 unchanged, width .090532951029; CCSDT nominal gap .0691194 vs quoted .000196 sigma, no near-MC accuracy. Independent4 source pin/live, all11 R24 chunks and15 author rows + alternate36digit gates; no new spin/gap/phase. [Independent FULL PASS](research/certified-SC14-rs01-cubic96-donor3/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_14_P_7_7_0.1 | 21379/200 Ha/e | 149653/100 | HEG3D-SC14-CUBIC96-DONOR3-REFIT | ready; independently exact full continuum donor3 cubic reserve lower |

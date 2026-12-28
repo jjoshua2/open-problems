@@ -1,0 +1,15 @@
+{
+  "scope": "author exact high-density .1 primary +.02 stretch pass no-refit nonwin",
+  "pre": "8a88ad2092f162e147d5740ccb01df5c30ac419a",
+  "proposal": "0792ab68aa2be44b3f1eddceaa820e2c413fe333",
+  "note": "b4a9452868e11d2dddf315970d1f8f1e6d122713",
+  "code": "bee426d73dd5960a4456bfe7e42be5a01e074b0c",
+  "rows": "f9178df460d4cd567bb93ec30edf46598a849cad",
+  "source": "d52995bc3110826cab7915d3087a22ddb084f030",
+  "priorCubic": "7637d0775a358bc624ef7840d557832ae18177c7",
+  "aggregate": "ab496dccd3b7a1b20a09d2e7c18f6c4d28837775",
+  "matched16": "a4711a3d95e91d00934ea3601d8e2b365597f10f",
+  "hist": "2cb6dcdf7b93ec587c192c35f1057e2b06de902e",
+  "lower": "d49bd8f5a2ae21e19a91c1598a1846c048746fc1",
+  "priorGlobal": "4e2519432cbd57bda22c90b7be6d4262b9d3561f"
+}
