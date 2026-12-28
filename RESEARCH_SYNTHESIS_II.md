@@ -569,3 +569,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Exact number projection makes pairing ansatz tractable, but does not beat strong accuracy gate
 
 [Independent FULL PASS](research/certified-HubbardHolstein-AP32-U1-AGP-coherent/independent/README.md): elementary symmetric polynomial norms and pair exchange terms evaluate full fixed-number conjugate Fourier AGP with coherent oscillator, no broken particle number or finite phonon cutoff. Small gain .0422945 over Slater, larger Δ interaction benefit overwhelmed by kinetic cost. Both matched and nominal material targets fail; retain as useful transferable negative control, not superconducting ground-state evidence.
+
+## Charged subsystem floors and long-range attraction prove infinite actual molecular spectra
+
+[Independent FULL PASS](research/certified-H4-R10-R15-charged-HVZ-Rydberg/independent/README.md): compact smear/Barta method transfers to nonneutral ion counts, provides global continuum thresholds without assuming lowest ionic spin. Disjoint radial trials establish both ionic spin sectors bound; spin-compatible HVZ and variational far-electron shells yield infinitely many excitations per spin sector. Triplet always compatible with global lowest ion; one of singlet/quintet also global, other series may be embedded. No inference from strong neutral ground upper alone. Retain exact geometry correction and existing stronger neutral energy.
