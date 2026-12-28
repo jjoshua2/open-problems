@@ -1414,3 +1414,8 @@ Actual N3 QDot ω=.28 and literal .444445 full ground angular/spin/count proofs 
 ## H4 inward bond polarization transfers to x3×2.4 (December 28)
 
 [Independent heldout transfer](research/certified-H4-rectangle-x3-inward-polarization-heldout/independent/README.md): quarter inward α=.5 added primitive vs matched unshifted, same12 orbitals/20 primitives/1116 wedges/500 proposal iterations. Full continuum U−2.111670603925 vs−2.103728065344 matched, strict advantage .007942538580 Ha; both pass25% central deficit closure (45.8574%/35.5200%). Confirms directional benefit of previous x2.188 matched .008810183241 Ha gain, whose primary18.59% missed gate. Remaining gap .041599396075 to nominal VMC; stretch NONWIN. No general law, old-span nesting, pure total spin, or equal runtime claim.
+
+
+## tV36 second fixed residual support holdout (December 28)
+
+[Independent exact continuation](research/certified-tV36-V0.1-second-exterior-Jacobi/independent/README.md): starting from strongest audited2591-mask ray, second fixed2048 exterior Jacobi vs raw residual selection with exact full physical H action and rounded scalar 2D proposal. At a small remaining nominal ED gap5.180981175358µt, Jacobi gain1.397404875µt (26.9718% passes25%), ordinary1.265839826µt (24.4324% nonwin), strict matched difference only .131565047µt total. Both are exact feasible upper improvements, nominal gap3.783576301µt remains, no new pole/lower or general superiority. Full exact external selection, matched structural budget; no cap sweep.

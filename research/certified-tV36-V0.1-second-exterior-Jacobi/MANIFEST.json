@@ -1,0 +1,71 @@
+{
+  "status": "material 25% closure PASS Jacobi; ordinary NONWIN",
+  "lock": "a155da8510eae78202f79673bf0fe2f2530644fa",
+  "registry": "363f1276d577364dfdcaa8da1aa251211039ece2",
+  "prior": "2a5b0f22bb46c9b750844306fc37a49ba0c9e4a9",
+  "seed": "023111f9777c949dc452c3d4e8f15cf91e4a8ece",
+  "source": "85a8cb06f704679f9e34372c88bd3c8d5e5a9287",
+  "code": "9f72f64b0bd9ab5091d358be2bbfc21c44092609",
+  "base": "6a04c5414b77631fe0a8bc0a926321aa94500008",
+  "selections": [
+    {
+      "sha": "697235dba967fc2200da6945b885c06c02135772",
+      "length": 39000
+    },
+    {
+      "sha": "69443e440a886a8bcd261f5de3636e1b7e5348bf",
+      "length": 39000
+    },
+    {
+      "sha": "a8ea4c3bcdbe7816993f90994d68f16208bf65f8",
+      "length": 39000
+    },
+    {
+      "sha": "3eca23ee2582d51135021c3cc959765ef040381b",
+      "length": 39000
+    },
+    {
+      "sha": "af1164df23c1d3c3c64db1d3bf359fd77779a128",
+      "length": 39000
+    },
+    {
+      "sha": "2a2333322221c7fb6f423206490cf5ed03ea354e",
+      "length": 39000
+    },
+    {
+      "sha": "887db70dd7ff2275076623f1cef04175b9dd9216",
+      "length": 39000
+    },
+    {
+      "sha": "14c9214b420a05121ceab84ca7de2a65d77684da",
+      "length": 39000
+    },
+    {
+      "sha": "bccefb4acc61c603580d3801f9f7605a266f9e26",
+      "length": 39000
+    },
+    {
+      "sha": "b993264b256893501b9139459037ffff980a57b0",
+      "length": 39000
+    },
+    {
+      "sha": "cf793845d6318af586fc7ab04d153430c7be1e85",
+      "length": 30237
+    }
+  ],
+  "outputs": [
+    {
+      "sha": "7e2ac28a0e2792e24de49c14cdaf6c471342dbaf",
+      "length": 39000
+    },
+    {
+      "sha": "fe9601129ffb28befaadeb104d68039ccc51f73e",
+      "length": 39000
+    },
+    {
+      "sha": "16ce58f48b98c4b2e05fcd09f6e2f2d07fccd1a8",
+      "length": 10791
+    }
+  ],
+  "note": "a7b057cf6844604aa04e9bdf326ef433a1cad05e"
+}

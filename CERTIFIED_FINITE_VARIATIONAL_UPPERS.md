@@ -2285,3 +2285,12 @@ Actual Molecule/H4-g4d1d07_q0_s0_none, four protons (0,0,0),(3,0,0),(0,2.4,0),(3
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Molecule/H4-g4d1d07_q0_s0_none | −2.111670603925 Ha | −2.111670603925 | Exact full continuum 1116-wedge fixed-q Rayleigh |
+
+
+## Actual tV36 V=.1 second fixed exterior selection (December 28)
+
+Actual tV/square_36_P_13_0.1, 6×6 periodic spinless13 unshifted density, frozen existing2591 determinant q, sole second fixed2048 exterior direction (4639 support). Independent literal full signed CAR full Hq 1,375,894 links,604241 targets,599830 exterior; both exact selected order/rational scores and full direction H/old cross independently matched. Jacobi r²/d vs matched ordinary r², same budget, one rounded rank2 scalar not restricted eigenminimum. New physical U−27.340540375958535 t total; strict gain≥1.397404875 µt over prior exact U−27.340538978553656 approx; nominal ED−27.340544159534836 (no sigma), gap≤3.783576301 µt total, 26.9718% closure PASS25%. Ordinary U−27.340540244393487, gain1.265839826 µt, 24.4324% NONWIN, strict matched advantage .131565047 µt total. Per-site divided by36 (gain≈.0388168 µt/site). No new L/pole/gap or phase, no exact ground/ED beat or official record. Ignore unsupported direction-only floated Temple fields. [Independent FULL PASS](research/certified-tV36-V0.1-second-exterior-Jacobi/independent/README.md).
+
+| Instance | Physical/site upper | Storage total upper | Method |
+|---|---:|---:|---|
+| tV/square_36_P_13_0.1 | −27340540375958535/36000000000000000 t | −27.340540375958535 t | Exact fixed 4639-mask full physical Rayleigh after second Jacobi selection |
