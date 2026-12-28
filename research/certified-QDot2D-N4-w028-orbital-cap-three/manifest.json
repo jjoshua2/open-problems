@@ -1,0 +1,18 @@
+{
+  "status": "AUTHOR actual N4 |L|4 exclusion strict PASS and material gain PASS",
+  "files": {
+    "AUTHOR.md": "50ada5fb7171aa67a56281fde83b1dea8a47d064",
+    "checker.js": "96379c90f27d34d182072bb422d850c83e7e0021",
+    "rows.json": "514b3f9e44c6226ebf8a645fd62a55e3110a1d4d",
+    "source-receipt.json": "d9848f2581c01694d1303f7fe14da36a304afdc3",
+    "ledger-extract.json": "7cd0f9de24a49b49d3c51d29598392d8a10a5513",
+    "prereg.json": "83d8dd840bf521da2363da0ce60989484e5af1f5"
+  },
+  "prior": {
+    "upperAuthor": "b94c2f981ae0bdb5b14d8a96a523a1792bb489b9",
+    "upperPeer": "641ba27bdcd2f9e94d32a8add3b4deabcc7f82a3",
+    "angularAuthor": "51fe7c28d0e0846f5ba7ec29cfed37374d5160db",
+    "angularPeerREADME": "7c900a028b677d9eec4846d58617e068cadf8f83",
+    "source": "d48f26710805c00d7bc0c21ed1c2e00cc5f6b262"
+  }
+}

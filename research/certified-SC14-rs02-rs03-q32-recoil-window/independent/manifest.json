@@ -1,0 +1,11 @@
+{
+  "author": "e79d78c634e131de782341a3a574a24c351705a0",
+  "status": "Independent FULL PASS q32 recoil-window majority, matched q16 and nonisotropic nonwins",
+  "files": {
+    "INDEPENDENT.md": "5d56950b686a2ea0fc1a21b287e6e182015e1e73",
+    "check.js": "06d32021206b8d26943a516308fea657cea4955c",
+    "rows.json": "82eedc55ced581e1dc6fb0cc2ae2db279e709794",
+    "sources.json": "19451cc863f05870ca4a77c33e081d6e54497e44",
+    "ledger.json": "08497b16c4cca6a060fdf31067dbba78abf9e8e9"
+  }
+}

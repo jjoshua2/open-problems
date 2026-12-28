@@ -1,0 +1,23 @@
+[
+  {
+    "sha": "ff7ff8bf38d61c1f438acb3c682b3b90735afb73",
+    "rows": [
+      "HEG3D/sc_14_P_7_7_0.2,355492819450931/14000000000000,355492819450931/1000000000000,25.392344246495,355.492819450931,14,HEG3D-SC14-DONOR-POSITIVE-RANK1-RESERVE,ready; independently exact full continuum donor reserve lower,Actual SC14 rs=.2–.7 donor-positive rank-one reserve continuum lower (December 27),8530,10,d818fded8c5053d446d98799d665a2fa7951936e,https://github.com/jjoshua2/open-problems/blob/061a0f8217d487f48f97c61b9a9c4fb8a0eb2a32/CERTIFIED_LOWER_BOUNDS.md#L8530",
+      "HEG3D/sc_14_P_7_7_0.3,29891028184259/2800000000000,29891028184259/200000000000,10.675367208663,149.455140921295,14,HEG3D-SC14-DONOR-POSITIVE-RANK1-RESERVE,ready; independently exact full continuum donor reserve lower,Actual SC14 rs=.2–.7 donor-positive rank-one reserve continuum lower (December 27),8531,8,d818fded8c5053d446d98799d665a2fa7951936e,https://github.com/jjoshua2/open-problems/blob/061a0f8217d487f48f97c61b9a9c4fb8a0eb2a32/CERTIFIED_LOWER_BOUNDS.md#L8531",
+      "HEG3D/sc_14_P_7_7_1,7302965528051/14000000000000,7302965528051/1000000000000,0.521640394861,7.302965528051,14,HEG3D-SC14-CUBIC96-MATCHED-EXTENDED-ENDPOINT,\"ready; independently exact full continuum matched cubic96 lower, third-direction superiority nonwin\",Actual SC14 rs1 third signed direction and matched cubic96 endpoint (December 27),8629,9,d818fded8c5053d446d98799d665a2fa7951936e,https://github.com/jjoshua2/open-problems/blob/061a0f8217d487f48f97c61b9a9c4fb8a0eb2a32/CERTIFIED_LOWER_BOUNDS.md#L8629"
+    ]
+  },
+  {
+    "sha": "df334645e19c17bdfd8b37b25556ce1b94c30df6",
+    "rows": [
+      "| HEG3D/sc_14_P_7_7_0.2 | 71137785411653/2800000000000 Ha/e | 355.688927058265 Ha total | Explicit 17213 determinant signed continuum CI Rayleigh, independently exact 304 orbit Gram | Strict U gain but .01 Ha material gate nonwin; no official record | [Independent FULL PASS](research/certified-HEG3D-SC14-expanded-100-rank4-27-rank3-CI/independent/README.md) |",
+      "| HEG3D/sc_14_P_7_7_0.3 | 37439038265743/3500000000000 Ha/e | 149.756153062972 Ha total | Explicit 17213 determinant signed continuum CI Rayleigh, independently exact 304 orbit Gram | Strict U gain but .01 Ha material gate nonwin; no official record | [Independent FULL PASS](research/certified-HEG3D-SC14-expanded-100-rank4-27-rank3-CI/independent/README.md) |"
+    ]
+  },
+  {
+    "sha": "7084f8edc141f60b8f87cb5efd84699d70898df6",
+    "rows": [
+      "Fixed free-inverse two-component source, prior HF p≥.980749169721, global gap≥19.849739493882, diagonal-sector gap≥46.004373074755 and L355.492819450931. Independent spin-major source scatter all3900 density actions,36 forms×1100=39600 ordered terms, common exact rational36-digit response/free/gap. Weighted charge lower .028276115427/.014787917864 (≥.74666/.84607 finite free), raw spin .031340084255/.015156547027 (≥.82757/.86716), all 0.5-free primary PASS. Unweighted star already passes; incremental 18.44/11.13/20.51/11.42% all25% gate NONWIN, weighted single also passes, trace only charge-axis fails. Correct raw spin vs physical Sz normalization, valid H1 inverse form. No actual charge-spin order, method necessity, energy or phase. [Independent FULL PASS](research/certified-SC14-rs02-weighted-HF-star-response/independent/README.md)."
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "instance": "QDot2D/harmonic_4_O_3_1_w0.28",
+  "source": "d48f26710805c00d7bc0c21ed1c2e00cc5f6b262",
+  "priorU": "3.717694130885998",
+  "priorUpperAuthor": "b94c2f981ae0bdb5b14d8a96a523a1792bb489b9",
+  "priorUpperPeer": "641ba27bdcd2f9e94d32a8add3b4deabcc7f82a3",
+  "archive": "ed7341ec87ff0195e3dcc024bfab272602d3fb35",
+  "priorL": "3.53625649",
+  "priorGeometricAuthor": "51fe7c28d0e0846f5ba7ec29cfed37374d5160db",
+  "priorRadial": "12.056471271209737",
+  "priorGeometricE6": "12.128417030075535",
+  "priorGeometricPhysical": "3.675956768421149",
+  "fixed": "Target |L|4 COM0 fixed-Mz1, no S conditioning. Exact K4 holomorphic rank1, K>=6 complement; polynomial P=X Z (Y²−X²/4) in complex Jacobi, exact Gaussian sphere moments mu,var of D=sum y²−3/4. Use previous planar quadratic tangent β=9/(4√ω), retain base defect; uniform angular lower by completing square with optimal closed expression c=β²(var+mu²/4)/28. Then virgin radial virial comparison using same previous e6 geometric lower and +βmu/ρ−c; no new q or radial fit. Primary > U strict, secondary >=.02 Ha over previously refined K4 radial bound. Controls radial-only, no-angular-correction, no variance (not a proof), match whole total |L|4 via COM excited L+ω. No L0 ordering if |L|4 fails, no repeated S2 proof. No cap/grid expansion."
+}
