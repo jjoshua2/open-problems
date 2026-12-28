@@ -1,0 +1,7 @@
+function gather(sp,Q){
+const M=18,T=10n**12n,C=BigInt(sp.g)**2n,B0=6n*T*T,NS=C*B0,F=[1n];for(let i=1;i<=20;i++)F.push(F.at(-1)*BigInt(i));let str=p=>p.join(","),states=[];function rec(rem,p=[]){if(p.length===5){states.push(p);return}for(let i=0;i<=rem;i++)rec(rem-i,p.concat(i))}rec(M);const q=new Map(states.map((p,i)=>[str(p),BigInt(Q[i])]));if(q.size!==33649||Q.length!==q.size||[...q.values()].some(x=>x<=0n))throw Error("q");states=[];rec(20);
+let pw=Array.from({length:21},(_,r)=>C**BigInt(r)*B0**BigInt(20-r)),metric=p=>pw[p.reduce((s,x)=>s+x,0)]*F[20]/p.reduce((s,x)=>s*F[x],1n),N=0n,stats=[];for(let k=1;k<=3;k++)for(let v of ["N","P2","Q2","anom"])stats.push({tag:"k"+k+"_"+v,scale:v==="N"?2n:v==="anom"?2n*NS:4n*NS,links:0,out:0,z:0n,h:0n});
+for(let p of states){const at=q.get(str(p))||0n,mt=metric(p);N+=mt*at*at;for(let k=1;k<=3;k++){let i=k-1,j=5-k,hi=p.slice(),lo=p.slice(),f=BigInt(lo[i]);hi[i]++;hi[j]++;lo[i]--;f*=BigInt(lo[j]);lo[j]--;let a=(q.get(str(hi))||0n)*C*C,b=lo.some(x=>x<0)?0n:(q.get(str(lo))||0n)*B0*B0*f,pair=a+b,pl=+(a!==0n)+(b!==0n),nd=BigInt(p[i]+p[j])*at,diag=NS*(2n*at+2n*nd);
+for(const [j0,amp,links] of [[0,nd,+(nd!==0n)],[1,diag-2n*pair,+(diag!==0n)+pl],[2,diag+2n*pair,+(diag!==0n)+pl],[3,pair,pl]]){let r=stats[(k-1)*4+j0];r.links+=links;r.out+=+(links>0);r.z+=mt*amp*at;r.h+=mt*amp*amp}}
+}if(N!==BigInt(sp.norm)*B0**2n*19n*20n)throw Error("normalization");return JSON.parse(JSON.stringify({N,stats},(k,v)=>typeof v==="bigint"?String(v):v))}
+return gather;
