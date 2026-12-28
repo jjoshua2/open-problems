@@ -2082,3 +2082,12 @@ Actual neutral two-active scalar LiH-BFD at fixed R=3.013924196068817 bohr, H al
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Molecule/HLi-R3.01392_q0_s0_none_bfd | −.777322155900 Ha | −.777322155900 | Exact full scalar nonlocal continuum CI variational upper |
+
+
+## Actual t–J AP18 h2 J=.5 full residual and matched Jacobi (December 28)
+
+Actual AP 3×6 t–J 18 sites two holes fixed 8↑8↓, J/t=.5, open width, antiperiodic leg hopping, physical H8=8H. Strongest prior six-ray exact upper−11.708293108435 (unchanged q, no fitting), full 1,969,110 states. Single shared Hq then one full H for each exactly rounded direction; Jacobi denominators D−s∈[44,86], additional diagonal/rescale cost disclosed, equal H-action/rank budget not equal wall time. Ordinary U−11.731082856430, gain≥.022789747994t, nominal deficit closure≥23.135181338410%; Jacobi **U−11.732138758446**, gain≥.023845650010t and closure≥24.207088084459% against sole listed ED−11.8068 without sigma. Both prelocked 25% primary gates NONWIN even within each fixed rounded 2D span (strict restricted Ritz brackets width1e−12); Jacobi advantage≥.001055902015>.001 secondary PASS. Remaining nominal gap .074661241554t. Independent full direct gather, 25 blocks/7422 local, 12,355,200 hops including1,235,520 AP, 24,710,400 swaps and 11,428,560 negative signs, exact old 12 plus new 3 action seeds and all frozen JSON byte-identical. No global lower, phase, ED agreement, accepted record or measured speed advantage. [Independent FULL PASS on scoped nonwin](research/certified-tJ-AP18-h2-J05-full-residual-Jacobi-matched/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| tJ/ladder-3x6_18_A_h2_J0.5 | −11.732138758446 t | −11.732138758446 | Exact full-domain rounded Jacobi residual rank2 variational upper |
