@@ -1,0 +1,12 @@
+{
+  "lock": "06bd099dd4d70375b37ea2c7564253d23bc71789",
+  "source": "3cc1883659bb243696be32071abe9dfee894ca17",
+  "prior": "10e678e0a9836c0aba68ee904af43f60f28df3b1",
+  "files": {
+    "README.md": "d032c362cfb3a2d3fe9d130682dcbc4f892fafca",
+    "verify.js": "9bdbb9eb9cee1ff4d70a8234f0ee1554d2629366",
+    "rows.json": "90c9c67b67e92978dfae2c57310b399e31059dbd",
+    "source.json": "e5fe925e7dcf484c30faca1a1f6f9715586c92ee"
+  },
+  "scope": "Actual P14 N8 U1 full finite spin≥2 exclusion primary PASS; matched old product nonwin, independent audit pending"
+}

@@ -1,0 +1,21 @@
+{
+  "hostedExact": {
+    "checks": 256,
+    "terms": 55,
+    "exactNodes": 16
+  },
+  "hostedFloat": {
+    "n": 1200,
+    "signs": 1148,
+    "node": 50,
+    "near": 150,
+    "max": 0.00029920202351845887,
+    "maxNormal": 8.659214744933386e-14,
+    "maxNearAbs": 9.059669109798095e-15,
+    "maxbase": 1,
+    "maxBaseAbs": 7.216449660063518e-15,
+    "energyerr": 3.321263650768458e-7,
+    "terms": 55
+  },
+  "jaxExecution": "not available; no JAX/runtime scorer performed"
+}

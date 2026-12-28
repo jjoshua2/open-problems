@@ -1,0 +1,48 @@
+{
+  "statement": {
+    "repo": "lefttosolve2/open-math-agents",
+    "blob": "902565a1b55c51101ac9752fedf39de818dac269",
+    "id": "ground-state-energy-of-the-8x8-hubbard-model-at-u-t-8-with-2-p-0122"
+  },
+  "own": {
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/356371",
+    "head": "e6f35435e3823044144490a60b12e391bbf725cb",
+    "repo": "jjoshua2/open-math-agents",
+    "claim": "{\"interval\": [\"-1.58211\", \"-0.7131\"]}\n",
+    "files": {
+      "README.md": {
+        "sha": "d5f18ec33cc879270cd834d28dfd6b11f90a1c27",
+        "bytes": 9492
+      },
+      "claim.json": {
+        "sha": "a0bc56ce2f6473371f2d7cbbc5da4e0e08592eb9",
+        "bytes": 38
+      },
+      "run.py": {
+        "sha": "7698dcf3c97922458be62da986722da904fbe2b9",
+        "bytes": 163039
+      }
+    }
+  },
+  "competitor": {
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/377839",
+    "head": "b085ea190ef8859a60aa54e1fd66d585413992af",
+    "repo": "laurilehtinen/open-math-agents",
+    "state": "open",
+    "merged": false,
+    "mergeable": false,
+    "claimed": [
+      "-.803493",
+      "-.713435"
+    ],
+    "runBytes": 493137
+  },
+  "gate": {
+    "blob": "ece7d187fe94311a98a59448c48660794d5cd4f3",
+    "limits": [
+      10,
+      200000,
+      1000000
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "problem": "ground-state-energy-of-the-8x8-hubbard-model-at-u-t-8-with-2-p-0122",
+  "status": "template only no arithmetic",
+  "source": "902565a1b55c51101ac9752fedf39de818dac269",
+  "units": "H physical total t; divide by 64 for per-site",
+  "commonScale": "10000000000000000000000000000000000000000",
+  "raw": {
+    "G": [
+      [
+        "lo",
+        "hi"
+      ],
+      [
+        "lo",
+        "hi"
+      ],
+      [
+        "lo",
+        "hi"
+      ]
+    ],
+    "H": [
+      [
+        "lo",
+        "hi"
+      ],
+      [
+        "lo",
+        "hi"
+      ],
+      [
+        "lo",
+        "hi"
+      ]
+    ]
+  },
+  "jacobi": {
+    "G": [
+      [
+        "lo",
+        "hi"
+      ],
+      [
+        "lo",
+        "hi"
+      ],
+      [
+        "lo",
+        "hi"
+      ]
+    ],
+    "H": [
+      [
+        "lo",
+        "hi"
+      ],
+      [
+        "lo",
+        "hi"
+      ],
+      [
+        "lo",
+        "hi"
+      ]
+    ]
+  },
+  "note": "Each pair integer ticks at common scale, order 00,01,11; common scaling cancels. Must share G00/H00 exactly or documented interval intersection. Attach state/proposal hashes, polar/seam/normalization error accounting, time/RSS/files and small ED regression. No placeholder values eligible."
+}

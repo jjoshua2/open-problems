@@ -1,0 +1,12 @@
+{
+  "status": "independent FULL PASS",
+  "author": "5fb93b63d27e271abc9481b10c92a3af22a4d258",
+  "prelock": "06bd099dd4d70375b37ea2c7564253d23bc71789",
+  "erratum": "47b9d9b19a7256f4b60224c4e6341c305611ffb7",
+  "files": {
+    "README.md": "6752b996c2404f034b366a1ea53468b64c4bc123",
+    "audit.js": "38f1cf7c9075d8e803ef58c3dfa82d829cea11a3",
+    "rows.json": "45ee9b792c3575cf96390197c96e6b61663e636b",
+    "source.json": "d0828427a4ce53e99b70abf0b0d68bca76e590b0"
+  }
+}
