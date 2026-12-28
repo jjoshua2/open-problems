@@ -1,0 +1,1 @@
+Original 2^36 Gram residual ordinary strict 9/16, seven nonwins; all numeric Cholesky positive and four span matrices exact. Separate precision-only control at same E/q and ε4e−9, Z scale2^38 base2^19, strict caps<2^52. Recheck all16; no change to physical gate.

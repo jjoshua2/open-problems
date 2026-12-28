@@ -585,3 +585,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Quantum sublattice reduction beyond a rigid ferrimagnetic model
 
 [Independent FULL PASS](research/certified-ECH20-ferrimagnetic-sublattice-weights/independent/README.md): exact residual control of existing S2 ground multiplet, SU2 projection and graph transitivity give all-density local polarization coefficients. Rigid A4/B6 macrospin prediction quantitatively fails; direct Dicke projectors establish >62.54% non-rigid ground weight, stronger than moment Markov bounds. Exact angular CG identity rather than approximate equal probabilities proves B6 implies A4. No spontaneous orientation or thermodynamic extrapolation.
+
+## Heldout hidden Q4 transfer resolves much smaller splitting
+
+[Independent FULL PASS](research/certified-tV-P16-N5-V01-hidden-Q4-transfer/independent/README.md): donor graph bit permutation fixed from V1 predicts two exact 8-fold levels at actual V=.1, spectral separation near1e−4 t. Same exact q and cut threshold; original factor precision fails 7/16, fixed higher precision resolves all without altering gates. Alternate unlifted inertia certifies counts and exact full overlap establishes common energies. This is a genuine heldout transfer, distinct from indiscriminate symmetry assumptions.
