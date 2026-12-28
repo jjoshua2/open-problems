@@ -709,3 +709,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Tight radial enrichment rescues fixed-dictionary material nonwin
 
 [Independent FULL PASS](research/certified-Na-tight-radial-matched-repair/independent/README.md): after fixed-dictionary core-hole gain only .0012265Ha and matched advantage .0005716, transferring one tight radial from Mg at Z ratio gives .0913261 gain and beats diffuse control by .0357496 with identical determinant support. Both embedded old-model receipts identical, so the radial dictionary extension is isolated from changing original integrals or support selection. Nominal comparator still stronger; not universal optimality or actual core occupation.
+
+## Whole electron–phonon entanglement in a multi-electron finite ring
+
+[Independent FULL PASS](research/certified-Holstein-AP4-multielectron-Schmidt-spectrum/independent/README.md): site oscillator Gram exact and magnetic translation twirl avoids assuming symmetry of rounded q. Block eigenvalue bounds plus full ground fidelity prove rank6 and substantial nonproduct deficit, far stronger than Gersh or diagonal control. This extends single-electron translation-overlap technique to finite multiple electronic configurations without invoking spatial entanglement or phase.
