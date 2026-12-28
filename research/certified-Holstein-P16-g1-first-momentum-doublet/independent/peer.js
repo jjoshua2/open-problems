@@ -1,0 +1,37 @@
+function independent(author){
+const F=10n**60n,G=10n**40n,fl=(a,b)=>{if(b<0n){a=-a;b=-b}let q=a/b;return a<0n&&a%b!==0n?q-1n:q},ce=(a,b)=>-fl(-a,b),gcd=(a,b)=>{if(a<0n)a=-a;if(b<0n)b=-b;while(b){let t=a%b;a=b;b=t}return a};
+function R(a,b=1n){a=BigInt(a);b=BigInt(b);if(!b)throw Error("den");if(b<0n){a=-a;b=-b}let g=gcd(a,b);return [a/g,b/g]}
+const a=(x,y)=>R(x[0]*y[1]+y[0]*x[1],x[1]*y[1]),n=x=>[-x[0],x[1]],s=(x,y)=>a(x,n(y)),m=(x,y)=>R(x[0]*y[0],x[1]*y[1]),d=(x,y)=>R(x[0]*y[1],x[1]*y[0]),cmp=(x,y)=>x[0]*y[1]-y[0]*x[1],flR=(x,z=F)=>fl(x[0]*z,x[1]),ceR=(x,z=F)=>ce(x[0]*z,x[1]),I=(x,y=1n)=>[fl(BigInt(x)*F,BigInt(y)),ce(BigInt(x)*F,BigInt(y))],A=(x,y)=>[x[0]+y[0],x[1]+y[1]],N=x=>[-x[1],-x[0]],D=(x,y)=>A(x,N(y)),M=(x,y)=>{let p=x.flatMap(a=>y.map(b=>a*b));return[fl(p.reduce((a,b)=>a<b?a:b),F),ce(p.reduce((a,b)=>a>b?a:b),F)]},C=(x,n,d=1n)=>{n=BigInt(n);d=BigInt(d);return n>=0n?[fl(x[0]*n,d),ce(x[1]*n,d)]:[fl(x[1]*n,d),ce(x[0]*n,d)]};
+function atan(q){let z=I(0);for(let i=0;i<140;i++){let x=I(1n,BigInt(2*i+1)*BigInt(q)**BigInt(2*i+1));z=A(z,i%2?N(x):x)}return[z[0],z[1]+ce(F,281n*BigInt(q)**281n)]}
+let pi=D(C(atan(5),16),C(atan(239),4));
+function cosAt(x){let v=[x,x],xx=M(v,v),term=I(1),z=term;for(let j=1;j<=60;j++){term=C(M(term,xx),1,2*j*(2*j-1));z=A(z,j%2?N(term):term)}let next=C(M(term,xx),1,122*121);return[z[0]-next[1],z[1]]}
+let cos=[];for(let k=0;k<16;k++){let i=Math.min(k,16-k),v;if(i===0)v=I(2);else if(i===4)v=I(0);else if(i===8)v=I(-2);else{let t=C(pi,i,8),l=cosAt(t[1])[0],u=cosAt(t[0])[1];v=C([l,u],2)}let ar=author.twocos[k].map(BigInt);if(v[0]<ar[0]*(F/G)||v[1]>ar[1]*(F/G))throw Error("cos containment "+k);cos.push(v)}
+const cf=R(15,16),counts={tail:0,authorPivots:0,cos:16,authorD:0,rank:0};
+for(let j=25;j<=1000;j++){if(4n*BigInt(j-15)**2n-15n*BigInt(j+1)<0n)throw Error("tail");counts.tail++} // analytic monotonic proof separately
+function run(key,k,E,vac){
+let row=author[key],e=a(E,R(2)),eps=m(cf,R(2));if(cmp(s(R(2),cf),e)<=0n)throw Error("dark >=2");
+function chain(dark,start,ar){let t=s(R(15+dark),e),receipt=[{n:25,r:t.map(String),down:flR(t).toString()}];let old=R(BigInt(ar[0].lower),G);if(BigInt(ar[0].lower)!==flR(t,G)||cmp(old,t)>0n||old[0]<=0n)throw Error("author tail");counts.authorPivots++;
+for(let j=24;j>=start;j--){let q=m(cf,R(j+1)),v=s(s(R(j+dark),e),d(q,t)),oldmax=s(s(R(j+dark),e),d(q,old)),idx=25-j,ad=R(BigInt(ar[idx].lower),G);if(ar[idx].n!==j||BigInt(ar[idx].lower)!==flR(oldmax,G)||cmp(ad,oldmax)>0n||cmp(ad,v)>0n||ad[0]<=0n)throw Error("author CF");counts.authorPivots++;t=v;old=ad;receipt.push({n:j,r:t.map(String),down:flR(t).toString()})}return {t,old,receipt}}
+let b=chain(0,2,row.bright),dd=chain(1,1,row.dark),sb=R(ceR(d(m(cf,R(2)),b.t)),F),sd=R(ceR(d(cf,dd.t)),F),asb=R(BigInt(row.sb),G),asd=R(BigInt(row.sd),G);if(BigInt(row.sb)!==ceR(d(m(cf,R(2)),b.old),G)||BigInt(row.sd)!==ceR(d(cf,dd.old),G)||cmp(asb,d(m(cf,R(2)),b.old))<0n||cmp(asd,d(cf,dd.old))<0n)throw Error("caps");
+let diagonals=[],sum=R(0),asum=R(0),asumTicks=0n;for(let j=1;j<16;j++){let cosu=R(cos[(k-j+16)%16][1],F),Dlo=s(s(s(R(1),cosu),E),sd),ad=R(BigInt(row.D[j-1]),G),ca=R(BigInt(author.twocos[(k-j+16)%16][1]),G),adm=s(s(s(R(1),ca),E),asd);if(Dlo[0]<=0n||ad[0]<=0n||BigInt(row.D[j-1])!==flR(adm,G)||cmp(ad,adm)>0n)throw Error("diag");counts.authorD++;diagonals.push(flR(Dlo).toString());sum=a(sum,d(R(1),Dlo));asum=a(asum,d(R(1),ad));asumTicks+=ceR(d(R(1),ad),G)}
+let vacDen=s(n(R(cos[k][1],F)),E),vacCap=R(0),avac=R(BigInt(row.vacCap),G);let vdLo=s(n(R(BigInt(author.twocos[k][1]),G)),E),vdHi=s(n(R(BigInt(author.twocos[k][0]),G)),E);if(BigInt(row.vacDen[0])!==flR(vdLo,G)||BigInt(row.vacDen[1])!==ceR(vdHi,G))throw Error('author vac denominator');if(vac){if(vacDen[0]<=0n)throw Error("vac");vacCap=d(cf,vacDen);let oldD=s(n(R(BigInt(author.twocos[k][1]),G)),E);if(BigInt(row.vacCap)!==ceR(d(cf,oldD),G)||cmp(avac,d(cf,oldD))<0n)throw Error("old vac cap")}
+let rank=a(s(sb,sd),vacCap);if(rank[0]<0n)rank=R(0);let arank=a(s(asb,asd),avac);if(arank[0]<0n)arank=R(0);if(cmp(arank,R(BigInt(row.rank),G))!==0n)throw Error("author rank");
+let asu=R(BigInt(row.sum),G),arat=R(BigInt(row.rankRatio),G);if(BigInt(row.sum)!==asumTicks||BigInt(row.rankRatio)!==ceR(d(m(arank,asu),R(15)),G)||cmp(asu,asum)<0n||cmp(arat,d(m(arank,asu),R(15)))<0n)throw Error("author ratio");counts.rank++;
+let ratio=d(m(rank,sum),R(15)),upper=ceR(ratio);if((upper<F)!==row.pass)throw Error("pass mismatch");
+return {k,rel:E.map(String),bright:b.receipt,dark:dd.receipt,sb:String(ceR(sb)),sd:String(ceR(sd)),diagonals,vacDen:String(flR(vacDen)),vacCap:String(ceR(vacCap)),rankRatioUpper:String(upper),authorRatio:String(row.rankRatio),pass:upper<F}}
+let old=run("old",0,R(-23,10),false),k0=run("k0",0,R(-229,100),false),k1=run("k1",1,R(-4803,2000),true);
+let oldU=-2360124399567n,k0Floor=-2352500000000n,groundL=-2469684775124n,groundU=-2469684775113n,other=-2354772207112n,uniform=groundL+1000000000000n;
+let sectors=Array.from({length:16},(_,k)=>({k,type:k===0?"ground+excited floor":k===1||k===15?"target": "inherited competitor",floor:k===0?String(k0Floor):k===1||k===15?null:String(other)}));
+return {scale:F.toString(),cos:cos.map(x=>x.map(String)),old,k0,k1,counts,sectors,primary:k0.pass&&k0Floor-oldU>=5000000000n,secondary:k1.pass,abstractGap:true,numericGapLower:null,firstGapUpper:String(oldU-groundL),k0Margin:String(k0Floor-oldU),otherMargin:String(other-oldU),uniformFloor:String(uniform),uniformMargin:String(uniform-oldU)}
+}
+function k1audit(qin,cosRows,cert,weighted,prior){
+const S=10n**60n,T=10n**12n,fl=(a,b)=>{if(b<0n){a=-a;b=-b}let q=a/b;return a<0n&&a%b!==0n?q-1n:q},ce=(a,b)=>-fl(-a,b),A=(a,b)=>[a[0]+b[0],a[1]+b[1]],N=a=>[-a[1],-a[0]],C=(a,k,d=1n)=>k>=0n?[fl(a[0]*k,d),ce(a[1]*k,d)]:[fl(a[1]*k,d),ce(a[0]*k,d)],I=a=>[BigInt(a)*S,BigInt(a)*S],cos=cosRows.map(x=>x.map(BigInt));
+let B=[],pow=Array.from({length:15},(_,i)=>6**i),fact=[1,1,2,6,24,120],cs=Array(15).fill(0);
+function rec(j,M,key,n,m,f){if(j<0){B.push({key,n,m:m%16,f,cs:cs.slice()});return}for(let k=0;k<=M;k++){cs[j]=k;rec(j-1,M-k,key+k*pow[j],n+k,m+(j+1)*k,f*fact[k])}}
+rec(14,5,0,0,0,1);if(B.length!==15504||qin.q.length!==15504||B.some((x,i)=>i&&B[i-1].key>=x.key))throw Error("basis");let ix=new Map(B.map((v,i)=>[v.key,i])),q=qin.q.map(BigInt),norm=0n,H=I(0),links=0;
+for(let [i,v]of B.entries()){let w=120n/BigInt(v.f);if(120%v.f)throw Error("factor");let x=q[i],nw=w*x*x;norm+=nw;H=A(H,C(A(I(v.n),N(cos[(1-v.m+16)%16])),nw));if(v.n<5)for(let j=0;j<15;j++){let k=ix.get(v.key+pow[j]);if(k===undefined)throw Error("edge");H=A(H,C(I(1),-w*x*q[k],2n));links++}}
+let energy=A(C(H,1n,norm),C(I(1),-1n,16n)),ticks=[fl(energy[0]*T,S),ce(energy[1]*T,S)].map(String);if(H[0]<BigInt(prior.H[0])*10n**30n||H[1]>BigInt(prior.H[1])*10n**30n)throw Error('prior H containment');if(norm.toString()!==prior.N||ticks[0]!==prior.L||ticks[1]!==prior.U)throw Error("prior trial");
+let sectors=[];for(let k=2;k<=8;k++){let a=cert.filter(x=>x.k===k&&x.M===2&&x.pass);let b=weighted.filter(x=>x.k===k&&x.M===2&&x.pass);let row=a.length?a[0]:b[0];if(!row||row.E!=="-2354772207112"||BigInt(row.min)<=0n)throw Error("prior sector");sectors.push({k,mode:a.length?"ordinary rank2":"weighted rank2",min:row.min,E:row.E})}
+return {states:B.length,links,norm:String(norm),H:H.map(String),energy:energy.map(String),ticks,sectors}
+}
+const fs=require('fs'),[a,q,c,w,p]=process.argv.slice(2).map(x=>JSON.parse(fs.readFileSync(x,'utf8')));let r=independent(a);console.log(JSON.stringify({proof:r,k1:k1audit(q,r.cos,c,w,p)},null,2));

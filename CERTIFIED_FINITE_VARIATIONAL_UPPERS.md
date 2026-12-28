@@ -2118,3 +2118,12 @@ Actual neutral NaH-BFD two-active R=3.566669087504098 bohr, literal LiH geminal 
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Molecule/HNa-R3.56667_q0_s0_none_bfd | −.745965543027 Ha | −.745965543027 | Exact full scalar nonlocal s+p one-geminal variational upper |
+
+
+## Actual t–V P36 V10 curvature predictor heldout and material upper gain (December 28)
+
+Actual tV/square_36_P_13_10 6×6 periodic spinless13 V/t10, strongest frozen prior q117036 no fitting or rounding, prior U−7.677477819211. Full Hq5,120,368 directed links/1,373,697 keys; both fixed projected directions use same top32768 outside masks (shared union149804), independent CAR threshold and complete physical bond contractions1205496 support and5382592 outgoing links; not the unprojected full residual, no equal wall claim. Prelocked moment-only receipt before exact eigenpencil; ordinary β²≈1.09452520, Δ≈28.57429221, Jacobi β²≈.91141385, Δ≈18.67575477. Overlap-only wrongly chooses raw; fixed tightened exact g intervals rigorously choose Jacobi: raw [.038253331961029,.038253331961154], Jacobi [.048675118867504,.048675118869741]. Point predictor errors≤.133873247104%/.260632674531% PASS. Exact shifted pencil and feasible integer Rayleigh witnesses: raw U−7.715731151172 gain≥.038253331960 (15.267839921214204% nominal ED deficit closure), **Jacobi U−7.726152938081 gain≥.048675118869**, closure≥19.427429846189857% vs strongest printed ED−7.928026240978371 (no σ, no rigorous global lower). Both material≥10% PASS; strict Jacobi edge≥.010421786908t (> .001, ≥21.41% of winning gain). Independent all selected masks, prior moment fields, exact denom8..68, full CAR and two-direction H entries, predictor fractions, shifted pencil and witness ticks reproduced. New substantive heldout supports curvature-sensitive ranking over overlap-only on this matched pair, not universal ranking, speedup, true E0 or accepted leaderboard record. [Independent FULL PASS](research/certified-tV-P36-V10-curvature-predictor-heldout/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| tV/square_36_P_13_10 | −7.726152938081 t | −7.726152938081 | Exact projected Jacobi residual rank2 variational upper |

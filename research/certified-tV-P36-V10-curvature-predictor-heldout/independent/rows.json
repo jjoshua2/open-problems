@@ -1,0 +1,127 @@
+{
+  "replay": {
+    "moments": {
+      "blocked": false,
+      "base": 117036,
+      "union": 149804,
+      "fullKeys": 1373697,
+      "outsideNonzero": 1208988,
+      "shell": 32768,
+      "cut": [
+        "10256263492",
+        "12147469505137730617784"
+      ],
+      "N": "22007212134900862547430859830765808266433076069568",
+      "E": "-168959883028383676948020617271129493229470682636160",
+      "center": "-8",
+      "actions": 5120368,
+      "links": 1205496,
+      "outside": 5382592,
+      "raw": {
+        "G": [
+          "22007212134900862547430859830765808266433076069568",
+          "11671951870728965057494300798726944",
+          "71327563782148406393"
+        ],
+        "H": [
+          "-168959883028383676948020617271129493229470682636160",
+          "-50000711599374170206144065380559664",
+          "1355647576375532105472"
+        ],
+        "nz": 149804
+      },
+      "jac": {
+        "G": [
+          "22007212134900862547430859830765808266433076069568",
+          "16372618372121453241297262705697728",
+          "24540698943414375171"
+        ],
+        "H": [
+          "-168959883028383676948020617271129493229470682636160",
+          "-109955147161982406790210865573521872",
+          "65850048709648226936"
+        ],
+        "nz": 149804
+      }
+    },
+    "results": {
+      "raw": {
+        "lowerDet": "13988173268328728994734652268603024827941852682731911755403118882408740516022082752",
+        "upperDet": "-27082356319759360801676787439992019732038563084456861234960143574282303231765828608",
+        "gain": [
+          "38253331960",
+          "38253331962"
+        ],
+        "witness": {
+          "coeff": [
+            "-40056931044589606287720599287031018701213578368",
+            "841849191321362993163831301982949688432029072384949796733696"
+          ],
+          "N": "34575192121466870332399310520590680490674550300041653972737443935801694113018762034338556491070746557814155580272726274175093419326276627398656",
+          "H": "-266772886909381439542830252874110637777600652113825601919372727146405429125265287473977659723500552360416160856041963044212077510123154391957504",
+          "positiveM00": "841849191321362993163831301982949688432029072384949796733696",
+          "det": "-27082356319759360801676787439992019732038563084456861234960143574282303231765828608"
+        }
+      },
+      "jac": {
+        "lowerDet": "3881547089125936109883643949676325199923825997603842256422391467667497451931392256",
+        "upperDet": "-1224920234100750514349844993986961893686950425399926713178467445111473152694817216",
+        "gain": [
+          "48675118869",
+          "48675118871"
+        ],
+        "witness": {
+          "coeff": [
+            "-16542206377862718551009441324007536806286379968",
+            "1071203666652458744473454628549838744467945288691374752419008"
+          ],
+          "N": "5470066520308058620933731331389587941801738603827839022106371809696952172529282086183004182974736482903655574021318921249918615756690539917312",
+          "H": "-42262570517377931306394454889696293182372012338489392170818149391088487076136388371456734987555427996088910311104871696757512740583479899750400",
+          "positiveM00": "1071203666652458744473454628549838744467945288691374752419008",
+          "det": "-1224920234100750514349844993986961893686950425399926713178467445111473152694817216"
+        }
+      }
+    },
+    "census": {
+      "0": 972,
+      "1": 1304,
+      "2": 5836,
+      "3": 18120,
+      "4": 35800,
+      "5": 35576,
+      "6": 13508
+    },
+    "maxRaw": "608108577768000000000000",
+    "maxJac": [
+      "608108577768000000000000",
+      "8"
+    ],
+    "denRange": [
+      "8",
+      "68"
+    ],
+    "cutoffVerified": true
+  },
+  "gates": {
+    "raw": {
+      "gain": "38253331960",
+      "closurePctTicks": "15267839921214204",
+      "relativeErrorPctTicks": "133873247103153",
+      "intersect": true
+    },
+    "jac": {
+      "gain": "48675118869",
+      "closurePctTicks": "19427429846189857",
+      "relativeErrorPctTicks": "260632674530141",
+      "intersect": true
+    },
+    "advantage": "10421786908",
+    "actualRelAdvPctTicks": "21410912083481658"
+  },
+  "ledger": [
+    "| tV/square_36_P_13_10 historical | −40257414482546744287852618/196061716157051192693180877 | −161029657930186977151410472/21784635128561243632575653 total ≈ −7.391891440 | Explicit 5920-mask normalized integer signed response trial, same p128+q5792 support as first response, all31608 directed support links; exact CAR contraction, not restricted minimum. Corrected metadata preserves original first integers as historical. | Nominal ED −7.928026240978371 stronger; no record. | [Independent exact refinement](research/certified-spinless-tv-v10-component-response/refinement/independent/INDEPENDENT_AUDIT.md), [erratum audit](research/certified-spinless-tv-v10-component-response/refinement/independent/ERRATUM_RECEIPT.md) |",
+    "| tV/square_36_P_13_10 historical | −5324415631055103067679375072781442/26155912950435539862783938862015093 | −21297662524220412270717500291125768/2906212550048393318087104318001677 total ≈ −7.328322398 | First normalized component response p+1372/10^6 q, p128 q5792, superseded own upper by same-support relaxation. | Nominal ED stronger. | [Independent first response](research/certified-spinless-tv-v10-component-response/independent/INDEPENDENT_AUDIT.md) |",
+    "| tV/square_36_P_13_10 historical | −1259189336455545883661803510742417238833695802402080865211106189/7500000034493346725776654445915621382729955250387783730374651520 ≈ −.167891910756/site | −1259189336455545883661803510742417238833695802402080865211106189/208333334291481853493795956830989482853609868066327325843740320 total | Explicit 3×3 four normalized tile product charges3+3+3+4, all72 bonds, exact density seams and zero hopping; dominated CI positive historical nonwin. | Nominal ED −7.928026240978371 stronger; no record. | [Independent exact proof](research/certified-spinless-tv-nonhalf-ci-matching/INDEPENDENT_AUDIT.md) |",
+    "| tV/square_36_P_13_10 | −213263272755/1000000000000 (outward) | −7677477819211/1000000000000 (outward total) | Exact fixed13 support-boundary response of previous 5920-mask witness, with complete 72-bond signed CAR and 117036-mask selected equal-residual charge slices. Restricted 8D interval [−7.677477820,−7.677477819211] total only; old upper −7.391891439993 retained. Equal 3D completes most gain, V1/.1/.01 heldout nonwins. | Nominal ED −7.928026240978371/DMRG −7.924461196776301 total stronger; no record. | [Independent proof](research/certified-tv-square36-v10-charge-completed-response/independent/INDEPENDENT_AUDIT.md) |"
+  ]
+}

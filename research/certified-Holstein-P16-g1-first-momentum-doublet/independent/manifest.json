@@ -1,0 +1,31 @@
+{
+  "author": "2c1665bf54c25ea200bf8af31c088b936e581d04",
+  "files": {
+    "README.md": "29fc8efb8d135b3e1337d387092755897cacc017",
+    "peer.js": "1c51a0005895e229d0ebedc0ab33f05328402005",
+    "peer-rows.json": "850073e507eacf0c762af501662d7476984fdae8",
+    "source.json": "11fd82cf955f61914c65ccc7a851215e6e2353bf"
+  },
+  "prior": {
+    "partialPeer": "02e4c4ef48a9852cdd6d1c87bc5b1584c8370a10",
+    "groundAuthor": "45d4cc2a616fec7f1d5bfa47b1431cb2d42439d8",
+    "certRows": "c113721bd934b67614808a088cb96509a061294b",
+    "weightedRows": "c201ff8f909878465a2fa2769ce123dc43e9c168",
+    "residualRows": "b8dc969ca957a0f872a838e8e23ddb143e92d5f9",
+    "residualQ": "4296b60f31e9ff0949599a49380977e59fa1aeb9"
+  },
+  "source": {
+    "main": "11fd82cf955f61914c65ccc7a851215e6e2353bf",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Holstein/chain_16_P_f1_w1_g1.json"
+  },
+  "status": "Independent FULL PASS; exact first ±1 doublet, positive abstract gap, secondary numeric lower NONWIN",
+  "results": {
+    "upperGap": ".109560375557",
+    "k0Margin": ".007624399567",
+    "otherMargin": ".005352192455",
+    "numericGapLower": null,
+    "primary": true,
+    "secondary": false
+  }
+}
