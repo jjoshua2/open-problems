@@ -1,0 +1,30 @@
+function matrices(){
+const k=6,zero=[0,0,0,0,0,0],key=e=>e.join(','),mono=(e,c=1n)=>new Map([[key(e),c]]),v=i=>mono(zero.map((_,j)=>+(i===j))),one=mono(zero),A=(a,b,s=1n)=>{let r=new Map(a);for(let [k,x]of b){let z=(r.get(k)||0n)+s*x;if(z)r.set(k,z);else r.delete(k)}return r},sc=(a,c)=>A(new Map(),a,c),M=(a,b)=>{let r=new Map();for(let [k,x]of a)for(let [l,y]of b){let p=k.split(',').map(Number),q=l.split(',').map(Number),z=key(p.map((v,i)=>v+q[i]));r.set(z,(r.get(z)||0n)+x*y)}return new Map([...r].filter(([_,x])=>x))},CA=(a,b,s=1n)=>[A(a[0],b[0],s),A(a[1],b[1],s)],CM=(a,b)=>[A(M(a[0],b[0]),M(a[1],b[1]),-1n),A(M(a[0],b[1]),M(a[1],b[0]))],CS=(a,s)=>a.map(x=>sc(x,s)),conj=a=>[a[0],sc(a[1],-1n)];
+let x=[v(0),v(1)],y=[v(2),v(3)],z=[v(4),v(5)],X=conj(x),Y=conj(y);
+let P=[CA(CA(CS(CM(CM(x,x),X),3n),CS(CM(CM(x,y),Y),2n),-1n),CM(CM(y,y),X),-1n),CM(z,CA(CM(y,X),CM(x,Y),-1n))];
+let positions=[[6,2,1],[-6,2,1],[0,-4,1],[0,0,-3]],pair=[];
+for(let i=0;i<4;i++)for(let j=i+1;j<4;j++){let a=positions[i].map((v,k)=>BigInt(v-positions[j][k])),r=new Map(),im=new Map();for(let k=0;k<3;k++){r=A(r,v(2*k),a[k]);im=A(im,v(2*k+1),a[k])}pair.push(A(M(r,r),M(im,im)))}
+let R=CA(CA(CS(CM(x,X),144n),CS(CM(y,Y),48n)),CS(CM(z,conj(z)),24n))[0],D=sc(M(R,R),-3n);for(let p of pair)D=A(D,M(p,p),4n);
+function gm(k){let a=k.split(',').map(Number),n=1n;if(a.some(x=>x%2))return 0n;for(let i=0;i<6;i++){let m=a[i]/2;for(let j=1;j<=m;j++)n*=BigInt(2*j-1)*BigInt([1,1,3,3,6,6][i]);}return n}
+function mat(Q,d,power){let den=2n**BigInt(3+d)*144n**BigInt(d)*4n**BigInt(power);for(let n=0;n<d;n++)den*=BigInt(6+n);let vals=P.map(a=>P.map(b=>{let real=CM(conj(a),b)[0];return [...M(real,Q)].reduce((s,[k,v])=>s+gm(k)*v,0n)}));return {den:String(den),M:vals.map(r=>r.map(String))}}
+return{G:mat(one,0,0),D:mat(D,2,1),D2:mat(M(D,D),4,2)}
+}
+
+function cert(raw){
+const gcd=(a,b)=>{while(b)[a,b]=[b,a%b];return a<0n?-a:a},R=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let g=gcd(a,b);return[a/g,b/g]},A=(x,y)=>R(x[0]*y[1]+x[1]*y[0],x[1]*y[1]),S=(x,y)=>A(x,[-y[0],y[1]]),M=(x,y)=>R(x[0]*y[0],x[1]*y[1]),D=(x,y)=>R(x[0]*y[1],x[1]*y[0]),mat=o=>o.M.map(row=>row.map(n=>R(n,o.den))),str=x=>x.map(String).join('/'),det=x=>S(M(x[0][0],x[1][1]),M(x[0][1],x[1][0])),ms=(x,s)=>x.map(r=>r.map(y=>M(y,s))),sub=(x,y)=>x.map((r,i)=>r.map((v,j)=>S(v,y[i][j])));
+let G=mat(raw.G),d=mat(raw.D),d2=mat(raw.D2);if(G[0][1][0]!==0n)throw Error("non diag");let C=d2.map((r,i)=>r.map((v,j)=>S(S(v,D(M(d[i][0],d[0][j]),G[0][0])),D(M(d[i][1],d[1][j]),G[1][1]))));let mu=R(169707,1000000),sig=R(14096,1000000),muNext=R(169708,1000000),sigPrev=R(14095,1000000),lower=t=>sub(d,ms(G,t)),upper=t=>sub(ms(G,t),C),check=x=>[str(x[0][0]),str(det(x))];let c=D(M(R(2025,112),A(sig,D(M(mu,mu),R(4)))),R(24)),delta=M(R(2025,112),M(mu,mu)),a0=R(11465695766485468n,10n**15n),poly=e=>S(M(R(2),M(e,M(S(e,a0),S(e,a0)))),delta);let e0=R(11615412705135442n,10n**15n),e1=R(11615412705135443n,10n**15n),phy=M(R(7,25),S(A(R(1),e0),c));if(det(lower(mu))[0]<=0n||det(lower(muNext))[0]>=0n||det(upper(sig))[0]<=0n||det(upper(sigPrev))[0]>=0n||poly(e0)[0]>=0n||poly(e1)[0]<=0n)throw Error("exact verdict");
+return{G:G.map(r=>r.map(str)),D:d.map(r=>r.map(str)),D2:d2.map(r=>r.map(str)),cross:C.map(r=>r.map(str)),muPD:check(lower(mu)),muFailPD:check(lower(muNext)),sigmaPD:check(upper(sig)),sigmaFailPD:check(upper(sigPrev)),penalty:str(c),delta2:str(delta),rootSigns:[str(poly(e0)),str(poly(e1))],phys:str(phy),tick:String(phy[0]*10n**15n/phy[1])}
+}
+
+function alt(input){
+const S=10n**125n,T=10n**15n,f=(a,b)=>a/b-(a<0n&&a%b?1n:0n),c=(a,b)=>-f(-a,b),I=(a,b=1n)=>[f(BigInt(a)*S,BigInt(b)),c(BigInt(a)*S,BigInt(b))],A=(x,y)=>[x[0]+y[0],x[1]+y[1]],sub=(x,y)=>[x[0]-y[1],x[1]-y[0]],z=I(0),sort=v=>v.sort((a,b)=>a<b?-1:a>b?1:0),M=(x,y)=>{let v=sort(x.flatMap(a=>y.map(b=>a*b)));return[f(v[0],S),c(v[3],S)]},sc=(x,a)=>a>=0n?[a*x[0],a*x[1]]:[a*x[1],a*x[0]],D=(x,y)=>{if(y[0]<=0n)throw Error("div");return[sort(x.flatMap(a=>y.map(b=>f(a*S,b))))[0],sort(x.flatMap(a=>y.map(b=>c(a*S,b))))[3]]},root=a=>{if(a<0n)throw Error("root");let l=0n,h=1n<<BigInt(Math.ceil(a.toString(2).length/2)+1);while(h-l>1n){let m=(l+h)>>1n;if(m*m<=a)l=m;else h=m}return l},rt=x=>{let l=root(x[0]*S),h=root(x[1]*S);return[l,h*h===x[1]*S?h:h+1n]},fac=n=>{let a=1n;while(n>0)a*=BigInt(n--);return a},tick=x=>[String(f(x[0]*T,S)),String(c(x[1]*T,S))],str=x=>x.map(String);
+function atan(k){let a=z;for(let j=0;j<201;j++)a=A(a,I(j%2?-1:1,BigInt(2*j+1)*BigInt(k)**BigInt(2*j+1)));return[a[0]-I(1,403n*BigInt(k)**403n)[1],a[1]]}
+let pi=sub(sc(atan(5),16n),sc(atan(239),4n)),w=I(7,25),lam0=D(A(sc(rt(I(3)),6n),I(3,16)),rt(w)),p=D(I(9,4),rt(w)),C=I(328568653989n,20480000000000n),lam=A(lam0,M(p,I(169707,1000000))),B=512n,a=input.a.map(x=>BigInt(x*Number(B))),q=input.q.map(BigInt),cache=new Map;
+function moment(b,k){let key=b+','+k;if(cache.has(key))return cache.get(key);let out;if(k%2===0){let n=k/2;out=I(fac(n)*B**BigInt(n+1),2n*b**BigInt(n+1))}else{let n=(k+1)/2;out=M(rt(M(pi,I(B,b))),I(fac(2*n)*B**BigInt(n),2n*4n**BigInt(n)*fac(n)*b**BigInt(n)))}cache.set(key,out);return out}
+function calc(lambda,constant){let N=z,H=z,H2=z,HA=z,pairs=0;for(let i=0;i<a.length;i++)for(let j=0;j<=i;j++){let b=a[i]+a[j],qq=q[i]*q[j]*(i===j?1n:2n),m=k=>moment(b,k);pairs+=i===j?1:2;let h=A(A(sc(m(8),50n),M(I(-10n*b,B),m(10))),A(M(I(4n*a[i]*a[j]+B*B/4n,B*B),m(12)),M(lambda,m(9))));let ai=I(a[i],B),aj=I(a[j],B),ci=I(B*B/4n-4n*a[i]*a[i],B*B),cj=I(B*B/4n-4n*a[j]*a[j],B*B);
+let hi=A(A(M(lambda,m(9)),M(sc(ai,24n),m(10))),M(ci,m(12))),hj=A(A(M(lambda,m(9)),M(sc(aj,24n),m(10))),M(cj,m(12))),hact=M(A(hi,hj),I(1,2));
+N=A(N,sc(m(10),qq));H=A(H,sc(h,qq));HA=A(HA,sc(hact,qq));}
+if(H[0]>HA[1]||HA[0]>H[1])throw Error("H mismatch");let mean=D(H,N),phys=M(w,sub(A(I(1),mean),constant));return{pairs,N:str(N),H:str(H),Haction:str(HA),mean:tick(mean),comparisonRayleigh:tick(phys),raw:str(phys)}}
+return{control:calc(lam0,z),candidate:calc(lam,C)}}
+
+if(typeof require==='function'){let fs=require('fs'),x=JSON.parse(fs.readFileSync(process.argv[2],'utf8'));let m=matrices();console.log(JSON.stringify({matrices:m,cert:cert(m),ray:alt(x)},null,2));}

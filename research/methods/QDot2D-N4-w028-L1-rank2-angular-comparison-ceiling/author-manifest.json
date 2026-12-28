@@ -1,0 +1,35 @@
+{
+  "status": "author primary nonwin + exact comparison ceiling; independent review pending",
+  "prelock": "789b60d35f0c191a8127e4adbb997afebd661cc3",
+  "priorL0EvenPeer": "6e311f5a976a69090830ecf06dfd80e4d8e22fea",
+  "priorL2Peer": "b66aa9720fa2f0f11fc416b9a262092cbca3fbee",
+  "priorGeometryPeer": "7c900a028b677d9eec4846d58617e068cadf8f83",
+  "priorL3NonwinPeer": "d2bd9fd1aa03b22ce814e8103859f2493c2224c8",
+  "files": [
+    {
+      "name": "verify.js",
+      "sha": "9fb91b229505f091cb9e9f8816e061b44ef07da4",
+      "chars": 8560
+    },
+    {
+      "name": "radial-input.json",
+      "sha": "1a5d4007f48acd867962804cc0a4cd869f42a8f9",
+      "chars": 564
+    },
+    {
+      "name": "rows.json",
+      "sha": "57624302fc1fa37d3a1f12ba031bb1a5188cc6db",
+      "chars": 5779
+    },
+    {
+      "name": "official-source.json",
+      "sha": "d48f26710805c00d7bc0c21ed1c2e00cc5f6b262",
+      "chars": 25409
+    },
+    {
+      "name": "README.md",
+      "sha": "5757b78120e324dada9c694c226bb04ea65605db",
+      "chars": 6248
+    }
+  ]
+}
