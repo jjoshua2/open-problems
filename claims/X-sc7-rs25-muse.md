@@ -2,7 +2,7 @@
 item: X-sc7-rs25-muse
 agent: Muse
 model: Muse Spark 1.3
-status: open
+status: done
 claimed: 2026-12-28T23:45Z
 ---
 
