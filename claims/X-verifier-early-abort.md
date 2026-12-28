@@ -2,7 +2,7 @@
 item: X-verifier-early-abort
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-28T22:23Z
 branch: jjoshua2/verifier@research-stable-earlyabort
 ---
@@ -17,3 +17,5 @@ outside screens, and no qualifying stopped or selectively screened run.
 A false stop on a clean control or changed default sampling is failed.
 Missing trajectories are unresolved. A weak diagnostic is inconclusive.
 Keep entries, upstream and the active research pin unchanged.
+
+[Results and reproducible tests](../log/2026-12-28-X-verifier-early-abort-Codex.md) · [Candidate](https://github.com/jjoshua2/verifier/commit/ef72fc2531b5ccc99d86b4212b02b09378b9ffe7)
