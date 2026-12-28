@@ -1,0 +1,28 @@
+{
+  "status": "CORRECTED Mg ccECP rank6 comparator, full ordering/secondary NONWIN; independent pending; supersedes preliminary due cross normalization",
+  "files": {
+    "prereg": "5e959aaef19f744735f3221e433b2c05ad10a7ce",
+    "postscreen": "2b0c5eaf68af4ededcc809655aa65c1f852a28f5",
+    "radialCode": "b592f40e7d542e014833b9ee203ef8b1c977747f",
+    "counts": "0c8fac8fe252a8cfd75e6ab42e0a8bb69c456428",
+    "trialCode": "8b4ed4103f9431e70c38c0c573a0dacd17988324",
+    "trial": "fd52556dbc87e8379baa5391e1f4dfe6ff55ec03",
+    "histCode": "b75a48c297047b32ad85cbbb85170b12f60637d1",
+    "hist": "5acd2d08916830b6448dce297bf186762ec92184",
+    "gateCode": "9f18ba1e2156217a74867762065f93827160e231",
+    "gates": "a6429767a6f55bb11186b1286e1a5008d2cf10a5",
+    "obCode": "27518b4d45613a049a16ab695af802c524984cf7",
+    "ob": "880ae6f52f88e806e1edee853626694a5a2af779",
+    "source": "d924090ec74b2236bb5a389c02c6c73554cf6494",
+    "readme": "036cfc2c0e67101d80a48d6b47ae2937c7a47cbd"
+  },
+  "prior": {
+    "oddAuthor": "e02571f67d1eb7dffbe7213c80a5b6f5241ec766",
+    "oddPeer": "e77801abae448c00a0b3d587556a753d24f8d85c",
+    "priorTrials": "4e3216be44c7f5f87aca0269e2cdb178496b3c87",
+    "priorRadial": "bcc197989831fe4b3c605a8f59c6d732daa7e0c5",
+    "source": "22f0a8edc55482830b9ad652c262da1202093dcc",
+    "table": "47de56dd165149bedb1a3bd5a1eef1a93139b889"
+  },
+  "supersedes": "4d716361edc180bd656e450a0504b4034f551936"
+}

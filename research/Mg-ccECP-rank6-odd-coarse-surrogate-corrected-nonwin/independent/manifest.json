@@ -1,0 +1,24 @@
+{
+  "kind": "Independent corrected Mg odd singlet rank6 coarse fixed surrogate obstruction FULL PASS; both material nonwins",
+  "author": "f46dd881e9b32493e9b164f5decbae9b2133842c",
+  "supersededInvalidAuthor": "4d716361edc180bd656e450a0504b4034f551936",
+  "files": {
+    "README.md": "bd6078cea444f5515f34079820ebbe1798d63ed9",
+    "checker.js": "37e9b500ad28a98e92688c38ac2220f1a357b004",
+    "radial.json": "4207d68d07908fafe162d3a7cdc051d0fc540775",
+    "hist.json": "1959cb281efc90d1beef65661c53191a23d34bab",
+    "gates.json": "e725f861f9d5068a7e469a5d37fbad9c613095e7",
+    "ob.json": "ce784090c840eb325bfbf31bfbaacfaebbe8c58d",
+    "source.json": "d924090ec74b2236bb5a389c02c6c73554cf6494"
+  },
+  "replay": {
+    "command": "node checker.js prior-trials.json p2.json corrected-hist.json corrected-gates.json corrected-ob.json old-scalar-hist.json",
+    "priorTrials": "4e3216be44c7f5f87aca0269e2cdb178496b3c87",
+    "p2": "fd52556dbc87e8379baa5391e1f4dfe6ff55ec03",
+    "hist": "5acd2d08916830b6448dce297bf186762ec92184",
+    "gates": "a6429767a6f55bb11186b1286e1a5008d2cf10a5",
+    "ob": "880ae6f52f88e806e1edee853626694a5a2af779",
+    "oldScalarHist": "fc0773b11ad39e4e1af46fce2b72656bf6612ce6"
+  },
+  "status": "corrected only; 10 radial, revised p1/p2 upper and overlap, all matrix hist, old diagonal regression,10 norm tests, actual/coarse obstruction full exact PASS"
+}
