@@ -1,0 +1,7 @@
+{
+  "actual": "tV/square_16_P_5_0.1 weak primary and tV/square_16_P_5_10 strong heldout",
+  "prior": "fc235161d6253696080ecf6c191a456ed96fcc0c",
+  "peer": "e931aeeb25d11c25db9ebf9dab8a9c2cb4f76a0e",
+  "observable": "D=N_A−N_B (raw), unique k0 ground => mean0 and source kππ; W=<D²>, m1=−2<K>, m2=||[H,D]ψ||². Same true-state q/residual sharp fidelity. Lower support at weak L_k10−U from exact all-sector exclusion gate (first star dark), strong actual first lower−U. Upper support K≤12,W≤5, E0 lower. Quadratic optimal reciprocal majorant via moments b=(m2−Δm1)/(m1−ΔW), dual minorant a=(U m1−m2)/(U W−m1). Feasible exact interval proposal a,b from midpoints rounded 1e−12, rigorous coefficient sign interval contraction; two-node moment dual optimality in exact moment setting, no unsupported claim optimal robust intervals. Compare strongest prior upper .321413454367018 weak and3.189455927768371 strong (first-pole split), lower .135046672482700 weak and3.072145469083389 strong, exact prior Jensen. Do not refit q or split first in new method.",
+  "gates": "weak upper ≥20% lower than strongest prior, weak interval width ≥20% narrower using best old/new endpoints. Strong same material gate heldout, preserve nonwin vs first-split if fails. Compare first-moment lower/Jensen and exact bounded-support quadratic lower. No phase/coupling trend, actual first gap unchanged, no energy."
+}
