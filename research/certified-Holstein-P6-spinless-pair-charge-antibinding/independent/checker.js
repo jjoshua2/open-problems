@@ -1,0 +1,16 @@
+function run(M,cut,fac,expected,q){
+const base=M+1,T=1000000000n,S=10n**12n,F=1048576n,Q2=F*F,ce=(a,b)=>a>=0n?(a+b-1n)/b:a/b,fl=(a,b)=>-ce(-a,b);
+function root(a){if(a===0n)return 0n;let x=1n<<BigInt((a.toString(2).length+1)>>1);for(;;){let y=(x+a/x)>>1n;if(y>=x)return x;x=y}}
+let states=[],ix=new Map,weights=Array.from({length:5},(_,i)=>base**(4-i)),en=[-2,-1,1,2,1,-1];for(let j=0;j<base**5;j++){let v=weights.map(w=>Math.floor(j/w)%base),r=v.reduce((s,x)=>s+x,0);if(r>M)continue;let k=v.reduce((s,x,i)=>s+x*(i+1),0)%6;ix.set(j,states.length);states.push({j,v,r,d:r+en[k]})}
+let n=states.length,links=[],map=states.map((a,i)=>{let z=new Map;for(let p=0;p<5;p++)if(a.v[p]){let j=ix.get(a.j-weights[p]);z.set(j,a.v[p]);links.push([i,j,a.v[p]])}return z});
+if(q){let Z=0n,L=0n,U=0n,scale=10n**24n;for(let i=0;i<n;i++){let w=BigInt(q[i]),d=w*w*(BigInt(states[i].d)*scale-3n*scale/8n);Z+=w*w;L+=d;U+=d}for(let [i,j,p] of links){let v=-2n*BigInt(q[i])*BigInt(q[j]),x=3n*BigInt(p)*scale*scale,r=root(x/8n),u=r*r*8n===x?r:r+1n;L+=v*(v<0n?u:r);U+=v*(v<0n?r:u)}return {n,links:links.length,Z:String(Z),L:String(L),U:String(U),upper:String(ce(U*S,Z*scale))}}
+let e=BigInt(cut)*100000n+375000000n,D=37n*T,ds=[String(D)];if(-e<2125000000n)throw Error("infinite guard");for(let r=39;r>=M+1;r--){D=fl((BigInt(r-2)*T-e)*8n*D-15n*BigInt(r+1)*T*T,8n*D);if(D<=0)throw Error("tail");ds.push(String(D))}
+let correction=ce(15n*BigInt(M+1)*T*T,8n*D);if(fac.length!==n)throw Error("factor shape");
+let maxNorm=0n;for(let i=0;i<n;i++){if(fac[i].length!==i+1)throw Error("row");let v=fac[i].reduce((s,a)=>s+BigInt(a)*BigInt(a),0n);if(v>maxNorm)maxNorm=v}
+if(maxNorm>=2n**53n)throw Error("norm guard");let out=new Float64Array(n),cache=new Map;for(let p=1;p<=M;p++){let a=3n*BigInt(p)*Q2*Q2,z=root(a/8n);cache.set(p,[Number(-z-(z*z*8n===a?0n:1n)),Number(-z)])}
+for(let i=n-1;i>=0;i--){let fi=fac[i],diag=BigInt(states[i].d)*T-375000000n-BigInt(cut)*100000n-1000000n-(states[i].r===M?correction:0n);let dl=Number(fl(diag*Q2,T)),du=Number(ce(diag*Q2,T));for(let j=i;j>=0;j--){let fj=fac[j],d=0;for(let k=j;k>=0;k--)d+=fi[k]*fj[k];let [l,u]=i===j?[dl,du]:(map[i].has(j)?cache.get(map[i].get(j)):[0,0]);let v=Math.max(d-l,u-d);if(!Number.isSafeInteger(d)||!Number.isSafeInteger(v)||!Number.isSafeInteger(out[i]+v)||!Number.isSafeInteger(out[j]+v))throw Error("integer");out[i]+=v;if(i!==j)out[j]+=v}}
+if(expected&&out.some((v,i)=>String(v)!==expected[i]))throw Error("residual");let max=BigInt(Math.max(...out)),rho=ce(max*S,Q2);return{n,links:links.length,ds,D:String(D),correction:String(correction),maxNorm:String(maxNorm),max:String(max),rho:String(rho),margin:String(1000000000n-rho),res:Array.from(out,String)}
+}
+function decode(chunks,n){let s=chunks.join(''),abc='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/',p=0,a=[],rows=[],next=1;function v(){let z=0,m=1;while(true){let c=abc.indexOf(s[p++]);if(c<0)throw Error("decode");z+=(c&31)*m;if(c<32)return z;m*=32}}
+function push(x){a.push(x);if(a.length===next){rows.push(Int32Array.from(a));a=[];next++}}while(p<s.length){let x=v();if(x===0){let k=v();if(k<=0)throw Error("zero");while(k--)push(0)}else push(x%2?(x+1)/2:-x/2)}if(a.length||rows.length!==n)throw Error("shape");return rows}
+return {run,decode};

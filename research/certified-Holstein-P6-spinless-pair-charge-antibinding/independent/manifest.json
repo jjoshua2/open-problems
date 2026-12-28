@@ -1,0 +1,14 @@
+{
+  "author": "cbf4148e43850910184174bbe0f16f1323c26dc7",
+  "code": "90e006697b24b6cfc92328f36de31df01301f771",
+  "rows": "51c21ccdc5c5c26f949717af4d53d96e7ddedbd9",
+  "post": "d2e80299d1d9c52c2b28199a662cf629fd954e8c",
+  "source": "ae0801a049ad6d782bd74db986b0bc9ad84d554f",
+  "note": "33065edff195d41bf16e87e90e2513cb24805f7d",
+  "prior": "6e19b2df60c56f5cba7f2e8d2c49b73b345ea876",
+  "factors": {
+    "M6": "8afe65b68a458f1d210f39a6b6f4b67061be459d",
+    "M8": "1b16685db007cc61a050b3bb9652bda96d52dd51",
+    "U": "3f4bb85ce24485cb0730008a71bf67890c1ed832"
+  }
+}

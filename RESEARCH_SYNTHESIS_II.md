@@ -785,3 +785,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Unbounded quadrupole response from coercive cutoff and exact ground form
 
 [QDot2 independent PASS](research/certified-QDot2-internal-quadrupole-response/independent/README.md): fixed cusp state and m±2 coercivity permit full quadrupole response without assuming fourth moment; oriented L² lower, circular fsum and exact form-radius upper, five finite cases exceed free4, one weak precision nonwin. Internal/COM normalization separate; reusable proof for polynomial moments with suitable form coercivity.
+
+## Same-boundary full oscillator pair-charge extension proves finite anti-binding at P6
+
+[Independent P6 PASS](research/certified-Holstein-P6-spinless-pair-charge-antibinding/independent/README.md): use inherited full N2/N3 together with auxiliary N1 and exact PH to extend single-charge proof. Strict negative B, material .05 threshold unresolved, lower cutoff already sign-pass. Opposes AP4 weak positive and spinful P4 strong positive in different Hamiltonians, not thermodynamic conclusion. Corrected diagonal replay separately documented as implementation error, not model failure.
