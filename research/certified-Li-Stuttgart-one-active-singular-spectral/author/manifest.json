@@ -1,0 +1,12 @@
+{
+  "files": {
+    "source.json": "5cf656d750cd9a15574b03819ff93eb8bde47c17",
+    "stuttgart_dz.dat": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+    "prior.csv": "d44d686257c693c5a7cb6401e12127d9447749a7",
+    "inputs.json": "2240e8286acba7e9960f6f4ce73421e2e5e85010",
+    "rows.json": "5175602d39e06a1d08d37e1bcc1005a1b5082fe5",
+    "verify.js": "61d4fa9bf7b35639ec0b3f656c55539e375a74e0",
+    "README.md": "7de319fc0d527e6328ec1057258cbf2999af515f"
+  },
+  "scope": "author, independent audit pending"
+}

@@ -431,3 +431,7 @@ Full infinite oscillator auxiliary N2 all six momentum sectors via conjugate sym
 Be removal interval [.314780648140,.477240570142] Ha and ≥13 discrete physical eigenvectors (7 M0), even scalar and odd singlet/triplet P; not distinct energies, no ground spin or exact first gap; pole deficit .006124351860, even pp ion nonwin. [Independent PASS](research/certified-Be-BFD-radial-spectral/independent/README.md).
 
 Na ground ^2S unique fixed spin/full2, first distinct ^2P [−.109493,−.109468823432] Ha, orbital3/full6, gap [.072650766105,.072676176568], next separation≥.039244823432; removal [.182143766105,.182145]. Exact 20 signed inertia endpoints and 4 variational ticks. Author floating p diagnostic omitted centrifugal; exact upper12 and verified physical endpoints correct. No SOC/CPP/all electron or novel MC result. [Independent PASS](research/certified-Na-BFD-one-active-spectral/independent/README.md).
+
+## Actual Li Stuttgart scalar spectroscopy (December 27)
+
+Ground ^2S unique orbital/full spin2; first distinct ^2P orbital3/full6; gap [.067345536383,.067421114555] Ha, next separation≥.054874885445; removal [.196036536383,.196037]. All40 radial comparisons and4 exact uppers, p floating intermediate excludes centrifugal, exact upper12 correct. No all-electron/CPP/SOC or phase. [Independent PASS](research/certified-Li-Stuttgart-one-active-singular-spectral/independent/README.md).

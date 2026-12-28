@@ -741,3 +741,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## BFD heldout radial transfer: two-active versus one-active
 
 [Be BFD](research/certified-Be-BFD-radial-spectral/independent/README.md) transfers pair reserve and fixed radial donor, significant lower improvement but unresolved uniqueness. [Na BFD](research/certified-Na-BFD-one-active-spectral/independent/README.md) one-active all-channel inertia and exact variational construction closes to 1.24µHa and identifies first ^2P; source angular guards required, no extension to many-electron spin identity. Keep floating p diagnostic erratum separate from exact upper.
+
+## Singular origin exact affine Coulomb vs Hardy first cell
+
+[Li Stuttgart independent PASS](research/certified-Li-Stuttgart-one-active-singular-spectral/independent/README.md): same 40-bohr two meshes, all 20 selected thresholds identical, so sharper exact origin is a matched nonwin at chosen precision even though physics endpoints close to <.5µHa. No posthoc precision promotion.

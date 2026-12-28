@@ -1646,3 +1646,11 @@ Be fixed donor projected radial angular U−.980670648140, printed nominal defic
 |---|---:|---:|---|
 | Atom/Be_q0_s0_none_bfd | −.980670648140 Ha | −.980670648140 | Exact two-direction donor radial angular |
 | Atom/Na_q0_s1_none_bfd | −.182143766105 Ha | −.182143766105 | Exact one-active scalar radial |
+
+## Actual Li Stuttgart scalar one-active exact radial upper (December 27)
+
+Exact U−.196036536383 Ha, printed nominal−.19602 is higher by 16.536383µHa, no σ or leaderboard claim. [Independent PASS](research/certified-Li-Stuttgart-one-active-singular-spectral/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Li_q0_s1_none_stu | −.196036536383 Ha | −.196036536383 | Exact full scalar radial hat trial |

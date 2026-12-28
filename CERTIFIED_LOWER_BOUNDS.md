@@ -8480,3 +8480,11 @@ Actual Na one-active BFD scalar, all angular channels, exact radial signed inert
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Atom/Na_q0_s1_none_bfd | -36429/200000 Ha | -36429/200000 | ATOM-NA-BFD-RADIAL-SPECTRAL | ready; independently exact full scalar ECP lower |
+
+## Actual Li Stuttgart single-active singular scalar ECP spectral lower (December 27)
+
+Full one-active scalar singular-origin Stuttgart ECP, all angular channels, 40 selected/next exact inertia comparisons, lower−.196037 vs prior−.197518, upper−.196036536383, width0.463617µHa. Exact first-cell affine/cross Schur produces matched threshold nonwin. [Independent FULL PASS](research/certified-Li-Stuttgart-one-active-singular-spectral/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Li_q0_s1_none_stu | -196037/1000000 Ha | -196037/1000000 | ATOM-LI-STU-RADIAL-SPECTRAL | ready; independently exact full scalar ECP lower |
