@@ -1930,3 +1930,11 @@ Neutral cubic Γ7+7 exact prior U355.688927058265, L355.492819450931. Keep old 1
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | HEG3D/sc_14_P_7_7_0.2 | 355676643789027/14000000000000 Ha/e | 355.676643789027 Ha total | Explicit 37145 determinant signed continuum finite variational Rayleigh |
+
+## Actual HEG3D SC14 rs=.3 fixed high-shell exterior doubles heldout (December 28)
+
+Existing exact .3 trial q frozen, same cutoff25 high-shell support as independently qualified .2: old17213 and new19932 states/643 total orbits,20328 raw−396 null, all114921 shared geometrical matrix entries (23911 nonzero). Independent actual r10=3 fresh pair-bucket CAR and inversion orbit code,135165 candidates/382 cancellations/134783 links, signed weighted Hermiticity, all339 density-specific r/rh/diag/den/q and3 exact full N/K/X contractions match. New exact U **149.744552114049 Ha total**, true gain≥.011600948908 over previous149.756153062972 (material .01 PASS); matched HF-only149.744629807234 gain≥.011523255723 also PASS, residual-specific advantage only .000077687135–.000077699235 (nonmaterial). Existing L149.455140921295 unchanged, interval width .301012141677→.289411192754 (3.85%). No cutoff/refit, MC agreement claim, global ground spin/phase or accepted record. [Independent FULL PASS](research/certified-HEG3D-SC14-rs03-high-kinetic-exterior-doubles/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| HEG3D/sc_14_P_7_7_0.3 | 149744552114049/14000000000000 Ha/e | 149.744552114049 Ha total | Exact fixed high-shell exterior doubles continuum Rayleigh |
