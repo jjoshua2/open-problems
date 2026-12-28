@@ -1,0 +1,43 @@
+{
+  "status": "AUTHOR Mg BFD actual first/lowest-triplet orbital union PASS, upper/material PASS, exact first spin or odd-only primary NONWIN",
+  "files": {
+    "AUTHOR.md": "ae96bb37016e54e081223ccabd2eac913f30525a",
+    "spectral.js": "7daa3571fcfe6ff57930d1233dcbf4d863d1c8c4",
+    "spectral-rows.json": "9b0f1d48a10acef75dac270fe3310064ad1f83e4",
+    "sp.js": "ba92d5bba6b8b1f0af78d7fc1cc33ad356ee4231",
+    "sp-rows.json": "c3c1b57861b0364667602bd31b9a3f6101b3b023",
+    "histogram.js": "6b2c5cc9b2de9f0eaa0209b74b2e295e5adc5649",
+    "integration.js": "46e5d90f10b96f774001cb5e0fbe45e6172e3f4b",
+    "integration-rows.json": "2db9cbe064d77604688a83b9a35c6237b1755a26",
+    "controls.js": "81df6b810251c760d9f55d5dab8a7ec5bd769ad7",
+    "control-rows.json": "7053cbb70a2f850657fad9278f3083ca33f4e071",
+    "anchors.json": "bb31422c5d61ff7498f07097a20c56c7e468516c",
+    "source-prior.json": "14e31776addcc6ff1e645e2a4f9bb544f24f59ee",
+    "prereg": "d75554c71df5e884328c6d91a83c910e9d32328c",
+    "donor.json": "4e3216be44c7f5f87aca0269e2cdb178496b3c87",
+    "histogram-rows": [
+      "d10b1a6b373dca592bc864e4d30811a240299105",
+      "5efa78a315436417597fa8086a49f2158b73ec3b",
+      "13de986c832d0e9d1fc6a9997bff5a27fd459a9a",
+      "b9ca2e0eaea06c859638711d12a3973d6b9ffc1c",
+      "01f639eca044eb58b02920c2a9d707e2b646c318",
+      "963b211ddd2b64d770003b2ae27045da8df90711",
+      "f6083dfc12e7051fbf000246115cc7d6ddb1af1b",
+      "4f8fe1e8ca0376a90625d1d3f9ef6164b2150165",
+      "f10c4b8a6604981c9da0b620855a33fdded3fd72",
+      "0bc7a90fee4477969da5628ebde1eb46bea5ee56",
+      "ac2a373fc1ce3e061df5b02b447b76e0209163f9",
+      "df58cf782d7a482334a898d47eac065956c62652",
+      "e6d2d53bfc550d271f650af4fa5a8e8cd9151dff",
+      "5329ef5a4b9d0aa6c86443fa95ad97d00532b685",
+      "4f1ffdd3a160606f4fed0387e4b39ef190a5d961",
+      "713610c01670e4923a6cc979ff79cd9a30edfadd"
+    ]
+  },
+  "prior": {
+    "source": "84413f258362a281b08a8388bbe913e65557f781",
+    "table": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+    "priorPeerREADME": "9225263d45950ff56eb8a8ba6055001bb319835f",
+    "priorRows": "70a45eb3345fde901c18f313cdaf0c423d891bbd"
+  }
+}

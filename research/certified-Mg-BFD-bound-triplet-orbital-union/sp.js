@@ -1,0 +1,14 @@
+function run(s,p,rad){const F=10n**30n,U=4000n,fl=(a,b)=>a/b-(a<0n&&a%b?1n:0n),ce=(a,b)=>-fl(-a,b),R=(a,b)=>[fl(a*F,b),ce(a*F,b)],A=(a,b)=>[a[0]+b[0],a[1]+b[1]],sub=(a,b)=>[a[0]-b[1],a[1]-b[0]],str=x=>x.map(String),nodes=[0];while(nodes.at(-1)<160000){let x=nodes.at(-1),h=x<16000?5:x<32000?10:x<64000?40:160;nodes.push(Math.min(160000,x+h))}
+let a=s.map(BigInt),b=p.q.map(BigInt);if(nodes.length!==a.length||a.length!==b.length||a.some(x=>x<0n)||b.some(x=>x<0n)||a[0]||b[0]||a.at(-1)||b.at(-1))throw Error("q scope");
+let Ns=0n,Np=0n,ms=[],mp=[],mix=[],Fs=0n,Fp=0n;for(let i=0;i<nodes.length-1;i++){let h=BigInt(nodes[i+1]-nodes[i]),x=a[i],y=a[i+1],v=b[i],w=b[i+1],m=h*(x*x+x*y+y*y),n=h*(v*v+v*w+w*w),z=h*(2n*x*v+x*w+y*v+2n*y*w);ms.push(m);mp.push(n);mix.push(z);Ns+=m;Np+=n;let ff=i=>BigInt(Math.max(-28000,28000-nodes[i])),int=(a,b)=>h*(ff(i)*(3n*a*a+2n*a*b+b*b)+ff(i+1)*(a*a+2n*a*b+3n*b*b));Fs+=int(x,y);Fp+=int(v,w)}
+if(Ns<=0n||Np<=0n||Ns!==BigInt(rad.sUpper.N)||Np!==BigInt(rad.pUpper.N))throw Error("norm");
+let fS=R(Fs,784000n*Ns),fP=R(Fp,784000n*Np),hs=sub(R(BigInt(rad.sUpper.u),10n**12n),fS),hp=sub(R(BigInt(rad.pUpper.u),10n**12n),fP);
+// hs/hp are bounds on upper-ceiling expressions, NOT lower actual onebody energies.
+let J=R(6n*U*BigInt(nodes[1])*a[1]**2n*b[1]**2n,5n*Ns*Np),K=R(3n*U*BigInt(nodes[1])*a[1]**2n*b[1]**2n,10n*Ns*Np),cS=ms[0],cP=mp[0],loM=mix[0]*BigInt(nodes[0]),hiM=mix[0]*BigInt(nodes[1]);for(let i=1;i<ms.length;i++){let lo=BigInt(nodes[i]),hi=BigInt(nodes[i+1]),n=ms[i]*cP+mp[i]*cS+ms[i]*mp[i],d=Ns*Np;
+J=A(J,[fl(n*U*F,d*hi),ce(n*U*F,d*lo)]);
+let kl=2n*mix[i]*loM+mix[i]*mix[i]*lo,ku=2n*mix[i]*hiM;
+K=A(K,[fl(kl*U*F,12n*d*hi*hi),ce(ku*U*F,12n*d*lo*lo)+ce(mix[i]*mix[i]*U*F,12n*d*lo)]);
+cS+=ms[i];cP+=mp[i];loM+=mix[i]*lo;hiM+=mix[i]*hi}
+let direct=A(A(hs,hp),J),trip=sub(direct,K),sing=A(direct,K),ion=R(-541661n,1000000n),other=R(-716436n,10n**6n),singFloor=R(-775790n,10n**6n),T=10n**12n,out=x=>[String(fl(x[0]*T,F)),String(ce(x[1]*T,F))];
+return {nodes:nodes.length,Ns:String(Ns),Np:String(Np),Fs:String(Fs),Fp:String(Fp),fS:str(fS),fP:str(fP),hsUpperExpr:str(hs),hpUpperExpr:str(hp),J:str(J),K:str(K),directUpperExpr:str(direct),tripUpperExpr:str(trip),singUpperExpr:str(sing),ionLower:str(ion),ticks:{fS:out(fS),fP:out(fP),hs:out(hs),hp:out(hp),J:out(J),K:out(K),direct:out(direct),trip:out(trip),sing:out(sing),ion:out(ion),tripBinding:out(sub(ion,trip)),singBinding:out(sub(ion,sing)),tripOtherMargin:out(sub(other,trip)),tripSingMargin:out(sub(singFloor,trip))},primary:ion[0]-trip[1]>=3n*F/100n,secondary:ion[0]-sing[1]>=3n*F/100n,exchange:K[0]>=F/100n,other:other[0]>trip[1],singExclusion:singFloor[0]>trip[1]}}
+return run;

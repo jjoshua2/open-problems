@@ -1,0 +1,14 @@
+function directExchange(s,p){
+s=s.map(BigInt);p=p.map(BigInt);const F=10n**60n,U=4000n,fl=(a,b)=>a/b-(a<0n&&a%b?1n:0n),ce=(a,b)=>-fl(-a,b),iv=(a,b=1n)=>[fl(a*F,b),ce(a*F,b)],add=(x,y)=>[x[0]+y[0],x[1]+y[1]],sub=(x,y)=>[x[0]-y[1],x[1]-y[0]],sc=(x,a,b=1n)=>a>=0n?[fl(x[0]*a,b),ce(x[1]*a,b)]:[fl(x[1]*a,b),ce(x[0]*a,b)],zero=[0n,0n],poly=(a,b)=>{let c=Array(a.length+b.length-1).fill(0n);for(let i=0;i<a.length;i++)for(let j=0;j<b.length;j++)c[i+j]+=a[i]*b[j];return c},at=(v,a)=>v.reduceRight((x,y)=>x*a+y,0n),plus=(a,b)=>Array.from({length:Math.max(a.length,b.length)},(_,i)=>(a[i]||0n)+(b[i]||0n));
+function log(a,b){if(!a)throw Error('log0');let u=b-a,v=b+a,lo=0n,hi=0n,p=u,q=v;for(let j=0;j<64;j++){let n=BigInt(2*j+1);lo+=fl(2n*F*p,q*n);hi+=ce(2n*F*p,q*n);p*=u*u;q*=v*v}hi+=ce(2n*F*p*v*v,q*129n*(v*v-u*u));return[lo,hi]}
+function integ(c,a,b,power,den,lg){let z=zero;for(let i=0;i<c.length;i++)if(c[i]){let n=i-power+1;if(n===0){if(!a)throw Error('sing');z=add(z,sc(lg,c[i],den))}else if(n<0){if(!a||n!==-1)throw Error('sing');z=add(z,iv(c[i]*(b-a),den*a*b))}else z=add(z,iv(c[i]*(b**BigInt(n)-a**BigInt(n)),den*BigInt(n)))}return z}
+let A=0n,B=0n,C=0n,D=zero,K=zero,fs=zero,fp=zero,nodes=[0];while(nodes.at(-1)<160000){let j=nodes.at(-1),h=j<16000?5:j<32000?10:j<64000?40:160;nodes.push(j+h)}if(nodes.length!==s.length||s.length!==p.length||s[0]||p[0]||s.at(-1)||p.at(-1)||s.some(x=>x<0n)||p.some(x=>x<0n))throw Error('nodes');
+function cumul(v,a,h,pre,M,shift){let z=Array(v.length+shift+1).fill(0n);for(let j=0;j<v.length;j++)z[j+shift+1]=v[j]*M/BigInt(j+shift+1);z[0]=pre*h*h*(M/(shift?12n:3n))-at(z,a);return z}
+for(let i=0;i+1<nodes.length;i++){let a=BigInt(nodes[i]),b=BigInt(nodes[i+1]),h=b-a,h2=h*h,sv=[h*s[i]-a*(s[i+1]-s[i]),s[i+1]-s[i]],pv=[h*p[i]-a*(p[i+1]-p[i]),p[i+1]-p[i]],SS=poly(sv,sv),PP=poly(pv,pv),SP=poly(sv,pv),AS=cumul(SS,a,h,A,6n,0),BP=cumul(PP,a,h,B,6n,0),CW=cumul(SP,a,h,C,12n,1),lg=a?log(a,b):zero;
+D=add(D,integ(plus(poly(SS,BP),poly(PP,AS)),a,b,1,6n*h2*h2,lg));K=add(K,integ(poly(SP,CW),a,b,2,12n*h2*h2,lg));
+let ff=a>=56000n?[-28000n,0n]:[28000n,-1n]; 
+fs=add(fs,integ(poly(SS,ff),a,b,0,196000n*h2,lg));fp=add(fp,integ(poly(PP,ff),a,b,0,196000n*h2,lg));
+let aa=at(AS,b),bb=at(BP,b),cc=at(CW,b);if(aa%(2n*h2)||bb%(2n*h2)||cc%h2)throw Error('prefix');A=aa/(2n*h2);B=bb/(2n*h2);C=cc/h2}
+let J=sc(D,9n*U,A*B),Ex=sc(K,6n*U,A*B),fS=sc(fs,3n,A),fP=sc(fp,3n,B);
+let str=x=>x.map(String),all={J,K:Ex,fS,fP},tick=x=>[String(fl(x[0],10n**48n)),String(ce(x[1],10n**48n))];return{scale:String(F),NsNumerator:String(A),NpNumerator:String(B),intervals:Object.fromEntries(Object.entries(all).map(([k,v])=>[k,str(v)])),ticks:Object.fromEntries(Object.entries(all).map(([k,v])=>[k,tick(v)]))}}
+return directExchange;

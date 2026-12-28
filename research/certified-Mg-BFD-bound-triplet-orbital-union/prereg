@@ -1,0 +1,12 @@
+{
+  "instance": "Atom/Mg_q0_s0_none_bfd",
+  "source": "84413f258362a281b08a8388bbe913e65557f781",
+  "table": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+  "priorPeerREADME": "9225263d45950ff56eb8a8ba6055001bb319835f",
+  "priorRows": "70a45eb3345fde901c18f313cdaf0c423d891bbd",
+  "donorQ": "4e3216be44c7f5f87aca0269e2cdb178496b3c87",
+  "priorUT": "-.701545658926",
+  "priorGenericPole": "-.775790",
+  "priorGroundU": "-.801186639651",
+  "fixed": "Strict heldout Mg BFD literal coefficients, same t7 and 6200 grid. Freeze actual Mg ccECP auxiliary s/p q transfer unchanged; no new radial or interacting fit. Compare old constant p centrifugal right and upper left vs new right-end tangent+secant, count p1 fixed micro bisection old c−.317324 to−.316000, p2 fixed thresholds−.257970 (existing s2),−.25,−.24, choose strongest count1 not exceeding s2. Prior a−.458466,l2−.239673,s2−.257970 unchanged. Exact physical sp direct/exchange and exact f7 subtraction, compare best audited UT and new if stronger. Primary strict first/lowest-triplet L1 odd if UT below complete non-ss/sp floor. Fallback strict actual first/lowest-triplet orbital union L0 even or L1 odd via L>=2 and L1even floors, material .005 upper gain if achieved. Same 320 radial/32 cos fixed basis, signed sp+ only, t2 nested/binary/TV, exact old corner box and improved four-corner+analytic integration; candidate ^1P floors [−.75,−.74,−.73,−.72,−.71,−.701545], no more grid/refit. Primary spin only if ^1P lower>UT and all other competing singlet sectors excluded; otherwise no spin inference. Secondary odd ^1P lower gain>=.02 vs generic pole−.775790. Preserve all unavailable gates. No all-electron/SOC/phase."
+}

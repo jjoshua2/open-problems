@@ -1,0 +1,55 @@
+{
+  "src": [
+    {
+      "ref": "main",
+      "sha": "84413f258362a281b08a8388bbe913e65557f781",
+      "params": {
+        "element": "Mg",
+        "Z": 12,
+        "charge": 0,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none",
+        "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF",
+        "core_electrons": 10
+      }
+    },
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "84413f258362a281b08a8388bbe913e65557f781",
+      "params": {
+        "element": "Mg",
+        "Z": 12,
+        "charge": 0,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none",
+        "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF",
+        "core_electrons": 10
+      }
+    },
+    {
+      "sha": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+      "literal": "Mg nelec 10\nMg ul\n1        4.485378980      2.000000000\n2        1.597104740     -7.721534080\n3        2.242689490      8.970757960\nMg s\n2        1.571886560     15.078480480\nMg p\n2        1.427573570     12.378883830\nAl nelec 10\nAl ul\n1        3.073012750    "
+    }
+  ],
+  "ledger": [
+    {
+      "sha": "ff7ff8bf38d61c1f438acb3c682b3b90735afb73",
+      "rows": [
+        "Atom/Mg_q0_s0_none_bfd,-457059/500000,-457059/500000,-0.914118,-0.914118,1,MG-BFD-HELDOUT-RADIAL-NEGATIVE-INDEX,\"ready; independently exact scalar ECP radial ground floor held-out transfer\",Mg BFD held-out scalar ECP radial spectroscopy (December 27),8333,2,d818fded8c5053d446d98799d665a2fa7951936e,https://github.com/jjoshua2/open-problems/blob/061a0f8217d487f48f97c61b9a9c4fb8a0eb2a32/CERTIFIED_LOWER_BOUNDS.md#L8333"
+      ]
+    },
+    {
+      "sha": "e517c00884daf0e8e72f4b24fdcd3b52e645b2fe",
+      "rows": [
+        "Actual Atom/Mg_q0_s0_none_bfd Z12 core10, two active electrons, named scalar BFD semilocal ECP; no all-electron or SOC. Frozen ccECP q/mixing and ground t6/excited t7 cutoff transfer without refit. Independent alternate 78 signed selected/next radial rank counts and all12 upper fields match. Exact ground interval [−.914118,−.801186639651] Ha; lower gain≥.148118304680 over prior−1.062236304680, first dedicated U; nominal VMC−.81974 stronger no sigma. Unique scalar even S0, first gap [.025396639651,.212572341074] Ha, no first spin identity. Bare ion floor−.541661; odd triplet/singlet P and transferred previously nonwinning even p-p triplet U−.544097641679, strict .002436641679 margin. ≥22 bound physical vectors including degeneracy, ≥10 M0, not distinct energies. Vertical ionization [.259525639651,.383787508164] Ha. STU not run. [Independent FULL PASS](research/certified-Mg-BFD-heldout-radial-spectroscopy/INDEPENDENT_AUDIT.md).",
+        "| Atom/Mg_q0_s0_none_bfd | −.801186639651 Ha total | −.801186639651 | Exact transferred scalar ECP radial trial |"
+      ]
+    },
+    {
+      "sha": "58c5ed54f979d08afc3d379bd890399748796a45",
+      "rows": []
+    }
+  ]
+}
