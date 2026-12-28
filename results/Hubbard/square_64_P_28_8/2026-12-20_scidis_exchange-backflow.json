@@ -1,0 +1,85 @@
+{
+ "entry": "submissions/Hubbard/square_64_P_28_8/2026-12-20_scidis_exchange-backflow",
+ "instance_id": "Hubbard/square_64_P_28_8",
+ "system": "Backflow with crossed spin exchange",
+ "team": "scidis",
+ "ai_involvement": "human+ai",
+ "ai_model": "Gemini 4 Neon, GPT-6.3 Astra",
+ "harness": "Codex CLI",
+ "energy_per_site": -0.7534165822850468,
+ "sigma_per_site": 0.00003418622761227374,
+ "remeasured": {
+  "energy_per_site": -0.7534489668839515,
+  "sigma_per_site": 0.000035273014200802466,
+  "agreement_sigmas": 0.659
+ },
+ "measured": "2026-12-28",
+ "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+ "target_at_measurement": {
+  "energy_per_site": -0.7532,
+  "sigma_per_site": null,
+  "method": "VMC",
+  "reference": "Gu et al., Solving the Hubbard model with neural quantum states, Nat. Commun. 17, 7838 (2026), arXiv:2507.02644, doi:10.1038/s41467-026-74028-6"
+ },
+ "gap_at_measurement": -0.000287549502186458,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 3747730169,
+   "energy_per_site": -0.7534777030338582,
+   "sigma_per_site": 0.000052068859518556965,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 880.7593353830162,
+   "state_hash": "c8159ea11db1af34",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  },
+  {
+   "seed": 722139316,
+   "energy_per_site": -0.7534245949857088,
+   "sigma_per_site": 0.00004795219073950812,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 896.461669396027,
+   "state_hash": "c8159ea11db1af34",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  }
+ ],
+ "compute": {
+  "hardware": "1 NVIDIA A100-SXM4-40GB on Google Colab",
+  "gpu_hours": 0.633873053,
+  "cpu_core_hours": null,
+  "notes": "Sum of both verifier score wall times on cuda:0. Excludes training, development and CPU work."
+ },
+ "licence": "MIT",
+ "links": {
+  "code": "https://github.com/OleSpjeldnas/scidis-discoveries/tree/0d5a5884a8385e6699b47e127bedb723a60a3ddc",
+  "checkpoint": "https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave4a-wave5-2026-12-20/hubbard64_28_8.msgpack",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/Hubbard_square_64_P_28_8_2026-12-20_scidis_exchange-backflow.msgpack",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/104"
+ },
+ "second_measurement": {
+  "seed": 85098218,
+  "energy_per_site": -0.7534577933429786,
+  "sigma_per_site": 0.00005231844231146512,
+  "status": "warn",
+  "qualified": true,
+  "n_samples": 131072,
+  "wall_s": 1334.5501834079623,
+  "state_hash": "c8159ea11db1af34",
+  "variant": "second",
+  "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+  "measured": "2026-12-28",
+  "paired_with_seed": 3747730169,
+  "agreement_sigmas": 0.27,
+  "claim_ready": true,
+  "problems": []
+ }
+}
