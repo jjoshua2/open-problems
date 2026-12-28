@@ -1,0 +1,1 @@
+Rank14 original prior CSR replay started, after ~90s wait service unavailable/broken pipe, then runtime replaced; no rank14 rows returned or stored. Cause not proven memory. Retry same rank14 with equivalent compressed 24-bit edge storage, no parameter change; preserve failure.

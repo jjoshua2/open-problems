@@ -1806,3 +1806,11 @@ Literal QDot2D/harmonic_3_O_2_1_w0.28, two up one down, full continuum Jacobi Ga
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | QDot2D/harmonic_3_O_2_1_w0.28 | 2.232225524187224 effective Ha | 2.232225524187224 | Full-continuum antisymmetrized Jacobi Gaussian structured rank84 Rayleigh |
+
+## Actual tilted18 t-J fixed rank14 continuation, material nonwin (December 28)
+
+Exact fixed integer residual scheme from unchanged q0, mandatory rank10 reproduced, packed24-bit edges after hosted initial runtime replacement, all 1,969,110 inverse indices,14 full H5 actions and 622,702,080 directed links, all210 G/H and13 rounding receipts independently exact; fourteen positive Gram pivots and all12 frozen Rayleighs, prior eight q endpoint/steps identical. Valid U−11.616319964093, strict gain [.038871824581,.038871824582] over rank10, fails locked .10 material threshold. Printed ED deficit [.246400035906,.246400035907] also >.10 NONWIN. Previously certified S≤4 unchanged; S≥5 exclusion margin now ≥.039646364093. No S≤3 or ordinal spin assignment, no family impossibility; no extra rank proliferation. This is a valid tighter trial endpoint, explicitly not a material or leaderboard win. [Independent FULL PASS of both nonwins](research/tJ18-rank14-material-nonwin/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| tJ/square_18_P_h2_J0.4 | −11.616319964093 t | −11.616319964093 | Fixed rank14 rounded signed residual Rayleigh, material gates nonwin |

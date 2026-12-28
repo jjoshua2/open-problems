@@ -1,0 +1,31 @@
+function independent(seed,old,upto=6){
+const F=1<<18,mask=F-1,N=1969110,pc=x=>{x=x-((x>>>1)&0x55555555);x=(x&0x33333333)+((x>>>2)&0x33333333);return (((x+(x>>>4))&0x0F0F0F0F)*0x01010101)>>>24};
+let edge=[],site=(x,y)=>Math.floor(x/3)*9+x%3+3*y;for(let x=0;x<6;x++)for(let y=0;y<3;y++){let a=site(x,y);edge.push([a,site((x+1)%6,y)],[a,site(y===2?(x+3)%6:x,(y+1)%3)])}let key=([i,j])=>Math.min(i,j)+","+Math.max(i,j),es=new Set(edge.map(key));if(es.size!==36||old.E.some(e=>!es.has(key(e))))throw Error("graph");
+let ranks=new Int32Array(F).fill(-1),ups=[];for(let u=0;u<F;u++)if(pc(u)===8){ranks[u]=ups.length;ups.push(u)}if(ups.length!==43758)throw Error("up");
+let us=new Int32Array(N),hs=new Int32Array(N),index=(u,h)=>{let lo=h&-h,hi=h^lo;let a=pc((lo-1)&(~u)&mask),b=pc((hi-1)&(~u)&mask);return ranks[u]*45+b*(b-1)/2+a};
+let pos=0;for(let u of ups){let vac=[];for(let i=0;i<18;i++)if(!(u>>i&1))vac.push(1<<i);for(let b=1;b<10;b++)for(let a=0;a<b;a++){let h=vac[a]|vac[b];if(index(u,h)!==pos)throw Error("inverse");us[pos]=u;hs[pos]=h;pos++}}if(pos!==N)throw Error("N");
+let E=edge.map(([i,j])=>[1<<i,1<<j,i,j]),max=x=>{let m=0;for(let v of x)m=Math.max(m,Math.abs(v));return m};
+const linkN=44478720,LK=new Uint8Array(3*linkN),OFF=new Int32Array(N+1),DI=new Int8Array(N);function put(z){if(z<0||z>=2**24)throw Error('pack');let k=3*ix++;LK[k]=z&255;LK[k+1]=(z>>>8)&255;LK[k+2]=z>>>16;}let ix=0,hopCount=0,exCount=0,diagCount=0;
+for(let i=0;i<N;i++){let u=us[i],h=hs[i],d=mask^u^h,o=mask^h,dd=0;OFF[i]=ix;for(let [a,b,ia,ib]of E){let au=u&a,bu=u&b,ad=d&a,bd=d&b,ah=h&a,bh=h&b;if(ah&&bh)continue;
+if(ah||bh){let src=ah?b:a,dst=ah?a:b,isUp=!!(u&src),word=isUp?u:d,par=(pc(word&(src-1))+pc((word^src)&(dst-1)))&1,du=isUp?u^src^dst:u,dh=h^src^dst,j=index(du,dh);if(j<0||j>=N)throw Error("hop");put((j<<2)|(par?2:3));hopCount++}
+else if((au&&bd)||(bu&&ad)){let src=au?a:b,dst=au?b:a,par=(8+pc(d&(dst-1))+pc(u&(dst-1))+pc((u|dst)&(src-1))+8+pc((d^dst)&(src-1)))&1,du=u^src^dst,j=index(du,h);if(j<0||j>=N)throw Error("exchange");let between=((Math.max(a,b)-1)^(2*Math.min(a,b)-1));if((par?-1:1)!==((pc(o&between)&1)?1:-1))throw Error("literal CAR");put((j<<2)|(par?1:0));dd--;exCount++}}DI[i]=dd;diagCount+=dd}OFF[N]=ix;if(ix!==linkN||hopCount!==14826240||exCount!==29652480)throw Error("census");notify({graphBuilt:ix,hopCount,exCount});
+function mv(q){let y=new Int32Array(N);for(let i=0;i<N;i++){let x=q[i];if(!x)continue;y[i]+=DI[i]*x;for(let t=OFF[i],end=OFF[i+1];t<end;t++){let t3=3*t,v=LK[t3]|(LK[t3+1]<<8)|(LK[t3+2]<<16),j=v>>>2,c=v&3;y[j]+=(c===0?x:c===1?-x:c===2?5*x:-5*x)}}let nz=0,m=0;for(let v of y){if(Math.abs(v)>180000000)throw Error("guard");if(v)nz++;m=Math.max(m,Math.abs(v))}return{y:Float64Array.from(y),nz,maxH:m,links:hopCount,exch:exCount,diagSum:diagCount}}
+
+let local=[];for(let h=0;h<9;h++)for(let u=0;u<512;u++)if(!(u>>h&1)&&pc(u)===4)local.push([u,1<<h]);if(local.length!==seed.length)throw Error("seed");
+let q0=new Int32Array(N);for(let i=0;i<local.length;i++)for(let j=0;j<local.length;j++){let [a,h]=local[i],[b,k]=local[j];q0[index(a|(b<<9),h|(k<<9))]=seed[i]*seed[j]}
+function dot(x,y){let z=0n,acc=0,c=0;let bound=max(x)*max(y),chunk=Math.max(1,Math.min(32,Math.floor((2**52-1)/Math.max(1,bound))));if(bound>=2**52)throw Error("dot");for(let i=0;i<N;i++){acc+=x[i]*y[i];if(++c===chunk){if(!Number.isSafeInteger(acc))throw Error("chunk");z+=BigInt(acc);acc=0;c=0}}if(!Number.isSafeInteger(acc))throw Error("tail chunk");return z+BigInt(acc)}
+let Q=[q0],G=[],H=[],steps=[],stats=[];function round(a,b){let n=a<0n?-a:a,q=n/b,r=n%b;let v=q+(2n*r>=b?1n:0n);return a<0n?-v:v}
+for(let k=0;k<=upto;k++){let z=mv(Q[k],k===0),h=z.y,g=[],e=[];stats.push({k,links:z.links,exch:z.exch,diagSum:z.diagSum,maxH:z.maxH,nz:z.nz});for(let j=0;j<=k;j++){g.push(dot(Q[k],Q[j]).toString());e.push(dot(h,Q[j]).toString())}if(JSON.stringify(g)!==JSON.stringify(old.G[k])||JSON.stringify(e)!==JSON.stringify(old.H[k]))throw Error("contraction "+k);G.push(g);H.push(e);if(k===upto)break;
+let alpha=e.map((x,j)=>round(10000n*BigInt(x),BigInt(G[j][j]))),af=alpha.map(Number),guard=10000*z.maxH+af.reduce((s,v,j)=>s+Math.abs(v)*max(Q[j]),0),M=0;if(guard>=2**52)throw Error("guard");for(let i=0;i<N;i++){let v=10000*h[i];for(let j=0;j<=k;j++)v-=af[j]*Q[j][i];if(!Number.isSafeInteger(v))throw Error("residual");h[i]=v;M=Math.max(M,Math.abs(v))}
+let div=Math.max(1,Math.ceil(M/1e6));for(let i=0;i<N;i++){let v=h[i],m=Math.abs(v),q=Math.floor(m/div),r=m-q*div;h[i]=(v<0?-1:1)*(q+(2*r>=div?1:0))}
+let row={k,maxH:z.maxH,alpha:alpha.map(String),maxResidual:M,div,maxQ:max(h),guard,nz:z.nz};if(JSON.stringify(row)!==JSON.stringify(old.steps[k]))throw Error("step "+k);steps.push(row);Q.push(Int32Array.from(h));if(typeof notify==="function")notify({stage:k,matched:true,links:z.links,exchange:z.exch})}
+return{N,edge,G,H,steps,stats}}
+
+function finalAudit(raw,res){
+const S=10n**12n,fl=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),ce=(a,b)=>-fl(-a,b),tri=(M,i,j)=>BigInt(M[Math.max(i,j)][Math.min(i,j)]),oldNum=-144566174499742810736160986384780473224n,oldDen=5n*2497375462324199208542125296460572780n,ED=-11862720000000n,spin=-11576673600000n;
+let rows=[];for(let r of res){let q=r.q.map(BigInt),N=0n,H=0n;for(let i=0;i<q.length;i++)for(let j=0;j<q.length;j++){N+=q[i]*q[j]*tri(raw.G,i,j);H+=q[i]*q[j]*tri(raw.H,i,j)}if(String(N)!==r.N||String(H)!==r.E||N<=0n)throw Error("ray");let den=5n*N,interval=(a,b)=>[String(fl(a,b)),String(ce(a,b))],U12=interval(H*S,den),gain12=interval((oldNum*den-H*oldDen)*S,oldDen*den),EDdeficit12=interval(H*S-ED*den,den),spinMargin12=interval(spin*den-H*S,den);for(let [k,v]of Object.entries({U12,gain12,EDdeficit12,spinMargin12}))if(JSON.stringify(v)!==JSON.stringify(r[k]))throw Error(k);rows.push({n:r.n,N:String(N),E:String(H),U12,gain12,EDdeficit12,spinMargin12})}
+let n=14,G=Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>tri(raw.G,i,j))),prev=1n,piv=[];for(let k=0;k<n;k++){let p=G[k][k];if(p<=0n)throw Error("Gram rank");piv.push(String(p));for(let i=k+1;i<n;i++)for(let j=k+1;j<n;j++){let v=G[i][j]*p-G[i][k]*G[k][j];if(v%prev)throw Error("Bareiss");G[i][j]=v/prev}prev=p}
+return{rows,Gpivots:piv}}
+
+
+const fs=require('fs'),read=x=>JSON.parse(fs.readFileSync(x)),raw=independent(read(process.argv[2]),read(process.argv[3]),13);console.log(JSON.stringify({raw,ray:finalAudit(raw,read(process.argv[4]))},null,2));
