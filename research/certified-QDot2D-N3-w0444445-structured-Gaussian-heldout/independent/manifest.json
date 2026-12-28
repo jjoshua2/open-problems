@@ -1,0 +1,44 @@
+{
+  "author": "d9045688b94ead8c4b7319b280897126abf65bac",
+  "note": "318c07e75b9ea9845d954048fe39b99b62b9d7f2",
+  "prereg": "cfe6dab4d535a0d8f23dfadec402d996cc49a340",
+  "donor": "f14438077332baa3d487815e78fd5dd552bd204c",
+  "donorPeer": "0d9d74f6b70d97086198f727b0876f839aa4170e",
+  "priorInput": "d10b4ae0678dbe336af96994b3dbb7feae21677c",
+  "priorPeer": "025a4fc8ae8b6884bf0596fbbeac9a08431c88ac",
+  "source": "26458c49d65b292ee3d36161c95946705406d585",
+  "priorUpper": "563ba577a5eed098241969a8f0e46f0bf4b9aa33",
+  "proposalCode": "bf5629c4517e462df75ac969383d51024841588a",
+  "proposalReceipts": [
+    "b05f7dd0d2551e4b9c05245f56d39460379a29ca",
+    "766ba7a6e1a915b86ca98bb273b86609ae7eccb2"
+  ],
+  "exactCode": "035c5ff75d5cf0d669d9fe27a38b060db15e20b1",
+  "exactRows": [
+    [
+      "base",
+      "710cac50ae6f0e865e1adea182e5e7656ad249f2"
+    ],
+    [
+      "structured60",
+      "016e9395a5bc9deceffdea02d4b173f6b27bc06b"
+    ],
+    [
+      "generic60",
+      "7da650861af63ec1d7424c863be659c034f3adeb"
+    ],
+    [
+      "structured84",
+      "d583f8b0492deaf8f072cb1a933612d671c0da10"
+    ],
+    [
+      "generic84",
+      "0c2100104f1ce337e8a5d1b22e9bb8c744f974a6"
+    ]
+  ],
+  "comparison": "d6331fd376da8b51139d11111cd3d63334343c20",
+  "poolAudit": "8da0f7a37ece414fbd7e2642510be0461fda631f",
+  "independent.js": "7611592e6ec26fb3b1fdd566b9e773af33ddd0a6",
+  "independentRows.json": "7b2c447073d2182e0f8bb342aa0879f10e2a957c",
+  "INDEPENDENT.md": "62330cc9d1b36c4d37cf2bffe1aa4a5dd0c225b1"
+}
