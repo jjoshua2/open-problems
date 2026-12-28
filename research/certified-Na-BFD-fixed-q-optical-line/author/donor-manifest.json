@@ -1,0 +1,12 @@
+{
+  "files": {
+    "source.json": "8fd7d8ed9e6e1aa90f0d4ba6069bd3ccb36b79b0",
+    "bfd_pp.dat": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+    "prior.csv": "aad5ac3f6bad77be206a89c324b5f5cf2e9de701",
+    "inputs.json": "84dbdd4403a110d05c5399e9d10cb7a61efbf05a",
+    "rows.json": "95466e9e9af5bdc519ea6da718ada82471be76dd",
+    "verify.js": "c6639129b74b4863ad6cf02fb4893195e8a20079",
+    "README.md": "a403344f775c46f60a2c616a1d1597be4eb75744"
+  },
+  "scope": "author, independent audit pending"
+}

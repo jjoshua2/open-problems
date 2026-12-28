@@ -1,0 +1,39 @@
+{
+  "receipts": [
+    {
+      "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+      "ref": "main",
+      "sha": "7d228a359b9da4c47ce4ee1db4dd05092d81f21b",
+      "equal": true
+    },
+    {
+      "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "7d228a359b9da4c47ce4ee1db4dd05092d81f21b",
+      "equal": true
+    },
+    {
+      "repo": "pyscf/pyscf",
+      "ref": "v2.3.0",
+      "sha": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+      "equal": true
+    },
+    {
+      "repo": "pyscf/pyscf",
+      "ref": "v2.11.0",
+      "sha": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+      "equal": true
+    }
+  ],
+  "prior": "63f4b3c2039353b4a8ccc3a52e56999cb66b86e3",
+  "donor": {
+    "source.json": "8fd7d8ed9e6e1aa90f0d4ba6069bd3ccb36b79b0",
+    "bfd_pp.dat": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+    "prior.csv": "aad5ac3f6bad77be206a89c324b5f5cf2e9de701",
+    "inputs.json": "84dbdd4403a110d05c5399e9d10cb7a61efbf05a",
+    "rows.json": "95466e9e9af5bdc519ea6da718ada82471be76dd",
+    "verify.js": "c6639129b74b4863ad6cf02fb4893195e8a20079",
+    "README.md": "a403344f775c46f60a2c616a1d1597be4eb75744"
+  },
+  "rawInputEqual": true
+}

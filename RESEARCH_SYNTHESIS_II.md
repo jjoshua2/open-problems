@@ -749,3 +749,11 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Optical line from certified radial fidelity plus real unbounded tails
 
 [Li BFD independent PASS](research/certified-Li-BFD-radial-optical-line/independent/README.md): exact lower-only angular refinement narrows p energy interval >63×, enabling tight positive excitation oscillator strength via unchanged q, clipped exact dipole Cauchy and radial ODE exponential comparison for unbounded tails. Pure tangent fails at origin; bounded hybrid explicitly posthoc; wider cutoff controls lose. No TRK assumption, transfer to new atoms requires new tail check.
+
+## Radial optical transfer with unchanged variational states
+
+[Na BFD independent PASS](research/certified-Na-BFD-fixed-q-optical-line/independent/README.md): Li hybrid angular floor transfers and sharpens p fidelity without new wavefunctions, making all three fixed full-tail dipole cutoffs pass, while inherited poles all miss. Tail exponents must be derived per system and not blindly copied. Both Li and Na now have precise physical oscillator-strength intervals for scalar ECP, not experiment or TRK.
+
+## Free-resolvent weighting transfers a response rescue to actual moderate-density continuum
+
+[SC14 independent PASS](research/certified-SC14-finite-heldout-free-resolvent-response/independent/README.md): fixed one-shot weighting by free kinetic denominators strengthens .3 and rescues selected .4 channels; .4 axis charge and .5/.6 controls fail. A parameter-free structure-informed trial, not replacing exact physical operator or verifier, no general superiority claim.

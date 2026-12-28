@@ -1,0 +1,24 @@
+{
+  "author": "5a79e74971a80d4f5b24a310fd0c2b14995db0e8",
+  "files": {
+    "README.md": "aa7716aa2ced04a09084002c514a739021746f0f",
+    "peer.js": "13382499f36a81e93a93fb7586dc4f0dc803bca9",
+    "radial.json": "310f3521d3619b768b391b89de754ae9a3a6f0a9",
+    "observable.json": "806a28707e57b76cac44046b9e95b9b5e9720f59",
+    "sources.json": "bcc6392422f50de68343b80e9b10c7d3ada9d0dd"
+  },
+  "anchors": {
+    "files": {
+      "source.json": "7d228a359b9da4c47ce4ee1db4dd05092d81f21b",
+      "bfd_pp.dat": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+      "prior-inputs.json": "4a1e22edcfccd10c93e54e7f7931cb1c2fbd0850",
+      "prior-rows.json": "d48c2de51b8b9fe68f8af343b270f4b392ab37c7",
+      "prior-peer.json": "e583cc882cf77f9260faa22f4a44e9801e655f63",
+      "donor-manifest.json": "ceaff6c123c9557ade967c717b0139ef48eb263a",
+      "rows.json": "885e798b7b5d484ed4f5e3d48cd79c33063487e4",
+      "verify.js": "b33445ba64e8a26532239c0216a6506e3498eace",
+      "README.md": "a853a3a8d0626d0eb05916ec5027b0a296e6792e"
+    },
+    "scope": "author, independent audit pending"
+  }
+}
