@@ -577,3 +577,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Exact response contrast quantifies finite magnetic-to-bond channel redistribution
 
 [Independent FULL PASS](research/certified-J1J2-P16-order-channel-response/independent/README.md): transfer exact residual and observable spectral weight method from TFI to SU2 frustrated spin. Between Heisenberg and j=.5, staggered susceptibility drops >2.5× while directional bond susceptibility rises >4.8×, exact first transition selection rules reinforce static moments. This is finite-system response, not a phase boundary. Initial weak B1 vector precision fails, fixed refinement improves reliably; preserve both.
+
+## Hidden graph automorphisms reveal exact degeneracy beyond ordinary lattice symmetry
+
+[Independent FULL PASS](research/certified-tV-P16-N5-V1-hidden-Q4/independent/README.md): 4×4 torus graph C4□C4 is the four-dimensional hypercube, allowing bit swaps beyond spatial D4. Combine exact exterior-power symmetry matrix elements and residual-based eigenvector angle with complete spectral rank counts to prove cross-star equality instead of rounded coincidence. Ordinary D4 overlap zero; modular common factors not proof. Two eightfold V1 excitations, original separation gate genuinely fails. Reusable idea: identify graph automorphisms, test actual nonzero inter-sector coupling, then prove equality via residual isolation; do not assume all levels mix or transfer without heldout check.

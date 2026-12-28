@@ -1,0 +1,1 @@
+After exact split cluster pass, bounded diagnostic: compute modular characteristic gcd of full k1/k6 integer Hscaled over 3 primes. If shared low-degree exact factor reconstruct and independently prove exact divisibility or common invariant subspace, otherwise no cross-star equality. Modular agreement alone not exact proof.
