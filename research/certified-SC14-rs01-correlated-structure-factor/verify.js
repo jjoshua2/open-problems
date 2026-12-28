@@ -1,0 +1,21 @@
+function direct(data,Q){
+const oldN=data.orb.length,orb=[],lookup=new Map(),norm=x=>x.reduce((a,b)=>a+b*b,0),key=(s,k)=>s+":"+k.join(",");
+function addOrb(s,k){let k0=key(s,k);if(!lookup.has(k0)){lookup.set(k0,orb.length);orb.push({s,k})}return lookup.get(k0)}
+for(let s=0;s<2;s++)for(let k of data.orb)addOrb(s,k);for(let s=0;s<2;s++)for(let k of data.orb)for(let d of [-1,1])addOrb(s,k.map((v,j)=>v+d*Q[j]));let bits=orb.map((_,i)=>1n<<BigInt(i)),plus=orb.map(v=>lookup.get(key(v.s,v.k.map((a,j)=>a+Q[j])))),minus=orb.map(v=>lookup.get(key(v.s,v.k.map((a,j)=>a-Q[j]))));
+function ids(x){let v=[];while(x){let b=x&-x;v.push(b.toString(2).length-1);x^=b}return v}
+function apply(src,dest,dir){let count=0;for(let [mask,coeff]of src){let a=ids(mask);for(let i=0;i<a.length;i++){let j=a[i],k=dir[j];if(k===undefined)throw Error("orb extension");if(mask&bits[k])continue;let pos=0;for(let t=0;t<a.length;t++)if(t!==i&&a[t]<k)pos++;let phase=(i+pos)&1?-1n:1n,spin=orb[j].s?-1n:1n,child=mask^bits[j]^bits[k],v=dest.get(child)||[0n,0n];v[0]+=coeff[0]*phase;v[1]+=coeff[1]*phase*spin;dest.set(child,v);count++}}return count}
+let src=new Map,N=0n;for(let i=0;i<data.states.length;i++){let mask=BigInt(data.states[i]),q=BigInt(data.q[i]);if(src.has(mask))throw Error("duplicates");let a=ids(mask),up=a.filter(j=>orb[j].s===0).length,p=[0,0,0];for(let k of a)for(let j=0;j<3;j++)p[j]+=orb[k].k[j];if(a.length!==14||up!==7||p.some(x=>x))throw Error("sector");src.set(mask,[q,q]);N+=q*q}if(String(N)!==data.N)throw Error("norm");
+function moments(src){let nc=0n,ns=0n,nd=0n,nn=[0,0,0];for(let [_,v]of src){nc+=v[0]*v[0];ns+=v[1]*v[1];let d=v[1]-v[0];nd+=d*d;if(v[0])nn[0]++;if(v[1])nn[1]++;if(d)nn[2]++}return{nc,ns,nd,nn}}
+let first=new Map,l1=apply(src,first,plus),m1=moments(first),second=new Map,l2=apply(first,second,minus),m2=moments(second),dot=[0n,0n];for(let [k,v]of src){let w=second.get(k)||[0n,0n];dot[0]+=v[0]*w[0];dot[1]+=v[1]*w[1]}if(dot[0]!==m1.nc||dot[1]!==m1.ns)throw Error("adjoint");
+let hfmask=BigInt(data.states[0]),h=new Map([[hfmask,[1n,1n]]]),hf1=new Map(),hf2=new Map();apply(h,hf1,plus);apply(hf1,hf2,minus);let hm=moments(hf1),hm2=moments(hf2);if(hm.nc!==10n||hm.ns!==10n)throw Error("free");
+return JSON.parse(JSON.stringify({Q,orb:orb.length,N,l1,l2,size1:first.size,size2:second.size,m1,m2,dot,hf:{m1:hm,m2:hm2},mom:[{label:"charge",muNum:m1.nc,secondNum:m2.nc},{label:"spin",muNum:m1.ns,secondNum:m2.ns},{label:"spin-charge",muNum:m1.ns-m1.nc,secondNum:m2.nd}]},(k,v)=>typeof v==="bigint"?String(v):v))
+}function structure(rows){
+const S=10n**30n,fl=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),ce=(a,b)=>-fl(-a,b),max=(a,b)=>a>b?a:b,min=(a,b)=>a<b?a:b,abs=a=>a>=0n?a:-a,root=n=>{if(n<2n)return n;let x=1n<<BigInt(Math.ceil(n.toString(2).length/2));while(true){let y=(x+n/x)/2n;if(y>=x)return x;x=y}},su=(n,d)=>{let x=root(n*S*S/d);return x+(x*x*d===n*S*S?0n:1n)},sl=(n,d)=>root(n*S*S/d);
+const U=1496620532959661n,L=1496530000000000n,B=1615000000000000n,eNum=U-L,eDen=B-L,eps=ce(eNum*S,eDen),sqrtE=su(eNum,eDen),sqrtP=sl(eDen-eNum,eDen),free=fl(5n*S,7n);let out=[];
+for(let [i,r]of rows.entries()){let N=BigInt(r.N),m=[];for(let x of r.mom){let a=BigInt(x.muNum),b=BigInt(x.secondNum),den=14n*N,v=b*N-a*a;if(v<0n)throw Error("negative var");let muL=fl(a*S,den),muU=ce(a*S,den),sig=su(v,den*den),cross=ce(2n*sqrtE*sig,S),lo0=x.label==="spin-charge"?-14n*S:0n,hi0=14n*S,lo=max(lo0,muL-cross-ce(eps*(muU-lo0),S)),hi=min(hi0,muU+cross+ce(eps*(hi0-muL),S)),tr=ce((hi0-lo0)*sqrtE,S),cl=max(lo0,muL-tr),ch=min(hi0,muU+tr);let oriented=null;
+if(x.label!=="spin-charge"){let w=fl(sqrtP*muL,S)-ce(sqrtE*sig,S);oriented=w>0n?fl(w*w,muU):0n;lo=max(lo,oriented)}
+m.push({label:x.label,muL,muU,varNum:v,varDen:den*den,sig,lo,hi,cl,ch,oriented,widthRatio:fl((ch-cl)*S,hi-lo),chargeSuppression:x.label==="charge"?free-hi:null,spinExcess:x.label==="spin"?lo-free:null,strictDiff:x.label==="spin-charge"?lo:null})}
+out.push({Q:r.Q,m})}
+return JSON.parse(JSON.stringify({U,L,B,eps,sqrtE,sqrtP,out},(k,v)=>typeof v==="bigint"?String(v):v))
+}
+const fs=require('fs'),data=JSON.parse(fs.readFileSync(process.argv[2]));let directRows=[direct(data,[1,0,0]),direct(data,[1,1,0])];console.log(JSON.stringify({directRows,bounds:structure(directRows)},null,2));

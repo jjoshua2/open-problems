@@ -1,0 +1,19 @@
+{
+  "author": "43ac2be4eab0e753f526cd048183279571155b21",
+  "prereg": "69a1462a05b33c2fe51499d9d8467ca252f0e477",
+  "q": "27efdae4d1bbbbab5bc2790aca142515beba1bae",
+  "priorQ": "8cde473e45dd71fad2eccb19f2e93263416125d5",
+  "source": "b0954f254e7a557ed473c7134f29aceeba9357fe",
+  "priorPole": "0da41b33c2c9b984522201f41fc525ddf9b68449",
+  "priorCharge": "c667c7830e50309d96cfef82b75e395fefb8de36",
+  "priorWeighted": "8bc622b3e464015ad588ba7d1416951498cafde0",
+  "activeL": "ff7ff8bf38d61c1f438acb3c682b3b90735afb73",
+  "activeU": "03031a1ac31c7e19f8185ebb2b06b2fb9a68831c",
+  "verify.js": "b71455ace752f2451df6f6ec31ab300b2d6e176f",
+  "directRows.json": "3aaf22b2d588257f337494f2947a321938acbc75",
+  "bounds.json": "e20536d8dffaa35ad198f99a082d37112d5c4b4c",
+  "README.md": "743083ca4102906b75a282c4b815984cc3fd8354",
+  "independent.js": "251f6b38216ead9b8cf0e1389fda2f9ee829edf2",
+  "independentRows.json": "d9b14a56cc1d8ab96f82afeb977a6a3f4c9295d5",
+  "INDEPENDENT.md": "b849f7351875ac2b8d06ed89e14fb675ea2c9e87"
+}
