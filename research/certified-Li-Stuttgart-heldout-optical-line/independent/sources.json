@@ -1,0 +1,25 @@
+{
+  "receipts": [
+    {
+      "ref": "main",
+      "sha": "5cf656d750cd9a15574b03819ff93eb8bde47c17",
+      "equal": true
+    },
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "5cf656d750cd9a15574b03819ff93eb8bde47c17",
+      "equal": true
+    },
+    {
+      "ref": "v2.3.0",
+      "sha": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+      "equal": true
+    },
+    {
+      "ref": "v2.11.0",
+      "sha": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+      "equal": true
+    }
+  ],
+  "sec": "Li nelec 2\nLi ul\n2 1.000000000 0.000000000\nLi S\n2 1.276000000 5.786000000\nLi P\n2 1.607000000 -1.065000000"
+}

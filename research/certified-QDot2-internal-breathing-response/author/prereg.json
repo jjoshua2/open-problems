@@ -1,0 +1,23 @@
+{
+  "actual": [
+    "0.01",
+    "0.1",
+    "0.28",
+    "0.5",
+    "1"
+  ],
+  "operator": "internal size M=r12^2, centered true ground response, dimensionless x², m0 S0 COM0",
+  "groundQ": "6b8711c92734400fbbb12927d627c1cd99bb1426",
+  "groundPeer": "b7e6f6d31224159f73d8898c4f3bdcccbd4b7c54",
+  "groundInputs": "3e3fb5b75e1cb9d0626ca9d5c85a43d6799a716d",
+  "secondPeer": "036a9e39b0b243e4de0d495edadd263115c5ca1d",
+  "secondSummary": "1297ce736951df33ddf0711ebb7de12cce111d91",
+  "weakPeer": "0b53cd3a2eac200eb1e32bfa76371dcf4ba1f4a0",
+  "quadrupoleAuthor": "934a31fa100714c3136865d4afc0f7e8a39e9447",
+  "primary": "P_breath>4 free at least3/5",
+  "comparison": "P_breath upper < independently audited P_quadrupole lower at least3/5 (pending peer)",
+  "precision": "ratio lower/upper>=.5 at least3/5",
+  "matched": "single cusp a=.25, generic virial fsum upper, raw L2 centered overlap vs form-oriented error",
+  "method": "fixed φ=(x²−mean_q)q, true ground projection handled by φ orthogonal to q and bounded μ true interval; exact form Cauchy denominator; cutoff fsum4<radius²>; no new q optimisation",
+  "scope": "finite internal size response, no direct optical or thermodynamic phase, no first radial line weight or energy update, no cap"
+}

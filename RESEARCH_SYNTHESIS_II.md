@@ -797,3 +797,11 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Fermionic signed mode entropy separates number and configurational response
 
 [tV P16 independent PASS](research/certified-tV-P16-spatial-mode-entropy/independent/README.md): exact signed spatial cut Gram, directed entropy eigenvalues and fidelity bound show opposite configurational trends on strip/checkerboard with changing density interaction. Signless cut control gives spurious entropy, a reusable verifier guard. No thermodynamic monotonicity or phase claim.
+
+## Fixed angular hybrid and tail transfer across smooth and singular ECP
+
+[Li Stuttgart independent heldout PASS](research/certified-Li-Stuttgart-heldout-optical-line/independent/README.md): same radial q exact upper, inherited sharp origin retained and fixed angular hybrid narrows p bracket >67×, physical positive oscillator-strength width passes two of three cutoffs. Donor exponents valid here but not Na BFD, requiring actual tail guards; original width nonwins preserved.
+
+## Centered unbounded radial response enables actual shape-versus-breathing comparison
+
+[QDot independent PASS](research/certified-QDot2-internal-breathing-response/independent/README.md): true ground centered full form, cutoff fsum, and prior m0 coercivity extend quadrupole method to breathing without refit. Five strictly separated finite response pairs, all both exceed free4, weak precision nonwins. Relative vs total COM normalization explicit, no continuous monotonicity.
