@@ -1866,3 +1866,11 @@ Uniform exchange-odd all degree≤2 polynomials on 74 heldout-selected structure
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | QDot2D/harmonic_3_O_2_1_w0.444445 | 3.244759102854653 effective Ha | 3.244759102854653 | Exact angular-balanced 930-dim full-continuum finite-space Ritz |
+
+## Actual HH O32 U=.025 g=.524404 displaced phonon pair strict heldout (December 28)
+
+Actual t1 ω.5 g literal .524404424085, same frozen full/local B/A and unchanged previously verified rank2 projected quadratic pair construction, no SCF/A or CI refit. Independent two separate rational projector inverses, identical donor pins and fixed Q normalization, Weyl sign and all93 signed hopping contractions, three exact signed Rayleighs, all five prior nested q from seven exact matrix chunks and same-rank electronic control reproduced. Full U−59.146556469914 t, strict gain≥.074939350613 over prior strongest65 U−59.071617119300, .02 material PASS. Own frozen SCF U−59.046262492114, gain≥.100293977799; full diagonal Q−59.129010668924, directional Q advantage≥.017545800989, local pair−59.026676248541 (own local step .108790680531 exceeds own full step but full endpoint better), same-rank electronic−59.050599863925. Printed DMRG−60.096 deficit .949443530086 >.02 stretch nonwin, no σ. No actual ground-state squeezing or full Hψ residual norm, no new lower/phase/official record. [Independent FULL PASS](research/certified-HH-O32-U0025-g0524404-displaced-pair-heldout/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.524404 | −59.146556469914/32 t/site | −59.146556469914 | Exact conditional displaced quadratic phonon pair rank2 heldout |
