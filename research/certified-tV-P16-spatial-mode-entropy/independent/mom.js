@@ -1,0 +1,7 @@
+function moments(q,W,v,B){let z=q.map(x=>x.map(BigInt)),ix=new Map(W.map((w,i)=>[w,i])),h=W.map(()=>[0n,0n]),edges=[];for(let i=0;i<16;i++)for(let j=i+1;j<16;j++){let dx=Math.abs((i&3)-(j&3)),dy=Math.abs((i>>2)-(j>>2));if((dx===0&&(dy===1||dy===3))||(dy===0&&(dx===1||dx===3)))edges.push([i,j])}
+const pop=w=>{let n=0;while(w){w&=w-1;n++}return n},action=(w,i,cre)=>{if(Boolean(w>>i&1)===cre)return null;return[w^(1<<i),pop(w&((1<<i)-1))%2?-1n:1n]};
+let links=0;for(let [i,w]of W.entries()){let n=edges.filter(([a,b])=>(w>>a&1)&&(w>>b&1)).length,co=BigInt(Math.round(v*160)*n);for(let j=0;j<2;j++)h[i][j]+=z[i][j]*co;for(let [a,b]of edges)for(let [from,to]of [[a,b],[b,a]]){let s=action(w,from,false);if(!s)continue;let t=action(s[0],to,true);if(!t)continue;let j=ix.get(t[0]);for(let k=0;k<2;k++)h[j][k]-=160n*s[1]*t[1]*z[i][k];links++}}
+let Z=0n,H=0n,H2=0n,im=0n;for(let i=0;i<W.length;i++){Z+=z[i][0]**2n+z[i][1]**2n;H+=z[i][0]*h[i][0]+z[i][1]*h[i][1];im+=z[i][0]*h[i][1]-z[i][1]*h[i][0];H2+=h[i][0]**2n+h[i][1]**2n}if(im||edges.length!==32||links!==64064)throw Error("moment");
+let [a,b]=B.split("/").map(BigInt),d=Z*H2-H*H,den=a*160n*Z-b*H,num=d*b*b*10n**30n;if(den<=0n||d<0n)throw Error("guard");let lo=0n,hi=10n**15n;while(hi-lo>1n){let m=(lo+hi)>>1n;if(m*m*den*den>=num)hi=m;else lo=m}if(d===0n)hi=0n;
+return{m:{Z:String(Z),H:String(H),H2:String(H2),links},err:String(hi),gapNumerator:String(den),varianceNumerator:String(d)}}
+return moments;

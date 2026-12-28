@@ -1,0 +1,6 @@
+function gramPeer(q,W,mask,proper){
+const pop=w=>{let n=0;while(w){w&=w-1;n++}return n},A=[],B=[];for(let w=0;w<65536;w++){if((w&mask)===w&&pop(w)<=5)A.push(w);if((w&(~mask&65535))===w&&pop(w)<=5)B.push(w)}let wa=Array.from({length:6},(_,n)=>A.filter(w=>pop(w)===n)),wb=Array.from({length:6},(_,n)=>B.filter(w=>pop(w)===5-n)),ix=new Map(W.map((w,i)=>[w,i]));let Z=0n,sgNeg=0;
+function amplitude(a,b){let orig=a|b,list=[];for(let w of [a,b])for(let j=0;j<16;j++)if(w>>j&1)list.push(j);let parity=0;for(let i=0;i<list.length;i++)for(let j=i+1;j<list.length;j++)if(list[i]>list[j])parity^=1;if(parity)sgNeg++;let [re,im]=q[ix.get(orig)].map(BigInt);if(im)throw Error("complex");Z+=re*re;return proper&&parity?-re:re}
+let rows=wa.map((as,n)=>{let bs=wb[n],C=as.map(a=>bs.map(b=>amplitude(a,b))),na=as.length,nb=bs.length;let G=Array.from({length:Math.min(na,nb)},(_,i)=>Array.from({length:Math.min(na,nb)},(_,j)=>{let s=0n;for(let k=0;k<Math.max(na,nb);k++)s+=na<=nb?C[i][k]*C[j][k]:C[k][i]*C[k][j];return s}));let trace=G.reduce((s,r,i)=>s+r[i],0n),pur=G.flat().reduce((s,v)=>s+v*v,0n);return {n,na,nb,G:G.map(r=>r.map(String)),trace:String(trace),pur:String(pur)}});return{mask,sign:proper,Z:String(Z),sgNeg,rows}
+}
+return gramPeer;

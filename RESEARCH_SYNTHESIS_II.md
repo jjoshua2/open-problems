@@ -789,3 +789,11 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Same-boundary full oscillator pair-charge extension proves finite anti-binding at P6
 
 [Independent P6 PASS](research/certified-Holstein-P6-spinless-pair-charge-antibinding/independent/README.md): use inherited full N2/N3 together with auxiliary N1 and exact PH to extend single-charge proof. Strict negative B, material .05 threshold unresolved, lower cutoff already sign-pass. Opposes AP4 weak positive and spinful P4 strong positive in different Hamiltonians, not thermodynamic conclusion. Corrected diagonal replay separately documented as implementation error, not model failure.
+
+## Exact low-energy state constraint beyond raw sampler precision
+
+[SC14 rs2 independent PASS](research/certified-SC14-rs2-conditional-energy-variance-depletion/independent/README.md): signed continuum HF column and variance inequalities establish necessary depletion for arbitrary states meeting true mean and physical energy variance thresholds, plus opposite-spin bounds conditional on overlap. Distinguish estimator uncertainty from variance across local energy samples and from exact threshold; no claimant judged without state evidence. Matched generic and low-cut controls preserved.
+
+## Fermionic signed mode entropy separates number and configurational response
+
+[tV P16 independent PASS](research/certified-tV-P16-spatial-mode-entropy/independent/README.md): exact signed spatial cut Gram, directed entropy eigenvalues and fidelity bound show opposite configurational trends on strip/checkerboard with changing density interaction. Signless cut control gives spurious entropy, a reusable verifier guard. No thermodynamic monotonicity or phase claim.

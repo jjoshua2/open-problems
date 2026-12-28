@@ -1,0 +1,14 @@
+{
+  "pre": "0551f700a5b87edd4d62a6233965878e6cd05431",
+  "note": "6b2eb851a28a1956a2930a99c558013104b78be0",
+  "code": "5796863d034c32543d1478c38df9807f075dcf14",
+  "diag": "745126eafcb0033a769a76005c8ae574cc1bacf5",
+  "rows": "d0568dea483463d230fe663c7abec42b4be37c8f",
+  "source": "52b1cd27e4ae0f99410365b7831873328eb585d9",
+  "prior": {
+    "lower": "81e6c38db5196398523854724d9fe21c54e36900",
+    "upper": "f7971f8007a25b84291d347521cb940baf66bdca",
+    "energyPeer": "de56d1d6e973b218de6af49d102ee3de8588e4e8",
+    "constantsPeer": "b1a3f267a7431730f5c70f1e14618c6fce0183b4"
+  }
+}

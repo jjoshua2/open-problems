@@ -1,0 +1,19 @@
+{
+  "author": "9ee73910bfc0de57e4435bfec9651370d9ce9af8",
+  "note": "524fdbe9dbfa0fb7729de9416d2eb3f2c7a8ff17",
+  "fourier": "31b8d3a0012da08d974170e116f82684b9d7ea87",
+  "mom": "b16e455ed58f978c0788a7501c765aaf1558819e",
+  "gram": "1ed0a1aacdc4398336228f1217f19600b7e6d9c8",
+  "entropy": "1d1b4a833e930a3211118173651cfeda68efc9b0",
+  "src": "1d0b24574d816108b64c84c4029d530ccc391372",
+  "momentRows": "40f11457ca540e6c4af0e00cc9cfcfa36de9fe69",
+  "rows": {
+    "1_strip": "f97d6dca60ece15eb4a9658d779b83ace28613e6",
+    "1_checker": "08e680f945a9997f01bce62d39a508b512e649db",
+    "10_strip": "3fc3556dd5f3f0d828d56653f9a383f22d917a9e",
+    "10_checker": "aa10d3646c571cf6b82fc7c1795c73d5724d2fad",
+    "0.1_strip": "c3de57a6d36d2e0679dd6fd74468a34f90b546b1",
+    "0.1_checker": "a6975ce05b5c729ff06c4af7f6b0e67d50b01d5a"
+  },
+  "summary": "1bad0164d6ce0a38fedb03cddda5c77680118b11"
+}
