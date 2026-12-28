@@ -1,0 +1,241 @@
+{
+  "model": "Hubbard",
+  "lattice": "square",
+  "n_sites": 64,
+  "boundary": "P",
+  "params": {
+    "Nf": 32,
+    "U": -8
+  },
+  "instance_id": "Hubbard/square_64_P_32_-8",
+  "rows": [
+    {
+      "energy": -289.657,
+      "sigma": 0.006,
+      "energy_variance": null,
+      "dof": 64,
+      "einf": -128,
+      "v_score": null,
+      "method": "AFQMC",
+      "ansatz": null,
+      "method_detail": "extrapolated: Δτ → 0",
+      "method_as_published": "AFQMC (Metropolis, Trotter error extrapolated), numerically exact",
+      "family": "AFQMC / GFMC",
+      "bound_type": "exact",
+      "bound_type_reason": "exact diagonalization|ex",
+      "reference": "[paper](https://doi.org/10.1126/science.adg9774) (Wu et al., Science 386, 296 (2024), arXiv:2302.04919, Supplementary Sec. S3 E 2: AFQMC computed for VarBench by Yiqi Yang, uploaded 2022-04-21; method: Shi, Chiesa & Zhang, Phys. Rev. A 92, 033603 (2015)) [code](https://github.com/varbench/methods/blob/main/scripts/Hubbard/square_64_P_32_-8/AFQMC/)",
+      "source": "varbench@2024-10-22",
+      "provenance": "imported",
+      "compute": {
+        "parameters": null,
+        "gpu_hours": null,
+        "device": null,
+        "n_devices": null,
+        "samples": 800,
+        "wall_clock": null,
+        "cpu_core_hours": null,
+        "bond_dimension": null,
+        "iterations": null,
+        "reported_as": "VarBench methods repository, scripts/Hubbard/square_64_P_32_-8/AFQMC/afqmc_param_*dt.txt (\"* in the file name refers to the imaginary time steps dt used in calculations. The results are used to extrapolate to dt=0\") (AFQMCLAB input, names from afqmc_param_names.txt): dt = 0.01: measureSweep 800, thermalSweep 0, timesliceSize 3600, timesliceBlockSize 60, stabilizeStep 5, twoBodySampleSize 1000, decompType densityCharge, forceType dynamicForce ; dt = 0.02: measureSweep 800, thermalSweep 0, timesliceSize 1849, timesliceBlockSize 43, stabilizeStep 5, twoBodySampleSize 1000, decompType densityCharge, forceType dynamicForce ; dt = 0.04: measureSweep 800, thermalSweep 0, timesliceSize 900, timesliceBlockSize 30, stabilizeStep 5, twoBodySampleSize 1000, decompType densityCharge, forceType dynamicForce. README: \"Please request permission from the original author for the code at https://github.com/hshi/AFQMCLAB\". || arXiv:1504.00925 (PRA 92, 033603) describes only its own cold-atom (dilute attractive Fermi gas) calculations: \"We use supercells of up to 3,000 sites, containing about 120 particles, with projection length in imaginary time of beta > 50 (in units of 1/E_F).\" (...) \"Our second approach is based on the ground-state path integral form of AFQMC, but introduces several advances, including accelerated sampling (...) by a dynamic force bias [27], which enables global moves of fields on a time slice with acceptance ratio of over 90% (...) With this approach, our calculations typically have beta ~ 320 or larger (in units of t^-1), discretized with over 12,800 time-slices.\" (...) \"In both approaches, the computational cost scales as ~ Ns N^2 beta.\" (...) \"Computing was carried out at the Oak Ridge Leadership Computing Facility at the Oak Ridge National Laboratory (...) and at the computational facilities at the College of William and Mary.\"",
+        "source": "VarBench methods repository (github.com/varbench/methods) scripts/Hubbard/square_64_P_32_-8/AFQMC/ parameter files, fetched to fetched/s2_vb_afqmc/; arXiv:1504.00925 Sec. II (own-paper statements, not this row) and Acknowledgments, arXiv:1504.00925 (compute pass 2026-09-16)",
+        "scope": "row",
+        "confidence": "medium",
+        "note": "This row is a VarBench reference calculation (dataset arXiv:2302.04919; code link in the row reference) that cites PRA 92, 033603 as the AFQMC method paper; the PRA paper does not contain this lattice/filling and its beta ~ 320 / 12,800 time-slice / OLCF statements refer to its own cold-atom calculations. Cost-relevant inputs come from the published VarBench AFQMCLAB parameter files: samples = measureSweep (800 Metropolis measurement sweeps at each dt; the energy is the dt -> 0 extrapolation over dt = 0.01, 0.02, 0.04); timesliceSize 3600 at dt = 0.01 (imaginary-time length = dt x timesliceSize). No walker counts beyond these inputs, no core counts, core-hours or wall-clock are stated anywhere."
+      },
+      "corrections": [
+        {
+          "field": "reference",
+          "to": "[paper](https://doi.org/10.1126/science.adg9774) (Wu et al., Science 386, 296 (2024), arXiv:2302.04919, Supplementary Sec. S3 E 2: AFQMC computed for VarBench by Yiqi Yang, uploaded 2022-04-21; method: Shi, Chiesa & Zhang, Phys. Rev. A 92, 033603 (2015)) [code](https://github.com/varbench/methods/blob/main/scripts/Hubbard/square_64_P_32_-8/AFQMC/)",
+          "reported_as": "-289.657 | 0.006 | AFQMC (Metropolis, Trotter error extrapolated), numerically exact (VarBench Hubbard/square_8_PP_32_32_-8.md as uploaded); PRA 92, 033603 prints no lattice energy; Wu et al. Suppl. S3 E 2: 'Sign-problem-free Hubbard model: exact AFQMC with generalized Metropolis algorithm'",
+          "location": "varbench-history git log -p of the file; GitHub varbench/varbench PR #23 comment thread (2024-08-05); arXiv:2302.04919v2 Suppl. Sec. S3 E 1-2 (pp. 19-20)",
+          "version_read": "arXiv:1504.00925v1 (3 Apr 2015, 6 pp.), v2 (10 Aug 2015, 8 pp.) and v3 (19 Mar 2016, 8 pp.) PDFs, pypdf plain + layout (sources/1504.00925v{1,2,3}.va5.*); journal PDF not read; arXiv:2302.04919v1 and v2 text; VarBench git history; PR #23 via the GitHub API",
+          "conversion": "none (total energy stored as uploaded); per site -4.525891, sigma 9.38e-5 per site",
+          "checked_on": "2026-09-29",
+          "reason": "The cited paper did not produce the number and does not contain it: PRA 92, 033603 is the method paper, attached two years after the upload in answer to a request for 'a paper describing the AFQMC method with negative U' (PR #23 thread). The energy is VarBench's own computation, run by co-author Yiqi Yang (Zhang group) with AFQMCLAB and described in the VarBench paper's Suppl. S3 E 1-2. Same history and same fix as the sibling repulsive row Hubbard/square_64_P_32_8 AFQMC -33.642(5), whose reference was changed to the Science paper under the 2026-09-21 ruling (option a, corrections.mjs 'FP4-arxiv-2507-02644#2'); this entry applies that precedent to the eleven rows listed in qmbl-verify DECISIONS.md section 1 as '11 Hubbard (PRA 92, 033603) | the cited paper is a dilute continuum gas study', whose ruling (2026-09-16) was on hold because 'the premise is not established'; the PR #23 exchange (the uploader naming PRA 92 as the method paper) and the VarBench SM's own description of these runs establish it. This is a reference change only, not the rejected baseline/contributed flag. Energy, sigma and bound_type stay: the run is sign-problem-free (N_up = N_dn = 32 in the trial determinant), extrapolated to dt -> 0, so exact (stochastic) with its sigma. Independent check: Particle-hole identity: -289.657(6) + 8 x 32 = -33.657(6) against Qin et al. Table IV, 8 x 8, U = 8, PBC: '-33.68(3)' (0.75 sigma) and VarBench's separate repulsive run -33.642(5) (1.9 sigma; no action); it lies 0.0045 (0.75 sigma) below Gu et al.'s variational -33.65248 on the repulsive instance, as an exact energy should. Quoted as '-4.5258(9)' in arXiv:2507.10705 Table 3 (stored per site -4.525891(94): the '(9)' is the fifth decimal). The HFPS row -289.653376 on this instance is 0.0036 (0.6 sigma) above it.",
+          "source_entry": "VA5-hubbard-heisenberg-tfising-j1j2#53 (qmbl-verify 2026-09-29; skeptic upheld)",
+          "from": "[paper](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.92.033603) [code](https://github.com/varbench/methods/blob/main/scripts/Hubbard/square_64_P_32_-8/AFQMC/)"
+        }
+      ],
+      "verified": {
+        "checked_on": "2026-10-15",
+        "scope": "value",
+        "method": "published PDF Science 386, 296 (2024), sources/journal/science386-296.pdf, sha256 80f8b792, and Supplementary Materials, sources/journal/science386-296-sm.pdf, sha256 4539b5df (node fetch: Cloudflare 403; fetched in the automation browser after the article page loaded); arXiv:2302.04919v2 compared; the number itself from the VarBench dataset v1.1.0 = ref. [63] of the paper (Zenodo 10.5281/zenodo.13377360, the GitHub release of tag v1.1.0, commit 0064b70; the Zenodo API timed out from this host, so the tag in varbench-history was read)",
+        "location": "VarBench v1.1.0, Hubbard/square_64_P_32_-8.md, AFQMC row",
+        "reported_as": "-289.657 | 0.006 (total energy, units of t)",
+        "conversion": "none",
+        "note": "8 x 8, half filling, U = -8. Science SM S3 E 1-2 (journal version, same text as arXiv v2 Suppl. S3 E): 'For sign-problem-free systems, e.g., the repulsive Hubbard model (U > 0) at half-filling or the spin-balanced attractive Hubbard model (U < 0) [135, 147], numerically exact results are given by AFQMC using a generalized Metropolis algorithm with force bias [30, 148]'; 'For all systems computed in this work, we have either extrapolated Delta tau to zero or set it to a fixed value (typically Delta tau = 0.01) and verified that the Trotter error is well within our statistical error.' Hamiltonian (S5) H = -t sum c+c + U sum n_up n_dn, no shift, t = 1, N_up = N_dn. Neither the Science main text nor the SM prints any of these energies (searched both PDFs for the stored digits); the dataset is the printing source. Exact (stochastic) with sigma = AFQMC error bar; peer-reviewed venue. Not a duplicate (HFPS -289.653376 is Chen et al.'s own).",
+        "source_entry": "JA1-hubbard-j1j2-tv-heisenberg#33",
+        "secondary_of": null
+      },
+      "artifacts": {
+        "code": "https://github.com/varbench/methods/blob/main/scripts/Hubbard/square_64_P_32_-8/AFQMC/",
+        "script": "scripts/Hubbard/square_64_P_32_-8/AFQMC/",
+        "read_from": {
+          "quote": "VarBench README.md: \"`Reference`: the literature reference and the code repository to reproduce the result.\" | Reference cell: [paper](https://doi.org/10.1126/science.adg9774) (Wu et al., Science 386, 296 (2024), arXiv:2302.04919, Supplementary Sec. S3 E 2: AFQMC computed for VarBench by Yiqi Yang, uploaded 2022-04-21; method: Shi, Chiesa & Zhang, Phys. Rev. A 92, 033603 (2015)) [code](https://github.com/varbench/methods/blob/main/scripts/Hubbard/square_64_P_32_-8/AFQMC/)",
+          "location": "VarBench table vendor/varbench/Hubbard/square_64_P_32_-8.md, Reference column (VarBench 390a21e); README.md defines the column",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/code-links-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -289.653376,
+      "sigma": null,
+      "energy_variance": 0.001472,
+      "dof": 64,
+      "einf": -128,
+      "v_score": 0.0000036051075558792613,
+      "method": "VMC",
+      "ansatz": "HFPS",
+      "method_detail": "CNN Jastrow; symmetric: sublattice",
+      "method_as_published": "HFPS + sublattice-symmetric CNN Jastrow, VMC",
+      "family": "backflow / Pfaffian",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Chen, Wan, Sengupta, Georges & Roth, Neural network-augmented Pfaffian wave-functions for scalable simulations of interacting fermions, Proc. Natl. Acad. Sci. U.S.A. 123, e2535288123 (2026), arXiv:2507.10705, doi:10.1073/pnas.2535288123",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-09-15",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-09-15",
+        "method": "source text of arXiv:2507.10705 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-4.525834",
+        "note": "TABLE III, row U=-8, column 'E/N_site', sigma^2/N_site=2.3e-5 | Slightly above exact_per_site -4.525890625, consistent with a variational bound.",
+        "secondary_of": null,
+        "journal_read": {
+          "checked_on": "2026-10-15",
+          "scope": "value",
+          "method": "published PDF PNAS 123(35), e2535288123 (2026), sources/journal/pnas123-e2535288123.pdf, sha256 5cb7382c, and SI Appendix sources/journal/pnas123-e2535288123-si.pdf, sha256 9e72e89b (both via in-page fetch in the automation browser after the article page loaded; ETH Bibliothek access stamp), pypdf layout + plain; compared with arXiv:2507.10705v1 (sha256 97b1cddb)",
+          "location": "SI Appendix Table S3, row U = -8 (arXiv: Table III)",
+          "reported_as": "-4.525834 per site, EAFQMC/Nsite -4.5258(9), σ2/Nsite 2.3 × 10−5",
+          "conversion": "-4.525834 x 64 = -289.653376; variance 2.3e-5 x 64 = 0.001472",
+          "note": "Journal value identical to arXiv v1 (only the table numbering changed: arXiv Tables II-IV moved to SI Appendix Tables S1, S3, S4). As for U = -4: PBC both sides, attractive-U form, no HFPS error bar printed. Reference (Chen, Wan, Sengupta, Georges & Roth, title as printed, PNAS 123, e2535288123 (2026)) and peer_reviewed true are right; bound_type variational. No field changes.",
+          "source_entry": "R5-browser#18"
+        }
+      },
+      "compute": {
+        "parameters": 150000,
+        "gpu_hours": null,
+        "device": null,
+        "n_devices": null,
+        "samples": 16384,
+        "wall_clock": null,
+        "cpu_core_hours": null,
+        "bond_dimension": null,
+        "iterations": 10000,
+        "evaluation": {
+          "local_energy": "nonzero",
+          "sr": {
+            "kind": "minsr"
+          },
+          "code": "Quantax (lrux for the Pfaffian updates); version not stated"
+        },
+        "reported_as": "In most simulations, we utilize a CNN similar to the ResNet in Ref. [42,69] with 16 layers (8 residual blocks), kernel size 3x3, channel number C = 32, and in total around 150K parameters. Among 32 channels, 28 of them are transformed into F~vh with N~ = 14 hidden fermions in the studied spinful system, and the remaining channels are used for the generalized Jastrow factor J(n). The symmetry projection explained in Appendix F is also implemented to improve the accuracy. For simulations in III D, we utilize a GCNN [41] as also described in Appendix F. Unless otherwise specified, the total number of samples in each VMC iteration is fixed at N_s = 16384, and the training takes around 10^4 VMC iterations. || arXiv:2507.10705 Sec. II C: \"To solve the SR equation, we utilize minimum-norm SR (MinSR) [42] and subsampled projected-increment natural gradient descent (SPRING) [74] with momentum µ = 0.5.\" || Acknowledgements: \"The NQS simulations are performed by Quantax [90], in which the scalable ANNs are implemented by JAX [91] and Equinox [92], and the LRU is implemented by lrux [93].\" || quantax (v0.3.1, 81616bf) quantax/operator/operator.py L241-242: \"is_valid = ~(jnp.isnan(H_conn) | jnp.isclose(H_conn, 0))\" / \"segment, conn_idx = jnp.nonzero(is_valid, size=conn_size, fill_value=-1)\"",
+        "source": "Sec. II.C 'Optimization', arXiv:2507.10705 (compute pass 2026-09-16) || arXiv:2507.10705 Sec. II C, Acknowledgements; https://github.com/ChenAo-Phys/quantax/blob/81616bf/quantax/operator/operator.py#L241 (pass 2026-09-27) (compute pass 2026-09-27)",
+        "scope": "paper",
+        "confidence": "medium",
+        "note": "Blanket statement for 'most simulations'. This row is the 8x8 half-filling result of Table III ('The HFPS data shown here is the one with sublattices'), CNN with 4x4 sublattice; Sec. III.C: 'The sublattice symmetry provides great acceleration in VMC, allowing us to train with more iterations given a similar total time cost.' Parameter count approximate ('around 150K'), iterations approximate ('around 10^4'), samples = 16384 per VMC iteration. No device or wall-clock stated for this run (the H100 hours in Table IV are for the L x 4 stripe runs only). || pass 2026-09-27: sr minsr (MinSR / SPRING: the samples x samples kernel). local_energy nonzero: Quantax keeps only non-vanishing connected elements (Pauli-blocked hops dropped), at most 4 N_e hops (verify/agent-C.md G1). reuse left to the family (translation-equivariant CNN, one forward per amplitude: App. F). proposals_per_sample absent: the sampler is not stated (Quantax's default sweep would be 4N if defaults were used, agent-C.md G2). The Pfaffian projection sums (32 on 16x4) run by low-rank updates and are <= 5 % of the forward (agent-C.md)."
+      },
+      "corrections": [
+        {
+          "field": "reference",
+          "to": "Chen, Wan, Sengupta, Georges & Roth, Neural network-augmented Pfaffian wave-functions for scalable simulations of interacting fermions, Proc. Natl. Acad. Sci. U.S.A. 123, e2535288123 (2026), arXiv:2507.10705, doi:10.1073/pnas.2535288123",
+          "reported_as": "arXiv abs page (fetched 2026-09-29): 'Authors: Ao Chen, Zhou-Quan Wan, Anirvan Sengupta, Antoine Georges, Christopher Roth', 'Journal reference: Proc. Natl. Acad. Sci. U.S.A. 123 (35) e2535288123 (2026)'; Crossref record of doi:10.1073/pnas.2535288123: PNAS vol 123 issue 35 article e2535288123, issued 2026-08-28, authors Ao Chen, Zhou-Quan Wan, Anirvan Sengupta, Antoine Georges, Christopher Roth",
+          "location": "arXiv:2507.10705 abs page and PDF title page ('Ao Chen, Zhou-Quan Wan, Anirvan Sengupta, Antoine Georges, and Christopher Roth'); Crossref doi:10.1073/pnas.2535288123",
+          "version_read": "arXiv:2507.10705v1 PDF (the only arXiv version), pypdf plain + layout text extracted locally (_r4/txt/2507.10705v1.*); PNAS version not compared (pnas.org HTTP 403; Europe PMC has metadata only, PMID 42664040, no full text) Second reading (retry agent, 2026-09-29): re-extracted from the same PDFs (sha256 checked) with pypdf plain + layout into _r5/txt; every cell used here was located again and is identical.",
+          "conversion": "none (citation)",
+          "checked_on": "2026-09-29",
+          "reason": "The reference gives the arXiv title only; the paper is published in PNAS 123, e2535288123 (2026) with five authors. Same form as the two HFPS rows of the sweep and worklist batches after their author fix.",
+          "source_entry": "VP13-hubbard-j1j2-heisenberg#30 (qmbl-verify 2026-09-29; skeptic upheld)",
+          "from": "Neural Network-Augmented Pfaffian Wave-functions for Scalable Simulations of Interacting Fermions, arXiv:2507.10705"
+        },
+        {
+          "field": "peer_reviewed",
+          "to": true,
+          "reported_as": "Journal reference: Proc. Natl. Acad. Sci. U.S.A. 123 (35) e2535288123 (2026)",
+          "location": "arXiv:2507.10705 abs page; Crossref (issued 2026-08-28)",
+          "version_read": "arXiv:2507.10705v1 PDF (the only arXiv version), pypdf plain + layout text extracted locally (_r4/txt/2507.10705v1.*); PNAS version not compared (pnas.org HTTP 403; Europe PMC has metadata only, PMID 42664040, no full text) Second reading (retry agent, 2026-09-29): re-extracted from the same PDFs (sha256 checked) with pypdf plain + layout into _r5/txt; every cell used here was located again and is identical.",
+          "conversion": "none",
+          "checked_on": "2026-09-29",
+          "reason": "Answers the M10 flag ('preprint older than 12 months, peer_reviewed false: published since?'): yes, PNAS 123, e2535288123 (2026). The HFPS rows of the sweep and worklist batches already carry true.",
+          "source_entry": "VP13-hubbard-j1j2-heisenberg#31 (qmbl-verify 2026-09-29; skeptic upheld)",
+          "from": false
+        }
+      ],
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "Quantax",
+            "version": null,
+            "url": "https://github.com/ChenAo-Phys/quantax"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "The NQS simulations are performed by Quantax [90], in which the scalable ANNs are implemented by JAX [91] and Equinox [92], and the LRU is implemented by lrux [93].",
+          "location": "arXiv:2507.10705 (sources/2507.10705.txt and .html), Acknowledgements",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/libraries-2026-10-22.json"
+        }
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "checked_on": "2026-09-15",
+      "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+      "screened": [
+        "arXiv:2507.10705",
+        "arXiv:2511.12551",
+        "arXiv:2604.25775"
+      ],
+      "found": 1,
+      "note": "Only papers whose tables matched the instance by size were read; not a citation screen. Energies from: arXiv:2507.10705."
+    },
+    {
+      "checked_on": "2026-11-11",
+      "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+      "screened": [
+        "arXiv:2610.30321",
+        "arXiv:2611.04333",
+        "arXiv:2111.10420",
+        "arXiv:2606.00924",
+        "arXiv:2210.05871"
+      ],
+      "found": 0,
+      "note": "Only papers whose tables matched the instance by size were read; not a citation screen."
+    },
+    {
+      "checked_on": "2026-11-11",
+      "method": "citation screen of ketboard-hubbard: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened": [
+        "arXiv:2610.30321",
+        "arXiv:2611.04333",
+        "arXiv:2111.10420",
+        "arXiv:2606.00924",
+        "arXiv:2210.05871"
+      ],
+      "found": 0,
+      "note": "5 citing works, 5 on arXiv, 5 fetched; 5 read in full, 0 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+    },
+    {
+      "checked_on": "2026-11-26",
+      "method": "citation screen of the seed papers of the arXiv:2302.04919 benchmark instances, restricted to citing works dated 2024 or later whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened_count": 61,
+      "found": 1,
+      "note": "116 citing works, 116 on arXiv, 115 fetched; 61 read in full, 54 excluded by a text filter (no energy to four decimals, or no QMBL model named). Energies from: arXiv:2507.10705."
+    },
+    {
+      "checked_on": "2026-11-29",
+      "method": "citation screen of the seed papers of the multi-2302_04919 instances, restricted to citing works dated before 2024 whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened": [
+        "arXiv:2303.06672",
+        "arXiv:2303.14108",
+        "arXiv:2210.05871",
+        "arXiv:2306.16877",
+        "arXiv:2308.07669"
+      ],
+      "found": 0,
+      "note": "10 citing works, 10 on arXiv, 10 fetched; 5 read in full, 5 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+    }
+  ]
+}

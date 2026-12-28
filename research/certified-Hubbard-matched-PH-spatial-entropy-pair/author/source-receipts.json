@@ -1,0 +1,226 @@
+[
+  {
+    "N": 64,
+    "U": 2,
+    "ref": "main",
+    "path": "data/Hubbard/square_64_P_32_2.json",
+    "sha": "2ad7e12065d22726406f60c03421f5bb001bdfa7",
+    "theoremMatch": true
+  },
+  {
+    "N": 64,
+    "U": 2,
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Hubbard/square_64_P_32_2.json",
+    "sha": "2ad7e12065d22726406f60c03421f5bb001bdfa7",
+    "theoremMatch": true
+  },
+  {
+    "N": 64,
+    "U": 4,
+    "ref": "main",
+    "path": "data/Hubbard/square_64_P_32_4.json",
+    "sha": "ba732030c11466e4fdac93b7e656d7187cdde228",
+    "theoremMatch": true
+  },
+  {
+    "N": 64,
+    "U": 4,
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Hubbard/square_64_P_32_4.json",
+    "sha": "ba732030c11466e4fdac93b7e656d7187cdde228",
+    "theoremMatch": true
+  },
+  {
+    "N": 64,
+    "U": 6,
+    "ref": "main",
+    "path": "data/Hubbard/square_64_P_32_6.json",
+    "sha": "aeb7435c369deeaeb013d1c3b23d14f4bc40de6d",
+    "theoremMatch": true
+  },
+  {
+    "N": 64,
+    "U": 6,
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Hubbard/square_64_P_32_6.json",
+    "sha": "aeb7435c369deeaeb013d1c3b23d14f4bc40de6d",
+    "theoremMatch": true
+  },
+  {
+    "N": 64,
+    "U": 8,
+    "ref": "main",
+    "path": "data/Hubbard/square_64_P_32_8.json",
+    "sha": "425c403f9a7c1cfe184165b65de4efe920916ccd",
+    "theoremMatch": true
+  },
+  {
+    "N": 64,
+    "U": 8,
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Hubbard/square_64_P_32_8.json",
+    "sha": "425c403f9a7c1cfe184165b65de4efe920916ccd",
+    "theoremMatch": true
+  },
+  {
+    "N": 64,
+    "U": -4,
+    "ref": "main",
+    "path": "data/Hubbard/square_64_P_32_-4.json",
+    "sha": "f06b920af7fd6f99087502700dbfcbd097a8046a",
+    "theoremMatch": true
+  },
+  {
+    "N": 64,
+    "U": -4,
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Hubbard/square_64_P_32_-4.json",
+    "sha": "f06b920af7fd6f99087502700dbfcbd097a8046a",
+    "theoremMatch": true
+  },
+  {
+    "N": 64,
+    "U": -8,
+    "ref": "main",
+    "path": "data/Hubbard/square_64_P_32_-8.json",
+    "sha": "6373f60247ba9d89e2102ab52d508764a6a68042",
+    "theoremMatch": true
+  },
+  {
+    "N": 64,
+    "U": -8,
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Hubbard/square_64_P_32_-8.json",
+    "sha": "6373f60247ba9d89e2102ab52d508764a6a68042",
+    "theoremMatch": true
+  },
+  {
+    "N": 256,
+    "U": 2,
+    "ref": "main",
+    "path": "data/Hubbard/square_256_P_128_2.json",
+    "sha": "41159521326c40e432d1ff9b34bb3da758981b95",
+    "theoremMatch": true
+  },
+  {
+    "N": 256,
+    "U": 2,
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Hubbard/square_256_P_128_2.json",
+    "sha": "41159521326c40e432d1ff9b34bb3da758981b95",
+    "theoremMatch": true
+  },
+  {
+    "N": 256,
+    "U": 4,
+    "ref": "main",
+    "path": "data/Hubbard/square_256_P_128_4.json",
+    "sha": "140caa4628e1a517cc0f67ac274b6aead4189665",
+    "theoremMatch": true
+  },
+  {
+    "N": 256,
+    "U": 4,
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Hubbard/square_256_P_128_4.json",
+    "sha": "140caa4628e1a517cc0f67ac274b6aead4189665",
+    "theoremMatch": true
+  },
+  {
+    "N": 256,
+    "U": 6,
+    "ref": "main",
+    "path": "data/Hubbard/square_256_P_128_6.json",
+    "sha": "a5e4702accd0961afae0ee0caf058f8d5ffcd6b2",
+    "theoremMatch": true
+  },
+  {
+    "N": 256,
+    "U": 6,
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Hubbard/square_256_P_128_6.json",
+    "sha": "a5e4702accd0961afae0ee0caf058f8d5ffcd6b2",
+    "theoremMatch": true
+  },
+  {
+    "N": 256,
+    "U": 8,
+    "ref": "main",
+    "path": "data/Hubbard/square_256_P_128_8.json",
+    "sha": "96ad0a0a63674475a8cb98f1b5ac294d69f892e5",
+    "theoremMatch": true
+  },
+  {
+    "N": 256,
+    "U": 8,
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Hubbard/square_256_P_128_8.json",
+    "sha": "96ad0a0a63674475a8cb98f1b5ac294d69f892e5",
+    "theoremMatch": true
+  },
+  {
+    "N": 256,
+    "U": -4,
+    "ref": "main",
+    "path": "data/Hubbard/square_256_P_128_-4.json",
+    "sha": "e9af9eaeca7ff8260fcf761a500d15e39152edf4",
+    "theoremMatch": true
+  },
+  {
+    "N": 256,
+    "U": -4,
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Hubbard/square_256_P_128_-4.json",
+    "sha": "e9af9eaeca7ff8260fcf761a500d15e39152edf4",
+    "theoremMatch": true
+  },
+  {
+    "N": 256,
+    "U": -8,
+    "ref": "main",
+    "path": "data/Hubbard/square_256_P_128_-8.json",
+    "sha": "a62f36e08df9bc6c583d5732d37a416389419878",
+    "theoremMatch": true
+  },
+  {
+    "N": 256,
+    "U": -8,
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Hubbard/square_256_P_128_-8.json",
+    "sha": "a62f36e08df9bc6c583d5732d37a416389419878",
+    "theoremMatch": true
+  },
+  {
+    "N": 64,
+    "U": 8,
+    "ref": "main",
+    "path": "data/Hubbard/square_64_P_25_8.json",
+    "sha": "a543f5cc34e59af418706b5d1d0db68876834000",
+    "doped": 25
+  },
+  {
+    "N": 64,
+    "U": 8,
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Hubbard/square_64_P_25_8.json",
+    "sha": "a543f5cc34e59af418706b5d1d0db68876834000",
+    "doped": 25
+  },
+  {
+    "N": 64,
+    "U": -8,
+    "ref": "main",
+    "path": "data/Hubbard/square_64_P_25_-8.json",
+    "sha": "fa9a5a4b1e846a9d66954109083d3e4a4bdb54b6",
+    "doped": 25
+  },
+  {
+    "N": 64,
+    "U": -8,
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Hubbard/square_64_P_25_-8.json",
+    "sha": "fa9a5a4b1e846a9d66954109083d3e4a4bdb54b6",
+    "doped": 25
+  }
+]

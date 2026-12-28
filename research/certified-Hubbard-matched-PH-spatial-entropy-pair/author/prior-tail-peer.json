@@ -1,0 +1,22 @@
+{
+  "status": "independent exact PASS",
+  "author": "8b85b9af8c63637237ae41b1efca1890447d3fa5",
+  "refs": {
+    "audit.md": "a44e2dbc481c16ab7ddd8d4c716d5acc64551292",
+    "alternate-recursion.js": "dbffa6e7f582e8dcfb99ddca294071f3439972df",
+    "alternate-CAR.js": "247fe9366a6a71c0b7bec2ecd9954436fa696e44",
+    "alternate-results.json": "dbb67eaa5cd93158923ae9350ab491c38e60e26a",
+    "sources.json": "28423d29bfdd3af94ae20b011af2c03d48cc503c"
+  },
+  "counts": {
+    "rows": 360,
+    "strict": 133,
+    "nonwins": 227,
+    "high": 129,
+    "low": 4,
+    "recursive": 102,
+    "sourceReads": 22,
+    "toyWords": 14400,
+    "toyHops": 215040
+  }
+}

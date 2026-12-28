@@ -941,3 +941,11 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Radial natural-orbital compression adds to disjoint angular entanglement bound
 
 [He independent PASS](research/certified-He-radial-natural-orbital-fragmentation/independent/README.md): exact fixed l0 projected symmetric kernel determinants plus true norm fidelity prove second radial occupation and entropy lower increase without refitting. Combine disjoint angular weight only once. Rank-one and high-degree pair nonwins, no exact rank or general wavefunction complexity.
+
+## Ground fidelity budget identifies when compact radial compression cannot prove entanglement magnitude
+
+[HeH+ independent NONWIN](research/certified-HeHplus-radial-fragmentation-transfer-nonwin/independent/README.md): exact trial fragmentation survives projection but full-state fidelity error dominates, all numerical lower gates fail. Quantified exact sufficient precision target, qualitative Coulomb mixed derivative nonproduct rank≥2 only. Do not confuse restricted trial numerical entropy with true ground entropy. 
+
+## Exact attractive–repulsive PH maps all spatial reduced spectra and local correlation channels
+
+[Hubbard independent PASS](research/certified-Hubbard-matched-PH-spatial-entropy-pair/independent/README.md): transformation including arbitrary-cut fermion parity decomposes into local factors, so spatial entanglement spectra conserved despite swapped spin/η observables. Existing exact hopping and PD spin reflection positivity provide numerical finite pair/spin/covariance bounds for four actual matched cases; no SC/ODLRO or long-range claim, doped and unmatched twists excluded.
