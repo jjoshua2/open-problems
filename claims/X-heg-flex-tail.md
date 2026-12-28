@@ -2,10 +2,12 @@
 item: X-heg-flex-tail
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-27T15:31Z
 branch: codex/heg-flex-tail
 ---
+
+[Completed 2026-12-28. Results and repeat commands](../log/2026-12-28-X-heg-flex-tail-Codex.md)
 
 **Plan**
 
