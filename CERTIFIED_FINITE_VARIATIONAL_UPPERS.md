@@ -1718,3 +1718,11 @@ Actual one particle P30 t1 ω.5 literal g1.72336879396. Fixed previous far coher
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_30_P_f1_w0.5_g1.72337 | −6.117058264985 t | −6.117058264985 | Full-domain actual Hψ/H²ψ Krylov signed coherent polynomial Rayleigh |
+
+## Actual strong P30 full-domain Krylov rank4 passes 5µt finite numerical ED target (December 27)
+
+Fixed same coherent base and actual full DR³ψ (1149 profiles,1252 quad terms,236 cubic,849 linear). Exact M6/M7 660675 triangular pairs, M5/M6 cross975501 and old M5 360825 group pairs independently matched by alternate generic monomial action and actual ket derivative jets; all213 exponential arguments enclosed with90-digit independent checks. Rank4 U−6.117061485325 t, strict gain≥3.220339µt vs rank3, and finite numerical ED−6.117065059999372 deficit≤3.574674372µt (<5µt locked proximity target). Matched raw rank4 U−6.117032949792 improvement only .038787µt vs original fine prior; whole rank4 Krylov materially stronger. No truncation/projected H powers, no new lower, exact full ground, ED beat or MC uncertainty claim. [Independent FULL PASS](research/certified-Holstein-P30-full-domain-Krylov-rank4/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_30_P_f1_w0.5_g1.72337 | −6.117061485325 t | −6.117061485325 | Full-domain signed cubic oscillator Krylov rank4 |

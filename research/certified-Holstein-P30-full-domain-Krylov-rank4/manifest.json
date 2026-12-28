@@ -1,0 +1,24 @@
+{
+  "scope": "author exact full rank4 Krylov 5µt finite numerical ED gate PASS; independent pending",
+  "files": {
+    "image.js": "638317b59b675e1bb342be8de82dc748e653ac7a",
+    "cubic-moments.js": "4e65c31b2e776d028953be829bd6b47dc9dee927",
+    "evaluate.js": "82a3738dd107ca642735587b8b8e2cd2bd2f2880",
+    "fit.js": "ab1861d3b8bede81dcaabde91aafe3413069df05",
+    "control.js": "bd03345f547a9872f68fbd59b7ab16fcac438cfd",
+    "control-fit.js": "96da558e86245526dad81fd9cd7118c77483edfb",
+    "moment67.json": "e4789e27d5100f46a782b8fd9f9aece521b1f8eb",
+    "cross56.json": "2d8b941e4891f9c27a8bcf3eacc26b6e530c4999",
+    "old5-check.json": "4441fa4a2f94cb4712ac2bc9cef5a1a8e203c469",
+    "intervals.json": "53cf609793b4fbc48a26479af125e54d77f33c65",
+    "ritz.json": "e2c0b0ff432ebfc4b572b35d1a44772570300545",
+    "control.json": "5eb42df30915c67a728dcd8169dbd7ed7a16d1cd",
+    "control-moments.json": "44444153395551b3aba6102916b86f111c31d1af",
+    "control-ritz.json": "a5072bd3bb075e01bb811487431ed1b029b324ef",
+    "README.md": "95e8f1cb89272b80d87f53886f3d7fdeef36565b",
+    "prereg.md": "76b4b0f0bb73763c6873b22d52c0040e9e8a14ea"
+  },
+  "priorAuthor": "483f2535f973b4c25297aadb13f9ea1950300503",
+  "priorPeer": "a918237055dadf0de7eb2e299927e5f66169cdc9",
+  "baseProposal": "0069c2067120dd730240606d33c07afd916e4413"
+}
