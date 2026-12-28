@@ -87,7 +87,17 @@ def main():
     for r in entries:
         (ours if r["team"] == US else rivals)[r["instance_id"]].append(r)
     prs = {r["pr"] for r in entries if r["team"] == US}
-    out = [START, "", f"## Evidence behind the {sum(map(len, ours.values()))} open entries", "",
+    official = read("official.csv")
+    out = [START, "", "## Measured officially", "",
+           f"The leaderboard's own runs verified {len(official)} of our results. \"Beat\" is the listed value at that time.", "",
+           "| System | PR | Measured | Beat | New record | Date | Lowest open entry of ours now |", "|---|---|---:|---:|---|---|---|"]
+    for r in official:
+        i = r["instance_id"]
+        low = min(ours.get(i, []), key=lambda x: quoted(x)[0], default=None)
+        out.append(f"| {i} | {pr(r['pr'])} | {show(i, num(r['energy']), num(r['sigma']))} | "
+                   f"{show(i, num(r['beat']), num(r['beat_sigma'])) if r['beat'] else 'first value'} | {r['record'] or 'no'} | {r['measured']} | "
+                   + (f"{pr(low['pr'])}, {show(i, *quoted(low))}" if low else "") + " |")
+    out += ["", f"## Evidence behind the {sum(map(len, ours.values()))} open entries", "",
            f"One pull request can hold several cells: {len(prs)} pull requests cover {len(ours)} cells.", "",
            "| Evidence | Entries |", "|---|---:|"]
     count = Counter(r["checks"] for rs in ours.values() for r in rs)
@@ -116,6 +126,9 @@ def main():
             le, ls = num(ref.get("listed_energy")), num(ref.get("listed_sigma"))
             if fam == "Impurity":
                 margin, beat = "see note", "see note"
+            elif any(o["instance_id"] == i and num(o["energy"]) == le for o in official):
+                beat, width = show(i, le, ls) + " (ours)", math.hypot(qs or 0, ls or 0)
+                margin = f"{(le - q) / width:.1f}"
             elif i not in listed:
                 margin, beat = "closed by exact row", "exact value"
             elif le is None:

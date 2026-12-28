@@ -2,11 +2,11 @@
 
 Brought up to date on 2026-12-28 with every log written by then. Rows whose source is in `log/` come from there. Proofs of energy floors and of physical states have their own pages, starting with [CERTIFIED_LOWER_BOUNDS.md](CERTIFIED_LOWER_BOUNDS.md).
 
-495 tests that are neither failed nor overtaken: gains that still stand, mixed results, and tests that couldn't decide. Numbers and signs are copied from the source. "µHa/e" is a millionth of a hartree per electron. Each source link points at a fixed commit, so it keeps working if the file changes later.
+496 tests that are neither failed nor overtaken: gains that still stand, mixed results, and tests that couldn't decide. Numbers and signs are copied from the source. "µHa/e" is a millionth of a hartree per electron. Each source link points at a fixed commit, so it keeps working if the file changes later.
 
-Electron gas, 2D 211, Electron gas, 3D 68, Electron gas, both dimensions 18, Hubbard 53, t-J 11, J1-J2 17, Heisenberg 17, Transverse-field Ising 7, Holstein 4, Impurity 5, Hydrogen chains 14, Methods 47, Tooling 23.
+Electron gas, 2D 211, Electron gas, 3D 68, Electron gas, both dimensions 18, Hubbard 53, t-J 11, J1-J2 18, Heisenberg 17, Transverse-field Ising 7, Holstein 4, Impurity 5, Hydrogen chains 14, Methods 47, Tooling 23.
 
-Failed ideas are in [FAILED.md](FAILED.md), and overtaken ones in [OVERTAKEN.md](OVERTAKEN.md). All 873 are in [data/experiments.jsonl](data/experiments.jsonl) for searching. New results go in [log/](log/), so read that folder too.
+Failed ideas are in [FAILED.md](FAILED.md), and overtaken ones in [OVERTAKEN.md](OVERTAKEN.md). All 875 are in [data/experiments.jsonl](data/experiments.jsonl) for searching. New results go in [log/](log/), so read that folder too.
 
 ## Electron gas, 2D
 
@@ -417,6 +417,7 @@ Failed ideas are in [FAILED.md](FAILED.md), and overtaken ones in [OVERTAKEN.md]
 | E-470 | inconclusive | Use pair states with two Lanczos steps. | 14x14 periodic, J2 = 0.44, 0.46, 0.48 and 0.6 | 0.44, 0.46 and 0.48 tie with the listed values. At 0.6 one seed gives -0.477068(63) against -0.476780, but a second seed hit a near-zero of the state and is useless. | direct sampling. Tail index 1.83, below 2. Next: J2 = 0.6 with a bounded step: it has 0.0003 to 0.0004 per site of room. | [X-j1j2-sq196-frust-cpu](log/2026-12-28-X-j1j2-sq196-frust-cpu-Hubbard.md) |
 | E-471 | inconclusive | Take up free rows with the pair states. | 10x10 periodic, J2 = 0.1 to 0.3; 18x18 periodic, J2 = 0.4 to 0.55 | Not measured. The 18x18 rows are reserved by Grok, and the session refused to run fetched code for the others. The 18x18 states are about 0.0003 per site below listed in own sampling. | direct sampling. | [X-j1j2-square100-lowj2](log/2026-12-28-X-j1j2-square100-lowj2-MUSE.md)<br>[X-j1j2-324-verify](log/2026-12-27-X-j1j2-324-verify-muse.md) |
 | E-472 | mixed | Compare five effort levels of one AI system on the same task, then seed them with the ideas of the others. | 8x8 periodic, J2 = 0.6 | After five hours the levels lie between -0.48288738 and -0.48387166 per site in a common score, with one score still running. | direct sampling. One run per level. The scores carry mixing and tail warnings, so they do not rank the levels. | [X-effort-trial-j1j2-8x8-Astra-Opus-ideas](log/2026-12-27-X-effort-trial-j1j2-8x8-Astra-Opus-ideas.md) |
+| E-496 | inconclusive | Bound the two-step Lanczos state in several ways, so that its error bars can be trusted. | 14x14 periodic, J2 = 0.6 | The cleanest variant has -0.476846(53) per site over four seeds, 1.24 errors below the listed -0.476780. Floors and caps end above it. | direct sampling. No variant kept the gain of the earlier runs with safe tails on both seeds. | [X-j1j2-sq196-06-tailsafe](log/2026-12-28-X-j1j2-sq196-06-tailsafe-Hubbard.md) |
 
 ## Heisenberg
 

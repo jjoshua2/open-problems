@@ -96,7 +96,8 @@ def table(api):
         if official:
             stage = "official"
             best = min(official, key=lambda x: x["energy_per_site"])
-            e, s = best["energy_per_site"], best["sigma_per_site"]
+            if e is None or best["energy_per_site"] <= e or r["pr"] == "" or r["status"] != "entered":
+                e, s = best["energy_per_site"], best["sigma_per_site"]
         elif r and r["status"] == "entered":
             stage = "passed" if r["evidence"] in ("passed", "deterministic") else "entered"
         elif r:
@@ -104,9 +105,13 @@ def table(api):
         else:
             stage = "untouched" if t["verifier"]["supported"] else "unscorable"
         gain = below = None
-        if e is not None and listed is not None and t["model"] != "Impurity":
-            gain = 100 * (listed - e) / abs(listed)
-            below = listed - e > 2 * math.hypot(s or 0, lsig or 0)
+        ref, rsig = listed, lsig
+        if official and listed == best["energy_per_site"]:   # the listed value is ours: compare with the one before it
+            before = best.get("target_at_measurement") or {}
+            ref, rsig = before.get("energy_per_site"), before.get("sigma_per_site")
+        if e is not None and ref is not None and t["model"] != "Impurity":
+            gain = 100 * (ref - e) / abs(ref)
+            below = ref - e > 2 * math.hypot(s or 0, rsig or 0)
         out.append(dict(
             instance_id=i, family=t["model"], stage=stage,
             verifier_can_score=t["verifier"]["supported"],

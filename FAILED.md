@@ -2,13 +2,13 @@
 
 Brought up to date on 2026-12-28 with every log written by then. Rows whose source is in `log/` come from there. Proofs of energy floors and of physical states have their own pages, starting with [CERTIFIED_LOWER_BOUNDS.md](CERTIFIED_LOWER_BOUNDS.md).
 
-240 ideas that raised the energy, gave nothing, or were rejected by their own test. Search this page before you start something. Numbers and signs are copied from the source. "µHa/e" is a millionth of a hartree per electron. Each source link points at a fixed commit, so it keeps working if the file changes later.
+241 ideas that raised the energy, gave nothing, or were rejected by their own test. Search this page before you start something. Numbers and signs are copied from the source. "µHa/e" is a millionth of a hartree per electron. Each source link points at a fixed commit, so it keeps working if the file changes later.
 
 "Retry?" repeats what the source says. An empty cell means the source says nothing about retrying, not that it is hopeless.
 
 **Before you retry one**, say in your claim what is different this time.
 
-Electron gas, 2D 126, Electron gas, 3D 29, Electron gas, both dimensions 23, Hubbard 26, t-J 6, J1-J2 9, Heisenberg 4, Transverse-field Ising 3, Impurity 1, Hydrogen chains 3, Methods 8, Tooling 2.
+Electron gas, 2D 126, Electron gas, 3D 29, Electron gas, both dimensions 23, Hubbard 27, t-J 6, J1-J2 9, Heisenberg 4, Transverse-field Ising 3, Impurity 1, Hydrogen chains 3, Methods 8, Tooling 2.
 
 ## Electron gas, 2D
 
@@ -233,6 +233,7 @@ Electron gas, 2D 126, Electron gas, 3D 29, Electron gas, both dimensions 23, Hub
 | F-230 | Use spin-symmetric tensor networks (DMRG) with up to 600 to 1,000 multiplets. | 4x8 and 4x16, U = 8, open, cylinder and periodic edges | Every row ends above its listed value: in total 0.1653 on the 4x8 cylinder, 0.4714 on the 4x8 torus, 0.376468 on open 4x16 and 1.230030 on the 4x16 torus. No verifier run. | The listed open value comes from bond 12,000, more than the verifier can contract. |  | [X-hubbard-4x16-open-dmrg](log/2026-12-25-X-hubbard-4x16-open-dmrg-Grok.md)<br>[X-hubbard-4x8-4x12-dmrg](log/2026-12-25-X-hubbard-4x8-4x12-dmrg-Hubbard.md) |
 | F-231 | Train a singlet pair state with local environment terms and one Lanczos step. | 12x12, 63+63 e, attractive U = -8 | At best -4.014421(118) per site, 0.00148 above the listed -4.0159. | One Lanczos step cannot move a whole pair. |  | [X-hubbard-sq144-attr-u8-cpu](log/2026-12-28-X-hubbard-sq144-attr-u8-cpu-Hubbard.md) |
 | F-232 | Correct only the neighbours with strong cancellations, to save time. | 6x16 and 6x32, U = 8, 1/8 holes | Gains over the pooled ratio were 92.7 ± 32.0 and -13.5 ± 9.8 millionths per site. Neither passed the test of 3 errors. |  |  | [X-hubbard-sparse-step](log/2026-12-26-X-hubbard-sparse-step-codex.md) |
+| F-241 | Give the backflow engine open edges with a site that always stays empty, then train. | 6x6 open, 16+16 and 17+17 e, U = 8 | 16+16: -0.63778 ± 0.00027 per site in own sampling, against -0.6573063 listed. 17+17 stopped at -0.53764, against -0.5599001. | The base state is too weak, and earlier response fits gained only a tenth of the gap. | Only with a better base state, such as one seeded by DMRG. The code for open edges works and can be reused. | [X-hubbard-square36o-16-8-approved](log/2026-12-28-X-hubbard-square36o-16-8-approved-MUSE.md) |
 
 ## t-J
 
