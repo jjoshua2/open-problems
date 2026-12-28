@@ -1,0 +1,24 @@
+{
+  "scope": "author full-domain actual Krylov material pass; ED 5µ nonwin; independent pending",
+  "files": {
+    "setup.js": "55b0229e080ec59a94863d6c5fb21df28fac06f9",
+    "moments.js": "405018bb380b19213356fc4f8ef4494d65831dc8",
+    "evaluate.js": "006f17b9704696bcf78577fee752b235df3bde83",
+    "fit.js": "07ccc02fd1cc60b087c012ac925cdecb82b3ec85",
+    "control.js": "cb8cf3e26d3c05a5a6419214f7b8815fd44b06c0",
+    "control-fit.js": "23d13cf4d46a029a2fad93e2381074485c64299a",
+    "moments.json": "da8be3d2992d988bea0b80d14e8f689be9e3ebe6",
+    "moment5.json": "4441fa4a2f94cb4712ac2bc9cef5a1a8e203c469",
+    "intervals.json": "91f7b4aebd39bb1f977143338bec467ba34262ea",
+    "ritz.json": "64ee22f42de3e0e45571ab8757ef5be634bd72bf",
+    "control.json": "7e1fd00db2cad36e9daa3e261b256f75a43c9538",
+    "control-moments.json": "13a2a8afc431ac54e398ddcf5bc93dcc8c642148",
+    "control-ritz.json": "ce3586df8be084cf1e03e06fb87980f090ef79db",
+    "identities.json": "1ed7c15fdfbdc5298a3e27ed5105b80aae2cab3b",
+    "README.md": "45a2020e8fdbb921bdeb934b22a6b880889d06a3",
+    "prereg.md": "267ba7e69154b05174a34c12e947d23ae0aba66f"
+  },
+  "baseAuthor": "f373ca55450b81c1f9659e29a878af2574099bba",
+  "baseProposal": "0069c2067120dd730240606d33c07afd916e4413",
+  "source": "23240e3ba1c9fccc36ab4b1854aec812cccf7766"
+}

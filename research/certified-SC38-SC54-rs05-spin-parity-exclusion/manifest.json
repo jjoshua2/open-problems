@@ -1,0 +1,12 @@
+{
+  "scope": "author exact finite spin/parity exclusion pending peer",
+  "pre": "651ba9476aadd7b967d97d8140f1f1eba6b4ba68",
+  "note": "22d619f7c34418858fed2ba0e6213f2e021be27a",
+  "source": "89c61b802bc2d0a4ed6ceea5aba41e61621006e3",
+  "code": "4b1afa03107c44badbc8a080ea64d38b73e846e8",
+  "rows": "779a07369b9105e206184b55bdd3e7fb8c141997",
+  "lower": "643348335955b7bd98a3ff3603dccda42b77edb4",
+  "upper": "b7aafce7457f72f7160d7cc87a4ba2b215494f5b",
+  "LWpeer": "cf99c9f501f8d1634229452c3a908639ef7de058",
+  "priorSC38": "39c329c10b6e765c0cfbbdbf02c56962091e89a5"
+}

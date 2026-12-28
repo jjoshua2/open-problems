@@ -1,0 +1,50 @@
+[
+  {
+    "N": 38,
+    "r": "0.5",
+    "path": "data/HEG3D/sc_38_P_19_19_0.5.json",
+    "pin": "958e0778fb46340b4f68eed79a87c615bcf3fb39",
+    "live": "958e0778fb46340b4f68eed79a87c615bcf3fb39",
+    "match": true
+  },
+  {
+    "N": 38,
+    "r": "1",
+    "path": "data/HEG3D/sc_38_P_19_19_1.json",
+    "pin": "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e",
+    "live": "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e",
+    "match": true
+  },
+  {
+    "N": 38,
+    "r": "2",
+    "path": "data/HEG3D/sc_38_P_19_19_2.json",
+    "pin": "33e12f5e1a4764732a2f37246bb1ec2c089e02ff",
+    "live": "33e12f5e1a4764732a2f37246bb1ec2c089e02ff",
+    "match": true
+  },
+  {
+    "N": 54,
+    "r": "0.5",
+    "path": "data/HEG3D/sc_54_P_27_27_0.5.json",
+    "pin": "cb30c75bcb38f5a0353596738b0e998b9c04738a",
+    "live": "cb30c75bcb38f5a0353596738b0e998b9c04738a",
+    "match": true
+  },
+  {
+    "N": 54,
+    "r": "1",
+    "path": "data/HEG3D/sc_54_P_27_27_1.json",
+    "pin": "43bea6682384b769de8256c0a2d05d6f93fb3bda",
+    "live": "43bea6682384b769de8256c0a2d05d6f93fb3bda",
+    "match": true
+  },
+  {
+    "N": 54,
+    "r": "2",
+    "path": "data/HEG3D/sc_54_P_27_27_2.json",
+    "pin": "da39069267431ea6f9abeef229d2b5f685d7f64f",
+    "live": "da39069267431ea6f9abeef229d2b5f685d7f64f",
+    "match": true
+  }
+]

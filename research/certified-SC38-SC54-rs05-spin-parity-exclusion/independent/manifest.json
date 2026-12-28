@@ -1,0 +1,20 @@
+{
+  "status": "independent FULL PASS",
+  "author": "845901ff3d219bfda59461a0ff9eb8036375428b",
+  "files": {
+    "pre": "651ba9476aadd7b967d97d8140f1f1eba6b4ba68",
+    "note": "22d619f7c34418858fed2ba0e6213f2e021be27a",
+    "source": "89c61b802bc2d0a4ed6ceea5aba41e61621006e3",
+    "code": "4b1afa03107c44badbc8a080ea64d38b73e846e8",
+    "rows": "779a07369b9105e206184b55bdd3e7fb8c141997",
+    "lower": "643348335955b7bd98a3ff3603dccda42b77edb4",
+    "upper": "b7aafce7457f72f7160d7cc87a4ba2b215494f5b",
+    "LWpeer": "cf99c9f501f8d1634229452c3a908639ef7de058",
+    "priorSC38": "39c329c10b6e765c0cfbbdbf02c56962091e89a5",
+    "independent.md": "0d3d1ccd018f0cf995e848660b6e1b28f9e22ce6",
+    "independent.js": "54507962a03bf046547ba9f054c1e4331050212e",
+    "independent-rows.json": "504db5de070d48fd4b5f66fa02693243e8b0bb7a",
+    "independent-momentum.json": "302f1695a8f38a220c565d19907b8a1fdc80359e",
+    "fresh-source.json": "08476c48a3f59d3301c2b7d0df4fdfc8036f3cdf"
+  }
+}

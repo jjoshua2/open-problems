@@ -1710,3 +1710,11 @@ Holstein/chain_30_P_f1_w0.5_g1.72337 literal g1.72336879396; far selected120 vs 
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_30_P_f1_w0.5_g1.72337 | −6.117032911004 t | −6.117032911004 | Full coherent far-residual profile expansion; accuracy gate nonwin |
+
+## Actual strong P30 full-domain Krylov rank2/rank3 (December 27)
+
+Actual one particle P30 t1 ω.5 literal g1.72336879396. Fixed previous far coherent trial, exact full displaced-polynomial states ψ,Rψ,R²ψ with R=H+6.117, not projected H powers: 237→545→849 profiles, M0..5 exact grouped identities, independent1691721 primary and639693 redundant contractions and213 exponential arguments. Rank2 U−6.117053575947 t (gain≥20.664942µt vs exact fine prior); rank3 selected U−6.117058264985 (gain≥25.353980µt), both material20µ pass. Equal-rank conventional unselected profile controls gain only .000123/.000247µt. Numerical finite ED−6.117065059999372, rank3 remaining6.795014372µt vs 5µ stretch nonwin, rank2 11.484052372µt. No numerical record or lower/phase. [Independent FULL PASS](research/certified-Holstein-P30-full-domain-Krylov-rank3/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_30_P_f1_w0.5_g1.72337 | −6.117058264985 t | −6.117058264985 | Full-domain actual Hψ/H²ψ Krylov signed coherent polynomial Rayleigh |

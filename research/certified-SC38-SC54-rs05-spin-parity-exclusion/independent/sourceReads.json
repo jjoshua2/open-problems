@@ -1,0 +1,74 @@
+[
+  {
+    "N": 38,
+    "r": "0.5",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "958e0778fb46340b4f68eed79a87c615bcf3fb39"
+  },
+  {
+    "N": 38,
+    "r": "0.5",
+    "ref": "main",
+    "sha": "958e0778fb46340b4f68eed79a87c615bcf3fb39"
+  },
+  {
+    "N": 38,
+    "r": "1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e"
+  },
+  {
+    "N": 38,
+    "r": "1",
+    "ref": "main",
+    "sha": "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e"
+  },
+  {
+    "N": 38,
+    "r": "2",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "33e12f5e1a4764732a2f37246bb1ec2c089e02ff"
+  },
+  {
+    "N": 38,
+    "r": "2",
+    "ref": "main",
+    "sha": "33e12f5e1a4764732a2f37246bb1ec2c089e02ff"
+  },
+  {
+    "N": 54,
+    "r": "0.5",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "cb30c75bcb38f5a0353596738b0e998b9c04738a"
+  },
+  {
+    "N": 54,
+    "r": "0.5",
+    "ref": "main",
+    "sha": "cb30c75bcb38f5a0353596738b0e998b9c04738a"
+  },
+  {
+    "N": 54,
+    "r": "1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "43bea6682384b769de8256c0a2d05d6f93fb3bda"
+  },
+  {
+    "N": 54,
+    "r": "1",
+    "ref": "main",
+    "sha": "43bea6682384b769de8256c0a2d05d6f93fb3bda"
+  },
+  {
+    "N": 54,
+    "r": "2",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "da39069267431ea6f9abeef229d2b5f685d7f64f"
+  },
+  {
+    "N": 54,
+    "r": "2",
+    "ref": "main",
+    "sha": "da39069267431ea6f9abeef229d2b5f685d7f64f"
+  }
+]

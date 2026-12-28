@@ -1,0 +1,25 @@
+{
+  "author": "483f2535f973b4c25297aadb13f9ea1950300503",
+  "note": "903b9705797f626e66a2ba0ed6ccb9c756280947",
+  "alternate": "e8c9ea655c1e5e7ba0a542bf7dd390d4aedba8c6",
+  "primary": [
+    "7b4656ae7771e9a04ee2ff5b2d10c327ee0bc17e",
+    "fdb8c5f5318bcf983ac7b2d64e9f5d42542ade89",
+    "0098fd54972f9e00ef74392818c860731a23aa10",
+    "e7a4c422c163dabdad0e280744ab09ba237dc0dd",
+    "130af16a89b03093bc13c9e8560009e51e02077f",
+    "327b939400c674108e324c0a08ad17f96385025c"
+  ],
+  "moment5": "24d7ad10f4b2f6092b0b87e65f7a248ae40cde46",
+  "identities": [
+    "691f9da24a0eee2708812bb835873076556b5288",
+    "67cbfacedcdd08dc609fa6a77200705829b26621",
+    "d40d3d4a1dca9a1fe6c085012b641fa45b2b91cf"
+  ],
+  "controlCode": "f08e4daf12f33a294db618a435778c1326002fdc",
+  "controlRows": "558a80f5b3f6acb85714b6f9f6389fc2e3bf0e32",
+  "evaluate": "1ac886b8053cf04c67096e089f3cd6434a4de628",
+  "ritzRows": "f1fa953c7cced0cc557fae3b3d0c3362d9be3bb3",
+  "sources": "e05b615290d4fbb850032b172ae2cbbb7fd159d1",
+  "basePeer": "d89c0764fb65ae5e41f2b7caac45c745dcd82b35"
+}

@@ -1,0 +1,10 @@
+function evaluateAlt(rows,m5,ctrl,ritz,cr,ref){
+const G=172336879396n,D=128n*10n**22n,S=10n**90n,T=10n**12n,fl=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),ce=(a,b)=>-fl(-a,b),E=new Map;
+function exp(d){if(E.has(d))return E.get(d);let n=G*G*BigInt(d),h=0n,k=1n;while(8n*n>D*k){h++;k*=2n}let x=[fl(n*S,D*k),ce(n*S,D*k)],t=[S,S],v=[S,S],low;for(let j=1n;j<=80n;j++){t=[fl(t[0]*x[0],S*j),ce(t[1]*x[1],S*j)];v=j%2n?[v[0]-t[1],v[1]-t[0]]:[v[0]+t[0],v[1]+t[1]];if(j===79n)low=v[0]}v=[low,v[1]];for(let j=0n;j<h;j++)v=[fl(v[0]*v[0],S),ce(v[1]*v[1],S)];E.set(d,v);return v}
+function sum(g){let l=0n,h=0n;for(let [d,c0]of g){let c=BigInt(c0),e=exp(d);l+=c*(c>=0n?e[0]:e[1]);h+=c*(c>=0n?e[1]:e[0])}return[l,h]}
+let M=[rows[0].sg,rows[1].sg,rows[2].sg,rows[4].sg,rows[5].sg,m5.hg].map(sum),sratio=10n**10n;if(M.some((x,i)=>x[0]<BigInt(ref.moments[i][0])*sratio||x[1]>BigInt(ref.moments[i][1])*sratio))throw Error("moment interval");
+function ray(q,mat,scale){let n=q.length,N=[0n,0n],H=[0n,0n];for(let i=0;i<n;i++)for(let j=0;j<n;j++){let c=BigInt(q[i])*BigInt(q[j]),[x,y]=mat(i,j);for(let k=0;k<2;k++){N[k]+=c*x[c>=0n?k:1-k];H[k]+=c*y[c>=0n?k:1-k]}}if(N[0]<=0n||H[1]>=0n)throw Error("norm");return{N:N.map(String),R:H.map(String),L:String(fl(H[0]*T,scale*N[0])-6117000000000n),U:String(ce(H[1]*T,scale*N[1])-6117000000000n)}}
+let out=[];for(let r of ritz){let n=r.q.length,B=2*n-1,x=ray(r.q,(i,j)=>{let k=i+j;return[M[k].map(v=>v*D**BigInt(B-k)),M[k+1].map(v=>v*D**BigInt(B-k-1))]},1n);if(x.L!==r.L||x.U!==r.U)throw Error("ritz");out.push({n,q:r.q,...x})}
+let cm=new Map;for(let r of ctrl){let [i,j]=r.index;cm.set(i+','+j,[sum(r.sg),sum(r.hg)])}let controls=[];for(let r of cr.out){let x=ray(r.q,(i,j)=>cm.get(Math.max(i,j)+','+Math.min(i,j)),D);if(x.L!==r.L||x.U!==r.U)throw Error("control");controls.push({n:r.q.length,q:r.q,...x})}
+let ck=0;for(let [d,l,h]of [...ref.exp,...cr.exp]){let x=exp(d);if(x[0]<BigInt(l)*sratio||x[1]>BigInt(h)*sratio)throw Error("exp");ck++}
+return{M:M.map(x=>x.map(String)),out,controls,expCount:E.size,checked:ck}}
