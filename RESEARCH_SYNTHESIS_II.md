@@ -665,3 +665,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Oriented overlap beats simple fidelity triangle in finite continuum density response
 
 [Independent FULL PASS](research/certified-HEG-SC14-N18-rs01-static-charge-response/independent/README.md): density trial HF and exact adjoint-back action allow signed oriented overlap bound, enabling heldout N18 static charge susceptibility lower to exceed25% free where both simple trace controls fail. Full Ewald trial form and f-sum upper preserve continuum scope. Interval still straddles free response, so avoid claiming actual enhancement or suppression.
+
+## Exact ground-state Temple proof sharpens finite Hubbard physics and energies together
+
+[Independent FULL PASS](research/certified-Hubbard-P10-U4-full-ground-Temple/independent/README.md): positive periodic odd population signed graph, explicit pure spin and pseudospin trial overlap, weighted tree codim-one comparison and residual Temple reduce interval to1e−15 total while proving unique S0 η0 K0 reflection even. Same residual gives finite staggered spin/charge and occupancy measures versus free. This is a genuine new dedicated ground certificate (not improved nominal printed Bethe value) and reuses exact unsigned connectivity plus full signed CAR, not finite phase inference.

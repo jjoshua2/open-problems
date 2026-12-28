@@ -1581,3 +1581,11 @@ Exactly16 conjugate Fourier pairs, AP signed hopping and full conditional cohere
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | HubbardHolstein/chain_32_A_e32_U1_w5_g2.23607 | −73.509277481701 t | −73.509277481701 | Exact number-projected AGP conditional coherent trial |
+
+## Actual P10 Hubbard U4 full ground Temple upper (December 27)
+
+Exact integer full finite trial and strongest weighted gap/Temple interval, U−5.834322635772544, improves prior physical O4+O4+O2 trial by at least1.099604893658544. Nominal printed numerical Bethe energy consistent within displayed precision, no new numerical record. [Independent FULL PASS](research/certified-Hubbard-P10-U4-full-ground-Temple/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Hubbard/chain_10_P_5_4 | −5.834322635772544 t | −5.834322635772544 | Exact signed full positive trial, Temple interval |

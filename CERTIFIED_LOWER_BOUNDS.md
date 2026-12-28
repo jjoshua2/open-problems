@@ -8448,3 +8448,11 @@ Actual J1J2/square_16_P_0.5 periodic4×4, physical spin J with raw Pauli total4�
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | J1J2/square_16_P_0.5 | -2117/4000 J/site | -4234/125 | J1J2-P16-A1-B1-FULL-RANK | ready; strict independently verified full finite symmetry rank lower |
+
+## Actual Hubbard P10 U4 full ground Temple energy and identity (December 27)
+
+Actual Hubbard/chain_10_P_5_4, periodic10 5+5, t1 U4. Exact full M0 positive ground q with physical signed CAR, complete63,504 words and705,600 directed links; independent pure S0 η0 overlap and eight-root weighted Poincaré reserve imply unique full-N ground and global gap≥.002323198956 t. Exact H² Temple gives L−5.834322635772545 physical total =−1166864527154509/2000000000000000 t/site, storage total −1166864527154509/200000000000000; U−5.834322635772544, width1e−15 total. New literal dedicated ground lower, independently checked active prior absence; nominal printed Bethe within display precision, not record. [Independent FULL PASS](research/certified-Hubbard-P10-U4-full-ground-Temple/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/chain_10_P_5_4 | -1166864527154509/2000000000000000 t/site | -1166864527154509/200000000000000 | HUB-P10-UNIQUE-PF-TEMPLE | ready; independently exact full finite Temple lower |
