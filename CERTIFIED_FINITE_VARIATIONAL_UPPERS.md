@@ -1774,3 +1774,11 @@ Actual Atom/C_q1_s1_none Z6 N5, fixed 14-orbital B donor; compare uniform 6/5 ex
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/C_q1_s1_none | −37.348125843535 Ha | −37.348125843535 | Full-Coulomb pure-doublet screened radial matched transfer |
+
+## Actual tilted18 t-J rank-seven exact rounded integer residual upper (December 28)
+
+Actual tJ/square_18_P_h2_J0.4, projected 8+8, periodic tilted NN, t1 J2/5, same tile seed and signed CAR. Full 1,969,110 basis, 36 physical NN edges, seven deterministic rounded integer residual vectors (not literal unrounded polynomial Krylov), all 28 Gram and 28 H5 entries, positive norm of fixed integer combination. Independent full source-scatter all seven H actions and 311,351,040 directed links, every basis inverse, all six rounding receipts, seven positive Bareiss Gram pivots and all five Rayleigh/gate ticks exact. Rank7 U−11.457818937327 t vs prior exact degree3 −11.173790022230, gain≥.284028915097 (locked .1 PASS). Rank4 rounded improvement .000661684362, rank5/6 gains .116539/.212375. Stretch .4 NONWIN, printed ED−11.86272 deficit≤.404901062673 >.1 NONWIN. Prior S≥6 floor gives separation≥1.040006337327, S≥5−11.5766736 below U by .118854662673; existing S≤5 unchanged. No actual ground spin, global optimum, new lower, phase or record. [Independent FULL PASS](research/certified-tJ18-rank7-integer-residual-refinement/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| tJ/square_18_P_h2_J0.4 | −11.457818937327 t | −11.457818937327 | Fixed exact signed rank7 rounded integer residual Rayleigh |
