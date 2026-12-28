@@ -1,0 +1,15 @@
+{
+  "status": "author frozen independent pending; primary pass, three prediction nonwins",
+  "prereg": "27aba8006820f8f5e2d2b8f85c523f40b154994f",
+  "prior": "9ee73910bfc0de57e4435bfec9651370d9ce9af8",
+  "priorQ": "b2a457b0dab669c53b6acdc53f78512d588ccc32",
+  "q": [
+    "6094cd24fe25b3448e88ba82818f9ea600013dd5",
+    "b4e9f0b495f48d53f186830faaed5db64bb6b2c6",
+    "c36f36b78de1327d10f50a11d45b6464cf9899e3"
+  ],
+  "checker": "a149ed1b2bfab3dcc920c143e502c977d9ad1743",
+  "rows": "590d856a321ef3c8f8fa811eb97f94417ac21d27",
+  "src": "da0ffcd1f55b1ce512c4b6e01b74b29955a25db2",
+  "note": "550e7f8998d8f001d6d7c28833f3dab829b98c81"
+}

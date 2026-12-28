@@ -861,3 +861,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## SO(4) joint spin/eta histogram sharpens spatial rank beyond marginals
 
 [Hubbard P10 independent PASS](research/certified-Hubbard-P10-SO4-balanced-histogram/independent/README.md): two-dimensional finite differences recover local irrep weights from joint spin/eta magnetization histogram, exact compressed purity bound and all balanced rank≥64. All13 classes improve marginal lower; prereg magnitude .03 only1/3 heldouts, preserve. Odd local quotient projective factor and signed fermion ordering matter; no SC/phase or generic depth.
+
+## Number histogram extends all-balanced entanglement lower beyond SU2 spin singlets
+
+[tV P16 independent PASS](research/certified-tV-P16-all-balanced-number-histogram/independent/README.md): fixed particle number gives block weights, purity≤Σp_n² and entropy≥H(p), nonzero weights imply rank. All6435 balanced cuts and three couplings exact; variance-only matched cap weaker, but heldout point prediction fails in three of nine and asymmetric count distribution invalidates naive symmetrization. No actual entropy ordering from lower bounds.
