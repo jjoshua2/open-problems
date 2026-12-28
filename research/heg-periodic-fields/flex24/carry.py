@@ -148,16 +148,46 @@ def analyze(y,z,old,label,seconds,mala):
     return report
 
 
+def checked_forecast():
+    path=OUTPUT/'predicted.json'
+    for p,d in read(path).items():
+        expect={f'mx{p}128r31A{i}1{t}' for i in (5,6,7,8) for t in (0,1)}
+        assert set(d['sources'])==expect
+        for k,h in d['sources'].items():
+            a=OUTPUT/f'change{k}.json'
+            assert sha(a)==h and read(a)['cfg']['fit']==sha(OUTPUT/f'angular{p}.json')
+    return sha(path)
+
+
+def codeid(p):
+    return dict(fit=sha(OUTPUT/f'angular{p}.json'),script=sha(Path(__file__)),forecast=checked_forecast(),
+                kernel=sha(Path('flex24/angular.cpp')),wrapper=sha(Path('flex24/angular.py')))
+
+
+def verify(d,p,n,r,i,t):
+    k=key(p,n,r,i,t)
+    c=d['source']
+    assert d['implementation']==codeid(p) and c['key']==k
+    assert c['manifest']==sha(Path('motion/data',k+'.json'))
+    assert c['day']==sha(Path('day/data',k+'.json'))
+    assert c['model']==sha(Path('day/data',f'mx{p}{n}r{r}Refit.json'))
+    if p=='C':
+        assert c['shift']==sha(Path('grid/data','shift'+k+'.json'))
+    stat=Path('motion/data','stats_'+k+'.json')
+    a=read(stat)
+    assert c['stats']==sha(stat) and c['streams']==a['streams']
+    assert c['ids']==a['motion']['chainIDs'] and c['model']==a['modelSHA256']
+
+
 def score(n,r,i):
-    forecast=sha(OUTPUT/'predicted.json')
     for p in 'GC':
         pack=candidate(p,n)
         for t in [0,1]:
             path=OUTPUT/('r'+key(p,n,r,i,t)+'.json')
-            code=dict(fit=pack[-1],script=sha(Path(__file__)),forecast=forecast,
-                      kernel=sha(Path('flex24/angular.cpp')),wrapper=sha(Path('flex24/angular.py')))
+            code=codeid(p)
+            assert code['fit']==pack[-1]
             if path.exists():
-                assert read(path)['implementation']==code
+                verify(read(path),p,n,r,i,t)
                 continue
             start=time.monotonic()
             x,y,b,old,provenance=inputs(p,n,r,i,t)
@@ -177,7 +207,7 @@ def score(n,r,i):
 def loadall():
     seen=set()
     cards={}
-    frozen=sha(OUTPUT/'predicted.json')
+    checked_forecast()
     for p in 'GC':
         for j in candidate(p,128)[3]['jobs']:
             register(j,seen)
@@ -192,9 +222,7 @@ def loadall():
                         k=key(p,n,r,i,t)
                         d=read(OUTPUT/('r'+k+'.json'))
                         c=d['source']
-                        assert c['stats']==sha(Path('motion/data','stats_'+k+'.json')) and c['key']==k
-                        assert d['implementation']['forecast']==frozen
-                        assert d['implementation']['fit']==sha(OUTPUT/f'angular{p}.json')
+                        verify(d,p,n,r,i,t)
                         register(c,seen)
                         cards[p,n,r,i,t]=d
     return cards
@@ -267,10 +295,11 @@ def compactpool():
                     val,se=z[p]['gainSmall']['value']
                     pred=frozen[p]['predictions'][str(r)]
                     results[p+'errors']={k:[val-v,np.hypot(se,e)] for k,(v,e) in pred.items()}
-                    def passed(tag):
-                        s=results[tag][p]['gainFull']
+                    def passed(tag,field):
+                        s=results[tag][p][field]
                         return bool(s['value'][0]>3*max(s['value'][1],s['maxBlockSE']))
-                    results[p+'passed']=all(passed(tag) for tag in ('R0','R1'))
+                    results[p+'passed']={k:all(passed(tag,k) for tag in ('R0','R1'))
+                                         for k in ('gainSmall','gainFull','extra')}
                 print(n,r,law,*[z[p]['gainFull']['value'] for p in 'GC'],z['gap']['full']['value'])
             out[str(n)]=dict(cells=grid,crossing=cross(grid))
     flags={d['source']['key']+law:a['flags'] for d in cards.values()
