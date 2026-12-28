@@ -1,0 +1,101 @@
+{
+  "scope": "exact rank gate and LDL reuse; cheap predictor strict NONWIN, sequential closure result; independent pending",
+  "prereg": "2b56d87f1cb37750ca74c48702e034844f3229ff",
+  "postlock": "0f7982c043424f4df18b0d6c76f0fd745f13318e",
+  "note": "3bb9e946d30ea21cd44c2f8180c2627dfe7c0ab0",
+  "code": "104e902fe43377be0bed3d881d683e7f36157fa7",
+  "rows": "a1514403257f43c5f6cc05aefaa3e2812a0502b7",
+  "syn": "09451246034e83db822d3f1cd1e67fbd7f0a11c2",
+  "inputs": [
+    {
+      "id": "P30 1.72337",
+      "moment": "53cf609793b4fbc48a26479af125e54d77f33c65",
+      "peer": "a17ac6f666719e078359c95d51939ef9d8292e28",
+      "increments": [
+        2,
+        3
+      ],
+      "threshold": "5000000",
+      "range": [
+        "-1000000000000",
+        "1000000000000"
+      ]
+    },
+    {
+      "id": "P30 1.51987",
+      "moment": "ce6b31027e9f40fbb8c880dee6de580f1f6c2273",
+      "peer": "5f662f85143367e77702fc1b3d1064d18a9d26b9",
+      "increments": [
+        2
+      ],
+      "threshold": "5000000",
+      "range": [
+        "-1000000000000",
+        "1000000000000"
+      ]
+    },
+    {
+      "id": "P30 1.40712",
+      "moment": "04a0c728a09ac890a97737459a948a5d84c7af89",
+      "peer": "a2a31f8bee0abc0f65220083a5aae9568670f3c0",
+      "increments": [
+        2
+      ],
+      "threshold": "5000000",
+      "range": [
+        "-1000000000000",
+        "1000000000000"
+      ]
+    },
+    {
+      "id": "P30 1.62481",
+      "moment": "803b05e0c3ec3fdbb07fe1c1f38fbb970be0ecb0",
+      "peer": "7751153ee79b0d830075ccce349e7258c13c4793",
+      "increments": [
+        2,
+        3
+      ],
+      "threshold": "5000000",
+      "range": [
+        "-1000000000000",
+        "1000000000000"
+      ]
+    },
+    {
+      "id": "tV36 P13",
+      "matrix": "da6dba72a71e0641a41d5f739279a7e6354fbb57",
+      "peer": "b4abef5045288d44c21a0777a38cfddd463542de",
+      "hs": "36",
+      "order": [
+        0,
+        2,
+        1
+      ],
+      "increments": [
+        2
+      ],
+      "threshold": "100000",
+      "range": [
+        "-30000000000000",
+        "-20000000000000"
+      ]
+    },
+    {
+      "id": "tJ18 rounded rank7",
+      "matrix": "e07e4618665da666b4da9e6a20123f216ce3f572",
+      "peer": "c60859c62e1ceeeb49c9bb89e320d204f80675ef",
+      "hs": "5",
+      "tri": true,
+      "increments": [
+        4,
+        5,
+        6
+      ],
+      "threshold": "50000000000",
+      "range": [
+        "-30000000000000",
+        "-5000000000000"
+      ]
+    }
+  ]
+}
