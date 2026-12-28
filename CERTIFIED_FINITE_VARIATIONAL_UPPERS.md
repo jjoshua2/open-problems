@@ -2226,3 +2226,12 @@ Actual Hchain/chain_6_O_R10_none, six open protons 10 bohr apart, neutral 3+3 fu
 | Actual instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Hchain/chain_6_O_R10_none | −3.000038771223650 Ha | −3.000038771223650 | Exact full 136D restricted eigencertificate |
+
+
+## Held-out Hchain H8 R10 253D deterministic eigencertificate, permanent marginal exchange (December 28)
+
+Actual Hchain/chain_8_O_R10_none, eight open protons 10 bohr apart, neutral4+4 all-electron continuum with nuclear repulsion; same frozen original 253 assignments/q. All575 nonidentity spin permutations included by exact positive envelope numerator sum of spin permanents and assignment marginals; exact identity subtraction before ceiling and both Hermitian orientations, not exact physical exchange integrals. Independent 60-digit direct/prolate kernels, bitmask permanent minors 99856 singleton/449352 same-spin pair marginals and sorted joint survival sums; exact literal controls all3080 H4,1024 H6,128 H8 directions, 9240/35840/73600 visits. All32131×3 matrix intervals nested and 506 strict positive pivots at 7-digit pole. **Restricted lowest (−4.000054350000,−4.000054333310874] Ha total**, 16.689126 nHa width, nearest seven decimals −4.0000543, no sigma. Eight-digit pole−4.000054335000 strict negative last pivot, conservative NONWIN (not physical bound). Same q upper gains63.2112 nHa over prior; published FermiNet−3.99988±.000024 total center higher by21.79166385925 µHa/atom, queued #542 center higher6.22986385925 µHa/atom (center only). No ground lower, new fit, measured verifier or accepted entry; queued PR unchanged. [Independent FULL PASS](research/qmbl-Hchain-H8-R10-deterministic-rank253/audit/README.md).
+
+| Actual instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Hchain/chain_8_O_R10_none | −4.000054333310874 Ha | −4.000054333310874 | Full exact 253D restricted finite eigenminimum certificate |
