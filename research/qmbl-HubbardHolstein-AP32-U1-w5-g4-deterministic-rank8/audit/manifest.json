@@ -1,0 +1,28 @@
+{
+  "status": "independent FULL PASS; public archive/maintainer pending",
+  "author": "b847f3e3feff62590fbeb414c395f7b5fa68ba2d",
+  "prelock": "3bfe3e007c4d43a6f17bcba74fa37f2c9387e46d",
+  "priorCommit": "01788c657e159ca9db025a00c7a995242c1dc07f",
+  "files": [
+    {
+      "name": "independent.js",
+      "sha": "d2eb1f558a173626ce80b2b03a8277107b48a4dc",
+      "chars": 10538
+    },
+    {
+      "name": "receipt.json",
+      "sha": "d2713535e23082bd770a8294df26b6dfa5336039",
+      "chars": 41460
+    },
+    {
+      "name": "README.md",
+      "sha": "0eedc017257e4d454ac9964be65447865981f5e8",
+      "chars": 6546
+    },
+    {
+      "name": "official-source.json",
+      "sha": "91b819803576196d7d45f3b24f6a6cb5238ca4ec",
+      "chars": 2933
+    }
+  ]
+}

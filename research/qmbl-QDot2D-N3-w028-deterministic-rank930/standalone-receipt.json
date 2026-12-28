@@ -1,0 +1,77 @@
+{
+  "instance": "QDot2D/harmonic_3_O_2_1_w0.28",
+  "method": "deterministic variational angular-balanced degree<=2 explicitly correlated Gaussian",
+  "dimension": 930,
+  "blockDimensions": {
+    "scalar": 236,
+    "pseudo": 74,
+    "m1": 128,
+    "m2": 182
+  },
+  "certifiedFiniteRitzInterval": [
+    "2.232169955439",
+    "2.232169955439544"
+  ],
+  "reportedEnergy": "2.23216995544",
+  "sigma": null,
+  "unit": "Ha total",
+  "checks": [
+    {
+      "block": "scalar",
+      "elapsedMs": 65346,
+      "ticks": [
+        "2456918057187334",
+        "2456918057187335"
+      ],
+      "gram": false,
+      "inertia": false,
+      "shift": "2.4",
+      "rescue": [
+        true,
+        true
+      ]
+    },
+    {
+      "block": "pseudo",
+      "elapsedMs": 12003,
+      "ticks": [
+        "2283659702368744",
+        "2283659702368745"
+      ],
+      "gram": true,
+      "inertia": true,
+      "shift": "2.25"
+    },
+    {
+      "block": "m1",
+      "elapsedMs": 12874,
+      "ticks": [
+        "2232169955439543",
+        "2232169955439544"
+      ],
+      "gram": true,
+      "inertia": true,
+      "shift": "2.232169955439",
+      "embeddedOriginal": [
+        "2232225524187223",
+        "2232225524187224"
+      ],
+      "negativeShift": {
+        "shift": "2.23216995544",
+        "pass": false
+      }
+    },
+    {
+      "block": "m2",
+      "elapsedMs": 47202,
+      "ticks": [
+        "2352999246213223",
+        "2352999246213224"
+      ],
+      "gram": true,
+      "inertia": true,
+      "shift": "2.33"
+    }
+  ],
+  "elapsedMs": 137426
+}

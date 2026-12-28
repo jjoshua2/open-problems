@@ -1,0 +1,188 @@
+{
+  "status": "PASS submission hygiene, full fresh standalone replay and prior independent exact physical proof retained",
+  "author": "e949c174746ac7bac5ba8944a956a770e4f6ec77",
+  "newRunner": "c093cb4b9041ead1f0de000df2b39384eafe3776",
+  "oldRunner": "9a5e19bf51b969e701eea75213b163626d140638",
+  "priorIndependent": "724a5092f91e776157cfa21e8e667917e6fa23ea",
+  "priorPublicCommit": "befd24f66277ef250372a7f3da852bbf4bceb7e0",
+  "prelock": "bfaa721323ee8160100ea1ecda76511690083ea1",
+  "source": "168bd1f8022dfc3d24c6d3b4f17c855a33a78eac",
+  "rules": "205e4f47964f390648b219da118705504f92b896",
+  "license": "b4ef87f2b60a214ca3eb2819f899940fb1ef0c2b",
+  "input": "fc163ca918aafa68df0cc19439652ae61ca7294c",
+  "actualGroundCap": "1d6dad7db456f1727ad3aa2a00dbb9713e15487a",
+  "freshFullRows": {
+    "scalar": "6169164fbd6dbc8e2ac0b0b53e20ee74f8ed5d4c",
+    "pseudo": "1936785036b83b2de4136dc95472da92f209c4dc",
+    "m1": "c94e797dd3decbd213b85de12a79421c87ab7971",
+    "m2": "21652ba14c265ecfc775c04932541e8670abc09d"
+  },
+  "freshComparison": [
+    {
+      "block": "scalar",
+      "eq": true,
+      "oldEq": true,
+      "elapsedMs": 66450,
+      "ticks": [
+        "2456918057187334",
+        "2456918057187335"
+      ],
+      "pole": "2.4",
+      "gram": false,
+      "inertia": false,
+      "scalarRescue": [
+        true,
+        true
+      ],
+      "negativeShift": null,
+      "primitive": 102594,
+      "cells": 27966
+    },
+    {
+      "block": "pseudo",
+      "eq": true,
+      "oldEq": true,
+      "elapsedMs": 11695,
+      "ticks": [
+        "2283659702368744",
+        "2283659702368745"
+      ],
+      "pole": "2.25",
+      "gram": true,
+      "inertia": true,
+      "scalarRescue": null,
+      "negativeShift": null,
+      "primitive": 8310,
+      "cells": 2775
+    },
+    {
+      "block": "m1",
+      "eq": true,
+      "oldEq": true,
+      "elapsedMs": 13111,
+      "ticks": [
+        "2232169955439543",
+        "2232169955439544"
+      ],
+      "pole": "2.232169955439",
+      "gram": true,
+      "inertia": true,
+      "scalarRescue": null,
+      "negativeShift": {
+        "pole": "2.23216995544",
+        "pass": false
+      },
+      "primitive": 28074,
+      "cells": 8256
+    },
+    {
+      "block": "m2",
+      "eq": true,
+      "oldEq": true,
+      "elapsedMs": 47576,
+      "ticks": [
+        "2352999246213223",
+        "2352999246213224"
+      ],
+      "pole": "2.33",
+      "gram": true,
+      "inertia": true,
+      "scalarRescue": null,
+      "negativeShift": null,
+      "primitive": 59502,
+      "cells": 16653
+    }
+  ],
+  "dimensionCensus": {
+    "matrices": 74,
+    "c0": 20,
+    "cpos": 54,
+    "minDet": 125,
+    "allPositive": true,
+    "monomials": 15,
+    "odd": 6,
+    "dimensions": 930,
+    "blockDims": {
+      "scalar": 236,
+      "pseudo": 74,
+      "m1": 128,
+      "m2": 182
+    },
+    "allIntegers": true
+  },
+  "summary": {
+    "instance": "QDot2D/harmonic_3_O_2_1_w0.28",
+    "method": "deterministic variational angular-balanced degree<=2 explicitly correlated Gaussian",
+    "dimension": 930,
+    "blockDimensions": {
+      "scalar": 236,
+      "pseudo": 74,
+      "m1": 128,
+      "m2": 182
+    },
+    "certifiedFiniteRitzInterval": [
+      "2.232169955439",
+      "2.232169955439544"
+    ],
+    "reportedEnergy": "2.23216995544",
+    "sigma": null,
+    "unit": "Ha total",
+    "checks": [
+      {
+        "block": "scalar",
+        "ticks": [
+          "2456918057187334",
+          "2456918057187335"
+        ],
+        "shift": "2.4",
+        "elapsedMs": 66450,
+        "gram": false,
+        "psd": false,
+        "scalar": [
+          true,
+          true
+        ]
+      },
+      {
+        "block": "pseudo",
+        "ticks": [
+          "2283659702368744",
+          "2283659702368745"
+        ],
+        "shift": "2.25",
+        "elapsedMs": 11695,
+        "gram": true,
+        "psd": true
+      },
+      {
+        "block": "m1",
+        "ticks": [
+          "2232169955439543",
+          "2232169955439544"
+        ],
+        "shift": "2.232169955439",
+        "elapsedMs": 13111,
+        "gram": true,
+        "psd": true
+      },
+      {
+        "block": "m2",
+        "ticks": [
+          "2352999246213223",
+          "2352999246213224"
+        ],
+        "shift": "2.33",
+        "elapsedMs": 47576,
+        "gram": true,
+        "psd": true
+      }
+    ],
+    "elapsedMs": 138832
+  },
+  "scope": [
+    "Verified original archived public runner byte-identical to original author blob; new runner common prefix 6875 characters, common suffix 42906 characters (exact embedded input/data and final invocation). Extracted new embedded input/data equals readable mirror exactly. Full Gaussian matrix builder, exact contracted trial and physical source unchanged; unchanged direct interval LDL, scalar residual proof, and original q embedding. New shifts computed only after q contraction: m1 down to 1e-12, scalar/pseudo/tensor down to centi-H* minus 5/3/2 units of that grid, original negative next-grid control. Require actual Gram/shift PSD (scalar independent residual rescue); min proved poles and min fresh witness uppers, fail if no common 11-decimal rounded value. Original unused input.proposal=2.232225524186875 remains in preserved input suffix; not read by executable and not literature/reference target. No active expected energy or target literals, no I/O, network, external reference, fit or optimizer.",
+    "Fresh hosted V8 full run of exact modified source, elapsed 138832 ms, not actual Node timing. All four complete nested math receipts identical to author hygiene and previous independent standalone receipts ignoring only timing and decimal formatting trailing zero in shifts. All 55650 cells, 198480 primitive visits, scalar direct conservative failures and exact residual rescue both pass, all other Gram/shift passes, m1 next-grid negative pivot fail exactly retained. Prior separate independent 125-digit integration, all-cell contractions, exact positivity and finite-space completeness proof 724a... remain applicable because scientific implementation and frozen data unchanged.",
+    "74 canonical positive Gaussian matrices (54 positive c,20 c=0), 15 Cartesian monomials degree≤2 with 6 odd-X at c=0, complete 930-dimensional space, orthogonal angular representative blocks scalar236, pseudo74, vector2×128, tensor2×182. No selected L, actual separate ground |L|≤2 floor for |L|≥3 2.397582417097251 H* exceeds U by .165412461657707; no actual L=±1 claim or exact physical continuum min. Physical 2D harmonic trap ω=7/25, Nup2/Ndn1, 1/r Coulomb, exact COM ground adds ω. Official source byte-matched live, §16.2 units effective Hartree total (runner machine label 'Ha total'; README correct H*, use explicit effective units in submission). Finite Ritz bracket exactly [2.232169955439,2.232169955439544], width .000000000000544 H*, unique rounded reported value 2.23216995544, sigma null. VMC gain≥.007330044560456; projected FN-DMC lower2σ nominal gain .001530044560456, no projected record/statistical contradiction or full-space rigorous lower.",
+    "Apache-2.0 SPDX in runner, LICENSE unchanged original blob, Node 18+ standalone no dependencies command node verify-angular.mjs. Actual Node invocation not performed; same ECMAScript source fully executed hosted V8. Current rule §8.3 allows deterministic finite variational eigenminimum with public pinned code/command and independent re-evaluation; no sampler/checkpoint. §16.1 angular caveat disclosed with complete included angular blocks and physical ground cap. New public fixed commit required before submission, maintainer eligibility/acceptance not assumed. No refs, PR, desktop or benchmark mutations."
+  ]
+}

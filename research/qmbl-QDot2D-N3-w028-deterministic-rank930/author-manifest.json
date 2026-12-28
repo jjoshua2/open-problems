@@ -1,0 +1,66 @@
+{
+  "status": "output hygiene author proof; independent modified-runner review pending",
+  "prelock": "bfaa721323ee8160100ea1ecda76511690083ea1",
+  "originalArchive": "befd24f66277ef250372a7f3da852bbf4bceb7e0",
+  "originalAuthor": "b3c497aa2fe8041c785cd69e3643f4aa0bf880f1",
+  "independentProof": "724a5092f91e776157cfa21e8e667917e6fa23ea",
+  "physicalGroundAngularCap": "1d6dad7db456f1727ad3aa2a00dbb9713e15487a",
+  "officialRules": "205e4f47964f390648b219da118705504f92b896",
+  "files": [
+    {
+      "name": "verify-angular.mjs",
+      "sha": "c093cb4b9041ead1f0de000df2b39384eafe3776",
+      "chars": 56440
+    },
+    {
+      "name": "standalone-receipt.json",
+      "sha": "2cff7a1a954f98cad947af020c4403a820775f8c",
+      "chars": 1544
+    },
+    {
+      "name": "comparison.json",
+      "sha": "4cd851d972a35746687272c691ef1049d2bcf3e0",
+      "chars": 992
+    },
+    {
+      "name": "official-source.json",
+      "sha": "168bd1f8022dfc3d24c6d3b4f17c855a33a78eac",
+      "chars": 29067
+    },
+    {
+      "name": "LICENSE",
+      "sha": "b4ef87f2b60a214ca3eb2819f899940fb1ef0c2b",
+      "chars": 11345
+    },
+    {
+      "name": "scalar-receipt.json",
+      "sha": "bc73bdfeef37fec3d76032d0bc2eba07d35d4672",
+      "chars": 486347
+    },
+    {
+      "name": "pseudo-receipt.json",
+      "sha": "d9b457f5b45533dd2b393c275929a10ce6fd535b",
+      "chars": 36865
+    },
+    {
+      "name": "m1-receipt.json",
+      "sha": "54d6e76362f29784ce9f656090d1f13639a08a95",
+      "chars": 125716
+    },
+    {
+      "name": "m2-receipt.json",
+      "sha": "ba25f10e8d3bcdeeaeaa48d260a59d5c4697ca55",
+      "chars": 89016
+    },
+    {
+      "name": "README.md",
+      "sha": "cd0f1d4200c20592791b5cf5ba993bcb7aeb6be5",
+      "chars": 4706
+    },
+    {
+      "name": "input.json",
+      "sha": "fc163ca918aafa68df0cc19439652ae61ca7294c",
+      "chars": 42769
+    }
+  ]
+}

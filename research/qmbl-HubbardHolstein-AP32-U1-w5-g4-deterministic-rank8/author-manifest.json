@@ -1,0 +1,23 @@
+{
+  "lock": "3bfe3e007c4d43a6f17bcba74fa37f2c9387e46d",
+  "priorCommit": "01788c657e159ca9db025a00c7a995242c1dc07f",
+  "priorRawParts": [
+    "331ea597a4729aca336bb7d0f4e627f8021d8ace",
+    "c87482af14cb51024d22bd99a2ba37c5b7ac1d0f",
+    "be2441c93247a9b908baaf23b10f4ce44bce6371",
+    "c56e2f2c07c798ceff8774975b0b4185c7a952df",
+    "70429d67993eb43284a426516ef677d776c6484c"
+  ],
+  "README.md": "76385af5acbbcc89a2a3da6e0af4a763b7183113",
+  "LICENSE": "b4ef87f2b60a214ca3eb2819f899940fb1ef0c2b",
+  "NOTICE": "729b92634633b9ad875a90f63052b4935349f070",
+  "solve.py": "3071177a0c44777ee969b3e082b7faf70c9606c4",
+  "solve.mjs": "a962ac709a6273f97d5b0ead4a3be3bc5cea188c",
+  "hosted-result.json": "68ef2eaea5071fc569eee4107586f12610cb76b6",
+  "source-receipt.json": "4f019a18e9fef995585a72bdcff6c9cf8fe0e98f",
+  "witness1.part": "0cd9327f09b0b619b9cbd94505cabb135b1a9455",
+  "witness2.part": "52c4fa0fac35a744dcd2a2ad87f83427d5bd2114",
+  "witness3.part": "a6775e63925fe5efe751db106f4c1008f1b06d23",
+  "witness4.part": "cf6222625b3ebbee82ed13961108f91ed1cd4620",
+  "witness5.part": "e47efde61cd149c9fa21c11addccfa1538085bae"
+}

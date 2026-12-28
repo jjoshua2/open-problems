@@ -1,0 +1,68 @@
+[
+  {
+    "block": "scalar",
+    "oldKeys": [
+      "block",
+      "elapsedMs",
+      "receipt",
+      "scalarRescue"
+    ],
+    "newKeys": [
+      "block",
+      "elapsedMs",
+      "receipt",
+      "scalarRescue"
+    ],
+    "equal": true,
+    "diff": []
+  },
+  {
+    "block": "pseudo",
+    "oldKeys": [
+      "block",
+      "elapsedMs",
+      "receipt"
+    ],
+    "newKeys": [
+      "block",
+      "elapsedMs",
+      "receipt"
+    ],
+    "equal": true,
+    "diff": []
+  },
+  {
+    "block": "m1",
+    "oldKeys": [
+      "block",
+      "elapsedMs",
+      "receipt",
+      "embeddedOriginal",
+      "negativeShift"
+    ],
+    "newKeys": [
+      "block",
+      "elapsedMs",
+      "receipt",
+      "embeddedOriginal",
+      "negativeShift"
+    ],
+    "equal": true,
+    "diff": []
+  },
+  {
+    "block": "m2",
+    "oldKeys": [
+      "block",
+      "elapsedMs",
+      "receipt"
+    ],
+    "newKeys": [
+      "block",
+      "elapsedMs",
+      "receipt"
+    ],
+    "equal": true,
+    "diff": []
+  }
+]
