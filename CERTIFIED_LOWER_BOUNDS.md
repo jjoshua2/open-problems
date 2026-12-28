@@ -8728,3 +8728,12 @@ Actual J1J2/square_16_P_0.65 periodic4×4 16 spin-half, J1=1,J2=13/20, physical 
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | J1J2/square_16_P_0.65 | -4315059792554297/8000000000000000 J/site | -4315059792554297/125000000000000 | J1J2-P16-A1-B1-TEMPLE-RESIDUAL | ready; exact independently verified full finite Temple lower |
+
+
+## H2 R15 physical radial-shell projected continuum Temple refinement (December 28)
+
+Actual Hchain/chain_2_O_R15_none, two fixed protons R15 bohr, 1up1down full continuum with nuclear repulsion. Same prior exact physical both-even ground sector and E1≥−601993/750000 pole applies only to explicit projected ψ+Sψ, not nonsym upper; identical frozen 479-monomial q, no fit/new gap. Current prior L−1.000000711092, U−1.000000625101506. New exact parity radial regrouped P0² norm via Beta/Gamma integrates all signed polynomial terms, independent 3,724,797 products/86,065 keys/all28 coefficients, all nine exact prolate moments unchanged. 522 disjoint radial shells (521 finite+entire infinite tail), alternate80-digit exp/Gamma, all nonnegative directed mass and remainder intervals; local Minkowski within each shell replaces global Cauchy while preserving physical full-domain near/far Coulomb remainder and projection factor, no cutoff. Old direct residual² bound7.984775346946009e−9→7.151926907691915e−9; same projected norm/mean/pole. **New rigorous physical L−1.000000702651 total (−.5000003513255 Ha/e)**; strict gain8.441nHa, unchanged U gives full physical interval [−1.000000702651,−1.000000625101506] width77.549494nHa vs85.990494nHa, 9.8162% closure, prelocked25% material NONWIN. Valid stronger lower nonetheless; width below printed VMC sigma100nHa only, not robust band agreement/exclusion. No new upper, gap, state, phase, unrestricted femto precision or accepted record. [Independent FULL PASS](research/certified-H2-R15-radial-shell-projected-Temple/independent/README.md), author8ad90360ba8fcfae835b579bca5aab37a21ed46d peerff9e6bbf0bfafc10dc04a685a52ebbe2f1b65e8c.
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_2_O_R15_none | -1000000702651/2000000000000 Ha/e | -1000000702651/1000000000000 | H2-33D-RADIAL-SHELL-PROJECTED-TEMPLE | ready; strict independently verified physical lower, 25% material NONWIN |

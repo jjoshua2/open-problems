@@ -1,0 +1,11 @@
+{
+  "kind": "independent FULL PASS H2 R15 radial-shell physical Temple lower 25% material NONWIN",
+  "authorRunner": "8fe5ed41d49d2c23ccb99d39f18196cce23f7613",
+  "authorReceipt": "fc9252b71295dc5f90bbffa63f79f419690c9759",
+  "source": "77e250eba936ea906cee3f46def79357d632c21e",
+  "priorPeer": "80dcc812a11cfda7bd8aa0037ec10530b6b843bc",
+  "priorWitness": "2e73c486d742029b6fb4fccef51f466836403f7e",
+  "code": "cf80e60d5bb20f11d49fc049f8522b16d16e6c5e",
+  "receipt": "ffdc296ba923acb5f6761df1490462fc8aaa3388",
+  "note": "68c51b4e3d40fcfc4e490dbee44557d00d3d9fc5"
+}
