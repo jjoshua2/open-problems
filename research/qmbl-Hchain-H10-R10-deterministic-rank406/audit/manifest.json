@@ -1,0 +1,13 @@
+{
+  "kind": "independent FULL PASS H10 R10 406D seven-digit PASS eight-digit NONWIN",
+  "prelock": "fa81aef6cbb11e930e4807c4dcfc9fdb9a7390bd",
+  "authorRunner": "3a92eba140f2a500b6ebaea2aba6d1f922daba84",
+  "authorReceipt": "adf1dc529df8ff5bccba810ec90d2da1222bd695",
+  "source": "c347a2d6842a7e1a836e937e80b75f96efb3b9af",
+  "code": "23ff3efeae9d688b5d2c6b0d5b42e4223ccbdd45",
+  "receipt": "a101ee5d06216c8d19856284d7bdce7101b57398",
+  "matrixReplay": "f6214f7eb3b41323720a99cb874af5d03170470c",
+  "note": "09a11e45ca9b90a311c997e4c545d4c57fc32243",
+  "priorH8": "a25d39678d53234cff497734f8feabadd5dcd27b",
+  "priorPR589": "1ebab50a5851dc80d073d43b28f770d88f6afa09"
+}

@@ -2235,3 +2235,12 @@ Actual Hchain/chain_8_O_R10_none, eight open protons 10 bohr apart, neutral4+4 a
 | Actual instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Hchain/chain_8_O_R10_none | −4.000054333310874 Ha | −4.000054333310874 | Full exact 253D restricted finite eigenminimum certificate |
+
+
+## Held-out Hchain H10 R10 406D deterministic eigenminimum completes chain transfer (December 28)
+
+Actual Hchain/chain_10_O_R10_none, ten open protons 10 bohr apart, neutral5+5 full all-electron continuum including nuclear repulsion, same 406 assignments and frozen q. All 14,399 nonidentity spin permutations included via exact envelope numerator permanent/marginals (2,379,319,558 represented directional nonidentity terms), no physical exchange sign cancellation. Independent alternate60-digit Fourier/prolate, independent permanent minors14641 descriptors,366025 singletons/2928200 double marginals, all H4/H6/H8 explicit controls. Reproduced actual82,621×3 interval cells,165242 directions and all1218 author row fingerprints; 812 strict Gram/shift pivots at seven-digit boundary. **Restricted lowest (−5.000069950000,−5.000069894326339] Ha total**, width≤55.673661 nHa, nearest7 −5.0000699 and null sigma. Eight-digit lower−5.000069895000 first405 pivots positive, last negative, conservative NONWIN; no extra tuning. Same q upper gain≥142.238272 nHa over prior tighter envelope. FermiNet listed −4.9998±.00002 total, certified trial upper below central26.9894326339 µHa/atom; #589 open center−.4999998904/atom, difference7.0990326339 µHa/atom, center only. No full-space ground lower, fitted state, measured sampler or accepted record, queued PR unchanged. [Independent FULL PASS](research/qmbl-Hchain-H10-R10-deterministic-rank406/audit/README.md).
+
+| Actual instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Hchain/chain_10_O_R10_none | −5.000069894326339 Ha | −5.000069894326339 | Exact full 406D restricted eigenminimum |

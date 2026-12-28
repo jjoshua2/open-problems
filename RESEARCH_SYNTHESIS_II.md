@@ -1314,3 +1314,8 @@ This controlled material gain is still below the stronger nominal reference in q
 ## One fixed threshold strengthening passes after held-out square Schur transfer (December 28)
 
 [Same N10 U2 square](research/certified-Hubbard-square16-N10-U2-gap-quarter/independent/README.md), U−20.875 unchanged; single prelocked E=−20.625 instead of −20.775. All17 nonempty P weighted Schur denominator/matrices renewed exactly, same P counts and all child couplings; free/scalar nonwins retained. Whole physical unique S0K0 and first gap>.25t, vs earlier>.1. One targeted stronger gap result, not adaptive threshold search, no optimization or new excitation identity.
+
+
+## H10 heldout completes exact Hchain R10 deterministic finite-minimum sequence (December 28)
+
+H4/H6/H8/H10 all independently qualified, frozen original strong q, finite ranks55/136/253/406, report precision8/8/7/7 decimals, 8-digit nonwins at H8/H10 preserved. [H10 406D](research/qmbl-Hchain-H10-R10-deterministic-rank406/audit/README.md) exact factored positive envelope sums represent all 2,379,319,558 directional nonidentity terms with 14,641 spin descriptors; independent bitmask permanents/marginals and all247,863 interval-field checks, 812 pivots. Strict 55.673661 nHa finite interval. This transfer demonstrates exact numerators over increasing group size and improves deterministic qualification without replacing the best trial, while increasing interval widths as exchange grows. Actual Node hardware timing not asserted, no broad speed claim beyond proven combinatorial reduction. All four are stronger than own respective queued central estimates; no measurement or acceptance, no unrestricted ground lower. No larger run needed for this prescribed sequence.
