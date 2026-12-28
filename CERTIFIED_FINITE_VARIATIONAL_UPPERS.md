@@ -2145,3 +2145,12 @@ Actual LiH-BFD same frozen rank326 basis including successful covalent geminal. 
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Molecule/HLi-R3.01392_q0_s0_none_bfd | −.782467723341 Ha | −.782467723341 | Exact scalar nonlocal continuum matched ordinary rank327 upper, secondary endpoint only |
+
+
+## Actual HH O32 U=.4 multivariate Schur predictor: material energy nonwins
+
+Actual HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.5 open32 fixed16+16, unchanged exact prior Slater+displaced rank2 trial U−54.380540200330, three fixed projected residual directions raw common quadratic, diagonal quadratic, local quartic. Exact physical full oscillator Weyl mixed overlaps and 465 bond contractions; all7 tangent subsets with S,K SPD. For base norm N and tangent Gram S/curvature K/coupling b, exact finite-span gain g=bᵀ(K+gS)^−1b/N, decreasing nonnegative map for g≥0, fixed outward repeated interval bounds. Prelocked and moment-only prediction structurally frozen before seven exact projected Ritz solves (no external timestamp claim). All ranks rigorously separated, best rank2 local4 also overlap comparator; selected raw+quartic best rank3 vs ordinary raw+diag. All seven independent projected exact gains/witness ticks, predictor max point-relative error≤.030973% (<10% PASS). Strongest rank4 U−54.381093290784 gain≥.000553090453 t <.005 primary NONWIN, nominal DMRG−55.104 no sigma and remaining .722906709216. Best rank2−54.380900834517; selected rank3−54.381092200853 incremental .000191366335<.001 NONWIN; ordinary rank3−54.380720521556 matched edge .000371679296<.001 NONWIN; all3 vs best2 adds only .000001089930. Every material target misses even with exact projected minima, not general global obstruction. Independent 1024 projector rational entries/31 hops,465 Weyl contractions,2080 candidate entries,539 peer intervals and all7 LDL/explicit witnesses exact. The predictor accurately screens small matrices once costly moment bank is computed; no actual time saving or more general ranking advantage. Retain strict best secondary upper only, no physical ground lower, phase or accepted record, no sweep. [Independent FULL PASS on material NONWIN](research/certified-HH-O32-U04-multivariate-Schur-residual-nonwin/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.5 | −54.381093290784 t | −54.381093290784 | Exact full oscillator joint rank4 trial, secondary strict upper only |

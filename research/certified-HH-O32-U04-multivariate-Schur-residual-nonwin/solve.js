@@ -1,0 +1,9 @@
+function solve(m){
+const F=BigInt(m.F),T=10n**12n,G=m.G.map(r=>r.map(BigInt)),H=m.H.map(r=>r.map(v=>v.map(BigInt)));
+const A=(x,y)=>[x[0]+y[0],x[1]+y[1]],N=x=>[-x[1],-x[0]],D=(x,y)=>A(x,N(y)),sc=(x,n)=>n>=0n?[x[0]*n,x[1]*n]:[x[1]*n,x[0]*n],mul=(x,y)=>{let v=x.flatMap(a=>y.map(b=>a*b)).sort((a,b)=>a<b?-1:a>b?1:0);return[v[0],v[3]]},sum=x=>x.reduce(A,[0n,0n]);
+function det(x){if(!x.length)return[1n,1n];let s=[0n,0n];for(let j=0;j<x.length;j++){let m=x.slice(1).map(r=>r.filter((_,k)=>k!==j)),t=mul(x[0][j],det(m));s=A(s,j%2?N(t):t)}return s}
+let pd=x=>x.every((_,i)=>det(x.slice(0,i+1).map(r=>r.slice(0,i+1)))[0]>0n),fl=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),ce=(a,b)=>-fl(-a,b);
+let out=[];for(let sub of [[0,1],[0,2],[0,3],[0,1,2],[0,1,3],[0,2,3],[0,1,2,3]]){let mat=t=>sub.map(i=>sub.map(j=>D(sc(H[i][j],T),[F*t*G[i][j],F*t*G[i][j]]))),L=-55000000000000n,U=-54000000000000n;if(!pd(mat(L)))throw Error("L");if(det(mat(U))[1]>=0n)throw Error("U");while(U-L>1n){let t=(L+U)/2n,s=mat(t);if(pd(s))L=t;else if(det(s)[1]<0n)U=t;else throw Error("uncertain shift")}
+let M=mat(U),mid=M.map(r=>r.map(v=>(v[0]+v[1])/2n)),Dt=mid.slice(1).map(r=>r.slice(1)),point=x=>det(x.map(r=>r.map(v=>[v,v])))[0],ad=Dt.map((r,i)=>r.map((_,j)=>{let y=point(Dt.filter((_,k)=>k!==j).map(r=>r.filter((_,k)=>k!==i)));return(i+j)%2?-y:y})),q=[point(Dt),...ad.map(r=>-r.reduce((s,x,j)=>s+x*mid[j+1][0],0n))];let den=0n,num=[0n,0n];for(let i=0;i<sub.length;i++)for(let j=0;j<sub.length;j++){let v=q[i]*q[j];den+=v*G[sub[i]][sub[j]];num=A(num,sc(H[sub[i]][sub[j]],v))}if(den<=0n)throw Error("norm");let ray=[fl(num[0]*T,F*den),ce(num[1]*T,F*den)];if(ray[1]>U)throw Error("witness fails");out.push({sub,span:[L,U].map(String),ray:ray.map(String),q:q.map(String),norm:String(den),num:num.map(String),pdL:true,negativeDetU:det(M).map(String)})}
+return out;
+}

@@ -1,0 +1,51 @@
+{
+  "author": "96d4b9d95934a04b190a12df441b389dce896a2e",
+  "files": {
+    "README.md": "7f0cacc79baf74eb8a9f2046b781c7b565ee185d",
+    "peer.js": "f796bd8056e5a735958f7ef4ed86dc2e349b56eb",
+    "peer-rows.json": "609f9a35b2fb7bff91cf766cf0939b6d17190dc8",
+    "source.json": "dd85e7c072fe84c6f8c11930b4a050e5ece55baa"
+  },
+  "prelock": "e09674a355c996417be1d294f04b62e72c67acb0",
+  "predictionReceipt": "7037bdca35320d9eb4fea45b4b7e26e58a23f806",
+  "prior": {
+    "author": "b616595f5a0dc94ebbb89e1edf8f980a82228e27",
+    "B": "a14c32d16b39dd1f71df268f7b5eb0449adc728e",
+    "A": "0f01a2905770d759b5fa14b0031c8411de775906",
+    "rows": "49faf6003066e2ab1a8ea7cfdfbd18a300c6d8c9"
+  },
+  "source": {
+    "main": "dd85e7c072fe84c6f8c11930b4a050e5ece55baa",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/HubbardHolstein/chain_32_O_e32_U0.4_w0.5_g0.5.json"
+  },
+  "status": "Independent FULL PASS, predictor exact at frozen moments, all three material gates NONWIN, not efficiency test",
+  "checks": {
+    "projector": 1024,
+    "hops": 31,
+    "overlapRows": 465,
+    "candidateEntries": 2080,
+    "intervals": 539
+  },
+  "ranking": {
+    "rank2Best": "local4",
+    "overlapRank2Best": "local4",
+    "rank3Selected": [
+      "raw2",
+      "local4"
+    ],
+    "rank2Separated": true,
+    "rank3Separated": true,
+    "predictedPhysicalMaterial": false,
+    "predictedIncrementMaterial": false,
+    "predictedMatchedMaterial": false
+  },
+  "results": {
+    "bestU": "-54.381093290784",
+    "gain": ".000553090453",
+    "increment": ".000191366335",
+    "matched": ".000371679296",
+    "rank4Extra": ".000001089930",
+    "relativePErrorPercentUpper": ".030973"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "lock": "e09674a355c996417be1d294f04b62e72c67acb0",
+  "predictionReceipt": "7037bdca35320d9eb4fea45b4b7e26e58a23f806",
+  "prior": "b616595f5a0dc94ebbb89e1edf8f980a82228e27",
+  "README.md": "a63b3afe3dd6d63d0bf3b16c0969a233e75f3369",
+  "moments.js": "1df21d476e0ec3861c732994862d3822105ae7aa",
+  "screen.js": "fd8745a5812ab1184a0f706f7dc7f96316f8879e",
+  "solve.js": "b53ff2835a719b0ecea0ec94073631d2431071ed",
+  "source.json": "553e7c510e63a68a3ee1f16e4dacb72c2648e602",
+  "prior-B.json": "a14c32d16b39dd1f71df268f7b5eb0449adc728e",
+  "prior-A.json": "0f01a2905770d759b5fa14b0031c8411de775906",
+  "prior-rows.json": "49faf6003066e2ab1a8ea7cfdfbd18a300c6d8c9",
+  "prior-projector.js": "6a72b9220212938de5e7212060508cd91f04b360",
+  "result.json": "2a487c1ee3ca15ac067506757ee8c28834775ef7",
+  "moment-rows/0.txt": "590c1037e3fb089a3e29dd3654f3140bd054907b",
+  "moment-rows/39000.txt": "06de283f5593931b570a70d649bb8a4c9e85492f",
+  "moment-rows/78000.txt": "ddd4ec59b90249f28a037b6ea5f828afafa6c3b5",
+  "candidate-moments.json": "bd1825c854c5cd293d082b3c8e655da102553a66"
+}
