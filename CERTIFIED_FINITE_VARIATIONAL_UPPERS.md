@@ -1814,3 +1814,11 @@ Exact fixed integer residual scheme from unchanged q0, mandatory rank10 reproduc
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | tJ/square_18_P_h2_J0.4 | −11.616319964093 t | −11.616319964093 | Fixed rank14 rounded signed residual Rayleigh, material gates nonwin |
+
+## Actual tV square36 P13 V1 second exact Jacobi residual round (December 28)
+
+Original fixed previous rank3 U−22.073603528715; exact compact integer rescaling reconstructs all68803 old support rows, actually increases Rayleigh by [.644608,.644609] pico-t (no hidden improvement). Full exterior census16 buckets 5,304,737 nonzero masks; exact fixed top32768 tie rule, independent alternate threshold/reversed CAR all stats and rows including tied next. Full 101571-mask union, 7,973,020 directed links, all32 exact G/A components and four fixed rays, restricted pole and Bareiss independently match. Ordinary rank3 U−22.074683278197, Jacobi rank3 −22.074728339148, shared rank4 **−22.074728356752** t, guaranteed gain≥.001124828037220 (material .001 PASS). Printed VMC−22.074943902768254±.000236304482702: remaining .000215546015578 <1σ, locked2σ proximity PASS; printed ED−22.07737235783086 deficit .002644001078184 >.001 stretch NONWIN. Internal only +9.8498µt nonwin. Restricted rank4 gain vs Jacobi only [.017603,.017605]µt submaterial. No actual E0 lower, accepted record, phase claim or assertion ED agreement. [Independent FULL PASS](research/certified-tV36-P13-V1-second-Jacobi-residual-round/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| tV/square_36_P_13_1 | −22.074728356752 t | −22.074728356752 | Second full signed fixed Jacobi residual rank4 |

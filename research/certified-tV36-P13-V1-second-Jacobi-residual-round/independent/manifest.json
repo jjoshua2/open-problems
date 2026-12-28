@@ -1,0 +1,26 @@
+{
+  "author": "3e27aed6ced324527c424d9c7348803431bdf08a",
+  "title": "tV36 P13 V1 one-round exact residual-selected upper",
+  "files": {
+    "prereg": "46cf87ef8329b066f8faf594e37c2aca153b0c92",
+    "source": "17bd519728e14eca7ae6cf91fcd2ab32a85875ac",
+    "sourceRead": "4b35ac38b9b11118a458b984b966620f3efe05c9",
+    "prior": "6740a1a6a8b01ba170f5203e4f453637a2bbdbcf",
+    "priorPeer": "b4abef5045288d44c21a0777a38cfddd463542de",
+    "seed": "6393ffbd1cb23ffd88864314ec48d8089d4bdbe3",
+    "seedRound": "8f37ae72f3ad027d054d8e90b260211904c8fee3",
+    "selection": "bde29206846fccf04f69e0b8a345e5bef741e50e",
+    "censusCode": "0d69e7a87fdaa348b33b367d7238bc87d5d4bb94",
+    "momentCode": "b0b33b77fcc734ae7f34df25ed6325cd120cb00c",
+    "moments": "75b6852213098819bded4c4a05e77249f324a0f3",
+    "fitCode": "9f5fefe60e688c85586488e92d8e5355f39069f1",
+    "fits": "78b71025df8b8591ebbdb90cfaaf0c2454e1de75",
+    "gateCode": "ee0d070a3c5d7d66b99c5428d673f7abaf63c88a",
+    "gates": "a2b65760c0079751cb152fdf27bcc8b6a5a30df1",
+    "comparisons": "3c4cbf38df36ba403c1e089bad71d6583ffa1f97",
+    "README": "0883552aaf394dadc92fd033479c2a36a4cbc335"
+  },
+  "independent.js": "700ed28d430ea52b73d29c4985ce7bddbe14aa77",
+  "independentRows.json": "a70cb21f211aa10f2d77e71765c0411921e5b910",
+  "INDEPENDENT.md": "3f0ad8223a2516aa37c3cb242af540e25acf8cb2"
+}

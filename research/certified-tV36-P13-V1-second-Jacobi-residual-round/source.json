@@ -1,0 +1,619 @@
+{
+  "model": "tV",
+  "lattice": "square",
+  "n_sites": 36,
+  "boundary": "P",
+  "params": {
+    "Nf": 13,
+    "V": 1
+  },
+  "instance_id": "tV/square_36_P_13_1",
+  "rows": [
+    {
+      "energy": -22.07737235783086,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 13,
+      "einf": 8.914285714285715,
+      "v_score": null,
+      "method": "ED",
+      "ansatz": null,
+      "method_detail": "",
+      "method_as_published": "Exact diagonalization",
+      "family": "other",
+      "bound_type": "exact",
+      "bound_type_reason": "exact diagonalization|ex",
+      "reference": "Autoregressive neural Slater-Jastrow ansatz for variational Monte Carlo simulation, SciPost Phys. 14, 171 (2023), arXiv:2210.05871 (Table 3, row 'Lancos ED (QuSpin)', V/t = 1: -22.07737235, the stored energy to eight decimals; the stored digits are Imelda Romero's QuSpin Lanczos, uploaded to VarBench by Dian Wu, 0cd8268, 2022-12-23) [code](https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_1/ed_lattice_symmetries.sh)",
+      "source": "varbench@2024-10-22",
+      "provenance": "imported",
+      "baseline": true,
+      "corrections": [
+        {
+          "field": "reference",
+          "to": "Autoregressive neural Slater-Jastrow ansatz for variational Monte Carlo simulation, SciPost Phys. 14, 171 (2023), arXiv:2210.05871 (Table 3, row 'Lancos ED (QuSpin)', V/t = 1: -22.07737235, the stored energy to eight decimals; the stored digits are Imelda Romero's QuSpin Lanczos, uploaded to VarBench by Dian Wu, 0cd8268, 2022-12-23) [code](https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_1/ed_lattice_symmetries.sh)",
+          "reported_as": "Table 3 (System: L = 6, Np = 13), row 'Lancos ED (QuSpin)': -27.93340531 -27.34054415 -22.07737235 -7.92802624 (V/t = 0.01, 0.1, 1, 10)",
+          "location": "arXiv:2210.05871v4 Table 3 (p. 32; new in v4, 2023-03-14), methods text 'The Lanczos exact diagonalization was carried out using the Quspin package [80, 81], restricting to the momentum sectors which contain the ground state'",
+          "version_read": "arXiv:2210.05871 v1, v3, v4 (pypdf layout, sources in the run); VarBench git history (qmbl-runs/qmbl-verify-2026-09-29/varbench-history, git log -S / git show), read 2026-10-02",
+          "conversion": "none (citation)",
+          "checked_on": "2026-10-02",
+          "reason": "The linked ed_lattice_symmetries.sh restricts the basis to lattice-symmetries sector 0 for both translations, both mirrors and the transpose (nk2ls.py lines 214, 245-254), and the stored number predates the link: it came from a QuSpin Lanczos run whose script is not in varbench/methods (VB4). The same value is printed, truncated to eight decimals, in Table 3 of the SciPost paper (row 'Lancos ED (QuSpin)'). The row cites the printing paper beside the link; the number keeps its digits. The row is the instance's only exact reference. Ruling E5 (2026-10-02, reworded 2026-11-26): an exact row cites the printing paper beside the link; the link stays and no row is flagged.",
+          "source_entry": "VB4-tfising-tv#45 (qmbl-verify 2026-09-29, ambiguous); ruling E5, 2026-10-02",
+          "from": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_1/ed_lattice_symmetries.sh)"
+        },
+        {
+          "field": "peer_reviewed",
+          "to": true,
+          "reported_as": "\"Received 13-10-2022 Accepted 18-04-2023 Published 27-06-2023\", \"Published by the SciPost Foundation\", doi:10.21468/SciPostPhys.14.6.171",
+          "location": "journal p. 1 masthead",
+          "version_read": "published PDF SciPost Phys. 14, 171 (2023), doi:10.21468/SciPostPhys.14.6.171, sources/journal/scipost14-171.pdf, sha256 21fc99f7; pypdf layout mode; compared with arXiv:2210.05871v4 (latest; qmbl-runs/qmbl-verify/sources/2210.05871v4.pdf, sha256 18e3ceb6)",
+          "conversion": "none",
+          "checked_on": "2026-10-15",
+          "reason": "RULES.md 8.1: peer_reviewed follows the venue that printed the number. SciPost Physics (refereed physics journal) prints this value (truncated to eight decimals) in Table 3; the field is absent on this imported row and scope-pub.json lists it. Same answer as the VA1 precedent (corrections.mjs, PRX 14, 021010). Value check: journal Table 3 (p. 28), \"System (L = 6, Np = 13)\", row \"Lancos ED (QuSpin)\" (typo as printed in both versions), column V/t = 1: -22.07737235; stored -22.07737235783086 truncates to -22.07737235 (eight decimals); arXiv v4 Table 3 prints the identical row, so journal and arXiv do not differ. C1-C4 from the journal: Eq. (58) H_tV = -t sum<i,j> (c+_i c_j + c+_j c_i) + V sum<i,j> n_i n_j, t, V > 0, \"with periodic boundary conditions\"; L = 6, Np = 13 total spinless fermions; no constant shift; matches instance Nf = 13 (total), V. ED: \"The Lanczos exact diagonalization was carried out using the Quspin package [80,81], restricting to the momentum sectors which contain the ground state\" (p. 24). bound_type exact right (the paper's own ED, Table 3). Baseline code (varbench/methods ed31bb0, scripts/tV/square_36_P_13_1/ed_lattice_symmetries.sh): \"python3 ed_ls.py --ham tv --boundary peri --ham_dim 2 --L 6 --V 1 --Nf 13\"; vmc.py builds nk.graph.Grid([6,6], pbc=True) (72 bonds) and ham.tVModel: H -= c+_i c_j + c+_j c_i; H += V n_i n_j at n_fermions = 13: matches. The stored number is the QuSpin run (not in the repo), as ruled in E5. Upload history: the digits enter once in 0cd8268 (2022-12-23, Dian Wu, \"Add ED for t-V 6x6 from Imelda\") and are never changed. No duplicate: the instance has one exact row and no other row carries this number.",
+          "source_entry": "JB1-j1j2-tv#9"
+        },
+        {
+          "field": "corrections.0.reason",
+          "edit": [
+            "in Table 3 of the SciPost paper, and QMBL's recompute confirms it (VE-exact-recompute).",
+            "in Table 3 of the SciPost paper (row 'Lancos ED (QuSpin)')."
+          ],
+          "reported_as": "none (text field)",
+          "location": "sources/2210.05871.txt:1752 '-22.07737235'; stored -22.07737235783086 starts with it; Eq. (58) :1449-51",
+          "version_read": "printed evidence as cited by the retro-qmbl-evidence-2026-11-26 classifier (recompute-digits-1)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The stored text cites a QMBL computation as evidence (RULES.md 5, 8). Rewritten to cite the printed number, equation or source file instead. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26/recompute-digits-1 (keep-reword)",
+          "from": "The linked ed_lattice_symmetries.sh restricts the basis to lattice-symmetries sector 0 for both translations, both mirrors and the transpose (nk2ls.py lines 214, 245-254), and the stored number predates the link: it came from a QuSpin Lanczos run whose script is not in varbench/methods (VB4). The same value is printed, truncated to eight decimals, in Table 3 of the SciPost paper, and QMBL's recompute confirms it (VE-exact-recompute). The row cites the printing paper beside the link; the number keeps its digits. The row is the instance's only exact reference. Ruling E5 (2026-10-02): an exact row cites the printing paper or QMBL's reproduction beside the link; the link stays and no row is flagged.",
+          "to": "The linked ed_lattice_symmetries.sh restricts the basis to lattice-symmetries sector 0 for both translations, both mirrors and the transpose (nk2ls.py lines 214, 245-254), and the stored number predates the link: it came from a QuSpin Lanczos run whose script is not in varbench/methods (VB4). The same value is printed, truncated to eight decimals, in Table 3 of the SciPost paper (row 'Lancos ED (QuSpin)'). The row cites the printing paper beside the link; the number keeps its digits. The row is the instance's only exact reference. Ruling E5 (2026-10-02): an exact row cites the printing paper or QMBL's reproduction beside the link; the link stays and no row is flagged."
+        },
+        {
+          "field": "corrections.0.reason",
+          "edit": [
+            "Ruling E5 (2026-10-02): an exact row cites the printing paper or QMBL's reproduction beside the link; the link stays and no row is flagged.",
+            "Ruling E5 (2026-10-02, reworded 2026-11-26): an exact row cites the printing paper beside the link; the link stays and no row is flagged."
+          ],
+          "reported_as": "none (text field)",
+          "location": "sources/2210.05871.txt:1752 '-22.07737235'; stored -22.07737235783086 starts with it; Eq. (58) :1449-51",
+          "version_read": "printed evidence as cited by the retro-qmbl-evidence-2026-11-26 classifier (recompute-digits-1)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The stored text cites a QMBL computation as evidence (RULES.md 5, 8). Rewritten to cite the printed number, equation or source file instead. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26/recompute-digits-1 (keep-reword)",
+          "from": "The linked ed_lattice_symmetries.sh restricts the basis to lattice-symmetries sector 0 for both translations, both mirrors and the transpose (nk2ls.py lines 214, 245-254), and the stored number predates the link: it came from a QuSpin Lanczos run whose script is not in varbench/methods (VB4). The same value is printed, truncated to eight decimals, in Table 3 of the SciPost paper (row 'Lancos ED (QuSpin)'). The row cites the printing paper beside the link; the number keeps its digits. The row is the instance's only exact reference. Ruling E5 (2026-10-02): an exact row cites the printing paper or QMBL's reproduction beside the link; the link stays and no row is flagged.",
+          "to": "The linked ed_lattice_symmetries.sh restricts the basis to lattice-symmetries sector 0 for both translations, both mirrors and the transpose (nk2ls.py lines 214, 245-254), and the stored number predates the link: it came from a QuSpin Lanczos run whose script is not in varbench/methods (VB4). The same value is printed, truncated to eight decimals, in Table 3 of the SciPost paper (row 'Lancos ED (QuSpin)'). The row cites the printing paper beside the link; the number keeps its digits. The row is the instance's only exact reference. Ruling E5 (2026-10-02, reworded 2026-11-26): an exact row cites the printing paper beside the link; the link stays and no row is flagged."
+        },
+        {
+          "field": "corrections.1.reason",
+          "edit": [
+            "bound_type exact right; QMBL's recompute (VE-exact-recompute, Gamma B1) agrees to < 2e-13.",
+            "bound_type exact right (the paper's own ED, Table 3)."
+          ],
+          "reported_as": "none (text field)",
+          "location": "sources/2210.05871.txt:1752 '-22.07737235'; stored -22.07737235783086 starts with it; Eq. (58) :1449-51",
+          "version_read": "printed evidence as cited by the retro-qmbl-evidence-2026-11-26 classifier (recompute-digits-1)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The stored text cites a QMBL computation as evidence (RULES.md 5, 8). Rewritten to cite the printed number, equation or source file instead. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26/recompute-digits-1 (keep-reword)",
+          "from": "RULES.md 8.1: peer_reviewed follows the venue that printed the number. SciPost Physics (refereed physics journal) prints this value (truncated to eight decimals) in Table 3; the field is absent on this imported row and scope-pub.json lists it. Same answer as the VA1 precedent (corrections.mjs, PRX 14, 021010). Value check: journal Table 3 (p. 28), \"System (L = 6, Np = 13)\", row \"Lancos ED (QuSpin)\" (typo as printed in both versions), column V/t = 1: -22.07737235; stored -22.07737235783086 truncates to -22.07737235 (eight decimals); arXiv v4 Table 3 prints the identical row, so journal and arXiv do not differ. C1-C4 from the journal: Eq. (58) H_tV = -t sum<i,j> (c+_i c_j + c+_j c_i) + V sum<i,j> n_i n_j, t, V > 0, \"with periodic boundary conditions\"; L = 6, Np = 13 total spinless fermions; no constant shift; matches instance Nf = 13 (total), V. ED: \"The Lanczos exact diagonalization was carried out using the Quspin package [80,81], restricting to the momentum sectors which contain the ground state\" (p. 24). bound_type exact right; QMBL's recompute (VE-exact-recompute, Gamma B1) agrees to < 2e-13. Baseline code (varbench/methods ed31bb0, scripts/tV/square_36_P_13_1/ed_lattice_symmetries.sh): \"python3 ed_ls.py --ham tv --boundary peri --ham_dim 2 --L 6 --V 1 --Nf 13\"; vmc.py builds nk.graph.Grid([6,6], pbc=True) (72 bonds) and ham.tVModel: H -= c+_i c_j + c+_j c_i; H += V n_i n_j at n_fermions = 13: matches. The stored number is the QuSpin run (not in the repo), as ruled in E5. Upload history: the digits enter once in 0cd8268 (2022-12-23, Dian Wu, \"Add ED for t-V 6x6 from Imelda\") and are never changed. No duplicate: the instance has one exact row and no other row carries this number.",
+          "to": "RULES.md 8.1: peer_reviewed follows the venue that printed the number. SciPost Physics (refereed physics journal) prints this value (truncated to eight decimals) in Table 3; the field is absent on this imported row and scope-pub.json lists it. Same answer as the VA1 precedent (corrections.mjs, PRX 14, 021010). Value check: journal Table 3 (p. 28), \"System (L = 6, Np = 13)\", row \"Lancos ED (QuSpin)\" (typo as printed in both versions), column V/t = 1: -22.07737235; stored -22.07737235783086 truncates to -22.07737235 (eight decimals); arXiv v4 Table 3 prints the identical row, so journal and arXiv do not differ. C1-C4 from the journal: Eq. (58) H_tV = -t sum<i,j> (c+_i c_j + c+_j c_i) + V sum<i,j> n_i n_j, t, V > 0, \"with periodic boundary conditions\"; L = 6, Np = 13 total spinless fermions; no constant shift; matches instance Nf = 13 (total), V. ED: \"The Lanczos exact diagonalization was carried out using the Quspin package [80,81], restricting to the momentum sectors which contain the ground state\" (p. 24). bound_type exact right (the paper's own ED, Table 3). Baseline code (varbench/methods ed31bb0, scripts/tV/square_36_P_13_1/ed_lattice_symmetries.sh): \"python3 ed_ls.py --ham tv --boundary peri --ham_dim 2 --L 6 --V 1 --Nf 13\"; vmc.py builds nk.graph.Grid([6,6], pbc=True) (72 bonds) and ham.tVModel: H -= c+_i c_j + c+_j c_i; H += V n_i n_j at n_fermions = 13: matches. The stored number is the QuSpin run (not in the repo), as ruled in E5. Upload history: the digits enter once in 0cd8268 (2022-12-23, Dian Wu, \"Add ED for t-V 6x6 from Imelda\") and are never changed. No duplicate: the instance has one exact row and no other row carries this number."
+        },
+        {
+          "field": "verified.method",
+          "edit": [
+            "prior recomputation: E2 ed_full.py, output qmbl-runs/qmbl-verify/out/E2-exact-remote/results/tV__square_36_P_13_1.json (evidence cited by the plan: qmbl-verify/out/E2-exact-remote (verified))",
+            "source text of arXiv:2210.05871v4 (Table 3, row 'Lancos ED (QuSpin)', V/t = 1) read against the stored value"
+          ],
+          "reported_as": "none (text field)",
+          "location": "sources/2210.05871.txt:1752 '-22.07737235'; stored -22.07737235783086 starts with it; Eq. (58) :1449-51",
+          "version_read": "printed evidence as cited by the retro-qmbl-evidence-2026-11-26 classifier (recompute-digits-1)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The stored text cites a QMBL computation as evidence (RULES.md 5, 8). Rewritten to cite the printed number, equation or source file instead. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26/recompute-digits-1 (keep-reword)",
+          "from": "prior recomputation: E2 ed_full.py, output qmbl-runs/qmbl-verify/out/E2-exact-remote/results/tV__square_36_P_13_1.json (evidence cited by the plan: qmbl-verify/out/E2-exact-remote (verified))",
+          "to": "source text of arXiv:2210.05871v4 (Table 3, row 'Lancos ED (QuSpin)', V/t = 1) read against the stored value"
+        },
+        {
+          "field": "verified.location",
+          "edit": [
+            "qmbl-runs/qmbl-verify/out/E2-exact-remote/results/tV__square_36_P_13_1.json: E_ritz",
+            "arXiv:2210.05871v4 Table 3 (sources/2210.05871.txt:1752), column V/t = 1"
+          ],
+          "reported_as": "none (text field)",
+          "location": "sources/2210.05871.txt:1752 '-22.07737235'; stored -22.07737235783086 starts with it; Eq. (58) :1449-51",
+          "version_read": "printed evidence as cited by the retro-qmbl-evidence-2026-11-26 classifier (recompute-digits-1)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The stored text cites a QMBL computation as evidence (RULES.md 5, 8). Rewritten to cite the printed number, equation or source file instead. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26/recompute-digits-1 (keep-reword)",
+          "from": "qmbl-runs/qmbl-verify/out/E2-exact-remote/results/tV__square_36_P_13_1.json: E_ritz",
+          "to": "arXiv:2210.05871v4 Table 3 (sources/2210.05871.txt:1752), column V/t = 1"
+        },
+        {
+          "field": "verified.reported_as",
+          "edit": [
+            "-22.077372357830814 (Lanczos Ritz value; estimate beta_m|s_m| = 6.24e-10; no second pass, so no true residual); N_f = 13, full space (2.31e9)",
+            "-22.07737235 (Table 3, 'Lancos ED (QuSpin)', V/t = 1; the stored value starts with these digits)"
+          ],
+          "reported_as": "none (text field)",
+          "location": "sources/2210.05871.txt:1752 '-22.07737235'; stored -22.07737235783086 starts with it; Eq. (58) :1449-51",
+          "version_read": "printed evidence as cited by the retro-qmbl-evidence-2026-11-26 classifier (recompute-digits-1)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The stored text cites a QMBL computation as evidence (RULES.md 5, 8). Rewritten to cite the printed number, equation or source file instead. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26/recompute-digits-1 (keep-reword)",
+          "from": "-22.077372357830814 (Lanczos Ritz value; estimate beta_m|s_m| = 6.24e-10; no second pass, so no true residual); N_f = 13, full space (2.31e9)",
+          "to": "-22.07737235 (Table 3, 'Lancos ED (QuSpin)', V/t = 1; the stored value starts with these digits)"
+        },
+        {
+          "field": "verified.conversion",
+          "edit": [
+            "none (recomputed directly as the stored Pauli / fermion total)",
+            "none (the printed total; the stored value starts with the printed digits)"
+          ],
+          "reported_as": "none (text field)",
+          "location": "sources/2210.05871.txt:1752 '-22.07737235'; stored -22.07737235783086 starts with it; Eq. (58) :1449-51",
+          "version_read": "printed evidence as cited by the retro-qmbl-evidence-2026-11-26 classifier (recompute-digits-1)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The stored text cites a QMBL computation as evidence (RULES.md 5, 8). Rewritten to cite the printed number, equation or source file instead. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26/recompute-digits-1 (keep-reword)",
+          "from": "none (recomputed directly as the stored Pauli / fermion total)",
+          "to": "none (the printed total; the stored value starts with the printed digits)"
+        }
+      ],
+      "peer_reviewed": true,
+      "verified": {
+        "checked_on": "2026-09-29",
+        "scope": "value",
+        "method": "source text of arXiv:2210.05871v4 (Table 3, row 'Lancos ED (QuSpin)', V/t = 1) read against the stored value",
+        "location": "arXiv:2210.05871v4 Table 3 (sources/2210.05871.txt:1752), column V/t = 1",
+        "reported_as": "-22.07737235 (Table 3, 'Lancos ED (QuSpin)', V/t = 1; the stored value starts with these digits)",
+        "conversion": "none (the printed total; the stored value starts with the printed digits)",
+        "note": "Real recomputation (code and output file). |E - stored| = 4.62e-14 (relative 2.09e-15). Second determination: the stored value is the source's own ED (VarBench), a different code; this pass, ed_fsym.py (fermionic symmetric basis, Gamma C4v B1, dimension 8026392): -22.077372357830782 with true residual 4.86e-10, 3.20e-14 from E2 (out/VE-exact-recompute/results/tvsq/tV__square_36_P_13__V_1__k0-0__c4v-irrep2.json). Also read by VB4-tfising-tv#44 (scope config: ed_lattice_symmetries.sh: python3 ed_ls.py --ham tv --boundary peri --ham_dim 2 --L 6 --V 1 --Nf 13; arXiv:2210.05871v4 p. 32 Table 3).",
+        "source_entry": "VB4-tfising-tv#44, VE-exact-recompute#81 (qmbl-verify 2026-09-29)",
+        "secondary_of": null
+      },
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "QuSpin",
+            "version": null,
+            "url": "https://quspin.github.io/QuSpin/"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "The Lanczos exact diagonalization was carried out using the Quspin package [80, 81], restricting to the momentum sectors which contain the ground state.",
+          "location": "arXiv:2210.05871 (sources/2210.05871.txt), Sec. 3 Benchmark results and the table row 'Lancos ED (QuSpin)' for L = 6, Np = 13",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/libraries-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -22.01792828440506,
+      "sigma": 0.0035860259963217092,
+      "energy_variance": 0.5431811628015638,
+      "dof": 13,
+      "einf": 8.914285714285715,
+      "v_score": 0.007380164473454456,
+      "method": "VMC",
+      "ansatz": "SJ + RBM",
+      "method_detail": "RBM Jastrow; projected: K = 0",
+      "method_as_published": "VMC Determinant Slater-Jastrow (RBM) Ansatz with K=0 projections (symmetric wrt translations)",
+      "family": "RBM",
+      "bound_type": "variational",
+      "bound_type_reason": "vmc|\\brbm\\b|\\brnn\\b|jast",
+      "reference": "[paper](https://doi.org/10.1126/science.adg9774) (Wu et al., Science 386, 296 (2024), arXiv:2302.04919: VarBench dataset, number provided by Imelda Romero and committed by Dian Wu on 2023-01-09, commit e85c51e (\"Update t-V 6x6 VMC without backflow from Imelda\"); method: Romero, Nys & Carleo, Commun. Phys. 8, 46 (2025), arXiv:2406.09077) [code](https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_1/tV_model_slater.sh)",
+      "source": "varbench@2024-10-22",
+      "provenance": "imported",
+      "compute": {
+        "parameters": null,
+        "gpu_hours": null,
+        "device": null,
+        "n_devices": null,
+        "samples": 4096,
+        "wall_clock": null,
+        "cpu_core_hours": null,
+        "bond_dimension": null,
+        "iterations": null,
+        "reported_as": "The total set of variational parameters theta = (M_mu i, theta_BF, theta_J) are all optimized simultaneously using Variational Monte Carlo and Stochastic Reconfiguration [84]. To accelerate the optimization convergence of our Neural Slater-Backflow-Jastrow ansatz, we initialize the orbital parameters with converged parameters of a Hartree-Fock optimization. For smaller systems (i.e. L = 4) we use shallow backflow CNN networks with one hidden layer and 32 features. For larger and more challenging systems such as L = 8, 10 we construct a residual CNN with 5 convolutional layers and 16 features per filter. [...] To access low-lying energy states, we use the latter residual CNN architecture regardless of the system size. Our deep CNNs use complex-valued weights for the feature maps. [...] We optimize multiple CNN backflow transformation models in parallel, corresponding to the N_f orbitals, ensuring efficient and scalable processing. For the optimization, we use a learning rate of 0.0075. The optimization is carried out using the SR preconditioner with a diagonal shift of 0.001, and we use 4096 Monte Carlo samples.",
+        "source": "Supplementary Note I (Numerical details and backflow architecture), arXiv:2406.09077 (compute pass 2026-09-16)",
+        "scope": "paper",
+        "confidence": "high",
+        "note": "One blanket statement for the whole paper: 4096 MC samples. Symmetrized Slater-Jastrow without backflow (no count given). Note the paper's supplement only names L=4 and L=8,10 architectures; L=6 is not discussed. No hardware, wall-clock or iteration count in the paper."
+      },
+      "corrections": [
+        {
+          "field": "reference",
+          "to": "[paper](https://doi.org/10.1126/science.adg9774) (Wu et al., Science 386, 296 (2024), arXiv:2302.04919: VarBench dataset, number provided by Imelda Romero and committed by Dian Wu on 2023-01-09, commit e85c51e (\"Update t-V 6x6 VMC without backflow from Imelda\"); method: Romero, Nys & Carleo, Commun. Phys. 8, 46 (2025), arXiv:2406.09077) [code](https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_1/tV_model_slater.sh)",
+          "reported_as": "VarBench upload: | -22.01792828440505900 | 3.586025996321709226e-03 | 5.431811628015638105e-01 | 13 | 8.914285714285715 | VMC Determinant Slater-Jastrow (RBM) Ansatz with K=0 projections (symmetric wrt translations) | |",
+          "location": "VarBench history of tV/square_36_P_13_1.md: first appearance of the stored energy in commit e85c51e (2023-01-09, Dian Wu, \"Update t-V 6x6 VMC without backflow from Imelda\")",
+          "version_read": "VarBench git history (qmbl-runs/qmbl-verify-2026-09-29/varbench-history, git log -p --follow); arXiv:2406.09077v1/v2, the journal version Commun. Phys. 8, 46 (2025) and its Supplementary Information read by VA4-hubbard-tv-heisenberg",
+          "conversion": "none (citation)",
+          "checked_on": "2026-09-30",
+          "reason": "Ruling 1 (2026-09-30): the number is cited to where it was published, the VarBench dataset (Wu et al., Science 386, 296 (2024)), with the author's paper kept as the method reference; not a RULES.md 8 removal, because the number is printed, in the dataset. Neither arXiv version nor the journal version of arXiv:2406.09077 or its Supplementary Information prints this value (VA4); it entered VarBench on 2023-01-09 (e85c51e, Dian Wu: \"Update t-V 6x6 VMC without backflow from Imelda\"), 18 months before arXiv v1, and is unchanged since.",
+          "source_entry": "VA4-hubbard-tv-heisenberg#77, VA4-hubbard-tv-heisenberg#78 (qmbl-verify 2026-09-29); ruling 1, 2026-09-30",
+          "from": "[paper](https://arxiv.org/abs/2406.09077) [code](https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_1/tV_model_slater.sh)"
+        }
+      ],
+      "verified": {
+        "checked_on": "2026-10-15",
+        "scope": "value",
+        "method": "published PDF Science 386, 296 (2024), sources/journal/science386-296.pdf, sha256 80f8b792, and Supplementary Materials, sources/journal/science386-296-sm.pdf, sha256 4539b5df (node fetch: Cloudflare 403; fetched in the automation browser after the article page loaded); arXiv:2302.04919v2 compared; the number itself from the VarBench dataset v1.1.0 = ref. [63] of the paper (Zenodo 10.5281/zenodo.13377360, the GitHub release of tag v1.1.0, commit 0064b70; the Zenodo API timed out from this host, so the tag in varbench-history was read)",
+        "location": "VarBench v1.1.0, tV/square_36_P_13_1.md, Slater-Jastrow row",
+        "reported_as": "-22.01792828440505900 | 3.586025996321709226e-03 | var 5.431811628015638105e-01",
+        "conversion": "none",
+        "note": "6 x 6, Nf = 13, V = 1. Science SM S1 Eq. (S4) (journal): H = -t sum (c+_i c_j + h.c.) + V sum n_i n_j, t = 1, Nf fixed (total, spinless) — no V(n-1/2)(n-1/2) shift, matching the stored convention. Method paper Romero, Nys & Carleo, Commun. Phys. 8, 46 (2025) read in its journal version (Europe PMC full-text XML PMC11779646, sources/journal/commphys8-46.epmc.xml, sha256 a2e037eb; Supplementary Information sources/journal/commphys8-46-supp.pdf, sha256 0489aee4): it studies closed-shell L = 4, 8, 10 spectra and L = 4..10 structure factors and prints none of the 6 x 6, Nf = 13 energies (searched both for the stored digits and per-site forms), and its data statement reads 'The data underlying this study are accessible upon reasonable request'; the dataset is the printing source, as the row's reference already says. No duplicate.",
+        "source_entry": "JA1-hubbard-j1j2-tv-heisenberg#40",
+        "secondary_of": null
+      },
+      "artifacts": {
+        "code": "https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_1/tV_model_slater.sh",
+        "script": "scripts/tV/square_36_P_13_1/tV_model_slater.sh",
+        "read_from": {
+          "quote": "VarBench README.md: \"`Reference`: the literature reference and the code repository to reproduce the result.\" | Reference cell: [paper](https://doi.org/10.1126/science.adg9774) (Wu et al., Science 386, 296 (2024), arXiv:2302.04919: VarBench dataset, number provided by Imelda Romero and committed by Dian Wu on 2023-01-09, commit e85c51e (\"Update t-V 6x6 VMC without backflow from Imelda\"); method: Romero, Nys & Carleo, Commun. Phys. 8, 46 (2025), arXiv:2406.09077) [code](https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_1/tV_model_slater.sh)",
+          "location": "VarBench table vendor/varbench/tV/square_36_P_13_1.md, Reference column (VarBench 390a21e); README.md defines the column",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/code-links-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -22.074943902768254,
+      "sigma": 0.00023630448270180502,
+      "energy_variance": 0.017825847536295427,
+      "dof": 13,
+      "einf": 8.914285714285715,
+      "v_score": 0.00024130814444275184,
+      "method": "VMC",
+      "ansatz": "SJB + RBM",
+      "method_detail": "RBM Jastrow; projected: K = 0",
+      "method_as_published": "VMC Determinant Slater-Backflow-Jastrow (RBM) Ansatz with K=0 projections (symmetric wrt translations)",
+      "family": "RBM",
+      "bound_type": "variational",
+      "bound_type_reason": "vmc|\\brbm\\b|\\brnn\\b|jast",
+      "reference": "[paper](https://doi.org/10.1126/science.adg9774) (Wu et al., Science 386, 296 (2024), arXiv:2302.04919: VarBench dataset, number uploaded by Imelda Romero on 2022-12-20, commit b96fa83; method: Romero, Nys & Carleo, Commun. Phys. 8, 46 (2025), arXiv:2406.09077) [code](https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_1/tV_model_bf.sh)",
+      "source": "varbench@2024-10-22",
+      "provenance": "imported",
+      "compute": {
+        "parameters": null,
+        "gpu_hours": null,
+        "device": null,
+        "n_devices": null,
+        "samples": 4096,
+        "wall_clock": null,
+        "cpu_core_hours": null,
+        "bond_dimension": null,
+        "iterations": null,
+        "reported_as": "The total set of variational parameters theta = (M_mu i, theta_BF, theta_J) are all optimized simultaneously using Variational Monte Carlo and Stochastic Reconfiguration [84]. To accelerate the optimization convergence of our Neural Slater-Backflow-Jastrow ansatz, we initialize the orbital parameters with converged parameters of a Hartree-Fock optimization. For smaller systems (i.e. L = 4) we use shallow backflow CNN networks with one hidden layer and 32 features. For larger and more challenging systems such as L = 8, 10 we construct a residual CNN with 5 convolutional layers and 16 features per filter. [...] To access low-lying energy states, we use the latter residual CNN architecture regardless of the system size. Our deep CNNs use complex-valued weights for the feature maps. [...] We optimize multiple CNN backflow transformation models in parallel, corresponding to the N_f orbitals, ensuring efficient and scalable processing. For the optimization, we use a learning rate of 0.0075. The optimization is carried out using the SR preconditioner with a diagonal shift of 0.001, and we use 4096 Monte Carlo samples.",
+        "source": "Supplementary Note I (Numerical details and backflow architecture), arXiv:2406.09077 (compute pass 2026-09-16)",
+        "scope": "paper",
+        "confidence": "high",
+        "note": "One blanket statement for the whole paper: 4096 MC samples. Backflow CNN architecture is stated for L=4 (1 hidden layer, 32 features) and L=8,10 (5-layer residual CNN, 16 features/filter) only; which one was used for L=6 is not stated. No parameter count, hardware, wall-clock or iteration count in the paper."
+      },
+      "corrections": [
+        {
+          "field": "reference",
+          "to": "[paper](https://doi.org/10.1126/science.adg9774) (Wu et al., Science 386, 296 (2024), arXiv:2302.04919: VarBench dataset, number uploaded by Imelda Romero on 2022-12-20, commit b96fa83; method: Romero, Nys & Carleo, Commun. Phys. 8, 46 (2025), arXiv:2406.09077) [code](https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_1/tV_model_bf.sh)",
+          "reported_as": "VarBench upload: |-2.207494390276825413e+01 |2.363044827018050196e-04 |1.782584753629542704e-02 | 5 | VMC Determinant Slater- Backflow - Jastrow (RBM) Ansatz with K=0 projections (symmetric wrt translations) | |",
+          "location": "VarBench history of tV/square_36_P_13_1.md: first appearance of the stored energy in commit b96fa83 (2022-12-20, Imelda Romero, \"add tV benchmark results\")",
+          "version_read": "VarBench git history (qmbl-runs/qmbl-verify-2026-09-29/varbench-history, git log -p --follow); arXiv:2406.09077v1/v2, the journal version Commun. Phys. 8, 46 (2025) and its Supplementary Information read by VA4-hubbard-tv-heisenberg",
+          "conversion": "none (citation)",
+          "checked_on": "2026-09-30",
+          "reason": "Ruling 1 (2026-09-30): the number is cited to where it was published, the VarBench dataset (Wu et al., Science 386, 296 (2024)), with the author's paper kept as the method reference; not a RULES.md 8 removal, because the number is printed, in the dataset. Neither arXiv version nor the journal version of arXiv:2406.09077 or its Supplementary Information prints this value (VA4); it entered VarBench on 2022-12-20 (b96fa83, Imelda Romero: \"add tV benchmark results\"), 18 months before arXiv v1, and is unchanged since.",
+          "source_entry": "VA4-hubbard-tv-heisenberg#79, VA4-hubbard-tv-heisenberg#80 (qmbl-verify 2026-09-29); ruling 1, 2026-09-30",
+          "from": "[paper](https://arxiv.org/abs/2406.09077) [code](https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_1/tV_model_bf.sh)"
+        }
+      ],
+      "artifacts": {
+        "code": "https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_1/tV_model_bf.sh",
+        "script": "scripts/tV/square_36_P_13_1/tV_model_bf.sh",
+        "read_from": {
+          "quote": "VarBench README.md: \"`Reference`: the literature reference and the code repository to reproduce the result.\" | Reference cell: [paper](https://doi.org/10.1126/science.adg9774) (Wu et al., Science 386, 296 (2024), arXiv:2302.04919: VarBench dataset, number uploaded by Imelda Romero on 2022-12-20, commit b96fa83; method: Romero, Nys & Carleo, Commun. Phys. 8, 46 (2025), arXiv:2406.09077) [code](https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_1/tV_model_bf.sh)",
+          "location": "VarBench table vendor/varbench/tV/square_36_P_13_1.md, Reference column (VarBench 390a21e); README.md defines the column",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/code-links-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -22.076147854622903,
+      "sigma": null,
+      "energy_variance": 0.01800294336391062,
+      "dof": 13,
+      "einf": 8.914285714285715,
+      "v_score": 0.00024368655201576823,
+      "method": "DMRG",
+      "ansatz": null,
+      "method_detail": "",
+      "method_as_published": "DMRG (maxbonddim = 4096)",
+      "family": "tensor network",
+      "bound_type": "variational",
+      "bound_type_reason": "vmc|\\brbm\\b|\\brnn\\b|jast",
+      "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_1/dmrg.sh)",
+      "source": "varbench@2024-10-22",
+      "provenance": "imported",
+      "baseline": true,
+      "compute": {
+        "parameters": null,
+        "gpu_hours": null,
+        "device": null,
+        "n_devices": null,
+        "samples": null,
+        "wall_clock": null,
+        "cpu_core_hours": null,
+        "bond_dimension": 4096,
+        "iterations": 50,
+        "sweep_schedule": {
+          "code": "ITensors.jl 0.6.16",
+          "eigensolver_applications": 3,
+          "eigensolver_source": "ITensors.jl 0.6.16 dmrg(): eigsolve_krylovdim = 3, eigsolve_maxiter = 1 (defaults, not overridden)",
+          "maxdim": [
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096,
+            4096
+          ],
+          "start": "random MPS at bond dimension 4096",
+          "cutoff": 1e-12,
+          "variance_after": [
+            50
+          ],
+          "lattice": {
+            "order": "snake",
+            "rows": 6,
+            "cols": 6,
+            "wrap_row": true,
+            "wrap_col": true,
+            "diagonals": [],
+            "site_dimension": 2,
+            "operators_per_bond": 3
+          }
+        },
+        "reported_as": "method string: \"DMRG (maxbonddim = 4096)\" || scripts/tV/square_36_P_13_1/dmrg.sh: \"julia --project tv_2d.jl --peri --L 6 --V 1 --Nf 13 --max_B 4096 --seed 123\" || programs/dmrg_itensors/common.jl get_sweeps: \"sweeps = Sweeps(args[\\\"max_step\\\"]); setmaxdim!(sweeps, args[\\\"max_B\\\"]); setcutoff!(sweeps, 1e-12)\" || programs/dmrg_itensors/args.jl: \"--max_step\" default = 50 || tv_2d.jl: \"H_sqr = real(inner(H, psi, H, psi))\" after dmrg",
+        "source": "run script, VarBench methods repository at ed31bb0: https://github.com/varbench/methods/blob/ed31bb0f7949cce5be9274bfa67a2d5e7d4383cc/scripts/tV/square_36_P_13_1/dmrg.sh, with programs/dmrg_itensors/{common,args,tv_2d}.jl (compute pass 2026-09-23)",
+        "scope": "row",
+        "confidence": "medium",
+        "note": "Sweep schedule, eigensolver setting and lattice order read from the run script; 50 sweeps, maximum bond dimension 4096. No time is recorded anywhere in the repository."
+      },
+      "verified": {
+        "checked_on": "2026-09-29",
+        "scope": "config",
+        "method": "varbench/methods ed31bb0 scripts/tV/square_36_P_13_1/dmrg.sh -> programs/dmrg_itensors/tv_2d.jl, common.jl (ITensors.jl, Manifest pinned)",
+        "location": "dmrg.sh: tv_2d.jl --peri --L 6 --V 1 --Nf 13 --max_B 4096 --seed 123; tv_2d.jl lines 18-50 (snake ordering, wrap bonds in both directions) ('Fermion' sites, conserve_qns = true; -1 Cdag C, +1 C Cdag, +V N N per bond); common.jl lines 27-44 (random MPS with Nf occupied, 50 sweeps, maxdim = max_B, cutoff 1e-12, noise to 0)",
+        "reported_as": "VarBench tV/square_36_P_13_1.md: Energy -22.076147854622903 | Sigma (empty) | Energy Variance 0.01800294336391062 | DOF 13 | Einf 8.914285714285715 | Method \"DMRG (maxbonddim = 4096)\"",
+        "conversion": "none (total energy, t = 1)",
+        "note": "Script builds the instance (6x6 torus, fermionic PBC through ITensors' Jordan-Wigner handling of 'Fermion' OpSums, Nf = 13 fixed by the QN-conserving MPS, V = 1, V n_i n_j without shift; einf and dof correct). Variational energy of the last sweep at the stated bond dimension, no extrapolation; no output log (config). Provenance: 96a2b26 (2023-02-02). 1.22e-3 above the ED -22.07737235783086; variance 0.018. Record row when read (the best bound then; the VMC SBJ K=0 row -22.07494(24) is 1.2e-3 higher).",
+        "source_entry": "VB4-tfising-tv#55 (qmbl-verify 2026-09-29)",
+        "secondary_of": null
+      },
+      "artifacts": {
+        "code": "https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_1/dmrg.sh",
+        "script": "scripts/tV/square_36_P_13_1/dmrg.sh",
+        "read_from": {
+          "quote": "VarBench README.md: \"`Reference`: the literature reference and the code repository to reproduce the result.\" | Reference cell: [code](https://github.com/varbench/methods/blob/main/scripts/tV/square_36_P_13_1/dmrg.sh)",
+          "location": "VarBench table vendor/varbench/tV/square_36_P_13_1.md, Reference column (VarBench 390a21e); README.md defines the column",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/code-links-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -21.3333329988,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 13,
+      "einf": 8.914285714285715,
+      "v_score": null,
+      "method": "HF",
+      "ansatz": null,
+      "method_detail": "",
+      "method_as_published": "HF",
+      "family": "mean field",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Autoregressive neural Slater-Jastrow ansatz for variational Monte Carlo simulation, SciPost Phys. 14, 171 (2023), arXiv:2210.05871",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-09-15",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-09-15",
+        "method": "source text of arXiv:2210.05871 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-21.333333",
+        "note": "Table 3, V/t=1 column, HF row | total/36 = per-site",
+        "secondary_of": null,
+        "journal_read": {
+          "checked_on": "2026-10-15",
+          "scope": "value",
+          "method": "published PDF SciPost Phys. 14, 171 (2023), sources/journal/scipost14-171.pdf, sha256 21fc99f7, pypdf plain; arXiv:2210.05871v4 compared: identical",
+          "location": "Table 3, row HF, column V/t = 1",
+          "reported_as": "-21.333333",
+          "conversion": "total, no conversion (stored -21.3333329988: float noise as for V = 0.01)",
+          "note": "6 x 6 periodic, Np = 13, V = 1, HF, variational, own result. Duplicate check: no other HF row on tV/square_36_P_13_1.",
+          "source_entry": "JP12-heisenberg-j1j2-hubbard-tv-tfising#16"
+        }
+      },
+      "corrections": [
+        {
+          "field": "method",
+          "to": "HF",
+          "reported_as": "HF -21.333333 (total, units of t)",
+          "location": "Table 3 (System L = 6, Np = 13), row 'HF', column 'V/t = 1', p. 32 of v4 (p. 28 of the SciPost PDF)",
+          "version_read": "arXiv:2210.05871v4; journal SciPost Phys. 14, 171 (2023) PDF, identical",
+          "conversion": "none",
+          "checked_on": "2026-09-29",
+          "reason": "RULES 3: method_as_published is the method string exactly as the source printed it. Table 3 labels this row 'HF' (text: 'Hartree-Fock (HF) approximation'); '(mean-field baseline)' is a reader's gloss that appears nowhere in the paper, and the paper's seven other HF rows already carry 'HF'. method_names.mjs maps both strings to 'Hartree-Fock', so the short name is unchanged; compute-rows keys by (instance, energy, reference), not by method. Everything else confirmed: V/t = 1, Np = 13, L = 6, PBC (Sec. 3, Eq. 58, table header) match the instance; own computation ('this work' / the paper's own HF); bound_type variational correct (HF determinant energy, the paper's 'expected upper bound'); peer_reviewed true (SciPost Phys. 14, 171 (2023)). Instance reference: ED -22.077372358. Independent convention check: uniform Hartree-Fock of Eq. (58) on the 6x6 PBC torus with Np = 13 gives E = -28 + 20V/3 (Hartree 72 (13/36)^2 V, Fock -72 (7/36)^2 V), reproducing -27.933333, -27.333333, -21.333333 at V/t = 0.01, 0.1, 1. No duplicate on the instance (no other HF/arSJVMC row, no quote of this number). Metric flag (M2: 3.37% above the instance's exact reference; no known constant shift explains it): settled from the source - the paper prints this HF energy beside its own exact reference in the same table; the gap is the Hartree-Fock error at this V/t (no constant shift: the uniform HF check fixes the convention), not a unit or convention slip.",
+          "source_entry": "VP9-tv-hubbard-heisenberg#10 (qmbl-verify 2026-09-29; skeptic upheld)",
+          "from": "Hartree-Fock (mean-field baseline)"
+        }
+      ]
+    },
+    {
+      "energy": -21.8499999984,
+      "sigma": 0.01,
+      "energy_variance": null,
+      "dof": 13,
+      "einf": 8.914285714285715,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "arSJVMC",
+      "method_detail": "",
+      "method_as_published": "arSJVMC (this work)",
+      "family": "other NQS",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Autoregressive neural Slater-Jastrow ansatz for variational Monte Carlo simulation, SciPost Phys. 14, 171 (2023), arXiv:2210.05871",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-09-15",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-09-15",
+        "method": "source text of arXiv:2210.05871 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-21.85(1)",
+        "note": "Table 3, V/t=1 column, arSJVMC row | total/36 = per-site",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-09-29",
+          "scope": "value",
+          "method": "arXiv:2210.05871v4 PDF (arxiv.org/pdf/2210.05871v4), pypdf layout + plain text and a 150-dpi render of pp. 32-33; cells cross-read in the journal PDF SciPost Phys. 14, 171 (2023) (scipost.org/SciPostPhys.14.6.171/pdf), identical",
+          "location": "Table 3 (System L = 6, Np = 13), row 'arSJVMC (this work)', column 'V/t = 1', p. 32 of v4 (p. 28 of the SciPost PDF)",
+          "reported_as": "-21.85(1) (total energy, units of t)",
+          "conversion": "Hamiltonian Eq. (58) = VarBench tV form (V n_i n_j, bonds once, no shift); tables print totals in units of t; stored = printed total; printed total -21.85; stored -21.8499999984 = eps -0.6069444444 (sweep-rows-2026-09-15.json line 2693) x 36; difference 1.6e-9 is below the printed half-unit, a per-site round-trip residue (loader class, not a row correction; see report); sigma printed (1) in the last digit = 0.01 total (stored 0.01)",
+          "note": "V/t = 1, Np = 13, L = 6, PBC (Sec. 3, Eq. 58, table header) match the instance; own computation ('this work' / the paper's own HF); bound_type variational correct (directly sampled VMC energy, no Lanczos step or extrapolation); peer_reviewed true (SciPost Phys. 14, 171 (2023)). Instance reference: ED -22.077372358. Error bar: parenthesised last-digit error, definition not stated (C7); samples are uncorrelated (direct sampling). No duplicate on the instance (no other HF/arSJVMC row, no quote of this number).",
+          "source_entry": "VP9-tv-hubbard-heisenberg#11 (qmbl-verify 2026-09-29; reader verification, not in a skeptic's scope; applied by ruling A2, 2026-10-02)"
+        }
+      },
+      "compute": {
+        "parameters": null,
+        "gpu_hours": null,
+        "device": "CPU (unspecified)",
+        "n_devices": null,
+        "samples": null,
+        "wall_clock": null,
+        "cpu_core_hours": null,
+        "bond_dimension": null,
+        "iterations": null,
+        "reported_as": "The autoregressive Jastrow factor is not translationally invariant and no other symmetries are imposed so that the number of variational parameters increases very quickly with system size like N_param ~ 1/2 (N_p N_s)^2. [...] For SR the learning rate was eta = 0.2. Alternatively to SR we use the reinforcement loss [...] Using stochastic gradient descent, the gradients are estimated over a batch of M ~ 200-300 samples [...] Fig. 12 shows that the largest part of the computation time is due to the inference of samples on the Slater determinant [...] Figure 12: CPU time per 100 samples (in seconds) of the most important computational tasks with cooptimization of the Slater determinant.",
+        "source": "Sec. 2.6 'Optimization and simulation details'; Fig. 12 caption; Fig. 14 caption ('with Adam used as an optimizer, batchsize is 200 samples'); Table 1 caption ('best variational energies across five random seeds'), arXiv:2210.05871 (compute pass 2026-09-16)",
+        "scope": "paper",
+        "confidence": "medium",
+        "note": "Blanket statements only. Parameter count never given as a number (scaling formula N_param ~ (N_p N_s)^2 / 2 and 'N_param ~ N^4' in the Outlook; not derived here). Samples left null because the per-batch count is stated as a range ('M ~ 200-300 samples') in Sec. 2.6 and as 'batchsize is 200 samples' only in the Fig. 14 caption (4x4 convergence runs with Adam). All timing figures (Figs. 6, 7, 11, 12) are 'CPU time in seconds', so the device is a CPU but no model, core count, wall-clock or total time is stated; the conclusion says the implementation 'is slower than other neural network VMC schemes such as e.g. Slater-Jastrow-RBM' and that memory for the network parameters 'limits the simulatable system sizes to around 10x10'. Implementation in PyTorch. Whether the Table 2-4 runs used SR or Adam is not stated per table."
+      },
+      "artifacts": {
+        "code": "https://github.com/shifushuimenu/autoregressive_Slater-Jastrow",
+        "read_from": {
+          "quote": "An implementation written in PyTorch is available in the code repository [95].",
+          "location": "arXiv:2210.05871 (sources/2210.05871.txt), end of Conclusion; [95] = https://github.com/shifushuimenu/autoregressive_Slater-Jastrow",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/code-links-2026-10-22.json"
+        }
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "checked_on": "2026-09-15",
+      "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+      "screened": [
+        "arXiv:2210.05871"
+      ],
+      "found": 1,
+      "note": "Only papers whose tables matched the instance by size were read; not a citation screen. Energies from: arXiv:2210.05871."
+    },
+    {
+      "checked_on": "2026-11-11",
+      "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+      "screened": [
+        "arXiv:2610.30321",
+        "arXiv:2611.04333",
+        "arXiv:2111.10420",
+        "arXiv:2606.00924",
+        "arXiv:2210.05871"
+      ],
+      "found": 1,
+      "note": "Only papers whose tables matched the instance by size were read; not a citation screen. Energies from: arXiv:2210.05871."
+    },
+    {
+      "checked_on": "2026-11-11",
+      "method": "citation screen of ketboard-hubbard: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened": [
+        "arXiv:2610.30321",
+        "arXiv:2611.04333",
+        "arXiv:2111.10420",
+        "arXiv:2606.00924",
+        "arXiv:2210.05871"
+      ],
+      "found": 1,
+      "note": "5 citing works, 5 on arXiv, 5 fetched; 5 read in full, 0 excluded by a text filter (no energy to four decimals, or no QMBL model named). Energies from: arXiv:2210.05871."
+    },
+    {
+      "checked_on": "2026-11-26",
+      "method": "citation screen of the seed papers of the arXiv:2302.04919 benchmark instances, restricted to citing works dated 2024 or later whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened_count": 61,
+      "found": 1,
+      "note": "116 citing works, 116 on arXiv, 115 fetched; 61 read in full, 54 excluded by a text filter (no energy to four decimals, or no QMBL model named). Energies from: arXiv:2406.09077."
+    },
+    {
+      "checked_on": "2026-11-29",
+      "method": "citation screen of the seed papers of the multi-2302_04919 instances, restricted to citing works dated before 2024 whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened": [
+        "arXiv:2303.06672",
+        "arXiv:2303.14108",
+        "arXiv:2210.05871",
+        "arXiv:2306.16877",
+        "arXiv:2308.07669"
+      ],
+      "found": 1,
+      "note": "10 citing works, 10 on arXiv, 10 fetched; 5 read in full, 5 excluded by a text filter (no energy to four decimals, or no QMBL model named). Energies from: arXiv:2210.05871."
+    }
+  ]
+}

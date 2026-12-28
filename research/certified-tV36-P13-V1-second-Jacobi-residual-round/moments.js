@@ -1,0 +1,19 @@
+const bs=Array.from({length:36},(_,i)=>2**i),C=[2,1,-1,-2,-1,1],mod=x=>((x%6)+6)%6,xy=i=>[i%6,i/6|0],idx=(x,y)=>mod(x)+6*mod(y),add=(i,j)=>idx(i%6+j%6,(i/6|0)+(j/6|0)),sub=(i,j)=>idx(i%6-j%6,(i/6|0)-(j/6|0)),F=i=>C[i%6]+C[i/6|0];
+const pop=x=>{x>>>=0;x=x-((x>>>1)&0x55555555);x=(x&0x33333333)+((x>>>2)&0x33333333);return (((x+(x>>>4))&0x0f0f0f0f)*0x01010101)>>>24};
+const has=(m,i)=>i<32?(m>>>i)&1:((Math.floor(m/2**32)>>(i-32))&1);
+const below=(m,i)=>i<=32?pop((m>>>0)&(i===32?0xffffffff:(2**i-1))):pop(m>>>0)+pop(Math.floor(m/2**32)&(2**(i-32)-1));
+function modes(m){let a=[];for(let i=0;i<36;i++)if(has(m,i))a.push(i);return a}
+function diag(a){let k=-a.reduce((s,i)=>s+F(i),0),d=0;for(let i=0;i<a.length;i++)for(let j=i+1;j<a.length;j++)d+=4-F(sub(a[i],a[j]));return 36*k+d}
+const tab=Array.from({length:36*36},()=>[]);for(let i=0;i<36;i++)for(let j=i+1;j<36;j++)for(let c=0;c<36;c++){let d=sub(add(i,j),c);if(c>=d||c===i&&d===j)continue;let w=F(sub(c,i))-F(sub(c,j));if(w)tab[i*36+j].push([c,d,w,bs[c]+bs[d]])}
+function traverse(m,a,fn){for(let x=0;x<13;x++)for(let y=x+1;y<13;y++){let i=a[x],j=a[y],r=m-bs[i]-bs[j],sgn=(x+y-1)&1;for(let [c,d,w,bb] of tab[i*36+j]){if(has(r,c)||has(r,d))continue;let t=r+bb,sign=(sgn+below(r,d)+below(r,c))&1;fn(t,sign?-w:w)}}}
+
+const sin=[0,1,1,0,-1,-1],look=Array.from({length:6},(_,y)=>Array.from({length:64},(_,bits)=>{let a=[0,0,0,0];for(let x=0;x<6;x++)if(bits>>x&1){a[0]+=C[x];a[1]+=sin[x];a[2]+=C[y];a[3]+=sin[y]}return a}));
+function fastDiag(m){let a=0,b=0,c=0,d=0;for(let i=0;i<6;i++){let z=look[i][m%64];a+=z[0];b+=z[1];c+=z[2];d+=z[3];m=Math.floor(m/64)}let p=(a*a+3*b*b+c*c+3*d*d)/4-26;if(!Number.isInteger(p))throw Error('diag');return -36*(a+c)+312-p}
+
+function moments(tr,sel,N,H){let qmap=new Map(tr),rows=new Map,round=(a,b)=>{let s=a<0n?-1n:1n;return s*((2n*(a<0n?-a:a)+b)/(2n*b))},seedN=0n,seedH=0n,seedK=0n,seedEdges=0,maxI=0;
+for(let [m,q]of tr){let a=modes(m),d=fastDiag(m);if(a.length!==13||a.reduce(add,0)!==0||d!==diag(a))throw Error('sector');let v=d*q;traverse(m,a,(t,w)=>{let x=qmap.get(t);if(x!==undefined){seedEdges++;v+=w*x;if(!Number.isSafeInteger(v))throw Error('safe')}});seedN+=BigInt(q)**2n;seedH+=BigInt(q)*BigInt(v);seedK+=BigInt(v)**2n;let den=BigInt(d)*N-H;if(den<36n*N)den=36n*N;let iq=Number(round(H*BigInt(q)-N*BigInt(v),den));if(!Number.isSafeInteger(iq))throw Error('safe');maxI=Math.max(maxI,Math.abs(iq));rows.set(m,[q,iq,0,0])}
+if(seedN!==N||seedH!==H||seedK!==76511675110724218545221520n||seedEdges!==5085982)throw Error('seed replay');
+for(let [m,r,dn]of sel){if(rows.has(m))throw Error('overlap');let a=Number(round(-BigInt(r),36n)),b=Number(round(-BigInt(r)*N,BigInt(dn)));if(!Number.isSafeInteger(a)||!Number.isSafeInteger(b)||!a||!b)throw Error('response');rows.set(m,[0,0,a,b])}
+let G=Array.from({length:4},()=>Array(4).fill(0n)),A=Array.from({length:4},()=>Array(4).fill(0n)),edges=0,maxH=[0,0,0,0];
+for(let[m,v]of rows){let d=fastDiag(m),a=modes(m),h=v.map(x=>d*x);if(a.length!==13||a.reduce(add,0)!==0||d!==diag(a)||h.some(x=>!Number.isSafeInteger(x)))throw Error('sector');traverse(m,a,(t,w)=>{let x=rows.get(t);if(!x)return;edges++;for(let i=0;i<4;i++){h[i]+=w*x[i];if(!Number.isSafeInteger(h[i]))throw Error('H safe');maxH[i]=Math.max(maxH[i],Math.abs(h[i]))}});for(let i=0;i<4;i++)if(v[i])for(let j=0;j<4;j++){G[i][j]+=BigInt(v[i])*BigInt(v[j]);A[i][j]+=BigInt(v[i])*BigInt(h[j])}}
+if(G[0][0]!==N||A[0][0]!==H||G[0][2]||G[0][3]||G[1][2]||G[1][3])throw Error('prior');for(let i=0;i<4;i++)for(let j=0;j<4;j++)if(G[i][j]!==G[j][i]||A[i][j]!==A[j][i])throw Error('sym');let a0=0n,b0=0n;for(let[m,r]of sel){let v=rows.get(m);a0+=BigInt(r)*BigInt(v[2]);b0+=BigInt(r)*BigInt(v[3])}if(a0!==A[0][2]||b0!==A[0][3])throw Error('ext cross');return JSON.parse(JSON.stringify({G,A,edges,maxH,rank:rows.size,seedEdges,seedK,maxI,cross:[a0,b0]},(_,v)=>typeof v==='bigint'?String(v):v))}

@@ -1,0 +1,17 @@
+const bs=Array.from({length:36},(_,i)=>2**i),C=[2,1,-1,-2,-1,1],mod=x=>((x%6)+6)%6,xy=i=>[i%6,i/6|0],idx=(x,y)=>mod(x)+6*mod(y),add=(i,j)=>idx(i%6+j%6,(i/6|0)+(j/6|0)),sub=(i,j)=>idx(i%6-j%6,(i/6|0)-(j/6|0)),F=i=>C[i%6]+C[i/6|0];
+const pop=x=>{x>>>=0;x=x-((x>>>1)&0x55555555);x=(x&0x33333333)+((x>>>2)&0x33333333);return (((x+(x>>>4))&0x0f0f0f0f)*0x01010101)>>>24};
+const has=(m,i)=>i<32?(m>>>i)&1:((Math.floor(m/2**32)>>(i-32))&1);
+const below=(m,i)=>i<=32?pop((m>>>0)&(i===32?0xffffffff:(2**i-1))):pop(m>>>0)+pop(Math.floor(m/2**32)&(2**(i-32)-1));
+function modes(m){let a=[];for(let i=0;i<36;i++)if(has(m,i))a.push(i);return a}
+function diag(a){let k=-a.reduce((s,i)=>s+F(i),0),d=0;for(let i=0;i<a.length;i++)for(let j=i+1;j<a.length;j++)d+=4-F(sub(a[i],a[j]));return 36*k+d}
+const tab=Array.from({length:36*36},()=>[]);for(let i=0;i<36;i++)for(let j=i+1;j<36;j++)for(let c=0;c<36;c++){let d=sub(add(i,j),c);if(c>=d||c===i&&d===j)continue;let w=F(sub(c,i))-F(sub(c,j));if(w)tab[i*36+j].push([c,d,w,bs[c]+bs[d]])}
+function traverse(m,a,fn){for(let x=0;x<13;x++)for(let y=x+1;y<13;y++){let i=a[x],j=a[y],r=m-bs[i]-bs[j],sgn=(x+y-1)&1;for(let [c,d,w,bb] of tab[i*36+j]){if(has(r,c)||has(r,d))continue;let t=r+bb,sign=(sgn+below(r,d)+below(r,c))&1;fn(t,sign?-w:w)}}}
+
+const sin=[0,1,1,0,-1,-1],look=Array.from({length:6},(_,y)=>Array.from({length:64},(_,bits)=>{let a=[0,0,0,0];for(let x=0;x<6;x++)if(bits>>x&1){a[0]+=C[x];a[1]+=sin[x];a[2]+=C[y];a[3]+=sin[y]}return a}));
+function fastDiag(m){let a=0,b=0,c=0,d=0;for(let i=0;i<6;i++){let z=look[i][m%64];a+=z[0];b+=z[1];c+=z[2];d+=z[3];m=Math.floor(m/64)}let p=(a*a+3*b*b+c*c+3*d*d)/4-26;if(!Number.isInteger(p))throw Error('diag');return -36*(a+c)+312-p}
+function census(tr,buckets,N,H,K=16384){let map=new Map(tr),R=new Map,events=Array(16).fill(0),ext=events.slice(),max=events.slice(),bs0=new Set(buckets);
+for(let [m,q]of tr){let a=modes(m);if(a.length!==13||a.reduce(add,0)!==0||fastDiag(m)!==diag(a))throw Error("sector/diag");for(let i=0;i<13;i++)for(let j=i+1;j<13;j++){let p=a[i],s=a[j],r=m-bs[p]-bs[s],pp=(i+j-1)&1;for(let[c,d,w,bb]of tab[p*36+s]){let t=r+bb,b=Math.floor(t/2**32);if(!bs0.has(b)||has(r,c)||has(r,d))continue;events[b]++;if(map.has(t))continue;ext[b]++;let v=((pp+below(r,d)+below(r,c))&1?-w:w)*q,acc=(R.get(t)||0)+v;if(!Number.isSafeInteger(v)||!Number.isSafeInteger(acc))throw Error('integer');max[b]=Math.max(max[b],Math.abs(acc));R.set(t,acc)}}}
+let stats=Array.from({length:16},(_,b)=>({b,events:events[b],ext:ext[b],max:max[b],structural:0,nz:0,signed:0n,abs:0n,sq:0n})),heap=[],worse=(a,b)=>{let t=a.rr*b.dn-b.rr*a.dn;return t<0n||t===0n&&a.m>b.m};
+function push(x){if(heap.length<K){let i=heap.length;heap.push(x);while(i){let j=(i-1)>>1;if(!worse(heap[i],heap[j]))break;[heap[i],heap[j]]=[heap[j],heap[i]];i=j}}else if(worse(heap[0],x)){heap[0]=x;let i=0;for(;;){let j=2*i+1;if(j>=heap.length)break;if(j+1<heap.length&&worse(heap[j+1],heap[j]))j++;if(!worse(heap[j],heap[i]))break;[heap[i],heap[j]]=[heap[j],heap[i]];i=j}}}
+let cache=new Map;for(let [m,r]of R){let b=Math.floor(m/2**32),s=stats[b];s.structural++;if(!r)continue;s.nz++;let v=BigInt(r);s.signed+=v;s.sq+=v*v;s.abs+=v<0n?-v:v;let d=fastDiag(m),dn=cache.get(d);if(!dn){dn=BigInt(d)*N-H;if(dn<36n*N)dn=36n*N;cache.set(d,dn)}push({m,r,rr:v*v,dn})}
+heap.sort((a,b)=>worse(a,b)?1:worse(b,a)?-1:0);return JSON.parse(JSON.stringify({stats:stats.filter(x=>bs0.has(x.b)),top:heap.map(x=>[x.m,x.r,String(x.dn)])},(_,v)=>typeof v==="bigint"?String(v):v))}

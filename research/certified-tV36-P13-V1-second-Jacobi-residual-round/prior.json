@@ -1,0 +1,34 @@
+{
+  "status": "author exact material upper pass; independent pending",
+  "files": {
+    "pre": "474801a3b7adaa545baeeea995dcb0f6ad75adba",
+    "source": "17bd519728e14eca7ae6cf91fcd2ab32a85875ac",
+    "sourceReads": "4b35ac38b9b11118a458b984b966620f3efe05c9",
+    "prior": "2ecd2919dfbdacaead67e286532ebf0f4a7e6b49",
+    "priorAudit": "7ada14641e36ef34ed135874ef64fb6f86ae45cd",
+    "activeUpperRegistry": "9116f9509e60181d9edb61a85ac2b4f73e3a314c",
+    "censusCode": "c66fd4d8e01e8f8ad368a1703744ff8495f2060f",
+    "momentCode": "c45e0891384a17e4e67fdb7ee980c345253dd1a4",
+    "selection": "5ba0bececb1a38ec39bba4f9e9fb24986b9022a2",
+    "moments": "679ef72db1ccb9f729eb2c6341565b8d7e58ad0d",
+    "proposal": "5237ee253b1b583fbd2c9205b5e0634ff556c735",
+    "comparison": "6871f89f0846362b860a132967af5a9c059e9b96",
+    "note": "86894eca880c12018780a24b7d5a47abe12e7644"
+  },
+  "priorQ": [
+    "a76c44bc16ec038e2e63c891301cf4d39c331525",
+    "0bb8d4b9264ad912c2f2e5a2598421052a95ec7b",
+    "e4f93991ab4b8b6e3664a5e738e514e807ce1267",
+    "d2ef353c204441fed348c520f9a1d05fc05041e8",
+    "9bb3d1b3baef465f8850752ae8ff48de3b86b18e",
+    "44d5ca4891fd79e5d020c7c8a9a61690ff25d574",
+    "6fe0be24dc706cc6e219849d0c6378da95ed9964",
+    "dc1aa874b9657ad85fb892dbd342595d72ee3448",
+    "bea847f4c3adccbd7cc1fc88f4e615b4ca11fa5d",
+    "d3a5c6b50aa8fc67228fca09305a0f6fb4d2ea61",
+    "e07244ff5bdae7682e97fc832dd823f053515ae5",
+    "7adf432ec03d87522d5a874d63eec7b72649d577",
+    "5293fe5290dd2b0d42642e3fbf51d0409e4d7b6b",
+    "d21b1d10ec6f7f545ac0900bde5d082ec7d8c837"
+  ]
+}
