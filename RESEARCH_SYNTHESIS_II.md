@@ -613,3 +613,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Small Hubbard exact response offers two independent routes to optical onset
 
 [Independent FULL PASS](research/certified-Hubbard-O4-U4-neutral-response/independent/README.md): algebraic spectral projector weights and exact rational resolvent agree on spin, staggered charge and dipole susceptibilities. Strict selection rules identify first actual neutral dipole-active level, lower levels dark. Proper factor¼ for physical S_z still leaves >12.29× spin/charge susceptibility contrast. Useful calibration for larger approximate response methods, not addition/removal gap or thermodynamic optical conductivity.
+
+## Hidden graph spectral measure transfer to charge and high-energy spectral weight
+
+[Independent FULL PASS](research/certified-tV-P16-V10-charge-weight-Q4/independent/README.md): graph covariance applies to spinless charge too; six weight2 momenta share full density-active spectral measures. Residual angle and exact f-sum split show lowest checker pole captures >96.2% static weight but remaining ~3.8% retains ~37% energy-weighted response, so single-pole static success is not dynamic completeness. Use existing first/next pole and no unverified higher levels.
