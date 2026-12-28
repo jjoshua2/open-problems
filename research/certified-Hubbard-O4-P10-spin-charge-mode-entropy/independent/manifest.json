@@ -1,0 +1,26 @@
+{
+  "files": {
+    "author-manifest.json": "1a82db61f60ad7e175f90f57aed2c9cb37b6a424",
+    "prereg.txt": "188ebaea4431f0ffa813bbd9c1e5e7f1aeb05be2",
+    "sources.json": "acc6db70b4f6a3e5bdc0827b07eb014b6982a17a",
+    "prior-O4-q.json": "37ea104986c1288a0931a4e6594d1539e854e8c4",
+    "prior-P10-q.json": "f41ef04d43cc756aab2fca495b165e42af396b40",
+    "prior-O4-peer.md": "25ef22f2c9f111bd9a009fb5c83262d38b2991b3",
+    "prior-P10-peer.md": "8ed973d508ca891f31ffc8e436860be53db471e0",
+    "state4.json": "0890a9a75aab18a1e1d5846e0ee4d4682f285d56",
+    "state10.json": "d0d6dcf235893a6ed6071b3e115a0cb400a38b8e",
+    "summary.json": "af50b529723d3b8c57498cd117fc9d338afe0ccb",
+    "free.json": "910fb753255e5aa75640fdf0604b51ae10e6df82",
+    "cut4-strip.json": "e56b1badc5b694137a681dc3d9acc2c6f5530c32",
+    "cut4-even.json": "3055efb237d982dd72ccc796cc06faed74adf6f9",
+    "cut4-species.json": "f082b4719f9c0a5aa8fd2c37149e5acf3f69fc08",
+    "cut10-strip.json": "47d02be71edd24366e36a8189eab3dd67ce4b663",
+    "cut10-even.json": "5c1b6dac30b726ec0926b13c68645b009804d292",
+    "cut10-species.json": "c5305f70a0a99b52d35e187bc613aea798df2e60",
+    "peer-rows.json": "6b47785fa315a39e305b0395c7aa5928cbb6e2c3",
+    "peer.js": "4f9c36cd114d359b1678238e3eaf81acc913717c",
+    "README.md": "d782a03c12b618c20e9ae13e36bbd4824da6584e"
+  },
+  "author": "1a82db61f60ad7e175f90f57aed2c9cb37b6a424",
+  "status": "independent FULL PASS"
+}

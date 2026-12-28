@@ -1,0 +1,10 @@
+{
+  "status": "independent full pass, same histogram gives rank>=25 all cuts",
+  "author": "9af237c2901c861b43b6952eff1470706c22703b",
+  "prior": "13d2c5eee206e302dcedf3650417f78d1e4e5845",
+  "code": "b66c3bdb24805701577e0cd355b3f6322990f837",
+  "rows": "c9299cf9e5a062bf91ae8ef22d8f537f608d00cb",
+  "post": "49bdcd1ea3d3691d4c503db09d3add1e9efea53b",
+  "src": "6f0b4c85b0372605c13640653fc4e6835962d23d",
+  "note": "f9b912123327aec989f59a32aad240d8261c680f"
+}

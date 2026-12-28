@@ -825,3 +825,11 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Optimal coherent displacement leaves rigorous nonclassical conditional phonon residual
 
 [P16/P32 independent PASS](research/certified-Holstein-P16-P32-coherent-cloud-deficit/independent/README.md): same full oscillator proven ground witnesses, exact weighted annihilator moments and form fidelity give strictly positive displacement-minimized mean phonon residual. This excludes arbitrary coherent conditional pure cloud, not proof of squeezing or mixed laboratory state properties. Both sizes strong-coupling residual higher than weak, no general monotonic/phase claim.
+
+## Reachable spectral weights from full-domain residual rather than static susceptibility
+
+[QDot2 independent PASS](research/certified-QDot2-reachable-spectral-weight/independent/README.md): graph multiplier fixes unbounded fourth-moment control, fixed q Temple and next pole split first reachable line mass and fsum. Quadrupole gates all5 pass, breathing only2/5; no actual ordering from lower bounds, preserve weak controls. No ground-energy promotion.
+
+## Cheap single-axis histogram gives full balanced-cut entanglement certificates
+
+[Q4 independent PASS](research/certified-Heisenberg-P16-Q4-all-balanced-histogram-entropy/independent/README.md): SU2 local spin probabilities from magnetic histogram without Gram, exact purity upper and universal balanced rank≥25 for this finite ground. 6435 cuts in58 classes, four independent Gram heldouts precision <.033; one moment-gain material failure. Bound order not actual order. [O4/P10 independent PASS](research/certified-Hubbard-O4-P10-spin-charge-mode-entropy/independent/README.md) complementary signed mode Gram and analytic free covariance: parity cuts show charge suppression/spin enhancement while O4 strip spin nonwin. Geometry matters, no universal phase inference.
