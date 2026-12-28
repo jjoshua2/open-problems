@@ -2708,6 +2708,11 @@ simulation cells; hydrogen chains and sheets in continuous space, and in Gaussia
    result to `results/` and merges. The entry then appears in the leaderboard above and on
    [qmbl.org/open-problems](https://qmbl.org/open-problems/).
 
+QMBL publishes only the commit and checkpoint it measured (2026-12-26). Once QMBL has started to
+measure an entry, push nothing more to its pull request: a later push (new code, checkpoint or
+energy) makes the entry a new submission, which QMBL checks again from the start. To improve an
+entry, open a new pull request.
+
 Every QMBL instance takes entries (2026-12-16). An entry on a solved instance, one with an exact
 energy, is measured and listed the same way and becomes an unpublished row on QMBL, but it sets no
 record and does not count in its system's score. A solved instance is also the place to test a
