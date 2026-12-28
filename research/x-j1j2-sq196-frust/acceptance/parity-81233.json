@@ -1,0 +1,13 @@
+{
+  "out/hold-81233.npz": {
+    "n": 24576,
+    "max_abs_dlog_abs": 9.142695489572361e-10,
+    "max_abs_dphase": 0.0,
+    "p999": 1.5201351288851542e-11,
+    "above_tolerance": 0,
+    "worst_chain_draw": [
+      44,
+      203
+    ]
+  }
+}

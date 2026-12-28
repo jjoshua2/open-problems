@@ -1,0 +1,64 @@
+{
+  "hold-57013.npz": [
+    {
+      "chain": 0,
+      "draw": 1,
+      "recorded": -0.4780681606195434,
+      "rebuilt": -0.4780681606208767,
+      "difference": -1.3333223414235817e-12,
+      "host_difference": 0.0,
+      "factor_difference": -2.639222174138922e-12,
+      "max_scaled_ratio_error": 3.4139358007223564e-13
+    },
+    {
+      "chain": 22,
+      "draw": 137,
+      "recorded": -0.3355848874769745,
+      "rebuilt": -0.3355848874720838,
+      "difference": 4.890698956927508e-12,
+      "host_difference": 2.475797344914099e-14,
+      "factor_difference": 9.812040069334671e-12,
+      "max_scaled_ratio_error": 1.3752640272037815e-12
+    },
+    {
+      "chain": 24,
+      "draw": 67,
+      "recorded": -0.4394691039708379,
+      "rebuilt": -0.4394691039512444,
+      "difference": 1.959349349434092e-11,
+      "host_difference": -9.603429163007604e-15,
+      "factor_difference": -7.570277738011555e-12,
+      "max_scaled_ratio_error": 6.836189430268245e-13
+    },
+    {
+      "chain": 32,
+      "draw": 1,
+      "recorded": -0.47484137525003045,
+      "rebuilt": -0.474841375251162,
+      "difference": -1.1315393066979595e-12,
+      "host_difference": -2.7200464103316335e-15,
+      "factor_difference": -3.800071368686986e-12,
+      "max_scaled_ratio_error": 4.369159989560057e-13
+    },
+    {
+      "chain": 53,
+      "draw": 349,
+      "recorded": -0.47979384127055086,
+      "rebuilt": -0.4797938265710505,
+      "difference": 1.4699500339165894e-08,
+      "host_difference": -2.545658617236768e-08,
+      "factor_difference": 0.0006983649946050718,
+      "max_scaled_ratio_error": 1.7731354186984473e-07
+    },
+    {
+      "chain": 61,
+      "draw": 315,
+      "recorded": -0.5408587048013938,
+      "rebuilt": -0.5408587047895432,
+      "difference": 1.1850520564848921e-11,
+      "host_difference": -6.328271240363392e-15,
+      "factor_difference": -6.981581979204066e-12,
+      "max_scaled_ratio_error": 7.33566887652486e-13
+    }
+  ]
+}
