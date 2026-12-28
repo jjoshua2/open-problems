@@ -1,0 +1,20 @@
+{
+  "README.md": "e87aa641affbaa18948ee4edb808ac4e242ca8b7",
+  "preregister.md": "75d19e003cea6f50d46f3cc7e402f046aed0421a",
+  "second-preregister.md": "2dfe0f48105a30465537b5e925e806af6776b880",
+  "verify.js": "d3b766e7cfbde82317eb07501747ec06f1df0fb7",
+  "crossing.js": "ba66e25e71af0d53e6d3fda046050de0501409cc",
+  "rows.json": "5021356a476a4a68c6c7981a43f1dd61e8cf8159",
+  "crossing.json": "96d2c102c64d1dc8f7e1244108ad11afb84dcffe",
+  "summary.json": "76cf46751ba27401f480d92516fd5ad306546ae3",
+  "source-check.json": "a0a2b6cc13d03e5d89b9ed4bcd69dcd4194245f8",
+  "prior/eta-algebra-author.json": "c0fb01e4be2d25426e4b32acd384060eadca082f",
+  "source/U1.json": "3cc1883659bb243696be32071abe9dfee894ca17",
+  "source/U1.66810054.json": "74ee31abca2463a5d8d54e27b0c84d5d39bc1ab0",
+  "source/U2.15443469.json": "59f5a70b6a87dd93105f78770fc9ac8ad9eb6b1d",
+  "source/U2.7825594.json": "546b2ca5356fd79333fd8d2066218fd0e98d9c89",
+  "source/U3.59381366.json": "a0ee28ff488a15e9feee9799fe1d004b688b4cc5",
+  "source/U4.64158882.json": "a7eeca8af5394447b3b1d02ff14b0668550cbab5",
+  "source/U7.74263683.json": "9e28c4ebfcc36cd36adf0bf6561d73b2823588b1",
+  "source/U10.json": "96bded2281dd3ec6348ffb822007aebc56591a4c"
+}

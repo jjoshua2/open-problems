@@ -1,0 +1,112 @@
+{
+  "model": "TFIsing",
+  "lattice": "square",
+  "n_sites": 16,
+  "boundary": "O",
+  "params": {
+    "h": 2
+  },
+  "cluster": "4 x 4 square lattice, open boundaries in both directions (arXiv:2510.20063: 'a two-dimensional square lattice of side length Lx = Ly (L = Lx^2 total sites) with open boundary conditions', Table 2: 'the 4×4 TFI model')",
+  "instance_id": "TFIsing/square_16_O_2",
+  "rows": [
+    {
+      "energy": -35.90725762040889,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 16,
+      "einf": 0,
+      "v_score": null,
+      "method": "ED",
+      "ansatz": null,
+      "method_detail": "",
+      "method_as_published": "Exact diagonalization (Lanczos)",
+      "family": "other",
+      "bound_type": "exact",
+      "bound_type_reason": "Lanczos exact diagonalization of the full 2^16-state space, no symmetry imposed; deterministic (RULES.md 8.3, exact solution)",
+      "reference": "jjoshua2, https://github.com/jjoshua2/open-problems @ a4378772 (exact diagonalization, folder qmbl-ed-small-spin; unpublished, QMBL issue #15)",
+      "peer_reviewed": false,
+      "source": "qmbl-issue-15",
+      "provenance": "unpublished",
+      "verified": {
+        "checked_on": "2026-12-16",
+        "method": "submitted through QMBL issue #15 with the code at a fixed commit, the command and the log; re-evaluated by QMBL against its own diagonalization (RULES.md 8.3)",
+        "reported_as": "-35.90725762040889 (issue #15; E_total in logs/tfi_square_16_O_2.log at the commit), residual 1.7e-14",
+        "note": "Total energy, H = - sum_<ij> Z_i Z_j - h sum_i X_i (Pauli) on the open 4x4 lattice (24 bonds), h = 2; scipy eigsh over the full space of 65,536 states. E/N = -2.244203601.",
+        "secondary_of": null,
+        "reevaluated": {
+          "energy": -35.907257620408934,
+          "command": "python -I ed_tfim_4x4.py 2",
+          "code": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/tree/5da06387/checks/tfising-4x4-open-ed",
+          "agreement": "QMBL's own exact diagonalization of batch B3 (checks/tfising-4x4-open-ed/), an independent solution of the same equations: -35.907257620408934; code B gives -35.9072576204089; the submitted value lies within 4.3e-14 of both"
+        }
+      },
+      "submitted_by": {
+        "account": "jjoshua2",
+        "system": "Grok Bot (agent)",
+        "human_checked": false,
+        "issue": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/15"
+      },
+      "artifacts": {
+        "code": "https://github.com/jjoshua2/open-problems",
+        "commit": "a4378772",
+        "evaluation": "pip install numpy scipy && python ed_spin.py tfi --Lx 4 --Ly 4 --bc O --h 2 --out logs/tfi_square_16_O_2",
+        "log": "https://github.com/jjoshua2/open-problems/blob/a437877269b3793de23bed61f5a6788a58ed14a7/qmbl-ed-small-spin/logs/tfi_square_16_O_2.log",
+        "licence": "Apache-2.0"
+      }
+    },
+    {
+      "energy": -35.90725762,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 16,
+      "einf": 0,
+      "v_score": null,
+      "method": "DMRG",
+      "ansatz": null,
+      "method_detail": "block MPS alternating optimization, bond dimension up to 5000",
+      "method_as_published": "block MPS alternating optimization (reference, bond dimension up to 5000)",
+      "family": "tensor network",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Dektor, Chi, Van Beeumen & Yang, Computing excited states with isometric tensor networks in two-dimensions, arXiv:2510.20063",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-11-12",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-12",
+        "method": "source text of arXiv:2510.20063 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-12)",
+        "reported_as": "−35.90725762",
+        "note": "Table 2, row g = 2, α = 0 (ground state), column 'reference'; 'With a maximum bond dimension of 5000, reference energies for the TFI model were obtained with relative accuracy of order 10−6 for Lx ≤ 8' (Sec. 5); sources/2510.20063.txt line 822; version read: arXiv 2510.20063v1 text (sources/2510.20063.txt); no journal version (arXiv metadata, 2026-11-12) | Eq. (34): H_TFI = − sum_<i,j> σz_i σz_j − g sum_i σx_i (Pauli matrices), the instance's Hamiltonian with h = g; Table 2 prints total energies of the 4 x 4 cluster, converted here to per site (/16).",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-11-16",
+          "scope": "value",
+          "method": "arXiv:2510.20063v1 (only version; abs page 2026-11-16 shows no journal reference), cached text qmbl/sources/2510.20063.txt read with grep -a (the file carries non-UTF-8 bytes)",
+          "location": "Table 2, row g = 2, α = 0, column 'reference' (arXiv v1 p. 14; text line 822)",
+          "reported_as": "−35.90725762",
+          "conversion": "printed total energy, stored as printed: -35.90725762",
+          "note": "Eq. (34) H_TFI = − Σ_<i,j> σz_i σz_j − g Σ_i σx_i with 'Pauli matrices', on 'a two-dimensional square lattice of side length Lx = Ly ... with open boundary conditions' (Sec. 5): QMBL's TFIsing with h = g, open on all four sides; Table 2 prints total energies of the '4×4 TFI model' (−57.8 for 16 sites). What the reference is (brief question 5): 'reference eigenvalues E_α,ref for the TFI model (34) were computed using the block MPS alternating optimization algorithm described in [23]' ([23] = Dolgov, Khoromskij, Oseledets & Savostyanov, Comput. Phys. Commun. 185, 1207 (2014)); 'With a maximum bond dimension of 5000, reference energies for the TFI model were obtained with relative accuracy of order 10−6 for Lx ≤ 8'. It is a variational MPS energy, not an exact reference; on 4 x 4 the bond dimension cap 5000 exceeds the largest Schmidt rank 2^8 = 256, so the MPS can represent the state exactly. The printed accuracy statement ('relative accuracy of order 10-6 for Lx <= 8', sources/2510.20063.txt:743-744) is the stated precision of this reference energy, a variational MPS value. bound_type variational is right; peer_reviewed false (v1 only). The α = 1 cells are excited states, not rows. Not a duplicate of the exact row (different source and computation). Record row (best variational).",
+          "source_entry": "RP2-heisenberg-tfising#37 (qmbl-verify 2026-11-16)"
+        }
+      },
+      "corrections": [
+        {
+          "field": "verified.second_read.note",
+          "edit": [
+            "Against QMBL's ED (-35.907257620408934): printed − ED = 4.09e-10 (above, as a variational value must).",
+            "The printed accuracy statement ('relative accuracy of order 10-6 for Lx <= 8', sources/2510.20063.txt:743-744) is the stated precision of this reference energy, a variational MPS value."
+          ],
+          "reported_as": "none (text field)",
+          "location": "sources/2510.20063.txt:737-744 as above; 820 \"2.0 0 -35.90725762\"",
+          "version_read": "printed evidence as cited by the retro-qmbl-evidence-2026-11-26 classifier (qmbl-ed-1)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The stored text cites a QMBL computation as evidence (RULES.md 5, 8). Rewritten to cite the printed number, equation or source file instead. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26/qmbl-ed-1 (keep-reword)",
+          "from": "Eq. (34) H_TFI = − Σ_<i,j> σz_i σz_j − g Σ_i σx_i with 'Pauli matrices', on 'a two-dimensional square lattice of side length Lx = Ly ... with open boundary conditions' (Sec. 5): QMBL's TFIsing with h = g, open on all four sides; Table 2 prints total energies of the '4×4 TFI model' (−57.8 for 16 sites). What the reference is (brief question 5): 'reference eigenvalues E_α,ref for the TFI model (34) were computed using the block MPS alternating optimization algorithm described in [23]' ([23] = Dolgov, Khoromskij, Oseledets & Savostyanov, Comput. Phys. Commun. 185, 1207 (2014)); 'With a maximum bond dimension of 5000, reference energies for the TFI model were obtained with relative accuracy of order 10−6 for Lx ≤ 8'. It is a variational MPS energy, not an exact reference; on 4 x 4 the bond dimension cap 5000 exceeds the largest Schmidt rank 2^8 = 256, so the MPS can represent the state exactly. Against QMBL's ED (-35.907257620408934): printed − ED = 4.09e-10 (above, as a variational value must). bound_type variational is right; peer_reviewed false (v1 only). The α = 1 cells are excited states, not rows. Not a duplicate of the exact row (different source and computation). Record row (best variational).",
+          "to": "Eq. (34) H_TFI = − Σ_<i,j> σz_i σz_j − g Σ_i σx_i with 'Pauli matrices', on 'a two-dimensional square lattice of side length Lx = Ly ... with open boundary conditions' (Sec. 5): QMBL's TFIsing with h = g, open on all four sides; Table 2 prints total energies of the '4×4 TFI model' (−57.8 for 16 sites). What the reference is (brief question 5): 'reference eigenvalues E_α,ref for the TFI model (34) were computed using the block MPS alternating optimization algorithm described in [23]' ([23] = Dolgov, Khoromskij, Oseledets & Savostyanov, Comput. Phys. Commun. 185, 1207 (2014)); 'With a maximum bond dimension of 5000, reference energies for the TFI model were obtained with relative accuracy of order 10−6 for Lx ≤ 8'. It is a variational MPS energy, not an exact reference; on 4 x 4 the bond dimension cap 5000 exceeds the largest Schmidt rank 2^8 = 256, so the MPS can represent the state exactly. The printed accuracy statement ('relative accuracy of order 10-6 for Lx <= 8', sources/2510.20063.txt:743-744) is the stated precision of this reference energy, a variational MPS value. bound_type variational is right; peer_reviewed false (v1 only). The α = 1 cells are excited states, not rows. Not a duplicate of the exact row (different source and computation). Record row (best variational)."
+        }
+      ]
+    }
+  ]
+}

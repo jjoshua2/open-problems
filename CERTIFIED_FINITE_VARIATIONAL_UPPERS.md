@@ -1505,3 +1505,11 @@ Literal g1.40712472795/1.14891252931, ω=.5, original117 donor bank plus coarse 
 |---|---:|---:|---|
 | Holstein/chain_30_P_f1_w0.5_g1.40712 | −4.237921200206 t | −4.237921200206 | 152-profile exact coarse coherent bank refit |
 | Holstein/chain_30_P_f1_w0.5_g1.14891 | −3.145207885185 t | −3.145207885185 | 152-profile exact coarse coherent bank refit |
+
+## Actual HeH⁺ R1.4632 structured-width transfer from H2 (December 27)
+
+Actual all-electron Molecule/HHe-R1.4632_q1_s0_none. Prior exact U−2.973516968855, original76 G/H bytes embedded unchanged. Fixed1200 accepted proposals per arm,1245/1323 attempts, nested76→92→108, no cap drift. Independent 220-digit gradient/alternating Boys plus sharper large-t remainder, all23254 pair triangles/46508 contractions, all10 quotient ticks and8 gains exact. Structured108 U−2.977623547221 (true gain≥.004106578365), generic108−2.977274472791 (gain≥.003757503935). Both .002 primary gain and nominal JC distance≤.002 pass, structured remaining nominal gap .001084552779, generic .001433627209. Matched rank92 gain .000250960768 and final108 .000349074429 both .0005 nonwins. Retain strongest existing lower−3.132145479718, rigorous width .154521932497. No trial equality to actual ground, new excitation or spin conclusion. [Independent FULL PASS](research/certified-HeH-plus-R14632-structured-width-heldout/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Molecule/HHe-R1.4632_q1_s0_none | −2.977623547221 Ha | −2.977623547221 | Exact projected structured-width correlated Gaussian rank108 |

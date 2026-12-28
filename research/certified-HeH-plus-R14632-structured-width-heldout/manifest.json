@@ -1,0 +1,23 @@
+{
+  "prereg": "2f87ec0e0cc9d868707ae2005acb01811ac4995d",
+  "donorH2": "2eda18daaaefb892cbf53a8faa9391fe40bc25ee",
+  "priorPeer": "c9e013360fdc19669ffc9ac3003c7cb50c682371",
+  "priorInput": "b15c5f95a7cfd725d8c817718d69b6d691024193",
+  "priorRows": "328d3966097ceef650ea5743d2b152c20a247770",
+  "source": "d2593f7b84f0c871428bff46ee9bc7200e605201",
+  "sourceCheck": "c1b28e94876407aaef4fd9acc684ab0a02cba5d1",
+  "proposalCode": "d3dce05e3c27e9a36cbd49bad0a225a6d147400d",
+  "exactCode": "257d942e8bcbde0226d3b3c7b73011e1de7f6ca2",
+  "pools": "7a53b5ac0cf0406b6ed3bb82c1695e667c3dba2c",
+  "structured": "8ca0ba0d35ced6017680e5640d02a09cdba71ac7",
+  "generic": "6005c5ffc814823ebd88025a203a2e13dff5bc2f",
+  "comparisons": "06eec8a2a0c9505896b1cbe83de4611c4609ec2b",
+  "rows": {
+    "anchor": "bdf6524f2a17209f05a8ceaca145cd5da80db324",
+    "structured92": "630d08462f8300d01a45284d323dbfa534e14724",
+    "structured108": "db330ee4929b327db546fea37623f176351be544",
+    "generic92": "b6947be9fafa3e7908be7c5e5bc2c3db42aae47c",
+    "generic108": "e0b5e559db8d32fda96b448dbe0f275b7f875234"
+  },
+  "note": "ebe10d78aa478346634f4796e5856ed8708df4f1"
+}

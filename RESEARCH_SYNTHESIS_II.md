@@ -501,3 +501,15 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## N18 shifted-pole heldout: .005→.5 Ha high-spin separation
 
 [Independent FULL PASS](research/certified-HEG2D-N18-rs05-M4-shifted-pole/peer/README.md): prior continuum archived exact Gram and new Aup, all32 matrices at .5, scalar P0 fails but full signed row reserve strict, 1 Ha conservative W nonwin. Another fixed-matrix analytic reuse test; no spin cap or global gap change, no measured speedup.
+
+## P14 neutral eta sector: exact finite symmetry crossover, not phase transition
+
+[Independent FULL PASS](research/certified-Hubbard-P14-eight-U-neutral-eta-crossover/independent/README.md): η+³ spectral bijection to two-particle relative matrix, exact rank-one contact monotonicity and all-block endpoint inertia. Eight literal U rows resolve first two distinct neutral η≥6 branches; second singlet/triplet unique finite crossing bracket width1e−8 at3.54919045–3.54919046, full dimension5 there. This is genuine restricted-sector state information; do not extrapolate to global first gap or thermodynamic phase.
+
+## Heldout HeH⁺ width-selection transfer: primary accuracy passes both arms
+
+[Independent FULL PASS](research/certified-HeH-plus-R14632-structured-width-heldout/independent/README.md): exact U improves .00410658 Ha and near nominal remaining .00108455, generic also .002-primary passes. Neither matched rank clears .0005, no unique directional benefit at material scale. Keep both; active lower width .15452 remains far broader than nominal gap. No energy equality or new excited-state identity.
+
+## TFI finite first identity by odd positivity and even rank-one exclusion
+
+[Independent FULL PASS](research/certified-TFIsing-O16-h2-h35-full-first-parity/independent/README.md): connected exact parity-constrained PF gives simple A1 minima; remove only one even vector and certify complement beyond odd feasible U, then odd actual first. h2/h3.5 tight full gaps; combining prior stronger ground lower sharpens upper further. Difference between symmetry identification and previous calibration lower bound; no phase.

@@ -1,0 +1,19 @@
+{
+  "status": "INDEPENDENT FULL PASS lowest neutral η≥3 pure η3 S1 momentumπ; S0 hoped NONWIN, outward scalar erratum",
+  "files": {
+    "independent.js": "7bd70579896c2668e87a523a33380568c169afdb",
+    "basis.json": "0d05ce2f5cca8cebf42b2c0d6f53e6d5b30bbbd3",
+    "rows.json": "586707b1e967fffbb82ebb4d23b05fd90defb486",
+    "summary.json": "4e367ae09a85062802add90f89a0d4ae9e9d380b",
+    "local-lift.json": "2cc63d473b166c23196a077b509c65384a8b0fa1",
+    "scalars.json": "46b4bcee07cabc928feb0605e09f3a8e7d1f9559",
+    "source-receipt.json": "ad668c0584ad3e524448e68239b797921eb01ad1",
+    "author-manifest.json": "c0fb01e4be2d25426e4b32acd384060eadca082f",
+    "author-proposals.json": "d2f726d7da6e35c97e0ec5b28c1b15c30a996f7a",
+    "author-rows.json": "42a9bb6f6ab4747c3ac4ad0ad47d109199029d8d",
+    "source.json": "d43c4917b733caa9803f026733c8a85cb911d4e2",
+    "prereg.md": "dc813b956910fe4df4493fb1047ba96b2c1b897d",
+    "prior-high-spin-author.json": "59d48c2bb1f5544e9a4bf42eb5113161a03e3b2a",
+    "INDEPENDENT.md": "d2e74f259fa2575e7c8a6dcf40e6997576840cf0"
+  }
+}
