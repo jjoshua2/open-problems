@@ -1,0 +1,15 @@
+{
+  "instance": "Atom/Be_q0_s0_none_ccecp",
+  "source": "f60072e0f22b829b4e0fa3af348e4b956a4abbb8",
+  "priorSpin": "19c6985f91b10fd2a50880eaf015b0025257987c",
+  "priorPeer": "251ff623465c7103522d67c8042a2129cfba5910",
+  "priorTripletAuthor": "547ee1c5900f20c88e6b615fcc310c0085576ec6",
+  "strongUT": "-.897537231192",
+  "priorSinglet": "-.930786",
+  "base": "-.987698",
+  "remaining": "-.884483",
+  "delta": ".103215",
+  "hist": "01aa82c0df13ab5a0da282a2f72623fcebd382f0",
+  "gates": "de5aec41bf8d6d82167d3b46c64bfe7aff08bcd2",
+  "fixed": "No radial q/refit/t6 change. Strict ^1P lower >−.897537231192 primary, secondary ≥.01 Ha gain over−.930786. Use exact same symmetric sp+ W histogram fidelity, previously audited nested inverse-fidelity bound with fixed t grid [1.001,1.01,1.1,1.5,2,4,8,16,32,64,128,256,512], binary and TV matched. Separate prelocked refinement same q, radius cells 320 (1/8), cos32 (1/16), W lower quantization .0001, full signed weights. Test both exact histograms at all fixed grids using λ microHa bisection, compare old binary. No more grid/refit or extra t. If primary fails retain scope, no actual spin order from uppers; remaining cap−.884483 explicit. If same q actual histogram surrogate unable do not claim actual W impossible. Exact source literal, no SOC/all-electron."
+}

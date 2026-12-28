@@ -1,0 +1,538 @@
+{
+  "old": {
+    "den": "602696789224519339621457409019360937164924191458162031596666880000000",
+    "ordered": 409600,
+    "bins": 584
+  },
+  "ref": {
+    "den": "2410787156898077358485829636077443748659696765832648126386667520000000",
+    "ordered": 3276800,
+    "bins": 6227
+  },
+  "gates": [
+    [
+      {
+        "kind": "hell",
+        "floor": "-930786",
+        "pass": {
+          "l": "56912",
+          "pass": {
+            "hell": true,
+            "tv": false,
+            "nested": true,
+            "all": true
+          },
+          "highPrecisionNestedFlags": [
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "best": "4",
+          "p": "354735229674798913727735229044",
+          "bestU": "400690920715723978257784903120"
+        },
+        "next": {
+          "l": "56913",
+          "pass": {
+            "hell": false,
+            "tv": false,
+            "nested": true,
+            "all": true
+          },
+          "highPrecisionNestedFlags": [
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "best": "4",
+          "p": "354731207900280062977921413325",
+          "bestU": "400686915676690199562203799831"
+        }
+      },
+      {
+        "kind": "tv",
+        "floor": "-931118",
+        "pass": {
+          "l": "56580",
+          "pass": {
+            "hell": true,
+            "tv": true,
+            "nested": true,
+            "all": true
+          },
+          "highPrecisionNestedFlags": [
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "best": "4",
+          "p": "356066976149932545249730534274",
+          "bestU": "402017014032663828943075235349"
+        },
+        "next": {
+          "l": "56581",
+          "pass": {
+            "hell": true,
+            "tv": false,
+            "nested": true,
+            "all": true
+          },
+          "highPrecisionNestedFlags": [
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "best": "4",
+          "p": "356062975259277148986399394323",
+          "bestU": "402013030458368002598035202488"
+        }
+      },
+      {
+        "kind": "nested",
+        "floor": "-921856",
+        "pass": {
+          "l": "65842",
+          "pass": {
+            "hell": false,
+            "tv": false,
+            "nested": true,
+            "all": true
+          },
+          "highPrecisionNestedFlags": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "best": "4",
+          "p": "316060908284306443069632907554",
+          "bestU": "362084202273350969401607175169"
+        },
+        "next": {
+          "l": "65843",
+          "pass": {
+            "hell": false,
+            "tv": false,
+            "nested": false,
+            "all": false
+          },
+          "highPrecisionNestedFlags": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "best": "4",
+          "p": "316056238346283935338215577630",
+          "bestU": "362079529290586375286288506968"
+        }
+      },
+      {
+        "kind": "all",
+        "floor": "-921856",
+        "pass": {
+          "l": "65842",
+          "pass": {
+            "hell": false,
+            "tv": false,
+            "nested": true,
+            "all": true
+          },
+          "highPrecisionNestedFlags": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "best": "4",
+          "p": "316060908284306443069632907554",
+          "bestU": "362084202273350969401607175169"
+        },
+        "next": {
+          "l": "65843",
+          "pass": {
+            "hell": false,
+            "tv": false,
+            "nested": false,
+            "all": false
+          },
+          "highPrecisionNestedFlags": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "best": "4",
+          "p": "316056238346283935338215577630",
+          "bestU": "362079529290586375286288506968"
+        }
+      },
+      {
+        "kind": "target",
+        "l": "90161",
+        "pass": {
+          "hell": false,
+          "tv": false,
+          "nested": false,
+          "all": false
+        },
+        "highPrecisionNestedFlags": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "best": "2",
+        "p": "167392262238009106797515703531",
+        "bestU": "209081291611222024694578366591"
+      }
+    ],
+    [
+      {
+        "kind": "hell",
+        "floor": "-921231",
+        "pass": {
+          "l": "66467",
+          "pass": {
+            "hell": true,
+            "tv": false,
+            "nested": true,
+            "all": true
+          },
+          "highPrecisionNestedFlags": [
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "best": "2",
+          "p": "267393921194136279185444635437",
+          "bestU": "305059430616525778990738404392"
+        },
+        "next": {
+          "l": "66468",
+          "pass": {
+            "hell": false,
+            "tv": false,
+            "nested": true,
+            "all": true
+          },
+          "highPrecisionNestedFlags": [
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "best": "2",
+          "p": "267389446640261686927617498911",
+          "bestU": "305054743959586172967282769903"
+        }
+      },
+      {
+        "kind": "tv",
+        "floor": "-922583",
+        "pass": {
+          "l": "65115",
+          "pass": {
+            "hell": true,
+            "tv": true,
+            "nested": true,
+            "all": true
+          },
+          "highPrecisionNestedFlags": [
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "best": "2",
+          "p": "273375891552436984312616941112",
+          "bestU": "311320445737775669968383925209"
+        },
+        "next": {
+          "l": "65116",
+          "pass": {
+            "hell": true,
+            "tv": false,
+            "nested": true,
+            "all": true
+          },
+          "highPrecisionNestedFlags": [
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "best": "2",
+          "p": "273371516249627311467064794154",
+          "bestU": "311315869654327700618537807917"
+        }
+      },
+      {
+        "kind": "nested",
+        "floor": "-909787",
+        "pass": {
+          "l": "77911",
+          "pass": {
+            "hell": false,
+            "tv": false,
+            "nested": true,
+            "all": true
+          },
+          "highPrecisionNestedFlags": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "best": "2",
+          "p": "210559071174736724743094956724",
+          "bestU": "245154624007238977797725043964"
+        },
+        "next": {
+          "l": "77912",
+          "pass": {
+            "hell": false,
+            "tv": false,
+            "nested": false,
+            "all": false
+          },
+          "highPrecisionNestedFlags": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "best": "2",
+          "p": "210553538676840872078191451390",
+          "bestU": "245148759210508898339920496958"
+        }
+      },
+      {
+        "kind": "all",
+        "floor": "-909787",
+        "pass": {
+          "l": "77911",
+          "pass": {
+            "hell": false,
+            "tv": false,
+            "nested": true,
+            "all": true
+          },
+          "highPrecisionNestedFlags": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "best": "2",
+          "p": "210559071174736724743094956724",
+          "bestU": "245154624007238977797725043964"
+        },
+        "next": {
+          "l": "77912",
+          "pass": {
+            "hell": false,
+            "tv": false,
+            "nested": false,
+            "all": false
+          },
+          "highPrecisionNestedFlags": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "best": "2",
+          "p": "210553538676840872078191451390",
+          "bestU": "245148759210508898339920496958"
+        }
+      },
+      {
+        "kind": "target",
+        "l": "90161",
+        "pass": {
+          "hell": false,
+          "tv": false,
+          "nested": false,
+          "all": false
+        },
+        "highPrecisionNestedFlags": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "best": "2",
+        "p": "132267970392207641983316568996",
+        "bestU": "161703706087114021184409198828"
+      }
+    ]
+  ]
+}

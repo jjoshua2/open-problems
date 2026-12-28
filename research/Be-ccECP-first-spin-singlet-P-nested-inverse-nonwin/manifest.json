@@ -1,0 +1,40 @@
+{
+  "status": "AUTHOR Be ^1P material floor refinement PASS, first spin NONWIN",
+  "files": {
+    "AUTHOR.md": "3d17324385d2c68ca6cb5860b87c8c60b2fadf92",
+    "refine.js": "d024434363dc95909c1a03017ccdb087e25b6062",
+    "gate.js": "d3b35bf265fb99264f4f0f3ef97583dcace75f60",
+    "old-gates.json": "ef454b8e6aa28a4d3e9cee60663bd8d771da02ef",
+    "refined-gates.json": "97c02187ed38a0121df2f2f84bede0ffb0ac3696",
+    "prereg": "29d114a3465546bd3c30b5e5dbee1ba4add7ccfc",
+    "old-histogram.json": "01aa82c0df13ab5a0da282a2f72623fcebd382f0",
+    "prior-fidelity.json": "de5aec41bf8d6d82167d3b46c64bfe7aff08bcd2",
+    "s-q.json": "5e1ab40e12dbc1096f7c04fea606b5fe225282eb",
+    "p.json": "1c2d79181697222023c3140142ffa56e90618e9f",
+    "refined-histogram": [
+      "bf130294cba7e595cf938fad29075b22cb5d7b37",
+      "f82b56baace12d6eb9ba7ae7aab38d8296572146",
+      "d5973505987c3be07596d46b6efe6f98a95572d0",
+      "4b194dbd3a97ca879880df56f8e5ba88e6413e5d",
+      "a710f89b88c2ec139428e8c3c8fea6ebc173ee28",
+      "919849bba208c71bb258b026b681d92ed76bd261",
+      "24ebe856357a2d392cd3999b0a813780315c5e4d",
+      "68d3351109a58c735456a84bec9c08e879f2f10d",
+      "a8e48ee2793adc47fd2bdabfe0f059ee94d3aed2",
+      "d4115e12988507511fda5e5b5424e825a33fde71",
+      "7abf671a3c3926e15eed1d252a9e928ca44e3015",
+      "b293b2a0b7cac8ffa7a78e72689997aa0f093041",
+      "371a8593e04ae5c265fb1e51d5fc5673499935fd",
+      "6f450cfe04e8032ed851bb510d679e560afda048",
+      "812f50b4baefca8e709c06a3bcf9ada1fdf078a1",
+      "e71ca6b1634e5bf30e83421ebe2d02ce3fe393fd",
+      "7b48bf5dd264bc40fbdd2451d1e92893bfb638df"
+    ]
+  },
+  "prior": {
+    "spinAuthor": "19c6985f91b10fd2a50880eaf015b0025257987c",
+    "spinPeer": "251ff623465c7103522d67c8042a2129cfba5910",
+    "tripletAuthor": "547ee1c5900f20c88e6b615fcc310c0085576ec6",
+    "source": "f60072e0f22b829b4e0fa3af348e4b956a4abbb8"
+  }
+}
