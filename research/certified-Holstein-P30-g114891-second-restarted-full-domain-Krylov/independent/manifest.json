@@ -1,0 +1,79 @@
+{
+  "status": "independent FULL PASS material / nominal stretch NONWIN",
+  "author": "a2c9cb9bc045b7adcdeae31cc8278e3daac2c71f",
+  "prelock": "cdf903f145467180f117087ba2eb791f04ff5a46",
+  "priorPeer": "518e2b3d022de410770f0312cc22e85213a37bd5",
+  "priorAuthor": "a933dfcf0d47aa800ef147425c3c70f258ac634a",
+  "priorAction": "18dfdace88fbc5760d682891a4d9d74221c437e0",
+  "files": {
+    "README.md": "2c6f4546aa8bd3cdc74e203226a7899bcaaeda48",
+    "action.js": "ceeac7af9dbca7566e685651d92e8dce31a56c73",
+    "group.js": "a7e1e311ff31f137506b4485383fef70496f74ad",
+    "certificate.js": "f733fcb9a131c341ba195d05381519d9a50dadf7",
+    "source.json": "4f96d9997a8a5db5ccda4fc28b02e583c3775e7c",
+    "groups.json": [
+      {
+        "sha": "7053bd0709b4cb89e0efbf6710b09661fdbe8854",
+        "length": 39000
+      },
+      {
+        "sha": "f3238792ac4c01d545d3e13cd4b1a200d7578de4",
+        "length": 39000
+      },
+      {
+        "sha": "c5ebfd2d6be9705a7f4b84a7ca47b8d001feb972",
+        "length": 39000
+      },
+      {
+        "sha": "9eb8ac9d171efd4a54bfe6dad417548806b57737",
+        "length": 39000
+      },
+      {
+        "sha": "678fef6d423211a27d843f28c00dff4bfeea1d08",
+        "length": 39000
+      },
+      {
+        "sha": "9d6f9d11e7602f76dad2fc3ad016f116654a1929",
+        "length": 39000
+      },
+      {
+        "sha": "e3a2ff398c76072e83d067f95d0bd334582fbe39",
+        "length": 39000
+      },
+      {
+        "sha": "d74ba6da90bd28a1679f47af8a5015217ef2e043",
+        "length": 39000
+      },
+      {
+        "sha": "2a1993099b471c33c021441b38e653985d872c53",
+        "length": 39000
+      },
+      {
+        "sha": "ed627792b6807efd6b192af8413b9a83edefe40f",
+        "length": 39000
+      },
+      {
+        "sha": "791c49a800f0702ad0f6719402b2f69484a648e2",
+        "length": 8145
+      }
+    ],
+    "certificate.json": [
+      {
+        "sha": "6207321fe034f4a071beeb37abc882c97c6c80d1",
+        "length": 39000
+      },
+      {
+        "sha": "8ee24fc3ba351bd34b319e909ddabd74a65736d4",
+        "length": 39000
+      },
+      {
+        "sha": "8efe97b848ce97cd0117d195f9add55a84df40c1",
+        "length": 39000
+      },
+      {
+        "sha": "3508bb69f4310323d490cf5c725c5a1f2da18ac1",
+        "length": 33321
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "path": "data/Holstein/chain_30_P_f1_w0.5_g1.14891.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "7816e231157ea649fe18a39f3fac58b1f0410129",
+    "match": true
+  },
+  {
+    "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "path": "data/Holstein/chain_30_P_f1_w0.5_g1.14891.json",
+    "ref": "main",
+    "sha": "7816e231157ea649fe18a39f3fac58b1f0410129",
+    "match": true
+  }
+]

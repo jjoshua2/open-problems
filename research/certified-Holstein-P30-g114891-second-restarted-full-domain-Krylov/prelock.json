@@ -1,0 +1,10 @@
+{
+  "actual": "Holstein/chain_30_P_f1_w0.5_g1.14891",
+  "source": "7816e231157ea649fe18a39f3fac58b1f0410129",
+  "priorAuthor": "a933dfcf0d47aa800ef147425c3c70f258ac634a",
+  "priorU": "-3.151644479074",
+  "priorFiniteSpanLower": "-3.151644479075",
+  "numericalED": "-3.151794355565601",
+  "remainingNominalMicro": 149.876491601,
+  "method": "one additional restarted rank2 exact full-domain Rayleigh from NEW independently qualified frozen ray Ψ'=aΨ+b(DR)Ψ, with a=D*old q0 and b=old q1, R=H+3.147. Trial basis DΨ',DR Ψ'. Use exact prior M0..M3 and new full M4=<r²,r²>, M5=<r²,r³> of original Ψ, since Ψ' polynomial of DR and exact shifted H selfadjoint on finite coherent polynomials; new moments M'_k=a² M_k+2ab M_(k+1)+b² M_(k+2); no projected powers. Budget fresh pairs ≤5M, exact 5-degree contraction (bra r²). Stop if support or condition blocks. One fixed Ritz fit and outward exact ray; strict ≥5µ gain on prior frozen lower; stretch ≥25% nominal finite ED remaining deficit 149.876491601µ, not rigorous ED lower. Unchanged seed as no-new-direction control; historical prior 63.565497µ gain unequal starting ray/cost, no controlled causal comparison. If miss preserve exact finite span nonwin; no repeated rank/sweep or changed precision after arithmetic, no ground lower or record."
+}

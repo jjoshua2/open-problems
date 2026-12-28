@@ -2038,3 +2038,12 @@ Same frozen 6201 radial q,4 potential-integration subcells/cell, full compact C1
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Li_q0_s1_none_bfd | −.196325903332730 Ha | −.196325903332730 | Exact full scalar C1 spline radial variational upper |
+
+
+## Actual Holstein P30 g1.14891 second fixed restarted rank2 Krylov: material gain, nominal stretch nonwin (December 28)
+
+From new independently qualified first full-domain rank2 ray only, no q or polynomial refit. Exact previous M0..M3 reused under polynomial identities and fresh full M4=〈r²,r²〉 and M5=〈r²,r³〉, full r³ charts1430/106980 (degrees3..6 all oscillator exterior). 749700+1750320=2,500,020 chart pairs (<5M prelocked cap),816 grouped moment integers; prior seed N/J exact byte replay. Exact new **U−3.151673531682 t**, strict gain≥29.052607µ vs prior−3.151644479074 (>5µ primary PASS). Fixed 2D finite minimum in (−3.151673531683,−3.151673531682], strict shifted PSD at lower and lower−1, NOT global lower. New nominal finite ED deficit120.823883601µ vs149.876491601µ, strict closure≥19.384365546361%, even finite optimal gain closure≤19.384366880794% so 25% stretch NONWIN in this chosen span only. Independent full action canonical coefficients exact, all 11 grouped JSON chunk SHAs identical after independently recomputing complete2,500,020 pairs, independent140-digit exponent/final enclosures nest. No further restart/rank sweep; prior reference finite ED numerical not rigorous lower, no ground-energy agreement, phase or accepted leaderboard record. [Independent FULL PASS](research/certified-Holstein-P30-g114891-second-restarted-full-domain-Krylov/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_30_P_f1_w0.5_g1.14891 | −3.151673531682 t | −3.151673531682 | Exact second fixed full-domain restarted Krylov variational upper |

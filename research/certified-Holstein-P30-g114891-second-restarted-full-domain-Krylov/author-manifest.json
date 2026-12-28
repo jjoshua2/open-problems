@@ -1,0 +1,95 @@
+{
+  "status": "author frozen actual material PASS; nominal reference closure stretch NONWIN; peer required",
+  "pre": "cdf903f145467180f117087ba2eb791f04ff5a46",
+  "source": "7816e231157ea649fe18a39f3fac58b1f0410129",
+  "priorAuthor": "a933dfcf0d47aa800ef147425c3c70f258ac634a",
+  "priorPeer": "518e2b3d022de410770f0312cc22e85213a37bd5",
+  "priorNote": "65958d449421a6ff77df83c6ba55c11b540b26ce",
+  "priorCertificate": [
+    {
+      "sha": "e3d893d6de77fb0510e1932aae49ab91f43d4a9d",
+      "length": 39000
+    },
+    {
+      "sha": "01c8a58ab5112d6e9bf8e918a3bc0a4dce2bb291",
+      "length": 39000
+    },
+    {
+      "sha": "b8f2b86cef31b74206ad0a770b307bff6c76e68a",
+      "length": 29040
+    }
+  ],
+  "files": {
+    "third.js": "5aea1f82ac376f51fb9d03f4ed3e2f5f73b9fb10",
+    "group-fast.js": "49058afbf7980d0a312cd17dc73e43f994dc25c4",
+    "certify-second.js": "89a72e0e9e7527b8230d7a0bfe097d8a67297318",
+    "replay.js": "20f40c3f3fbc56d96c54efa1ed3a0c898b60b484",
+    "receipt.json": "ad764030a1d54d8bb0f576f2eef63209102b910d",
+    "source-receipt.json": "d3d5788cf4332cbd768d1b12a5f87ee226462bca",
+    "moments.json": [
+      {
+        "sha": "7053bd0709b4cb89e0efbf6710b09661fdbe8854",
+        "length": 39000
+      },
+      {
+        "sha": "f3238792ac4c01d545d3e13cd4b1a200d7578de4",
+        "length": 39000
+      },
+      {
+        "sha": "c5ebfd2d6be9705a7f4b84a7ca47b8d001feb972",
+        "length": 39000
+      },
+      {
+        "sha": "9eb8ac9d171efd4a54bfe6dad417548806b57737",
+        "length": 39000
+      },
+      {
+        "sha": "678fef6d423211a27d843f28c00dff4bfeea1d08",
+        "length": 39000
+      },
+      {
+        "sha": "9d6f9d11e7602f76dad2fc3ad016f116654a1929",
+        "length": 39000
+      },
+      {
+        "sha": "e3a2ff398c76072e83d067f95d0bd334582fbe39",
+        "length": 39000
+      },
+      {
+        "sha": "d74ba6da90bd28a1679f47af8a5015217ef2e043",
+        "length": 39000
+      },
+      {
+        "sha": "2a1993099b471c33c021441b38e653985d872c53",
+        "length": 39000
+      },
+      {
+        "sha": "ed627792b6807efd6b192af8413b9a83edefe40f",
+        "length": 39000
+      },
+      {
+        "sha": "791c49a800f0702ad0f6719402b2f69484a648e2",
+        "length": 8145
+      }
+    ],
+    "certificate.json": [
+      {
+        "sha": "ba265719a9c0c63adca40fcc518a1b00defd9b9d",
+        "length": 39000
+      },
+      {
+        "sha": "9dda92c3f464b7ddbc5819e998682e7d1a840483",
+        "length": 39000
+      },
+      {
+        "sha": "834cbcd5a65bdddd1c62f3dadf92c5692a5e7689",
+        "length": 39000
+      },
+      {
+        "sha": "b121d2f64bd6e7738668d7664acef824ef8981a4",
+        "length": 3960
+      }
+    ],
+    "README.md": "d0eb299025dd49fe8a3c76babc6edde7dde37530"
+  }
+}
