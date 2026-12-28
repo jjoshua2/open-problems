@@ -1,0 +1,33 @@
+{
+  "prereg": "bbd2f77884b28ca76c4c94d68decbdbddafc115d",
+  "files": {
+    "proposal.js": "5896a26cbd58a486d0da143b685241e37934bb43",
+    "verify.js": "49817a989ad4e9f6c80d3f08684c31717c87b041",
+    "pool.json": "2fc62802b501a36536ac16315642a2d509c0b15e",
+    "pair-log.json": "6182c3d41065ea744a7f2c5b18b49124d1beeb17",
+    "diagonal-log.json": "b6327360c1d7c87bf52a0b9ad48cbf592cf95512",
+    "inputs.json": "e749af1868549957c9209db5ac2e9a52c84201d0",
+    "README.md": "fbd4d1280dce245ddae941d0f4a2085384125992",
+    "comparisons.json": "9356c1615fb41e9ce9ae2c12eecc57ce3f70d8bd"
+  },
+  "rows": {
+    "pair": "0d41de3d19343e37287b83a447e28e4103f1ad64",
+    "diagonal": "b38dbddda61dd77a3a669afef066f6e0dee0ec0a"
+  },
+  "prior": {
+    "readme": "3921650b683d8206a129cbcdfabd8e77379da47f",
+    "inputs": "9c51c9aa4df81d1848e0a07dde1488ce2483b59e",
+    "proposal": "a65f8231738cf08bc52441276931316e889218f9",
+    "log": "a7864d1305a3b66835a582f26c3971cec4eacb78",
+    "code": "0f583f436987202b9ff5c694252ae1ffe1243158",
+    "rows": "4081d4ae17c8979ae95613fa8907270927db0882",
+    "source": "db8de80e443422d30cfbe18466ff73784a7c747c"
+  },
+  "priorManifest": "ad55a8c7ebd34955cb75bc6d00d33aa04e87456b",
+  "priorPeer": "8863aa4e08e5174df2099049ecee183a50334882",
+  "source": "906cd54b0b2bd4d18f0bb3c036781ede4e20d474",
+  "registry": {
+    "upper": "f856df4ed0dae1a688fcaa3091d54a3313abebcc",
+    "lower": "d7ccc1137336e36a72d1254921253038ea892868"
+  }
+}

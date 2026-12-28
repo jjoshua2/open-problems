@@ -1,0 +1,34 @@
+{
+  "comp": {
+    "anchor": [
+      "-7992682587824",
+      "-7992682587325"
+    ],
+    "pairGain": [
+      "2983672482",
+      "2983673473"
+    ],
+    "diagonalGain": [
+      "4669356115",
+      "4669393467"
+    ],
+    "diagonalAdvantage": [
+      "1685683141",
+      "1685720486"
+    ],
+    "pairNominalDeficit": "52298739694",
+    "diagonalNominalDeficit": "50613056061",
+    "diagonal2sigmaMiss": "50603056061"
+  },
+  "source": [
+    {
+      "ref": "main",
+      "sha": "906cd54b0b2bd4d18f0bb3c036781ede4e20d474"
+    },
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "906cd54b0b2bd4d18f0bb3c036781ede4e20d474"
+    }
+  ],
+  "equal": true
+}

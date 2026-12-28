@@ -1613,3 +1613,11 @@ Separate fixed donor exponent Mg3.60→Na3.30 vs diffuse Mg1.20→Na1.10, one ad
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Na_q0_s1_none | −161.887465037213 Ha | −161.887465037213 | Exact matched tight radial core+valence projected CI |
+
+## Actual LiH R4.151 fixed old aggregate plus matched pair/diagonal ECG width continuation (December 27)
+
+Exact old200 coefficient vector aggregate fixed, 12 new wedge primitives and 240 accepted candidates per arm. Independent 80-digit alternate full old20100 and both2478 new triangles, 100224 primitive kernels, all interval containment and exact pool/proposal replay (wall time metadata excepted). Pair U−7.995666260306, true gain [.002983672482,.002983673473]; equal-trace diagonal U−7.997351943939, gain [.004669356115,.004669393467]; both .002 fallback pass, diagonal strict advantage [.001685683141,.001685720486], pair hypothesis nonwin. Both −8 and nominal+2σ nonwins, best nominal deficit .050613056061 Ha. Peer narrower independent intervals corroborate, do not promote separately. No neutral binding or ground spin/phase/lower claim. [Independent FULL PASS](research/certified-LiH-R4.151-fixed-aggregate-width-comparison/independent/README.md).
+
+| Actual geometry | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| LiH R4.151 bohr | −7.997351943939 Ha | −7.997351943939 | Fixed old ECG aggregate plus diagonal width continuation |

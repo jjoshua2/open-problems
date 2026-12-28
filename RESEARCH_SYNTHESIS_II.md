@@ -721,3 +721,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Positive finite pair binding in Holstein versus negative finite Hubbard calibration
 
 [Independent FULL PASS](research/certified-Holstein-P4-spinful-finite-pair-binding/independent/README.md): full infinite oscillator charged auxiliary sectors and exact PH displacement give finite single/pair charge gaps and strictly positive two-particle binding. Contrast actual O4 U4 Hubbard negative diagnostic as a separate Hamiltonian, not matched coupling or phase transition. Strict full-square controls fail, exact Schur improves. This is finite energetic pairing only, not coherent superconducting response or a grand-canonical plateau.
+
+## Matched diagonal ECG directions beat pair-correlation hypothesis on LiH
+
+[Independent FULL PASS](research/certified-LiH-R4.151-fixed-aggregate-width-comparison/independent/README.md): old200 aggregate fixed and only12 new terms, equal 240 accepted pool. Both extensions improve exact upper but diagonal beats pair by≥.00168568 Ha, contrary to prereg hypothesis; both stricter accuracy/binding gates miss. This is a bounded transfer negative control, not general pair-correlation failure or universal basis optimality. Retain strongest exact upper rather than posthoc reclassifying comparator.
