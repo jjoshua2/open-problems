@@ -1,0 +1,1256 @@
+=== combined.json ===
+{
+  "instance_id": "tJ/square_64_P_h14_J0.2",
+  "verifier": "op-verify 1 (qrec_verify v1.14)",
+  "measurements": [
+    {
+      "seed": 1,
+      "energy_per_site": -0.6917188197008104,
+      "sigma_per_site": 3.444856198335049e-05,
+      "status": "warn",
+      "qualified": true,
+      "n_samples": 131072,
+      "wall_s": 841.2409547409916,
+      "state_hash": "b332462e764b0187",
+      "variant": "first",
+      "verifier": "op-verify 1 (qrec_verify v1.14)"
+    },
+    {
+      "seed": 2,
+      "energy_per_site": -0.6916984167252598,
+      "sigma_per_site": 3.4882876213622115e-05,
+      "status": "warn",
+      "qualified": true,
+      "n_samples": 131072,
+      "wall_s": 1995.035306884005,
+      "state_hash": "b332462e764b0187",
+      "variant": "second",
+      "verifier": "op-verify 1 (qrec_verify v1.14)"
+    }
+  ],
+  "variants": [
+    "first",
+    "second"
+  ],
+  "second_sampler": true,
+  "agreement_sigmas": 0.4161690476987374,
+  "energy_per_site": -0.6917087460187626,
+  "sigma_per_site": 2.4510922222338145e-05,
+  "energy_total": -44.26935974520081,
+  "sigma_total": 0.0015686990222296413,
+  "target": {
+    "energy_per_site": -0.6855,
+    "sigma_per_site": 0.0013,
+    "method": "Power-Lanczos",
+    "reference": "Shih, Chen & Lee, Revisit phase separation of the two-dimensional t-J model by the power-Lanczos method, J. Phys. Chem. Solids 62, 1797 (2001), doi:10.1016/S0022-3697(01)00112-3, arXiv:cond-mat/0104067"
+  },
+  "gap": -0.0090572516685086,
+  "new_record": true,
+  "below_estimates": [
+    {
+      "energy_per_site": -0.6881,
+      "bound_type": "extrapolated",
+      "method": "Power-Lanczos"
+    },
+    {
+      "energy_per_site": -0.6904,
+      "bound_type": "extrapolated",
+      "method": "Power-Lanczos"
+    }
+  ],
+  "problems": [],
+  "verified": true,
+  "claim_ready": true
+}
+
+=== check.json (op_verify.py logpsi-check) ===
+{
+  "n": 64,
+  "max_abs_dlog_abs": 0.0,
+  "max_abs_dphase": 0.0,
+  "pass": true,
+  "framework": "flax",
+  "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)"
+}
+
+=== score_1.json ===
+{
+  "instance_id": "tJ/square_64_P_h14_J0.2",
+  "state": "tj64_h14_j02.msgpack",
+  "sampler": "bond exchange 0.75 + site exchange 0.25, 64 chains (t-J, no double occupancy)",
+  "energy_total": -44.270004460851865,
+  "sigma_total": 0.002204707966934431,
+  "energy_per_site": -0.6917188197008104,
+  "sigma_per_site": 3.444856198335049e-05,
+  "variance_total": 0.629504659477563,
+  "v_score": null,
+  "einf": null,
+  "dof": 50,
+  "status": "warn",
+  "gates": [
+    {
+      "name": "chains",
+      "status": "pass",
+      "detail": "M = 64"
+    },
+    {
+      "name": "rhat",
+      "status": "pass",
+      "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0009"
+    },
+    {
+      "name": "ess",
+      "status": "pass",
+      "detail": "ESS bulk 127429, tail 126497, IAT 1.01"
+    },
+    {
+      "name": "sigma_agreement",
+      "status": "pass",
+      "detail": "sigma max/min over (IAT, blocking, chain means) = 1.05"
+    },
+    {
+      "name": "thermalisation",
+      "status": "pass",
+      "detail": "Geweke z +1.75, halves z +1.95, MSER cut 0.0% (z +0.00)"
+    },
+    {
+      "name": "tails",
+      "status": "warn",
+      "detail": "Hill tail index 2.79 (sqrt-n 2.88, 0.1% 2.79)"
+    },
+    {
+      "name": "acceptance",
+      "status": "pass",
+      "detail": "mean 0.9995, chain min 0.9995, last/first 1.00, frozen chains 0"
+    },
+    {
+      "name": "modes",
+      "status": "pass",
+      "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+    }
+  ],
+  "values": {
+    "e_rhat": 1.0000319378114642,
+    "e_rhat_bulk": 0.9999897246656351,
+    "e_rhat_folded": 1.0000319378114642,
+    "logabs_rhat": 1.00089745027388,
+    "logabs_rhat_bulk": 1.00089745027388,
+    "logabs_rhat_folded": 1.0001784251443335,
+    "ess_bulk": 127428.65343445579,
+    "ess_tail": 126496.82408717829,
+    "ess_raw": 129508.06247184031,
+    "iat": 1.0120759858367872,
+    "tau_netket": 0.0060379929183935754,
+    "sigma": 0.002204707966934431,
+    "sigma_iat": 0.002204707966934431,
+    "sigma_blocking": 0.0021967722841019772,
+    "sigma_chain_means": 0.002104589682600103,
+    "sigma_ratio_max_min": 1.047571403187075,
+    "blocking_out_of_levels": false,
+    "geweke_z": 1.7468320958073102,
+    "halves_z": 1.9496645255975429,
+    "mser_cut_fraction": 0.0,
+    "mser_cut_steps": 0,
+    "mser_cut_z": 0.0,
+    "alpha": 2.7926354198712717,
+    "alpha_sqrt_n": 2.878012604939874,
+    "alpha_0p1pct": 2.7926354198712717,
+    "trim_1e-4_shift_iid_sigma": -0.11587978503332229,
+    "acceptance_mean": 0.99951171875,
+    "acceptance_chain_min": 0.99951171875,
+    "acceptance_last_over_first": 1.0019569471624266,
+    "chains_frozen_last_quarter": 0,
+    "high_chain_fraction": 0.0,
+    "high_chain_delta_logabs": 0.0,
+    "mode_weight": 0.0,
+    "logabs_chain_median_spread": 0.3895575188333922
+  },
+  "n_chains": 64,
+  "n_steps": 2048,
+  "n_samples": 131072,
+  "imag_max": 9.440103056356372e-15,
+  "wall_s": 841.2409547409916,
+  "device": "cuda:0",
+  "netket": "3.22.4",
+  "jax": "0.8.3",
+  "host": "[redacted]",
+  "seed": 1,
+  "n_burn": 256,
+  "record": {
+    "energy_total": -43.872,
+    "sigma_total": 0.0832,
+    "energy_per_site": -0.6855,
+    "method": "Power-Lanczos",
+    "bound_type": "variational",
+    "reference": "Shih, Chen & Lee, Revisit phase separation of the two-dimensional t-J model by the power-Lanczos method, J. Phys. Chem. Solids 62, 1797 (2001), doi:10.1016/S0022-3697(01)00112-3, arXiv:cond-mat/0104067"
+  },
+  "margin_per_site": 0.006218819700810396,
+  "z_vs_record": 4.782028807104187,
+  "beats_qmbl_bar": true,
+  "beats_project_bar": true,
+  "qmbl_record": {
+    "energy_per_site": -0.6904,
+    "bound_type": "extrapolated",
+    "method": "Power-Lanczos"
+  },
+  "below_references": [
+    {
+      "energy_per_site": -0.6904,
+      "bound_type": "extrapolated",
+      "method": "Power-Lanczos"
+    },
+    {
+      "energy_per_site": -0.6881,
+      "bound_type": "extrapolated",
+      "method": "Power-Lanczos"
+    }
+  ],
+  "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+  "state_hash": "b332462e764b0187",
+  "stop": "budget",
+  "kernel_checks": [
+    {
+      "n": 32,
+      "max_abs_diff": 3.268496584496461e-13,
+      "max_rel": 7.347946393454449e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 0"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.055333763768431e-13,
+      "max_rel": 6.976233853912438e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 1"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 7.145842772769604e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 2"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 7.048438782409391e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 3"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.197442310920451e-13,
+      "max_rel": 7.273406149881406e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 4"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 6.110667527536862e-13,
+      "max_rel": 1.4114648087134449e-14,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 5"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.197442310920451e-13,
+      "max_rel": 7.235056216615715e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 6"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 7.107863046134207e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 7"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 7.0696270880288095e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 8"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.197442310920451e-13,
+      "max_rel": 7.258826814960372e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 9"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.268496584496461e-13,
+      "max_rel": 7.353131423654694e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 10"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 7.074307242527062e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 11"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 7.186182384261316e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 12"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 7.102248521933312e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 13"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 7.105427357601002e-15,
+      "max_rel": 1.6140035593650717e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 14"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.197442310920451e-13,
+      "max_rel": 7.200501349804446e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 15"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 2.984279490192421e-13,
+      "max_rel": 6.970406385016492e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 16"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 7.105427357601002e-15,
+      "max_rel": 1.6217344348597496e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 17"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.197442310920451e-13,
+      "max_rel": 7.231750360508872e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 18"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 7.038488868274368e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 19"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 6.394884621840902e-13,
+      "max_rel": 1.4111090305452463e-14,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 20"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.268496584496461e-13,
+      "max_rel": 7.305973462879577e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 21"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.944304526105059e-31,
+      "max_rel": 8.876461678843162e-33,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 22"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.197442310920451e-13,
+      "max_rel": 7.233245947092559e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 23"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 7.105427357601002e-15,
+      "max_rel": 1.574134504477508e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 24"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.268496584496461e-13,
+      "max_rel": 7.247976301115639e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 25"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 7.059525490659922e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 26"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 6.039613253960852e-13,
+      "max_rel": 1.4169608555790142e-14,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 27"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.268496584496461e-13,
+      "max_rel": 7.34032227751998e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 28"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.197442310920451e-13,
+      "max_rel": 7.282987357570722e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 29"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 7.105427357601002e-15,
+      "max_rel": 1.5930485864327738e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 30"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.197442310920451e-13,
+      "max_rel": 7.107309589856684e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 31"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.268496584496461e-13,
+      "max_rel": 7.267397117174004e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 32"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 7.002848945518489e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 33"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 7.105427357601002e-15,
+      "max_rel": 1.6147044065633857e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 34"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.9721522630525295e-31,
+      "max_rel": 4.493518343518628e-33,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 35"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.055333763768431e-13,
+      "max_rel": 6.936656322171237e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 36"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 9.860761315262648e-32,
+      "max_rel": 2.283340388732882e-33,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 37"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 7.105427357601002e-15,
+      "max_rel": 1.6240404574968499e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 38"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 7.105427357601002e-15,
+      "max_rel": 1.6060798284542708e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 39"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.197442310920451e-13,
+      "max_rel": 7.221298311305e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 40"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 6.110667527536862e-13,
+      "max_rel": 1.4135201016459972e-14,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 41"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.197442310920451e-13,
+      "max_rel": 7.186540110118604e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 42"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.197442310920451e-13,
+      "max_rel": 7.189145276152791e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 43"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.055333763768431e-13,
+      "max_rel": 6.9215958275640814e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 44"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 9.592326932761353e-13,
+      "max_rel": 2.1321998262258904e-14,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 45"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.481659405224491e-13,
+      "max_rel": 7.239900445539992e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 46"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.197442310920451e-13,
+      "max_rel": 7.119753529515047e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 47"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.268496584496461e-13,
+      "max_rel": 7.208032268740838e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 48"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.268496584496461e-13,
+      "max_rel": 7.341004936372132e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 49"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 7.105427357601002e-15,
+      "max_rel": 1.5979029412178583e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 50"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 9.734435479913373e-13,
+      "max_rel": 2.1329083038917705e-14,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 51"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.9721522630525295e-31,
+      "max_rel": 4.5999810737687356e-33,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 52"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 7.103686591630998e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 53"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 7.151845212635424e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 54"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 7.182267847486316e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 55"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 7.156262705825399e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 56"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 7.154075916182014e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 57"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.268496584496461e-13,
+      "max_rel": 7.203997408128576e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 58"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.197442310920451e-13,
+      "max_rel": 7.106084997499505e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 59"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.197442310920451e-13,
+      "max_rel": 7.08997252114644e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 60"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.197442310920451e-13,
+      "max_rel": 7.304798876136767e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 61"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.197442310920451e-13,
+      "max_rel": 7.179934582697745e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 62"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.4210854715202004e-14,
+      "max_rel": 3.1807966404061063e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 63"
+    }
+  ],
+  "repeat_check": {
+    "n": 3808,
+    "max_diff": 1.9067834646830712e-16,
+    "tol": 1e-08,
+    "pass": true
+  },
+  "local_energy": "netket generic, cross-checked",
+  "variant": "first",
+  "budget_samples": 131072,
+  "sigma_target_per_site": null,
+  "qualified": true,
+  "__METRIC__": -0.6917188197008104,
+  "scorer": "qrec_verify.score v1.12",
+  "verifier": "op-verify 1 (qrec_verify v1.14)",
+  "state_spec": "flax:qmbl/code/wave5_tj64_h14/model.py:build",
+  "state_framework": "flax",
+  "isolation": {
+    "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)",
+    "transport": "jax.export (StableHLO), symbolic batch",
+    "variables_from": "the parameter file, read by the scorer"
+  }
+}
+
+=== score_2.json ===
+{
+  "instance_id": "tJ/square_64_P_h14_J0.2",
+  "state": "tj64_h14_j02.msgpack",
+  "sampler": "second sampler: bond 0.50 + site exchange 0.50, 128 chains",
+  "energy_total": -44.268698670416626,
+  "sigma_total": 0.0022325040776718153,
+  "energy_per_site": -0.6916984167252598,
+  "sigma_per_site": 3.4882876213622115e-05,
+  "variance_total": 0.6404901146448913,
+  "v_score": null,
+  "einf": null,
+  "dof": 50,
+  "status": "warn",
+  "gates": [
+    {
+      "name": "chains",
+      "status": "pass",
+      "detail": "M = 128"
+    },
+    {
+      "name": "rhat",
+      "status": "pass",
+      "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0015"
+    },
+    {
+      "name": "ess",
+      "status": "pass",
+      "detail": "ESS bulk 127263, tail 127860, IAT 1.02"
+    },
+    {
+      "name": "sigma_agreement",
+      "status": "pass",
+      "detail": "sigma max/min over (IAT, blocking, chain means) = 1.08"
+    },
+    {
+      "name": "thermalisation",
+      "status": "pass",
+      "detail": "Geweke z -0.13, halves z -2.73, MSER cut 0.0% (z +0.00)"
+    },
+    {
+      "name": "tails",
+      "status": "warn",
+      "detail": "Hill tail index 2.69 (sqrt-n 2.69, 0.1% 2.69)"
+    },
+    {
+      "name": "acceptance",
+      "status": "pass",
+      "detail": "mean 0.9990, chain min 0.9990, last/first 1.00, frozen chains 0"
+    },
+    {
+      "name": "modes",
+      "status": "pass",
+      "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+    }
+  ],
+  "values": {
+    "e_rhat": 1.0000775675630165,
+    "e_rhat_bulk": 1.0000416229815958,
+    "e_rhat_folded": 1.0000775675630165,
+    "logabs_rhat": 1.0014528413503596,
+    "logabs_rhat_bulk": 1.0014528413503596,
+    "logabs_rhat_folded": 1.0003574404657776,
+    "ess_bulk": 127262.97094042036,
+    "ess_tail": 127860.10542747745,
+    "ess_raw": 128710.20811921828,
+    "iat": 1.0183496858197456,
+    "tau_netket": 0.009174842909872805,
+    "sigma": 0.0022325040776718153,
+    "sigma_iat": 0.002230743927002712,
+    "sigma_blocking": 0.0022325040776718153,
+    "sigma_chain_means": 0.0020696105174487418,
+    "sigma_ratio_max_min": 1.0787073504167712,
+    "blocking_out_of_levels": false,
+    "geweke_z": -0.1291090972169418,
+    "halves_z": -2.726847450141303,
+    "mser_cut_fraction": 0.0,
+    "mser_cut_steps": 0,
+    "mser_cut_z": 0.0,
+    "alpha": 2.6866515708811347,
+    "alpha_sqrt_n": 2.6866515708811347,
+    "alpha_0p1pct": 2.69262620627587,
+    "trim_1e-4_shift_iid_sigma": 0.19931557406322847,
+    "acceptance_mean": 0.9990234375,
+    "acceptance_chain_min": 0.9990234375,
+    "acceptance_last_over_first": 1.003921568627451,
+    "chains_frozen_last_quarter": 0,
+    "high_chain_fraction": 0.0,
+    "high_chain_delta_logabs": 0.0,
+    "mode_weight": 0.0,
+    "logabs_chain_median_spread": 0.5023210559174913
+  },
+  "n_chains": 128,
+  "n_steps": 1024,
+  "n_samples": 131072,
+  "imag_max": 1.1520929094420867e-14,
+  "wall_s": 1995.035306884005,
+  "device": "cuda:0",
+  "netket": "3.22.4",
+  "jax": "0.8.3",
+  "host": "[redacted]",
+  "seed": 2,
+  "n_burn": 256,
+  "record": {
+    "energy_total": -43.872,
+    "sigma_total": 0.0832,
+    "energy_per_site": -0.6855,
+    "method": "Power-Lanczos",
+    "bound_type": "variational",
+    "reference": "Shih, Chen & Lee, Revisit phase separation of the two-dimensional t-J model by the power-Lanczos method, J. Phys. Chem. Solids 62, 1797 (2001), doi:10.1016/S0022-3697(01)00112-3, arXiv:cond-mat/0104067"
+  },
+  "margin_per_site": 0.006198416725259781,
+  "z_vs_record": 4.766297286087166,
+  "beats_qmbl_bar": true,
+  "beats_project_bar": true,
+  "qmbl_record": {
+    "energy_per_site": -0.6904,
+    "bound_type": "extrapolated",
+    "method": "Power-Lanczos"
+  },
+  "below_references": [
+    {
+      "energy_per_site": -0.6904,
+      "bound_type": "extrapolated",
+      "method": "Power-Lanczos"
+    },
+    {
+      "energy_per_site": -0.6881,
+      "bound_type": "extrapolated",
+      "method": "Power-Lanczos"
+    }
+  ],
+  "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+  "state_hash": "b332462e764b0187",
+  "stop": "budget",
+  "kernel_checks": [
+    {
+      "n": 32,
+      "max_abs_diff": 6.394884621840902e-13,
+      "max_rel": 1.4193505373017136e-14,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 0"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 2.984279490192421e-13,
+      "max_rel": 6.92922743889949e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 1"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.197442310920451e-13,
+      "max_rel": 7.105732047421038e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 2"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 0.0,
+      "max_rel": 0.0,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 3"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 7.11901732299201e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 4"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 0.0,
+      "max_rel": 0.0,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 5"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 0.0,
+      "max_rel": 0.0,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 6"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.481659405224491e-13,
+      "max_rel": 7.467786213045123e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 7"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.197442310920451e-13,
+      "max_rel": 7.195796570027533e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 8"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 7.141026212571592e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 9"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.197442310920451e-13,
+      "max_rel": 7.162441459627363e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 10"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 7.131957940928997e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 11"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.8829382497642655e-13,
+      "max_rel": 7.457832115851618e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 12"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 6.9014071009784455e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 13"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 7.110504389752201e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 14"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 0.0,
+      "max_rel": 0.0,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 15"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 7.068993741627726e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 16"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 7.0571844235989026e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 17"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.055333763768431e-13,
+      "max_rel": 6.898743371397643e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 18"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.197442310920451e-13,
+      "max_rel": 7.217298561056457e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 19"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 7.033244106761841e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 20"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.197442310920451e-13,
+      "max_rel": 6.91238439188238e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 21"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 0.0,
+      "max_rel": 0.0,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 22"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.197442310920451e-13,
+      "max_rel": 7.157044374479943e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 23"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 2.984279490192421e-13,
+      "max_rel": 6.970253745623433e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 24"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.197442310920451e-13,
+      "max_rel": 7.308699666325434e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 25"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.268496584496461e-13,
+      "max_rel": 7.324033311458998e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 26"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 7.085384055588628e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 27"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 0.0,
+      "max_rel": 0.0,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 28"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.126388037344441e-13,
+      "max_rel": 7.06329000209904e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 29"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.197442310920451e-13,
+      "max_rel": 7.165656191320276e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 30"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 0.0,
+      "max_rel": 0.0,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 31"
+    }
+  ],
+  "repeat_check": {
+    "n": 1760,
+    "max_diff": 1.952046184282169e-16,
+    "tol": 1e-08,
+    "pass": true
+  },
+  "local_energy": "verifier's own estimator over the connected elements (compiled), cross-checked against the unchunked one",
+  "variant": "second",
+  "budget_samples": 131072,
+  "sigma_target_per_site": null,
+  "qualified": true,
+  "__METRIC__": -0.6916984167252598,
+  "scorer": "qrec_verify.score v1.12",
+  "verifier": "op-verify 1 (qrec_verify v1.14)",
+  "state_spec": "flax:qmbl/code/wave5_tj64_h14/model.py:build",
+  "state_framework": "flax",
+  "isolation": {
+    "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)",
+    "transport": "jax.export (StableHLO), symbolic batch",
+    "variables_from": "the parameter file, read by the scorer"
+  }
+}
+
+=== info.json ===
+{
+  "instance_id": "tJ/square_64_P_h14_J0.2",
+  "model": "tJ",
+  "params": {
+    "t": 1,
+    "J": 0.2,
+    "N_up": 25,
+    "N_dn": 25,
+    "nn_term": true
+  },
+  "boundary": "P",
+  "n_sites": 64,
+  "per_site_divisor": 64.0,
+  "dof": 50,
+  "einf": null,
+  "target": {
+    "energy_per_site": -0.6855,
+    "sigma_per_site": 0.0013,
+    "method": "Power-Lanczos",
+    "bound_type": "variational"
+  },
+  "qmbl_record": {
+    "energy_per_site": -0.6904,
+    "method": "Power-Lanczos",
+    "bound_type": "extrapolated"
+  },
+  "budget_samples": 131072,
+  "sampler": {
+    "n_chains": 64,
+    "n_burn": 256,
+    "min_samples": 131072,
+    "block": 32,
+    "p_exchange": 0.25,
+    "p_move": 0.25
+  },
+  "known_state": {
+    "instance_id": "tJ/square_64_P_h14_J0.2",
+    "state": "one configuration (tj_check)",
+    "energy_total": -4.9,
+    "e_loc": [
+      -4.9
+    ],
+    "expected_total": -4.9,
+    "energy_per_site": -0.0765625,
+    "expected_per_site": -0.0765625,
+    "pass": true
+  }
+}
+
+=== preflight.json ===
+{
+  "device": "NVIDIA A100-SXM4-40GB",
+  "backend": "gpu",
+  "ceiling_us": 259.0,
+  "fits": true,
+  "sha256": "4947ec09c9659e5a9dace36963a8308bb34cce407f3d9aea310e0dc52ef6e37f",
+  "timing": {
+    "64": {
+      "us": 11.623328191490145,
+      "runs_us": [
+        20.489578218985116,
+        12.356343631836353,
+        11.623328191490145,
+        11.41003144766728,
+        11.472499863884877
+      ],
+      "temporary_bytes": 29252648
+    },
+    "128": {
+      "us": 7.530546895395673,
+      "runs_us": [
+        7.828382763364061,
+        7.555140655313153,
+        7.463398446816427,
+        7.530546895395673,
+        7.462742246389098
+      ],
+      "temporary_bytes": 43562280
+    },
+    "256": {
+      "us": 5.501437499333406,
+      "runs_us": [
+        5.587542943885637,
+        5.501437499333406,
+        5.8219296761308215,
+        5.473199223615666,
+        5.411214829109667
+      ],
+      "temporary_bytes": 84530224
+    }
+  }
+}

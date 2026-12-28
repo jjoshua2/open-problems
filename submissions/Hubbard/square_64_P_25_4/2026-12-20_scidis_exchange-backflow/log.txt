@@ -1,0 +1,1239 @@
+=== combined.json ===
+{
+  "instance_id": "Hubbard/square_64_P_25_4",
+  "verifier": "op-verify 1 (qrec_verify v1.14)",
+  "measurements": [
+    {
+      "seed": 1,
+      "energy_per_site": -1.1314935374050732,
+      "sigma_per_site": 2.08024533681775e-05,
+      "status": "warn",
+      "qualified": true,
+      "n_samples": 131072,
+      "wall_s": 578.1032758079964,
+      "state_hash": "c3361887cb9fef02",
+      "variant": "first",
+      "verifier": "op-verify 1 (qrec_verify v1.14)"
+    },
+    {
+      "seed": 2,
+      "energy_per_site": -1.1315359560079328,
+      "sigma_per_site": 1.5662141836648156e-05,
+      "status": "warn",
+      "qualified": true,
+      "n_samples": 131072,
+      "wall_s": 1221.4183241490027,
+      "state_hash": "c3361887cb9fef02",
+      "variant": "second",
+      "verifier": "op-verify 1 (qrec_verify v1.14)"
+    }
+  ],
+  "variants": [
+    "first",
+    "second"
+  ],
+  "second_sampler": true,
+  "agreement_sigmas": 1.6290228655905132,
+  "energy_per_site": -1.1315206098273014,
+  "sigma_per_site": 1.251228217540291e-05,
+  "energy_total": -72.41731902894729,
+  "sigma_total": 0.0008007860592257862,
+  "target": {
+    "energy_per_site": -1.13048,
+    "sigma_per_site": 8e-05,
+    "method": "VAFQMC",
+    "reference": "Levy, Morales & Zhang, Automatic Order Detection and Restoration Through Systematically Improvable Variational Wave Functions, Phys. Rev. Research 6, 013237 (2024), arXiv:2308.08594"
+  },
+  "gap": -0.0009205026425071432,
+  "new_record": true,
+  "below_estimates": [
+    {
+      "energy_per_site": -1.128396875,
+      "bound_type": "projected",
+      "method": "FN-GFMC"
+    }
+  ],
+  "problems": [],
+  "verified": true,
+  "claim_ready": true
+}
+
+=== check.json (op_verify.py logpsi-check) ===
+{
+  "n": 64,
+  "max_abs_dlog_abs": 1.0956568985420745e-11,
+  "max_abs_dphase": 0.0,
+  "pass": true,
+  "framework": "flax",
+  "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)"
+}
+
+=== score_1.json ===
+{
+  "instance_id": "Hubbard/square_64_P_25_4",
+  "state": "hubbard64_25_4.msgpack",
+  "sampler": "hop 0.75 + site exchange 0.25, 64 chains",
+  "energy_total": -72.41558639392468,
+  "sigma_total": 0.00133135701556336,
+  "energy_per_site": -1.1314935374050732,
+  "sigma_per_site": 2.08024533681775e-05,
+  "variance_total": 0.14941203402740894,
+  "v_score": 0.0006011413083280958,
+  "einf": 39.0625,
+  "dof": 50,
+  "status": "warn",
+  "gates": [
+    {
+      "name": "chains",
+      "status": "pass",
+      "detail": "M = 64"
+    },
+    {
+      "name": "rhat",
+      "status": "pass",
+      "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0008"
+    },
+    {
+      "name": "ess",
+      "status": "pass",
+      "detail": "ESS bulk 128135, tail 127049, IAT 1.01"
+    },
+    {
+      "name": "sigma_agreement",
+      "status": "pass",
+      "detail": "sigma max/min over (IAT, blocking, chain means) = 1.24"
+    },
+    {
+      "name": "thermalisation",
+      "status": "pass",
+      "detail": "Geweke z +0.80, halves z +1.57, MSER cut 0.0% (z +0.00)"
+    },
+    {
+      "name": "tails",
+      "status": "warn",
+      "detail": "Hill tail index 2.70 (sqrt-n 2.74, 0.1% 2.70)"
+    },
+    {
+      "name": "acceptance",
+      "status": "pass",
+      "detail": "mean 0.9995, chain min 0.9995, last/first 1.00, frozen chains 0"
+    },
+    {
+      "name": "modes",
+      "status": "pass",
+      "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+    }
+  ],
+  "values": {
+    "e_rhat": 1.0000355406156325,
+    "e_rhat_bulk": 1.0000355406156325,
+    "e_rhat_folded": 0.9999817192857032,
+    "logabs_rhat": 1.0007567492694764,
+    "logabs_rhat_bulk": 1.0007567492694764,
+    "logabs_rhat_folded": 1.0003672777516521,
+    "ess_bulk": 128135.35177436644,
+    "ess_tail": 127048.91530915989,
+    "ess_raw": 130063.0159656276,
+    "iat": 1.0077576552172145,
+    "tau_netket": 0.0038788276086072493,
+    "sigma": 0.00133135701556336,
+    "sigma_iat": 0.0010718052470837277,
+    "sigma_blocking": 0.0011137351445406824,
+    "sigma_chain_means": 0.00133135701556336,
+    "sigma_ratio_max_min": 1.242163181404314,
+    "blocking_out_of_levels": false,
+    "geweke_z": 0.8002831241410552,
+    "halves_z": 1.5727861220994792,
+    "mser_cut_fraction": 0.0,
+    "mser_cut_steps": 0,
+    "mser_cut_z": 0.0,
+    "alpha": 2.6992189019624258,
+    "alpha_sqrt_n": 2.743536075598113,
+    "alpha_0p1pct": 2.6992189019624258,
+    "trim_1e-4_shift_iid_sigma": 0.47597163331646886,
+    "acceptance_mean": 0.99951171875,
+    "acceptance_chain_min": 0.99951171875,
+    "acceptance_last_over_first": 1.0019569471624266,
+    "chains_frozen_last_quarter": 0,
+    "high_chain_fraction": 0.0,
+    "high_chain_delta_logabs": 0.0,
+    "mode_weight": 0.0,
+    "logabs_chain_median_spread": 0.402207488529136
+  },
+  "n_chains": 64,
+  "n_steps": 2048,
+  "n_samples": 131072,
+  "imag_max": 2.7785847028635935e-14,
+  "wall_s": 578.1032758079964,
+  "device": "cuda:0",
+  "netket": "3.22.4",
+  "jax": "0.8.3",
+  "host": "[redacted]",
+  "seed": 1,
+  "n_burn": 256,
+  "record": {
+    "energy_total": -72.35072,
+    "sigma_total": 0.00512,
+    "energy_per_site": -1.13048,
+    "method": "VAFQMC",
+    "bound_type": "variational",
+    "reference": "Levy, Morales & Zhang, Automatic Order Detection and Restoration Through Systematically Improvable Variational Wave Functions, Phys. Rev. Research 6, 013237 (2024), arXiv:2308.08594"
+  },
+  "margin_per_site": 0.0010135374050732615,
+  "z_vs_record": 12.261462320608429,
+  "beats_qmbl_bar": true,
+  "beats_project_bar": true,
+  "qmbl_record": {
+    "energy_per_site": -1.13253,
+    "bound_type": "projected",
+    "method": "CP-AFQMC"
+  },
+  "below_references": [
+    {
+      "energy_per_site": -1.128396875,
+      "bound_type": "projected",
+      "method": "FN-GFMC"
+    }
+  ],
+  "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+  "state_hash": "c3361887cb9fef02",
+  "stop": "budget",
+  "kernel_checks": [
+    {
+      "n": 32,
+      "max_abs_diff": 7.673861546209082e-13,
+      "max_rel": 1.0627809997631443e-14,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 0"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.258016244624741e-13,
+      "max_rel": 7.261611054535361e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 1"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.059171833554485e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 2"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.258016244624741e-13,
+      "max_rel": 7.3652553656662e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 3"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.078583849815898e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 4"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.0712455375910845e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 5"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.4210854715202004e-14,
+      "max_rel": 1.9539534774060184e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 6"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 4.831690603168681e-13,
+      "max_rel": 6.780046789677308e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 7"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.068125581806397e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 8"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.4210854715202004e-14,
+      "max_rel": 1.9614448483130907e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 9"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 2.842170943040401e-14,
+      "max_rel": 3.926489118639232e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 10"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.258016244624741e-13,
+      "max_rel": 7.266496935099539e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 11"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.258016244624741e-13,
+      "max_rel": 7.259224895561578e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 12"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.054751516228456e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 13"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.046889150476547e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 14"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.122137776429318e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 15"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.4210854715202004e-14,
+      "max_rel": 1.9761316731793203e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 16"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.4210854715202004e-14,
+      "max_rel": 1.9717940832246777e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 17"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.053671609041513e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 18"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 7.888609052210118e-31,
+      "max_rel": 1.0906358458589545e-32,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 19"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.052383759085344e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 20"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 2.842170943040401e-14,
+      "max_rel": 3.871042359467569e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 21"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 2.5579538487363607e-13,
+      "max_rel": 3.5218708483235878e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 22"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.944304526105059e-31,
+      "max_rel": 5.462423617615489e-33,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 23"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.07012306337528e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 24"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.258016244624741e-13,
+      "max_rel": 7.251360372878369e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 25"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.4210854715202004e-14,
+      "max_rel": 1.975427778400065e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 26"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.258016244624741e-13,
+      "max_rel": 7.263183658548493e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 27"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.944304526105059e-31,
+      "max_rel": 5.4574497302953106e-33,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 28"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.108757619697228e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 29"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.4210854715202004e-14,
+      "max_rel": 1.9696527117964244e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 30"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.0516032489249483e-12,
+      "max_rel": 1.4381462266430327e-14,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 31"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.0231815394945443e-12,
+      "max_rel": 1.4149549164824336e-14,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 32"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.058677015235656e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 33"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.066325123806623e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 34"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.049163675309487e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 35"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.258016244624741e-13,
+      "max_rel": 7.255907578875482e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 36"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.4210854715202004e-14,
+      "max_rel": 1.9762235536570839e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 37"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.4210854715202004e-14,
+      "max_rel": 1.9655232147246724e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 38"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.4210854715202004e-14,
+      "max_rel": 1.985175979783619e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 39"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.4210854715202004e-14,
+      "max_rel": 1.968388998666772e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 40"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.070309205531662e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 41"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.074675936482207e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 42"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 7.888609052210118e-31,
+      "max_rel": 1.0895225108544629e-32,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 43"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.4210854715202004e-14,
+      "max_rel": 1.9597591120336947e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 44"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.0872575068924406e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 45"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.4210854715202004e-14,
+      "max_rel": 1.9651806143958447e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 46"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.064440641548192e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 47"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.102367261990646e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 48"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.258016244624741e-13,
+      "max_rel": 7.279931949140846e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 49"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.258016244624741e-13,
+      "max_rel": 7.306453500568779e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 50"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.400124791776761e-13,
+      "max_rel": 7.452942470398488e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 51"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.040830978825718e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 52"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.4210854715202004e-14,
+      "max_rel": 1.9588319235857233e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 53"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.074465446155487e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 54"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.050182163453428e-11,
+      "max_rel": 1.4244850628907819e-13,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 55"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.0517214256755086e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 56"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.4210854715202004e-14,
+      "max_rel": 1.9637802645065588e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 57"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.258016244624741e-13,
+      "max_rel": 7.268715946400411e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 58"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 2.842170943040401e-14,
+      "max_rel": 3.898320543657606e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 59"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 3.944304526105059e-31,
+      "max_rel": 5.4394038057031184e-33,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 60"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.4210854715202004e-14,
+      "max_rel": 1.9592885670628688e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 61"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.106040409247102e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 62"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.258016244624741e-13,
+      "max_rel": 7.268556562663669e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 63"
+    }
+  ],
+  "repeat_check": {
+    "n": 3808,
+    "max_diff": 4.326171527982476e-16,
+    "tol": 1e-08,
+    "pass": true
+  },
+  "local_energy": "netket generic, cross-checked",
+  "variant": "first",
+  "budget_samples": 131072,
+  "sigma_target_per_site": null,
+  "qualified": true,
+  "__METRIC__": -1.1314935374050732,
+  "scorer": "qrec_verify.score v1.12",
+  "verifier": "op-verify 1 (qrec_verify v1.14)",
+  "state_spec": "flax:qmbl/code/wave5_hubbard_insight/hub25_u4/model.py:build",
+  "state_framework": "flax",
+  "isolation": {
+    "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)",
+    "transport": "jax.export (StableHLO), symbolic batch",
+    "variables_from": "the parameter file, read by the scorer"
+  }
+}
+
+=== score_2.json ===
+{
+  "instance_id": "Hubbard/square_64_P_25_4",
+  "state": "hubbard64_25_4.msgpack",
+  "sampler": "second sampler: hop (graph distance <= 2) 0.50 + site exchange 0.50, 128 chains",
+  "energy_total": -72.4183011845077,
+  "sigma_total": 0.001002377077545482,
+  "energy_per_site": -1.1315359560079328,
+  "sigma_per_site": 1.5662141836648156e-05,
+  "variance_total": 0.13182601814444936,
+  "v_score": 0.0005303602615888899,
+  "einf": 39.0625,
+  "dof": 50,
+  "status": "warn",
+  "gates": [
+    {
+      "name": "chains",
+      "status": "pass",
+      "detail": "M = 128"
+    },
+    {
+      "name": "rhat",
+      "status": "pass",
+      "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0023"
+    },
+    {
+      "name": "ess",
+      "status": "pass",
+      "detail": "ESS bulk 130434, tail 124633, IAT 1.00"
+    },
+    {
+      "name": "sigma_agreement",
+      "status": "pass",
+      "detail": "sigma max/min over (IAT, blocking, chain means) = 1.05"
+    },
+    {
+      "name": "thermalisation",
+      "status": "pass",
+      "detail": "Geweke z +0.23, halves z -0.13, MSER cut 0.0% (z +0.00)"
+    },
+    {
+      "name": "tails",
+      "status": "warn",
+      "detail": "Hill tail index 2.74 (sqrt-n 2.74, 0.1% 2.83)"
+    },
+    {
+      "name": "acceptance",
+      "status": "pass",
+      "detail": "mean 0.9990, chain min 0.9990, last/first 1.00, frozen chains 0"
+    },
+    {
+      "name": "modes",
+      "status": "pass",
+      "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+    }
+  ],
+  "values": {
+    "e_rhat": 1.0002356309165137,
+    "e_rhat_bulk": 1.000023935446056,
+    "e_rhat_folded": 1.0002356309165137,
+    "logabs_rhat": 1.002339876554327,
+    "logabs_rhat_bulk": 1.002339876554327,
+    "logabs_rhat_folded": 1.0005376249836366,
+    "ess_bulk": 130434.02025744836,
+    "ess_tail": 124632.85325954766,
+    "ess_raw": 131201.52439539655,
+    "iat": 0.9990127828468958,
+    "tau_netket": -0.0004936085765521181,
+    "sigma": 0.001002377077545482,
+    "sigma_iat": 0.001002377077545482,
+    "sigma_blocking": 0.0009964161266927127,
+    "sigma_chain_means": 0.0009583875513773256,
+    "sigma_ratio_max_min": 1.045899517481146,
+    "blocking_out_of_levels": false,
+    "geweke_z": 0.228309212334183,
+    "halves_z": -0.1259784215518288,
+    "mser_cut_fraction": 0.0,
+    "mser_cut_steps": 0,
+    "mser_cut_z": 0.0,
+    "alpha": 2.7431327483047747,
+    "alpha_sqrt_n": 2.7431327483047747,
+    "alpha_0p1pct": 2.8338791773526126,
+    "trim_1e-4_shift_iid_sigma": 0.32282390609066947,
+    "acceptance_mean": 0.9990234375,
+    "acceptance_chain_min": 0.9990234375,
+    "acceptance_last_over_first": 1.003921568627451,
+    "chains_frozen_last_quarter": 0,
+    "high_chain_fraction": 0.0,
+    "high_chain_delta_logabs": 0.0,
+    "mode_weight": 0.0,
+    "logabs_chain_median_spread": 0.5787122945955048
+  },
+  "n_chains": 128,
+  "n_steps": 1024,
+  "n_samples": 131072,
+  "imag_max": 2.3455468123241212e-14,
+  "wall_s": 1221.4183241490027,
+  "device": "cuda:0",
+  "netket": "3.22.4",
+  "jax": "0.8.3",
+  "host": "[redacted]",
+  "seed": 2,
+  "n_burn": 256,
+  "record": {
+    "energy_total": -72.35072,
+    "sigma_total": 0.00512,
+    "energy_per_site": -1.13048,
+    "method": "VAFQMC",
+    "bound_type": "variational",
+    "reference": "Levy, Morales & Zhang, Automatic Order Detection and Restoration Through Systematically Improvable Variational Wave Functions, Phys. Rev. Research 6, 013237 (2024), arXiv:2308.08594"
+  },
+  "margin_per_site": 0.0010559560079328456,
+  "z_vs_record": 12.953539142307347,
+  "beats_qmbl_bar": true,
+  "beats_project_bar": true,
+  "qmbl_record": {
+    "energy_per_site": -1.13253,
+    "bound_type": "projected",
+    "method": "CP-AFQMC"
+  },
+  "below_references": [
+    {
+      "energy_per_site": -1.128396875,
+      "bound_type": "projected",
+      "method": "FN-GFMC"
+    }
+  ],
+  "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+  "state_hash": "c3361887cb9fef02",
+  "stop": "budget",
+  "kernel_checks": [
+    {
+      "n": 32,
+      "max_abs_diff": 1.0516032489249483e-12,
+      "max_rel": 1.4474365016169188e-14,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 0"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 0.0,
+      "max_rel": 0.0,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 1"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.258016244624741e-13,
+      "max_rel": 7.272059521584771e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 2"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.076680445309487e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 3"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 0.0,
+      "max_rel": 0.0,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 4"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 0.0,
+      "max_rel": 0.0,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 5"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.258016244624741e-13,
+      "max_rel": 7.287766484838582e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 6"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.041784195353624e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 7"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.258016244624741e-13,
+      "max_rel": 7.197011060902361e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 8"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.092728907708721e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 9"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.258016244624741e-13,
+      "max_rel": 7.244772301484056e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 10"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.0614098639265975e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 11"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.019918518080948e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 12"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.258016244624741e-13,
+      "max_rel": 7.292206600091347e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 13"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 0.0,
+      "max_rel": 0.0,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 14"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.066049866391636e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 15"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 4.973799150320701e-13,
+      "max_rel": 6.853728040238493e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 16"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 0.0,
+      "max_rel": 0.0,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 17"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.100390519531528e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 18"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.085936487462734e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 19"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 2.5579538487363607e-13,
+      "max_rel": 3.5433741925840794e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 20"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.258016244624741e-13,
+      "max_rel": 7.264831728146969e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 21"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.258016244624741e-13,
+      "max_rel": 7.296734747800667e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 22"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 0.0,
+      "max_rel": 0.0,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 23"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 0.0,
+      "max_rel": 0.0,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 24"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.400124791776761e-13,
+      "max_rel": 7.470212663268669e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 25"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 0.0,
+      "max_rel": 0.0,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 26"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.258016244624741e-13,
+      "max_rel": 7.229437707114455e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 27"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.115907697472721e-13,
+      "max_rel": 7.08320528702957e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 28"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.258016244624741e-13,
+      "max_rel": 7.272764270366484e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 29"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 0.0,
+      "max_rel": 0.0,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 30"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 5.258016244624741e-13,
+      "max_rel": 7.247168774628268e-15,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 31"
+    }
+  ],
+  "repeat_check": {
+    "n": 1760,
+    "max_diff": 2.606724128982983e-16,
+    "tol": 1e-08,
+    "pass": true
+  },
+  "local_energy": "verifier's own estimator over the connected elements (compiled), cross-checked against the unchunked one",
+  "variant": "second",
+  "budget_samples": 131072,
+  "sigma_target_per_site": null,
+  "qualified": true,
+  "__METRIC__": -1.1315359560079328,
+  "scorer": "qrec_verify.score v1.12",
+  "verifier": "op-verify 1 (qrec_verify v1.14)",
+  "state_spec": "flax:qmbl/code/wave5_hubbard_insight/hub25_u4/model.py:build",
+  "state_framework": "flax",
+  "isolation": {
+    "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)",
+    "transport": "jax.export (StableHLO), symbolic batch",
+    "variables_from": "the parameter file, read by the scorer"
+  }
+}
+
+=== info.json ===
+{
+  "instance_id": "Hubbard/square_64_P_25_4",
+  "model": "Hubbard",
+  "params": {
+    "Nf": 25,
+    "U": 4
+  },
+  "boundary": "P",
+  "n_sites": 64,
+  "per_site_divisor": 64.0,
+  "dof": 50,
+  "einf": 39.0625,
+  "target": {
+    "energy_per_site": -1.13048,
+    "sigma_per_site": 8e-05,
+    "method": "VAFQMC",
+    "bound_type": "variational"
+  },
+  "qmbl_record": {
+    "energy_per_site": -1.13253,
+    "method": "CP-AFQMC",
+    "bound_type": "projected"
+  },
+  "budget_samples": 131072,
+  "sampler": {
+    "n_chains": 64,
+    "n_burn": 256,
+    "min_samples": 131072,
+    "block": 32,
+    "p_exchange": 0.25,
+    "p_move": 0.25
+  },
+  "known_state": {
+    "instance_id": "Hubbard/square_64_P_25_4",
+    "E_kin_FS": -101.25483399593902,
+    "U_term": 39.0625,
+    "expected_total": -62.19233399593902,
+    "expected_per_site": -0.9717552186865472,
+    "last_shell": {
+      "energy": -0.5857864376269036,
+      "degeneracy": 4,
+      "occupied_in_shell": 4
+    },
+    "note": "valid for a determinant of momentum eigenstates (uniform density); a real combination inside a partly filled degenerate shell can change the U term"
+  }
+}
+
+=== preflight.json ===
+{
+  "device": "NVIDIA A100-SXM4-40GB",
+  "backend": "gpu",
+  "ceiling_us": 782.0,
+  "fits": true,
+  "sha256": "89b9197293a634f626b3a49468136f494306b5e01b86c5e250d7be749b2a36f4",
+  "timing": {
+    "64": {
+      "us": 17.107468806898396,
+      "runs_us": [
+        18.24834373564954,
+        17.453671830480744,
+        17.013843716995325,
+        16.867781255314185,
+        17.107468806898396
+      ],
+      "temporary_bytes": 39534120
+    },
+    "128": {
+      "us": 12.351929683518392,
+      "runs_us": [
+        12.685742206031136,
+        12.351929683518392,
+        12.210609384055715,
+        12.46626561623998,
+        12.305984341764997
+      ],
+      "temporary_bytes": 66375720
+    },
+    "256": {
+      "us": 9.265207012276733,
+      "runs_us": [
+        9.634632817778765,
+        9.329789065759542,
+        9.252874974663428,
+        9.265207012276733,
+        9.250230448287766
+      ],
+      "temporary_bytes": 131786544
+    }
+  }
+}
