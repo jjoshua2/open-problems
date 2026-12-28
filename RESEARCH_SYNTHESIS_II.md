@@ -809,3 +809,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Direct Casimir projection sharpens response-channel decomposition without refit
 
 [ECH20 independent PASS](research/certified-ECH20-direct-spin-channel-response/independent/README.md): exact polynomial total-spin projection of frozen response vector gives actual S1 strict positive and narrow S2/S3 weights, complementary to prior ratio-based combined lower. Both prereg material magnitude gates nonwin; preserves total response, no fit, proves specific excited channels absent in rigid collective model, not first-level or thermodynamic phase.
+
+## Spin resolution detects change hidden by total linear entanglement entropy
+
+[J1J2 independent PASS](research/certified-J1J2-P16-j04-j06-spin-resolved-entanglement/independent/README.md): same finite checker cut and unchanged q, spin-4 probability drops ≥.3494 between .4 and .6, but entropy contrast <.001075 and fails .02. Spin-resolved multiplicity purity sharpens Schmidt lower (not exact), illustrating total entanglement alone misses specific angular redistribution. Finite, no phase.
