@@ -609,3 +609,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Hidden graph symmetry transfers from fermion excitation ranks to full spin-response spectra
 
 [Independent FULL PASS](research/certified-Heisenberg-P16-hidden-Q4-spin-spectral/independent/README.md): Q4 graph gives Hamming-distance covariance of spectral spin kernels in unique singlet, so Fourier momenta belonging to same Walsh weight have identical entire spin-density measures, not just selected eigenvalue coincidence. Exact LP uses f-sum and Marshall signs to improve structure-factor bounds. Nonzero active energy implies ≥18 full eigenvectors across six momenta; dark states and entire momentum spectra not constrained. This is distinct-model analytic transfer and complements direct residual overlap proof.
+
+## Small Hubbard exact response offers two independent routes to optical onset
+
+[Independent FULL PASS](research/certified-Hubbard-O4-U4-neutral-response/independent/README.md): algebraic spectral projector weights and exact rational resolvent agree on spin, staggered charge and dipole susceptibilities. Strict selection rules identify first actual neutral dipole-active level, lower levels dark. Proper factor¼ for physical S_z still leaves >12.29× spin/charge susceptibility contrast. Useful calibration for larger approximate response methods, not addition/removal gap or thermodynamic optical conductivity.
