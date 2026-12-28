@@ -1,0 +1,5 @@
+{
+  "kind": "analytic refinement, no numerical screen yet",
+  "target": "same Mg S6 and adjacent controls, original prelock bbcdab2cee59ddfcd3af7ee570380194a1d7b817 unchanged",
+  "method": "exact unnormalized hydrogenic Laguerre radial moments through n3; Gersh radial block norm bounds, and Ky Fan sum of two largest using per-(l,m) block trace/caps for same-species antisymmetric pair. For opposite spin use 2*largest norm. Distinct weighted pair coefficients count each once. Retain trace/whole/n2/no reserve controls; exact shell occupation min."
+}

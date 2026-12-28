@@ -1,0 +1,18 @@
+{
+  "kind": "Independent actual all-electron Mg saturated S6 exclusion FULL PASS",
+  "author": "00797e0e8166eacd343ca12faaacb4c516b9b255",
+  "files": {
+    "README.md": "32fa14940c8a94e9defe29bf301c33bd895724d1",
+    "checker.js": "cf265e47a2009b146738e62f257501d238828688",
+    "rows.json": "bacc60ae27a41303df889dc80f70de6c5d77fc2f",
+    "source.json": "063fa7e4d5ba6ef8a536109e4ff144d0604eade6"
+  },
+  "replay": {
+    "command": "node checker.js authorRows.json",
+    "authorRows": "07ac12e5a5002dddd629d65c2a841aefffd3d7d1",
+    "upperPeer": "98b482b9f88a49ab1554579ad40c546fe3560a85",
+    "upperLedger": "03031a1ac31c7e19f8185ebb2b06b2fb9a68831c",
+    "lowerLedger": "ff7ff8bf38d61c1f438acb3c682b3b90735afb73"
+  },
+  "status": "exact all1422 occupancy rows, six model controls, hydrogenic moment and KyFan proof validated; only saturated spin exclusion"
+}

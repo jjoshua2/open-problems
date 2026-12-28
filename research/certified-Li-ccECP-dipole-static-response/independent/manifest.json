@@ -1,0 +1,33 @@
+{
+  "status": "independent FULL PASS",
+  "author": "5f58642c6089aa2db1fe211eb9a669e336c7ff41",
+  "files": {
+    "README.md": "058393cc181b43c083da294ec952e41f394ab8f5",
+    "verify.js": "7c338ceb9d40f85effba14932d003395572b786c",
+    "inputs.json": "55952530f7e2a31f9bb71d7b2cc9fd9c6fa4c5b5",
+    "priorRows.json": "e6cf505718d05093ae8e5dd5c2baa7df46826924",
+    "rows.json": "c27bc2932c1b6506f36f36cf090e596cd7131986",
+    "sourceReads.json": "6024b7a2d9e34997542aef960a40bee498e1fbce",
+    "catalog.json": "7776186149a889b4728b14692070ac4595cad85b",
+    "prior-spectralAuthor": "d3bea0298738cfbfd7d2113fb503e5da03f52338",
+    "prior-spectralPeerREADME": "906b18013dad5f4435e3dd0d94f4abc61cf81fd8",
+    "prior-qS": "7e8b547cbf70ba960a9dc8eeb5deffd30b239449",
+    "prior-qP": "4c9f1b9cf4b850fe9566a4273337a47ce09a76c8",
+    "prior-bounds": "6668687bc3cf0f39ec8bad8560f99ab51503ed56",
+    "prior-upper": "4e7f20522e71760d852442e36fbfc4ea6bc30da5",
+    "prior-donorNa": "09be78967d0d81cef69304c06c43052b87ad82c0",
+    "prior-donorStaticPeer": "4b3e7c0854e575b084c4d27608a480ae15f56b9f",
+    "prior-source": "c93ffd76a1e568fad24e16663a9b10374efadeb4",
+    "prior-table": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+    "prereg": "4b14a7c35a2743e4e230df9fc8ffcf0be25de591",
+    "independent.md": "ee7a822694af2a492a7cba8e2ffd4e7dd9f92800",
+    "overlap.js": "ff4c0b57a9be08e82444aa04f4b8d88c7d4b6b68",
+    "overlap-rows.json": "6e765d1c9e9f1cf639f0846e949d53d9a9b16191",
+    "fsum.js": "384a6f07d474ff2c017b7b7f2035955e63ee9552",
+    "fsum-rows.json": "8c5cc88101f6934c216b9c7eb93a278777287780",
+    "static.js": "b5ddd195dcd4c771e83c0881cc1ce7b880218f9d",
+    "static-rows.json": "84cced2f72f2e55d4a4e2466fa6dc7ab7f4106c0",
+    "gate-rows.json": "25f75108545553a3edd9756998841d65e7b73288",
+    "fresh-source.json": "e82540ce99f12ebc1a053c8d0a181ed0c3f37e58"
+  }
+}

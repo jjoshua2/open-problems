@@ -1,0 +1,42 @@
+{
+  "res": [
+    {
+      "A": 16,
+      "widthPass": true,
+      "fractionPass": true,
+      "positive": true
+    },
+    {
+      "A": 24,
+      "widthPass": true,
+      "fractionPass": true,
+      "positive": true
+    },
+    {
+      "A": 32,
+      "widthPass": false,
+      "fractionPass": true,
+      "positive": true
+    }
+  ],
+  "control": [
+    {
+      "A": 16,
+      "widthPass": false,
+      "fractionPass": false,
+      "positive": false
+    },
+    {
+      "A": 24,
+      "widthPass": false,
+      "fractionPass": false,
+      "positive": false
+    },
+    {
+      "A": 32,
+      "widthPass": false,
+      "fractionPass": false,
+      "positive": false
+    }
+  ]
+}

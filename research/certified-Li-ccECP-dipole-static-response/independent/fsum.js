@@ -1,0 +1,8 @@
+function fsumAlt(q,obs){
+const S=10n**60n,T=10n**12n,D=10n**14n,a=133024777689591n,c=675286789026804n,fl=(n,d)=>n>=0n?n/d:-((-n+d-1n)/d),ce=(n,d)=>-fl(-n,d),root=n=>{if(n<2n)return n;let x=1n<<BigInt(Math.ceil(n.toString(2).length/2));for(;;){let y=(x+n/x)/2n;if(y>=x)return x;x=y}},ru=n=>{let x=root(n);return x*x===n?x:x+1n};
+function exp(n,d){if(n>=160n*d)return[0n,1n];let m=0;while(8n*n>d){m++;d*=2n}let lo=S,hi=S,u=1n,v=1n,l;for(let j=1n;j<=50n;j++){u*=n;v*=d*j;let a=fl(u*S,v),b=ce(u*S,v);if(j&1n){lo-=b;hi-=a}else{lo+=a;hi+=b}if(j===49n)l=lo}lo=l;for(let j=0;j<m;j++){lo=fl(lo*lo,S);hi=ce(hi*hi,S)}return[lo,hi]}
+let nodes=[0n];while(nodes.at(-1)<160000n){let x=nodes.at(-1);nodes.push(x+(x<16000n?5n:x<32000n?10n:x<64000n?40n:160n))}
+let val=nodes.map(x=>{let e=exp(a*x*x,D*16000000n);return [fl(-c*x*x*e[1],D*16000000n),ce(-c*x*x*e[0],D*16000000n)]}),e1=exp(1n,1n),crit=fl(-c*e1[1],a),C=ce(c*S,2n*a),Z=0n,L=0n,H=0n,K=0n;q=q.map(BigInt);
+for(let i=0;i<q.length-1;i++){let x=nodes[i],y=nodes[i+1],v=q[i],w=q[i+1],n=(y-x)*(v*v+v*w+w*w),lo=val[i][0]<val[i+1][0]?val[i][0]:val[i+1][0],hi=val[i][1]>val[i+1][1]?val[i][1]:val[i+1][1];if(a*x*x<=D*16000000n&&a*y*y>=D*16000000n&&crit<lo)lo=crit;Z+=n;L+=n*lo;H+=n*hi;K+=n*lo*lo}
+let M=[fl(L,Z),ce(H,Z)],norm=ru(ce(K,Z)),d=BigInt(obs.d[0])*S/T,err=ce(2n*d*norm,S)+ce(C*d*d,S*S),uniform=ce(2n*C*d,S),F=e=>[String(fl((3n*S+2n*(M[0]-e))*T,3n*S)),String(ce((3n*S+2n*(M[1]+e))*T,3n*S))];return{scale:String(S),Z:String(Z),M:M.map(String),norm:String(norm),F:F(err),Fu:F(uniform),C:String(C),err:String(err)}
+}

@@ -1,0 +1,19 @@
+{
+  "status": "author actual all-electron Mg saturated spin exclusion, independent pending",
+  "files": {
+    "prereg": "bbcdab2cee59ddfcd3af7ee570380194a1d7b817",
+    "refinement": "858d59f745c2e5b20b32600491d612c7008236e2",
+    "checker": "a8295dc3c6bbc0b5141c1a0bb54430d5a57be45e",
+    "rows": "07ac12e5a5002dddd629d65c2a841aefffd3d7d1",
+    "source": "063fa7e4d5ba6ef8a536109e4ff144d0604eade6",
+    "readme": "455671f8f133a4b2788eab68cc572f1139316079"
+  },
+  "prior": {
+    "upperPeer": "98b482b9f88a49ab1554579ad40c546fe3560a85",
+    "upperLedger": "03031a1ac31c7e19f8185ebb2b06b2fb9a68831c",
+    "lowerLedger": "ff7ff8bf38d61c1f438acb3c682b3b90735afb73",
+    "physicalI": "9e629d16c1bc262f2d64bacedff3ce5b1563408d",
+    "physicalII": "9b349c8e9583268560f7e0c9bc44992980f73682",
+    "source": "3e109e02a0aa556bd0e9cf980347934086ec1f31"
+  }
+}

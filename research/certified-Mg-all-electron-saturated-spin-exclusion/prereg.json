@@ -1,0 +1,8 @@
+{
+  "target": "Atom/Mg_q0_s0_none genuine all-electron Z=N12, fixed6+6, prior exact spin-pure S0 upper but actual spin not established; no corresponding existing saturated spin cap in checked physical ledgers. Do not conflate Mg ECP unique singlet.",
+  "source": "3e109e02a0aa556bd0e9cf980347934086ec1f31",
+  "priorU": "-199.720734689460",
+  "goal": "exclude saturated S=6 full continuum by margin>=1 Ha; retain S>=5 adjacent control; compare bare Pauli floor−200 and weaker whole-shell trace/inherited n<=2 shell controls. No actual spin, phase or novel ground energy.",
+  "method": "one simultaneous 1/r_ij>=lambda P_iP_j via full weighted Cauchy and exact rotational hydrogenic r compression trace for n<=3. P full low shell, all pairs once. Exact spin-resolved Pauli occupancy minimization including all exterior orbital capacities and actual weighted shell coefficients; no finite cutoff lower. Optional exact named saturated mixture cap using active global lower, separate if qualifies.",
+  "scope": "One actual atom; no VM/refs."
+}

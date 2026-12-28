@@ -1,0 +1,515 @@
+[
+  {
+    "instance": "Atom/Al_q0_s1_none_bfd",
+    "n": 3,
+    "up": 2,
+    "dn": 1,
+    "core": 10,
+    "Z": 13,
+    "sha": "139bd476d7d663f3805fbcd106cc4dd0715e27fa"
+  },
+  {
+    "instance": "Atom/Al_q0_s1_none_ccecp",
+    "n": 3,
+    "up": 2,
+    "dn": 1,
+    "core": 10,
+    "Z": 13,
+    "sha": "c4aaa4f93f81d667b54125c546bcd5986d2706f4"
+  },
+  {
+    "instance": "Atom/Al_q0_s1_none_stu",
+    "n": 3,
+    "up": 2,
+    "dn": 1,
+    "core": 10,
+    "Z": 13,
+    "sha": "b51d6ae064a0b6ecff8e4d1822315e6ce23dcd55"
+  },
+  {
+    "instance": "Atom/B_q0_s1_none_bfd",
+    "n": 3,
+    "up": 2,
+    "dn": 1,
+    "core": 2,
+    "Z": 5,
+    "sha": "6db75a5ac2db6883ad923220004c954bc2ce89a7"
+  },
+  {
+    "instance": "Atom/B_q0_s1_none_ccecp",
+    "n": 3,
+    "up": 2,
+    "dn": 1,
+    "core": 2,
+    "Z": 5,
+    "sha": "b4300fb853c7819fbcafea06fc2d24ebf425939a"
+  },
+  {
+    "instance": "Atom/B_q0_s1_none_stu",
+    "n": 3,
+    "up": 2,
+    "dn": 1,
+    "core": 2,
+    "Z": 5,
+    "sha": "f92775ec686ceb0e4d27bdf89f189683e829fbfd"
+  },
+  {
+    "instance": "Atom/Be_q0_s0_none_bfd",
+    "n": 2,
+    "up": 1,
+    "dn": 1,
+    "core": 2,
+    "Z": 4,
+    "sha": "299a70949f871934eeba39807163141a1d59bf76"
+  },
+  {
+    "instance": "Atom/Be_q0_s0_none_ccecp",
+    "n": 2,
+    "up": 1,
+    "dn": 1,
+    "core": 2,
+    "Z": 4,
+    "sha": "f60072e0f22b829b4e0fa3af348e4b956a4abbb8"
+  },
+  {
+    "instance": "Atom/Be_q0_s0_none_stu",
+    "n": 2,
+    "up": 1,
+    "dn": 1,
+    "core": 2,
+    "Z": 4,
+    "sha": "a7c5b919c43dc70e67a0d977cd825f6ff11e1832"
+  },
+  {
+    "instance": "Atom/C_q0_s2_none_bfd",
+    "n": 4,
+    "up": 3,
+    "dn": 1,
+    "core": 2,
+    "Z": 6,
+    "sha": "bb5119dfb0381701b35078e08370de58d2d91e40"
+  },
+  {
+    "instance": "Atom/C_q0_s2_none_ccecp",
+    "n": 4,
+    "up": 3,
+    "dn": 1,
+    "core": 2,
+    "Z": 6,
+    "sha": "abe154dce0c438523852401c459b667eae6a86bb"
+  },
+  {
+    "instance": "Atom/C_q0_s2_none_stu",
+    "n": 4,
+    "up": 3,
+    "dn": 1,
+    "core": 2,
+    "Z": 6,
+    "sha": "3e7114138cc12277501ff7e7206b937511721a63"
+  },
+  {
+    "instance": "Atom/Cl_q0_s1_none_bfd",
+    "n": 7,
+    "up": 4,
+    "dn": 3,
+    "core": 10,
+    "Z": 17,
+    "sha": "6f8f7ce1213034e8212b466355c4ce01517c43b4"
+  },
+  {
+    "instance": "Atom/Cl_q0_s1_none_ccecp",
+    "n": 7,
+    "up": 4,
+    "dn": 3,
+    "core": 10,
+    "Z": 17,
+    "sha": "f8caa9b6bc6e450f822f5e4c3540913d0a9483fd"
+  },
+  {
+    "instance": "Atom/Cl_q0_s1_none_stu",
+    "n": 7,
+    "up": 4,
+    "dn": 3,
+    "core": 10,
+    "Z": 17,
+    "sha": "166c2a76a1f66b8b1bccad01efb2df6ded816cf8"
+  },
+  {
+    "instance": "Atom/Co_q0_s3_none_ccecp",
+    "n": 17,
+    "up": 10,
+    "dn": 7,
+    "core": 10,
+    "Z": 27,
+    "sha": "4a491d97f833cb2a2ffbddf63da4c528bddf9fda"
+  },
+  {
+    "instance": "Atom/Cr_q0_s6_none_ccecp",
+    "n": 14,
+    "up": 10,
+    "dn": 4,
+    "core": 10,
+    "Z": 24,
+    "sha": "d276b5ae4cfd2be74d55b8b92351d5348e044093"
+  },
+  {
+    "instance": "Atom/Cu_q0_s1_none_ccecp",
+    "n": 19,
+    "up": 10,
+    "dn": 9,
+    "core": 10,
+    "Z": 29,
+    "sha": "5a6789fd8fa3691799db267f2c002d5b94221421"
+  },
+  {
+    "instance": "Atom/F_q0_s1_none_bfd",
+    "n": 7,
+    "up": 4,
+    "dn": 3,
+    "core": 2,
+    "Z": 9,
+    "sha": "9513f0cc2d5dd4be2fefc4dac3e5906386c5c3ca"
+  },
+  {
+    "instance": "Atom/F_q0_s1_none_ccecp",
+    "n": 7,
+    "up": 4,
+    "dn": 3,
+    "core": 2,
+    "Z": 9,
+    "sha": "af3876ee42f987a76a4b92591b60ba959f239b34"
+  },
+  {
+    "instance": "Atom/F_q0_s1_none_stu",
+    "n": 7,
+    "up": 4,
+    "dn": 3,
+    "core": 2,
+    "Z": 9,
+    "sha": "03de866b58512b03dce34ac082d855f35701c54d"
+  },
+  {
+    "instance": "Atom/Fe_q0_s4_none_ccecp",
+    "n": 16,
+    "up": 10,
+    "dn": 6,
+    "core": 10,
+    "Z": 26,
+    "sha": "54430925c625f3942c30a618d5d953b866222db4"
+  },
+  {
+    "instance": "Atom/Ga_q0_s1_none_ccecp",
+    "n": 3,
+    "up": 2,
+    "dn": 1,
+    "core": 28,
+    "Z": 31,
+    "sha": "2bde47ca3177f9acdf2f19f99269c71a0c0b38cb"
+  },
+  {
+    "instance": "Atom/Kr_q0_s0_none_ccecp",
+    "n": 8,
+    "up": 4,
+    "dn": 4,
+    "core": 28,
+    "Z": 36,
+    "sha": "ff8ccca9d816f1ad7391e526b072785fe90a99c3"
+  },
+  {
+    "instance": "Atom/Li_q0_s1_none_bfd",
+    "n": 1,
+    "up": 1,
+    "dn": 0,
+    "core": 2,
+    "Z": 3,
+    "sha": "8fd7d8ed9e6e1aa90f0d4ba6069bd3ccb36b79b0"
+  },
+  {
+    "instance": "Atom/Li_q0_s1_none_ccecp",
+    "n": 1,
+    "up": 1,
+    "dn": 0,
+    "core": 2,
+    "Z": 3,
+    "sha": "c93ffd76a1e568fad24e16663a9b10374efadeb4"
+  },
+  {
+    "instance": "Atom/Li_q0_s1_none_stu",
+    "n": 1,
+    "up": 1,
+    "dn": 0,
+    "core": 2,
+    "Z": 3,
+    "sha": "5cf656d750cd9a15574b03819ff93eb8bde47c17"
+  },
+  {
+    "instance": "Atom/Mg_q0_s0_none_bfd",
+    "n": 2,
+    "up": 1,
+    "dn": 1,
+    "core": 10,
+    "Z": 12,
+    "sha": "84413f258362a281b08a8388bbe913e65557f781"
+  },
+  {
+    "instance": "Atom/Mg_q0_s0_none_ccecp",
+    "n": 2,
+    "up": 1,
+    "dn": 1,
+    "core": 10,
+    "Z": 12,
+    "sha": "22f0a8edc55482830b9ad652c262da1202093dcc"
+  },
+  {
+    "instance": "Atom/Mg_q0_s0_none_stu",
+    "n": 2,
+    "up": 1,
+    "dn": 1,
+    "core": 10,
+    "Z": 12,
+    "sha": "fb2d51bd43d0813b9c10323f6a5abf28a9acf169"
+  },
+  {
+    "instance": "Atom/Mn_q0_s5_none_ccecp",
+    "n": 15,
+    "up": 10,
+    "dn": 5,
+    "core": 10,
+    "Z": 25,
+    "sha": "f7dc9f4cab044ce6efa3680c7d325e98b9d62fd0"
+  },
+  {
+    "instance": "Atom/N_q0_s3_none_bfd",
+    "n": 5,
+    "up": 4,
+    "dn": 1,
+    "core": 2,
+    "Z": 7,
+    "sha": "51f3749658b40c7992ff5bf812a11ed4ab883514"
+  },
+  {
+    "instance": "Atom/N_q0_s3_none_ccecp",
+    "n": 5,
+    "up": 4,
+    "dn": 1,
+    "core": 2,
+    "Z": 7,
+    "sha": "a3f4ab83d62f0ef549bd2f329b4354360410beaa"
+  },
+  {
+    "instance": "Atom/N_q0_s3_none_stu",
+    "n": 5,
+    "up": 4,
+    "dn": 1,
+    "core": 2,
+    "Z": 7,
+    "sha": "49f3effde89915bd3ec86c98eb0753964596f66f"
+  },
+  {
+    "instance": "Atom/Na_q0_s1_none_bfd",
+    "n": 1,
+    "up": 1,
+    "dn": 0,
+    "core": 10,
+    "Z": 11,
+    "sha": "7d228a359b9da4c47ce4ee1db4dd05092d81f21b"
+  },
+  {
+    "instance": "Atom/Na_q0_s1_none_ccecp",
+    "n": 1,
+    "up": 1,
+    "dn": 0,
+    "core": 10,
+    "Z": 11,
+    "sha": "0f5e5d9c1ce8fb0b79c6f262798f3dc2568a385d"
+  },
+  {
+    "instance": "Atom/Na_q0_s1_none_stu",
+    "n": 1,
+    "up": 1,
+    "dn": 0,
+    "core": 10,
+    "Z": 11,
+    "sha": "19fb53976f711bee3c895888747a866ad9d6368f"
+  },
+  {
+    "instance": "Atom/Ne_q0_s0_none_bfd",
+    "n": 8,
+    "up": 4,
+    "dn": 4,
+    "core": 2,
+    "Z": 10,
+    "sha": "2a10b51582548ba0d31ec21cf2d9f6d8e910ebe2"
+  },
+  {
+    "instance": "Atom/Ne_q0_s0_none_ccecp",
+    "n": 8,
+    "up": 4,
+    "dn": 4,
+    "core": 2,
+    "Z": 10,
+    "sha": "4d6aa679c666e3721f3b9447b75084d3df5d8f4a"
+  },
+  {
+    "instance": "Atom/Ne_q0_s0_none_stu",
+    "n": 8,
+    "up": 4,
+    "dn": 4,
+    "core": 2,
+    "Z": 10,
+    "sha": "952941ed08cabcf392c4dae4abe653853234e390"
+  },
+  {
+    "instance": "Atom/Ni_q0_s2_none_ccecp",
+    "n": 18,
+    "up": 10,
+    "dn": 8,
+    "core": 10,
+    "Z": 28,
+    "sha": "e6850904a58c5315a42d8365434b64985d4b6fc6"
+  },
+  {
+    "instance": "Atom/O_q0_s2_none_bfd",
+    "n": 6,
+    "up": 4,
+    "dn": 2,
+    "core": 2,
+    "Z": 8,
+    "sha": "8b48deae306c5745b4b1020684efcece93370814"
+  },
+  {
+    "instance": "Atom/O_q0_s2_none_ccecp",
+    "n": 6,
+    "up": 4,
+    "dn": 2,
+    "core": 2,
+    "Z": 8,
+    "sha": "f85cb011903d9cf0698a3479001e1c59fa250aee"
+  },
+  {
+    "instance": "Atom/O_q0_s2_none_stu",
+    "n": 6,
+    "up": 4,
+    "dn": 2,
+    "core": 2,
+    "Z": 8,
+    "sha": "b0e5bd692c77bfeb9227b5de717f534f3614bed5"
+  },
+  {
+    "instance": "Atom/P_q0_s3_none_bfd",
+    "n": 5,
+    "up": 4,
+    "dn": 1,
+    "core": 10,
+    "Z": 15,
+    "sha": "4d17fb593835918085201ca21ac9a95d1188ea83"
+  },
+  {
+    "instance": "Atom/P_q0_s3_none_ccecp",
+    "n": 5,
+    "up": 4,
+    "dn": 1,
+    "core": 10,
+    "Z": 15,
+    "sha": "7329804721e5fb89512125eea033aadf6f0458ec"
+  },
+  {
+    "instance": "Atom/P_q0_s3_none_stu",
+    "n": 5,
+    "up": 4,
+    "dn": 1,
+    "core": 10,
+    "Z": 15,
+    "sha": "a23f7f63756e4ffcb22787802458bd20c6593811"
+  },
+  {
+    "instance": "Atom/S_q0_s2_none_bfd",
+    "n": 6,
+    "up": 4,
+    "dn": 2,
+    "core": 10,
+    "Z": 16,
+    "sha": "977c9dfdccc0bb49619aed4be3e939892216d15a"
+  },
+  {
+    "instance": "Atom/S_q0_s2_none_ccecp",
+    "n": 6,
+    "up": 4,
+    "dn": 2,
+    "core": 10,
+    "Z": 16,
+    "sha": "9926c22c1a2cf75a011397d299d5a07483d39a60"
+  },
+  {
+    "instance": "Atom/S_q0_s2_none_stu",
+    "n": 6,
+    "up": 4,
+    "dn": 2,
+    "core": 10,
+    "Z": 16,
+    "sha": "180be15aad201ba1e11118a3d816656e8baaacc2"
+  },
+  {
+    "instance": "Atom/Sc_q0_s1_none_ccecp",
+    "n": 11,
+    "up": 6,
+    "dn": 5,
+    "core": 10,
+    "Z": 21,
+    "sha": "2e6407730aa75ba0d64bebd16d993260c76537b8"
+  },
+  {
+    "instance": "Atom/Si_q0_s2_none_bfd",
+    "n": 4,
+    "up": 3,
+    "dn": 1,
+    "core": 10,
+    "Z": 14,
+    "sha": "ae64572fb9dda325d759300ceede5203b9d14c11"
+  },
+  {
+    "instance": "Atom/Si_q0_s2_none_ccecp",
+    "n": 4,
+    "up": 3,
+    "dn": 1,
+    "core": 10,
+    "Z": 14,
+    "sha": "040b232ac515fe17bf2a37211bac6dbd58ff7929"
+  },
+  {
+    "instance": "Atom/Si_q0_s2_none_stu",
+    "n": 4,
+    "up": 3,
+    "dn": 1,
+    "core": 10,
+    "Z": 14,
+    "sha": "4055e25a7fd98793bf13270bdf9bf98cee60f974"
+  },
+  {
+    "instance": "Atom/Ti_q0_s2_none_ccecp",
+    "n": 12,
+    "up": 7,
+    "dn": 5,
+    "core": 10,
+    "Z": 22,
+    "sha": "acda2d9a9bfa5100cbaeeb976d61e6e84cde1a31"
+  },
+  {
+    "instance": "Atom/V_q0_s3_none_ccecp",
+    "n": 13,
+    "up": 8,
+    "dn": 5,
+    "core": 10,
+    "Z": 23,
+    "sha": "2a451942eff52a9db8703833b3db5b527f5bc080"
+  },
+  {
+    "instance": "Atom/Zn_q0_s0_none_ccecp",
+    "n": 20,
+    "up": 10,
+    "dn": 10,
+    "core": 10,
+    "Z": 30,
+    "sha": "3ea6064662fc902114040411b5df44e74ac7ff61"
+  }
+]
