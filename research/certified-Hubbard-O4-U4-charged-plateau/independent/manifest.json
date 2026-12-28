@@ -1,0 +1,19 @@
+{
+  "README.md": "943646e5636b772a9404cee15a19bb65806a81a2",
+  "verify.js": "7fe46837cebb0743da7afacf5f141f0be54ec1f3",
+  "canonical.json": "e4a0c7bc8c54acb23c2e8492fb4195f980773351",
+  "bareiss-overlap.json": "f3bb4baf59532f1000b0c2f9a14c3235a195eb98",
+  "combined.json": "9ae7b3980735eace4e1c5b9f67bf089d8b54e8d1",
+  "author/manifest.json": "ae7c24be13cded94d6300c5d87f05c27d44f2d25",
+  "prior/spectrum-peer.json": "25ef22f2c9f111bd9a009fb5c83262d38b2991b3",
+  "prior/response-peer.json": "b953f1db2f1adf7aba7f482c72efc156b96a5e3a",
+  "author/note": "91b18a767b1253bd33e66fbc7128dc7d7db6de6c",
+  "author/prereg": "25505ba46003f92a1162169d4d314e98f77e569c",
+  "author/extraPrereg": "f0b39904e5be193f7f811b9c85c1a7376e4cc543",
+  "author/code": "c85248374c013a4501bdb93baba5cddb295a8955",
+  "author/excode": "c8eb1f36cd38a9db1bf134d3d6641584eb278f71",
+  "author/rows": "c05169934dd9e5ea7f76398181a847ec31b56165",
+  "author/source": "0d713d3b25f9aafa592043e042b0e6a2fa8b64b5",
+  "author/priorSpectrum": "9e99755495c7dc139e391ac38b7bae66fe27da4b",
+  "author/priorResponse": "310b42c6c480f6b082c7a2fb5c11aa269783892e"
+}

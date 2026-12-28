@@ -1,0 +1,13 @@
+{
+  "README.md": "3d37c73c94e6536eb67e7ddad3fe99c2faeab664",
+  "preregister.md": "033fc10822f8797ea8374e0ec3a304f497529229",
+  "verify.js": "9b450bd58c906b61501b923fcece3fc23bb3608f",
+  "ground-moments.json": "37ea104986c1288a0931a4e6594d1539e854e8c4",
+  "spectral-weights.json": "18dd71590da57bdc9e09210017feb6e94b376e7d",
+  "resolvent.json": "7fc92da422dc1b0b0b6f389e5bd0f80e0138fc87",
+  "summary.json": "94565d1362698c2047ea0c14a607bc39f6bc4ab3",
+  "prior/spectrum.json": "100c07fcc32650faf4c2c8c9c727f23c79794692",
+  "prior/author.json": "9e99755495c7dc139e391ac38b7bae66fe27da4b",
+  "prior/peer.md": "25ef22f2c9f111bd9a009fb5c83262d38b2991b3",
+  "source.json": "0d713d3b25f9aafa592043e042b0e6a2fa8b64b5"
+}

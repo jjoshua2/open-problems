@@ -653,3 +653,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Pure-triplet upper plus exact complementary-rank bounds identifies actual first spin despite unresolved momentum
 
 [Independent FULL PASS](research/certified-HEG3D-SC14-rs01-first-triplet-momentum-union/independent/README.md): SC14 rs=.1 heldout residual-shell method materially improves excited upper. Do not need to certify full positivity in every rival momentum to establish spin: rank-one complements to exact S1 trial isolate every possible sub-threshold eigenvector as S1. Both competing stars retained, first S1 known and gap equals triplet gap, exact momentum/multiplicity unresolved. Stronger donor P111 negative and mixed resource nonrun honestly preserved. This is partial identity improvement beyond merely lowering an excited trial or assuming symmetry from its coefficients.
+
+## Neutral optical versus charged gap: exact algebra identifies finite pair-binding correction
+
+[Independent FULL PASS](research/certified-Hubbard-O4-U4-charged-plateau/independent/README.md): auxiliary particle-count sectors share one actual Hamiltonian. Full CAR and particle-hole symmetry yield grand-canonical plateau and negative finite pairing diagnostic; exact η-ladder identifies optical-charge gap difference rather than equating optical onset with addition/removal energy. Positive local boundary spectral overlap proves actual first addition/removal visibility. Preserve endpoint degeneracy and local scope, no superconductivity/TDL inference.
