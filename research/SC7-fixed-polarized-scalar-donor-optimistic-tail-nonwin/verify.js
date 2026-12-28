@@ -1,0 +1,15 @@
+function sc7(){
+const S=10n**24n,fl=(n,d)=>n>=0n?n/d:-((-n+d-1n)/d),ce=(n,d)=>-fl(-n,d),root=(n,d,p)=>{let l=0n,h=1n;while(h**p*d<=n)h*=2n;while(h-l>1n){let m=(l+h)/2n;if(m**p*d<=n)l=m;else h=m}return l},min=(a,b)=>a<b?a:b;
+const piL=3141592653589793238462643n,piU=piL+1n,LL=root(28n*piL*S*S,3n,3n),LU=root(28n*piU*S*S,3n,3n)+1n,kL=fl(2n*piL*piL*S,LU*LU),kU=ce(2n*piU*piU*S,LL*LL),CL=fl(S**3n,piU*LU),CU=ce(S**3n,piL*LL);
+let A=[];for(let x=-1;x<=1;x++)for(let y=-1;y<=1;y++)for(let z=-1;z<=1;z++)if(x*x+y*y+z*z<=1)A.push([x,y,z]);let norm=p=>p.reduce((s,x)=>s+x*x,0),inside=p=>norm(p)<=1,sub=(p,q)=>p.map((x,i)=>x-q[i]);let hist=new Map,tailD=0,exL=0n,exU=0n,cnt=0,exchange={};let minK=Infinity;
+for(let i=0;i<A.length;i++)for(let j=0;j<i;j++){let p=A[i],q=A[j],tot=p.map((x,k)=>x+q[k]),d=norm(sub(p,q));tailD+=d;exchange[d]=(exchange[d]||0)+1;exL+=fl(S,BigInt(d));exU+=ce(S,BigInt(d));for(let x=-6;x<=6;x++)for(let y=-6;y<=6;y++)for(let z=-6;z<=6;z++){let u=[x,y,z],v=sub(tot,u);if(inside(u)||inside(v)||v.some(k=>Math.abs(k)>6))continue;let cmp=u[0]-v[0]||u[1]-v[1]||u[2]-v[2];if(cmp>=0)continue;let K=6+norm(u)+norm(v)-norm(p)-norm(q),n=norm(sub(u,p)),m=norm(sub(u,q));minK=Math.min(minK,K);cnt++;let key=[K,Math.min(n,m),Math.max(n,m)].join(",");hist.set(key,(hist.get(key)||0)+1)}}
+let rows=[];
+for(let r of [1n,2n]){let k=fl(kL,r*r),ku=ce(kU,r*r),c=ce(CU,r),cl=fl(CL,r),C2=ce(c*c,S),a=r===1n?fl(k,2n):fl(3n*k,5n),b=r===1n?1500000n*10n**18n:-14487725n*10n**17n,
+selfU=ce(7n*2837297480n*S*S,2n*10n**9n*LL*r),selfL=fl(7n*2837297479n*S*S,2n*10n**9n*LU*r),hL=6n*k-ce(c*exU,S)-selfU,hU=6n*ku-fl(cl*exL,S)-selfL,z=hU-6n*a-b;
+let tail=ce(C2*4n*BigInt(tailD)*7n**6n*1178n*S,a*6n**6n*49n*5n*6n**5n);
+for(let ee of r===1n?[7831000,7835000]:[755000,760000]){let E=BigInt(ee)*10n**18n,guard=a*8n+b-E,guard7=a*7n+b-E,finite=0n,constant=0n;if(guard<=0n||z<=0n)throw Error("guard");if(a*6n+b-E+a*23n<0n)throw Error("tail D");for(let [key,w]of hist){let[K,n,m]=key.split(",").map(BigInt),D=a*K+b-E;if(D<=0n)throw Error("finite");let num=BigInt(w)*(m-n)**2n*C2,den=n*n*m*m;finite+=ce(num*S,den*D);constant+=ce(num*S,den*guard)}
+let B=finite+tail,res=ce(B*z,B+z);rows.push({r,ee,a,b,hL,hU,z,guard,guard7,finite,tail,B,res,plainMargin:hL-E-B,positiveMargin:hL-E-res,constantMargin:hL-E-constant-tail})}}
+return JSON.parse(JSON.stringify({piL,piU,LL,LU,kL,kU,CL,CU,exchange,tailD,cnt,minK,hist:[...hist].sort(),rows},(k,v)=>typeof v==="bigint"?String(v):v))
+}
+function optimistic(x){let S=10n**24n,out=[];for(let r of x.rows){let a=BigInt(r.a),b=BigInt(r.b),E=BigInt(r.ee)*10n**18n,CL=BigInt(x.CL)/BigInt(r.r),C2=CL*CL/S,FL=0n;for(let[key,w]of x.hist){let[K,n,m]=key.split(",").map(BigInt),D=a*K+b-E;FL+=BigInt(w)*(m-n)**2n*C2*S/(n*n*m*m*D)}let zl=BigInt(r.hL)-6n*a-b,res=FL*zl/(FL+zl),margin=BigInt(r.hU)-E-res;out.push({r:r.r,ee:r.ee,finiteLower:String(FL),zLower:String(zl),optimisticMarginUpper:String(margin)})}return out}
+let x=sc7();console.log(JSON.stringify({rows:x,optimistic:optimistic(x)},null,2));

@@ -1,0 +1,14 @@
+{
+  "prereg": "31fc4618ec52d3c8f0582ed99dd6046a546bf056",
+  "activeLower": "ff7ff8bf38d61c1f438acb3c682b3b90735afb73",
+  "activeUpper": "03031a1ac31c7e19f8185ebb2b06b2fb9a68831c",
+  "priorPhysical": "9e629d16c1bc262f2d64bacedff3ce5b1563408d",
+  "priorSC7momentum": "646136360ba2f9385069430c5266ef3ea807fdb6",
+  "priorMadelung": "b328a36bdf9070369374f352877aa44ce5ba30b1",
+  "SC7-1.json": "0af3a90d457381eec694cb4f99f8217d96bcd5f7",
+  "SC7-2.json": "babd564ed9693fb056c719834bd6912af5836128",
+  "SC7-5.json": "7281610e9f0168998426801a48de50049e4de4f5",
+  "verify.js": "215faf0cc98008d6765d1ba484b84fc8260029e0",
+  "rows.json": "f7ceeb42ca15e52ca4d8f9e802f7ccc2f077038f",
+  "README.md": "a56a39b635fdfbe095d6f8c465f564f19509a180"
+}
