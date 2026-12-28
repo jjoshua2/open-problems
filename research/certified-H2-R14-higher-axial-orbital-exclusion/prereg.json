@@ -1,0 +1,14 @@
+{
+  "target": "actual Hchain/chain_2_O_R1.4_none H2 |total axial Λ|≥2 full orbital competitor against prior exact triplet upper",
+  "source": "e9c58cb7f331dda7cbec8119559f5a449a1b4a91",
+  "priorOrbital": "958d96f4d7a1000ac8a1270a87e04f2b8f6f00a0",
+  "priorOrbitalPeerREADME": "research/certified-HeH-plus-first-excitation-axial-symmetry/INDEPENDENT.md",
+  "priorIonInput": "0254b6c07d4702f8033794771257a531b0500287",
+  "priorTupper": "-.744940406209",
+  "priorBare": "-.819983585715",
+  "h0": "-1.2842693",
+  "c": "-.615",
+  "primary": "full |Λ|≥2 floor ≥prior triplet U + .01 or secondary improvement ≥.05 vs prior bare",
+  "method": "Fixed t=7 midpoint radial capped tangent f7=max(−1/7,1/7−r/49), use once. m0 (indeed full h0) exact rank1 shift via W=f7+1/7∈[0,2/7], frozen prior χ E/ξ moments and Hellinger/TV fidelity binary effect, inverse endpoint chord. m≥2 one-body k bound by average of two Z2 centered h plus f7(r_A+a) monotone shift a=.7, same full R40 6200 radial grid lower with exact combined 3/r²−2/r first endpoint and convex angular tangent + concave nuclear chord, kink13.3 exact node. |m|≥2 monotone. Both m nonzero use prior bare h_m≥−.5 each and f7≥−1/7. Matched bare and norm-only f shift controls. No tuning of t/χ/threshold beyond exact directed bisection. No Π/Σ or first spin if not shown, no new E0 endpoint.",
+  "scope": "actual full BO +5/7, no finite-basis truncation or extrapolation; no VM/refs"
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "Actual H2 R1.4 |Λ|≥2 orbital exclusion with fixed t7 shifted-center pair reserve, author exact",
+  "prereg": "160d4eaa9a0aaf40ca22d4f19270cda73fafd660",
+  "files": {
+    "README.md": "c52ebd0239d3b35dec43c5e626de049269eb8215",
+    "checker.js": "e4deb0d4bd195cfeb40144f6ad7a09eadef229c2",
+    "rows.json": "4b90f66ffb930f845adb0b81696573e909a06fee",
+    "source.json": "315d81679e34b44f9d5ad70911c4266df8b907dc"
+  },
+  "replay": {
+    "command": "node checker.js priorInput.json",
+    "priorInput": "0254b6c07d4702f8033794771257a531b0500287",
+    "priorTripletPeerREADME": "5d4e17995d0034631f0522d0a1a7c02232f410e6",
+    "priorTripletAuthor": "9a70c597ccb87465f446188a010d0fa4612830f6",
+    "priorAxialAuthor": "958d96f4d7a1000ac8a1270a87e04f2b8f6f00a0"
+  },
+  "scope": "full sector excluding |Λ|≥2 only, Σ− prior, no Π/Σ order or spin, no energy update, independent pending"
+}
