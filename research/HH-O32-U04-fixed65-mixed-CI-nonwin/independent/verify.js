@@ -1,0 +1,28 @@
+function independent(orb,B,A,proposal,auth){
+const n=32,S=10n**30n,F=10n**24n,AS=1000000n,D=2n*AS**2n,fd=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),cd=(a,b)=>-fd(-a,b),add=(a,b)=>[a[0]+b[0],a[1]+b[1]],neg=a=>[-a[1],-a[0]],sub=(a,b)=>add(a,neg(b)),zero=[0n,0n],dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0n);
+const V=orb.V.map(r=>r.map(BigInt)),NN=orb.norm.map(BigInt),b=B.B.map(r=>r.map(BigInt)),X=A.q.map(r=>r.map(BigInt)),oldScale=BigInt(orb.S);
+function sqrt(x){if(x===0n)return 0n;let a=1n<<BigInt(Math.ceil(x.toString(2).length/2)),b=(a+x/a)>>1n;while(b<a){a=b;b=(a+x/a)>>1n;}return a;}
+for(let i=0;i<n;i++)for(let j=0;j<n;j++){if(dot(V[i],V[j])!==(i===j?NN[i]:0n)||NN[i]<=0n)throw Error('ortho');let [l,u]=orb.intervals[i][j].map(BigInt),q=V[i][j],a=q<0n?-u:l,c=q<0n?-l:u;if(a<0n||a*a*NN[i]>q*q*oldScale**2n||c*c*NN[i]<q*q*oldScale**2n||c-a>1n)throw Error('orb interval');}
+for(let i=0;i<16;i++)for(let j=i;j<n;j++){let d=dot(b.map(r=>r[i]),V[j]);if(j===i?d===0n:d!==0n)throw Error('B span');}
+function ratio(a,b,N){let z=a<0n?-a:a,r=sqrt((z*F)**2n/(b*b*N)),exact=r*r*b*b*N===(z*F)**2n,t=r+(exact?0n:1n);return a<0n?[-t,-r]:[r,t];}
+const M=Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>X.reduce((s,r)=>s+r[i]*r[j],0n)-AS*(X[i][j]+X[j][i]))),W=M.map((r,i)=>r.map((m,j)=>2n*m+(i===j?2n*D/5n:0n))),C=M.flat().reduce((s,x)=>s+x,0n)-16n*D,diag=M.map((r,i)=>r[i]-2n*r.reduce((s,x)=>s+x,0n));
+function exp(z){let lo=0n,hi=0n,P=1n,Q=1n;for(let k=0n;k<=46n;k++){let a=(k%2n?-P:P)*S;lo+=fd(a,Q);hi+=cd(a,Q);P*=z;Q*=D*(k+1n);}lo-=cd(P*S,Q);if(lo<=0n||hi>S)throw Error('exp');return[lo,hi];}
+const hop=X[0].slice(0,31).map((_,i)=>exp(X.reduce((s,r)=>s+(r[i]-r[i+1])**2n,0n)));
+const oneCache=new Map(),denCache=new Map(),Wcache=new Map(),iCache=new Map(),sp=i=>i>>5;function pair(a,b){a%=n;b%=n;return a<=b?a*n+b:b*n+a;}
+function dens(k){if(!denCache.has(k)){let a=Math.floor(k/n),b=k%n;denCache.set(k,V[a].map((x,i)=>x*V[b][i]));}return denCache.get(k);}
+function wn(k){if(!Wcache.has(k))Wcache.set(k,W.map(r=>dot(r,dens(k))));return Wcache.get(k);}
+function one(p,q){if(sp(p)!==sp(q))return zero;let k=pair(p,q);if(oneCache.has(k))return oneCache.get(k);p%=n;q%=n;let lo=dot(dens(k),diag)*S,hi=lo;for(let i=0;i<n-1;i++){let z=-D*(V[p][i]*V[q][i+1]+V[p][i+1]*V[q][i]);lo+=z*hop[i][z<0n?1:0];hi+=z*hop[i][z<0n?0:1];}let v=[ratio(lo,D*S,NN[p]*NN[q])[0],ratio(hi,D*S,NN[p]*NN[q])[1]];oneCache.set(k,v);return v;}
+function I(p,q,r,s){if(sp(p)!==sp(q)||sp(r)!==sp(s))return zero;let a=pair(p,q),b=pair(r,s),k=Math.min(a,b)*1024+Math.max(a,b);if(iCache.has(k))return iCache.get(k);let N=NN[p%n]*NN[q%n]*NN[r%n]*NN[s%n],num=dot(dens(a),wn(b)),z=ratio(num,D,N);iCache.set(k,z);return z;}
+function act(a,i,create){let j=a.indexOf(i);if(create?(j>=0):(j<0))return null;let b=a.slice();if(create){j=b.findIndex(x=>x>i);if(j<0)j=b.length;b.splice(j,0,i);}else b.splice(j,1);return[b,j%2?-1n:1n];}
+let checks=0,terms=0;function sign(B,c,d,p,q,target){let a=B,s=1n;for(let [i,cr]of [[c,false],[d,false],[q,true],[p,true]]){let r=act(a,i,cr);if(!r)throw Error('CAR');a=r[0];s*=r[1];}if(a.join()!=target.join())throw Error('target');checks++;return s;}
+function pairContribution(B,c,d,p,q,A){let v=zero;for(let [f,g]of [[c,d],[d,c]])for(let [x,y]of [[p,q],[q,p]]){let z=I(x,f,y,g);if(z[0]===0n&&z[1]===0n)continue;terms++;v=add(v,sign(B,f,g,x,y,A)>0n?z:neg(z));}return[fd(v[0],2n),cd(v[1],2n)];}
+function elt(A,B){let rem=B.filter(x=>!A.includes(x)),plus=A.filter(x=>!B.includes(x)),same=A.filter(x=>B.includes(x));if(rem.length!==plus.length)throw Error("rank");if(rem.length>2)return zero;let v=zero;
+if(!rem.length){v=ratio(C,D,1n);for(let p of A)v=add(v,one(p,p));for(let i=0;i<A.length;i++)for(let j=i+1;j<A.length;j++)v=add(v,pairContribution(B,A[i],A[j],A[i],A[j],A));}
+else if(rem.length===1){let x=act(B,rem[0],false),y=act(x[0],plus[0],true);if(y[0].join()!==A.join())throw Error('single');v=x[1]*y[1]>0n?one(plus[0],rem[0]):neg(one(plus[0],rem[0]));for(let k of same)v=add(v,pairContribution(B,rem[0],k,plus[0],k,A));}
+else v=pairContribution(B,...rem,...plus,A);return v;}
+const states=proposal.states.map(x=>x.occ),set=new Set(states.map(x=>x.join()));if(states.length!==65||set.size!==65||states.some(a=>a.length!==32||a.filter(x=>x<32).length!==16||a.some((x,i)=>x<0||x>=64||(i&&x<=a[i-1]))))throw Error('states');
+let H=[],contained=0,overlap=0,authF=BigInt(auth.rows.F);for(let i=0;i<65;i++){let row=[];for(let j=0;j<=i;j++){let v=elt(states[i],states[j]),w=elt(states[j],states[i]);if(v[0]!==w[0]||v[1]!==w[1]){let l=v[0]>w[0]?v[0]:w[0],h=v[1]<w[1]?v[1]:w[1];if(l>h)throw Error('reverse');v=[l,h];}let [l,h]=auth.rows.H[i][j].map(BigInt);if(v[0]*authF>=l*F&&v[1]*authF<=h*F)contained++;else if(v[1]*authF>=l*F&&v[0]*authF<=h*F)overlap++;else throw Error('author discrepancy '+i+' '+j);row.push(v);}H.push(row);}
+let controls=auth.controls.map(c=>{const q=c.q.map(BigInt);let N=dot(q,q),lo=0n,hi=0n;for(let i=0;i<q.length;i++)for(let j=0;j<=i;j++){let z=q[i]*q[j]*(i===j?1n:2n);lo+=z*H[i][j][z<0n?1:0];hi+=z*H[i][j][z<0n?0:1];}let I=[fd(lo*10n**12n,N*F),cd(hi*10n**12n,N*F)];if(String(N)!==c.norm||I[0]<BigInt(c.interval[0])||I[1]>BigInt(c.interval[1]))throw Error('ray');return{k:c.k,N:String(N),interval:I.map(String),num:[String(lo),String(hi)]};});
+return {contained,overlap,checks,terms,oneCount:oneCache.size,integralCount:iCache.size,controls,H:H.map(r=>r.map(v=>v.map(String))),hop:hop.map(x=>x.map(String)),F:String(F),S:String(S)};
+}
+const fs=require('fs'),r=x=>JSON.parse(fs.readFileSync(x));console.log(JSON.stringify(independent(...process.argv.slice(2).map(r)),null,2));

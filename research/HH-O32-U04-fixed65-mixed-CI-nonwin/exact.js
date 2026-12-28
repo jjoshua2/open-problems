@@ -1,0 +1,24 @@
+
+function exactCI(orb,Aint,states,U_num=25n,U_den=1000n,g_num=524404424085n,g_den=1000000000000n,AS=1000000n){
+ const L=32,F=BigInt(orb.S),T=10n**12n,fd=(a,b)=>a/b-(a<0n&&a%b?1n:0n),cd=(a,b)=>-fd(-a,b),add=(a,b)=>[a[0]+b[0],a[1]+b[1]],neg=a=>[-a[1],-a[0]],sub=(a,b)=>add(a,neg(b)),mulI=(a,b)=>{let v=[a[0]*b[0],a[0]*b[1],a[1]*b[0],a[1]*b[1]],lo=v.reduce((s,x)=>x<s?x:s),hi=v.reduce((s,x)=>x>s?x:s);return[fd(lo,F),cd(hi,F)]},rat=(a,b)=>[fd(a*F,b),cd(a*F,b)],zero=[0n,0n];
+ let V=orb.V.map(r=>r.map(BigInt)),norm=orb.norm.map(BigInt),phi=orb.intervals.map(r=>r.map(a=>a.map(BigInt)));for(let i=0;i<L;i++)for(let j=0;j<L;j++){let v=V[i].reduce((s,x,k)=>s+x*V[j][k],0n);if(v!==(i===j?norm[i]:0n))throw Error("orb orthog")}
+ for(let i=0;i<L;i++)for(let j=0;j<L;j++){let x=V[i][j],a=phi[i][j][0],b=phi[i][j][1],lo=x<0n?-b:a,hi=x<0n?-a:b;if(lo<0n||lo*lo*norm[i]>x*x*F*F||hi*hi*norm[i]<x*x*F*F||hi-lo>1n)throw Error("orb interval")}
+ let X=Aint.map(r=>r.map(BigInt)),DM=2n*AS*AS*g_den,M=Array.from({length:L},(_,i)=>Array.from({length:L},(_,j)=>g_den*X.reduce((s,r)=>s+r[i]*r[j],0n)-2n*g_num*AS*(X[i][j]+X[j][i]))),W=M.map((r,i)=>r.map((v,j)=>rat(2n*v*U_den+(i===j?U_num*DM:0n),DM*U_den))),h=Array.from({length:L},()=>Array.from({length:L},()=>zero)),constant=add(rat(M.reduce((s,r)=>s+r.reduce((v,x)=>v+x,0n),0n),DM),rat(-2n*g_num*g_num*BigInt(L),g_den*g_den));
+ let denE=2n*AS*AS,fac=[1n],pw=[1n];for(let i=1;i<=31;i++){fac.push(fac[i-1]*BigInt(i));pw.push(pw[i-1]*denE)}function exponent(x){function p(N){let z=0n,w=1n;for(let k=0;k<=N;k++){z+=(k%2?-1n:1n)*w*pw[N-k]*(fac[N]/fac[k]);w*=x}return[z,fac[N]*pw[N]]}let[a,b]=p(31),[c,d]=p(30);if(a<=0n)throw Error("exp");return[fd(a*F,b),cd(c*F,d)]}
+ for(let i=0;i<L;i++){h[i][i]=rat(M[i][i]-2n*M[i].reduce((a,b)=>a+b,0n),DM);if(i+1<L){let z=X.reduce((s,r)=>s+(r[i]-r[i+1])**2n,0n);h[i][i+1]=h[i+1][i]=neg(exponent(z))}}
+ // All orbital pair densities, interval W times density, and one-body transform.
+ let dens=new Map,wd=new Map,oneCache=new Map,intCache=new Map;function pair(p,q){p%=L;q%=L;let a=Math.min(p,q)*L+Math.max(p,q);if(!dens.has(a))dens.set(a,phi[p].map((v,j)=>mulI(v,phi[q][j])));return a}
+ function one(p,q){if((p>>5)!==(q>>5))return zero;let key=pair(p,q);if(!oneCache.has(key)){p%=L;q%=L;let z=zero;for(let i=0;i<L;i++)for(let j=Math.max(0,i-1);j<=Math.min(L-1,i+1);j++)z=add(z,mulI(mulI(phi[p][i],h[i][j]),phi[q][j]));oneCache.set(key,z)}return oneCache.get(key)}
+ function I(p,q,r,s){if((p>>5)!==(q>>5)||(r>>5)!==(s>>5))return zero;let a=pair(p,q),b=pair(r,s);if(a>b)[a,b]=[b,a];let key=a*1024+b;if(!intCache.has(key)){if(!wd.has(a)){let d=dens.get(a),z=W.map(row=>row.reduce((v,x,j)=>add(v,mulI(x,d[j])),zero));wd.set(a,z)}let z=wd.get(a).reduce((v,x,j)=>add(v,mulI(x,dens.get(b)[j])),zero);intCache.set(key,z)}return intCache.get(key)}
+ const J=(a,b,i,j)=>sub(I(a,i,b,j),I(a,j,b,i));
+ function sign(from,remove,add){let v=from.slice(),s=1;for(let i of remove){let k=v.indexOf(i);if(k<0)throw Error("remove");if(k&1)s=-s;v.splice(k,1)}for(let i of add){if(v.includes(i))throw Error("add");let k=v.filter(x=>x<i).length;if(k&1)s=-s;v.splice(k,0,i)}return s}
+ for(let a of states)if(a.occ.length!==32||a.occ.filter(x=>x<32).length!==16||a.occ.some((x,i)=>i&&x<=a.occ[i-1]))throw Error("state");
+ function element(a,b){let A=a.occ,B=b.occ,plus=A.filter(x=>!B.includes(x)),rem=B.filter(x=>!A.includes(x)),common=A.filter(x=>B.includes(x));if(plus.length!==rem.length)throw Error("rank");if(!plus.length){let v=constant;for(let p of A)v=add(v,one(p,p));for(let i=0;i<A.length;i++)for(let j=i+1;j<A.length;j++)v=add(v,J(A[i],A[j],A[i],A[j]));return v}
+ if(plus.length===1){let v=common.reduce((s,k)=>add(s,J(plus[0],k,rem[0],k)),one(plus[0],rem[0]));return sign(B,rem,plus)>0?v:neg(v)}
+ if(plus.length===2){let v=J(plus[0],plus[1],rem[0],rem[1]);return sign(B,rem,plus.slice().reverse())>0?v:neg(v)}return zero}
+ let H=[];for(let i=0;i<states.length;i++){let row=[];for(let j=0;j<=i;j++)row.push(element(states[i],states[j]));H.push(row)}
+ // Reverse orientation independently evaluated for every offdiagonal, rigorous intersections.
+ for(let i=0;i<states.length;i++)for(let j=0;j<i;j++){let v=element(states[j],states[i]),a=H[i][j],lo=a[0]>v[0]?a[0]:v[0],hi=a[1]<v[1]?a[1]:v[1];if(lo>hi)throw Error("sym interval");H[i][j]=[lo,hi]}
+ return{H:H.map(r=>r.map(a=>a.map(String))),F:String(F),constant:constant.map(String),oneCount:oneCache.size,integralCount:intCache.size,pairCount:dens.size,wdCount:wd.size}
+}
+function evalCI(r,q){let F=BigInt(r.F),T=1000000000000n,fd=(a,b)=>a/b-(a<0n&&a%b?1n:0n),cd=(a,b)=>-fd(-a,b),lo=0n,hi=0n,norm=0n;for(let i=0;i<q.length;i++){let x=BigInt(q[i]);norm+=x*x;for(let j=0;j<=i;j++){let z=x*BigInt(q[j])*(i===j?1n:2n),v=r.H[i][j].map(BigInt);lo+=z*v[z>=0n?0:1];hi+=z*v[z>=0n?1:0]}}if(norm<=0n)throw Error("norm");return{norm:String(norm),num:[String(lo),String(hi)],interval:[String(fd(lo*T,F*norm)),String(cd(hi*T,F*norm))]}}

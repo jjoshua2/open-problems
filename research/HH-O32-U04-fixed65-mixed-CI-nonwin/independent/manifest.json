@@ -1,0 +1,26 @@
+{
+  "author": "4444b47f223e14c3f59dbda8b3781d85914ea65f",
+  "source": "dd85e7c072fe84c6f8c11930b4a050e5ece55baa",
+  "prior": "a9888ca8441c004b0cac93eeca96fca3a7d2ec93",
+  "activeU": "cb70b9ddc5d8191db73afeec159d8517990227e6",
+  "files": {
+    "README.md": "73fd0336eaa6e01afea818096cd0071f5860a858",
+    "verify.js": "c7c443587549cf46f0afc166471c90eabedce0a7",
+    "case0.json.parts": [
+      "161f2bb2d49af0a078bd0bbb4c08b77abf48e03e",
+      "46e4d115e8cff3b54ab1526c3945f47ae589d135"
+    ],
+    "case1.json.parts": [
+      "6609d14ae82782267bf3d3b90b4ecf6773283615",
+      "8031bb3a54336c7fd9108fa9a124d619775124a4"
+    ],
+    "case2.json.parts": [
+      "8636816f4c8d81e02f3bdaeba57e1608180a5925",
+      "914dca86838116ba9318896e050b70ae00f37803"
+    ],
+    "case3.json.parts": [
+      "8636816f4c8d81e02f3bdaeba57e1608180a5925",
+      "914dca86838116ba9318896e050b70ae00f37803"
+    ]
+  }
+}
