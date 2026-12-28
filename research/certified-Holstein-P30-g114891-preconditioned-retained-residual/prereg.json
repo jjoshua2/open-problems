@@ -1,0 +1,10 @@
+{
+  "case": "Holstein/chain_30_P_f1_w0.5_g1.14891",
+  "source": "7816e231157ea649fe18a39f3fac58b1f0410129",
+  "prior": "0ca090c2326b4004cae92b624a8d70872f03d4b1",
+  "U": "-3.151570636041",
+  "ED": "-3.151794355565601",
+  "primaryGain": "0.000005",
+  "stretch": "close >=50% prior numerical ED distance",
+  "scheme": "exact fixed rank4 trial q_i D^(3-i) S_i; calculate D(H+3.147) minus D*centered rounded rank4 Rayleigh shift (-.004570636041) on ψ; keep degree0/1 coefficient only on original200 profiles, no orthogonality assertion, proposal not actual full residual. Matched unweighted retained residual vs preconditioned profile mismatch weight nearest(1e6/(1+G²||p-32e0||²/(2K²))), 2D Rayleigh in each with same frozen ψ, no rank increase beyond one direction; require exact full oscillator W and H via locked cubic kernel. No retune of weight, no extra support. Profile q/source original fixed. No lower/ground-gap/record claim."
+}

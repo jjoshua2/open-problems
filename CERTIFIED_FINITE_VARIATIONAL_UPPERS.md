@@ -1906,3 +1906,11 @@ Same independently qualified rank80 area ECG anchor; identical fixed400 accepted
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | QDot2D/harmonic_4_O_3_1_w0.28 | 3.717694130885998 effective Ha | 3.717694130885998 | Exact full-continuum curvature-selected area ECG rank104 |
+
+## Actual Holstein P30 g=1.14891252931 retained-profile preconditioned residual (December 28)
+
+Full oscillator fixed rank4 prior q, H−μ action proposal restricted to original200 coherent profiles polynomial degree≤1 (not a complete or orthogonal residual), matched unweighted same retained proposal and one weighted inverse positive mismatch energy 1/(1+||a_p−(g/ω)e0||²/2), fixed integer scale1e6. One 2D full-oscillator Rayleigh for each direction, no rank sweep. Exact weighted U **−3.151576101252 t**, rigorous gain≥5.465210µt over prior−3.151570636041, primary5µ PASS. Ordinary U−3.151573617472 gain≥2.981430µ nonwin, weighted advantage≥2.483779µ sub-material. Printed numerical ED deficit218.254313601µt vs223.719524601 prior (2.44% closure, 50% stretch NONWIN). Independent generic monomial action, all200 exact weights159236..1e6, 818 old union charts but812 nonzero after six exact cancellations, full action400 profiles before contraction,1,181,800 pairs, all8 nonzero signed groups, direct alternate100digit exponential408 args, prior norm scaling and exact q ticks. No actual full residual norm, new ground lower, phase or accepted record. [Independent FULL PASS](research/certified-Holstein-P30-g114891-preconditioned-retained-residual/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_30_P_f1_w0.5_g1.14891 | −3.151576101252 t | −3.151576101252 | Exact weighted retained-profile residual 2D Rayleigh |

@@ -1,0 +1,46 @@
+{
+  "kind": "P30 literal g1.14891 preconditioned retained residual full oscillator upper",
+  "lock": "88b50af56d02c3b886485850fb725660fc266146",
+  "source": "7816e231157ea649fe18a39f3fac58b1f0410129",
+  "prior": "0ca090c2326b4004cae92b624a8d70872f03d4b1",
+  "priorSetup": "e009c274716bc362ee9f5ddd2302c531f0948f79",
+  "priorCubicImage": "20482e7e3618ff8ee30d8ad7823c5292deef5c13",
+  "priorCubicMoments": "d2447c922785da131f2f1a36a2afd8fe386f919a",
+  "priorBase": "a4bcf8184acffeecdddf9008e50d999814c501a9",
+  "priorRitz": "71bb73d1596ec9ba7ac758d8446c05da4c9851e6",
+  "ledger": "eaac6b5023b209949399448a5b39f1fe317ab526",
+  "files": {
+    "construct": "82710cca2fb747ec136ca1958681b5308eb6017f",
+    "fit": "5edaef3f884b1cab1e82b5b5b623e07591875fb8",
+    "moments": [
+      "77cf7fbb950664b45ba5e550dc513ccb85afbe78",
+      "a46c4560e92833d9dadf26e30879b93efa6e6b45",
+      "e36da24a59d8b72d24e18f30eee7ebc17a6993ab",
+      "8967788205d59cff89e92a7bf3867846fc07622a",
+      "0edc5377bca9e4c8438b0ff54930976a3ae802c9",
+      "0bd9c2661f9ab885048b595c9a7520762c848768",
+      "f02ebc7cbc767d347aa778559b5e99e147771f24",
+      "52a0317abb31ee4ae15270d426e3c1d5e7102bac",
+      "4b72f98cac8aa291eef1a68123c053629b350f25",
+      "11b58939f7a5d189ce651fa2390bc0e0f08ac66b",
+      "ba43628bcc9ac15ad303f2fc2c007ec87dd099e3",
+      "1c8de9462fb256f68d40005eb61390d3959ead20",
+      "614e6464b5684ca9dbe5f47aeb5a01f0ea3ae3d1",
+      "98963c6252bf1f46752a3123b4bed69f4f7762f0",
+      "2895bdb8398fe00772109e45960f59db6364d522",
+      "d09b424fdde4a9c18c598ae39a234d7e31590366",
+      "ef7f8698d565d14d7696ed31658e420f987a3566",
+      "9a1995850ba4785d6111acff5f01ac48084f62e1",
+      "65e721875603e462cac5f132f640fd3bde98c4d6",
+      "76969cd8cf26430a323d43b00a278d50adfe743d",
+      "e31ba80372a53b0bba02666850bf7644f8281255"
+    ],
+    "exact": [
+      "722e4df23bd22f003af0c3678454db5a8e224489",
+      "e0a4134e75b77ea99355fc3ea7d18d56eab215ba",
+      "3ed7c79868b54ee5bfc83203273abd00b1e48ffc"
+    ],
+    "receipt": "b77e9b24f319113aacaa27f9256c16cebf6744df",
+    "note": "57abb7b9dfb8b355ea2391bfe5afb3f4aaa3b103"
+  }
+}
