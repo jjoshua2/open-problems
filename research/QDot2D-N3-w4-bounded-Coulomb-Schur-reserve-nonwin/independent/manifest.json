@@ -1,0 +1,15 @@
+{
+  "status": "independent FULL PASS exact fixed-comparator NONWIN, no new physical lower",
+  "author": "a654bf07787c2c121834eb2e5e213fb035a03c28",
+  "prelock": "70b3af9164572a9ce76f43eeef3bdf4fe35d07ee",
+  "source": "c36a58b43fec4994acc7cd16bd095f590249dbaa",
+  "priorSector": "df9164573afcef20b9e548c413e4e68b91320dc5",
+  "sourceLower": "ff7ff8bf38d61c1f438acb3c682b3b90735afb73",
+  "authorRows": "a1b6f2142e2efbb59478725a5218a8c464cd21b7",
+  "files": {
+    "README.md": "ef84ce685a7efb1c44ea47453bac5e4740c15563",
+    "alternate.js": "4bf3f7c7da96c0f76863ffc7a3d0873f1d2d5023",
+    "rows.json": "e79cf707de91c332a19791d0112fbf8a23aea8c1",
+    "source-receipt.json": "9db33cf869f57969421d4686834eacc239823339"
+  }
+}

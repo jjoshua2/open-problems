@@ -1,0 +1,18 @@
+{
+  "receipt": [
+    {
+      "ref": "main",
+      "path": "data/QDot2D/harmonic_3_O_2_1_w4.json",
+      "sha": "c36a58b43fec4994acc7cd16bd095f590249dbaa",
+      "match": true
+    },
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "path": "data/QDot2D/harmonic_3_O_2_1_w4.json",
+      "sha": "c36a58b43fec4994acc7cd16bd095f590249dbaa",
+      "match": true
+    }
+  ],
+  "lower": "ff7ff8bf38d61c1f438acb3c682b3b90735afb73",
+  "line": "QDot2D/harmonic_3_O_2_1_w4,25785203/1250000,25785203/1250000,20.6281624,20.6281624,1,QD3-HOPF-BARTA,\"ready, exact independent replay\",Three-electron quantum-dot hyperangular plus radial lower bounds (2026-12-25 UTC),5713,2,d818fded8c5053d446d98799d665a2fa7951936e,https://github.com/jjoshua2/open-problems/blob/061a0f8217d487f48f97c61b9a9c4fb8a0eb2a32/CERTIFIED_LOWER_BOUNDS.md#L5713"
+}
