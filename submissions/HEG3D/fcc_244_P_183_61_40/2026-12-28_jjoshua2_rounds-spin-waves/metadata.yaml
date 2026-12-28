@@ -16,7 +16,7 @@ state:
   kernel: null
   adapter: null
   code_url: "https://github.com/jjoshua2/open-problems/tree/c964ac0d62cc8e77b5f4a3876a5a2a696ea68882"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/4722398bc843576f9aadf119bedd3ef2eba58d11/research/heg3d-fcc/claude-q15-rounds/states/fcc_244_P_183_61_40/params.npz"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/aada05771b5541c8a81eaadd31515c016c75432a/research/heg3d-fcc/claude-q15-rounds/states/fcc_244_P_183_61_40/params.npz"
   checkpoint_sha256: "96946a3b648b735713323559176cf2ebff78326938d5c65a57fbd705c8b9794c"
   licence: "Apache-2.0"
 compute:
