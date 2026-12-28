@@ -1,0 +1,23 @@
+{
+  "author": "3bfc44f7e4e0e8200da6beb5963fe4889dec5cea",
+  "prior": "6df2e17eeedf4ab3d1c568b15d2a3fc31324fefb",
+  "files": {
+    "INDEPENDENT.md": "4dd481cd55413840a4512cd9448bdb42548ee5db",
+    "alternate.js": "ebc542098124b6751069acc134ca7a7726b214b6",
+    "peer-rows.json": "34d973512fc95df799b2f14d3e1929aa6258df97",
+    "specs.json": "59cf9a94381e06cbfa7447026ba03e6cfec80ad3",
+    "author-rows.json": "34d973512fc95df799b2f14d3e1929aa6258df97",
+    "weak-index.json": "2fb2cd1ad5d16dc6ad12a770cd21e9c5c4a85998",
+    "strong-index.json": "18b23e76f5932852e30f17c6d0e7a1c0f2ce024f"
+  },
+  "sources": [
+    {
+      "id": "Holstein/chain_32_P_f1_w1_g1",
+      "sha": "bb72ccec29c94cce9107571d2d9d605d0137133f"
+    },
+    {
+      "id": "Holstein/chain_32_P_f1_w1_g1.41421",
+      "sha": "8bbdf9fedc1efae9c53a6d88d768ab4a0f677a2f"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "actual": "Holstein P32 weak g1 and literal g1.41421356237, spinless N1 t=ω1 PBC",
+  "prior": "364aeedf6e7024b5f8d252e9d964c99094f3dcb5",
+  "peer": "6df2e17eeedf4ab3d1c568b15d2a3fc31324fefb",
+  "entanglement": "59b60b9637485e215952c7c9f08b6ddfd8a0a201",
+  "spec": "59cf9a94381e06cbfa7447026ba03e6cfec80ad3",
+  "scope": "fixed original full-coordinate q (P32g14 both weak/strong), unique k0 physical ground and valid full oscillator fidelity. A=nonempty cloud all occupied bare phonon sites within electron-centered radius1 (3 contiguous sites). B=nonempty cloud all occupied sites within an independently uniformly chosen center radius1, same true phonon marginal; matched translation-averaged bounded effect. C=nonempty cloud, use conditional A/C and B/C exact directed fidelity. All events on coordinate Fock not reduced momentum. Product-of-actual-marginals benchmark, not separability.",
+  "gates": "both actual A/C≥2×B/C (same actual C so equivalently A≥2B), strong A unconditional exceeds weak by ≥.1; secondary strong conditional A/C exceeds weak by ≥.05, preserve possible nonwin. Compare sharp projector-angle and signed effect trace bound to standard probability error. No radius average, phase, monotonicity, entanglement magnitude, or further cutoff."
+}
