@@ -909,3 +909,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Full-oscillator warm trial improves energy fidelity and enables local spatial observables
 
 [Spinful P4 independent PASS](research/certified-Holstein-P4-spinful-M10-Temple-spatial/independent/README.md): M10 integer trial exact M11 leakage and prior K0 second pole give narrow Temple energy, strong enough for joint local site oscillator+electron entropy after exact Fourier and local Weyl. Adjacent precision and joint histogram magnitude fail, centered purity refinement helps one cut. No nominal record, no physical phase. [HeH+ independent PASS](research/certified-HeHplus-R1.4632-directional-dipole/independent/README.md): direction-specific symmetry poles and exact exterior decay tighten molecular response upper even when lower material gates fail, no directional ordering.
+
+## Two optical moments tighten actual scalar ECP static response
+
+[Independent Li/Na PASS](research/certified-Li-Na-ECP-two-moment-static-polarizability/independent/README.md): combine exact nonlocal fsum, zeroth dipole moment and first-line weights with shared-dependent spectral inverse-gap convex bounds. Width reductions43–53% vs strongest f-only split; moment-only upper strongest, first-line upper dual NONWIN, NaBFD material upper gain misses. Named Li actual static response strictly lower than both Na, Na overlap; not generic elemental law or finite-field measurement.
