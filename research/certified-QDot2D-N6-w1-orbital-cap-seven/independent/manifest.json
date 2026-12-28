@@ -1,0 +1,26 @@
+{
+  "author": "2940408dcde8430a06e01d4a9d0e3aa130c5fa18",
+  "status": "AUTHOR N6 w1 actual angular ground cap |L|<=7 strict PASS, no new spin",
+  "files": {
+    "AUTHOR.md": "8855b77d73db2e02b946164ce7fb484913baf8b8",
+    "checker.js": "be038605f30d474c41543a9948b489ac4405d1da",
+    "rows.json": "5e816f2527097b0c880078e4629ff63cbf99c6a4",
+    "source-prior.json": "7926a23e6702b235bfb3aeb2fb626a08f5efc555",
+    "prereg": "3659d494e0ff1a65000fd0919c4fc4acebd0c3e0"
+  },
+  "prior": {
+    "S3Author": "39f0ebe9201a260c3484dcb36841afb4d04d6491",
+    "S3PeerREADME": "0d56a8f7fd5e14213319fb15bfd7ee340ee0281a",
+    "upperPeer": "b5b83e2e7979dcf9d096bb9fc2536516c5220b63",
+    "source": "b000b60c5d8beaeac587e07835ce9e03eaffc7b2"
+  },
+  "peer": {
+    "code": "225292932510fffe3a0e75d82516d1422648faa2",
+    "note": "5b5fd4b506088f7dd7e824d8514c8bc6c0f983d5",
+    "rows": [
+      "ccbc624fbd645286d9abd3e07a4fa4cb9b43ea28",
+      "ebe982491eff416577be9adcced72469a0bb50ba",
+      "12f4a971e004e102ec2278da96b0a874da53661a"
+    ]
+  }
+}

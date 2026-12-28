@@ -1,0 +1,12 @@
+{
+  "instance": "QDot2D/harmonic_6_O_3_3_w1",
+  "source": "b000b60c5d8beaeac587e07835ce9e03eaffc7b2",
+  "priorU": "20.505417453253",
+  "priorL": "18.423130244",
+  "priorS3Author": "39f0ebe9201a260c3484dcb36841afb4d04d6491",
+  "priorS3PeerREADME": "0d56a8f7fd5e14213319fb15bfd7ee340ee0281a",
+  "priorGeomM12": "20.339813182442476",
+  "priorM13": "21.144230806693273",
+  "replacesUnrun": "a434d49c3d34e47863506266f1199bb21fd76b6d",
+  "fixed": "Actual balanced ground COM0. Target |L|8 holomorphic K8 full M0 rank3 Vandermonde each spin times symmetric translation-invariant quadratics (up internal, down internal, interspecies center distance square); higher K≥10 gap52. Use exact prior nonnegative g=53s/5−4t−663/100 (s=sum y²,t=sum y³) and central geometric comparator. Exact 3×3 Gram, g, g² via polynomial Gaussian cross-norm/marginal orbit counts, no assumed spin. Exact generalized compressed mean min and covariance max using strict rational PSD bisection scale1e12, then completed-square bound β=1, c=(σ²+µ²/4)/52, radial virial compare prior geom m12. Primary COM0 |L|8 floor>U; secondary .1 Ha gain vs prior geom m12; matched ordinary geom, no variance penalty diagnostic. Prior m13 central bound applies all |L|≥9 by K; if |L|8 nonwin preserve only |L|≤8 actual ground cap (strict m13), no S3 duplicate, no cap/fit changes. All conclusions ground angular only because general COM excited lower L+1 insufficient."
+}
