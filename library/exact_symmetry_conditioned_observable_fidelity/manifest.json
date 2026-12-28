@@ -1,0 +1,18 @@
+{
+  "note": "2a8bc3891c8205363ebba11b962c9f9fc70a3219",
+  "prereg": "57ed1e7dd1d88f9e7d9824ec9dc074ca81626f51",
+  "code": "20e2559713432f1c0703824f91aef9539327b6da",
+  "rows": "9f655dcf8097389842bb4005bfc8e87128569ce7",
+  "source": "6c96aecdaefea456365bc2542462e60dfdf5ba6d",
+  "inputs": [
+    "fa4d98ff149fe60ac04089516d49f4611046326a",
+    "100c07fcc32650faf4c2c8c9c727f23c79794692",
+    "37ea104986c1288a0931a4e6594d1539e854e8c4",
+    "0d97ef08ddf4fbaf22ac0b47f8ff2c8234cde6f6"
+  ],
+  "priorPeers": [
+    "13d2c5eee206e302dcedf3650417f78d1e4e5845",
+    "b953f1db2f1adf7aba7f482c72efc156b96a5e3a"
+  ],
+  "preCode": "8811653d1a9a00493d1980093df2157e56ae2689"
+}
